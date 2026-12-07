@@ -1,0 +1,10 @@
+{
+  "name": "onnxruntime-node",
+  "version": "1.20.1-vacio",
+  "private": true,
+  "description": "Sustituto vacío de onnxruntime-node. @huggingface/transformers 3.3.3 lo declara como dependencia fija, pero la web solo usa el motor del navegador (onnxruntime-web, que va dentro de su bundle) y el runtime de public/ort/. El original arrastraba tar 7, con fallos sin parche. Mantiene onnxruntime-common 1.20.1 porque de ahí salen los tipos de transformers (env.backends.onnx).",
+  "main": "index.js",
+  "dependencies": {
+    "onnxruntime-common": "1.20.1"
+  }
+}

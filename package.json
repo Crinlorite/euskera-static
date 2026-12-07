@@ -22,6 +22,7 @@
     "@astrojs/svelte": "9.1.2",
     "@huggingface/transformers": "3.3.3",
     "astro": "7.4.4",
+    "onnxruntime-node": "file:vendor/onnxruntime-node-vacio",
     "svelte": "5.57.3"
   },
   "devDependencies": {
@@ -34,7 +35,8 @@
   },
   "overrides": {
     "@huggingface/transformers": {
-      "sharp": "0.35.5"
+      "sharp": "0.35.5",
+      "onnxruntime-node": "$onnxruntime-node"
     }
   }
 }
