@@ -41,6 +41,11 @@ test('tp: el dariya no lanza', () => {
   assert.equal(typeof tp('ary', 'progress.streak.days', 1), 'string');
 });
 
+test('tp: el wolof (sin categoría «one») no lanza y no cae al castellano', () => {
+  assert.doesNotThrow(() => tp('wo', 'progress.streak.days', 1));
+  assert.equal(tp('wo', 'progress.streak.days', 1), t('wo', 'progress.streak.days'));
+});
+
 test('tp: sin variante sustituye {0} y {1} como tf', () => {
   assert.equal(tp('es', 'lesson.summary.correct', 1, 1), tf('es', 'lesson.summary.correct', 1, 1));
   assert.equal(tp('es', 'lesson.summary.correct', 1, 1).includes('{'), false);

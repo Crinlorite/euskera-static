@@ -1,0 +1,102 @@
+---
+id: a1-family-5
+unitId: a1-family
+code: 05-zenbat-senide
+unit: 02-familia
+level: a1
+order: 5
+title: Ñaata rakk nga am? (Zenbat senide?)
+estimatedMinutes: 12
+covers:
+- ukan-basic
+- ukan-plural-objects
+- partitive-rik
+- numbers-1-20
+- ages
+exercises:
+- id: ex-zs-fb1
+  type: fill-in-blank
+  prompt: Am naa ñaari rakk bu góor = Bi anaia ___.
+  answers:
+  - ditut
+  explanation: '"Ditut" = "man, am naa (yu bare)" — mbindu "ukan" (am) NOR-NORK.'
+- id: ex-zs-mc1
+  type: multiple-choice
+  prompt: Naka lañu wax "ñett" ci euskera?
+  options:
+  - bat
+  - bi
+  - hiru
+  - lau
+  answer: 2
+- id: ex-zs-fc
+  type: flashcards
+  cards:
+  - eu: bat
+    es: benn
+  - eu: bi
+    es: ñaar
+  - eu: hiru
+    es: ñett
+  - eu: lau
+    es: ñent
+  - eu: bost
+    es: juróom
+  - eu: hamar
+    es: fukk
+  - eu: Zenbat senide zarete?
+    es: Ñaata rakk ngeen?
+  - eu: senide
+    es: rakk (góor walla jigéen)
+  - eu: dut
+    es: am naa (benn)
+  - eu: ditut
+    es: am naa (yu bare)
+  - eu: ez dut anaiarik
+    es: amuma rakk bu góor (negasooŋ ak -rik)
+  - eu: Zenbat urte dituzu?
+    es: Ñaata at nga am?
+---
+
+Ngir wax ñaata nit njaboot am, lii lañu jëfandikoo:
+
+- **Zenbat senide zarete?** → "Ñaata rakk ngeen?" (laaj ci plireer (pluriel): rakk yépp, yow itam ci biir)
+- **Familia handi/txiki bat dut.** → "Am naa njaboot bu mag walla bu tuuti."
+
+## Lim yi, 1 ba 10
+
+| Lim | Euskera |
+|---|---|
+| 1 | *bat* |
+| 2 | *bi* |
+| 3 | *hiru* |
+| 4 | *lau* |
+| 5 | *bost* |
+| 6 | *sei* |
+| 7 | *zazpi* |
+| 8 | *zortzi* |
+| 9 | *bederatzi* |
+| 10 | *hamar* |
+
+## Wax ñaata nga am
+
+Fii, benn mbind bu njëkk ci jëf (verbe) **ukan** (am). Dinañu ko seet bu baax ci njàng yu ñëw:
+
+- **Anaia bat dut.** — Am naa benn rakk bu góor.
+- **Bi anaia ditut.** — Am naa ñaari rakk bu góor.
+- **Hiru seme ditut.** — Am naa ñetti doom ju góor.
+- **Ez dut anaiarik.** — Amuma rakk bu góor. (mbindu negasooŋ (négation))
+
+> **dut** nga ko jëfandikoo bu li nga am di **benn yëf** walla benn tur (nom) ci siŋgileer (singulier). **ditut** nga ko jëfandikoo bu ñuy **yëf yu bare**. Ni xàjj bi ci "am naa benn téere" (siŋgileer) ak "am naa ay téere" (plireer).
+
+## Kàddu yu ñuy faral ci wax sa bopp
+
+- *Familia handi bat dut: bi anaia eta arreba bat.* — Am naa njaboot bu mag: ñaari rakk bu góor ak benn rakk bu jigéen.
+- *Senide bakarra naiz.* — Maa nekk doom bu wéet.
+- *Zure familia handia da?* — Sa njaboot mag na?
+
+## At
+
+- **Zenbat urte dituzu?** — Ñaata at nga am?
+- **Hogeita hamar urte ditut.** — Am naa ñett-fukki at.
+- **Hirurogeita hamabost urte ditu.** — Am na juróom-ñaar-fukk ak juróomi at.

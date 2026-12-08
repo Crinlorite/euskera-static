@@ -1,0 +1,149 @@
+---
+id: a1-people-4
+unitId: a1-people
+code: 04-zer-egiten-du
+unit: 10-mi-gente
+level: a1
+order: 4
+title: Lan lay def? — Wax ci jëf ju beneen
+estimatedMinutes: 12
+covers:
+- daily-routine-third-person
+- professions-extended
+- locative-non
+exercises:
+- id: ex-10-04-mc1
+  type: multiple-choice
+  prompt: Naka nga wax "Moo ngi liggéey ci opitaal"?
+  options:
+  - Ospitalean lan egiten du
+  - Ospitalean lan egiten dut
+  - Ospitala lan egiten du
+  - Ospitalean lan egin du
+  answer: 0
+  explanation: '"Ospitalean" = ci opitaal (lokatif -ean), "lan egiten du" = moo ngi liggéey (persona bu ñetteel).'
+- id: ex-10-04-fb1
+  type: fill-in-blank
+  prompt: Moo ngi dëkk Pamplona = Iruñean ___ da.
+  answers:
+  - bizi
+  explanation: '"Bizi da" = moo ngi dëkk (ci baat yi: "mi ngi dëkk"). Ci persona bu njëkk "bizi naiz" la.'
+- id: ex-10-04-mc2
+  type: multiple-choice
+  prompt: '"Bera euskaltegian lan egiten du" — ci ban métiye la gëna dëpp?'
+  options:
+  - sukaldaria
+  - irakaslea
+  - mekanikaria
+  - zerbitzaria
+  answer: 1
+  explanation: Bu fekkee mu liggéey ci euskaltegi, li gëna am solo mooy jàngalekat la (irakaslea).
+- id: ex-10-04-fb2
+  type: fill-in-blank
+  prompt: Am na 40 at = Berrogei urte ___.
+  answers:
+  - ditu
+  explanation: '"Ditu" = am na (persona bu ñetteel, obje bu plireer — at yi ci plireer lañu leen di waññ).'
+- id: ex-10-04-fc
+  type: flashcards
+  cards:
+  - eu: Zer egiten du?
+    es: Lan lay def?
+  - eu: Non bizi da?
+    es: Fan la dëkk?
+  - eu: Non lan egiten du?
+    es: Fan la liggéey?
+  - eu: Bera medikua da
+    es: Moom doktoor la
+  - eu: Ospitalean lan egiten du
+    es: Moo ngi liggéey ci opitaal
+  - eu: Eskolan lan egiten du
+    es: Moo ngi liggéey ci ekol
+  - eu: Tabernan lan egiten du
+    es: Moo ngi liggéey ci bar
+  - eu: Bulegoan lan egiten du
+    es: Moo ngi liggéey ci biro
+  - eu: Iruñean bizi da
+    es: Moo ngi dëkk Pamplona
+  - eu: Hogeita hamar urte ditu
+    es: Am na 30 at
+  - eu: Ezkonduta dago
+    es: Takk na
+  - eu: Ezkongabea da
+    es: Takkul
+  - eu: Bi seme-alaba ditu
+    es: Am na ñaari doom
+  - eu: Bakarrik bizi da
+    es: Moo ngi dëkk moom rekk
+  - eu: Lagunekin bizi da
+    es: Moo ngi dëkk ak ay xaritam
+---
+
+Bu nga xamee wone nit (*Hau X da*), li ci topp mooy **wax lan lay def nit ki**: fan la dëkk, fan la liggéey, ñaata at la am, naka la bésam mel. Konjugesooŋ (conjugaison) bépp ci **persona bu ñetteel** la, moom lañuy jëfandikoo fii.
+
+## Laaj yi
+
+| Laaj | Wolof |
+|---|---|
+| *Non bizi da?* | Fan la dëkk? |
+| *Norekin bizi da?* | Ak kan la dëkk? |
+| *Zenbat urte ditu?* | Ñaata at la am? |
+| *Zer da bera?* / *Zer egiten du?* | Lan la? / Lan lay def? |
+| *Non egiten du lan?* | Fan la liggéey? |
+| *Ezkonduta dago?* | Ndax takk na? |
+
+## Melokaanu tontu
+
+Boole li nga jàng. Tëral bi mooy: **sije + konplemaa + jëf** (verbe).
+
+| Tem | Kàddu bu mel |
+|---|---|
+| Dëkkuwaay | *Bera **Iruñean bizi da**.* — Moo ngi dëkk Pamplona. |
+| Ànd | *Bera **bikotekidearekin bizi da**.* — Moo ngi dëkk ak kopëlam. |
+| At | *Bera**k hogeita hamar urte ditu**.* — Am na 30 at. |
+| Métiye | *Bera **medikua da**.* — Doktoor la. |
+| Liggéey | *Bera**k ospitalean lan egiten du**.* — Moo ngi liggéey ci opitaal. |
+
+## Lokatif (locatif) `-(e)an` ngir barabu liggéey
+
+Sufiks (suffixe) **`-(e)an`** ("ci") xam nga ko ci unites bu gox ak bu dëkkuwaay. Fii, nga koy jëfandikoo ngir wax fan la nit ki liggéey.
+
+| Barab | Kàddu |
+|---|---|
+| ospitala (opitaal) | *ospitale**an** lan egiten du* |
+| eskola (ekol) | *eskola**n** lan egiten du* |
+| taberna (bar) | *taberna**n** lan egiten du* |
+| bulegoa (biro) | *bulego**an** lan egiten du* |
+| denda (bitik) | *denda**n** lan egiten du* |
+| euskaltegia (ekolu euskera) | *euskaltegi**an** lan egiten du* |
+| etxean (ci kër) | *etxean lan egiten du* |
+
+> Fàttaliku: bu baat bi jeexe `-a` bu bokk ci baat bi (tabern**a**), dafay des → *tabernan*. Bu jeexe ci konson (Madril), duggal `-e-` → *Madrilen*.
+
+## Métiye + barab = nataal bu mat
+
+Boole métiye ak barab mooy li tax wone dëkkandoo di dëpp.
+
+> *Bera **erizaina** da, eta **ospitalean lan egiten du**. **Iruñean bizi da, bikotekidearekin**, eta **bi seme-alaba ditu**.*
+
+> *Hau Maialen da. Bera **kazetaria** da, **egunkari batean lan egiten du**. **Bilbokoa da, baina orain Donostian bizi da**.*
+
+## Nekkinu séy (kos bu am njariñ)
+
+| Euskera | Wolof |
+|---|---|
+| *ezkonduta dago* | takk na |
+| *ezkongabea da* | takkul |
+| *banatuta dago* | teqaliku na |
+| *dibortziatuta dago* | fase na |
+| *alargun da* | jëtun la |
+
+## Jëf ju bés bu yomb
+
+Ngir wax lan lay faral a def, seetal melokaanu kàddu **`-tzen` + du** bi nga gis ci liggéeyu kër:
+
+- *Goizean **lana hasten du** zortzietan.* — Moo ngi tambali liggéey ci 8.
+- *Eguerdian **etxean bazkaltzen du**.* — Ci njolloor, ci kër la lekk.
+- *Arratsaldean **kirola egiten du**.* — Ci ngoon, moo ngi def sport.
+
+> Ci A1, kàddu yu beru doy na; soxul nga boole bés bi bépp. Bu nga mën wax ñetti mbir yu leer ci dëkkandoo, wone bi baax na.

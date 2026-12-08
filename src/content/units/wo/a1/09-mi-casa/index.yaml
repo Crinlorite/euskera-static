@@ -1,0 +1,14 @@
+id: a1-home
+code: 09-mi-casa
+level: a1
+title: Kër gi
+order: 9
+description: 'Wax sa kër: néeg yi, mobil yi ak liggéeyu kër. Wax kan nga dëkk ak moom.'
+estimatedMinutes: 55
+covers:
+- home-rooms
+- furniture
+- house-chores
+- companions-rekin
+- living-arrangements
+- house-description

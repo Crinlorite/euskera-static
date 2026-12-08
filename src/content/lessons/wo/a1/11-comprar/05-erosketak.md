@@ -1,0 +1,170 @@
+---
+id: a1-shopping-5
+unitId: a1-shopping
+code: 05-erosketak
+unit: 11-comprar
+level: a1
+order: 5
+title: Def jënd (njàng bu boole)
+estimatedMinutes: 12
+covers:
+- shopping-dialogue
+- shops
+- prices
+- quantities-units
+- partitive-rik
+exercises:
+- id: ex-eros-mc1
+  type: multiple-choice
+  prompt: Yaa ngi ci bitiku meeñ. Naka nga laaj genn-wàll kilo pom?
+  options:
+  - Sagar erdi kilo bat, mesedez
+  - Kilo erdi sagar, mesedez
+  - Erdia bat kilo sagar
+  - Sagarra erdi mesedez
+  answer: 1
+  explanation: 'Melokaan lim + jum bu amul artikul: **kilo erdi sagar** (genn-wàll kilo pom).'
+- id: ex-eros-mc2
+  type: multiple-choice
+  prompt: '"Amul mburu" dees na ko wax…'
+  options:
+  - Ez dago ogia
+  - Ez dago ogirik
+  - Ogia ez du
+  - Ez ogia da
+  answer: 1
+  explanation: 'Ak negasooŋ + obje bu amul digg, dees na jëfandikoo partitif *-rik*: **ogi-rik**.'
+- id: ex-eros-fb1
+  type: fill-in-blank
+  prompt: '"Ñaata la lépp?" = Zenbat da ___?'
+  answers:
+  - dena
+  explanation: '*Dena* maanaam mooy "lépp".'
+- id: ex-eros-fb2
+  type: fill-in-blank
+  prompt: 'Ngir laaj ndax am nañu jum: "Ndax am ngeen meew?" = Esne___ ba(d)aukazue?'
+  answers:
+  - rik
+  explanation: Laaj bu am, ak obje bu amul digg = partitif **-rik** (esne**rik**).
+- id: ex-eros-fc
+  type: flashcards
+  cards:
+  - eu: erosketa-zerrenda
+    es: lëstëu jënd
+  - eu: Zer behar dugu?
+    es: Lan nuy soxla?
+  - eu: Ez dago ogirik
+    es: Amul mburu
+  - eu: Esnerik ba(d)aukazue?
+    es: Ndax am ngeen meew?
+  - eu: Bai, badago
+    es: Waaw, am na
+  - eu: Ez, ez dago
+    es: Déedéet, amul
+  - eu: Erosketak egitera noa
+    es: Damay def jënd
+  - eu: barazkiak
+    es: lujum
+  - eu: frutak
+    es: meeñ yi
+  - eu: haragia
+    es: yàpp
+  - eu: arraina
+    es: jën
+  - eu: esnea
+    es: meew
+  - eu: ogia
+    es: mburu
+  - eu: arrautzak
+    es: nen yi
+- id: ex-eros-mp
+  type: match-pairs
+  pairs:
+  - eu: harategia
+    es: bitiku yàpp
+  - eu: okindegia
+    es: bitiku mburu
+  - eu: arrandegia
+    es: bitiku jën
+  - eu: Zenbat da?
+    es: Ñaata la?
+  - eu: Hartuko dut
+    es: Dinna ko jël
+  - eu: Besterik?
+    es: Am na geneen?
+---
+
+Njàng bii dafay boole li nga jàng ci unites bi. Dinañu def **lëstëu jënd**, séddale jum yi ci bitik, te def ab waxtaan bu gàtt.
+
+## Lëstëu jënd bi (erosketa-zerrenda)
+
+Balaa nga génn, xoolal firigo bi (*hozkailua*) ak armaar bi (*armairua*). Li ñàkk, bind ko. Yenn jum yu faral:
+
+| Wàll | Jum |
+|---|---|
+| **Barazkiak** (lujum) | tipula, letxuga, tomatea, piperra, baratxuria |
+| **Frutak** (meeñ) | sagarra, banana, laranja, mahatsa, marrubia |
+| **Haragia** (yàpp) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
+| **Arraina** (jën) | legatza, antxoak, ganbak, bakailaoa |
+| **Esnekiak** (yëfu meew) | esnea, gazta, jogurta, gurina |
+| **Bestelakoak** (yeneen) | ogia, arrautzak, olioa, ozpina, gatza |
+
+## Laaj ndax am na (ak `-rik`)
+
+Ngir laaj ndax bitik am na jum, jëfandikool **partitif** (partitif) **`-rik`**:
+
+- *Ogi**rik** baduzu?* — Am nga mburu?
+- *Sagar**rik** ba al duzue?* — Ndax am ngeen pom?
+- *Esne**rik** behar dugu.* — Soxla nanu meew.
+
+Te ngir wax ne amul:
+
+- *Ez dago ogi**rik**.* — Amul mburu.
+- *Ez daukat sagar**rik**.* — Amuma pom.
+
+> Partitif `-rik` dees na ko jëfandikoo saa su ne ak lim bu amul digg ak ci negasooŋ. Melo bu jum bi amul artikul (*ogi**rik***, du *ogiarik*).
+
+## Séddale jënd bi ci bitik yi
+
+Waxtaan bu faral bu ñuy xalaat:
+
+> — *Non erosiko dugu ogia?* — Fan lañuy jënd mburu?
+>
+> — *Okindegian, jakina!* — Ci bitiku mburu, wóor!
+>
+> — *Eta arraina?* — Ak jën?
+>
+> — *Auzoko arrandegian.* — Ci bitiku jën bu gox.
+>
+> — *Frutak eta barazkiak?* — Ak meeñ ak lujum?
+>
+> — *Plazan, beti bezala.* — Ci pénc, ni saa su ne.
+
+## Waxtaan bu gàtt ci bitiku meeñ
+
+> **Frutaria:** *Egun on! Zer nahi duzu?*
+>
+> **Bezeroa:** *Egun on! Kilo bat sagar eta hiru banana, mesedez.*
+>
+> **F:** *Bai, hemen daukazu. Besterik?*
+>
+> **B:** *Bai, kilo erdi tomate ere bai.*
+>
+> **F:** *Tira, hemen.*
+>
+> **B:** *Zenbat da dena?*
+>
+> **F:** *Bost euro eta hogei zentimo.*
+>
+> **B:** *Tori! Eskerrik asko!*
+>
+> **F:** *Zuri! Agur!*
+
+## Ngir seetati
+
+1. **Lim + jum:** *kilo bat sagar*, *litro erdi esne*, *dozena bat arrautza*.
+2. **Laaj bu yaru:** *Jarriko al didazu...?* / *Eman..., mesedez*.
+3. **Jeexal jënd:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
+4. **Negasooŋ ak jum:** *Ez dago ...rik* (ak partitif).
+
+> **Kàddu ci aada:** njaboot yu bare dañuy def jënd "bu bés" ci bitik yu gox (fruta-denda, harategia) te ñu dem supermarse rekk ngir jum yu nekk ci paket. Boole bu ni mel dafa bari, te dañu koy gis rawatina subayu gaawu ci dëkk bu ne.

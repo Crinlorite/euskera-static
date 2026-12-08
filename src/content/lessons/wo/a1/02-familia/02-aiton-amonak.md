@@ -1,0 +1,70 @@
+---
+id: a1-family-2
+unitId: a1-family
+code: 02-aiton-amonak
+unit: 02-familia
+level: a1
+order: 2
+title: Aiton-amonak (maam yi)
+estimatedMinutes: 10
+covers:
+- family-extended
+exercises:
+- id: ex-aa-fc
+  type: flashcards
+  cards:
+  - eu: aitona
+    es: maam bu góor
+  - eu: amona
+    es: maam bu jigéen
+  - eu: aiton-amonak
+    es: maam yi
+  - eu: biloba
+    es: sët (góor walla jigéen)
+  - eu: bilobak
+    es: sët yi
+- id: ex-aa-fb1
+  type: fill-in-blank
+  prompt: Sama maam yi = nire ___.
+  answers:
+  - aiton-amonak
+  explanation: '"Aiton-amonak" boole na aitona + amona ci plireer — ni ñuy faral ci euskera ngir kopël.'
+- id: ex-aa-mc1
+  type: multiple-choice
+  prompt: '"Biloba" mooy...'
+  options:
+  - doomu rakk bu góor
+  - sët bu góor
+  - jarbaat
+  - goro
+  answer: 1
+  explanation: '"Biloba" mooy sët bu góor walla sët bu jigéen. Amul marku góor walla jigéen.'
+---
+
+Maam yi ci euskera ñooy **aitona** (maam bu góor) ak **amona** (maam bu jigéen). Ci plireer (pluriel), mbind bu boole **aiton-amonak** lañu gëna taamu, te maanaam mooy "maam yi" (ñaar yépp).
+
+## Kos
+
+| Euskera | Wolof |
+|---|---|
+| *aitona* | maam bu góor |
+| *amona* | maam bu jigéen |
+| *aiton-amonak* | maam yi (ñaar yépp) |
+| *biloba* | sët (góor walla jigéen) |
+| *bilobak* | sët yi |
+
+## Melokaanu kàddu "X-Y-ak"
+
+Euskera am na anam bu rafet ngir wax ci ñaar walla mbooloo bu benn xeet: boole ñaari baat ci plireer:
+
+- **anai-arrebak** — mag yi ak rakk yi
+- **aiton-amonak** — maam yi
+- **seme-alabak** — doom yi
+
+> Bu nga bëggee wax "sama maam yi ñëw nañu kër", **Nire aiton-amonak etxera etorri ziren** doy na — waruloo wax "maam bu góor ak maam bu jigéen".
+
+## Kàddu yu am solo
+
+- *Nire aitona Ekaitz da.* — Sama maam bu góor moo nekk Ekaitz.
+- *Amona oso atsegina da.* — Maam bu jigéen ku baax la lool.
+- *Bi biloba ditu.* — Am na ñaari sët.

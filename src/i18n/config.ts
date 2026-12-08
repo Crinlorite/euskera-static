@@ -2,7 +2,7 @@ export type LocaleCode =
   | 'es' | 'ca' | 'gl' | 'ast' | 'an' | 'oc'
   | 'en' | 'ar' | 'fr' | 'ro' | 'pt-BR'
   | 'de' | 'it' | 'ru' | 'pl' | 'zh-Hans' | 'ja' | 'ko'
-  | 'hu' | 'bg' | 'ary';
+  | 'hu' | 'bg' | 'ary' | 'wo';
 
 export interface LocaleInfo {
   code: LocaleCode;
@@ -44,6 +44,9 @@ export const LANGUAGES: Record<LocaleCode, LocaleInfo> = {
   // Dariya (árabe marroquí), en letras árabes. A1 y A2, traducidos sin revisor nativo:
   // la portada lo dice y pide correcciones (sinRevisionNativa).
   'ary': { code: 'ary', name: 'الدارجة', latin: 'Dariya', dir: 'rtl', status: 'beta', font: 'Noto Sans Arabic', sinRevisionNativa: true },
+  // Wolof de Senegal, en la ortografía oficial (alfabeto latino). A1 y A2, traducidos
+  // sin revisor nativo: la portada lo dice y pide correcciones (sinRevisionNativa).
+  'wo': { code: 'wo', name: 'Wolof', dir: 'ltr', status: 'beta', sinRevisionNativa: true },
 };
 
 export const ACTIVE_LOCALES: LocaleCode[] = Object.values(LANGUAGES)

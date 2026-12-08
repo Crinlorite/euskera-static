@@ -1,0 +1,190 @@
+---
+id: a1-recent-past-4
+unitId: a1-recent-past
+code: 04-noiz-marcadores
+unit: 08-pasado-reciente
+level: a1
+order: 4
+title: Kañ? Marku yu waxtu (gaur, atzo, gaur goizean)
+estimatedMinutes: 10
+covers:
+- recent-past-time-markers
+- time-expressions
+- parts-of-day
+exercises:
+- id: ex-04-nm-mc1
+  type: multiple-choice
+  prompt: '"Atzo arratsaldean" maanaam mooy…'
+  options:
+  - Ëllëg ci ngoon
+  - Démb ci ngoon
+  - Téy ci ngoon
+  - Léegi-léegi
+  answer: 1
+  explanation: '"Atzo" = démb; "arratsaldean" = ci ngoon. Boole: "démb ci ngoon".'
+- id: ex-04-nm-mc2
+  type: multiple-choice
+  prompt: Bëgg nga wax "Téy ci suba ndékki naa ci kër". Naka ngay ko wax?
+  options:
+  - Bihar goizean etxean gosaldu dut
+  - Gaur goizean etxean gosaldu dut
+  - Atzo goizean etxean gosaldu dut
+  - Gaur goizean etxean gosaltzen dut
+  answer: 1
+  explanation: '"Gaur goizean" = "téy ci suba". Te ndax pase bu jege la, "gosaldu dut" ñakk -tzen.'
+- id: ex-04-nm-mc3
+  type: multiple-choice
+  prompt: 'Xàjjal: "askotan" ak "behin". Lan lañuy tekki?'
+  options:
+  - askotan = benn yoon; behin = lu bare
+  - askotan = mukk; behin = saa su ne
+  - askotan = lu bare; behin = benn yoon
+  - Ñaar yi benn maanaa lañu
+  answer: 2
+  explanation: '"Askotan" = lu bare, yoon yu bare. "Behin" = benn yoon (lu bare ànd na ak jëf yu benn yoon).'
+- id: ex-04-nm-fb1
+  type: fill-in-blank
+  prompt: Gannaaw ëllëg = ___ (fatale baat bi).
+  answers:
+  - etzi
+  - Etzi
+  explanation: '"Etzi" = gannaaw ëllëg. Yor-yore waxtu: atzo (démb) → gaur (téy) → bihar (ëllëg) → etzi (gannaaw ëllëg).'
+- id: ex-04-nm-mp
+  type: match-pairs
+  pairs:
+  - eu: gaur
+    es: téy
+  - eu: atzo
+    es: démb
+  - eu: bihar
+    es: ëllëg
+  - eu: etzi
+    es: gannaaw ëllëg
+  - eu: gaur goizean
+    es: téy ci suba
+  - eu: gaur arratsaldean
+    es: téy ci ngoon
+  - eu: atzo gauean
+    es: démb ci guddi
+  - eu: orain
+    es: léegi
+  - eu: lehen
+    es: bu njëkk
+- id: ex-04-nm-fc
+  type: flashcards
+  cards:
+  - eu: gaur
+    es: téy
+  - eu: atzo
+    es: démb
+  - eu: bihar
+    es: ëllëg
+  - eu: etzi
+    es: gannaaw ëllëg
+  - eu: orain
+    es: léegi
+  - eu: lehen
+    es: bu njëkk
+  - eu: gero
+    es: gannaaw
+  - eu: gaur goizean
+    es: téy ci suba
+  - eu: gaur eguerdian
+    es: téy ci njolloor
+  - eu: gaur arratsaldean
+    es: téy ci ngoon
+  - eu: gaur gauean
+    es: téy ci guddi
+  - eu: atzo goizean
+    es: démb ci suba
+  - eu: atzo arratsaldean
+    es: démb ci ngoon
+  - eu: atzo gauean
+    es: démb ci guddi
+  - eu: aste honetan
+    es: ayubés bii
+  - eu: behin
+    es: benn yoon
+  - eu: bi aldiz
+    es: ñaari yoon
+  - eu: oraintxe
+    es: léegi-léegi
+---
+
+Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi boole ak pase bu jege (passé récent), ngir tàkkal jëf yi ci waxtu.
+
+## Marku yu njëkk
+
+| Euskera | Wolof |
+|---|---|
+| *gaur* | téy |
+| *atzo* | démb |
+| *bihar* | ëllëg |
+| *etzi* | gannaaw ëllëg |
+| *orain* | léegi |
+| *oraintxe* | léegi-léegi |
+| *lehen* | bu njëkk |
+| *gero* | gannaaw |
+
+> Boo xool, *atzo* (démb) ak *bihar* (ëllëg) ñaari baat yu gàtt lañu, dees na leen jàng ci benn yoon. *Etzi* (gannaaw ëllëg) ab baat bu benn la; wolof amul benn baat bu benn ci lii — kado bu ndaw la, jóge ci euskera.
+
+## Boole ak jamono yu bés bi
+
+Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci unites bi jiitu. Kàddu gi: **marku + jamono bu bés bi**.
+
+| Euskera | Wolof |
+|---|---|
+| *gaur goizean* | téy ci suba |
+| *gaur eguerdian* | téy ci njolloor |
+| *gaur arratsaldean* | téy ci ngoon |
+| *gaur gauean* | téy ci guddi |
+| *atzo goizean* | démb ci suba |
+| *atzo arratsaldean* | démb ci ngoon |
+| *atzo gauean* | démb ci guddi |
+| *bihar goizean* | ëllëg ci suba |
+
+> **Moytu:** *gaur gauean* mooy "téy ci guddi" (guddi gi ci kanam walla gi ngay dund); *atzo gauean* mooy "démb ci guddi". Euskera dafay ràññale bu leer.
+
+## Yoon ak yoon
+
+| Euskera | Wolof |
+|---|---|
+| *behin* | benn yoon |
+| *bi aldiz* | ñaari yoon |
+| *hiru aldiz* | ñetti yoon |
+| *askotan* | lu bare, yoon yu bare |
+| *batzuetan* | yenn saa |
+| *inoiz ez* | mukk |
+| *gaur goizetik* | jóge ci suba si téy |
+| *aste honetan* | ayubés bii |
+| *hilabete honetan* | weer wii |
+
+## Kàddu ak pase bu jege ak marku
+
+> *Gaur goizean lanera joan naiz autoz.* — Téy ci suba dem naa liggéey ci wotoor.
+>
+> *Gaur arratsaldean Mikelekin egon naiz.* — Téy ci ngoon nekk naa ak Mikel.
+>
+> *Gaur oso berandu esnatu naiz.* — Téy yàgg naa yewwu lool.
+>
+> *Gaur eguerdian etxean bazkaldu dut.* — Téy ci njolloor añ naa ci kër.
+>
+> *Aste honetan bi aldiz egon naiz zinean.* — Ayubés bii nekk naa ñaari yoon ci sinemaa.
+
+## Teggukaayu kàddu gi
+
+Ci euskera, teggukaay bu faral ci kàddu bu am marku waxtu mooy:
+
+> **KAÑ + FAN + LAN + JËF**
+
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Téy ci suba jàng naa euskera ci euskaltegi.
+
+Du lii rekk — euskera dafay maye soppi xeet yi ngir ëppal — waaye bu nga topp yoon bii, doo juum.
+
+## Waxtaan bu gàtt
+
+> *— Eta gaur zer egin duzu, Maialen?*
+>
+> *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
+
+> **Kàddu:** *gaur* mooy bés bi yépp, téy. Bu bëgg nga wone bu baax, yokk jamono bi (*gaur goizean*, *gaur arratsaldean*). Ci waxtaan yu faral, *Zer egin duzu gaur?* dees na ko dégge ni "lan nga def téy, ci wàll yépp?".

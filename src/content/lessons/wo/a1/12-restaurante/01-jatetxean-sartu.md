@@ -1,0 +1,143 @@
+---
+id: a1-restaurant-1
+unitId: a1-restaurant
+code: 01-jatetxean-sartu
+unit: 12-restaurante
+level: a1
+order: 1
+title: Àgg ci restoraŋ (jatetxean sartu)
+estimatedMinutes: 10
+covers:
+- restaurant-vocab
+- courtesy
+- greetings
+exercises:
+- id: ex-jat1-mc1
+  type: multiple-choice
+  prompt: Naka nga laaj taabal ngir ñaari nit?
+  options:
+  - Bi mahaiak, mesedez
+  - Mahai bat bi lagunentzat, mesedez
+  - Mahai bi lagunak, mesedez
+  - Bi lagun mahaian
+  answer: 1
+  explanation: '"Mahai bat bi lagunentzat" = "taabal benn ngir ñaari nit". *-entzat* mooy ki ñuy jagleel, ci plireer.'
+- id: ex-jat1-mc2
+  type: multiple-choice
+  prompt: '"Erreserba egin nahi dut" maanaam mooy…'
+  options:
+  - Bëgg naa fey
+  - Bëgg naa def résërwe
+  - Ndax am na bérab?
+  - Xiif naa
+  answer: 1
+  explanation: '*Erreserba egin* — "def résërwe". *Nahi dut* — "bëgg naa".'
+- id: ex-jat1-fb1
+  type: fill-in-blank
+  prompt: 'Serwëer bi laaj: "Ci turu kan?" = "___ izenean?"'
+  answers:
+  - Noren
+  - noren
+  explanation: '*Noren?* — jenitif bu laaj: "kan moo moom?". *Noren izenean?* mooy kàddu gi ñu faral a jëfandikoo.'
+- id: ex-jat1-fb2
+  type: fill-in-blank
+  prompt: '"Ngir ëllëg ci guddi" = Bihar ___'
+  answers:
+  - gauerako
+  - Gauerako
+  explanation: '*Gau* (guddi) + *-rako* (ngir) → *gauerako* — "ngir guddi gi".'
+- id: ex-jat1-fc
+  type: flashcards
+  cards:
+  - eu: jatetxea
+    es: restoraŋ
+  - eu: erretegia
+    es: gril, kër-lakk
+  - eu: sagardotegia
+    es: këru sàngara su pom
+  - eu: pizzeria
+    es: pizeri
+  - eu: hanburgeseria
+    es: kër amburgeer
+  - eu: elkartea
+    es: mbootaayu ñam
+  - eu: mahaia
+    es: taabal
+  - eu: zerbitzaria
+    es: serwëer, serwëer bu jigéen
+  - eu: bezeroa
+    es: kiliyaan
+  - eu: erreserba
+    es: résërwe
+  - eu: Mahai bat, mesedez
+    es: Taabal benn, ngir Yàlla
+  - eu: Lau lagunentzat
+    es: Ngir ñenti nit
+  - eu: Noren izenean?
+    es: Ci turu kan?
+  - eu: Bihar gauerako
+    es: Ngir ëllëg ci guddi
+---
+
+Jéego bu njëkk bu nga dem restoraŋ: dugg, nuyu, laaj taabal, walla dëggal résërwe bi. Fii nga am kàddu yu njëkk yi.
+
+## Xeetu bérab yu ñu lekk
+
+| Euskera | Wolof |
+|---|---|
+| *jatetxea* | restoraŋ |
+| *erretegia* | gril / kër-lakk |
+| *sagardotegia* | këru sàngara su pom |
+| *taberna* | bar |
+| *pizzeria* | pizeri |
+| *hanburgeseria* | kër amburgeer |
+| *elkartea* | mbootaayu ñam |
+
+## Nit ñi ci seen bi
+
+- **Bezeroa** — kiliyaan bi
+- **Zerbitzaria** — serwëer bi
+- **Mahaia** — taabal bi
+
+## Àgg te amul résërwe
+
+> — *Egun on! Mahai bat bi lagunentzat, mesedez.*
+>
+> — *Bai, jarraitu mesedez. Hemen daukazue mahai bat.*
+
+Kàddu yu am njariñ:
+
+- **Mahai bat, mesedez.** — Taabal benn, ngir Yàlla.
+- **Bi lagunentzat / lau lagunentzat.** — Ngir ñaari nit / ngir ñenti nit.
+- **Eserlekurik baduzue?** — Ndax am ngeen bérab?
+
+## Def résërwe
+
+Ci telefon walla kanam ak kanam, am na dogu bu jege a sax:
+
+> — *Egun on! "Kutixi" jatetxea al da?* — Ndax restoraŋ "Kutixi" la?
+>
+> — *Bai, hala da. Zer nahi duzu?* — Waaw. Lan nga bëgg?
+>
+> — *Erreserba bat egin nahi dut, bihar gauerako.* — Bëgg naa def benn résërwe, ngir ëllëg ci guddi.
+>
+> — *Zenbat lagunentzat?* — Ngir ñaata nit?
+>
+> — *Lau lagun izango gara.* — Dinanu doon ñenti nit.
+>
+> — *Zer ordutan afaldu nahi duzue?* — Ci ban waxtu ngeen bëgg a reer?
+>
+> — *Bederatziak aldera.* — Ci wetu juróom-ñent.
+>
+> — *Noren izenean?* — Ci turu kan?
+>
+> — *Mikelen izenean.* — Ci turu Mikel.
+
+## Kàddu yi nga di dégg
+
+- **Itxaron pixka bat, mesedez.** — Xaaral tuuti, ngir Yàlla.
+- **Jarraitu mesedez.** — Toppleen, ngir Yàlla (wone taabal bi).
+- **Hemen daukazue.** — Fii ngeen ko am.
+- **Karta nahi duzue?** — Ndax bëgg ngeen karta bi?
+
+> **Kàddu ci aada:** **elkarteak** walla mbootaayu ñam ay bérab yu bare lañu ci Euskal Herria, fa mbootaay mi boppam di togg te di set. Duñu dox ni restoraŋ yu ñépp mën a dugg, waaye baax na nga xam ne am nañu, ndax dinga dégg baat bi lu bare.

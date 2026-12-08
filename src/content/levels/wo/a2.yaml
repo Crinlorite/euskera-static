@@ -1,0 +1,149 @@
+code: a2
+name: A2 Niwoo
+description: Niwoo bu yomb. Dégg bu sa bopp ak jëfandikoo bu sa bopp ci mbir yu bés bi yu faral, ak nettali ci pase (passé), plan yu futir (futur) ak gis-gis yu yomb.
+order: 2
+status: active
+beta: false
+curriculum:
+- id: a2-health-vocab
+  title: Kos bu wér-gi-yaram (osasuna, gaixotasuna, sintomak, sendagaiak, botikariarengana)
+- id: a2-doctor-visit
+  title: 'Ci kër doktoor (mediku-kontsultan: zer duzu?, mina daukat, hartu pilula bat)'
+- id: a2-healthy-habits
+  title: Defiin yu wér (kirola egin, ondo lo egin, fruta jan, erre, alkohola)
+- id: a2-environment
+  title: Mbiru àll (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
+- id: a2-civic-life
+  title: Dundu ci nit ak ci réew (auzoa, herria, partehartzea, boluntariotza, jaiak)
+- id: a2-agintera-intro
+  title: 'Ndigal (impératif) (agintera): form yu yomb yu waaw (zatoz, hartu, joan zaitez)'
+- id: a2-agintera-uses
+  title: 'Jëfandikoo ndigal: ndigal, digal, laaj (mesedez, hartu eseri)'
+- id: a2-agintera-negation
+  title: Ndigal bu déedéet (ez egin, ez joan, ez ezazu hartu)
+- id: a2-past-nor
+  title: 'Pase bu izan/egon — NOR: nintzen, zinen, zen, ginen, zineten, ziren / nengoen, zegoen'
+- id: a2-past-nor-nork
+  title: 'Pase bu ukan — NOR-NORK: nuen, zenuen, zuen, genuen, zenuten, zuten / nituen, zituen'
+- id: a2-past-trinkoak
+  title: 'Pase bu jëf (verbe) yu sintetik (synthétique) (joan/etorri/ibili/eduki/jakin: nindoan, nentorren, nenbilen, neukan, nekien)'
+- id: a2-past-time-markers
+  title: Kàddu yu pase bu jeex (atzo, joan den astean, duela X urte, orduan, gero)
+- id: a2-past-narrative
+  title: 'Nettali ab am-am: jokkoo jëf ci pase (lehenengo... gero... azkenean)'
+- id: a2-past-imperfect
+  title: 'Pase bu jeexul: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
+- id: a2-perfect-vs-imperfect
+  title: 'Wuute burutua/ez burutua: xew yu benn yoon vs defiin ak melo yu pase'
+- id: a2-past-progressive
+  title: 'Pase bu dox (progressif) (puntukaria): -tzen ari nintzen / nenbilen'
+- id: a2-nor-nori-nork
+  title: NOR-NORI-NORK prezan (présent) (eman dizut, esan diot, erakutsi digute)
+- id: a2-nor-nori-nork-past
+  title: NOR-NORI-NORK pase (eman nion, esan zion, ekarri zigun)
+- id: a2-nor-nori
+  title: NOR-NORI prezan ak pase (gustatzen zait/zaio, ahaztu zitzaidan)
+- id: a2-ahalera
+  title: 'Jëf bu mën (ahalera): -t(z)en + dezaket/daiteke (etor daiteke, egin dezakezu)'
+- id: a2-ezin
+  title: 'Mënul (ezin izan): ezin dut, ezin nintzen joan, ezin daiteke'
+- id: a2-baldintza-intro
+  title: 'Kondisyonel (conditionnel) bu yomb (baldintza): su... kon... (banaiz, banu, joango nintzateke) — njëlbéen'
+- id: a2-norentzat
+  title: 'Kas (cas) destinatif NORENTZAT: ngir kan (lagunarentzat, niretzat, guretzat)'
+- id: a2-noraino-norantz
+  title: Kas NORAINO (-raino, ba) ak NORANTZ (-rantz, jëm)
+- id: a2-norengatik
+  title: Kas bu sabab ZERGATIK / NORENGATIK (lagunarengatik, ekonomiaz)
+- id: a2-nongo-noizko
+  title: 'Kas NONGO/NOIZKO (-ko, -tako): mel bu bérab ak waxtu (Bilboko, atzoko)'
+- id: a2-comp-superiority
+  title: 'Konparatif (comparatif) bu gëna: -ago, baino...-ago (handiagoa da, baino altuagoa)'
+- id: a2-comp-equality
+  title: 'Konparatif bu yam: bezain, adina/beste (zu bezain ona, zuk adina)'
+- id: a2-comp-superlative
+  title: 'Superlatif: -en (politena, onena, txikiena)'
+- id: a2-comp-excess
+  title: 'Lool ak tuuti: -egi, gehiegi, gutxiegi (handiegia, gehiegi jan dut)'
+- id: a2-comp-progressive
+  title: 'Konparatif bu dox: gero eta ...ago (saa su ne gëna / saa su ne gëna néew)'
+- id: a2-opinion
+  title: 'Wax sa gis-gis: nire ustez, uste dut, iruditzen zait, ados nago'
+- id: a2-feelings
+  title: 'Yëfi xol: pozik, triste, haserre, urduri, lasai, beldur naiz, lotsa ematen dit'
+- id: a2-connectors
+  title: 'Jokkoo: zeren/ze (ndax), beraz (kon), hala ere (teewul), gainera (rawatina)'
+- id: a2-distributive
+  title: 'Boole yu séddoo: bai...bai, ez...ez, baita...ere, baizik'
+- id: a2-relative-en
+  title: 'Kàddu yu relatif ak -(e)n: ezagutzen dudan gizona, joaten naizen tabernan'
+- id: a2-causal-clauses
+  title: 'Kàddu yu sabab yu sut (subordonnée): -lako (ndax, sufiks (suffixe)), zeren...bait- (bu téere)'
+- id: a2-completive-ela
+  title: 'Kàddu yu mottali (complétive) ak -(e)la: uste dut etorriko dela, badakit egia dela'
+- id: a2-future-forms
+  title: 'Futir (geroaldia): partizipioa + -ko/-go (joango, egingo, ikusiko, hartuko)'
+- id: a2-future-izango
+  title: Futir bu izan/ukan/egon (izango naiz, izango dut, egongo da)
+- id: a2-future-markers
+  title: Kàddu yu futir (bihar, etzi, datorren astean, hurrengo urtean, laster)
+- id: a2-plans-intentions
+  title: Plan ak yéene (zer egingo duzu?, -tzeko asmoa dut, pentsatu, erabaki)
+- id: a2-invitations
+  title: Woo ak dajee (nahi duzu...?, zergatik ez...?, geratu, ondo iruditzen zait)
+- id: a2-weather
+  title: 'Jawwu (eguraldia: euria ari du, elurra, haizea dabil, hodeitsu, tenperatura)'
+- id: a2-weather-forecast
+  title: Waxu jawwu ci futir (bihar euria egingo du, eguzkia aterako da)
+- id: a2-ohi-habitual
+  title: Defiin ak ohi (joan ohi naiz, bazkaldu ohi dugu)
+- id: a2-transport-vocab
+  title: Yoonu dem (trena, autobusa, hegazkina, geltokia, aireportua, oinez)
+- id: a2-tickets-schedules
+  title: Tike ak waxtu yi (txartela, joan-etorria, zenbat balio du?, noiz ateratzen da?)
+- id: a2-accommodation
+  title: Dëkkuwaay (hotela, erreserba, gela bikoitza, gosaria barne)
+- id: a2-travel-planning
+  title: Def plan bu tukki (maleta, agiriak, planifikatu — futir bu jëfandikoo)
+- id: a2-travel-narrative
+  title: 'Nettali tukki (pase bu jëfandikoo: joan ginen, ikusi genuen, galdu genuen trena)'
+- id: a2-bank-post
+  title: Bank ak pos (kontua, dirua atera, transferentzia, paketea bidali)
+- id: a2-town-hall
+  title: Mëri ak kayit (udaletxea, errolda, NAN, hitzordua eskatu)
+- id: a2-phone-messages
+  title: Ci telefon (deitu, mezua utzi, okerreko zenbakia, gero deituko dizut)
+- id: a2-tech-basics
+  title: Xarala (ordenagailua, mugikorra, posta elektronikoa, pasahitza, wifia)
+- id: a2-shopping-returns
+  title: 'Jënd: soppi ak delloo (probatu, handiegia, aldatu, dirua itzuli)'
+- id: a2-nature-vocab
+  title: Àll (mendia, basoa, ibaia, hondartza, gailurra, bidezidorra)
+- id: a2-animals
+  title: Mala (txakurra, behia, ardia, txoria, basurdea, otsoa)
+- id: a2-sports
+  title: Sport (igeriketa, korrika, pilota, entrenatu, partida irabazi/galdu)
+- id: a2-hobbies
+  title: 'Bëgg-bëgg (-tzea gustatzen zait: irakurtzea, sukaldatzea, argazkiak ateratzea)'
+- id: a2-weekend-leisure
+  title: Waxtu bu neex ci wikën (kontzertua, museoa, erakusketa, sarrera, doan)
+- id: a2-biography
+  title: Taarixu dundu (jaio zen, ikasketak egin zituen, ezkondu ziren, hil zen)
+- id: a2-indirect-questions
+  title: 'Laaj yu indirect (indirecte) (ea + -(e)n: ez dakit etorriko den)'
+- id: a2-time-clauses
+  title: Kàddu yu waxtu (temporel) (-nean, aurretik, ondoren)
+- id: a2-purpose-clauses
+  title: 'Yéene (finalité) (-tzeko, -tzera: ikastera etorri naiz)'
+- id: a2-exam-review
+  title: Seetati bu boole bu niwoo bi (ni nattu)
+- id: a2-clothes-extended
+  title: Yéere bu yaatu (jantziak, oinetakoak, osagarriak, neurriak, koloreak, sarrera-irteerak)
+- id: a2-home-extended
+  title: Kër bu yaatu (alokairua, etxebizitza, auzoa, garajea, lorategia, terraza)
+- id: a2-jobs-extended
+  title: Métiye bu yaatu (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
+- id: a2-festivals
+  title: Màggal ak aada (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+- id: a2-routines-compare
+  title: Jëmale defiin ak aada (lehen... orain..., bertan... bestea... )

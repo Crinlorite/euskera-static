@@ -1,0 +1,145 @@
+---
+id: a2-gestioak-3
+unitId: a2-gestioak
+code: 03-telefonoz
+unit: 08-eguneroko-gestioak
+level: a2
+order: 3
+title: Telefonoz — woote ak mesaas
+estimatedMinutes: 12
+covers:
+- a2-phone-messages
+exercises:
+- id: ex-a2-ge3-mc1
+  type: multiple-choice
+  prompt: 'Telefon bi di riir, tontu nga ci euskera:'
+  options:
+  - Agur!
+  - Bai, esan?
+  - Ez dago inor
+  - Barkatu, banoa
+  answer: 1
+  explanation: '*Bai, esan?* («waaw, waxal?») mooy tontu bu xam-xam bu nga jël telefon. *Agur* ngir tàggu la — tambali bu bon 😄.'
+- id: ex-a2-ge3-mc2
+  type: multiple-choice
+  prompt: '"Okerreko zenbakia da" maanaam mooy…'
+  options:
+  - Nimero bu sutura la
+  - Telefon bi fay na
+  - Juubadi nga nimero bi
+  - Liiñ bi fees na
+  answer: 2
+  explanation: '*Okerra* = ju juubadi: okerreko zenbakia = nimero bu juubadi. Bu fees mooy *komunikatzen ari da*.'
+- id: ex-a2-ge3-fb1
+  type: fill-in-blank
+  prompt: Mën naa bàyyi mesaas? = mezu bat ___ dezaket?
+  answers:
+  - utzi
+  explanation: '*Mezua utzi* = bàyyi mesaas. Ak *dezaket* (mën naa) bu ahalera nga xamoon.'
+- id: ex-a2-ge3-fb2
+  type: fill-in-blank
+  prompt: Dinaa la woo ci kanam = geroago ___ dizut.
+  answers:
+  - deituko
+  explanation: '*Deitu* + -ko = deituko. Moytu NOR-NORI-NORK: deituko **dizut** (dinaa la woo — yow).'
+- id: ex-a2-ge3-fc
+  type: flashcards
+  cards:
+  - eu: deitu
+    es: woo
+  - eu: deia
+    es: woote bi
+  - eu: mezua
+    es: mesaas bi
+  - eu: mezua utzi
+    es: bàyyi mesaas
+  - eu: mezua bidali
+    es: yónnee mesaas
+  - eu: hartu
+    es: jël (telefon bi)
+  - eu: eseki
+    es: daaj
+  - eu: okerreko zenbakia
+    es: nimero bu juubadi
+  - eu: komunikatzen ari da
+    es: dafa jokkoo
+  - eu: estaldurarik ez
+    es: amul resóo
+  - eu: bateria gabe geratu naiz
+    es: bateri bi jeex na
+  - eu: gero deituko dizut
+    es: dinaa la woo ci kanam
+  - eu: nor da?
+    es: kan la?
+  - eu: une batez
+    es: ab diir
+- id: ex-a2-ge3-mp
+  type: match-pairs
+  pairs:
+  - eu: Bai, esan?
+    es: Waaw, waxal?
+  - eu: Nor da?
+    es: Kan la?
+  - eu: Ane dago?
+    es: Ane fi nekk na?
+  - eu: Une batez, orain jarriko da
+    es: Ab diir, léegi lay tontu
+  - eu: Mezu bat utziko diot
+    es: Dinaa ko bàyyi mesaas
+  - eu: Gero deituko dizut
+    es: Dinaa la woo ci kanam
+---
+
+Wax ci telefon ci beneen làkk dafa të. Gisuloo kanam, amul yëngu. Loolu tax njàng bii **kàddu yu sax rekk** la: kàddu yu sax yu doon saa su ne, jóge woote bu yiw ba odio bu WhatsApp.
+
+## Jël telefon te laaj
+
+| Wolof | Euskera |
+|---|---|
+| Waaw? Waxal? | *Bai, esan?* |
+| Kan la? | *Nor da?* |
+| Ane fi nekk na? | *Ane dago?* |
+| Mikel laa | *Mikel naiz* |
+| Ab diir, léegi lay tontu | *Une batez, orain jarriko da* |
+| Léegi fi nekkul | *Orain ez dago* |
+
+## Bu mënul tontu
+
+> *— Kaixo, **Ane dago**?*
+>
+> *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
+>
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+>
+> *— Ederki, **esango diot**. Nor zarela esango diot?*
+>
+> *— **Mikel naiz**, lanekoa. Eskerrik asko!*
+
+Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deituko didala* (na ma woo) — NOR-NORI-NORK bu unites 03 mooy yilif telefon bi. Woo mooy *deitu* + NORI: *deitu diot* (woo naa ko), *deituko dizut* (dinaa la woo).
+
+## Jafe-jafe yu xam-xam (yu faral)
+
+| Wolof | Euskera |
+|---|---|
+| Dafa jokkoo | *Komunikatzen ari da* |
+| Amul resóo | *Estaldurarik ez dago* |
+| Bateri bi jeex na | *Bateria gabe geratu naiz* |
+| Dégg nañu ko bu bon | *Gaizki entzuten da* |
+| Woote bi daaj na | *Deia moztu da* |
+| Nimero bu juubadi | *Okerreko zenbakia* |
+
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Baal ma, dégg nañu ko bu bon. Maa ngi ci asansër — dinaa la woo ci kanam!
+
+## Mesaas (gaur egungo bizitza)
+
+> ***Mezu bat bidali dizut** WhatsAppez.* — Yónnee naa la mesaas ci WhatsApp.
+>
+> ***Audioa entzun duzu**?* — Dégg nga odio bi?
+>
+> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Wuutee woo, bindal, ngir Yàlla: maa ngi ci ndaje.
+
+## Tontukat / wax bu bindu
+
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Nanga def! Léegi mënuma jël telefon bi. Bàyyil mesaas gannaaw siñaal bi, te dinaa la woo lu gëna gaaw. Jërejëf!
+
+*Lehenbailehen* = lu gëna gaaw. Baat bu yiw bu yokk niwoo bi ñu la gis, ñaari pooŋ. 😄

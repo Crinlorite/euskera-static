@@ -1,0 +1,210 @@
+---
+id: a2-aditzak-4
+unitId: a2-aditzak
+code: 04-ahalera-ezin
+unit: 03-aditzak-sakontzen
+level: a2
+order: 4
+title: Ahalera ak ezin — mën ak mënut
+estimatedMinutes: 13
+covers:
+- a2-ahalera
+- a2-ezin
+exercises:
+- id: ex-a2-ad4-mc1
+  type: multiple-choice
+  prompt: '"Etor zaitezke?" maanaam mooy…'
+  options:
+  - Ñëw nga?
+  - Mën nga ñëw?
+  - Ñëw nga woon?
+  - Dinga ñëw?
+  answer: 1
+  explanation: '*Zaitezke* mooy melo bu *zaitez* ci ahalera = "mën nga (jëf bu amul obje)". *Etor zaitezke* = mën nga ñëw?'
+- id: ex-a2-ad4-mc2
+  type: multiple-choice
+  prompt: '"Ezin dut joan" mooy…'
+  options:
+  - Demuma
+  - Mënuma dem
+  - Duma dem
+  - Demuma woon
+  answer: 1
+  explanation: '*Ezin* + jëf + jëf ju taxaw = mënut. *Ezin dut joan* = mënuma dem.'
+- id: ex-a2-ad4-fb1
+  type: fill-in-blank
+  prompt: Mën naa def lii = Hau egin ___ .
+  answers:
+  - dezaket
+  explanation: '*Dezaket* = "man, mën naa ko (NOR-NORK ahalera)".'
+- id: ex-a2-ad4-fc
+  type: flashcards
+  cards:
+  - eu: dezaket
+    es: mën naa ko [NOR-NORK]
+  - eu: dezakezu
+    es: mën nga ko
+  - eu: dezake
+    es: mën na ko
+  - eu: dezakegu
+    es: mën nanu ko
+  - eu: dezakete
+    es: mën nañu ko
+  - eu: naiteke
+    es: mën naa [NOR; dem, ñëw, nekk]
+  - eu: zaitezke
+    es: mën nga [NOR]
+  - eu: daiteke
+    es: mën na [NOR]
+  - eu: gaitezke
+    es: mën nanu [NOR]
+  - eu: daitezke
+    es: mën nañu [NOR]
+  - eu: ezin dut
+    es: mënuma ko [NOR-NORK]
+  - eu: ezin naiz
+    es: mënuma [NOR]
+  - eu: ahal duzu?
+    es: Mën nga? (anu bu ñàkkar)
+- id: ex-a2-ad4-mp
+  type: match-pairs
+  pairs:
+  - eu: Etor zaitezke
+    es: Mën nga ñëw?
+  - eu: Egin dezakezu
+    es: Mën nga ko def
+  - eu: Ezin dut etorri
+    es: Mënuma ñëw
+  - eu: Ezin nintzen joan
+    es: Mënuma woon dem
+  - eu: Ahal duzu lagundu?
+    es: Mën nga dimbali?
+  - eu: Ezin daiteke jakin
+    es: Mëneesul ko xam
+---
+
+Ngir wax "mën naa / mën na / mën nanu" ci euskera, am nga ñaari yoon: benn **bu yéeme** (ahalera ak jëf ju taxaw bu wuute) ak benn **bu ñàkkar** (*ahal* ak jëf ju taxaw bu njëkk). Ci A2, baax na nga xam ñaar yi.
+
+Ngir "mënut" itam, am na baat bu bopp: **ezin**.
+
+## Tànneef 1: anam bu ñàkkar — *ahal*
+
+Bi gëna yomb, te bi nga gëna dég:
+
+> **partizipioa + ahal + jëf ju taxaw (auxiliaire)**
+
+| Wolof | Euskera |
+|---|---|
+| Mën nga ñëw? | *Etorri **ahal zara**?* |
+| Mën naa dugg? | *Sartu **ahal naiz**?* |
+| Mën nga ma dimbali? | *Lagundu **ahal didazu**?* |
+| Mën nanu wax ak yow? | *Hitz egin **ahal dugu** zurekin?* |
+
+> Ci mbind walla ci anam bu gëna yéeme, **ahal izan** feeñ na: *etorri ahal izango da*, *jakin ahal izan dut*. Ci wax bu dund, *ahal* + jëf ju taxaw mën na dox.
+
+## Tànneef 2: ahalera bu "dëgg" — *dezaket / naiteke*
+
+Melo bu boole la, ci anam bu mën. Am na ñaari xët, bu jëf (verbe) bi am obje (objet) walla amul.
+
+### Jëf yu am obje (NOR-NORK): *dezaket*
+
+| Wuutu-tur (pronom) | Melo | Wolof |
+|---|---|---|
+| nik | **dezaket** | man, mën naa ko |
+| zuk | **dezakezu** | yow, mën nga ko |
+| hark | **dezake** | moom, mën na ko |
+| guk | **dezakegu** | nun, mën nanu ko |
+| zuek | **dezakezue** | yeen, mën ngeen ko |
+| haiek | **dezakete** | ñoom, mën nañu ko |
+
+> **partizipioa ñàkk muj + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
+
+### Jëf yu amul obje (NOR): *naiteke*
+
+| Wuutu-tur | Melo | Wolof |
+|---|---|---|
+| ni | **naiteke** | man, mën naa |
+| zu | **zaitezke** | yow, mën nga |
+| hura | **daiteke** | moom, mën na |
+| gu | **gaitezke** | nun, mën nanu |
+| zuek | **zaitezkete** | yeen, mën ngeen |
+| haiek | **daitezke** | ñoom, mën nañu |
+
+> *Etor naiteke?* — Mën naa ñëw?
+>
+> *Joan zaitezke?* — Mën nga dem?
+>
+> *Hori egia izan daiteke.* — Loolu mën na dëgg.
+
+## Kàddu bu boole
+
+| Xeet | Mbind | Misaal |
+|---|---|---|
+| Am obje | partisip (participe) (ñàkk muj bu faral) + *dezaket* ak yeneen | *Liburua **irakur dezakezu*** (mën nga jàng téere bi) |
+| Amul obje | partisip + *naiteke* ak yeneen | *Etor **zaitezke**?* (mën nga ñëw?) |
+
+> **Xët ci mbind:** ci ahalera, partisip bi "dogu" na ci yenn jëf: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. Muj bu -i daanu. Màndarga bu yéeme la.
+
+## *Ezin* — mënut
+
+Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
+
+> **ezin + partizipioa + jëf ju taxaw**
+
+| Wolof | Euskera |
+|---|---|
+| Mënuma ñëw | *Ezin **dut etorri*** (NOR-NORK) walla *Ezin **naiz etorri*** (NOR) |
+| Mënuma dem | *Ezin naiz joan* |
+| Mënoo def loolu | *Ezin duzu hori egin* |
+| Mënuma woon nelaw | *Ezin nuen lo egin* |
+| Mëneesul ko xam | *Ezin da jakin* |
+| Mënunu xaar | *Ezin dugu itxaron* |
+
+> *Ezin* topp sije (sujet) bi, te partisip + jëf ju taxaw topp ko. Bari na lu mu mën.
+
+## Ci pase: *nezakeen / nintekeen / ezin nuen*
+
+| Melo | Maanaa |
+|---|---|
+| **nezakeen** | man, mën naa ko woon (mën bu pase) |
+| **zezakeen** | moom, mën na ko woon |
+| **nintekeen** | man, mën naa woon (NOR pase) |
+| **ezin nintzen** | mënuma woon (NOR) |
+| **ezin nuen** | mënuma woon (NOR-NORK) |
+
+> *Atzo ezin nintzen joan, gaixorik nengoen.* — Démb mënuma woon dem, feebar laa woon.
+
+## Anam ak jëf ju taxaw: ñetti anam yu "mën nga ko def"
+
+1. **Bu ñàkkar:** *Egin ahal duzu.* — Bi gëna dëppoo ak wax.
+2. **Bu boole:** *Egin dezakezu.* — Gëna yéeme walla ci mbind.
+3. **Negasooŋ ak ezin:** *Ezin duzu egin.* — Ngir "mënoo ko def".
+
+Ñett yi di dëkkandoo. Ci A2, nga wax ñaar yi njëkk, te xam leen yépp.
+
+## *Ahal izan* ci yeneen jamono
+
+| Wolof | Euskera |
+|---|---|
+| Mën naa dem | *Joan ahal izan naiz* |
+| Dinaa mën a dem | *Joan ahal izango naiz* |
+| Mënuma | *Ezin izan dut* |
+
+## Misaal yu bés bu nekk
+
+- *Lagundu ahal didazu, mesedez?* — Mën nga ma dimbali, ngir Yàlla?
+- *Bihar ezin naiz etorri.* — Ëllëg mënuma ñëw.
+- *Hau uler dezaket.* — Mën naa dég lii.
+- *Ezin duzu hori egin.* — Mënoo def loolu.
+- *Goazen lasai, denbora dugu eta.* — Ayca ñu dem ci dal, ndax am nanu waxtu.
+- *Etxea bihar eros daiteke.* — Kër gi, mën nañu ko jënd ëllëg.
+
+## Waxtaan bu gàtt
+
+> *— Anboto, **etor zaitezke** bihar afaltzera?*
+>
+> *— Tira, **ezin dut**: lan asko daukat eta berandu arte ezin naiz mugitu. Baina hurrengo astean **etor naiteke**, eta zer ekar **dezaket**?*
+>
+> *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
+
+> **Kàddu ci njàng:** ci A2, li gëna jariñ mooy xam *ezin dut/naiz* ngir "mënuma" ak *ahal duzu?* ngir laaj. Melo yu boole (*dezaket, naiteke*) dinga leen di boole bu nga jàng. Unites B1 moo leen di xóot.

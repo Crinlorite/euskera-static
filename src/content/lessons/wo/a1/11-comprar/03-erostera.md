@@ -1,0 +1,117 @@
+---
+id: a1-shopping-3
+unitId: a1-shopping
+code: 03-erostera
+unit: 11-comprar
+level: a1
+order: 3
+title: Jënd (erostera)
+estimatedMinutes: 10
+covers:
+- shopping-dialogue
+- courtesy
+- common-verbs
+exercises:
+- id: ex-erostera-mc1
+  type: multiple-choice
+  prompt: Lan nga wax bu nga laaj yëf ci bitik, ci anam bu yaru?
+  options:
+  - Eskerrik asko!
+  - Jarriko al didazu kilo bat sagar, mesedez?
+  - Agur!
+  - Nor zara?
+  answer: 1
+  explanation: '"Jarriko al didazu… mesedez?" = "Ndax dinga ma teg…, ngir Yàlla?". Tëral bu yaru te bu bari.'
+- id: ex-erostera-mc2
+  type: multiple-choice
+  prompt: '"Hartuko dut" mooy…'
+  options:
+  - Dinna ko jël (damay ko jënd)
+  - Bëgguma ko
+  - Ndax am nga ko?
+  - Seer na
+  answer: 0
+  explanation: '*Hartuko dut* — futir bu *hartu* (jël). Dees na ko jëfandikoo ngir dëggal jënd bi.'
+- id: ex-erostera-fb1
+  type: fill-in-blank
+  prompt: 'Ngir laaj: "Ka mujj, ngir Yàlla?" → ___, mesedez?'
+  answers:
+  - Azkena
+  - azkena
+  explanation: '*Azkena, mesedez?* mooy kàddu bu kenn ngir xam kan mooy ka mujj ci fil.'
+- id: ex-erostera-fb2
+  type: fill-in-blank
+  prompt: 'Jaaykat bi: "Am na geneen?" ci euskera = "___?"'
+  answers:
+  - Besterik
+  - besterik
+  explanation: '*Besterik?* walla *Besterik nahi duzu?* — "am na geneen?" / "bëgg nga geneen?"'
+- id: ex-erostera-fc
+  type: flashcards
+  cards:
+  - eu: Azkena, mesedez?
+    es: Ka mujj, ngir Yàlla? (ci fil)
+  - eu: Zer nahi duzu?
+    es: Lan nga bëgg?
+  - eu: Jarriko al didazu...?
+    es: Ndax dinga ma teg...?
+  - eu: Hartuko dut
+    es: Dinna ko jël
+  - eu: Eman X mesedez
+    es: Jox ma X, ngir Yàlla
+  - eu: Besterik?
+    es: Am na geneen?
+  - eu: Ez, besterik ez
+    es: Déedéet, dara geneen
+  - eu: Tori!
+    es: Jëlal!
+  - eu: Eskerrik asko!
+    es: Jërejëf bu bare!
+  - eu: Zuri!
+    es: Yow itam! (tontu ci jërejëf)
+---
+
+Njàng bii dafay jàngal kàddu yi ñuy waxaat ci bitik. Ak ñent walla juróom kàddu, mën nga taxaw ci mbir bu ne.
+
+## Aada ju njëkk
+
+Ci bitik yu tuuti am na fil. Kàddu bu njëkk bu nga duggee mooy:
+
+- **Azkena, mesedez?** — Ka mujj, ngir Yàlla?
+
+Bu sa yoon àggee, dinañu la wax:
+
+- **Zer nahi duzu?** — Lan nga bëgg?
+- **Esan!** — Waxal!
+
+## Laaj li nga bëgg
+
+Ñetti yoon yu bari, jóge ci bu ñàkkar ba ci bu yaru:
+
+| Euskera | Wolof | Baat |
+|---|---|---|
+| **Eman kilo bat sagar, mesedez.** | Jox ma benn kilo pom, ngir Yàlla. | jub, dal |
+| **Jarriko al didazu kilo bat sagar?** | Ndax dinga ma teg benn kilo pom? | yaru (futir (futur) + yaru) |
+| **Hartuko dut kilo bat sagar.** | Dinna jël benn kilo pom. | dëggal tànneef |
+
+> *-Ko / -go* mooy marku futir: *jarri → jarriko*, *hartu → hartuko*. Dees na ko jëfandikoo lool ngir nooyal laaj.
+
+## Laaj yu jaaykat bi
+
+- **Nolakoa nahi duzu?** — Naka nga ko bëgg? (ban xeet / ban anam)
+- **Zenbat nahi duzu?** — Ñaata nga bëgg?
+- **Besterik?** / **Besterik nahi duzu?** — Am na geneen?
+- **Pentsatu duzu?** — Xalaat nga ko?
+
+Te ngir jeex:
+
+- **Ez, besterik ez. Eskerrik asko.** — Déedéet, dara geneen. Jërejëf bu bare.
+
+## Jeexal jënd bi
+
+- **Zenbat da dena?** — Ñaata la lépp?
+- **Tori!** — Jëlal! (bu ñuy jox xaalis)
+- **Eskerrik asko! Agur!** — Jërejëf! Ba beneen!
+- **Zuri! Agur!** — Yow itam! Ba beneen! (tontu bu jaaykat bi)
+
+> **Kàddu ci aada:** *Tori* ab baat bu gàtt la, bu ñuy jëfandikoo lool bu ñuy joxe yëf ci loxo: xaalis, saaku, caabi. Am na njariñ nga jàng ko léegi.

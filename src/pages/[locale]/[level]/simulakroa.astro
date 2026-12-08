@@ -60,6 +60,8 @@ const COPY: Partial<Record<LocaleCode, Copy>> = {
     lead: 'Изпит A1, <strong>всеки път различен</strong>: сглобява се на момента от банка със стотици въпроси със структурата на истински изпит — <strong>с entzumena</strong>: аудио с истински глас и две слушания, както в истинския ден. Направи го наведнъж, без речник — а накрая натисни <em>«Beste simulakro bat sortu»</em> и пада следващият.' },
   ary: { title: 'Simulakro sortzailea — امتحان A1 بلا نهاية', back: '← A1 · كاع الوحدات',
     lead: 'امتحان A1 <strong>مختالف كل مرة</strong>، كيتركب فاللحظة من بنك فيه مئات ديال الأسئلة بنفس الشكل ديال امتحان حقيقي — <strong>فيه entzumena</strong>: أوديو بصوت حقيقي وكتسمعو جوج مرات، بحال نهار الامتحان. دوزو مرة وحدة، بلا قاموس — وملي تسالي، كليكي على <em>«Beste simulakro bat sortu»</em> ويطلع ليك واحد آخر.' },
+  wo: { title: 'Simulakro sortzailea — egzame A1 bu jeexul', back: '← A1 · Unites yépp',
+    lead: 'Ab egzame A1 <strong>wu wuute saa su nekk</strong>, ñu ko tabax léegi ci ab dencukaay bu ay téeméeri laaj, ci melokaanu ab nattu bu dëgg — <strong>ak entzumena</strong>: audio ci baat bu dëgg ak ñaari déglu, ni bés bu dëgg. Def ko ci benn yoon, ñakk kos — te bu jeexee, bës <em>«Beste simulakro bat sortu»</em> te beneen dal.' },
 };
 const c = COPY[locale] ?? COPY.es!;
 const descripcion = ajusta(sinMarcado(c.lead), t(locale, 'site.tagline'), minimoDescripcion(locale));

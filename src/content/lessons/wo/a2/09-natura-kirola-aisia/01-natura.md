@@ -1,0 +1,144 @@
+---
+id: a2-natura-1
+unitId: a2-natura
+code: 01-natura
+unit: 09-natura-kirola-aisia
+level: a2
+order: 1
+title: Natura — tund, géej ak melosuuf
+estimatedMinutes: 12
+covers:
+- a2-nature-vocab
+exercises:
+- id: ex-a2-na1-mc1
+  type: multiple-choice
+  prompt: '"Gailurrera igo gara" maanaam mooy yéeg ngeen…'
+  options:
+  - Ci tren
+  - Ci kaw bu tund
+  - Ci asansër
+  - Ci garab
+  answer: 1
+  explanation: '*Gailurra* = kaw bu tund. *Gailurrera igo* = yéeg kaw gi — kàddu bu nataal bu war.'
+- id: ex-a2-na1-mc2
+  type: multiple-choice
+  prompt: Lan mooy "bidezidorra"?
+  options:
+  - Ab pon
+  - Ab otorut
+  - Yoon bu xat
+  - Ab dex
+  answer: 2
+  explanation: '*Bidezidorra* = yoon bu xat (bide + zidor, yoon bu xat). Foofa mendizale bu dëgg di dox.'
+- id: ex-a2-na1-fb1
+  type: fill-in-blank
+  prompt: Dex bi jaare na ci xur bi = ibaia ___ -tik pasatzen da. (harana)
+  answers:
+  - haran
+  explanation: '*Harana* = xur bi; ak -tik: haranetik. Ndimbal bi jox la baat bi; yow nga teg reen bi.'
+- id: ex-a2-na1-fb2
+  type: fill-in-blank
+  prompt: Wàcc nanu kaw bu tund = gailurretik ___ gara.
+  answers:
+  - jaitsi
+  explanation: '*Igo* (yéeg) ↔ *jaitsi* (wàcc), ñaar yu tund: gailurrera igo, gailurretik jaitsi.'
+- id: ex-a2-na1-fc
+  type: flashcards
+  cards:
+  - eu: mendia
+    es: tund bi
+  - eu: gailurra
+    es: kaw bu tund
+  - eu: basoa
+    es: gott bi
+  - eu: zuhaitza
+    es: garab bi
+  - eu: ibaia
+    es: dex bi
+  - eu: harana
+    es: xur bi
+  - eu: itsasoa
+    es: géej gi
+  - eu: hondartza
+    es: tefes gi
+  - eu: olatuak
+    es: duus yi
+  - eu: harkaitza
+    es: xeer bi
+  - eu: belarra
+    es: ñax mi
+  - eu: lorea
+    es: tóor-tóor bi
+  - eu: bidezidorra
+    es: yoon bu xat
+  - eu: paisaia
+    es: melosuuf bi
+- id: ex-a2-na1-mp
+  type: match-pairs
+  pairs:
+  - eu: mendira igo
+    es: yéeg ci tund
+  - eu: gailurrera iritsi
+    es: àgg kaw bu tund
+  - eu: basoan barrena ibili
+    es: dox ci gott
+  - eu: ibaian bainatu
+    es: sangu ci dex
+  - eu: itsasoari begira egon
+    es: taxaw di xool géej gi
+  - eu: argazkia atera
+    es: jël nataal bi
+---
+
+Unites bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak géej — te ci Euskal Herria du nataal bu teg: mooy plaan bu dibéer, diine bu laayik, ak mbir bu waxtaan bu jeexul.
+
+## Tund bi
+
+| Wolof | Euskera |
+|---|---|
+| Tund bi | *mendia* |
+| Kaw bu tund | *gailurra* |
+| Wetu tund | *magala* |
+| Gott bi | *basoa* |
+| Garab bi | *zuhaitza* |
+| Yoon bu xat | *bidezidorra* |
+| Xeer bi | *harkaitza* |
+| Xur bi | *harana* |
+
+> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Yoon bu xat jëm kaw, ci ñaari waxtu dinanu àgg kaw bu tund.
+>
+> *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Dox nanu ci biir gott te gisunu kenn. Jàmm.
+
+## Ndox mi
+
+| Wolof | Euskera |
+|---|---|
+| Dex bi | *ibaia* |
+| Baraas / ndox mu tëj | *urtegia* |
+| Ndox bu daanu | *ur-jauzia* |
+| Géej gi | *itsasoa* |
+| Tefes gi | *hondartza* |
+| Duus yi | *olatuak* |
+| Xeer bu géej | *labarra* |
+
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Noor bii dinanu sangu ci dex bi, ndax ci tefes nit yu bare lool a ngi. (*-egi* ak *eta* bu sabab, di liggéey.)
+
+## Melosuuf bi
+
+> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Fii, gis bu jaaxal a ngi: xur bi, gott bi, te sori fa géej gi.
+>
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ci lolli, gott bi am na melo yu rafet.
+>
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Garab boobu màgget na lool: lu ëpp téeméer at. (Konparatif (comparatif) yu unites 04.)
+
+## Waxtaan: plaan bu dibéer
+
+> *— Igandean **mendira joango gara**? Anbotora, adibidez.*
+>
+> *— Anboto? Hori **gogorra** da niretzat! **Zerbait errazagoa**, mesedez…*
+>
+> *— Ados: Urkiolara **igoko gara**, bidezidor lasai batetik. **Gailurrean** hamaiketakoa.*
+>
+> *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
+
+> **Kàddu:** *mendizaletasuna* (bëgg-bëgg bu tund) mooy melokaan bu dëgg: bés dëkk am na tundam bu boppam ak kawam ak buwat. Baat *hamaiketakoa* — añ bu fukk ak benn — mooy sabab bu dëgg bu ñu bare di yéeg. Bul ko wax bu kawe lool.

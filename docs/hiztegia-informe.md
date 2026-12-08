@@ -1,6 +1,6 @@
 # Hiztegia — informe de revision
 
-Generado por `scripts/extraer_hiztegia.mjs` el 2026-10-25. **Leer esto antes de publicar.**
+Generado por `scripts/extraer_hiztegia.mjs` el 2026-12-08. **Leer esto antes de publicar.**
 
 El extractor no inventa nada: toda palabra y todo ejemplo salen de un fichero
 del repo. Lo que no puede hacer es juzgar si una traduccion es *buena*. Aqui
@@ -31,6 +31,7 @@ esta lo que conviene mirar con ojos humanos.
 | hu | 1562 | 926 | 790 | 770 | 159 | 23 |
 | bg | 1562 | 926 | 790 | 770 | 151 | 23 |
 | ary | 1562 | 926 | 790 | 770 | 175 | 23 |
+| wo | 1562 | 926 | 790 | 770 | 144 | 23 |
 
 ## Traducciones DESCARTADAS por ser euskera (5)
 

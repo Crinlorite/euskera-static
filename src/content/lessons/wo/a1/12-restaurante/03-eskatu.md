@@ -1,0 +1,140 @@
+---
+id: a1-restaurant-3
+unitId: a1-restaurant
+code: 03-eskatu
+unit: 12-restaurante
+level: a1
+order: 3
+title: Laaj ñam (eskatu)
+estimatedMinutes: 10
+covers:
+- ordering-food
+- food-bar
+exercises:
+- id: ex-esk-mc1
+  type: multiple-choice
+  prompt: '"Ci plaat bu njëkk, dinaa jël salaad" dees na ko wax…'
+  options:
+  - Hasteko, entsalada hartuko dut
+  - Lehen entsalada da
+  - Entsalada bat hartzen
+  - Hasteko, entsaladarik
+  answer: 0
+  explanation: '*Hasteko* (ngir tambali) + *entsalada hartuko dut* (dinaa jël salaad). Dogu bu faral.'
+- id: ex-esk-mc2
+  type: multiple-choice
+  prompt: '"Ci man, jën" dees na ko wax…'
+  options:
+  - Niretzat, arraina
+  - Nire arraina
+  - Niri arraina
+  - Ni arraina dut
+  answer: 0
+  explanation: '*Niretzat* — "ci man" (ki ñuy jagleel). Kàddu bu yomb la bu ñuy laaj ci taabal bu ñu bokk.'
+- id: ex-esk-fb1
+  type: fill-in-blank
+  prompt: Ngir laaj "yow nag?" ci sa moroom = Eta ___?
+  answers:
+  - zuretzat
+  explanation: '*Zuretzat* — "ci yow" (zu, yow bu ñu faral a jëfandikoo).'
+- id: ex-esk-fb2
+  type: fill-in-blank
+  prompt: '"Ci plaat bu ñaareel, yàpp" = Bigarrenerako, ___'
+  answers:
+  - haragia
+  explanation: '*Bigarrenerako* — "ci plaat bu ñaareel". *Haragia* — yàpp.'
+- id: ex-esk-fc
+  type: flashcards
+  cards:
+  - eu: Zer nahi duzu?
+    es: Lan nga bëgg?
+  - eu: Zer hartuko duzu?
+    es: Lan ngay jël?
+  - eu: Hartuko dut...
+    es: Dinaa jël...
+  - eu: Niretzat...
+    es: Ci man...
+  - eu: Eta zuretzat?
+    es: Yow nag?
+  - eu: Hasteko...
+    es: Ngir tambali...
+  - eu: Bigarrenerako...
+    es: Ci plaat bu ñaareel...
+  - eu: Postrerako...
+    es: Ci deseer...
+  - eu: Edateko, ardo gorria
+    es: Ngir naan, sàngara su xonq
+  - eu: Nahiago dut...
+    es: Gënaa bëgg...
+  - eu: Ez dut nahi
+    es: Bëgguma
+  - eu: Ez zait gustatzen
+    es: Neexuma
+---
+
+Njàng bii boole na kàddu yi ngir laaj ci taabal: dogal lehen/bigarren/postrea, wax "ci man" ak wone li nga gëna bëgg.
+
+## Laaj bu serwëer bi
+
+Serwëer bi dina tambali ak benn ci yii:
+
+- **Zer nahi duzu(e)?** — Lan nga bëgg (ngeen)?
+- **Zer hartuko duzu(e)?** — Lan ngay jël (ngeen)?
+- **Pentsatu duzu(e)?** — Ndax xalaat nga ko (ngeen)?
+
+## Dogal laaj bi
+
+Ngir dogal li nga laaj, am na ñetti kàddu yu am solo:
+
+| Euskera | Wolof |
+|---|---|
+| *Hasteko...* | Ngir tambali... |
+| *Bigarrenerako...* | Ci plaat bu ñaareel... |
+| *Postrerako...* | Ci deseer... |
+| *Edateko...* | Ngir naan... |
+
+Misaal bu mat:
+
+> *Hasteko, entsalada nahi dut. Bigarrenerako, legatza. Postrerako, izozkia. Eta edateko, ardo zuria.*
+>
+> Ngir tambali, salaad. Ci plaat bu ñaareel, merluus. Ci deseer, glaas. Ak ngir naan, sàngara su weex.
+
+## Ñetti yoon ngir laaj
+
+| Dogu | Misaal | Kañ |
+|---|---|---|
+| **... hartuko dut** | *Legatza hartuko dut* | dinaa jël... |
+| **... nahi dut** | *Legatza nahi dut* | bëgg naa... |
+| **Niretzat...** | *Niretzat, legatza* | ci man... |
+
+`Niretzat` am na solo bu benn ki lekk di laaj ngir ñépp: "*Niretzat legatza, eta zuretzat?*" (Ci man, merluus, yow nag?).
+
+## Li nga gëna bëgg
+
+- **Nahiago dut...** — Gënaa bëgg...
+   - *Nahiago dut arraina haragia baino.* — Jën laa gëna bëgg yàpp.
+- **Ez dut ... nahi.** — Bëgguma...
+- **Ez zait gustatzen.** — Neexuma.
+- **... gustatzen zait.** — Neex na ma...
+
+## Waxtaan bu tuuti ci taabal
+
+> **Zerbitzaria:** *Egun on! Zer nahi duzue bazkaltzeko?*
+>
+> **Maialen:** *Nik, hasteko, arrain-zopa nahi dut.*
+>
+> **Egoitz:** *Eta nik entsalada epela.*
+>
+> **Z:** *Eta bigarrenerako?*
+>
+> **Egoitz:** *Bakailaoa saltsan.*
+>
+> **Maialen:** *Niretzat legatza, mesedez.*
+>
+> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+>
+> **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
+>
+> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+
+> **Kàddu ci aada:** ci restoraŋ yu tuuti, lu bare la benn ki lekk di laaj ngir mbootaay mi lépp (*Niretzat legatza eta beretzat haragia* — ci man merluus, ci moom yàpp). Loolu moo tax *niretzat / zuretzat / beretzat* ay baat yu am solo lool lañu, dale bés bu njëkk.

@@ -1,0 +1,14 @@
+id: a1-town
+code: 05-mi-pueblo
+level: a1
+title: Dëkk bi ak bérab yi
+order: 5
+description: Bérab yi ci dëkk bi, fu mu nekk ak kas (cas) NON, taxawaayu bérab ak am-am (ba al dago…?).
+estimatedMinutes: 55
+covers:
+- places-town
+- locative-non
+- spatial-positions
+- spatial-adverbs
+- existence-bada
+- egon-nor

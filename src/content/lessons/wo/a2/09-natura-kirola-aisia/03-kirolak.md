@@ -1,0 +1,157 @@
+---
+id: a2-natura-3
+unitId: a2-natura
+code: 03-kirolak
+unit: 09-natura-kirola-aisia
+level: a2
+order: 3
+title: Kirolak — sport, jóge fronton ba dex
+estimatedMinutes: 13
+covers:
+- a2-sports
+exercises:
+- id: ex-a2-na3-mc1
+  type: multiple-choice
+  prompt: '"Partida irabazi dugu!" — naka la deme?'
+  options:
+  - Ñàkk ngeen
+  - Yem ngeen
+  - Am ngeen
+  - Neenal nañu ko
+  answer: 2
+  explanation: '*Irabazi* = am; moroomam bu sax, *galdu* = ñàkk. Yem mooy *berdindu*.'
+- id: ex-a2-na3-mc2
+  type: multiple-choice
+  prompt: Ban sport la bu fronton?
+  options:
+  - Igeriketa
+  - Pilota
+  - Txirrindularitza
+  - Arrauna
+  answer: 1
+  explanation: '*Pilota* (pilota bu Bask) ci *frontoia* lañu ko fo. Yeneen yi: féey, sportu welo ak gaal bu tànk.'
+- id: ex-a2-na3-fb1
+  type: fill-in-blank
+  prompt: Damaa antreene ñaari yoon ci ayubés = astean bitan ___ egiten dut.
+  answers:
+  - entrenamendu
+  explanation: '*Entrenamendu egin* = antreene (itam *entrenatu*). *Astean bitan* = ñaari yoon ci ayubés.'
+- id: ex-a2-na3-fb2
+  type: fill-in-blank
+  prompt: Xam naa féey bu baax = nahiko ondo ___ dakit.
+  answers:
+  - igeri
+  explanation: '*Igeri egin* = féey; ak *jakin*: igeri dakit (xam naa féey). Ni *hitz egiten dakit* — xam-xam ak JAKIN.'
+- id: ex-a2-na3-fc
+  type: flashcards
+  cards:
+  - eu: kirola
+    es: sport bi
+  - eu: futbola
+    es: futbol bi
+  - eu: saskibaloia
+    es: basket bi
+  - eu: igeriketa
+    es: féey bi
+  - eu: txirrindularitza
+    es: sportu welo
+  - eu: korrika egin
+    es: daw
+  - eu: pilota
+    es: pilota bu Bask
+  - eu: arrauna
+    es: gaal bu tànk
+  - eu: mendi-ibilia
+    es: dox ci tund
+  - eu: taldea
+    es: ekip bi
+  - eu: partida
+    es: parti bi
+  - eu: irabazi
+    es: am
+  - eu: galdu
+    es: ñàkk
+  - eu: entrenatu
+    es: antreene
+- id: ex-a2-na3-mp
+  type: match-pairs
+  pairs:
+  - eu: frontoia
+    es: pilota
+  - eu: igerilekua
+    es: igeriketa
+  - eu: itsasoa
+    es: arrauna (traineras)
+  - eu: errepidea
+    es: txirrindularitza
+  - eu: zelaia
+    es: futbola
+  - eu: mendia
+    es: mendi-ibilia
+---
+
+Are bu ñaareel bu unites: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci Euskal Herria, loolu boole na sport yu doo gis fenn ci àdduna.
+
+## Sport yu yàgg
+
+| Wolof | Euskera |
+|---|---|
+| Sport bi | *kirola* |
+| Futbol bi | *futbola* |
+| Basket bi | *saskibaloia* |
+| Féey bi | *igeriketa* |
+| Sportu welo | *txirrindularitza* |
+| Daw | *korrika egin* |
+| Dox ci tund | *mendi-ibilia* |
+| Jimnas bi | *gimnasioa* |
+
+## Yi fi
+
+| Sport | Lan mooy |
+|---|---|
+| *pilota* | pilota bu Bask, ci *frontoia* |
+| *arrauna* | gaal bu tànk — *traineras* yi ak bàndera bu La Concha |
+| *herri kirolak* | sport bu dëkk: *aizkora* (jaas), *harri-jasotzea* (doj), *soka-tira* |
+
+> *Herriko frontoian **pilota partida** dago larunbatean.* — Gaawu, parti pilota am na ci fronton bu dëkk.
+>
+> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — Ci septàmbar danuy seetaan regat yi: xëcc trainera bu sunu dëkk!
+
+## Jëf yi: def
+
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Damaa def sport: ñaari yoon ci ayubés damaa antreene te dibéer damaa daw.
+>
+> ***Igeri badakizu**?* — Xam nga féey? (xam-xam ak *jakin*: *igeri dakit*, *dantzan dakit*…)
+>
+> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — Bu ndaw, faral naa fo futbol; léegi seetaan rekk.
+
+## Parti bi
+
+| Wolof | Euskera |
+|---|---|
+| Ekip bi | *taldea* |
+| Parti bi | *partida* |
+| Am / ñàkk / yem | *irabazi / galdu / berdindu* |
+| Resilta bi | *emaitza* |
+| Duggal gol | *gola sartu* |
+| Tàkk bi | *zelaia* |
+
+> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+>
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+>
+> *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
+>
+> *— Bai, igandean. **Zelaira joango gara**? Sarrera nire kontu!*
+
+## Waxtaan: bindu ci mbir
+
+> *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
+>
+> *— **Zergatik ez zara** herriko igerilekura **apuntatzen**? Goizeko ordutegia oso ona da.*
+>
+> *— Ez dakit ba… **igeri badakit**, baina gaizki.*
+>
+> *— Horretarako dira ikastaroak! Ni **astean bitan** joaten naiz. **Elkarrekin joango gara**?*
+>
+> *— Beno, ados. Baina gero **hamaiketakoa** ere elkarrekin, e?* 😄

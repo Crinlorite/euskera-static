@@ -1,0 +1,141 @@
+---
+id: a1-recent-past-1
+unitId: a1-recent-past
+code: 01-zer-egin-duzu-intro
+unit: 08-pasado-reciente
+level: a1
+order: 1
+title: Lan nga def téy? — pase bu jege
+estimatedMinutes: 10
+covers:
+- participle-form
+- recent-past-dut
+- recent-past-naiz
+exercises:
+- id: ex-01-zedi-mc1
+  type: multiple-choice
+  prompt: '"Zer egin duzu gaur?" maanaam mooy…'
+  options:
+  - Lan ngay def bés bu ne?
+  - Lan nga def téy?
+  - Lan ngay def ëllëg?
+  - Ban waxtu la?
+  answer: 1
+  explanation: '"Egin" mooy partisip bu "def"; "duzu" mooy anam bu ukan ngir "yow". Boole = "def nga".'
+- id: ex-01-zedi-mc2
+  type: multiple-choice
+  prompt: 'Konparatif: "egunero gosaltzen dut" ak "gaur gosaldu dut". Lan mooy wuute gi?'
+  options:
+  - Bu njëkk prezan la, bu ñaareel futir la
+  - Bu njëkk lu doon la (damay ndékki bés bu ne), bu ñaareel pase bu jege la (ndékki naa téy)
+  - Bu ñaareel baaxul
+  - Ñaar yi benn maanaa lañu
+  answer: 1
+  explanation: 'Lii mooy mbóot bi: partisip + jëf ju taxaw ñakk -tzen mooy pase bu jege. Ak -tzen, lu doon la.'
+- id: ex-01-zedi-fb1
+  type: fill-in-blank
+  prompt: Lekk naa = jan ___ (jëf ju taxaw bu "man + obje").
+  answers:
+  - dut
+  explanation: '"Jan" (lekk) jëf bu am obje la: ànd na ak ukan. "Man" → *dut*. Njariñ: *jan dut* (lekk naa).'
+- id: ex-01-zedi-fb2
+  type: fill-in-blank
+  prompt: Dem naa = joan ___ (jëf ju taxaw bu "man" amul obje).
+  answers:
+  - naiz
+  explanation: '"Joan" (dem) jëf bu amul obje la: ànd na ak izan. "Man" → *naiz*. Njariñ: *joan naiz* (dem naa).'
+- id: ex-01-zedi-fc
+  type: flashcards
+  cards:
+  - eu: Zer egin duzu gaur?
+    es: Lan nga def téy?
+  - eu: Zer egin du Mikelek?
+    es: Lan la Mikel def?
+  - eu: Zer egin duzue gaur?
+    es: Lan ngeen def téy?
+  - eu: gaur
+    es: téy
+  - eu: gaur goizean
+    es: téy ci suba
+  - eu: gaur arratsaldean
+    es: téy ci ngoon
+  - eu: partizipioa
+    es: 'partisip (anu jëf bi: jan, edan, joan, ikusi)'
+  - eu: jan dut
+    es: lekk naa
+  - eu: joan naiz
+    es: dem naa
+  - eu: ikusi dut
+    es: gis naa
+  - eu: etorri naiz
+    es: ñëw naa
+  - eu: gosaldu dut
+    es: ndékki naa
+  - eu: esnatu naiz
+    es: yewwu naa
+---
+
+Ci euskera, ngir nettali li nga def bu yàggul — rawatina téy — dees na jëfandikoo **orainaldi burutua** (ci baat yi "prezan (présent) bu mat"). Ni *lekk naa / dem naa* ci wolof. Lii lañuy wax **pase bu jege (passé récent)**.
+
+## Kàddu gi yomb na lool
+
+> **Partizipioa + jëf ju taxaw (auxiliaire) (izan walla ukan)**
+
+Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unites bi jiitu, li rekk soppiku mooy jëf bi dem **ñakk -tzen / -ten**:
+
+| Anam lu doon | Pase bu jege | Wolof |
+|---|---|---|
+| *gosaltzen dut* | **gosaldu dut** | damay ndékki → ndékki naa |
+| *jaten dut* | **jan dut** | damay lekk → lekk naa |
+| *joaten naiz* | **joan naiz** | damay dem → dem naa |
+| *etortzen naiz* | **etorri naiz** | damay ñëw → ñëw naa |
+| *ikusten dut* | **ikusi dut** | damay gis → gis naa |
+
+> **Ni wuute gi ci wolof** ci diggante lu doon ak pase bu jege:
+>
+> - *Egunero euskaltegira **joaten naiz**.* — Bés bu ne damay dem euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* — Téy ci suba dem naa euskaltegi.
+
+## Laaj bi gëna dëppoo
+
+> *— **Zer egin duzu gaur?*** — Lan nga def téy?
+>
+> *— Lan egin dut, eta gero zinera joan naiz.* — Liggéey naa, te gannaaw dem naa sinemaa.
+
+Xoolal ñaari anam yi: **lan egin dut** (ak *dut* ndax "liggéey" am na obje ci euskera) ak **joan naiz** (ak *naiz* ndax "dem" amul obje).
+
+## Ñaari jëf yu taxaw — seetati bu gaaw
+
+### Ak izan (NOR) — naiz / zara / da / gara / zarete / dira
+
+| Wuutu-tur (pronom) | Jëf ju taxaw | Misaal |
+|---|---|---|
+| ni (man) | naiz | *joan **naiz*** (dem naa) |
+| zu (yow) | zara | *etorri **zara*** (ñëw nga) |
+| hura (moom) | da | *esnatu **da*** (yewwu na) |
+| gu (nun) | gara | *joan **gara*** (dem nanu) |
+| zuek (yeen) | zarete | *etorri **zarete*** (ñëw ngeen) |
+| haiek (ñoom) | dira | *joan **dira*** (dem nañu) |
+
+### Ak ukan (NOR-NORK) — dut / duzu / du / dugu / duzue / dute
+
+| Wuutu-tur | Jëf ju taxaw | Misaal |
+|---|---|---|
+| nik (man) | dut | *jan **dut*** (lekk naa) |
+| zuk (yow) | duzu | *ikusi **duzu*** (gis nga) |
+| hark (moom) | du | *erosi **du*** (jënd na) |
+| guk (nun) | dugu | *egin **dugu*** (def nanu) |
+| zuek (yeen) | duzue | *jan **duzue*** (lekk ngeen) |
+| haiek (ñoom) | dute | *ikusi **dute*** (gis nañu) |
+
+## Waxtaan bu gàtt
+
+> *— Kaixo Maialen! Zer moduz?*
+>
+> *— Ondo. Eta zu? **Zer egin duzu gaur?***
+>
+> *— Lan egin dut goizean, eta arratsaldean lagun batekin kafea hartu dut.*
+>
+> *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
+
+> **Njël:** mbóot mi mooy xam ban jëf ju taxaw jëf bu ne jëfandikoo (dinañu ko gis ci ñaari njàng yi ci topp) te denc partisip (participe) bi ñakk marku lu doon *-tzen/-ten*.

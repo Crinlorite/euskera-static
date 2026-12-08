@@ -1,0 +1,14 @@
+id: a1-people
+code: 10-mi-gente
+level: a1
+title: Dëkkandoo yi ak jokkoo yi
+order: 10
+description: 'Wax sa dëkkandoo yi: jokkoo, métiye ak defiin yu ñeneen.'
+estimatedMinutes: 55
+covers:
+- social-relations
+- professions
+- professions-extended
+- third-person-introductions
+- daily-routine-third-person
+- possessives

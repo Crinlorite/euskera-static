@@ -1,0 +1,13 @@
+id: a2-kontatzen
+code: 10-kontatzen-eta-lotzen
+level: a2
+title: Kontatzen eta lotzen — nettali, jokkoo ak seetati
+order: 10
+description: Taarixu dundu, laaj yu indirect (indirecte), kàddu yu waxtu (temporel) ak yu yéene (finalité), ak seetati bu boole bu niwoo bi.
+estimatedMinutes: 65
+covers:
+- a2-biography
+- a2-indirect-questions
+- a2-time-clauses
+- a2-purpose-clauses
+- a2-exam-review
