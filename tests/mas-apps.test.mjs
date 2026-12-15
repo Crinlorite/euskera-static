@@ -47,17 +47,15 @@ test('cada dispositivo recibe SU tienda y ninguna otra', () => {
 test('en Android: tienda si la app es publica, guia de la beta si esta en prueba cerrada', () => {
   assert.ok(enlaceDe(aulixa, 'android').includes('id=com.crintechstudios.brainykidsacademy'));
   assert.ok(!esBetaEnAndroid(aulixa));
-  // Aprenza no tiene ficha publica (404): jamas se enlaza la tienda, sino la guia.
-  assert.ok(esBetaEnAndroid(aprenza));
-  // La guia vive en la web de Aprenza (oct-2026); la ruta vieja de aqui redirige.
-  for (const l of ['es', 'ca', 'gl', 'ast', 'an', 'oc']) {
-    assert.equal(enlaceDe(aprenza, 'android', { locale: l }), 'https://aprenza.app/beta');
-  }
-  assert.ok(!/store\/apps\/details/.test(enlaceDe(aprenza, 'android', { locale: 'es' })));
-  // La guia de la beta es cosa de Android: en iPhone y en ordenador no se usa.
+  // Aprenza esta en produccion en Play desde el 16-nov-2026: su ficha, sin beta.
+  assert.ok(!esBetaEnAndroid(aprenza));
+  assert.equal(enlaceDe(aprenza, 'android'), 'https://play.google.com/store/apps/details?id=com.crintechstudios.aprenza');
   assert.ok(enlaceDe(aprenza, 'ios', { locale: 'es' }).startsWith('https://apps.apple.com/'));
   assert.equal(enlaceDe(aprenza, 'otro', { locale: 'es' }), 'https://aprenza.app/');
-  assert.equal(aprenza.playBeta.prueba, 'https://play.google.com/apps/testing/com.crintechstudios.aprenza');
+  // Una app en prueba cerrada sigue yendo a su guia, nunca a la tienda.
+  const cerrada = { ...aprenza, play: null, playBeta: { paquete: 'x', grupo: 'g', prueba: 'p', guia: 'https://aprenza.app/beta' } };
+  assert.ok(esBetaEnAndroid(cerrada));
+  assert.equal(enlaceDe(cerrada, 'android', { locale: 'es' }), 'https://aprenza.app/beta');
 });
 
 test('cada idioma va a SU tienda: pais en la App Store, idioma de ficha en Google Play', () => {
@@ -108,13 +106,28 @@ test('la privacidad avisa de los destinos nuevos sin nombrar tiendas, solo donde
 
 test('que app sale en cada idioma', () => {
   const ids = (l) => appsDe(l).map((a) => a.id);
-  // Lenguas de España: las dos (las apps están en castellano).
-  for (const l of ['es', 'ca', 'gl', 'ast', 'an', 'oc']) assert.deepEqual(ids(l), ['aulixa', 'aprenza'], l);
-  // En el resto, solo Aulixa: Aprenza es de la ESO y solo en castellano.
+  // Lenguas de España: las tres (las apps están en castellano).
+  for (const l of ['es', 'ca', 'gl', 'ast', 'an', 'oc']) assert.deepEqual(ids(l), ['aulixa', 'aprenza', 'opozia'], l);
+  // En el resto, solo Aulixa: Aprenza es de la ESO y Opozia, de una oposición
+  // del Estado; las dos, solo en castellano.
   for (const l of ['en', 'ro', 'zh-Hans', 'ar', 'fr', 'de', 'it', 'pt-BR', 'ru', 'pl', 'ja', 'ko', 'hu', 'bg', 'ary', 'wo']) {
     assert.deepEqual(ids(l), ['aulixa'], l);
   }
   assert.equal(LOCALES_ACTIVOS.length, 22);
+});
+
+test('Opozia: tienda del aparato, publicada en las dos', () => {
+  const opozia = APPS.find((a) => a.id === 'opozia');
+  assert.equal(enlaceDe(opozia, 'ios', { pais: 'es' }), 'https://apps.apple.com/es/app/id6821297355');
+  assert.equal(enlaceDe(opozia, 'android'), 'https://play.google.com/store/apps/details?id=com.crintechstudios.opozia');
+  assert.equal(enlaceDe(opozia, 'otro'), 'https://opozia.app/');
+  assert.ok(!esBetaEnAndroid(opozia));
+});
+
+test('el aviso de privacidad no ata el bloque al inicio (también sale en Progreso)', () => {
+  for (const [l, t] of Object.entries(AVISO_PRIVACIDAD)) {
+    assert.ok(!/inicio|inici\b|entamu|acuèlh|home page|pagina de pornire|首页|الصفحة الرئيسية|accueil|Startseite|pagina iniziale|página inicial|главной|stronie głównej|ホーム|홈|kezdőlap|началната|njël/.test(t), l);
+  }
 });
 
 test('donde Aulixa no esta en el idioma del lector, la tarjeta lo dice', () => {

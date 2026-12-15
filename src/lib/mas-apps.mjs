@@ -1,5 +1,5 @@
 /**
- * «Más apps de Crintech»: el bloque del inicio que presenta las otras apps del
+ * «Más apps de Crintech»: el bloque del inicio (y del final de Progreso) que presenta las otras apps del
  * estudio (decisión de Crinlorite, 5-oct-2026, «opción A»).
  *
  * REGLA: nunca se nombra ni se enlaza una tienda que no sea la del dispositivo.
@@ -36,19 +36,27 @@ export const APPS = [
     icono: '/apps/aprenza.png',
     web: 'https://aprenza.app/',
     appStore: 'id6786163224',
-    // En Google Play está en prueba CERRADA (5-oct-2026): la ficha pública da
-    // 404 y no se puede enlazar. En Android la tarjeta lleva a la guía para
-    // apuntarse, que vive en la web de Aprenza desde oct-2026 (antes era
-    // /app/aprenza-beta/<idioma>/ aquí; esa ruta redirige, ver public/_redirects).
-    // El día que pase a producción: poner aquí el paquete y quitar `playBeta`.
-    play: null,
-    playBeta: {
-      paquete: 'com.crintechstudios.aprenza',
-      grupo: 'https://groups.google.com/g/crintechstudios',
-      prueba: 'https://play.google.com/apps/testing/com.crintechstudios.aprenza',
-      guia: 'https://aprenza.app/beta',
-    },
+    // En Google Play estuvo en prueba cerrada (oct-2026) y la tarjeta llevaba a
+    // la guía para apuntarse; está en producción desde el 16-nov-2026 y ya
+    // enlaza su ficha. La ruta vieja /app/aprenza-beta/ sigue redirigiendo a la
+    // guía (public/_redirects). `playBeta` se queda para la próxima app que
+    // salga en prueba cerrada.
+    play: 'com.crintechstudios.aprenza',
     // Solo en castellano y solo tiene sentido en España: es de la ESO.
+    locales: ['es', 'ca', 'gl', 'ast', 'an', 'oc'],
+  },
+  {
+    id: 'opozia',
+    nombre: 'Opozia',
+    icono: '/apps/opozia.png',
+    web: 'https://opozia.app/',
+    // Publicada en las dos tiendas: App Store (1.0, nov-2026) y Google Play
+    // (producción desde el 16-nov-2026). Añadida por decisión de Crinlorite el
+    // 15-dic-2026 (opción A: inicio y Progreso).
+    appStore: 'id6821297355',
+    play: 'com.crintechstudios.opozia',
+    // Oposición de la Administración del Estado (España) y app solo en
+    // castellano: como Aprenza, solo en los idiomas de España.
     locales: ['es', 'ca', 'gl', 'ast', 'an', 'oc'],
   },
 ];
@@ -64,17 +72,17 @@ export const APPS = [
  */
 export const TEXTOS = {
   es: { antetitulo: 'Del mismo estudio', antes: 'Más apps de', despues: '', entradilla: 'Hechas con el mismo cuidado, para repasar en casa.',
-    apps: { aulixa: 'Repaso de Primaria', aprenza: 'Estudio y exámenes de la ESO' } },
+    apps: { aulixa: 'Repaso de Primaria', aprenza: 'Estudio y exámenes de la ESO', opozia: 'Test de Auxiliar Administrativo del Estado' } },
   ca: { antetitulo: 'Del mateix estudi', antes: 'Més apps de', despues: '', entradilla: 'Fetes amb la mateixa cura, per repassar a casa.',
-    apps: { aulixa: 'Repàs de Primària', aprenza: 'Estudi i exàmens de l’ESO' } },
+    apps: { aulixa: 'Repàs de Primària', aprenza: 'Estudi i exàmens de l’ESO', opozia: 'Test d’Auxiliar Administratiu de l’Estat' } },
   gl: { antetitulo: 'Do mesmo estudio', antes: 'Máis apps de', despues: '', entradilla: 'Feitas co mesmo coidado, para repasar na casa.',
-    apps: { aulixa: 'Repaso de Primaria', aprenza: 'Estudo e exames da ESO' } },
+    apps: { aulixa: 'Repaso de Primaria', aprenza: 'Estudo e exames da ESO', opozia: 'Test de Auxiliar Administrativo do Estado' } },
   ast: { antetitulo: 'Del mesmu estudiu', antes: 'Más apps de', despues: '', entradilla: 'Feches col mesmu procuru, pa repasar en casa.',
-    apps: { aulixa: 'Repasu de Primaria', aprenza: 'Estudiu y exámenes de la ESO' } },
+    apps: { aulixa: 'Repasu de Primaria', aprenza: 'Estudiu y exámenes de la ESO', opozia: 'Test d’Auxiliar Alministrativu del Estáu' } },
   an: { antetitulo: 'D’o mesmo estudio', antes: 'Más apps de', despues: '', entradilla: 'Feitas con o mesmo ficacio, ta repasar en casa.',
-    apps: { aulixa: 'Repaso de Primaria', aprenza: 'Estudio y examens d’a ESO' } },
+    apps: { aulixa: 'Repaso de Primaria', aprenza: 'Estudio y examens d’a ESO', opozia: 'Test d’Auxiliar Administrativo de l’Estau' } },
   oc: { antetitulo: 'Del meteis estudi', antes: 'Mai d’apps de', despues: '', entradilla: 'Fachas amb lo meteis suenh, per repassar a l’ostal.',
-    apps: { aulixa: 'Repàs de Primària', aprenza: 'Estudi e examens de l’ESO' } },
+    apps: { aulixa: 'Repàs de Primària', aprenza: 'Estudi e examens de l’ESO', opozia: 'Tèst d’Auxiliar Administratiu de l’Estat' } },
   en: { antetitulo: 'From the same studio', antes: 'More apps by', despues: '', entradilla: 'Made with the same care, for practising at home.',
     apps: { aulixa: 'Elementary school quiz' } },
   ro: { antetitulo: 'De la același studio', antes: 'Mai multe aplicații de la', despues: '', entradilla: 'Făcute cu aceeași grijă, pentru recapitulat acasă.',
@@ -187,28 +195,28 @@ export const esBetaEnAndroid = (app) => !app.play && !!app.playBeta;
  * nombra ninguna tienda: esa página también se ve dentro de las apps.
  */
 export const AVISO_PRIVACIDAD = {
-  es: '<strong>La tienda de aplicaciones de tu dispositivo, o la web de la app</strong>, únicamente si pulsas una de las tarjetas de «Más apps de Crintech» del inicio. Kaixo no registra ese toque ni añade ningún identificador al enlace.',
-  ca: '<strong>La botiga d’aplicacions del teu dispositiu, o el web de l’app</strong>, únicament si prems una de les targetes de «Més apps de Crintech» de l’inici. Kaixo no registra aquest toc ni afegeix cap identificador a l’enllaç.',
-  gl: '<strong>A tenda de aplicacións do teu dispositivo, ou a web da app</strong>, unicamente se premes unha das tarxetas de «Máis apps de Crintech» do inicio. Kaixo non rexistra ese toque nin engade ningún identificador á ligazón.',
-  ast: '<strong>La tienda d’aplicaciones del to preséu, o la web de l’app</strong>, namái si calques una de les tarxetes de «Más apps de Crintech» del entamu. Kaixo nun rexistra esi toque nin amiesta dengún identificador al enllaz.',
-  an: '<strong>A botiga d’aplicacions d’o tuyo dispositivo, u a web de l’app</strong>, nomás si pretas una d’as tarchetas de «Más apps de Crintech» de l’inicio. Kaixo no rechistra ixe toque ni adhibe garra identificador a l’enlaz.',
-  oc: '<strong>La botiga d’aplicacions de ton aparelh, o lo site de l’app</strong>, solament se tòcas una de las cartas de «Mai d’apps de Crintech» de l’acuèlh. Kaixo enregistra pas aquel tòc ni apond pas cap d’identificant al ligam.',
-  en: '<strong>Your device’s app store, or the app’s website</strong>, only if you tap one of the “More apps by Crintech” cards on the home page. Kaixo does not record that tap or add any identifier to the link.',
-  ro: '<strong>Magazinul de aplicații al dispozitivului tău sau site-ul aplicației</strong>, numai dacă atingi unul dintre cardurile „Mai multe aplicații de la Crintech” de pe pagina de pornire. Kaixo nu înregistrează acea atingere și nu adaugă niciun identificator la link.',
-  'zh-Hans': '<strong>你设备上的应用商店，或该应用的网站</strong>：仅当你点击首页“更多来自 Crintech 的应用”中的卡片时。Kaixo 不会记录这次点击，也不会在链接中添加任何标识符。',
-  ar: '<strong>متجر التطبيقات على جهازك، أو موقع التطبيق</strong>، فقط إذا ضغطت على إحدى بطاقات «تطبيقات أخرى من Crintech» في الصفحة الرئيسية. لا يسجّل Kaixo هذه الضغطة ولا يضيف أي معرّف إلى الرابط.',
-  fr: '<strong>La boutique d’applications de votre appareil, ou le site de l’app</strong>, uniquement si vous touchez l’une des cartes « D’autres apps de Crintech » de l’accueil. Kaixo n’enregistre pas ce geste et n’ajoute aucun identifiant au lien.',
-  de: '<strong>Der App-Shop deines Geräts oder die Website der App</strong>, nur wenn du auf der Startseite auf eine der Karten „Weitere Apps von Crintech“ tippst. Kaixo zeichnet dieses Antippen nicht auf und fügt dem Link keine Kennung hinzu.',
-  it: '<strong>Il negozio di app del tuo dispositivo, o il sito dell’app</strong>, solo se tocchi una delle schede «Altre app di Crintech» nella pagina iniziale. Kaixo non registra quel tocco né aggiunge alcun identificatore al link.',
-  'pt-BR': '<strong>A loja de aplicativos do seu dispositivo, ou o site do app</strong>, somente se você tocar em um dos cartões “Mais apps da Crintech” na página inicial. O Kaixo não registra esse toque nem adiciona nenhum identificador ao link.',
-  ru: '<strong>Магазин приложений вашего устройства или сайт приложения</strong> — только если вы нажмёте одну из карточек «Другие приложения от Crintech» на главной странице. Kaixo не записывает это нажатие и не добавляет в ссылку никаких идентификаторов.',
-  pl: '<strong>Sklep z aplikacjami na Twoim urządzeniu lub strona aplikacji</strong> — tylko jeśli dotkniesz jednej z kart „Więcej aplikacji od Crintech” na stronie głównej. Kaixo nie zapisuje tego dotknięcia ani nie dodaje do linku żadnego identyfikatora.',
-  ja: '<strong>お使いの端末のアプリストア、またはアプリのウェブサイト</strong>：ホームの「Crintechのほかのアプリ」のカードをタップした場合のみ。Kaixo はそのタップを記録せず、リンクに識別子を付けることもありません。',
-  ko: '<strong>기기의 앱 스토어 또는 앱 웹사이트</strong>: 홈의 「Crintech의 다른 앱」 카드를 누른 경우에만 해당합니다. Kaixo는 그 터치를 기록하지 않으며 링크에 어떤 식별자도 추가하지 않습니다.',
-  hu: '<strong>Az eszközöd alkalmazásboltja vagy az app weboldala</strong>, de csak akkor, ha a kezdőlapon megérinted „A Crintech további appjai” blokk valamelyik kártyáját. A Kaixo nem rögzíti ezt az érintést, és semmilyen azonosítót nem fűz a hivatkozáshoz.',
-  bg: '<strong>Магазинът за приложения на устройството ти или сайтът на приложението</strong> — само ако докоснеш някоя от картите „Още приложения от Crintech“ на началната страница. Kaixo не записва това докосване и не добавя никакъв идентификатор към връзката.',
-  ary: '<strong>متجر التطبيقات ديال الجهاز ديالك، ولا الموقع ديال التطبيق</strong>، غير إلا كليكيتي على وحدة من البطاقات ديال «تطبيقات أخرى من Crintech» فالصفحة الرئيسية. Kaixo ما كيسجلش هاد الكليك وما كيزيد حتى معرّف للرابط.',
-  wo: '<strong>Bitiku aplikasooŋ bu sa aparey, walla web bu aplikasooŋ bi</strong>, rekk su bësee benn kartu «Yeneen aplikasooŋ yu Crintech» ci njël bi. Kaixo du denc bës boobu te du yokk ab tur ci lëkk bi.',
+  es: '<strong>La tienda de aplicaciones de tu dispositivo, o la web de la app</strong>, únicamente si pulsas una de las tarjetas de «Más apps de Crintech». Kaixo no registra ese toque ni añade ningún identificador al enlace.',
+  ca: '<strong>La botiga d’aplicacions del teu dispositiu, o el web de l’app</strong>, únicament si prems una de les targetes de «Més apps de Crintech». Kaixo no registra aquest toc ni afegeix cap identificador a l’enllaç.',
+  gl: '<strong>A tenda de aplicacións do teu dispositivo, ou a web da app</strong>, unicamente se premes unha das tarxetas de «Máis apps de Crintech». Kaixo non rexistra ese toque nin engade ningún identificador á ligazón.',
+  ast: '<strong>La tienda d’aplicaciones del to preséu, o la web de l’app</strong>, namái si calques una de les tarxetes de «Más apps de Crintech». Kaixo nun rexistra esi toque nin amiesta dengún identificador al enllaz.',
+  an: '<strong>A botiga d’aplicacions d’o tuyo dispositivo, u a web de l’app</strong>, nomás si pretas una d’as tarchetas de «Más apps de Crintech». Kaixo no rechistra ixe toque ni adhibe garra identificador a l’enlaz.',
+  oc: '<strong>La botiga d’aplicacions de ton aparelh, o lo site de l’app</strong>, solament se tòcas una de las cartas de «Mai d’apps de Crintech». Kaixo enregistra pas aquel tòc ni apond pas cap d’identificant al ligam.',
+  en: '<strong>Your device’s app store, or the app’s website</strong>, only if you tap one of the “More apps by Crintech” cards. Kaixo does not record that tap or add any identifier to the link.',
+  ro: '<strong>Magazinul de aplicații al dispozitivului tău sau site-ul aplicației</strong>, numai dacă atingi unul dintre cardurile „Mai multe aplicații de la Crintech”. Kaixo nu înregistrează acea atingere și nu adaugă niciun identificator la link.',
+  'zh-Hans': '<strong>你设备上的应用商店，或该应用的网站</strong>：仅当你点击“更多来自 Crintech 的应用”中的卡片时。Kaixo 不会记录这次点击，也不会在链接中添加任何标识符。',
+  ar: '<strong>متجر التطبيقات على جهازك، أو موقع التطبيق</strong>، فقط إذا ضغطت على إحدى بطاقات «تطبيقات أخرى من Crintech». لا يسجّل Kaixo هذه الضغطة ولا يضيف أي معرّف إلى الرابط.',
+  fr: '<strong>La boutique d’applications de votre appareil, ou le site de l’app</strong>, uniquement si vous touchez l’une des cartes « D’autres apps de Crintech ». Kaixo n’enregistre pas ce geste et n’ajoute aucun identifiant au lien.',
+  de: '<strong>Der App-Shop deines Geräts oder die Website der App</strong>, nur wenn du auf eine der Karten „Weitere Apps von Crintech“ tippst. Kaixo zeichnet dieses Antippen nicht auf und fügt dem Link keine Kennung hinzu.',
+  it: '<strong>Il negozio di app del tuo dispositivo, o il sito dell’app</strong>, solo se tocchi una delle schede «Altre app di Crintech». Kaixo non registra quel tocco né aggiunge alcun identificatore al link.',
+  'pt-BR': '<strong>A loja de aplicativos do seu dispositivo, ou o site do app</strong>, somente se você tocar em um dos cartões “Mais apps da Crintech”. O Kaixo não registra esse toque nem adiciona nenhum identificador ao link.',
+  ru: '<strong>Магазин приложений вашего устройства или сайт приложения</strong> — только если вы нажмёте одну из карточек «Другие приложения от Crintech». Kaixo не записывает это нажатие и не добавляет в ссылку никаких идентификаторов.',
+  pl: '<strong>Sklep z aplikacjami na Twoim urządzeniu lub strona aplikacji</strong> — tylko jeśli dotkniesz jednej z kart „Więcej aplikacji od Crintech”. Kaixo nie zapisuje tego dotknięcia ani nie dodaje do linku żadnego identyfikatora.',
+  ja: '<strong>お使いの端末のアプリストア、またはアプリのウェブサイト</strong>：「Crintechのほかのアプリ」のカードをタップした場合のみ。Kaixo はそのタップを記録せず、リンクに識別子を付けることもありません。',
+  ko: '<strong>기기의 앱 스토어 또는 앱 웹사이트</strong>: 「Crintech의 다른 앱」 카드를 누른 경우에만 해당합니다. Kaixo는 그 터치를 기록하지 않으며 링크에 어떤 식별자도 추가하지 않습니다.',
+  hu: '<strong>Az eszközöd alkalmazásboltja vagy az app weboldala</strong>, de csak akkor, ha megérinted „A Crintech további appjai” blokk valamelyik kártyáját. A Kaixo nem rögzíti ezt az érintést, és semmilyen azonosítót nem fűz a hivatkozáshoz.',
+  bg: '<strong>Магазинът за приложения на устройството ти или сайтът на приложението</strong> — само ако докоснеш някоя от картите „Още приложения от Crintech“. Kaixo не записва това докосване и не добавя никакъв идентификатор към връзката.',
+  ary: '<strong>متجر التطبيقات ديال الجهاز ديالك، ولا الموقع ديال التطبيق</strong>، غير إلا كليكيتي على وحدة من البطاقات ديال «تطبيقات أخرى من Crintech». Kaixo ما كيسجلش هاد الكليك وما كيزيد حتى معرّف للرابط.',
+  wo: '<strong>Bitiku aplikasooŋ bu sa aparey, walla web bu aplikasooŋ bi</strong>, rekk su bësee benn kartu «Yeneen aplikasooŋ yu Crintech». Kaixo du denc bës boobu te du yokk ab tur ci lëkk bi.',
 };
 
 /** La línea de privacidad de un idioma, o null si ahí no sale el bloque. */

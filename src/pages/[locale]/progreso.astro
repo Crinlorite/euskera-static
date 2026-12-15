@@ -5,6 +5,7 @@ import ProgressDashboard from '../../components/progress/ProgressDashboard.svelt
 import ProgressByUnit from '../../components/progress/ProgressByUnit.svelte';
 import Achievements from '../../components/progress/Achievements.svelte';
 import LessonIndexData from '../../components/progress/LessonIndexData.astro';
+import MasApps from '../../components/home/MasApps.astro';
 import { indexLessons } from '../../lib/lesson-index';
 import { ACTIVE_LOCALES, type LocaleCode } from '../../i18n/config';
 import { t } from '../../i18n/ui';
@@ -126,6 +127,8 @@ const descripcion = t(locale, 'site.description');
       unitTitles={unitTitles}
       locale={locale}
     />
+
+    <MasApps locale={locale} compacto />
   </article>
 </RootLayout>
 

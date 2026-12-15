@@ -1,6 +1,6 @@
 ---
 /**
- * «Más apps de Crintech»: bloque del inicio con las otras apps del estudio.
+ * «Más apps de Crintech»: bloque del inicio (y, compacto, del final de Progreso) con las otras apps del estudio.
  *
  * ⛔ SIN la clase .app-promo y FUERA de <WebOnly>: esas dos cosas ocultan su
  * contenido dentro de las apps, y este bloque existe sobre todo PARA las apps
@@ -15,19 +15,21 @@ import TEXTOS_JOLAS from '../../data/jolas.json';
 import { hayJolas } from '../../lib/jolas.mjs';
 import { paisAppStore } from '../../lib/appstore';
 
-interface Props { locale: LocaleCode }
-const { locale } = Astro.props;
+// `compacto`: la versión pequeña del final de Progreso (decisión de Crinlorite,
+// 15-dic-2026, opción A): sin entradilla, título menor y sin márgenes propios.
+interface Props { locale: LocaleCode; compacto?: boolean }
+const { locale, compacto = false } = Astro.props;
 const apps = appsDe(locale);
 const txt = TEXTOS[locale];
 const lineaDe = (id: string) => (id === 'jolas' ? (TEXTOS_JOLAS as Record<string, { tarjeta: string }>)[locale]?.tarjeta ?? '' : '');
 ---
 {apps.length > 0 && txt && (
-  <section class="container-wide mas-apps fade-in" data-mas-apps data-pais={paisAppStore(locale)} data-hl={PLAY_HL[locale] ?? ''} data-locale={locale}>
+  <section class:list={compacto ? ['mas-apps', 'mas-apps--compacto'] : ['container-wide', 'mas-apps', 'fade-in']} data-mas-apps data-pais={paisAppStore(locale)} data-hl={PLAY_HL[locale] ?? ''} data-locale={locale}>
     <header class="mas-apps-header">
       <p class="eyebrow">{txt.antetitulo}</p>
       {/* El punto final va con la marca salvo que el idioma siga escribiendo detrás. */}
       <h2 class="mas-apps-title">{txt.antes ? `${txt.antes} ` : ''}<span class="text-grad">{txt.despues ? 'Crintech' : 'Crintech.'}</span>{txt.despues}</h2>
-      <p class="mas-apps-intro">{txt.entradilla}</p>
+      {!compacto && <p class="mas-apps-intro">{txt.entradilla}</p>}
     </header>
     <ul class="mas-apps-list">
       {apps.map((app) => (
@@ -183,4 +185,18 @@ const lineaDe = (id: string) => (id === 'jolas' ? (TEXTOS_JOLAS as Record<string
     margin-block-start: 2px;
   }
   .app-card-arrow { color: var(--c-text-dim); display: grid; }
+
+  /* Versión compacta (final de Progreso): discreta, debajo de los logros. */
+  .mas-apps--compacto {
+    padding-block: var(--s-5) 0;
+    border-block-start: 1px solid var(--c-border);
+  }
+  /* Dentro de la rejilla de Progreso: sin min-inline-size: 0 y sin min() en la
+     columna, en móvil salían dos columnas de 280 px y la segunda se cortaba. */
+  .mas-apps--compacto { min-inline-size: 0; }
+  .mas-apps--compacto .mas-apps-list { grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); }
+  .mas-apps--compacto .mas-apps-header { margin-block-end: var(--s-4); }
+  .mas-apps--compacto .mas-apps-title { font-size: 1.35rem; margin: 0; }
+  .mas-apps--compacto .app-card { grid-template-columns: 44px 1fr 22px; padding: var(--s-3); }
+  .mas-apps--compacto .app-card img { inline-size: 44px; block-size: 44px; border-radius: 10px; }
 </style>
