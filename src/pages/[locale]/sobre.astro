@@ -2,6 +2,7 @@
 import RootLayout from '../../layouts/RootLayout.astro';
 import { ACTIVE_LOCALES, type LocaleCode } from '../../i18n/config';
 import { t } from '../../i18n/ui';
+import ApoyaKaixo from '../../components/platform/ApoyaKaixo.astro';
 
 import { ajusta, sinMarcado, minimoDescripcion } from '../../lib/seo-texto.mjs';
 export async function getStaticPaths() {
@@ -43,6 +44,8 @@ const descripcion = ajusta(sinMarcado(t(locale, 'about.intro')), t(locale, 'site
       }).catch(() => {});
     </script>
     <p set:html={t(locale, 'about.contribute.body')} />
+
+    <ApoyaKaixo locale={locale} />
   </article>
 </RootLayout>
 

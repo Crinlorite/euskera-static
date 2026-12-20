@@ -15,6 +15,10 @@ interface KaixoBridge {
   requestNotifications?(): void;
   /** Resultado de una lección terminada; el nativo decide si pide la reseña. */
   requestReview?(correct: number, total: number): void;
+  /** La app sabe cobrar propinas (src/lib/propinas.mjs). Contesta con el evento `kaixo-propinas`. */
+  tips?: boolean;
+  loadTips?(): void;
+  buyTip?(id: string): void;
 }
 interface ProgressSummary {
   streak: number; longest: number; lessonsCompleted: number; lastStudied: string;

@@ -1,0 +1,150 @@
+---
+/**
+ * «Apoya Kaixo»: propinas voluntarias, SOLO dentro de las apps (src/lib/propinas.mjs).
+ *
+ * Nace con `hidden` y así se queda en la web normal y en apps sin actualizar:
+ * solo se enseña cuando la app dice que sabe cobrar y la tienda devuelve los
+ * precios de las tres propinas. Si algo falla, no se ve nada (falla en cerrado).
+ * Sin ventanas emergentes ni avisos: es un bloque quieto al final de la página.
+ */
+import type { LocaleCode } from '../../i18n/config';
+import { TEXTOS, PROPINAS, TAMANO } from '../../lib/propinas.mjs';
+
+interface Props { locale: LocaleCode }
+const { locale } = Astro.props;
+const txt = (TEXTOS as Record<string, (typeof TEXTOS)['es']>)[locale] ?? TEXTOS.es;
+---
+<section class="apoya" data-apoya-kaixo hidden aria-labelledby="apoya-titulo"
+  data-gracias={txt.gracias} data-pendiente={txt.pendiente} data-fallo={txt.fallo}>
+  <h2 id="apoya-titulo" class="apoya-titulo">{txt.titulo}</h2>
+  <p class="apoya-texto">{txt.texto}</p>
+  <ul class="apoya-lista">
+    {PROPINAS.map((id) => (
+      <li data-propina={id} hidden>
+        <button type="button" class="card apoya-boton">
+          <span class="apoya-nombre">{txt[TAMANO[id] as 'pequena' | 'mediana' | 'grande']}</span>
+          <span class="apoya-precio" data-precio></span>
+        </button>
+      </li>
+    ))}
+  </ul>
+  <p class="apoya-estado" data-estado role="status" aria-live="polite"></p>
+</section>
+
+<script>
+  import { EVENTO, appCobra, ofertasValidas, mensajeDe } from '../../lib/propinas.mjs';
+
+  type Kaixo = { tips?: boolean; loadTips?: () => void; buyTip?: (id: string) => void };
+  const kaixo = () => (window as { Kaixo?: Kaixo }).Kaixo;
+
+  function bloques() {
+    return [...document.querySelectorAll<HTMLElement>('[data-apoya-kaixo]')];
+  }
+
+  function pintaOfertas(ofertas: unknown) {
+    const validas = ofertasValidas(ofertas);
+    for (const bloque of bloques()) {
+      for (const li of bloque.querySelectorAll<HTMLElement>('li[data-propina]')) {
+        const o = validas.find((v) => v.id === li.dataset.propina);
+        const precio = li.querySelector<HTMLElement>('[data-precio]');
+        if (precio) precio.textContent = o ? o.precio : '';
+        li.hidden = !o;
+      }
+      // Las tres o ninguna: con la tienda a medias no se enseña el bloque.
+      bloque.hidden = validas.length !== 3;
+    }
+  }
+
+  function pintaResultado(estado: unknown) {
+    for (const bloque of bloques()) {
+      for (const b of bloque.querySelectorAll<HTMLButtonElement>('button')) b.disabled = false;
+      const clave = mensajeDe(estado);
+      const caja = bloque.querySelector<HTMLElement>('[data-estado]');
+      if (caja) caja.textContent = clave ? bloque.dataset[clave] ?? '' : '';
+    }
+  }
+
+  function prepara() {
+    const k = kaixo();
+    if (!appCobra(k) || bloques().length === 0) return;
+    for (const bloque of bloques()) {
+      if (bloque.dataset.listo) continue;
+      bloque.dataset.listo = '1';
+      for (const li of bloque.querySelectorAll<HTMLElement>('li[data-propina]')) {
+        li.querySelector('button')?.addEventListener('click', (e) => {
+          const id = li.dataset.propina;
+          if (!id) return;
+          for (const b of bloque.querySelectorAll<HTMLButtonElement>('button')) b.disabled = true;
+          const caja = bloque.querySelector<HTMLElement>('[data-estado]');
+          if (caja) caja.textContent = '';
+          (e.currentTarget as HTMLButtonElement).blur();
+          k!.buyTip!(id);
+        });
+      }
+    }
+    k!.loadTips!();
+  }
+
+  window.addEventListener(EVENTO, (e) => {
+    const d = (e as CustomEvent).detail ?? {};
+    if (d.type === 'offers') pintaOfertas(d.offers);
+    else if (d.type === 'result') pintaResultado(d.status);
+  });
+
+  prepara();
+  // Las view transitions recrean el documento sin volver a ejecutar esto.
+  document.addEventListener('astro:page-load', prepara);
+</script>
+
+<style>
+  .apoya {
+    padding-block: var(--s-5) 0;
+    border-block-start: 1px solid var(--c-border);
+    min-inline-size: 0;
+  }
+  .apoya[hidden], .apoya li[hidden] { display: none; }
+  .apoya-titulo {
+    font-family: var(--ff-display);
+    font-weight: 800;
+    font-size: 1.35rem;
+    margin: 0 0 var(--s-2);
+    color: var(--c-ink);
+  }
+  .apoya-texto {
+    color: var(--c-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0 0 var(--s-4);
+    max-inline-size: 52ch;
+  }
+  .apoya-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr));
+    gap: var(--s-3);
+    max-inline-size: 760px;
+  }
+  .apoya-boton {
+    inline-size: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--s-3);
+    padding: var(--s-3) var(--s-4);
+    font: inherit;
+    color: var(--c-text);
+    text-align: start;
+    cursor: pointer;
+  }
+  .apoya-boton:disabled { opacity: 0.55; cursor: progress; }
+  .apoya-nombre { font-weight: 600; color: var(--c-ink); }
+  .apoya-precio { font-variant-numeric: tabular-nums; color: var(--c-text-muted); white-space: nowrap; }
+  .apoya-estado {
+    min-block-size: 1.5em;
+    margin: var(--s-3) 0 0;
+    font-size: 0.95rem;
+    color: var(--c-text);
+  }
+</style>
