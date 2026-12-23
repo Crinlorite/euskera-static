@@ -28,14 +28,13 @@
   let title = '';
   let description = '';
   let email = '';
-  let discordUser = '';
   let website = ''; // honeypot
   let turnstileToken = '';
   let submitting = false;
   let error = '';
-  // `contacto` se guarda aquí porque los campos se vacían al enviar: mirando `email`,
+  // `avisar` se guarda aquí porque los campos se vacían al enviar: mirando `email`,
   // la tarjeta final nunca decía a quien dejó correo que se le iba a avisar.
-  let result: { publicId: string; threadUrl: string | null; contacto: 'email' | 'discord' | null } | null = null;
+  let result: { publicId: string; threadUrl: string | null; avisar: boolean } | null = null;
 
   let turnstileEl: HTMLDivElement | null = null;
   let widgetId: string | null = null;
@@ -92,7 +91,7 @@
 
     if (website) {
       // Honeypot: bots rellenan este campo invisible.
-      result = { publicId: 'EU-XXXX', threadUrl: null, contacto: null };
+      result = { publicId: 'EU-XXXX', threadUrl: null, avisar: false };
       return;
     }
 
@@ -112,7 +111,6 @@
           title: t,
           description: d,
           email: email.trim() || null,
-          discordUser: discordUser.trim() || null,
           turnstileToken,
           context: {
             url: typeof location !== 'undefined' ? location.pathname : '',
@@ -135,12 +133,11 @@
       result = {
         publicId: data.publicId,
         threadUrl: data.threadUrl,
-        contacto: email.trim() ? 'email' : discordUser.trim() ? 'discord' : null,
+        avisar: email.trim() !== '',
       };
       title = '';
       description = '';
       email = '';
-      discordUser = '';
       resetTurnstile();
     } catch {
       error = ui(locale, 'fb.err.net');
@@ -165,10 +162,8 @@
     <p class="success-sub">{ui(locale, 'fb.ok.sub')}</p>
     <div class="ticket-id" aria-label={ui(locale, 'fb.ok.id')}>{result.publicId}</div>
     <p class="success-foot">
-      {#if result.contacto === 'email'}
+      {#if result.avisar}
         {ui(locale, 'fb.ok.email')}
-      {:else if result.contacto === 'discord'}
-        {ui(locale, 'fb.ok.discord')}
       {:else}
         {ui(locale, 'fb.ok.save')}
       {/if}
@@ -224,26 +219,15 @@
       <span class="counter">{description.length}/4000</span>
     </label>
 
-    <div class="contact">
-      <label class="field">
-        <span class="field-label">{ui(locale, 'fb.email')} <span class="optional">{ui(locale, 'fb.optional')}</span></span>
-        <input
-          type="email"
-          bind:value={email}
-          maxlength="120"
-          placeholder={ui(locale, 'fb.email.ph')}
-        />
-      </label>
-      <label class="field">
-        <span class="field-label">{ui(locale, 'fb.discord')} <span class="optional">{ui(locale, 'fb.optional')}</span></span>
-        <input
-          type="text"
-          bind:value={discordUser}
-          maxlength="40"
-          placeholder={ui(locale, 'fb.discord.ph')}
-        />
-      </label>
-    </div>
+    <label class="field">
+      <span class="field-label">{ui(locale, 'fb.email')} <span class="optional">{ui(locale, 'fb.optional')}</span></span>
+      <input
+        type="email"
+        bind:value={email}
+        maxlength="120"
+        placeholder={ui(locale, 'fb.email.ph')}
+      />
+    </label>
 
     <p class="contact-note">{ui(locale, 'fb.contact.note')}</p>
 
@@ -354,14 +338,6 @@
     padding: 0 var(--s-1);
   }
 
-  .contact {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--s-3);
-  }
-  @media (max-width: 540px) {
-    .contact { grid-template-columns: 1fr; }
-  }
   .contact-note {
     margin: 0;
     color: var(--c-text-muted);
