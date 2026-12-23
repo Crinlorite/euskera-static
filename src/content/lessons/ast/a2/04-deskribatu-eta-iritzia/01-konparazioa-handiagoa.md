@@ -137,7 +137,7 @@ Cuando compares **aiciones** o **cantidaes**, *gehiago / gutxiago* funciona como
 | Estudia menos qu'antes | *Lehen **baino gutxiago** ikasten du* |
 | Como más fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* y *gutxiago* van **delantre** del verbu o del sustantivu modificáu, y *baino* sigue nel so sitiu ente los dos términos.
+> *Gehiago* y *gutxiago* van **delantre** del verbu (*gehiago ikasten du*) y **detrás** del sustantivu (*fruta gehiago*), y *baino* sigue nel so sitiu ente los dos términos.
 
 ## Comparativu con alverbios
 

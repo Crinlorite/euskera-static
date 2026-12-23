@@ -137,7 +137,7 @@ Când compari **acțiuni** sau **cantități**, *gehiago / gutxiago* funcționea
 | Învață mai puțin decât înainte | *Lehen **baino gutxiago** ikasten du* |
 | Mănânc mai multe fructe decât legume | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* și *gutxiago* se plasează **înainte** de verb sau de substantivul modificat, iar *baino* își păstrează locul între cei doi termeni.
+> *Gehiago* și *gutxiago* se plasează **înainte** de verb (*gehiago ikasten du*) și **după** substantiv (*fruta gehiago*), iar *baino* își păstrează locul între cei doi termeni.
 
 ## Comparativul cu adverbe
 

@@ -137,7 +137,7 @@ Bu nga xool **jëf** walla **ñaata**, *gehiago / gutxiago* dox na ni abverb:
 | Gëna néew a jàng bu njëkk | *Lehen **baino gutxiago** ikasten du* |
 | Gënaa lekk meeñ lujum | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* ak *gutxiago* nekk nañu **ci kanam** jëf bi walla tur bi ñu soppi, te *baino* toog na ci diggante ñaari mbir yi.
+> *Gehiago* ak *gutxiago* nekk nañu **ci kanam** jëf bi (*gehiago ikasten du*) ak **ci ginnaaw** tur bi (*fruta gehiago*), te *baino* toog na ci diggante ñaari mbir yi.
 
 ## Konparatif ak abverb
 

@@ -137,7 +137,7 @@ Gdy porównujesz **czynności** lub **ilości**, *gehiago / gutxiago* funkcjonuj
 | Uczy się mniej niż kiedyś | *Lehen **baino gutxiago** ikasten du* |
 | Jem więcej owoców niż warzyw | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* i *gutxiago* stoją **przed** czasownikiem lub modyfikowanym rzeczownikiem, a *baino* pozostaje na swoim miejscu między dwoma porównywanymi elementami.
+> *Gehiago* i *gutxiago* stoją **przed** czasownikiem (*gehiago ikasten du*) i **po** rzeczowniku (*fruta gehiago*), a *baino* pozostaje na swoim miejscu między dwoma porównywanymi elementami.
 
 ## Porównania z przysłówkami
 

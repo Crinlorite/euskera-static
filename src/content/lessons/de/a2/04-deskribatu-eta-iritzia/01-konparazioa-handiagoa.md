@@ -137,7 +137,7 @@ Wenn du **Handlungen** oder **Mengen** vergleichst, fungieren *gehiago / gutxiag
 | Er/Sie lernt weniger als früher | *Lehen **baino gutxiago** ikasten du* |
 | Ich esse mehr Obst als Gemüse | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* und *gutxiago* stehen **vor** dem Verb oder dem modifizierten Substantiv, und *baino* behält seinen Platz zwischen den beiden Begriffen.
+> *Gehiago* und *gutxiago* stehen **vor** dem Verb (*gehiago ikasten du*) und **nach** dem Substantiv (*fruta gehiago*), und *baino* behält seinen Platz zwischen den beiden Begriffen.
 
 ## Komparativ mit Adverbien
 

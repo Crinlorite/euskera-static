@@ -137,7 +137,7 @@ exercises:
 | كيقرا قل من قبل | *Lehen **baino gutxiago** ikasten du* |
 | كناكل الفواكه كثر من الخضرة | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* و *gutxiago* كيجيو **قبل** الفعل ولا الاسم، و *baino* كتبقى فبلاصتها بين الجوج.
+> *Gehiago* و *gutxiago* كيجيو **قبل** الفعل (*gehiago ikasten du*) و**مورا** الاسم (*fruta gehiago*)، و *baino* كتبقى فبلاصتها بين الجوج.
 
 ## المقارنة مع الظروف
 

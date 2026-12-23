@@ -137,7 +137,7 @@ exercises:
 | Учи по-малко от преди | *Lehen **baino gutxiago** ikasten du* |
 | Ям повече плодове, отколкото зеленчуци | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* и *gutxiago* стоят **пред** глагола или определяното съществително, а *baino* запазва мястото си между двете неща.
+> *Gehiago* и *gutxiago* стоят **пред** глагола (*gehiago ikasten du*) и **след** съществителното (*fruta gehiago*), а *baino* запазва мястото си между двете неща.
 
 ## Сравнителна степен с наречия
 

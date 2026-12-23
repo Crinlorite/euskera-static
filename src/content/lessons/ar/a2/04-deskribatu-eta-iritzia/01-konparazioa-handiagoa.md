@@ -137,7 +137,7 @@ exercises:
 | يدرس أقل من قبل | *Lehen **baino gutxiago** ikasten du* |
 | آكل فاكهة أكثر من الخضار | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* و *gutxiago* تأتيان **قبل** الفعل أو الاسم المعدّل، وتبقى *baino* في مكانها بين العنصرين المقارنين.
+> *Gehiago* و *gutxiago* تأتيان **قبل** الفعل (*gehiago ikasten du*) و**بعد** الاسم (*fruta gehiago*)، وتبقى *baino* في مكانها بين العنصرين المقارنين.
 
 ## المقارنة مع الظروف
 

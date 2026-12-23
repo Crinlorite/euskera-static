@@ -137,7 +137,7 @@ exercises:
 | 他/她学习比以前少了 | *Lehen **baino gutxiago** ikasten du* |
 | 我吃水果比蔬菜多 | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* 和 *gutxiago* 位于动词或其修饰的名词**之前**，而 *baino* 仍然在两个比较对象之间。
+> *Gehiago* 和 *gutxiago* 位于动词**之前**（*gehiago ikasten du*）、名词**之后**（*fruta gehiago*），而 *baino* 仍然在两个比较对象之间。
 
 ## 与副词连用的比较级
 

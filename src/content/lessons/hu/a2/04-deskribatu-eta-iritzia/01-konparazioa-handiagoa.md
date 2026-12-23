@@ -137,7 +137,7 @@ Ha **cselekvéseket** vagy **mennyiségeket** hasonlítasz össze, a *gehiago / 
 | Kevesebbet tanul, mint korábban | *Lehen **baino gutxiago** ikasten du* |
 | Több gyümölcsöt eszem, mint zöldséget | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* és *gutxiago*: az ige vagy a módosított főnév **előtt** áll, a *baino* pedig megmarad a két elem között.
+> *Gehiago* és *gutxiago*: az ige **előtt** (*gehiago ikasten du*), de a főnév **után** (*fruta gehiago*) áll, a *baino* pedig megmarad a két elem között.
 
 ## Középfok határozószókkal
 

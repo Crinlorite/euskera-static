@@ -137,7 +137,7 @@ exercises:
 | 그는 예전보다 덜 공부한다 | *Lehen **baino gutxiago** ikasten du* |
 | 나는 채소보다 과일을 더 많이 먹는다 | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago*와 *gutxiago*는 동사나 수식하는 명사 **앞에** 오고, *baino*는 두 대상 사이의 자리를 지킵니다.
+> *Gehiago*와 *gutxiago*는 동사 **앞에**(*gehiago ikasten du*), 명사 **뒤에**(*fruta gehiago*) 오고, *baino*는 두 대상 사이의 자리를 지킵니다.
 
 ## 부사 비교
 

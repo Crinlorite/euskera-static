@@ -137,7 +137,7 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* foncione coma a
 | Estudie mens qu'abans | *Lehen **baino gutxiago** ikasten du* |
 | Mengi mès fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* e *gutxiago* se plaçen **abans** deth vèrb o deth substantiu modificat, e *baino* contunhe en sòn lòc entre es dus tèrmes.
+> *Gehiago* e *gutxiago* se plaçen **abans** deth vèrb (*gehiago ikasten du*) e **darrèr** deth substantiu (*fruta gehiago*), e *baino* contunhe en sòn lòc entre es dus tèrmes.
 
 ## Comparatiu damb advèrbis
 

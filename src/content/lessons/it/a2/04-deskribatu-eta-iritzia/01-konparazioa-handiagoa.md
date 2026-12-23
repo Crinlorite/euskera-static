@@ -137,7 +137,7 @@ Quando si confrontano **azioni** o **quantità**, *gehiago / gutxiago* funziona 
 | Studia meno di prima | *Lehen **baino gutxiago** ikasten du* |
 | Mangio più frutta che verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* e *gutxiago* vanno **prima** del verbo o del sostantivo modificato, e *baino* mantiene il suo posto tra i due termini.
+> *Gehiago* e *gutxiago* vanno **prima** del verbo (*gehiago ikasten du*) e **dopo** il sostantivo (*fruta gehiago*), e *baino* mantiene il suo posto tra i due termini.
 
 ## Comparativo con avverbi
 

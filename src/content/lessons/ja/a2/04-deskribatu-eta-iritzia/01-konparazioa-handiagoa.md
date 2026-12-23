@@ -137,7 +137,7 @@ exercises:
 | 彼は以前より勉強しない | *Lehen **baino gutxiago** ikasten du* |
 | 私は野菜より果物を多く食べる | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* と *gutxiago* は動詞や修飾される名詞の**前**に置かれ、*baino* は変わらず比較される2つのものの間に来ます。
+> *Gehiago* と *gutxiago* は動詞の**前**（*gehiago ikasten du*）、名詞の**後ろ**（*fruta gehiago*）に置かれ、*baino* は変わらず比較される2つのものの間に来ます。
 
 ## 副詞との比較
 

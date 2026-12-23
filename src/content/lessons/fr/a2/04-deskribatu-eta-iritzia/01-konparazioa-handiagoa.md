@@ -137,7 +137,7 @@ Quand vous comparez des **actions** ou des **quantités**, *gehiago / gutxiago* 
 | Il/Elle étudie moins qu'avant | *Lehen **baino gutxiago** ikasten du* |
 | Je mange plus de fruits que de légumes | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* et *gutxiago* se placent **avant** le verbe ou le nom modifié, et *baino* reste entre les deux termes comparés.
+> *Gehiago* et *gutxiago* se placent **avant** le verbe (*gehiago ikasten du*) et **après** le nom (*fruta gehiago*), et *baino* reste entre les deux termes comparés.
 
 ## Comparatif avec les adverbes
 

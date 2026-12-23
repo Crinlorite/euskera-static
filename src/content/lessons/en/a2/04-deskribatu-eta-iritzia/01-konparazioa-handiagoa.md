@@ -137,7 +137,7 @@ When you compare **actions** or **quantities**, *gehiago / gutxiago* works as an
 | He/She studies less than before | *Lehen **baino gutxiago** ikasten du* |
 | I eat more fruit than vegetables | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* and *gutxiago* go **before** the verb or the modified noun, and *baino* keeps its place between the two terms.
+> *Gehiago* and *gutxiago* go **before** the verb (*gehiago ikasten du*) and **after** the noun (*fruta gehiago*), and *baino* keeps its place between the two terms.
 
 ## Comparative with adverbs
 

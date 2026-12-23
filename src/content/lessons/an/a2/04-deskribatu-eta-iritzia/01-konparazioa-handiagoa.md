@@ -137,7 +137,7 @@ Quan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adv
 | Estudia menos que antes | *Lehen **baino gutxiago** ikasten du* |
 | Mincho mas fruita que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* y *gutxiago* van **antes** d'o verbo u d'o substantivo modificau, y *baino* sigue en o suyo puesto entre os dos termins.
+> *Gehiago* y *gutxiago* van **antes** d'o verbo (*gehiago ikasten du*) y **dezaga** d'o substantivo (*fruta gehiago*), y *baino* sigue en o suyo puesto entre os dos termins.
 
 ## Comparativo con adverbios
 
