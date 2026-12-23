@@ -22,6 +22,7 @@
 export const PROPINAS = ['kaixo_tip_small', 'kaixo_tip_medium', 'kaixo_tip_large'];
 
 /** Clave de texto de cada producto. */
+/** @type {Record<string, 'pequena' | 'mediana' | 'grande'>} */
 export const TAMANO = { kaixo_tip_small: 'pequena', kaixo_tip_medium: 'mediana', kaixo_tip_large: 'grande' };
 
 /** Nombre del evento con el que las apps contestan a la web. */

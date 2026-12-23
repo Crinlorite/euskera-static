@@ -22,7 +22,7 @@ const txt = (TEXTOS as Record<string, (typeof TEXTOS)['es']>)[locale] ?? TEXTOS.
     {PROPINAS.map((id) => (
       <li data-propina={id} hidden>
         <button type="button" class="card apoya-boton">
-          <span class="apoya-nombre">{txt[TAMANO[id] as 'pequena' | 'mediana' | 'grande']}</span>
+          <span class="apoya-nombre">{txt[TAMANO[id]]}</span>
           <span class="apoya-precio" data-precio></span>
         </button>
       </li>
