@@ -2,7 +2,7 @@
   import { createEventDispatcher } from 'svelte';
   import { splitGap, isFillCorrect } from '../../lib/fill-answer';
   import { t } from '../../i18n/ui';
-  import { inlineMd } from '../../lib/inline-md';
+  import { inlineMd, inlineMdConHueco } from '../../lib/inline-md';
   import type { LocaleCode } from '../../i18n/config';
 
   export let id: string;
@@ -22,6 +22,7 @@
   $: parts = splitGap(prompt);
   $: before = parts.before;
   $: after = parts.after;
+  $: [antesHtml, despuesHtml] = inlineMdConHueco(before, after);
   $: wordHint = parts.gap ? parts.gap.split(/[ \t]+/).map(() => '___').join(' ') : '___';
 
   function check() {
@@ -34,14 +35,14 @@
 
 <div class="ex" class:correct={result === 'correct'} class:wrong={result === 'wrong'}>
   {#if restoredScore !== null}
-  <p class="prompt-solved">{prompt}</p>
+  <p class="prompt-solved">{@html inlineMd(prompt)}</p>
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
     <button class="btn btn-secondary" on:click={() => (restoredScore = null)}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
   <p class="prompt">
-    <span>{before}</span>
+    <span>{@html antesHtml}</span>
     <input
       type="text"
       bind:value
@@ -54,7 +55,7 @@
       placeholder={wordHint}
       style={`min-inline-size: ${Math.max(6, wordHint.length * 0.7)}em`}
     />
-    <span>{after}</span>
+    <span>{@html despuesHtml}</span>
   </p>
   <button class="btn btn-primary" on:click={check} disabled={result !== 'pending' || !value.trim()}>
     {t(locale, 'common.check')}

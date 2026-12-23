@@ -2,6 +2,7 @@
   import { createEventDispatcher } from 'svelte';
   import { t } from '../../i18n/ui';
   import { inlineMd } from '../../lib/inline-md';
+  import { ordenOpciones } from '../../lib/opciones';
   import type { LocaleCode } from '../../i18n/config';
 
   export let id: string;
@@ -15,6 +16,13 @@
   export let restoredScore: number | null = null;
 
   let chosen: number | null = null;
+  let vez = 0;
+  $: orden = ordenOpciones(id, options.length, vez);
+
+  function repetir() {
+    vez += 1;
+    restoredScore = null;
+  }
   const dispatch = createEventDispatcher<{ result: { exerciseId: string; score: number; finished: boolean } }>();
 
   function pick(i: number) {
@@ -27,15 +35,15 @@
 
 <div class="ex">
   {#if restoredScore !== null}
-  <p class="prompt">{prompt}</p>
+  <p class="prompt">{@html inlineMd(prompt)}</p>
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
-    <button class="btn btn-secondary" on:click={() => (restoredScore = null)}>{t(locale, 'exercise.redo')}</button>
+    <button class="btn btn-secondary" on:click={repetir}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
-  <p class="prompt">{prompt}</p>
+  <p class="prompt">{@html inlineMd(prompt)}</p>
   <ul>
-    {#each options as opt, i}
+    {#each orden as i (i)}
       <li>
         <button
           class="opt"
@@ -44,7 +52,7 @@
           disabled={chosen !== null}
           on:click={() => pick(i)}
         >
-          <span class="dot"></span>{opt}
+          <span class="dot"></span><span>{@html inlineMd(options[i])}</span>
         </button>
       </li>
     {/each}
@@ -53,7 +61,7 @@
     {#if chosen !== null && chosen === answer}
       <span class="ok">{t(locale, 'exercise.correct')}</span>
     {:else if chosen !== null}
-      {t(locale, 'exercise.was')} <strong>{options[answer]}</strong>
+      {t(locale, 'exercise.was')} <strong>{@html inlineMd(options[answer])}</strong>
     {/if}
   </p>
   {#if chosen !== null && explanation}

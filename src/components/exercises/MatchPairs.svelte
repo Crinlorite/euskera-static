@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { inlineMd } from '../../lib/inline-md';
   import { createEventDispatcher } from 'svelte';
   import { t, tf } from '../../i18n/ui';
   import { playEu } from '../../lib/audio';
@@ -84,7 +85,7 @@
             class:matched={item.matched}
             disabled={item.matched}
             on:click={() => pick(item)}
-          >{item.text}</button>
+          >{@html inlineMd(item.text)}</button>
         </li>
       {/each}
     </ul>
