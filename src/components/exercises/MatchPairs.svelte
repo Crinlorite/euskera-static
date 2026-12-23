@@ -1,5 +1,6 @@
 <script lang="ts">
   import { inlineMd } from '../../lib/inline-md';
+  import { ordenOpciones } from '../../lib/opciones';
   import { createEventDispatcher } from 'svelte';
   import { t, tf } from '../../i18n/ui';
   import { playEu } from '../../lib/audio';
@@ -14,22 +15,29 @@
   type Side = 'left' | 'right';
   interface Item { side: Side; text: string; pairIndex: number; matched: boolean; }
 
-  function shuffle<T>(arr: T[]): T[] {
-    const copy = [...arr];
-    for (let i = copy.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copy[i], copy[j]] = [copy[j], copy[i]];
-    }
-    return copy;
-  }
+  // ⛔ Nada de Math.random() aquí: el servidor y el navegador tienen que barajar
+  // igual. Svelte no corrige un {@html} al hidratar, así que con dos órdenes
+  // distintos se veían los textos de uno y se corregía con las parejas del otro.
+  const baraja = (side: Side, vez: number): Item[] =>
+    ordenOpciones(`${id}-${side}`, pairs.length, vez).map((i) => ({
+      side, text: side === 'left' ? pairs[i].eu : pairs[i].es, pairIndex: i, matched: false,
+    }));
 
-  let left: Item[] = shuffle(pairs.map((p, i) => ({ side: 'left' as Side, text: p.eu, pairIndex: i, matched: false })));
-  let right: Item[] = shuffle(pairs.map((p, i) => ({ side: 'right' as Side, text: p.es, pairIndex: i, matched: false })));
+  let vez = 0;
+  let left: Item[] = baraja('left', vez);
+  let right: Item[] = baraja('right', vez);
   let selected: Item | null = null;
   let mistakes = 0;
   let done = false;
 
   const dispatch = createEventDispatcher<{ result: { exerciseId: string; score: number; finished: boolean } }>();
+
+  function repetir() {
+    vez += 1;
+    left = baraja('left', vez);
+    right = baraja('right', vez);
+    restoredScore = null;
+  }
 
   function pick(item: Item) {
     if (item.matched) return;
@@ -60,7 +68,7 @@
   {#if restoredScore !== null}
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
-    <button class="btn btn-secondary" on:click={() => (restoredScore = null)}>{t(locale, 'exercise.redo')}</button>
+    <button class="btn btn-secondary" on:click={repetir}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
   <p class="meta">{t(locale, 'exercise.match.help')}</p>

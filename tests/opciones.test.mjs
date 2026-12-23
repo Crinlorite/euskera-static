@@ -46,3 +46,21 @@ test('énfasis en enunciados con hueco', () => {
   assert.deepEqual(inlineMdConHueco('*Etxera ', ' naiz* (voy)'), ['<em>Etxera </em>', '<em> naiz</em> (voy)']);
   assert.deepEqual(inlineMdConHueco('1 < 2 ', ''), ['1 &lt; 2 ', '']);
 });
+
+test('emparejar: servidor y navegador barajan igual, y las dos columnas no salen alineadas', () => {
+  const fuente = readFileSync(new URL('../src/components/exercises/MatchPairs.svelte', import.meta.url), 'utf8');
+  const codigo = fuente.replace(/^\s*\/\/.*$/gm, '');
+  assert.ok(!/Math\.random|Date\.now/.test(codigo), 'un orden al azar no coincide entre servidor y navegador, y {@html} no se corrige al hidratar');
+  const parejas = readdirSync(raiz, { recursive: true, withFileTypes: true })
+    .filter((e) => e.name.endsWith('.md') && /\/es\/a[12]\//.test(`${e.parentPath}/`))
+    .flatMap((e) => load(readFileSync(`${e.parentPath}/${e.name}`, 'utf8').split('\n---')[0].replace(/^---/, '')).exercises ?? [])
+    .filter((x) => x.type === 'match-pairs');
+  assert.ok(parejas.length > 50, `solo ${parejas.length} ejercicios`);
+  let enfrente = 0, total = 0;
+  for (const { id, pairs } of parejas) {
+    const izq = ordenOpciones(`${id}-left`, pairs.length), der = ordenOpciones(`${id}-right`, pairs.length);
+    assert.deepEqual([...izq].sort((a, b) => a - b), pairs.map((_, i) => i));
+    enfrente += izq.filter((v, i) => v === der[i]).length; total += pairs.length;
+  }
+  assert.ok(enfrente / total < 0.25, `demasiadas parejas enfrentadas: ${enfrente} de ${total}`);
+});
