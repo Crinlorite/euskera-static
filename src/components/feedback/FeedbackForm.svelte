@@ -33,7 +33,9 @@
   let turnstileToken = '';
   let submitting = false;
   let error = '';
-  let result: { publicId: string; threadUrl: string | null } | null = null;
+  // `contacto` se guarda aquí porque los campos se vacían al enviar: mirando `email`,
+  // la tarjeta final nunca decía a quien dejó correo que se le iba a avisar.
+  let result: { publicId: string; threadUrl: string | null; contacto: 'email' | 'discord' | null } | null = null;
 
   let turnstileEl: HTMLDivElement | null = null;
   let widgetId: string | null = null;
@@ -90,7 +92,7 @@
 
     if (website) {
       // Honeypot: bots rellenan este campo invisible.
-      result = { publicId: 'EU-XXXX', threadUrl: null };
+      result = { publicId: 'EU-XXXX', threadUrl: null, contacto: null };
       return;
     }
 
@@ -130,7 +132,11 @@
         return;
       }
       const data = (await res.json()) as { publicId: string; threadUrl: string | null };
-      result = { publicId: data.publicId, threadUrl: data.threadUrl };
+      result = {
+        publicId: data.publicId,
+        threadUrl: data.threadUrl,
+        contacto: email.trim() ? 'email' : discordUser.trim() ? 'discord' : null,
+      };
       title = '';
       description = '';
       email = '';
@@ -159,9 +165,9 @@
     <p class="success-sub">{ui(locale, 'fb.ok.sub')}</p>
     <div class="ticket-id" aria-label={ui(locale, 'fb.ok.id')}>{result.publicId}</div>
     <p class="success-foot">
-      {#if email}
+      {#if result.contacto === 'email'}
         {ui(locale, 'fb.ok.email')}
-      {:else if discordUser}
+      {:else if result.contacto === 'discord'}
         {ui(locale, 'fb.ok.discord')}
       {:else}
         {ui(locale, 'fb.ok.save')}
