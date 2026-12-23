@@ -114,7 +114,7 @@ Una descripció típica de barri o poble segueix aquest ordre:
 1. **Com és** el lloc (mida, caràcter): *Nire auzoa txikia eta polita da.*
 2. **Què hi ha** i què no hi ha: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **On és** cada cosa important: *Liburutegia plazaren ondoan dago.*
-4. **On vius tu** i amb qui: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **On vius tu** i al costat de qui: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabulari de descripció
 
@@ -147,7 +147,7 @@ Traducció lliure:
 
 | Pregunta | Tipus de resposta |
 |---|---|
-| ***Non bizi zara?*** | Lloc + locatiu: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Lloc + locatiu: *X-(e)n bizi naiz* (noms de lloc: *Bilbon*) o *X-(e)an bizi naiz* (noms comuns: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adjectius: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existència: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Sí/no: *Bai, badago / Ez, ez dago tabernarik.* |

@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = ke bi. Baatu gaar bu Euskotren ak Renfe dañu koy waxaat bés bu ne: *2. nasatik aterako da* (dina génn ci ke 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: Ca ban waxtu tren bi ci topp génn? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (génn) ci prezan bu doon: zer ordutan **ateratzen** da? Ngir àgg bi: *iristen da*.'
+  prompt: "Ca ban waxtu tren bi ci topp génn? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (génn) ci prezan bu doon: zer ordutan **ateratzen** da? Ngir àgg bi: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Bus bi dafa yeex ci waxtu = autobusa berandu ___.

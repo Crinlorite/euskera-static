@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko*（前菜……）+ *entsalada hartuko dut*（我要点沙拉）。这是典型的句式。'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: “我点鱼”怎么说……
+  prompt: "“我点鱼”怎么说……"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* —“我这边要……”（表示为谁点的）。在和别人一起点餐时，这是很自然的说法。'
+  explanation: "*Niretzat* —“我这边要……”（表示为谁点的）。在和别人一起点餐时，这是很自然的说法。"
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: 向同伴询问“那你呢？”= Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: 你想要什么？
-  - eu: Zer hartuko duzu?
-    es: 你要点什么？
-  - eu: Hartuko dut...
-    es: 我要点……
-  - eu: Niretzat...
-    es: 我点……
-  - eu: Eta zuretzat?
-    es: 那你呢？
-  - eu: Hasteko...
-    es: 前菜……
-  - eu: Bigarrenerako...
-    es: 主菜……
-  - eu: Postrerako...
-    es: 甜点……
-  - eu: Edateko, ardo gorria
-    es: 饮品，红葡萄酒
-  - eu: Nahiago dut...
-    es: 我更喜欢……
-  - eu: Ez dut nahi
-    es: 我不想要
-  - eu: Ez zait gustatzen
-    es: 我不喜欢
+    - { eu: "Zer nahi duzu?", es: "你想要什么？" }
+    - { eu: "Zer hartuko duzu?", es: "你要点什么？" }
+    - { eu: "Hartuko dut...", es: "我要点……" }
+    - { eu: "Niretzat...", es: "我点……" }
+    - { eu: "Eta zuretzat?", es: "那你呢？" }
+    - { eu: "Hasteko...", es: "前菜……" }
+    - { eu: "Bigarrenerako...", es: "主菜……" }
+    - { eu: "Postrerako...", es: "甜点……" }
+    - { eu: "Edateko, ardo beltza", es: "饮品，红葡萄酒" }
+    - { eu: "Nahiago dut...", es: "我更喜欢……" }
+    - { eu: "Ez dut nahi", es: "我不想要" }
+    - { eu: "Ez zait gustatzen", es: "我不喜欢" }
 ---
 
 本课汇集了在餐桌上点餐的句式：如何组织*lehen*（前菜）、*bigarren*（主菜）、*postrea*（甜点）这几部分，如何说“我这边要……”，以及如何表达个人偏好。
@@ -131,10 +119,10 @@ exercises:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **文化提示：** 在小餐馆里，常常会有一位用餐者替整桌人点餐（*Niretzat legatza eta beretzat haragia* — 我点无须鳕，给他/她点肉）。因此 *niretzat / zuretzat / beretzat* 从第一天起就是非常实用的词。

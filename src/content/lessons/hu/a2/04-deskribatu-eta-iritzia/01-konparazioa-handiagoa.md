@@ -32,10 +32,9 @@ exercises:
   explanation: 'Melléknév + -agoa: *txikia → txikiagoa* (kisebb).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Ez a ház nagyobb annál = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'A *baino* partikula a két összehasonlított elem **közé** kerül. A sorrend: *X baino Y-agoa*.'
+  prompt: "Ez a ház nagyobb annál = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "A *baino* partikula közvetlenül az összehasonlítás második tagja **után** áll (az után, ami magyarul a \"mint\" után következik): *hura baino handiagoa* = nagyobb, mint az."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Az összehasonlítás a nyelv egyik leghétköznapibb művelete: *ez nagyobb, mi
 
 > **X baino Y-AGO(A)**
 
-- A **baino** a két összehasonlított elem közé kerül — a "mint" (vagy a "-nál/-nél") megfelelője.
+- A **baino** a "mint" megfelelője, és közvetlenül az összehasonlítás második tagja (X) után áll: *Olatz **baino** altuagoa* = magasabb, mint Olatz.
 - Az **-ago** a melléknévhez vagy határozószóhoz kapcsolódik (mint a magyar *-bb* jel: *nagy*, *nagyobb*).
 - Ha határozott főnévvel áll, a melléknév megkapja a szokásos **-a** végződést: *altuago**a***.
 
@@ -98,7 +97,7 @@ Az összehasonlítás a nyelv egyik leghétköznapibb művelete: *ez nagyobb, mi
 | Kisebb | *txiki**agoa*** |
 | Drágább | *garesti**agoa*** |
 | Szebb | *polit**agoa*** |
-| Gyorsabb | *azkar**agoa*** |
+| Gyorsabb | *azkarr**agoa*** |
 
 ## Mintamondatok
 
@@ -110,7 +109,7 @@ Az összehasonlítás a nyelv egyik leghétköznapibb művelete: *ez nagyobb, mi
 | A kávé drágább a teánál | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi gyorsabban fut nálam | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Sorrend:** baszkul a "mint" (*baino*) a két összehasonlított dolog közé kerül, nem a melléknév után. **X baino Y-agoa** szó szerint "X-nél Y-abb".
+> **Sorrend:** baszkul a "mint" (*baino*) az után áll, amihez hasonlítunk, és a melléknév elé, nem a melléknév után. **X baino Y-agoa** szó szerint "X-nél Y-abb".
 
 ## Rendhagyó melléknevek
 
@@ -137,7 +136,7 @@ Ha **cselekvéseket** vagy **mennyiségeket** hasonlítasz össze, a *gehiago / 
 | Kevesebbet tanul, mint korábban | *Lehen **baino gutxiago** ikasten du* |
 | Több gyümölcsöt eszem, mint zöldséget | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* és *gutxiago*: az ige **előtt** (*gehiago ikasten du*), de a főnév **után** (*fruta gehiago*) áll, a *baino* pedig megmarad a két elem között.
+> A *Gehiago* és a *gutxiago* a főnév **után** áll (*fruta gehiago*), és ha nincs főnév, az ige előtt (*gehiago ikasten du*); a *baino* a helyén marad, a második tag után (*barazkiak baino*).
 
 ## Középfok határozószókkal
 
@@ -156,9 +155,9 @@ Ha **cselekvéseket** vagy **mennyiségeket** hasonlítasz össze, a *gehiago / 
 
 ## Tagadás: "kevésbé, mint"
 
-A "kevésbé, mint" kifejezésére a természetes formula a **gutxiago + baino**:
+A "kevésbé, mint" kifejezésére a természetes formula a **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander kevesebbet dolgozik nálam.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander kevesebbet dolgozik nálam.
 
 Vagy a megfordított középfokkal:
 

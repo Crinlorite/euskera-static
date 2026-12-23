@@ -46,14 +46,14 @@ exercises:
   explanation: Вие = zuek; формата на глагола е "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Как казваш "Аз не съм студент"?
+  prompt: "Как казваш \"Аз не съм студент\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'На баски отрицанието е: ПОДЛОГ + ez + ГЛАГОЛ + сказуемно определение.'
+  explanation: "На баски отрицанието е: ПОДЛОГ + ez + ГЛАГОЛ + сказуемно определение."
 ---
 
 В стандартния баски (*euskara batua*) има седем лични местоимения:

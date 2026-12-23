@@ -59,7 +59,7 @@ Para el origen usa **Nongoa zara?** y responde con el lugar + sufijo **`-(e)ko`*
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Tras consonante el sufijo se adapta ortográficamente (*Madril* → *Madrilgoa*). Con la práctica sale solo.
+> Tras **-n** o **-l** la *k* del sufijo pasa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Tras las demás consonantes sigue siendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con la práctica sale solo.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 

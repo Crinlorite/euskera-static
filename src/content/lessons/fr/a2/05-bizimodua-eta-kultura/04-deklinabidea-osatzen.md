@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" signifie…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" signifie…"
   options:
-  - J'ai acheté un cadeau d'un ami
-  - J'ai acheté un cadeau pour un ami
-  - J'ai acheté un cadeau avec un ami
-  - J'ai acheté un cadeau à cause d'un ami
+    - "J'ai acheté un cadeau de l'ami"
+    - "J'ai acheté un cadeau pour l'ami"
+    - "J'ai acheté un cadeau avec l'ami"
+    - "J'ai acheté un cadeau à cause de l'ami"
   answer: 1
-  explanation: 'Le suffixe *-rentzat* est le cas destinatif : "pour X". *Lagunarentzat* = pour l''ami.'
+  explanation: "Le suffixe *-rentzat* est le cas destinatif : \"pour X\". *Lagunarentzat* = pour l'ami."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Que signifie "Bilboraino joan zen" ?
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* indique une direction approximative ("vers"). *Mendirantz* = vers la montagne.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: À cause de l'ami = lagun___ .
-  answers:
-  - arengatik
-  explanation: Cas causal NORENGATIK = -engatik. *Lagunarengatik* = à cause de l'ami.
+  prompt: "À cause de l'ami = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Cas causal NORENGATIK. Au singulier, avec ou sans *-ren-* : *lagunarengatik* = *lagunagatik* = à cause de l'ami. Au pluriel, *-engatik* : *lagunengatik* = à cause des amis."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: pour (destinataire, NORENTZAT)
-  - eu: -(r)aino
-    es: jusqu'à (NORAINO)
-  - eu: -(r)antz
-    es: vers (NORANTZ)
-  - eu: -engatik
-    es: à cause de (NORENGATIK)
-  - eu: -(e)ko
-    es: de (lieu/temps, NONGO/NOIZKO)
-  - eu: niretzat
-    es: pour moi
-  - eu: guretzat
-    es: pour nous
-  - eu: mendira arte = mendiraino
-    es: jusqu'à la montagne
-  - eu: etxerantz
-    es: vers la maison
-  - eu: zergatik
-    es: pourquoi ? (motif)
-  - eu: Bilboko
-    es: de Bilbao (attributif)
-  - eu: gaurko
-    es: d'aujourd'hui
-  - eu: atzoko
-    es: d'hier
+    - { eu: "-(r)entzat", es: "pour (destinataire, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "jusqu'à (NORAINO)" }
+    - { eu: "-(r)antz", es: "vers (NORANTZ)" }
+    - { eu: "-engatik", es: "à cause de (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "de (lieu/temps, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "pour moi" }
+    - { eu: "guretzat", es: "pour nous" }
+    - { eu: "mendiraino", es: "jusqu'à la montagne" }
+    - { eu: "etxerantz", es: "vers la maison" }
+    - { eu: "zergatik", es: "pourquoi ? (motif)" }
+    - { eu: "Bilboko", es: "de Bilbao (attributif)" }
+    - { eu: "gaurko", es: "d'aujourd'hui" }
+    - { eu: "atzoko", es: "d'hier" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** q
 
 | Nom | Forme | Français |
 |---|---|---|
-| niretzat | *niretzat* | pour moi |
-| zuretzat | *zuretzat* | pour toi |
-| beretzat / harentzat | *beretzat* | pour lui/elle |
-| guretzat | *guretzat* | pour nous |
-| zuentzat | *zuentzat* | pour vous |
-| haientzat | *haientzat* | pour eux/elles |
+| ni | *niretzat* | pour moi |
+| zu | *zuretzat* | pour toi |
+| bera / hura | *beretzat* / *harentzat* | pour lui/elle |
+| gu | *guretzat* | pour nous |
+| zuek | *zuentzat* | pour vous |
+| haiek | *haientzat* | pour eux/elles |
 | Lander | *Landerrentzat* | pour Lander |
 | la mère | *amarentzat* | pour la mère |
 | les amis | *lagunentzat* | pour les amis |
@@ -142,7 +128,7 @@ Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** q
 | Vers la montagne | *mendi**rantz*** |
 | Vers la maison | *etxe**rantz*** |
 | Vers le sud | *hego**rantz*** |
-| Vers toi | *zu**rantz*** |
+| Vers toi | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Je me suis dirigé(e) vers la maison.
 >
@@ -156,9 +142,9 @@ Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom
 
 | Nom | Forme | Français |
 |---|---|---|
-| nigatik | *nigatik* | à cause de moi |
-| zugatik | *zugatik* | à cause de toi |
-| beragatik / harengatik | *beragatik* | à cause de lui/elle |
+| ni | *nigatik* | à cause de moi |
+| zu | *zugatik* | à cause de toi |
+| bera / hura | *beragatik* / *harengatik* | à cause de lui/elle |
 | Lander | *Landerrengatik* | à cause de Lander |
 | la mère | *amarengatik* | à cause de la mère |
 | l'amour | *maitasunarengatik* | pour l'amour |
@@ -170,7 +156,7 @@ Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Pourquoi as-tu fait ça ? — Pour toi.
 
-> **Note :** distinguez *-engatik* (cause : "à cause de") de *-rentzat* (destinataire : "pour"). En français, « pour » peut couvrir les deux (« merci pour… »), mais en basque, ce sont deux terminaisons distinctes.
+> **Note :** distinguez *-engatik* (cause : « à cause de », « pour ») de *-rentzat* (destinataire : « pour »). En français, « pour » couvre les deux sens ; les exemples lèvent l'ambiguïté : *zuregatik egin dut* = je l'ai fait **à cause de** toi ; *zuretzat egin dut* = je l'ai fait **pour** toi.
 
 ## NONGO / NOIZKO — de quel lieu / moment
 
@@ -184,7 +170,7 @@ Vous avez déjà vu *NON* (-an : en) au niveau A1. **NONGO** et **NOIZKO** trans
 | L'examen **de** demain | *Bihar**ko** azterketa* |
 | La fête **de** juillet | *Uztaileko jaia* |
 
-> C'est le cas **NONGO/NOIZKO** (-ko / -tako après une consonne) : "d'où" / "de quand" au sens attributif.
+> C'est le cas **NONGO/NOIZKO** (-ko après une voyelle : *Bilboko, etxeko* ; -eko après une consonne : *uztaileko* ; avec les adverbes, -ko ou -go : *gaurko, oraingo*) : « d'où » / « de quand » au sens attributif.
 
 | Forme | Pour quoi |
 |---|---|
@@ -206,7 +192,7 @@ Vous avez déjà vu *NON* (-an : en) au niveau A1. **NONGO** et **NOIZKO** trans
 | NORANTZ | -rantz | vers où ? | *etxerantz* |
 | NORENGATIK | -engatik | à cause de qui/quoi ? | *euriagatik* |
 | NONGO | -ko | d'où (attribut) ? | *Donostiako* |
-| NOIZKO | -ko / -tako | de quand ? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | de quand ? | *gaurko, atzoko, oraingo* |
 
 ## Mini-texte de synthèse
 
@@ -231,9 +217,9 @@ Maintenant, vous maîtrisez tous les cas de base :
 | NORAINO | jusqu'où ? | -raino | *etxeraino* |
 | NORANTZ | vers où ? | -rantz | *etxerantz* |
 | NORENGATIK | à cause de qui ? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumental | -z | *etxez* |
+| ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitif (négation) | -rik | *etxerik (ez dago)* |
 
-> **Défi A2 :** écrivez une phrase avec chaque cas en utilisant le nom *Garazi*. Vous verrez comment toute la mécanique du basque fonctionne sur une seule personne.
+> **Défi A2 :** écrivez une phrase avec chaque cas en utilisant le nom *herri* (village). Vous verrez comment toute la mécanique du basque fonctionne sur un seul mot.
 
 > **Note pédagogique :** ces déclinaisons sont la "porte d'entrée vers le B1" : si vous les maîtrisez, vous pouvez déjà construire des phrases riches en informations (destination, motif, attribut, direction). Au niveau B1, les usages abstraits sont approfondis et quelques autres sont ajoutés (instrumental avec valeur causale, partitif étendu).

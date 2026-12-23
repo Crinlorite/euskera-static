@@ -11,7 +11,7 @@ curriculum:
   - { id: a2-healthy-habits, title: 'Hábitos saludables (kirola egin, ondo lo egin, fruta jan, erre, alkohola)' }
   # Bloque 2: medio ambiente y sociedad
   - { id: a2-environment, title: 'Medio ambiente (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)' }
-  - { id: a2-civic-life, title: 'Vida social y cívica (auzoa, herria, partehartzea, boluntariotza, jaiak)' }
+  - { id: a2-civic-life, title: 'Vida social y cívica (auzoa, herria, parte-hartzea, boluntariotza, jaiak)' }
   # Bloque 3: imperativo (agintera) y consejos
   - { id: a2-agintera-intro, title: 'Imperativo (agintera): formas básicas afirmativas (zatoz, hartu, joan zaitez)' }
   - { id: a2-agintera-uses, title: 'Usos del imperativo: instrucciones, consejos, peticiones (mesedez, hartu eseri)' }
@@ -22,9 +22,9 @@ curriculum:
   - { id: a2-past-trinkoak, title: 'Pasado de verbos sintéticos (joan/etorri/ibili/eduki/jakin: nindoan, nentorren, nenbilen, neukan, nekien)' }
   - { id: a2-past-time-markers, title: 'Marcadores de pasado completo (atzo, joan den astean, duela X urte, orduan, gero)' }
   - { id: a2-past-narrative, title: 'Narrar una experiencia: encadenar acciones en pasado (lehenengo... gero... azkenean)' }
-  # Bloque 5: aspecto imperfecto (iragan ez burutua) y contraste
+  # Bloque 5: aspecto imperfecto (iragan ez-burutua) y contraste
   - { id: a2-past-imperfect, title: 'Pasado imperfecto: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)' }
-  - { id: a2-perfect-vs-imperfect, title: 'Contraste burutua/ez burutua: hechos puntuales vs hábitos y descripciones del pasado' }
+  - { id: a2-perfect-vs-imperfect, title: 'Contraste burutua/ez-burutua: hechos puntuales vs hábitos y descripciones del pasado' }
   - { id: a2-past-progressive, title: 'Pasado progresivo (puntukaria): -tzen ari nintzen / nenbilen' }
   # Bloque 6: NOR-NORI-NORK y NOR-NORI
   - { id: a2-nor-nori-nork, title: 'NOR-NORI-NORK presente (eman dizut, esan diot, erakutsi digute)' }
@@ -92,5 +92,5 @@ curriculum:
   - { id: a2-home-extended, title: 'Casa ampliada (alokairua, etxebizitza, auzoa, garajea, lorategia, terraza)' }
   - { id: a2-jobs-extended, title: 'Oficios ampliados (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)' }
   # Bloque 13: cultura y comparación cultural
-  - { id: a2-festivals, title: 'Fiestas y tradiciones (San Juan sua, Olentzero, Korrika, jai herrikoiak)' }
+  - { id: a2-festivals, title: 'Fiestas y tradiciones (San Joan sua, Olentzero, Korrika, jai herrikoiak)' }
   - { id: a2-routines-compare, title: 'Comparar rutinas y costumbres (lehen... orain..., bertan... bestea... )' }

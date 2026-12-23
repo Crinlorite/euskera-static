@@ -48,10 +48,9 @@ exercises:
   explanation: 'المضارع + -nean: egiten du → egiten du**enean** (عندما تمطر). لاحقة *-n* من درس الأمس + *-ean* من درس اليوم: القطع تتناسب معًا.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: بعد العشاء، نخرج للتنزه = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'اسم المفعول + *ondoren* = بعد...: afaldu ondoren. (يمكن أيضًا استخدام *afaldu eta gero*.)'
+  prompt: "بعد العشاء، نخرج للتنزه = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "اسم المفعول + *ondoren* = بعد...: afaldu ondoren. (يمكن أيضًا استخدام *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ exercises:
 
 ## الإضافة: BITARTEAN (بينما)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — بينما ينام الطفل، يشرب الأجداد القهوة.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — بينما ينام الطفل، يشرب الأجداد القهوة.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — بينما تستعد، أنا أُخرِج السيارة.
 

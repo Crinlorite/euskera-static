@@ -146,7 +146,7 @@ Entà respóner, ajustam **`-ra`** ath lòc de destinacion. Eth patron s'adapte 
 | Madril | **Madrilera** | *Madrilera doaz.* — Van tà Madrid. |
 | mendi (montanha) | **mendira** | *Mendira goaz larunbatean.* — Anam tà era montanha eth dissabte. |
 
-> **Mini-truc:** *non* → *nora* seguissen eth madeish patron que *kale-an* → *kale-ra*. Se sabs formar *Bilbon* (en Bilbao), ja sabs formar *Bilbora* (tà Bilbao): cambia *-n* per *-ra*. Se sabs formar *Madrilen*, sabs formar *Madrilera*.
+> **Mini-truc:** *non* → *nora* seguissen eth madeish patron que *kale-an* → *kale-ra*. Se sabs formar *Bilbon* (en Bilbao), ja sabs formar *Bilbora* (tà Bilbao): cambia *-n* per *-ra*. Se sabs formar *Madrilen*, sabs formar *Madrilera*. Atencion damb *Iruñea*: era sua `-a` finau ei er article e se pèrd dauant *-ra*: *Iruñean*, mès *Iruñera*.
 
 ## Zertara? — "Tà qué?"
 
@@ -159,7 +159,7 @@ Entà demandar tà **qué** vas (damb quin objectiu), s'use **Zertara zoaz?** e 
 | *Zertara goaz mendira?* | *Ibiltzera.* — Tà caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Tà nadar. |
 
-> **Patron:** *(vèrb en participi) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "anar a + infinitiu".
+> **Patron:** *(arraïc deth vèrb: eth participi sense -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "anar a + infinitiu".
 
 ## Mini-convèrsa
 

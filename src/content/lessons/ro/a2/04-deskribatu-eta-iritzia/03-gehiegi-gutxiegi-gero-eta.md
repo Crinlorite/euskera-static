@@ -176,13 +176,13 @@ Pentru a nuanța comparațiile:
 | Ceva / un pic | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un pic mai mic) |
 | Destul de | *dezente* | *Dezente hobea* (considerabil mai bun) |
 | Mult | *askoz* | *Askoz hobea* (mult mai bun) |
-| Foarte mult | *askoz hobea / askoz garestiagoa* | |
+| Foarte mult | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Această casă este mult mai mare decât a ta.
 >
 > *Pixka bat goizago etorriko naiz.* — Voi veni puțin mai devreme.
 
-## *Hain... ezen* / *hainbeste...* (registru elevat)
+## *Hain... ezen* (registru elevat) / *hainbeste...*
 
 Dincolo de nivelul A2 strict, este util să recunoașteți:
 

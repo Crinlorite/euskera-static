@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" significa…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": aquí \"banaiz\" significa…"
   options:
-  - Estoi
-  - Soi
-  - Si soi
-  - No soi
+    - "Estoi"
+    - "Soi"
+    - "Si soi"
+    - "No soi"
   answer: 2
-  explanation: '*Ba-* prefixau a o verbo en o contexto adecuau introduce condición: *banaiz* = "si soi / si estoi". L''atro uso de *ba-* (afirmativo intensivo "sí que soi") amaneix en atros contextos.'
+  explanation: "*Ba-* prefixau a o verbo en o contexto adecuau introduce condición: *banaiz* = \"si soi / si estoi\". L'atro uso de *ba-* (afirmativo intensivo \"sí que soi\") amaneix en atros contextos."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" significa…'

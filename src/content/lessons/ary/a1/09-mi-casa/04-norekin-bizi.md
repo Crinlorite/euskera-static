@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: بوحدي
-  - eu: lagunarekin
-    es: مع صاحب/صاحبة
-  - eu: gurasoekin
-    es: مع الوالدين
-  - eu: bikotekidearekin
-    es: مع الشريك/الشريكة
-  - eu: anaiarekin
-    es: مع خويا
-  - eu: pisukideekin
-    es: مع ناس شاركين معايا الشقة
+    - { eu: "bakarrik", es: "بوحدي" }
+    - { eu: "lagunarekin", es: "مع الصاحب/الصاحبة" }
+    - { eu: "gurasoekin", es: "مع الوالدين" }
+    - { eu: "bikotekidearekin", es: "مع الشريك/الشريكة" }
+    - { eu: "anaiarekin", es: "مع الخو" }
+    - { eu: "pisukideekin", es: "مع ناس شاركين معايا الشقة" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: اللاحقة -rekin (ديال المصاحبة) كتعني…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: مع منين ساكن؟
-  - eu: bakarrik bizi naiz
-    es: ساكن بوحدي
-  - eu: gurasoekin bizi naiz
-    es: ساكن مع والديا
-  - eu: lagunarekin bizi naiz
-    es: ساكن مع صاحب/صاحبة
-  - eu: lagunekin bizi naiz
-    es: ساكن مع صحابي
-  - eu: bikotekidearekin
-    es: مع الشريكة ديالي
-  - eu: senarrarekin
-    es: مع راجلي
-  - eu: emaztearekin
-    es: مع مراتي
-  - eu: anaiarekin / arrebarekin
-    es: مع خويا / ختي
-  - eu: pisukidea
-    es: اللي شارك معايا الشقة
-  - eu: txakurrarekin
-    es: مع الكلب
-  - eu: katuarekin
-    es: مع المش
-  - eu: alokairuan bizi naiz
-    es: ساكن بالكرا
-  - eu: nire pisua da
-    es: الشقة ديالي (ملك)
+    - { eu: "Norekin bizi zara?", es: "مع منين ساكن؟" }
+    - { eu: "bakarrik bizi naiz", es: "ساكن بوحدي" }
+    - { eu: "gurasoekin bizi naiz", es: "ساكن مع والديا" }
+    - { eu: "lagunarekin bizi naiz", es: "ساكن مع صاحبي/صاحبتي" }
+    - { eu: "lagunekin bizi naiz", es: "ساكن مع صحابي" }
+    - { eu: "bikotekidearekin", es: "مع الشريكة ديالي" }
+    - { eu: "senarrarekin", es: "مع راجلي" }
+    - { eu: "emaztearekin", es: "مع مراتي" }
+    - { eu: "anaiarekin / arrebarekin", es: "مع خويا / ختي" }
+    - { eu: "pisukidea", es: "اللي شارك معايا الشقة" }
+    - { eu: "txakurrarekin", es: "مع الكلب" }
+    - { eu: "katuarekin", es: "مع المش" }
+    - { eu: "alokairuan bizi naiz", es: "ساكن بالكرا" }
+    - { eu: "nire pisua da", es: "الشقة ديالي (ملك)" }
 ---
 
 واحد من الأسئلة الأساسية باش تتعرف على شي حد هو **Norekin bizi zara?** — "مع منين ساكن؟". الجواب كيستعمل اللاحقة **`-(r)ekin`**، اللي كتسمى **ديال المصاحبة**، وهي "مع" ديال الصحبة فالباسكية.
@@ -99,7 +79,7 @@ exercises:
 | txakurra (الكلب) | **txakurrarekin** | مع الكلب |
 | bikotekidea (الشريك) | **bikotekidearekin** | مع الشريك |
 
-> مع الأسماء العلم ومع *bat* كتزاد **-(e)kin** نيشان، بلا أداة التعريف: *Miren + ekin → Mirenekin* (مع Miren)، *lagun batekin* (مع واحد صاحبي).
+> مع الأسماء العلم ومع *bat* كتزاد **-(r)ekin** نيشان، بلا أداة التعريف (*-ekin* من بعد حرف ساكن، *-rekin* من بعد حرف علة): *Miren + ekin → Mirenekin* (مع Miren)، *Ane + rekin → Anerekin* (مع Ane)، *lagun batekin* (مع واحد صاحبي).
 
 ## الجمع
 
@@ -137,7 +117,7 @@ exercises:
 
 ## محادثة نموذجية
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

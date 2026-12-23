@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = مكتب الاستقبال (من الفعل *hartu*، يستلم). الخيارات الأخرى: مسبح، مطبخ ومصعد.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: لقد قمت بحجز لليلتين = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = يقوم بحجز. *Bi gauetarako* = لليلتين (لاحقة الغاية -rako).'
+  prompt: "لقد قمت بحجز لليلتين = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = يقوم بحجز. *Bi gautarako* = لليلتين (لاحقة الغاية: مع *bi*، يأتي *gau* نكرة، *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: في أي ساعة يجب مغادرة الغرفة؟ = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ exercises:
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — مرحبًا، أود أن أقوم بحجز لعطلة نهاية الأسبوع القادمة.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — غرفة مزدوجة، لليلتين، من فضلك.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — غرفة مزدوجة، لليلتين، من فضلك.
 >
-> ***Gosaria barne** dago?* — هل الإفطار مشمول؟
+> ***Gosaria barne** da?* — هل الإفطار مشمول؟
 >
 > ***Zenbat da gaua**?* — كم سعر الليلة؟
 
@@ -116,7 +115,7 @@ exercises:
 
 ## في مكتب الاستقبال
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

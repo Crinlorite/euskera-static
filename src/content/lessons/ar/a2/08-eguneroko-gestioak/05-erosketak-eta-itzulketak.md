@@ -22,14 +22,14 @@ exercises:
   explanation: 'اللاحقة *-egi* من الوحدة 04 (gehiegi/gutxiegi) تُطبّق على المقاس: handi**egi**a = كبير جدًا؛ txiki**egi**a = صغير جدًا.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: تريد إرجاع شيء ما واستعادة نقودك. تقول...
+  prompt: "تريد إرجاع شيء ما واستعادة نقودك. تقول..."
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = إرجاع المال. *Itzuli* هو الفعل الرئيسي في الدرس: يعني "يُرجع" و"يعود".'
+  explanation: "*Dirua itzuliko didazue?* = هل تُرجعون لي المال؟ *Itzuli* هو الفعل الرئيسي في الدرس: يعني \"يُرجع\" و\"يعود\". انتبه: *Dirua itzuli nahi nuke* تعني \"(أنا) أود أن أُرجع المال\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: لتغيير أو إرجاع شيء ما، سيطلبون منك دائمًا تقريبًا...
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = الإيصال. بدون إيصال لا توجد جنة (ولا استرجاع).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: هل يمكنني تجربة هذا البنطال؟ = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = يجرّب. مع صيغة الإمكانية (ahalera): probatu **ditzaket** (بصيغة الجمع: كلمة "praka" تأتي بصيغة الجمع).'
+  prompt: "هل يمكنني تجربة هذا البنطال؟ = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = يجرّب. مع صيغة الإمكانية (ahalera): probatu **ditzaket** أو، مع الجذر، **proba ditzaket** (بصيغة الجمع: كلمة \"praka\" تأتي بصيغة الجمع)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: إنه صغير عليّ؛ أريد تغييره = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: يجرّب
-  - eu: probalekua
-    es: غرفة القياس
-  - eu: neurria / talla
-    es: المقاس
-  - eu: ondo geratzen zait
-    es: يناسبني جيدًا
-  - eu: txikiegia
-    es: صغير جدًا
-  - eu: handiegia
-    es: كبير جدًا
-  - eu: aldatu
-    es: يغيّر
-  - eu: itzuli
-    es: يُرجع
-  - eu: dirua itzuli
-    es: إرجاع المال
-  - eu: tiketa
-    es: الإيصال
-  - eu: merkealdiak
-    es: التخفيضات
-  - eu: deskontua
-    es: الخصم
-  - eu: beste kolore batean
-    es: بلون آخر
-  - eu: akats bat dauka
-    es: به عيب
+    - { eu: "probatu", es: "يجرّب" }
+    - { eu: "probagela", es: "غرفة القياس" }
+    - { eu: "neurria / talla", es: "المقاس" }
+    - { eu: "ondo geratzen zait", es: "يناسبني جيدًا" }
+    - { eu: "txikiegia", es: "صغير جدًا" }
+    - { eu: "handiegia", es: "كبير جدًا" }
+    - { eu: "aldatu", es: "يغيّر" }
+    - { eu: "itzuli", es: "يُرجع" }
+    - { eu: "dirua itzuli", es: "إرجاع المال" }
+    - { eu: "tiketa", es: "الإيصال" }
+    - { eu: "merkealdiak", es: "التخفيضات" }
+    - { eu: "deskontua", es: "الخصم" }
+    - { eu: "beste kolore batean", es: "بلون آخر" }
+    - { eu: "akats bat dauka", es: "به عيب" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ exercises:
 | العربية | اللغة الباسكية |
 |---|---|
 | هل يمكنني تجربته؟ | *Probatu dezaket?* |
-| غرفة القياس | *probalekua* |
+| غرفة القياس | *probagela* |
 | المقاس | *neurria / talla* |
 | ما هو مقاسك؟ | *Zein neurri erabiltzen duzu?* |
 | يناسبني جيدًا / سيئًا | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ exercises:
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ exercises:
 
 ## التخفيضات والأسعار (مراجعة سريعة)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — توجد تخفيضات: كل شيء بخصم 50%!
+> ***Merkealdiak** daude: dena **% 50ean**!* — توجد تخفيضات: كل شيء بخصم 50%!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — مع الخصم، فقط 19,95 يورو.
 >

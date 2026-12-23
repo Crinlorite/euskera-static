@@ -205,7 +205,7 @@ Tà exprimir era **causa** ("perque"), as dues vies:
 
 1. **Non te'n desbrembes dera doble cara: -ela en afirmatiu, -enik en negatiu d'opinion.**
 2. **Eth sufix -ela se pegue ath vèrb conjugat**, non ath participi: *etorriko da → etorriko **dela***.
-3. **En aranés, eth dobte demane subjontiu**, en basc non i a cap de diferéncia clara: *uste dut ondo dagoela* (credi qu'ei ben) e *zalantza dut ondo dagoenik* (dopti que sigue ben) empleguen formes diferentes mès non un "subjontiu" formau.
+3. **Se era opinion ei fòrça fòrta, en aranés emplegues eth subjontiu**, en basc non i a cap de diferéncia clara: *uste dut ondo dagoela* (credi qu'ei ben) e *ez dut uste ondo dagoenik* (non credi que sigue ben) empleguen sufixi diferents mès non un "subjontiu" formau.
 
 > **Nòta pedagogica:** era formula *Nire ustez + frasa + -lako + frasa* ei probablament era esturmenta de A2 mès rendabla tà opinar e argumentar. Exemple modèl:
 >

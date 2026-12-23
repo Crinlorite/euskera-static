@@ -116,7 +116,7 @@ Pa dicir **ónde ta** daqué, amiesta'l sufixu **`-(e)an`** al llugar:
 | Final del llugar | Patrón | Exemplu |
 |---|---|---|
 | -a (orgánica, como *Donostia*) | + n | Donostia → **Donostian** |
-| Vocal ensin -a final (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vocal ensin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nombres comunes) / + n (nombres propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonante (*Madril*, *lur*) | + en (nomes propios) / + ean (nomes comunes) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Avisu pa pallabres como *kale* (cai): cuando lleven l'artículu *kalea* ("la cai"), quítase la `-a` del artículu enantes d'amestar el sufixu: *kalea* → *kale-an* = **kalean** ("na cai").

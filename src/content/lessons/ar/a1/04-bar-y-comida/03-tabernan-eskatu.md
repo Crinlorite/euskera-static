@@ -100,15 +100,15 @@ exercises:
 
 هذا يحل لك 80% من المواقف. لاحظ شيئين:
 
-1. يفقد الاسم النهاية `-a` عندما يأتي مع **bat**: *kafea* → *kafe bat*.
+1. يفقد الاسم النهاية `-a` عندما يأتي مع **bat**: *kafea* → *kafe bat*. إذا كانت `-a` جزءًا من الكلمة وليست أداة التعريف (*gazta*، *tortilla*)، تبقى: *gazta bat*، *tortilla bat*.
 2. توضع **mesedez** في النهاية، مفصولة بوقفة.
 
 | تطلب | باللغة الباسكية |
 |---|---|
 | فنجان قهوة | *Kafe bat, mesedez.* |
-| كأس بيرة صغير | *Zurito bat, mesedez.* |
+| زوريتو (نصف كأس) | *Zurito bat, mesedez.* |
 | ماء | *Ur bat, mesedez.* |
-| كأس نبيذ أحمر | *Ardo gorri bat, mesedez.* |
+| كأس نبيذ أحمر | *Ardo beltz bat, mesedez.* |
 | كأس سيدر | *Sagardo bat, mesedez.* |
 
 ## صيغ أخرى مع الأفعال

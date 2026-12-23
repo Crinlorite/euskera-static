@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: الخدمة
-  - eu: lanbidea
-    es: الحرفة / المهنة
-  - eu: soldata / lansaria
-    es: الخلصة
-  - eu: lanaldia
-    es: وقت الخدمة
-  - eu: lanaldi osokoa
-    es: الوقت الكامل
-  - eu: lanaldi erdikoa
-    es: نص الوقت
-  - eu: lankidea
-    es: صاحبي/صاحبتي فالخدمة
-  - eu: nagusia
-    es: الشاف / الشافة
-  - eu: langilea
-    es: خدام/خدامة
-  - eu: enpresa
-    es: شركة
-  - eu: kontratua
-    es: كونترا (عقد)
-  - eu: oporrak
-    es: العطلة
-  - eu: lan-elkarrizketa
-    es: مقابلة ديال الخدمة
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: التجربة
-  - eu: lanpostua
-    es: منصب الخدمة
-  - eu: lanbide elkargoa
-    es: هيئة مهنية
+    - { eu: "lana", es: "الخدمة" }
+    - { eu: "lanbidea", es: "الحرفة / المهنة" }
+    - { eu: "soldata / lansaria", es: "الخلصة" }
+    - { eu: "lanaldia", es: "وقت الخدمة" }
+    - { eu: "lanaldi osoa", es: "الوقت الكامل" }
+    - { eu: "lanaldi erdia", es: "نص الوقت" }
+    - { eu: "lankidea", es: "صاحبي/صاحبتي فالخدمة" }
+    - { eu: "nagusia", es: "الشاف / الشافة" }
+    - { eu: "langilea", es: "خدام/خدامة" }
+    - { eu: "enpresa", es: "شركة" }
+    - { eu: "kontratua", es: "كونترا (عقد)" }
+    - { eu: "oporrak", es: "العطلة" }
+    - { eu: "lan-elkarrizketa", es: "مقابلة ديال الخدمة" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "التجربة" }
+    - { eu: "lanpostua", es: "منصب الخدمة" }
+    - { eu: "lanbide elkargoa", es: "هيئة مهنية" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | بياع | *saltzailea* |
 | بناي | *igeltseroa* |
 | بلومبي | *iturgina* |
-| تريسيان | *elektrizista* |
+| تريسيان | *elektrikaria* |
 
 > **حيلة:** بزاف ديال المهن كيساليو بـ **-le**، **-tzaile** ولا **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. هادو لواحق كتستعمل بزاف.
 

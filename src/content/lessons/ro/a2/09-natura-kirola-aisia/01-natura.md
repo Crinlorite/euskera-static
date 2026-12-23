@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = poteca (bide + zidor, drum îngust). Pe unde merge un *mendizale* adevărat.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: Râul trece prin vale = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = valea; cu -tik: haranetik. Indiciul îți dă cuvântul; tu pui rădăcina.'
+  prompt: "Râul trece prin vale = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = valea; cu -tik: haran**e**tik (după consoană, substantivele comune introduc un -e- de legătură; compară cu mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Am coborât de pe vârf = gailurretik ___ gara.

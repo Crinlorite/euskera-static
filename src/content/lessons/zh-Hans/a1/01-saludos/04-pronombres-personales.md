@@ -46,14 +46,14 @@ exercises:
   explanation: “你们”对应 zuek；动词形式是“zarete”。
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: 你如何说“我不是学生”？
+  prompt: "你如何说“我不是学生”？"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 在巴斯克语中，否定的语序是：主语 + ez + 动词 + 表语。
+  explanation: "在巴斯克语中，否定的语序是：主语 + ez + 动词 + 表语。"
 ---
 
 在标准巴斯克语 (*euskara batua*) 中，有七个人称代词：

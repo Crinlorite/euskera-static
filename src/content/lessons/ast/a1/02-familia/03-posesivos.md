@@ -51,7 +51,7 @@ Los posesivos n'eusquera colóquense **delantre del sustantivu**, igual que n'as
 |---|---|---|---|
 | ni | **nire** | nire ama | la mio madre |
 | zu | **zure** | zure aita | el to padre |
-| hura | **bere** | bere arreba | la so hermana (d'él/ella) |
+| hura | **bere** | bere arreba | la so hermana (d'él) |
 | gu | **gure** | gure etxea | la nuesa casa |
 | zuek | **zuen** | zuen lagunak | los vuesos amigos |
 | haiek | **beren** | beren autoa | el so coche (d'ellos) |
@@ -65,4 +65,4 @@ Combina lo aprendío pa describir a la to familia:
 - *Nire aita Mattin da.* — El mio padre ye Mattin.
 - *Zure ama nongoa da?* — ¿De ónde ye la to madre?
 - *Bere arreba Donostiakoa da.* — La so hermana ye de Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Los nuesos güelos viven en Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Los nuesos güelos viven en Bilbao.

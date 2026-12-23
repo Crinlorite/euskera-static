@@ -130,7 +130,7 @@ exercises:
 Салатите, супите и бобовите храни са обичайни:
 
 - *entsalada mistoa* — смесена салата
-- *errusiar entsalada* — руска салата
+- *entsalada errusiarra* — руска салата
 - *zopa* — супа
 - *porrusalda* — супа от праз и картофи
 - *babarrunak* — боб
@@ -160,7 +160,8 @@ exercises:
 
 ## Edariak (напитки)
 
-- *ardo gorria / beltza* — червено вино
+- *ardo beltza* — червено вино
+- *ardo gorria* — розе или кларет
 - *ardo zuria* — бяло вино
 - *garagardoa* — бира
 - *sagardoa* — сидър

@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia*는 *arrain*(생선)에서 왔습니다. 접미사 *-ra*는 목적지를 나타냅니다: "생선 가게에 간다".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: 정육점 = ___ (관사를 포함한 단수형 전체 단어).
-  answers:
-  - harategia
-  - Harategia
-  explanation: '*haragi*(고기) + *-tegi*(''장소'', *-degi*의 변형) + *-a*(관사)에서 유래했습니다.'
+  prompt: "정육점 = ___ (관사를 포함한 단수형 전체 단어)."
+  answers: ["harategia", "Harategia"]
+  explanation: "*haragi*(고기) + *-tegi*(장소. 일부 단어에서는 *n*이나 *l* 뒤에 *-degi*) + *-a*(관사)에서 유래했습니다."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Euskal Herria에서 장을 보러 갈 때, 특히 마을이나 동네에서는 �
 | *hipermerkatua* | 대형 마트 | 대규모 매장 |
 | *azoka* / *plaza* | 시장 / 광장 | 여러 가판대 |
 
-## 숨겨진 힌트: *-degi*
+## 숨겨진 힌트: *-tegi* / *-degi*
 
-많은 가게 이름이 **-degi**로 끝납니다. 이것은 '...이 있는 곳'을 의미하는 오래된 접미사입니다:
+많은 가게 이름이 **-tegi**로 끝납니다(*n*이나 *l* 뒤에는 **-degi**, *okindegi*와 *arrandegi*처럼). 이것은 '...이 있는 곳'을 의미하는 오래된 접미사입니다:
 
 - *ogi* (빵) → **okindegia** (빵집)
 - *haragi* (고기) → **harategia** (정육점)
 - *arrain* (생선) → **arrandegia** (생선 가게)
 - *gozo* (달콤한 것) → **gozotegia** (제과점)
 
-> *-degi* 패턴을 발견하면, 전에 본 적 없는 다른 가게들도 알아볼 수 있을 것입니다.
+> *-tegi* / *-degi* 패턴을 발견하면, 전에 본 적 없는 다른 가게들도 알아볼 수 있을 것입니다.
 
 ## 기타 유용한 장소
 

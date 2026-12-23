@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: en tren
-  - eu: autobusez
-    es: en autobús
-  - eu: hegazkinez
-    es: en avió
-  - eu: kotxez
-    es: en cotxe
-  - eu: oinez
-    es: a peu
-  - eu: bizikletaz
-    es: en bici
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "hegazkinez", es: "en avió" }
+    - { eu: "autoz", es: "en cotxe" }
+    - { eu: "oinez", es: "a peu" }
+    - { eu: "bizikletaz", es: "en bici" }
 ---
 
 Comença la unitat viatgera. Primera parada: **els mitjans de transport** i els verbs per fer-los servir. Amb l'instrumental *-z* que ja coneixes de l'A1, dir "en tren" o "amb bici" és un sufix.
@@ -100,7 +94,7 @@ Comença la unitat viatgera. Primera parada: **els mitjans de transport** i els 
 | L'autobús | *autobusa* | *autobusez* |
 | L'avió | *hegazkina* | *hegazkinez* |
 | El vaixell | *itsasontzia* | *itsasontziz* |
-| El cotxe | *kotxea / autoa* | *kotxez / autoz* |
+| El cotxe | *autoa* (coloquial: *kotxea*) | *autoz* |
 | La bicicleta | *bizikleta* | *bizikletaz* |
 | A peu | — | *oinez* |
 

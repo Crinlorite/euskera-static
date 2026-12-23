@@ -32,14 +32,14 @@ exercises:
   explanation: 'Движение + **-tzera**: ikastera etorri naiz (дойдох да уча), bazkaltzera noa (отивам да обядвам).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"Дойдох да ти помогна" = …'
+  prompt: "\"Дойдох да ти помогна\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (движение) + laguntz**era** = дойдох да (ти) помогна. Останалите: "това е, за да ти помогне", "помогнах ти" и "ти ми помагаш".'
+  explanation: "Etorri (движение) + laguntz**era** = дойдох да (ти) помогна. Останалите: \"това е, за да ти помогне\", \"помогнах ти\" и \"ти ми помагаш\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Трябват ми очила за четене = betaurrekoak behar ditut ___.

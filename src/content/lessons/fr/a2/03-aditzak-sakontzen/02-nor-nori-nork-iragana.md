@@ -83,11 +83,11 @@ Le NOR-NORI-NORK au passé suit la même logique que le présent, mais avec les 
 
 ## La formule
 
-> **partizipioa + n-i-NORI-NORK + n** (final)
+> **partizipioa + NORK + i + NORI + n** (final) — au passé, celui qui fait passe devant : *n-i-zu-n* (je te le), *zen-i-da-n* (tu me le), *z-i-da-n* (il me le), *gen-i-o-n* (nous le lui), *z-i-o-te-n* (ils le lui)
 
 Par rapport au présent, ce qui change c'est :
 
-- Le **d-** initial devient **n-** ou **z-** (comme dans *dut → nuen*).
+- La marque de celui qui fait (NORK) passe de la fin au début : **n-** (nik), **zen-** (zuk), **gen-** (guk) ; avec *hark / haiek* apparaît **z-** (comme dans *dut → nuen*, *du → zuen*).
 - Un **-n** final apparaît (la marque classique du passé).
 
 ## Les formes les plus utiles pour le niveau A2
@@ -118,7 +118,7 @@ Compare le présent et le passé :
 | *digu* | **zigun** | il/elle nous le |
 | *digute* | **ziguten** | ils/elles nous le |
 
-> **Schéma :** l'initiale change (d → n/z), l'infixe NORI reste similaire, et tu ajoutes un **-n** à la fin.
+> **Schéma :** la marque de celui qui fait passe de la fin au début (*dizu**t** → **n**izun*) ; avec il/elle apparaît *z-* (*dio → zion*) ; l'infixe NORI reste similaire (*-t* → *-da-* : *dit → zidan*), et tu ajoutes un **-n** à la fin.
 
 ## Accord avec NOR pluriel
 
@@ -173,7 +173,7 @@ Un récit de niveau A2 mélange les trois schémas :
 
 ## Pièges fréquents
 
-1. **Distingue *zion* (il/elle lui a donné, passé) de *zen* (il/elle était, passé).** Leur prononciation est proche ; le contexte et la présence d'un objet + destinataire t'aideront.
+1. **Distingue *zion* (auxiliaire « le lui », passé : *eman zion* = il/elle le lui a donné) de *zen* (il/elle était, passé).** Leur prononciation est proche ; le contexte et la présence d'un objet + destinataire t'aideront.
 2. **La négation se fait avec *ez* avant** : *Ez nion ezer esan* (je ne lui ai rien dit). Avec un objet nié, *-rik* apparaît : *Ez nion liburu**rik** eman*.
 3. **Pour parler au niveau A2**, **nion, zion, zidan, nizun** te suffiront. Les autres cases se reconnaissent à la lecture.
 

@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "não há X". O partitivo -rik é usado com substantivos indefinidos na negação.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Sim, há = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" fundidos: resposta afirmativa típica para "ba al dago…?".'
+  prompt: "Sim, há = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" fundidos: resposta afirmativa típica para \"ba al dago…?\". Também servem \"badaude\" (se forem vários) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negação: Aqui não há padaria = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Diferença principal entre "dago" e "badago":'
+  prompt: "Diferença principal entre \"dago\" e \"badago\":"
   options:
-  - dago = está; badago = há? ou Sim, há
-  - não há diferença
-  - dago é presente, badago é passado
-  - badago é apenas plural
+    - "dago = está; badago = há? ou Sim, há"
+    - "não há diferença"
+    - "dago é presente, badago é passado"
+    - "badago é apenas plural"
   answer: 0
-  explanation: '"Dago" é a forma neutra "está". "Bada(go)" adiciona a nuance de existir/haver; tipicamente em perguntas (Ba al dago?) e respostas afirmativas (Bai, badago).'
+  explanation: "\"Dago\" é a forma neutra \"está\". \"Ba-\" é um \"sim\" grudado no verbo; por isso aparece em perguntas de sim ou não (Ba al dago?) e em respostas afirmativas (Bai, badago), tão frequentes para dizer se há algo."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Onde está o bar?
 ---
 
-Em português, usamos o verbo "haver/ter" ou "estar" para duas ideias distintas: **existir** ("há uma farmácia no bairro?") e **localizar-se** ("a farmácia está na rua Mayor"). O basco distingue muito claramente essas duas coisas, e é algo que convém fixar logo.
+Em português, usamos dois verbos diferentes, "haver" e "estar", para duas ideias: **existir** ("há uma farmácia no bairro?") e **localizar-se** ("a farmácia está na rua Mayor"). O basco usa o mesmo verbo, *egon*, para as duas, mas as distingue muito claramente pela forma da frase, e é algo que convém fixar logo.
 
 ## Existir vs. estar
 
 | Ideia | Padrão em basco | Exemplo |
 |---|---|---|
-| **Existir** ("há") | **bada(go)** + substantivo em partitivo | *Auzoan **badago** tabernarik?* — Há algum bar no bairro? |
+| **Existir** ("há") | **bada(go)** + substantivo (no partitivo ao perguntar; com *bat* ou um número ao afirmar) | *Auzoan **badago** tabernarik?* — Há algum bar no bairro? |
 | **Estar** (localizar-se) | substantivo concreto + lugar + **dago** | *Taberna kalean **dago***. — O bar está na rua. |
 
 Quando você pergunta se algo **existe** (não onde está, mas se há), use o padrão com **bada(go)**.
@@ -166,4 +165,4 @@ Uma vez que confirmam que existe, o natural é perguntar **onde está**, e aí v
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Dica mnemônica:** para *existir*, pense em "**ba**" (= "há") + dago/daude. Para *estar*, pense apenas em *dago*/*daude* normais. E o `-rik` aparece quase sempre que você diz ou pergunta por algo de forma indefinida.
+> **Dica mnemônica:** para *existir*, pense em "**ba**" (um "sim" grudado no verbo: *badago* = "sim, há") + dago/daude. Para *estar*, pense apenas em *dago*/*daude* normais. E o `-rik` aparece ao perguntar e ao negar, sempre com o verbo no singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); ao afirmar, usa-se *bat* ou um número (*taberna bat badago*).

@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> После согласной суффикс орфографически адаптируется (*Madril* → *Madrilgoa*). С практикой это будет получаться само собой.
+> После **-n** или **-l** *k* суффикса переходит в *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. После остальных согласных остаётся *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практикой это будет получаться само собой.
 
 ## Место жительства: Non bizi zara? → ...n bizi naiz
 

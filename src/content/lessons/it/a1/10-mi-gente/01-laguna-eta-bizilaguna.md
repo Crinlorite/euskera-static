@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: amico/a
-  - eu: bizilaguna
-    es: vicino/a
-  - eu: ikaskidea
-    es: compagno/a di classe
-  - eu: lankidea
-    es: collega di lavoro
-  - eu: ezaguna
-    es: conoscente
-  - eu: koadrila
-    es: comitiva / gruppo di amici
+    - { eu: "laguna", es: "amico/a" }
+    - { eu: "bizilaguna", es: "vicino/a" }
+    - { eu: "ikaskidea", es: "compagno/a di classe" }
+    - { eu: "lankidea", es: "collega di lavoro" }
+    - { eu: "ezaguna", es: "conoscente" }
+    - { eu: "kuadrilla", es: "comitiva / gruppo di amici" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Chi è il tuo "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (lavoro) + "kide" (membro/compagno) = "collega di lavoro".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: La mia comitiva = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" è un prestito dallo spagnolo "cuadrilla", e in Euskal Herria è centrale nella vita sociale.'
+  prompt: "La mia comitiva = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" è un prestito dallo spagnolo \"cuadrilla\", e in Euskal Herria è centrale nella vita sociale."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: amico/a
-  - eu: lagun mina
-    es: amico/a intimo/a
-  - eu: bizilaguna
-    es: vicino/a
-  - eu: auzokidea
-    es: vicino/a (del quartiere)
-  - eu: auzoa
-    es: quartiere
-  - eu: ikaskidea
-    es: compagno/a di classe
-  - eu: lankidea
-    es: collega di lavoro
-  - eu: ezaguna
-    es: conoscente
-  - eu: ezezaguna
-    es: sconosciuto/a
-  - eu: koadrila
-    es: comitiva
-  - eu: koadrilakide
-    es: membro della comitiva
-  - eu: bikotekidea
-    es: coppia
-  - eu: nire ondoko bizilaguna
-    es: il/la mio/a vicino/a della porta accanto
-  - eu: gazteen koadrila
-    es: la comitiva dei giovani
+    - { eu: "laguna", es: "amico/a" }
+    - { eu: "lagun mina", es: "amico/a intimo/a" }
+    - { eu: "bizilaguna", es: "vicino/a" }
+    - { eu: "auzokidea", es: "vicino/a (del quartiere)" }
+    - { eu: "auzoa", es: "quartiere" }
+    - { eu: "ikaskidea", es: "compagno/a di classe" }
+    - { eu: "lankidea", es: "collega di lavoro" }
+    - { eu: "ezaguna", es: "conoscente" }
+    - { eu: "ezezaguna", es: "sconosciuto/a" }
+    - { eu: "kuadrilla", es: "comitiva" }
+    - { eu: "kuadrillakide", es: "membro della comitiva" }
+    - { eu: "bikotekidea", es: "coppia" }
+    - { eu: "nire ondoko bizilaguna", es: "il/la mio/a vicino/a della porta accanto" }
+    - { eu: "gazteen kuadrilla", es: "la comitiva dei giovani" }
 ---
 
 In questa unità ci concentriamo sulle persone che ti circondano: i **bizilagunak** (vicini), i **lagunak** (amici), i colleghi di lavoro e i compagni di classe. Il basco ha parole precise per distinguere questi tipi di relazione, e molte condividono il suffisso **`-kide`** ("compagno/membro").
@@ -120,11 +99,11 @@ Entrambe si traducono come "vicino", ma c'è una sfumatura:
 
 Nella conversazione quotidiana si mescolano, ma in contesti formali (riunioni di condominio, avvisi nell'atrio) di solito appare **bizilaguna**.
 
-## Koadrila — qualcosa di più di un gruppo di amici
+## Kuadrilla — qualcosa di più di un gruppo di amici
 
-La **koadrila** è un'istituzione sociale tipica di Euskal Herria: un gruppo chiuso di amici/amiche che si forma normalmente durante l'adolescenza e si mantiene per decenni.
+La **kuadrilla** è un'istituzione sociale tipica di Euskal Herria: un gruppo chiuso di amici/amiche che si forma normalmente durante l'adolescenza e si mantiene per decenni.
 
-- **Nire koadrilarekin afaltzera noa.** — Vado a cena con la mia comitiva.
-- **Bera nire koadrilakidea da.** — Fa parte della mia comitiva.
+- **Nire kuadrillarekin afaltzera noa.** — Vado a cena con la mia comitiva.
+- **Bera nire kuadrillakidea da.** — Fa parte della mia comitiva.
 
-> **Nota culturale:** la differenza tra "amici" e "koadrila" è che la comitiva si ritrova **regolarmente** (una settimana sì e l'altra pure), ha i propri rituali (il pranzo della domenica, le feste del paese, il giro per bar specifici) e spesso si eredita: i figli e le figlie si conoscono e formano la propria comitiva seguendo quella dei genitori.
+> **Nota culturale:** la differenza tra "amici" e "kuadrilla" è che la comitiva si ritrova **regolarmente** (una settimana sì e l'altra pure), ha i propri rituali (il pranzo della domenica, le feste del paese, il giro per bar specifici) e spesso si eredita: i figli e le figlie si conoscono e formano la propria comitiva seguendo quella dei genitori.

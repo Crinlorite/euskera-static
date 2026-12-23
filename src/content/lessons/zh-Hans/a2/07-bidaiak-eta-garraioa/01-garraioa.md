@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: 坐火车
-  - eu: autobusez
-    es: 乘公交车
-  - eu: hegazkinez
-    es: 乘飞机
-  - eu: kotxez
-    es: 开车
-  - eu: oinez
-    es: 走路
-  - eu: bizikletaz
-    es: 骑车
+    - { eu: "trenez", es: "坐火车" }
+    - { eu: "autobusez", es: "乘公交车" }
+    - { eu: "hegazkinez", es: "乘飞机" }
+    - { eu: "autoz", es: "开车" }
+    - { eu: "oinez", es: "走路" }
+    - { eu: "bizikletaz", es: "骑车" }
 ---
 
 旅行单元开始了。第一站：**交通工具**以及使用它们的动词。通过你在A1学过的工具格后缀 *-z*，你可以用一个后缀来表达“乘火车”或“骑自行车”。
@@ -100,7 +94,7 @@ exercises:
 | 公交车 | *autobusa* | *autobusez* |
 | 飞机 | *hegazkina* | *hegazkinez* |
 | 船 | *itsasontzia* | *itsasontziz* |
-| 汽车 | *kotxea / autoa* | *kotxez / autoz* |
+| 汽车 | *autoa* (coloquial: *kotxea*) | *autoz* |
 | 自行车 | *bizikleta* | *bizikletaz* |
 | 步行 | — | *oinez* |
 

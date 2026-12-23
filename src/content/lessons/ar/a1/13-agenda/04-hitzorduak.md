@@ -99,7 +99,7 @@ exercises:
 |---|---|
 | *hitzordua* | موعد (اتفاق على وقت مع شخص ما) |
 | *bilera* | اجتماع |
-| *errebisioa* | فحص (طبي، أسنان) |
+| *osasun-azterketa* | فحص طبي |
 | *medikua* | الطبيب |
 | *dentista* | طبيب الأسنان |
 | *kontsulta* | استشارة |
@@ -110,7 +110,7 @@ exercises:
 
 - **Bilera dut.** — لدي اجتماع.
 - **Hitzordua dut medikuarekin.** — لدي موعد مع الطبيب.
-- **Errebisioa du semearekin.** — لديه فحص مع ابنه.
+- **Osasun-azterketa du semearekin.** — لديه فحص طبي مع ابنه.
 
 > إذا أردت تحديد الساعة، ببساطة أضفها في البداية أو في النهاية: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ exercises:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## تقديم الأعذار باستخدام `-elako`
+## تقديم الأعذار باستخدام `-(e)lako`
 
-عندما ترفض شيئًا ما، من الطبيعي أن تذكر السبب باستخدام اللاحقة **-elako** (لأن):
+عندما ترفض شيئًا ما، من الطبيعي أن تذكر السبب باستخدام اللاحقة **-(e)lako** (لأن)، التي تلتصق بالفعل المصرف (*dut* → *dudalako*، *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — لا أستطيع، **لأن** عليّ أن أعمل.
+- *Ezin dut, lan egin behar duda**lako**.* — لا أستطيع، **لأن** عليّ أن أعمل.
 - *Ezin dut, gaixorik nago**elako**.* — لا أستطيع، **لأنني** مريض.
-- *Ezin dut, amarekin egon behar du**dalako**.* — لا أستطيع، **لأن** عليّ أن أكون مع أمي.
+- *Ezin dut, amarekin egon behar duda**lako**.* — لا أستطيع، **لأن** عليّ أن أكون مع أمي.
 
 > **ملاحظة ثقافية:** في مدارس اللغة الباسكية (*euskaltegis*) والبيئات الرسمية، تُستخدم كلمة *hitzordua* للمواعيد المحددة (طبيب، حلاق). بين الأصدقاء، من الطبيعي أكثر استخدام *geratu* + *-ekin*، بدون كلمة *hitzordua* إلا إذا كنت تريد التأكيد على أن الأمر رسمي.

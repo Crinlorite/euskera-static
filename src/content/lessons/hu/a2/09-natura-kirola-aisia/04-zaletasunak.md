@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + *-tzea* végű ige: (asko) gustatzen zait sukalda**tzea**. Az utolsó összekeveri a NOR-NORI-t (zait, nem naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Szeretek fényképezni = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (a fényképezés). A gustatzen zait mellett az ige -tzea alakban, főnévként áll.
+  prompt: "Szeretek fényképezni = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (a fényképezés). A gustatzen zait mellett az ige -tzea alakban, főnévként áll."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: A kedvenc hobbim az utazás = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Az egész NOR-NORI, amit már tudsz (*zait, zaio, zaigu…*), továbbra is érv�
 | Festeni / rajzolni | *margotzea / marraztea* |
 | Utazni | *bidaiatzea* |
 | A kertet gondozni | *baratzea zaintzea* |
-| A videojátékok | *bideo-jokoak* |
+| A videojátékok | *bideojokoak* |
 | Varrni / kötni | *jostea / puntua egitea* |
 
 ## Kérdezni és dicsekedni

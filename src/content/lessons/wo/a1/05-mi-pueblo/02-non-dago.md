@@ -116,7 +116,7 @@ Ngir wax **fan la nekk** lenn, yokk sufiks **`-(e)an`** ci barab bi:
 | Mujju barab | Melokaan | Misaal |
 |---|---|---|
 | -a (bu bokk ci baat bi, ni *Donostia*) | + n | Donostia → **Donostian** |
-| Vokàl (voyelle) bu amul -a ci mujj (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vokàl (voyelle) bu amul -a ci mujj (*mendi*, *kale-*, *Bilbo*) | + an (tur yu bare) / + n (tur yu bopp) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Konsonan (consonne) (*Madril*, *lur*) | + en (tur (nom) yu bopp) / + ean (yeneen tur) | Madril → **Madrilen**; lur → **lurrean** |
 
 > **Moytul** ngir baat yu mel ni *kale* (mbedd): bu ñu am artikul (article) *kalea* ("mbedd mi"), dees na dindi `-a` bu artikul bi balaa yokk sufiks bi: *kalea* → *kale-an* = **kalean** ("ci mbedd mi").

@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: ojciec
-  - eu: ama
-    es: matka
-  - eu: anaia
-    es: brat (mężczyzny lub kobiety)
-  - eu: arreba
-    es: siostra (gdy mówi mężczyzna)
-  - eu: ahizpa
-    es: siostra (gdy mówi kobieta)
-  - eu: seme
-    es: syn
-  - eu: alaba
-    es: córka
+    - { eu: "aita", es: "ojciec" }
+    - { eu: "ama", es: "matka" }
+    - { eu: "anaia", es: "brat (mężczyzny lub kobiety)" }
+    - { eu: "arreba", es: "siostra (mężczyzny)" }
+    - { eu: "ahizpa", es: "siostra (kobiety)" }
+    - { eu: "seme", es: "syn" }
+    - { eu: "alaba", es: "córka" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen ma siostrę. Jak z perspektywy Maialen nazywa się "siostra"?
@@ -60,7 +53,7 @@ exercises:
     es: bracia i siostry
 ---
 
-Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodziny: **słowo oznaczające "siostrę" zależy od tego, kto mówi**.
+Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodziny: **słowo oznaczające "siostrę" zależy od tego, czy jest siostrą mężczyzny, czy kobiety**.
 
 ## Podstawowe słownictwo
 
@@ -75,9 +68,9 @@ Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodz
 
 ## Szczegóły dotyczące „brata/siostry”
 
-- **anaia** — brat (mówią tak zarówno mężczyźni, jak i kobiety)
-- **arreba** — siostra, **gdy mówi mężczyzna**
-- **ahizpa** — siostra, **gdy mówi kobieta**
+- **anaia** — brat (mężczyzny lub kobiety)
+- **arreba** — siostra **mężczyzny**
+- **ahizpa** — siostra **kobiety**
 
 Zatem:
 
@@ -86,6 +79,8 @@ Zatem:
 > **Maialen** mówi: *"Nire ahizpa Naia da."* (Moją siostrą jest Naia.)
 >
 > Zarówno Egoitz, jak i Maialen powiedzą: *"Nire anaia Hodei da."* (Moim bratem jest Hodei.)
+>
+> Liczy się to, czyją jest siostrą, a nie kto mówi: o siostrze Egoitza wszyscy mówią *arreba*; o siostrze Maialen, *ahizpa*.
 
 Odzwierciedla to bardzo stare rozróżnienie w języku baskijskim. Nie ma ono bezpośredniego odpowiednika w języku polskim i uczy się go poprzez praktykę. Jeśli na początku się pomylisz, nic się nie stanie — wszyscy cię zrozumieją.
 

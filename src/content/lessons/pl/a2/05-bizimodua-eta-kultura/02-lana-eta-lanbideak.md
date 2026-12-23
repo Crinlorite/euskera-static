@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: praca
-  - eu: lanbidea
-    es: zawód
-  - eu: soldata / lansaria
-    es: pensja
-  - eu: lanaldia
-    es: wymiar czasu pracy
-  - eu: lanaldi osokoa
-    es: pełny etat
-  - eu: lanaldi erdikoa
-    es: pół etatu
-  - eu: lankidea
-    es: współpracownik/współpracowniczka
-  - eu: nagusia
-    es: szef / szefowa
-  - eu: langilea
-    es: pracownik/pracownica
-  - eu: enpresa
-    es: firma
-  - eu: kontratua
-    es: umowa
-  - eu: oporrak
-    es: urlop
-  - eu: lan-elkarrizketa
-    es: rozmowa o pracę
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: doświadczenie
-  - eu: lanpostua
-    es: stanowisko pracy
-  - eu: lanbide elkargoa
-    es: izba zawodowa
+    - { eu: "lana", es: "praca" }
+    - { eu: "lanbidea", es: "zawód" }
+    - { eu: "soldata / lansaria", es: "pensja" }
+    - { eu: "lanaldia", es: "wymiar czasu pracy" }
+    - { eu: "lanaldi osoa", es: "pełny etat" }
+    - { eu: "lanaldi erdia", es: "pół etatu" }
+    - { eu: "lankidea", es: "współpracownik/współpracowniczka" }
+    - { eu: "nagusia", es: "szef / szefowa" }
+    - { eu: "langilea", es: "pracownik/pracownica" }
+    - { eu: "enpresa", es: "firma" }
+    - { eu: "kontratua", es: "umowa" }
+    - { eu: "oporrak", es: "urlop" }
+    - { eu: "lan-elkarrizketa", es: "rozmowa o pracę" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "doświadczenie" }
+    - { eu: "lanpostua", es: "stanowisko pracy" }
+    - { eu: "lanbide elkargoa", es: "izba zawodowa" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ Poziom A1 obejmował klasyczne zawody (*medikua, ikaslea, irakaslea, sukaldaria*
 | Sprzedawca/sprzedawczyni | *saltzailea* |
 | Murarz | *igeltseroa* |
 | Hydraulik | *iturgina* |
-| Elektryk | *elektrizista* |
+| Elektryk | *elektrikaria* |
 
 > **Wskazówka:** wiele zawodów kończy się na **-le**, **-tzaile** lub **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Są to produktywne przyrostki.
 

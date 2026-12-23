@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = anarè. Eth futur se forme damb eth participi + *-go* (joan → joango) e er auxiliar en present.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Quin ei eth futur corrècte de "egin" (hèr)?
+  prompt: "Quin ei eth futur corrècte de \"egin\" (hèr)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Es participis acabadi en *-n* prenen *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* existís en dialècte navarrés-labortan, mès er estandard qu''estudiam utilize *egingo*.)'
+  explanation: "Es participis acabadi en *-n* prenen *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, era forma de Navarra e Iparralde, tanben ei corrècta en batua; en aguest cors practiquam *egingo*, era mès estenuda.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Complete: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era 
 | **-n** | **-go** (era n se conserve) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocau o consonanta (era rèsta) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nòta de dialècte:** en Navarra e Iparralde sentiràs *eginen, joanen* (-en en lòc de -go). Ei corrècte en aqueri dialèctes; en estandard d'aguest cors utilizam **-go**.
+> **Nòta de dialècte:** en Navarra e Iparralde sentiràs *eginen, joanen* (-en en lòc de -go). Tanben ei batua corrècte (nòrma 85 d'Euskaltzaindia); en aguest cors utilizam **-go**, era forma mès estenuda.
 
 ## Es tres grani: izan, ukan, egon
 

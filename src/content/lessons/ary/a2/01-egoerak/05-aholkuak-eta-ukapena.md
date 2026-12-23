@@ -102,7 +102,7 @@ exercises:
 | ما تخافش | *Ez izan beldurrik* |
 | ما تجريش | *Ez korrika egin* |
 
-> الـ partitivo *-rik* كيبان بزاف: *ez edan alkohol**ik***، *ez izan beldur**rik***. معناه بحال "ما تشرب حتى شي كحول". شفتيه شوية ف A1 وف A2 خاصك تعرفو.
+> الـ partitivo (*-ik* من بعد حرف ساكن، *-rik* من بعد حرف علة) كيبان بزاف: *ez edan alkohol**ik***، *ez izan beldurr**ik***. معناه بحال "ما تشرب حتى شي كحول". شفتيه شوية ف A1 وف A2 خاصك تعرفو.
 
 ## الأمر المنفي المؤكد: *ez ezazu*
 

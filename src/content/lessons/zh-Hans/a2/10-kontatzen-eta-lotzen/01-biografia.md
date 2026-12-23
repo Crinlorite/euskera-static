@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" 的意思是……'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" 的意思是……"
   options:
-  - 1990年我住在维多利亚
-  - 我1990年出生在维多利亚
-  - 我1990年搬到了维多利亚
-  - 我在维多利亚工作到1990年
+    - "1990年我住在维多利亚"
+    - "我1990年出生在维多利亚"
+    - "我1990年搬到了维多利亚"
+    - "我在维多利亚工作到1990年"
   answer: 1
-  explanation: '*Jaio* = 出生：jaio nintzen = 我出生。年份使用方位格：1990**ean** (在1990年)。'
+  explanation: "*Jaio* = 出生：jaio nintzen = 我出生。年份使用方位格：1990**ean**（在1990年；*hamar* 以辅音结尾：对比 1982**an**）。"
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: 传记的自然顺序是什么？
@@ -109,7 +109,7 @@ exercises:
 
 ## 日期与时代
 
-> *1990**ean** jaio nintzen.* — 我出生于1990年。（年份 + -ean）
+> *1990**ean** jaio nintzen.* — 我出生于1990年。（年份 + 如果读出来的数字以辅音结尾则用 *-ean*，如 1990ean；以元音结尾则用 *-an*，如 1982an）
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — 他/她年轻时住在潘普洛纳。
 >

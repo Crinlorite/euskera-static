@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = le quai. Les annonces sonores d''Euskotren et de la Renfe le répètent toute la journée : *2. nasatik aterako da* (il partira du quai 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: À quelle heure part le prochain train ? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (partir/sortir) au présent d''habitude : zer ordutan **ateratzen** da? Pour l''arrivée : *iristen da*.'
+  prompt: "À quelle heure part le prochain train ? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (partir/sortir) au présent d'habitude : zer ordutan **ateratzen** da? Pour l'arrivée : *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Le bus est en retard = autobusa berandu ___.
@@ -135,7 +134,7 @@ Deuxième arrêt : **acheter le billet et ne pas rater le train**. Ici, tu réut
 | Français | Basque |
 |---|---|
 | Il est en retard | *berandu dabil* |
-| Il arrive à l'heure | *garaiz iritsi da* |
+| Il est arrivé à l'heure | *garaiz iritsi da* |
 | Il a été annulé | *bertan behera geratu da* |
 | Il y a grève | *greba dago* |
 

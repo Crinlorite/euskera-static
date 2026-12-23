@@ -39,10 +39,9 @@ exercises:
   explanation: 目的語が複数 (sarrerak) なので、助動詞は複数形になります：*nituen*。
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: ランデルは赤い車を持っていた = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* の統合動詞過去形、3人称単数は *zeukan* です。'
+  prompt: "ランデルは赤い車を持っていた = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* の統合動詞過去形、3人称単数は *zeukan* です。*zuen*（*ukan* から）も正しいです。"
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ exercises:
 | zuek | **zenuten** | 君たちがそれを |
 | haiek | **zuten** | 彼らがそれを |
 
-> 活用形は**常に -n** で終わり、最初の文字が人称の目印です：**n-** (私)、**z-** (君/君たち/彼ら)、**g-** (私たち)。
+> 活用形は**常に -n** で終わり、最初の文字が人称の目印です：**n-** (私)、**z-** (君、彼/彼女、君たち、彼ら)、**g-** (私たち)。
 
 ## 複数目的語 — *nituen*
 
@@ -142,10 +141,10 @@ exercises:
 
 | 代名詞 | 活用形 | 日本語 |
 |---|---|---|
-| ni | **neukan** | 私は持っていた |
-| zu | **zeneukan** | 君は持っていた |
-| hura | **zeukan** | 彼/彼女は持っていた |
-| gu | **geneukan** | 私たちは持っていた |
+| nik | **neukan** | 私は持っていた |
+| zuk | **zeneukan** | 君は持っていた |
+| hark | **zeukan** | 彼/彼女は持っていた |
+| guk | **geneukan** | 私たちは持っていた |
 | zuek | **zeneukaten** | 君たちは持っていた |
 | haiek | **zeukaten** | 彼らは持っていた |
 
@@ -153,10 +152,10 @@ exercises:
 
 | 代名詞 | 活用形 | 日本語 |
 |---|---|---|
-| ni | **nekien** | 私は知っていた |
-| zu | **zenekien** | 君は知っていた |
-| hura | **zekien** | 彼/彼女は知っていた |
-| gu | **genekien** | 私たちは知っていた |
+| nik | **nekien** | 私は知っていた |
+| zuk | **zenekien** | 君は知っていた |
+| hark | **zekien** | 彼/彼女は知っていた |
+| guk | **genekien** | 私たちは知っていた |
 | zuek | **zenekiten** | 君たちは知っていた |
 | haiek | **zekiten** | 彼らは知っていた |
 
@@ -182,7 +181,7 @@ exercises:
 >
 > *Ez genituen sarrerak erosi.* — 私たちはチケットを買いませんでした。
 
-> 否定文で目的語が使われる場合、通常は部分格で現れます：*filmik, ezer, txikirik*。これはA1で学んだのと同じ *-rik* です。
+> 否定文の目的語が不特定のとき、通常は部分格で現れます（子音の後は **-ik**、母音の後は **-rik**）：*filmik*、*ogirik*。*Ezer*（「何も」）には接尾辞が付きません。否定と疑問専用の代名詞です。これはA1で学んだのと同じ部分格です。
 
 ## 短い物語
 

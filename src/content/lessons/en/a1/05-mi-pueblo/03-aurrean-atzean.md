@@ -128,7 +128,7 @@ The basic formula is **(reference)-(r)en + position**. The reference takes the g
 | **elizaren atzean** | behind the church |
 | **parkearen ondoan** | next to the park |
 | **kutxaren barruan** | inside the box |
-| **bi mendien artean** | between two mountains |
+| **bi mendien artean** | between the two mountains |
 
 Pattern: the reference comes first, **then** the position. It's the exact opposite of English ("in front of the house").
 
@@ -142,7 +142,7 @@ Pattern: the reference comes first, **then** the position. It's the exact opposi
 
 ## Adverbs of place: hemen / hor / han
 
-To point things out quickly, there are three adverbs — and watch out, there are **three distances**, not two like in English (*this* / *that*):
+To point things out quickly, there are three adverbs — **three distances**:
 
 | Basque | English | When |
 |---|---|---|

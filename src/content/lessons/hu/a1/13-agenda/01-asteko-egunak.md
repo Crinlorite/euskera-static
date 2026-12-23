@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — hétvége, szó szerint "a hét vége".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Hétfőn edzőterembe megyek" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: A napoknál a *-(e)an* jelentése "-n/-en/-ön". *Astelehenean* — "hétfőn".
+  prompt: "\"Hétfőn sportközpontba megyek\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "A napoknál a *-(e)an* jelentése \"-n/-en/-ön\". *Astelehenean* — \"hétfőn\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Minden hétfőn" = ___'
@@ -105,7 +103,7 @@ Mielőtt tervekről és naptárról beszélnénk, átismételjük a hét napjait
 | *larunbata* | szombat | larun + bata |
 | *igandea* | vasárnap | történelmi ünnepnap |
 
-> **Emlékeztető:** az **aste** (hét) szó a munkanapok elején áll. Az *Astelehen-, astear-, asteazken-* szinte hangosan sorolja a hét elejét, közepét és végét.
+> **Emlékeztető:** az **aste** (hét) szó a munkanapok elején áll. Az *Astelehen-, astearte-, asteazken-* szinte hangosan sorolja a hét elejét, közepét és végét.
 
 ## "Hétfőn" — az `-(e)an` toldalék
 
@@ -117,7 +115,7 @@ Egy esemény időpontjának megadásához a naphoz `-(e)an` végződést teszün
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Rendszeres gyakorisághoz:
 - *larunbatero* — minden szombaton
 - *egunero* — minden nap
 - *astero* — minden héten
-- *astebururo* — minden hétvégén
+- *asteburuero* — minden hétvégén
 
 ## Nap + tevékenység: példák
 
 | Euskera | Magyar |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Hétfőn edzőterembe megyek. |
+| *Astelehenean kiroldegira noa.* | Hétfőn sportközpontba megyek. |
 | *Asteartean euskara klasea dut.* | Kedden baszkórám van. |
 | *Ostiralean parranda egiten dugu.* | Pénteken bulizni megyünk. |
 | *Larunbatean familiaren etxera joango naiz.* | Szombaton átmegyek a családhoz. |

@@ -39,10 +39,9 @@ exercises:
   explanation: 'Como o objeto é plural (*sarrerak*), o auxiliar vai no plural: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander tinha um carro vermelho = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* no passado sintético, 3ª pessoa do singular = *zeukan*.'
+  prompt: "Lander tinha um carro vermelho = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* no passado sintético, 3ª pessoa do singular = *zeukan*. *zuen* (de *ukan*) também é correto."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Esta lição expande o passado para os verbos **NOR-NORK** (transitivos: eu o, v
 | zuek | **zenuten** | vocês o |
 | haiek | **zuten** | eles/elas o |
 
-> As formas terminam **sempre em -n**, e a primeira letra é a marca da pessoa: **n-** (eu), **z-** (você/vocês/eles), **g-** (nós).
+> As formas terminam **sempre em -n**, e a primeira letra é a marca da pessoa: **n-** (eu), **z-** (você, ele/ela, vocês, eles), **g-** (nós).
 
 ## Objeto plural — *nituen*
 
@@ -142,10 +141,10 @@ Dois verbos muito frequentes mantêm a forma **sintética** no passado, assim co
 
 | Pronome | Forma | Português |
 |---|---|---|
-| ni | **neukan** | eu tinha |
-| zu | **zeneukan** | você tinha |
-| hura | **zeukan** | ele/ela tinha |
-| gu | **geneukan** | nós tínhamos |
+| nik | **neukan** | eu tinha |
+| zuk | **zeneukan** | você tinha |
+| hark | **zeukan** | ele/ela tinha |
+| guk | **geneukan** | nós tínhamos |
 | zuek | **zeneukaten** | vocês tinham |
 | haiek | **zeukaten** | eles/elas tinham |
 
@@ -153,10 +152,10 @@ Dois verbos muito frequentes mantêm a forma **sintética** no passado, assim co
 
 | Pronome | Forma | Português |
 |---|---|---|
-| ni | **nekien** | eu sabia |
-| zu | **zenekien** | você sabia |
-| hura | **zekien** | ele/ela sabia |
-| gu | **genekien** | nós sabíamos |
+| nik | **nekien** | eu sabia |
+| zuk | **zenekien** | você sabia |
+| hark | **zekien** | ele/ela sabia |
+| guk | **genekien** | nós sabíamos |
 | zuek | **zenekiten** | vocês sabiam |
 | haiek | **zekiten** | eles/elas sabiam |
 
@@ -182,7 +181,7 @@ Dois verbos muito frequentes mantêm a forma **sintética** no passado, assim co
 >
 > *Ez genituen sarrerak erosi.* — Não compramos os ingressos.
 
-> Quando o objeto é negado, ele geralmente aparece no partitivo: *filmik, ezer, txikirik*. É o mesmo *-rik* que você viu no A1.
+> Quando o objeto de uma frase negativa é indefinido, ele geralmente aparece no partitivo (**-ik** após consoante, **-rik** após vogal): *filmik*, *ogirik*. *Ezer* ("nada") não leva sufixo: é um pronome próprio de negativas e perguntas. É o mesmo partitivo que você viu no A1.
 
 ## Mini-narrativa
 

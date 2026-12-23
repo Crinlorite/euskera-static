@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — 계산하다; *al* — 의문 조사; *didazu* — ''(당신이) 나에게''. 공손한 표현입니다.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"카드로 계산할 수 있나요?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — 지불하다. *Ordain dezaket?* — ''지불할 수 있나요?''.'
+  prompt: "\"카드로 계산할 수 있나요?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — 지불하다. *Ordain dezaket?* — '지불할 수 있나요?'. *ordaindu dezaket*도 됩니다."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"잔돈이 없어요" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — ''가지고 있다'' (*eduki* 동사). 부정문 + 부정 목적어와 함께 쓰이면 → *kanbio**rik***.'
+  prompt: "\"잔돈이 없어요\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — '가지고 있다' (*eduki* 동사). *dut*도 됩니다. 부정문 + 부정 목적어와 함께 쓰이면 → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

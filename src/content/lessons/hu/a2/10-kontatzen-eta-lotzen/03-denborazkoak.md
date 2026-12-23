@@ -48,10 +48,9 @@ exercises:
   explanation: 'Jelen + -nean: egiten du → egiten du**enean** (amikor esik). A tegnapi -n + a mai -ean: a darabok összeillenek.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Vacsora után sétálni megyünk = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Partizipio + *ondoren* = valami után: afaldu ondoren. (Az *afaldu eta gero* is jó.)'
+  prompt: "Vacsora után sétálni megyünk = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Partizipio + *ondoren* = valami után: afaldu ondoren. (Az *afaldu eta gero* is jó.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ A tegnap, a zehar-galderak kapcsán tanult **-n**-re épül (látod, hogy minden
 
 ## A bónusz: BITARTEAN (miközben)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Miközben a gyerek alszik, a nagyszülők kávéznak.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Miközben a gyerek alszik, a nagyszülők kávéznak.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Amíg készülődsz, én kiállok a kocsival.
 

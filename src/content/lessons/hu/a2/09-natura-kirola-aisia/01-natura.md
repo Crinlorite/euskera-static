@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = az ösvény (bide + zidor, keskeny út). Erre jár az igazi mendizale.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: A folyó a völgyön folyik át = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = a völgy; -tik raggal: haranetik. A segítség megadja a szót; te teszed hozzá a tövet.'
+  prompt: "A folyó a völgyön folyik át = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = a völgy; -tik raggal: haran**e**tik (mássalhangzó után a köznevek egy kötő -e-t kapnak; vesd össze: mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Lejöttünk a csúcsról = gailurretik ___ gara.

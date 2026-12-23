@@ -173,7 +173,7 @@ Benn kàddu bu gëna jariñoo ci A2:
 | Fàtte na ma | *Ahaztu zait* |
 | Fàtte na ma caabi yi | *Giltzak ahaztu zaizkit* |
 | Lépp daa ko fàtte | *Dena ahazten zaio* |
-| Bul ko fàtte! | *Ez zaizula ahaztu!* |
+| Bul ko fàtte! | *Ez ahaztu!* |
 
 ## Waxtaan bu gàtt
 
@@ -189,6 +189,6 @@ Benn kàddu bu gëna jariñoo ci A2:
 
 1. **Sije bu ergatif (ergatif) amul fii.** Bul wax *\*Nik gustatzen dut* (njuumte bu bare la): *Niri gustatzen zait* la. Nit ki du ku koy def.
 2. **Dëppoo NOR.** Bu mbir mi di plireer, jëf ju taxaw bi plireer la: *zaizkit, zaizkio, zaizkigu...*
-3. **Yenn gox am na yeneen melo** (*zaidak, zaidan* ci hitano), waaye ci *batua* melo yu taabal bi lañu doon yu njëkk.
+3. **Am na itam waxin wu xarit ak xarit, *hitanoa* walla *hika***, mu am melo yu ko jagoo (*zait* → *zaidak / zaidan*, mu aju ci ndax góor walla jigéen ngay waxal). Moom itam *batua* la, waaye ñi jegewante lool rekk a koy jëfandikoo; ci A2, doy na nga xam ni am na te nga jëfandikoo melo yu taabal bi.
 
 > **Kàddu ci aada:** ñi wax euskera dañuy faral a jëfandikoo (ak cofeel) *iruditzen zait* ngir wax seen xalaat ci yéw: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Mooy anam bu Bask bu "mel na ma ne…".

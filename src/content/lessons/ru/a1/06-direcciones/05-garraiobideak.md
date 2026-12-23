@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: пешком
-  - eu: kotxez / autoz
-    es: на машине
-  - eu: autobusez
-    es: на автобусе
-  - eu: trenez
-    es: на поезде
-  - eu: bizikletaz
-    es: на велосипеде
-  - eu: hegazkinez
-    es: на самолёте
-  - eu: itsasontziz
-    es: на корабле
+    - { eu: "oinez", es: "пешком" }
+    - { eu: "autoz", es: "на машине" }
+    - { eu: "autobusez", es: "на автобусе" }
+    - { eu: "trenez", es: "на поезде" }
+    - { eu: "bizikletaz", es: "на велосипеде" }
+    - { eu: "hegazkinez", es: "на самолёте" }
+    - { eu: "itsasontziz", es: "на корабле" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Как сказать «Я еду на автобусе»?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: пешком
-  - eu: autoz / kotxez
-    es: на машине
-  - eu: autobusez
-    es: на автобусе
-  - eu: trenez
-    es: на поезде
-  - eu: bizikletaz
-    es: на велосипеде
-  - eu: motorrez
-    es: на мотоцикле
-  - eu: hegazkinez
-    es: на самолёте
-  - eu: itsasontziz
-    es: на корабле
-  - eu: taxiz
-    es: на такси
-  - eu: metroz
-    es: на метро
-  - eu: Nola zoaz?
-    es: Как ты едешь/идёшь?
-  - eu: Zerez zoaz?
-    es: На чём ты едешь/идёшь?
-  - eu: garraiobide
-    es: вид транспорта
-  - eu: ibilbide
-    es: маршрут / путь
+    - { eu: "oinez", es: "пешком" }
+    - { eu: "autoz", es: "на машине" }
+    - { eu: "autobusez", es: "на автобусе" }
+    - { eu: "trenez", es: "на поезде" }
+    - { eu: "bizikletaz", es: "на велосипеде" }
+    - { eu: "motorrez", es: "на мотоцикле" }
+    - { eu: "hegazkinez", es: "на самолёте" }
+    - { eu: "itsasontziz", es: "на корабле" }
+    - { eu: "taxiz", es: "на такси" }
+    - { eu: "metroz", es: "на метро" }
+    - { eu: "Nola zoaz?", es: "Как ты едешь/идёшь?" }
+    - { eu: "Zerez zoaz?", es: "На чём ты едешь/идёшь?" }
+    - { eu: "garraiobide", es: "вид транспорта" }
+    - { eu: "ibilbide", es: "маршрут / путь" }
 ---
 
 Чтобы завершить этот раздел, нам не хватает одной детали: **как вы передвигаетесь**. В русском мы используем предлог «на» + транспорт («на машине», «на автобусе»). В баскском языке используется суффикс **`-z`** (*инструментальный* падеж), который добавляется к названию транспорта и, что удивительно, также к слову, означающему «нога».
@@ -120,7 +99,7 @@ exercises:
 | Транспорт | Форма с -z | Русский |
 |---|---|---|
 | oin (нога) | **oinez** | пешком |
-| kotxe / auto | **kotxez** / **autoz** | на машине |
+| auto | **autoz** | на машине |
 | autobus | **autobusez** | на автобусе |
 | tren | **trenez** | на поезде |
 | metro | **metroz** | на метро |
@@ -132,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | на фургоне |
 | zaldi (лошадь) | **zaldiz** | верхом |
 
-> Суффикс — **`-z`** после гласной и **`-ez`** после согласной (*autobus → autobusez*). На практике почти все названия транспорта заканчиваются на гласную, поэтому основная формула: **транспорт + z**.
+> Суффикс — **`-z`** после гласной и **`-ez`** после согласной (*autobus → autobusez*). На практике почти все названия транспорта заканчиваются на гласную, поэтому основная формула: **транспорт + z**. На улице вы услышите и *kotxez*; Euskaltzaindia рекомендует *auto* (*autoz*).
 
 ## Полные примеры
 

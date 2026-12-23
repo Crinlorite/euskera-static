@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — cap de setmana, literal "el final de setmana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Vaig al gimnàs el dilluns" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* en dies = "el". *Astelehenean* — "el dilluns".'
+  prompt: "\"Vaig al poliesportiu el dilluns\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* en dies = \"el\". *Astelehenean* — \"el dilluns\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Tots els dilluns" = ___'
@@ -105,7 +103,7 @@ Abans de parlar de plans i agenda, repassem els dies de la setmana i aprenem a a
 | *larunbata* | dissabte | larun + bata |
 | *igandea* | diumenge | dia festiu històric |
 
-> **Pista de memòria:** la paraula **aste** (setmana) apareix al principi dels dies feiners. *Astelehen-, astear-, asteazken-* gairebé compten en veu alta el principi, la meitat i el final de la setmana.
+> **Pista de memòria:** la paraula **aste** (setmana) apareix al principi dels dies feiners. *Astelehen-, astearte-, asteazken-* gairebé compten en veu alta el principi, la meitat i el final de la setmana.
 
 ## Dir "el dilluns" — sufix `-(e)an`
 
@@ -117,7 +115,7 @@ Per datar un esdeveniment s'afegeix `-(e)an` al dia:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Per a freqüència regular:
 - *larunbatero* — tots els dissabtes
 - *egunero* — cada dia / tots els dies
 - *astero* — cada setmana / totes les setmanes
-- *astebururo* — cada cap de setmana / tots els caps de setmana
+- *asteburuero* — cada cap de setmana / tots els caps de setmana
 
 ## Dia + activitat: exemples
 
 | Euskera | Català |
 |---|---|
-| *Astelehenean kiroldegira noa.* | El dilluns vaig al gimnàs. |
+| *Astelehenean kiroldegira noa.* | El dilluns vaig al poliesportiu. |
 | *Asteartean euskara klasea dut.* | El dimarts tinc classe de basc. |
 | *Ostiralean parranda egiten dugu.* | El divendres sortim de festa. |
 | *Larunbatean familiaren etxera joango naiz.* | El dissabte aniré a casa de la família. |

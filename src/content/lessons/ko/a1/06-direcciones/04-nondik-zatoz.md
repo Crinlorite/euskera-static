@@ -128,9 +128,9 @@ exercises:
 |---|---|---|
 | -a (단어 고유의, *eskola*) | + tik | eskola → **eskolatik** |
 | 마지막이 -a가 아닌 모음 (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| 자음 (*Madril*, *lan*) | + (e)tik 또는 + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| 자음 (*Madril*, *lan*) | + etik. 지명에서는 + tik도 가능 (-n이나 -l 뒤에는 + dik) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> 주의: 자음 뒤에는 두 가지 형태(*Madriletik* / *Madrildik*)가 모두 사용 가능하며 둘 다 맞습니다. `-etik` 형태가 더 표준적이고 글을 쓸 때 더 안전한 선택입니다.
+> 주의: 자음으로 끝나는 지명에는 두 가지 형태(*Madriletik* / *Madrildik*)가 있고 둘 다 맞습니다. 규범은 어느 쪽도 선호하지 않습니다. 보통 명사는 `-etik`만 됩니다(*lanetik*). 이 형태는 틀리지 않습니다.
 
 ## 예시
 
@@ -146,7 +146,7 @@ exercises:
 두 가지를 한 문장에 합쳐 **"어디에서 어디로"**라고 표현하는 경우가 매우 흔합니다.
 
 - **Hegazkina Bilbotik Madrilera doa.** — 비행기가 빌바오에서 마드리드로 가요.
-- **Autobusa Iruñetik Tutera doa.** — 버스가 팜플로나에서 투델라로 가요.
+- **Autobusa Iruñetik Tuterara doa.** — 버스가 팜플로나에서 투델라로 가요.
 - **Idoia bankutik supermerkatura doa.** — 이도이아는 은행에서 슈퍼마켓으로 가요.
 
 일반적인 질문은 **Nondik nora?**이며, "어디에서 어디로?"라는 뜻입니다.
@@ -185,4 +185,4 @@ exercises:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — 저도 슈퍼마켓에 가요! 같이 가요.
 
-> **피해야 할 흔한 실수:** *Bilbon*(빌바오에)을 *Bilbora*(빌바오로)나 *Bilbotik*(빌바오에서)과 헷갈리는 것입니다. 그리고 NONDIK의 경우, 모음 뒤에는 `-tik`이 오고 자음 뒤에는 `-e-`가 삽입되거나 `-dik`이 허용된다는 점을 잊지 마세요. 같은 단어에 세 가지 접미사를 연달아 붙여 연습해 보세요: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. 자동으로 나올 때까지 하면 마스터한 겁니다.
+> **피해야 할 흔한 실수:** *Bilbon*(빌바오에)을 *Bilbora*(빌바오로)나 *Bilbotik*(빌바오에서)과 헷갈리는 것입니다. 그리고 NONDIK의 경우, 모음 뒤에는 `-tik`이 오고 자음 뒤에는 `-e-`가 삽입됩니다(-n이나 -l로 끝나는 지명에서는 `-dik`도 가능합니다: *Madrildik*). 같은 단어에 세 가지 접미사를 연달아 붙여 연습해 보세요: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. 자동으로 나올 때까지 하면 마스터한 겁니다.

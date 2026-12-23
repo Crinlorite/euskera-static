@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" quier dicir…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": equí \"banaiz\" quier dicir…"
   options:
-  - Toi
-  - Soi
-  - Si soi
-  - Nun soi
+    - "Toi"
+    - "Soi"
+    - "Si soi"
+    - "Nun soi"
   answer: 2
-  explanation: '*Ba-* prefixáu al verbu nel contestu afayadizu introduz condición: *banaiz* = "si soi / si toi". L''otru usu de *ba-* (afirmativu intensivu "sí, soi") apaez n''otros contestos.'
+  explanation: "*Ba-* prefixáu al verbu nel contestu afayadizu introduz condición: *banaiz* = \"si soi / si toi\". L'otru usu de *ba-* (afirmativu intensivu \"sí, soi\") apaez n'otros contestos."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" quier dicir…'

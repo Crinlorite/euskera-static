@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Pentru a spune „vino” (unei persoane, informal) în bască, ce formă folosești?
+  prompt: "Pentru a spune „vino” unei persoane (zu) în bască, ce formă folosești?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* este forma sintetică a imperativului verbului *etorri* (a veni) pentru *zu*. Este forma naturală pentru ordine și cereri.'
+  explanation: "*Zatoz* este forma sintetică a imperativului verbului *etorri* (a veni) pentru *zu*. Este forma naturală pentru ordine și cereri."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" înseamnă…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'Imperativul afirmativ cel mai folosit se formează pur și simplu cu participiul: *hartu* (ia), *eseri* (așază-te). „Te rog” este *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Dă-mi apa, te rog = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = „dă-mi” (formă a imperativului NOR-NORI-NORK cu *eman*, adresată lui *zu* și referitoare la *niri*).'
+  prompt: "Dă-mi apa, te rog = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = „dă-mi” (formă a imperativului NOR-NORI-NORK cu *eman*, adresată lui *zu* și referitoare la *niri*). Merge și participiul singur: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Unele verbe foarte frecvente au forme sintetice specifice pentru imperativ. Aces
 |---|---|---|
 | *etorri* (a veni) | **Zatoz** | **Zatozte** |
 | *joan* (a merge) | **Zoaz** | **Zoazte** |
-| *ekarri* (a aduce) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (a aduce) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (a duce) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (a fi / a sta) | **Egon** / **Lasai** (stai liniștit(ă)!) | **Egon** |
+| *egon* (a fi / a sta) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ Imperativul este forma standard în:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Notă culturală:** în limba bască, tonul **poruncitor** al imperativului este atenuat de intonație și context, nu atât de des prin perifraze („ai putea...”). Însoțirea ordinului cu *mesedez* sau cu un zâmbet este de obicei suficientă. Dacă vrei ceva mai politicos, spune *eman ahal didazu...?* (îmi poți da...?).
+> **Notă culturală:** în limba bască, tonul **poruncitor** al imperativului este atenuat de intonație și context, nu atât de des prin perifraze („ai putea...”). Însoțirea ordinului cu *mesedez* sau cu un zâmbet este de obicei suficientă. Dacă vrei ceva mai politicos, întreabă la viitor: *emango didazu...?* / *emango al didazu...?* (îmi dai...?, îmi vei da...?).

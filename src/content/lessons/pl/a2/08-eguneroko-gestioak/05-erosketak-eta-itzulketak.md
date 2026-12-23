@@ -22,14 +22,14 @@ exercises:
   explanation: 'Końcówka *-egi* z lekcji 04 (gehiegi/gutxiegi) zastosowana do rozmiaru: handi**egi**a = zbyt duży; txiki**egi**a = zbyt mały.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Chcesz coś zwrócić i odzyskać pieniądze. Mówisz…
+  prompt: "Chcesz coś zwrócić i odzyskać pieniądze. Mówisz…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = zwrócić pieniądze. *Itzuli* to kluczowy czasownik tej lekcji: zwracać ORAZ wracać.'
+  explanation: "*Dirua itzuliko didazue?* = oddacie mi pieniądze? *Itzuli* to kluczowy czasownik tej lekcji: zwracać ORAZ wracać. Uwaga: *Dirua itzuli nahi nuke* znaczyłoby „(ja) chciałbym oddać pieniądze”."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Aby coś wymienić lub zwrócić, prawie zawsze poproszą cię o…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = paragon. Bez paragonu nie ma raju (ani zwrotu).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Czy mogę przymierzyć te spodnie? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = przymierzać. Z trybem *ahalera*: probatu **ditzaket** (liczba mnoga: ubranie "praka" jest w liczbie mnogiej, tak jak polskie „spodnie”).'
+  prompt: "Czy mogę przymierzyć te spodnie? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = przymierzać. Z trybem *ahalera*: probatu **ditzaket** albo, z rdzenia, **proba ditzaket** (liczba mnoga: ubranie \"praka\" jest w liczbie mnogiej, tak jak polskie „spodnie”)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Jest na mnie za małe; chcę to wymienić = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: przymierzać
-  - eu: probalekua
-    es: przymierzalnia
-  - eu: neurria / talla
-    es: rozmiar
-  - eu: ondo geratzen zait
-    es: dobrze leży / pasuje
-  - eu: txikiegia
-    es: zbyt mały
-  - eu: handiegia
-    es: zbyt duży
-  - eu: aldatu
-    es: wymienić
-  - eu: itzuli
-    es: zwrócić
-  - eu: dirua itzuli
-    es: zwrócić pieniądze
-  - eu: tiketa
-    es: paragon
-  - eu: merkealdiak
-    es: wyprzedaże
-  - eu: deskontua
-    es: rabat
-  - eu: beste kolore batean
-    es: w innym kolorze
-  - eu: akats bat dauka
-    es: ma wadę
+    - { eu: "probatu", es: "przymierzać" }
+    - { eu: "probagela", es: "przymierzalnia" }
+    - { eu: "neurria / talla", es: "rozmiar" }
+    - { eu: "ondo geratzen zait", es: "dobrze leży / pasuje" }
+    - { eu: "txikiegia", es: "zbyt mały" }
+    - { eu: "handiegia", es: "zbyt duży" }
+    - { eu: "aldatu", es: "wymienić" }
+    - { eu: "itzuli", es: "zwrócić" }
+    - { eu: "dirua itzuli", es: "zwrócić pieniądze" }
+    - { eu: "tiketa", es: "paragon" }
+    - { eu: "merkealdiak", es: "wyprzedaże" }
+    - { eu: "deskontua", es: "rabat" }
+    - { eu: "beste kolore batean", es: "w innym kolorze" }
+    - { eu: "akats bat dauka", es: "ma wadę" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 | Polski | Baskijski |
 |---|---|
 | Czy mogę to przymierzyć? | *Probatu dezaket?* |
-| Przymierzalnia | *probalekua* |
+| Przymierzalnia | *probagela* |
 | Rozmiar | *neurria / talla* |
 | Jaki nosisz rozmiar? | *Zein neurri erabiltzen duzu?* |
 | Leży na mnie dobrze / źle | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Zwróć uwagę na połączony NOR-NORI-NORK: *itzuliko didazue* (zwrócicie mi t
 
 ## Wyprzedaże i ceny (powtórka z jajem)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Są wyprzedaże: wszystko -50%!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Są wyprzedaże: wszystko -50%!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Z rabatem, tylko 19,95 €.
 >

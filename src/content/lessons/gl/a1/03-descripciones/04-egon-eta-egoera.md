@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "estou". O verbo *egon* ten a súa propia conxugación, distinta de *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Queres dicir "Estou cansada". Cal é a forma natural?
+  prompt: "Queres dicir \"Estou cansada\". Cal é a forma natural?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Para un estado pasaxeiro ("hoxe estou cansada") usa *egon* + *nekatuta* (sen `-a` final).
+  explanation: "Para un estado pasaxeiro (\"hoxe estou cansada\") usa *egon* + *nekatuta* (sen `-a` final). Con *izan* diríase *nekatua naiz*; *nekatuta naiz* é incorrecto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contenta)
@@ -115,11 +115,11 @@ En éuscaro hai dous verbos que reparten doutro xeito o que en galego dicimos co
 | zuek | **zaudete** | estades |
 | haiek | **daude** | están |
 
-> Fíxate en que xa viches algunhas destas formas: en *zer moduz?* a resposta natural é *ondo nago* ("estou ben"). As terminacións parécense ás de *izan* (*-zu* / *-zue* / *-de*) pero a raíz é distinta (`nag-`, `daud-`).
+> Con estas formas xa podes contestar a *zer moduz?* cunha frase enteira: *ondo nago* ("estou ben"). Comezan igual que as de *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero o resto é distinto.
 
 ## Estados típicos: sen -a final
 
-A gran trampa: cando un adxectivo vai con **egon**, **NON** leva o `-a` final. Compara:
+A gran trampa: as palabras de estado que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NON** levan o `-a` final. Compara:
 
 - **Izan** (calidade estable): *Eu alegre son* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estado pasaxeiro): *Eu estou contenta hoxe* → *Ni pozik nago.* (sen `-a`)
@@ -136,7 +136,7 @@ A gran trampa: cando un adxectivo vai con **egon**, **NON** leva o `-a` final. C
 | *ondo* | ben |
 | *gaizki* | mal |
 
-> Algúns destes levan formas rematadas en `-ik` (*pozik*, *gaixorik*) ou `-ta` (*nekatuta*, *ezkonduta*); outros son adverbios (*ondo*, *gaizki*); outros directamente palabras invariables (*haserre*, *triste*). Ningún leva o `-a` típico dos adxectivos con *izan*.
+> Algúns destes levan formas rematadas en `-ik` (*pozik*, *gaixorik*) ou `-ta` (*nekatuta*, *ezkonduta*); outros son adverbios (*ondo*, *gaizki*); outros son adxectivos usados sen artigo, como adverbios (*haserre*, *triste*, *lasai*, *urduri*). Ningún leva o `-a` típico dos adxectivos con *izan*. Non é unha regra xeral de *egon*: con outros adxectivos si oirás o `-a`, sobre todo en Hegoalde (*Gazia dago zopa* — "a sopa está salgada"; *Oso ona dago* — "está moi bo").
 
 ## Frases típicas
 

@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: 일
-  - eu: lanbidea
-    es: 직업
-  - eu: soldata / lansaria
-    es: 월급
-  - eu: lanaldia
-    es: 근무 시간
-  - eu: lanaldi osokoa
-    es: 풀타임 근무
-  - eu: lanaldi erdikoa
-    es: 파트타임 근무
-  - eu: lankidea
-    es: 직장 동료
-  - eu: nagusia
-    es: 상사
-  - eu: langilea
-    es: 노동자, 직원
-  - eu: enpresa
-    es: 회사
-  - eu: kontratua
-    es: 계약
-  - eu: oporrak
-    es: 휴가
-  - eu: lan-elkarrizketa
-    es: 채용 면접
-  - eu: curriculuma
-    es: 이력서
-  - eu: esperientzia
-    es: 경력
-  - eu: lanpostua
-    es: 직책, 일자리
-  - eu: lanbide elkargoa
-    es: 전문가 협회
+    - { eu: "lana", es: "일" }
+    - { eu: "lanbidea", es: "직업" }
+    - { eu: "soldata / lansaria", es: "월급" }
+    - { eu: "lanaldia", es: "근무 시간" }
+    - { eu: "lanaldi osoa", es: "풀타임 근무" }
+    - { eu: "lanaldi erdia", es: "파트타임 근무" }
+    - { eu: "lankidea", es: "직장 동료" }
+    - { eu: "nagusia", es: "상사" }
+    - { eu: "langilea", es: "노동자, 직원" }
+    - { eu: "enpresa", es: "회사" }
+    - { eu: "kontratua", es: "계약" }
+    - { eu: "oporrak", es: "휴가" }
+    - { eu: "lan-elkarrizketa", es: "채용 면접" }
+    - { eu: "curriculuma", es: "이력서" }
+    - { eu: "esperientzia", es: "경력" }
+    - { eu: "lanpostua", es: "직책, 일자리" }
+    - { eu: "lanbide elkargoa", es: "전문가 협회" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1에서는 기본적인 직업들(*medikua, ikaslea, irakaslea, sukaldaria*)을
 | 판매원 | *saltzailea* |
 | 미장이 | *igeltseroa* |
 | 배관공 | *iturgina* |
-| 전기 기술자 | *elektrizista* |
+| 전기 기술자 | *elektrikaria* |
 
 > **팁:** 많은 직업명은 **-le**, **-tzaile** 또는 **-ari**로 끝납니다: *saltzaile, irakasle, gidari, sukaldari, kazetari*. 이들은 생산적인 접미사입니다.
 

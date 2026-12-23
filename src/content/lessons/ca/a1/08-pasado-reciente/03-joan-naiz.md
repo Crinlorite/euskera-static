@@ -106,7 +106,7 @@ Aquesta és **la regla fonamental** de l'euskera i la dificultat principal d'aqu
 | Intransitiu (NOR) | NO | *izan* (naiz/zara/da…) | *joan naiz* (he anat) |
 | Transitiu (NOR-NORK) | SÍ | *ukan* (dut/duzu/du…) | *jan dut* (he menjat alguna cosa) |
 
-> **Truc pràctic:** si en català pots preguntar "què?" després del verb (què he menjat? què he vist?), és transitiu i va amb *dut*. Si no es pot ("què he anat?" no funciona), és intransitiu i va amb *naiz*.
+> **Truc pràctic:** si en català pots preguntar "què?" després del verb (què he menjat? què he vist?), és transitiu i va amb *dut*. Si no es pot ("què he anat?" no funciona), és intransitiu i va amb *naiz*. Compte: els verbs formats amb *egin* (*lan egin*, *lo egin*, *hitz egin*) van amb *dut* encara que en català no admetin el "què?": *lan egin dut*, *lo egin dut*.
 
 ## Verbs intransitius bàsics
 

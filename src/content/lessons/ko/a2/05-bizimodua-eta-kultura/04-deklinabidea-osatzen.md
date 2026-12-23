@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut"는...라는 뜻입니다.'
+  prompt: "\"Lagunarentzat opari bat erosi dut\"는...라는 뜻입니다."
   options:
-  - 친구에게서 선물을 샀습니다
-  - 친구를 위해 선물을 샀습니다
-  - 친구와 함께 선물을 샀습니다
-  - 친구 때문에 선물을 샀습니다
+    - "그 친구의 선물을 샀습니다"
+    - "그 친구를 위해 선물을 샀습니다"
+    - "그 친구와 함께 선물을 샀습니다"
+    - "그 친구 때문에 선물을 샀습니다"
   answer: 1
-  explanation: 접미사 *-rentzat*은 수혜격으로 "X를 위해"라는 뜻입니다. *Lagunarentzat* = 친구를 위해.
+  explanation: "접미사 *-rentzat*은 수혜격으로 \"X를 위해\"라는 뜻입니다. *Lagunarentzat* = 친구를 위해."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: '"Bilboraino joan zen"는 무슨 뜻인가요?'
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz*는 대략적인 방향("~를 향해")을 나타냅니다. *Mendirantz* = 산을 향해.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: 친구 때문에 = lagun___ .
-  answers:
-  - arengatik
-  explanation: 원인격 NORENGATIK은 -engatik입니다. *Lagunarengatik* = 친구 때문에.
+  prompt: "친구 때문에 = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "원인격 NORENGATIK. 단수에서는 *-ren-*이 있어도 없어도 됩니다: *lagunarengatik* = *lagunagatik* = 그 친구 때문에. 복수는 *-engatik*입니다: *lagunengatik* = 그 친구들 때문에."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: ~를 위해 (수혜자, NORENTZAT)
-  - eu: -(r)aino
-    es: ~까지 (NORAINO)
-  - eu: -(r)antz
-    es: ~를 향해 (NORANTZ)
-  - eu: -engatik
-    es: ~ 때문에 (NORENGATIK)
-  - eu: -(e)ko
-    es: ~의 (장소/시간, NONGO/NOIZKO)
-  - eu: niretzat
-    es: 나를 위해
-  - eu: guretzat
-    es: 우리를 위해
-  - eu: mendira arte = mendiraino
-    es: 산까지
-  - eu: etxerantz
-    es: 집을 향해
-  - eu: zergatik
-    es: 왜? (이유)
-  - eu: Bilboko
-    es: 빌바오의 (속성)
-  - eu: gaurko
-    es: 오늘의
-  - eu: atzoko
-    es: 어제의
+    - { eu: "-(r)entzat", es: "~를 위해 (수혜자, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "~까지 (NORAINO)" }
+    - { eu: "-(r)antz", es: "~를 향해 (NORANTZ)" }
+    - { eu: "-engatik", es: "~ 때문에 (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "~의 (장소/시간, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "나를 위해" }
+    - { eu: "guretzat", es: "우리를 위해" }
+    - { eu: "mendiraino", es: "산까지" }
+    - { eu: "etxerantz", es: "집을 향해" }
+    - { eu: "zergatik", es: "왜? (이유)" }
+    - { eu: "Bilboko", es: "빌바오의 (속성)" }
+    - { eu: "gaurko", es: "오늘의" }
+    - { eu: "atzoko", es: "어제의" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ exercises:
 
 | 명사 | 형태 | 한국어 |
 |---|---|---|
-| niretzat | *niretzat* | 나를 위해 |
-| zuretzat | *zuretzat* | 너를 위해 |
-| beretzat / harentzat | *beretzat* | 그/그녀를 위해 |
-| guretzat | *guretzat* | 우리를 위해 |
-| zuentzat | *zuentzat* | 너희를 위해 |
-| haientzat | *haientzat* | 그들을 위해 |
+| ni | *niretzat* | 나를 위해 |
+| zu | *zuretzat* | 너를 위해 |
+| bera / hura | *beretzat* / *harentzat* | 그/그녀를 위해 |
+| gu | *guretzat* | 우리를 위해 |
+| zuek | *zuentzat* | 너희를 위해 |
+| haiek | *haientzat* | 그들을 위해 |
 | Lander | *Landerrentzat* | Lander를 위해 |
 | 어머니 | *amarentzat* | 어머니를 위해 |
 | 친구들 | *lagunentzat* | 친구들을 위해 |
@@ -142,7 +128,7 @@ exercises:
 | 산을 향해 | *mendi**rantz*** |
 | 집을 향해 | *etxe**rantz*** |
 | 남쪽을 향해 | *hego**rantz*** |
-| 너를 향해 | *zu**rantz*** |
+| 너를 향해 | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — 나는 집을 향해 출발했다.
 >
@@ -156,9 +142,9 @@ exercises:
 
 | 명사 | 형태 | 한국어 |
 |---|---|---|
-| nigatik | *nigatik* | 나 때문에 (원인) |
-| zugatik | *zugatik* | 너 때문에 |
-| beragatik / harengatik | *beragatik* | 그/그녀 때문에 |
+| ni | *nigatik* | 나 때문에 (원인) |
+| zu | *zugatik* | 너 때문에 |
+| bera / hura | *beragatik* / *harengatik* | 그/그녀 때문에 |
 | Lander | *Landerrengatik* | Lander 때문에 |
 | 어머니 | *amarengatik* | 어머니 때문에 |
 | 사랑 | *maitasunarengatik* | 사랑 때문에 |
@@ -170,7 +156,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — 왜 그랬어? — 너 때문에.
 
-> **참고:** 원인을 나타내는 *-engatik*("~ 때문에")와 수혜자를 나타내는 *-rentzat*("~를 위해")을 구분하세요. 한국어에서도 두 표현을 구분하듯이, 바스크어도 구분합니다.
+> **참고:** 원인을 나타내는 *-engatik*("~에 의해", "~ 때문에")와 수혜자를 나타내는 *-rentzat*("~를 위해")을 구분하세요. 한국어의 구분과 같습니다: *zuregatik egin dut* = 너 **때문에** 했다. *zuretzat egin dut* = 너**를 위해** 했다.
 
 ## NONGO / NOIZKO — 어느 장소의 / 시간의
 
@@ -184,7 +170,7 @@ A1에서 *NON*(-an: ~에)을 이미 배웠습니다. **NONGO**와 **NOIZKO**는 
 | 내일**의** 시험 | *Bihar**ko** azterketa* |
 | 7월**의** 축제 | *Uztaileko jaia* |
 
-> 이것은 **NONGO/NOIZKO** 격(-ko / 자음 뒤에서는 -tako)으로, 속격 의미의 "어디의" / "언제의"에 해당합니다.
+> 이것은 **NONGO/NOIZKO** 격입니다(모음 뒤 -ko: *Bilboko, etxeko*. 자음 뒤 -eko: *uztaileko*. 부사에서는 -ko 또는 -go: *gaurko, oraingo*). 속격 의미의 "어디의" / "언제의"에 해당합니다.
 
 | 형태 | 용도 |
 |---|---|
@@ -206,7 +192,7 @@ A1에서 *NON*(-an: ~에)을 이미 배웠습니다. **NONGO**와 **NOIZKO**는 
 | NORANTZ | -rantz | 어디를 향해? | *etxerantz* |
 | NORENGATIK | -engatik | 누구/무엇 때문에? | *euriagatik* |
 | NONGO | -ko | 어디의 (속성)? | *Donostiako* |
-| NOIZKO | -ko / -tako | 언제의? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | 언제의? | *gaurko, atzoko, oraingo* |
 
 ## 통합 미니 텍스트
 
@@ -231,9 +217,9 @@ A1에서 *NON*(-an: ~에)을 이미 배웠습니다. **NONGO**와 **NOIZKO**는 
 | NORAINO | 어디까지? | -raino | *etxeraino* |
 | NORANTZ | 어디를 향해? | -rantz | *etxerantz* |
 | NORENGATIK | 누구 때문에? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | 도구격 | -z | *etxez* |
+| ZEREZ / ZERTAZ | 도구격 | -z | *etxez* |
 | -RIK | 부분격 (부정) | -rik | *etxerik (ez dago)* |
 
-> **A2 챌린지:** 명사 *Garazi*를 사용하여 각 격에 맞는 문장을 하나씩 만들어 보세요. 한 사람에게 바스크어의 모든 메커니즘이 어떻게 작동하는지 보게 될 것입니다.
+> **A2 챌린지:** 명사 *herri*(마을)를 사용하여 각 격에 맞는 문장을 하나씩 만들어 보세요. 한 단어에 바스크어의 모든 메커니즘이 어떻게 작동하는지 보게 될 것입니다.
 
 > **교육적 참고:** 이 격변화들은 "B1으로 가는 문"입니다. 이것들을 마스터하면, 정보가 풍부한 문장(목적지, 이유, 속성, 방향)을 만들 수 있습니다. B1에서는 추상적인 용법을 더 깊이 배우고 몇 가지(원인적 가치의 도구격, 확장된 부분격)가 더 추가됩니다.

@@ -71,18 +71,12 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: menjar massa
-  - eu: gutxiegi lo egin
-    es: dormir poc / insuficient
-  - eu: gero eta hotzago
-    es: cada cop més fred
-  - eu: gero eta gutxiago
-    es: cada vegada menys
-  - eu: pixka bat berandu
-    es: una mica tard
-  - eu: askoz hobeto
-    es: molt millor
+    - { eu: "gehiegi jan", es: "menjar massa" }
+    - { eu: "gutxiegi lo egin", es: "dormir massa poc" }
+    - { eu: "gero eta hotzago", es: "cada cop més fred" }
+    - { eu: "gero eta gutxiago", es: "cada vegada menys" }
+    - { eu: "pixka bat berandu", es: "una mica tard" }
+    - { eu: "askoz hobeto", es: "molt millor" }
 ---
 
 Aquesta lliçó completa les comparacions amb dues peces més:
@@ -121,7 +115,7 @@ Com a adverbis independents:
 | Massa | *gehiegi* |
 | Massa poc / insuficient | *gutxiegi* |
 | Massa gent | *jende **gehiegi*** |
-| Molt poca aigua | *ur **gutxiegi*** |
+| Massa poca aigua | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — He menjat massa.
 >
@@ -176,13 +170,13 @@ Per matisar les comparacions:
 | Una mica / un xic | *zerbait / zertxobait* | *Zertxobait txikiagoa* (una mica més petit) |
 | Força / bastant | *dezente* | *Dezente hobea* (força millor) |
 | Molt | *askoz* | *Askoz hobea* (molt millor) |
-| Moltíssim | *askoz hobea / askoz garestiagoa* | |
+| Moltíssim | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Aquesta casa és molt més gran que la teva.
 >
 > *Pixka bat goizago etorriko naiz.* — Vindré una mica abans.
 
-## *Hain... ezen* / *hainbeste...* (registre alt)
+## *Hain... ezen* (registre alt) / *hainbeste...*
 
 Més enllà de l'A2 estricte, convé reconèixer:
 

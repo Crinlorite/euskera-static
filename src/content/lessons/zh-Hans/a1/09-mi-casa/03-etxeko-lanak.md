@@ -27,14 +27,14 @@ exercises:
     es: 倒垃圾
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: “洗碗”怎么说？
+  prompt: "“洗碗”怎么说？"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: “Ontziak garbitu”（字面意思是“清洁盘子”）= 洗碗。也可以说“harrikoa egin”。
+  explanation: "“Ontziak garbitu”（字面意思是“清洁盘子”）= 洗碗。也可以说“harrikoa egin”。"
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: “Ohea jantzi”是……
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: 家务活
-  - eu: garbitu
-    es: 打扫
-  - eu: prestatu
-    es: 准备
-  - eu: jaso
-    es: 收拾
-  - eu: lisatu
-    es: 熨烫
-  - eu: ohea jantzi
-    es: 铺床
-  - eu: ontziak garbitu
-    es: 洗碗
-  - eu: harrikoa egin
-    es: 洗碗（表达方式）
-  - eu: arropa lisatu
-    es: 熨衣服
-  - eu: arropa zabaldu
-    es: 晾衣服
-  - eu: zaborra atera
-    es: 倒垃圾
-  - eu: erosketak egin
-    es: 购物
-  - eu: xurgagailua pasa
-    es: 吸尘
-  - eu: bazkaria prestatu
-    es: 准备饭菜
-  - eu: txakurra paseatu
-    es: 遛狗
-  - eu: Nork egiten du?
-    es: 谁做？
-  - eu: egunero
-    es: 每天
-  - eu: astean behin
-    es: 每周一次
+    - { eu: "etxeko lanak", es: "家务活" }
+    - { eu: "garbitu", es: "打扫" }
+    - { eu: "prestatu", es: "准备" }
+    - { eu: "jaso", es: "收拾" }
+    - { eu: "lisatu", es: "熨烫" }
+    - { eu: "ohea jantzi", es: "铺床" }
+    - { eu: "ontziak garbitu", es: "洗碗" }
+    - { eu: "harrikoa egin", es: "洗碗（表达方式）" }
+    - { eu: "arropa lisatu", es: "熨衣服" }
+    - { eu: "arropa zabaldu", es: "晾衣服" }
+    - { eu: "zaborra atera", es: "倒垃圾" }
+    - { eu: "erosketak egin", es: "购物" }
+    - { eu: "xurgagailua pasatu", es: "吸尘" }
+    - { eu: "bazkaria prestatu", es: "准备饭菜" }
+    - { eu: "txakurra paseatu", es: "遛狗" }
+    - { eu: "Nork egiten du?", es: "谁做？" }
+    - { eu: "egunero", es: "每天" }
+    - { eu: "astean behin", es: "每周一次" }
 ---
 
 在这一课中，你将学习谈论**etxeko lanak**（家务活）的基本动词。在巴斯克语中，动词通常以**分词**形式（`-tu`、`-i`、`-n`）出现，也就是“词典”形式：*garbitu*、*prestatu*、*jaso*……
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | 铺床 | *ohea jantzi* |
 | 洗碗 | *ontziak garbitu* / *harrikoa egin* |
-| 吸尘 | *xurgagailua pasa* |
+| 吸尘 | *xurgagailua pasatu* |
 | 晾衣服 | *arropa zabaldu* |
 | 熨衣服 | *arropa lisatu* |
 | 打扫卫生间 | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## 从词典形式到一般现在时
 
-当一个动作习惯性地重复时（每天、每周……），动词会变为 `-tzen` + 助动词 **dut/duzu/du…**（你已经从 *ukan* 中学过）的形式：
+当一个动作习惯性地重复时（每天、每周……），动词会变为 `-tzen` 或 `-ten`（你在第 7 单元见过的那种）+ 助动词 **dut/duzu/du…**（你已经从 *ukan* 中学过）的形式：
 
 | 人称 | 示例 | 中文 |
 |---|---|---|
@@ -134,7 +116,7 @@ exercises:
 | Berak | *Aitak bazkaria **prestatzen du**.* | 我爸爸准备饭菜。 |
 | Guk | *Guk erosketak **egiten ditugu**.* | 我们购物。 |
 
-> 在这一课中，你不需要掌握动词变位。只需记住 **`-tzen` + dut/du** 这个模式来谈论日常活动即可。
+> 在这一课中，你不需要掌握动词变位。只需记住 **`-t(z)en` + dut/du** 这个模式来谈论日常活动即可。
 
 ## 频率
 

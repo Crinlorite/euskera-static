@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (vira a man esquèrra) + localizacion damb "-an": "semaforoan" (en semafòr).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" signifique…'
+  prompt: "\"Zeharkatu\" signifique…"
   options:
-  - seguir dret
-  - traversar
-  - virar
-  - pujar
+    - "seguir dret"
+    - "traversar"
+    - "virar"
+    - "pujar"
   answer: 1
-  explanation: De "zehar" (a trauès). "Zeharkatu kalea / zebrabidea" = trauessar era carrèra / eth pas de peatons.
+  explanation: "De \"zehar\" (a trauès). \"Zeharkatu kalea / zebra-bidea\" = trauessar era carrèra / eth pas de peatons."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Seguís tot dret = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: man esquèrra
-  - eu: eskuina
-    es: man dreta
-  - eu: aurrera
-    es: entà dauant
-  - eu: atzera
-    es: entà darrèr
-  - eu: jo ezkerrera
-    es: vira a man esquèrra
-  - eu: jo eskuinera
-    es: vira a man dreta
-  - eu: segi aurrera
-    es: seguís tot dret
-  - eu: jarraitu zuzen
-    es: contunhe tot dret
-  - eu: zeharkatu
-    es: trauessar
-  - eu: zebrabidea
-    es: pas de peatons
-  - eu: semaforoa
-    es: semafòr
-  - eu: bidegurutzea
-    es: crotzament
-  - eu: errepidea
-    es: carretèra
-  - eu: kalea
-    es: carrèra
-  - eu: aldapa
-    es: pujada
-  - eu: eskailerak
-    es: escalèrs
-  - eu: igo
-    es: pujar
-  - eu: jaitsi
-    es: baishar
-  - eu: gertu
-    es: apròp
-  - eu: urrun
-    es: luenh
+    - { eu: "ezkerra", es: "man esquèrra" }
+    - { eu: "eskuina", es: "man dreta" }
+    - { eu: "aurrera", es: "entà dauant" }
+    - { eu: "atzera", es: "entà darrèr" }
+    - { eu: "jo ezkerrera", es: "vira a man esquèrra" }
+    - { eu: "jo eskuinera", es: "vira a man dreta" }
+    - { eu: "segi aurrera", es: "seguís tot dret" }
+    - { eu: "jarraitu zuzen", es: "contunhe tot dret" }
+    - { eu: "zeharkatu", es: "trauessar" }
+    - { eu: "zebra-bidea", es: "pas de peatons" }
+    - { eu: "semaforoa", es: "semafòr" }
+    - { eu: "bidegurutzea", es: "crotzament" }
+    - { eu: "errepidea", es: "carretèra" }
+    - { eu: "kalea", es: "carrèra" }
+    - { eu: "aldapa", es: "pujada" }
+    - { eu: "eskailerak", es: "escalèrs" }
+    - { eu: "igo", es: "pujar" }
+    - { eu: "jaitsi", es: "baishar" }
+    - { eu: "gertu", es: "apròp" }
+    - { eu: "urrun", es: "luenh" }
 ---
 
 Quan bèth un te demande com arribar a un lòc — o quan te pèrdes e demandes tu — as de besonh un bon punhat de vèrbs imperatius e d'advèrbis de direccion. En aguesta leccion amassam çò essenciau.
@@ -153,8 +133,8 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 |---|---|
 | *semaforoa* | semafòr |
 | *bidegurutzea* | crotzament, interseccion |
-| *zebrabidea* | pas de peatons |
-| *biribilgunea* / *errotonda* | redona |
+| *zebra-bidea* | pas de peatons |
+| *biribilgunea* | redona |
 | *aldapa* | pujada |
 | *eskailerak* | escalèrs |
 | *zubia* | pònt |
@@ -165,7 +145,7 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 
 - **Jo ezkerrera bidegurutzean.** — Vira a man esquèrra en crotzament.
 - **Segi aurrera semaforora arte.** — Seguís tot dret enquiath semafòr.
-- **Zeharkatu zebrabidea.** — Trauèsse eth pas de peatons.
+- **Zeharkatu zebra-bidea.** — Trauèsse eth pas de peatons.
 - **Igo eskailerak eta sartu eraikinean.** — Puge es escalèrs e entre en edifici.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baishe era pujada, e dempús vire a man dreta.
 - **Egin atzera; gehiegi joan zara.** — Torne entà darrèr; t'as passat.
@@ -180,4 +160,4 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Òc, fòrça apròp. Cinc minuts a pè.
 
-> **Conselh:** fòrça indicacions seguissen un patron fixe: imperatiu (*jo*, *segi*, *zeharkatu*) + lòc damb sufix (*ezkerrera*, *semaforora*, *zebrabidea*). Se memorizes eth patron, pòdes encadenar instruccions longues en tot combinar pèces.
+> **Conselh:** fòrça indicacions seguissen un patron fixe: imperatiu (*jo*, *segi*, *zeharkatu*) + lòc damb sufix (*ezkerrera*, *semaforora*, *zebra-bidea*). Se memorizes eth patron, pòdes encadenar instruccions longues en tot combinar pèces.

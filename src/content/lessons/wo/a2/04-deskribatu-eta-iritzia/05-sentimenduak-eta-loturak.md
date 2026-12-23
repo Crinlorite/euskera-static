@@ -127,7 +127,7 @@ Yenn yëg-yëg yu xóot ànd nañu ak *izan*:
 
 > *Beldur naiz autoz joateko.* — Ragal naa dem ci wotoor.
 
-## Yëg-yëg ak *NOR-NORI*: *lotsa ematen dit*
+## Yëg-yëg ak *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Kàddu bu euskera lool: yëg-yëg bi "di la jox":
 
@@ -239,7 +239,7 @@ Mbind yii di feeñ ci bépp egzame bu A2:
 
 Bu ñu la laaj nga wax sa xalaat ci A2, toppal mbind bii:
 
-> **1. Nire ustez** + mbir + **-(e)la**.
+> **1. Nire ustez**, + xalaat (kàddu bu njëkk). Walla: **Uste dut** + xalaat + **-(e)la**.
 >
 > **2. Alde batetik**, + ngirte 1 + **-lako**.
 >

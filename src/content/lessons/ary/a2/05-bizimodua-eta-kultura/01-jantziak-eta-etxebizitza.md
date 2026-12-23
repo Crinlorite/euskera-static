@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: الحوايج
-  - eu: oinetakoak
-    es: الصبابط
-  - eu: osagarriak
-    es: الإكسسوارات
-  - eu: gerrikoa
-    es: السمطة
-  - eu: eskularruak
-    es: الليݣات
-  - eu: lepokoa
-    es: الكولي / الشال
-  - eu: bufanda
-    es: الشال
-  - eu: txapela
-    es: البيري
-  - eu: kapela
-    es: الطربوش / الشابو
-  - eu: neurria
-    es: التاي / القياس
-  - eu: probatu
-    es: تقيس (الحوايج)
-  - eu: aldagela
-    es: بلاصة القياس
-  - eu: etxebizitza
-    es: السكن
-  - eu: pisua
-    es: الشقة / الأپارطمة
-  - eu: alokairuan
-    es: للكرا
-  - eu: salgai
-    es: للبيع
-  - eu: jabea
-    es: مول الدار
-  - eu: maizterra
-    es: الكاري
-  - eu: auzoa
-    es: الحومة
-  - eu: lorategia
-    es: الجردة
-  - eu: terraza
-    es: التيراس
-  - eu: garajea
-    es: الكاراج
+    - { eu: "jantziak", es: "الحوايج" }
+    - { eu: "oinetakoak", es: "الصبابط" }
+    - { eu: "osagarriak", es: "الإكسسوارات" }
+    - { eu: "gerrikoa", es: "السمطة" }
+    - { eu: "eskularruak", es: "الليݣات" }
+    - { eu: "lepokoa", es: "الكولي / الشال" }
+    - { eu: "bufanda", es: "الشال" }
+    - { eu: "txapela", es: "البيري" }
+    - { eu: "kapela", es: "الطربوش / الشابو" }
+    - { eu: "neurria", es: "التاي / القياس" }
+    - { eu: "probatu", es: "تقيس (الحوايج)" }
+    - { eu: "probagela", es: "بلاصة القياس" }
+    - { eu: "etxebizitza", es: "السكن" }
+    - { eu: "pisua", es: "الشقة / الأپارطمة" }
+    - { eu: "alokairuan", es: "للكرا" }
+    - { eu: "salgai", es: "للبيع" }
+    - { eu: "jabea", es: "مول الدار" }
+    - { eu: "maizterra", es: "الكاري" }
+    - { eu: "auzoa", es: "الحومة" }
+    - { eu: "lorategia", es: "الجردة" }
+    - { eu: "terraza", es: "التيراس" }
+    - { eu: "garajea", es: "الكاراج" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ exercises:
 | واش عندك تاي كبر؟ | *Neurri **handiagorik** baduzu?* |
 | تاي صغر عافاك | *Neurri txikiago bat, mesedez* |
 | واش نقدر نقيسو؟ | *Proba dezaket?* |
-| بلاصة القياس | *Aldagela* |
+| بلاصة القياس | *Probagela* |
 | بشحال؟ | *Zenbat balio du?* |
 | فيه الصولد | *Beherapenetan dago* |
 | غادي نديه | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ exercises:
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

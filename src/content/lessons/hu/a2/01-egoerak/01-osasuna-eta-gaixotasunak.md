@@ -101,7 +101,7 @@ Az A2 szint megnyitja előtted az utat, hogy arról beszélj, hogy érzed magad 
 
 ## Hogyan mondd, hogy "beteg vagyok"
 
-Baszkul két gyakori mód van:
+Baszkul több gyakori mód van:
 
 - **Gaixorik nago.** — Beteg vagyok. (pillanatnyi állapot, az *egon* igével)
 - **Ez nago ondo.** — Nem vagyok jól.
@@ -149,7 +149,7 @@ Egy másik nagyon gyakori forma, főleg ha valami "éppen most" fáj:
 | Mi a baj? / Mi a panasza? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Mióta? | *Noiztik?* |
 | Fáj? | *Min ematen dizu?* |
-| Vegyen be egy tablettát nyolcóránként | *Hartu pilula bat zortzi orduro* |
+| Vegyen be egy tablettát nyolcóránként | *Hartu pilula bat zortzi orduan behin* |
 | Pihenjen | *Hartu atseden* |
 | Jöjjön vissza egy hét múlva | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Egy másik nagyon gyakori forma, főleg ha valami "éppen most" fáj:
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Kulturális megjegyzés:** Euskal Herriában a *"botikaria"* (gyógyszerész) sok kis faluban még mindig az első állomás enyhe panaszok esetén: megfázás, csípések, szédülés. A gyógyszertár szűrőként működik a háziorvos előtt.

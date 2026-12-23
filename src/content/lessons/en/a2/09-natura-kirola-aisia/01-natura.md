@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = the path / trail (bide + zidor, narrow path). Where the true *mendizale* (mountain lover) goes.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: The river passes through the valley = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = the valley; with -tik: haranetik. The hint gives you the word; you provide the root.'
+  prompt: "The river passes through the valley = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = the valley; with -tik: haran**e**tik (after a consonant, common nouns insert a linking -e-; compare with mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: We have come down from the summit = gailurretik ___ gara.

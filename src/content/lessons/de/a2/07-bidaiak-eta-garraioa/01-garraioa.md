@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: mit dem Zug
-  - eu: autobusez
-    es: mit dem Bus
-  - eu: hegazkinez
-    es: mit dem Flugzeug
-  - eu: kotxez
-    es: mit dem Auto
-  - eu: oinez
-    es: zu Fuß
-  - eu: bizikletaz
-    es: mit dem Rad
+    - { eu: "trenez", es: "mit dem Zug" }
+    - { eu: "autobusez", es: "mit dem Bus" }
+    - { eu: "hegazkinez", es: "mit dem Flugzeug" }
+    - { eu: "autoz", es: "mit dem Auto" }
+    - { eu: "oinez", es: "zu Fuß" }
+    - { eu: "bizikletaz", es: "mit dem Rad" }
 ---
 
 Die Reise-Lektion beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, um sie zu benutzen. Mit dem Instrumental *-z*, das du bereits aus A1 kennst, wird „mit dem Zug“ oder „mit dem Fahrrad“ zu einem Suffix.
@@ -100,7 +94,7 @@ Die Reise-Lektion beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, u
 | Der Bus | *autobusa* | *autobusez* |
 | Das Flugzeug | *hegazkina* | *hegazkinez* |
 | Das Schiff | *itsasontzia* | *itsasontziz* |
-| Das Auto | *kotxea / autoa* | *kotxez / autoz* |
+| Das Auto | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Das Fahrrad | *bizikleta* | *bizikletaz* |
 | Zu Fuß | — | *oinez* |
 

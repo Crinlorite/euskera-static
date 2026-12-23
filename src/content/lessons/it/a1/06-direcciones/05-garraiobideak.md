@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: a piedi
-  - eu: kotxez / autoz
-    es: in macchina
-  - eu: autobusez
-    es: in autobus
-  - eu: trenez
-    es: in treno
-  - eu: bizikletaz
-    es: in bicicletta
-  - eu: hegazkinez
-    es: in aereo
-  - eu: itsasontziz
-    es: in nave
+    - { eu: "oinez", es: "a piedi" }
+    - { eu: "autoz", es: "in macchina" }
+    - { eu: "autobusez", es: "in autobus" }
+    - { eu: "trenez", es: "in treno" }
+    - { eu: "bizikletaz", es: "in bicicletta" }
+    - { eu: "hegazkinez", es: "in aereo" }
+    - { eu: "itsasontziz", es: "in nave" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Come si dice "Vado in autobus"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: a piedi
-  - eu: autoz / kotxez
-    es: in macchina
-  - eu: autobusez
-    es: in autobus
-  - eu: trenez
-    es: in treno
-  - eu: bizikletaz
-    es: in bicicletta
-  - eu: motorrez
-    es: in moto
-  - eu: hegazkinez
-    es: in aereo
-  - eu: itsasontziz
-    es: in barca
-  - eu: taxiz
-    es: in taxi
-  - eu: metroz
-    es: in metro
-  - eu: Nola zoaz?
-    es: Come vai?
-  - eu: Zerez zoaz?
-    es: Con che mezzo vai?
-  - eu: garraiobide
-    es: mezzo di trasporto
-  - eu: ibilbide
-    es: tragitto / itinerario
+    - { eu: "oinez", es: "a piedi" }
+    - { eu: "autoz", es: "in macchina" }
+    - { eu: "autobusez", es: "in autobus" }
+    - { eu: "trenez", es: "in treno" }
+    - { eu: "bizikletaz", es: "in bicicletta" }
+    - { eu: "motorrez", es: "in moto" }
+    - { eu: "hegazkinez", es: "in aereo" }
+    - { eu: "itsasontziz", es: "in barca" }
+    - { eu: "taxiz", es: "in taxi" }
+    - { eu: "metroz", es: "in metro" }
+    - { eu: "Nola zoaz?", es: "Come vai?" }
+    - { eu: "Zerez zoaz?", es: "Con che mezzo vai?" }
+    - { eu: "garraiobide", es: "mezzo di trasporto" }
+    - { eu: "ibilbide", es: "tragitto / itinerario" }
 ---
 
 Per chiudere l'unità ci manca un pezzo: **come ti muovi**. In italiano usiamo "in + mezzo di trasporto" ("in macchina", "in autobus"). In basco si usa il suffisso **`-z`** (caso *strumentale*), che si aggiunge al mezzo di trasporto e, sorprendentemente, anche alla parola che significa "piede".
@@ -120,7 +99,7 @@ Entrambe le forme (*Nola* e *Zerez*) sono valide e frequenti. *Nola* è più gen
 | Mezzo | Forma con -z | Italiano |
 |---|---|---|
 | oin (piede) | **oinez** | a piedi |
-| kotxe / auto | **kotxez** / **autoz** | in macchina |
+| auto | **autoz** | in macchina |
 | autobus | **autobusez** | in autobus |
 | tren | **trenez** | in treno |
 | metro | **metroz** | in metro |
@@ -132,7 +111,7 @@ Entrambe le forme (*Nola* e *Zerez*) sono valide e frequenti. *Nola* è più gen
 | furgoneta | **furgonetaz** | in furgone |
 | zaldi (cavallo) | **zaldiz** | a cavallo |
 
-> Il suffisso è **`-z`** dopo una vocale e **`-ez`** dopo una consonante (*autobus → autobusez*). In pratica, quasi tutti i nomi dei mezzi di trasporto finiscono per vocale, quindi la formula base è: **mezzo + z**.
+> Il suffisso è **`-z`** dopo una vocale e **`-ez`** dopo una consonante (*autobus → autobusez*). In pratica, quasi tutti i nomi dei mezzi di trasporto finiscono per vocale, quindi la formula base è: **mezzo + z**. Per strada sentirai anche *kotxez*; Euskaltzaindia raccomanda *auto* (*autoz*).
 
 ## Esempi completi
 

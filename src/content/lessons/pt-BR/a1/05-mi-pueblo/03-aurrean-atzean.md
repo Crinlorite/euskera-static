@@ -128,7 +128,7 @@ A fórmula básica é **(referência)-(r)en + posição**. A referência leva o 
 | **elizaren atzean** | atrás da igreja |
 | **parkearen ondoan** | ao lado do parque |
 | **kutxaren barruan** | dentro da caixa |
-| **bi mendien artean** | entre dois montes |
+| **bi mendien artean** | entre os dois montes |
 
 Padrão: a referência vem primeiro, **depois** a posição. É exatamente o contrário do português.
 
@@ -142,7 +142,7 @@ Padrão: a referência vem primeiro, **depois** a posição. É exatamente o con
 
 ## Advérbios de lugar: hemen / hor / han
 
-Para indicar de forma rápida, existem três advérbios — e, atenção, são **três distâncias**, não duas como no português:
+Para indicar de forma rápida, existem três advérbios — são **três distâncias**, as mesmas que no português (*aqui / aí / lá*):
 
 | Euskera | Português | Quando |
 |---|---|---|

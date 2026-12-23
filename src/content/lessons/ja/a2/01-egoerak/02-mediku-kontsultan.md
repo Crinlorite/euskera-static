@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: 病院で、「Hartu pilula bat zortzi orduro」は…という意味です。
+  prompt: "病院で、「Hartu pilula bat zortzi orduan behin」は…という意味です。"
   options:
-  - 8時に錠剤を1つ飲む
-  - 8時間、錠剤を1つ飲む
-  - 錠剤を8つ飲む
-  - 8時間ごとに錠剤を1つ飲む
+    - "8時に錠剤を1つ飲む"
+    - "8時間、錠剤を1つ飲む"
+    - "錠剤を8つ飲む"
+    - "8時間ごとに錠剤を1つ飲む"
   answer: 3
-  explanation: 時間につく接尾辞*-ro*は、規則的な頻度を示します：*zortzi orduro* = 8時間ごと。
+  explanation: "*Behin* = 1回：*zortzi orduan behin* = 8時間に1回。前に数がなければ接尾辞 *-ero* を使います：*orduero*（1時間ごと）、*egunero*（毎日）。"
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: 「Hobeto nago」は…という意味です。
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: 予約を取る
-  - eu: hartu
-    es: 飲む / 取る
-  - eu: orduro
-    es: 1時間ごと
-  - eu: zortzi orduro
-    es: 8時間ごと
-  - eu: egunero
-    es: 毎日
-  - eu: jan baino lehen
-    es: 食前
-  - eu: jan ondoren
-    es: 食後
-  - eu: hobeto
-    es: より良く（副詞）
-  - eu: okerrago
-    es: より悪く（副詞）
-  - eu: berdin
-    es: 同じ
-  - eu: errezeta
-    es: 処方箋
-  - eu: baja
-    es: 病気休暇
-  - eu: kontsulta
-    es: 診察
+    - { eu: "hitzordua eskatu", es: "予約を取る" }
+    - { eu: "hartu", es: "飲む / 取る" }
+    - { eu: "orduero", es: "1時間ごと" }
+    - { eu: "zortzi orduan behin", es: "8時間ごと" }
+    - { eu: "egunero", es: "毎日" }
+    - { eu: "jan baino lehen", es: "食前" }
+    - { eu: "jan ondoren", es: "食後" }
+    - { eu: "hobeto", es: "より良く（副詞）" }
+    - { eu: "okerrago", es: "より悪く（副詞）" }
+    - { eu: "berdin", es: "同じ" }
+    - { eu: "errezeta", es: "処方箋" }
+    - { eu: "baja", es: "病気休暇" }
+    - { eu: "kontsulta", es: "診察" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ exercises:
 
 別の言い方：
 
-- *Hitzordua eman ahal didazu?* — 予約を取っていただけますか？
+- *Hitzordua emango didazu?* — 予約を取っていただけますか？
 - *Larrialdietara joan behar dut.* — 救急に行かなければなりません。
 - *Bihar goizerako badago tarterik?* — 明日の午前中に空きはありますか？
 
-## -**ro**を使った頻度の表現
+## -**ero** / -**ro**を使った頻度の表現
 
-「〜ごとに」という頻度を表すには、バスク語では時間の単語に接尾辞**-ro**を付けます：
+「毎＋時間の単位」を表すには、バスク語では時間の名詞に接尾辞 **-ero** を付けます（*-a*、*-e*、*-i* で終わるときは **-ro**）。前に数があるときはこの接尾辞を使わず、*X orduan behin*（「X時間に1回」）と言います：
 
 | 日本語 | バスク語 |
 |---|---|
-| 1時間ごと | *orduro* |
-| 2時間ごと | *bi orduro* |
-| 8時間ごと | *zortzi orduro* |
+| 1時間ごと | *orduero* |
+| 2時間ごと | *bi orduan behin* |
+| 8時間ごと | *zortzi orduan behin* |
 | 毎日 | *egunero* |
 | 毎週 | *astero* |
 | 毎月 | *hilero* |
 | 毎年 | *urtero* |
 
-> これはA1で習った*egunero*（毎日）で使ったのと同じ*-ro*です。ここでは、それを時間や他の単位に広げて使うだけです。
+> これはA1で習った*egunero*（毎日）で使ったのと同じ接尾辞です。ここでは、ほかの単位に広げます（*orduero*、*astero*、*hilero*、*urtero*）。前に数があるときは、*bi orduan behin*、*zortzi orduan behin* です。
 
 ## 食前 / 食後
 
@@ -143,7 +130,7 @@ exercises:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

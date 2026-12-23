@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Pa presentar a una vecina mayor que vive sola, qué orden ye más natural?
+  prompt: "Pa presentar a una vecina mayor que vive sola, qué orden ye más natural?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Primero presentas (Hau X da), dimpués adhibes datos (Bera Y da), y a la fin cuentas qué fa (Bera Z egiten du).
+  explanation: "Primero presentas (Hau X da), dimpués adhibes datos (Bera Y da), y a la fin cuentas qué fa (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" significa…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = un chubilau de 75 anyos. Estructura: "X-eko Y" indica edat/atributo + substantivo.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Os míos vecins son simpaticos = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" u "jatorrak" son os dos adchectivos más usaus pa "simpaticos/agradables" en plural.'
+  prompt: "Os míos vecins son simpaticos = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" u \"jatorrak\" son os dos adchectivos más usaus pa \"simpaticos/agradables\" en plural. Tamién vale \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

@@ -100,15 +100,15 @@ Commander au bar est l'une des choses les plus utiles que tu sauras dire en basq
 
 Cela résout 80 % des situations. Note deux choses :
 
-1. Le nom perd le `-a` final quand il est suivi de **bat** : *kafea* → *kafe bat*.
+1. Le nom perd le `-a` final quand il est suivi de **bat** : *kafea* → *kafe bat*. Si le `-a` fait partie du mot et n'est pas l'article (*gazta*, *tortilla*), il reste : *gazta bat*, *tortilla bat*.
 2. **mesedez** se place à la fin, séparé par une pause.
 
 | Tu commandes | En basque |
 |---|---|
 | Un café | *Kafe bat, mesedez.* |
-| Une bière pression | *Zurito bat, mesedez.* |
+| Un zurito (galopin) | *Zurito bat, mesedez.* |
 | Une eau | *Ur bat, mesedez.* |
-| Un vin rouge | *Ardo gorri bat, mesedez.* |
+| Un vin rouge | *Ardo beltz bat, mesedez.* |
 | Un cidre | *Sagardo bat, mesedez.* |
 
 ## Variantes avec des verbes

@@ -99,7 +99,7 @@ Ajeenda bu dund fees na ak randewu ak dig. Njàng bii di la jàngal wax ci ñoom
 |---|---|
 | *hitzordua* | randewu (dëppoo ci waxtu ak kenn) |
 | *bilera* | ndaje |
-| *errebisioa* | seetu yaram (doktoor, bëñ) |
+| *osasun-azterketa* | seetu yaram |
 | *medikua* | doktoor bi |
 | *dentista* | dantiist |
 | *kontsulta* | konsult |
@@ -110,7 +110,7 @@ Ngir "am naa X" dees na jëfandikoo jëf (verbe) wi *ukan* (`dut, du, dugu, ...`
 
 - **Bilera dut.** — Am naa ndaje.
 - **Hitzordua dut medikuarekin.** — Am naa randewu ak doktoor bi.
-- **Errebisioa du semearekin.** — Am na seetu yaram ak doomam ju góor.
+- **Osasun-azterketa du semearekin.** — Am na seetu yaram ak doomam ju góor.
 
 > Bu bëgg nga wax waxtu wi, yokk ko ci ndoorte walla ci jeexital: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Kàddu yu faral ngir dëggal:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Tàggu ak `-elako`
+## Tàggu ak `-(e)lako`
 
-Bu nga bañ dara, yomb na nga jox ngir gi ak sufiks bi **-elako** (ndax):
+Bu nga bañ dara, yomb na nga jox ngir gi ak sufiks bi **-(e)lako** (ndax), buy takk ci jëf bu ñu konjuge (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Mënuma, **ndax** war naa liggéey.
+- *Ezin dut, lan egin behar duda**lako**.* — Mënuma, **ndax** war naa liggéey.
 - *Ezin dut, gaixorik nago**elako**.* — Mënuma, **ndax** feebar naa.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Mënuma, **ndax** war naa nekk ak sama yaay.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Mënuma, **ndax** war naa nekk ak sama yaay.
 
 > **Kàddu ci aada:** ci euskaltegis ak bérab yu yaru, *hitzordua* dees na ko denc ngir randewu yu dëgg (doktoor, saloŋ). Ci diggante xarit yi, gëna yomb la *geratu* + *-ekin*, te bul jëfandikoo baat bi *hitzordua* bu bëgguloo wone ne yaru la.

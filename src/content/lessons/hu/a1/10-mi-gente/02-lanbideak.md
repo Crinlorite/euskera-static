@@ -48,10 +48,9 @@ exercises:
   explanation: A "Mekanikaria" a szerelő, általában műhelyben dolgozik autókkal.
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Diák vagyok = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = diák. Ne feledd: baszkul az "X vagyok" úgy hangzik, "Ni X-a naiz", a főnév + "-a" névelővel.'
+  prompt: "Diák vagyok = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = diák. Ne feledd: baszkul az \"X vagyok\" úgy hangzik, \"Ni X-a naiz\", a főnév + \"-a\" névelővel."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Ha jobban megnézed, sok foglalkozásnévnek jellegzetes toldaléka van:
 
 - **`-ari` / `-lari`** → "aki …-val foglalkozik": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "aki …-t csinál": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "…-nak az őre": *erizain* (a betegek gondozója = ápoló), *atezaina* (portás).
+- **`-zain`** → "…-nak az őre": *erizain* (a betegek gondozója = ápoló), *atezaina* (portás).
 - **`-tzaile`** → termékeny alak: *saltzailea* (eladó), *suhiltzailea* (tűzoltó).
 
 Ha felismered ezeket a toldalékokat, szótár nélkül is **kitalálhatsz** új foglalkozásneveket.

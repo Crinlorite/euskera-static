@@ -22,14 +22,14 @@ exercises:
   explanation: 'Sufixul *-egi* din unitatea 04 (gehiegi/gutxiegi) aplicat mărimii: handi**egi**a = prea mare; txiki**egi**a = prea mic.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Vrei să returnezi ceva și să recuperezi banii. Spui…
+  prompt: "Vrei să returnezi ceva și să recuperezi banii. Spui…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = a returna banii. *Itzuli* este verbul vedetă al lecției: a returna ȘI a se întoarce.'
+  explanation: "*Dirua itzuliko didazue?* = îmi returnați banii? *Itzuli* este verbul vedetă al lecției: a returna ȘI a se întoarce. Atenție: *Dirua itzuli nahi nuke* ar fi „(eu) aș vrea să returnez banii”."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Pentru a schimba sau a returna ceva, aproape întotdeauna îți vor cere…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = bonul/chitanța. Fără bon nu există paradis (nici returnare).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Pot să probez acești pantaloni? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = a proba. Cu *ahalera*: probatu **ditzaket** (plural: articolul vestimentar "praka" este la plural, la fel ca în română).'
+  prompt: "Pot să probez acești pantaloni? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = a proba. Cu *ahalera*: probatu **ditzaket** sau, cu rădăcina, **proba ditzaket** (plural: articolul vestimentar \"praka\" este la plural, la fel ca în română)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Îmi stă mic; vreau să îl schimb = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: a proba
-  - eu: probalekua
-    es: cabina de probă
-  - eu: neurria / talla
-    es: mărimea
-  - eu: ondo geratzen zait
-    es: îmi stă bine
-  - eu: txikiegia
-    es: prea mic
-  - eu: handiegia
-    es: prea mare
-  - eu: aldatu
-    es: a schimba
-  - eu: itzuli
-    es: a returna
-  - eu: dirua itzuli
-    es: a returna banii
-  - eu: tiketa
-    es: bonul
-  - eu: merkealdiak
-    es: reducerile
-  - eu: deskontua
-    es: reducerea
-  - eu: beste kolore batean
-    es: pe altă culoare
-  - eu: akats bat dauka
-    es: are un defect
+    - { eu: "probatu", es: "a proba" }
+    - { eu: "probagela", es: "cabina de probă" }
+    - { eu: "neurria / talla", es: "mărimea" }
+    - { eu: "ondo geratzen zait", es: "îmi stă bine" }
+    - { eu: "txikiegia", es: "prea mic" }
+    - { eu: "handiegia", es: "prea mare" }
+    - { eu: "aldatu", es: "a schimba" }
+    - { eu: "itzuli", es: "a returna" }
+    - { eu: "dirua itzuli", es: "a returna banii" }
+    - { eu: "tiketa", es: "bonul" }
+    - { eu: "merkealdiak", es: "reducerile" }
+    - { eu: "deskontua", es: "reducerea" }
+    - { eu: "beste kolore batean", es: "pe altă culoare" }
+    - { eu: "akats bat dauka", es: "are un defect" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ exercises:
 | Română | Bască |
 |---|---|
 | Pot să probez? | *Probatu dezaket?* |
-| Cabina de probă | *probalekua* |
+| Cabina de probă | *probagela* |
 | Mărimea | *neurria / talla* |
 | Ce mărime porți? | *Zein neurri erabiltzen duzu?* |
 | Îmi stă bine / rău | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ exercises:
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Fii atent la înlănțuirea NOR-NORI-NORK: *itzuliko didazue* (mi-l veți return
 
 ## Reduceri și prețuri (recapitulare cu scânteie)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Sunt reduceri: totul la 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Sunt reduceri: totul la 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Cu reducerea, doar 19,95 €.
 >

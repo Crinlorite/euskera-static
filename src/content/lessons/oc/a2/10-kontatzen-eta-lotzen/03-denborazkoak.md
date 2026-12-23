@@ -48,10 +48,9 @@ exercises:
   explanation: 'Present + -nean: egiten du → egiten du**enean** (quan plou). Eth -n d''anit + -ean d''aué: es pèces encaixen.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Dempús de sopar, sortim a passejar = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participi + *ondoren* = dempús de…: afaldu ondoren. (Tanben servís *afaldu eta gero*.)'
+  prompt: "Dempús de sopar, sortim a passejar = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participi + *ondoren* = dempús de…: afaldu ondoren. (Tanben servís *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Se monte sus eth **-n** qu'aprengueres anit enes zehar-galderak (ves coma encaix
 
 ## Eth bonus: BITARTEAN (mentre)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Mentre er mainatge dòrm, es grands prenen cafè.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mentre er mainatge dòrm, es grands prenen cafè.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mentre te prepares, jo voi trèient era veitura.
 

@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "non hai X". El partitivu -rik úsase con sustantivos indefiníos en negación.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Sí, hai = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" fundíos: respuesta afirmativa típica a "ba al dago…?".'
+  prompt: "Sí, hai = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" fundíos: respuesta afirmativa típica a \"ba al dago…?\". Tamién valen \"badaude\" (si son dellos) y \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negación: Equí non hai panadería = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Diferencia clave ente "dago" y "badago":'
+  prompt: "Diferencia clave ente \"dago\" y \"badago\":"
   options:
-  - dago = ta; badago = ¿ta? o Sí ta
-  - nun hai diferencia
-  - dago ye presente, badago ye pasáu
-  - badago ye solo plural
+    - "dago = ta; badago = ¿ta? o Sí ta"
+    - "nun hai diferencia"
+    - "dago ye presente, badago ye pasáu"
+    - "badago ye solo plural"
   answer: 0
-  explanation: '"Dago" ye la forma neutra "ta". "Bada(go)" añade''l matiz d''esistir/haber; típicamente en preguntes (Ba al dago?) y respuestes afirmatives (Bai, badago).'
+  explanation: "\"Dago\" ye la forma neutra \"ta\". \"Ba-\" ye un \"sí\" pegáu al verbu; por eso apaez en preguntes de sí o non (Ba al dago?) y en respuestes afirmatives (Bai, badago), tan frecuentes al dicir si hai daqué."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: ¿Ónde ta'l chigre?
 ---
 
-N'asturianu usamos un solu verbu, "haber/tar", pa dos idees distintes: **esistir** ("¿hai una farmacia nel barriu?") y **allugase** ("la farmacia ta na cai Mayor"). L'eusquera estrema mui claramente estes dos coses, y ye daqué que convien afitar ceo.
+N'asturianu usamos dos verbos distintos, "haber" y "tar", pa dos idees: **esistir** ("¿hai una farmacia nel barriu?") y **allugase** ("la farmacia ta na cai Mayor"). L'eusquera usa'l mesmu verbu, *egon*, pa les dos, pero estremales mui claramente pola forma de la frase, y ye daqué que convien afitar ceo.
 
 ## Esistir vs tar
 
 | Idea | Patrón n'eusquera | Exemplu |
 |---|---|---|
-| **Esistir** ("hai") | **bada(go)** + sustantivu en partitivu | *Auzoan **badago** tabernarik?* — ¿Hai dalgún chigre nel barriu? |
+| **Esistir** ("hai") | **bada(go)** + sustantivu (en partitivu al preguntar; con *bat* o un númberu al afirmar) | *Auzoan **badago** tabernarik?* — ¿Hai dalgún chigre nel barriu? |
 | **Tar** (allugase) | sustantivu concretu + llugar + **dago** | *Taberna kalean **dago***. — El chigre ta na cai. |
 
 Cuando preguntes si daqué **esiste** (non ónde ta, sinón si hai), usa'l patrón con **bada(go)**.
@@ -166,4 +165,4 @@ Una vez que te confirmen qu'esiste, lo natural ye preguntar **ónde ta**, y ehí
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Trucu mnemotécnicu:** pa *esistir* piensa "**ba**" (= "hai") + dago/daude. Pa *tar* piensa solo en *dago*/*daude* normales. Y el `-rik` apaez casi siempre que digas o preguntes por daqué de forma indefinida.
+> **Trucu mnemotécnicu:** pa *esistir* piensa "**ba**" (un "sí" pegáu al verbu: *badago* = "sí hai") + dago/daude. Pa *tar* piensa solo en *dago*/*daude* normales. Y el `-rik` apaez al preguntar y al negar, siempre col verbu en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); al afirmar úsase *bat* o un númberu (*taberna bat badago*).

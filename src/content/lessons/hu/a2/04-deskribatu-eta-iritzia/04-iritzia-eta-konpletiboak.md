@@ -205,7 +205,7 @@ Az **ok** ("mert") kifejezésére két út van:
 
 1. **Ne feledd a kettős arcot: -ela állításban, -enik a vélemény tagadásában.**
 2. **Az -ela toldalék a ragozott igéhez tapad**, nem a partizipióhoz: *etorriko da → etorriko **dela***.
-3. **Egyes nyelvek (például a spanyol) kötőmódot használnak a kételyt kifejező mondatokban**; a baszkban nincs ilyen éles különbség: az *uste dut ondo dagoela* (azt hiszem, jól van) és a *zalantza dut ondo dagoenik* (kétlem, hogy jól van) eltérő alakokat használ, de nem formális "kötőmódot".
+3. **Egyes nyelvek (például a spanyol) erős vélemény kifejezésére kötőmódot használnak**; a baszkban nincs ilyen éles különbség: az *uste dut ondo dagoela* (azt hiszem, jól van) és a *ez dut uste ondo dagoenik* (nem hiszem, hogy jól van) eltérő toldalékokat használ, de nem formális "kötőmódot".
 
 > **Pedagógiai megjegyzés:** a *Nire ustez + mondat + -lako + mondat* formula valószínűleg az A2 leghasznosabb eszköze a véleménynyilvánításhoz és az érveléshez. Mintapélda:
 >

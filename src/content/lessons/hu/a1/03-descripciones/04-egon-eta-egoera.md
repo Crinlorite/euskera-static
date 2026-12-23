@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "vagyok (valahogy/valahol)". Az *egon* igének saját ragozása van, más, mint az *izan* igéé.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: 'Azt szeretnéd mondani: "Fáradt vagyok". Melyik a természetes alak?'
+  prompt: "Azt szeretnéd mondani: \"Fáradt vagyok\". Melyik a természetes alak?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Átmeneti állapotra ("ma fáradt vagyok") az *egon* + *nekatuta* szerkezetet használd (végső `-a` nélkül).
+  explanation: "Átmeneti állapotra (\"ma fáradt vagyok\") az *egon* + *nekatuta* szerkezetet használd (végső `-a` nélkül). Az *izan*nal *nekatua naiz* lenne; a *nekatuta naiz* helytelen."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen elégedett/boldog)
@@ -115,11 +115,11 @@ Ahol a magyar egyetlen igét használ (*lenni*), ott a baszkban kettő van. Az *
 | zuek | **zaudete** | vagytok |
 | haiek | **daude** | vannak |
 
-> Figyeld meg, hogy néhány alakkal már találkoztál: a *zer moduz?* kérdésre a természetes válasz az *ondo nago* ("jól vagyok"). A végződések hasonlítanak az *izan* végződéseire (*-zu* / *-zue* / *-de*), de a tő más (`nag-`, `daud-`).
+> Ezekkel az alakokkal már egész mondattal felelhetsz a *zer moduz?* kérdésre: *ondo nago* ("jól vagyok"). Ugyanúgy kezdődnek, mint az *izan* alakjai (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), de a többi más.
 
 ## Tipikus állapotok: végső -a nélkül
 
-A nagy csapda: ha egy melléknév az **egon** igével áll, **NEM** kapja meg a végső `-a` hangot. Hasonlítsd össze:
+A nagy csapda: az állapotot jelölő szavak, amelyek az **egon** igével állnak (*pozik*, *nekatuta*, *lasai*…), **NEM** kapják meg a végső `-a` hangot. Hasonlítsd össze:
 
 - **Izan** (tartós tulajdonság): *Én vidám vagyok (ilyen vagyok)* → *Ni alai**a** naiz.* (`-a` végződéssel)
 - **Egon** (átmeneti állapot): *Ma boldog vagyok* → *Ni pozik nago.* (`-a` nélkül)
@@ -136,7 +136,7 @@ A nagy csapda: ha egy melléknév az **egon** igével áll, **NEM** kapja meg a 
 | *ondo* | jól |
 | *gaizki* | rosszul |
 
-> Némelyikük `-ik` (*pozik*, *gaixorik*) vagy `-ta` (*nekatuta*, *ezkonduta*) végű; mások határozószók (*ondo*, *gaizki*); megint mások egyszerűen változatlan alakú szavak (*haserre*, *triste*). Egyik sem kapja meg az *izan* melléknevekre jellemző `-a` végződést.
+> Némelyikük `-ik` (*pozik*, *gaixorik*) vagy `-ta` (*nekatuta*, *ezkonduta*) végű; mások határozószók (*ondo*, *gaizki*); megint mások névelő nélküli melléknevek, határozóként (*haserre*, *triste*, *lasai*, *urduri*). Egyik sem kapja meg az *izan* melléknevekre jellemző `-a` végződést. Ez nem általános szabálya az *egon*nak: más mellékneveknél hallani fogod az `-a` hangot, főleg Hegoaldéban (*Gazia dago zopa* — "a leves sós"; *Oso ona dago* — "nagyon finom").
 
 ## Tipikus mondatok
 

@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: en tren
-  - eu: autobusez
-    es: en autobús
-  - eu: hegazkinez
-    es: en avion
-  - eu: kotxez
-    es: en cotxe
-  - eu: oinez
-    es: a pè
-  - eu: bizikletaz
-    es: en bici
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "hegazkinez", es: "en avion" }
+    - { eu: "autoz", es: "en cotxe" }
+    - { eu: "oinez", es: "a pè" }
+    - { eu: "bizikletaz", es: "en bici" }
 ---
 
 Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es vèrbs entà emplegar-les. Damb er instrumentau *-z* que ja coneishes der A1, díder "en tren" o "en bici" ei un sufix.
@@ -100,7 +94,7 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 | Er autobús | *autobusa* | *autobusez* |
 | Er avion | *hegazkina* | *hegazkinez* |
 | Eth vaishèth | *itsasontzia* | *itsasontziz* |
-| Era veitura / er auto | *kotxea / autoa* | *kotxez / autoz* |
+| Era veitura / er auto | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Era bicicleta | *bizikleta* | *bizikletaz* |
 | A pè | — | *oinez* |
 

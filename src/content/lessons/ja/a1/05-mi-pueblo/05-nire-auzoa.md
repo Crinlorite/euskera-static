@@ -114,7 +114,7 @@ exercises:
 1. **どんな場所か**（大きさ、特徴）：*Nire auzoa txikia eta polita da.*
 2. **何があって**何がないか：*Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **主なものがどこにあるか**：*Liburutegia plazaren ondoan dago.*
-4. **自分がどこに**誰と住んでいるか：*Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **自分がどこに**、誰の隣に住んでいるか：*Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## 説明に使う語彙
 
@@ -147,7 +147,7 @@ exercises:
 
 | 質問 | 回答のタイプ |
 |---|---|
-| ***Non bizi zara?*** | 場所 + 場所格: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | 場所 + 場所格：地名は *X-(e)n bizi naiz*（*Bilbon*）、普通名詞は *X-(e)an bizi naiz*（*auzo batean*）。 |
 | ***Nolakoa da zure auzoa?*** | 形容詞: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | 存在: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | はい/いいえ: *Bai, badago / Ez, ez dago tabernarik.* |

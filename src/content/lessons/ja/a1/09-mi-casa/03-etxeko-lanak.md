@@ -27,14 +27,14 @@ exercises:
     es: ゴミを出す
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: 「皿を洗う」はどのように言いますか？
+  prompt: "「皿を洗う」はどのように言いますか？"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu"（文字通り「皿をきれいにする」）= 皿を洗う。"harrikoa egin" とも言います。'
+  explanation: "\"Ontziak garbitu\"（文字通り「皿をきれいにする」）= 皿を洗う。\"harrikoa egin\" とも言います。"
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" は...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: 家事
-  - eu: garbitu
-    es: 掃除する
-  - eu: prestatu
-    es: 準備する
-  - eu: jaso
-    es: 片付ける
-  - eu: lisatu
-    es: アイロンをかける
-  - eu: ohea jantzi
-    es: ベッドを整える
-  - eu: ontziak garbitu
-    es: 皿を洗う
-  - eu: harrikoa egin
-    es: 皿を洗う（表現）
-  - eu: arropa lisatu
-    es: 服にアイロンをかける
-  - eu: arropa zabaldu
-    es: 洗濯物を干す
-  - eu: zaborra atera
-    es: ゴミを出す
-  - eu: erosketak egin
-    es: 買い物をする
-  - eu: xurgagailua pasa
-    es: 掃除機をかける
-  - eu: bazkaria prestatu
-    es: 食事を準備する
-  - eu: txakurra paseatu
-    es: 犬の散歩をする
-  - eu: Nork egiten du?
-    es: 誰がそれをしますか？
-  - eu: egunero
-    es: 毎日
-  - eu: astean behin
-    es: 週に1回
+    - { eu: "etxeko lanak", es: "家事" }
+    - { eu: "garbitu", es: "掃除する" }
+    - { eu: "prestatu", es: "準備する" }
+    - { eu: "jaso", es: "片付ける" }
+    - { eu: "lisatu", es: "アイロンをかける" }
+    - { eu: "ohea jantzi", es: "ベッドを整える" }
+    - { eu: "ontziak garbitu", es: "皿を洗う" }
+    - { eu: "harrikoa egin", es: "皿を洗う（表現）" }
+    - { eu: "arropa lisatu", es: "服にアイロンをかける" }
+    - { eu: "arropa zabaldu", es: "洗濯物を干す" }
+    - { eu: "zaborra atera", es: "ゴミを出す" }
+    - { eu: "erosketak egin", es: "買い物をする" }
+    - { eu: "xurgagailua pasatu", es: "掃除機をかける" }
+    - { eu: "bazkaria prestatu", es: "食事を準備する" }
+    - { eu: "txakurra paseatu", es: "犬の散歩をする" }
+    - { eu: "Nork egiten du?", es: "誰がそれをしますか？" }
+    - { eu: "egunero", es: "毎日" }
+    - { eu: "astean behin", es: "週に1回" }
 ---
 
 このレッスンでは、**etxeko lanak**（家の仕事、家事）について話すための基本的な動詞を学びます。バスク語では、動詞は通常**分詞**（`-tu`、`-i`、`-n`）の形で示されます。これが「辞書形」です。例：*garbitu*、*prestatu*、*jaso*…
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | ベッドを整える | *ohea jantzi* |
 | 皿を洗う | *ontziak garbitu* / *harrikoa egin* |
-| 掃除機をかける | *xurgagailua pasa* |
+| 掃除機をかける | *xurgagailua pasatu* |
 | 洗濯物を干す | *arropa zabaldu* |
 | 服にアイロンをかける | *arropa lisatu* |
 | トイレを掃除する | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## 辞書形から現在の習慣へ
 
-ある行動が習慣的に（毎日、毎週など）繰り返される場合、動詞は `-tzen` + 助動詞 **dut/duzu/du…**（*ukan* で学習済み）の形に変わります。
+ある行動が習慣的に（毎日、毎週など）繰り返される場合、動詞は `-tzen` または `-ten`（第7課で見た形）+ 助動詞 **dut/duzu/du…**（*ukan* で学習済み）の形に変わります。
 
 | 人称 | 例文 | 日本語 |
 |---|---|---|
@@ -134,7 +116,7 @@ exercises:
 | Berak | *Aitak bazkaria **prestatzen du**.* | 私の父は食事を準備します。 |
 | Guk | *Guk erosketak **egiten ditugu**.* | 私たちは買い物をします。 |
 
-> このレッスンでは、活用のすべてをマスターする必要はありません。日常の習慣について話すために、**`-tzen` + dut/du** のパターンを覚えておきましょう。
+> このレッスンでは、活用のすべてをマスターする必要はありません。日常の習慣について話すために、**`-t(z)en` + dut/du** のパターンを覚えておきましょう。
 
 ## 頻度
 

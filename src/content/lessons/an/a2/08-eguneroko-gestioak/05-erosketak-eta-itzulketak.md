@@ -22,14 +22,14 @@ exercises:
   explanation: 'El *-egi* de la unidad 04 (gehiegi/gutxiegi) aplicau a la talla: handi**egi**a = masiau gran; txiki**egi**a = masiau chicota.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Quiers tornar bella cosa y recuperar os diners. Dices…
+  prompt: "Quiers tornar bella cosa y recuperar os diners. Dices…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = tornar os diners. *Itzuli* ye o verbo estrela d''a lección: tornar (un articlo) Y tornar (de venir de tornada).'
+  explanation: "*Dirua itzuliko didazue?* = me tornaz os diners? *Itzuli* ye o verbo estrela d'a lección: tornar (un articlo) Y tornar (de venir de tornada). Cuenta: *Dirua itzuli nahi nuke* sería \"(yo) querría tornar os diners\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Pa cambear u tornar bella cosa, cuasi siempre te demandarán…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = o tiquet/recibo. Sin tiquet no i hai paradiso (ni torna).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Me puedo prebar istos pantalons? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = prebar(se). Con ahalera: probatu **ditzaket** (plural: as prendas "praka" van en plural, como en aragonés).'
+  prompt: "Me puedo prebar istos pantalons? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = prebar(se). Con ahalera: probatu **ditzaket** u, con a radiz, **proba ditzaket** (plural: as prendas \"praka\" van en plural, como en aragonés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Me queda chicot; quiero cambear-lo = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: prebar(se)
-  - eu: probalekua
-    es: o prebador
-  - eu: neurria / talla
-    es: a talla
-  - eu: ondo geratzen zait
-    es: me queda bien
-  - eu: txikiegia
-    es: masiau chicot
-  - eu: handiegia
-    es: masiau gran
-  - eu: aldatu
-    es: cambear
-  - eu: itzuli
-    es: tornar
-  - eu: dirua itzuli
-    es: tornar os diners
-  - eu: tiketa
-    es: o tiquet
-  - eu: merkealdiak
-    es: as rebaixas
-  - eu: deskontua
-    es: o descuento
-  - eu: beste kolore batean
-    es: en unatra color
-  - eu: akats bat dauka
-    es: tiene un defecto
+    - { eu: "probatu", es: "prebar(se)" }
+    - { eu: "probagela", es: "o prebador" }
+    - { eu: "neurria / talla", es: "a talla" }
+    - { eu: "ondo geratzen zait", es: "me queda bien" }
+    - { eu: "txikiegia", es: "masiau chicot" }
+    - { eu: "handiegia", es: "masiau gran" }
+    - { eu: "aldatu", es: "cambear" }
+    - { eu: "itzuli", es: "tornar" }
+    - { eu: "dirua itzuli", es: "tornar os diners" }
+    - { eu: "tiketa", es: "o tiquet" }
+    - { eu: "merkealdiak", es: "as rebaixas" }
+    - { eu: "deskontua", es: "o descuento" }
+    - { eu: "beste kolore batean", es: "en unatra color" }
+    - { eu: "akats bat dauka", es: "tiene un defecto" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 | Aragonés | Basco |
 |---|---|
 | Me lo puedo prebar? | *Probatu dezaket?* |
-| O prebador | *probalekua* |
+| O prebador | *probagela* |
 | A talla | *neurria / talla* |
 | Qué talla fas servir? | *Zein neurri erabiltzen duzu?* |
 | Me queda bien / mal | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Para cuenta en o NOR-NORI-NORK encadenau: *itzuliko didazue* (me lo tornarez), *
 
 ## Rebaixas y precios (repaso con chispa)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Bi ha rebaixas: todo a o 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Bi ha rebaixas: todo a o 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Con o descuento, solo 19,95 €.
 >

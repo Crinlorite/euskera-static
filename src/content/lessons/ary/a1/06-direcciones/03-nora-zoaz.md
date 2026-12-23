@@ -146,7 +146,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — غاديين لمدريد. |
 | mendi (جبل) | **mendira** | *Mendira goaz larunbatean.* — غاديين للجبل نهار السبت. |
 
-> **حيلة صغيرة:** *non* → *nora* كيتبعو نفس الطريقة ديال *kale-an* → *kale-ra*. إلا كتعرف تكوّن *Bilbon* (فبلباو)، راك كتعرف تكوّن *Bilbora* (لبلباو): بدّل *-n* بـ *-ra*. وإلا كتعرف *Madrilen*، كتعرف *Madrilera*.
+> **حيلة صغيرة:** *non* → *nora* كيتبعو نفس الطريقة ديال *kale-an* → *kale-ra*. إلا كتعرف تكوّن *Bilbon* (فبلباو)، راك كتعرف تكوّن *Bilbora* (لبلباو): بدّل *-n* بـ *-ra*. وإلا كتعرف *Madrilen*، كتعرف *Madrilera*. رد البال مع *Iruñea*: الـ *-a* اللخرانية أداة التعريف وكتطيح قبل *-ra*: *Iruñean*، ولكن *Iruñera*.
 
 ## Zertara? — "علاش؟"
 
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — باش نتمشاو. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — باش يعومو. |
 
-> **الطريقة:** *(الفعل فصيغة participio) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. هي تقريباً "باش + فعل" فالدارجة.
+> **الطريقة:** *(جدر الفعل: الـparticipio بلا -i ولا -tu ولا -du) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هي تقريباً "باش + فعل" فالدارجة.
 
 ## حوار صغير
 

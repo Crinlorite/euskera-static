@@ -106,7 +106,7 @@ Lii mooy **yos bu njëkk** ci euskera, te jafe-jafe bu mag ci unites bii:
 | Amul obje (NOR) | Déedéet | *izan* (naiz/zara/da…) | *joan naiz* (dem naa) |
 | Am obje (NOR-NORK) | Waaw | *ukan* (dut/duzu/du…) | *jan dut* (lekk naa lenn) |
 
-> **Mbóot:** bu mën nga laaj «lan?» gannaaw jëf bi (lan laa lekk? lan laa gis?), jëf bu am obje la, te ànd na ak *dut*. Bu mënul («lan laa dem?» du dox), jëf bu amul obje la, te ànd na ak *naiz*.
+> **Mbóot:** bu mën nga laaj «lan?» gannaaw jëf bi (lan laa lekk? lan laa gis?), jëf bu am obje la, te ànd na ak *dut*. Bu mënul («lan laa dem?» du dox), jëf bu amul obje la, te ànd na ak *naiz*. Moytul: jëf yi ñu def ak *egin* (*lan egin*, *lo egin*, *hitz egin*) ànd nañu ak *dut*, doonte ci wolof «lan?» du dox: *lan egin dut*, *lo egin dut*.
 
 ## Jëf yu amul obje yu njëkk
 

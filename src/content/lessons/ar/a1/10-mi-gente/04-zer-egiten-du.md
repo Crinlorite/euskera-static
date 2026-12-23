@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: كيف تقول "يعمل في المستشفى"؟
+  prompt: "كيف تقول \"يعمل في المستشفى\"؟"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = في المستشفى (حالة المكان ‎-ean)، "lan egiten du" = يعمل (الشخص الثالث).'
+  explanation: "\"Ospitalean\" = في المستشفى (ospitale + حالة المكان -an)، \"lan egiten du\" = يعمل (الشخص الثالث)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: يعيش في Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = يعيش (حرفياً: "يكون عائشاً"). للشخص الأول تكون "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — مع أي مهنة يتناسب هذا أكثر؟'
+  prompt: "\"Berak euskaltegian lan egiten du\" — مع أي مهنة يتناسب هذا أكثر؟"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: إذا كان يعمل في euskaltegi (أكاديمية لغة الباسك)، فالأرجح أنه مُدرّس/ة (irakaslea).
+  explanation: "إذا كان يعمل في euskaltegi (أكاديمية لغة الباسك)، فالأرجح أنه مُدرّس/ة (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: عمره 40 عاماً = Berrogei urte ___.
@@ -110,7 +110,7 @@ exercises:
 
 | المكان | الجملة |
 |---|---|
-| ospitala (مستشفى) | *ospitale**an** lan egiten du* |
+| ospitalea (مستشفى) | *ospitale**an** lan egiten du* |
 | eskola (مدرسة) | *eskola**n** lan egiten du* |
 | taberna (حانة) | *taberna**n** lan egiten du* |
 | bulegoa (مكتب) | *bulego**an** lan egiten du* |

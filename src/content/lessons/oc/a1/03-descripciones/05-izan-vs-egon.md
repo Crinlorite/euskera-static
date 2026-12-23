@@ -24,14 +24,14 @@ exercises:
   explanation: Qualitat establa → *izan* + adjectiu damb `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Entà díder "Aué Maialen ei alegre / contenta (ei un estat)" utilizam…
+  prompt: "Entà díder \"Aué Maialen ei alegre / contenta (ei un estat)\" utilizam…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Estat passatgèr → *egon* + paraula sense `-a`. *pozik* ei era opcion naturau.
+  explanation: "Estat passatgèr → *egon* + paraula sense `-a`. *pozik* ei era opcion naturau."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Mèn pair ei nerviós (ei atau) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Aguesta ei probablament era distincion mès delicada der A1 en basc. Eth basc a 
 | Quan parles de… | Vèrb | Adjectiu pòrte `-a` |
 |---|---|---|
 | **Com ei quauquarrés tostemp** (qualitat, descripcion) | **izan** | òc (*alaia*, *altua*) |
-| **Com ei ara** (estat, moment) | **egon** | non (*pozik*, *nekatuta*) |
+| **Com ei ara** (estat, moment) | **egon** | non enes paraules d'estat (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemples en parelhes
 
@@ -109,7 +109,7 @@ Guarda com cambie era paraula trigada segons se parles de qualitat o d'estat:
 | *Urduria naiz.* (Sò nerviosa de caractèr) | *Urduri nago.* (Sò nerviosa aué) |
 | *Lasaia da.* (Ei tranquille) | *Lasai dago.* (Ei tranquille ara) |
 | *Ona da.* (Ei bona persona) | *Ondo dago.* (Ei ben) |
-| *Gaixoa da.* (Ei malautís) | *Gaixorik dago.* (Ei malaut) |
+| *Gaixotia da.* (Ei malautís) | *Gaixorik dago.* (Ei malaut) |
 
 > Atencion: **alaia** e **pozik** se tradusissen toti dus per "alegre/content", mès non son intercambiables. *Alaia* descriu eth caractèr; *pozik* er estat d'aimor d'un moment.
 
@@ -130,4 +130,4 @@ Guarda com cambie era paraula trigada segons se parles de qualitat o d'estat:
 - **Nolakoa zara?** → descriu eth tòn caractèr / fisic (utilizi *izan*).
 - **Nola zaude?** o **Zer moduz?** → explica com te tròbes aué (utilizi *egon*).
 
-> **Nòta:** en aranés era paraula "nerviós" non cambie. En basc era paraula cambie (*urduria* vs *urduri*). Ath començament còste; damb era practica jornalièra gèsse solet. Se dobtes en ua conversacion reau, ua gessuda segura ei utilizar *egon* damb ua paraula invariabla: *haserre nago*, *triste nago*, *nekatuta nago* — tostemp foncionen.
+> **Nòta:** en aranés era paraula "nerviós" non cambie. En basc era paraula cambie (*urduria* vs *urduri*). Ath començament còste; damb era practica jornalièra gèsse solet. Se dobtes en ua conversacion reau, ua gessuda segura ei utilizar *egon* damb ua d'aguestes formes sense article: *haserre nago*, *triste nago*, *nekatuta nago* — tostemp foncionen.

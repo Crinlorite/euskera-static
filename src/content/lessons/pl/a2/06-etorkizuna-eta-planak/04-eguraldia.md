@@ -49,10 +49,9 @@ exercises:
   explanation: 'W prognozie pogody używa się *egin* w czasie przyszłym: euria/elurra **egingo du**. Zauważ: w języku baskijskim pogoda „robi” deszcz.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Jest bardzo zimno = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Zjawiska z *egin* w teraźniejszości zwyczajowej: hotz/bero handia **egiten du** (jest bardzo zimno/gorąco).'
+  prompt: "Jest bardzo zimno = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Zjawiska z *egin* w teraźniejszości zwyczajowej: hotz/bero handia **egiten du** (jest bardzo zimno/gorąco). Na „właśnie teraz” pasuje też *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Inne zwroty z własnymi czasownikami:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

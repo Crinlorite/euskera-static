@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + verb en *-tzea*: (asko) gustatzen zait sukalda**tzea**. L''última confon el NOR-NORI (zait, no naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: M'agrada fer fotos = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (l'acció de fer). Amb gustatzen zait, el verb va nominalitzat en -tzea.
+  prompt: "M'agrada fer fotos = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (l'acció de fer). Amb gustatzen zait, el verb va nominalitzat en -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: La meva afició preferida és viatjar = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Tot el NOR-NORI que ja saps (*zait, zaio, zaigu…*) continua manant; només can
 | Pintar / dibuixar | *margotzea / marraztea* |
 | Viatjar | *bidaiatzea* |
 | Cuidar l'hort | *baratzea zaintzea* |
-| Els videojocs | *bideo-jokoak* |
+| Els videojocs | *bideojokoak* |
 | Cosir / fer punt | *jostea / puntua egitea* |
 
 ## Preguntar i presumir

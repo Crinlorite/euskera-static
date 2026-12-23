@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = era recepcion (de *hartu*, arrecéber). Es autes: piscina, cosina e ascensor.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: È hèt ua resèrva entà dues nets = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = hèr ua resèrva. *Bi gauetarako* = entà dues nets (destinatiu -rako).'
+  prompt: "È hèt ua resèrva entà dues nets = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = hèr ua resèrva. *Bi gautarako* = entà dues nets (destinatiu: damb *bi*, *gau* va en indefinit, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: A quina ora cau deishar era cramba? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ Ja sabs arribar; ara tòque **dromir**. Der otèl ara casa rurau (*landetxea* �
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Bonjorn, voleria hèr ua resèrva entath pròplèu fin de setmana.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Ua cramba doble, entà dues nets, se vos platz.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Ua cramba doble, entà dues nets, se vos platz.
 >
-> ***Gosaria barne** dago?* — Ei includit eth dejunar?
+> ***Gosaria barne** da?* — Ei includit eth dejunar?
 >
 > ***Zenbat da gaua**?* — Quant còste era net?
 
@@ -116,7 +115,7 @@ Era pèça gramaticau dera leccion ei eth **destinatiu -rako / -etarako** (entà
 
 ## Ena recepcion
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

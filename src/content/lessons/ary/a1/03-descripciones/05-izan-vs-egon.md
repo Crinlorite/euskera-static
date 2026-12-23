@@ -24,14 +24,14 @@ exercises:
   explanation: صفة ثابتة → *izan* + صفة فيها `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: باش تقول "اليوم Maialen فرحانة / مبسوطة (حالة ديال دابا)" كنستعملو…
+  prompt: "باش تقول \"اليوم Maialen فرحانة / مبسوطة (حالة ديال دابا)\" كنستعملو…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: حالة مؤقتة → *egon* + كلمة بلا `-a`. *pozik* هي الاختيار الطبيعي.
+  explanation: "حالة مؤقتة → *egon* + كلمة بلا `-a`. *pozik* هي الاختيار الطبيعي."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: باّ عصبي (هكا هو) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ exercises:
 | ملي كتهضر على… | الفعل | الصفة فيها `-a` |
 |---|---|---|
 | **كيفاش الواحد ديما** (الطبع، الوصف) | **izan** | آه (*alaia*, *altua*) |
-| **كيفاش داير دابا** (حالة، لحظة) | **egon** | لا (*pozik*, *nekatuta*) |
+| **كيفاش داير دابا** (حالة، لحظة) | **egon** | لا فكلمات الحالة (*pozik*، *nekatuta*، *urduri*) |
 
 ## أمثلة فأزواج
 
@@ -109,7 +109,7 @@ exercises:
 | *Urduria naiz.* (أنا عصبية بطبعي) | *Urduri nago.* (أنا متوترة اليوم) |
 | *Lasaia da.* (هو هادي بطبعو) | *Lasai dago.* (هو هادي دابا) |
 | *Ona da.* (بنادم مزيان) | *Ondo dago.* (لاباس عليه) |
-| *Gaixoa da.* (ديما مريض) | *Gaixorik dago.* (مريض دابا) |
+| *Gaixotia da.* (ديما مريض) | *Gaixorik dago.* (مريض دابا) |
 
 > رد البال: **alaia** و**pozik** بجوج كيتترجمو "فرحان"، ولكن ماشي بحال بحال. *Alaia* كتوصف الطبع؛ *pozik* كتوصف المزاج ديال واحد اللحظة.
 
@@ -130,4 +130,4 @@ exercises:
 - **Nolakoa zara?** → وصف الطبع / الشكل ديالك (كنستعمل *izan*).
 - **Nola zaude?** ولا **Zer moduz?** → قول كي داير اليوم (كنستعمل *egon*).
 
-> **ملاحظة:** فالدارجة كتقول "عصبي" سواء بطبعك ولا غير دابا بلا ما تبدل الكلمة. فالباسكية الكلمة كتبدل (*urduria* vs *urduri*). فالأول صعيب شوية؛ ومع التمرين كل نهار كتجي بوحدها. إلا شكيتي فشي هضرة حقيقية، الحل المضمون هو تستعمل *egon* مع كلمة ما كتبدلش: *haserre nago*، *triste nago*، *nekatuta nago* — ديما كيخدمو.
+> **ملاحظة:** فالدارجة كتقول "عصبي" سواء بطبعك ولا غير دابا بلا ما تبدل الكلمة. فالباسكية الكلمة كتبدل (*urduria* vs *urduri*). فالأول صعيب شوية؛ ومع التمرين كل نهار كتجي بوحدها. إلا شكيتي فشي هضرة حقيقية، الحل المضمون هو تستعمل *egon* مع وحدة من هاد الصيغ بلا أداة: *haserre nago*، *triste nago*، *nekatuta nago* — ديما كيخدمو.

@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: el cafè
-  - eu: kafe hutsa
-    es: cafè sol
-  - eu: kafesnea
-    es: cafè amb llet
-  - eu: kafe ebakia
-    es: cafè tallat
-  - eu: kafe deskafeinatua
-    es: cafè descafeïnat
-  - eu: infusioa
-    es: infusió
-  - eu: tea
-    es: te
-  - eu: ura
-    es: aigua
-  - eu: esnea
-    es: llet
-  - eu: zumoa
-    es: suc
-  - eu: ardo gorria
-    es: vi negre
-  - eu: ardo zuria
-    es: vi blanc
-  - eu: garagardoa
-    es: cervesa
-  - eu: zuritoa
-    es: cervesa petita (canya)
-  - eu: sagardoa
-    es: sidra
-  - eu: ogia
-    es: pa
-  - eu: gazta
-    es: formatge
-  - eu: urdaiazpikoa
-    es: pernil
-  - eu: tortilla
-    es: truita
+    - { eu: "kafea", es: "el cafè" }
+    - { eu: "kafe hutsa", es: "cafè sol" }
+    - { eu: "kafesnea", es: "cafè amb llet" }
+    - { eu: "kafe ebakia", es: "cafè tallat" }
+    - { eu: "kafe deskafeinatua", es: "cafè descafeïnat" }
+    - { eu: "infusioa", es: "infusió" }
+    - { eu: "tea", es: "te" }
+    - { eu: "ura", es: "aigua" }
+    - { eu: "esnea", es: "llet" }
+    - { eu: "zukua", es: "suc" }
+    - { eu: "ardo beltza", es: "vi negre" }
+    - { eu: "ardo zuria", es: "vi blanc" }
+    - { eu: "garagardoa", es: "cervesa" }
+    - { eu: "zuritoa", es: "cervesa petita (mitja canya)" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "ogia", es: "pa" }
+    - { eu: "gazta", es: "formatge" }
+    - { eu: "urdaiazpikoa", es: "pernil" }
+    - { eu: "tortilla", es: "truita" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: cafè
-  - eu: kafesnea
-    es: cafè amb llet
-  - eu: ura
-    es: aigua
-  - eu: ardo gorria
-    es: vi negre
-  - eu: garagardoa
-    es: cervesa
-  - eu: sagardoa
-    es: sidra
-  - eu: zumoa
-    es: suc
-  - eu: tea
-    es: te
+    - { eu: "kafea", es: "cafè" }
+    - { eu: "kafesnea", es: "cafè amb llet" }
+    - { eu: "ura", es: "aigua" }
+    - { eu: "ardo beltza", es: "vi negre" }
+    - { eu: "garagardoa", es: "cervesa" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "zukua", es: "suc" }
+    - { eu: "tea", es: "te" }
 ---
 
 Una bona part de la vida social a Euskal Herria passa per la **taberna** (el bar). Conèixer les begudes i els menjars bàsics en basc t'obrirà portes immediatament: una *cuadrilla* d'amics, una visita a un poble nou, un *poteo*. Comencem pel vocabulari.
@@ -129,13 +102,13 @@ El cafè és probablement el que més demanaràs. Té diverses formes:
 | Basc | Català |
 |---|---|
 | *ura* | l'aigua |
-| *zumoa* | suc |
+| *zukua* | suc |
 | *esnea* | la llet |
 | *ardoa* | vi |
-| *ardo gorria* | vi negre |
+| *ardo beltza* | vi negre |
 | *ardo zuria* | vi blanc |
 | *garagardoa* | cervesa |
-| *zuritoa* | canya (cervesa petita, típica) |
+| *zuritoa* | zurito (mitja canya: la cervesa petita típica) |
 | *sagardoa* | sidra |
 | *txakolina* | txakoli (vi blanc basc) |
 | *patxarana* | patxaran |

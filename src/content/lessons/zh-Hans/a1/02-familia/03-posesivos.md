@@ -51,7 +51,7 @@ exercises:
 |---|---|---|---|
 | ni | **nire** | nire ama | 我的妈妈 |
 | zu | **zure** | zure aita | 你的爸爸 |
-| hura | **bere** | bere arreba | 他/她的姐姐或妹妹 |
+| hura | **bere** | bere arreba | 他的姐姐或妹妹 |
 | gu | **gure** | gure etxea | 我们的房子 |
 | zuek | **zuen** | zuen lagunak | 你们的朋友 |
 | haiek | **beren** | beren autoa | 他们的车 |
@@ -65,4 +65,4 @@ exercises:
 - *Nire aita Mattin da.* — 我的爸爸是 Mattin。
 - *Zure ama nongoa da?* — 你的妈妈是哪里人？
 - *Bere arreba Donostiakoa da.* — 他/她的姐姐或妹妹是 Donostia 人。
-- *Gure aiton-amonak Bilbon bizi dira.* — 我们的祖父母住在毕尔巴鄂。
+- *Gure aitona-amonak Bilbon bizi dira.* — 我们的祖父母住在毕尔巴鄂。

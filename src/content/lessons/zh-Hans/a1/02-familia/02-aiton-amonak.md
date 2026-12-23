@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (祖父母)
+title: "Aitona-amonak (祖父母)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: 祖父
-  - eu: amona
-    es: 祖母
-  - eu: aiton-amonak
-    es: 祖父母
-  - eu: biloba
-    es: 孙子/孙女
-  - eu: bilobak
-    es: 孙辈
+    - { eu: "aitona", es: "祖父" }
+    - { eu: "amona", es: "祖母" }
+    - { eu: "aitona-amonak", es: "祖父母" }
+    - { eu: "biloba", es: "孙子/孙女" }
+    - { eu: "bilobak", es: "孙辈" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: 我的祖父母 = nire ___。
-  answers:
-  - aiton-amonak
-  explanation: “Aiton-amonak” 组合了 aitona + amona 的复数形式——这是巴斯克语中指代成对人物的常见用法。
+  prompt: "我的祖父母 = nire ___。"
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "“Aitona-amonak” 组合了 aitona + amona 的复数形式——这是巴斯克语中指代成对人物的常见用法。"
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: “Biloba” 是...
@@ -41,7 +35,7 @@ exercises:
   explanation: “Biloba” 是孙子/孙女。它没有性别标记。
 ---
 
-在巴斯克语中，祖父母是 **aitona** (祖父) 和 **amona** (祖母)。复数形式更常用组合词 **aiton-amonak**，意思是“祖父母”（指祖父祖母两人）。
+在巴斯克语中，祖父母是 **aitona** (祖父) 和 **amona** (祖母)。复数形式更常用组合词 **aitona-amonak**，意思是“祖父母”（指祖父祖母两人）。你也会看到 *aiton-amonak*，这是传统形式；Euskaltzaindia 词典给出的是 *aitona-amonak*。
 
 ## 词汇
 
@@ -49,7 +43,7 @@ exercises:
 |---|---|
 | *aitona* | 祖父 |
 | *amona* | 祖母 |
-| *aiton-amonak* | 祖父母（两人） |
+| *aitona-amonak* | 祖父母（两人） |
 | *biloba* | 孙子/孙女 |
 | *bilobak* | 孙辈 |
 
@@ -58,10 +52,10 @@ exercises:
 巴斯克语有一种巧妙的方式来指代成对或同类的群体，即将两个词组合成复数形式：
 
 - **anai-arrebak** — 兄弟姐妹
-- **aiton-amonak** — 祖父母
+- **aitona-amonak** — 祖父母
 - **seme-alabak** — 子女
 
-> 当你想说“我的祖父母来家里了”，只需说 **Nire aiton-amonak etxera etorri ziren** 即可，而不用说“祖父和祖母”。
+> 当你想说“我的祖父母来家里了”，只需说 **Nire aitona-amonak etxera etorri ziren** 即可，而不用说“祖父和祖母”。
 
 ## 常用短语
 

@@ -35,7 +35,7 @@ exercises:
   - id: ex-a2-ko3-fb2
     type: fill-in-blank
     prompt: 'Después de cenar, salimos a pasear = afaldu ___, paseatzera ateratzen gara.'
-    answers: [ondoren]
+    answers: [ondoren, eta gero, ostean]
     explanation: 'Participio + *ondoren* = después de…: afaldu ondoren. (También vale *afaldu eta gero*.)'
   - id: ex-a2-ko3-fc
     type: flashcards
@@ -100,7 +100,7 @@ Se monta sobre el **-n** que aprendiste ayer en las zehar-galderak (¿ves cómo 
 
 ## El bonus: BITARTEAN (mientras)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Mientras el niño duerme, los abuelos toman café.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mientras el niño duerme, los abuelos toman café.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mientras te preparas, yo voy sacando el coche.
 

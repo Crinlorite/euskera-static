@@ -106,7 +106,7 @@ Questa è **la regola fondamentale** del basco e la difficoltà principale di qu
 | Intransitivo (NOR) | NO | *izan* (naiz/zara/da…) | *joan naiz* (sono andato/a) |
 | Transitivo (NOR-NORK) | SÌ | *ukan* (dut/duzu/du…) | *jan dut* (ho mangiato qualcosa) |
 
-> **Trucco pratico:** se in italiano puoi chiedere "che cosa?" dopo il verbo (che cosa ho mangiato? che cosa ho visto?), è transitivo e si usa *dut*. Se non è possibile ("che cosa sono andato?" non funziona), è intransitivo e si usa *naiz*.
+> **Trucco pratico:** se in italiano puoi chiedere "che cosa?" dopo il verbo (che cosa ho mangiato? che cosa ho visto?), è transitivo e si usa *dut*. Se non è possibile ("che cosa sono andato?" non funziona), è intransitivo e si usa *naiz*. Attenzione: i verbi formati con *egin* (*lan egin*, *lo egin*, *hitz egin*) vanno con *dut* anche se in italiano non ammettono il "che cosa?": *lan egin dut*, *lo egin dut*.
 
 ## Verbi intransitivi di base
 

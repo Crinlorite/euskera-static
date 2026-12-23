@@ -122,14 +122,14 @@ exercises:
 | 소포 | *paketea* |
 | 우표 | *zigilua* |
 | 보내다 / 받다 | *bidali / jaso* |
-| 등기 | *ziurtagiriarekin* |
+| 등기 | *ziurtatua* |
 | 우체통 | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — 이 소포를 팜플로나로 보내고 싶습니다. 얼마인가요?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — 일반으로 보내시겠어요, 등기로 보내시겠어요?
+> *— **Arrunta ala ziurtatua**?* — 일반으로 보내시겠어요, 등기로 보내시겠어요?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — 좋습니다. 여기에 서명해 주세요.
 

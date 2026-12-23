@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (завий наляво) + място с "-an": "semaforoan" (на светофара).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" означава…'
+  prompt: "\"Zeharkatu\" означава…"
   options:
-  - вървя направо
-  - пресичам
-  - завивам
-  - качвам се
+    - "вървя направо"
+    - "пресичам"
+    - "завивам"
+    - "качвам се"
   answer: 1
-  explanation: От "zehar" (през). "Zeharkatu kalea / zebrabidea" = пресичам улицата / пешеходната пътека.
+  explanation: "От \"zehar\" (през). \"Zeharkatu kalea / zebra-bidea\" = пресичам улицата / пешеходната пътека."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Върви направо = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: ляво
-  - eu: eskuina
-    es: дясно
-  - eu: aurrera
-    es: напред
-  - eu: atzera
-    es: назад
-  - eu: jo ezkerrera
-    es: завий наляво
-  - eu: jo eskuinera
-    es: завий надясно
-  - eu: segi aurrera
-    es: върви направо
-  - eu: jarraitu zuzen
-    es: продължи направо
-  - eu: zeharkatu
-    es: пресичам
-  - eu: zebrabidea
-    es: пешеходна пътека
-  - eu: semaforoa
-    es: светофар
-  - eu: bidegurutzea
-    es: кръстовище
-  - eu: errepidea
-    es: шосе
-  - eu: kalea
-    es: улица
-  - eu: aldapa
-    es: нанагорнище / нанадолнище
-  - eu: eskailerak
-    es: стълби
-  - eu: igo
-    es: качвам се
-  - eu: jaitsi
-    es: слизам
-  - eu: gertu
-    es: близо
-  - eu: urrun
-    es: далеч
+    - { eu: "ezkerra", es: "ляво" }
+    - { eu: "eskuina", es: "дясно" }
+    - { eu: "aurrera", es: "напред" }
+    - { eu: "atzera", es: "назад" }
+    - { eu: "jo ezkerrera", es: "завий наляво" }
+    - { eu: "jo eskuinera", es: "завий надясно" }
+    - { eu: "segi aurrera", es: "върви направо" }
+    - { eu: "jarraitu zuzen", es: "продължи направо" }
+    - { eu: "zeharkatu", es: "пресичам" }
+    - { eu: "zebra-bidea", es: "пешеходна пътека" }
+    - { eu: "semaforoa", es: "светофар" }
+    - { eu: "bidegurutzea", es: "кръстовище" }
+    - { eu: "errepidea", es: "шосе" }
+    - { eu: "kalea", es: "улица" }
+    - { eu: "aldapa", es: "нанагорнище / нанадолнище" }
+    - { eu: "eskailerak", es: "стълби" }
+    - { eu: "igo", es: "качвам се" }
+    - { eu: "jaitsi", es: "слизам" }
+    - { eu: "gertu", es: "близо" }
+    - { eu: "urrun", es: "далеч" }
 ---
 
 Когато някой те пита как да стигне до някое място — или когато се изгубиш и питаш ти — ти трябват няколко глагола в повелително наклонение и наречия за посока. В този урок събираме най-важното.
@@ -153,8 +133,8 @@ exercises:
 |---|---|
 | *semaforoa* | светофар |
 | *bidegurutzea* | кръстовище |
-| *zebrabidea* | пешеходна пътека |
-| *biribilgunea* / *errotonda* | кръгово движение |
+| *zebra-bidea* | пешеходна пътека |
+| *biribilgunea* | кръгово движение |
 | *aldapa* | нанагорнище / нанадолнище |
 | *eskailerak* | стълби |
 | *zubia* | мост |
@@ -165,7 +145,7 @@ exercises:
 
 - **Jo ezkerrera bidegurutzean.** — На кръстовището завий наляво.
 - **Segi aurrera semaforora arte.** — Върви направо до светофара.
-- **Zeharkatu zebrabidea.** — Пресечи по пешеходната пътека.
+- **Zeharkatu zebra-bidea.** — Пресечи по пешеходната пътека.
 - **Igo eskailerak eta sartu eraikinean.** — Качи се по стълбите и влез в сградата.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Слез по нанадолнището и после завий надясно.
 - **Egin atzera; gehiegi joan zara.** — Върни се назад; подминал си.
@@ -180,4 +160,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Да, много близо. Пет минути пеша.
 
-> **Трик:** много упътвания следват постоянен модел: повелителна форма (*jo*, *segi*, *zeharkatu*) + място с наставка (*ezkerrera*, *semaforora*, *zebrabidea*). Ако запомниш модела, можеш да свързваш дълги указания, като съчетаваш частите.
+> **Трик:** много упътвания следват постоянен модел: повелителна форма (*jo*, *segi*, *zeharkatu*) + място с наставка (*ezkerrera*, *semaforora*, *zebra-bidea*). Ако запомниш модела, можеш да свързваш дълги указания, като съчетаваш частите.

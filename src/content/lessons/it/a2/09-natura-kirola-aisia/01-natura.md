@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = il sentiero (bide + zidor, sentiero stretto). Da dove passa il vero *mendizale*.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: Il fiume passa per la valle = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = la valle; con -tik: haranetik. L''indizio ti dà la parola; tu metti la radice.'
+  prompt: "Il fiume passa per la valle = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = la valle; con -tik: haran**e**tik (dopo una consonante, i nomi comuni inseriscono una -e- di legamento; confronta con mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Siamo scesi dalla cima = gailurretik ___ gara.

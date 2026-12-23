@@ -176,13 +176,13 @@ exercises:
 | Нещо | *zerbait / zertxobait* | *Zertxobait txikiagoa* (нещо по-малък) |
 | Доста | *dezente* | *Dezente hobea* (доста по-добър) |
 | Много | *askoz* | *Askoz hobea* (много по-добър) |
-| Много, много | *askoz hobea / askoz garestiagoa* | |
+| Много, много | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Тази къща е много по-голяма от твоята.
 >
 > *Pixka bat goizago etorriko naiz.* — Ще дойда малко по-рано.
 
-## *Hain... ezen* / *hainbeste...* (официален стил)
+## *Hain... ezen* (официален стил) / *hainbeste...*
 
 Отвъд строгото A2, е добре да разпознаваш:
 

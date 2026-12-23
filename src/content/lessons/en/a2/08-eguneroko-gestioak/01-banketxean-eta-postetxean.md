@@ -122,14 +122,14 @@ New unit: **practical life**. Nobody travels every day, but everyone ends up at 
 | The package | *paketea* |
 | The stamp | *zigilua* |
 | To send / to receive | *bidali / jaso* |
-| Registered | *ziurtagiriarekin* |
+| Registered | *ziurtatua* |
 | The mailbox | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — I want to send this package to Pamplona. How much does it cost?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Standard or registered?
+> *— **Arrunta ala ziurtatua**?* — Standard or registered?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perfect. Sign here, please.
 

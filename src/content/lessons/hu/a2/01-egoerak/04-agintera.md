@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: 'Hogy azt mondd: "gyere" (egy személynek, közvetlenül), melyik alakot használod baszkul?'
+  prompt: "Hogy azt mondd: \"gyere\" egy személynek (*zu*), melyik alakot használod baszkul?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: A *Zatoz* az *etorri* (jönni) felszólító módjának szintetikus alakja a *zu* személyhez. Ez a természetes alak utasításokban és kérésekben.
+  explanation: "A *Zatoz* az *etorri* (jönni) felszólító módjának szintetikus alakja a *zu* személyhez. Ez a természetes alak utasításokban és kérésekben."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: Az "Eseri, mesedez" jelentése…
@@ -33,10 +33,9 @@ exercises:
   explanation: 'A leggyakoribb állító felszólítás egyszerűen a partizipióval képződik: *hartu* (fogd), *eseri* (ülj le). A "kérlek" a *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Add ide a vizet, kérlek = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "add nekem" (az *eman* NOR-NORI-NORK felszólító alakja, *zu*-nak és *niri*-nek szólva).'
+  prompt: "Add nekem a vizet, kérlek = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"add nekem\" (az *eman* NOR-NORI-NORK felszólító alakja, *zu*-nak és *niri*-nek szólva). Elég maga a partizipio is: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Néhány nagyon gyakori igének külön szintetikus felszólító alakja van. Ez
 |---|---|---|
 | *etorri* (jönni) | **Zatoz** | **Zatozte** |
 | *joan* (menni) | **Zoaz** | **Zoazte** |
-| *ekarri* (hozni) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (hozni) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (vinni) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (lenni valahol/valahogy) | **Egon** / **Lasai** (nyugi!) | **Egon** |
+| *egon* (lenni valahol/valahogy) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ A felszólító mód a sztenderd forma ezekben:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kulturális megjegyzés:** baszkul a felszólító mód **parancsoló** hangnemét a hanglejtés és a helyzet tompítja, nem annyira körülírások ("lennél szíves..."). Általában elég, ha az utasítás mellé egy *mesedez*-t vagy egy mosolyt teszel. Ha udvariasabb akarsz lenni, mondd azt: *eman ahal didazu...?* (ide tudnád adni...?).
+> **Kulturális megjegyzés:** baszkul a felszólító mód **parancsoló** hangnemét a hanglejtés és a helyzet tompítja, nem annyira körülírások ("lennél szíves..."). Általában elég, ha az utasítás mellé egy *mesedez*-t vagy egy mosolyt teszel. Ha udvariasabb akarsz lenni, jövő időben kérdezz: *emango didazu...?* / *emango al didazu...?* (odaadod...?, oda fogod adni...?).

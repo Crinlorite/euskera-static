@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Para dicir "ven" (a unha persoa, informal) en éuscaro, que forma usas?
+  prompt: "Para dicir \"ven\" a unha persoa (zu) en éuscaro, que forma usas?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* é a forma sintética do imperativo de *etorri* (vir) para *zu*. É a forma natural en ordes e peticións.'
+  explanation: "*Zatoz* é a forma sintética do imperativo de *etorri* (vir) para *zu*. É a forma natural en ordes e peticións."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" significa…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'O imperativo afirmativo máis usado fórmase simplemente co participio: *hartu* (toma/colle), *eseri* (senta). O "por favor" é *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Pásame a auga, por favor = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "dáme" (forma do imperativo NOR-NORI-NORK con *eman*, dirixido a *zu* e a *niri*).'
+  prompt: "Dáme a auga, por favor = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"dáme\" (forma do imperativo NOR-NORI-NORK con *eman*, dirixido a *zu* e a *niri*). Tamén vale o participio só: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Algúns verbos moi frecuentes teñen formas sintéticas específicas para o impe
 |---|---|---|
 | *etorri* (vir) | **Zatoz** | **Zatozte** |
 | *joan* (ir) | **Zoaz** | **Zoazte** |
-| *ekarri* (traer) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (traer) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (levar) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (estar) | **Egon** / **Lasai** (tranquilo!) | **Egon** |
+| *egon* (estar) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ O imperativo é a forma estándar en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nota cultural:** en éuscaro o ton **mandón** do imperativo atenúase coa entoación e o contexto, non tantas veces con perífrases ("poderías..."). Acompañar a orde con *mesedez* ou cun sorriso adoita ser suficiente. Se queres algo máis cortés, di *eman ahal didazu...?* (pódesme dar...?).
+> **Nota cultural:** en éuscaro o ton **mandón** do imperativo atenúase coa entoación e o contexto, non tantas veces con perífrases ("poderías..."). Acompañar a orde con *mesedez* ou cun sorriso adoita ser suficiente. Se queres algo máis cortés, pregunta en futuro: *emango didazu...?* / *emango al didazu...?* (dásme...?, darásme...?).

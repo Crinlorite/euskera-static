@@ -102,7 +102,7 @@ Per parlare di programmi bisogna padroneggiare gli indicatori temporali. Ecco qu
 | *gaur* | oggi |
 | *bihar* | domani |
 | *etzi* | dopodomani |
-| *etziluma / etzidamu* | "dopo-dopodomani" (poco usato) |
+| *etzidamu* | "dopo-dopodomani" (poco usato) |
 
 Tre parole brevi (*atzo, gaur, bihar*) e *etzi* — con queste risolvi quasi ogni conversazione quotidiana sulle date.
 

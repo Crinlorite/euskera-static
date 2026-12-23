@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: 如何要一张两人桌？
+  prompt: "如何要一张两人桌？"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = “一张两人桌”。*-entzat* 是复数接收者后缀。'
+  explanation: "\"Mahai bat bi lagunentzat\" = “一张两人桌”。*-entzat* 是“为了”；前面有数字时，名词不带冠词（bi lagun + -entzat）。"
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" 的意思是……'

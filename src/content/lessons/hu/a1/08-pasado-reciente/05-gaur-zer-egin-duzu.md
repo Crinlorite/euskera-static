@@ -36,11 +36,9 @@ exercises:
   explanation: 'Baszkul a tárgyas igék alanya NORK (-k) jelet kap: Mikel**ek** elolvasta az újságot.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Pirítóst és kávét reggeliztem = Tostadak eta kafea ___ ___ (írd be: partizipio + segédige az "én" személyhez).'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: '"Több dolog elfogyasztásához" a *ditut* alakot használjuk (az ukan többes számú segédigéje): *hartu/jan ditut*.'
+  prompt: "Pirítóst és kávét reggeliztem = Tostadak eta kafea ___ ___ (írd be: partizipio + segédige az \"én\" személyhez)."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "\"Több dolog elfogyasztásához\" a *ditut* alakot használjuk (az ukan többes számú segédigéje): *hartu/jan ditut*. A *gosaldu ditut* is jó."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Gyalog mentem az euskaltegibe = Euskaltegira oinez ___ ___ (írd be: partizipio + segédige).'
@@ -122,9 +120,9 @@ Kövesd ugyanezt a sablont a saját valódi adataiddal. Írás közben ellenőri
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan*: tárgyatlan, az *izan* (naiz) igével áll. |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri*: tárgyas, az alany -k végződést kap, a segédige *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Ha közelmúltat akarsz, *-tzen* nélkül. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (befejezett múlt) | Az *atzo* és más már lezárult időszakok esetén a befejezett múltat használják; a közelmúlt a mai napra való. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (befejezett múlt) | Az *atzo* és más már lezárult időszakok esetén Hegoaldéban a befejezett múltat használják; a közelmúlt a mai napra való. |
 
-> **Megjegyzés:** a tegnapi cselekvésekre a befejezett múltat használják (*joan nintzen*, *jan nuen*), amely az A2 szint anyaga. Az A1 szinten koncentrálj arra, hogy a **mai** napot a közelmúlttal meséld el; ha valaha azt mondod, *atzo joan naiz*, meg fognak érteni, de a sztenderd az *atzo joan nintzen*.
+> **Megjegyzés:** a tegnapi cselekvésekre a befejezett múltat használják (*joan nintzen*, *jan nuen*), amely az A2 szint anyaga. Az A1 szinten koncentrálj arra, hogy a **mai** napot a közelmúlttal meséld el; ha valaha azt mondod, *atzo joan naiz*, meg fognak érteni (Iparraldéban így mondják), de Hegoaldéban a szokásos az *atzo joan nintzen*.
 
 ## A szokásos cselekvéssel kombinálva
 

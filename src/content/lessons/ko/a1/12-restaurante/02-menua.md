@@ -130,7 +130,7 @@ exercises:
 샐러드, 수프, 콩 요리가 일반적입니다:
 
 - *entsalada mistoa* — 믹스 샐러드
-- *errusiar entsalada* — 러시아식 샐러드
+- *entsalada errusiarra* — 러시아식 샐러드
 - *zopa* — 수프
 - *porrusalda* — 대파와 감자 수프
 - *babarrunak* — 콩 요리
@@ -160,7 +160,8 @@ exercises:
 
 ## *Edariak* (음료)
 
-- *ardo gorria / beltza* — 레드 와인
+- *ardo beltza* — 레드 와인
+- *ardo gorria* — 로제 또는 클라레테
 - *ardo zuria* — 화이트 와인
 - *garagardoa* — 맥주
 - *sagardoa* — 사과주 (시드라)

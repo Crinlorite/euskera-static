@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — cobrar; *al* — partícula de pergunta; *didazu* — "(você) me/a mim". Forma cortês.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Posso pagar com cartão?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — pagar. *Ordain dezaket?* — "posso pagar?".'
+  prompt: "\"Posso pagar com cartão?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — pagar. *Ordain dezaket?* — \"posso pagar?\". *ordaindu dezaket* também vale."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Não tenho troco" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "tenho" (de *eduki*). Com negação + objeto indefinido → *kanbio**rik***.'
+  prompt: "\"Não tenho troco\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"tenho\" (de *eduki*); *dut* também vale. Com negação + objeto indefinido → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

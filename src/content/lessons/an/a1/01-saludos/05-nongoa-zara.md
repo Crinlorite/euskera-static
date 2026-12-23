@@ -82,7 +82,7 @@ Pa l'orichen fa servir **Nongoa zara?** y responde con o puesto + sufixo **`-(e)
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Dimppués de consonant o sufixo s'adauta ortograficament (*Madril* → *Madrilgoa*). Con a practica sale solo.
+> Dimppués de **-n** u **-l** a *k* d'o sufixo pasa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Dimppués d'as demás consonants sigue estando *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con a practica sale solo.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 

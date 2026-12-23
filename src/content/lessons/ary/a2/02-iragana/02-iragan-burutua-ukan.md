@@ -39,10 +39,9 @@ exercises:
   explanation: 'حيت المفعول جمع (sarrerak)، الفعل المساعد كيجي فالجمع: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander كانت عندو طوموبيل حمرا = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* فالماضي التركيبي، الشخص الثالث المفرد = *zeukan*.'
+  prompt: "Lander كانت عندو طوموبيل حمرا = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* فالماضي التركيبي، الشخص الثالث المفرد = *zeukan*. وحتى *zuen* (من *ukan*) صحيحة."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ exercises:
 | zuek | **zenuten** | نتوما ـه |
 | haiek | **zuten** | هوما ـه |
 
-> هاد الأشكال كيساليو **ديما بـ -n**، والحرف الأول هو علامة الشخص: **n-** (أنا)، **z-** (نتا/نتوما/هوما)، **g-** (حنا).
+> هاد الأشكال كيساليو **ديما بـ -n**، والحرف الأول هو علامة الشخص: **n-** (أنا)، **z-** (نتا، هو/هي، نتوما، هوما)، **g-** (حنا).
 
 ## المفعول الجمع — *nituen*
 
@@ -142,10 +141,10 @@ exercises:
 
 | الضمير | الشكل | الدارجة |
 |---|---|---|
-| ni | **neukan** | كان عندي |
-| zu | **zeneukan** | كان عندك |
-| hura | **zeukan** | كان عندو/عندها |
-| gu | **geneukan** | كان عندنا |
+| nik | **neukan** | كان عندي |
+| zuk | **zeneukan** | كان عندك |
+| hark | **zeukan** | كان عندو/عندها |
+| guk | **geneukan** | كان عندنا |
 | zuek | **zeneukaten** | كان عندكم |
 | haiek | **zeukaten** | كان عندهم |
 
@@ -153,10 +152,10 @@ exercises:
 
 | الضمير | الشكل | الدارجة |
 |---|---|---|
-| ni | **nekien** | كنت عارف |
-| zu | **zenekien** | كنتي عارف |
-| hura | **zekien** | كان عارف/كانت عارفة |
-| gu | **genekien** | كنا عارفين |
+| nik | **nekien** | كنت عارف |
+| zuk | **zenekien** | كنتي عارف |
+| hark | **zekien** | كان عارف/كانت عارفة |
+| guk | **genekien** | كنا عارفين |
 | zuek | **zenekiten** | كنتو عارفين |
 | haiek | **zekiten** | كانو عارفين |
 
@@ -182,7 +181,7 @@ exercises:
 >
 > *Ez genituen sarrerak erosi.* — ماشريناش التيكيات.
 
-> فاش كيكون المفعول منفي، غالبا كيجي فالحالة الجزئية (partitivo): *filmik, ezer, txikirik*. هو نفس *-rik* اللي شفتي فـ A1.
+> فاش كيكون مفعول جملة منفية غير محدد، غالبا كيجي فالحالة الجزئية (**-ik** من بعد حرف ساكن، **-rik** من بعد حرف علة): *filmik*، *ogirik*. *Ezer* ("والو") ما كياخدش لاحقة: ضمير خاص بالنفي والسؤال. هو نفس الـ partitivo اللي شفتي فـ A1.
 
 ## حكاية صغيرة
 

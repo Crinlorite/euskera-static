@@ -40,7 +40,7 @@ exercises:
       - { eu: 'kapela', es: 'el sombrero' }
       - { eu: 'neurria', es: 'la talla / medida' }
       - { eu: 'probatu', es: 'probarse' }
-      - { eu: 'aldagela', es: 'el probador' }
+      - { eu: 'probagela', es: 'el probador' }
       - { eu: 'etxebizitza', es: 'la vivienda' }
       - { eu: 'pisua', es: 'el piso' }
       - { eu: 'alokairuan', es: 'en alquiler' }
@@ -99,7 +99,7 @@ En A1 viste el vocabulario básico de **ropa** y **casa**. En A2 amplías a regi
 | ¿Tienes una talla más grande? | *Neurri **handiagorik** baduzu?* |
 | Una talla más pequeña, por favor | *Neurri txikiago bat, mesedez* |
 | ¿Me lo puedo probar? | *Proba dezaket?* |
-| El probador | *Aldagela* |
+| El probador | *Probagela* |
 | ¿Cuánto cuesta? | *Zenbat balio du?* |
 | Está rebajado | *Beherapenetan dago* |
 | Me lo llevo | *Hartu egingo dut* |
@@ -182,7 +182,7 @@ En A1 viste el vocabulario básico de **ropa** y **casa**. En A2 amplías a regi
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

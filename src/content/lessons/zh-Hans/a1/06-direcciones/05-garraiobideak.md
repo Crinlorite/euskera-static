@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: 步行
-  - eu: kotxez / autoz
-    es: 开车
-  - eu: autobusez
-    es: 乘公共汽车
-  - eu: trenez
-    es: 坐火车
-  - eu: bizikletaz
-    es: 骑自行车
-  - eu: hegazkinez
-    es: 乘飞机
-  - eu: itsasontziz
-    es: 坐船
+    - { eu: "oinez", es: "步行" }
+    - { eu: "autoz", es: "开车" }
+    - { eu: "autobusez", es: "乘公共汽车" }
+    - { eu: "trenez", es: "坐火车" }
+    - { eu: "bizikletaz", es: "骑自行车" }
+    - { eu: "hegazkinez", es: "乘飞机" }
+    - { eu: "itsasontziz", es: "坐船" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: “我乘公共汽车去”怎么说？
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: 步行
-  - eu: autoz / kotxez
-    es: 乘汽车
-  - eu: autobusez
-    es: 乘公共汽车
-  - eu: trenez
-    es: 乘火车
-  - eu: bizikletaz
-    es: 骑自行车
-  - eu: motorrez
-    es: 骑摩托车
-  - eu: hegazkinez
-    es: 乘飞机
-  - eu: itsasontziz
-    es: 乘船
-  - eu: taxiz
-    es: 乘出租车
-  - eu: metroz
-    es: 乘地铁
-  - eu: Nola zoaz?
-    es: 你怎么去？
-  - eu: Zerez zoaz?
-    es: 你乘坐什么交通工具去？
-  - eu: garraiobide
-    es: 交通工具
-  - eu: ibilbide
-    es: 路程 / 路线
+    - { eu: "oinez", es: "步行" }
+    - { eu: "autoz", es: "乘汽车" }
+    - { eu: "autobusez", es: "乘公共汽车" }
+    - { eu: "trenez", es: "乘火车" }
+    - { eu: "bizikletaz", es: "骑自行车" }
+    - { eu: "motorrez", es: "骑摩托车" }
+    - { eu: "hegazkinez", es: "乘飞机" }
+    - { eu: "itsasontziz", es: "乘船" }
+    - { eu: "taxiz", es: "乘出租车" }
+    - { eu: "metroz", es: "乘地铁" }
+    - { eu: "Nola zoaz?", es: "你怎么去？" }
+    - { eu: "Zerez zoaz?", es: "你乘坐什么交通工具去？" }
+    - { eu: "garraiobide", es: "交通工具" }
+    - { eu: "ibilbide", es: "路程 / 路线" }
 ---
 
 为了完成本单元，我们还缺少一个部分：**你如何出行**。在中文里，我们说“坐/开 + 交通工具”（“开车”、“坐公交车”）。在巴斯克语中，我们使用后缀 **`-z`**（*工具格*），它附加在交通工具后面，而且令人惊讶的是，它也附加在表示“脚”的词后面。
@@ -120,7 +99,7 @@ exercises:
 | 方式 | 带 -z 的形式 | 中文 |
 |---|---|---|
 | oin (脚) | **oinez** | 步行 |
-| kotxe / auto | **kotxez** / **autoz** | 乘汽车 |
+| auto | **autoz** | 乘汽车 |
 | autobus | **autobusez** | 乘公共汽车 |
 | tren | **trenez** | 乘火车 |
 | metro | **metroz** | 乘地铁 |
@@ -132,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | 乘货车 |
 | zaldi (马) | **zaldiz** | 骑马 |
 
-> 后缀在元音后是 **`-z`**，在辅音后是 **`-ez`** (*autobus → autobusez*）。在实际使用中，几乎所有交通工具的名称都以元音结尾，所以基本公式是：**交通工具 + z**。
+> 后缀在元音后是 **`-z`**，在辅音后是 **`-ez`** (*autobus → autobusez*）。在实际使用中，几乎所有交通工具的名称都以元音结尾，所以基本公式是：**交通工具 + z**。在街上你也会听到 *kotxez*；Euskaltzaindia 推荐 *auto*（*autoz*）。
 
 ## 完整示例
 

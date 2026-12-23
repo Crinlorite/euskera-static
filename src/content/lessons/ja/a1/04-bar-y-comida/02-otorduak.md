@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa*（直訳：「11時のもの」）がその午前中の軽食で、非常にバスク的な習慣です。'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: 食べる（動詞）= ___。
-  answers:
-  - jan
-  explanation: '*jan* = 食べる。不定詞の基本形です。'
+  prompt: "食べる（動詞）= ___。"
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = 食べる（一般に）。不定詞の基本形です。昼の食事には *bazkaldu* も使えます。"
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: 飲む（動詞）= ___。

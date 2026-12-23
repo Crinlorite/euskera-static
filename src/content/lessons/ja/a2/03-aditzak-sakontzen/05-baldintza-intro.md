@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" の意味は…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\"：ここでの \"banaiz\" の意味は…"
   options:
-  - 私はいます
-  - 私は〜です
-  - もし私が〜なら
-  - 私は〜ではありません
+    - "私はいます"
+    - "私は〜です"
+    - "もし私が〜なら"
+    - "私は〜ではありません"
   answer: 2
-  explanation: 適切な文脈で動詞に接頭辞 *ba-* が付くと、条件を表します：*banaiz* = 「もし私が〜なら／〜いるなら」。*ba-* のもう一つの用法（「はい、〜です」という強い肯定）は、別の文脈で現れます。
+  explanation: "適切な文脈で動詞に接頭辞 *ba-* が付くと、条件を表します：*banaiz* = 「もし私が〜なら／〜いるなら」。*ba-* のもう一つの用法（「はい、〜です」という強い肯定）は、別の文脈で現れます。"
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" の意味は…'

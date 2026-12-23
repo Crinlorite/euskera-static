@@ -32,16 +32,14 @@ exercises:
   explanation: 'A *pilota* (baszk labda) a *frontoia*-ban játszott sport. A többi: úszás, kerékpározás és evezés.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Hetente kétszer edzek = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = edzeni (vagy *entrenatu*). *Astean bitan* = hetente kétszer.'
+  prompt: "Hetente kétszer edzek = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = edzeni; NOR-ral áll: entrenatzen naiz. *Astean bitan* = hetente kétszer."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Elég jól tudok úszni = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = úszni; a *jakin* igével: igeri dakit (tudok úszni). Mint a *hitz egiten dakit* — a képességek a JAKIN igével állnak.'
+  prompt: "Elég jól tudok úszni = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = úszni; a *jakin* igével: igeri dakit (tudok úszni); az *igerian dakit* is jó. Mint a *hitz egiten dakit* — a képességek a JAKIN igével állnak."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 |---|---|
 | *pilota* | a baszk labdajáték, a *frontoia*-ban |
 | *arrauna* | az evezés — a *traineras* hajók és a La Concha-zászló |
-| *herri kirolak* | falusi sportok: *aizkora* (fejsze), *harri-jasotzea* (kőemelés), *soka-tira* |
+| *herri kirolak* | falusi sportok: *aizkora* (fejsze), *harri-jasotzea* (kőemelés), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Szombaton labdameccs lesz a falu frontonjában.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — Szeptemberben megnézzük az evezősversenyeket: szurkolni a falunk hajójának!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Szeptemberben megnézzük az evezősversenyeket: szurkolni a falunk hajójának!
 
 ## Űzni: az igék
 

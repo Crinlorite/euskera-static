@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" の意味は…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" の意味は…"
   options:
-  - 友達からプレゼントを買いました
-  - 友達のためにプレゼントを買いました
-  - 友達とプレゼントを買いました
-  - 友達のせいでプレゼントを買いました
+    - "その友達のプレゼントを買いました"
+    - "その友達のためにプレゼントを買いました"
+    - "その友達とプレゼントを買いました"
+    - "その友達のせいでプレゼントを買いました"
   answer: 1
-  explanation: 接尾辞 *-rentzat* は為格で、「〜のために」を意味します。*Lagunarentzat* = 友達のために。
+  explanation: "接尾辞 *-rentzat* は為格で、「〜のために」を意味します。*Lagunarentzat* = 友達のために。"
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: 「Bilboraino joan zen」はどういう意味ですか？
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* はおおよその方向（「〜の方へ」）を示します。*Mendirantz* = 山の方へ。'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: 友達のせいで = lagun___ .
-  answers:
-  - arengatik
-  explanation: 動機格の NORENGATIK は -engatik です。*Lagunarengatik* = 友達の（せいで）。
+  prompt: "友達のせいで = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "動機格の NORENGATIK。単数では *-ren-* があってもなくても構いません：*lagunarengatik* = *lagunagatik* = その友達の（せいで）。複数は *-engatik* です：*lagunengatik* = 友達たちの（せいで）。"
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: 〜のために（受益者、NORENTZAT）
-  - eu: -(r)aino
-    es: 〜まで（NORAINO）
-  - eu: -(r)antz
-    es: 〜の方へ（NORANTZ）
-  - eu: -engatik
-    es: 〜のせいで（NORENGATIK）
-  - eu: -(e)ko
-    es: 〜の（場所/時、NONGO/NOIZKO）
-  - eu: niretzat
-    es: 私のために
-  - eu: guretzat
-    es: 私たちのために
-  - eu: mendira arte = mendiraino
-    es: 山まで
-  - eu: etxerantz
-    es: 家の方へ
-  - eu: zergatik
-    es: なぜ？（動機）
-  - eu: Bilboko
-    es: ビルバオの（属性）
-  - eu: gaurko
-    es: 今日の
-  - eu: atzoko
-    es: 昨日の
+    - { eu: "-(r)entzat", es: "〜のために（受益者、NORENTZAT）" }
+    - { eu: "-(r)aino", es: "〜まで（NORAINO）" }
+    - { eu: "-(r)antz", es: "〜の方へ（NORANTZ）" }
+    - { eu: "-engatik", es: "〜のせいで（NORENGATIK）" }
+    - { eu: "-(e)ko", es: "〜の（場所/時、NONGO/NOIZKO）" }
+    - { eu: "niretzat", es: "私のために" }
+    - { eu: "guretzat", es: "私たちのために" }
+    - { eu: "mendiraino", es: "山まで" }
+    - { eu: "etxerantz", es: "家の方へ" }
+    - { eu: "zergatik", es: "なぜ？（動機）" }
+    - { eu: "Bilboko", es: "ビルバオの（属性）" }
+    - { eu: "gaurko", es: "今日の" }
+    - { eu: "atzoko", es: "昨日の" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ exercises:
 
 | 名詞 | 形 | 日本語 |
 |---|---|---|
-| niretzat | *niretzat* | 私のために |
-| zuretzat | *zuretzat* | 君のために |
-| beretzat / harentzat | *beretzat* | 彼/彼女のために |
-| guretzat | *guretzat* | 私たちのために |
-| zuentzat | *zuentzat* | 君たちのために |
-| haientzat | *haientzat* | 彼らのために |
+| ni | *niretzat* | 私のために |
+| zu | *zuretzat* | 君のために |
+| bera / hura | *beretzat* / *harentzat* | 彼/彼女のために |
+| gu | *guretzat* | 私たちのために |
+| zuek | *zuentzat* | 君たちのために |
+| haiek | *haientzat* | 彼らのために |
 | Lander | *Landerrentzat* | Landerのために |
 | 母 | *amarentzat* | 母のために |
 | 友達 | *lagunentzat* | 友達のために |
@@ -142,7 +128,7 @@ exercises:
 | 山の方へ | *mendi**rantz*** |
 | 家の方へ | *etxe**rantz*** |
 | 南の方へ | *hego**rantz*** |
-| 君の方へ | *zu**rantz*** |
+| 君の方へ | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — 家の方へ向かいました。
 >
@@ -156,9 +142,9 @@ exercises:
 
 | 名詞 | 形 | 日本語 |
 |---|---|---|
-| nigatik | *nigatik* | 私のせいで（原因） |
-| zugatik | *zugatik* | 君のせいで |
-| beragatik / harengatik | *beragatik* | 彼/彼女のせいで |
+| ni | *nigatik* | 私のせいで（原因） |
+| zu | *zugatik* | 君のせいで |
+| bera / hura | *beragatik* / *harengatik* | 彼/彼女のせいで |
 | Lander | *Landerrengatik* | Landerのせいで |
 | 母 | *amarengatik* | 母のせいで |
 | 愛 | *maitasunarengatik* | 愛のために |
@@ -170,7 +156,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — なぜそれをしたの？ — 君のために。
 
-> **注意：** *-engatik*（原因：「〜のせいで」）と*-rentzat*（受益者：「〜のために」）を区別してください。日本語でも「〜のせいで」と「〜のために」は別の言い方ですね。バスク語も同じく区別します。
+> **注意：** *-engatik*（原因：「〜によって」「〜のせいで」）と *-rentzat*（受け手：「〜のために」）を区別してください。日本語の区別と一致します：*zuregatik egin dut* = 君**によって**／君の**せいで**やった。*zuretzat egin dut* = 君**のために**やった。
 
 ## NONGO / NOIZKO — どの場所の / いつの
 
@@ -184,7 +170,7 @@ A1で *NON*（-an：〜で）を学びましたね。**NONGO** と **NOIZKO** �
 | 明日**の**試験 | *Bihar**ko** azterketa* |
 | 7月**の**お祭り | *Uztaileko jaia* |
 
-> これは **NONGO/NOIZKO** の格（子音の後では -ko / -tako）で、属性的な意味での「どこの」/「いつの」を表します。
+> これは **NONGO/NOIZKO** の格です（母音の後は -ko：*Bilboko, etxeko*。子音の後は -eko：*uztaileko*。副詞では -ko または -go：*gaurko, oraingo*）。属性的な意味での「どこの」/「いつの」を表します。
 
 | 形 | 用途 |
 |---|---|
@@ -206,7 +192,7 @@ A1で *NON*（-an：〜で）を学びましたね。**NONGO** と **NOIZKO** �
 | NORANTZ | -rantz | どの方へ？ | *etxerantz* |
 | NORENGATIK | -engatik | 誰/何のせいで？ | *euriagatik* |
 | NONGO | -ko | どこの（属性）？ | *Donostiako* |
-| NOIZKO | -ko / -tako | いつの？ | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | いつの？ | *gaurko, atzoko, oraingo* |
 
 ## 総合ミニテキスト
 
@@ -231,9 +217,9 @@ A1で *NON*（-an：〜で）を学びましたね。**NONGO** と **NOIZKO** �
 | NORAINO | どこまで？ | -raino | *etxeraino* |
 | NORANTZ | どの方へ？ | -rantz | *etxerantz* |
 | NORENGATIK | 誰のせいで？ | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | 具格 | -z | *etxez* |
+| ZEREZ / ZERTAZ | 具格 | -z | *etxez* |
 | -RIK | 分格（否定） | -rik | *etxerik (ez dago)* |
 
-> **A2チャレンジ：** 名詞 *Garazi* を使って、各格で文を一つずつ書いてみましょう。一人の人間を通して、バスク語の仕組み全体がどのように機能するかがわかるでしょう。
+> **A2チャレンジ：** 名詞 *herri*（村）を使って、各格で文を一つずつ書いてみましょう。一つの単語を通して、バスク語の仕組み全体がどのように機能するかがわかるでしょう。
 
 > **教育的メモ：** これらの格変化は「B1への扉」です。これらをマスターすれば、情報（目的地、動機、属性、方向）に富んだ豊かな文を組み立てることができるようになります。B1では、より抽象的な用法を深め、さらにいくつか（原因を示す具格、拡張された分格など）が追加されます。

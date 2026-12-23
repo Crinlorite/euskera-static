@@ -14,7 +14,7 @@ curriculum:
 - id: a2-environment
   title: Mbiru àll (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
 - id: a2-civic-life
-  title: Dundu ci nit ak ci réew (auzoa, herria, partehartzea, boluntariotza, jaiak)
+  title: Dundu ci nit ak ci réew (auzoa, herria, parte-hartzea, boluntariotza, jaiak)
 - id: a2-agintera-intro
   title: 'Ndigal (impératif) (agintera): form yu yomb yu waaw (zatoz, hartu, joan zaitez)'
 - id: a2-agintera-uses
@@ -34,7 +34,7 @@ curriculum:
 - id: a2-past-imperfect
   title: 'Pase bu jeexul: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
-  title: 'Wuute burutua/ez burutua: xew yu benn yoon vs defiin ak melo yu pase'
+  title: 'Wuute burutua/ez-burutua: xew yu benn yoon vs defiin ak melo yu pase'
 - id: a2-past-progressive
   title: 'Pase bu dox (progressif) (puntukaria): -tzen ari nintzen / nenbilen'
 - id: a2-nor-nori-nork
@@ -144,6 +144,6 @@ curriculum:
 - id: a2-jobs-extended
   title: Métiye bu yaatu (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
 - id: a2-festivals
-  title: Màggal ak aada (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+  title: Màggal ak aada (San Joan sua, Olentzero, Korrika, jai herrikoiak)
 - id: a2-routines-compare
   title: Jëmale defiin ak aada (lehen... orain..., bertan... bestea... )

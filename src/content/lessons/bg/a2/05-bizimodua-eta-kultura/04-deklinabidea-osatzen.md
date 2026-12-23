@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" означава…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" означава…"
   options:
-  - Купих подарък от един приятел
-  - Купих подарък за един приятел
-  - Купих подарък с един приятел
-  - Купих подарък заради един приятел
+    - "Купих подарък от приятеля"
+    - "Купих подарък за приятеля"
+    - "Купих подарък с приятеля"
+    - "Купих подарък заради приятеля"
   answer: 1
-  explanation: 'Наставката *-rentzat* е падежът за предназначение: "за X". *Lagunarentzat* = за приятеля.'
+  explanation: "Наставката *-rentzat* е падежът за предназначение: \"за X\". *Lagunarentzat* = за приятеля."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Какво означава "Bilboraino joan zen"?
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* показва приблизителна посока ("към"). *Mendirantz* = към планината.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Заради приятеля = lagun___ .
-  answers:
-  - arengatik
-  explanation: Падеж за причина NORENGATIK = -engatik. *Lagunarengatik* = заради приятеля.
+  prompt: "Заради приятеля = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Падеж за причина NORENGATIK. В единствено число става и с *-ren-*, и без него: *lagunarengatik* = *lagunagatik* = заради приятеля. В множествено число *-engatik*: *lagunengatik* = заради приятелите."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: за (получател, NORENTZAT)
-  - eu: -(r)aino
-    es: до (NORAINO)
-  - eu: -(r)antz
-    es: към (NORANTZ)
-  - eu: -engatik
-    es: заради (NORENGATIK)
-  - eu: -(e)ko
-    es: от (място/време, NONGO/NOIZKO)
-  - eu: niretzat
-    es: за мен
-  - eu: guretzat
-    es: за нас
-  - eu: mendira arte = mendiraino
-    es: до планината
-  - eu: etxerantz
-    es: към вкъщи
-  - eu: zergatik
-    es: защо? (причина)
-  - eu: Bilboko
-    es: от Билбао (определение)
-  - eu: gaurko
-    es: днешен
-  - eu: atzoko
-    es: вчерашен
+    - { eu: "-(r)entzat", es: "за (получател, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "до (NORAINO)" }
+    - { eu: "-(r)antz", es: "към (NORANTZ)" }
+    - { eu: "-engatik", es: "заради (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "от (място/време, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "за мен" }
+    - { eu: "guretzat", es: "за нас" }
+    - { eu: "mendiraino", es: "до планината" }
+    - { eu: "etxerantz", es: "към вкъщи" }
+    - { eu: "zergatik", es: "защо? (причина)" }
+    - { eu: "Bilboko", es: "от Билбао (определение)" }
+    - { eu: "gaurko", es: "днешен" }
+    - { eu: "atzoko", es: "вчерашен" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ exercises:
 
 | Съществително | Форма | Български |
 |---|---|---|
-| niretzat | *niretzat* | за мен |
-| zuretzat | *zuretzat* | за теб |
-| beretzat / harentzat | *beretzat* | за него/нея |
-| guretzat | *guretzat* | за нас |
-| zuentzat | *zuentzat* | за вас |
-| haientzat | *haientzat* | за тях |
+| ni | *niretzat* | за мен |
+| zu | *zuretzat* | за теб |
+| bera / hura | *beretzat* / *harentzat* | за него/нея |
+| gu | *guretzat* | за нас |
+| zuek | *zuentzat* | за вас |
+| haiek | *haientzat* | за тях |
 | Lander | *Landerrentzat* | за Ландер |
 | майката | *amarentzat* | за майката |
 | приятелите | *lagunentzat* | за приятелите |
@@ -142,7 +128,7 @@ exercises:
 | Към планината | *mendi**rantz*** |
 | Към вкъщи | *etxe**rantz*** |
 | На юг | *hego**rantz*** |
-| Към теб | *zu**rantz*** |
+| Към теб | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Тръгнах към вкъщи.
 >
@@ -156,9 +142,9 @@ exercises:
 
 | Съществително | Форма | Български |
 |---|---|---|
-| nigatik | *nigatik* | заради мен |
-| zugatik | *zugatik* | заради теб |
-| beragatik / harengatik | *beragatik* | заради него/нея |
+| ni | *nigatik* | заради мен |
+| zu | *zugatik* | заради теб |
+| bera / hura | *beragatik* / *harengatik* | заради него/нея |
 | Lander | *Landerrengatik* | заради Ландер |
 | майката | *amarengatik* | заради майката |
 | любовта | *maitasunarengatik* | заради любовта |
@@ -170,7 +156,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Защо го направи? — Заради теб.
 
-> **Бележка:** различавай *-engatik* (причина: "заради") от *-rentzat* (получател: "за"). В баския — както в българския "заради" и "за" — това са две различни форми.
+> **Бележка:** различавай *-engatik* (причина: "заради", "по вина на") от *-rentzat* (получател: "за"). На български също са различни думи: *zuregatik egin dut* = направил съм го **заради** теб; *zuretzat egin dut* = направил съм го **за** теб.
 
 ## NONGO / NOIZKO — откъде / откога (като определение)
 
@@ -184,7 +170,7 @@ exercises:
 | Утрешният изпит | *Bihar**ko** azterketa* |
 | Юлският празник | *Uztaileko jaia* |
 
-> Това е падежът **NONGO/NOIZKO** (-ko / -tako след съгласна): "откъде" / "откога" в смисъл на определение.
+> Това е падежът **NONGO/NOIZKO** (-ko след гласна: *Bilboko, etxeko*; -eko след съгласна: *uztaileko*; при наречия — -ko или -go: *gaurko, oraingo*): "откъде" / "откога" в смисъл на определение.
 
 | Форма | За какво |
 |---|---|
@@ -206,7 +192,7 @@ exercises:
 | NORANTZ | -rantz | накъде? (посока) | *etxerantz* |
 | NORENGATIK | -engatik | заради кого/какво? | *euriagatik* |
 | NONGO | -ko | откъде (определение)? | *Donostiako* |
-| NOIZKO | -ko / -tako | откога? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | откога? | *gaurko, atzoko, oraingo* |
 
 ## Обобщителен мини текст
 
@@ -231,9 +217,9 @@ exercises:
 | NORAINO | докъде? | -raino | *etxeraino* |
 | NORANTZ | към какво? | -rantz | *etxerantz* |
 | NORENGATIK | заради кого? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | инструментал | -z | *etxez* |
+| ZEREZ / ZERTAZ | инструментал | -z | *etxez* |
 | -RIK | партитив (отрицание) | -rik | *etxerik (ez dago)* |
 
-> **Предизвикателство A2:** напиши по едно изречение с всеки падеж, като използваш името *Garazi*. Ще видиш как работи цялата машина на баския върху един човек.
+> **Предизвикателство A2:** напиши по едно изречение с всеки падеж, като използваш съществителното *herri* (село). Ще видиш как работи цялата машина на баския върху една дума.
 
 > **Педагогическа бележка:** тези падежи са "вратата към B1": ако ги владееш, вече можеш да изграждаш изречения, богати на информация (цел, причина, определение, посока). В B1 се задълбочават абстрактните употреби и се добавят още няколко (инструментал със значение на причина, разширен партитив).

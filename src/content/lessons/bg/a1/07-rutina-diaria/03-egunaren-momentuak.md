@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = сутрин; с локатива "-ean": "сутринта".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Искаш да кажеш "в осем часа сутринта". Как го казваш?
+  prompt: "Искаш да кажеш \"осем часа сутринта\". Как го казваш?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'За да уточниш сутрин/следобед, частта от деня с наставката "-(e)ko" се поставя пред часа: *goizeko zortziak* (осем часа сутринта).'
+  explanation: "За да уточниш сутрин/следобед, частта от деня с наставката \"-(e)ko\" се поставя пред часа: *goizeko zortziak* (осем часа сутринта)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Следобед = ___ (попълни цялата дума).

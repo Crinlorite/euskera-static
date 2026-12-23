@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (literal: „cel de la unsprezece”) este acea gustare de la miezul dimineții, un obicei foarte basc.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: A mânca (verb) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = a mânca. Forma de bază a infinitivului.'
+  prompt: "A mânca (verb) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = a mânca (în general). Forma de bază a infinitivului. Pentru masa de prânz merge și *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: A bea (verb) = ___.

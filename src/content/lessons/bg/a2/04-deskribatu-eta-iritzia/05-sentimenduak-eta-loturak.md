@@ -127,7 +127,7 @@ exercises:
 
 > *Beldur naiz autoz joateko.* — Страх ме е да пътувам с кола.
 
-## Чувства с *NOR-NORI*: *lotsa ematen dit*
+## Чувства с *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Много баска формула: чувството "ти дава" нещо:
 
@@ -239,7 +239,7 @@ exercises:
 
 Когато на ниво A2 те помолят за мнение, следвай този шаблон:
 
-> **1. Nire ustez** + тема + **-(e)la**.
+> **1. Nire ustez**, + мнение (обикновено изречение). Или: **Uste dut** + мнение + **-(e)la**.
 >
 > **2. Alde batetik**, + причина 1 + **-lako**.
 >

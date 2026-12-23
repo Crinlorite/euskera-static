@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko*（まず、）+ *entsalada hartuko dut*（サラダにします）。典型的な構文です。'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: 「私には魚を」は…
+  prompt: "「私には魚を」は…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — 「私には」（受け手）。みんなで分けるテーブルで注文するときの自然な言い方です。'
+  explanation: "*Niretzat* — 「私には」（受け手）。みんなで分けるテーブルで注文するときの自然な言い方です。"
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: 同席の相手に「では、あなたには？」とたずねるには = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: 何がほしいですか？
-  - eu: Zer hartuko duzu?
-    es: 何にしますか？
-  - eu: Hartuko dut...
-    es: …にします
-  - eu: Niretzat...
-    es: 私には…
-  - eu: Eta zuretzat?
-    es: では、あなたには？
-  - eu: Hasteko...
-    es: まず、…
-  - eu: Bigarrenerako...
-    es: メインには…
-  - eu: Postrerako...
-    es: デザートには…
-  - eu: Edateko, ardo gorria
-    es: 飲み物には赤ワイン
-  - eu: Nahiago dut...
-    es: …のほうが好きです
-  - eu: Ez dut nahi
-    es: いりません
-  - eu: Ez zait gustatzen
-    es: 好きではありません
+    - { eu: "Zer nahi duzu?", es: "何がほしいですか？" }
+    - { eu: "Zer hartuko duzu?", es: "何にしますか？" }
+    - { eu: "Hartuko dut...", es: "…にします" }
+    - { eu: "Niretzat...", es: "私には…" }
+    - { eu: "Eta zuretzat?", es: "では、あなたには？" }
+    - { eu: "Hasteko...", es: "まず、…" }
+    - { eu: "Bigarrenerako...", es: "メインには…" }
+    - { eu: "Postrerako...", es: "デザートには…" }
+    - { eu: "Edateko, ardo beltza", es: "飲み物には赤ワイン" }
+    - { eu: "Nahiago dut...", es: "…のほうが好きです" }
+    - { eu: "Ez dut nahi", es: "いりません" }
+    - { eu: "Ez zait gustatzen", es: "好きではありません" }
 ---
 
 このレッスンでは、テーブルで注文するための表現をまとめます。lehen/bigarren/postrea（前菜・メイン・デザート）の組み立て方、「私には」の言い方、そして好みの伝え方です。
@@ -131,10 +119,10 @@ exercises:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **文化メモ：** 小さなレストランでは、ひとりがグループ全員分を注文するのがとても一般的です（*Niretzat legatza eta beretzat haragia* — 私にはメルルーサ、彼／彼女には肉を）。だからこそ *niretzat / zuretzat / beretzat* は、初日からとても役立つ言葉なのです。

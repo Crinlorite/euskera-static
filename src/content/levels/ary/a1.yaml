@@ -120,7 +120,7 @@ curriculum:
 - id: nondik-ablative
   title: 'الحالة NONDIK: ‏-tik (منين جاية الحركة) — Etxetik nator'
 - id: instrumental-z
-  title: الأداة ‎-z‎ للنقل والطريقة (oinez, kotxez, autobusez, trenez, bizikletaz)
+  title: الأداة ‎-z‎ للنقل والطريقة (oinez, autoz, autobusez, trenez, bizikletaz)
 - id: route-instructions
   title: تعليمات الطريق (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)
 - id: home-rooms
@@ -134,7 +134,7 @@ curriculum:
 - id: house-description
   title: توصف الدار ديالك (gela kopurua, kokapena, altzariak)
 - id: social-relations
-  title: العلاقات الاجتماعية (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, koadrila)
+  title: العلاقات الاجتماعية (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, kuadrilla)
 - id: professions-extended
   title: 'المهن (زيادة: erizaina, polizia, kazetaria, dendaria, mekanikaria)'
 - id: third-person-introductions
@@ -146,7 +146,7 @@ curriculum:
 - id: prices
   title: الأثمنة والكميات (Zenbat balio du? X euro)
 - id: pintxos
-  title: ماكلة البار المعروفة (pintxoa, ogitartekoa, plater konbinatua, razioa)
+  title: ماكلة البار المعروفة (pintxoa, ogitartekoa, plater konbinatua, errazioa)
 - id: shops
   title: أنواع الحوانت (denda, harategia, okindegia, frutadenda, arrandegia, supermerkatua, kutxazaina)
 - id: quantities-units

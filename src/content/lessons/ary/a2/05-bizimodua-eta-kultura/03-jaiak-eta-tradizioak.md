@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" da…'
+  prompt: "\"San Joan sua\" da…"
   options:
-  - عيد الشغل
-  - شعالة سان خوان
-  - عشا سان خوان
-  - سوق سان خوان
+    - "عيد الشغل"
+    - "شعالة سان خوان"
+    - "عشا سان خوان"
+    - "سوق سان خوان"
   answer: 1
-  explanation: '*Sua* = العافية، الشعالة. *San Juan sua* هي الشعالة التقليدية ديال 23 يونيو.'
+  explanation: "*Sua* = العافية، الشعالة. *San Joan sua* هي الشعالة التقليدية ديال 23 يونيو."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" معناها…'
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: العيد / الحفلة
-  - eu: ospakizuna
-    es: الاحتفال
-  - eu: tradizioa
-    es: التقليد
-  - eu: ohitura
-    es: العادة
-  - eu: sua
-    es: العافية / الشعالة
-  - eu: sukaldaritza
-    es: الماكلة التقليدية
-  - eu: dantza
-    es: الرقص
-  - eu: kantua
-    es: الغنية
-  - eu: bertsolaria
-    es: البيرتسولاري (شاعر كيرتجل)
-  - eu: San Juan sua
-    es: شعالة سان خوان
-  - eu: Olentzero
-    es: Olentzero (الفحام ديال عيد الميلاد)
-  - eu: Korrika
-    es: Korrika (سباق على قبل الباسكية)
-  - eu: aratusteak / inauteriak
-    es: الكرنفال
-  - eu: lehen
-    es: قبل
-  - eu: orain
-    es: دابا
-  - eu: aldatu
-    es: تبدل
+    - { eu: "jaia", es: "العيد / الحفلة" }
+    - { eu: "ospakizuna", es: "الاحتفال" }
+    - { eu: "tradizioa", es: "التقليد" }
+    - { eu: "ohitura", es: "العادة" }
+    - { eu: "sua", es: "العافية / الشعالة" }
+    - { eu: "sukaldaritza", es: "الماكلة التقليدية" }
+    - { eu: "dantza", es: "الرقص" }
+    - { eu: "kantua", es: "الغنية" }
+    - { eu: "bertsolaria", es: "البيرتسولاري (شاعر كيرتجل)" }
+    - { eu: "San Joan sua", es: "شعالة سان خوان" }
+    - { eu: "Olentzero", es: "Olentzero (الفحام ديال عيد الميلاد)" }
+    - { eu: "Korrika", es: "Korrika (سباق على قبل الباسكية)" }
+    - { eu: "aratusteak / inauteriak", es: "الكرنفال" }
+    - { eu: "lehen", es: "قبل" }
+    - { eu: "orain", es: "دابا" }
+    - { eu: "aldatu", es: "تبدل" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: '23 يونيو: الشعالات'
-  - eu: Olentzero
-    es: '24 دجنبر: الفحام'
-  - eu: Korrika
-    es: سباق على قبل الباسكية
-  - eu: Aste Nagusia
-    es: الأسبوع الكبير ديال بلباو
-  - eu: Aratusteak
-    es: الكرنفال
-  - eu: Santa Ageda
-    es: غناء فالديور
+    - { eu: "San Joan", es: "23 يونيو: الشعالات" }
+    - { eu: "Olentzero", es: "24 دجنبر: الفحام" }
+    - { eu: "Korrika", es: "سباق على قبل الباسكية" }
+    - { eu: "Aste Nagusia", es: "الأسبوع الكبير ديال بلباو" }
+    - { eu: "Aratusteak", es: "الكرنفال" }
+    - { eu: "Santa Agata", es: "غناء فالديور" }
 ---
 
 هاد الدرس كيعطيك الأدوات باش تهضر على **الأعياد والعادات** وباش **تقارن بين الأزمنة والبلايص** ("قبل... دابا"، "سواء فـ X ولا فـ Y"). هادي هي المفردات اللي ضرورية لأي هضرة ثقافية فمستوى A2.
@@ -100,11 +78,11 @@ exercises:
 
 | التاريخ | العيد | بالدارجة باختصار |
 |---|---|---|
-| 23 يونيو | *San Juan sua* | شعالة سان خوان |
+| 23 يونيو | *San Joan sua* | شعالة سان خوان |
 | 31 دجنبر | *Urtezahar* | ليلة راس العام |
 | 24 دجنبر | *Olentzero* | شخصية فحام كيجيب الهدايا |
 | فبراير / مارس | *Inauteriak / Aratusteak* | الكرنفال |
-| 5 فبراير | *Santa Ageda* | أغاني تقليدية فالديور |
+| 5 فبراير | *Santa Agata* (popular: *Santa Ageda*) | أغاني تقليدية فالديور |
 | كل جوج سنين | *Korrika* | سباق شعبي على قبل الباسكية |
 | غشت | *Aste Nagusia* | الأسبوع الكبير ديال بلباو |
 | محلي (كل قرية) | *Herriko jaiak* | أعياد القرية |
@@ -135,9 +113,9 @@ exercises:
 | راقص | *dantzaria* |
 | لاعب البيلوطا | *pilotaria* |
 | أيزكولاري (اللي كيقطع الجذوع) | *aizkolaria* |
-| رافعي الحجر | *harrijasotzaileak* |
+| Harri-jasotzaile (رافعي الحجر) | *harri-jasotzailea* |
 
-> **ملاحظة ثقافية:** *kirol-jaiak* (الألعاب القروية) معروفين فالأعياد: رفع الحجر، تقطيع الجذوع بالشاقور، سباق القوارب، soka-tira (جر الحبل). هوما علامة ديال الهوية الباسكية وكيبانو فأي برنامج ديال أعياد القرية.
+> **ملاحظة ثقافية:** *herri-kirolak* (الرياضة القروية) معروفين فالأعياد: رفع الحجر، تقطيع الجذوع بالشاقور، سباق القوارب، *sokatira* (جر الحبل). هوما علامة ديال الهوية الباسكية وكيبانو فأي برنامج ديال أعياد القرية.
 
 ## المقارنة بين قبل ودابا: *lehen / orain*
 
@@ -165,7 +143,7 @@ exercises:
 | لا فـ X لا فـ Y | *Ez X-(e)an, ez Y-(e)an* |
 | ماشي غير X، حتى Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — شعالة سان خوان كيحتافلو بيها سواء فدونوستيا ولا فبلباو.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — شعالة سان خوان كيحتافلو بيها سواء فدونوستيا ولا فبلباو.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — الكوريكا كتدار سواء فالجنوب (Hegoalde) ولا فالشمال (Iparralde).
 
@@ -175,17 +153,17 @@ exercises:
 
 > **العيد + فوقاش + فين + شنو كيتدار + علاش هو مميز**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## نص قصير للمقارنة
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## حوار: المقارنة بين العادات
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

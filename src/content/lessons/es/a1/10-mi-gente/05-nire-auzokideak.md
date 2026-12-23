@@ -13,12 +13,12 @@ exercises:
     type: multiple-choice
     prompt: 'Para presentar a una vecina mayor que vive sola, ¿qué orden es más natural?'
     options:
-      - "Hau ... da → bera ... da → bera ... egiten du"
-      - "Bera ... egiten du → hau ... da → bera ... da"
-      - "Hura ... egiten du → hau ... naiz → bera ... zara"
+      - "Hau ... da → bera ... da → berak ... egiten du"
+      - "Berak ... egiten du → hau ... da → bera ... da"
+      - "Hark ... egiten du → hau ... naiz → bera ... zara"
       - "Ni ... naiz → zu ... zara → bera ... da"
     answer: 0
-    explanation: 'Primero presentas (Hau X da), luego añades datos (Bera Y da), y por último cuentas qué hace (Bera Z egiten du).'
+    explanation: 'Primero presentas (Hau X da), luego añades datos (Bera Y da), y por último cuentas qué hace (Berak Z egiten du).'
   - id: ex-10-05-mc2
     type: multiple-choice
     prompt: '"Nire bizilaguna 75 urteko jubilatua da" significa…'
@@ -32,8 +32,8 @@ exercises:
   - id: ex-10-05-fb1
     type: fill-in-blank
     prompt: 'Mis vecinos son simpáticos = Nire bizilagunak ___ dira.'
-    answers: [atseginak, jatorrak]
-    explanation: '"Atseginak" o "jatorrak" son los dos adjetivos más usados para "simpáticos/agradables" en plural.'
+    answers: [atseginak, jatorrak, sinpatikoak]
+    explanation: '"Atseginak" o "jatorrak" son los dos adjetivos más usados para "simpáticos/agradables" en plural. También vale "sinpatikoak".'
   - id: ex-10-05-mp
     type: match-pairs
     pairs:

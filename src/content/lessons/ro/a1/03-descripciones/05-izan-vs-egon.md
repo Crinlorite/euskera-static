@@ -24,14 +24,14 @@ exercises:
   explanation: Calitate stabilă → *izan* + adjectiv cu `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Pentru a spune "Astăzi Maialen este veselă / bucuroasă (este o stare)" folosim…
+  prompt: "Pentru a spune \"Astăzi Maialen este veselă / bucuroasă (este o stare)\" folosim…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Stare trecătoare → *egon* + cuvânt fără `-a`. *pozik* este opțiunea naturală.
+  explanation: "Stare trecătoare → *egon* + cuvânt fără `-a`. *pozik* este opțiunea naturală."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Tatăl meu este nervos (așa este el) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Aceasta este probabil cea mai alunecoasă distincție de la nivelul A1 în limba
 | Când vorbești despre… | Verb | Adjectivul primește `-a` |
 |---|---|---|
 | **Cum este cineva mereu** (calitate, descriere) | **izan** | da (*alaia*, *altua*) |
-| **Cum este acum** (stare, moment) | **egon** | nu (*pozik*, *nekatuta*) |
+| **Cum este acum** (stare, moment) | **egon** | nu la cuvintele de stare (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemple în perechi
 
@@ -109,7 +109,7 @@ Uite cum se schimbă cuvântul ales în funcție de dacă vorbești despre o cal
 | *Urduria naiz.* (Sunt nervoasă din fire) | *Urduri nago.* (Sunt nervoasă astăzi) |
 | *Lasaia da.* (Este liniștit) | *Lasai dago.* (Este liniștit acum) |
 | *Ona da.* (Este o persoană bună) | *Ondo dago.* (Este bine) |
-| *Gaixoa da.* (Este bolnăvicios) | *Gaixorik dago.* (Este bolnav) |
+| *Gaixotia da.* (Este bolnăvicios) | *Gaixorik dago.* (Este bolnav) |
 
 > Atenție: **alaia** și **pozik** se traduc ambele prin "vesel/bucuros", dar nu sunt interschimbabile. *Alaia* descrie caracterul; *pozik* starea de spirit de moment.
 
@@ -130,4 +130,4 @@ Uite cum se schimbă cuvântul ales în funcție de dacă vorbești despre o cal
 - **Nolakoa zara?** → descrie-ți caracterul / fizicul (folosesc *izan*).
 - **Nola zaude?** sau **Zer moduz?** → spune cum ești astăzi (folosesc *egon*).
 
-> **Notă:** în română spui „sunt nervos” în ambele cazuri, fără a schimba cuvântul. În bască, cuvântul se schimbă (*urduria* vs *urduri*). La început este greu; cu practica zilnică, vine de la sine. Dacă ai dubii într-o conversație reală, o soluție sigură este să folosești *egon* cu un cuvânt invariabil: *haserre nago*, *triste nago*, *nekatuta nago* — acestea funcționează întotdeauna.
+> **Notă:** în română spui „sunt nervos” în ambele cazuri, fără a schimba cuvântul. În bască, cuvântul se schimbă (*urduria* vs *urduri*). La început este greu; cu practica zilnică, vine de la sine. Dacă ai dubii într-o conversație reală, o soluție sigură este să folosești *egon* cu una dintre aceste forme fără articol: *haserre nago*, *triste nago*, *nekatuta nago* — acestea funcționează întotdeauna.

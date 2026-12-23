@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: pare
-  - eu: ama
-    es: mare
-  - eu: anaia
-    es: germà (d'un home o d'una dona)
-  - eu: arreba
-    es: germana (la diu un home)
-  - eu: ahizpa
-    es: germana (la diu una dona)
-  - eu: seme
-    es: fill
-  - eu: alaba
-    es: filla
+    - { eu: "aita", es: "pare" }
+    - { eu: "ama", es: "mare" }
+    - { eu: "anaia", es: "germà (d'un home o d'una dona)" }
+    - { eu: "arreba", es: "germana (d'un home)" }
+    - { eu: "ahizpa", es: "germana (d'una dona)" }
+    - { eu: "seme", es: "fill" }
+    - { eu: "alaba", es: "filla" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: La Maialen té una germana. Com es diu "germana" des del punt de vista de la Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: germans i germanes
 ---
 
-L'eusquera té una particularitat molt interessant en el vocabulari familiar: **la paraula per a "germana" depèn de qui parla**.
+L'eusquera té una particularitat molt interessant en el vocabulari familiar: **la paraula per a "germana" depèn de si és germana d'un home o d'una dona**.
 
 ## Vocabulari base
 
@@ -75,9 +68,9 @@ L'eusquera té una particularitat molt interessant en el vocabulari familiar: **
 
 ## El detall de "germà/ana"
 
-- **anaia** — germà (ho diuen tant homes com dones)
-- **arreba** — germana, **dita per un home**
-- **ahizpa** — germana, **dita per una dona**
+- **anaia** — germà (d'un home o d'una dona)
+- **arreba** — germana **d'un home**
+- **ahizpa** — germana **d'una dona**
 
 Per tant:
 
@@ -86,6 +79,8 @@ Per tant:
 > **Maialen** diu: *"Nire ahizpa Naia da."* (La meva germana és Naia.)
 >
 > Tant l'Egoitz com la Maialen diuen: *"Nire anaia Hodei da."* (El meu germà és Hodei.)
+>
+> El que compta és de qui és germana, no qui parla: de la germana d'Egoitz tothom diu *arreba*; de la de Maialen, *ahizpa*.
 
 Això reflecteix una distinció molt antiga de l'eusquera. No té un equivalent directe en català i s'aprèn amb l'ús. Si t'equivoques al principi, no passa res: tothom t'entendrà.
 

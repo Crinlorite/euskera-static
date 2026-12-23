@@ -41,14 +41,14 @@ exercises:
   explanation: “Jo ezkerrera”（左转）+ 带“-an”的地点：“semaforoan”（在红绿灯处）。
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: “Zeharkatu”的意思是……
+  prompt: "“Zeharkatu”的意思是……"
   options:
-  - 直走
-  - 穿过
-  - 转弯
-  - 上去
+    - "直走"
+    - "穿过"
+    - "转弯"
+    - "上去"
   answer: 1
-  explanation: 来自“zehar”（穿过）。“Zeharkatu kalea / zebrabidea”= 穿过街道 / 人行横道。
+  explanation: "来自“zehar”（穿过）。“Zeharkatu kalea / zebra-bidea”= 穿过街道 / 人行横道。"
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: 直走 = ___ aurrera。
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: 左边
-  - eu: eskuina
-    es: 右边
-  - eu: aurrera
-    es: 向前
-  - eu: atzera
-    es: 向后
-  - eu: jo ezkerrera
-    es: 左转
-  - eu: jo eskuinera
-    es: 右转
-  - eu: segi aurrera
-    es: 直走
-  - eu: jarraitu zuzen
-    es: 继续直走
-  - eu: zeharkatu
-    es: 穿过
-  - eu: zebrabidea
-    es: 人行横道
-  - eu: semaforoa
-    es: 红绿灯
-  - eu: bidegurutzea
-    es: 十字路口
-  - eu: errepidea
-    es: 公路
-  - eu: kalea
-    es: 街道
-  - eu: aldapa
-    es: 坡道
-  - eu: eskailerak
-    es: 楼梯
-  - eu: igo
-    es: 上
-  - eu: jaitsi
-    es: 下
-  - eu: gertu
-    es: 近
-  - eu: urrun
-    es: 远
+    - { eu: "ezkerra", es: "左边" }
+    - { eu: "eskuina", es: "右边" }
+    - { eu: "aurrera", es: "向前" }
+    - { eu: "atzera", es: "向后" }
+    - { eu: "jo ezkerrera", es: "左转" }
+    - { eu: "jo eskuinera", es: "右转" }
+    - { eu: "segi aurrera", es: "直走" }
+    - { eu: "jarraitu zuzen", es: "继续直走" }
+    - { eu: "zeharkatu", es: "穿过" }
+    - { eu: "zebra-bidea", es: "人行横道" }
+    - { eu: "semaforoa", es: "红绿灯" }
+    - { eu: "bidegurutzea", es: "十字路口" }
+    - { eu: "errepidea", es: "公路" }
+    - { eu: "kalea", es: "街道" }
+    - { eu: "aldapa", es: "坡道" }
+    - { eu: "eskailerak", es: "楼梯" }
+    - { eu: "igo", es: "上" }
+    - { eu: "jaitsi", es: "下" }
+    - { eu: "gertu", es: "近" }
+    - { eu: "urrun", es: "远" }
 ---
 
 当有人问你怎么去一个地方时——或者当你迷路问路时——你需要一些祈使动词和方向副词。在本课中，我们汇集了最基本的内容。
@@ -153,8 +133,8 @@ exercises:
 |---|---|
 | *semaforoa* | 红绿灯 |
 | *bidegurutzea* | 十字路口，交叉口 |
-| *zebrabidea* | 人行横道 |
-| *biribilgunea* / *errotonda* | 环岛 |
+| *zebra-bidea* | 人行横道 |
+| *biribilgunea* | 环岛 |
 | *aldapa* | 坡道 |
 | *eskailerak* | 楼梯 |
 | *zubia* | 桥 |
@@ -165,7 +145,7 @@ exercises:
 
 - **Jo ezkerrera bidegurutzean.** — 在十字路口左转。
 - **Segi aurrera semaforora arte.** — 一直走到红绿灯处。
-- **Zeharkatu zebrabidea.** — 穿过人行横道。
+- **Zeharkatu zebra-bidea.** — 穿过人行横道。
 - **Igo eskailerak eta sartu eraikinean.** — 上楼梯，然后进入大楼。
 - **Jaitsi aldapa, eta gero jo eskuinera.** — 下坡，然后右转。
 - **Egin atzera; gehiegi joan zara.** — 往回走，你走过了。
@@ -180,4 +160,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — 是的，很近。走路五分钟。
 
-> **技巧：** 很多指路说明都遵循一个固定模式：祈使动词 (*jo*, *segi*, *zeharkatu*) + 带后缀的地点 (*ezkerrera*, *semaforora*, *zebrabidea*)。如果你记住了这个模式，就可以通过组合各个部分来连接成长串的指令。
+> **技巧：** 很多指路说明都遵循一个固定模式：祈使动词 (*jo*, *segi*, *zeharkatu*) + 带后缀的地点 (*ezkerrera*, *semaforora*, *zebra-bidea*)。如果你记住了这个模式，就可以通过组合各个部分来连接成长串的指令。

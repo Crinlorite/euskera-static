@@ -22,14 +22,14 @@ exercises:
   explanation: 'L''*-egi* de la unitat 04 (gehiegi/gutxiegi) aplicat a la talla: handi**egi**a = massa gran; txiki**egi**a = massa petita.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Vols tornar alguna cosa i recuperar els diners. Dius…
+  prompt: "Vols tornar alguna cosa i recuperar els diners. Dius…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = tornar els diners. *Itzuli* és el verb estrella de la lliçó: vol dir tant tornar (una cosa) com tornar (d''un lloc).'
+  explanation: "*Dirua itzuliko didazue?* = em torneu els diners? *Itzuli* és el verb estrella de la lliçó: vol dir tant tornar (una cosa) com tornar (d'un lloc). Compte: *Dirua itzuli nahi nuke* seria \"(jo) voldria tornar els diners\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Per canviar o tornar alguna cosa, gairebé sempre et demanaran…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = el tiquet/rebut. Sense tiquet no hi ha paradís (ni devolució).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Puc emprovar-me aquests pantalons? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = emprovar-se. Amb l''ahalera: probatu **ditzaket** (plural: la paraula "praka" va en plural, com en català).'
+  prompt: "Puc emprovar-me aquests pantalons? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = emprovar-se. Amb l'ahalera: probatu **ditzaket** o, amb l'arrel, **proba ditzaket** (plural: la paraula \"praka\" va en plural, com en català)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Em queda petit; vull canviar-ho = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: emprovar-se
-  - eu: probalekua
-    es: l'emprovador
-  - eu: neurria / talla
-    es: la talla
-  - eu: ondo geratzen zait
-    es: em queda bé
-  - eu: txikiegia
-    es: massa petit
-  - eu: handiegia
-    es: massa gran
-  - eu: aldatu
-    es: canviar
-  - eu: itzuli
-    es: tornar
-  - eu: dirua itzuli
-    es: tornar els diners
-  - eu: tiketa
-    es: el tiquet
-  - eu: merkealdiak
-    es: les rebaixes
-  - eu: deskontua
-    es: el descompte
-  - eu: beste kolore batean
-    es: en un altre color
-  - eu: akats bat dauka
-    es: té un defecte
+    - { eu: "probatu", es: "emprovar-se" }
+    - { eu: "probagela", es: "l'emprovador" }
+    - { eu: "neurria / talla", es: "la talla" }
+    - { eu: "ondo geratzen zait", es: "em queda bé" }
+    - { eu: "txikiegia", es: "massa petit" }
+    - { eu: "handiegia", es: "massa gran" }
+    - { eu: "aldatu", es: "canviar" }
+    - { eu: "itzuli", es: "tornar" }
+    - { eu: "dirua itzuli", es: "tornar els diners" }
+    - { eu: "tiketa", es: "el tiquet" }
+    - { eu: "merkealdiak", es: "les rebaixes" }
+    - { eu: "deskontua", es: "el descompte" }
+    - { eu: "beste kolore batean", es: "en un altre color" }
+    - { eu: "akats bat dauka", es: "té un defecte" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Comprar ja en sabies des de l'A1. Aquesta lliçó és el **nivell 2 de botiga**:
 | Català | Basc |
 |---|---|
 | M'ho puc emprovar? | *Probatu dezaket?* |
-| L'emprovador | *probalekua* |
+| L'emprovador | *probagela* |
 | La talla | *neurria / talla* |
 | Quina talla fas servir? | *Zein neurri erabiltzen duzu?* |
 | Em queda bé / malament | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Comprar ja en sabies des de l'A1. Aquesta lliçó és el **nivell 2 de botiga**:
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Fixa't en el NOR-NORI-NORK encadenat: *itzuliko didazue* (m'ho tornareu), *itzul
 
 ## Rebaixes i preus (repàs amb gràcia)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Hi ha rebaixes: tot al 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Hi ha rebaixes: tot al 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Amb el descompte, només 19,95 €.
 >

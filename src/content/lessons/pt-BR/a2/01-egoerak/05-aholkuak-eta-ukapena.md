@@ -102,7 +102,7 @@ A forma mais simples e a que você mais usará:
 | Não tenha medo | *Ez izan beldurrik* |
 | Não corra | *Ez korrika egin* |
 
-> O partitivo *-rik* aparece com frequência: *ez edan alkohol**ik***, *ez izan beldur**rik***. Funciona como em português "não beba (nada de) álcool". Você o viu de passagem no A1 e no A2 já convém reconhecê-lo.
+> O partitivo (*-ik* após consoante, *-rik* após vogal) aparece com frequência: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona como em português "não beba (nada de) álcool". Você o viu de passagem no A1 e no A2 já convém reconhecê-lo.
 
 ## Imperativo negativo enfático: *ez ezazu*
 

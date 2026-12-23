@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: عند الطبيب، "Hartu pilula bat zortzi orduro" تعني...
+  prompt: "عند الطبيب، \"Hartu pilula bat zortzi orduan behin\" تعني..."
   options:
-  - خذ حبة دواء في الساعة الثامنة
-  - خذ حبة دواء لمدة ثماني ساعات
-  - خذ ثماني حبات دواء
-  - خذ حبة دواء كل ثماني ساعات
+    - "خذ حبة دواء في الساعة الثامنة"
+    - "خذ حبة دواء لمدة ثماني ساعات"
+    - "خذ ثماني حبات دواء"
+    - "خذ حبة دواء كل ثماني ساعات"
   answer: 3
-  explanation: 'اللاحقة *-ro* بعد وحدة زمنية تشير إلى تكرار منتظم: *zortzi orduro* = كل ثماني ساعات.'
+  explanation: "*Behin* = مرة واحدة: *zortzi orduan behin* = مرة كل ثماني ساعات. وبدون عدد قبلها تُستخدم اللاحقة *-ero*: *orduero* (كل ساعة)، *egunero* (كل يوم)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" تعني...'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: طلب موعد
-  - eu: hartu
-    es: أخذ / تناول
-  - eu: orduro
-    es: كل ساعة
-  - eu: zortzi orduro
-    es: كل ثماني ساعات
-  - eu: egunero
-    es: كل يوم
-  - eu: jan baino lehen
-    es: قبل الأكل
-  - eu: jan ondoren
-    es: بعد الأكل
-  - eu: hobeto
-    es: أفضل (ظرف)
-  - eu: okerrago
-    es: أسوأ (ظرف)
-  - eu: berdin
-    es: بنفس الحال
-  - eu: errezeta
-    es: وصفة طبية
-  - eu: baja
-    es: الإجازة المرضية
-  - eu: kontsulta
-    es: العيادة / الاستشارة الطبية
+    - { eu: "hitzordua eskatu", es: "طلب موعد" }
+    - { eu: "hartu", es: "أخذ / تناول" }
+    - { eu: "orduero", es: "كل ساعة" }
+    - { eu: "zortzi orduan behin", es: "كل ثماني ساعات" }
+    - { eu: "egunero", es: "كل يوم" }
+    - { eu: "jan baino lehen", es: "قبل الأكل" }
+    - { eu: "jan ondoren", es: "بعد الأكل" }
+    - { eu: "hobeto", es: "أفضل (ظرف)" }
+    - { eu: "okerrago", es: "أسوأ (ظرف)" }
+    - { eu: "berdin", es: "بنفس الحال" }
+    - { eu: "errezeta", es: "وصفة طبية" }
+    - { eu: "baja", es: "الإجازة المرضية" }
+    - { eu: "kontsulta", es: "العيادة / الاستشارة الطبية" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ exercises:
 
 صيغ أخرى:
 
-- *Hitzordua eman ahal didazu?* — هل يمكنك إعطائي موعدًا؟
+- *Hitzordua emango didazu?* — هل يمكنك إعطائي موعدًا؟
 - *Larrialdietara joan behar dut.* — يجب أن أذهب إلى الطوارئ.
 - *Bihar goizerako badago tarterik?* — هل يوجد وقت متاح لصباح الغد؟
 
-## التكرار باستخدام اللاحقة -**ro**
+## التكرار باستخدام اللاحقة -**ero** / -**ro**
 
-للإشارة إلى "كل فترة زمنية معينة"، تستخدم اللغة الباسكية اللاحقة **-ro** مع اسم الزمن:
+للإشارة إلى "كل + وحدة زمنية"، تضيف اللغة الباسكية إلى اسم الزمن اللاحقة **-ero** (**-ro** إذا انتهى بـ *-a* أو *-e* أو *-i*). وإذا سبقه عدد فلا تُستخدم اللاحقة: يُقال *X orduan behin* ("مرة كل X ساعات"):
 
 | العربية | الباسكية |
 |---|---|
-| كل ساعة | *orduro* |
-| كل ساعتين | *bi orduro* |
-| كل ثماني ساعات | *zortzi orduro* |
+| كل ساعة | *orduero* |
+| كل ساعتين | *bi orduan behin* |
+| كل ثماني ساعات | *zortzi orduan behin* |
 | كل يوم | *egunero* |
 | كل أسبوع | *astero* |
 | كل شهر | *hilero* |
 | كل عام | *urtero* |
 
-> إنها نفس اللاحقة *-ro* التي استخدمتها بالفعل في *egunero* (كل يوم) في المستوى A1. هنا أنت فقط توسع استخدامها لتشمل الساعات والوحدات الأخرى.
+> إنها نفس اللاحقة التي استخدمتها بالفعل في *egunero* (كل يوم) في المستوى A1. هنا توسّع استخدامها لتشمل وحدات أخرى (*orduero*، *astero*، *hilero*، *urtero*)؛ ومع عدد قبلها، تذكّر: *bi orduan behin*، *zortzi orduan behin*.
 
 ## قبل / بعد الأكل
 
@@ -143,7 +130,7 @@ exercises:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

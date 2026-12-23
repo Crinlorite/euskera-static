@@ -48,10 +48,9 @@ exercises:
   explanation: 'Presente + -nean: egiten du → egiten du**enean** (quando chove). O -n de ontem + -ean de hoje: as peças se encaixam.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Depois de jantar, saímos para passear = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Particípio + *ondoren* = depois de…: afaldu ondoren. (Também vale *afaldu eta gero*.)'
+  prompt: "Depois de jantar, saímos para passear = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Particípio + *ondoren* = depois de…: afaldu ondoren. (Também vale *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Ele se encaixa no **-n** que você aprendeu ontem nas zehar-galderak (viu como t
 
 ## O bônus: BITARTEAN (enquanto)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Enquanto a criança dorme, os avós tomam café.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Enquanto a criança dorme, os avós tomam café.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Enquanto você se arruma, eu vou tirando o carro.
 

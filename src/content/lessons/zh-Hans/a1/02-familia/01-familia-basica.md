@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: 父亲
-  - eu: ama
-    es: 母亲
-  - eu: anaia
-    es: 兄弟（男性或女性的）
-  - eu: arreba
-    es: 姐妹（由男性说）
-  - eu: ahizpa
-    es: 姐妹（由女性说）
-  - eu: seme
-    es: 儿子
-  - eu: alaba
-    es: 女儿
+    - { eu: "aita", es: "父亲" }
+    - { eu: "ama", es: "母亲" }
+    - { eu: "anaia", es: "兄弟（男性或女性的）" }
+    - { eu: "arreba", es: "姐妹（男人的）" }
+    - { eu: "ahizpa", es: "姐妹（女人的）" }
+    - { eu: "seme", es: "儿子" }
+    - { eu: "alaba", es: "女儿" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen 有一个姐妹。从 Maialen 的角度来看，“姐妹”这个词怎么说？
@@ -60,7 +53,7 @@ exercises:
     es: 兄弟姐妹
 ---
 
-巴斯克语在家庭词汇方面有一个非常有趣的特点：**表示“姐妹”的词取决于说话者是谁**。
+巴斯克语在家庭词汇方面有一个非常有趣的特点：**表示“姐妹”的词取决于她是男人的姐妹还是女人的姐妹**。
 
 ## 基础词汇
 
@@ -75,9 +68,9 @@ exercises:
 
 ## 关于“兄弟/姐妹”的细节
 
-- **anaia** — 兄弟（男性和女性都使用）
-- **arreba** — 姐妹，**由男性说**
-- **ahizpa** — 姐妹，**由女性说**
+- **anaia** — 兄弟（男人的或女人的）
+- **arreba** — 姐妹，**男人的**
+- **ahizpa** — 姐妹，**女人的**
 
 因此：
 
@@ -86,6 +79,8 @@ exercises:
 > **Maialen** 说：*"Nire ahizpa Naia da."* （我的姐妹是 Naia。）
 >
 > Egoitz 和 Maialen 都会说：*"Nire anaia Hodei da."* （我的兄弟是 Hodei。）
+>
+> 重要的是她是谁的姐妹，而不是谁在说话：Egoitz 的姐妹大家都说 *arreba*；Maialen 的姐妹则说 *ahizpa*。
 
 这反映了巴斯克语中一个非常古老的区别。它没有直接的对应词，需要通过使用来学习。如果一开始用错了也没关系——大家都能听懂。
 

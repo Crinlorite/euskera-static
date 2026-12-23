@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = غالط: okerreko zenbakia = نمرة غالطة. مشغول غادي تكون *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: واش نقدر نخلي ميساج؟ = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = خلّى ميساج. مع *dezaket* (نقدر) ديال ahalera اللي كتعرف من قبل.'
+  prompt: "واش نقدر نخلي ميساج؟ = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = خلّى ميساج. مع *dezaket* (نقدر) ديال ahalera اللي كتعرف من قبل، الفعل كيجي فالجدر: **utz** dezaket (وحتى *utzi dezaket* مقبولة)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: غادي نعيط ليك من بعد = geroago ___ dizut.
@@ -109,13 +108,13 @@ exercises:
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-شوف: *esan behar diot* (خاصني نقول ليها)، *esango diot* (غادي نقول ليها)، *deituko didala* (تعيط ليا) — NOR-NORI-NORK ديال الوحدة 03 هو اللي حاكم فالتيليفون. عيّط هي *deitu* + NORI: *deitu diot* (عيطت ليه)، *deituko dizut* (غادي نعيط ليك).
+شوف: *esan behar diot* (خاصني نقول ليها)، *esango diot* (غادي نقول ليها)، *deitzeko* (تعيط ليا: الميسجات اللي طلب كيمشيو مع *-t(z)eko*؛ واللي معلومة، مع *-la*، بحال *bilera bihar dela*) — NOR-NORI-NORK ديال الوحدة 03 هو اللي حاكم فالتيليفون. عيّط هي *deitu* + NORI: *deitu diot* (عيطت ليه)، *deituko dizut* (غادي نعيط ليك).
 
 ## مشاكل تقنية (الكلاسيكيين)
 

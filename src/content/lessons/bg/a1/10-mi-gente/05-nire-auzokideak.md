@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Ако представяш възрастна съседка, която живее сама, кой ред е най-естествен?
+  prompt: "Ако представяш възрастна съседка, която живее сама, кой ред е най-естествен?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Първо представяш (Hau X da), после добавяш данни (Bera Y da) и накрая разказваш какво прави (Bera Z egiten du).
+  explanation: "Първо представяш (Hau X da), после добавяш данни (Bera Y da) и накрая разказваш какво прави (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" означава…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = 75-годишен пенсионер. Структура: "X-eko Y" показва възраст/характеристика + съществително.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Съседите ми са симпатични = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" или "jatorrak" са двете най-използвани прилагателни за "симпатични/приятни" в множествено число.'
+  prompt: "Съседите ми са симпатични = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" или \"jatorrak\" са двете най-използвани прилагателни за \"симпатични/приятни\" в множествено число. Става и \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

@@ -51,7 +51,7 @@ exercises:
 |---|---|---|---|
 | ni | **nire** | nire ama | 私の母 |
 | zu | **zure** | zure aita | あなたの父 |
-| hura | **bere** | bere arreba | 彼/彼女の姉妹 |
+| hura | **bere** | bere arreba | 彼の姉妹 |
 | gu | **gure** | gure etxea | 私たちの家 |
 | zuek | **zuen** | zuen lagunak | あなたたちの友達 |
 | haiek | **beren** | beren autoa | 彼らの車 |
@@ -65,4 +65,4 @@ exercises:
 - *Nire aita Mattin da.* — 私の父はMattinです。
 - *Zure ama nongoa da?* — あなたのお母さんはどこの出身ですか？
 - *Bere arreba Donostiakoa da.* — 彼/彼女の姉妹はドノスティア出身です。
-- *Gure aiton-amonak Bilbon bizi dira.* — 私たちの祖父母はビルバオに住んでいます。
+- *Gure aitona-amonak Bilbon bizi dira.* — 私たちの祖父母はビルバオに住んでいます。

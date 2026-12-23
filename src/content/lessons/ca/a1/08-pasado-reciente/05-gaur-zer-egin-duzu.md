@@ -36,11 +36,9 @@ exercises:
   explanation: 'En èuscar el subjecte dels verbs transitius porta la marca NORK (-k): Mikel**ek** ha llegit el diari.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'He esmorzat torrades i cafè = Tostadak eta kafea ___ ___ (omple: participi + auxiliar per a "jo").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Per a "prendre/menjar diverses coses" es fa servir *ditut* (auxiliar plural d''ukan): *hartu/jan ditut*.'
+  prompt: "He esmorzat torrades i cafè = Tostadak eta kafea ___ ___ (omple: participi + auxiliar per a \"jo\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Per a \"prendre/menjar diverses coses\" es fa servir *ditut* (auxiliar plural d'ukan): *hartu/jan ditut*. També val *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'He anat a l''euskaltegi a peu = Euskaltegira oinez ___ ___ (omple: participi + auxiliar).'
@@ -122,9 +120,9 @@ Segueix la mateixa plantilla però amb la teva informació real. Revisa aquestes
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* és intransitiu, va amb *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* és transitiu: subjecte amb -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si vols expressar el passat recent, sense *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complet) | Amb *atzo* i altres períodes ja tancats es fa servir el passat complet; el passat recent és per a avui. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complet) | Amb *atzo* i altres períodes ja tancats es fa servir a Hegoalde el passat complet; el passat recent és per a avui. |
 
-> **Nota:** per a les accions d'ahir es fa servir el passat complet (*joan nintzen*, *jan nuen*), que és propi del nivell A2. A l'A1, centra't a contar el que has fet **avui** amb el passat recent; si alguna vegada dius *atzo joan naiz* t'entendran, però l'estàndard és *atzo joan nintzen*.
+> **Nota:** per a les accions d'ahir es fa servir el passat complet (*joan nintzen*, *jan nuen*), que és propi del nivell A2. A l'A1, centra't a contar el que has fet **avui** amb el passat recent; si alguna vegada dius *atzo joan naiz* t'entendran (a Iparralde es diu així), però a Hegoalde el normal és *atzo joan nintzen*.
 
 ## Combinant-ho amb l'habitual
 

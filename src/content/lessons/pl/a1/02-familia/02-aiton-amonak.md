@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (dziadkowie)
+title: "Aitona-amonak (dziadkowie)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: dziadek
-  - eu: amona
-    es: babcia
-  - eu: aiton-amonak
-    es: dziadkowie
-  - eu: biloba
-    es: wnuk/wnuczka
-  - eu: bilobak
-    es: wnuki
+    - { eu: "aitona", es: "dziadek" }
+    - { eu: "amona", es: "babcia" }
+    - { eu: "aitona-amonak", es: "dziadkowie" }
+    - { eu: "biloba", es: "wnuk/wnuczka" }
+    - { eu: "bilobak", es: "wnuki" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Moi dziadkowie = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: „Aiton-amonak” łączy aitona + amona w liczbie mnogiej — to częsta konwencja w języku baskijskim dla par.
+  prompt: "Moi dziadkowie = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "„Aitona-amonak” łączy aitona + amona w liczbie mnogiej — to częsta konwencja w języku baskijskim dla par."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: „Biloba” to...
@@ -41,7 +35,7 @@ exercises:
   explanation: „Biloba” oznacza wnuk/wnuczka. Nie ma oznaczenia rodzaju.
 ---
 
-Dziadkowie w języku baskijskim to **aitona** (dziadek) i **amona** (babcia). W liczbie mnogiej preferowana jest forma łączona **aiton-amonak**, która oznacza „dziadkowie” (oboje razem).
+Dziadkowie w języku baskijskim to **aitona** (dziadek) i **amona** (babcia). W liczbie mnogiej preferowana jest forma łączona **aitona-amonak**, która oznacza „dziadkowie” (oboje razem). Zobaczysz też *aiton-amonak*, formę tradycyjną; słownik Euskaltzaindia podaje *aitona-amonak*.
 
 ## Słownictwo
 
@@ -49,7 +43,7 @@ Dziadkowie w języku baskijskim to **aitona** (dziadek) i **amona** (babcia). W 
 |---|---|
 | *aitona* | dziadek |
 | *amona* | babcia |
-| *aiton-amonak* | dziadkowie (oboje) |
+| *aitona-amonak* | dziadkowie (oboje) |
 | *biloba* | wnuk/wnuczka |
 | *bilobak* | wnuki |
 
@@ -58,10 +52,10 @@ Dziadkowie w języku baskijskim to **aitona** (dziadek) i **amona** (babcia). W 
 Język baskijski ma elegancki sposób mówienia o parach/grupach tego samego typu, łącząc oba terminy w liczbie mnogiej:
 
 - **anai-arrebak** — bracia i siostry
-- **aiton-amonak** — dziadkowie
+- **aitona-amonak** — dziadkowie
 - **seme-alabak** — synowie i córki
 
-> Kiedy chcesz powiedzieć „moi dziadkowie przyszli do domu”, wystarczy **Nire aiton-amonak etxera etorri ziren** — bez konieczności mówienia „dziadek i babcia”.
+> Kiedy chcesz powiedzieć „moi dziadkowie przyszli do domu”, wystarczy **Nire aitona-amonak etxera etorri ziren** — bez konieczności mówienia „dziadek i babcia”.
 
 ## Przydatne zwroty
 

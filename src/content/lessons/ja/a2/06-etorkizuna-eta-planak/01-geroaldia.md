@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = 私は行きます（未来）。未来形は分詞 + *-go* (joan → joango) と現在形の助動詞で構成されます。'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: '"egin" (する) の正しい未来形はどれですか？'
+  prompt: "\"egin\" (する) の正しい未来形はどれですか？"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: '*-n* で終わる分詞は *-go* を取ります：egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**。(*Eginen* はナバラ・ラブール方言に存在しますが、私たちが学ぶ標準語では *egingo* を使います。)'
+  explanation: "*-n* で終わる分詞は *-go* を取ります：egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**。（ナバラと Iparralde の形 *Eginen* も batua として正しいです。このコースでは、より広く使われる *egingo* を練習します。）"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 空欄を埋めてください："Datorren urtean 30 urte ___ ditut."
@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (n は残る) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | 母音またはその他の子音 | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **方言メモ：**ナバラや北バスク地方では、*eginen, joanen*（-go の代わりに -en）という形を耳にするでしょう。それらの方言では正しい形ですが、このコースで学ぶ標準バスク語では **-go** を使います。
+> **方言メモ：**ナバラや北バスク地方では、*eginen, joanen*（-go の代わりに -en）という形を耳にするでしょう。batua としても正しい形です（Euskaltzaindia の規範85）。このコースでは、より広く使われる **-go** を使います。
 
 ## 3つの重要動詞：izan, ukan, egon
 

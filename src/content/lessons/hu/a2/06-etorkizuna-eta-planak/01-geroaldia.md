@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = elmegyek (majd). A jövő időt a partizipio + *-go* (joan → joango) és a jelen idejű segédige képzi.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Melyik az "egin" (csinálni) helyes jövő ideje?
+  prompt: "Melyik az \"egin\" (csinálni) helyes jövő ideje?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Az *-n* végű partizipiók *-go* végződést kapnak: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (Az *Eginen* alak a navarrai-labourdi nyelvjárásban létezik, de a tanult sztenderd az *egingo*.)'
+  explanation: "Az *-n* végű partizipiók *-go* végződést kapnak: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (Az *Eginen*, Navarra és Iparralde alakja, a batuában is helyes; e tanfolyamon az *egingo*t gyakoroljuk, a legelterjedtebbet.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Egészítsd ki: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Eddig a jelenről és a múltról tudtál beszélni. Ez az egység kinyitja a ha
 | **-n** | **-go** (az n megmarad) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | magánhangzó vagy más mássalhangzó | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nyelvjárási megjegyzés:** Navarrában és Iparraldéban az *eginen, joanen* alakot hallod majd (-go helyett -en). Ezekben a nyelvjárásokban helyes; e tanfolyam sztenderdjében a **-go** alakot használjuk.
+> **Nyelvjárási megjegyzés:** Navarrában és Iparraldéban az *eginen, joanen* alakot hallod majd (-go helyett -en). Ez is helyes batua (az Euskaltzaindia 85. normája); e tanfolyamon a **-go** alakot használjuk, a legelterjedtebbet.
 
 ## A három nagy: izan, ukan, egon
 

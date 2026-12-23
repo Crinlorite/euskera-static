@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: ami/e
-  - eu: bizilaguna
-    es: voisin/e
-  - eu: ikaskidea
-    es: camarade de classe
-  - eu: lankidea
-    es: collègue de travail
-  - eu: ezaguna
-    es: connaissance
-  - eu: koadrila
-    es: bande / groupe d'amis
+    - { eu: "laguna", es: "ami/e" }
+    - { eu: "bizilaguna", es: "voisin/e" }
+    - { eu: "ikaskidea", es: "camarade de classe" }
+    - { eu: "lankidea", es: "collègue de travail" }
+    - { eu: "ezaguna", es: "connaissance" }
+    - { eu: "kuadrilla", es: "bande / groupe d'amis" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Qui est ton "bizilaguna" ?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (travail) + "kide" (membre/camarade) = "collègue de travail".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: Ma bande = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" est un emprunt à l''espagnol "cuadrilla", et en Euskal Herria, c''est un élément central de la vie sociale.'
+  prompt: "Ma bande = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" est un emprunt à l'espagnol \"cuadrilla\", et en Euskal Herria, c'est un élément central de la vie sociale."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: ami/e
-  - eu: lagun mina
-    es: ami/e intime
-  - eu: bizilaguna
-    es: voisin/e
-  - eu: auzokidea
-    es: voisin/e (du quartier)
-  - eu: auzoa
-    es: quartier
-  - eu: ikaskidea
-    es: camarade de classe
-  - eu: lankidea
-    es: collègue de travail
-  - eu: ezaguna
-    es: connaissance
-  - eu: ezezaguna
-    es: inconnu/e
-  - eu: koadrila
-    es: bande
-  - eu: koadrilakide
-    es: membre de la bande
-  - eu: bikotekidea
-    es: couple
-  - eu: nire ondoko bizilaguna
-    es: mon voisin / ma voisine d'à côté
-  - eu: gazteen koadrila
-    es: la bande des jeunes
+    - { eu: "laguna", es: "ami/e" }
+    - { eu: "lagun mina", es: "ami/e intime" }
+    - { eu: "bizilaguna", es: "voisin/e" }
+    - { eu: "auzokidea", es: "voisin/e (du quartier)" }
+    - { eu: "auzoa", es: "quartier" }
+    - { eu: "ikaskidea", es: "camarade de classe" }
+    - { eu: "lankidea", es: "collègue de travail" }
+    - { eu: "ezaguna", es: "connaissance" }
+    - { eu: "ezezaguna", es: "inconnu/e" }
+    - { eu: "kuadrilla", es: "bande" }
+    - { eu: "kuadrillakide", es: "membre de la bande" }
+    - { eu: "bikotekidea", es: "couple" }
+    - { eu: "nire ondoko bizilaguna", es: "mon voisin / ma voisine d'à côté" }
+    - { eu: "gazteen kuadrilla", es: "la bande des jeunes" }
 ---
 
 Dans cette unité, nous nous concentrons sur les gens qui t'entourent : les **bizilagunak** (voisins), les **lagunak** (amis), les collègues de travail et les camarades de classe. Le basque a des mots précis pour distinguer ces types de relations, et beaucoup partagent le suffixe **`-kide`** ("camarade/membre").
@@ -120,11 +99,11 @@ Les deux se traduisent par "voisin", mais il y a une nuance :
 
 Dans la conversation de tous les jours, ils se mélangent, mais dans des contextes formels (réunions de copropriété, avis dans l'entrée), c'est **bizilaguna** qui apparaît généralement.
 
-## Koadrila — bien plus qu'un groupe d'amis
+## Kuadrilla — bien plus qu'un groupe d'amis
 
-La **koadrila** est une institution sociale très typique d'Euskal Herria : un groupe fermé d'amis qui se forme généralement à l'adolescence et se maintient pendant des décennies.
+La **kuadrilla** est une institution sociale très typique d'Euskal Herria : un groupe fermé d'amis qui se forme généralement à l'adolescence et se maintient pendant des décennies.
 
-- **Nire koadrilarekin afaltzera noa.** — Je vais dîner avec ma bande.
-- **Bera nire koadrilakidea da.** — Il/Elle est de ma bande.
+- **Nire kuadrillarekin afaltzera noa.** — Je vais dîner avec ma bande.
+- **Bera nire kuadrillakidea da.** — Il/Elle est de ma bande.
 
-> **Note culturelle :** la différence entre "amis" et "koadrila" est que la *koadrila* se retrouve **régulièrement** (toutes les semaines ou presque), a ses propres rituels (le repas du dimanche, les fêtes du village, la tournée de bars spécifiques) et se transmet souvent : les fils et les filles se connaissent et forment leur propre *koadrila* en suivant celle de leurs parents.
+> **Note culturelle :** la différence entre "amis" et "kuadrilla" est que la *kuadrila* se retrouve **régulièrement** (toutes les semaines ou presque), a ses propres rituels (le repas du dimanche, les fêtes du village, la tournée de bars spécifiques) et se transmet souvent : les fils et les filles se connaissent et forment leur propre *kuadrila* en suivant celle de leurs parents.

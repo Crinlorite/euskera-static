@@ -100,15 +100,15 @@ Comandar en bar ei ua des causes mès utiles que saberàs díder en basc. Era fo
 
 Açò te resolc eth 80% des situacions. Fixa-te en dues causes:
 
-1. Eth substantiu pèrd era `-a` finau quan va damb **bat**: *kafea* → *kafe bat*.
+1. Eth substantiu pèrd era `-a` finau quan va damb **bat**: *kafea* → *kafe bat*. Se era `-a` ei part deth mot e non er article (*gazta*, *tortilla*), se quede: *gazta bat*, *tortilla bat*.
 2. **mesedez** se place ath finau, separat per ua pausa.
 
 | Comandes | En basc |
 |---|---|
 | Un cafè | *Kafe bat, mesedez.* |
-| Ua canha | *Zurito bat, mesedez.* |
+| Un zurito (mieja canha) | *Zurito bat, mesedez.* |
 | Ua aigua | *Ur bat, mesedez.* |
-| Un vin nere | *Ardo gorri bat, mesedez.* |
+| Un vin nere | *Ardo beltz bat, mesedez.* |
 | Ua sidra | *Sagardo bat, mesedez.* |
 
 ## Variants damb vèrbs

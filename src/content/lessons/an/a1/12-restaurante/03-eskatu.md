@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (pa prencipiar) + *entsalada hartuko dut* (preneré ensalada). Estructura tipica.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"Pa mí, o peix" se diz…'
+  prompt: "\"Pa mí, o peix\" se diz…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "pa mí" (destinatario). Ye a formula natural en demandar en una mesa compartida.'
+  explanation: "*Niretzat* — \"pa mí\" (destinatario). Ye a formula natural en demandar en una mesa compartida."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Pa preguntar "¿y pa tu?" a o tuyo acompanyant = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Qué quiers?
-  - eu: Zer hartuko duzu?
-    es: Qué vas a prener?
-  - eu: Hartuko dut...
-    es: Voi a prener...
-  - eu: Niretzat...
-    es: Pa mí...
-  - eu: Eta zuretzat?
-    es: ¿Y pa tu?
-  - eu: Hasteko...
-    es: Pa prencipiar...
-  - eu: Bigarrenerako...
-    es: De segundo...
-  - eu: Postrerako...
-    es: De postre...
-  - eu: Edateko, ardo gorria
-    es: Pa beber, vin tinto
-  - eu: Nahiago dut...
-    es: M'estimo más...
-  - eu: Ez dut nahi
-    es: No quiero
-  - eu: Ez zait gustatzen
-    es: No me fa goyo
+    - { eu: "Zer nahi duzu?", es: "Qué quiers?" }
+    - { eu: "Zer hartuko duzu?", es: "Qué vas a prener?" }
+    - { eu: "Hartuko dut...", es: "Voi a prener..." }
+    - { eu: "Niretzat...", es: "Pa mí..." }
+    - { eu: "Eta zuretzat?", es: "¿Y pa tu?" }
+    - { eu: "Hasteko...", es: "Pa prencipiar..." }
+    - { eu: "Bigarrenerako...", es: "De segundo..." }
+    - { eu: "Postrerako...", es: "De postre..." }
+    - { eu: "Edateko, ardo beltza", es: "Pa beber, vin tinto" }
+    - { eu: "Nahiago dut...", es: "M'estimo más..." }
+    - { eu: "Ez dut nahi", es: "No quiero" }
+    - { eu: "Ez zait gustatzen", es: "No me fa goyo" }
 ---
 
 Ista lección aplega as formulas pa demandar en a mesa: estructurar *lehen/bigarren/postrea*, dicir "pa mí" y amostrar preferencias.
@@ -131,10 +119,10 @@ Eixemplo completo:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Nota cultural:** en restaurants chicoz ye muito frequent que un comensal demande pa tot o grupo (*Niretzat legatza eta beretzat haragia* — pa mí merluza y pa él/ella carne). Por ixo *niretzat / zuretzat / beretzat* son palabras de muito proveito dende o primer día.

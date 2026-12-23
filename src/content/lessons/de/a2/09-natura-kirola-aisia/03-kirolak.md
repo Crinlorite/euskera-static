@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (baskisches Pelota) wird im *frontoia* gespielt. Die anderen sind: Schwimmen, Radsport und Rudern.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Ich trainiere zweimal pro Woche = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = trainieren (auch *entrenatu*). *Astean bitan* = zweimal pro Woche.'
+  prompt: "Ich trainiere zweimal pro Woche = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = trainieren; es steht mit NOR: entrenatzen naiz. *Astean bitan* = zweimal pro Woche."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Ich kann ziemlich gut schwimmen = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = schwimmen; mit *jakin*: igeri dakit (ich kann schwimmen). Wie *hitz egiten dakit* — Fähigkeiten mit JAKIN.'
+  prompt: "Ich kann ziemlich gut schwimmen = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = schwimmen; mit *jakin*: igeri dakit (ich kann schwimmen); auch *igerian dakit*. Wie *hitz egiten dakit* — Fähigkeiten mit JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Zweite Station dieser Lektion: **der Sport** – zum Mitmachen und zum Zuschauen
 |---|---|
 | *pilota* | das baskische Pelota, im *frontoia* |
 | *arrauna* | das Rudern — die *traineras* und die Flagge von La Concha |
-| *herri kirolak* | ländlicher Sport: *aizkora* (Axt), *harri-jasotzea* (Stein), *soka-tira* |
+| *herri kirolak* | ländlicher Sport: *aizkora* (Axt), *harri-jasotzea* (Stein), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Am Samstag ist ein Pelota-Spiel im *frontón* des Dorfes.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — Im September schauen wir uns die Regatten an: um die *trainera* unseres Dorfes anzufeuern!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Im September schauen wir uns die Regatten an: um die *trainera* unseres Dorfes anzufeuern!
 
 ## Üben: die Verben
 

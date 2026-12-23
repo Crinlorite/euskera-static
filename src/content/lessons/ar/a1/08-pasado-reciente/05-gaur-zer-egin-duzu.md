@@ -36,11 +36,9 @@ exercises:
   explanation: 'في اللغة الباسكية، يأخذ فاعل الأفعال المتعدية علامة NORK (-k): Mikel**ek** قرأ الجريدة.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'أفطرت خبزًا محمصًا وقهوة = *Tostadak eta kafea* ___ ___ (املأ الفراغ: اسم المفعول + الفعل المساعد لضمير "أنا").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'للتعبير عن "تناول/أكل عدة أشياء"، نستخدم *ditut* (الفعل المساعد للجمع من *ukan*): *hartu/jan ditut*.'
+  prompt: "أفطرت خبزًا محمصًا وقهوة = *Tostadak eta kafea* ___ ___ (املأ الفراغ: اسم المفعول + الفعل المساعد لضمير \"أنا\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "للتعبير عن \"تناول/أكل عدة أشياء\"، نستخدم *ditut* (الفعل المساعد للجمع من *ukan*): *hartu/jan ditut*. وتصلح أيضًا *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'ذهبت إلى معهد اللغة الباسكية سيرًا على الأقدام = *Euskaltegira oinez* ___ ___ (املأ الفراغ: اسم المفعول + الفعل المساعد).'
@@ -122,9 +120,9 @@ exercises:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* فعل لازم، يأتي مع *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* فعل متعدٍ: الفاعل يأخذ -k، والفعل المساعد هو *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | إذا كنت تريد الماضي القريب، فاستخدمه بدون *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (الماضي التام) | مع *atzo* والفترات الزمنية المنتهية الأخرى، يُستخدم الماضي التام؛ الماضي القريب يُستخدم لليوم. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (الماضي التام) | مع *atzo* والفترات الزمنية المنتهية الأخرى، يُستخدم في Hegoalde الماضي التام؛ الماضي القريب يُستخدم لليوم. |
 
-> **ملاحظة:** للأحداث التي وقعت بالأمس، يُستخدم الماضي التام (*joan nintzen*, *jan nuen*)، وهو خاص بالمستوى A2. في المستوى A1، ركز على حكاية ما حدث **اليوم** باستخدام الماضي القريب؛ إذا قلت *atzo joan naiz* في أي وقت، فسيفهمونك، لكن الصيغة القياسية هي *atzo joan nintzen*.
+> **ملاحظة:** للأحداث التي وقعت بالأمس، يُستخدم الماضي التام (*joan nintzen*، *jan nuen*)، وهو خاص بالمستوى A2. في المستوى A1، ركز على حكاية ما حدث **اليوم** باستخدام الماضي القريب؛ إذا قلت *atzo joan naiz* في أي وقت، فسيفهمونك (وفي Iparralde يُقال هكذا)، لكن في Hegoalde المعتاد هو *atzo joan nintzen*.
 
 ## الدمج مع صيغة الاعتياد
 

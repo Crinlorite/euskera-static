@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = a entrada (tamén "a entrada" física dun sitio). Kontzertu**rako** = para o concerto (destinativo).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: A que hora empeza a función? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (empezar) en presente habitual: hasten da. *Emanaldia* = a función/o pase.'
+  prompt: "A que hora empeza a función? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (empezar) en presente habitual: hasten da. *Emanaldia* = a función/o pase."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

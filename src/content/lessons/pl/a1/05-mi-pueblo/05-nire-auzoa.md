@@ -114,7 +114,7 @@ Typowy opis okolicy lub miejscowości ma następującą kolejność:
 1. **Jaki jest** dany obszar (wielkość, charakter): *Nire auzoa txikia eta polita da.*
 2. **Co się tam znajduje**, a czego nie ma: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Gdzie znajduje się** każda ważna rzecz: *Liburutegia plazaren ondoan dago.*
-4. **Gdzie mieszkasz** i z kim: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Gdzie mieszkasz** i obok kogo: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Słownictwo do opisu
 
@@ -147,7 +147,7 @@ Swobodne tłumaczenie:
 
 | Pytanie | Rodzaj odpowiedzi |
 |---|---|
-| ***Non bizi zara?*** | Miejsce + miejscownik: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Miejsce + miejscownik: *X-(e)n bizi naiz* (nazwy miejsc: *Bilbon*) albo *X-(e)an bizi naiz* (rzeczowniki pospolite: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Przymiotniki: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Istnienie: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Tak/nie: *Bai, badago / Ez, ez dago tabernarik.* |

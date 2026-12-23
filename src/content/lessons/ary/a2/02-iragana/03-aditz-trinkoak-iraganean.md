@@ -97,13 +97,13 @@ exercises:
 | *eduki* (عندو) | daukat | **neukan** | **zeukan** |
 | *jakin* (عرف) | dakit | **nekien** | **zekien** |
 
-> شنو اللي مشترك بيناتهم: كيبداو بـ **n-** (أنا) ولا **z-** (الشخص الثالث، نتا بالاحترام ولا نتوما) وكيساليو بـ **-en**. هادا هو النموذج العام ديال الماضي التركيبي.
+> شنو اللي مشترك بيناتهم: كيبداو بـ **n-** (أنا) ولا **z-** (الشخص الثالث، نتا بالاحترام ولا نتوما) وكيساليو بـ **-n**، علامة الماضي: غالبا **-en** (*nentorren, nengoen, nekien*) و**-an** ملي الجدر كيسالي بـ *-a* (*nindoan, neukan*). هادا هو النموذج العام ديال الماضي التركيبي.
 
-## *Joan* (مشى) — الماضي كامل
+## *Joan* (مشى)
 
 | الضمير | الصيغة | الدارجة |
 |---|---|---|
-| ni | **nindoan** | كنت كنمشي / كنت ماشي |
+| ni | **nindoan** | كنت كنمشي |
 | zu | **zindoazen** | كنتي كتمشي |
 | hura | **zihoan** | كان كيمشي |
 | gu | **gindoazen** | كنا كنمشيو |
@@ -159,6 +159,6 @@ exercises:
 
 ## نص صغير
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **ملاحظة تعليمية:** ماشي ضروري تتقن كاع الصيغ التركيبية فالمستوى A2. المهم هو **تعرفهم** ملي يبانو، وتستعمل على الأقل *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. الباقي غادي يثبت عندك بالقراية.

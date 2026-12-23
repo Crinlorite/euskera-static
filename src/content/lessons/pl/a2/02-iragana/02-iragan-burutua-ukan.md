@@ -39,10 +39,9 @@ exercises:
   explanation: 'Ponieważ dopełnienie jest w liczbie mnogiej (*sarrerak*), czasownik posiłkowy jest w liczbie mnogiej: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander miał czerwony samochód = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* w syntetycznym czasie przeszłym, 3. osoba liczby pojedynczej = *zeukan*.'
+  prompt: "Lander miał czerwony samochód = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* w syntetycznym czasie przeszłym, 3. osoba liczby pojedynczej = *zeukan*. Poprawne jest też *zuen* (od *ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Ta lekcja rozszerza czas przeszły o czasowniki **NOR-NORK** (przechodnie: ja go
 | zuek | **zenuten** | wy go |
 | haiek | **zuten** | oni/one go |
 
-> Formy **zawsze** kończą się na **-n**, a pierwsza litera jest znacznikiem osoby: **n-** (ja), **z-** (ty/wy/oni/one), **g-** (my).
+> Formy **zawsze** kończą się na **-n**, a pierwsza litera jest znacznikiem osoby: **n-** (ja), **z-** (ty, on/ona, wy, oni/one), **g-** (my).
 
 ## Dopełnienie w liczbie mnogiej — *nituen*
 
@@ -142,10 +141,10 @@ Dwa bardzo częste czasowniki zachowują formę **syntetyczną** w czasie przesz
 
 | Zaimek | Forma | Polski |
 |---|---|---|
-| ni | **neukan** | ja miałem/am |
-| zu | **zeneukan** | ty miałeś/aś |
-| hura | **zeukan** | on/ona miał/a |
-| gu | **geneukan** | mieliśmy/miałyśmy |
+| nik | **neukan** | ja miałem/am |
+| zuk | **zeneukan** | ty miałeś/aś |
+| hark | **zeukan** | on/ona miał/a |
+| guk | **geneukan** | mieliśmy/miałyśmy |
 | zuek | **zeneukaten** | mieliście/miałyście |
 | haiek | **zeukaten** | mieli/miały |
 
@@ -153,10 +152,10 @@ Dwa bardzo częste czasowniki zachowują formę **syntetyczną** w czasie przesz
 
 | Zaimek | Forma | Polski |
 |---|---|---|
-| ni | **nekien** | ja wiedziałem/am |
-| zu | **zenekien** | ty wiedziałeś/aś |
-| hura | **zekien** | on/ona wiedział/a |
-| gu | **genekien** | wiedzieliśmy/wiedziałyśmy |
+| nik | **nekien** | ja wiedziałem/am |
+| zuk | **zenekien** | ty wiedziałeś/aś |
+| hark | **zekien** | on/ona wiedział/a |
+| guk | **genekien** | wiedzieliśmy/wiedziałyśmy |
 | zuek | **zenekiten** | wiedzieliście/wiedziałyście |
 | haiek | **zekiten** | wiedzieli/wiedziały |
 
@@ -182,7 +181,7 @@ Dwa bardzo częste czasowniki zachowują formę **syntetyczną** w czasie przesz
 >
 > *Ez genituen sarrerak erosi.* — Nie kupiliśmy biletów.
 
-> Gdy dopełnienie jest w formie przeczącej, często występuje w partitiwie: *filmik, ezer, txikirik*. To ten sam *-rik*, który poznałeś/aś na poziomie A1.
+> Gdy dopełnienie zdania przeczącego jest nieokreślone, często występuje w partitiwie (**-ik** po spółgłosce, **-rik** po samogłosce): *filmik*, *ogirik*. *Ezer* („nic”) nie dostaje przyrostka: to osobny zaimek przeczeń i pytań. To ten sam partytyw, który poznałeś/aś na poziomie A1.
 
 ## Mini-opowiadanie
 

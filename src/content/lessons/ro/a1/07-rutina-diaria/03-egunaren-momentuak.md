@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = dimineață; cu locativul "-ean": "dimineața".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Vrei să spui „la ora opt dimineața”. Cum o spui?
+  prompt: "Vrei să spui „ora opt dimineața”. Cum o spui?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'Pentru a preciza dimineața/după-amiaza, se pune în față partea zilei cu sufixul „-(e)ko”: *goizeko zortziak* (ora opt dimineața).'
+  explanation: "Pentru a preciza dimineața/după-amiaza, se pune în față partea zilei cu sufixul „-(e)ko”: *goizeko zortziak* (ora opt dimineața)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: După-amiaza = ___ (completează cuvântul întreg).

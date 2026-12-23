@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = biletul (și "intrarea" fizică într-un loc). Kontzertu**rako** = pentru concert (destinativ).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: La ce oră începe reprezentația? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (a începe) la prezentul obișnuit: hasten da. *Emanaldia* = reprezentația/spectacolul.'
+  prompt: "La ce oră începe reprezentația? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (a începe) la prezentul obișnuit: hasten da. *Emanaldia* = reprezentația/spectacolul."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

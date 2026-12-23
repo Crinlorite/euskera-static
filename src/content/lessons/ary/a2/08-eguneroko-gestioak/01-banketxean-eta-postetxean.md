@@ -122,14 +122,14 @@ exercises:
 | الكولي | *paketea* |
 | التنبر | *zigilua* |
 | صيفط / توصل ب | *bidali / jaso* |
-| مضمون (ريكوموندي) | *ziurtagiriarekin* |
+| مضمون (ريكوموندي) | *ziurtatua* |
 | صندوق البريد | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — بغيت نصيفط هاد الكولي لبامبلونا. بشحال؟
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — عادي ولا مضمون؟
+> *— **Arrunta ala ziurtatua**?* — عادي ولا مضمون؟
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — مزيان. سني هنا عافاك.
 

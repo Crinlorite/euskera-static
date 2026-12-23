@@ -39,10 +39,9 @@ exercises:
   explanation: 'Since the object is plural (sarrerak), the auxiliary must be plural: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander had a red car = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* in the synthetic past, 3rd person singular = *zeukan*.'
+  prompt: "Lander had a red car = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* in the synthetic past, 3rd person singular = *zeukan*. *zuen* (from *ukan*) is also correct."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ This lesson extends the past tense to **NOR-NORK** verbs (transitive: I it, you 
 | zuek | **zenuten** | you (pl.) it |
 | haiek | **zuten** | they it |
 
-> The forms **always** end in **-n**, and the first letter is the person marker: **n-** (I), **z-** (you/you pl./they), **g-** (we).
+> The forms **always** end in **-n**, and the first letter is the person marker: **n-** (I), **z-** (you, he/she, you pl., they), **g-** (we).
 
 ## Plural object — *nituen*
 
@@ -142,10 +141,10 @@ Two very common verbs keep their **synthetic** form in the past, just like in th
 
 | Pronoun | Form | English |
 |---|---|---|
-| ni | **neukan** | I had |
-| zu | **zeneukan** | you had |
-| hura | **zeukan** | he/she had |
-| gu | **geneukan** | we had |
+| nik | **neukan** | I had |
+| zuk | **zeneukan** | you had |
+| hark | **zeukan** | he/she had |
+| guk | **geneukan** | we had |
 | zuek | **zeneukaten** | you (pl.) had |
 | haiek | **zeukaten** | they had |
 
@@ -153,10 +152,10 @@ Two very common verbs keep their **synthetic** form in the past, just like in th
 
 | Pronoun | Form | English |
 |---|---|---|
-| ni | **nekien** | I knew |
-| zu | **zenekien** | you knew |
-| hura | **zekien** | he/she knew |
-| gu | **genekien** | we knew |
+| nik | **nekien** | I knew |
+| zuk | **zenekien** | you knew |
+| hark | **zekien** | he/she knew |
+| guk | **genekien** | we knew |
 | zuek | **zenekiten** | you (pl.) knew |
 | haiek | **zekiten** | they knew |
 
@@ -182,7 +181,7 @@ Two very common verbs keep their **synthetic** form in the past, just like in th
 >
 > *Ez genituen sarrerak erosi.* — We didn't buy the tickets.
 
-> When the object is negated, it often appears in the partitive case: *filmik, ezer, txikirik*. It's the same *-rik* you saw in A1.
+> When the object of a negative sentence is indefinite, it often appears in the partitive (**-ik** after a consonant, **-rik** after a vowel): *filmik*, *ogirik*. *Ezer* ("nothing") takes no suffix: it is a pronoun of its own for negatives and questions. It's the same partitive you saw in A1.
 
 ## Mini-narrative
 

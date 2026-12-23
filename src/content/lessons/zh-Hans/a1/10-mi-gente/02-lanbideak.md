@@ -48,10 +48,9 @@ exercises:
   explanation: “Mekanikaria”是机械师，通常在修车厂和汽车打交道。
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: 我是学生 = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: “Ikaslea” = 学生。请记住：在巴斯克语中，“我是X”说成“Ni X-a naiz”，即名词 + 冠词“-a”。
+  prompt: "我是学生 = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "“Ikaslea” = 学生。请记住：在巴斯克语中，“我是X”说成“Ni X-a naiz”，即名词 + 冠词“-a”。"
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ exercises:
 
 - **`-ari` / `-lari`** → “从事……的人”：*kazetari*、*dantzari*、*mekanikari*、*sukaldari*。
 - **`-le`** → “做……的人”：*irakasle*、*idazle*、*ikasle*、*arrantzale*。
-- **`-zain` / `-zai`** → “……的守护者”：*erizain*（病人的看护者 = 护士），*atezaina*（门卫）。
+- **`-zain`** → “……的守护者”：*erizain*（病人的看护者 = 护士），*atezaina*（门卫）。
 - **`-tzaile`** → 派生形式：*saltzailea*（销售员），*suhiltzailea*（消防员）。
 
 能够识别这些后缀可以帮助你在没有字典的情况下**猜测**新职业的含义。

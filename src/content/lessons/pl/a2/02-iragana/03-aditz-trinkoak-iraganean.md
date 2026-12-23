@@ -97,9 +97,9 @@ Dla sześciu kluczowych czasowników syntetycznych, czas przeszły w 1. i 3. oso
 | *eduki* (mieć) | daukat | **neukan** | **zeukan** |
 | *jakin* (wiedzieć) | dakit | **nekien** | **zekien** |
 
-> Co mają ze sobą wspólnego: zaczynają się na **n-** (ja) lub **z-** (3. osoba, pan/pani lub wy) i kończą na **-en**. To ogólny wzorzec dla czasu przeszłego syntetycznego.
+> Co mają ze sobą wspólnego: zaczynają się na **n-** (ja) lub **z-** (3. osoba, pan/pani lub wy) i kończą na **-n**, znacznik czasu przeszłego: prawie zawsze **-en** (*nentorren, nengoen, nekien*) i **-an**, gdy rdzeń kończy się na *-a* (*nindoan, neukan*). To ogólny wzorzec dla czasu przeszłego syntetycznego.
 
-## *Joan* (iść) — pełna odmiana w czasie przeszłym
+## *Joan* (iść)
 
 | Zaimek | Forma | Polski |
 |---|---|---|
@@ -159,6 +159,6 @@ Inne czasowniki syntetyczne NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) pojaw
 
 ## Minitekst
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Wskazówka dydaktyczna:** na poziomie A2 nie trzeba opanowywać wszystkich form syntetycznych. Ważne jest, aby je **rozpoznawać**, gdy się pojawią, i umieć używać przynajmniej form *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Reszta utrwali się podczas czytania.

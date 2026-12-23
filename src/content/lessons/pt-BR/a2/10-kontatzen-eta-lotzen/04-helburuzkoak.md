@@ -32,14 +32,14 @@ exercises:
   explanation: 'Movimento + **-tzera**: ikastera etorri naiz (vim PARA aprender), bazkaltzera noa (vou comer).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"Vim te ajudar" = …'
+  prompt: "\"Vim te ajudar\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (movimento) + laguntz**era** = vim para ajudar (você). As outras: "é para te ajudar", "te ajudei" e "você está me ajudando".'
+  explanation: "Etorri (movimento) + laguntz**era** = vim para ajudar (você). As outras: \"é para te ajudar\", \"te ajudei\" e \"você está me ajudando\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Preciso de óculos para ler = betaurrekoak behar ditut ___.

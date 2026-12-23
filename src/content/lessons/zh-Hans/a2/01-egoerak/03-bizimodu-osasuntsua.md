@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: '"Birziklatu behar dugu" 是什么意思？'
+  prompt: "\"Birziklatu behar dugu\" 是什么意思？"
   options:
-  - 必须回收
-  - 必须做饭
-  - 必须跑步
-  - 必须休息
+    - "我们必须回收"
+    - "我们必须做饭"
+    - "我们必须跑步"
+    - "我们必须休息"
   answer: 0
-  explanation: '*Birziklatu* = 回收。*Behar dugu* = 我们必须。'
+  explanation: "*Birziklatu* = 回收。*Behar dugu* = 我们必须。"
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" 的意思是…'

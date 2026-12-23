@@ -27,14 +27,14 @@ exercises:
     es: sacar la basura
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: ¿Cómo se diz «fregar los platos»?
+  prompt: "¿Cómo se diz «fregar los platos»?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: «Ontziak garbitu» (lliteralmente «llimpiar los platos») = fregar. Tamién se diz «harrikoa egin».
+  explanation: "«Ontziak garbitu» (lliteralmente «llimpiar los platos») = fregar. Tamién se diz «harrikoa egin»."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: «Ohea jantzi» ye...
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: les xeres doméstiques
-  - eu: garbitu
-    es: llimpiar
-  - eu: prestatu
-    es: preparar
-  - eu: jaso
-    es: recoyer
-  - eu: lisatu
-    es: planchar
-  - eu: ohea jantzi
-    es: facer la cama
-  - eu: ontziak garbitu
-    es: fregar los platos
-  - eu: harrikoa egin
-    es: fregar (espresión)
-  - eu: arropa lisatu
-    es: planchar la ropa
-  - eu: arropa zabaldu
-    es: tender la ropa
-  - eu: zaborra atera
-    es: sacar la basura
-  - eu: erosketak egin
-    es: facer la compra
-  - eu: xurgagailua pasa
-    es: pasar l'aspiradora
-  - eu: bazkaria prestatu
-    es: preparar la comida
-  - eu: txakurra paseatu
-    es: pasiar al perru
-  - eu: Nork egiten du?
-    es: ¿Quién lo fai?
-  - eu: egunero
-    es: tolos díes
-  - eu: astean behin
-    es: una vez per selmana
+    - { eu: "etxeko lanak", es: "les xeres doméstiques" }
+    - { eu: "garbitu", es: "llimpiar" }
+    - { eu: "prestatu", es: "preparar" }
+    - { eu: "jaso", es: "recoyer" }
+    - { eu: "lisatu", es: "planchar" }
+    - { eu: "ohea jantzi", es: "facer la cama" }
+    - { eu: "ontziak garbitu", es: "fregar los platos" }
+    - { eu: "harrikoa egin", es: "fregar (espresión)" }
+    - { eu: "arropa lisatu", es: "planchar la ropa" }
+    - { eu: "arropa zabaldu", es: "tender la ropa" }
+    - { eu: "zaborra atera", es: "sacar la basura" }
+    - { eu: "erosketak egin", es: "facer la compra" }
+    - { eu: "xurgagailua pasatu", es: "pasar l'aspiradora" }
+    - { eu: "bazkaria prestatu", es: "preparar la comida" }
+    - { eu: "txakurra paseatu", es: "pasiar al perru" }
+    - { eu: "Nork egiten du?", es: "¿Quién lo fai?" }
+    - { eu: "egunero", es: "tolos díes" }
+    - { eu: "astean behin", es: "una vez per selmana" }
 ---
 
 Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (xeres de casa). N'euskera, los verbos suelen dase en forma de **participiu** (`-tu`, `-i`, `-n`), que ye la forma «de diccionariu»: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (
 |---|---|
 | Facer la cama | *ohea jantzi* |
 | Fregar los platos | *ontziak garbitu* / *harrikoa egin* |
-| Pasar l'aspiradora | *xurgagailua pasa* |
+| Pasar l'aspiradora | *xurgagailua pasatu* |
 | Tender la ropa | *arropa zabaldu* |
 | Planchar la ropa | *arropa lisatu* |
 | Llimpiar el bañu | *komuna garbitu* |
@@ -125,7 +107,7 @@ Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (
 
 ## De la forma de diccionariu al presente habitual
 
-Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cambia a la forma con `-tzen` + l'auxiliar **dut/duzu/du…** (que yá conoces de *ukan*):
+Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cambia a la forma con `-tzen` o `-ten` (la que viste na unidá 7) + l'auxiliar **dut/duzu/du…** (que yá conoces de *ukan*):
 
 | Persona | Exemplu | Asturianu |
 |---|---|---|
@@ -134,7 +116,7 @@ Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cam
 | Berak | *Aitak bazkaria **prestatzen du**.* | Mio pá prepara la comida. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nós facemos la compra. |
 
-> Nesta lleición nun fai falta dominar la conxugación. Quédate col patrón **`-tzen` + dut/du** pa falar de la rutina.
+> Nesta lleición nun fai falta dominar la conxugación. Quédate col patrón **`-t(z)en` + dut/du** pa falar de la rutina.
 
 ## Frecuencia
 

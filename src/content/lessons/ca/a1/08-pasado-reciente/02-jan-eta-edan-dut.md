@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (llegir) + "dut" (jo + objecte) = "he llegit". Sense el -tzen marca el passat recent.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Com diries "En Mikel ha esmorzat a casa"?
+  prompt: "Com diries \"En Mikel ha esmorzat a casa\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* és transitiu (porta un objecte implícit: l''esmorzar). El subjecte va amb NORK (-k): *Mikelek*; l''auxiliar és *du*.'
+  explanation: "A Hegoalde *gosaldu* és transitiu (porta un objecte implícit: l'esmorzar). El subjecte va amb NORK (-k): *Mikelek*; l'auxiliar és *du*. A Iparralde va amb *da* i sense -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Hem comprat pa = Ogia erosi ___.

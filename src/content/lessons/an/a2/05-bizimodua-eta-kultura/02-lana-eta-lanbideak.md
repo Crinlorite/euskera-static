@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: o treballo
-  - eu: lanbidea
-    es: o treballo / profesión
-  - eu: soldata / lansaria
-    es: sueldo
-  - eu: lanaldia
-    es: chornada laboral
-  - eu: lanaldi osokoa
-    es: chornada completa
-  - eu: lanaldi erdikoa
-    es: meya chornada
-  - eu: lankidea
-    es: companyer/a de treballo
-  - eu: nagusia
-    es: o chefe / a chefa
-  - eu: langilea
-    es: treballador/a
-  - eu: enpresa
-    es: empresa
-  - eu: kontratua
-    es: contracto
-  - eu: oporrak
-    es: vacanzas
-  - eu: lan-elkarrizketa
-    es: entrevista de treballo
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: experiencia
-  - eu: lanpostua
-    es: puesto de treballo
-  - eu: lanbide elkargoa
-    es: colechio profesional
+    - { eu: "lana", es: "o treballo" }
+    - { eu: "lanbidea", es: "o treballo / profesión" }
+    - { eu: "soldata / lansaria", es: "sueldo" }
+    - { eu: "lanaldia", es: "chornada laboral" }
+    - { eu: "lanaldi osoa", es: "chornada completa" }
+    - { eu: "lanaldi erdia", es: "meya chornada" }
+    - { eu: "lankidea", es: "companyer/a de treballo" }
+    - { eu: "nagusia", es: "o chefe / a chefa" }
+    - { eu: "langilea", es: "treballador/a" }
+    - { eu: "enpresa", es: "empresa" }
+    - { eu: "kontratua", es: "contracto" }
+    - { eu: "oporrak", es: "vacanzas" }
+    - { eu: "lan-elkarrizketa", es: "entrevista de treballo" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "experiencia" }
+    - { eu: "lanpostua", es: "puesto de treballo" }
+    - { eu: "lanbide elkargoa", es: "colechio profesional" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1 cubriba as clasicas (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 adhibe
 | Vendedor/a | *saltzailea* |
 | Paleta | *igeltseroa* |
 | Fontanero/a | *iturgina* |
-| Electricista | *elektrizista* |
+| Electricista | *elektrikaria* |
 
 > **Truco:** muitas profesions rematan en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixos productivos.
 

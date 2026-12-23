@@ -36,11 +36,9 @@ exercises:
   explanation: 'In Basque, the subject of transitive verbs takes the NORK marker (-k): *Mikel**ek*** has read the newspaper.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'I had toast and coffee for breakfast = *Tostadak eta kafea* ___ ___ (fill in: participle + auxiliary for ''I'').'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'For ''to have/eat several things'', *ditut* is used (plural auxiliary of *ukan*): *hartu/jan ditut*.'
+  prompt: "I had toast and coffee for breakfast = *Tostadak eta kafea* ___ ___ (fill in: participle + auxiliary for 'I')."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "For 'to have/eat several things', *ditut* is used (plural auxiliary of *ukan*): *hartu/jan ditut*. *gosaldu ditut* also works."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'I walked to the euskaltegi = *Euskaltegira oinez* ___ ___ (fill in: participle + auxiliary).'
@@ -122,9 +120,9 @@ Follow the same template but with your real information. Check these two things 
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* is intransitive, it goes with *izan* (*naiz*). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* is transitive: subject with -k, auxiliary *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | If you want the recent past, don't use *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (simple past) | With *atzo* and other completed time periods, the simple past is used; the recent past is for today. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (simple past) | With *atzo* and other completed time periods, Hegoalde uses the simple past; the recent past is for today. |
 
-> **Note:** for yesterday's actions, the simple past is used (*joan nintzen*, *jan nuen*), which is typical of the A2 level. At A1, focus on talking about **today** with the recent past; if you ever say *atzo joan naiz* you will be understood, but the standard is *atzo joan nintzen*.
+> **Note:** for yesterday's actions, the simple past is used (*joan nintzen*, *jan nuen*), which is typical of the A2 level. At A1, focus on talking about **today** with the recent past; if you ever say *atzo joan naiz* you will be understood (that's how it's said in Iparralde), but in Hegoalde the usual form is *atzo joan nintzen*.
 
 ## Combining it with the habitual
 

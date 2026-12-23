@@ -22,14 +22,14 @@ exercises:
   explanation: 'Er *-egi* dera unitat 04 (gehiegi/gutxiegi) aplicat ara talha: handi**egi**a = tròp gran; txiki**egi**a = tròp petita.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Vòs tornar quauquarren e recuperar es sòs. Dides…
+  prompt: "Vòs tornar quauquarren e recuperar es sòs. Dides…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = tornar es sòs. *Itzuli* ei eth vèrb estela dera leccion: tornar (devolver) E tornar (volver).'
+  explanation: "*Dirua itzuliko didazue?* = me tornatz es sòs? *Itzuli* ei eth vèrb estela dera leccion: tornar (devolver) E tornar (volver). Atencion: *Dirua itzuli nahi nuke* serie \"(jo) volerí tornar es sòs\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Entà escambiar o tornar quauquarren, quasi tostemp te demanaràn…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = eth tiquet/reçut. Sense tiquet non i a paradís (ne devolucion).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = emprovar(-se). Damb ahalera: probatu **ditzaket** (plurau: es pèces de ròba "praka" van en plurau, coma en aranés).'
+  prompt: "Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = emprovar(-se). Damb ahalera: probatu **ditzaket** o, damb era arraïc, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Me va petit; lo vòli escambiar = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: emprovar(-se)
-  - eu: probalekua
-    es: er emprovador
-  - eu: neurria / talla
-    es: era talha
-  - eu: ondo geratzen zait
-    es: me va ben
-  - eu: txikiegia
-    es: tròp petit
-  - eu: handiegia
-    es: tròp gran
-  - eu: aldatu
-    es: escambiar
-  - eu: itzuli
-    es: tornar
-  - eu: dirua itzuli
-    es: tornar es sòs
-  - eu: tiketa
-    es: eth tiquet
-  - eu: merkealdiak
-    es: es rebaishes
-  - eu: deskontua
-    es: eth descompte
-  - eu: beste kolore batean
-    es: en un aute color
-  - eu: akats bat dauka
-    es: a un defècte
+    - { eu: "probatu", es: "emprovar(-se)" }
+    - { eu: "probagela", es: "er emprovador" }
+    - { eu: "neurria / talla", es: "era talha" }
+    - { eu: "ondo geratzen zait", es: "me va ben" }
+    - { eu: "txikiegia", es: "tròp petit" }
+    - { eu: "handiegia", es: "tròp gran" }
+    - { eu: "aldatu", es: "escambiar" }
+    - { eu: "itzuli", es: "tornar" }
+    - { eu: "dirua itzuli", es: "tornar es sòs" }
+    - { eu: "tiketa", es: "eth tiquet" }
+    - { eu: "merkealdiak", es: "es rebaishes" }
+    - { eu: "deskontua", es: "eth descompte" }
+    - { eu: "beste kolore batean", es: "en un aute color" }
+    - { eu: "akats bat dauka", es: "a un defècte" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 | Aranés | Basc |
 |---|---|
 | Me'l pòdi emprovar? | *Probatu dezaket?* |
-| Er emprovador | *probalekua* |
+| Er emprovador | *probagela* |
 | Era talha | *neurria / talla* |
 | Quina talha hès servir? | *Zein neurri erabiltzen duzu?* |
 | Me va ben / mau | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Fixa-te en NOR-NORI-NORK encadenat: *itzuliko didazue* (me'l tornaratz), *itzuli
 
 ## Rebaishes e prètzi (repas damb shispa)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — I a rebaishes: tot ath 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — I a rebaishes: tot ath 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Damb eth descompte, sonque 19,95 €.
 >

@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = mañá; co locativo "-ean": "pola mañá".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Queres dicir "ás oito da mañá". Como o dis?
+  prompt: "Queres dicir \"as oito da mañá\". Como o dis?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'Para precisar mañá/tarde anteponse a parte do día co sufixo "-(e)ko": *goizeko zortziak* (as oito da mañá).'
+  explanation: "Para precisar mañá/tarde anteponse a parte do día co sufixo \"-(e)ko\": *goizeko zortziak* (as oito da mañá)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Pola tarde = ___ (enche a palabra completa).

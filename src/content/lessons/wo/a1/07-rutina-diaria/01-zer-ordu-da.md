@@ -114,7 +114,7 @@ Ngir laaj waxtu, dees na jëfandikoo **Zer ordu da?** ("ban waxtu la?").
 
 ## Sufiks (suffixe) bi `-ak`
 
-Fan la **-ak** bu muj bi jóge? Plireer bu euskera la (gis nga ko ci *gurasoak*, *aiton-amonak*). Fii itam: *bost* (juróom) → *bostak* ("juróom yi") + *dira* ("lañu").
+Fan la **-ak** bu muj bi jóge? Plireer bu euskera la (gis nga ko ci *gurasoak*, *aitona-amonak*). Fii itam: *bost* (juróom) → *bostak* ("juróom yi") + *dira* ("lañu").
 
 > **Kàddu:** nit ñu bare dañuy waxtu ci montar bu 12 waxtu, ni ci wolof. Ngir ràññale suba ak ngoon, yokk *goizeko* (bu suba) walla *arratsaldeko* (bu ngoon) ci kanam: *goizeko zortziak* (juróom-ñett ci suba). Dinañu ko gis ci njàng 3.
 

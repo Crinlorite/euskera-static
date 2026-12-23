@@ -49,10 +49,9 @@ exercises:
   explanation: 'Era prevision utilize *egin* en futur: euria/elurra **egingo du**. Fixa-t''i: eth temps "hè" ploja en basc.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Hè fòrça heired = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Es fenomèns damb *egin* en present abituau: hotz/bero handia **egiten du** (hè fòrça heired/calor).'
+  prompt: "Hè fòrça heired = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Es fenomèns damb *egin* en present abituau: hotz/bero handia **egiten du** (hè fòrça heired/calor). Entà \"ara madeish\" tanben vau *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Autes pèces damb eth sòn pròpri vèrb:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: بالقطار
-  - eu: autobusez
-    es: بالحافلة
-  - eu: hegazkinez
-    es: بالطائرة
-  - eu: kotxez
-    es: بالسيارة
-  - eu: oinez
-    es: مشيًا
-  - eu: bizikletaz
-    es: بالدراجة
+    - { eu: "trenez", es: "بالقطار" }
+    - { eu: "autobusez", es: "بالحافلة" }
+    - { eu: "hegazkinez", es: "بالطائرة" }
+    - { eu: "autoz", es: "بالسيارة" }
+    - { eu: "oinez", es: "مشيًا" }
+    - { eu: "bizikletaz", es: "بالدراجة" }
 ---
 
 تبدأ وحدة السفر. المحطة الأولى: **وسائل النقل** والأفعال اللازمة لاستخدامها. باستخدام أداة الحالة *-z* التي تعرفها بالفعل من المستوى A1، فإن قول "بالقطار" أو "بالدراجة" هو مجرد لاحقة.
@@ -100,7 +94,7 @@ exercises:
 | الحافلة | *autobusa* | *autobusez* |
 | الطائرة | *hegazkina* | *hegazkinez* |
 | السفينة | *itsasontzia* | *itsasontziz* |
-| السيارة | *kotxea / autoa* | *kotxez / autoz* |
+| السيارة | *autoa* (coloquial: *kotxea*) | *autoz* |
 | الدراجة | *bizikleta* | *bizikletaz* |
 | سيراً على الأقدام | — | *oinez* |
 

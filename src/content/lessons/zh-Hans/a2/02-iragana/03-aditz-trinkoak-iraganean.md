@@ -97,9 +97,9 @@ exercises:
 | *eduki* (有) | daukat | **neukan** | **zeukan** |
 | *jakin* (知道) | dakit | **nekien** | **zekien** |
 
-> 它们的共同点是：以 **n-** (我) 或 **z-** (第三人称、第二人称敬称“您”或“你们”) 开头，并以 **-en** 结尾。这是合成动词过去时的一般规律。
+> 它们的共同点是：以 **n-** (我) 或 **z-** (第三人称、第二人称敬称“您”或“你们”) 开头，并以 **-n** 结尾，这是过去时的标记：几乎总是 **-en**（*nentorren, nengoen, nekien*），词根以 *-a* 结尾时则为 **-an**（*nindoan, neukan*）。这是合成动词过去时的一般规律。
 
-## *Joan* (去) — 完整过去时变位
+## *Joan* (去)
 
 | 代词 | 形式 | 中文 |
 |---|---|---|
@@ -159,6 +159,6 @@ exercises:
 
 ## 小短文
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **教学提示：**在 A2 水平，你不需要掌握所有的合成动词形式。重要的是在它们出现时能够**认出来**，并至少掌握 *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*。其余的形式会随着阅读逐渐掌握。

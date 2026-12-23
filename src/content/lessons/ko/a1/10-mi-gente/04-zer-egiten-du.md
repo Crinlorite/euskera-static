@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: '"병원에서 일한다"는 어떻게 말하나요?'
+  prompt: "\"병원에서 일한다\"는 어떻게 말하나요?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = 병원에서 (처소격 -ean), "lan egiten du" = 일한다 (3인칭).'
+  explanation: "\"Ospitalean\" = 병원에서 (ospitale + 처소격 -an), \"lan egiten du\" = 일한다 (3인칭)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: 팜플로나에 삽니다 = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = 산다 (직역: "살고 있다"). 1인칭이라면 "bizi naiz"가 됩니다.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — 어떤 직업이 가장 잘 어울리나요?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — 어떤 직업이 가장 잘 어울리나요?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: euskaltegi에서 일한다면, 교사(irakaslea)일 가능성이 가장 큽니다.
+  explanation: "euskaltegi에서 일한다면, 교사(irakaslea)일 가능성이 가장 큽니다."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: 40살이다 = Berrogei urte ___.
@@ -110,7 +110,7 @@ exercises:
 
 | 장소 | 문장 |
 |---|---|
-| ospitala (병원) | *ospitale**an** lan egiten du* |
+| ospitalea (병원) | *ospitale**an** lan egiten du* |
 | eskola (학교) | *eskola**n** lan egiten du* |
 | taberna (바) | *taberna**n** lan egiten du* |
 | bulegoa (사무실) | *bulego**an** lan egiten du* |

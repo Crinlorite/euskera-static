@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" înseamnă…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" înseamnă…"
   options:
-  - Am cumpărat un cadou de la un prieten
-  - Am cumpărat un cadou pentru un prieten
-  - Am cumpărat un cadou cu un prieten
-  - Am cumpărat un cadou din cauza unui prieten
+    - "Am cumpărat un cadou de la prieten"
+    - "Am cumpărat un cadou pentru prieten"
+    - "Am cumpărat un cadou cu prietenul"
+    - "Am cumpărat un cadou din cauza prietenului"
   answer: 1
-  explanation: 'Sufixul *-rentzat* este cazul destinativ: "pentru X". *Lagunarentzat* = pentru prieten.'
+  explanation: "Sufixul *-rentzat* este cazul destinativ: \"pentru X\". *Lagunarentzat* = pentru prieten."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Ce înseamnă "Bilboraino joan zen"?
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* indică o direcție aproximativă („spre”). *Mendirantz* = spre munte.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Din cauza prietenului = lagun___ .
-  answers:
-  - arengatik
-  explanation: Cazul motivativ NORENGATIK = -engatik. *Lagunarengatik* = din cauza prietenului.
+  prompt: "Din cauza prietenului = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Cazul motivativ NORENGATIK. La singular merge cu sau fără *-ren-*: *lagunarengatik* = *lagunagatik* = din cauza prietenului. La plural, *-engatik*: *lagunengatik* = din cauza prietenilor."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: pentru (destinatar, NORENTZAT)
-  - eu: -(r)aino
-    es: până la (NORAINO)
-  - eu: -(r)antz
-    es: spre (NORANTZ)
-  - eu: -engatik
-    es: din cauza (NORENGATIK)
-  - eu: -(e)ko
-    es: de (loc/timp, NONGO/NOIZKO)
-  - eu: niretzat
-    es: pentru mine
-  - eu: guretzat
-    es: pentru noi
-  - eu: mendira arte = mendiraino
-    es: până la munte
-  - eu: etxerantz
-    es: spre casă
-  - eu: zergatik
-    es: de ce? (motiv)
-  - eu: Bilboko
-    es: din Bilbao (atributiv)
-  - eu: gaurko
-    es: de azi
-  - eu: atzoko
-    es: de ieri
+    - { eu: "-(r)entzat", es: "pentru (destinatar, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "până la (NORAINO)" }
+    - { eu: "-(r)antz", es: "spre (NORANTZ)" }
+    - { eu: "-engatik", es: "din cauza (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "de (loc/timp, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "pentru mine" }
+    - { eu: "guretzat", es: "pentru noi" }
+    - { eu: "mendiraino", es: "până la munte" }
+    - { eu: "etxerantz", es: "spre casă" }
+    - { eu: "zergatik", es: "de ce? (motiv)" }
+    - { eu: "Bilboko", es: "din Bilbao (atributiv)" }
+    - { eu: "gaurko", es: "de azi" }
+    - { eu: "atzoko", es: "de ieri" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Această lecție integratoare recapitulează **patru declinări noi** pe care A2
 
 | Substantiv | Formă | Română |
 |---|---|---|
-| niretzat | *niretzat* | pentru mine |
-| zuretzat | *zuretzat* | pentru tine |
-| beretzat / harentzat | *beretzat* | pentru el/ea |
-| guretzat | *guretzat* | pentru noi |
-| zuentzat | *zuentzat* | pentru voi |
-| haientzat | *haientzat* | pentru ei/ele |
+| ni | *niretzat* | pentru mine |
+| zu | *zuretzat* | pentru tine |
+| bera / hura | *beretzat* / *harentzat* | pentru el/ea |
+| gu | *guretzat* | pentru noi |
+| zuek | *zuentzat* | pentru voi |
+| haiek | *haientzat* | pentru ei/ele |
 | Lander | *Landerrentzat* | pentru Lander |
 | mama | *amarentzat* | pentru mamă |
 | prietenii | *lagunentzat* | pentru prieteni |
@@ -142,7 +128,7 @@ Această lecție integratoare recapitulează **patru declinări noi** pe care A2
 | Spre munte | *mendi**rantz*** |
 | Spre casă | *etxe**rantz*** |
 | Spre sud | *hego**rantz*** |
-| Spre tine | *zu**rantz*** |
+| Spre tine | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — M-am îndreptat spre casă.
 >
@@ -156,9 +142,9 @@ Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un subs
 
 | Substantiv | Formă | Română |
 |---|---|---|
-| nigatik | *nigatik* | din cauza mea |
-| zugatik | *zugatik* | din cauza ta |
-| beragatik / harengatik | *beragatik* | din cauza lui/ei |
+| ni | *nigatik* | din cauza mea |
+| zu | *zugatik* | din cauza ta |
+| bera / hura | *beragatik* / *harengatik* | din cauza lui/ei |
 | Lander | *Landerrengatik* | din cauza lui Lander |
 | mama | *amarengatik* | din cauza mamei |
 | iubirea | *maitasunarengatik* | din cauza iubirii |
@@ -170,7 +156,7 @@ Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un subs
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — De ce ai făcut asta? — Pentru tine.
 
-> **Notă:** fă distincția între *-engatik* (cauză: „din cauza”) și *-rentzat* (destinatar: „pentru”). În română, „pentru” le poate acoperi pe amândouă („mulțumesc pentru…”), dar în bască sunt două terminații diferite.
+> **Notă:** fă distincția între *-engatik* (cauză: „din cauza”) și *-rentzat* (destinatar: „pentru”). *zuregatik egin dut* = am făcut-o **din cauza** ta; *zuretzat egin dut* = am făcut-o **pentru** tine.
 
 ## NONGO / NOIZKO — din ce loc / moment
 
@@ -184,7 +170,7 @@ Ai văzut deja *NON* (-an: în) la A1. **NONGO** și **NOIZKO** transformă un l
 | Examenul **de** mâine | *Bihar**ko** azterketa* |
 | Sărbătoarea **din** iulie | *Uztaileko jaia* |
 
-> Este cazul **NONGO/NOIZKO** (-ko / -tako după consoană): „de unde” / „de când” în sens atributiv.
+> Este cazul **NONGO/NOIZKO** (-ko după vocală: *Bilboko, etxeko*; -eko după consoană: *uztaileko*; cu adverbe, -ko sau -go: *gaurko, oraingo*): „de unde” / „de când” în sens atributiv.
 
 | Formă | Pentru ce |
 |---|---|
@@ -206,7 +192,7 @@ Ai văzut deja *NON* (-an: în) la A1. **NONGO** și **NOIZKO** transformă un l
 | NORANTZ | -rantz | spre unde? | *etxerantz* |
 | NORENGATIK | -engatik | din cauza cui/a ce? | *euriagatik* |
 | NONGO | -ko | de unde (atribut)? | *Donostiako* |
-| NOIZKO | -ko / -tako | de când? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | de când? | *gaurko, atzoko, oraingo* |
 
 ## Mini-text integrator
 
@@ -231,9 +217,9 @@ Acum stăpânești deja toate cazurile de bază:
 | NORAINO | până unde? | -raino | *etxeraino* |
 | NORANTZ | spre unde? | -rantz | *etxerantz* |
 | NORENGATIK | din cauza cui? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumental | -z | *etxez* |
+| ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitiv (negație) | -rik | *etxerik (ez dago)* |
 
-> **Provocare A2:** scrie o propoziție cu fiecare caz folosind substantivul *Garazi*. Vei vedea cum funcționează întregul mecanism al limbii basce pe o singură persoană.
+> **Provocare A2:** scrie o propoziție cu fiecare caz folosind substantivul *herri* (sat). Vei vedea cum funcționează întregul mecanism al limbii basce pe un singur cuvânt.
 
 > **Notă pedagogică:** aceste declinări sunt „poarta către B1”: dacă le stăpânești, poți deja construi propoziții bogate în informații (destinație, motiv, atribut, direcție). La B1 se aprofundează utilizările abstracte și se adaugă altele (instrumental cu valoare cauzală, partitiv extins).

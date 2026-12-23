@@ -67,15 +67,15 @@ Pedir en el bar es una de las cosas más útiles que vas a saber decir en eusker
 
 Eso te resuelve el 80% de las situaciones. Fíjate en dos cosas:
 
-1. El sustantivo pierde la `-a` final cuando va con **bat**: *kafea* → *kafe bat*.
+1. El sustantivo pierde la `-a` final cuando va con **bat**: *kafea* → *kafe bat*. Si la `-a` es parte de la palabra y no el artículo (*gazta*, *tortilla*), se queda: *gazta bat*, *tortilla bat*.
 2. **mesedez** se coloca al final, separado por una pausa.
 
 | Pides | En euskera |
 |---|---|
 | Un café | *Kafe bat, mesedez.* |
-| Una caña | *Zurito bat, mesedez.* |
+| Un zurito (media caña) | *Zurito bat, mesedez.* |
 | Un agua | *Ur bat, mesedez.* |
-| Un vino tinto | *Ardo gorri bat, mesedez.* |
+| Un vino tinto | *Ardo beltz bat, mesedez.* |
 | Una sidra | *Sagardo bat, mesedez.* |
 
 ## Variantes con verbos

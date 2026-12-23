@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = l''andana. La megafonia d''Euskotren i Renfe ho repeteix tot el dia: *2. nasatik aterako da* (sortirà de l''andana 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: A quina hora surt el pròxim tren? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (sortir) en present habitual: zer ordutan **ateratzen** da? Per a l''arribada: *iristen da*.'
+  prompt: "A quina hora surt el pròxim tren? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (sortir) en present habitual: zer ordutan **ateratzen** da? Per a l'arribada: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: L'autobús va amb retard = autobusa berandu ___.
@@ -135,7 +134,7 @@ Segona parada: **comprar el bitllet i no perdre el tren**. Aquí recicles dues a
 | Català | Basc |
 |---|---|
 | Va amb retard | *berandu dabil* |
-| Arriba a l'hora | *garaiz iritsi da* |
+| Ha arribat a l'hora | *garaiz iritsi da* |
 | S'ha cancel·lat | *bertan behera geratu da* |
 | Hi ha vaga | *greba dago* |
 

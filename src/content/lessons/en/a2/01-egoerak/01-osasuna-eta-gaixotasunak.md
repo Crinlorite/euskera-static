@@ -101,7 +101,7 @@ A2 opens the door to talking about how you feel physically: when you're sick, wh
 
 ## How to say "I'm sick"
 
-In Basque, you have two common ways:
+In Basque, you have several common ways:
 
 - **Gaixorik nago.** — I am sick. (a temporary state, with *egon*)
 - **Ez nago ondo.** — I'm not well.
@@ -149,7 +149,7 @@ Another very common form, especially when something hurts "right now":
 | What's wrong? / What's the matter? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Since when? | *Noiztik?* |
 | Does it hurt? | *Min ematen dizu?* |
-| Take one pill every eight hours | *Hartu pilula bat zortzi orduro* |
+| Take one pill every eight hours | *Hartu pilula bat zortzi orduan behin* |
 | Rest | *Hartu atseden* |
 | Come back in a week | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Another very common form, especially when something hurts "right now":
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Cultural note:** in the Basque Country, the *"botikaria"* (pharmacist) is still, in many small towns, the first person to consult for minor issues: colds, insect bites, dizziness. The pharmacy acts as a filter before going to the family doctor.

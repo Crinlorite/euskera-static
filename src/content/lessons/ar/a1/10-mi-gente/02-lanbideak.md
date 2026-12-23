@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" هو الميكانيكي، وعادة ما يعمل في ورشات السيارات.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: أنا طالب = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = طالب. تذكر: في اللغة الباسكية، "أنا X" تُقال "Ni X-a naiz"، مع الاسم + أداة التعريف "-a".'
+  prompt: "أنا طالب = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = طالب. تذكر: في اللغة الباسكية، \"أنا X\" تُقال \"Ni X-a naiz\"، مع الاسم + أداة التعريف \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ exercises:
 
 - **`-ari` / `-lari`** → "الشخص الذي يكرس نفسه لـ...": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "الشخص الذي يفعل...": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "حارس/ة...": *erizain* (راعي/ة المرضى = ممرض/ة), *atezaina* (بوّاب/ة).
+- **`-zain`** → "حارس/ة...": *erizain* (راعي/ة المرضى = ممرض/ة), *atezaina* (بوّاب/ة).
 - **`-tzaile`** → صيغة إنتاجية: *saltzailea* (بائع/ة), *suhiltzailea* (إطفائي/ة).
 
 معرفة هذه اللواحق تساعدك على **تخمين** المهن الجديدة بدون قاموس.

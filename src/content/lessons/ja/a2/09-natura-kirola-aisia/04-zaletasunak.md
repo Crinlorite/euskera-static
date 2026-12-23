@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + 動詞の *-tzea* 形です。(asko) gustatzen zait sukalda**tzea**。最後の選択肢はNOR-NORI (naiz ではなく zait) を混同しています。'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: 写真を撮るのが好きです = *argazkiak ___ gustatzen zait*.
-  answers:
-  - ateratzea
-  explanation: '*Atera* → *atera**tzea*** (撮ること)。*gustatzen zait* と一緒に使う場合、動詞は *-tzea* を付けて名詞化します。'
+  prompt: "写真を撮るのが好きです = *argazkiak ___ gustatzen zait*."
+  answers: ["ateratzea", "egitea"]
+  explanation: "*Atera* → *atera**tzea*** (撮ること)。*gustatzen zait* と一緒に使う場合、動詞は *-tzea* を付けて名詞化します。"
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: 私の一番好きな趣味は旅行です = *nire ___ gogokoena bidaiatzea da*.
@@ -121,7 +120,7 @@ A1レベルで、物に対して *gustatzen zait* を使うことを学びまし
 | 絵を描くこと / デッサンすること | *margotzea / marraztea* |
 | 旅行すること | *bidaiatzea* |
 | 家庭菜園の手入れ | *baratzea zaintzea* |
-| テレビゲーム | *bideo-jokoak* |
+| テレビゲーム | *bideojokoak* |
 | 裁縫 / 編み物 | *jostea / puntua egitea* |
 
 ## 質問したり、自分の趣味について話したり

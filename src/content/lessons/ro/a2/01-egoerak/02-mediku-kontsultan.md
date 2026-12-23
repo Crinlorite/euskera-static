@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: La medic, "Hartu pilula bat zortzi orduro" înseamnă…
+  prompt: "La medic, \"Hartu pilula bat zortzi orduan behin\" înseamnă…"
   options:
-  - Ia o pastilă la ora opt
-  - Ia o pastilă timp de opt ore
-  - Ia opt pastile
-  - Ia o pastilă la fiecare opt ore
+    - "Ia o pastilă la ora opt"
+    - "Ia o pastilă timp de opt ore"
+    - "Ia opt pastile"
+    - "Ia o pastilă la fiecare opt ore"
   answer: 3
-  explanation: 'Sufixul *-ro* adăugat la o oră indică o frecvență regulată: *zortzi orduro* = la fiecare opt ore.'
+  explanation: "*Behin* = o dată: *zortzi orduan behin* = o dată la fiecare opt ore. Fără număr în față se folosește sufixul *-ero*: *orduero* (în fiecare oră), *egunero* (în fiecare zi)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" înseamnă…'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: a cere o programare
-  - eu: hartu
-    es: a lua
-  - eu: orduro
-    es: la fiecare oră
-  - eu: zortzi orduro
-    es: la fiecare opt ore
-  - eu: egunero
-    es: în fiecare zi
-  - eu: jan baino lehen
-    es: înainte de masă
-  - eu: jan ondoren
-    es: după masă
-  - eu: hobeto
-    es: mai bine (adv.)
-  - eu: okerrago
-    es: mai rău (adv.)
-  - eu: berdin
-    es: la fel
-  - eu: errezeta
-    es: rețetă
-  - eu: baja
-    es: concediu medical
-  - eu: kontsulta
-    es: consultația
+    - { eu: "hitzordua eskatu", es: "a cere o programare" }
+    - { eu: "hartu", es: "a lua" }
+    - { eu: "orduero", es: "la fiecare oră" }
+    - { eu: "zortzi orduan behin", es: "la fiecare opt ore" }
+    - { eu: "egunero", es: "în fiecare zi" }
+    - { eu: "jan baino lehen", es: "înainte de masă" }
+    - { eu: "jan ondoren", es: "după masă" }
+    - { eu: "hobeto", es: "mai bine (adv.)" }
+    - { eu: "okerrago", es: "mai rău (adv.)" }
+    - { eu: "berdin", es: "la fel" }
+    - { eu: "errezeta", es: "rețetă" }
+    - { eu: "baja", es: "concediu medical" }
+    - { eu: "kontsulta", es: "consultația" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ Această lecție este o **simulare completă a unei consultații medicale**. Com
 
 Variante:
 
-- *Hitzordua eman ahal didazu?* — Îmi puteți face o programare?
+- *Hitzordua emango didazu?* — Îmi puteți face o programare?
 - *Larrialdietara joan behar dut.* — Trebuie să merg la urgențe.
 - *Bihar goizerako badago tarterik?* — Aveți liber pentru mâine dimineață?
 
-## Frecvența cu -**ro**
+## Frecvența cu -**ero** / -**ro**
 
-Pentru a indica "la fiecare X timp", limba bască folosește sufixul **-ro** adăugat la substantivul de timp:
+Pentru a indica "la fiecare + unitate de timp", limba bască adaugă la substantivul de timp sufixul **-ero** (**-ro** dacă se termină în *-a*, *-e* sau *-i*). Dacă există un număr în față, nu se folosește sufixul: se spune *X orduan behin* ("o dată la fiecare X ore"):
 
 | Română | Bască |
 |---|---|
-| La fiecare oră | *orduro* |
-| La fiecare două ore | *bi orduro* |
-| La fiecare opt ore | *zortzi orduro* |
+| La fiecare oră | *orduero* |
+| La fiecare două ore | *bi orduan behin* |
+| La fiecare opt ore | *zortzi orduan behin* |
 | În fiecare zi | *egunero* |
 | În fiecare săptămână | *astero* |
 | În fiecare lună | *hilero* |
 | În fiecare an | *urtero* |
 
-> Este același *-ro* pe care îl foloseai deja în *egunero* (în fiecare zi) la A1. Aici doar îl extinzi la ore și alte unități.
+> Este același sufix pe care îl foloseai deja în *egunero* (în fiecare zi) la A1. Aici îl extinzi la alte unități (*orduero*, *astero*, *hilero*, *urtero*); cu un număr în față, ține minte: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Înainte / după masă
 
@@ -143,7 +130,7 @@ Pentru a răspunde cum te simți:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

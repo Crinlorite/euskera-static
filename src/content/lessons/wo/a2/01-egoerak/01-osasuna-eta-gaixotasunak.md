@@ -101,7 +101,7 @@ A2 di la ubbi nga mën a wax naka sa yaram: kañ nga feebar, lan la metti, ak la
 
 ## Naka nga wax "feebar naa"
 
-Ci euskera am na ñaari yoon yu faral:
+Ci euskera am na ay yoon yu faral:
 
 - **Gaixorik nago.** — Feebar naa. (taxawaay bu léegi, ak *egon*)
 - **Ez nago ondo.** — Maa ngi baaxul.
@@ -149,7 +149,7 @@ Beneen anam bu bare, rawatina bu leen di metti "léegi":
 | Lan la la dal? / Lan nga am? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Ba kañ? | *Noiztik?* |
 | Dafa la metti? | *Min ematen dizu?* |
-| Jëlal benn piliir juróom-ñett waxtu yu ne | *Hartu pilula bat zortzi orduro* |
+| Jëlal benn piliir juróom-ñett waxtu yu ne | *Hartu pilula bat zortzi orduan behin* |
 | Noppalikul | *Hartu atseden* |
 | Dellul ci benn ayubés | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Beneen anam bu bare, rawatina bu leen di metti "léegi":
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Kàddu ci aada:** ci Euskal Herria *"botikaria"* (jaaykatu farmasi) des na doon, ci dëkk yu tuuti yu bare, seet bu njëkk ngir jafe-jafe yu tuuti: katar, màtt, xëm. Farmasi bi ab wëndeel la balaa doktoor bu njaboot.

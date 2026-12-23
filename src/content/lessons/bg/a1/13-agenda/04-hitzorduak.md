@@ -99,7 +99,7 @@ exercises:
 |---|---|
 | *hitzordua* | среща, час (уговорен с някого) |
 | *bilera* | събрание |
-| *errebisioa* | преглед (медицински, зъболекарски) |
+| *osasun-azterketa* | медицински преглед |
 | *medikua* | лекарят |
 | *dentista* | зъболекар |
 | *kontsulta* | кабинет, консултация |
@@ -110,7 +110,7 @@ exercises:
 
 - **Bilera dut.** — Имам събрание.
 - **Hitzordua dut medikuarekin.** — Имам час при лекаря.
-- **Errebisioa du semearekin.** — Има преглед със сина си.
+- **Osasun-azterketa du semearekin.** — Има медицински преглед със сина си.
 
 > Ако искаш да уточниш часа, просто го добавяш в началото или в края: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ exercises:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Извинения с `-elako`
+## Извинения с `-(e)lako`
 
-Когато отказваш нещо, естествено е да дадеш причината с наставката **-elako** (защото):
+Когато отказваш нещо, естествено е да дадеш причината с наставката **-(e)lako** (защото), която се залепва за спрегнатия глагол (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Не мога, **защото** трябва да работя.
+- *Ezin dut, lan egin behar duda**lako**.* — Не мога, **защото** трябва да работя.
 - *Ezin dut, gaixorik nago**elako**.* — Не мога, **защото** съм болен.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Не мога, **защото** трябва да съм с майка си.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Не мога, **защото** трябва да съм с майка си.
 
 > **Културна бележка:** в euskaltegi и в официални среди думата *hitzordua* се пази за конкретни срещи (лекар, фризьор). Между приятели е по-естествено да се използва *geratu* + *-ekin*, без думата *hitzordua*, освен ако не искаш да подчертаеш, че е нещо официално.

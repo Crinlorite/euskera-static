@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (الكورة الباسكية) كاتلعب ف *frontoia*. الأخرين: العوم، الدراجات والتجديف.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: كانتدرب جوج مرات ف السيمانة = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = تدرب (حتى *entrenatu*). *Astean bitan* = جوج مرات ف السيمانة.'
+  prompt: "كانتدرب جوج مرات ف السيمانة = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = تدرب؛ وكيمشي مع NOR: entrenatzen naiz. *Astean bitan* = جوج مرات ف السيمانة."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: كانعرف نعوم مزيان بزاف = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = عام؛ مع *jakin*: igeri dakit (كانعرف نعوم). بحال *hitz egiten dakit* — المهارات كاتقال ب JAKIN.'
+  prompt: "كانعرف نعوم مزيان بزاف = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = عام؛ مع *jakin*: igeri dakit (كانعرف نعوم)؛ وحتى *igerian dakit*. بحال *hitz egiten dakit* — المهارات كاتقال ب JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ exercises:
 |---|---|
 | *pilota* | الكورة الباسكية، ف *frontoia* |
 | *arrauna* | التجديف — *traineras* (الفلايك ديال السباق) وبانديرا ديال La Concha |
-| *herri kirolak* | الرياضة القروية: *aizkora* (الشاقور)، *harri-jasotzea* (هزان الحجرة)، *soka-tira* (جبيد الحبل) |
+| *herri kirolak* | الرياضة القروية: *aizkora* (الشاقور)، *harri-jasotzea* (هزان الحجرة)، *sokatira* (جبيد الحبل) |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — نهار السبت كاين ماتش ديال الكورة الباسكية ف الفرونطون ديال القرية.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — ف شتنبر كانتفرجو ف السباقات ديال الفلايك: يالاه نشجعو الفلوكة ديال القرية!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — ف شتنبر كانتفرجو ف السباقات ديال الفلايك: يالاه نشجعو الفلوكة ديال القرية!
 
 ## الممارسة: الأفعال
 

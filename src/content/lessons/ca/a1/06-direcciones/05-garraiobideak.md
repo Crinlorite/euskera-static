@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: a peu
-  - eu: kotxez / autoz
-    es: en cotxe
-  - eu: autobusez
-    es: en autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: hegazkinez
-    es: en avió
-  - eu: itsasontziz
-    es: en vaixell
+    - { eu: "oinez", es: "a peu" }
+    - { eu: "autoz", es: "en cotxe" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "hegazkinez", es: "en avió" }
+    - { eu: "itsasontziz", es: "en vaixell" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Com es diu "Vaig en autobús"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: a peu
-  - eu: autoz / kotxez
-    es: en cotxe
-  - eu: autobusez
-    es: en autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: motorrez
-    es: en moto
-  - eu: hegazkinez
-    es: en avió
-  - eu: itsasontziz
-    es: en vaixell
-  - eu: taxiz
-    es: en taxi
-  - eu: metroz
-    es: en metro
-  - eu: Nola zoaz?
-    es: Com vas?
-  - eu: Zerez zoaz?
-    es: Amb quin mitjà vas?
-  - eu: garraiobide
-    es: mitjà de transport
-  - eu: ibilbide
-    es: trajecte / itinerari
+    - { eu: "oinez", es: "a peu" }
+    - { eu: "autoz", es: "en cotxe" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "motorrez", es: "en moto" }
+    - { eu: "hegazkinez", es: "en avió" }
+    - { eu: "itsasontziz", es: "en vaixell" }
+    - { eu: "taxiz", es: "en taxi" }
+    - { eu: "metroz", es: "en metro" }
+    - { eu: "Nola zoaz?", es: "Com vas?" }
+    - { eu: "Zerez zoaz?", es: "Amb quin mitjà vas?" }
+    - { eu: "garraiobide", es: "mitjà de transport" }
+    - { eu: "ibilbide", es: "trajecte / itinerari" }
 ---
 
 Per tancar la unitat ens falta una peça: **com et mous**. En català fem servir "en + transport" ("en cotxe", "en autobús"). En basc s'utilitza el sufix **`-z`** (cas *instrumental*), que s'afegeix al mitjà de transport i, sorprenentment, també a la paraula per a "peu".
@@ -120,7 +99,7 @@ Les dues formes (*Nola* i *Zerez*) són vàlides i freqüents. *Nola* és més g
 | Mitjà | Forma amb -z | Català |
 |---|---|---|
 | oin (peu) | **oinez** | a peu |
-| kotxe / auto | **kotxez** / **autoz** | en cotxe |
+| auto | **autoz** | en cotxe |
 | autobus | **autobusez** | en autobús |
 | tren | **trenez** | en tren |
 | metro | **metroz** | en metro |
@@ -132,7 +111,7 @@ Les dues formes (*Nola* i *Zerez*) són vàlides i freqüents. *Nola* és més g
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (cavall) | **zaldiz** | a cavall |
 
-> El sufix és **`-z`** després de vocal i **`-ez`** després de consonant (*autobus → autobusez*). A la pràctica, gairebé tots els noms de transport acaben en vocal, així que la fórmula bàsica és: **mitjà + z**.
+> El sufix és **`-z`** després de vocal i **`-ez`** després de consonant (*autobus → autobusez*). A la pràctica, gairebé tots els noms de transport acaben en vocal, així que la fórmula bàsica és: **mitjà + z**. Al carrer també sentiràs *kotxez*; Euskaltzaindia recomana *auto* (*autoz*).
 
 ## Exemples complets
 

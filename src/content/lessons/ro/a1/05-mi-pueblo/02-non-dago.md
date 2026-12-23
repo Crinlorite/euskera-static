@@ -116,7 +116,7 @@ Pentru a spune **unde se află** ceva, adaugă sufixul **`-(e)an`** la loc:
 | Terminația locului | Tipar | Exemplu |
 |---|---|---|
 | -a (organică, precum *Donostia*) | + n | Donostia → **Donostian** |
-| Vocală fără -a final (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vocală fără -a final (*mendi*, *kale-*, *Bilbo*) | + an (substantive comune) / + n (nume proprii) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consoană (*Madril*, *lur*) | + en (nume proprii) / + ean (nume comune) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Atenție la cuvinte precum *kale* (stradă): când poartă articolul *kalea* („strada”), se elimină `-a` din articol înainte de a adăuga sufixul: *kalea* → *kale-an* = **kalean** („pe stradă”).

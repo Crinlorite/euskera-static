@@ -24,14 +24,14 @@ exercises:
   explanation: Stabile Eigenschaft → *izan* + Adjektiv mit `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Um zu sagen "Heute ist Maialen fröhlich / zufrieden (es ist ein Zustand)", verwenden wir...
+  prompt: "Um zu sagen \"Heute ist Maialen fröhlich / zufrieden (es ist ein Zustand)\", verwenden wir..."
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Vorübergehender Zustand → *egon* + Wort ohne `-a`. *pozik* ist die natürliche Wahl.
+  explanation: "Vorübergehender Zustand → *egon* + Wort ohne `-a`. *pozik* ist die natürliche Wahl."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Mein Vater ist nervös (er ist so) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Dies ist wahrscheinlich die kniffligste Unterscheidung auf dem A1-Niveau im Bask
 | Wenn du sprichst über… | Verb | Adjektiv mit `-a` |
 |---|---|---|
 | **Wie jemand immer ist** (Eigenschaft, Beschreibung) | **izan** | ja (*alaia*, *altua*) |
-| **Wie es jemandem jetzt geht** (Zustand, Moment) | **egon** | nein (*pozik*, *nekatuta*) |
+| **Wie es jemandem jetzt geht** (Zustand, Moment) | **egon** | nein bei den Zustandswörtern (*pozik*, *nekatuta*, *urduri*) |
 
 ## Beispiele in Paaren
 
@@ -109,7 +109,7 @@ Schau, wie sich das gewählte Wort ändert, je nachdem, ob du über eine Eigensc
 | *Urduria naiz.* (Ich bin von Natur aus nervös) | *Urduri nago.* (Ich bin heute nervös) |
 | *Lasaia da.* (Sie/Er ist ruhig/gelassen) | *Lasai dago.* (Sie/Er ist jetzt ruhig) |
 | *Ona da.* (Sie/Er ist ein guter Mensch) | *Ondo dago.* (Es geht ihr/ihm gut) |
-| *Gaixoa da.* (Sie/Er ist kränklich) | *Gaixorik dago.* (Sie/Er ist krank) |
+| *Gaixotia da.* (Sie/Er ist kränklich) | *Gaixorik dago.* (Sie/Er ist krank) |
 
 > Achtung: **alaia** und **pozik** werden beide mit "fröhlich/zufrieden" übersetzt, sind aber nicht austauschbar. *Alaia* beschreibt den Charakter; *pozik* die momentane Stimmung.
 
@@ -130,4 +130,4 @@ Schau, wie sich das gewählte Wort ändert, je nachdem, ob du über eine Eigensc
 - **Nolakoa zara?** → beschreibe deinen Charakter / dein Aussehen (Verwendung von *izan*).
 - **Nola zaude?** oder **Zer moduz?** → erzähle, wie es dir heute geht (Verwendung von *egon*).
 
-> **Hinweis:** Im Deutschen ändert sich das Wort "nervös" nicht, egal ob man sagt "ich bin nervös" (Charakter) oder "ich bin nervös" (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Im Zweifel ist es im Gespräch immer sicher, *egon* mit einem unveränderlichen Wort zu benutzen: *haserre nago*, *triste nago*, *nekatuta nago* — das klappt immer.
+> **Hinweis:** Im Deutschen ändert sich das Wort "nervös" nicht, egal ob man sagt "ich bin nervös" (Charakter) oder "ich bin nervös" (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Im Zweifel ist es im Gespräch immer sicher, *egon* mit einer dieser Formen ohne Artikel zu benutzen: *haserre nago*, *triste nago*, *nekatuta nago* — das klappt immer.

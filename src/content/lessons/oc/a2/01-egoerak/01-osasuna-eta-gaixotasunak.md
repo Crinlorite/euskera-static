@@ -101,7 +101,7 @@ A2 te daurís era pòrta a parlar de coma te sentes fisicaments: quan estás mal
 
 ## Com díder "estói malaut"
 
-En basc as dues formes frequentes:
+En basc as diuèrses formes frequentes:
 
 - **Gaixorik nago.** — Estói malaut/a. (estat pontuau, damb *egon*)
 - **Ez nago ondo.** — Non estói ben.
@@ -149,7 +149,7 @@ Ua auta forma fòrça frequenta, sustot quan quauquarren te hè mau "ara madeish
 | Qué te passe? / Qué as? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | De quando ençà? | *Noiztik?* |
 | Te hè mau? | *Min ematen dizu?* |
-| Pren ua pastilha cada ueit ores | *Hartu pilula bat zortzi orduro* |
+| Pren ua pastilha cada ueit ores | *Hartu pilula bat zortzi orduan behin* |
 | Repausa | *Hartu atseden* |
 | Torna en ua setmana | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Ua auta forma fòrça frequenta, sustot quan quauquarren te hè mau "ara madeish
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Nòta culturau:** en Euskal Herria *"botikaria"* (farmacian/a) contunhe d'èster, en fòrça pòbles petiti, era prumèra consulta entàs problèms leugèrs: refredats, picades, balandrans. Era farmacia foncione coma filtre abans deth metge de familha.

@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — passat imperfet i aspecte progressiu
+title: "Iragan ez-burutua — passat imperfet i aspecte progressiu"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'És l''oposició clau de l''A2: partizipioa = fet puntual; -tzen + auxiliar passat = hàbit o acció en curs.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: De petit jugava a futbol = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Per a un hàbit en passat: verb en *-tzen* + auxiliar passat.'
+  prompt: "De petit jugava a futbol = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Per a un hàbit en passat: verb en *-tzen* + auxiliar passat. *Jokatu* = jugar (a un esport): *futbolean jokatzen nuen*. També val *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: Estava menjant quan va arribar = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* = "estava (fent)". Aspecte progressiu en passat.'
+  prompt: "Jo estava menjant quan va arribar = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* = \"estava (fent)\". Aspecte progressiu en passat."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Vaig anar (puntual)
-  - eu: Joaten nintzen
-    es: Anava (hàbit)
-  - eu: Joan nuen autoa
-    es: (no és vàlid)
-  - eu: Joaten ari nintzen
-    es: Hi anava
-  - eu: Bizi nintzen Bilbon
-    es: Vivia a Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: Ahir vaig anar a Bilbao
+    - { eu: "Joan nintzen", es: "Vaig anar (puntual)" }
+    - { eu: "Joaten nintzen", es: "Anava (hàbit)" }
+    - { eu: "Joan naiz", es: "He anat" }
+    - { eu: "Joaten ari nintzen", es: "Hi anava" }
+    - { eu: "Bizi nintzen Bilbon", es: "Vivia a Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Ahir vaig anar a Bilbao" }
 ---
 
-L'**imperfet** del basc (*iragan ez burutua*) correspon, a grans trets, al "menjava / vivia / anava / treballava" del català. Serveix per a explicar:
+L'**imperfet** del basc (*iragan ez-burutua*) correspon, a grans trets, al "menjava / vivia / anava / treballava" del català. Serveix per a explicar:
 
 - **Hàbits del passat** (el que feies habitualment).
 - **Descripcions** (com era, on vivies, què tenies).
@@ -111,14 +103,16 @@ Compara present vs. imperfet:
 
 | Pronom | Imperfet | Català |
 |---|---|---|
-| ni | *…tzen* **nintzen** | jo anava/era/vivia |
+| ni | *…tzen* **nintzen** | jo anava |
 | zu | *…tzen* **zinen** | tu anaves |
-| hura | *…tzen* **zen** | anava/era |
-| gu | *…tzen* **ginen** | anàvem/érem |
+| hura | *…tzen* **zen** | anava |
+| gu | *…tzen* **ginen** | anàvem |
 | zuek | *…tzen* **zineten** | anàveu |
 | haiek | *…tzen* **ziren** | anaven |
 
 > *Garai hartan Donostian **bizi nintzen**.* — En aquella època vivia a Sant Sebastià.
+>
+> Compte: *bizi* es fa servir sense *-tzen* (*bizi naiz* → *bizi nintzen*, vivia), i "era" és simplement *nintzen* (*irakasle nintzen*, era professor).
 
 ## Conjugació amb l'auxiliar NOR-NORK (transitius)
 
@@ -133,12 +127,12 @@ Compara present vs. imperfet:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — El pare preparava un sopar especial cada diumenge.
 
-## Burutua vs. ez burutua: l'oposició clau
+## Burutua vs. ez-burutua: l'oposició clau
 
 | Tipus | Forma | Significat |
 |---|---|---|
 | Burutua (complet) | partizipioa + auxiliar passat | fet puntual, tancat |
-| Ez burutua (imperfet) | -tzen + auxiliar passat | hàbit o acció en curs |
+| Ez-burutua (imperfet) | -tzen + auxiliar passat | hàbit o acció en curs |
 
 Compara:
 
@@ -182,9 +176,9 @@ Aquests marcadors empenyen la frase cap a l'imperfet/hàbit:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ahir vaig anar a casa de la Irati, vaig prendre un cafè i vaig tornar a les dotze.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Abans anava a casa de la Irati cada setmana. Allà preníem cafè i parlàvem llargament.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Abans anava a casa de la Irati cada setmana. Allà preníem cafè i parlàvem llargament.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Ahir, mentre estàvem prenent cafè, va sonar el telèfon.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Ahir, mentre estàvem prenent cafè, va sonar el telèfon.
 
 ## Paranys freqüents
 
@@ -192,4 +186,4 @@ Aquests marcadors empenyen la frase cap a l'imperfet/hàbit:
 2. **No tradueixis literalment "estava sent"**: en basc l'imperfet cobreix bona part dels usos del passat descriptiu, sense necessitat d'afegir-hi *ari*.
 3. **L'auxiliar és el mateix** que amb el partizipio (*nintzen, nuen*); l'únic que canvia és la forma del verb principal.
 
-> **Resum pràctic:** si la frase respon a "què va passar?" → *partizipio + auxiliar* (burutua). Si respon a "què feies habitualment?" o "com era?" → *-tzen + auxiliar passat* (ez burutua). Si respon a "què estaves fent en aquell moment?" → *-tzen ari + izan passat* (puntukaria).
+> **Resum pràctic:** si la frase respon a "què va passar?" → *partizipio + auxiliar* (burutua). Si respon a "què feies habitualment?" o "com era?" → *-tzen + auxiliar passat* (ez-burutua). Si respon a "què estaves fent en aquell moment?" → *-tzen ari + izan passat* (puntukaria).

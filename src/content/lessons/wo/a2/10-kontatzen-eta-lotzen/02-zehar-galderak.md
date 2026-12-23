@@ -109,7 +109,7 @@ Ba téy, kanam nga doon laaj: *Etorriko da?* Léegi dinga jàng laaj **ci wet**:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Naka **-n** di lëkk: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Bu mu jeexee ci wowel (voyelle), -n; li ci des, -en. Sa nopp dina ko def boppam ci ñaari bés.)
+Naka **-n** di lëkk: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Amul ndomb bu benn xët: *da, gara, zara, dira* dañuy soppi *-a* ci *-en*; *du, dago* ak yu jeex ci konsonan dañuy dolli *-en*; yu jeex ci màndarga bu persona —*duzu, dugu, dute*— ak *dauka*, *-n* rekk; *-t* bu muj di *-da-*. Sa nopp dina ko def boppam ci ñaari bés.)
 
 ## "Ea" — baat bu bépp
 
@@ -149,6 +149,6 @@ Bul jaxase laaj bu wet ak dëggal bu wet (unites 04):
 
 > *Esan dit etorriko **dela**.* — Wax na ma **ne** dina ñëw. (dëggal → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Laaj na ma **ndax** dinaa ñëw. (laaj → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Laaj na ma **ndax** dina ñëw. (laaj → **-n**)
 
 **Ne = -la · Su = (ea) -n.** Ak kàrtu ndimbal bii, njàng bii, am nga ko.

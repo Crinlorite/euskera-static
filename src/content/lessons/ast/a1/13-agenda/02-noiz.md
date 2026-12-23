@@ -102,7 +102,7 @@ Pa falar de planes hai que dominar los marcadores temporales. Equí tienes los d
 | *gaur* | güei |
 | *bihar* | mañana |
 | *etzi* | pasao mañana |
-| *etziluma / etzidamu* | "tres-pasao mañana" (pocu usáu) |
+| *etzidamu* | "tres-pasao mañana" (pocu usáu) |
 
 Tres pallabres curties (*atzo, gaur, bihar*) y *etzi* — con eso resuelves cuasi cualquier conversación cotidiana sobre feches.
 

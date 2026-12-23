@@ -101,7 +101,7 @@ A2 otwiera drzwi do mówienia o tym, jak się czujesz fizycznie: kiedy jesteś c
 
 ## Jak powiedzieć „jestem chory”
 
-W języku baskijskim masz dwie częste formy:
+W języku baskijskim masz kilka częstych form:
 
 - **Gaixorik nago.** — Jestem chory/a. (stan chwilowy, z *egon*)
 - **Ez nago ondo.** — Nie czuję się dobrze.
@@ -149,7 +149,7 @@ Inna bardzo częsta forma, zwłaszcza gdy coś cię boli „w tej chwili”:
 | Co ci dolega? / Co ci jest? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Od kiedy? | *Noiztik?* |
 | Boli cię? | *Min ematen dizu?* |
-| Proszę brać tabletkę co osiem godzin | *Hartu pilula bat zortzi orduro* |
+| Proszę brać tabletkę co osiem godzin | *Hartu pilula bat zortzi orduan behin* |
 | Proszę odpoczywać | *Hartu atseden* |
 | Proszę wrócić za tydzień | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Inna bardzo częsta forma, zwłaszcza gdy coś cię boli „w tej chwili”:
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Uwaga kulturowa:** w Kraju Basków *"botikaria"* (farmaceuta/farmaceutka) wciąż jest, w wielu małych miejscowościach, pierwszym miejscem konsultacji w przypadku łagodnych problemów: przeziębienia, ukąszeń, zawrotów głowy. Apteka działa jako filtr przed wizytą u lekarza rodzinnego.

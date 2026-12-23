@@ -109,7 +109,7 @@ Bisher hast du direkt gefragt: *Etorriko da?* Jetzt lernst du, **indirekt** zu f
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Wie das **-n** angehängt wird: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Endet es auf einen Vokal, -n; sonst -en. Dein Gehör macht das in zwei Tagen von allein.)
+Wie das **-n** angehängt wird: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Es gibt keine Einzeiler-Regel: *da, gara, zara, dira* ersetzen das *-a* durch *-en*; *du, dago* und die auf Konsonant fügen *-en* an; die auf eine Personenmarkierung enden —*duzu, dugu, dute*— und *dauka* nur *-n*; das auslautende *-t* wird zu *-da-*. Dein Gehör macht das in zwei Tagen von allein.)
 
 ## „Ea“ — das Joker-Wort
 
@@ -149,6 +149,6 @@ Verwechsle die indirekte Frage nicht mit der indirekten Aussage (Einheit 04):
 
 > *Esan dit etorriko **dela**.* — Er/Sie hat mir gesagt, **dass** er/sie kommen wird. (Aussage → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Er/Sie hat mich gefragt, **ob** ich kommen werde. (Frage → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Er/Sie hat mich gefragt, **ob** er/sie kommen wird. (Frage → **-n**)
 
 **Dass = -la · Ob = (ea) -n.** Mit diesem Spickzettel ist die Lektion geschafft.

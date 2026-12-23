@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: 友達
-  - eu: bizilaguna
-    es: 隣人
-  - eu: ikaskidea
-    es: クラスメート
-  - eu: lankidea
-    es: 同僚
-  - eu: ezaguna
-    es: 知り合い
-  - eu: koadrila
-    es: クアドリリャ／友達グループ
+    - { eu: "laguna", es: "友達" }
+    - { eu: "bizilaguna", es: "隣人" }
+    - { eu: "ikaskidea", es: "クラスメート" }
+    - { eu: "lankidea", es: "同僚" }
+    - { eu: "ezaguna", es: "知り合い" }
+    - { eu: "kuadrilla", es: "クアドリリャ／友達グループ" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: あなたの "bizilaguna" は誰ですか？
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (仕事) + "kide" (メンバー／仲間) = 「同僚」。'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: 私のクアドリリャ = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" はスペイン語の "cuadrilla" からの借用語で、バスク地方では社会生活の中心です。'
+  prompt: "私のクアドリリャ = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" はスペイン語の \"cuadrilla\" からの借用語で、バスク地方では社会生活の中心です。"
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: 友達
-  - eu: lagun mina
-    es: 親友
-  - eu: bizilaguna
-    es: 隣人
-  - eu: auzokidea
-    es: 隣人（近所の）
-  - eu: auzoa
-    es: 近所、地区
-  - eu: ikaskidea
-    es: クラスメート
-  - eu: lankidea
-    es: 同僚
-  - eu: ezaguna
-    es: 知り合い
-  - eu: ezezaguna
-    es: 知らない人
-  - eu: koadrila
-    es: クアドリリャ
-  - eu: koadrilakide
-    es: クアドリリャのメンバー
-  - eu: bikotekidea
-    es: パートナー、カップル
-  - eu: nire ondoko bizilaguna
-    es: 私の隣人
-  - eu: gazteen koadrila
-    es: 若者たちのクアドリリャ
+    - { eu: "laguna", es: "友達" }
+    - { eu: "lagun mina", es: "親友" }
+    - { eu: "bizilaguna", es: "隣人" }
+    - { eu: "auzokidea", es: "隣人（近所の）" }
+    - { eu: "auzoa", es: "近所、地区" }
+    - { eu: "ikaskidea", es: "クラスメート" }
+    - { eu: "lankidea", es: "同僚" }
+    - { eu: "ezaguna", es: "知り合い" }
+    - { eu: "ezezaguna", es: "知らない人" }
+    - { eu: "kuadrilla", es: "クアドリリャ" }
+    - { eu: "kuadrillakide", es: "クアドリリャのメンバー" }
+    - { eu: "bikotekidea", es: "パートナー、カップル" }
+    - { eu: "nire ondoko bizilaguna", es: "私の隣人" }
+    - { eu: "gazteen kuadrilla", es: "若者たちのクアドリリャ" }
 ---
 
 このユニットでは、あなたの周りの人々、つまり**bizilagunak**（隣人）、**lagunak**（友達）、職場やクラスの人々に焦点を当てます。バスク語には、これらの関係性を区別するための的確な言葉があり、その多くが接尾辞**`-kide`**（「仲間／メンバー」）を共有しています。
@@ -120,11 +99,11 @@ exercises:
 
 日常会話では混同されますが、フォーマルな文脈（住民集会、玄関の掲示など）では通常**bizilaguna**が使われます。
 
-## Koadrila — 単なる友達グループ以上のもの
+## Kuadrilla — 単なる友達グループ以上のもの
 
-**koadrila**はバスク地方特有の社会的な慣習です。通常、思春期に形成され、何十年も続く親しい友人たちのグループです。
+**kuadrilla**はバスク地方特有の社会的な慣習です。通常、思春期に形成され、何十年も続く親しい友人たちのグループです。
 
-- **Nire koadrilarekin afaltzera noa.** — 私のクアドリリャと夕食に行きます。
-- **Bera nire koadrilakidea da.** — 彼は私のクアドリリャのメンバーです。
+- **Nire kuadrillarekin afaltzera noa.** — 私のクアドリリャと夕食に行きます。
+- **Bera nire kuadrillakidea da.** — 彼は私のクアドリリャのメンバーです。
 
-> **文化メモ：**「友達」と「koadrila」の違いは、クアドリリャは**定期的**に（毎週のように）集まり、独自のお決まりごと（日曜の食事、村の祭り、決まったバルをはしごするなど）があり、しばしば世襲される点です。つまり、子供たちが知り合い、親のクアドリリャに倣って自分たちのクアドリリャを形成するのです。
+> **文化メモ：**「友達」と「kuadrilla」の違いは、クアドリリャは**定期的**に（毎週のように）集まり、独自のお決まりごと（日曜の食事、村の祭り、決まったバルをはしごするなど）があり、しばしば世襲される点です。つまり、子供たちが知り合い、親のクアドリリャに倣って自分たちのクアドリリャを形成するのです。

@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: en tren
-  - eu: autobusez
-    es: en autobús
-  - eu: hegazkinez
-    es: en avión
-  - eu: kotxez
-    es: en coche
-  - eu: oinez
-    es: andando
-  - eu: bizikletaz
-    es: en bici
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "hegazkinez", es: "en avión" }
+    - { eu: "autoz", es: "en coche" }
+    - { eu: "oinez", es: "andando" }
+    - { eu: "bizikletaz", es: "en bici" }
 ---
 
 Empecipia a unidat viachera. Primera aturada: **os medios de transporte** y os verbos pa usar-los. Con o instrumental *-z* que ya conoixes de l'A1, decir "en tren" u "en bici" ye un sufixo.
@@ -100,7 +94,7 @@ Empecipia a unidat viachera. Primera aturada: **os medios de transporte** y os v
 | L'autobús | *autobusa* | *autobusez* |
 | L'avión | *hegazkina* | *hegazkinez* |
 | O barco | *itsasontzia* | *itsasontziz* |
-| O coche / l'auto | *kotxea / autoa* | *kotxez / autoz* |
+| O coche / l'auto | *autoa* (coloquial: *kotxea*) | *autoz* |
 | A bicicleta | *bizikleta* | *bizikletaz* |
 | A piet | — | *oinez* |
 

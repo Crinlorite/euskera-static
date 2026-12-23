@@ -101,7 +101,7 @@ exercises:
 
 ## كيف تقول "أنا مريض"
 
-في اللغة الباسكية، لديك طريقتان شائعتان:
+في اللغة الباسكية، لديك عدة صيغ شائعة:
 
 - **Gaixorik nago.** — أنا مريض/ة. (حالة مؤقتة، مع *egon*)
 - **Ez nago ondo.** — لست بخير.
@@ -149,7 +149,7 @@ exercises:
 | ما بك؟ / ماذا لديك؟ | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | منذ متى؟ | *Noiztik?* |
 | هل يؤلمك؟ | *Min ematen dizu?* |
-| خذ حبة كل ثماني ساعات | *Hartu pilula bat zortzi orduro* |
+| خذ حبة كل ثماني ساعات | *Hartu pilula bat zortzi orduan behin* |
 | استرح | *Hartu atseden* |
 | عد بعد أسبوع | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ exercises:
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **ملاحظة ثقافية:** في بلاد الباسك، لا يزال *"botikaria"* (الصيدلي/ة)، في العديد من البلدات الصغيرة، هو الاستشارة الأولى للمشاكل البسيطة: نزلات البرد، اللدغات، الدوار. تعمل الصيدلية كمرشح قبل طبيب الأسرة.

@@ -33,8 +33,8 @@ exercises:
       - { eu: 'lanbidea', es: 'el oficio / profesión' }
       - { eu: 'soldata / lansaria', es: 'sueldo' }
       - { eu: 'lanaldia', es: 'jornada laboral' }
-      - { eu: 'lanaldi osokoa', es: 'jornada completa' }
-      - { eu: 'lanaldi erdikoa', es: 'media jornada' }
+      - { eu: 'lanaldi osoa', es: 'jornada completa' }
+      - { eu: 'lanaldi erdia', es: 'media jornada' }
       - { eu: 'lankidea', es: 'compañero/a de trabajo' }
       - { eu: 'nagusia', es: 'el jefe / la jefa' }
       - { eu: 'langilea', es: 'trabajador/a' }
@@ -86,7 +86,7 @@ A1 cubría las clásicas (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 aña
 | Vendedor/a | *saltzailea* |
 | Albañil | *igeltseroa* |
 | Fontanero/a | *iturgina* |
-| Electricista | *elektrizista* |
+| Electricista | *elektrikaria* |
 
 > **Truco:** muchas profesiones acaban en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufijos productivos.
 

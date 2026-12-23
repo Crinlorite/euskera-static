@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: Az "1990ean jaio nintzen Gasteizen" jelentése…
+  prompt: "Az \"1990ean jaio nintzen Gasteizen\" jelentése…"
   options:
-  - 1990-ben Gasteizben laktam
-  - 1990-ben születtem Gasteizben
-  - 1990-ben Gasteizbe költöztem
-  - 1990-ig Gasteizben dolgoztam
+    - "1990-ben Gasteizben laktam"
+    - "1990-ben születtem Gasteizben"
+    - "1990-ben Gasteizbe költöztem"
+    - "1990-ig Gasteizben dolgoztam"
   answer: 1
-  explanation: '*Jaio* = születni: jaio nintzen = születtem. Az évszám inesszívuszban: 1990**ean** (1990-ben).'
+  explanation: "*Jaio* = születni: jaio nintzen = születtem. Az évszám inesszívuszban: 1990**ean** (1990-ben; a *hamar* mássalhangzóra végződik: vesd össze az 1982**an** alakkal)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Mi egy életrajz természetes SORRENDJE?
@@ -109,7 +109,7 @@ A szint utolsó egysége — a **szálak összekötéséé**. A múlt idő kirá
 
 ## A dátumok és a korszakok
 
-> *1990**ean** jaio nintzen.* — 1990-ben születtem. (évszám + -ean)
+> *1990**ean** jaio nintzen.* — 1990-ben születtem. (évszám + *-ean*, ha a szám kiolvasva mássalhangzóra végződik, mint a 1990ean; *-an*, ha magánhangzóra, mint az 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Fiatalkorában Pamplonában élt.
 >

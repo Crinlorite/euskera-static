@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "ni" ci konparatif bu yam. *Zu bezain altua* = njool ni yow.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Naka nga wax "bi gëna baax"?
+  prompt: "Naka nga wax \"bi gëna baax\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (walla *hoberena*) = "bi gëna baax". Superlatif bu *ona* du njëkk, waaye bare na lool.'
+  explanation: "*Onena* (walla *hoberena*) = \"bi gëna baax\". *Onena* njëkk na (*on* + *-ena*); *hoberena* dañu ko def ci *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Filmu bi gëna rafet la = Filmik ___ da.
@@ -133,7 +133,7 @@ Beneen yam, wii ci **anam**:
 > Xoolal:
 >
 > - *Zu **bezain** altua* — njool ni yow (melo)
-> - *Zu **bezala** hitz egiten du* — wax na ni yow (anam)
+> - *Zuk **bezala** hitz egiten du* — wax na ni yow (anam)
 > - *Zuk **adina** ikasten du* — jàng na ñaata ni yow (ñaata)
 
 ## Superlatif: *-en + a*
@@ -168,7 +168,7 @@ Bu nga wax **ci lan la nekk**, nga jëfandikoo kas (cas) bu lokatif (locatif) wa
 
 > *Klaseko ikasle **azkarrena** da.* — Mooy ndongo bi gëna gaaw ci klas bi.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Tund bu gëna njool ci Euskal Herria mooy Hiru Errege Mahaia (Taabal bu ñetti Buur).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Tund bu gëna njool ci Euskal Herria mooy Hiru Erregeen Mahaia (Taabal bu ñetti Buur).
 
 ## *Gehien / gutxien* — ku gëna / ku gëna néew
 
@@ -184,7 +184,7 @@ Superlatif bu ñaata walla bu yoon:
 
 Kàddu yu faral:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (Taabal bu ñetti Buur) mooy tund bu gëna njool ci Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Taabal bu ñetti Buur) mooy tund bu gëna njool ci Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika mooy jëf bu gëna mag ngir euskera.
 - *San Fermin festa famatuena da.* — San Fermin mooy màggal bi gëna siiw.
 
@@ -192,9 +192,9 @@ Kàddu yu faral:
 
 | Melo | Misaal |
 |---|---|
-| Konparatif (gëna X…) | *X baino Y-**agoa*** |
-| Yam (ni X…) | *Y bezain X* |
-| Yam bu ñaata (ñaata ni) | *Yk adina X* |
+| Konparatif (gëna X Y) | *Y baino X-**agoa*** |
+| Yam (ni X Y) | *Y bezain X* |
+| Yam bu ñaata (X ñaata ni Y) | *Yk adina X* |
 | Superlatif (bi gëna X) | *X-**ena*** |
 | Superlatif ci kurél | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Kàddu yu faral:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Kàddu ci aada:** ci waxtaan yu *Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ab waxtaan bu nooy la. Dëgg bi: gox bu nekk di kaaraange yu boppam, te yépp neex nañu lool.
+> **Kàddu ci aada:** ci waxtaan yu *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ab waxtaan bu nooy la. Dëgg bi: gox bu nekk di kaaraange yu boppam, te yépp neex nañu lool.

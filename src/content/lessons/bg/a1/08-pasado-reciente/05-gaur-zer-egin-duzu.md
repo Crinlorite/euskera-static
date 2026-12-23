@@ -36,11 +36,9 @@ exercises:
   explanation: 'На баски подлогът на преходните глаголи получава белега NORK (-k): Mikel**ek** прочете вестника.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Закусих препечени филийки и кафе = Tostadak eta kafea ___ ___ (попълни: причастие + спомагателен глагол за "аз").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'За "вземане/ядене на няколко неща" се използва *ditut* (спомагателната форма на ukan за множествено число): *hartu/jan ditut*.'
+  prompt: "Закусих препечени филийки и кафе = Tostadak eta kafea ___ ___ (попълни: причастие + спомагателен глагол за \"аз\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "За \"вземане/ядене на няколко неща\" се използва *ditut* (спомагателната форма на ukan за множествено число): *hartu/jan ditut*. Става и *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Отидох до euskaltegi пеша = Euskaltegira oinez ___ ___ (попълни: причастие + спомагателен глагол).'
@@ -122,9 +120,9 @@ exercises:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* е непреходен, използва се с *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* е преходен: подлогът е с -k, спомагателният глагол е *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Ако искаш близко минало, без *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (завършено минало) | С *atzo* и други вече приключили периоди се използва завършеното минало; близкото минало е за днес. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (завършено минало) | С *atzo* и други вече приключили периоди в Hegoalde се използва завършеното минало; близкото минало е за днес. |
 
-> **Бележка:** за вчерашни действия се използва завършеното минало (*joan nintzen*, *jan nuen*), което е материал за ниво A2. На ниво A1 се съсредоточи върху това да разказваш за **днес** с близкото минало; ако някога кажеш *atzo joan naiz*, ще те разберат, но стандартното е *atzo joan nintzen*.
+> **Бележка:** за вчерашни действия се използва завършеното минало (*joan nintzen*, *jan nuen*), което е материал за ниво A2. На ниво A1 се съсредоточи върху това да разказваш за **днес** с близкото минало; ако някога кажеш *atzo joan naiz*, ще те разберат (в Iparralde се казва така), но в Hegoalde обичайното е *atzo joan nintzen*.
 
 ## Съчетание с обичайното действие
 

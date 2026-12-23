@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = أولاً؛ *gero* = ثم؛ *azkenean* = أخيرًا. هذا هو التسلسل القياسي لربط الأحداث.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: للحديث عن المشهد في الخلفية (كيف كان اليوم، أين كانوا) في قصة ما، أي زمن ماضٍ أستخدم؟
+  prompt: "للحديث عن المشهد في الخلفية (كيف كان اليوم، أين كانوا) في قصة ما، أي زمن ماضٍ أستخدم؟"
   options:
-  - Iragan burutua (joan nintzen)
-  - المضارع
-  - الماضي القريب (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "المضارع"
+    - "الماضي القريب (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: المشهد والوصف والعادات تأتي في الماضي الناقص. أما الأحداث المحددة التي تدفع القصة إلى الأمام فتأتي في صيغة *burutua*.
+  explanation: "المشهد والوصف والعادات تأتي في الماضي الناقص. أما الأحداث المحددة التي تدفع القصة إلى الأمام فتأتي في صيغة *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: ذهبت إلى *Donosti* قبل شهر = *Duela hilabete Donostira joan* ___ .
@@ -93,7 +93,7 @@ exercises:
 ما لديك بالفعل:
 
 - *Iragan burutua* (الدرسان 1 و 2): حدث محدد.
-- *Iragan ez burutua* (الدرس 4): عادة أو وصف.
+- *Iragan ez-burutua* (الدرس 4): عادة أو وصف.
 - الأفعال التركيبية في الماضي (الدرس 3): تصف مشاهد جارية.
 - علامات الزمن الماضي (*atzo*, *joan den astean*, *duela*...).
 
@@ -166,7 +166,7 @@ exercises:
 لاحظ التسلسل:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (أحداث محددة).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (مشهد، خلفية، عادة).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (مشهد، خلفية، عادة).
 
 ## كيف تبني قصتك الخاصة
 
@@ -189,6 +189,6 @@ exercises:
 | كيف كانت بلدتك؟ | *Nolakoa zen zure herria?* |
 | لماذا انتقلت من منزلك؟ | *Zergatik aldatu zinen etxez?* |
 
-> **تحدي A2:** اكتب سيرتك الذاتية المصغرة في خمس جمل، وامزج بين *burutua* و *ez burutua*. ابدأ بـ *jaio nintzen*، ثم تابع بمشهد من طفولتك (*bizi ginen, etxean...*)، واربط ثلاثة أحداث رئيسية، واختم في الزمن الحاضر.
+> **تحدي A2:** اكتب سيرتك الذاتية المصغرة في خمس جمل، وامزج بين *burutua* و *ez-burutua*. ابدأ بـ *jaio nintzen*، ثم تابع بمشهد من طفولتك (*bizi ginen, etxean...*)، واربط ثلاثة أحداث رئيسية، واختم في الزمن الحاضر.
 
 > **ملاحظة ثقافية:** السير الذاتية و *bizipen-kontaketak* (سرد التجارب) هي نوع شائع جدًا في تعلم اللغة الباسكية للبالغين. تتضمن جميع كتيبات المستوى A2 تقريبًا مقابلات مع كبار السن والكتاب والرياضيين. إنها أفضل طريقة لترسيخ صيغ الماضي، وفي الوقت نفسه، اكتشاف شخصيات ثقافية مرجعية مثل *Bernardo Atxaga*، و *Itziar Ituño*، أو *Mikel Erentxun*.

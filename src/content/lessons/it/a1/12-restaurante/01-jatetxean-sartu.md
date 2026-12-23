@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Come chiedi un tavolo per due?
+  prompt: "Come chiedi un tavolo per due?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "un tavolo per due persone". *-entzat* indica il destinatario plurale.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"un tavolo per due persone\". *-entzat* significa \"per\"; con un numero davanti il nome va senza articolo (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" significa…'

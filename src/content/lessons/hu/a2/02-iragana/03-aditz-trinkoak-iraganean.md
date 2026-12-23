@@ -97,13 +97,13 @@ A hat legfontosabb szintetikus ige múlt ideje első és harmadik személyben:
 | *eduki* (birtokolni) | daukat | **neukan** | **zeukan** |
 | *jakin* (tudni) | dakit | **nekien** | **zekien** |
 
-> Ami közös bennük: **n-** (én) vagy **z-** (harmadik személy, udvarias te vagy ti) betűvel kezdődnek, és **-en**-re végződnek. Ez a szintetikus múlt idő általános mintája.
+> Ami közös bennük: **n-** (én) vagy **z-** (harmadik személy, udvarias te vagy ti) betűvel kezdődnek, és **-n**-re végződnek, ez a múlt jele: szinte mindig **-en** (*nentorren, nengoen, nekien*), és **-an**, ha a tő *-a* végű (*nindoan, neukan*). Ez a szintetikus múlt idő általános mintája.
 
-## *Joan* (menni) — teljes múlt idő
+## *Joan* (menni)
 
 | Névmás | Alak | Magyar |
 |---|---|---|
-| ni | **nindoan** | mentem (éppen, folyamatban) |
+| ni | **nindoan** | mentem |
 | zu | **zindoazen** | mentél |
 | hura | **zihoan** | ment |
 | gu | **gindoazen** | mentünk |
@@ -159,6 +159,6 @@ Más NOR-NORK szintetikus igék (*ekarri/zekarren*, *eraman/zeraman*) ritkábban
 
 ## Mini-szöveg
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Pedagógiai megjegyzés:** az A2 szinten nem kell minden szintetikus alakot uralnod. Az a fontos, hogy **felismerd** őket, amikor előfordulnak, és legalább ezeket használni tudd: *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. A többi az olvasással rögzül majd.

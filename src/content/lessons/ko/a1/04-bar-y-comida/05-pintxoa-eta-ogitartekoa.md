@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — 스페인어 "plato combinado"에서 거의 그대로 왔습니다.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: '"나를 위해, 치즈 한 접시" = Niretzat ___ ___.'
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = 라시온(한 접시); *bat*과 함께 쓰이면 `-a`가 탈락합니다. "gazta razioa"(그 치즈 접시) 형태도 유효합니다.'
+  prompt: "\"나를 위해, 치즈 한 접시\" = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = 라시온(한 접시); *bat*과 함께 쓰이면 `-a`가 탈락합니다. \"gazta errazioa\"(그 치즈 접시) 형태도 유효합니다."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: 핀초 (작은 타파스)
-  - eu: ogitartekoa
-    es: 보카디요 (샌드위치)
-  - eu: plater konbinatua
-    es: 정식
-  - eu: razioa
-    es: 라시온 (나눠 먹는 요리)
-  - eu: tortilla pintxoa
-    es: 토르티야 핀초
-  - eu: gilda
-    es: 힐다 (대표적인 꼬치 요리)
-  - eu: tortilla ogitartekoa
-    es: 토르티야 샌드위치
-  - eu: gazta ogitartekoa
-    es: 치즈 샌드위치
-  - eu: urdaiazpiko ogitartekoa
-    es: 하몬 샌드위치
-  - eu: txorizoa
-    es: 초리소
-  - eu: txistorra
-    es: 치스토라
-  - eu: antxoa
-    es: 앤초비
-  - eu: Niretzat pintxo bat
-    es: 저는 핀초 하나요
-  - eu: Razio bat hartuko dugu
-    es: 저희는 라시온 하나 먹을게요
+    - { eu: "pintxoa", es: "핀초 (작은 타파스)" }
+    - { eu: "ogitartekoa", es: "보카디요 (샌드위치)" }
+    - { eu: "plater konbinatua", es: "정식" }
+    - { eu: "errazioa", es: "라시온 (나눠 먹는 요리)" }
+    - { eu: "tortilla pintxoa", es: "토르티야 핀초" }
+    - { eu: "gilda", es: "힐다 (대표적인 꼬치 요리)" }
+    - { eu: "tortilla ogitartekoa", es: "토르티야 샌드위치" }
+    - { eu: "gazta ogitartekoa", es: "치즈 샌드위치" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "하몬 샌드위치" }
+    - { eu: "txorizoa", es: "초리소" }
+    - { eu: "txistorra", es: "치스토라" }
+    - { eu: "antxoa", es: "앤초비" }
+    - { eu: "Niretzat pintxo bat", es: "저는 핀초 하나요" }
+    - { eu: "Errazio bat hartuko dugu", es: "저희는 라시온 하나 먹을게요" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: 핀초
-  - eu: ogitartekoa
-    es: 바게트 샌드위치
-  - eu: plater konbinatua
-    es: 모둠 접시
-  - eu: razioa
-    es: 라시온 (나눠 먹는 요리)
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: 치즈
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "핀초" }
+    - { eu: "ogitartekoa", es: "바게트 샌드위치" }
+    - { eu: "plater konbinatua", es: "모둠 접시" }
+    - { eu: "errazioa", es: "라시온 (나눠 먹는 요리)" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "치즈" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 바스크 바(bar)의 위대한 문화는 세 가지 주요 형태를 중심으로 이루어집니다: **pintxo**(작은 바 음식), **ogitarteko**(샌드위치), 그리고 **plater konbinatua**(정식). 다양한 변형을 주문하는 법을 알면 어디서든 식사할 수 있습니다.
@@ -107,7 +83,7 @@ exercises:
 | *pintxoa* | 핀초 / 타파스 | 작음, 바에서 먹는 |
 | *ogitartekoa* | 보카디요 (샌드위치) | 중간, 빵으로 만듦 |
 | *plater konbinatua* | 정식 | 완전한 식사 |
-| *razioa* | 라시온 (나눠 먹는 요리) | 나눠 먹기용 |
+| *errazioa* | 라시온 (나눠 먹는 요리) | 나눠 먹기용 |
 
 > **Ogitarteko**는 문자 그대로 "빵 사이에 있는 것"을 의미합니다: *ogi*(빵) + *arte*(사이) + *-ko*. 이것은 평범한 샌드위치이지만, 좋은 바스크 빵과 푸짐한 속으로 만들어집니다.
 
@@ -132,7 +108,7 @@ exercises:
 
 - *Tortilla **pintxo bat**, mesedez.* — 토르티야 핀초 하나 주세요.
 - *Gazta **ogitartekoa**, mesedez.* — 치즈 샌드위치 하나 주세요.
-- *Txistorra **razio bat** hartuko dugu.* — 치스토라 한 접시 먹을게요.
+- *Txistor **errazio bat** hartuko dugu.* — 치스토라 한 접시 먹을게요.
 - *Ogitarteko **mistoa**, mesedez.* — 믹스 샌드위치 하나 주세요.
 
 > 나눠 먹을 것을 주문할 때는 **dugu**("우리가 먹는다") 또는 **hartuko dugu**("우리가 먹을 것이다")를 사용합니다. 그룹으로 갈 경우 모두를 위해 여러 개의 라시온을 주문하는 것이 매우 일반적입니다.
@@ -145,17 +121,17 @@ exercises:
 - **hotza** — 차가운 / **beroa** — 뜨거운:
   - *Ogitarteko beroa* — 따뜻한 샌드위치 (그릴에 구운)
 - **eta...** — 그리고... (추가할 때):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — 토르티야 핀초 하나랑 레드 와인 한 잔
+  - *Tortilla pintxoa **eta** ardo beltz bat* — 토르티야 핀초 하나랑 레드 와인 한 잔
 
 ## 친구들과의 식사
 
 > — *Zer hartuko dugu?* — 뭐 먹을까?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — 나는 토르티야 핀초 하나랑 작은 생맥주 한 잔.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — 나는 토르티야 핀초 하나랑 수리토 한 잔.
 >
 > — *Eta zuretzat?* — 너는?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — 나는 치즈 한 접시랑 레드 와인 한 잔 마실게.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — 나는 치즈 한 접시랑 레드 와인 한 잔 마실게.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — 나는 정식 하나: 계란, 초리소, 그리고 감자튀김.
 >
@@ -166,6 +142,6 @@ exercises:
 - **Pagatzera!** — 계산하자!
 - **Niri tokatzen zait.** — 내가 낼 차례야.
 - **Nik gonbidatzen zaitut.** — 내가 살게.
-- **Erdibana.** — 반반씩 내자. (나눠 내기)
+- **Erdi bana.** — 반반씩 내자. (나눠 내기)
 
 > **문화 노트:** 핀초는 도노스티아, 빌바오, 이루녜아에서 특히 강한 전통입니다. 각 바는 보통 그 집만의 특별 메뉴가 있습니다. **poteo**라는 관습은 이 바에서 저 바로 옮겨 다니며 각 바에서 핀초 하나와 음료 한 잔을 마시는 것으로, 매우 사교적이고 바스크적인 전통입니다.

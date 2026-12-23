@@ -68,7 +68,7 @@ Para hablar de planes hay que dominar los marcadores temporales. Aquí tienes lo
 | *gaur* | hoy |
 | *bihar* | mañana |
 | *etzi* | pasado mañana |
-| *etziluma / etzidamu* | "tras-pasado mañana" (poco usado) |
+| *etzidamu* | "tras-pasado mañana" (poco usado) |
 
 Tres palabras cortas (*atzo, gaur, bihar*) y *etzi* — con eso resuelves casi cualquier conversación cotidiana sobre fechas.
 

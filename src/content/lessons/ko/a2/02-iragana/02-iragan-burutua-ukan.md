@@ -39,10 +39,9 @@ exercises:
   explanation: 목적어가 복수(sarrerak)이므로, 조동사도 복수형인 *nituen*을 씁니다.
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: 란데르는 빨간 차를 가지고 있었다 = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki*의 통합 과거형, 3인칭 단수는 *zeukan*입니다.'
+  prompt: "란데르는 빨간 차를 가지고 있었다 = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki*의 통합 과거형, 3인칭 단수는 *zeukan*입니다. *zuen*(*ukan*에서)도 맞습니다."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ exercises:
 | zuek | **zenuten** | 너희가 그것을 |
 | haiek | **zuten** | 그들이 그것을 |
 
-> 이 형태들은 **항상 -n으로 끝나며**, 첫 글자는 인칭을 나타내는 표시입니다: **n-** (나), **z-** (너/너희/그들), **g-** (우리).
+> 이 형태들은 **항상 -n으로 끝나며**, 첫 글자는 인칭을 나타내는 표시입니다: **n-** (나), **z-** (너, 그/그녀, 너희, 그들), **g-** (우리).
 
 ## 복수 목적어 — *nituen*
 
@@ -142,10 +141,10 @@ exercises:
 
 | 인칭대명사 | 형태 | 한국어 |
 |---|---|---|
-| ni | **neukan** | 나는 가지고 있었다 |
-| zu | **zeneukan** | 너는 가지고 있었다 |
-| hura | **zeukan** | 그/그녀는 가지고 있었다 |
-| gu | **geneukan** | 우리는 가지고 있었다 |
+| nik | **neukan** | 나는 가지고 있었다 |
+| zuk | **zeneukan** | 너는 가지고 있었다 |
+| hark | **zeukan** | 그/그녀는 가지고 있었다 |
+| guk | **geneukan** | 우리는 가지고 있었다 |
 | zuek | **zeneukaten** | 너희는 가지고 있었다 |
 | haiek | **zeukaten** | 그들은 가지고 있었다 |
 
@@ -153,10 +152,10 @@ exercises:
 
 | 인칭대명사 | 형태 | 한국어 |
 |---|---|---|
-| ni | **nekien** | 나는 알고 있었다 |
-| zu | **zenekien** | 너는 알고 있었다 |
-| hura | **zekien** | 그/그녀는 알고 있었다 |
-| gu | **genekien** | 우리는 알고 있었다 |
+| nik | **nekien** | 나는 알고 있었다 |
+| zuk | **zenekien** | 너는 알고 있었다 |
+| hark | **zekien** | 그/그녀는 알고 있었다 |
+| guk | **genekien** | 우리는 알고 있었다 |
 | zuek | **zenekiten** | 너희는 알고 있었다 |
 | haiek | **zekiten** | 그들은 알고 있었다 |
 
@@ -182,7 +181,7 @@ exercises:
 >
 > *Ez genituen sarrerak erosi.* — 우리는 티켓들을 사지 않았다.
 
-> 부정문에서 목적어는 종종 부분격(partitive)으로 나타납니다: *filmik, ezer, txikirik*. A1에서 봤던 바로 그 *-rik*입니다.
+> 부정문의 목적어가 불특정할 때, 종종 부분격으로 나타납니다(자음 뒤 **-ik**, 모음 뒤 **-rik**): *filmik*, *ogirik*. *Ezer*("아무것도")에는 접미사가 없습니다. 부정과 질문에 쓰이는 대명사입니다. A1에서 봤던 바로 그 부분격입니다.
 
 ## 짧은 이야기
 

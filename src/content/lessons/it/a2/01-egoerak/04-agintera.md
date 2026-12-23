@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Per dire "vieni" (a una persona, informale) in basco, che forma usi?
+  prompt: "Per dire \"vieni\" a una persona (*zu*) in basco, che forma usi?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* è la forma sintetica dell''imperativo di *etorri* (venire) per *zu*. È la forma naturale per ordini e richieste.'
+  explanation: "*Zatoz* è la forma sintetica dell'imperativo di *etorri* (venire) per *zu*. È la forma naturale per ordini e richieste."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" significa…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'L''imperativo affermativo più usato si forma semplicemente con il participio: *hartu* (prendi), *eseri* (siediti). Il "per favore" è *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Passami l'acqua, per favore = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "dammi" (forma dell''imperativo NOR-NORI-NORK con *eman*, rivolto a *zu* e a *niri*).'
+  prompt: "Dammi l'acqua, per favore = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"dammi\" (forma dell'imperativo NOR-NORI-NORK con *eman*, rivolto a *zu* e a *niri*). Va bene anche il solo participio: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Alcuni verbi molto frequenti hanno forme sintetiche specifiche per l'imperativo.
 |---|---|---|
 | *etorri* (venire) | **Zatoz** | **Zatozte** |
 | *joan* (andare) | **Zoaz** | **Zoazte** |
-| *ekarri* (portare qui) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (portare qui) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (portare via) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (stare) | **Egon** / **Lasai** (stai calmo!) | **Egon** |
+| *egon* (stare) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ L'imperativo è la forma standard in:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nota culturale:** in basco il tono **imperioso** dell'imperativo si attenua con l'intonazione e il contesto, non così spesso con parafrasi ("potresti..."). Accompagnare l'ordine con *mesedez* o con un sorriso è di solito sufficiente. Se vuoi essere più cortese, dì *eman ahal didazu...?* (puoi darmi...?).
+> **Nota culturale:** in basco il tono **imperioso** dell'imperativo si attenua con l'intonazione e il contesto, non così spesso con parafrasi ("potresti..."). Accompagnare l'ordine con *mesedez* o con un sorriso è di solito sufficiente. Se vuoi essere più cortese, fai la domanda al futuro: *emango didazu...?* / *emango al didazu...?* (me lo dai...?, me lo darai...?).

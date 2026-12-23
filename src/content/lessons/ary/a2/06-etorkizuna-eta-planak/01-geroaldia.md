@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = غادي نمشي. المستقبل كيتكوّن من الـparticipe + *-go* (joan → joango) والفعل المساعد فالحاضر.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: شنو هو المستقبل الصحيح ديال "egin" (دار)؟
+  prompt: "شنو هو المستقبل الصحيح ديال \"egin\" (دار)؟"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'الـparticipes اللي كيساليو بـ *-n* كياخدو *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (*Eginen* كاينة فاللهجة ديال نافارا ولابورد، ولكن المعيار اللي كنقراو كيستعمل *egingo*.)'
+  explanation: "الـparticipes اللي كيساليو بـ *-n* كياخدو *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (*Eginen*، الشكل ديال نافارا وإيبارالدي، حتى هي صحيحة ف batua؛ فهاد الكورس كنتمرنو على *egingo*، اللي منتشرة كتر.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'كمّل: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (الـn كتبقى) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | حرف علة ولا حرف آخر (الباقي) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **ملاحظة على اللهجات:** فنافارا وإيبارالدي غادي تسمع *eginen, joanen* (-en بلاصت -go). صحيح فهاد اللهجات؛ ولكن فالمعيار ديال هاد الكورس كنستعملو **-go**.
+> **ملاحظة على اللهجات:** فنافارا وإيبارالدي غادي تسمع *eginen, joanen* (-en بلاصت -go). وحتى هي batua صحيحة (القاعدة 85 ديال Euskaltzaindia)؛ فهاد الكورس كنستعملو **-go**، الشكل اللي منتشر كتر.
 
 ## التلاتة الكبار: izan، ukan، egon
 

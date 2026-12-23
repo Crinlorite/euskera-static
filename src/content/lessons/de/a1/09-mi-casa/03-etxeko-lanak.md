@@ -27,14 +27,14 @@ exercises:
     es: den Müll rausbringen
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Wie sagt man „das Geschirr spülen“?
+  prompt: "Wie sagt man „das Geschirr spülen“?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (wörtlich „das Geschirr putzen“) = spülen. Man sagt auch "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (wörtlich „das Geschirr putzen“) = spülen. Man sagt auch \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" bedeutet ...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: die Hausarbeiten
-  - eu: garbitu
-    es: putzen
-  - eu: prestatu
-    es: vorbereiten
-  - eu: jaso
-    es: aufräumen
-  - eu: lisatu
-    es: bügeln
-  - eu: ohea jantzi
-    es: das Bett machen
-  - eu: ontziak garbitu
-    es: das Geschirr spülen
-  - eu: harrikoa egin
-    es: spülen (Ausdruck)
-  - eu: arropa lisatu
-    es: die Wäsche bügeln
-  - eu: arropa zabaldu
-    es: die Wäsche aufhängen
-  - eu: zaborra atera
-    es: den Müll rausbringen
-  - eu: erosketak egin
-    es: einkaufen gehen
-  - eu: xurgagailua pasa
-    es: staubsaugen
-  - eu: bazkaria prestatu
-    es: das Essen zubereiten
-  - eu: txakurra paseatu
-    es: mit dem Hund Gassi gehen
-  - eu: Nork egiten du?
-    es: Wer macht es?
-  - eu: egunero
-    es: jeden Tag
-  - eu: astean behin
-    es: einmal pro Woche
+    - { eu: "etxeko lanak", es: "die Hausarbeiten" }
+    - { eu: "garbitu", es: "putzen" }
+    - { eu: "prestatu", es: "vorbereiten" }
+    - { eu: "jaso", es: "aufräumen" }
+    - { eu: "lisatu", es: "bügeln" }
+    - { eu: "ohea jantzi", es: "das Bett machen" }
+    - { eu: "ontziak garbitu", es: "das Geschirr spülen" }
+    - { eu: "harrikoa egin", es: "spülen (Ausdruck)" }
+    - { eu: "arropa lisatu", es: "die Wäsche bügeln" }
+    - { eu: "arropa zabaldu", es: "die Wäsche aufhängen" }
+    - { eu: "zaborra atera", es: "den Müll rausbringen" }
+    - { eu: "erosketak egin", es: "einkaufen gehen" }
+    - { eu: "xurgagailua pasatu", es: "staubsaugen" }
+    - { eu: "bazkaria prestatu", es: "das Essen zubereiten" }
+    - { eu: "txakurra paseatu", es: "mit dem Hund Gassi gehen" }
+    - { eu: "Nork egiten du?", es: "Wer macht es?" }
+    - { eu: "egunero", es: "jeden Tag" }
+    - { eu: "astean behin", es: "einmal pro Woche" }
 ---
 
 In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** (Hausarbeiten) zu sprechen. Im Baskischen stehen die Verben normalerweise im **Partizip** (`-tu`, `-i`, `-n`), der „Wörterbuchform“: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** 
 |---|---|
 | Das Bett machen | *ohea jantzi* |
 | Das Geschirr spülen | *ontziak garbitu* / *harrikoa egin* |
-| Staubsaugen | *xurgagailua pasa* |
+| Staubsaugen | *xurgagailua pasatu* |
 | Die Wäsche aufhängen | *arropa zabaldu* |
 | Die Wäsche bügeln | *arropa lisatu* |
 | Das Bad putzen | *komuna garbitu* |
@@ -125,7 +107,7 @@ In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** 
 
 ## Von der Wörterbuchform zum regelmäßigen Präsens
 
-Wenn eine Handlung regelmäßig wiederholt wird (jeden Tag, jede Woche…), wechselt das Verb in die Form mit `-tzen` + dem Hilfsverb **dut/duzu/du…** (das du bereits von *ukan* kennst):
+Wenn eine Handlung regelmäßig wiederholt wird (jeden Tag, jede Woche…), wechselt das Verb in die Form mit `-tzen` oder `-ten` (die du in Einheit 7 gesehen hast) + dem Hilfsverb **dut/duzu/du…** (das du bereits von *ukan* kennst):
 
 | Person | Beispiel | Deutsch |
 |---|---|---|
@@ -134,7 +116,7 @@ Wenn eine Handlung regelmäßig wiederholt wird (jeden Tag, jede Woche…), wech
 | Berak | *Aitak bazkaria **prestatzen du**.* | Mein Vater bereitet das Essen zu. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Wir gehen einkaufen. |
 
-> In dieser Lektion musst du die Konjugation nicht beherrschen. Merke dir einfach das Muster **`-tzen` + dut/du**, um über Routinen zu sprechen.
+> In dieser Lektion musst du die Konjugation nicht beherrschen. Merke dir einfach das Muster **`-t(z)en` + dut/du**, um über Routinen zu sprechen.
 
 ## Häufigkeit
 

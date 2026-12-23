@@ -100,15 +100,15 @@ Laaj ci bar bi mooy benn ci li gëna am njariñ ci li ngay mën wax ci euskera. 
 
 Loolu moo la fay 80% ci anam yi. Xoolal ñaari yoon:
 
-1. Tur (nom) bi ñàkk na `-a` ci muj bu mu àndee ak **bat**: *kafea* → *kafe bat*.
+1. Tur (nom) bi ñàkk na `-a` ci muj bu mu àndee ak **bat**: *kafea* → *kafe bat*. Su `-a` bokkee ci baat bi te du artikul (*gazta*, *tortilla*), toog na: *gazta bat*, *tortilla bat*.
 2. **mesedez** ci muj la, ak taxawaay bu gàtt ci diggante.
 
 | Lu ngay laaj | Ci euskera |
 |---|---|
 | Benn kafe | *Kafe bat, mesedez.* |
-| Benn biyeer bu tuuti | *Zurito bat, mesedez.* |
+| Benn zurito (xaaj biyeer) | *Zurito bat, mesedez.* |
 | Benn ndox | *Ur bat, mesedez.* |
-| Benn sàngara su xonq | *Ardo gorri bat, mesedez.* |
+| Benn sàngara su xonq | *Ardo beltz bat, mesedez.* |
 | Benn sàngara su pom | *Sagardo bat, mesedez.* |
 
 ## Soppi yu am jëf (verbe)

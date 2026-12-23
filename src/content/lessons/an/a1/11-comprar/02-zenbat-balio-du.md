@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* ye a formula curta y muito frecuent pa "cuánto ye?" a la fin d''a compra.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"O kilo ye a 5 euros" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: Pa prezios "a X euros" se fa servir o inesivo plural *eurotan* ("en euros").
+  prompt: "\"O kilo ye a 5 euros\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "Pa prezios \"a X euros\" se fa servir o inesivo sin articlo, porque leva un numero debant: *eurotan* (\"en euros\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ Bi ha dos estructuras frecuents:
 - **Kiloa X eurotan dago** — O kilo ye a X euros.
    - *Kiloa hamar eurotan dago.* → O kilo ye a 10 euros.
 
-> *Eurotan* ye "en euros" (inesivo plural). En a fabla diaria tamién ye muito común sentir simplament "*Hamar euro*" sin verbo, igual que en aragonés.
+> *Eurotan* ye "en euros" (inesivo sin articlo, por o numero que leva debant). En a fabla diaria tamién ye muito común sentir simplament "*Hamar euro*" sin verbo, igual que en aragonés.
 
 ## Si lo ves caro u barato
 

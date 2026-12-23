@@ -22,14 +22,14 @@ exercises:
   explanation: '*-egi* ديال الوحدة 04 (gehiegi/gutxiegi) مستعمل مع القياس: handi**egi**a = كبير بزاف؛ txiki**egi**a = صغير بزاف.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: بغيتي ترجع شي حاجة وتاخد فلوسك. كتقول…
+  prompt: "بغيتي ترجع شي حاجة وتاخد فلوسك. كتقول…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = رجّع الفلوس. *Itzuli* هو النجم ديال هاد الدرس: رجّع حاجة وحتى رجع (من بلاصة).'
+  explanation: "*Dirua itzuliko didazue?* = واش ترجعو ليا الفلوس؟ *Itzuli* هو النجم ديال هاد الدرس: رجّع حاجة وحتى رجع (من بلاصة). رد البال: *Dirua itzuli nahi nuke* غادي تكون \"(أنا) كنت بغيت نرجع الفلوس\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: باش تبدل ولا ترجع شي حاجة، تقريبا ديما غادي يطلبو منك…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = البون/التيكي. بلا تيكي ما كاين والو (حتى رجوع).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: واش نقدر نقيس هاد السروال؟ = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = قاس (الحوايج). مع ahalera: probatu **ditzaket** (الجمع: "praka" كتجي فالجمع فالباسكية، بحال "les pantalons" ولا "des lunettes" فالفرنسية).'
+  prompt: "واش نقدر نقيس هاد السروال؟ = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = قاس (الحوايج). مع ahalera: probatu **ditzaket** ولا، بالجدر، **proba ditzaket** (الجمع: \"praka\" كتجي فالجمع فالباسكية، بحال \"les pantalons\" ولا \"des lunettes\" فالفرنسية)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: جاني صغير؛ بغيت نبدلو = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: قاس (الحوايج)
-  - eu: probalekua
-    es: بلاصة القياس
-  - eu: neurria / talla
-    es: القياس (التاي)
-  - eu: ondo geratzen zait
-    es: جاني مزيان
-  - eu: txikiegia
-    es: صغير بزاف
-  - eu: handiegia
-    es: كبير بزاف
-  - eu: aldatu
-    es: بدّل
-  - eu: itzuli
-    es: رجّع
-  - eu: dirua itzuli
-    es: رجّع الفلوس
-  - eu: tiketa
-    es: التيكي
-  - eu: merkealdiak
-    es: الصولد
-  - eu: deskontua
-    es: التخفيض
-  - eu: beste kolore batean
-    es: بلون آخر
-  - eu: akats bat dauka
-    es: فيه عيب
+    - { eu: "probatu", es: "قاس (الحوايج)" }
+    - { eu: "probagela", es: "بلاصة القياس" }
+    - { eu: "neurria / talla", es: "القياس (التاي)" }
+    - { eu: "ondo geratzen zait", es: "جاني مزيان" }
+    - { eu: "txikiegia", es: "صغير بزاف" }
+    - { eu: "handiegia", es: "كبير بزاف" }
+    - { eu: "aldatu", es: "بدّل" }
+    - { eu: "itzuli", es: "رجّع" }
+    - { eu: "dirua itzuli", es: "رجّع الفلوس" }
+    - { eu: "tiketa", es: "التيكي" }
+    - { eu: "merkealdiak", es: "الصولد" }
+    - { eu: "deskontua", es: "التخفيض" }
+    - { eu: "beste kolore batean", es: "بلون آخر" }
+    - { eu: "akats bat dauka", es: "فيه عيب" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ exercises:
 | الدارجة | الباسكية |
 |---|---|
 | واش نقدر نقيسو؟ | *Probatu dezaket?* |
-| بلاصة القياس | *probalekua* |
+| بلاصة القياس | *probagela* |
 | القياس | *neurria / talla* |
 | شمن قياس كتلبس؟ | *Zein neurri erabiltzen duzu?* |
 | جاني مزيان / ما جانيش | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ exercises:
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ exercises:
 
 ## الصولد والأثمنة (مراجعة بنكهة)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — كاين الصولد: كلشي بـ 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — كاين الصولد: كلشي بـ 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — مع التخفيض، غير 19,95 €.
 >

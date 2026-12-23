@@ -48,10 +48,9 @@ exercises:
   explanation: „Mekanikaria” to mechanik, zazwyczaj pracuje w warsztatach samochodowych.
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Jestem studentem/studentką = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '„Ikaslea” = student/ka. Pamiętaj: w języku baskijskim „jestem X” mówi się „Ni X-a naiz”, z rzeczownikiem + rodzajnikiem „-a”.'
+  prompt: "Jestem studentem/studentką = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "„Ikaslea” = student/ka. Pamiętaj: w języku baskijskim „jestem X” mówi się „Ni X-a naiz”, z rzeczownikiem + rodzajnikiem „-a”."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Jeśli się przyjrzysz, wiele zawodów ma typowe przyrostki:
 
 - **`-ari` / `-lari`** → „ten/ta, kto się zajmuje…”: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → „ten/ta, kto robi…”: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → „opiekun/ka / strażnik/czka…”: *erizain* (opiekun/ka chorych = pielęgniarz/pielęgniarka), *atezaina* (dozorca/dozorczyni).
+- **`-zain`** → „opiekun/ka / strażnik/czka…”: *erizain* (opiekun/ka chorych = pielęgniarz/pielęgniarka), *atezaina* (dozorca/dozorczyni).
 - **`-tzaile`** → forma produktywna: *saltzailea* (sprzedawca/sprzedawczyni), *suhiltzailea* (strażak/strażaczka).
 
 Umiejętność rozpoznawania tych przyrostków pomoże ci **odgadnąć** nowe zawody bez słownika.

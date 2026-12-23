@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (palla basca) si gioca nel *frontoia*. Gli altri: nuoto, ciclismo e canottaggio.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Mi alleno due volte a settimana = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = allenarsi (anche *entrenatu*). *Astean bitan* = due volte a settimana.'
+  prompt: "Mi alleno due volte a settimana = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = allenarsi; va con NOR: entrenatzen naiz. *Astean bitan* = due volte a settimana."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: So nuotare abbastanza bene = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = nuotare; con *jakin*: igeri dakit (so nuotare). Come *hitz egiten dakit* — abilità con JAKIN.'
+  prompt: "So nuotare abbastanza bene = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = nuotare; con *jakin*: igeri dakit (so nuotare); anche *igerian dakit*. Come *hitz egiten dakit* — abilità con JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Seconda tappa dell'unità: **lo sport** — quello da fare e quello da guardare.
 |---|---|
 | *pilota* | la palla basca, nel *frontoia* |
 | *arrauna* | il canottaggio — le *traineras* e la bandiera de La Concha |
-| *herri kirolak* | sport rurale: *aizkora* (ascia), *harri-jasotzea* (pietra), *soka-tira* |
+| *herri kirolak* | sport rurale: *aizkora* (ascia), *harri-jasotzea* (pietra), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Sabato c'è una partita di palla basca nel frontone del paese.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — A settembre guardiamo le regate: a tifare per la *trainera* del nostro paese!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — A settembre guardiamo le regate: a tifare per la *trainera* del nostro paese!
 
 ## Praticare: i verbi
 

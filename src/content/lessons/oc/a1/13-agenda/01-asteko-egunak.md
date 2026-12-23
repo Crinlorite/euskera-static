@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — fin de setmana, literaument "eth finau de setmana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Vau ath gimnàs eth deluns" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* en dies = "eth". *Astelehenean* — "eth deluns".'
+  prompt: "\"Vau ath poliesportiu eth deluns\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* en dies = \"eth\". *Astelehenean* — \"eth deluns\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Toti es deluns" = ___'
@@ -105,7 +103,7 @@ Abantes de parlar de plans e agenda, repassam es dies dera setmana e aprenem a a
 | *larunbata* | dissabte | larun + bata |
 | *igandea* | dimenge | dia festiu istoric |
 
-> **Pista de memòria:** eth mot **aste** (setmana) apareish ath començament des dies laboraus. *Astelehen-, astear-, asteazken-* compden quasi en votz nauta eth començament, miei e finau dera setmana.
+> **Pista de memòria:** eth mot **aste** (setmana) apareish ath començament des dies laboraus. *Astelehen-, astearte-, asteazken-* compden quasi en votz nauta eth començament, miei e finau dera setmana.
 
 ## Díder "eth deluns" — sufix `-(e)an`
 
@@ -117,7 +115,7 @@ Entà datar un eveniment s'ahig `-(e)an` ath dia:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Entà frequéncia regulara:
 - *larunbatero* — toti es dissabtes
 - *egunero* — cada dia
 - *astero* — cada setmana
-- *astebururo* — cada fin de setmana
+- *asteburuero* — cada fin de setmana
 
 ## Dia + activitat: exemples
 
 | Basc | Aranés |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Eth deluns vau ath gimnàs. |
+| *Astelehenean kiroldegira noa.* | Eth deluns vau ath poliesportiu. |
 | *Asteartean euskara klasea dut.* | Eth dimars è classe de basc. |
 | *Ostiralean parranda egiten dugu.* | Eth diuendres gessim de hèsta. |
 | *Larunbatean familiaren etxera joango naiz.* | Eth dissabte anarè a casa dera familha. |

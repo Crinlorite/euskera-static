@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = eth sendèr (bide + zidor, camin estret). Per on passe eth vertadèr mendizale.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: Er arriu passe pera val = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = era val; damb -tik: haranetik. Era pista te da eth mot; tu i metes era raiç.'
+  prompt: "Er arriu passe pera val = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = era val; damb -tik: haran**e**tik (darrèr consonanta, es nòms comuns i meten ua -e- d'enlaç; compare damb mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Auem baishat deth tuc = gailurretik ___ gara.

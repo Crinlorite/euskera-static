@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (за начало) + *entsalada hartuko dut* (ще взема салата). Типична структура.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"За мен — рибата" се казва…'
+  prompt: "\"За мен — рибата\" се казва…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "за мен" (предназначение). Това е естествената формула при поръчка на обща маса.'
+  explanation: "*Niretzat* — \"за мен\" (предназначение). Това е естествената формула при поръчка на обща маса."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: За да попиташ "а за теб?" своя спътник = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Какво искаш?
-  - eu: Zer hartuko duzu?
-    es: Какво ще вземеш?
-  - eu: Hartuko dut...
-    es: Ще взема...
-  - eu: Niretzat...
-    es: За мен...
-  - eu: Eta zuretzat?
-    es: А за теб?
-  - eu: Hasteko...
-    es: За начало...
-  - eu: Bigarrenerako...
-    es: За второ...
-  - eu: Postrerako...
-    es: За десерт...
-  - eu: Edateko, ardo gorria
-    es: За пиене — червено вино
-  - eu: Nahiago dut...
-    es: Предпочитам...
-  - eu: Ez dut nahi
-    es: Не искам
-  - eu: Ez zait gustatzen
-    es: Не ми харесва
+    - { eu: "Zer nahi duzu?", es: "Какво искаш?" }
+    - { eu: "Zer hartuko duzu?", es: "Какво ще вземеш?" }
+    - { eu: "Hartuko dut...", es: "Ще взема..." }
+    - { eu: "Niretzat...", es: "За мен..." }
+    - { eu: "Eta zuretzat?", es: "А за теб?" }
+    - { eu: "Hasteko...", es: "За начало..." }
+    - { eu: "Bigarrenerako...", es: "За второ..." }
+    - { eu: "Postrerako...", es: "За десерт..." }
+    - { eu: "Edateko, ardo beltza", es: "За пиене — червено вино" }
+    - { eu: "Nahiago dut...", es: "Предпочитам..." }
+    - { eu: "Ez dut nahi", es: "Не искам" }
+    - { eu: "Ez zait gustatzen", es: "Не ми харесва" }
 ---
 
 Този урок събира формулите за поръчване на масата: как да подредиш lehen/bigarren/postrea, как да кажеш "за мен" и как да изразиш предпочитания.
@@ -131,10 +119,10 @@ exercises:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Културна бележка:** в малките ресторанти много често един от сътрапезниците поръчва за цялата група (*Niretzat legatza eta beretzat haragia* — за мен мерлуза, а за него/нея месо). Затова *niretzat / zuretzat / beretzat* са много полезни думи още от първия ден.

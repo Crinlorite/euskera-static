@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" معناها…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": هنا \"banaiz\" معناها…"
   options:
-  - أنا كاين
-  - أنا هو
-  - إلا كنت
-  - ماشي أنا
+    - "أنا كاين"
+    - "أنا هو"
+    - "إلا كنت"
+    - "ماشي أنا"
   answer: 2
-  explanation: '*Ba-* ملي كتزاد قدام الفعل فالسياق المناسب كتعطي الشرط: *banaiz* = "إلا كنت". الاستعمال الآخر ديال *ba-* (التأكيد "إيه، أنا هو") كيبان فسياقات أخرى.'
+  explanation: "*Ba-* ملي كتزاد قدام الفعل فالسياق المناسب كتعطي الشرط: *banaiz* = \"إلا كنت\". الاستعمال الآخر ديال *ba-* (التأكيد \"إيه، أنا هو\") كيبان فسياقات أخرى."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" معناها…'

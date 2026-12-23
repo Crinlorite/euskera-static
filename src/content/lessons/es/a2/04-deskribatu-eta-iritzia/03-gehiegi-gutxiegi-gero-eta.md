@@ -30,7 +30,7 @@ exercises:
     type: flashcards
     cards:
       - { eu: 'gehiegi', es: 'demasiado' }
-      - { eu: 'gutxiegi', es: 'muy poco / insuficiente' }
+      - { eu: 'gutxiegi', es: 'demasiado poco / insuficiente' }
       - { eu: 'handiegia', es: 'demasiado grande' }
       - { eu: 'txikiegia', es: 'demasiado pequeño' }
       - { eu: 'garestiegia', es: 'demasiado caro' }
@@ -47,7 +47,7 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: 'gehiegi jan', es: 'comer demasiado' }
-      - { eu: 'gutxiegi lo egin', es: 'dormir poco / insuficiente' }
+      - { eu: 'gutxiegi lo egin', es: 'dormir demasiado poco' }
       - { eu: 'gero eta hotzago', es: 'cada vez más frío' }
       - { eu: 'gero eta gutxiago', es: 'cada vez menos' }
       - { eu: 'pixka bat berandu', es: 'un poco tarde' }
@@ -90,7 +90,7 @@ Como adverbios independientes:
 | Demasiado | *gehiegi* |
 | Demasiado poco / insuficiente | *gutxiegi* |
 | Demasiada gente | *jende **gehiegi*** |
-| Muy poca agua | *ur **gutxiegi*** |
+| Demasiado poca agua | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — He comido demasiado.
 >
@@ -145,13 +145,13 @@ Para matizar las comparaciones:
 | Algo | *zerbait / zertxobait* | *Zertxobait txikiagoa* (algo más pequeño) |
 | Bastante | *dezente* | *Dezente hobea* (bastante mejor) |
 | Mucho | *askoz* | *Askoz hobea* (mucho mejor) |
-| Muchísimo | *askoz hobea / askoz garestiagoa* | |
+| Muchísimo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Esta casa es mucho más grande que la tuya.
 >
 > *Pixka bat goizago etorriko naiz.* — Vendré un poco antes.
 
-## *Hain... ezen* / *hainbeste...* (registro alto)
+## *Hain... ezen* (registro alto) / *hainbeste...*
 
 Más allá de A2 estricto, conviene reconocer:
 

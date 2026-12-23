@@ -101,7 +101,7 @@ A2 ábrete la puerta a falar de cómo te sientes físicamente: cuándo tas malu,
 
 ## Cómo dicir "to malu"
 
-N'eusquera tienes dos formes frecuentes:
+N'eusquera tienes delles formes frecuentes:
 
 - **Gaixorik nago.** — To malu/a. (estáu puntual, con *egon*)
 - **Ez nago ondo.** — Nun to bien.
@@ -149,7 +149,7 @@ Otra forma mui frecuente, sobremanera cuando daqué te duel "agora mesmo":
 | ¿Qué te pasa? / ¿Qué tienes? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | ¿Dende cuándo? | *Noiztik?* |
 | ¿Duélete? | *Min ematen dizu?* |
-| Toma una pastiya cada ocho hores | *Hartu pilula bat zortzi orduro* |
+| Toma una pastiya cada ocho hores | *Hartu pilula bat zortzi orduan behin* |
 | Descansa | *Hartu atseden* |
 | Vuelvi dientro d'una selmana | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Otra forma mui frecuente, sobremanera cuando daqué te duel "agora mesmo":
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Nota cultural:** n'Euskal Herria *"botikaria"* (farmacéuticu/a) sigue siendo, en munchos pueblos pequeños, la primer consulta pa problemes leves: catarros, picadures, mareos. La farmacia funciona como filtru enantes del médicu de cabecera.

@@ -205,7 +205,7 @@ Pentru a exprima **cauza** („pentru că”), ai două opțiuni:
 
 1. **Nu uita de dubla față: -ela la afirmativ, -enik la negativul de opinie.**
 2. **Sufixul -ela se atașează verbului conjugat**, nu participiului: *etorriko da → etorriko **dela***.
-3. **Româna folosește conjunctivul pentru a exprima îndoiala**, în bască nu există o diferență clară: *uste dut ondo dagoela* (cred că este bine) și *zalantza dut ondo dagoenik* (mă îndoiesc că este bine) folosesc forme diferite, dar nu un „conjunctiv” formal.
+3. **În română, „cred că este bine” și „nu cred că este bine” nu schimbă modul verbului**; în bască nu există o diferență netă de tip „conjunctiv”: *uste dut ondo dagoela* (cred că este bine) și *ez dut uste ondo dagoenik* (nu cred că este bine) folosesc sufixe diferite, dar nu un „conjunctiv” formal.
 
 > **Notă pedagogică:** formula *Nire ustez + propoziție + -lako + propoziție* este probabil cel mai eficient instrument de nivel A2 pentru a exprima opinii și a argumenta. Exemplu model:
 >

@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: les vêtements
-  - eu: oinetakoak
-    es: les chaussures
-  - eu: osagarriak
-    es: les accessoires
-  - eu: gerrikoa
-    es: la ceinture
-  - eu: eskularruak
-    es: les gants
-  - eu: lepokoa
-    es: le collier / l'écharpe
-  - eu: bufanda
-    es: l'écharpe
-  - eu: txapela
-    es: le béret
-  - eu: kapela
-    es: le chapeau
-  - eu: neurria
-    es: la taille / la mesure
-  - eu: probatu
-    es: essayer
-  - eu: aldagela
-    es: la cabine d'essayage
-  - eu: etxebizitza
-    es: le logement
-  - eu: pisua
-    es: l'appartement
-  - eu: alokairuan
-    es: à louer
-  - eu: salgai
-    es: à vendre
-  - eu: jabea
-    es: le propriétaire
-  - eu: maizterra
-    es: le locataire
-  - eu: auzoa
-    es: le quartier
-  - eu: lorategia
-    es: le jardin
-  - eu: terraza
-    es: la terrasse
-  - eu: garajea
-    es: le garage
+    - { eu: "jantziak", es: "les vêtements" }
+    - { eu: "oinetakoak", es: "les chaussures" }
+    - { eu: "osagarriak", es: "les accessoires" }
+    - { eu: "gerrikoa", es: "la ceinture" }
+    - { eu: "eskularruak", es: "les gants" }
+    - { eu: "lepokoa", es: "le collier / l'écharpe" }
+    - { eu: "bufanda", es: "l'écharpe" }
+    - { eu: "txapela", es: "le béret" }
+    - { eu: "kapela", es: "le chapeau" }
+    - { eu: "neurria", es: "la taille / la mesure" }
+    - { eu: "probatu", es: "essayer" }
+    - { eu: "probagela", es: "la cabine d'essayage" }
+    - { eu: "etxebizitza", es: "le logement" }
+    - { eu: "pisua", es: "l'appartement" }
+    - { eu: "alokairuan", es: "à louer" }
+    - { eu: "salgai", es: "à vendre" }
+    - { eu: "jabea", es: "le propriétaire" }
+    - { eu: "maizterra", es: "le locataire" }
+    - { eu: "auzoa", es: "le quartier" }
+    - { eu: "lorategia", es: "le jardin" }
+    - { eu: "terraza", es: "la terrasse" }
+    - { eu: "garajea", es: "le garage" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ Au niveau A1, tu as vu le vocabulaire de base des **vêtements** et de la **mais
 | Avez-vous une taille plus grande ? | *Neurri **handiagorik** baduzu?* |
 | Une taille plus petite, s'il vous plaît | *Neurri txikiago bat, mesedez* |
 | Est-ce que je peux l'essayer ? | *Proba dezaket?* |
-| La cabine d'essayage | *Aldagela* |
+| La cabine d'essayage | *Probagela* |
 | Combien ça coûte ? | *Zenbat balio du?* |
 | C'est en solde | *Beherapenetan dago* |
 | Je le prends | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ Au niveau A1, tu as vu le vocabulaire de base des **vêtements** et de la **mais
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* mooy njëkk; *gero* mooy gannaaw; *azkenean* mooy ci muj. Mooy toftaliku bu taxaw ngir boole jëf.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Ngir wax nataal bu ginnaaw (naka bés bi nekke, fu ñu nekke) ci nettali, ban pase nga jëfandikoo?
+  prompt: "Ngir wax nataal bu ginnaaw (naka bés bi nekke, fu ñu nekke) ci nettali, ban pase nga jëfandikoo?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Prezan
-  - Pase bu jege (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Prezan"
+    - "Pase bu jege (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: Nataal bi, nettali bi ak lu doon dañuy nekk ci pase bu jeexul. Jëf yu benn yoon yu di yóbbaale nettali bi dañuy nekk ci burutua.
+  explanation: "Nataal bi, nettali bi ak lu doon dañuy nekk ci pase bu jeexul. Jëf yu benn yoon yu di yóbbaale nettali bi dañuy nekk ci burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Am na benn weer dem naa Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Njàng bii dafay **boole**: mu boole pase bu jeex, pase bu jeexul ak melokaan bu
 Li nga am:
 
 - *Iragan burutua* (njàng 1 ak 2): jëf bu benn yoon.
-- *Iragan ez burutua* (njàng 4): lu doon walla nettali.
+- *Iragan ez-burutua* (njàng 4): lu doon walla nettali.
 - Jëf yu dajee ci pase (njàng 3): dañuy nettali nataal bu ci yoon.
 - Firndeer yu jamono ci pase (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ Melokaan yii dañuy feeñ ci bépp jaar-jaar walla nettali bu bopp:
 Seetal anam bi:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (jëf yu benn yoon).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (nataal, ginnaaw, lu doon).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (nataal, ginnaaw, lu doon).
 
 ## Naka nga def sa nettali
 
@@ -189,6 +189,6 @@ Togg bu jëf ngir A2:
 | Naka sa dëkk nekke? | *Nolakoa zen zure herria?* |
 | Lutax nga soppi kër? | *Zergatik aldatu zinen etxez?* |
 
-> **Jéem A2:** bindal sa jaar-jaar bu gàtt ci juróom kàddu, nga boole burutua ak ez burutua. Tambali ci *jaio nintzen*, toppal ak nataal bu sa ndaw (*bizi ginen, etxean...*), toftaliku ñett jëf yu am solo te nga tëj ci prezan.
+> **Jéem A2:** bindal sa jaar-jaar bu gàtt ci juróom kàddu, nga boole burutua ak ez-burutua. Tambali ci *jaio nintzen*, toppal ak nataal bu sa ndaw (*bizi ginen, etxean...*), toftaliku ñett jëf yu am solo te nga tëj ci prezan.
 
 > **Kàddu ci aada:** jaar-jaar ak *bizipen-kontaketak* xeetu mbind la bu bare ci jàng euskera bu mag. Lu néew bépp téere A2 am na laajante ak mag, bindkat, sportkat. Mooy yoon bu gëna baax ngir dëgëral pase, te itam ngir xam nit yu mel ni Bernardo Atxaga, Itziar Ituño walla Mikel Erentxun.

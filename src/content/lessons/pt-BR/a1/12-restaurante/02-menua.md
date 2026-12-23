@@ -130,7 +130,7 @@ O garçom costuma perguntar:
 Saladas, sopas e leguminosas são comuns:
 
 - *entsalada mistoa* — salada mista
-- *errusiar entsalada* — salada russa
+- *entsalada errusiarra* — salada russa
 - *zopa* — sopa
 - *porrusalda* — sopa de alho-poró e batata
 - *babarrunak* — feijão
@@ -160,7 +160,8 @@ Sobremesas clássicas nos *jatetxeak* bascos:
 
 ## Edariak (bebidas)
 
-- *ardo gorria / beltza* — vinho tinto
+- *ardo beltza* — vinho tinto
+- *ardo gorria* — vinho rosé ou clarete
 - *ardo zuria* — vinho branco
 - *garagardoa* — cerveja
 - *sagardoa* — sidra

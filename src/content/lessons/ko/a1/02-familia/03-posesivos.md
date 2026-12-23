@@ -51,7 +51,7 @@ exercises:
 |---|---|---|---|
 | ni | **nire** | nire ama | 나의 어머니 |
 | zu | **zure** | zure aita | 너의 아버지 |
-| hura | **bere** | bere arreba | 그의/그녀의 여자 형제 |
+| hura | **bere** | bere arreba | 그의 여자 형제 |
 | gu | **gure** | gure etxea | 우리의 집 |
 | zuek | **zuen** | zuen lagunak | 너희의 친구들 |
 | haiek | **beren** | beren autoa | 그들의 차 |
@@ -65,4 +65,4 @@ exercises:
 - *Nire aita Mattin da.* — 나의 아버지는 Mattin입니다.
 - *Zure ama nongoa da?* — 너의 어머니는 어디 출신인가요?
 - *Bere arreba Donostiakoa da.* — 그의/그녀의 여자 형제는 도노스티아 출신입니다.
-- *Gure aiton-amonak Bilbon bizi dira.* — 우리의 조부모님은 빌바오에 사십니다.
+- *Gure aitona-amonak Bilbon bizi dira.* — 우리의 조부모님은 빌바오에 사십니다.

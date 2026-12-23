@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = trabucado: okerreko zenbakia = número trabucado. Ocupado sería *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Podo deixar unha mensaxe? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = deixar unha mensaxe. Co *dezaket* (podo) da ahalera que xa coñeces.'
+  prompt: "Podo deixar unha mensaxe? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = deixar unha mensaxe. Co *dezaket* (podo) da ahalera que xa coñeces, o verbo vai en raíz: **utz** dezaket (tamén se admite *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Chamareite máis tarde = geroago ___ dizut.
@@ -109,13 +108,13 @@ Falar por teléfono noutro idioma impón — non ves a cara, non hai xestos. Por
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Fíxate: *esan behar diot* (teño que lle dicir), *esango diot* (heille dicir), *deituko didala* (que me chame) — o NOR-NORI-NORK da unidade 03 mandando no teléfono. Chamar é *deitu* + NORI: *deitu diot* (chameille), *deituko dizut* (chamareite).
+Fíxate: *esan behar diot* (teño que lle dicir), *esango diot* (heille dicir), *deitzeko* (que me chame: os recados que son unha petición van con *-t(z)eko*; os que son unha información, con *-la*, como *bilera bihar dela*) — o NOR-NORI-NORK da unidade 03 mandando no teléfono. Chamar é *deitu* + NORI: *deitu diot* (chameille), *deituko dizut* (chamareite).
 
 ## Problemas técnicos (os clásicos)
 

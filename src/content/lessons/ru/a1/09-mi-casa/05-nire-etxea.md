@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = сколько, "gela" = комната, "ditu" = имеет (несколько объектов).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Мой дом светлый = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = светлый (от "argi" = свет + суффикс -tsu, обозначающий изобилие).'
+  prompt: "Мой дом светлый = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = светлый (от \"argi\" = свет + суффикс -tsu, обозначающий изобилие). Подходит и \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" означает...'
@@ -135,7 +134,7 @@ exercises:
 
 Составьте свой собственный абзац, отвечая в следующем порядке:
 
-1. **Non bizi zara?** (Где ты живёшь?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Где ты живёшь?) → *X-(e)n bizi naiz* с топонимами (*Bilbon*, *Gasteizen*) или *X-(e)an bizi naiz* с нарицательными (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Какой он?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Сколько в нём комнат?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Что в нём есть?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

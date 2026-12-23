@@ -109,7 +109,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Как се залепва **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Ако завършва на гласна, -n; иначе -en. Ухото ти ще свикне само за два дни.)
+Как се залепва **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Няма правило в един ред: *da, gara, zara, dira* сменят *-a* с *-en*; *du, dago* и завършващите на съгласна добавят *-en*; тези, които завършват на белег за лице —*duzu, dugu, dute*— и *dauka*, само *-n*; крайното *-t* става *-da-*. Ухото ти ще свикне само за два дни.)
 
 ## "Ea" — думата жокер
 
@@ -149,6 +149,6 @@ exercises:
 
 > *Esan dit etorriko **dela**.* — Каза ми, **че** ще дойде. (твърдение → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Попита ме **дали** ще дойда. (въпрос → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Попита ме **дали** ще дойде. (въпрос → **-n**)
 
 **Че = -la · Дали = (ea) -n.** С този пищов урокът е спечелен.

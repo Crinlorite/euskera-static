@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = 리셉션 (*hartu*, 받다에서 유래). 다른 보기: 수영장, 주방, 엘리베이터.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: '"2박 예약을 했습니다" = bi gauetarako ___ egin dut.'
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = 예약하다. *Bi gauetarako* = 2박 동안 (향격 -rako).'
+  prompt: "\"2박 예약을 했습니다\" = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = 예약하다. *Bi gautarako* = 2박 동안 (향격: *bi*가 있으면 *gau*는 부정형, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: '"몇 시에 체크아웃해야 하나요?" = zer ordutan utzi behar da ___?'
@@ -106,9 +105,9 @@ exercises:
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — 안녕하세요, 다음 주말 예약을 하고 싶습니다.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — 더블룸 하나, 2박으로 부탁합니다.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — 더블룸 하나, 2박으로 부탁합니다.
 >
-> ***Gosaria barne** dago?* — 조식이 포함되어 있나요?
+> ***Gosaria barne** da?* — 조식이 포함되어 있나요?
 >
 > ***Zenbat da gaua**?* — 1박에 얼마인가요?
 
@@ -116,7 +115,7 @@ exercises:
 
 ## 리셉션에서
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

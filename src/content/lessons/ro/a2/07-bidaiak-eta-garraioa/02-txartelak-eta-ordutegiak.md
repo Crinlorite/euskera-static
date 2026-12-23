@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = peronul. Anunțurile din stațiile Euskotren și Renfe repetă asta toată ziua: *2. nasatik aterako da* (va pleca de la peronul 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: La ce oră pleacă următorul tren? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (a pleca) la prezentul obișnuit: zer ordutan **ateratzen** da? Pentru sosire: *iristen da*.'
+  prompt: "La ce oră pleacă următorul tren? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (a pleca) la prezentul obișnuit: zer ordutan **ateratzen** da? Pentru sosire: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Autobuzul are întârziere = autobusa berandu ___.
@@ -135,7 +134,7 @@ A doua oprire: **să cumperi biletul și să nu pierzi trenul**. Aici refoloseș
 | Română | Bască |
 |---|---|
 | Are întârziere | *berandu dabil* |
-| Ajunge la timp | *garaiz iritsi da* |
+| A ajuns la timp | *garaiz iritsi da* |
 | S-a anulat | *bertan behera geratu da* |
 | Este grevă | *greba dago* |
 

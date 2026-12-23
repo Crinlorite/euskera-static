@@ -32,14 +32,14 @@ exercises:
   explanation: 移动 + **-tzera**：ikastera etorri naiz（我来学习），bazkaltzera noa（我去吃饭）。
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: “我来帮你” = ……
+  prompt: "“我来帮你” = ……"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: Etorri（移动）+ laguntz**era** = 我来帮助（你）。其他选项的意思是：“这是为了帮助你的”、“我帮助了你”以及“你正在帮助我”。
+  explanation: "Etorri（移动）+ laguntz**era** = 我来帮助（你）。其他选项的意思是：“这是为了帮助你的”、“我帮助了你”以及“你正在帮助我”。"
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: 我需要眼镜来阅读 = betaurrekoak behar ditut ___。

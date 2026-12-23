@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: 衣服
-  - eu: oinetakoak
-    es: 履物
-  - eu: osagarriak
-    es: アクセサリー／小物
-  - eu: gerrikoa
-    es: ベルト
-  - eu: eskularruak
-    es: 手袋
-  - eu: lepokoa
-    es: ネックレス／マフラー
-  - eu: bufanda
-    es: マフラー
-  - eu: txapela
-    es: ベレー帽
-  - eu: kapela
-    es: 帽子
-  - eu: neurria
-    es: サイズ／寸法
-  - eu: probatu
-    es: 試着する
-  - eu: aldagela
-    es: 試着室
-  - eu: etxebizitza
-    es: 住居
-  - eu: pisua
-    es: アパート／マンション
-  - eu: alokairuan
-    es: 賃貸
-  - eu: salgai
-    es: 販売中
-  - eu: jabea
-    es: 家主／オーナー
-  - eu: maizterra
-    es: 借主／入居者
-  - eu: auzoa
-    es: 地区／近所
-  - eu: lorategia
-    es: 庭
-  - eu: terraza
-    es: テラス
-  - eu: garajea
-    es: ガレージ
+    - { eu: "jantziak", es: "衣服" }
+    - { eu: "oinetakoak", es: "履物" }
+    - { eu: "osagarriak", es: "アクセサリー／小物" }
+    - { eu: "gerrikoa", es: "ベルト" }
+    - { eu: "eskularruak", es: "手袋" }
+    - { eu: "lepokoa", es: "ネックレス／マフラー" }
+    - { eu: "bufanda", es: "マフラー" }
+    - { eu: "txapela", es: "ベレー帽" }
+    - { eu: "kapela", es: "帽子" }
+    - { eu: "neurria", es: "サイズ／寸法" }
+    - { eu: "probatu", es: "試着する" }
+    - { eu: "probagela", es: "試着室" }
+    - { eu: "etxebizitza", es: "住居" }
+    - { eu: "pisua", es: "アパート／マンション" }
+    - { eu: "alokairuan", es: "賃貸" }
+    - { eu: "salgai", es: "販売中" }
+    - { eu: "jabea", es: "家主／オーナー" }
+    - { eu: "maizterra", es: "借主／入居者" }
+    - { eu: "auzoa", es: "地区／近所" }
+    - { eu: "lorategia", es: "庭" }
+    - { eu: "terraza", es: "テラス" }
+    - { eu: "garajea", es: "ガレージ" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ A1では**衣服**と**家**に関する基本的な語彙を学びました。A
 | もっと大きいサイズはありますか？ | *Neurri **handiagorik** baduzu?* |
 | もっと小さいサイズをお願いします | *Neurri txikiago bat, mesedez* |
 | 試着してもいいですか？ | *Proba dezaket?* |
-| 試着室 | *Aldagela* |
+| 試着室 | *Probagela* |
 | いくらですか？ | *Zenbat balio du?* |
 | セール中です | *Beherapenetan dago* |
 | これをください | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ A1では**衣服**と**家**に関する基本的な語彙を学びました。A
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

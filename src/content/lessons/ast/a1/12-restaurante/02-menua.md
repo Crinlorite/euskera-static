@@ -130,7 +130,7 @@ El camareru suel preguntar:
 Ensadaes, sopes y llegumes son habituales:
 
 - *entsalada mistoa* — ensalada mista
-- *errusiar entsalada* — ensaladilla rusa
+- *entsalada errusiarra* — ensaladilla rusa
 - *zopa* — sopa
 - *porrusalda* — sopa de puerros y pataca
 - *babarrunak* — fabes
@@ -160,7 +160,8 @@ Postres clásicos nos *jatetxeak* vascos:
 
 ## Edariak (bebides)
 
-- *ardo gorria / beltza* — vinu tinto
+- *ardo beltza* — vinu tinto
+- *ardo gorria* — vinu rosáu o clarete
 - *ardo zuria* — vinu blancu
 - *garagardoa* — cerveza
 - *sagardoa* — sidra

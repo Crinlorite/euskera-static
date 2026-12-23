@@ -116,7 +116,7 @@ Entà díder **a on ei** quauquarren, hige eth sufix **`-(e)an`** ath lòc:
 | Finau deth lòc | Patron | Exemple |
 |---|---|---|
 | -a (organica, coma *Donostia*) | + n | Donostia → **Donostian** |
-| Vocau sense -a finau (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vocau sense -a finau (*mendi*, *kale-*, *Bilbo*) | + an (nòms comuns) / + n (nòms pròpris) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonanta (*Madril*, *lur*) | + en (noms propris) / + ean (noms comuns) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Avís entàs paraules coma *kale* (carrèr): quan amien er article *kalea* ("eth carrèr"), se trè era `-a` der article abans de higer eth sufix: *kalea* → *kale-an* = **kalean** ("en carrèr").

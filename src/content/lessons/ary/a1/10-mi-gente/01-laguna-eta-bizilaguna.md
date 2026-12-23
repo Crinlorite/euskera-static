@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: صاحب / صاحبة
-  - eu: bizilaguna
-    es: جار / جارة
-  - eu: ikaskidea
-    es: صاحبي فالقسم
-  - eu: lankidea
-    es: صاحبي فالخدمة
-  - eu: ezaguna
-    es: واحد كنعرفو
-  - eu: koadrila
-    es: الشلة / جماعة ديال الصحاب
+    - { eu: "laguna", es: "صاحب / صاحبة" }
+    - { eu: "bizilaguna", es: "جار / جارة" }
+    - { eu: "ikaskidea", es: "صاحبي فالقسم" }
+    - { eu: "lankidea", es: "صاحبي فالخدمة" }
+    - { eu: "ezaguna", es: "واحد كنعرفو" }
+    - { eu: "kuadrilla", es: "الشلة / جماعة ديال الصحاب" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: شكون هو "bizilaguna" ديالك؟
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (خدمة) + "kide" (عضو / صاحب) = "صاحب فالخدمة".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: الشلة ديالي = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" جات من الكلمة الإسبانية "cuadrilla"، وفـ Euskal Herria عندها بلاصة كبيرة فالحياة الاجتماعية.'
+  prompt: "الشلة ديالي = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" جات من الكلمة الإسبانية \"cuadrilla\"، وفـ Euskal Herria عندها بلاصة كبيرة فالحياة الاجتماعية."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: صاحب / صاحبة
-  - eu: lagun mina
-    es: صاحب قريب بزاف
-  - eu: bizilaguna
-    es: جار / جارة
-  - eu: auzokidea
-    es: جار (ديال الحومة)
-  - eu: auzoa
-    es: الحومة
-  - eu: ikaskidea
-    es: صاحبي فالقسم
-  - eu: lankidea
-    es: صاحبي فالخدمة
-  - eu: ezaguna
-    es: واحد كنعرفو
-  - eu: ezezaguna
-    es: واحد ما كنعرفوش
-  - eu: koadrila
-    es: الشلة
-  - eu: koadrilakide
-    es: واحد من الشلة
-  - eu: bikotekidea
-    es: الشريك / الشريكة (فالعلاقة)
-  - eu: nire ondoko bizilaguna
-    es: الجار ديالي اللي حدايا
-  - eu: gazteen koadrila
-    es: الشلة ديال الشباب
+    - { eu: "laguna", es: "صاحب / صاحبة" }
+    - { eu: "lagun mina", es: "صاحب قريب بزاف" }
+    - { eu: "bizilaguna", es: "جار / جارة" }
+    - { eu: "auzokidea", es: "جار (ديال الحومة)" }
+    - { eu: "auzoa", es: "الحومة" }
+    - { eu: "ikaskidea", es: "صاحبي فالقسم" }
+    - { eu: "lankidea", es: "صاحبي فالخدمة" }
+    - { eu: "ezaguna", es: "واحد كنعرفو" }
+    - { eu: "ezezaguna", es: "واحد ما كنعرفوش" }
+    - { eu: "kuadrilla", es: "الشلة" }
+    - { eu: "kuadrillakide", es: "واحد من الشلة" }
+    - { eu: "bikotekidea", es: "الشريك / الشريكة (فالعلاقة)" }
+    - { eu: "nire ondoko bizilaguna", es: "الجار ديالي اللي حدايا" }
+    - { eu: "gazteen kuadrilla", es: "الشلة ديال الشباب" }
 ---
 
 فهاد الوحدة غادي نركزو على الناس اللي داير بيك: **bizilagunak** (الجيران)، **lagunak** (الصحاب)، ديال الخدمة وديال القسم. الباسكية عندها كلمات دقيقة باش تفرق بين هاد الأنواع ديال العلاقات، وبزاف منهم فيهم اللاحقة **`-kide`** ("صاحب / عضو").
@@ -120,11 +99,11 @@ exercises:
 
 فالهضرة ديال كل نهار كيتخلطو، ولكن فالمواقف الرسمية (اجتماعات السانديك، الإعلانات فالمدخل) غالبا كتبان **bizilaguna**.
 
-## Koadrila — كتر من جماعة ديال الصحاب
+## Kuadrilla — كتر من جماعة ديال الصحاب
 
-**koadrila** هي مؤسسة اجتماعية خاصة بـ Euskal Herria: جماعة مسدودة ديال الصحاب كتتكون غالبا فالمراهقة وكتبقى عشرات السنين.
+**kuadrilla** هي مؤسسة اجتماعية خاصة بـ Euskal Herria: جماعة مسدودة ديال الصحاب كتتكون غالبا فالمراهقة وكتبقى عشرات السنين.
 
-- **Nire koadrilarekin afaltzera noa.** — غادي نتعشى مع الشلة ديالي.
-- **Bera nire koadrilakidea da.** — هو من الشلة ديالي.
+- **Nire kuadrillarekin afaltzera noa.** — غادي نتعشى مع الشلة ديالي.
+- **Bera nire kuadrillakidea da.** — هو من الشلة ديالي.
 
-> **ملاحظة ثقافية:** الفرق بين "الصحاب" و"koadrila" هو أن الشلة كتلاقى **بانتظام** (كل سيمانة بلا ما تفلت)، عندها عوايدها (غدا ديال الحد، موسم القرية، الدورة فبارات معروفين)، وبزاف ديال المرات كتورث: الولاد والبنات كيتعرفو على بعضياتهم وكيديرو الشلة ديالهم على خطى الشلة ديال الواليدين.
+> **ملاحظة ثقافية:** الفرق بين "الصحاب" و"kuadrilla" هو أن الشلة كتلاقى **بانتظام** (كل سيمانة بلا ما تفلت)، عندها عوايدها (غدا ديال الحد، موسم القرية، الدورة فبارات معروفين)، وبزاف ديال المرات كتورث: الولاد والبنات كيتعرفو على بعضياتهم وكيديرو الشلة ديالهم على خطى الشلة ديال الواليدين.

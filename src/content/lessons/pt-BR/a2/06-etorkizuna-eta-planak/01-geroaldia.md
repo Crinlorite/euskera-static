@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = irei. O futuro é formado com o particípio + *-go* (joan → joango) e o auxiliar no presente.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Qual é o futuro correto de "egin" (fazer)?
+  prompt: "Qual é o futuro correto de \"egin\" (fazer)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Os particípios terminados em *-n* recebem *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* existe no dialeto navarro-labortano, mas o padrão que estudamos usa *egingo*.)'
+  explanation: "Os particípios terminados em *-n* recebem *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, a forma de Navarra e Iparralde, também é correta em batua; neste curso praticamos *egingo*, a mais difundida.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Complete: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Até agora você sabia falar do presente e do passado. Esta unidade abre a terce
 | **-n** | **-go** (o n se mantém) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vogal ou consoante (o resto) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota sobre dialetos:** em Navarra e Iparralde você ouvirá *eginen, joanen* (-en em vez de -go). É correto nesses dialetos; no padrão deste curso usamos **-go**.
+> **Nota sobre dialetos:** em Navarra e Iparralde você ouvirá *eginen, joanen* (-en em vez de -go). Também é batua correto (norma 85 da Euskaltzaindia); neste curso usamos **-go**, a forma mais difundida.
 
 ## Os três grandes: izan, ukan, egon
 

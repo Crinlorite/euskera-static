@@ -24,14 +24,14 @@ exercises:
   explanation: Calidade estable → *izan* + adxectivo con `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Para dicir "Hoxe Maialen está alegre / contenta (é un estado)" usamos…
+  prompt: "Para dicir \"Hoxe Maialen está alegre / contenta (é un estado)\" usamos…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Estado pasaxeiro → *egon* + palabra sen `-a`. *pozik* é a opción natural.
+  explanation: "Estado pasaxeiro → *egon* + palabra sen `-a`. *pozik* é a opción natural."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Meu pai é nervioso (é así) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Esta é probablemente a distinción máis escorregadiza do A1 en éuscaro. Como 
 | Cando falas de… | Verbo | O adxectivo leva `-a` |
 |---|---|---|
 | **Como é alguén sempre** (calidade, descrición) | **izan** | si (*alaia*, *altua*) |
-| **Como está agora** (estado, momento) | **egon** | non (*pozik*, *nekatuta*) |
+| **Como está agora** (estado, momento) | **egon** | non nas palabras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemplos en pares
 
@@ -109,7 +109,7 @@ Mira como cambia a palabra elixida segundo fales de calidade ou de estado:
 | *Urduria naiz.* (Son nerviosa de carácter) | *Urduri nago.* (Estou nerviosa hoxe) |
 | *Lasaia da.* (É tranquilo) | *Lasai dago.* (Está tranquilo agora) |
 | *Ona da.* (É boa persoa) | *Ondo dago.* (Está ben) |
-| *Gaixoa da.* (É enfermizo) | *Gaixorik dago.* (Está enfermo) |
+| *Gaixotia da.* (É enfermizo) | *Gaixorik dago.* (Está enfermo) |
 
 > Ollo: **alaia** e **pozik** tradúcense as dúas por "alegre/contento", pero non son intercambiables. *Alaia* describe o carácter; *pozik* o estado de ánimo dun momento.
 
@@ -130,4 +130,4 @@ Mira como cambia a palabra elixida segundo fales de calidade ou de estado:
 - **Nolakoa zara?** → describe o teu carácter / físico (uso *izan*).
 - **Nola zaude?** ou **Zer moduz?** → conta como estás hoxe (uso *egon*).
 
-> **Nota:** en galego diríase "son nervioso" ou "estou nervioso" sen cambiar a palabra. En éuscaro a palabra cambia (*urduria* vs *urduri*). Ao principio custa; coa práctica diaria sae só. Se dubidas nunha conversa real, unha saída segura é usar *egon* cunha palabra invariable: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionan.
+> **Nota:** en galego diríase "son nervioso" ou "estou nervioso" sen cambiar a palabra. En éuscaro a palabra cambia (*urduria* vs *urduri*). Ao principio custa; coa práctica diaria sae só. Se dubidas nunha conversa real, unha saída segura é usar *egon* cunha desas formas sen artigo: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionan.

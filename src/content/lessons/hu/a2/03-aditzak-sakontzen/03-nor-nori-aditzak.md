@@ -175,7 +175,7 @@ Az egyik leghasznosabb formula az A2 szinten:
 | Kiment a fejemből | *Ahaztu zait* |
 | Otthon felejtettem a kulcsokat | *Giltzak ahaztu zaizkit* |
 | Mindent elfelejt | *Dena ahazten zaio* |
-| El ne felejtsd! | *Ez zaizula ahaztu!* |
+| El ne felejtsd! | *Ez ahaztu!* |
 
 ## Mini-párbeszéd
 
@@ -191,6 +191,6 @@ Az egyik leghasznosabb formula az A2 szinten:
 
 1. **Itt NINCS ergatív alany.** Ne mondd azt, hogy *\*Nik gustatzen dut* (nagyon gyakori hiba): helyesen *Niri gustatzen zait*. Nem a személy cselekszik.
 2. **NOR-egyeztetés.** Ha a dolog többes számú, a segédige is többes számú: *zaizkit, zaizkio, zaizkigu...*
-3. **Egyes vidékeken más változatokat is használnak** (*zaidak, zaidan* a hitanóban), de a *batuában* a táblázat alakjai a sztenderdek.
+3. **Van ezenkívül egy bizalmas megszólítás, a *hitanoa* vagy *hika***, saját alakokkal (*zait* → *zaidak / zaidan*, aszerint, hogy férfinak vagy nőnek beszélsz). Ez is *batua*, de csak nagyon közel állók között használják; az A2 szinten elég tudni, hogy létezik, és a táblázat alakjait használni.
 
 > **Kulturális megjegyzés:** a baszkul beszélők (kedvesen) gyakran élnek az *iruditzen zait* fordulattal, hogy óvatosan mondjanak véleményt: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ez az árnyalt "nekem úgy tűnik, hogy..." baszk változata.

@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (lliteral: "el de les once") ye esi almuerzu de media mañana, costume bien vasca.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Comer (verbu) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = comer. Forma básica del infinitivu.'
+  prompt: "Comer (verbu) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = comer (en xeneral). Forma básica del infinitivu. Pa la comida del mediudía val tamién *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Beber (verbu) = ___.

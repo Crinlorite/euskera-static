@@ -102,7 +102,7 @@ La forma más cenciella y la que más vas usar:
 | Nun tengas mieu | *Ez izan beldurrik* |
 | Nun corras | *Ez korrika egin* |
 
-> El partitivu *-rik* apaez con frecuencia: *ez edan alkohol**ik***, *ez izan beldur**rik***. Funciona como n'asturianu "nun bebas (nada d')alcohol". Vístilo de pasada n'A1 y n'A2 yá convien reconocelo.
+> El partitivu (*-ik* tres consonante, *-rik* tres vocal) apaez con frecuencia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona como n'asturianu "nun bebas (nada d')alcohol". Vístilo de pasada n'A1 y n'A2 yá convien reconocelo.
 
 ## Imperativu negativu enfáticu: *ez ezazu*
 

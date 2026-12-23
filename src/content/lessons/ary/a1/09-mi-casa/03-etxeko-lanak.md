@@ -27,14 +27,14 @@ exercises:
     es: خرّج الزبل
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: كيفاش تقول "غسل الماعن"؟
+  prompt: "كيفاش تقول \"غسل الماعن\"؟"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (حرفياً "نقّى الماعن") = غسل الماعن. كيتقال حتى "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (حرفياً \"نقّى الماعن\") = غسل الماعن. كيتقال حتى \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" معناها...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: خدمة الدار
-  - eu: garbitu
-    es: نقّى
-  - eu: prestatu
-    es: وجّد
-  - eu: jaso
-    es: جمع / رتّب
-  - eu: lisatu
-    es: دوّز الحديدة
-  - eu: ohea jantzi
-    es: وجّد الناموسية
-  - eu: ontziak garbitu
-    es: غسل الماعن
-  - eu: harrikoa egin
-    es: غسل الماعن (تعبير)
-  - eu: arropa lisatu
-    es: دوّز الحديدة على الحوايج
-  - eu: arropa zabaldu
-    es: نشر الحوايج
-  - eu: zaborra atera
-    es: خرّج الزبل
-  - eu: erosketak egin
-    es: تقضّى
-  - eu: xurgagailua pasa
-    es: دوّز الأسبيراتور
-  - eu: bazkaria prestatu
-    es: وجّد الماكلة
-  - eu: txakurra paseatu
-    es: خرّج الكلب يتسارا
-  - eu: Nork egiten du?
-    es: شكون كيديرها؟
-  - eu: egunero
-    es: كل نهار
-  - eu: astean behin
-    es: مرة فالسيمانة
+    - { eu: "etxeko lanak", es: "خدمة الدار" }
+    - { eu: "garbitu", es: "نقّى" }
+    - { eu: "prestatu", es: "وجّد" }
+    - { eu: "jaso", es: "جمع / رتّب" }
+    - { eu: "lisatu", es: "دوّز الحديدة" }
+    - { eu: "ohea jantzi", es: "وجّد الناموسية" }
+    - { eu: "ontziak garbitu", es: "غسل الماعن" }
+    - { eu: "harrikoa egin", es: "غسل الماعن (تعبير)" }
+    - { eu: "arropa lisatu", es: "دوّز الحديدة على الحوايج" }
+    - { eu: "arropa zabaldu", es: "نشر الحوايج" }
+    - { eu: "zaborra atera", es: "خرّج الزبل" }
+    - { eu: "erosketak egin", es: "تقضّى" }
+    - { eu: "xurgagailua pasatu", es: "دوّز الأسبيراتور" }
+    - { eu: "bazkaria prestatu", es: "وجّد الماكلة" }
+    - { eu: "txakurra paseatu", es: "خرّج الكلب يتسارا" }
+    - { eu: "Nork egiten du?", es: "شكون كيديرها؟" }
+    - { eu: "egunero", es: "كل نهار" }
+    - { eu: "astean behin", es: "مرة فالسيمانة" }
 ---
 
 فهاد الدرس غادي تتعلم الأفعال الأساسية باش تهضر على **etxeko lanak** (خدمة الدار). فالباسكية، الأفعال غالباً كتجي فشكل **participio** (`-tu`، `-i`، `-n`)، وهو الشكل ديال "القاموس": *garbitu*، *prestatu*، *jaso*…
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | وجّد الناموسية | *ohea jantzi* |
 | غسل الماعن | *ontziak garbitu* / *harrikoa egin* |
-| دوّز الأسبيراتور | *xurgagailua pasa* |
+| دوّز الأسبيراتور | *xurgagailua pasatu* |
 | نشر الحوايج | *arropa zabaldu* |
 | دوّز الحديدة على الحوايج | *arropa lisatu* |
 | نقّى الطواليط | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## من شكل القاموس للحاضر ديال العادة
 
-ملي كتكون شي حاجة كتعاود ديما (كل نهار، كل سيمانة…)، الفعل كيتبدل للشكل بـ `-tzen` + المساعد **dut/duzu/du…** (اللي عارفو من *ukan*):
+ملي كتكون شي حاجة كتعاود ديما (كل نهار، كل سيمانة…)، الفعل كيتبدل للشكل بـ `-tzen` ولا `-ten` (اللي شفتي فالوحدة 7) + المساعد **dut/duzu/du…** (اللي عارفو من *ukan*):
 
 | الضمير | مثال | الدارجة |
 |---|---|---|
@@ -134,7 +116,7 @@ exercises:
 | Berak | *Aitak bazkaria **prestatzen du**.* | بابا كيوجّد الماكلة. |
 | Guk | *Guk erosketak **egiten ditugu**.* | حنا كنتقضّاو. |
 
-> فهاد الدرس ماشي ضروري تحفظ التصريف كامل. شد غير القاعدة **`-tzen` + dut/du** باش تهضر على الروتين.
+> فهاد الدرس ماشي ضروري تحفظ التصريف كامل. شد غير القاعدة **`-t(z)en` + dut/du** باش تهضر على الروتين.
 
 ## شحال من مرة
 

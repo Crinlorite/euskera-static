@@ -130,7 +130,7 @@ exercises:
 
 ## حوار صغير
 
-> *— Kaixo Maialen! Zer moduz?*
+> *— Kaixo, Maialen! Zer moduz?*
 >
 > *— Ondo. Eta zu? **Zer egin duzu gaur?***
 >

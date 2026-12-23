@@ -590,7 +590,7 @@ SEED_WRITINGS = [
              "rule": {"kind": "any", "re": [r"\w+etan\b", r"\bordu\w*"]}},
             {"label": "Presente habitual (-tzen dut / joaten naiz…)",
              "rule": {"kind": "any", "re": [RE_HABITUAL]}},
-            {"label": "Un transporte (oinez, autobusez, kotxez, bizikletaz…)",
+            {"label": "Un transporte (oinez, autobusez, autoz, bizikletaz…)",
              "rule": {"kind": "any",
                       "re": ["oinez", "autobusez", "autoz", "kotxez", "bizikletaz",
                              "trenez", "metroz", "motoz"]}},

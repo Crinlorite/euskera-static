@@ -175,7 +175,7 @@ Une des formules les plus utiles pour le niveau A2 :
 | J'ai oublié | *Ahaztu zait* |
 | J'ai oublié les clés | *Giltzak ahaztu zaizkit* |
 | Il/Elle oublie tout | *Dena ahazten zaio* |
-| Ne l'oublie pas ! | *Ez zaizula ahaztu!* |
+| Ne l'oublie pas ! | *Ez ahaztu!* |
 
 ## Mini-dialogue
 
@@ -191,6 +191,6 @@ Une des formules les plus utiles pour le niveau A2 :
 
 1. **Le sujet à l'ergatif N'existe PAS ici.** Ne dis pas *\*Nik gustatzen dut* (c'est une erreur très courante) : c'est *Niri gustatzen zait*. La personne n'est pas celle qui agit.
 2. **Accord NOR.** Si la chose est au pluriel, l'auxiliaire est au pluriel : *zaizkit, zaizkio, zaizkigu...*
-3. **Certaines régions utilisent d'autres variantes** (*zaidak, zaidan* en hitano), mais en *batua* (basque unifié), les formes standard sont celles du tableau.
+3. **Il existe en plus un traitement de confiance, le *hitanoa* ou *hika***, avec des formes propres (*zait* → *zaidak / zaidan*, selon qu'on parle à un homme ou à une femme). C'est aussi du *batua*, mais on ne l'utilise qu'entre personnes très proches ; en A2, il suffit de savoir qu'il existe et d'utiliser les formes du tableau.
 
 > **Note culturelle :** les locuteurs basques ont tendance à abuser (affectueusement) de *iruditzen zait* pour donner leur avis avec une certaine prudence : *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. C'est la version basque du « il me semble que... » nuancé.

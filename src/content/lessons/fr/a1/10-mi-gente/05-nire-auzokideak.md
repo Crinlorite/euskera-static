@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Pour présenter une voisine âgée qui vit seule, quel ordre est le plus naturel ?
+  prompt: "Pour présenter une voisine âgée qui vit seule, quel ordre est le plus naturel ?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: D'abord, tu présentes (Hau X da), ensuite, tu ajoutes des informations (Bera Y da), et enfin, tu racontes ce qu'il/elle fait (Bera Z egiten du).
+  explanation: "D'abord, tu présentes (Hau X da), ensuite, tu ajoutes des informations (Bera Y da), et enfin, tu racontes ce qu'il/elle fait (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" signifie…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = un retraité de 75 ans. Structure : "X-eko Y" indique âge/attribut + nom.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Mes voisins sont sympas = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" ou "jatorrak" sont les deux adjectifs les plus utilisés pour "sympas/agréables" au pluriel.'
+  prompt: "Mes voisins sont sympas = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" ou \"jatorrak\" sont les deux adjectifs les plus utilisés pour \"sympas/agréables\" au pluriel. \"sinpatikoak\" convient aussi."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

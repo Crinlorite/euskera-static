@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = 等同比较级中的“和……一样……”。*Zu bezain altua* = 和你一样高。'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: “最好的”怎么说？
+  prompt: "“最好的”怎么说？"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena*（或 *hoberena*）= “最好的”。*ona* 的最高级形式不规则，但非常常用。'
+  explanation: "*Onena*（或 *hoberena*）= “最好的”。*Onena* 是规则变化（*on* + *-ena*）；*hoberena* 建立在 *hobe* 之上。"
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: 这是最美的电影 = Filmik ___ da.
@@ -133,7 +133,7 @@ exercises:
 > 比较：
 >
 > - *Zu **bezain** altua* — 和你一样高（性质）
-> - *Zu **bezala** hitz egiten du* — 说话像你一样（方式）
+> - *Zuk **bezala** hitz egiten du* — 说话像你一样（方式）
 > - *Zuk **adina** ikasten du* — 和你学得一样多（数量）
 
 ## 最高级：*-en + a*
@@ -168,7 +168,7 @@ exercises:
 
 > *Klaseko ikasle **azkarrena** da.* — 他是班里最快的学生。
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — 巴斯克地区最高的山是 Hiru Errege Mahaia（三王台）。
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — 巴斯克地区最高的山是 Hiru Erregeen Mahaia（三王台）。
 
 ## *Gehien / gutxien* — 最多 / 最少
 
@@ -184,7 +184,7 @@ exercises:
 
 典型句子：
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia（三王台）是巴斯克地区最高的山。
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia（三王台）是巴斯克地区最高的山。
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika 是支持巴斯克语的最大型活动。
 - *San Fermin festa famatuena da.* — 圣费尔明节是最著名的节日。
 
@@ -192,9 +192,9 @@ exercises:
 
 | 形式 | 例子 |
 |---|---|
-| 比较级（比 X 更…） | *X baino Y-**agoa*** |
-| 等同级（和…一样 X） | *Y bezain X* |
-| 数量等同级（和…一样多） | *Yk adina X* |
+| 比较级（比 Y 更 X） | *Y baino X-**agoa*** |
+| 等同级（和 Y 一样 X） | *Y bezain X* |
+| 数量等同级（和 Y 一样多的 X） | *Yk adina X* |
 | 最高级（最 X 的） | *X-**ena*** |
 | 范围内的最高级 | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **文化小贴士：**在*巴斯克地区*的典型辩论中，*Donostiako pintxoak Bilbokoak baino hobeak dira*（多诺斯蒂亚的 pintxo 比毕尔巴鄂的好）是一个经典的友好争论话题。现实是：每个地区都为自己的 pintxo 辩护，而且都非常好吃。
+> **文化小贴士：**在 *Euskal Herria* 的典型讨论中，*Donostiako pintxoak Bilbokoak baino hobeak dira*（多诺斯蒂亚的 pintxo 比毕尔巴鄂的好）是一个经典的友好争论话题。现实是：每个地区都为自己的 pintxo 辩护，而且都非常好吃。

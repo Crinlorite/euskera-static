@@ -102,7 +102,7 @@ exercises:
 | *gaur* | 今日 |
 | *bihar* | 明日 |
 | *etzi* | 明後日 |
-| *etziluma / etzidamu* | 「明々後日」(あまり使われない) |
+| *etzidamu* | 「明々後日」(あまり使われない) |
 
 *atzo, gaur, bihar* という3つの短い単語と *etzi* — これだけで、日付に関する日常会話のほとんどに対応できます。
 

@@ -36,47 +36,31 @@ exercises:
   explanation: 'Ak negasooŋ + obje bu amul digg, dees na jëfandikoo partitif *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Ñaata la lépp?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* maanaam mooy "lépp".'
+  prompt: "\"Ñaata la lépp?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* maanaam mooy \"lépp\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Ngir laaj ndax am nañu jum: "Ndax am ngeen meew?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Laaj bu am, ak obje bu amul digg = partitif **-rik** (esne**rik**).
+  prompt: "Ngir laaj ndax am nañu jum: \"Ndax am ngeen meew?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Laaj bu am, ak obje bu amul digg = partitif **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: lëstëu jënd
-  - eu: Zer behar dugu?
-    es: Lan nuy soxla?
-  - eu: Ez dago ogirik
-    es: Amul mburu
-  - eu: Esnerik ba(d)aukazue?
-    es: Ndax am ngeen meew?
-  - eu: Bai, badago
-    es: Waaw, am na
-  - eu: Ez, ez dago
-    es: Déedéet, amul
-  - eu: Erosketak egitera noa
-    es: Damay def jënd
-  - eu: barazkiak
-    es: lujum
-  - eu: frutak
-    es: meeñ yi
-  - eu: haragia
-    es: yàpp
-  - eu: arraina
-    es: jën
-  - eu: esnea
-    es: meew
-  - eu: ogia
-    es: mburu
-  - eu: arrautzak
-    es: nen yi
+    - { eu: "erosketa-zerrenda", es: "lëstëu jënd" }
+    - { eu: "Zer behar dugu?", es: "Lan nuy soxla?" }
+    - { eu: "Ez dago ogirik", es: "Amul mburu" }
+    - { eu: "Esnerik badaukazue?", es: "Ndax am ngeen meew?" }
+    - { eu: "Bai, badago", es: "Waaw, am na" }
+    - { eu: "Ez, ez dago", es: "Déedéet, amul" }
+    - { eu: "Erosketak egitera noa", es: "Damay def jënd" }
+    - { eu: "barazkiak", es: "lujum" }
+    - { eu: "frutak", es: "meeñ yi" }
+    - { eu: "haragia", es: "yàpp" }
+    - { eu: "arraina", es: "jën" }
+    - { eu: "esnea", es: "meew" }
+    - { eu: "ogia", es: "mburu" }
+    - { eu: "arrautzak", es: "nen yi" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Ngir laaj ndax bitik am na jum, jëfandikool **partitif** (partitif) **`-rik`**:
 
 - *Ogi**rik** baduzu?* — Am nga mburu?
 - *Sagar**rik** ba al duzue?* — Ndax am ngeen pom?
-- *Esne**rik** behar dugu.* — Soxla nanu meew.
+- *Esne**rik** behar al dugu?* — Ndax soxla nanu meew?
 
 Te ngir wax ne amul:
 
 - *Ez dago ogi**rik**.* — Amul mburu.
 - *Ez daukat sagar**rik**.* — Amuma pom.
 
-> Partitif `-rik` dees na ko jëfandikoo saa su ne ak lim bu amul digg ak ci negasooŋ. Melo bu jum bi amul artikul (*ogi**rik***, du *ogiarik*).
+> Partitif `-rik` dees na ko jëfandikoo ci mbir yu amul digg ci laaj ak ci negasooŋ; bu ñuy dëggal dees na dellu ci artikul (*Esnea behar dugu* — "soxla nanu meew"). Melo bu jum bi amul artikul (*ogi**rik***, du *ogiarik*).
 
 ## Séddale jënd bi ci bitik yi
 

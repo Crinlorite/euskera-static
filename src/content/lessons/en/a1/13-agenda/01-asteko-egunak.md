@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — weekend, literally "the end of the week".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"I go to the gym on Monday" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* on days = "on". *Astelehenean* — "on Monday".'
+  prompt: "\"I go to the sports centre on Monday\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* on days = \"on\". *Astelehenean* — \"on Monday\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Every Monday" = ___'
@@ -105,7 +103,7 @@ Before talking about plans and schedules, let's review the days of the week and 
 | *larunbata* | Saturday | larun + bata |
 | *igandea* | Sunday | historical holiday |
 
-> **Memory tip:** the word **aste** (week) appears at the beginning of the workdays. *Astelehen-, astear-, asteazken-* almost count the beginning, middle, and end of the week out loud.
+> **Memory tip:** the word **aste** (week) appears at the beginning of the workdays. *Astelehen-, astearte-, asteazken-* almost count the beginning, middle, and end of the week out loud.
 
 ## Saying "on Monday" — suffix `-(e)an`
 
@@ -117,7 +115,7 @@ To date an event, `-(e)an` is added to the day:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ For regular frequency:
 - *larunbatero* — every Saturday
 - *egunero* — every day
 - *astero* — every week
-- *astebururo* — every weekend
+- *asteburuero* — every weekend
 
 ## Day + activity: examples
 
 | Basque | English |
 |---|---|
-| *Astelehenean kiroldegira noa.* | On Monday I go to the gym. |
+| *Astelehenean kiroldegira noa.* | On Monday I go to the sports centre. |
 | *Asteartean euskara klasea dut.* | On Tuesday I have Basque class. |
 | *Ostiralean parranda egiten dugu.* | On Friday we go out. |
 | *Larunbatean familiaren etxera joango naiz.* | On Saturday I will go to my family's house. |

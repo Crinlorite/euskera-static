@@ -114,7 +114,7 @@ exercises:
 1. 장소가 **어떤지** (크기, 특징): *Nire auzoa txikia eta polita da.*
 2. **무엇이 있고** 없는지: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. 중요한 장소들이 **어디에 있는지**: *Liburutegia plazaren ondoan dago.*
-4. **당신이 어디에** 누구와 사는지: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **당신이 어디에**, 누구 옆에 사는지: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## 묘사 어휘
 
@@ -147,7 +147,7 @@ exercises:
 
 | 질문 | 답변 유형 |
 |---|---|
-| ***Non bizi zara?*** | 장소 + 처격: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | 장소 + 처격: 지명은 *X-(e)n bizi naiz*(*Bilbon*), 보통 명사는 *X-(e)an bizi naiz*(*auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | 형용사: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | 존재: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | 예/아니요: *Bai, badago / Ez, ez dago tabernarik.* |

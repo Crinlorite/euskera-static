@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Как попросить столик на двоих?
+  prompt: "Как попросить столик на двоих?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "столик для двоих". *-entzat* — это окончание, указывающее на получателя во множественном числе.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"столик для двоих\". *-entzat* — это «для»; если впереди стоит число, существительное идёт без артикля (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" означает…'

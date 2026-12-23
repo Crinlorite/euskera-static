@@ -114,7 +114,7 @@ Nettali bu gox walla bu dëkk dafay topp sàq bii:
 1. **Naka la mel** barab bi (dayo, jikko): *Nire auzoa txikia eta polita da.*
 2. **Lan am** ak lan amul: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Fan la nekk** lu am solo: *Liburutegia plazaren ondoan dago.*
-4. **Fan nga dëkk** ak kan: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Fan nga dëkk** ak kan nga wet: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Kosu nettali
 
@@ -147,7 +147,7 @@ Tekki bu mëngóok:
 
 | Laaj | Xeetu tontu |
 |---|---|
-| ***Non bizi zara?*** | Barab + lokatif: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Barab + lokatif: *X-(e)n bizi naiz* (tur yu barab: *Bilbon*) walla *X-(e)an bizi naiz* (tur yu bare: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Ay melokaan: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Am: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Waaw/déedéet: *Bai, badago / Ez, ez dago tabernarik.* |

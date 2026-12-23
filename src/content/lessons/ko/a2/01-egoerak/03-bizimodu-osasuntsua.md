@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: '"Birziklatu behar dugu"는 무슨 뜻인가요?'
+  prompt: "\"Birziklatu behar dugu\"는 무슨 뜻인가요?"
   options:
-  - 재활용해야 한다
-  - 요리해야 한다
-  - 달려야 한다
-  - 쉬어야 한다
+    - "우리는 재활용해야 한다"
+    - "우리는 요리해야 한다"
+    - "우리는 달려야 한다"
+    - "우리는 쉬어야 한다"
   answer: 0
-  explanation: '*Birziklatu* = 재활용하다. *Behar dugu* = 우리는 ~해야 한다.'
+  explanation: "*Birziklatu* = 재활용하다. *Behar dugu* = 우리는 ~해야 한다."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz"는 ...을 의미합니다.'

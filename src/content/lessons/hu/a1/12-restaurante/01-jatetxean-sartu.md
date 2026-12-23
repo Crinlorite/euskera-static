@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Hogyan kérsz asztalt két főre?
+  prompt: "Hogyan kérsz asztalt két főre?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "egy asztalt két személyre". Az *-entzat* a többes számú célhatározó (kinek a számára).'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"egy asztalt két személyre\". Az *-entzat* jelentése \"számára\"; ha szám áll előtte, a főnév névelő nélkül áll (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: Az "Erreserba egin nahi dut" jelentése…

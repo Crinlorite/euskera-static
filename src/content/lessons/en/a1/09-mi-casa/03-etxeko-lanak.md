@@ -27,14 +27,14 @@ exercises:
     es: to take out the trash
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: How do you say "to do the dishes"?
+  prompt: "How do you say \"to do the dishes\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (literally "to clean the dishes") = to do the dishes. You can also say "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (literally \"to clean the dishes\") = to do the dishes. You can also say \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" is...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: household chores
-  - eu: garbitu
-    es: to clean
-  - eu: prestatu
-    es: to prepare
-  - eu: jaso
-    es: to pick up / tidy up
-  - eu: lisatu
-    es: to iron
-  - eu: ohea jantzi
-    es: to make the bed
-  - eu: ontziak garbitu
-    es: to do the dishes
-  - eu: harrikoa egin
-    es: to do the dishes (expression)
-  - eu: arropa lisatu
-    es: to iron the clothes
-  - eu: arropa zabaldu
-    es: to hang out the laundry
-  - eu: zaborra atera
-    es: to take out the trash
-  - eu: erosketak egin
-    es: to do the shopping
-  - eu: xurgagailua pasa
-    es: to vacuum
-  - eu: bazkaria prestatu
-    es: to prepare the meal
-  - eu: txakurra paseatu
-    es: to walk the dog
-  - eu: Nork egiten du?
-    es: Who does it?
-  - eu: egunero
-    es: every day
-  - eu: astean behin
-    es: once a week
+    - { eu: "etxeko lanak", es: "household chores" }
+    - { eu: "garbitu", es: "to clean" }
+    - { eu: "prestatu", es: "to prepare" }
+    - { eu: "jaso", es: "to pick up / tidy up" }
+    - { eu: "lisatu", es: "to iron" }
+    - { eu: "ohea jantzi", es: "to make the bed" }
+    - { eu: "ontziak garbitu", es: "to do the dishes" }
+    - { eu: "harrikoa egin", es: "to do the dishes (expression)" }
+    - { eu: "arropa lisatu", es: "to iron the clothes" }
+    - { eu: "arropa zabaldu", es: "to hang out the laundry" }
+    - { eu: "zaborra atera", es: "to take out the trash" }
+    - { eu: "erosketak egin", es: "to do the shopping" }
+    - { eu: "xurgagailua pasatu", es: "to vacuum" }
+    - { eu: "bazkaria prestatu", es: "to prepare the meal" }
+    - { eu: "txakurra paseatu", es: "to walk the dog" }
+    - { eu: "Nork egiten du?", es: "Who does it?" }
+    - { eu: "egunero", es: "every day" }
+    - { eu: "astean behin", es: "once a week" }
 ---
 
 In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (household chores). In Basque, verbs are usually given in the **participle** form (`-tu`, `-i`, `-n`), which is the "dictionary" form: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (hou
 |---|---|
 | To make the bed | *ohea jantzi* |
 | To do the dishes | *ontziak garbitu* / *harrikoa egin* |
-| To vacuum | *xurgagailua pasa* |
+| To vacuum | *xurgagailua pasatu* |
 | To hang out the laundry | *arropa zabaldu* |
 | To iron the clothes | *arropa lisatu* |
 | To clean the bathroom | *komuna garbitu* |
@@ -125,7 +107,7 @@ In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (hou
 
 ## From the dictionary form to the habitual present
 
-When an action is repeated habitually (every day, every week…), the verb changes to the form with `-tzen` + the auxiliary **dut/duzu/du…** (which you already know from *ukan*):
+When an action is repeated habitually (every day, every week…), the verb changes to the form with `-tzen` or `-ten` (the one you saw in unit 7) + the auxiliary **dut/duzu/du…** (which you already know from *ukan*):
 
 | Person | Example | English |
 |---|---|---|
@@ -134,7 +116,7 @@ When an action is repeated habitually (every day, every week…), the verb chang
 | Berak | *Aitak bazkaria **prestatzen du**.* | My father prepares the meal. |
 | Guk | *Guk erosketak **egiten ditugu**.* | We do the shopping. |
 
-> You don't need to master the conjugation in this lesson. Just remember the pattern **`-tzen` + dut/du** to talk about routines.
+> You don't need to master the conjugation in this lesson. Just remember the pattern **`-t(z)en` + dut/du** to talk about routines.
 
 ## Frequency
 

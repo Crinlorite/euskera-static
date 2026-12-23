@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: padre
-  - eu: ama
-    es: madre
-  - eu: anaia
-    es: hermanu (d'un home o d'una muyer)
-  - eu: arreba
-    es: hermana (dizla un home)
-  - eu: ahizpa
-    es: hermana (dizla una muyer)
-  - eu: seme
-    es: fíu
-  - eu: alaba
-    es: fía
+    - { eu: "aita", es: "padre" }
+    - { eu: "ama", es: "madre" }
+    - { eu: "anaia", es: "hermanu (d'un home o d'una muyer)" }
+    - { eu: "arreba", es: "hermana (d'un home)" }
+    - { eu: "ahizpa", es: "hermana (d'una muyer)" }
+    - { eu: "seme", es: "fíu" }
+    - { eu: "alaba", es: "fía" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen tien una hermana. ¿Cómo se diz "hermana" dende'l puntu de vista de Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: hermanos y hermanes
 ---
 
-L'eusquera tien una particularidá mui interesante nel vocabulariu familiar: **la pallabra pa "hermana" depende de quién fale**.
+L'eusquera tien una particularidá mui interesante nel vocabulariu familiar: **la pallabra pa "hermana" depende de si ye hermana d'un home o d'una muyer**.
 
 ## Vocabulariu base
 
@@ -75,9 +68,9 @@ L'eusquera tien una particularidá mui interesante nel vocabulariu familiar: **l
 
 ## El detalle de "hermanu/a"
 
-- **anaia** — hermanu (dicenlo tanto homes como muyeres)
-- **arreba** — hermana, **dicha por un home**
-- **ahizpa** — hermana, **dicha por una muyer**
+- **anaia** — hermanu (d'un home o d'una muyer)
+- **arreba** — hermana **d'un home**
+- **ahizpa** — hermana **d'una muyer**
 
 Poro:
 
@@ -86,6 +79,8 @@ Poro:
 > **Maialen** diz: *"Nire ahizpa Naia da."* (La mio hermana ye Naia.)
 >
 > Tanto Egoitz como Maialen dicen: *"Nire anaia Hodei da."* (El mio hermanu ye Hodei.)
+>
+> Lo que cuenta ye de quién ye hermana, non quién fala: de la hermana d'Egoitz toos dicen *arreba*; de la de Maialen, *ahizpa*.
 
 Esto reflexa una distinción mui antigua del eusquera. Nun tien equivalente direutu n'asturianu y apréndese pol usu. Si t'enquivoques al principiu, nun pasa nada — tol mundu va entendete.
 

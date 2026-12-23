@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(eu) llo (a el/ela)" — o -o- no medio marca o NORI da 3ª persoa.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Compreille un agasallo a Ainara = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1ª pers. con NORI=el/ela. E *Ainarari* leva a marca NORI -ari.'
+  prompt: "Compreille un agasallo a Ainara = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1ª pers. con NORI=el/ela. E *Ainarari* leva a marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Se o obxecto é **plural** ("os"), a forma cambia. Para A2 convén recoñecer a 
 
 O suxeito de NOR-NORI-NORK é ergativo (igual que en NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander deulle un agasallo a Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander deulle un agasallo a Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — O avó contoulle unha historia ao fillo.
 

@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — имперфект и длительный аспект
+title: "Iragan ez-burutua — имперфект и длительный аспект"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'Это ключевое противопоставление уровня А2: partizipioa = однократное действие; -tzen + вспомогательный глагол в прошедшем времени = привычка или действие в процессе.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: В детстве я играл в футбол = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Для привычного действия в прошлом: глагол на *-tzen* + вспомогательный глагол в прошедшем времени.'
+  prompt: "В детстве я играл в футбол = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Для привычного действия в прошлом: глагол на *-tzen* + вспомогательный глагол в прошедшем времени. *Jokatu* = играть (в какой-либо вид спорта): *futbolean jokatzen nuen*. Подходит и *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: Я ел, когда он пришёл = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Я сходил(а) (один раз)
-  - eu: Joaten nintzen
-    es: Я ходил (привычка)
-  - eu: Joan nuen autoa
-    es: (неверно)
-  - eu: Joaten ari nintzen
-    es: Я был(а) в пути
-  - eu: Bizi nintzen Bilbon
-    es: Я жил в Бильбао
-  - eu: Bilbora joan nintzen atzo
-    es: Вчера я съездил(а) в Бильбао
+    - { eu: "Joan nintzen", es: "Я сходил(а) (один раз)" }
+    - { eu: "Joaten nintzen", es: "Я ходил (привычка)" }
+    - { eu: "Joan naiz", es: "Я сходил(а)" }
+    - { eu: "Joaten ari nintzen", es: "Я был(а) в пути" }
+    - { eu: "Bizi nintzen Bilbon", es: "Я жил в Бильбао" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Вчера я съездил(а) в Бильбао" }
 ---
 
-**Имперфект** в баскском языке (*iragan ez burutua*) в общих чертах соответствует русским формам «ел / жил / ходил / работал». Он используется, чтобы рассказать о:
+**Имперфект** в баскском языке (*iragan ez-burutua*) в общих чертах соответствует русским формам «ел / жил / ходил / работал». Он используется, чтобы рассказать о:
 
 - **Привычках в прошлом** (о том, что вы делали регулярно).
 - **Описаниях** (каким что-то было, где вы жили, что у вас было).
@@ -111,14 +104,16 @@ exercises:
 
 | Местоимение | Имперфект | Русский |
 |---|---|---|
-| ni | *…tzen* **nintzen** | я ходил/был/жил |
+| ni | *…tzen* **nintzen** | я шёл / шла |
 | zu | *…tzen* **zinen** | ты ходил |
-| hura | *…tzen* **zen** | он/она ходил(а)/был(а) |
-| gu | *…tzen* **ginen** | мы ходили/были |
+| hura | *…tzen* **zen** | шёл / шла |
+| gu | *…tzen* **ginen** | мы шли |
 | zuek | *…tzen* **zineten** | вы ходили |
 | haiek | *…tzen* **ziren** | они ходили |
 
 > *Garai hartan Donostian **bizi nintzen**.* — В то время я жил в Сан-Себастьяне.
+>
+> Внимание: *bizi* используется без *-tzen* (*bizi naiz* → *bizi nintzen*, жил(а)), а «был(а)» — это просто *nintzen* (*irakasle nintzen*, был(а) учителем).
 
 ## Спряжение со вспомогательным глаголом NOR-NORK (переходные)
 
@@ -133,12 +128,12 @@ exercises:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Отец готовил особенный ужин каждое воскресенье.
 
-## Burutua vs ez burutua: ключевое противопоставление
+## Burutua vs ez-burutua: ключевое противопоставление
 
 | Тип | Форма | Значение |
 |---|---|---|
 | Burutua (завершённое) | partizipioa + вспомогательный глагол в прошедшем времени | однократное, завершённое действие |
-| Ez burutua (несовершенное) | -tzen + вспомогательный глагол в прошедшем времени | привычка или действие в процессе |
+| Ez-burutua (несовершенное) | -tzen + вспомогательный глагол в прошедшем времени | привычка или действие в процессе |
 
 Сравните:
 
@@ -182,9 +177,9 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Вчера я пошёл домой к Ирати, выпил кофе и вернулся в двенадцать.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Раньше я ходил домой к Ирати каждую неделю. Там мы пили кофе и долго разговаривали.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Раньше я ходил домой к Ирати каждую неделю. Там мы пили кофе и долго разговаривали.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Вчера, когда мы пили кофе, зазвонил телефон.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Вчера, когда мы пили кофе, зазвонил телефон.
 
 ## Частые ловушки
 
@@ -192,4 +187,4 @@ exercises:
 2. **Не переводите дословно конструкции с 'был'**: в баскском языке имперфект покрывает большинство случаев описательного прошедшего времени без необходимости добавлять *ari*.
 3. **Вспомогательный глагол тот же**, что и с причастием (*nintzen, nuen*); меняется только форма основного глагола.
 
-> **Практический итог:** если фраза отвечает на вопрос «что случилось?» → *partizipio + вспомогательный глагол* (burutua). Если она отвечает на «что ты обычно делал?» или «каким это было?» → *-tzen + вспомогательный глагол в прошедшем времени* (ez burutua). Если она отвечает на «что ты делал в тот момент?» → *-tzen ari + izan в прошедшем времени* (puntukaria).
+> **Практический итог:** если фраза отвечает на вопрос «что случилось?» → *partizipio + вспомогательный глагол* (burutua). Если она отвечает на «что ты обычно делал?» или «каким это было?» → *-tzen + вспомогательный глагол в прошедшем времени* (ez-burutua). Если она отвечает на «что ты делал в тот момент?» → *-tzen ari + izan в прошедшем времени* (puntukaria).

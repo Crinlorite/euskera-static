@@ -24,14 +24,14 @@ exercises:
   explanation: 안정적인 특성 → *izan* + `-a`가 붙은 형용사.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: '"오늘 Maialen은 기분이 좋아요 (상태를 나타냄)"라고 말하려면...을 사용합니다.'
+  prompt: "\"오늘 Maialen은 기분이 좋아요 (상태를 나타냄)\"라고 말하려면...을 사용합니다."
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: 일시적인 상태 → *egon* + `-a`가 없는 단어. *pozik*이 자연스러운 선택입니다.
+  explanation: "일시적인 상태 → *egon* + `-a`가 없는 단어. *pozik*이 자연스러운 선택입니다."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: 우리 아버지는 예민해요 (성격이 그래요) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ exercises:
 | ~에 대해 말할 때… | 동사 | 형용사에 `-a`가 붙나요? |
 |---|---|---|
 | **어떤 사람의 평소 모습** (특성, 묘사) | **izan** | 네 (*alaia*, *altua*) |
-| **지금 어떤 상태인지** (상태, 순간) | **egon** | 아니요 (*pozik*, *nekatuta*) |
+| **지금 어떤 상태인지** (상태, 순간) | **egon** | 상태 단어에서는 아니요 (*pozik*, *nekatuta*, *urduri*) |
 
 ## 쌍으로 보는 예시
 
@@ -109,7 +109,7 @@ exercises:
 | *Urduria naiz.* (저는 성격이 예민해요) | *Urduri nago.* (오늘 초조해요) |
 | *Lasaia da.* (그는 차분한 사람이에요) | *Lasai dago.* (지금은 차분해요) |
 | *Ona da.* (좋은 사람이에요) | *Ondo dago.* (괜찮아요/잘 지내요) |
-| *Gaixoa da.* (병약해요) | *Gaixorik dago.* (아파요) |
+| *Gaixotia da.* (병약해요) | *Gaixorik dago.* (아파요) |
 
 > 주의: **alaia**와 **pozik**은 둘 다 "활발한/기쁜"으로 번역되지만, 서로 바꿔 쓸 수 없습니다. *Alaia*는 성격을 묘사하고, *pozik*은 순간의 기분 상태를 나타냅니다.
 
@@ -130,4 +130,4 @@ exercises:
 - **Nolakoa zara?** → 당신의 성격/외모를 묘사하세요 (*izan* 사용).
 - **Nola zaude?** 또는 **Zer moduz?** → 오늘 어떻게 지내는지 말하세요 (*egon* 사용).
 
-> **참고:** 한국어에서도 "예민한 성격이다"와 "(지금) 긴장했다"는 다르게 말하죠. 바스크어에서는 단어가 바뀝니다 (*urduria* vs *urduri*). 처음에는 어렵지만, 매일 연습하면 저절로 됩니다. 실제 대화에서 헷갈린다면, 변하지 않는 단어와 함께 *egon*을 사용하는 것이 안전한 방법입니다: *haserre nago*, *triste nago*, *nekatuta nago* — 이 표현들은 항상 맞습니다.
+> **참고:** 한국어에서도 "예민한 성격이다"와 "(지금) 긴장했다"는 다르게 말하죠. 바스크어에서는 단어가 바뀝니다 (*urduria* vs *urduri*). 처음에는 어렵지만, 매일 연습하면 저절로 됩니다. 실제 대화에서 헷갈린다면, 관사 없는 형태 중 하나와 함께 *egon*을 사용하는 것이 안전한 방법입니다: *haserre nago*, *triste nago*, *nekatuta nago* — 이 표현들은 항상 맞습니다.

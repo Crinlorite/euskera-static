@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: ¿Qué quier dicir "Birziklatu behar dugu"?
+  prompt: "¿Qué quier dicir \"Birziklatu behar dugu\"?"
   options:
-  - Hai que reciclar
-  - Hai que cocinar
-  - Hai que correr
-  - Hai que descansar
+    - "Tenemos que reciclar"
+    - "Tenemos que cocinar"
+    - "Tenemos que correr"
+    - "Tenemos que descansar"
   answer: 0
-  explanation: '*Birziklatu* = reciclar. *Behar dugu* = tenemos que.'
+  explanation: "*Birziklatu* = reciclar. *Behar dugu* = tenemos que."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" quier dicir…'

@@ -109,7 +109,7 @@ Până azi întrebai direct: *Etorriko da?* Acum vei învăța să întrebi **in
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Cum se lipește **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Dacă se termină în vocală, -n; restul, -en. Urechea ta se va obișnui în două zile.)
+Cum se lipește **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Nu există o regulă de un rând: *da, gara, zara, dira* schimbă *-a* cu *-en*; *du, dago* și cele terminate în consoană adaugă *-en*; cele care se termină în marcă de persoană —*duzu, dugu, dute*— și *dauka*, doar *-n*; *-t* final trece la *-da-*. Urechea ta se va obișnui în două zile.)
 
 ## "Ea" — cuvântul joker
 
@@ -149,6 +149,6 @@ Nu confunda întrebarea indirectă cu afirmația indirectă (unitatea 04):
 
 > *Esan dit etorriko **dela**.* — Mi-a spus **că** va veni. (afirmație → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — M-a întrebat **dacă** voi veni. (întrebare → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — M-a întrebat **dacă** va veni. (întrebare → **-n**)
 
 **Că = -la · Dacă = (ea) -n.** Cu acest pont, lecția este ca și câștigată.

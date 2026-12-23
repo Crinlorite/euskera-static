@@ -175,7 +175,7 @@ Eine der nützlichsten Formeln für A2:
 | Ich habe es vergessen | *Ahaztu zait* |
 | Ich habe die Schlüssel vergessen | *Giltzak ahaztu zaizkit* |
 | Er/Sie vergisst alles | *Dena ahazten zaio* |
-| Vergiss es nicht! | *Ez zaizula ahaztu!* |
+| Vergiss es nicht! | *Ez ahaztu!* |
 
 ## Mini-Dialog
 
@@ -191,6 +191,6 @@ Eine der nützlichsten Formeln für A2:
 
 1. **Das Ergativ-Subjekt gibt es hier NICHT.** Sage nicht *\*Nik gustatzen dut* (das ist ein sehr häufiger Fehler): es heißt *Niri gustatzen zait*. Die Person ist nicht diejenige, die handelt.
 2. **NOR-Kongruenz.** Wenn die Sache im Plural steht, steht auch das Hilfsverb im Plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Einige Regionen verwenden andere Varianten** (*zaidak, zaidan* im Hitano), aber im *Batua* sind die Standardformen die aus der Tabelle.
+3. **Es gibt außerdem eine vertraute Anrede, das *hitanoa* oder *hika***, mit eigenen Formen (*zait* → *zaidak / zaidan*, je nachdem, ob man zu einem Mann oder einer Frau spricht). Auch das ist *batua*, wird aber nur unter sehr vertrauten Menschen verwendet; auf A2 reicht es zu wissen, dass es sie gibt, und die Formen aus der Tabelle zu benutzen.
 
 > **Kultureller Hinweis:** Baskisch-Sprecher neigen dazu, *iruditzen zait* (liebevoll) übermäßig zu verwenden, um ihre Meinung vorsichtig auszudrücken: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Es ist die baskische Version des nuancierten „ich finde, dass...“.

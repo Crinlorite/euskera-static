@@ -127,7 +127,7 @@ exercises:
 
 > *Beldur naiz autoz joateko.* — أنا خائف من الذهاب بالسيارة.
 
-## المشاعر مع *NOR-NORI*: *lotsa ematen dit*
+## المشاعر مع *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 صيغة شائعة جداً في اللغة الباسكية: الشعور "يعطيك":
 
@@ -239,7 +239,7 @@ exercises:
 
 عندما يُطلب منك إبداء رأيك في المستوى A2، اتبع هذا القالب:
 
-> **1. Nire ustez** + الموضوع + **-(e)la**.
+> **1. Nire ustez**، + رأي (جملة عادية). أو: **Uste dut** + رأي + **-(e)la**.
 >
 > **2. Alde batetik**، + السبب 1 + **-lako**.
 >

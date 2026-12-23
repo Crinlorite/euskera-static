@@ -122,14 +122,14 @@ Unitate nouă: **viața practică**. Nimeni nu călătorește în fiecare zi, da
 | Coletul | *paketea* |
 | Timbrul | *zigilua* |
 | A trimite / a primi | *bidali / jaso* |
-| Recomandat | *ziurtagiriarekin* |
+| Recomandat | *ziurtatua* |
 | Cutia poștală | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Vreau să trimit acest colet la Pamplona. Cât costă?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Normal sau recomandat?
+> *— **Arrunta ala ziurtatua**?* — Normal sau recomandat?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perfect. Semnați aici, vă rog.
 

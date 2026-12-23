@@ -99,7 +99,7 @@ Uma agenda movimentada está cheia de encontros e compromissos. Esta lição ens
 |---|---|
 | *hitzordua* | encontro, compromisso (acordo de horário com alguém) |
 | *bilera* | reunião |
-| *errebisioa* | revisão, check-up (médico, odontológico) |
+| *osasun-azterketa* | check-up médico |
 | *medikua* | o médico |
 | *dentista* | dentista |
 | *kontsulta* | consulta |
@@ -110,7 +110,7 @@ Para "eu tenho X" se usa o verbo *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — Tenho reunião.
 - **Hitzordua dut medikuarekin.** — Tenho uma consulta com o médico.
-- **Errebisioa du semearekin.** — Tem uma revisão com seu filho.
+- **Osasun-azterketa du semearekin.** — Tem um check-up médico com seu filho.
 
 > Se você quiser especificar a hora, basta adicioná-la no início ou no final: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Frases típicas para combinar:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Dar desculpas com `-elako`
+## Dar desculpas com `-(e)lako`
 
-Quando você recusa algo, o natural é dar o motivo com o sufixo **-elako** (porque):
+Quando você recusa algo, o natural é dar o motivo com o sufixo **-(e)lako** (porque), que se gruda no verbo conjugado (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Não posso, **porque** tenho que trabalhar.
+- *Ezin dut, lan egin behar duda**lako**.* — Não posso, **porque** tenho que trabalhar.
 - *Ezin dut, gaixorik nago**elako**.* — Não posso, **porque** estou doente.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Não posso, **porque** tenho que ficar com a minha mãe.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Não posso, **porque** tenho que ficar com a minha mãe.
 
 > **Nota cultural:** em *euskaltegis* e ambientes formais, reserva-se *hitzordua* para compromissos específicos (médico, cabeleireiro). Entre amigos é mais natural usar *geratu* + *-ekin*, sem a palavra *hitzordua*, a não ser que você queira sublinhar que é algo formal.

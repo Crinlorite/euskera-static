@@ -93,7 +93,7 @@ exercises:
 
 你已经在A1级别学过**最近过去时** (*joan naiz*, *jan dut*)。在A2级别，你将迈出决定性的一步：学习**完成过去时** (*iragan burutua*)。它相当于中文里的“曾是/曾在/做过/说过”等，用于叙述已经结束、遥远或久远的事情。
 
-这第一课的重点是 NOR 类动词：**izan** 和 **egon** 的过去时形式。
+这第一课的重点是 NOR 类动词：**izan** 和 **egon** 的过去时形式。注意：*nintzen, zinen, zen…* 同时也是构成 NOR 动词完整过去时的助动词：**分词 + nintzen**（*joan nintzen* = 我去了，*etorri zen* = 他/她来了，*egon ginen* = 我们待过）。
 
 ## *izan* 的过去时 (是)
 
@@ -106,7 +106,7 @@ exercises:
 | zuek | **zineten** | 你们曾是 |
 | haiek | **ziren** | 他们曾是 |
 
-> 技巧：所有形式的词尾都有 **n** (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**)。这是巴斯克语中过去时的经典标志。
+> 技巧：所有形式的词尾都有 **n** (nintze**n**、zine**n**、ze**n**、gine**n**、zinete**n**、zire**n**)。这是巴斯克语中过去时的经典标志。
 
 ## *egon* 的过去时 (在) — 综合形式
 
@@ -114,14 +114,14 @@ exercises:
 
 | 代词 | 过去时 | 中文 |
 |---|---|---|
-| ni | **nengoen** | 我曾在 |
-| zu | **zeunden** | 你曾在 |
-| hura | **zegoen** | 他/她曾在 |
-| gu | **geunden** | 我们曾在 |
-| zuek | **zeundeten** | 你们曾在 |
-| haiek | **zeuden** | 他们曾在 |
+| ni | **nengoen** | 我当时在 |
+| zu | **zeunden** | 你当时在 |
+| hura | **zegoen** | 他/她当时在 |
+| gu | **geunden** | 我们当时在 |
+| zuek | **zeundeten** | 你们当时在 |
+| haiek | **zeuden** | 他们当时在 |
 
-> 在日常口语中，使用助动词的 **egon nintzen / egon zen** 等形式也是可以的。综合形式听起来更讲究或更书面化，但你也会经常听到。
+> 注意：*nengoen* 是“当时在”（那一刻怎样或在哪里）。表示“待过”（已结束的事实）则用分词 + 助动词：**egon nintzen / egon zen** 等。比较：*Atzo etxean **nengoen**, eta telefonoak jo zuen*（昨天我当时在家，电话响了）/ *Atzo egun osoan etxean **egon nintzen***（昨天我一整天都待在家里）。
 
 ## 区别：过去时的 *izan* vs 过去时的 *egon*
 
@@ -171,6 +171,6 @@ exercises:
 
 ## 小短文
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **注意：**在这段文字中，*zen* (曾是) 和 *zegoen* (曾在) 与我们将在接下来几课中学习的其他形式并存。这就是第二单元的核心：将各种过去时形式串联起来进行叙述。

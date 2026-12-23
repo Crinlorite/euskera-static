@@ -48,10 +48,9 @@ exercises:
   explanation: 'Prezan + -nean: egiten du → egiten du**enean** (bu taw). -n bu démb + -ean bu téy: mbir yi dajee.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Gannaaw reer, danuy génn doxantu = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Partisip + *ondoren* = gannaaw…: afaldu ondoren. (Itam *afaldu eta gero* mën na.)'
+  prompt: "Gannaaw reer, danuy génn doxantu = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Partisip + *ondoren* = gannaaw…: afaldu ondoren. (Itam *afaldu eta gero* mën na.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Dañooy tabax ci **-n** nga jàngoon démb ci zehar-galderak (gis nga ni lépp d
 
 ## Lu yokk: BITARTEAN (boole)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Bu xale bi nelaw, maam yi dañuy naan kafe.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Bu xale bi nelaw, maam yi dañuy naan kafe.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Bu nga nekkee di waajal, man maa ngi génne wotoor bi.
 

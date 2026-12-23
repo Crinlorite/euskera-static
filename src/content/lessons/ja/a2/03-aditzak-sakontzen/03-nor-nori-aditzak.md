@@ -175,7 +175,7 @@ A2で最も役立つ表現の一つです：
 | 忘れてしまいました | *Ahaztu zait* |
 | 鍵を忘れてしまいました | *Giltzak ahaztu zaizkit* |
 | 彼/彼女は全てを忘れます | *Dena ahazten zaio* |
-| 忘れないで！ | *Ez zaizula ahaztu!* |
+| 忘れないで！ | *Ez ahaztu!* |
 
 ## ミニ会話
 
@@ -191,6 +191,6 @@ A2で最も役立つ表現の一つです：
 
 1. **ここには能格の主語は存在しません。** *\*Nik gustatzen dut*と言わないでください（これは非常によくある間違いです）。正しくは*Niri gustatzen zait*です。人が行為者ではありません。
 2. **NORの一致。** 物が複数形の場合、助動詞も複数形になります：*zaizkit, zaizkio, zaizkigu...*
-3. **一部の地域では他の変種が使われます**（*hitano*では*zaidak, zaidan*など）が、標準バスク語（*batua*）では表にある形が標準形です。
+3. **さらに、親しい間柄の待遇である *hitanoa*（または *hika*）があります。** 独自の形を持ちます（*zait* → *zaidak / zaidan*。男性に話すか女性に話すかで変わります）。これも *batua* ですが、ごく親しい人の間だけで使います。A2では、そういうものがあると知り、表の形を使えば十分です。
 
 > **文化メモ：** バスク語話者は、意見を控えめに述べるために*iruditzen zait*を（愛情を込めて）多用する傾向があります：*interesgarria iruditzen zait*、*bitxia iruditzen zait*、*ez zait ondo iruditzen*。これは、ニュアンスを含んだ「私には〜と思われる…」のバスク語版です。

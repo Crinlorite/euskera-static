@@ -99,7 +99,7 @@ Una agenda viva és plena de cites i compromisos. Aquesta lliçó t'ensenya a pa
 |---|---|
 | *hitzordua* | cita (acord d'hora amb algú) |
 | *bilera* | reunió |
-| *errebisioa* | revisió (mèdica, dental) |
+| *osasun-azterketa* | revisió mèdica |
 | *medikua* | el metge |
 | *dentista* | dentista |
 | *kontsulta* | consulta |
@@ -110,7 +110,7 @@ Per a "tinc X" s'utilitza el verb *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — Tinc reunió.
 - **Hitzordua dut medikuarekin.** — Tinc cita amb el metge.
-- **Errebisioa du semearekin.** — Té revisió amb el seu fill.
+- **Osasun-azterketa du semearekin.** — Té revisió mèdica amb el seu fill.
 
 > Si vols especificar l'hora, simplement l'afegeixes al principi o al final: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Frases típiques per concretar:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Donar excuses amb `-elako`
+## Donar excuses amb `-(e)lako`
 
-Quan rebutges alguna cosa, el natural és donar el motiu amb el sufix **-elako** (perquè):
+Quan rebutges alguna cosa, el natural és donar el motiu amb el sufix **-(e)lako** (perquè), que s'enganxa al verb conjugat (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — No puc, **perquè** he de treballar.
+- *Ezin dut, lan egin behar duda**lako**.* — No puc, **perquè** he de treballar.
 - *Ezin dut, gaixorik nago**elako**.* — No puc, **perquè** estic malalt/a.
-- *Ezin dut, amarekin egon behar du**dalako**.* — No puc, **perquè** he d'estar amb la meva mare.
+- *Ezin dut, amarekin egon behar duda**lako**.* — No puc, **perquè** he d'estar amb la meva mare.
 
 > **Nota cultural:** als euskaltegis i entorns formals es reserva *hitzordua* per a cites concretes (metge, perruqueria). Entre amics és més natural fer servir *geratu* + *-ekin*, sense la paraula *hitzordua* tret que vulguis subratllar que és quelcom formal.

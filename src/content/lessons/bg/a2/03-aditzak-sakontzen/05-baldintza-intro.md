@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" означава…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": тук \"banaiz\" означава…"
   options:
-  - Намирам се
-  - Съм
-  - Ако съм
-  - Не съм
+    - "Намирам се"
+    - "Съм"
+    - "Ако съм"
+    - "Не съм"
   answer: 2
-  explanation: 'В подходящ контекст представката *ba-* към глагола въвежда условие: *banaiz* = "ако съм". Другата употреба на *ba-* (подсилващо утвърждение "да, наистина съм") се появява в други контексти.'
+  explanation: "В подходящ контекст представката *ba-* към глагола въвежда условие: *banaiz* = \"ако съм\". Другата употреба на *ba-* (подсилващо утвърждение \"да, наистина съм\") се появява в други контексти."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" означава…'

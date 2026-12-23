@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" vol dir…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" vol dir…"
   options:
-  - El 1990 vivia a Vitòria
-  - Vaig néixer el 1990 a Vitòria
-  - Em vaig mudar a Vitòria el 1990
-  - Vaig treballar a Vitòria fins al 1990
+    - "El 1990 vivia a Vitòria"
+    - "Vaig néixer el 1990 a Vitòria"
+    - "Em vaig mudar a Vitòria el 1990"
+    - "Vaig treballar a Vitòria fins al 1990"
   answer: 1
-  explanation: '*Jaio* = néixer: jaio nintzen = vaig néixer. Amb l''any en inessiu: 1990**ean** (el 1990).'
+  explanation: "*Jaio* = néixer: jaio nintzen = vaig néixer. Amb l'any en inessiu: 1990**ean** (el 1990; *hamar* acaba en consonant: compara amb 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Quin és l'ORDRE natural d'una biografia?
@@ -109,7 +109,7 @@ exercises:
 
 ## Les dates i les èpoques
 
-> *1990**ean** jaio nintzen.* — Vaig néixer el 1990. (any + -ean)
+> *1990**ean** jaio nintzen.* — Vaig néixer el 1990. (any + *-ean* si el número acaba en consonant en llegir-lo, com 1990ean; *-an* si acaba en vocal, com 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Durant la seva joventut va viure a Pamplona.
 >

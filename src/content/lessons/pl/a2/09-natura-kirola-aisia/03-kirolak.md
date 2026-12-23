@@ -32,16 +32,14 @@ exercises:
   explanation: 'W *pilota* (pelota baskijska) gra się na *frontoia*. Pozostałe to: pływanie, kolarstwo i wioślarstwo.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Trenuję dwa razy w tygodniu = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = trenować (także *entrenatu*). *Astean bitan* = dwa razy w tygodniu.'
+  prompt: "Trenuję dwa razy w tygodniu = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = trenować (się); łączy się z NOR: entrenatzen naiz. *Astean bitan* = dwa razy w tygodniu."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Umiem pływać całkiem dobrze = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = pływać; z *jakin*: igeri dakit (umiem pływać). Tak jak *hitz egiten dakit* — umiejętności z JAKIN.'
+  prompt: "Umiem pływać całkiem dobrze = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = pływać; z *jakin*: igeri dakit (umiem pływać); także *igerian dakit*. Tak jak *hitz egiten dakit* — umiejętności z JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Drugi przystanek w tej jednostce: **sport** — ten do uprawiania i ten do oglą
 |---|---|
 | *pilota* | pelota baskijska, na *frontoia* |
 | *arrauna* | wioślarstwo — łodzie *traineras* i bandera La Concha |
-| *herri kirolak* | sport wiejski: *aizkora* (topór), *harri-jasotzea* (kamień), *soka-tira* |
+| *herri kirolak* | sport wiejski: *aizkora* (topór), *harri-jasotzea* (kamień), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — W sobotę jest mecz peloty na wiejskim frontonie.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — We wrześniu oglądamy regaty: kibicować łodzi z naszej miejscowości!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — We wrześniu oglądamy regaty: kibicować łodzi z naszej miejscowości!
 
 ## Uprawianie: czasowniki
 

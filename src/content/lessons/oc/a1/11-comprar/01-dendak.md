@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* ven de *arrain* (peish). Eth sufixe *-ra* indique destinacion: "voi ara peishateria".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: Era carniceria = ___ (mot complet, en singular damb article).
-  answers:
-  - harategia
-  - Harategia
-  explanation: De *haragi* (carn) + *-tegi* (lòc, variant de *-degi*) + *-a* (article).
+  prompt: "Era carniceria = ___ (mot complet, en singular damb article)."
+  answers: ["harategia", "Harategia"]
+  explanation: "De *haragi* (carn) + *-tegi* (lòc; en quauques mots, darrèr *n* o *l*, ei *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Quan vas a hèr era crompa en Euskal Herria, cada producte sòl auer era sua bot
 | *hipermerkatua* | ipermercat | grandes superfícies |
 | *azoka* / *plaza* | mercat / plaça | diuèrses parades |
 
-## Era pista amagada: *-degi*
+## Era pista amagada: *-tegi* / *-degi*
 
-Fòrça nòms de botiga acaben en **-degi**, un sufixe ancian que vò díder "lòc a on i a…":
+Fòrça nòms de botiga acaben en **-tegi** (o **-degi** darrèr *n* o *l*, coma en *okindegi* e *arrandegi*), un sufixe ancian que vò díder "lòc a on i a…":
 
 - *ogi* (pan) → **okindegia** (forn)
 - *haragi* (carn) → **harategia** (carniceria)
 - *arrain* (peish) → **arrandegia** (peishateria)
 - *gozo* (doç) → **gozotegia** (pastisseria)
 
-> Quan descurbesques eth patron *-degi*, poderàs reconéisher autes botigues encara que non es ages vistes abans.
+> Quan descurbesques eth patron *-tegi* / *-degi*, poderàs reconéisher autes botigues encara que non es ages vistes abans.
 
 ## Auti lòcs utils
 

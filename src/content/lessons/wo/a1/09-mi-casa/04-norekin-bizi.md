@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: man rekk
-  - eu: lagunarekin
-    es: ak benn xarit
-  - eu: gurasoekin
-    es: ak waajur yi
-  - eu: bikotekidearekin
-    es: ak kopël bi
-  - eu: anaiarekin
-    es: ak benn rakk bu góor
-  - eu: pisukideekin
-    es: ak moroomi kër
+    - { eu: "bakarrik", es: "man rekk" }
+    - { eu: "lagunarekin", es: "ak xarit bi" }
+    - { eu: "gurasoekin", es: "ak waajur yi" }
+    - { eu: "bikotekidearekin", es: "ak kopël bi" }
+    - { eu: "anaiarekin", es: "ak rakk bu góor bi" }
+    - { eu: "pisukideekin", es: "ak moroomi kër" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: Sufiks -rekin (sosiyatif) mooy…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: Ak kan nga dëkk?
-  - eu: bakarrik bizi naiz
-    es: maa ngi dëkk man rekk
-  - eu: gurasoekin bizi naiz
-    es: maa ngi dëkk ak sama waajur
-  - eu: lagunarekin bizi naiz
-    es: maa ngi dëkk ak benn xarit
-  - eu: lagunekin bizi naiz
-    es: maa ngi dëkk ak sama xarit yi
-  - eu: bikotekidearekin
-    es: ak sama kopël
-  - eu: senarrarekin
-    es: ak sama jëkkër
-  - eu: emaztearekin
-    es: ak sama jabar
-  - eu: anaiarekin / arrebarekin
-    es: ak sama rakk bu góor / rakk bu jigéen
-  - eu: pisukidea
-    es: moroomu kër
-  - eu: txakurrarekin
-    es: ak xaj bi
-  - eu: katuarekin
-    es: ak muus mi
-  - eu: alokairuan bizi naiz
-    es: maa ngi dëkk ci lue
-  - eu: nire pisua da
-    es: sama apartamaa la (moom laa ko)
+    - { eu: "Norekin bizi zara?", es: "Ak kan nga dëkk?" }
+    - { eu: "bakarrik bizi naiz", es: "maa ngi dëkk man rekk" }
+    - { eu: "gurasoekin bizi naiz", es: "maa ngi dëkk ak sama waajur" }
+    - { eu: "lagunarekin bizi naiz", es: "maa ngi dëkk ak sama xarit" }
+    - { eu: "lagunekin bizi naiz", es: "maa ngi dëkk ak sama xarit yi" }
+    - { eu: "bikotekidearekin", es: "ak sama kopël" }
+    - { eu: "senarrarekin", es: "ak sama jëkkër" }
+    - { eu: "emaztearekin", es: "ak sama jabar" }
+    - { eu: "anaiarekin / arrebarekin", es: "ak sama rakk bu góor / rakk bu jigéen" }
+    - { eu: "pisukidea", es: "moroomu kër" }
+    - { eu: "txakurrarekin", es: "ak xaj bi" }
+    - { eu: "katuarekin", es: "ak muus mi" }
+    - { eu: "alokairuan bizi naiz", es: "maa ngi dëkk ci lue" }
+    - { eu: "nire pisua da", es: "sama apartamaa la (moom laa ko)" }
 ---
 
 Benn ci laaj yu njëkk ngir xam nit mooy **Norekin bizi zara?** — "Ak kan nga dëkk?". Tontu bi dafay jëfandikoo sufiks (suffixe) **`-(r)ekin`**, ñu ko tudde **sosiyatif** (sociatif): mooy "ak" bu ànd ci euskera.
@@ -99,7 +79,7 @@ Dees na ko dolli ci tur (nom) bi, bu am artikulam:
 | txakurra (xaj) | **txakurrarekin** | ak xaj bi |
 | bikotekidea (kopël) | **bikotekidearekin** | ak kopël bi |
 
-> Ci tur yu bopp ak ci *bat*, dees na dolli **-(e)kin** bu jub, amul artikul: *Miren + ekin → Mirenekin* (ak Miren), *lagun batekin* (ak benn xarit).
+> Ci tur yu bopp ak ci *bat*, dees na dolli **-(r)ekin** bu jub, amul artikul (*-ekin* gannaaw konsonan, *-rekin* gannaaw vokàl): *Miren + ekin → Mirenekin* (ak Miren), *Ane + rekin → Anerekin* (ak Ane), *lagun batekin* (ak benn xarit).
 
 ## Plireer
 
@@ -137,7 +117,7 @@ Bu nga dëkk kenn, soxul nga jëfandikoo `-rekin`:
 
 ## Waxtaan bu mel
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

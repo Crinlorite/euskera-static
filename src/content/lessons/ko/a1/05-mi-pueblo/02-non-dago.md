@@ -116,7 +116,7 @@ exercises:
 | 장소의 어미 | 규칙 | 예시 |
 |---|---|---|
 | -a (고유 어미, 예: *Donostia*) | + n | Donostia → **Donostian** |
-| -a가 아닌 모음 (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| -a가 아닌 모음 (*mendi*, *kale-*, *Bilbo*) | + an (보통 명사) / + n (고유 명사) | mendi → **mendian**; Bilbo → **Bilbon** |
 | 자음 (*Madril*, *lur*) | + en (고유 명사) / + ean (보통 명사) | Madril → **Madrilen**; lur → **lurrean** |
 
 > *kale*(거리)와 같은 단어에 대한 참고: 정관사가 붙어 *kalea*("그 거리")가 되면, 접미사를 붙이기 전에 정관사 `-a`를 제거합니다: *kalea* → *kale-an* = **kalean** ("거리에").

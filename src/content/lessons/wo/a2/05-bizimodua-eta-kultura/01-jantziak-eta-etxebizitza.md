@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: yére yi
-  - eu: oinetakoak
-    es: dàll yi
-  - eu: osagarriak
-    es: aksesoar yi
-  - eu: gerrikoa
-    es: sentuur
-  - eu: eskularruak
-    es: gant yi
-  - eu: lepokoa
-    es: kolye / fulaar
-  - eu: bufanda
-    es: fulaar
-  - eu: txapela
-    es: beree
-  - eu: kapela
-    es: mbaxana
-  - eu: neurria
-    es: taay / natt
-  - eu: probatu
-    es: jéem
-  - eu: aldagela
-    es: kabin
-  - eu: etxebizitza
-    es: logamaa
-  - eu: pisua
-    es: apartamaa
-  - eu: alokairuan
-    es: ci luwaas
-  - eu: salgai
-    es: ci jaay
-  - eu: jabea
-    es: boroom
-  - eu: maizterra
-    es: lokateer
-  - eu: auzoa
-    es: gox
-  - eu: lorategia
-    es: jardin
-  - eu: terraza
-    es: teras
-  - eu: garajea
-    es: garaas
+    - { eu: "jantziak", es: "yére yi" }
+    - { eu: "oinetakoak", es: "dàll yi" }
+    - { eu: "osagarriak", es: "aksesoar yi" }
+    - { eu: "gerrikoa", es: "sentuur" }
+    - { eu: "eskularruak", es: "gant yi" }
+    - { eu: "lepokoa", es: "kolye / fulaar" }
+    - { eu: "bufanda", es: "fulaar" }
+    - { eu: "txapela", es: "beree" }
+    - { eu: "kapela", es: "mbaxana" }
+    - { eu: "neurria", es: "taay / natt" }
+    - { eu: "probatu", es: "jéem" }
+    - { eu: "probagela", es: "kabin" }
+    - { eu: "etxebizitza", es: "logamaa" }
+    - { eu: "pisua", es: "apartamaa" }
+    - { eu: "alokairuan", es: "ci luwaas" }
+    - { eu: "salgai", es: "ci jaay" }
+    - { eu: "jabea", es: "boroom" }
+    - { eu: "maizterra", es: "lokateer" }
+    - { eu: "auzoa", es: "gox" }
+    - { eu: "lorategia", es: "jardin" }
+    - { eu: "terraza", es: "teras" }
+    - { eu: "garajea", es: "garaas" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 | Am nga taay bu gëna mag? | *Neurri **handiagorik** baduzu?* |
 | Taay bu gëna tuuti, ngir Yàlla | *Neurri txikiago bat, mesedez* |
 | Mën naa ko jéem? | *Proba dezaket?* |
-| Kabin bi | *Aldagela* |
+| Kabin bi | *Probagela* |
 | Ñaata la? | *Zenbat balio du?* |
 | Wàññi nañu ko | *Beherapenetan dago* |
 | Dinaa ko jël | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

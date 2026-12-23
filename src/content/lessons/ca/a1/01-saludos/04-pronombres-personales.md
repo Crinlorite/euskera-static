@@ -46,14 +46,14 @@ exercises:
   explanation: Vosaltres = zuek; la forma del verb és "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Com dius "Jo no soc estudiant"?
+  prompt: "Com dius \"Jo no soc estudiant\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'En basc la negació va així: SUBJECTE + ez + VERB + atribut.'
+  explanation: "En basc la negació va així: SUBJECTE + ez + VERB + atribut."
 ---
 
 En basc estàndard (*euskara batua*) hi ha set pronoms personals:

@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = 「（私が）彼/彼女にそれを」 — 中央の-o-はNORIの3人称を示します。'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: 「アイナラにプレゼントを買ってあげた」 = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NORIが彼/彼女の場合のNOR-NORI-NORK 1人称単数形。そして *Ainarari* にはNORIのマーカー-ariがついています。'
+  prompt: "「アイナラにプレゼントを買ってあげた」 = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NORIが彼/彼女の場合のNOR-NORI-NORK 1人称単数形。そして *Ainarari* の NORI の印は *Ainara* + *-ri* です。"
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ NORが単数（「それ」）の場合の表。行 = 誰に (NORI)、列 = 誰�
 
 NOR-NORI-NORKの主語は能格です（NOR-NORKと同様）：
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — ランデルはアイナラにプレゼントをあげました。
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — ランデルはアイナラにプレゼントをあげました。
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — おじいさんは息子に物語を話しました。
 

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: Que signifie « Birziklatu behar dugu » ?
+  prompt: "Que signifie « Birziklatu behar dugu » ?"
   options:
-  - Il faut recycler
-  - Il faut cuisiner
-  - Il faut courir
-  - Il faut se reposer
+    - "Nous devons recycler"
+    - "Nous devons cuisiner"
+    - "Nous devons courir"
+    - "Nous devons nous reposer"
   answer: 0
-  explanation: '*Birziklatu* = recycler. *Behar dugu* = nous devons.'
+  explanation: "*Birziklatu* = recycler. *Behar dugu* = nous devons."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: « Kirola egiten dut astean hiru aldiz » signifie…

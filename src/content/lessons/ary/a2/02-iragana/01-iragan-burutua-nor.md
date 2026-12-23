@@ -93,7 +93,7 @@ exercises:
 
 ديجا كتعرف **الماضي القريب** (*joan naiz*، *jan dut*) من A1. ف A2 غادي تدير خطوة مهمة: **الماضي الكامل** (*iragan burutua*). هو اللي كتستعمل باش تحكي على حوايج سالات، بعيدة ولا فاتت بزاف فالوقت: "مشيت / كنت / درت / قلت".
 
-هاد الدرس الأول كيركز على أفعال NOR: **izan** و **egon** فالماضي.
+هاد الدرس الأول كيركز على أفعال NOR: **izan** و **egon** فالماضي. رد البال: *nintzen, zinen, zen…* حتى هو المساعد اللي كيتكون بيه الماضي الكامل ديال أفعال NOR: **participio + nintzen** (*joan nintzen* = مشيت، *etorri zen* = جا، *egon ginen* = بقينا).
 
 ## الماضي ديال *izan* (كان: الصفة/الهوية)
 
@@ -106,7 +106,7 @@ exercises:
 | zuek | **zineten** | كنتو |
 | haiek | **ziren** | كانو |
 
-> حيلة: الحرف **n** فالآخر كاين ف جميع الصيغ (n**intzen**، zi**nen**، ze**n**، gi**nen**، zi**ne**ten، zir**en**). هادي هي العلامة الكلاسيكية ديال الماضي فالباسكية.
+> حيلة: الحرف **n** فالآخر كاين ف جميع الصيغ (nintze**n**، zine**n**، ze**n**، gine**n**، zinete**n**، zire**n**). هادي هي العلامة الكلاسيكية ديال الماضي فالباسكية.
 
 ## الماضي ديال *egon* (كان: الحالة/البلاصة) — تركيبي
 
@@ -121,7 +121,7 @@ exercises:
 | zuek | **zeundeten** | كنتو |
 | haiek | **zeuden** | كانو |
 
-> فالهضرة ديال كل نهار حتى **egon nintzen / egon zen** إلخ، مع الفعل المساعد، صحيحة. الصيغ التركيبية كتبان مرتبة ولا أدبية شوية، ولكن غادي تسمعها بزاف.
+> رد البال: *nengoen* هي "كنت" (كيفاش كنت ولا فين كنت فداك الوقت). و"بقيت" (حاجة سالات) كيتقال بالـparticipio + المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (البارح كنت فالدار والهاتف رن) / *Atzo egun osoan etxean **egon nintzen*** (البارح بقيت فالدار النهار كامل).
 
 ## الفرق: *izan* فالماضي و *egon* فالماضي
 
@@ -171,6 +171,6 @@ exercises:
 
 ## نص صغير
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **ملاحظة:** فهاد النص كاينين *zen* (كان: صفة)، *zegoen* (كان: حالة) وصيغ أخرى غادي نشوفوها فالدروس الجايين. هادا هو القلب ديال الوحدة 2: تربط صيغ الماضي باش تحكي.

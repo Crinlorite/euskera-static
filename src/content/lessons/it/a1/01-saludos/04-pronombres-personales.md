@@ -46,14 +46,14 @@ exercises:
   explanation: Voi = zuek; la forma del verbo è "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Come si dice "Io non sono uno studente"?
+  prompt: "Come si dice \"Io non sono uno studente\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'In basco la negazione segue questo schema: SOGGETTO + ez + VERBO + attributo.'
+  explanation: "In basco la negazione segue questo schema: SOGGETTO + ez + VERBO + attributo."
 ---
 
 In basco standard (*euskara batua*) ci sono sette pronomi personali:

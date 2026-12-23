@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* は *arrain* (魚) から来ています。接尾辞 *-ra* は目的地を示します：「魚屋に行きます」。'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: 精肉店 = ___ (冠詞付きの単数形で単語全体を書いてください)。
-  answers:
-  - harategia
-  - Harategia
-  explanation: '*haragi* (肉) + *-tegi* (場所、*-degi* の異形) + *-a* (冠詞) から成ります。'
+  prompt: "精肉店 = ___ (冠詞付きの単数形で単語全体を書いてください)。"
+  answers: ["harategia", "Harategia"]
+  explanation: "*haragi* (肉) + *-tegi* (場所。一部の語では、*n* または *l* の後で *-degi*) + *-a* (冠詞) から成ります。"
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ exercises:
 | *hipermerkatua* | ハイパーマーケット | 大型店舗 |
 | *azoka* / *plaza* | 市場 | 様々な屋台 |
 
-## 隠れたヒント：*-degi*
+## 隠れたヒント：*-tegi* / *-degi*
 
-多くのお店は **-degi** という接尾辞で終わります。これは「～がある場所」を意味する古い接尾辞です。
+多くのお店は **-tegi**（*n* または *l* の後では **-degi**。*okindegi* や *arrandegi* のように）という接尾辞で終わります。これは「～がある場所」を意味する古い接尾辞です。
 
 - *ogi* (パン) → **okindegia** (パン屋)
 - *haragi* (肉) → **harategia** (精肉店)
 - *arrain* (魚) → **arrandegia** (魚屋)
 - *gozo* (お菓子) → **gozotegia** (菓子店)
 
-> *-degi* というパターンを見つければ、今まで見たことのないお店でも認識できるようになります。
+> *-tegi* / *-degi* というパターンを見つければ、今まで見たことのないお店でも認識できるようになります。
 
 ## その他の便利な場所
 

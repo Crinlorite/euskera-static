@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: En metge, "Hartu pilula bat zortzi orduro" signifique…
+  prompt: "En metge, \"Hartu pilula bat zortzi orduan behin\" signifique…"
   options:
-  - Pren ua pastilha as ueit
-  - Pren ua pastilha pendent ueit ores
-  - Pren ueit pastilhes
-  - Pren ua pastilha cada ueit ores
+    - "Pren ua pastilha as ueit"
+    - "Pren ua pastilha pendent ueit ores"
+    - "Pren ueit pastilhes"
+    - "Pren ua pastilha cada ueit ores"
   answer: 3
-  explanation: 'Eth sufix *-ro* sus ua ora indique ua frequéncia regulara: *zortzi orduro* = cada ueit ores.'
+  explanation: "*Behin* = un còp: *zortzi orduan behin* = un còp cada ueit ores. Sense nombre dauant s'emplegue eth sufix *-ero*: *orduero* (cada ora), *egunero* (cada dia)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" vò díder…'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: demanar ora
-  - eu: hartu
-    es: préner / agafar
-  - eu: orduro
-    es: cada ora
-  - eu: zortzi orduro
-    es: cada ueit ores
-  - eu: egunero
-    es: cada dia
-  - eu: jan baino lehen
-    es: abans de manjar
-  - eu: jan ondoren
-    es: dempús de manjar
-  - eu: hobeto
-    es: melhor (adv.)
-  - eu: okerrago
-    es: pèger (adv.)
-  - eu: berdin
-    es: parier
-  - eu: errezeta
-    es: recepta
-  - eu: baja
-    es: era baisha
-  - eu: kontsulta
-    es: era consulta
+    - { eu: "hitzordua eskatu", es: "demanar ora" }
+    - { eu: "hartu", es: "préner / agafar" }
+    - { eu: "orduero", es: "cada ora" }
+    - { eu: "zortzi orduan behin", es: "cada ueit ores" }
+    - { eu: "egunero", es: "cada dia" }
+    - { eu: "jan baino lehen", es: "abans de manjar" }
+    - { eu: "jan ondoren", es: "dempús de manjar" }
+    - { eu: "hobeto", es: "melhor (adv.)" }
+    - { eu: "okerrago", es: "pèger (adv.)" }
+    - { eu: "berdin", es: "parier" }
+    - { eu: "errezeta", es: "recepta" }
+    - { eu: "baja", es: "era baisha" }
+    - { eu: "kontsulta", es: "era consulta" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ Aguesta leccion ei un **simulacre complet de consulta medica**. Amàsse eth voca
 
 Variants:
 
-- *Hitzordua eman ahal didazu?* — Me pòt dar ora?
+- *Hitzordua emango didazu?* — Me pòt dar ora?
 - *Larrialdietara joan behar dut.* — È de besonh anar a urgéncies.
 - *Bihar goizerako badago tarterik?* — I a lòc entad ager deman?
 
-## Frequéncia damb -**ro**
+## Frequéncia damb -**ero** / -**ro**
 
-Entà indicar "cada X temps", eth basc emplegue eth sufix **-ro** sus eth substantiu de temps:
+Entà indicar "cada + unitat de temps", eth basc ahige ath substantiu de temps eth sufix **-ero** (**-ro** se acabe en *-a*, *-e* o *-i*). Se i a un nombre dauant non s'emplegue eth sufix: se ditz *X orduan behin* ("un còp cada X ores"):
 
 | Aranés | Basc |
 |---|---|
-| Cada ora | *orduro* |
-| Cada dues ores | *bi orduro* |
-| Cada ueit ores | *zortzi orduro* |
+| Cada ora | *orduero* |
+| Cada dues ores | *bi orduan behin* |
+| Cada ueit ores | *zortzi orduan behin* |
 | Cada dia | *egunero* |
 | Cada setmana | *astero* |
 | Cada mes | *hilero* |
 | Cada an | *urtero* |
 
-> Ei eth madeish *-ro* que ja emplegues en *egunero* (cada dia) en A1. Ací sonque l'amplies a ores e autes unitats.
+> Ei eth madeish sufix que ja emplegues en *egunero* (cada dia) en A1. Ací l'amplies a d'autes unitats (*orduero*, *astero*, *hilero*, *urtero*); damb un nombre dauant, rebrembe-te: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Abans / dempús de manjar
 
@@ -143,7 +130,7 @@ Entà respóner coma te tròbes:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

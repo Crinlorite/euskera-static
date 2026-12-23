@@ -99,7 +99,7 @@ exercises:
 |---|---|
 | *hitzordua* | 約束（誰かとの時間を取り決めること） |
 | *bilera* | 会議、ミーティング |
-| *errebisioa* | 検診（内科、歯科） |
+| *osasun-azterketa* | 健康診断 |
 | *medikua* | 医者 |
 | *dentista* | 歯医者 |
 | *kontsulta* | 診察 |
@@ -110,7 +110,7 @@ exercises:
 
 - **Bilera dut.** — 会議があります。
 - **Hitzordua dut medikuarekin.** — 医者の予約があります。
-- **Errebisioa du semearekin.** — 彼/彼女は息子さんと検診があります。
+- **Osasun-azterketa du semearekin.** — 彼/彼女は息子さんと健康診断があります。
 
 > 時間を特定したい場合は、文頭か文末に加えるだけです：*Bostetan bilera dut* / *Bilera dut bostetan*。
 
@@ -165,12 +165,12 @@ exercises:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## `-elako` を使って理由を述べる
+## `-(e)lako` を使って理由を述べる
 
-何かを断るときは、接尾辞 **-elako**（なぜなら）を使って理由を述べるのが自然です：
+何かを断るときは、接尾辞 **-(e)lako**（なぜなら）を活用した動詞にくっつけて理由を述べるのが自然です（*dut* → *dudalako*、*nago* → *nagoelako*）：
 
-- *Ezin dut, lan egin behar du**dalako**.* — できません、仕事をしなければならない**ので**。
+- *Ezin dut, lan egin behar duda**lako**.* — できません、仕事をしなければならない**ので**。
 - *Ezin dut, gaixorik nago**elako**.* — できません、病気な**ので**。
-- *Ezin dut, amarekin egon behar du**dalako**.* — できません、母と一緒にいなければならない**ので**。
+- *Ezin dut, amarekin egon behar duda**lako**.* — できません、母と一緒にいなければならない**ので**。
 
 > **文化メモ：** バスク語学校（euskaltegi）やフォーマルな場面では、*hitzordua* は具体的な予約（医者、美容院など）のために使われます。友人間では、それがフォーマルな約束であることを強調したい場合を除き、*hitzordua* という単語を使わずに *geratu* + *-ekin* を使う方がより自然です。

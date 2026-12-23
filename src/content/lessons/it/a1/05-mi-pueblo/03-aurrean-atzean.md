@@ -128,7 +128,7 @@ La formula di base è **(riferimento)-(r)en + posizione**. Il riferimento prende
 | **elizaren atzean** | dietro la chiesa |
 | **parkearen ondoan** | accanto al parco |
 | **kutxaren barruan** | dentro la scatola |
-| **bi mendien artean** | tra due monti |
+| **bi mendien artean** | tra i due monti |
 
 Schema: prima il riferimento, **poi** la posizione. È esattamente il contrario dell'italiano.
 
@@ -142,7 +142,7 @@ Schema: prima il riferimento, **poi** la posizione. È esattamente il contrario 
 
 ## Avverbi di luogo: hemen / hor / han
 
-Per indicare rapidamente un luogo ci sono tre avverbi — e, attenzione, sono **tre distanze**, non due come in italiano:
+Per indicare rapidamente un luogo ci sono tre avverbi — sono **tre distanze**, le stesse dell'italiano (*qui / lì / là*):
 
 | Euskera | Italiano | Quando |
 |---|---|---|

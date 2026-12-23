@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (قرا) + "dut" (أنا + مفعول) = "قريت". بلا -tzen كتدل على الماضي القريب.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: كيفاش تقول "ميكيل فطر فالدار"؟
+  prompt: "كيفاش تقول \"ميكيل فطر فالدار\"؟"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* فعل متعدي (فيه مفعول ضمني: الفطور). الفاعل كياخد NORK (-k): *Mikelek*؛ والمساعد هو *du*.'
+  explanation: "ف Hegoalde *gosaldu* فعل متعدي (فيه مفعول ضمني: الفطور). الفاعل كياخد NORK (-k): *Mikelek*؛ والمساعد هو *du*. ف Iparralde كيمشي مع *da* وبلا -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: شرينا الخبز = Ogia erosi ___.

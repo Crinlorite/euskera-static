@@ -48,10 +48,9 @@ exercises:
   explanation: 現在形 + -nean：egiten du → egiten du**enean**（雨が降るとき）。昨日の-n + 今日の-ean：パーツがぴったりはまります。
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: 夕食の後、散歩に出かけます = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 分詞 + *ondoren* = 〜の後…：afaldu ondoren。（*afaldu eta gero*も使えます。）
+  prompt: "夕食の後、散歩に出かけます = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "分詞 + *ondoren* = 〜の後…：afaldu ondoren。（*afaldu eta gero*も使えます。）"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ exercises:
 
 ## ボーナス：BITARTEAN（〜の間）
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — 子供が寝ている間、祖父母はコーヒーを飲みます。
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — 子供が寝ている間、祖父母はコーヒーを飲みます。
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — あなたが準備している間に、私は車を出しておきます。
 

@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — минало несвършено време и продължителен вид
+title: "Iragan ez-burutua — минало несвършено време и продължителен вид"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'Това е ключовата опозиция на A2: partizipioa = еднократен факт; -tzen + спомагателен глагол в минало = навик или действие в ход.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Като малък играех футбол = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'За навик в миналото: глагол на *-tzen* + спомагателен глагол в минало.'
+  prompt: "Като малък играех футбол = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "За навик в миналото: глагол на *-tzen* + спомагателен глагол в минало. *Jokatu* = играя (спорт): *futbolean jokatzen nuen*. Става и *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: Ядях, когато той пристигна = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Отидох (еднократно)
-  - eu: Joaten nintzen
-    es: Ходех (навик)
-  - eu: Joan nuen autoa
-    es: (не е правилно)
-  - eu: Joaten ari nintzen
-    es: Тъкмо отивах
-  - eu: Bizi nintzen Bilbon
-    es: Живеех в Билбао
-  - eu: Bilbora joan nintzen atzo
-    es: Вчера отидох в Билбао
+    - { eu: "Joan nintzen", es: "Отидох (еднократно)" }
+    - { eu: "Joaten nintzen", es: "Ходех (навик)" }
+    - { eu: "Joan naiz", es: "Отишъл съм" }
+    - { eu: "Joaten ari nintzen", es: "Тъкмо отивах" }
+    - { eu: "Bizi nintzen Bilbon", es: "Живеех в Билбао" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Вчера отидох в Билбао" }
 ---
 
-**Минало несвършено време** в баския (*iragan ez burutua*) съответства в общи линии на българското минало несвършено "ядях / живеех / отивах / работех". Служи, за да разказваш за:
+**Минало несвършено време** в баския (*iragan ez-burutua*) съответства в общи линии на българското минало несвършено "ядях / живеех / отивах / работех". Служи, за да разказваш за:
 
 - **Навици в миналото** (какво правеше обикновено).
 - **Описания** (какъв беше, къде живееше, какво имаше).
@@ -111,14 +104,16 @@ exercises:
 
 | Местоимение | Минало несвършено | Български |
 |---|---|---|
-| ni | *…tzen* **nintzen** | ходех / бях / живеех |
+| ni | *…tzen* **nintzen** | отивах |
 | zu | *…tzen* **zinen** | ходеше |
-| hura | *…tzen* **zen** | ходеше / беше |
-| gu | *…tzen* **ginen** | ходехме / бяхме |
+| hura | *…tzen* **zen** | отиваше |
+| gu | *…tzen* **ginen** | отивахме |
 | zuek | *…tzen* **zineten** | ходехте |
 | haiek | *…tzen* **ziren** | ходеха |
 
 > *Garai hartan Donostian **bizi nintzen**.* — По онова време живеех в Доностия.
+>
+> Внимание: *bizi* се използва без *-tzen* (*bizi naiz* → *bizi nintzen*, живеех), а "бях" е просто *nintzen* (*irakasle nintzen*, бях учител).
 
 ## Спрежение със спомагателен NOR-NORK (преходни)
 
@@ -133,12 +128,12 @@ exercises:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Бащата приготвяше специална вечеря всяка неделя.
 
-## Burutua или ez burutua: ключовата опозиция
+## Burutua или ez-burutua: ключовата опозиция
 
 | Вид | Форма | Значение |
 |---|---|---|
 | Burutua (завършено) | partizipioa + спомагателен в минало | еднократен, приключил факт |
-| Ez burutua (несвършено) | -tzen + спомагателен в минало | навик или действие в ход |
+| Ez-burutua (несвършено) | -tzen + спомагателен в минало | навик или действие в ход |
 
 Сравни:
 
@@ -182,9 +177,9 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Вчера отидох у Ирати, пих кафе и се върнах в дванайсет.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Преди ходех у Ирати всяка седмица. Там пиехме кафе и дълго си говорехме.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Преди ходех у Ирати всяка седмица. Там пиехме кафе и дълго си говорехме.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Вчера, докато пиехме кафе, телефонът звънна.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Вчера, докато пиехме кафе, телефонът звънна.
 
 ## Чести капани
 
@@ -192,4 +187,4 @@ exercises:
 2. **Не добавяй навсякъде *ari***: в баския миналото несвършено покрива голяма част от употребите на описателното минало, без да е нужно *ari*.
 3. **Спомагателният глагол е същият** като с причастието (*nintzen, nuen*); променя се само формата на основния глагол.
 
-> **Практическо обобщение:** ако изречението отговаря на "какво се случи?" → *причастие + спомагателен глагол* (burutua). Ако отговаря на "какво правеше обикновено?" или "какво беше?" → *-tzen + спомагателен глагол в минало* (ez burutua). Ако отговаря на "какво правеше в онзи момент?" → *-tzen ari + izan в минало* (puntukaria).
+> **Практическо обобщение:** ако изречението отговаря на "какво се случи?" → *partizipio + спомагателен глагол* (burutua). Ако отговаря на "какво правеше обикновено?" или "какъв беше?" → *-tzen + спомагателен глагол в минало* (ez-burutua). Ако отговаря на "какво правеше в онзи момент?" → *-tzen ari + izan в минало* (puntukaria).

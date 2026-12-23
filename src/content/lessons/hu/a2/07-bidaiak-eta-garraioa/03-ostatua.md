@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = a recepció (a *hartu*, fogadni igéből). A többi: medence, konyha és lift.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: Foglaltam két éjszakára = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = foglalni. *Bi gauetarako* = két éjszakára (-rako célhatározó).'
+  prompt: "Foglaltam két éjszakára = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = foglalni. *Bi gautarako* = két éjszakára (célhatározó: *bi* mellett a *gau* határozatlan, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Hány órakor kell elhagyni a szobát? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ Odaérni már tudsz; most **aludni** kell. A szállodától a falusi vendégház
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Jó napot, szeretnék foglalni a jövő hétvégére.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Egy kétágyas szobát kérek, két éjszakára.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Egy kétágyas szobát kérek, két éjszakára.
 >
-> ***Gosaria barne** dago?* — Benne van a reggeli?
+> ***Gosaria barne** da?* — Benne van a reggeli?
 >
 > ***Zenbat da gaua**?* — Mennyibe kerül egy éjszaka?
 
@@ -116,7 +115,7 @@ A lecke nyelvtani eleme a **-rako / -etarako célhatározó** (valamire): *gau b
 
 ## A recepción
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

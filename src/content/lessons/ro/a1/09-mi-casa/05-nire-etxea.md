@@ -26,10 +26,9 @@ exercises:
   explanation: „Zenbat” = cât/câte, „gela” = cameră, „ditu” = are (mai multe obiecte).
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Casa mea este luminoasă = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: „Argitsua” = luminos/luminoasă (de la „argi” = lumină + sufixul -tsu de abundență).
+  prompt: "Casa mea este luminoasă = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "„Argitsua” = luminos/luminoasă (de la „argi” = lumină + sufixul -tsu de abundență). Merge și „argia”."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: „Etxea hirugarren solairuan dago” înseamnă...
@@ -135,7 +134,7 @@ Iată un text simplu care descrie o casă. Citește-l cu voce tare și observă 
 
 Construiește-ți propriul paragraf răspunzând în această ordine:
 
-1. **Non bizi zara?** (Unde locuiești?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Unde locuiești?) → *X-(e)n bizi naiz* cu nume de loc (*Bilbon*, *Gasteizen*) sau *X-(e)an bizi naiz* cu substantive comune (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Cum este casa?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Câte camere are?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Ce este în casă?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

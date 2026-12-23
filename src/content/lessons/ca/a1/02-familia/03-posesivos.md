@@ -67,4 +67,4 @@ Combina el que has après per descriure la teva família:
 - *Nire aita Mattin da.* — El meu pare és Mattin.
 - *Zure ama nongoa da?* — D'on és la teva mare?
 - *Bere arreba Donostiakoa da.* — La seva germana és de Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Els nostres avis viuen a Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Els nostres avis viuen a Bilbao.

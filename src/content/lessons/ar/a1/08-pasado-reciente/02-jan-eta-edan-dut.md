@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (يقرأ) + "dut" (أنا + مفعول به) = "لقد قرأتُ". بدون اللاحقة -tzen، فإنه يدل على الماضي القريب.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: كيف تقول "تناول ميكيل الفطور في البيت"؟
+  prompt: "كيف تقول \"تناول ميكيل الفطور في البيت\"؟"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* هو فعل متعدٍ (يأخذ مفعولاً به ضمنيًا: الفطور). الفاعل يأتي مع NORK (-k): *Mikelek*؛ والفعل المساعد هو *du*.'
+  explanation: "في Hegoalde، *gosaldu* فعل متعدٍ (يأخذ مفعولًا به ضمنيًا: الفطور). الفاعل يأتي مع NORK (-k): *Mikelek*؛ والفعل المساعد هو *du*. في Iparralde يأتي مع *da* وبدون -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: لقد اشترينا خبزًا = Ogia erosi ___.

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "بنفس قدر..." في مقارنة المساواة. *Zu bezain altua* = بنفس طولك.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: كيف تقول "الأفضل"؟
+  prompt: "كيف تقول \"الأفضل\"؟"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (أو *hoberena*) = "الأفضل". صيغة التفضيل من *ona* شاذة ولكنها شائعة جدًا.'
+  explanation: "*Onena* (أو *hoberena*) = \"الأفضل\". *Onena* قياسية (*on* + *-ena*)؛ و*hoberena* تُبنى على *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: إنه الفيلم الأجمل = Filmik ___ da.
@@ -133,7 +133,7 @@ exercises:
 > قارن:
 >
 > - *Zu **bezain** altua* — بنفس طولك (صفة)
-> - *Zu **bezala** hitz egiten du* — يتحدث مثلك (طريقة)
+> - *Zuk **bezala** hitz egiten du* — يتحدث مثلك (طريقة)
 > - *Zuk **adina** ikasten du* — يدرس بقدر ما تدرس أنت (كمية)
 
 ## صيغة التفضيل: *-en + a*
@@ -168,7 +168,7 @@ exercises:
 
 > *Klaseko ikasle **azkarrena** da.* — هو أسرع طالب في الفصل.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — أعلى جبل في بلاد الباسك هو Hiru Errege Mahaia (طاولة الملوك الثلاثة).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — أعلى جبل في بلاد الباسك هو Hiru Erregeen Mahaia (طاولة الملوك الثلاثة).
 
 ## *Gehien / gutxien* — الأكثر / الأقل
 
@@ -184,7 +184,7 @@ exercises:
 
 عبارات نموذجية:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (طاولة الملوك الثلاثة) هو أعلى جبل في بلاد الباسك.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (طاولة الملوك الثلاثة) هو أعلى جبل في بلاد الباسك.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika هو أكبر حدث لدعم اللغة الباسكية.
 - *San Fermin festa famatuena da.* — سان فيرمين هو المهرجان الأكثر شهرة.
 
@@ -192,9 +192,9 @@ exercises:
 
 | الصيغة | مثال |
 |---|---|
-| المقارنة (أكثر X من...) | *X baino Y-**agoa*** |
-| المساواة (بنفس X مثل...) | *Y bezain X* |
-| مساواة الكمية (بقدر ما) | *Yk adina X* |
+| المقارنة (أكثر X من Y) | *Y baino X-**agoa*** |
+| المساواة (بنفس X مثل Y) | *Y bezain X* |
+| مساواة الكمية (بقدر X مثل Y) | *Yk adina X* |
 | صيغة التفضيل (الأكثر X) | *X-**ena*** |
 | صيغة التفضيل في مجموعة | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **ملاحظة ثقافية:** في النقاشات النموذجية في *Euskal Herri* (بلاد الباسك)، تعتبر جملة *Donostiako pintxoak Bilbokoak baino hobeak dira* (مقبلات دونستيا أفضل من مقبلات بلباو) من كلاسيكيات النقاش الودي. الحقيقة: كل منطقة تدافع عن مقبلاتها، وكلها لذيذة جدًا.
+> **ملاحظة ثقافية:** في النقاشات النموذجية في *Euskal Herria* (بلاد الباسك)، تعتبر جملة *Donostiako pintxoak Bilbokoak baino hobeak dira* (مقبلات دونستيا أفضل من مقبلات بلباو) من كلاسيكيات النقاش الودي. الحقيقة: كل منطقة تدافع عن مقبلاتها، وكلها لذيذة جدًا.

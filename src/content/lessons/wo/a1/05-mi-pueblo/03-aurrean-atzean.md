@@ -128,7 +128,7 @@ Kàddu bu njëkk mooy **(firnde)-(r)en + pozisyoŋ**. Firnde bi jël na jenitif 
 | **elizaren atzean** | ci ginnaawu egliz bi |
 | **parkearen ondoan** | ci wetu parkk bi |
 | **kutxaren barruan** | ci biiru boyet bi |
-| **bi mendien artean** | ci diggante ñaari tund |
+| **bi mendien artean** | ci diggante ñaari tund yi |
 
 Melokaan: firnde bi jiitu na, **gannaaw** pozisyoŋ bi. Ci wolof, mooy lënju loolu: pozisyoŋ bi jiitu na ("ci kaw taabal bi").
 
@@ -142,7 +142,7 @@ Melokaan: firnde bi jiitu na, **gannaaw** pozisyoŋ bi. Ci wolof, mooy lënju lo
 
 ## Abverb yu barab: hemen / hor / han
 
-Ngir wone bu gaaw, am na ñetti abverb (adverbe) — te ñetti sori lañu:
+Ngir wone bu gaaw, am na ñetti abverb (adverbe) — **ñetti sori** lañu, ni ci wolof (*fii / foofu / fale*):
 
 | Euskera | Wolof | Kaň |
 |---|---|---|

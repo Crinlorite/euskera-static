@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = the platform. The announcements at Euskotren and Renfe repeat it all day long: *2. nasatik aterako da* (it will depart from platform 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: What time does the next train leave? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (to leave) in the habitual present: zer ordutan **ateratzen** da? For arrival: *iristen da*.'
+  prompt: "What time does the next train leave? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (to leave) in the habitual present: zer ordutan **ateratzen** da? For arrival: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: The bus is running late = autobusa berandu ___.
@@ -135,7 +134,7 @@ Second stop: **buying the ticket and not missing the train**. Here you'll recycl
 | English | Basque |
 |---|---|
 | It's running late | *berandu dabil* |
-| It arrives on time | *garaiz iritsi da* |
+| He/She has arrived on time | *garaiz iritsi da* |
 | It has been canceled | *bertan behera geratu da* |
 | There's a strike | *greba dago* |
 

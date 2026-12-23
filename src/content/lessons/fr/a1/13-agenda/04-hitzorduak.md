@@ -99,7 +99,7 @@ Un agenda bien rempli est plein de rendez-vous et d'engagements. Cette leçon vo
 |---|---|
 | *hitzordua* | rendez-vous (accord sur une heure avec quelqu'un) |
 | *bilera* | réunion |
-| *errebisioa* | contrôle (médical, dentaire) |
+| *osasun-azterketa* | contrôle médical |
 | *medikua* | le médecin |
 | *dentista* | dentiste |
 | *kontsulta* | consultation |
@@ -110,7 +110,7 @@ Pour dire « j'ai X », on utilise le verbe *ukan* (`dut, du, dugu, ...`) :
 
 - **Bilera dut.** — J'ai une réunion.
 - **Hitzordua dut medikuarekin.** — J'ai rendez-vous avec le médecin.
-- **Errebisioa du semearekin.** — Il/Elle a un contrôle avec son fils.
+- **Osasun-azterketa du semearekin.** — Il/Elle a un contrôle médical avec son fils.
 
 > Si vous voulez préciser l'heure, il suffit de l'ajouter au début ou à la fin : *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Phrases typiques pour convenir d'un moment :
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Donner des excuses avec `-elako`
+## Donner des excuses avec `-(e)lako`
 
-Quand vous refusez quelque chose, il est naturel de donner la raison avec le suffixe **-elako** (parce que) :
+Quand vous refusez quelque chose, il est naturel de donner la raison avec le suffixe **-(e)lako** (parce que), qui se colle au verbe conjugué (*dut* → *dudalako*, *nago* → *nagoelako*) :
 
-- *Ezin dut, lan egin behar du**dalako**.* — Je ne peux pas, **parce que** je dois travailler.
+- *Ezin dut, lan egin behar duda**lako**.* — Je ne peux pas, **parce que** je dois travailler.
 - *Ezin dut, gaixorik nago**elako**.* — Je ne peux pas, **parce que** je suis malade.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Je ne peux pas, **parce que** je dois être avec ma mère.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Je ne peux pas, **parce que** je dois être avec ma mère.
 
 > **Note culturelle :** dans les *euskaltegis* (centres d'apprentissage du basque) et les contextes formels, on réserve *hitzordua* pour des rendez-vous spécifiques (médecin, coiffeur). Entre amis, il est plus naturel d'utiliser *geratu* + *-ekin*, sans le mot *hitzordua*, à moins de vouloir souligner que c'est quelque chose de formel.

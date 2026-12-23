@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* jóge na *arrain* (jën). Sufiks *-ra* dafay wone jëm: "damay jëm bitiku jën".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: Bitiku yàpp = ___ (baat bu mat, ci siŋgileer ak artikul).
-  answers:
-  - harategia
-  - Harategia
-  explanation: Jóge *haragi* (yàpp) + *-tegi* (barab, melo bu *-degi*) + *-a* (artikul).
+  prompt: "Bitiku yàpp = ___ (baat bu mat, ci siŋgileer ak artikul)."
+  answers: ["harategia", "Harategia"]
+  explanation: "Jóge *haragi* (yàpp) + *-tegi* (barab; ci yenn baat, gannaaw *n* walla *l*, *-degi* la) + *-a* (artikul)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Bu nga demee jënd ci Euskal Herria, jum bu ne dafay am bitikam, rawatina ci dë
 | *hipermerkatua* | ipermarse | bitik yu mag |
 | *azoka* / *plaza* | marsé / pénc | ay teeru yu bare |
 
-## Xelal bi: *-degi*
+## Xelal bi: *-tegi* / *-degi*
 
-Tur yu bare ci bitik dañuy jeex ci **-degi**, sufiks (suffixe) bu yàgg, maanaam "barab bu am…":
+Tur yu bare ci bitik dañuy jeex ci **-tegi** (walla **-degi** gannaaw *n* walla *l*, ni ci *okindegi* ak *arrandegi*), sufiks (suffixe) bu yàgg, maanaam "barab bu am…":
 
 - *ogi* (mburu) → **okindegia** (bitiku mburu)
 - *haragi* (yàpp) → **harategia** (bitiku yàpp)
 - *arrain* (jën) → **arrandegia** (bitiku jën)
 - *gozo* (neex) → **gozotegia** (bitiku neex)
 
-> Bu nga gis melokaan *-degi*, dinga xàmme yeneen bitik, doonte gisoo leen woon.
+> Bu nga gis melokaan *-tegi* / *-degi*, dinga xàmme yeneen bitik, doonte gisoo leen woon.
 
 ## Yeneen barab yu am njariñ
 

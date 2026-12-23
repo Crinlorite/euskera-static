@@ -93,7 +93,7 @@ exercises:
 
 Znasz już **czas przeszły bliski** (*joan naiz*, *jan dut*) z poziomu A1. Na poziomie A2 robisz decydujący krok: poznajesz **czas przeszły dokonany** (*iragan burutua*). Jest to odpowiednik polskiego „byłem / byłam / zrobiłem / powiedziałem”, którego używasz do opowiadania o wydarzeniach zakończonych, odległych lub dawnych.
 
-Ta pierwsza lekcja skupia się na czasownikach NOR: **izan** i **egon** w czasie przeszłym.
+Ta pierwsza lekcja skupia się na czasownikach NOR: **izan** i **egon** w czasie przeszłym. Uwaga: *nintzen, zinen, zen…* jest też czasownikiem posiłkowym, którym tworzy się pełny czas przeszły czasowników NOR: **imiesłów + nintzen** (*joan nintzen* = poszedłem/poszłam, *etorri zen* = przyszedł/przyszła, *egon ginen* = byliśmy).
 
 ## Czas przeszły od *izan* (być)
 
@@ -106,7 +106,7 @@ Ta pierwsza lekcja skupia się na czasownikach NOR: **izan** i **egon** w czasie
 | zuek | **zineten** | byliście / byłyście |
 | haiek | **ziren** | byli / były |
 
-> Wskazówka: końcowe **n** pojawia się we wszystkich formach (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). To klasyczny wyznacznik czasu przeszłego w języku baskijskim.
+> Wskazówka: końcowe **n** pojawia się we wszystkich formach (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). To klasyczny wyznacznik czasu przeszłego w języku baskijskim.
 
 ## Czas przeszły od *egon* (być, znajdować się) — formy syntetyczne
 
@@ -121,7 +121,7 @@ Ta pierwsza lekcja skupia się na czasownikach NOR: **izan** i **egon** w czasie
 | zuek | **zeundeten** | byliście / byłyście (w jakimś miejscu/stanie) |
 | haiek | **zeuden** | byli / były (w jakimś miejscu/stanie) |
 
-> W mowie potocznej poprawne jest również użycie **egon nintzen / egon zen** itd., z czasownikiem posiłkowym. Formy syntetyczne brzmią bardziej starannie lub literacko, ale będziesz je często słyszeć.
+> Uwaga: *nengoen* znaczy „byłem/am” (jaki byłem albo gdzie byłem w tamtej chwili). Dla zakończonego „byłem” używa się imiesłowu + czasownika posiłkowego: **egon nintzen / egon zen** itd. Porównaj: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (wczoraj byłem w domu i zadzwonił telefon) / *Atzo egun osoan etxean **egon nintzen*** (wczoraj byłem w domu cały dzień).
 
 ## Różnica: *izan* w czasie przeszłym a *egon* w czasie przeszłym
 
@@ -171,6 +171,6 @@ Tak jak w czasie teraźniejszym: **ez** przed czasownikiem.
 
 ## Krótki tekst
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Uwaga:** w tym fragmencie współistnieją formy *zen* (był/a), *zegoen* (był/a w miejscu/stanie) i inne, które poznamy w kolejnych lekcjach. To jest sedno rozdziału 2: łączenie form czasu przeszłego w celu tworzenia narracji.

@@ -102,7 +102,7 @@ Ngir wax ci plan yi, war nga xam kàddu yi ci waxtu. Fii nga am yi ci yoonu pase
 | *gaur* | téy |
 | *bihar* | ëllëg |
 | *etzi* | gannaaw ëllëg |
-| *etziluma / etzidamu* | gannaaw gannaaw ëllëg (deesu ko faral) |
+| *etzidamu* | gannaaw gannaaw ëllëg (deesu ko faral) |
 
 Ñetti baat yu gàtt (*atzo, gaur, bihar*) ak *etzi* — ak loolu mën nga ubbi waxtaan bu nekk ci bés yi.
 

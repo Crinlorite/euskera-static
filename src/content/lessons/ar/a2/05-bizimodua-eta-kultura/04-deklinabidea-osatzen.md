@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" تعني…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" تعني…"
   options:
-  - اشتريت هدية من صديق
-  - اشتريت هدية لصديق
-  - اشتريت هدية مع صديق
-  - اشتريت هدية بسبب صديق
+    - "اشتريت هدية من الصديق"
+    - "اشتريت هدية للصديق"
+    - "اشتريت هدية مع الصديق"
+    - "اشتريت هدية بسبب الصديق"
   answer: 1
-  explanation: 'اللاحقة *-rentzat* هي حالة المستفيد: "لـِ X". *Lagunarentzat* = للصديق.'
+  explanation: "اللاحقة *-rentzat* هي حالة المستفيد: \"لـِ X\". *Lagunarentzat* = للصديق."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: ماذا تعني "Bilboraino joan zen"؟
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* تشير إلى اتجاه تقريبي ("نحو"). *Mendirantz* = نحو الجبل.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: بسبب الصديق = lagun___ .
-  answers:
-  - arengatik
-  explanation: الحالة السببية NORENGATIK = -engatik. *Lagunarengatik* = بسبب الصديق.
+  prompt: "بسبب الصديق = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "الحالة السببية NORENGATIK. في المفرد تصح مع *-ren-* أو بدونها: *lagunarengatik* = *lagunagatik* = بسبب الصديق. في الجمع، *-engatik*: *lagunengatik* = بسبب الأصدقاء."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: لـِ (المستفيد، NORENTZAT)
-  - eu: -(r)aino
-    es: حتى (NORAINO)
-  - eu: -(r)antz
-    es: نحو (NORANTZ)
-  - eu: -engatik
-    es: بسبب (NORENGATIK)
-  - eu: -(e)ko
-    es: من (مكان/زمان، NONGO/NOIZKO)
-  - eu: niretzat
-    es: لي
-  - eu: guretzat
-    es: لنا
-  - eu: mendira arte = mendiraino
-    es: حتى الجبل
-  - eu: etxerantz
-    es: نحو المنزل
-  - eu: zergatik
-    es: لماذا؟ (للسبب)
-  - eu: Bilboko
-    es: من بلباو (صفة)
-  - eu: gaurko
-    es: الخاص باليوم
-  - eu: atzoko
-    es: الخاص بالأمس
+    - { eu: "-(r)entzat", es: "لـِ (المستفيد، NORENTZAT)" }
+    - { eu: "-(r)aino", es: "حتى (NORAINO)" }
+    - { eu: "-(r)antz", es: "نحو (NORANTZ)" }
+    - { eu: "-engatik", es: "بسبب (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "من (مكان/زمان، NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "لي" }
+    - { eu: "guretzat", es: "لنا" }
+    - { eu: "mendiraino", es: "حتى الجبل" }
+    - { eu: "etxerantz", es: "نحو المنزل" }
+    - { eu: "zergatik", es: "لماذا؟ (للسبب)" }
+    - { eu: "Bilboko", es: "من بلباو (صفة)" }
+    - { eu: "gaurko", es: "الخاص باليوم" }
+    - { eu: "atzoko", es: "الخاص بالأمس" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ exercises:
 
 | الاسم | الصيغة | العربية |
 |---|---|---|
-| niretzat | *niretzat* | لي |
-| zuretzat | *zuretzat* | لك |
-| beretzat / harentzat | *beretzat* | له/لها |
-| guretzat | *guretzat* | لنا |
-| zuentzat | *zuentzat* | لكم |
-| haientzat | *haientzat* | لهم |
+| ni | *niretzat* | لي |
+| zu | *zuretzat* | لك |
+| bera / hura | *beretzat* / *harentzat* | له/لها |
+| gu | *guretzat* | لنا |
+| zuek | *zuentzat* | لكم |
+| haiek | *haientzat* | لهم |
 | Lander | *Landerrentzat* | لـ *Lander* |
 | الأم | *amarentzat* | للأم |
 | الأصدقاء | *lagunentzat* | للأصدقاء |
@@ -142,7 +128,7 @@ exercises:
 | نحو الجبل | *mendi**rantz*** |
 | نحو المنزل | *etxe**rantz*** |
 | نحو الجنوب | *hego**rantz*** |
-| نحوك | *zu**rantz*** |
+| نحوك | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — توجهت نحو المنزل.
 >
@@ -156,9 +142,9 @@ exercises:
 
 | الاسم | الصيغة | العربية |
 |---|---|---|
-| nigatik | *nigatik* | بسببي |
-| zugatik | *zugatik* | بسببك |
-| beragatik / harengatik | *beragatik* | بسببه/بسببها |
+| ni | *nigatik* | بسببي |
+| zu | *zugatik* | بسببك |
+| bera / hura | *beragatik* / *harengatik* | بسببه/بسببها |
 | Lander | *Landerrengatik* | بسبب *Lander* |
 | الأم | *amarengatik* | بسبب الأم |
 | الحب | *maitasunarengatik* | بسبب الحب |
@@ -170,7 +156,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — لماذا فعلت ذلك؟ — من أجلك.
 
-> **ملاحظة:** ميّز بين *-engatik* (السبب: "بسبب") و *-rentzat* (المستفيد: "لـِ" أو "من أجل"). وفي العربية أيضًا هما معنيان مختلفان («بسبب» / «من أجل»)، كما في الباسكية.
+> **ملاحظة:** ميّز بين *-engatik* (السبب: "بسبب"، "بذنب") و *-rentzat* (المستفيد: "لـِ"). وهذا يطابق العربية: *zuregatik egin dut* = فعلت ذلك **بسببك**؛ *zuretzat egin dut* = فعلت ذلك **لك**.
 
 ## NONGO / NOIZKO — من أي مكان / زمان
 
@@ -184,7 +170,7 @@ exercises:
 | امتحان **الغد** | *Bihar**ko** azterketa* |
 | حفلة **يوليو** | *Uztaileko jaia* |
 
-> هذه هي حالة **NONGO/NOIZKO** (-ko / -tako بعد حرف ساكن): "من أين" / "من متى" بمعنى وصفي.
+> هذه هي حالة **NONGO/NOIZKO** (-ko بعد حرف علة: *Bilboko, etxeko*؛ -eko بعد حرف ساكن: *uztaileko*؛ ومع الظروف، -ko أو -go: *gaurko, oraingo*): "من أين" / "من متى" بمعنى وصفي.
 
 | الصيغة | الاستخدام |
 |---|---|
@@ -206,7 +192,7 @@ exercises:
 | NORANTZ | -rantz | نحو أين؟ | *etxerantz* |
 | NORENGATIK | -engatik | بسبب من/ماذا؟ | *euriagatik* |
 | NONGO | -ko | من أين (صفة)؟ | *Donostiako* |
-| NOIZKO | -ko / -tako | من متى؟ | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | من متى؟ | *gaurko, atzoko, oraingo* |
 
 ## نص تكاملي قصير
 
@@ -231,9 +217,9 @@ exercises:
 | NORAINO | حتى أين؟ | -raino | *etxeraino* |
 | NORANTZ | نحو أين؟ | -rantz | *etxerantz* |
 | NORENGATIK | بسبب من؟ | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | أداتي | -z | *etxez* |
+| ZEREZ / ZERTAZ | أداتي | -z | *etxez* |
 | -RIK | تجزيئي (نفي) | -rik | *etxerik (ez dago)* |
 
-> **تحدي A2:** اكتب جملة مع كل حالة باستخدام الاسم *Garazi*. سترى كيف تعمل آلية اللغة الباسكية بأكملها على شخص واحد.
+> **تحدي A2:** اكتب جملة مع كل حالة باستخدام الاسم *herri*. سترى كيف تعمل آلية اللغة الباسكية بأكملها في كلمة واحدة.
 
 > **ملاحظة تربوية:** هذه التصريفات هي "البوابة إلى المستوى B1": إذا أتقنتها، يمكنك بناء جمل غنية بالمعلومات (الوجهة، السبب، الصفة، الاتجاه). في المستوى B1، يتم التعمق في الاستخدامات المجردة وتُضاف بعض الحالات الأخرى (الحالة الأداتية ذات القيمة السببية، والحالة التجزيئية الموسعة).

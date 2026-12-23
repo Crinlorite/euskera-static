@@ -100,15 +100,15 @@ Demanar al bar és una de les coses més útils que sabràs dir en basc. La fór
 
 Això et resol el 80% de les situacions. Fixa't en dues coses:
 
-1. El substantiu perd la `-a` final quan va amb **bat**: *kafea* → *kafe bat*.
+1. El substantiu perd la `-a` final quan va amb **bat**: *kafea* → *kafe bat*. Si la `-a` és part de la paraula i no l'article (*gazta*, *tortilla*), es queda: *gazta bat*, *tortilla bat*.
 2. **mesedez** es col·loca al final, separat per una pausa.
 
 | Demanes | En basc |
 |---|---|
 | Un cafè | *Kafe bat, mesedez.* |
-| Una canya | *Zurito bat, mesedez.* |
+| Un zurito (mitja canya) | *Zurito bat, mesedez.* |
 | Una aigua | *Ur bat, mesedez.* |
-| Un vi negre | *Ardo gorri bat, mesedez.* |
+| Un vi negre | *Ardo beltz bat, mesedez.* |
 | Una sidra | *Sagardo bat, mesedez.* |
 
 ## Variants amb verbs

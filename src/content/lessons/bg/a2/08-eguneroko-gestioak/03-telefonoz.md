@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = грешен: okerreko zenbakia = грешен номер. Заето би било *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Мога ли да оставя съобщение? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = оставям съобщение. С *dezaket* (мога) от ahalera, която вече познаваш.'
+  prompt: "Мога ли да оставя съобщение? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = оставям съобщение. С *dezaket* (мога) от ahalera, която вече познаваш, глаголът е в корен: **utz** dezaket (допуска се и *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Ще ти се обадя по-късно = geroago ___ dizut.
@@ -109,13 +108,13 @@ exercises:
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Обърни внимание: *esan behar diot* (трябва да ѝ кажа), *esango diot* (ще ѝ кажа), *deituko didala* (да ми се обади) — NOR-NORI-NORK от раздел 03 командва по телефона. Обаждането е *deitu* + NORI: *deitu diot* (обадих ѝ се), *deituko dizut* (ще ти се обадя).
+Обърни внимание: *esan behar diot* (трябва да ѝ кажа), *esango diot* (ще ѝ кажа), *deitzeko* (да ми се обади: поръчките, които са молба, вървят с *-t(z)eko*; тези, които са сведения — с *-la*, както *bilera bihar dela*) — NOR-NORI-NORK от раздел 03 командва по телефона. Обаждането е *deitu* + NORI: *deitu diot* (обадих ѝ се), *deituko dizut* (ще ти се обадя).
 
 ## Технически проблеми (класиката)
 

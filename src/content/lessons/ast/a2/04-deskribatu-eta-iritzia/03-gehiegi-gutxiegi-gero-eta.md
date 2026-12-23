@@ -40,49 +40,29 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: demasiao
-  - eu: gutxiegi
-    es: bien poco / insuficiente
-  - eu: handiegia
-    es: demasiao grande
-  - eu: txikiegia
-    es: demasiao pequeñu
-  - eu: garestiegia
-    es: demasiao caru
-  - eu: beroegia
-    es: demasiao caliente
-  - eu: goizegi
-    es: demasiao ceo
-  - eu: beranduegi
-    es: demasiao tarde
-  - eu: gero eta hobea
-    es: cada vez meyor
-  - eu: gero eta okerragoa
-    es: cada vez peor
-  - eu: gero eta gehiago
-    es: cada vez más
-  - eu: gero eta gutxiago
-    es: cada vez menos
-  - eu: pixka bat
-    es: un poco
-  - eu: askoz
-    es: muncho (intensifica)
+    - { eu: "gehiegi", es: "demasiao" }
+    - { eu: "gutxiegi", es: "demasiao poco / insuficiente" }
+    - { eu: "handiegia", es: "demasiao grande" }
+    - { eu: "txikiegia", es: "demasiao pequeñu" }
+    - { eu: "garestiegia", es: "demasiao caru" }
+    - { eu: "beroegia", es: "demasiao caliente" }
+    - { eu: "goizegi", es: "demasiao ceo" }
+    - { eu: "beranduegi", es: "demasiao tarde" }
+    - { eu: "gero eta hobea", es: "cada vez meyor" }
+    - { eu: "gero eta okerragoa", es: "cada vez peor" }
+    - { eu: "gero eta gehiago", es: "cada vez más" }
+    - { eu: "gero eta gutxiago", es: "cada vez menos" }
+    - { eu: "pixka bat", es: "un poco" }
+    - { eu: "askoz", es: "muncho (intensifica)" }
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: comer demasiao
-  - eu: gutxiegi lo egin
-    es: dormir poco / insuficiente
-  - eu: gero eta hotzago
-    es: cada vez más fríu
-  - eu: gero eta gutxiago
-    es: cada vez menos
-  - eu: pixka bat berandu
-    es: un poco tarde
-  - eu: askoz hobeto
-    es: muncho meyor
+    - { eu: "gehiegi jan", es: "comer demasiao" }
+    - { eu: "gutxiegi lo egin", es: "dormir demasiao poco" }
+    - { eu: "gero eta hotzago", es: "cada vez más fríu" }
+    - { eu: "gero eta gutxiago", es: "cada vez menos" }
+    - { eu: "pixka bat berandu", es: "un poco tarde" }
+    - { eu: "askoz hobeto", es: "muncho meyor" }
 ---
 
 Esta lleición completa les comparances con dos pieces más:
@@ -121,7 +101,7 @@ Como alverbios independientes:
 | Demasiao | *gehiegi* |
 | Demasiao poco / insuficiente | *gutxiegi* |
 | Demasiada xente | *jende **gehiegi*** |
-| Bien poca agua | *ur **gutxiegi*** |
+| Demasiao poca agua | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — Comí demasiao.
 >
@@ -176,13 +156,13 @@ Pa matizar les comparances:
 | Daqué | *zerbait / zertxobait* | *Zertxobait txikiagoa* (daqué más pequeñu) |
 | Abondo | *dezente* | *Dezente hobea* (abondo meyor) |
 | Muncho | *askoz* | *Askoz hobea* (muncho meyor) |
-| Munchísimo | *askoz hobea / askoz garestiagoa* | |
+| Munchísimo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Esta casa ye muncho más grande que la tuya.
 >
 > *Pixka bat goizago etorriko naiz.* — Voi venir un poco enantes.
 
-## *Hain... ezen* / *hainbeste...* (rexistru altu)
+## *Hain... ezen* (rexistru altu) / *hainbeste...*
 
 Más allá del A2 estrictu, convién reconocer:
 

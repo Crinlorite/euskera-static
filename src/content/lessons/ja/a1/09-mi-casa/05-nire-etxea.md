@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = いくつ、"gela" = 部屋、"ditu" = （複数のものを）持っている。'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: 私の家は明るいです = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = 明るい（"argi" = 光 + 豊かさを表す接尾辞 -tsu から）。'
+  prompt: "私の家は明るいです = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = 明るい（\"argi\" = 光 + 豊かさを表す接尾辞 -tsu から）。\"argia\" も使えます。"
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" は...という意味です。'
@@ -135,7 +134,7 @@ exercises:
 
 この順番で質問に答えて、自分自身の文章を作ってみましょう：
 
-1. **Non bizi zara?** (どこに住んでいますか？) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (どこに住んでいますか？) → 地名は *X-(e)n bizi naiz*（*Bilbon*、*Gasteizen*）、普通名詞は *X-(e)an bizi naiz*（*auzo lasai batean*）。
 2. **Nolakoa da etxea?** (どんな家ですか？) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (部屋はいくつありますか？) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (何がありますか？) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

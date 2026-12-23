@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* هي الصيغة القصيرة والشائعة جدًا لـ "كم الحساب؟" في نهاية التسوق.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"الكيلو بـ 5 يورو" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: للأسعار بصيغة "بـ X يورو"، تُستخدم صيغة الجمع inesivo *eurotan* ("باليورو").
+  prompt: "\"الكيلو بـ 5 يورو\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "للأسعار بصيغة \"بـ X يورو\"، تُستخدم صيغة inesivo بلا أداة، لأن عددًا يسبقها: *eurotan* (\"باليورو\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — الكيلو بـ X يورو.
    - *Kiloa hamar eurotan dago.* → الكيلو بـ 10 يورو.
 
-> *Eurotan* تعني "باليورو" (صيغة الجمع inesivo). في الحديث اليومي، من الشائع جدًا أيضًا سماع "*Hamar euro*" ببساطة بدون فعل، تمامًا كما نقول بالعربية «عشرة يورو».
+> *Eurotan* تعني "باليورو" (صيغة inesivo بلا أداة، بسبب العدد الذي يسبقها). في الحديث اليومي، من الشائع جدًا أيضًا سماع "*Hamar euro*" ببساطة بدون فعل، تمامًا كما نقول بالعربية «عشرة يورو».
 
 ## إذا وجدته غاليًا أو رخيصًا
 

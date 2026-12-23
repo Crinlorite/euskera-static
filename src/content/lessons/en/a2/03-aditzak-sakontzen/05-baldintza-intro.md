@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" means…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": here \"banaiz\" means…"
   options:
-  - I am (somewhere / in a state)
-  - I am
-  - If I am
-  - I am not
+    - "I am (somewhere / in a state)"
+    - "I am"
+    - "If I am"
+    - "I am not"
   answer: 2
-  explanation: '*Ba-* prefixed to the verb in the right context introduces a condition: *banaiz* = "if I am". The other use of *ba-* (intensive affirmative "yes, I am") appears in other contexts.'
+  explanation: "*Ba-* prefixed to the verb in the right context introduces a condition: *banaiz* = \"if I am\". The other use of *ba-* (intensive affirmative \"yes, I am\") appears in other contexts."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" means…'

@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (Großeltern)
+title: "Aitona-amonak (Großeltern)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: Großvater
-  - eu: amona
-    es: Großmutter
-  - eu: aiton-amonak
-    es: die Großeltern
-  - eu: biloba
-    es: Enkel/in
-  - eu: bilobak
-    es: die Enkelkinder
+    - { eu: "aitona", es: "Großvater" }
+    - { eu: "amona", es: "Großmutter" }
+    - { eu: "aitona-amonak", es: "die Großeltern" }
+    - { eu: "biloba", es: "Enkel/in" }
+    - { eu: "bilobak", es: "die Enkelkinder" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Meine Großeltern = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: '"Aiton-amonak" kombiniert aitona + amona im Plural – eine gängige Konvention im Baskischen für Paare.'
+  prompt: "Meine Großeltern = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "\"Aitona-amonak\" kombiniert aitona + amona im Plural – eine gängige Konvention im Baskischen für Paare."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" ist...'
@@ -41,7 +35,7 @@ exercises:
   explanation: '"Biloba" ist Enkel/Enkelin. Es hat keine Geschlechtskennzeichnung.'
 ---
 
-Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmutter). Im Plural wird die kombinierte Form **aiton-amonak** bevorzugt, was „Großeltern“ (beide zusammen) bedeutet.
+Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmutter). Im Plural wird die kombinierte Form **aitona-amonak** bevorzugt, was „Großeltern“ (beide zusammen) bedeutet. Du wirst auch *aiton-amonak* sehen, die traditionelle Form; das Wörterbuch der Euskaltzaindia gibt *aitona-amonak*.
 
 ## Vokabular
 
@@ -49,7 +43,7 @@ Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmu
 |---|---|
 | *aitona* | Großvater |
 | *amona* | Großmutter |
-| *aiton-amonak* | die Großeltern (beide) |
+| *aitona-amonak* | die Großeltern (beide) |
 | *biloba* | Enkel/Enkelin |
 | *bilobak* | die Enkelkinder |
 
@@ -58,10 +52,10 @@ Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmu
 Das Baskische hat eine elegante Art, über Paare/Gruppen der gleichen Art zu sprechen, indem beide Begriffe im Plural kombiniert werden:
 
 - **anai-arrebak** — Brüder und Schwestern
-- **aiton-amonak** — Großeltern
+- **aitona-amonak** — Großeltern
 - **seme-alabak** — Söhne und Töchter
 
-> Wenn du „meine Großeltern kamen nach Hause“ sagen möchtest, reicht es, **Nire aiton-amonak etxera etorri ziren** zu sagen – ohne „Großvater und Großmutter“ sagen zu müssen.
+> Wenn du „meine Großeltern kamen nach Hause“ sagen möchtest, reicht es, **Nire aitona-amonak etxera etorri ziren** zu sagen – ohne „Großvater und Großmutter“ sagen zu müssen.
 
 ## Nützliche Sätze
 

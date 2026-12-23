@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* – kassieren; *al* – Fragepartikel; *didazu* – „(du) mir“. Höfliche Form.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Kann ich mit Karte bezahlen?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* – bezahlen. *Ordain dezaket?* – „kann ich bezahlen?“.'
+  prompt: "\"Kann ich mit Karte bezahlen?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* – bezahlen. *Ordain dezaket?* – „kann ich bezahlen?“. Es geht auch *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Ich habe kein Wechselgeld" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* – „ich habe“ (von *eduki*). Mit Verneinung + unbestimmtem Objekt → *kanbio**rik***.'
+  prompt: "\"Ich habe kein Wechselgeld\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* – „ich habe“ (von *eduki*); es geht auch *dut*. Mit Verneinung + unbestimmtem Objekt → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

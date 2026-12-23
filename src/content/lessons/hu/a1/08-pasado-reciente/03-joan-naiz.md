@@ -106,7 +106,7 @@ Ez a baszk **alapszabálya** és ennek az egységnek a fő nehézsége:
 | Tárgyatlan (NOR) | NINCS | *izan* (naiz/zara/da…) | *joan naiz* (elmentem) |
 | Tárgyas (NOR-NORK) | VAN | *ukan* (dut/duzu/du…) | *jan dut* (ettem valamit) |
 
-> **Gyakorlati trükk:** ha az ige után megkérdezheted, hogy "mit?" (mit ettem? mit láttam?), akkor tárgyas, és a *dut* alakkal áll. Ha nem lehet ("mit mentem?" nem működik), akkor tárgyatlan, és a *naiz* alakkal áll.
+> **Gyakorlati trükk:** ha az ige után megkérdezheted, hogy "mit?" (mit ettem? mit láttam?), akkor tárgyas, és a *dut* alakkal áll. Ha nem lehet ("mit mentem?" nem működik), akkor tárgyatlan, és a *naiz* alakkal áll. Vigyázat: az *egin*nel alkotott igék (*lan egin*, *lo egin*, *hitz egin*) a *dut* alakkal állnak, akkor is, ha magyarul nem lehet hozzájuk "mit?"-et kérdezni: *lan egin dut*, *lo egin dut*.
 
 ## Alapvető tárgyatlan igék
 

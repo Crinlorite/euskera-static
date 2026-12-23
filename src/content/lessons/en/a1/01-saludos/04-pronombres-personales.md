@@ -46,14 +46,14 @@ exercises:
   explanation: You (plural) = zuek; the verb form is "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: How do you say "I am not a student"?
+  prompt: "How do you say \"I am not a student\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'In Basque, negation follows the pattern: SUBJECT + ez + VERB + attribute.'
+  explanation: "In Basque, negation follows the pattern: SUBJECT + ez + VERB + attribute."
 ---
 
 In standard Basque (*euskara batua*) there are seven personal pronouns:

@@ -141,4 +141,4 @@ Deth paisatge as sòns abitants: **es animaus** — es de casa, es deth mas e es
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Eth gat non hè arren… e totun, tot ei sòn. 😄
 
-> **Nòta:** es animaus pòblen er eusquera sancer: *Otsoa aipatu eta otsoa atari* (en tot parlar deth lop, eth lop ena pòrta), *azeria baino azkarragoa* (mès fin qu'ua guèine)… E fòrça nòms de familha: Otxoa (lop), Artzak (ossi), Azeri… Es animaus pòrten sègles ací, tanben enes nòms.
+> **Nòta:** es animaus pòblen er eusquera sancer: *Otsoa aipatu eta otsoa atarian* (en tot parlar deth lop, eth lop ena pòrta), *azeria baino azkarragoa* (mès fin qu'ua guèine)… E fòrça nòms de familha: Otxoa (lop), Artzak (ossi), Azeri… Es animaus pòrten sègles ací, tanben enes nòms.

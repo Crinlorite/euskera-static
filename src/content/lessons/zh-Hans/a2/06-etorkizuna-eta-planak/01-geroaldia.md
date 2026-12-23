@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = 我将去。将来时由分词 + *-go* (joan → joango) 和现在时助动词构成。'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: '"egin" (做) 的正确将来时形式是？'
+  prompt: "\"egin\" (做) 的正确将来时形式是？"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 以 *-n* 结尾的分词使用 *-go*：egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**。(*Eginen* 存在于纳瓦拉-拉布尔方言中，但我们学习的标准语使用 *egingo*。)
+  explanation: "以 *-n* 结尾的分词使用 *-go*：egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**。（纳瓦拉和 Iparralde 的形式 *Eginen* 在 batua 中也是正确的；本课程练习更普遍的 *egingo*。）"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 完成句子："Datorren urtean 30 urte ___ ditut."
@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (n保留) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | 元音或其他辅音 | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **方言提示：** 在纳瓦拉和伊帕拉德地区，你会听到 *eginen, joanen*（用 -en 代替 -go）。这在那些方言中是正确的；在本课程的标准语中，我们使用 **-go**。
+> **方言提示：** 在纳瓦拉和伊帕拉德地区，你会听到 *eginen, joanen*（用 -en 代替 -go）。这在 batua 中也是正确的（Euskaltzaindia 第 85 条规范）；在本课程中，我们使用 **-go**，这是最普遍的形式。
 
 ## 三大动词：izan, ukan, egon
 

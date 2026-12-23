@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* vén de *arrain* (peixe). O sufixo *-ra* indica destino: "vou á peixaría".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: A carnizaría = ___ (palabra completa, en singular con artigo).
-  answers:
-  - harategia
-  - Harategia
-  explanation: De *haragi* (carne) + *-tegi* (lugar, variante de *-degi*) + *-a* (artigo).
+  prompt: "A carnizaría = ___ (palabra completa, en singular con artigo)."
+  answers: ["harategia", "Harategia"]
+  explanation: "De *haragi* (carne) + *-tegi* (lugar; nalgunhas palabras, tras *n* ou *l*, é *-degi*) + *-a* (artigo)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Cando vas facer a compra en Euskal Herria, cada produto adoita ter a súa tenda 
 | *hipermerkatua* | hipermercado | grandes superficies |
 | *azoka* / *plaza* | mercado / praza | varios postos |
 
-## A pista oculta: *-degi*
+## A pista oculta: *-tegi* / *-degi*
 
-Moitos nomes de tenda rematan en **-degi**, un sufixo antigo que significa "lugar onde hai…":
+Moitos nomes de tenda rematan en **-tegi** (ou **-degi** tras *n* ou *l*, como en *okindegi* e *arrandegi*), un sufixo antigo que significa "lugar onde hai…":
 
 - *ogi* (pan) → **okindegia** (panadaría)
 - *haragi* (carne) → **harategia** (carnizaría)
 - *arrain* (peixe) → **arrandegia** (peixaría)
 - *gozo* (doce) → **gozotegia** (pastelaría)
 
-> Cando descubras o patrón *-degi*, poderás recoñecer outras tendas aínda que non as vises antes.
+> Cando descubras o patrón *-tegi* / *-degi*, poderás recoñecer outras tendas aínda que non as vises antes.
 
 ## Outros sitios útiles
 

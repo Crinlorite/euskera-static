@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: pai
-  - eu: ama
-    es: mãe
-  - eu: anaia
-    es: irmão (dito por um homem ou por uma mulher)
-  - eu: arreba
-    es: irmã (dita por um homem)
-  - eu: ahizpa
-    es: irmã (dita por uma mulher)
-  - eu: seme
-    es: filho
-  - eu: alaba
-    es: filha
+    - { eu: "aita", es: "pai" }
+    - { eu: "ama", es: "mãe" }
+    - { eu: "anaia", es: "irmão (dito por um homem ou por uma mulher)" }
+    - { eu: "arreba", es: "irmã (de um homem)" }
+    - { eu: "ahizpa", es: "irmã (de uma mulher)" }
+    - { eu: "seme", es: "filho" }
+    - { eu: "alaba", es: "filha" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen tem uma irmã. Como se diz "irmã" do ponto de vista de Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: irmãos e irmãs
 ---
 
-O euskera tem uma particularidade muito interessante no vocabulário familiar: **a palavra para "irmã" depende de quem fala**.
+O euskera tem uma particularidade muito interessante no vocabulário familiar: **a palavra para "irmã" depende de ela ser irmã de um homem ou de uma mulher**.
 
 ## Vocabulário base
 
@@ -75,9 +68,9 @@ O euskera tem uma particularidade muito interessante no vocabulário familiar: *
 
 ## O detalhe de "irmão/irmã"
 
-- **anaia** — irmão (dito tanto por homens quanto por mulheres)
-- **arreba** — irmã, **dita por um homem**
-- **ahizpa** — irmã, **dita por uma mulher**
+- **anaia** — irmão (de um homem ou de uma mulher)
+- **arreba** — irmã **de um homem**
+- **ahizpa** — irmã **de uma mulher**
 
 Portanto:
 
@@ -86,6 +79,8 @@ Portanto:
 > **Maialen** diz: *"Nire ahizpa Naia da."* (Minha irmã é Naia.)
 >
 > Tanto Egoitz quanto Maialen dizem: *"Nire anaia Hodei da."* (Meu irmão é Hodei.)
+>
+> O que importa é de quem ela é irmã, não quem fala: da irmã de Egoitz todo mundo diz *arreba*; da de Maialen, *ahizpa*.
 
 Isso reflete uma distinção muito antiga do euskera. Não tem equivalente direto em português e se aprende com o uso. Se você errar no começo, não tem problema — todo mundo vai te entender.
 

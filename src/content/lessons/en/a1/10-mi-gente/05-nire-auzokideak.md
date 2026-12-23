@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: To introduce an elderly neighbor who lives alone, what order is most natural?
+  prompt: "To introduce an elderly neighbor who lives alone, what order is most natural?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: First you introduce them (Hau X da), then you add details (Bera Y da), and finally you say what they do (Bera Z egiten du).
+  explanation: "First you introduce them (Hau X da), then you add details (Bera Y da), and finally you say what they do (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" means…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = a 75-year-old retiree. Structure: "X-eko Y" indicates age/attribute + noun.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: My neighbors are nice = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" or "jatorrak" are the two most common adjectives for "nice/pleasant" in the plural.'
+  prompt: "My neighbors are nice = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" or \"jatorrak\" are the two most common adjectives for \"nice/pleasant\" in the plural. \"sinpatikoak\" also works."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

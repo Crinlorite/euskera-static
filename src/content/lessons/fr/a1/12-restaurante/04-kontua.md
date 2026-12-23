@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — encaisser ; *al* — particule d''interrogation ; *didazu* — « (tu) me/à moi ». Forme polie.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: « Je peux payer par carte ? » = Txartelaz ___ dezaket?
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — payer. *Ordain dezaket?* — « je peux payer ? ».'
+  prompt: "« Je peux payer par carte ? » = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — payer. *Ordain dezaket?* — « je peux payer ? ». *ordaindu dezaket* convient aussi."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: « Je n'ai pas de monnaie » = Ez ___ kanbiorik.
-  answers:
-  - daukat
-  explanation: '*Daukat* — « j''ai » (de *eduki*). Avec la négation + objet indéfini → *kanbio**rik***.'
+  prompt: "« Je n'ai pas de monnaie » = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — « j'ai » (de *eduki*) ; *dut* convient aussi. Avec la négation + objet indéfini → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

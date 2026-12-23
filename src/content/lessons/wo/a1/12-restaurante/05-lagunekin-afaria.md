@@ -151,7 +151,7 @@ Laaj, ak lépp léegi:
 >
 > — *Bigarrenerako, niretzat legatza saltsan.*
 >
-> — *Niri, txuleta. Eta edateko, ardo gorria botila bat, mesedez.*
+> — *Niri, txuleta. Eta edateko, botila bat ardo beltz, mesedez.*
 
 ## 4. Wax ci ñam mi
 

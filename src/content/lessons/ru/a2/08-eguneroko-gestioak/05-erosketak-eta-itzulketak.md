@@ -22,14 +22,14 @@ exercises:
   explanation: 'Суффикс *-egi* из урока 04 (*gehiegi/gutxiegi*), применённый к размеру: *handi***egi***a* = слишком большой; *txiki***egi***a* = слишком маленький.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Вы хотите вернуть вещь и получить назад деньги. Вы говорите...
+  prompt: "Вы хотите вернуть вещь и получить назад деньги. Вы говорите..."
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = вернуть деньги. *Itzuli* — главный глагол этого урока: возвращать И возвращаться.'
+  explanation: "*Dirua itzuliko didazue?* = вы вернёте мне деньги? *Itzuli* — главный глагол этого урока: возвращать И возвращаться. Осторожно: *Dirua itzuli nahi nuke* означало бы «(я) хотел(а) бы вернуть деньги»."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Чтобы обменять или вернуть вещь, вас почти всегда попросят...
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = чек/квитанция. Без чека нет рая (и возврата).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Можно примерить эти брюки? = *praka hauek* ___ *ditzaket*?
-  answers:
-  - probatu
-  explanation: '*Probatu* = примерять. С модальностью *ahalera*: *probatu **ditzaket*** (множественное число: слово *praka* используется во множественном числе, как и «брюки» в русском).'
+  prompt: "Можно примерить эти брюки? = *praka hauek* ___ *ditzaket*?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = примерять. С ahalera: probatu **ditzaket** или, с основой, **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Мне мало; я хочу обменять = *txikia geratzen zait;* ___ *nahi dut*.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: примерять
-  - eu: probalekua
-    es: примерочная
-  - eu: neurria / talla
-    es: размер
-  - eu: ondo geratzen zait
-    es: мне хорошо сидит
-  - eu: txikiegia
-    es: слишком маленький
-  - eu: handiegia
-    es: слишком большой
-  - eu: aldatu
-    es: обменять
-  - eu: itzuli
-    es: вернуть
-  - eu: dirua itzuli
-    es: вернуть деньги
-  - eu: tiketa
-    es: чек
-  - eu: merkealdiak
-    es: распродажа
-  - eu: deskontua
-    es: скидка
-  - eu: beste kolore batean
-    es: в другом цвете
-  - eu: akats bat dauka
-    es: с дефектом
+    - { eu: "probatu", es: "примерять" }
+    - { eu: "probagela", es: "примерочная" }
+    - { eu: "neurria / talla", es: "размер" }
+    - { eu: "ondo geratzen zait", es: "мне хорошо сидит" }
+    - { eu: "txikiegia", es: "слишком маленький" }
+    - { eu: "handiegia", es: "слишком большой" }
+    - { eu: "aldatu", es: "обменять" }
+    - { eu: "itzuli", es: "вернуть" }
+    - { eu: "dirua itzuli", es: "вернуть деньги" }
+    - { eu: "tiketa", es: "чек" }
+    - { eu: "merkealdiak", es: "распродажа" }
+    - { eu: "deskontua", es: "скидка" }
+    - { eu: "beste kolore batean", es: "в другом цвете" }
+    - { eu: "akats bat dauka", es: "с дефектом" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ exercises:
 | Русский | Баскский |
 |---|---|
 | Можно примерить? | *Probatu dezaket?* |
-| Примерочная | *probalekua* |
+| Примерочная | *probagela* |
 | Размер | *neurria / talla* |
 | Какой у вас размер? | *Zein neurri erabiltzen duzu?* |
 | Мне хорошо / плохо сидит | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ exercises:
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ exercises:
 
 ## Скидки и цены (весёлое повторение)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Распродажа: всё со скидкой 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Распродажа: всё со скидкой 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Со скидкой, всего 19,95 €.
 >

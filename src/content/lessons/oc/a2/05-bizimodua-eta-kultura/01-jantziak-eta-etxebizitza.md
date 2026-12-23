@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: es vestits
-  - eu: oinetakoak
-    es: eth cauçat
-  - eu: osagarriak
-    es: es complements
-  - eu: gerrikoa
-    es: era centura
-  - eu: eskularruak
-    es: es guants
-  - eu: lepokoa
-    es: eth colar / era bufanda
-  - eu: bufanda
-    es: era bufanda
-  - eu: txapela
-    es: eth berret
-  - eu: kapela
-    es: eth capèu
-  - eu: neurria
-    es: era talha / mesura
-  - eu: probatu
-    es: emprovar-se
-  - eu: aldagela
-    es: er emprovador
-  - eu: etxebizitza
-    es: er abitatge
-  - eu: pisua
-    es: eth pís
-  - eu: alokairuan
-    es: de loguèr
-  - eu: salgai
-    es: en venta
-  - eu: jabea
-    es: eth proprietari
-  - eu: maizterra
-    es: eth logatari
-  - eu: auzoa
-    es: eth quartièr
-  - eu: lorategia
-    es: eth jardin
-  - eu: terraza
-    es: era terrassa
-  - eu: garajea
-    es: eth garatge
+    - { eu: "jantziak", es: "es vestits" }
+    - { eu: "oinetakoak", es: "eth cauçat" }
+    - { eu: "osagarriak", es: "es complements" }
+    - { eu: "gerrikoa", es: "era centura" }
+    - { eu: "eskularruak", es: "es guants" }
+    - { eu: "lepokoa", es: "eth colar / era bufanda" }
+    - { eu: "bufanda", es: "era bufanda" }
+    - { eu: "txapela", es: "eth berret" }
+    - { eu: "kapela", es: "eth capèu" }
+    - { eu: "neurria", es: "era talha / mesura" }
+    - { eu: "probatu", es: "emprovar-se" }
+    - { eu: "probagela", es: "er emprovador" }
+    - { eu: "etxebizitza", es: "er abitatge" }
+    - { eu: "pisua", es: "eth pís" }
+    - { eu: "alokairuan", es: "de loguèr" }
+    - { eu: "salgai", es: "en venta" }
+    - { eu: "jabea", es: "eth proprietari" }
+    - { eu: "maizterra", es: "eth logatari" }
+    - { eu: "auzoa", es: "eth quartièr" }
+    - { eu: "lorategia", es: "eth jardin" }
+    - { eu: "terraza", es: "era terrassa" }
+    - { eu: "garajea", es: "eth garatge" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a re
 | As ua talha mès grana? | *Neurri **handiagorik** baduzu?* |
 | Ua talha mès petita, se vos platz | *Neurri txikiago bat, mesedez* |
 | Pòdi emprovar-ac? | *Proba dezaket?* |
-| Er emprovador | *Aldagela* |
+| Er emprovador | *Probagela* |
 | Quant còste? | *Zenbat balio du?* |
 | Ei rebassat | *Beherapenetan dago* |
 | M'ac emporti | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a re
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: baay
-  - eu: ama
-    es: yaay
-  - eu: anaia
-    es: rakk bu góor (góor walla jigéen di ko wax)
-  - eu: arreba
-    es: rakk bu jigéen (góor moo koy wax)
-  - eu: ahizpa
-    es: rakk bu jigéen (jigéen moo koy wax)
-  - eu: seme
-    es: doom ju góor
-  - eu: alaba
-    es: doom ju jigéen
+    - { eu: "aita", es: "baay" }
+    - { eu: "ama", es: "yaay" }
+    - { eu: "anaia", es: "rakk bu góor (góor walla jigéen di ko wax)" }
+    - { eu: "arreba", es: "rakk bu jigéen (bu góor)" }
+    - { eu: "ahizpa", es: "rakk bu jigéen (bu jigéen)" }
+    - { eu: "seme", es: "doom ju góor" }
+    - { eu: "alaba", es: "doom ju jigéen" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen am na benn rakk bu jigéen. Ban baat la Maialen di wax rakkam bu jigéen?
@@ -60,7 +53,7 @@ exercises:
     es: mag yi ak rakk yi
 ---
 
-Euskera am na lu am solo ci kosu njaboot: **baat bu "rakk bu jigéen" dafa aju ci kuy wax**.
+Euskera am na lu am solo ci kosu njaboot: **baat bu "rakk bu jigéen" dafa aju ci ndax rakk bu jigéen bu góor la walla bu jigéen**.
 
 ## Kos bu njëkk
 
@@ -75,9 +68,9 @@ Euskera am na lu am solo ci kosu njaboot: **baat bu "rakk bu jigéen" dafa aju c
 
 ## Li ci rakk bu góor ak bu jigéen
 
-- **anaia** — rakk bu góor (góor ak jigéen, ñoom ñaar mën nañu ko wax)
-- **arreba** — rakk bu jigéen, **góor moo koy wax**
-- **ahizpa** — rakk bu jigéen, **jigéen moo koy wax**
+- **anaia** — rakk bu góor (bu góor walla bu jigéen)
+- **arreba** — rakk bu jigéen **bu góor**
+- **ahizpa** — rakk bu jigéen **bu jigéen**
 
 Kon:
 
@@ -86,6 +79,8 @@ Kon:
 > **Maialen** wax na: *"Nire ahizpa Naia da."* (Sama rakk bu jigéen moo nekk Naia.)
 >
 > Egoitz ak Maialen, ñoom ñaar, ñu wax nañu: *"Nire anaia Hodei da."* (Sama rakk bu góor moo nekk Hodei.)
+>
+> Li am solo mooy kan moo am rakk bu jigéen bi, du kuy wax: rakk bu jigéen bu Egoitz, ñépp dañuy wax *arreba*; bu Maialen, *ahizpa*.
 
 Lii ab xàjj bu yàgg la ci euskera. Wolof itam amul xàjj boobu. Nga ko xam ci jëfandikoo. Bu nga njuumte ci njël, amul solo — képp dina la dégg.
 

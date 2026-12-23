@@ -22,3 +22,14 @@ pt-BR/expedicion/
 ro/expedicion/
 ru/expedicion/
 zh-Hans/expedicion/
+#
+# 23-dic-2026 — Hiztegia: palabras que pasan a su forma recomendada. Cada una
+# redirige a la ficha nueva (_redirects).
+es/hiztegia/ardo-gorria/
+es/hiztegia/ezin-naiz/
+es/hiztegia/koadrila/
+es/hiztegia/kotxez/
+es/hiztegia/orduro/
+es/hiztegia/razioa/
+es/hiztegia/ziurtagiriarekin/
+es/hiztegia/zortzi-orduro/

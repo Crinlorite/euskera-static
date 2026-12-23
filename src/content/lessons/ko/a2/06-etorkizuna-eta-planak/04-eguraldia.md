@@ -49,10 +49,9 @@ exercises:
   explanation: '일기 예보에서는 *egin*의 미래형을 사용합니다: euria/elurra **egingo du**. 주목하세요: 바스크어에서는 날씨가 비를 ''만든다''고 표현합니다.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: 매우 춥다 = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: '일반적인 현재 시제의 기상 현상은 *egin*과 함께 사용합니다: hotz/bero handia **egiten du** (매우 춥다/덥다).'
+  prompt: "매우 춥다 = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "일반적인 현재 시제의 기상 현상은 *egin*과 함께 사용합니다: hotz/bero handia **egiten du** (매우 춥다/덥다). \"바로 지금\"에는 *ari*도 됩니다: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ exercises:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

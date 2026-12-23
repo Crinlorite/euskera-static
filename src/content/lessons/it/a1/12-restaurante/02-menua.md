@@ -130,7 +130,7 @@ Il cameriere di solito chiede:
 Insalate, zuppe e legumi sono abituali:
 
 - *entsalada mistoa* — insalata mista
-- *errusiar entsalada* — insalata russa
+- *entsalada errusiarra* — insalata russa
 - *zopa* — zuppa
 - *porrusalda* — zuppa di porri e patate
 - *babarrunak* — fagioli
@@ -160,7 +160,8 @@ Dolci classici nei jatetxeak baschi:
 
 ## Edariak (bevande)
 
-- *ardo gorria / beltza* — vino rosso
+- *ardo beltza* — vino rosso
+- *ardo gorria* — vino rosato o chiaretto
 - *ardo zuria* — vino bianco
 - *garagardoa* — birra
 - *sagardoa* — sidro

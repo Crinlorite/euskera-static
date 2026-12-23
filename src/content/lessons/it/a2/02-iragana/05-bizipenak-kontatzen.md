@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = prima; *gero* = poi; *azkenean* = infine. È la sequenza standard per concatenare le azioni.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Per parlare della scena di sfondo (com'era la giornata, dove si trovavano) in una storia, quale tempo passato uso?
+  prompt: "Per parlare della scena di sfondo (com'era la giornata, dove si trovavano) in una storia, quale tempo passato uso?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Presente
-  - Passato prossimo (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Presente"
+    - "Passato prossimo (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: La scena, la descrizione e le abitudini si esprimono con l'imperfetto. Le azioni puntuali che portano avanti la storia si esprimono con il *burutua*.
+  explanation: "La scena, la descrizione e le abitudini si esprimono con l'imperfetto. Le azioni puntuali che portano avanti la storia si esprimono con il *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Un mese fa sono andato/a a Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Questa lezione è **integrativa**: combina passato completo, imperfetto e aspett
 Cosa sai già:
 
 - *Iragan burutua* (lezione 1 e 2): fatto puntuale.
-- *Iragan ez burutua* (lezione 4): abitudine o descrizione.
+- *Iragan ez-burutua* (lezione 4): abitudine o descrizione.
 - Verbi sintetici al passato (lezione 3): descrivono scene in corso.
 - Indicatori temporali del passato (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ Queste strutture compaiono in qualsiasi biografia o racconto personale:
 Fai attenzione alla coreografia:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (azioni puntuali).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (scena, sfondo, abitudine).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (scena, sfondo, abitudine).
 
 ## Come costruire il tuo racconto
 
@@ -189,6 +189,6 @@ Una ricetta pratica per il livello A2:
 | Com'era il tuo paese? | *Nolakoa zen zure herria?* |
 | Perché hai traslocato? | *Zergatik aldatu zinen etxez?* |
 
-> **Sfida A2:** scrivi la tua mini-biografia in cinque frasi, mescolando *burutua* ed *ez burutua*. Inizia con *jaio nintzen*, continua con la scena della tua infanzia (*bizi ginen, etxean...*), concatena tre fatti chiave e concludi al presente.
+> **Sfida A2:** scrivi la tua mini-biografia in cinque frasi, mescolando *burutua* ed *ez-burutua*. Inizia con *jaio nintzen*, continua con la scena della tua infanzia (*bizi ginen, etxean...*), concatena tre fatti chiave e concludi al presente.
 
 > **Nota culturale:** le biografie e i *bizipen-kontaketak* sono un genere molto frequente nell'apprendimento del basco da parte degli adulti. Quasi tutti i manuali di livello A2 includono interviste ad anziani, scrittori, sportivi. È il modo migliore per consolidare il passato e, allo stesso tempo, scoprire riferimenti culturali come Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.

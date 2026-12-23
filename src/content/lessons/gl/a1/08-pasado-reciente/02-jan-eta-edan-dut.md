@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (ler) + "dut" (eu + obxecto) = "teño lido". Sen o -tzen marca pasado recente.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Como dirías "Mikel ten almorzado na casa"?
+  prompt: "Como dirías \"Mikel ten almorzado na casa\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* é transitivo (leva obxecto implícito: o almorzo). O suxeito vai con NORK (-k): *Mikelek*; o auxiliar é *du*.'
+  explanation: "En Hegoalde *gosaldu* é transitivo (leva obxecto implícito: o almorzo). O suxeito vai con NORK (-k): *Mikelek*; o auxiliar é *du*. En Iparralde vai con *da* e sen -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Temos comprado pan = Ogia erosi ___.

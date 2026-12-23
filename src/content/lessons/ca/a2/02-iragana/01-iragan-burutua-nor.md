@@ -93,7 +93,7 @@ exercises:
 
 Ja coneixes el **passat recent** (*joan naiz*, *jan dut*) d'A1. A A2 fas un pas decisiu: el **passat complet** (*iragan burutua*). És l'equivalent al "vaig ser / vaig estar / vaig fer / vaig dir" que fas servir per narrar fets tancats, llunyans o ja distants en el temps.
 
-Aquesta primera lliçó se centra en els verbs NOR: **izan** i **egon** en passat.
+Aquesta primera lliçó se centra en els verbs NOR: **izan** i **egon** en passat. Compte: *nintzen, zinen, zen…* és, a més, l'auxiliar amb què es forma el passat complet dels verbs NOR: **participi + nintzen** (*joan nintzen* = vaig anar, *etorri zen* = va venir, *egon ginen* = vam estar).
 
 ## Passat d'*izan* (ser)
 
@@ -106,7 +106,7 @@ Aquesta primera lliçó se centra en els verbs NOR: **izan** i **egon** en passa
 | zuek | **zineten** | éreu / vau ser |
 | haiek | **ziren** | eren / van ser |
 
-> Truc: la **n** final apareix en totes les formes (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). És la marca clàssica del passat en basc.
+> Truc: la **n** final apareix en totes les formes (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). És la marca clàssica del passat en basc.
 
 ## Passat d'*egon* (estar) — sintètic
 
@@ -114,14 +114,14 @@ Aquesta primera lliçó se centra en els verbs NOR: **izan** i **egon** en passa
 
 | Pronom | Passat | Català |
 |---|---|---|
-| ni | **nengoen** | estava / vaig estar |
-| zu | **zeunden** | estaves / vas estar |
-| hura | **zegoen** | estava / va estar |
-| gu | **geunden** | estàvem / vam estar |
-| zuek | **zeundeten** | estàveu / vau estar |
-| haiek | **zeuden** | estaven / van estar |
+| ni | **nengoen** | estava |
+| zu | **zeunden** | estaves |
+| hura | **zegoen** | estava |
+| gu | **geunden** | estàvem |
+| zuek | **zeundeten** | estàveu |
+| haiek | **zeuden** | estaven |
 
-> En la parla quotidiana també és vàlid **egon nintzen / egon zen** etc., amb auxiliar. Les formes sintètiques sonen més cuidades o literàries, però les sentiràs molt.
+> Compte: *nengoen* és "estava" (com o on estava en aquell moment). Per a "vaig estar" (fet tancat) es fa servir el participi + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ahir estava a casa i va sonar el telèfon) / *Atzo egun osoan etxean **egon nintzen*** (ahir vaig estar a casa tot el dia).
 
 ## Distinció: *izan* en passat vs *egon* en passat
 
@@ -171,6 +171,6 @@ Igual que en present: **ez** abans del verb.
 
 ## Minitext
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Nota:** en aquest passatge conviuen *zen* (era), *zegoen* (estava) i altres formes que veurem en les properes lliçons. Aquest és el cor de la unitat 2: embastar formes de passat per narrar.

@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "jestem". Czasownik *egon* ma własną odmianę, różną od *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Chcesz powiedzieć "Jestem zmęczona". Jaka forma jest naturalna?
+  prompt: "Chcesz powiedzieć \"Jestem zmęczona\". Jaka forma jest naturalna?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Dla stanu przejściowego ("dziś jestem zmęczona") użyj *egon* + *nekatuta* (bez końcówki `-a`).
+  explanation: "Dla stanu przejściowego (\"dziś jestem zmęczona\") użyj *egon* + *nekatuta* (bez końcówki `-a`). Z *izan* powiedziałoby się *nekatua naiz*; *nekatuta naiz* jest niepoprawne."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen jest zadowolona)
@@ -115,11 +115,11 @@ W języku baskijskim istnieją dwa czasowniki, podczas gdy w polskim używamy je
 | zuek | **zaudete** | jesteście |
 | haiek | **daude** | są |
 
-> Zwróć uwagę, że niektóre z tych form już znasz: w *zer moduz?* naturalną odpowiedzią jest *ondo nago* ("mam się dobrze"). Końcówki przypominają te z *izan* (*-zu* / *-zue* / *-de*), ale rdzeń jest inny (`nag-`, `daud-`).
+> Tymi formami możesz już odpowiedzieć na *zer moduz?* całym zdaniem: *ondo nago* ("mam się dobrze"). Zaczynają się tak samo jak formy *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), ale reszta jest inna.
 
 ## Typowe stany: bez końcowego -a
 
-Wielka pułapka: kiedy przymiotnik występuje z **egon**, **NIE** ma końcówki `-a`. Porównaj:
+Wielka pułapka: słowa stanu, które występują z **egon** (*pozik*, *nekatuta*, *lasai*…), **NIE** mają końcówki `-a`. Porównaj:
 
 - **Izan** (cecha stała): *Jestem wesoła* → *Ni alai**a** naiz.* (z `-a`)
 - **Egon** (stan przejściowy): *Dziś jestem zadowolona* → *Ni pozik nago.* (bez `-a`)
@@ -136,7 +136,7 @@ Wielka pułapka: kiedy przymiotnik występuje z **egon**, **NIE** ma końcówki 
 | *ondo* | dobrze |
 | *gaizki* | źle |
 
-> Niektóre z nich mają formy zakończone na `-ik` (*pozik*, *gaixorik*) lub `-ta` (*nekatuta*, *ezkonduta*); inne to przysłówki (*ondo*, *gaizki*); jeszcze inne to po prostu słowa nieodmienne (*haserre*, *triste*). Żaden z nich nie ma typowej dla przymiotników z *izan* końcówki `-a`.
+> Niektóre z nich mają formy zakończone na `-ik` (*pozik*, *gaixorik*) lub `-ta` (*nekatuta*, *ezkonduta*); inne to przysłówki (*ondo*, *gaizki*); jeszcze inne to przymiotniki użyte bez rodzajnika, jak przysłówki (*haserre*, *triste*, *lasai*, *urduri*). Żaden z nich nie ma typowej dla przymiotników z *izan* końcówki `-a`. To nie jest ogólna reguła *egon*: przy innych przymiotnikach `-a` usłyszysz, zwłaszcza w Hegoalde (*Gazia dago zopa* — "zupa jest słona"; *Oso ona dago* — "jest bardzo dobre").
 
 ## Typowe zdania
 

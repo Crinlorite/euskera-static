@@ -49,10 +49,9 @@ exercises:
   explanation: 'La previsió fa servir *egin* en futur: euria/elurra **egingo du**. Fixa-t''hi: el temps "fa" pluja en basc.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Fa molt de fred = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Els fenòmens amb *egin* en present habitual: hotz/bero handia **egiten du** (fa molt de fred/calor).'
+  prompt: "Fa molt de fred = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Els fenòmens amb *egin* en present habitual: hotz/bero handia **egiten du** (fa molt de fred/calor). Per a \"ara mateix\" també val *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Altres peces amb el seu propi verb:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

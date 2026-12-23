@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* هي الطريقة القصيرة اللي كتتقال بزاف باش تقول "شحال؟" فالآخر ديال الشرا.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"الكيلو ب 5 أورو" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: باش تقول الثمن "ب X أورو" كنستعملو الظرفية (inesivo) فالجمع *eurotan* ("بالأورو").
+  prompt: "\"الكيلو ب 5 أورو\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "باش تقول الثمن \"ب X أورو\" كنستعملو inesivo بلا أداة، حيت قبلها عدد: *eurotan* (\"بالأورو\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — الكيلو ب X أورو.
    - *Kiloa hamar eurotan dago.* → الكيلو ب 10 أورو.
 
-> *Eurotan* معناها "بالأورو" (الظرفية فالجمع). وفالهضرة ديال كل نهار كتسمع بزاف غير "*Hamar euro*" بلا فعل، بحال ملي كنقولو فالدارجة "عشرة دراهم" وصافي.
+> *Eurotan* معناها "بالأورو" (inesivo بلا أداة، حيت قبلها عدد). وفالهضرة ديال كل نهار كتسمع بزاف غير "*Hamar euro*" بلا فعل، بحال ملي كنقولو فالدارجة "عشرة دراهم" وصافي.
 
 ## إلا لقيتيها غالية ولا رخيصة
 

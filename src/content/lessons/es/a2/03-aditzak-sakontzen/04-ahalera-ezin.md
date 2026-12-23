@@ -17,15 +17,15 @@ exercises:
     explanation: '*Zaitezke* es la forma de *zaitez* en ahalera = "puedes (intransitivo)". *Etor zaitezke* = ¿puedes venir?'
   - id: ex-a2-ad4-mc2
     type: multiple-choice
-    prompt: '"Ezin dut joan" da…'
+    prompt: '"Ezin naiz joan" da…'
     options: ['No voy', 'No puedo ir', 'No iré', 'No he ido']
     answer: 1
-    explanation: '*Ezin* + verbo + auxiliar = no poder. *Ezin dut joan* = no puedo ir.'
+    explanation: '*Ezin* + auxiliar + verbo = no poder. El auxiliar es el del verbo: *joan* va con *naiz* → *Ezin naiz joan* = no puedo ir.'
   - id: ex-a2-ad4-fb1
     type: fill-in-blank
     prompt: 'Puedo hacer esto = Hau egin ___ .'
-    answers: [dezaket]
-    explanation: '*Dezaket* = "yo lo puedo (NOR-NORK ahalera)".'
+    answers: [dezaket, ahal dut]
+    explanation: '*Dezaket* = "yo lo puedo (NOR-NORK ahalera)". También vale *ahal dut*: *Hau egin ahal dut*.'
   - id: ex-a2-ad4-fc
     type: flashcards
     cards:
@@ -40,16 +40,16 @@ exercises:
       - { eu: 'gaitezke', es: 'podemos (NOR)' }
       - { eu: 'daitezke', es: 'pueden (NOR)' }
       - { eu: 'ezin dut', es: 'no puedo (NOR-NORK)' }
-      - { eu: 'ezin naiz', es: 'no puedo (NOR)' }
+      - { eu: 'ezin naiz etorri', es: 'no puedo venir (NOR)' }
       - { eu: 'ahal duzu?', es: '¿puedes? (variante coloquial)' }
   - id: ex-a2-ad4-mp
     type: match-pairs
     pairs:
       - { eu: 'Etor zaitezke', es: '¿Puedes venir?' }
       - { eu: 'Egin dezakezu', es: 'Puedes hacerlo' }
-      - { eu: 'Ezin dut etorri', es: 'No puedo venir' }
+      - { eu: 'Ezin naiz etorri', es: 'No puedo venir' }
       - { eu: 'Ezin nintzen joan', es: 'No podía ir' }
-      - { eu: 'Ahal duzu lagundu?', es: '¿Puedes ayudar?' }
+      - { eu: 'Lagundu ahal duzu?', es: '¿Puedes ayudar?' }
       - { eu: 'Ezin daiteke jakin', es: 'No se puede saber' }
 ---
 
@@ -67,14 +67,14 @@ La más sencilla y la que más oirás:
 |---|---|
 | ¿Puedes venir? | *Etorri **ahal zara**?* |
 | ¿Puedo entrar? | *Sartu **ahal naiz**?* |
-| ¿Me puedes ayudar? | *Lagundu **ahal didazu**?* |
+| ¿Puedes verlo? | *Ikusi **ahal duzu**?* |
 | ¿Podemos hablar contigo? | *Hitz egin **ahal dugu** zurekin?* |
 
-> En registro escrito o más formal aparece **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. En el habla viva *ahal* + auxiliar funciona.
+> *Ahal* no cambia de forma: para el perfecto y el futuro se le añade **izan / izango**: *jakin ahal izan dut* (he podido saber), *etorri ahal izango da* (podrá venir). Lo verás más abajo.
 
 ## Opción 2: la ahalera "verdadera" — *dezaket / naiteke*
 
-Es la forma sintética del modo potencial. Tiene dos series, según el verbo sea transitivo o intransitivo.
+Es el modo potencial propiamente dicho, con un auxiliar especial. Tiene dos series, según el verbo sea transitivo o intransitivo.
 
 ### Verbos transitivos (NOR-NORK): *dezaket*
 
@@ -106,31 +106,31 @@ Es la forma sintética del modo potencial. Tiene dos series, según el verbo sea
 >
 > *Hori egia izan daiteke.* — Eso puede ser cierto.
 
-## La fórmula sintética
+## La fórmula con auxiliar de potencial
 
 | Tipo | Estructura | Ejemplo |
 |---|---|---|
 | Transitivo | partizipio (sin terminación final típica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puedes leer el libro) |
-| Intransitivo | partizipio + *naiteke* etc. | *Etor **zaitezke**?* (¿puedes venir?) |
+| Intransitivo | partizipio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (¿puedes venir?) |
 
-> **Detalle ortográfico:** en la ahalera, el partizipio aparece "recortado" en algunos verbos: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. La terminación -i final cae. Es una marca formal típica.
+> **La raíz del verbo:** en la ahalera, el partizipio aparece "recortado" (es la raíz o *aditzoina*): cae la terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y también *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); los acabados en *-n* no cambian (*jan → jan*, *egin → egin*). Es una marca formal típica.
 
 ## *Ezin* — no poder
 
 La negación de la ahalera tiene su propia palabra: **ezin**.
 
-> **ezin + partizipioa + auxiliar**
+> **ezin + auxiliar + verbo**
 
 | Castellano | Euskera |
 |---|---|
-| No puedo venir | *Ezin **dut etorri*** (NOR-NORK) o *Ezin **naiz etorri*** (NOR) |
+| No puedo venir | *Ezin **naiz etorri*** |
 | No puedo ir | *Ezin naiz joan* |
 | No puedes hacer eso | *Ezin duzu hori egin* |
 | No podía dormir | *Ezin nuen lo egin* |
 | No se puede saber | *Ezin da jakin* |
 | No podemos esperar | *Ezin dugu itxaron* |
 
-> *Ezin* sigue al sujeto y va seguido del partizipio + auxiliar. Es muy productivo.
+> *Ezin* va delante del auxiliar (como *ez*), y el verbo queda detrás: *ezin naiz joan*. El auxiliar es el del verbo principal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Es muy productivo.
 
 ## En pasado: *nezakeen / nintekeen / ezin nuen*
 
@@ -147,7 +147,7 @@ La negación de la ahalera tiene su propia palabra: **ezin**.
 ## Modal vs auxiliar: tres formas de "puedes hacerlo"
 
 1. **Coloquial:** *Egin ahal duzu.* — La más natural en habla.
-2. **Sintética:** *Egin dezakezu.* — Más formal o escrita.
+2. **Con auxiliar de potencial:** *Egin dezakezu.* — Más formal o escrita.
 3. **Negativa con ezin:** *Ezin duzu egin.* — Para "no puedes hacerlo".
 
 Las tres conviven. En A2 produce las dos primeras y reconoce todas.
@@ -162,7 +162,7 @@ Las tres conviven. En A2 produce las dos primeras y reconoce todas.
 
 ## Ejemplos cotidianos
 
-- *Lagundu ahal didazu, mesedez?* — ¿Me puedes ayudar?
+- *Lagunduko didazu, mesedez?* — ¿Me ayudas, por favor? (para pedir un favor se usa el futuro, no *ahal*)
 - *Bihar ezin naiz etorri.* — Mañana no puedo venir.
 - *Hau uler dezaket.* — Esto lo puedo entender.
 - *Ezin duzu hori egin.* — No puedes hacer eso.
@@ -177,4 +177,4 @@ Las tres conviven. En A2 produce las dos primeras y reconoce todas.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagógica:** en A2 lo más útil es manejar bien *ezin dut/naiz* para "no puedo" y *ahal duzu?* para preguntar. Las formas sintéticas (*dezaket, naiteke*) las irás integrando con la lectura. La unidad B1 las profundiza.
+> **Nota pedagógica:** en A2 lo más útil es manejar bien *ezin dut* / *ezin naiz etorri* para "no puedo" y *ahal duzu?* para preguntar. Las formas de ahalera (*dezaket, naiteke*) las irás integrando con la lectura. La unidad B1 las profundiza.

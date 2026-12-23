@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = erroné : *okerreko zenbakia* = mauvais numéro. Occupé serait *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Puis-je laisser un message ? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = laisser un message. Avec le *dezaket* (je peux) de l''*ahalera* que tu connais déjà.'
+  prompt: "Puis-je laisser un message ? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = laisser un message. Avec le *dezaket* (je peux) de l'*ahalera* que tu connais déjà, le verbe est à la racine : **utz** dezaket (on admet aussi *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Je t'appellerai plus tard = geroago ___ dizut.
@@ -109,13 +108,13 @@ Parler au téléphone dans une autre langue est intimidant — on ne voit pas le
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Remarquez : *esan behar diot* (je dois lui dire), *esango diot* (je lui dirai), *deituko didala* (qu'il/elle m'appelle) — le NOR-NORI-NORK de l'unité 03 qui régit la conversation téléphonique. Appeler se dit *deitu* + NORI : *deitu diot* (je l'ai appelé·e), *deituko dizut* (je t'appellerai).
+Remarquez : *esan behar diot* (je dois lui dire), *esango diot* (je lui dirai), *deitzeko* (qu'il/elle m'appelle : les messages qui sont une demande se construisent avec *-t(z)eko* ; ceux qui sont une information, avec *-la*, comme *bilera bihar dela*) — le NOR-NORI-NORK de l'unité 03 qui régit la conversation téléphonique. Appeler se dit *deitu* + NORI : *deitu diot* (je l'ai appelé·e), *deituko dizut* (je t'appellerai).
 
 ## Problèmes techniques (les classiques)
 

@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = primeiro; *gero* = logo; *azkenean* = finalmente. É a cadea estándar para encadear accións.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Para falar da escena de fondo (como era o día, onde estaban) nunha historia, que pasado uso?
+  prompt: "Para falar da escena de fondo (como era o día, onde estaban) nunha historia, que pasado uso?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Presente
-  - Pasado reciente (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Presente"
+    - "Pasado reciente (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: A escena, a descrición e os hábitos van en imperfecto. As accións puntuais que fan avanzar a historia van en burutua.
+  explanation: "A escena, a descrición e os hábitos van en imperfecto. As accións puntuais que fan avanzar a historia van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Hai un mes fun a Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Esta lección é **integradora**: combina pasado completo, imperfecto e aspecto 
 O que xa tes:
 
 - *Iragan burutua* (lección 1 e 2): feito puntual.
-- *Iragan ez burutua* (lección 4): hábito ou descrición.
+- *Iragan ez-burutua* (lección 4): hábito ou descrición.
 - Verbos sintéticos en pasado (lección 3): describen escenas en curso.
 - Marcadores temporais do pasado (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ Estas estruturas aparecen en calquera biografía ou relato persoal:
 Fíxate na coreografía:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (accións puntuais).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (escena, fondo, hábito).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (escena, fondo, hábito).
 
 ## Como construír o teu propio relato
 
@@ -189,6 +189,6 @@ Unha receita práctica para A2:
 | Como era a túa vila? | *Nolakoa zen zure herria?* |
 | Por que te mudaches? | *Zergatik aldatu zinen etxez?* |
 
-> **Reto A2:** escribe a túa propia mini-biografía en cinco frases mesturando burutua e ez burutua. Empeza por *jaio nintzen*, segue coa escena da túa infancia (*bizi ginen, etxean...*), encadea tres feitos clave e pecha en presente.
+> **Reto A2:** escribe a túa propia mini-biografía en cinco frases mesturando burutua e ez-burutua. Empeza por *jaio nintzen*, segue coa escena da túa infancia (*bizi ginen, etxean...*), encadea tres feitos clave e pecha en presente.
 
 > **Nota cultural:** as biografías e *bizipen-kontaketak* son un xénero moi frecuente na aprendizaxe do éuscaro para adultos. Case todos os manuais A2 inclúen entrevistas a persoas maiores, escritores, deportistas. É a mellor forma de afianzar o pasado e, de paso, descubrir referentes culturais como Bernardo Atxaga, Itziar Ituño ou Mikel Erentxun.

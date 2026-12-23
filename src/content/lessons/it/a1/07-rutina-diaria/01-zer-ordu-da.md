@@ -114,7 +114,7 @@ Per chiedere l'ora si usa **Zer ordu da?** ("che ore sono?").
 
 ## Il suffisso `-ak`
 
-Da dove viene questo **-ak** finale? È il plurale basco (l'hai visto in *gurasoak*, *aiton-amonak*). Anche qui: *bost* (cinque) → *bostak* ("le cinque") + *dira* ("sono").
+Da dove viene questo **-ak** finale? È il plurale basco (l'hai visto in *gurasoak*, *aitona-amonak*). Anche qui: *bost* (cinque) → *bostak* ("le cinque") + *dira* ("sono").
 
 > **Nota:** molte persone indicano l'ora usando il formato a 12 ore, proprio come in italiano. Per distinguere tra mattina e pomeriggio/sera, basta aggiungere *goizeko* (della mattina) o *arratsaldeko* (del pomeriggio/della sera) prima dell'ora: *goizeko zortziak* (le otto di mattina). Lo vedremo nella lezione 3.
 

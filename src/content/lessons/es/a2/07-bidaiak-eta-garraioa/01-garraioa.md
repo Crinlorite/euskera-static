@@ -54,7 +54,7 @@ exercises:
       - { eu: 'trenez', es: 'en tren' }
       - { eu: 'autobusez', es: 'en autobús' }
       - { eu: 'hegazkinez', es: 'en avión' }
-      - { eu: 'kotxez', es: 'en coche' }
+      - { eu: 'autoz', es: 'en coche' }
       - { eu: 'oinez', es: 'andando' }
       - { eu: 'bizikletaz', es: 'en bici' }
 ---
@@ -69,7 +69,7 @@ Empieza la unidad viajera. Primera parada: **los medios de transporte** y los ve
 | El autobús | *autobusa* | *autobusez* |
 | El avión | *hegazkina* | *hegazkinez* |
 | El barco | *itsasontzia* | *itsasontziz* |
-| El coche | *kotxea / autoa* | *kotxez / autoz* |
+| El coche | *autoa* (coloquial: *kotxea*) | *autoz* |
 | La bicicleta | *bizikleta* | *bizikletaz* |
 | A pie | — | *oinez* |
 

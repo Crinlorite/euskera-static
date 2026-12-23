@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: 「1990ean jaio nintzen Gasteizen」の意味は…
+  prompt: "「1990ean jaio nintzen Gasteizen」の意味は…"
   options:
-  - 1990年にビトリアに住んでいました
-  - 1990年にビトリアで生まれました
-  - 1990年にビトリアに引っ越しました
-  - 1990年までビトリアで働いていました
+    - "1990年にビトリアに住んでいました"
+    - "1990年にビトリアで生まれました"
+    - "1990年にビトリアに引っ越しました"
+    - "1990年までビトリアで働いていました"
   answer: 1
-  explanation: '*Jaio* = 生まれる：jaio nintzen = 私は生まれました。年は処格で：1990**ean**（1990年に）。'
+  explanation: "*Jaio* = 生まれる：jaio nintzen = 私は生まれました。年は処格で：1990**ean**（1990年に。*hamar* は子音で終わります。1982**an** と比べてください）。"
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: 伝記の自然な順序はどれですか？
@@ -109,7 +109,7 @@ exercises:
 
 ## 日付と時代
 
-> *1990**ean** jaio nintzen.* — 私は1990年に生まれました。（年 + -ean）
+> *1990**ean** jaio nintzen.* — 私は1990年に生まれました。（年 + 読みが子音で終わる数は *-ean*、1990ean のように。母音で終わる数は *-an*、1982an のように）
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — 若い頃、彼はパンプローナに住んでいました。
 >

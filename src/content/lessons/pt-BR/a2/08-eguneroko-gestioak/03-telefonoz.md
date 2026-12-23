@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = errado: okerreko zenbakia = número errado. Ocupado seria *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Posso deixar uma mensagem? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = deixar uma mensagem. Com o *dezaket* (posso) da *ahalera* que você já conhece.'
+  prompt: "Posso deixar uma mensagem? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = deixar uma mensagem. Com o *dezaket* (posso) da *ahalera* que você já conhece, o verbo vai na raiz: **utz** dezaket (também se admite *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Te ligarei mais tarde = geroago ___ dizut.
@@ -109,13 +108,13 @@ Falar ao telefone em outro idioma intimida — você não vê o rosto, não há 
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Observe: *esan behar diot* (tenho que dizer para ele/ela), *esango diot* (direi para ele/ela), *deituko didala* (que me ligue) — o NOR-NORI-NORK da unidade 03 comandando no telefone. Ligar é *deitu* + NORI: *deitu diot* (liguei para ele/ela), *deituko dizut* (ligarei para você).
+Observe: *esan behar diot* (tenho que dizer para ele/ela), *esango diot* (direi para ele/ela), *deitzeko* (que me ligue: os recados que são um pedido vão com *-t(z)eko*; os que são uma informação, com *-la*, como *bilera bihar dela*) — o NOR-NORI-NORK da unidade 03 comandando no telefone. Ligar é *deitu* + NORI: *deitu diot* (liguei para ele/ela), *deituko dizut* (ligarei para você).
 
 ## Problemas técnicos (os clássicos)
 

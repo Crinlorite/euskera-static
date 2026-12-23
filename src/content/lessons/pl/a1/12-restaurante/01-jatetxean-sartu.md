@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Jak poprosić o stolik dla dwóch osób?
+  prompt: "Jak poprosić o stolik dla dwóch osób?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "stolik dla dwóch osób". *-entzat* to końcówka odbiorcy w liczbie mnogiej.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"stolik dla dwóch osób\". *-entzat* znaczy „dla”; gdy stoi przed nim liczba, rzeczownik jest bez rodzajnika (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" oznacza…'

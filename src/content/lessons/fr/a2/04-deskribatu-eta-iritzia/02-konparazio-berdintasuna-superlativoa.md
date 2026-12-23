@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "aussi... que" dans le comparatif d''égalité. *Zu bezain altua* = aussi grand que toi.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Comment dit-on "le meilleur" ?
+  prompt: "Comment dit-on \"le meilleur\" ?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (ou *hoberena*) = "le/la meilleur(e)". Le superlatif de *ona* est irrégulier mais très fréquent.'
+  explanation: "*Onena* (ou *hoberena*) = \"le/la meilleur(e)\". *Onena* est régulier (*on* + *-ena*) ; *hoberena* se forme sur *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: C'est le plus beau film = Filmik ___ da.
@@ -133,7 +133,7 @@ Une autre forme d'égalité, cette fois de **manière** :
 > Compare :
 >
 > - *Zu **bezain** altua* — aussi grand que toi (qualité)
-> - *Zu **bezala** hitz egiten du* — il/elle parle comme toi (manière)
+> - *Zuk **bezala** hitz egiten du* — il/elle parle comme toi (manière)
 > - *Zuk **adina** ikasten du* — il/elle étudie autant que toi (quantité)
 
 ## Superlatif : *-en + a*
@@ -168,7 +168,7 @@ Quand tu indiques **à l'intérieur de quel groupe**, tu utilises le cas locatif
 
 > *Klaseko ikasle **azkarrena** da.* — C'est l'élève le plus rapide de la classe.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — La plus haute montagne d'Euskal Herria est Hiru Errege Mahaia (la Table des Trois Rois).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — La plus haute montagne d'Euskal Herria est Hiru Erregeen Mahaia (la Table des Trois Rois).
 
 ## *Gehien / gutxien* — celui qui ... le plus / celui qui ... le moins
 
@@ -184,7 +184,7 @@ Quand tu indiques **à l'intérieur de quel groupe**, tu utilises le cas locatif
 
 Phrases typiques :
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (la Table des Trois Rois) est la plus haute montagne d'Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (la Table des Trois Rois) est la plus haute montagne d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — La Korrika est la plus grande action en faveur de la langue basque.
 - *San Fermin festa famatuena da.* — San Fermín est la fête la plus célèbre.
 
@@ -192,9 +192,9 @@ Phrases typiques :
 
 | Forme | Exemple |
 |---|---|
-| Comparatif (plus X que...) | *X baino Y-**agoa*** |
-| Égalité (aussi X que...) | *Y bezain X* |
-| Égalité de quantité (autant que) | *Yk adina X* |
+| Comparatif (plus X que Y) | *Y baino X-**agoa*** |
+| Égalité (aussi X que Y) | *Y bezain X* |
+| Égalité de quantité (autant de X que Y) | *Yk adina X* |
 | Superlatif (le plus X) | *X-**ena*** |
 | Superlatif dans un groupe | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Phrases typiques :
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Note culturelle :** dans les débats typiques d' *Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* est un classique de la discussion amicale. La réalité : chaque région défend les siens, et ils sont tous excellents.
+> **Note culturelle :** dans les débats typiques d' *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* est un classique de la discussion amicale. La réalité : chaque région défend les siens, et ils sont tous excellents.

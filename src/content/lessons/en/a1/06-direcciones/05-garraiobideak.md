@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: on foot
-  - eu: kotxez / autoz
-    es: by car
-  - eu: autobusez
-    es: by bus
-  - eu: trenez
-    es: by train
-  - eu: bizikletaz
-    es: by bike
-  - eu: hegazkinez
-    es: by plane
-  - eu: itsasontziz
-    es: by boat
+    - { eu: "oinez", es: "on foot" }
+    - { eu: "autoz", es: "by car" }
+    - { eu: "autobusez", es: "by bus" }
+    - { eu: "trenez", es: "by train" }
+    - { eu: "bizikletaz", es: "by bike" }
+    - { eu: "hegazkinez", es: "by plane" }
+    - { eu: "itsasontziz", es: "by boat" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: How do you say "I'm going by bus"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: on foot
-  - eu: autoz / kotxez
-    es: by car
-  - eu: autobusez
-    es: by bus
-  - eu: trenez
-    es: by train
-  - eu: bizikletaz
-    es: by bicycle
-  - eu: motorrez
-    es: by motorcycle
-  - eu: hegazkinez
-    es: by plane
-  - eu: itsasontziz
-    es: by boat
-  - eu: taxiz
-    es: by taxi
-  - eu: metroz
-    es: by metro
-  - eu: Nola zoaz?
-    es: How are you going?
-  - eu: Zerez zoaz?
-    es: By what means are you going?
-  - eu: garraiobide
-    es: means of transport
-  - eu: ibilbide
-    es: journey / route
+    - { eu: "oinez", es: "on foot" }
+    - { eu: "autoz", es: "by car" }
+    - { eu: "autobusez", es: "by bus" }
+    - { eu: "trenez", es: "by train" }
+    - { eu: "bizikletaz", es: "by bicycle" }
+    - { eu: "motorrez", es: "by motorcycle" }
+    - { eu: "hegazkinez", es: "by plane" }
+    - { eu: "itsasontziz", es: "by boat" }
+    - { eu: "taxiz", es: "by taxi" }
+    - { eu: "metroz", es: "by metro" }
+    - { eu: "Nola zoaz?", es: "How are you going?" }
+    - { eu: "Zerez zoaz?", es: "By what means are you going?" }
+    - { eu: "garraiobide", es: "means of transport" }
+    - { eu: "ibilbide", es: "journey / route" }
 ---
 
 To wrap up the unit, we're missing one piece: **how you get around**. In English, we use "by + transport" ("by car", "by bus"). In Basque, the suffix **`-z`** (*instrumental* case) is used. It's added to the means of transport and, surprisingly, also to the word for "foot".
@@ -120,7 +99,7 @@ Both forms (*Nola* and *Zerez*) are valid and common. *Nola* is more general; *z
 | Means | Form with -z | English |
 |---|---|---|
 | oin (foot) | **oinez** | on foot |
-| kotxe / auto | **kotxez** / **autoz** | by car |
+| auto | **autoz** | by car |
 | autobus | **autobusez** | by bus |
 | tren | **trenez** | by train |
 | metro | **metroz** | by metro |
@@ -132,7 +111,7 @@ Both forms (*Nola* and *Zerez*) are valid and common. *Nola* is more general; *z
 | furgoneta | **furgonetaz** | by van |
 | zaldi (horse) | **zaldiz** | on horseback |
 
-> The suffix is **`-z`** after a vowel and **`-ez`** after a consonant (*autobus → autobusez*). In practice, almost all transport nouns end in a vowel, so the basic formula is: **means + z**.
+> The suffix is **`-z`** after a vowel and **`-ez`** after a consonant (*autobus → autobusez*). In practice, almost all transport nouns end in a vowel, so the basic formula is: **means + z**. On the street you'll also hear *kotxez*; Euskaltzaindia recommends *auto* (*autoz*).
 
 ## Complete examples
 

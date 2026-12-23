@@ -109,7 +109,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Как присоединяется **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Если оканчивается на гласную — -n; в остальных случаях — -en. Через пару дней ты будешь делать это на слух.)
+Как присоединяется **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Правила в одну строку нет: *da, gara, zara, dira* меняют *-a* на *-en*; *du, dago* и оканчивающиеся на согласную добавляют *-en*; те, что оканчиваются на показатель лица —*duzu, dugu, dute*— и *dauka*, только *-n*; конечная *-t* переходит в *-da-*. Через пару дней ты будешь делать это на слух.)
 
 ## "Ea" — универсальное слово
 

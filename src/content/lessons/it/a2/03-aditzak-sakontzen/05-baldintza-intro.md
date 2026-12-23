@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" significa…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": qui \"banaiz\" significa…"
   options:
-  - Sto
-  - Sono
-  - Se sono
-  - Non sono
+    - "Sto"
+    - "Sono"
+    - "Se sono"
+    - "Non sono"
   answer: 2
-  explanation: '*Ba-* come prefisso al verbo nel contesto appropriato introduce una condizione: *banaiz* = "se sono / se sto". L''altro uso di *ba-* (affermativo intensivo "sì, sono") appare in altri contesti.'
+  explanation: "*Ba-* come prefisso al verbo nel contesto appropriato introduce una condizione: *banaiz* = \"se sono / se sto\". L'altro uso di *ba-* (affermativo intensivo \"sì, sono\") appare in altri contesti."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" significa…'

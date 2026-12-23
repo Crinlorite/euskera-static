@@ -141,4 +141,4 @@ A tájtól a lakóiig: **az állatok** — a háziak, a tanyaiak és az erdeiek.
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — A macska semmit sem csinál… és mégis, minden az övé. 😄
 
-> **Megjegyzés:** az állatok az egész baszk nyelvet benépesítik: *Otsoa aipatu eta otsoa atari* (a farkast emlegetik, és a farkas már az ajtóban = ki farkast emleget…), *azeria baino azkarragoa* (ravaszabb a rókánál)… És sok vezetéknév is: Otxoa (farkas), Artzak (medvék), Azeri… Az állatok évszázadok óta itt vannak, a nevekben is.
+> **Megjegyzés:** az állatok az egész baszk nyelvet benépesítik: *Otsoa aipatu eta otsoa atarian* (a farkast emlegetik, és a farkas már az ajtóban = ki farkast emleget…), *azeria baino azkarragoa* (ravaszabb a rókánál)… És sok vezetéknév is: Otxoa (farkas), Artzak (medvék), Azeri… Az állatok évszázadok óta itt vannak, a nevekben is.

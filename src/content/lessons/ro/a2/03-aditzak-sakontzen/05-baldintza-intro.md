@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" înseamnă…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\" aici \"banaiz\" înseamnă…"
   options:
-  - Sunt
-  - Am fost
-  - Dacă sunt
-  - Nu sunt
+    - "Sunt"
+    - "Am fost"
+    - "Dacă sunt"
+    - "Nu sunt"
   answer: 2
-  explanation: 'Prefixul *ba-* adăugat verbului în contextul potrivit introduce o condiție: *banaiz* = "dacă sunt". Cealaltă utilizare a lui *ba-* (afirmativ intensiv "da, sunt") apare în alte contexte.'
+  explanation: "Prefixul *ba-* adăugat verbului în contextul potrivit introduce o condiție: *banaiz* = \"dacă sunt\". Cealaltă utilizare a lui *ba-* (afirmativ intensiv \"da, sunt\") apare în alte contexte."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" înseamnă…'

@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (abuelos)
+title: Aitona-amonak (abuelos)
 estimatedMinutes: 10
 covers: [family-extended]
 exercises:
@@ -14,14 +14,14 @@ exercises:
     cards:
       - { eu: aitona, es: abuelo }
       - { eu: amona, es: abuela }
-      - { eu: aiton-amonak, es: los abuelos }
+      - { eu: aitona-amonak, es: los abuelos }
       - { eu: biloba, es: nieto/a }
       - { eu: bilobak, es: los nietos }
   - id: ex-aa-fb1
     type: fill-in-blank
     prompt: 'Mis abuelos = nire ___.'
-    answers: [aiton-amonak]
-    explanation: '"Aiton-amonak" combina aitona + amona en plural — convención frecuente en euskera para parejas.'
+    answers: [aitona-amonak, aiton-amonak]
+    explanation: '"Aitona-amonak" combina aitona + amona en plural — convención frecuente en euskera para parejas.'
   - id: ex-aa-mc1
     type: multiple-choice
     prompt: '"Biloba" es...'
@@ -30,7 +30,7 @@ exercises:
     explanation: '"Biloba" es nieto/nieta. No tiene marca de género.'
 ---
 
-Los abuelos en euskera son **aitona** (abuelo) y **amona** (abuela). En plural, se prefiere la forma combinada **aiton-amonak**, que significa "abuelos" (los dos juntos).
+Los abuelos en euskera son **aitona** (abuelo) y **amona** (abuela). En plural, se prefiere la forma combinada **aitona-amonak**, que significa "abuelos" (los dos juntos). Verás también *aiton-amonak*, la forma tradicional; el diccionario de Euskaltzaindia da *aitona-amonak*.
 
 ## Vocabulario
 
@@ -38,7 +38,7 @@ Los abuelos en euskera son **aitona** (abuelo) y **amona** (abuela). En plural, 
 |---|---|
 | *aitona* | abuelo |
 | *amona* | abuela |
-| *aiton-amonak* | los abuelos (ambos) |
+| *aitona-amonak* | los abuelos (ambos) |
 | *biloba* | nieto/nieta |
 | *bilobak* | los nietos |
 
@@ -47,10 +47,10 @@ Los abuelos en euskera son **aitona** (abuelo) y **amona** (abuela). En plural, 
 El euskera tiene una forma elegante de hablar de parejas/grupos del mismo tipo combinando ambos términos en plural:
 
 - **anai-arrebak** — hermanos y hermanas
-- **aiton-amonak** — abuelos
+- **aitona-amonak** — abuelos
 - **seme-alabak** — hijos e hijas
 
-> Cuando quieras decir "mis abuelos vinieron a casa", basta con **Nire aiton-amonak etxera etorri ziren** — sin tener que decir "abuelo y abuela".
+> Cuando quieras decir "mis abuelos vinieron a casa", basta con **Nire aitona-amonak etxera etorri ziren** — sin tener que decir "abuelo y abuela".
 
 ## Frases útiles
 

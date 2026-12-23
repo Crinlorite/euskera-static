@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — pres deth castelhan «plato combinado», sense grana adaptacion.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Entà jo, ua racion de hromatge = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = racion; damb *bat* pèrd era `-a`. Era forma "gazta razioa" (era racion de hromatge) ei valida.'
+  prompt: "Entà jo, ua racion de hromatge = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = racion; damb *bat* pèrd era `-a`. Era forma \"gazta errazioa\" (era racion de hromatge) ei valida."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: pintxo (tapa petita)
-  - eu: ogitartekoa
-    es: sandwitch
-  - eu: plater konbinatua
-    es: plat combinat
-  - eu: razioa
-    es: racion
-  - eu: tortilla pintxoa
-    es: pintxo de tortilha
-  - eu: gilda
-    es: gilda (banderilha tipica)
-  - eu: tortilla ogitartekoa
-    es: sandwitch de tortilha
-  - eu: gazta ogitartekoa
-    es: sandwitch de hromatge
-  - eu: urdaiazpiko ogitartekoa
-    es: sandwitch de jambon
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: antxoa
-    es: anchòia
-  - eu: Niretzat pintxo bat
-    es: Entà jo, un pintxo
-  - eu: Razio bat hartuko dugu
-    es: Preneram ua racion
+    - { eu: "pintxoa", es: "pintxo (tapa petita)" }
+    - { eu: "ogitartekoa", es: "sandwitch" }
+    - { eu: "plater konbinatua", es: "plat combinat" }
+    - { eu: "errazioa", es: "racion" }
+    - { eu: "tortilla pintxoa", es: "pintxo de tortilha" }
+    - { eu: "gilda", es: "gilda (banderilha tipica)" }
+    - { eu: "tortilla ogitartekoa", es: "sandwitch de tortilha" }
+    - { eu: "gazta ogitartekoa", es: "sandwitch de hromatge" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "sandwitch de jambon" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "antxoa", es: "anchòia" }
+    - { eu: "Niretzat pintxo bat", es: "Entà jo, un pintxo" }
+    - { eu: "Errazio bat hartuko dugu", es: "Preneram ua racion" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: pintxo
-  - eu: ogitartekoa
-    es: entrepan
-  - eu: plater konbinatua
-    es: plat combinat
-  - eu: razioa
-    es: racion
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: hormatge
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "pintxo" }
+    - { eu: "ogitartekoa", es: "entrepan" }
+    - { eu: "plater konbinatua", es: "plat combinat" }
+    - { eu: "errazioa", es: "racion" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "hormatge" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 Era grana cultura deth bar basc gire ath torn de tres formadi principaus: eth **pintxo** (petit, de barra), er **ogitarteko** (sandwitch) e eth **plater konbinatua** (plat combinat). Conéisher coma demanar variantes te permet de manjar en quinsevolh lòc.
@@ -107,7 +83,7 @@ Era grana cultura deth bar basc gire ath torn de tres formadi principaus: eth **
 | *pintxoa* | pintxo / tapa | petit, de barra |
 | *ogitartekoa* | sandwitch | miei, en pan |
 | *plater konbinatua* | plat combinat | menjar complet |
-| *razioa* | racion | entà compartir |
+| *errazioa* | racion | entà compartir |
 
 > **Ogitarteko** signifique literaument "cau d'entre pans": *ogi* (pan) + *arte* (entre) + *-ko*. Ei eth sandwitch de tota era vida, mès hèt damb bon pan basc e farciments generosi.
 
@@ -132,7 +108,7 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 
 - *Tortilla **pintxo bat**, mesedez.* — Un pintxo de tortilha, se vos platz.
 - *Gazta **ogitartekoa**, mesedez.* — Un sandwitch de hromatge, se vos platz.
-- *Txistorra **razio bat** hartuko dugu.* — Preneram ua racion de txistorra.
+- *Txistor **errazio bat** hartuko dugu.* — Preneram ua racion de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un sandwitch mixte, se vos platz.
 
 > Quan demanes entà compartir, utilizes **dugu** ("auem / prenem nosati") o **hartuko dugu** ("preneram"). En grop ei fòrça comun demanar diuèrses racions entà toti.
@@ -145,17 +121,17 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 - **hotza** — heired / **beroa** — caud:
   - *Ogitarteko beroa* — sandwitch caud (ar rostidor)
 - **eta...** — e... (entà híger):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — un pintxo de tortilha e un vin nere
+  - *Tortilla pintxoa **eta** ardo beltz bat* — un pintxo de tortilha e un vin nere
 
 ## Ua taula de còlha
 
 > — *Zer hartuko dugu?* — Qué prenem?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Entà jo un pintxo de tortilha e ua canha.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Entà jo un pintxo de tortilha e un zurito.
 >
 > — *Eta zuretzat?* — E entà tu?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Jo prenerè ua racion de hromatge e un vin nere.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Jo prenerè ua racion de hromatge e un vin nere.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Jo, un plat combinat: ueus, chorizo e trufes hestajades.
 >
@@ -166,6 +142,6 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 - **Pagatzera!** — A pagar!
 - **Niri tokatzen zait.** — Me tòque a jo.
 - **Nik gonbidatzen zaitut.** — Te convidi.
-- **Erdibana.** — A miei, meitat cadun. (partir)
+- **Erdi bana.** — A miei, meitat cadun. (partir)
 
 > **Nòta culturau:** es pintxos son ua tradicion especiaument fòrta en Donostia, Bilbao e Iruñea. Cada bar sòl auer ua especialitat dera casa. Era costum deth **poteo** consistís en anar de bar en bar en tot préner un pintxo e ua bevuda en cada un — tradicion fòrça sociau e fòrça euskaldun.

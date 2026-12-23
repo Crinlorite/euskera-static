@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* is the *ahalera* form of *zaitez* = "you can (intransitive)". *Etor zaitezke* = can you come?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" is…'
+  prompt: "\"Ezin naiz joan\" is…"
   options:
-  - I'm not going
-  - I can't go
-  - I won't go
-  - I haven't gone
+    - "I'm not going"
+    - "I can't go"
+    - "I won't go"
+    - "I haven't gone"
   answer: 1
-  explanation: '*Ezin* + verb + auxiliary = cannot. *Ezin dut joan* = I can''t go.'
+  explanation: "*Ezin* + auxiliary + verb = cannot. The auxiliary is that of the verb: *joan* takes *naiz* → *Ezin naiz joan* = I can't go."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: I can do this = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = "I can (do) it (NOR-NORK ahalera)".'
+  prompt: "I can do this = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = \"I can (do) it (NOR-NORK ahalera)\". *ahal dut* also works: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: I can (do it) [NOR-NORK]
-  - eu: dezakezu
-    es: you can (do it)
-  - eu: dezake
-    es: he/she can (do it)
-  - eu: dezakegu
-    es: we can (do it)
-  - eu: dezakete
-    es: they can (do it)
-  - eu: naiteke
-    es: I can (NOR; go, come, be)
-  - eu: zaitezke
-    es: you can (NOR)
-  - eu: daiteke
-    es: he/she can (NOR)
-  - eu: gaitezke
-    es: we can (NOR)
-  - eu: daitezke
-    es: they can (NOR)
-  - eu: ezin dut
-    es: I can't (NOR-NORK)
-  - eu: ezin naiz
-    es: I can't (NOR)
-  - eu: ahal duzu?
-    es: can you? (colloquial variant)
+    - { eu: "dezaket", es: "I can (do it) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "you can (do it)" }
+    - { eu: "dezake", es: "he/she can (do it)" }
+    - { eu: "dezakegu", es: "we can (do it)" }
+    - { eu: "dezakete", es: "they can (do it)" }
+    - { eu: "naiteke", es: "I can (NOR; go, come, be)" }
+    - { eu: "zaitezke", es: "you can (NOR)" }
+    - { eu: "daiteke", es: "he/she can (NOR)" }
+    - { eu: "gaitezke", es: "we can (NOR)" }
+    - { eu: "daitezke", es: "they can (NOR)" }
+    - { eu: "ezin dut", es: "I can't (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "I can't come (NOR)" }
+    - { eu: "ahal duzu?", es: "can you? (colloquial variant)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: Can you come?
-  - eu: Egin dezakezu
-    es: You can do it
-  - eu: Ezin dut etorri
-    es: I can't come
-  - eu: Ezin nintzen joan
-    es: I couldn't go
-  - eu: Ahal duzu lagundu?
-    es: Can you help?
-  - eu: Ezin daiteke jakin
-    es: One can't know
+    - { eu: "Etor zaitezke", es: "Can you come?" }
+    - { eu: "Egin dezakezu", es: "You can do it" }
+    - { eu: "Ezin naiz etorri", es: "I can't come" }
+    - { eu: "Ezin nintzen joan", es: "I couldn't go" }
+    - { eu: "Lagundu ahal duzu?", es: "Can you help?" }
+    - { eu: "Ezin daiteke jakin", es: "One can't know" }
 ---
 
 To say "I can / he/she can / we can" in Basque, you have two options: a **formal** one (*ahalera* with a special auxiliary) and a **colloquial** one (*ahal* with a normal auxiliary). At A2 level, it's useful to recognize both.
@@ -97,14 +77,14 @@ The simplest one and the one you'll hear most often:
 |---|---|
 | Can you come? | *Etorri **ahal zara**?* |
 | Can I come in? | *Sartu **ahal naiz**?* |
-| Can you help me? | *Lagundu **ahal didazu**?* |
+| Can you see it? | *Ikusi **ahal duzu**?* |
 | Can we talk to you? | *Hitz egin **ahal dugu** zurekin?* |
 
-> In written or more formal registers, **ahal izan** appears: *etorri ahal izango da*, *jakin ahal izan dut*. In spoken language, *ahal* + auxiliary works.
+> *Ahal* does not change form: for the perfect and the future you add **izan / izango**: *jakin ahal izan dut* (I have been able to find out), *etorri ahal izango da* (he/she will be able to come). You'll see it further down.
 
 ## Option 2: the "true" *ahalera* — *dezaket / naiteke*
 
-This is the synthetic form of the potential mood. It has two series, depending on whether the verb is transitive or intransitive.
+This is the potential mood proper, with a special auxiliary. It has two series, depending on whether the verb is transitive or intransitive.
 
 ### Transitive verbs (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ This is the synthetic form of the potential mood. It has two series, depending o
 >
 > *Hori egia izan daiteke.* — That can be true.
 
-## The synthetic formula
+## The formula with the potential auxiliary
 
 | Type | Structure | Example |
 |---|---|---|
 | Transitive | participle (without typical final ending) + *dezaket* etc. | *Liburua **irakur dezakezu*** (you can read the book) |
-| Intransitive | participle + *naiteke* etc. | *Etor **zaitezke**?* (can you come?) |
+| Intransitive | participle (without the usual final ending) + *naiteke* etc. | *Etor **zaitezke**?* (can you come?) |
 
-> **Spelling detail:** in the *ahalera*, the participle appears "clipped" for some verbs: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. The final -i ending is dropped. It's a typical formal marker.
+> **The verb root:** in the *ahalera*, the participle appears "clipped" (it is the root, or *aditzoina*): the ending *-i* drops (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) and so do *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); those ending in *-n* do not change (*jan → jan*, *egin → egin*). It's a typical formal marker.
 
 ## *Ezin* — cannot
 
 The negation of the *ahalera* has its own word: **ezin**.
 
-> **ezin + partizipioa + auxiliary**
+> **ezin + auxiliary + verb**
 
 | English | Basque |
 |---|---|
-| I can't come | *Ezin **dut etorri*** (NOR-NORK) or *Ezin **naiz etorri*** (NOR) |
+| I can't come | *Ezin **naiz etorri*** |
 | I can't go | *Ezin naiz joan* |
 | You can't do that | *Ezin duzu hori egin* |
 | I couldn't sleep | *Ezin nuen lo egin* |
 | One can't know | *Ezin da jakin* |
 | We can't wait | *Ezin dugu itxaron* |
 
-> *Ezin* follows the subject and is followed by the participle + auxiliary. It's very productive.
+> *Ezin* goes before the auxiliary (like *ez*), and the verb comes after: *ezin naiz joan*. The auxiliary is that of the main verb: *naiz* with *joan, etorri*; *dut* with *egin, ikusi*. It's very productive.
 
 ## In the past tense: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ The negation of the *ahalera* has its own word: **ezin**.
 ## Modal vs. auxiliary: three ways to say "you can do it"
 
 1. **Colloquial:** *Egin ahal duzu.* — The most natural in speech.
-2. **Synthetic:** *Egin dezakezu.* — More formal or written.
+2. **With the potential auxiliary:** *Egin dezakezu.* — More formal or written.
 3. **Negative with ezin:** *Ezin duzu egin.* — For "you can't do it".
 
 All three coexist. At A2, you should be able to produce the first two and recognize all of them.
@@ -192,7 +172,7 @@ All three coexist. At A2, you should be able to produce the first two and recogn
 
 ## Everyday examples
 
-- *Lagundu ahal didazu, mesedez?* — Can you help me?
+- *Lagunduko didazu, mesedez?* — Will you help me, please? (to ask a favour, use the future, not *ahal*)
 - *Bihar ezin naiz etorri.* — I can't come tomorrow.
 - *Hau uler dezaket.* — I can understand this.
 - *Ezin duzu hori egin.* — You can't do that.
@@ -207,4 +187,4 @@ All three coexist. At A2, you should be able to produce the first two and recogn
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Teaching note:** at A2 level, the most useful thing is to handle *ezin dut/naiz* for "I can't" and *ahal duzu?* for asking questions well. You will integrate the synthetic forms (*dezaket, naiteke*) through reading. The B1 unit goes into them in more depth.
+> **Teaching note:** at A2 level, the most useful thing is to handle *ezin dut* / *ezin naiz etorri* for "I can't" and *ahal duzu?* for asking questions well. You will integrate the *ahalera* forms (*dezaket, naiteke*) through reading. The B1 unit goes into them in more depth.

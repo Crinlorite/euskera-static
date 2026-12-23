@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(yo) se lo (a él/ella)" — el -o- en metá marca NORI 3ª persona.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Merqué-y un regalu a Ainara = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1ª pers. con NORI=él/ella. Y *Ainarari* lleva la marca NORI -ari.'
+  prompt: "Merqué-y un regalu a Ainara = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1ª pers. con NORI=él/ella. Y *Ainarari* lleva la marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Si l'oxetu ye **plural** ("los"), la forma camuda. P'A2 convién reconocer la pa
 
 El suxetu de NOR-NORI-NORK ye ergativu (igual que en NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander dio-y un regalu a Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander dio-y un regalu a Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — El güelu cuntó-y una hestoria al fíu.
 

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: 두 명 자리를 어떻게 요청하나요?
+  prompt: "두 명 자리를 어떻게 요청하나요?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "두 명을 위한 테이블 하나". *-entzat*은 복수 수혜자를 나타냅니다.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"두 명을 위한 테이블 하나\". *-entzat*은 \"~를 위해\"입니다. 앞에 수가 있으면 명사는 관사 없이 갑니다(bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut"는 무슨 뜻일까요?'

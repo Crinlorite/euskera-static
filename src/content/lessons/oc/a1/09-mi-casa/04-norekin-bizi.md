@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: solet/a
-  - eu: lagunarekin
-    es: damb un/ua amic/amiga
-  - eu: gurasoekin
-    es: damb es pairs
-  - eu: bikotekidearekin
-    es: damb era parelha
-  - eu: anaiarekin
-    es: damb un frair
-  - eu: pisukideekin
-    es: damb companhs de pish
+    - { eu: "bakarrik", es: "solet/a" }
+    - { eu: "lagunarekin", es: "damb eth/era amic/amiga" }
+    - { eu: "gurasoekin", es: "damb es pairs" }
+    - { eu: "bikotekidearekin", es: "damb era parelha" }
+    - { eu: "anaiarekin", es: "damb eth frair" }
+    - { eu: "pisukideekin", es: "damb companhs de pish" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: Eth sufix -rekin (sociatiu) signifique…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: Damb qui viues?
-  - eu: bakarrik bizi naiz
-    es: viui solet/soleta
-  - eu: gurasoekin bizi naiz
-    es: viui damb es mès pairs
-  - eu: lagunarekin bizi naiz
-    es: viui damb un/ua amic/amiga
-  - eu: lagunekin bizi naiz
-    es: viui damb es mès amics
-  - eu: bikotekidearekin
-    es: damb era mia parelha
-  - eu: senarrarekin
-    es: damb eth mèn òme
-  - eu: emaztearekin
-    es: damb era mia hemna
-  - eu: anaiarekin / arrebarekin
-    es: damb eth mèn frair / era mia sòr
-  - eu: pisukidea
-    es: companh/companha de pish
-  - eu: txakurrarekin
-    es: damb eth can
-  - eu: katuarekin
-    es: damb eth gat
-  - eu: alokairuan bizi naiz
-    es: viui de loguèr
-  - eu: nire pisua da
-    es: ei eth mèn pish (en proprietat)
+    - { eu: "Norekin bizi zara?", es: "Damb qui viues?" }
+    - { eu: "bakarrik bizi naiz", es: "viui solet/soleta" }
+    - { eu: "gurasoekin bizi naiz", es: "viui damb es mès pairs" }
+    - { eu: "lagunarekin bizi naiz", es: "viui damb eth mèn amic/era mia amiga" }
+    - { eu: "lagunekin bizi naiz", es: "viui damb es mès amics" }
+    - { eu: "bikotekidearekin", es: "damb era mia parelha" }
+    - { eu: "senarrarekin", es: "damb eth mèn òme" }
+    - { eu: "emaztearekin", es: "damb era mia hemna" }
+    - { eu: "anaiarekin / arrebarekin", es: "damb eth mèn frair / era mia sòr" }
+    - { eu: "pisukidea", es: "companh/companha de pish" }
+    - { eu: "txakurrarekin", es: "damb eth can" }
+    - { eu: "katuarekin", es: "damb eth gat" }
+    - { eu: "alokairuan bizi naiz", es: "viui de loguèr" }
+    - { eu: "nire pisua da", es: "ei eth mèn pish (en proprietat)" }
 ---
 
 Ua des qüestions basiques entà conéisher a quauquarrés ei **Norekin bizi zara?** — "Damb qui viues?". Era responsa emplegue eth sufix **`-(r)ekin`**, nomentat **sociatiu**, qu'ei eth "damb" de companhia en basc.
@@ -99,7 +79,7 @@ S'ahige ath substantiu, ja damb eth sòn article:
 | txakurra (eth can) | **txakurrarekin** | damb eth can |
 | bikotekidea (era parelha) | **bikotekidearekin** | damb era parelha |
 
-> Damb nòms pròpris e damb *bat* s'ahige **-(e)kin** dirèctament, sense article: *Miren + ekin → Mirenekin* (damb Miren), *lagun batekin* (damb un amic).
+> Damb nòms pròpris e damb *bat* s'ahige **-(r)ekin** dirèctament, sense article (*-ekin* darrèr consonanta, *-rekin* darrèr vocau): *Miren + ekin → Mirenekin* (damb Miren), *Ane + rekin → Anerekin* (damb Ane), *lagun batekin* (damb un amic).
 
 ## Plurau
 
@@ -137,7 +117,7 @@ Se viues sense companhia, non cau emplegar `-rekin`:
 
 ## Convèrsa tipe
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

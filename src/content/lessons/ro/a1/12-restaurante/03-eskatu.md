@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (pentru a începe) + *entsalada hartuko dut* (voi lua salată). Structură tipică.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: „Pentru mine, peștele” se spune…
+  prompt: "„Pentru mine, peștele” se spune…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — „pentru mine” (destinatarul). Este formula naturală atunci când comanzi la masă împreună cu alte persoane.'
+  explanation: "*Niretzat* — „pentru mine” (destinatarul). Este formula naturală atunci când comanzi la masă împreună cu alte persoane."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Pentru a întreba „și pentru tine?” persoanei care te însoțește = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Ce vrei?
-  - eu: Zer hartuko duzu?
-    es: Ce vei lua?
-  - eu: Hartuko dut...
-    es: Voi lua...
-  - eu: Niretzat...
-    es: Pentru mine...
-  - eu: Eta zuretzat?
-    es: Și pentru tine?
-  - eu: Hasteko...
-    es: Pentru a începe...
-  - eu: Bigarrenerako...
-    es: Ca felul doi...
-  - eu: Postrerako...
-    es: Ca desert...
-  - eu: Edateko, ardo gorria
-    es: De băut, vin roșu
-  - eu: Nahiago dut...
-    es: Prefer...
-  - eu: Ez dut nahi
-    es: Nu vreau
-  - eu: Ez zait gustatzen
-    es: Nu îmi place
+    - { eu: "Zer nahi duzu?", es: "Ce vrei?" }
+    - { eu: "Zer hartuko duzu?", es: "Ce vei lua?" }
+    - { eu: "Hartuko dut...", es: "Voi lua..." }
+    - { eu: "Niretzat...", es: "Pentru mine..." }
+    - { eu: "Eta zuretzat?", es: "Și pentru tine?" }
+    - { eu: "Hasteko...", es: "Pentru a începe..." }
+    - { eu: "Bigarrenerako...", es: "Ca felul doi..." }
+    - { eu: "Postrerako...", es: "Ca desert..." }
+    - { eu: "Edateko, ardo beltza", es: "De băut, vin roșu" }
+    - { eu: "Nahiago dut...", es: "Prefer..." }
+    - { eu: "Ez dut nahi", es: "Nu vreau" }
+    - { eu: "Ez zait gustatzen", es: "Nu îmi place" }
 ---
 
 Această lecție reunește formulele pentru a comanda la masă: cum să structurezi felurile (*lehen/bigarren/postrea*), cum să spui „pentru mine” și cum să îți exprimi preferințele.
@@ -131,10 +119,10 @@ Exemplu complet:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Notă culturală:** în restaurantele mici este foarte frecvent ca un comesean să comande pentru tot grupul (*Niretzat legatza eta beretzat haragia* — pentru mine merluciu și pentru el/ea carne). De aceea *niretzat / zuretzat / beretzat* sunt cuvinte de mare folos încă din prima zi.

@@ -24,14 +24,14 @@ exercises:
   explanation: Qualità stabile → *izan* + aggettivo con `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Per dire "Oggi Maialen è allegra / contenta (è uno stato)" usiamo...
+  prompt: "Per dire \"Oggi Maialen è allegra / contenta (è uno stato)\" usiamo..."
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Stato passeggero → *egon* + parola senza `-a`. *pozik* è l'opzione naturale.
+  explanation: "Stato passeggero → *egon* + parola senza `-a`. *pozik* è l'opzione naturale."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Mio padre è nervoso (è il suo carattere) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Questa è probabilmente la distinzione più scivolosa del livello A1 in basco. R
 | Quando parli di... | Verbo | L'aggettivo prende `-a` |
 |---|---|---|
 | **Com'è qualcuno sempre** (qualità, descrizione) | **izan** | sì (*alaia*, *altua*) |
-| **Come sta ora** (stato, momento) | **egon** | no (*pozik*, *nekatuta*) |
+| **Come sta ora** (stato, momento) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Esempi in coppia
 
@@ -109,7 +109,7 @@ Guarda come cambia la parola scelta a seconda che tu parli di una qualità o di 
 | *Urduria naiz.* (Sono nervoso/a di carattere) | *Urduri nago.* (Sono nervoso/a oggi) |
 | *Lasaia da.* (È tranquillo/a) | *Lasai dago.* (È tranquillo/a ora) |
 | *Ona da.* (È una brava persona) | *Ondo dago.* (Sta bene) |
-| *Gaixoa da.* (È malaticcio/a) | *Gaixorik dago.* (È malato/a) |
+| *Gaixotia da.* (È malaticcio/a) | *Gaixorik dago.* (È malato/a) |
 
 > Attenzione: **alaia** e **pozik** si traducono entrambi con "allegro/contento", ma non sono intercambiabili. *Alaia* descrive il carattere; *pozik* lo stato d'animo di un momento.
 
@@ -130,4 +130,4 @@ Guarda come cambia la parola scelta a seconda che tu parli di una qualità o di 
 - **Nolakoa zara?** → descrivi il tuo carattere / fisico (si usa *izan*).
 - **Nola zaude?** o **Zer moduz?** → racconta come stai oggi (si usa *egon*).
 
-> **Nota:** in italiano si usa "essere" per entrambi i casi ("sono nervoso"), senza cambiare l'aggettivo. In basco invece la parola cambia (*urduria* vs *urduri*). All'inizio è difficile, ma con la pratica quotidiana diventa automatico. Se hai dubbi in una conversazione reale, una via d'uscita sicura è usare *egon* con una parola invariabile: *haserre nago*, *triste nago*, *nekatuta nago* — funzionano sempre.
+> **Nota:** in italiano si usa "essere" per entrambi i casi ("sono nervoso"), senza cambiare l'aggettivo. In basco invece la parola cambia (*urduria* vs *urduri*). All'inizio è difficile, ma con la pratica quotidiana diventa automatico. Se hai dubbi in una conversazione reale, una via d'uscita sicura è usare *egon* con una di queste forme senza articolo: *haserre nago*, *triste nago*, *nekatuta nago* — funzionano sempre.

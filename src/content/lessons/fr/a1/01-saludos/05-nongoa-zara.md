@@ -82,7 +82,7 @@ Pour l'origine, on utilise **Nongoa zara?** et on répond avec le lieu + le suff
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Après une consonne, le suffixe s'adapte orthographiquement (*Madril* → *Madrilgoa*). Avec la pratique, cela devient naturel.
+> Après **-n** ou **-l**, le *k* du suffixe passe à *g* : *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Après les autres consonnes, il reste *-ko* : *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Avec la pratique, cela devient naturel.
 
 ## Résidence : Non bizi zara? → ...n bizi naiz
 

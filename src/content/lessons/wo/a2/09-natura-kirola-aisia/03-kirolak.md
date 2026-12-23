@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (pilota bu Bask) ci *frontoia* lañu ko fo. Yeneen yi: féey, sportu welo ak gaal bu tànk.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Damaa antreene ñaari yoon ci ayubés = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = antreene (itam *entrenatu*). *Astean bitan* = ñaari yoon ci ayubés.'
+  prompt: "Damaa antreene ñaari yoon ci ayubés = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = antreene; ànd na ak NOR: entrenatzen naiz. *Astean bitan* = ñaari yoon ci ayubés."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Xam naa féey bu baax = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = féey; ak *jakin*: igeri dakit (xam naa féey). Ni *hitz egiten dakit* — xam-xam ak JAKIN.'
+  prompt: "Xam naa féey bu baax = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = féey; ak *jakin*: igeri dakit (xam naa féey); itam *igerian dakit*. Ni *hitz egiten dakit* — xam-xam ak JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Are bu ñaareel bu unites: **sport bi** — bi ngay def ak bi ngay seetaan. Te c
 |---|---|
 | *pilota* | pilota bu Bask, ci *frontoia* |
 | *arrauna* | gaal bu tànk — *traineras* yi ak bàndera bu La Concha |
-| *herri kirolak* | sport bu dëkk: *aizkora* (jaas), *harri-jasotzea* (doj), *soka-tira* |
+| *herri kirolak* | sport bu dëkk: *aizkora* (jaas), *harri-jasotzea* (doj), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Gaawu, parti pilota am na ci fronton bu dëkk.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — Ci septàmbar danuy seetaan regat yi: xëcc trainera bu sunu dëkk!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Ci septàmbar danuy seetaan regat yi: xëcc trainera bu sunu dëkk!
 
 ## Jëf yi: def
 

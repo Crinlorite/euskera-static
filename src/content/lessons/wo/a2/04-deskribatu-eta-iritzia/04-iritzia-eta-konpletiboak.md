@@ -205,7 +205,7 @@ Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 
 1. **Bul fàtte ñaari wàll: -ela ci dëggal, -enik ci negasooŋ bu xalaat.**
 2. **Sufiks -ela taq na ci jëf bu ñu soppi**, du ci partisip (participe): *etorriko da → etorriko **dela***.
-3. **Bu xalaat bi di gëna dëgër, euskera amul wuute bu metti ni benn subjonctif:** *uste dut ondo dagoela* (foog naa ne baax na) ak *zalantza dut ondo dagoenik* (sikkim naa ne baax na) ay melo yu wuute lañu, waaye du melo bu formal bu noonu.
+3. **Bu xalaat bi di gëna dëgër, yenn làkk dañuy jëfandikoo subjonctif**, ci euskera amul wuute bu metti: *uste dut ondo dagoela* (foog naa ne baax na) ak *ez dut uste ondo dagoenik* (fooguma ne baax na) ay sufiks yu wuute lañu, waaye du melo bu formal bu noonu.
 
 > **Kàddu ci njàng:** kàddu *Nire ustez + kàddu + -lako + kàddu* mooy jumtukaay bu A2 bu gëna jariñoo ngir wax sa xalaat ak sa ngirte. Misaal:
 >

@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = peron. Komunikaty głosowe w Euskotren i Renfe powtarzają to cały dzień: *2. nasatik aterako da* (odjedzie z peronu 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: O której godzinie odjeżdża następny pociąg? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (odjeżdżać, wychodzić) w czasie teraźniejszym regularnym: zer ordutan **ateratzen** da? Dla przyjazdu: *iristen da*.'
+  prompt: "O której godzinie odjeżdża następny pociąg? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (odjeżdżać, wychodzić) w czasie teraźniejszym regularnym: zer ordutan **ateratzen** da? Dla przyjazdu: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Autobus jest opóźniony = autobusa berandu ___.
@@ -135,7 +134,7 @@ Drugi przystanek: **kupić bilet i nie spóźnić się na pociąg**. Tutaj wykor
 | Polski | Euskera |
 |---|---|
 | Jest opóźniony | *berandu dabil* |
-| Przyjeżdża na czas | *garaiz iritsi da* |
+| Przyjechał/a na czas | *garaiz iritsi da* |
 | Został odwołany | *bertan behera geratu da* |
 | Jest strajk | *greba dago* |
 

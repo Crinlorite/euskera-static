@@ -141,4 +141,4 @@ De la peisaj la locuitorii săi: **animalele** — cele de casă, cele de la fer
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Pisica nu face nimic… și totuși, totul este al ei. 😄
 
-> **Notă:** animalele populează întreaga limbă bască: *Otsoa aipatu eta otsoa atari* (vorbești de lup și lupul la ușă), *azeria baino azkarragoa* (mai șiret decât o vulpe)… Și multe nume de familie: Otxoa (lup), Artzak (urși), Azeri… Animalele sunt aici de secole, inclusiv în nume.
+> **Notă:** animalele populează întreaga limbă bască: *Otsoa aipatu eta otsoa atarian* (vorbești de lup și lupul la ușă), *azeria baino azkarragoa* (mai șiret decât o vulpe)… Și multe nume de familie: Otxoa (lup), Artzak (urși), Azeri… Animalele sunt aici de secole, inclusiv în nume.

@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = شحال، "gela" = بيت، "ditu" = فيها/عندها (بزاف ديال الحوايج).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: الدار ديالي فيها الضو = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = فيه الضو (من "argi" = الضو + اللاحقة -tsu ديال الكثرة).'
+  prompt: "الدار ديالي فيها الضو = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = فيه الضو (من \"argi\" = الضو + اللاحقة -tsu ديال الكثرة). وحتى \"argia\" صالحة."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" كتعني...'
@@ -135,7 +134,7 @@ exercises:
 
 بني الفقرة ديالك وجاوب بهاد الترتيب:
 
-1. **Non bizi zara?** (فين ساكن؟) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (فين ساكن؟) → *X-(e)n bizi naiz* مع أسماء البلايص (*Bilbon*، *Gasteizen*) ولا *X-(e)an bizi naiz* مع الأسماء العادية (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (كيفاش دايرة؟) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (شحال من بيت؟) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (شنو كاين؟) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

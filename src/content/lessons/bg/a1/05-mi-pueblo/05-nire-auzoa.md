@@ -114,7 +114,7 @@ exercises:
 1. **Какво е** мястото (размер, характер): *Nire auzoa txikia eta polita da.*
 2. **Какво има** и какво няма: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Къде се намира** всяко важно нещо: *Liburutegia plazaren ondoan dago.*
-4. **Къде живееш ти** и с кого: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Къде живееш ти** и до кого: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Речник за описание
 
@@ -147,7 +147,7 @@ exercises:
 
 | Въпрос | Вид отговор |
 |---|---|
-| ***Non bizi zara?*** | Място + локатив: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Място + локатив: *X-(e)n bizi naiz* (топоними: *Bilbon*) или *X-(e)an bizi naiz* (нарицателни: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Прилагателни: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Съществуване: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Да/не: *Bai, badago / Ez, ez dago tabernarik.* |

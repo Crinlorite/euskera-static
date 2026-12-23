@@ -32,8 +32,8 @@ exercises:
   - id: ex-05-gze-fb1
     type: fill-in-blank
     prompt: 'He desayunado tostadas y café = Tostadak eta kafea ___ ___ (rellena: partizipio + auxiliar para "yo").'
-    answers: ['hartu ditut', 'jan ditut']
-    explanation: 'Para "tomar/comer varias cosas" se usa *ditut* (auxiliar plural de ukan): *hartu/jan ditut*.'
+    answers: ['hartu ditut', 'jan ditut', 'gosaldu ditut']
+    explanation: 'Para "tomar/comer varias cosas" se usa *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. También vale *gosaldu ditut*.'
   - id: ex-05-gze-fb2
     type: fill-in-blank
     prompt: 'He ido al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: partizipio + auxiliar).'
@@ -102,9 +102,9 @@ Sigue la misma plantilla pero con tu información real. Revisa estas dos cosas m
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* es intransitivo, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* es transitivo: sujeto con -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quieres pasado reciente, sin *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasado completo) | Con *atzo* y otros periodos ya cerrados se usa el pasado completo; el pasado reciente es para hoy. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasado completo) | Con *atzo* y otros periodos ya cerrados se usa en Hegoalde el pasado completo; el pasado reciente es para hoy. |
 
-> **Nota:** para acciones de ayer se usa el pasado completo (*joan nintzen*, *jan nuen*), que es propio del nivel A2. En A1 céntrate en contar lo de **hoy** con el pasado reciente; si alguna vez dices *atzo joan naiz* te van a entender, pero lo estándar es *atzo joan nintzen*.
+> **Nota:** para acciones de ayer se usa el pasado completo (*joan nintzen*, *jan nuen*), que es propio del nivel A2. En A1 céntrate en contar lo de **hoy** con el pasado reciente; si alguna vez dices *atzo joan naiz* te van a entender (en Iparralde se dice así), pero en Hegoalde lo normal es *atzo joan nintzen*.
 
 ## Combinándolo con habitual
 

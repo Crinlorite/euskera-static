@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = 間違い。なので *okerreko zenbakia* = 間違い電話です。「話し中」は *komunikatzen ari da* と言います。'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: メッセージを残してもいいですか？ = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = メッセージを残す。すでにご存知の可能形 *ahalera* の *dezaket* (〜できる) を使います。'
+  prompt: "メッセージを残してもいいですか？ = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = メッセージを残す。すでにご存知の可能形 *ahalera* の *dezaket* (〜できる) を使うとき、動詞は語幹になります：**utz** dezaket（*utzi dezaket* も認められます）。"
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: 後で電話します = geroago ___ dizut.
@@ -109,13 +108,13 @@ exercises:
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-見てみましょう。*esan behar diot* (彼/彼女に言わなければならない)、*esango diot* (彼/彼女に言うつもりだ)、*deituko didala* (私に電話してくれるように) — ユニット03で学んだNOR-NORI-NORKが電話の会話で大活躍です。「電話をかける」は *deitu* + NORIです。*deitu diot* (彼/彼女に電話した)、*deituko dizut* (君に電話するよ)。
+見てみましょう。*esan behar diot* (彼/彼女に言わなければならない)、*esango diot* (彼/彼女に言うつもりだ)、*deitzeko* (私に電話してくれるように：頼む伝言は *-t(z)eko*、知らせる伝言は *-la*。たとえば *bilera bihar dela*) — ユニット03で学んだNOR-NORI-NORKが電話の会話で大活躍です。「電話をかける」は *deitu* + NORIです。*deitu diot* (彼/彼女に電話した)、*deituko dizut* (君に電話するよ)。
 
 ## 技術的な問題（よくあるやつ）
 

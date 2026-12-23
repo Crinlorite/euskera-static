@@ -127,7 +127,7 @@ Delllos sentimientos fondos van con *izan*:
 
 > *Beldur naiz autoz joateko.* — Tengo mieu de dir en coche.
 
-## Sentimientos con *NOR-NORI*: *lotsa ematen dit*
+## Sentimientos con *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Una fórmula mui del eusquera: el sentimientu "te da":
 
@@ -239,7 +239,7 @@ Estes son construcciones qu'apaecen en cualquier exame A2:
 
 Cuando te pidan opinar n'A2, sigue esta plantía:
 
-> **1. Nire ustez** + tema + **-(e)la**.
+> **1. Nire ustez**, + opinión (fras normal). O bien: **Uste dut** + opinión + **-(e)la**.
 >
 > **2. Alde batetik**, + razón1 + **-lako**.
 >

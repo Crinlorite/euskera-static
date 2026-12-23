@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: 친구
-  - eu: bizilaguna
-    es: 이웃
-  - eu: ikaskidea
-    es: 학급 친구/학우
-  - eu: lankidea
-    es: 직장 동료
-  - eu: ezaguna
-    es: 아는 사람
-  - eu: koadrila
-    es: 친구 무리 / 그룹
+    - { eu: "laguna", es: "친구" }
+    - { eu: "bizilaguna", es: "이웃" }
+    - { eu: "ikaskidea", es: "학급 친구/학우" }
+    - { eu: "lankidea", es: "직장 동료" }
+    - { eu: "ezaguna", es: "아는 사람" }
+    - { eu: "kuadrilla", es: "친구 무리 / 그룹" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: 당신의 "bizilaguna"는 누구인가요?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan"(일) + "kide"(구성원/동료) = "직장 동료".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: 나의 친구 무리 = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila"는 스페인어 "cuadrilla"에서 온 차용어이며, 바스크 지방 사회생활의 중심입니다.'
+  prompt: "나의 친구 무리 = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\"는 스페인어 \"cuadrilla\"에서 온 차용어이며, 바스크 지방 사회생활의 중심입니다."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: 친구
-  - eu: lagun mina
-    es: 절친한 친구
-  - eu: bizilaguna
-    es: 이웃
-  - eu: auzokidea
-    es: 이웃 (동네의)
-  - eu: auzoa
-    es: 동네
-  - eu: ikaskidea
-    es: 학급 친구/학우
-  - eu: lankidea
-    es: 직장 동료
-  - eu: ezaguna
-    es: 아는 사람
-  - eu: ezezaguna
-    es: 모르는 사람
-  - eu: koadrila
-    es: 친구 무리
-  - eu: koadrilakide
-    es: 친구 무리의 멤버
-  - eu: bikotekidea
-    es: 커플 / 파트너
-  - eu: nire ondoko bizilaguna
-    es: 내 옆집 이웃
-  - eu: gazteen koadrila
-    es: 젊은이들의 친구 무리
+    - { eu: "laguna", es: "친구" }
+    - { eu: "lagun mina", es: "절친한 친구" }
+    - { eu: "bizilaguna", es: "이웃" }
+    - { eu: "auzokidea", es: "이웃 (동네의)" }
+    - { eu: "auzoa", es: "동네" }
+    - { eu: "ikaskidea", es: "학급 친구/학우" }
+    - { eu: "lankidea", es: "직장 동료" }
+    - { eu: "ezaguna", es: "아는 사람" }
+    - { eu: "ezezaguna", es: "모르는 사람" }
+    - { eu: "kuadrilla", es: "친구 무리" }
+    - { eu: "kuadrillakide", es: "친구 무리의 멤버" }
+    - { eu: "bikotekidea", es: "커플 / 파트너" }
+    - { eu: "nire ondoko bizilaguna", es: "내 옆집 이웃" }
+    - { eu: "gazteen kuadrilla", es: "젊은이들의 친구 무리" }
 ---
 
 이번 단원에서는 주변 사람들, 즉 **bizilagunak**(이웃), **lagunak**(친구), 직장 동료, 반 친구들에 대해 집중적으로 알아봅니다. 바스크어에는 이러한 관계 유형을 구별하는 정확한 단어들이 있으며, 많은 단어가 **`-kide`**("동료/구성원")라는 접미사를 공유합니다.
@@ -120,11 +99,11 @@ exercises:
 
 일상 대화에서는 섞어 쓰지만, 공식적인 상황(주민 회의, 현관 공지 등)에서는 보통 **bizilaguna**가 사용됩니다.
 
-## Koadrila — 단순한 친구 그룹 그 이상
+## Kuadrilla — 단순한 친구 그룹 그 이상
 
-**koadrila**는 바스크 지방의 매우 독특한 사회 제도로, 보통 청소년기에 형성되어 수십 년간 유지되는 폐쇄적인 친구 그룹입니다.
+**kuadrilla**는 바스크 지방의 매우 독특한 사회 제도로, 보통 청소년기에 형성되어 수십 년간 유지되는 폐쇄적인 친구 그룹입니다.
 
-- **Nire koadrilarekin afaltzera noa.** — 내 *koadrila*와 저녁 먹으러 가.
-- **Bera nire koadrilakidea da.** — 그는 내 *koadrila* 멤버야.
+- **Nire kuadrillarekin afaltzera noa.** — 내 *kuadrila*와 저녁 먹으러 가.
+- **Bera nire kuadrillakidea da.** — 그는 내 *kuadrila* 멤버야.
 
-> **문화 노트:** "친구"와 "koadrila"의 차이점은 *koadrila*는 **정기적으로**(매주) 만나고, 고유한 의식(일요일 식사, 마을 축제, 특정 술집 순회 등)이 있으며, 종종 대물림된다는 것입니다. 즉, 자녀들이 서로 알게 되어 부모 세대의 *koadrila*를 따라 자신들만의 *koadrila*를 형성합니다.
+> **문화 노트:** "친구"와 "kuadrilla"의 차이점은 *kuadrila*는 **정기적으로**(매주) 만나고, 고유한 의식(일요일 식사, 마을 축제, 특정 술집 순회 등)이 있으며, 종종 대물림된다는 것입니다. 즉, 자녀들이 서로 알게 되어 부모 세대의 *kuadrila*를 따라 자신들만의 *kuadrila*를 형성합니다.

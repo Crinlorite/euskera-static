@@ -128,7 +128,7 @@ exercises:
 | **elizaren atzean** | 在教堂后面 |
 | **parkearen ondoan** | 在公园旁边 |
 | **kutxaren barruan** | 在盒子里 |
-| **bi mendien artean** | 在两山之间 |
+| **bi mendien artean** | 在那两座山之间 |
 
 模式：参照物在前，位置在**后**。这与中文的顺序正好相反。
 
@@ -142,7 +142,7 @@ exercises:
 
 ## 地点副词：hemen / hor / han
 
-为了快速指明位置，有三个副词——注意，是**三个距离**，不像中文通常只区分“这里”和“那里”两个：
+为了快速指明位置，有三个副词——是**三个距离**：
 
 | Euskera | 中文 | 何时使用 |
 |---|---|---|

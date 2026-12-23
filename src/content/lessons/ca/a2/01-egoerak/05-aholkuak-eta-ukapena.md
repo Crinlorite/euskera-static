@@ -102,7 +102,7 @@ La forma més senzilla i la que més faràs servir:
 | No tinguis por | *Ez izan beldurrik* |
 | No corris | *Ez korrika egin* |
 
-> El partitiu *-rik* apareix amb freqüència: *ez edan alkohol**ik***, *ez izan beldur**rik***. Funciona com el català «no beguis gens d'alcohol». El vas veure de passada a l'A1 i a l'A2 ja convé reconèixer-lo.
+> El partitiu (*-ik* rere consonant, *-rik* rere vocal) apareix amb freqüència: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona com el català «no beguis gens d'alcohol». El vas veure de passada a l'A1 i a l'A2 ja convé reconèixer-lo.
 
 ## Imperatiu negatiu emfàtic: *ez ezazu*
 

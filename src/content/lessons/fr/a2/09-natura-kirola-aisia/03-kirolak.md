@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (pelote basque) se joue dans le *frontoia*. Les autres : natation, cyclisme et aviron.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Je m'entraîne deux fois par semaine = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = s''entraîner (aussi *entrenatu*). *Astean bitan* = deux fois par semaine.'
+  prompt: "Je m'entraîne deux fois par semaine = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = s'entraîner ; il va avec NOR : entrenatzen naiz. *Astean bitan* = deux fois par semaine."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Je sais assez bien nager = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = nager ; avec *jakin* : igeri dakit (je sais nager). Comme *hitz egiten dakit* — les compétences avec JAKIN.'
+  prompt: "Je sais assez bien nager = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = nager ; avec *jakin* : igeri dakit (je sais nager) ; aussi *igerian dakit*. Comme *hitz egiten dakit* — les compétences avec JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Deuxième arrêt de l'unité : **le sport** — celui qu'on pratique et celui qu
 |---|---|
 | *pilota* | la pelote basque, dans le *frontoia* |
 | *arrauna* | l'aviron — les *traineras* et le drapeau de La Concha |
-| *herri kirolak* | sport rural : *aizkora* (hache), *harri-jasotzea* (pierre), *soka-tira* |
+| *herri kirolak* | sport rural : *aizkora* (hache), *harri-jasotzea* (pierre), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Samedi, il y a un match de pelote au fronton du village.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — En septembre, nous regardons les régates : allons encourager la traînière du village !
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — En septembre, nous regardons les régates : allons encourager la traînière du village !
 
 ## Pratiquer : les verbes
 

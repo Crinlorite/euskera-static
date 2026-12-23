@@ -18,9 +18,9 @@ exercises:
   - id: ex-a2-ge5-mc2
     type: multiple-choice
     prompt: 'Quieres devolver algo y recuperar el dinero. Dices…'
-    options: ['Probatzera noa', 'Dirua itzuli nahi nuke', 'Beste kolore bat baduzue?', 'Poltsa bat nahi dut']
+    options: ['Probatzera noa', 'Dirua itzuliko didazue?', 'Beste kolore bat baduzue?', 'Poltsa bat nahi dut']
     answer: 1
-    explanation: '*Dirua itzuli* = devolver el dinero. *Itzuli* es el verbo estrella de la lección: devolver Y volver.'
+    explanation: '*Dirua itzuliko didazue?* = ¿me devolvéis el dinero? *Itzuli* es el verbo estrella de la lección: devolver Y volver. Ojo: *Dirua itzuli nahi nuke* sería "(yo) querría devolver el dinero".'
   - id: ex-a2-ge5-mc3
     type: multiple-choice
     prompt: 'Para cambiar o devolver algo, casi siempre te pedirán…'
@@ -30,8 +30,8 @@ exercises:
   - id: ex-a2-ge5-fb1
     type: fill-in-blank
     prompt: '¿Puedo probarme estos pantalones? = praka hauek ___ ditzaket?'
-    answers: [probatu]
-    explanation: '*Probatu* = probar(se). Con ahalera: probatu **ditzaket** (plural: las prendas "praka" van en plural, como en castellano).'
+    answers: [probatu, proba]
+    explanation: '*Probatu* = probar(se). Con ahalera: probatu **ditzaket** o, con la raíz, **proba ditzaket** (plural: las prendas "praka" van en plural, como en castellano).'
   - id: ex-a2-ge5-fb2
     type: fill-in-blank
     prompt: 'Me queda pequeño; quiero cambiarlo = txikia geratzen zait; ___ nahi dut.'
@@ -41,7 +41,7 @@ exercises:
     type: flashcards
     cards:
       - { eu: 'probatu', es: 'probar(se)' }
-      - { eu: 'probalekua', es: 'el probador' }
+      - { eu: 'probagela', es: 'el probador' }
       - { eu: 'neurria / talla', es: 'la talla' }
       - { eu: 'ondo geratzen zait', es: 'me queda bien' }
       - { eu: 'txikiegia', es: 'demasiado pequeño' }
@@ -72,7 +72,7 @@ Comprar ya sabías desde el A1. Esta lección es el **nivel 2 de tienda**: proba
 | Castellano | Euskera |
 |---|---|
 | ¿Me lo puedo probar? | *Probatu dezaket?* |
-| El probador | *probalekua* |
+| El probador | *probagela* |
 | La talla | *neurria / talla* |
 | ¿Qué talla usas? | *Zein neurri erabiltzen duzu?* |
 | Me queda bien / mal | *Ondo / gaizki geratzen zait* |
@@ -82,7 +82,7 @@ Comprar ya sabías desde el A1. Esta lección es el **nivel 2 de tienda**: proba
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -116,7 +116,7 @@ Fíjate en el NOR-NORI-NORK encadenado: *itzuliko didazue* (me lo devolveréis),
 
 ## Rebajas y precios (repaso con chispa)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — ¡Hay rebajas: todo al 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — ¡Hay rebajas: todo al 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Con el descuento, solo 19,95 €.
 >

@@ -99,7 +99,7 @@ exercises:
 |---|---|
 | *hitzordua* | موعد (اتفاق على ساعة مع شي واحد) |
 | *bilera* | اجتماع |
-| *errebisioa* | فحص (عند الطبيب، الأسنان) |
+| *osasun-azterketa* | فحص طبي |
 | *medikua* | الطبيب |
 | *dentista* | طبيب الأسنان |
 | *kontsulta* | استشارة / كشف |
@@ -110,7 +110,7 @@ exercises:
 
 - **Bilera dut.** — عندي اجتماع.
 - **Hitzordua dut medikuarekin.** — عندي موعد مع الطبيب.
-- **Errebisioa du semearekin.** — عندو فحص مع ولدو.
+- **Osasun-azterketa du semearekin.** — عندو فحص طبي مع ولدو.
 
 > إلا بغيتي تحدد الساعة، غير زيدها فاللول ولا فالتالي: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ exercises:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## تعطي الأعذار بـ `-elako`
+## تعطي الأعذار بـ `-(e)lako`
 
-ملي كترفض شي حاجة، الطبيعي تعطي السبب باللاحقة **-elako** (حيت):
+ملي كترفض شي حاجة، الطبيعي تعطي السبب باللاحقة **-(e)lako** (حيت)، اللي كتلصق بالفعل المصرف (*dut* → *dudalako*، *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — ما نقدرش، **حيت** خاصني نخدم.
+- *Ezin dut, lan egin behar duda**lako**.* — ما نقدرش، **حيت** خاصني نخدم.
 - *Ezin dut, gaixorik nago**elako**.* — ما نقدرش، **حيت** أنا مريض.
-- *Ezin dut, amarekin egon behar du**dalako**.* — ما نقدرش، **حيت** خاصني نكون مع مي.
+- *Ezin dut, amarekin egon behar duda**lako**.* — ما نقدرش، **حيت** خاصني نكون مع مي.
 
 > **ملاحظة ثقافية:** فالـ euskaltegi والبلايص الرسمية كيخليو *hitzordua* للمواعيد المحددة (الطبيب، الحجام). بين الصحاب الطبيعي تستعمل *geratu* + *-ekin*، بلا الكلمة *hitzordua* إلا إلا بغيتي توضح بلي الحاجة رسمية.

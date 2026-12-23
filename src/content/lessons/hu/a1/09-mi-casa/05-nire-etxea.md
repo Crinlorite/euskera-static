@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = mennyi/hány, "gela" = szoba, "ditu" = van neki (több dolog).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: A lakásom világos = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = világos (az "argi" = fény szóból + a bőséget jelölő -tsu toldalékkal).'
+  prompt: "A lakásom világos = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = világos (az \"argi\" = fény szóból + a bőséget jelölő -tsu toldalékkal). Az \"argia\" is jó."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: Az "Etxea hirugarren solairuan dago" jelentése...
@@ -135,7 +134,7 @@ Ez a lecke a 9. téma minden elemét összekapcsolja: a helyiségeket, a bútoro
 
 Állítsd össze a saját bekezdésedet, ebben a sorrendben válaszolva:
 
-1. **Non bizi zara?** (Hol élsz?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Hol élsz?) → *X-(e)n bizi naiz* helynevekkel (*Bilbon*, *Gasteizen*) vagy *X-(e)an bizi naiz* köznevekkel (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Milyen a lakás?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Hány szoba?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Mi van benne?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

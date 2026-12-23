@@ -36,47 +36,31 @@ exercises:
   explanation: '부정문 + 불특정 목적어에는 부분격 *-rik*을 사용합니다: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '''전부 얼마예요?'' = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena*는 ''전부''를 의미합니다.'
+  prompt: "'전부 얼마예요?' = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena*는 '전부'를 의미합니다."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: '물건이 있는지 물어볼 때: ''우유 있나요?'' = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: 불특정 목적어의 존재 여부를 묻는 질문 = 부분격 **-rik** (esne**rik**).
+  prompt: "물건이 있는지 물어볼 때: '우유 있나요?' = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "불특정 목적어의 존재 여부를 묻는 질문 = 부분격 **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: 쇼핑 목록
-  - eu: Zer behar dugu?
-    es: 뭐가 필요하지?
-  - eu: Ez dago ogirik
-    es: 빵이 없어
-  - eu: Esnerik ba(d)aukazue?
-    es: 우유 있어요?
-  - eu: Bai, badago
-    es: 네, 있어요
-  - eu: Ez, ez dago
-    es: 아니요, 없어요
-  - eu: Erosketak egitera noa
-    es: 장 보러 갈 거야
-  - eu: barazkiak
-    es: 채소
-  - eu: frutak
-    es: 과일
-  - eu: haragia
-    es: 고기
-  - eu: arraina
-    es: 생선
-  - eu: esnea
-    es: 우유
-  - eu: ogia
-    es: 빵
-  - eu: arrautzak
-    es: 달걀
+    - { eu: "erosketa-zerrenda", es: "쇼핑 목록" }
+    - { eu: "Zer behar dugu?", es: "뭐가 필요하지?" }
+    - { eu: "Ez dago ogirik", es: "빵이 없어" }
+    - { eu: "Esnerik badaukazue?", es: "우유 있어요?" }
+    - { eu: "Bai, badago", es: "네, 있어요" }
+    - { eu: "Ez, ez dago", es: "아니요, 없어요" }
+    - { eu: "Erosketak egitera noa", es: "장 보러 갈 거야" }
+    - { eu: "barazkiak", es: "채소" }
+    - { eu: "frutak", es: "과일" }
+    - { eu: "haragia", es: "고기" }
+    - { eu: "arraina", es: "생선" }
+    - { eu: "esnea", es: "우유" }
+    - { eu: "ogia", es: "빵" }
+    - { eu: "arrautzak", es: "달걀" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ exercises:
 
 - *Ogi**rik** baduzu?* — 빵 있어요?
 - *Sagar**rik** ba al duzue?* — 사과 있나요?
-- *Esne**rik** behar dugu.* — 우리는 우유가 필요해요.
+- *Esne**rik** behar al dugu?* — 우리는 우유가 필요한가요?
 
 그리고 없다고 말할 때는:
 
 - *Ez dago ogi**rik**.* — 빵이 없어요.
 - *Ez daukat sagar**rik**.* — 저는 사과가 없어요.
 
-> 부분격 `-rik`은 항상 정해지지 않은 수량이나 부정문에서 사용됩니다. 이때 명사는 관사 없이 사용됩니다 (*ogi**rik***, *ogiarik* 아님).
+> 부분격 `-rik`은 질문과 부정의 불특정한 것에 쓰입니다. 긍정하면 관사로 돌아갑니다(*Esnea behar dugu* — "우유가 필요해요"). 이때 명사는 관사 없이 사용됩니다 (*ogi**rik***, *ogiarik* 아님).
 
 ## 가게별로 살 물건 나누기
 

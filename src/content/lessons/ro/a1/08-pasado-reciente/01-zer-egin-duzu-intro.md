@@ -130,7 +130,7 @@ Fii atent la cele două forme: **lan egin dut** (cu *dut* pentru că „a munci�
 
 ## Mini-conversație
 
-> *— Kaixo Maialen! Zer moduz?*
+> *— Kaixo, Maialen! Zer moduz?*
 >
 > *— Ondo. Eta zu? **Zer egin duzu gaur?***
 >

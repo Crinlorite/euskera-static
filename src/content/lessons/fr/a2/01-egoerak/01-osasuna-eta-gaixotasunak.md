@@ -101,7 +101,7 @@ Le niveau A2 te permet de parler de comment tu te sens physiquement : quand tu e
 
 ## Comment dire "je suis malade"
 
-En basque, tu as deux formes fréquentes :
+En basque, tu as plusieurs formes fréquentes :
 
 - **Gaixorik nago.** — Je suis malade. (état ponctuel, avec *egon*)
 - **Ez nago ondo.** — Je ne vais pas bien.
@@ -149,7 +149,7 @@ Une autre forme très fréquente, surtout quand quelque chose te fait mal "maint
 | Qu'est-ce qui t'arrive ? / Qu'est-ce que tu as ? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Depuis quand ? | *Noiztik?* |
 | Ça te fait mal ? | *Min ematen dizu?* |
-| Prends un comprimé toutes les huit heures | *Hartu pilula bat zortzi orduro* |
+| Prends un comprimé toutes les huit heures | *Hartu pilula bat zortzi orduan behin* |
 | Repose-toi | *Hartu atseden* |
 | Reviens dans une semaine | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Une autre forme très fréquente, surtout quand quelque chose te fait mal "maint
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Note culturelle :** au Pays Basque, le *"botikaria"* (pharmacien/ne) reste, dans de nombreux petits villages, le premier interlocuteur pour les problèmes bénins : rhumes, piqûres, vertiges. La pharmacie sert de filtre avant de consulter le médecin traitant.

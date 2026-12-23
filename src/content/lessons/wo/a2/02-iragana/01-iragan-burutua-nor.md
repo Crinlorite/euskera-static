@@ -93,7 +93,7 @@ exercises:
 
 Xam nga **pase bu jege** (*joan naiz*, *jan dut*) ci A1. Ci A2 dangay jël jéego bu am solo: **pase bu jeex** (*iragan burutua*). Mooy jëf yu jeex, yu sori ci jamono, yu nga nettali: nekk, nekk fi, def, wax.
 
-Njàng bii njëkk dafay jëm ci jëf (verbe) yu NOR: **izan** ak **egon** ci pase.
+Njàng bii njëkk dafay jëm ci jëf (verbe) yu NOR: **izan** ak **egon** ci pase. Moytul: *nintzen, zinen, zen…* mooy itam jëf ju taxaw bi ñuy def pase bu jeex ci jëf yu NOR: **partisip + nintzen** (*joan nintzen* = dem naa, *etorri zen* = ñëw na, *egon ginen* = toogoon nanu).
 
 ## Pase bu *izan* (nekk: kan la)
 
@@ -106,7 +106,7 @@ Njàng bii njëkk dafay jëm ci jëf (verbe) yu NOR: **izan** ak **egon** ci pas
 | zuek | **zineten** | nekkoon ngeen |
 | haiek | **ziren** | nekkoon nañu |
 
-> Xel: **n** bu muj gi feeñ na ci bépp melokaan (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Mooy màndarga bu pase ci euskera.
+> Xel: **n** bu muj gi feeñ na ci bépp melokaan (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Mooy màndarga bu pase ci euskera.
 
 ## Pase bu *egon* (nekk: fu walla taxawaay) — bu dajee (synthétique)
 
@@ -121,7 +121,7 @@ Njàng bii njëkk dafay jëm ci jëf (verbe) yu NOR: **izan** ak **egon** ci pas
 | zuek | **zeundeten** | fi nekkoon ngeen |
 | haiek | **zeuden** | fi nekkoon nañu |
 
-> Ci wax bu bés bi itam baax na **egon nintzen / egon zen** etc., ak jëf ju taxaw (auxiliaire). Melokaan yu dajee gëna yaru lañu walla bu téere, waaye dinga leen dégg lu bare.
+> Moytul: *nengoen* mooy "fi nekkoon naa" (naka la nekkoon walla fan la nekkoon ci waxtu woowu). Ngir "toog naa" (jëf bu jeex) dees na jëfandikoo partisip + jëf ju taxaw: **egon nintzen / egon zen**, etc. Seetal: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (démb ci kër laa nekkoon, te telefon bi woo) / *Atzo egun osoan etxean **egon nintzen*** (démb bés bépp ci kër laa toogoon).
 
 ## Wuute: *izan* ci pase ak *egon* ci pase
 
@@ -171,6 +171,6 @@ Ni ci prezan: **ez** balaa jëf bi.
 
 ## Mbind bu gàtt
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Kàddu:** ci mbind mii *zen* (nekkoon na, kan la), *zegoen* (nekkoon na, fu) ak yeneen melokaan yu nuy gis ci njàng yu ci topp dañu fay bokk. Loolu mooy xol bu unites 2: boole melokaan yu pase ngir nettali.

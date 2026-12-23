@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (ler) + "dut" (eu + objeto) = "li". Sem o -tzen, marca o passado recente.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Como você diria "Mikel tomou café da manhã em casa"?
+  prompt: "Como você diria \"Mikel tomou café da manhã em casa\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* é transitivo (tem um objeto implícito: o café da manhã). O sujeito vai com NORK (-k): *Mikelek*; o auxiliar é *du*.'
+  explanation: "Em Hegoalde, *gosaldu* é transitivo (tem um objeto implícito: o café da manhã). O sujeito vai com NORK (-k): *Mikelek*; o auxiliar é *du*. Em Iparralde vai com *da* e sem -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Compramos pão = Ogia erosi ___.

@@ -49,10 +49,9 @@ exercises:
   explanation: 'The forecast uses *egin* in the future tense: euria/elurra **egingo du**. Note: the weather "makes" rain in Basque.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: It's very cold = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Phenomena with *egin* in the habitual present: hotz/bero handia **egiten du** (it''s very cold/hot).'
+  prompt: "It's very cold = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Phenomena with *egin* in the habitual present: hotz/bero handia **egiten du** (it's very cold/hot). For \"right now\", *ari* also works: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Other phrases with their own verb:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

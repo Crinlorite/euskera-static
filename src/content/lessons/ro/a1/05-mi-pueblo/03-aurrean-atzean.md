@@ -128,7 +128,7 @@ Formula de bază este **(referință)-(r)en + poziție**. Referința preia genit
 | **elizaren atzean** | în spatele bisericii |
 | **parkearen ondoan** | alături de parc |
 | **kutxaren barruan** | înăuntrul cutiei |
-| **bi mendien artean** | între doi munți |
+| **bi mendien artean** | între cei doi munți |
 
 Model: referința este prima, **apoi** poziția. Este exact invers față de română.
 
@@ -142,7 +142,7 @@ Model: referința este prima, **apoi** poziția. Este exact invers față de rom
 
 ## Adverbe de loc: hemen / hor / han
 
-Pentru a indica rapid, există trei adverbe — și, atenție, sunt **trei distanțe**, nu două ca în română:
+Pentru a indica rapid, există trei adverbe — sunt **trei distanțe**:
 
 | Euskera | Română | Când |
 |---|---|---|

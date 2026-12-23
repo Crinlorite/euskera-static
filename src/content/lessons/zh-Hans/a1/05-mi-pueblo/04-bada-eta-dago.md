@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = “没有 X”。部分格 -rik 用于否定句中的不确定名词。'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: 是的，有 = Bai, ___。
-  answers:
-  - badago
-  explanation: '"Badago" 是 "bai dago" 的合并形式：是对于 “ba al dago…?” 的典型肯定回答。'
+  prompt: "是的，有 = Bai, ___。"
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" 是 \"bai dago\" 的合并形式：是对于 “ba al dago…?” 的典型肯定回答。也可以用 \"badaude\"（如果有多个）和 \"bada\"。"
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 否定句：这里没有面包店 = Hemen ez dago okindegi___。
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: '"dago" 和 "badago" 的关键区别是：'
+  prompt: "\"dago\" 和 \"badago\" 的关键区别是："
   options:
-  - dago = 在；badago = 在吗？或是的，在
-  - 没有区别
-  - dago 是现在时，badago 是过去时
-  - badago 只用于复数
+    - "dago = 在；badago = 在吗？或是的，在"
+    - "没有区别"
+    - "dago 是现在时，badago 是过去时"
+    - "badago 只用于复数"
   answer: 0
-  explanation: '"Dago" 是中性形式，意为“在”。"Bada(go)" 增加了存在/有的意味；通常用于疑问句（Ba al dago?）和肯定回答（Bai, badago）。'
+  explanation: "\"Dago\" 是中性形式，意为“在”。“Ba-” 是贴在动词上的一个“是”；因此它出现在是非问句（Ba al dago?）和肯定回答（Bai, badago）中，在说某物是否存在时非常常见。"
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: 酒吧在哪里？
 ---
 
-这里有两个不同的概念：**存在**（“街区里有药店吗？”）和**位于**（“药店在马约尔街上”）。巴斯克语非常清楚地区分了这两者，这一点需要尽快掌握。
+这里有两个不同的概念：**存在**（“街区里有药店吗？”）和**位于**（“药店在马约尔街上”）。巴斯克语对两者都用同一个动词 *egon*，但通过句子的形式非常清楚地加以区分，这一点需要尽快掌握。
 
 ## 存在 vs. 位于
 
 | 概念 | 巴斯克语模式 | 例子 |
 |---|---|---|
-| **存在**（“有”） | **bada(go)** + 名词（部分格） | *Auzoan **badago** tabernarik?* — 街区里有酒吧吗？ |
+| **存在**（“有”） | **bada(go)** + 名词（提问时用部分格；肯定时用 *bat* 或数字） | *Auzoan **badago** tabernarik?* — 街区里有酒吧吗？ |
 | **位于** | 具体名词 + 地点 + **dago** | *Taberna kalean **dago***. — 酒吧在街上。 |
 
 当你询问某物是否**存在**时（不是问它在哪里，而是问有没有），请使用 **bada(go)** 的模式。
@@ -166,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **记忆技巧：**表示*存在*时，可以想成是 “**ba**”（=“有”）+ dago/daude。表示*位于*时，就只用普通的 *dago*/*daude*。而当你以不确定的方式提及或询问某物时，几乎总会用到 `-rik`。
+> **记忆技巧：**表示*存在*时，可以想成是 “**ba**”（贴在动词上的一个“是”：*badago* = “确实有”）+ dago/daude。表示*位于*时，就只用普通的 *dago*/*daude*。而 `-rik` 出现在提问和否定中，动词始终用单数（*Ba al dago tabernarik?*、*Ez dago tabernarik*）；肯定时用 *bat* 或数字（*taberna bat badago*）。

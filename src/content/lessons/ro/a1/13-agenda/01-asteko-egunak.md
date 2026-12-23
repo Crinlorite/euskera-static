@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — weekend, literal "sfârșitul săptămânii".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Merg la sală luni" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* se adaugă la zile pentru a răspunde la întrebarea "când?". *Astelehenean* — "luni".'
+  prompt: "\"Merg la polideportiv luni\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* se adaugă la zile pentru a răspunde la întrebarea \"când?\". *Astelehenean* — \"luni\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"În fiecare luni" = ___'
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | sâmbătă | larun + bata |
 | *igandea* | duminică | zi de sărbătoare istorică |
 
-> **Indiciu mnemonic:** cuvântul **aste** (săptămână) apare la începutul zilelor lucrătoare. *Astelehen-, astear-, asteazken-* aproape că numără cu voce tare începutul, mijlocul și sfârșitul săptămânii.
+> **Indiciu mnemonic:** cuvântul **aste** (săptămână) apare la începutul zilelor lucrătoare. *Astelehen-, astearte-, asteazken-* aproape că numără cu voce tare începutul, mijlocul și sfârșitul săptămânii.
 
 ## Cum se spune "luni" — sufixul `-(e)an`
 
@@ -117,7 +115,7 @@ Pentru a data un eveniment, se adaugă `-(e)an` la zi:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Pentru frecvență regulată:
 - *larunbatero* — în fiecare sâmbătă
 - *egunero* — în fiecare zi
 - *astero* — în fiecare săptămână
-- *astebururo* — în fiecare weekend
+- *asteburuero* — în fiecare weekend
 
 ## Zi + activitate: exemple
 
 | Bască | Română |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Luni merg la sală. |
+| *Astelehenean kiroldegira noa.* | Luni merg la polideportiv. |
 | *Asteartean euskara klasea dut.* | Marți am curs de limba bască. |
 | *Ostiralean parranda egiten dugu.* | Vineri ieșim în oraș. |
 | *Larunbatean familiaren etxera joango naiz.* | Sâmbătă voi merge acasă la familie. |

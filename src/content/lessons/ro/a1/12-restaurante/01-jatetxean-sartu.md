@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Cum ceri o masă pentru două persoane?
+  prompt: "Cum ceri o masă pentru două persoane?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "o masă pentru două persoane". *-entzat* indică destinatarul la plural.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"o masă pentru două persoane\". *-entzat* înseamnă „pentru”; cu un număr în față, numele merge fără articol (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" înseamnă…'

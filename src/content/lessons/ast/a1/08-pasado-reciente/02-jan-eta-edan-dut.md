@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (lleer) + "dut" (yo + oxetu) = "lleí". Ensin el -tzen marca pasáu recién.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: ¿Cómo diríes "Mikel almorzó en casa"?
+  prompt: "¿Cómo diríes \"Mikel almorzó en casa\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* ye transitivu (lleva oxetu implícitu: l''almuerzu). El suxetu va con NORK (-k): *Mikelek*; l''auxiliar ye *du*.'
+  explanation: "En Hegoalde *gosaldu* ye transitivu (lleva oxetu implícitu: l'almuerzu). El suxetu va con NORK (-k): *Mikelek*; l'auxiliar ye *du*. N'Iparralde va con *da* y ensin -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Mercamos pan = Ogia erosi ___.

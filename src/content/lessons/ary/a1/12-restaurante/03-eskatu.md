@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (باش نبداو) + *entsalada hartuko dut* (غادي ناخد شلادة). تركيبة معروفة.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"بالنسبة ليا، الحوت" كاتقال…'
+  prompt: "\"بالنسبة ليا، الحوت\" كاتقال…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "ليا / بالنسبة ليا" (اللي موجه ليه الشي). هادي هي الطريقة الطبيعية ملي كاتطلبو فطبلة وحدة.'
+  explanation: "*Niretzat* — \"ليا / بالنسبة ليا\" (اللي موجه ليه الشي). هادي هي الطريقة الطبيعية ملي كاتطلبو فطبلة وحدة."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: باش تسول اللي معاك "ونتا؟" = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: شنو بغيتي؟
-  - eu: Zer hartuko duzu?
-    es: شنو غادي تاخد؟
-  - eu: Hartuko dut...
-    es: غادي ناخد...
-  - eu: Niretzat...
-    es: بالنسبة ليا...
-  - eu: Eta zuretzat?
-    es: ونتا؟
-  - eu: Hasteko...
-    es: باش نبداو...
-  - eu: Bigarrenerako...
-    es: فالثاني...
-  - eu: Postrerako...
-    es: فالديسير...
-  - eu: Edateko, ardo gorria
-    es: للشرب، شراب حمر
-  - eu: Nahiago dut...
-    es: كانفضل...
-  - eu: Ez dut nahi
-    es: ما بغيتش
-  - eu: Ez zait gustatzen
-    es: ما كايعجبنيش
+    - { eu: "Zer nahi duzu?", es: "شنو بغيتي؟" }
+    - { eu: "Zer hartuko duzu?", es: "شنو غادي تاخد؟" }
+    - { eu: "Hartuko dut...", es: "غادي ناخد..." }
+    - { eu: "Niretzat...", es: "بالنسبة ليا..." }
+    - { eu: "Eta zuretzat?", es: "ونتا؟" }
+    - { eu: "Hasteko...", es: "باش نبداو..." }
+    - { eu: "Bigarrenerako...", es: "فالثاني..." }
+    - { eu: "Postrerako...", es: "فالديسير..." }
+    - { eu: "Edateko, ardo beltza", es: "للشرب، شراب حمر" }
+    - { eu: "Nahiago dut...", es: "كانفضل..." }
+    - { eu: "Ez dut nahi", es: "ما بغيتش" }
+    - { eu: "Ez zait gustatzen", es: "ما كايعجبنيش" }
 ---
 
 هاد الدرس كايجمع الجمل باش تطلب فالطبلة: ترتب lehen/bigarren/postrea، تقول "بالنسبة ليا" وتبين شنو كاتفضل.
@@ -131,10 +119,10 @@ exercises:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **ملاحظة ثقافية:** فالريسطورات الصغار كايوقع بزاف أن واحد يطلب على المجموعة كاملة (*Niretzat legatza eta beretzat haragia* — ليا الميرلا وليه/ليها اللحم). داكشي علاش *niretzat / zuretzat / beretzat* كلمات نافعين بزاف من النهار الأول.

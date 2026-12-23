@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: Kafe
-  - eu: kafe hutsa
-    es: Kafe rekk
-  - eu: kafesnea
-    es: Kafe ak meew
-  - eu: kafe ebakia
-    es: Kafe bu dog
-  - eu: kafe deskafeinatua
-    es: Kafe bu amul kafeyin
-  - eu: infusioa
-    es: Infusiyoŋ
-  - eu: tea
-    es: Te
-  - eu: ura
-    es: Ndox
-  - eu: esnea
-    es: Meew
-  - eu: zumoa
-    es: Ndoxu meeñ
-  - eu: ardo gorria
-    es: Sàngara su xonq
-  - eu: ardo zuria
-    es: Sàngara su weex
-  - eu: garagardoa
-    es: Biyeer
-  - eu: zuritoa
-    es: Biyeer bu tuuti
-  - eu: sagardoa
-    es: Sàngara su pom
-  - eu: ogia
-    es: Mburu
-  - eu: gazta
-    es: Fromaas
-  - eu: urdaiazpikoa
-    es: Jambóŋ
-  - eu: tortilla
-    es: Tortilla
+    - { eu: "kafea", es: "Kafe" }
+    - { eu: "kafe hutsa", es: "Kafe rekk" }
+    - { eu: "kafesnea", es: "Kafe ak meew" }
+    - { eu: "kafe ebakia", es: "Kafe bu dog" }
+    - { eu: "kafe deskafeinatua", es: "Kafe bu amul kafeyin" }
+    - { eu: "infusioa", es: "Infusiyoŋ" }
+    - { eu: "tea", es: "Te" }
+    - { eu: "ura", es: "Ndox" }
+    - { eu: "esnea", es: "Meew" }
+    - { eu: "zukua", es: "Ndoxu meeñ" }
+    - { eu: "ardo beltza", es: "Sàngara su xonq" }
+    - { eu: "ardo zuria", es: "Sàngara su weex" }
+    - { eu: "garagardoa", es: "Biyeer" }
+    - { eu: "zuritoa", es: "biyeer bu tuuti (xaaj biyeer)" }
+    - { eu: "sagardoa", es: "Sàngara su pom" }
+    - { eu: "ogia", es: "Mburu" }
+    - { eu: "gazta", es: "Fromaas" }
+    - { eu: "urdaiazpikoa", es: "Jambóŋ" }
+    - { eu: "tortilla", es: "Tortilla" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: Kafe
-  - eu: kafesnea
-    es: Kafe ak meew
-  - eu: ura
-    es: Ndox
-  - eu: ardo gorria
-    es: Sàngara su xonq
-  - eu: garagardoa
-    es: Biyeer
-  - eu: sagardoa
-    es: Sàngara su pom
-  - eu: zumoa
-    es: Ndoxu meeñ
-  - eu: tea
-    es: Te
+    - { eu: "kafea", es: "Kafe" }
+    - { eu: "kafesnea", es: "Kafe ak meew" }
+    - { eu: "ura", es: "Ndox" }
+    - { eu: "ardo beltza", es: "Sàngara su xonq" }
+    - { eu: "garagardoa", es: "Biyeer" }
+    - { eu: "sagardoa", es: "Sàngara su pom" }
+    - { eu: "zukua", es: "Ndoxu meeñ" }
+    - { eu: "tea", es: "Te" }
 ---
 
 Benn cër bu mag ci dundu mbooloo ci Euskal Herria ci **bar** bi la. Boo xamee naan yi ak ñam yu njëkk ci euskera, bunt yi ubbiku nañu ci saa: mbooloom xarit, yëg dëkk bu bees, *poteo*. Tambali ci kos bi.
@@ -129,13 +102,13 @@ Kafe mooy loo gëna laaj. Am na ay mel:
 | Euskera | Wolof |
 |---|---|
 | *ura* | ndox |
-| *zumoa* | ndoxu meeñ |
+| *zukua* | ndoxu meeñ |
 | *esnea* | meew |
 | *ardoa* | sàngara |
-| *ardo gorria* | sàngara su xonq |
+| *ardo beltza* | sàngara su xonq |
 | *ardo zuria* | sàngara su weex |
 | *garagardoa* | biyeer |
-| *zuritoa* | biyeer bu tuuti (bu njëkk) |
+| *zuritoa* | zurito (xaaj biyeer: biyeer bu tuuti bi ñu miin) |
 | *sagardoa* | sàngara su pom |
 | *txakolina* | txakoli (sàngara su weex su Bask) |
 | *patxarana* | patxaran |

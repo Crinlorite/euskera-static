@@ -101,7 +101,7 @@ A2 öffnet dir die Tür, um darüber zu sprechen, wie du dich körperlich fühls
 
 ## Wie man sagt „Ich bin krank“
 
-Im Baskischen gibt es zwei gebräuchliche Formen:
+Im Baskischen gibt es mehrere gebräuchliche Formen:
 
 - **Gaixorik nago.** — Ich bin krank. (punktueller Zustand, mit *egon*)
 - **Ez nago ondo.** — Mir geht es nicht gut.
@@ -149,7 +149,7 @@ Eine andere sehr gebräuchliche Form, besonders wenn etwas „genau jetzt“ weh
 | Was fehlt dir? / Was hast du? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Seit wann? | *Noiztik?* |
 | Tut es weh? | *Min ematen dizu?* |
-| Nimm alle acht Stunden eine Tablette | *Hartu pilula bat zortzi orduro* |
+| Nimm alle acht Stunden eine Tablette | *Hartu pilula bat zortzi orduan behin* |
 | Ruh dich aus | *Hartu atseden* |
 | Komm in einer Woche wieder | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Eine andere sehr gebräuchliche Form, besonders wenn etwas „genau jetzt“ weh
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Kultureller Hinweis:** Im Baskenland ist der *"botikaria"* (Apotheker/in) in vielen kleinen Dörfern immer noch die erste Anlaufstelle für leichte Beschwerden wie Erkältungen, Stiche oder Schwindel. Die Apotheke fungiert als Filter vor dem Hausarzt.

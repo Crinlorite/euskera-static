@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: لتقديم جارة كبيرة في السن تعيش بمفردها، ما هو الترتيب الأكثر طبيعية؟
+  prompt: "لتقديم جارة كبيرة في السن تعيش بمفردها، ما هو الترتيب الأكثر طبيعية؟"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: أولاً تقدم (Hau X da)، ثم تضيف بيانات (Bera Y da)، وأخيراً تحكي ماذا تفعل (Bera Z egiten du).
+  explanation: "أولاً تقدم (Hau X da)، ثم تضيف بيانات (Bera Y da)، وأخيراً تحكي ماذا تفعل (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" تعني...'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = متقاعد يبلغ من العمر 75 عامًا. الهيكل: "X-eko Y" يشير إلى العمر/صفة + اسم.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: جيراني لطفاء = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" أو "jatorrak" هما الصفتان الأكثر استخدامًا لـ "لطفاء/ودودين" في صيغة الجمع.'
+  prompt: "جيراني لطفاء = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" أو \"jatorrak\" هما الصفتان الأكثر استخدامًا لـ \"لطفاء/ودودين\" في صيغة الجمع. وتصلح أيضًا \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

@@ -116,7 +116,7 @@ Para dicir **onde está** algo, engade o sufixo **`-(e)an`** ao lugar:
 | Final do lugar | Patrón | Exemplo |
 |---|---|---|
 | -a (orgánica, como *Donostia*) | + n | Donostia → **Donostian** |
-| Vogal sen -a final (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vogal sen -a final (*mendi*, *kale-*, *Bilbo*) | + an (nomes comúns) / + n (nomes propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consoante (*Madril*, *lur*) | + en (nomes propios) / + ean (nomes comúns) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Aviso para palabras como *kale* (rúa): cando levan o artigo *kalea* ("a rúa"), quítase o `-a` do artigo antes de engadir o sufixo: *kalea* → *kale-an* = **kalean** ("na rúa").

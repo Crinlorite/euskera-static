@@ -128,7 +128,7 @@ exercises:
 | **elizaren atzean** | 교회 뒤에 |
 | **parkearen ondoan** | 공원 옆에 |
 | **kutxaren barruan** | 상자 안에 |
-| **bi mendien artean** | 두 산 사이에 |
+| **bi mendien artean** | 그 두 산 사이에 |
 
 패턴: 기준이 먼저 오고, **그 다음** 위치가 옵니다. 한국어의 "집 앞"과 같은 어순입니다.
 

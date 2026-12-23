@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (للبداية) + *entsalada hartuko dut* (سآخذ سلطة). بنية نموذجية.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: «بالنسبة لي، السمك» تُقال…
+  prompt: "«بالنسبة لي، السمك» تُقال…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — «بالنسبة لي». إنها الصيغة الطبيعية عند الطلب على طاولة مشتركة.'
+  explanation: "*Niretzat* — «بالنسبة لي». إنها الصيغة الطبيعية عند الطلب على طاولة مشتركة."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: لتسأل «وبالنسبة لك؟» لمرافقك = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: ماذا تريد؟
-  - eu: Zer hartuko duzu?
-    es: ماذا ستطلب؟
-  - eu: Hartuko dut...
-    es: سآخذ...
-  - eu: Niretzat...
-    es: بالنسبة لي...
-  - eu: Eta zuretzat?
-    es: وبالنسبة لك؟
-  - eu: Hasteko...
-    es: للبداية...
-  - eu: Bigarrenerako...
-    es: للطبق الثاني...
-  - eu: Postrerako...
-    es: للتحلية...
-  - eu: Edateko, ardo gorria
-    es: للشرب، نبيذ أحمر
-  - eu: Nahiago dut...
-    es: أفضّل...
-  - eu: Ez dut nahi
-    es: لا أريد
-  - eu: Ez zait gustatzen
-    es: لا يعجبني
+    - { eu: "Zer nahi duzu?", es: "ماذا تريد؟" }
+    - { eu: "Zer hartuko duzu?", es: "ماذا ستطلب؟" }
+    - { eu: "Hartuko dut...", es: "سآخذ..." }
+    - { eu: "Niretzat...", es: "بالنسبة لي..." }
+    - { eu: "Eta zuretzat?", es: "وبالنسبة لك؟" }
+    - { eu: "Hasteko...", es: "للبداية..." }
+    - { eu: "Bigarrenerako...", es: "للطبق الثاني..." }
+    - { eu: "Postrerako...", es: "للتحلية..." }
+    - { eu: "Edateko, ardo beltza", es: "للشرب، نبيذ أحمر" }
+    - { eu: "Nahiago dut...", es: "أفضّل..." }
+    - { eu: "Ez dut nahi", es: "لا أريد" }
+    - { eu: "Ez zait gustatzen", es: "لا يعجبني" }
 ---
 
 يجمع هذا الدرس صيغ طلب الطعام في المطعم: تنظيم الطلب إلى مقبلات (*lehen*) وطبق رئيسي (*bigarren*) وتحلية (*postrea*)، وقول «بالنسبة لي»، والتعبير عن التفضيلات.
@@ -131,10 +119,10 @@ exercises:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **ملاحظة ثقافية:** في المطاعم الصغيرة من الشائع جداً أن يطلب أحد الجالسين لكامل المجموعة (*Niretzat legatza eta beretzat haragia* — بالنسبة لي سمك النازلي وبالنسبة له/لها لحم). لذلك فإنّ *niretzat / zuretzat / beretzat* كلمات مفيدة جداً منذ اليوم الأول.

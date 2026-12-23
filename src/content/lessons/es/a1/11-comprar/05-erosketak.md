@@ -24,11 +24,11 @@ exercises:
   - id: ex-eros-fb1
     type: fill-in-blank
     prompt: '"¿Cuánto es todo?" = Zenbat da ___?'
-    answers: [dena]
+    answers: [dena, denera]
     explanation: '*Dena* significa "todo".'
   - id: ex-eros-fb2
     type: fill-in-blank
-    prompt: 'Para preguntar si tienen un producto: "¿Tienen leche?" = Esne___ ba(d)aukazue?'
+    prompt: 'Para preguntar si tienen un producto: "¿Tienen leche?" = Esne___ badaukazue?'
     answers: [rik]
     explanation: 'Pregunta de existencia con objeto indefinido = partitivo **-rik** (esne**rik**).'
   - id: ex-eros-fc
@@ -37,7 +37,7 @@ exercises:
       - { eu: erosketa-zerrenda, es: lista de la compra }
       - { eu: 'Zer behar dugu?', es: '¿Qué necesitamos?' }
       - { eu: 'Ez dago ogirik', es: No hay pan }
-      - { eu: 'Esnerik ba(d)aukazue?', es: '¿Tenéis leche?' }
+      - { eu: 'Esnerik badaukazue?', es: '¿Tenéis leche?' }
       - { eu: 'Bai, badago', es: 'Sí, hay' }
       - { eu: 'Ez, ez dago', es: 'No, no hay' }
       - { eu: 'Erosketak egitera noa', es: Voy a hacer la compra }
@@ -80,14 +80,14 @@ Para preguntar si una tienda tiene un producto, usa el **partitivo `-rik`**:
 
 - *Ogi**rik** baduzu?* — ¿Tienes pan?
 - *Sagar**rik** ba al duzue?* — ¿Tenéis manzanas?
-- *Esne**rik** behar dugu.* — Necesitamos leche.
+- *Esne**rik** behar al dugu?* — ¿Necesitamos leche?
 
 Y para decir que NO hay:
 
 - *Ez dago ogi**rik**.* — No hay pan.
 - *Ez daukat sagar**rik**.* — No tengo manzanas.
 
-> El partitivo `-rik` se usa siempre con cantidades indefinidas y en negación. La forma del producto va sin artículo (*ogi**rik***, no *ogiarik*).
+> El partitivo `-rik` se usa con cosas indefinidas en preguntas y en negaciones; al afirmar se vuelve al artículo (*Esnea behar dugu* — "necesitamos leche"). La forma del producto va sin artículo (*ogi**rik***, no *ogiarik*).
 
 ## Repartir la compra entre tiendas
 

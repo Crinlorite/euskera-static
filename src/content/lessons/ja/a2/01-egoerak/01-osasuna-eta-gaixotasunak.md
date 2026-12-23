@@ -101,7 +101,7 @@ A2レベルでは、体の調子について話せるようになります。い
 
 ## 「体調が悪い」の言い方
 
-バスク語では、主に2つの言い方があります。
+バスク語では、よく使われる言い方がいくつかあります。
 
 - **Gaixorik nago.** — 病気です。(一時的な状態、*egon* を使います)
 - **Ez nago ondo.** — 元気ではありません。／調子が悪いです。
@@ -149,7 +149,7 @@ A1と同様、症状は *eduki* (持つ) を使って表現します。
 | どうしましたか？ | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | いつからですか？ | *Noiztik?* |
 | 痛みますか？ | *Min ematen dizu?* |
-| 8時間ごとに錠剤を1つ飲んでください | *Hartu pilula bat zortzi orduro* |
+| 8時間ごとに錠剤を1つ飲んでください | *Hartu pilula bat zortzi orduan behin* |
 | 休んでください | *Hartu atseden* |
 | 1週間後にまた来てください | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ A1と同様、症状は *eduki* (持つ) を使って表現します。
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **文化メモ：** バスク地方では、特に小さな町では、*"botikaria"* (薬剤師) が、風邪、虫刺され、めまいといった軽い症状の最初の相談相手になることが今でもあります。薬局がかかりつけ医の前のフィルターの役割を果たしているのです。

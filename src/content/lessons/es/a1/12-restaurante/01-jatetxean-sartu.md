@@ -14,7 +14,7 @@ exercises:
     prompt: '¿Cómo pides una mesa para dos?'
     options: ['Bi mahaiak, mesedez', 'Mahai bat bi lagunentzat, mesedez', 'Mahai bi lagunak, mesedez', 'Bi lagun mahaian']
     answer: 1
-    explanation: '"Mahai bat bi lagunentzat" = "una mesa para dos personas". *-entzat* es el destinatario plural.'
+    explanation: '"Mahai bat bi lagunentzat" = "una mesa para dos personas". *-entzat* es "para"; con un número delante el nombre va sin artículo (bi lagun + -entzat).'
   - id: ex-jat1-mc2
     type: multiple-choice
     prompt: '"Erreserba egin nahi dut" significa…'

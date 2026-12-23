@@ -49,10 +49,9 @@ exercises:
   explanation: 天气预报使用 *egin* 的将来时：euria/elurra **egingo du**。请注意：在巴斯克语中，天气会“做”出雨来。
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: 天气很冷 = hotz handia ___ du。
-  answers:
-  - egiten
-  explanation: 天气现象使用 *egin* 的一般现在时：hotz/bero handia **egiten du**（天气很冷/很热）。
+  prompt: "天气很冷 = hotz handia ___ du。"
+  answers: ["egiten", "ari"]
+  explanation: "天气现象使用 *egin* 的一般现在时：hotz/bero handia **egiten du**（天气很冷/很热）。表示“此刻”也可以用 *ari*：hotz handia **ari du**。"
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ exercises:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

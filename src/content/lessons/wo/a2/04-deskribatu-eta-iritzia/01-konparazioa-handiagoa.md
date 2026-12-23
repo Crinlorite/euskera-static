@@ -32,10 +32,9 @@ exercises:
   explanation: 'Melokaan + -agoa: *txikia → txikiagoa* (gëna tuuti).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Kër gii gëna mag kër gale = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'Partikil *baino* nekk na **ci diggante** ñaari mbir yi ñuy xool. Ndombam: *X baino Y-agoa*.'
+  prompt: "Kër gii gëna mag kër gale = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "Partikil *baino* nekk na ci ginnaaw **bu jub** ñaareelu mbir bi (li ci wolof topp \"X\"): *hura baino handiagoa* = gëna mag loolu."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Xool mbir yi, benn jëf bu bés bu nekk la: *kii gëna mag kale*, *man, ma gëna
 
 > **X baino Y-AGO(A)**
 
-- **baino** nekk na ci diggante ñaari mbir yi ñuy xool. Mooy baat bi di teg ku ñuy xool.
+- **baino** mooy "X" te nekk na ci ginnaaw ñaareelu mbir bu konparatif bi (X): *Olatz **baino** altuagoa* = gëna njool Olatz.
 - **-ago** dees na ko dolli ci melokaan (adjectif) bi walla abverb (adverbe) bi, ni "-er" ci angale.
 - Bu mu ànd ak tur bu rëdd, melokaan bi am na **-a** bu mu faral: *altuago**a***.
 
@@ -98,7 +97,7 @@ Xool mbir yi, benn jëf bu bés bu nekk la: *kii gëna mag kale*, *man, ma gëna
 | Gëna tuuti | *txiki**agoa*** |
 | Gëna seer | *garesti**agoa*** |
 | Gëna rafet | *polit**agoa*** |
-| Gëna gaaw | *azkar**agoa*** |
+| Gëna gaaw | *azkarr**agoa*** |
 
 ## Kàddu yu melo
 
@@ -110,7 +109,7 @@ Xool mbir yi, benn jëf bu bés bu nekk la: *kii gëna mag kale*, *man, ma gëna
 | Kafe bi gëna seer te bi | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi gaaw na ma ci daw | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ndomb:** ci euskera, "X" (*baino*) nekk na ci diggante ñaari mbir yi, du gannaaw melokaan bi. **X baino Y-agoa** ci baat yi mooy "X, Y gëna".
+> **Ndomb:** ci euskera, "X" (*baino*) nekk na ci ginnaaw li ñuy xool ak ci kanam melokaan bi, du gannaaw melokaan bi. **X baino Y-agoa** ci baat yi mooy "X, Y gëna".
 
 ## Melokaan yu du njëkk
 
@@ -137,7 +136,7 @@ Bu nga xool **jëf** walla **ñaata**, *gehiago / gutxiago* dox na ni abverb:
 | Gëna néew a jàng bu njëkk | *Lehen **baino gutxiago** ikasten du* |
 | Gënaa lekk meeñ lujum | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* ak *gutxiago* nekk nañu **ci kanam** jëf bi (*gehiago ikasten du*) ak **ci ginnaaw** tur bi (*fruta gehiago*), te *baino* toog na ci diggante ñaari mbir yi.
+> *Gehiago* ak *gutxiago* nekk nañu **ci ginnaaw** tur bi (*fruta gehiago*), te su amul tur, ci kanam jëf bi (*gehiago ikasten du*); *baino* toog na ci barabam, ci ginnaaw ñaareelu mbir bi (*barazkiak baino*).
 
 ## Konparatif ak abverb
 
@@ -156,9 +155,9 @@ Bu nga xool **jëf** walla **ñaata**, *gehiago / gutxiago* dox na ni abverb:
 
 ## Negasooŋ (négation): "gëna néew X"
 
-Ngir "gëna néew X", kàddu bu dëppoo mooy **gutxiago + baino**:
+Ngir "gëna néew X", kàddu bu dëppoo mooy **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander gëna néew a liggéey man.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander gëna néew a liggéey man.
 
 Walla nga wëlbatil konparatif bi:
 

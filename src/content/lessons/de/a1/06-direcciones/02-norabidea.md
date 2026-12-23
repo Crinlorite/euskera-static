@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (biege links ab) + Ort mit „-an“: „semaforoan“ (an der Ampel).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" bedeutet …'
+  prompt: "\"Zeharkatu\" bedeutet …"
   options:
-  - geradeaus gehen
-  - überqueren
-  - abbiegen
-  - hinaufgehen
+    - "geradeaus gehen"
+    - "überqueren"
+    - "abbiegen"
+    - "hinaufgehen"
   answer: 1
-  explanation: Von „zehar“ (hindurch/quer). „Zeharkatu kalea / zebrabidea“ = die Straße / den Zebrastreifen überqueren.
+  explanation: "Von „zehar“ (hindurch/quer). „Zeharkatu kalea / zebra-bidea“ = die Straße / den Zebrastreifen überqueren."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Geh geradeaus = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: links
-  - eu: eskuina
-    es: rechts
-  - eu: aurrera
-    es: vorwärts
-  - eu: atzera
-    es: rückwärts
-  - eu: jo ezkerrera
-    es: links abbiegen
-  - eu: jo eskuinera
-    es: rechts abbiegen
-  - eu: segi aurrera
-    es: geh geradeaus
-  - eu: jarraitu zuzen
-    es: geh weiter geradeaus
-  - eu: zeharkatu
-    es: überqueren
-  - eu: zebrabidea
-    es: Zebrastreifen
-  - eu: semaforoa
-    es: Ampel
-  - eu: bidegurutzea
-    es: Kreuzung
-  - eu: errepidea
-    es: Landstraße
-  - eu: kalea
-    es: Straße
-  - eu: aldapa
-    es: Steigung
-  - eu: eskailerak
-    es: Treppe
-  - eu: igo
-    es: hinaufgehen
-  - eu: jaitsi
-    es: hinuntergehen
-  - eu: gertu
-    es: nah
-  - eu: urrun
-    es: weit
+    - { eu: "ezkerra", es: "links" }
+    - { eu: "eskuina", es: "rechts" }
+    - { eu: "aurrera", es: "vorwärts" }
+    - { eu: "atzera", es: "rückwärts" }
+    - { eu: "jo ezkerrera", es: "links abbiegen" }
+    - { eu: "jo eskuinera", es: "rechts abbiegen" }
+    - { eu: "segi aurrera", es: "geh geradeaus" }
+    - { eu: "jarraitu zuzen", es: "geh weiter geradeaus" }
+    - { eu: "zeharkatu", es: "überqueren" }
+    - { eu: "zebra-bidea", es: "Zebrastreifen" }
+    - { eu: "semaforoa", es: "Ampel" }
+    - { eu: "bidegurutzea", es: "Kreuzung" }
+    - { eu: "errepidea", es: "Landstraße" }
+    - { eu: "kalea", es: "Straße" }
+    - { eu: "aldapa", es: "Steigung" }
+    - { eu: "eskailerak", es: "Treppe" }
+    - { eu: "igo", es: "hinaufgehen" }
+    - { eu: "jaitsi", es: "hinuntergehen" }
+    - { eu: "gertu", es: "nah" }
+    - { eu: "urrun", es: "weit" }
 ---
 
 Wenn dich jemand nach dem Weg fragt – oder wenn du dich verirrst und selbst fragst – brauchst du eine Handvoll Imperative und Richtungsadverbien. In dieser Lektion fassen wir das Wesentliche zusammen.
@@ -153,8 +133,8 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 |---|---|
 | *semaforoa* | Ampel |
 | *bidegurutzea* | Kreuzung |
-| *zebrabidea* | Zebrastreifen |
-| *biribilgunea* / *errotonda* | Kreisverkehr |
+| *zebra-bidea* | Zebrastreifen |
+| *biribilgunea* | Kreisverkehr |
 | *aldapa* | Steigung |
 | *eskailerak* | Treppe |
 | *zubia* | Brücke |
@@ -165,7 +145,7 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 
 - **Jo ezkerrera bidegurutzean.** — Biege an der Kreuzung links ab.
 - **Segi aurrera semaforora arte.** — Geh geradeaus bis zur Ampel.
-- **Zeharkatu zebrabidea.** — Überquere den Zebrastreifen.
+- **Zeharkatu zebra-bidea.** — Überquere den Zebrastreifen.
 - **Igo eskailerak eta sartu eraikinean.** — Geh die Treppe hinauf und betritt das Gebäude.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Geh die Steigung hinunter und biege dann rechts ab.
 - **Egin atzera; gehiegi joan zara.** — Geh zurück; du bist zu weit gegangen.
@@ -180,4 +160,4 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Ja, sehr nah. Fünf Minuten zu Fuß.
 
-> **Tipp:** Viele Wegbeschreibungen folgen einem festen Muster: Imperativ (*jo*, *segi*, *zeharkatu*) + Ort mit Suffix (*ezkerrera*, *semaforora*, *zebrabidea*). Wenn du dir das Muster einprägst, kannst du lange Anweisungen durch Kombination von Bausteinen verketten.
+> **Tipp:** Viele Wegbeschreibungen folgen einem festen Muster: Imperativ (*jo*, *segi*, *zeharkatu*) + Ort mit Suffix (*ezkerrera*, *semaforora*, *zebra-bidea*). Wenn du dir das Muster einprägst, kannst du lange Anweisungen durch Kombination von Bausteinen verketten.

@@ -32,14 +32,14 @@ exercises:
   explanation: 'حركة + **-tzera**: ikastera etorri naiz (أتيت لِأتعلم)، bazkaltzera noa (أنا ذاهب لِآكل).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"لقد أتيت لمساعدتك" = ...'
+  prompt: "\"لقد أتيت لمساعدتك\" = ..."
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (حركة) + laguntz**era** = لقد أتيت للمساعدة. الخيارات الأخرى: "إنه لمساعدتك"، "لقد ساعدتك"، و"أنت تساعدني".'
+  explanation: "Etorri (حركة) + laguntz**era** = لقد أتيت للمساعدة. الخيارات الأخرى: \"إنه لمساعدتك\"، \"لقد ساعدتك\"، و\"أنت تساعدني\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: أحتاج نظارات للقراءة = betaurrekoak behar ditut ___.

@@ -12,9 +12,9 @@ exercises:
   - id: ex-10-04-mc1
     type: multiple-choice
     prompt: '¿Cómo dices "Trabaja en el hospital"?'
-    options: [Ospitalean lan egiten du, Ospitalean lan egiten dut, Ospitala lan egiten du, Ospitalean lan egin du]
+    options: [Ospitalean lan egiten du, Ospitalean lan egiten dut, Ospitalea lan egiten du, Ospitalean lan egin du]
     answer: 0
-    explanation: '"Ospitalean" = en el hospital (locativo -ean), "lan egiten du" = trabaja (3ª persona).'
+    explanation: '"Ospitalean" = en el hospital (ospitale + locativo -an), "lan egiten du" = trabaja (3ª persona).'
   - id: ex-10-04-fb1
     type: fill-in-blank
     prompt: 'Vive en Pamplona = Iruñean ___ da.'
@@ -22,7 +22,7 @@ exercises:
     explanation: '"Bizi da" = vive (literal: "está viviendo"). Para 1ª persona sería "bizi naiz".'
   - id: ex-10-04-mc2
     type: multiple-choice
-    prompt: '"Bera euskaltegian lan egiten du" — ¿en qué profesión encaja mejor?'
+    prompt: '"Berak euskaltegian lan egiten du" — ¿en qué profesión encaja mejor?'
     options: [sukaldaria, irakaslea, mekanikaria, zerbitzaria]
     answer: 1
     explanation: 'Si trabaja en un euskaltegi, lo más probable es que sea profesor/a (irakaslea).'
@@ -82,7 +82,7 @@ El sufijo **`-(e)an`** ("en") ya lo conoces de la unidad de barrio y de residenc
 
 | Lugar | Frase |
 |---|---|
-| ospitala (hospital) | *ospitale**an** lan egiten du* |
+| ospitalea (hospital) | *ospitale**an** lan egiten du* |
 | eskola (escuela) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |

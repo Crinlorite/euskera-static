@@ -24,13 +24,13 @@ exercises:
   - id: ex-kont-fb1
     type: fill-in-blank
     prompt: '"¿Puedo pagar con tarjeta?" = Txartelaz ___ dezaket?'
-    answers: [ordain]
-    explanation: '*Ordaindu* — pagar. *Ordain dezaket?* — "¿puedo pagar?".'
+    answers: [ordain, ordaindu]
+    explanation: '*Ordaindu* — pagar. *Ordain dezaket?* — "¿puedo pagar?". También vale *ordaindu dezaket*.'
   - id: ex-kont-fb2
     type: fill-in-blank
     prompt: '"No tengo cambio" = Ez ___ kanbiorik.'
-    answers: [daukat]
-    explanation: '*Daukat* — "tengo" (de *eduki*). Con negación + objeto indefinido → *kanbio**rik***.'
+    answers: [daukat, dut]
+    explanation: '*Daukat* — "tengo" (de *eduki*); también vale *dut*. Con negación + objeto indefinido → *kanbio**rik***.'
   - id: ex-kont-fc
     type: flashcards
     cards:

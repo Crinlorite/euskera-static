@@ -116,7 +116,7 @@ Aby powiedzieć, **gdzie coś jest**, dodaj sufiks **`-(e)an`** do nazwy miejsca
 | Zakończenie nazwy miejsca | Schemat | Przykład |
 |---|---|---|
 | -a (organiczne, jak w *Donostia*) | + n | Donostia → **Donostian** |
-| Samogłoska bez końcowego -a (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Samogłoska bez końcowego -a (*mendi*, *kale-*, *Bilbo*) | + an (rzeczowniki pospolite) / + n (nazwy własne) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Spółgłoska (*Madril*, *lur*) | + en (nazwy własne) / + ean (rzeczowniki pospolite) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Uwaga dotycząca słów takich jak *kale* (ulica): gdy mają rodzajnik *kalea* („ta ulica”), usuwa się `-a` z rodzajnika przed dodaniem sufiksu: *kalea* → *kale-an* = **kalean** („na ulicy”).

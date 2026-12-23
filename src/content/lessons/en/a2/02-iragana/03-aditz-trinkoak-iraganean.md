@@ -97,15 +97,15 @@ For the six key synthetic verbs, here's how the past tense looks for the 1st and
 | *eduki* (to have) | daukat | **neukan** | **zeukan** |
 | *jakin* (to know) | dakit | **nekien** | **zekien** |
 
-> What they have in common: they start with **n-** (I) or **z-** (3rd person, formal you, or you all) and end in **-en**. This is the general pattern for the synthetic past.
+> What they have in common: they start with **n-** (I) or **z-** (3rd person, formal you, or you all) and end in **-n**, the past marker: almost always **-en** (*nentorren, nengoen, nekien*) and **-an** when the root ends in *-a* (*nindoan, neukan*). This is the general pattern for the synthetic past.
 
-## *Joan* (to go) — full past tense
+## *Joan* (to go)
 
 | Pronoun | Form | English |
 |---|---|---|
-| ni | **nindoan** | I was going / I went (ongoing) |
-| zu | **zindoazen** | you were going / you went |
-| hura | **zihoan** | he/she was going / went |
+| ni | **nindoan** | I was going |
+| zu | **zindoazen** | you were going |
+| hura | **zihoan** | he/she was going |
 | gu | **gindoazen** | we were going |
 | zuek | **zindoazten** | you (pl.) were going |
 | haiek | **zihoazen** | they were going |
@@ -159,6 +159,6 @@ Other NOR-NORK synthetic verbs (*ekarri/zekarren*, *eraman/zeraman*) appear less
 
 ## Mini-text
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Teaching note:** it's not necessary to master all synthetic forms at the A2 level. The important thing is to **recognize them** when they appear and be able to use at least *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. The rest will stick with reading.

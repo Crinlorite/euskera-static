@@ -24,8 +24,8 @@ exercises:
   - id: ex-a2-ge3-fb1
     type: fill-in-blank
     prompt: '¿Puedo dejar un mensaje? = mezu bat ___ dezaket?'
-    answers: [utzi]
-    explanation: '*Mezua utzi* = dejar un mensaje. Con el *dezaket* (puedo) de la ahalera que ya conoces.'
+    answers: [utz, utzi]
+    explanation: '*Mezua utzi* = dejar un mensaje. Con el *dezaket* (puedo) de la ahalera que ya conoces, el verbo va en raíz: **utz** dezaket (también se admite *utzi dezaket*).'
   - id: ex-a2-ge3-fb2
     type: fill-in-blank
     prompt: 'Te llamaré más tarde = geroago ___ dizut.'
@@ -78,13 +78,13 @@ Hablar por teléfono en otro idioma impone — no ves la cara, no hay gestos. Po
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Fíjate: *esan behar diot* (tengo que decirle), *esango diot* (le diré), *deituko didala* (que me llame) — el NOR-NORI-NORK de la unidad 03 mandando en el teléfono. Llamar es *deitu* + NORI: *deitu diot* (le he llamado), *deituko dizut* (te llamaré).
+Fíjate: *esan behar diot* (tengo que decirle), *esango diot* (le diré), *deitzeko* (que me llame: los recados que son una petición van con *-t(z)eko*; los que son una información, con *-la*, como *bilera bihar dela*) — el NOR-NORI-NORK de la unidad 03 mandando en el teléfono. Llamar es *deitu* + NORI: *deitu diot* (le he llamado), *deituko dizut* (te llamaré).
 
 ## Problemas técnicos (los clásicos)
 

@@ -122,14 +122,14 @@ Nova unitat: **la vida pràctica**. Ningú no viatja cada dia, però tothom acab
 | El paquet | *paketea* |
 | El segell | *zigilua* |
 | Enviar / rebre | *bidali / jaso* |
-| Certificat | *ziurtagiriarekin* |
+| Certificat | *ziurtatua* |
 | La bústia | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Vull enviar aquest paquet a Pamplona. Quant costa?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Normal o certificat?
+> *— **Arrunta ala ziurtatua**?* — Normal o certificat?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perfecte. Signi aquí, si us plau.
 

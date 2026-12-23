@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — a spanyol «plato combinado» átvétele, különösebb átalakítás nélkül.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Nekem egy adag sajtot = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = adag; a *bat* mellett elveszíti az `-a` végződést. A "gazta razioa" (az adag sajt) alak is helyes.'
+  prompt: "Nekem egy adag sajtot = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = adag; a *bat* mellett elveszíti az `-a` végződést. A \"gazta errazioa\" (az adag sajt) alak is helyes."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: pintxo (kis falatka)
-  - eu: ogitartekoa
-    es: szendvics (bagett)
-  - eu: plater konbinatua
-    es: vegyes tál
-  - eu: razioa
-    es: adag (megosztásra)
-  - eu: tortilla pintxoa
-    es: tortillás pintxo
-  - eu: gilda
-    es: gilda (jellegzetes nyárson falat)
-  - eu: tortilla ogitartekoa
-    es: tortillás szendvics
-  - eu: gazta ogitartekoa
-    es: sajtos szendvics
-  - eu: urdaiazpiko ogitartekoa
-    es: sonkás szendvics
-  - eu: txorizoa
-    es: chorizo (fűszeres kolbász)
-  - eu: txistorra
-    es: txistorra (vékony kolbász)
-  - eu: antxoa
-    es: szardella
-  - eu: Niretzat pintxo bat
-    es: Nekem egy pintxót
-  - eu: Razio bat hartuko dugu
-    es: Kérünk egy adagot
+    - { eu: "pintxoa", es: "pintxo (kis falatka)" }
+    - { eu: "ogitartekoa", es: "szendvics (bagett)" }
+    - { eu: "plater konbinatua", es: "vegyes tál" }
+    - { eu: "errazioa", es: "adag (megosztásra)" }
+    - { eu: "tortilla pintxoa", es: "tortillás pintxo" }
+    - { eu: "gilda", es: "gilda (jellegzetes nyárson falat)" }
+    - { eu: "tortilla ogitartekoa", es: "tortillás szendvics" }
+    - { eu: "gazta ogitartekoa", es: "sajtos szendvics" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "sonkás szendvics" }
+    - { eu: "txorizoa", es: "chorizo (fűszeres kolbász)" }
+    - { eu: "txistorra", es: "txistorra (vékony kolbász)" }
+    - { eu: "antxoa", es: "szardella" }
+    - { eu: "Niretzat pintxo bat", es: "Nekem egy pintxót" }
+    - { eu: "Errazio bat hartuko dugu", es: "Kérünk egy adagot" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: pintxo
-  - eu: ogitartekoa
-    es: szendvics
-  - eu: plater konbinatua
-    es: vegyes tál
-  - eu: razioa
-    es: adag
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: sajt
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "pintxo" }
+    - { eu: "ogitartekoa", es: "szendvics" }
+    - { eu: "plater konbinatua", es: "vegyes tál" }
+    - { eu: "errazioa", es: "adag" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "sajt" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 A baszk bárkultúra három fő forma körül forog: a **pintxo** (kicsi, a pultról), az **ogitarteko** (szendvics) és a **plater konbinatua** (vegyes tál). Ha tudod, hogyan kérj különféle változatokat, bárhol tudsz enni.
@@ -107,7 +83,7 @@ A baszk bárkultúra három fő forma körül forog: a **pintxo** (kicsi, a pult
 | *pintxoa* | pintxo / falatka | kicsi, a pultról |
 | *ogitartekoa* | szendvics | közepes, kenyérben |
 | *plater konbinatua* | vegyes tál | teljes étkezés |
-| *razioa* | adag | megosztásra |
+| *errazioa* | adag | megosztásra |
 
 > Az **Ogitarteko** szó szerint "ami a kenyerek között van": *ogi* (kenyér) + *arte* (között) + *-ko*. Ez a jó öreg szendvics, de jó baszk kenyérrel és bőséges töltelékkel.
 
@@ -132,7 +108,7 @@ A formula: **jelző + forma + bat (mesedez)**. A jelző (ami benne van) elöl á
 
 - *Tortilla **pintxo bat**, mesedez.* — Egy tortillás pintxót kérek.
 - *Gazta **ogitartekoa**, mesedez.* — Egy sajtos szendvicset kérek.
-- *Txistorra **razio bat** hartuko dugu.* — Kérünk egy adag txistorrát.
+- *Txistor **errazio bat** hartuko dugu.* — Kérünk egy adag txistorrát.
 - *Ogitarteko **mistoa**, mesedez.* — Egy vegyes szendvicset kérek.
 
 > Ha közösen rendeltek, a **dugu** ("nekünk van / mi kérünk") vagy a **hartuko dugu** ("kérni fogunk") alakot használod. Társaságban nagyon gyakori, hogy több adagot rendelnek mindenkinek.
@@ -145,17 +121,17 @@ A formula: **jelző + forma + bat (mesedez)**. A jelző (ami benne van) elöl á
 - **hotza** — hideg / **beroa** — meleg:
   - *Ogitarteko beroa* — meleg szendvics (grillezve)
 - **eta...** — és... (hozzáadáshoz):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — egy tortillás pintxo és egy vörösbor
+  - *Tortilla pintxoa **eta** ardo beltz bat* — egy tortillás pintxo és egy vörösbor
 
 ## Egy baráti társaság asztala
 
 > — *Zer hartuko dugu?* — Mit kérünk?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Nekem egy tortillás pintxo és egy kis sör.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Nekem egy tortillás pintxo és egy zurito.
 >
 > — *Eta zuretzat?* — És neked?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Én egy adag sajtot és egy vörösbort kérek.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Én egy adag sajtot és egy vörösbort kérek.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Én egy vegyes tálat: tojás, chorizo és sült krumpli.
 >
@@ -166,6 +142,6 @@ A formula: **jelző + forma + bat (mesedez)**. A jelző (ami benne van) elöl á
 - **Pagatzera!** — Fizessünk!
 - **Niri tokatzen zait.** — Most én jövök.
 - **Nik gonbidatzen zaitut.** — Meghívlak.
-- **Erdibana.** — Felezzük, fele-fele. (megosztás)
+- **Erdi bana.** — Felezzük, fele-fele. (megosztás)
 
 > **Kulturális megjegyzés:** a pintxók hagyománya különösen erős Donostiában, Bilbaóban és Iruñeában. Minden bárnak általában megvan a maga házi különlegessége. A **poteo** szokása abból áll, hogy bárról bárra járnak, és mindegyikben elfogyasztanak egy pintxót és egy italt — nagyon társasági és nagyon euskaldun hagyomány.

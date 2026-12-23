@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "nu există X". Partitivul -rik se folosește cu substantive nedefinite în negații.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Da, există = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" contopite: răspuns afirmativ tipic la "ba al dago…?".'
+  prompt: "Da, există = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" contopite: răspuns afirmativ tipic la \"ba al dago…?\". Merg și \"badaude\" (dacă sunt mai multe) și \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negație: Aici nu există brutărie = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Diferența cheie între "dago" și "badago":'
+  prompt: "Diferența cheie între \"dago\" și \"badago\":"
   options:
-  - dago = este; badago = există? sau Da, există
-  - nu există nicio diferență
-  - dago este prezent, badago este trecut
-  - badago este doar la plural
+    - "dago = este; badago = există? sau Da, există"
+    - "nu există nicio diferență"
+    - "dago este prezent, badago este trecut"
+    - "badago este doar la plural"
   answer: 0
-  explanation: '"Dago" este forma neutră pentru "este". "Bada(go)" adaugă nuanța de a exista; tipic în întrebări (Ba al dago?) și răspunsuri afirmative (Bai, badago).'
+  explanation: "\"Dago\" este forma neutră pentru \"este\". \"Ba-\" este un „da” lipit de verb; de aceea apare în întrebările de tip da sau nu (Ba al dago?) și în răspunsurile afirmative (Bai, badago), atât de frecvente când spui dacă există ceva."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Unde este barul?
 ---
 
-În română folosim un singur verb, „a fi”, pentru două idei diferite: **a exista** („există o farmacie în cartier?”) și **a se afla** („farmacia este pe strada Mayor”). Limba bască distinge foarte clar aceste două lucruri, și este ceva ce ar trebui reținut de la început.
+În română, „a fi” acoperă două idei: **a exista** („există o farmacie în cartier?”) și **a se afla** („farmacia este pe strada Mayor”). Limba bască folosește același verb, *egon*, pentru amândouă, dar le distinge foarte clar prin forma frazei, și este ceva ce ar trebui reținut de la început.
 
 ## A exista vs. a fi / a se afla
 
 | Idee | Model în bască | Exemplu |
 |---|---|---|
-| **A exista** („există”) | **bada(go)** + substantiv la partitiv | *Auzoan **badago** tabernarik?* — Există vreun bar în cartier? |
+| **A exista** („există”) | **bada(go)** + substantiv (la partitiv când întrebi; cu *bat* sau un număr când afirmi) | *Auzoan **badago** tabernarik?* — Există vreun bar în cartier? |
 | **A fi / a se afla** (localizare) | substantiv concret + loc + **dago** | *Taberna kalean **dago***. — Barul este pe stradă. |
 
 Când întrebi dacă ceva **există** (nu unde se află, ci dacă există), folosește modelul cu **bada(go)**.
@@ -166,4 +165,4 @@ Odată ce ți se confirmă că există, este firesc să întrebi **unde este**, 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truc mnemonic:** pentru *a exista* gândește-te la „**ba**” (= „există”) + dago/daude. Pentru *a fi / a se afla* gândește-te doar la *dago*/*daude* în forma lor normală. Iar `-rik` apare aproape întotdeauna când spui sau întrebi despre ceva într-un mod nedefinit.
+> **Truc mnemonic:** pentru *a exista* gândește-te la „**ba**” (un „da” lipit de verb: *badago* = „da, există”) + dago/daude. Pentru *a fi / a se afla* gândește-te doar la *dago*/*daude* în forma lor normală. Iar `-rik` apare când întrebi și când negi, întotdeauna cu verbul la singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); când afirmi se folosește *bat* sau un număr (*taberna bat badago*).

@@ -101,7 +101,7 @@ A2为你打开了谈论身体感受的大门：什么时候生病，哪里疼痛
 
 ## 如何说“我生病了”
 
-在巴斯克语中，有两种常见说法：
+在巴斯克语中，有几种常见说法：
 
 - **Gaixorik nago.** — 我生病了。（表示当前状态，使用 *egon*）
 - **Ez nago ondo.** — 我感觉不舒服。
@@ -149,7 +149,7 @@ A2为你打开了谈论身体感受的大门：什么时候生病，哪里疼痛
 | 你怎么了？/ 你有什么症状？ | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | 从什么时候开始的？ | *Noiztik?* |
 | 疼吗？ | *Min ematen dizu?* |
-| 每八小时吃一片药 | *Hartu pilula bat zortzi orduro* |
+| 每八小时吃一片药 | *Hartu pilula bat zortzi orduan behin* |
 | 休息 | *Hartu atseden* |
 | 一周后复诊 | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ A2为你打开了谈论身体感受的大门：什么时候生病，哪里疼痛
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **文化小贴士：** 在巴斯克地区，*"botikaria"*（药剂师）在许多小村镇里，仍然是处理轻微问题（如感冒、蚊虫叮咬、头晕）的第一道咨询关口。药店在家庭医生之前起到了一个过滤作用。

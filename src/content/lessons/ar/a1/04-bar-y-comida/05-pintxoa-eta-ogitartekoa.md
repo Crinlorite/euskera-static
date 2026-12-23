@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — مأخوذ من الإسبانية «plato combinado» بدون تعديل كبير.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: بالنسبة لي، حصة جبن = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = حصة؛ مع *bat* تفقد اللاحقة `-a`. صيغة "gazta razioa" (حصة الجبن) صحيحة أيضًا.'
+  prompt: "بالنسبة لي، حصة جبن = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = حصة؛ مع *bat* تفقد اللاحقة `-a`. صيغة \"gazta errazioa\" (حصة الجبن) صحيحة أيضًا."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: pintxo (مقبلات صغيرة)
-  - eu: ogitartekoa
-    es: ساندويتش
-  - eu: plater konbinatua
-    es: طبق مشكل
-  - eu: razioa
-    es: حصة (طبق)
-  - eu: tortilla pintxoa
-    es: pintxo تورتيا
-  - eu: gilda
-    es: gilda (سيخ مقبلات تقليدي)
-  - eu: tortilla ogitartekoa
-    es: ساندويتش تورتيا
-  - eu: gazta ogitartekoa
-    es: ساندويتش جبن
-  - eu: urdaiazpiko ogitartekoa
-    es: ساندويتش لحم خنزير مقدد (خامون)
-  - eu: txorizoa
-    es: تشوريزو
-  - eu: txistorra
-    es: تشيستورا
-  - eu: antxoa
-    es: أنشوجة
-  - eu: Niretzat pintxo bat
-    es: بالنسبة لي، pintxo واحد
-  - eu: Razio bat hartuko dugu
-    es: سنأخذ حصة
+    - { eu: "pintxoa", es: "pintxo (مقبلات صغيرة)" }
+    - { eu: "ogitartekoa", es: "ساندويتش" }
+    - { eu: "plater konbinatua", es: "طبق مشكل" }
+    - { eu: "errazioa", es: "حصة (طبق)" }
+    - { eu: "tortilla pintxoa", es: "pintxo تورتيا" }
+    - { eu: "gilda", es: "gilda (سيخ مقبلات تقليدي)" }
+    - { eu: "tortilla ogitartekoa", es: "ساندويتش تورتيا" }
+    - { eu: "gazta ogitartekoa", es: "ساندويتش جبن" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "ساندويتش لحم خنزير مقدد (خامون)" }
+    - { eu: "txorizoa", es: "تشوريزو" }
+    - { eu: "txistorra", es: "تشيستورا" }
+    - { eu: "antxoa", es: "أنشوجة" }
+    - { eu: "Niretzat pintxo bat", es: "بالنسبة لي، pintxo واحد" }
+    - { eu: "Errazio bat hartuko dugu", es: "سنأخذ حصة" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: بينتشو
-  - eu: ogitartekoa
-    es: شطيرة
-  - eu: plater konbinatua
-    es: طبق مشكّل
-  - eu: razioa
-    es: حصة (طبق)
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: جبن
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "بينتشو" }
+    - { eu: "ogitartekoa", es: "شطيرة" }
+    - { eu: "plater konbinatua", es: "طبق مشكّل" }
+    - { eu: "errazioa", es: "حصة (طبق)" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "جبن" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 تدور ثقافة الحانات الباسكية العظيمة حول ثلاثة أشكال رئيسية: **pintxo** (صغير، يؤكل على البار)، و**ogitarteko** (ساندويتش)، و**plater konbinatua** (طبق مشكل). معرفة كيفية طلب الأنواع المختلفة تتيح لك تناول الطعام في أي مكان.
@@ -107,7 +83,7 @@ exercises:
 | *pintxoa* | مقبلات / طبق صغير | صغير، يؤكل على البار |
 | *ogitartekoa* | ساندويتش | متوسط، في خبز |
 | *plater konbinatua* | طبق مشكل | وجبة كاملة |
-| *razioa* | حصة (طبق) | للمشاركة |
+| *errazioa* | حصة (طبق) | للمشاركة |
 
 > **Ogitarteko** تعني حرفيًا "ما بين الخبز": *ogi* (خبز) + *arte* (بين) + *-ko*. إنه الساندويتش التقليدي، ولكنه مصنوع من الخبز الباسكي الجيد وحشوات سخية.
 
@@ -132,7 +108,7 @@ exercises:
 
 - *Tortilla **pintxo bat**, mesedez.* — قطعة *pintxo* تورتيا، من فضلك.
 - *Gazta **ogitartekoa**, mesedez.* — ساندويتش جبن، من فضلك.
-- *Txistorra **razio bat** hartuko dugu.* — سنأخذ حصة من التشيستورا.
+- *Txistor **errazio bat** hartuko dugu.* — سنأخذ حصة من التشيستورا.
 - *Ogitarteko **mistoa**, mesedez.* — ساندويتش مشكل، من فضلك.
 
 > عندما تطلب للمشاركة، استخدم **dugu** ("لدينا / نأخذ") أو **hartuko dugu** ("سنأخذ"). من الشائع جدًا في المجموعات طلب عدة حصص للجميع.
@@ -145,17 +121,17 @@ exercises:
 - **hotza** — بارد / **beroa** — ساخن:
   - *Ogitarteko beroa* — ساندويتش ساخن (على الشواية)
 - **eta...** — و... (للإضافة):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — قطعة *pintxo* تورتيا وكأس نبيذ أحمر
+  - *Tortilla pintxoa **eta** ardo beltz bat* — قطعة *pintxo* تورتيا وكأس نبيذ أحمر
 
 ## على طاولة مع الأصدقاء
 
 > — *Zer hartuko dugu?* — ماذا سنأخذ؟
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — بالنسبة لي، قطعة *pintxo* تورتيا وكأس بيرة صغير.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — بالنسبة لي، قطعة *pintxo* تورتيا وزوريتو.
 >
 > — *Eta zuretzat?* — وأنت؟
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — أنا سآخذ حصة جبن وكأس نبيذ أحمر.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — أنا سآخذ حصة جبن وكأس نبيذ أحمر.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — أنا، طبق مشكل: بيض، تشوريزو وبطاطس مقلية.
 >
@@ -166,6 +142,6 @@ exercises:
 - **Pagatzera!** — وقت الدفع!
 - **Niri tokatzen zait.** — دوري في الدفع.
 - **Nik gonbidatzen zaitut.** — أنا أعزمك.
-- **Erdibana.** — بالنصف، كل واحد النصف. (للمشاركة)
+- **Erdi bana.** — بالنصف، كل واحد النصف. (للمشاركة)
 
 > **ملاحظة ثقافية:** الـ *pintxos* هي تقليد قوي بشكل خاص في دونستيا، وبلباو، وبامبلونا. كل حانة عادة ما يكون لديها طبق خاص بها. عادة الـ **poteo** تتمثل في التنقل من حانة إلى أخرى لتناول *pintxo* ومشروب في كل منها — وهو تقليد اجتماعي وباسكي للغاية.

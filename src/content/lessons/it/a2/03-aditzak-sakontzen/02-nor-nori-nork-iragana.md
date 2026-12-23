@@ -83,11 +83,11 @@ Il passato NOR-NORI-NORK segue la stessa logica del presente, ma con i marcatori
 
 ## La formula
 
-> **partizipioa + n-i-NORI-NORK + n** (finale)
+> **partizipioa + NORK + i + NORI + n** (finale) — al passato chi fa va davanti: *n-i-zu-n* (io te lo), *zen-i-da-n* (tu me lo), *z-i-da-n* (lui me lo), *gen-i-o-n* (noi glielo), *z-i-o-te-n* (loro glielo)
 
 Rispetto al presente, ciò che cambia è:
 
-- La **d-** iniziale diventa **n-** o **z-** (come in *dut → nuen*).
+- La marca di chi fa (NORK) passa dalla fine all'inizio: **n-** (nik), **zen-** (zuk), **gen-** (guk); con *hark / haiek* compare **z-** (come in *dut → nuen*, *du → zuen*).
 - Appare una **-n** finale (il marcatore classico del passato).
 
 ## Le forme più utili per il livello A2
@@ -118,7 +118,7 @@ Confronta presente e passato:
 | *digu* | **zigun** | lui/lei ce lo |
 | *digute* | **ziguten** | loro ce lo |
 
-> **Schema:** cambia l'iniziale (d → n/z), l'infisso NORI rimane simile, e aggiungi una **-n** alla fine.
+> **Schema:** la marca di chi fa passa dalla fine all'inizio (*dizu**t** → **n**izun*); con lui/lei compare *z-* (*dio → zion*); l'infisso NORI rimane simile (*-t* → *-da-*: *dit → zidan*), e aggiungi una **-n** alla fine.
 
 ## Concordanza con NOR plurale
 
@@ -173,7 +173,7 @@ Una narrazione di livello A2 mescola i tre schemi:
 
 ## Trappole frequenti
 
-1. **Distingui *zion* (gli/le diede, passato) da *zen* (era/stava, passato).** Hanno un suono simile; il contesto e la presenza di un oggetto + destinatario ti aiuteranno.
+1. **Distingui *zion* (ausiliare "glielo", passato: *eman zion* = glielo diede) da *zen* (era/stava, passato).** Hanno un suono simile; il contesto e la presenza di un oggetto + destinatario ti aiuteranno.
 2. **La negazione si forma con *ez* prima**: *Ez nion ezer esan* (non gli/le ho detto niente). Con un oggetto negato appare *-rik*: *Ez nion liburu**rik** eman*.
 3. **Per parlare a un livello A2** ti bastano **nion, zion, zidan, nizun**. Le altre caselle si riconoscono leggendo.
 

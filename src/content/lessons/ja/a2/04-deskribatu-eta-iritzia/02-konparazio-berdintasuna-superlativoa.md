@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = 同等比較の「〜と同じくらい…」。*Zu bezain altua* = 君と同じくらい背が高い。'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: 「一番いい」はどう言いますか？
+  prompt: "「一番いい」はどう言いますか？"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (または *hoberena*) = 「最も良い」。*ona* の最上級は不規則ですが、非常によく使われます。'
+  explanation: "*Onena* (または *hoberena*) = 「最も良い」。*Onena* は規則的です（*on* + *-ena*）。*hoberena* は *hobe* から作ります。"
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: 「これは最も美しい映画だ」 = Filmik ___ da.
@@ -133,7 +133,7 @@ exercises:
 > 比較してみましょう：
 >
 > - *Zu **bezain** altua* — 君と同じくらい背が高い (性質)
-> - *Zu **bezala** hitz egiten du* — 君のように話す (様態)
+> - *Zuk **bezala** hitz egiten du* — 君のように話す (様態)
 > - *Zuk **adina** ikasten du* — 君と同じくらい勉強する (量)
 
 ## 最上級: *-en + a*
@@ -168,7 +168,7 @@ exercises:
 
 > *Klaseko ikasle **azkarrena** da.* — 彼はクラスで一番速い生徒です。
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — バスク地方で最も高い山はイル・エレーゲ・マハイア（三王のテーブル）です。
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — バスク地方で最も高い山はイル・エレーゲ・マハイア（三王のテーブル）です。
 
 ## *Gehien / gutxien* — 最も多く / 最も少なく
 
@@ -184,7 +184,7 @@ exercises:
 
 典型的なフレーズ：
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — イル・エレーゲ・マハイア（三王のテーブル）はバスク地方で最も高い山です。
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — イル・エレーゲ・マハイア（三王のテーブル）はバスク地方で最も高い山です。
 - *Korrika euskararen aldeko ekintza **handiena** da.* — コリカはバスク語を支持する最大の活動です。
 - *San Fermin festa famatuena da.* — サン・フェルミンは最も有名なお祭りです。
 
@@ -192,9 +192,9 @@ exercises:
 
 | 形 | 例 |
 |---|---|
-| 比較級 (…よりX) | *X baino Y-**agoa*** |
-| 同等 (…と同じくらいX) | *Y bezain X* |
-| 量の同等 (…と同じくらい) | *Yk adina X* |
+| 比較級（Y より X） | *Y baino X-**agoa*** |
+| 同等（Y と同じくらい X） | *Y bezain X* |
+| 量の同等（Y と同じくらいの X） | *Yk adina X* |
 | 最上級 (最もX) | *X-**ena*** |
 | グループ内での最上級 | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **文化メモ:** *Euskal Herri*（バスク地方）の典型的な議論では、「ドノスティアのピンチョスはビルバオのものより美味しい」(*Donostiako pintxoak Bilbokoak baino hobeak dira*) は、お決まりの和やかな話題です。実際には、各地域が自分たちのものを擁護し、どれも非常に美味しいです。
+> **文化メモ:** *Euskal Herria*（バスク地方）の典型的な議論では、「ドノスティアのピンチョスはビルバオのものより美味しい」(*Donostiako pintxoak Bilbokoak baino hobeak dira*) は、お決まりの和やかな話題です。実際には、各地域が自分たちのものを擁護し、どれも非常に美味しいです。

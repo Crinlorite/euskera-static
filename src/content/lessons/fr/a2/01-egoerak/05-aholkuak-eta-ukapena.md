@@ -102,7 +102,7 @@ La forme la plus simple et celle que tu utiliseras le plus :
 | N'aie pas peur | *Ez izan beldurrik* |
 | Ne cours pas | *Ez korrika egin* |
 
-> Le partitif *-rik* apparaît fréquemment : *ez edan alkohol**ik***, *ez izan beldur**rik***. Il fonctionne comme en français « ne bois pas (du tout) d'alcool ». Tu l'as vu rapidement en A1 et en A2, il est bon de le reconnaître.
+> Le partitif (*-ik* après une consonne, *-rik* après une voyelle) apparaît fréquemment : *ez edan alkohol**ik***, *ez izan beldurr**ik***. Il fonctionne comme en français « ne bois pas (du tout) d'alcool ». Tu l'as vu rapidement en A1 et en A2, il est bon de le reconnaître.
 
 ## Impératif négatif emphatique : *ez ezazu*
 

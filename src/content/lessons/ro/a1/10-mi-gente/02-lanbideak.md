@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" este mecanicul, de obicei lucrează în ateliere cu mașini.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Sunt student/ă = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = student/ă. Amintește-ți: în bască „sunt X” se spune „Ni X-a naiz”, cu substantivul + articolul „-a”.'
+  prompt: "Sunt student/ă = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = student/ă. Amintește-ți: în bască „sunt X” se spune „Ni X-a naiz”, cu substantivul + articolul „-a”."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Dacă ești atent/ă, multe profesii au sufixe tipice:
 
 - **`-ari` / `-lari`** → „cel/cea care se dedică...”: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → „cel/cea care face...”: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → „paznic/ă de...”: *erizain* (îngrijitor/oare de bolnavi = asistent/ă medical/ă), *atezaina* (portar/ă).
+- **`-zain`** → „paznic/ă de...”: *erizain* (îngrijitor/oare de bolnavi = asistent/ă medical/ă), *atezaina* (portar/ă).
 - **`-tzaile`** → formă productivă: *saltzailea* (vânzător/oare), *suhiltzailea* (pompier/ă).
 
 A ști să identifici aceste sufixe te ajută să **ghicești** profesii noi fără dicționar.

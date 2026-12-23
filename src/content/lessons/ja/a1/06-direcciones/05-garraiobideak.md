@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: 歩いて
-  - eu: kotxez / autoz
-    es: 車で
-  - eu: autobusez
-    es: バスで
-  - eu: trenez
-    es: 電車で
-  - eu: bizikletaz
-    es: 自転車で
-  - eu: hegazkinez
-    es: 飛行機で
-  - eu: itsasontziz
-    es: 船で
+    - { eu: "oinez", es: "歩いて" }
+    - { eu: "autoz", es: "車で" }
+    - { eu: "autobusez", es: "バスで" }
+    - { eu: "trenez", es: "電車で" }
+    - { eu: "bizikletaz", es: "自転車で" }
+    - { eu: "hegazkinez", es: "飛行機で" }
+    - { eu: "itsasontziz", es: "船で" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: 「私はバスで行きます」はなんと言いますか？
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: 徒歩で
-  - eu: autoz / kotxez
-    es: 車で
-  - eu: autobusez
-    es: バスで
-  - eu: trenez
-    es: 電車で
-  - eu: bizikletaz
-    es: 自転車で
-  - eu: motorrez
-    es: バイクで
-  - eu: hegazkinez
-    es: 飛行機で
-  - eu: itsasontziz
-    es: 船で
-  - eu: taxiz
-    es: タクシーで
-  - eu: metroz
-    es: 地下鉄で
-  - eu: Nola zoaz?
-    es: どうやって行きますか？
-  - eu: Zerez zoaz?
-    es: 何の手段で行きますか？
-  - eu: garraiobide
-    es: 交通手段
-  - eu: ibilbide
-    es: 道のり / 旅程
+    - { eu: "oinez", es: "徒歩で" }
+    - { eu: "autoz", es: "車で" }
+    - { eu: "autobusez", es: "バスで" }
+    - { eu: "trenez", es: "電車で" }
+    - { eu: "bizikletaz", es: "自転車で" }
+    - { eu: "motorrez", es: "バイクで" }
+    - { eu: "hegazkinez", es: "飛行機で" }
+    - { eu: "itsasontziz", es: "船で" }
+    - { eu: "taxiz", es: "タクシーで" }
+    - { eu: "metroz", es: "地下鉄で" }
+    - { eu: "Nola zoaz?", es: "どうやって行きますか？" }
+    - { eu: "Zerez zoaz?", es: "何の手段で行きますか？" }
+    - { eu: "garraiobide", es: "交通手段" }
+    - { eu: "ibilbide", es: "道のり / 旅程" }
 ---
 
 この単元を終えるにあたり、最後のピースが残っています。それは**移動方法**です。日本語では「交通手段 + で」（「車で」「バスで」）と言います。バスク語では、接尾辞**`-z`**（*具格*）を使います。これは交通手段に付け加えられ、驚くべきことに「足」を意味する単語にも付けられます。
@@ -120,7 +99,7 @@ exercises:
 | 手段 | -z を付けた形 | 日本語 |
 |---|---|---|
 | oin（足） | **oinez** | 徒歩で |
-| kotxe / auto | **kotxez** / **autoz** | 車で |
+| auto | **autoz** | 車で |
 | autobus | **autobusez** | バスで |
 | tren | **trenez** | 電車で |
 | metro | **metroz** | 地下鉄で |
@@ -132,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | バンで |
 | zaldi（馬） | **zaldiz** | 馬で |
 
-> 接尾辞は、母音の後では**`-z`**、子音の後では**`-ez`**になります（*autobus → autobusez*）。実際には、ほとんどの交通手段の名前は母音で終わるため、基本的な公式は **手段 + z** となります。
+> 接尾辞は、母音の後では**`-z`**、子音の後では**`-ez`**になります（*autobus → autobusez*）。実際には、ほとんどの交通手段の名前は母音で終わるため、基本的な公式は **手段 + z** となります。街では *kotxez* も耳にします。Euskaltzaindia は *auto*（*autoz*）を勧めています。
 
 ## 完全な例文
 

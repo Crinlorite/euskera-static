@@ -32,7 +32,7 @@ exercises:
   - id: ex-04-pp-mc2
     type: multiple-choice
     prompt: '¿Cómo dices "Yo no soy estudiante"?'
-    options: [Ni ikaslea naiz, Ni ez naiz ikaslea, Ez ni ikaslea naiz, Ni ikaslea ez naiz]
+    options: [Ni ikaslea naiz, Ni ez naiz ikaslea, Ez ni ikaslea naiz, Ni ez ikaslea naiz]
     answer: 1
     explanation: 'En euskera la negación va: SUJETO + ez + VERBO + atributo.'
 ---

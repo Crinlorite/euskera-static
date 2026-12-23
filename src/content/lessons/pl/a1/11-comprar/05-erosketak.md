@@ -36,47 +36,31 @@ exercises:
   explanation: 'W przeczeniach z dopełnieniem nieokreślonym używa się partytywu *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: „Ile za wszystko?” = Zenbat da ___?
-  answers:
-  - dena
-  explanation: '*Dena* znaczy „wszystko”.'
+  prompt: "„Ile za wszystko?” = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* znaczy „wszystko”."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Aby zapytać o dostępność produktu: „Czy macie mleko?” = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Pytanie o istnienie z dopełnieniem nieokreślonym = partytyw **-rik** (esne**rik**).
+  prompt: "Aby zapytać o dostępność produktu: „Czy macie mleko?” = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Pytanie o istnienie z dopełnieniem nieokreślonym = partytyw **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: lista zakupów
-  - eu: Zer behar dugu?
-    es: Czego potrzebujemy?
-  - eu: Ez dago ogirik
-    es: Nie ma chleba
-  - eu: Esnerik ba(d)aukazue?
-    es: Macie mleko?
-  - eu: Bai, badago
-    es: Tak, jest
-  - eu: Ez, ez dago
-    es: Nie, nie ma
-  - eu: Erosketak egitera noa
-    es: Idę na zakupy
-  - eu: barazkiak
-    es: warzywa
-  - eu: frutak
-    es: owoce
-  - eu: haragia
-    es: mięso
-  - eu: arraina
-    es: ryby
-  - eu: esnea
-    es: mleko
-  - eu: ogia
-    es: chleb
-  - eu: arrautzak
-    es: jajka
+    - { eu: "erosketa-zerrenda", es: "lista zakupów" }
+    - { eu: "Zer behar dugu?", es: "Czego potrzebujemy?" }
+    - { eu: "Ez dago ogirik", es: "Nie ma chleba" }
+    - { eu: "Esnerik badaukazue?", es: "Macie mleko?" }
+    - { eu: "Bai, badago", es: "Tak, jest" }
+    - { eu: "Ez, ez dago", es: "Nie, nie ma" }
+    - { eu: "Erosketak egitera noa", es: "Idę na zakupy" }
+    - { eu: "barazkiak", es: "warzywa" }
+    - { eu: "frutak", es: "owoce" }
+    - { eu: "haragia", es: "mięso" }
+    - { eu: "arraina", es: "ryby" }
+    - { eu: "esnea", es: "mleko" }
+    - { eu: "ogia", es: "chleb" }
+    - { eu: "arrautzak", es: "jajka" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Aby zapytać, czy w sklepie jest dany produkt, użyj **partytywu `-rik`**:
 
 - *Ogi**rik** baduzu?* — Masz chleb?
 - *Sagar**rik** ba al duzue?* — Macie jabłka?
-- *Esne**rik** behar dugu.* — Potrzebujemy mleka.
+- *Esne**rik** behar al dugu?* — Czy potrzebujemy mleka?
 
 A żeby powiedzieć, że czegoś NIE ma:
 
 - *Ez dago ogi**rik**.* — Nie ma chleba.
 - *Ez daukat sagar**rik**.* — Nie mam jabłek.
 
-> Partytyw `-rik` jest zawsze używany przy nieokreślonych ilościach i w przeczeniach. Forma produktu występuje bez rodzajnika (*ogi**rik***, nie *ogiarik*).
+> Partytyw `-rik` używa się przy rzeczach nieokreślonych w pytaniach i w przeczeniach; przy twierdzeniu wraca rodzajnik (*Esnea behar dugu* — "potrzebujemy mleka"). Forma produktu występuje bez rodzajnika (*ogi**rik***, nie *ogiarik*).
 
 ## Rozdzielanie zakupów między sklepy
 

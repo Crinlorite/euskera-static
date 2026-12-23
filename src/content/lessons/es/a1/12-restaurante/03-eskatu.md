@@ -18,7 +18,7 @@ exercises:
   - id: ex-esk-mc2
     type: multiple-choice
     prompt: '"Para mí, el pescado" se dice…'
-    options: ['Niretzat, arraina', 'Nire arraina', 'Niri arraina', 'Ni arraina dut']
+    options: ['Niretzat, arraina', 'Nire arraina', 'Nirekin arraina', 'Ni arraina dut']
     answer: 0
     explanation: '*Niretzat* — "para mí" (destinatario). Es la fórmula natural al pedir en mesa compartida.'
   - id: ex-esk-fb1
@@ -42,7 +42,7 @@ exercises:
       - { eu: 'Hasteko...', es: 'Para empezar...' }
       - { eu: 'Bigarrenerako...', es: 'De segundo...' }
       - { eu: 'Postrerako...', es: 'De postre...' }
-      - { eu: 'Edateko, ardo gorria', es: 'Para beber, vino tinto' }
+      - { eu: 'Edateko, ardo beltza', es: 'Para beber, vino tinto' }
       - { eu: 'Nahiago dut...', es: 'Prefiero...' }
       - { eu: 'Ez dut nahi', es: 'No quiero' }
       - { eu: 'Ez zait gustatzen', es: 'No me gusta' }
@@ -107,10 +107,10 @@ Ejemplo completo:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Nota cultural:** en restaurantes pequeños es muy frecuente que un comensal pida por todo el grupo (*Niretzat legatza eta beretzat haragia* — para mí merluza y para él/ella carne). Por eso *niretzat / zuretzat / beretzat* son palabras de mucho rendimiento desde el primer día.

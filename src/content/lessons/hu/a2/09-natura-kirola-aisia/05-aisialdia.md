@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = a belépőjegy (egy hely fizikai bejárata is). Kontzertu**rako** = a koncertre (célhatározó).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: Hány órakor kezdődik az előadás? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (kezdődni) szokásos jelen időben: hasten da. *Emanaldia* = az előadás/vetítés.'
+  prompt: "Hány órakor kezdődik az előadás? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (kezdődni) szokásos jelen időben: hasten da. *Emanaldia* = az előadás/vetítés."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

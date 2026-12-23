@@ -46,14 +46,14 @@ exercises:
   explanation: Vusatros = zuek; la forma d'o verbo ye "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: ¿Cómo se diz "Yo no soi estudiant"?
+  prompt: "¿Cómo se diz \"Yo no soi estudiant\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'En euskera la negación va: SUBCHECTO + ez + VERBO + atributo.'
+  explanation: "En euskera la negación va: SUBCHECTO + ez + VERBO + atributo."
 ---
 
 En euskera estándard (*euskara batua*) i ha siet pronombres personals:

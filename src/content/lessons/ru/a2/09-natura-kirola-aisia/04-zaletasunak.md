@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + глагол с окончанием *-tzea*: (asko) gustatzen zait sukalda**tzea**. В последнем варианте перепутана схема NOR-NORI (*zait*, а не *naiz*).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Мне нравится фотографировать = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (фотографирование). С *gustatzen zait* глагол превращается в существительное с помощью *-tzea*.
+  prompt: "Мне нравится фотографировать = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (фотографирование). С *gustatzen zait* глагол превращается в существительное с помощью *-tzea*."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Моё любимое хобби — путешествовать = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ exercises:
 | Рисовать красками / рисовать | *margotzea / marraztea* |
 | Путешествовать | *bidaiatzea* |
 | Ухаживать за огородом | *baratzea zaintzea* |
-| Видеоигры | *bideo-jokoak* |
+| Видеоигры | *bideojokoak* |
 | Шить / вязать | *jostea / puntua egitea* |
 
 ## Спрашивать и хвастаться

@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> 子音の後では、接尾辞は正書法に従って変化します（*Madril* → *Madrilgoa*）。練習すれば自然にできるようになります。
+> **-n** または **-l** の後では、接尾辞の *k* が *g* になります：*Madril* → *Madrilgoa*、*Irun* → *Irungoa*。それ以外の子音の後では *-ko* のままです：*Eibar* → *Eibarkoa*、*Gasteiz* → *Gasteizkoa*。練習すれば自然にできるようになります。
 
 ## 居住地：Non bizi zara? → ...n bizi naiz
 

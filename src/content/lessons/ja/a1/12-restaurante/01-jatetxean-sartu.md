@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: 2人分のテーブルをどう頼みますか？
+  prompt: "2人分のテーブルをどう頼みますか？"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: 「Mahai bat bi lagunentzat」=「2人分のテーブル」。*-entzat* は複数の受け手を表します。
+  explanation: "「Mahai bat bi lagunentzat」=「2人分のテーブル」。*-entzat* は「〜のために」です。前に数があるとき、名詞は冠詞なしです（bi lagun + -entzat）。"
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: 「Erreserba egin nahi dut」の意味は…

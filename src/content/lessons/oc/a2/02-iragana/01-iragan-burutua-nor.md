@@ -93,7 +93,7 @@ exercises:
 
 Ja coneishes eth **passat recent** (*joan naiz*, *jan dut*) de A1. En A2 hès un pas decisiu: eth **passat complet** (*iragan burutua*). Ei er equivalent ath "sigueri / èri / heri / dideri" qu'utilizes entà narrar hèts barrats, aluenhadi o ja distants en temps.
 
-Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passat.
+Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passat. Atencion: *nintzen, zinen, zen…* ei ath delà er auxiliar damb eth quau se forme eth passat complet des vèrbs NOR: **participi + nintzen** (*joan nintzen* = anèri, *etorri zen* = vienec, *egon ginen* = siguerem).
 
 ## Passat de *izan* (èster)
 
@@ -106,7 +106,7 @@ Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passa
 | zuek | **zineten** | èretz / sigueretz |
 | haiek | **ziren** | èren / sigueren |
 
-> Truc: era **n** finau apareish en totes es formes (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Ei era marca classica deth passat en basc.
+> Truc: era **n** finau apareish en totes es formes (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Ei era marca classica deth passat en basc.
 
 ## Passat de *egon* (èster) — sintetic
 
@@ -114,14 +114,14 @@ Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passa
 
 | Pronom | Passat | Aranés |
 |---|---|---|
-| ni | **nengoen** | èri / sigueri |
-| zu | **zeunden** | ères / sigueres |
-| hura | **zegoen** | ère / siguec |
-| gu | **geunden** | èrem / siguerem |
-| zuek | **zeundeten** | èretz / sigueretz |
-| haiek | **zeuden** | èren / sigueren |
+| ni | **nengoen** | èri |
+| zu | **zeunden** | ères |
+| hura | **zegoen** | ère |
+| gu | **geunden** | èrem |
+| zuek | **zeundeten** | èretz |
+| haiek | **zeuden** | èren |
 
-> Ena parla quotidiana tanben ei valid **egon nintzen / egon zen** etc., damb auxiliar. Es formes sintetiches sonen mès acurades o literàries, mès les sentiràs fòrça.
+> Atencion: *nengoen* ei "èri" (com o a on èri en aqueth moment). Entà "sigueri" (hèt barrat) s'emplegue eth participi + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ièr èri en casa e eth telefòn sonèc) / *Atzo egun osoan etxean **egon nintzen*** (ièr sigueri en casa tot eth dia).
 
 ## Distincion: *izan* en passat vs *egon* en passat
 
@@ -171,6 +171,6 @@ Igual qu'en present: **ez** deuant deth vèrb.
 
 ## Mini-tèxte
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Nòta:** en aguest passatge conviven *zen* (ère), *zegoen* (ère) e autes formes que veiram enes pròplèus leccions. Aguest ei eth còr dera unitat 2: hilvanar formes de passat entà narrar.

@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — preso dallo spagnolo «plato combinado» quasi senza adattamenti.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Per me, una porzione di formaggio = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = porzione; con *bat* perde la `-a`. Anche la forma "gazta razioa" (la porzione di formaggio) è valida.'
+  prompt: "Per me, una porzione di formaggio = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = porzione; con *bat* perde la `-a`. Anche la forma \"gazta errazioa\" (la porzione di formaggio) è valida."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: stuzzichino (piccola tapa)
-  - eu: ogitartekoa
-    es: panino imbottito
-  - eu: plater konbinatua
-    es: piatto unico
-  - eu: razioa
-    es: porzione
-  - eu: tortilla pintxoa
-    es: stuzzichino di frittata
-  - eu: gilda
-    es: gilda (spiedino tipico)
-  - eu: tortilla ogitartekoa
-    es: panino con la frittata
-  - eu: gazta ogitartekoa
-    es: panino al formaggio
-  - eu: urdaiazpiko ogitartekoa
-    es: panino al prosciutto
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: antxoa
-    es: acciuga
-  - eu: Niretzat pintxo bat
-    es: Per me, uno stuzzichino
-  - eu: Razio bat hartuko dugu
-    es: Prenderemo una porzione
+    - { eu: "pintxoa", es: "stuzzichino (piccola tapa)" }
+    - { eu: "ogitartekoa", es: "panino imbottito" }
+    - { eu: "plater konbinatua", es: "piatto unico" }
+    - { eu: "errazioa", es: "porzione" }
+    - { eu: "tortilla pintxoa", es: "stuzzichino di frittata" }
+    - { eu: "gilda", es: "gilda (spiedino tipico)" }
+    - { eu: "tortilla ogitartekoa", es: "panino con la frittata" }
+    - { eu: "gazta ogitartekoa", es: "panino al formaggio" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "panino al prosciutto" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "antxoa", es: "acciuga" }
+    - { eu: "Niretzat pintxo bat", es: "Per me, uno stuzzichino" }
+    - { eu: "Errazio bat hartuko dugu", es: "Prenderemo una porzione" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: pintxo
-  - eu: ogitartekoa
-    es: panino
-  - eu: plater konbinatua
-    es: piatto unico
-  - eu: razioa
-    es: porzione
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: formaggio
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "pintxo" }
+    - { eu: "ogitartekoa", es: "panino" }
+    - { eu: "plater konbinatua", es: "piatto unico" }
+    - { eu: "errazioa", es: "porzione" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "formaggio" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 La grande cultura dei bar baschi ruota attorno a tre formati principali: il **pintxo** (piccolo, da bancone), l'**ogitarteko** (panino imbottito) e il **plater konbinatua** (piatto unico). Saper ordinare le varianti ti permette di mangiare ovunque.
@@ -107,7 +83,7 @@ La grande cultura dei bar baschi ruota attorno a tre formati principali: il **pi
 | *pintxoa* | stuzzichino / tapa | piccolo, da bancone |
 | *ogitartekoa* | panino imbottito | medio, nel pane |
 | *plater konbinatua* | piatto unico | pasto completo |
-| *razioa* | porzione | da condividere |
+| *errazioa* | porzione | da condividere |
 
 > **Ogitarteko** significa letteralmente "ciò che sta tra i pani": *ogi* (pane) + *arte* (tra) + *-ko*. È il classico panino imbottito, ma fatto con buon pane basco e farciture abbondanti.
 
@@ -132,7 +108,7 @@ La formula è: **descrittore + formato + bat (mesedez)**. Il descrittore (l'ingr
 
 - *Tortilla **pintxo bat**, mesedez.* — Uno stuzzichino di frittata, per favore.
 - *Gazta **ogitartekoa**, mesedez.* — Un panino al formaggio, per favore.
-- *Txistorra **razio bat** hartuko dugu.* — Prenderemo una porzione di txistorra.
+- *Txistor **errazio bat** hartuko dugu.* — Prenderemo una porzione di txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un panino misto, per favore.
 
 > Quando ordini qualcosa da condividere, usi **dugu** ("abbiamo / prendiamo noi") o **hartuko dugu** ("prenderemo"). In gruppo è molto comune ordinare diverse porzioni per tutti.
@@ -145,17 +121,17 @@ La formula è: **descrittore + formato + bat (mesedez)**. Il descrittore (l'ingr
 - **hotza** — freddo / **beroa** — caldo:
   - *Ogitarteko beroa* — panino caldo (piastrato)
 - **eta...** — e... (per aggiungere):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — uno stuzzichino di frittata e un vino rosso
+  - *Tortilla pintxoa **eta** ardo beltz bat* — uno stuzzichino di frittata e un vino rosso
 
 ## A tavola con la comitiva
 
 > — *Zer hartuko dugu?* — Cosa prendiamo?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Per me uno stuzzichino di frittata e una birra piccola.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Per me uno stuzzichino di frittata e uno zurito.
 >
 > — *Eta zuretzat?* — E per te?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Io prenderò una porzione di formaggio e un vino rosso.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Io prenderò una porzione di formaggio e un vino rosso.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Io, un piatto unico: uova, chorizo e patatine fritte.
 >
@@ -166,6 +142,6 @@ La formula è: **descrittore + formato + bat (mesedez)**. Il descrittore (l'ingr
 - **Pagatzera!** — A pagare!
 - **Niri tokatzen zait.** — Tocca a me.
 - **Nik gonbidatzen zaitut.** — Offro io.
-- **Erdibana.** — Facciamo a metà. (dividere)
+- **Erdi bana.** — Facciamo a metà. (dividere)
 
 > **Nota culturale:** i pintxos sono una tradizione particolarmente sentita a Donostia, Bilbao e Iruñea. Ogni bar di solito ha una specialità della casa. L'usanza del **poteo** consiste nell'andare di bar in bar prendendo un pintxo e una bevanda in ognuno — una tradizione molto sociale e molto basca.

@@ -99,7 +99,7 @@ Ein voller Terminkalender ist voll von Terminen und Verabredungen. In dieser Lek
 |---|---|
 | *hitzordua* | Termin (zeitliche Vereinbarung mit jemandem) |
 | *bilera* | Besprechung, Meeting |
-| *errebisioa* | Kontrolluntersuchung (beim Arzt, Zahnarzt) |
+| *osasun-azterketa* | ärztliche Kontrolluntersuchung |
 | *medikua* | der Arzt |
 | *dentista* | Zahnarzt |
 | *kontsulta* | Sprechstunde, Praxis |
@@ -110,7 +110,7 @@ Für „ich habe X“ wird das Verb *ukan* (`dut, du, dugu, ...`) verwendet:
 
 - **Bilera dut.** — Ich habe eine Besprechung.
 - **Hitzordua dut medikuarekin.** — Ich habe einen Termin beim Arzt.
-- **Errebisioa du semearekin.** — Er/Sie hat eine Kontrolluntersuchung mit seinem/ihrem Sohn.
+- **Osasun-azterketa du semearekin.** — Er/Sie hat eine ärztliche Kontrolluntersuchung mit seinem/ihrem Sohn.
 
 > Wenn du die Uhrzeit angeben möchtest, fügst du sie einfach am Anfang oder am Ende hinzu: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Typische Sätze, um eine Zeit festzulegen:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Ausreden mit `-elako`
+## Ausreden mit `-(e)lako`
 
-Wenn du etwas absagst, ist es üblich, den Grund mit dem Suffix **-elako** (weil) anzugeben:
+Wenn du etwas absagst, ist es üblich, den Grund mit dem Suffix **-(e)lako** (weil) anzugeben, das an das konjugierte Verb angehängt wird (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Ich kann nicht, **weil** ich arbeiten muss.
+- *Ezin dut, lan egin behar duda**lako**.* — Ich kann nicht, **weil** ich arbeiten muss.
 - *Ezin dut, gaixorik nago**elako**.* — Ich kann nicht, **weil** ich krank bin.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Ich kann nicht, **weil** ich bei meiner Mutter sein muss.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Ich kann nicht, **weil** ich bei meiner Mutter sein muss.
 
 > **Kultureller Hinweis:** In *Euskaltegis* (Baskisch-Sprachschulen) und in formellen Kontexten wird *hitzordua* für konkrete Termine (Arzt, Friseur) verwendet. Unter Freunden ist es natürlicher, *geratu* + *-ekin* zu verwenden, ohne das Wort *hitzordua*, es sei denn, du möchtest betonen, dass es sich um etwas Formelles handelt.

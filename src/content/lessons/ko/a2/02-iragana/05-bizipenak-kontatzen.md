@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = 처음에; *gero* = 그리고 나서; *azkenean* = 마지막으로. 행동을 연결하는 표준적인 순서입니다.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: 이야기 속 배경 장면(날씨가 어땠는지, 어디에 있었는지 등)에 대해 말할 때, 어떤 과거 시제를 사용하나요?
+  prompt: "이야기 속 배경 장면(날씨가 어땠는지, 어디에 있었는지 등)에 대해 말할 때, 어떤 과거 시제를 사용하나요?"
   options:
-  - Iragan burutua (joan nintzen)
-  - 현재 시제
-  - 가까운 과거 (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "현재 시제"
+    - "가까운 과거 (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: 장면, 묘사, 습관은 불완료 과거로 표현합니다. 이야기를 진행시키는 특정 시점의 행동은 burutua로 표현합니다.
+  explanation: "장면, 묘사, 습관은 불완료 과거로 표현합니다. 이야기를 진행시키는 특정 시점의 행동은 burutua로 표현합니다."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: 한 달 전에 Donosti에 갔습니다 = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ exercises:
 이미 배운 내용:
 
 - *Iragan burutua* (1과, 2과): 특정 시점의 사건.
-- *Iragan ez burutua* (4과): 습관 또는 묘사.
+- *Iragan ez-burutua* (4과): 습관 또는 묘사.
 - 과거형 종합 동사 (3과): 진행 중인 장면을 묘사합니다.
 - 과거 시간 표현 (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ exercises:
 시제의 조화를 살펴보세요:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (특정 시점의 행동).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (장면, 배경, 습관).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (장면, 배경, 습관).
 
 ## 나만의 이야기 만들기
 
@@ -189,6 +189,6 @@ A2 레벨을 위한 실용적인 방법:
 | 당신의 고향은 어땠나요? | *Nolakoa zen zure herria?* |
 | 왜 이사했나요? | *Zergatik aldatu zinen etxez?* |
 
-> **A2 도전 과제:** burutua와 ez burutua를 섞어서 다섯 문장으로 자신만의 짧은 전기를 써보세요. *jaio nintzen*으로 시작해서, 어린 시절의 장면(*bizi ginen, etxean...*)을 묘사하고, 세 가지 핵심 사건을 연결한 후 현재 시제로 마무리하세요.
+> **A2 도전 과제:** burutua와 ez-burutua를 섞어서 다섯 문장으로 자신만의 짧은 전기를 써보세요. *jaio nintzen*으로 시작해서, 어린 시절의 장면(*bizi ginen, etxean...*)을 묘사하고, 세 가지 핵심 사건을 연결한 후 현재 시제로 마무리하세요.
 
 > **문화 노트:** 전기와 *bizipen-kontaketak*(경험담)은 성인 바스크어 학습에서 매우 흔한 장르입니다. 거의 모든 A2 교재에는 노인, 작가, 운동선수와의 인터뷰가 포함되어 있습니다. 이는 과거 시제를 다지고, 더불어 Bernardo Atxaga, Itziar Ituño 또는 Mikel Erentxun과 같은 문화적 인물들을 발견하는 가장 좋은 방법입니다.

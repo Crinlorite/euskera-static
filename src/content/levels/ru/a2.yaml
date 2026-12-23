@@ -14,7 +14,7 @@ curriculum:
 - id: a2-environment
   title: Окружающая среда (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
 - id: a2-civic-life
-  title: Общественная и гражданская жизнь (auzoa, herria, partehartzea, boluntariotza, jaiak)
+  title: Общественная и гражданская жизнь (auzoa, herria, parte-hartzea, boluntariotza, jaiak)
 - id: a2-agintera-intro
   title: 'Повелительное наклонение (agintera): основные утвердительные формы (zatoz, hartu, joan zaitez)'
 - id: a2-agintera-uses
@@ -34,7 +34,7 @@ curriculum:
 - id: a2-past-imperfect
   title: 'Прошедшее несовершенное время (имперфект): aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
-  title: 'Контраст burutua/ez burutua: разовые действия vs привычки и описания в прошлом'
+  title: 'Контраст burutua/ez-burutua: разовые действия vs привычки и описания в прошлом'
 - id: a2-past-progressive
   title: 'Прошедшее длительное время (puntukaria): -tzen ari nintzen / nenbilen'
 - id: a2-nor-nori-nork
@@ -144,6 +144,6 @@ curriculum:
 - id: a2-jobs-extended
   title: Профессии, расширенная лексика (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
 - id: a2-festivals
-  title: Праздники и традиции (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+  title: Праздники и традиции (San Joan sua, Olentzero, Korrika, jai herrikoiak)
 - id: a2-routines-compare
   title: Сравнение рутины и обычаев (lehen... orain..., bertan... bestea... )

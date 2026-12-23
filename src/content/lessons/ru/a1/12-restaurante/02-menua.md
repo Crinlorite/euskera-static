@@ -130,7 +130,7 @@ exercises:
 Обычно это салаты, супы и бобовые:
 
 - *entsalada mistoa* — смешанный салат
-- *errusiar entsalada* — русский салат
+- *entsalada errusiarra* — русский салат
 - *zopa* — суп
 - *porrusalda* — суп из лука-порея и картофеля
 - *babarrunak* — фасоль
@@ -160,7 +160,8 @@ exercises:
 
 ## Edariak (напитки)
 
-- *ardo gorria / beltza* — красное вино
+- *ardo beltza* — красное вино
+- *ardo gorria* — розовое вино или кларет
 - *ardo zuria* — белое вино
 - *garagardoa* — пиво
 - *sagardoa* — сидр

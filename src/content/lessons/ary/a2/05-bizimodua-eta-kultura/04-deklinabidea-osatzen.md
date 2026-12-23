@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" معناها…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" معناها…"
   options:
-  - شريت كادو من عند صاحب
-  - شريت كادو لصاحب
-  - شريت كادو مع صاحب
-  - شريت كادو بسباب صاحب
+    - "شريت كادو من عند الصاحب"
+    - "شريت كادو للصاحب"
+    - "شريت كادو مع الصاحب"
+    - "شريت كادو بسباب الصاحب"
   answer: 1
-  explanation: 'اللاحقة *-rentzat* هي حالة الوجهة: "ل X". *Lagunarentzat* = للصاحب.'
+  explanation: "اللاحقة *-rentzat* هي حالة الوجهة: \"ل X\". *Lagunarentzat* = للصاحب."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: شنو معنى "Bilboraino joan zen"؟
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* كتبين الاتجاه التقريبي ("جيهة"). *Mendirantz* = جيهة الجبل.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: بسباب الصاحب = lagun___ .
-  answers:
-  - arengatik
-  explanation: حالة السبب NORENGATIK = -engatik. *Lagunarengatik* = بسباب الصاحب.
+  prompt: "بسباب الصاحب = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "حالة السبب NORENGATIK. فالمفرد صالحة مع *-ren-* ولا بلاها: *lagunarengatik* = *lagunagatik* = بسباب الصاحب. فالجمع، *-engatik*: *lagunengatik* = بسباب الصحاب."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: ل (اللي موجه ليه، NORENTZAT)
-  - eu: -(r)aino
-    es: حتى ل (NORAINO)
-  - eu: -(r)antz
-    es: جيهة (NORANTZ)
-  - eu: -engatik
-    es: بسباب (NORENGATIK)
-  - eu: -(e)ko
-    es: ديال (مكان/وقت، NONGO/NOIZKO)
-  - eu: niretzat
-    es: ليا
-  - eu: guretzat
-    es: لينا
-  - eu: mendira arte = mendiraino
-    es: حتى للجبل
-  - eu: etxerantz
-    es: جيهة الدار
-  - eu: zergatik
-    es: علاش؟ (السبب)
-  - eu: Bilboko
-    es: ديال بيلباو (صفة)
-  - eu: gaurko
-    es: ديال اليوم
-  - eu: atzoko
-    es: ديال البارح
+    - { eu: "-(r)entzat", es: "ل (اللي موجه ليه، NORENTZAT)" }
+    - { eu: "-(r)aino", es: "حتى ل (NORAINO)" }
+    - { eu: "-(r)antz", es: "جيهة (NORANTZ)" }
+    - { eu: "-engatik", es: "بسباب (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "ديال (مكان/وقت، NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "ليا" }
+    - { eu: "guretzat", es: "لينا" }
+    - { eu: "mendiraino", es: "حتى للجبل" }
+    - { eu: "etxerantz", es: "جيهة الدار" }
+    - { eu: "zergatik", es: "علاش؟ (السبب)" }
+    - { eu: "Bilboko", es: "ديال بيلباو (صفة)" }
+    - { eu: "gaurko", es: "ديال اليوم" }
+    - { eu: "atzoko", es: "ديال البارح" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ exercises:
 
 | الاسم | الشكل | الدارجة |
 |---|---|---|
-| niretzat | *niretzat* | ليا |
-| zuretzat | *zuretzat* | ليك |
-| beretzat / harentzat | *beretzat* | ليه/ليها |
-| guretzat | *guretzat* | لينا |
-| zuentzat | *zuentzat* | ليكم |
-| haientzat | *haientzat* | ليهم |
+| ni | *niretzat* | ليا |
+| zu | *zuretzat* | ليك |
+| bera / hura | *beretzat* / *harentzat* | ليه/ليها |
+| gu | *guretzat* | لينا |
+| zuek | *zuentzat* | ليكم |
+| haiek | *haientzat* | ليهم |
 | Lander | *Landerrentzat* | للاندر |
 | الأم | *amarentzat* | للأم |
 | الصحاب | *lagunentzat* | للصحاب |
@@ -142,7 +128,7 @@ exercises:
 | جيهة الجبل | *mendi**rantz*** |
 | جيهة الدار | *etxe**rantz*** |
 | جيهة الجنوب | *hego**rantz*** |
-| جيهتك | *zu**rantz*** |
+| جيهتك | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — مشيت جيهة الدار.
 >
@@ -156,9 +142,9 @@ exercises:
 
 | الاسم | الشكل | الدارجة |
 |---|---|---|
-| nigatik | *nigatik* | بسبابي |
-| zugatik | *zugatik* | بسبابك |
-| beragatik / harengatik | *beragatik* | بسبابو/بسبابها |
+| ni | *nigatik* | بسبابي |
+| zu | *zugatik* | بسبابك |
+| bera / hura | *beragatik* / *harengatik* | بسبابو/بسبابها |
 | Lander | *Landerrengatik* | بسباب لاندر |
 | الأم | *amarengatik* | بسباب الأم |
 | الحب | *maitasunarengatik* | بسباب الحب |
@@ -170,7 +156,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — علاش درتي هادشي؟ — على قبلك.
 
-> **ملاحظة:** فرق بين *-engatik* (السبب: "بسباب") و *-rentzat* (اللي موجه ليه: "ل"). فالدارجة "على قبل" تقدر تجي بجوج المعاني، ولكن فالباسكية هوما مختلفين.
+> **ملاحظة:** فرق بين *-engatik* (السبب: "بسباب"، "على قبل") و *-rentzat* (اللي موجه ليه: "ل"). وهاد الفرق كاين حتى فالدارجة: *zuregatik egin dut* = درتو **بسبابك**؛ *zuretzat egin dut* = درتو **ليك**.
 
 ## NONGO / NOIZKO — من أي بلاصة / وقت
 
@@ -184,7 +170,7 @@ exercises:
 | الامتحان **ديال** غدا | *Bihar**ko** azterketa* |
 | العيد **ديال** يوليوز | *Uztaileko jaia* |
 
-> هادي هي الحالة **NONGO/NOIZKO** (-ko / -tako من بعد حرف ساكن): "منين" / "من إمتى" بمعنى الصفة.
+> هادي هي الحالة **NONGO/NOIZKO** (-ko من بعد حرف علة: *Bilboko, etxeko*؛ -eko من بعد حرف ساكن: *uztaileko*؛ ومع الظروف، -ko ولا -go: *gaurko, oraingo*): "منين" / "من إمتى" بمعنى الصفة.
 
 | الشكل | فاش كيستعمل |
 |---|---|
@@ -206,7 +192,7 @@ exercises:
 | NORANTZ | -rantz | جيهة فين؟ | *etxerantz* |
 | NORENGATIK | -engatik | بسباب شكون/شنو؟ | *euriagatik* |
 | NONGO | -ko | ديال فين (صفة)؟ | *Donostiako* |
-| NOIZKO | -ko / -tako | ديال إمتى؟ | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | ديال إمتى؟ | *gaurko, atzoko, oraingo* |
 
 ## نص صغير شامل
 
@@ -231,9 +217,9 @@ exercises:
 | NORAINO | حتى لفين؟ | -raino | *etxeraino* |
 | NORANTZ | جيهة فين؟ | -rantz | *etxerantz* |
 | NORENGATIK | بسباب من؟ | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | حالة الوسيلة | -z | *etxez* |
+| ZEREZ / ZERTAZ | حالة الوسيلة | -z | *etxez* |
 | -RIK | التبعيض (النفي) | -rik | *etxerik (ez dago)* |
 
-> **تحدي A2:** كتب جملة بكل حالة مستعمل الاسم *Garazi*. غادي تشوف كيفاش خدامة الماكينة ديال الباسكية كاملة فشخص واحد.
+> **تحدي A2:** كتب جملة بكل حالة مستعمل الاسم *herri*. غادي تشوف كيفاش خدامة الماكينة ديال الباسكية كاملة فكلمة وحدة.
 
 > **ملاحظة بيداغوجية:** هاد الحالات هوما "الباب ديال B1": إلا تحكمتي فيهم، تقدر تبني جمل عامرة بالمعلومات (الوجهة، السبب، الصفة، الاتجاه). فB1 كيتعمقو الاستعمالات المجردة وكيتزادو شي وحدين آخرين (حالة الوسيلة بمعنى السبب، التبعيض الموسع).

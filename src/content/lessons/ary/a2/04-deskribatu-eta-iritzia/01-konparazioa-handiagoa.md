@@ -32,10 +32,9 @@ exercises:
   explanation: 'صفة + -agoa: *txikia → txikiagoa* (صغير كثر).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: هاد الدار كبيرة كثر من ديك = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'الكلمة *baino* كتجي **بين** الجوج حوايج اللي كنقارنو. الترتيب ديالها: *X baino Y-agoa*.'
+  prompt: "هاد الدار كبيرة كثر من ديك = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "الكلمة *baino* كتجي نيشان **مورا** الطرف الثاني فالمقارنة (اللي فالدارجة كيجي من بعد \"من\"): *hura baino handiagoa* = أكبر من ديك."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ exercises:
 
 > **X baino Y-AGO(A)**
 
-- **baino** كتجي بين الجوج حوايج اللي كنقارنو — معناها "من".
+- **baino** معناها "من" وكتجي نيشان مورا الطرف الثاني فالمقارنة (X): *Olatz **baino** altuagoa* = أطول من Olatz.
 - **-ago** كتزاد للصفة ولا الظرف (بحال "-er" فالنڭليزية).
 - إلا كانت مع اسم معرّف، الصفة كتاخد **-a** ديالها العادية: *altuago**a***.
 
@@ -98,7 +97,7 @@ exercises:
 | صغر | *txiki**agoa*** |
 | غلى | *garesti**agoa*** |
 | زوين كثر | *polit**agoa*** |
-| زرب كثر | *azkar**agoa*** |
+| زرب كثر | *azkarr**agoa*** |
 
 ## جمل نموذجية
 
@@ -110,7 +109,7 @@ exercises:
 | القهوة غلى من أتاي | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi كتجري زرب مني | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **الترتيب:** فالباسكية "من" (*baino*) كتجي بين الجوج حوايج اللي كنقارنو، ماشي من بعد الصفة. **X baino Y-agoa** حرفياً "X من Y + كثر".
+> **الترتيب:** فالباسكية "من" (*baino*) كتجي مورا اللي كنقارنو بيه وقبل الصفة، ماشي من بعد الصفة. **X baino Y-agoa** حرفياً "X من Y + كثر".
 
 ## صفات شاذة
 
@@ -137,7 +136,7 @@ exercises:
 | كيقرا قل من قبل | *Lehen **baino gutxiago** ikasten du* |
 | كناكل الفواكه كثر من الخضرة | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* و *gutxiago* كيجيو **قبل** الفعل (*gehiago ikasten du*) و**مورا** الاسم (*fruta gehiago*)، و *baino* كتبقى فبلاصتها بين الجوج.
+> *Gehiago* و *gutxiago* كيجيو **مورا** الاسم (*fruta gehiago*)، وإلا ما كانش اسم، قبل الفعل (*gehiago ikasten du*)؛ و *baino* كتبقى فبلاصتها، مورا الطرف الثاني (*barazkiak baino*).
 
 ## المقارنة مع الظروف
 
@@ -156,9 +155,9 @@ exercises:
 
 ## النفي: "قل من"
 
-باش تقول "قل من"، القاعدة الطبيعية هي **gutxiago + baino**:
+باش تقول "قل من"، القاعدة الطبيعية هي **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander كيخدم قل مني.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander كيخدم قل مني.
 
 ولا بالمقارنة المقلوبة:
 

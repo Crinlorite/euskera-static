@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: coffee
-  - eu: kafe hutsa
-    es: black coffee
-  - eu: kafesnea
-    es: coffee with milk
-  - eu: kafe ebakia
-    es: cortado coffee
-  - eu: kafe deskafeinatua
-    es: decaffeinated coffee
-  - eu: infusioa
-    es: herbal tea
-  - eu: tea
-    es: tea
-  - eu: ura
-    es: water
-  - eu: esnea
-    es: milk
-  - eu: zumoa
-    es: juice
-  - eu: ardo gorria
-    es: red wine
-  - eu: ardo zuria
-    es: white wine
-  - eu: garagardoa
-    es: beer
-  - eu: zuritoa
-    es: small draft beer
-  - eu: sagardoa
-    es: cider
-  - eu: ogia
-    es: bread
-  - eu: gazta
-    es: cheese
-  - eu: urdaiazpikoa
-    es: ham
-  - eu: tortilla
-    es: tortilla (potato omelette)
+    - { eu: "kafea", es: "coffee" }
+    - { eu: "kafe hutsa", es: "black coffee" }
+    - { eu: "kafesnea", es: "coffee with milk" }
+    - { eu: "kafe ebakia", es: "cortado coffee" }
+    - { eu: "kafe deskafeinatua", es: "decaffeinated coffee" }
+    - { eu: "infusioa", es: "herbal tea" }
+    - { eu: "tea", es: "tea" }
+    - { eu: "ura", es: "water" }
+    - { eu: "esnea", es: "milk" }
+    - { eu: "zukua", es: "juice" }
+    - { eu: "ardo beltza", es: "red wine" }
+    - { eu: "ardo zuria", es: "white wine" }
+    - { eu: "garagardoa", es: "beer" }
+    - { eu: "zuritoa", es: "small beer (a short draft)" }
+    - { eu: "sagardoa", es: "cider" }
+    - { eu: "ogia", es: "bread" }
+    - { eu: "gazta", es: "cheese" }
+    - { eu: "urdaiazpikoa", es: "ham" }
+    - { eu: "tortilla", es: "tortilla (potato omelette)" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: coffee
-  - eu: kafesnea
-    es: coffee with milk
-  - eu: ura
-    es: water
-  - eu: ardo gorria
-    es: red wine
-  - eu: garagardoa
-    es: beer
-  - eu: sagardoa
-    es: cider
-  - eu: zumoa
-    es: juice
-  - eu: tea
-    es: tea
+    - { eu: "kafea", es: "coffee" }
+    - { eu: "kafesnea", es: "coffee with milk" }
+    - { eu: "ura", es: "water" }
+    - { eu: "ardo beltza", es: "red wine" }
+    - { eu: "garagardoa", es: "beer" }
+    - { eu: "sagardoa", es: "cider" }
+    - { eu: "zukua", es: "juice" }
+    - { eu: "tea", es: "tea" }
 ---
 
 A good part of social life in Euskal Herria happens at the **taberna** (the bar). Knowing the basic drinks and foods in Basque will open doors for you right away: a group of friends, a visit to a new town, a *poteo*. Let's start with the vocabulary.
@@ -129,13 +102,13 @@ Coffee is probably what you'll order most often. It comes in several forms:
 | Basque | English |
 |---|---|
 | *ura* | water |
-| *zumoa* | juice |
+| *zukua* | juice |
 | *esnea* | milk |
 | *ardoa* | wine |
-| *ardo gorria* | red wine |
+| *ardo beltza* | red wine |
 | *ardo zuria* | white wine |
 | *garagardoa* | beer |
-| *zuritoa* | small draft beer (typical) |
+| *zuritoa* | zurito (a short draft: the typical small beer) |
 | *sagardoa* | cider |
 | *txakolina* | txakoli (Basque white wine) |
 | *patxarana* | pacharán (sloe liqueur) |

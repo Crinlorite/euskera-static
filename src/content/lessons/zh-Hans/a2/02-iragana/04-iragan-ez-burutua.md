@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — 未完成过去时和进行体
+title: "Iragan ez-burutua — 未完成过去时和进行体"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 这是 A2 级别的关键区别：partizipioa = 一次性事件；-tzen + 过去时助动词 = 习惯或进行中的动作。
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: 小时候我常踢足球 = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 对于过去的习惯：动词用 *-tzen* 形式 + 过去时助动词。
+  prompt: "小时候我常踢足球 = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "对于过去的习惯：动词用 *-tzen* 形式 + 过去时助动词。*Jokatu* = 玩（某种运动）：*futbolean jokatzen nuen*。也可以用 *futbolean egiten nuen*。"
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: 他到的时候我正在吃饭 = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: 我去了（一次）
-  - eu: Joaten nintzen
-    es: 我过去常去（习惯）
-  - eu: Joan nuen autoa
-    es: （无效）
-  - eu: Joaten ari nintzen
-    es: 我正在去的路上
-  - eu: Bizi nintzen Bilbon
-    es: 我过去住在毕尔巴鄂
-  - eu: Bilbora joan nintzen atzo
-    es: 我昨天去了毕尔巴鄂
+    - { eu: "Joan nintzen", es: "我去了（一次）" }
+    - { eu: "Joaten nintzen", es: "我过去常去（习惯）" }
+    - { eu: "Joan naiz", es: "我去了" }
+    - { eu: "Joaten ari nintzen", es: "我正在去的路上" }
+    - { eu: "Bizi nintzen Bilbon", es: "我过去住在毕尔巴鄂" }
+    - { eu: "Bilbora joan nintzen atzo", es: "我昨天去了毕尔巴鄂" }
 ---
 
-巴斯克语的**未完成过去时** (*iragan ez burutua*) 大致对应于中文的“（以前）常吃 / 住 / 去 / 工作”。它用于描述：
+巴斯克语的**未完成过去时** (*iragan ez-burutua*) 大致对应于中文的“（以前）常吃 / 住 / 去 / 工作”。它用于描述：
 
 - **过去的习惯**（你通常做的事情）。
 - **描述**（它是什么样的，你住在哪里，你拥有什么）。
@@ -111,14 +104,16 @@ exercises:
 
 | 代词 | 未完成过去时 | 中文 |
 |---|---|---|
-| ni | *…tzen* **nintzen** | 我过去常去/是/住 |
+| ni | *…tzen* **nintzen** | 我过去常去 |
 | zu | *…tzen* **zinen** | 你过去常去 |
-| hura | *…tzen* **zen** | 他/她/它过去常去/是 |
-| gu | *…tzen* **ginen** | 我们过去常去/是 |
+| hura | *…tzen* **zen** | 他/她/它过去常去 |
+| gu | *…tzen* **ginen** | 我们过去常去 |
 | zuek | *…tzen* **zineten** | 你们过去常去 |
 | haiek | *…tzen* **ziren** | 他们过去常去 |
 
 > *Garai hartan Donostian **bizi nintzen**.* — 那个时候我住在圣塞瓦斯蒂安。
+>
+> 注意：*bizi* 不用 *-tzen*（*bizi naiz* → *bizi nintzen*，那时住着），而“是”只是 *nintzen*（*irakasle nintzen*，那时是老师）。
 
 ## 使用助动词 NOR-NORK 的变位（及物动词）
 
@@ -133,12 +128,12 @@ exercises:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — 父亲每个星期天都会准备一顿特别的晚餐。
 
-## Burutua vs ez burutua：关键区别
+## Burutua vs ez-burutua：关键区别
 
 | 类型 | 形式 | 含义 |
 |---|---|---|
 | Burutua (完成) | partizipioa + 过去时助动词 | 一次性的、已结束的动作 |
-| Ez burutua (未完成) | -tzen + 过去时助动词 | 习惯或进行中的动作 |
+| Ez-burutua (未完成) | -tzen + 过去时助动词 | 习惯或进行中的动作 |
 
 对比：
 
@@ -182,9 +177,9 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — 昨天我去了 Irati 家，喝了杯咖啡，十二点回来了。
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 以前我每周都去 Irati 家。我们在那里喝咖啡，聊了很久。
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 以前我每周都去 Irati 家。我们在那里喝咖啡，聊了很久。
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — 昨天，我们正在喝咖啡的时候，电话响了。
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — 昨天，我们正在喝咖啡的时候，电话响了。
 
 ## 常见陷阱
 
@@ -192,4 +187,4 @@ exercises:
 2. **不要处处都加 *ari***：在巴斯克语中，未完成过去时已经涵盖了大部分描述性过去时的用法，无需添加 *ari*。
 3. **助动词**与分词形式 (*partizipio*) 使用的**相同** (*nintzen, nuen*)；唯一改变的是主动词的形式。
 
-> **实用总结：**如果句子回答的是“发生了什么？” → *partizipio + 助动词* (burutua)。如果回答的是“你通常做什么？”或“它是什么样的？” → *-tzen + 过去时助动词* (ez burutua)。如果回答的是“那一刻你正在做什么？” → *-tzen ari + izan 过去时* (puntukaria)。
+> **实用总结：**如果句子回答的是“发生了什么？” → *partizipio + 助动词* (burutua)。如果回答的是“你通常做什么？”或“它是什么样的？” → *-tzen + 过去时助动词* (ez-burutua)。如果回答的是“那一刻你正在做什么？” → *-tzen ari + izan 过去时* (puntukaria)。

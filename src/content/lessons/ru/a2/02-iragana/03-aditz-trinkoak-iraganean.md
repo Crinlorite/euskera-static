@@ -97,13 +97,13 @@ exercises:
 | *eduki* (иметь) | daukat | **neukan** | **zeukan** |
 | *jakin* (знать) | dakit | **nekien** | **zekien** |
 
-> Что у них общего: они начинаются на **n-** (я) или **z-** (3-е лицо, вежливое «ты» или «вы») и заканчиваются на **-en**. Это общая схема для синтетического прошедшего времени.
+> Что у них общего: они начинаются на **n-** (я) или **z-** (3-е лицо, вежливое «ты» или «вы») и заканчиваются на **-n**, показатель прошедшего времени: почти всегда **-en** (*nentorren, nengoen, nekien*) и **-an**, когда основа оканчивается на *-a* (*nindoan, neukan*). Это общая схема синтетического прошедшего времени.
 
-## *Joan* (идти) — полное спряжение в прошлом
+## *Joan* (идти)
 
 | Местоимение | Форма | Русский |
 |---|---|---|
-| ni | **nindoan** | шёл / шла (в процессе) |
+| ni | **nindoan** | шёл / шла |
 | zu | **zindoazen** | шёл / шла (ты) |
 | hura | **zihoan** | шёл / шла / шло |
 | gu | **gindoazen** | шли (мы) |
@@ -159,6 +159,6 @@ exercises:
 
 ## Мини-текст
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Педагогическое примечание:** на уровне А2 не нужно в совершенстве владеть всеми синтетическими формами. Важно **узнавать** их, когда они встречаются, и уметь использовать хотя бы *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Остальные закрепятся по мере чтения.

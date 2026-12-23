@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* vient de *arrain* (poisson). Le suffixe *-ra* indique la destination : « je vais à la poissonnerie ».'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: La boucherie = ___ (mot complet, au singulier avec l'article).
-  answers:
-  - harategia
-  - Harategia
-  explanation: De *haragi* (viande) + *-tegi* (lieu, variante de *-degi*) + *-a* (article).
+  prompt: "La boucherie = ___ (mot complet, au singulier avec l'article)."
+  answers: ["harategia", "Harategia"]
+  explanation: "De *haragi* (viande) + *-tegi* (lieu ; dans certains mots, après *n* ou *l*, c'est *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Quand tu vas faire les courses en Euskal Herria, chaque produit a généralement
 | *hipermerkatua* | hypermarché | grandes surfaces |
 | *azoka* / *plaza* | marché / place du marché | plusieurs étals |
 
-## L'indice caché : *-degi*
+## L'indice caché : *-tegi* / *-degi*
 
-De nombreux noms de magasins se terminent par **-degi**, un ancien suffixe qui signifie « endroit où il y a... » :
+De nombreux noms de magasins se terminent par **-tegi** (ou **-degi** après *n* ou *l*, comme dans *okindegi* et *arrandegi*), un ancien suffixe qui signifie « endroit où il y a... » :
 
 - *ogi* (pain) → **okindegia** (boulangerie)
 - *haragi* (viande) → **harategia** (boucherie)
 - *arrain* (poisson) → **arrandegia** (poissonnerie)
 - *gozo* (douceur) → **gozotegia** (pâtisserie)
 
-> Quand tu découvriras le modèle *-degi*, tu pourras reconnaître d'autres magasins même si tu ne les as jamais vus auparavant.
+> Quand tu découvriras le modèle *-tegi* / *-degi*, tu pourras reconnaître d'autres magasins même si tu ne les as jamais vus auparavant.
 
 ## Autres lieux utiles
 

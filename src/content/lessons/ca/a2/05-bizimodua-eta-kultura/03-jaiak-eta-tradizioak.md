@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" da…'
+  prompt: "\"San Joan sua\" da…"
   options:
-  - La festa del treball
-  - La foguera de Sant Joan
-  - El sopar de Sant Joan
-  - El mercat de Sant Joan
+    - "La festa del treball"
+    - "La foguera de Sant Joan"
+    - "El sopar de Sant Joan"
+    - "El mercat de Sant Joan"
   answer: 1
-  explanation: '*Sua* = el foc, la foguera. *San Juan sua* és la foguera tradicional del 23 de juny.'
+  explanation: "*Sua* = el foc, la foguera. *San Joan sua* és la foguera tradicional del 23 de juny."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" vol dir…'
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: la festa
-  - eu: ospakizuna
-    es: la celebració
-  - eu: tradizioa
-    es: la tradició
-  - eu: ohitura
-    es: el costum
-  - eu: sua
-    es: el foc / foguera
-  - eu: sukaldaritza
-    es: la gastronomia
-  - eu: dantza
-    es: la dansa
-  - eu: kantua
-    es: la cançó
-  - eu: bertsolaria
-    es: el bertsolari
-  - eu: San Juan sua
-    es: la foguera de Sant Joan
-  - eu: Olentzero
-    es: Olentzero (carboner de Nadal)
-  - eu: Korrika
-    es: Korrika (cursa pel basc)
-  - eu: aratusteak / inauteriak
-    es: carnavals
-  - eu: lehen
-    es: abans
-  - eu: orain
-    es: ara
-  - eu: aldatu
-    es: canviar
+    - { eu: "jaia", es: "la festa" }
+    - { eu: "ospakizuna", es: "la celebració" }
+    - { eu: "tradizioa", es: "la tradició" }
+    - { eu: "ohitura", es: "el costum" }
+    - { eu: "sua", es: "el foc / foguera" }
+    - { eu: "sukaldaritza", es: "la gastronomia" }
+    - { eu: "dantza", es: "la dansa" }
+    - { eu: "kantua", es: "la cançó" }
+    - { eu: "bertsolaria", es: "el bertsolari" }
+    - { eu: "San Joan sua", es: "la foguera de Sant Joan" }
+    - { eu: "Olentzero", es: "Olentzero (carboner de Nadal)" }
+    - { eu: "Korrika", es: "Korrika (cursa pel basc)" }
+    - { eu: "aratusteak / inauteriak", es: "carnavals" }
+    - { eu: "lehen", es: "abans" }
+    - { eu: "orain", es: "ara" }
+    - { eu: "aldatu", es: "canviar" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: '23 de juny: fogueres'
-  - eu: Olentzero
-    es: '24 de desembre: carboner'
-  - eu: Korrika
-    es: cursa pel basc
-  - eu: Aste Nagusia
-    es: Setmana Gran de Bilbao
-  - eu: Aratusteak
-    es: carnaval
-  - eu: Santa Ageda
-    es: càntics per les cases
+    - { eu: "San Joan", es: "23 de juny: fogueres" }
+    - { eu: "Olentzero", es: "24 de desembre: carboner" }
+    - { eu: "Korrika", es: "cursa pel basc" }
+    - { eu: "Aste Nagusia", es: "Setmana Gran de Bilbao" }
+    - { eu: "Aratusteak", es: "carnaval" }
+    - { eu: "Santa Agata", es: "càntics per les cases" }
 ---
 
 Aquesta lliçó et dona les eines per parlar de **festes i costums** i per **comparar èpoques i llocs** ("abans... ara", "tant a X com a Y"). És el vocabulari imprescindible per a qualsevol conversa cultural d'A2.
@@ -100,11 +78,11 @@ Aquesta lliçó et dona les eines per parlar de **festes i costums** i per **com
 
 | Data | Festa | Català breu |
 |---|---|---|
-| 23 de juny | *San Juan sua* | Foguera de Sant Joan |
+| 23 de juny | *San Joan sua* | Foguera de Sant Joan |
 | 31 de desembre | *Urtezahar* | Cap d'Any |
 | 24 de desembre | *Olentzero* | Personatge carboner que porta regals |
 | Febrer / març | *Inauteriak / Aratusteak* | Carnavals |
-| 5 de febrer | *Santa Ageda* | Cants tradicionals per les cases |
+| 5 de febrer | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionals per les cases |
 | Cada dos anys | *Korrika* | Cursa popular a favor del basc |
 | Agost | *Aste Nagusia* | Setmana Gran de Bilbao |
 | Local (cada poble) | *Herriko jaiak* | Festes del poble |
@@ -135,9 +113,9 @@ Aquesta lliçó et dona les eines per parlar de **festes i costums** i per **com
 | Dantzari | *dantzaria* |
 | Pelotari | *pilotaria* |
 | Aizkolari (tallador de troncs) | *aizkolaria* |
-| Harrijasotzaile (aixecador de pedres) | *harrijasotzaileak* |
+| Harri-jasotzaile (aixecador de pedres) | *harri-jasotzailea* |
 
-> **Nota cultural:** els *kirol-jaiak* (jocs rurals) són típics de les festes: aixecar pedres, tallar troncs amb destral, traineres, soka-tira (estirar la corda). Són un senyal d'identitat basc i apareixen a qualsevol programa festiu de poble.
+> **Nota cultural:** els *herri-kirolak* (esport rural) són típics de les festes: aixecar pedres, tallar troncs amb destral, traineres, sokatira (estirar la corda). Són un senyal d'identitat basc i apareixen a qualsevol programa festiu de poble.
 
 ## Comparar abans i ara: *lehen / orain*
 
@@ -165,7 +143,7 @@ La comparació cultural passa per aquestes dues paraules:
 | Ni a X ni a Y | *Ez X-(e)an, ez Y-(e)an* |
 | No només X, també Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La foguera de Sant Joan se celebra tant a Donostia com a Bilbao.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La foguera de Sant Joan se celebra tant a Donostia com a Bilbao.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — La Korrika se celebra tant a Hegoalde com a Iparralde.
 
@@ -175,17 +153,17 @@ Estructura útil:
 
 > **Festa + quan + on + què es fa + per què és especial**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## Mini-text comparatiu
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## Diàleg: comparar costums
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

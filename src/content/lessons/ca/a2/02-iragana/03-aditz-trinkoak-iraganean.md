@@ -97,15 +97,15 @@ Per als sis verbs sintètics clau, així queda el passat en 1a i 3a persona:
 | *eduki* (tenir) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> El que tenen en comú: comencen per **n-** (jo) o **z-** (3a persona, tu formal o vosaltres) i acaben en **-en**. És el patró general del passat sintètic.
+> El que tenen en comú: comencen per **n-** (jo) o **z-** (3a persona, tu formal o vosaltres) i acaben en **-n**, la marca de passat: gairebé sempre **-en** (*nentorren, nengoen, nekien*) i **-an** quan l'arrel acaba en *-a* (*nindoan, neukan*). És el patró general del passat sintètic.
 
-## *Joan* (anar) — passat complet
+## *Joan* (anar)
 
 | Pronom | Forma | Català |
 |---|---|---|
-| ni | **nindoan** | anava / vaig anar (en curs) |
-| zu | **zindoazen** | anaves / vas anar |
-| hura | **zihoan** | anava / va anar |
+| ni | **nindoan** | anava |
+| zu | **zindoazen** | anaves |
+| hura | **zihoan** | anava |
 | gu | **gindoazen** | anàvem |
 | zuek | **zindoazten** | anàveu |
 | haiek | **zihoazen** | anaven |
@@ -159,6 +159,6 @@ Altres verbs sintètics NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apareixen
 
 ## Mini-text
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Nota pedagògica:** no cal dominar totes les formes sintètiques en el nivell A2. L'important és **reconèixer-les** quan apareixen i saber utilitzar almenys *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. La resta s'anirà fixant amb la lectura.

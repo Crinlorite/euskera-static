@@ -130,7 +130,7 @@ Serwëer bi faral na a laaj:
 Salaad, sup ak ñebbe yu faral a feeñ:
 
 - *entsalada mistoa* — salaad bu boole
-- *errusiar entsalada* — salaad bu rusi
+- *entsalada errusiarra* — salaad bu rusi
 - *zopa* — sup
 - *porrusalda* — supu pore ak pombiteer
 - *babarrunak* — ñebbe
@@ -160,7 +160,8 @@ Deseer yu cosaan ci jatetxeak yu Bask:
 
 ## Edariak (naan)
 
-- *ardo gorria / beltza* — sàngara su xonq
+- *ardo beltza* — sàngara su xonq
+- *ardo gorria* — sàngara su rose walla klareet
 - *ardo zuria* — sàngara su weex
 - *garagardoa* — biyeer
 - *sagardoa* — sàngara su pom

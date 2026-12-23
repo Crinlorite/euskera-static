@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: одежда
-  - eu: oinetakoak
-    es: обувь
-  - eu: osagarriak
-    es: аксессуары
-  - eu: gerrikoa
-    es: ремень
-  - eu: eskularruak
-    es: перчатки
-  - eu: lepokoa
-    es: ожерелье / шарф
-  - eu: bufanda
-    es: шарф
-  - eu: txapela
-    es: берет
-  - eu: kapela
-    es: шляпа
-  - eu: neurria
-    es: размер
-  - eu: probatu
-    es: примерять
-  - eu: aldagela
-    es: примерочная
-  - eu: etxebizitza
-    es: жильё
-  - eu: pisua
-    es: квартира
-  - eu: alokairuan
-    es: в аренду / сдаётся
-  - eu: salgai
-    es: на продажу / продаётся
-  - eu: jabea
-    es: владелец
-  - eu: maizterra
-    es: арендатор
-  - eu: auzoa
-    es: район
-  - eu: lorategia
-    es: сад
-  - eu: terraza
-    es: терраса
-  - eu: garajea
-    es: гараж
+    - { eu: "jantziak", es: "одежда" }
+    - { eu: "oinetakoak", es: "обувь" }
+    - { eu: "osagarriak", es: "аксессуары" }
+    - { eu: "gerrikoa", es: "ремень" }
+    - { eu: "eskularruak", es: "перчатки" }
+    - { eu: "lepokoa", es: "ожерелье / шарф" }
+    - { eu: "bufanda", es: "шарф" }
+    - { eu: "txapela", es: "берет" }
+    - { eu: "kapela", es: "шляпа" }
+    - { eu: "neurria", es: "размер" }
+    - { eu: "probatu", es: "примерять" }
+    - { eu: "probagela", es: "примерочная" }
+    - { eu: "etxebizitza", es: "жильё" }
+    - { eu: "pisua", es: "квартира" }
+    - { eu: "alokairuan", es: "в аренду / сдаётся" }
+    - { eu: "salgai", es: "на продажу / продаётся" }
+    - { eu: "jabea", es: "владелец" }
+    - { eu: "maizterra", es: "арендатор" }
+    - { eu: "auzoa", es: "район" }
+    - { eu: "lorategia", es: "сад" }
+    - { eu: "terraza", es: "терраса" }
+    - { eu: "garajea", es: "гараж" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ exercises:
 | У вас есть на размер больше? | *Neurri **handiagorik** baduzu?* |
 | На размер меньше, пожалуйста | *Neurri txikiago bat, mesedez* |
 | Можно примерить? | *Proba dezaket?* |
-| Примерочная | *Aldagela* |
+| Примерочная | *Probagela* |
 | Сколько стоит? | *Zenbat balio du?* |
 | Это со скидкой | *Beherapenetan dago* |
 | Я это беру | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ exercises:
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

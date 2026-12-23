@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + czasownik z końcówką *-tzea*: (asko) gustatzen zait sukalda**tzea**. Ostatnia opcja myli koniugację NOR-NORI (*zait*, a nie *naiz*).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Lubię robić zdjęcia = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (robienie). Z *gustatzen zait* czasownik przyjmuje formę rzeczownikową z końcówką -tzea.
+  prompt: "Lubię robić zdjęcia = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (robienie). Z *gustatzen zait* czasownik przyjmuje formę rzeczownikową z końcówką -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Moje ulubione hobby to podróżowanie = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Cała koniugacja NOR-NORI, którą już znasz (*zait, zaio, zaigu…*), nadal tu
 | Malowanie / rysowanie | *margotzea / marraztea* |
 | Podróżowanie | *bidaiatzea* |
 | Dbanie o ogródek warzywny | *baratzea zaintzea* |
-| Gry wideo | *bideo-jokoak* |
+| Gry wideo | *bideojokoak* |
 | Szycie / robienie na drutach | *jostea / puntua egitea* |
 
 ## Pytanie i chwalenie się

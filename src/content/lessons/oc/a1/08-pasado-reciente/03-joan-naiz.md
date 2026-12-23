@@ -106,7 +106,7 @@ Aguesta ei **era règla fondamentau** deth basc e era dificultat principau d'agu
 | Intransitiu (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (è anada/anat) |
 | Transitiu (NOR-NORK) | ÒC | *ukan* (dut/duzu/du…) | *jan dut* (è menjat quauquarren) |
 
-> **Conselh practic:** se pòdes demandar "qué?" dempús deth vèrb (qué è menjat? qué è vist?), ei transitiu e va damb *dut*. Se non se pòt ("qué è anada/anat?" non foncione), ei intransitiu e va damb *naiz*.
+> **Conselh practic:** se pòdes demandar "qué?" dempús deth vèrb (qué è menjat? qué è vist?), ei transitiu e va damb *dut*. Se non se pòt ("qué è anada/anat?" non foncione), ei intransitiu e va damb *naiz*. Atencion: es vèrbs formats damb *egin* (*lan egin*, *lo egin*, *hitz egin*) van damb *dut* encara qu'en aranés non admetin eth "qué?": *lan egin dut*, *lo egin dut*.
 
 ## Vèrbs intransitius basics
 

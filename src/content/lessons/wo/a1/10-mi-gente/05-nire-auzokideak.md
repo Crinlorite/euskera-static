@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Ngir wone dëkkandoo bu màgget bu dëkk kenn, ban tëral moo gëna dëpp?
+  prompt: "Ngir wone dëkkandoo bu màgget bu dëkk kenn, ban tëral moo gëna dëpp?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Jëkk nga wone (Hau X da), gannaaw nga dolli xibaar (Bera Y da), te ci muj nga wax lan lay def (Bera Z egiten du).
+  explanation: "Jëkk nga wone (Hau X da), gannaaw nga dolli xibaar (Bera Y da), te ci muj nga wax lan lay def (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" mooy…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = retreet bu am 75 at. Tëral: "X-eko Y" dafay wone at/melokaan + tur.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Sama dëkkandoo yi mbaal nañu = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" walla "jatorrak" ñooy ñaari melokaan yu gëna bari ngir "ku mbaal" ci plireer.'
+  prompt: "Sama dëkkandoo yi mbaal nañu = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" walla \"jatorrak\" ñooy ñaari melokaan yu gëna bari ngir \"ku mbaal\" ci plireer. \"sinpatikoak\" itam mën na."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

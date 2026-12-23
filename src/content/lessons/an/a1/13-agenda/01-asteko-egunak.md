@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — fin de semana, literal "a final d''a semana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Voi a o chimnasio o luns" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* en días = "o". *Astelehenean* — "o luns".'
+  prompt: "\"Voi a o polideportivo o luns\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* en días = \"o\". *Astelehenean* — \"o luns\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Toz os luns" = ___'
@@ -105,7 +103,7 @@ Antes de charrar de plans y achenda, repasamos os días d'a semana y aprendemos 
 | *larunbata* | sabado | larun + bata |
 | *igandea* | domingo | día festivo historico |
 
-> **Pista pa memorizar:** a parola **aste** (semana) amaneixe a o principio d'os días laborals. *Astelehen-, astear-, asteazken-* cuasi contan en voz alta o principio, metat y final d'a semana.
+> **Pista pa memorizar:** a parola **aste** (semana) amaneixe a o principio d'os días laborals. *Astelehen-, astearte-, asteazken-* cuasi contan en voz alta o principio, metat y final d'a semana.
 
 ## Decir "o luns" — sufixo `-(e)an`
 
@@ -117,7 +115,7 @@ Pa datar un evento s'adhibe `-(e)an` a o día:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Pa frecuencia regular:
 - *larunbatero* — toz os sabados
 - *egunero* — toz os días
 - *astero* — todas as semanas
-- *astebururo* — todas as fins de semana
+- *asteburuero* — todas as fins de semana
 
 ## Día + actividat: exemplos
 
 | Basco | Aragonés |
 |---|---|
-| *Astelehenean kiroldegira noa.* | O luns voi a o chimnasio. |
+| *Astelehenean kiroldegira noa.* | O luns voi a o polideportivo. |
 | *Asteartean euskara klasea dut.* | O martz tiengo clase de basco. |
 | *Ostiralean parranda egiten dugu.* | O viernes salimos de fiesta. |
 | *Larunbatean familiaren etxera joango naiz.* | O sabado iré ta casa d'a familia. |

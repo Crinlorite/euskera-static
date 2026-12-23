@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + verbu en *-tzea*: (asko) gustatzen zait sukalda**tzea**. La última confunde''l NOR-NORI (zait, non naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Préstame sacar semeyes = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (el sacar). Con gustatzen zait, el verbu va nominalizáu en -tzea.
+  prompt: "Préstame sacar semeyes = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (el sacar). Con gustatzen zait, el verbu va nominalizáu en -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: La mio afición favorita ye viaxar = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Tolo NOR-NORI que yá sabes (*zait, zaio, zaigu…*) sigue mandando; solo camuda
 | Pintar / dibuxar | *margotzea / marraztea* |
 | Viaxar | *bidaiatzea* |
 | Curiar la güerta | *baratzea zaintzea* |
-| Los videoxuegos | *bideo-jokoak* |
+| Los videoxuegos | *bideojokoak* |
 | Coser / texer | *jostea / puntua egitea* |
 
 ## Preguntar y presumir

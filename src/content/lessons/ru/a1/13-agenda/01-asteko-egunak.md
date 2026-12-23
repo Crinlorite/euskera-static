@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — выходные, буквально «конец недели».'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: «Я иду в спортзал в понедельник» = ___ kiroldegira noa.
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* в днях недели = предлог «в». *Astelehenean* — «в понедельник».'
+  prompt: "«Я иду в спорткомплекс в понедельник» = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* в днях недели = предлог «в». *Astelehenean* — «в понедельник»."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: «Каждый понедельник» = ___
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | суббота | larun + bata |
 | *igandea* | воскресенье | исторически праздничный день |
 
-> **Подсказка для запоминания:** слово **aste** (неделя) стоит в начале названий рабочих дней. *Astelehen-, astear-, asteazken-* почти что считают вслух начало, середину и конец недели.
+> **Подсказка для запоминания:** слово **aste** (неделя) стоит в начале названий рабочих дней. *Astelehen-, astearte-, asteazken-* почти что считают вслух начало, середину и конец недели.
 
 ## Как сказать «в понедельник» — суффикс `-(e)an`
 
@@ -117,7 +115,7 @@ exercises:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ exercises:
 - *larunbatero* — каждую субботу
 - *egunero* — каждый день
 - *astero* — каждую неделю
-- *astebururo* — каждые выходные
+- *asteburuero* — каждые выходные
 
 ## День + занятие: примеры
 
 | Euskera | Русский |
 |---|---|
-| *Astelehenean kiroldegira noa.* | В понедельник я иду в спортзал. |
+| *Astelehenean kiroldegira noa.* | В понедельник я иду в спорткомплекс. |
 | *Asteartean euskara klasea dut.* | Во вторник у меня урок баскского. |
 | *Ostiralean parranda egiten dugu.* | В пятницу мы идём тусоваться. |
 | *Larunbatean familiaren etxera joango naiz.* | В субботу я поеду к родным. |

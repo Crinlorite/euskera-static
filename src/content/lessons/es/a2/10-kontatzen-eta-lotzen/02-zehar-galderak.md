@@ -75,7 +75,7 @@ Hasta hoy preguntabas de frente: *Etorriko da?* Ahora aprenderás a preguntar **
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Cómo se pega la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Si acaba en vocal, -n; el resto, -en. Tu oído lo hará solo en dos días.)
+Cómo se pega la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (No hay regla de una línea: *da, gara, zara, dira* cambian la *-a* por *-en*; *du, dago* y las acabadas en consonante añaden *-en*; las que acaban en marca de persona —*duzu, dugu, dute*— y *dauka*, solo *-n*; la *-t* final pasa a *-da-*. Tu oído lo hará solo en dos días.)
 
 ## "Ea" — la palabra comodín
 
@@ -115,6 +115,6 @@ No confundas la pregunta indirecta con la afirmación indirecta (unidad 04):
 
 > *Esan dit etorriko **dela**.* — Me ha dicho **que** vendrá. (afirmación → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Me ha preguntado **si** vendré. (pregunta → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Me ha preguntado **si** vendrá. (pregunta → **-n**)
 
 **Que = -la · Si = (ea) -n.** Con esa chuleta, esta lección está ganada.

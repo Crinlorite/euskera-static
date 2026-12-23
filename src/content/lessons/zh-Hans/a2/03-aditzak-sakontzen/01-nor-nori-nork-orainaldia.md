@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = “我告诉他/她了” — 中间的 -o- 标记了第三人称的 NORI。'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: 我给 Ainara 买了一件礼物 = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 第一人称，其中 NORI = 他/她。并且 *Ainarari* 带有 NORI 标记 -ari。'
+  prompt: "我给 Ainara 买了一件礼物 = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 第一人称，其中 NORI = 他/她。并且 *Ainarari* 带有 NORI 标记：*Ainara* + *-ri*。"
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ NOR 为单数 (“它”) 的表格。行 = 对谁 (NORI)，列 = 谁做 (NORK)�
 
 NOR-NORI-NORK 的主语是作格 (与 NOR-NORK 中一样)：
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander 给了 Ainara 一件礼物。
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander 给了 Ainara 一件礼物。
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — 爷爷给儿子讲了一个故事。
 

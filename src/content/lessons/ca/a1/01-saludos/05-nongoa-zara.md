@@ -82,7 +82,7 @@ Per a l'origen, fes servir **Nongoa zara?** i respon amb el lloc + sufix **`-(e)
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Després de consonant, el sufix s'adapta ortogràficament (*Madril* → *Madrilgoa*). Amb la pràctica surt sol.
+> Després de **-n** o **-l** la *k* del sufix passa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Després de les altres consonants continua sent *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Amb la pràctica surt sol.
 
 ## Residència: Non bizi zara? → ...n bizi naiz
 

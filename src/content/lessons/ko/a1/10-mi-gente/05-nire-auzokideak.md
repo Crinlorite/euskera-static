@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: 혼자 사는 나이 든 이웃을 소개할 때, 어떤 순서가 가장 자연스러울까요?
+  prompt: "혼자 사는 나이 든 이웃을 소개할 때, 어떤 순서가 가장 자연스러울까요?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: 먼저 소개하고(*Hau X da*), 그 다음 정보를 추가하고(*Bera Y da*), 마지막으로 무엇을 하는지 말합니다(*Bera Z egiten du*).
+  explanation: "먼저 소개하고(*Hau X da*), 그 다음 정보를 추가하고(*Bera Y da*), 마지막으로 무엇을 하는지 말합니다(*Berak Z egiten du*)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da"는... 라는 뜻입니다.'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = 75세의 은퇴자. 구조: "X-eko Y"는 나이/속성 + 명사를 나타냅니다.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: 내 이웃들은 친절하다 = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" 또는 "jatorrak"은 복수형으로 "상냥한/친절한"을 의미하는 가장 많이 사용되는 두 형용사입니다.'
+  prompt: "내 이웃들은 친절하다 = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" 또는 \"jatorrak\"은 복수형으로 \"상냥한/친절한\"을 의미하는 가장 많이 사용되는 두 형용사입니다. \"sinpatikoak\"도 됩니다."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

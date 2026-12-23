@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" maanaam mooy…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" maanaam mooy…"
   options:
-  - Jënd naa kadóo bu jóge ci xarit
-  - Jënd naa kadóo ngir xarit
-  - Jënd naa kadóo ak xarit
-  - Jënd naa kadóo ndax xarit
+    - "Jënd naa kadóo bu jóge ci xarit bi"
+    - "Jënd naa kadóo ngir xarit bi"
+    - "Jënd naa kadóo ak xarit bi"
+    - "Jënd naa kadóo ndax xarit bi"
   answer: 1
-  explanation: 'Sufiks *-rentzat* mooy kas bi: "ngir X". *Lagunarentzat* = ngir xarit bi.'
+  explanation: "Sufiks *-rentzat* mooy kas bi: \"ngir X\". *Lagunarentzat* = ngir xarit bi."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Lan mooy maanaa "Bilboraino joan zen"?
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* wone na jëme bu jege ("jëm"). *Mendirantz* = jëm tund.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Ndax xarit bi = lagun___ .
-  answers:
-  - arengatik
-  explanation: Kas bu sabab NORENGATIK = -engatik. *Lagunarengatik* = ndax xarit bi.
+  prompt: "Ndax xarit bi = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Kas bu sabab NORENGATIK. Ci siŋgileer mën na am *-ren-* walla amul: *lagunarengatik* = *lagunagatik* = ndax xarit bi. Ci plireer, *-engatik*: *lagunengatik* = ndax xarit yi."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: ngir (ku ko jot, NORENTZAT)
-  - eu: -(r)aino
-    es: ba (NORAINO)
-  - eu: -(r)antz
-    es: jëm (NORANTZ)
-  - eu: -engatik
-    es: ndax (NORENGATIK)
-  - eu: -(e)ko
-    es: bu (bérab/jamono, NONGO/NOIZKO)
-  - eu: niretzat
-    es: ngir man
-  - eu: guretzat
-    es: ngir nun
-  - eu: mendira arte = mendiraino
-    es: ba tund
-  - eu: etxerantz
-    es: jëm kër
-  - eu: zergatik
-    es: lutax? (sabab)
-  - eu: Bilboko
-    es: bu Bilbao (melokaan)
-  - eu: gaurko
-    es: bu téy
-  - eu: atzoko
-    es: bu démb
+    - { eu: "-(r)entzat", es: "ngir (ku ko jot, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "ba (NORAINO)" }
+    - { eu: "-(r)antz", es: "jëm (NORANTZ)" }
+    - { eu: "-engatik", es: "ndax (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "bu (bérab/jamono, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "ngir man" }
+    - { eu: "guretzat", es: "ngir nun" }
+    - { eu: "mendiraino", es: "ba tund" }
+    - { eu: "etxerantz", es: "jëm kër" }
+    - { eu: "zergatik", es: "lutax? (sabab)" }
+    - { eu: "Bilboko", es: "bu Bilbao (melokaan)" }
+    - { eu: "gaurko", es: "bu téy" }
+    - { eu: "atzoko", es: "bu démb" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Njàng bii bu boole dafay seetati **ñent deklinasooŋ** (déclinaison) **yu bee
 
 | Tur | Anam | Wolof |
 |---|---|---|
-| niretzat | *niretzat* | ngir man |
-| zuretzat | *zuretzat* | ngir yow |
-| beretzat / harentzat | *beretzat* | ngir moom |
-| guretzat | *guretzat* | ngir nun |
-| zuentzat | *zuentzat* | ngir yeen |
-| haientzat | *haientzat* | ngir ñoom |
+| ni | *niretzat* | ngir man |
+| zu | *zuretzat* | ngir yow |
+| bera / hura | *beretzat* / *harentzat* | ngir moom |
+| gu | *guretzat* | ngir nun |
+| zuek | *zuentzat* | ngir yeen |
+| haiek | *haientzat* | ngir ñoom |
 | Lander | *Landerrentzat* | ngir Lander |
 | yaay bi | *amarentzat* | ngir yaay bi |
 | xarit yi | *lagunentzat* | ngir xarit yi |
@@ -142,7 +128,7 @@ Njàng bii bu boole dafay seetati **ñent deklinasooŋ** (déclinaison) **yu bee
 | Jëm tund | *mendi**rantz*** |
 | Jëm kër | *etxe**rantz*** |
 | Jëm bëj-saalum | *hego**rantz*** |
-| Jëm yow | *zu**rantz*** |
+| Jëm yow | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Jëm woon naa kër.
 >
@@ -156,9 +142,9 @@ Ngir laaj sabab: **zergatik?** (lutax?). Ngir tontu ak tur: **-engatik**.
 
 | Tur | Anam | Wolof |
 |---|---|---|
-| nigatik | *nigatik* | ndax man (sabab) |
-| zugatik | *zugatik* | ndax yow |
-| beragatik / harengatik | *beragatik* | ndax moom |
+| ni | *nigatik* | ndax man (sabab) |
+| zu | *zugatik* | ndax yow |
+| bera / hura | *beragatik* / *harengatik* | ndax moom |
 | Lander | *Landerrengatik* | ndax Lander |
 | yaay bi | *amarengatik* | ndax yaay bi |
 | mbëggeel | *maitasunarengatik* | ndax mbëggeel |
@@ -170,7 +156,7 @@ Ngir laaj sabab: **zergatik?** (lutax?). Ngir tontu ak tur: **-engatik**.
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Lutax nga ko def? — Ndax yow.
 
-> **Kàddu:** téqal *-engatik* (sabab: "ndax") ak *-rentzat* (ku ko jot: "ngir"). Ci euskera ñaar yu wuute lañu. Wolof itam téq na leen: **ndax** ak **ngir**.
+> **Kàddu:** téqal *-engatik* (sabab: "ndax", "ndax tooñ") ak *-rentzat* (ku ko jot: "ngir"). Ni ci wolof la: *zuregatik egin dut* = def naa ko **ndax** yaw; *zuretzat egin dut* = def naa ko **ngir** yaw.
 
 ## NONGO / NOIZKO — fan / kañ
 
@@ -184,7 +170,7 @@ Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu bérab walla 
 | Egzame **bu** ëllëg | *Bihar**ko** azterketa* |
 | Xew **bu** sulet | *Uztaileko jaia* |
 
-> Mooy **kas** (cas) **NONGO/NOIZKO** (-ko / -tako gannaaw konsonan): "fan" / "kañ" ci melokaan.
+> Mooy **kas** (cas) **NONGO/NOIZKO** (-ko gannaaw vokàl: *Bilboko, etxeko*; -eko gannaaw konsonan: *uztaileko*; ak abverb, -ko walla -go: *gaurko, oraingo*): "fan" / "kañ" ci melokaan.
 
 | Anam | Ngir lan |
 |---|---|
@@ -206,7 +192,7 @@ Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu bérab walla 
 | NORANTZ | -rantz | jëm fan? | *etxerantz* |
 | NORENGATIK | -engatik | ndax kan / lan? | *euriagatik* |
 | NONGO | -ko | fan (melokaan)? | *Donostiako* |
-| NOIZKO | -ko / -tako | kañ? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | kañ? | *gaurko, atzoko, oraingo* |
 
 ## Kàddu bu gàtt bu boole
 
@@ -231,9 +217,9 @@ Léegi mën nga jëfandikoo kas yu njëkk yépp:
 | NORAINO | ba fan? | -raino | *etxeraino* |
 | NORANTZ | jëm fan? | -rantz | *etxerantz* |
 | NORENGATIK | ndax kan? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | ënsitirumaantal (instrumental) | -z | *etxez* |
+| ZEREZ / ZERTAZ | ënsitirumaantal (instrumental) | -z | *etxez* |
 | -RIK | partitif (partitif) (negasooŋ) | -rik | *etxerik (ez dago)* |
 
-> **Def A2:** bindal benn kàddu ci kas bu ne, ak tur *Garazi*. Dinga gis naka màndarga bu euskera yépp di dox ci benn nit.
+> **Def A2:** bindal benn kàddu ci kas bu ne, ak tur *herri* (dëkk). Dinga gis naka màndarga bu euskera yépp di dox ci benn baat.
 
 > **Kàddu ci njàng:** deklinasooŋ yii "bunt lañu jëm B1": bu nga leen moom, mën nga tabax kàddu yu bare xibaar (bérab, sabab, melokaan, jëme). Ci B1 dees na xóot jëfandikoo yu xóot, te yokk yeneen (ënsitirumaantal ak maanaa bu sabab, partitif bu yaatu).

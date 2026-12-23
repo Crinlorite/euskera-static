@@ -23,9 +23,9 @@ exercises:
     explanation: '*Harrera* = la recepción (de *hartu*, recibir). Las otras: piscina, cocina y ascensor.'
   - id: ex-a2-bi3-fb1
     type: fill-in-blank
-    prompt: 'He hecho una reserva para dos noches = bi gauetarako ___ egin dut.'
+    prompt: 'He hecho una reserva para dos noches = bi gautarako ___ egin dut.'
     answers: [erreserba]
-    explanation: '*Erreserba egin* = hacer una reserva. *Bi gauetarako* = para dos noches (destinativo -rako).'
+    explanation: '*Erreserba egin* = hacer una reserva. *Bi gautarako* = para dos noches (destinativo: con *bi*, *gau* va en indefinido, *gau-tarako*).'
   - id: ex-a2-bi3-fb2
     type: fill-in-blank
     prompt: '¿A qué hora hay que dejar la habitación? = zer ordutan utzi behar da ___?'
@@ -75,9 +75,9 @@ Ya sabes llegar; ahora toca **dormir**. Del hotel a la casa rural (*landetxea* �
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Hola, querría hacer una reserva para el próximo fin de semana.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Una habitación doble, para dos noches, por favor.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Una habitación doble, para dos noches, por favor.
 >
-> ***Gosaria barne** dago?* — ¿Está incluido el desayuno?
+> ***Gosaria barne** da?* — ¿Está incluido el desayuno?
 >
 > ***Zenbat da gaua**?* — ¿Cuánto es la noche?
 
@@ -85,7 +85,7 @@ La pieza gramatical de la lección es el **destinativo -rako / -etarako** (para)
 
 ## En la recepción
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

@@ -102,7 +102,7 @@ Tà parlar de plans cau dominar es marcaires temporaus. Ací as es der ais passa
 | *gaur* | aué |
 | *bihar* | deman |
 | *etzi* | deman passat |
-| *etziluma / etzidamu* | "delà deman passat" (pòc emplegat) |
+| *etzidamu* | "delà deman passat" (pòc emplegat) |
 
 Tres mots cuerts (*atzo, gaur, bihar*) e *etzi* — damb açò resolgues quasi quinsevolha conversacion quotidiana sus dates.
 

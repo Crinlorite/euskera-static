@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — pase bu jeexul ak melokaan bu ci yoon
+title: "Iragan ez-burutua — pase bu jeexul ak melokaan bu ci yoon"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'Mooy wuute bu am solo ci A2: partizipioa = jëf bu benn yoon; -tzen + jëf ju taxaw ci pase = lu doon walla jëf bu ci yoon.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Bu ndaw daan naa foore futbol = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Ngir lu doon ci pase: jëf ci *-tzen* + jëf ju taxaw ci pase.'
+  prompt: "Bu ndaw daan naa foore futbol = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Ngir lu doon ci pase: jëf ci *-tzen* + jëf ju taxaw ci pase. *Jokatu* = po (sport): *futbolean jokatzen nuen*. *futbolean egiten nuen* itam mën na."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: Doon naa lekk ba mu ñëwee = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* mooy "doon naa def". Melokaan bu ci yoon ci pase.'
+  prompt: "Man, doon naa lekk ba mu ñëwee = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* mooy \"doon naa def\". Melokaan bu ci yoon ci pase."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: dem naa (benn yoon)
-  - eu: Joaten nintzen
-    es: daan naa dem
-  - eu: Joan nuen autoa
-    es: (baaxul)
-  - eu: Joaten ari nintzen
-    es: doon naa dem
-  - eu: Bizi nintzen Bilbon
-    es: daan naa dëkk ci Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: démb dem naa Bilbao
+    - { eu: "Joan nintzen", es: "dem naa (benn yoon)" }
+    - { eu: "Joaten nintzen", es: "daan naa dem" }
+    - { eu: "Joan naiz", es: "Dem naa" }
+    - { eu: "Joaten ari nintzen", es: "doon naa dem" }
+    - { eu: "Bizi nintzen Bilbon", es: "daan naa dëkk ci Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "démb dem naa Bilbao" }
 ---
 
-**Pase bu jeexul** bu euskera (*iragan ez burutua*) di nettali, ci anam bu yaatu, jëf yu mel ni lekk, dëkk, dem, liggéey ci jamono bu weesu. Dafay taxaw ngir nettali:
+**Pase bu jeexul** bu euskera (*iragan ez-burutua*) di nettali, ci anam bu yaatu, jëf yu mel ni lekk, dëkk, dem, liggéey ci jamono bu weesu. Dafay taxaw ngir nettali:
 
 - **Lu doon ci pase** (li nga daan def).
 - **Nettali** (naka mu nekke, fu nga dëkk, lan nga am).
@@ -111,14 +103,16 @@ Seetal prezan ak pase bu jeexul:
 
 | Wuutu-tur | Pase bu jeexul | Wolof |
 |---|---|---|
-| ni | *…tzen* **nintzen** | daan naa (dem / nekk / dëkk) |
+| ni | *…tzen* **nintzen** | man, daan naa dem |
 | zu | *…tzen* **zinen** | daan nga dem |
-| hura | *…tzen* **zen** | daan na dem / nekkoon na |
-| gu | *…tzen* **ginen** | daan nanu dem / nekkoon nanu |
+| hura | *…tzen* **zen** | daan na dem |
+| gu | *…tzen* **ginen** | daan nanu dem |
 | zuek | *…tzen* **zineten** | daan ngeen dem |
 | haiek | *…tzen* **ziren** | daan nañu dem |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Ci jamono yooyu daan naa dëkk ci Donostia.
+>
+> Moytul: *bizi* deesul ko jëfandikoo ak *-tzen* (*bizi naiz* → *bizi nintzen*, dëkkoon naa), te "nekkoon naa" mooy *nintzen* rekk (*irakasle nintzen*, jàngalekat laa woon).
 
 ## Konjugesooŋ ak jëf ju taxaw NOR-NORK (jëf yu am obje (transitif))
 
@@ -133,12 +127,12 @@ Seetal prezan ak pase bu jeexul:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Baay bi daan na togg reer bu rafet dibéer bu ne.
 
-## Burutua ak ez burutua: wuute bu am solo
+## Burutua ak ez-burutua: wuute bu am solo
 
 | Xeet | Melokaan | Maanaa |
 |---|---|---|
 | Burutua (bu jeex) | partizipioa + jëf ju taxaw ci pase | jëf bu benn yoon, bu jeex |
-| Ez burutua (pase bu jeexul) | -tzen + jëf ju taxaw ci pase | lu doon walla jëf bu ci yoon |
+| Ez-burutua (pase bu jeexul) | -tzen + jëf ju taxaw ci pase | lu doon walla jëf bu ci yoon |
 
 Seetal:
 
@@ -182,9 +176,9 @@ Firndeer yii dañuy dëddu kàddu gi jëm pase bu jeexul / lu doon:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Démb dem naa kër Irati, naan naa kafe, te dellu naa ci fukk ak ñaar.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Bu njëkk daan naa dem kër Irati ayubés bu ne. Fa daan nanu naan kafe te daan nanu wax lu yàgg.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Bu njëkk daan naa dem kër Irati ayubés bu ne. Fa daan nanu naan kafe te daan nanu wax lu yàgg.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Démb, bi ñu doon naan kafe, telefon bi woo na.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Démb, bi ñu doon naan kafe, telefon bi woo na.
 
 ## Yeer yu faral
 
@@ -192,4 +186,4 @@ Firndeer yii dañuy dëddu kàddu gi jëm pase bu jeexul / lu doon:
 2. **Bul tekki baat ci baat "doon nekk"**: ci euskera pase bu jeexul dafay ëmb lu bare ci nettali bu pase, soxlawul nga yokk *ari*.
 3. **Jëf ju taxaw bi mooy benn** ak bu partisip (participe) (*nintzen, nuen*); li wéer mooy melokaan bu jëf bu mag.
 
-> **Misaal bu jëf:** bu kàddu gi tontu "lan la am?" → *partisip + jëf ju taxaw* (burutua). Bu tontu "lan nga daan def?" walla "naka mu nekke?" → *-tzen + jëf ju taxaw ci pase* (ez burutua). Bu tontu "lan nga doon def ci waxtu woowu?" → *-tzen ari + izan ci pase* (puntukaria).
+> **Misaal bu jëf:** bu kàddu gi tontu "lan la am?" → *partizipio + jëf ju taxaw* (burutua). Bu tontu "lan nga daan def?" walla "naka mu nekke?" → *-tzen + jëf ju taxaw ci pase* (ez-burutua). Bu tontu "lan nga doon def ci waxtu woowu?" → *-tzen ari + izan ci pase* (puntukaria).

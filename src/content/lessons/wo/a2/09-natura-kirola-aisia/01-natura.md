@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = yoon bu xat (bide + zidor, yoon bu xat). Foofa mendizale bu dëgg di dox.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: Dex bi jaare na ci xur bi = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = xur bi; ak -tik: haranetik. Ndimbal bi jox la baat bi; yow nga teg reen bi.'
+  prompt: "Dex bi jaare na ci xur bi = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = xur bi; ak -tik: haran**e**tik (gannaaw konsonan, tur yu bare dañuy duggal -e- bu lëkk; xoolal mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Wàcc nanu kaw bu tund = gailurretik ___ gara.

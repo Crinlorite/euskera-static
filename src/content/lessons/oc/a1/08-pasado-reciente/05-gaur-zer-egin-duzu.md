@@ -36,11 +36,9 @@ exercises:
   explanation: 'En euskèra eth subjècte des vèrbs transitius pòrte era marca NORK (-k): Mikel**ek** a liejut eth diari.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Èi dejuat torrades e cafè = Tostadak eta kafea ___ ___ (aumplís: partizipio + auxiliar entà "jo").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Entà "préner/minjar diuèrses causes" s''emplegue *ditut* (auxiliar plurau d''ukan): *hartu/jan ditut*.'
+  prompt: "Èi dejuat torrades e cafè = Tostadak eta kafea ___ ___ (aumplís: partizipio + auxiliar entà \"jo\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Entà \"préner/minjar diuèrses causes\" s'emplegue *ditut* (auxiliar plurau d'ukan): *hartu/jan ditut*. Tanben vau *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Sò anat ar euskaltegi a pè = Euskaltegira oinez ___ ___ (aumplís: partizipio + auxiliar).'
@@ -122,9 +120,9 @@ Seguís era madeisha plantilha mès damb era tua informacion reau. Repassa agues
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ei intransitiu, va damb *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ei transitiu: subjècte damb -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se vòs passat recent, sense *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complet) | Damb *atzo* e autri periòdes ja barrats s'emplegue eth passat complet; eth passat recent ei entà uei. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complet) | Damb *atzo* e autri periòdes ja barrats s'emplegue en Hegoalde eth passat complet; eth passat recent ei entà uei. |
 
-> **Nòta:** entàs accions d'ièr s'emplegue eth passat complet (*joan nintzen*, *jan nuen*), qu'ei pròpri deth nivèu A2. En A1 centra-te en condar çò de **uei** damb eth passat recent; se bèth còp dides *atzo joan naiz* te compreneràn, mès çò estandard ei *atzo joan nintzen*.
+> **Nòta:** entàs accions d'ièr s'emplegue eth passat complet (*joan nintzen*, *jan nuen*), qu'ei pròpri deth nivèu A2. En A1 centra-te en condar çò de **uei** damb eth passat recent; se bèth còp dides *atzo joan naiz* te compreneràn (en Iparralde se ditz atau), mès en Hegoalde çò normau ei *atzo joan nintzen*.
 
 ## Combinant-ac damb er abituau
 

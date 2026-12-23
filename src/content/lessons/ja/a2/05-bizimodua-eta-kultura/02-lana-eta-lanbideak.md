@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: 仕事
-  - eu: lanbidea
-    es: 職業
-  - eu: soldata / lansaria
-    es: 給料
-  - eu: lanaldia
-    es: 勤務時間
-  - eu: lanaldi osokoa
-    es: フルタイム勤務
-  - eu: lanaldi erdikoa
-    es: パートタイム勤務
-  - eu: lankidea
-    es: 同僚
-  - eu: nagusia
-    es: 上司
-  - eu: langilea
-    es: 労働者、従業員
-  - eu: enpresa
-    es: 会社
-  - eu: kontratua
-    es: 契約
-  - eu: oporrak
-    es: 休暇
-  - eu: lan-elkarrizketa
-    es: 就職の面接
-  - eu: curriculuma
-    es: 履歴書
-  - eu: esperientzia
-    es: 経験
-  - eu: lanpostua
-    es: 職、役職
-  - eu: lanbide elkargoa
-    es: 専門職協会
+    - { eu: "lana", es: "仕事" }
+    - { eu: "lanbidea", es: "職業" }
+    - { eu: "soldata / lansaria", es: "給料" }
+    - { eu: "lanaldia", es: "勤務時間" }
+    - { eu: "lanaldi osoa", es: "フルタイム勤務" }
+    - { eu: "lanaldi erdia", es: "パートタイム勤務" }
+    - { eu: "lankidea", es: "同僚" }
+    - { eu: "nagusia", es: "上司" }
+    - { eu: "langilea", es: "労働者、従業員" }
+    - { eu: "enpresa", es: "会社" }
+    - { eu: "kontratua", es: "契約" }
+    - { eu: "oporrak", es: "休暇" }
+    - { eu: "lan-elkarrizketa", es: "就職の面接" }
+    - { eu: "curriculuma", es: "履歴書" }
+    - { eu: "esperientzia", es: "経験" }
+    - { eu: "lanpostua", es: "職、役職" }
+    - { eu: "lanbide elkargoa", es: "専門職協会" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1では基本的な職業（*medikua, ikaslea, irakaslea, sukaldaria*）を学�
 | 販売員 | *saltzailea* |
 | 左官、建設作業員 | *igeltseroa* |
 | 配管工 | *iturgina* |
-| 電気技師 | *elektrizista* |
+| 電気技師 | *elektrikaria* |
 
 > **ヒント：**多くの職業は **-le**, **-tzaile** o **-ari** で終わります：*saltzaile, irakasle, gidari, sukaldari, kazetari*。これらは生産的な接尾辞です。
 

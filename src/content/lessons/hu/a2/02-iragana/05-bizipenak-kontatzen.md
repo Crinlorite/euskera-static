@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = először; *gero* = aztán; *azkenean* = végül. Ez a cselekvések összefűzésének sztenderd sora.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Ha egy történetben a háttérről, a jelenetről beszélsz (milyen volt a nap, hol voltak), melyik múlt időt használod?
+  prompt: "Ha egy történetben a háttérről, a jelenetről beszélsz (milyen volt a nap, hol voltak), melyik múlt időt használod?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Jelen idő
-  - Közelmúlt (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Jelen idő"
+    - "Közelmúlt (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: A jelenet, a leírás és a szokások folyamatos múltban állnak. A történetet előrevivő egyszeri cselekvések burutua-ban.
+  explanation: "A jelenet, a leírás és a szokások folyamatos múltban állnak. A történetet előrevivő egyszeri cselekvések burutua-ban."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Egy hónapja elmentem Donostiába = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Ez a lecke **összefoglaló jellegű**: a befejezett múltat, a folyamatos múlt
 Ami már megvan:
 
 - *Iragan burutua* (1. és 2. lecke): egyszeri esemény.
-- *Iragan ez burutua* (4. lecke): szokás vagy leírás.
+- *Iragan ez-burutua* (4. lecke): szokás vagy leírás.
 - Szintetikus igék múlt időben (3. lecke): folyamatban lévő jeleneteket írnak le.
 - A múlt időhatározói (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ Ezek a szerkezetek minden életrajzban vagy személyes beszámolóban előfordul
 Figyeld meg a koreográfiát:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (egyszeri cselekvések).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (jelenet, háttér, szokás).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (jelenet, háttér, szokás).
 
 ## Hogyan építsd fel a saját történetedet
 
@@ -189,6 +189,6 @@ Gyakorlati recept az A2 szinthez:
 | Milyen volt a falud? | *Nolakoa zen zure herria?* |
 | Miért költöztél el? | *Zergatik aldatu zinen etxez?* |
 
-> **A2-es kihívás:** írd meg a saját mini-életrajzodat öt mondatban, a burutua és az ez burutua keverésével. Kezdd a *jaio nintzen*-nel, folytasd a gyerekkorod jelenetével (*bizi ginen, etxean...*), fűzz össze három kulcseseményt, és zárd jelen időben.
+> **A2-es kihívás:** írd meg a saját mini-életrajzodat öt mondatban, a burutua és az ez-burutua keverésével. Kezdd a *jaio nintzen*-nel, folytasd a gyerekkorod jelenetével (*bizi ginen, etxean...*), fűzz össze három kulcseseményt, és zárd jelen időben.
 
 > **Kulturális megjegyzés:** az életrajzok és a *bizipen-kontaketak* (élménybeszámolók) nagyon gyakori műfajok a felnőttkori baszk nyelvtanulásban. Szinte minden A2-es tankönyvben vannak interjúk idős emberekkel, írókkal, sportolókkal. Ez a legjobb módja a múlt idő megszilárdításának — és közben olyan kulturális alakokat is felfedezhetsz, mint Bernardo Atxaga, Itziar Ituño vagy Mikel Erentxun.

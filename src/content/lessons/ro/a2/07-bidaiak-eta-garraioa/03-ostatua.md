@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = recepția (de la *hartu*, a primi). Celelalte: piscină, bucătărie și lift.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: Am făcut o rezervare pentru două nopți = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = a face o rezervare. *Bi gauetarako* = pentru două nopți (destinativul -rako).'
+  prompt: "Am făcut o rezervare pentru două nopți = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = a face o rezervare. *Bi gautarako* = pentru două nopți (destinativ: cu *bi*, *gau* stă la nedefinit, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: La ce oră trebuie eliberată camera? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ exercises:
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Bună, aș dori să fac o rezervare pentru weekendul viitor.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — O cameră dublă, pentru două nopți, vă rog.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — O cameră dublă, pentru două nopți, vă rog.
 >
-> ***Gosaria barne** dago?* — Micul dejun este inclus?
+> ***Gosaria barne** da?* — Micul dejun este inclus?
 >
 > ***Zenbat da gaua**?* — Cât costă o noapte?
 
@@ -116,7 +115,7 @@ Elementul gramatical al lecției este **destinativul -rako / -etarako** (pentru)
 
 ## La recepție
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

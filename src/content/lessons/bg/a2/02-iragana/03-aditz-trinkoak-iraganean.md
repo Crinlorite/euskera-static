@@ -97,9 +97,9 @@ exercises:
 | *eduki* (имам) | daukat | **neukan** | **zeukan** |
 | *jakin* (знам) | dakit | **nekien** | **zekien** |
 
-> Общото помежду им: започват с **n-** (аз) или **z-** (3-то лице, учтиво "Вие" или "вие") и завършват на **-en**. Това е общият модел на синтетичното минало време.
+> Общото помежду им: започват с **n-** (аз) или **z-** (3-то лице, учтиво "Вие" или "вие") и завършват на **-n**, белегът за минало: почти винаги **-en** (*nentorren, nengoen, nekien*) и **-an**, когато коренът завършва на *-a* (*nindoan, neukan*). Това е общият модел на синтетичното минало време.
 
-## *Joan* (отивам) — цялото минало време
+## *Joan* (отивам)
 
 | Местоимение | Форма | Български |
 |---|---|---|
@@ -159,6 +159,6 @@ exercises:
 
 ## Мини текст
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Педагогическа бележка:** на ниво A2 не е нужно да владееш всички синтетични форми. Важното е да ги **разпознаваш**, когато се появят, и да използваш поне *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Останалите ще се затвърдят с четенето.

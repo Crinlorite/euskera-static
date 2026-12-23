@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: 의류
-  - eu: oinetakoak
-    es: 신발류
-  - eu: osagarriak
-    es: 액세서리
-  - eu: gerrikoa
-    es: 벨트
-  - eu: eskularruak
-    es: 장갑
-  - eu: lepokoa
-    es: 목걸이 / 목도리
-  - eu: bufanda
-    es: 목도리
-  - eu: txapela
-    es: 베레모
-  - eu: kapela
-    es: 모자
-  - eu: neurria
-    es: 사이즈 / 치수
-  - eu: probatu
-    es: 입어보다
-  - eu: aldagela
-    es: 탈의실
-  - eu: etxebizitza
-    es: 주거
-  - eu: pisua
-    es: 아파트
-  - eu: alokairuan
-    es: 임대 중
-  - eu: salgai
-    es: 매매 중
-  - eu: jabea
-    es: 집주인
-  - eu: maizterra
-    es: 세입자
-  - eu: auzoa
-    es: 동네
-  - eu: lorategia
-    es: 정원
-  - eu: terraza
-    es: 테라스
-  - eu: garajea
-    es: 차고
+    - { eu: "jantziak", es: "의류" }
+    - { eu: "oinetakoak", es: "신발류" }
+    - { eu: "osagarriak", es: "액세서리" }
+    - { eu: "gerrikoa", es: "벨트" }
+    - { eu: "eskularruak", es: "장갑" }
+    - { eu: "lepokoa", es: "목걸이 / 목도리" }
+    - { eu: "bufanda", es: "목도리" }
+    - { eu: "txapela", es: "베레모" }
+    - { eu: "kapela", es: "모자" }
+    - { eu: "neurria", es: "사이즈 / 치수" }
+    - { eu: "probatu", es: "입어보다" }
+    - { eu: "probagela", es: "탈의실" }
+    - { eu: "etxebizitza", es: "주거" }
+    - { eu: "pisua", es: "아파트" }
+    - { eu: "alokairuan", es: "임대 중" }
+    - { eu: "salgai", es: "매매 중" }
+    - { eu: "jabea", es: "집주인" }
+    - { eu: "maizterra", es: "세입자" }
+    - { eu: "auzoa", es: "동네" }
+    - { eu: "lorategia", es: "정원" }
+    - { eu: "terraza", es: "테라스" }
+    - { eu: "garajea", es: "차고" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ A1 레벨에서는 **의류**와 **집**에 대한 기본 어휘를 배웠습니
 | 더 큰 사이즈 있나요? | *Neurri **handiagorik** baduzu?* |
 | 더 작은 사이즈로 주세요 | *Neurri txikiago bat, mesedez* |
 | 입어봐도 될까요? | *Proba dezaket?* |
-| 탈의실 | *Aldagela* |
+| 탈의실 | *Probagela* |
 | 얼마예요? | *Zenbat balio du?* |
 | 할인 중이에요 | *Beherapenetan dago* |
 | 이걸로 할게요 | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ A1 레벨에서는 **의류**와 **집**에 대한 기본 어휘를 배웠습니
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

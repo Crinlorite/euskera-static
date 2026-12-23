@@ -116,7 +116,7 @@ exercises:
 | آخر البلاصة | القاعدة | مثال |
 |---|---|---|
 | -a (أصلية، بحال *Donostia*) | + n | Donostia → **Donostian** |
-| حرف علة بلا -a فالآخر (*mendi*، *kale-*) | + an | mendi → **mendian** |
+| حرف علة بلا -a فالآخر (*mendi*، *kale-*، *Bilbo*) | + an (أسماء عادية) / + n (أسماء علم) | mendi → **mendian**؛ Bilbo → **Bilbon** |
 | حرف ساكن (*Madril*، *lur*) | + en (أسماء العلم) / + ean (الأسماء العادية) | Madril → **Madrilen**; lur → **lurrean** |
 
 > رد البال مع كلمات بحال *kale* (زنقة): ملي كاتكون فيها أداة التعريف *kalea* ("الزنقة")، كنحيدو `-a` ديال الأداة قبل ما نزيدو اللاحقة: *kalea* → *kale-an* = **kalean** ("فالزنقة").

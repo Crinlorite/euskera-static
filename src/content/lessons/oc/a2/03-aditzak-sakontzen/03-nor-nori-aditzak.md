@@ -175,7 +175,7 @@ Ua des formules mès utiles tà A2:
 | M'èi desbrembat | *Ahaztu zait* |
 | M'èi desbrembat es claus | *Giltzak ahaztu zaizkit* |
 | S'ac desbrembe tot | *Dena ahazten zaio* |
-| Non t'ac desbrembes! | *Ez zaizula ahaztu!* |
+| Non ac desbrembes! | *Ez ahaztu!* |
 
 ## Mini-dialòg
 
@@ -191,6 +191,6 @@ Ua des formules mès utiles tà A2:
 
 1. **Eth subjècte ergatiu NON existís ací.** Non digues *\*Nik gustatzen dut* (ei un error fòrça comun): ei *Niri gustatzen zait*. Era persona non ei era que hè era accion.
 2. **Concordància NOR.** Se era causa ei plurau, er auxiliar ei plurau: *zaizkit, zaizkio, zaizkigu...*
-3. **Quauques regions utilizen d'autes variantes** (*zaidak, zaidan* en hitano), mès en *batua* es formes estandard son es dera taula.
+3. **Existís ath delà un tractament de confiança, eth *hitanoa* o *hika***, damb formes pròpries (*zait* → *zaidak / zaidan*, segontes se parle a un òme o a ua hemna). Tanben ei *batua*, mès sonque s'emplegue entre gent fòrça pròcha; en A2 baste saber qu'existís e emplegar es formes dera taula.
 
 > **Nòta culturau:** es parlants de basc sòlen abusar (damb carinho) de *iruditzen zait* tà opinar damb ua cèrta prudéncia: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ei era version basca deth "me semble que..." matisat.

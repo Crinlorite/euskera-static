@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: Mit jelent az, hogy "Birziklatu behar dugu"?
+  prompt: "Mit jelent az, hogy \"Birziklatu behar dugu\"?"
   options:
-  - Újra kell hasznosítani
-  - Főzni kell
-  - Futni kell
-  - Pihenni kell
+    - "Újra kell hasznosítanunk"
+    - "Főznünk kell"
+    - "Futnunk kell"
+    - "Pihennünk kell"
   answer: 0
-  explanation: '*Birziklatu* = újrahasznosítani. *Behar dugu* = kell (nekünk).'
+  explanation: "*Birziklatu* = újrahasznosítani. *Behar dugu* = kell (nekünk)."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: A "Kirola egiten dut astean hiru aldiz" jelentése…

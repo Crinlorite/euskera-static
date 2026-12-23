@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: hainele
-  - eu: oinetakoak
-    es: încălțămintea
-  - eu: osagarriak
-    es: accesoriile
-  - eu: gerrikoa
-    es: cureaua
-  - eu: eskularruak
-    es: mănușile
-  - eu: lepokoa
-    es: colierul / fularul
-  - eu: bufanda
-    es: fularul
-  - eu: txapela
-    es: basca
-  - eu: kapela
-    es: pălăria
-  - eu: neurria
-    es: mărimea / măsura
-  - eu: probatu
-    es: a proba
-  - eu: aldagela
-    es: cabina de probă
-  - eu: etxebizitza
-    es: locuința
-  - eu: pisua
-    es: apartamentul
-  - eu: alokairuan
-    es: de închiriat
-  - eu: salgai
-    es: de vânzare
-  - eu: jabea
-    es: proprietarul
-  - eu: maizterra
-    es: chiriașul
-  - eu: auzoa
-    es: cartierul
-  - eu: lorategia
-    es: grădina
-  - eu: terraza
-    es: terasa
-  - eu: garajea
-    es: garajul
+    - { eu: "jantziak", es: "hainele" }
+    - { eu: "oinetakoak", es: "încălțămintea" }
+    - { eu: "osagarriak", es: "accesoriile" }
+    - { eu: "gerrikoa", es: "cureaua" }
+    - { eu: "eskularruak", es: "mănușile" }
+    - { eu: "lepokoa", es: "colierul / fularul" }
+    - { eu: "bufanda", es: "fularul" }
+    - { eu: "txapela", es: "basca" }
+    - { eu: "kapela", es: "pălăria" }
+    - { eu: "neurria", es: "mărimea / măsura" }
+    - { eu: "probatu", es: "a proba" }
+    - { eu: "probagela", es: "cabina de probă" }
+    - { eu: "etxebizitza", es: "locuința" }
+    - { eu: "pisua", es: "apartamentul" }
+    - { eu: "alokairuan", es: "de închiriat" }
+    - { eu: "salgai", es: "de vânzare" }
+    - { eu: "jabea", es: "proprietarul" }
+    - { eu: "maizterra", es: "chiriașul" }
+    - { eu: "auzoa", es: "cartierul" }
+    - { eu: "lorategia", es: "grădina" }
+    - { eu: "terraza", es: "terasa" }
+    - { eu: "garajea", es: "garajul" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ La A1 ai văzut vocabularul de bază pentru **haine** și **casă**. La A2, îl 
 | Aveți o mărime mai mare? | *Neurri **handiagorik** baduzu?* |
 | O mărime mai mică, vă rog | *Neurri txikiago bat, mesedez* |
 | Pot să probez? | *Proba dezaket?* |
-| Cabina de probă | *Aldagela* |
+| Cabina de probă | *Probagela* |
 | Cât costă? | *Zenbat balio du?* |
 | Este la reducere | *Beherapenetan dago* |
 | Îl/O iau | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ La A1 ai văzut vocabularul de bază pentru **haine** și **casă**. La A2, îl 
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

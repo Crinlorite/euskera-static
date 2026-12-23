@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" تعني...'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": هنا \"banaiz\" تعني..."
   options:
-  - أنا موجود (في مكان ما / في حالة ما)
-  - أنا أكون
-  - إذا كنتُ
-  - لستُ
+    - "أنا موجود (في مكان ما / في حالة ما)"
+    - "أنا أكون"
+    - "إذا كنتُ"
+    - "لستُ"
   answer: 2
-  explanation: 'البادئة *Ba-* المضافة إلى الفعل في السياق المناسب تفيد الشرط: *banaiz* = "إذا كنتُ". الاستخدام الآخر لـ *ba-* (للتأكيد بمعنى "نعم أنا أكون") يظهر في سياقات أخرى.'
+  explanation: "البادئة *Ba-* المضافة إلى الفعل في السياق المناسب تفيد الشرط: *banaiz* = \"إذا كنتُ\". الاستخدام الآخر لـ *ba-* (للتأكيد بمعنى \"نعم أنا أكون\") يظهر في سياقات أخرى."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" تعني...'

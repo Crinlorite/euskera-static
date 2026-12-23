@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" 的意思是…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": 这里 \"banaiz\" 的意思是…"
   options:
-  - 我在
-  - 我是
-  - 如果我是
-  - 我不是
+    - "我在"
+    - "我是"
+    - "如果我是"
+    - "我不是"
   answer: 2
-  explanation: 在适当的上下文中，加在动词前的 *Ba-* 表示条件：*banaiz* = “如果我是 / 如果我在”。*ba-* 的另一个用法（加强肯定语气，“是的，我是”）出现在其他上下文中。
+  explanation: "在适当的上下文中，加在动词前的 *Ba-* 表示条件：*banaiz* = “如果我是 / 如果我在”。*ba-* 的另一个用法（加强肯定语气，“是的，我是”）出现在其他上下文中。"
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" 的意思是…'

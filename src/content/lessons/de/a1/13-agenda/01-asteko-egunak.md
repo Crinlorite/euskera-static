@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — Wochenende, wörtlich "das Ende der Woche".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Ich gehe am Montag ins Fitnessstudio" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* bei Tagen = "am". *Astelehenean* — "am Montag".'
+  prompt: "\"Ich gehe am Montag ins Sportzentrum\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* bei Tagen = \"am\". *Astelehenean* — \"am Montag\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Jeden Montag" = ___'
@@ -105,7 +103,7 @@ Bevor wir über Pläne und Termine sprechen, wiederholen wir die Wochentage und 
 | *larunbata* | Samstag | larun + bata |
 | *igandea* | Sonntag | historischer Feiertag |
 
-> **Merkhilfe:** Das Wort **aste** (Woche) erscheint am Anfang der Arbeitstage. *Astelehen-, astear-, asteazken-* zählen quasi den Anfang, die Mitte und das Ende der Woche laut auf.
+> **Merkhilfe:** Das Wort **aste** (Woche) erscheint am Anfang der Arbeitstage. *Astelehen-, astearte-, asteazken-* zählen quasi den Anfang, die Mitte und das Ende der Woche laut auf.
 
 ## Wie man "am Montag" sagt — Suffix `-(e)an`
 
@@ -117,7 +115,7 @@ Um ein Ereignis zu datieren, fügt man `-(e)an` an den Tag an:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Für regelmäßige Häufigkeit:
 - *larunbatero* — jeden Samstag
 - *egunero* — jeden Tag
 - *astero* — jede Woche
-- *astebururo* — jedes Wochenende
+- *asteburuero* — jedes Wochenende
 
 ## Tag + Aktivität: Beispiele
 
 | Baskisch | Deutsch |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Am Montag gehe ich ins Fitnessstudio. |
+| *Astelehenean kiroldegira noa.* | Am Montag gehe ich ins Sportzentrum. |
 | *Asteartean euskara klasea dut.* | Am Dienstag habe ich Baskischunterricht. |
 | *Ostiralean parranda egiten dugu.* | Am Freitag gehen wir aus. |
 | *Larunbatean familiaren etxera joango naiz.* | Am Samstag fahre ich zur Familie. |

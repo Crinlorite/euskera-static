@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = la recepció (de *hartu*, rebre). Les altres: piscina, cuina i ascensor.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: He fet una reserva per a dues nits = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = fer una reserva. *Bi gauetarako* = per a dues nits (destinatiu -rako).'
+  prompt: "He fet una reserva per a dues nits = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = fer una reserva. *Bi gautarako* = per a dues nits (destinatiu: amb *bi*, *gau* va en indefinit, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: A quina hora s'ha de deixar l'habitació? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ Ja saps com arribar-hi; ara toca **dormir**. De l'hotel a la casa rural (*landet
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Hola, voldria fer una reserva per al cap de setmana que ve.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Una habitació doble, per a dues nits, si us plau.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Una habitació doble, per a dues nits, si us plau.
 >
-> ***Gosaria barne** dago?* — L'esmorzar està inclòs?
+> ***Gosaria barne** da?* — L'esmorzar està inclòs?
 >
 > ***Zenbat da gaua**?* — Quant costa la nit?
 
@@ -116,7 +115,7 @@ La peça gramatical de la lliçó és el **destinatiu -rako / -etarako** (per a)
 
 ## A la recepció
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

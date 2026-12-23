@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = 동등 비교에서 "~만큼 ...한"을 의미합니다. *Zu bezain altua* = 너만큼 키가 큰.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: '"최고"는 어떻게 말할까요?'
+  prompt: "\"최고\"는 어떻게 말할까요?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (또는 *hoberena*) = "최고의". *ona*의 최상급은 불규칙하지만 매우 자주 쓰입니다.'
+  explanation: "*Onena* (또는 *hoberena*) = \"최고의\". *Onena*는 규칙적입니다(*on* + *-ena*). *hoberena*는 *hobe*에서 만듭니다."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: 가장 아름다운 영화이다 = Filmik ___ da.
@@ -133,7 +133,7 @@ exercises:
 > 비교해 보세요:
 >
 > - *Zu **bezain** altua* — 너만큼 키가 큰 (속성)
-> - *Zu **bezala** hitz egiten du* — 너처럼 말한다 (방식)
+> - *Zuk **bezala** hitz egiten du* — 너처럼 말한다 (방식)
 > - *Zuk **adina** ikasten du* — 너만큼 많이 공부한다 (수량)
 
 ## 최상급: *-en + a*
@@ -168,7 +168,7 @@ exercises:
 
 > *Klaseko ikasle **azkarrena** da.* — 반에서 가장 빠른 학생이야.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — 에우스칼 헤리아에서 가장 높은 산은 Hiru Errege Mahaia(세 왕의 식탁)야.
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — 에우스칼 헤리아에서 가장 높은 산은 Hiru Erregeen Mahaia(세 왕의 식탁)야.
 
 ## *Gehien / gutxien* — 가장 많이 ...하는 것 / 가장 적게 ...하는 것
 
@@ -184,7 +184,7 @@ exercises:
 
 대표적인 문장들:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia(세 왕의 식탁)는 에우스칼 헤리아에서 가장 높은 산입니다.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia(세 왕의 식탁)는 에우스칼 헤리아에서 가장 높은 산입니다.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika는 바스크어를 지지하는 가장 큰 행사입니다.
 - *San Fermin festa famatuena da.* — 산 페르민은 가장 유명한 축제입니다.
 
@@ -192,9 +192,9 @@ exercises:
 
 | 형태 | 예시 |
 |---|---|
-| 비교급 (…보다 더 X한) | *X baino Y-**agoa*** |
-| 동등 비교 (…만큼 X한) | *Y bezain X* |
-| 수량 동등 비교 (~만큼 많이) | *Yk adina X* |
+| 비교급 (Y보다 더 X한) | *Y baino X-**agoa*** |
+| 동등 비교 (Y만큼 X한) | *Y bezain X* |
+| 수량 동등 비교 (Y만큼의 X) | *Yk adina X* |
 | 최상급 (가장 X한) | *X-**ena*** |
 | 그룹 내 최상급 | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **문화 노트:** *에우스칼 헤리아*의 전형적인 토론에서, *Donostiako pintxoak Bilbokoak baino hobeak dira*는 단골 친선 논쟁거리입니다. 현실은: 각 지역이 자기들 것을 옹호하며, 모두 다 아주 맛있습니다.
+> **문화 노트:** *Euskal Herria*의 전형적인 토론에서, *Donostiako pintxoak Bilbokoak baino hobeak dira*는 단골 친선 논쟁거리입니다. 현실은: 각 지역이 자기들 것을 옹호하며, 모두 다 아주 맛있습니다.

@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + 동사 어간 + *-tzea* 형태를 사용합니다: (asko) gustatzen zait sukalda**tzea**. 마지막 보기는 NOR-NORI 동사 형태를 혼동했습니다 (naiz가 아닌 zait).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: 사진 찍는 것을 좋아해요 = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (찍는 것). *gustatzen zait*와 함께 쓰일 때, 동사는 -tzea를 붙여 명사화됩니다.
+  prompt: "사진 찍는 것을 좋아해요 = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (찍는 것). *gustatzen zait*와 함께 쓰일 때, 동사는 -tzea를 붙여 명사화됩니다."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: 제가 가장 좋아하는 취미는 여행이에요 = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ A1 과정에서 사물과 함께 *gustatzen zait*를 사용하는 법을 배웠�
 | 페인팅하기 / 그림 그리기 | *margotzea / marraztea* |
 | 여행하기 | *bidaiatzea* |
 | 텃밭 가꾸기 | *baratzea zaintzea* |
-| 비디오 게임 | *bideo-jokoak* |
+| 비디오 게임 | *bideojokoak* |
 | 바느질하기 / 뜨개질하기 | *jostea / puntua egitea* |
 
 ## 묻고 자랑하기

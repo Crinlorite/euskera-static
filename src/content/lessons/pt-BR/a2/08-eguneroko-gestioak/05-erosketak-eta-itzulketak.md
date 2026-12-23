@@ -22,14 +22,14 @@ exercises:
   explanation: 'O *-egi* da unidade 04 (gehiegi/gutxiegi) aplicado ao tamanho: handi**egi**a = grande demais; txiki**egi**a = pequena demais.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Você quer devolver algo e receber o dinheiro de volta. Você diz…
+  prompt: "Você quer devolver algo e receber o dinheiro de volta. Você diz…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = devolver o dinheiro. *Itzuli* é o verbo estrela da lição: devolver E voltar.'
+  explanation: "*Dirua itzuliko didazue?* = vocês me devolvem o dinheiro? *Itzuli* é o verbo estrela da lição: devolver E voltar. Atenção: *Dirua itzuli nahi nuke* seria \"(eu) quereria devolver o dinheiro\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Para trocar ou devolver algo, quase sempre vão te pedir…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = o cupom/recibo. Sem cupom não há paraíso (nem devolução).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Posso experimentar estas calças? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = experimentar. Com ahalera: probatu **ditzaket** (plural: a peça "praka" vai no plural, como em português).'
+  prompt: "Posso experimentar estas calças? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = experimentar. Com a *ahalera*: probatu **ditzaket** ou, com a raiz, **proba ditzaket** (plural: a peça \"praka\" vai no plural)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Fica pequeno em mim; quero trocar = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: experimentar
-  - eu: probalekua
-    es: o provador
-  - eu: neurria / talla
-    es: o tamanho
-  - eu: ondo geratzen zait
-    es: fica bem em mim
-  - eu: txikiegia
-    es: pequeno demais
-  - eu: handiegia
-    es: grande demais
-  - eu: aldatu
-    es: trocar
-  - eu: itzuli
-    es: devolver
-  - eu: dirua itzuli
-    es: devolver o dinheiro
-  - eu: tiketa
-    es: o cupom fiscal
-  - eu: merkealdiak
-    es: as liquidações
-  - eu: deskontua
-    es: o desconto
-  - eu: beste kolore batean
-    es: em outra cor
-  - eu: akats bat dauka
-    es: tem um defeito
+    - { eu: "probatu", es: "experimentar" }
+    - { eu: "probagela", es: "o provador" }
+    - { eu: "neurria / talla", es: "o tamanho" }
+    - { eu: "ondo geratzen zait", es: "fica bem em mim" }
+    - { eu: "txikiegia", es: "pequeno demais" }
+    - { eu: "handiegia", es: "grande demais" }
+    - { eu: "aldatu", es: "trocar" }
+    - { eu: "itzuli", es: "devolver" }
+    - { eu: "dirua itzuli", es: "devolver o dinheiro" }
+    - { eu: "tiketa", es: "o cupom fiscal" }
+    - { eu: "merkealdiak", es: "as liquidações" }
+    - { eu: "deskontua", es: "o desconto" }
+    - { eu: "beste kolore batean", es: "em outra cor" }
+    - { eu: "akats bat dauka", es: "tem um defeito" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 | Português | Basco |
 |---|---|
 | Posso experimentar? | *Probatu dezaket?* |
-| O provador | *probalekua* |
+| O provador | *probagela* |
 | O tamanho | *neurria / talla* |
 | Que tamanho você usa? | *Zein neurri erabiltzen duzu?* |
 | Fica bem / mal em mim | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Repare no NOR-NORI-NORK encadeado: *itzuliko didazue* (vocês me devolverão), *
 
 ## Liquidações e preços (revisão com um toque especial)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Tem liquidação: tudo com 50%!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Tem liquidação: tudo com 50%!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Com o desconto, só 19,95 €.
 >

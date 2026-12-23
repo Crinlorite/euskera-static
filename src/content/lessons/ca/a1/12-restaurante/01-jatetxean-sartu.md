@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Com demanes una taula per a dues persones?
+  prompt: "Com demanes una taula per a dues persones?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "una taula per a dues persones". *-entzat* és el destinatari plural.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"una taula per a dues persones\". *-entzat* és \"per a\"; amb un número al davant el nom va sense article (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" vol dir…'

@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(jo) le''u (a eth/era)" — er -o- en miei marque eth NORI 3au persona.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: L'è crompat un present a Ainara = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1èra pers. damb NORI=eth/era. E *Ainarari* pòrte era marca NORI -ari.'
+  prompt: "L'è crompat un present a Ainara = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1èra pers. damb NORI=eth/era. E *Ainarari* pòrte era marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ S'er objècte ei **plurau** ("los"), era forma cambie. Entà A2 conven reconéis
 
 Eth subjècte de NOR-NORI-NORK ei ergatiu (parier qu'en NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander a dat un present a Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander a dat un present a Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Er ajò a condat ua istòria ath hilh.
 

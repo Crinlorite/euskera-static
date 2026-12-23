@@ -24,8 +24,8 @@ exercises:
   - id: ex-otr-fb1
     type: fill-in-blank
     prompt: 'Comer (verbo) = ___.'
-    answers: [jan]
-    explanation: '*jan* = comer. Forma básica del infinitivo.'
+    answers: [jan, bazkaldu]
+    explanation: '*jan* = comer (en general). Forma básica del infinitivo. Para la comida del mediodía vale también *bazkaldu*.'
   - id: ex-otr-fb2
     type: fill-in-blank
     prompt: 'Beber (verbo) = ___.'

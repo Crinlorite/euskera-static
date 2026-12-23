@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "toi". El verbu *egon* tien la so propia conxugación, distinta de *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Quies dicir "Toi cansada". ¿Cuál ye la forma natural?
+  prompt: "Quies dicir \"Toi cansada\". ¿Cuál ye la forma natural?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Pa un estáu pasaxeru ("güei toi cansada") usa *egon* + *nekatuta* (ensin `-a` final).
+  explanation: "Pa un estáu pasaxeru (\"güei toi cansada\") usa *egon* + *nekatuta* (ensin `-a` final). Con *izan* diríase *nekatua naiz*; *nekatuta naiz* ye incorreutu."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ta contenta)
@@ -115,11 +115,11 @@ En vascu hai dos verbos pa "ser" y "tar". Yá conoces **izan** ("ser/tar" pa cua
 | zuek | **zaudete** | tais |
 | haiek | **daude** | tán |
 
-> Fíxate que yá visti dalgunes d'estes formes: en *zer moduz?* la rempuesta natural ye *ondo nago* ("toi bien"). Les terminaciones aseméyense a les de *izan* (*-zu* / *-zue* / *-de*) pero'l raigañu ye distintu (`nag-`, `daud-`).
+> Con estes formes yá pues contestar a *zer moduz?* con una frase entera: *ondo nago* ("toi bien"). Empiecen igual que les de *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero'l restu ye distintu.
 
 ## Estaos típicos: ensin -a final
 
-La gran trampa: cuando un axetivu va con **egon**, **NUN** lleva la `-a` final. Compara:
+La gran trampa: les pallabres d'estáu que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NUN** lleven la `-a` final. Compara:
 
 - **Izan** (cualidá estable): *Soi allegre* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estáu pasaxeru): *Güei toi contenta* → *Ni pozik nago.* (ensin `-a`)
@@ -136,7 +136,7 @@ La gran trampa: cuando un axetivu va con **egon**, **NUN** lleva la `-a` final. 
 | *ondo* | bien |
 | *gaizki* | mal |
 
-> Dalgunos d'estos lleven formes terminaes en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); otros son alverbios (*ondo*, *gaizki*); otros direutamente pallabres invariables (*haserre*, *triste*). Nengún lleva la `-a` típica de los axetivos con *izan*.
+> Dalgunos d'estos lleven formes terminaes en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); otros son alverbios (*ondo*, *gaizki*); otros son axetivos usaos ensin artículu, como alverbios (*haserre*, *triste*, *lasai*, *urduri*). Nengún lleva la `-a` típica de los axetivos con *izan*. Nun ye una regla xeneral d'*egon*: con otros axetivos sí vas oyer la `-a`, sobre too en Hegoalde (*Gazia dago zopa* — "la sopa ta salada"; *Oso ona dago* — "ta mui bonu").
 
 ## Frases típiques
 

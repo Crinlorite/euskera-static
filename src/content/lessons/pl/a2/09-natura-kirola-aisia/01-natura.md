@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = szlak / ścieżka (bide + zidor, wąska droga). Tędy chodzi prawdziwy *mendizale*.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: Rzeka płynie przez dolinę = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = dolina; z końcówką -tik: haranetik. Podpowiedź daje ci słowo; ty wpisujesz rdzeń.'
+  prompt: "Rzeka płynie przez dolinę = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = dolina; z końcówką -tik: haran**e**tik (po spółgłosce rzeczowniki pospolite wstawiają łączące -e-; porównaj z mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Zeszliśmy ze szczytu = gailurretik ___ gara.

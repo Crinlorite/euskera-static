@@ -128,9 +128,9 @@ Dees na ko yokk ci barab bu jóge. Melokaan bi soppeeku na ci mujj gi:
 |---|---|---|
 | -a (bu bokk ci baat bi, *eskola*) | + tik | eskola → **eskolatik** |
 | Vokàl (voyelle) bu amul -a ci mujj (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Konsonan (consonne) (*Madril*, *lan*) | + (e)tik walla + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Konsonan (consonne) (*Madril*, *lan*) | + etik; ci tur yu barab itam + tik (+ dik gannaaw -n walla -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> **Moytul:** gannaaw konsonan, ñaari anam am nañu (*Madriletik* / *Madrildik*) te ñoom ñaar ñu nangu nañu leen. Anam ak `-etik` moo gëna doy waar te gëna yomb bu ñuy bind.
+> **Moytul:** ci tur yu barab yu jeex ci konsonan, ñaari anam am nañu (*Madriletik* / *Madrildik*) te ñoom ñaar baax nañu; ndomb bi taamuñu kenn. Tur yu bare `-etik` rekk lañu nangu (*lanetik*), ba anam woowu du juum mukk.
 
 ## Misaal
 
@@ -146,7 +146,7 @@ Dees na ko yokk ci barab bu jóge. Melokaan bi soppeeku na ci mujj gi:
 Dañu koy faral a boole ñoom ñaar ci benn kàddu: **"jóge fan, jëm fan"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Awiyoŋ bi dem na jóge Bilbao ba Madrid.
-- **Autobusa Iruñetik Tutera doa.** — Bus bi dem na jóge Pamplona ba Tudela.
+- **Autobusa Iruñetik Tuterara doa.** — Bus bi dem na jóge Pamplona ba Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia dem na jóge bank bi jëm supermarse bi.
 
 Laaj bu yaatu mooy **Nondik nora?**: "jóge fan, jëm fan?".
@@ -185,4 +185,4 @@ Laaj bu yaatu mooy **Nondik nora?**: "jóge fan, jëm fan?".
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Man itam maay dem supermarse bi! Nañu dem andoo.
 
-> **Njuumte yi ngay moytu:** bul jaxas *Bilbon* (ci Bilbao) ak *Bilbora* (jëm Bilbao) walla *Bilbotik* (jóge Bilbao). Te ci NONDIK, bul fàtte ne gannaaw vokàl `-tik` la, te gannaaw konsonan dees na duggal `-e-` walla `-dik` dees na ko nangu. Jàngal ñetti sufiks yi ak benn baat: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Bu demee boppam, am nga ko.
+> **Njuumte yi ngay moytu:** bul jaxas *Bilbon* (ci Bilbao) ak *Bilbora* (jëm Bilbao) walla *Bilbotik* (jóge Bilbao). Te ci NONDIK, bul fàtte ne gannaaw vokàl `-tik` la, te gannaaw konsonan dees na duggal `-e-` (ci tur yu barab yu jeex ci -n walla -l, `-dik` itam dees na ko nangu: *Madrildik*). Jàngal ñetti sufiks yi ak benn baat: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Bu demee boppam, am nga ko.

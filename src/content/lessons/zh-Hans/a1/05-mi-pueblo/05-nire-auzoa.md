@@ -114,7 +114,7 @@ exercises:
 1. **这个地方怎么样**（大小、特点）：*Nire auzoa txikia eta polita da.*
 2. **有什么**和没有什么：*Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. 每个重要的地方**在哪里**：*Liburutegia plazaren ondoan dago.*
-4. **你住在哪里**以及和谁一起住：*Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **你住在哪里**以及住在谁旁边：*Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## 描述性词汇
 
@@ -147,7 +147,7 @@ exercises:
 
 | 问题 | 回答类型 |
 |---|---|
-| ***Non bizi zara?*** | 地点 + 方位格：*X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | 地点 + 方位格：地名用 *X-(e)n bizi naiz*（*Bilbon*），普通名词用 *X-(e)an bizi naiz*（*auzo batean*）。 |
 | ***Nolakoa da zure auzoa?*** | 形容词：*Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | 表示存在：*Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | 是/否：*Bai, badago / Ez, ez dago tabernarik.* |

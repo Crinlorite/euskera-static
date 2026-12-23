@@ -176,13 +176,13 @@ exercises:
 | Немного / слегка | *zerbait / zertxobait* | *Zertxobait txikiagoa* (немного меньше) |
 | Довольно / значительно | *dezente* | *Dezente hobea* (значительно лучше) |
 | Намного | *askoz* | *Askoz hobea* (намного лучше) |
-| Гораздо / намного | *askoz hobea / askoz garestiagoa* | |
+| Гораздо / намного | *askoz ere* | *Askoz ere hobea* (гораздо лучше) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Этот дом намного больше твоего.
 >
 > *Pixka bat goizago etorriko naiz.* — Я приду немного раньше.
 
-## *Hain... ezen* / *hainbeste...* (высокий стиль)
+## *Hain... ezen* (высокий стиль) / *hainbeste...*
 
 Хотя это выходит за рамки строгого уровня A2, полезно знать:
 

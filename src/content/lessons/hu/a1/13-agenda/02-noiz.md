@@ -102,7 +102,7 @@ A tervekről való beszédhez uralni kell az időhatározókat. Íme a múlt–j
 | *gaur* | ma |
 | *bihar* | holnap |
 | *etzi* | holnapután |
-| *etziluma / etzidamu* | "holnaputánután" (ritkán használt) |
+| *etzidamu* | "holnaputánután" (ritkán használt) |
 
 Három rövid szó (*atzo, gaur, bihar*) és az *etzi* — ezekkel szinte bármilyen dátumokról szóló hétköznapi beszélgetést megoldasz.
 

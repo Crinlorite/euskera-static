@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + verbo em *-tzea*: (asko) gustatzen zait sukalda**tzea**. A última confunde o NOR-NORI (zait, não naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Gosto de tirar fotos = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (o tirar). Com *gustatzen zait*, o verbo é nominalizado com -tzea.
+  prompt: "Gosto de tirar fotos = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (o tirar). Com *gustatzen zait*, o verbo é nominalizado com -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Meu hobby favorito é viajar = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Todo o NOR-NORI que você já sabe (*zait, zaio, zaigu…*) continua no comando;
 | Pintar / desenhar | *margotzea / marraztea* |
 | Viajar | *bidaiatzea* |
 | Cuidar da horta | *baratzea zaintzea* |
-| Videogames | *bideo-jokoak* |
+| Videogames | *bideojokoak* |
 | Costurar / tricotar | *jostea / puntua egitea* |
 
 ## Perguntar e exibir

@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = 错误的：okerreko zenbakia = 错误的号码。占线会说 *komunikatzen ari da*。'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: 我可以留个言吗？ = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = 留言。加上你已经学过的表示“能够”的 ahalera 形式 *dezaket*（我可以）。'
+  prompt: "我可以留个言吗？ = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = 留言。加上你已经学过的表示“能够”的 ahalera 形式 *dezaket*（我可以），动词用词根：**utz** dezaket（也接受 *utzi dezaket*）。"
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: 我晚点打给你 = geroago ___ dizut.
@@ -109,13 +108,13 @@ exercises:
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-请注意：*esan behar diot* (我得告诉他/她), *esango diot* (我会告诉他/她), *deituko didala* (叫他/她打给我) ——第03单元的NOR-NORI-NORK格在电话中起主导作用。打电话是 *deitu* + NORI格：*deitu diot* (我打过电话给他/她), *deituko dizut* (我会打给你)。
+请注意：*esan behar diot* (我得告诉他/她), *esango diot* (我会告诉他/她), *deitzeko* (叫他/她打给我：作为请求的转告用 *-t(z)eko*；作为信息的转告用 *-la*，如 *bilera bihar dela*) ——第03单元的NOR-NORI-NORK格在电话中起主导作用。打电话是 *deitu* + NORI格：*deitu diot* (我打过电话给他/她), *deituko dizut* (我会打给你)。
 
 ## 技术问题（经典场景）
 

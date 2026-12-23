@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: eth cafè
-  - eu: kafe hutsa
-    es: cafè sol
-  - eu: kafesnea
-    es: cafè damb lèt
-  - eu: kafe ebakia
-    es: cafè talhat
-  - eu: kafe deskafeinatua
-    es: cafè descafeïnat
-  - eu: infusioa
-    es: infusion
-  - eu: tea
-    es: tè
-  - eu: ura
-    es: aigua
-  - eu: esnea
-    es: lèt
-  - eu: zumoa
-    es: suc
-  - eu: ardo gorria
-    es: vin nere
-  - eu: ardo zuria
-    es: vin blanc
-  - eu: garagardoa
-    es: bièrra
-  - eu: zuritoa
-    es: bièrra petita (canha)
-  - eu: sagardoa
-    es: sidra
-  - eu: ogia
-    es: pan
-  - eu: gazta
-    es: hromatge
-  - eu: urdaiazpikoa
-    es: cambajon
-  - eu: tortilla
-    es: tortilha
+    - { eu: "kafea", es: "eth cafè" }
+    - { eu: "kafe hutsa", es: "cafè sol" }
+    - { eu: "kafesnea", es: "cafè damb lèt" }
+    - { eu: "kafe ebakia", es: "cafè talhat" }
+    - { eu: "kafe deskafeinatua", es: "cafè descafeïnat" }
+    - { eu: "infusioa", es: "infusion" }
+    - { eu: "tea", es: "tè" }
+    - { eu: "ura", es: "aigua" }
+    - { eu: "esnea", es: "lèt" }
+    - { eu: "zukua", es: "suc" }
+    - { eu: "ardo beltza", es: "vin nere" }
+    - { eu: "ardo zuria", es: "vin blanc" }
+    - { eu: "garagardoa", es: "bièrra" }
+    - { eu: "zuritoa", es: "bièrra petita (mieja canha)" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "ogia", es: "pan" }
+    - { eu: "gazta", es: "hromatge" }
+    - { eu: "urdaiazpikoa", es: "cambajon" }
+    - { eu: "tortilla", es: "tortilha" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: cafè
-  - eu: kafesnea
-    es: cafè damb lèt
-  - eu: ura
-    es: aigua
-  - eu: ardo gorria
-    es: vin roi
-  - eu: garagardoa
-    es: cervesa
-  - eu: sagardoa
-    es: sidra
-  - eu: zumoa
-    es: suc
-  - eu: tea
-    es: tè
+    - { eu: "kafea", es: "cafè" }
+    - { eu: "kafesnea", es: "cafè damb lèt" }
+    - { eu: "ura", es: "aigua" }
+    - { eu: "ardo beltza", es: "vin roi" }
+    - { eu: "garagardoa", es: "cervesa" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "zukua", es: "suc" }
+    - { eu: "tea", es: "tè" }
 ---
 
 Ua bona part dera vida sociau en Euskal Herria passe pera **tabèrna** (eth bar). Conéisher es bevudes e es minjars basics en basc te daurirà pòrtes subitèntes: ua còlha d'amics, ua visita a un pòble nau, un *poteo*. Començam peth vocabulari.
@@ -129,13 +102,13 @@ Eth cafè ei probablament çò que mès demandaràs. A diuèrses formes:
 | Basc | Aranés |
 |---|---|
 | *ura* | era aigua |
-| *zumoa* | suc |
+| *zukua* | suc |
 | *esnea* | era lèt |
 | *ardoa* | vin |
-| *ardo gorria* | vin nere |
+| *ardo beltza* | vin nere |
 | *ardo zuria* | vin blanc |
 | *garagardoa* | bièrra |
-| *zuritoa* | canha (bièrra petita, tipica) |
+| *zuritoa* | zurito (mieja canha: era bièrra petita tipica) |
 | *sagardoa* | sidra |
 | *txakolina* | txakoli (vin blanc basc) |
 | *patxarana* | patxaran |

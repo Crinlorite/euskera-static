@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — imperfetto e aspetto progressivo
+title: "Iragan ez-burutua — imperfetto e aspetto progressivo"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'È l''opposizione chiave dell''A2: partizipioa = fatto puntuale; -tzen + ausiliare passato = abitudine o azione in corso.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Da piccolo giocavo a calcio = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Per un''abitudine nel passato: verbo in *-tzen* + ausiliare passato.'
+  prompt: "Da piccolo giocavo a calcio = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Per un'abitudine nel passato: verbo in *-tzen* + ausiliare passato. *Jokatu* = giocare (a uno sport): *futbolean jokatzen nuen*. Va bene anche *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: Stavo mangiando quando è arrivato/a = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Andai (una volta)
-  - eu: Joaten nintzen
-    es: Andavo (abitudine)
-  - eu: Joan nuen autoa
-    es: (non è valido)
-  - eu: Joaten ari nintzen
-    es: Stavo andando
-  - eu: Bizi nintzen Bilbon
-    es: Vivevo a Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: Ieri sono andato a Bilbao
+    - { eu: "Joan nintzen", es: "Andai (una volta)" }
+    - { eu: "Joaten nintzen", es: "Andavo (abitudine)" }
+    - { eu: "Joan naiz", es: "Sono andato" }
+    - { eu: "Joaten ari nintzen", es: "Stavo andando" }
+    - { eu: "Bizi nintzen Bilbon", es: "Vivevo a Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Ieri sono andato a Bilbao" }
 ---
 
-L'**imperfetto** del basco (*iragan ez burutua*) corrisponde, in linea di massima, a "mangiavo / vivevo / andavo / lavoravo" dell'italiano. Serve per raccontare:
+L'**imperfetto** del basco (*iragan ez-burutua*) corrisponde, in linea di massima, a "mangiavo / vivevo / andavo / lavoravo" dell'italiano. Serve per raccontare:
 
 - **Abitudini del passato** (ciò che facevi abitualmente).
 - **Descrizioni** (com'era, dove vivevi, cosa avevi).
@@ -111,14 +104,16 @@ Confronta presente vs imperfetto:
 
 | Pronome | Imperfetto | Italiano |
 |---|---|---|
-| ni | *…tzen* **nintzen** | io andavo/ero/vivevo |
+| ni | *…tzen* **nintzen** | io andavo |
 | zu | *…tzen* **zinen** | tu andavi |
-| hura | *…tzen* **zen** | andava/era |
-| gu | *…tzen* **ginen** | andavamo/eravamo |
+| hura | *…tzen* **zen** | andava |
+| gu | *…tzen* **ginen** | andavamo |
 | zuek | *…tzen* **zineten** | andavate |
 | haiek | *…tzen* **ziren** | andavano |
 
 > *Garai hartan Donostian **bizi nintzen**.* — A quell'epoca vivevo a San Sebastián.
+>
+> Attenzione: *bizi* si usa senza *-tzen* (*bizi naiz* → *bizi nintzen*, vivevo), e "ero" è semplicemente *nintzen* (*irakasle nintzen*, ero insegnante).
 
 ## Coniugazione con ausiliare NOR-NORK (transitivi)
 
@@ -133,12 +128,12 @@ Confronta presente vs imperfetto:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Il padre preparava una cena speciale ogni domenica.
 
-## Burutua vs ez burutua: l'opposizione chiave
+## Burutua vs ez-burutua: l'opposizione chiave
 
 | Tipo | Forma | Significato |
 |---|---|---|
 | Burutua (compiuto) | partizipioa + ausiliare passato | fatto puntuale, concluso |
-| Ez burutua (imperfetto) | -tzen + ausiliare passato | abitudine o azione in corso |
+| Ez-burutua (imperfetto) | -tzen + ausiliare passato | abitudine o azione in corso |
 
 Confronta:
 
@@ -182,9 +177,9 @@ Questi indicatori spingono la frase verso l'imperfetto/l'abitudine:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ieri sono andato/a a casa di Irati, ho preso un caffè e sono tornato/a a mezzogiorno.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Prima andavo a casa di Irati ogni settimana. Lì prendevamo il caffè e parlavamo a lungo.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Prima andavo a casa di Irati ogni settimana. Lì prendevamo il caffè e parlavamo a lungo.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Ieri, mentre stavamo prendendo il caffè, è suonato il telefono.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Ieri, mentre stavamo prendendo il caffè, è suonato il telefono.
 
 ## Trappole frequenti
 
@@ -192,4 +187,4 @@ Questi indicatori spingono la frase verso l'imperfetto/l'abitudine:
 2. **Non tradurre letteralmente "stavo essendo"**: in basco l'imperfetto copre buona parte degli usi del passato descrittivo, senza bisogno di aggiungere *ari*.
 3. **L'ausiliare è lo stesso** che con il *partizipio* (*nintzen, nuen*); l'unica cosa che cambia è la forma del verbo principale.
 
-> **Riepilogo pratico:** se la frase risponde a "cosa è successo?" → *partizipio + ausiliare* (burutua). Se risponde a "cosa facevi abitualmente?" o "com'era?" → *-tzen + ausiliare passato* (ez burutua). Se risponde a "cosa stavi facendo in quel momento?" → *-tzen ari + izan passato* (puntukaria).
+> **Riepilogo pratico:** se la frase risponde a "cosa è successo?" → *partizipio + ausiliare* (burutua). Se risponde a "cosa facevi abitualmente?" o "com'era?" → *-tzen + ausiliare passato* (ez-burutua). Se risponde a "cosa stavi facendo in quel momento?" → *-tzen ari + izan passato* (puntukaria).

@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* este formula scurtă și foarte frecventă pentru "cât este?" la finalul cumpărăturilor.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"Kilogramul este 5 euro" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: Pentru prețuri de tipul "X euro" se folosește inesivul plural *eurotan* ("în euro").
+  prompt: "\"Kilogramul este 5 euro\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "Pentru prețuri de tipul \"X euro\" se folosește inesivul fără articol, pentru că are un număr în față: *eurotan* (\"în euro\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ Există două structuri frecvente:
 - **Kiloa X eurotan dago** — Kilogramul este X euro.
    - *Kiloa hamar eurotan dago.* → Kilogramul este 10 euro.
 
-> *Eurotan* înseamnă "în euro" (inesiv plural). În vorbirea de zi cu zi este, de asemenea, foarte comun să auzi pur și simplu "*Hamar euro*" fără verb, la fel ca în română.
+> *Eurotan* înseamnă "în euro" (inesiv fără articol, din cauza numărului din față). În vorbirea de zi cu zi este, de asemenea, foarte comun să auzi pur și simplu "*Hamar euro*" fără verb, la fel ca în română.
 
 ## Dacă ți se pare scump sau ieftin
 

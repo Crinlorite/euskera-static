@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = ще отида. Бъдещето време се образува с причастието + *-go* (joan → joango) и спомагателния глагол в сегашно време.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Кое е правилното бъдеще време на "egin" (правя)?
+  prompt: "Кое е правилното бъдеще време на \"egin\" (правя)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Причастията, завършващи на *-n*, приемат *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* съществува в навароско-лабурдинския диалект, но стандартът, който учим, използва *egingo*.)'
+  explanation: "Причастията, завършващи на *-n*, приемат *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, формата от Навара и Ипаралде, също е правилна в batua; в този курс упражняваме *egingo*, най-разпространената.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Попълни: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (n се запазва) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | гласна или друга съгласна | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Диалектна бележка:** в Навара и Ипаралде ще чуеш *eginen, joanen* (-en вместо -go). Правилно е в тези диалекти; в стандарта на този курс използваме **-go**.
+> **Диалектна бележка:** в Навара и Ипаралде ще чуеш *eginen, joanen* (-en вместо -go). И това е правилен batua (норма 85 на Euskaltzaindia); в този курс използваме **-go**, най-разпространената форма.
 
 ## Трите големи: izan, ukan, egon
 

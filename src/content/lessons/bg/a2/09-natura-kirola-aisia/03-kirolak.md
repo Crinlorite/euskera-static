@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (баската топка) се играе във *frontoia*. Останалите: плуване, колоездене и гребане.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Тренирам два пъти седмично = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = тренирам (също *entrenatu*). *Astean bitan* = два пъти седмично.'
+  prompt: "Тренирам два пъти седмично = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = тренирам (се); върви с NOR: entrenatzen naiz. *Astean bitan* = два пъти седмично."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Мога да плувам доста добре = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = плувам; с *jakin*: igeri dakit (мога да плувам). Като *hitz egiten dakit* — уменията са с JAKIN.'
+  prompt: "Мога да плувам доста добре = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = плувам; с *jakin*: igeri dakit (мога да плувам); също и *igerian dakit*. Като *hitz egiten dakit* — уменията са с JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ exercises:
 |---|---|
 | *pilota* | баската игра с топка, във *frontoia* |
 | *arrauna* | гребането — лодките *traineras* и знамето на La Concha |
-| *herri kirolak* | селски спортове: *aizkora* (брадва), *harri-jasotzea* (вдигане на камък), *soka-tira* |
+| *herri kirolak* | селски спортове: *aizkora* (брадва), *harri-jasotzea* (вдигане на камък), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — В събота има мач по пелота във фронтона на селото.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — През септември гледаме регатите: да подкрепим лодката на нашето село!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — През септември гледаме регатите: да подкрепим лодката на нашето село!
 
 ## Практикуване: глаголите
 

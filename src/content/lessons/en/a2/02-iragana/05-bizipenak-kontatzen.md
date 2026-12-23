@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = first; *gero* = then; *azkenean* = finally. It''s the standard sequence for linking actions.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: To talk about the background scene (what the day was like, where they were) in a story, which past tense do I use?
+  prompt: "To talk about the background scene (what the day was like, where they were) in a story, which past tense do I use?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Present
-  - Recent past (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Present"
+    - "Recent past (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: The scene, descriptions, and habits use the imperfect. The specific actions that move the story forward use the *burutua*.
+  explanation: "The scene, descriptions, and habits use the imperfect. The specific actions that move the story forward use the *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: A month ago I went to Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ This is an **integrative** lesson: it combines the perfect past, imperfect, and 
 What you already have:
 
 - *Iragan burutua* (lessons 1 and 2): specific event.
-- *Iragan ez burutua* (lesson 4): habit or description.
+- *Iragan ez-burutua* (lesson 4): habit or description.
 - Synthetic verbs in the past (lesson 3): describe ongoing scenes.
 - Past time markers (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ These structures appear in any biography or personal story:
 Notice the choreography:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (specific actions).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (scene, background, habit).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (scene, background, habit).
 
 ## How to Build Your Own Story
 
@@ -189,6 +189,6 @@ A practical recipe for A2:
 | What was your town like? | *Nolakoa zen zure herria?* |
 | Why did you move? | *Zergatik aldatu zinen etxez?* |
 
-> **A2 Challenge:** write your own mini-biography in five sentences mixing *burutua* and *ez burutua*. Start with *jaio nintzen*, continue with the scene of your childhood (*bizi ginen, etxean...*), link three key events, and close in the present tense.
+> **A2 Challenge:** write your own mini-biography in five sentences mixing *burutua* and *ez-burutua*. Start with *jaio nintzen*, continue with the scene of your childhood (*bizi ginen, etxean...*), link three key events, and close in the present tense.
 
 > **Cultural Note:** biographies and *bizipen-kontaketak* are a very common genre in adult Basque learning. Almost all A2 textbooks include interviews with elderly people, writers, and athletes. It's the best way to consolidate the past tense and, in the process, discover cultural figures like Bernardo Atxaga, Itziar Ituño, or Mikel Erentxun.

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Naka nga wax "Moo ngi liggéey ci opitaal"?
+  prompt: "Naka nga wax \"Moo ngi liggéey ci opitaal\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = ci opitaal (lokatif -ean), "lan egiten du" = moo ngi liggéey (persona bu ñetteel).'
+  explanation: "\"Ospitalean\" = ci opitaal (ospitale + lokatif -an), \"lan egiten du\" = moo ngi liggéey (persona bu ñetteel)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Moo ngi dëkk Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = moo ngi dëkk (ci baat yi: "mi ngi dëkk"). Ci persona bu njëkk "bizi naiz" la.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — ci ban métiye la gëna dëpp?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — ci ban métiye la gëna dëpp?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Bu fekkee mu liggéey ci euskaltegi, li gëna am solo mooy jàngalekat la (irakaslea).
+  explanation: "Bu fekkee mu liggéey ci euskaltegi, li gëna am solo mooy jàngalekat la (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Am na 40 at = Berrogei urte ___.
@@ -110,7 +110,7 @@ Sufiks (suffixe) **`-(e)an`** ("ci") xam nga ko ci unites bu gox ak bu dëkkuwaa
 
 | Barab | Kàddu |
 |---|---|
-| ospitala (opitaal) | *ospitale**an** lan egiten du* |
+| ospitalea (opitaal) | *ospitale**an** lan egiten du* |
 | eskola (ekol) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (biro) | *bulego**an** lan egiten du* |

@@ -36,47 +36,31 @@ exercises:
   explanation: 'Avec la négation + un objet indéfini, on utilise le partitif *-rik* : **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: « C'est combien en tout ? » = Zenbat da ___?
-  answers:
-  - dena
-  explanation: '*Dena* signifie « tout ».'
+  prompt: "« C'est combien en tout ? » = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* signifie « tout »."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Pour demander s''ils ont un produit : « Avez-vous du lait ? » = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Question d'existence avec un objet indéfini = partitif **-rik** (esne**rik**).
+  prompt: "Pour demander s'ils ont un produit : « Avez-vous du lait ? » = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Question d'existence avec un objet indéfini = partitif **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: liste de courses
-  - eu: Zer behar dugu?
-    es: De quoi avons-nous besoin ?
-  - eu: Ez dago ogirik
-    es: Il n'y a pas de pain
-  - eu: Esnerik ba(d)aukazue?
-    es: Avez-vous du lait ?
-  - eu: Bai, badago
-    es: Oui, il y en a
-  - eu: Ez, ez dago
-    es: Non, il n'y en a pas
-  - eu: Erosketak egitera noa
-    es: Je vais faire les courses
-  - eu: barazkiak
-    es: légumes
-  - eu: frutak
-    es: fruits
-  - eu: haragia
-    es: viande
-  - eu: arraina
-    es: poisson
-  - eu: esnea
-    es: lait
-  - eu: ogia
-    es: pain
-  - eu: arrautzak
-    es: œufs
+    - { eu: "erosketa-zerrenda", es: "liste de courses" }
+    - { eu: "Zer behar dugu?", es: "De quoi avons-nous besoin ?" }
+    - { eu: "Ez dago ogirik", es: "Il n'y a pas de pain" }
+    - { eu: "Esnerik badaukazue?", es: "Avez-vous du lait ?" }
+    - { eu: "Bai, badago", es: "Oui, il y en a" }
+    - { eu: "Ez, ez dago", es: "Non, il n'y en a pas" }
+    - { eu: "Erosketak egitera noa", es: "Je vais faire les courses" }
+    - { eu: "barazkiak", es: "légumes" }
+    - { eu: "frutak", es: "fruits" }
+    - { eu: "haragia", es: "viande" }
+    - { eu: "arraina", es: "poisson" }
+    - { eu: "esnea", es: "lait" }
+    - { eu: "ogia", es: "pain" }
+    - { eu: "arrautzak", es: "œufs" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Pour demander si un magasin a un produit, utilisez le **partitif `-rik`** :
 
 - *Ogi**rik** baduzu?* — As-tu du pain ?
 - *Sagar**rik** ba al duzue?* — Avez-vous des pommes ?
-- *Esne**rik** behar dugu.* — Nous avons besoin de lait.
+- *Esne**rik** behar al dugu?* — Avons-nous besoin de lait ?
 
 Et pour dire qu'il n'y en a PAS :
 
 - *Ez dago ogi**rik**.* — Il n'y a pas de pain.
 - *Ez daukat sagar**rik**.* — Je n'ai pas de pommes.
 
-> Le partitif `-rik` s'utilise toujours avec des quantités indéfinies et dans les phrases négatives. La forme du produit est sans article (*ogi**rik***, pas *ogiarik*).
+> Le partitif `-rik` s'utilise avec des choses indéfinies dans les questions et dans les négations ; pour affirmer, on revient à l'article (*Esnea behar dugu* — « nous avons besoin de lait »). La forme du produit est sans article (*ogi**rik***, pas *ogiarik*).
 
 ## Répartir les courses entre les magasins
 

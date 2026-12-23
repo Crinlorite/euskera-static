@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = primero; *gero* = dempués; *azkenean* = finalmente. Ye la cadena estándar pa encadenar aiciones.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Pa falar de la escena de fondu (cómo yera'l día, ónde taben) nuna historia, ¿qué pasáu uso?
+  prompt: "Pa falar de la escena de fondu (cómo yera'l día, ónde taben) nuna historia, ¿qué pasáu uso?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Presente
-  - Pasáu recién (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Presente"
+    - "Pasáu recién (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: La escena, la descripción y los vezos van n'imperfectu. Les aiciones puntuales que faen avanzar la historia van en burutua.
+  explanation: "La escena, la descripción y los vezos van n'imperfectu. Les aiciones puntuales que faen avanzar la historia van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Fai un mes fui a Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Esta lleición ye **integradora**: combina pasáu completu, imperfectu y aspeutu
 Lo que yá tienes:
 
 - *Iragan burutua* (lleición 1 y 2): fechu puntual.
-- *Iragan ez burutua* (lleición 4): vezu o descripción.
+- *Iragan ez-burutua* (lleición 4): vezu o descripción.
 - Verbos sintéticos en pasáu (lleición 3): describen escenes en cursu.
 - Marcadores temporales del pasáu (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ Estes estructures apaecen en cualquier biografía o rellatu personal:
 Fíxate na coreografía:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (aiciones puntuales).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (escena, fondu, vezu).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (escena, fondu, vezu).
 
 ## Cómo construyir el to propiu rellatu
 
@@ -189,6 +189,6 @@ Una receta práutica p'A2:
 | ¿Cómo yera'l to pueblu? | *Nolakoa zen zure herria?* |
 | ¿Por qué te camudasti? | *Zergatik aldatu zinen etxez?* |
 
-> **Retu A2:** escribe la to propia mini-biografía en cinco frases amestando burutua y ez burutua. Empieza por *jaio nintzen*, sigui cola escena de la to infancia (*bizi ginen, etxean...*), encadena tres fechos clave y zarra en presente.
+> **Retu A2:** escribe la to propia mini-biografía en cinco frases amestando burutua y ez-burutua. Empieza por *jaio nintzen*, sigui cola escena de la to infancia (*bizi ginen, etxean...*), encadena tres fechos clave y zarra en presente.
 
 > **Nota cultural:** les biografíes y *bizipen-kontaketak* son un xéneru bien frecuente nel aprendizaxe del eusquera p'adultos. Casi tolos manuales A2 inclúin entrevistes a persones mayores, escritores, deportistes. Ye la meyor forma d'afitar el pasáu y, de pasu, descubrir referentes culturales como Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.

@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: amigo/a
-  - eu: bizilaguna
-    es: veciño/a
-  - eu: ikaskidea
-    es: compañeiro/a de clase
-  - eu: lankidea
-    es: compañeiro/a de traballo
-  - eu: ezaguna
-    es: coñecido/a
-  - eu: koadrila
-    es: cuadrilla / grupo de amigos
+    - { eu: "laguna", es: "amigo/a" }
+    - { eu: "bizilaguna", es: "veciño/a" }
+    - { eu: "ikaskidea", es: "compañeiro/a de clase" }
+    - { eu: "lankidea", es: "compañeiro/a de traballo" }
+    - { eu: "ezaguna", es: "coñecido/a" }
+    - { eu: "kuadrilla", es: "cuadrilla / grupo de amigos" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Quen é o teu "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (traballo) + "kide" (membro/compañeiro) = "compañeiro de traballo".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: A miña cuadrilla = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" é un préstamo do castelán "cuadrilla", e en Euskal Herria é central na vida social.'
+  prompt: "A miña cuadrilla = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" é un préstamo do castelán \"cuadrilla\", e en Euskal Herria é central na vida social."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: amigo/a
-  - eu: lagun mina
-    es: amigo/a íntimo/a
-  - eu: bizilaguna
-    es: veciño/a
-  - eu: auzokidea
-    es: veciño/a (do barrio)
-  - eu: auzoa
-    es: barrio
-  - eu: ikaskidea
-    es: compañeiro/a de clase
-  - eu: lankidea
-    es: compañeiro/a de traballo
-  - eu: ezaguna
-    es: coñecido/a
-  - eu: ezezaguna
-    es: descoñecido/a
-  - eu: koadrila
-    es: cuadrilla
-  - eu: koadrilakide
-    es: membro da cuadrilla
-  - eu: bikotekidea
-    es: parella
-  - eu: nire ondoko bizilaguna
-    es: o meu veciño/a do lado
-  - eu: gazteen koadrila
-    es: a cuadrilla dos mozos
+    - { eu: "laguna", es: "amigo/a" }
+    - { eu: "lagun mina", es: "amigo/a íntimo/a" }
+    - { eu: "bizilaguna", es: "veciño/a" }
+    - { eu: "auzokidea", es: "veciño/a (do barrio)" }
+    - { eu: "auzoa", es: "barrio" }
+    - { eu: "ikaskidea", es: "compañeiro/a de clase" }
+    - { eu: "lankidea", es: "compañeiro/a de traballo" }
+    - { eu: "ezaguna", es: "coñecido/a" }
+    - { eu: "ezezaguna", es: "descoñecido/a" }
+    - { eu: "kuadrilla", es: "cuadrilla" }
+    - { eu: "kuadrillakide", es: "membro da cuadrilla" }
+    - { eu: "bikotekidea", es: "parella" }
+    - { eu: "nire ondoko bizilaguna", es: "o meu veciño/a do lado" }
+    - { eu: "gazteen kuadrilla", es: "a cuadrilla dos mozos" }
 ---
 
 Nesta unidade centrámonos na xente que te rodea: os **bizilagunak** (veciños), os **lagunak** (amigos), os do traballo e os de clase. O éuscaro ten palabras precisas para distinguir estes tipos de relación, e moitas comparten o sufixo **`-kide`** ("compañeiro/membro").
@@ -120,11 +99,11 @@ Ambas se traducen como "veciño", pero hai un matiz:
 
 Na conversa cotiá mestúranse, pero en contextos formais (xuntas de comunidade, avisos no portal) adoita aparecer **bizilaguna**.
 
-## Koadrila — algo máis que un grupo de amigos
+## Kuadrilla — algo máis que un grupo de amigos
 
-A **koadrila** é unha institución social moi de Euskal Herria: un grupo pechado de amigos/as que se forma normalmente na adolescencia e se mantén durante décadas.
+A **kuadrilla** é unha institución social moi de Euskal Herria: un grupo pechado de amigos/as que se forma normalmente na adolescencia e se mantén durante décadas.
 
-- **Nire koadrilarekin afaltzera noa.** — Vou cear coa miña cuadrilla.
-- **Bera nire koadrilakidea da.** — É da miña cuadrilla.
+- **Nire kuadrillarekin afaltzera noa.** — Vou cear coa miña cuadrilla.
+- **Bera nire kuadrillakidea da.** — É da miña cuadrilla.
 
-> **Nota cultural:** a diferenza entre "amigos" e "koadrila" é que a cuadrilla queda **regularmente** (semana si, semana tamén), ten rituais propios (a comida do domingo, as festas da vila, a rolda en bares concretos) e a miúdo hérdase: fillos e fillas coñécense e forman a súa propia cuadrilla seguindo a dos pais.
+> **Nota cultural:** a diferenza entre "amigos" e "kuadrilla" é que a cuadrilla queda **regularmente** (semana si, semana tamén), ten rituais propios (a comida do domingo, as festas da vila, a rolda en bares concretos) e a miúdo hérdase: fillos e fillas coñécense e forman a súa propia cuadrilla seguindo a dos pais.

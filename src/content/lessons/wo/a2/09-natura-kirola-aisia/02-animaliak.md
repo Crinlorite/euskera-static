@@ -141,4 +141,4 @@ Jóge melosuuf ba dëkkandoo yi: **rab yi** — yi ci kër, yi ci këru tool, ak
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Muus mi deful dara… te ba tey, lépp moom la. 😄
 
-> **Kàddu:** rab yi fees nañu euskera bépp: *Otsoa aipatu eta otsoa atari* (bu ñu waxee lup, lup ci bunt = bu ñu waxee kenn, mu feeñ), *azeria baino azkarragoa* (gëna xel renaar)… Ak tur yu bare: Otxoa (lup), Artzak (urs), Azeri… Rab yi fi lañu yàgg, itam ci tur yi.
+> **Kàddu:** rab yi fees nañu euskera bépp: *Otsoa aipatu eta otsoa atarian* (bu ñu waxee lup, lup ci bunt = bu ñu waxee kenn, mu feeñ), *azeria baino azkarragoa* (gëna xel renaar)… Ak tur yu bare: Otxoa (lup), Artzak (urs), Azeri… Rab yi fi lañu yàgg, itam ci tur yi.

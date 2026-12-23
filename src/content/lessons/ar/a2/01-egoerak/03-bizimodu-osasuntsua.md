@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: ماذا تعني "Birziklatu behar dugu"؟
+  prompt: "ماذا تعني \"Birziklatu behar dugu\"؟"
   options:
-  - يجب إعادة التدوير
-  - يجب الطهي
-  - يجب الجري
-  - يجب الاستراحة
+    - "يجب علينا إعادة التدوير"
+    - "يجب علينا الطهي"
+    - "يجب علينا الجري"
+    - "يجب علينا الاستراحة"
   answer: 0
-  explanation: '*Birziklatu* = يعيد تدوير. *Behar dugu* = يجب علينا.'
+  explanation: "*Birziklatu* = يعيد تدوير. *Behar dugu* = يجب علينا."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" تعني...'

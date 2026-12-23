@@ -39,10 +39,9 @@ exercises:
   explanation: 'Com qu''er objècte ei plurau (sarrerak), er auxiliar va en plurau: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander auie un auto arroi = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* en passat sintetic, 3au persona singular = *zeukan*.'
+  prompt: "Lander auie un auto arroi = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* en passat sintetic, 3au persona singular = *zeukan*. Tanben ei corrècte *zuen* (de *ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Aguesta leccion amplie eth passat as vèrbs **NOR-NORK** (transitius: jo l', tu 
 | zuek | **zenuten** | vosati l' |
 | haiek | **zuten** | eri/eres l' |
 
-> Es formes acaben **tostemp en -n**, e era prumèra letra ei era marca de persona: **n-** (jo), **z-** (tu/vosati/eri), **g-** (nosati).
+> Es formes acaben **tostemp en -n**, e era prumèra letra ei era marca de persona: **n-** (jo), **z-** (tu, eth/era, vosati, eri), **g-** (nosati).
 
 ## Objècte plurau — *nituen*
 
@@ -142,10 +141,10 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 
 | Pronom | Forma | Aranés |
 |---|---|---|
-| ni | **neukan** | jo auia |
-| zu | **zeneukan** | tu auies |
-| hura | **zeukan** | eth/era auie |
-| gu | **geneukan** | auíem |
+| nik | **neukan** | jo auia |
+| zuk | **zeneukan** | tu auies |
+| hark | **zeukan** | eth/era auie |
+| guk | **geneukan** | auíem |
 | zuek | **zeneukaten** | auíetz |
 | haiek | **zeukaten** | auien |
 
@@ -153,10 +152,10 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 
 | Pronom | Forma | Aranés |
 |---|---|---|
-| ni | **nekien** | jo sabia |
-| zu | **zenekien** | tu sabies |
-| hura | **zekien** | eth/era sabie |
-| gu | **genekien** | sabíem |
+| nik | **nekien** | jo sabia |
+| zuk | **zenekien** | tu sabies |
+| hark | **zekien** | eth/era sabie |
+| guk | **genekien** | sabíem |
 | zuek | **zenekiten** | sabíetz |
 | haiek | **zekiten** | sabien |
 
@@ -182,7 +181,7 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 >
 > *Ez genituen sarrerak erosi.* — Non crompèrem es entrades.
 
-> Quan er objècte ei negat, sòl aparéisher en partitiu: *filmik, ezer, txikirik*. Ei eth madeish *-rik* que vedes en A1.
+> Quan er objècte d'ua frasa negativa ei indefinit, sòl aparéisher en partitiu (**-ik** darrèr consonanta, **-rik** darrèr vocau): *filmik*, *ogirik*. *Ezer* ("arren") non pòrte sufix: ei un pronom pròpri de negatives e qüestions. Ei eth madeish partitiu que vedes en A1.
 
 ## Mini-narracion
 

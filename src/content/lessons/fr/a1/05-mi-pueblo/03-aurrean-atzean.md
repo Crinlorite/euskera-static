@@ -128,7 +128,7 @@ La formule de base est **(référence)-(r)en + position**. La référence prend 
 | **elizaren atzean** | derrière l'église |
 | **parkearen ondoan** | à côté du parc |
 | **kutxaren barruan** | dans la boîte |
-| **bi mendien artean** | entre deux montagnes |
+| **bi mendien artean** | entre les deux montagnes |
 
 Modèle : la référence vient en premier, **puis** la position. C'est exactement l'inverse du français.
 
@@ -142,7 +142,7 @@ Modèle : la référence vient en premier, **puis** la position. C'est exactemen
 
 ## Adverbes de lieu : hemen / hor / han
 
-Pour indiquer rapidement un lieu, il y a trois adverbes — et attention, il y a **trois distances**, pas deux comme en français :
+Pour indiquer rapidement un lieu, il y a trois adverbes — ce sont **trois distances**, les mêmes qu'en français (*ici / là / là-bas*) :
 
 | Basque | Français | Quand |
 |---|---|---|

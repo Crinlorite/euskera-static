@@ -27,14 +27,14 @@ exercises:
     es: sacar a vasuera
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Cómo se diz "fregar os platos"?
+  prompt: "Cómo se diz \"fregar os platos\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (literalment "limpiar os platos") = fregar. Tamién se diz "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (literalment \"limpiar os platos\") = fregar. Tamién se diz \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" ye...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: as fainas de casa
-  - eu: garbitu
-    es: limpiar
-  - eu: prestatu
-    es: preparar
-  - eu: jaso
-    es: replegar
-  - eu: lisatu
-    es: planchar
-  - eu: ohea jantzi
-    es: fer o leito
-  - eu: ontziak garbitu
-    es: fregar os platos
-  - eu: harrikoa egin
-    es: fregar (expresión)
-  - eu: arropa lisatu
-    es: planchar a ropa
-  - eu: arropa zabaldu
-    es: estender a ropa
-  - eu: zaborra atera
-    es: sacar a vasuera
-  - eu: erosketak egin
-    es: fer a compra
-  - eu: xurgagailua pasa
-    es: pasar l'aspiradora
-  - eu: bazkaria prestatu
-    es: preparar a comida
-  - eu: txakurra paseatu
-    es: paseyar a o can
-  - eu: Nork egiten du?
-    es: Qui lo fa?
-  - eu: egunero
-    es: toz os días
-  - eu: astean behin
-    es: una vegada por semana
+    - { eu: "etxeko lanak", es: "as fainas de casa" }
+    - { eu: "garbitu", es: "limpiar" }
+    - { eu: "prestatu", es: "preparar" }
+    - { eu: "jaso", es: "replegar" }
+    - { eu: "lisatu", es: "planchar" }
+    - { eu: "ohea jantzi", es: "fer o leito" }
+    - { eu: "ontziak garbitu", es: "fregar os platos" }
+    - { eu: "harrikoa egin", es: "fregar (expresión)" }
+    - { eu: "arropa lisatu", es: "planchar a ropa" }
+    - { eu: "arropa zabaldu", es: "estender a ropa" }
+    - { eu: "zaborra atera", es: "sacar a vasuera" }
+    - { eu: "erosketak egin", es: "fer a compra" }
+    - { eu: "xurgagailua pasatu", es: "pasar l'aspiradora" }
+    - { eu: "bazkaria prestatu", es: "preparar a comida" }
+    - { eu: "txakurra paseatu", es: "paseyar a o can" }
+    - { eu: "Nork egiten du?", es: "Qui lo fa?" }
+    - { eu: "egunero", es: "toz os días" }
+    - { eu: "astean behin", es: "una vegada por semana" }
 ---
 
 En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** (fainas de casa). En basco, os verbos gosan dar-se en forma de **participio** (`-tu`, `-i`, `-n`), que ye a forma "de diccionario": *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** 
 |---|---|
 | Fer o leito | *ohea jantzi* |
 | Fregar os platos | *ontziak garbitu* / *harrikoa egin* |
-| Pasar l'aspiradora | *xurgagailua pasa* |
+| Pasar l'aspiradora | *xurgagailua pasatu* |
 | Estender a ropa | *arropa zabaldu* |
 | Planchar a ropa | *arropa lisatu* |
 | Limpiar o banyo | *komuna garbitu* |
@@ -125,7 +107,7 @@ En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** 
 
 ## D'a forma de diccionario a o present habitual
 
-Cuan una acción se repite habitualment (toz os días, cada semana…), o verbo cambia t'a forma con `-tzen` + l'auxiliar **dut/duzu/du…** (que ya conoixes de *ukan*):
+Cuan una acción se repite habitualment (toz os días, cada semana…), o verbo cambia t'a forma con `-tzen` u `-ten` (a que viés en a unidat 7) + l'auxiliar **dut/duzu/du…** (que ya conoixes de *ukan*):
 
 | Persona | Eixemplo | Aragonés |
 |---|---|---|
@@ -134,7 +116,7 @@ Cuan una acción se repite habitualment (toz os días, cada semana…), o verbo 
 | Berak | *Aitak bazkaria **prestatzen du**.* | Mio pai prepara a comida. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nusatros femos a compra. |
 
-> En ista lección no cal dominar a conchugación. Queda-te con o patrón **`-tzen` + dut/du** pa charrar d'a rutina.
+> En ista lección no cal dominar a conchugación. Queda-te con o patrón **`-t(z)en` + dut/du** pa charrar d'a rutina.
 
 ## Frecuencia
 

@@ -36,47 +36,31 @@ exercises:
   explanation: 'Coa negación + obxecto indefinido úsase o partitivo *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Canto é todo?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* significa "todo".'
+  prompt: "\"Canto é todo?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* significa \"todo\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Para preguntar se teñen un produto: "Teñen leite?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Pregunta de existencia con obxecto indefinido = partitivo **-rik** (esne**rik**).
+  prompt: "Para preguntar se teñen un produto: \"Teñen leite?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Pregunta de existencia con obxecto indefinido = partitivo **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: lista da compra
-  - eu: Zer behar dugu?
-    es: Que necesitamos?
-  - eu: Ez dago ogirik
-    es: Non hai pan
-  - eu: Esnerik ba(d)aukazue?
-    es: Tedes leite?
-  - eu: Bai, badago
-    es: Si, hai
-  - eu: Ez, ez dago
-    es: Non, non hai
-  - eu: Erosketak egitera noa
-    es: Vou facer a compra
-  - eu: barazkiak
-    es: verduras
-  - eu: frutak
-    es: froitas
-  - eu: haragia
-    es: carne
-  - eu: arraina
-    es: peixe
-  - eu: esnea
-    es: leite
-  - eu: ogia
-    es: pan
-  - eu: arrautzak
-    es: ovos
+    - { eu: "erosketa-zerrenda", es: "lista da compra" }
+    - { eu: "Zer behar dugu?", es: "Que necesitamos?" }
+    - { eu: "Ez dago ogirik", es: "Non hai pan" }
+    - { eu: "Esnerik badaukazue?", es: "Tedes leite?" }
+    - { eu: "Bai, badago", es: "Si, hai" }
+    - { eu: "Ez, ez dago", es: "Non, non hai" }
+    - { eu: "Erosketak egitera noa", es: "Vou facer a compra" }
+    - { eu: "barazkiak", es: "verduras" }
+    - { eu: "frutak", es: "froitas" }
+    - { eu: "haragia", es: "carne" }
+    - { eu: "arraina", es: "peixe" }
+    - { eu: "esnea", es: "leite" }
+    - { eu: "ogia", es: "pan" }
+    - { eu: "arrautzak", es: "ovos" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Para preguntar se unha tenda ten un produto, usa o **partitivo `-rik`**:
 
 - *Ogi**rik** baduzu?* — Tes pan?
 - *Sagar**rik** ba al duzue?* — Tedes mazás?
-- *Esne**rik** behar dugu.* — Necesitamos leite.
+- *Esne**rik** behar al dugu?* — Necesitamos leite?
 
 E para dicir que NON hai:
 
 - *Ez dago ogi**rik**.* — Non hai pan.
 - *Ez daukat sagar**rik**.* — Non teño mazás.
 
-> O partitivo `-rik` úsase sempre con cantidades indefinidas e na negación. A forma do produto vai sen artigo (*ogi**rik***, non *ogiarik*).
+> O partitivo `-rik` úsase con cousas indefinidas en preguntas e en negacións; ao afirmar vólvese ao artigo (*Esnea behar dugu* — "necesitamos leite"). A forma do produto vai sen artigo (*ogi**rik***, non *ogiarik*).
 
 ## Repartir a compra entre tendas
 

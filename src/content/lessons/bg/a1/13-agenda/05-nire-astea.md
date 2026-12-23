@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"Утре ще отида на фитнес" =…'
+  prompt: "\"Утре ще отида на спортен комплекс\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 'Бъдеще време: *joan + go = joango* + *naiz* (аз). *Kiroldegira* = във фитнеса (наставката за цел -ra).'
+  explanation: "Бъдеще време: *joan + go = joango* + *naiz* (аз). *Kiroldegira* = на спортния комплекс (наставката за цел -ra)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"В събота ще се видя с Маялен на кафе" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: график, бележник
-  - eu: Asteko agenda
-    es: Седмичният график
-  - eu: Zer egingo duzu astelehenean?
-    es: Какво ще правиш в понеделник?
-  - eu: Kiroldegira joango naiz
-    es: Ще отида на фитнес
-  - eu: Lagunekin afaltzera joango gara
-    es: Ще отидем на вечеря с приятелите
-  - eu: Asteburu honetan mendira joango gara
-    es: Този уикенд ще отидем в планината
-  - eu: Datorren astean lan asko izango dut
-    es: Следващата седмица ще имам много работа
-  - eu: Ostiralean parranda egingo dugu
-    es: В петък ще излезем да купонясваме
-  - eu: Bilera dut hamarretan
-    es: В десет имам събрание
-  - eu: Libre zaude?
-    es: Свободен ли си?
-  - eu: Geratuko gara?
-    es: Ще се видим ли?
+    - { eu: "agenda", es: "график, бележник" }
+    - { eu: "Asteko agenda", es: "Седмичният график" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Какво ще правиш в понеделник?" }
+    - { eu: "Kiroldegira joango naiz", es: "Ще отида на спортен комплекс" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "Ще отидем на вечеря с приятелите" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "Този уикенд ще отидем в планината" }
+    - { eu: "Datorren astean lan asko izango dut", es: "Следващата седмица ще имам много работа" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "В петък ще излезем да купонясваме" }
+    - { eu: "Bilera dut hamarretan", es: "В десет имам събрание" }
+    - { eu: "Libre zaude?", es: "Свободен ли си?" }
+    - { eu: "Geratuko gara?", es: "Ще се видим ли?" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ exercises:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> В понеделник ще отида на фитнес. Във вторник имам урок по баски. В сряда ще имам събрание. В четвъртък ще почивам. В петък ще отидем на вечеря с приятелите. През уикенда ще отидем в планината.
+> В понеделник ще отида на спортен комплекс. Във вторник имам урок по баски. В сряда ще имам събрание. В четвъртък ще почивам. В петък ще отидем на вечеря с приятелите. През уикенда ще отидем в планината.
 
 ## Основен шаблон
 
@@ -109,7 +98,7 @@ exercises:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ exercises:
 
 Прочети този измислен график и обърни внимание на думите за време:
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## Твой ред е: три примерни отговора
 
@@ -163,7 +152,7 @@ exercises:
 Минало    →  Настояще  →  Бъдеще
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **Културна бележка:** на много места ще виждаш плакати от рода на *"Asteburu honetan jaiak"* или *"Datorren ostiralean kontzertua"*. Думите за време като *datorren* и *asteburu honetan* се появяват както в разговора, така и на всяко информационно табло в квартала. Когато ухото ги разпознава, "четенето на улицата" става много по-лесно.

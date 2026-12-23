@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = a plataforma. A megafonía de Euskotren e Renfe repíteo todo o día: *2. nasatik aterako da* (sairá da plataforma 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: A que hora sae o próximo tren? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (saír) en presente habitual: zer ordutan **ateratzen** da? Para a chegada: *iristen da*.'
+  prompt: "A que hora sae o próximo tren? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (saír) en presente habitual: zer ordutan **ateratzen** da? Para a chegada: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: O autobús vai con atraso = autobusa berandu ___.
@@ -135,7 +134,7 @@ Segunda parada: **comprar o billete e non perder o tren**. Aquí reciclas dúas 
 | Galego | Éuscaro |
 |---|---|
 | Vai con atraso | *berandu dabil* |
-| Chega a tempo | *garaiz iritsi da* |
+| Chegou a tempo | *garaiz iritsi da* |
 | Cancelouse | *bertan behera geratu da* |
 | Hai folga | *greba dago* |
 

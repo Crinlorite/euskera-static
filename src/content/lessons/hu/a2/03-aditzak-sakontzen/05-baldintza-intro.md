@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: A "Banaiz" jelentése…
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": itt a \"banaiz\" jelentése…"
   options:
-  - Vagyok (valahol)
-  - Vagyok
-  - Ha vagyok
-  - Nem vagyok
+    - "Vagyok (valahol)"
+    - "Vagyok"
+    - "Ha vagyok"
+    - "Nem vagyok"
   answer: 2
-  explanation: 'A megfelelő szövegkörnyezetben az igéhez kapcsolt *ba-* feltételt vezet be: *banaiz* = "ha vagyok". A *ba-* másik használata (nyomatékos állítás: "igenis az vagyok") más helyzetekben jelenik meg.'
+  explanation: "A megfelelő szövegkörnyezetben az igéhez kapcsolt *ba-* feltételt vezet be: *banaiz* = \"ha vagyok\". A *ba-* másik használata (nyomatékos állítás: \"igenis az vagyok\") más helyzetekben jelenik meg."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: A "Diru asko banu, etxe bat erosiko nuke" jelentése…

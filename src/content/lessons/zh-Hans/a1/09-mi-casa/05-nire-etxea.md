@@ -26,10 +26,9 @@ exercises:
   explanation: “Zenbat” = 多少，“gela” = 房间，“ditu” = 有（多个物体）。
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: 我的房子是明亮的 = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: “Argitsua” = 明亮的（来自“argi” = 光 + 表示“充满”的后缀 -tsu）。
+  prompt: "我的房子是明亮的 = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "“Argitsua” = 明亮的（来自“argi” = 光 + 表示“充满”的后缀 -tsu）。也可以用 “argia”。"
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: “Etxea hirugarren solairuan dago” 的意思是……
@@ -135,7 +134,7 @@ exercises:
 
 按照以下顺序回答问题，构建你自己的段落：
 
-1. **Non bizi zara?** (你住在哪儿？) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (你住在哪儿？) → 地名用 *X-(e)n bizi naiz*（*Bilbon*、*Gasteizen*），普通名词用 *X-(e)an bizi naiz*（*auzo lasai batean*）。
 2. **Nolakoa da etxea?** (它是什么样的？) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (有几个房间？) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (家里有什么？) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

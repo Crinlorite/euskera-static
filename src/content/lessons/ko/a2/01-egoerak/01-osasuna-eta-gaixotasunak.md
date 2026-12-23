@@ -100,7 +100,7 @@ A2 레벨에서는 자신의 신체 상태에 대해 이야기하는 법을 배�
 
 ## "아프다"라고 말하는 법
 
-바스크어에는 두 가지 흔한 표현이 있습니다:
+바스크어에는 여러 가지 흔한 표현이 있습니다:
 
 - **Gaixorik nago.** — 아픕니다. (일시적인 상태, *egon* 동사 사용)
 - **Ez nago ondo.** — 몸이 좋지 않습니다.
@@ -148,7 +148,7 @@ A1에서처럼, 증상은 *eduki*(가지다) 동사로 표현합니다:
 | 어디가 안 좋으세요? / 무슨 일 있으세요? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | 언제부터요? | *Noiztik?* |
 | 아프세요? | *Min ematen dizu?* |
-| 8시간마다 알약 하나씩 드세요 | *Hartu pilula bat zortzi orduro* |
+| 8시간마다 알약 하나씩 드세요 | *Hartu pilula bat zortzi orduan behin* |
 | 쉬세요 | *Hartu atseden* |
 | 일주일 후에 다시 오세요 | *Itzuli astebete barru* |
 
@@ -175,6 +175,6 @@ A1에서처럼, 증상은 *eduki*(가지다) 동사로 표현합니다:
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **문화 노트:** 바스크 지방(Euskal Herria)의 많은 작은 마을에서는 가벼운 문제(감기, 벌레 물림, 어지럼증)가 있을 때 *"botikaria"*(약사)를 가장 먼저 찾아가는 경우가 많습니다. 약국이 주치의를 만나기 전 필터 역할을 하는 셈입니다.

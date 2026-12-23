@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" ei eth mecanic, trabalhe soent en talhèrs damb veitures.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Sò estudiant = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = estudiant. Recòrda: en basc "sò X" se ditz "Ni X-a naiz", damb eth substantiu + article "-a".'
+  prompt: "Sò estudiant = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = estudiant. Recòrda: en basc \"sò X\" se ditz \"Ni X-a naiz\", damb eth substantiu + article \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Se te fixes, fòrça professions an sufixes tipics:
 
 - **`-ari` / `-lari`** → "eth/era que se dedique a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "eth/era que hè…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "guardian/a de…": *erizain* (cuidador/a de malauts = infirmèr/a), *atezaina* (portèr/a).
+- **`-zain`** → "guardian/a de…": *erizain* (cuidador/a de malauts = infirmèr/a), *atezaina* (portèr/a).
 - **`-tzaile`** → fòrma productiva: *saltzailea* (venedor/a), *suhiltzailea* (pompèr/a).
 
 Saber identificar aguesti sufixes t'ajude a **endevinar** professions naues sense diccionari.

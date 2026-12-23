@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "no bi ha X". O partitivo -rik se fa servir con substantivos indefinius en negación.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Sí, bi ha = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" fusionaus: respuesta afirmativa tipica a "ba al dago…?".'
+  prompt: "Sí, bi ha = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" fusionaus: respuesta afirmativa tipica a \"ba al dago…?\". Tamién valen \"badaude\" (si en son cuantos) y \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negación: Aquí no bi ha panadería = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Diferencia clau entre "dago" y "badago":'
+  prompt: "Diferencia clau entre \"dago\" y \"badago\":"
   options:
-  - dago = ye; badago = ¿bi ha? u Sí, bi ha
-  - no bi ha diferencia
-  - dago ye present, badago ye pasau
-  - badago ye solo plural
+    - "dago = ye; badago = ¿bi ha? u Sí, bi ha"
+    - "no bi ha diferencia"
+    - "dago ye present, badago ye pasau"
+    - "badago ye solo plural"
   answer: 0
-  explanation: '"Dago" ye a forma neutra "ye". "Bada(go)" adhibe o matiz d''existir/haber; tipicament en preguntas (Ba al dago?) y respuestas afirmativas (Bai, badago).'
+  explanation: "\"Dago\" ye a forma neutra \"ye\". \"Ba-\" ye un \"sí\" pegau a o verbo; por ixo amaneix en preguntas de sí u no (Ba al dago?) y en respuestas afirmativas (Bai, badago), tan frecuents en decir si bi ha bella cosa."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: A on ye a tabierna?
 ---
 
-Son dos ideas distintas: **existir** ("bi ha una farmacia en o barrio?") y **ubicar-se** ("a farmacia ye en a carrera Mayor"). O basco distingue muit clarament istas dos cosas, y ye bella cosa que conviene fixar luego.
+En aragonés femos servir dos verbos diferents, "haber" y "ser", ta dos ideas: **existir** ("bi ha una farmacia en o barrio?") y **ubicar-se** ("a farmacia ye en a carrera Mayor"). O basco fa servir o mesmo verbo, *egon*, ta las dos, pero las distingue muit clarament por a forma d'a frase, y ye bella cosa que conviene fixar luego.
 
 ## Existir vs estar
 
 | Idea | Patrón en basco | Exemplo |
 |---|---|---|
-| **Existir** ("bi ha") | **bada(go)** + substantivo en partitivo | *Auzoan **badago** tabernarik?* — Bi ha garra tabierna en o barrio? |
+| **Existir** ("bi ha") | **bada(go)** + substantivo (en partitivo en preguntar; con *bat* u un numero en afirmar) | *Auzoan **badago** tabernarik?* — Bi ha garra tabierna en o barrio? |
 | **Estar** (ubicar-se) | substantivo concreto + puesto + **dago** | *Taberna kalean **dago***. — A tabierna ye en a carrera. |
 
 Cuan preguntas si bella cosa **existe** (no si a on ye, sino si bi ha), fa servir o patrón con **bada(go)**.
@@ -166,4 +165,4 @@ Una vegada te confirman que existe, lo natural ye preguntar **a on ye**, y allor
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truco mnemotecnico:** pa *existir* piensa "**ba**" (= "bi ha") + dago/daude. Pa *estar* piensa solo en *dago*/*daude* normals. Y o `-rik` amaneix cuasi siempre que digas u preguntes por bella cosa de forma indefinida.
+> **Truco mnemotecnico:** pa *existir* piensa "**ba**" (un "sí" pegau a o verbo: *badago* = "sí bi ha") + dago/daude. Pa *estar* piensa solo en *dago*/*daude* normals. Y o `-rik` amaneix en preguntar y en negar, siempre con o verbo en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar se fa servir *bat* u un numero (*taberna bat badago*).

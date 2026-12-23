@@ -130,7 +130,7 @@ exercises:
 沙拉、汤和豆类是常见的选择：
 
 - *entsalada mistoa* — 混合沙拉
-- *errusiar entsalada* — 俄式沙拉
+- *entsalada errusiarra* — 俄式沙拉
 - *zopa* — 汤
 - *porrusalda* — 韭葱土豆汤
 - *babarrunak* — 豆子
@@ -160,7 +160,8 @@ exercises:
 
 ## *Edariak* (饮料)
 
-- *ardo gorria / beltza* — 红葡萄酒
+- *ardo beltza* — 红葡萄酒
+- *ardo gorria* — 桃红葡萄酒或浅红酒
 - *ardo zuria* — 白葡萄酒
 - *garagardoa* — 啤酒
 - *sagardoa* — 苹果酒

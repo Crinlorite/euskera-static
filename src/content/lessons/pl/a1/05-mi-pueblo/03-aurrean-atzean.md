@@ -128,7 +128,7 @@ Podstawowy wzór to **(punkt odniesienia)-(r)en + położenie**. Punkt odniesien
 | **elizaren atzean** | za kościołem |
 | **parkearen ondoan** | obok parku |
 | **kutxaren barruan** | w środku pudełka |
-| **bi mendien artean** | pomiędzy dwiema górami |
+| **bi mendien artean** | pomiędzy obiema górami |
 
 Schemat: najpierw punkt odniesienia, **potem** położenie. To dokładnie odwrotnie niż w języku polskim.
 
@@ -142,7 +142,7 @@ Schemat: najpierw punkt odniesienia, **potem** położenie. To dokładnie odwrot
 
 ## Przysłówki miejsca: hemen / hor / han
 
-Do szybkiego wskazywania służą trzy przysłówki — i uwaga, określają one **trzy odległości**, a nie dwie, jak w języku polskim:
+Do szybkiego wskazywania służą trzy przysłówki — to **trzy odległości**:
 
 | Euskera | Polski | Kiedy |
 |---|---|---|

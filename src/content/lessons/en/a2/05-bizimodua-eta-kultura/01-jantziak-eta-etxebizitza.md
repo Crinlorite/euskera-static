@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: clothing
-  - eu: oinetakoak
-    es: footwear
-  - eu: osagarriak
-    es: accessories
-  - eu: gerrikoa
-    es: belt
-  - eu: eskularruak
-    es: gloves
-  - eu: lepokoa
-    es: necklace / scarf
-  - eu: bufanda
-    es: scarf
-  - eu: txapela
-    es: beret
-  - eu: kapela
-    es: hat
-  - eu: neurria
-    es: size / measurement
-  - eu: probatu
-    es: to try on
-  - eu: aldagela
-    es: fitting room
-  - eu: etxebizitza
-    es: housing
-  - eu: pisua
-    es: apartment
-  - eu: alokairuan
-    es: for rent
-  - eu: salgai
-    es: for sale
-  - eu: jabea
-    es: owner
-  - eu: maizterra
-    es: tenant
-  - eu: auzoa
-    es: neighborhood
-  - eu: lorategia
-    es: garden
-  - eu: terraza
-    es: terrace
-  - eu: garajea
-    es: garage
+    - { eu: "jantziak", es: "clothing" }
+    - { eu: "oinetakoak", es: "footwear" }
+    - { eu: "osagarriak", es: "accessories" }
+    - { eu: "gerrikoa", es: "belt" }
+    - { eu: "eskularruak", es: "gloves" }
+    - { eu: "lepokoa", es: "necklace / scarf" }
+    - { eu: "bufanda", es: "scarf" }
+    - { eu: "txapela", es: "beret" }
+    - { eu: "kapela", es: "hat" }
+    - { eu: "neurria", es: "size / measurement" }
+    - { eu: "probatu", es: "to try on" }
+    - { eu: "probagela", es: "fitting room" }
+    - { eu: "etxebizitza", es: "housing" }
+    - { eu: "pisua", es: "apartment" }
+    - { eu: "alokairuan", es: "for rent" }
+    - { eu: "salgai", es: "for sale" }
+    - { eu: "jabea", es: "owner" }
+    - { eu: "maizterra", es: "tenant" }
+    - { eu: "auzoa", es: "neighborhood" }
+    - { eu: "lorategia", es: "garden" }
+    - { eu: "terraza", es: "terrace" }
+    - { eu: "garajea", es: "garage" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ In A1 you learned the basic vocabulary for **clothing** and **home**. In A2 you'
 | Do you have a larger size? | *Neurri **handiagorik** baduzu?* |
 | A smaller size, please | *Neurri txikiago bat, mesedez* |
 | Can I try it on? | *Proba dezaket?* |
-| The fitting room | *Aldagela* |
+| The fitting room | *Probagela* |
 | How much does it cost? | *Zenbat balio du?* |
 | It's on sale | *Beherapenetan dago* |
 | I'll take it | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ In A1 you learned the basic vocabulary for **clothing** and **home**. In A2 you'
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "la fel de... ca" în comparativul de egalitate. *Zu bezain altua* = la fel de înalt ca tine.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Cum se spune "cel mai bun"?
+  prompt: "Cum se spune \"cel mai bun\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (sau *hoberena*) = "cel/cea mai bun(ă)". Superlativul lui *ona* este neregulat, dar foarte frecvent.'
+  explanation: "*Onena* (sau *hoberena*) = \"cel/cea mai bun(ă)\". *Onena* este regulat (*on* + *-ena*); *hoberena* se formează pe *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Este cel mai frumos film = Filmik ___ da.
@@ -133,7 +133,7 @@ O altă formă de egalitate, de data aceasta de **mod** sau **manieră**:
 > Compară:
 >
 > - *Zu **bezain** altua* — la fel de înalt ca tine (calitate)
-> - *Zu **bezala** hitz egiten du* — vorbește ca tine (mod)
+> - *Zuk **bezala** hitz egiten du* — vorbește ca tine (mod)
 > - *Zuk **adina** ikasten du* — studiază la fel de mult ca tine (cantitate)
 
 ## Superlativ: *-en + a*
@@ -168,7 +168,7 @@ Când indici **în interiorul cărui grup**, folosești cazul locativ sau geniti
 
 > *Klaseko ikasle **azkarrena** da.* — Este cel mai rapid elev din clasă.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Cel mai înalt munte din Euskal Herria este Hiru Errege Mahaia (Masa celor Trei Regi).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Cel mai înalt munte din Euskal Herria este Hiru Erregeen Mahaia (Masa celor Trei Regi).
 
 ## *Gehien / gutxien* — cel care cel mai mult / cel care cel mai puțin
 
@@ -184,7 +184,7 @@ Echivalente superlative de cantitate sau frecvență:
 
 Expresii tipice:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (Masa celor Trei Regi) este cel mai înalt munte din Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Masa celor Trei Regi) este cel mai înalt munte din Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika este cea mai mare acțiune în favoarea limbii basce.
 - *San Fermin festa famatuena da.* — San Fermín este cea mai faimoasă sărbătoare.
 
@@ -192,9 +192,9 @@ Expresii tipice:
 
 | Formă | Exemplu |
 |---|---|
-| Comparativ (mai X decât…) | *X baino Y-**agoa*** |
-| Egalitate (la fel de X ca…) | *Y bezain X* |
-| Egalitate de cantitate (la fel de mult ca) | *Yk adina X* |
+| Comparativ (mai X decât Y) | *Y baino X-**agoa*** |
+| Egalitate (la fel de X ca Y) | *Y bezain X* |
+| Egalitate de cantitate (atât X cât Y) | *Yk adina X* |
 | Superlativ (cel mai X) | *X-**ena*** |
 | Superlativ în grup | *Z-ko / Z-etan + X-**ena*** |
 

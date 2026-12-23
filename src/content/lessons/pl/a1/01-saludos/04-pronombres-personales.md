@@ -46,14 +46,14 @@ exercises:
   explanation: Wy = zuek; forma czasownika to „zarete”.
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Jak powiesz „Ja nie jestem studentem”?
+  prompt: "Jak powiesz „Ja nie jestem studentem”?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'W języku baskijskim przeczenie tworzy się następująco: PODMIOT + ez + CZASOWNIK + orzecznik.'
+  explanation: "W języku baskijskim przeczenie tworzy się następująco: PODMIOT + ez + CZASOWNIK + orzecznik."
 ---
 
 W standardowym języku baskijskim (*euskara batua*) istnieje siedem zaimków osobowych:

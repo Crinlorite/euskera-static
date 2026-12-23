@@ -175,7 +175,7 @@ A2 레벨에서 가장 유용한 표현 중 하나입니다:
 | 잊어버렸어요 | *Ahaztu zait* |
 | 열쇠들을 잊어버렸어요 | *Giltzak ahaztu zaizkit* |
 | 그는 모든 것을 잊어버려요 | *Dena ahazten zaio* |
-| 잊지 마세요! | *Ez zaizula ahaztu!* |
+| 잊지 마세요! | *Ez ahaztu!* |
 
 ## 짧은 대화
 
@@ -191,6 +191,6 @@ A2 레벨에서 가장 유용한 표현 중 하나입니다:
 
 1. **여기서는 능격 주어가 사용되지 않습니다.** *\*Nik gustatzen dut*이라고 말하지 마세요 (아주 흔한 실수입니다). *Niri gustatzen zait*이 맞습니다. 사람이 행동의 주체가 아닙니다.
 2. **NOR 일치.** 사물이 복수이면 조동사도 복수형을 씁니다: *zaizkit, zaizkio, zaizkigu...*
-3. **일부 지역에서는 다른 변형을 사용하지만** (*hitano*의 *zaidak, zaidan* 등), *batua* (표준 바스크어)에서는 표에 나온 형태가 표준입니다.
+3. **그 밖에 친밀한 말투인 *hitanoa* 또는 *hika*가 있습니다.** 고유한 형태가 있습니다(*zait* → *zaidak / zaidan*, 남자에게 말하느냐 여자에게 말하느냐에 따라). 이것도 *batua*이지만 아주 가까운 사이에서만 씁니다. A2에서는 그런 것이 있다는 것만 알고 표의 형태를 쓰면 됩니다.
 
 > **문화 노트:** 바스크어 화자들은 조심스럽게 의견을 표현하기 위해 *iruditzen zait*을 (애정을 담아) 남용하는 경향이 있습니다: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. 이는 뉘앙스를 더한 "내 생각에는..."의 바스크어 버전입니다.

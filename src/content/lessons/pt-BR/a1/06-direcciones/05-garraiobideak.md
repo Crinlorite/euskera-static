@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: a pé
-  - eu: kotxez / autoz
-    es: de carro
-  - eu: autobusez
-    es: de ônibus
-  - eu: trenez
-    es: de trem
-  - eu: bizikletaz
-    es: de bicicleta
-  - eu: hegazkinez
-    es: de avião
-  - eu: itsasontziz
-    es: de barco
+    - { eu: "oinez", es: "a pé" }
+    - { eu: "autoz", es: "de carro" }
+    - { eu: "autobusez", es: "de ônibus" }
+    - { eu: "trenez", es: "de trem" }
+    - { eu: "bizikletaz", es: "de bicicleta" }
+    - { eu: "hegazkinez", es: "de avião" }
+    - { eu: "itsasontziz", es: "de barco" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Como se diz "Vou de ônibus"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: a pé
-  - eu: autoz / kotxez
-    es: de carro
-  - eu: autobusez
-    es: de ônibus
-  - eu: trenez
-    es: de trem
-  - eu: bizikletaz
-    es: de bicicleta
-  - eu: motorrez
-    es: de moto
-  - eu: hegazkinez
-    es: de avião
-  - eu: itsasontziz
-    es: de barco
-  - eu: taxiz
-    es: de táxi
-  - eu: metroz
-    es: de metrô
-  - eu: Nola zoaz?
-    es: Como você vai?
-  - eu: Zerez zoaz?
-    es: Com que meio você vai?
-  - eu: garraiobide
-    es: meio de transporte
-  - eu: ibilbide
-    es: trajeto / itinerário
+    - { eu: "oinez", es: "a pé" }
+    - { eu: "autoz", es: "de carro" }
+    - { eu: "autobusez", es: "de ônibus" }
+    - { eu: "trenez", es: "de trem" }
+    - { eu: "bizikletaz", es: "de bicicleta" }
+    - { eu: "motorrez", es: "de moto" }
+    - { eu: "hegazkinez", es: "de avião" }
+    - { eu: "itsasontziz", es: "de barco" }
+    - { eu: "taxiz", es: "de táxi" }
+    - { eu: "metroz", es: "de metrô" }
+    - { eu: "Nola zoaz?", es: "Como você vai?" }
+    - { eu: "Zerez zoaz?", es: "Com que meio você vai?" }
+    - { eu: "garraiobide", es: "meio de transporte" }
+    - { eu: "ibilbide", es: "trajeto / itinerário" }
 ---
 
 Para encerrar a unidade, nos falta uma peça: **como você se move**. Em português, usamos "de + transporte" ("de carro", "de ônibus"). No basco, usa-se o sufixo **`-z`** (caso *instrumental*), que é adicionado ao meio de transporte e, surpreendentemente, também à palavra para "pé".
@@ -120,7 +99,7 @@ As duas formas (*Nola* e *Zerez*) são válidas e frequentes. *Nola* é mais ger
 | Meio | Forma com -z | Português |
 |---|---|---|
 | oin (pé) | **oinez** | a pé |
-| kotxe / auto | **kotxez** / **autoz** | de carro |
+| auto | **autoz** | de carro |
 | autobus | **autobusez** | de ônibus |
 | tren | **trenez** | de trem |
 | metro | **metroz** | de metrô |
@@ -132,7 +111,7 @@ As duas formas (*Nola* e *Zerez*) são válidas e frequentes. *Nola* é mais ger
 | furgoneta | **furgonetaz** | de van |
 | zaldi (cavalo) | **zaldiz** | a cavalo |
 
-> O sufixo é **`-z`** depois de vogal e **`-ez`** depois de consoante (*autobus → autobusez*). Na prática, quase todos os nomes de transporte terminam em vogal, então a fórmula básica é: **meio + z**.
+> O sufixo é **`-z`** depois de vogal e **`-ez`** depois de consoante (*autobus → autobusez*). Na prática, quase todos os nomes de transporte terminam em vogal, então a fórmula básica é: **meio + z**. Na rua você também ouve *kotxez*; a Euskaltzaindia recomenda *auto* (*autoz*).
 
 ## Exemplos completos
 

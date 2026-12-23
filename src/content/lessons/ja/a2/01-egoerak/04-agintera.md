@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: バスク語で「来て」（一人に、インフォーマル）と言うには、どの形を使いますか？
+  prompt: "バスク語で一人（zu）に「来て」と言うには、どの形を使いますか？"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* は *etorri*（来る）の *zu* に対する命令形の総合形です。命令やお願いをするときの自然な言い方です。'
+  explanation: "*Zatoz* は *etorri*（来る）の *zu* に対する命令形の総合形です。命令やお願いをするときの自然な言い方です。"
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: 「Eseri, mesedez」は…という意味です。
@@ -33,10 +33,9 @@ exercises:
   explanation: 最もよく使われる肯定命令形は、単に分詞を使って作られます：*hartu*（取って）、*eseri*（座って）。「お願いします」は *mesedez* です。
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: お水をください = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = 「私にちょうだい」（*eman* の NOR-NORI-NORK 命令形で、*zu* から *niri* に向けられたもの）。'
+  prompt: "お水をください = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = 「私にちょうだい」（*eman* の NOR-NORI-NORK 命令形で、*zu* から *niri* に向けられたもの）。分詞だけでも構いません：*Eman ura, mesedez*。"
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ exercises:
 |---|---|---|
 | *etorri* (来る) | **Zatoz** | **Zatozte** |
 | *joan* (行く) | **Zoaz** | **Zoazte** |
-| *ekarri* (持ってくる) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (持ってくる) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (持って行く) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (いる、ある) | **Egon** / **Lasai** (落ち着いて！) | **Egon** |
+| *egon* (いる、ある) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **文化メモ:** バスク語では、命令形の**命令的な響き**は、イントネーションや文脈によって和らぎ、（「〜していただけますか？」のような）回りくどい言い方はあまり使いません。命令に *mesedez* を付け加えたり、笑顔を添えたりするだけで十分な場合が多いです。もっと丁寧に言いたい場合は、*eman ahal didazu...?*（私に〜をくれますか？）と言います。
+> **文化メモ:** バスク語では、命令形の**命令的な響き**は、イントネーションや文脈によって和らぎ、（「〜していただけますか？」のような）回りくどい言い方はあまり使いません。命令に *mesedez* を付け加えたり、笑顔を添えたりするだけで十分な場合が多いです。もっと丁寧に言いたい場合は、未来形で尋ねます：*emango didazu...?* / *emango al didazu...?*（くれますか？、くれる？）。

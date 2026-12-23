@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(내가) 그/그녀에게 그것을" — 중간의 -o-는 3인칭 NORI를 나타냅니다.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Ainara에게 선물을 하나 사주었다 = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NORI가 그/그녀인 1인칭 NOR-NORI-NORK 동사입니다. 그리고 *Ainarari*는 NORI 표시 -ari를 가집니다.'
+  prompt: "Ainara에게 선물을 하나 사주었다 = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NORI가 그/그녀인 1인칭 NOR-NORI-NORK 동사입니다. 그리고 *Ainarari*의 NORI 표시는 *Ainara* + *-ri*입니다."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ NOR 단수("그것") 형태 표. 행 = 누구에게 (NORI), 열 = 누가 (NORK):
 
 NOR-NORI-NORK의 주어는 (NOR-NORK에서처럼) 능격입니다:
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander가 Ainara에게 선물을 하나 주었습니다.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander가 Ainara에게 선물을 하나 주었습니다.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — 할아버지가 아들에게 이야기를 하나 들려주었습니다.
 

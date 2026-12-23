@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: Freund/in
-  - eu: bizilaguna
-    es: Nachbar/in
-  - eu: ikaskidea
-    es: Mitschüler/in, Kommilitone/in
-  - eu: lankidea
-    es: Arbeitskollege/in
-  - eu: ezaguna
-    es: Bekannte/r
-  - eu: koadrila
-    es: Clique / Freundesgruppe
+    - { eu: "laguna", es: "Freund/in" }
+    - { eu: "bizilaguna", es: "Nachbar/in" }
+    - { eu: "ikaskidea", es: "Mitschüler/in, Kommilitone/in" }
+    - { eu: "lankidea", es: "Arbeitskollege/in" }
+    - { eu: "ezaguna", es: "Bekannte/r" }
+    - { eu: "kuadrilla", es: "Clique / Freundesgruppe" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Wer ist dein "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (Arbeit) + "kide" (Mitglied/Kollege) = "Arbeitskollege".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: Meine Clique = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" ist ein Lehnwort aus dem Spanischen "cuadrilla" und ist im Baskenland von zentraler Bedeutung für das soziale Leben.'
+  prompt: "Meine Clique = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" ist ein Lehnwort aus dem Spanischen \"cuadrilla\" und ist im Baskenland von zentraler Bedeutung für das soziale Leben."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: Freund/in
-  - eu: lagun mina
-    es: enge/r Freund/in
-  - eu: bizilaguna
-    es: Nachbar/in
-  - eu: auzokidea
-    es: Nachbar/in (aus dem Viertel)
-  - eu: auzoa
-    es: Viertel
-  - eu: ikaskidea
-    es: Mitschüler/in, Kommilitone/in
-  - eu: lankidea
-    es: Arbeitskollege/in
-  - eu: ezaguna
-    es: Bekannte/r
-  - eu: ezezaguna
-    es: Unbekannte/r
-  - eu: koadrila
-    es: Clique
-  - eu: koadrilakide
-    es: Mitglied der Clique
-  - eu: bikotekidea
-    es: Partner/in
-  - eu: nire ondoko bizilaguna
-    es: mein/e Nachbar/in von nebenan
-  - eu: gazteen koadrila
-    es: die Clique der Jugendlichen
+    - { eu: "laguna", es: "Freund/in" }
+    - { eu: "lagun mina", es: "enge/r Freund/in" }
+    - { eu: "bizilaguna", es: "Nachbar/in" }
+    - { eu: "auzokidea", es: "Nachbar/in (aus dem Viertel)" }
+    - { eu: "auzoa", es: "Viertel" }
+    - { eu: "ikaskidea", es: "Mitschüler/in, Kommilitone/in" }
+    - { eu: "lankidea", es: "Arbeitskollege/in" }
+    - { eu: "ezaguna", es: "Bekannte/r" }
+    - { eu: "ezezaguna", es: "Unbekannte/r" }
+    - { eu: "kuadrilla", es: "Clique" }
+    - { eu: "kuadrillakide", es: "Mitglied der Clique" }
+    - { eu: "bikotekidea", es: "Partner/in" }
+    - { eu: "nire ondoko bizilaguna", es: "mein/e Nachbar/in von nebenan" }
+    - { eu: "gazteen kuadrilla", es: "die Clique der Jugendlichen" }
 ---
 
 In dieser Einheit konzentrieren wir uns auf die Menschen um dich herum: die **bizilagunak** (Nachbarn), die **lagunak** (Freunde), die von der Arbeit und die aus dem Unterricht. Das Baskische hat präzise Wörter, um diese Arten von Beziehungen zu unterscheiden, und viele teilen das Suffix **`-kide`** ("Kollege/Mitglied").
@@ -120,11 +99,11 @@ Beide werden als "Nachbar" übersetzt, aber es gibt eine Nuance:
 
 In der Alltagssprache werden sie vermischt, aber in formellen Kontexten (Hausversammlungen, Aushänge im Eingangsbereich) erscheint normalerweise **bizilaguna**.
 
-## Koadrila — mehr als nur eine Gruppe von Freunden
+## Kuadrilla — mehr als nur eine Gruppe von Freunden
 
-Die **koadrila** ist eine soziale Institution, die sehr typisch für das Baskenland ist: eine geschlossene Gruppe von Freunden, die sich normalerweise in der Jugend bildet und jahrzehntelang bestehen bleibt.
+Die **kuadrilla** ist eine soziale Institution, die sehr typisch für das Baskenland ist: eine geschlossene Gruppe von Freunden, die sich normalerweise in der Jugend bildet und jahrzehntelang bestehen bleibt.
 
-- **Nire koadrilarekin afaltzera noa.** — Ich gehe mit meiner Clique zum Abendessen.
-- **Bera nire koadrilakidea da.** — Er/Sie ist aus meiner Clique.
+- **Nire kuadrillarekin afaltzera noa.** — Ich gehe mit meiner Clique zum Abendessen.
+- **Bera nire kuadrillakidea da.** — Er/Sie ist aus meiner Clique.
 
-> **Kultureller Hinweis:** Der Unterschied zwischen "Freunden" und "koadrila" besteht darin, dass sich die Clique **regelmäßig** trifft (jede Woche), eigene Rituale hat (das Sonntagsessen, die Dorffeste, die Runde durch bestimmte Bars) und oft vererbt wird: Söhne und Töchter lernen sich kennen und bilden ihre eigene Clique in Anlehnung an die ihrer Eltern.
+> **Kultureller Hinweis:** Der Unterschied zwischen "Freunden" und "kuadrilla" besteht darin, dass sich die Clique **regelmäßig** trifft (jede Woche), eigene Rituale hat (das Sonntagsessen, die Dorffeste, die Runde durch bestimmte Bars) und oft vererbt wird: Söhne und Töchter lernen sich kennen und bilden ihre eigene Clique in Anlehnung an die ihrer Eltern.

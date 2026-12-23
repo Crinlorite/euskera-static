@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "nie ma X". Partitivus -rik jest używany z rzeczownikami nieokreślonymi w przeczeniach.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Tak, jest = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" to połączone "bai dago": typowa odpowiedź twierdząca na pytanie "ba al dago…?".'
+  prompt: "Tak, jest = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" to połączone \"bai dago\": typowa odpowiedź twierdząca na pytanie \"ba al dago…?\". Pasują też \"badaude\" (gdy jest ich kilka) i \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Przeczenie: Tutaj nie ma piekarni = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Kluczowa różnica między „dago” a „badago”:'
+  prompt: "Kluczowa różnica między „dago” a „badago”:"
   options:
-  - dago = jest/znajduje się; badago = czy jest? lub Tak, jest
-  - nie ma różnicy
-  - dago to czas teraźniejszy, badago to czas przeszły
-  - badago jest tylko w liczbie mnogiej
+    - "dago = jest/znajduje się; badago = czy jest? lub Tak, jest"
+    - "nie ma różnicy"
+    - "dago to czas teraźniejszy, badago to czas przeszły"
+    - "badago jest tylko w liczbie mnogiej"
   answer: 0
-  explanation: '"Dago" to neutralna forma oznaczająca „jest”, „znajduje się”. "Bada(go)" dodaje odcień istnienia/bycia; zazwyczaj w pytaniach (Ba al dago?) i odpowiedziach twierdzących (Bai, badago).'
+  explanation: "\"Dago\" to neutralna forma oznaczająca „jest”, „znajduje się”. \"Ba-\" to \"tak\" doklejone do czasownika; dlatego pojawia się w pytaniach tak/nie (Ba al dago?) i w odpowiedziach twierdzących (Bai, badago), tak częstych, gdy mówisz, czy coś jest."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Gdzie jest ten bar?
 ---
 
-Chodzi o dwie różne idee: **istnienie** („czy w dzielnicy jest apteka?”) i **położenie** („apteka jest na ulicy Mayor”). Język baskijski bardzo wyraźnie rozróżnia te dwie kwestie i jest to coś, co warto szybko sobie utrwalić.
+W polskim „jest” obejmuje dwie idee: **istnienie** („czy w dzielnicy jest apteka?”) i **położenie** („apteka jest na ulicy Mayor”). Baskijski używa tego samego czasownika, *egon*, dla obu, ale bardzo wyraźnie rozróżnia je formą zdania, i warto to sobie szybko utrwalić.
 
 ## Istnienie a położenie
 
 | Pojęcie | Schemat w baskijskim | Przykład |
 |---|---|---|
-| **Istnienie** („jest”) | **bada(go)** + rzeczownik w partitivusie | *Auzoan **badago** tabernarik?* — Czy w dzielnicy jest jakiś bar? |
+| **Istnienie** („jest”) | **bada(go)** + rzeczownik (w partitivusie przy pytaniu; z *bat* lub liczbą przy twierdzeniu) | *Auzoan **badago** tabernarik?* — Czy w dzielnicy jest jakiś bar? |
 | **Położenie** (być, znajdować się) | konkretny rzeczownik + miejsce + **dago** | *Taberna kalean **dago***. — Bar jest na ulicy. |
 
 Gdy pytasz, czy coś **istnieje** (nie gdzie się znajduje, ale czy w ogóle jest), użyj schematu z **bada(go)**.
@@ -166,4 +165,4 @@ Gdy już ktoś potwierdzi, że coś istnieje, naturalne jest pytanie **gdzie to 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” (= „jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*. A `-rik` pojawia się prawie zawsze, gdy mówisz lub pytasz o coś w sposób nieokreślony.
+> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” ("tak" doklejone do czasownika: *badago* = „tak, jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*. A `-rik` pojawia się przy pytaniu i przy przeczeniu, zawsze z czasownikiem w liczbie pojedynczej (*Ba al dago tabernarik?*, *Ez dago tabernarik*); przy twierdzeniu używa się *bat* albo liczby (*taberna bat badago*).

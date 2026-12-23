@@ -122,14 +122,14 @@ exercises:
 | A csomag | *paketea* |
 | A bélyeg | *zigilua* |
 | Küldeni / kapni | *bidali / jaso* |
-| Ajánlottan | *ziurtagiriarekin* |
+| Ajánlottan | *ziurtatua* |
 | A postaláda | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Ezt a csomagot szeretném Pamplonába küldeni. Mennyibe kerül?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Simán vagy ajánlottan?
+> *— **Arrunta ala ziurtatua**?* — Simán vagy ajánlottan?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Rendben. Kérem, írja alá itt.
 

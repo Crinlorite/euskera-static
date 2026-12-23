@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(أنا) له/لها إياه" — الحرف -o- في المنتصف يشير إلى NORI ضمير الغائب المفرد.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: لقد اشتريت هدية لأينارا = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK للمتكلم المفرد مع NORI=هو/هي. و *Ainarari* تحمل علامة NORI وهي -ari.'
+  prompt: "لقد اشتريت هدية لأينارا = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK للمتكلم المفرد مع NORI=هو/هي. و *Ainarari* تحمل علامة NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ exercises:
 
 فاعل NOR-NORI-NORK يكون في حالة الإرغاتيف (تمامًا كما في NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — لاندر أعطى هدية لأينارا.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — لاندر أعطى هدية لأينارا.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — الجد حكى قصة للابن.
 

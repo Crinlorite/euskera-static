@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-ko4-mc3
     type: multiple-choice
     prompt: '"He venido a ayudarte" = …'
-    options: ['Zuri laguntzera etorri naiz', 'Zuri laguntzeko da', 'Zuri lagundu nizun', 'Zuri laguntzen ari zara']
+    options: ['Zuri laguntzera etorri naiz', 'Zuri laguntzeko da', 'Zuri lagundu nizun', 'Niri laguntzen ari zara']
     answer: 0
     explanation: 'Etorri (movimiento) + laguntz**era** = he venido a ayudar(te). Las otras: "es para ayudarte", "te ayudé" y "me estás ayudando tú a mí".'
   - id: ex-a2-ko4-fb1

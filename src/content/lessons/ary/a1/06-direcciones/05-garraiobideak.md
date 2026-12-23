@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: على رجليك
-  - eu: kotxez / autoz
-    es: فالطوموبيل
-  - eu: autobusez
-    es: فالطوبيس
-  - eu: trenez
-    es: فالتران
-  - eu: bizikletaz
-    es: فالبشكليط
-  - eu: hegazkinez
-    es: فالطيارة
-  - eu: itsasontziz
-    es: فالبابور
+    - { eu: "oinez", es: "على رجليك" }
+    - { eu: "autoz", es: "فالطوموبيل" }
+    - { eu: "autobusez", es: "فالطوبيس" }
+    - { eu: "trenez", es: "فالتران" }
+    - { eu: "bizikletaz", es: "فالبشكليط" }
+    - { eu: "hegazkinez", es: "فالطيارة" }
+    - { eu: "itsasontziz", es: "فالبابور" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: كيفاش كنقولو "غادي فالطوبيس"؟
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: على رجليك
-  - eu: autoz / kotxez
-    es: فالطوموبيل
-  - eu: autobusez
-    es: فالطوبيس
-  - eu: trenez
-    es: فالتران
-  - eu: bizikletaz
-    es: فالبشكليط
-  - eu: motorrez
-    es: فالموطور
-  - eu: hegazkinez
-    es: فالطيارة
-  - eu: itsasontziz
-    es: فالبابور
-  - eu: taxiz
-    es: فالطاكسي
-  - eu: metroz
-    es: فالميترو
-  - eu: Nola zoaz?
-    es: كيفاش غادي؟
-  - eu: Zerez zoaz?
-    es: فاش غادي؟
-  - eu: garraiobide
-    es: وسيلة النقل
-  - eu: ibilbide
-    es: الطريق / المسار
+    - { eu: "oinez", es: "على رجليك" }
+    - { eu: "autoz", es: "فالطوموبيل" }
+    - { eu: "autobusez", es: "فالطوبيس" }
+    - { eu: "trenez", es: "فالتران" }
+    - { eu: "bizikletaz", es: "فالبشكليط" }
+    - { eu: "motorrez", es: "فالموطور" }
+    - { eu: "hegazkinez", es: "فالطيارة" }
+    - { eu: "itsasontziz", es: "فالبابور" }
+    - { eu: "taxiz", es: "فالطاكسي" }
+    - { eu: "metroz", es: "فالميترو" }
+    - { eu: "Nola zoaz?", es: "كيفاش غادي؟" }
+    - { eu: "Zerez zoaz?", es: "فاش غادي؟" }
+    - { eu: "garraiobide", es: "وسيلة النقل" }
+    - { eu: "ibilbide", es: "الطريق / المسار" }
 ---
 
 باش نسدو هاد الوحدة باقي لينا حاجة وحدة: **كيفاش كتنقل**. فالدارجة كنقولو "ف + وسيلة النقل" ("فالطوموبيل"، "فالطوبيس"). فالباسكية كنستعملو اللاحقة **`-z`** (حالة *الأداة*)، اللي كتزاد لوسيلة النقل، والغريب أنها كتزاد حتى للكلمة ديال "رجل".
@@ -120,7 +99,7 @@ exercises:
 | الوسيلة | الصيغة مع -z | الدارجة |
 |---|---|---|
 | oin (رجل) | **oinez** | على رجليك |
-| kotxe / auto | **kotxez** / **autoz** | فالطوموبيل |
+| auto | **autoz** | فالطوموبيل |
 | autobus | **autobusez** | فالطوبيس |
 | tren | **trenez** | فالتران |
 | metro | **metroz** | فالميترو |
@@ -132,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | فالفورݣونيط |
 | zaldi (عود) | **zaldiz** | على العود |
 
-> اللاحقة هي **`-z`** من بعد حرف علة و **`-ez`** من بعد حرف ساكن (*autobus → autobusez*). فالواقع، تقريباً كاع سميات وسائل النقل كيساليو بحرف علة، يعني القاعدة الأساسية هي: **الوسيلة + z**.
+> اللاحقة هي **`-z`** من بعد حرف علة و **`-ez`** من بعد حرف ساكن (*autobus → autobusez*). فالواقع، تقريباً كاع سميات وسائل النقل كيساليو بحرف علة، يعني القاعدة الأساسية هي: **الوسيلة + z**. فالزنقة غادي تسمع حتى *kotxez*؛ وEuskaltzaindia كتنصح بـ *auto* (*autoz*).
 
 ## أمثلة كاملة
 

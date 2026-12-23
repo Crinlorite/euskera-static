@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "non i a X". Eth partitiu -rik s''utilize damb substantius indefinits en negacion.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Òc, i a = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" fusionadi: responsa afirmatiua tipica a "ba al dago…?".'
+  prompt: "Òc, i a = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" fusionadi: responsa afirmatiua tipica a \"ba al dago…?\". Tanben valen \"badaude\" (se son diuèrsi) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negacion: Ací non i a paneteria = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Diferéncia clau entre "dago" e "badago":'
+  prompt: "Diferéncia clau entre \"dago\" e \"badago\":"
   options:
-  - dago = ei; badago = i a? o Òc, i a
-  - non i a diferéncia
-  - dago ei present, badago ei passat
-  - badago ei sonque plurau
+    - "dago = ei; badago = i a? o Òc, i a"
+    - "non i a diferéncia"
+    - "dago ei present, badago ei passat"
+    - "badago ei sonque plurau"
   answer: 0
-  explanation: '"Dago" ei era forma neutra "ei". "Bada(go)" ahig eth matís d''existir/aver; tipicament en qüestions (Ba al dago?) e responsas afirmatiues (Bai, badago).'
+  explanation: "\"Dago\" ei era forma neutra \"ei\". \"Ba-\" ei un \"òc\" apegat ath vèrb; per açò apareish en qüestions d'òc o non (Ba al dago?) e en responsas afirmatiues (Bai, badago), tan frequentes en díder se i a quauquarren."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: A on ei eth bar?
 ---
 
-I a dues idèes diferentes: **existir** ("i a ua farmàcia en quartièr?") e **trobàr-se** ("era farmàcia ei ena carrèra Major"). Eth basc desseparèc fòrça clarament aguestes dues causes, e ei quauquarren que conven fixar lèu.
+En aranés utilizam dus vèrbs diferents, "aver" e "èster", entà dues idèes: **existir** ("i a ua farmàcia en quartièr?") e **trobàr-se** ("era farmàcia ei ena carrèra Major"). Eth basc emplegue eth madeish vèrb, *egon*, entà eres dues, mès les desseparèc fòrça clarament pera forma dera frasa, e ei quauquarren que conven fixar lèu.
 
 ## Existir vs èster
 
 | Idèa | Modèl en basc | Exemple |
 |---|---|---|
-| **Existir** ("i a") | **bada(go)** + substantiu en partitiu | *Auzoan **badago** tabernarik?* — I a bèth bar en quartièr? |
+| **Existir** ("i a") | **bada(go)** + substantiu (en partitiu en demanar; damb *bat* o un nombre en afirmar) | *Auzoan **badago** tabernarik?* — I a bèth bar en quartièr? |
 | **Èster** (trobàr-se) | substantiu concrèt + lòc + **dago** | *Taberna kalean **dago***. — Eth bar ei ena carrèra. |
 
 Quan demandes se quauquarren **existís** (non pas a on ei, senon se n'i a), utilize eth modèl damb **bada(go)**.
@@ -166,4 +165,4 @@ Un còp que te confirmen qu'existís, çò naturau ei demandar **a on ei**, e al
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Tric mnemotecnic:** entà *existir* pensa "**ba**" (= "i a") + dago/daude. Entà *èster* pensa sonque en *dago*/*daude* normaus. E eth `-rik` apareish quasi tostemp que digues o demandes per quauquarren de forma indefinida.
+> **Tric mnemotecnic:** entà *existir* pensa "**ba**" (un "òc" apegat ath vèrb: *badago* = "òc, i a") + dago/daude. Entà *èster* pensa sonque en *dago*/*daude* normaus. E eth `-rik` apareish en demanar e en negar, tostemp damb eth vèrb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar s'emplegue *bat* o un nombre (*taberna bat badago*).

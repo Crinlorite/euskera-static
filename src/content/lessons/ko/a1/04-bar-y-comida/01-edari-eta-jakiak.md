@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: 커피
-  - eu: kafe hutsa
-    es: 블랙 커피
-  - eu: kafesnea
-    es: 카페라테
-  - eu: kafe ebakia
-    es: 코르타도 커피
-  - eu: kafe deskafeinatua
-    es: 디카페인 커피
-  - eu: infusioa
-    es: 인퓨전 (허브차 등)
-  - eu: tea
-    es: 차 (홍차, 녹차 등)
-  - eu: ura
-    es: 물
-  - eu: esnea
-    es: 우유
-  - eu: zumoa
-    es: 주스
-  - eu: ardo gorria
-    es: 레드 와인
-  - eu: ardo zuria
-    es: 화이트 와인
-  - eu: garagardoa
-    es: 맥주
-  - eu: zuritoa
-    es: 작은 잔 맥주
-  - eu: sagardoa
-    es: 사과주
-  - eu: ogia
-    es: 빵
-  - eu: gazta
-    es: 치즈
-  - eu: urdaiazpikoa
-    es: 하몽
-  - eu: tortilla
-    es: 토르티야
+    - { eu: "kafea", es: "커피" }
+    - { eu: "kafe hutsa", es: "블랙 커피" }
+    - { eu: "kafesnea", es: "카페라테" }
+    - { eu: "kafe ebakia", es: "코르타도 커피" }
+    - { eu: "kafe deskafeinatua", es: "디카페인 커피" }
+    - { eu: "infusioa", es: "인퓨전 (허브차 등)" }
+    - { eu: "tea", es: "차 (홍차, 녹차 등)" }
+    - { eu: "ura", es: "물" }
+    - { eu: "esnea", es: "우유" }
+    - { eu: "zukua", es: "주스" }
+    - { eu: "ardo beltza", es: "레드 와인" }
+    - { eu: "ardo zuria", es: "화이트 와인" }
+    - { eu: "garagardoa", es: "맥주" }
+    - { eu: "zuritoa", es: "작은 맥주 (작은 잔)" }
+    - { eu: "sagardoa", es: "사과주" }
+    - { eu: "ogia", es: "빵" }
+    - { eu: "gazta", es: "치즈" }
+    - { eu: "urdaiazpikoa", es: "하몽" }
+    - { eu: "tortilla", es: "토르티야" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: 커피
-  - eu: kafesnea
-    es: 카페라테
-  - eu: ura
-    es: 물
-  - eu: ardo gorria
-    es: 레드 와인
-  - eu: garagardoa
-    es: 맥주
-  - eu: sagardoa
-    es: 사과주
-  - eu: zumoa
-    es: 주스
-  - eu: tea
-    es: 차
+    - { eu: "kafea", es: "커피" }
+    - { eu: "kafesnea", es: "카페라테" }
+    - { eu: "ura", es: "물" }
+    - { eu: "ardo beltza", es: "레드 와인" }
+    - { eu: "garagardoa", es: "맥주" }
+    - { eu: "sagardoa", es: "사과주" }
+    - { eu: "zukua", es: "주스" }
+    - { eu: "tea", es: "차" }
 ---
 
 Euskal Herria 사회생활의 상당 부분은 **taberna**(바)에서 이루어집니다. 바스크어로 된 기본 음료와 음식을 알면 친구들과 어울리거나, 새로운 마을을 방문하거나, *poteo*를 즐기는 등 즉시 새로운 문이 열릴 것입니다. 어휘부터 시작하겠습니다.
@@ -129,13 +102,13 @@ Euskal Herria 사회생활의 상당 부분은 **taberna**(바)에서 이루어�
 | 바스크어 | 한국어 |
 |---|---|
 | *ura* | 물 |
-| *zumoa* | 주스 |
+| *zukua* | 주스 |
 | *esnea* | 우유 |
 | *ardoa* | 와인 |
-| *ardo gorria* | 레드 와인 |
+| *ardo beltza* | 레드 와인 |
 | *ardo zuria* | 화이트 와인 |
 | *garagardoa* | 맥주 |
-| *zuritoa* | 작은 잔 맥주 (전형적) |
+| *zuritoa* | 수리토 (작은 잔: 전형적인 작은 맥주) |
 | *sagardoa* | 사과주 |
 | *txakolina* | 차콜리 (바스크 화이트 와인) |
 | *patxarana* | 파차란 |

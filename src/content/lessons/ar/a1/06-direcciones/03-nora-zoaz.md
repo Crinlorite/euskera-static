@@ -146,7 +146,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — هم ذاهبون إلى Madrid. |
 | mendi (جبل) | **mendira** | *Mendira goaz larunbatean.* — نحن ذاهبون إلى الجبل يوم السبت. |
 
-> **نصيحة سريعة:** *non* → *nora* تتبعان نفس نمط *kale-an* → *kale-ra*. إذا كنت تعرف تكوين *Bilbon* (في Bilbao)، فأنت تعرف بالفعل تكوين *Bilbora* (إلى Bilbao): فقط غيّر *-n* إلى *-ra*. إذا كنت تعرف تكوين *Madrilen*، فأنت تعرف تكوين *Madrilera*.
+> **نصيحة سريعة:** *non* → *nora* تتبعان نفس نمط *kale-an* → *kale-ra*. إذا كنت تعرف تكوين *Bilbon* (في Bilbao)، فأنت تعرف بالفعل تكوين *Bilbora* (إلى Bilbao): فقط غيّر *-n* إلى *-ra*. إذا كنت تعرف تكوين *Madrilen*، فأنت تعرف تكوين *Madrilera*. انتبه مع *Iruñea*: الـ *-a* الأخيرة أداة تعريف وتسقط قبل *-ra*: *Iruñean*، لكن *Iruñera*.
 
 ## Zertara؟ — "لأي غرض؟"
 
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — للمشي. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — للسباحة. |
 
-> **النمط:** *(الفعل في صيغة اسم المفعول) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. هذا يعادل بشكل أساسي "لـِ + المصدر" في العربية.
+> **النمط:** *(جذر الفعل: اسم المفعول بدون -i أو -tu أو -du) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هذا يعادل بشكل أساسي "لـِ + المصدر" في العربية.
 
 ## محادثة قصيرة
 

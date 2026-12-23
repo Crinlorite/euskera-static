@@ -27,14 +27,14 @@ exercises:
     es: выносить мусор
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Как сказать «мыть посуду»?
+  prompt: "Как сказать «мыть посуду»?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (буквально «чистить посуду») = мыть посуду. Также говорят "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (буквально «чистить посуду») = мыть посуду. Также говорят \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" — это...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: домашние дела
-  - eu: garbitu
-    es: убирать / чистить
-  - eu: prestatu
-    es: готовить
-  - eu: jaso
-    es: собирать / убирать
-  - eu: lisatu
-    es: гладить
-  - eu: ohea jantzi
-    es: заправлять кровать
-  - eu: ontziak garbitu
-    es: мыть посуду
-  - eu: harrikoa egin
-    es: мыть посуду (выражение)
-  - eu: arropa lisatu
-    es: гладить бельё
-  - eu: arropa zabaldu
-    es: развешивать бельё
-  - eu: zaborra atera
-    es: выносить мусор
-  - eu: erosketak egin
-    es: делать покупки
-  - eu: xurgagailua pasa
-    es: пылесосить
-  - eu: bazkaria prestatu
-    es: готовить еду
-  - eu: txakurra paseatu
-    es: выгуливать собаку
-  - eu: Nork egiten du?
-    es: Кто это делает?
-  - eu: egunero
-    es: каждый день
-  - eu: astean behin
-    es: раз в неделю
+    - { eu: "etxeko lanak", es: "домашние дела" }
+    - { eu: "garbitu", es: "убирать / чистить" }
+    - { eu: "prestatu", es: "готовить" }
+    - { eu: "jaso", es: "собирать / убирать" }
+    - { eu: "lisatu", es: "гладить" }
+    - { eu: "ohea jantzi", es: "заправлять кровать" }
+    - { eu: "ontziak garbitu", es: "мыть посуду" }
+    - { eu: "harrikoa egin", es: "мыть посуду (выражение)" }
+    - { eu: "arropa lisatu", es: "гладить бельё" }
+    - { eu: "arropa zabaldu", es: "развешивать бельё" }
+    - { eu: "zaborra atera", es: "выносить мусор" }
+    - { eu: "erosketak egin", es: "делать покупки" }
+    - { eu: "xurgagailua pasatu", es: "пылесосить" }
+    - { eu: "bazkaria prestatu", es: "готовить еду" }
+    - { eu: "txakurra paseatu", es: "выгуливать собаку" }
+    - { eu: "Nork egiten du?", es: "Кто это делает?" }
+    - { eu: "egunero", es: "каждый день" }
+    - { eu: "astean behin", es: "раз в неделю" }
 ---
 
 На этом уроке ты выучишь основные глаголы, чтобы говорить о **etxeko lanak** (домашних делах). В баскском языке глаголы обычно даются в форме **причастия** (`-tu`, `-i`, `-n`), которая является «словарной» формой: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | Заправлять кровать | *ohea jantzi* |
 | Мыть посуду | *ontziak garbitu* / *harrikoa egin* |
-| Пылесосить | *xurgagailua pasa* |
+| Пылесосить | *xurgagailua pasatu* |
 | Развешивать бельё | *arropa zabaldu* |
 | Гладить бельё | *arropa lisatu* |
 | Убирать ванную | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## От словарной формы к обычному настоящему времени
 
-Когда действие повторяется регулярно (каждый день, каждую неделю…), глагол меняется на форму с `-tzen` + вспомогательный глагол **dut/duzu/du…** (который ты уже знаешь из темы *ukan*):
+Когда действие повторяется регулярно (каждый день, каждую неделю…), глагол меняется на форму с `-tzen` или `-ten` (ту, что ты видел(а) в уроке 7) + вспомогательный глагол **dut/duzu/du…** (который ты уже знаешь из темы *ukan*):
 
 | Лицо | Пример | Русский |
 |---|---|---|
@@ -134,7 +116,7 @@ exercises:
 | Berak | *Aitak bazkaria **prestatzen du**.* | Мой отец готовит еду. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Мы делаем покупки. |
 
-> На этом уроке не нужно в совершенстве владеть спряжением. Просто запомни схему **`-tzen` + dut/du** для разговора о рутине.
+> На этом уроке не нужно в совершенстве владеть спряжением. Просто запомни схему **`-t(z)en` + dut/du** для разговора о рутине.
 
 ## Частота
 

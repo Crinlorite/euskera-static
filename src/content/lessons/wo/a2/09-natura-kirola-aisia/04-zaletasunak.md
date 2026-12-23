@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + jëf ci *-tzea*: (asko) gustatzen zait sukalda**tzea**. Bu mujj di jaxase NOR-NORI (zait, du naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Neex na ma jël nataal = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (jël). Ak gustatzen zait, jëf bi di tur ci -tzea.
+  prompt: "Neex na ma jël nataal = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (jël). Ak gustatzen zait, jëf bi di tur ci -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Bëgg-bëgg bu ma gëna neex mooy tukki = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ NOR-NORI bépp nga xam (*zait, zaio, zaigu…*) mooy yilif; «lan» rekk a soppi
 | Pentiir / desen | *margotzea / marraztea* |
 | Tukki | *bidaiatzea* |
 | Topptoo tool | *baratzea zaintzea* |
-| Wideo-jokoo | *bideo-jokoak* |
+| Wideo-jokoo | *bideojokoak* |
 | Ñaw / trikote | *jostea / puntua egitea* |
 
 ## Laaj ak wone

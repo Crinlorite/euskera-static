@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Com demanes ua taula entà dus?
+  prompt: "Com demanes ua taula entà dus?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "ua taula entà dues persones". *-entzat* ei eth destinatari plurau.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"ua taula entà dues persones\". *-entzat* ei \"entà\"; damb un nombre dauant eth nòm va sense article (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" signifique…'

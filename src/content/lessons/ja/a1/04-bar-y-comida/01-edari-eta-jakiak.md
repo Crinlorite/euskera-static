@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: コーヒー
-  - eu: kafe hutsa
-    es: ブラックコーヒー
-  - eu: kafesnea
-    es: カフェオレ
-  - eu: kafe ebakia
-    es: コルタード（少量のミルク入りコーヒー）
-  - eu: kafe deskafeinatua
-    es: カフェインレスコーヒー
-  - eu: infusioa
-    es: ハーブティー
-  - eu: tea
-    es: 紅茶
-  - eu: ura
-    es: 水
-  - eu: esnea
-    es: 牛乳
-  - eu: zumoa
-    es: ジュース
-  - eu: ardo gorria
-    es: 赤ワイン
-  - eu: ardo zuria
-    es: 白ワイン
-  - eu: garagardoa
-    es: ビール
-  - eu: zuritoa
-    es: 小さいビール（グラスビール）
-  - eu: sagardoa
-    es: シードル
-  - eu: ogia
-    es: パン
-  - eu: gazta
-    es: チーズ
-  - eu: urdaiazpikoa
-    es: ハム
-  - eu: tortilla
-    es: トルティージャ
+    - { eu: "kafea", es: "コーヒー" }
+    - { eu: "kafe hutsa", es: "ブラックコーヒー" }
+    - { eu: "kafesnea", es: "カフェオレ" }
+    - { eu: "kafe ebakia", es: "コルタード（少量のミルク入りコーヒー）" }
+    - { eu: "kafe deskafeinatua", es: "カフェインレスコーヒー" }
+    - { eu: "infusioa", es: "ハーブティー" }
+    - { eu: "tea", es: "紅茶" }
+    - { eu: "ura", es: "水" }
+    - { eu: "esnea", es: "牛乳" }
+    - { eu: "zukua", es: "ジュース" }
+    - { eu: "ardo beltza", es: "赤ワイン" }
+    - { eu: "ardo zuria", es: "白ワイン" }
+    - { eu: "garagardoa", es: "ビール" }
+    - { eu: "zuritoa", es: "小さいビール（小グラス）" }
+    - { eu: "sagardoa", es: "シードル" }
+    - { eu: "ogia", es: "パン" }
+    - { eu: "gazta", es: "チーズ" }
+    - { eu: "urdaiazpikoa", es: "ハム" }
+    - { eu: "tortilla", es: "トルティージャ" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: コーヒー
-  - eu: kafesnea
-    es: カフェオレ
-  - eu: ura
-    es: 水
-  - eu: ardo gorria
-    es: 赤ワイン
-  - eu: garagardoa
-    es: ビール
-  - eu: sagardoa
-    es: シードル
-  - eu: zumoa
-    es: ジュース
-  - eu: tea
-    es: 紅茶
+    - { eu: "kafea", es: "コーヒー" }
+    - { eu: "kafesnea", es: "カフェオレ" }
+    - { eu: "ura", es: "水" }
+    - { eu: "ardo beltza", es: "赤ワイン" }
+    - { eu: "garagardoa", es: "ビール" }
+    - { eu: "sagardoa", es: "シードル" }
+    - { eu: "zukua", es: "ジュース" }
+    - { eu: "tea", es: "紅茶" }
 ---
 
 *Euskal Herria*での社会生活の大部分は、**taberna**（バル）が中心です。バスク語で基本的な飲み物や食べ物を知っていると、友達の輪、新しい村への訪問、*poteo*（バル巡り）など、すぐに様々な扉が開かれます。まずは単語から始めましょう。
@@ -129,13 +102,13 @@ exercises:
 | バスク語 | 日本語 |
 |---|---|
 | *ura* | 水 |
-| *zumoa* | ジュース |
+| *zukua* | ジュース |
 | *esnea* | 牛乳 |
 | *ardoa* | ワイン |
-| *ardo gorria* | 赤ワイン |
+| *ardo beltza* | 赤ワイン |
 | *ardo zuria* | 白ワイン |
 | *garagardoa* | ビール |
-| *zuritoa* | グラスビール（典型的な小さいサイズのビール） |
+| *zuritoa* | スリート（小グラス：典型的な少量のビール） |
 | *sagardoa* | シードル |
 | *txakolina* | チャコリ（バスクの白ワイン） |
 | *patxarana* | パチャラン |

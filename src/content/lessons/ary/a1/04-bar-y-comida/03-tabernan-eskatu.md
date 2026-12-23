@@ -100,15 +100,15 @@ exercises:
 
 هادي كتحل ليك 80% ديال المواقف. رد البال لجوج حوايج:
 
-1. الاسم كيطيح ليه `-a` اللخر ملي كيجي مع **bat**: *kafea* → *kafe bat*.
+1. الاسم كيطيح ليه `-a` اللخر ملي كيجي مع **bat**: *kafea* → *kafe bat*. إلا كانت `-a` جزء من الكلمة وماشي أداة التعريف (*gazta*، *tortilla*)، كتبقى: *gazta bat*، *tortilla bat*.
 2. **mesedez** كتجي فاللخر، من بعد وقفة صغيرة.
 
 | شنو كتطلب | بالباسكية |
 |---|---|
 | قهوة | *Kafe bat, mesedez.* |
-| كاس بيرة صغير | *Zurito bat, mesedez.* |
+| زوريتو (نص كاس) | *Zurito bat, mesedez.* |
 | الما | *Ur bat, mesedez.* |
-| كاس شراب حمر | *Ardo gorri bat, mesedez.* |
+| كاس شراب حمر | *Ardo beltz bat, mesedez.* |
 | كاس سيدرا | *Sagardo bat, mesedez.* |
 
 ## طرق أخرى بالأفعال

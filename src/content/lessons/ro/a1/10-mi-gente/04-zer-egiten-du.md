@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Cum spui „Lucrează la spital”?
+  prompt: "Cum spui „Lucrează la spital”?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: „Ospitalean” = la spital (locativ -ean), „lan egiten du” = lucrează (persoana a 3-a).
+  explanation: "„Ospitalean” = la spital (ospitale + locativ -an), „lan egiten du” = lucrează (persoana a 3-a)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Locuiește în Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '„Bizi da” = locuiește (literal: „trăiește/stă”). Pentru persoana 1 ar fi „bizi naiz”.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: „Bera euskaltegian lan egiten du” — care profesie se potrivește cel mai bine?
+  prompt: "„Berak euskaltegian lan egiten du” — care profesie se potrivește cel mai bine?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Dacă lucrează într-un euskaltegi, cel mai probabil este profesor/profesoară (irakaslea).
+  explanation: "Dacă lucrează într-un euskaltegi, cel mai probabil este profesor/profesoară (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Are 40 de ani = Berrogei urte ___.
@@ -110,7 +110,7 @@ Sufixul **`-(e)an`** („în/la”) îl cunoști deja din unitatea despre cartie
 
 | Loc | Frază |
 |---|---|
-| ospitala (spital) | *ospitale**an** lan egiten du* |
+| ospitalea (spital) | *ospitale**an** lan egiten du* |
 | eskola (școală) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (birou) | *bulego**an** lan egiten du* |

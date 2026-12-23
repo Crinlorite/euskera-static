@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Para apresentar uma vizinha idosa que mora sozinha, que ordem é mais natural?
+  prompt: "Para apresentar uma vizinha idosa que mora sozinha, que ordem é mais natural?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Primeiro você apresenta (Hau X da), depois adiciona dados (Bera Y da), e por último conta o que ela faz (Bera Z egiten du).
+  explanation: "Primeiro você apresenta (Hau X da), depois adiciona dados (Bera Y da), e por último conta o que ela faz (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" significa…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = um aposentado de 75 anos. Estrutura: "X-eko Y" indica idade/atributo + substantivo.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Meus vizinhos são simpáticos = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" ou "jatorrak" são os dois adjetivos mais usados para "simpáticos/agradáveis" no plural.'
+  prompt: "Meus vizinhos são simpáticos = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" ou \"jatorrak\" são os dois adjetivos mais usados para \"simpáticos/agradáveis\" no plural. \"sinpatikoak\" também vale."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

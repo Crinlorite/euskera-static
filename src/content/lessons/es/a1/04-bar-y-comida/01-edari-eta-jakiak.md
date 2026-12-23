@@ -43,11 +43,11 @@ exercises:
       - { eu: tea, es: té }
       - { eu: ura, es: agua }
       - { eu: esnea, es: leche }
-      - { eu: zumoa, es: zumo }
-      - { eu: ardo gorria, es: vino tinto }
+      - { eu: zukua, es: zumo }
+      - { eu: ardo beltza, es: vino tinto }
       - { eu: ardo zuria, es: vino blanco }
       - { eu: garagardoa, es: cerveza }
-      - { eu: zuritoa, es: cerveza pequeña (caña) }
+      - { eu: zuritoa, es: cerveza pequeña (media caña) }
       - { eu: sagardoa, es: sidra }
       - { eu: ogia, es: pan }
       - { eu: gazta, es: queso }
@@ -59,10 +59,10 @@ exercises:
       - { eu: kafea, es: café }
       - { eu: kafesnea, es: café con leche }
       - { eu: ura, es: agua }
-      - { eu: ardo gorria, es: vino tinto }
+      - { eu: ardo beltza, es: vino tinto }
       - { eu: garagardoa, es: cerveza }
       - { eu: sagardoa, es: sidra }
-      - { eu: zumoa, es: zumo }
+      - { eu: zukua, es: zumo }
       - { eu: tea, es: té }
 ---
 
@@ -89,13 +89,13 @@ El café es probablemente lo que más vas a pedir. Tiene varias formas:
 | Euskera | Castellano |
 |---|---|
 | *ura* | el agua |
-| *zumoa* | zumo |
+| *zukua* | zumo |
 | *esnea* | la leche |
 | *ardoa* | vino |
-| *ardo gorria* | vino tinto |
+| *ardo beltza* | vino tinto |
 | *ardo zuria* | vino blanco |
 | *garagardoa* | cerveza |
-| *zuritoa* | caña (cerveza pequeña, típica) |
+| *zuritoa* | zurito (media caña: la cerveza pequeña típica) |
 | *sagardoa* | sidra |
 | *txakolina* | txakoli (vino blanco vasco) |
 | *patxarana* | pacharán |

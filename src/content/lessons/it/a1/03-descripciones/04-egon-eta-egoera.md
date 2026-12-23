@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "sto". Il verbo *egon* ha una sua coniugazione, distinta da quella di *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Vuoi dire "Sono stanca". Qual è la forma naturale?
+  prompt: "Vuoi dire \"Sono stanca\". Qual è la forma naturale?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Per uno stato passeggero ("oggi sono stanca") si usa *egon* + *nekatuta* (senza la `-a` finale).
+  explanation: "Per uno stato passeggero (\"oggi sono stanca\") si usa *egon* + *nekatuta* (senza la `-a` finale). Con *izan* si direbbe *nekatua naiz*; *nekatuta naiz* è scorretto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen è contenta)
@@ -115,11 +115,11 @@ In euskera ci sono due verbi che si dividono in modo diverso ciò che in italian
 | zuek | **zaudete** | state |
 | haiek | **daude** | stanno |
 
-> Nota che hai già visto alcune di queste forme: in *zer moduz?* la risposta naturale è *ondo nago* ("sto bene"). Le terminazioni assomigliano a quelle di *izan* (*-zu* / *-zue* / *-de*) ma la radice è diversa (`nag-`, `daud-`).
+> Con queste forme puoi già rispondere a *zer moduz?* con una frase intera: *ondo nago* ("sto bene"). Iniziano come quelle di *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), ma il resto è diverso.
 
 ## Stati tipici: senza -a finale
 
-La grande trappola: quando un aggettivo va con **egon**, **NON** prende la `-a` finale. Confronta:
+La grande trappola: le parole di stato che vanno con **egon** (*pozik*, *nekatuta*, *lasai*…) **NON** prendono la `-a` finale. Confronta:
 
 - **Izan** (qualità stabile): *Sono allegra* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (stato passeggero): *Io sono contenta oggi* → *Ni pozik nago.* (senza `-a`)
@@ -136,7 +136,7 @@ La grande trappola: quando un aggettivo va con **egon**, **NON** prende la `-a` 
 | *ondo* | bene |
 | *gaizki* | male |
 
-> Alcuni di questi hanno forme che terminano in `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); altri sono avverbi (*ondo*, *gaizki*); altri ancora sono parole invariabili (*haserre*, *triste*). Nessuno di questi prende la `-a` tipica degli aggettivi con *izan*.
+> Alcuni di questi hanno forme che terminano in `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); altri sono avverbi (*ondo*, *gaizki*); altri sono aggettivi usati senza articolo, come avverbi (*haserre*, *triste*, *lasai*, *urduri*). Nessuno di questi prende la `-a` tipica degli aggettivi con *izan*. Non è una regola generale di *egon*: con altri aggettivi la `-a` la sentirai, soprattutto in Hegoalde (*Gazia dago zopa* — "la zuppa è salata"; *Oso ona dago* — "è molto buono").
 
 ## Frasi tipiche
 

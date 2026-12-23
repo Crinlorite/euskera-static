@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — cobrar; *al* — partícula de pregunta; *didazu* — "(tu) em/a mi". Forma cortès.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Puc pagar amb targeta?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — pagar. *Ordain dezaket?* — "puc pagar?".'
+  prompt: "\"Puc pagar amb targeta?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — pagar. *Ordain dezaket?* — \"puc pagar?\". També val *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"No tinc canvi" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "tinc" (de *eduki*). Amb negació + objecte indefinit → *kanbio**rik***.'
+  prompt: "\"No tinc canvi\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"tinc\" (d'*eduki*); també val *dut*. Amb negació + objecte indefinit → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

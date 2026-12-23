@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Um eine ältere Nachbarin vorzustellen, die allein lebt, welche Reihenfolge ist am natürlichsten?
+  prompt: "Um eine ältere Nachbarin vorzustellen, die allein lebt, welche Reihenfolge ist am natürlichsten?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Zuerst stellst du sie vor (Hau X da), dann fügst du Informationen hinzu (Bera Y da), und zum Schluss erzählst du, was sie macht (Bera Z egiten du).
+  explanation: "Zuerst stellst du sie vor (Hau X da), dann fügst du Informationen hinzu (Bera Y da), und zum Schluss erzählst du, was sie macht (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" bedeutet …'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = ein 75-jähriger Rentner. Struktur: "X-eko Y" gibt Alter/Attribut + Substantiv an.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Meine Nachbarn sind sympathisch = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" oder "jatorrak" sind die beiden gebräuchlichsten Adjektive für „sympathisch/nett“ im Plural.'
+  prompt: "Meine Nachbarn sind sympathisch = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" oder \"jatorrak\" sind die beiden gebräuchlichsten Adjektive für „sympathisch/nett“ im Plural. Es geht auch \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

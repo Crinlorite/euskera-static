@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: la feina
-  - eu: lanbidea
-    es: l'ofici / la professió
-  - eu: soldata / lansaria
-    es: sou
-  - eu: lanaldia
-    es: jornada laboral
-  - eu: lanaldi osokoa
-    es: jornada completa
-  - eu: lanaldi erdikoa
-    es: mitja jornada
-  - eu: lankidea
-    es: company/a de feina
-  - eu: nagusia
-    es: el cap / la cap
-  - eu: langilea
-    es: treballador/a
-  - eu: enpresa
-    es: empresa
-  - eu: kontratua
-    es: contracte
-  - eu: oporrak
-    es: vacances
-  - eu: lan-elkarrizketa
-    es: entrevista de feina
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: experiència
-  - eu: lanpostua
-    es: lloc de feina
-  - eu: lanbide elkargoa
-    es: col·legi professional
+    - { eu: "lana", es: "la feina" }
+    - { eu: "lanbidea", es: "l'ofici / la professió" }
+    - { eu: "soldata / lansaria", es: "sou" }
+    - { eu: "lanaldia", es: "jornada laboral" }
+    - { eu: "lanaldi osoa", es: "jornada completa" }
+    - { eu: "lanaldi erdia", es: "mitja jornada" }
+    - { eu: "lankidea", es: "company/a de feina" }
+    - { eu: "nagusia", es: "el cap / la cap" }
+    - { eu: "langilea", es: "treballador/a" }
+    - { eu: "enpresa", es: "empresa" }
+    - { eu: "kontratua", es: "contracte" }
+    - { eu: "oporrak", es: "vacances" }
+    - { eu: "lan-elkarrizketa", es: "entrevista de feina" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "experiència" }
+    - { eu: "lanpostua", es: "lloc de feina" }
+    - { eu: "lanbide elkargoa", es: "col·legi professional" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ L'A1 cobria les clàssiques (*medikua, ikaslea, irakaslea, sukaldaria*). A l'A2 
 | Venedor/a | *saltzailea* |
 | Paleta | *igeltseroa* |
 | Lampista | *iturgina* |
-| Electricista | *elektrizista* |
+| Electricista | *elektrikaria* |
 
 > **Truc:** moltes professions acaben en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Són sufixos productius.
 

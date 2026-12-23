@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(yo) se lo (a él/ella)" — a -o- en metat marca NORI 3ª persona.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Le he mercau un regalo a Ainara = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1ª pers. con NORI=él/ella. Y *Ainarari* leva a marca NORI -ari.'
+  prompt: "Le he mercau un regalo a Ainara = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1ª pers. con NORI=él/ella. Y *Ainarari* leva a marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Si l'obchecto ye **plural** ("los"), a forma cambia. Pa A2 conviene reconoixer a
 
 O subchecto de NOR-NORI-NORK ye ergativo (igual que en NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander le ha dau un regalo a Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander le ha dau un regalo a Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — O lolo le ha contau una historia a o fillo.
 

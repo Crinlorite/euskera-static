@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen"의 의미는…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\"의 의미는…"
   options:
-  - 1990년에 비토리아에 살았다
-  - 1990년에 비토리아에서 태어났다
-  - 1990년에 비토리아로 이사했다
-  - 1990년까지 비토리아에서 일했다
+    - "1990년에 비토리아에 살았다"
+    - "1990년에 비토리아에서 태어났다"
+    - "1990년에 비토리아로 이사했다"
+    - "1990년까지 비토리아에서 일했다"
   answer: 1
-  explanation: '*Jaio* = 태어나다: jaio nintzen = 나는 태어났다. 연도는 처격(-ean)과 함께 사용합니다: 1990**ean** (1990년에).'
+  explanation: "*Jaio* = 태어나다: jaio nintzen = 나는 태어났다. 연도는 처격과 함께 사용합니다: 1990**ean** (1990년에. *hamar*는 자음으로 끝납니다. 1982**an**과 비교하세요)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: 전기문의 자연스러운 순서는 무엇일까요?
@@ -109,7 +109,7 @@ exercises:
 
 ## 날짜와 시기
 
-> *1990**ean** jaio nintzen.* — 저는 1990년에 태어났습니다. (연도 + -ean)
+> *1990**ean** jaio nintzen.* — 저는 1990년에 태어났습니다. (연도 + 읽을 때 자음으로 끝나면 *-ean*, 1990ean처럼. 모음으로 끝나면 *-an*, 1982an처럼)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — 그는 젊은 시절에 팜플로나에서 살았습니다.
 >

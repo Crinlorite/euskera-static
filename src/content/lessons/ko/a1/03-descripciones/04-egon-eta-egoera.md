@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "(나는) ~한 상태이다, 있다". *egon* 동사는 *izan*과는 다른 고유한 활용형을 가집니다.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: '"나는 피곤하다"라고 말하고 싶습니다. 자연스러운 표현은 무엇일까요?'
+  prompt: "\"나는 피곤하다\"라고 말하고 싶습니다. 자연스러운 표현은 무엇일까요?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: 일시적인 상태("오늘 피곤하다")를 나타낼 때는 *egon* + *nekatuta*(어미 `-a` 없이)를 사용합니다.
+  explanation: "일시적인 상태(\"오늘 피곤하다\")를 나타낼 때는 *egon* + *nekatuta*(어미 `-a` 없이)를 사용합니다. *izan*이라면 *nekatua naiz*라고 합니다. *nekatuta naiz*는 틀립니다."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen은 기분이 좋다)
@@ -115,11 +115,11 @@ exercises:
 | zuek | **zaudete** | (당신들은) ~한 상태이다, 있다 |
 | haiek | **daude** | (그들은) ~한 상태이다, 있다 |
 
-> 이미 이 형태들 중 일부를 본 적이 있을 겁니다. *zer moduz?*에 대한 자연스러운 대답은 *ondo nago*("잘 지내요")입니다. 어미는 *izan*의 어미(*-zu* / *-zue* / *-de*)와 비슷하지만 어근은 다릅니다(`nag-`, `daud-`).
+> 이 형태들이 있으면 *zer moduz?*에 문장 전체로 대답할 수 있습니다: *ondo nago*("잘 지내요"). *izan*과 똑같이 시작합니다(**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude). 나머지는 다릅니다.
 
 ## 대표적인 상태 표현: 어미 -a 없음
 
-가장 큰 함정은 형용사가 **egon**과 함께 쓰일 때 어미 `-a`가 **붙지 않는다**는 점입니다. 비교해 보세요.
+가장 큰 함정은 **egon**과 함께 쓰이는 상태 단어(*pozik*, *nekatuta*, *lasai*…)에는 어미 `-a`가 **붙지 않는다**는 점입니다. 비교해 보세요.
 
 - **Izan** (영구적인 자질): *Ni alai**a** naiz.* → 나는 쾌활한 사람이다. (`-a` 사용)
 - **Egon** (일시적인 상태): *Ni pozik nago.* → 나는 오늘 기분이 좋다. (`-a` 미사용)
@@ -136,7 +136,7 @@ exercises:
 | *ondo* | 좋은, 잘 |
 | *gaizki* | 나쁜, 잘못 |
 
-> 이 단어들 중 일부는 `-ik`(*pozik*, *gaixorik*)나 `-ta`(*nekatuta*, *ezkonduta*)로 끝나고, 일부는 부사(*ondo*, *gaizki*)이며, 또 다른 일부는 불변형 단어(*haserre*, *triste*)입니다. 어느 것도 *izan*과 함께 쓰이는 형용사의 특징인 어미 `-a`를 붙이지 않습니다.
+> 이 단어들 중 일부는 `-ik`(*pozik*, *gaixorik*)나 `-ta`(*nekatuta*, *ezkonduta*)로 끝나고, 일부는 부사(*ondo*, *gaizki*)이며, 또 다른 일부는 부사처럼 관사 없이 쓰는 형용사(*haserre*, *triste*, *lasai*, *urduri*)입니다. 어느 것도 *izan*과 함께 쓰이는 형용사의 특징인 어미 `-a`를 붙이지 않습니다. 이것은 *egon*의 일반 규칙이 아닙니다. 다른 형용사와는 `-a`를 듣게 됩니다. 특히 Hegoalde에서입니다(*Gazia dago zopa* — "수프가 짜다", *Oso ona dago* — "아주 맛있다").
 
 ## 대표적인 문장
 

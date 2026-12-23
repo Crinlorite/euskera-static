@@ -36,11 +36,9 @@ exercises:
   explanation: '바스크어에서는 타동사의 주어에 NORK 표지(-k)를 붙입니다: Mikel**ek** 신문을 읽었다.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: '토스트와 커피로 아침을 먹었어요 = Tostadak eta kafea ___ ___ (빈칸 채우기: "나"에 해당하는 분사 + 조동사).'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: '"여러 가지를 먹다/마시다"의 경우, *ukan*의 복수형 조동사인 *ditut*을 사용합니다: *hartu/jan ditut*.'
+  prompt: "토스트와 커피로 아침을 먹었어요 = Tostadak eta kafea ___ ___ (빈칸 채우기: \"나\"에 해당하는 분사 + 조동사)."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "\"여러 가지를 먹다/마시다\"의 경우, *ukan*의 복수형 조동사인 *ditut*을 사용합니다: *hartu/jan ditut*. *gosaldu ditut*도 됩니다."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'euskaltegi에 걸어갔어요 = Euskaltegira oinez ___ ___ (빈칸 채우기: 분사 + 조동사).'
@@ -122,9 +120,9 @@ exercises:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan*은 자동사이므로 *izan* (naiz)과 함께 쓰입니다. |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri*는 타동사입니다: 주어에 -k를 붙이고, 조동사 *du*를 씁니다. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | 최근 과거를 나타내려면 *-tzen* 없이 씁니다. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (완료 과거) | *atzo*와 같이 이미 끝난 기간에는 완료 과거를 사용합니다. 최근 과거는 '오늘'에 대한 것입니다. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (완료 과거) | *atzo*와 같이 이미 끝난 기간에는 Hegoalde에서 완료 과거를 사용합니다. 최근 과거는 '오늘'에 대한 것입니다. |
 
-> **참고:** 어제의 행동에 대해서는 A2 레벨에 해당하는 완료 과거(*joan nintzen*, *jan nuen*)를 사용합니다. A1 레벨에서는 최근 과거를 사용하여 **오늘** 있었던 일을 이야기하는 데 집중하세요. 만약 *atzo joan naiz*라고 말해도 사람들은 이해하겠지만, 표준 표현은 *atzo joan nintzen*입니다.
+> **참고:** 어제의 행동에 대해서는 A2 레벨에 해당하는 완료 과거(*joan nintzen*, *jan nuen*)를 사용합니다. A1 레벨에서는 최근 과거를 사용하여 **오늘** 있었던 일을 이야기하는 데 집중하세요. 만약 *atzo joan naiz*라고 말해도 사람들은 이해할 것입니다(Iparralde에서는 그렇게 말합니다). Hegoalde에서 보통인 것은 *atzo joan nintzen*입니다.
 
 ## 습관 표현과 결합하기
 

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Com dius «Treballa a l'hospital»?
+  prompt: "Com dius «Treballa a l'hospital»?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: «Ospitalean» = a l'hospital (locatiu -ean), «lan egiten du» = treballa (3a persona).
+  explanation: "«Ospitalean» = a l'hospital (ospitale + locatiu -an), «lan egiten du» = treballa (3a persona)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Viu a Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '«Bizi da» = viu (literalment: «està vivint»). Per a la 1a persona seria «bizi naiz».'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: «Bera euskaltegian lan egiten du». A quina professió encaixa millor?
+  prompt: "«Berak euskaltegian lan egiten du». A quina professió encaixa millor?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Si treballa en un euskaltegi, el més probable és que sigui professor/a (irakaslea).
+  explanation: "Si treballa en un euskaltegi, el més probable és que sigui professor/a (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Té 40 anys = Berrogei urte ___.
@@ -110,7 +110,7 @@ El sufix **`-(e)an`** («en») ja el coneixes de la unitat del barri i de la res
 
 | Lloc | Frase |
 |---|---|
-| ospitala (hospital) | *ospitale**an** lan egiten du* |
+| ospitalea (hospital) | *ospitale**an** lan egiten du* |
 | eskola (escola) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |

@@ -97,13 +97,13 @@ Ci juróom-benn jëf yu dajee yu am solo, ni la pase bi nekke ci persona 1 ak 3:
 | *eduki* (am) | daukat | **neukan** | **zeukan** |
 | *jakin* (xam) | dakit | **nekien** | **zekien** |
 
-> Li ñu bokk: dañuy tambali ci **n-** (man) walla **z-** (persona 3, yow *zu* walla yeen) te dañuy jeex ci **-en**. Mooy melokaan bu yaatu ci pase bu dajee.
+> Li ñu bokk: dañuy tambali ci **n-** (man) walla **z-** (persona 3, yow *zu* walla yeen) te dañuy jeex ci **-n**, màndarga bu pase: lu ëpp **-en** (*nentorren, nengoen, nekien*) te **-an** bu reen bi jeexee ci *-a* (*nindoan, neukan*). Mooy melokaan bu yaatu ci pase bu dajee.
 
-## *Joan* (dem) — pase bu mat
+## *Joan* (dem)
 
 | Wuutu-tur | Melokaan | Wolof |
 |---|---|---|
-| ni | **nindoan** | doon naa dem (ci yoon) |
+| ni | **nindoan** | doon naa dem |
 | zu | **zindoazen** | doon nga dem |
 | hura | **zihoan** | doon na dem |
 | gu | **gindoazen** | doon nanu dem |
@@ -159,6 +159,6 @@ Yeneen jëf yu dajee yu NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) gënuñu 
 
 ## Mbind bu gàtt
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Kàddu ci jàng:** soxlawul nga mënn bépp melokaan bu dajee ci A2. Li am solo mooy **xàmmee leen** bu ñu feeñee te nga jëfandikoo lu néew *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Yi ci des dinañu taxaw ci jàng.

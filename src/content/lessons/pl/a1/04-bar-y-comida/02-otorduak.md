@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (dosłownie: „ten o jedenastej”) to drugie śniadanie, bardzo baskijski zwyczaj.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Jeść (czasownik) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = jeść. Podstawowa forma bezokolicznika.'
+  prompt: "Jeść (czasownik) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = jeść (ogólnie). Podstawowa forma bezokolicznika. Na obiad pasuje też *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Pić (czasownik) = ___.

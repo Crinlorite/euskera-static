@@ -116,7 +116,7 @@ Ahhoz, hogy megmondd, **hol van** valami, tedd a helyhez az **`-(e)an`** toldal�
 | A hely vége | Minta | Példa |
 |---|---|---|
 | -a (eredendő, mint a *Donostia*) | + n | Donostia → **Donostian** |
-| Magánhangzó végső -a nélkül (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Magánhangzó végső -a nélkül (*mendi*, *kale-*, *Bilbo*) | + an (köznevek) / + n (tulajdonnevek) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Mássalhangzó (*Madril*, *lur*) | + en (tulajdonnevek) / + ean (köznevek) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Figyelem az olyan szavaknál, mint a *kale* (utca): ha névelővel állnak, *kalea* ("az utca"), a toldalék előtt el kell hagyni a névelő `-a` hangját: *kalea* → *kale-an* = **kalean** ("az utcán").

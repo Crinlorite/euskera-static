@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (literally: "the one from eleven") is that mid-morning snack, a very Basque custom.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: To eat (verb) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = to eat. Basic infinitive form.'
+  prompt: "To eat (verb) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = to eat (in general). Basic infinitive form. For the midday meal, *bazkaldu* also works."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: To drink (verb) = ___.

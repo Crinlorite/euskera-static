@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" quier dicir…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" quier dicir…"
   options:
-  - En 1990 vivía en Vitoria
-  - Nací en 1990 en Vitoria
-  - Camudéme a Vitoria en 1990
-  - Trabayé en Vitoria hasta 1990
+    - "En 1990 vivía en Vitoria"
+    - "Nací en 1990 en Vitoria"
+    - "Camudéme a Vitoria en 1990"
+    - "Trabayé en Vitoria hasta 1990"
   answer: 1
-  explanation: '*Jaio* = nacer: jaio nintzen = nací. Col añu n''inesivu: 1990**ean** (en 1990).'
+  explanation: "*Jaio* = nacer: jaio nintzen = nací. Col añu n'inesivu: 1990**ean** (en 1990; *hamar* acaba en consonante: compara con 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: ¿Cuál ye l'ORDE natural d'una biografía?
@@ -109,7 +109,7 @@ exercises:
 
 ## Les feches y les époques
 
-> *1990**ean** jaio nintzen.* — Nací en 1990. (añu + -ean)
+> *1990**ean** jaio nintzen.* — Nací en 1990. (añu + *-ean* si'l númberu acaba en consonante al lleelo, como 1990ean; *-an* si acaba en vocal, como 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Na so mocedá vivió en Pamplona.
 >

@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"غدا غادي نمشي للصالة ديال الرياضة" =…'
+  prompt: "\"غدا غادي نمشي للمركب الرياضي\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 'المستقبل: *joan + go = joango* + *naiz* (أنا). *Kiroldegira* = للصالة ديال الرياضة (اللاحقة -ra ديال الوجهة).'
+  explanation: "المستقبل: *joan + go = joango* + *naiz* (أنا). *Kiroldegira* = للمركب الرياضي (اللاحقة -ra ديال الوجهة)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"نهار السبت غادي نتلاقى مع Maialen باش نشربو قهوة" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: الأجندة
-  - eu: Asteko agenda
-    es: أجندة السيمانة
-  - eu: Zer egingo duzu astelehenean?
-    es: شنو غادي دير نهار الاثنين؟
-  - eu: Kiroldegira joango naiz
-    es: غادي نمشي للصالة ديال الرياضة
-  - eu: Lagunekin afaltzera joango gara
-    es: غادي نمشيو نتعشاو مع صحابنا
-  - eu: Asteburu honetan mendira joango gara
-    es: هاد الويكاند غادي نطلعو للجبل
-  - eu: Datorren astean lan asko izango dut
-    es: السيمانة الجاية غادي يكون عندي بزاف ديال الخدمة
-  - eu: Ostiralean parranda egingo dugu
-    es: نهار الجمعة غادي نخرجو نتسارو
-  - eu: Bilera dut hamarretan
-    es: عندي اجتماع مع العشرة
-  - eu: Libre zaude?
-    es: واش نتا فاضي؟
-  - eu: Geratuko gara?
-    es: نتلاقاو؟
+    - { eu: "agenda", es: "الأجندة" }
+    - { eu: "Asteko agenda", es: "أجندة السيمانة" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "شنو غادي دير نهار الاثنين؟" }
+    - { eu: "Kiroldegira joango naiz", es: "غادي نمشي للمركب الرياضي" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "غادي نمشيو نتعشاو مع صحابنا" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "هاد الويكاند غادي نطلعو للجبل" }
+    - { eu: "Datorren astean lan asko izango dut", es: "السيمانة الجاية غادي يكون عندي بزاف ديال الخدمة" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "نهار الجمعة غادي نخرجو نتسارو" }
+    - { eu: "Bilera dut hamarretan", es: "عندي اجتماع مع العشرة" }
+    - { eu: "Libre zaude?", es: "واش نتا فاضي؟" }
+    - { eu: "Geratuko gara?", es: "نتلاقاو؟" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ exercises:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> نهار الاثنين غادي نمشي للصالة ديال الرياضة. نهار الثلاثاء عندي درس ديال الباسكية. نهار الأربعاء غادي يكون عندي اجتماع. نهار الخميس غادي نكون مرتاح. نهار الجمعة غادي نمشيو نتعشاو مع صحابنا. فالويكاند غادي نطلعو للجبل.
+> نهار الاثنين غادي نمشي للمركب الرياضي. نهار الثلاثاء عندي درس ديال الباسكية. نهار الأربعاء غادي يكون عندي اجتماع. نهار الخميس غادي نكون مرتاح. نهار الجمعة غادي نمشيو نتعشاو مع صحابنا. فالويكاند غادي نطلعو للجبل.
 
 ## القالب الأساسي
 
@@ -109,7 +98,7 @@ exercises:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ exercises:
 
 قرا هاد الأجندة المخترعة ورد البال للكلمات ديال الوقت:
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## دورك: ثلاثة ديال الأجوبة نموذجية
 
@@ -163,7 +152,7 @@ exercises:
 Pasado    →  Presente  →  Futuro
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **ملاحظة ثقافية:** فبزاف ديال البلايص غادي تشوف لافتات بحال *"Asteburu honetan jaiak"* ولا *"Datorren ostiralean kontzertua"*. الكلمات ديال الوقت بحال *datorren* و *asteburu honetan* كتبان فالهضرة وحتى فأي لوحة ديال الإعلانات فالحومة. ملي كتولّي الودن كتعرفهم، القراية ديال الزنقة كتولّي ساهلة بزاف.

@@ -130,7 +130,7 @@ Kelner zazwyczaj pyta:
 Sałatki, zupy i dania z roślin strączkowych są powszechne:
 
 - *entsalada mistoa* — sałatka mieszana
-- *errusiar entsalada* — sałatka jarzynowa
+- *entsalada errusiarra* — sałatka jarzynowa
 - *zopa* — zupa
 - *porrusalda* — zupa z porów i ziemniaków
 - *babarrunak* — danie z fasoli
@@ -160,7 +160,8 @@ Klasyczne desery w baskijskich *jatetxeak*:
 
 ## Edariak (napoje)
 
-- *ardo gorria / beltza* — wino czerwone
+- *ardo beltza* — wino czerwone
+- *ardo gorria* — wino różowe albo clairet
 - *ardo zuria* — wino białe
 - *garagardoa* — piwo
 - *sagardoa* — cydr

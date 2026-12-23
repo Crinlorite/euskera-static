@@ -102,7 +102,7 @@ The simplest form and the one you'll use most:
 | Don't be afraid | *Ez izan beldurrik* |
 | Don't run | *Ez korrika egin* |
 
-> The partitive *-rik* appears frequently: *ez edan alkohol**ik***, *ez izan beldur**rik***. It's similar to adding "any" in English: "don't drink (any) alcohol". You saw it briefly in A1, and by A2, it's a good idea to be able to recognize it.
+> The partitive (*-ik* after a consonant, *-rik* after a vowel) appears frequently: *ez edan alkohol**ik***, *ez izan beldurr**ik***. It's similar to adding "any" in English: "don't drink (any) alcohol". You saw it briefly in A1, and by A2, it's a good idea to be able to recognize it.
 
 ## Emphatic negative imperative: *ez ezazu*
 

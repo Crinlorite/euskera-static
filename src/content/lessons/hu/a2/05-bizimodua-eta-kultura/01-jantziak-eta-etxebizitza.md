@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: a ruházat
-  - eu: oinetakoak
-    es: a lábbeli
-  - eu: osagarriak
-    es: a kiegészítők
-  - eu: gerrikoa
-    es: az öv
-  - eu: eskularruak
-    es: a kesztyű
-  - eu: lepokoa
-    es: a nyaklánc / a sál
-  - eu: bufanda
-    es: a sál
-  - eu: txapela
-    es: a baszksapka
-  - eu: kapela
-    es: a kalap
-  - eu: neurria
-    es: a méret
-  - eu: probatu
-    es: felpróbálni
-  - eu: aldagela
-    es: a próbafülke
-  - eu: etxebizitza
-    es: a lakás, lakóingatlan
-  - eu: pisua
-    es: a lakás (társasházban)
-  - eu: alokairuan
-    es: kiadó
-  - eu: salgai
-    es: eladó
-  - eu: jabea
-    es: a tulajdonos
-  - eu: maizterra
-    es: a bérlő
-  - eu: auzoa
-    es: a környék, a negyed
-  - eu: lorategia
-    es: a kert
-  - eu: terraza
-    es: a terasz
-  - eu: garajea
-    es: a garázs
+    - { eu: "jantziak", es: "a ruházat" }
+    - { eu: "oinetakoak", es: "a lábbeli" }
+    - { eu: "osagarriak", es: "a kiegészítők" }
+    - { eu: "gerrikoa", es: "az öv" }
+    - { eu: "eskularruak", es: "a kesztyű" }
+    - { eu: "lepokoa", es: "a nyaklánc / a sál" }
+    - { eu: "bufanda", es: "a sál" }
+    - { eu: "txapela", es: "a baszksapka" }
+    - { eu: "kapela", es: "a kalap" }
+    - { eu: "neurria", es: "a méret" }
+    - { eu: "probatu", es: "felpróbálni" }
+    - { eu: "probagela", es: "a próbafülke" }
+    - { eu: "etxebizitza", es: "a lakás, lakóingatlan" }
+    - { eu: "pisua", es: "a lakás (társasházban)" }
+    - { eu: "alokairuan", es: "kiadó" }
+    - { eu: "salgai", es: "eladó" }
+    - { eu: "jabea", es: "a tulajdonos" }
+    - { eu: "maizterra", es: "a bérlő" }
+    - { eu: "auzoa", es: "a környék, a negyed" }
+    - { eu: "lorategia", es: "a kert" }
+    - { eu: "terraza", es: "a terasz" }
+    - { eu: "garajea", es: "a garázs" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 | Van egy mérettel nagyobb? | *Neurri **handiagorik** baduzu?* |
 | Egy mérettel kisebbet kérek | *Neurri txikiago bat, mesedez* |
 | Felpróbálhatom? | *Proba dezaket?* |
-| A próbafülke | *Aldagela* |
+| A próbafülke | *Probagela* |
 | Mennyibe kerül? | *Zenbat balio du?* |
 | Le van árazva | *Beherapenetan dago* |
 | Megveszem | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

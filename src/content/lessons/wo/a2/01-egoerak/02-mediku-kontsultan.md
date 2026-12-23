@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: Ci doktoor, "Hartu pilula bat zortzi orduro" maanaam mooy…
+  prompt: "Ci doktoor, \"Hartu pilula bat zortzi orduan behin\" maanaam mooy…"
   options:
-  - Jëlal benn piliir ci juróom-ñett waxtu
-  - Jëlal benn piliir diir juróom-ñett waxtu
-  - Jëlal juróom-ñett piliir
-  - Jëlal benn piliir juróom-ñett waxtu yu ne
+    - "Jëlal benn piliir ci juróom-ñett waxtu"
+    - "Jëlal benn piliir diir juróom-ñett waxtu"
+    - "Jëlal juróom-ñett piliir"
+    - "Jëlal benn piliir juróom-ñett waxtu yu ne"
   answer: 3
-  explanation: 'Sufiks *-ro* ci waxtu di wone lu faral: *zortzi orduro* mooy juróom-ñett waxtu yu ne.'
+  explanation: "*Behin* = benn yoon: *zortzi orduan behin* = benn yoon ci juróom-ñett waxtu. Bu amul lim ci kanam dees na jëfandikoo sufiks *-ero*: *orduero* (waxtu bu ne), *egunero* (bés bu ne)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" maanaam mooy…'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: laaj rëndewu
-  - eu: hartu
-    es: jël
-  - eu: orduro
-    es: waxtu wu ne
-  - eu: zortzi orduro
-    es: juróom-ñett waxtu yu ne
-  - eu: egunero
-    es: bés bu ne
-  - eu: jan baino lehen
-    es: balaa lekk
-  - eu: jan ondoren
-    es: gannaaw lekk
-  - eu: hobeto
-    es: gëna baax (abverb)
-  - eu: okerrago
-    es: gëna bon (abverb)
-  - eu: berdin
-    es: noonu
-  - eu: errezeta
-    es: ordonãs
-  - eu: baja
-    es: konje
-  - eu: kontsulta
-    es: seet
+    - { eu: "hitzordua eskatu", es: "laaj rëndewu" }
+    - { eu: "hartu", es: "jël" }
+    - { eu: "orduero", es: "waxtu wu ne" }
+    - { eu: "zortzi orduan behin", es: "juróom-ñett waxtu yu ne" }
+    - { eu: "egunero", es: "bés bu ne" }
+    - { eu: "jan baino lehen", es: "balaa lekk" }
+    - { eu: "jan ondoren", es: "gannaaw lekk" }
+    - { eu: "hobeto", es: "gëna baax (abverb)" }
+    - { eu: "okerrago", es: "gëna bon (abverb)" }
+    - { eu: "berdin", es: "noonu" }
+    - { eu: "errezeta", es: "ordonãs" }
+    - { eu: "baja", es: "konje" }
+    - { eu: "kontsulta", es: "seet" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ Njàng bii mooy jëfandikoo bu mat ci seet bu doktoor. Mu boole kos bu njàng bu
 
 Yeneen:
 
-- *Hitzordua eman ahal didazu?* — Mën nga ma jox rëndewu?
+- *Hitzordua emango didazu?* — Mën nga ma jox rëndewu?
 - *Larrialdietara joan behar dut.* — War naa dem irjãs.
 - *Bihar goizerako badago tarterik?* — Am na bér ëllëg suba?
 
-## Ñaata yoon ak -**ro**
+## Ñaata yoon ak -**ero** / -**ro**
 
-Ngir wax "lu nekk X jamono", euskera dafay jëfandikoo sufiks (suffixe) **-ro** ci tur (nom) bu jamono:
+Ngir wax "lu nekk + unites bu jamono", euskera dafay dolli ci tur (nom) bu jamono sufiks (suffixe) **-ero** (**-ro** bu mu jeexee ci *-a*, *-e* walla *-i*). Bu lim jiitu, deesul jëfandikoo sufiks bi: dañuy wax *X orduan behin* ("benn yoon ci X waxtu"):
 
 | Wolof | Euskera |
 |---|---|
-| Waxtu wu ne | *orduro* |
-| Ñaar waxtu yu ne | *bi orduro* |
-| Juróom-ñett waxtu yu ne | *zortzi orduro* |
+| Waxtu wu ne | *orduero* |
+| Ñaar waxtu yu ne | *bi orduan behin* |
+| Juróom-ñett waxtu yu ne | *zortzi orduan behin* |
 | Bés bu ne | *egunero* |
 | Ayubés bu ne | *astero* |
 | Weer wu ne | *hilero* |
 | At mu ne | *urtero* |
 
-> Mooy *-ro* bi nga jëfandikoo woon ci *egunero* (bés bu ne) ci A1. Fii nga ko yaatal ci waxtu ak yeneen.
+> Mooy sufiks bi nga jëfandikoo woon ci *egunero* (bés bu ne) ci A1. Fii nga ko yaatal ci yeneen unites (*orduero*, *astero*, *hilero*, *urtero*); bu lim jiitu, fàttalikul: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Balaa lekk / gannaaw lekk
 
@@ -143,7 +130,7 @@ Ngir tontu naka nga yaram:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

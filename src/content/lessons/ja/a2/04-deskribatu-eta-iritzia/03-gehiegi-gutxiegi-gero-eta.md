@@ -71,18 +71,12 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: 食べすぎる
-  - eu: gutxiegi lo egin
-    es: 睡眠が足りない
-  - eu: gero eta hotzago
-    es: ますます寒くなる
-  - eu: gero eta gutxiago
-    es: ますます少なく
-  - eu: pixka bat berandu
-    es: 少し遅い
-  - eu: askoz hobeto
-    es: ずっとよい
+    - { eu: "gehiegi jan", es: "食べすぎる" }
+    - { eu: "gutxiegi lo egin", es: "眠りが少なすぎる" }
+    - { eu: "gero eta hotzago", es: "ますます寒くなる" }
+    - { eu: "gero eta gutxiago", es: "ますます少なく" }
+    - { eu: "pixka bat berandu", es: "少し遅い" }
+    - { eu: "askoz hobeto", es: "ずっとよい" }
 ---
 
 このレッスンでは、比較表現をさらに2つの要素で補完します:
@@ -176,13 +170,13 @@ exercises:
 | いくらか、若干 | *zerbait / zertxobait* | *Zertxobait txikiagoa* (若干小さい) |
 | かなり、相当 | *dezente* | *Dezente hobea* (かなり良い) |
 | ずっと、はるかに | *askoz* | *Askoz hobea* (ずっと良い) |
-| はるかに、ずっと | *askoz hobea / askoz garestiagoa* | |
+| はるかに、ずっと | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — この家はあなたの家よりずっと大きいです。
 >
 > *Pixka bat goizago etorriko naiz.* — 少し早く来ます。
 
-## *Hain... ezen* / *hainbeste...* (高度な表現)
+## *Hain... ezen*（高度な表現）/ *hainbeste...*
 
 厳密なA2レベルを超えますが、覚えておくと便利です：
 

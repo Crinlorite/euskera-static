@@ -49,10 +49,9 @@ exercises:
   explanation: 'Прогнозата използва *egin* в бъдеще време: euria/elurra **egingo du**. Обърни внимание: на баски времето "прави" дъжд.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Много е студено = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Явленията с *egin* в обичайно сегашно време: hotz/bero handia **egiten du** (много е студено/топло).'
+  prompt: "Много е студено = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Явленията с *egin* в обичайно сегашно време: hotz/bero handia **egiten du** (много е студено/топло). За \"точно сега\" става и *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ exercises:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

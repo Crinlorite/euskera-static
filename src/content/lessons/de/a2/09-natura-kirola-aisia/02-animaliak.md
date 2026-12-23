@@ -141,4 +141,4 @@ Von der Landschaft zu ihren Bewohnern: **die Tiere** — die Haustiere, die Tier
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Die Katze tut nichts … und trotzdem gehört ihr alles. 😄
 
-> **Hinweis:** Tiere bevölkern das gesamte Baskische: *Otsoa aipatu eta otsoa atari* (Wenn man vom Wolf spricht, steht der Wolf vor der Tür = Wenn man vom Teufel spricht), *azeria baino azkarragoa* (schlauer als ein Fuchs)… Und viele Nachnamen: Otxoa (Wolf), Artzak (Bären), Azeri… Die Tiere sind seit Jahrhunderten hier, auch in den Namen.
+> **Hinweis:** Tiere bevölkern das gesamte Baskische: *Otsoa aipatu eta otsoa atarian* (Wenn man vom Wolf spricht, steht der Wolf vor der Tür = Wenn man vom Teufel spricht), *azeria baino azkarragoa* (schlauer als ein Fuchs)… Und viele Nachnamen: Otxoa (Wolf), Artzak (Bären), Azeri… Die Tiere sind seit Jahrhunderten hier, auch in den Namen.

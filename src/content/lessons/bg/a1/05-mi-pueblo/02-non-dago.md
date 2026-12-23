@@ -116,7 +116,7 @@ exercises:
 | Край на мястото | Модел | Пример |
 |---|---|---|
 | -a (по природа, като *Donostia*) | + n | Donostia → **Donostian** |
-| Гласна без крайно -a (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Гласна без крайно -a (*mendi*, *kale-*, *Bilbo*) | + an (нарицателни) / + n (собствени имена) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Съгласна (*Madril*, *lur*) | + en (собствени имена) / + ean (нарицателни) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Внимание при думи като *kale* (улица): когато са с член, *kalea* ("улицата"), преди наставката се маха `-a` на члена: *kalea* → *kale-an* = **kalean** ("на улицата").

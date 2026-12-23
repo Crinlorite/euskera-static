@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = „es gibt kein/e/n X“. Der Partitiv -rik wird bei unbestimmten Substantiven in der Verneinung verwendet.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Ja, es gibt = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = verschmolzenes „bai dago“: typische bejahende Antwort auf „ba al dago…?“.'
+  prompt: "Ja, es gibt = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = verschmolzenes „bai dago“: typische bejahende Antwort auf „ba al dago…?“. Es gehen auch \"badaude\" (wenn es mehrere sind) und \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Verneinung: Hier gibt es keine Bäckerei = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Hauptunterschied zwischen „dago“ und „badago“:'
+  prompt: "Hauptunterschied zwischen „dago“ und „badago“:"
   options:
-  - dago = ist; badago = gibt es? oder Ja, es gibt
-  - es gibt keinen Unterschied
-  - dago ist Präsens, badago ist Vergangenheit
-  - badago ist nur Plural
+    - "dago = ist; badago = gibt es? oder Ja, es gibt"
+    - "es gibt keinen Unterschied"
+    - "dago ist Präsens, badago ist Vergangenheit"
+    - "badago ist nur Plural"
   answer: 0
-  explanation: '"Dago" ist die neutrale Form für „ist“. "Bada(go)" fügt die Nuance des Existierens/Vorhandenseins hinzu; typischerweise in Fragen (Ba al dago?) und bejahenden Antworten (Bai, badago).'
+  explanation: "\"Dago\" ist die neutrale Form für „ist“. \"Ba-\" ist ein „ja“, das am Verb klebt; deshalb erscheint es in Ja-oder-Nein-Fragen (Ba al dago?) und in bejahenden Antworten (Bai, badago), die so häufig sind, wenn man sagt, ob es etwas gibt."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Wo ist die Bar?
 ---
 
-Es geht um zwei verschiedene Konzepte: **existieren** („Gibt es eine Apotheke im Viertel?“) und **sich befinden** („Die Apotheke ist in der Hauptstraße“). Das Baskische unterscheidet diese beiden Dinge sehr deutlich, und das sollte man sich früh einprägen.
+Im Deutschen verwenden wir zwei verschiedene Verben, „geben“ und „sein“, für zwei Ideen: **existieren** („Gibt es eine Apotheke im Viertel?“) und **sich befinden** („Die Apotheke ist in der Hauptstraße“). Das Baskische verwendet dasselbe Verb, *egon*, für beide, unterscheidet sie aber sehr deutlich durch die Form des Satzes, und das sollte man sich früh einprägen.
 
 ## Existieren vs. sein
 
 | Konzept | Muster im Baskischen | Beispiel |
 |---|---|---|
-| **Existieren** („es gibt“) | **bada(go)** + Substantiv im Partitiv | *Auzoan **badago** tabernarik?* — Gibt es eine Bar im Viertel? |
+| **Existieren** („es gibt“) | **bada(go)** + Substantiv (im Partitiv bei der Frage; mit *bat* oder einer Zahl bei der Aussage) | *Auzoan **badago** tabernarik?* — Gibt es eine Bar im Viertel? |
 | **Sein** (sich befinden) | konkretes Substantiv + Ort + **dago** | *Taberna kalean **dago***. — Die Bar ist auf der Straße. |
 
 Wenn du fragst, ob etwas **existiert** (nicht wo es ist, sondern ob es das gibt), verwende das Muster mit **bada(go)**.
@@ -166,4 +165,4 @@ Sobald dir bestätigt wird, dass es existiert, ist es naheliegend zu fragen, **w
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Eselsbrücke:** Für *existieren* denke an „**ba**“ (= „es gibt“) + dago/daude. Für *sein* denke nur an das normale *dago*/*daude*. Und das `-rik` erscheint fast immer, wenn du nach etwas Unbestimmtem fragst oder darüber sprichst.
+> **Eselsbrücke:** Für *existieren* denke an „**ba**“ (ein „ja“, das am Verb klebt: *badago* = „ja, es gibt“) + dago/daude. Für *sein* denke nur an das normale *dago*/*daude*. Und das `-rik` erscheint bei Fragen und bei Verneinungen, immer mit dem Verb im Singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); beim Bejahen verwendet man *bat* oder eine Zahl (*taberna bat badago*).

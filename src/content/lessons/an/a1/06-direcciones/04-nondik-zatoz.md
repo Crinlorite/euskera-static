@@ -128,9 +128,9 @@ S'adhibe a o puesto d'orichen. O patrón s'adapta seguntes a terminación:
 |---|---|---|
 | -a (organica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal sin -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonant (*Madril*, *lan*) | + (e)tik u + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Consonant (*Madril*, *lan*) | + etik; en nombres de puesto tamién + tik (+ dik dezaga de -n u -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> Aviso: dezaga de consonant existen as dos variants (*Madriletik* / *Madrildik*) y todas dos son acceptadas. A forma con `-etik` ye mas estándard y menos arrisgada en escribir.
+> Aviso: en os nombres de puesto remataus en consonant existen as dos variants (*Madriletik* / *Madrildik*) y todas dos son correctas; a norma no en prefiere garra. Os nombres comuns solo admiten `-etik` (*lanetik*), asinas que ixa forma no falla nunca.
 
 ## Exemplos
 
@@ -146,7 +146,7 @@ S'adhibe a o puesto d'orichen. O patrón s'adapta seguntes a terminación:
 Ye muito frecuent combinar toz dos en una sola frase: **"d'an ta an"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — L'avión va de Bilbau ta Madrit.
-- **Autobusa Iruñetik Tutera doa.** — L'autobús va de Pamplona ta Tudela.
+- **Autobusa Iruñetik Tuterara doa.** — L'autobús va de Pamplona ta Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia va d'o banco a o supermercau.
 
 A pregunta cheneral ye **Nondik nora?**: "d'an ta an?".
@@ -185,4 +185,4 @@ As tres distancias tamién tienen a suya forma NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Yo tamién voi a o supermercau! Imos chuntos.
 
-> **Errors tipicos a evitar:** confundir *Bilbon* (en Bilbau) con *Bilbora* (ta Bilbau) u *Bilbotik* (de Bilbau). Y, dentro de NONDIK, no ixublides que dezaga de vocal va `-tik` y dezaga de consonant s'intercala una `-e-` u s'admite `-dik`. Practica encadenando os tres sufixos con a mesma parola: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Cuan salga automatico, ya lo tiens.
+> **Errors tipicos a evitar:** confundir *Bilbon* (en Bilbau) con *Bilbora* (ta Bilbau) u *Bilbotik* (de Bilbau). Y, dentro de NONDIK, no ixublides que dezaga de vocal va `-tik` y dezaga de consonant s'intercala una `-e-` (en nombres de puesto remataus en -n u -l s'admite tamién `-dik`: *Madrildik*). Practica encadenando os tres sufixos con a mesma parola: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Cuan salga automatico, ya lo tiens.

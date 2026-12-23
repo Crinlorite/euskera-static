@@ -100,15 +100,15 @@ Pedir nel chigre ye una de les coses más útiles que vas saber dicir n'eusquera
 
 Eso resuélvete'l 80% de les situaciones. Fíxate en dos coses:
 
-1. El sustantivu pierde la `-a` final cuando va con **bat**: *kafea* → *kafe bat*.
+1. El sustantivu pierde la `-a` final cuando va con **bat**: *kafea* → *kafe bat*. Si la `-a` ye parte de la pallabra y non l'artículu (*gazta*, *tortilla*), queda: *gazta bat*, *tortilla bat*.
 2. **mesedez** ponse a la fin, separtao por una posa.
 
 | Pides | N'eusquera |
 |---|---|
 | Un café | *Kafe bat, mesedez.* |
-| Una caña | *Zurito bat, mesedez.* |
+| Un zurito (media caña) | *Zurito bat, mesedez.* |
 | Un agua | *Ur bat, mesedez.* |
-| Un vinu tinto | *Ardo gorri bat, mesedez.* |
+| Un vinu tinto | *Ardo beltz bat, mesedez.* |
 | Una sidra | *Sagardo bat, mesedez.* |
 
 ## Variantes con verbos

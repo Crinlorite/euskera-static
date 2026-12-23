@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = bilet (również fizyczne „wejście” do jakiegoś miejsca). Kontzertu**rako** = na koncert (celownik).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: O której godzinie zaczyna się seans/spektakl? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (zaczynać) w zwykłym czasie teraźniejszym: hasten da. *Emanaldia* = seans/spektakl.'
+  prompt: "O której godzinie zaczyna się seans/spektakl? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (zaczynać) w zwykłym czasie teraźniejszym: hasten da. *Emanaldia* = seans/spektakl."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

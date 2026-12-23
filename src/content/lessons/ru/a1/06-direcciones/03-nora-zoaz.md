@@ -146,7 +146,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — Они едут в Мадрид. |
 | mendi (гора) | **mendira** | *Mendira goaz larunbatean.* — Мы идём в горы в субботу. |
 
-> **Мини-подсказка:** *non* → *nora* следуют той же схеме, что и *kale-an* → *kale-ra*. Если вы умеете образовывать *Bilbon* (в Бильбао), вы уже умеете образовывать *Bilbora* (в Бильбао): просто замените *-n* на *-ra*. Если вы умеете образовывать *Madrilen*, вы умеете образовывать *Madrilera*.
+> **Мини-подсказка:** *non* → *nora* следуют той же схеме, что и *kale-an* → *kale-ra*. Если вы умеете образовывать *Bilbon* (в Бильбао, где), вы уже умеете образовывать *Bilbora* (в Бильбао, куда): просто замените *-n* на *-ra*. Если вы умеете образовывать *Madrilen*, вы умеете образовывать *Madrilera*. Осторожно с *Iruñea*: конечное *-a* — это артикль, и оно выпадает перед *-ra*: *Iruñean*, но *Iruñera*.
 
 ## Zertara? — «Зачем?»
 
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — Погулять. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Поплавать. |
 
-> **Схема:** *(глагол в форме причастия) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Это, по сути, аналог русской конструкции с инфинитивом для обозначения цели.
+> **Схема:** *(основа глагола: причастие без -i, -tu или -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Это, по сути, аналог русской конструкции с инфинитивом для обозначения цели.
 
 ## Мини-диалог
 

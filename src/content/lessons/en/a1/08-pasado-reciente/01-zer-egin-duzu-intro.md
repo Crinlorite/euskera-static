@@ -130,7 +130,7 @@ Notice the two forms: **lan egin dut** (with *dut* because "to work" takes an ob
 
 ## Mini-conversation
 
-> *— Kaixo Maialen! Zer moduz?*
+> *— Kaixo, Maialen! Zer moduz?*
 >
 > *— Ondo. Eta zu? **Zer egin duzu gaur?***
 >

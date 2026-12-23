@@ -99,7 +99,7 @@ exercises:
 |---|---|
 | *hitzordua* | 约会（与某人约定的时间） |
 | *bilera* | 会议 |
-| *errebisioa* | 复查（医疗、牙科） |
+| *osasun-azterketa* | 体检 |
 | *medikua* | 医生 |
 | *dentista* | 牙医 |
 | *kontsulta* | 问诊，咨询 |
@@ -110,7 +110,7 @@ exercises:
 
 - **Bilera dut.** — 我有个会。
 - **Hitzordua dut medikuarekin.** — 我和医生有个约会。
-- **Errebisioa du semearekin.** — 他/她要带儿子去复查。
+- **Osasun-azterketa du semearekin.** — 他/她要带儿子去体检。
 
 > 如果想指明时间，只需将其加在句首或句末即可：*Bostetan bilera dut* / *Bilera dut bostetan*。
 
@@ -165,12 +165,12 @@ exercises:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## 用 `-elako` 给出理由
+## 用 `-(e)lako` 给出理由
 
-当你拒绝某事时，很自然地会用后缀 **-elako** (因为) 来说明原因：
+当你拒绝某事时，很自然地会用后缀 **-(e)lako**（因为）来说明原因，它贴在变位动词上（*dut* → *dudalako*，*nago* → *nagoelako*）：
 
-- *Ezin dut, lan egin behar du**dalako**.* — 我不行，**因为**我得工作。
+- *Ezin dut, lan egin behar duda**lako**.* — 我不行，**因为**我得工作。
 - *Ezin dut, gaixorik nago**elako**.* — 我不行，**因为**我病了。
-- *Ezin dut, amarekin egon behar du**dalako**.* — 我不行，**因为**我得陪我妈妈。
+- *Ezin dut, amarekin egon behar duda**lako**.* — 我不行，**因为**我得陪我妈妈。
 
 > **文化小贴士：**在 *euskaltegis* 和正式场合，*hitzordua* 通常指具体的预约（看医生、理发）。在朋友之间，使用 *geratu* + *-ekin* 更为自然，一般不用 *hitzordua* 这个词，除非你想强调这是一件正式的事情。

@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (gira a l''esquerra) + ubicació amb "-an": "semaforoan" (al semàfor).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" vol dir…'
+  prompt: "\"Zeharkatu\" vol dir…"
   options:
-  - seguir recte
-  - creuar
-  - girar
-  - pujar
+    - "seguir recte"
+    - "creuar"
+    - "girar"
+    - "pujar"
   answer: 1
-  explanation: De "zehar" (a través). "Zeharkatu kalea / zebrabidea" = creuar el carrer / el pas de zebra.
+  explanation: "De \"zehar\" (a través). \"Zeharkatu kalea / zebra-bidea\" = creuar el carrer / el pas de zebra."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Segueix recte = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: esquerra
-  - eu: eskuina
-    es: dreta
-  - eu: aurrera
-    es: cap endavant
-  - eu: atzera
-    es: cap enrere
-  - eu: jo ezkerrera
-    es: gira a l'esquerra
-  - eu: jo eskuinera
-    es: gira a la dreta
-  - eu: segi aurrera
-    es: segueix recte
-  - eu: jarraitu zuzen
-    es: continua recte
-  - eu: zeharkatu
-    es: creuar
-  - eu: zebrabidea
-    es: pas de zebra
-  - eu: semaforoa
-    es: semàfor
-  - eu: bidegurutzea
-    es: cruïlla
-  - eu: errepidea
-    es: carretera
-  - eu: kalea
-    es: carrer
-  - eu: aldapa
-    es: pujada
-  - eu: eskailerak
-    es: escales
-  - eu: igo
-    es: pujar
-  - eu: jaitsi
-    es: baixar
-  - eu: gertu
-    es: a prop
-  - eu: urrun
-    es: lluny
+    - { eu: "ezkerra", es: "esquerra" }
+    - { eu: "eskuina", es: "dreta" }
+    - { eu: "aurrera", es: "cap endavant" }
+    - { eu: "atzera", es: "cap enrere" }
+    - { eu: "jo ezkerrera", es: "gira a l'esquerra" }
+    - { eu: "jo eskuinera", es: "gira a la dreta" }
+    - { eu: "segi aurrera", es: "segueix recte" }
+    - { eu: "jarraitu zuzen", es: "continua recte" }
+    - { eu: "zeharkatu", es: "creuar" }
+    - { eu: "zebra-bidea", es: "pas de zebra" }
+    - { eu: "semaforoa", es: "semàfor" }
+    - { eu: "bidegurutzea", es: "cruïlla" }
+    - { eu: "errepidea", es: "carretera" }
+    - { eu: "kalea", es: "carrer" }
+    - { eu: "aldapa", es: "pujada" }
+    - { eu: "eskailerak", es: "escales" }
+    - { eu: "igo", es: "pujar" }
+    - { eu: "jaitsi", es: "baixar" }
+    - { eu: "gertu", es: "a prop" }
+    - { eu: "urrun", es: "lluny" }
 ---
 
 Quan algú et pregunta com arribar a un lloc —o quan et perds i ho preguntes tu— necessites un grapat de verbs imperatius i d'adverbis de direcció. En aquesta lliçó reunim l'essencial.
@@ -153,8 +133,8 @@ En basc, l'imperatiu afirmatiu dels verbs de moviment és molt directe:
 |---|---|
 | *semaforoa* | semàfor |
 | *bidegurutzea* | cruïlla, intersecció |
-| *zebrabidea* | pas de zebra |
-| *biribilgunea* / *errotonda* | rotonda (rotonda) |
+| *zebra-bidea* | pas de zebra |
+| *biribilgunea* | rotonda (rotonda) |
 | *aldapa* | pujada |
 | *eskailerak* | escales |
 | *zubia* | pont |
@@ -165,7 +145,7 @@ En basc, l'imperatiu afirmatiu dels verbs de moviment és molt directe:
 
 - **Jo ezkerrera bidegurutzean.** — Gira a l'esquerra a la cruïlla.
 - **Segi aurrera semaforora arte.** — Segueix recte fins al semàfor.
-- **Zeharkatu zebrabidea.** — Creua el pas de zebra.
+- **Zeharkatu zebra-bidea.** — Creua el pas de zebra.
 - **Igo eskailerak eta sartu eraikinean.** — Puja les escales i entra a l'edifici.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa la pujada, i després gira a la dreta.
 - **Egin atzera; gehiegi joan zara.** — Torna enrere; t'has passat.
@@ -180,4 +160,4 @@ En basc, l'imperatiu afirmatiu dels verbs de moviment és molt directe:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, molt a prop. Cinc minuts a peu.
 
-> **Truc:** moltes indicacions segueixen un patró fix: imperatiu (*jo*, *segi*, *zeharkatu*) + lloc amb sufix (*ezkerrera*, *semaforora*, *zebrabidea*). Si memoritzes el patró, pots encadenar instruccions llargues combinant peces.
+> **Truc:** moltes indicacions segueixen un patró fix: imperatiu (*jo*, *segi*, *zeharkatu*) + lloc amb sufix (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memoritzes el patró, pots encadenar instruccions llargues combinant peces.

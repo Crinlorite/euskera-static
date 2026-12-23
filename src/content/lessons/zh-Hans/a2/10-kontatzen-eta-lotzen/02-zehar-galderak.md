@@ -109,7 +109,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-如何附加 **-n**：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*。（如果以元音结尾，加 -n；否则加 -en。两天后你的耳朵就会习惯了。）
+如何附加 **-n**：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*。（没有一条单行规则：*da, gara, zara, dira* 把 *-a* 换成 *-en*；*du, dago* 以及以辅音结尾的加上 *-en*；以人称标记结尾的——*duzu, dugu, dute*——以及 *dauka*，只加 *-n*；词尾的 *-t* 变为 *-da-*。两天后你的耳朵就会习惯了。）
 
 ## "Ea" — 万能词
 
@@ -149,6 +149,6 @@ exercises:
 
 > *Esan dit etorriko **dela**.* — 他/她告诉我他/她**会**来。（陈述 → **-la**）
 >
-> *Galdetu dit **ea** etorriko **den**.* — 他/她问我我**是否**会来。（疑问 → **-n**）
+> *Galdetu dit **ea** etorriko **den**.* — 他/她问我他/她**是否**会来。（疑问 → **-n**）
 
 **“说/认为……” = -la · “是否……” = (ea) -n。** 记住这个口诀，这一课你就掌握了。

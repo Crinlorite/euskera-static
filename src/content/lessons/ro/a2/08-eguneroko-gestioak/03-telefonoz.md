@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = greșit: okerreko zenbakia = număr greșit. Ocupat ar fi *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Pot să las un mesaj? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = a lăsa un mesaj. Cu *dezaket* (pot) de la modul potențial (ahalera) pe care îl cunoști deja.'
+  prompt: "Pot să las un mesaj? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = a lăsa un mesaj. Cu *dezaket* (pot) de la modul potențial (ahalera) pe care îl cunoști deja, verbul stă la rădăcină: **utz** dezaket (se admite și *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Te voi suna mai târziu = geroago ___ dizut.
@@ -109,13 +108,13 @@ A vorbi la telefon într-o altă limbă este intimidant — nu vezi fața, nu ex
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Observă: *esan behar diot* (trebuie să-i spun), *esango diot* (îi voi spune), *deituko didala* (să mă sune) — cazul NOR-NORI-NORK din unitatea 03 este cel care domină la telefon. A suna este *deitu* + NORI: *deitu diot* (l-am/am sunat-o), *deituko dizut* (te voi suna).
+Observă: *esan behar diot* (trebuie să-i spun), *esango diot* (îi voi spune), *deitzeko* (să mă sune: mesajele care sunt o cerere merg cu *-t(z)eko*; cele care sunt o informație, cu *-la*, ca *bilera bihar dela*) — cazul NOR-NORI-NORK din unitatea 03 este cel care domină la telefon. A suna este *deitu* + NORI: *deitu diot* (l-am/am sunat-o), *deituko dizut* (te voi suna).
 
 ## Probleme tehnice (cele clasice)
 

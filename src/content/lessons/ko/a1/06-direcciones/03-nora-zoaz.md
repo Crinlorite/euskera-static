@@ -146,7 +146,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — 마드리드에 갑니다. |
 | mendi (산) | **mendira** | *Mendira goaz larunbatean.* — 토요일에 산에 갑니다. |
 
-> **미니 팁:** *non* → *nora*는 *kale-an* → *kale-ra*와 같은 패턴을 따릅니다. *Bilbon*(빌바오에서)을 만들 줄 안다면, *Bilbora*(빌바오로)도 만들 수 있습니다: *-n*을 *-ra*로 바꾸면 됩니다. *Madrilen*을 만들 줄 안다면, *Madrilera*도 만들 수 있습니다.
+> **미니 팁:** *non* → *nora*는 *kale-an* → *kale-ra*와 같은 패턴을 따릅니다. *Bilbon*(빌바오에서)을 만들 줄 안다면, *Bilbora*(빌바오로)도 만들 수 있습니다: *-n*을 *-ra*로 바꾸면 됩니다. *Madrilen*을 만들 줄 안다면, *Madrilera*도 만들 수 있습니다. *Iruñea*를 주의하세요. 끝의 *-a*는 관사이고 *-ra* 앞에서 떨어집니다. *Iruñean*이지만 *Iruñera*입니다.
 
 ## Zertara? — "무엇을 하러?"
 
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 걸으러. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 수영하러. |
 
-> **패턴:** *(동사 분사형) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. 기본적으로 한국어의 "~하러 (가다)"와 같습니다.
+> **패턴:** *(동사 어간: 분사에서 -i, -tu, -du를 뺀 것) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. 기본적으로 한국어의 "~하러 (가다)"와 같습니다.
 
 ## 짧은 대화
 

@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: To say "come" (to one person, informal) in Basque, which form do you use?
+  prompt: "To say \"come\" to one person (zu) in Basque, which form do you use?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* is the synthetic imperative form of *etorri* (to come) for *zu*. It''s the natural form for commands and requests.'
+  explanation: "*Zatoz* is the synthetic imperative form of *etorri* (to come) for *zu*. It's the natural form for commands and requests."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" means…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'The most common affirmative imperative is formed simply with the participle: *hartu* (take), *eseri* (sit down). "Please" is *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Pass me the water, please = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "give me" (NOR-NORI-NORK imperative form with *eman*, addressed to *zu* and referring to *niri*).'
+  prompt: "Give me the water, please = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"give me\" (NOR-NORI-NORK imperative form with *eman*, addressed to *zu* and referring to *niri*). The participle on its own also works: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Some very common verbs have specific synthetic forms for the imperative. These a
 |---|---|---|
 | *etorri* (to come) | **Zatoz** | **Zatozte** |
 | *joan* (to go) | **Zoaz** | **Zoazte** |
-| *ekarri* (to bring) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (to bring) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (to take/carry) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (to be) | **Egon** / **Lasai** (take it easy!) | **Egon** |
+| *egon* (to be) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ The imperative is the standard form in:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Cultural note:** in Basque, the **bossy** tone of the imperative is softened by intonation and context, not so often with periphrasis ("could you..."). Accompanying the command with *mesedez* or a smile is usually enough. If you want something more polite, say *eman ahal didazu...?* (can you give me...?).
+> **Cultural note:** in Basque, the **bossy** tone of the imperative is softened by intonation and context, not so often with periphrasis ("could you..."). Accompanying the command with *mesedez* or a smile is usually enough. If you want something more polite, ask in the future: *emango didazu...?* / *emango al didazu...?* (will you give me...?, would you give me...?).

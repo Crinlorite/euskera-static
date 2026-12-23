@@ -99,7 +99,7 @@ Egy élő naptár tele van találkozókkal és elfoglaltságokkal. Ez a lecke me
 |---|---|
 | *hitzordua* | időpont, találkozó (megbeszélt időpont valakivel) |
 | *bilera* | megbeszélés, értekezlet |
-| *errebisioa* | ellenőrzés (orvosi, fogorvosi) |
+| *osasun-azterketa* | orvosi vizsgálat |
 | *medikua* | az orvos |
 | *dentista* | fogorvos |
 | *kontsulta* | rendelés, konzultáció |
@@ -110,7 +110,7 @@ A "van egy X-em" kifejezéséhez az *ukan* igét használjuk (`dut, du, dugu, ..
 
 - **Bilera dut.** — Megbeszélésem van.
 - **Hitzordua dut medikuarekin.** — Időpontom van az orvoshoz.
-- **Errebisioa du semearekin.** — Ellenőrzése van a fiával.
+- **Osasun-azterketa du semearekin.** — Orvosi vizsgálata van a fiával.
 
 > Ha meg akarod adni az időpontot, egyszerűen tedd a mondat elejére vagy végére: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Az `Aldera` = "körül, tájban". Nagyon hasznos, ha nem akarsz pontos időponth
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Kifogások az `-elako` végződéssel
+## Kifogások az `-(e)lako` végződéssel
 
-Ha visszautasítasz valamit, természetes, hogy az okot az **-elako** (mert) toldalékkal adod meg:
+Ha visszautasítasz valamit, természetes, hogy az okot az **-(e)lako** (mert) toldalékkal adod meg, amely a ragozott igéhez tapad (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Nem tudok, **mert** dolgoznom kell.
+- *Ezin dut, lan egin behar duda**lako**.* — Nem tudok, **mert** dolgoznom kell.
 - *Ezin dut, gaixorik nago**elako**.* — Nem tudok, **mert** beteg vagyok.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Nem tudok, **mert** az anyámmal kell lennem.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Nem tudok, **mert** az anyámmal kell lennem.
 
 > **Kulturális megjegyzés:** az euskaltegikben és hivatalos helyzetekben a *hitzordua* szót konkrét időpontokra tartják fenn (orvos, fodrász). Barátok között természetesebb a *geratu* + *-ekin* szerkezet, a *hitzordua* szó nélkül, hacsak nem akarod hangsúlyozni, hogy valami hivatalos dologról van szó.

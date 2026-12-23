@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (الجدود)
+title: "Aitona-amonak (الجدود)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: الجد
-  - eu: amona
-    es: الجدة
-  - eu: aiton-amonak
-    es: الجدود
-  - eu: biloba
-    es: الحفيد/الحفيدة
-  - eu: bilobak
-    es: الحفاد
+    - { eu: "aitona", es: "الجد" }
+    - { eu: "amona", es: "الجدة" }
+    - { eu: "aitona-amonak", es: "الجدود" }
+    - { eu: "biloba", es: "الحفيد/الحفيدة" }
+    - { eu: "bilobak", es: "الحفاد" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: جدودي = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: '"Aiton-amonak" كتجمع aitona + amona فالجمع — هادي طريقة معروفة فالباسكية باش تهضر على الزوج.'
+  prompt: "جدودي = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "\"Aitona-amonak\" كتجمع aitona + amona فالجمع — هادي طريقة معروفة فالباسكية باش تهضر على الزوج."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" هي...'
@@ -41,7 +35,7 @@ exercises:
   explanation: '"Biloba" معناها الحفيد ولا الحفيدة. ماعندهاش علامة ديال المذكر ولا المؤنث.'
 ---
 
-الجدود فالباسكية هوما **aitona** (الجد) و **amona** (الجدة). فالجمع، كيفضلو الشكل المجموع **aiton-amonak**، اللي معناه "الجدود" (بجوج مع بعض).
+الجدود فالباسكية هوما **aitona** (الجد) و **amona** (الجدة). فالجمع، كيفضلو الشكل المجموع **aitona-amonak**، اللي معناه "الجدود" (بجوج مع بعض). غادي تشوف حتى *aiton-amonak*، الشكل التقليدي؛ والقاموس ديال Euskaltzaindia كيعطي *aitona-amonak*.
 
 ## المفردات
 
@@ -49,7 +43,7 @@ exercises:
 |---|---|
 | *aitona* | الجد |
 | *amona* | الجدة |
-| *aiton-amonak* | الجدود (بجوج) |
+| *aitona-amonak* | الجدود (بجوج) |
 | *biloba* | الحفيد/الحفيدة |
 | *bilobak* | الحفاد |
 
@@ -58,10 +52,10 @@ exercises:
 الباسكية عندها طريقة زوينة باش تهضر على زوج ولا مجموعة من نفس النوع: كتجمع الكلمتين فالجمع:
 
 - **anai-arrebak** — الخوت والخوتات
-- **aiton-amonak** — الجدود
+- **aitona-amonak** — الجدود
 - **seme-alabak** — الولاد والبنات
 
-> إلا بغيتي تقول "جدودي جاو للدار"، كافي تقول **Nire aiton-amonak etxera etorri ziren** — بلا ما تقول "جدي وجدتي".
+> إلا بغيتي تقول "جدودي جاو للدار"، كافي تقول **Nire aitona-amonak etxera etorri ziren** — بلا ما تقول "جدي وجدتي".
 
 ## جمل مفيدة
 

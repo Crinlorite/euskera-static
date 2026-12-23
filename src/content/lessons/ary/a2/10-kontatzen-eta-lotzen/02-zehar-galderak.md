@@ -109,7 +109,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-كيفاش كتلصق **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (إلا سالا بحرف علة، -n؛ الباقي، -en. ودنك غادي تتعود فجوج أيام.)
+كيفاش كتلصق **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (ما كاينش قاعدة فسطر واحد: *da, gara, zara, dira* كيبدلّو *-a* بـ *-en*؛ و*du, dago* واللي كيساليو بحرف ساكن كيزيدو *-en*؛ واللي كيساليو بعلامة الشخص —*duzu, dugu, dute*— و*dauka*، غير *-n*؛ والـ *-t* اللخرانية كتولي *-da-*. ودنك غادي تتعود فجوج أيام.)
 
 ## "Ea" — الكلمة اللي كتصلح لكلشي
 
@@ -149,6 +149,6 @@ exercises:
 
 > *Esan dit etorriko **dela**.* — قال ليا **بلي** غادي يجي. (إخبار → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — سوّلني **واش** غادي نجي. (سؤال → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — سوّلني **واش** غادي يجي. (سؤال → **-n**)
 
 **بلي = -la · واش (si) = (ea) -n.** بهاد الورقة الصغيرة، هاد الدرس ربحتيه.

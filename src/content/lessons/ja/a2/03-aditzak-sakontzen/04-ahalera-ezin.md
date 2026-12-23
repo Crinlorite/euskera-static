@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* は *zaitez* の ahalera 形で、「できる（自動詞）」を意味します。*Etor zaitezke* = 来られますか？'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" は…'
+  prompt: "\"Ezin naiz joan\" は…"
   options:
-  - 行きません
-  - 行くことができません
-  - 行かないでしょう
-  - 行っていません
+    - "行きません"
+    - "行くことができません"
+    - "行かないでしょう"
+    - "行っていません"
   answer: 1
-  explanation: '*Ezin* + 動詞 + 助動詞 = 「できない」という意味です。*Ezin dut joan* = 行くことができません。'
+  explanation: "*Ezin* + 助動詞 + 動詞 = 「できない」という意味です。助動詞はその動詞のものです。*joan* は *naiz* と一緒です → *Ezin naiz joan* = 行くことができません。"
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: これをすることができます = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = 「私はそれをできる（NOR-NORK ahalera）」'
+  prompt: "これをすることができます = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = 「私はそれをできる（NOR-NORK ahalera）」。*ahal dut* も使えます：*Hau egin ahal dut*。"
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: 私は（それを）できる [NOR-NORK]
-  - eu: dezakezu
-    es: 君は（それを）できる
-  - eu: dezake
-    es: 彼/彼女は（それを）できる
-  - eu: dezakegu
-    es: 私たちは（それを）できる
-  - eu: dezakete
-    es: 彼ら/彼女らは（それを）できる
-  - eu: naiteke
-    es: 私はできる（NOR; 行く、来る、いる）
-  - eu: zaitezke
-    es: 君はできる（NOR）
-  - eu: daiteke
-    es: 彼/彼女はできる（NOR）
-  - eu: gaitezke
-    es: 私たちはできる（NOR）
-  - eu: daitezke
-    es: 彼ら/彼女らはできる（NOR）
-  - eu: ezin dut
-    es: 私はできない（NOR-NORK）
-  - eu: ezin naiz
-    es: 私はできない（NOR）
-  - eu: ahal duzu?
-    es: できる？（口語のバリエーション）
+    - { eu: "dezaket", es: "私は（それを）できる [NOR-NORK]" }
+    - { eu: "dezakezu", es: "君は（それを）できる" }
+    - { eu: "dezake", es: "彼/彼女は（それを）できる" }
+    - { eu: "dezakegu", es: "私たちは（それを）できる" }
+    - { eu: "dezakete", es: "彼ら/彼女らは（それを）できる" }
+    - { eu: "naiteke", es: "私はできる（NOR; 行く、来る、いる）" }
+    - { eu: "zaitezke", es: "君はできる（NOR）" }
+    - { eu: "daiteke", es: "彼/彼女はできる（NOR）" }
+    - { eu: "gaitezke", es: "私たちはできる（NOR）" }
+    - { eu: "daitezke", es: "彼ら/彼女らはできる（NOR）" }
+    - { eu: "ezin dut", es: "私はできない（NOR-NORK）" }
+    - { eu: "ezin naiz etorri", es: "来られない（NOR）" }
+    - { eu: "ahal duzu?", es: "できる？（口語のバリエーション）" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: 来られますか？
-  - eu: Egin dezakezu
-    es: あなたならできる
-  - eu: Ezin dut etorri
-    es: 来ることができません
-  - eu: Ezin nintzen joan
-    es: 行くことができませんでした
-  - eu: Ahal duzu lagundu?
-    es: 手伝ってもらえますか？
-  - eu: Ezin daiteke jakin
-    es: 知ることはできません
+    - { eu: "Etor zaitezke", es: "来られますか？" }
+    - { eu: "Egin dezakezu", es: "あなたならできる" }
+    - { eu: "Ezin naiz etorri", es: "来ることができません" }
+    - { eu: "Ezin nintzen joan", es: "行くことができませんでした" }
+    - { eu: "Lagundu ahal duzu?", es: "手伝ってもらえますか？" }
+    - { eu: "Ezin daiteke jakin", es: "知ることはできません" }
 ---
 
 バスク語で「できる」と言うには、2つの選択肢があります。1つは**フォーマル**な形（特別な助動詞を持つahalera）で、もう1つは**口語**的な形（通常の助動詞を持つ*ahal*）です。A2レベルでは、両方を認識できると便利です。
@@ -97,14 +77,14 @@ exercises:
 |---|---|
 | 来られる？ | *Etorri **ahal zara**?* |
 | 入ってもいい？ | *Sartu **ahal naiz**?* |
-| 手伝ってくれる？ | *Lagundu **ahal didazu**?* |
+| それが見える？ | *Ikusi **ahal duzu**?* |
 | あなたと話せる？ | *Hitz egin **ahal dugu** zurekin?* |
 
-> 書き言葉やよりフォーマルな場面では **ahal izan** が現れます：*etorri ahal izango da*、*jakin ahal izan dut*。日常会話では *ahal* + 助動詞で機能します。
+> *Ahal* は形が変わりません。完了と未来には **izan / izango** を足します：*jakin ahal izan dut*（知ることができた）、*etorri ahal izango da*（来られるようになる）。下で見ます。
 
 ## 選択肢2：「真の」ahalera — *dezaket / naiteke*
 
-これは可能法（ahalera）の総合形です。動詞が他動詞か自動詞かによって、2つの系列があります。
+これは可能法そのもので、専用の助動詞を使います。動詞が他動詞か自動詞かによって、2つの系列があります。
 
 ### 他動詞 (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ exercises:
 >
 > *Hori egia izan daiteke.* — それは本当かもしれません。
 
-## 総合形の公式
+## 可能の助動詞を使う公式
 
 | タイプ | 構造 | 例 |
 |---|---|---|
 | 他動詞 | 分詞（典型的な語末なし） + *dezaket* など | *Liburua **irakur dezakezu*** (君はその本を読むことができる) |
-| 自動詞 | 分詞 + *naiteke* など | *Etor **zaitezke**?* (来られますか？) |
+| 自動詞 | 分詞（典型的な語尾なし） + *naiteke* など | *Etor **zaitezke**?* (来られますか？) |
 
-> **スペリングの詳細：** ahaleraでは、いくつかの動詞で分詞が「短縮」されて現れます：*jan → jan*、*egin → egin*、*irakurri → irakur*、*ikusi → ikus*、*etorri → etor*。最後の-iが脱落します。これは典型的なフォーマルな印です。
+> **動詞の語幹：** ahaleraでは、分詞が「短縮」されて現れます（語幹、つまり *aditzoina* です）。語尾 *-i* が落ち（*irakurri → irakur*、*ikusi → ikus*、*etorri → etor*）、*-tu / -du* も落ちます（*ulertu → uler*、*hartu → har*、*saldu → sal*）。*-n* で終わるものは変わりません（*jan → jan*、*egin → egin*）。これは典型的なフォーマルな印です。
 
 ## *Ezin* — できない
 
 ahaleraの否定形には専用の単語 **ezin** があります。
 
-> **ezin + partizipioa + 助動詞**
+> **ezin + 助動詞 + 動詞**
 
 | 日本語 | バスク語 |
 |---|---|
-| 来られない | *Ezin **dut etorri***（NOR-NORK）または *Ezin **naiz etorri***（NOR） |
+| 来られない | *Ezin **naiz etorri*** |
 | 行けない | *Ezin naiz joan* |
 | それはしてはいけない | *Ezin duzu hori egin* |
 | 眠れなかった | *Ezin nuen lo egin* |
 | 知りようがない | *Ezin da jakin* |
 | 待てない | *Ezin dugu itxaron* |
 
-> *Ezin* は主語の後に続き、分詞 + 助動詞を伴います。非常に多用されます。
+> *Ezin* は助動詞の前に来ます（*ez* と同じです）。動詞は後ろに残ります：*ezin naiz joan*。助動詞は主動詞のものです。*joan, etorri* は *naiz*、*egin, ikusi* は *dut* です。非常に多用されます。
 
 ## 過去形：*nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 ## 法助動詞 vs 助動詞：「君はそれをできる」の3つの形
 
 1. **口語：** *Egin ahal duzu.* — 話し言葉で最も自然。
-2. **総合形：** *Egin dezakezu.* — よりフォーマル、または書き言葉。
+2. **可能の助動詞：** *Egin dezakezu.* — よりフォーマル、または書き言葉。
 3. **ezinによる否定：** *Ezin duzu egin.* — 「君はそれをできない」の場合。
 
 3つは共存しています。A2レベルでは、最初の2つを使いこなし、すべてを認識できるようにしましょう。
@@ -192,7 +172,7 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 
 ## 日常的な例
 
-- *Lagundu ahal didazu, mesedez?* — 手伝ってもらえますか？
+- *Lagunduko didazu, mesedez?* — 手伝ってくれますか？（頼みごとには未来形を使い、*ahal* は使いません）
 - *Bihar ezin naiz etorri.* — 明日は来られません。
 - *Hau uler dezaket.* — これは理解できます。
 - *Ezin duzu hori egin.* — 君はそれをすることはできません。
@@ -207,4 +187,4 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **学習上の注意：** A2レベルでは、「できない」を表す *ezin dut/naiz* と、質問する際の *ahal duzu?* をうまく使いこなすことが最も役立ちます。総合形（*dezaket, naiteke*）は、読解を通じて徐々に身につけていくでしょう。B1のユニットでさらに詳しく学びます。
+> **学習上の注意：** A2レベルでは、「できない」を表す *ezin dut* / *ezin naiz etorri* と、質問する際の *ahal duzu?* をうまく使いこなすことが最も役立ちます。ahalera の形（*dezaket, naiteke*）は、読解を通じて徐々に身につけていくでしょう。B1のユニットでさらに詳しく学びます。

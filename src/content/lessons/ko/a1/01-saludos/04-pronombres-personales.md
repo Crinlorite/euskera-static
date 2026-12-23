@@ -46,14 +46,14 @@ exercises:
   explanation: 너희 = zuek, 동사 형태는 "zarete"입니다.
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: '''나는 학생이 아니다''는 어떻게 말하나요?'
+  prompt: "'나는 학생이 아니다'는 어떻게 말하나요?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 바스크어에서 부정문은 주어 + ez + 동사 + 보어 순서입니다.
+  explanation: "바스크어에서 부정문은 주어 + ez + 동사 + 보어 순서입니다."
 ---
 
 표준 바스크어(*euskara batua*)에는 7개의 인칭 대명사가 있습니다:

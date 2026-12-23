@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Aby przedstawić starszą sąsiadkę, która mieszka sama, jaka kolejność jest najbardziej naturalna?
+  prompt: "Aby przedstawić starszą sąsiadkę, która mieszka sama, jaka kolejność jest najbardziej naturalna?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Najpierw przedstawiasz (Hau X da), potem dodajesz informacje (Bera Y da), a na końcu opowiadasz, co robi (Bera Z egiten du).
+  explanation: "Najpierw przedstawiasz (Hau X da), potem dodajesz informacje (Bera Y da), a na końcu opowiadasz, co robi (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" oznacza…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = 75-letni emeryt. Struktura: "X-eko Y" wskazuje na wiek/cechę + rzeczownik.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Moi sąsiedzi są sympatyczni = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" lub "jatorrak" to dwa najczęściej używane przymiotniki oznaczające „sympatyczni/mili” w liczbie mnogiej.'
+  prompt: "Moi sąsiedzi są sympatyczni = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" lub \"jatorrak\" to dwa najczęściej używane przymiotniki oznaczające „sympatyczni/mili” w liczbie mnogiej. Pasuje też \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

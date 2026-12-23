@@ -106,7 +106,7 @@ Aceasta este **regula fundamentală** a limbii basce și principala dificultate 
 | Intranzitiv (NOR) | NU | *izan* (naiz/zara/da…) | *joan naiz* (am mers) |
 | Tranzitiv (NOR-NORK) | DA | *ukan* (dut/duzu/du…) | *jan dut* (am mâncat ceva) |
 
-> **Sfat practic:** dacă în română poți întreba „ce?” după verb (ce am mâncat? ce am văzut?), este tranzitiv și se folosește cu *dut*. Dacă nu se poate („ce am mers?” nu funcționează), este intranzitiv și se folosește cu *naiz*.
+> **Sfat practic:** dacă în română poți întreba „ce?” după verb (ce am mâncat? ce am văzut?), este tranzitiv și se folosește cu *dut*. Dacă nu se poate („ce am mers?” nu funcționează), este intranzitiv și se folosește cu *naiz*. Atenție: verbele formate cu *egin* (*lan egin*, *lo egin*, *hitz egin*) merg cu *dut* chiar dacă în română nu admit „ce?”: *lan egin dut*, *lo egin dut*.
 
 ## Verbe intranzitive de bază
 

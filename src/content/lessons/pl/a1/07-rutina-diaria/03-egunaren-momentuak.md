@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = ranek; z miejscownikiem "-ean": "rano".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Chcesz powiedzieć „o ósmej rano”. Jak to powiesz?
+  prompt: "Chcesz powiedzieć „ósma rano”. Jak to powiesz?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'Aby określić, czy chodzi o rano/po południu, stawia się porę dnia z przyrostkiem "-(e)ko" przed godziną: *goizeko zortziak* (ósma rano).'
+  explanation: "Aby określić, czy chodzi o rano/po południu, stawia się porę dnia z przyrostkiem \"-(e)ko\" przed godziną: *goizeko zortziak* (ósma rano)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Po południu = ___ (uzupełnij całe słowo).

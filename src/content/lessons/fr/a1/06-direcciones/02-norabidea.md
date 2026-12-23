@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (tourne à gauche) + lieu avec "-an" : "semaforoan" (au feu).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" signifie…'
+  prompt: "\"Zeharkatu\" signifie…"
   options:
-  - aller tout droit
-  - traverser
-  - tourner
-  - monter
+    - "aller tout droit"
+    - "traverser"
+    - "tourner"
+    - "monter"
   answer: 1
-  explanation: Vient de "zehar" (à travers). "Zeharkatu kalea / zebrabidea" = traverser la rue / le passage piéton.
+  explanation: "Vient de \"zehar\" (à travers). \"Zeharkatu kalea / zebra-bidea\" = traverser la rue / le passage piéton."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Continue tout droit = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: gauche
-  - eu: eskuina
-    es: droite
-  - eu: aurrera
-    es: vers l'avant
-  - eu: atzera
-    es: vers l'arrière
-  - eu: jo ezkerrera
-    es: tourne à gauche
-  - eu: jo eskuinera
-    es: tourne à droite
-  - eu: segi aurrera
-    es: continue tout droit
-  - eu: jarraitu zuzen
-    es: continue tout droit
-  - eu: zeharkatu
-    es: traverser
-  - eu: zebrabidea
-    es: passage piéton
-  - eu: semaforoa
-    es: feu de signalisation
-  - eu: bidegurutzea
-    es: carrefour
-  - eu: errepidea
-    es: route
-  - eu: kalea
-    es: rue
-  - eu: aldapa
-    es: côte
-  - eu: eskailerak
-    es: escaliers
-  - eu: igo
-    es: monter
-  - eu: jaitsi
-    es: descendre
-  - eu: gertu
-    es: près
-  - eu: urrun
-    es: loin
+    - { eu: "ezkerra", es: "gauche" }
+    - { eu: "eskuina", es: "droite" }
+    - { eu: "aurrera", es: "vers l'avant" }
+    - { eu: "atzera", es: "vers l'arrière" }
+    - { eu: "jo ezkerrera", es: "tourne à gauche" }
+    - { eu: "jo eskuinera", es: "tourne à droite" }
+    - { eu: "segi aurrera", es: "continue tout droit" }
+    - { eu: "jarraitu zuzen", es: "continue tout droit" }
+    - { eu: "zeharkatu", es: "traverser" }
+    - { eu: "zebra-bidea", es: "passage piéton" }
+    - { eu: "semaforoa", es: "feu de signalisation" }
+    - { eu: "bidegurutzea", es: "carrefour" }
+    - { eu: "errepidea", es: "route" }
+    - { eu: "kalea", es: "rue" }
+    - { eu: "aldapa", es: "côte" }
+    - { eu: "eskailerak", es: "escaliers" }
+    - { eu: "igo", es: "monter" }
+    - { eu: "jaitsi", es: "descendre" }
+    - { eu: "gertu", es: "près" }
+    - { eu: "urrun", es: "loin" }
 ---
 
 Quand quelqu'un te demande comment arriver à un endroit — ou quand tu te perds et que tu poses la question — tu as besoin d'une poignée de verbes à l'impératif et d'adverbes de direction. Dans cette leçon, nous rassemblons l'essentiel.
@@ -153,8 +133,8 @@ En basque, l'impératif affirmatif des verbes de mouvement est très direct :
 |---|---|
 | *semaforoa* | feu de signalisation |
 | *bidegurutzea* | carrefour, intersection |
-| *zebrabidea* | passage piéton |
-| *biribilgunea* / *errotonda* | rond-point |
+| *zebra-bidea* | passage piéton |
+| *biribilgunea* | rond-point |
 | *aldapa* | côte, pente |
 | *eskailerak* | escaliers |
 | *zubia* | pont |
@@ -165,7 +145,7 @@ En basque, l'impératif affirmatif des verbes de mouvement est très direct :
 
 - **Jo ezkerrera bidegurutzean.** — Tourne à gauche au carrefour.
 - **Segi aurrera semaforora arte.** — Continue tout droit jusqu'au feu.
-- **Zeharkatu zebrabidea.** — Traverse le passage piéton.
+- **Zeharkatu zebra-bidea.** — Traverse le passage piéton.
 - **Igo eskailerak eta sartu eraikinean.** — Monte les escaliers et entre dans le bâtiment.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Descends la côte, et ensuite tourne à droite.
 - **Egin atzera; gehiegi joan zara.** — Reviens en arrière ; tu es allé trop loin.
@@ -180,4 +160,4 @@ En basque, l'impératif affirmatif des verbes de mouvement est très direct :
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Oui, très près. Cinq minutes à pied.
 
-> **Astuce :** beaucoup d'indications suivent un schéma fixe : impératif (*jo*, *segi*, *zeharkatu*) + lieu avec suffixe (*ezkerrera*, *semaforora*, *zebrabidea*). Si tu mémorises ce schéma, tu peux enchaîner de longues instructions en combinant les éléments.
+> **Astuce :** beaucoup d'indications suivent un schéma fixe : impératif (*jo*, *segi*, *zeharkatu*) + lieu avec suffixe (*ezkerrera*, *semaforora*, *zebra-bidea*). Si tu mémorises ce schéma, tu peux enchaîner de longues instructions en combinant les éléments.

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "as... as" in comparisons of equality. *Zu bezain altua* = as tall as you.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: How do you say "the best"?
+  prompt: "How do you say \"the best\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (or *hoberena*) = "the best". The superlative of *ona* is irregular but very common.'
+  explanation: "*Onena* (or *hoberena*) = \"the best\". *Onena* is regular (*on* + *-ena*); *hoberena* is built on *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: It's the most beautiful film = Filmik ___ da.
@@ -133,7 +133,7 @@ Another form of equality, this time of **mode** or **manner**:
 > Compare:
 >
 > - *Zu **bezain** altua* — as tall as you (quality)
-> - *Zu **bezala** hitz egiten du* — speaks like you (manner)
+> - *Zuk **bezala** hitz egiten du* — speaks like you (manner)
 > - *Zuk **adina** ikasten du* — studies as much as you (quantity)
 
 ## Superlative: *-en + a*
@@ -168,7 +168,7 @@ When you indicate **within which group**, you use the locative or genitive case:
 
 > *Klaseko ikasle **azkarrena** da.* — He/She is the fastest student in the class.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — The highest mountain in Euskal Herria is Hiru Errege Mahaia (the Table of the Three Kings).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — The highest mountain in Euskal Herria is Hiru Erregeen Mahaia (the Table of the Three Kings).
 
 ## *Gehien / gutxien* — the one who... the most / the one who... the least
 
@@ -184,7 +184,7 @@ Superlative equivalents for quantity or frequency:
 
 Typical phrases:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (the Table of the Three Kings) is the highest mountain in Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (the Table of the Three Kings) is the highest mountain in Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika is the biggest event in favor of the Basque language.
 - *San Fermin festa famatuena da.* — San Fermín is the most famous festival.
 
@@ -192,9 +192,9 @@ Typical phrases:
 
 | Form | Example |
 |---|---|
-| Comparative (more X than…) | *X baino Y-**agoa*** |
-| Equality (as X as…) | *Y bezain X* |
-| Equality of quantity (as much as) | *Yk adina X* |
+| Comparative (more X than Y) | *Y baino X-**agoa*** |
+| Equality (as X as Y) | *Y bezain X* |
+| Equality of quantity (as much X as Y) | *Yk adina X* |
 | Superlative (the most X) | *X-**ena*** |
 | Superlative in a group | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Typical phrases:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Cultural note:** in typical debates in *Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* is a classic topic of friendly discussion. The reality: each area defends its own, and they are all delicious.
+> **Cultural note:** in typical debates in *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* is a classic topic of friendly discussion. The reality: each area defends its own, and they are all delicious.

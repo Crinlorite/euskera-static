@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: الملابس
-  - eu: oinetakoak
-    es: الأحذية
-  - eu: osagarriak
-    es: الإكسسوارات
-  - eu: gerrikoa
-    es: الحزام
-  - eu: eskularruak
-    es: القفازات
-  - eu: lepokoa
-    es: القلادة / الوشاح
-  - eu: bufanda
-    es: الوشاح
-  - eu: txapela
-    es: قبعة البيريه
-  - eu: kapela
-    es: القبعة
-  - eu: neurria
-    es: المقاس / القياس
-  - eu: probatu
-    es: أن يجرّب / يقيس (ملابس)
-  - eu: aldagela
-    es: غرفة القياس
-  - eu: etxebizitza
-    es: السكن
-  - eu: pisua
-    es: الشقة
-  - eu: alokairuan
-    es: للإيجار
-  - eu: salgai
-    es: للبيع
-  - eu: jabea
-    es: المالك
-  - eu: maizterra
-    es: المستأجر
-  - eu: auzoa
-    es: الحي
-  - eu: lorategia
-    es: الحديقة
-  - eu: terraza
-    es: الشرفة (التراس)
-  - eu: garajea
-    es: المرآب
+    - { eu: "jantziak", es: "الملابس" }
+    - { eu: "oinetakoak", es: "الأحذية" }
+    - { eu: "osagarriak", es: "الإكسسوارات" }
+    - { eu: "gerrikoa", es: "الحزام" }
+    - { eu: "eskularruak", es: "القفازات" }
+    - { eu: "lepokoa", es: "القلادة / الوشاح" }
+    - { eu: "bufanda", es: "الوشاح" }
+    - { eu: "txapela", es: "قبعة البيريه" }
+    - { eu: "kapela", es: "القبعة" }
+    - { eu: "neurria", es: "المقاس / القياس" }
+    - { eu: "probatu", es: "أن يجرّب / يقيس (ملابس)" }
+    - { eu: "probagela", es: "غرفة القياس" }
+    - { eu: "etxebizitza", es: "السكن" }
+    - { eu: "pisua", es: "الشقة" }
+    - { eu: "alokairuan", es: "للإيجار" }
+    - { eu: "salgai", es: "للبيع" }
+    - { eu: "jabea", es: "المالك" }
+    - { eu: "maizterra", es: "المستأجر" }
+    - { eu: "auzoa", es: "الحي" }
+    - { eu: "lorategia", es: "الحديقة" }
+    - { eu: "terraza", es: "الشرفة (التراس)" }
+    - { eu: "garajea", es: "المرآب" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ exercises:
 | هل لديك مقاس أكبر؟ | *Neurri **handiagorik** baduzu?* |
 | مقاس أصغر، من فضلك | *Neurri txikiago bat, mesedez* |
 | هل يمكنني تجربته؟ | *Proba dezaket?* |
-| غرفة القياس | *Aldagela* |
+| غرفة القياس | *Probagela* |
 | كم سعره؟ | *Zenbat balio du?* |
 | إنه في التخفيضات | *Beherapenetan dago* |
 | سآخذه | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ exercises:
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

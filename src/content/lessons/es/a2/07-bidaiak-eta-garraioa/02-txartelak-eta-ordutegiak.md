@@ -30,7 +30,7 @@ exercises:
   - id: ex-a2-bi2-fb1
     type: fill-in-blank
     prompt: '¿A qué hora sale el próximo tren? = zer ordutan ___ da hurrengo trena?'
-    answers: [ateratzen]
+    answers: [ateratzen, irteten, abiatzen]
     explanation: '*Atera* (salir) en presente habitual: zer ordutan **ateratzen** da? Para la llegada: *iristen da*.'
   - id: ex-a2-bi2-fb2
     type: fill-in-blank
@@ -100,7 +100,7 @@ Segunda parada: **comprar el billete y no perder el tren**. Aquí reciclas dos a
 | Castellano | Euskera |
 |---|---|
 | Va con retraso | *berandu dabil* |
-| Llega a tiempo | *garaiz iritsi da* |
+| Ha llegado a tiempo | *garaiz iritsi da* |
 | Se ha cancelado | *bertan behera geratu da* |
 | Hay huelga | *greba dago* |
 

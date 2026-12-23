@@ -27,14 +27,14 @@ exercises:
     es: изнасям боклука
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Как казваш "мия чиниите"?
+  prompt: "Как казваш \"мия чиниите\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (буквално "чистя съдовете") = мия чиниите. Казва се и "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (буквално \"чистя съдовете\") = мия чиниите. Казва се и \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" е...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: домакинската работа
-  - eu: garbitu
-    es: чистя
-  - eu: prestatu
-    es: приготвям
-  - eu: jaso
-    es: прибирам
-  - eu: lisatu
-    es: гладя
-  - eu: ohea jantzi
-    es: оправям леглото
-  - eu: ontziak garbitu
-    es: мия чиниите
-  - eu: harrikoa egin
-    es: мия съдове (израз)
-  - eu: arropa lisatu
-    es: гладя дрехите
-  - eu: arropa zabaldu
-    es: простирам прането
-  - eu: zaborra atera
-    es: изнасям боклука
-  - eu: erosketak egin
-    es: пазарувам
-  - eu: xurgagailua pasa
-    es: минавам с прахосмукачката
-  - eu: bazkaria prestatu
-    es: приготвям обяда
-  - eu: txakurra paseatu
-    es: разхождам кучето
-  - eu: Nork egiten du?
-    es: Кой го прави?
-  - eu: egunero
-    es: всеки ден
-  - eu: astean behin
-    es: веднъж седмично
+    - { eu: "etxeko lanak", es: "домакинската работа" }
+    - { eu: "garbitu", es: "чистя" }
+    - { eu: "prestatu", es: "приготвям" }
+    - { eu: "jaso", es: "прибирам" }
+    - { eu: "lisatu", es: "гладя" }
+    - { eu: "ohea jantzi", es: "оправям леглото" }
+    - { eu: "ontziak garbitu", es: "мия чиниите" }
+    - { eu: "harrikoa egin", es: "мия съдове (израз)" }
+    - { eu: "arropa lisatu", es: "гладя дрехите" }
+    - { eu: "arropa zabaldu", es: "простирам прането" }
+    - { eu: "zaborra atera", es: "изнасям боклука" }
+    - { eu: "erosketak egin", es: "пазарувам" }
+    - { eu: "xurgagailua pasatu", es: "минавам с прахосмукачката" }
+    - { eu: "bazkaria prestatu", es: "приготвям обяда" }
+    - { eu: "txakurra paseatu", es: "разхождам кучето" }
+    - { eu: "Nork egiten du?", es: "Кой го прави?" }
+    - { eu: "egunero", es: "всеки ден" }
+    - { eu: "astean behin", es: "веднъж седмично" }
 ---
 
 В този урок ще научиш основните глаголи, за да говориш за **etxeko lanak** (домакинската работа). На баски глаголите обикновено се дават във формата на **причастие** (`-tu`, `-i`, `-n`), която е "речниковата" форма: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | Оправям леглото | *ohea jantzi* |
 | Мия чиниите | *ontziak garbitu* / *harrikoa egin* |
-| Минавам с прахосмукачката | *xurgagailua pasa* |
+| Минавам с прахосмукачката | *xurgagailua pasatu* |
 | Простирам прането | *arropa zabaldu* |
 | Гладя дрехите | *arropa lisatu* |
 | Чистя банята | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## От речниковата форма към обичайното сегашно време
 
-Когато едно действие се повтаря редовно (всеки ден, всяка седмица…), глаголът преминава във формата с `-tzen` + спомагателния глагол **dut/duzu/du…** (който вече познаваш от *ukan*):
+Когато едно действие се повтаря редовно (всеки ден, всяка седмица…), глаголът преминава във формата с `-tzen` или `-ten` (тази, която видя в раздел 7) + спомагателния глагол **dut/duzu/du…** (който вече познаваш от *ukan*):
 
 | Лице | Пример | Български |
 |---|---|---|
@@ -134,7 +116,7 @@ exercises:
 | Berak | *Aitak bazkaria **prestatzen du**.* | Баща ми приготвя обяда. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Ние пазаруваме. |
 
-> В този урок не е нужно да владееш спрежението. Запомни модела **`-tzen` + dut/du**, за да говориш за ежедневието си.
+> В този урок не е нужно да владееш спрежението. Запомни модела **`-t(z)en` + dut/du**, за да говориш за ежедневието си.
 
 ## Честота
 

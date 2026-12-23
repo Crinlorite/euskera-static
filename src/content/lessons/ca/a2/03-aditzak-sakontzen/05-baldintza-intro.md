@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" vol dir…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": aquí \"banaiz\" vol dir…"
   options:
-  - Estic
-  - Soc
-  - Si soc
-  - No soc
+    - "Estic"
+    - "Soc"
+    - "Si soc"
+    - "No soc"
   answer: 2
-  explanation: '*Ba-* prefixat al verb en el context adequat introdueix una condició: *banaiz* = "si soc / si estic". L''altre ús de *ba-* (afirmatiu intensiu "sí que soc") apareix en altres contextos.'
+  explanation: "*Ba-* prefixat al verb en el context adequat introdueix una condició: *banaiz* = \"si soc / si estic\". L'altre ús de *ba-* (afirmatiu intensiu \"sí que soc\") apareix en altres contextos."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" vol dir…'

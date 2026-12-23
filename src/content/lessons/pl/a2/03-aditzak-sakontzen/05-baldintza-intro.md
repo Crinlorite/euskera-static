@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" znaczy...'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\" tutaj \"banaiz\" znaczy..."
   options:
-  - Jestem (gdzieś / w jakimś stanie)
-  - Jestem
-  - Jeśli jestem
-  - Nie jestem
+    - "Jestem (gdzieś / w jakimś stanie)"
+    - "Jestem"
+    - "Jeśli jestem"
+    - "Nie jestem"
   answer: 2
-  explanation: 'Prefiks *ba-* dodany do czasownika we właściwym kontekście wprowadza warunek: *banaiz* = „jeśli jestem”. Inne użycie *ba-* (jako wzmocnienie twierdzenia „tak, jestem”) pojawia się w innych kontekstach.'
+  explanation: "Prefiks *ba-* dodany do czasownika we właściwym kontekście wprowadza warunek: *banaiz* = „jeśli jestem”. Inne użycie *ba-* (jako wzmocnienie twierdzenia „tak, jestem”) pojawia się w innych kontekstach."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" znaczy...'

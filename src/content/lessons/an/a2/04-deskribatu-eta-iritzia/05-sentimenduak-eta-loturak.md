@@ -127,7 +127,7 @@ Beluns sentimientos fundos van con *izan*:
 
 > *Beldur naiz autoz joateko.* — Tiengo medrana d'ir en auto.
 
-## Sentimientos con *NOR-NORI*: *lotsa ematen dit*
+## Sentimientos con *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Una formula muito basca: o sentimiento "te da":
 
@@ -239,7 +239,7 @@ Istas son construccions que amaneixen en qualsequier examen A2:
 
 Quan te demanden opinar en A2, sigue ista plantilla:
 
-> **1. Nire ustez** + tema + **-(e)la**.
+> **1. Nire ustez**, + opinión (frase normal). U bien: **Uste dut** + opinión + **-(e)la**.
 >
 > **2. Alde batetik**, + razón1 + **-lako**.
 >

@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: cu trenul
-  - eu: autobusez
-    es: cu autobuzul
-  - eu: hegazkinez
-    es: cu avionul
-  - eu: kotxez
-    es: cu mașina
-  - eu: oinez
-    es: pe jos
-  - eu: bizikletaz
-    es: cu bicicleta
+    - { eu: "trenez", es: "cu trenul" }
+    - { eu: "autobusez", es: "cu autobuzul" }
+    - { eu: "hegazkinez", es: "cu avionul" }
+    - { eu: "autoz", es: "cu mașina" }
+    - { eu: "oinez", es: "pe jos" }
+    - { eu: "bizikletaz", es: "cu bicicleta" }
 ---
 
 Începe unitatea despre călătorii. Prima oprire: **mijloacele de transport** și verbele pentru a le folosi. Cu instrumentalul *-z* pe care îl cunoști deja de la A1, a spune „cu trenul” sau „cu bicicleta” este un sufix.
@@ -100,7 +94,7 @@ exercises:
 | Autobuzul | *autobusa* | *autobusez* |
 | Avionul | *hegazkina* | *hegazkinez* |
 | Vaporul / Barca | *itsasontzia* | *itsasontziz* |
-| Mașina | *kotxea / autoa* | *kotxez / autoz* |
+| Mașina | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Bicicleta | *bizikleta* | *bizikletaz* |
 | Pe jos | — | *oinez* |
 

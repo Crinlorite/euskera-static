@@ -46,14 +46,14 @@ exercises:
   explanation: نتوما = zuek؛ الشكل ديال الفعل هو "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: كيفاش تقول "أنا ماشي طالب"؟
+  prompt: "كيفاش تقول \"أنا ماشي طالب\"؟"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'فالباسكية النفي كيجي هكا: الفاعل + ez + الفعل + الصفة/الاسم.'
+  explanation: "فالباسكية النفي كيجي هكا: الفاعل + ez + الفعل + الصفة/الاسم."
 ---
 
 فالباسكية الموحدة (*euskara batua*) كاينين سبعة ديال الضمائر الشخصية:

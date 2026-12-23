@@ -102,7 +102,7 @@ exercises:
 | 不要害怕 | *Ez izan beldurrik* |
 | 不要跑 | *Ez korrika egin* |
 
-> 分格词缀 *-rik* 经常出现：*ez edan alkohol**ik***, *ez izan beldur**rik***。它的作用类似于中文的“一点酒都不要喝”。你在A1级别中已经接触过它，在A2级别中最好能认出它。
+> 部分格（辅音后 *-ik*，元音后 *-rik*）经常出现：*ez edan alkohol**ik***，*ez izan beldurr**ik***。它的作用类似于中文的“一点酒都不要喝”。你在A1级别中已经接触过它，在A2级别中最好能认出它。
 
 ## 强调否定命令式：*ez ezazu*
 

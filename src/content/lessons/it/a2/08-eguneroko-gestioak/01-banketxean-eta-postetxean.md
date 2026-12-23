@@ -122,14 +122,14 @@ Nuova unità: **la vita pratica**. Nessuno viaggia tutti i giorni, ma tutti fini
 | Il pacco | *paketea* |
 | Il francobollo | *zigilua* |
 | Inviare / ricevere | *bidali / jaso* |
-| Raccomandata | *ziurtagiriarekin* |
+| Raccomandata | *ziurtatua* |
 | La cassetta delle lettere | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Voglio spedire questo pacco a Pamplona. Quanto costa?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — — Normale o raccomandata?
+> *— **Arrunta ala ziurtatua**?* — — Normale o raccomandata?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — — Perfetto. Firmi qui, per favore.
 

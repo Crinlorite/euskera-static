@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: “在医院工作”怎么说？
+  prompt: "“在医院工作”怎么说？"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: “Ospitalean” = 在医院（位格 -ean），“lan egiten du” = 工作（第三人称）。
+  explanation: "“Ospitalean” = 在医院（ospitale + 位格 -an），“lan egiten du” = 工作（第三人称）。"
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: 住在潘普洛纳 = Iruñean ___ da。
@@ -30,14 +30,14 @@ exercises:
   explanation: “Bizi da” = 住（字面意思：“正在生活”）。第一人称是“bizi naiz”。
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: “Bera euskaltegian lan egiten du” —— 哪种职业最合适？
+  prompt: "“Berak euskaltegian lan egiten du” —— 哪种职业最合适？"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: 如果某人在 euskaltegi（巴斯克语学校）工作，最有可能是教师（irakaslea）。
+  explanation: "如果某人在 euskaltegi（巴斯克语学校）工作，最有可能是教师（irakaslea）。"
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: 他/她40岁 = Berrogei urte ___。
@@ -110,7 +110,7 @@ exercises:
 
 | 地点 | 句子 |
 |---|---|
-| ospitala (医院) | *ospitale**an** lan egiten du* |
+| ospitalea (医院) | *ospitale**an** lan egiten du* |
 | eskola (学校) | *eskola**n** lan egiten du* |
 | taberna (酒吧) | *taberna**n** lan egiten du* |
 | bulegoa (办公室) | *bulego**an** lan egiten du* |

@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "amul X". Partitif -rik dees na ko jëfandikoo ak tur yu ñu xamul ñaata, ci negasooŋ.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Waaw, am na = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" bu ñu boole: tontu bu waaw bu ñuy faral ci "ba al dago…?".'
+  prompt: "Waaw, am na = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" bu ñu boole: tontu bu waaw bu ñuy faral ci \"ba al dago…?\". \"badaude\" (su ñu baree) ak \"bada\" itam mën nañu."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negasooŋ: Fii amul bitiku mburu = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Wuute bu am solo ci diggante "dago" ak "badago":'
+  prompt: "Wuute bu am solo ci diggante \"dago\" ak \"badago\":"
   options:
-  - dago = mu ngi nekk; badago = ndax mu ngi nekk? walla waaw, mu ngi nekk
-  - amul wuute
-  - dago prezan la, badago pase la
-  - badago plireer rekk la
+    - "dago = mu ngi nekk; badago = ndax mu ngi nekk? walla waaw, mu ngi nekk"
+    - "amul wuute"
+    - "dago prezan la, badago pase la"
+    - "badago plireer rekk la"
   answer: 0
-  explanation: '"Dago" mooy anam bu nekk "mu ngi". "Bada(go)" yokk na xalaatu am; dañu koy faral ci laaj (Ba al dago?) ak tontu yu waaw (Bai, badago).'
+  explanation: "\"Dago\" mooy anam bu nekk \"mu ngi\". \"Ba-\" ab \"waaw\" la bu takk ci jëf bi; moo tax mu feeñ ci laaj yu waaw walla déedéet (Ba al dago?) ak ci tontu yu waaw (Bai, badago), yu ñuy faral bu ñuy wax ndax am na dara."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Fan la bar bi nekk?
 ---
 
-Euskera séddale na bu leer ñaari xalaat yii: **am** ("ndax am na farmasi ci gox gi?") ak **nekk ci barab** ("farmasi bi nekk na ci mbedd Mayor"). War nañu koo denc bu gëna gaawe.
+Euskera jëfandikoo na benn jëf, *egon*, ci ñaari xalaat yii: **am** ("ndax am na farmasi ci gox gi?") ak **nekk ci barab** ("farmasi bi nekk na ci mbedd Mayor"), waaye séddale na leen bu leer ci melu kàddu gi. War nañu koo denc bu gëna gaawe.
 
 ## Am ak nekk
 
 | Xalaat | Melokaan ci euskera | Misaal |
 |---|---|---|
-| **Am** ("am na") | **bada(go)** + tur (nom) ci partitif (partitif) | *Auzoan **badago** tabernarik?* — Ndax am na benn bar ci gox gi? |
+| **Am** ("am na") | **bada(go)** + tur (nom) (ci partitif bu ñuy laaj; ak *bat* walla lim bu ñuy dëggal) | *Auzoan **badago** tabernarik?* — Ndax am na benn bar ci gox gi? |
 | **Nekk** (ci barab) | tur bu leer + barab + **dago** | *Taberna kalean **dago***. — Bar bi nekk na ci mbedd mi. |
 
 Bu ngay laaj ndax lenn **am** (du fan la nekk, waaye ndax am na), jëfandikool melokaan ak **bada(go)**.
@@ -166,4 +165,4 @@ Bu ñu waxee ne am na, liy doon mooy laaj **fan la nekk**, te fa ngay soppi jëm
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Ndimbal:** ngir *am* xalaatal "**ba**" (= "am na") + dago/daude. Ngir *nekk* xalaatal *dago*/*daude* yu njëkk rekk. Te `-rik` dafay feeñ bu ñu wax walla laaj lu ñu xamul ñaata.
+> **Ndimbal:** ngir *am* xalaatal "**ba**" (benn "waaw" bu takk ci jëf bi: *badago* = "waaw, am na") + dago/daude. Ngir *nekk* xalaatal *dago*/*daude* yu njëkk rekk. Te `-rik` dafay feeñ bu ñuy laaj ak bu ñuy bañ, saa su ne jëf bi ci siŋgileer (*Ba al dago tabernarik?*, *Ez dago tabernarik*); bu ñuy dëggal dees na jëfandikoo *bat* walla lim (*taberna bat badago*).

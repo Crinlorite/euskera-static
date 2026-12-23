@@ -36,47 +36,31 @@ exercises:
   explanation: 'مع النفي + المفعول به غير المحدد، تُستخدم اللاحقة التجزئة *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"كم الحساب الإجمالي؟" = Zenbat da ___؟'
-  answers:
-  - dena
-  explanation: '*Dena* تعني "الكل" أو "الإجمالي".'
+  prompt: "\"كم الحساب الإجمالي؟\" = Zenbat da ___؟"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* تعني \"الكل\" أو \"الإجمالي\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'للسؤال عما إذا كان لديهم منتج ما: "هل لديكم حليب؟" = Esne___ ba(d)aukazue؟'
-  answers:
-  - rik
-  explanation: سؤال عن وجود شيء ما مع مفعول به غير محدد = اللاحقة التجزئة **-rik** (esne**rik**).
+  prompt: "للسؤال عما إذا كان لديهم منتج ما: \"هل لديكم حليب؟\" = Esne___ badaukazue؟"
+  answers: ["rik"]
+  explanation: "سؤال عن وجود شيء ما مع مفعول به غير محدد = اللاحقة التجزئة **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: قائمة التسوق
-  - eu: Zer behar dugu?
-    es: ماذا نحتاج؟
-  - eu: Ez dago ogirik
-    es: لا يوجد خبز
-  - eu: Esnerik ba(d)aukazue?
-    es: هل لديكم حليب؟
-  - eu: Bai, badago
-    es: نعم، يوجد
-  - eu: Ez, ez dago
-    es: لا، لا يوجد
-  - eu: Erosketak egitera noa
-    es: سأذهب للتسوق
-  - eu: barazkiak
-    es: خضروات
-  - eu: frutak
-    es: فواكه
-  - eu: haragia
-    es: لحم
-  - eu: arraina
-    es: سمك
-  - eu: esnea
-    es: حليب
-  - eu: ogia
-    es: خبز
-  - eu: arrautzak
-    es: بيض
+    - { eu: "erosketa-zerrenda", es: "قائمة التسوق" }
+    - { eu: "Zer behar dugu?", es: "ماذا نحتاج؟" }
+    - { eu: "Ez dago ogirik", es: "لا يوجد خبز" }
+    - { eu: "Esnerik badaukazue?", es: "هل لديكم حليب؟" }
+    - { eu: "Bai, badago", es: "نعم، يوجد" }
+    - { eu: "Ez, ez dago", es: "لا، لا يوجد" }
+    - { eu: "Erosketak egitera noa", es: "سأذهب للتسوق" }
+    - { eu: "barazkiak", es: "خضروات" }
+    - { eu: "frutak", es: "فواكه" }
+    - { eu: "haragia", es: "لحم" }
+    - { eu: "arraina", es: "سمك" }
+    - { eu: "esnea", es: "حليب" }
+    - { eu: "ogia", es: "خبز" }
+    - { eu: "arrautzak", es: "بيض" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ exercises:
 
 - *Ogi**rik** baduzu?* — هل لديك خبز؟
 - *Sagar**rik** ba al duzue?* — هل لديكم تفاح؟
-- *Esne**rik** behar dugu.* — نحتاج حليبًا.
+- *Esne**rik** behar al dugu?* — هل نحتاج حليبًا؟
 
 وللقول إنه لا يوجد:
 
 - *Ez dago ogi**rik**.* — لا يوجد خبز.
 - *Ez daukat sagar**rik**.* — ليس لدي تفاح.
 
-> تُستخدم اللاحقة التجزئة `-rik` دائمًا مع الكميات غير المحددة وفي النفي. يأتي شكل المنتج بدون أداة التعريف (*ogi**rik***، وليس *ogiarik*).
+> تُستخدم اللاحقة التجزئة `-rik` مع الأشياء غير المحددة في الأسئلة وفي النفي؛ وعند الإثبات نعود إلى أداة التعريف (*Esnea behar dugu* — "نحتاج الحليب"). يأتي شكل المنتج بدون أداة التعريف (*ogi**rik***، وليس *ogiarik*).
 
 ## توزيع المشتريات على المتاجر
 

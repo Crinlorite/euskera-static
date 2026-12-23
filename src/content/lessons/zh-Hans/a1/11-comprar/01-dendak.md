@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* 来自 *arrain* (鱼)。后缀 *-ra* 表示目的地：“我去鱼店”。'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: 肉店 = ___ （完整单词，带单数冠词）。
-  answers:
-  - harategia
-  - Harategia
-  explanation: 来自 *haragi* (肉) + *-tegi* (地方，*-degi* 的变体) + *-a* (冠词)。
+  prompt: "肉店 = ___ （完整单词，带单数冠词）。"
+  answers: ["harategia", "Harategia"]
+  explanation: "来自 *haragi* (肉) + *-tegi* (地方；在有些词里，*n* 或 *l* 之后是 *-degi*) + *-a* (冠词)。"
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ exercises:
 | *hipermerkatua* | 大型超市 | 大型卖场 |
 | *azoka* / *plaza* | 市场 / 广场 | 多个摊位 |
 
-## 隐藏的线索：*-degi*
+## 隐藏的线索：*-tegi* / *-degi*
 
-许多商店的名称以 **-degi** 结尾，这是一个古老的后缀，意思是“有……的地方”：
+许多商店的名称以 **-tegi** 结尾（在 *n* 或 *l* 之后是 **-degi**，如 *okindegi* 和 *arrandegi*），这是一个古老的后缀，意思是“有……的地方”：
 
 - *ogi* (面包) → **okindegia** (面包店)
 - *haragi* (肉) → **harategia** (肉店)
 - *arrain* (鱼) → **arrandegia** (鱼店)
 - *gozo* (甜食) → **gozotegia** (糕点店)
 
-> 当你发现 *-degi* 这个规律后，即使你以前没见过其他商店的名称，也能认出来。
+> 当你发现 *-tegi* / *-degi* 这个规律后，即使你以前没见过其他商店的名称，也能认出来。
 
 ## 其他有用的地方
 

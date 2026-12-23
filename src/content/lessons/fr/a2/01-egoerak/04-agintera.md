@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Pour dire « viens » (à une personne, tutoiement) en basque, quelle forme utilises-tu ?
+  prompt: "Pour dire « viens » à une personne (*zu*) en basque, quelle forme utilises-tu ?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* est la forme synthétique de l''impératif de *etorri* (venir) pour *zu*. C''est la forme naturelle pour les ordres et les demandes.'
+  explanation: "*Zatoz* est la forme synthétique de l'impératif de *etorri* (venir) pour *zu*. C'est la forme naturelle pour les ordres et les demandes."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: « Eseri, mesedez » signifie…
@@ -33,10 +33,9 @@ exercises:
   explanation: 'L''impératif affirmatif le plus courant se forme simplement avec le participe : *hartu* (prends), *eseri* (assieds-toi). Le « s''il te plaît » est *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Passe-moi l'eau, s'il te plaît = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = « donne-moi » (forme de l''impératif NOR-NORI-NORK avec *eman*, s''adressant à *zu* et à *niri*).'
+  prompt: "Donne-moi l'eau, s'il te plaît = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = « donne-moi » (forme de l'impératif NOR-NORI-NORK avec *eman*, s'adressant à *zu* et à *niri*). Le participe seul convient aussi : *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Certains verbes très fréquents ont des formes synthétiques spécifiques pour 
 |---|---|---|
 | *etorri* (venir) | **Zatoz** | **Zatozte** |
 | *joan* (aller) | **Zoaz** | **Zoazte** |
-| *ekarri* (apporter) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (apporter) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (emporter) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (être) | **Egon** / **Lasai** (tranquille !) | **Egon** |
+| *egon* (être) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ L'impératif est la forme standard dans :
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Note culturelle :** en basque, le ton **autoritaire** de l'impératif est atténué par l'intonation et le contexte, pas si souvent par des périphrases ("pourrais-tu..."). Accompagner l'ordre de *mesedez* ou d'un sourire est généralement suffisant. Si tu veux être plus poli, dis *eman ahal didazu...?* (peux-tu me donner... ?).
+> **Note culturelle :** en basque, le ton **autoritaire** de l'impératif est atténué par l'intonation et le contexte, pas si souvent par des périphrases (« pourrais-tu... »). Accompagner l'ordre de *mesedez* ou d'un sourire est généralement suffisant. Si tu veux être plus poli, pose la question au futur : *emango didazu...?* / *emango al didazu...?* (tu me donnes... ?, tu me donneras... ?).

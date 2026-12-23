@@ -74,7 +74,7 @@ Une description typique de quartier ou de village suit cet ordre :
 1. **Comment est** le lieu (taille, caractère) : *Nire auzoa txikia eta polita da.*
 2. **Ce qu'il y a** et ce qu'il n'y a pas : *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Où se trouve** chaque chose importante : *Liburutegia plazaren ondoan dago.*
-4. **Où tu habites** et avec qui : *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Où tu habites** et à côté de qui : *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabulaire de description
 
@@ -107,7 +107,7 @@ Traduction libre :
 
 | Question | Type de réponse |
 |---|---|
-| ***Non bizi zara?*** | Lieu + locatif : *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Lieu + locatif : *X-(e)n bizi naiz* (noms de lieu : *Bilbon*) ou *X-(e)an bizi naiz* (noms communs : *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adjectifs : *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existence : *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Oui/non : *Bai, badago / Ez, ez dago tabernarik.* |

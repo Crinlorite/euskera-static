@@ -13,7 +13,7 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: oinez, es: a pie }
-      - { eu: kotxez / autoz, es: en coche }
+      - { eu: autoz, es: en coche }
       - { eu: autobusez, es: en autobús }
       - { eu: trenez, es: en tren }
       - { eu: bizikletaz, es: en bicicleta }
@@ -50,7 +50,7 @@ exercises:
     type: flashcards
     cards:
       - { eu: oinez, es: a pie }
-      - { eu: autoz / kotxez, es: en coche }
+      - { eu: autoz, es: en coche }
       - { eu: autobusez, es: en autobús }
       - { eu: trenez, es: en tren }
       - { eu: bizikletaz, es: en bicicleta }
@@ -82,7 +82,7 @@ Las dos formas (*Nola* y *Zerez*) son válidas y frecuentes. *Nola* es más gene
 | Medio | Forma con -z | Castellano |
 |---|---|---|
 | oin (pie) | **oinez** | a pie |
-| kotxe / auto | **kotxez** / **autoz** | en coche |
+| auto | **autoz** | en coche |
 | autobus | **autobusez** | en autobús |
 | tren | **trenez** | en tren |
 | metro | **metroz** | en metro |
@@ -94,7 +94,7 @@ Las dos formas (*Nola* y *Zerez*) son válidas y frecuentes. *Nola* es más gene
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (caballo) | **zaldiz** | a caballo |
 
-> El sufijo es **`-z`** tras vocal y **`-ez`** tras consonante (*autobus → autobusez*). En la práctica, casi todos los nombres de transporte acaban en vocal, así que la fórmula básica es: **medio + z**.
+> El sufijo es **`-z`** tras vocal y **`-ez`** tras consonante (*autobus → autobusez*). En la práctica, casi todos los nombres de transporte acaban en vocal, así que la fórmula básica es: **medio + z**. En la calle oirás también *kotxez*; Euskaltzaindia recomienda *auto* (*autoz*).
 
 ## Ejemplos completos
 

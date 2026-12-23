@@ -51,7 +51,7 @@ Os posesivos en éuscaro colócanse **antes do substantivo**, igual que en galeg
 |---|---|---|---|
 | ni | **nire** | nire ama | a miña nai |
 | zu | **zure** | zure aita | o teu pai |
-| hura | **bere** | bere arreba | a súa irmá (del/dela) |
+| hura | **bere** | bere arreba | a súa irmá (del) |
 | gu | **gure** | gure etxea | a nosa casa |
 | zuek | **zuen** | zuen lagunak | os vosos amigos |
 | haiek | **beren** | beren autoa | o seu coche (deles/delas) |
@@ -65,4 +65,4 @@ Combina o aprendido para describir a túa familia:
 - *Nire aita Mattin da.* — O meu pai é Mattin.
 - *Zure ama nongoa da?* — De onde é a túa nai?
 - *Bere arreba Donostiakoa da.* — A súa irmá é de Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Os nosos avós viven en Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Os nosos avós viven en Bilbao.

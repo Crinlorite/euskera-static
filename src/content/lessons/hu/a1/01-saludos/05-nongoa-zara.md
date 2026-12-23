@@ -82,7 +82,7 @@ Az eredetre a **Nongoa zara?** kérdést használd, és a helynévvel + a **`-(e
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Mássalhangzó után a toldalék helyesírása módosul (*Madril* → *Madrilgoa*). Gyakorlással magától jön.
+> **-n** vagy **-l** után a toldalék *k*-ja *g* lesz: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. A többi mássalhangzó után *-ko* marad: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Gyakorlással magától jön.
 
 ## Lakóhely: Non bizi zara? → ...n bizi naiz
 

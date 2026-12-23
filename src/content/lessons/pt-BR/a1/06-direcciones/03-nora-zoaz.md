@@ -146,7 +146,7 @@ Para responder, adicionamos **`-ra`** ao lugar de destino. O padrão se adapta d
 | Madril | **Madrilera** | *Madrilera doaz.* — Eles/elas vão para Madri. |
 | mendi (monte) | **mendira** | *Mendira goaz larunbatean.* — Vamos ao monte no sábado. |
 
-> **Minidica:** *non* → *nora* seguem o mesmo padrão que *kale-an* → *kale-ra*. Se você sabe formar *Bilbon* (em Bilbao), já sabe formar *Bilbora* (para Bilbao): troque *-n* por *-ra*. Se você sabe formar *Madrilen*, sabe formar *Madrilera*.
+> **Minidica:** *non* → *nora* seguem o mesmo padrão que *kale-an* → *kale-ra*. Se você sabe formar *Bilbon* (em Bilbao), já sabe formar *Bilbora* (para Bilbao): troque *-n* por *-ra*. Se você sabe formar *Madrilen*, sabe formar *Madrilera*. Cuidado com *Iruñea*: o *-a* final é o artigo e cai diante de *-ra*: *Iruñean*, mas *Iruñera*.
 
 ## Zertara? — "Para quê?"
 
@@ -159,7 +159,7 @@ Para perguntar **o que** você vai fazer (com que objetivo), usa-se **Zertara zo
 | *Zertara goaz mendira?* | *Ibiltzera.* — Caminhar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Nadar. |
 
-> **Padrão:** *(verbo no particípio) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "para + infinitivo" do português.
+> **Padrão:** *(raiz do verbo: o particípio sem -i, -tu ou -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "para + infinitivo" do português.
 
 ## Miniconversa
 

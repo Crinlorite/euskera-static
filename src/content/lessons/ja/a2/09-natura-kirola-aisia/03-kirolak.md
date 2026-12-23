@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota*（バスク・ペロタ）は *frontoia* で行われます。その他は水泳、サイクリング、ボートレースです。'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: 週に2回トレーニングします = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = トレーニングする（*entrenatu* も可）。*Astean bitan* = 週に2回。'
+  prompt: "週に2回トレーニングします = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = トレーニングする。NOR と一緒です：entrenatzen naiz。*Astean bitan* = 週に2回。"
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: かなり上手に泳げます = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = 泳ぐ。*jakin* を使うと *igeri dakit*（泳げます）。*hitz egiten dakit* と同様に — JAKIN を使った能力の表現です。'
+  prompt: "かなり上手に泳げます = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = 泳ぐ。*jakin* を使うと *igeri dakit*（泳げます）。*igerian dakit* も言えます。*hitz egiten dakit* と同様に — JAKIN を使った能力の表現です。"
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ exercises:
 |---|---|
 | *pilota* | バスク・ペロタ、*frontoia*（フロントン）で行われます |
 | *arrauna* | ボートレース — *traineras*（トライネラ）とコンチャの旗 |
-| *herri kirolak* | 田舎のスポーツ：*aizkora*（斧）、*harri-jasotzea*（石）、*soka-tira*（綱引き） |
+| *herri kirolak* | 田舎のスポーツ：*aizkora*（斧）、*harri-jasotzea*（石）、*sokatira*（綱引き） |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — 土曜日には村のフロントンでペロタの試合があります。
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — 9月にはレガッタを見ます。村のトライネラを応援しに！
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — 9月にはレガッタを見ます。村のトライネラを応援しに！
 
 ## 実践：動詞
 

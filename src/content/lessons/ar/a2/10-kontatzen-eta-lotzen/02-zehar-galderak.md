@@ -109,7 +109,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-كيفية إضافة **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (إذا انتهى الفعل بحرف صوتي، نضيف -n؛ وإلا، نضيف -en. ستعتاد أذنك على ذلك في يومين.)
+كيفية إضافة **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (ليست هناك قاعدة من سطر واحد: *da, gara, zara, dira* تبدّل *-a* بـ *-en*؛ و*du, dago* وما ينتهي بحرف ساكن يضيف *-en*؛ وما ينتهي بعلامة الشخص —*duzu, dugu, dute*— و*dauka*، فقط *-n*؛ والـ *-t* الأخيرة تصبح *-da-*. ستعتاد أذنك على ذلك في يومين.)
 
 ## "Ea" — الكلمة الجوكر
 
@@ -149,6 +149,6 @@ exercises:
 
 > *Esan dit etorriko **dela**.* — لقد قال لي **أنه** سيأتي. (تأكيد → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — لقد سألني **ما إذا كنت** سآتي. (سؤال → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — لقد سألني **ما إذا كان** سيأتي. (سؤال → **-n**)
 
 **أن = -la · إذا = (ea) -n.** بهذه الخلاصة، يكون هذا الدرس مضمونًا.

@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: 電車で
-  - eu: autobusez
-    es: バスで
-  - eu: hegazkinez
-    es: 飛行機で
-  - eu: kotxez
-    es: 車で
-  - eu: oinez
-    es: 歩いて
-  - eu: bizikletaz
-    es: 自転車で
+    - { eu: "trenez", es: "電車で" }
+    - { eu: "autobusez", es: "バスで" }
+    - { eu: "hegazkinez", es: "飛行機で" }
+    - { eu: "autoz", es: "車で" }
+    - { eu: "oinez", es: "歩いて" }
+    - { eu: "bizikletaz", es: "自転車で" }
 ---
 
 旅のユニットが始まります。最初のテーマは**交通手段**と、それに関する動詞です。A1で学んだ具格の*-z*を使えば、「電車で」や「自転車で」と言うのは接尾辞一つで済みます。
@@ -100,7 +94,7 @@ exercises:
 | バス | *autobusa* | *autobusez* |
 | 飛行機 | *hegazkina* | *hegazkinez* |
 | 船 | *itsasontzia* | *itsasontziz* |
-| 車 | *kotxea / autoa* | *kotxez / autoz* |
+| 車 | *autoa* (coloquial: *kotxea*) | *autoz* |
 | 自転車 | *bizikleta* | *bizikletaz* |
 | 徒歩で | — | *oinez* |
 

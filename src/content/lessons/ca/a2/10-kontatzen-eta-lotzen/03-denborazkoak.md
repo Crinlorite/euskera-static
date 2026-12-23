@@ -48,10 +48,9 @@ exercises:
   explanation: 'Present + -nean: egiten du → egiten du**enean** (quan plou). La -n d''ahir + -ean d''avui: les peces encaixen.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Després de sopar, sortim a passejar = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participi + *ondoren* = després de…: afaldu ondoren. (També val *afaldu eta gero*.)'
+  prompt: "Després de sopar, sortim a passejar = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participi + *ondoren* = després de…: afaldu ondoren. (També val *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Es munta sobre la **-n** que vas aprendre ahir a les zehar-galderak (veus com en
 
 ## El bonus: BITARTEAN (mentre)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Mentre el nen dorm, els avis prenen cafè.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mentre el nen dorm, els avis prenen cafè.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mentre et prepares, jo vaig traient el cotxe.
 

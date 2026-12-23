@@ -128,9 +128,9 @@ exercises:
 |---|---|---|
 | -a (عضوية، *eskola*) | + tik | eskola → **eskolatik** |
 | حرف علة بدون -a في النهاية (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| حرف ساكن (*Madril*, *lan*) | + (e)tik أو + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| حرف ساكن (*Madril*، *lan*) | + etik؛ وفي أسماء الأماكن أيضًا + tik (+ dik بعد -n أو -l) | Madril → **Madriletik** / **Madrildik**؛ Gasteiz → **Gasteizetik** / **Gasteiztik**؛ lan → **lanetik** |
 
-> تنبيه: بعد الحرف الساكن يوجد كلا الشكلين (*Madriletik* / *Madrildik*) وكلاهما مقبول. الشكل الذي يحتوي على `-etik` هو الأكثر شيوعًا وأقل خطورة عند الكتابة.
+> تنبيه: في أسماء الأماكن المنتهية بحرف ساكن يوجد كلا الشكلين (*Madriletik* / *Madrildik*) وكلاهما صحيح؛ ولا تفضّل القاعدة أيًّا منهما. الأسماء العامة لا تقبل إلا `-etik` (*lanetik*)، لذا فإن هذه الصيغة لا تخطئ أبدًا.
 
 ## أمثلة
 
@@ -146,7 +146,7 @@ exercises:
 من الشائع جدًا الجمع بينهما في جملة واحدة: **"من أين إلى أين"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — الطائرة تذهب من بلباو إلى مدريد.
-- **Autobusa Iruñetik Tutera doa.** — الحافلة تذهب من بنبلونة إلى تطيلة.
+- **Autobusa Iruñetik Tuterara doa.** — الحافلة تذهب من بنبلونة إلى تطيلة.
 - **Idoia bankutik supermerkatura doa.** — *Idoia* تذهب من البنك إلى السوبر ماركت.
 
 السؤال العام هو **Nondik nora?**: "من أين إلى أين؟".
@@ -185,4 +185,4 @@ exercises:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — أنا أيضًا ذاهب إلى السوبر ماركت! لنذهب معًا.
 
-> **أخطاء شائعة يجب تجنبها:** الخلط بين *Bilbon* (في بلباو) و *Bilbora* (إلى بلباو) أو *Bilbotik* (من بلباو). وداخل NONDIK، لا تنسَ أنه بعد حرف العلة تأتي `-tik` وبعد الحرف الساكن يتم إدخال `-e-` أو يُسمح بـ `-dik`. تدرب على ربط اللواحق الثلاثة بنفس الكلمة: *etxean / etxera / etxetik*؛ *Bilbon / Bilbora / Bilbotik*. عندما تصبح تلقائية، تكون قد أتقنتها.
+> **أخطاء شائعة يجب تجنبها:** الخلط بين *Bilbon* (في بلباو) و *Bilbora* (إلى بلباو) أو *Bilbotik* (من بلباو). وداخل NONDIK، لا تنسَ أنه بعد حرف العلة تأتي `-tik` وبعد الحرف الساكن يتم إدخال `-e-` (وفي أسماء الأماكن المنتهية بـ -n أو -l يُسمح أيضًا بـ `-dik`: *Madrildik*). تدرب على ربط اللواحق الثلاثة بنفس الكلمة: *etxean / etxera / etxetik*؛ *Bilbon / Bilbora / Bilbotik*. عندما تصبح تلقائية، تكون قد أتقنتها.

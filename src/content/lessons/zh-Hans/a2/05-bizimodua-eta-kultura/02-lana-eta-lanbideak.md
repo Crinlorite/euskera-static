@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: 工作
-  - eu: lanbidea
-    es: 职业
-  - eu: soldata / lansaria
-    es: 薪水
-  - eu: lanaldia
-    es: 工时
-  - eu: lanaldi osokoa
-    es: 全职
-  - eu: lanaldi erdikoa
-    es: 兼职
-  - eu: lankidea
-    es: 同事
-  - eu: nagusia
-    es: 老板
-  - eu: langilea
-    es: 员工
-  - eu: enpresa
-    es: 公司
-  - eu: kontratua
-    es: 合同
-  - eu: oporrak
-    es: 假期
-  - eu: lan-elkarrizketa
-    es: 求职面试
-  - eu: curriculuma
-    es: 简历
-  - eu: esperientzia
-    es: 经验
-  - eu: lanpostua
-    es: 职位
-  - eu: lanbide elkargoa
-    es: 职业协会
+    - { eu: "lana", es: "工作" }
+    - { eu: "lanbidea", es: "职业" }
+    - { eu: "soldata / lansaria", es: "薪水" }
+    - { eu: "lanaldia", es: "工时" }
+    - { eu: "lanaldi osoa", es: "全职" }
+    - { eu: "lanaldi erdia", es: "兼职" }
+    - { eu: "lankidea", es: "同事" }
+    - { eu: "nagusia", es: "老板" }
+    - { eu: "langilea", es: "员工" }
+    - { eu: "enpresa", es: "公司" }
+    - { eu: "kontratua", es: "合同" }
+    - { eu: "oporrak", es: "假期" }
+    - { eu: "lan-elkarrizketa", es: "求职面试" }
+    - { eu: "curriculuma", es: "简历" }
+    - { eu: "esperientzia", es: "经验" }
+    - { eu: "lanpostua", es: "职位" }
+    - { eu: "lanbide elkargoa", es: "职业协会" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 | 销售员 | *saltzailea* |
 | 泥瓦匠 | *igeltseroa* |
 | 管道工 | *iturgina* |
-| 电工 | *elektrizista* |
+| 电工 | *elektrikaria* |
 
 > **技巧：**许多职业以 **-le**、**-tzaile** 或 **-ari** 结尾：*saltzaile, irakasle, gidari, sukaldari, kazetari*。这些是能产新词的后缀。
 

@@ -36,47 +36,31 @@ exercises:
   explanation: 否定文 + 不特定の目的語では、部分格の *-rik* を使います：**ogi-rik**。
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: 「全部でおいくらですか？」= Zenbat da ___?
-  answers:
-  - dena
-  explanation: '*Dena* は「すべて」を意味します。'
+  prompt: "「全部でおいくらですか？」= Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* は「すべて」を意味します。"
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 商品があるか尋ねるには：「牛乳はありますか？」= Esne___ ba(d)aukazue?
-  answers:
-  - rik
-  explanation: 不特定の目的語の有無を尋ねる質問 = 部分格 **-rik** (esne**rik**)。
+  prompt: "商品があるか尋ねるには：「牛乳はありますか？」= Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "不特定の目的語の有無を尋ねる質問 = 部分格 **-rik** (esne**rik**)。"
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: 買い物リスト
-  - eu: Zer behar dugu?
-    es: 何が必要ですか？
-  - eu: Ez dago ogirik
-    es: パンはありません
-  - eu: Esnerik ba(d)aukazue?
-    es: 牛乳はありますか？
-  - eu: Bai, badago
-    es: はい、あります
-  - eu: Ez, ez dago
-    es: いいえ、ありません
-  - eu: Erosketak egitera noa
-    es: 買い物に行きます
-  - eu: barazkiak
-    es: 野菜
-  - eu: frutak
-    es: 果物
-  - eu: haragia
-    es: 肉
-  - eu: arraina
-    es: 魚
-  - eu: esnea
-    es: 牛乳
-  - eu: ogia
-    es: パン
-  - eu: arrautzak
-    es: 卵
+    - { eu: "erosketa-zerrenda", es: "買い物リスト" }
+    - { eu: "Zer behar dugu?", es: "何が必要ですか？" }
+    - { eu: "Ez dago ogirik", es: "パンはありません" }
+    - { eu: "Esnerik badaukazue?", es: "牛乳はありますか？" }
+    - { eu: "Bai, badago", es: "はい、あります" }
+    - { eu: "Ez, ez dago", es: "いいえ、ありません" }
+    - { eu: "Erosketak egitera noa", es: "買い物に行きます" }
+    - { eu: "barazkiak", es: "野菜" }
+    - { eu: "frutak", es: "果物" }
+    - { eu: "haragia", es: "肉" }
+    - { eu: "arraina", es: "魚" }
+    - { eu: "esnea", es: "牛乳" }
+    - { eu: "ogia", es: "パン" }
+    - { eu: "arrautzak", es: "卵" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ exercises:
 
 - *Ogi**rik** baduzu?* — パンはありますか？
 - *Sagar**rik** ba al duzue?* — りんごはありますか？
-- *Esne**rik** behar dugu.* — 牛乳が必要です。
+- *Esne**rik** behar al dugu?* — 牛乳は必要ですか？
 
 そして、ないと答えるには：
 
 - *Ez dago ogi**rik**.* — パンはありません。
 - *Ez daukat sagar**rik**.* — りんごはありません。
 
-> 部分格の `-rik` は、不特定の量や否定文で常に使われます。商品の形は冠詞なしで使います (*ogi**rik*** であり、*ogiarik* ではありません)。
+> 部分格の `-rik` は、質問と否定の中の不特定のものに使います。肯定では冠詞に戻ります（*Esnea behar dugu* — 「牛乳が必要です」）。商品の形は冠詞なしで使います (*ogi**rik*** であり、*ogiarik* ではありません)。
 
 ## 買い物を店ごとに分ける
 

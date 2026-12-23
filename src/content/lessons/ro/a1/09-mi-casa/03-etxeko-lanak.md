@@ -27,14 +27,14 @@ exercises:
     es: a duce gunoiul
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Cum spui „a spăla vasele”?
+  prompt: "Cum spui „a spăla vasele”?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (literal „a curăța vasele”) = a spăla. Se mai spune și "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (literal „a curăța vasele”) = a spăla. Se mai spune și \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" înseamnă...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: treburile casnice
-  - eu: garbitu
-    es: a curăța
-  - eu: prestatu
-    es: a pregăti
-  - eu: jaso
-    es: a strânge
-  - eu: lisatu
-    es: a călca
-  - eu: ohea jantzi
-    es: a face patul
-  - eu: ontziak garbitu
-    es: a spăla vasele
-  - eu: harrikoa egin
-    es: a spăla (expresie)
-  - eu: arropa lisatu
-    es: a călca rufele
-  - eu: arropa zabaldu
-    es: a întinde rufele
-  - eu: zaborra atera
-    es: a duce gunoiul
-  - eu: erosketak egin
-    es: a face cumpărăturile
-  - eu: xurgagailua pasa
-    es: a da cu aspiratorul
-  - eu: bazkaria prestatu
-    es: a pregăti mâncarea
-  - eu: txakurra paseatu
-    es: a plimba câinele
-  - eu: Nork egiten du?
-    es: Cine o face?
-  - eu: egunero
-    es: în fiecare zi
-  - eu: astean behin
-    es: o dată pe săptămână
+    - { eu: "etxeko lanak", es: "treburile casnice" }
+    - { eu: "garbitu", es: "a curăța" }
+    - { eu: "prestatu", es: "a pregăti" }
+    - { eu: "jaso", es: "a strânge" }
+    - { eu: "lisatu", es: "a călca" }
+    - { eu: "ohea jantzi", es: "a face patul" }
+    - { eu: "ontziak garbitu", es: "a spăla vasele" }
+    - { eu: "harrikoa egin", es: "a spăla (expresie)" }
+    - { eu: "arropa lisatu", es: "a călca rufele" }
+    - { eu: "arropa zabaldu", es: "a întinde rufele" }
+    - { eu: "zaborra atera", es: "a duce gunoiul" }
+    - { eu: "erosketak egin", es: "a face cumpărăturile" }
+    - { eu: "xurgagailua pasatu", es: "a da cu aspiratorul" }
+    - { eu: "bazkaria prestatu", es: "a pregăti mâncarea" }
+    - { eu: "txakurra paseatu", es: "a plimba câinele" }
+    - { eu: "Nork egiten du?", es: "Cine o face?" }
+    - { eu: "egunero", es: "în fiecare zi" }
+    - { eu: "astean behin", es: "o dată pe săptămână" }
 ---
 
 În această lecție înveți verbele de bază pentru a vorbi despre **etxeko lanak** (treburile casnice). În limba bască, verbele sunt de obicei la forma de **participiu** (`-tu`, `-i`, `-n`), care este forma „de dicționar”: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | A face patul | *ohea jantzi* |
 | A spăla vasele | *ontziak garbitu* / *harrikoa egin* |
-| A da cu aspiratorul | *xurgagailua pasa* |
+| A da cu aspiratorul | *xurgagailua pasatu* |
 | A întinde rufele | *arropa zabaldu* |
 | A călca rufele | *arropa lisatu* |
 | A curăța baia | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## De la forma de dicționar la prezentul obișnuit
 
-Când o acțiune se repetă în mod obișnuit (în fiecare zi, în fiecare săptămână…), verbul se schimbă la forma cu `-tzen` + auxiliarul **dut/duzu/du…** (pe care îl cunoști deja de la *ukan*):
+Când o acțiune se repetă în mod obișnuit (în fiecare zi, în fiecare săptămână…), verbul se schimbă la forma cu `-tzen` sau `-ten` (cea pe care ai văzut-o în unitatea 7) + auxiliarul **dut/duzu/du…** (pe care îl cunoști deja de la *ukan*):
 
 | Persoana | Exemplu | Română |
 |---|---|---|
@@ -134,7 +116,7 @@ Când o acțiune se repetă în mod obișnuit (în fiecare zi, în fiecare săpt
 | Berak | *Aitak bazkaria **prestatzen du**.* | Tatăl meu pregătește mâncarea. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Noi facem cumpărăturile. |
 
-> În această lecție nu este necesar să stăpânești conjugarea. Reține modelul **`-tzen` + dut/du** pentru a vorbi despre rutină.
+> În această lecție nu este necesar să stăpânești conjugarea. Reține modelul **`-t(z)en` + dut/du** pentru a vorbi despre rutină.
 
 ## Frecvență
 

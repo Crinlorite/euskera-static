@@ -93,7 +93,7 @@ exercises:
 
 Conosci già il **passato recente** (*joan naiz*, *jan dut*) dall'A1. In A2 fai un passo decisivo: il **passato completo** (*iragan burutua*). È l'equivalente di "fui / stetti / feci / dissi" che usi per narrare fatti conclusi, lontani o già distanti nel tempo.
 
-Questa prima lezione si concentra sui verbi NOR: **izan** e **egon** al passato.
+Questa prima lezione si concentra sui verbi NOR: **izan** e **egon** al passato. Attenzione: *nintzen, zinen, zen…* è anche l'ausiliare con cui si forma il passato completo dei verbi NOR: **participio + nintzen** (*joan nintzen* = sono andato, *etorri zen* = è venuto, *egon ginen* = siamo stati).
 
 ## Passato di *izan* (essere)
 
@@ -106,7 +106,7 @@ Questa prima lezione si concentra sui verbi NOR: **izan** e **egon** al passato.
 | zuek | **zineten** | eravate / foste |
 | haiek | **ziren** | erano / furono |
 
-> Consiglio: la **n** finale appare in tutte le forme (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). È il marcatore classico del passato in basco.
+> Consiglio: la **n** finale appare in tutte le forme (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). È il marcatore classico del passato in basco.
 
 ## Passato di *egon* (stare) — sintetico
 
@@ -114,14 +114,14 @@ Questa prima lezione si concentra sui verbi NOR: **izan** e **egon** al passato.
 
 | Pronome | Passato | Italiano |
 |---|---|---|
-| ni | **nengoen** | stavo / stetti |
-| zu | **zeunden** | stavi / stesti |
-| hura | **zegoen** | stava / stette |
-| gu | **geunden** | stavamo / stemmo |
-| zuek | **zeundeten** | stavate / steste |
-| haiek | **zeuden** | stavano / stettero |
+| ni | **nengoen** | stavo |
+| zu | **zeunden** | stavi |
+| hura | **zegoen** | stava |
+| gu | **geunden** | stavamo |
+| zuek | **zeundeten** | stavate |
+| haiek | **zeuden** | stavano |
 
-> Nel parlato quotidiano è valido anche **egon nintzen / egon zen** ecc., con l'ausiliare. Le forme sintetiche suonano più curate o letterarie, ma le sentirai molto spesso.
+> Attenzione: *nengoen* è "stavo" (come o dove stavo in quel momento). Per "sono stato" (fatto chiuso) si usa il participio + ausiliare: **egon nintzen / egon zen**, ecc. Confronta: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ieri stavo a casa e il telefono ha squillato) / *Atzo egun osoan etxean **egon nintzen*** (ieri sono stato a casa tutto il giorno).
 
 ## Distinzione: *izan* al passato vs *egon* al passato
 
@@ -171,6 +171,6 @@ Come al presente: **ez** prima del verbo.
 
 ## Mini-testo
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Nota:** in questo brano convivono *zen* (era), *zegoen* (stava) e altre forme che vedremo nelle prossime lezioni. Questo è il cuore dell'unità 2: intrecciare forme di passato per narrare.

@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — imparfait et aspect progressif
+title: "Iragan ez-burutua — imparfait et aspect progressif"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'C''est l''opposition clé du niveau A2 : *partizipioa* = fait ponctuel ; -tzen + auxiliaire passé = habitude ou action en cours.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Quand j'étais petit, je jouais au foot = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Pour une habitude dans le passé : verbe en *-tzen* + auxiliaire passé.'
+  prompt: "Quand j'étais petit, je jouais au foot = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Pour une habitude dans le passé : verbe en *-tzen* + auxiliaire passé. *Jokatu* = jouer (à un sport) : *futbolean jokatzen nuen*. *futbolean egiten nuen* convient aussi."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: J'étais en train de manger quand il/elle est arrivé(e) = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: J'y suis allé (une fois)
-  - eu: Joaten nintzen
-    es: J'allais (habitude)
-  - eu: Joan nuen autoa
-    es: (n'est pas valide)
-  - eu: Joaten ari nintzen
-    es: J'étais en route
-  - eu: Bizi nintzen Bilbon
-    es: Je vivais à Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: Je suis allé à Bilbao hier
+    - { eu: "Joan nintzen", es: "J'y suis allé (une fois)" }
+    - { eu: "Joaten nintzen", es: "J'allais (habitude)" }
+    - { eu: "Joan naiz", es: "Je suis allé" }
+    - { eu: "Joaten ari nintzen", es: "J'étais en route" }
+    - { eu: "Bizi nintzen Bilbon", es: "Je vivais à Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Je suis allé à Bilbao hier" }
 ---
 
-L'**imparfait** du basque (*iragan ez burutua*) correspond, en gros, au « je mangeais / je vivais / j'allais / je travaillais » du français. Il sert à raconter :
+L'**imparfait** du basque (*iragan ez-burutua*) correspond, en gros, au « je mangeais / je vivais / j'allais / je travaillais » du français. Il sert à raconter :
 
 - **Des habitudes du passé** (ce que tu faisais habituellement).
 - **Des descriptions** (comment c'était, où tu vivais, ce que tu avais).
@@ -111,14 +104,16 @@ Comparez le présent et l'imparfait :
 
 | Pronom | Imparfait | Français |
 |---|---|---|
-| ni | *…tzen* **nintzen** | j'allais/j'étais/je vivais |
+| ni | *…tzen* **nintzen** | j'allais |
 | zu | *…tzen* **zinen** | tu allais |
-| hura | *…tzen* **zen** | il/elle allait/était |
-| gu | *…tzen* **ginen** | nous allions/étions |
+| hura | *…tzen* **zen** | il/elle allait |
+| gu | *…tzen* **ginen** | nous allions |
 | zuek | *…tzen* **zineten** | vous alliez |
 | haiek | *…tzen* **ziren** | ils/elles allaient |
 
 > *Garai hartan Donostian **bizi nintzen**.* — À cette époque, je vivais à Saint-Sébastien.
+>
+> Attention : *bizi* s'emploie sans *-tzen* (*bizi naiz* → *bizi nintzen*, je vivais), et « j'étais » est simplement *nintzen* (*irakasle nintzen*, j'étais professeur).
 
 ## Conjugaison avec l'auxiliaire NOR-NORK (transitifs)
 
@@ -133,12 +128,12 @@ Comparez le présent et l'imparfait :
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Le père préparait un dîner spécial chaque dimanche.
 
-## Burutua vs ez burutua : l'opposition clé
+## Burutua vs ez-burutua : l'opposition clé
 
 | Type | Forme | Signification |
 |---|---|---|
 | Burutua (accompli) | partizipioa + auxiliaire passé | fait ponctuel, terminé |
-| Ez burutua (imparfait) | -tzen + auxiliaire passé | habitude ou action en cours |
+| Ez-burutua (imparfait) | -tzen + auxiliaire passé | habitude ou action en cours |
 
 Comparez :
 
@@ -182,9 +177,9 @@ Ces marqueurs orientent la phrase vers l'imparfait/l'habitude :
 
 > **Burutua :** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Hier, je suis allé(e) chez Irati, j'ai pris un café et je suis rentré(e) à midi.
 >
-> **Ez burutua :** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Avant, j'allais chez Irati chaque semaine. Là-bas, nous prenions le café et nous parlions longuement.
+> **Ez-burutua :** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Avant, j'allais chez Irati chaque semaine. Là-bas, nous prenions le café et nous parlions longuement.
 >
-> **Progresivoa :** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Hier, pendant que nous étions en train de prendre le café, le téléphone a sonné.
+> **Progresiboa :** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Hier, pendant que nous étions en train de prendre le café, le téléphone a sonné.
 
 ## Pièges fréquents
 
@@ -192,4 +187,4 @@ Ces marqueurs orientent la phrase vers l'imparfait/l'habitude :
 2. **Ne traduisez pas littéralement « j'étais en train d'être »** : en basque, l'imparfait couvre une bonne partie des usages du passé descriptif, sans avoir besoin d'ajouter *ari*.
 3. **L'auxiliaire est le même** qu'avec le *partizipio* (*nintzen, nuen*) ; la seule chose qui change est la forme du verbe principal.
 
-> **Résumé pratique :** si la phrase répond à « que s'est-il passé ? » → *partizipio + auxiliaire* (burutua). Si elle répond à « que faisais-tu habituellement ? » ou « comment était-ce ? » → *-tzen + auxiliaire passé* (ez burutua). Si elle répond à « qu'étais-tu en train de faire à ce moment-là ? » → *-tzen ari + izan passé* (puntukaria).
+> **Résumé pratique :** si la phrase répond à « que s'est-il passé ? » → *partizipio + auxiliaire* (burutua). Si elle répond à « que faisais-tu habituellement ? » ou « comment était-ce ? » → *-tzen + auxiliaire passé* (ez-burutua). Si elle répond à « qu'étais-tu en train de faire à ce moment-là ? » → *-tzen ari + izan passé* (puntukaria).

@@ -25,7 +25,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Esta casa es más grande que aquella = Etxe hau hura ___ handiagoa da.'
     answers: [baino]
-    explanation: 'La partícula *baino* se coloca **entre** los dos términos comparados. Su orden: *X baino Y-agoa*.'
+    explanation: 'La partícula *baino* va justo **detrás** del segundo término de la comparación (el que en castellano sigue a "que"): *hura baino handiagoa* = más grande que aquella.'
   - id: ex-a2-de1-fc
     type: flashcards
     cards:
@@ -59,7 +59,7 @@ Comparar es uno de los actos más cotidianos del lenguaje: *este es más grande 
 
 > **X baino Y-AGO(A)**
 
-- **baino** se coloca entre los dos términos comparados — equivale a "que".
+- **baino** equivale a "que" y va justo detrás del segundo término de la comparación (X): *Olatz **baino** altuagoa* = más alto que Olatz.
 - **-ago** se añade al adjetivo o adverbio (como el "-er" inglés o la marca de comparativo del castellano).
 - Si va con sustantivo determinado, el adjetivo lleva su **-a** habitual: *altuago**a***.
 
@@ -69,7 +69,7 @@ Comparar es uno de los actos más cotidianos del lenguaje: *este es más grande 
 | Más pequeño | *txiki**agoa*** |
 | Más caro | *garesti**agoa*** |
 | Más bonito | *polit**agoa*** |
-| Más rápido | *azkar**agoa*** |
+| Más rápido | *azkarr**agoa*** |
 
 ## Frases tipo
 
@@ -81,7 +81,7 @@ Comparar es uno de los actos más cotidianos del lenguaje: *este es más grande 
 | El café está más caro que el té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre más rápido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orden:** en euskera el "que" (*baino*) va entre las dos cosas comparadas, no después del adjetivo. **X baino Y-agoa** literalmente "X que Y-más".
+> **Orden:** en euskera el "que" (*baino*) va detrás de aquello con lo que se compara y delante del adjetivo, no después del adjetivo. **X baino Y-agoa** literalmente "X que Y-más".
 
 ## Adjetivos irregulares
 
@@ -108,7 +108,7 @@ Cuando comparas **acciones** o **cantidades**, *gehiago / gutxiago* funciona com
 | Estudia menos que antes | *Lehen **baino gutxiago** ikasten du* |
 | Como más fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* y *gutxiago* van **antes** del verbo (*gehiago ikasten du*) y **detrás** del sustantivo (*fruta gehiago*), y *baino* sigue su sitio entre los dos términos.
+> *Gehiago* y *gutxiago* van **detrás** del sustantivo (*fruta gehiago*) y, si no hay sustantivo, delante del verbo (*gehiago ikasten du*); *baino* sigue en su sitio, detrás del segundo término (*barazkiak baino*).
 
 ## Comparativo con adverbios
 
@@ -127,9 +127,9 @@ Cuando comparas **acciones** o **cantidades**, *gehiago / gutxiago* funciona com
 
 ## Negación: "menos que"
 
-Para "menos que", la fórmula natural es **gutxiago + baino**:
+Para "menos que", la fórmula natural es **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander trabaja menos que yo.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander trabaja menos que yo.
 
 O bien con el comparativo invertido:
 

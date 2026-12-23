@@ -24,14 +24,14 @@ exercises:
   explanation: Mel bu sax → *izan* + melokaan ak `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Ngir wax "Téy Maialen kontaan na (taxawaay la)" danuy jëfandikoo…
+  prompt: "Ngir wax \"Téy Maialen kontaan na (taxawaay la)\" danuy jëfandikoo…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Taxawaay bu léegi → *egon* + baat bu amul `-a`. *pozik* mooy tànneef bu njëkk.
+  explanation: "Taxawaay bu léegi → *egon* + baat bu amul `-a`. *pozik* mooy tànneef bu njëkk."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Sama baay ku jaaxle la (noonu la) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Lii mooy li gëna jafe ci A1 ci euskera. Am na ñaari yoon yu am solo: **(1) mel
 | Boo waxee ci… | Jëf | Melokaan am `-a` |
 |---|---|---|
 | **Naka la sax** (mel bu sax, wone) | **izan** | waaw (*alaia*, *altua*) |
-| **Naka la léegi** (taxawaay, waxtu) | **egon** | déedéet (*pozik*, *nekatuta*) |
+| **Naka la léegi** (taxawaay, waxtu) | **egon** | déedéet ci baat yu taxawaay (*pozik*, *nekatuta*, *urduri*) |
 
 ## Misaal ñaar ñaar
 
@@ -109,7 +109,7 @@ Xoolal ni baat bi di soppeeku, ndax mel bu sax nga wax walla taxawaay:
 | *Urduria naiz.* (Ku jaaxle laa, jikko) | *Urduri nago.* (Jaaxle naa téy) |
 | *Lasaia da.* (Ku dal la) | *Lasai dago.* (Dal na léegi) |
 | *Ona da.* (Nit ku baax la) | *Ondo dago.* (Baax na) |
-| *Gaixoa da.* (Ku faral feebar la) | *Gaixorik dago.* (Feebar na) |
+| *Gaixotia da.* (Ku faral feebar la) | *Gaixorik dago.* (Feebar na) |
 
 > Moytu: **alaia** ak **pozik** ñoom ñaar mën nañu nekk "bég / kontaan", waaye wuute nañu. *Alaia* mooy jikko; *pozik* mooy taxawaayu waxtu benn.
 
@@ -130,4 +130,4 @@ Xoolal ni baat bi di soppeeku, ndax mel bu sax nga wax walla taxawaay:
 - **Nolakoa zara?** → wone sa jikko / sa yaram (jëfandikool *izan*).
 - **Nola zaude?** walla **Zer moduz?** → wax naka nga nekk téy (jëfandikool *egon*).
 
-> **Kàddu:** ci euskera baat bi soppeeku na (*urduria* vs *urduri*). Ci njël jafe na; boo ko jëfënte bés bu ne, mën nga ko. Boo sikkee ci waxtaan bu dëgg, yoon bu wóor mooy *egon* ak baat bu soppeekuñul: *haserre nago*, *triste nago*, *nekatuta nago* — saa su ne mën nañu.
+> **Kàddu:** ci wolof dañuy wax "tiit naa" ci melokaan ak ci taxawaay, te baat bi du soppeeku. Ci euskera baat bi soppeeku na (*urduria* vs *urduri*). Ci njël jafe na; boo ko jëfënte bés bu ne, mën nga ko. Boo sikkee ci waxtaan bu dëgg, yoon bu wóor mooy *egon* ak benn ci mel yii yu amul artikul: *haserre nago*, *triste nago*, *nekatuta nago* — saa su ne mën nañu.

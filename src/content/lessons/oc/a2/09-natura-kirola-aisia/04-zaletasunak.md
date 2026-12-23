@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + vèrb en *-tzea*: (asko) gustatzen zait sukalda**tzea**. Era darrèra confon eth NOR-NORI (zait, non naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: M'agrade hèr fòtos = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (eth hèr). Damb gustatzen zait, eth vèrb se nominalize en -tzea.
+  prompt: "M'agrade hèr fòtos = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (eth hèr). Damb gustatzen zait, eth vèrb se nominalize en -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Era mia aficion preferida ei viatjar = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 | Píntar / dessenhar | *margotzea / marraztea* |
 | Viatjar | *bidaiatzea* |
 | Occupar-se der òrt | *baratzea zaintzea* |
-| Es videojòcs | *bideo-jokoak* |
+| Es videojòcs | *bideojokoak* |
 | Cóser / teishir | *jostea / puntua egitea* |
 
 ## Demanar e presumir

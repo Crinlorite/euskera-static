@@ -22,7 +22,7 @@ exercises:
   - id: ex-a2-ir5-mc2
     type: multiple-choice
     prompt: 'Para hablar de la escena de fondo (cómo era el día, dónde estaban) en una historia, ¿qué pasado uso?'
-    options: ['Iragan burutua (joan nintzen)', 'Presente', 'Pasado reciente (joan naiz)', 'Iragan ez burutua (joaten nintzen / zen)']
+    options: ['Iragan burutua (joan nintzen)', 'Presente', 'Pasado reciente (joan naiz)', 'Iragan ez-burutua (joaten nintzen / zen)']
     answer: 3
     explanation: 'La escena, la descripción y los hábitos van en imperfecto. Las acciones puntuales que hacen avanzar la historia van en burutua.'
   - id: ex-a2-ir5-fb1
@@ -64,7 +64,7 @@ Esta lección es **integradora**: combina pasado completo, imperfecto y aspecto 
 Lo que ya tienes:
 
 - *Iragan burutua* (lección 1 y 2): hecho puntual.
-- *Iragan ez burutua* (lección 4): hábito o descripción.
+- *Iragan ez-burutua* (lección 4): hábito o descripción.
 - Verbos sintéticos en pasado (lección 3): describen escenas en curso.
 - Marcadores temporales del pasado (atzo, joan den astean, duela...).
 
@@ -137,7 +137,7 @@ Estas estructuras aparecen en cualquier biografía o relato personal:
 Fíjate en la coreografía:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (acciones puntuales).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (escena, fondo, hábito).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (escena, fondo, hábito).
 
 ## Cómo construir tu propio relato
 
@@ -160,6 +160,6 @@ Una receta práctica para A2:
 | ¿Cómo era tu pueblo? | *Nolakoa zen zure herria?* |
 | ¿Por qué te mudaste? | *Zergatik aldatu zinen etxez?* |
 
-> **Reto A2:** escribe tu propia mini-biografía en cinco frases mezclando burutua y ez burutua. Empieza por *jaio nintzen*, sigue con la escena de tu infancia (*bizi ginen, etxean...*), encadena tres hechos clave y cierra en presente.
+> **Reto A2:** escribe tu propia mini-biografía en cinco frases mezclando burutua y ez-burutua. Empieza por *jaio nintzen*, sigue con la escena de tu infancia (*bizi ginen, etxean...*), encadena tres hechos clave y cierra en presente.
 
 > **Nota cultural:** las biografías y *bizipen-kontaketak* son un género muy frecuente en el aprendizaje del euskera adulto. Casi todos los manuales A2 incluyen entrevistas a personas mayores, escritores, deportistas. Es la mejor forma de afianzar el pasado y, de paso, descubrir referentes culturales como Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.

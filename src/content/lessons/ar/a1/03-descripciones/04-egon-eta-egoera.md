@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "أكون". الفعل *egon* له تصريفه الخاص، المختلف عن *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: تريد أن تقول "أنا متعَبة". ما هي الصيغة الطبيعية؟
+  prompt: "تريد أن تقول \"أنا متعَبة\". ما هي الصيغة الطبيعية؟"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: لحالة عابرة ("أنا متعبة اليوم") استخدم *egon* + *nekatuta* (بدون اللاحقة `-a` في النهاية).
+  explanation: "لحالة عابرة (\"أنا متعبة اليوم\") استخدم *egon* + *nekatuta* (بدون اللاحقة `-a` في النهاية). مع *izan* يُقال *nekatua naiz*؛ أما *nekatuta naiz* فغير صحيحة."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen سعيدة)
@@ -115,11 +115,11 @@ exercises:
 | zuek | **zaudete** | تكونون |
 | haiek | **daude** | يكونون |
 
-> لاحظ أنك رأيت بالفعل بعض هذه الصيغ: في *zer moduz?* الإجابة الطبيعية هي *ondo nago* ("أنا بخير"). النهايات تشبه نهايات *izan* (*-zu* / *-zue* / *-de*) لكن الجذر مختلف (`nag-`، `daud-`).
+> بهذه الصيغ يمكنك الآن أن تجيب عن *zer moduz?* بجملة كاملة: *ondo nago* ("أنا بخير"). تبدأ مثل صيغ *izan* (**n**aiz / **n**ago، **z**ara / **z**aude، **d**a / **d**ago، **g**ara / **g**aude)، لكن الباقي مختلف.
 
 ## الحالات النموذجية: بدون -a في النهاية
 
-الفخّ الكبير: عندما تأتي صفة مع **egon**، فإنها **لا** تحمل اللاحقة `-a` في النهاية. قارِن:
+الفخّ الكبير: كلمات الحالة التي تأتي مع **egon** (*pozik*، *nekatuta*، *lasai*…) **لا** تحمل اللاحقة `-a` في النهاية. قارِن:
 
 - **Izan** (صفة ثابتة): *أنا مرحة بطبعي* → *Ni alai**a** naiz.* (مع `-a`)
 - **Egon** (حالة عابرة): *أنا سعيدة اليوم* → *Ni pozik nago.* (بدون `-a`)
@@ -136,7 +136,7 @@ exercises:
 | *ondo* | بخير |
 | *gaizki* | بحالة سيئة |
 
-> بعض هذه الكلمات تحمل صيغًا تنتهي بـ `-ik` (*pozik*، *gaixorik*) أو `-ta` (*nekatuta*، *ezkonduta*)؛ وبعضها الآخر ظروف (*ondo*، *gaizki*)؛ وبعضها كلمات غير متغيرة (*haserre*، *triste*). لا يحمل أيٌّ منها اللاحقة `-a` النموذجية للصفات مع *izan*.
+> بعض هذه الكلمات تحمل صيغًا تنتهي بـ `-ik` (*pozik*، *gaixorik*) أو `-ta` (*nekatuta*، *ezkonduta*)؛ وبعضها الآخر ظروف (*ondo*، *gaizki*)؛ وبعضها صفات تُستخدم بلا أداة، كالظروف (*haserre*، *triste*، *lasai*، *urduri*). لا يحمل أيٌّ منها اللاحقة `-a` النموذجية للصفات مع *izan*. ليست هذه قاعدة عامة لـ *egon*: مع صفات أخرى ستسمع اللاحقة `-a`، خاصة في Hegoalde (*Gazia dago zopa* — "الحساء مالح"؛ *Oso ona dago* — "إنه جيد جدًا").
 
 ## عبارات نموذجية
 

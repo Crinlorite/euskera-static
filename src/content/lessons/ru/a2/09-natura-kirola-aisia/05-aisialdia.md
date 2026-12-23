@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = билет (а также физический «вход» куда-либо). Kontzertu**rako** = для концерта (падеж предназначения).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: Во сколько начинается представление? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (начинать) в настоящем времени: hasten da. *Emanaldia* = представление/сеанс.'
+  prompt: "Во сколько начинается представление? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (начинать) в настоящем времени: hasten da. *Emanaldia* = представление/сеанс."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

@@ -46,14 +46,14 @@ exercises:
   explanation: Yeen = zuek; mbindu jëf bi mooy "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Naka nga wax "Maa nekkul ndongo"?
+  prompt: "Naka nga wax \"Maa nekkul ndongo\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'Ci euskera, negasooŋ bi tëralu na nii: SIJE + ez + JËF + KONPLEMAA.'
+  explanation: "Ci euskera, negasooŋ bi tëralu na nii: SIJE + ez + JËF + KONPLEMAA."
 ---
 
 Ci euskera estandaar (*euskara batua*), am na juróom-ñaari wuutu-tur bu bopp (pronom personnel):

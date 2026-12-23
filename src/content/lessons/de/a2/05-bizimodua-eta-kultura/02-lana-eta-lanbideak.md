@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: die Arbeit
-  - eu: lanbidea
-    es: der Beruf
-  - eu: soldata / lansaria
-    es: Gehalt
-  - eu: lanaldia
-    es: Arbeitszeit
-  - eu: lanaldi osokoa
-    es: Vollzeit
-  - eu: lanaldi erdikoa
-    es: Teilzeit
-  - eu: lankidea
-    es: Arbeitskollege/in
-  - eu: nagusia
-    es: der Chef / die Chefin
-  - eu: langilea
-    es: Arbeitnehmer/in
-  - eu: enpresa
-    es: Firma / Unternehmen
-  - eu: kontratua
-    es: Vertrag
-  - eu: oporrak
-    es: Urlaub
-  - eu: lan-elkarrizketa
-    es: Vorstellungsgespräch
-  - eu: curriculuma
-    es: Lebenslauf
-  - eu: esperientzia
-    es: Erfahrung
-  - eu: lanpostua
-    es: Stelle / Arbeitsplatz
-  - eu: lanbide elkargoa
-    es: Berufskammer
+    - { eu: "lana", es: "die Arbeit" }
+    - { eu: "lanbidea", es: "der Beruf" }
+    - { eu: "soldata / lansaria", es: "Gehalt" }
+    - { eu: "lanaldia", es: "Arbeitszeit" }
+    - { eu: "lanaldi osoa", es: "Vollzeit" }
+    - { eu: "lanaldi erdia", es: "Teilzeit" }
+    - { eu: "lankidea", es: "Arbeitskollege/in" }
+    - { eu: "nagusia", es: "der Chef / die Chefin" }
+    - { eu: "langilea", es: "Arbeitnehmer/in" }
+    - { eu: "enpresa", es: "Firma / Unternehmen" }
+    - { eu: "kontratua", es: "Vertrag" }
+    - { eu: "oporrak", es: "Urlaub" }
+    - { eu: "lan-elkarrizketa", es: "Vorstellungsgespräch" }
+    - { eu: "curriculuma", es: "Lebenslauf" }
+    - { eu: "esperientzia", es: "Erfahrung" }
+    - { eu: "lanpostua", es: "Stelle / Arbeitsplatz" }
+    - { eu: "lanbide elkargoa", es: "Berufskammer" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ In A1 wurden die Klassiker behandelt (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Verkäufer/in | *saltzailea* |
 | Maurer/in | *igeltseroa* |
 | Klempner/in | *iturgina* |
-| Elektriker/in | *elektrizista* |
+| Elektriker/in | *elektrikaria* |
 
 > **Tipp:** viele Berufe enden auf **-le**, **-tzaile** oder **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Das sind produktive Suffixe.
 

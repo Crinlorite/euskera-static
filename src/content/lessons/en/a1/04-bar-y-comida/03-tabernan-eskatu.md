@@ -100,15 +100,15 @@ Ordering at the bar is one of the most useful things you'll learn to say in Basq
 
 That will solve 80% of situations for you. Notice two things:
 
-1. The noun loses the final `-a` when it goes with **bat**: *kafea* → *kafe bat*.
+1. The noun loses the final `-a` when it goes with **bat**: *kafea* → *kafe bat*. If the `-a` is part of the word and not the article (*gazta*, *tortilla*), it stays: *gazta bat*, *tortilla bat*.
 2. **mesedez** is placed at the end, separated by a pause.
 
 | You ask for | In Basque |
 |---|---|
 | A coffee | *Kafe bat, mesedez.* |
-| A small beer | *Zurito bat, mesedez.* |
+| A zurito (short draft) | *Zurito bat, mesedez.* |
 | A water | *Ur bat, mesedez.* |
-| A red wine | *Ardo gorri bat, mesedez.* |
+| A red wine | *Ardo beltz bat, mesedez.* |
 | A cider | *Sagardo bat, mesedez.* |
 
 ## Variations with verbs

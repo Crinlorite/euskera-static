@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "estó". O verbo *egon* tiene a suya propia conchugación, diferent d''*izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Quiers decir "Estó cansada". Cuál ye a forma natural?
+  prompt: "Quiers decir \"Estó cansada\". Cuál ye a forma natural?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Pa un estau pasacher ("hue estó cansada") fa servir *egon* + *nekatuta* (sin `-a` final).
+  explanation: "Pa un estau pasacher (\"hue estó cansada\") fa servir *egon* + *nekatuta* (sin `-a` final). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* ye incorrecto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contenta)
@@ -115,11 +115,11 @@ En basco bi ha dos verbos ta "ser" y "estar". Ya conoixes **izan** ("ser/estar" 
 | zuek | **zaudete** | estaz |
 | haiek | **daude** | están |
 
-> Fícha-te que ya has visto bella una d'istas formas: en *zer moduz?* a respuesta natural ye *ondo nago* ("estó bien"). As rematanzas s'asemellan a las d'*izan* (*-zu* / *-zue* / *-de*) pero a radiz ye diferent (`nag-`, `daud-`).
+> Con istas formas ya puez contestar a *zer moduz?* con una frase entera: *ondo nago* ("estó bien"). Empecipian igual que as d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero a resta ye diferent.
 
 ## Estaus tipicos: sin -a final
 
-A gran trampa: cuan un adchectivo va con **egon**, **NO** leva l'`-a` final. Compara:
+A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** levan l'`-a` final. Compara:
 
 - **Izan** (cualidat estable): *Yo soi alegre* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estau pasacher): *Yo estó contenta hue* → *Ni pozik nago.* (sin `-a`)
@@ -136,7 +136,7 @@ A gran trampa: cuan un adchectivo va con **egon**, **NO** leva l'`-a` final. Com
 | *ondo* | bien |
 | *gaizki* | mal |
 
-> Belluns d'istos levan formas rematadas en `-ik` (*pozik*, *gaixorik*) u `-ta` (*nekatuta*, *ezkonduta*); atros son adverbios (*ondo*, *gaizki*); atros dreitament parolas invariables (*haserre*, *triste*). Dengún no leva l'`-a` tipica d'os adchectivos con *izan*.
+> Belluns d'istos levan formas rematadas en `-ik` (*pozik*, *gaixorik*) u `-ta` (*nekatuta*, *ezkonduta*); atros son adverbios (*ondo*, *gaizki*); atros son adchectivos usaus sin articlo, como adverbios (*haserre*, *triste*, *lasai*, *urduri*). Dengún no leva l'`-a` tipica d'os adchectivos con *izan*. No ye una regla cheneral d'*egon*: con atros adchectivos sí sentirás l'`-a`, sobre tot en Hegoalde (*Gazia dago zopa* — "a sopa ye salada"; *Oso ona dago* — "ye muit bueno").
 
 ## Frases tipicas
 

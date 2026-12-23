@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: При лекаря "Hartu pilula bat zortzi orduro" означава…
+  prompt: "При лекаря \"Hartu pilula bat zortzi orduan behin\" означава…"
   options:
-  - Изпийте едно хапче в осем
-  - Изпийте едно хапче в продължение на осем часа
-  - Изпийте осем хапчета
-  - Изпийте едно хапче на всеки осем часа
+    - "Изпийте едно хапче в осем"
+    - "Изпийте едно хапче в продължение на осем часа"
+    - "Изпийте осем хапчета"
+    - "Изпийте едно хапче на всеки осем часа"
   answer: 3
-  explanation: 'Наставката *-ro* към единица за време показва редовна честота: *zortzi orduro* = на всеки осем часа.'
+  explanation: "*Behin* = веднъж: *zortzi orduan behin* = веднъж на всеки осем часа. Без число отпред се използва наставката *-ero*: *orduero* (на всеки час), *egunero* (всеки ден)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" означава…'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: записвам си час
-  - eu: hartu
-    es: вземам / пия (лекарство)
-  - eu: orduro
-    es: на всеки час
-  - eu: zortzi orduro
-    es: на всеки осем часа
-  - eu: egunero
-    es: всеки ден
-  - eu: jan baino lehen
-    es: преди ядене
-  - eu: jan ondoren
-    es: след ядене
-  - eu: hobeto
-    es: по-добре (нареч.)
-  - eu: okerrago
-    es: по-зле (нареч.)
-  - eu: berdin
-    es: същото
-  - eu: errezeta
-    es: рецепта
-  - eu: baja
-    es: болничният
-  - eu: kontsulta
-    es: кабинетът, прегледът
+    - { eu: "hitzordua eskatu", es: "записвам си час" }
+    - { eu: "hartu", es: "вземам / пия (лекарство)" }
+    - { eu: "orduero", es: "на всеки час" }
+    - { eu: "zortzi orduan behin", es: "на всеки осем часа" }
+    - { eu: "egunero", es: "всеки ден" }
+    - { eu: "jan baino lehen", es: "преди ядене" }
+    - { eu: "jan ondoren", es: "след ядене" }
+    - { eu: "hobeto", es: "по-добре (нареч.)" }
+    - { eu: "okerrago", es: "по-зле (нареч.)" }
+    - { eu: "berdin", es: "същото" }
+    - { eu: "errezeta", es: "рецепта" }
+    - { eu: "baja", es: "болничният" }
+    - { eu: "kontsulta", es: "кабинетът, прегледът" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ exercises:
 
 Варианти:
 
-- *Hitzordua eman ahal didazu?* — Може ли да ми дадете час?
+- *Hitzordua emango didazu?* — Може ли да ми дадете час?
 - *Larrialdietara joan behar dut.* — Трябва да отида в спешното.
 - *Bihar goizerako badago tarterik?* — Има ли свободен час за утре сутринта?
 
-## Честота с -**ro**
+## Честота с -**ero** / -**ro**
 
-За "на всеки X" баският използва наставката **-ro** към съществителното за време:
+За "всеки + единица време" баският добавя към съществителното за време наставката **-ero** (**-ro**, ако завършва на *-a*, *-e* или *-i*). Ако отпред има число, наставката не се използва: казва се *X orduan behin* ("веднъж на всеки X часа"):
 
 | Български | Euskera |
 |---|---|
-| На всеки час | *orduro* |
-| На всеки два часа | *bi orduro* |
-| На всеки осем часа | *zortzi orduro* |
+| На всеки час | *orduero* |
+| На всеки два часа | *bi orduan behin* |
+| На всеки осем часа | *zortzi orduan behin* |
 | Всеки ден | *egunero* |
 | Всяка седмица | *astero* |
 | Всеки месец | *hilero* |
 | Всяка година | *urtero* |
 
-> Това е същото *-ro*, което вече използваше в *egunero* (всеки ден) в A1. Тук просто го разширяваш към часове и други единици.
+> Това е същата наставка, която вече използваше в *egunero* (всеки ден) в A1. Тук я разширяваш към други единици (*orduero*, *astero*, *hilero*, *urtero*); ако отпред има число, запомни: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Преди / след ядене
 
@@ -143,7 +130,7 @@ exercises:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

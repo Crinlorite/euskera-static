@@ -128,7 +128,7 @@ Die Grundformel lautet **(Bezugspunkt)-(r)en + Position**. Der Bezugspunkt nimmt
 | **elizaren atzean** | hinter der Kirche |
 | **parkearen ondoan** | neben dem Park |
 | **kutxaren barruan** | in der Kiste |
-| **bi mendien artean** | zwischen zwei Bergen |
+| **bi mendien artean** | zwischen den zwei Bergen |
 
 Muster: Zuerst der Bezugspunkt, **dann** die Position. Es ist genau umgekehrt wie im Deutschen.
 
@@ -142,7 +142,7 @@ Muster: Zuerst der Bezugspunkt, **dann** die Position. Es ist genau umgekehrt wi
 
 ## Ortsadverbien: hemen / hor / han
 
-Um schnell auf etwas zu zeigen, gibt es drei Adverbien — und Achtung, es sind **drei Entfernungen**, nicht zwei wie im Deutschen:
+Um schnell auf etwas zu zeigen, gibt es drei Adverbien — es sind **drei Entfernungen**, dieselben wie im Deutschen (*hier / da / dort*):
 
 | Baskisch | Deutsch | Wann |
 |---|---|---|

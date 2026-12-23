@@ -127,7 +127,7 @@ exercises:
 
 > *Beldur naiz autoz joateko.* — 我害怕坐车去。
 
-## 使用 *NOR-NORI* 表达情感：*lotsa ematen dit*
+## 使用 *eman*（NOR-NORI-NORK）表达情感：*lotsa ematen dit*
 
 一种非常巴斯克式的表达：情感“使你感到”：
 
@@ -239,7 +239,7 @@ exercises:
 
 当A2考试要求你发表观点时，请遵循这个模板：
 
-> **1. Nire ustez** + 主题 + **-(e)la**.
+> **1. Nire ustez**，+ 看法（普通句子）。或者：**Uste dut** + 看法 + **-(e)la**。
 >
 > **2. Alde batetik**, + 理由1 + **-lako**.
 >

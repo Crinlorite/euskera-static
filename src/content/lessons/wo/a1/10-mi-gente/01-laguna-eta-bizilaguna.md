@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: xarit
-  - eu: bizilaguna
-    es: dëkkandoo
-  - eu: ikaskidea
-    es: moroomu ekol
-  - eu: lankidea
-    es: moroomu liggéey
-  - eu: ezaguna
-    es: ku xame
-  - eu: koadrila
-    es: mbooloom xarit
+    - { eu: "laguna", es: "xarit" }
+    - { eu: "bizilaguna", es: "dëkkandoo" }
+    - { eu: "ikaskidea", es: "moroomu ekol" }
+    - { eu: "lankidea", es: "moroomu liggéey" }
+    - { eu: "ezaguna", es: "ku xame" }
+    - { eu: "kuadrilla", es: "mbooloom xarit" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Kan mooy sa "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (liggéey) + "kide" (moroom) = "moroomu liggéey".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: Sama mbooloom xarit = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" ab baat la ñu jële ci espàñool "cuadrilla", te ci Euskal Herria lu am solo la ci dundu askan.'
+  prompt: "Sama mbooloom xarit = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" ab baat la ñu jële ci espàñool \"cuadrilla\", te ci Euskal Herria lu am solo la ci dundu askan."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: xarit
-  - eu: lagun mina
-    es: xarit bu xóot
-  - eu: bizilaguna
-    es: dëkkandoo
-  - eu: auzokidea
-    es: dëkkandoo (ci gox)
-  - eu: auzoa
-    es: gox
-  - eu: ikaskidea
-    es: moroomu ekol
-  - eu: lankidea
-    es: moroomu liggéey
-  - eu: ezaguna
-    es: ku xame
-  - eu: ezezaguna
-    es: ku xamewul
-  - eu: koadrila
-    es: mbooloom xarit
-  - eu: koadrilakide
-    es: cër bu mbooloo mi
-  - eu: bikotekidea
-    es: kopël
-  - eu: nire ondoko bizilaguna
-    es: sama dëkkandoo bu ci wet
-  - eu: gazteen koadrila
-    es: mbooloom ndaw yi
+    - { eu: "laguna", es: "xarit" }
+    - { eu: "lagun mina", es: "xarit bu xóot" }
+    - { eu: "bizilaguna", es: "dëkkandoo" }
+    - { eu: "auzokidea", es: "dëkkandoo (ci gox)" }
+    - { eu: "auzoa", es: "gox" }
+    - { eu: "ikaskidea", es: "moroomu ekol" }
+    - { eu: "lankidea", es: "moroomu liggéey" }
+    - { eu: "ezaguna", es: "ku xame" }
+    - { eu: "ezezaguna", es: "ku xamewul" }
+    - { eu: "kuadrilla", es: "mbooloom xarit" }
+    - { eu: "kuadrillakide", es: "cër bu mbooloo mi" }
+    - { eu: "bikotekidea", es: "kopël" }
+    - { eu: "nire ondoko bizilaguna", es: "sama dëkkandoo bu ci wet" }
+    - { eu: "gazteen kuadrilla", es: "mbooloom ndaw yi" }
 ---
 
 Ci unites bii, nit ñi nga wër: **bizilagunak** (dëkkandoo), **lagunak** (xarit), ñi ci liggéey ak ñi ci ekol. Euskera am na baat yu leer ngir xàjjante xeeti jokkoo yii, te yu bare ñoo bokk sufiks (suffixe) **`-kide`** ("moroom").
@@ -120,11 +99,11 @@ Ci euskera, dafa am solo. Maanaam "moroom":
 
 Ci waxtaan bu bés, dees na leen boole, waaye ci mbir yu ñaw (ndaje yu mbooloo, yëgle ci bunt) **bizilaguna** la gëna feeñ.
 
-## Koadrila — lu ëpp mbooloom xarit
+## Kuadrilla — lu ëpp mbooloom xarit
 
-**Koadrila** ab aada la bu Euskal Herria: mbooloom xarit yu tëj, bu ñu faral a sos ci ndaw, te mu des ay at yu bare.
+**Kuadrilla** ab aada la bu Euskal Herria: mbooloom xarit yu tëj, bu ñu faral a sos ci ndaw, te mu des ay at yu bare.
 
-- **Nire koadrilarekin afaltzera noa.** — Damay dem reer ak sama mbooloom xarit.
-- **Bera nire koadrilakidea da.** — Cër la ci sama mbooloo.
+- **Nire kuadrillarekin afaltzera noa.** — Damay dem reer ak sama mbooloom xarit.
+- **Bera nire kuadrillakidea da.** — Cër la ci sama mbooloo.
 
-> **Kàddu ci aada:** wuute gi ci diggante "xarit" ak "koadrila" mooy mbooloo mi dafay dajee **bu faral** (ayubés bu ne), am na ay aadaam (añu dibéer, xew yi ci dëkk, wër ci bar yu ñu xam), te lu bare dañu koy donn: doom yi dañuy xamanté, di sos seen mbooloo, toppu waajur yi.
+> **Kàddu ci aada:** wuute gi ci diggante "xarit" ak "kuadrilla" mooy mbooloo mi dafay dajee **bu faral** (ayubés bu ne), am na ay aadaam (añu dibéer, xew yi ci dëkk, wër ci bar yu ñu xam), te lu bare dañu koy donn: doom yi dañuy xamanté, di sos seen mbooloo, toppu waajur yi.

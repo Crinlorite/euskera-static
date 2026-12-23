@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "nincs X". A -rik partitívuszt tagadásban, határozatlan főnevekkel használjuk.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Igen, van = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" egybeolvadva: a "ba al dago…?" kérdésre adott tipikus igenlő válasz.'
+  prompt: "Igen, van = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" egybeolvadva: a \"ba al dago…?\" kérdésre adott tipikus igenlő válasz. Jó a \"badaude\" is (ha többen vannak) és a \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Tagadás: Itt nincs pékség = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'A kulcsfontosságú különbség a "dago" és a "badago" között:'
+  prompt: "A kulcsfontosságú különbség a \"dago\" és a \"badago\" között:"
   options:
-  - dago = van (valahol); badago = van-e? vagy Igen, van
-  - nincs különbség
-  - a dago jelen idő, a badago múlt idő
-  - a badago csak többes szám
+    - "dago = van (valahol); badago = van-e? vagy Igen, van"
+    - "nincs különbség"
+    - "a dago jelen idő, a badago múlt idő"
+    - "a badago csak többes szám"
   answer: 0
-  explanation: A "Dago" a semleges "van (valahol)" alak. A "Bada(go)" hozzáadja a létezés árnyalatát; jellemzően kérdésekben (Ba al dago?) és igenlő válaszokban (Bai, badago).
+  explanation: "A \"Dago\" a semleges \"van (valahol)\" alak. A \"Ba-\" egy \"igen\", az igéhez tapadva; ezért jelenik meg az eldöntendő kérdésekben (Ba al dago?) és az igenlő válaszokban (Bai, badago), amelyek annyira gyakoriak, amikor azt mondjuk, van-e valami."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Hol van a bár?
 ---
 
-Magyarul egyetlen szót, a "van" szót használjuk két különböző gondolatra: a **létezésre** ("van gyógyszertár a környéken?") és a **helyre** ("a gyógyszertár a Fő utcán van"). A baszk ezt a kettőt nagyon világosan megkülönbözteti, és ezt érdemes korán rögzíteni.
+Magyarul egyetlen szót, a "van" szót használjuk két gondolatra: a **létezésre** ("van gyógyszertár a környéken?") és a **helyre** ("a gyógyszertár a Fő utcán van"). A baszk mindkettőre ugyanazt az igét, az *egon* igét használja, de a mondat formája nagyon világosan megkülönbözteti őket, és ezt érdemes korán rögzíteni.
 
 ## Létezés vagy hely
 
 | Gondolat | Baszk minta | Példa |
 |---|---|---|
-| **Létezés** ("van, létezik") | **bada(go)** + partitív főnév | *Auzoan **badago** tabernarik?* — Van valami bár a környéken? |
+| **Létezés** ("van, létezik") | **bada(go)** + főnév (kérdésben partitívuszban; állításban *bat*tal vagy számmal) | *Auzoan **badago** tabernarik?* — Van valami bár a környéken? |
 | **Hely** (valahol lenni) | konkrét főnév + hely + **dago** | *Taberna kalean **dago***. — A bár az utcán van. |
 
 Ha azt kérdezed, hogy valami **létezik**-e (nem azt, hogy hol van, hanem hogy van-e), a **bada(go)** szerkezetet használd.
@@ -166,4 +165,4 @@ Miután megerősítették, hogy létezik, természetes, hogy megkérdezed, **hol
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Emlékeztető trükk:** a *létezéshez* gondolj a "**ba**" (= "van") + dago/daude szerkezetre. A *helyhez* csak a sima *dago*/*daude* alakra. A `-rik` pedig szinte mindig megjelenik, ha valamiről határozatlanul beszélsz vagy kérdezel.
+> **Emlékeztető trükk:** a *létezéshez* gondolj a "**ba**"-ra (egy "igen", az igéhez tapadva: *badago* = "igen, van") + dago/daude. A *helyhez* csak a sima *dago*/*daude* alakra. A `-rik` kérdésben és tagadásban jelenik meg, mindig egyes számú igével (*Ba al dago tabernarik?*, *Ez dago tabernarik*); állításban *bat* vagy szám áll (*taberna bat badago*).

@@ -102,7 +102,7 @@ Para falar de plans hai que dominar os marcadores temporais. Aquí tes os do eix
 | *gaur* | hoxe |
 | *bihar* | mañá |
 | *etzi* | pasado mañá |
-| *etziluma / etzidamu* | "tras-pasado mañá" (pouco usado) |
+| *etzidamu* | "tras-pasado mañá" (pouco usado) |
 
 Tres palabras curtas (*atzo, gaur, bihar*) e *etzi* — con iso resolves case calquera conversa cotiá sobre datas.
 

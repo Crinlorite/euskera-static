@@ -175,7 +175,7 @@ Una d'as formulas mas útils pa A2:
 | M'he ixuplidau | *Ahaztu zait* |
 | M'he ixuplidau as claus | *Giltzak ahaztu zaizkit* |
 | Le s'ixuplida tot | *Dena ahazten zaio* |
-| Que no se te ixuplide! | *Ez zaizula ahaztu!* |
+| No lo ixuplides! | *Ez ahaztu!* |
 
 ## Mini-dialgo
 
@@ -191,6 +191,6 @@ Una d'as formulas mas útils pa A2:
 
 1. **O subchecto ergativo NO existe aquí.** No digas *\*Nik gustatzen dut* (ye un error muit común): ye *Niri gustatzen zait*. A persona no ye a que actúa.
 2. **Concordancia NOR.** Si a cosa ye plural, l'auxiliar ye plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Bellas rechions fan servir atras variants** (*zaidak, zaidan* en hitano), pero en *batua* as formas estándar son as d'a tabla.
+3. **Existe antimás un tractamiento de confianza, o *hitanoa* u *hika***, con formas propias (*zait* → *zaidak / zaidan*, seguntes se charre a un hombre u a una muller). Tamién ye *batua*, pero solo se fa servir entre chent muit cercana; en A2 basta con saber que existe y fer servir as formas d'a tabla.
 
 > **Nota cultural:** os fablants de basco gosan abusar (con carinyo) de *iruditzen zait* pa opinar con bella cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ye a versión basca d'o "me pareix que..." matizau.

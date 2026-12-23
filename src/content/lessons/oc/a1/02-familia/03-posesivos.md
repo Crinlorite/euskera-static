@@ -51,7 +51,7 @@ Es possessius en basc se plaçen **dauant deth substantiu**, com en aranés. Non
 |---|---|---|---|
 | ni | **nire** | nire ama | era mia maire |
 | zu | **zure** | zure aita | eth tòn pair |
-| hura | **bere** | bere arreba | era sua sòr (d'eth/era) |
+| hura | **bere** | bere arreba | era sua sòr (d'eth) |
 | gu | **gure** | gure etxea | era nòsta casa |
 | zuek | **zuen** | zuen lagunak | es vòsti amics |
 | haiek | **beren** | beren autoa | era sua veitura (d'eri) |
@@ -65,4 +65,4 @@ Combine çò qu'as aprés entà descríuer era tua familha:
 - *Nire aita Mattin da.* — Eth mèn pair ei Mattin.
 - *Zure ama nongoa da?* — De on ei era tua maire?
 - *Bere arreba Donostiakoa da.* — Era sua sòr ei de Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Es nòsti grands viuen en Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Es nòsti grands viuen en Bilbao.

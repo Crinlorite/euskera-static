@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Entà díder "ven" (a ua persona, informau) en basc, quina forma utilizas?
+  prompt: "Entà díder \"ven\" a ua persona (zu) en basc, quina forma utilizas?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* ei era forma sintètica der imperatiu de *etorri* (vier) entà *zu*. Ei era forma naturau en òrdes e demanes.'
+  explanation: "*Zatoz* ei era forma sintètica der imperatiu de *etorri* (vier) entà *zu*. Ei era forma naturau en òrdes e demanes."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" signifique…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'Er imperatiu afirmatiu mès utilizat se forme simplament damb eth participi: *hartu* (pren), *eseri* (sei-te). Eth "per favor" ei *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Dona-me er aigua, per favor = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "dona-me" (forma der imperatiu NOR-NORI-NORK damb *eman*, adreçat a *zu* e a *niri*).'
+  prompt: "Dona-me er aigua, per favor = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"dona-me\" (forma der imperatiu NOR-NORI-NORK damb *eman*, adreçat a *zu* e a *niri*). Tanben vau eth participi sol: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Quauqui vèrbs plan frequents an fòrmes sintètiques especifiques entar imperat
 |---|---|---|
 | *etorri* (vier) | **Zatoz** | **Zatozte** |
 | *joan* (anar) | **Zoaz** | **Zoazte** |
-| *ekarri* (portar) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (portar) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (emportar) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (èster) | **Egon** / **Lasai** (tranquil!) | **Egon** |
+| *egon* (èster) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ Er imperatiu ei era forma estandard en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nòta culturau:** en basc eth ton **autoritari** der imperatiu s'atenue damb era entonacion e eth contèxte, non tantes viatges damb perifrasis ("poderies..."). Acompanhar er òrde damb *mesedez* o damb un sorríder sòl èster pro. Se vòs quauquarren de mès cortés, ditz *eman ahal didazu...?* (me pòdes dar...?).
+> **Nòta culturau:** en basc eth ton **autoritari** der imperatiu s'atenue damb era entonacion e eth contèxte, non tantes viatges damb perifrasis ("poderies..."). Acompanhar er òrde damb *mesedez* o damb un sorríder sòl èster pro. Se vòs quauquarren de mès cortés, demande en futur: *emango didazu...?* / *emango al didazu...?* (me des...?, me daràs...?).

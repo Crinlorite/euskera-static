@@ -102,7 +102,7 @@ Pa charrar de plans cal dominar os marcadors temporals. Aquí tiens os de l'eixe
 | *gaur* | hue |
 | *bihar* | maitín |
 | *etzi* | pasau maitín |
-| *etziluma / etzidamu* | "oatro pasau maitín" (poco emplegau) |
+| *etzidamu* | "oatro pasau maitín" (poco emplegau) |
 
 Tres parolas curtas (*atzo, gaur, bihar*) y *etzi* — con ixo resuelves cuasi qualsequier conversa cotidiana sobre datas.
 

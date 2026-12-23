@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = 「（私は）います」。動詞 *egon* は *izan* とは異なる、独自の活用をします。'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: 「私は疲れています」と言いたいです。自然な言い方はどれですか？
+  prompt: "「私は疲れています」と言いたいです。自然な言い方はどれですか？"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: 一時的な状態（「今日は疲れている」など）には *egon* + *nekatuta*（語末の `-a` なし）を使います。
+  explanation: "一時的な状態（「今日は疲れている」など）には *egon* + *nekatuta*（語末の `-a` なし）を使います。*izan* なら *nekatua naiz* と言います。*nekatuta naiz* は誤りです。"
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (マイアレンは喜んでいます)
@@ -115,11 +115,11 @@ exercises:
 | zuek | **zaudete** | （あなたたちは）います |
 | haiek | **daude** | （彼ら/彼女ら/それらは）います、あります |
 
-> これらの形のいくつかはすでに見覚えがあるかもしれません。*zer moduz?* に対する自然な答えは *ondo nago*（「元気です」）です。語尾は *izan* のもの（*-zu* / *-zue* / *-de*）に似ていますが、語幹は異なります（`nag-`、`daud-`）。
+> これらの形があれば、*zer moduz?* に文全体で答えられます：*ondo nago*（「元気です」）。*izan* と同じように始まります（**n**aiz / **n**ago、**z**ara / **z**aude、**d**a / **d**ago、**g**ara / **g**aude）が、残りは異なります。
 
 ## 典型的な状態：語末の -a なし
 
-大きな注意点：形容詞が **egon** と一緒に使われるとき、語末の `-a` は**つきません**。比べてみましょう：
+大きな注意点：**egon** と一緒に使う状態の語（*pozik*、*nekatuta*、*lasai*…）には、語末の `-a` は**つきません**。比べてみましょう：
 
 - **Izan**（永続的な性質）：*Ni alai**a** naiz.* → 私は陽気です。（`-a` あり）
 - **Egon**（一時的な状態）：*Ni pozik nago.* → 私は（今）嬉しいです。（`-a` なし）
@@ -136,7 +136,7 @@ exercises:
 | *ondo* | 元気で、調子が良くて |
 | *gaizki* | 調子が悪くて |
 
-> このように、`-ik` で終わる形（*pozik*, *gaixorik*）や `-ta` で終わる形（*nekatuta*, *ezkonduta*）があります。ほかにも副詞（*ondo*, *gaizki*）や、変化しない単語（*haserre*, *triste*）もあります。どれも *izan* と共に使う形容詞の典型的な `-a` はつきません。
+> このように、`-ik` で終わる形（*pozik*, *gaixorik*）や `-ta` で終わる形（*nekatuta*, *ezkonduta*）があります。ほかにも副詞（*ondo*, *gaizki*）や、副詞のように冠詞なしで使う形容詞（*haserre*, *triste*, *lasai*, *urduri*）もあります。どれも *izan* と共に使う形容詞の典型的な `-a` はつきません。これは *egon* の一般規則ではありません。ほかの形容詞では `-a` を耳にします。特に Hegoalde でです（*Gazia dago zopa* — 「スープは塩辛い」、*Oso ona dago* — 「とてもおいしい」）。
 
 ## 典型的な文
 

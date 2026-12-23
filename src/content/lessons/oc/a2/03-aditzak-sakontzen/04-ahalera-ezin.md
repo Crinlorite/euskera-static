@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* ei era forma de *zaitez* en ahalera = "pòs (intransitiu)". *Etor zaitezke* = pòs vier?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" ei…'
+  prompt: "\"Ezin naiz joan\" ei…"
   options:
-  - Non voi
-  - Non pòdi anar
-  - Non anarè
-  - Non è anat
+    - "Non voi"
+    - "Non pòdi anar"
+    - "Non anarè"
+    - "Non è anat"
   answer: 1
-  explanation: '*Ezin* + vèrb + auxiliar = non poder. *Ezin dut joan* = non pòdi anar.'
+  explanation: "*Ezin* + auxiliar + vèrb = non poder. Er auxiliar ei eth deth vèrb: *joan* va damb *naiz* → *Ezin naiz joan* = non pòdi anar."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: Pòdi hèr açò = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = "jo ac pòdi (NOR-NORK ahalera)".'
+  prompt: "Pòdi hèr açò = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = \"jo ac pòdi (NOR-NORK ahalera)\". Tanben vau *ahal dut*: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: pòdi (ac) [NOR-NORK]
-  - eu: dezakezu
-    es: pòs (ac)
-  - eu: dezake
-    es: pòt (ac)
-  - eu: dezakegu
-    es: podem (ac)
-  - eu: dezakete
-    es: pòden (ac)
-  - eu: naiteke
-    es: pòdi (NOR; anar, vier, èster)
-  - eu: zaitezke
-    es: pòs (NOR)
-  - eu: daiteke
-    es: pòt (NOR)
-  - eu: gaitezke
-    es: podem (NOR)
-  - eu: daitezke
-    es: pòden (NOR)
-  - eu: ezin dut
-    es: non pòdi (NOR-NORK)
-  - eu: ezin naiz
-    es: non pòdi (NOR)
-  - eu: ahal duzu?
-    es: pòs? (varianta colloquiau)
+    - { eu: "dezaket", es: "pòdi (ac) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "pòs (ac)" }
+    - { eu: "dezake", es: "pòt (ac)" }
+    - { eu: "dezakegu", es: "podem (ac)" }
+    - { eu: "dezakete", es: "pòden (ac)" }
+    - { eu: "naiteke", es: "pòdi (NOR; anar, vier, èster)" }
+    - { eu: "zaitezke", es: "pòs (NOR)" }
+    - { eu: "daiteke", es: "pòt (NOR)" }
+    - { eu: "gaitezke", es: "podem (NOR)" }
+    - { eu: "daitezke", es: "pòden (NOR)" }
+    - { eu: "ezin dut", es: "non pòdi (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "non pòdi vier (NOR)" }
+    - { eu: "ahal duzu?", es: "pòs? (varianta colloquiau)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: Pòs vier?
-  - eu: Egin dezakezu
-    es: Ac pòs hèr
-  - eu: Ezin dut etorri
-    es: Non pòdi vier
-  - eu: Ezin nintzen joan
-    es: Non podí anar
-  - eu: Ahal duzu lagundu?
-    es: Pòs ajudar?
-  - eu: Ezin daiteke jakin
-    es: Non se pòt saber
+    - { eu: "Etor zaitezke", es: "Pòs vier?" }
+    - { eu: "Egin dezakezu", es: "Ac pòs hèr" }
+    - { eu: "Ezin naiz etorri", es: "Non pòdi vier" }
+    - { eu: "Ezin nintzen joan", es: "Non podí anar" }
+    - { eu: "Lagundu ahal duzu?", es: "Pòs ajudar?" }
+    - { eu: "Ezin daiteke jakin", es: "Non se pòt saber" }
 ---
 
 Tà díder "pòdi / pòt / podem" en basc as dues opcions, ua **formau** (ahalera damb auxiliar especiau) e ua **colloquiau** (*ahal* damb auxiliar normau). En A2 te conven reconéisher-les totes dues.
@@ -97,14 +77,14 @@ Era mès sencilla e era que mès sentiràs:
 |---|---|
 | Pòs vier? | *Etorri **ahal zara**?* |
 | Pòdi entrar? | *Sartu **ahal naiz**?* |
-| Me pòs ajudar? | *Lagundu **ahal didazu**?* |
+| Ac pòdes veir? | *Ikusi **ahal duzu**?* |
 | Podem parlar damb tu? | *Hitz egin **ahal dugu** zurekin?* |
 
-> En registre escrit o mès formau apareish **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. Ena parla viva *ahal* + auxiliar foncione.
+> *Ahal* non cambie de forma: entath perfècte e eth futur se li ahige **izan / izango**: *jakin ahal izan dut* (è pogut saber), *etorri ahal izango da* (poderà vier). Ac veiràs mès en baish.
 
 ## Opcion 2: era ahalera "veritabla" — *dezaket / naiteke*
 
-Ei era forma sintetica deth mòde potenciau. A dues series, segontes s'eth vèrb ei transitiu o intransitiu.
+Ei eth mòde potenciau pròpriament dit, damb un auxiliar especiau. A dues series, segontes s'eth vèrb ei transitiu o intransitiu.
 
 ### Vèrbs transitius (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ Ei era forma sintetica deth mòde potenciau. A dues series, segontes s'eth vèrb
 >
 > *Hori egia izan daiteke.* — Açò pòt èster vertat.
 
-## Era formula sintetica
+## Era formula damb auxiliar de potenciau
 
 | Tipe | Estructura | Exemple |
 |---|---|---|
 | Transitiu | partizipio (sense terminacion finau tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (pòs liéger eth libre) |
-| Intransitiu | partizipio + *naiteke* etc. | *Etor **zaitezke**?* (pòs vier?) |
+| Intransitiu | partizipio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (pòs vier?) |
 
-> **Detalhe ortografic:** en ahalera, eth partizipio apareish "talhat" en quauqui vèrbs: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. Era terminacion -i finau que. Ei ua marca formau tipica.
+> **Era arraïc deth vèrb:** en ahalera, eth partizipio apareish "talhat" (ei era arraïc o *aditzoina*): se pèrd era terminacion *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tanben *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); es acabadi en *-n* non cambien (*jan → jan*, *egin → egin*). Ei ua marca formau tipica.
 
 ## *Ezin* — non poder
 
 Era negacion dera ahalera a un mot pròpri: **ezin**.
 
-> **ezin + partizipioa + auxiliar**
+> **ezin + auxiliar + verbo**
 
 | Aranés | Basc |
 |---|---|
-| Non pòdi vier | *Ezin **dut etorri*** (NOR-NORK) o *Ezin **naiz etorri*** (NOR) |
+| Non pòdi vier | *Ezin **naiz etorri*** |
 | Non pòdi anar | *Ezin naiz joan* |
 | Non pòs hèr açò | *Ezin duzu hori egin* |
 | Non podí dormir | *Ezin nuen lo egin* |
 | Non se pòt saber | *Ezin da jakin* |
 | Non podem esperar | *Ezin dugu itxaron* |
 
-> *Ezin* seguís eth subjècte e va seguit deth partizipio + auxiliar. Ei fòrça productiu.
+> *Ezin* va dauant der auxiliar (coma *ez*), e eth vèrb quede darrèr: *ezin naiz joan*. Er auxiliar ei eth deth vèrb principau: *naiz* damb *joan, etorri*; *dut* damb *egin, ikusi*. Ei fòrça productiu.
 
 ## En passat: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ Era negacion dera ahalera a un mot pròpri: **ezin**.
 ## Modau vs auxiliar: tres formes de "ac pòs hèr"
 
 1. **Colloquiau:** *Egin ahal duzu.* — Era mès naturau en parlar.
-2. **Sintetica:** *Egin dezakezu.* — Mès formau o escrita.
+2. **Damb auxiliar de potenciau:** *Egin dezakezu.* — Mès formau o escrita.
 3. **Negativa damb ezin:** *Ezin duzu egin.* — Tà "non ac pòs hèr".
 
 Totes tres conviven. En A2 produsís es dues prumères e reconeish-les totes.
@@ -192,7 +172,7 @@ Totes tres conviven. En A2 produsís es dues prumères e reconeish-les totes.
 
 ## Exemples quotidians
 
-- *Lagundu ahal didazu, mesedez?* — Me pòs ajudar?
+- *Lagunduko didazu, mesedez?* — M'ajudes, per favor? (entà demanar un favor s'emplegue eth futur, non *ahal*)
 - *Bihar ezin naiz etorri.* — Deman non pòdi vier.
 - *Hau uler dezaket.* — Açò ac pòdi enténer.
 - *Ezin duzu hori egin.* — Non pòs hèr açò.
@@ -207,4 +187,4 @@ Totes tres conviven. En A2 produsís es dues prumères e reconeish-les totes.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nòta pedagogica:** en A2 çò de mès util ei saber emplegar ben *ezin dut/naiz* tà "non pòdi" e *ahal duzu?* tà premanar. Es formes sintetiques (*dezaket, naiteke*) es anaràs integrant damb era lectura. Era unitat B1 es aprigondís.
+> **Nòta pedagogica:** en A2 çò de mès util ei saber emplegar ben *ezin dut* / *ezin naiz etorri* tà "non pòdi" e *ahal duzu?* tà premanar. Es formes d'ahalera (*dezaket, naiteke*) es anaràs integrant damb era lectura. Era unitat B1 es aprigondís.

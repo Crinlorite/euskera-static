@@ -14,7 +14,7 @@ curriculum:
 - id: a2-environment
   title: Mediu înconjurător (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
 - id: a2-civic-life
-  title: Viață socială și civică (auzoa, herria, partehartzea, boluntariotza, jaiak)
+  title: Viață socială și civică (auzoa, herria, parte-hartzea, boluntariotza, jaiak)
 - id: a2-agintera-intro
   title: 'Imperativul (agintera): forme de bază afirmative (zatoz, hartu, joan zaitez)'
 - id: a2-agintera-uses
@@ -34,7 +34,7 @@ curriculum:
 - id: a2-past-imperfect
   title: 'Imperfectul: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
-  title: 'Contrastul burutua/ez burutua: fapte punctuale vs. obiceiuri și descrieri din trecut'
+  title: 'Contrastul burutua/ez-burutua: fapte punctuale vs. obiceiuri și descrieri din trecut'
 - id: a2-past-progressive
   title: 'Trecutul continuu (puntukaria): -tzen ari nintzen / nenbilen'
 - id: a2-nor-nori-nork
@@ -144,6 +144,6 @@ curriculum:
 - id: a2-jobs-extended
   title: Profesii (vocabular extins) (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
 - id: a2-festivals
-  title: Sărbători și tradiții (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+  title: Sărbători și tradiții (San Joan sua, Olentzero, Korrika, jai herrikoiak)
 - id: a2-routines-compare
   title: Compararea rutinelor și obiceiurilor (lehen... orain..., bertan... bestea... )

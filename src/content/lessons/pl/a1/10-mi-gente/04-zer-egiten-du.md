@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Jak powiesz „Pracuje w szpitalu”?
+  prompt: "Jak powiesz „Pracuje w szpitalu”?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: „Ospitalean” = w szpitalu (miejscownik -ean), „lan egiten du” = pracuje (3. osoba).
+  explanation: "„Ospitalean” = w szpitalu (ospitale + miejscownik -an), „lan egiten du” = pracuje (3. osoba)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Mieszka w Pampelunie = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '„Bizi da” = mieszka (dosłownie: „mieszka, żyje”). Dla 1. osoby byłoby „bizi naiz”.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: „Bera euskaltegian lan egiten du” — do jakiego zawodu najlepiej pasuje?
+  prompt: "„Berak euskaltegian lan egiten du” — do jakiego zawodu najlepiej pasuje?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Jeśli ktoś pracuje w euskaltegi, najprawdopodobniej jest nauczycielem/nauczycielką (irakaslea).
+  explanation: "Jeśli ktoś pracuje w euskaltegi, najprawdopodobniej jest nauczycielem/nauczycielką (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Ma 40 lat = Berrogei urte ___.
@@ -110,7 +110,7 @@ Sufiks **`-(e)an`** („w”) znasz już z lekcji o dzielnicy i o miejscu zamies
 
 | Miejsce | Zdanie |
 |---|---|
-| ospitala (szpital) | *ospitale**an** lan egiten du* |
+| ospitalea (szpital) | *ospitale**an** lan egiten du* |
 | eskola (szkoła) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (biuro) | *bulego**an** lan egiten du* |

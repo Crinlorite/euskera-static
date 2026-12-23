@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (littéralement : "celui de onze heures") est cet en-cas de milieu de matinée, une coutume très basque.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Manger (verbe) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = manger. Forme de base de l''infinitif.'
+  prompt: "Manger (verbe) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = manger (en général). Forme de base de l'infinitif. Pour le repas de midi, *bazkaldu* convient aussi."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Boire (verbe) = ___.

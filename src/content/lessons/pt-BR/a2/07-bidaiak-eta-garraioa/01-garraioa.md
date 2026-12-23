@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: de trem
-  - eu: autobusez
-    es: de ônibus
-  - eu: hegazkinez
-    es: de avião
-  - eu: kotxez
-    es: de carro
-  - eu: oinez
-    es: andando
-  - eu: bizikletaz
-    es: de bicicleta
+    - { eu: "trenez", es: "de trem" }
+    - { eu: "autobusez", es: "de ônibus" }
+    - { eu: "hegazkinez", es: "de avião" }
+    - { eu: "autoz", es: "de carro" }
+    - { eu: "oinez", es: "andando" }
+    - { eu: "bizikletaz", es: "de bicicleta" }
 ---
 
 Começa a unidade sobre viagens. Primeira parada: **os meios de transporte** e os verbos para usá-los. Com o instrumental *-z* que você já conhece do A1, dizer "de trem" ou "de bicicleta" é um sufixo.
@@ -100,7 +94,7 @@ Começa a unidade sobre viagens. Primeira parada: **os meios de transporte** e o
 | O ônibus | *autobusa* | *autobusez* |
 | O avião | *hegazkina* | *hegazkinez* |
 | O barco | *itsasontzia* | *itsasontziz* |
-| O carro | *kotxea / autoa* | *kotxez / autoz* |
+| O carro | *autoa* (coloquial: *kotxea*) | *autoz* |
 | A bicicleta | *bizikleta* | *bizikletaz* |
 | A pé | — | *oinez* |
 

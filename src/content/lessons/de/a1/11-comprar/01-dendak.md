@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* kommt von *arrain* (Fisch). Das Suffix *-ra* zeigt das Ziel an: „ich gehe zum Fischgeschäft“.'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: Die Metzgerei = ___ (ganzes Wort, im Singular mit Artikel).
-  answers:
-  - harategia
-  - Harategia
-  explanation: Von *haragi* (Fleisch) + *-tegi* (Ort, Variante von *-degi*) + *-a* (Artikel).
+  prompt: "Die Metzgerei = ___ (ganzes Wort, im Singular mit Artikel)."
+  answers: ["harategia", "Harategia"]
+  explanation: "Von *haragi* (Fleisch) + *-tegi* (Ort; in manchen Wörtern, nach *n* oder *l*, ist es *-degi*) + *-a* (Artikel)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Wenn du im Baskenland einkaufen gehst, hat jedes Produkt oft sein eigenes Fachge
 | *hipermerkatua* | Hypermarkt | große Supermärkte |
 | *azoka* / *plaza* | Markt / Marktplatz | verschiedene Stände |
 
-## Der versteckte Hinweis: *-degi*
+## Der versteckte Hinweis: *-tegi* / *-degi*
 
-Viele Geschäftsnamen enden auf **-degi**, ein altes Suffix, das „Ort, an dem es ... gibt“ bedeutet:
+Viele Geschäftsnamen enden auf **-tegi** (oder **-degi** nach *n* oder *l*, wie in *okindegi* und *arrandegi*), ein altes Suffix, das „Ort, an dem es ... gibt“ bedeutet:
 
 - *ogi* (Brot) → **okindegia** (Bäckerei)
 - *haragi* (Fleisch) → **harategia** (Metzgerei)
 - *arrain* (Fisch) → **arrandegia** (Fischgeschäft)
 - *gozo* (süß) → **gozotegia** (Konditorei)
 
-> Wenn du das Muster *-degi* entdeckst, kannst du andere Geschäfte erkennen, auch wenn du sie noch nie zuvor gesehen hast.
+> Wenn du das Muster *-tegi* / *-degi* entdeckst, kannst du andere Geschäfte erkennen, auch wenn du sie noch nie zuvor gesehen hast.
 
 ## Andere nützliche Orte
 

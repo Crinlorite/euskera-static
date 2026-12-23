@@ -24,14 +24,14 @@ exercises:
   explanation: Stała cecha → *izan* + przymiotnik z `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Aby powiedzieć "Dziś Maialen jest wesoła / zadowolona (to stan)", używamy…
+  prompt: "Aby powiedzieć \"Dziś Maialen jest wesoła / zadowolona (to stan)\", używamy…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Stan przejściowy → *egon* + słowo bez `-a`. *pozik* to naturalny wybór.
+  explanation: "Stan przejściowy → *egon* + słowo bez `-a`. *pozik* to naturalny wybór."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Mój tata jest nerwowy (taki jest) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ To prawdopodobnie najtrudniejsze do uchwycenia rozróżnienie na poziomie A1 w j
 | Kiedy mówisz o… | Czasownik | Przymiotnik z końcówką `-a` |
 |---|---|---|
 | **Jaki ktoś jest zawsze** (cecha, opis) | **izan** | tak (*alaia*, *altua*) |
-| **Jaki jest teraz** (stan, chwila) | **egon** | nie (*pozik*, *nekatuta*) |
+| **Jaki jest teraz** (stan, chwila) | **egon** | nie przy słowach stanu (*pozik*, *nekatuta*, *urduri*) |
 
 ## Przykłady w parach
 
@@ -109,7 +109,7 @@ Zobacz, jak zmienia się wybrane słowo w zależności od tego, czy mówisz o ce
 | *Urduria naiz.* (Jestem nerwowa z natury) | *Urduri nago.* (Jestem dziś zdenerwowana) |
 | *Lasaia da.* (Jest spokojny) | *Lasai dago.* (Jest teraz spokojny) |
 | *Ona da.* (Jest dobrym człowiekiem) | *Ondo dago.* (Ma się dobrze) |
-| *Gaixoa da.* (Jest chorowity) | *Gaixorik dago.* (Jest chory) |
+| *Gaixotia da.* (Jest chorowity) | *Gaixorik dago.* (Jest chory) |
 
 > Uwaga: **alaia** i **pozik** oba tłumaczy się jako "wesoły/zadowolony", ale nie są one wymienne. *Alaia* opisuje charakter; *pozik* chwilowy nastrój.
 
@@ -130,4 +130,4 @@ Zobacz, jak zmienia się wybrane słowo w zależności od tego, czy mówisz o ce
 - **Nolakoa zara?** → opisz swój charakter / wygląd (użycie *izan*).
 - **Nola zaude?** lub **Zer moduz?** → powiedz, jak się dziś czujesz (użycie *egon*).
 
-> **Uwaga:** w języku polskim powiedzielibyśmy "jestem nerwowy" w obu przypadkach, nie zmieniając słowa. W baskijskim słowo się zmienia (*urduria* vs *urduri*). Na początku jest to trudne, ale z codzienną praktyką wchodzi w nawyk. Jeśli masz wątpliwości podczas prawdziwej rozmowy, bezpiecznym wyjściem jest użycie *egon* ze słowem, które się nie zmienia: *haserre nago*, *triste nago*, *nekatuta nago* — to zawsze działa.
+> **Uwaga:** w języku polskim powiedzielibyśmy "jestem nerwowy" w obu przypadkach, nie zmieniając słowa. W baskijskim słowo się zmienia (*urduria* vs *urduri*). Na początku jest to trudne, ale z codzienną praktyką wchodzi w nawyk. Jeśli masz wątpliwości podczas prawdziwej rozmowy, bezpiecznym wyjściem jest użycie *egon* z jedną z tych form bez rodzajnika: *haserre nago*, *triste nago*, *nekatuta nago* — to zawsze działa.

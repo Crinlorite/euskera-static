@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = recepcja (od *hartu*, otrzymywać). Pozostałe: basen, kuchnia i winda.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: Zrobiłem/am rezerwację na dwie noce = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = zrobić rezerwację. *Bi gauetarako* = na dwie noce (celownik -rako).'
+  prompt: "Zrobiłem/am rezerwację na dwie noce = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = zrobić rezerwację. *Bi gautarako* = na dwie noce (celownik: przy *bi* słowo *gau* stoi w formie nieokreślonej, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: O której godzinie trzeba opuścić pokój? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ Wiesz już, jak dotrzeć na miejsce; teraz czas na **spanie**. Od hotelu po wiej
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Dzień dobry, chciałbym/chciałabym zrobić rezerwację na następny weekend.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Poproszę pokój dwuosobowy na dwie noce.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Poproszę pokój dwuosobowy na dwie noce.
 >
-> ***Gosaria barne** dago?* — Czy śniadanie jest wliczone w cenę?
+> ***Gosaria barne** da?* — Czy śniadanie jest wliczone w cenę?
 >
 > ***Zenbat da gaua**?* — Ile kosztuje noc?
 
@@ -116,7 +115,7 @@ Gramatycznym zagadnieniem tej lekcji jest **celownik (destinativus) -rako / -eta
 
 ## W recepcji
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

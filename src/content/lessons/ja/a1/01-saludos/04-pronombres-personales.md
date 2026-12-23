@@ -46,14 +46,14 @@ exercises:
   explanation: あなたたち = zuek; 動詞の形は「zarete」です。
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: 「私は学生ではありません」は、どう言いますか？
+  prompt: "「私は学生ではありません」は、どう言いますか？"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: バスク語の否定文の語順は「主語 + ez + 動詞 + 補語」です。
+  explanation: "バスク語の否定文の語順は「主語 + ez + 動詞 + 補語」です。"
 ---
 
 標準バスク語（*euskara batua*）には7つの人称代名詞があります：

@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = платформа. Объявления по громкой связи на станциях Euskotren и Renfe повторяют это целый день: *2. nasatik aterako da* (отправится со 2-й платформы).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: Во сколько отправляется следующий поезд? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (отправляться) в настоящем времени: zer ordutan **ateratzen** da? Для прибытия: *iristen da*.'
+  prompt: "Во сколько отправляется следующий поезд? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (отправляться) в настоящем времени: zer ordutan **ateratzen** da? Для прибытия: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Автобус опаздывает = autobusa berandu ___.
@@ -135,7 +134,7 @@ exercises:
 | Русский | Euskera |
 |---|---|
 | Опаздывает | *berandu dabil* |
-| Прибывает вовремя | *garaiz iritsi da* |
+| Прибыл(а) вовремя | *garaiz iritsi da* |
 | Отменён | *bertan behera geratu da* |
 | Забастовка | *greba dago* |
 

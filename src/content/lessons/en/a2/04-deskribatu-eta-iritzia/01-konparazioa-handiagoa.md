@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adjective + -agoa: *txikia → txikiagoa* (smaller).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: This house is bigger than that one = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'The particle *baino* is placed **between** the two compared terms. Its order: *X baino Y-agoa*.'
+  prompt: "This house is bigger than that one = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "The particle *baino* comes right **after** the second term of the comparison (the one that follows \"than\" in English): *hura baino handiagoa* = bigger than that one."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparing is one of the most common acts of language: *this one is bigger than t
 
 > **X baino Y-AGO(A)**
 
-- **baino** is placed between the two compared terms — it's equivalent to "than".
+- **baino** is equivalent to "than" and comes right after the second term of the comparison (X): *Olatz **baino** altuagoa* = taller than Olatz.
 - **-ago** is added to the adjective or adverb (like the English "-er").
 - If it goes with a definite noun, the adjective takes its usual **-a**: *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparing is one of the most common acts of language: *this one is bigger than t
 | Smaller | *txiki**agoa*** |
 | More expensive | *garesti**agoa*** |
 | Prettier | *polit**agoa*** |
-| Faster | *azkar**agoa*** |
+| Faster | *azkarr**agoa*** |
 
 ## Example sentences
 
@@ -110,7 +109,7 @@ Comparing is one of the most common acts of language: *this one is bigger than t
 | The coffee is more expensive than the tea | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi runs faster than me | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Word order:** in Basque, the "than" (*baino*) goes between the two things being compared, not after the adjective. **X baino Y-agoa** is literally "X than Y-more".
+> **Word order:** in Basque, the "than" (*baino*) comes after what you are comparing with and before the adjective, not after the adjective. **X baino Y-agoa** is literally "X than Y-more".
 
 ## Irregular adjectives
 
@@ -137,7 +136,7 @@ When you compare **actions** or **quantities**, *gehiago / gutxiago* works as an
 | He/She studies less than before | *Lehen **baino gutxiago** ikasten du* |
 | I eat more fruit than vegetables | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* and *gutxiago* go **before** the verb (*gehiago ikasten du*) and **after** the noun (*fruta gehiago*), and *baino* keeps its place between the two terms.
+> *Gehiago* and *gutxiago* come **after** the noun (*fruta gehiago*) and, if there is no noun, before the verb (*gehiago ikasten du*); *baino* stays in its place, after the second term (*barazkiak baino*).
 
 ## Comparative with adverbs
 
@@ -156,9 +155,9 @@ When you compare **actions** or **quantities**, *gehiago / gutxiago* works as an
 
 ## Negation: "less than"
 
-For "less than", the natural formula is **gutxiago + baino**:
+For "less than", the natural formula is **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander works less than I do.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander works less than I do.
 
 Or with the comparative inverted:
 

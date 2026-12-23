@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = 小径（bide + zidor，狭窄的路）。真正的登山者走的路。'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: 河流流经山谷 = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = 山谷；加上 -tik 后缀：haranetik。提示给了你单词；你来填写词根。'
+  prompt: "河流流经山谷 = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = 山谷；加上 -tik 后缀：haran**e**tik（辅音后，普通名词要插入一个连接的 -e-；对比 mendi → menditik）。"
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: 我们从山顶下来了 = gailurretik ___ gara.

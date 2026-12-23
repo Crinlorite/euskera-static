@@ -106,7 +106,7 @@ This is **the fundamental rule** of Basque and the main difficulty of this unit:
 | Intransitive (NOR) | NO | *izan* (naiz/zara/da…) | *joan naiz* (I have gone) |
 | Transitive (NOR-NORK) | YES | *ukan* (dut/duzu/du…) | *jan dut* (I have eaten something) |
 
-> **Practical tip:** if you can ask "what?" after the verb (what have I eaten? what have I seen?), it's transitive and takes *dut*. If you can't ("what have I gone?" doesn't work), it's intransitive and takes *naiz*.
+> **Practical tip:** if you can ask "what?" after the verb (what have I eaten? what have I seen?), it's transitive and takes *dut*. If you can't ("what have I gone?" doesn't work), it's intransitive and takes *naiz*. Watch out: verbs formed with *egin* (*lan egin*, *lo egin*, *hitz egin*) take *dut* even though English doesn't allow the "what?": *lan egin dut*, *lo egin dut*.
 
 ## Basic intransitive verbs
 

@@ -127,7 +127,7 @@ exercises:
 
 > *Beldur naiz autoz joateko.* — 차로 가는 것이 무서워요.
 
-## *NOR-NORI*와 함께 쓰는 감정: *lotsa ematen dit*
+## *eman*(NOR-NORI-NORK)와 함께 쓰는 감정: *lotsa ematen dit*
 
 매우 바스크어다운 표현 방식입니다: 감정이 당신에게 '주어지는' 형태입니다:
 
@@ -239,7 +239,7 @@ exercises:
 
 A2 레벨에서 의견을 말하라는 요청을 받으면 이 템플릿을 따르세요:
 
-> **1. Nire ustez** + 주제 + **-(e)la**.
+> **1. Nire ustez**, + 의견(평범한 문장). 또는: **Uste dut** + 의견 + **-(e)la**.
 >
 > **2. Alde batetik**, + 이유1 + **-lako**.
 >

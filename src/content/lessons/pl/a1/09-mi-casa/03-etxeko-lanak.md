@@ -27,14 +27,14 @@ exercises:
     es: wyrzucać śmieci
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Jak powiesz „zmywać naczynia”?
+  prompt: "Jak powiesz „zmywać naczynia”?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: „Ontziak garbitu” (dosłownie „czyścić naczynia”) = zmywać. Mówi się również „harrikoa egin”.
+  explanation: "„Ontziak garbitu” (dosłownie „czyścić naczynia”) = zmywać. Mówi się również „harrikoa egin”."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: „Ohea jantzi” to...
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: obowiązki domowe
-  - eu: garbitu
-    es: sprzątać / czyścić
-  - eu: prestatu
-    es: przygotowywać
-  - eu: jaso
-    es: zbierać / sprzątać
-  - eu: lisatu
-    es: prasować
-  - eu: ohea jantzi
-    es: ścielić łóżko
-  - eu: ontziak garbitu
-    es: zmywać naczynia
-  - eu: harrikoa egin
-    es: zmywać (wyrażenie)
-  - eu: arropa lisatu
-    es: prasować ubrania
-  - eu: arropa zabaldu
-    es: wieszać pranie
-  - eu: zaborra atera
-    es: wyrzucać śmieci
-  - eu: erosketak egin
-    es: robić zakupy
-  - eu: xurgagailua pasa
-    es: odkurzać
-  - eu: bazkaria prestatu
-    es: przygotowywać jedzenie
-  - eu: txakurra paseatu
-    es: wyprowadzać psa
-  - eu: Nork egiten du?
-    es: Kto to robi?
-  - eu: egunero
-    es: codziennie
-  - eu: astean behin
-    es: raz w tygodniu
+    - { eu: "etxeko lanak", es: "obowiązki domowe" }
+    - { eu: "garbitu", es: "sprzątać / czyścić" }
+    - { eu: "prestatu", es: "przygotowywać" }
+    - { eu: "jaso", es: "zbierać / sprzątać" }
+    - { eu: "lisatu", es: "prasować" }
+    - { eu: "ohea jantzi", es: "ścielić łóżko" }
+    - { eu: "ontziak garbitu", es: "zmywać naczynia" }
+    - { eu: "harrikoa egin", es: "zmywać (wyrażenie)" }
+    - { eu: "arropa lisatu", es: "prasować ubrania" }
+    - { eu: "arropa zabaldu", es: "wieszać pranie" }
+    - { eu: "zaborra atera", es: "wyrzucać śmieci" }
+    - { eu: "erosketak egin", es: "robić zakupy" }
+    - { eu: "xurgagailua pasatu", es: "odkurzać" }
+    - { eu: "bazkaria prestatu", es: "przygotowywać jedzenie" }
+    - { eu: "txakurra paseatu", es: "wyprowadzać psa" }
+    - { eu: "Nork egiten du?", es: "Kto to robi?" }
+    - { eu: "egunero", es: "codziennie" }
+    - { eu: "astean behin", es: "raz w tygodniu" }
 ---
 
 W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lanak** (obowiązkach domowych). W języku baskijskim czasowniki zazwyczaj podaje się w formie **imiesłowu** (partizipioa) (imiesłowu) (`-tu`, `-i`, `-n`), która jest formą „słownikową”: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lan
 |---|---|
 | Ścielić łóżko | *ohea jantzi* |
 | Zmywać naczynia | *ontziak garbitu* / *harrikoa egin* |
-| Odkurzać | *xurgagailua pasa* |
+| Odkurzać | *xurgagailua pasatu* |
 | Wieszać pranie | *arropa zabaldu* |
 | Prasować ubrania | *arropa lisatu* |
 | Sprzątać łazienkę | *komuna garbitu* |
@@ -125,7 +107,7 @@ W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lan
 
 ## Od formy słownikowej do teraźniejszości
 
-Gdy czynność powtarza się regularnie (codziennie, co tydzień…), czasownik zmienia formę na `-tzen` + czasownik posiłkowy **dut/duzu/du…** (który już znasz z *ukan*):
+Gdy czynność powtarza się regularnie (codziennie, co tydzień…), czasownik zmienia formę na `-tzen` lub `-ten` (tę z jednostki 7) + czasownik posiłkowy **dut/duzu/du…** (który już znasz z *ukan*):
 
 | Osoba | Przykład | Polski |
 |---|---|---|
@@ -134,7 +116,7 @@ Gdy czynność powtarza się regularnie (codziennie, co tydzień…), czasownik 
 | Berak | *Aitak bazkaria **prestatzen du**.* | Mój tata przygotowuje jedzenie. |
 | Guk | *Guk erosketak **egiten ditugu**.* | My robimy zakupy. |
 
-> W tej lekcji nie musisz opanowywać całej koniugacji. Zapamiętaj schemat **`-tzen` + dut/du**, aby mówić o rutynowych czynnościach.
+> W tej lekcji nie musisz opanowywać całej koniugacji. Zapamiętaj schemat **`-t(z)en` + dut/du**, aby mówić o rutynowych czynnościach.
 
 ## Częstotliwość
 

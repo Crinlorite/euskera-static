@@ -176,13 +176,13 @@ Az összehasonlítások árnyalására:
 | Valamivel | *zerbait / zertxobait* | *Zertxobait txikiagoa* (valamivel kisebb) |
 | Jóval | *dezente* | *Dezente hobea* (jóval jobb) |
 | Sokkal | *askoz* | *Askoz hobea* (sokkal jobb) |
-| Sokkal-sokkal | *askoz hobea / askoz garestiagoa* | |
+| Sokkal-sokkal | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Ez a ház sokkal nagyobb a tiédnél.
 >
 > *Pixka bat goizago etorriko naiz.* — Egy kicsit korábban jövök.
 
-## *Hain... ezen* / *hainbeste...* (választékos)
+## *Hain... ezen* (választékos) / *hainbeste...*
 
 Bár túlmutat a szigorú A2-n, érdemes felismerni:
 

@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adjectiu + -agoa: *txikia → txikiagoa* (mès petit/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Aguesta casa ei mès grana qu'aquera = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'Era particula *baino* se plaçe **entre** es dus tèrmes comparadi. Eth sòn òrde: *X baino Y-agoa*.'
+  prompt: "Aguesta casa ei mès grana qu'aquera = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "Era particula *baino* va just **darrèr** deth dusau tèrme dera comparason (eth que en aranés seguís a \"que\"): *hura baino handiagoa* = mès gran qu'aquera."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu
 
 > **X baino Y-AGO(A)**
 
-- **baino** se plaçe entre es dus tèrmes comparadi — equival a "que".
+- **baino** equival a "que" e va just darrèr deth dusau tèrme dera comparason (X): *Olatz **baino** altuagoa* = mès naut qu'Olatz.
 - **-ago** s'apond ar adjectiu o advèrbi (coma er "-er" anglés).
 - S'acompanhe un substantiu determinat, er adjectiu pòrte era sua **-a** abituau: *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu
 | Mès petit | *txiki**agoa*** |
 | Mès car | *garesti**agoa*** |
 | Mès polit | *polit**agoa*** |
-| Mès rapid | *azkar**agoa*** |
+| Mès rapid | *azkarr**agoa*** |
 
 ## Frases tipe
 
@@ -110,7 +109,7 @@ Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu
 | Eth cafè ei mès car qu'eth tè | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corr mès rapid que jo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Òrde:** en basc eth "que" (*baino*) se plaçe entre es dues causes comparades, non darrèr der adjectiu. **X baino Y-agoa** literaument "X que Y-mès".
+> **Òrde:** en basc eth "que" (*baino*) va darrèr d'açò damb qué se compare e dauant der adjectiu, non darrèr der adjectiu. **X baino Y-agoa** literaument "X que Y-mès".
 
 ## Adjectius irregulars
 
@@ -137,7 +136,7 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* foncione coma a
 | Estudie mens qu'abans | *Lehen **baino gutxiago** ikasten du* |
 | Mengi mès fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* e *gutxiago* se plaçen **abans** deth vèrb (*gehiago ikasten du*) e **darrèr** deth substantiu (*fruta gehiago*), e *baino* contunhe en sòn lòc entre es dus tèrmes.
+> *Gehiago* e *gutxiago* van **darrèr** deth substantiu (*fruta gehiago*) e, se non i a substantiu, dauant deth vèrb (*gehiago ikasten du*); *baino* contunhe en sòn lòc, darrèr deth dusau tèrme (*barazkiak baino*).
 
 ## Comparatiu damb advèrbis
 
@@ -156,9 +155,9 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* foncione coma a
 
 ## Negacion: "mens que"
 
-Tà "mens que", era formula naturau ei **gutxiago + baino**:
+Tà "mens que", era formula naturau ei **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander trabalhe mens que jo.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander trabalhe mens que jo.
 
 O ben damb eth comparatiu invertit:
 

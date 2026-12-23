@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — 週末のことです。直訳は「週の終わり」です。'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: 「月曜日にジムへ行きます」 = ___ kiroldegira noa.
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: 曜日に付く *-(e)an* は「～に」を意味します。*Astelehenean* は「月曜日に」です。
+  prompt: "「月曜日にスポーツセンターへ行きます」 = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "曜日に付く *-(e)an* は「～に」を意味します。*Astelehenean* は「月曜日に」です。"
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: 「毎週月曜日」 = ___
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | 土曜日 | larun + bata |
 | *igandea* | 日曜日 | 歴史的な祝日 |
 
-> **覚えるためのヒント：** **aste**（週）という単語は、平日の曜日の一番最初に出てきます。*Astelehen-*、*astear-*、*asteazken-* は、まるで週の初め、真ん中、終わりを声に出して数えているかのようです。
+> **覚えるためのヒント：** **aste**（週）という単語は、平日の曜日の一番最初に出てきます。*Astelehen-*、*astearte-*、*asteazken-* は、まるで週の初め、真ん中、終わりを声に出して数えているかのようです。
 
 ## 「月曜日に」と言うには — 接尾辞 `-(e)an`
 
@@ -117,7 +115,7 @@ exercises:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ exercises:
 - *larunbatero* — 毎週土曜日
 - *egunero* — 毎日
 - *astero* — 毎週
-- *astebururo* — 毎週末
+- *asteburuero* — 毎週末
 
 ## 曜日 + アクティビティ：例文
 
 | バスク語 | 日本語 |
 |---|---|
-| *Astelehenean kiroldegira noa.* | 月曜日にジムへ行きます。 |
+| *Astelehenean kiroldegira noa.* | 月曜日にスポーツセンターへ行きます。 |
 | *Asteartean euskara klasea dut.* | 火曜日にバスク語の授業があります。 |
 | *Ostiralean parranda egiten dugu.* | 金曜日に飲みに出かけます。 |
 | *Larunbatean familiaren etxera joango naiz.* | 土曜日に実家（家族の家）へ行きます。 |

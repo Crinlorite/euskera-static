@@ -39,10 +39,9 @@ exercises:
   explanation: 'Deoarece complementul este la plural (sarrerak), auxiliarul este la plural: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander avea o mașină roșie = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* la trecutul sintetic, persoana a 3-a singular = *zeukan*.'
+  prompt: "Lander avea o mașină roșie = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* la trecutul sintetic, persoana a 3-a singular = *zeukan*. Este corect și *zuen* (de la *ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Această lecție extinde timpul trecut la verbele **NOR-NORK** (tranzitive: eu �
 | zuek | **zenuten** | voi l-ați |
 | haiek | **zuten** | ei/ele l-au |
 
-> Formele se termină **întotdeauna în -n**, iar prima literă este marca persoanei: **n-** (eu), **z-** (tu/voi/ei), **g-** (noi).
+> Formele se termină **întotdeauna în -n**, iar prima literă este marca persoanei: **n-** (eu), **z-** (tu, el/ea, voi, ei), **g-** (noi).
 
 ## Complement la plural — *nituen*
 
@@ -142,10 +141,10 @@ Două verbe foarte frecvente păstrează forma **sintetică** la trecut, la fel 
 
 | Pronume | Forma | Română |
 |---|---|---|
-| ni | **neukan** | eu aveam |
-| zu | **zeneukan** | tu aveai |
-| hura | **zeukan** | el/ea avea |
-| gu | **geneukan** | noi aveam |
+| nik | **neukan** | eu aveam |
+| zuk | **zeneukan** | tu aveai |
+| hark | **zeukan** | el/ea avea |
+| guk | **geneukan** | noi aveam |
 | zuek | **zeneukaten** | voi aveați |
 | haiek | **zeukaten** | ei/ele aveau |
 
@@ -153,10 +152,10 @@ Două verbe foarte frecvente păstrează forma **sintetică** la trecut, la fel 
 
 | Pronume | Forma | Română |
 |---|---|---|
-| ni | **nekien** | eu știam |
-| zu | **zenekien** | tu știai |
-| hura | **zekien** | el/ea știa |
-| gu | **genekien** | noi știam |
+| nik | **nekien** | eu știam |
+| zuk | **zenekien** | tu știai |
+| hark | **zekien** | el/ea știa |
+| guk | **genekien** | noi știam |
 | zuek | **zenekiten** | voi știați |
 | haiek | **zekiten** | ei/ele știau |
 
@@ -182,7 +181,7 @@ Două verbe foarte frecvente păstrează forma **sintetică** la trecut, la fel 
 >
 > *Ez genituen sarrerak erosi.* — Nu am cumpărat biletele.
 
-> Când complementul este negat, de obicei apare la partitiv: *filmik, ezer, txikirik*. Este același *-rik* pe care l-ai văzut la A1.
+> Când obiectul unei fraze negative este nedefinit, de obicei apare la partitiv (**-ik** după consoană, **-rik** după vocală): *filmik*, *ogirik*. *Ezer* („nimic”) nu primește sufix: este un pronume propriu negațiilor și întrebărilor. Este același partitiv pe care l-ai văzut la A1.
 
 ## Mini-narațiune
 

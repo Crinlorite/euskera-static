@@ -109,7 +109,7 @@ Until now, you asked directly: *Etorriko da?* Now you'll learn to ask **indirect
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-How to attach the **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (If it ends in a vowel, -n; otherwise, -en. Your ear will get it on its own in a couple of days.)
+How to attach the **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (There is no one-line rule: *da, gara, zara, dira* change the *-a* for *-en*; *du, dago* and those ending in a consonant add *-en*; those that end in a person marker —*duzu, dugu, dute*— and *dauka* take only *-n*; a final *-t* becomes *-da-*. Your ear will get it on its own in a couple of days.)
 
 ## "Ea" — the wildcard word
 
@@ -149,6 +149,6 @@ Don't confuse the indirect question with the indirect statement (unit 04):
 
 > *Esan dit etorriko **dela**.* — He/she told me **that** he/she will come. (statement → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — He/she asked me **if** I will come. (question → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — He/she asked me **if** he/she will come. (question → **-n**)
 
 **That = -la · If = (ea) -n.** With that cheat sheet, this lesson is in the bag.

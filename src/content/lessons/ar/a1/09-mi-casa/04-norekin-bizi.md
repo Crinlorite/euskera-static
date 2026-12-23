@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: وحيد/وحيدة
-  - eu: lagunarekin
-    es: مع صديق/ة
-  - eu: gurasoekin
-    es: مع الوالدين
-  - eu: bikotekidearekin
-    es: مع الشريك/ة
-  - eu: anaiarekin
-    es: مع أخ
-  - eu: pisukideekin
-    es: مع زملاء السكن
+    - { eu: "bakarrik", es: "وحيد/وحيدة" }
+    - { eu: "lagunarekin", es: "مع الصديق/ة" }
+    - { eu: "gurasoekin", es: "مع الوالدين" }
+    - { eu: "bikotekidearekin", es: "مع الشريك/ة" }
+    - { eu: "anaiarekin", es: "مع الأخ" }
+    - { eu: "pisukideekin", es: "مع زملاء السكن" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: اللاحقة -rekin (للمصاحبة) تعني...
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: مع من تعيش؟
-  - eu: bakarrik bizi naiz
-    es: أعيش بمفردي
-  - eu: gurasoekin bizi naiz
-    es: أعيش مع والديّ
-  - eu: lagunarekin bizi naiz
-    es: أعيش مع صديق/ة
-  - eu: lagunekin bizi naiz
-    es: أعيش مع أصدقائي
-  - eu: bikotekidearekin
-    es: مع شريكي/شريكتي
-  - eu: senarrarekin
-    es: مع زوجي
-  - eu: emaztearekin
-    es: مع زوجتي
-  - eu: anaiarekin / arrebarekin
-    es: مع أخي / أختي
-  - eu: pisukidea
-    es: زميل/ة سكن
-  - eu: txakurrarekin
-    es: مع الكلب
-  - eu: katuarekin
-    es: مع القطة
-  - eu: alokairuan bizi naiz
-    es: أعيش في شقة مستأجرة
-  - eu: nire pisua da
-    es: إنها شقتي (مملوكة)
+    - { eu: "Norekin bizi zara?", es: "مع من تعيش؟" }
+    - { eu: "bakarrik bizi naiz", es: "أعيش بمفردي" }
+    - { eu: "gurasoekin bizi naiz", es: "أعيش مع والديّ" }
+    - { eu: "lagunarekin bizi naiz", es: "أعيش مع صديقي/صديقتي" }
+    - { eu: "lagunekin bizi naiz", es: "أعيش مع أصدقائي" }
+    - { eu: "bikotekidearekin", es: "مع شريكي/شريكتي" }
+    - { eu: "senarrarekin", es: "مع زوجي" }
+    - { eu: "emaztearekin", es: "مع زوجتي" }
+    - { eu: "anaiarekin / arrebarekin", es: "مع أخي / أختي" }
+    - { eu: "pisukidea", es: "زميل/ة سكن" }
+    - { eu: "txakurrarekin", es: "مع الكلب" }
+    - { eu: "katuarekin", es: "مع القطة" }
+    - { eu: "alokairuan bizi naiz", es: "أعيش في شقة مستأجرة" }
+    - { eu: "nire pisua da", es: "إنها شقتي (مملوكة)" }
 ---
 
 أحد الأسئلة الأساسية للتعرف على شخص ما هو **Norekin bizi zara?** — "مع من تعيش؟". تستخدم الإجابة اللاحقة **`-(r)ekin`**، وتسمى **soziatiboa** (للمصاحبة)، وهي تعادل "مع" للمصاحبة في اللغة الباسكية.
@@ -99,7 +79,7 @@ exercises:
 | txakurra (الكلب) | **txakurrarekin** | مع الكلب |
 | bikotekidea (الشريك/ة) | **bikotekidearekin** | مع الشريك/ة |
 
-> مع أسماء العلم ومع *bat*، تُضاف **-(e)kin** مباشرةً، بدون أداة: *Miren + ekin → Mirenekin* (مع Miren)، *lagun batekin* (مع صديق).
+> مع أسماء العلم ومع *bat*، تُضاف **-(r)ekin** مباشرةً، بدون أداة (*-ekin* بعد حرف ساكن، *-rekin* بعد حرف علة): *Miren + ekin → Mirenekin* (مع Miren)، *Ane + rekin → Anerekin* (مع Ane)، *lagun batekin* (مع صديق).
 
 ## الجمع
 
@@ -137,7 +117,7 @@ exercises:
 
 ## محادثة نموذجية
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

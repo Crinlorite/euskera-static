@@ -39,10 +39,9 @@ exercises:
   explanation: 'Com que l''objecte és plural (sarrerak), l''auxiliar va en plural: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: En Lander tenia un cotxe vermell = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* en passat sintètic, 3a persona singular = *zeukan*.'
+  prompt: "En Lander tenia un cotxe vermell = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* en passat sintètic, 3a persona singular = *zeukan*. També és correcte *zuen* (d'*ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Aquesta lliçó amplia el passat als verbs **NOR-NORK** (transitius: jo el, tu e
 | zuek | **zenuten** | vosaltres el |
 | haiek | **zuten** | ells el |
 
-> Les formes acaben **sempre en -n**, i la primera lletra és la marca de persona: **n-** (jo), **z-** (tu/vosaltres/ells), **g-** (nosaltres).
+> Les formes acaben **sempre en -n**, i la primera lletra és la marca de persona: **n-** (jo), **z-** (tu, ell/ella, vosaltres, ells), **g-** (nosaltres).
 
 ## Objecte plural — *nituen*
 
@@ -142,10 +141,10 @@ Dos verbs molt freqüents mantenen la forma **sintètica** en passat, igual que 
 
 | Pronom | Forma | Català |
 |---|---|---|
-| ni | **neukan** | jo tenia |
-| zu | **zeneukan** | tu tenies |
-| hura | **zeukan** | ell/ella tenia |
-| gu | **geneukan** | teníem |
+| nik | **neukan** | jo tenia |
+| zuk | **zeneukan** | tu tenies |
+| hark | **zeukan** | ell/ella tenia |
+| guk | **geneukan** | teníem |
 | zuek | **zeneukaten** | teníeu |
 | haiek | **zeukaten** | tenien |
 
@@ -153,10 +152,10 @@ Dos verbs molt freqüents mantenen la forma **sintètica** en passat, igual que 
 
 | Pronom | Forma | Català |
 |---|---|---|
-| ni | **nekien** | jo sabia |
-| zu | **zenekien** | tu sabies |
-| hura | **zekien** | ell/ella sabia |
-| gu | **genekien** | sabíem |
+| nik | **nekien** | jo sabia |
+| zuk | **zenekien** | tu sabies |
+| hark | **zekien** | ell/ella sabia |
+| guk | **genekien** | sabíem |
 | zuek | **zenekiten** | sabíeu |
 | haiek | **zekiten** | sabien |
 
@@ -182,7 +181,7 @@ Dos verbs molt freqüents mantenen la forma **sintètica** en passat, igual que 
 >
 > *Ez genituen sarrerak erosi.* — No vam comprar les entrades.
 
-> Quan l'objecte va negat, sol aparèixer en partitiu: *filmik, ezer, txikirik*. És el mateix *-rik* que vas veure a l'A1.
+> Quan l'objecte d'una frase negativa és indefinit, sol aparèixer en partitiu (**-ik** rere consonant, **-rik** rere vocal): *filmik*, *ogirik*. *Ezer* ("res") no porta sufix: és un pronom propi de negatives i preguntes. És el mateix partitiu que vas veure a l'A1.
 
 ## Mini-narració
 

@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: 在医生那里，“Hartu pilula bat zortzi orduro” 的意思是……
+  prompt: "在医生那里，“Hartu pilula bat zortzi orduan behin” 的意思是……"
   options:
-  - 八点吃一片药
-  - 吃一片药，持续八小时
-  - 吃八片药
-  - 每八小时吃一片药
+    - "八点吃一片药"
+    - "吃一片药，持续八小时"
+    - "吃八片药"
+    - "每八小时吃一片药"
   answer: 3
-  explanation: 后缀 *-ro* 用在小时后表示规律的频率：*zortzi orduro* = 每八小时。
+  explanation: "*Behin* = 一次：*zortzi orduan behin* = 每八小时一次。前面没有数字时使用后缀 *-ero*：*orduero*（每小时），*egunero*（每天）。"
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: “Hobeto nago” 的意思是……
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: 预约
-  - eu: hartu
-    es: 吃 / 拿
-  - eu: orduro
-    es: 每小时
-  - eu: zortzi orduro
-    es: 每八小时
-  - eu: egunero
-    es: 每天
-  - eu: jan baino lehen
-    es: 饭前
-  - eu: jan ondoren
-    es: 饭后
-  - eu: hobeto
-    es: 更好（副词）
-  - eu: okerrago
-    es: 更糟（副词）
-  - eu: berdin
-    es: 一样
-  - eu: errezeta
-    es: 处方
-  - eu: baja
-    es: 病假
-  - eu: kontsulta
-    es: 诊室，就诊
+    - { eu: "hitzordua eskatu", es: "预约" }
+    - { eu: "hartu", es: "吃 / 拿" }
+    - { eu: "orduero", es: "每小时" }
+    - { eu: "zortzi orduan behin", es: "每八小时" }
+    - { eu: "egunero", es: "每天" }
+    - { eu: "jan baino lehen", es: "饭前" }
+    - { eu: "jan ondoren", es: "饭后" }
+    - { eu: "hobeto", es: "更好（副词）" }
+    - { eu: "okerrago", es: "更糟（副词）" }
+    - { eu: "berdin", es: "一样" }
+    - { eu: "errezeta", es: "处方" }
+    - { eu: "baja", es: "病假" }
+    - { eu: "kontsulta", es: "诊室，就诊" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ exercises:
 
 其他说法：
 
-- *Hitzordua eman ahal didazu?* — 您能给我预约吗？
+- *Hitzordua emango didazu?* — 您能给我预约吗？
 - *Larrialdietara joan behar dut.* — 我需要去看急诊。
 - *Bihar goizerako badago tarterik?* — 明天早上有空位吗？
 
-## 使用 -**ro** 表示频率
+## 使用 -**ero** / -**ro** 表示频率
 
-要表示“每隔X时间”，巴斯克语在时间名词后使用后缀 **-ro**：
+要表示“每 + 时间单位”，巴斯克语在时间名词后加后缀 **-ero**（如果以 *-a*、*-e* 或 *-i* 结尾则为 **-ro**）。如果前面有数字，则不用这个后缀，而说 *X orduan behin*（“每 X 小时一次”）：
 
 | 中文 | Euskera |
 |---|---|
-| 每小时 | *orduro* |
-| 每两小时 | *bi orduro* |
-| 每八小时 | *zortzi orduro* |
+| 每小时 | *orduero* |
+| 每两小时 | *bi orduan behin* |
+| 每八小时 | *zortzi orduan behin* |
 | 每天 | *egunero* |
 | 每周 | *astero* |
 | 每月 | *hilero* |
 | 每年 | *urtero* |
 
-> 这和你A1学过的 *egunero*（每天）中的 *-ro* 是同一个。这里只是把它扩展到小时和其他单位。
+> 这和你A1学过的 *egunero*（每天）中的后缀是同一个。这里把它扩展到其他单位（*orduero*、*astero*、*hilero*、*urtero*）；如果前面有数字，记住：*bi orduan behin*、*zortzi orduan behin*。
 
 ## 饭前/饭后
 
@@ -143,7 +130,7 @@ exercises:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

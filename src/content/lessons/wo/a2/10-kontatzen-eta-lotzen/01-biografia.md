@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" maanaam mooy…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" maanaam mooy…"
   options:
-  - Ci 1990, damaa dëkk Vitoria
-  - Juddu naa ci 1990 ci Vitoria
-  - Soppi naa kër jëm Vitoria ci 1990
-  - Liggéey naa ci Vitoria ba 1990
+    - "Ci 1990, damaa dëkk Vitoria"
+    - "Juddu naa ci 1990 ci Vitoria"
+    - "Soppi naa kër jëm Vitoria ci 1990"
+    - "Liggéey naa ci Vitoria ba 1990"
   answer: 1
-  explanation: '*Jaio* = juddu: jaio nintzen = juddu naa. Ak at ci inesif: 1990**ean** (ci 1990).'
+  explanation: "*Jaio* = juddu: jaio nintzen = juddu naa. Ak at ci inesif: 1990**ean** (ci 1990; *hamar* jeex na ci konsonan: xoolal 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Ban mooy TËGG bu doon bu benn dund?
@@ -109,7 +109,7 @@ Unites bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu 
 
 ## Bés yi ak jamono yi
 
-> *1990**ean** jaio nintzen.* — Juddu naa ci 1990. (at + -ean)
+> *1990**ean** jaio nintzen.* — Juddu naa ci 1990. (at + *-ean* bu lim bi jeexee ci konsonan bu ñu koy jàng, ni 1990ean; *-an* bu mu jeexee ci vokàl, ni 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Ci ndaw-ndoorteem dëkk na ci Pamplona.
 >

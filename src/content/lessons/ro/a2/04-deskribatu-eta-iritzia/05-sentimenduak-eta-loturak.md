@@ -127,7 +127,7 @@ Unele sentimente profunde se formează cu *izan*:
 
 > *Beldur naiz autoz joateko.* — Mi-e frică să merg cu mașina.
 
-## Sentimente cu *NOR-NORI*: *lotsa ematen dit*
+## Sentimente cu *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 O formulă foarte specifică limbii basce: sentimentul „îți dă”:
 
@@ -239,7 +239,7 @@ Acestea sunt construcții care apar în orice examen A2:
 
 Când ți se cere să-ți exprimi opinia la A2, urmează acest șablon:
 
-> **1. Nire ustez** + tema + **-(e)la**.
+> **1. Nire ustez**, + opinie (frază normală). Sau: **Uste dut** + opinie + **-(e)la**.
 >
 > **2. Alde batetik**, + motiv1 + **-lako**.
 >

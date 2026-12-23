@@ -72,7 +72,7 @@ curriculum:
   - { id: movement-verbs, title: 'Verbos de movimiento joan, etorri, ibili (sintéticos: noa/zoaz, nator/zatoz, nabil/zabiltza)' }
   - { id: nora-allative, title: 'Caso NORA: -ra (dirección, destino) — Etxera noa, Bilbora doa' }
   - { id: nondik-ablative, title: 'Caso NONDIK: -tik (origen, procedencia del movimiento) — Etxetik nator' }
-  - { id: instrumental-z, title: 'Instrumental -z para transporte y modo (oinez, kotxez, autobusez, trenez, bizikletaz)' }
+  - { id: instrumental-z, title: 'Instrumental -z para transporte y modo (oinez, autoz, autobusez, trenez, bizikletaz)' }
   - { id: route-instructions, title: 'Instrucciones de ruta (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)' }
   # Casa y vida doméstica
   - { id: home-rooms, title: 'Habitaciones de la casa (sukaldea, logela, komuna, egongela, sarrera, korridorea)' }
@@ -81,14 +81,14 @@ curriculum:
   - { id: living-arrangements, title: 'Tipos de convivencia (bakarrik, lagunarekin, gurasoekin, bikotekidearekin)' }
   - { id: house-description, title: 'Describir la casa propia (gela kopurua, kokapena, altzariak)' }
   # Vecinos y vida social ampliada
-  - { id: social-relations, title: 'Relaciones sociales (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, koadrila)' }
+  - { id: social-relations, title: 'Relaciones sociales (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, kuadrilla)' }
   - { id: professions-extended, title: 'Profesiones (ampliación: erizaina, polizia, kazetaria, dendaria, mekanikaria)' }
   - { id: third-person-introductions, title: 'Presentar a otra persona (Hau X da, Bera ... da)' }
   - { id: daily-routine-third-person, title: 'Rutina y profesión de otros (Bera medikua da, ospitalean lan egiten du)' }
   # Bar, comida y peticiones
   - { id: bar-ordering, title: 'Pedir en el bar (Kafe bat mesedez, Hartuko dut, Nahi duzu)' }
   - { id: prices, title: 'Precios y cantidades (Zenbat balio du? X euro)' }
-  - { id: pintxos, title: 'Comida típica de bar (pintxoa, ogitartekoa, plater konbinatua, razioa)' }
+  - { id: pintxos, title: 'Comida típica de bar (pintxoa, ogitartekoa, plater konbinatua, errazioa)' }
   # Compras (Gaia 11)
   - { id: shops, title: 'Tipos de tienda (denda, harategia, okindegia, frutadenda, arrandegia, supermerkatua, kutxazaina)' }
   - { id: quantities-units, title: 'Cantidades y unidades (kilo bat, litro erdi, dozena bat, pakete bat)' }

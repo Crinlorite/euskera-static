@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* pochodzi od *arrain* (ryba). Przyrostek *-ra* wskazuje na kierunek: „idę do sklepu rybnego”.'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: Sklep mięsny = ___ (całe słowo, w liczbie pojedynczej z rodzajnikiem).
-  answers:
-  - harategia
-  - Harategia
-  explanation: Od *haragi* (mięso) + *-tegi* (miejsce, wariant *-degi*) + *-a* (rodzajnik).
+  prompt: "Sklep mięsny = ___ (całe słowo, w liczbie pojedynczej z rodzajnikiem)."
+  answers: ["harategia", "Harategia"]
+  explanation: "Od *haragi* (mięso) + *-tegi* (miejsce; w niektórych słowach, po *n* lub *l*, jest to *-degi*) + *-a* (rodzajnik)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Kiedy robisz zakupy w Kraju Basków, każdy produkt ma zazwyczaj swój wyspecjal
 | *hipermerkatua* | hipermarket | duże powierzchnie handlowe |
 | *azoka* / *plaza* | targ / plac | różne stoiska |
 
-## Ukryta wskazówka: *-degi*
+## Ukryta wskazówka: *-tegi* / *-degi*
 
-Wiele nazw sklepów kończy się na **-degi**, starym przyrostkiem oznaczającym „miejsce, gdzie jest...”:
+Wiele nazw sklepów kończy się na **-tegi** (albo **-degi** po *n* lub *l*, jak w *okindegi* i *arrandegi*), starym przyrostkiem oznaczającym „miejsce, gdzie jest...":
 
 - *ogi* (chleb) → **okindegia** (piekarnia)
 - *haragi* (mięso) → **harategia** (sklep mięsny)
 - *arrain* (ryba) → **arrandegia** (sklep rybny)
 - *gozo* (słodki) → **gozotegia** (cukiernia)
 
-> Gdy odkryjesz wzorzec *-degi*, będziesz w stanie rozpoznać inne sklepy, nawet jeśli ich wcześniej nie znasz.
+> Gdy odkryjesz wzorzec *-tegi* / *-degi*, będziesz w stanie rozpoznać inne sklepy, nawet jeśli ich wcześniej nie znasz.
 
 ## Inne przydatne miejsca
 

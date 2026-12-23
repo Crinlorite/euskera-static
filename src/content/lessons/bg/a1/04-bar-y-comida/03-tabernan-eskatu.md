@@ -100,15 +100,15 @@ exercises:
 
 Това решава 80% от ситуациите. Обърни внимание на две неща:
 
-1. Съществителното губи крайното `-a`, когато е с **bat**: *kafea* → *kafe bat*.
+1. Съществителното губи крайното `-a`, когато е с **bat**: *kafea* → *kafe bat*. Ако `-a` е част от думата, а не членът (*gazta*, *tortilla*), остава: *gazta bat*, *tortilla bat*.
 2. **mesedez** се поставя накрая, отделено с пауза.
 
 | Поръчваш | На баски |
 |---|---|
 | Едно кафе | *Kafe bat, mesedez.* |
-| Една малка бира | *Zurito bat, mesedez.* |
+| Zurito (малка чаша) | *Zurito bat, mesedez.* |
 | Една вода | *Ur bat, mesedez.* |
-| Едно червено вино | *Ardo gorri bat, mesedez.* |
+| Едно червено вино | *Ardo beltz bat, mesedez.* |
 | Един сидър | *Sagardo bat, mesedez.* |
 
 ## Варианти с глаголи

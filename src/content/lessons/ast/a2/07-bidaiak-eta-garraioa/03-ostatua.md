@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = la receición (de *hartu*, recibir). Les otres: piscina, cocina y ascensor.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: Fice una reserva pa dos nueches = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = facer una reserva. *Bi gauetarako* = pa dos nueches (destinativu -rako).'
+  prompt: "Fice una reserva pa dos nueches = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = facer una reserva. *Bi gautarako* = pa dos nueches (destinativu: con *bi*, *gau* va n'indefiníu, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: ¿A qué hora hai que dexar l'habitación? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ Yá sabes llegar; agora toca **dormir**. Del hotel a la casa rural (*landetxea* 
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Hola, quixera facer una reserva pa la próxima fin de selmana.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Una habitación doble, pa dos nueches, por favor.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Una habitación doble, pa dos nueches, por favor.
 >
-> ***Gosaria barne** dago?* — ¿Ta incluyíu'l déjeuner?
+> ***Gosaria barne** da?* — ¿Ta incluyíu l'almuerzu?
 >
 > ***Zenbat da gaua**?* — ¿Cuánto ye la nueche?
 
@@ -116,7 +115,7 @@ La pieza gramatical de la lleición ye'l **destinativu -rako / -etarako** (pa): 
 
 ## Na receición
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

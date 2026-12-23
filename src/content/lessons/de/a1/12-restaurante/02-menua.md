@@ -130,7 +130,7 @@ Der Kellner fragt meistens:
 Salate, Suppen und Hülsenfrüchte sind üblich:
 
 - *entsalada mistoa* — gemischter Salat
-- *errusiar entsalada* — russischer Eiersalat
+- *entsalada errusiarra* — russischer Eiersalat
 - *zopa* — Suppe
 - *porrusalda* — Lauch-Kartoffel-Suppe
 - *babarrunak* — Bohnen
@@ -160,7 +160,8 @@ Klassische Nachtische in baskischen jatetxeak:
 
 ## Edariak (Getränke)
 
-- *ardo gorria / beltza* — Rotwein
+- *ardo beltza* — Rotwein
+- *ardo gorria* — Rosé oder Clairet
 - *ardo zuria* — Weißwein
 - *garagardoa* — Bier
 - *sagardoa* — Apfelwein (Cidre)

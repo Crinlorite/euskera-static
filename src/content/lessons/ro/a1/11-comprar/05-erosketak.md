@@ -36,47 +36,31 @@ exercises:
   explanation: 'Cu negația + obiect nedefinit se folosește partitivul *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Cât costă totul?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* înseamnă „totul”.'
+  prompt: "\"Cât costă totul?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* înseamnă „totul”."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Pentru a întreba dacă au un produs: "Aveți lapte?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Întrebare de existență cu obiect nedefinit = partitiv **-rik** (esne**rik**).
+  prompt: "Pentru a întreba dacă au un produs: \"Aveți lapte?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Întrebare de existență cu obiect nedefinit = partitiv **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: listă de cumpărături
-  - eu: Zer behar dugu?
-    es: De ce avem nevoie?
-  - eu: Ez dago ogirik
-    es: Nu este pâine
-  - eu: Esnerik ba(d)aukazue?
-    es: Aveți lapte?
-  - eu: Bai, badago
-    es: Da, este
-  - eu: Ez, ez dago
-    es: Nu, nu este
-  - eu: Erosketak egitera noa
-    es: Merg la cumpărături
-  - eu: barazkiak
-    es: legume
-  - eu: frutak
-    es: fructe
-  - eu: haragia
-    es: carne
-  - eu: arraina
-    es: pește
-  - eu: esnea
-    es: lapte
-  - eu: ogia
-    es: pâine
-  - eu: arrautzak
-    es: ouă
+    - { eu: "erosketa-zerrenda", es: "listă de cumpărături" }
+    - { eu: "Zer behar dugu?", es: "De ce avem nevoie?" }
+    - { eu: "Ez dago ogirik", es: "Nu este pâine" }
+    - { eu: "Esnerik badaukazue?", es: "Aveți lapte?" }
+    - { eu: "Bai, badago", es: "Da, este" }
+    - { eu: "Ez, ez dago", es: "Nu, nu este" }
+    - { eu: "Erosketak egitera noa", es: "Merg la cumpărături" }
+    - { eu: "barazkiak", es: "legume" }
+    - { eu: "frutak", es: "fructe" }
+    - { eu: "haragia", es: "carne" }
+    - { eu: "arraina", es: "pește" }
+    - { eu: "esnea", es: "lapte" }
+    - { eu: "ogia", es: "pâine" }
+    - { eu: "arrautzak", es: "ouă" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Pentru a întreba dacă un magazin are un anumit produs, folosește **partitivul
 
 - *Ogi**rik** baduzu?* — Ai pâine?
 - *Sagar**rik** ba al duzue?* — Aveți mere?
-- *Esne**rik** behar dugu.* — Avem nevoie de lapte.
+- *Esne**rik** behar al dugu?* — Avem nevoie de lapte?
 
 Și pentru a spune că NU există:
 
 - *Ez dago ogi**rik**.* — Nu este pâine.
 - *Ez daukat sagar**rik**.* — Nu am mere.
 
-> Partitivul `-rik` se folosește întotdeauna cu cantități nedefinite și în negații. Forma produsului este fără articol (*ogi**rik***, nu *ogiarik*).
+> Partitivul `-rik` se folosește cu lucruri nedefinite în întrebări și în negații; când afirmi se revine la articol (*Esnea behar dugu* — "avem nevoie de lapte"). Forma produsului este fără articol (*ogi**rik***, nu *ogiarik*).
 
 ## Împărțirea cumpărăturilor pe magazine
 

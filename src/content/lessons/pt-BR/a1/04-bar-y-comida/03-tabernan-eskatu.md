@@ -100,15 +100,15 @@ Pedir no bar é uma das coisas mais úteis que você vai aprender a dizer em bas
 
 Isso resolve 80% das situações. Repare em duas coisas:
 
-1. O substantivo perde o `-a` final quando vai com **bat**: *kafea* → *kafe bat*.
+1. O substantivo perde o `-a` final quando vai com **bat**: *kafea* → *kafe bat*. Se o `-a` faz parte da palavra e não é o artigo (*gazta*, *tortilla*), ele fica: *gazta bat*, *tortilla bat*.
 2. **mesedez** é colocado no final, separado por uma pausa.
 
 | Você pede | Em basco |
 |---|---|
 | Um café | *Kafe bat, mesedez.* |
-| Um chope pequeno | *Zurito bat, mesedez.* |
+| Um zurito (meio copo) | *Zurito bat, mesedez.* |
 | Uma água | *Ur bat, mesedez.* |
-| Um vinho tinto | *Ardo gorri bat, mesedez.* |
+| Um vinho tinto | *Ardo beltz bat, mesedez.* |
 | Uma sidra | *Sagardo bat, mesedez.* |
 
 ## Variações com verbos

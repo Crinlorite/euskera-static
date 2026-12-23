@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "soi". Eth vèrb *egon* a era sua pròpia conjugason, distinta de *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Vòs díder "Soi cansada". Quina ei era forma naturau?
+  prompt: "Vòs díder \"Soi cansada\". Quina ei era forma naturau?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Entà un estat passatgèr ("uei soi cansada") emplega *egon* + *nekatuta* (sense `-a` finau).
+  explanation: "Entà un estat passatgèr (\"uei soi cansada\") emplega *egon* + *nekatuta* (sense `-a` finau). Damb *izan* se dirie *nekatua naiz*; *nekatuta naiz* ei incorrècte."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ei contenta)
@@ -115,11 +115,11 @@ En basc i a dus vèrbs diferents entà çò qu'en aranés didem damb «èster» 
 | zuek | **zaudete** | ètz |
 | haiek | **daude** | son |
 
-> Hè-te'n compde qu'as ja vist quauques d'aguestes formes: en *zer moduz?* era responsa naturau ei *ondo nago* ("soi ben"). Es terminasons s'assemblen as de *izan* (*-zu* / *-zue* / *-de*), mès era arraïc ei distinta (`nag-`, `daud-`).
+> Damb aguestes formes ja pòdes respóner a *zer moduz?* damb ua frasa entièra: *ondo nago* ("soi ben"). Comencen parièr qu'es d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), mès era rèsta ei distinta.
 
 ## Estats tipics: sense -a finau
 
-Era grana trapa: quan un adjectiu va damb **egon**, **NON** pòrte era `-a` finau. Compara:
+Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *nekatuta*, *lasai*…) **NON** pòrten era `-a` finau. Compara:
 
 - **Izan** (qualitat establa): *Jo alègre soi* → *Ni alai**a** naiz.* (damb `-a`)
 - **Egon** (estat passatgèr): *Jo soi contenta uei* → *Ni pozik nago.* (sense `-a`)
@@ -136,7 +136,7 @@ Era grana trapa: quan un adjectiu va damb **egon**, **NON** pòrte era `-a` fina
 | *ondo* | ben |
 | *gaizki* | mau |
 
-> Quauqui d'aguesti an formes acabades en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); d'auti son advèrbis (*ondo*, *gaizki*); e d'auti son dirèctament paraules invariables (*haserre*, *triste*). Cap non pòrte era `-a` tipica des adjectius damb *izan*.
+> Quauqui d'aguesti an formes acabades en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); d'auti son advèrbis (*ondo*, *gaizki*); d'auti son adjectius utilizadi sense article, coma advèrbis (*haserre*, *triste*, *lasai*, *urduri*). Cap non pòrte era `-a` tipica des adjectius damb *izan*. Non ei ua règla generau d'*egon*: damb d'auti adjectius òc qu'ausiràs era `-a`, sustot en Hegoalde (*Gazia dago zopa* — "era sopa ei salada"; *Oso ona dago* — "ei fòrça bon").
 
 ## Frases tipiques
 

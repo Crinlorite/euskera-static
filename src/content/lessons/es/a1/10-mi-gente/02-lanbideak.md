@@ -33,7 +33,7 @@ exercises:
   - id: ex-10-02-fb1
     type: fill-in-blank
     prompt: 'Soy estudiante = Ni ___ naiz.'
-    answers: [ikaslea]
+    answers: [ikaslea, ikasle]
     explanation: '"Ikaslea" = estudiante. Recuerda: en euskera "soy X" se dice "Ni X-a naiz", con el sustantivo + artículo "-a".'
   - id: ex-10-02-fc
     type: flashcards
@@ -102,7 +102,7 @@ Si te fijas, muchas profesiones llevan sufijos típicos:
 
 - **`-ari` / `-lari`** → "el/la que se dedica a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "el/la que hace…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "guardián/a de…": *erizain* (cuidador/a de enfermos = enfermero/a), *atezaina* (portero/a).
+- **`-zain`** → "guardián/a de…": *erizain* (cuidador/a de enfermos = enfermero/a), *atezaina* (portero/a).
 - **`-tzaile`** → forma productiva: *saltzailea* (vendedor/a), *suhiltzailea* (bombero/a).
 
 Saber identificar estos sufijos te ayuda a **adivinar** profesiones nuevas sin diccionario.

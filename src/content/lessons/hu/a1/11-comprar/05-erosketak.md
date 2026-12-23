@@ -36,47 +36,31 @@ exercises:
   explanation: 'Tagadásnál + határozatlan tárgynál a *-rik* partitívuszt használjuk: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Mennyi lesz összesen?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: A *Dena* jelentése "minden, az egész".
+  prompt: "\"Mennyi lesz összesen?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "A *Dena* jelentése \"minden, az egész\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Hogy megkérdezd, van-e egy termék: "Van tejük?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Létezésre vonatkozó kérdés határozatlan tárggyal = **-rik** partitívusz (esne**rik**).
+  prompt: "Hogy megkérdezd, van-e egy termék: \"Van tejük?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Létezésre vonatkozó kérdés határozatlan tárggyal = **-rik** partitívusz (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: bevásárlólista
-  - eu: Zer behar dugu?
-    es: Mire van szükségünk?
-  - eu: Ez dago ogirik
-    es: Nincs kenyér
-  - eu: Esnerik ba(d)aukazue?
-    es: Van tejetek?
-  - eu: Bai, badago
-    es: Igen, van
-  - eu: Ez, ez dago
-    es: Nem, nincs
-  - eu: Erosketak egitera noa
-    es: Megyek bevásárolni
-  - eu: barazkiak
-    es: zöldségek
-  - eu: frutak
-    es: gyümölcsök
-  - eu: haragia
-    es: hús
-  - eu: arraina
-    es: hal
-  - eu: esnea
-    es: tej
-  - eu: ogia
-    es: kenyér
-  - eu: arrautzak
-    es: tojás
+    - { eu: "erosketa-zerrenda", es: "bevásárlólista" }
+    - { eu: "Zer behar dugu?", es: "Mire van szükségünk?" }
+    - { eu: "Ez dago ogirik", es: "Nincs kenyér" }
+    - { eu: "Esnerik badaukazue?", es: "Van tejetek?" }
+    - { eu: "Bai, badago", es: "Igen, van" }
+    - { eu: "Ez, ez dago", es: "Nem, nincs" }
+    - { eu: "Erosketak egitera noa", es: "Megyek bevásárolni" }
+    - { eu: "barazkiak", es: "zöldségek" }
+    - { eu: "frutak", es: "gyümölcsök" }
+    - { eu: "haragia", es: "hús" }
+    - { eu: "arraina", es: "hal" }
+    - { eu: "esnea", es: "tej" }
+    - { eu: "ogia", es: "kenyér" }
+    - { eu: "arrautzak", es: "tojás" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Ha azt kérdezed, kapható-e egy termék egy boltban, a **`-rik` partitívuszt**
 
 - *Ogi**rik** baduzu?* — Van kenyered?
 - *Sagar**rik** ba al duzue?* — Van almátok?
-- *Esne**rik** behar dugu.* — Tejre van szükségünk.
+- *Esne**rik** behar al dugu?* — Tejre van szükségünk?
 
 És ha azt mondod, NINCS:
 
 - *Ez dago ogi**rik**.* — Nincs kenyér.
 - *Ez daukat sagar**rik**.* — Nincs almám.
 
-> A `-rik` partitívuszt mindig határozatlan mennyiségekkel és tagadásban használjuk. A termék névelő nélküli alakban áll (*ogi**rik***, nem *ogiarik*).
+> A `-rik` partitívuszt határozatlan dolgoknál használjuk kérdésben és tagadásban; állításban visszatér a névelő (*Esnea behar dugu* — "tejre van szükségünk"). A termék névelő nélküli alakban áll (*ogi**rik***, nem *ogiarik*).
 
 ## A bevásárlás szétosztása a boltok között
 

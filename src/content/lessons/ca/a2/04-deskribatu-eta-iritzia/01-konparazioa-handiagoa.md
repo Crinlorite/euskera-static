@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adjectiu + -agoa: *txikia → txikiagoa* (més petit/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Aquesta casa és més gran que aquella = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'La partícula *baino* es col·loca **entre** els dos termes comparats. El seu ordre: *X baino Y-agoa*.'
+  prompt: "Aquesta casa és més gran que aquella = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "La partícula *baino* va just **darrere** del segon terme de la comparació (el que en català segueix \"que\"): *hura baino handiagoa* = més gran que aquella."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparar és un dels actes més quotidians del llenguatge: *aquest és més gran
 
 > **X baino Y-AGO(A)**
 
-- **baino** es col·loca entre els dos termes comparats — equival a "que".
+- **baino** equival a "que" i va just darrere del segon terme de la comparació (X): *Olatz **baino** altuagoa* = més alt que l'Olatz.
 - **-ago** s'afegeix a l'adjectiu o adverbi (com el "-er" anglès).
 - Si va amb un substantiu determinat, l'adjectiu porta la seva **-a** habitual: *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparar és un dels actes més quotidians del llenguatge: *aquest és més gran
 | Més petit | *txiki**agoa*** |
 | Més car | *garesti**agoa*** |
 | Més bonic | *polit**agoa*** |
-| Més ràpid | *azkar**agoa*** |
+| Més ràpid | *azkarr**agoa*** |
 
 ## Frases tipus
 
@@ -110,7 +109,7 @@ Comparar és un dels actes més quotidians del llenguatge: *aquest és més gran
 | El cafè està més car que el te | *Kafea tea **baino** garesti**ago** dago* |
 | La Garazi corre més ràpid que jo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ordre:** en basc el "que" (*baino*) va entre les dues coses comparades, no després de l'adjectiu. **X baino Y-agoa** literalment "X que Y-més".
+> **Ordre:** en basc el "que" (*baino*) va darrere d'allò amb què es compara i davant de l'adjectiu, no després de l'adjectiu. **X baino Y-agoa** literalment "X que Y-més".
 
 ## Adjectius irregulars
 
@@ -137,7 +136,7 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* funciona com a 
 | Estudia menys que abans | *Lehen **baino gutxiago** ikasten du* |
 | Menjo més fruita que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* i *gutxiago* van **abans** del verb (*gehiago ikasten du*) i **darrere** del substantiu (*fruta gehiago*), i *baino* manté el seu lloc entre els dos termes.
+> *Gehiago* i *gutxiago* van **darrere** del substantiu (*fruta gehiago*) i, si no hi ha substantiu, davant del verb (*gehiago ikasten du*); *baino* continua al seu lloc, darrere del segon terme (*barazkiak baino*).
 
 ## Comparatiu amb adverbis
 
@@ -156,9 +155,9 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* funciona com a 
 
 ## Negació: "menys que"
 
-Per a "menys que", la fórmula natural és **gutxiago + baino**:
+Per a "menys que", la fórmula natural és **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — En Lander treballa menys que jo.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — En Lander treballa menys que jo.
 
 O bé amb el comparatiu invertit:
 

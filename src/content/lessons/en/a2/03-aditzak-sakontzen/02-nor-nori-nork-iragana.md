@@ -83,11 +83,11 @@ The NOR-NORI-NORK past tense follows the same logic as the present, but with **p
 
 ## The formula
 
-> **partizipioa + n-i-NORI-NORK + n** (at the end)
+> **partizipioa + NORK + i + NORI + n** (at the end) — in the past, the doer comes first: *n-i-zu-n* (I did it to you), *zen-i-da-n* (you did it to me), *z-i-da-n* (he/she did it to me), *gen-i-o-n* (we did it to him/her), *z-i-o-te-n* (they did it to him/her)
 
 Compared to the present tense, what changes is:
 
-- The initial **d-** becomes **n-** or **z-** (just like *dut → nuen*).
+- The marker of who does it (NORK) moves from the end to the beginning: **n-** (nik), **zen-** (zuk), **gen-** (guk); with *hark / haiek* you get **z-** (just like *dut → nuen*, *du → zuen*).
 - A final **-n** appears (the classic past tense marker).
 
 ## The most useful forms for A2
@@ -118,7 +118,7 @@ Compare present and past:
 | *digu* | **zigun** | he/she... it to us |
 | *digute* | **ziguten** | they... it to us |
 
-> **Pattern:** the initial letter changes (d → n/z), the NORI infix stays similar, and you add **-n** at the end.
+> **Pattern:** the doer's marker moves from the end to the beginning (*dizu**t** → **n**izun*); with he/she you get *z-* (*dio → zion*); the NORI infix stays similar (*-t* → *-da-*: *dit → zidan*), and you add **-n** at the end.
 
 ## Agreement with plural NOR
 
@@ -173,7 +173,7 @@ An A2 narrative mixes the three patterns:
 
 ## Common pitfalls
 
-1. **Distinguish *zion* (he/she gave him/her, past) from *zen* (was, past).** They sound similar; the context and the presence of an object + recipient will help you.
+1. **Distinguish *zion* (the "to him/her" auxiliary, past: *eman zion* = he/she gave it to him/her) from *zen* (was, past).** They sound similar; the context and the presence of an object + recipient will help you.
 2. **Negation uses *ez* before the verb**: *Ez nion ezer esan* (I didn't tell him/her anything). With a negated object, *-rik* appears: *Ez nion liburu**rik** eman*.
 3. **To speak at an A2 level**, you just need **nion, zion, zidan, nizun**. The other forms can be recognized when reading.
 

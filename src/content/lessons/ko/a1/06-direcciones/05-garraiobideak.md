@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: 걸어서
-  - eu: kotxez / autoz
-    es: 차로
-  - eu: autobusez
-    es: 버스로
-  - eu: trenez
-    es: 기차로
-  - eu: bizikletaz
-    es: 자전거로
-  - eu: hegazkinez
-    es: 비행기로
-  - eu: itsasontziz
-    es: 배로
+    - { eu: "oinez", es: "걸어서" }
+    - { eu: "autoz", es: "차로" }
+    - { eu: "autobusez", es: "버스로" }
+    - { eu: "trenez", es: "기차로" }
+    - { eu: "bizikletaz", es: "자전거로" }
+    - { eu: "hegazkinez", es: "비행기로" }
+    - { eu: "itsasontziz", es: "배로" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: '"버스로 갑니다"는 어떻게 말할까요?'
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: 걸어서
-  - eu: autoz / kotxez
-    es: 차로
-  - eu: autobusez
-    es: 버스로
-  - eu: trenez
-    es: 기차로
-  - eu: bizikletaz
-    es: 자전거로
-  - eu: motorrez
-    es: 오토바이로
-  - eu: hegazkinez
-    es: 비행기로
-  - eu: itsasontziz
-    es: 배로
-  - eu: taxiz
-    es: 택시로
-  - eu: metroz
-    es: 지하철로
-  - eu: Nola zoaz?
-    es: 어떻게 가니?
-  - eu: Zerez zoaz?
-    es: 무엇을 타고 가니?
-  - eu: garraiobide
-    es: 교통수단
-  - eu: ibilbide
-    es: 여정 / 경로
+    - { eu: "oinez", es: "걸어서" }
+    - { eu: "autoz", es: "차로" }
+    - { eu: "autobusez", es: "버스로" }
+    - { eu: "trenez", es: "기차로" }
+    - { eu: "bizikletaz", es: "자전거로" }
+    - { eu: "motorrez", es: "오토바이로" }
+    - { eu: "hegazkinez", es: "비행기로" }
+    - { eu: "itsasontziz", es: "배로" }
+    - { eu: "taxiz", es: "택시로" }
+    - { eu: "metroz", es: "지하철로" }
+    - { eu: "Nola zoaz?", es: "어떻게 가니?" }
+    - { eu: "Zerez zoaz?", es: "무엇을 타고 가니?" }
+    - { eu: "garraiobide", es: "교통수단" }
+    - { eu: "ibilbide", es: "여정 / 경로" }
 ---
 
 이번 단원을 마무리하기 위해 마지막 한 조각이 남았습니다: **어떻게 이동하는지**에 대한 표현입니다. 한국어에서는 "교통수단 + (으)로"("차로", "버스로")라고 말합니다. 바스크어에서는 **`-z`** 접미사(*도구격*)를 사용하는데, 교통수단에 붙이며 놀랍게도 "발"을 의미하는 단어에도 붙습니다.
@@ -120,7 +99,7 @@ exercises:
 | 수단 | -z 형태 | 한국어 |
 |---|---|---|
 | oin (발) | **oinez** | 걸어서 |
-| kotxe / auto | **kotxez** / **autoz** | 차로 |
+| auto | **autoz** | 차로 |
 | autobus | **autobusez** | 버스로 |
 | tren | **trenez** | 기차로 |
 | metro | **metroz** | 지하철로 |
@@ -132,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | 승합차로 |
 | zaldi (말) | **zaldiz** | 말을 타고 |
 
-> 접미사는 모음 뒤에서는 **`-z`**, 자음 뒤에서는 **`-ez`**입니다 (*autobus → autobusez*). 실제로는 거의 모든 교통수단 명칭이 모음으로 끝나므로, 기본 공식은 **교통수단 + z**입니다.
+> 접미사는 모음 뒤에서는 **`-z`**, 자음 뒤에서는 **`-ez`**입니다 (*autobus → autobusez*). 실제로는 거의 모든 교통수단 명칭이 모음으로 끝나므로, 기본 공식은 **교통수단 + z**입니다. 거리에서는 *kotxez*도 듣습니다. Euskaltzaindia는 *auto*(*autoz*)를 권합니다.
 
 ## 전체 예문
 

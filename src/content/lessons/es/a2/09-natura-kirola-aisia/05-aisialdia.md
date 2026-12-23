@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-na5-fb2
     type: fill-in-blank
     prompt: '¿A qué hora empieza la función? = zer ordutan ___ da emanaldia?'
-    answers: [hasten]
+    answers: [hasten, hasiko]
     explanation: '*Hasi* (empezar) en presente habitual: hasten da. *Emanaldia* = la función/el pase.'
   - id: ex-a2-na5-fc
     type: flashcards

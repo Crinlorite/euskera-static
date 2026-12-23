@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa*(직역: "11시의 것")는 매우 바스크적인 관습인 오전 간식을 의미합니다.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: 먹다 (동사) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = 먹다. 기본 동사 원형입니다.'
+  prompt: "먹다 (동사) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = 먹다 (일반). 기본 동사 원형입니다. 점심 식사에는 *bazkaldu*도 됩니다."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: 마시다 (동사) = ___.

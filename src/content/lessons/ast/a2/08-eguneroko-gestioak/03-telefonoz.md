@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = equivocáu: okerreko zenbakia = númberu equivocáu. Ocupáu sería *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: ¿Puedo dexar un mensaxe? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de la ahalera que ya conoces.'
+  prompt: "¿Puedo dexar un mensaxe? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de la ahalera que ya conoces, el verbu va en raigañu: **utz** dezaket (tamién s'almite *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Voi llamate más tarde = geroago ___ dizut.
@@ -109,13 +108,13 @@ Falar per teléfonu n'otru idioma impón — nun ves la cara, nun hai xestos. Po
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Fíxate: *esan behar diot* (tengo que dici-y), *esango diot* (voi dici-y), *deituko didala* (que me llame) — el NOR-NORI-NORK de la unidá 03 mandando nel teléfonu. Llamar ye *deitu* + NORI: *deitu diot* (llamé-y), *deituko dizut* (voi llamate).
+Fíxate: *esan behar diot* (tengo que dici-y), *esango diot* (voi dici-y), *deitzeko* (que me llame: los recaos que son una petición van con *-t(z)eko*; los que son una información, con *-la*, como *bilera bihar dela*) — el NOR-NORI-NORK de la unidá 03 mandando nel teléfonu. Llamar ye *deitu* + NORI: *deitu diot* (llamé-y), *deituko dizut* (voi llamate).
 
 ## Problemes técnicos (los clásicos)
 

@@ -106,7 +106,7 @@ Dies ist **die grundlegende Regel** des Baskischen und die Hauptschwierigkeit di
 | Intransitiv (NOR) | NEIN | *izan* (naiz/zara/da…) | *joan naiz* (ich bin gegangen) |
 | Transitiv (NOR-NORK) | JA | *ukan* (dut/duzu/du…) | *jan dut* (ich habe etwas gegessen) |
 
-> **Praktischer Tipp:** Wenn du im Deutschen nach dem Verb „was?“ fragen kannst (Was habe ich gegessen? Was habe ich gesehen?), ist es transitiv und wird mit *dut* gebildet. Wenn das nicht geht („Was bin ich gegangen?“ funktioniert nicht), ist es intransitiv und wird mit *naiz* gebildet.
+> **Praktischer Tipp:** Wenn du im Deutschen nach dem Verb „was?“ fragen kannst (Was habe ich gegessen? Was habe ich gesehen?), ist es transitiv und wird mit *dut* gebildet. Wenn das nicht geht („Was bin ich gegangen?“ funktioniert nicht), ist es intransitiv und wird mit *naiz* gebildet. Achtung: Verben mit *egin* (*lan egin*, *lo egin*, *hitz egin*) stehen mit *dut*, auch wenn sie im Deutschen kein „was?“ zulassen: *lan egin dut*, *lo egin dut*.
 
 ## Grundlegende intransitive Verben
 

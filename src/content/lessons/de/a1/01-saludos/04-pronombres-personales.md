@@ -46,14 +46,14 @@ exercises:
   explanation: Ihr = zuek; die Verbform ist „zarete“.
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Wie sagst du „Ich bin kein Student“?
+  prompt: "Wie sagst du „Ich bin kein Student“?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'Im Baskischen ist die Wortstellung für die Verneinung: SUBJEKT + ez + VERB + Attribut.'
+  explanation: "Im Baskischen ist die Wortstellung für die Verneinung: SUBJEKT + ez + VERB + Attribut."
 ---
 
 Im Standardbaskischen (*euskara batua*) gibt es sieben Personalpronomen:

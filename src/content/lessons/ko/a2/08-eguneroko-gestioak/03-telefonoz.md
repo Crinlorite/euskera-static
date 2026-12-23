@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = 잘못된: okerreko zenbakia = 잘못된 번호. 통화 중은 *komunikatzen ari da* 입니다.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: 메시지를 남겨도 될까요? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = 메시지를 남기다. 이미 배운 가능법 *ahalera*의 *dezaket*(할 수 있다)을 사용합니다.'
+  prompt: "메시지를 남겨도 될까요? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = 메시지를 남기다. 이미 배운 가능법 *ahalera*의 *dezaket*(할 수 있다)을 쓸 때 동사는 어간이 됩니다: **utz** dezaket (*utzi dezaket*도 인정됩니다)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: 나중에 전화할게 = geroago ___ dizut.
@@ -109,13 +108,13 @@ exercises:
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-주목하세요: *esan behar diot*(그에게 말해야 해요), *esango diot*(그에게 말할 거예요), *deituko didala*(나에게 전화하라고) — 03과에서 배운 NOR-NORI-NORK 용법이 전화 통화에서 핵심적인 역할을 합니다. 전화하다는 *deitu* + NORI입니다: *deitu diot*(그에게 전화했어요), *deituko dizut*(너에게 전화할게).
+주목하세요: *esan behar diot*(그에게 말해야 해요), *esango diot*(그에게 말할 거예요), *deitzeko*(나에게 전화하라고: 부탁인 전갈은 *-t(z)eko*, 정보인 전갈은 *-la*, 예를 들어 *bilera bihar dela*) — 03과에서 배운 NOR-NORI-NORK 용법이 전화 통화에서 핵심적인 역할을 합니다. 전화하다는 *deitu* + NORI입니다: *deitu diot*(그에게 전화했어요), *deituko dizut*(너에게 전화할게).
 
 ## 기술적인 문제 (단골 문제들)
 

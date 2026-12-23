@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: работата
-  - eu: lanbidea
-    es: занаятът / професията
-  - eu: soldata / lansaria
-    es: заплата
-  - eu: lanaldia
-    es: работно време
-  - eu: lanaldi osokoa
-    es: пълен работен ден
-  - eu: lanaldi erdikoa
-    es: половин работен ден
-  - eu: lankidea
-    es: колега
-  - eu: nagusia
-    es: шефът / шефката
-  - eu: langilea
-    es: работник/служител
-  - eu: enpresa
-    es: фирма
-  - eu: kontratua
-    es: договор
-  - eu: oporrak
-    es: отпуска
-  - eu: lan-elkarrizketa
-    es: интервю за работа
-  - eu: curriculuma
-    es: CV, автобиография
-  - eu: esperientzia
-    es: опит
-  - eu: lanpostua
-    es: работно място
-  - eu: lanbide elkargoa
-    es: професионална колегия
+    - { eu: "lana", es: "работата" }
+    - { eu: "lanbidea", es: "занаятът / професията" }
+    - { eu: "soldata / lansaria", es: "заплата" }
+    - { eu: "lanaldia", es: "работно време" }
+    - { eu: "lanaldi osoa", es: "пълен работен ден" }
+    - { eu: "lanaldi erdia", es: "половин работен ден" }
+    - { eu: "lankidea", es: "колега" }
+    - { eu: "nagusia", es: "шефът / шефката" }
+    - { eu: "langilea", es: "работник/служител" }
+    - { eu: "enpresa", es: "фирма" }
+    - { eu: "kontratua", es: "договор" }
+    - { eu: "oporrak", es: "отпуска" }
+    - { eu: "lan-elkarrizketa", es: "интервю за работа" }
+    - { eu: "curriculuma", es: "CV, автобиография" }
+    - { eu: "esperientzia", es: "опит" }
+    - { eu: "lanpostua", es: "работно място" }
+    - { eu: "lanbide elkargoa", es: "професионална колегия" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 | Продавач | *saltzailea* |
 | Зидар | *igeltseroa* |
 | Водопроводчик | *iturgina* |
-| Електротехник | *elektrizista* |
+| Електротехник | *elektrikaria* |
 
 > **Трик:** много професии завършват на **-le**, **-tzaile** или **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Това са продуктивни наставки.
 

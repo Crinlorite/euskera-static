@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (чета) + "dut" (аз + допълнение) = "прочетох". Липсата на -tzen бележи близко минало.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Как би казал "Микел закуси вкъщи"?
+  prompt: "Как би казал \"Микел закуси вкъщи\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* е преходен (има скрито допълнение: закуската). Подлогът е с NORK (-k): *Mikelek*; спомагателният глагол е *du*.'
+  explanation: "В Hegoalde *gosaldu* е преходен (има скрито допълнение: закуската). Подлогът е с NORK (-k): *Mikelek*; спомагателният глагол е *du*. В Iparralde върви с *da* и без -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Купихме хляб = Ogia erosi ___.

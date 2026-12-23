@@ -93,7 +93,7 @@ exercises:
 
 Ya conoixes o **pasau recient** (*joan naiz*, *jan dut*) d'A1. En A2 fas un trango decisivo: o **pasau completo** (*iragan burutua*). Ye o equivalent a o "estié / facié / dicié" que fas servir pa narrar feitos zarraus, leixans u ya distants en o tiempo.
 
-Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau.
+Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. Cuenta: *nintzen, zinen, zen…* ye antimás l'auxiliar con o qual se forma o pasau completo d'os verbos NOR: **participio + nintzen** (*joan nintzen* = fui, *etorri zen* = vino, *egon ginen* = estiemos).
 
 ## Pasau d'*izan* (ser)
 
@@ -106,7 +106,7 @@ Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau.
 | zuek | **zineten** | yéraz / estiez |
 | haiek | **ziren** | yeran / estioron |
 
-> Truco: a **n** final amaneixe en todas as formas (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Ye a marca clasica d'o pasau en basco.
+> Truco: a **n** final amaneixe en todas as formas (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Ye a marca clasica d'o pasau en basco.
 
 ## Pasau d'*egon* (estar) — sintetico
 
@@ -114,14 +114,14 @@ Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau.
 
 | Pronombre | Pasau | Aragonés |
 |---|---|---|
-| ni | **nengoen** | yera / estié |
-| zu | **zeunden** | yeras / estiés |
-| hura | **zegoen** | yera / estió |
-| gu | **geunden** | yébanos / estiemos |
-| zuek | **zeundeten** | yéraz / estiez |
-| haiek | **zeuden** | yeran / estioron |
+| ni | **nengoen** | yera |
+| zu | **zeunden** | yeras |
+| hura | **zegoen** | yera |
+| gu | **geunden** | yébanos |
+| zuek | **zeundeten** | yéraz |
+| haiek | **zeuden** | yeran |
 
-> En a fabla cotidiana tamién ye valido **egon nintzen / egon zen** etc., con auxiliar. As formas sinteticas suenan más acuradas u literarias, pero las sentirás a ormino.
+> Cuenta: *nengoen* ye "yera" (cómo u an yera en ixe momento). Pa "estié" (feito zarrau) se fa servir o participio + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ahier yera en casa y sonó o telefono) / *Atzo egun osoan etxean **egon nintzen*** (ahier estié en casa tot o día).
 
 ## Distinción: *izan* en pasau vs *egon* en pasau
 
@@ -171,6 +171,6 @@ Igual que en present: **ez** antes d'o verbo.
 
 ## Mini-texto
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Nota:** en iste pasache conviven *zen* (yera), *zegoen* (yera) y atras formas que veremos en as proximas leccions. Ixe ye o corazón d'a unidat 2: enlazar formas de pasau pa narrar.

@@ -146,7 +146,7 @@ To answer, we add **`-ra`** to the destination. The pattern adapts depending on 
 | Madril | **Madrilera** | *Madrilera doaz.* — They are going to Madrid. |
 | mendi (mountain) | **mendira** | *Mendira goaz larunbatean.* — We're going to the mountain on Saturday. |
 
-> **Quick tip:** *non* → *nora* follow the same pattern as *kale-an* → *kale-ra*. If you know how to form *Bilbon* (in Bilbao), you already know how to form *Bilbora* (to Bilbao): just change *-n* to *-ra*. If you know how to form *Madrilen*, you know how to form *Madrilera*.
+> **Quick tip:** *non* → *nora* follow the same pattern as *kale-an* → *kale-ra*. If you know how to form *Bilbon* (in Bilbao), you already know how to form *Bilbora* (to Bilbao): just change *-n* to *-ra*. If you know how to form *Madrilen*, you know how to form *Madrilera*. Watch out for *Iruñea*: its final *-a* is the article and drops before *-ra*: *Iruñean*, but *Iruñera*.
 
 ## Zertara? — "What for?"
 
@@ -159,7 +159,7 @@ To ask **what** you are going for (with what purpose), you use **Zertara zoaz?**
 | *Zertara goaz mendira?* | *Ibiltzera.* — To walk. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — To swim. |
 
-> **Pattern:** *(verb in participle form) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. It's basically the "to + infinitive" in English.
+> **Pattern:** *(verb root: the participle without -i, -tu or -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. It's basically the "to + infinitive" in English.
 
 ## Mini-conversation
 

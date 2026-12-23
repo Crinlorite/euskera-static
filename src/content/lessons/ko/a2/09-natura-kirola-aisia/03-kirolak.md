@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota*(바스크 펠로타)는 *frontoia*에서 하는 경기입니다. 다른 보기들은 수영, 사이클링, 조정입니다.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: 일주일에 두 번 훈련해요 = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = 훈련하다 (*entrenatu*라고도 함). *Astean bitan* = 일주일에 두 번.'
+  prompt: "일주일에 두 번 훈련해요 = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = 훈련하다. NOR과 함께 갑니다: entrenatzen naiz. *Astean bitan* = 일주일에 두 번."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: 수영을 꽤 잘해요 = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = 수영하다; *jakin* 동사와 함께: igeri dakit (수영할 줄 안다). *hitz egiten dakit*처럼 — JAKIN을 사용한 능력 표현.'
+  prompt: "수영을 꽤 잘해요 = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = 수영하다; *jakin* 동사와 함께: igeri dakit (수영할 줄 안다). *igerian dakit*도 됩니다. *hitz egiten dakit*처럼 — JAKIN을 사용한 능력 표현."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ exercises:
 |---|---|
 | *pilota* | 바스크 전통 구기 종목, *frontoia*에서 함 |
 | *arrauna* | 조정 — *traineras*와 라 콘차 깃발 대회 |
-| *herri kirolak* | 전통 시골 스포츠: *aizkora* (도끼), *harri-jasotzea* (돌), *soka-tira* |
+| *herri kirolak* | 전통 시골 스포츠: *aizkora* (도끼), *harri-jasotzea* (돌), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — 토요일에 마을 프론톤에서 펠로타 경기가 있어요.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — 9월에는 조정 경기를 봐요. 우리 마을 조정팀을 응원하러 가요!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — 9월에는 조정 경기를 봐요. 우리 마을 조정팀을 응원하러 가요!
 
 ## 연습하기: 동사
 

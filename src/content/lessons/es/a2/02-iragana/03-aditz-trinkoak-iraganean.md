@@ -68,15 +68,15 @@ Para los seis verbos sintéticos clave, así queda el pasado en 1ª y 3ª person
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Lo que tienen en común: empiezan por **n-** (yo) o **z-** (3ª persona, tú formal o vosotros) y terminan en **-en**. Es el patrón general del pasado sintético.
+> Lo que tienen en común: empiezan por **n-** (yo) o **z-** (3ª persona, tú formal o vosotros) y terminan en **-n**, la marca de pasado: casi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando la raíz acaba en *-a* (*nindoan, neukan*). Es el patrón general del pasado sintético.
 
-## *Joan* (ir) — pasado completo
+## *Joan* (ir)
 
 | Pronombre | Forma | Castellano |
 |---|---|---|
-| ni | **nindoan** | iba / fui (en curso) |
-| zu | **zindoazen** | ibas / fuiste |
-| hura | **zihoan** | iba / fue |
+| ni | **nindoan** | iba |
+| zu | **zindoazen** | ibas |
+| hura | **zihoan** | iba |
 | gu | **gindoazen** | íbamos |
 | zuek | **zindoazten** | ibais |
 | haiek | **zihoazen** | iban |
@@ -130,6 +130,6 @@ Otros verbos sintéticos NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) aparecen
 
 ## Mini-texto
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Nota pedagógica:** no hace falta dominar todas las formas sintéticas en A2. Lo importante es **reconocerlas** cuando aparecen y manejar al menos *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. El resto se irá fijando con la lectura.

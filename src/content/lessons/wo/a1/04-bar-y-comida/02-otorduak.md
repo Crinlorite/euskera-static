@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (ci baat yi: "bu fukk ak benn") mooy añu digg-suba bi, aada Bask bu bare.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Lekk (jëf) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = lekk. Mooy mel bu njëkk bu ënfinitif.'
+  prompt: "Lekk (jëf) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = lekk (ci lu yaatu). Mooy mel bu njëkk bu ënfinitif. Ci lekk bu njolloor *bazkaldu* itam mën na."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Naan (jëf) = ___.

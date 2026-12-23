@@ -82,7 +82,7 @@ Pal oríxene usa **Nongoa zara?** y respuende col llugar + sufixu **`-(e)ko`** (
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Dempués de consonante'l sufixu adáutase ortográficamente (*Madril* → *Madrilgoa*). Cola práutica sal solu.
+> Dempués de **-n** o **-l** la *k* del sufixu pasa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Dempués de les demás consonantes sigue siendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Cola práutica sal solu.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 

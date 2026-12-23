@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — imperfect și aspectul progresiv
+title: "Iragan ez-burutua — imperfect și aspectul progresiv"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'Este opoziția cheie de la A2: partizipioa = fapt punctual; -tzen + auxiliar la trecut = obicei sau acțiune în desfășurare.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Când eram mic jucam fotbal = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Pentru un obicei din trecut: verb la forma *-tzen* + auxiliar la trecut.'
+  prompt: "Când eram mic jucam fotbal = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Pentru un obicei din trecut: verb la forma *-tzen* + auxiliar la trecut. *Jokatu* = a juca (un sport): *futbolean jokatzen nuen*. Merge și *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: Mâncam când a sosit = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* = „făceam” (acțiune în desfășurare). Aspect progresiv la trecut.'
+  prompt: "Eu mâncam când a sosit = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* = „făceam” (acțiune în desfășurare). Aspect progresiv la trecut."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Am mers (o dată)
-  - eu: Joaten nintzen
-    es: Mergeam (obicei)
-  - eu: Joan nuen autoa
-    es: (nu este valid)
-  - eu: Joaten ari nintzen
-    es: Eram pe drum
-  - eu: Bizi nintzen Bilbon
-    es: Locuiam în Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: Ieri am fost la Bilbao
+    - { eu: "Joan nintzen", es: "Am mers (o dată)" }
+    - { eu: "Joaten nintzen", es: "Mergeam (obicei)" }
+    - { eu: "Joan naiz", es: "Am mers" }
+    - { eu: "Joaten ari nintzen", es: "Eram pe drum" }
+    - { eu: "Bizi nintzen Bilbon", es: "Locuiam în Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Ieri am fost la Bilbao" }
 ---
 
-**Imperfectul** din limba bască (*iragan ez burutua*) corespunde, în linii mari, cu „mâncam / locuiam / mergeam / lucram” din română. Se folosește pentru a povesti:
+**Imperfectul** din limba bască (*iragan ez-burutua*) corespunde, în linii mari, cu „mâncam / locuiam / mergeam / lucram” din română. Se folosește pentru a povesti:
 
 - **Obiceiuri din trecut** (ceea ce făceai în mod obișnuit).
 - **Descrieri** (cum era, unde locuiai, ce aveai).
@@ -111,14 +103,16 @@ Compară prezentul cu imperfectul:
 
 | Pronume | Imperfect | Română |
 |---|---|---|
-| ni | *…tzen* **nintzen** | eu mergeam/eram/locuiam |
+| ni | *…tzen* **nintzen** | eu mergeam |
 | zu | *…tzen* **zinen** | tu mergeai |
-| hura | *…tzen* **zen** | mergea/era |
-| gu | *…tzen* **ginen** | mergeam/eram |
+| hura | *…tzen* **zen** | mergea |
+| gu | *…tzen* **ginen** | mergeam |
 | zuek | *…tzen* **zineten** | mergeați |
 | haiek | *…tzen* **ziren** | mergeau |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Pe vremea aceea locuiam în San Sebastián.
+>
+> Atenție: *bizi* se folosește fără *-tzen* (*bizi naiz* → *bizi nintzen*, locuiam), iar „eram” este pur și simplu *nintzen* (*irakasle nintzen*, eram profesor).
 
 ## Conjugarea cu auxiliarul NOR-NORK (tranzitive)
 
@@ -133,12 +127,12 @@ Compară prezentul cu imperfectul:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Tatăl pregătea o cină specială în fiecare duminică.
 
-## Burutua vs ez burutua: opoziția cheie
+## Burutua vs ez-burutua: opoziția cheie
 
 | Tip | Formă | Semnificație |
 |---|---|---|
 | Burutua (complet) | partizipioa + auxiliar la trecut | fapt punctual, încheiat |
-| Ez burutua (imperfect) | -tzen + auxiliar la trecut | obicei sau acțiune în desfășurare |
+| Ez-burutua (imperfect) | -tzen + auxiliar la trecut | obicei sau acțiune în desfășurare |
 
 Compară:
 
@@ -182,9 +176,9 @@ Acești marcatori de timp înclină propoziția spre imperfect/obicei:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ieri am fost la Irati acasă, am băut o cafea și m-am întors la ora douăsprezece.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Înainte mergeam la Irati acasă în fiecare săptămână. Acolo beam cafea și vorbeam mult.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Înainte mergeam la Irati acasă în fiecare săptămână. Acolo beam cafea și vorbeam mult.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Ieri, în timp ce beam cafea, a sunat telefonul.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Ieri, în timp ce beam cafea, a sunat telefonul.
 
 ## Capcane frecvente
 
@@ -192,4 +186,4 @@ Acești marcatori de timp înclină propoziția spre imperfect/obicei:
 2. **Nu traduce literal „eram fiind”**: în bască, imperfectul acoperă o mare parte din utilizările trecutului descriptiv, fără a fi nevoie să adaugi *ari*.
 3. **Auxiliarul este același** ca și cu participiul (*nintzen, nuen*); singurul lucru care se schimbă este forma verbului principal.
 
-> **Rezumat practic:** dacă propoziția răspunde la „ce s-a întâmplat?” → *partizipio + auxiliar* (burutua). Dacă răspunde la „ce făceai în mod obișnuit?” sau „cum era?” → *-tzen + auxiliar la trecut* (ez burutua). Dacă răspunde la „ce făceai în acel moment?” → *-tzen ari + izan la trecut* (puntukaria).
+> **Rezumat practic:** dacă propoziția răspunde la „ce s-a întâmplat?” → *partizipio + auxiliar* (burutua). Dacă răspunde la „ce făceai în mod obișnuit?” sau „cum era?” → *-tzen + auxiliar la trecut* (ez-burutua). Dacă răspunde la „ce făceai în acel moment?” → *-tzen ari + izan la trecut* (puntukaria).

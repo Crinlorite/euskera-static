@@ -106,7 +106,7 @@ To jest **fundamentalna zasada** języka baskijskiego i główna trudność w te
 | Nieprzechodni (NOR) | NIE | *izan* (naiz/zara/da…) | *joan naiz* (poszedłem/poszłam) |
 | Przechodni (NOR-NORK) | TAK | *ukan* (dut/duzu/du…) | *jan dut* (zjadłem/zjadłam coś) |
 
-> **Praktyczna wskazówka:** jeśli po polsku możesz zapytać „co?” po czasowniku (co zjadłem/am? co widziałem/am?), jest on przechodni i łączy się z *dut*. Jeśli nie można („co poszedłem/poszłam?” nie ma sensu), jest nieprzechodni i łączy się z *naiz*.
+> **Praktyczna wskazówka:** jeśli po polsku możesz zapytać „co?” po czasowniku (co zjadłem/am? co widziałem/am?), jest on przechodni i łączy się z *dut*. Jeśli nie można („co poszedłem/poszłam?” nie ma sensu), jest nieprzechodni i łączy się z *naiz*. Uwaga: czasowniki z *egin* (*lan egin*, *lo egin*, *hitz egin*) łączą się z *dut*, nawet jeśli po polsku nie dopuszczają „co?”: *lan egin dut*, *lo egin dut*.
 
 ## Podstawowe czasowniki nieprzechodnie
 

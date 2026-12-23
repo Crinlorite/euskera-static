@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "estic". El verb *egon* té la seva pròpia conjugació, diferent de la d''*izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Vols dir "Estic cansada". Quina és la forma natural?
+  prompt: "Vols dir \"Estic cansada\". Quina és la forma natural?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Per a un estat passatger ("avui estic cansada") fes servir *egon* + *nekatuta* (sense la `-a` final).
+  explanation: "Per a un estat passatger (\"avui estic cansada\") fes servir *egon* + *nekatuta* (sense la `-a` final). Amb *izan* es diria *nekatua naiz*; *nekatuta naiz* és incorrecte."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (La Maialen està contenta)
@@ -115,11 +115,11 @@ En basc hi ha dos verbs que reparteixen d'una altra manera el que en català die
 | zuek | **zaudete** | esteu |
 | haiek | **daude** | estan |
 
-> Fixa't que ja has vist algunes d'aquestes formes: a *zer moduz?* la resposta natural és *ondo nago* ("estic bé"). Les terminacions s'assemblen a les d'*izan* (*-zu* / *-zue* / *-de*), però l'arrel és diferent (`nag-`, `daud-`).
+> Amb aquestes formes ja pots contestar a *zer moduz?* amb una frase sencera: *ondo nago* ("estic bé"). Comencen igual que les d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), però la resta és diferent.
 
 ## Estats típics: sense -a final
 
-La gran trampa: quan un adjectiu va amb **egon**, **NO** porta la `-a` final. Compara:
+La gran trampa: les paraules d'estat que van amb **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** porten la `-a` final. Compara:
 
 - **Izan** (qualitat estable): *Sóc alegre* → *Ni alai**a** naiz.* (amb `-a`)
 - **Egon** (estat passatger): *Jo estic contenta avui* → *Ni pozik nago.* (sense `-a`)
@@ -136,7 +136,7 @@ La gran trampa: quan un adjectiu va amb **egon**, **NO** porta la `-a` final. Co
 | *ondo* | bé |
 | *gaizki* | malament |
 
-> Alguns d'aquests porten formes acabades en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); d'altres són adverbis (*ondo*, *gaizki*); d'altres, directament, paraules invariables (*haserre*, *triste*). Cap d'ells porta la `-a` típica dels adjectius amb *izan*.
+> Alguns d'aquests porten formes acabades en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); d'altres són adverbis (*ondo*, *gaizki*); d'altres són adjectius usats sense article, com adverbis (*haserre*, *triste*, *lasai*, *urduri*). Cap no porta la `-a` típica dels adjectius amb *izan*. No és una regla general d'*egon*: amb altres adjectius sí que sentiràs la `-a`, sobretot a Hegoalde (*Gazia dago zopa* — "la sopa està salada"; *Oso ona dago* — "està molt bo").
 
 ## Frases típiques
 

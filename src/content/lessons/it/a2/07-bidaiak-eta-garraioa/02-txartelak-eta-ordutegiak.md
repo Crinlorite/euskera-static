@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = il binario. L''altoparlante di Euskotren e Renfe lo ripete tutto il giorno: *2. nasatik aterako da* (partirà dal binario 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: A che ora parte il prossimo treno? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (partire/uscire) al presente abituale: zer ordutan **ateratzen** da? Per l''arrivo: *iristen da*.'
+  prompt: "A che ora parte il prossimo treno? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (partire/uscire) al presente abituale: zer ordutan **ateratzen** da? Per l'arrivo: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: L'autobus è in ritardo = autobusa berandu ___.
@@ -135,7 +134,7 @@ Seconda fermata: **comprare il biglietto e non perdere il treno**. Qui ricicli d
 | Italiano | Basco |
 |---|---|
 | È in ritardo | *berandu dabil* |
-| Arriva in orario | *garaiz iritsi da* |
+| È arrivato in orario | *garaiz iritsi da* |
 | È stato cancellato | *bertan behera geratu da* |
 | C'è sciopero | *greba dago* |
 

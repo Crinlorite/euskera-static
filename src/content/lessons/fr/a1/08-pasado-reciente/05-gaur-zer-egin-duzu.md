@@ -36,11 +36,9 @@ exercises:
   explanation: 'En basque, le sujet des verbes transitifs porte la marque NORK (-k) : Mikel**ek** a lu le journal.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'J''ai pris des tartines et un café au petit-déjeuner = Tostadak eta kafea ___ ___ (complète : participe + auxiliaire pour « je »).'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Pour « prendre/manger plusieurs choses », on utilise *ditut* (auxiliaire pluriel de *ukan*) : *hartu/jan ditut*.'
+  prompt: "J'ai pris des tartines et un café au petit-déjeuner = Tostadak eta kafea ___ ___ (complète : participe + auxiliaire pour « je »)."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Pour « prendre/manger plusieurs choses », on utilise *ditut* (auxiliaire pluriel de *ukan*) : *hartu/jan ditut*. *gosaldu ditut* convient aussi."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Je suis allé(e) à l''euskaltegi à pied = Euskaltegira oinez ___ ___ (complète : participe + auxiliaire).'
@@ -122,9 +120,9 @@ Suis le même modèle, mais avec tes informations réelles. Vérifie ces deux ch
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* est intransitif, il se construit avec *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* est transitif : le sujet prend la marque -k, l'auxiliaire est *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Pour le passé récent, on n'utilise pas *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passé accompli) | Avec *atzo* et d'autres périodes déjà closes, on utilise le passé accompli ; le passé récent est pour aujourd'hui. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passé accompli) | Avec *atzo* et d'autres périodes déjà closes, on utilise en Hegoalde le passé accompli ; le passé récent est pour aujourd'hui. |
 
-> **Note :** pour les actions d'hier, on utilise le passé accompli (*joan nintzen*, *jan nuen*), qui relève du niveau A2. En A1, concentre-toi pour raconter ta journée d'**aujourd'hui** avec le passé récent ; s'il t'arrive de dire *atzo joan naiz*, on te comprendra, mais la forme standard est *atzo joan nintzen*.
+> **Note :** pour les actions d'hier, on utilise le passé accompli (*joan nintzen*, *jan nuen*), qui relève du niveau A2. En A1, concentre-toi pour raconter ta journée d'**aujourd'hui** avec le passé récent ; s'il t'arrive de dire *atzo joan naiz*, on te comprendra (en Iparralde, on le dit ainsi), mais en Hegoalde, le normal est *atzo joan nintzen*.
 
 ## Combiner avec l'habituel
 

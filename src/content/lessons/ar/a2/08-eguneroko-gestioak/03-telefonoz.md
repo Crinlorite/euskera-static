@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = خاطئ: okerreko zenbakia = رقم خاطئ. مشغول ستكون *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: هل يمكنني ترك رسالة؟ = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = ترك رسالة. مع *dezaket* (يمكنني) من صيغة *ahalera* التي تعرفها بالفعل.'
+  prompt: "هل يمكنني ترك رسالة؟ = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = ترك رسالة. مع *dezaket* (يمكنني) من صيغة *ahalera* التي تعرفها بالفعل، يأتي الفعل في صيغة الجذر: **utz** dezaket (ويُقبل أيضًا *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: سأتصل بك لاحقًا = geroago ___ dizut.
@@ -109,13 +108,13 @@ exercises:
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-لاحظ: *esan behar diot* (يجب أن أقول له/لها)، *esango diot* (سأقول له/لها)، *deituko didala* (أن يتصل بي) — صيغة NOR-NORI-NORK من الوحدة 03 هي المسيطرة في المحادثات الهاتفية. الاتصال هو *deitu* + NORI: *deitu diot* (اتصلت به/بها)، *deituko dizut* (سأتصل بك).
+لاحظ: *esan behar diot* (يجب أن أقول له/لها)، *esango diot* (سأقول له/لها)، *deitzeko* (أن يتصل بي: الرسائل التي هي طلب تأتي مع *-t(z)eko*؛ والتي هي معلومة، مع *-la*، مثل *bilera bihar dela*) — صيغة NOR-NORI-NORK من الوحدة 03 هي المسيطرة في المحادثات الهاتفية. الاتصال هو *deitu* + NORI: *deitu diot* (اتصلت به/بها)، *deituko dizut* (سأتصل بك).
 
 ## مشاكل تقنية (الكلاسيكية)
 

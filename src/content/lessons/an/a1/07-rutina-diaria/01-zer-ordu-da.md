@@ -114,7 +114,7 @@ Ta preguntar la hora s'emplega **Zer ordu da?** ("¿qué hora ye?").
 
 ## O sufixo `-ak`
 
-¿D'án sale ixe **-ak** final? Ye o plural euskérico (lo viemos en *gurasoak*, *aiton-amonak*). Aquí tamién: *bost* (cinco) → *bostak* ("las cincos") + *dira* ("son").
+¿D'án sale ixe **-ak** final? Ye o plural euskérico (lo viemos en *gurasoak*, *aitona-amonak*). Aquí tamién: *bost* (cinco) → *bostak* ("las cincos") + *dira* ("son").
 
 > **Nota:** muita chent cuenta la hora d'o día con o reloch de 12 horas, igual que en aragonés. Ta distinguir maitín u tardi, ye pro con adhibir *goizeko* (d'o maitín) u *arratsaldeko* (d'a tardi) debant: *goizeko zortziak* (las ueito d'o maitín). Lo veyeremos en a lección 3.
 

@@ -122,14 +122,14 @@ exercises:
 | 包裹 | *paketea* |
 | 邮票 | *zigilua* |
 | 寄 / 收 | *bidali / jaso* |
-| 挂号 | *ziurtagiriarekin* |
+| 挂号 | *ziurtatua* |
 | 邮箱 | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — 我想把这个包裹寄到潘普洛纳。多少钱？
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — 平邮还是挂号？
+> *— **Arrunta ala ziurtatua**?* — 平邮还是挂号？
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — 好的。请在这里签名。
 

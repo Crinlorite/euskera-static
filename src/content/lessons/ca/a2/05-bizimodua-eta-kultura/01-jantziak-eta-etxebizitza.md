@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: la roba
-  - eu: oinetakoak
-    es: el calçat
-  - eu: osagarriak
-    es: els complements
-  - eu: gerrikoa
-    es: el cinturó
-  - eu: eskularruak
-    es: els guants
-  - eu: lepokoa
-    es: el collaret / la bufanda
-  - eu: bufanda
-    es: la bufanda
-  - eu: txapela
-    es: la boina
-  - eu: kapela
-    es: el barret
-  - eu: neurria
-    es: la talla / la mida
-  - eu: probatu
-    es: emprovar-se
-  - eu: aldagela
-    es: l'emprovador
-  - eu: etxebizitza
-    es: l'habitatge
-  - eu: pisua
-    es: el pis
-  - eu: alokairuan
-    es: de lloguer
-  - eu: salgai
-    es: a la venda
-  - eu: jabea
-    es: el propietari
-  - eu: maizterra
-    es: el llogater
-  - eu: auzoa
-    es: el barri
-  - eu: lorategia
-    es: el jardí
-  - eu: terraza
-    es: la terrassa
-  - eu: garajea
-    es: el garatge
+    - { eu: "jantziak", es: "la roba" }
+    - { eu: "oinetakoak", es: "el calçat" }
+    - { eu: "osagarriak", es: "els complements" }
+    - { eu: "gerrikoa", es: "el cinturó" }
+    - { eu: "eskularruak", es: "els guants" }
+    - { eu: "lepokoa", es: "el collaret / la bufanda" }
+    - { eu: "bufanda", es: "la bufanda" }
+    - { eu: "txapela", es: "la boina" }
+    - { eu: "kapela", es: "el barret" }
+    - { eu: "neurria", es: "la talla / la mida" }
+    - { eu: "probatu", es: "emprovar-se" }
+    - { eu: "probagela", es: "l'emprovador" }
+    - { eu: "etxebizitza", es: "l'habitatge" }
+    - { eu: "pisua", es: "el pis" }
+    - { eu: "alokairuan", es: "de lloguer" }
+    - { eu: "salgai", es: "a la venda" }
+    - { eu: "jabea", es: "el propietari" }
+    - { eu: "maizterra", es: "el llogater" }
+    - { eu: "auzoa", es: "el barri" }
+    - { eu: "lorategia", es: "el jardí" }
+    - { eu: "terraza", es: "la terrassa" }
+    - { eu: "garajea", es: "el garatge" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ A l'A1 vas veure el vocabulari bàsic de **roba** i **casa**. A l'A2 l'amplies a
 | Tens una talla més gran? | *Neurri **handiagorik** baduzu?* |
 | Una talla més petita, si us plau | *Neurri txikiago bat, mesedez* |
 | M'ho puc emprovar? | *Proba dezaket?* |
-| L'emprovador | *Aldagela* |
+| L'emprovador | *Probagela* |
 | Quant costa? | *Zenbat balio du?* |
 | Està rebaixat | *Beherapenetan dago* |
 | Me l'emporto | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ A l'A1 vas veure el vocabulari bàsic de **roba** i **casa**. A l'A2 l'amplies a
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

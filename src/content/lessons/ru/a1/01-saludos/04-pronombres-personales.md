@@ -46,14 +46,14 @@ exercises:
   explanation: «Вы» (мн. ч.) = zuek; форма глагола — "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Как сказать «Я не студент»?
+  prompt: "Как сказать «Я не студент»?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'В баскском языке схема отрицания: ПОДЛЕЖАЩЕЕ + ez + ГЛАГОЛ + атрибут.'
+  explanation: "В баскском языке схема отрицания: ПОДЛЕЖАЩЕЕ + ez + ГЛАГОЛ + атрибут."
 ---
 
 В стандартном баскском языке (*euskara batua*) есть семь личных местоимений:

@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = quant/i/es, "gela" = abitacion, "ditu" = a (diuèrsi objèctes).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Era mia casa ei luminosa = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = luminós/a (de "argi" = lutz + sufix -tsu d''abondància).'
+  prompt: "Era mia casa ei luminosa = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = luminós/a (de \"argi\" = lutz + sufix -tsu d'abondància). Tanben vau \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" signifique...'
@@ -135,7 +134,7 @@ Ací as un tèxte simple que descriu ua casa. Lig-lo en votz nauta e fixe-te ene
 
 Bastís eth tòn pròpri paragraf en tot respóner en aguest orde:
 
-1. **Non bizi zara?** (A on viues?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (A on viues?) → *X-(e)n bizi naiz* damb nòms de lòc (*Bilbon*, *Gasteizen*) o *X-(e)an bizi naiz* damb nòms comuns (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Com ei?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Quantes abitacions a?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Qué i a?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

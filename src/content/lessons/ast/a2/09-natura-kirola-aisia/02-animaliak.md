@@ -141,4 +141,4 @@ Del paisaxe a los sos habitantes: **los animales** — los de casa, los del case
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — El gatu nun fai nada… y aun así, too ye suyu. 😄
 
-> **Nota:** los animales pueblen l'eusquera enteru: *Otsoa aipatu eta otsoa atari* (falando del llobu, el llobu na puerta = falando del rei de Roma), *azeria baino azkarragoa* (más llistu qu'un raposu)… Y munchos apellíos: Otxoa (llobu), Artzak (osos), Azeri… Los animales lleven sieglos equí, tamién nos nomes.
+> **Nota:** los animales pueblen l'eusquera enteru: *Otsoa aipatu eta otsoa atarian* (falando del llobu, el llobu na puerta = falando del rei de Roma), *azeria baino azkarragoa* (más llistu qu'un raposu)… Y munchos apellíos: Otxoa (llobu), Artzak (osos), Azeri… Los animales lleven sieglos equí, tamién nos nomes.

@@ -32,14 +32,14 @@ exercises:
   explanation: 移動 + **-tzera**：ikastera etorri naiz（習いに来た）、bazkaltzera noa（食べに行く）。
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: 「君を手伝いに来た」= …
+  prompt: "「君を手伝いに来た」= …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: Etorri（移動）+ laguntz**era** = 手伝いに来た。他の選択肢の意味は「君を助けるためです」「君を助けた」「君が私を助けている」です。
+  explanation: "Etorri（移動）+ laguntz**era** = 手伝いに来た。他の選択肢の意味は「君を助けるためです」「君を助けた」「君が私を助けている」です。"
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: 本を読むためにメガネが必要です = betaurrekoak behar ditut ___。

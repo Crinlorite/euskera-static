@@ -122,14 +122,14 @@ exercises:
 | 小包 | *paketea* |
 | 切手 | *zigilua* |
 | 送る／受け取る | *bidali / jaso* |
-| 書留 | *ziurtagiriarekin* |
+| 書留 | *ziurtatua* |
 | 郵便ポスト | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — この小包をパンプローナに送りたいです。いくらですか？
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — 普通郵便ですか、それとも書留にしますか？
+> *— **Arrunta ala ziurtatua**?* — 普通郵便ですか、それとも書留にしますか？
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — 結構です。ここに署名をお願いします。
 

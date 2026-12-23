@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" ist der Mechaniker, er arbeitet normalerweise in Werkstätten mit Autos.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Ich bin Student/in = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = Student/in. Denk daran: Auf Baskisch sagt man „ich bin X“ als „Ni X-a naiz“, mit dem Substantiv + Artikel „-a“.'
+  prompt: "Ich bin Student/in = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = Student/in. Denk daran: Auf Baskisch sagt man „ich bin X“ als „Ni X-a naiz“, mit dem Substantiv + Artikel „-a“."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Wenn du genau hinsiehst, haben viele Berufe typische Suffixe:
 
 - **`-ari` / `-lari`** → "der/diejenige, der/die sich ... widmet:": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "der/diejenige, der/die ... macht:": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "Wächter/in von...": *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
+- **`-zain`** → "Wächter/in von...": *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
 - **`-tzaile`** → produktive Form: *saltzailea* (Verkäufer/in), *suhiltzailea* (Feuerwehrmann/-frau).
 
 Diese Suffixe erkennen zu können, hilft dir, neue Berufe ohne Wörterbuch zu **erraten**.

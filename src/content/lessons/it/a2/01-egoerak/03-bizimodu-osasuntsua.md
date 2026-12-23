@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: Cosa significa "Birziklatu behar dugu"?
+  prompt: "Cosa significa \"Birziklatu behar dugu\"?"
   options:
-  - Bisogna riciclare
-  - Bisogna cucinare
-  - Bisogna correre
-  - Bisogna riposare
+    - "Dobbiamo riciclare"
+    - "Dobbiamo cucinare"
+    - "Dobbiamo correre"
+    - "Dobbiamo riposare"
   answer: 0
-  explanation: '*Birziklatu* = riciclare. *Behar dugu* = dobbiamo.'
+  explanation: "*Birziklatu* = riciclare. *Behar dugu* = dobbiamo."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" significa…'

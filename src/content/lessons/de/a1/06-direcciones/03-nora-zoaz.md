@@ -146,7 +146,7 @@ Um zu antworten, fügen wir dem Zielort **`-ra`** hinzu. Das Muster passt sich a
 | Madril | **Madrilera** | *Madrilera doaz.* — Sie fahren nach Madrid. |
 | mendi (Berg) | **mendira** | *Mendira goaz larunbatean.* — Wir gehen am Samstag auf den Berg. |
 
-> **Mini-Tipp:** *non* → *nora* folgen demselben Muster wie *kale-an* → *kale-ra*. Wenn du *Bilbon* (in Bilbao) bilden kannst, kannst du auch *Bilbora* (nach Bilbao) bilden: ersetze *-n* durch *-ra*. Wenn du *Madrilen* bilden kannst, kannst du auch *Madrilera* bilden.
+> **Mini-Tipp:** *non* → *nora* folgen demselben Muster wie *kale-an* → *kale-ra*. Wenn du *Bilbon* (in Bilbao) bilden kannst, kannst du auch *Bilbora* (nach Bilbao) bilden: ersetze *-n* durch *-ra*. Wenn du *Madrilen* bilden kannst, kannst du auch *Madrilera* bilden. Achtung bei *Iruñea*: das auslautende *-a* ist der Artikel und fällt vor *-ra* weg: *Iruñean*, aber *Iruñera*.
 
 ## Zertara? — „Wozu?“
 
@@ -159,7 +159,7 @@ Um zu fragen, **wozu** du gehst (mit welchem Ziel), verwendet man **Zertara zoaz
 | *Zertara goaz mendira?* | *Ibiltzera.* — Um zu wandern. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Um zu schwimmen. |
 
-> **Muster:** *(Verb im Partizip) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Dies entspricht im Grunde dem deutschen „um zu + Infinitiv“.
+> **Muster:** *(Verbstamm: das Partizip ohne -i, -tu oder -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Dies entspricht im Grunde dem deutschen „um zu + Infinitiv“.
 
 ## Mini-Konversation
 

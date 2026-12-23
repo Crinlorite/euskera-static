@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = der Pfad (bide + zidor, schmaler Weg). Dort, wo der wahre *mendizale* entlanggeht.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: Der Fluss fließt durch das Tal = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = das Tal; mit -tik: haranetik. Der Hinweis gibt dir das Wort; du setzt den Stamm ein.'
+  prompt: "Der Fluss fließt durch das Tal = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = das Tal; mit -tik: haran**e**tik (nach einem Konsonanten schieben gewöhnliche Substantive ein verbindendes -e- ein; vergleiche mit mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Wir sind vom Gipfel herabgestiegen = gailurretik ___ gara.

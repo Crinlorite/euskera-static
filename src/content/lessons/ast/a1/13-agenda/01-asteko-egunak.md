@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — fin de selmana, lliteralmente "el final de la selmana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Voi al ximnasiu el llunes" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* nos díes = "el". *Astelehenean* — "el llunes".'
+  prompt: "\"Voi al polideportivu el llunes\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* nos díes = \"el\". *Astelehenean* — \"el llunes\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Tolos llunes" = ___'
@@ -105,7 +103,7 @@ Enantes de falar de planes y axenda, repasamos los díes de la selmana y deprend
 | *larunbata* | sábadu | larun + bata |
 | *igandea* | domingu | día festivu históricu |
 
-> **Pista de memoria:** la pallabra **aste** (selmana) apaez al principiu de los díes llaborales. *Astelehen-, astear-, asteazken-* casi cunten en voz alta el principiu, la metá y el final de la selmana.
+> **Pista de memoria:** la pallabra **aste** (selmana) apaez al principiu de los díes llaborales. *Astelehen-, astearte-, asteazken-* casi cunten en voz alta el principiu, la metá y el final de la selmana.
 
 ## Dicir "el llunes" — sufixu `-(e)an`
 
@@ -117,7 +115,7 @@ Pa fechar un eventu amiéstase `-(e)an` al día:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Pa una frecuencia regular:
 - *larunbatero* — tolos sábados
 - *egunero* — tolos díes
 - *astero* — toles selmanes
-- *astebururo* — toles fines de selmana
+- *asteburuero* — toles fines de selmana
 
 ## Día + actividá: exemplos
 
 | Euskera | Asturianu |
 |---|---|
-| *Astelehenean kiroldegira noa.* | El llunes voi al ximnasiu. |
+| *Astelehenean kiroldegira noa.* | El llunes voi al polideportivu. |
 | *Asteartean euskara klasea dut.* | El martes tengo clase d'euskera. |
 | *Ostiralean parranda egiten dugu.* | El vienres salimos de folixa. |
 | *Larunbatean familiaren etxera joango naiz.* | El sábadu diré a casa de la familia. |

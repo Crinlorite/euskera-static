@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — 收钱；*al* — 疑问助词；*didazu* — “你对我”。一种礼貌的形式。'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: “我能用卡支付吗？” = Txartelaz ___ dezaket?
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — 支付。*Ordain dezaket?* — “我能支付吗？”。'
+  prompt: "“我能用卡支付吗？” = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — 支付。*Ordain dezaket?* — “我能支付吗？”。也可以说 *ordaindu dezaket*。"
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: “我没有零钱” = Ez ___ kanbiorik.
-  answers:
-  - daukat
-  explanation: '*Daukat* — “我有”（来自 *eduki*）。与否定词 + 不定宾语连用 → *kanbio**rik***。'
+  prompt: "“我没有零钱” = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — “我有”（来自 *eduki*）；也可以用 *dut*。与否定词 + 不定宾语连用 → *kanbio**rik***。"
 - id: ex-kont-fc
   type: flashcards
   cards:

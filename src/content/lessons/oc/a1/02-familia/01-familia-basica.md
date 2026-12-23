@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: pair
-  - eu: ama
-    es: mair
-  - eu: anaia
-    es: frair (d'un òme o d'ua hemna)
-  - eu: arreba
-    es: sòr (ac ditz un òme)
-  - eu: ahizpa
-    es: sòr (ac ditz ua hemna)
-  - eu: seme
-    es: hilh
-  - eu: alaba
-    es: hilha
+    - { eu: "aita", es: "pair" }
+    - { eu: "ama", es: "mair" }
+    - { eu: "anaia", es: "frair (d'un òme o d'ua hemna)" }
+    - { eu: "arreba", es: "sòr (d'un òme)" }
+    - { eu: "ahizpa", es: "sòr (d'ua hemna)" }
+    - { eu: "seme", es: "hilh" }
+    - { eu: "alaba", es: "hilha" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen a ua sòr. Cossi se ditz "sòr" deth punt de vista de Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: frairs e sòrs
 ---
 
-Eth basc a ua particularitat fòrça interessanta en vocabulari familiar: **era paraula entà "sòr" depen de qui parle**.
+Eth basc a ua particularitat fòrça interessanta en vocabulari familiar: **era paraula entà "sòr" depen de s'ei sòr d'un òme o d'ua hemna**.
 
 ## Vocabulari de basa
 
@@ -75,9 +68,9 @@ Eth basc a ua particularitat fòrça interessanta en vocabulari familiar: **era 
 
 ## Eth detalh de "frair/sòr"
 
-- **anaia** — frair (ac díden tant òmes coma hemnes)
-- **arreba** — sòr, **dita per un òme**
-- **ahizpa** — sòr, **dita per ua hemna**
+- **anaia** — frair (d'un òme o d'ua hemna)
+- **arreba** — sòr **d'un òme**
+- **ahizpa** — sòr **d'ua hemna**
 
 Per tant:
 
@@ -86,6 +79,8 @@ Per tant:
 > **Maialen** ditz: *"Nire ahizpa Naia da."* (Era mia sòr ei Naia.)
 >
 > Tant Egoitz coma Maialen díden: *"Nire anaia Hodei da."* (Eth mèn frair ei Hodei.)
+>
+> Çò que compde ei de qui ei sòr, non qui parle: dera sòr d'Egoitz toti díden *arreba*; dera de Maialen, *ahizpa*.
 
 Açò reflectís ua distincion fòrça anciana deth basc. Non a equivalent dirècte en occitan e s'apren peth usatge. Se t'enganhes ath començament, non ei arren: toti te comprenderàn.
 

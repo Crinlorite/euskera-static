@@ -32,10 +32,9 @@ exercises:
   explanation: '形容词 + -agoa: *txikia → txikiagoa* (更小)。'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: 这栋房子比那栋大 = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 助词 *baino* 放在两个比较对象**之间**。其语序为：*X baino Y-agoa*。
+  prompt: "这栋房子比那栋大 = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "助词 *baino* 紧跟在比较基准**之后**（也就是“比”后面的那个）：*hura baino handiagoa* = 比那个更大。"
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ exercises:
 
 > **X baino Y-AGO(A)**
 
-- **baino** 放在两个比较对象之间——相当于汉语的“比”。
+- **baino** 相当于“比”，紧接在比较的第二项（X）后面：*Olatz **baino** altuagoa* = 比 Olatz 更高。
 - **-ago** 添加在形容词或副词后面（类似于英语的“-er”或汉语的“更”）。
 - 如果后面跟的是定指名词，形容词会带上它通常的 **-a** 后缀：*altuago**a***。
 
@@ -98,7 +97,7 @@ exercises:
 | 更小 | *txiki**agoa*** |
 | 更贵 | *garesti**agoa*** |
 | 更漂亮 | *polit**agoa*** |
-| 更快 | *azkar**agoa*** |
+| 更快 | *azkarr**agoa*** |
 
 ## 句型示例
 
@@ -110,7 +109,7 @@ exercises:
 | 咖啡比茶贵 | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi 比我跑得快 | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **语序：**在巴斯克语中，“比” (*baino*) 位于两个比较对象之间，而不是在形容词之后。**X baino Y-agoa** 的字面意思是“X 比 Y-更”。
+> **语序：**在巴斯克语中，“比” (*baino*) 位于比较对象之后、形容词之前，而不是在形容词之后。**X baino Y-agoa** 的字面意思是“X 比 Y-更”。
 
 ## 不规则形容词
 
@@ -137,7 +136,7 @@ exercises:
 | 他/她学习比以前少了 | *Lehen **baino gutxiago** ikasten du* |
 | 我吃水果比蔬菜多 | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* 和 *gutxiago* 位于动词**之前**（*gehiago ikasten du*）、名词**之后**（*fruta gehiago*），而 *baino* 仍然在两个比较对象之间。
+> *Gehiago* 和 *gutxiago* 位于名词**之后**（*fruta gehiago*）；如果没有名词，则位于动词之前（*gehiago ikasten du*）；*baino* 仍在原来的位置，紧跟在第二项之后（*barazkiak baino*）。
 
 ## 与副词连用的比较级
 
@@ -156,9 +155,9 @@ exercises:
 
 ## 否定形式：“比...少”
 
-要表达“比...少”，自然的句式是 **gutxiago + baino**：
+要表达“比...少”，自然的句式是 **baino + gutxiago**：
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander 比我工作得少。
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander 比我工作得少。
 
 或者使用反向比较：
 

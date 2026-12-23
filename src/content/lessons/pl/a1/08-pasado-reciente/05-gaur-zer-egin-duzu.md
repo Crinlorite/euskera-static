@@ -36,11 +36,9 @@ exercises:
   explanation: 'W języku baskijskim podmiot czasowników przechodnich przyjmuje znacznik NORK (-k): Mikel**ek** przeczytał gazetę.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Zjadłem/am na śniadanie tosty i kawę = *Tostadak eta kafea* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy dla „ja”).'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Aby powiedzieć „zjeść/wypić kilka rzeczy”, używa się *ditut* (czasownik posiłkowy w liczbie mnogiej od *ukan*): *hartu/jan ditut*.'
+  prompt: "Zjadłem/am na śniadanie tosty i kawę = *Tostadak eta kafea* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy dla „ja”)."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Aby powiedzieć „zjeść/wypić kilka rzeczy”, używa się *ditut* (czasownik posiłkowy w liczbie mnogiej od *ukan*): *hartu/jan ditut*. Pasuje też *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Poszedłem/poszłam pieszo do euskaltegi = *Euskaltegira oinez* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy).'
@@ -122,9 +120,9 @@ Postępuj według tego samego szablonu, ale użyj swoich prawdziwych informacji.
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* jest nieprzechodni, łączy się z *izan* (*naiz*). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* jest przechodni: podmiot z końcówką -k, czasownik posiłkowy *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Jeśli chcesz użyć czasu przeszłego niedawnego, pomiń *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (czas przeszły prosty) | Z *atzo* i innymi zakończonymi okresami używa się czasu przeszłego prostego; czas przeszły niedawny jest dla „dzisiaj”. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (czas przeszły prosty) | Z *atzo* i innymi zakończonymi okresami w Hegoalde używa się czasu przeszłego prostego; czas przeszły niedawny jest dla „dzisiaj”. |
 
-> **Uwaga:** dla czynności z wczoraj używa się czasu przeszłego prostego (*joan nintzen*, *jan nuen*), który jest charakterystyczny dla poziomu A2. Na poziomie A1 skup się na opowiadaniu o **dzisiejszym** dniu, używając czasu przeszłego niedawnego; jeśli kiedyś powiesz *atzo joan naiz*, zrozumieją cię, ale standardową formą jest *atzo joan nintzen*.
+> **Uwaga:** dla czynności z wczoraj używa się czasu przeszłego prostego (*joan nintzen*, *jan nuen*), który jest charakterystyczny dla poziomu A2. Na poziomie A1 skup się na opowiadaniu o **dzisiejszym** dniu, używając czasu przeszłego niedawnego; jeśli kiedyś powiesz *atzo joan naiz*, zrozumieją cię (w Iparralde tak się mówi), ale w Hegoalde zwykle jest *atzo joan nintzen*.
 
 ## Łączenie z czasem teraźniejszym (czynności zwyczajowe)
 

@@ -130,7 +130,7 @@ Ospătarul întreabă de obicei:
 Salatele, supele și leguminoasele sunt obișnuite:
 
 - *entsalada mistoa* — salată mixtă
-- *errusiar entsalada* — salată rusească
+- *entsalada errusiarra* — salată rusească
 - *zopa* — supă
 - *porrusalda* — supă de praz și cartofi
 - *babarrunak* — fasole boabe
@@ -160,7 +160,8 @@ Deserturi clasice în *jatetxeak* basce:
 
 ## Edariak (băuturi)
 
-- *ardo gorria / beltza* — vin roșu
+- *ardo beltza* — vin roșu
+- *ardo gorria* — vin roze sau claret
 - *ardo zuria* — vin alb
 - *garagardoa* — bere
 - *sagardoa* — cidru

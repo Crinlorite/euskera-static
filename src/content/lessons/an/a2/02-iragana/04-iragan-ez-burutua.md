@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — pasau imperfecto y aspecto progresivo
+title: "Iragan ez-burutua — pasau imperfecto y aspecto progresivo"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'Ye a oposición clau de l''A2: partizipioa = feito puntual; -tzen + auxiliar pasau = habito u acción en curso.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: De chicot chugaba a o fútbol = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Pa habito en pasau: verbo en *-tzen* + auxiliar pasau.'
+  prompt: "De chicot chugaba a o fútbol = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Pa habito en pasau: verbo en *-tzen* + auxiliar pasau. *Jokatu* = chugar (a un esporte): *futbolean jokatzen nuen*. Tamién vale *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: Yera minchando cuan plegó = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* = "yera (fendo)". Aspecto progresivo en pasau.'
+  prompt: "Yo yera minchando cuan plegó = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* = \"yera (fendo)\". Aspecto progresivo en pasau."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Fui (puntual)
-  - eu: Joaten nintzen
-    es: Diba (habito)
-  - eu: Joan nuen autoa
-    es: (no ye valido)
-  - eu: Joaten ari nintzen
-    es: Estaba indo
-  - eu: Bizi nintzen Bilbon
-    es: Viviba en Bilbau
-  - eu: Bilbora joan nintzen atzo
-    es: Fui a Bilbao ahier
+    - { eu: "Joan nintzen", es: "Fui (puntual)" }
+    - { eu: "Joaten nintzen", es: "Diba (habito)" }
+    - { eu: "Joan naiz", es: "He iu" }
+    - { eu: "Joaten ari nintzen", es: "Estaba indo" }
+    - { eu: "Bizi nintzen Bilbon", es: "Viviba en Bilbau" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Fui a Bilbao ahier" }
 ---
 
-O **imperfecto** d'o basco (*iragan ez burutua*) corresponde, en cheneral, a o "minchaba / viviba / diba / treballaba" de l'aragonés. S'emplega pa contar:
+O **imperfecto** d'o basco (*iragan ez-burutua*) corresponde, en cheneral, a o "minchaba / viviba / diba / treballaba" de l'aragonés. S'emplega pa contar:
 
 - **Habitos d'o pasau** (lo que febas habitualment).
 - **Descripcions** (cómo yera, an vivibas, qué tenebas).
@@ -111,14 +103,16 @@ Compara present vs imperfecto:
 
 | Pronombre | Imperfecto | Aragonés |
 |---|---|---|
-| ni | *…tzen* **nintzen** | yo diba/yera/viviba |
+| ni | *…tzen* **nintzen** | yo diba |
 | zu | *…tzen* **zinen** | tu dibas |
-| hura | *…tzen* **zen** | diba/yera |
-| gu | *…tzen* **ginen** | dibanos/yeranos |
+| hura | *…tzen* **zen** | diba |
+| gu | *…tzen* **ginen** | dibanos |
 | zuek | *…tzen* **zineten** | dibaz |
 | haiek | *…tzen* **ziren** | diban |
 
 > *Garai hartan Donostian **bizi nintzen**.* — En ixos tiempos viviba en Sant Sabastián.
+>
+> Cuenta: *bizi* se fa servir sin *-tzen* (*bizi naiz* → *bizi nintzen*, viviba), y "yera" ye simplament *nintzen* (*irakasle nintzen*, yera profesor).
 
 ## Conchugación con auxiliar NOR-NORK (transitivos)
 
@@ -133,12 +127,12 @@ Compara present vs imperfecto:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — O pai preparaba una cena especial cada domingo.
 
-## Burutua vs ez burutua: a oposición clau
+## Burutua vs ez-burutua: a oposición clau
 
 | Tipo | Forma | Significau |
 |---|---|---|
 | Burutua (completo) | partizipioa + auxiliar pasau | feito puntual, zarrato |
-| Ez burutua (imperfecto) | -tzen + auxiliar pasau | habito u acción en curso |
+| Ez-burutua (imperfecto) | -tzen + auxiliar pasau | habito u acción en curso |
 
 Compara:
 
@@ -182,9 +176,9 @@ Istos marcadors empentan a frase enta l'imperfecto/habito:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ahiere fui ta casa d'Irati, prenié un café y torné a as doce.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Antes diba ta casa d'Irati cada semana. Astí prenebanos café y charrabamos largo.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Antes diba ta casa d'Irati cada semana. Astí prenebanos café y charrabamos largo.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Ahiere, mientres yeranos prenendo café, sonó o telefono.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Ahiere, mientres yeranos prenendo café, sonó o telefono.
 
 ## Trampas frecuents
 
@@ -192,4 +186,4 @@ Istos marcadors empentan a frase enta l'imperfecto/habito:
 2. **No traduzcas literalment "yera estando"**: en basco l'imperfecto cubre buena parte d'os usos d'o pasau descriptivo, sin necesidat d'anyadir *ari*.
 3. **L'auxiliar ye o mesmo** que con o participio (*nintzen, nuen*); lo solo que cambia ye a forma d'o verbo principal.
 
-> **Resumen practico:** si a frase responde a "qué pasó?" → *participio + auxiliar* (burutua). Si responde a "qué febas habitualment?" u "cómo yera?" → *-tzen + auxiliar pasau* (ez burutua). Si responde a "qué yeras fendo en ixe momento?" → *-tzen ari + izan pasau* (puntukaria).
+> **Resumen practico:** si a frase responde a "qué pasó?" → *participio + auxiliar* (burutua). Si responde a "qué febas habitualment?" u "cómo yera?" → *-tzen + auxiliar pasau* (ez-burutua). Si responde a "qué yeras fendo en ixe momento?" → *-tzen ari + izan pasau* (puntukaria).

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: كيفاش تقول "كيخدم فالسبيطار"؟
+  prompt: "كيفاش تقول \"كيخدم فالسبيطار\"؟"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = فالسبيطار (locativo -ean)، "lan egiten du" = كيخدم (الشخص الثالث).'
+  explanation: "\"Ospitalean\" = فالسبيطار (ospitale + locative -an)، \"lan egiten du\" = كيخدم (الشخص الثالث)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: ساكن فـ Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = ساكن/عايش (حرفيا: "هو عايش"). للشخص الأول غادي تكون "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — شمن خدمة كتناسب أكثر؟'
+  prompt: "\"Berak euskaltegian lan egiten du\" — شمن خدمة كتناسب أكثر؟"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: إلا كان كيخدم فـ euskaltegi، غالبا أستاذ/أستاذة (irakaslea).
+  explanation: "إلا كان كيخدم فـ euskaltegi، غالبا أستاذ/أستاذة (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: عندو 40 عام = Berrogei urte ___.
@@ -110,7 +110,7 @@ exercises:
 
 | البلاصة | الجملة |
 |---|---|
-| ospitala (سبيطار) | *ospitale**an** lan egiten du* |
+| ospitalea (سبيطار) | *ospitale**an** lan egiten du* |
 | eskola (مدرسة) | *eskola**n** lan egiten du* |
 | taberna (بار) | *taberna**n** lan egiten du* |
 | bulegoa (بيرو) | *bulego**an** lan egiten du* |

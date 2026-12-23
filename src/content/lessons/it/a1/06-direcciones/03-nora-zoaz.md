@@ -146,7 +146,7 @@ Per rispondere, aggiungiamo **`-ra`** al luogo di destinazione. Lo schema si ada
 | Madril | **Madrilera** | *Madrilera doaz.* — Vanno a Madrid. |
 | mendi (montagna) | **mendira** | *Mendira goaz larunbatean.* — Andiamo in montagna sabato. |
 
-> **Mini-trucco:** *non* → *nora* seguono lo stesso schema di *kale-an* → *kale-ra*. Se sai formare *Bilbon* (a Bilbao), sai già formare *Bilbora* (a Bilbao): cambia *-n* con *-ra*. Se sai formare *Madrilen*, sai formare *Madrilera*.
+> **Mini-trucco:** *non* → *nora* seguono lo stesso schema di *kale-an* → *kale-ra*. Se sai formare *Bilbon* (a Bilbao), sai già formare *Bilbora* (a Bilbao): cambia *-n* con *-ra*. Se sai formare *Madrilen*, sai formare *Madrilera*. Attenzione a *Iruñea*: la sua *-a* finale è l'articolo e cade davanti a *-ra*: *Iruñean*, ma *Iruñera*.
 
 ## Zertara? — "A cosa?"
 
@@ -159,7 +159,7 @@ Per chiedere **a cosa** vai (con quale obiettivo), si usa **Zertara zoaz?** e si
 | *Zertara goaz mendira?* | *Ibiltzera.* — A camminare. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nuotare. |
 
-> **Schema:** *(verbo al participio) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. È fondamentalmente l'equivalente di "a + infinito" dell'italiano.
+> **Schema:** *(radice del verbo: il participio senza -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. È fondamentalmente l'equivalente di "a + infinito" dell'italiano.
 
 ## Mini-conversazione
 

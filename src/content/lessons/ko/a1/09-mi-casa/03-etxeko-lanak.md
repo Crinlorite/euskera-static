@@ -27,14 +27,14 @@ exercises:
     es: 쓰레기 버리기
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: '"설거지하다"를 어떻게 말하나요?'
+  prompt: "\"설거지하다\"를 어떻게 말하나요?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu"(직역: "접시를 닦다")는 설거지하다는 뜻입니다. "harrikoa egin"이라고도 합니다.'
+  explanation: "\"Ontziak garbitu\"(직역: \"접시를 닦다\")는 설거지하다는 뜻입니다. \"harrikoa egin\"이라고도 합니다."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi"는...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: 집안일
-  - eu: garbitu
-    es: 청소하다
-  - eu: prestatu
-    es: 준비하다
-  - eu: jaso
-    es: 정리하다
-  - eu: lisatu
-    es: 다림질하다
-  - eu: ohea jantzi
-    es: 침대 정리하기
-  - eu: ontziak garbitu
-    es: 설거지하기
-  - eu: harrikoa egin
-    es: 설거지하다 (표현)
-  - eu: arropa lisatu
-    es: 옷 다림질하기
-  - eu: arropa zabaldu
-    es: 빨래 널기
-  - eu: zaborra atera
-    es: 쓰레기 버리기
-  - eu: erosketak egin
-    es: 장보기
-  - eu: xurgagailua pasa
-    es: 진공청소기 돌리기
-  - eu: bazkaria prestatu
-    es: 음식 준비하기
-  - eu: txakurra paseatu
-    es: 개 산책시키기
-  - eu: Nork egiten du?
-    es: 누가 하나요?
-  - eu: egunero
-    es: 매일
-  - eu: astean behin
-    es: 일주일에 한 번
+    - { eu: "etxeko lanak", es: "집안일" }
+    - { eu: "garbitu", es: "청소하다" }
+    - { eu: "prestatu", es: "준비하다" }
+    - { eu: "jaso", es: "정리하다" }
+    - { eu: "lisatu", es: "다림질하다" }
+    - { eu: "ohea jantzi", es: "침대 정리하기" }
+    - { eu: "ontziak garbitu", es: "설거지하기" }
+    - { eu: "harrikoa egin", es: "설거지하다 (표현)" }
+    - { eu: "arropa lisatu", es: "옷 다림질하기" }
+    - { eu: "arropa zabaldu", es: "빨래 널기" }
+    - { eu: "zaborra atera", es: "쓰레기 버리기" }
+    - { eu: "erosketak egin", es: "장보기" }
+    - { eu: "xurgagailua pasatu", es: "진공청소기 돌리기" }
+    - { eu: "bazkaria prestatu", es: "음식 준비하기" }
+    - { eu: "txakurra paseatu", es: "개 산책시키기" }
+    - { eu: "Nork egiten du?", es: "누가 하나요?" }
+    - { eu: "egunero", es: "매일" }
+    - { eu: "astean behin", es: "일주일에 한 번" }
 ---
 
 이번 과에서는 **etxeko lanak**(집안일)에 대해 말할 때 필요한 기본 동사들을 배웁니다. 바스크어에서 동사는 보통 **분사형**(`-tu`, `-i`, `-n`)으로 제시되는데, 이것이 '사전형'입니다: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | 침대 정리하기 | *ohea jantzi* |
 | 설거지하기 | *ontziak garbitu* / *harrikoa egin* |
-| 진공청소기 돌리기 | *xurgagailua pasa* |
+| 진공청소기 돌리기 | *xurgagailua pasatu* |
 | 빨래 널기 | *arropa zabaldu* |
 | 옷 다림질하기 | *arropa lisatu* |
 | 화장실 청소하기 | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## 사전형에서 현재 습관형으로
 
-어떤 행동이 습관적으로(매일, 매주 등) 반복될 때, 동사는 `-tzen` 형태에 *ukan*에서 이미 배운 조동사 **dut/duzu/du…**를 더한 형태로 바뀝니다:
+어떤 행동이 습관적으로(매일, 매주 등) 반복될 때, 동사는 `-tzen` 또는 `-ten`(7과에서 본 형태)에 *ukan*에서 이미 배운 조동사 **dut/duzu/du…**를 더한 형태로 바뀝니다:
 
 | 인칭 | 예시 | 한국어 |
 |---|---|---|
@@ -134,7 +116,7 @@ exercises:
 | Berak | *Aitak bazkaria **prestatzen du**.* | 아버지는 음식을 준비해요. |
 | Guk | *Guk erosketak **egiten ditugu**.* | 우리는 장을 봐요. |
 
-> 이번 과에서는 동사 변화를 완벽히 익힐 필요는 없습니다. 일과에 대해 말할 때는 **`-tzen` + dut/du** 패턴만 기억하세요.
+> 이번 과에서는 동사 변화를 완벽히 익힐 필요는 없습니다. 일과에 대해 말할 때는 **`-t(z)en` + dut/du** 패턴만 기억하세요.
 
 ## 빈도
 

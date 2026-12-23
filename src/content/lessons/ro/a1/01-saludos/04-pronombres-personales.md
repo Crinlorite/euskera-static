@@ -46,14 +46,14 @@ exercises:
   explanation: Voi = zuek; forma verbului este "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Cum spui "Eu nu sunt student"?
+  prompt: "Cum spui \"Eu nu sunt student\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'În limba bască, negația se formează astfel: SUBIECT + ez + VERB + atribut.'
+  explanation: "În limba bască, negația se formează astfel: SUBIECT + ez + VERB + atribut."
 ---
 
 În basca standard (*euskara batua*) există șapte pronume personale:

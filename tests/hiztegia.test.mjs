@@ -14,12 +14,27 @@ const yaPublicadas = new Set(readdirSync(fixtures)
   .flatMap((f) => readFileSync(new URL(f, fixtures), 'utf8').split('\n'))
   .map((r) => r.match(/^es\/hiztegia\/([^/]+)\/$/)?.[1]).filter(Boolean));
 
+// Palabras que pasaron a otra forma: [vieja, nueva]. La nueva hereda el sitio de
+// la vieja, que ya estaba publicada, y por eso tampoco se le exige ejemplo.
+const redirigidas = [...readFileSync(new URL('../public/_redirects', import.meta.url), 'utf8')
+  .matchAll(/^\/es\/hiztegia\/([^/\s]+)\/?\s+\/es\/hiztegia\/([^/\s]+)\/\s+301/gm)].map((m) => [m[1], m[2]]);
+for (const [vieja, nueva] of redirigidas) if (yaPublicadas.has(vieja)) yaPublicadas.add(nueva);
+
 test('cada entrada tiene traduccion y cumple el umbral', () => {
   for (const e of es.entradas) {
     assert.ok(e.traducciones.length > 0, `${e.slug} sin traduccion`);
     const vale = e.ejemplos.length > 0 || e.lecciones.length >= 2
       || e.traducciones.some((t) => t.fuente === 'leccion') || yaPublicadas.has(e.slug);
     assert.ok(vale, `${e.slug} no cumple el umbral: seria una pagina vacia`);
+  }
+});
+
+test('cada ficha retirada redirige a una que existe', () => {
+  const slugs = new Set(es.entradas.map((e) => e.slug));
+  assert.ok(redirigidas.length > 0, 'no se ha leido ninguna redireccion');
+  for (const [vieja, nueva] of redirigidas) {
+    assert.ok(slugs.has(nueva), `${vieja} redirige a ${nueva}, que no tiene ficha`);
+    assert.ok(!slugs.has(vieja), `${vieja} redirige, pero su ficha sigue generandose`);
   }
 });
 

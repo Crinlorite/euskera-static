@@ -51,7 +51,7 @@ A baszk birtokos szavak **a főnév elé** kerülnek — a magyarban ezt toldal�
 |---|---|---|---|
 | ni | **nire** | nire ama | az anyám |
 | zu | **zure** | zure aita | az apád |
-| hura | **bere** | bere arreba | a lánytestvére (férfié/nőé) |
+| hura | **bere** | bere arreba | a lánytestvére (a férfié) |
 | gu | **gure** | gure etxea | a házunk |
 | zuek | **zuen** | zuen lagunak | a barátaitok |
 | haiek | **beren** | beren autoa | az autójuk |
@@ -65,4 +65,4 @@ Kombináld a tanultakat, hogy bemutasd a családodat:
 - *Nire aita Mattin da.* — Az apám Mattin.
 - *Zure ama nongoa da?* — Honnan származik az anyád?
 - *Bere arreba Donostiakoa da.* — A lánytestvére donostiai.
-- *Gure aiton-amonak Bilbon bizi dira.* — A nagyszüleink Bilbaóban élnek.
+- *Gure aitona-amonak Bilbon bizi dira.* — A nagyszüleink Bilbaóban élnek.

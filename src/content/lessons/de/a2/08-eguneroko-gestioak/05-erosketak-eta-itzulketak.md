@@ -22,14 +22,14 @@ exercises:
   explanation: 'Das *-egi* aus Lektion 04 (gehiegi/gutxiegi), angewendet auf die Größe: handi**egi**a = zu groß; txiki**egi**a = zu klein.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Du möchtest etwas zurückgeben und das Geld zurückbekommen. Du sagst …
+  prompt: "Du möchtest etwas zurückgeben und das Geld zurückbekommen. Du sagst …"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = das Geld zurückgeben. *Itzuli* ist das Schlüsselverb dieser Lektion: zurückgeben UND zurückkommen.'
+  explanation: "*Dirua itzuliko didazue?* = gebt ihr mir das Geld zurück? *Itzuli* ist das Schlüsselverb dieser Lektion: zurückgeben UND zurückkommen. Achtung: *Dirua itzuli nahi nuke* wäre „(ich) würde das Geld gerne zurückgeben“."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Um etwas umzutauschen oder zurückzugeben, wird man dich fast immer nach … fragen.
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = der Kassenbon. Ohne Kassenbon kein Paradies (und keine Rückgabe).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Kann ich diese Hosen anprobieren? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = anprobieren. Mit Ahalera: probatu **ditzaket** (Plural: das Wort "praka" steht im Plural, wie „Hosen“ im Deutschen).'
+  prompt: "Kann ich diese Hosen anprobieren? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = anprobieren. Mit Ahalera: probatu **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: das Wort \"praka\" steht im Plural, wie „Hosen“ im Deutschen)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Es ist mir zu klein; ich möchte es umtauschen = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: anprobieren
-  - eu: probalekua
-    es: die Umkleidekabine
-  - eu: neurria / talla
-    es: die Größe
-  - eu: ondo geratzen zait
-    es: es passt mir gut
-  - eu: txikiegia
-    es: zu klein
-  - eu: handiegia
-    es: zu groß
-  - eu: aldatu
-    es: umtauschen
-  - eu: itzuli
-    es: zurückgeben
-  - eu: dirua itzuli
-    es: das Geld zurückgeben
-  - eu: tiketa
-    es: der Kassenbon
-  - eu: merkealdiak
-    es: der Schlussverkauf
-  - eu: deskontua
-    es: der Rabatt
-  - eu: beste kolore batean
-    es: in einer anderen Farbe
-  - eu: akats bat dauka
-    es: es hat einen Mangel
+    - { eu: "probatu", es: "anprobieren" }
+    - { eu: "probagela", es: "die Umkleidekabine" }
+    - { eu: "neurria / talla", es: "die Größe" }
+    - { eu: "ondo geratzen zait", es: "es passt mir gut" }
+    - { eu: "txikiegia", es: "zu klein" }
+    - { eu: "handiegia", es: "zu groß" }
+    - { eu: "aldatu", es: "umtauschen" }
+    - { eu: "itzuli", es: "zurückgeben" }
+    - { eu: "dirua itzuli", es: "das Geld zurückgeben" }
+    - { eu: "tiketa", es: "der Kassenbon" }
+    - { eu: "merkealdiak", es: "der Schlussverkauf" }
+    - { eu: "deskontua", es: "der Rabatt" }
+    - { eu: "beste kolore batean", es: "in einer anderen Farbe" }
+    - { eu: "akats bat dauka", es: "es hat einen Mangel" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 | Deutsch | Baskisch |
 |---|---|
 | Kann ich das anprobieren? | *Probatu dezaket?* |
-| Die Umkleidekabine | *probalekua* |
+| Die Umkleidekabine | *probagela* |
 | Die Größe | *neurria / talla* |
 | Welche Größe trägst du? | *Zein neurri erabiltzen duzu?* |
 | Es passt mir gut / schlecht | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Achte auf das verkettete NOR-NORI-NORK: *itzuliko didazue* (ihr werdet es mir zu
 
 ## Schlussverkauf und Preise (Wiederholung mit Pfiff)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Es ist Schlussverkauf: alles 50 % reduziert!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Es ist Schlussverkauf: alles 50 % reduziert!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Mit dem Rabatt, nur 19,95 €.
 >

@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"Ëllëg dinaa dem jimnas" =…'
+  prompt: "\"Ëllëg dinaa dem barabu sport\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 'Futir: *joan + go = joango* + *naiz* (man). *Kiroldegira* = jëm ci jimnas (sufiks -ra bu jëm).'
+  explanation: "Futir: *joan + go = joango* + *naiz* (man). *Kiroldegira* = jëm ci barabu sport (sufiks -ra bu jëm)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"Gaawu dinaa dajee ak Maialen ngir naan kafe" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: ajeenda
-  - eu: Asteko agenda
-    es: Ajeenda bu ayubés
-  - eu: Zer egingo duzu astelehenean?
-    es: Lan dinga def altine?
-  - eu: Kiroldegira joango naiz
-    es: Dinaa dem jimnas
-  - eu: Lagunekin afaltzera joango gara
-    es: Dinanu dem reer ak xarit yi
-  - eu: Asteburu honetan mendira joango gara
-    es: Wikën bii dinanu dem tund
-  - eu: Datorren astean lan asko izango dut
-    es: Ayubés bi di ñëw dinaa am liggéey lu bare
-  - eu: Ostiralean parranda egingo dugu
-    es: Àjjuma dinanu génn ngir xaaju
-  - eu: Bilera dut hamarretan
-    es: Am naa ndaje ci fukk
-  - eu: Libre zaude?
-    es: Ndax féex nga?
-  - eu: Geratuko gara?
-    es: Ndax nu dajee?
+    - { eu: "agenda", es: "ajeenda" }
+    - { eu: "Asteko agenda", es: "Ajeenda bu ayubés" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Lan dinga def altine?" }
+    - { eu: "Kiroldegira joango naiz", es: "Dinaa dem barabu sport" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "Dinanu dem reer ak xarit yi" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "Wikën bii dinanu dem tund" }
+    - { eu: "Datorren astean lan asko izango dut", es: "Ayubés bi di ñëw dinaa am liggéey lu bare" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "Àjjuma dinanu génn ngir xaaju" }
+    - { eu: "Bilera dut hamarretan", es: "Am naa ndaje ci fukk" }
+    - { eu: "Libre zaude?", es: "Ndax féex nga?" }
+    - { eu: "Geratuko gara?", es: "Ndax nu dajee?" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ Tontu bu yomb dina jëfandikoo bés bi + futir:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Altine dinaa dem jimnas. Talaata am naa njàngu euskera. Àllarba dinaa am benn ndaje. Alxames dinaa dal. Àjjuma dinanu dem reer ak xarit yi. Wikën dinanu dem tund.
+> Altine dinaa dem barabu sport. Talaata am naa njàngu euskera. Àllarba dinaa am benn ndaje. Alxames dinaa dal. Àjjuma dinanu dem reer ak xarit yi. Wikën dinanu dem tund.
 
 ## Royuwaay bu njëkk
 
@@ -109,7 +98,7 @@ Tontu bu yomb dina jëfandikoo bés bi + futir:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ Tontu bu yomb dina jëfandikoo bés bi + futir:
 
 Jàngal ajeenda bii ñu fent, te xool kàddu yi ci waxtu:
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## Sa yoon: ñetti tontu yu misaal
 
@@ -163,7 +152,7 @@ Jàngal ajeenda bii ñu fent, te xool kàddu yi ci waxtu:
 Pase      →  Prezan    →  Futir
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **Kàddu ci aada:** ci bérab yu bare dinga gis yëf yu mel ni *"Asteburu honetan jaiak"* walla *"Datorren ostiralean kontzertua"*. Kàddu yi ci waxtu ni *datorren* ak *asteburu honetan* feeñ nañu ci waxtaan ak ci bépp yëfu xibaar ci gox bi. Bu nopp bi leen xamee, jàng mbedd mi gëna yomb.

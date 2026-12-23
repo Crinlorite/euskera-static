@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (czytać) + "dut" (ja + dopełnienie) = "przeczytałem/-am". Brak *-tzen* oznacza czas przeszły niedawny.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Jak powiesz „Mikel zjadł śniadanie w domu”?
+  prompt: "Jak powiesz „Mikel zjadł śniadanie w domu”?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* jest przechodni (ma domyślne dopełnienie: śniadanie). Podmiot przyjmuje NORK (-k): *Mikelek*; czasownik posiłkowy to *du*.'
+  explanation: "W Hegoalde *gosaldu* jest przechodni (ma domyślne dopełnienie: śniadanie). Podmiot przyjmuje NORK (-k): *Mikelek*; czasownik posiłkowy to *du*. W Iparralde łączy się z *da* i bez -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Kupiliśmy chleb = Ogia erosi ___.

@@ -97,9 +97,9 @@ Pentru cele șase verbe sintetice cheie, așa arată trecutul la persoana I și 
 | *eduki* (a avea) | daukat | **neukan** | **zeukan** |
 | *jakin* (a ști) | dakit | **nekien** | **zekien** |
 
-> Ce au în comun: încep cu **n-** (eu) sau **z-** (persoana a III-a, tu formal sau voi) și se termină în **-en**. Acesta este modelul general al trecutului sintetic.
+> Ce au în comun: încep cu **n-** (eu) sau **z-** (persoana a III-a, tu formal sau voi) și se termină în **-n**, marca trecutului: aproape întotdeauna **-en** (*nentorren, nengoen, nekien*) și **-an** când rădăcina se termină în *-a* (*nindoan, neukan*). Acesta este modelul general al trecutului sintetic.
 
-## *Joan* (a merge) — trecutul complet
+## *Joan* (a merge)
 
 | Pronume | Forma | Română |
 |---|---|---|
@@ -159,6 +159,6 @@ Alte verbe sintetice NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apar mai rar
 
 ## Mini-text
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Notă pedagogică:** nu este necesar să stăpânești toate formele sintetice la nivelul A2. Important este să le **recunoști** când apar și să folosești cel puțin *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Restul se vor fixa prin lectură.

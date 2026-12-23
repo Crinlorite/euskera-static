@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (读) + "dut" (我 + 宾语) = “我读了”。没有 -tzen 表示最近过去时。'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: 你会怎么说“Mikel 在家吃早饭了”？
+  prompt: "你会怎么说“Mikel 在家吃早饭了”？"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* 是及物动词（带有隐含宾语：早餐）。主语使用 NORK 格 (-k)：*Mikelek*；助动词是 *du*。'
+  explanation: "在 Hegoalde，*Gosaldu* 是及物动词（带有隐含宾语：早餐）。主语使用 NORK 格 (-k)：*Mikelek*；助动词是 *du*。在 Iparralde 则用 *da* 且不加 -k：*Mikel gosaldu da*。"
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: 我们买了面包 = Ogia erosi ___.

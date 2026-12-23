@@ -127,7 +127,7 @@ Some deep feelings go with *izan*:
 
 > *Beldur naiz autoz joateko.* — I'm afraid to go by car.
 
-## Feelings with *NOR-NORI*: *lotsa ematen dit*
+## Feelings with *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 A very Basque formula: the feeling "gives you":
 
@@ -239,7 +239,7 @@ These are constructions that appear in any A2 exam:
 
 When you're asked to give an opinion in A2, follow this template:
 
-> **1. Nire ustez** + topic + **-(e)la**.
+> **1. Nire ustez**, + opinion (a normal sentence). Or else: **Uste dut** + opinion + **-(e)la**.
 >
 > **2. Alde batetik**, + reason1 + **-lako**.
 >

@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (grands-parents)
+title: "Aitona-amonak (grands-parents)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: grand-père
-  - eu: amona
-    es: grand-mère
-  - eu: aiton-amonak
-    es: les grands-parents
-  - eu: biloba
-    es: petit-fils/petite-fille
-  - eu: bilobak
-    es: les petits-enfants
+    - { eu: "aitona", es: "grand-père" }
+    - { eu: "amona", es: "grand-mère" }
+    - { eu: "aitona-amonak", es: "les grands-parents" }
+    - { eu: "biloba", es: "petit-fils/petite-fille" }
+    - { eu: "bilobak", es: "les petits-enfants" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Mes grands-parents = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: « Aiton-amonak » combine aitona + amona au pluriel — une convention fréquente en basque pour les paires.
+  prompt: "Mes grands-parents = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "« Aitona-amonak » combine aitona + amona au pluriel — une convention fréquente en basque pour les paires."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: « Biloba » est...
@@ -41,7 +35,7 @@ exercises:
   explanation: « Biloba » signifie petit-fils/petite-fille. Il n'a pas de marque de genre.
 ---
 
-En basque, les grands-parents sont **aitona** (grand-père) et **amona** (grand-mère). Au pluriel, on préfère la forme combinée **aiton-amonak**, qui signifie « grands-parents » (les deux ensemble).
+En basque, les grands-parents sont **aitona** (grand-père) et **amona** (grand-mère). Au pluriel, on préfère la forme combinée **aitona-amonak**, qui signifie « grands-parents » (les deux ensemble). On voit aussi *aiton-amonak*, la forme traditionnelle ; le dictionnaire d'Euskaltzaindia donne *aitona-amonak*.
 
 ## Vocabulaire
 
@@ -49,7 +43,7 @@ En basque, les grands-parents sont **aitona** (grand-père) et **amona** (grand-
 |---|---|
 | *aitona* | grand-père |
 | *amona* | grand-mère |
-| *aiton-amonak* | les grands-parents (les deux) |
+| *aitona-amonak* | les grands-parents (les deux) |
 | *biloba* | petit-fils/petite-fille |
 | *bilobak* | les petits-enfants |
 
@@ -58,10 +52,10 @@ En basque, les grands-parents sont **aitona** (grand-père) et **amona** (grand-
 Le basque a une manière élégante de parler de paires/groupes du même type en combinant les deux termes au pluriel :
 
 - **anai-arrebak** — frères et sœurs
-- **aiton-amonak** — grands-parents
+- **aitona-amonak** — grands-parents
 - **seme-alabak** — fils et filles
 
-> Quand tu veux dire « mes grands-parents sont venus à la maison », il suffit de dire **Nire aiton-amonak etxera etorri ziren** — sans avoir à dire « grand-père et grand-mère ».
+> Quand tu veux dire « mes grands-parents sont venus à la maison », il suffit de dire **Nire aitona-amonak etxera etorri ziren** — sans avoir à dire « grand-père et grand-mère ».
 
 ## Phrases utiles
 

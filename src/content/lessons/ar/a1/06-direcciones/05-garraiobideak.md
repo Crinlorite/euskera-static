@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: مشيًا
-  - eu: kotxez / autoz
-    es: بالسيارة
-  - eu: autobusez
-    es: بالحافلة
-  - eu: trenez
-    es: بالقطار
-  - eu: bizikletaz
-    es: بالدراجة
-  - eu: hegazkinez
-    es: بالطائرة
-  - eu: itsasontziz
-    es: بالسفينة
+    - { eu: "oinez", es: "مشيًا" }
+    - { eu: "autoz", es: "بالسيارة" }
+    - { eu: "autobusez", es: "بالحافلة" }
+    - { eu: "trenez", es: "بالقطار" }
+    - { eu: "bizikletaz", es: "بالدراجة" }
+    - { eu: "hegazkinez", es: "بالطائرة" }
+    - { eu: "itsasontziz", es: "بالسفينة" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: كيف تقول "أذهب بالحافلة"؟
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: سيراً على الأقدام
-  - eu: autoz / kotxez
-    es: بالسيارة
-  - eu: autobusez
-    es: بالحافلة
-  - eu: trenez
-    es: بالقطار
-  - eu: bizikletaz
-    es: بالدراجة
-  - eu: motorrez
-    es: بالدراجة النارية
-  - eu: hegazkinez
-    es: بالطائرة
-  - eu: itsasontziz
-    es: بالقارب
-  - eu: taxiz
-    es: بسيارة الأجرة
-  - eu: metroz
-    es: بالمترو
-  - eu: Nola zoaz?
-    es: كيف تذهب؟
-  - eu: Zerez zoaz?
-    es: بأي وسيلة تذهب؟
-  - eu: garraiobide
-    es: وسيلة نقل
-  - eu: ibilbide
-    es: مسار / خط سير
+    - { eu: "oinez", es: "سيراً على الأقدام" }
+    - { eu: "autoz", es: "بالسيارة" }
+    - { eu: "autobusez", es: "بالحافلة" }
+    - { eu: "trenez", es: "بالقطار" }
+    - { eu: "bizikletaz", es: "بالدراجة" }
+    - { eu: "motorrez", es: "بالدراجة النارية" }
+    - { eu: "hegazkinez", es: "بالطائرة" }
+    - { eu: "itsasontziz", es: "بالقارب" }
+    - { eu: "taxiz", es: "بسيارة الأجرة" }
+    - { eu: "metroz", es: "بالمترو" }
+    - { eu: "Nola zoaz?", es: "كيف تذهب؟" }
+    - { eu: "Zerez zoaz?", es: "بأي وسيلة تذهب؟" }
+    - { eu: "garraiobide", es: "وسيلة نقل" }
+    - { eu: "ibilbide", es: "مسار / خط سير" }
 ---
 
 لإنهاء الوحدة، ينقصنا جزء واحد: **كيف تتنقل**. في العربية نستخدم «بـ + وسيلة النقل» («بالسيارة»، «بالحافلة»). في اللغة الباسكية، تُستخدم اللاحقة **`-z`** (حالة *الأداة* أو *instrumentala*)، والتي تُضاف إلى وسيلة النقل، والمفاجأة أنها تُضاف أيضًا إلى كلمة "قدم".
@@ -120,7 +99,7 @@ exercises:
 | الوسيلة | الصيغة مع -z | العربية |
 |---|---|---|
 | oin (قدم) | **oinez** | سيراً على الأقدام |
-| kotxe / auto | **kotxez** / **autoz** | بالسيارة |
+| auto | **autoz** | بالسيارة |
 | autobus | **autobusez** | بالحافلة |
 | tren | **trenez** | بالقطار |
 | metro | **metroz** | بالمترو |
@@ -132,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | بالشاحنة الصغيرة (فان) |
 | zaldi (حصان) | **zaldiz** | على الحصان |
 
-> اللاحقة هي **`-z`** بعد حرف متحرك و **`-ez`** بعد حرف ساكن (*autobus → autobusez*). عملياً، تنتهي معظم أسماء وسائل النقل بحرف متحرك، لذا فإن الصيغة الأساسية هي: **الوسيلة + z**.
+> اللاحقة هي **`-z`** بعد حرف متحرك و **`-ez`** بعد حرف ساكن (*autobus → autobusez*). عملياً، تنتهي معظم أسماء وسائل النقل بحرف متحرك، لذا فإن الصيغة الأساسية هي: **الوسيلة + z**. وفي الشارع ستسمع أيضًا *kotxez*؛ وتنصح Euskaltzaindia بـ *auto* (*autoz*).
 
 ## أمثلة كاملة
 

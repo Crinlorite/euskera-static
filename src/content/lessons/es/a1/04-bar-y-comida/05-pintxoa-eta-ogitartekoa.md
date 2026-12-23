@@ -29,15 +29,15 @@ exercises:
   - id: ex-pin-fb2
     type: fill-in-blank
     prompt: 'Para mí, una ración de queso = Niretzat ___ ___.'
-    answers: [gazta razioa, gazta razio bat]
-    explanation: '*razioa* = ración; con *bat* pierde la `-a`. La forma "gazta razioa" (la ración de queso) es válida.'
+    answers: [gazta errazioa, gazta errazio bat]
+    explanation: '*errazioa* = ración; con *bat* pierde la `-a`. La forma "gazta errazioa" (la ración de queso) es válida.'
   - id: ex-pin-fc
     type: flashcards
     cards:
       - { eu: pintxoa, es: pincho (tapa pequeña) }
       - { eu: ogitartekoa, es: bocadillo }
       - { eu: plater konbinatua, es: plato combinado }
-      - { eu: razioa, es: ración }
+      - { eu: errazioa, es: ración }
       - { eu: tortilla pintxoa, es: pincho de tortilla }
       - { eu: gilda, es: gilda (banderilla típica) }
       - { eu: tortilla ogitartekoa, es: bocadillo de tortilla }
@@ -47,14 +47,14 @@ exercises:
       - { eu: txistorra, es: txistorra }
       - { eu: antxoa, es: anchoa }
       - { eu: 'Niretzat pintxo bat', es: 'Para mí, un pincho' }
-      - { eu: 'Razio bat hartuko dugu', es: 'Tomaremos una ración' }
+      - { eu: 'Errazio bat hartuko dugu', es: 'Tomaremos una ración' }
   - id: ex-pin-mp
     type: match-pairs
     pairs:
       - { eu: pintxoa, es: pincho }
       - { eu: ogitartekoa, es: bocadillo }
       - { eu: plater konbinatua, es: plato combinado }
-      - { eu: razioa, es: ración }
+      - { eu: errazioa, es: ración }
       - { eu: txorizoa, es: chorizo }
       - { eu: txistorra, es: txistorra }
       - { eu: gazta, es: queso }
@@ -70,7 +70,7 @@ La gran cultura del bar vasco gira en torno a tres formatos principales: el **pi
 | *pintxoa* | pincho / tapa | pequeño, de barra |
 | *ogitartekoa* | bocadillo | medio, en pan |
 | *plater konbinatua* | plato combinado | comida completa |
-| *razioa* | ración | para compartir |
+| *errazioa* | ración | para compartir |
 
 > **Ogitarteko** literalmente significa "lo de entre panes": *ogi* (pan) + *arte* (entre) + *-ko*. Es el bocadillo de toda la vida, pero hecho con buen pan vasco y rellenos generosos.
 
@@ -95,7 +95,7 @@ La fórmula es: **descriptor + formato + bat (mesedez)**. El descriptor (lo que 
 
 - *Tortilla **pintxo bat**, mesedez.* — Un pincho de tortilla, por favor.
 - *Gazta **ogitartekoa**, mesedez.* — Un bocadillo de queso, por favor.
-- *Txistorra **razio bat** hartuko dugu.* — Tomaremos una ración de txistorra.
+- *Txistor **errazio bat** hartuko dugu.* — Tomaremos una ración de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un bocadillo mixto, por favor.
 
 > Cuando pides para compartir, usas **dugu** ("tenemos / tomamos nosotros") o **hartuko dugu** ("tomaremos"). En grupo es muy común pedir varias raciones para todos.
@@ -108,17 +108,17 @@ La fórmula es: **descriptor + formato + bat (mesedez)**. El descriptor (lo que 
 - **hotza** — frío / **beroa** — caliente:
   - *Ogitarteko beroa* — bocadillo caliente (con plancha)
 - **eta...** — y... (para añadir):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — un pincho de tortilla y un vino tinto
+  - *Tortilla pintxoa **eta** ardo beltz bat* — un pincho de tortilla y un vino tinto
 
 ## Una mesa de cuadrilla
 
 > — *Zer hartuko dugu?* — ¿Qué tomamos?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Para mí un pincho de tortilla y una caña.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Para mí un pincho de tortilla y un zurito.
 >
 > — *Eta zuretzat?* — ¿Y para ti?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Yo tomaré una ración de queso y un vino tinto.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo tomaré una ración de queso y un vino tinto.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Yo, un plato combinado: huevos, chorizo y patatas fritas.
 >
@@ -129,6 +129,6 @@ La fórmula es: **descriptor + formato + bat (mesedez)**. El descriptor (lo que 
 - **Pagatzera!** — ¡A pagar!
 - **Niri tokatzen zait.** — Me toca a mí.
 - **Nik gonbidatzen zaitut.** — Te invito.
-- **Erdibana.** — A medias, mitad cada uno. (compartir)
+- **Erdi bana.** — A medias, mitad cada uno. (compartir)
 
 > **Nota cultural:** los pintxos son una tradición especialmente fuerte en Donostia, Bilbao e Iruñea. Cada bar suele tener una especialidad de la casa. La costumbre del **poteo** consiste en ir de bar en bar tomando un pintxo y una bebida en cada uno — tradición muy social y muy euskaldun.

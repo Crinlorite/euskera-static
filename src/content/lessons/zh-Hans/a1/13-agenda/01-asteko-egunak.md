@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — 周末，字面意思是“周的末尾”。'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: “我星期一去健身房” = ___ kiroldegira noa.
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: 在日期后加 *-(e)an* = “在……时候”。*Astelehenean* — “在星期一”。
+  prompt: "“我星期一去体育中心” = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "在日期后加 *-(e)an* = “在……时候”。*Astelehenean* — “在星期一”。"
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: “每个星期一” = ___
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | 星期六 | larun + bata |
 | *igandea* | 星期日 | 历史上的假日 |
 
-> **记忆提示：** **aste**（星期）这个词出现在工作日的开头。*Astelehen-、astear-、asteazken-* 几乎就像大声数着一周的开始、中间和结束。
+> **记忆提示：** **aste**（星期）这个词出现在工作日的开头。*Astelehen-、astearte-、asteazken-* 几乎就像大声数着一周的开始、中间和结束。
 
 ## 表达“在星期一” — 后缀 `-(e)an`
 
@@ -117,7 +115,7 @@ exercises:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ exercises:
 - *larunbatero* — 每个星期六
 - *egunero* — 每一天
 - *astero* — 每一周
-- *astebururo* — 每个周末
+- *asteburuero* — 每个周末
 
 ## 日期 + 活动：示例
 
 | 巴斯克语 | 中文 |
 |---|---|
-| *Astelehenean kiroldegira noa.* | 星期一我去健身房。 |
+| *Astelehenean kiroldegira noa.* | 星期一我去体育中心。 |
 | *Asteartean euskara klasea dut.* | 星期二我有巴斯克语课。 |
 | *Ostiralean parranda egiten dugu.* | 星期五我们出去玩。 |
 | *Larunbatean familiaren etxera joango naiz.* | 星期六我会去家人的家。 |

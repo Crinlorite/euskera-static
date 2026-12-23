@@ -48,10 +48,9 @@ exercises:
   explanation: 'Present + -nean: egiten du → egiten du**enean** (cuan pleve). O -n d''ahier + -ean de hue: as piezas encaixan.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Dimpués de cenar, salimos a paseyar = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participio + *ondoren* = dimpués de…: afaldu ondoren. (Tamién vale *afaldu eta gero*.)'
+  prompt: "Dimpués de cenar, salimos a paseyar = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participio + *ondoren* = dimpués de…: afaldu ondoren. (Tamién vale *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Se monta sobre o **-n** que aprendiés ahier en as zehar-galderak (vies cómo en
 
 ## O bonus: BITARTEAN (mientres)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Mientres o nino duerme, os güelos prenen café.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mientres o nino duerme, os güelos prenen café.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mientres te preparas, yo voi sacando l'auto.
 

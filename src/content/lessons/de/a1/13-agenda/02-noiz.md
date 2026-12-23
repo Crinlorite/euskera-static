@@ -102,7 +102,7 @@ Um über Pläne zu sprechen, ist es wichtig, die Zeitangaben zu beherrschen. Hie
 | *gaur* | heute |
 | *bihar* | morgen |
 | *etzi* | übermorgen |
-| *etziluma / etzidamu* | „über-übermorgen“ (selten verwendet) |
+| *etzidamu* | „über-übermorgen“ (selten verwendet) |
 
 Drei kurze Wörter (*atzo, gaur, bihar*) und *etzi* – damit meisterst du fast jedes alltägliche Gespräch über Termine.
 

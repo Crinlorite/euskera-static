@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* vien de *arrain* (pescáu). El sufixu *-ra* indica destín: "voi a la pescadería".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: La carnicería = ___ (pallabra completa, en singular con artículu).
-  answers:
-  - harategia
-  - Harategia
-  explanation: De *haragi* (carne) + *-tegi* (llugar, variante de *-degi*) + *-a* (artículu).
+  prompt: "La carnicería = ___ (pallabra completa, en singular con artículu)."
+  answers: ["harategia", "Harategia"]
+  explanation: "De *haragi* (carne) + *-tegi* (llugar; en delles pallabres, tres *n* o *l*, ye *-degi*) + *-a* (artículu)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Cuando vas facer la compra n'Euskal Herria, cada productu suel tener la so tiend
 | *hipermerkatua* | hipermercáu | grandes superficies |
 | *azoka* / *plaza* | mercáu / plaza | dellos puestos |
 
-## La pista oculta: *-degi*
+## La pista oculta: *-tegi* / *-degi*
 
-Munchos nomes de tienda terminen en **-degi**, un sufixu antiguu que significa "llugar onde hai…":
+Munchos nomes de tienda terminen en **-tegi** (o **-degi** tres *n* o *l*, como en *okindegi* y *arrandegi*), un sufixu antiguu que significa "llugar onde hai…":
 
 - *ogi* (pan) → **okindegia** (panadería)
 - *haragi* (carne) → **harategia** (carnicería)
 - *arrain* (pescáu) → **arrandegia** (pescadería)
 - *gozo* (dulce) → **gozotegia** (pastelería)
 
-> Cuando descubras el patrón *-degi*, vas poder reconocer otres tiendes anque nun les vieres enantes.
+> Cuando descubras el patrón *-tegi* / *-degi*, vas poder reconocer otres tiendes anque nun les vieres enantes.
 
 ## Otros sitios útiles
 

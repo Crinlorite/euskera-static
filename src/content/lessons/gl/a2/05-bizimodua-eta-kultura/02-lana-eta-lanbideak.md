@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: o traballo
-  - eu: lanbidea
-    es: o oficio / profesión
-  - eu: soldata / lansaria
-    es: soldo
-  - eu: lanaldia
-    es: xornada laboral
-  - eu: lanaldi osokoa
-    es: xornada completa
-  - eu: lanaldi erdikoa
-    es: media xornada
-  - eu: lankidea
-    es: compañeiro/a de traballo
-  - eu: nagusia
-    es: o xefe / a xefa
-  - eu: langilea
-    es: traballador/a
-  - eu: enpresa
-    es: empresa
-  - eu: kontratua
-    es: contrato
-  - eu: oporrak
-    es: vacacións
-  - eu: lan-elkarrizketa
-    es: entrevista de traballo
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: experiencia
-  - eu: lanpostua
-    es: posto de traballo
-  - eu: lanbide elkargoa
-    es: colexio profesional
+    - { eu: "lana", es: "o traballo" }
+    - { eu: "lanbidea", es: "o oficio / profesión" }
+    - { eu: "soldata / lansaria", es: "soldo" }
+    - { eu: "lanaldia", es: "xornada laboral" }
+    - { eu: "lanaldi osoa", es: "xornada completa" }
+    - { eu: "lanaldi erdia", es: "media xornada" }
+    - { eu: "lankidea", es: "compañeiro/a de traballo" }
+    - { eu: "nagusia", es: "o xefe / a xefa" }
+    - { eu: "langilea", es: "traballador/a" }
+    - { eu: "enpresa", es: "empresa" }
+    - { eu: "kontratua", es: "contrato" }
+    - { eu: "oporrak", es: "vacacións" }
+    - { eu: "lan-elkarrizketa", es: "entrevista de traballo" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "experiencia" }
+    - { eu: "lanpostua", es: "posto de traballo" }
+    - { eu: "lanbide elkargoa", es: "colexio profesional" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ O A1 cubría as clásicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2 eng
 | Vendedor/a | *saltzailea* |
 | Albanel | *igeltseroa* |
 | Fontaneiro/a | *iturgina* |
-| Electricista | *elektrizista* |
+| Electricista | *elektrikaria* |
 
 > **Truco:** moitas profesións acaban en **-le**, **-tzaile** ou **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixos produtivos.
 

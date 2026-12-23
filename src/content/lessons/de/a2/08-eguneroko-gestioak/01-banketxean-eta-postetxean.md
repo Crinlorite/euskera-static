@@ -122,14 +122,14 @@ Neue Lektion: **das praktische Leben**. Niemand reist jeden Tag, aber jeder land
 | Das Paket | *paketea* |
 | Die Briefmarke | *zigilua* |
 | Senden / empfangen | *bidali / jaso* |
-| Per Einschreiben | *ziurtagiriarekin* |
+| Per Einschreiben | *ziurtatua* |
 | Der Briefkasten | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Ich möchte dieses Paket nach Pamplona schicken. Wie viel kostet das?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Normal oder per Einschreiben?
+> *— **Arrunta ala ziurtatua**?* — Normal oder per Einschreiben?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perfekt. Unterschreiben Sie bitte hier.
 

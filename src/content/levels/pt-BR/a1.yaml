@@ -120,7 +120,7 @@ curriculum:
 - id: nondik-ablative
   title: 'Caso NONDIK: -tik (origem, procedência do movimento) — Etxetik nator'
 - id: instrumental-z
-  title: Instrumental -z para transporte e modo (oinez, kotxez, autobusez, trenez, bizikletaz)
+  title: Instrumental -z para transporte e modo (oinez, autoz, autobusez, trenez, bizikletaz)
 - id: route-instructions
   title: Instruções de rota (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)
 - id: home-rooms
@@ -134,7 +134,7 @@ curriculum:
 - id: house-description
   title: Descrever a própria casa (gela kopurua, kokapena, altzariak)
 - id: social-relations
-  title: Relações sociais (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, koadrila)
+  title: Relações sociais (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, kuadrilla)
 - id: professions-extended
   title: 'Profissões (ampliação: erizaina, polizia, kazetaria, dendaria, mekanikaria)'
 - id: third-person-introductions
@@ -146,7 +146,7 @@ curriculum:
 - id: prices
   title: Preços e quantidades (Zenbat balio du? X euro)
 - id: pintxos
-  title: Comida típica de bar (pintxoa, ogitartekoa, plater konbinatua, razioa)
+  title: Comida típica de bar (pintxoa, ogitartekoa, plater konbinatua, errazioa)
 - id: shops
   title: Tipos de loja (denda, harategia, okindegia, frutadenda, arrandegia, supermerkatua, kutxazaina)
 - id: quantities-units

@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: amigo/a
-  - eu: bizilaguna
-    es: vecino/a
-  - eu: ikaskidea
-    es: companyero/a de clase
-  - eu: lankidea
-    es: companyero/a de treballo
-  - eu: ezaguna
-    es: conoixiu/a
-  - eu: koadrila
-    es: cuadrilla / grupo d'amigos
+    - { eu: "laguna", es: "amigo/a" }
+    - { eu: "bizilaguna", es: "vecino/a" }
+    - { eu: "ikaskidea", es: "companyero/a de clase" }
+    - { eu: "lankidea", es: "companyero/a de treballo" }
+    - { eu: "ezaguna", es: "conoixiu/a" }
+    - { eu: "kuadrilla", es: "cuadrilla / grupo d'amigos" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Qui ye o tuyo "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (treballo) + "kide" (miembro/companyero) = "companyero de treballo".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: A mía cuadrilla = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" ye un ampre d''o castellano "cuadrilla", y en Euskal Herria ye central en a vida social.'
+  prompt: "A mía cuadrilla = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" ye un ampre d'o castellano \"cuadrilla\", y en Euskal Herria ye central en a vida social."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: amigo/a
-  - eu: lagun mina
-    es: amigo/a intimo/a
-  - eu: bizilaguna
-    es: vecín/vecina
-  - eu: auzokidea
-    es: vecín/vecina (d'o barrio)
-  - eu: auzoa
-    es: barrio
-  - eu: ikaskidea
-    es: companyero/a de clase
-  - eu: lankidea
-    es: companyero/a de treballo
-  - eu: ezaguna
-    es: conoixiu/conoixida
-  - eu: ezezaguna
-    es: desconoixiu/desconoixida
-  - eu: koadrila
-    es: cuadrilla
-  - eu: koadrilakide
-    es: miembro d'a cuadrilla
-  - eu: bikotekidea
-    es: parella
-  - eu: nire ondoko bizilaguna
-    es: o mío vecín / a mía vecina de chunto
-  - eu: gazteen koadrila
-    es: a cuadrilla d'os chóvens
+    - { eu: "laguna", es: "amigo/a" }
+    - { eu: "lagun mina", es: "amigo/a intimo/a" }
+    - { eu: "bizilaguna", es: "vecín/vecina" }
+    - { eu: "auzokidea", es: "vecín/vecina (d'o barrio)" }
+    - { eu: "auzoa", es: "barrio" }
+    - { eu: "ikaskidea", es: "companyero/a de clase" }
+    - { eu: "lankidea", es: "companyero/a de treballo" }
+    - { eu: "ezaguna", es: "conoixiu/conoixida" }
+    - { eu: "ezezaguna", es: "desconoixiu/desconoixida" }
+    - { eu: "kuadrilla", es: "cuadrilla" }
+    - { eu: "kuadrillakide", es: "miembro d'a cuadrilla" }
+    - { eu: "bikotekidea", es: "parella" }
+    - { eu: "nire ondoko bizilaguna", es: "o mío vecín / a mía vecina de chunto" }
+    - { eu: "gazteen kuadrilla", es: "a cuadrilla d'os chóvens" }
 ---
 
 En ista unidat nos centramos en a chent que te rodeya: os **bizilagunak** (vecins), os **lagunak** (amigos), os d'o treballo y os de clase. O basco tiene parolas precisas pa distinguir istos tipos de relación, y muitas comparten o sufixo **`-kide`** ("companyero/miembro").
@@ -120,11 +99,11 @@ As dos se traducen como "vecín", pero bi ha un matiz:
 
 En a conversa cotidiana se mezclan, pero en contextos formals (chuntas de comunidat, avisos en o portal) gosa amaneixer **bizilaguna**.
 
-## Koadrila — bella cosa mas que un grupo d'amigos
+## Kuadrilla — bella cosa mas que un grupo d'amigos
 
-A **koadrila** ye una institución social muito d'Euskal Herria: un grupo zarrato d'amigos/as que se forma normalment en l'adolescencia y se mantiene mientres decadas.
+A **kuadrilla** ye una institución social muito d'Euskal Herria: un grupo zarrato d'amigos/as que se forma normalment en l'adolescencia y se mantiene mientres decadas.
 
-- **Nire koadrilarekin afaltzera noa.** — Me'n voi a cenar con a mía cuadrilla.
-- **Bera nire koadrilakidea da.** — Ye d'a mía cuadrilla.
+- **Nire kuadrillarekin afaltzera noa.** — Me'n voi a cenar con a mía cuadrilla.
+- **Bera nire kuadrillakidea da.** — Ye d'a mía cuadrilla.
 
-> **Nota cultural:** a diferencia entre "amigos" y "koadrila" ye que a cuadrilla queda **regularment** (semana sí, semana tamién), tiene rituals propios (a chenta d'o domingo, as fiestas d'o lugar, a ronda en bars concretos) y a sobén s'hereda: fillos y fillas se conoixen y forman a suya propia cuadrilla seguindo a d'os pais.
+> **Nota cultural:** a diferencia entre "amigos" y "kuadrilla" ye que a cuadrilla queda **regularment** (semana sí, semana tamién), tiene rituals propios (a chenta d'o domingo, as fiestas d'o lugar, a ronda en bars concretos) y a sobén s'hereda: fillos y fillas se conoixen y forman a suya propia cuadrilla seguindo a d'os pais.

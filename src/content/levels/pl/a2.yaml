@@ -14,7 +14,7 @@ curriculum:
 - id: a2-environment
   title: Środowisko (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
 - id: a2-civic-life
-  title: Życie społeczne i obywatelskie (auzoa, herria, partehartzea, boluntariotza, jaiak)
+  title: Życie społeczne i obywatelskie (auzoa, herria, parte-hartzea, boluntariotza, jaiak)
 - id: a2-agintera-intro
   title: 'Tryb rozkazujący (agintera): podstawowe formy twierdzące (zatoz, hartu, joan zaitez)'
 - id: a2-agintera-uses
@@ -34,7 +34,7 @@ curriculum:
 - id: a2-past-imperfect
   title: 'Czas przeszły niedokonany: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
-  title: 'Kontrast burutua/ez burutua: zdarzenia jednorazowe a zwyczaje i opisy w przeszłości'
+  title: 'Kontrast burutua/ez-burutua: zdarzenia jednorazowe a zwyczaje i opisy w przeszłości'
 - id: a2-past-progressive
   title: 'Czas przeszły ciągły (puntukaria): -tzen ari nintzen / nenbilen'
 - id: a2-nor-nori-nork
@@ -144,6 +144,6 @@ curriculum:
 - id: a2-jobs-extended
   title: Zawody (słownictwo rozszerzone) (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
 - id: a2-festivals
-  title: Święta i tradycje (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+  title: Święta i tradycje (San Joan sua, Olentzero, Korrika, jai herrikoiak)
 - id: a2-routines-compare
   title: Porównywanie rutyn i zwyczajów (lehen... orain..., bertan... bestea... )

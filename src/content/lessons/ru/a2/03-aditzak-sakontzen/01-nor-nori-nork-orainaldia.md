@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = «я ему/ей это» — *-o-* в середине обозначает NORI 3-го лица.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Я купил(а) подарок Айнаре = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1-го лица с NORI=ему/ей. А *Ainarari* имеет маркер NORI -ari.'
+  prompt: "Я купил(а) подарок Айнаре = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1-го лица с NORI=ему/ей. А *Ainarari* несёт показатель NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ exercises:
 
 Подлежащее при NOR-NORI-NORK стоит в эргативе (как и при NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Ландер подарил Айнаре подарок.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Ландер подарил Айнаре подарок.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Дедушка рассказал сыну историю.
 

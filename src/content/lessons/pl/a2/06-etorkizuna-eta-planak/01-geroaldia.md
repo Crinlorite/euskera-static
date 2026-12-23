@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = pójdę. Czas przyszły tworzy się przez dodanie do imiesłowu końcówki *-go* (joan → joango) i czasownika posiłkowego w czasie teraźniejszym.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Jaka jest poprawna forma czasu przyszłego dla "egin" (robić)?
+  prompt: "Jaka jest poprawna forma czasu przyszłego dla \"egin\" (robić)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Imiesłowy zakończone na *-n* przyjmują końcówkę *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* istnieje w dialekcie navarro-lapurdańskim, ale w standardzie, którego się uczymy, używa się *egingo*.)'
+  explanation: "Imiesłowy zakończone na *-n* przyjmują końcówkę *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, forma z Nawarry i Iparralde, jest poprawna także w batua; na tym kursie ćwiczymy *egingo*, najbardziej rozpowszechnione.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Uzupełnij: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Do tej pory umieliście mówić o teraźniejszości i przeszłości. Ta lekcja o
 | **-n** | **-go** (n zostaje zachowane) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | samogłoskę lub spółgłoskę (pozostałe) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota dialektalna:** w Nawarze i Iparralde usłyszycie *eginen, joanen* (-en zamiast -go). Jest to poprawne w tych dialektach; w standardzie używanym w tym kursie stosujemy **-go**.
+> **Nota dialektalna:** w Nawarze i Iparralde usłyszycie *eginen, joanen* (-en zamiast -go). To także poprawne batua (norma 85 Euskaltzaindia); na tym kursie używamy **-go**, formy najbardziej rozpowszechnionej.
 
 ## Wielka trójka: izan, ukan, egon
 

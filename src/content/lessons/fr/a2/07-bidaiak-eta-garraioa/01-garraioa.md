@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: en train
-  - eu: autobusez
-    es: en bus
-  - eu: hegazkinez
-    es: en avion
-  - eu: kotxez
-    es: en voiture
-  - eu: oinez
-    es: à pied
-  - eu: bizikletaz
-    es: à vélo
+    - { eu: "trenez", es: "en train" }
+    - { eu: "autobusez", es: "en bus" }
+    - { eu: "hegazkinez", es: "en avion" }
+    - { eu: "autoz", es: "en voiture" }
+    - { eu: "oinez", es: "à pied" }
+    - { eu: "bizikletaz", es: "à vélo" }
 ---
 
 L'unité sur le voyage commence. Premier arrêt : **les moyens de transport** et les verbes pour les utiliser. Avec l'instrumental *-z* que tu connais déjà du niveau A1, dire « en train » ou « à vélo » se fait avec un suffixe.
@@ -100,7 +94,7 @@ L'unité sur le voyage commence. Premier arrêt : **les moyens de transport** et
 | Le bus | *autobusa* | *autobusez* |
 | L'avion | *hegazkina* | *hegazkinez* |
 | Le bateau | *itsasontzia* | *itsasontziz* |
-| La voiture | *kotxea / autoa* | *kotxez / autoz* |
+| La voiture | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Le vélo | *bizikleta* | *bizikletaz* |
 | À pied | — | *oinez* |
 

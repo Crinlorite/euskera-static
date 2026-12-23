@@ -101,7 +101,7 @@ exercises:
 
 ## Как да кажеш "болен съм"
 
-На баски има два често срещани начина:
+На баски има няколко често срещани начина:
 
 - **Gaixorik nago.** — Болен/болна съм. (моментно състояние, с *egon*)
 - **Ez nago ondo.** — Не съм добре.
@@ -149,7 +149,7 @@ exercises:
 | Какво ви има? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Откога? | *Noiztik?* |
 | Боли ли ви? | *Min ematen dizu?* |
-| Пийте по едно хапче на всеки осем часа | *Hartu pilula bat zortzi orduro* |
+| Пийте по едно хапче на всеки осем часа | *Hartu pilula bat zortzi orduan behin* |
 | Почивайте | *Hartu atseden* |
 | Елате отново след една седмица | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ exercises:
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Културна бележка:** в Euskal Herria *"botikaria"* (фармацевтът) в много малки села все още е първата консултация при леки проблеми: настинки, ухапвания, световъртеж. Аптеката работи като филтър преди личния лекар.

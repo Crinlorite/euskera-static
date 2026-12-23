@@ -23,7 +23,7 @@ exercises:
     explanation: '*Asteburua* — fin de semana, literal "el final de semana".'
   - id: ex-eg-fb1
     type: fill-in-blank
-    prompt: '"Voy al gimnasio el lunes" = ___ kiroldegira noa.'
+    prompt: '"Voy al polideportivo el lunes" = ___ kiroldegira noa.'
     answers: [Astelehenean, astelehenean]
     explanation: '*-(e)an* en días = "el". *Astelehenean* — "el lunes".'
   - id: ex-eg-fb2
@@ -72,7 +72,7 @@ Antes de hablar de planes y agenda, repasamos los días de la semana y aprendemo
 | *larunbata* | sábado | larun + bata |
 | *igandea* | domingo | día festivo histórico |
 
-> **Pista de memoria:** la palabra **aste** (semana) aparece al principio de los días laborales. *Astelehen-, astear-, asteazken-* casi cuentan en voz alta el principio, mitad y final de la semana.
+> **Pista de memoria:** la palabra **aste** (semana) aparece al principio de los días laborales. *Astelehen-, astearte-, asteazken-* casi cuentan en voz alta el principio, mitad y final de la semana.
 
 ## Decir "el lunes" — sufijo `-(e)an`
 
@@ -84,7 +84,7 @@ Para fechar un evento se añade `-(e)an` al día:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -99,13 +99,13 @@ Para frecuencia regular:
 - *larunbatero* — todos los sábados
 - *egunero* — todos los días
 - *astero* — todas las semanas
-- *astebururo* — todos los fines de semana
+- *asteburuero* — todos los fines de semana
 
 ## Día + actividad: ejemplos
 
 | Euskera | Castellano |
 |---|---|
-| *Astelehenean kiroldegira noa.* | El lunes voy al gimnasio. |
+| *Astelehenean kiroldegira noa.* | El lunes voy al polideportivo. |
 | *Asteartean euskara klasea dut.* | El martes tengo clase de euskera. |
 | *Ostiralean parranda egiten dugu.* | El viernes salimos de marcha. |
 | *Larunbatean familiaren etxera joango naiz.* | El sábado iré a casa de la familia. |

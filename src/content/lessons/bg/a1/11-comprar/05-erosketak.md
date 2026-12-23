@@ -36,47 +36,31 @@ exercises:
   explanation: 'При отрицание + неопределено допълнение се използва партитивът *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Колко е всичко?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* означава "всичко".'
+  prompt: "\"Колко е всичко?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* означава \"всичко\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'За да попиташ дали имат даден продукт: "Имате ли мляко?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Въпрос за наличие с неопределено допълнение = партитив **-rik** (esne**rik**).
+  prompt: "За да попиташ дали имат даден продукт: \"Имате ли мляко?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Въпрос за наличие с неопределено допълнение = партитив **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: списък за пазаруване
-  - eu: Zer behar dugu?
-    es: Какво ни трябва?
-  - eu: Ez dago ogirik
-    es: Няма хляб
-  - eu: Esnerik ba(d)aukazue?
-    es: Имате ли мляко?
-  - eu: Bai, badago
-    es: Да, има
-  - eu: Ez, ez dago
-    es: Не, няма
-  - eu: Erosketak egitera noa
-    es: Отивам да пазарувам
-  - eu: barazkiak
-    es: зеленчуци
-  - eu: frutak
-    es: плодове
-  - eu: haragia
-    es: месо
-  - eu: arraina
-    es: риба
-  - eu: esnea
-    es: мляко
-  - eu: ogia
-    es: хляб
-  - eu: arrautzak
-    es: яйца
+    - { eu: "erosketa-zerrenda", es: "списък за пазаруване" }
+    - { eu: "Zer behar dugu?", es: "Какво ни трябва?" }
+    - { eu: "Ez dago ogirik", es: "Няма хляб" }
+    - { eu: "Esnerik badaukazue?", es: "Имате ли мляко?" }
+    - { eu: "Bai, badago", es: "Да, има" }
+    - { eu: "Ez, ez dago", es: "Не, няма" }
+    - { eu: "Erosketak egitera noa", es: "Отивам да пазарувам" }
+    - { eu: "barazkiak", es: "зеленчуци" }
+    - { eu: "frutak", es: "плодове" }
+    - { eu: "haragia", es: "месо" }
+    - { eu: "arraina", es: "риба" }
+    - { eu: "esnea", es: "мляко" }
+    - { eu: "ogia", es: "хляб" }
+    - { eu: "arrautzak", es: "яйца" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ exercises:
 
 - *Ogi**rik** baduzu?* — Имаш ли хляб?
 - *Sagar**rik** ba al duzue?* — Имате ли ябълки?
-- *Esne**rik** behar dugu.* — Трябва ни мляко.
+- *Esne**rik** behar al dugu?* — Трябва ли ни мляко?
 
 А за да кажеш, че НЯМА:
 
 - *Ez dago ogi**rik**.* — Няма хляб.
 - *Ez daukat sagar**rik**.* — Нямам ябълки.
 
-> Партитивът `-rik` се използва винаги с неопределени количества и при отрицание. Продуктът е във форма без член (*ogi**rik***, а не *ogiarik*).
+> Партитивът `-rik` се използва с неопределени неща във въпроси и в отрицания; при твърдение се връща членът (*Esnea behar dugu* — "трябва ни мляко"). Продуктът е във форма без член (*ogi**rik***, а не *ogiarik*).
 
 ## Разпределяне на покупките между магазините
 

@@ -101,7 +101,7 @@ exercises:
 
 ## كيفاش تقول "أنا مريض"
 
-فالباسكية عندك جوج طرق معروفين:
+فالباسكية عندك بزاف ديال الطرق معروفين:
 
 - **Gaixorik nago.** — أنا مريض/مريضة. (حالة مؤقتة، مع *egon*)
 - **Ez nago ondo.** — ما مزيانش.
@@ -149,7 +149,7 @@ exercises:
 | شنو بيك؟ / شنو عندك؟ | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | من إمتى؟ | *Noiztik?* |
 | واش كيضرك؟ | *Min ematen dizu?* |
-| شرب حبة كل تمن سوايع | *Hartu pilula bat zortzi orduro* |
+| شرب حبة كل تمن سوايع | *Hartu pilula bat zortzi orduan behin* |
 | ريّح | *Hartu atseden* |
 | رجع من هنا سيمانة | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ exercises:
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **ملاحظة ثقافية:** فـ Euskal Herria، *"botikaria"* (مول الفارماسيان) باقي فبزاف ديال القرى الصغار هو أول واحد كيمشيو ليه للمشاكل الخفيفة: الرواح، القرص ديال الحشرات، الدوخة. الفارماسيان كتخدم بحال مصفاة قبل طبيب العائلة.

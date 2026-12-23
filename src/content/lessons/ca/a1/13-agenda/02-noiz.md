@@ -102,7 +102,7 @@ Per parlar de plans cal dominar els marcadors temporals. Aquí tens els de l'eix
 | *gaur* | avui |
 | *bihar* | demà |
 | *etzi* | demà passat |
-| *etziluma / etzidamu* | "demà passat l'altre" (poc usat) |
+| *etzidamu* | "demà passat l'altre" (poc usat) |
 
 Tres paraules curtes (*atzo, gaur, bihar*) i *etzi* — amb això resols gairebé qualsevol conversa quotidiana sobre dates.
 

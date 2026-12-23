@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = 오솔길 (bide + zidor, 좁은 길). 진정한 등산객이 다니는 길이죠.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: 강이 계곡을 지나간다 = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = 계곡; -tik와 함께 쓰면 haranetik. 힌트로 단어가 주어졌으니, 여러분은 어간을 넣으면 됩니다.'
+  prompt: "강이 계곡을 지나간다 = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = 계곡; -tik와 함께 쓰면 haran**e**tik (자음 뒤에서 보통 명사는 연결 모음 -e-를 넣습니다. mendi → menditik와 비교하세요)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: 우리는 정상에서 내려왔다 = gailurretik ___ gara.

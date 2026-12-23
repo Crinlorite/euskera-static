@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" signifie...'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\" : ici, \"banaiz\" signifie..."
   options:
-  - Je suis (quelque part / dans un état)
-  - Je suis
-  - Si je suis
-  - Je ne suis pas
+    - "Je suis (quelque part / dans un état)"
+    - "Je suis"
+    - "Si je suis"
+    - "Je ne suis pas"
   answer: 2
-  explanation: 'Le préfixe *ba-* ajouté au verbe dans le contexte approprié introduit une condition : *banaiz* = "si je suis". L''autre usage de *ba-* (affirmatif intensif "oui, je suis") apparaît dans d''autres contextes.'
+  explanation: "Le préfixe *ba-* ajouté au verbe dans le contexte approprié introduit une condition : *banaiz* = \"si je suis\". L'autre usage de *ba-* (affirmatif intensif \"oui, je suis\") apparaît dans d'autres contextes."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" signifie...'

@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: 咖啡
-  - eu: kafe hutsa
-    es: 黑咖啡
-  - eu: kafesnea
-    es: 拿铁/牛奶咖啡
-  - eu: kafe ebakia
-    es: 玛奇朵/短浓缩咖啡
-  - eu: kafe deskafeinatua
-    es: 无因咖啡
-  - eu: infusioa
-    es: 花草茶/冲泡饮品
-  - eu: tea
-    es: 茶
-  - eu: ura
-    es: 水
-  - eu: esnea
-    es: 牛奶
-  - eu: zumoa
-    es: 果汁
-  - eu: ardo gorria
-    es: 红葡萄酒
-  - eu: ardo zuria
-    es: 白葡萄酒
-  - eu: garagardoa
-    es: 啤酒
-  - eu: zuritoa
-    es: 小杯啤酒
-  - eu: sagardoa
-    es: 苹果酒
-  - eu: ogia
-    es: 面包
-  - eu: gazta
-    es: 奶酪
-  - eu: urdaiazpikoa
-    es: 火腿
-  - eu: tortilla
-    es: 土豆煎蛋饼
+    - { eu: "kafea", es: "咖啡" }
+    - { eu: "kafe hutsa", es: "黑咖啡" }
+    - { eu: "kafesnea", es: "拿铁/牛奶咖啡" }
+    - { eu: "kafe ebakia", es: "玛奇朵/短浓缩咖啡" }
+    - { eu: "kafe deskafeinatua", es: "无因咖啡" }
+    - { eu: "infusioa", es: "花草茶/冲泡饮品" }
+    - { eu: "tea", es: "茶" }
+    - { eu: "ura", es: "水" }
+    - { eu: "esnea", es: "牛奶" }
+    - { eu: "zukua", es: "果汁" }
+    - { eu: "ardo beltza", es: "红葡萄酒" }
+    - { eu: "ardo zuria", es: "白葡萄酒" }
+    - { eu: "garagardoa", es: "啤酒" }
+    - { eu: "zuritoa", es: "小杯啤酒（半杯）" }
+    - { eu: "sagardoa", es: "苹果酒" }
+    - { eu: "ogia", es: "面包" }
+    - { eu: "gazta", es: "奶酪" }
+    - { eu: "urdaiazpikoa", es: "火腿" }
+    - { eu: "tortilla", es: "土豆煎蛋饼" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: 咖啡
-  - eu: kafesnea
-    es: 拿铁/牛奶咖啡
-  - eu: ura
-    es: 水
-  - eu: ardo gorria
-    es: 红酒
-  - eu: garagardoa
-    es: 啤酒
-  - eu: sagardoa
-    es: 苹果酒
-  - eu: zumoa
-    es: 果汁
-  - eu: tea
-    es: 茶
+    - { eu: "kafea", es: "咖啡" }
+    - { eu: "kafesnea", es: "拿铁/牛奶咖啡" }
+    - { eu: "ura", es: "水" }
+    - { eu: "ardo beltza", es: "红酒" }
+    - { eu: "garagardoa", es: "啤酒" }
+    - { eu: "sagardoa", es: "苹果酒" }
+    - { eu: "zukua", es: "果汁" }
+    - { eu: "tea", es: "茶" }
 ---
 
 在巴斯克地区，很大一部分的社交生活都围绕着 **taberna**（酒吧）进行。了解巴斯克语中的基本饮品和食物会立刻为你打开大门：结交一群朋友、探访一个新的村庄、参加一次 *poteo*（串吧喝酒）。我们从词汇开始吧。
@@ -129,13 +102,13 @@ exercises:
 | 巴斯克语 | 中文 |
 |---|---|
 | *ura* | 水 |
-| *zumoa* | 果汁 |
+| *zukua* | 果汁 |
 | *esnea* | 牛奶 |
 | *ardoa* | 葡萄酒 |
-| *ardo gorria* | 红葡萄酒 |
+| *ardo beltza* | 红葡萄酒 |
 | *ardo zuria* | 白葡萄酒 |
 | *garagardoa* | 啤酒 |
-| *zuritoa* | 小杯啤酒（典型的） |
+| *zuritoa* | zurito（半杯：典型的小杯啤酒） |
 | *sagardoa* | 苹果酒 |
 | *txakolina* | txakoli（巴斯克白葡萄酒） |
 | *patxarana* | pacharán（一种利口酒） |

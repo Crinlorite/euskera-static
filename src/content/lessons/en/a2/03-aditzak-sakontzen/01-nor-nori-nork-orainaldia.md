@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "I ... it to him/her" — the -o- in the middle marks the 3rd person NORI.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: I have bought a gift for Ainara = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1st pers. with NORI=he/she. And *Ainarari* takes the NORI marker -ari.'
+  prompt: "I have bought a gift for Ainara = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1st pers. with NORI=he/she. And *Ainarari* takes the NORI marker: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ If the object is **plural** ("them"), the form changes. For A2, it's useful to r
 
 The subject of NOR-NORI-NORK is ergative (just like in NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander has given a gift to Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander has given a gift to Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — The grandfather has told a story to the son.
 

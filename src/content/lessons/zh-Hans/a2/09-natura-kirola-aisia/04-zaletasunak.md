@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + 动词的*-tzea*形式：(asko) gustatzen zait sukalda**tzea**。最后一个选项混淆了NOR-NORI变位（应该是zait，而不是naiz）。'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: 我喜欢拍照 = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (拍照这件事)。和*gustatzen zait*一起使用时，动词需要用-tzea形式名词化。
+  prompt: "我喜欢拍照 = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (拍照这件事)。和*gustatzen zait*一起使用时，动词需要用-tzea形式名词化。"
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: 我最喜欢的爱好是旅行 = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ exercises:
 | 绘画 / 素描 | *margotzea / marraztea* |
 | 旅行 | *bidaiatzea* |
 | 打理菜园 | *baratzea zaintzea* |
-| 电子游戏 | *bideo-jokoak* |
+| 电子游戏 | *bideojokoak* |
 | 缝纫 / 编织 | *jostea / puntua egitea* |
 
 ## 提问与展示

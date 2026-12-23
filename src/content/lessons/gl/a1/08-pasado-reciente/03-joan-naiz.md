@@ -106,7 +106,7 @@ Esta é **a regra fundamental** do éuscaro e a dificultade principal desta unid
 | Intransitivo (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (teño ido) |
 | Transitivo (NOR-NORK) | SI | *ukan* (dut/duzu/du…) | *jan dut* (teño comido algo) |
 
-> **Truco práctico:** se en galego podes preguntar "que?" despois do verbo (que teño comido? que teño visto?), é transitivo e vai con *dut*. Se non se pode ("que teño ido?" non funciona), é intransitivo e vai con *naiz*.
+> **Truco práctico:** se en galego podes preguntar "que?" despois do verbo (que teño comido? que teño visto?), é transitivo e vai con *dut*. Se non se pode ("que teño ido?" non funciona), é intransitivo e vai con *naiz*. Ollo: os verbos formados con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* aínda que en galego non admitan o "que?": *lan egin dut*, *lo egin dut*.
 
 ## Verbos intransitivos básicos
 

@@ -22,14 +22,14 @@ exercises:
   explanation: '*-egi* от раздел 04 (gehiegi/gutxiegi), приложено към размера: handi**egi**a = прекалено голяма; txiki**egi**a = прекалено малка.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Искаш да върнеш нещо и да си получиш парите. Казваш…
+  prompt: "Искаш да върнеш нещо и да си получиш парите. Казваш…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = връщам парите. *Itzuli* е звездният глагол на урока: връщам (нещо) И връщам се.'
+  explanation: "*Dirua itzuliko didazue?* = ще ми върнете ли парите? *Itzuli* е звездният глагол на урока: връщам (нещо) И връщам се. Внимание: *Dirua itzuli nahi nuke* би означавало \"(аз) бих искал да върна парите\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: За замяна или връщане почти винаги ще ти поискат…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = касовата бележка. Без бележка няма рай (нито връщане).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Мога ли да пробвам този панталон? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = пробвам. С ahalera: probatu **ditzaket** (множествено число: "praka" е в множествено число, както българското „панталони“).'
+  prompt: "Мога ли да пробвам този панталон? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = пробвам. С ahalera: probatu **ditzaket** или, с корена, **proba ditzaket** (множествено число: \"praka\" е в множествено число, както българското „панталони“)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Малко ми е; искам да го сменя = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: пробвам
-  - eu: probalekua
-    es: пробната
-  - eu: neurria / talla
-    es: размерът
-  - eu: ondo geratzen zait
-    es: стои ми добре
-  - eu: txikiegia
-    es: прекалено малък
-  - eu: handiegia
-    es: прекалено голям
-  - eu: aldatu
-    es: сменям
-  - eu: itzuli
-    es: връщам
-  - eu: dirua itzuli
-    es: връщам парите
-  - eu: tiketa
-    es: касовата бележка
-  - eu: merkealdiak
-    es: разпродажбите
-  - eu: deskontua
-    es: отстъпката
-  - eu: beste kolore batean
-    es: в друг цвят
-  - eu: akats bat dauka
-    es: има дефект
+    - { eu: "probatu", es: "пробвам" }
+    - { eu: "probagela", es: "пробната" }
+    - { eu: "neurria / talla", es: "размерът" }
+    - { eu: "ondo geratzen zait", es: "стои ми добре" }
+    - { eu: "txikiegia", es: "прекалено малък" }
+    - { eu: "handiegia", es: "прекалено голям" }
+    - { eu: "aldatu", es: "сменям" }
+    - { eu: "itzuli", es: "връщам" }
+    - { eu: "dirua itzuli", es: "връщам парите" }
+    - { eu: "tiketa", es: "касовата бележка" }
+    - { eu: "merkealdiak", es: "разпродажбите" }
+    - { eu: "deskontua", es: "отстъпката" }
+    - { eu: "beste kolore batean", es: "в друг цвят" }
+    - { eu: "akats bat dauka", es: "има дефект" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ exercises:
 | Български | Euskera |
 |---|---|
 | Може ли да го пробвам? | *Probatu dezaket?* |
-| Пробната | *probalekua* |
+| Пробната | *probagela* |
 | Размерът | *neurria / talla* |
 | Какъв размер носиш? | *Zein neurri erabiltzen duzu?* |
 | Стои ми добре / зле | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ exercises:
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ exercises:
 
 ## Разпродажби и цени (преговор с искра)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Разпродажба: всичко с 50 % намаление!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Разпродажба: всичко с 50 % намаление!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — С отстъпката — само 19,95 €.
 >

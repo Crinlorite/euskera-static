@@ -97,9 +97,9 @@ Per i sei verbi sintetici chiave, ecco il passato per la 1ª e la 3ª persona:
 | *eduki* (avere) | daukat | **neukan** | **zeukan** |
 | *jakin* (sapere) | dakit | **nekien** | **zekien** |
 
-> Ciò che hanno in comune: iniziano per **n-** (io) o **z-** (3ª persona, tu formale o voi) e terminano in **-en**. È lo schema generale del passato sintetico.
+> Ciò che hanno in comune: iniziano per **n-** (io) o **z-** (3ª persona, tu formale o voi) e terminano in **-n**, il marcatore del passato: quasi sempre **-en** (*nentorren, nengoen, nekien*) e **-an** quando la radice finisce in *-a* (*nindoan, neukan*). È lo schema generale del passato sintetico.
 
-## *Joan* (andare) — passato completo
+## *Joan* (andare)
 
 | Pronome | Forma | Italiano |
 |---|---|---|
@@ -159,6 +159,6 @@ Altri verbi sintetici NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) compaiono m
 
 ## Mini-testo
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Nota didattica:** non è necessario padroneggiare tutte le forme sintetiche al livello A2. L'importante è **riconoscerle** quando compaiono e saper usare almeno *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Il resto si fisserà con la lettura.

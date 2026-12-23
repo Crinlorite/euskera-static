@@ -128,9 +128,9 @@ On l'ajoute au lieu d'origine. Le modèle s'adapte en fonction de la terminaison
 |---|---|---|
 | -a (organique, *eskola*) | + tik | eskola → **eskolatik** |
 | Voyelle sans -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonne (*Madril*, *lan*) | + (e)tik ou + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Consonne (*Madril*, *lan*) | + etik ; pour les noms de lieu, aussi + tik (+ dik après -n ou -l) | Madril → **Madriletik** / **Madrildik** ; Gasteiz → **Gasteizetik** / **Gasteiztik** ; lan → **lanetik** |
 
-> Avertissement : après une consonne, les deux variantes (*Madriletik* / *Madrildik*) existent et sont toutes deux acceptées. La forme en `-etik` est plus standard et moins risquée à l'écrit.
+> Avertissement : pour les noms de lieu terminés par une consonne, les deux variantes (*Madriletik* / *Madrildik*) existent et sont toutes deux correctes ; la norme n'en préfère aucune. Les noms communs n'admettent que `-etik` (*lanetik*), donc cette forme ne rate jamais.
 
 ## Exemples
 
@@ -146,7 +146,7 @@ On l'ajoute au lieu d'origine. Le modèle s'adapte en fonction de la terminaison
 Il est très fréquent de combiner les deux dans une seule phrase : **« d'où à où »**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — L'avion va de Bilbao à Madrid.
-- **Autobusa Iruñetik Tutera doa.** — Le bus va de Pampelune à Tudela.
+- **Autobusa Iruñetik Tuterara doa.** — Le bus va de Pampelune à Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia va de la banque au supermarché.
 
 La question générale est **Nondik nora?** : « d'où à où ? ».
@@ -185,4 +185,4 @@ Les trois distances ont aussi leur forme NONDIK :
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Moi aussi je vais au supermarché ! Allons-y ensemble.
 
-> **Erreurs typiques à éviter :** confondre *Bilbon* (à Bilbao) avec *Bilbora* (à/vers Bilbao) ou *Bilbotik* (de Bilbao). Et, pour NONDIK, n'oubliez pas qu'après une voyelle on ajoute `-tik` et qu'après une consonne on intercale un `-e-` ou on admet `-dik`. Entraînez-vous en enchaînant les trois suffixes avec le même mot : *etxean / etxera / etxetik* ; *Bilbon / Bilbora / Bilbotik*. Quand ça sortira automatiquement, ce sera gagné.
+> **Erreurs typiques à éviter :** confondre *Bilbon* (à Bilbao) avec *Bilbora* (à/vers Bilbao) ou *Bilbotik* (de Bilbao). Et, pour NONDIK, n'oubliez pas qu'après une voyelle on ajoute `-tik` et qu'après une consonne on intercale un `-e-` (pour les noms de lieu terminés en -n ou -l, on admet aussi `-dik` : *Madrildik*). Entraînez-vous en enchaînant les trois suffixes avec le même mot : *etxean / etxera / etxetik* ; *Bilbon / Bilbora / Bilbotik*. Quand ça sortira automatiquement, ce sera gagné.

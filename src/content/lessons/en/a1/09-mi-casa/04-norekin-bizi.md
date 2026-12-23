@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: alone
-  - eu: lagunarekin
-    es: with a friend
-  - eu: gurasoekin
-    es: with parents
-  - eu: bikotekidearekin
-    es: with a partner
-  - eu: anaiarekin
-    es: with a brother
-  - eu: pisukideekin
-    es: with flatmates
+    - { eu: "bakarrik", es: "alone" }
+    - { eu: "lagunarekin", es: "with the friend" }
+    - { eu: "gurasoekin", es: "with parents" }
+    - { eu: "bikotekidearekin", es: "with a partner" }
+    - { eu: "anaiarekin", es: "with the brother" }
+    - { eu: "pisukideekin", es: "with flatmates" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: The suffix -rekin (sociative) means…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: Who do you live with?
-  - eu: bakarrik bizi naiz
-    es: I live alone
-  - eu: gurasoekin bizi naiz
-    es: I live with my parents
-  - eu: lagunarekin bizi naiz
-    es: I live with a friend
-  - eu: lagunekin bizi naiz
-    es: I live with my friends
-  - eu: bikotekidearekin
-    es: with my partner
-  - eu: senarrarekin
-    es: with my husband
-  - eu: emaztearekin
-    es: with my wife
-  - eu: anaiarekin / arrebarekin
-    es: with my brother / sister
-  - eu: pisukidea
-    es: flatmate
-  - eu: txakurrarekin
-    es: with the dog
-  - eu: katuarekin
-    es: with the cat
-  - eu: alokairuan bizi naiz
-    es: I rent
-  - eu: nire pisua da
-    es: it's my own flat
+    - { eu: "Norekin bizi zara?", es: "Who do you live with?" }
+    - { eu: "bakarrik bizi naiz", es: "I live alone" }
+    - { eu: "gurasoekin bizi naiz", es: "I live with my parents" }
+    - { eu: "lagunarekin bizi naiz", es: "I live with my friend" }
+    - { eu: "lagunekin bizi naiz", es: "I live with my friends" }
+    - { eu: "bikotekidearekin", es: "with my partner" }
+    - { eu: "senarrarekin", es: "with my husband" }
+    - { eu: "emaztearekin", es: "with my wife" }
+    - { eu: "anaiarekin / arrebarekin", es: "with my brother / sister" }
+    - { eu: "pisukidea", es: "flatmate" }
+    - { eu: "txakurrarekin", es: "with the dog" }
+    - { eu: "katuarekin", es: "with the cat" }
+    - { eu: "alokairuan bizi naiz", es: "I rent" }
+    - { eu: "nire pisua da", es: "it's my own flat" }
 ---
 
 One of the basic questions to get to know someone is **Norekin bizi zara?** — "Who do you live with?". The answer uses the suffix **`-(r)ekin`**, called the **sociative**, which is the "with" of company in Basque.
@@ -99,7 +79,7 @@ It's added to the noun, which already has its article:
 | txakurra (the dog) | **txakurrarekin** | with the dog |
 | bikotekidea (the partner) | **bikotekidearekin** | with the partner |
 
-> With proper nouns and with *bat*, **-(e)kin** is added directly, without an article: *Miren + ekin → Mirenekin* (with Miren), *lagun batekin* (with a friend).
+> With proper nouns and with *bat*, **-(r)ekin** is added directly, without an article (*-ekin* after a consonant, *-rekin* after a vowel): *Miren + ekin → Mirenekin* (with Miren), *Ane + rekin → Anerekin* (with Ane), *lagun batekin* (with a friend).
 
 ## Plural
 
@@ -137,7 +117,7 @@ If you live by yourself, you don't need to use `-rekin`:
 
 ## Sample conversation
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

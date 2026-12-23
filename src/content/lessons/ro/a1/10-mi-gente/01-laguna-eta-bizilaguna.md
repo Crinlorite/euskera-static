@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: prieten/ă
-  - eu: bizilaguna
-    es: vecin/ă
-  - eu: ikaskidea
-    es: coleg/ă de clasă
-  - eu: lankidea
-    es: coleg/ă de muncă
-  - eu: ezaguna
-    es: cunoștință
-  - eu: koadrila
-    es: gașcă / grup de prieteni
+    - { eu: "laguna", es: "prieten/ă" }
+    - { eu: "bizilaguna", es: "vecin/ă" }
+    - { eu: "ikaskidea", es: "coleg/ă de clasă" }
+    - { eu: "lankidea", es: "coleg/ă de muncă" }
+    - { eu: "ezaguna", es: "cunoștință" }
+    - { eu: "kuadrilla", es: "gașcă / grup de prieteni" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Cine este "bizilaguna" ta?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (muncă) + "kide" (membru/coleg) = "coleg de muncă".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: Gașca mea = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" este un împrumut din spaniolă ("cuadrilla") și, în Euskal Herria, este un element central al vieții sociale.'
+  prompt: "Gașca mea = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" este un împrumut din spaniolă (\"cuadrilla\") și, în Euskal Herria, este un element central al vieții sociale."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: prieten/ă
-  - eu: lagun mina
-    es: prieten/ă apropiat/ă
-  - eu: bizilaguna
-    es: vecin/ă
-  - eu: auzokidea
-    es: vecin/ă (din cartier)
-  - eu: auzoa
-    es: cartier
-  - eu: ikaskidea
-    es: coleg/ă de clasă
-  - eu: lankidea
-    es: coleg/ă de muncă
-  - eu: ezaguna
-    es: cunoscut/ă
-  - eu: ezezaguna
-    es: necunoscut/ă
-  - eu: koadrila
-    es: gașcă
-  - eu: koadrilakide
-    es: membru al găștii
-  - eu: bikotekidea
-    es: partener/ă (de cuplu)
-  - eu: nire ondoko bizilaguna
-    es: vecinul / vecina de alături
-  - eu: gazteen koadrila
-    es: gașca tinerilor
+    - { eu: "laguna", es: "prieten/ă" }
+    - { eu: "lagun mina", es: "prieten/ă apropiat/ă" }
+    - { eu: "bizilaguna", es: "vecin/ă" }
+    - { eu: "auzokidea", es: "vecin/ă (din cartier)" }
+    - { eu: "auzoa", es: "cartier" }
+    - { eu: "ikaskidea", es: "coleg/ă de clasă" }
+    - { eu: "lankidea", es: "coleg/ă de muncă" }
+    - { eu: "ezaguna", es: "cunoscut/ă" }
+    - { eu: "ezezaguna", es: "necunoscut/ă" }
+    - { eu: "kuadrilla", es: "gașcă" }
+    - { eu: "kuadrillakide", es: "membru al găștii" }
+    - { eu: "bikotekidea", es: "partener/ă (de cuplu)" }
+    - { eu: "nire ondoko bizilaguna", es: "vecinul / vecina de alături" }
+    - { eu: "gazteen kuadrilla", es: "gașca tinerilor" }
 ---
 
 În această unitate ne concentrăm pe oamenii care te înconjoară: **bizilagunak** (vecinii), **lagunak** (prietenii), cei de la muncă și cei de la clasă. Limba bască are cuvinte precise pentru a distinge aceste tipuri de relație, iar multe dintre ele au în comun sufixul **`-kide`** ("coleg/membru").
@@ -120,11 +99,11 @@ Ambele se traduc prin "vecin", dar există o nuanță:
 
 În conversația de zi cu zi se amestecă, dar în contexte formale (ședințe de proprietari, anunțuri pe scară) apare de obicei **bizilaguna**.
 
-## Koadrila — ceva mai mult decât un grup de prieteni
+## Kuadrilla — ceva mai mult decât un grup de prieteni
 
-**Koadrila** este o instituție socială foarte caracteristică pentru Euskal Herria: un grup închis de prieteni/e care se formează de obicei în adolescență și se menține de-a lungul deceniilor.
+**Kuadrilla** este o instituție socială foarte caracteristică pentru Euskal Herria: un grup închis de prieteni/e care se formează de obicei în adolescență și se menține de-a lungul deceniilor.
 
-- **Nire koadrilarekin afaltzera noa.** — Mă duc la cină cu gașca mea.
-- **Bera nire koadrilakidea da.** — Este din gașca mea.
+- **Nire kuadrillarekin afaltzera noa.** — Mă duc la cină cu gașca mea.
+- **Bera nire kuadrillakidea da.** — Este din gașca mea.
 
-> **Notă culturală:** diferența dintre "prieteni" și "koadrila" este că gașca se întâlnește **regulat** (săptămână de săptămână), are propriile ei ritualuri (prânzul de duminică, sărbătorile satului, turul prin anumite baruri) și adesea se moștenește: fiii și fiicele se cunosc și își formează propria gașcă urmând-o pe cea a părinților.
+> **Notă culturală:** diferența dintre "prieteni" și "kuadrilla" este că gașca se întâlnește **regulat** (săptămână de săptămână), are propriile ei ritualuri (prânzul de duminică, sărbătorile satului, turul prin anumite baruri) și adesea se moștenește: fiii și fiicele se cunosc și își formează propria gașcă urmând-o pe cea a părinților.

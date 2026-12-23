@@ -128,7 +128,7 @@ La fórmula bàsica és **(referència)-(r)en + posició**. La referència pren 
 | **elizaren atzean** | darrere de l'església |
 | **parkearen ondoan** | al costat del parc |
 | **kutxaren barruan** | dins de la capsa |
-| **bi mendien artean** | entre dues muntanyes |
+| **bi mendien artean** | entre les dues muntanyes |
 
 Patró: la referència va primer, **després** la posició. És exactament a l'inrevés que en català.
 
@@ -142,7 +142,7 @@ Patró: la referència va primer, **després** la posició. És exactament a l'i
 
 ## Adverbis de lloc: hemen / hor / han
 
-Per assenyalar de forma ràpida hi ha tres adverbis —i, atenció, són **tres distàncies**, no dues com en català:
+Per assenyalar de forma ràpida hi ha tres adverbis — són **tres distàncies**:
 
 | Euskera | Català | Quan |
 |---|---|---|

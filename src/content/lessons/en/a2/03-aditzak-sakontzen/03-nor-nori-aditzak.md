@@ -175,7 +175,7 @@ One of the most useful formulas for A2:
 | I've forgotten | *Ahaztu zait* |
 | I've forgotten the keys | *Giltzak ahaztu zaizkit* |
 | He/She forgets everything | *Dena ahazten zaio* |
-| Don't you forget! | *Ez zaizula ahaztu!* |
+| Don't forget it! | *Ez ahaztu!* |
 
 ## Mini-dialogue
 
@@ -191,6 +191,6 @@ One of the most useful formulas for A2:
 
 1. **The ergative subject does NOT exist here.** Don't say *\*Nik gustatzen dut* (it's a very common mistake): it's *Niri gustatzen zait*. The person is not the one performing the action.
 2. **NOR agreement.** If the thing is plural, the auxiliary is plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Some regions use other variants** (*zaidak, zaidan* in *hitano*), but in standard Basque (*batua*), the standard forms are the ones in the table.
+3. **There is also an informal form of address, *hitanoa* or *hika***, with its own forms (*zait* → *zaidak / zaidan*, depending on whether you are speaking to a man or a woman). It is *batua* too, but it is only used between people who are very close; at A2 it is enough to know it exists and to use the forms in the table.
 
 > **Cultural note:** Basque speakers often overuse (affectionately) *iruditzen zait* to express opinions with a certain caution: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. It's the Basque version of a nuanced "it seems to me that...".

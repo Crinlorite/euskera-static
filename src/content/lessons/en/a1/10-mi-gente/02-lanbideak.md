@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" is a mechanic; they usually work in garages with cars.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: I am a student = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = student. Remember: in Basque, "I am X" is said "Ni X-a naiz", with the noun + article "-a".'
+  prompt: "I am a student = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = student. Remember: in Basque, \"I am X\" is said \"Ni X-a naiz\", with the noun + article \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ If you pay attention, many professions have typical suffixes:
 
 - **`-ari` / `-lari`** → "the one who is dedicated to...": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "the one who does...": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "guardian of...": *erizain* (carer of the sick = nurse), *atezaina* (doorman).
+- **`-zain`** → "guardian of...": *erizain* (carer of the sick = nurse), *atezaina* (doorman).
 - **`-tzaile`** → productive form: *saltzailea* (seller), *suhiltzailea* (firefighter).
 
 Knowing how to identify these suffixes helps you **guess** new professions without a dictionary.

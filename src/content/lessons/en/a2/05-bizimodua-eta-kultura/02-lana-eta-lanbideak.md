@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: work
-  - eu: lanbidea
-    es: the trade / profession
-  - eu: soldata / lansaria
-    es: salary
-  - eu: lanaldia
-    es: workday
-  - eu: lanaldi osokoa
-    es: full-time
-  - eu: lanaldi erdikoa
-    es: part-time
-  - eu: lankidea
-    es: colleague
-  - eu: nagusia
-    es: the boss
-  - eu: langilea
-    es: worker
-  - eu: enpresa
-    es: company
-  - eu: kontratua
-    es: contract
-  - eu: oporrak
-    es: vacation
-  - eu: lan-elkarrizketa
-    es: job interview
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: experience
-  - eu: lanpostua
-    es: job position
-  - eu: lanbide elkargoa
-    es: professional association
+    - { eu: "lana", es: "work" }
+    - { eu: "lanbidea", es: "the trade / profession" }
+    - { eu: "soldata / lansaria", es: "salary" }
+    - { eu: "lanaldia", es: "workday" }
+    - { eu: "lanaldi osoa", es: "full-time" }
+    - { eu: "lanaldi erdia", es: "part-time" }
+    - { eu: "lankidea", es: "colleague" }
+    - { eu: "nagusia", es: "the boss" }
+    - { eu: "langilea", es: "worker" }
+    - { eu: "enpresa", es: "company" }
+    - { eu: "kontratua", es: "contract" }
+    - { eu: "oporrak", es: "vacation" }
+    - { eu: "lan-elkarrizketa", es: "job interview" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "experience" }
+    - { eu: "lanpostua", es: "job position" }
+    - { eu: "lanbide elkargoa", es: "professional association" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1 covered the classics (*medikua, ikaslea, irakaslea, sukaldaria*). In A2, you'
 | Salesperson | *saltzailea* |
 | Bricklayer | *igeltseroa* |
 | Plumber | *iturgina* |
-| Electrician | *elektrizista* |
+| Electrician | *elektrikaria* |
 
 > **Tip:** many professions end in **-le**, **-tzaile** or **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. These are productive suffixes.
 

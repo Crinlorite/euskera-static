@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = suba; ak lokatif "-ean": "ci suba".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Bëgg nga wax "ci juróom-ñett ci suba". Naka ngay ko wax?
+  prompt: "Bëgg nga wax \"juróom-ñett ci suba\". Naka ngay ko wax?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'Ngir wone suba/ngoon, nga teg jamono bu bés bi ak sufiks "-(e)ko" ci kanam: *goizeko zortziak* (juróom-ñett ci suba).'
+  explanation: "Ngir wone suba/ngoon, nga teg jamono bu bés bi ak sufiks \"-(e)ko\" ci kanam: *goizeko zortziak* (juróom-ñett ci suba)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Ci ngoon = ___ (fatale baat bi yépp).

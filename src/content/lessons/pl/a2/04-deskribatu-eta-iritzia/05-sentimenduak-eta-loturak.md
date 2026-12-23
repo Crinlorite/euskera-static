@@ -127,7 +127,7 @@ Niektóre głębsze uczucia łączą się z *izan*:
 
 > *Beldur naiz autoz joateko.* — Boję się jechać samochodem.
 
-## Uczucia z *NOR-NORI*: *lotsa ematen dit*
+## Uczucia z *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Bardzo baskijska formuła: uczucie ci coś "daje":
 
@@ -239,7 +239,7 @@ Są to konstrukcje, które pojawiają się na każdym egzaminie A2:
 
 Gdy poproszą cię o wyrażenie opinii na poziomie A2, użyj tego szablonu:
 
-> **1. Nire ustez** + temat + **-(e)la**.
+> **1. Nire ustez**, + opinia (zwykłe zdanie). Albo: **Uste dut** + opinia + **-(e)la**.
 >
 > **2. Alde batetik**, + powód1 + **-lako**.
 >

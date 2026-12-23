@@ -18,8 +18,8 @@ exercises:
   - id: ex-09-05-fb1
     type: fill-in-blank
     prompt: 'Mi casa es luminosa = Nire etxea ___ da.'
-    answers: [argitsua]
-    explanation: '"Argitsua" = luminoso/a (de "argi" = luz + sufijo -tsu de abundancia).'
+    answers: [argitsua, argia]
+    explanation: '"Argitsua" = luminoso/a (de "argi" = luz + sufijo -tsu de abundancia). También vale "argia".'
   - id: ex-09-05-mc2
     type: multiple-choice
     prompt: '"Etxea hirugarren solairuan dago" significa...'
@@ -99,7 +99,7 @@ Aquí tienes un texto sencillo describiendo una casa. Léelo en voz alta y fíja
 
 Construye tu propio párrafo respondiendo en este orden:
 
-1. **Non bizi zara?** (¿Dónde vives?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (¿Dónde vives?) → *X-(e)n bizi naiz* con nombres de lugar (*Bilbon*, *Gasteizen*) o *X-(e)an bizi naiz* con nombres comunes (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (¿Cómo es?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (¿Cuántas habitaciones?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (¿Qué hay?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

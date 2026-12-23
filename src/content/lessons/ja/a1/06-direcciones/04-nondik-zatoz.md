@@ -128,9 +128,9 @@ exercises:
 |---|---|---|
 | -a（定冠詞、*eskola*） | + tik | eskola → **eskolatik** |
 | -a以外の母音（*Bilbo*, *etxe*） | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| 子音（*Madril*, *lan*） | + (e)tik または + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| 子音（*Madril*, *lan*） | + etik。地名では + tik も可（-n または -l の後は + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；lan → **lanetik** |
 
-> 注意：子音の後には2つのバリエーション（*Madriletik* / *Madrildik*）があり、どちらも認められています。`-etik`の形がより標準的で、書き言葉では無難です。
+> 注意：子音で終わる地名には2つのバリエーション（*Madriletik* / *Madrildik*）があり、どちらも正しく、規範はどちらも優先しません。普通名詞は `-etik` だけです（*lanetik*）。この形なら外れません。
 
 ## 例文
 
@@ -146,7 +146,7 @@ exercises:
 両方を一つの文で組み合わせることは非常によくあります：**「どこからどこへ」**。
 
 - **Hegazkina Bilbotik Madrilera doa.** — 飛行機はビルバオからマドリードへ行きます。
-- **Autobusa Iruñetik Tutera doa.** — バスはパンプローナからトゥデラへ行きます。
+- **Autobusa Iruñetik Tuterara doa.** — バスはパンプローナからトゥデラへ行きます。
 - **Idoia bankutik supermerkatura doa.** — イドイアは銀行からスーパーへ行きます。
 
 一般的な質問は**Nondik nora?**：「どこからどこへ？」です。
@@ -185,4 +185,4 @@ exercises:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — 僕もスーパーに行くんだ！一緒に行こう。
 
-> **よくある間違い：** *Bilbon*（ビルバオに）と*Bilbora*（ビルバオへ）や*Bilbotik*（ビルバオから）を混同しないこと。また、NONDIKでは、母音の後には`-tik`が付き、子音の後には`-e-`が挿入されるか`-dik`が許容されることを忘れないでください。同じ単語で3つの接尾辞を続けて練習しましょう：*etxean / etxera / etxetik*、*Bilbon / Bilbora / Bilbotik*。これが自動的に出てくるようになれば、マスターしたも同然です。
+> **よくある間違い：** *Bilbon*（ビルバオに）と*Bilbora*（ビルバオへ）や*Bilbotik*（ビルバオから）を混同しないこと。また、NONDIKでは、母音の後には`-tik`が付き、子音の後には`-e-`が挿入されます（-n または -l で終わる地名では `-dik` も可：*Madrildik*）。同じ単語で3つの接尾辞を続けて練習しましょう：*etxean / etxera / etxetik*、*Bilbon / Bilbora / Bilbotik*。これが自動的に出てくるようになれば、マスターしたも同然です。

@@ -48,10 +48,9 @@ exercises:
   explanation: «Mekanikaria» ye'l mecánicu, suel trabayar en talleres con coches.
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Soi estudiante = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '«Ikaslea» = estudiante. Alcuérdate: n''euskera «soi X» dizse «Ni X-a naiz», col sustantivu + artículu «-a».'
+  prompt: "Soi estudiante = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "«Ikaslea» = estudiante. Alcuérdate: n'euskera «soi X» dizse «Ni X-a naiz», col sustantivu + artículu «-a»."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Si te fixes, munches profesiones lleven sufixos típicos:
 
 - **`-ari` / `-lari`** → «el/la que se dedica a…»: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → «el/la que fai…»: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → «guardián/a de…»: *erizain* (curiador/a d'enfermos = enfermeru/a), *atezaina* (porteru/a).
+- **`-zain`** → «guardián/a de…»: *erizain* (curiador/a d'enfermos = enfermeru/a), *atezaina* (porteru/a).
 - **`-tzaile`** → forma productiva: *saltzailea* (vendedor/a), *suhiltzailea* (bomberu/a).
 
 Saber identificar estos sufixos aídate a **adivinar** profesiones nueves ensin diccionariu.

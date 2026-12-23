@@ -83,11 +83,11 @@ A NOR-NORI-NORK múlt idő ugyanazt a logikát követi, mint a jelen idő, csak 
 
 ## A formula
 
-> **partizipioa + n-i-NORI-NORK + n** (végén)
+> **partizipioa + NORK + i + NORI + n** (végén) — múlt időben a cselekvő kerül előre: *n-i-zu-n* (én neked), *zen-i-da-n* (te nekem), *z-i-da-n* (ő nekem), *gen-i-o-n* (mi neki), *z-i-o-te-n* (ők neki)
 
 A jelen időhöz képest ez változik:
 
-- A kezdő **d-** helyett **n-** vagy **z-** áll (akárcsak *dut → nuen*).
+- A cselekvő jele (NORK) a végéről az elejére kerül: **n-** (nik), **zen-** (zuk), **gen-** (guk); *hark / haiek* mellett **z-** jelenik meg (akárcsak *dut → nuen*, *du → zuen*).
 - Megjelenik egy végső **-n** (a múlt idő klasszikus jele).
 
 ## A leghasznosabb alakok az A2-höz
@@ -118,7 +118,7 @@ Hasonlítsd össze a jelen és a múlt időt:
 | *digu* | **zigun** | ő nekünk (azt) |
 | *digute* | **ziguten** | ők nekünk (azt) |
 
-> **Minta:** megváltozik a kezdőhang (d → n/z), a NORI belső toldalék hasonló marad, és a végére **-n** kerül.
+> **Minta:** a cselekvő jele a végéről az elejére kerül (*dizu**t** → **n**izun*); őnála *z-* jelenik meg (*dio → zion*); a NORI belső toldalék hasonló marad (*-t* → *-da-*: *dit → zidan*), és a végére **-n** kerül.
 
 ## Egyeztetés többes számú NOR-ral
 
@@ -173,7 +173,7 @@ Egy A2-es elbeszélés a három mintát keveri:
 
 ## Gyakori csapdák
 
-1. **Különböztesd meg a *zion* (adta neki, múlt) és a *zen* (volt, múlt) alakot.** Hasonlóan hangzanak; a szövegkörnyezet és a tárgy + címzett jelenléte segít.
+1. **Különböztesd meg a *zion* (a "neki azt" segédige, múlt: *eman zion* = adta neki) és a *zen* (volt, múlt) alakot.** Hasonlóan hangzanak; a szövegkörnyezet és a tárgy + címzett jelenléte segít.
 2. **A tagadás *ez*-zel kezdődik**: *Ez nion ezer esan* (nem mondtam neki semmit). Tagadott tárggyal megjelenik a *-rik*: *Ez nion liburu**rik** eman*.
 3. **Az A2 szintű beszédhez** elég a **nion, zion, zidan, nizun**. A többi cellát olvasáskor ismered fel.
 

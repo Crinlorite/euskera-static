@@ -101,7 +101,7 @@ O nivel A2 t'ubre a puerta a charrar de cómo te sientes fisicament: cuan yes ma
 
 ## Cómo decir que yes malo
 
-En basco tienes dos formas frecuents:
+En basco tienes cuantas formas frecuents:
 
 - **Gaixorik nago.** — Soi malauto/a. (estau puntual, con *egon*)
 - **Ez nago ondo.** — No soi bien.
@@ -149,7 +149,7 @@ Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 | Qué te pasa? / Qué tienes? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Dende cuan? | *Noiztik?* |
 | Te fa mal? | *Min ematen dizu?* |
-| Prene una pastilla cada ueito horas | *Hartu pilula bat zortzi orduro* |
+| Prene una pastilla cada ueito horas | *Hartu pilula bat zortzi orduan behin* |
 | Descansa | *Hartu atseden* |
 | Torna en una semana | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Nota cultural:** en Euskal Herria *"botikaria"* (farmaceutico/a) contina estando, en muitos lugars chicoz, a primera consulta pa problemas leves: catarros, fizaduras, amportes. A farmacia funciona como filtro antes d'o medico de cabecera.

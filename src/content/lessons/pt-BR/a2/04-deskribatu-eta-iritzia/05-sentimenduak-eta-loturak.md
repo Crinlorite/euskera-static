@@ -127,7 +127,7 @@ Alguns sentimentos profundos usam *izan*:
 
 > *Beldur naiz autoz joateko.* — Tenho medo de ir de carro.
 
-## Sentimentos com *NOR-NORI*: *lotsa ematen dit*
+## Sentimentos com *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Uma fórmula muito basca: o sentimento "te dá":
 
@@ -239,7 +239,7 @@ Estas são construções que aparecem em qualquer prova A2:
 
 Quando pedirem sua opinião no A2, siga este modelo:
 
-> **1. Nire ustez** + tema + **-(e)la**.
+> **1. Nire ustez**, + opinião (frase normal). Ou então: **Uste dut** + opinião + **-(e)la**.
 >
 > **2. Alde batetik**, + motivo1 + **-lako**.
 >

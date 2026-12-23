@@ -122,14 +122,14 @@ Unidá nueva: **la vida práutica**. Naide viaxa tolos díes, pero tol mundu aca
 | El paquete | *paketea* |
 | El sellu | *zigilua* |
 | Unviar / recibir | *bidali / jaso* |
-| Certificáu | *ziurtagiriarekin* |
+| Certificáu | *ziurtatua* |
 | El buzón | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Quiero unviar esti paquete a Pamplona. ¿Cuánto cuesta?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — ¿Normal o certificáu?
+> *— **Arrunta ala ziurtatua**?* — ¿Normal o certificáu?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perfeuto. Roble equí, por favor.
 

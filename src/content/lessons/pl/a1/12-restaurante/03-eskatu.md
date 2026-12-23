@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (na początek) + *entsalada hartuko dut* (wezmę sałatkę). Typowa struktura.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"Dla mnie ryba" mówi się…'
+  prompt: "\"Dla mnie ryba\" mówi się…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — „dla mnie” (odbiorca). To naturalny zwrot podczas zamawiania przy wspólnym stole.'
+  explanation: "*Niretzat* — „dla mnie” (odbiorca). To naturalny zwrot podczas zamawiania przy wspólnym stole."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Aby zapytać "a dla ciebie?" swojego towarzysza = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Czego chcesz?
-  - eu: Zer hartuko duzu?
-    es: Co weźmiesz?
-  - eu: Hartuko dut...
-    es: Wezmę...
-  - eu: Niretzat...
-    es: Dla mnie...
-  - eu: Eta zuretzat?
-    es: A dla ciebie?
-  - eu: Hasteko...
-    es: Na początek...
-  - eu: Bigarrenerako...
-    es: Na drugie...
-  - eu: Postrerako...
-    es: Na deser...
-  - eu: Edateko, ardo gorria
-    es: Do picia, czerwone wino
-  - eu: Nahiago dut...
-    es: Wolę...
-  - eu: Ez dut nahi
-    es: Nie chcę
-  - eu: Ez zait gustatzen
-    es: Nie lubię
+    - { eu: "Zer nahi duzu?", es: "Czego chcesz?" }
+    - { eu: "Zer hartuko duzu?", es: "Co weźmiesz?" }
+    - { eu: "Hartuko dut...", es: "Wezmę..." }
+    - { eu: "Niretzat...", es: "Dla mnie..." }
+    - { eu: "Eta zuretzat?", es: "A dla ciebie?" }
+    - { eu: "Hasteko...", es: "Na początek..." }
+    - { eu: "Bigarrenerako...", es: "Na drugie..." }
+    - { eu: "Postrerako...", es: "Na deser..." }
+    - { eu: "Edateko, ardo beltza", es: "Do picia, czerwone wino" }
+    - { eu: "Nahiago dut...", es: "Wolę..." }
+    - { eu: "Ez dut nahi", es: "Nie chcę" }
+    - { eu: "Ez zait gustatzen", es: "Nie lubię" }
 ---
 
 W tej lekcji poznasz zwroty używane przy zamawianiu jedzenia: jak uporządkować zamówienie (*lehen/bigarren/postrea*), powiedzieć „dla mnie” i wyrazić swoje preferencje.
@@ -131,10 +119,10 @@ Pełny przykład:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Notatka kulturowa:** w małych restauracjach bardzo często jedna osoba zamawia za całą grupę (*Niretzat legatza eta beretzat haragia* — dla mnie morszczuk, a dla niego/niej mięso). Dlatego *niretzat / zuretzat / beretzat* to bardzo przydatne słowa już od pierwszego dnia.

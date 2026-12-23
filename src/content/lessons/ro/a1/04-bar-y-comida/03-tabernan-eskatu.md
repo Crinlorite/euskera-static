@@ -100,15 +100,15 @@ A comanda la bar este unul dintre cele mai utile lucruri pe care le vei învăț
 
 Asta îți rezolvă 80% din situații. Fii atent la două lucruri:
 
-1. Substantivul pierde `-a` final atunci când este însoțit de **bat**: *kafea* → *kafe bat*.
+1. Substantivul pierde `-a` final atunci când este însoțit de **bat**: *kafea* → *kafe bat*. Dacă `-a` face parte din cuvânt și nu este articolul (*gazta*, *tortilla*), rămâne: *gazta bat*, *tortilla bat*.
 2. **mesedez** se plasează la final, separat printr-o pauză.
 
 | Ce comanzi | În bască |
 |---|---|
 | O cafea | *Kafe bat, mesedez.* |
-| O halbă mică de bere | *Zurito bat, mesedez.* |
+| Un zurito (pahar mic) | *Zurito bat, mesedez.* |
 | O apă | *Ur bat, mesedez.* |
-| Un vin roșu | *Ardo gorri bat, mesedez.* |
+| Un vin roșu | *Ardo beltz bat, mesedez.* |
 | Un cidru | *Sagardo bat, mesedez.* |
 
 ## Variante cu verbe

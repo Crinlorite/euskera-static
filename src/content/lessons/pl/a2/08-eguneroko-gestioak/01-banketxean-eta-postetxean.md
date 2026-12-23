@@ -122,14 +122,14 @@ Nowa jednostka: **życie codzienne**. Nikt nie podróżuje codziennie, ale każd
 | Paczka | *paketea* |
 | Znaczek | *zigilua* |
 | Wysłać / otrzymać | *bidali / jaso* |
-| Polecony | *ziurtagiriarekin* |
+| Polecony | *ziurtatua* |
 | Skrzynka pocztowa | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Chcę wysłać tę paczkę do Pampeluny. Ile to kosztuje?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Zwykła czy polecona?
+> *— **Arrunta ala ziurtatua**?* — Zwykła czy polecona?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Świetnie. Proszę tu podpisać.
 

@@ -141,4 +141,4 @@ Del paisatge als seus habitants: **els animals** — els de casa, els del mas i 
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — El gat no fa res… i tot i així, tot és seu. 😄
 
-> **Nota:** els animals poblen tot el basc: *Otsoa aipatu eta otsoa atari* (parlant del llop, el llop a la porta = qui parla del llop, el llop li surt), *azeria baino azkarragoa* (més llest que una guineu)… I molts cognoms: Otxoa (llop), Artzak (ossos), Azeri… Els animals fa segles que són aquí, també en els noms.
+> **Nota:** els animals poblen tot el basc: *Otsoa aipatu eta otsoa atarian* (parlant del llop, el llop a la porta = qui parla del llop, el llop li surt), *azeria baino azkarragoa* (més llest que una guineu)… I molts cognoms: Otxoa (llop), Artzak (ossos), Azeri… Els animals fa segles que són aquí, també en els noms.

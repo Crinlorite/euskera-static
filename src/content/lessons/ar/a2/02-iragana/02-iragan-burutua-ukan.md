@@ -39,10 +39,9 @@ exercises:
   explanation: 'بما أن المفعول به جمع (sarrerak)، يأتي الفعل المساعد في صيغة الجمع: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: كان لدى Lander سيارة حمراء = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* في الماضي التركيبي، ضمير الغائب المفرد = *zeukan*.'
+  prompt: "كان لدى Lander سيارة حمراء = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* في الماضي التركيبي، ضمير الغائب المفرد = *zeukan*. والصحيح أيضًا *zuen* (من *ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ exercises:
 | zuek | **zenuten** | أنتم ـه |
 | haiek | **zuten** | هم ـه |
 
-> تنتهي الصيغ **دائماً بـ -n**، والحرف الأول هو علامة الشخص: **n-** (أنا)، **z-** (أنت/أنتم/هم)، **g-** (نحن).
+> تنتهي الصيغ **دائماً بـ -n**، والحرف الأول هو علامة الشخص: **n-** (أنا)، **z-** (أنت، هو/هي، أنتم، هم)، **g-** (نحن).
 
 ## المفعول به الجمع — *nituen*
 
@@ -142,10 +141,10 @@ exercises:
 
 | الضمير | الصيغة | العربية |
 |---|---|---|
-| ni | **neukan** | كنتُ أملك |
-| zu | **zeneukan** | كنتَ تملك |
-| hura | **zeukan** | كان/كانت يملك/تملك |
-| gu | **geneukan** | كنا نملك |
+| nik | **neukan** | كنتُ أملك |
+| zuk | **zeneukan** | كنتَ تملك |
+| hark | **zeukan** | كان/كانت يملك/تملك |
+| guk | **geneukan** | كنا نملك |
 | zuek | **zeneukaten** | كنتم تملكون |
 | haiek | **zeukaten** | كانوا يملكون |
 
@@ -153,10 +152,10 @@ exercises:
 
 | الضمير | الصيغة | العربية |
 |---|---|---|
-| ni | **nekien** | كنتُ أعرف |
-| zu | **zenekien** | كنتَ تعرف |
-| hura | **zekien** | كان/كانت يعرف/تعرف |
-| gu | **genekien** | كنا نعرف |
+| nik | **nekien** | كنتُ أعرف |
+| zuk | **zenekien** | كنتَ تعرف |
+| hark | **zekien** | كان/كانت يعرف/تعرف |
+| guk | **genekien** | كنا نعرف |
 | zuek | **zenekiten** | كنتم تعرفون |
 | haiek | **zekiten** | كانوا يعرفون |
 
@@ -182,7 +181,7 @@ exercises:
 >
 > *Ez genituen sarrerak erosi.* — لم نشترِ التذاكر.
 
-> عندما يكون المفعول به منفياً، فإنه يظهر عادةً في صيغة التجزئة (partitive): *filmik, ezer, txikirik*. إنها نفس اللاحقة *-rik* التي رأيتها في المستوى A1.
+> عندما يكون مفعول جملة منفية غير محدد، فإنه يظهر عادةً في صيغة التجزئة (**-ik** بعد حرف ساكن، **-rik** بعد حرف علة): *filmik*، *ogirik*. أما *Ezer* ("لا شيء") فلا تحمل لاحقة: إنها ضمير خاص بالنفي والأسئلة. إنها نفس صيغة التجزئة التي رأيتها في المستوى A1.
 
 ## قصة قصيرة
 

@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adjektiv + -agoa: *txikia → txikiagoa* (kleiner).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Dieses Haus ist größer als jenes = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'Die Partikel *baino* wird **zwischen** die beiden verglichenen Begriffe gesetzt. Die Reihenfolge ist: *X baino Y-agoa*.'
+  prompt: "Dieses Haus ist größer als jenes = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "Die Partikel *baino* steht direkt **hinter** dem zweiten Glied des Vergleichs (dem, das im Deutschen auf „als“ folgt): *hura baino handiagoa* = größer als jene."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Vergleichen ist eine der alltäglichsten Sprachhandlungen: *dieser ist größer 
 
 > **X baino Y-AGO(A)**
 
-- **baino** wird zwischen die beiden verglichenen Begriffe gesetzt — es entspricht dem deutschen „als“.
+- **baino** entspricht dem deutschen „als“ und steht direkt hinter dem zweiten Glied des Vergleichs (X): *Olatz **baino** altuagoa* = größer als Olatz.
 - **-ago** wird an das Adjektiv oder Adverb angehängt (ähnlich dem „-er“ im Englischen oder der Steigerung im Deutschen).
 - Wenn es mit einem bestimmten Substantiv verwendet wird, erhält das Adjektiv sein übliches **-a**: *altuago**a***.
 
@@ -98,7 +97,7 @@ Vergleichen ist eine der alltäglichsten Sprachhandlungen: *dieser ist größer 
 | Kleiner | *txiki**agoa*** |
 | Teurer | *garesti**agoa*** |
 | Schöner | *polit**agoa*** |
-| Schneller | *azkar**agoa*** |
+| Schneller | *azkarr**agoa*** |
 
 ## Beispielsätze
 
@@ -110,7 +109,7 @@ Vergleichen ist eine der alltäglichsten Sprachhandlungen: *dieser ist größer 
 | Der Kaffee ist teurer als der Tee | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi läuft schneller als ich | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Wortstellung:** Im Baskischen steht das „als“ (*baino*) zwischen den beiden verglichenen Dingen, nicht nach dem Adjektiv. **X baino Y-agoa** bedeutet wörtlich „X als Y-mehr“.
+> **Wortstellung:** Im Baskischen steht das „als“ (*baino*) hinter dem, womit verglichen wird, und vor dem Adjektiv, nicht nach dem Adjektiv. **X baino Y-agoa** bedeutet wörtlich „X als Y-mehr“.
 
 ## Unregelmäßige Adjektive
 
@@ -137,7 +136,7 @@ Wenn du **Handlungen** oder **Mengen** vergleichst, fungieren *gehiago / gutxiag
 | Er/Sie lernt weniger als früher | *Lehen **baino gutxiago** ikasten du* |
 | Ich esse mehr Obst als Gemüse | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* und *gutxiago* stehen **vor** dem Verb (*gehiago ikasten du*) und **nach** dem Substantiv (*fruta gehiago*), und *baino* behält seinen Platz zwischen den beiden Begriffen.
+> *Gehiago* und *gutxiago* stehen **hinter** dem Substantiv (*fruta gehiago*) und, wenn es kein Substantiv gibt, vor dem Verb (*gehiago ikasten du*); *baino* bleibt an seinem Platz, hinter dem zweiten Glied (*barazkiak baino*).
 
 ## Komparativ mit Adverbien
 
@@ -156,9 +155,9 @@ Wenn du **Handlungen** oder **Mengen** vergleichst, fungieren *gehiago / gutxiag
 
 ## Verneinung: „weniger als“
 
-Für „weniger als“ lautet die natürliche Formel **gutxiago + baino**:
+Für „weniger als“ lautet die natürliche Formel **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander arbeitet weniger als ich.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander arbeitet weniger als ich.
 
 Oder mit umgekehrtem Komparativ:
 

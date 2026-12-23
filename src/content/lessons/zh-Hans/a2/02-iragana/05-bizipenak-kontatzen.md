@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = 首先；*gero* = 然后；*azkenean* = 最后。这是串联动作的标准顺序。'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: 要描述故事的背景场景（比如天气如何，他们在哪里），我应该用哪种过去时？
+  prompt: "要描述故事的背景场景（比如天气如何，他们在哪里），我应该用哪种过去时？"
   options:
-  - Iragan burutua (joan nintzen)
-  - 现在时
-  - 近过去时（joan naiz）
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "现在时"
+    - "近过去时（joan naiz）"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: 场景、描述和习惯用未完成时。推动故事情节发展的一次性动作则用burutua。
+  explanation: "场景、描述和习惯用未完成时。推动故事情节发展的一次性动作则用burutua。"
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: 一个月前我去了多诺斯蒂亚 = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ exercises:
 你已掌握的内容：
 
 - *Iragan burutua*（第1和第2课）：一次性事件。
-- *Iragan ez burutua*（第4课）：习惯或描述。
+- *Iragan ez-burutua*（第4课）：习惯或描述。
 - 过去时的综合动词（第3课）：描述进行中的场景。
 - 过去的时间标记（atzo, joan den astean, duela...）。
 
@@ -166,7 +166,7 @@ exercises:
 注意时态的编排：
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua**（一次性动作）。
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua**（场景、背景、习惯）。
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua**（场景、背景、习惯）。
 
 ## 如何构建你自己的叙述
 
@@ -189,6 +189,6 @@ exercises:
 | 你的家乡是什么样的？ | *Nolakoa zen zure herria?* |
 | 你为什么搬家？ | *Zergatik aldatu zinen etxez?* |
 
-> **A2挑战：** 用五句话写一篇你自己的迷你传记，混合使用burutua和ez burutua。以*jaio nintzen*开始，接着描述你童年的场景（*bizi ginen, etxean...*），串联三个关键事件，并用现在时结尾。
+> **A2挑战：** 用五句话写一篇你自己的迷你传记，混合使用burutua和ez-burutua。以*jaio nintzen*开始，接着描述你童年的场景（*bizi ginen, etxean...*），串联三个关键事件，并用现在时结尾。
 
 > **文化小贴士：** 传记和*bizipen-kontaketak*（经历叙述）是成人巴斯克语学习中非常常见的体裁。几乎所有的A2教材都包含对长者、作家、运动员的采访。这是巩固过去时态的最佳方式，同时也能发现像Bernardo Atxaga、Itziar Ituño或Mikel Erentxun这样的文化名人。

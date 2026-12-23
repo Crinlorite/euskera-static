@@ -48,10 +48,9 @@ exercises:
   explanation: 'Präsens + **-nean**: *egiten du* → *egiten du**enean*** (wenn es regnet). Das **-n** von gestern + das **-ean** von heute: Die Bausteine passen zusammen.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Nach dem Abendessen gehen wir spazieren = *afaldu* ___, *paseatzera ateratzen gara*.
-  answers:
-  - ondoren
-  explanation: 'Partizip + *ondoren* = nach …: *afaldu ondoren*. (Auch *afaldu eta gero* ist möglich.)'
+  prompt: "Nach dem Abendessen gehen wir spazieren = *afaldu* ___, *paseatzera ateratzen gara*."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Partizip + *ondoren* = nach …: *afaldu ondoren*. (Auch *afaldu eta gero* ist möglich.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Es wird an das **-n** angehängt, das du gestern bei den *zehar-galderak* gelern
 
 ## Der Bonus: BITARTEAN (während)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Während das Kind schläft, trinken die Großeltern Kaffee.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Während das Kind schläft, trinken die Großeltern Kaffee.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Während du dich fertig machst, hole ich schon mal das Auto.
 

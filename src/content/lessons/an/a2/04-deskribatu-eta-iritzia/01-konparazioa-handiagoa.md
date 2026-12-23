@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adchectivo + -agoa: *txikia → txikiagoa* (mas chicot/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Ista casa ye mas gran que aquella = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'A particla *baino* se coloca **entre** os dos termins comparaus. O suyo orden: *X baino Y-agoa*.'
+  prompt: "Ista casa ye mas gran que aquella = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "A particla *baino* va chusto **dezaga** d'o segundo termin d'a comparanza (o que en aragonés sigue a \"que\"): *hura baino handiagoa* = mas gran que aquella."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparar ye un d'os actos mas cutianos d'o lenguache: *iste ye mas gran que aque
 
 > **X baino Y-AGO(A)**
 
-- **baino** se coloca entre os dos termins comparaus — equivale a "que".
+- **baino** equivale a "que" y va chusto dezaga d'o segundo termin d'a comparanza (X): *Olatz **baino** altuagoa* = mas alto que Olatz.
 - **-ago** s'adhibe a l'adchectivo u adverbio (como o "-er" anglés).
 - Si va con substantivo determinau, l'adchectivo leva a suya **-a** habitual: *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparar ye un d'os actos mas cutianos d'o lenguache: *iste ye mas gran que aque
 | Mas chicot | *txiki**agoa*** |
 | Mas caro | *garesti**agoa*** |
 | Mas poliu | *polit**agoa*** |
-| Mas rapido | *azkar**agoa*** |
+| Mas rapido | *azkarr**agoa*** |
 
 ## Frases tipo
 
@@ -110,7 +109,7 @@ Comparar ye un d'os actos mas cutianos d'o lenguache: *iste ye mas gran que aque
 | O café ye mas caro que o té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre mas rapido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orden:** en basco o "que" (*baino*) va entre as dos cosas comparadas, no dimpués de l'adchectivo. **X baino Y-agoa** literalment "X que Y-mas".
+> **Orden:** en basco o "que" (*baino*) va dezaga d'ixo con o que se compara y debant de l'adchectivo, no dimpués de l'adchectivo. **X baino Y-agoa** literalment "X que Y-mas".
 
 ## Adchectivos irregulars
 
@@ -137,7 +136,7 @@ Quan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adv
 | Estudia menos que antes | *Lehen **baino gutxiago** ikasten du* |
 | Mincho mas fruita que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* y *gutxiago* van **antes** d'o verbo (*gehiago ikasten du*) y **dezaga** d'o substantivo (*fruta gehiago*), y *baino* sigue en o suyo puesto entre os dos termins.
+> *Gehiago* y *gutxiago* van **dezaga** d'o substantivo (*fruta gehiago*) y, si no bi ha substantivo, debant d'o verbo (*gehiago ikasten du*); *baino* sigue en o suyo puesto, dezaga d'o segundo termin (*barazkiak baino*).
 
 ## Comparativo con adverbios
 
@@ -156,9 +155,9 @@ Quan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adv
 
 ## Negación: "menos que"
 
-Pa "menos que", a formula natural ye **gutxiago + baino**:
+Pa "menos que", a formula natural ye **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander treballa menos que yo.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander treballa menos que yo.
 
 U bien con o comparativo invertiu:
 

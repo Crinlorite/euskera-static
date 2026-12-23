@@ -46,14 +46,14 @@ exercises:
   explanation: Vós = zuek; a forma do verbo é "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Como dis "Eu non son estudante"?
+  prompt: "Como dis \"Eu non son estudante\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'En éuscaro a negación vai: SUXEITO + ez + VERBO + atributo.'
+  explanation: "En éuscaro a negación vai: SUXEITO + ez + VERBO + atributo."
 ---
 
 En éuscaro estándar (*euskara batua*) hai sete pronomes persoais:

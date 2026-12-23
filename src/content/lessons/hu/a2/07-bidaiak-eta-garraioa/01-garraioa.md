@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: vonattal
-  - eu: autobusez
-    es: busszal
-  - eu: hegazkinez
-    es: repülővel
-  - eu: kotxez
-    es: autóval
-  - eu: oinez
-    es: gyalog
-  - eu: bizikletaz
-    es: biciklivel
+    - { eu: "trenez", es: "vonattal" }
+    - { eu: "autobusez", es: "busszal" }
+    - { eu: "hegazkinez", es: "repülővel" }
+    - { eu: "autoz", es: "autóval" }
+    - { eu: "oinez", es: "gyalog" }
+    - { eu: "bizikletaz", es: "biciklivel" }
 ---
 
 Kezdődik az utazós egység. Első állomás: **a közlekedési eszközök** és az igék a használatukhoz. Az A1-ből már ismert *-z* eszközhatározóval a "vonattal" vagy a "biciklivel" csak egy toldalék.
@@ -100,7 +94,7 @@ Kezdődik az utazós egység. Első állomás: **a közlekedési eszközök** é
 | A busz | *autobusa* | *autobusez* |
 | A repülő | *hegazkina* | *hegazkinez* |
 | A hajó | *itsasontzia* | *itsasontziz* |
-| Az autó | *kotxea / autoa* | *kotxez / autoz* |
+| Az autó | *autoa* (coloquial: *kotxea*) | *autoz* |
 | A bicikli | *bizikleta* | *bizikletaz* |
 | Gyalog | — | *oinez* |
 

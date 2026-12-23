@@ -51,7 +51,7 @@ exercises:
 |---|---|---|---|
 | ni | **nire** | nire ama | mama mea |
 | zu | **zure** | zure aita | tatăl tău |
-| hura | **bere** | bere arreba | sora sa (a lui/ei) |
+| hura | **bere** | bere arreba | sora sa (a lui) |
 | gu | **gure** | gure etxea | casa noastră |
 | zuek | **zuen** | zuen lagunak | prietenii voștri |
 | haiek | **beren** | beren autoa | mașina lor (a lor) |
@@ -65,4 +65,4 @@ Combină ce ai învățat pentru a-ți descrie familia:
 - *Nire aita Mattin da.* — Tatăl meu este Mattin.
 - *Zure ama nongoa da?* — De unde este mama ta?
 - *Bere arreba Donostiakoa da.* — Sora sa este din Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Bunicii noștri locuiesc în Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Bunicii noștri locuiesc în Bilbao.

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "tak... jak" w porównaniu równości. *Zu bezain altua* = tak wysoki jak ty.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Jak się mówi "najlepszy"?
+  prompt: "Jak się mówi \"najlepszy\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (lub *hoberena*) = "najlepszy/najlepsza". Stopień najwyższy od *ona* jest nieregularny, ale bardzo częsty.'
+  explanation: "*Onena* (lub *hoberena*) = \"najlepszy/najlepsza\". *Onena* jest regularne (*on* + *-ena*); *hoberena* tworzy się od *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: To najładniejszy film = Filmik ___ da.
@@ -133,7 +133,7 @@ Inna forma równości, tym razem dotycząca **sposobu**:
 > Porównaj:
 >
 > - *Zu **bezain** altua* — tak wysoki jak ty (cecha)
-> - *Zu **bezala** hitz egiten du* — mówi jak ty (sposób)
+> - *Zuk **bezala** hitz egiten du* — mówi jak ty (sposób)
 > - *Zuk **adina** ikasten du* — uczy się tyle co ty (ilość)
 
 ## Stopień najwyższy: *-en + a*
@@ -168,7 +168,7 @@ Kiedy wskazujesz, **w jakiej grupie**, używasz przypadka miejscowego lub dopeł
 
 > *Klaseko ikasle **azkarrena** da.* — Jest najszybszym uczniem w klasie.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Najwyższą górą w Kraju Basków jest Hiru Errege Mahaia (Stół Trzech Króli).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Najwyższą górą w Kraju Basków jest Hiru Erregeen Mahaia (Stół Trzech Króli).
 
 ## *Gehien / gutxien* — ten, który najwięcej / ten, który najmniej
 
@@ -184,7 +184,7 @@ Odpowiedniki w stopniu najwyższym dla ilości lub częstotliwości:
 
 Typowe zwroty:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (Stół Trzech Króli) to najwyższa góra w Kraju Basków.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Stół Trzech Króli) to najwyższa góra w Kraju Basków.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika to największa akcja na rzecz języka baskijskiego.
 - *San Fermin festa famatuena da.* — San Fermín to najsłynniejsze święto.
 
@@ -192,9 +192,9 @@ Typowe zwroty:
 
 | Forma | Przykład |
 |---|---|
-| Stopień wyższy (bardziej X niż…) | *X baino Y-**agoa*** |
-| Równość (tak X jak…) | *Y bezain X* |
-| Równość ilości (tyle co) | *Yk adina X* |
+| Stopień wyższy (bardziej X niż Y) | *Y baino X-**agoa*** |
+| Równość (tak X jak Y) | *Y bezain X* |
+| Równość ilości (tyle X co Y) | *Yk adina X* |
 | Stopień najwyższy (najbardziej X) | *X-**ena*** |
 | Stopień najwyższy w grupie | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Typowe zwroty:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Notatka kulturowa:** w typowych debatach w *Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* to klasyk przyjacielskiej dyskusji. W rzeczywistości: każdy region broni swoich, a wszystkie są przepyszne.
+> **Notatka kulturowa:** w typowych debatach w *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* to klasyk przyjacielskiej dyskusji. W rzeczywistości: każdy region broni swoich, a wszystkie są przepyszne.

@@ -48,10 +48,9 @@ exercises:
   explanation: 'Настоящее время + -nean: egiten du → egiten du**enean** (когда идёт дождь). Вчерашнее -n + сегодняшнее -ean: элементы складываются.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: После ужина мы выходим погулять = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Причастие + *ondoren* = после…: afaldu ondoren. (Также подходит *afaldu eta gero*.)'
+  prompt: "После ужина мы выходим погулять = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Причастие + *ondoren* = после…: afaldu ondoren. (Также подходит *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ exercises:
 
 ## Бонус: BITARTEAN (пока)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Пока ребёнок спит, бабушка и дедушка пьют кофе.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Пока ребёнок спит, бабушка и дедушка пьют кофе.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Пока ты собираешься, я выгоняю машину.
 

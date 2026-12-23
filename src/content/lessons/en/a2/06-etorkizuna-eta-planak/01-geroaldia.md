@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = I will go. The future is formed with the participle + *-go* (joan → joango) and the auxiliary in the present tense.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: What is the correct future form of "egin" (to do/make)?
+  prompt: "What is the correct future form of \"egin\" (to do/make)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Participles ending in *-n* take *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* exists in the Navarrese-Laburdian dialect, but the standard we are studying uses *egingo*.)'
+  explanation: "Participles ending in *-n* take *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, the form of Navarre and Iparralde, is also correct in *batua*; in this course we practise *egingo*, the more widespread one.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Complete: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Until now, you knew how to talk about the present and the past. This unit opens 
 | **-n** | **-go** (the n is kept) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vowel or consonant (everything else) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Dialect note:** in Navarre and Iparralde you'll hear *eginen, joanen* (-en instead of -go). This is correct in those dialects; in the standard Basque used in this course, we use **-go**.
+> **Dialect note:** in Navarre and Iparralde you'll hear *eginen, joanen* (-en instead of -go). This is correct *batua* too (Euskaltzaindia rule 85); in this course we use **-go**, the more widespread form.
 
 ## The big three: izan, ukan, egon
 

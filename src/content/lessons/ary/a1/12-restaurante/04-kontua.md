@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — خلّص (ياخد الفلوس)؛ *al* — أداة ديال السؤال؛ *didazu* — "(نتا) ليا". صيغة مؤدبة.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"واش نقدر نخلّص بالكارط؟" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — خلّص. *Ordain dezaket?* — "واش نقدر نخلّص؟".'
+  prompt: "\"واش نقدر نخلّص بالكارط؟\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — خلّص. *Ordain dezaket?* — \"واش نقدر نخلّص؟\". وحتى *ordaindu dezaket* صالحة."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"ما عنديش الصرف" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "عندي" (من *eduki*). مع النفي + مفعول غير محدد → *kanbio**rik***.'
+  prompt: "\"ما عنديش الصرف\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"عندي\" (من *eduki*)؛ وحتى *dut* صالحة. مع النفي + مفعول غير محدد → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

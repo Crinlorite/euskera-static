@@ -30,7 +30,7 @@ exercises:
     type: fill-in-blank
     prompt: '"El kilo está a 5 euros" = Kiloa bost ___ dago.'
     answers: [eurotan]
-    explanation: 'Para precios "a X euros" se usa el inesivo plural *eurotan* ("en euros").'
+    explanation: 'Para precios "a X euros" se usa el inesivo sin artículo, porque lleva un número delante: *eurotan* ("en euros").'
   - id: ex-prec-fc
     type: flashcards
     cards:
@@ -70,7 +70,7 @@ Hay dos estructuras frecuentes:
 - **Kiloa X eurotan dago** — El kilo está a X euros.
    - *Kiloa hamar eurotan dago.* → El kilo está a 10 euros.
 
-> *Eurotan* es "en euros" (inesivo plural). En el habla diaria también es muy común oír simplemente "*Hamar euro*" sin verbo, igual que en castellano.
+> *Eurotan* es "en euros" (inesivo sin artículo, por el número que lleva delante). En el habla diaria también es muy común oír simplemente "*Hamar euro*" sin verbo, igual que en castellano.
 
 ## Si lo ves caro o barato
 

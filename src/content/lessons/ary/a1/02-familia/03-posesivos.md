@@ -51,7 +51,7 @@ exercises:
 |---|---|---|---|
 | ni | **nire** | nire ama | مّي |
 | zu | **zure** | zure aita | باك |
-| hura | **bere** | bere arreba | ختو/ختها |
+| hura | **bere** | bere arreba | ختو (ديالو) |
 | gu | **gure** | gure etxea | الدار ديالنا |
 | zuek | **zuen** | zuen lagunak | صحابكم |
 | haiek | **beren** | beren autoa | الطوموبيل ديالهم |
@@ -65,4 +65,4 @@ exercises:
 - *Nire aita Mattin da.* — باّ سميتو Mattin.
 - *Zure ama nongoa da?* — منين مّك؟
 - *Bere arreba Donostiakoa da.* — ختو/ختها من Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — جدودنا ساكنين فـ Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — جدودنا ساكنين فـ Bilbao.

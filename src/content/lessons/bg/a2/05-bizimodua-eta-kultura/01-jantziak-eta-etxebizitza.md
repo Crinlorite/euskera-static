@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: облеклото
-  - eu: oinetakoak
-    es: обувките
-  - eu: osagarriak
-    es: аксесоарите
-  - eu: gerrikoa
-    es: коланът
-  - eu: eskularruak
-    es: ръкавиците
-  - eu: lepokoa
-    es: огърлицата / шалът
-  - eu: bufanda
-    es: шалът
-  - eu: txapela
-    es: баската барета
-  - eu: kapela
-    es: шапката
-  - eu: neurria
-    es: размерът
-  - eu: probatu
-    es: пробвам (дреха)
-  - eu: aldagela
-    es: пробната
-  - eu: etxebizitza
-    es: жилището
-  - eu: pisua
-    es: апартаментът
-  - eu: alokairuan
-    es: под наем
-  - eu: salgai
-    es: за продан
-  - eu: jabea
-    es: собственикът
-  - eu: maizterra
-    es: наемателят
-  - eu: auzoa
-    es: кварталът
-  - eu: lorategia
-    es: градината
-  - eu: terraza
-    es: терасата
-  - eu: garajea
-    es: гаражът
+    - { eu: "jantziak", es: "облеклото" }
+    - { eu: "oinetakoak", es: "обувките" }
+    - { eu: "osagarriak", es: "аксесоарите" }
+    - { eu: "gerrikoa", es: "коланът" }
+    - { eu: "eskularruak", es: "ръкавиците" }
+    - { eu: "lepokoa", es: "огърлицата / шалът" }
+    - { eu: "bufanda", es: "шалът" }
+    - { eu: "txapela", es: "баската барета" }
+    - { eu: "kapela", es: "шапката" }
+    - { eu: "neurria", es: "размерът" }
+    - { eu: "probatu", es: "пробвам (дреха)" }
+    - { eu: "probagela", es: "пробната" }
+    - { eu: "etxebizitza", es: "жилището" }
+    - { eu: "pisua", es: "апартаментът" }
+    - { eu: "alokairuan", es: "под наем" }
+    - { eu: "salgai", es: "за продан" }
+    - { eu: "jabea", es: "собственикът" }
+    - { eu: "maizterra", es: "наемателят" }
+    - { eu: "auzoa", es: "кварталът" }
+    - { eu: "lorategia", es: "градината" }
+    - { eu: "terraza", es: "терасата" }
+    - { eu: "garajea", es: "гаражът" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ exercises:
 | Имате ли един размер по-голям? | *Neurri **handiagorik** baduzu?* |
 | Един размер по-малък, моля | *Neurri txikiago bat, mesedez* |
 | Може ли да го пробвам? | *Proba dezaket?* |
-| Пробната | *Aldagela* |
+| Пробната | *Probagela* |
 | Колко струва? | *Zenbat balio du?* |
 | Намалено е | *Beherapenetan dago* |
 | Ще го взема | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ exercises:
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

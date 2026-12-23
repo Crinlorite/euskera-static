@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (좌회전하세요) + 장소를 나타내는 "-an": "semaforoan" (신호등에서).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu"는 ...을 의미합니다.'
+  prompt: "\"Zeharkatu\"는 ...을 의미합니다."
   options:
-  - 쭉 가다
-  - 건너다
-  - 돌다
-  - 올라가다
+    - "쭉 가다"
+    - "건너다"
+    - "돌다"
+    - "올라가다"
   answer: 1
-  explanation: '"zehar"(가로질러)에서 유래했습니다. "Zeharkatu kalea / zebrabidea" = 길을 / 횡단보도를 건너다.'
+  explanation: "\"zehar\"(가로질러)에서 유래했습니다. \"Zeharkatu kalea / zebra-bidea\" = 길을 / 횡단보도를 건너다."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: 직진하세요 = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: 왼쪽
-  - eu: eskuina
-    es: 오른쪽
-  - eu: aurrera
-    es: 앞으로
-  - eu: atzera
-    es: 뒤로
-  - eu: jo ezkerrera
-    es: 좌회전하다
-  - eu: jo eskuinera
-    es: 우회전하다
-  - eu: segi aurrera
-    es: 직진하다
-  - eu: jarraitu zuzen
-    es: 계속 직진하다
-  - eu: zeharkatu
-    es: 건너다
-  - eu: zebrabidea
-    es: 횡단보도
-  - eu: semaforoa
-    es: 신호등
-  - eu: bidegurutzea
-    es: 교차로
-  - eu: errepidea
-    es: 도로
-  - eu: kalea
-    es: 길, 거리
-  - eu: aldapa
-    es: 언덕길
-  - eu: eskailerak
-    es: 계단
-  - eu: igo
-    es: 올라가다
-  - eu: jaitsi
-    es: 내려가다
-  - eu: gertu
-    es: 가까운
-  - eu: urrun
-    es: 먼
+    - { eu: "ezkerra", es: "왼쪽" }
+    - { eu: "eskuina", es: "오른쪽" }
+    - { eu: "aurrera", es: "앞으로" }
+    - { eu: "atzera", es: "뒤로" }
+    - { eu: "jo ezkerrera", es: "좌회전하다" }
+    - { eu: "jo eskuinera", es: "우회전하다" }
+    - { eu: "segi aurrera", es: "직진하다" }
+    - { eu: "jarraitu zuzen", es: "계속 직진하다" }
+    - { eu: "zeharkatu", es: "건너다" }
+    - { eu: "zebra-bidea", es: "횡단보도" }
+    - { eu: "semaforoa", es: "신호등" }
+    - { eu: "bidegurutzea", es: "교차로" }
+    - { eu: "errepidea", es: "도로" }
+    - { eu: "kalea", es: "길, 거리" }
+    - { eu: "aldapa", es: "언덕길" }
+    - { eu: "eskailerak", es: "계단" }
+    - { eu: "igo", es: "올라가다" }
+    - { eu: "jaitsi", es: "내려가다" }
+    - { eu: "gertu", es: "가까운" }
+    - { eu: "urrun", es: "먼" }
 ---
 
 누군가 길을 묻거나, 혹은 길을 잃어 직접 물어봐야 할 때 필요한 몇 가지 명령형 동사와 방향 부사들이 있습니다. 이번 과에서는 필수 표현들을 모아 보았습니다.
@@ -153,8 +133,8 @@ exercises:
 |---|---|
 | *semaforoa* | 신호등 |
 | *bidegurutzea* | 교차로, 사거리 |
-| *zebrabidea* | 횡단보도 |
-| *biribilgunea* / *errotonda* | 로터리 |
+| *zebra-bidea* | 횡단보도 |
+| *biribilgunea* | 로터리 |
 | *aldapa* | 언덕길 |
 | *eskailerak* | 계단 |
 | *zubia* | 다리 |
@@ -165,7 +145,7 @@ exercises:
 
 - **Jo ezkerrera bidegurutzean.** — 교차로에서 좌회전하세요.
 - **Segi aurrera semaforora arte.** — 신호등까지 직진하세요.
-- **Zeharkatu zebrabidea.** — 횡단보도를 건너세요.
+- **Zeharkatu zebra-bidea.** — 횡단보도를 건너세요.
 - **Igo eskailerak eta sartu eraikinean.** — 계단을 올라가서 건물로 들어가세요.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — 언덕길을 내려가서 오른쪽으로 도세요.
 - **Egin atzera; gehiegi joan zara.** — 뒤로 돌아가세요. 너무 많이 오셨어요.
@@ -180,4 +160,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — 네, 아주 가까워요. 걸어서 5분 거리입니다.
 
-> **팁:** 많은 길 안내 표현은 명령형 (*jo*, *segi*, *zeharkatu*) + 접미사가 붙은 장소 (*ezkerrera*, *semaforora*, *zebrabidea*)의 고정된 패턴을 따릅니다. 이 패턴을 기억하면 여러 조각을 조합하여 긴 안내문을 만들 수 있습니다.
+> **팁:** 많은 길 안내 표현은 명령형 (*jo*, *segi*, *zeharkatu*) + 접미사가 붙은 장소 (*ezkerrera*, *semaforora*, *zebra-bidea*)의 고정된 패턴을 따릅니다. 이 패턴을 기억하면 여러 조각을 조합하여 긴 안내문을 만들 수 있습니다.

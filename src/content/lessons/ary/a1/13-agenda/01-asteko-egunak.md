@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — الويكاند، حرفيا "آخر السيمانة".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"غادي للجيم نهار الاثنين" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* مع الأيام = "نهار" (بحال "el" فالإسبانية). *Astelehenean* — "نهار الاثنين".'
+  prompt: "\"كنمشي للمركب الرياضي نهار الاثنين\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* مع الأيام = \"نهار\" (بحال \"el\" فالإسبانية). *Astelehenean* — \"نهار الاثنين\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"كل اثنين" = ___'
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | السبت | larun + bata |
 | *igandea* | الحد | نهار عطلة من زمان |
 
-> **تلميح للحفظ:** الكلمة **aste** (سيمانة) كتبان فالبداية ديال أيام الخدمة. *Astelehen-, astear-, asteazken-* تقريبا كيحسبو بصوت عالي البداية والوسط والآخر ديال السيمانة.
+> **تلميح للحفظ:** الكلمة **aste** (سيمانة) كتبان فالبداية ديال أيام الخدمة. *Astelehen-, astearte-, asteazken-* تقريبا كيحسبو بصوت عالي البداية والوسط والآخر ديال السيمانة.
 
 ## كيفاش تقول "نهار الاثنين" — اللاحقة `-(e)an`
 
@@ -117,7 +115,7 @@ exercises:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ exercises:
 - *larunbatero* — كل سبت
 - *egunero* — كل نهار
 - *astero* — كل سيمانة
-- *astebururo* — كل ويكاند
+- *asteburuero* — كل ويكاند
 
 ## النهار + النشاط: أمثلة
 
 | الباسكية | الدارجة |
 |---|---|
-| *Astelehenean kiroldegira noa.* | نهار الاثنين كنمشي للجيم. |
+| *Astelehenean kiroldegira noa.* | نهار الاثنين كنمشي للمركب الرياضي. |
 | *Asteartean euskara klasea dut.* | نهار الثلاثاء عندي درس ديال الباسكية. |
 | *Ostiralean parranda egiten dugu.* | نهار الجمعة كنخرجو نتنشطو. |
 | *Larunbatean familiaren etxera joango naiz.* | نهار السبت غادي نمشي لدار العائلة. |

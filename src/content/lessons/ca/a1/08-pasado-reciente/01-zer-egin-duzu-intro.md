@@ -130,7 +130,7 @@ Fixa't en les dues formes: **lan egin dut** (amb *dut* perquè "treballar" porta
 
 ## Mini-conversa
 
-> *— Kaixo Maialen! Zer moduz?*
+> *— Kaixo, Maialen! Zer moduz?*
 >
 > *— Ondo. Eta zu? **Zer egin duzu gaur?***
 >

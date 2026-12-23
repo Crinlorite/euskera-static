@@ -32,14 +32,14 @@ exercises:
   explanation: 'Mouvement + **-tzera** : ikastera etorri naiz (je suis venu(e) POUR apprendre), bazkaltzera noa (je vais manger).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"Je suis venu(e) pour t''aider" = …'
+  prompt: "\"Je suis venu(e) pour t'aider\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (mouvement) + laguntz**era** = je suis venu(e) pour t''aider. Les autres options : « c''est pour t''aider », « je t''ai aidé(e) » et « c''est toi qui m''aides ».'
+  explanation: "Etorri (mouvement) + laguntz**era** = je suis venu(e) pour t'aider. Les autres options : « c'est pour t'aider », « je t'ai aidé(e) » et « c'est toi qui m'aides »."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: J'ai besoin de lunettes pour lire = betaurrekoak behar ditut ___.

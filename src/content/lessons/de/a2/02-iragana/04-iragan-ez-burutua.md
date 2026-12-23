@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — Imperfekt und Verlaufsform
+title: "Iragan ez-burutua — Imperfekt und Verlaufsform"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'Das ist der entscheidende Gegensatz in A2: partizipioa = punktuelle Handlung; -tzen + Hilfsverb in der Vergangenheit = Gewohnheit oder laufende Handlung.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Als Kind spielte ich Fußball = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Für eine Gewohnheit in der Vergangenheit: Verb auf *-tzen* + Hilfsverb in der Vergangenheit.'
+  prompt: "Als Kind spielte ich Fußball = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Für eine Gewohnheit in der Vergangenheit: Verb auf *-tzen* + Hilfsverb in der Vergangenheit. *Jokatu* = spielen (eine Sportart): *futbolean jokatzen nuen*. Es geht auch *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: Ich aß gerade, als er/sie ankam = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Ich ging (einmal)
-  - eu: Joaten nintzen
-    es: Ich ging (gewohnheitsmäßig)
-  - eu: Joan nuen autoa
-    es: (ungültig)
-  - eu: Joaten ari nintzen
-    es: Ich war unterwegs
-  - eu: Bizi nintzen Bilbon
-    es: Ich lebte in Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: Ich bin gestern nach Bilbao gefahren
+    - { eu: "Joan nintzen", es: "Ich ging (einmal)" }
+    - { eu: "Joaten nintzen", es: "Ich ging (gewohnheitsmäßig)" }
+    - { eu: "Joan naiz", es: "Ich bin gegangen" }
+    - { eu: "Joaten ari nintzen", es: "Ich war unterwegs" }
+    - { eu: "Bizi nintzen Bilbon", es: "Ich lebte in Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Ich bin gestern nach Bilbao gefahren" }
 ---
 
-Das **Imperfekt** im Baskischen (*iragan ez burutua*) entspricht im Großen und Ganzen dem deutschen "ich aß / ich lebte / ich ging / ich arbeitete". Man verwendet es für:
+Das **Imperfekt** im Baskischen (*iragan ez-burutua*) entspricht im Großen und Ganzen dem deutschen "ich aß / ich lebte / ich ging / ich arbeitete". Man verwendet es für:
 
 - **Gewohnheiten in der Vergangenheit** (was du normalerweise getan hast).
 - **Beschreibungen** (wie es war, wo du gelebt hast, was du hattest).
@@ -111,14 +104,16 @@ Vergleich Präsens vs. Imperfekt:
 
 | Pronomen | Imperfekt | Deutsch |
 |---|---|---|
-| ni | *…tzen* **nintzen** | ich ging/war/lebte |
+| ni | *…tzen* **nintzen** | ich ging |
 | zu | *…tzen* **zinen** | du gingst |
-| hura | *…tzen* **zen** | er/sie/es ging/war |
-| gu | *…tzen* **ginen** | wir gingen/waren |
+| hura | *…tzen* **zen** | er/sie/es ging |
+| gu | *…tzen* **ginen** | wir gingen |
 | zuek | *…tzen* **zineten** | ihr gingt |
 | haiek | *…tzen* **ziren** | sie gingen |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Damals lebte ich in San Sebastián.
+>
+> Achtung: *bizi* wird ohne *-tzen* verwendet (*bizi naiz* → *bizi nintzen*, ich wohnte), und „war“ ist einfach *nintzen* (*irakasle nintzen*, ich war Lehrer).
 
 ## Konjugation mit dem Hilfsverb NOR-NORK (transitiv)
 
@@ -133,12 +128,12 @@ Vergleich Präsens vs. Imperfekt:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Der Vater bereitete jeden Sonntag ein besonderes Abendessen zu.
 
-## Burutua vs. ez burutua: der entscheidende Gegensatz
+## Burutua vs. ez-burutua: der entscheidende Gegensatz
 
 | Typ | Form | Bedeutung |
 |---|---|---|
 | Burutua (abgeschlossen) | partizipioa + Hilfsverb in der Vergangenheit | punktuelle, abgeschlossene Handlung |
-| Ez burutua (Imperfekt) | -tzen + Hilfsverb in der Vergangenheit | Gewohnheit oder laufende Handlung |
+| Ez-burutua (Imperfekt) | -tzen + Hilfsverb in der Vergangenheit | Gewohnheit oder laufende Handlung |
 
 Vergleiche:
 
@@ -182,9 +177,9 @@ Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hi
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Gestern ging ich zu Irati nach Hause, trank einen Kaffee und kam um zwölf zurück.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Früher ging ich jede Woche zu Irati nach Hause. Dort tranken wir Kaffee und unterhielten uns lange.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Früher ging ich jede Woche zu Irati nach Hause. Dort tranken wir Kaffee und unterhielten uns lange.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Gestern, als wir gerade Kaffee tranken, klingelte das Telefon.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Gestern, als wir gerade Kaffee tranken, klingelte das Telefon.
 
 ## Häufige Fehlerquellen
 
@@ -192,4 +187,4 @@ Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hi
 2. **Übersetze nicht wörtlich "ich war dabei zu sein"**: Im Baskischen deckt das Imperfekt die beschreibende Vergangenheit bereits ab, ohne dass man *ari* hinzufügen muss.
 3. **Das Hilfsverb ist dasselbe** wie beim Partizip (*nintzen, nuen*); das Einzige, was sich ändert, ist die Form des Hauptverbs.
 
-> **Praktische Zusammenfassung:** Wenn der Satz die Frage "Was ist passiert?" beantwortet → *partizipio + Hilfsverb in der Vergangenheit* (burutua). Wenn er "Was hast du normalerweise getan?" oder "Wie war es?" beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez burutua). Wenn er "Was hast du in diesem Moment gerade getan?" beantwortet → *-tzen ari + izan in der Vergangenheit* (puntukaria).
+> **Praktische Zusammenfassung:** Wenn der Satz die Frage "Was ist passiert?" beantwortet → *partizipio + Hilfsverb in der Vergangenheit* (burutua). Wenn er "Was hast du normalerweise getan?" oder "Wie war es?" beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez-burutua). Wenn er "Was hast du in diesem Moment gerade getan?" beantwortet → *-tzen ari + izan in der Vergangenheit* (puntukaria).

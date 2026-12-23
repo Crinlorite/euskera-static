@@ -20,7 +20,7 @@ exercises:
     prompt: '¿Cómo se dice "el mejor"?'
     options: [hobea, hobeagoa, hoberena / onena, oso ona]
     answer: 2
-    explanation: '*Onena* (o *hoberena*) = "el/la mejor". El superlativo de *ona* es irregular pero muy frecuente.'
+    explanation: '*Onena* (o *hoberena*) = "el/la mejor". *Onena* es regular (*on* + *-ena*); *hoberena* se forma sobre *hobe*.'
   - id: ex-a2-de2-fb1
     type: fill-in-blank
     prompt: 'Es la película más bonita = Filmik ___ da.'
@@ -103,7 +103,7 @@ Otra forma de igualdad, esta vez de **modo** o **manera**:
 > Compara:
 >
 > - *Zu **bezain** altua* — tan alto como tú (cualidad)
-> - *Zu **bezala** hitz egiten du* — habla como tú (modo)
+> - *Zuk **bezala** hitz egiten du* — habla como tú (modo)
 > - *Zuk **adina** ikasten du* — estudia tanto como tú (cantidad)
 
 ## Superlativo: *-en + a*
@@ -138,7 +138,7 @@ Cuando indicas **dentro de qué grupo**, usas el caso locativo o el genitivo:
 
 > *Klaseko ikasle **azkarrena** da.* — Es el alumno más rápido de la clase.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — La montaña más alta de Euskal Herria es Hiru Errege Mahaia (la Mesa de los Tres Reyes).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — La montaña más alta de Euskal Herria es Hiru Erregeen Mahaia (la Mesa de los Tres Reyes).
 
 ## *Gehien / gutxien* — el que más / el que menos
 
@@ -154,7 +154,7 @@ Equivalentes superlativos de cantidad o frecuencia:
 
 Frases típicas:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (la Mesa de los Tres Reyes) es el monte más alto de Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (la Mesa de los Tres Reyes) es el monte más alto de Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika es la mayor acción a favor del euskera.
 - *San Fermin festa famatuena da.* — San Fermín es la fiesta más famosa.
 
@@ -162,9 +162,9 @@ Frases típicas:
 
 | Forma | Ejemplo |
 |---|---|
-| Comparativo (más X que…) | *X baino Y-**agoa*** |
-| Igualdad (tan X como…) | *Y bezain X* |
-| Igualdad de cantidad (tanto como) | *Yk adina X* |
+| Comparativo (más X que Y) | *Y baino X-**agoa*** |
+| Igualdad (tan X como Y) | *Y bezain X* |
+| Igualdad de cantidad (tanto X como Y) | *Yk adina X* |
 | Superlativo (el más X) | *X-**ena*** |
 | Superlativo en grupo | *Z-ko / Z-etan + X-**ena*** |
 
@@ -176,4 +176,4 @@ Frases típicas:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Nota cultural:** en debates típicos del *Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* es un clásico de discusión amable. La realidad: cada zona defiende los suyos, y todos están buenísimos.
+> **Nota cultural:** en debates típicos de *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* es un clásico de discusión amable. La realidad: cada zona defiende los suyos, y todos están buenísimos.

@@ -22,14 +22,14 @@ exercises:
   explanation: '04과의 *-egi*(gehiegi/gutxiegi)가 사이즈에 적용된 것입니다: handi**egi**a = 너무 큰; txiki**egi**a = 너무 작은.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: 물건을 환불하고 돈을 돌려받고 싶을 때 이렇게 말합니다…
+  prompt: "물건을 환불하고 돈을 돌려받고 싶을 때 이렇게 말합니다…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = 돈을 돌려주다. *Itzuli*는 이번 과의 핵심 동사로, ''돌려주다''와 ''돌아오다'' 두 가지 뜻이 있습니다.'
+  explanation: "*Dirua itzuliko didazue?* = 돈을 돌려주시겠어요? *Itzuli*는 이번 과의 핵심 동사로, '돌려주다'와 '돌아오다' 두 가지 뜻이 있습니다. 주의: *Dirua itzuli nahi nuke*는 \"(내가) 돈을 돌려주고 싶다\"가 됩니다."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: 물건을 교환하거나 환불할 때 거의 항상 요청하는 것은…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = 영수증. 영수증 없이는 천국도 (환불도) 없습니다.'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: 이 바지 입어봐도 될까요? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = 입어보다. 가능법(ahalera)과 함께 쓰여: probatu **ditzaket** (복수형: "praka"는 복수형으로 사용됩니다).'
+  prompt: "이 바지 입어봐도 될까요? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = 입어보다. 가능법(ahalera)과 함께 쓰여: probatu **ditzaket**, 어간으로는 **proba ditzaket** (복수형: \"praka\"는 복수형으로 사용됩니다)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: 저한테 작아요. 교환하고 싶어요 = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: 입어보다
-  - eu: probalekua
-    es: 탈의실
-  - eu: neurria / talla
-    es: 사이즈
-  - eu: ondo geratzen zait
-    es: 잘 맞아요
-  - eu: txikiegia
-    es: 너무 작아요
-  - eu: handiegia
-    es: 너무 커요
-  - eu: aldatu
-    es: 교환하다
-  - eu: itzuli
-    es: 환불하다
-  - eu: dirua itzuli
-    es: 돈을 돌려주다
-  - eu: tiketa
-    es: 영수증
-  - eu: merkealdiak
-    es: 세일
-  - eu: deskontua
-    es: 할인
-  - eu: beste kolore batean
-    es: 다른 색상으로
-  - eu: akats bat dauka
-    es: 결함이 있어요
+    - { eu: "probatu", es: "입어보다" }
+    - { eu: "probagela", es: "탈의실" }
+    - { eu: "neurria / talla", es: "사이즈" }
+    - { eu: "ondo geratzen zait", es: "잘 맞아요" }
+    - { eu: "txikiegia", es: "너무 작아요" }
+    - { eu: "handiegia", es: "너무 커요" }
+    - { eu: "aldatu", es: "교환하다" }
+    - { eu: "itzuli", es: "환불하다" }
+    - { eu: "dirua itzuli", es: "돈을 돌려주다" }
+    - { eu: "tiketa", es: "영수증" }
+    - { eu: "merkealdiak", es: "세일" }
+    - { eu: "deskontua", es: "할인" }
+    - { eu: "beste kolore batean", es: "다른 색상으로" }
+    - { eu: "akats bat dauka", es: "결함이 있어요" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 | 한국어 | 바스크어 |
 |---|---|
 | 입어봐도 될까요? | *Probatu dezaket?* |
-| 탈의실 | *probalekua* |
+| 탈의실 | *probagela* |
 | 사이즈 | *neurria / talla* |
 | 사이즈가 어떻게 되세요? | *Zein neurri erabiltzen duzu?* |
 | 잘 맞아요 / 안 맞아요 | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 
 ## 세일과 가격 (재미있는 복습)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — 세일 중입니다: 모든 상품 50% 할인!
+> ***Merkealdiak** daude: dena **% 50ean**!* — 세일 중입니다: 모든 상품 50% 할인!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — 할인해서 19.95유로입니다.
 >

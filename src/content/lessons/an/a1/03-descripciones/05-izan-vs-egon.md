@@ -24,14 +24,14 @@ exercises:
   explanation: Cualidat estable → *izan* + adchectivo con `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Pa decir "Hue Maialen ye alegre / contenta (ye un estau)" usamos…
+  prompt: "Pa decir \"Hue Maialen ye alegre / contenta (ye un estau)\" usamos…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Estau pasachero → *egon* + parola sin `-a`. *pozik* ye l'opción natural.
+  explanation: "Estau pasachero → *egon* + parola sin `-a`. *pozik* ye l'opción natural."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Mio pai ye nervioso (ye asinas) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Ista ye probablement a distinción mas esbarizosa de l'A1 en basco. Como en arag
 | Cuan charras de… | Verbo | L'adchectivo leva `-a` |
 |---|---|---|
 | **Cómo ye belún siempre** (cualidat, descripción) | **izan** | sí (*alaia*, *altua*) |
-| **Cómo ye agora** (estau, momento) | **egon** | no (*pozik*, *nekatuta*) |
+| **Cómo ye agora** (estau, momento) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Eixemplos en parellas
 
@@ -109,7 +109,7 @@ Mira cómo cambea a parola trigada seguntes charres de cualidat u d'estau:
 | *Urduria naiz.* (Soi nerviosa de carácter) | *Urduri nago.* (Soi nerviosa hue) |
 | *Lasaia da.* (Ye tranquilo) | *Lasai dago.* (Ye tranquilo agora) |
 | *Ona da.* (Ye buena persona) | *Ondo dago.* (Ye bien) |
-| *Gaixoa da.* (Ye malautizo) | *Gaixorik dago.* (Ye malauto) |
+| *Gaixotia da.* (Ye malautizo) | *Gaixorik dago.* (Ye malauto) |
 
 > Uello: **alaia** y **pozik** se traducen toz dos por "alegre/contento", pero no son intercambeables. *Alaia* describe o carácter; *pozik* o estau d'animo d'un momento.
 
@@ -130,4 +130,4 @@ Mira cómo cambea a parola trigada seguntes charres de cualidat u d'estau:
 - **Nolakoa zara?** → describe o tuyo carácter / fisico (uso *izan*).
 - **Nola zaude?** u **Zer moduz?** → cuenta cómo yes hue (uso *egon*).
 
-> **Nota:** en aragonés se diría "soi nervioso" pa as dos cosas sin cambear a parola. En basco a parola cambea (*urduria* vs *urduri*). A o principio cuesta; con a practica diaria sale solo. Si dudas en una conversa reyal, una salida segura ye usar *egon* con una parola invariable: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionan.
+> **Nota:** en aragonés se diría "soi nervioso" pa as dos cosas sin cambear a parola. En basco a parola cambea (*urduria* vs *urduri*). A o principio cuesta; con a practica diaria sale solo. Si dudas en una conversa reyal, una salida segura ye usar *egon* con una d'ixas formas sin articlo: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionan.

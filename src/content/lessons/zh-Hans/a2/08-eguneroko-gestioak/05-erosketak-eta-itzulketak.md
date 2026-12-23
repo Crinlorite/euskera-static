@@ -22,14 +22,14 @@ exercises:
   explanation: 第04单元的后缀*-egi*（来自*gehiegi*/*gutxiegi*）用于尺码：handi**egi**a = 太大；txiki**egi**a = 太小。
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: 你想退掉某样东西并拿回钱。你说……
+  prompt: "你想退掉某样东西并拿回钱。你说……"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = 退钱。*Itzuli* 是本课的明星动词：既表示“归还”，也表示“返回”。'
+  explanation: "*Dirua itzuliko didazue?* = 你们把钱退给我吗？*Itzuli* 是本课的明星动词：既表示“归还”，也表示“返回”。注意：*Dirua itzuli nahi nuke* 则是“（我）想退钱”。"
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: 要换货或退货，他们几乎总会向你要……
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = 小票/收据。没有小票就没有天堂（也退不了货）。'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: “我可以试穿这条裤子吗？” = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = 试穿。使用情态动词（ahalera）：probatu **ditzaket**（复数形式：“praka”这个词是复数）。'
+  prompt: "“我可以试穿这条裤子吗？” = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = 试穿。使用情态动词（ahalera）：probatu **ditzaket**，或用词根 **proba ditzaket**（复数形式：“praka”这个词是复数）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: “我穿着小了；我想换一下” = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: 试穿
-  - eu: probalekua
-    es: 试衣间
-  - eu: neurria / talla
-    es: 尺码
-  - eu: ondo geratzen zait
-    es: 我穿着合身
-  - eu: txikiegia
-    es: 太小
-  - eu: handiegia
-    es: 太大
-  - eu: aldatu
-    es: 换货
-  - eu: itzuli
-    es: 退货
-  - eu: dirua itzuli
-    es: 退款
-  - eu: tiketa
-    es: 小票
-  - eu: merkealdiak
-    es: 折扣季
-  - eu: deskontua
-    es: 折扣
-  - eu: beste kolore batean
-    es: 其他颜色的
-  - eu: akats bat dauka
-    es: 有瑕疵
+    - { eu: "probatu", es: "试穿" }
+    - { eu: "probagela", es: "试衣间" }
+    - { eu: "neurria / talla", es: "尺码" }
+    - { eu: "ondo geratzen zait", es: "我穿着合身" }
+    - { eu: "txikiegia", es: "太小" }
+    - { eu: "handiegia", es: "太大" }
+    - { eu: "aldatu", es: "换货" }
+    - { eu: "itzuli", es: "退货" }
+    - { eu: "dirua itzuli", es: "退款" }
+    - { eu: "tiketa", es: "小票" }
+    - { eu: "merkealdiak", es: "折扣季" }
+    - { eu: "deskontua", es: "折扣" }
+    - { eu: "beste kolore batean", es: "其他颜色的" }
+    - { eu: "akats bat dauka", es: "有瑕疵" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 我可以试穿一下吗？ | *Probatu dezaket?* |
-| 试衣间 | *probalekua* |
+| 试衣间 | *probagela* |
 | 尺码 | *neurria / talla* |
 | 你穿什么尺码？ | *Zein neurri erabiltzen duzu?* |
 | 我穿着合适 / 不合适 | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ exercises:
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ exercises:
 
 ## 折扣与价格（趣味复习）
 
-> ***Merkealdiak** daude: dena **%50ean**!* — 正在打折：所有商品5折！
+> ***Merkealdiak** daude: dena **% 50ean**!* — 正在打折：所有商品5折！
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — 折后仅需19.95欧元。
 >

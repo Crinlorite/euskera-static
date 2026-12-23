@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "there is no X". The partitive -rik is used with indefinite nouns in negations.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Yes, there is = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" is a fusion of "bai dago": the typical affirmative answer to "ba al dago…?".'
+  prompt: "Yes, there is = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" is a fusion of \"bai dago\": the typical affirmative answer to \"ba al dago…?\". \"badaude\" (if there are several) and \"bada\" also work."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negation: There is no bakery here = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Key difference between "dago" and "badago":'
+  prompt: "Key difference between \"dago\" and \"badago\":"
   options:
-  - dago = is; badago = is there? or Yes, there is
-  - there is no difference
-  - dago is present, badago is past
-  - badago is only plural
+    - "dago = is; badago = is there? or Yes, there is"
+    - "there is no difference"
+    - "dago is present, badago is past"
+    - "badago is only plural"
   answer: 0
-  explanation: '"Dago" is the neutral form for "it is". "Bada(go)" adds the nuance of existing/"there is"; typically in questions (Ba al dago?) and affirmative answers (Bai, badago).'
+  explanation: "\"Dago\" is the neutral form for \"it is\". \"Ba-\" is a \"yes\" stuck to the verb; that's why it shows up in yes/no questions (Ba al dago?) and in affirmative answers (Bai, badago), so common when saying whether there is something."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Where is the bar?
 ---
 
-Here there are two different ideas: **to exist** ("is there a pharmacy in the neighborhood?") and **to be located** ("the pharmacy is on Main Street"). Basque distinguishes these two things very clearly, and it's something worth getting down early on.
+Here there are two different ideas: **to exist** ("is there a pharmacy in the neighborhood?") and **to be located** ("the pharmacy is on Main Street"). Basque uses the same verb, *egon*, for both, but distinguishes them very clearly by the shape of the sentence, and it's something worth getting down early on.
 
 ## To exist vs. to be
 
 | Idea | Pattern in Basque | Example |
 |---|---|---|
-| **To exist** ("there is/are") | **bada(go)** + noun in the partitive | *Auzoan **badago** tabernarik?* — Is there a bar in the neighborhood? |
+| **To exist** ("there is/are") | **bada(go)** + noun (in the partitive when asking; with *bat* or a number when stating) | *Auzoan **badago** tabernarik?* — Is there a bar in the neighborhood? |
 | **To be** (located) | specific noun + place + **dago** | *Taberna kalean **dago***. — The bar is on the street. |
 
 When you ask if something **exists** (not where it is, but *if* there is one), use the pattern with **bada(go)**.
@@ -166,4 +165,4 @@ Once it's confirmed that it exists, it's natural to ask **where it is**, and the
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Mnemonic tip:** for *to exist*, think "**ba**" (= "there is/are") + dago/daude. For *to be* (located), just think of the normal *dago*/*daude*. And `-rik` appears almost every time you say or ask about something in an indefinite way.
+> **Mnemonic tip:** for *to exist*, think "**ba**" (a "yes" stuck to the verb: *badago* = "yes, there is") + dago/daude. For *to be* (located), just think of the normal *dago*/*daude*. And `-rik` appears when you ask and when you negate, always with the verb in the singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); when you state that there is something, you use *bat* or a number (*taberna bat badago*).

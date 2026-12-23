@@ -101,7 +101,7 @@ L'A2 t'obre la porta a parlar de com et sents físicament: quan et trobes malame
 
 ## Com dir que et trobes malament
 
-En basc tens dues formes freqüents:
+En basc tens diverses formes freqüents:
 
 - **Gaixorik nago.** — Estic malalt/a. (estat puntual, amb *egon*)
 - **Ez nago ondo.** — No estic bé.
@@ -149,7 +149,7 @@ Una altra forma molt freqüent, sobretot quan alguna cosa et fa mal "ara mateix"
 | Què et passa? / Què tens? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Des de quan? | *Noiztik?* |
 | Et fa mal? | *Min ematen dizu?* |
-| Pren una pastilla cada vuit hores | *Hartu pilula bat zortzi orduro* |
+| Pren una pastilla cada vuit hores | *Hartu pilula bat zortzi orduan behin* |
 | Descansa | *Hartu atseden* |
 | Torna d'aquí a una setmana | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Una altra forma molt freqüent, sobretot quan alguna cosa et fa mal "ara mateix"
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Nota cultural:** a Euskal Herria el *"botikaria"* (farmacèutic/a) continua sent, en molts pobles petits, la primera consulta per a problemes lleus: refredats, picades, marejos. La farmàcia funciona com a filtre abans del metge de capçalera.

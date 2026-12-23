@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> След съгласна наставката се променя правописно (*Madril* → *Madrilgoa*). С практиката идва от само себе си.
+> След **-n** или **-l** *k* на наставката става *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. След останалите съгласни си остава *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практиката идва от само себе си.
 
 ## Местоживеене: Non bizi zara? → ...n bizi naiz
 

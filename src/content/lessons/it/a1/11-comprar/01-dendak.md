@@ -48,11 +48,9 @@ exercises:
   explanation: '"*Arrandegia*" deriva da *arrain* (pesce). Il suffisso *-ra* indica la destinazione: "vado in pescheria".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: La macelleria = ___ (parola completa, al singolare con articolo).
-  answers:
-  - harategia
-  - Harategia
-  explanation: Da *haragi* (carne) + *-tegi* (luogo, variante di *-degi*) + *-a* (articolo).
+  prompt: "La macelleria = ___ (parola completa, al singolare con articolo)."
+  answers: ["harategia", "Harategia"]
+  explanation: "Da *haragi* (carne) + *-tegi* (luogo; in alcune parole, dopo *n* o *l*, è *-degi*) + *-a* (articolo)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Quando vai a fare la spesa in Euskal Herria, ogni prodotto di solito ha il suo n
 | *hipermerkatua* | ipermercato | grandi superfici |
 | *azoka* / *plaza* | mercato / piazza | varie bancarelle |
 
-## L'indizio nascosto: *-degi*
+## L'indizio nascosto: *-tegi* / *-degi*
 
-Molti nomi di negozi terminano in **-degi**, un antico suffisso che significa "luogo dove c'è...":
+Molti nomi di negozi terminano in **-tegi** (o **-degi** dopo *n* o *l*, come in *okindegi* e *arrandegi*), un antico suffisso che significa "luogo dove c'è...":
 
 - *ogi* (pane) → **okindegia** (panificio)
 - *haragi* (carne) → **harategia** (macelleria)
 - *arrain* (pesce) → **arrandegia** (pescheria)
 - *gozo* (dolce) → **gozotegia** (pasticceria)
 
-> Quando scoprirai lo schema *-degi*, potrai riconoscere altri negozi anche se non li hai mai visti prima.
+> Quando scoprirai lo schema *-tegi* / *-degi*, potrai riconoscere altri negozi anche se non li hai mai visti prima.
 
 ## Altri luoghi utili
 

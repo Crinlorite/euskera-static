@@ -80,7 +80,7 @@ Esta es **la regla fundamental** del euskera y la dificultad principal de esta u
 | Intransitivo (NOR) | NO | *izan* (naiz/zara/da…) | *joan naiz* (he ido) |
 | Transitivo (NOR-NORK) | SÍ | *ukan* (dut/duzu/du…) | *jan dut* (he comido algo) |
 
-> **Truco práctico:** si en castellano puedes preguntar "¿qué?" después del verbo (¿qué he comido? ¿qué he visto?), es transitivo y va con *dut*. Si no se puede ("¿qué he ido?" no funciona), es intransitivo y va con *naiz*.
+> **Truco práctico:** si en castellano puedes preguntar "¿qué?" después del verbo (¿qué he comido? ¿qué he visto?), es transitivo y va con *dut*. Si no se puede ("¿qué he ido?" no funciona), es intransitivo y va con *naiz*. Ojo: los verbos formados con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* aunque en castellano no admitan el "¿qué?": *lan egin dut*, *lo egin dut*.
 
 ## Verbos intransitivos básicos
 

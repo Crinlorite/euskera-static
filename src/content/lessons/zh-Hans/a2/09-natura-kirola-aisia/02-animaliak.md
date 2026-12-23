@@ -141,4 +141,4 @@ exercises:
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — 猫什么都不做……但即便如此，一切都是它的。 😄
 
-> **注意：**动物遍布整个巴斯克语：*Otsoa aipatu eta otsoa atari*（提到狼，狼就到门口了 = 说曹操，曹操到），*azeria baino azkarragoa*（比狐狸还聪明）……还有许多姓氏：Otxoa（狼）、Artzak（熊）、Azeri……动物们在这里已经生活了几个世纪，它们的名字也融入了语言中。
+> **注意：**动物遍布整个巴斯克语：*Otsoa aipatu eta otsoa atarian*（提到狼，狼就到门口了 = 说曹操，曹操到），*azeria baino azkarragoa*（比狐狸还聪明）……还有许多姓氏：Otxoa（狼）、Artzak（熊）、Azeri……动物们在这里已经生活了几个世纪，它们的名字也融入了语言中。

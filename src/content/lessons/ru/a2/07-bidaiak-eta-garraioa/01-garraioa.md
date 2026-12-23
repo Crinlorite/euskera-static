@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: на поезде
-  - eu: autobusez
-    es: на автобусе
-  - eu: hegazkinez
-    es: на самолёте
-  - eu: kotxez
-    es: на машине
-  - eu: oinez
-    es: пешком
-  - eu: bizikletaz
-    es: на велике
+    - { eu: "trenez", es: "на поезде" }
+    - { eu: "autobusez", es: "на автобусе" }
+    - { eu: "hegazkinez", es: "на самолёте" }
+    - { eu: "autoz", es: "на машине" }
+    - { eu: "oinez", es: "пешком" }
+    - { eu: "bizikletaz", es: "на велике" }
 ---
 
 Начинается раздел о путешествиях. Первая остановка: **транспортные средства** и глаголы для их использования. С помощью инструментального падежа на *-z*, который ты уже знаешь из A1, сказать «на поезде» или «на велосипеде» — это всего лишь суффикс.
@@ -100,7 +94,7 @@ exercises:
 | Автобус | *autobusa* | *autobusez* |
 | Самолёт | *hegazkina* | *hegazkinez* |
 | Корабль | *itsasontzia* | *itsasontziz* |
-| Машина | *kotxea / autoa* | *kotxez / autoz* |
+| Машина | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Велосипед | *bizikleta* | *bizikletaz* |
 | Пешком | — | *oinez* |
 

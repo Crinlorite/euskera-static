@@ -127,7 +127,7 @@ exercises:
 
 > *Beldur naiz autoz joateko.* — كنخاف نمشي فالطوموبيل.
 
-## المشاعر مع *NOR-NORI*: *lotsa ematen dit*
+## المشاعر مع *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 طريقة باسكية بزاف: الشعور "كيعطيك":
 
@@ -239,7 +239,7 @@ exercises:
 
 ملي يطلبو منك تعطي رأيك ف A2، تبع هاد النموذج:
 
-> **1. Nire ustez** + الموضوع + **-(e)la**.
+> **1. Nire ustez**، + الرأي (جملة عادية). ولا: **Uste dut** + الرأي + **-(e)la**.
 >
 > **2. Alde batetik**, + السبب 1 + **-lako**.
 >

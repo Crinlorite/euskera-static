@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: le café
-  - eu: kafe hutsa
-    es: café noir
-  - eu: kafesnea
-    es: café au lait
-  - eu: kafe ebakia
-    es: café noisette
-  - eu: kafe deskafeinatua
-    es: café décaféiné
-  - eu: infusioa
-    es: infusion
-  - eu: tea
-    es: thé
-  - eu: ura
-    es: eau
-  - eu: esnea
-    es: lait
-  - eu: zumoa
-    es: jus
-  - eu: ardo gorria
-    es: vin rouge
-  - eu: ardo zuria
-    es: vin blanc
-  - eu: garagardoa
-    es: bière
-  - eu: zuritoa
-    es: demi (petite bière)
-  - eu: sagardoa
-    es: cidre
-  - eu: ogia
-    es: pain
-  - eu: gazta
-    es: fromage
-  - eu: urdaiazpikoa
-    es: jambon
-  - eu: tortilla
-    es: omelette aux pommes de terre
+    - { eu: "kafea", es: "le café" }
+    - { eu: "kafe hutsa", es: "café noir" }
+    - { eu: "kafesnea", es: "café au lait" }
+    - { eu: "kafe ebakia", es: "café noisette" }
+    - { eu: "kafe deskafeinatua", es: "café décaféiné" }
+    - { eu: "infusioa", es: "infusion" }
+    - { eu: "tea", es: "thé" }
+    - { eu: "ura", es: "eau" }
+    - { eu: "esnea", es: "lait" }
+    - { eu: "zukua", es: "jus" }
+    - { eu: "ardo beltza", es: "vin rouge" }
+    - { eu: "ardo zuria", es: "vin blanc" }
+    - { eu: "garagardoa", es: "bière" }
+    - { eu: "zuritoa", es: "petite bière (galopin)" }
+    - { eu: "sagardoa", es: "cidre" }
+    - { eu: "ogia", es: "pain" }
+    - { eu: "gazta", es: "fromage" }
+    - { eu: "urdaiazpikoa", es: "jambon" }
+    - { eu: "tortilla", es: "omelette aux pommes de terre" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: café
-  - eu: kafesnea
-    es: café au lait
-  - eu: ura
-    es: eau
-  - eu: ardo gorria
-    es: vin rouge
-  - eu: garagardoa
-    es: bière
-  - eu: sagardoa
-    es: cidre
-  - eu: zumoa
-    es: jus
-  - eu: tea
-    es: thé
+    - { eu: "kafea", es: "café" }
+    - { eu: "kafesnea", es: "café au lait" }
+    - { eu: "ura", es: "eau" }
+    - { eu: "ardo beltza", es: "vin rouge" }
+    - { eu: "garagardoa", es: "bière" }
+    - { eu: "sagardoa", es: "cidre" }
+    - { eu: "zukua", es: "jus" }
+    - { eu: "tea", es: "thé" }
 ---
 
 Une bonne partie de la vie sociale en Euskal Herria passe par la **taberna** (le bar). Connaître les boissons et les plats de base en euskera t'ouvrira bien des portes : une bande d'amis, une visite dans un nouveau village, un *poteo*. Commençons par le vocabulaire.
@@ -129,13 +102,13 @@ Le café est probablement ce que tu commanderas le plus. Il en existe plusieurs 
 | Euskera | Français |
 |---|---|
 | *ura* | l'eau |
-| *zumoa* | jus |
+| *zukua* | jus |
 | *esnea* | le lait |
 | *ardoa* | vin |
-| *ardo gorria* | vin rouge |
+| *ardo beltza* | vin rouge |
 | *ardo zuria* | vin blanc |
 | *garagardoa* | bière |
-| *zuritoa* | demi (petite bière, typique) |
+| *zuritoa* | zurito (galopin : la petite bière typique) |
 | *sagardoa* | cidre |
 | *txakolina* | txakoli (vin blanc basque) |
 | *patxarana* | patxaran (liqueur de prunelle) |

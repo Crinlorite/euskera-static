@@ -102,7 +102,7 @@ exercises:
 | 무서워하지 마 | *Ez izan beldurrik* |
 | 뛰지 마 | *Ez korrika egin* |
 
-> 부분격 *-rik*은 *ez edan alkohol**ik***, *ez izan beldur**rik***처럼 자주 나타납니다. 이는 한국어의 "술을 (전혀) 마시지 마"처럼 기능합니다. A1에서 잠깐 보았고, A2에서는 알아두는 것이 좋습니다.
+> 부분격(자음 뒤 *-ik*, 모음 뒤 *-rik*)은 *ez edan alkohol**ik***, *ez izan beldurr**ik***처럼 자주 나타납니다. 이는 한국어의 "술을 (전혀) 마시지 마"처럼 기능합니다. A1에서 잠깐 보았고, A2에서는 알아두는 것이 좋습니다.
 
 ## 강조 부정 명령: *ez ezazu*
 

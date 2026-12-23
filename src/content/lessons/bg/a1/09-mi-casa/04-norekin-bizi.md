@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: сам/сама
-  - eu: lagunarekin
-    es: с приятел/приятелка
-  - eu: gurasoekin
-    es: с родителите
-  - eu: bikotekidearekin
-    es: с партньора
-  - eu: anaiarekin
-    es: с брат
-  - eu: pisukideekin
-    es: със съквартиранти
+    - { eu: "bakarrik", es: "сам/сама" }
+    - { eu: "lagunarekin", es: "с приятеля/приятелката" }
+    - { eu: "gurasoekin", es: "с родителите" }
+    - { eu: "bikotekidearekin", es: "с партньора" }
+    - { eu: "anaiarekin", es: "с брата" }
+    - { eu: "pisukideekin", es: "със съквартиранти" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: Наставката -rekin (социатив) означава…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: С кого живееш?
-  - eu: bakarrik bizi naiz
-    es: живея сам/сама
-  - eu: gurasoekin bizi naiz
-    es: живея с родителите си
-  - eu: lagunarekin bizi naiz
-    es: живея с приятел/приятелка
-  - eu: lagunekin bizi naiz
-    es: живея с приятелите си
-  - eu: bikotekidearekin
-    es: с партньора ми
-  - eu: senarrarekin
-    es: със съпруга ми
-  - eu: emaztearekin
-    es: със съпругата ми
-  - eu: anaiarekin / arrebarekin
-    es: с брат ми / сестра ми
-  - eu: pisukidea
-    es: съквартирант/ка
-  - eu: txakurrarekin
-    es: с кучето
-  - eu: katuarekin
-    es: с котката
-  - eu: alokairuan bizi naiz
-    es: живея под наем
-  - eu: nire pisua da
-    es: апартаментът е мой (собствен)
+    - { eu: "Norekin bizi zara?", es: "С кого живееш?" }
+    - { eu: "bakarrik bizi naiz", es: "живея сам/сама" }
+    - { eu: "gurasoekin bizi naiz", es: "живея с родителите си" }
+    - { eu: "lagunarekin bizi naiz", es: "живея с приятеля/приятелката си" }
+    - { eu: "lagunekin bizi naiz", es: "живея с приятелите си" }
+    - { eu: "bikotekidearekin", es: "с партньора ми" }
+    - { eu: "senarrarekin", es: "със съпруга ми" }
+    - { eu: "emaztearekin", es: "със съпругата ми" }
+    - { eu: "anaiarekin / arrebarekin", es: "с брат ми / сестра ми" }
+    - { eu: "pisukidea", es: "съквартирант/ка" }
+    - { eu: "txakurrarekin", es: "с кучето" }
+    - { eu: "katuarekin", es: "с котката" }
+    - { eu: "alokairuan bizi naiz", es: "живея под наем" }
+    - { eu: "nire pisua da", es: "апартаментът е мой (собствен)" }
 ---
 
 Един от основните въпроси, за да опознаеш някого, е **Norekin bizi zara?** — "С кого живееш?". Отговорът използва наставката **`-(r)ekin`**, наречена **социатив**, която е баското "с" за компания.
@@ -99,7 +79,7 @@ exercises:
 | txakurra (кучето) | **txakurrarekin** | с кучето |
 | bikotekidea (партньорът) | **bikotekidearekin** | с партньора |
 
-> Към собствени имена и към *bat* се добавя директно **-(e)kin**, без член: *Miren + ekin → Mirenekin* (с Мирен), *lagun batekin* (с един приятел).
+> Към собствени имена и към *bat* се добавя директно **-(r)ekin**, без член (*-ekin* след съгласна, *-rekin* след гласна): *Miren + ekin → Mirenekin* (с Мирен), *Ane + rekin → Anerekin* (с Ане), *lagun batekin* (с един приятел).
 
 ## Множествено число
 
@@ -137,7 +117,7 @@ exercises:
 
 ## Типичен разговор
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

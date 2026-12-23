@@ -146,7 +146,7 @@ A válaszhoz a célhoz hozzátesszük a **`-ra`** toldalékot. A minta a szó v�
 | Madril | **Madrilera** | *Madrilera doaz.* — Madridba mennek. |
 | mendi (hegy) | **mendira** | *Mendira goaz larunbatean.* — Szombaton a hegyekbe megyünk. |
 
-> **Mini-trükk:** a *non* → *nora* ugyanazt a mintát követi, mint a *kale-an* → *kale-ra*. Ha tudod képezni a *Bilbon* (Bilbaóban) alakot, a *Bilbora* (Bilbaóba) alakot is tudod: cseréld a *-n* végződést *-ra*-ra. Ha tudod a *Madrilen* alakot, tudod a *Madrilera* alakot is.
+> **Mini-trükk:** a *non* → *nora* ugyanazt a mintát követi, mint a *kale-an* → *kale-ra*. Ha tudod képezni a *Bilbon* (Bilbaóban) alakot, a *Bilbora* (Bilbaóba) alakot is tudod: cseréld a *-n* végződést *-ra*-ra. Ha tudod a *Madrilen* alakot, tudod a *Madrilera* alakot is. Vigyázz az *Iruñea*val: a végső *-a* a névelő, és *-ra* előtt elmarad: *Iruñean*, de *Iruñera*.
 
 ## Zertara? — "Miért? Mit csinálni?"
 
@@ -159,7 +159,7 @@ Ha arra kérdezel rá, **miért** mész valahova (milyen céllal), a **Zertara z
 | *Zertara goaz mendira?* | *Ibiltzera.* — Sétálni. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Úszni. |
 
-> **Minta:** *(ige befejezett melléknévi igenévként) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Lényegében a magyar célhatározói főnévi igenév ("megyek vásárolni").
+> **Minta:** *(az ige töve: a partizipio -i, -tu vagy -du nélkül) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Lényegében a magyar célhatározói főnévi igenév ("megyek vásárolni").
 
 ## Mini-beszélgetés
 

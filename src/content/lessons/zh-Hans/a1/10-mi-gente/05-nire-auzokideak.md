@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: 要介绍一位独居的年长女邻居，哪个顺序最自然？
+  prompt: "要介绍一位独居的年长女邻居，哪个顺序最自然？"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: 首先介绍（Hau X da），然后补充信息（Bera Y da），最后讲述她做什么（Bera Z egiten du）。
+  explanation: "首先介绍（Hau X da），然后补充信息（Bera Y da），最后讲述她做什么（Berak Z egiten du）。"
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: “Nire bizilaguna 75 urteko jubilatua da” 的意思是……
@@ -36,11 +36,9 @@ exercises:
   explanation: “75 urteko jubilatua” = 一位75岁的退休人士。结构：“X-eko Y” 表示年龄/属性 + 名词。
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: 我的邻居们很友善 = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: “Atseginak” 或 “jatorrak” 是最常用来表示复数“友善的/和蔼的”的两个形容词。
+  prompt: "我的邻居们很友善 = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "“Atseginak” 或 “jatorrak” 是最常用来表示复数“友善的/和蔼的”的两个形容词。也可以用 “sinpatikoak”。"
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

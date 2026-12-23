@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: i vestiti
-  - eu: oinetakoak
-    es: le calzature
-  - eu: osagarriak
-    es: gli accessori
-  - eu: gerrikoa
-    es: la cintura
-  - eu: eskularruak
-    es: i guanti
-  - eu: lepokoa
-    es: la collana / la sciarpa
-  - eu: bufanda
-    es: la sciarpa
-  - eu: txapela
-    es: il berretto basco
-  - eu: kapela
-    es: il cappello
-  - eu: neurria
-    es: la taglia / la misura
-  - eu: probatu
-    es: provare
-  - eu: aldagela
-    es: il camerino
-  - eu: etxebizitza
-    es: l'alloggio
-  - eu: pisua
-    es: l'appartamento
-  - eu: alokairuan
-    es: in affitto
-  - eu: salgai
-    es: in vendita
-  - eu: jabea
-    es: il proprietario
-  - eu: maizterra
-    es: l'inquilino
-  - eu: auzoa
-    es: il quartiere
-  - eu: lorategia
-    es: il giardino
-  - eu: terraza
-    es: la terrazza
-  - eu: garajea
-    es: il garage
+    - { eu: "jantziak", es: "i vestiti" }
+    - { eu: "oinetakoak", es: "le calzature" }
+    - { eu: "osagarriak", es: "gli accessori" }
+    - { eu: "gerrikoa", es: "la cintura" }
+    - { eu: "eskularruak", es: "i guanti" }
+    - { eu: "lepokoa", es: "la collana / la sciarpa" }
+    - { eu: "bufanda", es: "la sciarpa" }
+    - { eu: "txapela", es: "il berretto basco" }
+    - { eu: "kapela", es: "il cappello" }
+    - { eu: "neurria", es: "la taglia / la misura" }
+    - { eu: "probatu", es: "provare" }
+    - { eu: "probagela", es: "il camerino" }
+    - { eu: "etxebizitza", es: "l'alloggio" }
+    - { eu: "pisua", es: "l'appartamento" }
+    - { eu: "alokairuan", es: "in affitto" }
+    - { eu: "salgai", es: "in vendita" }
+    - { eu: "jabea", es: "il proprietario" }
+    - { eu: "maizterra", es: "l'inquilino" }
+    - { eu: "auzoa", es: "il quartiere" }
+    - { eu: "lorategia", es: "il giardino" }
+    - { eu: "terraza", es: "la terrazza" }
+    - { eu: "garajea", es: "il garage" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ Nel livello A1 hai visto il vocabolario di base di **abbigliamento** e **casa**.
 | Hai una taglia più grande? | *Neurri **handiagorik** baduzu?* |
 | Una taglia più piccola, per favore | *Neurri txikiago bat, mesedez* |
 | Posso provarlo? | *Proba dezaket?* |
-| Il camerino | *Aldagela* |
+| Il camerino | *Probagela* |
 | Quanto costa? | *Zenbat balio du?* |
 | È in saldo | *Beherapenetan dago* |
 | Lo prendo | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ Nel livello A1 hai visto il vocabolario di base di **abbigliamento** e **casa**.
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "tan... como" en comparativu d''igualdá. *Zu bezain altua* = tan altu como tu.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: ¿Cómo se diz "el meyor"?
+  prompt: "¿Cómo se diz \"el meyor\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (o *hoberena*) = "el/la meyor". El superlativu de *ona* ye irregular pero mui frecuente.'
+  explanation: "*Onena* (o *hoberena*) = \"el/la meyor\". *Onena* ye regular (*on* + *-ena*); *hoberena* fórmase sobre *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Ye la película más guapa = Filmik ___ da.
@@ -133,7 +133,7 @@ Otra forma d'igualdá, esta vegada de **mou** o **manera**:
 > Compara:
 >
 > - *Zu **bezain** altua* — tan altu como tu (cualidá)
-> - *Zu **bezala** hitz egiten du* — fala como tu (mou)
+> - *Zuk **bezala** hitz egiten du* — fala como tu (mou)
 > - *Zuk **adina** ikasten du* — estudia tanto como tu (cantidá)
 
 ## Superlativu: *-en + a*
@@ -168,7 +168,7 @@ Cuando indiques **dientro de qué grupu**, uses el casu locativu o'l xenitivu:
 
 > *Klaseko ikasle **azkarrena** da.* — Ye l'alumnu más rápidu de la clase.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — El monte más altu d'Euskal Herria ye Hiru Errege Mahaia (la Mesa de los Tres Reis).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — El monte más altu d'Euskal Herria ye Hiru Erregeen Mahaia (la Mesa de los Tres Reis).
 
 ## *Gehien / gutxien* — el que más / el que menos
 
@@ -184,7 +184,7 @@ Equivalentes superlativos de cantidá o frecuencia:
 
 Frases típiques:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (la Mesa de los Tres Reis) ye'l monte más altu d'Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (la Mesa de los Tres Reis) ye'l monte más altu d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ye l'aición más grande a favor del eusquera.
 - *San Fermin festa famatuena da.* — San Fermín ye la fiesta más famosa.
 
@@ -192,9 +192,9 @@ Frases típiques:
 
 | Forma | Exemplu |
 |---|---|
-| Comparativu (más X que…) | *X baino Y-**agoa*** |
-| Igualdá (tan X como…) | *Y bezain X* |
-| Igualdá de cantidá (tanto como) | *Yk adina X* |
+| Comparativu (más X que Y) | *Y baino X-**agoa*** |
+| Igualdá (tan X como Y) | *Y bezain X* |
+| Igualdá de cantidá (tanto X como Y) | *Yk adina X* |
 | Superlativu (el más X) | *X-**ena*** |
 | Superlativu en grupu | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Frases típiques:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Nota cultural:** nos alderiques típicos d'*Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ye un clásicu de discutiniu amistosu. La realidá: cada zona defende los suyos, y toos tán bonísimos.
+> **Nota cultural:** nos alderiques típicos d'*Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ye un clásicu de discutiniu amistosu. La realidá: cada zona defende los suyos, y toos tán bonísimos.

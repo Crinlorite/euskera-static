@@ -151,7 +151,7 @@ Commander, en assemblant toutes les pièces :
 >
 > — *Bigarrenerako, niretzat legatza saltsan.*
 >
-> — *Niri, txuleta. Eta edateko, ardo gorria botila bat, mesedez.*
+> — *Niri, txuleta. Eta edateko, botila bat ardo beltz, mesedez.*
 
 ## 4. Commenter le repas
 

@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = die Eintrittskarte (auch der physische "Eingang" eines Ortes). Kontzertu**rako** = für das Konzert (Destinativ).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: Um wie viel Uhr beginnt die Vorstellung? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (anfangen) im gewohnheitsmäßigen Präsens: hasten da. *Emanaldia* = die Vorstellung/die Vorführung.'
+  prompt: "Um wie viel Uhr beginnt die Vorstellung? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (anfangen) im gewohnheitsmäßigen Präsens: hasten da. *Emanaldia* = die Vorstellung/die Vorführung."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" da…'
+  prompt: "\"San Joan sua\" da…"
   options:
-  - The festival of work
-  - The St. John's bonfire
-  - The St. John's dinner
-  - The St. John's market
+    - "The festival of work"
+    - "The St. John's bonfire"
+    - "The St. John's dinner"
+    - "The St. John's market"
   answer: 1
-  explanation: '*Sua* = the fire, the bonfire. *San Juan sua* is the traditional bonfire on June 23rd.'
+  explanation: "*Sua* = the fire, the bonfire. *San Joan sua* is the traditional bonfire on June 23rd."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" means…'
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: the festival / party
-  - eu: ospakizuna
-    es: the celebration
-  - eu: tradizioa
-    es: the tradition
-  - eu: ohitura
-    es: the custom
-  - eu: sua
-    es: the fire / bonfire
-  - eu: sukaldaritza
-    es: the gastronomy
-  - eu: dantza
-    es: the dance
-  - eu: kantua
-    es: the song
-  - eu: bertsolaria
-    es: the bertsolari
-  - eu: San Juan sua
-    es: the St. John's bonfire
-  - eu: Olentzero
-    es: Olentzero (Christmas charcoal-maker)
-  - eu: Korrika
-    es: Korrika (race for the Basque language)
-  - eu: aratusteak / inauteriak
-    es: carnivals
-  - eu: lehen
-    es: before
-  - eu: orain
-    es: now
-  - eu: aldatu
-    es: to change
+    - { eu: "jaia", es: "the festival / party" }
+    - { eu: "ospakizuna", es: "the celebration" }
+    - { eu: "tradizioa", es: "the tradition" }
+    - { eu: "ohitura", es: "the custom" }
+    - { eu: "sua", es: "the fire / bonfire" }
+    - { eu: "sukaldaritza", es: "the gastronomy" }
+    - { eu: "dantza", es: "the dance" }
+    - { eu: "kantua", es: "the song" }
+    - { eu: "bertsolaria", es: "the bertsolari" }
+    - { eu: "San Joan sua", es: "the St. John's bonfire" }
+    - { eu: "Olentzero", es: "Olentzero (Christmas charcoal-maker)" }
+    - { eu: "Korrika", es: "Korrika (race for the Basque language)" }
+    - { eu: "aratusteak / inauteriak", es: "carnivals" }
+    - { eu: "lehen", es: "before" }
+    - { eu: "orain", es: "now" }
+    - { eu: "aldatu", es: "to change" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: 'June 23rd: bonfires'
-  - eu: Olentzero
-    es: 'December 24th: charcoal-maker'
-  - eu: Korrika
-    es: race for the Basque language
-  - eu: Aste Nagusia
-    es: Bilbao's Big Week
-  - eu: Aratusteak
-    es: carnival
-  - eu: Santa Ageda
-    es: songs sung door-to-door
+    - { eu: "San Joan", es: "June 23rd: bonfires" }
+    - { eu: "Olentzero", es: "December 24th: charcoal-maker" }
+    - { eu: "Korrika", es: "race for the Basque language" }
+    - { eu: "Aste Nagusia", es: "Bilbao's Big Week" }
+    - { eu: "Aratusteak", es: "carnival" }
+    - { eu: "Santa Agata", es: "songs sung door-to-door" }
 ---
 
 This lesson gives you the tools to talk about **festivals and customs** and to **compare times and places** ("before... now", "both in X and in Y"). It's the essential vocabulary for any cultural conversation at the A2 level.
@@ -100,11 +78,11 @@ This lesson gives you the tools to talk about **festivals and customs** and to *
 
 | Date | Festival | Brief English |
 |---|---|---|
-| June 23 | *San Juan sua* | St. John's Bonfire |
+| June 23 | *San Joan sua* | St. John's Bonfire |
 | December 31 | *Urtezahar* | New Year's Eve |
 | December 24 | *Olentzero* | Charcoal-maker character who brings gifts |
 | February / March | *Inauteriak / Aratusteak* | Carnivals |
-| February 5 | *Santa Ageda* | Traditional songs sung door-to-door |
+| February 5 | *Santa Agata* (popular: *Santa Ageda*) | Traditional songs sung door-to-door |
 | Every two years | *Korrika* | Popular race in favor of the Basque language |
 | August | *Aste Nagusia* | Bilbao's Big Week |
 | Local (each town) | *Herriko jaiak* | Town festivals |
@@ -135,9 +113,9 @@ This lesson gives you the tools to talk about **festivals and customs** and to *
 | Dantzari (dancer) | *dantzaria* |
 | Pelotari (pelota player) | *pilotaria* |
 | Aizkolari (wood chopper) | *aizkolaria* |
-| Harrijasotzaile (stone lifter) | *harrijasotzaileak* |
+| Harri-jasotzaile (stone lifter) | *harri-jasotzailea* |
 
-> **Cultural note:** the *kirol-jaiak* (rural sports) are typical of the festivals: stone lifting, wood chopping with an axe, *traineras* (rowing boats), *soka-tira* (tug-of-war). They are a hallmark of Basque identity and appear in any town's festival program.
+> **Cultural note:** the *herri-kirolak* (rural sports) are typical of the festivals: stone lifting, wood chopping with an axe, *traineras* (rowing boats), sokatira (tug-of-war). They are a hallmark of Basque identity and appear in any town's festival program.
 
 ## Comparing before and now: *lehen / orain*
 
@@ -165,7 +143,7 @@ Cultural comparison revolves around these two words:
 | Neither in X nor in Y | *Ez X-(e)an, ez Y-(e)an* |
 | Not only X, but also Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — The St. John's bonfire is celebrated both in Donostia and in Bilbao.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — The St. John's bonfire is celebrated both in Donostia and in Bilbao.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — *Korrika* takes place both in Hegoalde and in Iparralde.
 
@@ -175,17 +153,17 @@ Useful structure:
 
 > **Festival + when + where + what is done + why it's special**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## Mini-text: comparison
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## Dialogue: comparing customs
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

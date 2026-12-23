@@ -109,7 +109,7 @@ Fino ad oggi chiedevi direttamente: *Etorriko da?* Ora imparerai a chiedere **in
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Come si attacca la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Se finisce in vocale, -n; altrimenti, -en. Il tuo orecchio lo farà da solo in due giorni.)
+Come si attacca la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Non c'è una regola da una riga: *da, gara, zara, dira* cambiano la *-a* in *-en*; *du, dago* e quelle che finiscono in consonante aggiungono *-en*; quelle che finiscono con una marca di persona —*duzu, dugu, dute*— e *dauka*, solo *-n*; la *-t* finale passa a *-da-*. Il tuo orecchio lo farà da solo in due giorni.)
 
 ## "Ea" — la parola jolly
 
@@ -149,6 +149,6 @@ Non confondere la domanda indiretta con l'affermazione indiretta (unità 04):
 
 > *Esan dit etorriko **dela**.* — Mi ha detto **che** verrà. (affermazione → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Mi ha chiesto **se** verrò. (domanda → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Mi ha chiesto **se** verrà. (domanda → **-n**)
 
 **Che = -la · Se = (ea) -n.** Con questo trucchetto, la lezione è vinta.

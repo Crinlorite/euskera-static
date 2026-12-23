@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (читать) + "dut" (я + дополнение) = "я прочитал(а)". Отсутствие *-tzen* указывает на недавнее прошлое.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Как бы вы сказали «Микель позавтракал дома»?
+  prompt: "Как бы вы сказали «Микель позавтракал дома»?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* — переходный глагол (имеет подразумеваемое дополнение: завтрак). Подлежащее ставится в падеж NORK (-k): *Mikelek*; вспомогательный глагол — *du*.'
+  explanation: "В Hegoalde *gosaldu* — переходный глагол (имеет подразумеваемое дополнение: завтрак). Подлежащее ставится в падеж NORK (-k): *Mikelek*; вспомогательный глагол — *du*. В Iparralde он идёт с *da* и без -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Мы купили хлеб = Ogia erosi ___.

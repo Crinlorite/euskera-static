@@ -83,11 +83,11 @@ El pasáu NOR-NORI-NORK sigue la mesma lóxica que'l presente, pero con marques 
 
 ## La fórmula
 
-> **partizipioa + n-i-NORI-NORK + n** (final)
+> **partizipioa + NORK + i + NORI + n** (final) — en pasáu quien fai va delantre: *n-i-zu-n* (yo te lo), *zen-i-da-n* (tu me lo), *z-i-da-n* (él me lo), *gen-i-o-n* (nós se lo), *z-i-o-te-n* (ellos se lo)
 
 En comparanza col presente, lo que camuda ye:
 
-- La **d-** inicial pasa a **n-** o **z-** (igual que *dut → nuen*).
+- La marca de quien fai (NORK) pasa de la fin al principiu: **n-** (nik), **zen-** (zuk), **gen-** (guk); con *hark / haiek* apaez **z-** (igual que *dut → nuen*, *du → zuen*).
 - Apaez una **-n** final (la marca clásica del pasáu).
 
 ## Les formes más útiles p'A2
@@ -118,7 +118,7 @@ Compara presente y pasáu:
 | *digu* | **zigun** | él a nós |
 | *digute* | **ziguten** | ellos a nós |
 
-> **Patrón:** camuda la inicial (d → n/z), l'infixu NORI caltiénse asemeyáu, y añades **-n** a la fin.
+> **Patrón:** la marca de quien fai pasa de la fin al principiu (*dizu**t** → **n**izun*); con él/ella apaez *z-* (*dio → zion*); l'infixu NORI caltiénse asemeyáu (*-t* → *-da-*: *dit → zidan*), y añades **-n** a la fin.
 
 ## Concordancia con NOR plural
 
@@ -173,7 +173,7 @@ Una narración A2 amesta los tres patrones:
 
 ## Trampes frecuentes
 
-1. **Estrema *zion* (dio-y, pasáu) de *zen* (yera/taba, pasáu).** Suenen asemeyao; el contestu y la presencia d'oxetu + destinatariu ayúdate.
+1. **Estrema *zion* (auxiliar "se lo", pasáu: *eman zion* = dio-y) de *zen* (yera/taba, pasáu).** Suenen asemeyao; el contestu y la presencia d'oxetu + destinatariu ayúdate.
 2. **La negación va con *ez* delantre**: *Ez nion ezer esan* (non-y dixi nada). Con oxetu negáu apaez *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pa falar a nivel A2** bástente **nion, zion, zidan, nizun**. Les demás caxelles reconócense al lleer.
 

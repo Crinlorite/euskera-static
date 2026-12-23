@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — to charge; *al* — question particle; *didazu* — "(you) me/to me". Polite form.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Can I pay by card?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — to pay. *Ordain dezaket?* — "can I pay?".'
+  prompt: "\"Can I pay by card?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — to pay. *Ordain dezaket?* — \"can I pay?\". *ordaindu dezaket* also works."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"I don''t have change" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "I have" (from *eduki*). With negation + indefinite object → *kanbio**rik***.'
+  prompt: "\"I don't have change\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"I have\" (from *eduki*); *dut* also works. With negation + indefinite object → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

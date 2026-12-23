@@ -106,7 +106,7 @@ Esta é **a regra fundamental** do euskera e a principal dificuldade desta unida
 | Intransitivo (NOR) | NÃO | *izan* (naiz/zara/da…) | *joan naiz* (fui) |
 | Transitivo (NOR-NORK) | SIM | *ukan* (dut/duzu/du…) | *jan dut* (comi algo) |
 
-> **Dica prática:** se em português você puder perguntar "o quê?" depois do verbo (o que eu comi? o que eu vi?), é transitivo e vai com *dut*. Se não der ("o que eu fui?" não funciona), é intransitivo e vai com *naiz*.
+> **Dica prática:** se em português você puder perguntar "o quê?" depois do verbo (o que eu comi? o que eu vi?), é transitivo e vai com *dut*. Se não der ("o que eu fui?" não funciona), é intransitivo e vai com *naiz*. Atenção: os verbos formados com *egin* (*lan egin*, *lo egin*, *hitz egin*) vão com *dut* mesmo que em português não admitam o "o quê?": *lan egin dut*, *lo egin dut*.
 
 ## Verbos intransitivos básicos
 

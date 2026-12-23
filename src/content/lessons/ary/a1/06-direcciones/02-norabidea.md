@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (دور على ليسر) + البلاصة بـ "-an": "semaforoan" (عند الضو الأحمر).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" معناها…'
+  prompt: "\"Zeharkatu\" معناها…"
   options:
-  - سير نيشان
-  - قطع
-  - دور
-  - طلع
+    - "سير نيشان"
+    - "قطع"
+    - "دور"
+    - "طلع"
   answer: 1
-  explanation: جاية من "zehar" (من وسط / عبر). "Zeharkatu kalea / zebrabidea" = قطع الزنقة / ممر الراجلين.
+  explanation: "جاية من \"zehar\" (من وسط / عبر). \"Zeharkatu kalea / zebra-bidea\" = قطع الزنقة / ممر الراجلين."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: سير نيشان = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: ليسر
-  - eu: eskuina
-    es: ليمن
-  - eu: aurrera
-    es: لقدام
-  - eu: atzera
-    es: لور
-  - eu: jo ezkerrera
-    es: دور على ليسر
-  - eu: jo eskuinera
-    es: دور على ليمن
-  - eu: segi aurrera
-    es: سير نيشان
-  - eu: jarraitu zuzen
-    es: كمل نيشان
-  - eu: zeharkatu
-    es: قطع
-  - eu: zebrabidea
-    es: ممر الراجلين
-  - eu: semaforoa
-    es: الضو الأحمر
-  - eu: bidegurutzea
-    es: الكروازما
-  - eu: errepidea
-    es: الطريق
-  - eu: kalea
-    es: الزنقة
-  - eu: aldapa
-    es: العقبة
-  - eu: eskailerak
-    es: الدروج
-  - eu: igo
-    es: طلع
-  - eu: jaitsi
-    es: هبط
-  - eu: gertu
-    es: قريب
-  - eu: urrun
-    es: بعيد
+    - { eu: "ezkerra", es: "ليسر" }
+    - { eu: "eskuina", es: "ليمن" }
+    - { eu: "aurrera", es: "لقدام" }
+    - { eu: "atzera", es: "لور" }
+    - { eu: "jo ezkerrera", es: "دور على ليسر" }
+    - { eu: "jo eskuinera", es: "دور على ليمن" }
+    - { eu: "segi aurrera", es: "سير نيشان" }
+    - { eu: "jarraitu zuzen", es: "كمل نيشان" }
+    - { eu: "zeharkatu", es: "قطع" }
+    - { eu: "zebra-bidea", es: "ممر الراجلين" }
+    - { eu: "semaforoa", es: "الضو الأحمر" }
+    - { eu: "bidegurutzea", es: "الكروازما" }
+    - { eu: "errepidea", es: "الطريق" }
+    - { eu: "kalea", es: "الزنقة" }
+    - { eu: "aldapa", es: "العقبة" }
+    - { eu: "eskailerak", es: "الدروج" }
+    - { eu: "igo", es: "طلع" }
+    - { eu: "jaitsi", es: "هبط" }
+    - { eu: "gertu", es: "قريب" }
+    - { eu: "urrun", es: "بعيد" }
 ---
 
 ملي شي واحد كيسولك كيفاش يوصل لشي بلاصة — ولا ملي كتتلف وكتسول نتا — كتحتاج شوية ديال أفعال الأمر وظروف الاتجاه. فهاد الدرس جمعنا الأساسي.
@@ -153,8 +133,8 @@ exercises:
 |---|---|
 | *semaforoa* | الضو الأحمر |
 | *bidegurutzea* | الكروازما، ملتقى الطرق |
-| *zebrabidea* | ممر الراجلين |
-| *biribilgunea* / *errotonda* | rotonda (الرومبوان) |
+| *zebra-bidea* | ممر الراجلين |
+| *biribilgunea* | rotonda (الرومبوان) |
 | *aldapa* | العقبة |
 | *eskailerak* | الدروج |
 | *zubia* | القنطرة |
@@ -165,7 +145,7 @@ exercises:
 
 - **Jo ezkerrera bidegurutzean.** — دور على ليسر فالكروازما.
 - **Segi aurrera semaforora arte.** — سير نيشان حتى للضو الأحمر.
-- **Zeharkatu zebrabidea.** — قطع ممر الراجلين.
+- **Zeharkatu zebra-bidea.** — قطع ممر الراجلين.
 - **Igo eskailerak eta sartu eraikinean.** — طلع الدروج ودخل للعمارة.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — هبط العقبة، ومن بعد دور على ليمن.
 - **Egin atzera; gehiegi joan zara.** — رجع لور؛ فتي البلاصة.
@@ -180,4 +160,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — إيه، قريبة بزاف. خمس دقايق على رجليك.
 
-> **نصيحة:** بزاف ديال الإرشادات كتبع نفس القالب: الأمر (*jo*، *segi*، *zeharkatu*) + البلاصة باللاحقة (*ezkerrera*، *semaforora*، *zebrabidea*). إلا حفظتي القالب، تقدر تركب تعليمات طوال وتجمع القطع مع بعضياتهم.
+> **نصيحة:** بزاف ديال الإرشادات كتبع نفس القالب: الأمر (*jo*، *segi*، *zeharkatu*) + البلاصة باللاحقة (*ezkerrera*، *semaforora*، *zebra-bidea*). إلا حفظتي القالب، تقدر تركب تعليمات طوال وتجمع القطع مع بعضياتهم.

@@ -36,11 +36,9 @@ exercises:
   explanation: 'فالباسكية، الفاعل ديال الأفعال المتعدية كياخد العلامة NORK (-k): Mikel**ek** قرا الجريدة.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'فطرت بالخبز المحمص والقهوة = Tostadak eta kafea ___ ___ (عمّر: partizipio + الفعل المساعد ديال "أنا").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'باش تقول "كليت/شربت بزاف ديال الحوايج" كنستعملو *ditut* (المساعد ديال ukan فالجمع): *hartu/jan ditut*.'
+  prompt: "فطرت بالخبز المحمص والقهوة = Tostadak eta kafea ___ ___ (عمّر: partizipio + الفعل المساعد ديال \"أنا\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "باش تقول \"كليت/شربت بزاف ديال الحوايج\" كنستعملو *ditut* (المساعد ديال ukan فالجمع): *hartu/jan ditut*. وحتى *gosaldu ditut* صالحة."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'مشيت للـeuskaltegi على رجلي = Euskaltegira oinez ___ ___ (عمّر: partizipio + الفعل المساعد).'
@@ -122,9 +120,9 @@ exercises:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* لازم، كيمشي مع *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* متعدي: الفاعل بـ-k، والمساعد *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | إلا بغيتي الماضي القريب، بلا *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (الماضي الكامل) | مع *atzo* وأوقات أخرى سالات كنستعملو الماضي الكامل؛ الماضي القريب غير لليوم. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (الماضي الكامل) | مع *atzo* وأوقات أخرى سالات، ف Hegoalde كنستعملو الماضي الكامل؛ الماضي القريب غير لليوم. |
 
-> **ملاحظة:** للحوايج ديال البارح كنستعملو الماضي الكامل (*joan nintzen*، *jan nuen*)، وهادا ديال المستوى A2. فـA1 ركز تعاود غير **اليوم** بالماضي القريب؛ إلا شي مرة قلتي *atzo joan naiz* غادي يفهموك، ولكن الصحيح هو *atzo joan nintzen*.
+> **ملاحظة:** للحوايج ديال البارح كنستعملو الماضي الكامل (*joan nintzen*، *jan nuen*)، وهادا ديال المستوى A2. فـA1 ركز تعاود غير **اليوم** بالماضي القريب؛ إلا شي مرة قلتي *atzo joan naiz* غادي يفهموك (وف Iparralde كيقولوها هكا)، ولكن ف Hegoalde العادي هو *atzo joan nintzen*.
 
 ## خلطو مع العادة
 

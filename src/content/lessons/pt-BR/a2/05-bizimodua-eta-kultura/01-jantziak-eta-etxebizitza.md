@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: as roupas
-  - eu: oinetakoak
-    es: o calçado
-  - eu: osagarriak
-    es: os acessórios
-  - eu: gerrikoa
-    es: o cinto
-  - eu: eskularruak
-    es: as luvas
-  - eu: lepokoa
-    es: o colar / o cachecol
-  - eu: bufanda
-    es: o cachecol
-  - eu: txapela
-    es: a boina
-  - eu: kapela
-    es: o chapéu
-  - eu: neurria
-    es: o tamanho / a medida
-  - eu: probatu
-    es: provar
-  - eu: aldagela
-    es: o provador
-  - eu: etxebizitza
-    es: a moradia
-  - eu: pisua
-    es: o apartamento
-  - eu: alokairuan
-    es: para alugar
-  - eu: salgai
-    es: à venda
-  - eu: jabea
-    es: o/a proprietário(a)
-  - eu: maizterra
-    es: o/a inquilino(a)
-  - eu: auzoa
-    es: o bairro
-  - eu: lorategia
-    es: o jardim
-  - eu: terraza
-    es: o terraço
-  - eu: garajea
-    es: a garagem
+    - { eu: "jantziak", es: "as roupas" }
+    - { eu: "oinetakoak", es: "o calçado" }
+    - { eu: "osagarriak", es: "os acessórios" }
+    - { eu: "gerrikoa", es: "o cinto" }
+    - { eu: "eskularruak", es: "as luvas" }
+    - { eu: "lepokoa", es: "o colar / o cachecol" }
+    - { eu: "bufanda", es: "o cachecol" }
+    - { eu: "txapela", es: "a boina" }
+    - { eu: "kapela", es: "o chapéu" }
+    - { eu: "neurria", es: "o tamanho / a medida" }
+    - { eu: "probatu", es: "provar" }
+    - { eu: "probagela", es: "o provador" }
+    - { eu: "etxebizitza", es: "a moradia" }
+    - { eu: "pisua", es: "o apartamento" }
+    - { eu: "alokairuan", es: "para alugar" }
+    - { eu: "salgai", es: "à venda" }
+    - { eu: "jabea", es: "o/a proprietário(a)" }
+    - { eu: "maizterra", es: "o/a inquilino(a)" }
+    - { eu: "auzoa", es: "o bairro" }
+    - { eu: "lorategia", es: "o jardim" }
+    - { eu: "terraza", es: "o terraço" }
+    - { eu: "garajea", es: "a garagem" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | Você tem um tamanho maior? | *Neurri **handiagorik** baduzu?* |
 | Um tamanho menor, por favor | *Neurri txikiago bat, mesedez* |
 | Posso provar? | *Proba dezaket?* |
-| O provador | *Aldagela* |
+| O provador | *Probagela* |
 | Quanto custa? | *Zenbat balio du?* |
 | Está em promoção | *Beherapenetan dago* |
 | Vou levar | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

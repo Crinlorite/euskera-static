@@ -27,14 +27,14 @@ exercises:
     es: treure les escombraries
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Com dius "rentar els plats"?
+  prompt: "Com dius \"rentar els plats\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (literalment "netejar els plats") = rentar. També es diu "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (literalment \"netejar els plats\") = rentar. També es diu \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" és...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: les tasques domèstiques
-  - eu: garbitu
-    es: netejar
-  - eu: prestatu
-    es: preparar
-  - eu: jaso
-    es: recollir
-  - eu: lisatu
-    es: planxar
-  - eu: ohea jantzi
-    es: fer el llit
-  - eu: ontziak garbitu
-    es: rentar els plats
-  - eu: harrikoa egin
-    es: rentar els plats (expressió)
-  - eu: arropa lisatu
-    es: planxar la roba
-  - eu: arropa zabaldu
-    es: estendre la roba
-  - eu: zaborra atera
-    es: treure les escombraries
-  - eu: erosketak egin
-    es: fer la compra
-  - eu: xurgagailua pasa
-    es: passar l'aspiradora
-  - eu: bazkaria prestatu
-    es: preparar el menjar
-  - eu: txakurra paseatu
-    es: passejar el gos
-  - eu: Nork egiten du?
-    es: Qui ho fa?
-  - eu: egunero
-    es: cada dia
-  - eu: astean behin
-    es: un cop per setmana
+    - { eu: "etxeko lanak", es: "les tasques domèstiques" }
+    - { eu: "garbitu", es: "netejar" }
+    - { eu: "prestatu", es: "preparar" }
+    - { eu: "jaso", es: "recollir" }
+    - { eu: "lisatu", es: "planxar" }
+    - { eu: "ohea jantzi", es: "fer el llit" }
+    - { eu: "ontziak garbitu", es: "rentar els plats" }
+    - { eu: "harrikoa egin", es: "rentar els plats (expressió)" }
+    - { eu: "arropa lisatu", es: "planxar la roba" }
+    - { eu: "arropa zabaldu", es: "estendre la roba" }
+    - { eu: "zaborra atera", es: "treure les escombraries" }
+    - { eu: "erosketak egin", es: "fer la compra" }
+    - { eu: "xurgagailua pasatu", es: "passar l'aspiradora" }
+    - { eu: "bazkaria prestatu", es: "preparar el menjar" }
+    - { eu: "txakurra paseatu", es: "passejar el gos" }
+    - { eu: "Nork egiten du?", es: "Qui ho fa?" }
+    - { eu: "egunero", es: "cada dia" }
+    - { eu: "astean behin", es: "un cop per setmana" }
 ---
 
 En aquesta lliçó aprens els verbs bàsics per parlar de les **etxeko lanak** (tasques de casa). En basc, els verbs se solen donar en forma de **participi** (`-tu`, `-i`, `-n`), que és la forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ En aquesta lliçó aprens els verbs bàsics per parlar de les **etxeko lanak** (
 |---|---|
 | Fer el llit | *ohea jantzi* |
 | Rentar els plats | *ontziak garbitu* / *harrikoa egin* |
-| Passar l'aspiradora | *xurgagailua pasa* |
+| Passar l'aspiradora | *xurgagailua pasatu* |
 | Estendre la roba | *arropa zabaldu* |
 | Planxar la roba | *arropa lisatu* |
 | Netejar el lavabo | *komuna garbitu* |
@@ -125,7 +107,7 @@ En aquesta lliçó aprens els verbs bàsics per parlar de les **etxeko lanak** (
 
 ## De la forma de diccionari al present habitual
 
-Quan una acció es repeteix habitualment (cada dia, cada setmana…), el verb canvia a la forma amb `-tzen` + l'auxiliar **dut/duzu/du…** (que ja coneixes d'*ukan*):
+Quan una acció es repeteix habitualment (cada dia, cada setmana…), el verb canvia a la forma amb `-tzen` o `-ten` (la que vas veure a la unitat 7) + l'auxiliar **dut/duzu/du…** (que ja coneixes d'*ukan*):
 
 | Persona | Exemple | Català |
 |---|---|---|
@@ -134,7 +116,7 @@ Quan una acció es repeteix habitualment (cada dia, cada setmana…), el verb ca
 | Berak | *Aitak bazkaria **prestatzen du**.* | El meu pare prepara el menjar. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nosaltres fem la compra. |
 
-> En aquesta lliçó no cal dominar la conjugació. Queda't amb el patró **`-tzen` + dut/du** per parlar de la rutina.
+> En aquesta lliçó no cal dominar la conjugació. Queda't amb el patró **`-t(z)en` + dut/du** per parlar de la rutina.
 
 ## Freqüència
 

@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — feyal; *al* — partikil bu laaj; *didazu* — "(nga ci) man". Dogu bu yaru.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Ndax mën naa fey ak kartu?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — fey. *Ordain dezaket?* — "ndax mën naa fey?".'
+  prompt: "\"Ndax mën naa fey ak kartu?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — fey. *Ordain dezaket?* — \"ndax mën naa fey?\". *ordaindu dezaket* itam mën na."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Amu ma weccit" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "am naa" (ci *eduki*). Ak negasooŋ + obje bu amul dig → *kanbio**rik***.'
+  prompt: "\"Amu ma weccit\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"am naa\" (ci *eduki*); *dut* itam mën na. Ak negasooŋ + obje bu amul dig → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

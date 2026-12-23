@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: пеша
-  - eu: kotxez / autoz
-    es: с кола
-  - eu: autobusez
-    es: с автобус
-  - eu: trenez
-    es: с влак
-  - eu: bizikletaz
-    es: с велосипед
-  - eu: hegazkinez
-    es: със самолет
-  - eu: itsasontziz
-    es: с кораб
+    - { eu: "oinez", es: "пеша" }
+    - { eu: "autoz", es: "с кола" }
+    - { eu: "autobusez", es: "с автобус" }
+    - { eu: "trenez", es: "с влак" }
+    - { eu: "bizikletaz", es: "с велосипед" }
+    - { eu: "hegazkinez", es: "със самолет" }
+    - { eu: "itsasontziz", es: "с кораб" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Как се казва "Пътувам с автобус"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: пеша
-  - eu: autoz / kotxez
-    es: с кола
-  - eu: autobusez
-    es: с автобус
-  - eu: trenez
-    es: с влак
-  - eu: bizikletaz
-    es: с велосипед
-  - eu: motorrez
-    es: с мотор
-  - eu: hegazkinez
-    es: със самолет
-  - eu: itsasontziz
-    es: с кораб
-  - eu: taxiz
-    es: с такси
-  - eu: metroz
-    es: с метро
-  - eu: Nola zoaz?
-    es: Как отиваш?
-  - eu: Zerez zoaz?
-    es: С какво отиваш?
-  - eu: garraiobide
-    es: превозно средство
-  - eu: ibilbide
-    es: маршрут
+    - { eu: "oinez", es: "пеша" }
+    - { eu: "autoz", es: "с кола" }
+    - { eu: "autobusez", es: "с автобус" }
+    - { eu: "trenez", es: "с влак" }
+    - { eu: "bizikletaz", es: "с велосипед" }
+    - { eu: "motorrez", es: "с мотор" }
+    - { eu: "hegazkinez", es: "със самолет" }
+    - { eu: "itsasontziz", es: "с кораб" }
+    - { eu: "taxiz", es: "с такси" }
+    - { eu: "metroz", es: "с метро" }
+    - { eu: "Nola zoaz?", es: "Как отиваш?" }
+    - { eu: "Zerez zoaz?", es: "С какво отиваш?" }
+    - { eu: "garraiobide", es: "превозно средство" }
+    - { eu: "ibilbide", es: "маршрут" }
 ---
 
 За да завършим раздела, липсва още едно парче: **как се придвижваш**. В българския използваме "с + превозно средство" ("с кола", "с автобус"). В баския се използва наставката **`-z`** (падеж *инструментал*), която се добавя към превозното средство и, изненадващо, към думата за "крак".
@@ -120,7 +99,7 @@ exercises:
 | Средство | Форма с -z | Български |
 |---|---|---|
 | oin (крак) | **oinez** | пеша |
-| kotxe / auto | **kotxez** / **autoz** | с кола |
+| auto | **autoz** | с кола |
 | autobus | **autobusez** | с автобус |
 | tren | **trenez** | с влак |
 | metro | **metroz** | с метро |
@@ -132,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | с бус |
 | zaldi (кон) | **zaldiz** | на кон |
 
-> Наставката е **`-z`** след гласна и **`-ez`** след съгласна (*autobus → autobusez*). На практика почти всички названия на превозни средства завършват на гласна, така че основната формула е: **средство + z**.
+> Наставката е **`-z`** след гласна и **`-ez`** след съгласна (*autobus → autobusez*). На практика почти всички названия на превозни средства завършват на гласна, така че основната формула е: **средство + z**. На улицата ще чуеш и *kotxez*; Euskaltzaindia препоръчва *auto* (*autoz*).
 
 ## Цели примери
 

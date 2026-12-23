@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = wie viel/e, "gela" = Zimmer, "ditu" = es hat (mehrere Objekte).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Mein Haus ist hell = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = hell (von "argi" = Licht + Suffix -tsu für Fülle).'
+  prompt: "Mein Haus ist hell = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = hell (von \"argi\" = Licht + Suffix -tsu für Fülle). Es geht auch \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" bedeutet ...'
@@ -135,7 +134,7 @@ Hier hast du einen einfachen Text, der ein Haus beschreibt. Lies ihn laut vor un
 
 Bilde deinen eigenen Absatz, indem du in dieser Reihenfolge antwortest:
 
-1. **Non bizi zara?** (Wo wohnst du?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Wo wohnst du?) → *X-(e)n bizi naiz* bei Ortsnamen (*Bilbon*, *Gasteizen*) oder *X-(e)an bizi naiz* bei gewöhnlichen Substantiven (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Wie ist es?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Wie viele Zimmer hat es?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Was gibt es im Haus?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

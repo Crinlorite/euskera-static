@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — cobrar; *al* — particula de question; *didazu* — "(tu) me/a jo". Forma cortesa.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Pòdi pagar damb targeta?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — pagar. *Ordain dezaket?* — "pòdi pagar?".'
+  prompt: "\"Pòdi pagar damb targeta?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — pagar. *Ordain dezaket?* — \"pòdi pagar?\". Tanben vau *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Non è cambi" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "è" (de *eduki*). Damb negacion + objècte indefinit → *kanbio**rik***.'
+  prompt: "\"Non è cambi\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"è\" (de *eduki*); tanben vau *dut*. Damb negacion + objècte indefinit → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

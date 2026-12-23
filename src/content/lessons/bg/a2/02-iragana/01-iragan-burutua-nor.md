@@ -93,7 +93,7 @@ exercises:
 
 Вече познаваш **близкото минало** (*joan naiz*, *jan dut*) от A1. В A2 правиш решителна крачка: **завършеното минало** (*iragan burutua*). То съответства на "бях / отидох / направих / казах", с които разказваш за приключили, далечни или вече отдалечени във времето събития.
 
-Този първи урок се съсредоточава върху глаголите NOR: **izan** и **egon** в минало време.
+Този първи урок се съсредоточава върху глаголите NOR: **izan** и **egon** в минало време. Внимание: *nintzen, zinen, zen…* е и спомагателният глагол, с който се образува завършеното минало на глаголите NOR: **причастие + nintzen** (*joan nintzen* = отидох, *etorri zen* = дойде, *egon ginen* = бяхме).
 
 ## Минало време на *izan* (съм)
 
@@ -106,7 +106,7 @@ exercises:
 | zuek | **zineten** | бяхте |
 | haiek | **ziren** | бяха |
 
-> Трик: крайното **n** се появява във всички форми (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Това е класическият белег за минало време в баския.
+> Трик: крайното **n** се появява във всички форми (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Това е класическият белег за минало време в баския.
 
 ## Минало време на *egon* (намирам се) — синтетично
 
@@ -121,7 +121,7 @@ exercises:
 | zuek | **zeundeten** | бяхте |
 | haiek | **zeuden** | бяха |
 
-> В ежедневната реч е правилно и **egon nintzen / egon zen** и т.н., със спомагателен глагол. Синтетичните форми звучат по-изискано или литературно, но ще ги чуваш много.
+> Внимание: *nengoen* е "бях" (какъв или къде беше в онзи момент). За "постоях / бях" като приключил факт се използва причастие + спомагателен глагол: **egon nintzen / egon zen** и т.н. Сравни: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (вчера бях вкъщи и телефонът звънна) / *Atzo egun osoan etxean **egon nintzen*** (вчера стоях вкъщи цял ден).
 
 ## Разлика: *izan* в минало или *egon* в минало
 
@@ -171,6 +171,6 @@ exercises:
 
 ## Мини текст
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Бележка:** в този откъс съжителстват *zen* (беше), *zegoen* (беше някъде/някак) и други форми, които ще видим в следващите уроци. Това е сърцевината на раздел 2: да свързваш форми за минало време, за да разказваш.

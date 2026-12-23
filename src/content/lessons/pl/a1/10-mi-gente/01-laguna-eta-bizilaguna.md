@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: przyjaciel/przyjaciółka
-  - eu: bizilaguna
-    es: sąsiad/sąsiadka
-  - eu: ikaskidea
-    es: kolega/koleżanka z klasy
-  - eu: lankidea
-    es: kolega/koleżanka z pracy
-  - eu: ezaguna
-    es: znajomy/znajoma
-  - eu: koadrila
-    es: paczka / grupa przyjaciół
+    - { eu: "laguna", es: "przyjaciel/przyjaciółka" }
+    - { eu: "bizilaguna", es: "sąsiad/sąsiadka" }
+    - { eu: "ikaskidea", es: "kolega/koleżanka z klasy" }
+    - { eu: "lankidea", es: "kolega/koleżanka z pracy" }
+    - { eu: "ezaguna", es: "znajomy/znajoma" }
+    - { eu: "kuadrilla", es: "paczka / grupa przyjaciół" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Kto to jest twój „bizilaguna”?
@@ -47,41 +41,26 @@ exercises:
   explanation: „Lan” (praca) + „kide” (członek/kolega) = „kolega z pracy”.
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: Moja paczka = nire ___.
-  answers:
-  - koadrila
-  explanation: „Koadrila” to zapożyczenie z hiszpańskiego „cuadrilla”, a w Kraju Basków jest to centralny element życia społecznego.
+  prompt: "Moja paczka = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "„Kuadrilla” to zapożyczenie z hiszpańskiego „cuadrilla”, a w Kraju Basków jest to centralny element życia społecznego."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: przyjaciel/przyjaciółka
-  - eu: lagun mina
-    es: bliski przyjaciel/przyjaciółka
-  - eu: bizilaguna
-    es: sąsiad/sąsiadka
-  - eu: auzokidea
-    es: sąsiad/sąsiadka (z okolicy)
-  - eu: auzoa
-    es: okolica
-  - eu: ikaskidea
-    es: kolega/koleżanka z klasy
-  - eu: lankidea
-    es: kolega/koleżanka z pracy
-  - eu: ezaguna
-    es: znajomy/znajoma
-  - eu: ezezaguna
-    es: nieznajomy/nieznajoma
-  - eu: koadrila
-    es: paczka (grupa przyjaciół)
-  - eu: koadrilakide
-    es: członek paczki
-  - eu: bikotekidea
-    es: para
-  - eu: nire ondoko bizilaguna
-    es: mój sąsiad/moja sąsiadka zza ściany
-  - eu: gazteen koadrila
-    es: paczka młodych
+    - { eu: "laguna", es: "przyjaciel/przyjaciółka" }
+    - { eu: "lagun mina", es: "bliski przyjaciel/przyjaciółka" }
+    - { eu: "bizilaguna", es: "sąsiad/sąsiadka" }
+    - { eu: "auzokidea", es: "sąsiad/sąsiadka (z okolicy)" }
+    - { eu: "auzoa", es: "okolica" }
+    - { eu: "ikaskidea", es: "kolega/koleżanka z klasy" }
+    - { eu: "lankidea", es: "kolega/koleżanka z pracy" }
+    - { eu: "ezaguna", es: "znajomy/znajoma" }
+    - { eu: "ezezaguna", es: "nieznajomy/nieznajoma" }
+    - { eu: "kuadrilla", es: "paczka (grupa przyjaciół)" }
+    - { eu: "kuadrillakide", es: "członek paczki" }
+    - { eu: "bikotekidea", es: "para" }
+    - { eu: "nire ondoko bizilaguna", es: "mój sąsiad/moja sąsiadka zza ściany" }
+    - { eu: "gazteen kuadrilla", es: "paczka młodych" }
 ---
 
 W tej lekcji skupimy się na ludziach, którzy cię otaczają: **bizilagunak** (sąsiedzi), **lagunak** (przyjaciele), tych z pracy i z zajęć. Język baskijski ma precyzyjne słowa do rozróżniania tego typu relacji, a wiele z nich ma wspólny przyrostek **`-kide`** („kolega/członek”).
@@ -120,11 +99,11 @@ Oba słowa tłumaczy się jako „sąsiad”, ale jest między nimi subtelna ró
 
 W codziennej rozmowie używa się ich zamiennie, ale w formalnych kontekstach (zebrania wspólnoty mieszkaniowej, ogłoszenia na klatce) zwykle pojawia się **bizilaguna**.
 
-## Koadrila — coś więcej niż grupa przyjaciół
+## Kuadrilla — coś więcej niż grupa przyjaciół
 
-**Koadrila** to instytucja społeczna bardzo charakterystyczna dla Kraju Basków: zżyta grupa przyjaciół, która tworzy się zazwyczaj w okresie dojrzewania i utrzymuje przez dziesięciolecia.
+**Kuadrilla** to instytucja społeczna bardzo charakterystyczna dla Kraju Basków: zżyta grupa przyjaciół, która tworzy się zazwyczaj w okresie dojrzewania i utrzymuje przez dziesięciolecia.
 
-- **Nire koadrilarekin afaltzera noa.** — Idę na kolację z moją paczką.
-- **Bera nire koadrilakidea da.** — On/Ona jest z mojej paczki.
+- **Nire kuadrillarekin afaltzera noa.** — Idę na kolację z moją paczką.
+- **Bera nire kuadrillakidea da.** — On/Ona jest z mojej paczki.
 
-> **Nota kulturowa:** różnica między „przyjaciółmi” a „koadrila” polega na tym, że paczka spotyka się **regularnie** (co tydzień), ma własne rytuały (niedzielny obiad, lokalne festyny, rundka po konkretnych barach) i często jest dziedziczona: dzieci członków paczki znają się i tworzą własną, wzorując się na paczce rodziców.
+> **Nota kulturowa:** różnica między „przyjaciółmi” a „kuadrilla” polega na tym, że paczka spotyka się **regularnie** (co tydzień), ma własne rytuały (niedzielny obiad, lokalne festyny, rundka po konkretnych barach) i często jest dziedziczona: dzieci członków paczki znają się i tworzą własną, wzorując się na paczce rodziców.

@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = الممر ديال الجبل (bide + zidor، طريق ضيقة). فين كيدوز الـmendizale الحقيقي.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: الواد كيدوز من الوطا ديال الجبال = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = الوطا بين الجبال؛ مع -tik: haranetik. التلميحة كتعطيك الكلمة؛ نتا حط الجذر.'
+  prompt: "الواد كيدوز من الوطا ديال الجبال = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = الوطا بين الجبال؛ مع -tik: haran**e**tik (من بعد حرف ساكن، الأسماء العادية كتدخل -e- ديال الربط؛ قارن مع mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: هبطنا من القمة = gailurretik ___ gara.

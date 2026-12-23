@@ -36,47 +36,31 @@ exercises:
   explanation: 'Bei Verneinung + unbestimmtem Objekt verwendet man den Partitiv *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Wie viel ist alles?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* bedeutet „alles“.'
+  prompt: "\"Wie viel ist alles?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* bedeutet „alles“."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Um zu fragen, ob sie ein Produkt haben: "Haben Sie Milch?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Existenzfrage mit unbestimmtem Objekt = Partitiv **-rik** (esne**rik**).
+  prompt: "Um zu fragen, ob sie ein Produkt haben: \"Haben Sie Milch?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Existenzfrage mit unbestimmtem Objekt = Partitiv **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: Einkaufsliste
-  - eu: Zer behar dugu?
-    es: Was brauchen wir?
-  - eu: Ez dago ogirik
-    es: Es gibt kein Brot
-  - eu: Esnerik ba(d)aukazue?
-    es: Habt ihr Milch?
-  - eu: Bai, badago
-    es: Ja, es gibt
-  - eu: Ez, ez dago
-    es: Nein, gibt es nicht
-  - eu: Erosketak egitera noa
-    es: Ich gehe einkaufen
-  - eu: barazkiak
-    es: Gemüse
-  - eu: frutak
-    es: Obst
-  - eu: haragia
-    es: Fleisch
-  - eu: arraina
-    es: Fisch
-  - eu: esnea
-    es: Milch
-  - eu: ogia
-    es: Brot
-  - eu: arrautzak
-    es: Eier
+    - { eu: "erosketa-zerrenda", es: "Einkaufsliste" }
+    - { eu: "Zer behar dugu?", es: "Was brauchen wir?" }
+    - { eu: "Ez dago ogirik", es: "Es gibt kein Brot" }
+    - { eu: "Esnerik badaukazue?", es: "Habt ihr Milch?" }
+    - { eu: "Bai, badago", es: "Ja, es gibt" }
+    - { eu: "Ez, ez dago", es: "Nein, gibt es nicht" }
+    - { eu: "Erosketak egitera noa", es: "Ich gehe einkaufen" }
+    - { eu: "barazkiak", es: "Gemüse" }
+    - { eu: "frutak", es: "Obst" }
+    - { eu: "haragia", es: "Fleisch" }
+    - { eu: "arraina", es: "Fisch" }
+    - { eu: "esnea", es: "Milch" }
+    - { eu: "ogia", es: "Brot" }
+    - { eu: "arrautzak", es: "Eier" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Um zu fragen, ob ein Geschäft ein Produkt hat, verwende den **Partitiv `-rik`**
 
 - *Ogi**rik** baduzu?* — Hast du Brot?
 - *Sagar**rik** ba al duzue?* — Habt ihr Äpfel?
-- *Esne**rik** behar dugu.* — Wir brauchen Milch.
+- *Esne**rik** behar al dugu?* — Brauchen wir Milch?
 
 Und um zu sagen, dass es etwas NICHT gibt:
 
 - *Ez dago ogi**rik**.* — Es gibt kein Brot.
 - *Ez daukat sagar**rik**.* — Ich habe keine Äpfel.
 
-> Der Partitiv `-rik` wird immer bei unbestimmten Mengen und in Verneinungen verwendet. Die Form des Produkts steht ohne Artikel (*ogi**rik***, nicht *ogiarik*).
+> Der Partitiv `-rik` wird bei unbestimmten Dingen in Fragen und in Verneinungen verwendet; bei der Aussage kehrt man zum Artikel zurück (*Esnea behar dugu* — „wir brauchen Milch“). Die Form des Produkts steht ohne Artikel (*ogi**rik***, nicht *ogiarik*).
 
 ## Den Einkauf auf Geschäfte aufteilen
 

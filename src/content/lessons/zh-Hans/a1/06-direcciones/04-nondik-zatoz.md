@@ -128,9 +128,9 @@ exercises:
 |---|---|---|
 | -a (有定冠词, *eskola*) | + tik | eskola → **eskolatik** |
 | 非-a的元音结尾 (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| 辅音 (*Madril*, *lan*) | + (e)tik 或 + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| 辅音 (*Madril*, *lan*) | + etik；地名还可以 + tik（-n 或 -l 后为 + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；lan → **lanetik** |
 
-> 注意：辅音结尾的词有两种变体（*Madriletik* / *Madrildik*），两种都被接受。带 `-etik` 的形式更标准，书写时更稳妥。
+> 注意：以辅音结尾的地名有两种变体（*Madriletik* / *Madrildik*），两种都正确；规范并不偏向哪一种。普通名词只接受 `-etik`（*lanetik*），所以这种形式永远不会错。
 
 ## 例子
 
@@ -146,7 +146,7 @@ exercises:
 在一个句子里同时使用这两个格是很常见的：**“从哪里到哪里”**。
 
 - **Hegazkina Bilbotik Madrilera doa.** — 飞机从毕尔巴鄂飞往马德里。
-- **Autobusa Iruñetik Tutera doa.** — 巴士从潘普洛纳开往图德拉。
+- **Autobusa Iruñetik Tuterara doa.** — 巴士从潘普洛纳开往图德拉。
 - **Idoia bankutik supermerkatura doa.** — Idoia 从银行去超市。
 
 一般性的问题是 **Nondik nora?**：“从哪里到哪里？”。
@@ -185,4 +185,4 @@ exercises:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — 我也去超市！我们一起走吧。
 
-> **要避免的常见错误：**混淆 *Bilbon*（在毕尔巴鄂）、*Bilbora*（去毕尔巴鄂）和 *Bilbotik*（从毕尔巴鄂）。另外，在 NONDIK 中，不要忘记元音后加 `-tik`，辅音后插入 `-e-` 或使用 `-dik`。用同一个词练习这三个后缀：*etxean / etxera / etxetik*；*Bilbon / Bilbora / Bilbotik*。当你能脱口而出时，就掌握了。
+> **要避免的常见错误：**混淆 *Bilbon*（在毕尔巴鄂）、*Bilbora*（去毕尔巴鄂）和 *Bilbotik*（从毕尔巴鄂）。另外，在 NONDIK 中，不要忘记元音后加 `-tik`，辅音后插入 `-e-`（以 -n 或 -l 结尾的地名也可用 `-dik`：*Madrildik*）。用同一个词练习这三个后缀：*etxean / etxera / etxetik*；*Bilbon / Bilbora / Bilbotik*。当你能脱口而出时，就掌握了。

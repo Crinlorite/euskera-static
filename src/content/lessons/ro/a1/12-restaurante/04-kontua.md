@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — a încasa; *al* — particulă interogativă; *didazu* — „(tu) mie”. Formă politicoasă.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Pot plăti cu cardul?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — a plăti. *Ordain dezaket?* — „pot plăti?”.'
+  prompt: "\"Pot plăti cu cardul?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — a plăti. *Ordain dezaket?* — „pot plăti?”. Merge și *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Nu am rest" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — „am” (de la *eduki*). Cu negație + obiect nedefinit → *kanbio**rik***.'
+  prompt: "\"Nu am rest\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — „am” (de la *eduki*); merge și *dut*. Cu negație + obiect nedefinit → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

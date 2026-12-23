@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Как сказать «Работает в больнице»?
+  prompt: "Как сказать «Работает в больнице»?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: «Ospitalean» = в больнице (местный падеж -ean), «lan egiten du» = работает (3-е лицо).
+  explanation: "«Ospitalean» = в больнице (ospitale + местный падеж -an), «lan egiten du» = работает (3-е лицо)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Живёт в Памплоне = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: «Bizi da» = живёт. Для 1-го лица было бы «bizi naiz».
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: «Bera euskaltegian lan egiten du» — какая профессия подходит лучше всего?
+  prompt: "«Berak euskaltegian lan egiten du» — какая профессия подходит лучше всего?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Если человек работает в euskaltegi, то, скорее всего, он/она преподаватель (irakaslea).
+  explanation: "Если человек работает в euskaltegi, то, скорее всего, он/она преподаватель (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Ему/ей 40 лет = Berrogei urte ___.
@@ -110,7 +110,7 @@ exercises:
 
 | Место | Фраза |
 |---|---|
-| ospitala (больница) | *ospitale**an** lan egiten du* |
+| ospitalea (больница) | *ospitale**an** lan egiten du* |
 | eskola (школа) | *eskola**n** lan egiten du* |
 | taberna (бар) | *taberna**n** lan egiten du* |
 | bulegoa (офис) | *bulego**an** lan egiten du* |

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Cómo demandas una mesa pa dos?
+  prompt: "Cómo demandas una mesa pa dos?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "una mesa pa dos personas". *-entzat* ye o destinatario plural.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"una mesa pa dos personas\". *-entzat* ye \"pa\"; con un numero debant o nombre va sin articlo (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" significa…'

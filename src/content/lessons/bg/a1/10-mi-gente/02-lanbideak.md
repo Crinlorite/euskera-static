@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" е механикът, обикновено работи в сервиз с коли.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Аз съм студент = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = ученик/студент. Помни: на баски "аз съм X" се казва "Ni X-a naiz", със съществителното + член "-a".'
+  prompt: "Аз съм студент = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = ученик/студент. Помни: на баски \"аз съм X\" се казва \"Ni X-a naiz\", със съществителното + член \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ exercises:
 
 - **`-ari` / `-lari`** → "който се занимава с…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "който прави…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "пазач на…": *erizain* (който се грижи за болните = медицинска сестра), *atezaina* (портиер).
+- **`-zain`** → "пазач на…": *erizain* (който се грижи за болните = медицинска сестра), *atezaina* (портиер).
 - **`-tzaile`** → продуктивна форма: *saltzailea* (продавач), *suhiltzailea* (пожарникар).
 
 Ако разпознаваш тези наставки, можеш да **отгатваш** нови професии без речник.

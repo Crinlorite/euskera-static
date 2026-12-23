@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: كيف تطلب طاولة لشخصين؟
+  prompt: "كيف تطلب طاولة لشخصين؟"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "طاولة لشخصين". اللاحقة *-entzat* تشير إلى المستفيد بصيغة الجمع.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"طاولة لشخصين\". اللاحقة *-entzat* تعني \"لـِ\"؛ ومع عدد قبل الاسم يأتي الاسم بلا أداة (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" تعني...'

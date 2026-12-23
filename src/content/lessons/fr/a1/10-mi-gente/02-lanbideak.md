@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" est le mécanicien, il travaille généralement dans des garages avec des voitures.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Je suis étudiant/e = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = étudiant/e. Rappelle-toi : en basque, « je suis X » se dit « Ni X-a naiz », avec le nom + l''article « -a ».'
+  prompt: "Je suis étudiant/e = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = étudiant/e. Rappelle-toi : en basque, « je suis X » se dit « Ni X-a naiz », avec le nom + l'article « -a »."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Si tu regardes bien, de nombreux métiers ont des suffixes typiques :
 
 - **`-ari` / `-lari`** → « celui/celle qui se consacre à… » : *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → « celui/celle qui fait… » : *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → « gardien/ne de… » : *erizain* (soignant/e de malades = infirmier/ère), *atezaina* (gardien/ne d'immeuble).
+- **`-zain`** → « gardien/ne de… » : *erizain* (soignant/e de malades = infirmier/ère), *atezaina* (gardien/ne d'immeuble).
 - **`-tzaile`** → forme productive : *saltzailea* (vendeur/euse), *suhiltzailea* (pompier/ère).
 
 Savoir identifier ces suffixes t'aide à **deviner** de nouveaux métiers sans dictionnaire.

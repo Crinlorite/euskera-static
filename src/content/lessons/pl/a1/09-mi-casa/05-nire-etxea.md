@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = ile, "gela" = pokój, "ditu" = ma (kilka przedmiotów).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Mój dom jest jasny = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = jasny/a (od "argi" = światło + przyrostek -tsu oznaczający obfitość).'
+  prompt: "Mój dom jest jasny = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = jasny/a (od \"argi\" = światło + przyrostek -tsu oznaczający obfitość). Pasuje też \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" oznacza...'
@@ -135,7 +134,7 @@ Oto prosty tekst opisujący dom. Przeczytaj go na głos i zwróć uwagę na sche
 
 Zbuduj własny akapit, odpowiadając w tej kolejności:
 
-1. **Non bizi zara?** (Gdzie mieszkasz?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Gdzie mieszkasz?) → *X-(e)n bizi naiz* przy nazwach miejsc (*Bilbon*, *Gasteizen*) albo *X-(e)an bizi naiz* przy rzeczownikach pospolitych (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Jaki jest dom?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Ile ma pokoi?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Co się w nim znajduje?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

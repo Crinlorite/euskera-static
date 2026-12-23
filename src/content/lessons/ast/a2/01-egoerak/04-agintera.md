@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Pa dicir "ven" (a una persona, informal) n'eusquera, ¿qué forma uses?
+  prompt: "Pa dicir \"ven\" a una persona (zu) n'eusquera, ¿qué forma uses?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* ye la forma sintética del imperativu de *etorri* (venir) pa *zu*. Ye la forma natural n''órdenes y pidimientos.'
+  explanation: "*Zatoz* ye la forma sintética del imperativu de *etorri* (venir) pa *zu*. Ye la forma natural n'órdenes y pidimientos."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" quier dicir…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'L''imperativu afirmativu más usáu fórmase cenciellamente col participiu: *hartu* (toma), *eseri* (siéntate). El "por favor" ye *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Pásame l'agua, por favor = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "dame" (forma del imperativu NOR-NORI-NORK con *eman*, dirixíu a *zu* y a *niri*).'
+  prompt: "Dame l'agua, por favor = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"dame\" (forma del imperativu NOR-NORI-NORK con *eman*, dirixíu a *zu* y a *niri*). Tamién val el participiu solu: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Dellos verbos muy frecuentes tienen formes sintétiques específiques pal impera
 |---|---|---|
 | *etorri* (venir) | **Zatoz** | **Zatozte** |
 | *joan* (dir) | **Zoaz** | **Zoazte** |
-| *ekarri* (trayer) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (trayer) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (llevar) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (tar) | **Egon** / **Lasai** (¡tranqui!) | **Egon** |
+| *egon* (tar) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ L'imperativu ye la forma estándar en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nota cultural:** n'eusquera'l tonu **mandón** del imperativu atenúase cola entonación y el contestu, non tantes vegaes con perífrasis ("podríes..."). Acompañar la orde con *mesedez* o con una sorrisa suel ser abondo. Si quies daqué más cortés, di *eman ahal didazu...?* (¿puédesme dar...?).
+> **Nota cultural:** n'eusquera'l tonu **mandón** del imperativu atenúase cola entonación y el contestu, non tantes vegaes con perífrasis ("podríes..."). Acompañar la orde con *mesedez* o con una sorrisa suel ser abondo. Si quies daqué más cortés, pregunta en futuru: *emango didazu...?* / *emango al didazu...?* (¿dásme...?, ¿daráme...?).

@@ -48,10 +48,9 @@ exercises:
   explanation: 'Czas teraźniejszy + -nean: egiten du → egiten du**enean** (kiedy pada). Wczorajsze -n + dzisiejsze -ean: elementy pasują do siebie.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Po kolacji wychodzimy na spacer = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Imiesłów + *ondoren* = po…: afaldu ondoren. (Można też użyć *afaldu eta gero*.)'
+  prompt: "Po kolacji wychodzimy na spacer = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Imiesłów + *ondoren* = po…: afaldu ondoren. (Można też użyć *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Tworzy się go na bazie **-n**, którego nauczyłeś/nauczyłaś się wczoraj pr
 
 ## Bonus: BITARTEAN (podczas gdy)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Podczas gdy dziecko śpi, dziadkowie piją kawę.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Podczas gdy dziecko śpi, dziadkowie piją kawę.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Podczas gdy ty się przygotowujesz, ja wyciągam samochód.
 

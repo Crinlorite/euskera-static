@@ -130,7 +130,7 @@ Figyeld meg a két alakot: **lan egin dut** (*dut*, mert a "dolgozni" baszkul t�
 
 ## Mini-beszélgetés
 
-> *— Kaixo Maialen! Zer moduz?*
+> *— Kaixo, Maialen! Zer moduz?*
 >
 > *— Ondo. Eta zu? **Zer egin duzu gaur?***
 >

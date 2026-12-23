@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: da solo/a
-  - eu: lagunarekin
-    es: con un amico/un'amica
-  - eu: gurasoekin
-    es: con i genitori
-  - eu: bikotekidearekin
-    es: con il/la partner
-  - eu: anaiarekin
-    es: con un fratello
-  - eu: pisukideekin
-    es: con i coinquilini
+    - { eu: "bakarrik", es: "da solo/a" }
+    - { eu: "lagunarekin", es: "con l'amico/l'amica" }
+    - { eu: "gurasoekin", es: "con i genitori" }
+    - { eu: "bikotekidearekin", es: "con il/la partner" }
+    - { eu: "anaiarekin", es: "con il fratello" }
+    - { eu: "pisukideekin", es: "con i coinquilini" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: Il suffisso -rekin (sociativo) significa…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: Con chi vivi?
-  - eu: bakarrik bizi naiz
-    es: vivo da solo/a
-  - eu: gurasoekin bizi naiz
-    es: vivo con i miei genitori
-  - eu: lagunarekin bizi naiz
-    es: vivo con un amico/un'amica
-  - eu: lagunekin bizi naiz
-    es: vivo con i miei amici
-  - eu: bikotekidearekin
-    es: con il mio/la mia partner
-  - eu: senarrarekin
-    es: con mio marito
-  - eu: emaztearekin
-    es: con mia moglie
-  - eu: anaiarekin / arrebarekin
-    es: con mio fratello / mia sorella
-  - eu: pisukidea
-    es: coinquilino/a
-  - eu: txakurrarekin
-    es: con il cane
-  - eu: katuarekin
-    es: con il gatto
-  - eu: alokairuan bizi naiz
-    es: vivo in affitto
-  - eu: nire pisua da
-    es: è il mio appartamento (di proprietà)
+    - { eu: "Norekin bizi zara?", es: "Con chi vivi?" }
+    - { eu: "bakarrik bizi naiz", es: "vivo da solo/a" }
+    - { eu: "gurasoekin bizi naiz", es: "vivo con i miei genitori" }
+    - { eu: "lagunarekin bizi naiz", es: "vivo con il mio amico/la mia amica" }
+    - { eu: "lagunekin bizi naiz", es: "vivo con i miei amici" }
+    - { eu: "bikotekidearekin", es: "con il mio/la mia partner" }
+    - { eu: "senarrarekin", es: "con mio marito" }
+    - { eu: "emaztearekin", es: "con mia moglie" }
+    - { eu: "anaiarekin / arrebarekin", es: "con mio fratello / mia sorella" }
+    - { eu: "pisukidea", es: "coinquilino/a" }
+    - { eu: "txakurrarekin", es: "con il cane" }
+    - { eu: "katuarekin", es: "con il gatto" }
+    - { eu: "alokairuan bizi naiz", es: "vivo in affitto" }
+    - { eu: "nire pisua da", es: "è il mio appartamento (di proprietà)" }
 ---
 
 Una delle domande basilari per conoscere qualcuno è **Norekin bizi zara?** — "Con chi vivi?". La risposta usa il suffisso **`-(r)ekin`**, chiamato **sociativo**, che è il "con" di compagnia in euskera.
@@ -99,7 +79,7 @@ Si aggiunge al sostantivo, già con il suo articolo:
 | txakurra (il cane) | **txakurrarekin** | con il cane |
 | bikotekidea (il/la partner) | **bikotekidearekin** | con il/la partner |
 
-> Con i nomi propri e con *bat* si aggiunge **-(e)kin** direttamente, senza articolo: *Miren + ekin → Mirenekin* (con Miren), *lagun batekin* (con un amico).
+> Con i nomi propri e con *bat* si aggiunge **-(r)ekin** direttamente, senza articolo (*-ekin* dopo consonante, *-rekin* dopo vocale): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amico).
 
 ## Plurale
 
@@ -137,7 +117,7 @@ Se vivi senza compagnia, non serve usare `-rekin`:
 
 ## Conversazione tipo
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

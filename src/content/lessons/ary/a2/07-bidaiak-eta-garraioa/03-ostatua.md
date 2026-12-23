@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = الاستقبال (من *hartu*، استقبل). الباقيين: البيسين، الكوزينة والسانسور.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: درت حجز لجوج ليالي = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = دير حجز. *Bi gauetarako* = لجوج ليالي (حالة الغاية -rako).'
+  prompt: "درت حجز لجوج ليالي = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = دير حجز. *Bi gautarako* = لجوج ليالي (حالة الغاية: مع *bi*، *gau* كيجي نكرة، *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: فوقاش خاص تخوي البيت؟ = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ exercises:
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — السلام، بغيت ندير حجز للويكاند الجاي.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — بيت ديال جوج، لجوج ليالي، عافاك.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — بيت ديال جوج، لجوج ليالي، عافاك.
 >
-> ***Gosaria barne** dago?* — واش الفطور داخل؟
+> ***Gosaria barne** da?* — واش الفطور داخل؟
 >
 > ***Zenbat da gaua**?* — بشحال الليلة؟
 
@@ -116,7 +115,7 @@ exercises:
 
 ## فالاستقبال
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

@@ -49,10 +49,9 @@ exercises:
   explanation: 'A previsión usa *egin* en futuro: euria/elurra **egingo du**. Fíxate: o tempo "fai" chuvia en éuscaro.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Fai moito frío = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Os fenómenos con *egin* en presente habitual: hotz/bero handia **egiten du** (fai moito frío/calor).'
+  prompt: "Fai moito frío = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Os fenómenos con *egin* en presente habitual: hotz/bero handia **egiten du** (fai moito frío/calor). Para \"agora mesmo\" tamén vale *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Outras pezas co seu propio verbo:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

@@ -12,7 +12,7 @@ exercises:
   - id: ex-a2-eg3-mc1
     type: multiple-choice
     prompt: '¿Qué significa "Birziklatu behar dugu"?'
-    options: ['Hay que reciclar', 'Hay que cocinar', 'Hay que correr', 'Hay que descansar']
+    options: ['Tenemos que reciclar', 'Tenemos que cocinar', 'Tenemos que correr', 'Tenemos que descansar']
     answer: 0
     explanation: '*Birziklatu* = reciclar. *Behar dugu* = tenemos que.'
   - id: ex-a2-eg3-mc2

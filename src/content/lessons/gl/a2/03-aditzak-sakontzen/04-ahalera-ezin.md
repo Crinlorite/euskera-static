@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* é a forma de *zaitez* na ahalera = "podes (intransitivo)". *Etor zaitezke* = podes vir?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" é…'
+  prompt: "\"Ezin naiz joan\" é…"
   options:
-  - Non vou
-  - Non podo ir
-  - Non irei
-  - Non fun
+    - "Non vou"
+    - "Non podo ir"
+    - "Non irei"
+    - "Non fun"
   answer: 1
-  explanation: '*Ezin* + verbo + auxiliar = non poder. *Ezin dut joan* = non podo ir.'
+  explanation: "*Ezin* + auxiliar + verbo = non poder. O auxiliar é o do verbo: *joan* vai con *naiz* → *Ezin naiz joan* = non podo ir."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: Podo facer isto = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = "eu pódoo (NOR-NORK ahalera)".'
+  prompt: "Podo facer isto = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = \"eu pódoo (NOR-NORK ahalera)\". Tamén vale *ahal dut*: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: pódoo [NOR-NORK]
-  - eu: dezakezu
-    es: pódelo
-  - eu: dezake
-    es: pódeo
-  - eu: dezakegu
-    es: podémolo
-  - eu: dezakete
-    es: pódeno
-  - eu: naiteke
-    es: podo (NOR; ir, vir, estar)
-  - eu: zaitezke
-    es: podes (NOR)
-  - eu: daiteke
-    es: pode (NOR)
-  - eu: gaitezke
-    es: podemos (NOR)
-  - eu: daitezke
-    es: poden (NOR)
-  - eu: ezin dut
-    es: non podo (NOR-NORK)
-  - eu: ezin naiz
-    es: non podo (NOR)
-  - eu: ahal duzu?
-    es: podes? (variante coloquial)
+    - { eu: "dezaket", es: "pódoo [NOR-NORK]" }
+    - { eu: "dezakezu", es: "pódelo" }
+    - { eu: "dezake", es: "pódeo" }
+    - { eu: "dezakegu", es: "podémolo" }
+    - { eu: "dezakete", es: "pódeno" }
+    - { eu: "naiteke", es: "podo (NOR; ir, vir, estar)" }
+    - { eu: "zaitezke", es: "podes (NOR)" }
+    - { eu: "daiteke", es: "pode (NOR)" }
+    - { eu: "gaitezke", es: "podemos (NOR)" }
+    - { eu: "daitezke", es: "poden (NOR)" }
+    - { eu: "ezin dut", es: "non podo (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "non podo vir (NOR)" }
+    - { eu: "ahal duzu?", es: "podes? (variante coloquial)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: Podes vir?
-  - eu: Egin dezakezu
-    es: Podes facelo
-  - eu: Ezin dut etorri
-    es: Non podo vir
-  - eu: Ezin nintzen joan
-    es: Non podía ir
-  - eu: Ahal duzu lagundu?
-    es: Podes axudar?
-  - eu: Ezin daiteke jakin
-    es: Non se pode saber
+    - { eu: "Etor zaitezke", es: "Podes vir?" }
+    - { eu: "Egin dezakezu", es: "Podes facelo" }
+    - { eu: "Ezin naiz etorri", es: "Non podo vir" }
+    - { eu: "Ezin nintzen joan", es: "Non podía ir" }
+    - { eu: "Lagundu ahal duzu?", es: "Podes axudar?" }
+    - { eu: "Ezin daiteke jakin", es: "Non se pode saber" }
 ---
 
 Para dicir "podo / pode / podemos" en éuscaro tes dúas opcións, unha **formal** (ahalera con auxiliar especial) e unha **coloquial** (*ahal* con auxiliar normal). En A2 convénche recoñecer as dúas.
@@ -97,14 +77,14 @@ A máis sinxela e a que máis oirás:
 |---|---|
 | Podes vir? | *Etorri **ahal zara**?* |
 | Podo entrar? | *Sartu **ahal naiz**?* |
-| Podes axudarme? | *Lagundu **ahal didazu**?* |
+| Podes velo? | *Ikusi **ahal duzu**?* |
 | Podemos falar contigo? | *Hitz egin **ahal dugu** zurekin?* |
 
-> En rexistro escrito ou máis formal aparece **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. Na fala viva *ahal* + auxiliar funciona.
+> *Ahal* non cambia de forma: para o perfecto e o futuro engádeselle **izan / izango**: *jakin ahal izan dut* (puiden saber), *etorri ahal izango da* (poderá vir). Veralo máis abaixo.
 
 ## Opción 2: a ahalera "verdadeira" — *dezaket / naiteke*
 
-É a forma sintética do modo potencial. Ten dúas series, segundo o verbo sexa transitivo ou intransitivo.
+É o modo potencial propiamente dito, cun auxiliar especial. Ten dúas series, segundo o verbo sexa transitivo ou intransitivo.
 
 ### Verbos transitivos (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ A máis sinxela e a que máis oirás:
 >
 > *Hori egia izan daiteke.* — Iso pode ser certo.
 
-## A fórmula sintética
+## A fórmula con auxiliar de potencial
 
 | Tipo | Estrutura | Exemplo |
 |---|---|---|
 | Transitivo | participio (sen terminación final típica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (podes ler o libro) |
-| Intransitivo | participio + *naiteke* etc. | *Etor **zaitezke**?* (podes vir?) |
+| Intransitivo | participio (sen terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (podes vir?) |
 
-> **Detalle ortográfico:** na ahalera, o participio aparece "recortado" nalgúns verbos: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. A terminación -i final cae. É unha marca formal típica.
+> **A raíz do verbo:** na ahalera, o participio aparece "recortado" (é a raíz ou *aditzoina*): cae a terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tamén *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); os rematados en *-n* non cambian (*jan → jan*, *egin → egin*). É unha marca formal típica.
 
 ## *Ezin* — non poder
 
 A negación da ahalera ten a súa propia palabra: **ezin**.
 
-> **ezin + partizipioa + auxiliar**
+> **ezin + auxiliar + verbo**
 
 | Galego | Éuscaro |
 |---|---|
-| Non podo vir | *Ezin **dut etorri*** (NOR-NORK) ou *Ezin **naiz etorri*** (NOR) |
+| Non podo vir | *Ezin **naiz etorri*** |
 | Non podo ir | *Ezin naiz joan* |
 | Non podes facer iso | *Ezin duzu hori egin* |
 | Non podía durmir | *Ezin nuen lo egin* |
 | Non se pode saber | *Ezin da jakin* |
 | Non podemos esperar | *Ezin dugu itxaron* |
 
-> *Ezin* segue o suxeito e vai seguido do participio + auxiliar. É moi produtivo.
+> *Ezin* vai diante do auxiliar (como *ez*), e o verbo queda detrás: *ezin naiz joan*. O auxiliar é o do verbo principal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. É moi produtivo.
 
 ## En pasado: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ A negación da ahalera ten a súa propia palabra: **ezin**.
 ## Modal vs auxiliar: tres formas de "podes facelo"
 
 1. **Coloquial:** *Egin ahal duzu.* — A máis natural na fala.
-2. **Sintética:** *Egin dezakezu.* — Máis formal ou escrita.
+2. **Con auxiliar de potencial:** *Egin dezakezu.* — Máis formal ou escrita.
 3. **Negativa con ezin:** *Ezin duzu egin.* — Para "non podes facelo".
 
 As tres conviven. En A2 produce as dúas primeiras e recoñece todas.
@@ -192,7 +172,7 @@ As tres conviven. En A2 produce as dúas primeiras e recoñece todas.
 
 ## Exemplos cotiáns
 
-- *Lagundu ahal didazu, mesedez?* — Podes axudarme?
+- *Lagunduko didazu, mesedez?* — Axúdasme, por favor? (para pedir un favor úsase o futuro, non *ahal*)
 - *Bihar ezin naiz etorri.* — Mañá non podo vir.
 - *Hau uler dezaket.* — Isto pódoo entender.
 - *Ezin duzu hori egin.* — Non podes facer iso.
@@ -207,4 +187,4 @@ As tres conviven. En A2 produce as dúas primeiras e recoñece todas.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagóxica:** en A2 o máis útil é manexar ben *ezin dut/naiz* para "non podo" e *ahal duzu?* para preguntar. As formas sintéticas (*dezaket, naiteke*) iralas integrando coa lectura. A unidade B1 afonda nelas.
+> **Nota pedagóxica:** en A2 o máis útil é manexar ben *ezin dut* / *ezin naiz etorri* para "non podo" e *ahal duzu?* para preguntar. As formas de ahalera (*dezaket, naiteke*) iralas integrando coa lectura. A unidade B1 afonda nelas.

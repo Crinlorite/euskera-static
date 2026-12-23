@@ -101,7 +101,7 @@ L'A2 ti apre le porte per parlare di come ti senti fisicamente: quando stai male
 
 ## Come dire "sto male"
 
-In basco ci sono due forme comuni:
+In basco ci sono diverse forme comuni:
 
 - **Gaixorik nago.** — Sono malato/a. (stato puntuale, con *egon*)
 - **Ez nago ondo.** — Non sto bene.
@@ -149,7 +149,7 @@ Un'altra forma molto comune, soprattutto quando qualcosa ti fa male "proprio ade
 | Cosa ti succede? / Che cos'hai? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Da quando? | *Noiztik?* |
 | Ti fa male? | *Min ematen dizu?* |
-| Prendi una pastiglia ogni otto ore | *Hartu pilula bat zortzi orduro* |
+| Prendi una pastiglia ogni otto ore | *Hartu pilula bat zortzi orduan behin* |
 | Riposati | *Hartu atseden* |
 | Torna tra una settimana | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Un'altra forma molto comune, soprattutto quando qualcosa ti fa male "proprio ade
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Nota culturale:** in Euskal Herria *"botikaria"* (farmacista) è ancora, in molti piccoli paesi, il primo consulto per problemi lievi: raffreddori, punture, vertigini. La farmacia funge da filtro prima di andare dal medico di base.

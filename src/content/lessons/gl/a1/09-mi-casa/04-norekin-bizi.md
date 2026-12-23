@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: solo/a
-  - eu: lagunarekin
-    es: cun/cunha amigo/a
-  - eu: gurasoekin
-    es: cos pais
-  - eu: bikotekidearekin
-    es: coa parella
-  - eu: anaiarekin
-    es: cun irmán
-  - eu: pisukideekin
-    es: con compañeiros de piso
+    - { eu: "bakarrik", es: "solo/a" }
+    - { eu: "lagunarekin", es: "co/coa amigo/a" }
+    - { eu: "gurasoekin", es: "cos pais" }
+    - { eu: "bikotekidearekin", es: "coa parella" }
+    - { eu: "anaiarekin", es: "co irmán" }
+    - { eu: "pisukideekin", es: "con compañeiros de piso" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: O sufixo -rekin (sociativo) significa…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: Con quen vives?
-  - eu: bakarrik bizi naiz
-    es: vivo só/soa
-  - eu: gurasoekin bizi naiz
-    es: vivo cos meus pais
-  - eu: lagunarekin bizi naiz
-    es: vivo cun/cunha amigo/a
-  - eu: lagunekin bizi naiz
-    es: vivo cos meus amigos
-  - eu: bikotekidearekin
-    es: coa miña parella
-  - eu: senarrarekin
-    es: co meu marido
-  - eu: emaztearekin
-    es: coa miña muller
-  - eu: anaiarekin / arrebarekin
-    es: co meu irmán / coa miña irmá
-  - eu: pisukidea
-    es: compañeiro/a de piso
-  - eu: txakurrarekin
-    es: co can
-  - eu: katuarekin
-    es: co gato
-  - eu: alokairuan bizi naiz
-    es: vivo de alugueiro
-  - eu: nire pisua da
-    es: é o meu piso (en propiedade)
+    - { eu: "Norekin bizi zara?", es: "Con quen vives?" }
+    - { eu: "bakarrik bizi naiz", es: "vivo só/soa" }
+    - { eu: "gurasoekin bizi naiz", es: "vivo cos meus pais" }
+    - { eu: "lagunarekin bizi naiz", es: "vivo co meu amigo/a" }
+    - { eu: "lagunekin bizi naiz", es: "vivo cos meus amigos" }
+    - { eu: "bikotekidearekin", es: "coa miña parella" }
+    - { eu: "senarrarekin", es: "co meu marido" }
+    - { eu: "emaztearekin", es: "coa miña muller" }
+    - { eu: "anaiarekin / arrebarekin", es: "co meu irmán / coa miña irmá" }
+    - { eu: "pisukidea", es: "compañeiro/a de piso" }
+    - { eu: "txakurrarekin", es: "co can" }
+    - { eu: "katuarekin", es: "co gato" }
+    - { eu: "alokairuan bizi naiz", es: "vivo de alugueiro" }
+    - { eu: "nire pisua da", es: "é o meu piso (en propiedade)" }
 ---
 
 Unha das preguntas básicas para coñecer a alguén é **Norekin bizi zara?** — "Con quen vives?". A resposta usa o sufixo **`-(r)ekin`**, chamado **sociativo**, que é o "con" de compañía en éuscaro.
@@ -99,7 +79,7 @@ Engádese ao substantivo, xa co seu artigo:
 | txakurra (o can) | **txakurrarekin** | co can |
 | bikotekidea (a parella) | **bikotekidearekin** | coa parella |
 
-> Con nomes propios e con *bat* engádese **-(e)kin** directamente, sen artigo: *Miren + ekin → Mirenekin* (con Miren), *lagun batekin* (cun amigo).
+> Con nomes propios e con *bat* engádese **-(r)ekin** directamente, sen artigo (*-ekin* tras consoante, *-rekin* tras vogal): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (cun amigo).
 
 ## Plural
 
@@ -137,7 +117,7 @@ Se vives sen compañía, non fai falta usar `-rekin`:
 
 ## Conversa tipo
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

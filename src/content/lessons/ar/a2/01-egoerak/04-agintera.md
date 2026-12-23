@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: لقول "تعال" (لشخص واحد، بشكل غير رسمي) في لغة الباسك، أي صيغة تستخدم؟
+  prompt: "لقول \"تعال\" لشخص (zu) في لغة الباسك، أي صيغة تستخدم؟"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* هي الصيغة التركيبية لصيغة الأمر من الفعل *etorri* (يأتي) للضمير *zu*. وهي الصيغة الطبيعية في الأوامر والطلبات.'
+  explanation: "*Zatoz* هي الصيغة التركيبية لصيغة الأمر من الفعل *etorri* (يأتي) للضمير *zu*. وهي الصيغة الطبيعية في الأوامر والطلبات."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" تعني...'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'صيغة الأمر المثبت الأكثر استخدامًا تتكون ببساطة من اسم المفعول: *hartu* (خذ)، *eseri* (اجلس). و "من فضلك" هي *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: ناولني الماء، من فضلك = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "أعطني" (صيغة الأمر NOR-NORI-NORK مع الفعل *eman*، موجهة إلى *zu* و *niri*).'
+  prompt: "أعطني الماء، من فضلك = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"أعطني\" (صيغة الأمر NOR-NORI-NORK مع الفعل *eman*، موجهة إلى *zu* و *niri*). وتصلح أيضًا اسم المفعول وحده: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ exercises:
 |---|---|---|
 | *etorri* (يأتي) | **Zatoz** | **Zatozte** |
 | *joan* (يذهب) | **Zoaz** | **Zoazte** |
-| *ekarri* (يحضر) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (يحضر) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (يأخذ) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (يكون/يبقى) | **Egon** / **Lasai** (اهدأ!) | **Egon** |
+| *egon* (يكون/يبقى) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **ملاحظة ثقافية:** في لغة الباسك، يتم تخفيف النبرة **الآمرة** لصيغة الأمر من خلال التنغيم والسياق، وليس غالبًا باستخدام صيغ التفافية ("هل يمكنك..."). عادة ما يكون إرفاق الأمر بكلمة *mesedez* أو بابتسامة كافيًا. إذا أردت شيئًا أكثر تهذيبًا، قل *eman ahal didazu...?* (هل يمكنك أن تعطيني...؟).
+> **ملاحظة ثقافية:** في لغة الباسك، يتم تخفيف النبرة **الآمرة** لصيغة الأمر من خلال التنغيم والسياق، وليس غالبًا باستخدام صيغ التفافية ("هل يمكنك..."). عادة ما يكون إرفاق الأمر بكلمة *mesedez* أو بابتسامة كافيًا. إذا أردت شيئًا أكثر تهذيبًا، اسأل بصيغة المستقبل: *emango didazu...?* / *emango al didazu...?* (هل تعطيني...؟، هل ستعطيني...؟).

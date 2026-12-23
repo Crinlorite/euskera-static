@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" significa...'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" significa..."
   options:
-  - Nel 1990 vivevo a Vitoria
-  - Sono nato/a nel 1990 a Vitoria
-  - Mi sono trasferito/a a Vitoria nel 1990
-  - Ho lavorato a Vitoria fino al 1990
+    - "Nel 1990 vivevo a Vitoria"
+    - "Sono nato/a nel 1990 a Vitoria"
+    - "Mi sono trasferito/a a Vitoria nel 1990"
+    - "Ho lavorato a Vitoria fino al 1990"
   answer: 1
-  explanation: '*Jaio* = nascere: jaio nintzen = sono nato/a. Con l''anno all''inessivo: 1990**ean** (nel 1990).'
+  explanation: "*Jaio* = nascere: jaio nintzen = sono nato/a. Con l'anno all'inessivo: 1990**ean** (nel 1990; *hamar* finisce in consonante: confronta con 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Qual è l'ORDINE naturale di una biografia?
@@ -109,7 +109,7 @@ Ultima unità del livello — quella in cui **tirare le somme**. Iniziamo con la
 
 ## Le date e le epoche
 
-> *1990**ean** jaio nintzen.* — Sono nato/a nel 1990. (anno + -ean)
+> *1990**ean** jaio nintzen.* — Sono nato/a nel 1990. (anno + *-ean* se il numero, a leggerlo, finisce in consonante, come 1990ean; *-an* se finisce in vocale, come 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — In gioventù visse a Pamplona.
 >

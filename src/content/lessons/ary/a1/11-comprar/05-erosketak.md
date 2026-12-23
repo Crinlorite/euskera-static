@@ -36,47 +36,31 @@ exercises:
   explanation: 'مع النفي + مفعول غير محدد كنستعملو الـ partitif *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"شحال كولشي؟" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* معناها "كولشي".'
+  prompt: "\"شحال كولشي؟\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* معناها \"كولشي\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'باش تسول واش عندهم شي منتوج: "واش عندكم الحليب؟" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: سؤال على الوجود مع مفعول غير محدد = partitif **-rik** (esne**rik**).
+  prompt: "باش تسول واش عندهم شي منتوج: \"واش عندكم الحليب؟\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "سؤال على الوجود مع مفعول غير محدد = partitif **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: ليستة ديال التقضية
-  - eu: Zer behar dugu?
-    es: شنو خاصنا؟
-  - eu: Ez dago ogirik
-    es: ما كاينش الخبز
-  - eu: Esnerik ba(d)aukazue?
-    es: واش عندكم الحليب؟
-  - eu: Bai, badago
-    es: إيه، كاين
-  - eu: Ez, ez dago
-    es: لا، ما كاينش
-  - eu: Erosketak egitera noa
-    es: غادي نقضي
-  - eu: barazkiak
-    es: الخضرة
-  - eu: frutak
-    es: الفواكه
-  - eu: haragia
-    es: اللحم
-  - eu: arraina
-    es: الحوت
-  - eu: esnea
-    es: الحليب
-  - eu: ogia
-    es: الخبز
-  - eu: arrautzak
-    es: البيض
+    - { eu: "erosketa-zerrenda", es: "ليستة ديال التقضية" }
+    - { eu: "Zer behar dugu?", es: "شنو خاصنا؟" }
+    - { eu: "Ez dago ogirik", es: "ما كاينش الخبز" }
+    - { eu: "Esnerik badaukazue?", es: "واش عندكم الحليب؟" }
+    - { eu: "Bai, badago", es: "إيه، كاين" }
+    - { eu: "Ez, ez dago", es: "لا، ما كاينش" }
+    - { eu: "Erosketak egitera noa", es: "غادي نقضي" }
+    - { eu: "barazkiak", es: "الخضرة" }
+    - { eu: "frutak", es: "الفواكه" }
+    - { eu: "haragia", es: "اللحم" }
+    - { eu: "arraina", es: "الحوت" }
+    - { eu: "esnea", es: "الحليب" }
+    - { eu: "ogia", es: "الخبز" }
+    - { eu: "arrautzak", es: "البيض" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ exercises:
 
 - *Ogi**rik** baduzu?* — واش عندك الخبز؟
 - *Sagar**rik** ba al duzue?* — واش عندكم التفاح؟
-- *Esne**rik** behar dugu.* — خاصنا الحليب.
+- *Esne**rik** behar al dugu?* — واش خاصنا الحليب؟
 
 وباش تقول بلي ما كاينش:
 
 - *Ez dago ogi**rik**.* — ما كاينش الخبز.
 - *Ez daukat sagar**rik**.* — ما عنديش التفاح.
 
-> الـ partitif `-rik` ديما كيتستعمل مع الكميات غير المحددة ومع النفي. المنتوج كيجي بلا أداة التعريف (*ogi**rik***، ماشي *ogiarik*).
+> الـ partitif `-rik` كيتستعمل مع الحوايج غير المحددة فالسؤال وفالنفي؛ ملي تأكد كنرجعو لأداة التعريف (*Esnea behar dugu* — "خاصنا الحليب"). المنتوج كيجي بلا أداة التعريف (*ogi**rik***، ماشي *ogiarik*).
 
 ## نفرقو التقضية على الحوانت
 

@@ -32,10 +32,9 @@ exercises:
   explanation: '形容詞 + -agoa: *txikia → txikiagoa* （より小さい）。'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: 「この家はあの家より大きい」 = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 助詞 *baino* は比較される2つのものの**間**に置かれます。語順は *X baino Y-agoa* です。
+  prompt: "「この家はあの家より大きい」 = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "助詞 *baino* は比較の第二項（日本語で「〜より」の前に来るもの）の**すぐ後**に来ます：*hura baino handiagoa* = あれより大きい。"
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ exercises:
 
 > **X baino Y-AGO(A)**
 
-- **baino** は比較される2つのものの間に置かれます。これは「〜より」に相当します。
+- **baino** は「〜より」にあたり、比較の第二項（X）のすぐ後に来ます：*Olatz **baino** altuagoa* = Olatz より背が高い。
 - **-ago** は形容詞や副詞に付きます（英語の "-er" のようなものです）。
 - 定冠詞の付いた名詞と使われる場合、形容詞には通常の **-a** が付きます。例：*altuago**a***。
 
@@ -98,7 +97,7 @@ exercises:
 | より小さい | *txiki**agoa*** |
 | より高い（値段が） | *garesti**agoa*** |
 | よりきれいな | *polit**agoa*** |
-| より速い | *azkar**agoa*** |
+| より速い | *azkarr**agoa*** |
 
 ## 例文
 
@@ -110,7 +109,7 @@ exercises:
 | コーヒーは紅茶より高い | *Kafea tea **baino** garesti**ago** dago* |
 | Garaziは私より速く走る | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **語順：** バスク語では、「〜より」にあたる *baino* は、形容詞の後ではなく、比較される2つのものの間に来ます。**X baino Y-agoa** は文字通りには「X より Y-もっと」となります。
+> **語順：** バスク語では、「〜より」にあたる *baino* は、比較の相手の後、形容詞の前に来ます。形容詞の後ではありません。**X baino Y-agoa** は文字通りには「X より Y-もっと」となります。
 
 ## 不規則な形容詞
 
@@ -137,7 +136,7 @@ exercises:
 | 彼は以前より勉強しない | *Lehen **baino gutxiago** ikasten du* |
 | 私は野菜より果物を多く食べる | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* と *gutxiago* は動詞の**前**（*gehiago ikasten du*）、名詞の**後ろ**（*fruta gehiago*）に置かれ、*baino* は変わらず比較される2つのものの間に来ます。
+> *Gehiago* と *gutxiago* は名詞の**後ろ**（*fruta gehiago*）に置きます。名詞がなければ動詞の前です（*gehiago ikasten du*）。*baino* は変わらず、第二項の後ろです（*barazkiak baino*）。
 
 ## 副詞との比較
 
@@ -156,9 +155,9 @@ exercises:
 
 ## 否定：「〜より少なく」
 
-「〜より少なく」を表すには、**gutxiago + baino** という形が自然です。
+「〜より少なく」を表すには、**baino + gutxiago** という形が自然です。
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Landerは私より働きません。
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Landerは私より働きません。
 
 または、比較を逆にして表現することもできます。
 

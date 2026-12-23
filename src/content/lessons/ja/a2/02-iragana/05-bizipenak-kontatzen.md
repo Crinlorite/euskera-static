@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = まず; *gero* = それから; *azkenean* = 最後に。これが行動をつなげるための標準的な順序です。'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: 物語の背景となる場面（その日はどんな様子だったか、どこにいたかなど）について話すには、どの過去形を使いますか？
+  prompt: "物語の背景となる場面（その日はどんな様子だったか、どこにいたかなど）について話すには、どの過去形を使いますか？"
   options:
-  - Iragan burutua (joan nintzen)
-  - 現在形
-  - 近い過去（joan naiz）
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "現在形"
+    - "近い過去（joan naiz）"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: 場面、描写、習慣は未完了過去を使います。物語を進める特定の時点での行動は *burutua* を使います。
+  explanation: "場面、描写、習慣は未完了過去を使います。物語を進める特定の時点での行動は *burutua* を使います。"
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: 1ヶ月前にドノスティアに行きました = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ exercises:
 すでに学んだこと：
 
 - *Iragan burutua* (レッスン1、2)：特定の時点での出来事。
-- *Iragan ez burutua* (レッスン4)：習慣や描写。
+- *Iragan ez-burutua* (レッスン4)：習慣や描写。
 - 過去形の統合動詞 (レッスン3)：進行中の場面を描写します。
 - 過去を表す時間マーカー (*atzo*, *joan den astean*, *duela*...）。
 
@@ -166,7 +166,7 @@ exercises:
 構成に注目してください：
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (特定の時点での行動)。
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (場面、背景、習慣)。
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (場面、背景、習慣)。
 
 ## 自分の物語の作り方
 
@@ -189,6 +189,6 @@ A2レベル向けの実践的な手順：
 | あなたの町はどんなところでしたか？ | *Nolakoa zen zure herria?* |
 | なぜ引っ越したのですか？ | *Zergatik aldatu zinen etxez?* |
 
-> **A2レベルへの挑戦：** *burutua* と *ez burutua* を混ぜて、5文で自分の短い経歴を書いてみましょう。*jaio nintzen* で始め、子供時代の場面 (*bizi ginen, etxean...*) に続け、3つの重要な出来事をつなげ、現在形で締めくくります。
+> **A2レベルへの挑戦：** *burutua* と *ez-burutua* を混ぜて、5文で自分の短い経歴を書いてみましょう。*jaio nintzen* で始め、子供時代の場面 (*bizi ginen, etxean...*) に続け、3つの重要な出来事をつなげ、現在形で締めくくります。
 
 > **文化メモ：** 経歴や *bizipen-kontaketak*（体験談）は、大人のバスク語学習で非常によく使われるジャンルです。ほとんどのA2レベルの教科書には、高齢者、作家、スポーツ選手へのインタビューが含まれています。これは過去形を定着させる最良の方法であり、同時にBernardo Atxaga、Itziar Ituño、Mikel Erentxunのような文化的な著名人を知るきっかけにもなります。

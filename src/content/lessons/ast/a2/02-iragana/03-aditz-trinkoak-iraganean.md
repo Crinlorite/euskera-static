@@ -97,15 +97,15 @@ Pa los seis verbos sintéticos clave, asina queda'l pasáu en 1ª y 3ª persona:
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Lo que tienen de mancomún: empiecen por **n-** (yo) o **z-** (3ª persona, tu formal o vós) y terminen en **-en**. Ye'l patrón xeneral del pasáu sintéticu.
+> Lo que tienen de mancomún: empiecen por **n-** (yo) o **z-** (3ª persona, tu formal o vós) y terminen en **-n**, la marca de pasáu: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando'l raigañu acaba en *-a* (*nindoan, neukan*). Ye'l patrón xeneral del pasáu sintéticu.
 
-## *Joan* (ir) — pasáu completu
+## *Joan* (ir)
 
 | Pronome | Forma | Asturianu |
 |---|---|---|
-| ni | **nindoan** | diba / fui (en cursu) |
-| zu | **zindoazen** | dibes / fuisti |
-| hura | **zihoan** | diba / foi |
+| ni | **nindoan** | diba |
+| zu | **zindoazen** | dibes |
+| hura | **zihoan** | diba |
 | gu | **gindoazen** | díbamos |
 | zuek | **zindoazten** | díbeis |
 | haiek | **zihoazen** | diben |
@@ -159,6 +159,6 @@ Otros verbos sintéticos NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apaecen 
 
 ## Mini-testu
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Nota pedagóxica:** nun fai falta dominar toles formes sintétiques nel A2. Lo importante ye **reconoceles** cuando apaecen y remanar polo menos *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. El restu dirá afitándose cola llectura.

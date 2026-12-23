@@ -100,15 +100,15 @@ Demandar en a tabierna ye una d'as cosas mas útils que sabrás decir en basco. 
 
 Ixo te resuelve o 80% d'as situacions. Para cuenta en dos cosas:
 
-1. O substantivo pierde a `-a` final quan va con **bat**: *kafea* → *kafe bat*.
+1. O substantivo pierde a `-a` final quan va con **bat**: *kafea* → *kafe bat*. Si a `-a` ye parte d'a parola y no l'articlo (*gazta*, *tortilla*), se queda: *gazta bat*, *tortilla bat*.
 2. **mesedez** se mete a la fin, deseparau por una pausa.
 
 | Demandes | En basco |
 |---|---|
 | Un café | *Kafe bat, mesedez.* |
-| Una canya | *Zurito bat, mesedez.* |
+| Un zurito (media canya) | *Zurito bat, mesedez.* |
 | Una augua | *Ur bat, mesedez.* |
-| Un vin tinto | *Ardo gorri bat, mesedez.* |
+| Un vin tinto | *Ardo beltz bat, mesedez.* |
 | Una sidra | *Sagardo bat, mesedez.* |
 
 ## Variants con verbos

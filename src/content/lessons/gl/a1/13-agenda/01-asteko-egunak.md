@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — fin de semana, literal "a fin de semana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Vou ao ximnasio o luns" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* nos días = "o". *Astelehenean* — "o luns".'
+  prompt: "\"Vou ao polideportivo o luns\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* nos días = \"o\". *Astelehenean* — \"o luns\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Todos os luns" = ___'
@@ -105,7 +103,7 @@ Antes de falar de plans e axenda, repasamos os días da semana e aprendemos a as
 | *larunbata* | sábado | larun + bata |
 | *igandea* | domingo | día festivo histórico |
 
-> **Pista de memoria:** a palabra **aste** (semana) aparece ao principio dos días laborais. *Astelehen-, astear-, asteazken-* case contan en voz alta o principio, a metade e o final da semana.
+> **Pista de memoria:** a palabra **aste** (semana) aparece ao principio dos días laborais. *Astelehen-, astearte-, asteazken-* case contan en voz alta o principio, a metade e o final da semana.
 
 ## Dicir "o luns" — sufixo `-(e)an`
 
@@ -117,7 +115,7 @@ Para datar un evento engádese `-(e)an` ao día:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Para frecuencia regular:
 - *larunbatero* — todos os sábados
 - *egunero* — todos os días
 - *astero* — todas as semanas
-- *astebururo* — todas as fins de semana
+- *asteburuero* — todas as fins de semana
 
 ## Día + actividade: exemplos
 
 | Éuscaro | Galego |
 |---|---|
-| *Astelehenean kiroldegira noa.* | O luns vou ao ximnasio. |
+| *Astelehenean kiroldegira noa.* | O luns vou ao polideportivo. |
 | *Asteartean euskara klasea dut.* | O martes teño clase de éuscaro. |
 | *Ostiralean parranda egiten dugu.* | O venres saímos de troula. |
 | *Larunbatean familiaren etxera joango naiz.* | O sábado irei á casa da familia. |

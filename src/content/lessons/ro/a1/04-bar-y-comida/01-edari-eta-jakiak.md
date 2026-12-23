@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: cafeaua
-  - eu: kafe hutsa
-    es: cafea simplă
-  - eu: kafesnea
-    es: cafea cu lapte
-  - eu: kafe ebakia
-    es: cafea scurtă
-  - eu: kafe deskafeinatua
-    es: cafea decofeinizată
-  - eu: infusioa
-    es: infuzie
-  - eu: tea
-    es: ceai
-  - eu: ura
-    es: apă
-  - eu: esnea
-    es: lapte
-  - eu: zumoa
-    es: suc
-  - eu: ardo gorria
-    es: vin roșu
-  - eu: ardo zuria
-    es: vin alb
-  - eu: garagardoa
-    es: bere
-  - eu: zuritoa
-    es: bere mică
-  - eu: sagardoa
-    es: cidru
-  - eu: ogia
-    es: pâine
-  - eu: gazta
-    es: brânză
-  - eu: urdaiazpikoa
-    es: șuncă
-  - eu: tortilla
-    es: omletă
+    - { eu: "kafea", es: "cafeaua" }
+    - { eu: "kafe hutsa", es: "cafea simplă" }
+    - { eu: "kafesnea", es: "cafea cu lapte" }
+    - { eu: "kafe ebakia", es: "cafea scurtă" }
+    - { eu: "kafe deskafeinatua", es: "cafea decofeinizată" }
+    - { eu: "infusioa", es: "infuzie" }
+    - { eu: "tea", es: "ceai" }
+    - { eu: "ura", es: "apă" }
+    - { eu: "esnea", es: "lapte" }
+    - { eu: "zukua", es: "suc" }
+    - { eu: "ardo beltza", es: "vin roșu" }
+    - { eu: "ardo zuria", es: "vin alb" }
+    - { eu: "garagardoa", es: "bere" }
+    - { eu: "zuritoa", es: "bere mică (pahar mic)" }
+    - { eu: "sagardoa", es: "cidru" }
+    - { eu: "ogia", es: "pâine" }
+    - { eu: "gazta", es: "brânză" }
+    - { eu: "urdaiazpikoa", es: "șuncă" }
+    - { eu: "tortilla", es: "omletă" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: cafea
-  - eu: kafesnea
-    es: cafea cu lapte
-  - eu: ura
-    es: apă
-  - eu: ardo gorria
-    es: vin roșu
-  - eu: garagardoa
-    es: bere
-  - eu: sagardoa
-    es: cidru
-  - eu: zumoa
-    es: suc
-  - eu: tea
-    es: ceai
+    - { eu: "kafea", es: "cafea" }
+    - { eu: "kafesnea", es: "cafea cu lapte" }
+    - { eu: "ura", es: "apă" }
+    - { eu: "ardo beltza", es: "vin roșu" }
+    - { eu: "garagardoa", es: "bere" }
+    - { eu: "sagardoa", es: "cidru" }
+    - { eu: "zukua", es: "suc" }
+    - { eu: "tea", es: "ceai" }
 ---
 
 O bună parte a vieții sociale din Euskal Herria se petrece la **taberna** (bar). Cunoașterea băuturilor și mâncărurilor de bază în limba bască îți va deschide uși imediat: o gașcă de prieteni, o vizită într-un sat nou, un *poteo*. Începem cu vocabularul.
@@ -129,13 +102,13 @@ Cafeaua este probabil ceea ce vei comanda cel mai des. Are mai multe forme:
 | Bască | Română |
 |---|---|
 | *ura* | apa |
-| *zumoa* | suc |
+| *zukua* | suc |
 | *esnea* | laptele |
 | *ardoa* | vin |
-| *ardo gorria* | vin roșu |
+| *ardo beltza* | vin roșu |
 | *ardo zuria* | vin alb |
 | *garagardoa* | bere |
-| *zuritoa* | bere mică (tipică) |
+| *zuritoa* | zurito (pahar mic: berea mică tipică) |
 | *sagardoa* | cidru |
 | *txakolina* | txakoli (vin alb basc) |
 | *patxarana* | patxaran (lichior de porumbe) |

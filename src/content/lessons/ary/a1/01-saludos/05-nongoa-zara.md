@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> من بعد حرف ساكن اللاحقة كتبدل فالكتابة (*Madril* → *Madrilgoa*). بالتمرين غادي تجيك بوحدها.
+> من بعد **-n** ولا **-l** الـ *k* ديال اللاحقة كتولي *g*: *Madril* → *Madrilgoa*، *Irun* → *Irungoa*. من بعد باقي الحروف الساكنة كتبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*. بالتمرين غادي تجيك بوحدها.
 
 ## السكنى: Non bizi zara? → ...n bizi naiz
 

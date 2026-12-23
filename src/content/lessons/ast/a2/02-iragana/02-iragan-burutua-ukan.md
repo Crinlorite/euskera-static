@@ -39,10 +39,9 @@ exercises:
   explanation: 'Como l''oxetu ye plural (sarrerak), l''auxiliar va en plural: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander tenía un coche bermeyu = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* en pasáu sintéticu, 3ª persona singular = *zeukan*.'
+  prompt: "Lander tenía un coche bermeyu = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* en pasáu sintéticu, 3ª persona singular = *zeukan*. Tamién ye correutu *zuen* (de *ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Esta lleición amplía'l pasáu a los verbos **NOR-NORK** (transitivos: yo lo, t
 | zuek | **zenuten** | vós lo |
 | haiek | **zuten** | ellos lo |
 
-> Les formes terminen **siempres en -n**, y la primer lletra ye la marca de persona: **n-** (yo), **z-** (tu/vós/ellos), **g-** (nós).
+> Les formes terminen **siempres en -n**, y la primer lletra ye la marca de persona: **n-** (yo), **z-** (tu, él/ella, vós, ellos), **g-** (nós).
 
 ## Oxetu plural — *nituen*
 
@@ -142,10 +141,10 @@ Dos verbos muy frecuentes caltienen forma **sintética** en pasáu, igual que en
 
 | Pronome | Forma | Asturianu |
 |---|---|---|
-| ni | **neukan** | yo tenía |
-| zu | **zeneukan** | tu teníes |
-| hura | **zeukan** | él/ella tenía |
-| gu | **geneukan** | teníemos |
+| nik | **neukan** | yo tenía |
+| zuk | **zeneukan** | tu teníes |
+| hark | **zeukan** | él/ella tenía |
+| guk | **geneukan** | teníemos |
 | zuek | **zeneukaten** | teníeis |
 | haiek | **zeukaten** | teníen |
 
@@ -153,10 +152,10 @@ Dos verbos muy frecuentes caltienen forma **sintética** en pasáu, igual que en
 
 | Pronome | Forma | Asturianu |
 |---|---|---|
-| ni | **nekien** | yo sabía |
-| zu | **zenekien** | tu sabíes |
-| hura | **zekien** | él/ella sabía |
-| gu | **genekien** | sabíemos |
+| nik | **nekien** | yo sabía |
+| zuk | **zenekien** | tu sabíes |
+| hark | **zekien** | él/ella sabía |
+| guk | **genekien** | sabíemos |
 | zuek | **zenekiten** | sabíeis |
 | haiek | **zekiten** | sabíen |
 
@@ -182,7 +181,7 @@ Dos verbos muy frecuentes caltienen forma **sintética** en pasáu, igual que en
 >
 > *Ez genituen sarrerak erosi.* — Nun mercamos les entraes.
 
-> Cuando l'oxetu va negáu, suel apaecer en partitivu: *filmik, ezer, txikirik*. Ye'l mesmu *-rik* que viste n'A1.
+> Cuando l'oxetu d'una frase negativa ye indefiníu, suel apaecer en partitivu (**-ik** tres consonante, **-rik** tres vocal): *filmik*, *ogirik*. *Ezer* ("nada") nun lleva sufixu: ye un pronome propiu de negatives y preguntes. Ye'l mesmu partitivu que viste n'A1.
 
 ## Mini-narración
 

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = سأذهب. يُصاغ المستقبل باستخدام اسم المفعول + *-go* (joan → joango) والفعل المساعد في صيغة الحاضر.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: ما هي صيغة المستقبل الصحيحة للفعل "egin" (يفعل)؟
+  prompt: "ما هي صيغة المستقبل الصحيحة للفعل \"egin\" (يفعل)؟"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'أسماء المفعول المنتهية بـ *-n* تأخذ اللاحقة *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (صيغة *Eginen* موجودة في لهجة نافارا-لابوردي، لكن اللغة المعيارية التي ندرسها تستخدم *egingo*.)'
+  explanation: "أسماء المفعول المنتهية بـ *-n* تأخذ اللاحقة *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (صيغة *Eginen*، صيغة نافارا وإيبارالدي، صحيحة أيضًا في batua؛ وفي هذا المساق نتدرّب على *egingo*، الأكثر انتشارًا.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'أكمل: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (يتم الاحتفاظ بحرف n) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | حرف صوتي أو ساكن (البقية) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **ملاحظة حول اللهجات:** في نافارا وإيبارالدي، ستسمع *eginen, joanen* (باستخدام -en بدلاً من -go). هذا صحيح في تلك اللهجات؛ أما في اللغة الباسكية المعيارية التي ندرسها في هذا المساق، فنحن نستخدم **-go**.
+> **ملاحظة حول اللهجات:** في نافارا وإيبارالدي، ستسمع *eginen, joanen* (باستخدام -en بدلاً من -go). وهذا أيضًا *batua* صحيح (القاعدة 85 من Euskaltzaindia)؛ وفي هذا المساق نستخدم **-go**، الصيغة الأكثر انتشارًا.
 
 ## الأفعال الثلاثة الكبرى: izan, ukan, egon
 

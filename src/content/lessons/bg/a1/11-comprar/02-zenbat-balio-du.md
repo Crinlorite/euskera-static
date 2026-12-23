@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* е кратката и много честа формула за "колко е?" в края на покупката.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"Килограмът е по 5 евро" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: За цени "по X евро" се използва инесивът в множествено число *eurotan* ("в евро").
+  prompt: "\"Килограмът е по 5 евро\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "За цени \"по X евро\" се използва инесивът без член, защото отпред има число: *eurotan* (\"в евро\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — Килограмът е по X евро.
    - *Kiloa hamar eurotan dago.* → Килограмът е по 10 евро.
 
-> *Eurotan* е "в евро" (инесив в множествено число). В ежедневната реч е много често да се каже просто "*Hamar euro*" без глагол.
+> *Eurotan* е "в евро" (инесив без член, защото отпред има число). В ежедневната реч е много често да се каже просто "*Hamar euro*" без глагол, както и на български.
 
 ## Ако ти се струва скъпо или евтино
 

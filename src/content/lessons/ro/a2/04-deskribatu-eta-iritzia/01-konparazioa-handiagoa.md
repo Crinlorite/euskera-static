@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adjectiv + -agoa: *txikia → txikiagoa* (mai mic/ă).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Această casă este mai mare decât aceea = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'Particula *baino* se plasează **între** cei doi termeni comparați. Ordinea este: *X baino Y-agoa*.'
+  prompt: "Această casă este mai mare decât aceea = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "Particula *baino* stă chiar **după** al doilea termen al comparației (cel care în română urmează după „decât”): *hura baino handiagoa* = mai mare decât aceea."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 
 > **X baino Y-AGO(A)**
 
-- **baino** se plasează între cei doi termeni comparați — echivalează cu "decât".
+- **baino** echivalează cu "decât" și stă chiar după al doilea termen al comparației (X): *Olatz **baino** altuagoa* = mai înalt decât Olatz.
 - **-ago** se adaugă adjectivului sau adverbului (precum "-er" din engleză sau marca de comparativ din română).
 - Dacă este însoțit de un substantiv articulat, adjectivul poartă **-a** sa obișnuită: *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 | Mai mic | *txiki**agoa*** |
 | Mai scump | *garesti**agoa*** |
 | Mai frumos | *polit**agoa*** |
-| Mai rapid | *azkar**agoa*** |
+| Mai rapid | *azkarr**agoa*** |
 
 ## Fraze tipice
 
@@ -110,7 +109,7 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 | Cafeaua este mai scumpă decât ceaiul | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi aleargă mai repede decât mine | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ordine:** în bască, "decât" (*baino*) se plasează între cele două lucruri comparate, nu după adjectiv. **X baino Y-agoa** înseamnă literal "X decât Y-mai".
+> **Ordine:** în bască, "decât" (*baino*) stă după lucrul cu care se compară și înaintea adjectivului, nu după adjectiv. **X baino Y-agoa** înseamnă literal "X decât Y-mai".
 
 ## Adjective neregulate
 
@@ -137,7 +136,7 @@ Când compari **acțiuni** sau **cantități**, *gehiago / gutxiago* funcționea
 | Învață mai puțin decât înainte | *Lehen **baino gutxiago** ikasten du* |
 | Mănânc mai multe fructe decât legume | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* și *gutxiago* se plasează **înainte** de verb (*gehiago ikasten du*) și **după** substantiv (*fruta gehiago*), iar *baino* își păstrează locul între cei doi termeni.
+> *Gehiago* și *gutxiago* stau **după** substantiv (*fruta gehiago*) și, dacă nu există substantiv, înaintea verbului (*gehiago ikasten du*); *baino* rămâne la locul lui, după al doilea termen (*barazkiak baino*).
 
 ## Comparativul cu adverbe
 
@@ -156,9 +155,9 @@ Când compari **acțiuni** sau **cantități**, *gehiago / gutxiago* funcționea
 
 ## Negația: "mai puțin decât"
 
-Pentru "mai puțin decât", formula naturală este **gutxiago + baino**:
+Pentru "mai puțin decât", formula naturală este **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander muncește mai puțin decât mine.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander muncește mai puțin decât mine.
 
 Sau cu comparativul inversat:
 

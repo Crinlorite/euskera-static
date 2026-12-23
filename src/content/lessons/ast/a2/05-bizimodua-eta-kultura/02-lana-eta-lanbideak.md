@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: el trabayu
-  - eu: lanbidea
-    es: l'oficiu / la profesión
-  - eu: soldata / lansaria
-    es: sueldu
-  - eu: lanaldia
-    es: xornada llaboral
-  - eu: lanaldi osokoa
-    es: xornada completa
-  - eu: lanaldi erdikoa
-    es: media xornada
-  - eu: lankidea
-    es: compañeru/a de trabayu
-  - eu: nagusia
-    es: el xefe / la xefa
-  - eu: langilea
-    es: trabayador/a
-  - eu: enpresa
-    es: empresa
-  - eu: kontratua
-    es: contratu
-  - eu: oporrak
-    es: vacaciones
-  - eu: lan-elkarrizketa
-    es: entrevista de trabayu
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: esperiencia
-  - eu: lanpostua
-    es: puestu de trabayu
-  - eu: lanbide elkargoa
-    es: colexu profesional
+    - { eu: "lana", es: "el trabayu" }
+    - { eu: "lanbidea", es: "l'oficiu / la profesión" }
+    - { eu: "soldata / lansaria", es: "sueldu" }
+    - { eu: "lanaldia", es: "xornada llaboral" }
+    - { eu: "lanaldi osoa", es: "xornada completa" }
+    - { eu: "lanaldi erdia", es: "media xornada" }
+    - { eu: "lankidea", es: "compañeru/a de trabayu" }
+    - { eu: "nagusia", es: "el xefe / la xefa" }
+    - { eu: "langilea", es: "trabayador/a" }
+    - { eu: "enpresa", es: "empresa" }
+    - { eu: "kontratua", es: "contratu" }
+    - { eu: "oporrak", es: "vacaciones" }
+    - { eu: "lan-elkarrizketa", es: "entrevista de trabayu" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "esperiencia" }
+    - { eu: "lanpostua", es: "puestu de trabayu" }
+    - { eu: "lanbide elkargoa", es: "colexu profesional" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1 cubría les clásiques (*medikua, ikaslea, irakaslea, sukaldaria*). N'A2 amie
 | Vendedor/a | *saltzailea* |
 | Albañil | *igeltseroa* |
 | Fontaneru/a | *iturgina* |
-| Eletricista | *elektrizista* |
+| Eletricista | *elektrikaria* |
 
 > **Trucu:** munches profesiones acaben en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixos productivos.
 

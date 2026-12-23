@@ -130,7 +130,7 @@ O camareiro adoita preguntar:
 Ensaladas, sopas e legumes son habituais:
 
 - *entsalada mistoa* — ensalada mixta
-- *errusiar entsalada* — ensalada rusa
+- *entsalada errusiarra* — ensalada rusa
 - *zopa* — sopa
 - *porrusalda* — sopa de porros e pataca
 - *babarrunak* — fabas
@@ -160,7 +160,8 @@ Sobremesas clásicas nos jatetxeak vascos:
 
 ## Edariak (bebidas)
 
-- *ardo gorria / beltza* — viño tinto
+- *ardo beltza* — viño tinto
+- *ardo gorria* — viño rosado ou clarete
 - *ardo zuria* — viño branco
 - *garagardoa* — cervexa
 - *sagardoa* — sidra

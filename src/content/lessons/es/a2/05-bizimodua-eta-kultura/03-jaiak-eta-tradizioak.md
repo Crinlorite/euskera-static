@@ -11,10 +11,10 @@ covers: [a2-festivals, a2-routines-compare, a2-distributive]
 exercises:
   - id: ex-a2-bz3-mc1
     type: multiple-choice
-    prompt: '"San Juan sua" da…'
+    prompt: '"San Joan sua" da…'
     options: ['La fiesta del trabajo', 'La hoguera de San Juan', 'La cena de San Juan', 'El mercado de San Juan']
     answer: 1
-    explanation: '*Sua* = el fuego, la hoguera. *San Juan sua* es la hoguera tradicional del 23 de junio.'
+    explanation: '*Sua* = el fuego, la hoguera. *San Joan sua* es la hoguera tradicional del 23 de junio.'
   - id: ex-a2-bz3-mc2
     type: multiple-choice
     prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" significa…'
@@ -43,7 +43,7 @@ exercises:
       - { eu: 'dantza', es: 'la danza' }
       - { eu: 'kantua', es: 'la canción' }
       - { eu: 'bertsolaria', es: 'el bertsolari' }
-      - { eu: 'San Juan sua', es: 'la hoguera de San Juan' }
+      - { eu: 'San Joan sua', es: 'la hoguera de San Juan' }
       - { eu: 'Olentzero', es: 'Olentzero (carbonero navideño)' }
       - { eu: 'Korrika', es: 'Korrika (carrera por el euskera)' }
       - { eu: 'aratusteak / inauteriak', es: 'carnavales' }
@@ -53,12 +53,12 @@ exercises:
   - id: ex-a2-bz3-mp
     type: match-pairs
     pairs:
-      - { eu: 'San Juan', es: '23 de junio: hogueras' }
+      - { eu: 'San Joan', es: '23 de junio: hogueras' }
       - { eu: 'Olentzero', es: '24 de diciembre: carbonero' }
       - { eu: 'Korrika', es: 'carrera por el euskera' }
       - { eu: 'Aste Nagusia', es: 'Semana Grande de Bilbao' }
       - { eu: 'Aratusteak', es: 'carnavales' }
-      - { eu: 'Santa Ageda', es: 'cánticos por las casas' }
+      - { eu: 'Santa Agata', es: 'cánticos por las casas' }
 ---
 
 Esta lección te da las herramientas para hablar de **fiestas y costumbres** y para **comparar épocas y lugares** ("antes... ahora", "tanto en X como en Y"). Es el vocabulario imprescindible para cualquier conversación cultural en A2.
@@ -67,11 +67,11 @@ Esta lección te da las herramientas para hablar de **fiestas y costumbres** y p
 
 | Fecha | Fiesta | Castellano breve |
 |---|---|---|
-| 23 de junio | *San Juan sua* | Hoguera de San Juan |
+| 23 de junio | *San Joan sua* | Hoguera de San Juan |
 | 31 de diciembre | *Urtezahar* | Nochevieja |
 | 24 de diciembre | *Olentzero* | Personaje carbonero que trae regalos |
 | Febrero / marzo | *Inauteriak / Aratusteak* | Carnavales |
-| 5 de febrero | *Santa Ageda* | Cantos tradicionales por las casas |
+| 5 de febrero | *Santa Agata* (popular: *Santa Ageda*) | Cantos tradicionales por las casas |
 | Cada dos años | *Korrika* | Carrera popular a favor del euskera |
 | Agosto | *Aste Nagusia* | Semana Grande de Bilbao |
 | Local (cada pueblo) | *Herriko jaiak* | Fiestas del pueblo |
@@ -102,9 +102,9 @@ Esta lección te da las herramientas para hablar de **fiestas y costumbres** y p
 | Dantzari | *dantzaria* |
 | Pelotari | *pilotaria* |
 | Aizkolari (cortador de troncos) | *aizkolaria* |
-| Harrijasotzaile (levantador de piedras) | *harrijasotzaileak* |
+| Harri-jasotzaile (levantador de piedras) | *harri-jasotzailea* |
 
-> **Nota cultural:** los *kirol-jaiak* (juegos rurales) son típicos de las fiestas: levantar piedras, cortar troncos con hacha, traineras, soka-tira (tirar de la cuerda). Son una seña de identidad vasca y aparecen en cualquier programa festivo de pueblo.
+> **Nota cultural:** los *herri-kirolak* (deporte rural) son típicos de las fiestas: levantar piedras, cortar troncos con hacha, traineras, sokatira (tirar de la cuerda). Son una seña de identidad vasca y aparecen en cualquier programa festivo de pueblo.
 
 ## Comparar antes y ahora: *lehen / orain*
 
@@ -132,7 +132,7 @@ La comparación cultural pasa por estas dos palabras:
 | Ni en X ni en Y | *Ez X-(e)an, ez Y-(e)an* |
 | No solo X, también Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La hoguera de San Juan se celebra tanto en Donostia como en Bilbao.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La hoguera de San Juan se celebra tanto en Donostia como en Bilbao.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — Korrika se celebra tanto en Hegoalde como en Iparralde.
 
@@ -142,17 +142,17 @@ Estructura útil:
 
 > **Fiesta + cuándo + dónde + qué se hace + por qué es especial**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## Mini-texto comparativo
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## Diálogo: comparar costumbres
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

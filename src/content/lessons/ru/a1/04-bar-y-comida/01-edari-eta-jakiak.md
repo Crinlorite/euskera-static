@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: кофе
-  - eu: kafe hutsa
-    es: чёрный кофе
-  - eu: kafesnea
-    es: кофе с молоком
-  - eu: kafe ebakia
-    es: кортадо
-  - eu: kafe deskafeinatua
-    es: кофе без кофеина
-  - eu: infusioa
-    es: травяной чай / настой
-  - eu: tea
-    es: чай
-  - eu: ura
-    es: вода
-  - eu: esnea
-    es: молоко
-  - eu: zumoa
-    es: сок
-  - eu: ardo gorria
-    es: красное вино
-  - eu: ardo zuria
-    es: белое вино
-  - eu: garagardoa
-    es: пиво
-  - eu: zuritoa
-    es: маленькое пиво (бокал)
-  - eu: sagardoa
-    es: сидр
-  - eu: ogia
-    es: хлеб
-  - eu: gazta
-    es: сыр
-  - eu: urdaiazpikoa
-    es: хамон
-  - eu: tortilla
-    es: тортилья
+    - { eu: "kafea", es: "кофе" }
+    - { eu: "kafe hutsa", es: "чёрный кофе" }
+    - { eu: "kafesnea", es: "кофе с молоком" }
+    - { eu: "kafe ebakia", es: "кортадо" }
+    - { eu: "kafe deskafeinatua", es: "кофе без кофеина" }
+    - { eu: "infusioa", es: "травяной чай / настой" }
+    - { eu: "tea", es: "чай" }
+    - { eu: "ura", es: "вода" }
+    - { eu: "esnea", es: "молоко" }
+    - { eu: "zukua", es: "сок" }
+    - { eu: "ardo beltza", es: "красное вино" }
+    - { eu: "ardo zuria", es: "белое вино" }
+    - { eu: "garagardoa", es: "пиво" }
+    - { eu: "zuritoa", es: "маленькое пиво (полбокала)" }
+    - { eu: "sagardoa", es: "сидр" }
+    - { eu: "ogia", es: "хлеб" }
+    - { eu: "gazta", es: "сыр" }
+    - { eu: "urdaiazpikoa", es: "хамон" }
+    - { eu: "tortilla", es: "тортилья" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: кофе
-  - eu: kafesnea
-    es: кофе с молоком
-  - eu: ura
-    es: вода
-  - eu: ardo gorria
-    es: красное вино
-  - eu: garagardoa
-    es: пиво
-  - eu: sagardoa
-    es: сидр
-  - eu: zumoa
-    es: сок
-  - eu: tea
-    es: чай
+    - { eu: "kafea", es: "кофе" }
+    - { eu: "kafesnea", es: "кофе с молоком" }
+    - { eu: "ura", es: "вода" }
+    - { eu: "ardo beltza", es: "красное вино" }
+    - { eu: "garagardoa", es: "пиво" }
+    - { eu: "sagardoa", es: "сидр" }
+    - { eu: "zukua", es: "сок" }
+    - { eu: "tea", es: "чай" }
 ---
 
 Большая часть социальной жизни в Стране Басков проходит в **taberna** (баре). Знание основных напитков и блюд на баскском языке сразу откроет перед вами двери: компания друзей, поездка в новый город, *poteo*. Начнём со словарного запаса.
@@ -129,13 +102,13 @@ exercises:
 | Euskera | Русский |
 |---|---|
 | *ura* | вода |
-| *zumoa* | сок |
+| *zukua* | сок |
 | *esnea* | молоко |
 | *ardoa* | вино |
-| *ardo gorria* | красное вино |
+| *ardo beltza* | красное вино |
 | *ardo zuria* | белое вино |
 | *garagardoa* | пиво |
-| *zuritoa* | маленький бокал пива (типичный) |
+| *zuritoa* | zurito (полбокала: типичное маленькое пиво) |
 | *sagardoa* | сидр |
 | *txakolina* | чаколи (баскское белое вино) |
 | *patxarana* | пачаран |

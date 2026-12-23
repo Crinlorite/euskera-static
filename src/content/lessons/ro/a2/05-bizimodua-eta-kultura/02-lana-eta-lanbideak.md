@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: munca
-  - eu: lanbidea
-    es: meseria / profesia
-  - eu: soldata / lansaria
-    es: salariu
-  - eu: lanaldia
-    es: program de lucru
-  - eu: lanaldi osokoa
-    es: normă întreagă
-  - eu: lanaldi erdikoa
-    es: jumătate de normă
-  - eu: lankidea
-    es: coleg/ă de muncă
-  - eu: nagusia
-    es: șeful / șefa
-  - eu: langilea
-    es: angajat/ă
-  - eu: enpresa
-    es: firmă
-  - eu: kontratua
-    es: contract
-  - eu: oporrak
-    es: concediu
-  - eu: lan-elkarrizketa
-    es: interviu de angajare
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: experiență
-  - eu: lanpostua
-    es: loc de muncă
-  - eu: lanbide elkargoa
-    es: asociație profesională
+    - { eu: "lana", es: "munca" }
+    - { eu: "lanbidea", es: "meseria / profesia" }
+    - { eu: "soldata / lansaria", es: "salariu" }
+    - { eu: "lanaldia", es: "program de lucru" }
+    - { eu: "lanaldi osoa", es: "normă întreagă" }
+    - { eu: "lanaldi erdia", es: "jumătate de normă" }
+    - { eu: "lankidea", es: "coleg/ă de muncă" }
+    - { eu: "nagusia", es: "șeful / șefa" }
+    - { eu: "langilea", es: "angajat/ă" }
+    - { eu: "enpresa", es: "firmă" }
+    - { eu: "kontratua", es: "contract" }
+    - { eu: "oporrak", es: "concediu" }
+    - { eu: "lan-elkarrizketa", es: "interviu de angajare" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "experiență" }
+    - { eu: "lanpostua", es: "loc de muncă" }
+    - { eu: "lanbide elkargoa", es: "asociație profesională" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ La A1 ai acoperit profesiile clasice (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Vânzător/oare | *saltzailea* |
 | Zidar | *igeltseroa* |
 | Instalator/oare | *iturgina* |
-| Electrician/ă | *elektrizista* |
+| Electrician/ă | *elektrikaria* |
 
 > **Sfat:** multe profesii se termină în **-le**, **-tzaile** sau **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Sunt sufixe productive.
 

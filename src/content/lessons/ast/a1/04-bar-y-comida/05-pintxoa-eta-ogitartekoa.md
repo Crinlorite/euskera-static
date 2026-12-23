@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — tomáu del castellán «plato combinado», ensin gran adautación.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Pa min, una ración de quesu = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = ración; con *bat* pierde la `-a`. La forma "gazta razioa" (la ración de quesu) ye válida.'
+  prompt: "Pa min, una ración de quesu = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = ración; con *bat* pierde la `-a`. La forma \"gazta errazioa\" (la ración de quesu) ye válida."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: pinchu (tapa pequeña)
-  - eu: ogitartekoa
-    es: bocadiellu
-  - eu: plater konbinatua
-    es: platu combináu
-  - eu: razioa
-    es: ración
-  - eu: tortilla pintxoa
-    es: pinchu de tortiella
-  - eu: gilda
-    es: gilda (banderilla típica)
-  - eu: tortilla ogitartekoa
-    es: bocadiellu de tortiella
-  - eu: gazta ogitartekoa
-    es: bocadiellu de quesu
-  - eu: urdaiazpiko ogitartekoa
-    es: bocadiellu de xamón
-  - eu: txorizoa
-    es: chorizu
-  - eu: txistorra
-    es: txistorra
-  - eu: antxoa
-    es: anchoa
-  - eu: Niretzat pintxo bat
-    es: Pa min, un pinchu
-  - eu: Razio bat hartuko dugu
-    es: Vamos tomar una ración
+    - { eu: "pintxoa", es: "pinchu (tapa pequeña)" }
+    - { eu: "ogitartekoa", es: "bocadiellu" }
+    - { eu: "plater konbinatua", es: "platu combináu" }
+    - { eu: "errazioa", es: "ración" }
+    - { eu: "tortilla pintxoa", es: "pinchu de tortiella" }
+    - { eu: "gilda", es: "gilda (banderilla típica)" }
+    - { eu: "tortilla ogitartekoa", es: "bocadiellu de tortiella" }
+    - { eu: "gazta ogitartekoa", es: "bocadiellu de quesu" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "bocadiellu de xamón" }
+    - { eu: "txorizoa", es: "chorizu" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "antxoa", es: "anchoa" }
+    - { eu: "Niretzat pintxo bat", es: "Pa min, un pinchu" }
+    - { eu: "Errazio bat hartuko dugu", es: "Vamos tomar una ración" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: pinchu
-  - eu: ogitartekoa
-    es: bocadiellu
-  - eu: plater konbinatua
-    es: platu combináu
-  - eu: razioa
-    es: ración
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: quesu
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "pinchu" }
+    - { eu: "ogitartekoa", es: "bocadiellu" }
+    - { eu: "plater konbinatua", es: "platu combináu" }
+    - { eu: "errazioa", es: "ración" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "quesu" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 La gran cultura del chigre vascu xira al rodiu de tres formatos principales: el **pintxo** (pequeñu, de barra), el **ogitarteko** (bocadiellu) y el **plater konbinatua** (platu combináu). Conocer cómo pidir variantes permítete comer en cualquier sitiu.
@@ -107,7 +83,7 @@ La gran cultura del chigre vascu xira al rodiu de tres formatos principales: el 
 | *pintxoa* | pinchu / tapa | pequeñu, de barra |
 | *ogitartekoa* | bocadiellu | mediu, en pan |
 | *plater konbinatua* | platu combináu | comida completa |
-| *razioa* | ración | pa compartir |
+| *errazioa* | ración | pa compartir |
 
 > **Ogitarteko** lliteralmente significa "lo d'ente panes": *ogi* (pan) + *arte* (ente) + *-ko*. Ye'l bocadiellu de tola vida, pero fechu con bon pan vascu y rellenos arrogantes.
 
@@ -132,7 +108,7 @@ La fórmula ye: **descriptor + formatu + bat (mesedez)**. El descriptor (lo que 
 
 - *Tortilla **pintxo bat**, mesedez.* — Un pinchu de tortiella, por favor.
 - *Gazta **ogitartekoa**, mesedez.* — Un bocadiellu de quesu, por favor.
-- *Txistorra **razio bat** hartuko dugu.* — Vamos tomar una ración de txistorra.
+- *Txistor **errazio bat** hartuko dugu.* — Vamos tomar una ración de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un bocadiellu mistu, por favor.
 
 > Cuando pides pa compartir, uses **dugu** ("tenemos / tomamos nós") o **hartuko dugu** ("vamos tomar"). En grupu ye mui común pidir delles raciones pa toos.
@@ -145,17 +121,17 @@ La fórmula ye: **descriptor + formatu + bat (mesedez)**. El descriptor (lo que 
 - **hotza** — fríu / **beroa** — caliente:
   - *Ogitarteko beroa* — bocadiellu caliente (con plancha)
 - **eta...** — y... (p'añader):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — un pinchu de tortiella y un vinu tinto
+  - *Tortilla pintxoa **eta** ardo beltz bat* — un pinchu de tortiella y un vinu tinto
 
 ## Una mesa de cuadrilla
 
 > — *Zer hartuko dugu?* — ¿Qué tomamos?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Pa min un pinchu de tortiella y una caña.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Pa min un pinchu de tortiella y un zurito.
 >
 > — *Eta zuretzat?* — ¿Y pa ti?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Yo voi tomar una ración de quesu y un vinu tinto.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo voi tomar una ración de quesu y un vinu tinto.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Yo, un platu combináu: güevos, chorizu y pataques frites.
 >
@@ -166,6 +142,6 @@ La fórmula ye: **descriptor + formatu + bat (mesedez)**. El descriptor (lo que 
 - **Pagatzera!** — ¡A pagar!
 - **Niri tokatzen zait.** — Tócame a min.
 - **Nik gonbidatzen zaitut.** — Convídote yo.
-- **Erdibana.** — A medies, metá cada ún. (compartir)
+- **Erdi bana.** — A medies, metá cada ún. (compartir)
 
 > **Nota cultural:** los pinchos son una tradición especialmente fuerte en Donostia, Bilbao ya Iruñea. Cada chigre suel tener una especialidá de la casa. El vezu del **poteo** consiste en dir de chigre en chigre tomando un pinchu y una bebida en cada ún — tradición mui social y mui *euskaldun*.

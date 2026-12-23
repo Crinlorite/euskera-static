@@ -90,14 +90,14 @@ Nueva unidad: **la vida práctica**. Nadie viaja todos los días, pero todo el m
 | El paquete | *paketea* |
 | El sello | *zigilua* |
 | Enviar / recibir | *bidali / jaso* |
-| Certificado | *ziurtagiriarekin* |
+| Certificado | *ziurtatua* |
 | El buzón | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Quiero enviar este paquete a Pamplona. ¿Cuánto cuesta?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — ¿Normal o certificado?
+> *— **Arrunta ala ziurtatua**?* — ¿Normal o certificado?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perfecto. Firme aquí, por favor.
 

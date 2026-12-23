@@ -32,14 +32,14 @@ exercises:
   explanation: 'Movement + **-tzera**: ikastera etorri naiz (I have come TO learn), bazkaltzera noa (I''m going TO eat).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"I''ve come to help you" = …'
+  prompt: "\"I've come to help you\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (movement) + laguntz**era** = I''ve come to help (you). The others are: "it''s to help you", "I helped you", and "you are helping me".'
+  explanation: "Etorri (movement) + laguntz**era** = I've come to help (you). The others are: \"it's to help you\", \"I helped you\", and \"you are helping me\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: '"I need glasses to read" = betaurrekoak behar ditut ___.'

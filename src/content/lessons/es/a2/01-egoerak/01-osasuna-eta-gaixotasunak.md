@@ -64,7 +64,7 @@ A2 te abre la puerta a hablar de cómo te sientes físicamente: cuándo estás m
 
 ## Cómo decir "estoy malo"
 
-En euskera tienes dos formas frecuentes:
+En euskera tienes varias formas frecuentes:
 
 - **Gaixorik nago.** — Estoy enfermo/a. (estado puntual, con *egon*)
 - **Ez nago ondo.** — No estoy bien.
@@ -112,7 +112,7 @@ Otra forma muy frecuente, sobre todo cuando algo te duele "ahora mismo":
 | ¿Qué te pasa? / ¿Qué tienes? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | ¿Desde cuándo? | *Noiztik?* |
 | ¿Te duele? | *Min ematen dizu?* |
-| Toma una pastilla cada ocho horas | *Hartu pilula bat zortzi orduro* |
+| Toma una pastilla cada ocho horas | *Hartu pilula bat zortzi orduan behin* |
 | Descansa | *Hartu atseden* |
 | Vuelve dentro de una semana | *Itzuli astebete barru* |
 
@@ -139,6 +139,6 @@ Otra forma muy frecuente, sobre todo cuando algo te duele "ahora mismo":
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Nota cultural:** en Euskal Herria *"botikaria"* (farmacéutico/a) sigue siendo, en muchos pueblos pequeños, la primera consulta para problemas leves: catarros, picaduras, mareos. La farmacia funciona como filtro antes del médico de cabecera.

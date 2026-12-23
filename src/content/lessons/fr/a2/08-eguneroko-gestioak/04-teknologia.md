@@ -151,7 +151,7 @@ Du papier au pixel : la leçon de **technologie quotidienne**. Du vocabulaire qu
 >
 > *— Baietz uste dut… A, ez. **Pasahitza eskatzen dit**.*
 >
-> *— Router-aren azpian dago idatzita. Bai, **denok egiten dugu** hori.* 😄
+> *— Routerraren azpian dago idatzita. Bai, **denok egiten dugu** hori.* 😄
 >
 > *— Eginda! Orain bai. **Eskerrik asko**, teknikari!*
 >

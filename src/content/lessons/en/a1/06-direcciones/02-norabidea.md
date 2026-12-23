@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (turn left) + location with "-an": "semaforoan" (at the traffic light).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" means…'
+  prompt: "\"Zeharkatu\" means…"
   options:
-  - to go straight on
-  - to cross
-  - to turn
-  - to go up
+    - "to go straight on"
+    - "to cross"
+    - "to turn"
+    - "to go up"
   answer: 1
-  explanation: From "zehar" (across). "Zeharkatu kalea / zebrabidea" = to cross the street / the crosswalk.
+  explanation: "From \"zehar\" (across). \"Zeharkatu kalea / zebra-bidea\" = to cross the street / the crosswalk."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Go straight = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: left
-  - eu: eskuina
-    es: right
-  - eu: aurrera
-    es: forward
-  - eu: atzera
-    es: backward
-  - eu: jo ezkerrera
-    es: turn left
-  - eu: jo eskuinera
-    es: turn right
-  - eu: segi aurrera
-    es: go straight
-  - eu: jarraitu zuzen
-    es: continue straight
-  - eu: zeharkatu
-    es: to cross
-  - eu: zebrabidea
-    es: crosswalk
-  - eu: semaforoa
-    es: traffic light
-  - eu: bidegurutzea
-    es: crossing
-  - eu: errepidea
-    es: road
-  - eu: kalea
-    es: street
-  - eu: aldapa
-    es: hill
-  - eu: eskailerak
-    es: stairs
-  - eu: igo
-    es: to go up
-  - eu: jaitsi
-    es: to go down
-  - eu: gertu
-    es: near
-  - eu: urrun
-    es: far
+    - { eu: "ezkerra", es: "left" }
+    - { eu: "eskuina", es: "right" }
+    - { eu: "aurrera", es: "forward" }
+    - { eu: "atzera", es: "backward" }
+    - { eu: "jo ezkerrera", es: "turn left" }
+    - { eu: "jo eskuinera", es: "turn right" }
+    - { eu: "segi aurrera", es: "go straight" }
+    - { eu: "jarraitu zuzen", es: "continue straight" }
+    - { eu: "zeharkatu", es: "to cross" }
+    - { eu: "zebra-bidea", es: "crosswalk" }
+    - { eu: "semaforoa", es: "traffic light" }
+    - { eu: "bidegurutzea", es: "crossing" }
+    - { eu: "errepidea", es: "road" }
+    - { eu: "kalea", es: "street" }
+    - { eu: "aldapa", es: "hill" }
+    - { eu: "eskailerak", es: "stairs" }
+    - { eu: "igo", es: "to go up" }
+    - { eu: "jaitsi", es: "to go down" }
+    - { eu: "gertu", es: "near" }
+    - { eu: "urrun", es: "far" }
 ---
 
 When someone asks you how to get somewhere — or when you get lost and have to ask — you need a handful of imperative verbs and adverbs of direction. In this lesson, we'll cover the essentials.
@@ -153,8 +133,8 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 |---|---|
 | *semaforoa* | traffic light |
 | *bidegurutzea* | crossing, intersection |
-| *zebrabidea* | crosswalk |
-| *biribilgunea* / *errotonda* | roundabout |
+| *zebra-bidea* | crosswalk |
+| *biribilgunea* | roundabout |
 | *aldapa* | hill, slope |
 | *eskailerak* | stairs |
 | *zubia* | bridge |
@@ -165,7 +145,7 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 
 - **Jo ezkerrera bidegurutzean.** — Turn left at the crossing.
 - **Segi aurrera semaforora arte.** — Go straight until the traffic light.
-- **Zeharkatu zebrabidea.** — Cross the crosswalk.
+- **Zeharkatu zebra-bidea.** — Cross the crosswalk.
 - **Igo eskailerak eta sartu eraikinean.** — Go up the stairs and enter the building.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Go down the hill, and then turn right.
 - **Egin atzera; gehiegi joan zara.** — Go back; you've gone too far.
@@ -180,4 +160,4 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Yes, very close. A five-minute walk.
 
-> **Tip:** many directions follow a fixed pattern: imperative (*jo*, *segi*, *zeharkatu*) + place with a suffix (*ezkerrera*, *semaforora*, *zebrabidea*). If you memorize the pattern, you can chain long instructions by combining pieces.
+> **Tip:** many directions follow a fixed pattern: imperative (*jo*, *segi*, *zeharkatu*) + place with a suffix (*ezkerrera*, *semaforora*, *zebra-bidea*). If you memorize the pattern, you can chain long instructions by combining pieces.

@@ -127,7 +127,7 @@ Quauqui sentiments prigonds van damb *izan*:
 
 > *Beldur naiz autoz joateko.* — Aui pòur d'anar en veitura.
 
-## Sentiments damb *NOR-NORI*: *lotsa ematen dit*
+## Sentiments damb *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Ua formula fòrça basca: eth sentiment "te da":
 
@@ -239,7 +239,7 @@ Aguestes son construccions qu'apareishen en quinsevolh examen A2:
 
 Quan te demanden opinar en A2, seguís aguest modèl:
 
-> **1. Nire ustez** + tème + **-(e)la**.
+> **1. Nire ustez**, + opinion (frasa normau). O ben: **Uste dut** + opinion + **-(e)la**.
 >
 > **2. Alde batetik**, + rason1 + **-lako**.
 >

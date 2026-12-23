@@ -120,7 +120,7 @@ curriculum:
 - id: nondik-ablative
   title: 'NONDIK eset: -tik (a mozgás kiindulópontja) — Etxetik nator'
 - id: instrumental-z
-  title: Az eszközhatározó -z közlekedési eszközre és módra (oinez, kotxez, autobusez, trenez, bizikletaz)
+  title: Az eszközhatározó -z közlekedési eszközre és módra (oinez, autoz, autobusez, trenez, bizikletaz)
 - id: route-instructions
   title: Útvonal-utasítások (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)
 - id: home-rooms
@@ -134,7 +134,7 @@ curriculum:
 - id: house-description
   title: A saját lakás leírása (gela kopurua, kokapena, altzariak)
 - id: social-relations
-  title: Társas kapcsolatok (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, koadrila)
+  title: Társas kapcsolatok (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, kuadrilla)
 - id: professions-extended
   title: 'Foglalkozások (bővítés: erizaina, polizia, kazetaria, dendaria, mekanikaria)'
 - id: third-person-introductions
@@ -146,7 +146,7 @@ curriculum:
 - id: prices
   title: Árak és mennyiségek (Zenbat balio du? X euro)
 - id: pintxos
-  title: Jellegzetes bárételek (pintxoa, ogitartekoa, plater konbinatua, razioa)
+  title: Jellegzetes bárételek (pintxoa, ogitartekoa, plater konbinatua, errazioa)
 - id: shops
   title: Bolttípusok (denda, harategia, okindegia, frutadenda, arrandegia, supermerkatua, kutxazaina)
 - id: quantities-units

@@ -100,15 +100,15 @@ Pedir no bar é unha das cousas máis útiles que vas saber dicir en éuscaro. A
 
 Iso resólveche o 80% das situacións. Fíxate en dúas cousas:
 
-1. O substantivo perde o `-a` final cando vai con **bat**: *kafea* → *kafe bat*.
+1. O substantivo perde o `-a` final cando vai con **bat**: *kafea* → *kafe bat*. Se o `-a` é parte da palabra e non o artigo (*gazta*, *tortilla*), queda: *gazta bat*, *tortilla bat*.
 2. **mesedez** colócase ao final, separado por unha pausa.
 
 | Pides | En éuscaro |
 |---|---|
 | Un café | *Kafe bat, mesedez.* |
-| Unha cana | *Zurito bat, mesedez.* |
+| Un zurito (media cana) | *Zurito bat, mesedez.* |
 | Unha auga | *Ur bat, mesedez.* |
-| Un viño tinto | *Ardo gorri bat, mesedez.* |
+| Un viño tinto | *Ardo beltz bat, mesedez.* |
 | Unha sidra | *Sagardo bat, mesedez.* |
 
 ## Variantes con verbos

@@ -130,7 +130,7 @@ Xoolal ñaari anam yi: **lan egin dut** (ak *dut* ndax "liggéey" am na obje ci 
 
 ## Waxtaan bu gàtt
 
-> *— Kaixo Maialen! Zer moduz?*
+> *— Kaixo, Maialen! Zer moduz?*
 >
 > *— Ondo. Eta zu? **Zer egin duzu gaur?***
 >

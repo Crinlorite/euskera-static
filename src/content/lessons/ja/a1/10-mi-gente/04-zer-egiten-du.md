@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: 「病院で働いています」はバスク語でどう言いますか？
+  prompt: "「病院で働いています」はバスク語でどう言いますか？"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = 病院で（位格 -ean）、"lan egiten du" = 働いています（三人称）。'
+  explanation: "\"Ospitalean\" = 病院で（ospitale + 位格 -an）、\"lan egiten du\" = 働いています（三人称）。"
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: パンプローナに住んでいます = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = 住んでいます（直訳：「住んでいる状態です」）。一人称なら "bizi naiz" になります。'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — どの職業が一番ふさわしいですか？'
+  prompt: "\"Berak euskaltegian lan egiten du\" — どの職業が一番ふさわしいですか？"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: euskaltegi（バスク語学校）で働いているなら、教師（irakaslea）である可能性が最も高いです。
+  explanation: "euskaltegi（バスク語学校）で働いているなら、教師（irakaslea）である可能性が最も高いです。"
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: 40歳です = Berrogei urte ___.
@@ -110,7 +110,7 @@ exercises:
 
 | 場所 | 例文 |
 |---|---|
-| ospitala（病院） | *ospitale**an** lan egiten du* |
+| ospitalea（病院） | *ospitale**an** lan egiten du* |
 | eskola（学校） | *eskola**n** lan egiten du* |
 | taberna（バル） | *taberna**n** lan egiten du* |
 | bulegoa（オフィス） | *bulego**an** lan egiten du* |

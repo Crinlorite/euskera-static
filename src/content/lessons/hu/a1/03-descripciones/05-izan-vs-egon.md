@@ -24,14 +24,14 @@ exercises:
   explanation: Tartós tulajdonság → *izan* + `-a` végű melléknév.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: 'Ha azt akarod mondani: "Maialen ma vidám / boldog (ez egy állapot)", ezt használjuk…'
+  prompt: "Ha azt akarod mondani: \"Maialen ma vidám / boldog (ez egy állapot)\", ezt használjuk…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Átmeneti állapot → *egon* + `-a` nélküli szó. A *pozik* a természetes választás.
+  explanation: "Átmeneti állapot → *egon* + `-a` nélküli szó. A *pozik* a természetes választás."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Az apám ideges természetű (ilyen) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Ez valószínűleg a baszk A1 szint legcsúszósabb megkülönböztetése. A mag
 | Ha arról beszélsz… | Ige | A melléknév `-a` végű |
 |---|---|---|
 | **Milyen valaki mindig** (tulajdonság, jellemzés) | **izan** | igen (*alaia*, *altua*) |
-| **Hogy van most** (állapot, pillanat) | **egon** | nem (*pozik*, *nekatuta*) |
+| **Hogy van most** (állapot, pillanat) | **egon** | nem az állapotot jelölő szavaknál (*pozik*, *nekatuta*, *urduri*) |
 
 ## Példapárok
 
@@ -109,7 +109,7 @@ Nézd meg, hogyan változik a választott szó aszerint, hogy tulajdonságról v
 | *Urduria naiz.* (Ideges természetű vagyok) | *Urduri nago.* (Ma ideges vagyok) |
 | *Lasaia da.* (Nyugodt természetű) | *Lasai dago.* (Most nyugodt) |
 | *Ona da.* (Jó ember) | *Ondo dago.* (Jól van) |
-| *Gaixoa da.* (Betegeskedő) | *Gaixorik dago.* (Beteg) |
+| *Gaixotia da.* (Betegeskedő) | *Gaixorik dago.* (Beteg) |
 
 > Vigyázat: az **alaia** és a **pozik** is fordítható "vidám/boldog" jelentéssel, de nem felcserélhetők. Az *alaia* a jellemet írja le; a *pozik* egy pillanatnyi hangulatot.
 
@@ -130,4 +130,4 @@ Nézd meg, hogyan változik a választott szó aszerint, hogy tulajdonságról v
 - **Nolakoa zara?** → írd le a jellemedet / külsődet (*izan*).
 - **Nola zaude?** vagy **Zer moduz?** → mondd el, hogy vagy ma (*egon*).
 
-> **Megjegyzés:** magyarul azt mondjuk, "ideges vagyok", akár természetről, akár pillanatnyi állapotról van szó, és a szó nem változik. Baszkul a szó megváltozik (*urduria* vagy *urduri*). Eleinte nehéz; napi gyakorlással magától jön. Ha egy valódi beszélgetésben bizonytalan vagy, biztonságos megoldás az *egon* egy változatlan alakú szóval: *haserre nago*, *triste nago*, *nekatuta nago* — ezek mindig működnek.
+> **Megjegyzés:** magyarul azt mondjuk, "ideges vagyok", akár természetről, akár pillanatnyi állapotról van szó, és a szó nem változik. Baszkul a szó megváltozik (*urduria* vagy *urduri*). Eleinte nehéz; napi gyakorlással magától jön. Ha egy valódi beszélgetésben bizonytalan vagy, biztonságos megoldás az *egon* ezek egyik névelő nélküli alakjával: *haserre nago*, *triste nago*, *nekatuta nago* — ezek mindig működnek.

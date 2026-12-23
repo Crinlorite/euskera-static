@@ -49,10 +49,9 @@ exercises:
   explanation: 'Les prévisions utilisent *egin* au futur : euria/elurra **egingo du**. Remarque : en basque, le temps « fait » de la pluie.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Il fait très froid = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Les phénomènes avec *egin* au présent d''habitude : hotz/bero handia **egiten du** (il fait très froid/chaud).'
+  prompt: "Il fait très froid = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Les phénomènes avec *egin* au présent d'habitude : hotz/bero handia **egiten du** (il fait très froid/chaud). Pour « en ce moment », *ari* convient aussi : hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Autres tournures avec leur propre verbe :
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

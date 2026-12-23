@@ -116,7 +116,7 @@ exercises:
 | نهاية المكان | النمط | مثال |
 |---|---|---|
 | -a (أصلية، مثل *Donostia*) | + n | Donostia → **Donostian** |
-| حرف علة بدون -a في النهاية (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| حرف علة بدون -a في النهاية (*mendi*، *kale-*، *Bilbo*) | + an (أسماء عامة) / + n (أسماء علم) | mendi → **mendian**؛ Bilbo → **Bilbon** |
 | حرف ساكن (*Madril*, *lur*) | + en (أسماء العلم) / + ean (الأسماء الشائعة) | Madril → **Madrilen**; lur → **lurrean** |
 
 > تنبيه للكلمات مثل *kale* (شارع): عندما تأخذ أداة التعريف *kalea* ("الشارع")، تُحذف `-a` من أداة التعريف قبل إضافة اللاحقة: *kalea* → *kale-an* = **kalean** ("في الشارع").

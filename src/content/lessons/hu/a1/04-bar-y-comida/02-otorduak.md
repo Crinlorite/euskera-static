@@ -32,10 +32,9 @@ exercises:
   explanation: 'A *hamaiketakoa* (szó szerint: "a tizenegy órai") ez a délelőtti tízórai, nagyon baszk szokás.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Enni (ige) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = enni. A főnévi igenév alapalakja.'
+  prompt: "Enni (ige) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = enni (általában). A főnévi igenév alapalakja. A déli étkezésre a *bazkaldu* is jó."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Inni (ige) = ___.

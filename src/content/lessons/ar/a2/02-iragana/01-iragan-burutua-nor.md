@@ -93,7 +93,7 @@ exercises:
 
 أنت تعرف بالفعل **الماضي القريب** (*joan naiz*, *jan dut*) من المستوى A1. في المستوى A2، ستخطو خطوة حاسمة: **الماضي التام** (*iragan burutua*). إنه يعادل "كنت / فعلت / قلت" الذي تستخدمه لسرد أحداث منتهية، بعيدة أو مضى عليها وقت طويل.
 
-يركز هذا الدرس الأول على أفعال NOR: **izan** و **egon** في صيغة الماضي.
+يركز هذا الدرس الأول على أفعال NOR: **izan** و **egon** في صيغة الماضي. انتبه: *nintzen, zinen, zen…* هي أيضًا الفعل المساعد الذي يُكوَّن به الماضي التام لأفعال NOR: **اسم المفعول + nintzen** (*joan nintzen* = ذهبت، *etorri zen* = جاء، *egon ginen* = بقينا).
 
 ## ماضي الفعل *izan* (يكون)
 
@@ -106,7 +106,7 @@ exercises:
 | zuek | **zineten** | كنتم / كنتن |
 | haiek | **ziren** | كانوا / كن |
 
-> نصيحة: يظهر الحرف **n** في نهاية جميع الصيغ (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). إنها العلامة الكلاسيكية للماضي في اللغة الباسكية.
+> نصيحة: يظهر الحرف **n** في نهاية جميع الصيغ (nintze**n**، zine**n**، ze**n**، gine**n**، zinete**n**، zire**n**). إنها العلامة الكلاسيكية للماضي في اللغة الباسكية.
 
 ## ماضي الفعل *egon* (يكون/يتواجد) — الصيغة التركيبية
 
@@ -121,7 +121,7 @@ exercises:
 | zuek | **zeundeten** | كنتم / كنتن (متواجدين/ات) |
 | haiek | **zeuden** | كانوا / كن (متواجدين/ات) |
 
-> في الحديث اليومي، من الصحيح أيضًا استخدام **egon nintzen / egon zen** إلخ، مع فعل مساعد. تبدو الصيغ التركيبية أكثر أناقة أو أدبية، لكنك ستسمعها كثيرًا.
+> انتبه: *nengoen* تعني "كنتُ" (كيف كنت أو أين كنت في تلك اللحظة). وللتعبير عن "مكثتُ" (حدث منتهٍ) يُستخدم اسم المفعول + الفعل المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (كنت في البيت أمس ورنّ الهاتف) / *Atzo egun osoan etxean **egon nintzen*** (مكثت في البيت طوال يوم أمس).
 
 ## التمييز: *izan* في الماضي مقابل *egon* في الماضي
 
@@ -171,6 +171,6 @@ exercises:
 
 ## نص قصير
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **ملاحظة:** في هذا المقطع، تجتمع صيغ مثل *zen* (كان/كانت)، *zegoen* (كان/كانت متواجداً/ة) وصيغ أخرى سنتناولها في الدروس القادمة. هذا هو جوهر الوحدة الثانية: ربط صيغ الماضي معًا للسرد.

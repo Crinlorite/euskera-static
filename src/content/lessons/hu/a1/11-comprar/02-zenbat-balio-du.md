@@ -41,10 +41,9 @@ exercises:
   explanation: A *Zenbat da?* a rövid és nagyon gyakori formula a "mennyi lesz?" kérdésre a vásárlás végén.
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"A kilója 5 euró" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: 'Az "X euróba kerül" árakhoz a többes számú inesszívuszt használjuk: *eurotan* ("eurókban").'
+  prompt: "\"A kilója 5 euró\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "Az \"X euróba kerül\" árakhoz a névelő nélküli inesszívuszt használjuk, mert szám áll előtte: *eurotan* (\"eurókban\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ Két gyakori szerkezet van:
 - **Kiloa X eurotan dago** — A kilója X euró.
    - *Kiloa hamar eurotan dago.* → A kilója 10 euró.
 
-> Az *Eurotan* jelentése "eurókban" (többes számú inesszívusz). A hétköznapi beszédben az is nagyon gyakori, hogy egyszerűen ige nélkül mondják: "*Hamar euro*".
+> Az *Eurotan* jelentése "eurókban" (névelő nélküli inesszívusz, mert szám áll előtte). A hétköznapi beszédben az is nagyon gyakori, hogy egyszerűen ige nélkül mondják: "*Hamar euro*", akárcsak magyarul.
 
 ## Ha drágának vagy olcsónak találod
 

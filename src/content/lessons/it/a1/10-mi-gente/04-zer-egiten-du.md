@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Come si dice "Lavora in ospedale"?
+  prompt: "Come si dice \"Lavora in ospedale\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = in ospedale (locativo -ean), "lan egiten du" = lavora (3ª persona).'
+  explanation: "\"Ospitalean\" = in ospedale (ospitale + locativo -an), \"lan egiten du\" = lavora (3ª persona)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Vive a Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = vive (letteralmente: "sta vivendo"). Per la 1ª persona sarebbe "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — A quale professione si addice di più?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — A quale professione si addice di più?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Se lavora in un euskaltegi, è molto probabile che sia insegnante (irakaslea).
+  explanation: "Se lavora in un euskaltegi, è molto probabile che sia insegnante (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Ha 40 anni = Berrogei urte ___.
@@ -110,7 +110,7 @@ Il suffisso **`-(e)an`** ("in") lo conosci già dall'unità sul quartiere e sull
 
 | Luogo | Frase |
 |---|---|
-| ospitala (ospedale) | *ospitale**an** lan egiten du* |
+| ospitalea (ospedale) | *ospitale**an** lan egiten du* |
 | eskola (scuola) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (ufficio) | *bulego**an** lan egiten du* |

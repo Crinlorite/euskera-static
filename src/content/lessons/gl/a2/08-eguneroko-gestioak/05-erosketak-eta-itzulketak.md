@@ -22,14 +22,14 @@ exercises:
   explanation: 'O *-egi* da unidade 04 (gehiegi/gutxiegi) aplicado á talla: handi**egi**a = demasiado grande; txiki**egi**a = demasiado pequena.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Queres devolver algo e recuperar os cartos. Dis…
+  prompt: "Queres devolver algo e recuperar os cartos. Dis…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = devolver os cartos. *Itzuli* é o verbo estrela da lección: devolver E volver.'
+  explanation: "*Dirua itzuliko didazue?* = devolvédesme os cartos? *Itzuli* é o verbo estrela da lección: devolver E volver. Ollo: *Dirua itzuli nahi nuke* sería \"(eu) querería devolver os cartos\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Para cambiar ou devolver algo, case sempre che pedirán…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = o tícket/recibo. Sen tícket non hai paraíso (nin devolución).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Podo probar estes pantalóns? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = probar(se). Con ahalera: probatu **ditzaket** (plural: a peza de roupa "praka" vai en plural, como en galego).'
+  prompt: "Podo probar estes pantalóns? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = probar(se). Con ahalera: probatu **ditzaket** ou, coa raíz, **proba ditzaket** (plural: a peza de roupa \"praka\" vai en plural, como en galego)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Quédame pequeno; quero cambialo = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: probar(se)
-  - eu: probalekua
-    es: o probador
-  - eu: neurria / talla
-    es: a talla
-  - eu: ondo geratzen zait
-    es: quédame ben
-  - eu: txikiegia
-    es: demasiado pequeno
-  - eu: handiegia
-    es: demasiado grande
-  - eu: aldatu
-    es: cambiar
-  - eu: itzuli
-    es: devolver
-  - eu: dirua itzuli
-    es: devolver os cartos
-  - eu: tiketa
-    es: o tícket
-  - eu: merkealdiak
-    es: as rebaixas
-  - eu: deskontua
-    es: o desconto
-  - eu: beste kolore batean
-    es: noutra cor
-  - eu: akats bat dauka
-    es: ten un defecto
+    - { eu: "probatu", es: "probar(se)" }
+    - { eu: "probagela", es: "o probador" }
+    - { eu: "neurria / talla", es: "a talla" }
+    - { eu: "ondo geratzen zait", es: "quédame ben" }
+    - { eu: "txikiegia", es: "demasiado pequeno" }
+    - { eu: "handiegia", es: "demasiado grande" }
+    - { eu: "aldatu", es: "cambiar" }
+    - { eu: "itzuli", es: "devolver" }
+    - { eu: "dirua itzuli", es: "devolver os cartos" }
+    - { eu: "tiketa", es: "o tícket" }
+    - { eu: "merkealdiak", es: "as rebaixas" }
+    - { eu: "deskontua", es: "o desconto" }
+    - { eu: "beste kolore batean", es: "noutra cor" }
+    - { eu: "akats bat dauka", es: "ten un defecto" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar r
 | Galego | Éuscaro |
 |---|---|
 | Podo probalo? | *Probatu dezaket?* |
-| O probador | *probalekua* |
+| O probador | *probagela* |
 | A talla | *neurria / talla* |
 | Que talla usas? | *Zein neurri erabiltzen duzu?* |
 | Quédame ben / mal | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar r
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Fíxate no NOR-NORI-NORK encadeado: *itzuliko didazue* (devolverédesmo), *itzul
 
 ## Rebaixas e prezos (repaso con chispa)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Hai rebaixas: todo ao 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Hai rebaixas: todo ao 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Co desconto, só 19,95 €.
 >

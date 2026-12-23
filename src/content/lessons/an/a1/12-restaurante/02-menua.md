@@ -130,7 +130,7 @@ O cambrero gosa preguntar:
 Ensaladas, sopas y legumbres son habituals:
 
 - *entsalada mistoa* — ensalada mixta
-- *errusiar entsalada* — ensaladeta rusa
+- *entsalada errusiarra* — ensaladeta rusa
 - *zopa* — sopa
 - *porrusalda* — sopa de puerros y trunfa
 - *babarrunak* — fesols
@@ -160,7 +160,8 @@ Postres clasicos en os jatetxeak bascos:
 
 ## Edariak (bebidas)
 
-- *ardo gorria / beltza* — vin tinto / negro
+- *ardo beltza* — vin tinto
+- *ardo gorria* — vin rosau u clarete
 - *ardo zuria* — vin blanco
 - *garagardoa* — cervesa
 - *sagardoa* — sidra

@@ -82,7 +82,7 @@ Für die Herkunft verwendest du **Nongoa zara?** und antwortest mit dem Ort + Su
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Nach einem Konsonanten wird das Suffix orthographisch angepasst (*Madril* → *Madrilgoa*). Mit etwas Übung kommt das von allein.
+> Nach **-n** oder **-l** wird das *k* des Suffixes zu *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Nach den übrigen Konsonanten bleibt es *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Mit etwas Übung kommt das von allein.
 
 ## Wohnsitz: Non bizi zara? → ...n bizi naiz
 

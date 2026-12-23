@@ -48,11 +48,9 @@ exercises:
   explanation: 'Az *Arrandegia* az *arrain* (hal) szóból jön. A *-ra* toldalék a célt jelöli: "a halboltba megyek".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: A hentesüzlet = ___ (teljes szó, egyes számban, névelővel).
-  answers:
-  - harategia
-  - Harategia
-  explanation: A *haragi* (hús) + *-tegi* (hely, a *-degi* változata) + *-a* (névelő) szavakból.
+  prompt: "A hentesüzlet = ___ (teljes szó, egyes számban, névelővel)."
+  answers: ["harategia", "Harategia"]
+  explanation: "A *haragi* (hús) + *-tegi* (hely; egyes szavakban, *n* vagy *l* után, *-degi*) + *-a* (névelő) szavakból."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Ha Euskal Herriában bevásárolni mész, minden terméknek általában megvan a
 | *hipermerkatua* | hipermarket | nagy áruházak |
 | *azoka* / *plaza* | piac / piactér | különféle standok |
 
-## A rejtett nyom: *-degi*
+## A rejtett nyom: *-tegi* / *-degi*
 
-Sok bolt neve **-degi** végződésű; ez egy régi toldalék, jelentése "hely, ahol … van":
+Sok bolt neve **-tegi** végződésű (vagy **-degi** *n* vagy *l* után, mint az *okindegi* és az *arrandegi*); ez egy régi toldalék, jelentése "hely, ahol … van":
 
 - *ogi* (kenyér) → **okindegia** (pékség)
 - *haragi* (hús) → **harategia** (hentesüzlet)
 - *arrain* (hal) → **arrandegia** (halbolt)
 - *gozo* (édes) → **gozotegia** (cukrászda)
 
-> Ha rájössz a *-degi* mintára, más boltokat is felismersz, még ha korábban nem is láttad őket.
+> Ha rájössz a *-tegi* / *-degi* mintára, más boltokat is felismersz, még ha korábban nem is láttad őket.
 
 ## Más hasznos helyek
 

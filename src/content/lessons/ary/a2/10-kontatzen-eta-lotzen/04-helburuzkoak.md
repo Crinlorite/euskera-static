@@ -32,14 +32,14 @@ exercises:
   explanation: 'حركة + **-tzera**: ikastera etorri naiz (جيت نتعلم)، bazkaltzera noa (غادي ناكل).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"جيت نعاونك" = …'
+  prompt: "\"جيت نعاونك\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (حركة) + laguntz**era** = جيت نعاون(ك). الأخرين: "هادي باش نعاونك"، "عاونتك" و"نتا اللي كتعاوني".'
+  explanation: "Etorri (حركة) + laguntz**era** = جيت نعاون(ك). الأخرين: \"هادي باش نعاونك\"، \"عاونتك\" و\"نتا اللي كتعاوني\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: خاصني نظاظر باش نقرا = betaurrekoak behar ditut ___.

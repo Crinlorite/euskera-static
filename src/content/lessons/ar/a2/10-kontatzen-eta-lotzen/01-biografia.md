@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" تعني...'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" تعني..."
   options:
-  - في عام 1990 كنت أعيش في فيتوريا
-  - ولدت عام 1990 في فيتوريا
-  - انتقلت إلى فيتوريا عام 1990
-  - عملت في فيتوريا حتى عام 1990
+    - "في عام 1990 كنت أعيش في فيتوريا"
+    - "ولدت عام 1990 في فيتوريا"
+    - "انتقلت إلى فيتوريا عام 1990"
+    - "عملت في فيتوريا حتى عام 1990"
   answer: 1
-  explanation: '*Jaio* = يولد: jaio nintzen = ولدتُ. مع السنة في صيغة inesivo: 1990**ean** (في 1990).'
+  explanation: "*Jaio* = يولد: jaio nintzen = ولدتُ. مع السنة في صيغة inesivo: 1990**ean** (في 1990؛ *hamar* ينتهي بحرف ساكن: قارن مع 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: ما هو الترتيب الطبيعي للسيرة الذاتية؟
@@ -109,7 +109,7 @@ exercises:
 
 ## التواريخ والحقب الزمنية
 
-> *1990**ean** jaio nintzen.* — ولدت عام 1990. (السنة + -ean)
+> *1990**ean** jaio nintzen.* — ولدت عام 1990. (السنة + *-ean* إذا انتهى الرقم بحرف ساكن عند قراءته، مثل 1990ean؛ و*-an* إذا انتهى بحرف علة، مثل 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — في شبابه عاش في بنبلونة.
 >

@@ -127,7 +127,7 @@ Néhány mély érzés az *izan* igével áll:
 
 > *Beldur naiz autoz joateko.* — Félek autóval menni.
 
-## Érzések *NOR-NORI* szerkezettel: *lotsa ematen dit*
+## Érzések az *eman*nal (NOR-NORI-NORK): *lotsa ematen dit*
 
 Nagyon baszkos formula: az érzés "ad neked" valamit:
 
@@ -239,7 +239,7 @@ Ezek a szerkezetek minden A2-es vizsgán előfordulnak:
 
 Ha az A2 szinten véleményt kérnek tőled, kövesd ezt a sablont:
 
-> **1. Nire ustez** + téma + **-(e)la**.
+> **1. Nire ustez**, + vélemény (rendes mondat). Vagy: **Uste dut** + vélemény + **-(e)la**.
 >
 > **2. Alde batetik**, + 1. ok + **-lako**.
 >

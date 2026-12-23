@@ -102,7 +102,7 @@ To talk about plans, you need to master time markers. Here are the ones for the 
 | *gaur* | today |
 | *bihar* | tomorrow |
 | *etzi* | the day after tomorrow |
-| *etziluma / etzidamu* | "the day after the day after tomorrow" (rarely used) |
+| *etzidamu* | "the day after the day after tomorrow" (rarely used) |
 
 Three short words (*atzo, gaur, bihar*) and *etzi* — with these, you can handle almost any daily conversation about dates.
 

@@ -97,15 +97,15 @@ Para os seis verbos sintéticos principais, o passado na 1ª e 3ª pessoa fica a
 | *eduki* (ter) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> O que eles têm em comum: começam com **n-** (eu) ou **z-** (3ª pessoa, você formal ou vocês) e terminam em **-en**. É o padrão geral do passado sintético.
+> O que eles têm em comum: começam com **n-** (eu) ou **z-** (3ª pessoa, você formal ou vocês) e terminam em **-n**, a marca de passado: quase sempre **-en** (*nentorren, nengoen, nekien*) e **-an** quando a raiz termina em *-a* (*nindoan, neukan*). É o padrão geral do passado sintético.
 
-## *Joan* (ir) — passado completo
+## *Joan* (ir)
 
 | Pronome | Forma | Português |
 |---|---|---|
-| ni | **nindoan** | ia / estava indo |
-| zu | **zindoazen** | ias / estavas indo |
-| hura | **zihoan** | ia / estava indo |
+| ni | **nindoan** | ia |
+| zu | **zindoazen** | ia |
+| hura | **zihoan** | ia |
 | gu | **gindoazen** | íamos / estávamos indo |
 | zuek | **zindoazten** | íeis / estáveis indo |
 | haiek | **zihoazen** | iam / estavam indo |
@@ -159,6 +159,6 @@ Outros verbos sintéticos NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) aparece
 
 ## Mini-texto
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Nota pedagógica:** não é preciso dominar todas as formas sintéticas no nível A2. O importante é **reconhecê-las** quando aparecem e saber usar pelo menos *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. O resto será fixado com a leitura.

@@ -114,7 +114,7 @@ Para perguntar as horas, usa-se **Zer ordu da?** ("que horas são?").
 
 ## O sufixo `-ak`
 
-De onde vem esse **-ak** final? É o plural basco (você o viu em *gurasoak*, *aiton-amonak*). Aqui também: *bost* (cinco) → *bostak* ("as cincos") + *dira* ("são").
+De onde vem esse **-ak** final? É o plural basco (você o viu em *gurasoak*, *aitona-amonak*). Aqui também: *bost* (cinco) → *bostak* ("as cincos") + *dira* ("são").
 
 > **Nota:** muitas pessoas usam o formato de 12 horas para dizer as horas, assim como em português. Para distinguir entre manhã e tarde, basta adicionar *goizeko* (da manhã) ou *arratsaldeko* (da tarde) antes: *goizeko zortziak* (as oito da manhã). Veremos isso na lição 3.
 

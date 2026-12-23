@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — incassare; *al* — particella interrogativa; *didazu* — "(tu) a me". Forma cortese.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Posso pagare con la carta?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — pagare. *Ordain dezaket?* — "posso pagare?".'
+  prompt: "\"Posso pagare con la carta?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — pagare. *Ordain dezaket?* — \"posso pagare?\". Va bene anche *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Non ho resto" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "ho" (da *eduki*). Con la negazione + oggetto indefinito → *kanbio**rik***.'
+  prompt: "\"Non ho resto\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"ho\" (da *eduki*); va bene anche *dut*. Con la negazione + oggetto indefinito → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

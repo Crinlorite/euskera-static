@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: 바스크어로 "와"(한 사람에게, 비격식)라고 말하려면, 어떤 형태를 사용하나요?
+  prompt: "바스크어로 한 사람(zu)에게 \"와\"라고 말하려면, 어떤 형태를 사용하나요?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz*는 *etorri*(오다) 동사의 *zu*에 대한 명령법 통합형입니다. 명령이나 요청 시 자연스럽게 사용되는 형태입니다.'
+  explanation: "*Zatoz*는 *etorri*(오다) 동사의 *zu*에 대한 명령법 통합형입니다. 명령이나 요청 시 자연스럽게 사용되는 형태입니다."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez"는... 라는 뜻입니다.'
@@ -33,10 +33,9 @@ exercises:
   explanation: '가장 많이 쓰이는 긍정 명령법은 단순히 분사 형태로 만듭니다: *hartu*(잡아), *eseri*(앉아). "부탁합니다"는 *mesedez*입니다.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: 물 좀 건네주세요 = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "나에게 줘" (*eman* 동사의 NOR-NORI-NORK 명령법 형태로, *zu*에게 말하며 *niri*를 향하는 경우).'
+  prompt: "물 좀 주세요 = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"나에게 줘\" (*eman* 동사의 NOR-NORI-NORK 명령법 형태로, *zu*에게 말하며 *niri*를 향하는 경우). 분사만으로도 됩니다: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ exercises:
 |---|---|---|
 | *etorri* (오다) | **Zatoz** | **Zatozte** |
 | *joan* (가다) | **Zoaz** | **Zoazte** |
-| *ekarri* (가져오다) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (가져오다) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (가져가다) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (있다/머무르다) | **Egon** / **Lasai** (진정해!) | **Egon** |
+| *egon* (있다/머무르다) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **문화 노트:** 바스크어에서 명령법의 **명령조** 어감은 완곡한 표현("~해줄 수 있니...?")보다는 억양과 문맥으로 완화됩니다. 명령에 *mesedez*를 덧붙이거나 미소를 짓는 것만으로도 충분한 경우가 많습니다. 더 정중한 표현을 원한다면 *eman ahal didazu...?*(나에게 줄 수 있니...?)라고 말하세요.
+> **문화 노트:** 바스크어에서 명령법의 **명령조** 어감은 완곡한 표현("~해줄 수 있니...?")보다는 억양과 문맥으로 완화됩니다. 명령에 *mesedez*를 덧붙이거나 미소를 짓는 것만으로도 충분한 경우가 많습니다. 더 정중한 표현을 원한다면 미래형으로 물어보세요: *emango didazu...?* / *emango al didazu...?* (줄래...?, 줄 거니...?).

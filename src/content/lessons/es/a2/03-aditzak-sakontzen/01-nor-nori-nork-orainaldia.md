@@ -25,7 +25,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Le he comprado un regalo a Ainara = Ainarari opari bat erosi ___ .'
     answers: [diot]
-    explanation: '*Diot* = NOR-NORI-NORK 1ª pers. con NORI=él/ella. Y *Ainarari* lleva la marca NORI -ari.'
+    explanation: '*Diot* = NOR-NORI-NORK 1ª pers. con NORI=él/ella. Y *Ainarari* lleva la marca NORI: *Ainara* + *-ri*.'
   - id: ex-a2-ad1-fc
     type: flashcards
     cards:
@@ -117,7 +117,7 @@ Si el objeto es **plural** ("los"), la forma cambia. Para A2 conviene reconocer 
 
 El sujeto de NOR-NORI-NORK es ergativo (igual que en NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander le ha dado un regalo a Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander le ha dado un regalo a Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — El abuelo le ha contado una historia al hijo.
 

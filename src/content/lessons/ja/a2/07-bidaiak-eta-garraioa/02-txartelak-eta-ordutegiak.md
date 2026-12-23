@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = ホーム。Euskotren（バスク鉄道）やRenfe（スペイン国鉄）の構内放送で一日中繰り返されています：*2. nasatik aterako da*（2番ホームから出発します）。'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: 「次の電車は何時に出ますか？」 = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera*（出る）の現在習慣形：zer ordutan **ateratzen** da? 到着の場合は *iristen da* です。'
+  prompt: "「次の電車は何時に出ますか？」 = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera*（出る）の現在習慣形：zer ordutan **ateratzen** da? 到着の場合は *iristen da* です。"
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: 「バスは遅れています」 = autobusa berandu ___.
@@ -135,7 +134,7 @@ exercises:
 | 日本語 | バスク語 |
 |---|---|
 | 遅れている | *berandu dabil* |
-| 時間通りに着く | *garaiz iritsi da* |
+| 時間通りに着いた | *garaiz iritsi da* |
 | 運休になった | *bertan behera geratu da* |
 | ストライキがある | *greba dago* |
 

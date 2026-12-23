@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: a roupa
-  - eu: oinetakoak
-    es: o calzado
-  - eu: osagarriak
-    es: os complementos
-  - eu: gerrikoa
-    es: o cinto
-  - eu: eskularruak
-    es: as luvas
-  - eu: lepokoa
-    es: o colar / a bufanda
-  - eu: bufanda
-    es: a bufanda
-  - eu: txapela
-    es: a boina
-  - eu: kapela
-    es: o chapeu
-  - eu: neurria
-    es: o talle / a medida
-  - eu: probatu
-    es: probar
-  - eu: aldagela
-    es: o probador
-  - eu: etxebizitza
-    es: a vivenda
-  - eu: pisua
-    es: o piso
-  - eu: alokairuan
-    es: en alugueiro
-  - eu: salgai
-    es: á venda
-  - eu: jabea
-    es: o propietario
-  - eu: maizterra
-    es: o inquilino
-  - eu: auzoa
-    es: o barrio
-  - eu: lorategia
-    es: o xardín
-  - eu: terraza
-    es: a terraza
-  - eu: garajea
-    es: o garaxe
+    - { eu: "jantziak", es: "a roupa" }
+    - { eu: "oinetakoak", es: "o calzado" }
+    - { eu: "osagarriak", es: "os complementos" }
+    - { eu: "gerrikoa", es: "o cinto" }
+    - { eu: "eskularruak", es: "as luvas" }
+    - { eu: "lepokoa", es: "o colar / a bufanda" }
+    - { eu: "bufanda", es: "a bufanda" }
+    - { eu: "txapela", es: "a boina" }
+    - { eu: "kapela", es: "o chapeu" }
+    - { eu: "neurria", es: "o talle / a medida" }
+    - { eu: "probatu", es: "probar" }
+    - { eu: "probagela", es: "o probador" }
+    - { eu: "etxebizitza", es: "a vivenda" }
+    - { eu: "pisua", es: "o piso" }
+    - { eu: "alokairuan", es: "en alugueiro" }
+    - { eu: "salgai", es: "á venda" }
+    - { eu: "jabea", es: "o propietario" }
+    - { eu: "maizterra", es: "o inquilino" }
+    - { eu: "auzoa", es: "o barrio" }
+    - { eu: "lorategia", es: "o xardín" }
+    - { eu: "terraza", es: "a terraza" }
+    - { eu: "garajea", es: "o garaxe" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ No A1 viches o vocabulario básico de **roupa** e **casa**. No A2 amplías a rex
 | Tes un talle máis grande? | *Neurri **handiagorik** baduzu?* |
 | Un talle máis pequeno, por favor | *Neurri txikiago bat, mesedez* |
 | Podo probalo? | *Proba dezaket?* |
-| O probador | *Aldagela* |
+| O probador | *Probagela* |
 | Canto custa? | *Zenbat balio du?* |
 | Está rebaixado | *Beherapenetan dago* |
 | Lévoo | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ No A1 viches o vocabulario básico de **roupa** e **casa**. No A2 amplías a rex
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

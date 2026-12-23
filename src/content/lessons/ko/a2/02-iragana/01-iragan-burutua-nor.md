@@ -93,7 +93,7 @@ exercises:
 
 A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니다. A2에서는 결정적인 단계인 **완료 과거**(*iragan burutua*)를 배웁니다. 이것은 종결되었거나 시간상으로 먼 사건을 서술할 때 사용하는 "~였다 / ~에 있었다 / 했다 / 말했다"와 같은 의미입니다.
 
-이번 첫 번째 강의에서는 NOR 동사, 즉 **izan**과 **egon**의 과거형에 초점을 맞춥니다.
+이번 첫 번째 강의에서는 NOR 동사, 즉 **izan**과 **egon**의 과거형에 초점을 맞춥니다. 주의: *nintzen, zinen, zen…*은 NOR 동사의 완료 과거를 만드는 조동사이기도 합니다. **분사 + nintzen** (*joan nintzen* = 갔다, *etorri zen* = 왔다, *egon ginen* = 있었다).
 
 ## *izan* (ser)의 과거형
 
@@ -106,7 +106,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 | zuek | **zineten** | ~였다 / ~이었다 |
 | haiek | **ziren** | ~였다 / ~이었다 |
 
-> 팁: 모든 형태(n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**)의 끝에 **n**이 나타납니다. 이것은 바스크어에서 과거를 나타내는 전형적인 표시입니다.
+> 팁: 모든 형태(nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**)의 끝에 **n**이 나타납니다. 이것은 바스크어에서 과거를 나타내는 전형적인 표시입니다.
 
 ## *egon* (estar)의 과거형 — 통합형
 
@@ -121,7 +121,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 | zuek | **zeundeten** | ~에 있었다 |
 | haiek | **zeuden** | ~에 있었다 |
 
-> 일상 대화에서는 조동사를 사용한 **egon nintzen / egon zen** 등도 유효합니다. 통합형은 더 정중하거나 문학적으로 들리지만, 자주 듣게 될 것입니다.
+> 주의: *nengoen*은 "있었다"(그 순간의 상태나 장소)입니다. 끝난 사실("머물렀다")에는 분사 + 조동사를 씁니다: **egon nintzen / egon zen** 등. 비교해 보세요. *Atzo etxean **nengoen**, eta telefonoak jo zuen* (어제 집에 있었는데 전화가 울렸다) / *Atzo egun osoan etxean **egon nintzen*** (어제 하루 종일 집에 있었다).
 
 ## 구분: 과거형 *izan* vs 과거형 *egon*
 
@@ -171,6 +171,6 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 
 ## 짧은 글
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **참고:** 이 단락에는 *zen* (였다), *zegoen* (있었다) 및 다음 강의에서 배울 다른 형태들이 함께 사용됩니다. 이것이 바로 서술을 위해 과거형들을 엮어 나가는 2단원의 핵심입니다.

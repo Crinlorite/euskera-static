@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — wikën, ci baat yi "jeexitalu ayubés".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Dem naa jimnas altine" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* ci bés yi mooy teg bés bi. *Astelehenean* — "altine".'
+  prompt: "\"Dem naa barabu sport altine\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* ci bés yi mooy teg bés bi. *Astelehenean* — \"altine\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Bépp altine" = ___'
@@ -105,7 +103,7 @@ Balaa nga wax ci plan ak ajeenda, seetati bés yi ci ayubés, te jàng boole lee
 | *larunbata* | gaawu | larun + bata |
 | *igandea* | dibéer | bésu màggal bu cosaan |
 
-> **Ndimbal bu xel:** baat bi **aste** (ayubés) feeñ na ci ndoortel bés yu liggéey. *Astelehen-, astear-, asteazken-* xaw nañu waññ ci baat ndoorte, digg ak jeexitalu ayubés.
+> **Ndimbal bu xel:** baat bi **aste** (ayubés) feeñ na ci ndoortel bés yu liggéey. *Astelehen-, astearte-, asteazken-* xaw nañu waññ ci baat ndoorte, digg ak jeexitalu ayubés.
 
 ## Wax "altine" — sufiks (suffixe) `-(e)an`
 
@@ -117,7 +115,7 @@ Ngir teg bés ci dara, yokk `-(e)an` ci bés bi:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Ngir lu faral a am:
 - *larunbatero* — bépp gaawu
 - *egunero* — bépp bés
 - *astero* — bépp ayubés
-- *astebururo* — bépp wikën
+- *asteburuero* — bépp wikën
 
 ## Bés + jëf: ay misaal
 
 | Euskera | Wolof |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Altine dem naa jimnas. |
+| *Astelehenean kiroldegira noa.* | Altine dem naa barabu sport. |
 | *Asteartean euskara klasea dut.* | Talaata am naa njàngu euskera. |
 | *Ostiralean parranda egiten dugu.* | Àjjuma génn nanu ngir xaaju. |
 | *Larunbatean familiaren etxera joango naiz.* | Gaawu dinaa dem kër njaboot gi. |

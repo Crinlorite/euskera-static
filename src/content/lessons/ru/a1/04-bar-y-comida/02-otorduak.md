@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (дословно: «тот, что в одиннадцать») — это второй завтрак, очень распространённый баскский обычай.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Есть (глагол) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = есть. Основная форма инфинитива.'
+  prompt: "Есть (глагол) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = есть (вообще). Основная форма инфинитива. Для обеда в середине дня подходит и *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Пить (глагол) = ___.

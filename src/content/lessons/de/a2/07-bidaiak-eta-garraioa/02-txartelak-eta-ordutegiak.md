@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = der Bahnsteig. Die Durchsagen von Euskotren und Renfe wiederholen es den ganzen Tag: *2. nasatik aterako da* (er/sie/es wird von Bahnsteig 2 abfahren).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: Um wie viel Uhr fährt der nächste Zug ab? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (abfahren/hinausgehen) im regelmäßigen Präsens: zer ordutan **ateratzen** da? Für die Ankunft: *iristen da*.'
+  prompt: "Um wie viel Uhr fährt der nächste Zug ab? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (abfahren/hinausgehen) im regelmäßigen Präsens: zer ordutan **ateratzen** da? Für die Ankunft: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Der Bus hat Verspätung = autobusa berandu ___.
@@ -135,7 +134,7 @@ Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwend
 | Deutsch | Baskisch |
 |---|---|
 | Er/Sie/Es hat Verspätung | *berandu dabil* |
-| Er/Sie/Es kommt pünktlich an | *garaiz iritsi da* |
+| Er/Sie/Es ist pünktlich angekommen | *garaiz iritsi da* |
 | Er/Sie/Es wurde gestrichen | *bertan behera geratu da* |
 | Es wird gestreikt | *greba dago* |
 

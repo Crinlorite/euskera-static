@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (chira a la ezquierda) + ubicación con "-an": "semaforoan" (en o semaforo).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" significa…'
+  prompt: "\"Zeharkatu\" significa…"
   options:
-  - seguir dreito
-  - cruzar
-  - girar
-  - puyar
+    - "seguir dreito"
+    - "cruzar"
+    - "girar"
+    - "puyar"
   answer: 1
-  explanation: De "zehar" (a traviés). "Zeharkatu kalea / zebrabidea" = cruzar a carrera / o paso de cebra.
+  explanation: "De \"zehar\" (a traviés). \"Zeharkatu kalea / zebra-bidea\" = cruzar a carrera / o paso de cebra."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Sigue dreito = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: ezquierda
-  - eu: eskuina
-    es: dreita
-  - eu: aurrera
-    es: enta debant
-  - eu: atzera
-    es: enta dezaga
-  - eu: jo ezkerrera
-    es: chira a la ezquierda
-  - eu: jo eskuinera
-    es: chira a la dreita
-  - eu: segi aurrera
-    es: sigue dreito
-  - eu: jarraitu zuzen
-    es: contina recto
-  - eu: zeharkatu
-    es: cruzar
-  - eu: zebrabidea
-    es: paso de cebra
-  - eu: semaforoa
-    es: semaforo
-  - eu: bidegurutzea
-    es: cruce
-  - eu: errepidea
-    es: carretera
-  - eu: kalea
-    es: carrera
-  - eu: aldapa
-    es: cuesta
-  - eu: eskailerak
-    es: escaleras
-  - eu: igo
-    es: puyar
-  - eu: jaitsi
-    es: baixar
-  - eu: gertu
-    es: amán
-  - eu: urrun
-    es: luent
+    - { eu: "ezkerra", es: "ezquierda" }
+    - { eu: "eskuina", es: "dreita" }
+    - { eu: "aurrera", es: "enta debant" }
+    - { eu: "atzera", es: "enta dezaga" }
+    - { eu: "jo ezkerrera", es: "chira a la ezquierda" }
+    - { eu: "jo eskuinera", es: "chira a la dreita" }
+    - { eu: "segi aurrera", es: "sigue dreito" }
+    - { eu: "jarraitu zuzen", es: "contina recto" }
+    - { eu: "zeharkatu", es: "cruzar" }
+    - { eu: "zebra-bidea", es: "paso de cebra" }
+    - { eu: "semaforoa", es: "semaforo" }
+    - { eu: "bidegurutzea", es: "cruce" }
+    - { eu: "errepidea", es: "carretera" }
+    - { eu: "kalea", es: "carrera" }
+    - { eu: "aldapa", es: "cuesta" }
+    - { eu: "eskailerak", es: "escaleras" }
+    - { eu: "igo", es: "puyar" }
+    - { eu: "jaitsi", es: "baixar" }
+    - { eu: "gertu", es: "amán" }
+    - { eu: "urrun", es: "luent" }
 ---
 
 Quan belún te pregunta cómo plegar ta un puesto — u quan te pierdes y preguntas tu — amenistas una man de verbos imperativos y d'adverbios de dirección. En ista lección aplegamos lo esencial.
@@ -153,8 +133,8 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 |---|---|
 | *semaforoa* | semaforo |
 | *bidegurutzea* | cruce, intersección |
-| *zebrabidea* | paso de cebra |
-| *biribilgunea* / *errotonda* | rotonda |
+| *zebra-bidea* | paso de cebra |
+| *biribilgunea* | rotonda |
 | *aldapa* | cuesta |
 | *eskailerak* | escaleras |
 | *zubia* | puent |
@@ -165,7 +145,7 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 
 - **Jo ezkerrera bidegurutzean.** — Chira a la ezquierda en o cruce.
 - **Segi aurrera semaforora arte.** — Sigue recto dica o semaforo.
-- **Zeharkatu zebrabidea.** — Cruza o paso de cebra.
+- **Zeharkatu zebra-bidea.** — Cruza o paso de cebra.
 - **Igo eskailerak eta sartu eraikinean.** — Puya as escaleras y dentra en o edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa a cuesta, y dimpués chira a la dreita.
 - **Egin atzera; gehiegi joan zara.** — Torna enta dezaga; te n'has pasau.
@@ -180,4 +160,4 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, muito amán. Cinco minutos a piet.
 
-> **Truco:** muitas indicacions siguen un patrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + puesto con sufixo (*ezkerrera*, *semaforora*, *zebrabidea*). Si memorizas o patrón, puez encadenar instruccions largas combinando piezas.
+> **Truco:** muitas indicacions siguen un patrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + puesto con sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memorizas o patrón, puez encadenar instruccions largas combinando piezas.

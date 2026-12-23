@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: العمل
-  - eu: lanbidea
-    es: الحرفة / المهنة
-  - eu: soldata / lansaria
-    es: راتب
-  - eu: lanaldia
-    es: يوم العمل / الدوام
-  - eu: lanaldi osokoa
-    es: دوام كامل
-  - eu: lanaldi erdikoa
-    es: دوام جزئي
-  - eu: lankidea
-    es: زميل/ة عمل
-  - eu: nagusia
-    es: المدير / المديرة
-  - eu: langilea
-    es: عامل/ة
-  - eu: enpresa
-    es: شركة
-  - eu: kontratua
-    es: عقد
-  - eu: oporrak
-    es: إجازات
-  - eu: lan-elkarrizketa
-    es: مقابلة عمل
-  - eu: curriculuma
-    es: سيرة ذاتية
-  - eu: esperientzia
-    es: خبرة
-  - eu: lanpostua
-    es: منصب عمل / وظيفة
-  - eu: lanbide elkargoa
-    es: نقابة مهنية
+    - { eu: "lana", es: "العمل" }
+    - { eu: "lanbidea", es: "الحرفة / المهنة" }
+    - { eu: "soldata / lansaria", es: "راتب" }
+    - { eu: "lanaldia", es: "يوم العمل / الدوام" }
+    - { eu: "lanaldi osoa", es: "دوام كامل" }
+    - { eu: "lanaldi erdia", es: "دوام جزئي" }
+    - { eu: "lankidea", es: "زميل/ة عمل" }
+    - { eu: "nagusia", es: "المدير / المديرة" }
+    - { eu: "langilea", es: "عامل/ة" }
+    - { eu: "enpresa", es: "شركة" }
+    - { eu: "kontratua", es: "عقد" }
+    - { eu: "oporrak", es: "إجازات" }
+    - { eu: "lan-elkarrizketa", es: "مقابلة عمل" }
+    - { eu: "curriculuma", es: "سيرة ذاتية" }
+    - { eu: "esperientzia", es: "خبرة" }
+    - { eu: "lanpostua", es: "منصب عمل / وظيفة" }
+    - { eu: "lanbide elkargoa", es: "نقابة مهنية" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ exercises:
 | بائع/ة | *saltzailea* |
 | بنّاء | *igeltseroa* |
 | سبّاك/ة | *iturgina* |
-| كهربائي/ة | *elektrizista* |
+| كهربائي/ة | *elektrikaria* |
 
 > **نصيحة:** العديد من المهن تنتهي بـ **-le**، **-tzaile** أو **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. هذه لواحق منتجة.
 

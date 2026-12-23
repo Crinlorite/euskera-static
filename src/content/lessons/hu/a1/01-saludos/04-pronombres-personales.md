@@ -46,14 +46,14 @@ exercises:
   explanation: Ti = zuek; az ige alakja "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: 'Hogyan mondod: "Én nem vagyok diák"?'
+  prompt: "Hogyan mondod: \"Én nem vagyok diák\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'Baszkul a tagadás sorrendje: ALANY + ez + IGE + állítmány.'
+  explanation: "Baszkul a tagadás sorrendje: ALANY + ez + IGE + állítmány."
 ---
 
 A baszk sztenderd nyelvben (*euskara batua*) hét személyes névmás van:

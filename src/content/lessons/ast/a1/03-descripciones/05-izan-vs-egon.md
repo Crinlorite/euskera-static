@@ -24,14 +24,14 @@ exercises:
   explanation: Cualidá estable → *izan* + axetivu con `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Pa dicir "Güei Maialen ta allegre / contenta (ye un estáu)" usamos…
+  prompt: "Pa dicir \"Güei Maialen ta allegre / contenta (ye un estáu)\" usamos…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Estáu pasaxeru → *egon* + pallabra ensin `-a`. *pozik* ye la opción natural.
+  explanation: "Estáu pasaxeru → *egon* + pallabra ensin `-a`. *pozik* ye la opción natural."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: El mio pá ye nerviosu (ye asina) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Esta ye probablemente la distinción más esbaxinadiza del A1 n'eusquera. Como n
 | Cuando fales de… | Verbu | Axetivu lleva `-a` |
 |---|---|---|
 | **Cómo ye daquién siempre** (cualidá, descripción) | **izan** | sí (*alaia*, *altua*) |
-| **Cómo ta agora** (estáu, momentu) | **egon** | non (*pozik*, *nekatuta*) |
+| **Cómo ta agora** (estáu, momentu) | **egon** | non nes pallabres d'estáu (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemplos en pareyes
 
@@ -109,7 +109,7 @@ Mira cómo camuda la pallabra escoyida según fales de cualidá o d'estáu:
 | *Urduria naiz.* (Soi nerviosa de calter) | *Urduri nago.* (Toi nerviosa güei) |
 | *Lasaia da.* (Ye tranquilu) | *Lasai dago.* (Ta tranquilu agora) |
 | *Ona da.* (Ye bona persona) | *Ondo dago.* (Ta bien) |
-| *Gaixoa da.* (Ye enfermizu) | *Gaixorik dago.* (Ta enfermu) |
+| *Gaixotia da.* (Ye enfermizu) | *Gaixorik dago.* (Ta enfermu) |
 
 > Güeyu: **alaia** y **pozik** tradúcense los dos por "allegre/contentu", pero nun son intercambiables. *Alaia* describe'l calter; *pozik* l'estáu d'ánimu d'un momentu.
 
@@ -130,4 +130,4 @@ Mira cómo camuda la pallabra escoyida según fales de cualidá o d'estáu:
 - **Nolakoa zara?** → describe'l to calter / físicu (usu *izan*).
 - **Nola zaude?** o **Zer moduz?** → cuenta cómo tas güei (usu *egon*).
 
-> **Nota:** n'asturianu diríase "soi nerviosu" o "toi nerviosu" ensin camudar la pallabra. N'eusquera la pallabra camuda (*urduria* vs *urduri*). De primeres cuesta; cola práutica diaria sal solo. Si duldes nuna conversación real, una salida segura ye usar *egon* con una pallabra invariable: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionen.
+> **Nota:** n'asturianu diríase "soi nerviosu" o "toi nerviosu" ensin camudar la pallabra. N'eusquera la pallabra camuda (*urduria* vs *urduri*). De primeres cuesta; cola práutica diaria sal solo. Si duldes nuna conversación real, una salida segura ye usar *egon* con una d'eses formes ensin artículu: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionen.

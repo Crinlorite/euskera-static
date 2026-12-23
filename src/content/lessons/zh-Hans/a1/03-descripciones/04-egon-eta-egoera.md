@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = “我在”。动词 *egon* 有自己独立的变位，与 *izan* 不同。'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: 你想说“我累了”。哪个是地道的说法？
+  prompt: "你想说“我累了”。哪个是地道的说法？"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: 表示短暂状态（“我今天累了”）要用 *egon* + *nekatuta*（末尾不加 `-a`）。
+  explanation: "表示短暂状态（“我今天累了”）要用 *egon* + *nekatuta*（末尾不加 `-a`）。用 *izan* 则说 *nekatua naiz*；*nekatuta naiz* 是不正确的。"
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen 很开心)
@@ -115,11 +115,11 @@ exercises:
 | zuek | **zaudete** | 你们在 |
 | haiek | **daude** | 他们在 |
 
-> 注意你其实已经见过其中一些形式：在 *zer moduz?* 中最自然的回答就是 *ondo nago*（“我很好”）。这些词尾与 *izan* 的相似（*-zu* / *-zue* / *-de*），但词根不同（`nag-`、`daud-`）。
+> 有了这些形式，你已经可以用完整的句子回答 *zer moduz?*：*ondo nago*（“我很好”）。它们的开头与 *izan* 相同（**n**aiz / **n**ago，**z**ara / **z**aude，**d**a / **d**ago，**g**ara / **g**aude），但其余部分不同。
 
 ## 典型状态：末尾不加 -a
 
-最大的陷阱：当一个形容词与 **egon** 连用时，**不**带末尾的 `-a`。对比一下：
+最大的陷阱：与 **egon** 连用的状态词（*pozik*、*nekatuta*、*lasai*…）**不**带末尾的 `-a`。对比一下：
 
 - **Izan**（稳定的特质）：*我性格开朗* → *Ni alai**a** naiz.*（带 `-a`）
 - **Egon**（短暂状态）：*我今天很高兴* → *Ni pozik nago.*（不带 `-a`）
@@ -136,7 +136,7 @@ exercises:
 | *ondo* | 好 |
 | *gaizki* | 不好 |
 
-> 其中有些以 `-ik` 结尾（*pozik*、*gaixorik*），有些以 `-ta` 结尾（*nekatuta*、*ezkonduta*）；有些是副词（*ondo*、*gaizki*）；还有些干脆是不变化的词（*haserre*、*triste*）。它们都不带与 *izan* 连用的形容词那种典型的 `-a`。
+> 其中有些以 `-ik` 结尾（*pozik*、*gaixorik*），有些以 `-ta` 结尾（*nekatuta*、*ezkonduta*）；有些是副词（*ondo*、*gaizki*）；还有些是像副词一样不带冠词使用的形容词（*haserre*、*triste*、*lasai*、*urduri*）。它们都不带与 *izan* 连用的形容词那种典型的 `-a`。这不是 *egon* 的普遍规则：和其他形容词连用时，你确实会听到 `-a`，尤其在 Hegoalde（*Gazia dago zopa* — “汤是咸的”；*Oso ona dago* — “非常好吃”）。
 
 ## 典型句子
 

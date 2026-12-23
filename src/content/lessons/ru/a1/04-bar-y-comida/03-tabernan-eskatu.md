@@ -100,15 +100,15 @@ exercises:
 
 Это выручит вас в 80% случаев. Обратите внимание на две вещи:
 
-1. Существительное теряет конечное `-a`, когда используется с **bat**: *kafea* → *kafe bat*.
+1. Существительное теряет конечное `-a`, когда используется с **bat**: *kafea* → *kafe bat*. Если `-a` — часть слова, а не артикль (*gazta*, *tortilla*), она остаётся: *gazta bat*, *tortilla bat*.
 2. **mesedez** ставится в конце, отделяясь паузой.
 
 | Вы просите | На баскском |
 |---|---|
 | Кофе | *Kafe bat, mesedez.* |
-| Бокал пива | *Zurito bat, mesedez.* |
+| Zurito (полбокала) | *Zurito bat, mesedez.* |
 | Воду | *Ur bat, mesedez.* |
-| Красное вино | *Ardo gorri bat, mesedez.* |
+| Красное вино | *Ardo beltz bat, mesedez.* |
 | Сидр | *Sagardo bat, mesedez.* |
 
 ## Варианты с глаголами

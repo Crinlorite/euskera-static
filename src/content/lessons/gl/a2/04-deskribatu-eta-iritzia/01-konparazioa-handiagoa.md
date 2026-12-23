@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adxectivo + -agoa: *txikia → txikiagoa* (máis pequeno/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Esta casa é máis grande ca aquela = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'A partícula *baino* colócase **entre** os dous termos comparados. A súa orde: *X baino Y-agoa*.'
+  prompt: "Esta casa é máis grande ca aquela = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "A partícula *baino* vai xusto **detrás** do segundo termo da comparación (o que en galego segue a \"ca\"): *hura baino handiagoa* = máis grande ca aquela."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparar é un dos actos máis cotiáns da linguaxe: *este é máis grande ca aq
 
 > **X baino Y-AGO(A)**
 
-- **baino** colócase entre os dous termos comparados — equivale a "ca".
+- **baino** equivale a "ca" e vai xusto detrás do segundo termo da comparación (X): *Olatz **baino** altuagoa* = máis alto ca Olatz.
 - **-ago** engádese ao adxectivo ou adverbio (como o "-er" inglés).
 - Se vai con substantivo determinado, o adxectivo leva o seu **-a** habitual: *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparar é un dos actos máis cotiáns da linguaxe: *este é máis grande ca aq
 | Máis pequeno | *txiki**agoa*** |
 | Máis caro | *garesti**agoa*** |
 | Máis bonito | *polit**agoa*** |
-| Máis rápido | *azkar**agoa*** |
+| Máis rápido | *azkarr**agoa*** |
 
 ## Frases tipo
 
@@ -110,7 +109,7 @@ Comparar é un dos actos máis cotiáns da linguaxe: *este é máis grande ca aq
 | O café está máis caro có té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre máis rápido ca min | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orde:** en éuscaro o "ca" (*baino*) vai entre as dúas cousas comparadas, non despois do adxectivo. **X baino Y-agoa** literalmente "X ca Y-máis".
+> **Orde:** en éuscaro o "ca" (*baino*) vai detrás daquilo co que se compara e diante do adxectivo, non despois do adxectivo. **X baino Y-agoa** literalmente "X ca Y-máis".
 
 ## Adxectivos irregulares
 
@@ -137,7 +136,7 @@ Cando comparas **accións** ou **cantidades**, *gehiago / gutxiago* funciona com
 | Estuda menos ca antes | *Lehen **baino gutxiago** ikasten du* |
 | Como máis froita ca verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* e *gutxiago* van **antes** do verbo (*gehiago ikasten du*) e **detrás** do substantivo (*fruta gehiago*), e *baino* segue no seu sitio entre os dous termos.
+> *Gehiago* e *gutxiago* van **detrás** do substantivo (*fruta gehiago*) e, se non hai substantivo, diante do verbo (*gehiago ikasten du*); *baino* segue no seu sitio, detrás do segundo termo (*barazkiak baino*).
 
 ## Comparativo con adverbios
 
@@ -156,9 +155,9 @@ Cando comparas **accións** ou **cantidades**, *gehiago / gutxiago* funciona com
 
 ## Negación: "menos ca"
 
-Para "menos ca", a fórmula natural é **gutxiago + baino**:
+Para "menos ca", a fórmula natural é **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander traballa menos ca min.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander traballa menos ca min.
 
 Ou ben co comparativo invertido:
 

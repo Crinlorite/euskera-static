@@ -22,14 +22,14 @@ exercises:
   explanation: 'The *-egi* from unit 04 (gehiegi/gutxiegi) applied to sizes: handi**egi**a = too big; txiki**egi**a = too small.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: You want to return something and get your money back. You say…
+  prompt: "You want to return something and get your money back. You say…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = to return the money. *Itzuli* is the star verb of the lesson: to return AND to come back.'
+  explanation: "*Dirua itzuliko didazue?* = will you give me the money back? *Itzuli* is the star verb of the lesson: to return AND to come back. Watch out: *Dirua itzuli nahi nuke* would be \"I would like to give the money back\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: To exchange or return something, they will almost always ask you for…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = the receipt. Without a receipt, there''s no paradise (or return).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Can I try on these pants? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = to try on. With *ahalera* (the potential mood): probatu **ditzaket** (plural: the garment "praka" is plural, just like "trousers" in English).'
+  prompt: "Can I try on these pants? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = to try on. With *ahalera* (the potential mood): probatu **ditzaket** or, with the root, **proba ditzaket** (plural: the garment \"praka\" is plural, just like \"trousers\" in English)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: It's too small for me; I want to exchange it = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: to try on
-  - eu: probalekua
-    es: the fitting room
-  - eu: neurria / talla
-    es: the size
-  - eu: ondo geratzen zait
-    es: it fits me well
-  - eu: txikiegia
-    es: too small
-  - eu: handiegia
-    es: too big
-  - eu: aldatu
-    es: to exchange
-  - eu: itzuli
-    es: to return
-  - eu: dirua itzuli
-    es: to return the money
-  - eu: tiketa
-    es: the receipt
-  - eu: merkealdiak
-    es: the sales
-  - eu: deskontua
-    es: the discount
-  - eu: beste kolore batean
-    es: in another color
-  - eu: akats bat dauka
-    es: it has a defect
+    - { eu: "probatu", es: "to try on" }
+    - { eu: "probagela", es: "the fitting room" }
+    - { eu: "neurria / talla", es: "the size" }
+    - { eu: "ondo geratzen zait", es: "it fits me well" }
+    - { eu: "txikiegia", es: "too small" }
+    - { eu: "handiegia", es: "too big" }
+    - { eu: "aldatu", es: "to exchange" }
+    - { eu: "itzuli", es: "to return" }
+    - { eu: "dirua itzuli", es: "to return the money" }
+    - { eu: "tiketa", es: "the receipt" }
+    - { eu: "merkealdiak", es: "the sales" }
+    - { eu: "deskontua", es: "the discount" }
+    - { eu: "beste kolore batean", es: "in another color" }
+    - { eu: "akats bat dauka", es: "it has a defect" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 | English | Euskera |
 |---|---|
 | Can I try it on? | *Probatu dezaket?* |
-| The fitting room | *probalekua* |
+| The fitting room | *probagela* |
 | The size | *neurria / talla* |
 | What size do you wear? | *Zein neurri erabiltzen duzu?* |
 | It fits me well / badly | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Notice the chained NOR-NORI-NORK: *itzuliko didazue* (you will return it to me),
 
 ## Sales and prices (a snappy review)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — There's a sale: everything is 50% off!
+> ***Merkealdiak** daude: dena **% 50ean**!* — There's a sale: everything is 50% off!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — With the discount, it's only €19.95.
 >

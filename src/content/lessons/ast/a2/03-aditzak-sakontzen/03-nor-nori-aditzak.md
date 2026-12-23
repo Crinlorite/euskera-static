@@ -175,7 +175,7 @@ Una de les fórmules más útiles pa A2:
 | Escaecióseme | *Ahaztu zait* |
 | Escaeciéronseme les llaves | *Giltzak ahaztu zaizkit* |
 | Escaézse-y too | *Dena ahazten zaio* |
-| ¡Que nun se t'escaeza! | *Ez zaizula ahaztu!* |
+| ¡Nun lo escaezas! | *Ez ahaztu!* |
 
 ## Minidiálogu
 
@@ -191,6 +191,6 @@ Una de les fórmules más útiles pa A2:
 
 1. **El suxetu ergativu NUN esiste equí.** Nun digas *\*Nik gustatzen dut* (ye un error bien común): ye *Niri gustatzen zait*. La persona nun ye la qu'actúa.
 2. **Concordancia NOR.** Si la cosa ye plural, l'auxiliar ye plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Delles rexones usen otres variantes** (*zaidak, zaidan* en hitano), pero en *batua* les formes estándar son les de la tabla.
+3. **Esiste amás un tratu de confianza, el *hitanoa* o *hika***, con formes propies (*zait* → *zaidak / zaidan*, según se fale a un home o a una muyer). Tamién ye *batua*, pero solo s'usa ente xente mui cercana; n'A2 abasta con saber qu'esiste y usar les formes de la tabla.
 
 > **Nota cultural:** los falantes de vascu suelen abusar (con ciñu) de *iruditzen zait* pa opinar con cierta cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ye la versión vasca del "paezme que..." matizáu.

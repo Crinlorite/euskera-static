@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = الرصيف (القاي). الإعلانات ديال Euskotren و Renfe كتعاودها طول النهار: *2. nasatik aterako da* (غادي يخرج من الرصيف 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: فوقاش كيخرج التران الجاي؟ = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (خرج) فالحاضر ديال العادة: zer ordutan **ateratzen** da? وللوصول: *iristen da*.'
+  prompt: "فوقاش كيخرج التران الجاي؟ = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (خرج) فالحاضر ديال العادة: zer ordutan **ateratzen** da? وللوصول: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: الطوبيس معطّل = autobusa berandu ___.

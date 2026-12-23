@@ -130,7 +130,7 @@ exercises:
 サラダ、スープ、豆料理が一般的です：
 
 - *entsalada mistoa* — ミックスサラダ
-- *errusiar entsalada* — ロシア風サラダ
+- *entsalada errusiarra* — ロシア風サラダ
 - *zopa* — スープ
 - *porrusalda* — ポロネギとじゃがいものスープ
 - *babarrunak* — インゲン豆の煮込み
@@ -160,7 +160,8 @@ exercises:
 
 ## *Edariak*（飲み物）
 
-- *ardo gorria / beltza* — 赤ワイン
+- *ardo beltza* — 赤ワイン
+- *ardo gorria* — ロゼ、またはクレレテ
 - *ardo zuria* — 白ワイン
 - *garagardoa* — ビール
 - *sagardoa* — シードル

@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: der Kaffee
-  - eu: kafe hutsa
-    es: schwarzer Kaffee
-  - eu: kafesnea
-    es: Milchkaffee
-  - eu: kafe ebakia
-    es: Cortado
-  - eu: kafe deskafeinatua
-    es: entkoffeinierter Kaffee
-  - eu: infusioa
-    es: Kräutertee
-  - eu: tea
-    es: Tee
-  - eu: ura
-    es: Wasser
-  - eu: esnea
-    es: Milch
-  - eu: zumoa
-    es: Saft
-  - eu: ardo gorria
-    es: Rotwein
-  - eu: ardo zuria
-    es: Weißwein
-  - eu: garagardoa
-    es: Bier
-  - eu: zuritoa
-    es: kleines Bier (vom Fass)
-  - eu: sagardoa
-    es: Apfelwein
-  - eu: ogia
-    es: Brot
-  - eu: gazta
-    es: Käse
-  - eu: urdaiazpikoa
-    es: Schinken
-  - eu: tortilla
-    es: Tortilla
+    - { eu: "kafea", es: "der Kaffee" }
+    - { eu: "kafe hutsa", es: "schwarzer Kaffee" }
+    - { eu: "kafesnea", es: "Milchkaffee" }
+    - { eu: "kafe ebakia", es: "Cortado" }
+    - { eu: "kafe deskafeinatua", es: "entkoffeinierter Kaffee" }
+    - { eu: "infusioa", es: "Kräutertee" }
+    - { eu: "tea", es: "Tee" }
+    - { eu: "ura", es: "Wasser" }
+    - { eu: "esnea", es: "Milch" }
+    - { eu: "zukua", es: "Saft" }
+    - { eu: "ardo beltza", es: "Rotwein" }
+    - { eu: "ardo zuria", es: "Weißwein" }
+    - { eu: "garagardoa", es: "Bier" }
+    - { eu: "zuritoa", es: "kleines Bier (kleines Glas)" }
+    - { eu: "sagardoa", es: "Apfelwein" }
+    - { eu: "ogia", es: "Brot" }
+    - { eu: "gazta", es: "Käse" }
+    - { eu: "urdaiazpikoa", es: "Schinken" }
+    - { eu: "tortilla", es: "Tortilla" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: Kaffee
-  - eu: kafesnea
-    es: Milchkaffee
-  - eu: ura
-    es: Wasser
-  - eu: ardo gorria
-    es: Rotwein
-  - eu: garagardoa
-    es: Bier
-  - eu: sagardoa
-    es: Apfelwein
-  - eu: zumoa
-    es: Saft
-  - eu: tea
-    es: Tee
+    - { eu: "kafea", es: "Kaffee" }
+    - { eu: "kafesnea", es: "Milchkaffee" }
+    - { eu: "ura", es: "Wasser" }
+    - { eu: "ardo beltza", es: "Rotwein" }
+    - { eu: "garagardoa", es: "Bier" }
+    - { eu: "sagardoa", es: "Apfelwein" }
+    - { eu: "zukua", es: "Saft" }
+    - { eu: "tea", es: "Tee" }
 ---
 
 Ein großer Teil des sozialen Lebens im Baskenland spielt sich in der **taberna** (der Bar) ab. Die grundlegenden Getränke und Speisen auf Baskisch zu kennen, wird dir sofort Türen öffnen: eine Gruppe von Freunden, ein Besuch in einem neuen Dorf, ein *poteo*. Beginnen wir mit dem Vokabular.
@@ -129,13 +102,13 @@ Kaffee ist wahrscheinlich das, was du am häufigsten bestellen wirst. Es gibt ih
 | Baskisch | Deutsch |
 |---|---|
 | *ura* | das Wasser |
-| *zumoa* | Saft |
+| *zukua* | Saft |
 | *esnea* | die Milch |
 | *ardoa* | Wein |
-| *ardo gorria* | Rotwein |
+| *ardo beltza* | Rotwein |
 | *ardo zuria* | Weißwein |
 | *garagardoa* | Bier |
-| *zuritoa* | kleines Bier vom Fass (typisch) |
+| *zuritoa* | Zurito (kleines Bier: das typische kleine Fassbier) |
 | *sagardoa* | Apfelwein |
 | *txakolina* | Txakoli (baskischer Weißwein) |
 | *patxarana* | Patxaran |

@@ -106,7 +106,7 @@ C'est **la règle fondamentale** du basque et la principale difficulté de cette
 | Intransitif (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (je suis allé) |
 | Transitif (NOR-NORK) | OUI | *ukan* (dut/duzu/du…) | *jan dut* (j'ai mangé quelque chose) |
 
-> **Astuce pratique :** si en français vous pouvez poser la question « quoi ? » après le verbe (qu'ai-je mangé ? qu'ai-je vu ?), il est transitif et se construit avec *dut*. Si c'est impossible (« qu'ai-je allé ? » ne fonctionne pas), il est intransitif et se construit avec *naiz*.
+> **Astuce pratique :** si en français vous pouvez poser la question « quoi ? » après le verbe (qu'ai-je mangé ? qu'ai-je vu ?), il est transitif et se construit avec *dut*. Si c'est impossible (« qu'ai-je allé ? » ne fonctionne pas), il est intransitif et se construit avec *naiz*. Attention : les verbes formés avec *egin* (*lan egin*, *lo egin*, *hitz egin*) se construisent avec *dut* même s'ils n'admettent pas le « quoi ? » en français : *lan egin dut*, *lo egin dut*.
 
 ## Verbes intransitifs de base
 

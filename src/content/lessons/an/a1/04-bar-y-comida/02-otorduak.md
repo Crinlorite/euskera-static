@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (literal: "o d''as once") ye ixe almuerzo de meyo maitín, una costumbre muito vasca.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Minchar (verbo) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = minchar. Forma basica de l''infinitivo.'
+  prompt: "Minchar (verbo) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = minchar (en cheneral). Forma basica de l'infinitivo. Ta la minchada d'o meyodía tamién vale *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Beber (verbo) = ___.

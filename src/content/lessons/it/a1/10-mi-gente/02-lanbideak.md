@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" è il meccanico, di solito lavora in officina con le auto.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Sono uno studente = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = studente. Ricorda: in basco "sono X" si dice "Ni X-a naiz", con il sostantivo + articolo "-a".'
+  prompt: "Sono uno studente = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = studente. Ricorda: in basco \"sono X\" si dice \"Ni X-a naiz\", con il sostantivo + articolo \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Se ci fai caso, molte professioni hanno suffissi tipici:
 
 - **`-ari` / `-lari`** → "colui/colei che si dedica a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "colui/colei che fa…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "guardiano/a di…": *erizain* (curatore/curatrice di malati = infermiere/a), *atezaina* (portiere/a).
+- **`-zain`** → "guardiano/a di…": *erizain* (curatore/curatrice di malati = infermiere/a), *atezaina* (portiere/a).
 - **`-tzaile`** → forma produttiva: *saltzailea* (venditore/venditrice), *suhiltzailea* (pompiere/pompiera).
 
 Saper identificare questi suffissi ti aiuta a **indovinare** nuove professioni senza dizionario.

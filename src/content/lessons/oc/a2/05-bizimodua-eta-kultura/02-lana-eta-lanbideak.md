@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: eth trabalh
-  - eu: lanbidea
-    es: eth mestièr / era profession
-  - eu: soldata / lansaria
-    es: sòlde
-  - eu: lanaldia
-    es: jornada laborau
-  - eu: lanaldi osokoa
-    es: jornada completa
-  - eu: lanaldi erdikoa
-    es: mieja jornada
-  - eu: lankidea
-    es: companh/a de trabalh
-  - eu: nagusia
-    es: eth cap / era cap
-  - eu: langilea
-    es: trabalhador/a
-  - eu: enpresa
-    es: empresa
-  - eu: kontratua
-    es: contracte
-  - eu: oporrak
-    es: vacances
-  - eu: lan-elkarrizketa
-    es: entrevista de trabalh
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: experiéncia
-  - eu: lanpostua
-    es: lòc de trabalh
-  - eu: lanbide elkargoa
-    es: collègi professionau
+    - { eu: "lana", es: "eth trabalh" }
+    - { eu: "lanbidea", es: "eth mestièr / era profession" }
+    - { eu: "soldata / lansaria", es: "sòlde" }
+    - { eu: "lanaldia", es: "jornada laborau" }
+    - { eu: "lanaldi osoa", es: "jornada completa" }
+    - { eu: "lanaldi erdia", es: "mieja jornada" }
+    - { eu: "lankidea", es: "companh/a de trabalh" }
+    - { eu: "nagusia", es: "eth cap / era cap" }
+    - { eu: "langilea", es: "trabalhador/a" }
+    - { eu: "enpresa", es: "empresa" }
+    - { eu: "kontratua", es: "contracte" }
+    - { eu: "oporrak", es: "vacances" }
+    - { eu: "lan-elkarrizketa", es: "entrevista de trabalh" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "experiéncia" }
+    - { eu: "lanpostua", es: "lòc de trabalh" }
+    - { eu: "lanbide elkargoa", es: "collègi professionau" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1 cobrie es classiques (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 ahige
 | Venedor/a | *saltzailea* |
 | Palèta | *igeltseroa* |
 | Hontanèr/a | *iturgina* |
-| Electricista | *elektrizista* |
+| Electricista | *elektrikaria* |
 
 > **Conselh:** fòrça professions acaben en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixes productius.
 

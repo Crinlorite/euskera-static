@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: in treno
-  - eu: autobusez
-    es: in autobus
-  - eu: hegazkinez
-    es: in aereo
-  - eu: kotxez
-    es: in macchina
-  - eu: oinez
-    es: a piedi
-  - eu: bizikletaz
-    es: in bici
+    - { eu: "trenez", es: "in treno" }
+    - { eu: "autobusez", es: "in autobus" }
+    - { eu: "hegazkinez", es: "in aereo" }
+    - { eu: "autoz", es: "in macchina" }
+    - { eu: "oinez", es: "a piedi" }
+    - { eu: "bizikletaz", es: "in bici" }
 ---
 
 Inizia l'unità di viaggio. Prima fermata: **i mezzi di trasporto** e i verbi per usarli. Con lo strumentale *-z* che già conosci dall'A1, dire "in treno" o "in bici" è un suffisso.
@@ -100,7 +94,7 @@ Inizia l'unità di viaggio. Prima fermata: **i mezzi di trasporto** e i verbi pe
 | L'autobus | *autobusa* | *autobusez* |
 | L'aereo | *hegazkina* | *hegazkinez* |
 | La nave | *itsasontzia* | *itsasontziz* |
-| L'auto | *kotxea / autoa* | *kotxez / autoz* |
+| L'auto | *autoa* (coloquial: *kotxea*) | *autoz* |
 | La bicicletta | *bizikleta* | *bizikletaz* |
 | A piedi | — | *oinez* |
 

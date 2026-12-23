@@ -11,10 +11,10 @@ covers: [a2-doctor-visit, a2-health-vocab]
 exercises:
   - id: ex-a2-eg2-mc1
     type: multiple-choice
-    prompt: 'En el médico, "Hartu pilula bat zortzi orduro" significa…'
+    prompt: 'En el médico, "Hartu pilula bat zortzi orduan behin" significa…'
     options: ['Toma una pastilla a las ocho', 'Toma una pastilla durante ocho horas', 'Toma ocho pastillas', 'Toma una pastilla cada ocho horas']
     answer: 3
-    explanation: 'El sufijo *-ro* sobre una hora indica frecuencia regular: *zortzi orduro* = cada ocho horas.'
+    explanation: '*Behin* = una vez: *zortzi orduan behin* = una vez cada ocho horas. Sin número delante se usa el sufijo *-ero*: *orduero* (cada hora), *egunero* (cada día).'
   - id: ex-a2-eg2-mc2
     type: multiple-choice
     prompt: '"Hobeto nago" quiere decir…'
@@ -31,8 +31,8 @@ exercises:
     cards:
       - { eu: hitzordua eskatu, es: pedir cita }
       - { eu: hartu, es: tomar / coger }
-      - { eu: orduro, es: cada hora }
-      - { eu: zortzi orduro, es: cada ocho horas }
+      - { eu: orduero, es: cada hora }
+      - { eu: zortzi orduan behin, es: cada ocho horas }
       - { eu: egunero, es: cada día }
       - { eu: jan baino lehen, es: antes de comer }
       - { eu: jan ondoren, es: después de comer }
@@ -61,25 +61,25 @@ Esta lección es un **simulacro completo de consulta médica**. Junta el vocabul
 
 Variantes:
 
-- *Hitzordua eman ahal didazu?* — ¿Me puede dar cita?
+- *Hitzordua emango didazu?* — ¿Me puede dar cita?
 - *Larrialdietara joan behar dut.* — Tengo que ir a urgencias.
 - *Bihar goizerako badago tarterik?* — ¿Hay hueco para mañana por la mañana?
 
-## Frecuencia con -**ro**
+## Frecuencia con -**ero** / -**ro**
 
-Para indicar "cada X tiempo", el euskera usa el sufijo **-ro** sobre el sustantivo de tiempo:
+Para indicar "cada + unidad de tiempo", el euskera añade al sustantivo de tiempo el sufijo **-ero** (**-ro** si acaba en *-a*, *-e* o *-i*). Si hay un número delante no se usa el sufijo: se dice *X orduan behin* ("una vez cada X horas"):
 
 | Castellano | Euskera |
 |---|---|
-| Cada hora | *orduro* |
-| Cada dos horas | *bi orduro* |
-| Cada ocho horas | *zortzi orduro* |
+| Cada hora | *orduero* |
+| Cada dos horas | *bi orduan behin* |
+| Cada ocho horas | *zortzi orduan behin* |
 | Cada día | *egunero* |
 | Cada semana | *astero* |
 | Cada mes | *hilero* |
 | Cada año | *urtero* |
 
-> Es el mismo *-ro* que ya usabas en *egunero* (cada día) en A1. Aquí solo lo amplías a horas y otras unidades.
+> Es el mismo sufijo que ya usabas en *egunero* (cada día) en A1. Aquí lo amplías a otras unidades (*orduero*, *astero*, *hilero*, *urtero*); con un número delante, recuerda: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Antes / después de comer
 
@@ -113,7 +113,7 @@ Para responder cómo te encuentras:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

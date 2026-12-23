@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: 「Birziklatu behar dugu」はどういう意味ですか？
+  prompt: "「Birziklatu behar dugu」はどういう意味ですか？"
   options:
-  - リサイクルしなければならない
-  - 料理しなければならない
-  - 走らなければならない
-  - 休まなければならない
+    - "私たちはリサイクルしなければならない"
+    - "私たちは料理しなければならない"
+    - "私たちは走らなければならない"
+    - "私たちは休まなければならない"
   answer: 0
-  explanation: '*Birziklatu* = リサイクルする。*Behar dugu* = 私たちは～しなければならない。'
+  explanation: "*Birziklatu* = リサイクルする。*Behar dugu* = 私たちは～しなければならない。"
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: 「Kirola egiten dut astean hiru aldiz」の意味は…

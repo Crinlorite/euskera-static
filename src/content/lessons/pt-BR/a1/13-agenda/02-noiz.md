@@ -102,7 +102,7 @@ Para falar sobre planos, é preciso dominar os marcadores temporais. Aqui estão
 | *gaur* | hoje |
 | *bihar* | amanhã |
 | *etzi* | depois de amanhã |
-| *etziluma / etzidamu* | "depois de depois de amanhã" (pouco usado) |
+| *etzidamu* | "depois de depois de amanhã" (pouco usado) |
 
 Três palavras curtas (*atzo, gaur, bihar*) e *etzi* — com isso você resolve quase qualquer conversa cotidiana sobre datas.
 

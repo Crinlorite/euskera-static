@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* is the short and very common formula for "how much is it?" at the end of a purchase.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"The kilo is 5 euros" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: For prices "at X euros", the plural inessive *eurotan* ("in euros") is used.
+  prompt: "\"The kilo is 5 euros\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "For prices \"at X euros\", the inessive without an article is used, because a number comes first: *eurotan* (\"in euros\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ There are two common structures:
 - **Kiloa X eurotan dago** — The kilo is X euros.
    - *Kiloa hamar eurotan dago.* → The kilo is 10 euros.
 
-> *Eurotan* is "in euros" (plural inessive). In daily speech, it's also very common to just hear "*Hamar euro*" without a verb, just like in English.
+> *Eurotan* is "in euros" (inessive without an article, because of the number in front of it). In daily speech, it's also very common to just hear "*Hamar euro*" without a verb, just like in English.
 
 ## If you find it expensive or cheap
 

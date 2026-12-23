@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — fim de semana, literalmente "o final da semana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Vou à academia na segunda-feira" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* em dias = "na/no". *Astelehenean* — "na segunda-feira".'
+  prompt: "\"Vou ao poliesportivo na segunda-feira\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* em dias = \"na/no\". *Astelehenean* — \"na segunda-feira\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Todas as segundas-feiras" = ___'
@@ -105,7 +103,7 @@ Antes de falar sobre planos e agenda, vamos revisar os dias da semana e aprender
 | *larunbata* | sábado | larun + bata |
 | *igandea* | domingo | feriado histórico |
 
-> **Dica de memorização:** a palavra **aste** (semana) aparece no início dos dias úteis. *Astelehen-, astear-, asteazken-* quase contam em voz alta o começo, o meio e o fim da semana.
+> **Dica de memorização:** a palavra **aste** (semana) aparece no início dos dias úteis. *Astelehen-, astearte-, asteazken-* quase contam em voz alta o começo, o meio e o fim da semana.
 
 ## Dizer "na segunda-feira" — sufixo `-(e)an`
 
@@ -117,7 +115,7 @@ Para datar um evento, adiciona-se `-(e)an` ao dia:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Para frequência regular:
 - *larunbatero* — todos os sábados
 - *egunero* — todos os dias
 - *astero* — todas as semanas
-- *astebururo* — todos os fins de semana
+- *asteburuero* — todos os fins de semana
 
 ## Dia + atividade: exemplos
 
 | Basco | Português |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Na segunda-feira, vou à academia. |
+| *Astelehenean kiroldegira noa.* | Na segunda-feira, vou ao poliesportivo. |
 | *Asteartean euskara klasea dut.* | Na terça-feira, tenho aula de basco. |
 | *Ostiralean parranda egiten dugu.* | Na sexta-feira, nós saímos para curtir. |
 | *Larunbatean familiaren etxera joango naiz.* | No sábado, irei para a casa da família. |

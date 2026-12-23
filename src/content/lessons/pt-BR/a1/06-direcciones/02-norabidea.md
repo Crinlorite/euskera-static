@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (vire à esquerda) + localização com "-an": "semaforoan" (no semáforo).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" significa…'
+  prompt: "\"Zeharkatu\" significa…"
   options:
-  - seguir reto
-  - atravessar
-  - virar
-  - subir
+    - "seguir reto"
+    - "atravessar"
+    - "virar"
+    - "subir"
   answer: 1
-  explanation: De "zehar" (através). "Zeharkatu kalea / zebrabidea" = atravessar a rua / a faixa de pedestres.
+  explanation: "De \"zehar\" (através). \"Zeharkatu kalea / zebra-bidea\" = atravessar a rua / a faixa de pedestres."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Siga em frente = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: esquerda
-  - eu: eskuina
-    es: direita
-  - eu: aurrera
-    es: para frente
-  - eu: atzera
-    es: para trás
-  - eu: jo ezkerrera
-    es: vire à esquerda
-  - eu: jo eskuinera
-    es: vire à direita
-  - eu: segi aurrera
-    es: siga em frente
-  - eu: jarraitu zuzen
-    es: continue em frente
-  - eu: zeharkatu
-    es: atravessar
-  - eu: zebrabidea
-    es: faixa de pedestres
-  - eu: semaforoa
-    es: semáforo
-  - eu: bidegurutzea
-    es: cruzamento
-  - eu: errepidea
-    es: estrada
-  - eu: kalea
-    es: rua
-  - eu: aldapa
-    es: ladeira
-  - eu: eskailerak
-    es: escadas
-  - eu: igo
-    es: subir
-  - eu: jaitsi
-    es: descer
-  - eu: gertu
-    es: perto
-  - eu: urrun
-    es: longe
+    - { eu: "ezkerra", es: "esquerda" }
+    - { eu: "eskuina", es: "direita" }
+    - { eu: "aurrera", es: "para frente" }
+    - { eu: "atzera", es: "para trás" }
+    - { eu: "jo ezkerrera", es: "vire à esquerda" }
+    - { eu: "jo eskuinera", es: "vire à direita" }
+    - { eu: "segi aurrera", es: "siga em frente" }
+    - { eu: "jarraitu zuzen", es: "continue em frente" }
+    - { eu: "zeharkatu", es: "atravessar" }
+    - { eu: "zebra-bidea", es: "faixa de pedestres" }
+    - { eu: "semaforoa", es: "semáforo" }
+    - { eu: "bidegurutzea", es: "cruzamento" }
+    - { eu: "errepidea", es: "estrada" }
+    - { eu: "kalea", es: "rua" }
+    - { eu: "aldapa", es: "ladeira" }
+    - { eu: "eskailerak", es: "escadas" }
+    - { eu: "igo", es: "subir" }
+    - { eu: "jaitsi", es: "descer" }
+    - { eu: "gertu", es: "perto" }
+    - { eu: "urrun", es: "longe" }
 ---
 
 Quando alguém te pergunta como chegar a um lugar — ou quando você se perde e pergunta — você precisa de um punhado de verbos no imperativo e de advérbios de direção. Nesta lição, reunimos o essencial.
@@ -153,8 +133,8 @@ Em basco, o imperativo afirmativo dos verbos de movimento é muito direto:
 |---|---|
 | *semaforoa* | semáforo |
 | *bidegurutzea* | cruzamento, interseção |
-| *zebrabidea* | faixa de pedestres |
-| *biribilgunea* / *errotonda* | rotatória |
+| *zebra-bidea* | faixa de pedestres |
+| *biribilgunea* | rotatória |
 | *aldapa* | ladeira |
 | *eskailerak* | escadas |
 | *zubia* | ponte |
@@ -165,7 +145,7 @@ Em basco, o imperativo afirmativo dos verbos de movimento é muito direto:
 
 - **Jo ezkerrera bidegurutzean.** — Vire à esquerda no cruzamento.
 - **Segi aurrera semaforora arte.** — Siga em frente até o semáforo.
-- **Zeharkatu zebrabidea.** — Atravesse a faixa de pedestres.
+- **Zeharkatu zebra-bidea.** — Atravesse a faixa de pedestres.
 - **Igo eskailerak eta sartu eraikinean.** — Suba as escadas e entre no prédio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Desça a ladeira e depois vire à direita.
 - **Egin atzera; gehiegi joan zara.** — Volte; você passou do ponto.
@@ -180,4 +160,4 @@ Em basco, o imperativo afirmativo dos verbos de movimento é muito direto:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sim, muito perto. Cinco minutos a pé.
 
-> **Dica:** muitas direções seguem um padrão fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar com sufixo (*ezkerrera*, *semaforora*, *zebrabidea*). Se você memorizar o padrão, pode encadear instruções longas combinando as peças.
+> **Dica:** muitas direções seguem um padrão fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar com sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Se você memorizar o padrão, pode encadear instruções longas combinando as peças.

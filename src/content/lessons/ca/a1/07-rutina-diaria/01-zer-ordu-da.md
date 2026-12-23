@@ -114,7 +114,7 @@ Per preguntar l'hora s'utilitza **Zer ordu da?** ("quina hora és?").
 
 ## El sufix `-ak`
 
-D'on surt aquest **-ak** final? És el plural euskèric (ja el vas veure a *gurasoak*, *aiton-amonak*). Aquí també: *bost* (cinc) → *bostak* ("les cincs") + *dira* ("són").
+D'on surt aquest **-ak** final? És el plural euskèric (ja el vas veure a *gurasoak*, *aitona-amonak*). Aquí també: *bost* (cinc) → *bostak* ("les cincs") + *dira* ("són").
 
 > **Nota:** molta gent compta l'hora del dia amb el rellotge de 12 hores, com en català. Per distingir matí o tarda n'hi ha prou amb afegir *goizeko* (del matí) o *arratsaldeko* (de la tarda) davant: *goizeko zortziak* (les vuit del matí). Ho veurem a la lliçó 3.
 

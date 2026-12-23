@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (literal: "el de les onze") és aquest mos de mig matí, un costum molt basc.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Menjar (verb) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = menjar. Forma bàsica de l''infinitiu.'
+  prompt: "Menjar (verb) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = menjar (en general). Forma bàsica de l'infinitiu. Per a l'àpat del migdia també val *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Beure (verb) = ___.

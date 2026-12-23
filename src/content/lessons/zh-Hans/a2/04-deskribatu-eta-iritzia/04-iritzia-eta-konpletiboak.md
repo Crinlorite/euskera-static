@@ -205,7 +205,7 @@ exercises:
 
 1. **不要忘记双重形式：肯定句用-ela，否定观点用-enik。**
 2. **后缀-ela附加在变位动词上**，而不是分词上：*etorriko da → etorriko **dela***。
-3. **有些语言（例如西班牙语）在表示怀疑时会用虚拟式**，但在巴斯克语中没有严格的区别：*uste dut ondo dagoela*（我认为这很好）和 *zalantza dut ondo dagoenik*（我怀疑这是否好）使用不同的形式，但没有一个正式的“虚拟式”。
+3. **有些语言（例如西班牙语）在看法很强烈时会用虚拟式**，但在巴斯克语中没有严格的区别：*uste dut ondo dagoela*（我认为这很好）和 *ez dut uste ondo dagoenik*（我不认为这很好）使用不同的后缀，但没有一个正式的“虚拟式”。
 
 > **教学提示：** 公式 *Nire ustez + 句子 + -lako + 句子* 可能是A2水平表达观点和论证最有效的工具。示范例子：
 >

@@ -128,9 +128,9 @@ S'ahig ath lòc d'origina. Eth patron s'adapte segontes era terminacion:
 |---|---|---|
 | -a (organica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocau sense -a finau (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonant (*Madril*, *lan*) | + (e)tik o + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Consonant (*Madril*, *lan*) | + etik; en nombres de lugar también + tik (+ dik tras -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> Avís: darrèr de consonant existissen es dues variantes (*Madriletik* / *Madrildik*) e ambdues son acceptades. Era forma damb `-etik` ei mès estandard e mens arriscada ara ora d'escríuer.
+> Avís: enes nòms de lòc acabadi en consonanta existissen es dues variantes (*Madriletik* / *Madrildik*) e ambdues son corrèctes; era nòrma non ne preferís cap. Es nòms comuns sonque admeten `-etik` (*lanetik*), donques aguesta forma non falle jamès.
 
 ## Exemples
 
@@ -146,7 +146,7 @@ S'ahig ath lòc d'origina. Eth patron s'adapte segontes era terminacion:
 Ei fòrça frequent combinar-les en ua soleta frasa: **"de on entà on"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Er avion va de Bilbao a Madrid.
-- **Autobusa Iruñetik Tutera doa.** — Er autobús va de Pamplona a Tudela.
+- **Autobusa Iruñetik Tuterara doa.** — Er autobús va de Pamplona a Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia va deth banc ath supermercat.
 
 Era qüestion generau ei **Nondik nora?**: "de on entà on?".
@@ -185,4 +185,4 @@ Es tres distàncies tanben an era sua forma NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Jo tanben voi ath supermercat! Anem amassa.
 
-> **Errors tipics a evitar:** confóner *Bilbon* (en Bilbao) damb *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). E, laguens de NONDIK, non te'n desbrembes que darrèr de vocau va `-tik` e darrèr de consonant s'intercale ua `-e-` o s'admet `-dik`. Practique encadenant es tres sufixes damb eth madeish mot: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan te sorte automatic, ja ac as.
+> **Errors tipics a evitar:** confóner *Bilbon* (en Bilbao) damb *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). E, laguens de NONDIK, non te'n desbrembes que darrèr de vocau va `-tik` e darrèr de consonant s'intercale ua `-e-` (enes nòms de lòc acabadi en -n o -l tanben s'admet `-dik`: *Madrildik*). Practique encadenant es tres sufixes damb eth madeish mot: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan te sorte automatic, ja ac as.

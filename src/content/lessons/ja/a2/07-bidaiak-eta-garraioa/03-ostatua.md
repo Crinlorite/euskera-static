@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = 受付（*hartu*「受け取る」から来ています）。その他は、プール、キッチン、エレベーターです。'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: 2泊分の予約をしました = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = 予約をする。*Bi gauetarako* = 2泊のために（目的格 -rako）。'
+  prompt: "2泊分の予約をしました = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = 予約をする。*Bi gautarako* = 2泊のために（目的格：*bi* があると *gau* は不定形、*gau-tarako*）。"
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: 部屋は何時にチェックアウトしなければなりませんか？ = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ exercises:
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — こんにちは、来週末の予約をお願いしたいのですが。
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — ダブルルームを1部屋、2泊でお願いします。
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — ダブルルームを1部屋、2泊でお願いします。
 >
-> ***Gosaria barne** dago?* — 朝食は含まれていますか？
+> ***Gosaria barne** da?* — 朝食は含まれていますか？
 >
 > ***Zenbat da gaua**?* — 一泊いくらですか？
 
@@ -116,7 +115,7 @@ exercises:
 
 ## 受付にて
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

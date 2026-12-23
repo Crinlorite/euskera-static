@@ -24,14 +24,14 @@ exercises:
   explanation: Qualidade estável → *izan* + adjetivo com `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Para dizer "Hoje Maialen está alegre / contente (é um estado)" usamos…
+  prompt: "Para dizer \"Hoje Maialen está alegre / contente (é um estado)\" usamos…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Estado passageiro → *egon* + palavra sem `-a`. *pozik* é a opção natural.
+  explanation: "Estado passageiro → *egon* + palavra sem `-a`. *pozik* é a opção natural."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Meu pai é nervoso (ele é assim) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Esta é provavelmente a distinção mais escorregadia do A1 em euskera. Como em 
 | Quando você fala de… | Verbo | Adjetivo leva `-a` |
 |---|---|---|
 | **Como alguém é sempre** (qualidade, descrição) | **izan** | sim (*alaia*, *altua*) |
-| **Como está agora** (estado, momento) | **egon** | não (*pozik*, *nekatuta*) |
+| **Como está agora** (estado, momento) | **egon** | não nas palavras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemplos em pares
 
@@ -109,7 +109,7 @@ Veja como muda a palavra escolhida conforme você fale de qualidade ou de estado
 | *Urduria naiz.* (Sou nervosa de caráter) | *Urduri nago.* (Estou nervosa hoje) |
 | *Lasaia da.* (É tranquilo) | *Lasai dago.* (Está tranquilo agora) |
 | *Ona da.* (É boa pessoa) | *Ondo dago.* (Está bem) |
-| *Gaixoa da.* (É doentio) | *Gaixorik dago.* (Está doente) |
+| *Gaixotia da.* (É doentio) | *Gaixorik dago.* (Está doente) |
 
 > Atenção: **alaia** e **pozik** se traduzem ambos por "alegre/contente", mas não são intercambiáveis. *Alaia* descreve o caráter; *pozik* o estado de ânimo de um momento.
 
@@ -130,4 +130,4 @@ Veja como muda a palavra escolhida conforme você fale de qualidade ou de estado
 - **Nolakoa zara?** → descreve seu caráter / físico (uso *izan*).
 - **Nola zaude?** ou **Zer moduz?** → conta como você está hoje (uso *egon*).
 
-> **Nota:** em português você diria "sou nervoso" ou "estou nervoso" sem mudar a palavra. Em euskera a palavra muda (*urduria* vs *urduri*). No começo custa; com a prática diária, sai naturalmente. Se você ficar na dúvida em uma conversa real, uma saída segura é usar *egon* com uma palavra invariável: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionam.
+> **Nota:** em português você diria "sou nervoso" ou "estou nervoso" sem mudar a palavra. Em euskera a palavra muda (*urduria* vs *urduri*). No começo custa; com a prática diária, sai naturalmente. Se você ficar na dúvida em uma conversa real, uma saída segura é usar *egon* com uma dessas formas sem artigo: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionam.

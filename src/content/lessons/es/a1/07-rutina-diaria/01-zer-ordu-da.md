@@ -85,7 +85,7 @@ Para preguntar la hora se usa **Zer ordu da?** ("¿qué hora es?").
 
 ## El sufijo `-ak`
 
-¿De dónde sale ese **-ak** final? Es el plural euskérico (lo viste en *gurasoak*, *aiton-amonak*). Aquí también: *bost* (cinco) → *bostak* ("las cincos") + *dira* ("son").
+¿De dónde sale ese **-ak** final? Es el plural euskérico (lo viste en *gurasoak*, *aitona-amonak*). Aquí también: *bost* (cinco) → *bostak* ("las cincos") + *dira* ("son").
 
 > **Nota:** mucha gente cuenta la hora del día con el reloj de 12 horas, igual que en castellano. Para distinguir mañana o tarde basta añadir *goizeko* (de la mañana) o *arratsaldeko* (de la tarde) delante: *goizeko zortziak* (las ocho de la mañana). Lo veremos en la lección 3.
 

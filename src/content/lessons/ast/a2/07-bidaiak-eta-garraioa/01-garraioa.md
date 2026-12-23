@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: en tren
-  - eu: autobusez
-    es: n'autobús
-  - eu: hegazkinez
-    es: n'avión
-  - eu: kotxez
-    es: en coche
-  - eu: oinez
-    es: andando
-  - eu: bizikletaz
-    es: en bici
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "autobusez", es: "n'autobús" }
+    - { eu: "hegazkinez", es: "n'avión" }
+    - { eu: "autoz", es: "en coche" }
+    - { eu: "oinez", es: "andando" }
+    - { eu: "bizikletaz", es: "en bici" }
 ---
 
 Empieza la unidá viaxera. Primer parada: **los medios de tresporte** y los verbos pa usalos. Col instrumental *-z* que yá conoces del A1, dicir "en tren" o "en bici" ye un sufixu.
@@ -100,7 +94,7 @@ Empieza la unidá viaxera. Primer parada: **los medios de tresporte** y los verb
 | L'autobús | *autobusa* | *autobusez* |
 | L'avión | *hegazkina* | *hegazkinez* |
 | El barcu | *itsasontzia* | *itsasontziz* |
-| El coche | *kotxea / autoa* | *kotxez / autoz* |
+| El coche | *autoa* (coloquial: *kotxea*) | *autoz* |
 | La bicicleta | *bizikleta* | *bizikletaz* |
 | A pie | — | *oinez* |
 

@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: friend
-  - eu: bizilaguna
-    es: neighbour
-  - eu: ikaskidea
-    es: classmate
-  - eu: lankidea
-    es: coworker
-  - eu: ezaguna
-    es: acquaintance
-  - eu: koadrila
-    es: koadrila / group of friends
+    - { eu: "laguna", es: "friend" }
+    - { eu: "bizilaguna", es: "neighbour" }
+    - { eu: "ikaskidea", es: "classmate" }
+    - { eu: "lankidea", es: "coworker" }
+    - { eu: "ezaguna", es: "acquaintance" }
+    - { eu: "kuadrilla", es: "group of friends" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Who is your "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (work) + "kide" (member/companion) = "coworker".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: My koadrila = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" is a loanword from the Spanish "cuadrilla", and in the Basque Country it is central to social life.'
+  prompt: "My group of friends = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" is a loanword from the Spanish \"cuadrilla\", and in the Basque Country it is central to social life."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: friend
-  - eu: lagun mina
-    es: close friend
-  - eu: bizilaguna
-    es: neighbor
-  - eu: auzokidea
-    es: neighbor (from the neighborhood)
-  - eu: auzoa
-    es: neighborhood
-  - eu: ikaskidea
-    es: classmate
-  - eu: lankidea
-    es: coworker
-  - eu: ezaguna
-    es: acquaintance
-  - eu: ezezaguna
-    es: stranger
-  - eu: koadrila
-    es: koadrila
-  - eu: koadrilakide
-    es: member of the koadrila
-  - eu: bikotekidea
-    es: partner
-  - eu: nire ondoko bizilaguna
-    es: my next-door neighbor
-  - eu: gazteen koadrila
-    es: the young people's koadrila
+    - { eu: "laguna", es: "friend" }
+    - { eu: "lagun mina", es: "close friend" }
+    - { eu: "bizilaguna", es: "neighbor" }
+    - { eu: "auzokidea", es: "neighbor (from the neighborhood)" }
+    - { eu: "auzoa", es: "neighborhood" }
+    - { eu: "ikaskidea", es: "classmate" }
+    - { eu: "lankidea", es: "coworker" }
+    - { eu: "ezaguna", es: "acquaintance" }
+    - { eu: "ezezaguna", es: "stranger" }
+    - { eu: "kuadrilla", es: "group of friends" }
+    - { eu: "kuadrillakide", es: "member of the group of friends" }
+    - { eu: "bikotekidea", es: "partner" }
+    - { eu: "nire ondoko bizilaguna", es: "my next-door neighbor" }
+    - { eu: "gazteen kuadrilla", es: "the young people's group of friends" }
 ---
 
 In this unit we focus on the people around you: **bizilagunak** (neighbors), **lagunak** (friends), people from work and from class. Basque has precise words to distinguish these types of relationships, and many share the suffix **`-kide`** ("companion/member").
@@ -120,11 +99,11 @@ Both translate to "neighbor", but there's a nuance:
 
 In daily conversation they are used interchangeably, but in formal contexts (homeowners' association meetings, notices in the building entrance) **bizilaguna** is usually used.
 
-## Koadrila — more than just a group of friends
+## Kuadrilla — more than just a group of friends
 
-The **koadrila** is a social institution very typical of the Basque Country: a close-knit group of friends that usually forms during adolescence and is maintained for decades.
+The **kuadrilla** is a social institution very typical of the Basque Country: a close-knit group of friends that usually forms during adolescence and is maintained for decades.
 
-- **Nire koadrilarekin afaltzera noa.** — I'm going to have dinner with my koadrila.
-- **Bera nire koadrilakidea da.** — He/She is a member of my koadrila.
+- **Nire kuadrillarekin afaltzera noa.** — I'm going to have dinner with my kuadrila.
+- **Bera nire kuadrillakidea da.** — He/She is a member of my kuadrila.
 
-> **Cultural note:** the difference between "friends" and a "koadrila" is that the koadrila meets **regularly** (week in, week out), has its own rituals (Sunday lunch, town festivals, rounds at specific bars) and is often inherited: sons and daughters get to know each other and form their own koadrila, following their parents' one.
+> **Cultural note:** the difference between "friends" and a "kuadrilla" is that the kuadrila meets **regularly** (week in, week out), has its own rituals (Sunday lunch, town festivals, rounds at specific bars) and is often inherited: sons and daughters get to know each other and form their own kuadrila, following their parents' one.

@@ -71,18 +71,12 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: minjar massa
-  - eu: gutxiegi lo egin
-    es: dormir pòc / insufisent
-  - eu: gero eta hotzago
-    es: cada viatge mès fret
-  - eu: gero eta gutxiago
-    es: cada còp mens
-  - eu: pixka bat berandu
-    es: un pòc tard
-  - eu: askoz hobeto
-    es: fòrça melhor
+    - { eu: "gehiegi jan", es: "minjar massa" }
+    - { eu: "gutxiegi lo egin", es: "dormir tròp pòc" }
+    - { eu: "gero eta hotzago", es: "cada viatge mès fret" }
+    - { eu: "gero eta gutxiago", es: "cada còp mens" }
+    - { eu: "pixka bat berandu", es: "un pòc tard" }
+    - { eu: "askoz hobeto", es: "fòrça melhor" }
 ---
 
 Aguesta leccion complete es comparacions damb dues pèces mès:
@@ -121,7 +115,7 @@ Coma advèrbis independents:
 | Tròp | *gehiegi* |
 | Tròp pòc / insufisent | *gutxiegi* |
 | Tròpa gent | *jende **gehiegi*** |
-| Fòrça pòca aigua | *ur **gutxiegi*** |
+| Tròp pòca aigua | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — Èi manjat tròp.
 >
@@ -176,13 +170,13 @@ Entà matisar es comparacions:
 | Un shinhau / un bric | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un shinhau mès petit) |
 | Pro | *dezente* | *Dezente hobea* (pro melhor) |
 | Fòrça | *askoz* | *Askoz hobea* (fòrça melhor) |
-| Fòrça mès | *askoz hobea / askoz garestiagoa* | |
+| Fòrça mès | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Aguesta casa ei fòrça mès grana qu'era tua.
 >
 > *Pixka bat goizago etorriko naiz.* — Vierè un pòc abans.
 
-## *Hain... ezen* / *hainbeste...* (registre naut)
+## *Hain... ezen* (registre naut) / *hainbeste...*
 
 En delà der A2 estricte, conven de reconéisher:
 

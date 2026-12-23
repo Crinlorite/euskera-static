@@ -120,7 +120,7 @@ curriculum:
 - id: nondik-ablative
   title: 'NONDIK格: -tik (起点、移動の出発点) — Etxetik nator'
 - id: instrumental-z
-  title: 具格 -z による交通手段・方法 (oinez, kotxez, autobusez, trenez, bizikletaz)
+  title: 具格 -z による交通手段・方法 (oinez, autoz, autobusez, trenez, bizikletaz)
 - id: route-instructions
   title: 道順の説明 (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)
 - id: home-rooms
@@ -134,7 +134,7 @@ curriculum:
 - id: house-description
   title: 自分の家を描写する (部屋の数、場所、家具)
 - id: social-relations
-  title: 人間関係 (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, koadrila)
+  title: 人間関係 (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, kuadrilla)
 - id: professions-extended
   title: '職業 (応用: erizaina, polizia, kazetaria, dendaria, mekanikaria)'
 - id: third-person-introductions
@@ -146,7 +146,7 @@ curriculum:
 - id: prices
   title: 値段と量 (Zenbat balio du? X euro)
 - id: pintxos
-  title: バルでの代表的な食べ物 (pintxoa, ogitartekoa, plater konbinatua, razioa)
+  title: バルでの代表的な食べ物 (pintxoa, ogitartekoa, plater konbinatua, errazioa)
 - id: shops
   title: 店の種類 (denda, harategia, okindegia, frutadenda, arrandegia, supermerkatua, kutxazaina)
 - id: quantities-units

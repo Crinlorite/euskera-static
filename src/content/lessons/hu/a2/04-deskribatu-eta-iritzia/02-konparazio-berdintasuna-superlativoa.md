@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "olyan… mint" az egyenlőség kifejezésére. *Zu bezain altua* = olyan magas, mint te.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: 'Hogy mondják: "a legjobb"?'
+  prompt: "Hogy mondják: \"a legjobb\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (vagy *hoberena*) = "a legjobb". Az *ona* felsőfoka rendhagyó, de nagyon gyakori.'
+  explanation: "*Onena* (vagy *hoberena*) = \"a legjobb\". Az *onena* szabályos (*on* + *-ena*); a *hoberena* a *hobe* alapján készül."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Ez a legszebb film = Filmik ___ da.
@@ -133,7 +133,7 @@ Az egyenlőség egy másik formája, ezúttal **mód** vagy **módszer** szerint
 > Hasonlítsd össze:
 >
 > - *Zu **bezain** altua* — olyan magas, mint te (tulajdonság)
-> - *Zu **bezala** hitz egiten du* — úgy beszél, mint te (mód)
+> - *Zuk **bezala** hitz egiten du* — úgy beszél, mint te (mód)
 > - *Zuk **adina** ikasten du* — annyit tanul, mint te (mennyiség)
 
 ## Felsőfok: *-en + a*
@@ -168,7 +168,7 @@ Ha megadod, **melyik csoporton belül**, a helyhatározó vagy a birtokos esetet
 
 > *Klaseko ikasle **azkarrena** da.* — Ő az osztály leggyorsabb diákja.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Euskal Herria legmagasabb hegye a Hiru Errege Mahaia (a Három Király Asztala).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Euskal Herria legmagasabb hegye a Hiru Erregeen Mahaia (a Három Király Asztala).
 
 ## *Gehien / gutxien* — amelyik a legtöbbet / a legkevesebbet
 
@@ -184,7 +184,7 @@ A mennyiség vagy gyakoriság felsőfokú megfelelői:
 
 Tipikus mondatok:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — A Hiru Errege Mahaia (a Három Király Asztala) Euskal Herria legmagasabb hegye.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — A Hiru Erregeen Mahaia (a Három Király Asztala) Euskal Herria legmagasabb hegye.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — A Korrika a legnagyobb megmozdulás a baszk nyelvért.
 - *San Fermin festa famatuena da.* — A San Fermín a leghíresebb ünnep.
 
@@ -192,9 +192,9 @@ Tipikus mondatok:
 
 | Alak | Példa |
 |---|---|
-| Középfok (X-bb, mint…) | *X baino Y-**agoa*** |
-| Egyenlőség (olyan X, mint…) | *Y bezain X* |
-| Mennyiségi egyenlőség (annyi, mint) | *Yk adina X* |
+| Középfok (X-bb, mint Y) | *Y baino X-**agoa*** |
+| Egyenlőség (olyan X, mint Y) | *Y bezain X* |
+| Mennyiségi egyenlőség (annyi X, mint Y) | *Yk adina X* |
 | Felsőfok (a leg-X-bb) | *X-**ena*** |
 | Felsőfok csoporton belül | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Tipikus mondatok:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Kulturális megjegyzés:** az *Euskal Herri* tipikus vitáiban a *Donostiako pintxoak Bilbokoak baino hobeak dira* ("a donostiai pintxók jobbak a bilbaóiaknál") a barátságos vita klasszikusa. A valóság: minden vidék a sajátját védi, és mind nagyon finom.
+> **Kulturális megjegyzés:** az *Euskal Herria* tipikus vitáiban a *Donostiako pintxoak Bilbokoak baino hobeak dira* ("a donostiai pintxók jobbak a bilbaóiaknál") a barátságos vita klasszikusa. A valóság: minden vidék a sajátját védi, és mind nagyon finom.

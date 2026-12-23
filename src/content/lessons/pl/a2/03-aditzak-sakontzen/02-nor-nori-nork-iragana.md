@@ -83,11 +83,11 @@ Czas przeszły NOR-NORI-NORK działa na tej samej zasadzie co czas teraźniejszy
 
 ## Formuła
 
-> **partizipioa + n-i-NORI-NORK + n** (na końcu)
+> **partizipioa + NORK + i + NORI + n** (na końcu) — w czasie przeszłym ten, kto działa, idzie na początek: *n-i-zu-n* (ja tobie), *zen-i-da-n* (ty mnie), *z-i-da-n* (on mnie), *gen-i-o-n* (my jemu/jej), *z-i-o-te-n* (oni jemu/jej)
 
 Porównując z czasem teraźniejszym, zmienia się:
 
-- Początkowe **d-** zmienia się na **n-** lub **z-** (tak jak w *dut → nuen*).
+- Znacznik tego, kto działa (NORK), przechodzi z końca na początek: **n-** (nik), **zen-** (zuk), **gen-** (guk); przy *hark / haiek* pojawia się **z-** (tak jak *dut → nuen*, *du → zuen*).
 - Pojawia się końcowe **-n** (klasyczny wskaźnik czasu przeszłego).
 
 ## Najbardziej przydatne formy na poziomie A2
@@ -118,7 +118,7 @@ Porównaj czas teraźniejszy i przeszły:
 | *digu* | **zigun** | on/ona nam to |
 | *digute* | **ziguten** | oni/one nam to |
 
-> **Schemat:** zmienia się spółgłoska początkowa (d → n/z), infiks NORI pozostaje podobny i dodajesz **-n** na końcu.
+> **Schemat:** znacznik tego, kto działa, przechodzi z końca na początek (*dizu**t** → **n**izun*); przy on/ona pojawia się *z-* (*dio → zion*); infiks NORI zostaje podobny (*-t* → *-da-*: *dit → zidan*) i dodajesz **-n** na końcu.
 
 ## Zgodność z NOR w liczbie mnogiej
 
@@ -173,7 +173,7 @@ Opowiadanie na poziomie A2 łączy te trzy schematy:
 
 ## Częste pułapki
 
-1. **Odróżniaj *zion* (dał mu/jej, czas przeszły) od *zen* (był/była, czas przeszły).** Brzmią podobnie; kontekst oraz obecność dopełnienia + odbiorcy pomogą ci je rozróżnić.
+1. **Odróżniaj *zion* (czasownik posiłkowy „mu/jej to”, czas przeszły: *eman zion* = dał mu/jej) od *zen* (był/była, czas przeszły).** Brzmią podobnie; kontekst oraz obecność dopełnienia + odbiorcy pomogą ci je rozróżnić.
 2. **Przeczenie tworzy się za pomocą *ez* na początku**: *Ez nion ezer esan* (nic mu/jej nie powiedziałem). Przy zanegowanym dopełnieniu pojawia się *-rik*: *Ez nion liburu**rik** eman*.
 3. **Aby mówić na poziomie A2**, wystarczą ci formy **nion, zion, zidan, nizun**. Pozostałe formy rozpoznasz podczas czytania.
 

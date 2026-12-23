@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: ci tànk
-  - eu: kotxez / autoz
-    es: ci wotoor
-  - eu: autobusez
-    es: ci bus
-  - eu: trenez
-    es: ci tren
-  - eu: bizikletaz
-    es: ci welo
-  - eu: hegazkinez
-    es: ci awiyoŋ
-  - eu: itsasontziz
-    es: ci gaal
+    - { eu: "oinez", es: "ci tànk" }
+    - { eu: "autoz", es: "ci wotoor" }
+    - { eu: "autobusez", es: "ci bus" }
+    - { eu: "trenez", es: "ci tren" }
+    - { eu: "bizikletaz", es: "ci welo" }
+    - { eu: "hegazkinez", es: "ci awiyoŋ" }
+    - { eu: "itsasontziz", es: "ci gaal" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Naka ñu waxe "Maay dem ci bus"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: ci tànk
-  - eu: autoz / kotxez
-    es: ci wotoor
-  - eu: autobusez
-    es: ci bus
-  - eu: trenez
-    es: ci tren
-  - eu: bizikletaz
-    es: ci welo
-  - eu: motorrez
-    es: ci moto
-  - eu: hegazkinez
-    es: ci awiyoŋ
-  - eu: itsasontziz
-    es: ci gaal
-  - eu: taxiz
-    es: ci taksi
-  - eu: metroz
-    es: ci metro
-  - eu: Nola zoaz?
-    es: Naka ngay dem?
-  - eu: Zerez zoaz?
-    es: Ak lan ngay dem?
-  - eu: garraiobide
-    es: yoonu tukki
-  - eu: ibilbide
-    es: yoon
+    - { eu: "oinez", es: "ci tànk" }
+    - { eu: "autoz", es: "ci wotoor" }
+    - { eu: "autobusez", es: "ci bus" }
+    - { eu: "trenez", es: "ci tren" }
+    - { eu: "bizikletaz", es: "ci welo" }
+    - { eu: "motorrez", es: "ci moto" }
+    - { eu: "hegazkinez", es: "ci awiyoŋ" }
+    - { eu: "itsasontziz", es: "ci gaal" }
+    - { eu: "taxiz", es: "ci taksi" }
+    - { eu: "metroz", es: "ci metro" }
+    - { eu: "Nola zoaz?", es: "Naka ngay dem?" }
+    - { eu: "Zerez zoaz?", es: "Ak lan ngay dem?" }
+    - { eu: "garraiobide", es: "yoonu tukki" }
+    - { eu: "ibilbide", es: "yoon" }
 ---
 
 Ngir tëj unites bi, am na benn dog: **naka ngay dox**. Ci wolof, "ci + yoon" lañuy wax ("ci wotoor", "ci bus"). Ci euskera, sufiks (suffixe) **`-z`** lañuy jëfandikoo, kas (cas) *ënsitirumaantal* (instrumental). Dees na ko yokk ci yoonu tukki bi, te — lu jaaxal — ci baat bi "tànk" itam.
@@ -120,7 +99,7 @@ Ngir tëj unites bi, am na benn dog: **naka ngay dox**. Ci wolof, "ci + yoon" la
 | Yoon | Anam ak -z | Wolof |
 |---|---|---|
 | oin (tànk) | **oinez** | ci tànk |
-| kotxe / auto | **kotxez** / **autoz** | ci wotoor |
+| auto | **autoz** | ci wotoor |
 | autobus | **autobusez** | ci bus |
 | tren | **trenez** | ci tren |
 | metro | **metroz** | ci metro |
@@ -132,7 +111,7 @@ Ngir tëj unites bi, am na benn dog: **naka ngay dox**. Ci wolof, "ci + yoon" la
 | furgoneta | **furgonetaz** | ci furgon |
 | zaldi (fas) | **zaldiz** | ci fas |
 
-> Sufiks bi mooy **`-z`** gannaaw vokàl (voyelle) te **`-ez`** gannaaw konsonan (consonne) (*autobus → autobusez*). Ci jëf ji, tur yu tukki yu bare dañuy jeex ci vokàl, ba melokaan bu njëkk mooy: **yoon + z**.
+> Sufiks bi mooy **`-z`** gannaaw vokàl (voyelle) te **`-ez`** gannaaw konsonan (consonne) (*autobus → autobusez*). Ci jëf ji, tur yu tukki yu bare dañuy jeex ci vokàl, ba melokaan bu njëkk mooy: **yoon + z**. Ci mbedd dinga dégg itam *kotxez*; Euskaltzaindia di la digal *auto* (*autoz*).
 
 ## Misaal yu mat
 

@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — الماضي الناقص والجانب ديال الاستمرار
+title: "Iragan ez-burutua — الماضي الناقص والجانب ديال الاستمرار"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'هادي هي المقابلة الأساسية ديال A2: partizipioa = حدث محدد؛ -tzen + مساعد فالماضي = عادة ولا حاجة كانت جارية.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: ملي كنت صغير كنت كنلعب الكورة = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'للعادة فالماضي: الفعل بـ *-tzen* + المساعد فالماضي.'
+  prompt: "ملي كنت صغير كنت كنلعب الكورة = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "للعادة فالماضي: الفعل بـ *-tzen* + المساعد فالماضي. *Jokatu* = لعب (رياضة): *futbolean jokatzen nuen*. وحتى *futbolean egiten nuen* صالحة."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: كنت كناكل ملي جا = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* = "كنت (كندير)". جانب الاستمرار فالماضي.'
+  prompt: "أنا كنت كناكل ملي جا = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* = \"كنت (كندير)\". جانب الاستمرار فالماضي."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: مشيت (مرة)
-  - eu: Joaten nintzen
-    es: كنت كنمشي (عادة)
-  - eu: Joan nuen autoa
-    es: (ماشي صحيح)
-  - eu: Joaten ari nintzen
-    es: كنت ماشي (داك الساعة)
-  - eu: Bizi nintzen Bilbon
-    es: كنت ساكن فـ Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: مشيت لـ Bilbao البارح
+    - { eu: "Joan nintzen", es: "مشيت (مرة)" }
+    - { eu: "Joaten nintzen", es: "كنت كنمشي (عادة)" }
+    - { eu: "Joan naiz", es: "مشيت" }
+    - { eu: "Joaten ari nintzen", es: "كنت ماشي (داك الساعة)" }
+    - { eu: "Bizi nintzen Bilbon", es: "كنت ساكن فـ Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "مشيت لـ Bilbao البارح" }
 ---
 
-الماضي **الناقص** فالباسكية (*iragan ez burutua*) كيقابل تقريبا "كنت كناكل / كنت ساكن / كنت كنمشي / كنت كنخدم" فالدارجة. كيصلح باش تحكي:
+الماضي **الناقص** فالباسكية (*iragan ez-burutua*) كيقابل تقريبا "كنت كناكل / كنت ساكن / كنت كنمشي / كنت كنخدم" فالدارجة. كيصلح باش تحكي:
 
 - **العادات ديال الماضي** (شنو كنت كدير ديما).
 - **الوصف** (كيفاش كان، فين كنت ساكن، شنو كان عندك).
@@ -111,14 +103,16 @@ exercises:
 
 | الضمير | الناقص | الدارجة |
 |---|---|---|
-| ni | *…tzen* **nintzen** | أنا كنت كنمشي/كنت/ساكن |
+| ni | *…tzen* **nintzen** | أنا كنت كنمشي |
 | zu | *…tzen* **zinen** | نتا كنت كتمشي |
-| hura | *…tzen* **zen** | كان كيمشي/كان |
-| gu | *…tzen* **ginen** | كنا كنمشيو/كنا |
+| hura | *…tzen* **zen** | كان كيمشي |
+| gu | *…tzen* **ginen** | كنا كنمشيو |
 | zuek | *…tzen* **zineten** | نتوما كنتو كتمشيو |
 | haiek | *…tzen* **ziren** | كانو كيمشيو |
 
 > *Garai hartan Donostian **bizi nintzen**.* — فداك الوقت كنت ساكن فـ San Sebastián.
+>
+> رد البال: *bizi* كتستعمل بلا *-tzen* (*bizi naiz* → *bizi nintzen*، كنت ساكن)، و"كان" هي غير *nintzen* (*irakasle nintzen*، كنت أستاذ).
 
 ## التصريف مع المساعد NOR-NORK (الأفعال المتعدية)
 
@@ -133,12 +127,12 @@ exercises:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — الباباه كان كيوجد عشا خاص كل حد.
 
-## Burutua ولا ez burutua: المقابلة الأساسية
+## Burutua ولا ez-burutua: المقابلة الأساسية
 
 | النوع | الشكل | المعنى |
 |---|---|---|
 | Burutua (كامل) | partizipioa + مساعد فالماضي | حدث محدد، سالي |
-| Ez burutua (ناقص) | -tzen + مساعد فالماضي | عادة ولا حاجة جارية |
+| Ez-burutua (ناقص) | -tzen + مساعد فالماضي | عادة ولا حاجة جارية |
 
 قارن:
 
@@ -182,9 +176,9 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — البارح مشيت لدار Irati، شربت قهوة ورجعت مع الطناش.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — قبل كنت كنمشي لدار Irati كل سيمانة. تما كنا كنشربو القهوة وكنهضرو بزاف.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — قبل كنت كنمشي لدار Irati كل سيمانة. تما كنا كنشربو القهوة وكنهضرو بزاف.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — البارح، وحنا كنشربو القهوة، صونا التيليفون.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — البارح، وحنا كنشربو القهوة، صونا التيليفون.
 
 ## الغلطات اللي كتوقع بزاف
 
@@ -192,4 +186,4 @@ exercises:
 2. **ما تترجمش حرفيا "كنت كنكون"**: فالباسكية الناقص كيغطي بزاف ديال الاستعمالات ديال الماضي الوصفي، بلا ما تزيد *ari*.
 3. **المساعد هو نفسو** اللي مع partizipio (*nintzen, nuen*)؛ غير الشكل ديال الفعل الرئيسي اللي كيتبدل.
 
-> **الخلاصة العملية:** إلا كانت الجملة كتجاوب على "شنو وقع؟" → *partizipio + مساعد* (burutua). إلا كانت كتجاوب على "شنو كنت كدير ديما؟" ولا "كيفاش كان؟" → *-tzen + مساعد فالماضي* (ez burutua). إلا كانت كتجاوب على "شنو كنت كدير فداك الوقت بالضبط؟" → *-tzen ari + izan فالماضي* (puntukaria).
+> **الخلاصة العملية:** إلا كانت الجملة كتجاوب على "شنو وقع؟" → *partizipio + مساعد* (burutua). إلا كانت كتجاوب على "شنو كنت كدير ديما؟" ولا "كيفاش كان؟" → *-tzen + مساعد فالماضي* (ez-burutua). إلا كانت كتجاوب على "شنو كنت كدير فداك الوقت بالضبط؟" → *-tzen ari + izan فالماضي* (puntukaria).

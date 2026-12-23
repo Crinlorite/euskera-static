@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = a trilha (bide + zidor, caminho estreito). Por onde vai o verdadeiro *mendizale*.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: O rio passa pelo vale = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = o vale; com -tik: haranetik. A dica te dá a palavra; você coloca a raiz.'
+  prompt: "O rio passa pelo vale = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = o vale; com -tik: haran**e**tik (após consoante, os nomes comuns inserem um -e- de ligação; compare com mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Descemos do cume = gailurretik ___ gara.

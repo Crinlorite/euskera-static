@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — スペイン語の「plato combinado」からほとんどそのまま来ています。'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: 私に、チーズのラシオンを = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = ラシオン。*bat*（一つ）が付くと`-a`が脱落します。「gazta razioa」（そのチーズのラシオン）という言い方も可能です。'
+  prompt: "私に、チーズのラシオンを = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = ラシオン。*bat*（一つ）が付くと`-a`が脱落します。「gazta errazioa」（そのチーズのラシオン）という言い方も可能です。"
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: ピンチョ（小さなタパス）
-  - eu: ogitartekoa
-    es: サンドイッチ
-  - eu: plater konbinatua
-    es: 盛り合わせプレート
-  - eu: razioa
-    es: ラシオン（大皿）
-  - eu: tortilla pintxoa
-    es: トルティージャのピンチョ
-  - eu: gilda
-    es: ヒルダ（定番の串刺しピンチョ）
-  - eu: tortilla ogitartekoa
-    es: トルティージャのサンドイッチ
-  - eu: gazta ogitartekoa
-    es: チーズのサンドイッチ
-  - eu: urdaiazpiko ogitartekoa
-    es: ハムのサンドイッチ
-  - eu: txorizoa
-    es: チョリソ
-  - eu: txistorra
-    es: チストラ
-  - eu: antxoa
-    es: アンチョビ
-  - eu: Niretzat pintxo bat
-    es: 私にピンチョを一つ
-  - eu: Razio bat hartuko dugu
-    es: ラシオンを一ついただきます
+    - { eu: "pintxoa", es: "ピンチョ（小さなタパス）" }
+    - { eu: "ogitartekoa", es: "サンドイッチ" }
+    - { eu: "plater konbinatua", es: "盛り合わせプレート" }
+    - { eu: "errazioa", es: "ラシオン（大皿）" }
+    - { eu: "tortilla pintxoa", es: "トルティージャのピンチョ" }
+    - { eu: "gilda", es: "ヒルダ（定番の串刺しピンチョ）" }
+    - { eu: "tortilla ogitartekoa", es: "トルティージャのサンドイッチ" }
+    - { eu: "gazta ogitartekoa", es: "チーズのサンドイッチ" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "ハムのサンドイッチ" }
+    - { eu: "txorizoa", es: "チョリソ" }
+    - { eu: "txistorra", es: "チストラ" }
+    - { eu: "antxoa", es: "アンチョビ" }
+    - { eu: "Niretzat pintxo bat", es: "私にピンチョを一つ" }
+    - { eu: "Errazio bat hartuko dugu", es: "ラシオンを一ついただきます" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: ピンチョス
-  - eu: ogitartekoa
-    es: バゲットサンド
-  - eu: plater konbinatua
-    es: ワンプレート料理
-  - eu: razioa
-    es: ラシオン（大皿）
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: チーズ
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "ピンチョス" }
+    - { eu: "ogitartekoa", es: "バゲットサンド" }
+    - { eu: "plater konbinatua", es: "ワンプレート料理" }
+    - { eu: "errazioa", es: "ラシオン（大皿）" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "チーズ" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 バスクのバル文化は、主に3つの形式を中心に成り立っています。**pintxo**（ピンチョ：カウンターで食べる小さな一品）、**ogitarteko**（オギタルテコ：サンドイッチ）、そして**plater konbinatua**（プラテル・コンビナトゥア：盛り合わせプレート）です。これらのバリエーションの頼み方を知っておけば、どこでも食事を楽しめます。
@@ -107,7 +83,7 @@ exercises:
 | *pintxoa* | ピンチョ／タパス | 小さい、カウンターで食べる |
 | *ogitartekoa* | サンドイッチ | 中くらい、パンに挟んだもの |
 | *plater konbinatua* | 盛り合わせプレート | 一食分の食事 |
-| *razioa* | ラシオン（大皿料理） | 取り分け用 |
+| *errazioa* | ラシオン（大皿料理） | 取り分け用 |
 
 > **Ogitarteko**は文字通り「パンの間のもの」を意味します。*ogi*（パン）+ *arte*（間）+ *-ko* です。昔ながらのサンドイッチですが、上質なバスクのパンとたっぷりの具材で作られています。
 
@@ -132,7 +108,7 @@ exercises:
 
 - *Tortilla **pintxo bat**, mesedez.* — トルティージャのピンチョを一つ、お願いします。
 - *Gazta **ogitartekoa**, mesedez.* — チーズのサンドイッチをお願いします。
-- *Txistorra **razio bat** hartuko dugu.* — チストラのラシオンを一ついただきます。
+- *Txistor **errazio bat** hartuko dugu.* — チストラのラシオンを一ついただきます。
 - *Ogitarteko **mistoa**, mesedez.* — ミックスサンドイッチをお願いします。
 
 > シェアするために注文するときは、**dugu**（「私たちが持ちます／食べます」）や**hartuko dugu**（「（これから）食べます」）を使います。グループでは、みんなでいくつかのラシオン（大皿料理）を頼むのがごく一般的です。
@@ -145,7 +121,7 @@ exercises:
 - **hotza** — 冷たい ／ **beroa** — 温かい：
   - *Ogitarteko beroa* — 温かいサンドイッチ（鉄板で温めたもの）
 - **eta...** — 〜と…（追加するとき）：
-  - *Tortilla pintxoa **eta** ardo gorri bat* — トルティージャのピンチョと赤ワインを一杯
+  - *Tortilla pintxoa **eta** ardo beltz bat* — トルティージャのピンチョと赤ワインを一杯
 
 ## 仲間とのテーブルで
 
@@ -155,7 +131,7 @@ exercises:
 >
 > — *Eta zuretzat?* — 君は？
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — 私はチーズのラシオンを一つと赤ワインを一杯もらうよ。
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — 私はチーズのラシオンを一つと赤ワインを一杯もらうよ。
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — 僕は盛り合わせプレートを一つ。卵とチョリソとフライドポテトの。
 >
@@ -166,6 +142,6 @@ exercises:
 - **Pagatzera!** — お会計！
 - **Niri tokatzen zait.** — ここは私が払う番だ。
 - **Nik gonbidatzen zaitut.** — 私がおごるよ。
-- **Erdibana.** — 割り勘で。（半分ずつ）
+- **Erdi bana.** — 割り勘で。（半分ずつ）
 
 > **文化メモ：** ピンチョは、ドノスティア、ビルバオ、イルニャで特に根強い伝統です。どのバルにもたいてい自慢の一品（看板メニュー）があります。**poteo**（ポテオ）という習慣は、バルをはしごして、それぞれのお店でピンチョ一つと飲み物一杯を楽しむというもの。とても社交的で、まさにバスク人（euskaldun）らしい伝統です。

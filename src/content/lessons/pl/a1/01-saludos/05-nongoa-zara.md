@@ -82,7 +82,7 @@ Aby zapytać o pochodzenie, użyj **Nongoa zara?** i odpowiedz, dodając do nazw
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Po spółgłosce przyrostek dostosowuje się ortograficznie (*Madril* → *Madrilgoa*). Z praktyką przychodzi to naturalnie.
+> Po **-n** lub **-l** *k* przyrostka przechodzi w *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Po pozostałych spółgłoskach zostaje *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Z praktyką przychodzi to naturalnie.
 
 ## Miejsce zamieszkania: Non bizi zara? → ...n bizi naiz
 

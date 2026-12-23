@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = a peron, a vágány. Az Euskotren és a Renfe hangosbemondója egész nap ismétli: *2. nasatik aterako da* (a 2. vágányról indul).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: Hány órakor indul a következő vonat? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: 'Az *Atera* (indulni) szokásos jelen időben: zer ordutan **ateratzen** da? Az érkezéshez: *iristen da*.'
+  prompt: "Hány órakor indul a következő vonat? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "Az *Atera* (indulni) szokásos jelen időben: zer ordutan **ateratzen** da? Az érkezéshez: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: A busz késik = autobusa berandu ___.

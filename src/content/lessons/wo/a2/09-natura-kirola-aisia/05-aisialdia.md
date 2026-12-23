@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = tike bi (itam «dugg» bu barab). Kontzertu**rako** = ngir konsër bi (kas bu ngir).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: Ca ban waxtu spektakël bi tambali? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (tambali) ci prezan bu doon: hasten da. *Emanaldia* = spektakël / passe bi.'
+  prompt: "Ca ban waxtu spektakël bi tambali? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (tambali) ci prezan bu doon: hasten da. *Emanaldia* = spektakël / passe bi."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

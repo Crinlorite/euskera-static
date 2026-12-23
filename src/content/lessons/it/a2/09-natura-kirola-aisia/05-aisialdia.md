@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = il biglietto (anche "l''ingresso" fisico di un posto). Kontzertu**rako** = per il concerto (destinativo).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: A che ora inizia lo spettacolo? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (iniziare) al presente abituale: hasten da. *Emanaldia* = lo spettacolo/la proiezione.'
+  prompt: "A che ora inizia lo spettacolo? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (iniziare) al presente abituale: hasten da. *Emanaldia* = lo spettacolo/la proiezione."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

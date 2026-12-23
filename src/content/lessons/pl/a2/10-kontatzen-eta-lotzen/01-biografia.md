@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" oznacza…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" oznacza…"
   options:
-  - W 1990 roku mieszkałem/am w Vitorii
-  - Urodziłem/am się w 1990 roku w Vitorii
-  - Przeprowadziłem/am się do Vitorii w 1990 roku
-  - Pracowałem/am w Vitorii do 1990 roku
+    - "W 1990 roku mieszkałem/am w Vitorii"
+    - "Urodziłem/am się w 1990 roku w Vitorii"
+    - "Przeprowadziłem/am się do Vitorii w 1990 roku"
+    - "Pracowałem/am w Vitorii do 1990 roku"
   answer: 1
-  explanation: '*Jaio* = urodzić się: jaio nintzen = urodziłem/am się. Z rokiem w inessivie: 1990**ean** (w 1990).'
+  explanation: "*Jaio* = urodzić się: jaio nintzen = urodziłem/am się. Z rokiem w inessivie: 1990**ean** (w 1990; *hamar* kończy się na spółgłoskę: porównaj z 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Jaka jest naturalna KOLEJNOŚĆ w biografii?
@@ -109,7 +109,7 @@ Ostatnia jednostka na tym poziomie — ta, w której **domykamy wszystkie wątki
 
 ## Daty i okresy
 
-> *1990**ean** jaio nintzen.* — Urodziłem/am się w 1990 roku. (rok + -ean)
+> *1990**ean** jaio nintzen.* — Urodziłem/am się w 1990 roku. (rok + *-ean*, jeśli liczba przy czytaniu kończy się na spółgłoskę, jak 1990ean; *-an*, jeśli kończy się na samogłoskę, jak 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — W młodości mieszkał/a w Pampelunie.
 >

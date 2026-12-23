@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = « je suis ». Le verbe *egon* a sa propre conjugaison, distincte de *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Tu veux dire « Je suis fatiguée ». Quelle est la forme naturelle ?
+  prompt: "Tu veux dire « Je suis fatiguée ». Quelle est la forme naturelle ?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Pour un état passager (« aujourd'hui je suis fatiguée »), utilise *egon* + *nekatuta* (sans le `-a` final).
+  explanation: "Pour un état passager (« aujourd'hui je suis fatiguée »), utilise *egon* + *nekatuta* (sans le `-a` final). Avec *izan*, on dirait *nekatua naiz* ; *nekatuta naiz* est incorrect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen est contente)
@@ -115,11 +115,11 @@ En basque, il y a deux verbes là où le français n'en utilise qu'un seul. Tu c
 | zuek | **zaudete** | vous êtes |
 | haiek | **daude** | ils/elles sont |
 
-> Remarque que tu as déjà vu certaines de ces formes : dans *zer moduz?*, la réponse naturelle est *ondo nago* (« je vais bien »). Les terminaisons ressemblent à celles de *izan* (*-zu* / *-zue* / *-de*) mais la racine est différente (`nag-`, `daud-`).
+> Avec ces formes, tu peux déjà répondre à *zer moduz?* par une phrase entière : *ondo nago* (« je vais bien »). Elles commencent comme celles de *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), mais le reste est différent.
 
 ## États typiques : sans le -a final
 
-Le grand piège : quand un adjectif est utilisé avec **egon**, il ne prend **PAS** le `-a` final. Compare :
+Le grand piège : les mots d'état qui vont avec **egon** (*pozik*, *nekatuta*, *lasai*…) ne prennent **PAS** le `-a` final. Compare :
 
 - **Izan** (qualité stable) : *Je suis joyeux* → *Ni alai**a** naiz.* (avec `-a`)
 - **Egon** (état passager) : *Je suis contente aujourd'hui* → *Ni pozik nago.* (sans `-a`)
@@ -136,7 +136,7 @@ Le grand piège : quand un adjectif est utilisé avec **egon**, il ne prend **PA
 | *ondo* | bien |
 | *gaizki* | mal |
 
-> Certains d'entre eux ont des formes se terminant en `-ik` (*pozik*, *gaixorik*) ou `-ta` (*nekatuta*, *ezkonduta*) ; d'autres sont des adverbes (*ondo*, *gaizki*) ; d'autres sont simplement des mots invariables (*haserre*, *triste*). Aucun ne prend le `-a` typique des adjectifs avec *izan*.
+> Certains d'entre eux ont des formes se terminant en `-ik` (*pozik*, *gaixorik*) ou `-ta` (*nekatuta*, *ezkonduta*) ; d'autres sont des adverbes (*ondo*, *gaizki*) ; d'autres sont des adjectifs employés sans article, comme des adverbes (*haserre*, *triste*, *lasai*, *urduri*). Aucun ne prend le `-a` typique des adjectifs avec *izan*. Ce n'est pas une règle générale de *egon* : avec d'autres adjectifs, tu entendras bien le `-a`, surtout en Hegoalde (*Gazia dago zopa* — « la soupe est salée » ; *Oso ona dago* — « c'est très bon »).
 
 ## Phrases typiques
 

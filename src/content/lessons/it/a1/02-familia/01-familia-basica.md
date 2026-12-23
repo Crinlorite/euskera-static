@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: padre
-  - eu: ama
-    es: madre
-  - eu: anaia
-    es: fratello (di un uomo o di una donna)
-  - eu: arreba
-    es: sorella (detta da un uomo)
-  - eu: ahizpa
-    es: sorella (detta da una donna)
-  - eu: seme
-    es: figlio
-  - eu: alaba
-    es: figlia
+    - { eu: "aita", es: "padre" }
+    - { eu: "ama", es: "madre" }
+    - { eu: "anaia", es: "fratello (di un uomo o di una donna)" }
+    - { eu: "arreba", es: "sorella (di un uomo)" }
+    - { eu: "ahizpa", es: "sorella (di una donna)" }
+    - { eu: "seme", es: "figlio" }
+    - { eu: "alaba", es: "figlia" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen ha una sorella. Come si dice "sorella" dal punto di vista di Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: fratelli e sorelle
 ---
 
-L'euskera ha una particolarità molto interessante nel vocabolario familiare: **la parola per "sorella" dipende da chi parla**.
+L'euskera ha una particolarità molto interessante nel vocabolario familiare: **la parola per "sorella" dipende dal fatto che sia sorella di un uomo o di una donna**.
 
 ## Vocabolario di base
 
@@ -75,9 +68,9 @@ L'euskera ha una particolarità molto interessante nel vocabolario familiare: **
 
 ## La particolarità di "fratello/sorella"
 
-- **anaia** — fratello (detto sia da uomini che da donne)
-- **arreba** — sorella, **detta da un uomo**
-- **ahizpa** — sorella, **detta da una donna**
+- **anaia** — fratello (di un uomo o di una donna)
+- **arreba** — sorella **di un uomo**
+- **ahizpa** — sorella **di una donna**
 
 Quindi:
 
@@ -86,6 +79,8 @@ Quindi:
 > **Maialen** dice: *"Nire ahizpa Naia da."* (Mia sorella è Naia.)
 >
 > Sia Egoitz che Maialen dicono: *"Nire anaia Hodei da."* (Mio fratello è Hodei.)
+>
+> Quello che conta è di chi è sorella, non chi parla: della sorella di Egoitz tutti dicono *arreba*; di quella di Maialen, *ahizpa*.
 
 Questo riflette una distinzione molto antica dell'euskera. Non ha un equivalente diretto in italiano e si impara con l'uso. Se all'inizio sbagli, non è un problema: tutti ti capiranno.
 

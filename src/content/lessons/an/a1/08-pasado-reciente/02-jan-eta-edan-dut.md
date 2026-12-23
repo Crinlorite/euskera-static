@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (leyer) + "dut" (yo + obchecto) = "he leyiu". Sin o -tzen marca o pasau recient.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Cómo dirías "Mikel ha desayuno en casa"?
+  prompt: "Cómo dirías \"Mikel ha desayuno en casa\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* ye transitivo (leva obchecto implicito: o desayuno). O subchecto va con NORK (-k): *Mikelek*; l''auxiliar ye *du*.'
+  explanation: "En Hegoalde *gosaldu* ye transitivo (leva obchecto implicito: o desayuno). O subchecto va con NORK (-k): *Mikelek*; l'auxiliar ye *du*. En Iparralde va con *da* y sin -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Hemos comprau pan = Ogia erosi ___.

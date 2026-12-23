@@ -41,14 +41,14 @@ exercises:
   explanation: '«Jo ezkerrera» (поверни налево) + место с суффиксом «-an»: «semaforoan» (на светофоре).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: «Zeharkatu» означает…
+  prompt: "«Zeharkatu» означает…"
   options:
-  - идти прямо
-  - переходить
-  - поворачивать
-  - подниматься
+    - "идти прямо"
+    - "переходить"
+    - "поворачивать"
+    - "подниматься"
   answer: 1
-  explanation: От «zehar» (через, сквозь). «Zeharkatu kalea / zebrabidea» = перейти улицу / пешеходный переход.
+  explanation: "От «zehar» (через, сквозь). «Zeharkatu kalea / zebra-bidea» = перейти улицу / пешеходный переход."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Иди прямо = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: лево
-  - eu: eskuina
-    es: право
-  - eu: aurrera
-    es: вперёд
-  - eu: atzera
-    es: назад
-  - eu: jo ezkerrera
-    es: поверни налево
-  - eu: jo eskuinera
-    es: поверни направо
-  - eu: segi aurrera
-    es: иди прямо
-  - eu: jarraitu zuzen
-    es: продолжай идти прямо
-  - eu: zeharkatu
-    es: переходить
-  - eu: zebrabidea
-    es: пешеходный переход
-  - eu: semaforoa
-    es: светофор
-  - eu: bidegurutzea
-    es: перекрёсток
-  - eu: errepidea
-    es: дорога
-  - eu: kalea
-    es: улица
-  - eu: aldapa
-    es: склон / подъём
-  - eu: eskailerak
-    es: лестница
-  - eu: igo
-    es: подниматься
-  - eu: jaitsi
-    es: спускаться
-  - eu: gertu
-    es: близко
-  - eu: urrun
-    es: далеко
+    - { eu: "ezkerra", es: "лево" }
+    - { eu: "eskuina", es: "право" }
+    - { eu: "aurrera", es: "вперёд" }
+    - { eu: "atzera", es: "назад" }
+    - { eu: "jo ezkerrera", es: "поверни налево" }
+    - { eu: "jo eskuinera", es: "поверни направо" }
+    - { eu: "segi aurrera", es: "иди прямо" }
+    - { eu: "jarraitu zuzen", es: "продолжай идти прямо" }
+    - { eu: "zeharkatu", es: "переходить" }
+    - { eu: "zebra-bidea", es: "пешеходный переход" }
+    - { eu: "semaforoa", es: "светофор" }
+    - { eu: "bidegurutzea", es: "перекрёсток" }
+    - { eu: "errepidea", es: "дорога" }
+    - { eu: "kalea", es: "улица" }
+    - { eu: "aldapa", es: "склон / подъём" }
+    - { eu: "eskailerak", es: "лестница" }
+    - { eu: "igo", es: "подниматься" }
+    - { eu: "jaitsi", es: "спускаться" }
+    - { eu: "gertu", es: "близко" }
+    - { eu: "urrun", es: "далеко" }
 ---
 
 Когда кто-то спрашивает вас, как куда-то добраться, или когда вы заблудились и спрашиваете сами, вам понадобится несколько глаголов в повелительном наклонении и наречий направления. В этом уроке мы собрали самое необходимое.
@@ -153,8 +133,8 @@ exercises:
 |---|---|
 | *semaforoa* | светофор |
 | *bidegurutzea* | перекрёсток |
-| *zebrabidea* | пешеходный переход («зебра») |
-| *biribilgunea* / *errotonda* | круговое движение |
+| *zebra-bidea* | пешеходный переход («зебра») |
+| *biribilgunea* | круговое движение |
 | *aldapa* | подъём, спуск |
 | *eskailerak* | лестница |
 | *zubia* | мост |
@@ -165,7 +145,7 @@ exercises:
 
 - **Jo ezkerrera bidegurutzean.** — Поверни налево на перекрёстке.
 - **Segi aurrera semaforora arte.** — Иди прямо до светофора.
-- **Zeharkatu zebrabidea.** — Перейди пешеходный переход.
+- **Zeharkatu zebra-bidea.** — Перейди пешеходный переход.
 - **Igo eskailerak eta sartu eraikinean.** — Поднимись по лестнице и войди в здание.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Спустись по склону, а затем поверни направо.
 - **Egin atzera; gehiegi joan zara.** — Вернись назад, ты прошёл слишком далеко.
@@ -180,4 +160,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Да, очень близко. Пять минут пешком.
 
-> **Лайфхак:** многие указания строятся по одной и той же схеме: повелительное наклонение (*jo*, *segi*, *zeharkatu*) + место с суффиксом (*ezkerrera*, *semaforora*, *zebrabidea*). Если вы запомните эту схему, то сможете составлять длинные инструкции, комбинируя части.
+> **Лайфхак:** многие указания строятся по одной и той же схеме: повелительное наклонение (*jo*, *segi*, *zeharkatu*) + место с суффиксом (*ezkerrera*, *semaforora*, *zebra-bidea*). Если вы запомните эту схему, то сможете составлять длинные инструкции, комбинируя части.

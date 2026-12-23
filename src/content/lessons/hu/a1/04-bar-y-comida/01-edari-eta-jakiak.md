@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: a kávé
-  - eu: kafe hutsa
-    es: fekete kávé
-  - eu: kafesnea
-    es: tejeskávé
-  - eu: kafe ebakia
-    es: kevés tejjel készült kávé (cortado)
-  - eu: kafe deskafeinatua
-    es: koffeinmentes kávé
-  - eu: infusioa
-    es: gyógytea
-  - eu: tea
-    es: tea
-  - eu: ura
-    es: víz
-  - eu: esnea
-    es: tej
-  - eu: zumoa
-    es: gyümölcslé
-  - eu: ardo gorria
-    es: vörösbor
-  - eu: ardo zuria
-    es: fehérbor
-  - eu: garagardoa
-    es: sör
-  - eu: zuritoa
-    es: kis pohár sör
-  - eu: sagardoa
-    es: almabor
-  - eu: ogia
-    es: kenyér
-  - eu: gazta
-    es: sajt
-  - eu: urdaiazpikoa
-    es: sonka
-  - eu: tortilla
-    es: tortilla (krumplis omlett)
+    - { eu: "kafea", es: "a kávé" }
+    - { eu: "kafe hutsa", es: "fekete kávé" }
+    - { eu: "kafesnea", es: "tejeskávé" }
+    - { eu: "kafe ebakia", es: "kevés tejjel készült kávé (cortado)" }
+    - { eu: "kafe deskafeinatua", es: "koffeinmentes kávé" }
+    - { eu: "infusioa", es: "gyógytea" }
+    - { eu: "tea", es: "tea" }
+    - { eu: "ura", es: "víz" }
+    - { eu: "esnea", es: "tej" }
+    - { eu: "zukua", es: "gyümölcslé" }
+    - { eu: "ardo beltza", es: "vörösbor" }
+    - { eu: "ardo zuria", es: "fehérbor" }
+    - { eu: "garagardoa", es: "sör" }
+    - { eu: "zuritoa", es: "kis sör (kis pohár)" }
+    - { eu: "sagardoa", es: "almabor" }
+    - { eu: "ogia", es: "kenyér" }
+    - { eu: "gazta", es: "sajt" }
+    - { eu: "urdaiazpikoa", es: "sonka" }
+    - { eu: "tortilla", es: "tortilla (krumplis omlett)" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: kávé
-  - eu: kafesnea
-    es: tejeskávé
-  - eu: ura
-    es: víz
-  - eu: ardo gorria
-    es: vörösbor
-  - eu: garagardoa
-    es: sör
-  - eu: sagardoa
-    es: almabor
-  - eu: zumoa
-    es: gyümölcslé
-  - eu: tea
-    es: tea
+    - { eu: "kafea", es: "kávé" }
+    - { eu: "kafesnea", es: "tejeskávé" }
+    - { eu: "ura", es: "víz" }
+    - { eu: "ardo beltza", es: "vörösbor" }
+    - { eu: "garagardoa", es: "sör" }
+    - { eu: "sagardoa", es: "almabor" }
+    - { eu: "zukua", es: "gyümölcslé" }
+    - { eu: "tea", es: "tea" }
 ---
 
 Euskal Herriában a társasági élet jó része a **tabernában** (a bárban) zajlik. Ha ismered baszkul az alapvető italokat és ételeket, rögtön kapuk nyílnak meg előtted: egy baráti társaság, egy látogatás egy új faluban, egy *poteo* (kocsmáról kocsmára járás). Kezdjük a szókinccsel.
@@ -129,13 +102,13 @@ Valószínűleg kávét fogsz a leggyakrabban rendelni. Többféle formája van:
 | Euskera | Magyar |
 |---|---|
 | *ura* | a víz |
-| *zumoa* | gyümölcslé |
+| *zukua* | gyümölcslé |
 | *esnea* | a tej |
 | *ardoa* | bor |
-| *ardo gorria* | vörösbor |
+| *ardo beltza* | vörösbor |
 | *ardo zuria* | fehérbor |
 | *garagardoa* | sör |
-| *zuritoa* | kis pohár sör (jellegzetes) |
+| *zuritoa* | zurito (kis pohár: a jellegzetes kis sör) |
 | *sagardoa* | almabor |
 | *txakolina* | txakoli (baszk fehérbor) |
 | *patxarana* | patxaran (kökénylikőr) |

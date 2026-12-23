@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "non c''è X". Il partitivo -rik si usa con sostantivi indefiniti nelle frasi negative.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Sì, c'è = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" fusi insieme: risposta affermativa tipica a "ba al dago…?". '
+  prompt: "Sì, c'è = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" fusi insieme: risposta affermativa tipica a \"ba al dago…?\". Vanno bene anche \"badaude\" (se sono più d'uno) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negazione: Qui non c''è un panificio = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Differenza chiave tra "dago" e "badago":'
+  prompt: "Differenza chiave tra \"dago\" e \"badago\":"
   options:
-  - dago = è / si trova; badago = c'è? o Sì, c'è
-  - non c'è differenza
-  - dago è presente, badago è passato
-  - badago è solo plurale
+    - "dago = è / si trova; badago = c'è? o Sì, c'è"
+    - "non c'è differenza"
+    - "dago è presente, badago è passato"
+    - "badago è solo plurale"
   answer: 0
-  explanation: '"Dago" è la forma neutra per "è" / "si trova". "Bada(go)" aggiunge la sfumatura di esistere/esserci; tipicamente nelle domande (Ba al dago?) e nelle risposte affermative (Bai, badago).'
+  explanation: "\"Dago\" è la forma neutra per \"è\" / \"si trova\". \"Ba-\" è un \"sì\" attaccato al verbo; per questo compare nelle domande sì/no (Ba al dago?) e nelle risposte affermative (Bai, badago), così frequenti per dire se c'è qualcosa."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Dov'è il bar?
 ---
 
-Sono due idee diverse: **esistere** ("c'è una farmacia nel quartiere?") e **trovarsi** ("la farmacia è in via Mayor"). Il basco distingue molto chiaramente queste due cose, ed è qualcosa che conviene fissare presto.
+In italiano usiamo due verbi diversi, "esserci" e "essere", per due idee: **esistere** ("c'è una farmacia nel quartiere?") e **trovarsi** ("la farmacia è in via Mayor"). Il basco usa lo stesso verbo, *egon*, per entrambe, ma le distingue molto chiaramente dalla forma della frase, ed è qualcosa che conviene fissare presto.
 
 ## Esistere vs trovarsi
 
 | Idea | Schema in basco | Esempio |
 |---|---|---|
-| **Esistere** ("c'è") | **bada(go)** + sostantivo in partitivo | *Auzoan **badago** tabernarik?* — C'è qualche bar nel quartiere? |
+| **Esistere** ("c'è") | **bada(go)** + sostantivo (al partitivo nelle domande; con *bat* o un numero per affermare) | *Auzoan **badago** tabernarik?* — C'è qualche bar nel quartiere? |
 | **Trovarsi** (essere situato) | sostantivo concreto + luogo + **dago** | *Taberna kalean **dago***. — Il bar è per strada. |
 
 Quando chiedi se qualcosa **esiste** (non dove si trova, ma se c'è), usa lo schema con **bada(go)**.
@@ -166,4 +165,4 @@ Una volta che ti confermano che esiste, la cosa naturale è chiedere **dov'è**,
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Trucco mnemonico:** per *esistere* pensa a "**ba**" (= "c'è") + dago/daude. Per *trovarsi* pensa solo a *dago*/*daude* normali. E il `-rik` appare quasi sempre quando dici o chiedi qualcosa in modo indefinito.
+> **Trucco mnemonico:** per *esistere* pensa a "**ba**" (un "sì" attaccato al verbo: *badago* = "sì, c'è") + dago/daude. Per *trovarsi* pensa solo a *dago*/*daude* normali. E il `-rik` compare nelle domande e nelle negazioni, sempre con il verbo al singolare (*Ba al dago tabernarik?*, *Ez dago tabernarik*); per affermare si usa *bat* o un numero (*taberna bat badago*).

@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* は「請求する」、*al* は疑問詞、*didazu* は「（あなたが）私に」という意味です。丁寧な言い方です。'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: 「カードで払えますか？」 = *Txartelaz* ___ *dezaket*?
-  answers:
-  - ordain
-  explanation: '*Ordaindu* は「支払う」という意味です。*Ordain dezaket?* は「支払えますか？」となります。'
+  prompt: "「カードで払えますか？」 = *Txartelaz* ___ *dezaket*?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* は「支払う」という意味です。*Ordain dezaket?* は「支払えますか？」となります。*ordaindu dezaket* も使えます。"
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: 「お釣りがありません」 = *Ez* ___ *kanbiorik*.
-  answers:
-  - daukat
-  explanation: '*Daukat* は「私は持っている」（*eduki* から）という意味です。否定文で不定の目的語と使われると → *kanbio**rik*** となります。'
+  prompt: "「お釣りがありません」 = *Ez* ___ *kanbiorik*."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* は「私は持っている」（*eduki* から）という意味です。*dut* も使えます。否定文で不定の目的語と使われると → *kanbio**rik*** となります。"
 - id: ex-kont-fc
   type: flashcards
   cards:

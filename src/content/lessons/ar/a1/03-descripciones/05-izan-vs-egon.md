@@ -24,14 +24,14 @@ exercises:
   explanation: صفة ثابتة → *izan* + صفة مع `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: لقول "اليوم Maialen سعيدة / مسرورة (هذه حالة)" نستخدم...
+  prompt: "لقول \"اليوم Maialen سعيدة / مسرورة (هذه حالة)\" نستخدم..."
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: حالة عابرة → *egon* + كلمة بدون `-a`. *pozik* هي الخيار الطبيعي.
+  explanation: "حالة عابرة → *egon* + كلمة بدون `-a`. *pozik* هي الخيار الطبيعي."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: أبي متوتر (هذه طبيعته) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ exercises:
 | عندما تتحدث عن… | الفعل | الصفة تأخذ `-a` |
 |---|---|---|
 | **كيف يكون شخص ما دائمًا** (صفة، وصف) | **izan** | نعم (*alaia*, *altua*) |
-| **كيف حاله الآن** (حالة، لحظة) | **egon** | لا (*pozik*, *nekatuta*) |
+| **كيف حاله الآن** (حالة، لحظة) | **egon** | لا في كلمات الحالة (*pozik*، *nekatuta*، *urduri*) |
 
 ## أمثلة مزدوجة
 
@@ -109,7 +109,7 @@ exercises:
 | *Urduria naiz.* (أنا متوتر/ة بطبعي) | *Urduri nago.* (أنا متوتر/ة اليوم) |
 | *Lasaia da.* (هو/هي هادئ/ة) | *Lasai dago.* (هو/هي هادئ/ة الآن) |
 | *Ona da.* (هو/هي شخص جيد) | *Ondo dago.* (هو/هي بخير) |
-| *Gaixoa da.* (هو/هي كثير المرض) | *Gaixorik dago.* (هو/هي مريض/ة) |
+| *Gaixotia da.* (هو/هي كثير المرض) | *Gaixorik dago.* (هو/هي مريض/ة) |
 
 > انتبه: **alaia** و **pozik** كلتاهما تُترجمان إلى "مرح/سعيد"، ولكنهما ليستا قابلتين للتبادل. *Alaia* تصف الطبع؛ أما *pozik* فتصف الحالة المزاجية في لحظة معينة.
 
@@ -130,4 +130,4 @@ exercises:
 - **Nolakoa zara?** → صف طبعك / مظهرك الجسدي (استخدم *izan*).
 - **Nola zaude?** أو **Zer moduz?** → أخبر عن حالك اليوم (استخدم *egon*).
 
-> **ملاحظة:** في العربية نقول «أنا عصبي» للطبع وللحال دون تغيير الكلمة. في اللغة الباسكية تتغير الكلمة (*urduria* مقابل *urduri*). في البداية يكون الأمر صعبًا؛ مع الممارسة اليومية يصبح تلقائيًا. إذا شككت في محادثة حقيقية، فالحل الآمن هو استخدام *egon* مع كلمة لا تتغير: *haserre nago*، *triste nago*، *nekatuta nago* — هذه دائمًا صحيحة.
+> **ملاحظة:** في العربية نقول «أنا عصبي» للطبع وللحال دون تغيير الكلمة. في اللغة الباسكية تتغير الكلمة (*urduria* مقابل *urduri*). في البداية يكون الأمر صعبًا؛ مع الممارسة اليومية يصبح تلقائيًا. إذا شككت في محادثة حقيقية، فالحل الآمن هو استخدام *egon* مع إحدى تلك الصيغ بلا أداة: *haserre nago*، *triste nago*، *nekatuta nago* — هذه دائمًا صحيحة.

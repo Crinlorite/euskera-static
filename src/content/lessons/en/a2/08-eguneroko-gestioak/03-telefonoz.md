@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = wrong: okerreko zenbakia = wrong number. Busy would be *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Can I leave a message? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = to leave a message. With the *dezaket* (I can) from the *ahalera* you already know.'
+  prompt: "Can I leave a message? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = to leave a message. With the *dezaket* (I can) from the *ahalera* you already know, the verb goes in the root form: **utz** dezaket (*utzi dezaket* is also accepted)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: I'll call you later = geroago ___ dizut.
@@ -109,13 +108,13 @@ Speaking on the phone in another language can be intimidating — you can't see 
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Notice: *esan behar diot* (I have to tell them), *esango diot* (I will tell them), *deituko didala* (that they call me) — the NOR-NORI-NORK from unit 03 rules the phone. To call is *deitu* + NORI: *deitu diot* (I have called them), *deituko dizut* (I will call you).
+Notice: *esan behar diot* (I have to tell them), *esango diot* (I will tell them), *deitzeko* (that they call me: errands that are a request take *-t(z)eko*; those that are a piece of information take *-la*, as in *bilera bihar dela*) — the NOR-NORI-NORK from unit 03 rules the phone. To call is *deitu* + NORI: *deitu diot* (I have called them), *deituko dizut* (I will call you).
 
 ## Technical problems (the classics)
 

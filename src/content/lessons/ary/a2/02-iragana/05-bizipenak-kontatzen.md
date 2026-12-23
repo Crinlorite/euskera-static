@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = اللول؛ *gero* = من بعد؛ *azkenean* = فالأخير. هادي هي السلسلة العادية باش تربط الأفعال.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: باش تهضر على المشهد ديال الخلفية (كيفاش كان النهار، فين كانو) فشي حكاية، أشمن ماضي غادي تستعمل؟
+  prompt: "باش تهضر على المشهد ديال الخلفية (كيفاش كان النهار، فين كانو) فشي حكاية، أشمن ماضي غادي تستعمل؟"
   options:
-  - Iragan burutua (joan nintzen)
-  - الحاضر
-  - الماضي القريب (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "الحاضر"
+    - "الماضي القريب (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: المشهد، الوصف والعادات كايمشيو فالماضي الناقص. الأفعال اللي وقعات مرة وحدة وكاتقدم الحكاية كاتمشي فـburutua.
+  explanation: "المشهد، الوصف والعادات كايمشيو فالماضي الناقص. الأفعال اللي وقعات مرة وحدة وكاتقدم الحكاية كاتمشي فـburutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: هادي شهر مشيت لدونوستي = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ exercises:
 شنو عندك دابا:
 
 - *Iragan burutua* (الدرس 1 و 2): حدث وقع مرة وحدة.
-- *Iragan ez burutua* (الدرس 4): عادة ولا وصف.
+- *Iragan ez-burutua* (الدرس 4): عادة ولا وصف.
 - الأفعال التركيبية فالماضي (الدرس 3): كاتوصف مشاهد كانت جارية.
 - علامات الزمن ديال الماضي (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ exercises:
 شوف التنسيق:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (أفعال وقعات مرة وحدة).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (مشهد، خلفية، عادة).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (مشهد، خلفية، عادة).
 
 ## كيفاش تبني الحكاية ديالك
 
@@ -189,6 +189,6 @@ exercises:
 | كيفاش كانت البلاد ديالك؟ | *Nolakoa zen zure herria?* |
 | علاش بدلتي الدار؟ | *Zergatik aldatu zinen etxez?* |
 
-> **تحدي A2:** كتب سيرة صغيرة ديالك فخمس جمل وخلط burutua و ez burutua. بدا بـ*jaio nintzen*، كمل بالمشهد ديال الصغر ديالك (*bizi ginen, etxean...*)، ربط ثلاثة ديال الأحداث المهمة وسالي بالحاضر.
+> **تحدي A2:** كتب سيرة صغيرة ديالك فخمس جمل وخلط burutua و ez-burutua. بدا بـ*jaio nintzen*، كمل بالمشهد ديال الصغر ديالك (*bizi ginen, etxean...*)، ربط ثلاثة ديال الأحداث المهمة وسالي بالحاضر.
 
 > **ملاحظة ثقافية:** السير و *bizipen-kontaketak* نوع كاين بزاف فتعليم الباسكية للكبار. تقريبا كاع كتب A2 فيهم مقابلات مع ناس كبار، كتاب، رياضيين. هادي أحسن طريقة باش تثبت الماضي وفنفس الوقت تكتاشف وجوه ثقافية بحال Bernardo Atxaga، Itziar Ituño ولا Mikel Erentxun.

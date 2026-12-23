@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz"는 무슨 뜻일까요…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": 여기서 \"banaiz\"는 무슨 뜻일까요…"
   options:
-  - 나는 ~있다
-  - 나는 ~이다
-  - 만약 내가 ~라면
-  - 나는 ~이 아니다
+    - "나는 ~있다"
+    - "나는 ~이다"
+    - "만약 내가 ~라면"
+    - "나는 ~이 아니다"
   answer: 2
-  explanation: '적절한 문맥에서 동사 앞에 붙는 접두사 *Ba-*는 조건을 나타냅니다: *banaiz* = "만약 내가 ~라면 / ~있다면". *ba-*의 다른 용법(강조 긍정 "정말 ~이다")은 다른 문맥에서 나타납니다.'
+  explanation: "적절한 문맥에서 동사 앞에 붙는 접두사 *Ba-*는 조건을 나타냅니다: *banaiz* = \"만약 내가 ~라면 / ~있다면\". *ba-*의 다른 용법(강조 긍정 \"정말 ~이다\")은 다른 문맥에서 나타납니다."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke"는 무슨 뜻일까요…'

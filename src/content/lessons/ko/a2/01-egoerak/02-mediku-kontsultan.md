@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: 병원에서, "Hartu pilula bat zortzi orduro"는 무슨 뜻일까요?
+  prompt: "병원에서, \"Hartu pilula bat zortzi orduan behin\"는 무슨 뜻일까요?"
   options:
-  - 8시에 약을 하나 드세요
-  - 8시간 동안 약을 하나 드세요
-  - 약을 여덟 개 드세요
-  - 여덟 시간마다 약을 하나 드세요
+    - "8시에 약을 하나 드세요"
+    - "8시간 동안 약을 하나 드세요"
+    - "약을 여덟 개 드세요"
+    - "여덟 시간마다 약을 하나 드세요"
   answer: 3
-  explanation: '시간 뒤에 붙는 접미사 *-ro*는 규칙적인 빈도를 나타냅니다: *zortzi orduro* = 여덟 시간마다.'
+  explanation: "*Behin* = 한 번: *zortzi orduan behin* = 여덟 시간마다 한 번. 앞에 수가 없으면 접미사 *-ero*를 씁니다: *orduero*(매시간), *egunero*(매일)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago"는 무슨 뜻일까요?'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: 진료 예약하기
-  - eu: hartu
-    es: 먹다 / 잡다
-  - eu: orduro
-    es: 매시간
-  - eu: zortzi orduro
-    es: 여덟 시간마다
-  - eu: egunero
-    es: 매일
-  - eu: jan baino lehen
-    es: 식전에
-  - eu: jan ondoren
-    es: 식후에
-  - eu: hobeto
-    es: 더 좋게 (부사)
-  - eu: okerrago
-    es: 더 나쁘게 (부사)
-  - eu: berdin
-    es: 똑같이
-  - eu: errezeta
-    es: 처방전
-  - eu: baja
-    es: 병가
-  - eu: kontsulta
-    es: 진료
+    - { eu: "hitzordua eskatu", es: "진료 예약하기" }
+    - { eu: "hartu", es: "먹다 / 잡다" }
+    - { eu: "orduero", es: "매시간" }
+    - { eu: "zortzi orduan behin", es: "여덟 시간마다" }
+    - { eu: "egunero", es: "매일" }
+    - { eu: "jan baino lehen", es: "식전에" }
+    - { eu: "jan ondoren", es: "식후에" }
+    - { eu: "hobeto", es: "더 좋게 (부사)" }
+    - { eu: "okerrago", es: "더 나쁘게 (부사)" }
+    - { eu: "berdin", es: "똑같이" }
+    - { eu: "errezeta", es: "처방전" }
+    - { eu: "baja", es: "병가" }
+    - { eu: "kontsulta", es: "진료" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ exercises:
 
 다른 표현:
 
-- *Hitzordua eman ahal didazu?* — 진료 예약을 잡아주실 수 있나요?
+- *Hitzordua emango didazu?* — 진료 예약을 잡아주실 수 있나요?
 - *Larrialdietara joan behar dut.* — 응급실에 가야 해요.
 - *Bihar goizerako badago tarterik?* — 내일 오전 중에 가능한 시간 있나요?
 
-## -**ro**를 사용한 빈도 표현
+## -**ero** / -**ro**를 사용한 빈도 표현
 
-바스크어에서는 '매 X 시간마다'를 나타내기 위해 시간 명사 뒤에 접미사 **-ro**를 붙입니다:
+바스크어에서는 '매 + 시간 단위'를 나타내기 위해 시간 명사 뒤에 접미사 **-ero**를 붙입니다(*-a*, *-e*, *-i*로 끝나면 **-ro**). 앞에 수가 있으면 이 접미사를 쓰지 않고 *X orduan behin*("X시간마다 한 번")이라고 합니다:
 
 | 한국어 | 바스크어 |
 |---|---|
-| 매시간 | *orduro* |
-| 두 시간마다 | *bi orduro* |
-| 여덟 시간마다 | *zortzi orduro* |
+| 매시간 | *orduero* |
+| 두 시간마다 | *bi orduan behin* |
+| 여덟 시간마다 | *zortzi orduan behin* |
 | 매일 | *egunero* |
 | 매주 | *astero* |
 | 매달 | *hilero* |
 | 매년 | *urtero* |
 
-> A1 레벨에서 *egunero*(매일)에 사용했던 바로 그 *-ro*입니다. 여기서는 시간 및 다른 단위로 확장해서 사용합니다.
+> A1 레벨에서 *egunero*(매일)에 사용했던 바로 그 접미사입니다. 여기서는 다른 단위로 확장합니다(*orduero*, *astero*, *hilero*, *urtero*). 앞에 수가 있을 때는 *bi orduan behin*, *zortzi orduan behin*입니다.
 
 ## 식전 / 식후
 
@@ -143,7 +130,7 @@ exercises:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

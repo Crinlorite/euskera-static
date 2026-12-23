@@ -128,7 +128,7 @@ Az alapformula: **(viszonyítási pont)-(r)en + helyzet**. A viszonyítási pont
 | **elizaren atzean** | a templom mögött |
 | **parkearen ondoan** | a park mellett |
 | **kutxaren barruan** | a dobozban |
-| **bi mendien artean** | két hegy között |
+| **bi mendien artean** | a két hegy között |
 
 Minta: elöl áll a viszonyítási pont, **utána** a helyzet. Ez ugyanaz a sorrend, mint a magyar névutóknál ("a ház előtt").
 
@@ -142,7 +142,7 @@ Minta: elöl áll a viszonyítási pont, **utána** a helyzet. Ez ugyanaz a sorr
 
 ## Helyhatározó szavak: hemen / hor / han
 
-A gyors rámutatáshoz három határozószó van — és vigyázat, ez **három távolság**, nem kettő, mint a magyar "itt / ott":
+A gyors rámutatáshoz három határozószó van — ez **három távolság**:
 
 | Euskera | Magyar | Mikor |
 |---|---|---|

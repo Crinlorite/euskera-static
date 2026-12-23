@@ -93,7 +93,7 @@ exercises:
 
 A **közelmúltat** (*joan naiz*, *jan dut*) már ismered az A1-ből. Az A2 szinten döntő lépést teszel: jön a **befejezett múlt** (*iragan burutua*). Ezzel meséled el a lezárt, távoli vagy időben már messze eső eseményeket: "voltam, mentem, csináltam, mondtam".
 
-Ez az első lecke a NOR igékre koncentrál: az **izan** és az **egon** múlt idejére.
+Ez az első lecke a NOR igékre koncentrál: az **izan** és az **egon** múlt idejére. Vigyázat: a *nintzen, zinen, zen…* egyben az a segédige is, amellyel a NOR igék befejezett múltja készül: **partizipio + nintzen** (*joan nintzen* = elmentem, *etorri zen* = eljött, *egon ginen* = voltunk).
 
 ## Az *izan* (lenni) múlt ideje
 
@@ -106,7 +106,7 @@ Ez az első lecke a NOR igékre koncentrál: az **izan** és az **egon** múlt i
 | zuek | **zineten** | voltatok |
 | haiek | **ziren** | voltak |
 
-> Trükk: a végső **n** minden alakban megjelenik (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Ez a baszk múlt idő klasszikus jele.
+> Trükk: a végső **n** minden alakban megjelenik (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Ez a baszk múlt idő klasszikus jele.
 
 ## Az *egon* (lenni valahol/valahogy) múlt ideje — szintetikus
 
@@ -121,7 +121,7 @@ Az *egon* igének múlt időben is vannak szintetikus alakjai, a jelen idejű *n
 | zuek | **zeundeten** | voltatok |
 | haiek | **zeuden** | voltak |
 
-> A mindennapi beszédben a segédigés **egon nintzen / egon zen** stb. is helyes. A szintetikus alakok gondosabbnak vagy irodalmibbnak hatnak, de sokat fogod hallani őket.
+> Vigyázat: a *nengoen* azt jelenti, "voltam" (milyen voltam, vagy hol voltam abban a pillanatban). A lezárt tényre ("ott voltam / ott töltöttem") a partizipio + segédige áll: **egon nintzen / egon zen** stb. Hasonlítsd össze: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (tegnap otthon voltam, és megszólalt a telefon) / *Atzo egun osoan etxean **egon nintzen*** (tegnap egész nap otthon voltam).
 
 ## A különbség: *izan* vagy *egon* múlt időben
 
@@ -171,6 +171,6 @@ Ugyanúgy, mint jelen időben: **ez** az ige előtt.
 
 ## Mini-szöveg
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Megjegyzés:** ebben a szövegrészben együtt él a *zen* (volt), a *zegoen* (volt valahol/valahogy) és más alakok, amelyeket a következő leckékben látunk. Ez a 2. egység lényege: múlt idejű alakokat fűzni össze az elbeszéléshez.

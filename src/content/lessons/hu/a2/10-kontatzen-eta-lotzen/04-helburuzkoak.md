@@ -32,14 +32,14 @@ exercises:
   explanation: 'Mozgás + **-tzera**: ikastera etorri naiz (tanulni jöttem), bazkaltzera noa (ebédelni megyek).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"Azért jöttem, hogy segítsek neked" = …'
+  prompt: "\"Azért jöttem, hogy segítsek neked\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (mozgás) + laguntz**era** = segíteni jöttem. A többi: "ez arra való, hogy segítsen neked", "segítettem neked" és "te segítesz nekem".'
+  explanation: "Etorri (mozgás) + laguntz**era** = segíteni jöttem. A többi: \"ez arra való, hogy segítsen neked\", \"segítettem neked\" és \"te segítesz nekem\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Szemüveg kell az olvasáshoz = betaurrekoak behar ditut ___.

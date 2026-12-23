@@ -11,7 +11,7 @@ covers: [a2-agintera-intro, a2-agintera-uses]
 exercises:
   - id: ex-a2-eg4-mc1
     type: multiple-choice
-    prompt: 'Para decir "ven" (a una persona, informal) en euskera, ¿qué forma usas?'
+    prompt: 'Para decir "ven" a una persona (zu) en euskera, ¿qué forma usas?'
     options: ['Etorri zara', 'Etortzen zara', 'Etorriko zara', 'Zatoz']
     answer: 3
     explanation: '*Zatoz* es la forma sintética del imperativo de *etorri* (venir) para *zu*. Es la forma natural en órdenes y peticiones.'
@@ -23,9 +23,9 @@ exercises:
     explanation: 'El imperativo afirmativo más usado se forma simplemente con el participio: *hartu* (toma), *eseri* (siéntate). El "por favor" es *mesedez*.'
   - id: ex-a2-eg4-fb1
     type: fill-in-blank
-    prompt: 'Pásame el agua, por favor = ___ ura, mesedez.'
-    answers: [emadazu]
-    explanation: '*Emadazu* = "dame" (forma del imperativo NOR-NORI-NORK con *eman*, dirigido a *zu* y a *niri*).'
+    prompt: 'Dame el agua, por favor = ___ ura, mesedez.'
+    answers: [emadazu, eman]
+    explanation: '*Emadazu* = "dame" (forma del imperativo NOR-NORI-NORK con *eman*, dirigido a *zu* y a *niri*). También vale el participio solo: *Eman ura, mesedez*.'
   - id: ex-a2-eg4-fc
     type: flashcards
     cards:
@@ -84,9 +84,9 @@ Algunos verbos muy frecuentes tienen formas sintéticas específicas para el imp
 |---|---|---|
 | *etorri* (venir) | **Zatoz** | **Zatozte** |
 | *joan* (ir) | **Zoaz** | **Zoazte** |
-| *ekarri* (traer) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (traer) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (llevar) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (estar) | **Egon** / **Lasai** (¡tranqui!) | **Egon** |
+| *egon* (estar) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -133,4 +133,4 @@ El imperativo es la forma estándar en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nota cultural:** en euskera el tono **mandón** del imperativo se atenúa con la entonación y el contexto, no tantas veces con perífrasis ("podrías..."). Acompañar la orden con *mesedez* o con una sonrisa suele ser suficiente. Si quieres algo más cortés, di *eman ahal didazu...?* (¿me puedes dar...?).
+> **Nota cultural:** en euskera el tono **mandón** del imperativo se atenúa con la entonación y el contexto, no tantas veces con perífrasis ("podrías..."). Acompañar la orden con *mesedez* o con una sonrisa suele ser suficiente. Si quieres algo más cortés, pregunta en futuro: *emango didazu...?* / *emango al didazu...?* (¿me das...?, ¿me darás...?).

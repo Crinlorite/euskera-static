@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: o café
-  - eu: kafe hutsa
-    es: café solo
-  - eu: kafesnea
-    es: café con leit
-  - eu: kafe ebakia
-    es: café tallau
-  - eu: kafe deskafeinatua
-    es: café descafeinau
-  - eu: infusioa
-    es: infusión
-  - eu: tea
-    es: té
-  - eu: ura
-    es: l'augua
-  - eu: esnea
-    es: a leit
-  - eu: zumoa
-    es: chugo
-  - eu: ardo gorria
-    es: vin tinto
-  - eu: ardo zuria
-    es: vin blanco
-  - eu: garagardoa
-    es: cervesa
-  - eu: zuritoa
-    es: cervesa chicota (caña)
-  - eu: sagardoa
-    es: sidra
-  - eu: ogia
-    es: o pan
-  - eu: gazta
-    es: formache
-  - eu: urdaiazpikoa
-    es: chamón
-  - eu: tortilla
-    es: truita
+    - { eu: "kafea", es: "o café" }
+    - { eu: "kafe hutsa", es: "café solo" }
+    - { eu: "kafesnea", es: "café con leit" }
+    - { eu: "kafe ebakia", es: "café tallau" }
+    - { eu: "kafe deskafeinatua", es: "café descafeinau" }
+    - { eu: "infusioa", es: "infusión" }
+    - { eu: "tea", es: "té" }
+    - { eu: "ura", es: "l'augua" }
+    - { eu: "esnea", es: "a leit" }
+    - { eu: "zukua", es: "chugo" }
+    - { eu: "ardo beltza", es: "vin tinto" }
+    - { eu: "ardo zuria", es: "vin blanco" }
+    - { eu: "garagardoa", es: "cervesa" }
+    - { eu: "zuritoa", es: "cervesa chicota (media canya)" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "ogia", es: "o pan" }
+    - { eu: "gazta", es: "formache" }
+    - { eu: "urdaiazpikoa", es: "chamón" }
+    - { eu: "tortilla", es: "truita" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: café
-  - eu: kafesnea
-    es: café con leit
-  - eu: ura
-    es: augua
-  - eu: ardo gorria
-    es: vin tinto
-  - eu: garagardoa
-    es: cervesa
-  - eu: sagardoa
-    es: sidra
-  - eu: zumoa
-    es: chugo
-  - eu: tea
-    es: té
+    - { eu: "kafea", es: "café" }
+    - { eu: "kafesnea", es: "café con leit" }
+    - { eu: "ura", es: "augua" }
+    - { eu: "ardo beltza", es: "vin tinto" }
+    - { eu: "garagardoa", es: "cervesa" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "zukua", es: "chugo" }
+    - { eu: "tea", es: "té" }
 ---
 
 Una buena part d'a vida social en Euskal Herria pasa por a **taberna** (o bar). Coneixer as bebidas y minchadas basicas en euskera t'ubrirá puertas a l'inte: una colla d'amigos, una visita a un lugar nuevo, un *poteo*. Empecipiamos por o vocabulario.
@@ -129,13 +102,13 @@ O café ye probablement o que más demandarás. Tiene cuantas formas:
 | Euskera | Aragonés |
 |---|---|
 | *ura* | l'augua |
-| *zumoa* | chugo |
+| *zukua* | chugo |
 | *esnea* | a leit |
 | *ardoa* | vin |
-| *ardo gorria* | vin tinto |
+| *ardo beltza* | vin tinto |
 | *ardo zuria* | vin blanco |
 | *garagardoa* | cervesa |
-| *zuritoa* | caña (cervesa chicota, tipica) |
+| *zuritoa* | zurito (media canya: a cervesa chicota tipica) |
 | *sagardoa* | sidra |
 | *txakolina* | txakoli (vin blanco vasco) |
 | *patxarana* | pacharán |

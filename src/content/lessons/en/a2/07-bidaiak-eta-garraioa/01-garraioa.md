@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: by train
-  - eu: autobusez
-    es: by bus
-  - eu: hegazkinez
-    es: by plane
-  - eu: kotxez
-    es: by car
-  - eu: oinez
-    es: walking
-  - eu: bizikletaz
-    es: by bike
+    - { eu: "trenez", es: "by train" }
+    - { eu: "autobusez", es: "by bus" }
+    - { eu: "hegazkinez", es: "by plane" }
+    - { eu: "autoz", es: "by car" }
+    - { eu: "oinez", es: "walking" }
+    - { eu: "bizikletaz", es: "by bike" }
 ---
 
 The travel unit begins. First stop: **means of transport** and the verbs to use them. With the instrumental *-z* that you already know from A1, saying "by train" or "by bike" is just a suffix.
@@ -100,7 +94,7 @@ The travel unit begins. First stop: **means of transport** and the verbs to use 
 | The bus | *autobusa* | *autobusez* |
 | The plane | *hegazkina* | *hegazkinez* |
 | The boat | *itsasontzia* | *itsasontziz* |
-| The car | *kotxea / autoa* | *kotxez / autoz* |
+| The car | *autoa* (coloquial: *kotxea*) | *autoz* |
 | The bicycle | *bizikleta* | *bizikletaz* |
 | On foot | — | *oinez* |
 

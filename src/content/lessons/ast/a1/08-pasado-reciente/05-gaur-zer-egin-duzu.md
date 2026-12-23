@@ -36,11 +36,9 @@ exercises:
   explanation: 'N''euskera el suxetu de los verbos transitivos lleva la marca NORK (-k): Mikel**ek** lleó''l periódicu.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Almorcé tostaes y café = Tostadak eta kafea ___ ___ (rellena: partizipiu + auxiliar pa "yo").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Pa "tomar/comer delles coses" úsase *ditut* (auxiliar plural de ukan): *hartu/jan ditut*.'
+  prompt: "Almorcé tostaes y café = Tostadak eta kafea ___ ___ (rellena: partizipiu + auxiliar pa \"yo\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Pa \"tomar/comer delles coses\" úsase *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. Tamién val *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Fui al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: partizipiu + auxiliar).'
@@ -122,9 +120,9 @@ Sigui la mesma plantilla pero cola to información real. Revisa estes dos coses 
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ye intransitivu, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ye transitivu: suxetu con -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quies pasáu reciente, ensin *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasáu completu) | Con *atzo* y otros periodos yá zarraos úsase'l pasáu completu; el pasáu reciente ye pa güei. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasáu completu) | Con *atzo* y otros periodos yá zarraos úsase en Hegoalde'l pasáu completu; el pasáu reciente ye pa güei. |
 
-> **Nota:** pa aiciones d'ayeri úsase'l pasáu completu (*joan nintzen*, *jan nuen*), que ye propiu del nivel A2. N'A1 céntrate en contar lo de **güei** col pasáu reciente; si dalguna vez dices *atzo joan naiz* van entendete, pero lo estándar ye *atzo joan nintzen*.
+> **Nota:** pa aiciones d'ayeri úsase'l pasáu completu (*joan nintzen*, *jan nuen*), que ye propiu del nivel A2. N'A1 céntrate en contar lo de **güei** col pasáu reciente; si dalguna vez dices *atzo joan naiz* van entendete (n'Iparralde dizse asina), pero en Hegoalde lo normal ye *atzo joan nintzen*.
 
 ## Combinándolo col habitual
 

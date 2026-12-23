@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (avós)
+title: "Aitona-amonak (avós)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: avó
-  - eu: amona
-    es: avoa
-  - eu: aiton-amonak
-    es: os avós
-  - eu: biloba
-    es: neto/a
-  - eu: bilobak
-    es: os netos
+    - { eu: "aitona", es: "avó" }
+    - { eu: "amona", es: "avoa" }
+    - { eu: "aitona-amonak", es: "os avós" }
+    - { eu: "biloba", es: "neto/a" }
+    - { eu: "bilobak", es: "os netos" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Os meus avós = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: '"Aiton-amonak" combina aitona + amona en plural — convención frecuente en éuscaro para parellas.'
+  prompt: "Os meus avós = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "\"Aitona-amonak\" combina aitona + amona en plural — convención frecuente en éuscaro para parellas."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" é...'
@@ -41,7 +35,7 @@ exercises:
   explanation: '"Biloba" é neto/neta. Non ten marca de xénero.'
 ---
 
-Os avós en éuscaro son **aitona** (avó) e **amona** (avoa). En plural, prefírese a forma combinada **aiton-amonak**, que significa "avós" (os dous xuntos).
+Os avós en éuscaro son **aitona** (avó) e **amona** (avoa). En plural, prefírese a forma combinada **aitona-amonak**, que significa "avós" (os dous xuntos). Tamén verás *aiton-amonak*, a forma tradicional; o dicionario de Euskaltzaindia dá *aitona-amonak*.
 
 ## Vocabulario
 
@@ -49,7 +43,7 @@ Os avós en éuscaro son **aitona** (avó) e **amona** (avoa). En plural, prefí
 |---|---|
 | *aitona* | avó |
 | *amona* | avoa |
-| *aiton-amonak* | os avós (ambos) |
+| *aitona-amonak* | os avós (ambos) |
 | *biloba* | neto/neta |
 | *bilobak* | os netos |
 
@@ -58,10 +52,10 @@ Os avós en éuscaro son **aitona** (avó) e **amona** (avoa). En plural, prefí
 O éuscaro ten unha forma elegante de falar de parellas/grupos do mesmo tipo combinando ambos termos en plural:
 
 - **anai-arrebak** — irmáns e irmás
-- **aiton-amonak** — avós
+- **aitona-amonak** — avós
 - **seme-alabak** — fillos e fillas
 
-> Cando queiras dicir "os meus avós viñeron á casa", abonda con **Nire aiton-amonak etxera etorri ziren** — sen ter que dicir "avó e avoa".
+> Cando queiras dicir "os meus avós viñeron á casa", abonda con **Nire aitona-amonak etxera etorri ziren** — sen ter que dicir "avó e avoa".
 
 ## Frases útiles
 

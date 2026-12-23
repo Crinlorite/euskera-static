@@ -102,7 +102,7 @@ A forma mas sencilla y a que mas farás servir:
 | No tiengas medrana | *Ez izan beldurrik* |
 | No corras | *Ez korrika egin* |
 
-> O partitivo *-rik* amaneix a sobén: *ez edan alkohol**ik***, *ez izan beldur**rik***. Funciona como en aragonés "no bebas (brenca d') alcol". Lo veyeres de pasada en A1 y en A2 ya cal reconoixer-lo.
+> O partitivo (*-ik* dezaga de consonant, *-rik* dezaga de vocal) amaneix a sobén: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona como en aragonés "no bebas (brenca d') alcol". Lo veyeres de pasada en A1 y en A2 ya cal reconoixer-lo.
 
 ## Imperativo negativo enfatico: *ez ezazu*
 

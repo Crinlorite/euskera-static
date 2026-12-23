@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = mai întâi; *gero* = apoi; *azkenean* = în cele din urmă. Este secvența standard pentru a înlănțui acțiuni.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Pentru a vorbi despre scena de fundal (cum era ziua, unde se aflau) într-o poveste, ce timp trecut folosesc?
+  prompt: "Pentru a vorbi despre scena de fundal (cum era ziua, unde se aflau) într-o poveste, ce timp trecut folosesc?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Prezent
-  - Trecut apropiat (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Prezent"
+    - "Trecut apropiat (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: Scena, descrierea și obiceiurile se exprimă la imperfect. Acțiunile punctuale care fac povestea să avanseze se exprimă la *burutua*.
+  explanation: "Scena, descrierea și obiceiurile se exprimă la imperfect. Acțiunile punctuale care fac povestea să avanseze se exprimă la *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Acum o lună am fost la Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Această lecție este **integratoare**: combină perfectul compus, imperfectul �
 Ce știi deja:
 
 - *Iragan burutua* (lecția 1 și 2): fapt punctual.
-- *Iragan ez burutua* (lecția 4): obicei sau descriere.
+- *Iragan ez-burutua* (lecția 4): obicei sau descriere.
 - Verbe sintetice la trecut (lecția 3): descriu scene în desfășurare.
 - Marcatori temporali ai trecutului (*atzo*, *joan den astean*, *duela*...).
 
@@ -166,7 +166,7 @@ Aceste structuri apar în orice biografie sau relatare personală:
 Fii atent la coregrafie:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (acțiuni punctuale).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (scenă, fundal, obicei).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (scenă, fundal, obicei).
 
 ## Cum să-ți construiești propria relatare
 
@@ -189,6 +189,6 @@ O rețetă practică pentru A2:
 | Cum era satul tău? | *Nolakoa zen zure herria?* |
 | De ce te-ai mutat? | *Zergatik aldatu zinen etxez?* |
 
-> **Provocare A2:** scrie-ți propria mini-biografie în cinci propoziții, amestecând *burutua* și *ez burutua*. Începe cu *jaio nintzen*, continuă cu scena copilăriei tale (*bizi ginen, etxean...*), înlănțuie trei fapte cheie și încheie la prezent.
+> **Provocare A2:** scrie-ți propria mini-biografie în cinci propoziții, amestecând *burutua* și *ez-burutua*. Începe cu *jaio nintzen*, continuă cu scena copilăriei tale (*bizi ginen, etxean...*), înlănțuie trei fapte cheie și încheie la prezent.
 
 > **Notă culturală:** biografiile și *bizipen-kontaketak* sunt un gen foarte frecvent în învățarea limbii basce de către adulți. Aproape toate manualele de A2 includ interviuri cu persoane în vârstă, scriitori, sportivi. Este cel mai bun mod de a consolida trecutul și, în același timp, de a descoperi repere culturale precum Bernardo Atxaga, Itziar Ituño sau Mikel Erentxun.

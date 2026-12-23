@@ -26,10 +26,9 @@ exercises:
   explanation: « Zenbat » = combien, « gela » = pièce, « ditu » = elle a (plusieurs objets).
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Ma maison est lumineuse = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: « Argitsua » = lumineux/lumineuse (de « argi » = lumière + suffixe -tsu d'abondance).
+  prompt: "Ma maison est lumineuse = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "« Argitsua » = lumineux/lumineuse (de « argi » = lumière + suffixe -tsu d'abondance). « argia » convient aussi."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: « Etxea hirugarren solairuan dago » signifie...
@@ -135,7 +134,7 @@ Voici un texte simple qui décrit une maison. Lis-le à voix haute et fais atten
 
 Construis ton propre paragraphe en répondant dans cet ordre :
 
-1. **Non bizi zara?** (Où vis-tu ?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Où vis-tu ?) → *X-(e)n bizi naiz* avec les noms de lieu (*Bilbon*, *Gasteizen*) ou *X-(e)an bizi naiz* avec les noms communs (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Comment est la maison ?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Combien de pièces a-t-elle ?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Qu'y a-t-il dans la maison ?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

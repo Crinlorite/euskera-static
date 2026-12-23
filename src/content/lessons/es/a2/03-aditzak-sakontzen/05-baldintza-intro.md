@@ -11,7 +11,7 @@ covers: [a2-baldintza-intro]
 exercises:
   - id: ex-a2-ad5-mc1
     type: multiple-choice
-    prompt: '"Banaiz" significa…'
+    prompt: '"Aberatsa banaiz, etxe bat erosiko dut": aquí "banaiz" significa…'
     options: ['Estoy', 'Soy', 'Si soy', 'No soy']
     answer: 2
     explanation: '*Ba-* prefijado al verbo en el contexto adecuado introduce condición: *banaiz* = "si soy / si estoy". El otro uso de *ba-* (afirmativo intensivo "sí soy") aparece en otros contextos.'

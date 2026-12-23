@@ -48,10 +48,9 @@ exercises:
   explanation: 'Présent + -nean : egiten du → egiten du**enean** (quand il pleut). Le -n d''hier + -ean d''aujourd''hui : les pièces s''emboîtent.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Après dîner, nous sortons nous promener = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participe + *ondoren* = après… : afaldu ondoren. (*Afaldu eta gero* est aussi valable.)'
+  prompt: "Après dîner, nous sortons nous promener = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participe + *ondoren* = après… : afaldu ondoren. (*Afaldu eta gero* est aussi valable.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Il s'assemble sur le **-n** que tu as appris hier dans les zehar-galderak (tu vo
 
 ## Le bonus : BITARTEAN (pendant que)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Pendant que l'enfant dort, les grands-parents prennent un café.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Pendant que l'enfant dort, les grands-parents prennent un café.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Pendant que tu te prépares, je sors la voiture.
 

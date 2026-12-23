@@ -48,10 +48,9 @@ exercises:
   explanation: 现在时 + *-nean*：*egiten du* → *egiten du**enean*** (当下雨时)。昨天的 *-n* + 今天的 *-ean*：构件们衔接起来了。
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: “晚饭后，我们出去散步” = *afaldu ___, paseatzera ateratzen gara*。
-  answers:
-  - ondoren
-  explanation: 分词 + *ondoren* = 在……之后：*afaldu ondoren*。(用 *afaldu eta gero* 也可以。)
+  prompt: "“晚饭后，我们出去散步” = *afaldu ___, paseatzera ateratzen gara*。"
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "分词 + *ondoren* = 在……之后：*afaldu ondoren*。(用 *afaldu eta gero* 也可以。)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ exercises:
 
 ## 附加内容：BITARTEAN (当……期间，同时)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — 孩子睡觉的时候，爷爷奶奶在喝咖啡。
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — 孩子睡觉的时候，爷爷奶奶在喝咖啡。
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — 你准备的时候，我正去把车开出来。
 

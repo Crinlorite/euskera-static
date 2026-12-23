@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: apa
-  - eu: ama
-    es: anya
-  - eu: anaia
-    es: fiútestvér (férfié vagy nőé)
-  - eu: arreba
-    es: lánytestvér (férfi mondja)
-  - eu: ahizpa
-    es: lánytestvér (nő mondja)
-  - eu: seme
-    es: fia (valakinek)
-  - eu: alaba
-    es: lánya (valakinek)
+    - { eu: "aita", es: "apa" }
+    - { eu: "ama", es: "anya" }
+    - { eu: "anaia", es: "fiútestvér (férfié vagy nőé)" }
+    - { eu: "arreba", es: "lánytestvér (egy férfié)" }
+    - { eu: "ahizpa", es: "lánytestvér (egy nőé)" }
+    - { eu: "seme", es: "fia (valakinek)" }
+    - { eu: "alaba", es: "lánya (valakinek)" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialennek van egy lánytestvére. Hogy mondják a "lánytestvér" szót Maialen szemszögéből?
@@ -60,7 +53,7 @@ exercises:
     es: fiú- és lánytestvérek
 ---
 
-A baszk családi szókincsnek van egy nagyon érdekes sajátossága: **a "lánytestvér" szó attól függ, ki beszél**.
+A baszk családi szókincsnek van egy nagyon érdekes sajátossága: **a "lánytestvér" szó attól függ, hogy férfi vagy nő lánytestvére-e**.
 
 ## Alapszókincs
 
@@ -75,9 +68,9 @@ A baszk családi szókincsnek van egy nagyon érdekes sajátossága: **a "lányt
 
 ## A "testvér" csavarja
 
-- **anaia** — fiútestvér (férfiak és nők is így mondják)
-- **arreba** — lánytestvér, **ha férfi mondja**
-- **ahizpa** — lánytestvér, **ha nő mondja**
+- **anaia** — fiútestvér (férfié vagy nőé)
+- **arreba** — lánytestvér, **egy férfié**
+- **ahizpa** — lánytestvér, **egy nőé**
 
 Tehát:
 
@@ -86,6 +79,8 @@ Tehát:
 > **Maialen** azt mondja: *"Nire ahizpa Naia da."* (A lánytestvérem Naia.)
 >
 > Egoitz és Maialen is azt mondja: *"Nire anaia Hodei da."* (A fiútestvérem Hodei.)
+>
+> Az számít, kié a lánytestvér, nem az, ki beszél: Egoitz lánytestvéréről mindenki azt mondja, *arreba*; Maialenéről, *ahizpa*.
 
 Ez a baszk nyelv egy nagyon régi megkülönböztetését tükrözi. A magyarban nincs közvetlen megfelelője (nálunk a báty/öcs és a nővér/húg az életkort jelöli, nem a beszélő nemét), és használat közben tanulható meg. Ha eleinte tévedsz, semmi baj — mindenki meg fog érteni.
 

@@ -100,15 +100,15 @@ exercises:
 
 이것만으로도 80%의 상황을 해결할 수 있습니다. 두 가지를 주목하세요:
 
-1. 명사는 **bat**과 함께 쓰일 때 마지막 `-a`가 탈락합니다: *kafea* → *kafe bat*.
+1. 명사는 **bat**과 함께 쓰일 때 마지막 `-a`가 탈락합니다: *kafea* → *kafe bat*. `-a`가 관사가 아니라 단어의 일부이면(*gazta*, *tortilla*) 그대로 둡니다: *gazta bat*, *tortilla bat*.
 2. **mesedez**는 문장 끝에 오며, 잠시 쉬어줍니다.
 
 | 주문하는 것 | 바스크어로 |
 |---|---|
 | 커피 한 잔 | *Kafe bat, mesedez.* |
-| 생맥주 한 잔 | *Zurito bat, mesedez.* |
+| 수리토 한 잔 (작은 잔) | *Zurito bat, mesedez.* |
 | 물 한 병 | *Ur bat, mesedez.* |
-| 레드 와인 한 잔 | *Ardo gorri bat, mesedez.* |
+| 레드 와인 한 잔 | *Ardo beltz bat, mesedez.* |
 | 사과주 한 잔 | *Sagardo bat, mesedez.* |
 
 ## 동사를 사용한 변형

@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: amigu/a
-  - eu: bizilaguna
-    es: vecín/ina
-  - eu: ikaskidea
-    es: compañeru/a de clase
-  - eu: lankidea
-    es: compañeru/a de trabayu
-  - eu: ezaguna
-    es: conocíu/ida
-  - eu: koadrila
-    es: cuadrila / grupu d'amigos
+    - { eu: "laguna", es: "amigu/a" }
+    - { eu: "bizilaguna", es: "vecín/ina" }
+    - { eu: "ikaskidea", es: "compañeru/a de clase" }
+    - { eu: "lankidea", es: "compañeru/a de trabayu" }
+    - { eu: "ezaguna", es: "conocíu/ida" }
+    - { eu: "kuadrilla", es: "cuadrila / grupu d'amigos" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: ¿Quién ye'l to "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (trabayu) + "kide" (miembru/compañeru) = "compañeru de trabayu".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: La mió cuadrila = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" ye un préstamu del castellán "cuadrilla", y n''Euskal Herria ye central na vida social.'
+  prompt: "La mió cuadrila = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" ye un préstamu del castellán \"cuadrilla\", y n'Euskal Herria ye central na vida social."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: amigu/a
-  - eu: lagun mina
-    es: amigu/a íntimu/a
-  - eu: bizilaguna
-    es: vecín/a
-  - eu: auzokidea
-    es: vecín/a (del barriu)
-  - eu: auzoa
-    es: barriu
-  - eu: ikaskidea
-    es: compañeru/a de clase
-  - eu: lankidea
-    es: compañeru/a de trabayu
-  - eu: ezaguna
-    es: conocíu/a
-  - eu: ezezaguna
-    es: desconocíu/a
-  - eu: koadrila
-    es: cuadrila
-  - eu: koadrilakide
-    es: miembru de la cuadrila
-  - eu: bikotekidea
-    es: pareya
-  - eu: nire ondoko bizilaguna
-    es: el mió vecín/a de la vera
-  - eu: gazteen koadrila
-    es: la cuadrila de los mozos
+    - { eu: "laguna", es: "amigu/a" }
+    - { eu: "lagun mina", es: "amigu/a íntimu/a" }
+    - { eu: "bizilaguna", es: "vecín/a" }
+    - { eu: "auzokidea", es: "vecín/a (del barriu)" }
+    - { eu: "auzoa", es: "barriu" }
+    - { eu: "ikaskidea", es: "compañeru/a de clase" }
+    - { eu: "lankidea", es: "compañeru/a de trabayu" }
+    - { eu: "ezaguna", es: "conocíu/a" }
+    - { eu: "ezezaguna", es: "desconocíu/a" }
+    - { eu: "kuadrilla", es: "cuadrila" }
+    - { eu: "kuadrillakide", es: "miembru de la cuadrila" }
+    - { eu: "bikotekidea", es: "pareya" }
+    - { eu: "nire ondoko bizilaguna", es: "el mió vecín/a de la vera" }
+    - { eu: "gazteen kuadrilla", es: "la cuadrila de los mozos" }
 ---
 
 Nesta unidá centrámonos na xente que te rodea: los **bizilagunak** (vecinos), los **lagunak** (amigos), los del trabayu y los de clase. L'eusquera tien pallabres precises pa estremar estos tipos de rellación, y munches comparten el sufixu **`-kide`** ("compañeru/miembru").
@@ -120,11 +99,11 @@ Les dos tradúcense como "vecín", pero hai un matiz:
 
 En conversación cotidiana méclense, pero en contestos formales (xuntes de comunidá, avisos nel portal) suel apaecer **bizilaguna**.
 
-## Koadrila — daqué más qu'un grupu d'amigos
+## Kuadrilla — daqué más qu'un grupu d'amigos
 
-La **koadrila** ye una institución social mui d'Euskal Herria: un grupu zarráu d'amigos/es que se forma normalmente na adolescencia y se caltién décades.
+La **kuadrilla** ye una institución social mui d'Euskal Herria: un grupu zarráu d'amigos/es que se forma normalmente na adolescencia y se caltién décades.
 
-- **Nire koadrilarekin afaltzera noa.** — Voi cenar cola mió cuadrila.
-- **Bera nire koadrilakidea da.** — Ye de la mió cuadrila.
+- **Nire kuadrillarekin afaltzera noa.** — Voi cenar cola mió cuadrila.
+- **Bera nire kuadrillakidea da.** — Ye de la mió cuadrila.
 
-> **Nota cultural:** la diferencia ente "amigos" y "koadrila" ye que la cuadrila queda **regularmente** (selmana sí, selmana tamién), tien rituales propios (la comida del domingu, les fiestes del pueblu, la ronda en chigres concretos) y de cutiu herédase: fíos y fíes conócense y formen la so propia cuadrila siguiendo a la de los padres.
+> **Nota cultural:** la diferencia ente "amigos" y "kuadrilla" ye que la cuadrila queda **regularmente** (selmana sí, selmana tamién), tien rituales propios (la comida del domingu, les fiestes del pueblu, la ronda en chigres concretos) y de cutiu herédase: fíos y fíes conócense y formen la so propia cuadrila siguiendo a la de los padres.

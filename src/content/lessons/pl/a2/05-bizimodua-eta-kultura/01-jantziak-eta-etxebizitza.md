@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: ubrania
-  - eu: oinetakoak
-    es: obuwie
-  - eu: osagarriak
-    es: dodatki
-  - eu: gerrikoa
-    es: pasek
-  - eu: eskularruak
-    es: rękawiczki
-  - eu: lepokoa
-    es: naszyjnik / szalik
-  - eu: bufanda
-    es: szalik
-  - eu: txapela
-    es: beret
-  - eu: kapela
-    es: kapelusz
-  - eu: neurria
-    es: rozmiar / miara
-  - eu: probatu
-    es: przymierzać
-  - eu: aldagela
-    es: przymierzalnia
-  - eu: etxebizitza
-    es: mieszkanie / dom
-  - eu: pisua
-    es: mieszkanie (w bloku)
-  - eu: alokairuan
-    es: do wynajęcia
-  - eu: salgai
-    es: na sprzedaż
-  - eu: jabea
-    es: właściciel
-  - eu: maizterra
-    es: lokator
-  - eu: auzoa
-    es: dzielnica
-  - eu: lorategia
-    es: ogród
-  - eu: terraza
-    es: taras
-  - eu: garajea
-    es: garaż
+    - { eu: "jantziak", es: "ubrania" }
+    - { eu: "oinetakoak", es: "obuwie" }
+    - { eu: "osagarriak", es: "dodatki" }
+    - { eu: "gerrikoa", es: "pasek" }
+    - { eu: "eskularruak", es: "rękawiczki" }
+    - { eu: "lepokoa", es: "naszyjnik / szalik" }
+    - { eu: "bufanda", es: "szalik" }
+    - { eu: "txapela", es: "beret" }
+    - { eu: "kapela", es: "kapelusz" }
+    - { eu: "neurria", es: "rozmiar / miara" }
+    - { eu: "probatu", es: "przymierzać" }
+    - { eu: "probagela", es: "przymierzalnia" }
+    - { eu: "etxebizitza", es: "mieszkanie / dom" }
+    - { eu: "pisua", es: "mieszkanie (w bloku)" }
+    - { eu: "alokairuan", es: "do wynajęcia" }
+    - { eu: "salgai", es: "na sprzedaż" }
+    - { eu: "jabea", es: "właściciel" }
+    - { eu: "maizterra", es: "lokator" }
+    - { eu: "auzoa", es: "dzielnica" }
+    - { eu: "lorategia", es: "ogród" }
+    - { eu: "terraza", es: "taras" }
+    - { eu: "garajea", es: "garaż" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 | Czy masz większy rozmiar? | *Neurri **handiagorik** baduzu?* |
 | Poproszę o mniejszy rozmiar | *Neurri txikiago bat, mesedez* |
 | Czy mogę to przymierzyć? | *Proba dezaket?* |
-| Przymierzalnia | *Aldagela* |
+| Przymierzalnia | *Probagela* |
 | Ile to kosztuje? | *Zenbat balio du?* |
 | Jest na wyprzedaży | *Beherapenetan dago* |
 | Wezmę to | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

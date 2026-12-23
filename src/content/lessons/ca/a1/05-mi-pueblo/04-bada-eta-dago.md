@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "no hi ha X". El partitiu -rik es fa servir amb substantius indefinits en negació.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Sí, n'hi ha = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" fusionats: resposta afirmativa típica a "ba al dago…?".'
+  prompt: "Sí, n'hi ha = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" fusionats: resposta afirmativa típica a \"ba al dago…?\". També valen \"badaude\" (si són diversos) i \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negació: Aquí no hi ha fleca = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Diferència clau entre "dago" i "badago":'
+  prompt: "Diferència clau entre \"dago\" i \"badago\":"
   options:
-  - dago = és/està; badago = hi ha? o Sí, n'hi ha
-  - no hi ha diferència
-  - dago és present, badago és passat
-  - badago és només plural
+    - "dago = és/està; badago = hi ha? o Sí, n'hi ha"
+    - "no hi ha diferència"
+    - "dago és present, badago és passat"
+    - "badago és només plural"
   answer: 0
-  explanation: '"Dago" és la forma neutra "és/està". "Bada(go)" hi afegeix el matís d''existir/haver-hi; típicament en preguntes (Ba al dago?) i respostes afirmatives (Bai, badago).'
+  explanation: "\"Dago\" és la forma neutra \"és/està\". \"Ba-\" és un \"sí\" enganxat al verb; per això apareix en preguntes de sí o no (Ba al dago?) i en respostes afirmatives (Bai, badago), tan freqüents en dir si n'hi ha alguna cosa."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: On és el bar?
 ---
 
-En català també distingim dues idees: **existir** ("hi ha una farmàcia al barri?") i **ubicar-se** ("la farmàcia és al carrer Major"). El basc distingeix molt clarament aquestes dues coses, i és un concepte que convé fixar aviat.
+En català també fem servir dos verbs diferents, «haver-hi» i «ser/estar», per a dues idees: **existir** («hi ha una farmàcia al barri?») i **ubicar-se** («la farmàcia és al carrer Major»). El basc fa servir el mateix verb, *egon*, per a totes dues, però les distingeix molt clarament per la forma de la frase, i és un concepte que convé fixar aviat.
 
 ## Existir vs. ser/estar
 
 | Idea | Patró en basc | Exemple |
 |---|---|---|
-| **Existir** ("hi ha") | **bada(go)** + substantiu en partitiu | *Auzoan **badago** tabernarik?* — Hi ha cap bar al barri? |
+| **Existir** ("hi ha") | **bada(go)** + substantiu (en partitiu en preguntar; amb *bat* o un número en afirmar) | *Auzoan **badago** tabernarik?* — Hi ha cap bar al barri? |
 | **Ser/estar** (ubicar-se) | substantiu concret + lloc + **dago** | *Taberna kalean **dago***. — El bar és al carrer. |
 
 Quan preguntes si alguna cosa **existeix** (no on és, sinó si n'hi ha), fes servir el patró amb **bada(go)**.
@@ -166,4 +165,4 @@ Un cop et confirmen que existeix, el més natural és preguntar **on és**, i ll
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truc mnemotècnic:** per a *existir* pensa en "**ba**" (= "hi ha") + dago/daude. Per a *ser/estar* pensa només en *dago*/*daude* normals. I el `-rik` apareix gairebé sempre que diguis o preguntis per alguna cosa de forma indefinida.
+> **Truc mnemotècnic:** per a *existir* pensa en "**ba**" (un "sí" enganxat al verb: *badago* = "sí que n'hi ha") + dago/daude. Per a *ser/estar* pensa només en *dago*/*daude* normals. I el `-rik` apareix en preguntar i en negar, sempre amb el verb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar es fa servir *bat* o un número (*taberna bat badago*).

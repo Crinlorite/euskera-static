@@ -130,7 +130,7 @@ Le serveur demande généralement :
 Les salades, soupes et légumineuses sont courantes :
 
 - *entsalada mistoa* — salade composée
-- *errusiar entsalada* — salade russe
+- *entsalada errusiarra* — salade russe
 - *zopa* — soupe
 - *porrusalda* — soupe de poireaux et pomme de terre
 - *babarrunak* — haricots blancs
@@ -160,7 +160,8 @@ Desserts classiques dans les jatetxeak basques :
 
 ## Edariak (boissons)
 
-- *ardo gorria / beltza* — vin rouge
+- *ardo beltza* — vin rouge
+- *ardo gorria* — vin rosé ou clairet
 - *ardo zuria* — vin blanc
 - *garagardoa* — bière
 - *sagardoa* — cidre

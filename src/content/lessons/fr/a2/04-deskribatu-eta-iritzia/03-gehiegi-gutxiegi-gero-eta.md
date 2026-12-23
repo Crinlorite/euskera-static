@@ -71,18 +71,12 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: trop manger
-  - eu: gutxiegi lo egin
-    es: ne pas assez dormir
-  - eu: gero eta hotzago
-    es: de plus en plus froid
-  - eu: gero eta gutxiago
-    es: de moins en moins
-  - eu: pixka bat berandu
-    es: un peu tard
-  - eu: askoz hobeto
-    es: beaucoup mieux
+    - { eu: "gehiegi jan", es: "trop manger" }
+    - { eu: "gutxiegi lo egin", es: "dormir trop peu" }
+    - { eu: "gero eta hotzago", es: "de plus en plus froid" }
+    - { eu: "gero eta gutxiago", es: "de moins en moins" }
+    - { eu: "pixka bat berandu", es: "un peu tard" }
+    - { eu: "askoz hobeto", es: "beaucoup mieux" }
 ---
 
 Cette leçon complète les comparaisons avec deux éléments supplémentaires :
@@ -121,7 +115,7 @@ En tant qu'adverbes indépendants :
 | Trop | *gehiegi* |
 | Trop peu / insuffisant | *gutxiegi* |
 | Trop de gens | *jende **gehiegi*** |
-| Très peu d'eau | *ur **gutxiegi*** |
+| Trop peu d'eau | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — J'ai trop mangé.
 >
@@ -176,13 +170,13 @@ Pour nuancer les comparaisons :
 | Un peu / quelque peu | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un peu plus petit) |
 | Assez / Bien | *dezente* | *Dezente hobea* (bien meilleur) |
 | Beaucoup | *askoz* | *Askoz hobea* (beaucoup mieux) |
-| Énormément / Beaucoup plus | *askoz hobea / askoz garestiagoa* | |
+| Énormément / Beaucoup plus | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Cette maison est beaucoup plus grande que la tienne.
 >
 > *Pixka bat goizago etorriko naiz.* — Je viendrai un peu plus tôt.
 
-## *Hain... ezen* / *hainbeste...* (registre soutenu)
+## *Hain... ezen* (registre soutenu) / *hainbeste...*
 
 Au-delà du niveau A2 strict, il est utile de reconnaître :
 

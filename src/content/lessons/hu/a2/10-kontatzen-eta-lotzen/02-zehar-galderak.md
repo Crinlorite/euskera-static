@@ -109,7 +109,7 @@ Eddig egyenesen kérdeztél: *Etorriko da?* Most megtanulsz **oldalról** kérde
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Hogyan tapad a **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Ha magánhangzóra végződik, -n; egyébként -en. A füled két nap alatt magától megszokja.)
+Hogyan tapad a **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Nincs egysoros szabály: a *da, gara, zara, dira* az *-a*t *-en*re cseréli; a *du, dago* és a mássalhangzóra végződők *-en*t kapnak; a személyjelre végződők —*duzu, dugu, dute*— és a *dauka* csak *-n*t; a végső *-t* *-da-* lesz. A füled két nap alatt magától megszokja.)
 
 ## "Ea" — a joker szó
 
@@ -149,6 +149,6 @@ Ne keverd össze a függő kérdést a függő állítással (04. egység):
 
 > *Esan dit etorriko **dela**.* — Azt mondta, **hogy** eljön. (állítás → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Megkérdezte, eljövök**-e**. (kérdés → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Megkérdezte, eljön**-e**. (kérdés → **-n**)
 
 **Hogy = -la · -e = (ea) -n.** Ezzel a puskával ez a lecke meg van nyerve.

@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Jakiej formy użyjesz, aby powiedzieć po baskijsku „chodź” (do jednej osoby, nieformalnie)?
+  prompt: "Jakiej formy użyjesz, aby powiedzieć po baskijsku „chodź” do jednej osoby (zu)?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* to syntetyczna forma trybu rozkazującego czasownika *etorri* (przychodzić) dla *zu* (ty). Jest to naturalna forma w poleceniach i prośbach.'
+  explanation: "*Zatoz* to syntetyczna forma trybu rozkazującego czasownika *etorri* (przychodzić) dla *zu* (ty). Jest to naturalna forma w poleceniach i prośbach."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: „Eseri, mesedez” oznacza…
@@ -33,10 +33,9 @@ exercises:
   explanation: 'Najczęściej używany twierdzący tryb rozkazujący tworzy się po prostu za pomocą imiesłowu (partizipioa): *hartu* (weź), *eseri* (usiądź). „Proszę” to *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Podaj mi wodę, proszę = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = „daj mi” (forma trybu rozkazującego NOR-NORI-NORK z czasownikiem *eman*, skierowana do *zu* (ty) i odnosząca się do *niri* (mi)).'
+  prompt: "Daj mi wodę, proszę = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = „daj mi” (forma trybu rozkazującego NOR-NORI-NORK z czasownikiem *eman*, skierowana do *zu* (ty) i odnosząca się do *niri* (mi)). Pasuje też sam imiesłów: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Niektóre bardzo częste czasowniki mają specyficzne formy syntetyczne dla tryb
 |---|---|---|
 | *etorri* (przychodzić) | **Zatoz** | **Zatozte** |
 | *joan* (iść) | **Zoaz** | **Zoazte** |
-| *ekarri* (przynosić) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (przynosić) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (zanosić/brać ze sobą) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (być) | **Egon** / **Lasai** (spokojnie!) | **Egon** |
+| *egon* (być) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ Tryb rozkazujący to standardowa forma w:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Wskazówka kulturowa:** w języku baskijskim **rozkazujący** ton trybu rozkazującego jest łagodzony przez intonację i kontekst, a nie tak często przez omówienia („czy mógłbyś...”). Zazwyczaj wystarczy dodać do polecenia *mesedez* lub uśmiech. Jeśli chcesz być bardziej uprzejmy, powiedz *eman ahal didazu...?* (czy możesz mi dać...?).
+> **Wskazówka kulturowa:** w języku baskijskim **rozkazujący** ton trybu rozkazującego jest łagodzony przez intonację i kontekst, a nie tak często przez omówienia („czy mógłbyś...”). Zazwyczaj wystarczy dodać do polecenia *mesedez* lub uśmiech. Jeśli chcesz być bardziej uprzejmy, zapytaj w czasie przyszłym: *emango didazu...?* / *emango al didazu...?* (dajesz mi...?, dasz mi...?).

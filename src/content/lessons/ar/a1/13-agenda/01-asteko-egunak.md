@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — عطلة نهاية الأسبوع، حرفياً "نهاية الأسبوع".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"أذهب إلى النادي الرياضي يوم الاثنين" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* مع الأيام = "في يوم". *Astelehenean* — "يوم الاثنين".'
+  prompt: "\"أذهب إلى المجمع الرياضي يوم الاثنين\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* مع الأيام = \"في يوم\". *Astelehenean* — \"يوم الاثنين\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"كل اثنين" = ___'
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | السبت | larun + bata |
 | *igandea* | الأحد | يوم عطلة تاريخي |
 
-> **تلميح للحفظ:** تظهر كلمة **aste** (أسبوع) في بداية أيام العمل. تبدو *Astelehen-، astear-، asteazken-* وكأنها تعد بصوت عالٍ بداية الأسبوع ومنتصفه ونهايته.
+> **تلميح للحفظ:** تظهر كلمة **aste** (أسبوع) في بداية أيام العمل. تبدو *Astelehen-, astearte-, asteazken-* وكأنها تعد بصوت عالٍ بداية الأسبوع ومنتصفه ونهايته.
 
 ## قول "يوم الاثنين" — اللاحقة `-(e)an`
 
@@ -117,7 +115,7 @@ exercises:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ exercises:
 - *larunbatero* — كل سبت
 - *egunero* — كل يوم
 - *astero* — كل أسبوع
-- *astebururo* — كل عطلة نهاية أسبوع
+- *asteburuero* — كل عطلة نهاية أسبوع
 
 ## يوم + نشاط: أمثلة
 
 | الباسكية | العربية |
 |---|---|
-| *Astelehenean kiroldegira noa.* | يوم الاثنين أذهب إلى النادي الرياضي. |
+| *Astelehenean kiroldegira noa.* | يوم الاثنين أذهب إلى المجمع الرياضي. |
 | *Asteartean euskara klasea dut.* | يوم الثلاثاء لدي درس لغة باسكية. |
 | *Ostiralean parranda egiten dugu.* | يوم الجمعة نخرج للسهر. |
 | *Larunbatean familiaren etxera joango naiz.* | يوم السبت سأذهب إلى منزل العائلة. |

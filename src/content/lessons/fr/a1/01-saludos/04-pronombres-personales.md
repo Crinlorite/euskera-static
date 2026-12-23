@@ -46,14 +46,14 @@ exercises:
   explanation: '"Vous" (pluriel) = zuek ; la forme du verbe est "zarete".'
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Comment dis-tu "Je ne suis pas étudiant(e)" ?
+  prompt: "Comment dis-tu \"Je ne suis pas étudiant(e)\" ?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'En basque, la négation se construit ainsi : SUJET + ez + VERBE + attribut.'
+  explanation: "En basque, la négation se construit ainsi : SUJET + ez + VERBE + attribut."
 ---
 
 En basque standard (*euskara batua*), il y a sept pronoms personnels :

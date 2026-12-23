@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa*（字面意思：“十一点的那个”）就是指上午的茶点，一个非常巴斯克的习惯。'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: 吃（动词）= ___。
-  answers:
-  - jan
-  explanation: '*jan* = 吃。动词不定式的基本形式。'
+  prompt: "吃（动词）= ___。"
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = 吃（泛指）。动词不定式的基本形式。午饭也可以用 *bazkaldu*。"
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: 喝（动词）= ___。

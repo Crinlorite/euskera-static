@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* mooy kàddu bu gàtt te bu bari ngir "ñaata la?" ci muju jënd.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"Kilo bi 5 euro la" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: Ci njëg "X euro" dees na jëfandikoo inesif bu plireer *eurotan* ("ci euro").
+  prompt: "\"Kilo bi 5 euro la\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "Ci njëg \"X euro\" dees na jëfandikoo inesif bu amul artikul, ndax am na lim ci kanam: *eurotan* (\"ci euro\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ Am na ñaari tëral yu bari:
 - **Kiloa X eurotan dago** — Kilo bi X euro la.
    - *Kiloa hamar eurotan dago.* → Kilo bi 10 euro la.
 
-> *Eurotan* mooy "ci euro" (inesif (inessif) bu plireer). Ci wax bu bés, dees na itam dégg "*Hamar euro*" rekk, du jëf.
+> *Eurotan* mooy "ci euro" (inesif (inessif) bu amul artikul, ndax lim bu jiitu). Ci wax bu bés, dees na itam dégg "*Hamar euro*" rekk, du jëf, ni ci wolof "fukk euro" rekk.
 
 ## Bu seer walla bu tuuti njëg
 

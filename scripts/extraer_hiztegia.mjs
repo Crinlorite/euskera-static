@@ -349,6 +349,11 @@ const yaPublicadas = new Set(readdirSync('tests/fixtures')
   .flatMap((f) => readFileSync(join('tests/fixtures', f), 'utf8').split('\n'))
   .map((r) => r.match(/^es\/hiztegia\/([^/]+)\/$/)?.[1])
   .filter((s) => s && s !== 'gaiak'));
+// Y la ficha a la que redirige una palabra retirada hereda su sitio: si no se
+// publicase, el enlace viejo acabaria en un 404.
+for (const m of readFileSync('public/_redirects', 'utf8').matchAll(/^\/es\/hiztegia\/\S+\s+\/es\/hiztegia\/([^/\s]+)\/\s+301/gm)) {
+  yaPublicadas.add(m[1]);
+}
 // ⛔ El audio NO cuenta para el umbral (25-sep-2026): las pronunciaciones por
 // palabra estan pendientes de revision y el Hiztegia sale SIN ellas. Con el audio
 // como motivo, 730 de 1.401 entradas tenian pagina propia solo por el; sin el se

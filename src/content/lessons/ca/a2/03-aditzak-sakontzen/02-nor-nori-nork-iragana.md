@@ -83,11 +83,11 @@ El passat NOR-NORI-NORK segueix la mateixa lògica que el present, però amb mar
 
 ## La fórmula
 
-> **partizipioa + n-i-NORI-NORK + n** (final)
+> **partizipioa + NORK + i + NORI + n** (final) — en passat qui fa va al davant: *n-i-zu-n* (jo t'ho), *zen-i-da-n* (tu m'ho), *z-i-da-n* (ell m'ho), *gen-i-o-n* (nosaltres li ho), *z-i-o-te-n* (ells li ho)
 
 En comparació amb el present, el que canvia és:
 
-- La **d-** inicial passa a **n-** o **z-** (igual que *dut → nuen*).
+- La marca de qui fa (NORK) passa del final al principi: **n-** (nik), **zen-** (zuk), **gen-** (guk); amb *hark / haiek* apareix **z-** (igual que *dut → nuen*, *du → zuen*).
 - Apareix una **-n** final (la marca clàssica del passat).
 
 ## Les formes més útils per a l'A2
@@ -118,7 +118,7 @@ Compara el present i el passat:
 | *digu* | **zigun** | ell ens ho |
 | *digute* | **ziguten** | ells ens ho |
 
-> **Patró:** canvia la inicial (d → n/z), l'infix NORI es manté semblant i afegeixes una **-n** al final.
+> **Patró:** la marca de qui fa passa del final al principi (*dizu**t** → **n**izun*); amb ell/ella apareix *z-* (*dio → zion*); l'infix NORI es manté semblant (*-t* → *-da-*: *dit → zidan*), i afegeixes **-n** al final.
 
 ## Concordança amb el NOR plural
 
@@ -173,7 +173,7 @@ Una narració d'A2 barreja els tres patrons:
 
 ## Paranys freqüents
 
-1. **Distingeix *zion* (li va donar, passat) de *zen* (era/estava, passat).** Sonen semblant; el context i la presència d'objecte + destinatari t'hi ajuden.
+1. **Distingeix *zion* (auxiliar "li ho", passat: *eman zion* = li va donar) de *zen* (era/estava, passat).** Sonen semblant; el context i la presència d'objecte + destinatari t'hi ajuden.
 2. **La negació va amb *ez* al davant**: *Ez nion ezer esan* (no li vaig dir res). Amb un objecte negat apareix *-rik*: *Ez nion liburu**rik** eman*.
 3. **Per parlar a un nivell A2** en tens prou amb **nion, zion, zidan, nizun**. Les altres caselles es reconeixen en llegir.
 

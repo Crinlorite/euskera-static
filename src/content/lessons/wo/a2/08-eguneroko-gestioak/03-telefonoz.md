@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = ju juubadi: okerreko zenbakia = nimero bu juubadi. Bu fees mooy *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Mën naa bàyyi mesaas? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = bàyyi mesaas. Ak *dezaket* (mën naa) bu ahalera nga xamoon.'
+  prompt: "Mën naa bàyyi mesaas? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = bàyyi mesaas. Ak *dezaket* (mën naa) bu ahalera nga xamoon, jëf bi ci reen la: **utz** dezaket (*utzi dezaket* itam dees na ko nangu)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Dinaa la woo ci kanam = geroago ___ dizut.
@@ -109,13 +108,13 @@ Wax ci telefon ci beneen làkk dafa të. Gisuloo kanam, amul yëngu. Loolu tax n
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deituko didala* (na ma woo) — NOR-NORI-NORK bu unites 03 mooy yilif telefon bi. Woo mooy *deitu* + NORI: *deitu diot* (woo naa ko), *deituko dizut* (dinaa la woo).
+Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deitzeko* (na ma woo: yónnee yu laaj ànd nañu ak *-t(z)eko*; yu xibaar, ak *-la*, ni *bilera bihar dela*) — NOR-NORI-NORK bu unites 03 mooy yilif telefon bi. Woo mooy *deitu* + NORI: *deitu diot* (woo naa ko), *deituko dizut* (dinaa la woo).
 
 ## Jafe-jafe yu xam-xam (yu faral)
 

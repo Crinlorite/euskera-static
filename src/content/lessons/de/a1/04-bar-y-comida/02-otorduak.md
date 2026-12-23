@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (wörtlich: „das von elf Uhr“) ist dieser Vormittagsimbiss, ein sehr baskischer Brauch.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Essen (Verb) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = essen. Grundform des Infinitivs.'
+  prompt: "Essen (Verb) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = essen (im Allgemeinen). Grundform des Infinitivs. Für das Mittagessen geht auch *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Trinken (Verb) = ___.

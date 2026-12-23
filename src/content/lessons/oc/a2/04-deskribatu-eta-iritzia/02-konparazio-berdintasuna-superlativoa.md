@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "tan... coma" en comparatiu d''egalitat. *Zu bezain altua* = tan naut coma tu.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Com se ditz "eth melhor"?
+  prompt: "Com se ditz \"eth melhor\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (o *hoberena*) = "eth/era melhor". Eth superlatiu de *ona* ei irregular mès fòrça frequent.'
+  explanation: "*Onena* (o *hoberena*) = \"eth/era melhor\". *Onena* ei regular (*on* + *-ena*); *hoberena* se forme sus *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Ei eth filme mès polit = Filmik ___ da.
@@ -133,7 +133,7 @@ Ua auta forma d'egalitat, aguest còp de **mòde** o **manèra**:
 > Compara:
 >
 > - *Zu **bezain** altua* — tan naut coma tu (qualitat)
-> - *Zu **bezala** hitz egiten du* — parle coma tu (mòde)
+> - *Zuk **bezala** hitz egiten du* — parle coma tu (mòde)
 > - *Zuk **adina** ikasten du* — estúdie tant coma tu (quantitat)
 
 ## Superlatiu: *-en + a*
@@ -168,7 +168,7 @@ Quan indiques **en quin grop**, utilizes eth cas locatiu o eth genitiu:
 
 > *Klaseko ikasle **azkarrena** da.* — Ei er alumne mès rapid dera classa.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Era montanha mès nauta d'Euskal Herria ei Hiru Errege Mahaia (era Taula des Tres Rèis).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Era montanha mès nauta d'Euskal Herria ei Hiru Erregeen Mahaia (era Taula des Tres Rèis).
 
 ## *Gehien / gutxien* — eth que mès / eth que mens
 
@@ -184,7 +184,7 @@ Equivalents superlatius de quantitat o frequéncia:
 
 Frases tipiques:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (era Taula des Tres Rèis) ei era montanha mès nauta d'Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (era Taula des Tres Rèis) ei era montanha mès nauta d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ei era accion mès grana en favor deth basc.
 - *San Fermin festa famatuena da.* — San Fermin ei era hèsta mès famosa.
 
@@ -192,9 +192,9 @@ Frases tipiques:
 
 | Fòrma | Exemple |
 |---|---|
-| Comparatiu (mès X que…) | *X baino Y-**agoa*** |
-| Egalitat (tan X coma…) | *Y bezain X* |
-| Egalitat de quantitat (tant coma) | *Yk adina X* |
+| Comparatiu (mès X que Y) | *Y baino X-**agoa*** |
+| Egalitat (tan X coma Y) | *Y bezain X* |
+| Egalitat de quantitat (tant X coma Y) | *Yk adina X* |
 | Superlatiu (eth mès X) | *X-**ena*** |
 | Superlatiu en grop | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Frases tipiques:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Nòta culturau:** en debats tipics d'*Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ei un classic de discussion amable. Era realitat: cada zòna defend es sòns, e toti son bonissimi.
+> **Nòta culturau:** en debats tipics d'*Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ei un classic de discussion amable. Era realitat: cada zòna defend es sòns, e toti son bonissimi.

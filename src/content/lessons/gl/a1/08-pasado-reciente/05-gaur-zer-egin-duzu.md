@@ -36,11 +36,9 @@ exercises:
   explanation: 'En éuscaro o suxeito dos verbos transitivos leva a marca NORK (-k): Mikel**ek** leu o xornal.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Almorcei torradas e café = Tostadak eta kafea ___ ___ (enche: participio + auxiliar para "eu").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Para "tomar/comer varias cousas" úsase *ditut* (auxiliar plural de ukan): *hartu/jan ditut*.'
+  prompt: "Almorcei torradas e café = Tostadak eta kafea ___ ___ (enche: participio + auxiliar para \"eu\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Para \"tomar/comer varias cousas\" úsase *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. Tamén vale *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Fun ao euskaltegi a pé = Euskaltegira oinez ___ ___ (enche: participio + auxiliar).'
@@ -122,9 +120,9 @@ Segue o mesmo modelo pero coa túa información real. Revisa estas dúas cousas 
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* é intransitivo, vai con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* é transitivo: suxeito con -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se queres pasado recente, sen *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasado completo) | Con *atzo* e outros períodos xa pechados úsase o pasado completo; o pasado recente é para hoxe. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasado completo) | Con *atzo* e outros períodos xa pechados úsase en Hegoalde o pasado completo; o pasado recente é para hoxe. |
 
-> **Nota:** para accións de onte úsase o pasado completo (*joan nintzen*, *jan nuen*), que é propio do nivel A2. En A1 céntrate en contar o de **hoxe** co pasado recente; se algunha vez dis *atzo joan naiz* van entenderte, pero o estándar é *atzo joan nintzen*.
+> **Nota:** para accións de onte úsase o pasado completo (*joan nintzen*, *jan nuen*), que é propio do nivel A2. En A1 céntrate en contar o de **hoxe** co pasado recente; se algunha vez dis *atzo joan naiz* van entenderte (en Iparralde dícese así), pero en Hegoalde o normal é *atzo joan nintzen*.
 
 ## Combinándoo co habitual
 

@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — 미완료 과거와 진행상
+title: "Iragan ez-burutua — 미완료 과거와 진행상"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'A2의 핵심적인 차이점입니다: partizipioa = 단발성 행위; -tzen + 과거형 조동사 = 습관 또는 진행 중인 행동.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: 어렸을 때 축구를 하곤 했다 = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: '과거의 습관을 나타내려면: *-tzen* 형태 동사 + 과거형 조동사를 씁니다.'
+  prompt: "어렸을 때 축구를 하곤 했다 = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "과거의 습관을 나타내려면: *-tzen* 형태 동사 + 과거형 조동사를 씁니다. *Jokatu* = (운동을) 하다: *futbolean jokatzen nuen*. *futbolean egiten nuen*도 됩니다."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: 그가 도착했을 때 나는 먹고 있었다 = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: 갔다 (한 번)
-  - eu: Joaten nintzen
-    es: 가곤 했다 (습관)
-  - eu: Joan nuen autoa
-    es: (유효하지 않음)
-  - eu: Joaten ari nintzen
-    es: 가는 중이었다
-  - eu: Bizi nintzen Bilbon
-    es: 빌바오에 살았다
-  - eu: Bilbora joan nintzen atzo
-    es: 어제 빌바오에 갔다
+    - { eu: "Joan nintzen", es: "갔다 (한 번)" }
+    - { eu: "Joaten nintzen", es: "가곤 했다 (습관)" }
+    - { eu: "Joan naiz", es: "갔다" }
+    - { eu: "Joaten ari nintzen", es: "가는 중이었다" }
+    - { eu: "Bizi nintzen Bilbon", es: "빌바오에 살았다" }
+    - { eu: "Bilbora joan nintzen atzo", es: "어제 빌바오에 갔다" }
 ---
 
-바스크어의 **미완료 과거**(*iragan ez burutua*)는 대체로 한국어의 "먹곤 했다 / 살았다 / 가곤 했다 / 일했다"에 해당합니다. 다음과 같은 것을 이야기할 때 사용됩니다:
+바스크어의 **미완료 과거**(*iragan ez-burutua*)는 대체로 한국어의 "먹곤 했다 / 살았다 / 가곤 했다 / 일했다"에 해당합니다. 다음과 같은 것을 이야기할 때 사용됩니다:
 
 - **과거의 습관** (일상적으로 하던 일).
 - **묘사** (어땠는지, 어디에 살았는지, 무엇을 가졌는지).
@@ -111,14 +104,16 @@ exercises:
 
 | 대명사 | 미완료 과거 | 한국어 |
 |---|---|---|
-| ni | *…tzen* **nintzen** | 나는 가곤 했다/였다/살았다 |
+| ni | *…tzen* **nintzen** | 나는 가곤 했다 |
 | zu | *…tzen* **zinen** | 너는 가곤 했다 |
-| hura | *…tzen* **zen** | 가곤 했다/였다 |
-| gu | *…tzen* **ginen** | 우리는 가곤 했다/였다 |
+| hura | *…tzen* **zen** | 가곤 했다 |
+| gu | *…tzen* **ginen** | 우리는 가곤 했다 |
 | zuek | *…tzen* **zineten** | 너희는 가곤 했다 |
 | haiek | *…tzen* **ziren** | 그들은 가곤 했다 |
 
 > *Garai hartan Donostian **bizi nintzen**.* — 그 시절에 저는 산 세바스티안에 살았습니다.
+>
+> 주의: *bizi*는 *-tzen* 없이 씁니다(*bizi naiz* → *bizi nintzen*, 살고 있었다). "~였다"는 그냥 *nintzen*입니다(*irakasle nintzen*, 선생님이었다).
 
 ## NOR-NORK 조동사 활용 (타동사)
 
@@ -133,12 +128,12 @@ exercises:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — 아버지는 일요일마다 특별한 저녁을 준비하시곤 했습니다.
 
-## Burutua vs ez burutua: 핵심적인 차이
+## Burutua vs ez-burutua: 핵심적인 차이
 
 | 유형 | 형태 | 의미 |
 |---|---|---|
 | Burutua (완료) | partizipioa + 과거형 조동사 | 단발성, 종결된 행위 |
-| Ez burutua (미완료) | -tzen + 과거형 조동사 | 습관 또는 진행 중인 행동 |
+| Ez-burutua (미완료) | -tzen + 과거형 조동사 | 습관 또는 진행 중인 행동 |
 
 비교:
 
@@ -182,9 +177,9 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — 어제 Irati의 집에 가서, 커피를 마시고, 12시에 돌아왔다.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 예전에는 매주 Irati의 집에 가곤 했다. 거기서 우리는 커피를 마시며 오랫동안 이야기했다.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 예전에는 매주 Irati의 집에 가곤 했다. 거기서 우리는 커피를 마시며 오랫동안 이야기했다.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — 어제, 우리가 커피를 마시고 있을 때, 전화가 울렸다.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — 어제, 우리가 커피를 마시고 있을 때, 전화가 울렸다.
 
 ## 자주 하는 실수
 
@@ -192,4 +187,4 @@ exercises:
 2. **모든 곳에 *ari*를 붙이려 하지 마세요**: 바스크어에서는 미완료 과거가 *ari*를 추가할 필요 없이 과거 묘사의 많은 부분을 포함합니다.
 3. **조동사는** 분사형(*partizipio*)과 함께 쓰일 때와 **동일합니다**(*nintzen, nuen*); 바뀌는 것은 본동사의 형태뿐입니다.
 
-> **실용 요약:** 문장이 "무슨 일이 있었어?"에 대한 답이라면 → *partizipio + 조동사* (burutua). "평소에 무엇을 했어?" 또는 "어땠어?"에 대한 답이라면 → *-tzen + 과거형 조동사* (ez burutua). "그 순간에 무엇을 하고 있었어?"에 대한 답이라면 → *-tzen ari + izan 과거형* (puntukaria).
+> **실용 요약:** 문장이 "무슨 일이 있었어?"에 대한 답이라면 → *partizipio + 조동사* (burutua). "평소에 무엇을 했어?" 또는 "어땠어?"에 대한 답이라면 → *-tzen + 과거형 조동사* (ez-burutua). "그 순간에 무엇을 하고 있었어?"에 대한 답이라면 → *-tzen ari + izan 과거형* (puntukaria).

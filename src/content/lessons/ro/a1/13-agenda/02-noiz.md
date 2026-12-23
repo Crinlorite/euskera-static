@@ -102,7 +102,7 @@ Pentru a vorbi despre planuri, trebuie să stăpânești indicatorii temporali. 
 | *gaur* | astăzi |
 | *bihar* | mâine |
 | *etzi* | poimâine |
-| *etziluma / etzidamu* | "răspoimâine" (puțin folosit) |
+| *etzidamu* | "răspoimâine" (puțin folosit) |
 
 Trei cuvinte scurte (*atzo, gaur, bihar*) și *etzi* — cu acestea rezolvi aproape orice conversație cotidiană despre date.
 

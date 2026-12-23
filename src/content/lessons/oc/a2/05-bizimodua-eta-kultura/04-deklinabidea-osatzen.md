@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" signifique…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" signifique…"
   options:
-  - Èi crompat un present d'un amic
-  - Èi crompat un present entà un amic
-  - Èi crompat un present damb un amic
-  - Èi crompat un present per un amic
+    - "Èi crompat un present deth amic"
+    - "Èi crompat un present entà er amic"
+    - "Èi crompat un present damb er amic"
+    - "Èi crompat un present per er amic"
   answer: 1
-  explanation: 'Eth sufix *-rentzat* ei eth cas destinatiu: "entà X". *Lagunarentzat* = entar amic.'
+  explanation: "Eth sufix *-rentzat* ei eth cas destinatiu: \"entà X\". *Lagunarentzat* = entar amic."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Qué signifique "Bilboraino joan zen"?
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* indique ua direccion aproximada ("cap a"). *Mendirantz* = cap ara montanha.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Per causa der amic = lagun___ .
-  answers:
-  - arengatik
-  explanation: Cas motiu NORENGATIK = -engatik. *Lagunarengatik* = per (causa de) er amic.
+  prompt: "Per causa der amic = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Cas motiu NORENGATIK. En singular vau damb o sense *-ren-*: *lagunarengatik* = *lagunagatik* = per (causa de) er amic. En plurau, *-engatik*: *lagunengatik* = pes amics."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: entà (destinatari, NORENTZAT)
-  - eu: -(r)aino
-    es: dinc a (NORAINO)
-  - eu: -(r)antz
-    es: cap a (NORANTZ)
-  - eu: -engatik
-    es: per causa de (NORENGATIK)
-  - eu: -(e)ko
-    es: de (lòc/temps, NONGO/NOIZKO)
-  - eu: niretzat
-    es: entà jo
-  - eu: guretzat
-    es: entà nosati
-  - eu: mendira arte = mendiraino
-    es: dinc ara montanha
-  - eu: etxerantz
-    es: cap a casa
-  - eu: zergatik
-    es: perqué? (motiu)
-  - eu: Bilboko
-    es: de Bilbao (atributiu)
-  - eu: gaurko
-    es: d'aué
-  - eu: atzoko
-    es: d'èr
+    - { eu: "-(r)entzat", es: "entà (destinatari, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "dinc a (NORAINO)" }
+    - { eu: "-(r)antz", es: "cap a (NORANTZ)" }
+    - { eu: "-engatik", es: "per causa de (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "de (lòc/temps, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "entà jo" }
+    - { eu: "guretzat", es: "entà nosati" }
+    - { eu: "mendiraino", es: "dinc ara montanha" }
+    - { eu: "etxerantz", es: "cap a casa" }
+    - { eu: "zergatik", es: "perqué? (motiu)" }
+    - { eu: "Bilboko", es: "de Bilbao (atributiu)" }
+    - { eu: "gaurko", es: "d'aué" }
+    - { eu: "atzoko", es: "d'èr" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath 
 
 | Substantiu | Fòrma | Aranés |
 |---|---|---|
-| niretzat | *niretzat* | entà jo |
-| zuretzat | *zuretzat* | entà tu |
-| beretzat / harentzat | *beretzat* | entà eth/era |
-| guretzat | *guretzat* | entà nosati |
-| zuentzat | *zuentzat* | entà vosati |
-| haientzat | *haientzat* | entà eri/eres |
+| ni | *niretzat* | entà jo |
+| zu | *zuretzat* | entà tu |
+| bera / hura | *beretzat* / *harentzat* | entà eth/era |
+| gu | *guretzat* | entà nosati |
+| zuek | *zuentzat* | entà vosati |
+| haiek | *haientzat* | entà eri/eres |
 | Lander | *Landerrentzat* | entà Lander |
 | era maire | *amarentzat* | entara maire |
 | es amics | *lagunentzat* | entàs amics |
@@ -142,7 +128,7 @@ Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath 
 | Cap ara montanha | *mendi**rantz*** |
 | Cap a casa | *etxe**rantz*** |
 | Cap ath sud | *hego**rantz*** |
-| Cap a tu | *zu**rantz*** |
+| Cap a tu | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Me dirigic cap a casa.
 >
@@ -156,9 +142,9 @@ Entà demanar eth motiu: **zergatik?** (perqué?). Entà respóner damb un subst
 
 | Substantiu | Fòrma | Aranés |
 |---|---|---|
-| nigatik | *nigatik* | per jo (causa) |
-| zugatik | *zugatik* | per tu |
-| beragatik / harengatik | *beragatik* | per eth/era |
+| ni | *nigatik* | per jo (causa) |
+| zu | *zugatik* | per tu |
+| bera / hura | *beragatik* / *harengatik* | per eth/era |
 | Lander | *Landerrengatik* | per Lander |
 | era maire | *amarengatik* | pera maire |
 | er amor | *maitasunarengatik* | per amor |
@@ -170,7 +156,7 @@ Entà demanar eth motiu: **zergatik?** (perqué?). Entà respóner damb un subst
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Perqué ac hès? — Per tu.
 
-> **Nòta:** desseparatz *-engatik* (causa: "per causa de") de *-rentzat* (destinatari: "entà"). En aranés tanben se desseparen ("per" / "entà"), coma en euscaro.
+> **Nòta:** desseparatz *-engatik* (causa: "per", "per causa de") de *-rentzat* (destinatari: "entà"). Coincidís damb er aranés: *zuregatik egin dut* = ac èi hèit **per** tu; *zuretzat egin dut* = ac èi hèit **entà** tu.
 
 ## NONGO / NOIZKO — de quin lòc / moment
 
@@ -184,7 +170,7 @@ Ja vedetz *NON* (-an: en) en A1. **NONGO** e **NOIZKO** convertissen un lòc o u
 | Er examen **de** deman | *Bihar**ko** azterketa* |
 | Era hèsta **de** junhsèga | *Uztaileko jaia* |
 
-> Ei eth cas **NONGO/NOIZKO** (-ko / -tako darrèr consonanta): "d'on" / "de quan" en sentit atributiu.
+> Ei eth cas **NONGO/NOIZKO** (-ko darrèr vocau: *Bilboko, etxeko*; -eko darrèr consonanta: *uztaileko*; damb advèrbis, -ko o -go: *gaurko, oraingo*): "d'on" / "de quan" en sentit atributiu.
 
 | Fòrma | Entà qué |
 |---|---|
@@ -206,7 +192,7 @@ Ja vedetz *NON* (-an: en) en A1. **NONGO** e **NOIZKO** convertissen un lòc o u
 | NORANTZ | -rantz | cap a on? | *etxerantz* |
 | NORENGATIK | -engatik | per causa de qui/qué? | *euriagatik* |
 | NONGO | -ko | d'on (atribut)? | *Donostiako* |
-| NOIZKO | -ko / -tako | de quan? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | de quan? | *gaurko, atzoko, oraingo* |
 
 ## Mini-tèxte integrador
 
@@ -231,9 +217,9 @@ Ara ja utilizatz toti es casi basics:
 | NORAINO | dinc a on? | -raino | *etxeraino* |
 | NORANTZ | cap a on? | -rantz | *etxerantz* |
 | NORENGATIK | per qui? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumentau | -z | *etxez* |
+| ZEREZ / ZERTAZ | instrumentau | -z | *etxez* |
 | -RIK | partitiu (negacion) | -rik | *etxerik (ez dago)* |
 
-> **Rèpte A2:** escrevètz ua frasa damb cada cas en tot emplegar eth substantiu *Garazi*. Vederatz coma foncione tota era maquina der euscaro en ua soleta persona.
+> **Rèpte A2:** escrevètz ua frasa damb cada cas en tot emplegar eth substantiu *herri* (pòble). Vederatz coma foncione tota era maquina der euscaro en un sol mot.
 
 > **Nòta pedagogica:** aguestes declinacions son era "pòrta a B1": se es dominatz, ja podetz bastir frases riques en informacion (destin, motiu, atribut, direccion). En B1 s'aprefondissen es usatges abstractes e se n'ahigen bèri uns auti (instrumentau damb valor causau, partitiu estenut).

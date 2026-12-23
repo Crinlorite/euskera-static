@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" bedeutet …'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" bedeutet …"
   options:
-  - 1990 lebte ich in Vitoria
-  - Ich wurde 1990 in Vitoria geboren
-  - Ich bin 1990 nach Vitoria gezogen
-  - Ich habe bis 1990 in Vitoria gearbeitet
+    - "1990 lebte ich in Vitoria"
+    - "Ich wurde 1990 in Vitoria geboren"
+    - "Ich bin 1990 nach Vitoria gezogen"
+    - "Ich habe bis 1990 in Vitoria gearbeitet"
   answer: 1
-  explanation: '*Jaio* = geboren werden: jaio nintzen = ich wurde geboren. Mit der Jahreszahl im Inessiv: 1990**ean** (im Jahr 1990).'
+  explanation: "*Jaio* = geboren werden: jaio nintzen = ich wurde geboren. Mit der Jahreszahl im Inessiv: 1990**ean** (im Jahr 1990; *hamar* endet auf einen Konsonanten: vergleiche mit 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Was ist die natürliche REIHENFOLGE einer Biografie?
@@ -109,7 +109,7 @@ Letzte Lektion des Niveaus – die, in der wir **alles zusammenfügen**. Wir beg
 
 ## Daten und Epochen
 
-> *1990**ean** jaio nintzen.* — Ich wurde 1990 geboren. (Jahr + -ean)
+> *1990**ean** jaio nintzen.* — Ich wurde 1990 geboren. (Jahr + *-ean*, wenn die Zahl beim Lesen auf einen Konsonanten endet, wie 1990ean; *-an*, wenn sie auf einen Vokal endet, wie 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — In seiner/ihrer Jugend lebte er/sie in Pamplona.
 >

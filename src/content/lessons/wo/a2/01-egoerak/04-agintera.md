@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Ngir wax "kaay" (ci kenn, bu ñàkkar) ci euskera, ban melokaan nga jëfandikoo?
+  prompt: "Ngir wax \"kaay\" ci kenn (zu) ci euskera, ban melokaan nga jëfandikoo?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* mooy melokaan bu dajee ci ndigal bu *etorri* (ñëw) ngir *zu*. Mooy melokaan bu dëgër ci ndigal ak laaj.'
+  explanation: "*Zatoz* mooy melokaan bu dajee ci ndigal bu *etorri* (ñëw) ngir *zu*. Mooy melokaan bu dëgër ci ndigal ak laaj."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" maanaam mooy…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'Ndigal bu baax bi gëna bare dañu ko def ak partisip rekk: *hartu* (jëlal), *eseri* (toogal). "Ngir Yàlla" mooy *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Jox ma ndox mi, ngir Yàlla = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* mooy "jox ma" (melokaan bu ndigal NOR-NORI-NORK ak *eman*, jëm *zu* ak *niri*).'
+  prompt: "Jox ma ndox mi, ngir Yàlla = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* mooy \"jox ma\" (melokaan bu ndigal NOR-NORI-NORK ak *eman*, jëm *zu* ak *niri*). Partisip bi rekk itam mën na: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Am na ay jëf yu faral yu am melokaan yu dajee (synthétique) ngir ndigal. Yii w
 |---|---|---|
 | *etorri* (ñëw) | **Zatoz** | **Zatozte** |
 | *joan* (dem) | **Zoaz** | **Zoazte** |
-| *ekarri* (indi) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (indi) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (yóbbaale) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (nekk) | **Egon** / **Lasai** (teeyal!) | **Egon** |
+| *egon* (nekk) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ Ndigal mooy melokaan bu taxaw ci:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kàddu ci aada:** ci euskera ton **bu metti** bu ndigal dafay wàññiku ak baat bi ak bér bi, du lu bare ak kàddu yu wër ("mën nga..."). Boo boolee ndigal bi ak *mesedez* walla ak mbëkë, doyna. Boo bëggee lu gëna yaru, waxal *eman ahal didazu...?* (mën nga ma jox...?).
+> **Kàddu ci aada:** ci euskera ton **bu metti** bu ndigal dafay wàññiku ak baat bi ak bér bi, du lu bare ak kàddu yu wër ("mën nga..."). Boo boolee ndigal bi ak *mesedez* walla ak mbëkë, doyna. Boo bëggee lu gëna yaru, laajal ci futir: *emango didazu...?* / *emango al didazu...?* (jox nga ma...?, dinaa ma jox...?).

@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (leggere) + "dut" (io + oggetto) = "ho letto". Senza *-tzen* indica il passato prossimo.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Come diresti "Mikel ha fatto colazione a casa"?
+  prompt: "Come diresti \"Mikel ha fatto colazione a casa\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* è transitivo (ha un complemento oggetto implicito: la colazione). Il soggetto usa il caso NORK (-k): *Mikelek*; l''ausiliare è *du*.'
+  explanation: "In Hegoalde *gosaldu* è transitivo (ha un complemento oggetto implicito: la colazione). Il soggetto usa il caso NORK (-k): *Mikelek*; l'ausiliare è *du*. In Iparralde va con *da* e senza -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Abbiamo comprato il pane = Ogia erosi ___.

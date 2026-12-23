@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(én) neki (azt)" — a középen álló -o- jelöli a harmadik személyű NORI-t.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Vettem Ainarának egy ajándékot = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK első személy, NORI = ő. Az *Ainarari* pedig a NORI -ari jelét kapja.'
+  prompt: "Vettem Ainarának egy ajándékot = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK első személy, NORI = ő. Az *Ainarari* pedig a NORI jelét kapja: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Ha a tárgy **többes számú** ("azokat"), az alak megváltozik. Az A2 szinten 
 
 A NOR-NORI-NORK alanya ergatívuszban áll (akárcsak a NOR-NORK esetében):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander adott Ainarának egy ajándékot.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander adott Ainarának egy ajándékot.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — A nagyapa elmesélt egy történetet a fiúnak.
 

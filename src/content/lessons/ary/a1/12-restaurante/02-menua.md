@@ -130,7 +130,7 @@ exercises:
 الشلاضات، الصوبا والقطاني كاينين بزاف:
 
 - *entsalada mistoa* — شلاضة مخلطة
-- *errusiar entsalada* — شلاضة روسية
+- *entsalada errusiarra* — شلاضة روسية
 - *zopa* — صوبا
 - *porrusalda* — صوبا ديال البوارو والبطاطا
 - *babarrunak* — اللوبيا
@@ -160,7 +160,8 @@ exercises:
 
 ## Edariak (المشروبات)
 
-- *ardo gorria / beltza* — شراب حمر
+- *ardo beltza* — شراب حمر
+- *ardo gorria* — شراب وردي ولا كلاريت
 - *ardo zuria* — شراب بيض
 - *garagardoa* — بيرة
 - *sagardoa* — سيدر (شراب التفاح)

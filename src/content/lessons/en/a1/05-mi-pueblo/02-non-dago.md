@@ -116,7 +116,7 @@ To say **where** something **is**, add the suffix **`-(e)an`** to the place:
 | Ending of the place | Pattern | Example |
 |---|---|---|
 | -a (organic, like *Donostia*) | + n | Donostia → **Donostian** |
-| Vowel without a final -a (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vowel without a final -a (*mendi*, *kale-*, *Bilbo*) | + an (common nouns) / + n (proper nouns) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonant (*Madril*, *lur*) | + en (proper nouns) / + ean (common nouns) | Madril → **Madrilen**; lur → **lurrean** |
 
 > A note on words like *kale* (street): when they take the article *kalea* ("the street"), the `-a` from the article is dropped before adding the suffix: *kalea* → *kale-an* = **kalean** ("in the street").

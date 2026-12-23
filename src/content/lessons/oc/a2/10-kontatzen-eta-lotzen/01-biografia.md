@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" signifique…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" signifique…"
   options:
-  - En 1990 demorèri en Vitòria
-  - Neishegui en 1990 en Vitòria
-  - Me mudèri a Vitòria en 1990
-  - Trabalhèri en Vitòria enquiath 1990
+    - "En 1990 demorèri en Vitòria"
+    - "Neishegui en 1990 en Vitòria"
+    - "Me mudèri a Vitòria en 1990"
+    - "Trabalhèri en Vitòria enquiath 1990"
   answer: 1
-  explanation: '*Jaio* = néisher: jaio nintzen = neishegui. Damb er an en inesiu: 1990**ean** (en 1990).'
+  explanation: "*Jaio* = néisher: jaio nintzen = neishegui. Damb er an en inesiu: 1990**ean** (en 1990; *hamar* acabe en consonanta: compare damb 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Quin ei er ORDE naturau d'ua biografia?
@@ -109,7 +109,7 @@ Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva
 
 ## Es dates e es epòques
 
-> *1990**ean** jaio nintzen.* — Neishegui en 1990. (an + -ean)
+> *1990**ean** jaio nintzen.* — Neishegui en 1990. (an + *-ean* se eth nombre acabe en consonanta en léger-lo, coma 1990ean; *-an* se acabe en vocau, coma 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Pendent era sua joenessa demorèc en Pamplona.
 >

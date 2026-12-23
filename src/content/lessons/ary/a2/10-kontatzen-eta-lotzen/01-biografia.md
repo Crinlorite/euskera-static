@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" كتعني…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" كتعني…"
   options:
-  - ف 1990 كنت ساكن ف Vitoria
-  - تزاديت ف 1990 ف Vitoria
-  - رحلت ل Vitoria ف 1990
-  - خدمت ف Vitoria حتى ل 1990
+    - "ف 1990 كنت ساكن ف Vitoria"
+    - "تزاديت ف 1990 ف Vitoria"
+    - "رحلت ل Vitoria ف 1990"
+    - "خدمت ف Vitoria حتى ل 1990"
   answer: 1
-  explanation: '*Jaio* = تزاد: jaio nintzen = تزاديت. والعام فيه لاحقة المكان/الزمان (inesivo): 1990**ean** (ف 1990).'
+  explanation: "*Jaio* = تزاد: jaio nintzen = تزاديت. والعام فيه لاحقة المكان/الزمان (inesivo): 1990**ean** (ف 1990؛ *hamar* كيسالي بحرف ساكن: قارن مع 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: شنو هو الترتيب الطبيعي ديال شي سيرة حياة؟
@@ -109,7 +109,7 @@ exercises:
 
 ## التواريخ والمراحل
 
-> *1990**ean** jaio nintzen.* — تزاديت ف 1990. (العام + -ean)
+> *1990**ean** jaio nintzen.* — تزاديت ف 1990. (العام + *-ean* إلا الرقم سالا بحرف ساكن ملي تقراه، بحال 1990ean؛ و*-an* إلا سالا بحرف علة، بحال 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — ف الشباب ديالو عاش ف Pamplona.
 >

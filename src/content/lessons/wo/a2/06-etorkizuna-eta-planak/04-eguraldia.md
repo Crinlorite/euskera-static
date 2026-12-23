@@ -49,10 +49,9 @@ exercises:
   explanation: 'Xibaar bi jëfandikoo na *egin* ci futir: euria/elurra **egingo du**. Xoolal: jawwu "def" na taw ci euskera.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Sedd na lool = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Mbir yi ak *egin* ci prezan bu faral: hotz/bero handia **egiten du** (sedd na lool / tàng na lool).'
+  prompt: "Sedd na lool = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Mbir yi ak *egin* ci prezan bu faral: hotz/bero handia **egiten du** (sedd na lool / tàng na lool). Ngir \"léegi rekk\" *ari* itam mën na: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Yeneen pàcc, ak seen jëf:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

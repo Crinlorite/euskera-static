@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: a pie
-  - eu: kotxez / autoz
-    es: en coche
-  - eu: autobusez
-    es: n'autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: hegazkinez
-    es: n'avión
-  - eu: itsasontziz
-    es: en barcu
+    - { eu: "oinez", es: "a pie" }
+    - { eu: "autoz", es: "en coche" }
+    - { eu: "autobusez", es: "n'autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "hegazkinez", es: "n'avión" }
+    - { eu: "itsasontziz", es: "en barcu" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: ¿Cómo se diz "Voi n'autobús"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: a pie
-  - eu: autoz / kotxez
-    es: en coche
-  - eu: autobusez
-    es: n'autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: motorrez
-    es: en moto
-  - eu: hegazkinez
-    es: n'avión
-  - eu: itsasontziz
-    es: en barcu
-  - eu: taxiz
-    es: en taxi
-  - eu: metroz
-    es: en metro
-  - eu: Nola zoaz?
-    es: ¿Cómo vas?
-  - eu: Zerez zoaz?
-    es: ¿Con qué mediu vas?
-  - eu: garraiobide
-    es: mediu de tresporte
-  - eu: ibilbide
-    es: trayeutu / itinerariu
+    - { eu: "oinez", es: "a pie" }
+    - { eu: "autoz", es: "en coche" }
+    - { eu: "autobusez", es: "n'autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "motorrez", es: "en moto" }
+    - { eu: "hegazkinez", es: "n'avión" }
+    - { eu: "itsasontziz", es: "en barcu" }
+    - { eu: "taxiz", es: "en taxi" }
+    - { eu: "metroz", es: "en metro" }
+    - { eu: "Nola zoaz?", es: "¿Cómo vas?" }
+    - { eu: "Zerez zoaz?", es: "¿Con qué mediu vas?" }
+    - { eu: "garraiobide", es: "mediu de tresporte" }
+    - { eu: "ibilbide", es: "trayeutu / itinerariu" }
 ---
 
 Pa zarrar la unidá fáltanos una pieza: **cómo te mueves**. N'asturianu usamos "en + tresporte" ("en coche", "n'autobús"). N'eusquera úsase'l sufixu **`-z`** (casu *instrumental*), que s'añade al mediu de tresporte y, sorprendentemente, tamién a la pallabra pa "pie".
@@ -120,7 +99,7 @@ Les dos formes (*Nola* y *Zerez*) son válides y frecuentes. *Nola* ye más xene
 | Mediu | Forma con -z | Asturianu |
 |---|---|---|
 | oin (pie) | **oinez** | a pie |
-| kotxe / auto | **kotxez** / **autoz** | en coche |
+| auto | **autoz** | en coche |
 | autobus | **autobusez** | n'autobús |
 | tren | **trenez** | en tren |
 | metro | **metroz** | en metro |
@@ -132,7 +111,7 @@ Les dos formes (*Nola* y *Zerez*) son válides y frecuentes. *Nola* ye más xene
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (caballu) | **zaldiz** | a caballu |
 
-> El sufixu ye **`-z`** tres vocal y **`-ez`** tres consonante (*autobus → autobusez*). Na práutica, cuasi tolos nomes de tresporte acaben en vocal, asina que la fórmula básica ye: **mediu + z**.
+> El sufixu ye **`-z`** tres vocal y **`-ez`** tres consonante (*autobus → autobusez*). Na práutica, cuasi tolos nomes de tresporte acaben en vocal, asina que la fórmula básica ye: **mediu + z**. Na cai vas oyer tamién *kotxez*; Euskaltzaindia encamienta *auto* (*autoz*).
 
 ## Exemplos completos
 

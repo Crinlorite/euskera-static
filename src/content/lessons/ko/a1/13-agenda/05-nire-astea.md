@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"내일 체육관에 갈 거야" =…'
+  prompt: "\"내일 종합체육관에 갈 거야\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: '미래 시제: *joan + go = joango* + *naiz* (나). *Kiroldegira* = 체육관에 (목적지 접미사 -ra).'
+  explanation: "미래 시제: *joan + go = joango* + *naiz* (나). *Kiroldegira* = 종합체육관에 (목적지 접미사 -ra)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"토요일에 Maialen과 커피 마시기로 했어" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: 일정
-  - eu: Asteko agenda
-    es: 주간 일정
-  - eu: Zer egingo duzu astelehenean?
-    es: 월요일에 뭐 할 거야?
-  - eu: Kiroldegira joango naiz
-    es: 체육관에 갈 거야
-  - eu: Lagunekin afaltzera joango gara
-    es: 친구들과 저녁 먹으러 갈 거야
-  - eu: Asteburu honetan mendira joango gara
-    es: 이번 주말에 산에 갈 거야
-  - eu: Datorren astean lan asko izango dut
-    es: 다음 주에 일이 많을 거야
-  - eu: Ostiralean parranda egingo dugu
-    es: 금요일에 놀러 나갈 거야
-  - eu: Bilera dut hamarretan
-    es: 10시에 회의 있어
-  - eu: Libre zaude?
-    es: 시간 괜찮아?
-  - eu: Geratuko gara?
-    es: 만날까?
+    - { eu: "agenda", es: "일정" }
+    - { eu: "Asteko agenda", es: "주간 일정" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "월요일에 뭐 할 거야?" }
+    - { eu: "Kiroldegira joango naiz", es: "종합체육관에 갈 거야" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "친구들과 저녁 먹으러 갈 거야" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "이번 주말에 산에 갈 거야" }
+    - { eu: "Datorren astean lan asko izango dut", es: "다음 주에 일이 많을 거야" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "금요일에 놀러 나갈 거야" }
+    - { eu: "Bilera dut hamarretan", es: "10시에 회의 있어" }
+    - { eu: "Libre zaude?", es: "시간 괜찮아?" }
+    - { eu: "Geratuko gara?", es: "만날까?" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ exercises:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> 월요일에는 체육관에 갈 거예요. 화요일에는 바스크어 수업이 있어요. 수요일에는 회의가 있을 거예요. 목요일에는 조용히 쉴 거예요. 금요일에는 친구들과 저녁을 먹으러 갈 거예요. 주말에는 산에 갈 거예요.
+> 월요일에는 종합체육관에 갈 거예요. 화요일에는 바스크어 수업이 있어요. 수요일에는 회의가 있을 거예요. 목요일에는 조용히 쉴 거예요. 금요일에는 친구들과 저녁을 먹으러 갈 거예요. 주말에는 산에 갈 거예요.
 
 ## 기본 템플릿
 
@@ -109,7 +98,7 @@ exercises:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ exercises:
 
 이 가상의 일정을 읽고 시간 표현에 주목해 보세요.
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## 여러분 차례: 세 가지 모범 답안
 
@@ -163,7 +152,7 @@ exercises:
 과거      →  현재      →  미래
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **문화 노트:** 많은 곳에서 *"Asteburu honetan jaiak"*이나 *"Datorren ostiralean kontzertua"* 같은 스타일의 포스터를 보게 될 것입니다. *datorren*이나 *asteburu honetan*과 같은 시간 표현은 대화뿐만 아니라 동네의 모든 안내판에도 등장합니다. 귀로 이런 표현들을 인식하게 되면, 길거리의 글을 읽는 것이 훨씬 쉬워집니다.

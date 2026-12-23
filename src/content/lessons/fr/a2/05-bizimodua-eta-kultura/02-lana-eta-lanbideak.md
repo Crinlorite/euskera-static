@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: le travail
-  - eu: lanbidea
-    es: le métier / la profession
-  - eu: soldata / lansaria
-    es: salaire
-  - eu: lanaldia
-    es: journée de travail
-  - eu: lanaldi osokoa
-    es: temps plein
-  - eu: lanaldi erdikoa
-    es: mi-temps
-  - eu: lankidea
-    es: collègue
-  - eu: nagusia
-    es: le chef / la cheffe
-  - eu: langilea
-    es: travailleur/euse
-  - eu: enpresa
-    es: entreprise
-  - eu: kontratua
-    es: contrat
-  - eu: oporrak
-    es: vacances
-  - eu: lan-elkarrizketa
-    es: entretien d'embauche
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: expérience
-  - eu: lanpostua
-    es: poste de travail
-  - eu: lanbide elkargoa
-    es: ordre professionnel
+    - { eu: "lana", es: "le travail" }
+    - { eu: "lanbidea", es: "le métier / la profession" }
+    - { eu: "soldata / lansaria", es: "salaire" }
+    - { eu: "lanaldia", es: "journée de travail" }
+    - { eu: "lanaldi osoa", es: "temps plein" }
+    - { eu: "lanaldi erdia", es: "mi-temps" }
+    - { eu: "lankidea", es: "collègue" }
+    - { eu: "nagusia", es: "le chef / la cheffe" }
+    - { eu: "langilea", es: "travailleur/euse" }
+    - { eu: "enpresa", es: "entreprise" }
+    - { eu: "kontratua", es: "contrat" }
+    - { eu: "oporrak", es: "vacances" }
+    - { eu: "lan-elkarrizketa", es: "entretien d'embauche" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "expérience" }
+    - { eu: "lanpostua", es: "poste de travail" }
+    - { eu: "lanbide elkargoa", es: "ordre professionnel" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ Le niveau A1 couvrait les classiques (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Vendeur/euse | *saltzailea* |
 | Maçon | *igeltseroa* |
 | Plombier/ère | *iturgina* |
-| Électricien/ne | *elektrizista* |
+| Électricien/ne | *elektrikaria* |
 
 > **Astuce :** de nombreuses professions se terminent par **-le**, **-tzaile** ou **-ari** : *saltzaile, irakasle, gidari, sukaldari, kazetari*. Ce sont des suffixes productifs.
 

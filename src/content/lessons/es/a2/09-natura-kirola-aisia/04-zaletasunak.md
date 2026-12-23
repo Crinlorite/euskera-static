@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-na4-fb1
     type: fill-in-blank
     prompt: 'Me gusta sacar fotos = argazkiak ___ gustatzen zait.'
-    answers: [ateratzea]
+    answers: [ateratzea, egitea]
     explanation: 'Atera → atera**tzea** (el sacar). Con gustatzen zait, el verbo va nominalizado en -tzea.'
   - id: ex-a2-na4-fb2
     type: fill-in-blank
@@ -89,7 +89,7 @@ Todo el NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue mandando; solo camb
 | Pintar / dibujar | *margotzea / marraztea* |
 | Viajar | *bidaiatzea* |
 | Cuidar el huerto | *baratzea zaintzea* |
-| Los videojuegos | *bideo-jokoak* |
+| Los videojuegos | *bideojokoak* |
 | Coser / tejer | *jostea / puntua egitea* |
 
 ## Preguntar y presumir

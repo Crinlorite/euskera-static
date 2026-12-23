@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (per començar) + *entsalada hartuko dut* (prendré amanida). Estructura típica.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"Per a mi, el peix" es diu…'
+  prompt: "\"Per a mi, el peix\" es diu…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "per a mi" (destinatari). És la fórmula natural quan es demana en una taula compartida.'
+  explanation: "*Niretzat* — \"per a mi\" (destinatari). És la fórmula natural quan es demana en una taula compartida."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Per preguntar "i per a tu?" al teu acompanyant = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Què vols?
-  - eu: Zer hartuko duzu?
-    es: Què prendràs?
-  - eu: Hartuko dut...
-    es: Prendré...
-  - eu: Niretzat...
-    es: Per a mi...
-  - eu: Eta zuretzat?
-    es: I per a tu?
-  - eu: Hasteko...
-    es: Per començar...
-  - eu: Bigarrenerako...
-    es: De segon...
-  - eu: Postrerako...
-    es: De postres...
-  - eu: Edateko, ardo gorria
-    es: Per beure, vi negre
-  - eu: Nahiago dut...
-    es: Prefereixo...
-  - eu: Ez dut nahi
-    es: No vull
-  - eu: Ez zait gustatzen
-    es: No m'agrada
+    - { eu: "Zer nahi duzu?", es: "Què vols?" }
+    - { eu: "Zer hartuko duzu?", es: "Què prendràs?" }
+    - { eu: "Hartuko dut...", es: "Prendré..." }
+    - { eu: "Niretzat...", es: "Per a mi..." }
+    - { eu: "Eta zuretzat?", es: "I per a tu?" }
+    - { eu: "Hasteko...", es: "Per començar..." }
+    - { eu: "Bigarrenerako...", es: "De segon..." }
+    - { eu: "Postrerako...", es: "De postres..." }
+    - { eu: "Edateko, ardo beltza", es: "Per beure, vi negre" }
+    - { eu: "Nahiago dut...", es: "Prefereixo..." }
+    - { eu: "Ez dut nahi", es: "No vull" }
+    - { eu: "Ez zait gustatzen", es: "No m'agrada" }
 ---
 
 Aquesta lliçó reuneix les fórmules per demanar a taula: estructurar lehen/bigarren/postrea, dir "per a mi" i mostrar preferències.
@@ -131,10 +119,10 @@ Exemple complet:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Nota cultural:** als restaurants petits és molt freqüent que un comensal demani per a tot el grup (*Niretzat legatza eta beretzat haragia* — per a mi lluç i per a ell/ella carn). Per això *niretzat / zuretzat / beretzat* són paraules molt útils des del primer dia.

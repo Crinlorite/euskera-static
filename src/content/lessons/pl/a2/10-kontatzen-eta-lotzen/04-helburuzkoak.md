@@ -32,14 +32,14 @@ exercises:
   explanation: 'Ruch + **-tzera**: ikastera etorri naiz (przyszedłem/am się uczyć), bazkaltzera noa (idę jeść).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"Przyszedłem/am ci pomóc" = …'
+  prompt: "\"Przyszedłem/am ci pomóc\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (ruch) + laguntz**era** = przyszedłem/am (ci) pomóc. Pozostałe: „to jest po to, by ci pomóc”, „pomogłem/am ci” i „ty mi pomagasz”.'
+  explanation: "Etorri (ruch) + laguntz**era** = przyszedłem/am (ci) pomóc. Pozostałe: „to jest po to, by ci pomóc”, „pomogłem/am ci” i „ty mi pomagasz”."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Potrzebuję okularów do czytania = betaurrekoak behar ditut ___.

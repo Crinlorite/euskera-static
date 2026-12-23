@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (para começar) + *entsalada hartuko dut* (vou querer uma salada). Estrutura típica.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"Para mim, o peixe" se diz…'
+  prompt: "\"Para mim, o peixe\" se diz…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "para mim" (destinatário). É a fórmula natural ao fazer o pedido em grupo.'
+  explanation: "*Niretzat* — \"para mim\" (destinatário). É a fórmula natural ao fazer o pedido em grupo."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Para perguntar "e para você?" ao seu acompanhante = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: O que você quer?
-  - eu: Zer hartuko duzu?
-    es: O que você vai querer?
-  - eu: Hartuko dut...
-    es: Vou querer...
-  - eu: Niretzat...
-    es: Para mim...
-  - eu: Eta zuretzat?
-    es: E para você?
-  - eu: Hasteko...
-    es: Para começar...
-  - eu: Bigarrenerako...
-    es: Como prato principal...
-  - eu: Postrerako...
-    es: De sobremesa...
-  - eu: Edateko, ardo gorria
-    es: Para beber, vinho tinto
-  - eu: Nahiago dut...
-    es: Prefiro...
-  - eu: Ez dut nahi
-    es: Não quero
-  - eu: Ez zait gustatzen
-    es: Não gosto
+    - { eu: "Zer nahi duzu?", es: "O que você quer?" }
+    - { eu: "Zer hartuko duzu?", es: "O que você vai querer?" }
+    - { eu: "Hartuko dut...", es: "Vou querer..." }
+    - { eu: "Niretzat...", es: "Para mim..." }
+    - { eu: "Eta zuretzat?", es: "E para você?" }
+    - { eu: "Hasteko...", es: "Para começar..." }
+    - { eu: "Bigarrenerako...", es: "Como prato principal..." }
+    - { eu: "Postrerako...", es: "De sobremesa..." }
+    - { eu: "Edateko, ardo beltza", es: "Para beber, vinho tinto" }
+    - { eu: "Nahiago dut...", es: "Prefiro..." }
+    - { eu: "Ez dut nahi", es: "Não quero" }
+    - { eu: "Ez zait gustatzen", es: "Não gosto" }
 ---
 
 Esta lição reúne as fórmulas para fazer seu pedido em um restaurante: estruturar *lehen/bigarren/postrea*, dizer "para mim" e expressar preferências.
@@ -131,10 +119,10 @@ Exemplo completo:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Nota cultural:** em restaurantes pequenos, é muito comum que uma pessoa peça por todo o grupo (*Niretzat legatza eta beretzat haragia* — para mim merluza e para ele/ela carne). Por isso, *niretzat / zuretzat / beretzat* são palavras muito úteis desde o primeiro dia.

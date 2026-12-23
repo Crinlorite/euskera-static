@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: عند الطبيب، "Hartu pilula bat zortzi orduro" معناها…
+  prompt: "عند الطبيب، \"Hartu pilula bat zortzi orduan behin\" معناها…"
   options:
-  - خود فانيدة وحدة مع التمنية
-  - خود فانيدة وحدة لمدة تمن سوايع
-  - خود تمن فانيدات
-  - خود فانيدة وحدة كل تمن سوايع
+    - "خود فانيدة وحدة مع التمنية"
+    - "خود فانيدة وحدة لمدة تمن سوايع"
+    - "خود تمن فانيدات"
+    - "خود فانيدة وحدة كل تمن سوايع"
   answer: 3
-  explanation: 'اللاحقة *-ro* ملي كتجي مع الوقت كتعني التكرار المنتظم: *zortzi orduro* = كل تمن سوايع.'
+  explanation: "*Behin* = مرة وحدة: *zortzi orduan behin* = مرة كل تمن سوايع. بلا عدد قبلها كنستعملو اللاحقة *-ero*: *orduero* (كل ساعة)، *egunero* (كل نهار)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" معناها…'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: طلب موعد
-  - eu: hartu
-    es: خود / شد
-  - eu: orduro
-    es: كل ساعة
-  - eu: zortzi orduro
-    es: كل تمن سوايع
-  - eu: egunero
-    es: كل نهار
-  - eu: jan baino lehen
-    es: قبل الماكلة
-  - eu: jan ondoren
-    es: من بعد الماكلة
-  - eu: hobeto
-    es: حسن (ظرف)
-  - eu: okerrago
-    es: كفس (ظرف)
-  - eu: berdin
-    es: بحال بحال
-  - eu: errezeta
-    es: الوصفة (ordonnance)
-  - eu: baja
-    es: الرخصة المرضية
-  - eu: kontsulta
-    es: الفحص عند الطبيب
+    - { eu: "hitzordua eskatu", es: "طلب موعد" }
+    - { eu: "hartu", es: "خود / شد" }
+    - { eu: "orduero", es: "كل ساعة" }
+    - { eu: "zortzi orduan behin", es: "كل تمن سوايع" }
+    - { eu: "egunero", es: "كل نهار" }
+    - { eu: "jan baino lehen", es: "قبل الماكلة" }
+    - { eu: "jan ondoren", es: "من بعد الماكلة" }
+    - { eu: "hobeto", es: "حسن (ظرف)" }
+    - { eu: "okerrago", es: "كفس (ظرف)" }
+    - { eu: "berdin", es: "بحال بحال" }
+    - { eu: "errezeta", es: "الوصفة (ordonnance)" }
+    - { eu: "baja", es: "الرخصة المرضية" }
+    - { eu: "kontsulta", es: "الفحص عند الطبيب" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ exercises:
 
 طرق أخرى:
 
-- *Hitzordua eman ahal didazu?* — واش تقدر تعطيني موعد؟
+- *Hitzordua emango didazu?* — واش تقدر تعطيني موعد؟
 - *Larrialdietara joan behar dut.* — خاصني نمشي للمستعجلات.
 - *Bihar goizerako badago tarterik?* — واش كاين شي بلاصة غدا فالصباح؟
 
-## التكرار بـ -**ro**
+## التكرار بـ -**ero** / -**ro**
 
-باش تقول "كل X ديال الوقت"، الباسكية كتستعمل اللاحقة **-ro** مع الاسم ديال الوقت:
+باش تقول "كل + وحدة ديال الوقت"، الباسكية كتزيد للاسم ديال الوقت اللاحقة **-ero** (**-ro** إلا سالا بـ *-a* ولا *-e* ولا *-i*). إلا كان عدد قبلها ما كنستعملوش اللاحقة: كنقولو *X orduan behin* ("مرة كل X ديال السوايع"):
 
 | الدارجة | الباسكية |
 |---|---|
-| كل ساعة | *orduro* |
-| كل جوج سوايع | *bi orduro* |
-| كل تمن سوايع | *zortzi orduro* |
+| كل ساعة | *orduero* |
+| كل جوج سوايع | *bi orduan behin* |
+| كل تمن سوايع | *zortzi orduan behin* |
 | كل نهار | *egunero* |
 | كل سيمانة | *astero* |
 | كل شهر | *hilero* |
 | كل عام | *urtero* |
 
-> هي نفس *-ro* اللي كنتي كتستعمل فـ *egunero* (كل نهار) فـ A1. هنا غير كتوسعها للسوايع ووحدات أخرى.
+> هي نفس اللاحقة اللي كنتي كتستعمل فـ *egunero* (كل نهار) فـ A1. هنا كتوسعها لوحدات أخرين (*orduero*، *astero*، *hilero*، *urtero*)؛ وملي كيكون عدد قبلها، تذكّر: *bi orduan behin*، *zortzi orduan behin*.
 
 ## قبل / من بعد الماكلة
 
@@ -143,7 +130,7 @@ exercises:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

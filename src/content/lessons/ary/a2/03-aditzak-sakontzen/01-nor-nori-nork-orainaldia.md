@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(أنا) ـهولو (ليه/ليها)" — الـ -o- اللي فالوسط كتبين NORI الشخص الثالث.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: شريت هدية لـ Ainara = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK الشخص 1 مع NORI=هو/هي. و *Ainarari* فيها علامة NORI -ari.'
+  prompt: "شريت هدية لـ Ainara = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK الشخص 1 مع NORI=هو/هي. و *Ainarari* فيها علامة NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ exercises:
 
 الفاعل ديال NOR-NORI-NORK إرغاتيف (بحال فـ NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander عطا هدية لـ Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander عطا هدية لـ Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — الجد حكى قصة للولد.
 

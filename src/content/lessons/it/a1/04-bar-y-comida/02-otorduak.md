@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (letterale: "quello delle undici") è quello spuntino di metà mattina, un''usanza molto basca.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Mangiare (verbo) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = mangiare. Forma base dell''infinito.'
+  prompt: "Mangiare (verbo) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = mangiare (in generale). Forma base dell'infinito. Per il pasto di mezzogiorno va bene anche *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Bere (verbo) = ___.

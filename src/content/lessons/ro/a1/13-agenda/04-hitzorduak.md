@@ -99,7 +99,7 @@ O agendă activă este plină de întâlniri și programări. Această lecție t
 |---|---|
 | *hitzordua* | programare (întâlnire stabilită cu cineva) |
 | *bilera* | ședință |
-| *errebisioa* | control (medical, stomatologic) |
+| *osasun-azterketa* | control medical |
 | *medikua* | medicul |
 | *dentista* | stomatolog |
 | *kontsulta* | consultație |
@@ -110,7 +110,7 @@ Pentru „am X” se folosește verbul *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — Am o ședință.
 - **Hitzordua dut medikuarekin.** — Am o programare la medic.
-- **Errebisioa du semearekin.** — Are un control cu fiul său.
+- **Osasun-azterketa du semearekin.** — Are un control medical cu fiul său.
 
 > Dacă vrei să specifici ora, pur și simplu o adaugi la început sau la sfârșit: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Expresii tipice pentru a stabili detalii:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## A oferi scuze cu `-elako`
+## A oferi scuze cu `-(e)lako`
 
-Când refuzi ceva, este firesc să oferi motivul cu sufixul **-elako** (pentru că):
+Când refuzi ceva, este firesc să oferi motivul cu sufixul **-(e)lako** (pentru că), care se lipește de verbul conjugat (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Nu pot, **pentru că** trebuie să lucrez.
+- *Ezin dut, lan egin behar duda**lako**.* — Nu pot, **pentru că** trebuie să lucrez.
 - *Ezin dut, gaixorik nago**elako**.* — Nu pot, **pentru că** sunt bolnav.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Nu pot, **pentru că** trebuie să stau cu mama.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Nu pot, **pentru că** trebuie să stau cu mama.
 
 > **Notă culturală:** în *euskaltegi*-uri și în contexte formale, *hitzordua* se rezervă pentru programări concrete (medic, coafor). Între prieteni este mai natural să se folosească *geratu* + *-ekin*, fără cuvântul *hitzordua*, cu excepția cazului în care vrei să subliniezi că este ceva formal.

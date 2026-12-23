@@ -35,8 +35,8 @@ exercises:
   - id: ex-a2-et4-fb2
     type: fill-in-blank
     prompt: 'Hace mucho frío = hotz handia ___ du.'
-    answers: [egiten]
-    explanation: 'Los fenómenos con *egin* en presente habitual: hotz/bero handia **egiten du** (hace mucho frío/calor).'
+    answers: [egiten, ari]
+    explanation: 'Los fenómenos con *egin* en presente habitual: hotz/bero handia **egiten du** (hace mucho frío/calor). Para "ahora mismo" también vale *ari*: hotz handia **ari du**.'
   - id: ex-a2-et4-fc
     type: flashcards
     cards:
@@ -125,4 +125,4 @@ Otras piezas con su propio verbo:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

@@ -36,47 +36,31 @@ exercises:
   explanation: 'Amb la negació + objecte indefinit es fa servir el partitiu *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Quant és tot?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* significa "tot".'
+  prompt: "\"Quant és tot?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* significa \"tot\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Per preguntar si tenen un producte: "Teniu llet?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Pregunta d'existència amb objecte indefinit = partitiu **-rik** (esne**rik**).
+  prompt: "Per preguntar si tenen un producte: \"Teniu llet?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Pregunta d'existència amb objecte indefinit = partitiu **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: llista de la compra
-  - eu: Zer behar dugu?
-    es: Què necessitem?
-  - eu: Ez dago ogirik
-    es: No hi ha pa
-  - eu: Esnerik ba(d)aukazue?
-    es: Teniu llet?
-  - eu: Bai, badago
-    es: Sí, n'hi ha
-  - eu: Ez, ez dago
-    es: No, no n'hi ha
-  - eu: Erosketak egitera noa
-    es: Vaig a fer la compra
-  - eu: barazkiak
-    es: verdures
-  - eu: frutak
-    es: fruites
-  - eu: haragia
-    es: carn
-  - eu: arraina
-    es: peix
-  - eu: esnea
-    es: llet
-  - eu: ogia
-    es: pa
-  - eu: arrautzak
-    es: ous
+    - { eu: "erosketa-zerrenda", es: "llista de la compra" }
+    - { eu: "Zer behar dugu?", es: "Què necessitem?" }
+    - { eu: "Ez dago ogirik", es: "No hi ha pa" }
+    - { eu: "Esnerik badaukazue?", es: "Teniu llet?" }
+    - { eu: "Bai, badago", es: "Sí, n'hi ha" }
+    - { eu: "Ez, ez dago", es: "No, no n'hi ha" }
+    - { eu: "Erosketak egitera noa", es: "Vaig a fer la compra" }
+    - { eu: "barazkiak", es: "verdures" }
+    - { eu: "frutak", es: "fruites" }
+    - { eu: "haragia", es: "carn" }
+    - { eu: "arraina", es: "peix" }
+    - { eu: "esnea", es: "llet" }
+    - { eu: "ogia", es: "pa" }
+    - { eu: "arrautzak", es: "ous" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Per preguntar si una botiga té un producte, fes servir el **partitiu `-rik`**:
 
 - *Ogi**rik** baduzu?* — Tens pa?
 - *Sagar**rik** ba al duzue?* — Teniu pomes?
-- *Esne**rik** behar dugu.* — Necessitem llet.
+- *Esne**rik** behar al dugu?* — Necessitem llet?
 
 I per dir que NO n'hi ha:
 
 - *Ez dago ogi**rik**.* — No hi ha pa.
 - *Ez daukat sagar**rik**.* — No tinc pomes.
 
-> El partitiu `-rik` es fa servir sempre amb quantitats indefinides i en negació. La forma del producte va sense article (*ogi**rik***, no *ogiarik*).
+> El partitiu `-rik` es fa servir amb coses indefinides en preguntes i en negacions; en afirmar es torna a l'article (*Esnea behar dugu* — "necessitem llet"). La forma del producte va sense article (*ogi**rik***, no *ogiarik*).
 
 ## Repartir la compra entre botigues
 

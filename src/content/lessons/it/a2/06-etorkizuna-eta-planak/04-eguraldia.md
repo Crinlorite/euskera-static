@@ -49,10 +49,9 @@ exercises:
   explanation: 'Le previsioni usano *egin* al futuro: euria/elurra **egingo du**. Nota bene: in basco il tempo "fa" la pioggia.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Fa molto freddo = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'I fenomeni con *egin* al presente abituale: hotz/bero handia **egiten du** (fa molto freddo/caldo).'
+  prompt: "Fa molto freddo = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "I fenomeni con *egin* al presente abituale: hotz/bero handia **egiten du** (fa molto freddo/caldo). Per \"proprio adesso\" va bene anche *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Altri elementi con il loro verbo:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

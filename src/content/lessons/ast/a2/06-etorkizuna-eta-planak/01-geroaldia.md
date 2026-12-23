@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = voi dir. El futuru fórmase col participiu + *-go* (joan → joango) y l''auxiliar en presente.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: ¿Cuál ye'l futuru correctu de "egin" (facer)?
+  prompt: "¿Cuál ye'l futuru correctu de \"egin\" (facer)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Los participios acabaos en *-n* lleven *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* esiste nel dialectu navarro-labortanu, pero l''estándar qu''estudiamos usa *egingo*.)'
+  explanation: "Los participios acabaos en *-n* lleven *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, la forma de Navarra y Iparralde, tamién ye correuta en batua; nesti cursu practicamos *egingo*, la más estendida.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Completa: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Hasta agora sabíes falar del presente y del pasáu. Esta unidá abre la tercer 
 | **-n** | **-go** (la n caltiénse) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocal o consonante (lo demás) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota de dialectu:** en Navarra y Iparralde vas sentir *eginen, joanen* (-en en cuenta de -go). Ye correcto nesos dialectos; nel estándar d'esti cursu usamos **-go**.
+> **Nota de dialectu:** en Navarra y Iparralde vas sentir *eginen, joanen* (-en en cuenta de -go). Tamién ye batua correutu (norma 85 d'Euskaltzaindia); nesti cursu usamos **-go**, la forma más estendida.
 
 ## Los tres grandes: izan, ukan, egon
 

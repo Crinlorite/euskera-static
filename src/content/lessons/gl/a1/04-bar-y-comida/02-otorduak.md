@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (literal: "o das once") é esa merenda da mañá, un costume moi vasco.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Comer (verbo) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = comer. Forma básica do infinitivo.'
+  prompt: "Comer (verbo) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = comer (en xeral). Forma básica do infinitivo. Para a comida do mediodía tamén vale *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Beber (verbo) = ___.

@@ -32,14 +32,14 @@ exercises:
   explanation: 'Mișcare + **-tzera**: ikastera etorri naiz (am venit SĂ învăț), bazkaltzera noa (merg SĂ mănânc).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"Am venit să te ajut" = …'
+  prompt: "\"Am venit să te ajut\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (mișcare) + laguntz**era** = am venit să (te) ajut. Celelalte: "este pentru a te ajuta", "te-am ajutat" și "mă ajuți tu pe mine".'
+  explanation: "Etorri (mișcare) + laguntz**era** = am venit să (te) ajut. Celelalte: \"este pentru a te ajuta\", \"te-am ajutat\" și \"mă ajuți tu pe mine\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Am nevoie de ochelari pentru a citi = betaurrekoak behar ditut ___.

@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — таксувам; *al* — въпросителна частица; *didazu* — "(ти) на мен". Учтива форма.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Мога ли да платя с карта?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — плащам. *Ordain dezaket?* — "мога ли да платя?".'
+  prompt: "\"Мога ли да платя с карта?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — плащам. *Ordain dezaket?* — \"мога ли да платя?\". Става и *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Нямам дребни" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "имам" (от *eduki*). С отрицание + неопределено допълнение → *kanbio**rik***.'
+  prompt: "\"Нямам дребни\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"имам\" (от *eduki*); става и *dut*. С отрицание + неопределено допълнение → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

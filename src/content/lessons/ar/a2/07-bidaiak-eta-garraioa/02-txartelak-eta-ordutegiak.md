@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = الرصيف. تكررها مكبرات الصوت في Euskotren و Renfe طوال اليوم: *2. nasatik aterako da* (سيغادر من الرصيف 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: في أي ساعة يغادر القطار التالي؟ = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (يغادر) في صيغة الحاضر المعتاد: zer ordutan **ateratzen** da? للوصول: *iristen da*.'
+  prompt: "في أي ساعة يغادر القطار التالي؟ = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (يغادر) في صيغة الحاضر المعتاد: zer ordutan **ateratzen** da? للوصول: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: الحافلة متأخرة = autobusa berandu ___.
@@ -135,7 +134,7 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | متأخر | *berandu dabil* |
-| يصل في الوقت المحدد | *garaiz iritsi da* |
+| لقد وصل في الوقت المحدد | *garaiz iritsi da* |
 | تم إلغاؤه | *bertan behera geratu da* |
 | يوجد إضراب | *greba dago* |
 

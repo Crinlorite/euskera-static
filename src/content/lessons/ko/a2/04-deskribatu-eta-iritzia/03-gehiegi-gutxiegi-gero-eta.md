@@ -71,18 +71,12 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: 너무 많이 먹다
-  - eu: gutxiegi lo egin
-    es: 잠이 부족하다
-  - eu: gero eta hotzago
-    es: 점점 더 추운
-  - eu: gero eta gutxiago
-    es: 점점 덜
-  - eu: pixka bat berandu
-    es: 조금 늦은
-  - eu: askoz hobeto
-    es: 훨씬 좋은
+    - { eu: "gehiegi jan", es: "너무 많이 먹다" }
+    - { eu: "gutxiegi lo egin", es: "잠을 너무 적게 자다" }
+    - { eu: "gero eta hotzago", es: "점점 더 추운" }
+    - { eu: "gero eta gutxiago", es: "점점 덜" }
+    - { eu: "pixka bat berandu", es: "조금 늦은" }
+    - { eu: "askoz hobeto", es: "훨씬 좋은" }
 ---
 
 이번 과에서는 비교급에 두 가지 요소를 더해 완성해 보겠습니다:
@@ -176,13 +170,13 @@ exercises:
 | 약간 | *zerbait / zertxobait* | *Zertxobait txikiagoa* (약간 더 작은) |
 | 꽤, 상당히 | *dezente* | *Dezente hobea* (꽤 더 좋은) |
 | 훨씬 | *askoz* | *Askoz hobea* (훨씬 더 좋은) |
-| 훨씬 더 | *askoz hobea / askoz garestiagoa* | |
+| 훨씬 더 | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — 이 집은 당신 집보다 훨씬 더 큽니다.
 >
 > *Pixka bat goizago etorriko naiz.* — 조금 더 일찍 오겠습니다.
 
-## *Hain... ezen* / *hainbeste...* (격식체)
+## *Hain... ezen* (격식체) / *hainbeste...*
 
 엄격한 A2 수준을 넘어서지만, 알아두면 좋습니다:
 

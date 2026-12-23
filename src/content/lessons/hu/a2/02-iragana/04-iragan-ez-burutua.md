@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — folyamatos múlt és folyamatban lévő cselekvés
+title: "Iragan ez-burutua — folyamatos múlt és folyamatban lévő cselekvés"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'Ez az A2 kulcsfontosságú szembenállása: partizipioa = egyszeri esemény; -tzen + múlt idejű segédige = szokás vagy folyamatban lévő cselekvés.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Kiskoromban fociztam = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'A múltbeli szokáshoz: *-tzen* végű ige + múlt idejű segédige.'
+  prompt: "Kiskoromban fociztam = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "A múltbeli szokáshoz: *-tzen* végű ige + múlt idejű segédige. *Jokatu* = játszani (sportot): *futbolean jokatzen nuen*. A *futbolean egiten nuen* is jó."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: Éppen ettem, amikor megérkezett = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* = "éppen (csináltam)". Folyamatos szemlélet a múltban.'
+  prompt: "Én éppen ettem, amikor megérkezett = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* = \"éppen (csináltam)\". Folyamatos szemlélet a múltban."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Elmentem (egyszer)
-  - eu: Joaten nintzen
-    es: Jártam (szokásból)
-  - eu: Joan nuen autoa
-    es: (nem helyes)
-  - eu: Joaten ari nintzen
-    es: Éppen mentem
-  - eu: Bizi nintzen Bilbon
-    es: Bilbaóban laktam
-  - eu: Bilbora joan nintzen atzo
-    es: Tegnap elmentem Bilbaóba
+    - { eu: "Joan nintzen", es: "Elmentem (egyszer)" }
+    - { eu: "Joaten nintzen", es: "Jártam (szokásból)" }
+    - { eu: "Joan naiz", es: "Elmentem" }
+    - { eu: "Joaten ari nintzen", es: "Éppen mentem" }
+    - { eu: "Bizi nintzen Bilbon", es: "Bilbaóban laktam" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Tegnap elmentem Bilbaóba" }
 ---
 
-A baszk **folyamatos múlt** (*iragan ez burutua*) nagyjából azt fejezi ki, amit a magyarban szokást vagy hosszabb ideig tartó állapotot kifejező múlttal mondunk ("ettem, laktam, jártam, dolgoztam" — gyakran a *szoktam* igével: "enni szoktam"). Ezekre szolgál:
+A baszk **folyamatos múlt** (*iragan ez-burutua*) nagyjából azt fejezi ki, amit a magyarban szokást vagy hosszabb ideig tartó állapotot kifejező múlttal mondunk ("ettem, laktam, jártam, dolgoztam" — gyakran a *szoktam* igével: "enni szoktam"). Ezekre szolgál:
 
 - **Múltbeli szokások** (amit rendszeresen csináltál).
 - **Leírások** (milyen volt, hol laktál, mid volt).
@@ -111,14 +103,16 @@ Hasonlítsd össze a jelen időt és a folyamatos múltat:
 
 | Névmás | Folyamatos múlt | Magyar |
 |---|---|---|
-| ni | *…tzen* **nintzen** | jártam / voltam / laktam |
+| ni | *…tzen* **nintzen** | mentem |
 | zu | *…tzen* **zinen** | jártál |
-| hura | *…tzen* **zen** | járt / volt |
-| gu | *…tzen* **ginen** | jártunk / voltunk |
+| hura | *…tzen* **zen** | ment |
+| gu | *…tzen* **ginen** | mentünk |
 | zuek | *…tzen* **zineten** | jártatok |
 | haiek | *…tzen* **ziren** | jártak |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Abban az időben Donostiában laktam.
+>
+> Vigyázat: a *bizi* *-tzen* nélkül áll (*bizi naiz* → *bizi nintzen*, laktam), a "voltam" pedig egyszerűen *nintzen* (*irakasle nintzen*, tanár voltam).
 
 ## Ragozás NOR-NORK segédigével (tárgyas igék)
 
@@ -133,12 +127,12 @@ Hasonlítsd össze a jelen időt és a folyamatos múltat:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Az apa minden vasárnap különleges vacsorát készített.
 
-## Burutua vagy ez burutua: a kulcsfontosságú szembenállás
+## Burutua vagy ez-burutua: a kulcsfontosságú szembenállás
 
 | Típus | Alak | Jelentés |
 |---|---|---|
 | Burutua (befejezett) | partizipioa + múlt idejű segédige | egyszeri, lezárt esemény |
-| Ez burutua (folyamatos) | -tzen + múlt idejű segédige | szokás vagy folyamatban lévő cselekvés |
+| Ez-burutua (folyamatos) | -tzen + múlt idejű segédige | szokás vagy folyamatban lévő cselekvés |
 
 Hasonlítsd össze:
 
@@ -182,9 +176,9 @@ Ezek az időhatározók a folyamatos múlt / szokás felé terelik a mondatot:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Tegnap elmentem Iratihoz, megittam egy kávét, és tizenkettőkor hazajöttem.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Régen minden héten jártam Iratihoz. Ott kávézni szoktunk, és sokáig beszélgettünk.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Régen minden héten jártam Iratihoz. Ott kávézni szoktunk, és sokáig beszélgettünk.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Tegnap, miközben kávéztunk, megszólalt a telefon.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Tegnap, miközben kávéztunk, megszólalt a telefon.
 
 ## Gyakori csapdák
 
@@ -192,4 +186,4 @@ Ezek az időhatározók a folyamatos múlt / szokás felé terelik a mondatot:
 2. **Ne akarj mindenhova *ari*-t tenni**: baszkul a folyamatos múlt a leíró múlt használatainak jó részét lefedi, *ari* hozzáadása nélkül.
 3. **A segédige ugyanaz**, mint a partizipiónál (*nintzen, nuen*); csak a főige alakja változik.
 
-> **Gyakorlati összefoglaló:** ha a mondat arra felel, "mi történt?" → *partizipio + segédige* (burutua). Ha arra, "mit szoktál csinálni?" vagy "milyen volt?" → *-tzen + múlt idejű segédige* (ez burutua). Ha arra, "mit csináltál éppen abban a pillanatban?" → *-tzen ari + az izan múlt ideje* (puntukaria).
+> **Gyakorlati összefoglaló:** ha a mondat arra felel, "mi történt?" → *partizipio + segédige* (burutua). Ha arra, "mit szoktál csinálni?" vagy "milyen volt?" → *-tzen + múlt idejű segédige* (ez-burutua). Ha arra, "mit csináltál éppen abban a pillanatban?" → *-tzen ari + az izan múlt ideje* (puntukaria).

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = 갈 것이다. 미래 시제는 분사형 + *-go*(joan → joango)와 현재형 조동사로 만듭니다.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: '"egin"(하다)의 올바른 미래형은 무엇일까요?'
+  prompt: "\"egin\"(하다)의 올바른 미래형은 무엇일까요?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: '*-n*으로 끝나는 분사형은 *-go*를 붙입니다: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*은 나바라-라부르댕 방언에 존재하지만, 우리가 배우는 표준어에서는 *egingo*를 사용합니다.)'
+  explanation: "*-n*으로 끝나는 분사형은 *-go*를 붙입니다: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (나바라와 Iparralde의 형태 *Eginen*도 batua로 맞습니다. 이 과정에서는 더 널리 쓰이는 *egingo*를 연습합니다.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: '빈칸 채우기: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (n은 유지됨) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | 모음 또는 자음 (그 외) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **방언 참고:** 나바라와 이파랄데 지역에서는 *eginen, joanen*(-go 대신 -en)을 들을 수 있습니다. 해당 방언에서는 맞는 표현이지만, 이 과정의 표준어에서는 **-go**를 사용합니다.
+> **방언 참고:** 나바라와 이파랄데 지역에서는 *eginen, joanen*(-go 대신 -en)을 들을 수 있습니다. batua로도 맞는 표현입니다(Euskaltzaindia 규범 85). 이 과정에서는 더 널리 쓰이는 **-go**를 사용합니다.
 
 ## 3대 동사: izan, ukan, egon
 

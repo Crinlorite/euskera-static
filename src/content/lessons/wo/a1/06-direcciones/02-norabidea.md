@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (wëlbatil ci càmmoñ) + barab ak "-an": "semaforoan" (ci feeru bi).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" maanaam mooy…'
+  prompt: "\"Zeharkatu\" maanaam mooy…"
   options:
-  - kontine ci jub
-  - jàll
-  - wëlbati
-  - yéeg
+    - "kontine ci jub"
+    - "jàll"
+    - "wëlbati"
+    - "yéeg"
   answer: 1
-  explanation: Jóge "zehar" (jàll ci biir). "Zeharkatu kalea / zebrabidea" = jàll mbedd mi / yoonu jàll bi.
+  explanation: "Jóge \"zehar\" (jàll ci biir). \"Zeharkatu kalea / zebra-bidea\" = jàll mbedd mi / yoonu jàll bi."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Kontine ci jub = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: càmmoñ
-  - eu: eskuina
-    es: ndeyjoor
-  - eu: aurrera
-    es: jëm kanam
-  - eu: atzera
-    es: jëm ginnaaw
-  - eu: jo ezkerrera
-    es: wëlbatil ci càmmoñ
-  - eu: jo eskuinera
-    es: wëlbatil ci ndeyjoor
-  - eu: segi aurrera
-    es: kontine ci jub
-  - eu: jarraitu zuzen
-    es: kontine ci jub
-  - eu: zeharkatu
-    es: jàll
-  - eu: zebrabidea
-    es: yoonu jàll
-  - eu: semaforoa
-    es: feeru
-  - eu: bidegurutzea
-    es: karfur
-  - eu: errepidea
-    es: rut
-  - eu: kalea
-    es: mbedd
-  - eu: aldapa
-    es: pànt
-  - eu: eskailerak
-    es: eskale
-  - eu: igo
-    es: yéeg
-  - eu: jaitsi
-    es: wàcc
-  - eu: gertu
-    es: jege
-  - eu: urrun
-    es: sori
+    - { eu: "ezkerra", es: "càmmoñ" }
+    - { eu: "eskuina", es: "ndeyjoor" }
+    - { eu: "aurrera", es: "jëm kanam" }
+    - { eu: "atzera", es: "jëm ginnaaw" }
+    - { eu: "jo ezkerrera", es: "wëlbatil ci càmmoñ" }
+    - { eu: "jo eskuinera", es: "wëlbatil ci ndeyjoor" }
+    - { eu: "segi aurrera", es: "kontine ci jub" }
+    - { eu: "jarraitu zuzen", es: "kontine ci jub" }
+    - { eu: "zeharkatu", es: "jàll" }
+    - { eu: "zebra-bidea", es: "yoonu jàll" }
+    - { eu: "semaforoa", es: "feeru" }
+    - { eu: "bidegurutzea", es: "karfur" }
+    - { eu: "errepidea", es: "rut" }
+    - { eu: "kalea", es: "mbedd" }
+    - { eu: "aldapa", es: "pànt" }
+    - { eu: "eskailerak", es: "eskale" }
+    - { eu: "igo", es: "yéeg" }
+    - { eu: "jaitsi", es: "wàcc" }
+    - { eu: "gertu", es: "jege" }
+    - { eu: "urrun", es: "sori" }
 ---
 
 Bu kenn laajee naka ngay àgge barab — walla bu réeree te nga laaj — soxla nga ay ndigal (impératif) ak ay abverb (adverbe) yu jëm. Ci njàng bii danuy boole li am solo.
@@ -153,8 +133,8 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 |---|---|
 | *semaforoa* | feeru |
 | *bidegurutzea* | karfur |
-| *zebrabidea* | yoonu jàll |
-| *biribilgunea* / *errotonda* | roŋpoyŋ |
+| *zebra-bidea* | yoonu jàll |
+| *biribilgunea* | roŋpoyŋ |
 | *aldapa* | pànt |
 | *eskailerak* | eskale |
 | *zubia* | pon |
@@ -165,7 +145,7 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 
 - **Jo ezkerrera bidegurutzean.** — Wëlbatil ci càmmoñ ci karfur bi.
 - **Segi aurrera semaforora arte.** — Kontine ci jub ba feeru bi.
-- **Zeharkatu zebrabidea.** — Jàll yoonu jàll bi.
+- **Zeharkatu zebra-bidea.** — Jàll yoonu jàll bi.
 - **Igo eskailerak eta sartu eraikinean.** — Yéeg eskale yi te dugg ci tabax bi.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Wàcc pànt bi, te gannaaw wëlbatil ci ndeyjoor.
 - **Egin atzera; gehiegi joan zara.** — Dellu ginnaaw; wees nga.
@@ -180,4 +160,4 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Waaw, jege na lool. Juróomi minit ci tànk.
 
-> **Ndimbal:** yoon yu bare topp nañu benn melokaan: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*, *zebrabidea*). Bu dencoo melokaan bi, mën nga boole ndigal yu gudd.
+> **Ndimbal:** yoon yu bare topp nañu benn melokaan: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*, *zebra-bidea*). Bu dencoo melokaan bi, mën nga boole ndigal yu gudd.

@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: القهوة
-  - eu: kafe hutsa
-    es: قهوة سادة
-  - eu: kafesnea
-    es: قهوة بالحليب
-  - eu: kafe ebakia
-    es: قهوة كورتادو (مخففة)
-  - eu: kafe deskafeinatua
-    es: قهوة منزوعة الكافيين
-  - eu: infusioa
-    es: منقوع عشبي
-  - eu: tea
-    es: شاي
-  - eu: ura
-    es: ماء
-  - eu: esnea
-    es: حليب
-  - eu: zumoa
-    es: عصير
-  - eu: ardo gorria
-    es: نبيذ أحمر
-  - eu: ardo zuria
-    es: نبيذ أبيض
-  - eu: garagardoa
-    es: بيرة
-  - eu: zuritoa
-    es: بيرة صغيرة (كأس)
-  - eu: sagardoa
-    es: سيدر (نبيذ التفاح)
-  - eu: ogia
-    es: خبز
-  - eu: gazta
-    es: جبن
-  - eu: urdaiazpikoa
-    es: لحم خنزير مقدد (خامون)
-  - eu: tortilla
-    es: تورتيا (عجة)
+    - { eu: "kafea", es: "القهوة" }
+    - { eu: "kafe hutsa", es: "قهوة سادة" }
+    - { eu: "kafesnea", es: "قهوة بالحليب" }
+    - { eu: "kafe ebakia", es: "قهوة كورتادو (مخففة)" }
+    - { eu: "kafe deskafeinatua", es: "قهوة منزوعة الكافيين" }
+    - { eu: "infusioa", es: "منقوع عشبي" }
+    - { eu: "tea", es: "شاي" }
+    - { eu: "ura", es: "ماء" }
+    - { eu: "esnea", es: "حليب" }
+    - { eu: "zukua", es: "عصير" }
+    - { eu: "ardo beltza", es: "نبيذ أحمر" }
+    - { eu: "ardo zuria", es: "نبيذ أبيض" }
+    - { eu: "garagardoa", es: "بيرة" }
+    - { eu: "zuritoa", es: "بيرة صغيرة (نصف كأس)" }
+    - { eu: "sagardoa", es: "سيدر (نبيذ التفاح)" }
+    - { eu: "ogia", es: "خبز" }
+    - { eu: "gazta", es: "جبن" }
+    - { eu: "urdaiazpikoa", es: "لحم خنزير مقدد (خامون)" }
+    - { eu: "tortilla", es: "تورتيا (عجة)" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: قهوة
-  - eu: kafesnea
-    es: قهوة بالحليب
-  - eu: ura
-    es: ماء
-  - eu: ardo gorria
-    es: نبيذ أحمر
-  - eu: garagardoa
-    es: بيرة
-  - eu: sagardoa
-    es: عصير التفاح المخمّر (سيدرا)
-  - eu: zumoa
-    es: عصير
-  - eu: tea
-    es: شاي
+    - { eu: "kafea", es: "قهوة" }
+    - { eu: "kafesnea", es: "قهوة بالحليب" }
+    - { eu: "ura", es: "ماء" }
+    - { eu: "ardo beltza", es: "نبيذ أحمر" }
+    - { eu: "garagardoa", es: "بيرة" }
+    - { eu: "sagardoa", es: "عصير التفاح المخمّر (سيدرا)" }
+    - { eu: "zukua", es: "عصير" }
+    - { eu: "tea", es: "شاي" }
 ---
 
 جزء كبير من الحياة الاجتماعية في بلاد الباسك (Euskal Herria) يدور في الحانة (**taberna**). معرفة المشروبات والمأكولات الأساسية باللغة الباسكية سيفتح لك أبوابًا فورية: مجموعة من الأصدقاء، زيارة لقرية جديدة، جولة *poteo*. لنبدأ بالمفردات.
@@ -129,13 +102,13 @@ exercises:
 | بالباسكية | العربية |
 |---|---|
 | *ura* | الماء |
-| *zumoa* | عصير |
+| *zukua* | عصير |
 | *esnea* | الحليب |
 | *ardoa* | نبيذ |
-| *ardo gorria* | نبيذ أحمر |
+| *ardo beltza* | نبيذ أحمر |
 | *ardo zuria* | نبيذ أبيض |
 | *garagardoa* | بيرة |
-| *zuritoa* | كأس بيرة صغير (نموذجي) |
+| *zuritoa* | زوريتو (نصف كأس: البيرة الصغيرة النموذجية) |
 | *sagardoa* | سيدر (نبيذ التفاح) |
 | *txakolina* | تشاكولي (نبيذ باسكي أبيض) |
 | *patxarana* | باتشاران (ليكور) |

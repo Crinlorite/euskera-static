@@ -176,13 +176,13 @@ Do doprecyzowania porównań:
 | Nieco / trochę | *zerbait / zertxobait* | *Zertxobait txikiagoa* (nieco mniejszy) |
 | Całkiem / sporo | *dezente* | *Dezente hobea* (całkiem lepszy) |
 | Dużo / o wiele | *askoz* | *Askoz hobea* (o wiele lepszy) |
-| O wiele / znacznie | *askoz hobea / askoz garestiagoa* | |
+| O wiele / znacznie | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Ten dom jest o wiele większy niż twój.
 >
 > *Pixka bat goizago etorriko naiz.* — Przyjdę trochę wcześniej.
 
-## *Hain... ezen* / *hainbeste...* (rejestr wysoki)
+## *Hain... ezen* (rejestr wysoki) / *hainbeste...*
 
 Poza ścisłym poziomem A2, warto rozpoznać:
 

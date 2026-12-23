@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: zu Fuß
-  - eu: kotxez / autoz
-    es: mit dem Auto
-  - eu: autobusez
-    es: mit dem Bus
-  - eu: trenez
-    es: mit dem Zug
-  - eu: bizikletaz
-    es: mit dem Fahrrad
-  - eu: hegazkinez
-    es: mit dem Flugzeug
-  - eu: itsasontziz
-    es: mit dem Schiff
+    - { eu: "oinez", es: "zu Fuß" }
+    - { eu: "autoz", es: "mit dem Auto" }
+    - { eu: "autobusez", es: "mit dem Bus" }
+    - { eu: "trenez", es: "mit dem Zug" }
+    - { eu: "bizikletaz", es: "mit dem Fahrrad" }
+    - { eu: "hegazkinez", es: "mit dem Flugzeug" }
+    - { eu: "itsasontziz", es: "mit dem Schiff" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Wie sagt man „Ich fahre mit dem Bus“?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: zu Fuß
-  - eu: autoz / kotxez
-    es: mit dem Auto
-  - eu: autobusez
-    es: mit dem Bus
-  - eu: trenez
-    es: mit dem Zug
-  - eu: bizikletaz
-    es: mit dem Fahrrad
-  - eu: motorrez
-    es: mit dem Motorrad
-  - eu: hegazkinez
-    es: mit dem Flugzeug
-  - eu: itsasontziz
-    es: mit dem Schiff
-  - eu: taxiz
-    es: mit dem Taxi
-  - eu: metroz
-    es: mit der U-Bahn
-  - eu: Nola zoaz?
-    es: Wie fährst du?
-  - eu: Zerez zoaz?
-    es: Womit fährst du?
-  - eu: garraiobide
-    es: Verkehrsmittel
-  - eu: ibilbide
-    es: Strecke / Route
+    - { eu: "oinez", es: "zu Fuß" }
+    - { eu: "autoz", es: "mit dem Auto" }
+    - { eu: "autobusez", es: "mit dem Bus" }
+    - { eu: "trenez", es: "mit dem Zug" }
+    - { eu: "bizikletaz", es: "mit dem Fahrrad" }
+    - { eu: "motorrez", es: "mit dem Motorrad" }
+    - { eu: "hegazkinez", es: "mit dem Flugzeug" }
+    - { eu: "itsasontziz", es: "mit dem Schiff" }
+    - { eu: "taxiz", es: "mit dem Taxi" }
+    - { eu: "metroz", es: "mit der U-Bahn" }
+    - { eu: "Nola zoaz?", es: "Wie fährst du?" }
+    - { eu: "Zerez zoaz?", es: "Womit fährst du?" }
+    - { eu: "garraiobide", es: "Verkehrsmittel" }
+    - { eu: "ibilbide", es: "Strecke / Route" }
 ---
 
 Zum Abschluss der Einheit fehlt uns noch ein Puzzleteil: **wie du dich fortbewegst**. Im Deutschen sagen wir „mit + Verkehrsmittel“ („mit dem Auto“, „mit dem Bus“). Im Baskischen verwendet man das Suffix **`-z`** (der *Instrumental*-Fall), das an das Verkehrsmittel angehängt wird und, überraschenderweise, auch an das Wort für „Fuß“.
@@ -120,7 +99,7 @@ Beide Formen (*Nola* und *Zerez*) sind gültig und gebräuchlich. *Nola* ist all
 | Mittel | Form mit -z | Deutsch |
 |---|---|---|
 | oin (Fuß) | **oinez** | zu Fuß |
-| kotxe / auto | **kotxez** / **autoz** | mit dem Auto |
+| auto | **autoz** | mit dem Auto |
 | autobus | **autobusez** | mit dem Bus |
 | tren | **trenez** | mit dem Zug |
 | metro | **metroz** | mit der U-Bahn |
@@ -132,7 +111,7 @@ Beide Formen (*Nola* und *Zerez*) sind gültig und gebräuchlich. *Nola* ist all
 | furgoneta | **furgonetaz** | mit dem Lieferwagen |
 | zaldi (Pferd) | **zaldiz** | zu Pferd |
 
-> Das Suffix ist **`-z`** nach einem Vokal und **`-ez`** nach einem Konsonanten (*autobus → autobusez*). In der Praxis enden fast alle Bezeichnungen für Verkehrsmittel auf einen Vokal, daher lautet die Grundformel: **Verkehrsmittel + z**.
+> Das Suffix ist **`-z`** nach einem Vokal und **`-ez`** nach einem Konsonanten (*autobus → autobusez*). In der Praxis enden fast alle Bezeichnungen für Verkehrsmittel auf einen Vokal, daher lautet die Grundformel: **Verkehrsmittel + z**. Auf der Straße hörst du auch *kotxez*; Euskaltzaindia empfiehlt *auto* (*autoz*).
 
 ## Vollständige Beispiele
 

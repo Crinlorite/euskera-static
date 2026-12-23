@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> 在辅音后，后缀会根据拼写规则进行调整 (*Madril* → *Madrilgoa*)。熟能生巧。
+> 在 **-n** 或 **-l** 之后，后缀里的 *k* 变为 *g*：*Madril* → *Madrilgoa*，*Irun* → *Irungoa*。在其余辅音之后仍是 *-ko*：*Eibar* → *Eibarkoa*，*Gasteiz* → *Gasteizkoa*。熟能生巧。
 
 ## 住所: Non bizi zara? → ...n bizi naiz
 

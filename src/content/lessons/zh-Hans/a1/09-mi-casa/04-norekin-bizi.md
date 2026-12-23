@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: 独自
-  - eu: lagunarekin
-    es: 和一个朋友
-  - eu: gurasoekin
-    es: 和父母
-  - eu: bikotekidearekin
-    es: 和伴侣
-  - eu: anaiarekin
-    es: 和一个兄弟
-  - eu: pisukideekin
-    es: 和室友们
+    - { eu: "bakarrik", es: "独自" }
+    - { eu: "lagunarekin", es: "和那位朋友" }
+    - { eu: "gurasoekin", es: "和父母" }
+    - { eu: "bikotekidearekin", es: "和伴侣" }
+    - { eu: "anaiarekin", es: "和那位兄弟" }
+    - { eu: "pisukideekin", es: "和室友们" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: 后缀 -rekin (共格) 的意思是……
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: 你和谁一起住？
-  - eu: bakarrik bizi naiz
-    es: 我一个人住
-  - eu: gurasoekin bizi naiz
-    es: 我和父母一起住
-  - eu: lagunarekin bizi naiz
-    es: 我和一个朋友一起住
-  - eu: lagunekin bizi naiz
-    es: 我和朋友们一起住
-  - eu: bikotekidearekin
-    es: 和我的伴侣一起
-  - eu: senarrarekin
-    es: 和我的丈夫一起
-  - eu: emaztearekin
-    es: 和我的妻子一起
-  - eu: anaiarekin / arrebarekin
-    es: 和我的兄弟/姐妹一起
-  - eu: pisukidea
-    es: 室友
-  - eu: txakurrarekin
-    es: 和狗一起
-  - eu: katuarekin
-    es: 和猫一起
-  - eu: alokairuan bizi naiz
-    es: 我租房住
-  - eu: nire pisua da
-    es: 这是我的公寓（自有房产）
+    - { eu: "Norekin bizi zara?", es: "你和谁一起住？" }
+    - { eu: "bakarrik bizi naiz", es: "我一个人住" }
+    - { eu: "gurasoekin bizi naiz", es: "我和父母一起住" }
+    - { eu: "lagunarekin bizi naiz", es: "我和我的朋友一起住" }
+    - { eu: "lagunekin bizi naiz", es: "我和朋友们一起住" }
+    - { eu: "bikotekidearekin", es: "和我的伴侣一起" }
+    - { eu: "senarrarekin", es: "和我的丈夫一起" }
+    - { eu: "emaztearekin", es: "和我的妻子一起" }
+    - { eu: "anaiarekin / arrebarekin", es: "和我的兄弟/姐妹一起" }
+    - { eu: "pisukidea", es: "室友" }
+    - { eu: "txakurrarekin", es: "和狗一起" }
+    - { eu: "katuarekin", es: "和猫一起" }
+    - { eu: "alokairuan bizi naiz", es: "我租房住" }
+    - { eu: "nire pisua da", es: "这是我的公寓（自有房产）" }
 ---
 
 认识一个人的基本问题之一是 **Norekin bizi zara?** — “你和谁一起住？”。回答时使用后缀 **`-(r)ekin`**，称为**共格**，相当于巴斯克语中表示陪伴的“和……一起”。
@@ -99,7 +79,7 @@ exercises:
 | txakurra (狗) | **txakurrarekin** | 和狗一起 |
 | bikotekidea (伴侣) | **bikotekidearekin** | 和伴侣一起 |
 
-> 对于专有名词和 *bat*，直接添加 **-(e)kin**，不带冠词：*Miren + ekin → Mirenekin* (和 Miren 一起), *lagun batekin* (和一个朋友一起)。
+> 对于专有名词和 *bat*，直接添加 **-(r)ekin**，不带冠词（辅音后 *-ekin*，元音后 *-rekin*）：*Miren + ekin → Mirenekin*（和 Miren 一起），*Ane + rekin → Anerekin*（和 Ane 一起），*lagun batekin*（和一个朋友一起）。
 
 ## 复数
 
@@ -137,7 +117,7 @@ exercises:
 
 ## 对话示例
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

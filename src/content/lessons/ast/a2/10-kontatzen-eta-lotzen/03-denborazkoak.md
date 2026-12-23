@@ -48,10 +48,9 @@ exercises:
   explanation: 'Presente + -nean: egiten du → egiten du**enean** (cuando llueve). La -n d''ayeri + -ean de güei: les pieces encaxen.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: Dempués de cenar, salimos a pasiar = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participiu + *ondoren* = dempués de…: afaldu ondoren. (Tamién val *afaldu eta gero*.)'
+  prompt: "Dempués de cenar, salimos a pasiar = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participiu + *ondoren* = dempués de…: afaldu ondoren. (Tamién val *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Móntase sobre la **-n** qu'aprendisti ayeri nes *zehar-galderak* (¿ves cómo e
 
 ## El bonus: BITARTEAN (mientres)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Mientres el neñu duerme, los güelos tomen café.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mientres el neñu duerme, los güelos tomen café.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mientres te prepares, yo voi sacando'l coche.
 

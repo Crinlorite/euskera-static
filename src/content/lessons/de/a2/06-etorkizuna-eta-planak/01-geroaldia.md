@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = ich werde gehen. Das Futur wird mit dem Partizip + *-go* (joan → joango) und dem Hilfsverb im Präsens gebildet.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Was ist das korrekte Futur von "egin" (machen)?
+  prompt: "Was ist das korrekte Futur von \"egin\" (machen)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Partizipien, die auf *-n* enden, erhalten *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* existiert im navarrisch-laburdinischen Dialekt, aber im Standard, den wir lernen, wird *egingo* verwendet.)'
+  explanation: "Partizipien, die auf *-n* enden, erhalten *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, die Form aus Navarra und Iparralde, ist auch im Batua korrekt; in diesem Kurs üben wir *egingo*, die weiter verbreitete.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Vervollständige: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Bisher konntest du über die Gegenwart und die Vergangenheit sprechen. Diese Lek
 | **-n** | **-go** (das n bleibt erhalten) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | Vokal oder Konsonant (alle anderen) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Dialekthinweis:** In Navarra und Iparralde wirst du *eginen, joanen* hören (-en statt -go). Das ist in diesen Dialekten korrekt; im Standard-Baskisch dieses Kurses verwenden wir **-go**.
+> **Dialekthinweis:** In Navarra und Iparralde wirst du *eginen, joanen* hören (-en statt -go). Das ist auch korrektes Batua (Norm 85 der Euskaltzaindia); in diesem Kurs verwenden wir **-go**, die weiter verbreitete Form.
 
 ## Die großen Drei: izan, ukan, egon
 

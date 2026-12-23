@@ -130,7 +130,7 @@ A pincér általában megkérdezi:
 A saláták, levesek és hüvelyesek megszokottak:
 
 - *entsalada mistoa* — vegyes saláta
-- *errusiar entsalada* — orosz hússaláta
+- *entsalada errusiarra* — orosz hússaláta
 - *zopa* — leves
 - *porrusalda* — póréhagymás-krumplis leves
 - *babarrunak* — bab
@@ -160,7 +160,8 @@ Klasszikus desszertek a baszk jatetxe-kben:
 
 ## Edariak (italok)
 
-- *ardo gorria / beltza* — vörösbor
+- *ardo beltza* — vörösbor
+- *ardo gorria* — rosé vagy klaret
 - *ardo zuria* — fehérbor
 - *garagardoa* — sör
 - *sagardoa* — almabor

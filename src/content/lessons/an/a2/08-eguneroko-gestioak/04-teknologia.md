@@ -151,7 +151,7 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 >
 > *— Baietz uste dut… A, ez. **Pasahitza eskatzen dit**.*
 >
-> *— Router-aren azpian dago idatzita. Bai, **denok egiten dugu** hori.* 😄
+> *— Routerraren azpian dago idatzita. Bai, **denok egiten dugu** hori.* 😄
 >
 > *— Eginda! Orain bai. **Eskerrik asko**, teknikari!*
 >

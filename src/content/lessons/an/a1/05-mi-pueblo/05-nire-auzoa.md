@@ -114,7 +114,7 @@ Una descripción tipica de barrio u lugar sigue ista orden:
 1. **Cómo ye** o puesto (mida, caracter): *Nire auzoa txikia eta polita da.*
 2. **Qué bi ha** y qué no bi ha: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **An ye** cada cosa important: *Liburutegia plazaren ondoan dago.*
-4. **An vives tu** y con qui: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **An vives tu** y a o costau de qui: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabulario de descripción
 
@@ -147,7 +147,7 @@ Traducción libre:
 
 | Pregunta | Tipo de respuesta |
 |---|---|
-| ***Non bizi zara?*** | Puesto + locativo: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Puesto + locativo: *X-(e)n bizi naiz* (nombres de puesto: *Bilbon*) u *X-(e)an bizi naiz* (nombres comuns: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adchectivos: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existencia: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Sí/no: *Bai, badago / Ez, ez dago tabernarik.* |

@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" quiere dicir…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" quiere dicir…"
   options:
-  - He mercau un regalo d'un amigo
-  - He mercau un regalo pa un amigo
-  - He mercau un regalo con un amigo
-  - He mercau un regalo por un amigo
+    - "He mercau un regalo de l'amigo"
+    - "He mercau un regalo ta l'amigo"
+    - "He mercau un regalo con l'amigo"
+    - "He mercau un regalo per l'amigo"
   answer: 1
-  explanation: 'O sufixo *-rentzat* ye o caso destinativo: "pa X". *Lagunarentzat* = pa l''amigo.'
+  explanation: "O sufixo *-rentzat* ye o caso destinativo: \"pa X\". *Lagunarentzat* = pa l'amigo."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Qué quiere dicir "Bilboraino joan zen"?
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* indica dirección aproximada ("enta"). *Mendirantz* = enta o mont.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Por culpa de l'amigo = lagun___ .
-  answers:
-  - arengatik
-  explanation: Caso motivativo NORENGATIK = -engatik. *Lagunarengatik* = por (causa de) l'amigo.
+  prompt: "Por culpa de l'amigo = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Caso motivativo NORENGATIK. En singular vale con u sin *-ren-*: *lagunarengatik* = *lagunagatik* = por (causa de) l'amigo. En plural, *-engatik*: *lagunengatik* = por os amigos."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: pa (destinatario, NORENTZAT)
-  - eu: -(r)aino
-    es: dica (NORAINO)
-  - eu: -(r)antz
-    es: enta (NORANTZ)
-  - eu: -engatik
-    es: por causa de (NORENGATIK)
-  - eu: -(e)ko
-    es: de (puesto/tiempo, NONGO/NOIZKO)
-  - eu: niretzat
-    es: pa yo
-  - eu: guretzat
-    es: pa nusatros
-  - eu: mendira arte = mendiraino
-    es: dica o mont
-  - eu: etxerantz
-    es: enta casa
-  - eu: zergatik
-    es: por qué? (motivo)
-  - eu: Bilboko
-    es: de Bilbau (atributivo)
-  - eu: gaurko
-    es: de hue
-  - eu: atzoko
-    es: d'ahier
+    - { eu: "-(r)entzat", es: "pa (destinatario, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "dica (NORAINO)" }
+    - { eu: "-(r)antz", es: "enta (NORANTZ)" }
+    - { eu: "-engatik", es: "por causa de (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "de (puesto/tiempo, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "pa yo" }
+    - { eu: "guretzat", es: "pa nusatros" }
+    - { eu: "mendiraino", es: "dica o mont" }
+    - { eu: "etxerantz", es: "enta casa" }
+    - { eu: "zergatik", es: "por qué? (motivo)" }
+    - { eu: "Bilboko", es: "de Bilbau (atributivo)" }
+    - { eu: "gaurko", es: "de hue" }
+    - { eu: "atzoko", es: "d'ahier" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a 
 
 | Substantivo | Forma | Aragonés |
 |---|---|---|
-| niretzat | *niretzat* | pa yo |
-| zuretzat | *zuretzat* | pa tu |
-| beretzat / harentzat | *beretzat* | pa él/ella |
-| guretzat | *guretzat* | pa nusatros |
-| zuentzat | *zuentzat* | pa vusatros |
-| haientzat | *haientzat* | pa éls/ellas |
+| ni | *niretzat* | pa yo |
+| zu | *zuretzat* | pa tu |
+| bera / hura | *beretzat* / *harentzat* | pa él/ella |
+| gu | *guretzat* | pa nusatros |
+| zuek | *zuentzat* | pa vusatros |
+| haiek | *haientzat* | pa éls/ellas |
 | Lander | *Landerrentzat* | pa Lander |
 | a mai | *amarentzat* | pa la mai |
 | os amigos | *lagunentzat* | pa os amigos |
@@ -142,7 +128,7 @@ Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a 
 | Enta o mont | *mendi**rantz*** |
 | Enta casa | *etxe**rantz*** |
 | Enta o sud | *hego**rantz*** |
-| Enta tu | *zu**rantz*** |
+| Enta tu | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Me dirichí enta casa.
 >
@@ -156,9 +142,9 @@ Pa preguntar o motivo: **zergatik?** (por qué?). Pa responder con un substantiv
 
 | Substantivo | Forma | Aragonés |
 |---|---|---|
-| nigatik | *nigatik* | por yo (causa) |
-| zugatik | *zugatik* | por tu |
-| beragatik / harengatik | *beragatik* | por ell/ella |
+| ni | *nigatik* | por yo (causa) |
+| zu | *zugatik* | por tu |
+| bera / hura | *beragatik* / *harengatik* | por ell/ella |
 | Lander | *Landerrengatik* | por Lander |
 | a mai | *amarengatik* | por la mai |
 | l'amor | *maitasunarengatik* | por l'amor |
@@ -170,7 +156,7 @@ Pa preguntar o motivo: **zergatik?** (por qué?). Pa responder con un substantiv
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Por qué lo ficiés? — Por tu.
 
-> **Nota:** distingue *-engatik* (causa: "por culpa de") de *-rentzat* (destinatario: "pa"). En aragonés tamién las distinguimos («per» / «ta»), como en basco.
+> **Nota:** distingue *-engatik* (causa: "per", "por culpa de") de *-rentzat* (destinatario: "ta"). Coincide con l'aragonés: *zuregatik egin dut* = lo he feito **per** tu; *zuretzat egin dut* = lo he feito **ta** tu.
 
 ## NONGO / NOIZKO — de qué puesto / momento
 
@@ -184,7 +170,7 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 | L'examen **de** maitín | *Bihar**ko** azterketa* |
 | A fiesta **de** chulio | *Uztaileko jaia* |
 
-> Ye o caso **NONGO/NOIZKO** (-ko / -tako tras consonante): "d'an" / "de cuan" en sentiu atributivo.
+> Ye o caso **NONGO/NOIZKO** (-ko dezaga de vocal: *Bilboko, etxeko*; -eko dezaga de consonant: *uztaileko*; con adverbios, -ko u -go: *gaurko, oraingo*): "d'an" / "de cuan" en sentiu atributivo.
 
 | Forma | Pa qué |
 |---|---|
@@ -206,7 +192,7 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 | NORANTZ | -rantz | enta an? | *etxerantz* |
 | NORENGATIK | -engatik | por causa de qui/qué? | *euriagatik* |
 | NONGO | -ko | d'an (atributo)? | *Donostiako* |
-| NOIZKO | -ko / -tako | de cuan? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | de cuan? | *gaurko, atzoko, oraingo* |
 
 ## Mini-texto integrador
 
@@ -231,9 +217,9 @@ Agora ya maneyas toz os casos basicos:
 | NORAINO | dica an? | -raino | *etxeraino* |
 | NORANTZ | enta an? | -rantz | *etxerantz* |
 | NORENGATIK | por qui? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumental | -z | *etxez* |
+| ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitivo (negación) | -rik | *etxerik (ez dago)* |
 
-> **Reto A2:** escribe una frase con cada caso fendo servir o substantivo *Garazi*. Veyerás cómo funciona toda a maquinaria d'o basco en una sola persona.
+> **Reto A2:** escribe una frase con cada caso fendo servir o substantivo *herri* (lugar). Veyerás cómo funciona toda a maquinaria d'o basco en una sola parola.
 
 > **Nota pedagochica:** istas declinacions son a "puerta ta B1": si las dominas, ya puez construir frases ricas en información (destín, motivo, atributo, dirección). En B1 s'afondan os usos abstractos y se'n adhiben bellas mas (instrumental con valor causal, partitivo extendiu).

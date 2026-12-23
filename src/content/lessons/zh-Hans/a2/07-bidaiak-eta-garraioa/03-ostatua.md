@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = 前台（来自 *hartu*，接收）。其他选项：游泳池、厨房和电梯。'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: 我预订了两晚 = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = 预订。*Bi gauetarako* = 两晚（目的格 -rako）。'
+  prompt: "我预订了两晚 = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = 预订。*Bi gautarako* = 两晚（目的格：与 *bi* 连用时，*gau* 用不定形式，*gau-tarako*）。"
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: 几点必须退房？ = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ exercises:
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — 你好，我想预订下个周末的房间。
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — 请给我一间双人房，住两晚。
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — 请给我一间双人房，住两晚。
 >
-> ***Gosaria barne** dago?* — 包含早餐吗？
+> ***Gosaria barne** da?* — 包含早餐吗？
 >
 > ***Zenbat da gaua**?* — 一晚多少钱？
 
@@ -116,7 +115,7 @@ exercises:
 
 ## 在前台
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

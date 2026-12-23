@@ -49,10 +49,9 @@ exercises:
   explanation: 'A previsión fa servir *egin* en futuro: euria/elurra **egingo du**. Para cuenta: l''orache "fa" plebia en basco.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Fa muita fredor = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Os fenomenos con *egin* en present habitual: hotz/bero handia **egiten du** (fa muita fredor/calor).'
+  prompt: "Fa muita fredor = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Os fenomenos con *egin* en present habitual: hotz/bero handia **egiten du** (fa muita fredor/calor). Ta \"agora mesmo\" tamién vale *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Atras piezas con o suyo propio verbo:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

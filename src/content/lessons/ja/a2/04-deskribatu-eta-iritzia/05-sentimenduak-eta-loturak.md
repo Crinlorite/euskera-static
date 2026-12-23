@@ -127,7 +127,7 @@ exercises:
 
 > *Beldur naiz autoz joateko.* — 車で行くのが怖いです。
 
-## *NOR-NORI* を使う感情：*lotsa ematen dit*
+## *eman*（NOR-NORI-NORK）を使う感情：*lotsa ematen dit*
 
 バスク語らしい表現方法：感情が「あなたに与える」という形です。
 
@@ -239,7 +239,7 @@ exercises:
 
 A2レベルで意見を求められたら、このテンプレートに従ってください。
 
-> **1. Nire ustez** + テーマ + **-(e)la**.
+> **1. Nire ustez**、+ 意見（普通の文）。または：**Uste dut** + 意見 + **-(e)la**。
 >
 > **2. Alde batetik**, + 理由1 + **-lako**.
 >

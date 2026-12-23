@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + verb în *-tzea*: (asko) gustatzen zait sukalda**tzea**. Ultima confundă NOR-NORI (zait, nu naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Îmi place să fac fotografii = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (acțiunea de a face). Cu gustatzen zait, verbul este nominalizat în -tzea.
+  prompt: "Îmi place să fac fotografii = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (acțiunea de a face). Cu gustatzen zait, verbul este nominalizat în -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Hobby-ul meu preferat este călătoritul = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Tot NOR-NORI pe care îl știi deja (*zait, zaio, zaigu…*) continuă să fie l
 | Pictat / desenat | *margotzea / marraztea* |
 | Călătorit | *bidaiatzea* |
 | Îngrijit grădina de legume | *baratzea zaintzea* |
-| Jocurile video | *bideo-jokoak* |
+| Jocurile video | *bideojokoak* |
 | Cusut / tricotat | *jostea / puntua egitea* |
 
 ## A întreba și a te lăuda

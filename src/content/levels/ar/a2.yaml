@@ -14,7 +14,7 @@ curriculum:
 - id: a2-environment
   title: البيئة (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
 - id: a2-civic-life
-  title: الحياة الاجتماعية والمدنية (auzoa, herria, partehartzea, boluntariotza, jaiak)
+  title: الحياة الاجتماعية والمدنية (auzoa, herria, parte-hartzea, boluntariotza, jaiak)
 - id: a2-agintera-intro
   title: 'صيغة الأمر (agintera): الأشكال الأساسية المثبتة (zatoz, hartu, joan zaitez)'
 - id: a2-agintera-uses
@@ -34,7 +34,7 @@ curriculum:
 - id: a2-past-imperfect
   title: 'الماضي الناقص: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
-  title: 'المقارنة بين burutua/ez burutua: أحداث محددة مقابل العادات والأوصاف في الماضي'
+  title: 'المقارنة بين burutua/ez-burutua: أحداث محددة مقابل العادات والأوصاف في الماضي'
 - id: a2-past-progressive
   title: 'الماضي المستمر (puntukaria): -tzen ari nintzen / nenbilen'
 - id: a2-nor-nori-nork
@@ -144,6 +144,6 @@ curriculum:
 - id: a2-jobs-extended
   title: المهن (موسع) (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
 - id: a2-festivals
-  title: الأعياد والتقاليد (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+  title: الأعياد والتقاليد (San Joan sua, Olentzero, Korrika, jai herrikoiak)
 - id: a2-routines-compare
   title: مقارنة الروتين والعادات (lehen... orain..., bertan... bestea... )

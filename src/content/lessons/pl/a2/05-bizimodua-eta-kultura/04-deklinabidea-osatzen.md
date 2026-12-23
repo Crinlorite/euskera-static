@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* wskazuje przybliżony kierunek („w kierunku”). *Mendirantz* = w kierunku góry.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Z powodu przyjaciela = lagun___ .
-  answers:
-  - arengatik
-  explanation: Przypadek motywacyjny NORENGATIK = -engatik. *Lagunarengatik* = z powodu przyjaciela.
+  prompt: "Z powodu przyjaciela = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Przypadek motywacyjny NORENGATIK. W liczbie pojedynczej można z *-ren-* albo bez: *lagunarengatik* = *lagunagatik* = z powodu przyjaciela. W liczbie mnogiej *-engatik*: *lagunengatik* = z powodu przyjaciół."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: dla (odbiorca, NORENTZAT)
-  - eu: -(r)aino
-    es: aż do (NORAINO)
-  - eu: -(r)antz
-    es: w kierunku (NORANTZ)
-  - eu: -engatik
-    es: z powodu (NORENGATIK)
-  - eu: -(e)ko
-    es: z (miejsce/czas, NONGO/NOIZKO)
-  - eu: niretzat
-    es: dla mnie
-  - eu: guretzat
-    es: dla nas
-  - eu: mendira arte = mendiraino
-    es: aż do góry
-  - eu: etxerantz
-    es: w kierunku domu
-  - eu: zergatik
-    es: dlaczego? (powód)
-  - eu: Bilboko
-    es: z Bilbao (przydawkowy)
-  - eu: gaurko
-    es: dzisiejszy
-  - eu: atzoko
-    es: wczorajszy
+    - { eu: "-(r)entzat", es: "dla (odbiorca, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "aż do (NORAINO)" }
+    - { eu: "-(r)antz", es: "w kierunku (NORANTZ)" }
+    - { eu: "-engatik", es: "z powodu (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "z (miejsce/czas, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "dla mnie" }
+    - { eu: "guretzat", es: "dla nas" }
+    - { eu: "mendiraino", es: "aż do góry" }
+    - { eu: "etxerantz", es: "w kierunku domu" }
+    - { eu: "zergatik", es: "dlaczego? (powód)" }
+    - { eu: "Bilboko", es: "z Bilbao (przydawkowy)" }
+    - { eu: "gaurko", es: "dzisiejszy" }
+    - { eu: "atzoko", es: "wczorajszy" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Ta lekcja integracyjna powtarza **cztery nowe deklinacje**, które poziom A2 dod
 
 | Rzeczownik | Forma | Polski |
 |---|---|---|
-| niretzat | *niretzat* | dla mnie |
-| zuretzat | *zuretzat* | dla ciebie |
-| beretzat / harentzat | *beretzat* | dla niego/niej |
-| guretzat | *guretzat* | dla nas |
-| zuentzat | *zuentzat* | dla was |
-| haientzat | *haientzat* | dla nich |
+| ni | *niretzat* | dla mnie |
+| zu | *zuretzat* | dla ciebie |
+| bera / hura | *beretzat* / *harentzat* | dla niego/niej |
+| gu | *guretzat* | dla nas |
+| zuek | *zuentzat* | dla was |
+| haiek | *haientzat* | dla nich |
 | Lander | *Landerrentzat* | dla Landera |
 | matka | *amarentzat* | dla matki |
 | przyjaciele | *lagunentzat* | dla przyjaciół |
@@ -142,7 +128,7 @@ Ta lekcja integracyjna powtarza **cztery nowe deklinacje**, które poziom A2 dod
 | W kierunku góry | *mendi**rantz*** |
 | W kierunku domu | *etxe**rantz*** |
 | W kierunku południa | *hego**rantz*** |
-| W twoim kierunku | *zu**rantz*** |
+| W twoim kierunku | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Skierowałem się w kierunku domu.
 >
@@ -156,9 +142,9 @@ Aby zapytać o powód: **zergatik?** (dlaczego?). Aby odpowiedzieć za pomocą r
 
 | Rzeczownik | Forma | Polski |
 |---|---|---|
-| nigatik | *nigatik* | przeze mnie (powód) |
-| zugatik | *zugatik* | przez ciebie |
-| beragatik / harengatik | *beragatik* | przez niego/nią |
+| ni | *nigatik* | przeze mnie (powód) |
+| zu | *zugatik* | przez ciebie |
+| bera / hura | *beragatik* / *harengatik* | przez niego/nią |
 | Lander | *Landerrengatik* | przez Landera |
 | matka | *amarengatik* | przez matkę |
 | miłość | *maitasunarengatik* | z powodu miłości |
@@ -170,7 +156,7 @@ Aby zapytać o powód: **zergatik?** (dlaczego?). Aby odpowiedzieć za pomocą r
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Dlaczego to zrobiłeś? — Przez ciebie.
 
-> **Uwaga:** rozróżniaj *-engatik* (przyczyna: „z powodu”) od *-rentzat* (odbiorca: „dla”). Po polsku też to rozróżniamy („z powodu” / „dla”), tak jak w baskijskim.
+> **Uwaga:** rozróżniaj *-engatik* (przyczyna: „z powodu”) od *-rentzat* (odbiorca: „dla”). Po polsku też to rozróżniamy: *zuregatik egin dut* = zrobiłem to **z twojego powodu**; *zuretzat egin dut* = zrobiłem to **dla** ciebie.
 
 ## NONGO / NOIZKO — z jakiego miejsca / momentu
 
@@ -184,7 +170,7 @@ Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekszta�
 | **Jutrzejszy** egzamin | *Bihar**ko** azterketa* |
 | **Lipcowe** święto | *Uztaileko jaia* |
 
-> To jest przypadek **NONGO/NOIZKO** (-ko / -tako po spółgłosce): „skąd” / „z kiedy” w znaczeniu przydawkowym.
+> To jest przypadek **NONGO/NOIZKO** (-ko po samogłosce: *Bilboko, etxeko*; -eko po spółgłosce: *uztaileko*; przy przysłówkach -ko albo -go: *gaurko, oraingo*): "skąd" / "z kiedy" w znaczeniu przydawkowym.
 
 | Forma | Do czego |
 |---|---|
@@ -206,7 +192,7 @@ Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekszta�
 | NORANTZ | -rantz | w którym kierunku? | *etxerantz* |
 | NORENGATIK | -engatik | z czyjego/jakiego powodu? | *euriagatik* |
 | NONGO | -ko | skąd (przydawka)? | *Donostiako* |
-| NOIZKO | -ko / -tako | z kiedy? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | z kiedy? | *gaurko, atzoko, oraingo* |
 
 ## Mini-tekst integrujący
 
@@ -231,9 +217,9 @@ Teraz znasz już wszystkie podstawowe przypadki:
 | NORAINO | aż dokąd? | -raino | *etxeraino* |
 | NORANTZ | w którym kierunku? | -rantz | *etxerantz* |
 | NORENGATIK | z czyjego powodu? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumentalny | -z | *etxez* |
+| ZEREZ / ZERTAZ | instrumentalny | -z | *etxez* |
 | -RIK | partitivus (przeczenie) | -rik | *etxerik (ez dago)* |
 
-> **Wyzwanie A2:** napisz zdanie z każdym przypadkiem, używając rzeczownika *Garazi*. Zobaczysz, jak cała maszyneria języka baskijskiego działa w odniesieniu do jednej osoby.
+> **Wyzwanie A2:** napisz zdanie z każdym przypadkiem, używając rzeczownika *herri* (wieś). Zobaczysz, jak cała maszyneria języka baskijskiego działa na jednym słowie.
 
 > **Uwaga pedagogiczna:** te deklinacje są „bramą do B1”: jeśli je opanujesz, będziesz mógł budować zdania bogate w informacje (cel, powód, przydawka, kierunek). Na poziomie B1 pogłębia się abstrakcyjne zastosowania i dodaje kilka kolejnych (instrumentalis z wartością przyczynową, rozszerzony partitivus).

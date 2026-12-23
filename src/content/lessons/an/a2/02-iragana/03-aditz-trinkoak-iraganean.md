@@ -97,15 +97,15 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> O que tienen en común: empecipian por **n-** (yo) u **z-** (3ª persona, tu formal u vusatros) y rematan en **-en**. Ye o patrón cheneral d'o pasau sintetico.
+> O que tienen en común: empecipian por **n-** (yo) u **z-** (3ª persona, tu formal u vusatros) y rematan en **-n**, a marca de pasau: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuan a radiz remata en *-a* (*nindoan, neukan*). Ye o patrón cheneral d'o pasau sintetico.
 
-## *Joan* (ir) — pasau completo
+## *Joan* (ir)
 
 | Pronombre | Forma | Aragonés |
 |---|---|---|
-| ni | **nindoan** | diba / fui (en curso) |
-| zu | **zindoazen** | ibas / fues |
-| hura | **zihoan** | diba / fue |
+| ni | **nindoan** | diba |
+| zu | **zindoazen** | ibas |
+| hura | **zihoan** | diba |
 | gu | **gindoazen** | ibanos |
 | zuek | **zindoazten** | ibaz |
 | haiek | **zihoazen** | iban |
@@ -159,6 +159,6 @@ Atros verbos sinteticos NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) amaneixen
 
 ## Mini-texto
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Nota pedagochica:** no cal dominar todas as formas sinteticas en A2. Lo important ye **reconoixer-las** cuan amaneixen y fer servir a lo menos *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. A resta se irá fixando con a lectura.

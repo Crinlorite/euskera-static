@@ -39,10 +39,9 @@ exercises:
   explanation: 'Da das Objekt im Plural steht (sarrerak), steht das Hilfsverb im Plural: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander hatte ein rotes Auto = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* in der synthetischen Vergangenheit, 3. Person Singular = *zeukan*.'
+  prompt: "Lander hatte ein rotes Auto = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* in der synthetischen Vergangenheit, 3. Person Singular = *zeukan*. Auch *zuen* (von *ukan*) ist korrekt."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Diese Lektion erweitert die Vergangenheit auf die **NOR-NORK**-Verben (transitiv
 | zuek | **zenuten** | ihr es |
 | haiek | **zuten** | sie es |
 
-> Die Formen enden **immer auf -n**, und der erste Buchstabe ist die Personenmarkierung: **n-** (ich), **z-** (du/ihr/sie), **g-** (wir).
+> Die Formen enden **immer auf -n**, und der erste Buchstabe ist die Personenmarkierung: **n-** (ich), **z-** (du, er/sie, ihr, sie), **g-** (wir).
 
 ## Pluralobjekt — *nituen*
 
@@ -142,10 +141,10 @@ Zwei sehr häufige Verben behalten in der Vergangenheit eine **synthetische** Fo
 
 | Pronomen | Form | Deutsch |
 |---|---|---|
-| ni | **neukan** | ich hatte |
-| zu | **zeneukan** | du hattest |
-| hura | **zeukan** | er/sie hatte |
-| gu | **geneukan** | wir hatten |
+| nik | **neukan** | ich hatte |
+| zuk | **zeneukan** | du hattest |
+| hark | **zeukan** | er/sie hatte |
+| guk | **geneukan** | wir hatten |
 | zuek | **zeneukaten** | ihr hattet |
 | haiek | **zeukaten** | sie hatten |
 
@@ -153,10 +152,10 @@ Zwei sehr häufige Verben behalten in der Vergangenheit eine **synthetische** Fo
 
 | Pronomen | Form | Deutsch |
 |---|---|---|
-| ni | **nekien** | ich wusste |
-| zu | **zenekien** | du wusstest |
-| hura | **zekien** | er/sie wusste |
-| gu | **genekien** | wir wussten |
+| nik | **nekien** | ich wusste |
+| zuk | **zenekien** | du wusstest |
+| hark | **zekien** | er/sie wusste |
+| guk | **genekien** | wir wussten |
 | zuek | **zenekiten** | ihr wusstet |
 | haiek | **zekiten** | sie wussten |
 
@@ -182,7 +181,7 @@ Zwei sehr häufige Verben behalten in der Vergangenheit eine **synthetische** Fo
 >
 > *Ez genituen sarrerak erosi.* — Wir haben die Eintrittskarten nicht gekauft.
 
-> Wenn das Objekt verneint wird, erscheint es oft im Partitiv: *filmik, ezer, txikirik*. Das ist dasselbe *-rik*, das du in A1 gesehen hast.
+> Wenn das Objekt eines verneinten Satzes unbestimmt ist, erscheint es oft im Partitiv (**-ik** nach Konsonant, **-rik** nach Vokal): *filmik*, *ogirik*. *Ezer* („nichts“) bekommt kein Suffix: es ist ein eigenes Pronomen für Verneinungen und Fragen. Das ist derselbe Partitiv, den du in A1 gesehen hast.
 
 ## Mini-Erzählung
 

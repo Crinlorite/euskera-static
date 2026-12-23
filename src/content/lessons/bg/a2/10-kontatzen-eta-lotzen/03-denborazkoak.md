@@ -48,10 +48,9 @@ exercises:
   explanation: 'Сегашно + -nean: egiten du → egiten du**enean** (когато вали). Вчерашното -n + днешното -ean: частите се напасват.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: След вечеря излизаме на разходка = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Причастие + *ondoren* = след…: afaldu ondoren. (Става и *afaldu eta gero*.)'
+  prompt: "След вечеря излизаме на разходка = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Причастие + *ondoren* = след…: afaldu ondoren. (Става и *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ exercises:
 
 ## Бонусът: BITARTEAN (докато)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Докато детето спи, бабата и дядото пият кафе.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Докато детето спи, бабата и дядото пият кафе.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Докато се приготвяш, аз изкарвам колата.
 

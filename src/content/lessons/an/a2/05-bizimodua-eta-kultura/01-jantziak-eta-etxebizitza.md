@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: a ropa
-  - eu: oinetakoak
-    es: o calzau
-  - eu: osagarriak
-    es: os complementos
-  - eu: gerrikoa
-    es: o centurón
-  - eu: eskularruak
-    es: os guants
-  - eu: lepokoa
-    es: o collar / a bufanda
-  - eu: bufanda
-    es: a bufanda
-  - eu: txapela
-    es: a boina
-  - eu: kapela
-    es: o sombrero
-  - eu: neurria
-    es: a talla / a mida
-  - eu: probatu
-    es: embrecar-se
-  - eu: aldagela
-    es: l'embrecador
-  - eu: etxebizitza
-    es: a vivienda
-  - eu: pisua
-    es: o piso
-  - eu: alokairuan
-    es: de loguero
-  - eu: salgai
-    es: en venda
-  - eu: jabea
-    es: o propietario
-  - eu: maizterra
-    es: o logatero
-  - eu: auzoa
-    es: o barrio
-  - eu: lorategia
-    es: o chardín
-  - eu: terraza
-    es: o terrado
-  - eu: garajea
-    es: o garache
+    - { eu: "jantziak", es: "a ropa" }
+    - { eu: "oinetakoak", es: "o calzau" }
+    - { eu: "osagarriak", es: "os complementos" }
+    - { eu: "gerrikoa", es: "o centurón" }
+    - { eu: "eskularruak", es: "os guants" }
+    - { eu: "lepokoa", es: "o collar / a bufanda" }
+    - { eu: "bufanda", es: "a bufanda" }
+    - { eu: "txapela", es: "a boina" }
+    - { eu: "kapela", es: "o sombrero" }
+    - { eu: "neurria", es: "a talla / a mida" }
+    - { eu: "probatu", es: "embrecar-se" }
+    - { eu: "probagela", es: "l'embrecador" }
+    - { eu: "etxebizitza", es: "a vivienda" }
+    - { eu: "pisua", es: "o piso" }
+    - { eu: "alokairuan", es: "de loguero" }
+    - { eu: "salgai", es: "en venda" }
+    - { eu: "jabea", es: "o propietario" }
+    - { eu: "maizterra", es: "o logatero" }
+    - { eu: "auzoa", es: "o barrio" }
+    - { eu: "lorategia", es: "o chardín" }
+    - { eu: "terraza", es: "o terrado" }
+    - { eu: "garajea", es: "o garache" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | En tienes una talla más gran? | *Neurri **handiagorik** baduzu?* |
 | Una talla más chicota, per favor | *Neurri txikiago bat, mesedez* |
 | Me lo puedo embrecar? | *Proba dezaket?* |
-| L'embrecador | *Aldagela* |
+| L'embrecador | *Probagela* |
 | Cuánto cuesta? | *Zenbat balio du?* |
 | Ye rebaxau | *Beherapenetan dago* |
 | Me lo levo | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: 在巴斯克语中，要对一个人（非正式）说“来”，你会用哪种形式？
+  prompt: "在巴斯克语中，要对一个人（zu）说“来”，你会用哪种形式？"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* 是动词 *etorri* (来) 针对 *zu* 的祈使句综合形式。这是在命令和请求中的自然用法。'
+  explanation: "*Zatoz* 是动词 *etorri* (来) 针对 *zu* 的祈使句综合形式。这是在命令和请求中的自然用法。"
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: “Eseri, mesedez” 的意思是……
@@ -33,10 +33,9 @@ exercises:
   explanation: 最常用的肯定祈使句直接由分词构成：*hartu* (拿)，*eseri* (坐下)。“请”就是 *mesedez*。
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: 请把水递给我 = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = “给我”（动词 *eman* 的 NOR-NORI-NORK 祈使形式，表示从 *zu* 到 *niri*）。'
+  prompt: "请把水给我 = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = “给我”（动词 *eman* 的 NOR-NORI-NORK 祈使形式，表示从 *zu* 到 *niri*）。也可以只用分词：*Eman ura, mesedez*。"
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ exercises:
 |---|---|---|
 | *etorri* (来) | **Zatoz** | **Zatozte** |
 | *joan* (去) | **Zoaz** | **Zoazte** |
-| *ekarri* (带来) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (带来) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (带走) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (在/待) | **Egon** / **Lasai** (冷静！) | **Egon** |
+| *egon* (在/待) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **文化小贴士：**在巴斯克语中，祈使句的**命令式**语气是通过语调和上下文来缓和的，而不是经常使用委婉说法（“你是否可以……”）。在命令后加上 *mesedez* 或一个微笑通常就足够了。如果你想更礼貌一些，可以说 *eman ahal didazu...?* (你能给我……吗？)
+> **文化小贴士：**在巴斯克语中，祈使句的**命令式**语气是通过语调和上下文来缓和的，而不是经常使用委婉说法（“你是否可以……”）。在命令后加上 *mesedez* 或一个微笑通常就足够了。如果你想更礼貌一些，可以用将来时提问：*emango didazu...?* / *emango al didazu...?*（你给我……吗？你会给我……吗？）。

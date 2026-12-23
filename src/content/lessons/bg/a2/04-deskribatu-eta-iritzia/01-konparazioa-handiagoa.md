@@ -32,10 +32,9 @@ exercises:
   explanation: 'Прилагателно + -agoa: *txikia → txikiagoa* (по-малък).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Тази къща е по-голяма от онази = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'Частицата *baino* стои **между** двете сравнявани неща. Редът е: *X baino Y-agoa*.'
+  prompt: "Тази къща е по-голяма от онази = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "Частицата *baino* стои веднага **след** втория член на сравнението (този, който на български следва \"от\"): *hura baino handiagoa* = по-голям от онзи."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ exercises:
 
 > **X baino Y-AGO(A)**
 
-- **baino** стои между двете сравнявани неща — съответства на "от" (или "отколкото").
+- **baino** съответства на "от" и стои веднага след втория член на сравнението (X): *Olatz **baino** altuagoa* = по-висок от Olatz.
 - **-ago** се добавя към прилагателното или наречието (както българското *по-*: *по-голям*).
 - Ако е с определено съществително, прилагателното получава обичайното си **-a**: *altuago**a***.
 
@@ -98,7 +97,7 @@ exercises:
 | По-малък | *txiki**agoa*** |
 | По-скъп | *garesti**agoa*** |
 | По-хубав | *polit**agoa*** |
-| По-бърз | *azkar**agoa*** |
+| По-бърз | *azkarr**agoa*** |
 
 ## Примерни изречения
 
@@ -110,7 +109,7 @@ exercises:
 | Кафето е по-скъпо от чая | *Kafea tea **baino** garesti**ago** dago* |
 | Гараси тича по-бързо от мен | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ред:** на баски "от" (*baino*) стои между двете сравнявани неща, а не след прилагателното. **X baino Y-agoa** буквално е "X от Y-по".
+> **Ред:** на баски "от" (*baino*) стои след това, с което се сравнява, и пред прилагателното, а не след прилагателното. **X baino Y-agoa** буквално е "X от Y-по".
 
 ## Неправилни прилагателни
 
@@ -137,7 +136,7 @@ exercises:
 | Учи по-малко от преди | *Lehen **baino gutxiago** ikasten du* |
 | Ям повече плодове, отколкото зеленчуци | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* и *gutxiago* стоят **пред** глагола (*gehiago ikasten du*) и **след** съществителното (*fruta gehiago*), а *baino* запазва мястото си между двете неща.
+> *Gehiago* и *gutxiago* стоят **след** съществителното (*fruta gehiago*) и, ако няма съществително, пред глагола (*gehiago ikasten du*); *baino* си остава на мястото, след втория член (*barazkiak baino*).
 
 ## Сравнителна степен с наречия
 
@@ -156,9 +155,9 @@ exercises:
 
 ## Отрицание: "по-малко от"
 
-За "по-малко от" естествената формула е **gutxiago + baino**:
+За "по-малко от" естествената формула е **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Ландер работи по-малко от мен.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Ландер работи по-малко от мен.
 
 Или с обърнатата сравнителна степен:
 

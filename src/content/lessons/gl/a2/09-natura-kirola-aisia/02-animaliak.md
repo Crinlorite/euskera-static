@@ -141,4 +141,4 @@ Da paisaxe aos seus habitantes: **os animais** — os da casa, os do casarío e 
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — O gato non fai nada… e aínda así, todo é seu. 😄
 
-> **Nota:** os animais poboan o éuscaro enteiro: *Otsoa aipatu eta otsoa atari* (falando do lobo, o lobo na porta = falando do rei de Roma), *azeria baino azkarragoa* (máis listo ca un raposo)… E moitos apelidos: Otxoa (lobo), Artzak (osos), Azeri… Os animais levan séculos aquí, tamén nos nomes.
+> **Nota:** os animais poboan o éuscaro enteiro: *Otsoa aipatu eta otsoa atarian* (falando do lobo, o lobo na porta = falando do rei de Roma), *azeria baino azkarragoa* (máis listo ca un raposo)… E moitos apelidos: Otxoa (lobo), Artzak (osos), Azeri… Os animais levan séculos aquí, tamén nos nomes.

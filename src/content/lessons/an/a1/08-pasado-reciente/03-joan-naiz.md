@@ -106,7 +106,7 @@ Ista ye **a regla fundamental** de l'euskera y a dificultat prencipal d'ista uni
 | Intransitivo (NOR) | NO | *izan* (naiz/zara/da…) | *joan naiz* (he iu) |
 | Transitivo (NOR-NORK) | SÍ | *ukan* (dut/duzu/du…) | *jan dut* (he minchau bella cosa) |
 
-> **Truco prautico:** si en aragonés puez preguntar "qué?" dimpués d'o verbo (qué he minchau? qué he visto?), ye transitivo y va con *dut*. Si no se puede ("qué he iu?" no funciona), ye intransitivo y va con *naiz*.
+> **Truco prautico:** si en aragonés puez preguntar "qué?" dimpués d'o verbo (qué he minchau? qué he visto?), ye transitivo y va con *dut*. Si no se puede ("qué he iu?" no funciona), ye intransitivo y va con *naiz*. Cuenta: os verbos formaus con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* encara que en aragonés no admitan o "qué?": *lan egin dut*, *lo egin dut*.
 
 ## Verbos intransitivos basicos
 

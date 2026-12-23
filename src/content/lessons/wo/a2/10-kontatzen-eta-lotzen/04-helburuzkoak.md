@@ -32,14 +32,14 @@ exercises:
   explanation: 'Dox + **-tzera**: ikastera etorri naiz (ñëw naa NGIR jàng), bazkaltzera noa (damaa dem NGIR lekk).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: «Ñëw naa ngir dimbali la» = …
+  prompt: "«Ñëw naa ngir dimbali la» = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (dox) + laguntz**era** = ñëw naa ngir dimbali. Yeneen yi: «ngir dimbali la», «dimbali naa la» ak «yow nga ngi may dimbali».'
+  explanation: "Etorri (dox) + laguntz**era** = ñëw naa ngir dimbali. Yeneen yi: «ngir dimbali la», «dimbali naa la» ak «yow nga ngi may dimbali»."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Soxla naa linët ngir jàng = betaurrekoak behar ditut ___.

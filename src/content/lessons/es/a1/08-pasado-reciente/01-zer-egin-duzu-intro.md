@@ -108,7 +108,7 @@ Fíjate en las dos formas: **lan egin dut** (con *dut* porque "trabajar" lleva o
 
 ## Mini-conversación
 
-> *— Kaixo Maialen! Zer moduz?*
+> *— Kaixo, Maialen! Zer moduz?*
 >
 > *— Ondo. Eta zu? **Zer egin duzu gaur?***
 >

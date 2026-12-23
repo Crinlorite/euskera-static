@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* vem de *arrain* (peixe). O sufixo *-ra* indica destino: "vou à peixaria".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: O açougue = ___ (palavra completa, no singular com artigo).
-  answers:
-  - harategia
-  - Harategia
-  explanation: De *haragi* (carne) + *-tegi* (lugar, variante de *-degi*) + *-a* (artigo).
+  prompt: "O açougue = ___ (palavra completa, no singular com artigo)."
+  answers: ["harategia", "Harategia"]
+  explanation: "De *haragi* (carne) + *-tegi* (lugar; em algumas palavras, após *n* ou *l*, é *-degi*) + *-a* (artigo)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Quando você vai fazer compras em Euskal Herria, cada produto costuma ter sua lo
 | *hipermerkatua* | hipermercado | grandes superfícies |
 | *azoka* / *plaza* | mercado / feira | várias barracas |
 
-## A dica escondida: *-degi*
+## A dica escondida: *-tegi* / *-degi*
 
-Muitos nomes de lojas terminam em **-degi**, um sufixo antigo que significa "lugar onde há…":
+Muitos nomes de lojas terminam em **-tegi** (ou **-degi** após *n* ou *l*, como em *okindegi* e *arrandegi*), um sufixo antigo que significa "lugar onde há…":
 
 - *ogi* (pão) → **okindegia** (padaria)
 - *haragi* (carne) → **harategia** (açougue)
 - *arrain* (peixe) → **arrandegia** (peixaria)
 - *gozo* (doce) → **gozotegia** (confeitaria)
 
-> Quando você descobre o padrão *-degi*, consegue reconhecer outras lojas mesmo que nunca as tenha visto antes.
+> Quando você descobre o padrão *-tegi* / *-degi*, consegue reconhecer outras lojas mesmo que nunca as tenha visto antes.
 
 ## Outros lugares úteis
 

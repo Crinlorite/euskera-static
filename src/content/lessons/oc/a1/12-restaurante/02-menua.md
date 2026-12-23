@@ -130,7 +130,7 @@ Eth cambrèr acostume a preguntar:
 Ensalades, sopes e legums son abituaus:
 
 - *entsalada mistoa* — ensalada mixta
-- *errusiar entsalada* — ensaladilha russa
+- *entsalada errusiarra* — ensaladilha russa
 - *zopa* — sopa
 - *porrusalda* — sopa de pòrres e trumfa
 - *babarrunak* — mongetes
@@ -160,7 +160,8 @@ Pòstres classics enes jatetxeak bascos:
 
 ## Edariak (beuendes)
 
-- *ardo gorria / beltza* — vin roi
+- *ardo beltza* — vin roi
+- *ardo gorria* — vin rosat o clarete
 - *ardo zuria* — vin blanc
 - *garagardoa* — cervesa
 - *sagardoa* — sidra

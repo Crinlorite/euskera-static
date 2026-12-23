@@ -32,10 +32,9 @@ exercises:
   explanation: '*Bidezidorra* = el senderu (bide + zidor, camín estrechu). Per onde va''l mendizale de verdá.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: El ríu pasa pel valle = ibaia ___ -tik pasatzen da. (harana)
-  answers:
-  - haran
-  explanation: '*Harana* = el valle; con -tik: haranetik. La pista te da la pallabra; tu pones la raíz.'
+  prompt: "El ríu pasa pel valle = ibaia ___ pasatzen da. (harana + -tik)"
+  answers: ["haranetik"]
+  explanation: "*Harana* = el valle; con -tik: haran**e**tik (tres consonante, los nomes comunes meten una -e- d'enllaz; compara con mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Baxamos del cume = gailurretik ___ gara.

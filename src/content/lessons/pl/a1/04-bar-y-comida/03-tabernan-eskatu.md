@@ -100,15 +100,15 @@ Zamawianie w barze to jedna z najprzydatniejszych rzeczy, których nauczysz się
 
 To rozwiązuje 80% sytuacji. Zwróć uwagę na dwie rzeczy:
 
-1. Rzeczownik traci końcowe `-a`, gdy występuje z **bat**: *kafea* → *kafe bat*.
+1. Rzeczownik traci końcowe `-a`, gdy występuje z **bat**: *kafea* → *kafe bat*. Jeśli `-a` jest częścią słowa, a nie rodzajnikiem (*gazta*, *tortilla*), zostaje: *gazta bat*, *tortilla bat*.
 2. **mesedez** umieszcza się na końcu, oddzielone pauzą.
 
 | Zamawiasz | Po baskijsku |
 |---|---|
 | Kawę | *Kafe bat, mesedez.* |
-| Małe piwo | *Zurito bat, mesedez.* |
+| Zurito (małe piwo) | *Zurito bat, mesedez.* |
 | Wodę | *Ur bat, mesedez.* |
-| Czerwone wino | *Ardo gorri bat, mesedez.* |
+| Czerwone wino | *Ardo beltz bat, mesedez.* |
 | Cydr | *Sagardo bat, mesedez.* |
 
 ## Warianty z czasownikami

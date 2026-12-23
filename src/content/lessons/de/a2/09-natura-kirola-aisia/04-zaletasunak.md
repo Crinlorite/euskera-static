@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + Verb auf *-tzea*: (asko) gustatzen zait sukalda**tzea**. Die letzte Option verwechselt das NOR-NORI (*zait*, nicht *naiz*).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Ich mache gerne Fotos = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (das Machen). Mit *gustatzen zait* wird das Verb mit *-tzea* substantiviert.
+  prompt: "Ich mache gerne Fotos = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (das Machen). Mit *gustatzen zait* wird das Verb mit *-tzea* substantiviert."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Mein Lieblingshobby ist Reisen = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ Das ganze NOR-NORI, das du schon kennst (*zait, zaio, zaigu…*), gilt weiterhin
 | Malen / Zeichnen | *margotzea / marraztea* |
 | Reisen | *bidaiatzea* |
 | Den Gemüsegarten pflegen | *baratzea zaintzea* |
-| Videospiele | *bideo-jokoak* |
+| Videospiele | *bideojokoak* |
 | Nähen / Stricken | *jostea / puntua egitea* |
 
 ## Fragen und Angeben

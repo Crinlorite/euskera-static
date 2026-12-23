@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" significa…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": aquí \"banaiz\" significa…"
   options:
-  - Estou
-  - Son
-  - Se son
-  - Non son
+    - "Estou"
+    - "Son"
+    - "Se son"
+    - "Non son"
   answer: 2
-  explanation: '*Ba-* prefixado ao verbo no contexto adecuado introduce condición: *banaiz* = "se son / se estou". O outro uso de *ba-* (afirmativo intensivo "si que son") aparece noutros contextos.'
+  explanation: "*Ba-* prefixado ao verbo no contexto adecuado introduce condición: *banaiz* = \"se son / se estou\". O outro uso de *ba-* (afirmativo intensivo \"si que son\") aparece noutros contextos."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" significa…'

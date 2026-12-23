@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = 站台。Euskotren 和 Renfe（西班牙铁路公司）的广播里整天都在重复这句话：*2. nasatik aterako da*（将从2号站台出发）。'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: 下一班火车几点出发？ = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera*（出发）的一般现在时是：zer ordutan **ateratzen** da? 表示到达时用 *iristen da*。'
+  prompt: "下一班火车几点出发？ = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera*（出发）的一般现在时是：zer ordutan **ateratzen** da? 表示到达时用 *iristen da*。"
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: 巴士晚点了 = autobusa berandu ___.
@@ -135,7 +134,7 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 晚点了 | *berandu dabil* |
-| 准时到达 | *garaiz iritsi da* |
+| 已经准时到达 | *garaiz iritsi da* |
 | 已取消 | *bertan behera geratu da* |
 | 有罢工 | *greba dago* |
 

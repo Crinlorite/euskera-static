@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" é o mecánico, adoita traballar en talleres con coches.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Son estudante = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = estudante. Lembra: en éuscaro "son X" dise "Ni X-a naiz", co substantivo + artigo "-a".'
+  prompt: "Son estudante = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = estudante. Lembra: en éuscaro \"son X\" dise \"Ni X-a naiz\", co substantivo + artigo \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Se te fixas, moitas profesións levan sufixos típicos:
 
 - **`-ari` / `-lari`** → "o/a que se dedica a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "o/a que fai…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "gardián/a de…": *erizain* (coidador/a de enfermos = enfermeiro/a), *atezaina* (porteiro/a).
+- **`-zain`** → "gardián/a de…": *erizain* (coidador/a de enfermos = enfermeiro/a), *atezaina* (porteiro/a).
 - **`-tzaile`** → forma produtiva: *saltzailea* (vendedor/a), *suhiltzailea* (bombeiro/a).
 
 Saber identificar estes sufixos axúdache a **adiviñar** profesións novas sen dicionario.

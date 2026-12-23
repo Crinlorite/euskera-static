@@ -22,14 +22,14 @@ exercises:
   explanation: 'El *-egi* de la unidá 04 (gehiegi/gutxiegi) aplicáu a la talla: handi**egi**a = demasiáu grande; txiki**egi**a = demasiáu pequeña.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Quies devolver daqué y recuperar el dineru. Dices…
+  prompt: "Quies devolver daqué y recuperar el dineru. Dices…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = devolver el dineru. *Itzuli* ye''l verbu estrella de la lleición: devolver Y volver.'
+  explanation: "*Dirua itzuliko didazue?* = ¿devolvéisme'l dineru? *Itzuli* ye'l verbu estrella de la lleición: devolver Y volver. Güeyu: *Dirua itzuli nahi nuke* sería \"(yo) querría devolver el dineru\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Pa cambear o devolver daqué, casi siempre te van pidir…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = el tique/recibu. Ensin tique nun hai paraísu (nin devolución).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: ¿Podo probar estos pantalones? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = probar(se). Con ahalera: probatu **ditzaket** (plural: les prendes "praka" van en plural, como n''asturianu).'
+  prompt: "¿Podo probar estos pantalones? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = probar(se). Con ahalera: probatu **ditzaket** o, col raigañu, **proba ditzaket** (plural: les prendes \"praka\" van en plural, como n'asturianu)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Quéda-yme pequeñu; quiero cambealo = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: probar(se)
-  - eu: probalekua
-    es: el probador
-  - eu: neurria / talla
-    es: la talla
-  - eu: ondo geratzen zait
-    es: quéda-yme bien
-  - eu: txikiegia
-    es: demasiáu pequeñu
-  - eu: handiegia
-    es: demasiáu grande
-  - eu: aldatu
-    es: cambear
-  - eu: itzuli
-    es: devolver
-  - eu: dirua itzuli
-    es: devolver el dineru
-  - eu: tiketa
-    es: el tique
-  - eu: merkealdiak
-    es: les rebaixes
-  - eu: deskontua
-    es: el descuentu
-  - eu: beste kolore batean
-    es: n'otru color
-  - eu: akats bat dauka
-    es: tien un defectu
+    - { eu: "probatu", es: "probar(se)" }
+    - { eu: "probagela", es: "el probador" }
+    - { eu: "neurria / talla", es: "la talla" }
+    - { eu: "ondo geratzen zait", es: "quéda-yme bien" }
+    - { eu: "txikiegia", es: "demasiáu pequeñu" }
+    - { eu: "handiegia", es: "demasiáu grande" }
+    - { eu: "aldatu", es: "cambear" }
+    - { eu: "itzuli", es: "devolver" }
+    - { eu: "dirua itzuli", es: "devolver el dineru" }
+    - { eu: "tiketa", es: "el tique" }
+    - { eu: "merkealdiak", es: "les rebaixes" }
+    - { eu: "deskontua", es: "el descuentu" }
+    - { eu: "beste kolore batean", es: "n'otru color" }
+    - { eu: "akats bat dauka", es: "tien un defectu" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 | Asturianu | Eusquera |
 |---|---|
 | ¿Podo probalo? | *Probatu dezaket?* |
-| El probador | *probalekua* |
+| El probador | *probagela* |
 | La talla | *neurria / talla* |
 | ¿Qué talla uses? | *Zein neurri erabiltzen duzu?* |
 | Quéda-yme bien / mal | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Fíxate nel NOR-NORI-NORK encadenáu: *itzuliko didazue* (vais devolve-ylo), *it
 
 ## Rebaixes y precios (repasu con chispa)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — ¡Hai rebaixes: too al 50 %!
+> ***Merkealdiak** daude: dena **% 50ean**!* — ¡Hai rebaixes: too al 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Col descuentu, solo 19,95 €.
 >

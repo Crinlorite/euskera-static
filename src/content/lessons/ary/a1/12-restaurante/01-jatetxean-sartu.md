@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: كيفاش تطلب طابلة لجوج؟
+  prompt: "كيفاش تطلب طابلة لجوج؟"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "طابلة لجوج ديال الناس". *-entzat* كيبين لمن الحاجة (فالجمع).'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"طابلة لجوج ديال الناس\". *-entzat* معناها \"ل\"؛ وملي كيكون عدد قبل الاسم، الاسم كيجي بلا أداة (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" معناها…'

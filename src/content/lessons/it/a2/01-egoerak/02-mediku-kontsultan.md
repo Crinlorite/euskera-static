@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: Dal medico, "Hartu pilula bat zortzi orduro" significa…
+  prompt: "Dal medico, \"Hartu pilula bat zortzi orduan behin\" significa…"
   options:
-  - Prendi una pastiglia alle otto
-  - Prendi una pastiglia per otto ore
-  - Prendi otto pastiglie
-  - Prendi una pastiglia ogni otto ore
+    - "Prendi una pastiglia alle otto"
+    - "Prendi una pastiglia per otto ore"
+    - "Prendi otto pastiglie"
+    - "Prendi una pastiglia ogni otto ore"
   answer: 3
-  explanation: 'Il suffisso *-ro* dopo un''ora indica una frequenza regolare: *zortzi orduro* = ogni otto ore.'
+  explanation: "*Behin* = una volta: *zortzi orduan behin* = una volta ogni otto ore. Senza un numero davanti si usa il suffisso *-ero*: *orduero* (ogni ora), *egunero* (ogni giorno)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" vuol dire…'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: chiedere un appuntamento
-  - eu: hartu
-    es: prendere
-  - eu: orduro
-    es: ogni ora
-  - eu: zortzi orduro
-    es: ogni otto ore
-  - eu: egunero
-    es: ogni giorno
-  - eu: jan baino lehen
-    es: prima di mangiare
-  - eu: jan ondoren
-    es: dopo aver mangiato
-  - eu: hobeto
-    es: meglio (avv.)
-  - eu: okerrago
-    es: peggio (avv.)
-  - eu: berdin
-    es: uguale
-  - eu: errezeta
-    es: ricetta
-  - eu: baja
-    es: la malattia
-  - eu: kontsulta
-    es: la visita medica
+    - { eu: "hitzordua eskatu", es: "chiedere un appuntamento" }
+    - { eu: "hartu", es: "prendere" }
+    - { eu: "orduero", es: "ogni ora" }
+    - { eu: "zortzi orduan behin", es: "ogni otto ore" }
+    - { eu: "egunero", es: "ogni giorno" }
+    - { eu: "jan baino lehen", es: "prima di mangiare" }
+    - { eu: "jan ondoren", es: "dopo aver mangiato" }
+    - { eu: "hobeto", es: "meglio (avv.)" }
+    - { eu: "okerrago", es: "peggio (avv.)" }
+    - { eu: "berdin", es: "uguale" }
+    - { eu: "errezeta", es: "ricetta" }
+    - { eu: "baja", es: "la malattia" }
+    - { eu: "kontsulta", es: "la visita medica" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ Questa lezione è una **simulazione completa di una visita medica**. Unisce il v
 
 Varianti:
 
-- *Hitzordua eman ahal didazu?* — Può darmi un appuntamento?
+- *Hitzordua emango didazu?* — Può darmi un appuntamento?
 - *Larrialdietara joan behar dut.* — Devo andare al pronto soccorso.
 - *Bihar goizerako badago tarterik?* — C'è posto per domani mattina?
 
-## Frequenza con -**ro**
+## Frequenza con -**ero** / -**ro**
 
-Per indicare "ogni X tempo", il basco usa il suffisso **-ro** sul sostantivo di tempo:
+Per indicare "ogni + unità di tempo", il basco aggiunge al sostantivo di tempo il suffisso **-ero** (**-ro** se finisce in *-a*, *-e* o *-i*). Se c'è un numero davanti non si usa il suffisso: si dice *X orduan behin* ("una volta ogni X ore"):
 
 | Italiano | Euskera |
 |---|---|
-| Ogni ora | *orduro* |
-| Ogni due ore | *bi orduro* |
-| Ogni otto ore | *zortzi orduro* |
+| Ogni ora | *orduero* |
+| Ogni due ore | *bi orduan behin* |
+| Ogni otto ore | *zortzi orduan behin* |
 | Ogni giorno | *egunero* |
 | Ogni settimana | *astero* |
 | Ogni mese | *hilero* |
 | Ogni anno | *urtero* |
 
-> È lo stesso *-ro* che già usavi in *egunero* (ogni giorno) nel livello A1. Qui lo estendi semplicemente a ore e altre unità.
+> È lo stesso suffisso che già usavi in *egunero* (ogni giorno) nel livello A1. Qui lo estendi ad altre unità (*orduero*, *astero*, *hilero*, *urtero*); con un numero davanti, ricorda: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Prima / dopo mangiato
 
@@ -143,7 +130,7 @@ Per rispondere a come ti senti:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

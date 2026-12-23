@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Pentru a prezenta o vecină în vârstă care locuiește singură, ce ordine este mai naturală?
+  prompt: "Pentru a prezenta o vecină în vârstă care locuiește singură, ce ordine este mai naturală?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Mai întâi prezinți (*Hau X da*), apoi adaugi date (*Bera Y da*), și în final spui ce face (*Bera Z egiten du*).
+  explanation: "Mai întâi prezinți (*Hau X da*), apoi adaugi date (*Bera Y da*), și în final spui ce face (*Berak Z egiten du*)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" înseamnă…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = un pensionar de 75 de ani. Structura: "X-eko Y" indică vârstă/atribut + substantiv.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Vecinii mei sunt simpatici = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" sau "jatorrak" sunt cele două adjective cel mai des folosite pentru "simpatici/agreabili" la plural.'
+  prompt: "Vecinii mei sunt simpatici = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" sau \"jatorrak\" sunt cele două adjective cel mai des folosite pentru \"simpatici/agreabili\" la plural. Merge și \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

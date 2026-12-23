@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: Beim Arzt bedeutet „Hartu pilula bat zortzi orduro“ ...
+  prompt: "Beim Arzt bedeutet „Hartu pilula bat zortzi orduan behin“ ..."
   options:
-  - Nimm eine Tablette um acht Uhr
-  - Nimm eine Tablette acht Stunden lang
-  - Nimm acht Tabletten
-  - Nimm alle acht Stunden eine Tablette
+    - "Nimm eine Tablette um acht Uhr"
+    - "Nimm eine Tablette acht Stunden lang"
+    - "Nimm acht Tabletten"
+    - "Nimm alle acht Stunden eine Tablette"
   answer: 3
-  explanation: 'Das Suffix *-ro* bei einer Zeitangabe drückt eine regelmäßige Häufigkeit aus: *zortzi orduro* = alle acht Stunden.'
+  explanation: "*Behin* = einmal: *zortzi orduan behin* = einmal alle acht Stunden. Ohne Zahl davor verwendet man das Suffix *-ero*: *orduero* (jede Stunde), *egunero* (jeden Tag)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: „Hobeto nago“ bedeutet...
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: einen Termin vereinbaren
-  - eu: hartu
-    es: nehmen
-  - eu: orduro
-    es: jede Stunde
-  - eu: zortzi orduro
-    es: alle acht Stunden
-  - eu: egunero
-    es: jeden Tag
-  - eu: jan baino lehen
-    es: vor dem Essen
-  - eu: jan ondoren
-    es: nach dem Essen
-  - eu: hobeto
-    es: besser (Adv.)
-  - eu: okerrago
-    es: schlechter (Adv.)
-  - eu: berdin
-    es: unverändert
-  - eu: errezeta
-    es: Rezept
-  - eu: baja
-    es: die Krankschreibung
-  - eu: kontsulta
-    es: die Sprechstunde
+    - { eu: "hitzordua eskatu", es: "einen Termin vereinbaren" }
+    - { eu: "hartu", es: "nehmen" }
+    - { eu: "orduero", es: "jede Stunde" }
+    - { eu: "zortzi orduan behin", es: "alle acht Stunden" }
+    - { eu: "egunero", es: "jeden Tag" }
+    - { eu: "jan baino lehen", es: "vor dem Essen" }
+    - { eu: "jan ondoren", es: "nach dem Essen" }
+    - { eu: "hobeto", es: "besser (Adv.)" }
+    - { eu: "okerrago", es: "schlechter (Adv.)" }
+    - { eu: "berdin", es: "unverändert" }
+    - { eu: "errezeta", es: "Rezept" }
+    - { eu: "baja", es: "die Krankschreibung" }
+    - { eu: "kontsulta", es: "die Sprechstunde" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ Diese Lektion ist eine **vollständige Simulation eines Arztbesuchs**. Sie verbi
 
 Varianten:
 
-- *Hitzordua eman ahal didazu?* — Können Sie mir einen Termin geben?
+- *Hitzordua emango didazu?* — Können Sie mir einen Termin geben?
 - *Larrialdietara joan behar dut.* — Ich muss in die Notaufnahme.
 - *Bihar goizerako badago tarterik?* — Gibt es morgen früh einen freien Termin?
 
-## Häufigkeit mit -**ro**
+## Häufigkeit mit -**ero** / -**ro**
 
-Um „alle X Zeiteinheiten“ auszudrücken, verwendet das Baskische das Suffix **-ro** am Zeitnomen:
+Um „jede + Zeiteinheit“ auszudrücken, hängt das Baskische an das Zeitnomen das Suffix **-ero** (**-ro**, wenn es auf *-a*, *-e* oder *-i* endet). Steht eine Zahl davor, verwendet man das Suffix nicht: man sagt *X orduan behin* („einmal alle X Stunden“):
 
 | Deutsch | Baskisch |
 |---|---|
-| Jede Stunde | *orduro* |
-| Alle zwei Stunden | *bi orduro* |
-| Alle acht Stunden | *zortzi orduro* |
+| Jede Stunde | *orduero* |
+| Alle zwei Stunden | *bi orduan behin* |
+| Alle acht Stunden | *zortzi orduan behin* |
 | Jeden Tag | *egunero* |
 | Jede Woche | *astero* |
 | Jeden Monat | *hilero* |
 | Jedes Jahr | *urtero* |
 
-> Das ist dasselbe *-ro*, das du bereits in *egunero* (jeden Tag) in A1 verwendet hast. Hier erweiterst du es nur auf Stunden und andere Einheiten.
+> Das ist dasselbe Suffix, das du bereits in *egunero* (jeden Tag) in A1 verwendet hast. Hier erweiterst du es auf andere Einheiten (*orduero*, *astero*, *hilero*, *urtero*); steht eine Zahl davor, denk daran: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Vor / nach dem Essen
 
@@ -143,7 +130,7 @@ Um zu antworten, wie es dir geht:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

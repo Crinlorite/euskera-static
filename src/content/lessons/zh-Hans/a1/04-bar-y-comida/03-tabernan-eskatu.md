@@ -100,15 +100,15 @@ exercises:
 
 这能解决80%的情况。注意两点：
 
-1. 名词与 **bat** 连用时，会去掉词尾的 `-a`：*kafea* → *kafe bat*。
+1. 名词与 **bat** 连用时，会去掉词尾的 `-a`：*kafea* → *kafe bat*。如果 `-a` 是词的一部分而不是冠词（*gazta*、*tortilla*），则保留：*gazta bat*、*tortilla bat*。
 2. **mesedez** 放在句末，前面有一个停顿。
 
 | 你点的东西 | 巴斯克语 |
 |---|---|
 | 一杯咖啡 | *Kafe bat, mesedez.* |
-| 一小杯生啤 | *Zurito bat, mesedez.* |
+| 一杯 zurito（半杯生啤） | *Zurito bat, mesedez.* |
 | 一杯水 | *Ur bat, mesedez.* |
-| 一杯红酒 | *Ardo gorri bat, mesedez.* |
+| 一杯红酒 | *Ardo beltz bat, mesedez.* |
 | 一杯苹果酒 | *Sagardo bat, mesedez.* |
 
 ## 使用动词的变体

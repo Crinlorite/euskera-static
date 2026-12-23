@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = voi merge. Viitorul se formează cu participiul + *-go* (joan → joango) și auxiliarul la prezent.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Care este forma corectă de viitor a lui "egin" (a face)?
+  prompt: "Care este forma corectă de viitor a lui \"egin\" (a face)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Participiile terminate în *-n* primesc *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* există în dialectul navarro-labortan, dar varianta standard pe care o studiem folosește *egingo*.)'
+  explanation: "Participiile terminate în *-n* primesc *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, forma din Navarra și Iparralde, este corectă și în batua; în acest curs exersăm *egingo*, cea mai răspândită.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Completează: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Până acum știai să vorbești despre prezent și trecut. Această unitate des
 | **-n** | **-go** (n-ul se păstrează) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocală sau consoană (restul) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Notă dialectală:** în Navarra și Iparralde vei auzi *eginen, joanen* (-en în loc de -go). Este corect în acele dialecte; în varianta standard a acestui curs folosim **-go**.
+> **Notă dialectală:** în Navarra și Iparralde vei auzi *eginen, joanen* (-en în loc de -go). Este și batua corect (norma 85 a Euskaltzaindia); în acest curs folosim **-go**, forma cea mai răspândită.
 
 ## Cei trei granzi: izan, ukan, egon
 

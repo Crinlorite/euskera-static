@@ -93,7 +93,7 @@ exercises:
 
 Cunoști deja **trecutul recent** (*joan naiz*, *jan dut*) de la A1. La A2 faci un pas decisiv: **trecutul complet** (*iragan burutua*). Este echivalentul lui „am fost / am stat / am făcut / am spus” pe care îl folosești pentru a nara fapte încheiate, îndepărtate sau deja distante în timp.
 
-Această primă lecție se concentrează pe verbele NOR: **izan** și **egon** la trecut.
+Această primă lecție se concentrează pe verbele NOR: **izan** și **egon** la trecut. Atenție: *nintzen, zinen, zen…* este totodată auxiliarul cu care se formează trecutul complet al verbelor NOR: **participiu + nintzen** (*joan nintzen* = am mers, *etorri zen* = a venit, *egon ginen* = am stat).
 
 ## Trecutul lui *izan* (a fi)
 
@@ -106,7 +106,7 @@ Această primă lecție se concentrează pe verbele NOR: **izan** și **egon** l
 | zuek | **zineten** | erați / ați fost |
 | haiek | **ziren** | erau / au fost |
 
-> Sfat: **n**-ul final apare în toate formele (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Este marca clasică a trecutului în limba bască.
+> Sfat: **n**-ul final apare în toate formele (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Este marca clasică a trecutului în limba bască.
 
 ## Trecutul lui *egon* (a fi, a sta) — sintetic
 
@@ -114,14 +114,14 @@ Această primă lecție se concentrează pe verbele NOR: **izan** și **egon** l
 
 | Pronume | Trecut | Română |
 |---|---|---|
-| ni | **nengoen** | eram / am fost |
-| zu | **zeunden** | erai / ai fost |
-| hura | **zegoen** | era / a fost |
-| gu | **geunden** | eram / am fost |
-| zuek | **zeundeten** | erați / ați fost |
-| haiek | **zeuden** | erau / au fost |
+| ni | **nengoen** | eram |
+| zu | **zeunden** | erai |
+| hura | **zegoen** | era |
+| gu | **geunden** | eram |
+| zuek | **zeundeten** | erați |
+| haiek | **zeuden** | erau |
 
-> În vorbirea de zi cu zi este valabil și **egon nintzen / egon zen** etc., cu auxiliar. Formele sintetice sună mai îngrijit sau literar, dar le vei auzi foarte des.
+> Atenție: *nengoen* înseamnă „eram” (cum sau unde eram în acel moment). Pentru „am fost” (fapt încheiat) se folosește participiul + auxiliar: **egon nintzen / egon zen** etc. Compară: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ieri eram acasă și a sunat telefonul) / *Atzo egun osoan etxean **egon nintzen*** (ieri am stat acasă toată ziua).
 
 ## Distincția: *izan* la trecut vs *egon* la trecut
 
@@ -171,6 +171,6 @@ La fel ca la prezent: **ez** înaintea verbului.
 
 ## Mini-text
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Notă:** în acest pasaj coexistă *zen* (era), *zegoen* (stătea/era) și alte forme pe care le vom vedea în lecțiile următoare. Acesta este nucleul unității 2: înlănțuirea formelor de trecut pentru a nara.

@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (pelòta basca) se jògue en *frontoia*. Es autes: natacion, ciclisme e rèm.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: M'entreni dus còps per setmana = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = entrenar-se (tanben *entrenatu*). *Astean bitan* = dus còps per setmana.'
+  prompt: "M'entreni dus còps per setmana = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = entrenar-se; va damb NOR: entrenatzen naiz. *Astean bitan* = dus còps per setmana."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Sèi nadar pro ben = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = nadar; damb *jakin*: igeri dakit (sèi nadar). Com *hitz egiten dakit* — abilitats damb JAKIN.'
+  prompt: "Sèi nadar pro ben = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = nadar; damb *jakin*: igeri dakit (sèi nadar); tanben *igerian dakit*. Com *hitz egiten dakit* — abilitats damb JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Dusau parçan dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Eu
 |---|---|
 | *pilota* | era pelòta basca, en *frontoia* |
 | *arrauna* | eth rèm — es *traineras* e era bandèra dera Concha |
-| *herri kirolak* | espòrt rurau: *aizkora* (destrau), *harri-jasotzea* (pèira), *soka-tira* |
+| *herri kirolak* | espòrt rurau: *aizkora* (destrau), *harri-jasotzea* (pèira), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Eth dissabte i a un partit de pelòta en fronton deth pòble.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — En seteme vedem es regates: a animar era trainera deth pòble!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — En seteme vedem es regates: a animar era trainera deth pòble!
 
 ## Practicar: es vèrbs
 

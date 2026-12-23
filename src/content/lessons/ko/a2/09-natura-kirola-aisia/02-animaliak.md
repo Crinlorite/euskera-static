@@ -141,4 +141,4 @@ exercises:
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — 고양이는 아무것도 안 하지만... 그럼에도 모든 게 자기 거예요. 😄
 
-> **참고:** 동물들은 바스크어 곳곳에 등장합니다: *Otsoa aipatu eta otsoa atari* (늑대를 말하니 늑대가 문 앞에 = 호랑이도 제 말 하면 온다), *azeria baino azkarragoa* (여우보다 더 똑똑한)… 그리고 많은 성씨에도요: Otxoa (늑대), Artzak (곰), Azeri… 동물들은 수 세기 동안 이곳에 있었고, 이름 속에도 살아 있습니다.
+> **참고:** 동물들은 바스크어 곳곳에 등장합니다: *Otsoa aipatu eta otsoa atarian* (늑대를 말하니 늑대가 문 앞에 = 호랑이도 제 말 하면 온다), *azeria baino azkarragoa* (여우보다 더 똑똑한)… 그리고 많은 성씨에도요: Otxoa (늑대), Artzak (곰), Azeri… 동물들은 수 세기 동안 이곳에 있었고, 이름 속에도 살아 있습니다.

@@ -82,7 +82,7 @@ Entara origina, utilize **Nongoa zara?** e respon damb eth lòc + sufix **`-(e)k
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Darrèr de consonanta eth sufix s'adapte ortograficament (*Madril* → *Madrilgoa*). Damb era practica, gessís solet.
+> Darrèr de **-n** o **-l** era *k* deth sufix passe a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Darrèr des autes consonantes contunhe estant *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Damb era practica, gessís solet.
 
 ## Residéncia: Non bizi zara? → ...n bizi naiz
 

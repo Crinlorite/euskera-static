@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" da…'
+  prompt: "\"San Joan sua\" da…"
   options:
-  - Праздник труда
-  - Костёр святого Иоанна
-  - Ужин в ночь святого Иоанна
-  - Рынок святого Иоанна
+    - "Праздник труда"
+    - "Костёр святого Иоанна"
+    - "Ужин в ночь святого Иоанна"
+    - "Рынок святого Иоанна"
   answer: 1
-  explanation: '*Sua* = огонь, костёр. *San Juan sua* — это традиционный костёр 23 июня.'
+  explanation: "*Sua* = огонь, костёр. *San Joan sua* — это традиционный костёр 23 июня."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" означает…'
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: праздник
-  - eu: ospakizuna
-    es: празднование
-  - eu: tradizioa
-    es: традиция
-  - eu: ohitura
-    es: обычай
-  - eu: sua
-    es: огонь / костёр
-  - eu: sukaldaritza
-    es: гастрономия
-  - eu: dantza
-    es: танец
-  - eu: kantua
-    es: песня
-  - eu: bertsolaria
-    es: бертсолари
-  - eu: San Juan sua
-    es: костёр святого Иоанна
-  - eu: Olentzero
-    es: Olentzero (рождественский угольщик)
-  - eu: Korrika
-    es: Korrika (забег в поддержку баскского языка)
-  - eu: aratusteak / inauteriak
-    es: карнавалы
-  - eu: lehen
-    es: раньше
-  - eu: orain
-    es: сейчас
-  - eu: aldatu
-    es: менять / меняться
+    - { eu: "jaia", es: "праздник" }
+    - { eu: "ospakizuna", es: "празднование" }
+    - { eu: "tradizioa", es: "традиция" }
+    - { eu: "ohitura", es: "обычай" }
+    - { eu: "sua", es: "огонь / костёр" }
+    - { eu: "sukaldaritza", es: "гастрономия" }
+    - { eu: "dantza", es: "танец" }
+    - { eu: "kantua", es: "песня" }
+    - { eu: "bertsolaria", es: "бертсолари" }
+    - { eu: "San Joan sua", es: "костёр святого Иоанна" }
+    - { eu: "Olentzero", es: "Olentzero (рождественский угольщик)" }
+    - { eu: "Korrika", es: "Korrika (забег в поддержку баскского языка)" }
+    - { eu: "aratusteak / inauteriak", es: "карнавалы" }
+    - { eu: "lehen", es: "раньше" }
+    - { eu: "orain", es: "сейчас" }
+    - { eu: "aldatu", es: "менять / меняться" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: '23 июня: костры'
-  - eu: Olentzero
-    es: '24 декабря: угольщик'
-  - eu: Korrika
-    es: забег в поддержку баскского языка
-  - eu: Aste Nagusia
-    es: Большая неделя Бильбао
-  - eu: Aratusteak
-    es: карнавал
-  - eu: Santa Ageda
-    es: песнопения по домам
+    - { eu: "San Joan", es: "23 июня: костры" }
+    - { eu: "Olentzero", es: "24 декабря: угольщик" }
+    - { eu: "Korrika", es: "забег в поддержку баскского языка" }
+    - { eu: "Aste Nagusia", es: "Большая неделя Бильбао" }
+    - { eu: "Aratusteak", es: "карнавал" }
+    - { eu: "Santa Agata", es: "песнопения по домам" }
 ---
 
 Этот урок даст вам инструменты, чтобы говорить о **праздниках и обычаях** и **сравнивать эпохи и места** ("раньше... сейчас", "как в X, так и в Y"). Это необходимый словарный запас для любого разговора на культурные темы на уровне А2.
@@ -100,11 +78,11 @@ exercises:
 
 | Дата | Праздник | Краткое описание |
 |---|---|---|
-| 23 июня | *San Juan sua* | Костёр святого Иоанна |
+| 23 июня | *San Joan sua* | Костёр святого Иоанна |
 | 31 декабря | *Urtezahar* | Канун Нового года |
 | 24 декабря | *Olentzero* | Персонаж-угольщик, который приносит подарки |
 | Февраль / март | *Inauteriak / Aratusteak* | Карнавалы |
-| 5 февраля | *Santa Ageda* | Традиционные песни, исполняемые по домам |
+| 5 февраля | *Santa Agata* (popular: *Santa Ageda*) | Традиционные песни, исполняемые по домам |
 | Каждые два года | *Korrika* | Народный забег в поддержку баскского языка |
 | Август | *Aste Nagusia* | Большая неделя Бильбао |
 | Местный (в каждой деревне) | *Herriko jaiak* | Деревенские праздники |
@@ -135,9 +113,9 @@ exercises:
 | Данцари (танцор) | *dantzaria* |
 | Пелотари (игрок в пелоту) | *pilotaria* |
 | Айсколари (рубщик дров (спорт)) | *aizkolaria* |
-| Харриясоцайле (поднимающий камни) | *harrijasotzaileak* |
+| Харри-ясотцайле (тот, кто поднимает камни) | *harri-jasotzailea* |
 
-> **Культурная справка:** *kirol-jaiak* (сельские игры) типичны для праздников: поднятие камней, рубка дров топором, гребля на шлюпках (traineras), перетягивание каната (soka-tira). Это отличительная черта баскской идентичности, и они присутствуют в любой праздничной программе деревни.
+> **Культурная справка:** *herri-kirolak* (сельский спорт) типичны для праздников: поднятие камней, рубка брёвен топором, traineras, sokatira (перетягивание каната). Это отличительная черта баскской идентичности, и они есть в любой праздничной программе деревни.
 
 ## Сравнение прошлого и настоящего: *lehen / orain*
 
@@ -165,7 +143,7 @@ exercises:
 | Ни в X, ни в Y | *Ez X-(e)an, ez Y-(e)an* |
 | Не только X, но и Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Костёр святого Иоанна празднуют как в Доностии, так и в Бильбао.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Костёр святого Иоанна празднуют как в Доностии, так и в Бильбао.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — Korrika проводится как в Южной Стране Басков (Hegoalde), так и в Северной (Iparralde).
 
@@ -175,17 +153,17 @@ exercises:
 
 > **Праздник + когда + где + что делают + почему он особенный**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## Мини-текст для сравнения
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## Диалог: сравнение обычаев
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

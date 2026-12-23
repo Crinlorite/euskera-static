@@ -122,14 +122,14 @@ Unites bu bees: **dund bu bés bu ne**. Kenn du tukki bés bu ne, waaye képp da
 | Koli bi | *paketea* |
 | Tanpoŋ bi | *zigilua* |
 | Yónnee / jot | *bidali / jaso* |
-| Sërtifika | *ziurtagiriarekin* |
+| Sërtifika | *ziurtatua* |
 | Buwat bu pos | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Bëgg naa yónnee koli bii jëm Pamplona. Ñaata la njëg?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Bu doon walla sërtifika?
+> *— **Arrunta ala ziurtatua**?* — Bu doon walla sërtifika?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Baax na. Sëñal fii, ngir Yàlla.
 

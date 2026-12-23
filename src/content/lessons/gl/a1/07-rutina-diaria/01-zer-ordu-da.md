@@ -114,7 +114,7 @@ Para preguntar a hora úsase **Zer ordu da?** ("que hora é?").
 
 ## O sufixo `-ak`
 
-De onde sae ese **-ak** final? É o plural éuscaro (vístelo en *gurasoak*, *aiton-amonak*). Aquí tamén: *bost* (cinco) → *bostak* ("as cincos") + *dira* ("son").
+De onde sae ese **-ak** final? É o plural éuscaro (vístelo en *gurasoak*, *aitona-amonak*). Aquí tamén: *bost* (cinco) → *bostak* ("as cincos") + *dira* ("son").
 
 > **Nota:** moita xente conta a hora do día co reloxo de 12 horas, igual que en galego. Para distinguir a mañá ou a tarde abonda con engadir *goizeko* (da mañá) ou *arratsaldeko* (da tarde) diante: *goizeko zortziak* (as oito da mañá). Verémolo na lección 3.
 

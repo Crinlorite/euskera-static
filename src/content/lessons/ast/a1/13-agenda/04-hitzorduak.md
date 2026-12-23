@@ -99,7 +99,7 @@ Una axenda viva ta llena de cites y compromisos. Esta lleición enséñate a fal
 |---|---|
 | *hitzordua* | cita (acuerdu d'hora con daquién) |
 | *bilera* | xunta |
-| *errebisioa* | revisión (médica, dental) |
+| *osasun-azterketa* | revisión médica |
 | *medikua* | el médicu |
 | *dentista* | dentista |
 | *kontsulta* | consulta |
@@ -110,7 +110,7 @@ Pa «tengo X» úsase'l verbu *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — Tengo xunta.
 - **Hitzordua dut medikuarekin.** — Tengo cita col médicu.
-- **Errebisioa du semearekin.** — Tien revisión col so fíu.
+- **Osasun-azterketa du semearekin.** — Tien revisión médica col so fíu.
 
 > Si quies especificar la hora, cenciellamente añádesla al principiu o a la fin: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Frases típiques pa concretar:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Dar escuses con `-elako`
+## Dar escuses con `-(e)lako`
 
-Cuando refugues daqué, lo natural ye dar la razón col sufixu **-elako** (porque):
+Cuando refugues daqué, lo natural ye dar la razón col sufixu **-(e)lako** (porque), que se pega al verbu conxugáu (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Nun puedo, **porque** tengo que trabayar.
+- *Ezin dut, lan egin behar duda**lako**.* — Nun puedo, **porque** tengo que trabayar.
 - *Ezin dut, gaixorik nago**elako**.* — Nun puedo, **porque** toi malu.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Nun puedo, **porque** tengo que tar con ma.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Nun puedo, **porque** tengo que tar con ma.
 
 > **Nota cultural:** nos euskaltegis y entornos formales acútase *hitzordua* pa cites concretes (médicu, peluquería). Ente amigos ye más natural usar *geratu* + *-ekin*, ensin la pallabra *hitzordua* sacantes que quieras sorrayar que ye daqué formal.

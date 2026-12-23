@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* указывает на приблизительное направление («к», «в сторону»). *Mendirantz* = к горе / в сторону горы.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Из-за друга = lagun___ .
-  answers:
-  - arengatik
-  explanation: Каузативный падеж NORENGATIK = -engatik. *Lagunarengatik* = из-за друга.
+  prompt: "Из-за друга = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Каузативный падеж NORENGATIK. В единственном числе можно и с *-ren-*, и без него: *lagunarengatik* = *lagunagatik* = из-за друга. Во множественном числе *-engatik*: *lagunengatik* = из-за друзей."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: для (получатель, NORENTZAT)
-  - eu: -(r)aino
-    es: до (NORAINO)
-  - eu: -(r)antz
-    es: к, в сторону (NORANTZ)
-  - eu: -engatik
-    es: из-за, по причине (NORENGATIK)
-  - eu: -(e)ko
-    es: из/с (место/время, NONGO/NOIZKO)
-  - eu: niretzat
-    es: для меня
-  - eu: guretzat
-    es: для нас
-  - eu: mendira arte = mendiraino
-    es: до горы
-  - eu: etxerantz
-    es: к дому / в сторону дома
-  - eu: zergatik
-    es: почему? (причина)
-  - eu: Bilboko
-    es: из Бильбао (атрибутив)
-  - eu: gaurko
-    es: сегодняшний
-  - eu: atzoko
-    es: вчерашний
+    - { eu: "-(r)entzat", es: "для (получатель, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "до (NORAINO)" }
+    - { eu: "-(r)antz", es: "к, в сторону (NORANTZ)" }
+    - { eu: "-engatik", es: "из-за, по причине (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "из/с (место/время, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "для меня" }
+    - { eu: "guretzat", es: "для нас" }
+    - { eu: "mendiraino", es: "до горы" }
+    - { eu: "etxerantz", es: "к дому / в сторону дома" }
+    - { eu: "zergatik", es: "почему? (причина)" }
+    - { eu: "Bilboko", es: "из Бильбао (атрибутив)" }
+    - { eu: "gaurko", es: "сегодняшний" }
+    - { eu: "atzoko", es: "вчерашний" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ exercises:
 
 | Существительное | Форма | Русский |
 |---|---|---|
-| niretzat | *niretzat* | для меня |
-| zuretzat | *zuretzat* | для тебя |
-| beretzat / harentzat | *beretzat* | для него/неё |
-| guretzat | *guretzat* | для нас |
-| zuentzat | *zuentzat* | для вас |
-| haientzat | *haientzat* | для них |
+| ni | *niretzat* | для меня |
+| zu | *zuretzat* | для тебя |
+| bera / hura | *beretzat* / *harentzat* | для него/неё |
+| gu | *guretzat* | для нас |
+| zuek | *zuentzat* | для вас |
+| haiek | *haientzat* | для них |
 | Lander | *Landerrentzat* | для Ландера |
 | мама | *amarentzat* | для мамы |
 | друзья | *lagunentzat* | для друзей |
@@ -142,7 +128,7 @@ exercises:
 | К горе / В сторону горы | *mendi**rantz*** |
 | К дому / В сторону дома | *etxe**rantz*** |
 | На юг / В сторону юга | *hego**rantz*** |
-| К тебе / В твою сторону | *zu**rantz*** |
+| К тебе / В твою сторону | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Я направился к дому.
 >
@@ -156,9 +142,9 @@ exercises:
 
 | Существительное | Форма | Русский |
 |---|---|---|
-| nigatik | *nigatik* | из-за меня (причина) |
-| zugatik | *zugatik* | из-за тебя |
-| beragatik / harengatik | *beragatik* | из-за него/неё |
+| ni | *nigatik* | из-за меня (причина) |
+| zu | *zugatik* | из-за тебя |
+| bera / hura | *beragatik* / *harengatik* | из-за него/неё |
 | Lander | *Landerrengatik* | из-за Ландера |
 | мама | *amarengatik* | из-за мамы |
 | любовь | *maitasunarengatik* | из-за любви |
@@ -170,7 +156,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Почему ты это сделал(а)? — Из-за тебя.
 
-> **Примечание:** различайте *-engatik* (причина: «из-за») и *-rentzat* (получатель: «для»). По-русски это тоже разные слова («из-за» / «для»), как и в баскском.
+> **Примечание:** различайте *-engatik* (причина: «из-за», «по вине») и *-rentzat* (адресат: «для»). По-русски это тоже разные слова: *zuregatik egin dut* = я сделал это **из-за** тебя; *zuretzat egin dut* = я сделал это **для** тебя.
 
 ## NONGO / NOIZKO — какого места / момента
 
@@ -184,7 +170,7 @@ exercises:
 | **Завтрашний** экзамен | *Bihar**ko** azterketa* |
 | **Июльский** праздник | *Uztaileko jaia* |
 
-> Это падеж **NONGO/NOIZKO** (-ko / -tako после согласной): «откуда» / «с какого времени» в атрибутивном значении.
+> Это падеж **NONGO/NOIZKO** (-ko после гласной: *Bilboko, etxeko*; -eko после согласной: *uztaileko*; с наречиями — -ko или -go: *gaurko, oraingo*): «откуда» / «с какого времени» в атрибутивном значении.
 
 | Форма | Для чего |
 |---|---|
@@ -206,7 +192,7 @@ exercises:
 | NORANTZ | -rantz | куда? / в каком направлении? | *etxerantz* |
 | NORENGATIK | -engatik | из-за кого/чего? | *euriagatik* |
 | NONGO | -ko | откуда (определение)? | *Donostiako* |
-| NOIZKO | -ko / -tako | с какого времени? / какой? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | с какого времени? / какой? | *gaurko, atzoko, oraingo* |
 
 ## Обобщающий мини-текст
 
@@ -231,9 +217,9 @@ exercises:
 | NORAINO | докуда? | -raino | *etxeraino* |
 | NORANTZ | куда? / в каком направлении? | -rantz | *etxerantz* |
 | NORENGATIK | из-за кого? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | инструменталис | -z | *etxez* |
+| ZEREZ / ZERTAZ | инструменталис | -z | *etxez* |
 | -RIK | партитив (отрицание) | -rik | *etxerik (ez dago)* |
 
-> **Задание A2:** напишите по предложению с каждым падежом, используя существительное *Garazi*. Вы увидите, как весь механизм баскского языка работает на примере одного человека.
+> **Задание A2:** напишите по предложению с каждым падежом, используя существительное *herri* (деревня). Вы увидите, как весь механизм баскского языка работает на примере одного слова.
 
 > **Педагогическое примечание:** эти склонения — «дверь на уровень B1»: если вы их освоите, то сможете строить предложения, богатые информацией (пункт назначения, причина, определение, направление). На уровне B1 углубляются абстрактные употребления и добавляются ещё несколько падежей (инструменталис с причинным значением, расширенный партитив).

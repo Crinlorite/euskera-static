@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* provine din *arrain* (pește). Sufixul *-ra* indică destinația: "merg la pescărie".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: Măcelăria = ___ (cuvântul complet, la singular cu articol).
-  answers:
-  - harategia
-  - Harategia
-  explanation: Din *haragi* (carne) + *-tegi* (loc, variantă a *-degi*) + *-a* (articol).
+  prompt: "Măcelăria = ___ (cuvântul complet, la singular cu articol)."
+  answers: ["harategia", "Harategia"]
+  explanation: "Din *haragi* (carne) + *-tegi* (loc; în unele cuvinte, după *n* sau *l*, este *-degi*) + *-a* (articol)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Când mergi la cumpărături în Euskal Herria, fiecare produs are de obicei mag
 | *hipermerkatua* | hipermarket | suprafețe mari |
 | *azoka* / *plaza* | piață / piață publică | diverse tarabe |
 
-## Indiciul ascuns: *-degi*
+## Indiciul ascuns: *-tegi* / *-degi*
 
-Multe denumiri de magazine se termină în **-degi**, un sufix vechi care înseamnă "loc unde există…":
+Multe denumiri de magazine se termină în **-tegi** (sau **-degi** după *n* sau *l*, ca în *okindegi* și *arrandegi*), un sufix vechi care înseamnă "loc unde există…":
 
 - *ogi* (pâine) → **okindegia** (brutărie)
 - *haragi* (carne) → **harategia** (măcelărie)
 - *arrain* (pește) → **arrandegia** (pescărie)
 - *gozo* (dulce) → **gozotegia** (cofetărie)
 
-> Când descoperi modelul *-degi*, vei putea recunoaște alte magazine chiar dacă nu le-ai mai văzut înainte.
+> Când descoperi modelul *-tegi* / *-degi*, vei putea recunoaște alte magazine chiar dacă nu le-ai mai văzut înainte.
 
 ## Alte locuri utile
 

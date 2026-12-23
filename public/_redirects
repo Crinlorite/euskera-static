@@ -6,3 +6,23 @@
 # Hay enlaces publicados a la ruta vieja (TikTok del 8-oct), así que redirige para siempre.
 /app/aprenza-beta/:idioma/  https://aprenza.app/beta  301
 /app/aprenza-beta/:idioma   https://aprenza.app/beta  301
+
+# Hiztegia (23-dic-2026): palabras que pasan a su forma recomendada. La ficha vieja
+# estaba indexada, así que lleva a la nueva. extraer_hiztegia.mjs lee estas líneas:
+# el destino de una redirección tiene siempre ficha propia.
+/es/hiztegia/ardo-gorria/  /es/hiztegia/ardo-beltza/  301
+/es/hiztegia/ardo-gorria   /es/hiztegia/ardo-beltza/  301
+/es/hiztegia/ezin-naiz/  /es/hiztegia/ezin-naiz-etorri/  301
+/es/hiztegia/ezin-naiz   /es/hiztegia/ezin-naiz-etorri/  301
+/es/hiztegia/koadrila/  /es/hiztegia/kuadrilla/  301
+/es/hiztegia/koadrila   /es/hiztegia/kuadrilla/  301
+/es/hiztegia/kotxez/  /es/hiztegia/autoz/  301
+/es/hiztegia/kotxez   /es/hiztegia/autoz/  301
+/es/hiztegia/orduro/  /es/hiztegia/orduero/  301
+/es/hiztegia/orduro   /es/hiztegia/orduero/  301
+/es/hiztegia/razioa/  /es/hiztegia/errazioa/  301
+/es/hiztegia/razioa   /es/hiztegia/errazioa/  301
+/es/hiztegia/ziurtagiriarekin/  /es/hiztegia/ziurtatua/  301
+/es/hiztegia/ziurtagiriarekin   /es/hiztegia/ziurtatua/  301
+/es/hiztegia/zortzi-orduro/  /es/hiztegia/zortzi-orduan-behin/  301
+/es/hiztegia/zortzi-orduro   /es/hiztegia/zortzi-orduan-behin/  301

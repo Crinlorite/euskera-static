@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (Basque pelota) is played in the *frontoia*. The others: swimming, cycling, and rowing.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: I train twice a week = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = to train (also *entrenatu*). *Astean bitan* = twice a week.'
+  prompt: "I train twice a week = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = to train; it takes NOR: entrenatzen naiz. *Astean bitan* = twice a week."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: I know how to swim quite well = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = to swim; with *jakin*: igeri dakit (I know how to swim). Like *hitz egiten dakit* — skills with JAKIN.'
+  prompt: "I know how to swim quite well = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = to swim; with *jakin*: igeri dakit (I know how to swim); also *igerian dakit*. Like *hitz egiten dakit* — skills with JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ Second stop in the unit: **sports** — the ones you do and the ones you watch. 
 |---|---|
 | *pilota* | Basque pelota, in the *frontoia* |
 | *arrauna* | rowing — the *traineras* and the Flag of La Concha |
-| *herri kirolak* | rural sport: *aizkora* (axe), *harri-jasotzea* (stone), *soka-tira* |
+| *herri kirolak* | rural sport: *aizkora* (axe), *harri-jasotzea* (stone), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — On Saturday there's a pelota match at the town's fronton.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — In September we watch the regattas: let's go cheer for our town's trainera!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — In September we watch the regattas: let's go cheer for our town's trainera!
 
 ## Practice: the verbs
 

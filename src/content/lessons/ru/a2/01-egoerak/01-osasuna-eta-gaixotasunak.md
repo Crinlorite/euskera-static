@@ -101,7 +101,7 @@ exercises:
 
 ## Как сказать «я болен»
 
-В баскском языке есть две распространённые формы:
+В баскском языке есть несколько распространённых форм:
 
 - **Gaixorik nago.** — Я болен/больна. (конкретное состояние, с глаголом *egon*)
 - **Ez nago ondo.** — Я не в порядке / Мне нехорошо.
@@ -149,7 +149,7 @@ exercises:
 | Что с вами? / Что у вас? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | С каких пор? | *Noiztik?* |
 | Болит? | *Min ematen dizu?* |
-| Принимайте по таблетке каждые восемь часов | *Hartu pilula bat zortzi orduro* |
+| Принимайте по таблетке каждые восемь часов | *Hartu pilula bat zortzi orduan behin* |
 | Отдыхайте | *Hartu atseden* |
 | Приходите через неделю | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ exercises:
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Культурная справка:** в Стране Басков *"botikaria"* (фармацевт) во многих маленьких городках до сих пор является первым, к кому обращаются с лёгкими проблемами: простудой, укусами, головокружением. Аптека выполняет роль фильтра перед обращением к семейному врачу.

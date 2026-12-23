@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = dinaa dem. Futir dañu koy tabax ak partisip + *-go* (joan → joango) ak jëf ju taxaw ci prezan.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Ban mooy futir bu baax bu "egin" (def)?
+  prompt: "Ban mooy futir bu baax bu \"egin\" (def)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Partisip yu jeex ci *-n* dañuy jël *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* am na ci làkk bu Navarra-Lapurdi, waaye bu njëkk bi nuy jàng jëfandikoo na *egingo*.)'
+  explanation: "Partisip yu jeex ci *-n* dañuy jël *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, melo bu Navarra ak Iparralde, batua itam la bu baax; ci kurs bii *egingo* lañuy jëfënte, bu gëna yaatu.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Mottali: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ Ba tay xam nga wax prezan ak pase. Unites bii ubbi na bunt bu ñetteel: **futir*
 | **-n** | **-go** (n bi des na) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | bat walla konsonan (li ci des) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Kàddu ci làkk bu gox:** ci Navarra ak Iparralde dinga dégg *eginen, joanen* (-en ci wàllu -go). Baax na ci làkk yooyu; ci bu njëkk bu kurs bii **-go** lañu jëfandikoo.
+> **Kàddu ci làkk bu gox:** ci Navarra ak Iparralde dinga dégg *eginen, joanen* (-en ci wàllu -go). Batua itam la bu baax (ndomb 85 bu Euskaltzaindia); ci kurs bii **-go** lañu jëfandikoo, melo bu gëna yaatu.
 
 ## Ñett yu mag: izan, ukan, egon
 

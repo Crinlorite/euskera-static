@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — 半過去と進行相
+title: "Iragan ez-burutua — 半過去と進行相"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: A2レベルの重要な対立です：partizipioa = 一回きりの出来事；-tzen + 過去の助動詞 = 習慣または進行中の行動。
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: 子供の頃サッカーをしていました = *Txikitan futbolean* ___ *nuen*.
-  answers:
-  - jokatzen
-  explanation: 過去の習慣には、動詞の *-tzen* 形 + 過去の助動詞を使います。
+  prompt: "子供の頃サッカーをしていました = *Txikitan futbolean* ___ *nuen*."
+  answers: ["jokatzen", "egiten"]
+  explanation: "過去の習慣には、動詞の *-tzen* 形 + 過去の助動詞を使います。*Jokatu* = （スポーツを）する：*futbolean jokatzen nuen*。*futbolean egiten nuen* も使えます。"
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: 彼が来たとき私は食べていました = *Jaten ari* ___ *etorri zenean*.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: 行った（一回）
-  - eu: Joaten nintzen
-    es: 行っていた（習慣）
-  - eu: Joan nuen autoa
-    es: （無効）
-  - eu: Joaten ari nintzen
-    es: 向かっている途中だった
-  - eu: Bizi nintzen Bilbon
-    es: ビルバオに住んでいた
-  - eu: Bilbora joan nintzen atzo
-    es: 昨日ビルバオに行った
+    - { eu: "Joan nintzen", es: "行った（一回）" }
+    - { eu: "Joaten nintzen", es: "行っていた（習慣）" }
+    - { eu: "Joan naiz", es: "行った" }
+    - { eu: "Joaten ari nintzen", es: "向かっている途中だった" }
+    - { eu: "Bizi nintzen Bilbon", es: "ビルバオに住んでいた" }
+    - { eu: "Bilbora joan nintzen atzo", es: "昨日ビルバオに行った" }
 ---
 
-バスク語の**半過去** (*iragan ez burutua*) は、大まかに言うと、日本語の「（よく）食べていた・住んでいた・行っていた・働いていた」に相当します。次のようなことを語るのに使います：
+バスク語の**半過去** (*iragan ez-burutua*) は、大まかに言うと、日本語の「（よく）食べていた・住んでいた・行っていた・働いていた」に相当します。次のようなことを語るのに使います：
 
 - **過去の習慣**（習慣的にしていたこと）。
 - **描写**（どうだったか、どこに住んでいたか、何を持っていたか）。
@@ -111,14 +104,16 @@ exercises:
 
 | 人称代名詞 | 半過去 | 日本語 |
 |---|---|---|
-| ni | *…tzen* **nintzen** | 私は行っていた・だった・住んでいた |
+| ni | *…tzen* **nintzen** | 私は行っていた |
 | zu | *…tzen* **zinen** | 君は行っていた |
-| hura | *…tzen* **zen** | 行っていた・だった |
-| gu | *…tzen* **ginen** | 私たちは行っていた・だった |
+| hura | *…tzen* **zen** | 行っていた |
+| gu | *…tzen* **ginen** | 私たちは行っていた |
 | zuek | *…tzen* **zineten** | 君たちは行っていた |
 | haiek | *…tzen* **ziren** | 彼らは行っていた |
 
 > *Garai hartan Donostian **bizi nintzen**.* — その頃、私はサン・セバスティアンに住んでいました。
+>
+> 注意：*bizi* は *-tzen* を付けません（*bizi naiz* → *bizi nintzen*、住んでいた）。「だった」は単に *nintzen* です（*irakasle nintzen*、教師だった）。
 
 ## 助動詞NOR-NORKとの活用（他動詞）
 
@@ -133,12 +128,12 @@ exercises:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — 父は毎週日曜日に特別な夕食を準備していました。
 
-## Burutua vs ez burutua: 重要な対立
+## Burutua vs ez-burutua: 重要な対立
 
 | 種類 | 形 | 意味 |
 |---|---|---|
 | Burutua (完了) | partizipioa + 過去の助動詞 | 一回きりの、完結した出来事 |
-| Ez burutua (半過去) | -tzen + 過去の助動詞 | 習慣または進行中の行動 |
+| Ez-burutua (半過去) | -tzen + 過去の助動詞 | 習慣または進行中の行動 |
 
 比べてみましょう：
 
@@ -182,9 +177,9 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — 昨日、イラティの家に行き、コーヒーを飲み、12時に帰りました。
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 以前は毎週イラティの家に行っていました。そこでコーヒーを飲み、長く話していました。
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 以前は毎週イラティの家に行っていました。そこでコーヒーを飲み、長く話していました。
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — 昨日、私たちがコーヒーを飲んでいると、電話が鳴りました。
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — 昨日、私たちがコーヒーを飲んでいると、電話が鳴りました。
 
 ## よくある間違い
 
@@ -192,4 +187,4 @@ exercises:
 2. **何にでも *ari* を付けようとしないでください**：バスク語では、半過去が描写的な過去の用法の多くをカバーしており、*ari* を追加する必要はありません。
 3. **助動詞は**分詞 (*partizipio*) と同じです (*nintzen, nuen*)。変わるのは主動詞の形だけです。
 
-> **実践的なまとめ：** 文が「何が起こったか？」という問いに答えるなら → *partizipio + 助動詞* (burutua)。「習慣的に何をしていたか？」または「どうだったか？」に答えるなら → *-tzen + 過去の助動詞* (ez burutua)。「その瞬間、何をしていたか？」に答えるなら → *-tzen ari + izan の過去形* (puntukaria)。
+> **実践的なまとめ：** 文が「何が起こったか？」という問いに答えるなら → *partizipio + 助動詞* (burutua)。「習慣的に何をしていたか？」または「どうだったか？」に答えるなら → *-tzen + 過去の助動詞* (ez-burutua)。「その瞬間、何をしていたか？」に答えるなら → *-tzen ari + izan の過去形* (puntukaria)。

@@ -27,14 +27,14 @@ exercises:
     es: sacar o lixo
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Como dis "fregar os pratos"?
+  prompt: "Como dis \"fregar os pratos\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (literalmente "limpar os pratos") = fregar. Tamén se di "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (literalmente \"limpar os pratos\") = fregar. Tamén se di \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" é...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: as tarefas domésticas
-  - eu: garbitu
-    es: limpar
-  - eu: prestatu
-    es: preparar
-  - eu: jaso
-    es: recoller
-  - eu: lisatu
-    es: pranchar
-  - eu: ohea jantzi
-    es: facer a cama
-  - eu: ontziak garbitu
-    es: fregar os pratos
-  - eu: harrikoa egin
-    es: fregar (expresión)
-  - eu: arropa lisatu
-    es: pranchar a roupa
-  - eu: arropa zabaldu
-    es: tender a roupa
-  - eu: zaborra atera
-    es: sacar o lixo
-  - eu: erosketak egin
-    es: facer a compra
-  - eu: xurgagailua pasa
-    es: pasar a aspiradora
-  - eu: bazkaria prestatu
-    es: preparar a comida
-  - eu: txakurra paseatu
-    es: pasear o can
-  - eu: Nork egiten du?
-    es: Quen o fai?
-  - eu: egunero
-    es: todos os días
-  - eu: astean behin
-    es: unha vez por semana
+    - { eu: "etxeko lanak", es: "as tarefas domésticas" }
+    - { eu: "garbitu", es: "limpar" }
+    - { eu: "prestatu", es: "preparar" }
+    - { eu: "jaso", es: "recoller" }
+    - { eu: "lisatu", es: "pranchar" }
+    - { eu: "ohea jantzi", es: "facer a cama" }
+    - { eu: "ontziak garbitu", es: "fregar os pratos" }
+    - { eu: "harrikoa egin", es: "fregar (expresión)" }
+    - { eu: "arropa lisatu", es: "pranchar a roupa" }
+    - { eu: "arropa zabaldu", es: "tender a roupa" }
+    - { eu: "zaborra atera", es: "sacar o lixo" }
+    - { eu: "erosketak egin", es: "facer a compra" }
+    - { eu: "xurgagailua pasatu", es: "pasar a aspiradora" }
+    - { eu: "bazkaria prestatu", es: "preparar a comida" }
+    - { eu: "txakurra paseatu", es: "pasear o can" }
+    - { eu: "Nork egiten du?", es: "Quen o fai?" }
+    - { eu: "egunero", es: "todos os días" }
+    - { eu: "astean behin", es: "unha vez por semana" }
 ---
 
 Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tarefas da casa). En éuscaro, os verbos adoitan darse en forma de **participio** (`-tu`, `-i`, `-n`), que é a forma "de dicionario": *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tare
 |---|---|
 | Facer a cama | *ohea jantzi* |
 | Fregar os pratos | *ontziak garbitu* / *harrikoa egin* |
-| Pasar a aspiradora | *xurgagailua pasa* |
+| Pasar a aspiradora | *xurgagailua pasatu* |
 | Tender a roupa | *arropa zabaldu* |
 | Pranchar a roupa | *arropa lisatu* |
 | Limpar o baño | *komuna garbitu* |
@@ -125,7 +107,7 @@ Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tare
 
 ## Da forma de dicionario ao presente habitual
 
-Cando unha acción se repite habitualmente (todos os días, cada semana…), o verbo cambia á forma con `-tzen` + o auxiliar **dut/duzu/du…** (que xa coñeces de *ukan*):
+Cando unha acción se repite habitualmente (todos os días, cada semana…), o verbo cambia á forma con `-tzen` ou `-ten` (a que viches na unidade 7) + o auxiliar **dut/duzu/du…** (que xa coñeces de *ukan*):
 
 | Persoa | Exemplo | Galego |
 |---|---|---|
@@ -134,7 +116,7 @@ Cando unha acción se repite habitualmente (todos os días, cada semana…), o v
 | Berak | *Aitak bazkaria **prestatzen du**.* | O meu pai prepara a comida. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nós facemos a compra. |
 
-> Nesta lección non fai falta dominar a conxugación. Fica co padrón **`-tzen` + dut/du** para falar da rutina.
+> Nesta lección non fai falta dominar a conxugación. Fica co padrón **`-t(z)en` + dut/du** para falar da rutina.
 
 ## Frecuencia
 

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (entà començar) + *entsalada hartuko dut* (prenerè ensalada). Estructura tipica.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"Entà jo, eth peish" se ditz…'
+  prompt: "\"Entà jo, eth peish\" se ditz…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "entà jo" (destinatari). Ei era formula naturau a l''ora de demanar ena taula compartida.'
+  explanation: "*Niretzat* — \"entà jo\" (destinatari). Ei era formula naturau a l'ora de demanar ena taula compartida."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Entà demanar "e entà tu?" ath ton acompanhant = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Qué vòs?
-  - eu: Zer hartuko duzu?
-    es: Qué vas a préner?
-  - eu: Hartuko dut...
-    es: Vau a préner...
-  - eu: Niretzat...
-    es: Entà jo...
-  - eu: Eta zuretzat?
-    es: E entà tu?
-  - eu: Hasteko...
-    es: Entà començar...
-  - eu: Bigarrenerako...
-    es: De dusau...
-  - eu: Postrerako...
-    es: De pòstre...
-  - eu: Edateko, ardo gorria
-    es: Entà béuer, vin nere
-  - eu: Nahiago dut...
-    es: Estimi mès...
-  - eu: Ez dut nahi
-    es: Non vòli
-  - eu: Ez zait gustatzen
-    es: Non me shaute
+    - { eu: "Zer nahi duzu?", es: "Qué vòs?" }
+    - { eu: "Zer hartuko duzu?", es: "Qué vas a préner?" }
+    - { eu: "Hartuko dut...", es: "Vau a préner..." }
+    - { eu: "Niretzat...", es: "Entà jo..." }
+    - { eu: "Eta zuretzat?", es: "E entà tu?" }
+    - { eu: "Hasteko...", es: "Entà començar..." }
+    - { eu: "Bigarrenerako...", es: "De dusau..." }
+    - { eu: "Postrerako...", es: "De pòstre..." }
+    - { eu: "Edateko, ardo beltza", es: "Entà béuer, vin nere" }
+    - { eu: "Nahiago dut...", es: "Estimi mès..." }
+    - { eu: "Ez dut nahi", es: "Non vòli" }
+    - { eu: "Ez zait gustatzen", es: "Non me shaute" }
 ---
 
 Aguesta leçon recuelh es formules entà demanar ena taula: estructurar lehen/bigarren/postrea, díder "entà jo" e mostrar preferéncies.
@@ -131,10 +119,10 @@ Exemple complet:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Nòta culturau:** en restaurants petits ei fòrça frequent qu'un comensau demane per tot eth grop (*Niretzat legatza eta beretzat haragia* — entà jo lúcia e entà eth/era carn). Per açò *niretzat / zuretzat / beretzat* son paraules fòrça utiles dès eth prumèr dia.

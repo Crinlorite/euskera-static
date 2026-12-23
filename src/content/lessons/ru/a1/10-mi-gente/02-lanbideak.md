@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" — это механик, он обычно работает в мастерских с машинами.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Я студент = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = студент. Помните: в баскском языке «я X» говорится как «Ni X-a naiz», где к существительному добавляется артикль «-a».'
+  prompt: "Я студент = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = студент. Помните: в баскском языке «я X» говорится как «Ni X-a naiz», где к существительному добавляется артикль «-a»."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ exercises:
 
 - **`-ari` / `-lari`** → «тот/та, кто занимается...»: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → «тот/та, кто делает...»: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → «хранитель/ница...»: *erizain* (ухаживающий/ая за больными = медбрат/медсестра), *atezaina* (привратник/ца).
+- **`-zain`** → «хранитель/ница...»: *erizain* (ухаживающий/ая за больными = медбрат/медсестра), *atezaina* (привратник/ца).
 - **`-tzaile`** → продуктивная форма: *saltzailea* (продавец/щица), *suhiltzailea* (пожарный).
 
 Умение распознавать эти суффиксы поможет вам **угадывать** новые профессии без словаря.

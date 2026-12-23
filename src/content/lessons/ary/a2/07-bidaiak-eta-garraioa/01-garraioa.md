@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: فالتران
-  - eu: autobusez
-    es: فالطوبيس
-  - eu: hegazkinez
-    es: فالطيارة
-  - eu: kotxez
-    es: فالطوموبيل
-  - eu: oinez
-    es: على رجلي
-  - eu: bizikletaz
-    es: فالبشكليط
+    - { eu: "trenez", es: "فالتران" }
+    - { eu: "autobusez", es: "فالطوبيس" }
+    - { eu: "hegazkinez", es: "فالطيارة" }
+    - { eu: "autoz", es: "فالطوموبيل" }
+    - { eu: "oinez", es: "على رجلي" }
+    - { eu: "bizikletaz", es: "فالبشكليط" }
 ---
 
 كاتبدا الوحدة ديال السفر. أول محطة: **وسائل النقل** والأفعال باش تستعملهم. بالـ instrumental *-z* اللي عرفتي فـ A1، باش تقول "فالتران" ولا "فالبشكليط" غير زيد لاحقة.
@@ -100,7 +94,7 @@ exercises:
 | الطوبيس | *autobusa* | *autobusez* |
 | الطيارة | *hegazkina* | *hegazkinez* |
 | البابور | *itsasontzia* | *itsasontziz* |
-| الطوموبيل | *kotxea / autoa* | *kotxez / autoz* |
+| الطوموبيل | *autoa* (coloquial: *kotxea*) | *autoz* |
 | البشكليط | *bizikleta* | *bizikletaz* |
 | على رجلي | — | *oinez* |
 

@@ -32,16 +32,14 @@ exercises:
   explanation: 'В *pilota* (баскскую пелоту) играют на *frontoia*. Остальные: плавание, велоспорт и гребля.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Я тренируюсь два раза в неделю = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = тренироваться (также *entrenatu*). *Astean bitan* = два раза в неделю.'
+  prompt: "Я тренируюсь два раза в неделю = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = тренироваться; идёт с NOR: entrenatzen naiz. *Astean bitan* = два раза в неделю."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Я довольно хорошо умею плавать = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = плавать; с *jakin*: igeri dakit (я умею плавать). Как и в *hitz egiten dakit* — навыки с JAKIN.'
+  prompt: "Я довольно хорошо умею плавать = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = плавать; с *jakin*: igeri dakit (я умею плавать); также *igerian dakit*. Как и в *hitz egiten dakit* — навыки с JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ exercises:
 |---|---|
 | *pilota* | баскская пелота, играют на *frontoia* |
 | *arrauna* | гребля — лодки *traineras* и флаг Ла-Конча |
-| *herri kirolak* | сельский спорт: *aizkora* (топор), *harri-jasotzea* (камень), *soka-tira* |
+| *herri kirolak* | сельский спорт: *aizkora* (топор), *harri-jasotzea* (камень), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — В субботу в городском фронтоне будет матч по пелоте.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — В сентябре мы смотрим регаты: болеть за лодку-трейнеру нашего города!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — В сентябре мы смотрим регаты: болеть за лодку-трейнеру нашего города!
 
 ## Практика: глаголы
 

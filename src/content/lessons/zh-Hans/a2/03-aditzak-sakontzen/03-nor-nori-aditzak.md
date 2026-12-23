@@ -175,7 +175,7 @@ A2 级别最有用的句式之一：
 | 我忘记了 | *Ahaztu zait* |
 | 我忘记带钥匙了 | *Giltzak ahaztu zaizkit* |
 | 他/她什么都忘 | *Dena ahazten zaio* |
-| 你别忘了！ | *Ez zaizula ahaztu!* |
+| 你别忘了！ | *Ez ahaztu!* |
 
 ## 迷你对话
 
@@ -191,6 +191,6 @@ A2 级别最有用的句式之一：
 
 1. **这里没有作格主语。** 不要说 *\*Nik gustatzen dut*（这是一个非常常见的错误）：正确的说法是 *Niri gustatzen zait*。人不是动作的执行者。
 2. **NOR 的一致性。** 如果事物是复数，助动词也要用复数形式：*zaizkit, zaizkio, zaizkigu...*
-3. **一些地区使用其他变体**（例如在 *hitano* 口语中的 *zaidak, zaidan*），但在标准巴斯克语 (*batua*) 中，标准形式是表中的那些。
+3. **此外还有一种亲近的称呼，*hitanoa* 或 *hika***，有自己的形式（*zait* → *zaidak / zaidan*，视对男性还是女性说话而定）。它也是 *batua*，但只在非常亲近的人之间使用；在 A2 阶段，知道它存在并使用表中的形式就够了。
 
 > **文化小贴士：** 说巴斯克语的人通常会（善意地）频繁使用 *iruditzen zait* 来谨慎地表达观点，例如：*interesgarria iruditzen zait*（我觉得很有趣），*bitxia iruditzen zait*（我觉得很奇怪），*ez zait ondo iruditzen*（我觉得不太好）。这相当于巴斯克语中委婉表达的“我觉得……”。

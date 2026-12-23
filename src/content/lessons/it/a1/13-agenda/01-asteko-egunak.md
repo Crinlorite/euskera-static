@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — fine settimana, letteralmente "la fine della settimana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Vado in palestra il lunedì" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* nei giorni = "il". *Astelehenean* — "il lunedì".'
+  prompt: "\"Vado al centro sportivo il lunedì\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* nei giorni = \"il\". *Astelehenean* — \"il lunedì\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Tutti i lunedì" = ___'
@@ -105,7 +103,7 @@ Prima di parlare di piani e agenda, ripassiamo i giorni della settimana e impari
 | *larunbata* | sabato | larun + bata |
 | *igandea* | domenica | giorno festivo storico |
 
-> **Consiglio mnemonico:** la parola **aste** (settimana) appare all'inizio dei giorni lavorativi. *Astelehen-, astear-, asteazken-* quasi contano ad alta voce l'inizio, la metà e la fine della settimana.
+> **Consiglio mnemonico:** la parola **aste** (settimana) appare all'inizio dei giorni lavorativi. *Astelehen-, astearte-, asteazken-* quasi contano ad alta voce l'inizio, la metà e la fine della settimana.
 
 ## Dire "il lunedì" — suffisso `-(e)an`
 
@@ -117,7 +115,7 @@ Per datare un evento si aggiunge `-(e)an` al giorno:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Per una frequenza regolare:
 - *larunbatero* — tutti i sabati
 - *egunero* — tutti i giorni
 - *astero* — tutte le settimane
-- *astebururo* — tutti i fine settimana
+- *asteburuero* — tutti i fine settimana
 
 ## Giorno + attività: esempi
 
 | Basco | Italiano |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Il lunedì vado in palestra. |
+| *Astelehenean kiroldegira noa.* | Il lunedì vado al centro sportivo. |
 | *Asteartean euskara klasea dut.* | Il martedì ho lezione di basco. |
 | *Ostiralean parranda egiten dugu.* | Il venerdì usciamo a fare festa. |
 | *Larunbatean familiaren etxera joango naiz.* | Sabato andrò a casa della famiglia. |

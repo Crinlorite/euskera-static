@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (ngir tambali) + *entsalada hartuko dut* (dinaa jël salaad). Dogu bu faral.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"Ci man, jën" dees na ko wax…'
+  prompt: "\"Ci man, jën\" dees na ko wax…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "ci man" (ki ñuy jagleel). Kàddu bu yomb la bu ñuy laaj ci taabal bu ñu bokk.'
+  explanation: "*Niretzat* — \"ci man\" (ki ñuy jagleel). Kàddu bu yomb la bu ñuy laaj ci taabal bu ñu bokk."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Ngir laaj "yow nag?" ci sa moroom = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Lan nga bëgg?
-  - eu: Zer hartuko duzu?
-    es: Lan ngay jël?
-  - eu: Hartuko dut...
-    es: Dinaa jël...
-  - eu: Niretzat...
-    es: Ci man...
-  - eu: Eta zuretzat?
-    es: Yow nag?
-  - eu: Hasteko...
-    es: Ngir tambali...
-  - eu: Bigarrenerako...
-    es: Ci plaat bu ñaareel...
-  - eu: Postrerako...
-    es: Ci deseer...
-  - eu: Edateko, ardo gorria
-    es: Ngir naan, sàngara su xonq
-  - eu: Nahiago dut...
-    es: Gënaa bëgg...
-  - eu: Ez dut nahi
-    es: Bëgguma
-  - eu: Ez zait gustatzen
-    es: Neexuma
+    - { eu: "Zer nahi duzu?", es: "Lan nga bëgg?" }
+    - { eu: "Zer hartuko duzu?", es: "Lan ngay jël?" }
+    - { eu: "Hartuko dut...", es: "Dinaa jël..." }
+    - { eu: "Niretzat...", es: "Ci man..." }
+    - { eu: "Eta zuretzat?", es: "Yow nag?" }
+    - { eu: "Hasteko...", es: "Ngir tambali..." }
+    - { eu: "Bigarrenerako...", es: "Ci plaat bu ñaareel..." }
+    - { eu: "Postrerako...", es: "Ci deseer..." }
+    - { eu: "Edateko, ardo beltza", es: "Ngir naan, sàngara su xonq" }
+    - { eu: "Nahiago dut...", es: "Gënaa bëgg..." }
+    - { eu: "Ez dut nahi", es: "Bëgguma" }
+    - { eu: "Ez zait gustatzen", es: "Neexuma" }
 ---
 
 Njàng bii boole na kàddu yi ngir laaj ci taabal: dogal lehen/bigarren/postrea, wax "ci man" ak wone li nga gëna bëgg.
@@ -131,10 +119,10 @@ Misaal bu mat:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Kàddu ci aada:** ci restoraŋ yu tuuti, lu bare la benn ki lekk di laaj ngir mbootaay mi lépp (*Niretzat legatza eta beretzat haragia* — ci man merluus, ci moom yàpp). Loolu moo tax *niretzat / zuretzat / beretzat* ay baat yu am solo lool lañu, dale bés bu njëkk.

@@ -128,7 +128,7 @@ Era formula basica ei **(referéncia)-(r)en + posicion**. Era referéncia pren e
 | **elizaren atzean** | darrèr dera glèisa |
 | **parkearen ondoan** | ath costat deth parc |
 | **kutxaren barruan** | laguens dera caisha |
-| **bi mendien artean** | entre dues montanhes |
+| **bi mendien artean** | entre es dues montanhes |
 
 Patron: era referéncia va prumèr, **demús** era posicion. Ei exactament ath revèrs que er aranés.
 
@@ -142,7 +142,7 @@ Patron: era referéncia va prumèr, **demús** era posicion. Ei exactament ath r
 
 ## Advèrbis de lòc: hemen / hor / han
 
-Entà senhalar de forma rapida i a tres advèrbis — e, atencion, son **tres distàncies**, non dues coma en aranés:
+Entà senhalar de forma rapida i a tres advèrbis — son **tres distàncies**:
 
 | Basc | Aranés | Quan |
 |---|---|---|

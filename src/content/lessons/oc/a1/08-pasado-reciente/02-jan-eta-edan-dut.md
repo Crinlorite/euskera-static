@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (léger) + "dut" (jo + objècte) = "è legit". Sense eth -tzen marque eth passat recent.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Quin diries "Mikel a dejunat en casa"?
+  prompt: "Quin diries \"Mikel a dejunat en casa\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* ei transitiu (pòrte un objècte implicit: eth dejunar). Eth subjècte va damb NORK (-k): *Mikelek*; er auxiliar ei *du*.'
+  explanation: "En Hegoalde *gosaldu* ei transitiu (pòrte un objècte implicit: eth dejunar). Eth subjècte va damb NORK (-k): *Mikelek*; er auxiliar ei *du*. En Iparralde va damb *da* e sense -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Auem crompat pan = Ogia erosi ___.

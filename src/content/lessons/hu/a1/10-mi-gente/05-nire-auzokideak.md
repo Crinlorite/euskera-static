@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Ha egy egyedül élő idős szomszédasszonyt mutatsz be, melyik sorrend a legtermészetesebb?
+  prompt: "Ha egy egyedül élő idős szomszédasszonyt mutatsz be, melyik sorrend a legtermészetesebb?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Először bemutatod (Hau X da), aztán adatokat teszel hozzá (Bera Y da), végül elmondod, mit csinál (Bera Z egiten du).
+  explanation: "Először bemutatod (Hau X da), aztán adatokat teszel hozzá (Bera Y da), végül elmondod, mit csinál (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: A "Nire bizilaguna 75 urteko jubilatua da" jelentése…
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = egy 75 éves nyugdíjas. Szerkezet: az "X-eko Y" életkort/jellemzőt jelöl + főnév.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: A szomszédaim kedvesek = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: Az "Atseginak" és a "jatorrak" a két leggyakoribb melléknév a "kedvesek/rokonszenvesek" jelentésre, többes számban.
+  prompt: "A szomszédaim kedvesek = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "Az \"Atseginak\" és a \"jatorrak\" a két leggyakoribb melléknév a \"kedvesek/rokonszenvesek\" jelentésre, többes számban. A \"sinpatikoak\" is jó."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

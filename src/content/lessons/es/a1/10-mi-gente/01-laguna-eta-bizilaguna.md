@@ -17,7 +17,7 @@ exercises:
       - { eu: ikaskidea, es: compañero/a de clase }
       - { eu: lankidea, es: compañero/a de trabajo }
       - { eu: ezaguna, es: conocido/a }
-      - { eu: koadrila, es: cuadrilla / grupo de amigos }
+      - { eu: kuadrilla, es: cuadrilla / grupo de amigos }
   - id: ex-10-01-mc1
     type: multiple-choice
     prompt: '¿Quién es tu "bizilaguna"?'
@@ -33,8 +33,8 @@ exercises:
   - id: ex-10-01-fb1
     type: fill-in-blank
     prompt: 'Mi cuadrilla = nire ___.'
-    answers: [koadrila]
-    explanation: '"Koadrila" es préstamo del castellano "cuadrilla", y en Euskal Herria es central en la vida social.'
+    answers: [kuadrilla]
+    explanation: '"Kuadrilla" es préstamo del castellano "cuadrilla", y en Euskal Herria es central en la vida social.'
   - id: ex-10-01-fc
     type: flashcards
     cards:
@@ -47,11 +47,11 @@ exercises:
       - { eu: lankidea, es: compañero/a de trabajo }
       - { eu: ezaguna, es: conocido/a }
       - { eu: ezezaguna, es: desconocido/a }
-      - { eu: koadrila, es: cuadrilla }
-      - { eu: koadrilakide, es: miembro de la cuadrilla }
+      - { eu: kuadrilla, es: cuadrilla }
+      - { eu: kuadrillakide, es: miembro de la cuadrilla }
       - { eu: bikotekidea, es: pareja }
       - { eu: nire ondoko bizilaguna, es: mi vecino/a de al lado }
-      - { eu: gazteen koadrila, es: la cuadrilla de los jóvenes }
+      - { eu: gazteen kuadrilla, es: la cuadrilla de los jóvenes }
 ---
 
 En esta unidad nos centramos en la gente que te rodea: los **bizilagunak** (vecinos), los **lagunak** (amigos), los del trabajo y los de clase. El euskera tiene palabras precisas para distinguir estos tipos de relación, y muchas comparten el sufijo **`-kide`** ("compañero/miembro").
@@ -90,11 +90,11 @@ Ambas se traducen como "vecino", pero hay un matiz:
 
 En conversación cotidiana se mezclan, pero en contextos formales (juntas de comunidad, avisos en el portal) suele aparecer **bizilaguna**.
 
-## Koadrila — algo más que un grupo de amigos
+## Kuadrilla — algo más que un grupo de amigos
 
-La **koadrila** es una institución social muy de Euskal Herria: un grupo cerrado de amigos/as que se forma normalmente en la adolescencia y se mantiene durante décadas.
+La **kuadrilla** es una institución social muy de Euskal Herria: un grupo cerrado de amigos/as que se forma normalmente en la adolescencia y se mantiene durante décadas.
 
-- **Nire koadrilarekin afaltzera noa.** — Voy a cenar con mi cuadrilla.
-- **Bera nire koadrilakidea da.** — Es de mi cuadrilla.
+- **Nire kuadrillarekin afaltzera noa.** — Voy a cenar con mi cuadrilla.
+- **Bera nire kuadrillakidea da.** — Es de mi cuadrilla.
 
-> **Nota cultural:** la diferencia entre "amigos" y "koadrila" es que la cuadrilla queda **regularmente** (semana sí, semana también), tiene rituales propios (la comida del domingo, las fiestas del pueblo, la ronda en bares concretos) y a menudo se hereda: hijos e hijas se conocen y forman su propia cuadrilla siguiendo a la de los padres.
+> **Nota cultural:** la diferencia entre "amigos" y "kuadrilla" es que la cuadrilla queda **regularmente** (semana sí, semana también), tiene rituales propios (la comida del domingo, las fiestas del pueblo, la ronda en bares concretos) y a menudo se hereda: hijos e hijas se conocen y forman su propia cuadrilla siguiendo a la de los padres.

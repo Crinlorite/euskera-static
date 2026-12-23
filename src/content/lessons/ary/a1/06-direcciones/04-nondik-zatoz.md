@@ -128,9 +128,9 @@ exercises:
 |---|---|---|
 | -a (أصلية، *eskola*) | + tik | eskola → **eskolatik** |
 | حرف علة بلا -a فالأخر (*Bilbo*، *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| حرف ساكن (*Madril*، *lan*) | + (e)tik ولا + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| حرف ساكن (*Madril*، *lan*) | + etik؛ وفأسماء البلايص حتى + tik (+ dik من بعد -n ولا -l) | Madril → **Madriletik** / **Madrildik**؛ Gasteiz → **Gasteizetik** / **Gasteiztik**؛ lan → **lanetik** |
 
-> رد البال: من بعد حرف ساكن كاينين جوج أشكال (*Madriletik* / *Madrildik*) وبجوج مقبولين. الشكل بـ`-etik` هو المعياري أكثر وأضمن فالكتابة.
+> رد البال: فأسماء البلايص اللي كتسالي بحرف ساكن كاينين جوج أشكال (*Madriletik* / *Madrildik*) وبجوج صحيحين؛ والقاعدة ما كتفضل حتى واحد. الأسماء العادية غير `-etik` كتاخد (*lanetik*)، يعني هاد الشكل ما كيغلطش.
 
 ## أمثلة
 
@@ -146,7 +146,7 @@ exercises:
 بزاف كانجمعو بجوج فجملة وحدة: **"منين لفين"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — الطيارة غادية من بلباو لمدريد.
-- **Autobusa Iruñetik Tutera doa.** — الطوبيس غادي من بمبلونة لتوديلا.
+- **Autobusa Iruñetik Tuterara doa.** — الطوبيس غادي من بمبلونة لتوديلا.
 - **Idoia bankutik supermerkatura doa.** — إيدويا غادية من البنكة للسوپرماركي.
 
 السؤال العام هو **Nondik nora?**: "منين لفين؟".
@@ -185,4 +185,4 @@ exercises:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — حتى أنا غادي للسوپرماركي! يالاه نمشيو بجوج.
 
-> **أخطاء معروفة خصك تتجنبها:** تخلط بين *Bilbon* (فبلباو) و*Bilbora* (لبلباو) ولا *Bilbotik* (من بلباو). ووسط NONDIK، ماتنساش بلي من بعد حرف العلة كاتجي `-tik` ومن بعد الحرف الساكن كاتدخل `-e-` ولا كاتتقبل `-dik`. تمرن وتربط اللواحق الثلاثة مع نفس الكلمة: *etxean / etxera / etxetik*؛ *Bilbon / Bilbora / Bilbotik*. ملي تولي تخرج بوحدها، راك حفظتيها.
+> **أخطاء معروفة خصك تتجنبها:** تخلط بين *Bilbon* (فبلباو) و*Bilbora* (لبلباو) ولا *Bilbotik* (من بلباو). ووسط NONDIK، ماتنساش بلي من بعد حرف العلة كاتجي `-tik` ومن بعد الحرف الساكن كاتدخل `-e-` (وفأسماء البلايص اللي كتسالي بـ -n ولا -l حتى `-dik` كاتتقبل: *Madrildik*). تمرن وتربط اللواحق الثلاثة مع نفس الكلمة: *etxean / etxera / etxetik*؛ *Bilbon / Bilbora / Bilbotik*. ملي تولي تخرج بوحدها، راك حفظتيها.

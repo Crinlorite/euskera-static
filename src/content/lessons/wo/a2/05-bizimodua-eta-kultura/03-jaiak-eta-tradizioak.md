@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" da…'
+  prompt: "\"San Joan sua\" da…"
   options:
-  - Xewu liggéey
-  - Taalu San Juan
-  - Reeru San Juan
-  - Marsé San Juan
+    - "Xewu liggéey"
+    - "Taalu San Juan"
+    - "Reeru San Juan"
+    - "Marsé San Juan"
   answer: 1
-  explanation: '*Sua* = safara, taal. *San Juan sua* mooy taal bu cosaan ci 23 suweŋ.'
+  explanation: "*Sua* = safara, taal. *San Joan sua* mooy taal bu cosaan ci 23 suweŋ."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" maanaam mooy…'
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: xew
-  - eu: ospakizuna
-    es: màggal
-  - eu: tradizioa
-    es: cosaan
-  - eu: ohitura
-    es: aada
-  - eu: sua
-    es: safara / taal
-  - eu: sukaldaritza
-    es: gaastronomi
-  - eu: dantza
-    es: fecc
-  - eu: kantua
-    es: woy
-  - eu: bertsolaria
-    es: bertsolari
-  - eu: San Juan sua
-    es: taalu San Juan
-  - eu: Olentzero
-    es: Olentzero (kuy def kersoŋ ci noel)
-  - eu: Korrika
-    es: Korrika (rawantu euskera)
-  - eu: aratusteak / inauteriak
-    es: karnawal
-  - eu: lehen
-    es: bu njëkk
-  - eu: orain
-    es: léegi
-  - eu: aldatu
-    es: soppi
+    - { eu: "jaia", es: "xew" }
+    - { eu: "ospakizuna", es: "màggal" }
+    - { eu: "tradizioa", es: "cosaan" }
+    - { eu: "ohitura", es: "aada" }
+    - { eu: "sua", es: "safara / taal" }
+    - { eu: "sukaldaritza", es: "gaastronomi" }
+    - { eu: "dantza", es: "fecc" }
+    - { eu: "kantua", es: "woy" }
+    - { eu: "bertsolaria", es: "bertsolari" }
+    - { eu: "San Joan sua", es: "taalu San Juan" }
+    - { eu: "Olentzero", es: "Olentzero (kuy def kersoŋ ci noel)" }
+    - { eu: "Korrika", es: "Korrika (rawantu euskera)" }
+    - { eu: "aratusteak / inauteriak", es: "karnawal" }
+    - { eu: "lehen", es: "bu njëkk" }
+    - { eu: "orain", es: "léegi" }
+    - { eu: "aldatu", es: "soppi" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: '23 suweŋ: ay taal'
-  - eu: Olentzero
-    es: '24 desàmbar: kuy def kersoŋ'
-  - eu: Korrika
-    es: rawantu euskera
-  - eu: Aste Nagusia
-    es: Ayubés bu Mag ci Bilbao
-  - eu: Aratusteak
-    es: karnawal
-  - eu: Santa Ageda
-    es: woy ci kër yi
+    - { eu: "San Joan", es: "23 suweŋ: ay taal" }
+    - { eu: "Olentzero", es: "24 desàmbar: kuy def kersoŋ" }
+    - { eu: "Korrika", es: "rawantu euskera" }
+    - { eu: "Aste Nagusia", es: "Ayubés bu Mag ci Bilbao" }
+    - { eu: "Aratusteak", es: "karnawal" }
+    - { eu: "Santa Agata", es: "woy ci kër yi" }
 ---
 
 Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamono ak bérab** ("bu njëkk... léegi", "ci X ak ci Y, ñoom ñaar"). Kos bi la soxla ci bépp waxtaan ci aada ci A2.
@@ -100,11 +78,11 @@ Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamo
 
 | Bés | Xew | Wolof bu gàtt |
 |---|---|---|
-| 23 suweŋ | *San Juan sua* | Taalu San Juan |
+| 23 suweŋ | *San Joan sua* | Taalu San Juan |
 | 31 desàmbar | *Urtezahar* | Guddi bu muju at |
 | 24 desàmbar | *Olentzero* | Nit kuy def kersoŋ, kuy indi ay kadóo |
 | Feebiriyee / mars | *Inauteriak / Aratusteak* | Karnawal |
-| 5 feebiriyee | *Santa Ageda* | Woy bu cosaan ci kër yi |
+| 5 feebiriyee | *Santa Agata* (popular: *Santa Ageda*) | Woy bu cosaan ci kër yi |
 | Ñaari at bu ne | *Korrika* | Rawant bu nit ñi ngir euskera |
 | Ut | *Aste Nagusia* | Ayubés bu Mag ci Bilbao |
 | Ci dëkk (dëkk bu ne) | *Herriko jaiak* | Xewu dëkk |
@@ -135,9 +113,9 @@ Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamo
 | Dantzari | *dantzaria* |
 | Pelotari | *pilotaria* |
 | Aizkolari (kuy dàgg ay bant) | *aizkolaria* |
-| Harrijasotzaile (kuy yéeg ay doj) | *harrijasotzaileak* |
+| Harri-jasotzaile (kuy yéeg ay doj) | *harri-jasotzailea* |
 
-> **Kàddu ci aada:** *kirol-jaiak* (po yu tool) dañuy am ci xew yi: yéeg ay doj, dàgg ay bant ak sèmmiñ, traineras, soka-tira (yëkkëti buum). Màndarga bu Bask lañu, te feeñ nañu ci bépp prograamu xew ci dëkk.
+> **Kàddu ci aada:** *herri-kirolak* (sport bu dëkk) dañuy am ci xew yi: yéeg ay doj, dàgg ay bant ak sèmmiñ, traineras, *sokatira* (yëkkëti buum). Màndarga bu Bask lañu, te feeñ nañu ci bépp prograamu xew ci dëkk.
 
 ## Méngale bu njëkk ak léegi: *lehen / orain*
 
@@ -165,7 +143,7 @@ Méngale ci aada jaare na ci ñaari baat yii:
 | Du ci X, du ci Y | *Ez X-(e)an, ez Y-(e)an* |
 | Du X rekk, Y itam | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Taalu San Juan dañu koy màggal ci Donostia ak ci Bilbao, ñoom ñaar.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Taalu San Juan dañu koy màggal ci Donostia ak ci Bilbao, ñoom ñaar.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — Korrika dañu koy def ci Hegoalde ak ci Iparralde, ñoom ñaar.
 
@@ -175,17 +153,17 @@ Anam bu am njariñ:
 
 > **Xew + kañ + fan + lan lañuy def + lutax mu am solo**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## Kàddu bu gàtt bu méngale
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## Waxtaan: méngale aada
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

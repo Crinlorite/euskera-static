@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: 一人で
-  - eu: lagunarekin
-    es: 友達と
-  - eu: gurasoekin
-    es: 両親と
-  - eu: bikotekidearekin
-    es: パートナーと
-  - eu: anaiarekin
-    es: 兄弟と
-  - eu: pisukideekin
-    es: ルームメイトと
+    - { eu: "bakarrik", es: "一人で" }
+    - { eu: "lagunarekin", es: "その友達と" }
+    - { eu: "gurasoekin", es: "両親と" }
+    - { eu: "bikotekidearekin", es: "パートナーと" }
+    - { eu: "anaiarekin", es: "その兄弟と" }
+    - { eu: "pisukideekin", es: "ルームメイトと" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: 接尾辞 -rekin (共格) の意味は…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: 誰と住んでいますか？
-  - eu: bakarrik bizi naiz
-    es: 一人で住んでいます
-  - eu: gurasoekin bizi naiz
-    es: 両親と住んでいます
-  - eu: lagunarekin bizi naiz
-    es: 友達と住んでいます
-  - eu: lagunekin bizi naiz
-    es: 友達（複数）と住んでいます
-  - eu: bikotekidearekin
-    es: パートナーと
-  - eu: senarrarekin
-    es: 夫と
-  - eu: emaztearekin
-    es: 妻と
-  - eu: anaiarekin / arrebarekin
-    es: 兄弟／姉妹と
-  - eu: pisukidea
-    es: ルームメイト
-  - eu: txakurrarekin
-    es: 犬と
-  - eu: katuarekin
-    es: 猫と
-  - eu: alokairuan bizi naiz
-    es: 賃貸に住んでいます
-  - eu: nire pisua da
-    es: （これは）私の持ち家（アパート）です
+    - { eu: "Norekin bizi zara?", es: "誰と住んでいますか？" }
+    - { eu: "bakarrik bizi naiz", es: "一人で住んでいます" }
+    - { eu: "gurasoekin bizi naiz", es: "両親と住んでいます" }
+    - { eu: "lagunarekin bizi naiz", es: "自分の友達と住んでいます" }
+    - { eu: "lagunekin bizi naiz", es: "友達（複数）と住んでいます" }
+    - { eu: "bikotekidearekin", es: "パートナーと" }
+    - { eu: "senarrarekin", es: "夫と" }
+    - { eu: "emaztearekin", es: "妻と" }
+    - { eu: "anaiarekin / arrebarekin", es: "兄弟／姉妹と" }
+    - { eu: "pisukidea", es: "ルームメイト" }
+    - { eu: "txakurrarekin", es: "犬と" }
+    - { eu: "katuarekin", es: "猫と" }
+    - { eu: "alokairuan bizi naiz", es: "賃貸に住んでいます" }
+    - { eu: "nire pisua da", es: "（これは）私の持ち家（アパート）です" }
 ---
 
 誰かと知り合うための基本的な質問の一つは **Norekin bizi zara?** —「誰と住んでいますか？」です。答えには、バスク語で仲間を表す「〜と」にあたる、**共格**と呼ばれる接尾辞 **`-(r)ekin`** を使います。
@@ -99,7 +79,7 @@ exercises:
 | txakurra (犬) | **txakurrarekin** | 犬と |
 | bikotekidea (パートナー) | **bikotekidearekin** | パートナーと |
 
-> 固有名詞や *bat* と一緒に使う場合は、冠詞なしで直接 **-(e)kin** を付けます：*Miren + ekin → Mirenekin* (ミレンと)、*lagun batekin* (一人の友達と)。
+> 固有名詞や *bat* と一緒に使う場合は、冠詞なしで直接 **-(r)ekin** を付けます（子音の後は *-ekin*、母音の後は *-rekin*）：*Miren + ekin → Mirenekin* (ミレンと)、*Ane + rekin → Anerekin* (アネと)、*lagun batekin* (一人の友達と)。
 
 ## 複数形
 
@@ -137,7 +117,7 @@ exercises:
 
 ## 会話例
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

@@ -32,14 +32,14 @@ exercises:
   explanation: 'Movimiento + **-tzera**: ikastera etorri naiz (he veniu A aprender), bazkaltzera noa (voi A minchar).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"He veniu a aduyar-te" = …'
+  prompt: "\"He veniu a aduyar-te\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (movimiento) + laguntz**era** = he veniu a aduyar(-te). As atras: "ye pa aduyar-te", "t''aduyé" y "m''estas aduyando tu a yo".'
+  explanation: "Etorri (movimiento) + laguntz**era** = he veniu a aduyar(-te). As atras: \"ye pa aduyar-te\", \"t'aduyé\" y \"m'estas aduyando tu a yo\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Necesito gafas pa leyer = betaurrekoak behar ditut ___.

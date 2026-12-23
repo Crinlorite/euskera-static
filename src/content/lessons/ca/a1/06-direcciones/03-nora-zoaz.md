@@ -146,7 +146,7 @@ Per respondre, afegim **`-ra`** al lloc de destinació. El patró s'adapta segon
 | Madril | **Madrilera** | *Madrilera doaz.* — Van a Madrid. |
 | mendi (muntanya) | **mendira** | *Mendira goaz larunbatean.* — Anem a la muntanya dissabte. |
 
-> **Mini-truc:** *non* → *nora* segueixen el mateix patró que *kale-an* → *kale-ra*. Si saps formar *Bilbon* (a Bilbao), ja saps formar *Bilbora* (a Bilbao): canvia *-n* por *-ra*. Si saps formar *Madrilen*, saps formar *Madrilera*.
+> **Mini-truc:** *non* → *nora* segueixen el mateix patró que *kale-an* → *kale-ra*. Si saps formar *Bilbon* (a Bilbao), ja saps formar *Bilbora* (a Bilbao): canvia *-n* per *-ra*. Si saps formar *Madrilen*, saps formar *Madrilera*. Compte amb *Iruñea*: la seva *-a* final és l'article i es perd davant de *-ra*: *Iruñean*, però *Iruñera*.
 
 ## Zertara? — "A què?"
 
@@ -159,7 +159,7 @@ Per preguntar a **què** vas (amb quin objectiu), es fa servir **Zertara zoaz?**
 | *Zertara goaz mendira?* | *Ibiltzera.* — A caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nedar. |
 
-> **Patró:** *(verb en participi) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. És bàsicament l'"a + infinitiu" del català.
+> **Patró:** *(arrel del verb: el participi sense -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. És bàsicament l'"a + infinitiu" del català.
 
 ## Miniconversa
 

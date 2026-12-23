@@ -102,7 +102,7 @@ Cea mai simplă formă și cea pe care o vei folosi cel mai des:
 | Nu-ți fie teamă | *Ez izan beldurrik* |
 | Nu fugi | *Ez korrika egin* |
 
-> Partitivul *-rik* apare frecvent: *ez edan alkohol**ik***, *ez izan beldur**rik***. Funcționează ca în română „nu bea (deloc) alcool”. L-ai văzut în treacăt la A1, iar la A2 este deja indicat să-l recunoști.
+> Partitivul (*-ik* după consoană, *-rik* după vocală) apare frecvent: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funcționează ca în română „nu bea (deloc) alcool”. L-ai văzut în treacăt la A1, iar la A2 este deja indicat să-l recunoști.
 
 ## Imperativul negativ emfatic: *ez ezazu*
 

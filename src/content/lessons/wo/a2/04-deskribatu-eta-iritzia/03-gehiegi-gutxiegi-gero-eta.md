@@ -40,34 +40,20 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: lool
-  - eu: gutxiegi
-    es: tuuti lool
-  - eu: handiegia
-    es: mag lool
-  - eu: txikiegia
-    es: tuuti na lool
-  - eu: garestiegia
-    es: seer lool
-  - eu: beroegia
-    es: tàng lool
-  - eu: goizegi
-    es: gaaw lool
-  - eu: beranduegi
-    es: yeex lool
-  - eu: gero eta hobea
-    es: di gëna baax
-  - eu: gero eta okerragoa
-    es: di gëna bon
-  - eu: gero eta gehiago
-    es: di gëna bare
-  - eu: gero eta gutxiago
-    es: di gëna néew
-  - eu: pixka bat
-    es: tuuti
-  - eu: askoz
-    es: bu bare (mu yokk)
+    - { eu: "gehiegi", es: "lool" }
+    - { eu: "gutxiegi", es: "tuuti lool / doyul" }
+    - { eu: "handiegia", es: "mag lool" }
+    - { eu: "txikiegia", es: "tuuti na lool" }
+    - { eu: "garestiegia", es: "seer lool" }
+    - { eu: "beroegia", es: "tàng lool" }
+    - { eu: "goizegi", es: "gaaw lool" }
+    - { eu: "beranduegi", es: "yeex lool" }
+    - { eu: "gero eta hobea", es: "di gëna baax" }
+    - { eu: "gero eta okerragoa", es: "di gëna bon" }
+    - { eu: "gero eta gehiago", es: "di gëna bare" }
+    - { eu: "gero eta gutxiago", es: "di gëna néew" }
+    - { eu: "pixka bat", es: "tuuti" }
+    - { eu: "askoz", es: "bu bare (mu yokk)" }
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
@@ -121,7 +107,7 @@ Ni abverb (adverbe) yu des:
 | Lool | *gehiegi* |
 | Tuuti lool | *gutxiegi* |
 | Nit ñu bare lool | *jende **gehiegi*** |
-| Ndox bu tuuti lool | *ur **gutxiegi*** |
+| Ndox bu gëna tuuti | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — Lekk naa lool.
 >
@@ -176,13 +162,13 @@ Ngir leeral xool yi:
 | Lenn | *zerbait / zertxobait* | *Zertxobait txikiagoa* (gëna tuuti tuuti) |
 | Bu bari | *dezente* | *Dezente hobea* (gëna baax bu bari) |
 | Bu bare | *askoz* | *Askoz hobea* (gëna baax lool) |
-| Bu bare lool | *askoz hobea / askoz garestiagoa* | |
+| Bu bare lool | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Kër gii gëna mag sa kër lool.
 >
 > *Pixka bat goizago etorriko naiz.* — Dinaa ñëw tuuti bu gaaw.
 
-## *Hain... ezen* / *hainbeste...* (anam bu kawe)
+## *Hain... ezen* (anam bu kawe) / *hainbeste...*
 
 Gëna kawe A2 bu dëgër, waaye baax na nga xam:
 

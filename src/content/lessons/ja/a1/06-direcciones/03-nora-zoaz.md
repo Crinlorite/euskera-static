@@ -146,7 +146,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — 彼らはマドリードへ行きます。 |
 | mendi (山) | **mendira** | *Mendira goaz larunbatean.* — 土曜日に山へ行きます。 |
 
-> **ちょっとしたヒント:** *non* → *nora* は *kale-an* → *kale-ra* と同じパターンに従います。*Bilbon*（ビルバオで）の作り方を知っていれば、*Bilbora*（ビルバオへ）の作り方もわかります。*-n* を *-ra* に変えるだけです。*Madrilen* の作り方を知っていれば、*Madrilera* の作り方もわかります。
+> **ちょっとしたヒント:** *non* → *nora* は *kale-an* → *kale-ra* と同じパターンに従います。*Bilbon*（ビルバオで）の作り方を知っていれば、*Bilbora*（ビルバオへ）の作り方もわかります。*-n* を *-ra* に変えるだけです。*Madrilen* の作り方を知っていれば、*Madrilera* の作り方もわかります。*Iruñea* に注意：語末の *-a* は冠詞で、*-ra* の前では落ちます。*Iruñean* ですが、*Iruñera* です。
 
 ## Zertara? — 「何をしに？」
 
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 歩きに。 |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 泳ぎに。 |
 
-> **パターン:** *（動詞の分詞形）+ -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*。これは基本的に日本語の「〜しに（行く）」に相当します。
+> **パターン:** *（動詞の語幹：分詞から -i、-tu、-du を取ったもの）+ -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*。これは基本的に日本語の「〜しに（行く）」に相当します。
 
 ## ミニ会話
 

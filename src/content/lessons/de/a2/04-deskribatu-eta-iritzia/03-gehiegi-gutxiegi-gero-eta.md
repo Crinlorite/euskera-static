@@ -40,34 +40,20 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: zu viel
-  - eu: gutxiegi
-    es: sehr wenig / unzureichend
-  - eu: handiegia
-    es: zu groß
-  - eu: txikiegia
-    es: zu klein
-  - eu: garestiegia
-    es: zu teuer
-  - eu: beroegia
-    es: zu heiß
-  - eu: goizegi
-    es: zu früh
-  - eu: beranduegi
-    es: zu spät
-  - eu: gero eta hobea
-    es: immer besser
-  - eu: gero eta okerragoa
-    es: immer schlechter
-  - eu: gero eta gehiago
-    es: immer mehr
-  - eu: gero eta gutxiago
-    es: immer weniger
-  - eu: pixka bat
-    es: ein bisschen
-  - eu: askoz
-    es: viel (verstärkend)
+    - { eu: "gehiegi", es: "zu viel" }
+    - { eu: "gutxiegi", es: "zu wenig / unzureichend" }
+    - { eu: "handiegia", es: "zu groß" }
+    - { eu: "txikiegia", es: "zu klein" }
+    - { eu: "garestiegia", es: "zu teuer" }
+    - { eu: "beroegia", es: "zu heiß" }
+    - { eu: "goizegi", es: "zu früh" }
+    - { eu: "beranduegi", es: "zu spät" }
+    - { eu: "gero eta hobea", es: "immer besser" }
+    - { eu: "gero eta okerragoa", es: "immer schlechter" }
+    - { eu: "gero eta gehiago", es: "immer mehr" }
+    - { eu: "gero eta gutxiago", es: "immer weniger" }
+    - { eu: "pixka bat", es: "ein bisschen" }
+    - { eu: "askoz", es: "viel (verstärkend)" }
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
@@ -121,7 +107,7 @@ Als eigenständige Adverbien:
 | Zu viel | *gehiegi* |
 | Zu wenig / unzureichend | *gutxiegi* |
 | Zu viele Leute | *jende **gehiegi*** |
-| Sehr wenig Wasser | *ur **gutxiegi*** |
+| Zu wenig Wasser | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — Ich habe zu viel gegessen.
 >
@@ -176,13 +162,13 @@ Um Vergleiche zu nuancieren:
 | Etwas | *zerbait / zertxobait* | *Zertxobait txikiagoa* (etwas kleiner) |
 | Ziemlich | *dezente* | *Dezente hobea* (ziemlich besser) |
 | Viel | *askoz* | *Askoz hobea* (viel besser) |
-| Sehr viel | *askoz hobea / askoz garestiagoa* | |
+| Sehr viel | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Dieses Haus ist viel größer als deins.
 >
 > *Pixka bat goizago etorriko naiz.* — Ich werde ein bisschen früher kommen.
 
-## *Hain... ezen* / *hainbeste...* (gehobenes Register)
+## *Hain... ezen* (gehobenes Register) / *hainbeste...*
 
 Über das strikte A2-Niveau hinaus ist es nützlich, Folgendes zu erkennen:
 

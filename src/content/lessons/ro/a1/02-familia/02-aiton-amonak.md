@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (bunicii)
+title: "Aitona-amonak (bunicii)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: bunic
-  - eu: amona
-    es: bunică
-  - eu: aiton-amonak
-    es: bunicii
-  - eu: biloba
-    es: nepot/nepoată
-  - eu: bilobak
-    es: nepoții
+    - { eu: "aitona", es: "bunic" }
+    - { eu: "amona", es: "bunică" }
+    - { eu: "aitona-amonak", es: "bunicii" }
+    - { eu: "biloba", es: "nepot/nepoată" }
+    - { eu: "bilobak", es: "nepoții" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Bunicii mei = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: „Aiton-amonak” combină aitona + amona la plural — o convenție frecventă în euskara pentru perechi.
+  prompt: "Bunicii mei = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "„Aitona-amonak” combină aitona + amona la plural — o convenție frecventă în euskara pentru perechi."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: „Biloba” înseamnă...
@@ -41,7 +35,7 @@ exercises:
   explanation: „Biloba” înseamnă nepot/nepoată. Nu are marcă de gen.
 ---
 
-Bunicii în euskara sunt **aitona** (bunic) și **amona** (bunică). La plural, se preferă forma combinată **aiton-amonak**, care înseamnă „bunici” (amândoi împreună).
+Bunicii în euskara sunt **aitona** (bunic) și **amona** (bunică). La plural, se preferă forma combinată **aitona-amonak**, care înseamnă „bunici” (amândoi împreună). Vei vedea și *aiton-amonak*, forma tradițională; dicționarul Euskaltzaindia dă *aitona-amonak*.
 
 ## Vocabular
 
@@ -49,7 +43,7 @@ Bunicii în euskara sunt **aitona** (bunic) și **amona** (bunică). La plural, 
 |---|---|
 | *aitona* | bunic |
 | *amona* | bunică |
-| *aiton-amonak* | bunicii (amândoi) |
+| *aitona-amonak* | bunicii (amândoi) |
 | *biloba* | nepot/nepoată |
 | *bilobak* | nepoții |
 
@@ -58,10 +52,10 @@ Bunicii în euskara sunt **aitona** (bunic) și **amona** (bunică). La plural, 
 Euskara are o modalitate elegantă de a vorbi despre perechi/grupuri de același tip, combinând ambii termeni la plural:
 
 - **anai-arrebak** — frați și surori
-- **aiton-amonak** — bunici
+- **aitona-amonak** — bunici
 - **seme-alabak** — fii și fiice
 
-> Când vrei să spui „bunicii mei au venit acasă”, este suficient **Nire aiton-amonak etxera etorri ziren** — fără să fie nevoie să spui „bunic și bunică”.
+> Când vrei să spui „bunicii mei au venit acasă”, este suficient **Nire aitona-amonak etxera etorri ziren** — fără să fie nevoie să spui „bunic și bunică”.
 
 ## Expresii utile
 

@@ -93,7 +93,7 @@ exercises:
 
 Du kennst bereits das **Perfekt** (*joan naiz*, *jan dut*) aus A1. In A2 machst du einen entscheidenden Schritt: die **abgeschlossene Vergangenheit** (*iragan burutua*). Das ist das Äquivalent zum deutschen Präteritum („ich war / ich hatte / ich machte / ich sagte“), das du verwendest, um abgeschlossene, weit zurückliegende oder zeitlich ferne Ereignisse zu erzählen.
 
-Diese erste Lektion konzentriert sich auf die NOR-Verben: **izan** und **egon** in der Vergangenheit.
+Diese erste Lektion konzentriert sich auf die NOR-Verben: **izan** und **egon** in der Vergangenheit. Achtung: *nintzen, zinen, zen…* ist außerdem das Hilfsverb, mit dem die abgeschlossene Vergangenheit der NOR-Verben gebildet wird: **Partizip + nintzen** (*joan nintzen* = ich ging, *etorri zen* = er/sie kam, *egon ginen* = wir waren).
 
 ## Vergangenheit von *izan* (sein)
 
@@ -106,7 +106,7 @@ Diese erste Lektion konzentriert sich auf die NOR-Verben: **izan** und **egon** 
 | zuek | **zineten** | ihr wart |
 | haiek | **ziren** | sie waren |
 
-> Tipp: Das **n** am Ende erscheint in allen Formen (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Es ist das klassische Merkmal der Vergangenheit im Baskischen.
+> Tipp: Das **n** am Ende erscheint in allen Formen (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Es ist das klassische Merkmal der Vergangenheit im Baskischen.
 
 ## Vergangenheit von *egon* (sein/sich befinden) — synthetisch
 
@@ -121,7 +121,7 @@ Diese erste Lektion konzentriert sich auf die NOR-Verben: **izan** und **egon** 
 | zuek | **zeundeten** | ihr wart |
 | haiek | **zeuden** | sie waren |
 
-> In der Alltagssprache ist auch **egon nintzen / egon zen** usw. mit Hilfsverb gültig. Die synthetischen Formen klingen gepflegter oder literarischer, aber du wirst sie oft hören.
+> Achtung: *nengoen* heißt „ich war“ (wie oder wo man in dem Moment war). Für ein abgeschlossenes „ich war“ verwendet man Partizip + Hilfsverb: **egon nintzen / egon zen** usw. Vergleiche: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (gestern war ich zu Hause, und das Telefon klingelte) / *Atzo egun osoan etxean **egon nintzen*** (gestern war ich den ganzen Tag zu Hause).
 
 ## Unterscheidung: *izan* in der Vergangenheit vs. *egon* in der Vergangenheit
 
@@ -171,6 +171,6 @@ Genau wie im Präsens: **ez** vor dem Verb.
 
 ## Mini-Text
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Hinweis:** In diesem Abschnitt kommen *zen* (war), *zegoen* (war/befand sich) und andere Formen vor, die wir in den nächsten Lektionen sehen werden. Das ist das Herzstück von Einheit 2: Vergangenheitsformen zu verknüpfen, um zu erzählen.

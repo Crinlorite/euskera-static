@@ -175,7 +175,7 @@ Una dintre cele mai utile formule pentru A2:
 | Am uitat | *Ahaztu zait* |
 | Am uitat cheile | *Giltzak ahaztu zaizkit* |
 | Uită tot | *Dena ahazten zaio* |
-| Să nu uiți! | *Ez zaizula ahaztu!* |
+| Să nu uiți! | *Ez ahaztu!* |
 
 ## Mini-dialog
 
@@ -191,6 +191,6 @@ Una dintre cele mai utile formule pentru A2:
 
 1. **Subiectul ergativ NU există aici.** Nu spune *\*Nik gustatzen dut* (este o greșeală foarte comună): corect este *Niri gustatzen zait*. Persoana nu este cea care acționează.
 2. **Acordul NOR.** Dacă lucrul este la plural, auxiliarul este la plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Unele regiuni folosesc alte variante** (*zaidak, zaidan* în hitano), dar în *batua* formele standard sunt cele din tabel.
+3. **Există, în plus, un tratament de apropiere, *hitanoa* sau *hika***, cu forme proprii (*zait* → *zaidak / zaidan*, după cum vorbești unui bărbat sau unei femei). Este și el *batua*, dar se folosește doar între oameni foarte apropiați; la A2 este de ajuns să știi că există și să folosești formele din tabel.
 
 > **Notă culturală:** vorbitorii de limba bască tind să abuzeze (cu afecțiune) de *iruditzen zait* pentru a-și exprima opinia cu o oarecare prudență: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Este versiunea bască a expresiei nuanțate "mi se pare că...".

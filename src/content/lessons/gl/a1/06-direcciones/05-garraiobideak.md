@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: a pé
-  - eu: kotxez / autoz
-    es: en coche
-  - eu: autobusez
-    es: en autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: hegazkinez
-    es: en avión
-  - eu: itsasontziz
-    es: en barco
+    - { eu: "oinez", es: "a pé" }
+    - { eu: "autoz", es: "en coche" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "hegazkinez", es: "en avión" }
+    - { eu: "itsasontziz", es: "en barco" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Como se di "Vou en autobús"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: a pé
-  - eu: autoz / kotxez
-    es: en coche
-  - eu: autobusez
-    es: en autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: motorrez
-    es: en moto
-  - eu: hegazkinez
-    es: en avión
-  - eu: itsasontziz
-    es: en barco
-  - eu: taxiz
-    es: en taxi
-  - eu: metroz
-    es: en metro
-  - eu: Nola zoaz?
-    es: Como vas?
-  - eu: Zerez zoaz?
-    es: Con que medio vas?
-  - eu: garraiobide
-    es: medio de transporte
-  - eu: ibilbide
-    es: traxecto / itinerario
+    - { eu: "oinez", es: "a pé" }
+    - { eu: "autoz", es: "en coche" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "motorrez", es: "en moto" }
+    - { eu: "hegazkinez", es: "en avión" }
+    - { eu: "itsasontziz", es: "en barco" }
+    - { eu: "taxiz", es: "en taxi" }
+    - { eu: "metroz", es: "en metro" }
+    - { eu: "Nola zoaz?", es: "Como vas?" }
+    - { eu: "Zerez zoaz?", es: "Con que medio vas?" }
+    - { eu: "garraiobide", es: "medio de transporte" }
+    - { eu: "ibilbide", es: "traxecto / itinerario" }
 ---
 
 Para pechar a unidade fáltanos unha peza: **como te moves**. En galego dicimos "en + transporte" ("en coche", "en autobús"). En éuscaro úsase o sufixo **`-z`** (caso *instrumental*), que se engade ao medio de transporte e, sorprendentemente, tamén á palabra para "pé".
@@ -120,7 +99,7 @@ As dúas formas (*Nola* e *Zerez*) son válidas e frecuentes. *Nola* é máis xe
 | Medio | Forma con -z | Galego |
 |---|---|---|
 | oin (pé) | **oinez** | a pé |
-| kotxe / auto | **kotxez** / **autoz** | en coche |
+| auto | **autoz** | en coche |
 | autobus | **autobusez** | en autobús |
 | tren | **trenez** | en tren |
 | metro | **metroz** | en metro |
@@ -132,7 +111,7 @@ As dúas formas (*Nola* e *Zerez*) son válidas e frecuentes. *Nola* é máis xe
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (cabalo) | **zaldiz** | a cabalo |
 
-> O sufixo é **`-z`** tras vogal e **`-ez`** tras consoante (*autobus → autobusez*). Na práctica, case todos os nomes de transporte acaban en vogal, así que a fórmula básica é: **medio + z**.
+> O sufixo é **`-z`** tras vogal e **`-ez`** tras consoante (*autobus → autobusez*). Na práctica, case todos os nomes de transporte acaban en vogal, así que a fórmula básica é: **medio + z**. Na rúa oirás tamén *kotxez*; Euskaltzaindia recomenda *auto* (*autoz*).
 
 ## Exemplos completos
 

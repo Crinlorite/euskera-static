@@ -24,14 +24,14 @@ exercises:
   explanation: 稳定的性质 → *izan* + 带 `-a` 的形容词。
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: 要说“今天Maialen很高兴/开心（这是一种状态）”，我们用…
+  prompt: "要说“今天Maialen很高兴/开心（这是一种状态）”，我们用…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: 短暂的状态 → *egon* + 不带 `-a` 的词。*pozik* 是自然的选择。
+  explanation: "短暂的状态 → *egon* + 不带 `-a` 的词。*pozik* 是自然的选择。"
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: 我父亲性格紧张（他就是这样） = Nire aita urduria ___。
@@ -97,7 +97,7 @@ exercises:
 | 当你谈论… | 动词 | 形容词带 `-a` |
 |---|---|---|
 | **某人一直是什么样的** (性质，描述) | **izan** | 是 (*alaia*, *altua*) |
-| **现在怎么样** (状态，时刻) | **egon** | 否 (*pozik*, *nekatuta*) |
+| **现在怎么样** (状态，时刻) | **egon** | 状态词不带 (*pozik*, *nekatuta*, *urduri*) |
 
 ## 成对示例
 
@@ -109,7 +109,7 @@ exercises:
 | *Urduria naiz.* (我性格紧张) | *Urduri nago.* (我今天很紧张) |
 | *Lasaia da.* (他/她很沉着) | *Lasai dago.* (他/她现在很平静) |
 | *Ona da.* (他/她是个好人) | *Ondo dago.* (他/她很好/没事) |
-| *Gaixoa da.* (他/她体弱多病) | *Gaixorik dago.* (他/她生病了) |
+| *Gaixotia da.* (他/她体弱多病) | *Gaixorik dago.* (他/她生病了) |
 
 > 注意：**alaia** 和 **pozik** 都翻译为“快乐/高兴”，但它们不可互换。*Alaia* 描述性格；*pozik* 描述某个时刻的心情。
 
@@ -130,4 +130,4 @@ exercises:
 - **Nolakoa zara?** → 描述你的性格/外貌（使用 *izan*）。
 - **Nola zaude?** 或 **Zer moduz?** → 说说你今天怎么样（使用 *egon*）。
 
-> **注意：**在中文里，“我很紧张”这个词本身不变。在巴斯克语中，词语会变化（*urduria* vs *urduri*）。一开始会觉得困难；通过日常练习就会变得自然。如果在实际对话中不确定，一个保险的做法是使用 *egon* 搭配一个不变的词：*haserre nago*、*triste nago*、*nekatuta nago* —— 这些总是对的。
+> **注意：**在中文里，“我很紧张”这个词本身不变。在巴斯克语中，词语会变化（*urduria* vs *urduri*）。一开始会觉得困难；通过日常练习就会变得自然。如果在实际对话中不确定，一个保险的做法是使用 *egon* 搭配这些不带冠词的形式之一：*haserre nago*、*triste nago*、*nekatuta nago* —— 这些总是对的。

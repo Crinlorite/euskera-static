@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = „(ja) jemu/jej to” — *-o-* w środku oznacza NORI w 3. osobie.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Kupiłem/am prezent Ainarze = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1. os. z NORI=on/ona. A *Ainarari* ma znacznik NORI -ari.'
+  prompt: "Kupiłem/am prezent Ainarze = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1. os. z NORI=on/ona. A *Ainarari* ma znacznik NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Jeśli dopełnienie jest w **liczbie mnogiej** („ich”/„je”), forma się 
 
 Podmiot w NOR-NORI-NORK jest w ergatiwie (tak samo jak w NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander dał Ainarze prezent.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander dał Ainarze prezent.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Dziadek opowiedział synowi historię.
 

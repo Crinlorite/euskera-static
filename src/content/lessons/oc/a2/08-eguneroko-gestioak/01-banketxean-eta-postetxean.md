@@ -122,14 +122,14 @@ Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon
 | Eth paquet | *paketea* |
 | Eth sagèth | *zigilua* |
 | Tramèr / arrecéber | *bidali / jaso* |
-| Certificat | *ziurtagiriarekin* |
+| Certificat | *ziurtatua* |
 | Era bóstia | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Vòli tramèr aguest paquet en Pamplona. Quant còste?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Normau o certificat?
+> *— **Arrunta ala ziurtatua**?* — Normau o certificat?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perhèit. Signatz ací, se vos platz.
 

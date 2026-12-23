@@ -102,7 +102,7 @@ Die einfachste Form und die, die du am häufigsten verwenden wirst:
 | Hab keine Angst | *Ez izan beldurrik* |
 | Lauf nicht | *Ez korrika egin* |
 
-> Der Partitiv *-rik* kommt häufig vor: *ez edan alkohol**ik***, *ez izan beldur**rik***. Es funktioniert wie im Deutschen „trink keinen Alkohol“. Du hast es in A1 kurz gesehen und in A2 solltest du es bereits erkennen können.
+> Der Partitiv (*-ik* nach Konsonant, *-rik* nach Vokal) kommt häufig vor: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Es funktioniert wie im Deutschen „trink keinen Alkohol“. Du hast es in A1 kurz gesehen und in A2 solltest du es bereits erkennen können.
 
 ## Betonter verneinter Imperativ: *ez ezazu*
 

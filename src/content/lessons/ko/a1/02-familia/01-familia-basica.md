@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: 아버지
-  - eu: ama
-    es: 어머니
-  - eu: anaia
-    es: 남자 형제 (남성 또는 여성의)
-  - eu: arreba
-    es: 여자 형제 (남성이 말할 때)
-  - eu: ahizpa
-    es: 여자 형제 (여성이 말할 때)
-  - eu: seme
-    es: 아들
-  - eu: alaba
-    es: 딸
+    - { eu: "aita", es: "아버지" }
+    - { eu: "ama", es: "어머니" }
+    - { eu: "anaia", es: "남자 형제 (남성 또는 여성의)" }
+    - { eu: "arreba", es: "여자 형제 (남자의)" }
+    - { eu: "ahizpa", es: "여자 형제 (여자의)" }
+    - { eu: "seme", es: "아들" }
+    - { eu: "alaba", es: "딸" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen에게는 여자 형제가 한 명 있습니다. Maialen의 입장에서 '여자 형제'는 무엇이라고 부를까요?
@@ -60,7 +53,7 @@ exercises:
     es: 형제자매
 ---
 
-바스크어 가족 어휘에는 매우 흥미로운 특징이 있습니다. **누가 말하는지에 따라 '여자 형제'를 뜻하는 단어가 달라집니다**.
+바스크어 가족 어휘에는 매우 흥미로운 특징이 있습니다. **'여자 형제'를 뜻하는 단어가 남자의 여자 형제인지 여자의 여자 형제인지에 따라 달라집니다**.
 
 ## 기본 어휘
 
@@ -75,9 +68,9 @@ exercises:
 
 ## '형제자매'에 대한 상세 설명
 
-- **anaia** — 남자 형제 (남성과 여성 모두 사용)
-- **arreba** — 여자 형제, **남성이 말할 때**
-- **ahizpa** — 여자 형제, **여성이 말할 때**
+- **anaia** — 남자 형제 (남자의 것이든 여자의 것이든)
+- **arreba** — 여자 형제, **남자의**
+- **ahizpa** — 여자 형제, **여자의**
 
 따라서:
 
@@ -86,6 +79,8 @@ exercises:
 > **Maialen**은 이렇게 말합니다: *"Nire ahizpa Naia da."* (제 여자 형제는 Naia입니다.)
 >
 > Egoitz와 Maialen 둘 다 이렇게 말합니다: *"Nire anaia Hodei da."* (제 남자 형제는 Hodei입니다.)
+>
+> 중요한 것은 누구의 여자 형제인가이지, 누가 말하느냐가 아닙니다. Egoitz의 여자 형제는 모두 *arreba*라고 하고, Maialen의 여자 형제는 *ahizpa*라고 합니다.
 
 이것은 바스크어의 매우 오래된 구분을 반영합니다. 한국어에는 이에 직접적으로 해당하는 표현이 없으며 사용하면서 배우게 됩니다. 처음에 실수하더라도 괜찮습니다. 모두가 이해할 것입니다.
 

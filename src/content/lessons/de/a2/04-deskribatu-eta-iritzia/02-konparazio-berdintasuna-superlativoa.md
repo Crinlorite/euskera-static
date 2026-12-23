@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = „so ... wie“ im Gleichheitsvergleich. *Zu bezain altua* = so groß wie du.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Wie sagt man „der/die/das Beste“?
+  prompt: "Wie sagt man „der/die/das Beste“?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (oder *hoberena*) = „der/die/das Beste“. Der Superlativ von *ona* ist unregelmäßig, aber sehr häufig.'
+  explanation: "*Onena* (oder *hoberena*) = „der/die/das Beste“. *Onena* ist regelmäßig (*on* + *-ena*); *hoberena* wird auf *hobe* gebildet."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Das ist der schönste Film = Filmik ___ da.
@@ -133,7 +133,7 @@ Eine andere Form der Gleichheit, diesmal für die **Art** oder **Weise**:
 > Vergleiche:
 >
 > - *Zu **bezain** altua* — so groß wie du (Eigenschaft)
-> - *Zu **bezala** hitz egiten du* — spricht wie du (Art und Weise)
+> - *Zuk **bezala** hitz egiten du* — spricht wie du (Art und Weise)
 > - *Zuk **adina** ikasten du* — lernt genauso viel wie du (Menge)
 
 ## Superlativ: *-en + a*
@@ -168,7 +168,7 @@ Wenn du angibst, **innerhalb welcher Gruppe**, verwendest du den Lokativ- oder G
 
 > *Klaseko ikasle **azkarrena** da.* — Er/Sie ist der/die schnellste Schüler/in der Klasse.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Der höchste Berg des Baskenlandes ist Hiru Errege Mahaia (der Tisch der drei Könige).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Der höchste Berg des Baskenlandes ist Hiru Erregeen Mahaia (der Tisch der drei Könige).
 
 ## *Gehien / gutxien* — am meisten / am wenigsten
 
@@ -184,7 +184,7 @@ Superlativ-Äquivalente für Menge oder Häufigkeit:
 
 Typische Sätze:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (der Tisch der drei Könige) ist der höchste Berg des Baskenlandes.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (der Tisch der drei Könige) ist der höchste Berg des Baskenlandes.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ist die größte Aktion zur Förderung der baskischen Sprache.
 - *San Fermin festa famatuena da.* — San Fermín ist das berühmteste Fest.
 
@@ -192,9 +192,9 @@ Typische Sätze:
 
 | Form | Beispiel |
 |---|---|
-| Komparativ (X-er als …) | *X baino Y-**agoa*** |
-| Gleichheit (so X wie …) | *Y bezain X* |
-| Gleichheit der Menge (genauso viel wie) | *Yk adina X* |
+| Komparativ (X-er als Y) | *Y baino X-**agoa*** |
+| Gleichheit (so X wie Y) | *Y bezain X* |
+| Gleichheit der Menge (so viel X wie Y) | *Yk adina X* |
 | Superlativ (der/die/das X-ste) | *X-**ena*** |
 | Superlativ in einer Gruppe | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ Typische Sätze:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Kultureller Hinweis:** In typischen Debatten im *Euskal Herri* ist *Donostiako pintxoak Bilbokoak baino hobeak dira* ein Klassiker für freundliche Diskussionen. Die Realität: Jede Region verteidigt ihre eigenen, und alle sind köstlich.
+> **Kultureller Hinweis:** In typischen Debatten im *Euskal Herria* ist *Donostiako pintxoak Bilbokoak baino hobeak dira* ein Klassiker für freundliche Diskussionen. Die Realität: Jede Region verteidigt ihre eigenen, und alle sind köstlich.

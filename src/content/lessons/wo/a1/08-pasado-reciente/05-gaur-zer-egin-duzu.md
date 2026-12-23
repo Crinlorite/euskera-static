@@ -36,11 +36,9 @@ exercises:
   explanation: 'Ci euskera sije bu jëf yu am obje am na marku NORK (-k): Mikel**ek** jàng na jurnaal bi.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Ndékki naa mburu bu lakk ak kafe = Tostadak eta kafea ___ ___ (fatale: partisip + jëf ju taxaw bu "man").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Ngir "jël/lekk ay mbir yu bare" dees na jëfandikoo *ditut* (jëf ju taxaw bu plireer bu ukan): *hartu/jan ditut*.'
+  prompt: "Ndékki naa mburu bu lakk ak kafe = Tostadak eta kafea ___ ___ (fatale: partisip + jëf ju taxaw bu \"man\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Ngir \"jël/lekk ay mbir yu bare\" dees na jëfandikoo *ditut* (jëf ju taxaw bu plireer bu ukan): *hartu/jan ditut*. *gosaldu ditut* itam mën na."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Dem naa euskaltegi ci tànk = Euskaltegira oinez ___ ___ (fatale: partisip + jëf ju taxaw).'
@@ -122,9 +120,9 @@ Toppal pàttali bi, waaye ak sa dëgg. Seetal ñaari yii booy bind:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* jëf bu amul obje la, ànd na ak *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* jëf bu am obje la: sije bi am na -k, jëf ju taxaw *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Bu bëgg nga pase bu jege, bul teg *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pase bu jeex (passé accompli)) | Ak *atzo* ak yeneen jamono yu jeex, dees na jëfandikoo pase bu jeex; pase bu jege ngir téy la. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pase bu jeex (passé accompli)) | Ak *atzo* ak yeneen jamono yu jeex, ci Hegoalde dees na jëfandikoo pase bu jeex; pase bu jege ngir téy la. |
 
-> **Kàddu:** ngir jëf yu démb dees na jëfandikoo pase bu jeex (*joan nintzen*, *jan nuen*), te mooy niwoo A2. Ci A1, tënku ci nettali **téy** ak pase bu jege; su boo waxee *atzo joan naiz* dinañu la dégge, waaye li dëppoo mooy *atzo joan nintzen*.
+> **Kàddu:** ngir jëf yu démb dees na jëfandikoo pase bu jeex (*joan nintzen*, *jan nuen*), te mooy niwoo A2. Ci A1, tënku ci nettali **téy** ak pase bu jege; su boo waxee *atzo joan naiz* dinañu la dégge (ci Iparralde noonu lañu koy wax), waaye ci Hegoalde li faral mooy *atzo joan nintzen*.
 
 ## Boole ko ak lu doon
 

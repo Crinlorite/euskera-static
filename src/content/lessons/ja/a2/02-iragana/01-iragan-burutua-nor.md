@@ -93,7 +93,7 @@ exercises:
 
 A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはすでに学びましたね。A2では、決定的な一歩として**完了過去**（*iragan burutua*）を学びます。これは、時間的に完結した、遠い、あるいはすでに隔たりのある出来事を語る際に使う「私は〜だった／いた／した／言った」に相当します。
 
-この最初のレッスンでは、NOR動詞である**izan**と**egon**の過去形に焦点を当てます。
+この最初のレッスンでは、NOR動詞である**izan**と**egon**の過去形に焦点を当てます。注意：*nintzen, zinen, zen…* は、NOR動詞の完全過去を作る助動詞でもあります。**分詞 + nintzen**（*joan nintzen* = 行った、*etorri zen* = 来た、*egon ginen* = いた）。
 
 ## *izan* (〜である) の過去形
 
@@ -106,7 +106,7 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 | zuek | **zineten** | 〜だった |
 | haiek | **ziren** | 〜だった |
 
-> ヒント：すべての活用形で語尾に**n**が現れます (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**)。これはバスク語の過去形における典型的な目印です。
+> ヒント：すべての活用形で語尾に**n**が現れます (nintze**n**、zine**n**、ze**n**、gine**n**、zinete**n**、zire**n**)。これはバスク語の過去形における典型的な目印です。
 
 ## *egon* (〜いる、ある) の過去形 — 統合形
 
@@ -121,7 +121,7 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 | zuek | **zeundeten** | 〜いた、あった |
 | haiek | **zeuden** | 〜いた、あった |
 
-> 日常会話では、助動詞を使った**egon nintzen / egon zen**などの形も有効です。統合形はより丁寧、あるいは文学的な響きがありますが、非常によく耳にします。
+> 注意：*nengoen* は「いた」（そのときの様子や場所）です。「いた」（区切られた事実）には分詞 + 助動詞を使います：**egon nintzen / egon zen** など。比べてみましょう。*Atzo etxean **nengoen**, eta telefonoak jo zuen*（昨日家にいて、電話が鳴った）/ *Atzo egun osoan etxean **egon nintzen***（昨日は一日中家にいた）。
 
 ## 使い分け：過去形の*izan* vs *egon*
 
@@ -171,6 +171,6 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 
 ## 短文
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **注：**この一節には、*zen* (〜だった)、*zegoen* (〜いた) と、今後のレッスンで学ぶ他の形が混在しています。これがユニット2の核心です：物語を語るために過去形を紡ぎ合わせること。

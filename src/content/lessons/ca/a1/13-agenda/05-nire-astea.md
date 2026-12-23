@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"Demà aniré al gimnàs" =…'
+  prompt: "\"Demà aniré al poliesportiu\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 'Futur: *joan + go = joango* + *naiz* (jo). *Kiroldegira* = al gimnàs (sufix -ra de destinació).'
+  explanation: "Futur: *joan + go = joango* + *naiz* (jo). *Kiroldegira* = al poliesportiu (sufix -ra de destinació)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"Dissabte quedaré amb la Maialen per prendre un cafè" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: agenda
-  - eu: Asteko agenda
-    es: Agenda de la setmana
-  - eu: Zer egingo duzu astelehenean?
-    es: Què faràs dilluns?
-  - eu: Kiroldegira joango naiz
-    es: Aniré al gimnàs
-  - eu: Lagunekin afaltzera joango gara
-    es: Anirem a sopar amb els amics
-  - eu: Asteburu honetan mendira joango gara
-    es: Aquest cap de setmana anirem a la muntanya
-  - eu: Datorren astean lan asko izango dut
-    es: La setmana que ve tindré molta feina
-  - eu: Ostiralean parranda egingo dugu
-    es: Divendres sortirem de festa
-  - eu: Bilera dut hamarretan
-    es: Tinc reunió a les deu
-  - eu: Libre zaude?
-    es: Estàs lliure?
-  - eu: Geratuko gara?
-    es: Quedem?
+    - { eu: "agenda", es: "agenda" }
+    - { eu: "Asteko agenda", es: "Agenda de la setmana" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Què faràs dilluns?" }
+    - { eu: "Kiroldegira joango naiz", es: "Aniré al poliesportiu" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "Anirem a sopar amb els amics" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "Aquest cap de setmana anirem a la muntanya" }
+    - { eu: "Datorren astean lan asko izango dut", es: "La setmana que ve tindré molta feina" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "Divendres sortirem de festa" }
+    - { eu: "Bilera dut hamarretan", es: "Tinc reunió a les deu" }
+    - { eu: "Libre zaude?", es: "Estàs lliure?" }
+    - { eu: "Geratuko gara?", es: "Quedem?" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ Una resposta natural usaria el dia + futur:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Dilluns aniré al gimnàs. Dimarts tinc classe d'euskera. Dimecres tindré una reunió. Dijous estaré tranquil. Divendres anirem a sopar amb els amics. El cap de setmana anirem a la muntanya.
+> Dilluns aniré al poliesportiu. Dimarts tinc classe d'euskera. Dimecres tindré una reunió. Dijous estaré tranquil. Divendres anirem a sopar amb els amics. El cap de setmana anirem a la muntanya.
 
 ## Plantilla bàsica
 
@@ -109,7 +98,7 @@ Una resposta natural usaria el dia + futur:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ Una resposta natural usaria el dia + futur:
 
 Llegeix aquesta agenda inventada i fixa't en els marcadors temporals:
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## El teu torn: tres respostes model
 
@@ -163,7 +152,7 @@ Llegeix aquesta agenda inventada i fixa't en els marcadors temporals:
 Passat    →  Present   →  Futur
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **Nota cultural:** en molts llocs veuràs cartells de l'estil *"Asteburu honetan jaiak"* o *"Datorren ostiralean kontzertua"*. Els marcadors temporals com *datorren* i *asteburu honetan* apareixen tant en conversa com en qualsevol plafó informatiu del barri. Quan l'oïda els reconeix, entendre el que llegeixes pel carrer es torna molt més fàcil.

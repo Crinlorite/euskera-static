@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: solo/a
-  - eu: lagunarekin
-    es: con un/a amigo/a
-  - eu: gurasoekin
-    es: con os pais
-  - eu: bikotekidearekin
-    es: con a parella
-  - eu: anaiarekin
-    es: con un chermano
-  - eu: pisukideekin
-    es: con companyers de piso
+    - { eu: "bakarrik", es: "solo/a" }
+    - { eu: "lagunarekin", es: "con o/a amigo/a" }
+    - { eu: "gurasoekin", es: "con os pais" }
+    - { eu: "bikotekidearekin", es: "con a parella" }
+    - { eu: "anaiarekin", es: "con o chermano" }
+    - { eu: "pisukideekin", es: "con companyers de piso" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: O sufixo -rekin (sociativo) significa…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: ¿Con quí vives?
-  - eu: bakarrik bizi naiz
-    es: vivo solo/a
-  - eu: gurasoekin bizi naiz
-    es: vivo con os míos pais
-  - eu: lagunarekin bizi naiz
-    es: vivo con un/a amigo/a
-  - eu: lagunekin bizi naiz
-    es: vivo con os míos amigos
-  - eu: bikotekidearekin
-    es: con a mía parella
-  - eu: senarrarekin
-    es: con o mío mariu
-  - eu: emaztearekin
-    es: con a mía muller
-  - eu: anaiarekin / arrebarekin
-    es: con o mío chermano / chermana
-  - eu: pisukidea
-    es: companyer/a de piso
-  - eu: txakurrarekin
-    es: con o can
-  - eu: katuarekin
-    es: con o gato
-  - eu: alokairuan bizi naiz
-    es: vivo de loguero
-  - eu: nire pisua da
-    es: ye o mío piso (en propiedat)
+    - { eu: "Norekin bizi zara?", es: "¿Con quí vives?" }
+    - { eu: "bakarrik bizi naiz", es: "vivo solo/a" }
+    - { eu: "gurasoekin bizi naiz", es: "vivo con os míos pais" }
+    - { eu: "lagunarekin bizi naiz", es: "vivo con o mío amigo/a" }
+    - { eu: "lagunekin bizi naiz", es: "vivo con os míos amigos" }
+    - { eu: "bikotekidearekin", es: "con a mía parella" }
+    - { eu: "senarrarekin", es: "con o mío mariu" }
+    - { eu: "emaztearekin", es: "con a mía muller" }
+    - { eu: "anaiarekin / arrebarekin", es: "con o mío chermano / chermana" }
+    - { eu: "pisukidea", es: "companyer/a de piso" }
+    - { eu: "txakurrarekin", es: "con o can" }
+    - { eu: "katuarekin", es: "con o gato" }
+    - { eu: "alokairuan bizi naiz", es: "vivo de loguero" }
+    - { eu: "nire pisua da", es: "ye o mío piso (en propiedat)" }
 ---
 
 Una d'as preguntas basicas ta conoixer a belún ye **Norekin bizi zara?** — "¿Con quí vives?". A respuesta fa servir o sufixo **`-(r)ekin`**, clamau **sociativo**, que ye o "con" de compañía en euskera.
@@ -99,7 +79,7 @@ S'adhibe a o substantivo, ya con o suyo articlo:
 | txakurra (o can) | **txakurrarekin** | con o can |
 | bikotekidea (a parella) | **bikotekidearekin** | con a parella |
 
-> Con nombres propios y con *bat* s'adhibe **-(e)kin** directament, sin d'articlo: *Miren + ekin → Mirenekin* (con Miren), *lagun batekin* (con un amigo).
+> Con nombres propios y con *bat* s'adhibe **-(r)ekin** directament, sin d'articlo (*-ekin* dezaga de consonant, *-rekin* dezaga de vocal): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amigo).
 
 ## Plural
 
@@ -137,7 +117,7 @@ Si vives sin de compañía, no cal fer servir `-rekin`:
 
 ## Conversación tipo
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

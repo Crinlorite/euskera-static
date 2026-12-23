@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" vò díder...'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": ací \"banaiz\" vò díder…"
   options:
-  - Estoi
-  - Soi
-  - Se soi
-  - Non soi
+    - "Estoi"
+    - "Soi"
+    - "Se soi"
+    - "Non soi"
   answer: 2
-  explanation: '*Ba-* prefixat ath vèrb en context adequat introdusís ua condicion: *banaiz* = "se soi / s''estoi". Er aute usatge de *ba-* (afirmatiu intensiu "òc que soi") apareish en d''auti contèxtes.'
+  explanation: "*Ba-* prefixat ath vèrb en context adequat introdusís ua condicion: *banaiz* = \"se soi / s'estoi\". Er aute usatge de *ba-* (afirmatiu intensiu \"òc que soi\") apareish en d'auti contèxtes."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" vò díder...'

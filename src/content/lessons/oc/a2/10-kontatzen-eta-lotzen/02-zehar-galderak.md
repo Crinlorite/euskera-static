@@ -109,7 +109,7 @@ Enquia aué demanaue directament: *Etorriko da?* Ara aprenderàs a demanar **de 
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Com s'apegue era **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (S'acabe en vocau, -n; era rèsta, -en. Era tua aurelha ac harà soleta en dus dies.)
+Com s'apegue era **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Non i a règla d'ua linha: *da, gara, zara, dira* cambien era *-a* per *-en*; *du, dago* e es acabades en consonanta ahigen *-en*; es qu'acaben en marca de persona —*duzu, dugu, dute*— e *dauka*, sonque *-n*; era *-t* finau passe a *-da-*. Era tua aurelha ac harà soleta en dus dies.)
 
 ## "Ea" — eth mot comodin
 

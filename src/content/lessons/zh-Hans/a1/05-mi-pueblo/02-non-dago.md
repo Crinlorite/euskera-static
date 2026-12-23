@@ -116,7 +116,7 @@ exercises:
 | 地点词尾 | 模式 | 例子 |
 |---|---|---|
 | -a（词干自带的，如 *Donostia*） | + n | Donostia → **Donostian** |
-| 非-a元音结尾（*mendi*，*kale-*） | + an | mendi → **mendian** |
+| 非-a元音结尾（*mendi*，*kale-*，*Bilbo*） | + an（普通名词）/ + n（专有名词） | mendi → **mendian**；Bilbo → **Bilbon** |
 | 辅音（*Madril*，*lur*） | + en（专有名词）/ + ean（普通名词） | Madril → **Madrilen**; lur → **lurrean** |
 
 > 关于像 *kale*（街道）这类词的提示：当它们带上冠词 *kalea*（“这条街道”）时，在添加后缀前要去掉冠词的 `-a`：*kalea* → *kale-an* = **kalean**（“在街上”）。

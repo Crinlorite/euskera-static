@@ -51,7 +51,7 @@ Moomeel yi ci euskera, nga teg leen **ci kanam tur bi** (nom), ni ci wolof. Sopp
 |---|---|---|---|
 | ni | **nire** | nire ama | sama yaay |
 | zu | **zure** | zure aita | sa baay |
-| hura | **bere** | bere arreba | rakkam bu jigéen |
+| hura | **bere** | bere arreba | rakkam bu jigéen (bu góor) |
 | gu | **gure** | gure etxea | sunu kër |
 | zuek | **zuen** | zuen lagunak | seen xarit yi |
 | haiek | **beren** | beren autoa | seen wotoor (ñoom) |
@@ -65,4 +65,4 @@ Boole li nga jàng ngir wax sa njaboot:
 - *Nire aita Mattin da.* — Sama baay moo nekk Mattin.
 - *Zure ama nongoa da?* — Fan la sa yaay jóge?
 - *Bere arreba Donostiakoa da.* — Rakkam bu jigéen moo nekk jóge Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Sunu maam yi dëkk nañu ci Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Sunu maam yi dëkk nañu ci Bilbao.

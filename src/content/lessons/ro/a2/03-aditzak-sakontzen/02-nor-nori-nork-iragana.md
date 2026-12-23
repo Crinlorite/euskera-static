@@ -83,11 +83,11 @@ Trecutul NOR-NORI-NORK urmează aceeași logică ca prezentul, dar cu mărci de 
 
 ## Formula
 
-> **partizipioa + n-i-NORI-NORK + n** (final)
+> **partizipioa + NORK + i + NORI + n** (final) — la trecut, cine face trece în față: *n-i-zu-n* (eu ție), *zen-i-da-n* (tu mie), *z-i-da-n* (el mie), *gen-i-o-n* (noi lui/ei), *z-i-o-te-n* (ei lui/ei)
 
 În comparație cu prezentul, ceea ce se schimbă este:
 
-- **d-** inițial devine **n-** sau **z-** (la fel ca *dut → nuen*).
+- Marca celui care face (NORK) trece de la final la început: **n-** (nik), **zen-** (zuk), **gen-** (guk); cu *hark / haiek* apare **z-** (la fel ca *dut → nuen*, *du → zuen*).
 - Apare un **-n** final (marca clasică a trecutului).
 
 ## Cele mai utile forme pentru A2
@@ -118,7 +118,7 @@ Compară prezentul și trecutul:
 | *digu* | **zigun** | el ni-l/o |
 | *digute* | **ziguten** | ei ni-l/o |
 
-> **Model:** se schimbă inițiala (d → n/z), infixul NORI rămâne asemănător și adaugi **-n** la final.
+> **Model:** marca celui care face trece de la final la început (*dizu**t** → **n**izun*); cu el/ea apare *z-* (*dio → zion*); infixul NORI rămâne asemănător (*-t* → *-da-*: *dit → zidan*), și adaugi **-n** la final.
 
 ## Acordul cu NOR plural
 
@@ -173,7 +173,7 @@ O narațiune de nivel A2 amestecă cele trei modele:
 
 ## Capcane frecvente
 
-1. **Distinge *zion* (i-a dat, trecut) de *zen* (era, trecut).** Sună asemănător; contextul și prezența obiectului + destinatarului te ajută.
+1. **Distinge *zion* (auxiliarul „i-l”, trecut: *eman zion* = i-a dat) de *zen* (era, trecut).** Sună asemănător; contextul și prezența obiectului + destinatarului te ajută.
 2. **Negația merge cu *ez* înainte**: *Ez nion ezer esan* (nu i-am spus nimic). Cu obiect negat apare *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pentru a vorbi la nivelul A2** îți sunt suficiente **nion, zion, zidan, nizun**. Celelalte căsuțe se recunosc la citire.
 

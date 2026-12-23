@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: 'Hogyan mondod: "A kórházban dolgozik"?'
+  prompt: "Hogyan mondod: \"A kórházban dolgozik\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = a kórházban (-ean helyhatározó), "lan egiten du" = dolgozik (harmadik személy).'
+  explanation: "\"Ospitalean\" = a kórházban (ospitale + -an helyhatározó), \"lan egiten du\" = dolgozik (harmadik személy)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Pamplonában él = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = él (szó szerint: "élő van"). Első személyben "bizi naiz" lenne.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — melyik foglalkozás illik hozzá a legjobban?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — melyik foglalkozás illik hozzá a legjobban?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Ha egy euskaltegiben dolgozik, a legvalószínűbb, hogy tanár (irakaslea).
+  explanation: "Ha egy euskaltegiben dolgozik, a legvalószínűbb, hogy tanár (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: 40 éves = Berrogei urte ___.
@@ -110,7 +110,7 @@ A **`-(e)an`** ("-ban/-ben") toldalékot már ismered a környékről és a lak�
 
 | Hely | Mondat |
 |---|---|
-| ospitala (kórház) | *ospitale**an** lan egiten du* |
+| ospitalea (kórház) | *ospitale**an** lan egiten du* |
 | eskola (iskola) | *eskola**n** lan egiten du* |
 | taberna (bár) | *taberna**n** lan egiten du* |
 | bulegoa (iroda) | *bulego**an** lan egiten du* |

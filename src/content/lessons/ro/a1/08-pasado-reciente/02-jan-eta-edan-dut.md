@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (a citi) + "dut" (eu + complement) = "am citit". Fără *-tzen* marchează trecutul recent.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Cum ai spune „Mikel a luat micul dejun acasă”?
+  prompt: "Cum ai spune „Mikel a luat micul dejun acasă”?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* este tranzitiv (are un complement implicit: micul dejun). Subiectul poartă marca NORK (-k): *Mikelek*; auxiliarul este *du*.'
+  explanation: "În Hegoalde *gosaldu* este tranzitiv (are un complement implicit: micul dejun). Subiectul poartă marca NORK (-k): *Mikelek*; auxiliarul este *du*. În Iparralde merge cu *da* și fără -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Am cumpărat pâine = Ogia erosi ___.

@@ -51,7 +51,7 @@ Im Baskischen stehen die Possessivpronomen **vor dem Substantiv**, genau wie im 
 |---|---|---|---|
 | ni | **nire** | nire ama | meine Mutter |
 | zu | **zure** | zure aita | dein Vater |
-| hura | **bere** | bere arreba | seine/ihre Schwester |
+| hura | **bere** | bere arreba | seine Schwester (von ihm) |
 | gu | **gure** | gure etxea | unser Haus |
 | zuek | **zuen** | zuen lagunak | eure Freunde |
 | haiek | **beren** | beren autoa | ihr Auto (von ihnen) |
@@ -65,4 +65,4 @@ Kombiniere das Gelernte, um deine Familie zu beschreiben:
 - *Nire aita Mattin da.* — Mein Vater ist Mattin.
 - *Zure ama nongoa da?* — Woher kommt deine Mutter?
 - *Bere arreba Donostiakoa da.* — Seine/Ihre Schwester ist aus Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Unsere Großeltern leben in Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Unsere Großeltern leben in Bilbao.

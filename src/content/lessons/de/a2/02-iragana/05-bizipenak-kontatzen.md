@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = zuerst; *gero* = dann; *azkenean* = schließlich. Das ist die Standardreihenfolge, um Handlungen zu verketten.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Welche Vergangenheitsform verwende ich, um die Hintergrundszene (wie der Tag war, wo sie waren) in einer Geschichte zu beschreiben?
+  prompt: "Welche Vergangenheitsform verwende ich, um die Hintergrundszene (wie der Tag war, wo sie waren) in einer Geschichte zu beschreiben?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Präsens
-  - Nahe Vergangenheit (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Präsens"
+    - "Nahe Vergangenheit (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: Die Szene, die Beschreibung und Gewohnheiten stehen im Imperfekt. Die punktuellen Handlungen, die die Geschichte voranbringen, stehen im *burutua*.
+  explanation: "Die Szene, die Beschreibung und Gewohnheiten stehen im Imperfekt. Die punktuellen Handlungen, die die Geschichte voranbringen, stehen im *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Vor einem Monat fuhr ich nach Donosti = *Duela hilabete Donostira joan* ___ .
@@ -93,7 +93,7 @@ Diese Lektion ist **integrativ**: Sie kombiniert das Perfekt, das Imperfekt und 
 Was du bereits kannst:
 
 - *Iragan burutua* (Lektion 1 und 2): punktuelles Ereignis.
-- *Iragan ez burutua* (Lektion 4): Gewohnheit oder Beschreibung.
+- *Iragan ez-burutua* (Lektion 4): Gewohnheit oder Beschreibung.
 - Synthetische Verben in der Vergangenheit (Lektion 3): beschreiben laufende Szenen.
 - Zeitliche Marker der Vergangenheit (*atzo*, *joan den astean*, *duela*...).
 
@@ -166,7 +166,7 @@ Diese Strukturen kommen in jeder Biografie oder persönlichen Erzählung vor:
 Achte auf die Choreografie:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (punktuelle Handlungen).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (Szene, Hintergrund, Gewohnheit).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (Szene, Hintergrund, Gewohnheit).
 
 ## Wie du deine eigene Geschichte aufbaust
 
@@ -189,6 +189,6 @@ Ein praktisches Rezept für A2:
 | Wie war dein Dorf? | *Nolakoa zen zure herria?* |
 | Warum bist du umgezogen? | *Zergatik aldatu zinen etxez?* |
 
-> **A2-Herausforderung:** Schreibe deine eigene Mini-Biografie in fünf Sätzen und mische dabei *burutua* und *ez burutua*. Beginne mit *jaio nintzen*, fahre mit der Szene deiner Kindheit fort (*bizi ginen, etxean...*), verknüpfe drei Schlüsselereignisse und schließe im Präsens ab.
+> **A2-Herausforderung:** Schreibe deine eigene Mini-Biografie in fünf Sätzen und mische dabei *burutua* und *ez-burutua*. Beginne mit *jaio nintzen*, fahre mit der Szene deiner Kindheit fort (*bizi ginen, etxean...*), verknüpfe drei Schlüsselereignisse und schließe im Präsens ab.
 
 > **Kultureller Hinweis:** Biografien und *bizipen-kontaketak* sind ein sehr häufiges Genre beim Baskischlernen für Erwachsene. Fast alle A2-Lehrbücher enthalten Interviews mit älteren Menschen, Schriftstellern oder Sportlern. Das ist der beste Weg, um die Vergangenheitsformen zu festigen und nebenbei kulturelle Persönlichkeiten wie Bernardo Atxaga, Itziar Ituño oder Mikel Erentxun zu entdecken.

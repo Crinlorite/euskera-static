@@ -36,11 +36,9 @@ exercises:
   explanation: 'En euskera o subchecto d''os verbos transitivos leva a marca NORK (-k): Mikel**ek** ha leito o periodico.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'He almorzau tostadas y café = Tostadak eta kafea ___ ___ (plena: participio + auxiliar ta "yo").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Ta "prener/minchar cuantas cosas" s''emplega *ditut* (auxiliar plural d''ukan): *hartu/jan ditut*.'
+  prompt: "He almorzau tostadas y café = Tostadak eta kafea ___ ___ (plena: participio + auxiliar ta \"yo\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Ta \"prener/minchar cuantas cosas\" s'emplega *ditut* (auxiliar plural d'ukan): *hartu/jan ditut*. Tamién vale *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'He ito ta o euskaltegi a piet = Euskaltegira oinez ___ ___ (plena: participio + auxiliar).'
@@ -122,9 +120,9 @@ Sigue a mesma plantilla pero con a tuya información real. Revisa istas dos cosa
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ye intransitivo, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ye transitivo: subchecto con -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quieres pasau recient, sin *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasau completo) | Con *atzo* y atros periodos ya zarraus s'emplega o pasau completo; o pasau recient ye ta hue. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasau completo) | Con *atzo* y atros periodos ya zarraus s'emplega en Hegoalde o pasau completo; o pasau recient ye ta hue. |
 
-> **Nota:** t'accions d'ahier s'emplega o pasau completo (*joan nintzen*, *jan nuen*), que ye propio d'o ran A2. En A1 centra-te en contar lo de **hue** con o pasau recient; si bella vegada dices *atzo joan naiz* t'entenderán, pero l'estandar ye *atzo joan nintzen*.
+> **Nota:** t'accions d'ahier s'emplega o pasau completo (*joan nintzen*, *jan nuen*), que ye propio d'o ran A2. En A1 centra-te en contar lo de **hue** con o pasau recient; si bella vegada dices *atzo joan naiz* t'entenderán (en Iparralde se diz asinas), pero en Hegoalde lo normal ye *atzo joan nintzen*.
 
 ## Combinando-lo con l'habitual
 

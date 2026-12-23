@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (xira a la izquierda) + ubicación con "-an": "semaforoan" (nel semáforu).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" quier dicir…'
+  prompt: "\"Zeharkatu\" quier dicir…"
   options:
-  - siguir rectu
-  - cruzar
-  - xirar
-  - xubir
+    - "siguir rectu"
+    - "cruzar"
+    - "xirar"
+    - "xubir"
   answer: 1
-  explanation: De "zehar" (al traviés). "Zeharkatu kalea / zebrabidea" = cruciar la cai / el pasu de cebra.
+  explanation: "De \"zehar\" (al traviés). \"Zeharkatu kalea / zebra-bidea\" = cruciar la cai / el pasu de cebra."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Sigue rectu = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: izquierda
-  - eu: eskuina
-    es: derecha
-  - eu: aurrera
-    es: hacia alantre
-  - eu: atzera
-    es: p'atrás
-  - eu: jo ezkerrera
-    es: xira a la izquierda
-  - eu: jo eskuinera
-    es: xira a la derecha
-  - eu: segi aurrera
-    es: sigue rectu
-  - eu: jarraitu zuzen
-    es: continúa rectu
-  - eu: zeharkatu
-    es: cruciar
-  - eu: zebrabidea
-    es: pasu de cebra
-  - eu: semaforoa
-    es: semáforu
-  - eu: bidegurutzea
-    es: cruce
-  - eu: errepidea
-    es: carretera
-  - eu: kalea
-    es: cai
-  - eu: aldapa
-    es: cuesta
-  - eu: eskailerak
-    es: escaleres
-  - eu: igo
-    es: xubir
-  - eu: jaitsi
-    es: baxar
-  - eu: gertu
-    es: cerca
-  - eu: urrun
-    es: lloñe
+    - { eu: "ezkerra", es: "izquierda" }
+    - { eu: "eskuina", es: "derecha" }
+    - { eu: "aurrera", es: "hacia alantre" }
+    - { eu: "atzera", es: "p'atrás" }
+    - { eu: "jo ezkerrera", es: "xira a la izquierda" }
+    - { eu: "jo eskuinera", es: "xira a la derecha" }
+    - { eu: "segi aurrera", es: "sigue rectu" }
+    - { eu: "jarraitu zuzen", es: "continúa rectu" }
+    - { eu: "zeharkatu", es: "cruciar" }
+    - { eu: "zebra-bidea", es: "pasu de cebra" }
+    - { eu: "semaforoa", es: "semáforu" }
+    - { eu: "bidegurutzea", es: "cruce" }
+    - { eu: "errepidea", es: "carretera" }
+    - { eu: "kalea", es: "cai" }
+    - { eu: "aldapa", es: "cuesta" }
+    - { eu: "eskailerak", es: "escaleres" }
+    - { eu: "igo", es: "xubir" }
+    - { eu: "jaitsi", es: "baxar" }
+    - { eu: "gertu", es: "cerca" }
+    - { eu: "urrun", es: "lloñe" }
 ---
 
 Cuando daquién te pregunta cómo llegar a un sitiu — o cuando te pierdes y preguntes tu — necesites un puñáu de verbos imperativos y d'alverbios de direición. Nesta lleición axuntamos lo esencial.
@@ -153,8 +133,8 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 |---|---|
 | *semaforoa* | semáforu |
 | *bidegurutzea* | cruce, interseición |
-| *zebrabidea* | pasu de cebra |
-| *biribilgunea* / *errotonda* | rotonda |
+| *zebra-bidea* | pasu de cebra |
+| *biribilgunea* | rotonda |
 | *aldapa* | cuesta |
 | *eskailerak* | escaleres |
 | *zubia* | ponte |
@@ -165,7 +145,7 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 
 - **Jo ezkerrera bidegurutzean.** — Xira a la izquierda nel cruce.
 - **Segi aurrera semaforora arte.** — Sigue rectu hasta'l semáforu.
-- **Zeharkatu zebrabidea.** — Crucia'l pasu de cebra.
+- **Zeharkatu zebra-bidea.** — Crucia'l pasu de cebra.
 - **Igo eskailerak eta sartu eraikinean.** — Xube les escaleres y entra nel edificiu.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baxa la cuesta, y depués xira a la derecha.
 - **Egin atzera; gehiegi joan zara.** — Vuelvi atrás; pasasti.
@@ -180,4 +160,4 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, mui cerca. Cinco minutos a pie.
 
-> **Trucu:** munches señes siguen un patrón fixu: imperativu (*jo*, *segi*, *zeharkatu*) + llugar con sufixu (*ezkerrera*, *semaforora*, *zebrabidea*). Si memorices el patrón, puedes encadenar instrucciones llargues combinando pieces.
+> **Trucu:** munches señes siguen un patrón fixu: imperativu (*jo*, *segi*, *zeharkatu*) + llugar con sufixu (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memorices el patrón, puedes encadenar instrucciones llargues combinando pieces.

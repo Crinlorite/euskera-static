@@ -24,14 +24,14 @@ exercises:
   explanation: Stable quality → *izan* + adjective with `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: To say "Today Maialen is happy / content (it's a state)" we use…
+  prompt: "To say \"Today Maialen is happy / content (it's a state)\" we use…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Temporary state → *egon* + word without `-a`. *pozik* is the natural choice.
+  explanation: "Temporary state → *egon* + word without `-a`. *pozik* is the natural choice."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: My father is a nervous person (it's his nature) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ This is probably the trickiest distinction in A1 Basque. English uses one verb (
 | When you talk about… | Verb | Adjective takes `-a` |
 |---|---|---|
 | **What someone is like always** (quality, description) | **izan** | yes (*alaia*, *altua*) |
-| **How someone is now** (state, moment) | **egon** | no (*pozik*, *nekatuta*) |
+| **How someone is now** (state, moment) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Paired examples
 
@@ -109,7 +109,7 @@ See how the chosen word changes depending on whether you're talking about a qual
 | *Urduria naiz.* (I am a nervous person) | *Urduri nago.* (I am nervous today) |
 | *Lasaia da.* (He is a calm person) | *Lasai dago.* (He is calm now) |
 | *Ona da.* (He/She is a good person) | *Ondo dago.* (He/She is well/okay) |
-| *Gaixoa da.* (He/She is sickly) | *Gaixorik dago.* (He/She is sick) |
+| *Gaixotia da.* (He/She is sickly) | *Gaixorik dago.* (He/She is sick) |
 
 > Note: **alaia** and **pozik** both translate to "cheerful/happy", but they are not interchangeable. *Alaia* describes character; *pozik* describes a temporary mood.
 
@@ -130,4 +130,4 @@ See how the chosen word changes depending on whether you're talking about a qual
 - **Nolakoa zara?** → describe your character / physique (use *izan*).
 - **Nola zaude?** or **Zer moduz?** → say how you are today (use *egon*).
 
-> **Note:** In English, you would say "I am nervous" in both cases without changing the word. In Basque, the word itself changes (*urduria* vs *urduri*). It's tricky at first, but it becomes natural with daily practice. If you're unsure in a real conversation, a safe bet is to use *egon* with an invariable word: *haserre nago*, *triste nago*, *nekatuta nago* — they always work.
+> **Note:** In English, you would say "I am nervous" in both cases without changing the word. In Basque, the word itself changes (*urduria* vs *urduri*). It's tricky at first, but it becomes natural with daily practice. If you're unsure in a real conversation, a safe bet is to use *egon* with one of those forms without an article: *haserre nago*, *triste nago*, *nekatuta nago* — they always work.

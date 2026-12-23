@@ -46,14 +46,14 @@ exercises:
   explanation: Vós = zuek; la forma del verbu ye "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: ¿Cómo dices "Yo nun soi estudiante"?
+  prompt: "¿Cómo dices \"Yo nun soi estudiante\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'N''eusquera la negación va: SUXETU + ez + VERBU + atributu.'
+  explanation: "N'eusquera la negación va: SUXETU + ez + VERBU + atributu."
 ---
 
 N'eusquera estándar (*euskara batua*) hai siete pronomes personales:

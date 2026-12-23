@@ -27,14 +27,14 @@ exercises:
     es: trèir es escobilhes
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Com ditzes "hèr era sietada"?
+  prompt: "Com ditzes \"hèr era sietada\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (literaument "netejar es plats") = hèr era sietada. Tanben se ditz "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (literaument \"netejar es plats\") = hèr era sietada. Tanben se ditz \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" ei...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: es trabalhs de casa
-  - eu: garbitu
-    es: netejar
-  - eu: prestatu
-    es: preparar
-  - eu: jaso
-    es: amassar
-  - eu: lisatu
-    es: lissar
-  - eu: ohea jantzi
-    es: hèr eth lit
-  - eu: ontziak garbitu
-    es: hèr era sietada
-  - eu: harrikoa egin
-    es: hèr era sietada (expression)
-  - eu: arropa lisatu
-    es: lissar era ròba
-  - eu: arropa zabaldu
-    es: esténer era ròba
-  - eu: zaborra atera
-    es: trèir es escobilhes
-  - eu: erosketak egin
-    es: hèr es crompes
-  - eu: xurgagailua pasa
-    es: passar er aspirador
-  - eu: bazkaria prestatu
-    es: preparar eth dinar
-  - eu: txakurra paseatu
-    es: passejar eth can
-  - eu: Nork egiten du?
-    es: Qui ac hè?
-  - eu: egunero
-    es: cada dia
-  - eu: astean behin
-    es: un còp per setmana
+    - { eu: "etxeko lanak", es: "es trabalhs de casa" }
+    - { eu: "garbitu", es: "netejar" }
+    - { eu: "prestatu", es: "preparar" }
+    - { eu: "jaso", es: "amassar" }
+    - { eu: "lisatu", es: "lissar" }
+    - { eu: "ohea jantzi", es: "hèr eth lit" }
+    - { eu: "ontziak garbitu", es: "hèr era sietada" }
+    - { eu: "harrikoa egin", es: "hèr era sietada (expression)" }
+    - { eu: "arropa lisatu", es: "lissar era ròba" }
+    - { eu: "arropa zabaldu", es: "esténer era ròba" }
+    - { eu: "zaborra atera", es: "trèir es escobilhes" }
+    - { eu: "erosketak egin", es: "hèr es crompes" }
+    - { eu: "xurgagailua pasatu", es: "passar er aspirador" }
+    - { eu: "bazkaria prestatu", es: "preparar eth dinar" }
+    - { eu: "txakurra paseatu", es: "passejar eth can" }
+    - { eu: "Nork egiten du?", es: "Qui ac hè?" }
+    - { eu: "egunero", es: "cada dia" }
+    - { eu: "astean behin", es: "un còp per setmana" }
 ---
 
 En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (trabalhs de casa). En basc, es vèrbs se sòlen dar en forma de **participi** (`-tu`, `-i`, `-n`), qu'ei era forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 |---|---|
 | Hèr eth lit | *ohea jantzi* |
 | Hèr era sietada | *ontziak garbitu* / *harrikoa egin* |
-| Passar er aspirador | *xurgagailua pasa* |
+| Passar er aspirador | *xurgagailua pasatu* |
 | Esténer era ròba | *arropa zabaldu* |
 | Lissar era ròba | *arropa lisatu* |
 | Netejar eth banh | *komuna garbitu* |
@@ -125,7 +107,7 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 ## Dera forma de diccionari ath present abituau
 
-Quan ua accion se repetís abituament (cada dia, cada setmana…), eth vèrb cambie ara forma damb `-tzen` + er auxiliar **dut/duzu/du…** (que ja coneishes de *ukan*):
+Quan ua accion se repetís abituament (cada dia, cada setmana…), eth vèrb cambie ara forma damb `-tzen` o `-ten` (era que vedes ena unitat 7) + er auxiliar **dut/duzu/du…** (que ja coneishes de *ukan*):
 
 | Persona | Exemple | Aranés |
 |---|---|---|
@@ -134,7 +116,7 @@ Quan ua accion se repetís abituament (cada dia, cada setmana…), eth vèrb cam
 | Berak | *Aitak bazkaria **prestatzen du**.* | Mèn pair prepaare eth dinar. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nosati hèm es crompes. |
 
-> En aguesta leccion non cau dominar era conjugason. Reten eth patron **`-tzen` + dut/du** entà parlar dera rotina.
+> En aguesta leccion non cau dominar era conjugason. Reten eth patron **`-t(z)en` + dut/du** entà parlar dera rotina.
 
 ## Frequéncia
 

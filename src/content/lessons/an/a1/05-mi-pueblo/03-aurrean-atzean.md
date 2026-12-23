@@ -128,7 +128,7 @@ A formula basica ye **(referencia)-(r)en + posición**. A referencia prene o che
 | **elizaren atzean** | dezaga d'a ilesia |
 | **parkearen ondoan** | a o canto d'o parque |
 | **kutxaren barruan** | adintro d'a caixa |
-| **bi mendien artean** | entre dos monts |
+| **bi mendien artean** | entre os dos monts |
 
 Patrón: a referencia va primero, **dimpués** a posición. Ye exactament a o revés que en aragonés.
 
@@ -142,7 +142,7 @@ Patrón: a referencia va primero, **dimpués** a posición. Ye exactament a o re
 
 ## Adverbios de puesto: hemen / hor / han
 
-Pa sinyalar de traza rapida bi ha tres adverbios — y, cuenta, son **tres distancias**, no dos como en aragonés:
+Pa sinyalar de traza rapida bi ha tres adverbios — son **tres distancias**, as mesmas que en aragonés (*aquí / astí / allí*):
 
 | Euskera | Aragonés | Cuan |
 |---|---|---|

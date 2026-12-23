@@ -39,10 +39,9 @@ exercises:
   explanation: 'Como o obchecto ye plural (sarrerak), l''auxiliar va en plural: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander teneba un auto royo = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* en pasau sintetico, 3ª persona singular = *zeukan*.'
+  prompt: "Lander teneba un auto royo = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* en pasau sintetico, 3ª persona singular = *zeukan*. Tamién ye correcto *zuen* (de *ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Ista lección amplía o pasau a os verbos **NOR-NORK** (transitivos: yo lo, tu l
 | zuek | **zenuten** | vusatros lo |
 | haiek | **zuten** | éls lo |
 
-> As formas rematan **siempre en -n**, y a primera letra ye a marca de persona: **n-** (yo), **z-** (tu/vusatros/éls), **g-** (nusatros).
+> As formas rematan **siempre en -n**, y a primera letra ye a marca de persona: **n-** (yo), **z-** (tu, el/ella, vusatros, éls), **g-** (nusatros).
 
 ## Obchecto plural — *nituen*
 
@@ -142,10 +141,10 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 
 | Pronombre | Forma | Aragonés |
 |---|---|---|
-| ni | **neukan** | yo teneba |
-| zu | **zeneukan** | tu tenebas |
-| hura | **zeukan** | él/ella teneba |
-| gu | **geneukan** | tenebamos |
+| nik | **neukan** | yo teneba |
+| zuk | **zeneukan** | tu tenebas |
+| hark | **zeukan** | él/ella teneba |
+| guk | **geneukan** | tenebamos |
 | zuek | **zeneukaten** | tenebaz |
 | haiek | **zeukaten** | teneban |
 
@@ -153,10 +152,10 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 
 | Pronombre | Forma | Aragonés |
 |---|---|---|
-| ni | **nekien** | yo sapeba |
-| zu | **zenekien** | tu sapebas |
-| hura | **zekien** | él/ella sapeba |
-| gu | **genekien** | sapebamos |
+| nik | **nekien** | yo sapeba |
+| zuk | **zenekien** | tu sapebas |
+| hark | **zekien** | él/ella sapeba |
+| guk | **genekien** | sapebamos |
 | zuek | **zenekiten** | sapebaz |
 | haiek | **zekiten** | sapeban |
 
@@ -182,7 +181,7 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 >
 > *Ez genituen sarrerak erosi.* — No merquemos as entradas.
 
-> Cuan o obchecto va negau, gosa amaneixer en partitivo: *filmik, ezer, txikirik*. Ye o mesmo *-rik* que viés en A1.
+> Cuan o obchecto d'una frase negativa ye indefinito, gosa amaneixer en partitivo (**-ik** dezaga de consonant, **-rik** dezaga de vocal): *filmik*, *ogirik*. *Ezer* ("brenca") no leva sufixo: ye un pronombre propio de negativas y preguntas. Ye o mesmo partitivo que viés en A1.
 
 ## Mini-narración
 

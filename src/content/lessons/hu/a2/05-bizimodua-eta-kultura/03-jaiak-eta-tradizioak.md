@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" da…'
+  prompt: "\"San Joan sua\" da…"
   options:
-  - A munka ünnepe
-  - A szentiváni máglya
-  - A szentiváni vacsora
-  - A szentiváni vásár
+    - "A munka ünnepe"
+    - "A szentiváni máglya"
+    - "A szentiváni vacsora"
+    - "A szentiváni vásár"
   answer: 1
-  explanation: '*Sua* = a tűz, a máglya. A *San Juan sua* a június 23-i hagyományos szentiváni máglya.'
+  explanation: "*Sua* = a tűz, a máglya. A *San Joan sua* a június 23-i hagyományos szentiváni máglya."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: A "Lehen baserrian bizi ginen, orain hirian bizi gara" jelentése…
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: az ünnep, a buli
-  - eu: ospakizuna
-    es: az ünneplés
-  - eu: tradizioa
-    es: a hagyomány
-  - eu: ohitura
-    es: a szokás
-  - eu: sua
-    es: a tűz / máglya
-  - eu: sukaldaritza
-    es: a gasztronómia
-  - eu: dantza
-    es: a tánc
-  - eu: kantua
-    es: a dal
-  - eu: bertsolaria
-    es: a bertsolari (rögtönző versmondó)
-  - eu: San Juan sua
-    es: a szentiváni máglya
-  - eu: Olentzero
-    es: Olentzero (karácsonyi szénégető)
-  - eu: Korrika
-    es: Korrika (futás a baszk nyelvért)
-  - eu: aratusteak / inauteriak
-    es: farsang
-  - eu: lehen
-    es: régen
-  - eu: orain
-    es: most
-  - eu: aldatu
-    es: változni, megváltoztatni
+    - { eu: "jaia", es: "az ünnep, a buli" }
+    - { eu: "ospakizuna", es: "az ünneplés" }
+    - { eu: "tradizioa", es: "a hagyomány" }
+    - { eu: "ohitura", es: "a szokás" }
+    - { eu: "sua", es: "a tűz / máglya" }
+    - { eu: "sukaldaritza", es: "a gasztronómia" }
+    - { eu: "dantza", es: "a tánc" }
+    - { eu: "kantua", es: "a dal" }
+    - { eu: "bertsolaria", es: "a bertsolari (rögtönző versmondó)" }
+    - { eu: "San Joan sua", es: "a szentiváni máglya" }
+    - { eu: "Olentzero", es: "Olentzero (karácsonyi szénégető)" }
+    - { eu: "Korrika", es: "Korrika (futás a baszk nyelvért)" }
+    - { eu: "aratusteak / inauteriak", es: "farsang" }
+    - { eu: "lehen", es: "régen" }
+    - { eu: "orain", es: "most" }
+    - { eu: "aldatu", es: "változni, megváltoztatni" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: 'június 23.: máglyák'
-  - eu: Olentzero
-    es: 'december 24.: szénégető'
-  - eu: Korrika
-    es: futás a baszk nyelvért
-  - eu: Aste Nagusia
-    es: a bilbaói Nagy Hét
-  - eu: Aratusteak
-    es: farsang
-  - eu: Santa Ageda
-    es: házról házra éneklés
+    - { eu: "San Joan", es: "június 23.: máglyák" }
+    - { eu: "Olentzero", es: "december 24.: szénégető" }
+    - { eu: "Korrika", es: "futás a baszk nyelvért" }
+    - { eu: "Aste Nagusia", es: "a bilbaói Nagy Hét" }
+    - { eu: "Aratusteak", es: "farsang" }
+    - { eu: "Santa Agata", es: "házról házra éneklés" }
 ---
 
 Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról** beszélj, és hogy **korokat és helyeket hasonlíts össze** ("régen... most", "X-ben is, Y-ban is"). Ez a nélkülözhetetlen szókincs bármilyen A2-es kulturális beszélgetéshez.
@@ -100,11 +78,11 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 
 | Dátum | Ünnep | Röviden magyarul |
 |---|---|---|
-| június 23. | *San Juan sua* | Szentiváni máglya |
+| június 23. | *San Joan sua* | Szentiváni máglya |
 | december 31. | *Urtezahar* | Szilveszter |
 | december 24. | *Olentzero* | Ajándékot hozó szénégető alak |
 | február / március | *Inauteriak / Aratusteak* | Farsang |
-| február 5. | *Santa Ageda* | Hagyományos házról házra éneklés |
+| február 5. | *Santa Agata* (popular: *Santa Ageda*) | Hagyományos házról házra éneklés |
 | Kétévente | *Korrika* | Népi futás a baszk nyelvért |
 | Augusztus | *Aste Nagusia* | A bilbaói Nagy Hét |
 | Helyi (minden faluban) | *Herriko jaiak* | A falu ünnepe (búcsú) |
@@ -135,9 +113,9 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 | Táncos | *dantzaria* |
 | Pelotajátékos | *pilotaria* |
 | Aizkolari (rönkvágó) | *aizkolaria* |
-| Kőemelők | *harrijasotzaileak* |
+| Kőemelő | *harri-jasotzailea* |
 
-> **Kulturális megjegyzés:** a *kirol-jaiak* (vidéki játékok) az ünnepek jellegzetes részei: kőemelés, rönkvágás fejszével, evezősversenyek, soka-tira (kötélhúzás). A baszk identitás jelképei, és minden falusi ünnepi programban szerepelnek.
+> **Kulturális megjegyzés:** a *herri-kirolak* (vidéki sport) az ünnepek jellegzetes részei: kőemelés, rönkvágás fejszével, evezősversenyek, sokatira (kötélhúzás). A baszk identitás jelképei, és minden falusi ünnepi programban szerepelnek.
 
 ## Régen és most összehasonlítása: *lehen / orain*
 
@@ -165,7 +143,7 @@ A kulturális összehasonlítás e két szón keresztül történik:
 | Se X-ben, se Y-ban | *Ez X-(e)an, ez Y-(e)an* |
 | Nemcsak X, hanem Y is | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — A szentiváni máglyát Donostiában is, Bilbaóban is megünneplik.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — A szentiváni máglyát Donostiában is, Bilbaóban is megünneplik.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — A Korrikát Hegoaldéban (déli Baszkföld) is, Iparraldéban (északi Baszkföld) is megrendezik.
 
@@ -175,17 +153,17 @@ Hasznos szerkezet:
 
 > **Ünnep + mikor + hol + mit csinálnak + miért különleges**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## Összehasonlító mini-szöveg
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## Párbeszéd: szokások összehasonlítása
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

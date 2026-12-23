@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: amic/ga
-  - eu: bizilaguna
-    es: vesin/a
-  - eu: ikaskidea
-    es: companh/companha de classe
-  - eu: lankidea
-    es: companh/companha de trabalh
-  - eu: ezaguna
-    es: coneishut/da
-  - eu: koadrila
-    es: koadrila / grop d'amics
+    - { eu: "laguna", es: "amic/ga" }
+    - { eu: "bizilaguna", es: "vesin/a" }
+    - { eu: "ikaskidea", es: "companh/companha de classe" }
+    - { eu: "lankidea", es: "companh/companha de trabalh" }
+    - { eu: "ezaguna", es: "coneishut/da" }
+    - { eu: "kuadrilla", es: "grop d'amics" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Qui ei eth tòn "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (trabalh) + "kide" (membre/companh) = "companh de trabalh".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: Era mia koadrila = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" ei un manlèu deth castelhan "cuadrilla", e en Euskal Herria ei centrau ena vida sociau.'
+  prompt: "Eth mèn grop d'amics = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" ei un manlèu deth castelhan \"cuadrilla\", e en Euskal Herria ei centrau ena vida sociau."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: amic/amiga
-  - eu: lagun mina
-    es: amic/amiga intime/a
-  - eu: bizilaguna
-    es: vesin/vesia
-  - eu: auzokidea
-    es: vesin/vesia (deth barri)
-  - eu: auzoa
-    es: barri
-  - eu: ikaskidea
-    es: companh/companha de classe
-  - eu: lankidea
-    es: companh/companha de trabalh
-  - eu: ezaguna
-    es: coneishut/coneishuda
-  - eu: ezezaguna
-    es: desconeishut/desconeishuda
-  - eu: koadrila
-    es: koadrila
-  - eu: koadrilakide
-    es: membre dera koadrila
-  - eu: bikotekidea
-    es: parelha
-  - eu: nire ondoko bizilaguna
-    es: mèn/mia vesin/vesia de man
-  - eu: gazteen koadrila
-    es: era koadrila des joeni
+    - { eu: "laguna", es: "amic/amiga" }
+    - { eu: "lagun mina", es: "amic/amiga intime/a" }
+    - { eu: "bizilaguna", es: "vesin/vesia" }
+    - { eu: "auzokidea", es: "vesin/vesia (deth barri)" }
+    - { eu: "auzoa", es: "barri" }
+    - { eu: "ikaskidea", es: "companh/companha de classe" }
+    - { eu: "lankidea", es: "companh/companha de trabalh" }
+    - { eu: "ezaguna", es: "coneishut/coneishuda" }
+    - { eu: "ezezaguna", es: "desconeishut/desconeishuda" }
+    - { eu: "kuadrilla", es: "grop d'amics" }
+    - { eu: "kuadrillakide", es: "membre deth grop d'amics" }
+    - { eu: "bikotekidea", es: "parelha" }
+    - { eu: "nire ondoko bizilaguna", es: "mèn/mia vesin/vesia de man" }
+    - { eu: "gazteen kuadrilla", es: "eth grop d'amics des joeni" }
 ---
 
 En aguesta unitat mos centram ena gent que t'entorege: es **bizilagunak** (vesins), es **lagunak** (amics), es deth trabalh e es de classe. Er èuscar a paraules precises entà distinguir aguesti tipe de relacion, e fòrça compartissen eth sufixe **`-kide`** ("companh/membre").
@@ -120,11 +99,11 @@ Ambdús se tradusissen coma "vesin", mès i a un matís:
 
 Ena conversacion quotidiana se barregen, mès en contèxtes formaus (assemblades de comunitat, avisi en portau) sòl aparéisher **bizilaguna**.
 
-## Koadrila — quauquarren mès qu'un grop d'amics
+## Kuadrilla — quauquarren mès qu'un grop d'amics
 
-Era **koadrila** ei ua institucion sociau fòrça pròpria d'Euskal Herria: un grop barrat d'amics/amigues que se forme normament ena adolescéncia e se manten pendent decades.
+Era **kuadrilla** ei ua institucion sociau fòrça pròpria d'Euskal Herria: un grop barrat d'amics/amigues que se forme normament ena adolescéncia e se manten pendent decades.
 
-- **Nire koadrilarekin afaltzera noa.** — Vau a sopar damb era mia koadrila.
-- **Bera nire koadrilakidea da.** — Ei dera mia koadrila.
+- **Nire kuadrillarekin afaltzera noa.** — Vau a sopar damb era mia kuadrila.
+- **Bera nire kuadrillakidea da.** — Ei dera mia kuadrila.
 
-> **Nòta culturau:** era diferéncia entre "amics" e "koadrila" ei qu'era koadrila se tròbe **regularament** (ua setmana òc, era auta tanben), a rituaus pròpris (eth dinar deth dimenge, es hèstes deth pòble, era ronda en bars concrèts) e soent s'erete: hilhs e hilhes se coneishen e formen era sua pròpria koadrila en tot seguir era des pairs.
+> **Nòta culturau:** era diferéncia entre "amics" e "kuadrilla" ei qu'era kuadrila se tròbe **regularament** (ua setmana òc, era auta tanben), a rituaus pròpris (eth dinar deth dimenge, es hèstes deth pòble, era ronda en bars concrèts) e soent s'erete: hilhs e hilhes se coneishen e formen era sua pròpria kuadrila en tot seguir era des pairs.

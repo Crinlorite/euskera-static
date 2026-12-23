@@ -14,7 +14,7 @@ curriculum:
 - id: a2-environment
   title: 환경 (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
 - id: a2-civic-life
-  title: 사회 및 시민 생활 (auzoa, herria, partehartzea, boluntariotza, jaiak)
+  title: 사회 및 시민 생활 (auzoa, herria, parte-hartzea, boluntariotza, jaiak)
 - id: a2-agintera-intro
   title: '명령법 (agintera): 기본 긍정형 (zatoz, hartu, joan zaitez)'
 - id: a2-agintera-uses
@@ -34,7 +34,7 @@ curriculum:
 - id: a2-past-imperfect
   title: '과거 미완료: 동사-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
-  title: 'burutua/ez burutua 대조: 단발성 사건 vs 과거의 습관 및 묘사'
+  title: 'burutua/ez-burutua 대조: 단발성 사건 vs 과거의 습관 및 묘사'
 - id: a2-past-progressive
   title: '과거 진행형 (puntukaria): -tzen ari nintzen / nenbilen'
 - id: a2-nor-nori-nork
@@ -144,6 +144,6 @@ curriculum:
 - id: a2-jobs-extended
   title: 직업 심화 (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
 - id: a2-festivals
-  title: 축제와 전통 (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+  title: 축제와 전통 (San Joan sua, Olentzero, Korrika, jai herrikoiak)
 - id: a2-routines-compare
   title: 일상과 관습 비교하기 (lehen... orain..., bertan... bestea... )

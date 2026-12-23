@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: a munka
-  - eu: lanbidea
-    es: a mesterség / szakma
-  - eu: soldata / lansaria
-    es: fizetés
-  - eu: lanaldia
-    es: munkaidő
-  - eu: lanaldi osokoa
-    es: teljes munkaidő
-  - eu: lanaldi erdikoa
-    es: félállás, részmunkaidő
-  - eu: lankidea
-    es: munkatárs
-  - eu: nagusia
-    es: a főnök
-  - eu: langilea
-    es: dolgozó, munkavállaló
-  - eu: enpresa
-    es: cég, vállalat
-  - eu: kontratua
-    es: szerződés
-  - eu: oporrak
-    es: szabadság
-  - eu: lan-elkarrizketa
-    es: állásinterjú
-  - eu: curriculuma
-    es: önéletrajz
-  - eu: esperientzia
-    es: tapasztalat
-  - eu: lanpostua
-    es: munkahely, állás
-  - eu: lanbide elkargoa
-    es: szakmai kamara
+    - { eu: "lana", es: "a munka" }
+    - { eu: "lanbidea", es: "a mesterség / szakma" }
+    - { eu: "soldata / lansaria", es: "fizetés" }
+    - { eu: "lanaldia", es: "munkaidő" }
+    - { eu: "lanaldi osoa", es: "teljes munkaidő" }
+    - { eu: "lanaldi erdia", es: "félállás, részmunkaidő" }
+    - { eu: "lankidea", es: "munkatárs" }
+    - { eu: "nagusia", es: "a főnök" }
+    - { eu: "langilea", es: "dolgozó, munkavállaló" }
+    - { eu: "enpresa", es: "cég, vállalat" }
+    - { eu: "kontratua", es: "szerződés" }
+    - { eu: "oporrak", es: "szabadság" }
+    - { eu: "lan-elkarrizketa", es: "állásinterjú" }
+    - { eu: "curriculuma", es: "önéletrajz" }
+    - { eu: "esperientzia", es: "tapasztalat" }
+    - { eu: "lanpostua", es: "munkahely, állás" }
+    - { eu: "lanbide elkargoa", es: "szakmai kamara" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ Az A1 a klasszikusokat fedte le (*medikua, ikaslea, irakaslea, sukaldaria*). Az 
 | Eladó | *saltzailea* |
 | Kőműves | *igeltseroa* |
 | Vízvezeték-szerelő | *iturgina* |
-| Villanyszerelő | *elektrizista* |
+| Villanyszerelő | *elektrikaria* |
 
 > **Trükk:** sok foglalkozásnév **-le**, **-tzaile** vagy **-ari** végű: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Ezek termékeny toldalékok.
 

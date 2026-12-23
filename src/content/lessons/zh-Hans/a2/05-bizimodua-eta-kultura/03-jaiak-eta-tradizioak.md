@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" da…'
+  prompt: "\"San Joan sua\" da…"
   options:
-  - 劳动节
-  - 圣胡安篝火
-  - 圣胡安晚餐
-  - 圣胡安集市
+    - "劳动节"
+    - "圣胡安篝火"
+    - "圣胡安晚餐"
+    - "圣胡安集市"
   answer: 1
-  explanation: '*Sua* = 火，篝火。*San Juan sua* 是6月23日的传统篝火。'
+  explanation: "*Sua* = 火，篝火。*San Joan sua* 是6月23日的传统篝火。"
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" 的意思是……'
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: 节日
-  - eu: ospakizuna
-    es: 庆祝活动
-  - eu: tradizioa
-    es: 传统
-  - eu: ohitura
-    es: 习俗
-  - eu: sua
-    es: 火 / 篝火
-  - eu: sukaldaritza
-    es: 美食
-  - eu: dantza
-    es: 舞蹈
-  - eu: kantua
-    es: 歌曲
-  - eu: bertsolaria
-    es: 即兴诗人 (bertsolari)
-  - eu: San Juan sua
-    es: 圣胡安篝火
-  - eu: Olentzero
-    es: Olentzero (圣诞烧炭工)
-  - eu: Korrika
-    es: Korrika (为巴斯克语而跑)
-  - eu: aratusteak / inauteriak
-    es: 狂欢节
-  - eu: lehen
-    es: 以前
-  - eu: orain
-    es: 现在
-  - eu: aldatu
-    es: 改变
+    - { eu: "jaia", es: "节日" }
+    - { eu: "ospakizuna", es: "庆祝活动" }
+    - { eu: "tradizioa", es: "传统" }
+    - { eu: "ohitura", es: "习俗" }
+    - { eu: "sua", es: "火 / 篝火" }
+    - { eu: "sukaldaritza", es: "美食" }
+    - { eu: "dantza", es: "舞蹈" }
+    - { eu: "kantua", es: "歌曲" }
+    - { eu: "bertsolaria", es: "即兴诗人 (bertsolari)" }
+    - { eu: "San Joan sua", es: "圣胡安篝火" }
+    - { eu: "Olentzero", es: "Olentzero (圣诞烧炭工)" }
+    - { eu: "Korrika", es: "Korrika (为巴斯克语而跑)" }
+    - { eu: "aratusteak / inauteriak", es: "狂欢节" }
+    - { eu: "lehen", es: "以前" }
+    - { eu: "orain", es: "现在" }
+    - { eu: "aldatu", es: "改变" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: 6月23日：篝火
-  - eu: Olentzero
-    es: 12月24日：烧炭工
-  - eu: Korrika
-    es: 为巴斯克语而跑
-  - eu: Aste Nagusia
-    es: 毕尔巴鄂大周节
-  - eu: Aratusteak
-    es: 狂欢节
-  - eu: Santa Ageda
-    es: 挨家挨户唱歌
+    - { eu: "San Joan", es: "6月23日：篝火" }
+    - { eu: "Olentzero", es: "12月24日：烧炭工" }
+    - { eu: "Korrika", es: "为巴斯克语而跑" }
+    - { eu: "Aste Nagusia", es: "毕尔巴鄂大周节" }
+    - { eu: "Aratusteak", es: "狂欢节" }
+    - { eu: "Santa Agata", es: "挨家挨户唱歌" }
 ---
 
 本课将为你提供谈论**节日和习俗**以及**比较时代和地点**（“以前……现在”、“在X和Y都……”）的工具。这是A2级别任何文化对话中必不可少的词汇。
@@ -100,11 +78,11 @@ exercises:
 
 | 日期 | 节日 | 中文简介 |
 |---|---|---|
-| 6月23日 | *San Juan sua* | 圣胡安篝火 |
+| 6月23日 | *San Joan sua* | 圣胡安篝火 |
 | 12月31日 | *Urtezahar* | 除夕 |
 | 12月24日 | *Olentzero* | 送礼物的烧炭工角色 |
 | 2月/3月 | *Inauteriak / Aratusteak* | 狂欢节 |
-| 2月5日 | *Santa Ageda* | 挨家挨户唱传统歌曲 |
+| 2月5日 | *Santa Agata* (popular: *Santa Ageda*) | 挨家挨户唱传统歌曲 |
 | 每两年一次 | *Korrika* | 支持巴斯克语的民众长跑 |
 | 8月 | *Aste Nagusia* | 毕尔巴鄂大周节 |
 | 地方性（各村镇） | *Herriko jaiak* | 村镇节日 |
@@ -135,9 +113,9 @@ exercises:
 | Dantzari（舞者） | *dantzaria* |
 | Pelotari（回力球手） | *pilotaria* |
 | Aizkolari（伐木手） | *aizkolaria* |
-| Harrijasotzaile（举石手） | *harrijasotzaileak* |
+| Harri-jasotzaile（举石手） | *harri-jasotzailea* |
 
-> **文化小贴士：***kirol-jaiak*（乡村运动）是节日的典型活动：举石、用斧头砍木、划艇比赛、*soka-tira*（拔河）。它们是巴斯克身份的标志，出现在任何村镇的节日活动中。
+> **文化小贴士：***herri-kirolak*（乡村运动）是节日的典型活动：举石、用斧头砍木、划艇比赛、*sokatira*（拔河）。它们是巴斯克身份的标志，出现在任何村镇的节日活动中。
 
 ## 比较过去和现在：*lehen / orain*
 
@@ -165,7 +143,7 @@ exercises:
 | 在X和Y都不 | *Ez X-(e)an, ez Y-(e)an* |
 | 不仅X，也Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — 圣胡安篝火节在多诺斯蒂亚和毕尔巴鄂都会庆祝。
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — 圣胡安篝火节在多诺斯蒂亚和毕尔巴鄂都会庆祝。
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — *Korrika* 在南巴斯克地区和北巴斯克地区都会举行。
 
@@ -175,17 +153,17 @@ exercises:
 
 > **节日 + 时间 + 地点 + 活动内容 + 特别之处**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## 对比小短文
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## 对话：比较习俗
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

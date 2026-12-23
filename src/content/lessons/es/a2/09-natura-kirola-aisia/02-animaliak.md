@@ -109,4 +109,4 @@ Del paisaje a sus habitantes: **los animales** — los de casa, los del caserío
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — El gato no hace nada… y aun así, todo es suyo. 😄
 
-> **Nota:** los animales pueblan el euskera entero: *Otsoa aipatu eta otsoa atari* (hablando del lobo, el lobo en la puerta = hablando del rey de Roma), *azeria baino azkarragoa* (más listo que un zorro)… Y muchos apellidos: Otxoa (lobo), Artzak (osos), Azeri… Los animales llevan siglos aquí, también en los nombres.
+> **Nota:** los animales pueblan el euskera entero: *Otsoa aipatu eta otsoa atarian* (hablando del lobo, el lobo en la puerta = hablando del rey de Roma), *azeria baino azkarragoa* (más listo que un zorro)… Y muchos apellidos: Otxoa (lobo), Artzak (osos), Azeri… Los animales llevan siglos aquí, también en los nombres.

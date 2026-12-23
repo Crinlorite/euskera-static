@@ -102,7 +102,7 @@ Pour parler de projets, il faut maîtriser les marqueurs temporels. Voici ceux d
 | *gaur* | aujourd'hui |
 | *bihar* | demain |
 | *etzi* | après-demain |
-| *etziluma / etzidamu* | "le surlendemain" (peu utilisé) |
+| *etzidamu* | "le surlendemain" (peu utilisé) |
 
 Trois mots courts (*atzo, gaur, bihar*) et *etzi* — avec ça, tu peux te débrouiller dans presque n'importe quelle conversation quotidienne sur les dates.
 

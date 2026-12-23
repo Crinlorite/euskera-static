@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"明日ジムに行きます" =…'
+  prompt: "\"明日スポーツセンターに行きます\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 未来形：*joan + go = joango* + *naiz* (私)。*Kiroldegira* = ジムへ (目的地を表す接尾辞 -ra)。
+  explanation: "未来形：*joan + go = joango* + *naiz* (私)。*Kiroldegira* = スポーツセンターへ (目的地を表す接尾辞 -ra)。"
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"土曜日にマイアレンとコーヒーを飲むために会います" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: 予定
-  - eu: Asteko agenda
-    es: 一週間の予定
-  - eu: Zer egingo duzu astelehenean?
-    es: 月曜日は何をしますか？
-  - eu: Kiroldegira joango naiz
-    es: ジムに行きます
-  - eu: Lagunekin afaltzera joango gara
-    es: 友達と夕食に行きます
-  - eu: Asteburu honetan mendira joango gara
-    es: 今週末は山に行きます
-  - eu: Datorren astean lan asko izango dut
-    es: 来週は仕事がたくさんあります
-  - eu: Ostiralean parranda egingo dugu
-    es: 金曜日は遊びに出かけます
-  - eu: Bilera dut hamarretan
-    es: 10時に会議があります
-  - eu: Libre zaude?
-    es: 空いていますか？
-  - eu: Geratuko gara?
-    es: 会いますか？
+    - { eu: "agenda", es: "予定" }
+    - { eu: "Asteko agenda", es: "一週間の予定" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "月曜日は何をしますか？" }
+    - { eu: "Kiroldegira joango naiz", es: "スポーツセンターに行きます" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "友達と夕食に行きます" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "今週末は山に行きます" }
+    - { eu: "Datorren astean lan asko izango dut", es: "来週は仕事がたくさんあります" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "金曜日は遊びに出かけます" }
+    - { eu: "Bilera dut hamarretan", es: "10時に会議があります" }
+    - { eu: "Libre zaude?", es: "空いていますか？" }
+    - { eu: "Geratuko gara?", es: "会いますか？" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ exercises:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> 月曜日はジムに行きます。火曜日はバスク語のクラスがあります。水曜日は会議があります。木曜日はゆっくりします。金曜日は友達と夕食に行きます。週末は山に行きます。
+> 月曜日はスポーツセンターに行きます。火曜日はバスク語のクラスがあります。水曜日は会議があります。木曜日はゆっくりします。金曜日は友達と夕食に行きます。週末は山に行きます。
 
 ## 基本的なテンプレート
 
@@ -109,7 +98,7 @@ exercises:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ exercises:
 
 この架空の予定を読んで、時を表す言葉に注目してみましょう。
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## あなたの番です：3つの回答例
 
@@ -163,7 +152,7 @@ exercises:
 過去      →  現在      →  未来
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **文化メモ：** 多くの場所で、*"Asteburu honetan jaiak"*（今週末はお祭り）や*"Datorren ostiralean kontzertua"*（来週の金曜日はコンサート）といったポスターを見かけるでしょう。*datorren*や*asteburu honetan*のような時を表す言葉は、会話だけでなく、近所の掲示板などでも使われます。耳がこれらの言葉を認識できるようになると、街中の表示を読むのがずっと簡単になります。

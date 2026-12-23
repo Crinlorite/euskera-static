@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: solu/a
-  - eu: lagunarekin
-    es: con un amigu/a
-  - eu: gurasoekin
-    es: colos padres
-  - eu: bikotekidearekin
-    es: cola pareya
-  - eu: anaiarekin
-    es: con un hermanu
-  - eu: pisukideekin
-    es: con compañeros de pisu
+    - { eu: "bakarrik", es: "solu/a" }
+    - { eu: "lagunarekin", es: "con el/la amigu/a" }
+    - { eu: "gurasoekin", es: "colos padres" }
+    - { eu: "bikotekidearekin", es: "cola pareya" }
+    - { eu: "anaiarekin", es: "col hermanu" }
+    - { eu: "pisukideekin", es: "con compañeros de pisu" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: El sufixu -rekin (sociativu) significa…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: ¿Con quién vives?
-  - eu: bakarrik bizi naiz
-    es: vivo solu/a
-  - eu: gurasoekin bizi naiz
-    es: vivo colos mios padres
-  - eu: lagunarekin bizi naiz
-    es: vivo con un amigu/a
-  - eu: lagunekin bizi naiz
-    es: vivo colos mios amigos
-  - eu: bikotekidearekin
-    es: cola mio pareya
-  - eu: senarrarekin
-    es: col mio home
-  - eu: emaztearekin
-    es: cola mio muyer
-  - eu: anaiarekin / arrebarekin
-    es: col mio hermanu / hermana
-  - eu: pisukidea
-    es: compañeru/a de pisu
-  - eu: txakurrarekin
-    es: col perru
-  - eu: katuarekin
-    es: col gatu
-  - eu: alokairuan bizi naiz
-    es: vivo d'alquiler
-  - eu: nire pisua da
-    es: ye'l mio pisu (en propiedá)
+    - { eu: "Norekin bizi zara?", es: "¿Con quién vives?" }
+    - { eu: "bakarrik bizi naiz", es: "vivo solu/a" }
+    - { eu: "gurasoekin bizi naiz", es: "vivo colos mios padres" }
+    - { eu: "lagunarekin bizi naiz", es: "vivo col mio amigu/a" }
+    - { eu: "lagunekin bizi naiz", es: "vivo colos mios amigos" }
+    - { eu: "bikotekidearekin", es: "cola mio pareya" }
+    - { eu: "senarrarekin", es: "col mio home" }
+    - { eu: "emaztearekin", es: "cola mio muyer" }
+    - { eu: "anaiarekin / arrebarekin", es: "col mio hermanu / hermana" }
+    - { eu: "pisukidea", es: "compañeru/a de pisu" }
+    - { eu: "txakurrarekin", es: "col perru" }
+    - { eu: "katuarekin", es: "col gatu" }
+    - { eu: "alokairuan bizi naiz", es: "vivo d'alquiler" }
+    - { eu: "nire pisua da", es: "ye'l mio pisu (en propiedá)" }
 ---
 
 Una de les preguntes básiques pa conocer a daquién ye **Norekin bizi zara?** — "¿Con quién vives?". La respuesta usa'l sufixu **`-(r)ekin`**, llamáu **sociativu**, que ye'l "con" de compañía n'eusquera.
@@ -99,7 +79,7 @@ Añádese al sustantivu, yá col so artículu:
 | txakurra (el perru) | **txakurrarekin** | col perru |
 | bikotekidea (la pareya) | **bikotekidearekin** | cola pareya |
 
-> Con nomes propios y con *bat* añádese **-(e)kin** direutamente, ensin artículu: *Miren + ekin → Mirenekin* (con Miren), *lagun batekin* (con un amigu).
+> Con nomes propios y con *bat* añádese **-(r)ekin** direutamente, ensin artículu (*-ekin* tres consonante, *-rekin* tres vocal): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amigu).
 
 ## Plural
 
@@ -137,7 +117,7 @@ Si vives ensin compañía, nun fai falta usar `-rekin`:
 
 ## Conversación tipu
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

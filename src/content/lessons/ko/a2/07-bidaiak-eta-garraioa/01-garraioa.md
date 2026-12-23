@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: 기차로
-  - eu: autobusez
-    es: 버스로
-  - eu: hegazkinez
-    es: 비행기로
-  - eu: kotxez
-    es: 자동차로
-  - eu: oinez
-    es: 걸어서
-  - eu: bizikletaz
-    es: 자전거로
+    - { eu: "trenez", es: "기차로" }
+    - { eu: "autobusez", es: "버스로" }
+    - { eu: "hegazkinez", es: "비행기로" }
+    - { eu: "autoz", es: "자동차로" }
+    - { eu: "oinez", es: "걸어서" }
+    - { eu: "bizikletaz", es: "자전거로" }
 ---
 
 여행 단원이 시작됩니다. 첫 번째 정거장: **교통수단**과 그것을 이용할 때 쓰는 동사들. A1에서 이미 배운 도구격 *-z*만 있으면 "기차로"나 "자전거로"는 접미사 하나면 끝이에요.
@@ -100,7 +94,7 @@ exercises:
 | 버스 | *autobusa* | *autobusez* |
 | 비행기 | *hegazkina* | *hegazkinez* |
 | 배 | *itsasontzia* | *itsasontziz* |
-| 자동차 | *kotxea / autoa* | *kotxez / autoz* |
+| 자동차 | *autoa* (coloquial: *kotxea*) | *autoz* |
 | 자전거 | *bizikleta* | *bizikletaz* |
 | 걸어서 | — | *oinez* |
 

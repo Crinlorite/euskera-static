@@ -18,7 +18,7 @@ exercises:
   - id: ex-ive-mc2
     type: multiple-choice
     prompt: 'Para decir "Hoy Maialen está alegre / contenta (es un estado)" usamos…'
-    options: [Maialen pozik dago, Maialen alaia da, Maialen pozik da, Maialen alaia dago]
+    options: [Maialen pozik dago, Maialen alaia da, Maialen pozik naiz, Maialen pozik daude]
     answer: 0
     explanation: 'Estado pasajero → *egon* + palabra sin `-a`. *pozik* es la opción natural.'
   - id: ex-ive-fb1
@@ -67,7 +67,7 @@ Esta es probablemente la distinción más resbaladiza del A1 en euskera. Como en
 | Cuando hablas de… | Verbo | Adjetivo lleva `-a` |
 |---|---|---|
 | **Cómo es alguien siempre** (cualidad, descripción) | **izan** | sí (*alaia*, *altua*) |
-| **Cómo está ahora** (estado, momento) | **egon** | no (*pozik*, *nekatuta*) |
+| **Cómo está ahora** (estado, momento) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Ejemplos en pares
 
@@ -79,7 +79,7 @@ Mira cómo cambia la palabra elegida según hables de cualidad o de estado:
 | *Urduria naiz.* (Soy nerviosa de carácter) | *Urduri nago.* (Estoy nerviosa hoy) |
 | *Lasaia da.* (Es tranquilo) | *Lasai dago.* (Está tranquilo ahora) |
 | *Ona da.* (Es buena persona) | *Ondo dago.* (Está bien) |
-| *Gaixoa da.* (Es enfermizo) | *Gaixorik dago.* (Está enfermo) |
+| *Gaixotia da.* (Es enfermizo) | *Gaixorik dago.* (Está enfermo) |
 
 > Ojo: **alaia** y **pozik** se traducen los dos por "alegre/contento", pero no son intercambiables. *Alaia* describe el carácter; *pozik* el estado de ánimo de un momento.
 
@@ -100,4 +100,4 @@ Mira cómo cambia la palabra elegida según hables de cualidad o de estado:
 - **Nolakoa zara?** → describe tu carácter / físico (uso *izan*).
 - **Nola zaude?** o **Zer moduz?** → cuenta cómo estás hoy (uso *egon*).
 
-> **Nota:** en castellano se diría "soy nervioso" o "estoy nervioso" sin cambiar la palabra. En euskera la palabra cambia (*urduria* vs *urduri*). Al principio cuesta; con la práctica diaria sale solo. Si dudas en una conversación real, una salida segura es usar *egon* con una palabra invariable: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionan.
+> **Nota:** en castellano se diría "soy nervioso" o "estoy nervioso" sin cambiar la palabra. En euskera la palabra cambia (*urduria* vs *urduri*). Al principio cuesta; con la práctica diaria sale solo. Si dudas en una conversación real, una salida segura es usar *egon* con una de esas formas sin artículo: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionan.

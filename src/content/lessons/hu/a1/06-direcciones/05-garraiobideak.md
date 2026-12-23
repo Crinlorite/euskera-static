@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: gyalog
-  - eu: kotxez / autoz
-    es: autóval
-  - eu: autobusez
-    es: busszal
-  - eu: trenez
-    es: vonattal
-  - eu: bizikletaz
-    es: biciklivel
-  - eu: hegazkinez
-    es: repülővel
-  - eu: itsasontziz
-    es: hajóval
+    - { eu: "oinez", es: "gyalog" }
+    - { eu: "autoz", es: "autóval" }
+    - { eu: "autobusez", es: "busszal" }
+    - { eu: "trenez", es: "vonattal" }
+    - { eu: "bizikletaz", es: "biciklivel" }
+    - { eu: "hegazkinez", es: "repülővel" }
+    - { eu: "itsasontziz", es: "hajóval" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: 'Hogy mondják: "Busszal megyek"?'
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: gyalog
-  - eu: autoz / kotxez
-    es: autóval
-  - eu: autobusez
-    es: busszal
-  - eu: trenez
-    es: vonattal
-  - eu: bizikletaz
-    es: biciklivel
-  - eu: motorrez
-    es: motorral
-  - eu: hegazkinez
-    es: repülővel
-  - eu: itsasontziz
-    es: hajóval
-  - eu: taxiz
-    es: taxival
-  - eu: metroz
-    es: metróval
-  - eu: Nola zoaz?
-    es: Hogyan mész?
-  - eu: Zerez zoaz?
-    es: Mivel mész?
-  - eu: garraiobide
-    es: közlekedési eszköz
-  - eu: ibilbide
-    es: útvonal
+    - { eu: "oinez", es: "gyalog" }
+    - { eu: "autoz", es: "autóval" }
+    - { eu: "autobusez", es: "busszal" }
+    - { eu: "trenez", es: "vonattal" }
+    - { eu: "bizikletaz", es: "biciklivel" }
+    - { eu: "motorrez", es: "motorral" }
+    - { eu: "hegazkinez", es: "repülővel" }
+    - { eu: "itsasontziz", es: "hajóval" }
+    - { eu: "taxiz", es: "taxival" }
+    - { eu: "metroz", es: "metróval" }
+    - { eu: "Nola zoaz?", es: "Hogyan mész?" }
+    - { eu: "Zerez zoaz?", es: "Mivel mész?" }
+    - { eu: "garraiobide", es: "közlekedési eszköz" }
+    - { eu: "ibilbide", es: "útvonal" }
 ---
 
 Az egység lezárásához még egy darab hiányzik: **hogyan közlekedsz**. A magyarban a *-val/-vel* ragot használjuk ("autóval", "busszal"). A baszkban a **`-z`** toldalékot (*eszközhatározó* eset), amelyet a közlekedési eszközhöz teszünk — és meglepő módon a "láb" szóhoz is.
@@ -120,7 +99,7 @@ Mindkét alak (*Nola* és *Zerez*) helyes és gyakori. A *Nola* általánosabb; 
 | Eszköz | -z alak | Magyar |
 |---|---|---|
 | oin (láb) | **oinez** | gyalog |
-| kotxe / auto | **kotxez** / **autoz** | autóval |
+| auto | **autoz** | autóval |
 | autobus | **autobusez** | busszal |
 | tren | **trenez** | vonattal |
 | metro | **metroz** | metróval |
@@ -132,7 +111,7 @@ Mindkét alak (*Nola* és *Zerez*) helyes és gyakori. A *Nola* általánosabb; 
 | furgoneta | **furgonetaz** | kisbusszal |
 | zaldi (ló) | **zaldiz** | lóháton |
 
-> A toldalék magánhangzó után **`-z`**, mássalhangzó után **`-ez`** (*autobus → autobusez*). A gyakorlatban szinte minden közlekedési eszköz neve magánhangzóra végződik, így az alapformula: **eszköz + z**.
+> A toldalék magánhangzó után **`-z`**, mássalhangzó után **`-ez`** (*autobus → autobusez*). A gyakorlatban szinte minden közlekedési eszköz neve magánhangzóra végződik, így az alapformula: **eszköz + z**. Az utcán a *kotxez* alakot is hallod; az Euskaltzaindia az *auto* szót ajánlja (*autoz*).
 
 ## Teljes példák
 

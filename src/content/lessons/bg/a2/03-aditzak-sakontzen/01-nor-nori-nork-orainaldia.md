@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(аз) на него/нея го" — -o- по средата бележи NORI в 3-то лице.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Купих подарък на Айнара = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK, 1-во лице с NORI = той/тя. А *Ainarari* носи белега на NORI -ari.'
+  prompt: "Купих подарък на Айнара = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK, 1-во лице с NORI = той/тя. А *Ainarari* носи белега на NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ exercises:
 
 Подлогът на NOR-NORI-NORK е в ергатив (както при NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Ландер даде подарък на Айнара.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Ландер даде подарък на Айнара.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Дядото разказа история на сина.
 

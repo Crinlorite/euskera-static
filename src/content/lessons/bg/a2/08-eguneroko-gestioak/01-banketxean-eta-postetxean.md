@@ -122,14 +122,14 @@ exercises:
 | Колетът | *paketea* |
 | Марката | *zigilua* |
 | Изпращам / получавам | *bidali / jaso* |
-| Препоръчано | *ziurtagiriarekin* |
+| Препоръчано | *ziurtatua* |
 | Пощенската кутия | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Искам да изпратя този колет до Памплона. Колко струва?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Обикновено или препоръчано?
+> *— **Arrunta ala ziurtatua**?* — Обикновено или препоръчано?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Чудесно. Подпишете тук, моля.
 

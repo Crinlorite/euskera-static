@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* este forma lui *zaitez* la ahalera = "poți (intranzitiv)". *Etor zaitezke* = poți veni?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" este…'
+  prompt: "\"Ezin naiz joan\" este…"
   options:
-  - Nu merg
-  - Nu pot merge
-  - Nu voi merge
-  - Nu am mers
+    - "Nu merg"
+    - "Nu pot merge"
+    - "Nu voi merge"
+    - "Nu am mers"
   answer: 1
-  explanation: '*Ezin* + verb + auxiliar = a nu putea. *Ezin dut joan* = nu pot merge.'
+  explanation: "*Ezin* + auxiliar + verb = a nu putea. Auxiliarul este cel al verbului: *joan* merge cu *naiz* → *Ezin naiz joan* = nu pot merge."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: Pot face asta = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = "eu îl pot (NOR-NORK ahalera)".'
+  prompt: "Pot face asta = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = \"eu îl pot (NOR-NORK ahalera)\". Merge și *ahal dut*: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: pot (îl/o) [NOR-NORK]
-  - eu: dezakezu
-    es: poți (îl/o)
-  - eu: dezake
-    es: poate (îl/o)
-  - eu: dezakegu
-    es: putem (îl/o)
-  - eu: dezakete
-    es: pot (îl/o)
-  - eu: naiteke
-    es: pot (NOR; a merge, a veni, a fi)
-  - eu: zaitezke
-    es: poți (NOR)
-  - eu: daiteke
-    es: poate (NOR)
-  - eu: gaitezke
-    es: putem (NOR)
-  - eu: daitezke
-    es: pot (NOR)
-  - eu: ezin dut
-    es: nu pot (NOR-NORK)
-  - eu: ezin naiz
-    es: nu pot (NOR)
-  - eu: ahal duzu?
-    es: poți? (variantă colocvială)
+    - { eu: "dezaket", es: "pot (îl/o) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "poți (îl/o)" }
+    - { eu: "dezake", es: "poate (îl/o)" }
+    - { eu: "dezakegu", es: "putem (îl/o)" }
+    - { eu: "dezakete", es: "pot (îl/o)" }
+    - { eu: "naiteke", es: "pot (NOR; a merge, a veni, a fi)" }
+    - { eu: "zaitezke", es: "poți (NOR)" }
+    - { eu: "daiteke", es: "poate (NOR)" }
+    - { eu: "gaitezke", es: "putem (NOR)" }
+    - { eu: "daitezke", es: "pot (NOR)" }
+    - { eu: "ezin dut", es: "nu pot (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "nu pot veni (NOR)" }
+    - { eu: "ahal duzu?", es: "poți? (variantă colocvială)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: Poți veni?
-  - eu: Egin dezakezu
-    es: Poți s-o faci
-  - eu: Ezin dut etorri
-    es: Nu pot veni
-  - eu: Ezin nintzen joan
-    es: Nu puteam merge
-  - eu: Ahal duzu lagundu?
-    es: Poți ajuta?
-  - eu: Ezin daiteke jakin
-    es: Nu se poate ști
+    - { eu: "Etor zaitezke", es: "Poți veni?" }
+    - { eu: "Egin dezakezu", es: "Poți s-o faci" }
+    - { eu: "Ezin naiz etorri", es: "Nu pot veni" }
+    - { eu: "Ezin nintzen joan", es: "Nu puteam merge" }
+    - { eu: "Lagundu ahal duzu?", es: "Poți ajuta?" }
+    - { eu: "Ezin daiteke jakin", es: "Nu se poate ști" }
 ---
 
 Pentru a spune "pot / poți / putem" în limba bască ai două opțiuni, una **formală** (ahalera cu auxiliar special) și una **colocvială** (*ahal* cu auxiliar normal). La nivelul A2 este indicat să le recunoști pe amândouă.
@@ -97,14 +77,14 @@ Cea mai simplă și cea pe care o vei auzi cel mai des:
 |---|---|
 | Poți veni? | *Etorri **ahal zara**?* |
 | Pot intra? | *Sartu **ahal naiz**?* |
-| Mă poți ajuta? | *Lagundu **ahal didazu**?* |
+| Poți să-l vezi? | *Ikusi **ahal duzu**?* |
 | Putem vorbi cu tine? | *Hitz egin **ahal dugu** zurekin?* |
 
-> În registrul scris sau mai formal apare **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. În vorbirea curentă, *ahal* + auxiliar funcționează.
+> *Ahal* nu își schimbă forma: pentru perfect și viitor i se adaugă **izan / izango**: *jakin ahal izan dut* (am putut afla), *etorri ahal izango da* (va putea veni). O vei vedea mai jos.
 
 ## Opțiunea 2: „adevărata” ahalera — *dezaket / naiteke*
 
-Este forma sintetică a modului potențial. Are două serii, în funcție de dacă verbul este tranzitiv sau intranzitiv.
+Este modul potențial propriu-zis, cu un auxiliar special. Are două serii, în funcție de dacă verbul este tranzitiv sau intranzitiv.
 
 ### Verbe tranzitive (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ Este forma sintetică a modului potențial. Are două serii, în funcție de dac
 >
 > *Hori egia izan daiteke.* — Asta poate fi adevărat.
 
-## Formula sintetică
+## Formula cu auxiliar de potențial
 
 | Tip | Structură | Exemplu |
 |---|---|---|
 | Tranzitiv | participiu (fără terminația finală tipică) + *dezaket* etc. | *Liburua **irakur dezakezu*** (poți citi cartea) |
-| Intranzitiv | participiu + *naiteke* etc. | *Etor **zaitezke**?* (poți veni?) |
+| Intranzitiv | participiu (fără terminația finală tipică) + *naiteke* etc. | *Etor **zaitezke**?* (poți veni?) |
 
-> **Detaliu ortografic:** în ahalera, participiul apare "scurtat" la unele verbe: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. Terminația finală -i cade. Este o marcă formală tipică.
+> **Rădăcina verbului:** în ahalera, participiul apare „scurtat” (este rădăcina sau *aditzoina*): cade terminația *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) și, de asemenea, *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); cele terminate în *-n* nu se schimbă (*jan → jan*, *egin → egin*). Este o marcă formală tipică.
 
 ## *Ezin* — a nu putea
 
 Negația lui ahalera are propriul său cuvânt: **ezin**.
 
-> **ezin + partizipioa + auxiliar**
+> **ezin + auxiliar + verbo**
 
 | Română | Bască |
 |---|---|
-| Nu pot veni | *Ezin **dut etorri*** (NOR-NORK) sau *Ezin **naiz etorri*** (NOR) |
+| Nu pot veni | *Ezin **naiz etorri*** |
 | Nu pot merge | *Ezin naiz joan* |
 | Nu poți face asta | *Ezin duzu hori egin* |
 | Nu puteam dormi | *Ezin nuen lo egin* |
 | Nu se poate ști | *Ezin da jakin* |
 | Nu putem aștepta | *Ezin dugu itxaron* |
 
-> *Ezin* urmează subiectul și este urmat de participiu + auxiliar. Este foarte productiv.
+> *Ezin* stă înaintea auxiliarului (ca *ez*), iar verbul rămâne în urmă: *ezin naiz joan*. Auxiliarul este cel al verbului principal: *naiz* cu *joan, etorri*; *dut* cu *egin, ikusi*. Este foarte productiv.
 
 ## La trecut: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ Negația lui ahalera are propriul său cuvânt: **ezin**.
 ## Modal vs. auxiliar: trei forme pentru "poți să o faci"
 
 1. **Colocvială:** *Egin ahal duzu.* — Cea mai naturală în vorbire.
-2. **Sintetică:** *Egin dezakezu.* — Mai formală sau scrisă.
+2. **Cu auxiliar de potențial:** *Egin dezakezu.* — Mai formală sau scrisă.
 3. **Negativă cu ezin:** *Ezin duzu egin.* — Pentru "nu poți să o faci".
 
 Cele trei coexistă. La A2, produci primele două și le recunoști pe toate.
@@ -192,7 +172,7 @@ Cele trei coexistă. La A2, produci primele două și le recunoști pe toate.
 
 ## Exemple cotidiene
 
-- *Lagundu ahal didazu, mesedez?* — Mă poți ajuta?
+- *Lagunduko didazu, mesedez?* — Mă ajuți, te rog? (pentru a cere o favoare se folosește viitorul, nu *ahal*)
 - *Bihar ezin naiz etorri.* — Mâine nu pot veni.
 - *Hau uler dezaket.* — Asta pot înțelege.
 - *Ezin duzu hori egin.* — Nu poți face asta.
@@ -207,4 +187,4 @@ Cele trei coexistă. La A2, produci primele două și le recunoști pe toate.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Notă pedagogică:** la A2 cel mai util este să stăpânești bine *ezin dut/naiz* pentru "nu pot" și *ahal duzu?* pentru a întreba. Formele sintetice (*dezaket, naiteke*) le vei integra prin lectură. Unitatea B1 le aprofundează.
+> **Notă pedagogică:** la A2 cel mai util este să stăpânești bine *ezin dut* / *ezin naiz etorri* pentru "nu pot" și *ahal duzu?* pentru a întreba. Formele de ahalera (*dezaket, naiteke*) le vei integra prin lectură. Unitatea B1 le aprofundează.

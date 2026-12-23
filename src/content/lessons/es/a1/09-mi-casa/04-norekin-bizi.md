@@ -13,10 +13,10 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: bakarrik, es: solo/a }
-      - { eu: lagunarekin, es: con un/a amigo/a }
+      - { eu: lagunarekin, es: con el/la amigo/a }
       - { eu: gurasoekin, es: con los padres }
       - { eu: bikotekidearekin, es: con la pareja }
-      - { eu: anaiarekin, es: con un hermano }
+      - { eu: anaiarekin, es: con el hermano }
       - { eu: pisukideekin, es: con compañeros de piso }
   - id: ex-09-04-mc1
     type: multiple-choice
@@ -41,7 +41,7 @@ exercises:
       - { eu: 'Norekin bizi zara?', es: '¿Con quién vives?' }
       - { eu: bakarrik bizi naiz, es: vivo solo/a }
       - { eu: gurasoekin bizi naiz, es: vivo con mis padres }
-      - { eu: lagunarekin bizi naiz, es: vivo con un/a amigo/a }
+      - { eu: lagunarekin bizi naiz, es: vivo con mi amigo/a }
       - { eu: lagunekin bizi naiz, es: vivo con mis amigos }
       - { eu: bikotekidearekin, es: con mi pareja }
       - { eu: senarrarekin, es: con mi marido }
@@ -68,7 +68,7 @@ Se añade al sustantivo, ya con su artículo:
 | txakurra (el perro) | **txakurrarekin** | con el perro |
 | bikotekidea (la pareja) | **bikotekidearekin** | con la pareja |
 
-> Con nombres propios y con *bat* se añade **-(e)kin** directamente, sin artículo: *Miren + ekin → Mirenekin* (con Miren), *lagun batekin* (con un amigo).
+> Con nombres propios y con *bat* se añade **-(r)ekin** directamente, sin artículo (*-ekin* tras consonante, *-rekin* tras vocal): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amigo).
 
 ## Plural
 
@@ -106,7 +106,7 @@ Si vives sin compañía, no hace falta usar `-rekin`:
 
 ## Conversación tipo
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

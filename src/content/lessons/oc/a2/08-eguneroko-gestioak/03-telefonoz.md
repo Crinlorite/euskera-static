@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = erronèu: okerreko zenbakia = numèro erronèu. Ocupat serie *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Pòdi deishar un messatge? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = deishar un messatge. Damb eth *dezaket* (pòdi) dera ahalera que ja coneishes.'
+  prompt: "Pòdi deishar un messatge? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = deishar un messatge. Damb eth *dezaket* (pòdi) dera ahalera que ja coneishes, eth vèrb va en arraïc: **utz** dezaket (tanben s'admet *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: T'aperarè mès tard = geroago ___ dizut.
@@ -109,13 +108,13 @@ Parlar per telefòn en un aute idiòma impòse — non vedes era cara, non i a g
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deituko didala* (que m'apere) — eth NOR-NORI-NORK dera unitat 03 manant en telefòn. Aperar ei *deitu* + NORI: *deitu diot* (li è aperat), *deituko dizut* (t'aperarè).
+Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deitzeko* (que m'apere: es recadi que son ua demanda van damb *-t(z)eko*; es que son ua informacion, damb *-la*, coma *bilera bihar dela*) — eth NOR-NORI-NORK dera unitat 03 manant en telefòn. Aperar ei *deitu* + NORI: *deitu diot* (li è aperat), *deituko dizut* (t'aperarè).
 
 ## Problèmes tecnics (es classics)
 

@@ -116,7 +116,7 @@ Per dire **dove si trova** qualcosa, aggiungi il suffisso **`-(e)an`** al luogo:
 | Finale del luogo | Schema | Esempio |
 |---|---|---|
 | -a (organica, come *Donostia*) | + n | Donostia → **Donostian** |
-| Vocale senza -a finale (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vocale senza -a finale (*mendi*, *kale-*, *Bilbo*) | + an (nomi comuni) / + n (nomi propri) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonante (*Madril*, *lur*) | + en (nomi propri) / + ean (nomi comuni) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Avviso per parole come *kale* (strada): quando hanno l'articolo *kalea* ("la strada"), si toglie la `-a` dell'articolo prima di aggiungere il suffisso: *kalea* → *kale-an* = **kalean** ("nella strada").

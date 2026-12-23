@@ -106,7 +106,7 @@ Esta ye **la regla fundamental** del euskera y la dificultá principal d'esta un
 | Intransitivu (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (fui) |
 | Transitivu (NOR-NORK) | SÍ | *ukan* (dut/duzu/du…) | *jan dut* (comí daqué) |
 
-> **Trucu práuticu:** si n'asturianu pues preguntar "¿qué?" dempués del verbu (¿qué comí? ¿qué vi?), ye transitivu y va con *dut*. Si nun se pue ("¿qué fui?" nun funciona), ye intransitivu y va con *naiz*.
+> **Trucu práuticu:** si n'asturianu pues preguntar "¿qué?" dempués del verbu (¿qué comí? ¿qué vi?), ye transitivu y va con *dut*. Si nun se pue ("¿qué fui?" nun funciona), ye intransitivu y va con *naiz*. Güeyu: los verbos formaos con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* anque n'asturianu nun almitan el "¿qué?": *lan egin dut*, *lo egin dut*.
 
 ## Verbos intransitivos básicos
 

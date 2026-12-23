@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: o trabalho
-  - eu: lanbidea
-    es: o ofício / a profissão
-  - eu: soldata / lansaria
-    es: salário
-  - eu: lanaldia
-    es: jornada de trabalho
-  - eu: lanaldi osokoa
-    es: jornada integral
-  - eu: lanaldi erdikoa
-    es: meio período
-  - eu: lankidea
-    es: colega de trabalho
-  - eu: nagusia
-    es: o chefe / a chefe
-  - eu: langilea
-    es: trabalhador(a)
-  - eu: enpresa
-    es: empresa
-  - eu: kontratua
-    es: contrato
-  - eu: oporrak
-    es: férias
-  - eu: lan-elkarrizketa
-    es: entrevista de emprego
-  - eu: curriculuma
-    es: currículo
-  - eu: esperientzia
-    es: experiência
-  - eu: lanpostua
-    es: cargo
-  - eu: lanbide elkargoa
-    es: ordem profissional
+    - { eu: "lana", es: "o trabalho" }
+    - { eu: "lanbidea", es: "o ofício / a profissão" }
+    - { eu: "soldata / lansaria", es: "salário" }
+    - { eu: "lanaldia", es: "jornada de trabalho" }
+    - { eu: "lanaldi osoa", es: "jornada integral" }
+    - { eu: "lanaldi erdia", es: "meio período" }
+    - { eu: "lankidea", es: "colega de trabalho" }
+    - { eu: "nagusia", es: "o chefe / a chefe" }
+    - { eu: "langilea", es: "trabalhador(a)" }
+    - { eu: "enpresa", es: "empresa" }
+    - { eu: "kontratua", es: "contrato" }
+    - { eu: "oporrak", es: "férias" }
+    - { eu: "lan-elkarrizketa", es: "entrevista de emprego" }
+    - { eu: "curriculuma", es: "currículo" }
+    - { eu: "esperientzia", es: "experiência" }
+    - { eu: "lanpostua", es: "cargo" }
+    - { eu: "lanbide elkargoa", es: "ordem profissional" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -119,7 +102,7 @@ O A1 cobria as clássicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2, vo
 | Vendedor(a) | *saltzailea* |
 | Pedreiro | *igeltseroa* |
 | Encanador(a) | *iturgina* |
-| Eletricista | *elektrizista* |
+| Eletricista | *elektrikaria* |
 
 > **Dica:** muitas profissões terminam em **-le**, **-tzaile** ou **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. São sufixos produtivos.
 

@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = التذكرة (وأيضًا "المدخل" الفعلي لمكان ما). Kontzertu**rako** = للحفل الموسيقي (للدلالة على الوجهة).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: في أي ساعة يبدأ العرض؟ = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi* (يبدأ) في المضارع البسيط: hasten da. *Emanaldia* = العرض/الجلسة.'
+  prompt: "في أي ساعة يبدأ العرض؟ = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi* (يبدأ) في المضارع البسيط: hasten da. *Emanaldia* = العرض/الجلسة."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

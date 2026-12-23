@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — aus dem spanischen „plato combinado“ übernommen, fast ohne Anpassung.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Für mich eine Portion Käse = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = Portion; mit *bat* verliert es das `-a`. Die Form „gazta razioa“ (die Portion Käse) ist gültig.'
+  prompt: "Für mich eine Portion Käse = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = Portion; mit *bat* verliert es das `-a`. Die Form „gazta errazioa“ (die Portion Käse) ist gültig."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: Pincho (kleine Tapa)
-  - eu: ogitartekoa
-    es: belegtes Brot
-  - eu: plater konbinatua
-    es: kombinierter Teller
-  - eu: razioa
-    es: Portion
-  - eu: tortilla pintxoa
-    es: Tortilla-Pincho
-  - eu: gilda
-    es: Gilda (typischer Spieß)
-  - eu: tortilla ogitartekoa
-    es: belegtes Brot mit Tortilla
-  - eu: gazta ogitartekoa
-    es: belegtes Brot mit Käse
-  - eu: urdaiazpiko ogitartekoa
-    es: belegtes Brot mit Schinken
-  - eu: txorizoa
-    es: Chorizo
-  - eu: txistorra
-    es: Txistorra
-  - eu: antxoa
-    es: Sardelle
-  - eu: Niretzat pintxo bat
-    es: Für mich einen Pincho
-  - eu: Razio bat hartuko dugu
-    es: Wir nehmen eine Portion
+    - { eu: "pintxoa", es: "Pincho (kleine Tapa)" }
+    - { eu: "ogitartekoa", es: "belegtes Brot" }
+    - { eu: "plater konbinatua", es: "kombinierter Teller" }
+    - { eu: "errazioa", es: "Portion" }
+    - { eu: "tortilla pintxoa", es: "Tortilla-Pincho" }
+    - { eu: "gilda", es: "Gilda (typischer Spieß)" }
+    - { eu: "tortilla ogitartekoa", es: "belegtes Brot mit Tortilla" }
+    - { eu: "gazta ogitartekoa", es: "belegtes Brot mit Käse" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "belegtes Brot mit Schinken" }
+    - { eu: "txorizoa", es: "Chorizo" }
+    - { eu: "txistorra", es: "Txistorra" }
+    - { eu: "antxoa", es: "Sardelle" }
+    - { eu: "Niretzat pintxo bat", es: "Für mich einen Pincho" }
+    - { eu: "Errazio bat hartuko dugu", es: "Wir nehmen eine Portion" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: Pintxo
-  - eu: ogitartekoa
-    es: belegtes Brötchen
-  - eu: plater konbinatua
-    es: Tellergericht
-  - eu: razioa
-    es: Portion
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: Käse
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "Pintxo" }
+    - { eu: "ogitartekoa", es: "belegtes Brötchen" }
+    - { eu: "plater konbinatua", es: "Tellergericht" }
+    - { eu: "errazioa", es: "Portion" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "Käse" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 Die große baskische Barkultur dreht sich um drei Hauptformate: den **pintxo** (klein, an der Theke), das **ogitarteko** (belegtes Brot) und den **plater konbinatua** (kombinierter Teller). Zu wissen, wie man Varianten bestellt, ermöglicht es dir, überall zu essen.
@@ -107,7 +83,7 @@ Die große baskische Barkultur dreht sich um drei Hauptformate: den **pintxo** (
 | *pintxoa* | Pincho / Tapa | klein, an der Theke |
 | *ogitartekoa* | belegtes Brot | mittel, im Brot |
 | *plater konbinatua* | kombinierter Teller | komplette Mahlzeit |
-| *razioa* | Portion | zum Teilen |
+| *errazioa* | Portion | zum Teilen |
 
 > **Ogitarteko** bedeutet wörtlich „das zwischen den Broten“: *ogi* (Brot) + *arte* (zwischen) + *-ko*. Es ist das klassische belegte Brot, aber mit gutem baskischem Brot und großzügigen Füllungen gemacht.
 
@@ -132,7 +108,7 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 
 - *Tortilla **pintxo bat**, mesedez.* — Einen Tortilla-Pincho, bitte.
 - *Gazta **ogitartekoa**, mesedez.* — Ein belegtes Brot mit Käse, bitte.
-- *Txistorra **razio bat** hartuko dugu.* — Wir nehmen eine Portion Txistorra.
+- *Txistor **errazio bat** hartuko dugu.* — Wir nehmen eine Portion Txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Ein gemischtes belegtes Brot, bitte.
 
 > Wenn du bestellst, um zu teilen, verwendest du **dugu** („wir haben / wir nehmen“) oder **hartuko dugu** („wir werden nehmen“). In einer Gruppe ist es sehr üblich, mehrere Portionen für alle zu bestellen.
@@ -145,17 +121,17 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 - **hotza** — kalt / **beroa** — heiß:
   - *Ogitarteko beroa* — warmes belegtes Brot (vom Grill)
 - **eta...** — und... (um hinzuzufügen):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — ein Tortilla-Pincho und ein Rotwein
+  - *Tortilla pintxoa **eta** ardo beltz bat* — ein Tortilla-Pincho und ein Rotwein
 
 ## Am Tisch mit Freunden
 
 > — *Zer hartuko dugu?* — Was nehmen wir?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Für mich einen Tortilla-Pincho und ein kleines Bier vom Fass.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Für mich einen Tortilla-Pincho und einen Zurito.
 >
 > — *Eta zuretzat?* — Und für dich?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Ich nehme eine Portion Käse und einen Rotwein.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Ich nehme eine Portion Käse und einen Rotwein.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Ich, einen kombinierten Teller: Eier, Chorizo und Pommes frites.
 >
@@ -166,6 +142,6 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 - **Pagatzera!** — Bezahlen!
 - **Niri tokatzen zait.** — Ich bin dran.
 - **Nik gonbidatzen zaitut.** — Ich lade dich ein.
-- **Erdibana.** — Halbe-halbe, jeder die Hälfte. (teilen)
+- **Erdi bana.** — Halbe-halbe, jeder die Hälfte. (teilen)
 
 > **Kultureller Hinweis:** Pintxos sind eine besonders starke Tradition in Donostia, Bilbao und Iruñea. Jede Bar hat normalerweise eine Spezialität des Hauses. Der Brauch des **poteo** besteht darin, von Bar zu Bar zu ziehen und in jeder einen Pintxo und ein Getränk zu sich zu nehmen – eine sehr soziale und sehr baskische Tradition.

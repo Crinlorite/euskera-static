@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" mooy mekanisiyeŋ, dafay faral a liggéey ci atelye ak wotoor.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: Ndongo laa = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = ndongo. Fàttaliku: ci euskera "man X laa" dees na ko wax "Ni X-a naiz", ak tur + artikul "-a".'
+  prompt: "Ndongo laa = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = ndongo. Fàttaliku: ci euskera \"man X laa\" dees na ko wax \"Ni X-a naiz\", ak tur + artikul \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ Bu nga xool, métiye yu bare am nañu sufiks (suffixe) yu ñu xam:
 
 - **`-ari` / `-lari`** → "kuy bokk boppam ci…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "kuy def…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "kuy wattu…": *erizain* (kuy wattu ñu feebar = ënfirmiyee), *atezaina* (wattukatu bunt).
+- **`-zain`** → "kuy wattu…": *erizain* (kuy wattu ñu feebar = ënfirmiyee), *atezaina* (wattukatu bunt).
 - **`-tzaile`** → melo bu yaatu: *saltzailea* (jaaykat), *suhiltzailea* (pompee).
 
 Xam sufiks yii dina la dimbali **xàmme** métiye yu bees, nga ñàkk diksiyoner.

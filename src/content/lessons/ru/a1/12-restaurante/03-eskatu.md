@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (для начала) + *entsalada hartuko dut* (я возьму салат). Типичная структура.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: 'Как сказать: «Мне рыбу»?'
+  prompt: "Как сказать: «Мне рыбу»?"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — «мне» (буквально: «для меня»). Это естественная форма при заказе за общим столом.'
+  explanation: "*Niretzat* — «мне» (буквально: «для меня»). Это естественная форма при заказе за общим столом."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Чтобы спросить «а тебе?» у своего спутника = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Что ты хочешь?
-  - eu: Zer hartuko duzu?
-    es: Что будешь заказывать?
-  - eu: Hartuko dut...
-    es: Я возьму...
-  - eu: Niretzat...
-    es: Мне...
-  - eu: Eta zuretzat?
-    es: А тебе?
-  - eu: Hasteko...
-    es: Для начала...
-  - eu: Bigarrenerako...
-    es: На второе...
-  - eu: Postrerako...
-    es: На десерт...
-  - eu: Edateko, ardo gorria
-    es: Из напитков — красное вино
-  - eu: Nahiago dut...
-    es: Я предпочитаю...
-  - eu: Ez dut nahi
-    es: Я не хочу
-  - eu: Ez zait gustatzen
-    es: Мне не нравится
+    - { eu: "Zer nahi duzu?", es: "Что ты хочешь?" }
+    - { eu: "Zer hartuko duzu?", es: "Что будешь заказывать?" }
+    - { eu: "Hartuko dut...", es: "Я возьму..." }
+    - { eu: "Niretzat...", es: "Мне..." }
+    - { eu: "Eta zuretzat?", es: "А тебе?" }
+    - { eu: "Hasteko...", es: "Для начала..." }
+    - { eu: "Bigarrenerako...", es: "На второе..." }
+    - { eu: "Postrerako...", es: "На десерт..." }
+    - { eu: "Edateko, ardo beltza", es: "Из напитков — красное вино" }
+    - { eu: "Nahiago dut...", es: "Я предпочитаю..." }
+    - { eu: "Ez dut nahi", es: "Я не хочу" }
+    - { eu: "Ez zait gustatzen", es: "Мне не нравится" }
 ---
 В этом уроке собраны фразы для заказа еды в ресторане: как структурировать заказ (*lehen/bigarren/postrea*), как сказать «для меня» и как выражать предпочтения.
 
@@ -130,10 +118,10 @@ exercises:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Культурная заметка:** в небольших ресторанах очень часто один человек заказывает на всю компанию (*Niretzat legatza eta beretzat haragia* — мне мерлузу, а ему/ей мясо). Поэтому *niretzat / zuretzat / beretzat* — очень полезные слова с самого первого дня.

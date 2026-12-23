@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: Az orvosnál a "Hartu pilula bat zortzi orduro" jelentése…
+  prompt: "Az orvosnál a \"Hartu pilula bat zortzi orduan behin\" jelentése…"
   options:
-  - Vegyen be egy tablettát nyolckor
-  - Vegyen be egy tablettát nyolc órán át
-  - Vegyen be nyolc tablettát
-  - Vegyen be egy tablettát nyolcóránként
+    - "Vegyen be egy tablettát nyolckor"
+    - "Vegyen be egy tablettát nyolc órán át"
+    - "Vegyen be nyolc tablettát"
+    - "Vegyen be egy tablettát nyolcóránként"
   answer: 3
-  explanation: 'Az időhöz kapcsolt *-ro* toldalék rendszeres gyakoriságot jelöl: *zortzi orduro* = nyolcóránként.'
+  explanation: "*Behin* = egyszer: *zortzi orduan behin* = nyolcóránként egyszer. Szám nélkül az *-ero* toldalék áll: *orduero* (óránként), *egunero* (minden nap)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: A "Hobeto nago" jelentése…
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: időpontot kérni
-  - eu: hartu
-    es: bevenni / venni
-  - eu: orduro
-    es: óránként
-  - eu: zortzi orduro
-    es: nyolcóránként
-  - eu: egunero
-    es: naponta
-  - eu: jan baino lehen
-    es: evés előtt
-  - eu: jan ondoren
-    es: evés után
-  - eu: hobeto
-    es: jobban (hat.)
-  - eu: okerrago
-    es: rosszabbul (hat.)
-  - eu: berdin
-    es: ugyanúgy
-  - eu: errezeta
-    es: recept
-  - eu: baja
-    es: a táppénz, betegszabadság
-  - eu: kontsulta
-    es: a rendelés
+    - { eu: "hitzordua eskatu", es: "időpontot kérni" }
+    - { eu: "hartu", es: "bevenni / venni" }
+    - { eu: "orduero", es: "óránként" }
+    - { eu: "zortzi orduan behin", es: "nyolcóránként" }
+    - { eu: "egunero", es: "naponta" }
+    - { eu: "jan baino lehen", es: "evés előtt" }
+    - { eu: "jan ondoren", es: "evés után" }
+    - { eu: "hobeto", es: "jobban (hat.)" }
+    - { eu: "okerrago", es: "rosszabbul (hat.)" }
+    - { eu: "berdin", es: "ugyanúgy" }
+    - { eu: "errezeta", es: "recept" }
+    - { eu: "baja", es: "a táppénz, betegszabadság" }
+    - { eu: "kontsulta", es: "a rendelés" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ Ez a lecke egy **teljes orvosi rendelési próbajelenet**. Az előző lecke szó
 
 Változatok:
 
-- *Hitzordua eman ahal didazu?* — Tudna adni időpontot?
+- *Hitzordua emango didazu?* — Tudna adni időpontot?
 - *Larrialdietara joan behar dut.* — El kell mennem a sürgősségire.
 - *Bihar goizerako badago tarterik?* — Van szabad hely holnap délelőttre?
 
-## Gyakoriság a -**ro** toldalékkal
+## Gyakoriság a -**ero** / -**ro** toldalékkal
 
-Az "X időnként" kifejezésére a baszk az időt jelölő főnévhez a **-ro** toldalékot teszi:
+A "minden + időegység" kifejezésére a baszk az időt jelölő főnévhez az **-ero** toldalékot teszi (**-ro**, ha *-a*, *-e* vagy *-i* végű). Ha szám áll előtte, a toldalék elmarad: *X orduan behin* ("X óránként egyszer"):
 
 | Magyar | Euskera |
 |---|---|
-| Óránként | *orduro* |
-| Kétóránként | *bi orduro* |
-| Nyolcóránként | *zortzi orduro* |
+| Óránként | *orduero* |
+| Kétóránként | *bi orduan behin* |
+| Nyolcóránként | *zortzi orduan behin* |
 | Naponta | *egunero* |
 | Hetente | *astero* |
 | Havonta | *hilero* |
 | Évente | *urtero* |
 
-> Ez ugyanaz a *-ro*, amelyet az A1-ben az *egunero* (minden nap) szóban használtál. Itt csak kiterjeszted órákra és más egységekre.
+> Ez ugyanaz a toldalék, amelyet az A1-ben az *egunero* (minden nap) szóban használtál. Itt más egységekre terjeszted ki (*orduero*, *astero*, *hilero*, *urtero*); ha szám áll előtte, ne feledd: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Evés előtt / után
 
@@ -143,7 +130,7 @@ Ha arra válaszolsz, hogy érzed magad:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

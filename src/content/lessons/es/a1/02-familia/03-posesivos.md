@@ -38,7 +38,7 @@ Los posesivos en euskera se colocan **antes del sustantivo**, igual que en caste
 |---|---|---|---|
 | ni | **nire** | nire ama | mi madre |
 | zu | **zure** | zure aita | tu padre |
-| hura | **bere** | bere arreba | su hermana (de él/ella) |
+| hura | **bere** | bere arreba | su hermana (de él) |
 | gu | **gure** | gure etxea | nuestra casa |
 | zuek | **zuen** | zuen lagunak | vuestros amigos |
 | haiek | **beren** | beren autoa | su coche (de ellos) |
@@ -52,4 +52,4 @@ Combina lo aprendido para describir a tu familia:
 - *Nire aita Mattin da.* — Mi padre es Mattin.
 - *Zure ama nongoa da?* — ¿De dónde es tu madre?
 - *Bere arreba Donostiakoa da.* — Su hermana es de Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Nuestros abuelos viven en Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Nuestros abuelos viven en Bilbao.

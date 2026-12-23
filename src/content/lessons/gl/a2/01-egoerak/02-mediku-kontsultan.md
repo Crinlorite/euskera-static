@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: No médico, "Hartu pilula bat zortzi orduro" significa…
+  prompt: "No médico, \"Hartu pilula bat zortzi orduan behin\" significa…"
   options:
-  - Toma unha pastilla ás oito
-  - Toma unha pastilla durante oito horas
-  - Toma oito pastillas
-  - Toma unha pastilla cada oito horas
+    - "Toma unha pastilla ás oito"
+    - "Toma unha pastilla durante oito horas"
+    - "Toma oito pastillas"
+    - "Toma unha pastilla cada oito horas"
   answer: 3
-  explanation: 'O sufixo *-ro* sobre unha hora indica frecuencia regular: *zortzi orduro* = cada oito horas.'
+  explanation: "*Behin* = unha vez: *zortzi orduan behin* = unha vez cada oito horas. Sen número diante úsase o sufixo *-ero*: *orduero* (cada hora), *egunero* (cada día)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" quere dicir…'
@@ -40,32 +40,19 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-  - eu: hitzordua eskatu
-    es: pedir cita
-  - eu: hartu
-    es: tomar / coller
-  - eu: orduro
-    es: cada hora
-  - eu: zortzi orduro
-    es: cada oito horas
-  - eu: egunero
-    es: cada día
-  - eu: jan baino lehen
-    es: antes de comer
-  - eu: jan ondoren
-    es: despois de comer
-  - eu: hobeto
-    es: mellor (adv.)
-  - eu: okerrago
-    es: peor (adv.)
-  - eu: berdin
-    es: igual
-  - eu: errezeta
-    es: receita
-  - eu: baja
-    es: a baixa
-  - eu: kontsulta
-    es: a consulta
+    - { eu: "hitzordua eskatu", es: "pedir cita" }
+    - { eu: "hartu", es: "tomar / coller" }
+    - { eu: "orduero", es: "cada hora" }
+    - { eu: "zortzi orduan behin", es: "cada oito horas" }
+    - { eu: "egunero", es: "cada día" }
+    - { eu: "jan baino lehen", es: "antes de comer" }
+    - { eu: "jan ondoren", es: "despois de comer" }
+    - { eu: "hobeto", es: "mellor (adv.)" }
+    - { eu: "okerrago", es: "peor (adv.)" }
+    - { eu: "berdin", es: "igual" }
+    - { eu: "errezeta", es: "receita" }
+    - { eu: "baja", es: "a baixa" }
+    - { eu: "kontsulta", es: "a consulta" }
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
@@ -91,25 +78,25 @@ Esta lección é un **simulacro completo de consulta médica**. Xunta o vocabula
 
 Variantes:
 
-- *Hitzordua eman ahal didazu?* — Pódeme dar cita?
+- *Hitzordua emango didazu?* — Pódeme dar cita?
 - *Larrialdietara joan behar dut.* — Teño que ir a urxencias.
 - *Bihar goizerako badago tarterik?* — Hai sitio para mañá pola mañá?
 
-## Frecuencia con -**ro**
+## Frecuencia con -**ero** / -**ro**
 
-Para indicar "cada X tempo", o éuscaro usa o sufixo **-ro** sobre o substantivo de tempo:
+Para indicar "cada + unidade de tempo", o éuscaro engade ao substantivo de tempo o sufixo **-ero** (**-ro** se acaba en *-a*, *-e* ou *-i*). Se hai un número diante non se usa o sufixo: dise *X orduan behin* ("unha vez cada X horas"):
 
 | Galego | Éuscaro |
 |---|---|
-| Cada hora | *orduro* |
-| Cada dúas horas | *bi orduro* |
-| Cada oito horas | *zortzi orduro* |
+| Cada hora | *orduero* |
+| Cada dúas horas | *bi orduan behin* |
+| Cada oito horas | *zortzi orduan behin* |
 | Cada día | *egunero* |
 | Cada semana | *astero* |
 | Cada mes | *hilero* |
 | Cada ano | *urtero* |
 
-> É o mesmo *-ro* que xa usabas en *egunero* (cada día) en A1. Aquí só o amplías a horas e outras unidades.
+> É o mesmo sufixo que xa usabas en *egunero* (cada día) en A1. Aquí o amplías a outras unidades (*orduero*, *astero*, *hilero*, *urtero*); cun número diante, lembra: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Antes / despois de comer
 
@@ -143,7 +130,7 @@ Para responder como te atopas:
 >
 > *— Duela hiru egun hasi zen.*
 >
-> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduro**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
+> *— Ikusiko dut... Bai, eztarria gorri-gorri daukazu. **Hartu** pastilla hauek **jan ondoren**, **zortzi orduan behin**, hiru egunez. **Edan** ur asko, eta **hartu atseden**. Hobeto ez bazaude **astebete barru**, itzuli.*
 >
 > *— Eskerrik asko, mediku.*
 

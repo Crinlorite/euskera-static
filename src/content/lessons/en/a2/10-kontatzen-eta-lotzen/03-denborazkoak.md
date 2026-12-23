@@ -48,10 +48,9 @@ exercises:
   explanation: 'Present tense + -nean: egiten du → egiten du**enean** (when it rains). Yesterday''s -n + today''s -ean: the pieces fit together.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: After dinner, we go for a walk = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participle + *ondoren* = after…: afaldu ondoren. (You can also use *afaldu eta gero*.)'
+  prompt: "After dinner, we go for a walk = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participle + *ondoren* = after…: afaldu ondoren. (You can also use *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ It's built on the **-n** you learned yesterday in the zehar-galderak (see how it
 
 ## The bonus: BITARTEAN (while)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — While the child sleeps, the grandparents have coffee.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — While the child sleeps, the grandparents have coffee.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — While you get ready, I'm getting the car out.
 

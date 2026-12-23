@@ -176,13 +176,13 @@ exercises:
 | 一些 | *zerbait / zertxobait* | *Zertxobait txikiagoa* (小一些) |
 | 相当 | *dezente* | *Dezente hobea* (好得多) |
 | 很，多 | *askoz* | *Askoz hobea* (好得多) |
-| 非常，极其 | *askoz hobea / askoz garestiagoa* | |
+| 非常，极其 | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — 这所房子比你的大得多。
 >
 > *Pixka bat goizago etorriko naiz.* — 我会早点来。
 
-## *Hain... ezen* / *hainbeste...* (高级用法)
+## *Hain... ezen* (高级用法) / *hainbeste...*
 
 超出严格的A2水平，但最好能认得：
 

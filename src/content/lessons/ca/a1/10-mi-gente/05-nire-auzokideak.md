@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Per presentar una veïna gran que viu sola, quin ordre és més natural?
+  prompt: "Per presentar una veïna gran que viu sola, quin ordre és més natural?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Primer presentes (*Hau X da*), després afegeixes dades (*Bera Y da*), i finalment expliques què fa (*Bera Z egiten du*).
+  explanation: "Primer presentes (*Hau X da*), després afegeixes dades (*Bera Y da*), i finalment expliques què fa (*Berak Z egiten du*)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" vol dir…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = un jubilat de 75 anys. Estructura: "X-eko Y" indica edat/atribut + substantiu.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Els meus veïns són simpàtics = *Nire bizilagunak* ___ *dira*.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" o "jatorrak" són els dos adjectius més utilitzats per a "simpàtics/agradables" en plural.'
+  prompt: "Els meus veïns són simpàtics = *Nire bizilagunak* ___ *dira*."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" o \"jatorrak\" són els dos adjectius més utilitzats per a \"simpàtics/agradables\" en plural. També val \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

@@ -51,7 +51,7 @@ Possessives in Basque are placed **before the noun**, just like in English. They
 |---|---|---|---|
 | ni | **nire** | nire ama | my mother |
 | zu | **zure** | zure aita | your father |
-| hura | **bere** | bere arreba | his/her sister |
+| hura | **bere** | bere arreba | his sister |
 | gu | **gure** | gure etxea | our house |
 | zuek | **zuen** | zuen lagunak | your friends |
 | haiek | **beren** | beren autoa | their car |
@@ -65,4 +65,4 @@ Combine what you've learned to describe your family:
 - *Nire aita Mattin da.* — My father is Mattin.
 - *Zure ama nongoa da?* — Where is your mother from?
 - *Bere arreba Donostiakoa da.* — His/Her sister is from Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Our grandparents live in Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Our grandparents live in Bilbao.

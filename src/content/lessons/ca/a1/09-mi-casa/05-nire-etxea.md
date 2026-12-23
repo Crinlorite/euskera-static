@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = quant/s, "gela" = habitació, "ditu" = té (diversos objectes).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Casa meva és lluminosa = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = lluminós/osa (de "argi" = llum + sufix -tsu d''abundància).'
+  prompt: "Casa meva és lluminosa = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = lluminós/osa (de \"argi\" = llum + sufix -tsu d'abundància). També val \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" vol dir...'
@@ -135,7 +134,7 @@ Aquí tens un text senzill que descriu una casa. Llegeix-lo en veu alta i fixa't
 
 Construeix el teu propi paràgraf responent en aquest ordre:
 
-1. **Non bizi zara?** (On vius?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (On vius?) → *X-(e)n bizi naiz* amb noms de lloc (*Bilbon*, *Gasteizen*) o *X-(e)an bizi naiz* amb noms comuns (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Com és?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Quantes habitacions?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Què hi ha?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

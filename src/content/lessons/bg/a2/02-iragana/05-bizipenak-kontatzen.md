@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = първо; *gero* = после; *azkenean* = накрая. Това е стандартната верига за свързване на действия.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: За да говориш за сцената на фона (какъв беше денят, къде бяха) в една история, кое минало време използваш?
+  prompt: "За да говориш за сцената на фона (какъв беше денят, къде бяха) в една история, кое минало време използваш?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Сегашно време
-  - Близко минало (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Сегашно време"
+    - "Близко минало (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: Сцената, описанието и навиците са в минало несвършено. Еднократните действия, които движат историята напред, са в burutua.
+  explanation: "Сцената, описанието и навиците са в минало несвършено. Еднократните действия, които движат историята напред, са в burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Преди месец отидох в Доностия = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ exercises:
 Какво вече имаш:
 
 - *Iragan burutua* (уроци 1 и 2): еднократен факт.
-- *Iragan ez burutua* (урок 4): навик или описание.
+- *Iragan ez-burutua* (урок 4): навик или описание.
 - Синтетични глаголи в минало време (урок 3): описват сцени в ход.
 - Думи за минало време (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ exercises:
 Обърни внимание на хореографията:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (еднократни действия).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (сцена, фон, навик).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (сцена, фон, навик).
 
 ## Как да изградиш собствения си разказ
 
@@ -189,6 +189,6 @@ exercises:
 | Какво беше селото ти? | *Nolakoa zen zure herria?* |
 | Защо се премести? | *Zergatik aldatu zinen etxez?* |
 
-> **Предизвикателство A2:** напиши своя мини биография в пет изречения, като смесиш burutua и ez burutua. Започни с *jaio nintzen*, продължи със сцената от детството си (*bizi ginen, etxean...*), свържи три ключови факта и завърши в сегашно време.
+> **Предизвикателство A2:** напиши своя мини биография в пет изречения, като смесиш burutua и ez-burutua. Започни с *jaio nintzen*, продължи със сцената от детството си (*bizi ginen, etxean...*), свържи три ключови факта и завърши в сегашно време.
 
 > **Културна бележка:** биографиите и *bizipen-kontaketak* (разкази за преживявания) са много чест жанр в ученето на баски от възрастни. Почти всички учебници за A2 включват интервюта с възрастни хора, писатели, спортисти. Това е най-добрият начин да затвърдиш миналото време и междувременно да откриеш културни фигури като Бернардо Ачага, Ициар Итуньо или Микел Еренчун.

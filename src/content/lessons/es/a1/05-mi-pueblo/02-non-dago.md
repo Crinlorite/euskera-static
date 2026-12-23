@@ -85,7 +85,7 @@ Para decir **dónde está** algo, añade el sufijo **`-(e)an`** al lugar:
 | Final del lugar | Patrón | Ejemplo |
 |---|---|---|
 | -a (orgánica, como *Donostia*) | + n | Donostia → **Donostian** |
-| Vocal sin -a final (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vocal sin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nombres comunes) / + n (nombres propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonante (*Madril*, *lur*) | + en (nombres propios) / + ean (nombres comunes) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Aviso para palabras como *kale* (calle): cuando llevan el artículo *kalea* ("la calle"), se quita la `-a` del artículo antes de añadir el sufijo: *kalea* → *kale-an* = **kalean** ("en la calle").

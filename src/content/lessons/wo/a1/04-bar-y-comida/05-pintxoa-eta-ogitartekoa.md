@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — ni kàdduy espàñool, bu amul soppi bu mag.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Ci man, benn rasiyoŋu fromaas = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = rasiyoŋ; ak *bat* ñàkk na `-a`. Mel "gazta razioa" (rasiyoŋu fromaas) mën na.'
+  prompt: "Ci man, benn rasiyoŋu fromaas = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = rasiyoŋ; ak *bat* ñàkk na `-a`. Mel \"gazta errazioa\" (rasiyoŋu fromaas) mën na."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: Pintxo (bu tuuti)
-  - eu: ogitartekoa
-    es: Sandëwiic
-  - eu: plater konbinatua
-    es: Plaat bu boole
-  - eu: razioa
-    es: Rasiyoŋ
-  - eu: tortilla pintxoa
-    es: Pintxo tortilla
-  - eu: gilda
-    es: Gilda (tàq bu njëkk)
-  - eu: tortilla ogitartekoa
-    es: Sandëwiicu tortilla
-  - eu: gazta ogitartekoa
-    es: Sandëwiicu fromaas
-  - eu: urdaiazpiko ogitartekoa
-    es: Sandëwiicu jambóŋ
-  - eu: txorizoa
-    es: Txorizo
-  - eu: txistorra
-    es: Txistorra
-  - eu: antxoa
-    es: Antxowa
-  - eu: Niretzat pintxo bat
-    es: Ci man, benn pintxo
-  - eu: Razio bat hartuko dugu
-    es: Dinanu jël benn rasiyoŋ
+    - { eu: "pintxoa", es: "Pintxo (bu tuuti)" }
+    - { eu: "ogitartekoa", es: "Sandëwiic" }
+    - { eu: "plater konbinatua", es: "Plaat bu boole" }
+    - { eu: "errazioa", es: "Rasiyoŋ" }
+    - { eu: "tortilla pintxoa", es: "Pintxo tortilla" }
+    - { eu: "gilda", es: "Gilda (tàq bu njëkk)" }
+    - { eu: "tortilla ogitartekoa", es: "Sandëwiicu tortilla" }
+    - { eu: "gazta ogitartekoa", es: "Sandëwiicu fromaas" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "Sandëwiicu jambóŋ" }
+    - { eu: "txorizoa", es: "Txorizo" }
+    - { eu: "txistorra", es: "Txistorra" }
+    - { eu: "antxoa", es: "Antxowa" }
+    - { eu: "Niretzat pintxo bat", es: "Ci man, benn pintxo" }
+    - { eu: "Errazio bat hartuko dugu", es: "Dinanu jël benn rasiyoŋ" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: Pintxo
-  - eu: ogitartekoa
-    es: Sandëwiic
-  - eu: plater konbinatua
-    es: Plaat bu boole
-  - eu: razioa
-    es: Rasiyoŋ
-  - eu: txorizoa
-    es: Txorizo
-  - eu: txistorra
-    es: Txistorra
-  - eu: gazta
-    es: Fromaas
-  - eu: tortilla
-    es: Tortilla
+    - { eu: "pintxoa", es: "Pintxo" }
+    - { eu: "ogitartekoa", es: "Sandëwiic" }
+    - { eu: "plater konbinatua", es: "Plaat bu boole" }
+    - { eu: "errazioa", es: "Rasiyoŋ" }
+    - { eu: "txorizoa", es: "Txorizo" }
+    - { eu: "txistorra", es: "Txistorra" }
+    - { eu: "gazta", es: "Fromaas" }
+    - { eu: "tortilla", es: "Tortilla" }
 ---
 
 Aada bar bu Bask dafay wër ñetti mel yu mag: **pintxo** (bu tuuti, ci bar), **ogitarteko** (sandëwiic) ak **plater konbinatua** (plaat bu boole). Boo xamee naka ngay laaj ay soppi, mën nga lekk fépp.
@@ -107,7 +83,7 @@ Aada bar bu Bask dafay wër ñetti mel yu mag: **pintxo** (bu tuuti, ci bar), **
 | *pintxoa* | pintxo | bu tuuti, ci bar |
 | *ogitartekoa* | sandëwiic | digg, ci mburu |
 | *plater konbinatua* | plaat bu boole | ñam bu mat |
-| *razioa* | rasiyoŋ | ngir séddoo |
+| *errazioa* | rasiyoŋ | ngir séddoo |
 
 > **Ogitarteko** ci baat yi mooy "lu nekk ci diggante mburu": *ogi* (mburu) + *arte* (diggante) + *-ko*. Mooy sandëwiic bu yàgg, waaye ak mburu Bask bu baax ak feesal bu bare.
 
@@ -132,7 +108,7 @@ Kàddu bi mooy: **wonekat + mel + bat (mesedez)**. Wonekat bi (li mu am) jiitu n
 
 - *Tortilla **pintxo bat**, mesedez.* — Pintxo tortilla, ngir Yàlla.
 - *Gazta **ogitartekoa**, mesedez.* — Sandëwiicu fromaas, ngir Yàlla.
-- *Txistorra **razio bat** hartuko dugu.* — Dinanu jël benn rasiyoŋu txistorra.
+- *Txistor **errazio bat** hartuko dugu.* — Dinanu jël benn rasiyoŋu txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Sandëwiic bu boole, ngir Yàlla.
 
 > Boo laajee ngir séddoo, jëfandikool **dugu** ("am nanu / jël nanu") walla **hartuko dugu** ("dinanu jël"). Ci mbooloo, lu bare mooy laaj ay rasiyoŋ ngir ñoom ñépp.
@@ -145,17 +121,17 @@ Kàddu bi mooy: **wonekat + mel + bat (mesedez)**. Wonekat bi (li mu am) jiitu n
 - **hotza** — sedd / **beroa** — tàng:
   - *Ogitarteko beroa* — sandëwiic bu tàng (bu ñu lakk)
 - **eta...** — ak... (ngir yokk):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — pintxo tortilla ak benn sàngara su xonq
+  - *Tortilla pintxoa **eta** ardo beltz bat* — pintxo tortilla ak benn sàngara su xonq
 
 ## Taabal mbooloom xarit
 
 > — *Zer hartuko dugu?* — Lan lanu jël?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Ci man, pintxo tortilla ak benn biyeer bu tuuti.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Ci man, pintxo tortilla ak benn zurito.
 >
 > — *Eta zuretzat?* — Yow nag?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Man, dinaa jël benn rasiyoŋu fromaas ak benn sàngara su xonq.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Man, dinaa jël benn rasiyoŋu fromaas ak benn sàngara su xonq.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Man, benn plaat bu boole: nen, txorizo ak pombiteer bu ñaw.
 >
@@ -166,6 +142,6 @@ Kàddu bi mooy: **wonekat + mel + bat (mesedez)**. Wonekat bi (li mu am) jiitu n
 - **Pagatzera!** — Nanu fey!
 - **Niri tokatzen zait.** — Man a ko war.
 - **Nik gonbidatzen zaitut.** — Maa lay fey.
-- **Erdibana.** — Digg ak digg, ku nekk genn-wàll. (séddoo)
+- **Erdi bana.** — Digg ak digg, ku nekk genn-wàll. (séddoo)
 
 > **Kàddu ci aada:** pintxo yi aada lañu bu am doole ci Donostia, Bilbao ak Iruñea. Bépp bar am na lu kër gi gëna xam. Aada **poteo** mooy dem bar ba bar, jël benn pintxo ak benn naan ci ku ne — aada bu mbooloo te bu euskaldun lool.

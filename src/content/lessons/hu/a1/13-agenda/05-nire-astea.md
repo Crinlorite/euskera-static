@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"Holnap edzőterembe megyek" =…'
+  prompt: "\"Holnap sportközpontba megyek\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 'Jövő idő: *joan + go = joango* + *naiz* (én). *Kiroldegira* = az edzőterembe (-ra céltoldalék).'
+  explanation: "Jövő idő: *joan + go = joango* + *naiz* (én). *Kiroldegira* = a sportközpontba (-ra céltoldalék)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"Szombaton találkozom Maialennel egy kávéra" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: naptár, határidőnapló
-  - eu: Asteko agenda
-    es: A heti naptár
-  - eu: Zer egingo duzu astelehenean?
-    es: Mit csinálsz hétfőn?
-  - eu: Kiroldegira joango naiz
-    es: Edzőterembe megyek
-  - eu: Lagunekin afaltzera joango gara
-    es: A barátokkal megyünk vacsorázni
-  - eu: Asteburu honetan mendira joango gara
-    es: Ezen a hétvégén a hegyekbe megyünk
-  - eu: Datorren astean lan asko izango dut
-    es: Jövő héten sok munkám lesz
-  - eu: Ostiralean parranda egingo dugu
-    es: Pénteken bulizni megyünk
-  - eu: Bilera dut hamarretan
-    es: Tízkor megbeszélésem van
-  - eu: Libre zaude?
-    es: Ráérsz?
-  - eu: Geratuko gara?
-    es: Találkozunk?
+    - { eu: "agenda", es: "naptár, határidőnapló" }
+    - { eu: "Asteko agenda", es: "A heti naptár" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Mit csinálsz hétfőn?" }
+    - { eu: "Kiroldegira joango naiz", es: "Sportközpontba megyek" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "A barátokkal megyünk vacsorázni" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "Ezen a hétvégén a hegyekbe megyünk" }
+    - { eu: "Datorren astean lan asko izango dut", es: "Jövő héten sok munkám lesz" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "Pénteken bulizni megyünk" }
+    - { eu: "Bilera dut hamarretan", es: "Tízkor megbeszélésem van" }
+    - { eu: "Libre zaude?", es: "Ráérsz?" }
+    - { eu: "Geratuko gara?", es: "Találkozunk?" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ Egy természetes válasz a napot + jövő időt használná:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Hétfőn edzőterembe megyek. Kedden baszkórám van. Szerdán megbeszélésem lesz. Csütörtökön pihenni fogok. Pénteken a barátokkal vacsorázni megyünk. Hétvégén a hegyekbe megyünk.
+> Hétfőn sportközpontba megyek. Kedden baszkórám van. Szerdán megbeszélésem lesz. Csütörtökön pihenni fogok. Pénteken a barátokkal vacsorázni megyünk. Hétvégén a hegyekbe megyünk.
 
 ## Alapsablon
 
@@ -109,7 +98,7 @@ Egy természetes válasz a napot + jövő időt használná:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ Egy természetes válasz a napot + jövő időt használná:
 
 Olvasd el ezt a kitalált naptárat, és figyeld meg az időhatározókat:
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## Rajtad a sor: három mintaválasz
 
@@ -163,7 +152,7 @@ Olvasd el ezt a kitalált naptárat, és figyeld meg az időhatározókat:
 Múlt      →  Jelen     →  Jövő
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **Kulturális megjegyzés:** sok helyen látsz majd olyan plakátokat, mint *"Asteburu honetan jaiak"* vagy *"Datorren ostiralean kontzertua"*. Az olyan időhatározók, mint a *datorren* és az *asteburu honetan*, a beszélgetésben és a környék bármelyik hirdetőtábláján is előfordulnak. Ha a füled felismeri őket, sokkal könnyebb "olvasni az utcát".

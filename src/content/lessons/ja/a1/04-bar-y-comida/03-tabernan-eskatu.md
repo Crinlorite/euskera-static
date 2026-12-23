@@ -100,15 +100,15 @@ exercises:
 
 これで8割の状況は乗り切れます。2つの点に注意してください。
 
-1. 名詞に**bat**が付くと、語末の`-a`が落ちます: *kafea* → *kafe bat*。
+1. 名詞に**bat**が付くと、語末の`-a`が落ちます: *kafea* → *kafe bat*。`-a` が冠詞ではなく語の一部である場合（*gazta*、*tortilla*）はそのまま残ります：*gazta bat*、*tortilla bat*。
 2. **mesedez**は、少し間を置いて最後に言います。
 
 | 注文するもの | バスク語で |
 |---|---|
 | コーヒーを一つ | *Kafe bat, mesedez.* |
-| ビールを一杯 | *Zurito bat, mesedez.* |
+| スリート一杯（小グラス） | *Zurito bat, mesedez.* |
 | 水を一杯 | *Ur bat, mesedez.* |
-| 赤ワインを一杯 | *Ardo gorri bat, mesedez.* |
+| 赤ワインを一杯 | *Ardo beltz bat, mesedez.* |
 | シードルを一杯 | *Sagardo bat, mesedez.* |
 
 ## 動詞を使ったバリエーション

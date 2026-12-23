@@ -99,7 +99,7 @@ A busy schedule is full of appointments and plans. This lesson teaches you how t
 |---|---|
 | *hitzordua* | appointment (an arranged time with someone) |
 | *bilera* | meeting |
-| *errebisioa* | check-up (medical, dental) |
+| *osasun-azterketa* | medical check-up |
 | *medikua* | the doctor |
 | *dentista* | dentist |
 | *kontsulta* | consultation |
@@ -110,7 +110,7 @@ To say "I have X," you use the verb *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — I have a meeting.
 - **Hitzordua dut medikuarekin.** — I have an appointment with the doctor.
-- **Errebisioa du semearekin.** — He/She has a check-up with his/her son.
+- **Osasun-azterketa du semearekin.** — He/She has a medical check-up with his/her son.
 
 > If you want to specify the time, you just add it at the beginning or the end: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Typical phrases to set a time:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Making excuses with `-elako`
+## Making excuses with `-(e)lako`
 
-When you decline something, it's natural to give the reason using the suffix **-elako** (because):
+When you decline something, it's natural to give the reason using the suffix **-(e)lako** (because), which attaches to the conjugated verb (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — I can't, **because** I have to work.
+- *Ezin dut, lan egin behar duda**lako**.* — I can't, **because** I have to work.
 - *Ezin dut, gaixorik nago**elako**.* — I can't, **because** I'm sick.
-- *Ezin dut, amarekin egon behar du**dalako**.* — I can't, **because** I have to be with my mother.
+- *Ezin dut, amarekin egon behar duda**lako**.* — I can't, **because** I have to be with my mother.
 
 > **Cultural note:** in *euskaltegis* (Basque language schools) and formal settings, *hitzordua* is reserved for specific appointments (doctor, hairdresser). Among friends, it's more natural to use *geratu* + *-ekin*, without the word *hitzordua* unless you want to emphasize that it's something formal.

@@ -128,9 +128,9 @@ Se adaugă la locul de origine. Tiparul se adaptează în funcție de terminați
 |---|---|---|
 | -a (organică, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocală fără -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consoană (*Madril*, *lan*) | + (e)tik sau + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Consoană (*Madril*, *lan*) | + etik; la numele de loc și + tik (+ dik după -n sau -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> Atenție: după o consoană există ambele variante (*Madriletik* / *Madrildik*) și amândouă sunt acceptate. Forma cu `-etik` este mai standard și mai puțin riscantă când scrii.
+> Atenție: la numele de loc terminate în consoană există ambele variante (*Madriletik* / *Madrildik*) și amândouă sunt corecte; norma nu preferă niciuna. Substantivele comune admit doar `-etik` (*lanetik*), așa că acea formă nu dă greș niciodată.
 
 ## Exemple
 
@@ -146,7 +146,7 @@ Se adaugă la locul de origine. Tiparul se adaptează în funcție de terminați
 Este foarte frecvent să le combini pe ambele într-o singură frază: **"de unde la unde"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Avionul merge din Bilbao la Madrid.
-- **Autobusa Iruñetik Tutera doa.** — Autobuzul merge din Pamplona la Tudela.
+- **Autobusa Iruñetik Tuterara doa.** — Autobuzul merge din Pamplona la Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia merge de la bancă la supermarket.
 
 Întrebarea generală este **Nondik nora?**: "de unde la unde?".
@@ -185,4 +185,4 @@ Cele trei distanțe au și ele forma lor NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Și eu merg la supermarket! Hai să mergem împreună.
 
-> **Greșeli tipice de evitat:** a confunda *Bilbon* (în Bilbao) cu *Bilbora* (la Bilbao) sau *Bilbotik* (din Bilbao). Și, în cadrul lui NONDIK, nu uita că după vocală vine `-tik`, iar după consoană se intercalează un `-e-` sau se admite `-dik`. Exersează înlănțuind cele trei sufixe cu același cuvânt: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Când îți iese automat, l-ai stăpânit.
+> **Greșeli tipice de evitat:** a confunda *Bilbon* (în Bilbao) cu *Bilbora* (la Bilbao) sau *Bilbotik* (din Bilbao). Și, în cadrul lui NONDIK, nu uita că după vocală vine `-tik`, iar după consoană se intercalează un `-e-` (la numele de loc terminate în -n sau -l se admite și `-dik`: *Madrildik*). Exersează înlănțuind cele trei sufixe cu același cuvânt: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Când îți iese automat, l-ai stăpânit.

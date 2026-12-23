@@ -24,14 +24,14 @@ exercises:
   explanation: 恒常的な性質 → *izan* + `-a` が付いた形容詞。
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: 「今日、Maialenは嬉しい/喜んでいる（これは状態だ）」と言うには…を使います。
+  prompt: "「今日、Maialenは嬉しい/喜んでいる（これは状態だ）」と言うには…を使います。"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: 一時的な状態 → *egon* + `-a` が付かない単語。*pozik* を使うのが自然です。
+  explanation: "一時的な状態 → *egon* + `-a` が付かない単語。*pozik* を使うのが自然です。"
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: 私の父は神経質だ（そういう性格だ） = Nire aita urduria ___。
@@ -97,7 +97,7 @@ exercises:
 | 〜について話すとき | 動詞 | 形容詞に `-a` が付くか |
 |---|---|---|
 | **人の恒常的なあり方**（性質、描写） | **izan** | はい (*alaia*, *altua*) |
-| **今の状態**（状態、瞬間） | **egon** | いいえ (*pozik*, *nekatuta*) |
+| **今の状態**（状態、瞬間） | **egon** | 状態の語ではいいえ (*pozik*, *nekatuta*, *urduri*) |
 
 ## ペアでの例文
 
@@ -109,7 +109,7 @@ exercises:
 | *Urduria naiz.* （私は神経質な性格だ） | *Urduri nago.* （私は今日、緊張している） |
 | *Lasaia da.* （穏やかだ） | *Lasai dago.* （今、落ち着いている） |
 | *Ona da.* （良い人だ） | *Ondo dago.* （元気だ） |
-| *Gaixoa da.* （病弱だ） | *Gaixorik dago.* （病気だ） |
+| *Gaixotia da.* （病弱だ） | *Gaixorik dago.* （病気だ） |
 
 > 注意：**alaia** と **pozik** はどちらも「陽気な/嬉しい」と訳せますが、互換性はありません。*Alaia* は性格を表し、*pozik* はその時々の気分を表します。
 
@@ -130,4 +130,4 @@ exercises:
 - **Nolakoa zara?** → あなたの性格や外見を描写する（*izan* を使用）。
 - **Nola zaude?** または **Zer moduz?** → 今日の調子を伝える（*egon* を使用）。
 
-> **補足：**日本語でも「神経質だ」（性格）と「緊張している」（今の状態）は別の言い方をしますね。バスク語では単語が変わります（*urduria* vs *urduri*）。最初は難しいですが、日々の練習で自然にできるようになります。実際の会話で迷ったら、形が変わらない単語と一緒に *egon* を使うのが安全な方法です。*haserre nago*、*triste nago*、*nekatuta nago* などは常に機能します。
+> **補足：**日本語でも「神経質だ」（性格）と「緊張している」（今の状態）は別の言い方をしますね。バスク語では単語が変わります（*urduria* vs *urduri*）。最初は難しいですが、日々の練習で自然にできるようになります。実際の会話で迷ったら、冠詞のない形のどれかと一緒に *egon* を使うのが安全な方法です。*haserre nago*、*triste nago*、*nekatuta nago* などは常に機能します。

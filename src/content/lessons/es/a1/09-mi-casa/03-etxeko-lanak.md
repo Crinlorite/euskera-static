@@ -21,7 +21,7 @@ exercises:
   - id: ex-09-03-mc1
     type: multiple-choice
     prompt: '¿Cómo dices "fregar los platos"?'
-    options: [arropa lisatu, ohea jantzi, ontziak garbitu, lurra erratu]
+    options: [arropa lisatu, ohea jantzi, ontziak garbitu, lurra eskobatu]
     answer: 2
     explanation: '"Ontziak garbitu" (literalmente "limpiar los platos") = fregar. También se dice "harrikoa egin".'
   - id: ex-09-03-mc2
@@ -50,7 +50,7 @@ exercises:
       - { eu: arropa zabaldu, es: tender la ropa }
       - { eu: zaborra atera, es: sacar la basura }
       - { eu: erosketak egin, es: hacer la compra }
-      - { eu: xurgagailua pasa, es: pasar la aspiradora }
+      - { eu: xurgagailua pasatu, es: pasar la aspiradora }
       - { eu: bazkaria prestatu, es: preparar la comida }
       - { eu: txakurra paseatu, es: pasear al perro }
       - { eu: 'Nork egiten du?', es: '¿Quién lo hace?' }
@@ -80,7 +80,7 @@ En esta lección aprendes los verbos básicos para hablar de las **etxeko lanak*
 |---|---|
 | Hacer la cama | *ohea jantzi* |
 | Fregar los platos | *ontziak garbitu* / *harrikoa egin* |
-| Pasar la aspiradora | *xurgagailua pasa* |
+| Pasar la aspiradora | *xurgagailua pasatu* |
 | Tender la ropa | *arropa zabaldu* |
 | Planchar la ropa | *arropa lisatu* |
 | Limpiar el baño | *komuna garbitu* |
@@ -91,7 +91,7 @@ En esta lección aprendes los verbos básicos para hablar de las **etxeko lanak*
 
 ## De la forma de diccionario al presente habitual
 
-Cuando una acción se repite habitualmente (todos los días, cada semana…), el verbo cambia a la forma con `-tzen` + el auxiliar **dut/duzu/du…** (que ya conoces de *ukan*):
+Cuando una acción se repite habitualmente (todos los días, cada semana…), el verbo cambia a la forma con `-tzen` o `-ten` (la que viste en la unidad 7) + el auxiliar **dut/duzu/du…** (que ya conoces de *ukan*):
 
 | Persona | Ejemplo | Castellano |
 |---|---|---|
@@ -100,7 +100,7 @@ Cuando una acción se repite habitualmente (todos los días, cada semana…), el
 | Berak | *Aitak bazkaria **prestatzen du**.* | Mi padre prepara la comida. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nosotros hacemos la compra. |
 
-> En esta lección no hace falta dominar la conjugación. Quédate con el patrón **`-tzen` + dut/du** para hablar de la rutina.
+> En esta lección no hace falta dominar la conjugación. Quédate con el patrón **`-t(z)en` + dut/du** para hablar de la rutina.
 
 ## Frecuencia
 

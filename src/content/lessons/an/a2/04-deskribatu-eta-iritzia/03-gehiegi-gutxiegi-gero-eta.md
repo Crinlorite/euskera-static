@@ -71,18 +71,12 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: minchar masiau
-  - eu: gutxiegi lo egin
-    es: dormir poco / insuficiente
-  - eu: gero eta hotzago
-    es: cada vegada más frío
-  - eu: gero eta gutxiago
-    es: cada vez menos
-  - eu: pixka bat berandu
-    es: un poco tarde
-  - eu: askoz hobeto
-    es: muito millor
+    - { eu: "gehiegi jan", es: "minchar masiau" }
+    - { eu: "gutxiegi lo egin", es: "dormir masiáu poco" }
+    - { eu: "gero eta hotzago", es: "cada vegada más frío" }
+    - { eu: "gero eta gutxiago", es: "cada vez menos" }
+    - { eu: "pixka bat berandu", es: "un poco tarde" }
+    - { eu: "askoz hobeto", es: "muito millor" }
 ---
 
 Ista lección completa as comparanzas con dos piezas más:
@@ -176,13 +170,13 @@ Pa matizar as comparanzas:
 | Bella cosa / un poquet | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un poquet más chico) |
 | Pro prou | *dezente* | *Dezente hobea* (pro prou millor) |
 | Muito | *askoz* | *Askoz hobea* (muito millor) |
-| Muitismo | *askoz hobea / askoz garestiagoa* | |
+| Muitismo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Ista casa ye muito más gran que a tuya.
 >
 > *Pixka bat goizago etorriko naiz.* — Vendre un poco antes.
 
-## *Hain... ezen* / *hainbeste...* (rechistro alto)
+## *Hain... ezen* (rechistro alto) / *hainbeste...*
 
 Más dillá de l'A2 estricto, conviene reconoixer:
 

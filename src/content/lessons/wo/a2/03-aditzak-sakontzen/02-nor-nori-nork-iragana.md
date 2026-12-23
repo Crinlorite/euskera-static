@@ -83,11 +83,11 @@ Pase bu NOR-NORI-NORK ànd na ak xel mu prezan (présent) bi, waaye am na mànda
 
 ## Kàddu bi
 
-> **partizipioa + n-i-NORI-NORK + n** (ci muj)
+> **partizipioa + NORK + i + NORI + n** (ci muj) — ci pase kuy def jiitu na: *n-i-zu-n* (man, laa la ko), *zen-i-da-n* (yow, nga ma ko), *z-i-da-n* (moom, na ma ko), *gen-i-o-n* (nun, nanu ko ko), *z-i-o-te-n* (ñoom, nañu ko ko)
 
 Bu nga ko xool ak prezan bi, lii moo soppeeku:
 
-- **d-** bu ndoortel bi di **n-** walla **z-** (ni *dut → nuen*).
+- Màndarga bu kuy def (NORK) jóge ci muj, jëm ci ndoortel: **n-** (nik), **zen-** (zuk), **gen-** (guk); ak *hark / haiek* **z-** feeñ na (ni *dut → nuen*, *du → zuen*).
 - **-n** feeñ ci muj (màndarga bu pase bu xam ne siiw na).
 
 ## Melo yu gëna jariñoo ci A2
@@ -118,7 +118,7 @@ Xoolal prezan ak pase:
 | *digu* | **zigun** | moom, nu ko |
 | *digute* | **ziguten** | ñoom, nu ko |
 
-> **Melokaan:** ndoortel bi soppeeku (d → n/z), infiks (infixe) bu NORI nekk na lu jege, te nga dolli **-n** ci muj.
+> **Melokaan:** màndarga bu kuy def jóge ci muj, jëm ci ndoortel (*dizu**t** → **n**izun*); ak moom *z-* feeñ na (*dio → zion*); infiks (infixe) bu NORI nekk na lu jege (*-t* → *-da-*: *dit → zidan*), te nga dolli **-n** ci muj.
 
 ## Dëppoo ak NOR plireer
 
@@ -173,7 +173,7 @@ Nettali bu A2 di jaxase ñetti melokaan:
 
 ## Yeer yu faral
 
-1. **Xoolal *zion* (jox na ko woon, pase) ak *zen* (nekk, pase).** Ñoo xaw a niroo. Konteks bi ak obje + ku ko jot mooy dimbali.
+1. **Xoolal *zion* (jëf ju taxaw "ko ko", pase: *eman zion* = jox na ko) ak *zen* (nekk, pase).** Ñoo xaw a niroo. Konteks bi ak obje + ku ko jot mooy dimbali.
 2. **Negasooŋ (négation) ànd na ak *ez* ci kanam**: *Ez nion ezer esan* (waxuma ko dara woon). Bu obje bi nekk ci negasooŋ, *-rik* feeñ: *Ez nion liburu**rik** eman*.
 3. **Ngir wax ci niwoo A2**, doy na **nion, zion, zidan, nizun**. Yeneen kës yi, xam nga leen bu nga jàng.
 

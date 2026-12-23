@@ -49,10 +49,9 @@ exercises:
   explanation: 'Az előrejelzés az *egin* jövő idejét használja: euria/elurra **egingo du**. Figyeld meg: baszkul az idő "csinál" esőt.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Nagyon hideg van = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Az *egin*-nel álló jelenségek szokásos jelen időben: hotz/bero handia **egiten du** (nagyon hideg/meleg van).'
+  prompt: "Nagyon hideg van = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Az *egin*-nel álló jelenségek szokásos jelen időben: hotz/bero handia **egiten du** (nagyon hideg/meleg van). A \"pont most\"-ra az *ari* is jó: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Más elemek saját igével:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

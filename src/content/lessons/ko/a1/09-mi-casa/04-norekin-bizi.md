@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: 혼자
-  - eu: lagunarekin
-    es: 친구와 함께
-  - eu: gurasoekin
-    es: 부모님과 함께
-  - eu: bikotekidearekin
-    es: 파트너와 함께
-  - eu: anaiarekin
-    es: 남자 형제와 함께
-  - eu: pisukideekin
-    es: 룸메이트와 함께
+    - { eu: "bakarrik", es: "혼자" }
+    - { eu: "lagunarekin", es: "그 친구와 함께" }
+    - { eu: "gurasoekin", es: "부모님과 함께" }
+    - { eu: "bikotekidearekin", es: "파트너와 함께" }
+    - { eu: "anaiarekin", es: "그 남자 형제와 함께" }
+    - { eu: "pisukideekin", es: "룸메이트와 함께" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: 접미사 -rekin(동반격)의 의미는…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: 누구와 함께 사세요?
-  - eu: bakarrik bizi naiz
-    es: 혼자 살아요
-  - eu: gurasoekin bizi naiz
-    es: 부모님과 함께 살아요
-  - eu: lagunarekin bizi naiz
-    es: 친구와 함께 살아요
-  - eu: lagunekin bizi naiz
-    es: 친구들과 함께 살아요
-  - eu: bikotekidearekin
-    es: 파트너와 함께
-  - eu: senarrarekin
-    es: 남편과 함께
-  - eu: emaztearekin
-    es: 아내와 함께
-  - eu: anaiarekin / arrebarekin
-    es: 남자 형제 / 여자 형제와 함께
-  - eu: pisukidea
-    es: 룸메이트
-  - eu: txakurrarekin
-    es: 개와 함께
-  - eu: katuarekin
-    es: 고양이와 함께
-  - eu: alokairuan bizi naiz
-    es: 월세로 살아요
-  - eu: nire pisua da
-    es: 제 집이에요 (자가)
+    - { eu: "Norekin bizi zara?", es: "누구와 함께 사세요?" }
+    - { eu: "bakarrik bizi naiz", es: "혼자 살아요" }
+    - { eu: "gurasoekin bizi naiz", es: "부모님과 함께 살아요" }
+    - { eu: "lagunarekin bizi naiz", es: "내 친구와 함께 살아요" }
+    - { eu: "lagunekin bizi naiz", es: "친구들과 함께 살아요" }
+    - { eu: "bikotekidearekin", es: "파트너와 함께" }
+    - { eu: "senarrarekin", es: "남편과 함께" }
+    - { eu: "emaztearekin", es: "아내와 함께" }
+    - { eu: "anaiarekin / arrebarekin", es: "남자 형제 / 여자 형제와 함께" }
+    - { eu: "pisukidea", es: "룸메이트" }
+    - { eu: "txakurrarekin", es: "개와 함께" }
+    - { eu: "katuarekin", es: "고양이와 함께" }
+    - { eu: "alokairuan bizi naiz", es: "월세로 살아요" }
+    - { eu: "nire pisua da", es: "제 집이에요 (자가)" }
 ---
 
 누군가를 알아갈 때 하는 기본적인 질문 중 하나는 **Norekin bizi zara?** — "누구와 함께 사세요?"입니다. 대답에는 **동반격**이라고 불리는 접미사 **`-(r)ekin`**을 사용하는데, 이는 바스크어에서 동반을 나타내는 '함께'라는 뜻입니다.
@@ -99,7 +79,7 @@ exercises:
 | txakurra (개) | **txakurrarekin** | 개와 함께 |
 | bikotekidea (파트너) | **bikotekidearekin** | 파트너와 함께 |
 
-> 고유 명사와 *bat*에는 관사 없이 **-(e)kin**이 바로 붙습니다: *Miren + ekin → Mirenekin* (Miren과 함께), *lagun batekin* (친구 한 명과 함께).
+> 고유 명사와 *bat*에는 관사 없이 **-(r)ekin**이 바로 붙습니다(자음 뒤에는 *-ekin*, 모음 뒤에는 *-rekin*): *Miren + ekin → Mirenekin* (Miren과 함께), *Ane + rekin → Anerekin* (Ane와 함께), *lagun batekin* (친구 한 명과 함께).
 
 ## 복수
 
@@ -137,7 +117,7 @@ exercises:
 
 ## 예시 대화
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

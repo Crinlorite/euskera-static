@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "X가 없다". 부분격 -rik은 부정문에서 불특정 명사와 함께 사용됩니다.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: 네, 있어요 = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago"는 "bai dago"가 합쳐진 형태이며, "ba al dago…?"에 대한 일반적인 긍정 답변입니다.'
+  prompt: "네, 있어요 = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\"는 \"bai dago\"가 합쳐진 형태이며, \"ba al dago…?\"에 대한 일반적인 긍정 답변입니다. 여러 개이면 \"badaude\", 그리고 \"bada\"도 됩니다."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: '부정문: 여기에는 빵집이 없어요 = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: '"dago"와 "badago"의 핵심적인 차이점:'
+  prompt: "\"dago\"와 \"badago\"의 핵심적인 차이점:"
   options:
-  - dago = 있다; badago = 있나요? 또는 네, 있습니다
-  - 차이가 없다
-  - dago는 현재, badago는 과거
-  - badago는 복수형으로만 쓰인다
+    - "dago = 있다; badago = 있나요? 또는 네, 있습니다"
+    - "차이가 없다"
+    - "dago는 현재, badago는 과거"
+    - "badago는 복수형으로만 쓰인다"
   answer: 0
-  explanation: '"Dago"는 중립적인 형태인 "있다"입니다. "Bada(go)"는 존재/유무의 뉘앙스를 더하며, 주로 질문(Ba al dago?)과 긍정 답변(Bai, badago)에서 사용됩니다.'
+  explanation: "\"Dago\"는 중립적인 형태인 \"있다\"입니다. \"Ba-\"는 동사에 붙는 \"예\"입니다. 그래서 예/아니요 질문(Ba al dago?)과 긍정 답변(Bai, badago)에 나타나며, 무언가가 있는지 말할 때 매우 흔합니다."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: 그 술집은 어디에 있나요?
 ---
 
-**존재**("동네에 약국이 있나요?")와 **위치**("약국은 마요르 거리에 있습니다")는 서로 다른 두 개념입니다. 바스크어는 이 두 가지를 매우 명확하게 구분하며, 이는 빨리 익혀두는 것이 좋습니다.
+**존재**("동네에 약국이 있나요?")와 **위치**("약국은 마요르 거리에 있습니다")는 서로 다른 두 개념입니다. 바스크어는 둘 다 같은 동사 *egon*을 쓰지만, 문장의 형태로 이 두 가지를 매우 명확하게 구분합니다. 빨리 익혀두는 것이 좋습니다.
 
 ## 존재 vs 위치
 
 | 개념 | 바스크어 패턴 | 예시 |
 |---|---|---|
-| **존재**("...이/가 있다") | **bada(go)** + 부분격 명사 | *Auzoan **badago** tabernarik?* — 동네에 술집이 있나요? |
+| **존재**("...이/가 있다") | **bada(go)** + 명사 (물을 때는 부분격, 긍정할 때는 *bat*이나 수) | *Auzoan **badago** tabernarik?* — 동네에 술집이 있나요? |
 | **위치**(...에 있다) | 특정 명사 + 장소 + **dago** | *Taberna kalean **dago***. — 그 술집은 거리에 있습니다. |
 
 무언가가 **존재**하는지 물어볼 때(어디에 있는지 묻는 것이 아니라, 있는지 없는지를 물을 때), **bada(go)** 패턴을 사용하세요.
@@ -166,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **암기 팁:** *존재*를 나타낼 때는 "**ba**" (= "있다") + dago/daude를 생각하세요. *위치*를 나타낼 때는 그냥 *dago*/*daude*만 생각하세요. 그리고 `-rik`은 무언가에 대해 불특정하게 말하거나 물어볼 때 거의 항상 나타납니다.
+> **암기 팁:** *존재*를 나타낼 때는 "**ba**"(동사에 붙는 "예": *badago* = "예, 있다") + dago/daude를 생각하세요. *위치*를 나타낼 때는 그냥 *dago*/*daude*만 생각하세요. 그리고 `-rik`은 질문과 부정에 나타나며, 동사는 항상 단수입니다(*Ba al dago tabernarik?*, *Ez dago tabernarik*). 긍정할 때는 *bat*이나 수를 씁니다(*taberna bat badago*).

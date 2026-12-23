@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (jàng) + "dut" (man + obje) = "jàng naa". Ñakk -tzen mooy marku pase bu jege.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Naka ngay wax "Mikel ndékki na ci kër"?
+  prompt: "Naka ngay wax \"Mikel ndékki na ci kër\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* jëf bu am obje la (am na obje bu nëbb: ndékki). Sije bi ànd na ak NORK (-k): *Mikelek*; jëf ju taxaw mooy *du*.'
+  explanation: "Ci Hegoalde *gosaldu* jëf bu am obje la (am na obje bu nëbb: ndékki). Sije bi ànd na ak NORK (-k): *Mikelek*; jëf ju taxaw mooy *du*. Ci Iparralde ànd na ak *da* te amul -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Jënd nanu mburu = Ogia erosi ___.

@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: 朋友
-  - eu: bizilaguna
-    es: 邻居
-  - eu: ikaskidea
-    es: 同学
-  - eu: lankidea
-    es: 同事
-  - eu: ezaguna
-    es: 熟人
-  - eu: koadrila
-    es: 朋友帮 / 朋友团体
+    - { eu: "laguna", es: "朋友" }
+    - { eu: "bizilaguna", es: "邻居" }
+    - { eu: "ikaskidea", es: "同学" }
+    - { eu: "lankidea", es: "同事" }
+    - { eu: "ezaguna", es: "熟人" }
+    - { eu: "kuadrilla", es: "朋友帮 / 朋友团体" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: 谁是你的 *bizilaguna*？
@@ -47,41 +41,26 @@ exercises:
   explanation: '*Lan* (工作) + *kide* (成员/同伴) = “同事”。'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: 我的朋友帮 = *nire* ___。
-  answers:
-  - koadrila
-  explanation: '*Koadrila* 是从西班牙语 *cuadrilla* 借来的词，在巴斯克地区是社交生活的核心。'
+  prompt: "我的朋友帮 = *nire* ___。"
+  answers: ["kuadrilla"]
+  explanation: "*Kuadrilla* 是从西班牙语 *cuadrilla* 借来的词，在巴斯克地区是社交生活的核心。"
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: 朋友
-  - eu: lagun mina
-    es: 密友
-  - eu: bizilaguna
-    es: 邻居
-  - eu: auzokidea
-    es: 邻居（街坊）
-  - eu: auzoa
-    es: 街区
-  - eu: ikaskidea
-    es: 同学
-  - eu: lankidea
-    es: 同事
-  - eu: ezaguna
-    es: 熟人
-  - eu: ezezaguna
-    es: 陌生人
-  - eu: koadrila
-    es: 朋友帮
-  - eu: koadrilakide
-    es: 朋友帮成员
-  - eu: bikotekidea
-    es: 伴侣
-  - eu: nire ondoko bizilaguna
-    es: 我的隔壁邻居
-  - eu: gazteen koadrila
-    es: 年轻人的朋友帮
+    - { eu: "laguna", es: "朋友" }
+    - { eu: "lagun mina", es: "密友" }
+    - { eu: "bizilaguna", es: "邻居" }
+    - { eu: "auzokidea", es: "邻居（街坊）" }
+    - { eu: "auzoa", es: "街区" }
+    - { eu: "ikaskidea", es: "同学" }
+    - { eu: "lankidea", es: "同事" }
+    - { eu: "ezaguna", es: "熟人" }
+    - { eu: "ezezaguna", es: "陌生人" }
+    - { eu: "kuadrilla", es: "朋友帮" }
+    - { eu: "kuadrillakide", es: "朋友帮成员" }
+    - { eu: "bikotekidea", es: "伴侣" }
+    - { eu: "nire ondoko bizilaguna", es: "我的隔壁邻居" }
+    - { eu: "gazteen kuadrilla", es: "年轻人的朋友帮" }
 ---
 
 在本单元，我们关注你周围的人：**bizilagunak**（邻居）、**lagunak**（朋友）、同事和同学。巴斯克语有精确的词语来区分这些关系类型，其中许多词都共享后缀 **`-kide`**（“同伴/成员”）。
@@ -120,11 +99,11 @@ exercises:
 
 在日常对话中，这两个词可以混用，但在正式场合（如社区会议、门洞通知）通常会用 **bizilaguna**。
 
-## *Koadrila* — 不仅仅是一群朋友
+## *Kuadrilla* — 不仅仅是一群朋友
 
-**koadrila** 是巴斯克地区一种非常独特的社会制度：它是一个封闭的朋友圈子，通常在青春期形成，并维持数十年之久。
+**kuadrilla** 是巴斯克地区一种非常独特的社会制度：它是一个封闭的朋友圈子，通常在青春期形成，并维持数十年之久。
 
-- **Nire koadrilarekin afaltzera noa.** — 我要去和我的朋友帮一起吃晚饭。
-- **Bera nire koadrilakidea da.** — 他是我的朋友帮里的人。
+- **Nire kuadrillarekin afaltzera noa.** — 我要去和我的朋友帮一起吃晚饭。
+- **Bera nire kuadrillakidea da.** — 他是我的朋友帮里的人。
 
-> **文化小贴士：**“朋友”和“koadrila”的区别在于，*koadrila* 会**定期**聚会（每周都会），有自己的仪式（周日聚餐、参加村镇节日、在固定的几家酒吧轮流喝酒），而且常常会代代相传：孩子们相互认识，并追随父母的脚步组建自己的 *koadrila*。
+> **文化小贴士：**“朋友”和“kuadrilla”的区别在于，*kuadrilla* 会**定期**聚会（每周都会），有自己的仪式（周日聚餐、参加村镇节日、在固定的几家酒吧轮流喝酒），而且常常会代代相传：孩子们相互认识，并追随父母的脚步组建自己的 *kuadrilla*。

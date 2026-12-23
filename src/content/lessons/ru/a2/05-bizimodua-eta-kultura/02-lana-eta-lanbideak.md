@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: работа
-  - eu: lanbidea
-    es: ремесло / профессия
-  - eu: soldata / lansaria
-    es: зарплата
-  - eu: lanaldia
-    es: рабочий день
-  - eu: lanaldi osokoa
-    es: полный рабочий день
-  - eu: lanaldi erdikoa
-    es: неполный рабочий день / полставки
-  - eu: lankidea
-    es: коллега
-  - eu: nagusia
-    es: начальник / начальница
-  - eu: langilea
-    es: работник / работница
-  - eu: enpresa
-    es: компания / фирма
-  - eu: kontratua
-    es: контракт / договор
-  - eu: oporrak
-    es: отпуск
-  - eu: lan-elkarrizketa
-    es: собеседование
-  - eu: curriculuma
-    es: резюме / CV
-  - eu: esperientzia
-    es: опыт
-  - eu: lanpostua
-    es: должность
-  - eu: lanbide elkargoa
-    es: профессиональная коллегия / ассоциация
+    - { eu: "lana", es: "работа" }
+    - { eu: "lanbidea", es: "ремесло / профессия" }
+    - { eu: "soldata / lansaria", es: "зарплата" }
+    - { eu: "lanaldia", es: "рабочий день" }
+    - { eu: "lanaldi osoa", es: "полный рабочий день" }
+    - { eu: "lanaldi erdia", es: "неполный рабочий день / полставки" }
+    - { eu: "lankidea", es: "коллега" }
+    - { eu: "nagusia", es: "начальник / начальница" }
+    - { eu: "langilea", es: "работник / работница" }
+    - { eu: "enpresa", es: "компания / фирма" }
+    - { eu: "kontratua", es: "контракт / договор" }
+    - { eu: "oporrak", es: "отпуск" }
+    - { eu: "lan-elkarrizketa", es: "собеседование" }
+    - { eu: "curriculuma", es: "резюме / CV" }
+    - { eu: "esperientzia", es: "опыт" }
+    - { eu: "lanpostua", es: "должность" }
+    - { eu: "lanbide elkargoa", es: "профессиональная коллегия / ассоциация" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ exercises:
 | Продавец / Продавщица | *saltzailea* |
 | Каменщик | *igeltseroa* |
 | Сантехник | *iturgina* |
-| Электрик | *elektrizista* |
+| Электрик | *elektrikaria* |
 
 > **Лайфхак:** многие профессии оканчиваются на **-le**, **-tzaile** или **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Это продуктивные суффиксы.
 

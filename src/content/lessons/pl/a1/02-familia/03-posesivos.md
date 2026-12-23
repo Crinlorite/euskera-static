@@ -51,7 +51,7 @@ W języku baskijskim zaimki dzierżawcze stawia się **przed rzeczownikiem**, ta
 |---|---|---|---|
 | ni | **nire** | nire ama | moja matka |
 | zu | **zure** | zure aita | twój ojciec |
-| hura | **bere** | bere arreba | jego/jej siostra |
+| hura | **bere** | bere arreba | jego siostra |
 | gu | **gure** | gure etxea | nasz dom |
 | zuek | **zuen** | zuen lagunak | wasi przyjaciele |
 | haiek | **beren** | beren autoa | ich samochód |
@@ -65,4 +65,4 @@ Połącz zdobytą wiedzę, aby opisać swoją rodzinę:
 - *Nire aita Mattin da.* — Mój ojciec to Mattin.
 - *Zure ama nongoa da?* — Skąd jest twoja matka?
 - *Bere arreba Donostiakoa da.* — Jego/Jej siostra jest z Donostii.
-- *Gure aiton-amonak Bilbon bizi dira.* — Nasi dziadkowie mieszkają w Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Nasi dziadkowie mieszkają w Bilbao.

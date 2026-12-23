@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — imperfect past and progressive aspect
+title: "Iragan ez-burutua — imperfect past and progressive aspect"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'It''s the key opposition from A2: participle = specific event; -tzen + past auxiliary = habit or ongoing action.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: As a child, I used to play soccer = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'For a past habit: verb in *-tzen* + past auxiliary.'
+  prompt: "As a child, I used to play soccer = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "For a past habit: verb in *-tzen* + past auxiliary. *Jokatu* = to play (a sport): *futbolean jokatzen nuen*. *futbolean egiten nuen* also works."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: I was eating when he/she arrived = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: I went (once)
-  - eu: Joaten nintzen
-    es: I used to go (habit)
-  - eu: Joan nuen autoa
-    es: (not valid)
-  - eu: Joaten ari nintzen
-    es: I was going (in progress)
-  - eu: Bizi nintzen Bilbon
-    es: I lived in Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: I went to Bilbao yesterday
+    - { eu: "Joan nintzen", es: "I went (once)" }
+    - { eu: "Joaten nintzen", es: "I used to go (habit)" }
+    - { eu: "Joan naiz", es: "I have gone" }
+    - { eu: "Joaten ari nintzen", es: "I was going (in progress)" }
+    - { eu: "Bizi nintzen Bilbon", es: "I lived in Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "I went to Bilbao yesterday" }
 ---
 
-The Basque **imperfect** (*iragan ez burutua*) roughly corresponds to the English "I was eating / I lived / I used to go / I was working". It's used to talk about:
+The Basque **imperfect** (*iragan ez-burutua*) roughly corresponds to the English "I was eating / I lived / I used to go / I was working". It's used to talk about:
 
 - **Past habits** (what you used to do).
 - **Descriptions** (what something was like, where you lived, what you had).
@@ -111,14 +104,16 @@ Compare present vs. imperfect:
 
 | Pronoun | Imperfect | English |
 |---|---|---|
-| ni | *…tzen* **nintzen** | I was going/was/lived |
+| ni | *…tzen* **nintzen** | I was going |
 | zu | *…tzen* **zinen** | you were going |
-| hura | *…tzen* **zen** | he/she was going/was |
-| gu | *…tzen* **ginen** | we were going/were |
+| hura | *…tzen* **zen** | he/she was going |
+| gu | *…tzen* **ginen** | we were going |
 | zuek | *…tzen* **zineten** | you (pl.) were going |
 | haiek | *…tzen* **ziren** | they were going |
 
 > *Garai hartan Donostian **bizi nintzen**.* — At that time, I lived in San Sebastián.
+>
+> Watch out: *bizi* is used without *-tzen* (*bizi naiz* → *bizi nintzen*, I lived / I used to live), and "was" is simply *nintzen* (*irakasle nintzen*, I was a teacher).
 
 ## Conjugation with the NOR-NORK auxiliary (transitives)
 
@@ -133,12 +128,12 @@ Compare present vs. imperfect:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — The father used to prepare a special dinner every Sunday.
 
-## Burutua vs ez burutua: the key opposition
+## Burutua vs ez-burutua: the key opposition
 
 | Type | Form | Meaning |
 |---|---|---|
 | Burutua (completed) | participle + past auxiliary | specific, completed event |
-| Ez burutua (imperfect) | -tzen + past auxiliary | habit or ongoing action |
+| Ez-burutua (imperfect) | -tzen + past auxiliary | habit or ongoing action |
 
 Compare:
 
@@ -182,9 +177,9 @@ These markers push the sentence towards the imperfect/habitual:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Yesterday I went to Irati's house, had a coffee, and came back at twelve.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Before, I used to go to Irati's house every week. There we would have coffee and talk for a long time.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Before, I used to go to Irati's house every week. There we would have coffee and talk for a long time.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Yesterday, while we were having coffee, the phone rang.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Yesterday, while we were having coffee, the phone rang.
 
 ## Common pitfalls
 
@@ -192,4 +187,4 @@ These markers push the sentence towards the imperfect/habitual:
 2. **Don't literally translate "was being"**: in Basque, the imperfect covers many uses of the descriptive past, without needing to add *ari*.
 3. **The auxiliary is the same** as with the participle (*nintzen, nuen*); the only thing that changes is the form of the main verb.
 
-> **Practical summary:** if the sentence answers "what happened?" → *participle + auxiliary* (burutua). If it answers "what did you used to do?" or "what was it like?" → *-tzen + past auxiliary* (ez burutua). If it answers "what were you doing at that moment?" → *-tzen ari + izan past* (puntukaria).
+> **Practical summary:** if the sentence answers "what happened?" → *participle + auxiliary* (burutua). If it answers "what did you used to do?" or "what was it like?" → *-tzen + past auxiliary* (ez-burutua). If it answers "what were you doing at that moment?" → *-tzen ari + izan past* (puntukaria).

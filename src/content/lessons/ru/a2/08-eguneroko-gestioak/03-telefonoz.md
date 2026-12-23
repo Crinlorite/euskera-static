@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = ошибочный: *okerreko zenbakia* = неправильный номер. «Занято» будет *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Могу я оставить сообщение? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = оставить сообщение. С глаголом *dezaket* (могу) в форме *ahalera*, которую ты уже знаешь.'
+  prompt: "Могу я оставить сообщение? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = оставить сообщение. С *dezaket* (могу) из ahalera, которую ты уже знаешь, глагол стоит в форме основы: **utz** dezaket (допускается и *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Я позвоню тебе позже = geroago ___ dizut.
@@ -109,13 +108,13 @@ exercises:
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Обрати внимание: *esan behar diot* (я должен/должна ей/ему сказать), *esango diot* (я ей/ему скажу), *deituko didala* (чтобы он/она мне позвонил(а)) — конструкция NOR-NORI-NORK из урока 03 правит бал в телефонных разговорах. Звонить — это *deitu* + NORI: *deitu diot* (я ей/ему позвонил(а)), *deituko dizut* (я тебе позвоню).
+Обрати внимание: *esan behar diot* (я должен/должна ей/ему сказать), *esango diot* (я ей/ему скажу), *deitzeko* (чтобы мне позвонили: поручения-просьбы идут с *-t(z)eko*; поручения-сообщения — с *-la*, как *bilera bihar dela*) — конструкция NOR-NORI-NORK из урока 03 правит бал в телефонных разговорах. Звонить — это *deitu* + NORI: *deitu diot* (я ей/ему позвонил(а)), *deituko dizut* (я тебе позвоню).
 
 ## Технические проблемы (классика)
 

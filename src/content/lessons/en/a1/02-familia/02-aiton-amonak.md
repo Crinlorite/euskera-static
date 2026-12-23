@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (grandparents)
+title: "Aitona-amonak (grandparents)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: grandfather
-  - eu: amona
-    es: grandmother
-  - eu: aiton-amonak
-    es: grandparents
-  - eu: biloba
-    es: grandson/granddaughter
-  - eu: bilobak
-    es: grandchildren
+    - { eu: "aitona", es: "grandfather" }
+    - { eu: "amona", es: "grandmother" }
+    - { eu: "aitona-amonak", es: "grandparents" }
+    - { eu: "biloba", es: "grandson/granddaughter" }
+    - { eu: "bilobak", es: "grandchildren" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: My grandparents = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: '"Aiton-amonak" combines aitona + amona in the plural — a common convention in Basque for pairs.'
+  prompt: "My grandparents = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "\"Aitona-amonak\" combines aitona + amona in the plural — a common convention in Basque for pairs."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" is...'
@@ -41,7 +35,7 @@ exercises:
   explanation: '"Biloba" is grandson/granddaughter. It has no gender marker.'
 ---
 
-Grandparents in Basque are **aitona** (grandfather) and **amona** (grandmother). In the plural, the combined form **aiton-amonak** is preferred, which means "grandparents" (both together).
+Grandparents in Basque are **aitona** (grandfather) and **amona** (grandmother). In the plural, the combined form **aitona-amonak** is preferred, which means "grandparents" (both together). You will also see *aiton-amonak*, the traditional form; the Euskaltzaindia dictionary gives *aitona-amonak*.
 
 ## Vocabulary
 
@@ -49,7 +43,7 @@ Grandparents in Basque are **aitona** (grandfather) and **amona** (grandmother).
 |---|---|
 | *aitona* | grandfather |
 | *amona* | grandmother |
-| *aiton-amonak* | grandparents (both) |
+| *aitona-amonak* | grandparents (both) |
 | *biloba* | grandson/granddaughter |
 | *bilobak* | grandchildren |
 
@@ -58,10 +52,10 @@ Grandparents in Basque are **aitona** (grandfather) and **amona** (grandmother).
 Basque has an elegant way of talking about pairs/groups of the same type by combining both terms in the plural:
 
 - **anai-arrebak** — brothers and sisters
-- **aiton-amonak** — grandparents
+- **aitona-amonak** — grandparents
 - **seme-alabak** — sons and daughters
 
-> When you want to say "my grandparents came home," it's enough to say **Nire aiton-amonak etxera etorri ziren** — without having to say "grandfather and grandmother".
+> When you want to say "my grandparents came home," it's enough to say **Nire aitona-amonak etxera etorri ziren** — without having to say "grandfather and grandmother".
 
 ## Useful phrases
 

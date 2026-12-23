@@ -19,12 +19,12 @@ exercises:
     type: multiple-choice
     prompt: '¿Cómo dirías "Mikel ha desayunado en casa"?'
     options:
-      - "Mikel etxean gosaldu da"
+      - "Mikelek etxean gosaldu da"
       - "Mikelek etxean gosaldu du"
       - "Mikelek etxean gosaltzen du"
       - "Mikel etxean gosaltzen da"
     answer: 1
-    explanation: '*Gosaldu* es transitivo (lleva objeto implícito: el desayuno). El sujeto va con NORK (-k): *Mikelek*; el auxiliar es *du*.'
+    explanation: 'En Hegoalde *gosaldu* es transitivo (lleva objeto implícito: el desayuno). El sujeto va con NORK (-k): *Mikelek*; el auxiliar es *du*. En Iparralde va con *da* y sin -k: *Mikel gosaldu da*.'
   - id: ex-02-jed-fb1
     type: fill-in-blank
     prompt: 'Hemos comprado pan = Ogia erosi ___.'

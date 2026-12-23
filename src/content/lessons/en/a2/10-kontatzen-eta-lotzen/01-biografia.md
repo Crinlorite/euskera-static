@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" means…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" means…"
   options:
-  - In 1990 I lived in Vitoria
-  - I was born in 1990 in Vitoria
-  - I moved to Vitoria in 1990
-  - I worked in Vitoria until 1990
+    - "In 1990 I lived in Vitoria"
+    - "I was born in 1990 in Vitoria"
+    - "I moved to Vitoria in 1990"
+    - "I worked in Vitoria until 1990"
   answer: 1
-  explanation: '*Jaio* = to be born: jaio nintzen = I was born. With the year in the inessive case: 1990**ean** (in 1990).'
+  explanation: "*Jaio* = to be born: jaio nintzen = I was born. With the year in the inessive case: 1990**ean** (in 1990; *hamar* ends in a consonant: compare with 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: What is the natural ORDER of a biography?
@@ -109,7 +109,7 @@ Last unit of the level — the one for **tying up loose ends**. We'll start with
 
 ## Dates and Eras
 
-> *1990**ean** jaio nintzen.* — I was born in 1990. (year + -ean)
+> *1990**ean** jaio nintzen.* — I was born in 1990. (year + *-ean* if the number ends in a consonant when you read it, as in 1990ean; *-an* if it ends in a vowel, as in 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — In his/her youth, he/she lived in Pamplona.
 >

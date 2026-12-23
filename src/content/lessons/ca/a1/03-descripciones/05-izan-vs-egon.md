@@ -24,14 +24,14 @@ exercises:
   explanation: Qualitat estable → *izan* + adjectiu amb `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Per dir "Avui la Maialen està alegre / contenta (és un estat)" fem servir…
+  prompt: "Per dir \"Avui la Maialen està alegre / contenta (és un estat)\" fem servir…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: Estat passatger → *egon* + paraula sense `-a`. *pozik* és l'opció natural.
+  explanation: "Estat passatger → *egon* + paraula sense `-a`. *pozik* és l'opció natural."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: El meu pare és nerviós (és així) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ Aquesta és probablement la distinció més relliscosa de l'A1 de basc. Com en c
 | Quan parles de… | Verb | L'adjectiu porta `-a` |
 |---|---|---|
 | **Com és algú sempre** (qualitat, descripció) | **izan** | sí (*alaia*, *altua*) |
-| **Com està ara** (estat, moment) | **egon** | no (*pozik*, *nekatuta*) |
+| **Com està ara** (estat, moment) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemples en parelles
 
@@ -109,7 +109,7 @@ Mira com canvia la paraula triada segons si parles de qualitat o d'estat:
 | *Urduria naiz.* (Soc nerviosa de caràcter) | *Urduri nago.* (Estic nerviosa avui) |
 | *Lasaia da.* (És tranquil) | *Lasai dago.* (Està tranquil ara) |
 | *Ona da.* (És bona persona) | *Ondo dago.* (Està bé) |
-| *Gaixoa da.* (És malaltís) | *Gaixorik dago.* (Està malalt) |
+| *Gaixotia da.* (És malaltís) | *Gaixorik dago.* (Està malalt) |
 
 > Compte: **alaia** i **pozik** es tradueixen tots dos per "alegre/content", però no són intercanviables. *Alaia* descriu el caràcter; *pozik*, l'estat d'ànim d'un moment.
 
@@ -130,4 +130,4 @@ Mira com canvia la paraula triada segons si parles de qualitat o d'estat:
 - **Nolakoa zara?** → descriu el teu caràcter / físic (ús d'*izan*).
 - **Nola zaude?** o **Zer moduz?** → explica com estàs avui (ús d'*egon*).
 
-> **Nota:** en català diríem "soc nerviós" o "estic nerviós" sense canviar la paraula. En basc la paraula canvia (*urduria* vs *urduri*). Al principi costa; amb la pràctica diària surt sol. Si dubtes en una conversa real, una sortida segura és fer servir *egon* amb una paraula invariable: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionen.
+> **Nota:** en català diríem "soc nerviós" o "estic nerviós" sense canviar la paraula. En basc la paraula canvia (*urduria* vs *urduri*). Al principi costa; amb la pràctica diària surt sol. Si dubtes en una conversa real, una sortida segura és fer servir *egon* amb una d'aquestes formes sense article: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionen.

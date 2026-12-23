@@ -24,8 +24,8 @@ exercises:
   - id: ex-bd-fb1
     type: fill-in-blank
     prompt: 'Sí, hay = Bai, ___.'
-    answers: [badago]
-    explanation: '"Badago" = "bai dago" fundidos: respuesta afirmativa típica a "ba al dago…?".'
+    answers: [badago, badaude, bada]
+    explanation: '"Badago" = "bai dago" fundidos: respuesta afirmativa típica a "ba al dago…?". También valen "badaude" (si son varios) y "bada".'
   - id: ex-bd-fb2
     type: fill-in-blank
     prompt: 'Negación: Aquí no hay panadería = Hemen ez dago okindegi___.'
@@ -35,7 +35,7 @@ exercises:
     prompt: 'Diferencia clave entre "dago" y "badago":'
     options: ["dago = está; badago = ¿está? o Sí está", "no hay diferencia", "dago es presente, badago es pasado", "badago es solo plural"]
     answer: 0
-    explanation: '"Dago" es la forma neutra "está". "Bada(go)" añade el matiz de existir/haber; típicamente en preguntas (Ba al dago?) y respuestas afirmativas (Bai, badago).'
+    explanation: '"Dago" es la forma neutra "está". "Ba-" es un "sí" pegado al verbo; por eso aparece en preguntas de sí o no (Ba al dago?) y en respuestas afirmativas (Bai, badago), tan frecuentes al decir si hay algo.'
   - id: ex-bd-fc
     type: flashcards
     cards:
@@ -59,13 +59,13 @@ exercises:
       - { eu: 'Non dago taberna?', es: '¿Dónde está el bar?' }
 ---
 
-En castellano usamos un solo verbo, "haber/estar", para dos ideas distintas: **existir** ("¿hay una farmacia en el barrio?") y **ubicarse** ("la farmacia está en la calle Mayor"). El euskera distingue muy claramente estas dos cosas, y es algo que conviene fijar pronto.
+En castellano usamos dos verbos distintos, "haber" y "estar", para dos ideas: **existir** ("¿hay una farmacia en el barrio?") y **ubicarse** ("la farmacia está en la calle Mayor"). El euskera usa el mismo verbo, *egon*, para las dos, pero las distingue muy claramente por la forma de la frase, y es algo que conviene fijar pronto.
 
 ## Existir vs estar
 
 | Idea | Patrón en euskera | Ejemplo |
 |---|---|---|
-| **Existir** ("hay") | **bada(go)** + sustantivo en partitivo | *Auzoan **badago** tabernarik?* — ¿Hay algún bar en el barrio? |
+| **Existir** ("hay") | **bada(go)** + sustantivo (en partitivo al preguntar; con *bat* o un número al afirmar) | *Auzoan **badago** tabernarik?* — ¿Hay algún bar en el barrio? |
 | **Estar** (ubicarse) | sustantivo concreto + lugar + **dago** | *Taberna kalean **dago***. — El bar está en la calle. |
 
 Cuando preguntas si algo **existe** (no si dónde está, sino si hay), usa el patrón con **bada(go)**.
@@ -133,4 +133,4 @@ Una vez te confirman que existe, lo natural es preguntar **dónde está**, y ah�
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truco mnemotécnico:** para *existir* piensa "**ba**" (= "hay") + dago/daude. Para *estar* piensa solo en *dago*/*daude* normales. Y el `-rik` aparece casi siempre que digas o preguntes por algo de forma indefinida.
+> **Truco mnemotécnico:** para *existir* piensa "**ba**" (un "sí" pegado al verbo: *badago* = "sí hay") + dago/daude. Para *estar* piensa solo en *dago*/*daude* normales. Y el `-rik` aparece al preguntar y al negar, siempre con el verbo en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); al afirmar se usa *bat* o un número (*taberna bat badago*).

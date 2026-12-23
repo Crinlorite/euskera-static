@@ -24,14 +24,14 @@ exercises:
   explanation: Qualité stable → *izan* + adjectif avec `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Pour dire "Aujourd'hui Maialen est joyeuse / contente (c'est un état)" on utilise…
+  prompt: "Pour dire \"Aujourd'hui Maialen est joyeuse / contente (c'est un état)\" on utilise…"
   options:
-  - Maialen pozik dago
-  - Maialen alaia da
-  - Maialen pozik da
-  - Maialen alaia dago
+    - "Maialen pozik dago"
+    - "Maialen alaia da"
+    - "Maialen pozik naiz"
+    - "Maialen pozik daude"
   answer: 0
-  explanation: État passager → *egon* + mot sans `-a`. *pozik* est l'option naturelle.
+  explanation: "État passager → *egon* + mot sans `-a`. *pozik* est l'option naturelle."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Mon père est nerveux (c'est sa nature) = Nire aita urduria ___.
@@ -97,7 +97,7 @@ C'est probablement la distinction la plus délicate du niveau A1 en basque. Le f
 | Quand tu parles de… | Verbe | L'adjectif prend `-a` |
 |---|---|---|
 | **Comment est quelqu'un (en général)** (qualité, description) | **izan** | oui (*alaia*, *altua*) |
-| **Comment il/elle va (maintenant)** (état, moment) | **egon** | non (*pozik*, *nekatuta*) |
+| **Comment il/elle va (maintenant)** (état, moment) | **egon** | non pour les mots d'état (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemples par paires
 
@@ -109,7 +109,7 @@ Regarde comment le mot choisi change selon que tu parles d'une qualité ou d'un 
 | *Urduria naiz.* (Je suis nerveuse de caractère) | *Urduri nago.* (Je suis nerveuse aujourd'hui) |
 | *Lasaia da.* (Il est calme) | *Lasai dago.* (Il est calme maintenant) |
 | *Ona da.* (C'est une bonne personne) | *Ondo dago.* (Il/Elle va bien) |
-| *Gaixoa da.* (Il est maladif) | *Gaixorik dago.* (Il est malade) |
+| *Gaixotia da.* (Il est maladif) | *Gaixorik dago.* (Il est malade) |
 
 > Attention : **alaia** et **pozik** se traduisent tous les deux par "joyeux/content", mais ils ne sont pas interchangeables. *Alaia* décrit le caractère ; *pozik* l'état d'esprit d'un moment.
 
@@ -130,4 +130,4 @@ Regarde comment le mot choisi change selon que tu parles d'une qualité ou d'un 
 - **Nolakoa zara?** → décris ton caractère / physique (on utilise *izan*).
 - **Nola zaude?** ou **Zer moduz?** → dis comment tu vas aujourd'hui (on utilise *egon*).
 
-> **Note :** en français, on dit « je suis nerveux » dans les deux cas, sans changer le mot. En basque, le mot change (*urduria* vs *urduri*). Au début, c'est difficile ; avec la pratique quotidienne, ça vient tout seul. Si tu hésites dans une conversation réelle, une valeur sûre est d'utiliser *egon* avec un mot invariable : *haserre nago*, *triste nago*, *nekatuta nago* — ça fonctionne toujours.
+> **Note :** en français, on dit « je suis nerveux » dans les deux cas, sans changer le mot. En basque, le mot change (*urduria* vs *urduri*). Au début, c'est difficile ; avec la pratique quotidienne, ça vient tout seul. Si tu hésites dans une conversation réelle, une valeur sûre est d'utiliser *egon* avec une de ces formes sans article : *haserre nago*, *triste nago*, *nekatuta nago* — ça fonctionne toujours.

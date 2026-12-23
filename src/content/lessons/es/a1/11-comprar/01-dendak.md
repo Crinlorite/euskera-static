@@ -34,7 +34,7 @@ exercises:
     type: fill-in-blank
     prompt: 'La carnicería = ___ (palabra completa, en singular con artículo).'
     answers: [harategia, Harategia]
-    explanation: 'De *haragi* (carne) + *-tegi* (lugar, variante de *-degi*) + *-a* (artículo).'
+    explanation: 'De *haragi* (carne) + *-tegi* (lugar; en algunas palabras, tras *n* o *l*, es *-degi*) + *-a* (artículo).'
   - id: ex-dendak-fc
     type: flashcards
     cards:
@@ -68,16 +68,16 @@ Cuando vas a hacer la compra en Euskal Herria, cada producto suele tener su tien
 | *hipermerkatua* | hipermercado | grandes superficies |
 | *azoka* / *plaza* | mercado / plaza | varios puestos |
 
-## La pista oculta: *-degi*
+## La pista oculta: *-tegi* / *-degi*
 
-Muchos nombres de tienda terminan en **-degi**, un sufijo antiguo que significa "lugar donde hay…":
+Muchos nombres de tienda terminan en **-tegi** (o **-degi** tras *n* o *l*, como en *okindegi* y *arrandegi*), un sufijo antiguo que significa "lugar donde hay…":
 
 - *ogi* (pan) → **okindegia** (panadería)
 - *haragi* (carne) → **harategia** (carnicería)
 - *arrain* (pescado) → **arrandegia** (pescadería)
 - *gozo* (dulce) → **gozotegia** (pastelería)
 
-> Cuando descubras el patrón *-degi*, podrás reconocer otras tiendas aunque no las hayas visto antes.
+> Cuando descubras el patrón *-tegi* / *-degi*, podrás reconocer otras tiendas aunque no las hayas visto antes.
 
 ## Otros sitios útiles
 

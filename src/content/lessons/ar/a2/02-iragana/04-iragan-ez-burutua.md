@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — الماضي الناقص وصيغة الاستمرارية
+title: "Iragan ez-burutua — الماضي الناقص وصيغة الاستمرارية"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'هذا هو التقابل الرئيسي في المستوى A2: partizipioa = حدث محدد؛ -tzen + فعل مساعد في الماضي = عادة أو حدث جارٍ.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: عندما كنت صغيراً كنت ألعب كرة القدم = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'للتعبير عن عادة في الماضي: الفعل بصيغة *-tzen* + فعل مساعد في الماضي.'
+  prompt: "عندما كنت صغيراً كنت ألعب كرة القدم = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "للتعبير عن عادة في الماضي: الفعل بصيغة *-tzen* + فعل مساعد في الماضي. *Jokatu* = يلعب (رياضة): *futbolean jokatzen nuen*. وتصلح أيضًا *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: كنت آكل عندما وصل = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* = "كنت (أفعل)". صيغة الاستمرارية في الماضي.'
+  prompt: "أنا كنت آكل عندما وصل = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* = \"كنت (أفعل)\". صيغة الاستمرارية في الماضي."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: ذهبتُ (مرة واحدة)
-  - eu: Joaten nintzen
-    es: كنت أذهب (عادة)
-  - eu: Joan nuen autoa
-    es: (غير صالح)
-  - eu: Joaten ari nintzen
-    es: كنتُ في الطريق
-  - eu: Bizi nintzen Bilbon
-    es: كنت أعيش في بلباو
-  - eu: Bilbora joan nintzen atzo
-    es: ذهبتُ إلى بلباو أمس
+    - { eu: "Joan nintzen", es: "ذهبتُ (مرة واحدة)" }
+    - { eu: "Joaten nintzen", es: "كنت أذهب (عادة)" }
+    - { eu: "Joan naiz", es: "لقد ذهبت" }
+    - { eu: "Joaten ari nintzen", es: "كنتُ في الطريق" }
+    - { eu: "Bizi nintzen Bilbon", es: "كنت أعيش في بلباو" }
+    - { eu: "Bilbora joan nintzen atzo", es: "ذهبتُ إلى بلباو أمس" }
 ---
 
-**الماضي الناقص** في اللغة الباسكية (*iragan ez burutua*) يقابل، بشكل عام، صيغة "كنت آكل / كنت أعيش / كنت أذهب / كنت أعمل" في اللغة العربية. يُستخدم لوصف:
+**الماضي الناقص** في اللغة الباسكية (*iragan ez-burutua*) يقابل، بشكل عام، صيغة "كنت آكل / كنت أعيش / كنت أذهب / كنت أعمل" في اللغة العربية. يُستخدم لوصف:
 
 - **عادات في الماضي** (ما كنت تفعله بشكل معتاد).
 - **الأوصاف** (كيف كان، أين كنت تعيش، ماذا كنت تملك).
@@ -111,14 +103,16 @@ exercises:
 
 | الضمير | الماضي الناقص | العربية |
 |---|---|---|
-| ni | *…tzen* **nintzen** | كنت أذهب/أكون/أعيش |
+| ni | *…tzen* **nintzen** | كنت أذهب |
 | zu | *…tzen* **zinen** | كنت تذهب |
-| hura | *…tzen* **zen** | كان يذهب/يكون |
-| gu | *…tzen* **ginen** | كنا نذهب/نكون |
+| hura | *…tzen* **zen** | كان يذهب |
+| gu | *…tzen* **ginen** | كنا نذهب |
 | zuek | *…tzen* **zineten** | كنتم تذهبون |
 | haiek | *…tzen* **ziren** | كانوا يذهبون |
 
 > *Garai hartan Donostian **bizi nintzen**.* — في تلك الفترة كنت أعيش في سان سيباستيان.
+>
+> انتبه: تُستخدم *bizi* بدون *-tzen* (*bizi naiz* → *bizi nintzen*، كنت أعيش)، و«كان» هي ببساطة *nintzen* (*irakasle nintzen*، كنت أستاذًا).
 
 ## التصريف مع الفعل المساعد NOR-NORK (الأفعال المتعدية)
 
@@ -133,12 +127,12 @@ exercises:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — كان الأب يحضّر عشاءً خاصاً كل يوم أحد.
 
-## Burutua مقابل ez burutua: التقابل الرئيسي
+## Burutua مقابل ez-burutua: التقابل الرئيسي
 
 | النوع | الصيغة | المعنى |
 |---|---|---|
 | Burutua (تام) | partizipioa + فعل مساعد في الماضي | حدث محدد ومنتهٍ |
-| Ez burutua (ناقص) | -tzen + فعل مساعد في الماضي | عادة أو حدث جارٍ |
+| Ez-burutua (ناقص) | -tzen + فعل مساعد في الماضي | عادة أو حدث جارٍ |
 
 قارن:
 
@@ -182,9 +176,9 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — أمس ذهبت إلى منزل إراتي، شربت قهوة وعدت في الساعة الثانية عشرة.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — سابقاً كنت أذهب إلى منزل إراتي كل أسبوع. هناك كنا نشرب القهوة ونتحدث طويلاً.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — سابقاً كنت أذهب إلى منزل إراتي كل أسبوع. هناك كنا نشرب القهوة ونتحدث طويلاً.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — أمس، بينما كنا نشرب القهوة، رن الهاتف.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — أمس، بينما كنا نشرب القهوة، رن الهاتف.
 
 ## أخطاء شائعة
 
@@ -192,4 +186,4 @@ exercises:
 2. **لا تترجم حرفياً "كنت أكون"**: في اللغة الباسكية، يغطي الماضي الناقص جزءاً كبيراً من استخدامات الماضي الوصفي، دون الحاجة لإضافة *ari*.
 3. **الفعل المساعد هو نفسه** المستخدم مع اسم المفعول (partizipio) (*nintzen, nuen*)؛ الشيء الوحيد الذي يتغير هو صيغة الفعل الرئيسي.
 
-> **ملخص عملي:** إذا كانت الجملة تجيب على "ماذا حدث؟" → *partizipioa + الفعل المساعد* (burutua). إذا كانت تجيب على "ماذا كنت تفعل عادةً؟" أو "كيف كان؟" → *-tzen + الفعل المساعد في الماضي* (ez burutua). إذا كانت تجيب على "ماذا كنت تفعل في تلك اللحظة؟" → *-tzen ari + izan في الماضي* (puntukaria).
+> **ملخص عملي:** إذا كانت الجملة تجيب على "ماذا حدث؟" → *partizipio + الفعل المساعد* (burutua). إذا كانت تجيب على "ماذا كنت تفعل عادةً؟" أو "كيف كان؟" → *-tzen + الفعل المساعد في الماضي* (ez-burutua). إذا كانت تجيب على "ماذا كنت تفعل في تلك اللحظة؟" → *-tzen ari + izan في الماضي* (puntukaria).

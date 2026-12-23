@@ -141,4 +141,4 @@ Dal paesaggio ai suoi abitanti: **gli animali** — quelli di casa, quelli del c
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Il gatto non fa niente... eppure, è tutto suo. 😄
 
-> **Nota:** gli animali popolano l'intera lingua basca: *Otsoa aipatu eta otsoa atari* (parlando del lupo, il lupo alla porta = parli del diavolo e spuntano le corna), *azeria baino azkarragoa* (più furbo di una volpe)… E molti cognomi: Otxoa (lupo), Artzak (orsi), Azeri… Gli animali sono qui da secoli, anche nei nomi.
+> **Nota:** gli animali popolano l'intera lingua basca: *Otsoa aipatu eta otsoa atarian* (parlando del lupo, il lupo alla porta = parli del diavolo e spuntano le corna), *azeria baino azkarragoa* (più furbo di una volpe)… E molti cognomi: Otxoa (lupo), Artzak (orsi), Azeri… Gli animali sono qui da secoli, anche nei nomi.

@@ -151,7 +151,7 @@ Demanar, ja damb totes es pèces:
 >
 > — *Bigarrenerako, niretzat legatza saltsan.*
 >
-> — *Niri, txuleta. Eta edateko, ardo gorria botila bat, mesedez.*
+> — *Niri, txuleta. Eta edateko, botila bat ardo beltz, mesedez.*
 
 ## 4. Comentar eth menjar
 

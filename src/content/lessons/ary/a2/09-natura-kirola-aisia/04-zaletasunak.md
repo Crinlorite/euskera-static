@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + فعل ب *-tzea*: (asko) gustatzen zait sukalda**tzea**. اللخرة كتخلط NOR-NORI (zait، ماشي naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: كيعجبني نصوّر = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (التصوير/الإخراج). مع gustatzen zait، الفعل كيولّي اسم ب -tzea.
+  prompt: "كيعجبني نصوّر = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (التصوير/الإخراج). مع gustatzen zait، الفعل كيولّي اسم ب -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: الهواية المفضلة ديالي هي السفر = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ exercises:
 | الصباغة / الرسم | *margotzea / marraztea* |
 | السفر | *bidaiatzea* |
 | تعتني بالجنان | *baratzea zaintzea* |
-| ألعاب الفيديو | *bideo-jokoak* |
+| ألعاب الفيديو | *bideojokoak* |
 | الخياطة / التريكو | *jostea / puntua egitea* |
 
 ## تسوّل وتفتاخر

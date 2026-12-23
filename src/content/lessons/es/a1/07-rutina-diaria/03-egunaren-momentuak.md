@@ -17,7 +17,7 @@ exercises:
     explanation: '"Goiz" = mañana; con el locativo "-ean": "por la mañana".'
   - id: ex-03-em-mc2
     type: multiple-choice
-    prompt: 'Quieres decir "a las ocho de la mañana". ¿Cómo lo dices?'
+    prompt: 'Quieres decir "las ocho de la mañana". ¿Cómo lo dices?'
     options: ["zortziak goizean", "goizeko zortziak", "goiz zortziak", "zortzi goizeko"]
     answer: 1
     explanation: 'Para precisar mañana/tarde se antepone la parte del día con el sufijo "-(e)ko": *goizeko zortziak* (las ocho de la mañana).'

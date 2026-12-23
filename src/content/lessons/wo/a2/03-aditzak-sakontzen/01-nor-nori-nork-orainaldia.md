@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "man, ko ci moom" — -o- ci digg bi mooy màndarga NORI persona 3.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Jënd naa Ainara kado = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK persona 1, NORI = moom. Te *Ainarari* am na màndarga NORI -ari.'
+  prompt: "Jënd naa Ainara kado = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK persona 1, NORI = moom. Te *Ainarari* am na màndarga NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Bu obje (objet) bi di plireer (pluriel), "yu bare", melo bi soppeeku. Ci A2, baa
 
 Sije (sujet) bu NOR-NORI-NORK ergatif (ergatif) la, ni ci NOR-NORK:
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander may na Ainara kado.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander may na Ainara kado.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Maam bu góor bi nettali na doom ju góor bi ab taarix.
 

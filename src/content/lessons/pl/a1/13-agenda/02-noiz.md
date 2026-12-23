@@ -102,7 +102,7 @@ Aby rozmawiać o planach, trzeba opanować określenia czasu. Oto te dotyczące 
 | *gaur* | dzisiaj |
 | *bihar* | jutro |
 | *etzi* | pojutrze |
-| *etziluma / etzidamu* | "popojutrze" (rzadko używane) |
+| *etzidamu* | "popojutrze" (rzadko używane) |
 
 Trzy krótkie słowa (*atzo, gaur, bihar*) i *etzi* — dzięki nim poradzisz sobie w niemal każdej codziennej rozmowie o datach.
 

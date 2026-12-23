@@ -51,7 +51,7 @@ Os posesivos en basco se colocan **antes d'o substantivo**, igual que en aragon�
 |---|---|---|---|
 | ni | **nire** | nire ama | mi mai |
 | zu | **zure** | zure aita | tu pai |
-| hura | **bere** | bere arreba | su chirmana (d'él/ella) |
+| hura | **bere** | bere arreba | su chirmana (d'él) |
 | gu | **gure** | gure etxea | nuestra casa |
 | zuek | **zuen** | zuen lagunak | vuestros amigos |
 | haiek | **beren** | beren autoa | su auto (d'éls/ellas, plural) |
@@ -65,4 +65,4 @@ Combina lo aprendiu pa describir a tuya familia:
 - *Nire aita Mattin da.* — Mi pai ye Mattin.
 - *Zure ama nongoa da?* — D'a on ye tu mai?
 - *Bere arreba Donostiakoa da.* — Su chirmana ye de Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Nuestros güelos viven en Bilbau.
+- *Gure aitona-amonak Bilbon bizi dira.* — Nuestros güelos viven en Bilbau.

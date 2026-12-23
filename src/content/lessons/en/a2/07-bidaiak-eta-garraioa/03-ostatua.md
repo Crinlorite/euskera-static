@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = the reception (from *hartu*, to receive). The others: pool, kitchen, and elevator.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: I've made a reservation for two nights = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = to make a reservation. *Bi gauetarako* = for two nights (destinative case -rako).'
+  prompt: "I've made a reservation for two nights = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = to make a reservation. *Bi gautarako* = for two nights (destinative: with *bi*, *gau* is indefinite, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: What time is check-out? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ You already know how to get there; now it's time to **sleep**. From the hotel to
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Hello, I'd like to make a reservation for next weekend.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — A double room, for two nights, please.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — A double room, for two nights, please.
 >
-> ***Gosaria barne** dago?* — Is breakfast included?
+> ***Gosaria barne** da?* — Is breakfast included?
 >
 > ***Zenbat da gaua**?* — How much is it per night?
 
@@ -116,7 +115,7 @@ The grammar point of this lesson is the **destinative case -rako / -etarako** (f
 
 ## At the reception
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

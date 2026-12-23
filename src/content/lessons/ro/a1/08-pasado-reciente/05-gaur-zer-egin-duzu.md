@@ -36,11 +36,9 @@ exercises:
   explanation: 'În euskera, subiectul verbelor tranzitive poartă marca NORK (-k): Mikel**ek** a citit ziarul.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Am luat la micul dejun pâine prăjită și cafea = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Pentru „a lua/a mânca mai multe lucruri" se folosește *ditut* (auxiliarul de plural al lui ukan): *hartu/jan ditut*.'
+  prompt: "Am luat la micul dejun pâine prăjită și cafea = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Pentru „a lua/a mânca mai multe lucruri” se folosește *ditut* (auxiliarul de plural al lui ukan): *hartu/jan ditut*. Merge și *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Am mers pe jos la euskaltegi = Euskaltegira oinez ___ ___ (completează: participiu + auxiliar).'
@@ -122,9 +120,9 @@ Urmează același șablon, dar cu informațiile tale reale. Verifică aceste dou
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* este intranzitiv, merge cu *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* este tranzitiv: subiectul cu -k, auxiliarul *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Dacă vrei trecut recent, fără *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (trecut complet) | Cu *atzo* și alte perioade deja încheiate se folosește trecutul complet; trecutul recent este pentru azi. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (trecut complet) | Cu *atzo* și alte perioade deja încheiate se folosește în Hegoalde trecutul complet; trecutul recent este pentru azi. |
 
-> **Notă:** pentru acțiunile de ieri se folosește trecutul complet (*joan nintzen*, *jan nuen*), care este specific nivelului A2. La A1 concentrează-te pe a povesti ceea ce s-a întâmplat **azi** cu trecutul recent; dacă vreodată spui *atzo joan naiz*, vei fi înțeles, dar forma standard este *atzo joan nintzen*.
+> **Notă:** pentru acțiunile de ieri se folosește trecutul complet (*joan nintzen*, *jan nuen*), care este specific nivelului A2. La A1 concentrează-te pe a povesti ceea ce s-a întâmplat **azi** cu trecutul recent; dacă vreodată spui *atzo joan naiz*, vei fi înțeles (în Iparralde se spune așa), dar în Hegoalde forma obișnuită este *atzo joan nintzen*.
 
 ## Combinarea cu prezentul obișnuit
 

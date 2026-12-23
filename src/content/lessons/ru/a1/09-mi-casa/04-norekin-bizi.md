@@ -55,34 +55,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: С кем ты живёшь?
-  - eu: bakarrik bizi naiz
-    es: я живу один/одна
-  - eu: gurasoekin bizi naiz
-    es: я живу с родителями
-  - eu: lagunarekin bizi naiz
-    es: я живу с другом/подругой
-  - eu: lagunekin bizi naiz
-    es: я живу с друзьями
-  - eu: bikotekidearekin
-    es: с моим партнёром
-  - eu: senarrarekin
-    es: с моим мужем
-  - eu: emaztearekin
-    es: с моей женой
-  - eu: anaiarekin / arrebarekin
-    es: с моим братом / сестрой
-  - eu: pisukidea
-    es: сосед/соседка по квартире
-  - eu: txakurrarekin
-    es: с собакой
-  - eu: katuarekin
-    es: с котом
-  - eu: alokairuan bizi naiz
-    es: я снимаю жильё
-  - eu: nire pisua da
-    es: это моя квартира (в собственности)
+    - { eu: "Norekin bizi zara?", es: "С кем ты живёшь?" }
+    - { eu: "bakarrik bizi naiz", es: "я живу один/одна" }
+    - { eu: "gurasoekin bizi naiz", es: "я живу с родителями" }
+    - { eu: "lagunarekin bizi naiz", es: "я живу со своим другом/подругой" }
+    - { eu: "lagunekin bizi naiz", es: "я живу с друзьями" }
+    - { eu: "bikotekidearekin", es: "с моим партнёром" }
+    - { eu: "senarrarekin", es: "с моим мужем" }
+    - { eu: "emaztearekin", es: "с моей женой" }
+    - { eu: "anaiarekin / arrebarekin", es: "с моим братом / сестрой" }
+    - { eu: "pisukidea", es: "сосед/соседка по квартире" }
+    - { eu: "txakurrarekin", es: "с собакой" }
+    - { eu: "katuarekin", es: "с котом" }
+    - { eu: "alokairuan bizi naiz", es: "я снимаю жильё" }
+    - { eu: "nire pisua da", es: "это моя квартира (в собственности)" }
 ---
 
 Один из основных вопросов, чтобы познакомиться с кем-то, это **Norekin bizi zara?** — «С кем ты живёшь?». В ответе используется суффикс **`-(r)ekin`**, который называется **социатив** и соответствует русскому предлогу «с» (в значении совместности) в баскском языке.
@@ -99,7 +85,7 @@ exercises:
 | txakurra (собака) | **txakurrarekin** | с собакой |
 | bikotekidea (партнёр) | **bikotekidearekin** | с партнёром |
 
-> С именами собственными и со словом *bat* суффикс **-(e)kin** добавляется напрямую, без артикля: *Miren + ekin → Mirenekin* (с Miren), *lagun batekin* (с (одним) другом).
+> С именами собственными и со словом *bat* суффикс **-(r)ekin** добавляется напрямую, без артикля (*-ekin* после согласной, *-rekin* после гласной): *Miren + ekin → Mirenekin* (с Miren), *Ane + rekin → Anerekin* (с Ane), *lagun batekin* (с (одним) другом).
 
 ## Множественное число
 
@@ -137,7 +123,7 @@ exercises:
 
 ## Типичный разговор
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

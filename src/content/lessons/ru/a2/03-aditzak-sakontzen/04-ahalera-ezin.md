@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* — это форма *zaitez* в ahalera = «ты можешь (непереходный)». *Etor zaitezke* = ты можешь прийти?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" — это…'
+  prompt: "\"Ezin naiz joan\" — это…"
   options:
-  - Я не иду
-  - Я не могу пойти
-  - Я не пойду
-  - Я не ходил
+    - "Я не иду"
+    - "Я не могу пойти"
+    - "Я не пойду"
+    - "Я не ходил"
   answer: 1
-  explanation: '*Ezin* + глагол + вспомогательный глагол = не мочь. *Ezin dut joan* = я не могу пойти.'
+  explanation: "*Ezin* + вспомогательный глагол + глагол = не мочь. Вспомогательный глагол — тот, что у глагола: *joan* идёт с *naiz* → *Ezin naiz joan* = я не могу пойти."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: Я могу это сделать = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = «я (это) могу (NOR-NORK ahalera)»‎.'
+  prompt: "Я могу это сделать = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = «я (это) могу (NOR-NORK ahalera)». Подходит и *ahal dut*: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: могу (это) [NOR-NORK]
-  - eu: dezakezu
-    es: можешь (это)
-  - eu: dezake
-    es: может (это)
-  - eu: dezakegu
-    es: можем (это)
-  - eu: dezakete
-    es: могут (это)
-  - eu: naiteke
-    es: могу (NOR; идти, приходить, быть)
-  - eu: zaitezke
-    es: можешь (NOR)
-  - eu: daiteke
-    es: может (NOR)
-  - eu: gaitezke
-    es: можем (NOR)
-  - eu: daitezke
-    es: могут (NOR)
-  - eu: ezin dut
-    es: не могу (NOR-NORK)
-  - eu: ezin naiz
-    es: не могу (NOR)
-  - eu: ahal duzu?
-    es: можешь? (разговорный вариант)
+    - { eu: "dezaket", es: "могу (это) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "можешь (это)" }
+    - { eu: "dezake", es: "может (это)" }
+    - { eu: "dezakegu", es: "можем (это)" }
+    - { eu: "dezakete", es: "могут (это)" }
+    - { eu: "naiteke", es: "могу (NOR; идти, приходить, быть)" }
+    - { eu: "zaitezke", es: "можешь (NOR)" }
+    - { eu: "daiteke", es: "может (NOR)" }
+    - { eu: "gaitezke", es: "можем (NOR)" }
+    - { eu: "daitezke", es: "могут (NOR)" }
+    - { eu: "ezin dut", es: "не могу (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "не могу прийти (NOR)" }
+    - { eu: "ahal duzu?", es: "можешь? (разговорный вариант)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: Ты можешь прийти?
-  - eu: Egin dezakezu
-    es: Ты можешь это сделать
-  - eu: Ezin dut etorri
-    es: Я не могу прийти
-  - eu: Ezin nintzen joan
-    es: Я не мог пойти
-  - eu: Ahal duzu lagundu?
-    es: Ты можешь помочь?
-  - eu: Ezin daiteke jakin
-    es: Невозможно знать
+    - { eu: "Etor zaitezke", es: "Ты можешь прийти?" }
+    - { eu: "Egin dezakezu", es: "Ты можешь это сделать" }
+    - { eu: "Ezin naiz etorri", es: "Я не могу прийти" }
+    - { eu: "Ezin nintzen joan", es: "Я не мог пойти" }
+    - { eu: "Lagundu ahal duzu?", es: "Ты можешь помочь?" }
+    - { eu: "Ezin daiteke jakin", es: "Невозможно знать" }
 ---
 
 Чтобы сказать «могу / может / можем» на баскском языке, у вас есть два варианта: один **формальный** (ahalera со специальным вспомогательным глаголом) и один **разговорный** (*ahal* с обычным вспомогательным глаголом). На уровне А2 вам следует уметь распознавать оба.
@@ -97,14 +77,14 @@ exercises:
 |---|---|
 | Ты можешь прийти? | *Etorri **ahal zara**?* |
 | Я могу войти? | *Sartu **ahal naiz**?* |
-| Ты можешь мне помочь? | *Lagundu **ahal didazu**?* |
+| Ты можешь это увидеть? | *Ikusi **ahal duzu**?* |
 | Мы можем поговорить с тобой? | *Hitz egin **ahal dugu** zurekin?* |
 
-> В письменной или более формальной речи встречается **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. В живой речи используется *ahal* + вспомогательный глагол.
+> *Ahal* не меняет форму: для перфекта и будущего к нему добавляется **izan / izango**: *jakin ahal izan dut* (я смог(ла) узнать), *etorri ahal izango da* (сможет прийти). Это вы увидите ниже.
 
 ## Вариант 2: «настоящая» ahalera — *dezaket / naiteke*
 
-Это синтетическая форма потенциального наклонения. У неё есть два ряда, в зависимости от того, является ли глагол переходным или непереходным.
+Это собственно потенциальное наклонение, со специальным вспомогательным глаголом. У него два ряда, в зависимости от того, переходный глагол или непереходный.
 
 ### Переходные глаголы (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ exercises:
 >
 > *Hori egia izan daiteke.* — Это может быть правдой.
 
-## Синтетическая формула
+## Формула со вспомогательным глаголом потенциала
 
 | Тип | Структура | Пример |
 |---|---|---|
 | Переходный | partizipio (без типичного конечного окончания) + *dezaket* и т.д. | *Liburua **irakur dezakezu*** (ты можешь прочитать книгу) |
-| Непереходный | partizipio + *naiteke* и т.д. | *Etor **zaitezke**?* (ты можешь прийти?) |
+| Непереходный | partizipio (без типичного конечного окончания) + *naiteke* и т.д. | *Etor **zaitezke**?* (ты можешь прийти?) |
 
-> **Орфографическая деталь:** в ahalera причастие у некоторых глаголов появляется в «усечённом» виде: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. Конечное окончание -i отпадает. Это типичный признак формального стиля.
+> **Основа глагола:** в ahalera причастие появляется в «усечённом» виде (это основа, или *aditzoina*): отпадает окончание *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а также *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); оканчивающиеся на *-n* не меняются (*jan → jan*, *egin → egin*). Это типичный формальный признак.
 
 ## *Ezin* — не мочь
 
 Отрицание в ahalera образуется с помощью отдельного слова: **ezin**.
 
-> **ezin + partizipioa + вспомогательный глагол**
+> **ezin + вспомогательный глагол + глагол**
 
 | Русский | Баскский |
 |---|---|
-| Я не могу прийти | *Ezin **dut etorri*** (NOR-NORK) или *Ezin **naiz etorri*** (NOR) |
+| Я не могу прийти | *Ezin **naiz etorri*** |
 | Я не могу пойти | *Ezin naiz joan* |
 | Ты не можешь этого сделать | *Ezin duzu hori egin* |
 | Я не мог спать | *Ezin nuen lo egin* |
 | Невозможно знать | *Ezin da jakin* |
 | Мы не можем ждать | *Ezin dugu itxaron* |
 
-> *Ezin* ставится после подлежащего, за ним следует причастие + вспомогательный глагол. Эта конструкция очень продуктивна.
+> *Ezin* стоит перед вспомогательным глаголом (как *ez*), а глагол — после: *ezin naiz joan*. Вспомогательный глагол — тот, что у основного глагола: *naiz* с *joan, etorri*; *dut* с *egin, ikusi*. Эта конструкция очень продуктивна.
 
 ## В прошлом времени: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ exercises:
 ## Модальность и вспомогательный глагол: три способа сказать «ты можешь это сделать»
 
 1. **Разговорный:** *Egin ahal duzu.* — Самый естественный в устной речи.
-2. **Синтетический:** *Egin dezakezu.* — Более формальный или письменный.
+2. **Со вспомогательным глаголом потенциала:** *Egin dezakezu.* — Более формальный или письменный.
 3. **Отрицательный с ezin:** *Ezin duzu egin.* — Для «ты не можешь этого сделать».
 
 Все три сосуществуют. На уровне А2 вы должны уметь использовать первые две и распознавать все.
@@ -192,7 +172,7 @@ exercises:
 
 ## Примеры из повседневной жизни
 
-- *Lagundu ahal didazu, mesedez?* — Ты можешь мне помочь?
+- *Lagunduko didazu, mesedez?* — Поможешь мне, пожалуйста? (чтобы попросить об услуге, используется будущее время, а не *ahal*)
 - *Bihar ezin naiz etorri.* — Завтра я не могу прийти.
 - *Hau uler dezaket.* — Это я могу понять.
 - *Ezin duzu hori egin.* — Ты не можешь этого сделать.
@@ -207,4 +187,4 @@ exercises:
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Педагогическое примечание:** на уровне А2 полезнее всего хорошо владеть *ezin dut/naiz* для «я не могу» и *ahal duzu?* для вопросов. Синтетические формы (*dezaket, naiteke*) вы освоите в процессе чтения. В разделе B1 они рассматриваются более углублённо.
+> **Педагогическое примечание:** на уровне А2 полезнее всего хорошо владеть *ezin dut* / *ezin naiz etorri* для «я не могу» и *ahal duzu?* для вопросов. Формы ahalera (*dezaket, naiteke*) вы освоите в процессе чтения. В разделе B1 они рассматриваются более углублённо.

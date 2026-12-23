@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: ci tren
-  - eu: autobusez
-    es: ci bus
-  - eu: hegazkinez
-    es: ci awiyoŋ
-  - eu: kotxez
-    es: ci wotoor
-  - eu: oinez
-    es: ci tànk
-  - eu: bizikletaz
-    es: ci welo
+    - { eu: "trenez", es: "ci tren" }
+    - { eu: "autobusez", es: "ci bus" }
+    - { eu: "hegazkinez", es: "ci awiyoŋ" }
+    - { eu: "autoz", es: "ci wotoor" }
+    - { eu: "oinez", es: "ci tànk" }
+    - { eu: "bizikletaz", es: "ci welo" }
 ---
 
 Unites bu tukki bi tàmbali na. Are bu njëkk: **màkkaanu tukki yi** ak jëf yi ngir jëfandikoo leen. Ak ënsitirumaantal bi *-z* (instrumental) nga xamoon ca A1, wax «ci tren» walla «ci welo» ab sufiks la (suffixe).
@@ -100,7 +94,7 @@ Unites bu tukki bi tàmbali na. Are bu njëkk: **màkkaanu tukki yi** ak jëf yi
 | Bus bi | *autobusa* | *autobusez* |
 | Awiyoŋ bi | *hegazkina* | *hegazkinez* |
 | Gaal gi | *itsasontzia* | *itsasontziz* |
-| Wotoor bi | *kotxea / autoa* | *kotxez / autoz* |
+| Wotoor bi | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Welo bi | *bizikleta* | *bizikletaz* |
 | Ci tànk | — | *oinez* |
 

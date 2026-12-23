@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"Tomorrow I''ll go to the gym" =…'
+  prompt: "\"Tomorrow I'll go to the sports centre\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 'Future tense: *joan + go = joango* + *naiz* (I). *Kiroldegira* = to the gym (-ra suffix for destination).'
+  explanation: "Future tense: *joan + go = joango* + *naiz* (I). *Kiroldegira* = to the sports centre (-ra suffix for destination)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"On Saturday I''ll meet Maialen for coffee" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: schedule
-  - eu: Asteko agenda
-    es: Weekly schedule
-  - eu: Zer egingo duzu astelehenean?
-    es: What will you do on Monday?
-  - eu: Kiroldegira joango naiz
-    es: I'll go to the gym
-  - eu: Lagunekin afaltzera joango gara
-    es: We'll go out for dinner with friends
-  - eu: Asteburu honetan mendira joango gara
-    es: This weekend we'll go to the mountains
-  - eu: Datorren astean lan asko izango dut
-    es: Next week I'll have a lot of work
-  - eu: Ostiralean parranda egingo dugu
-    es: On Friday we'll go out partying
-  - eu: Bilera dut hamarretan
-    es: I have a meeting at ten
-  - eu: Libre zaude?
-    es: Are you free?
-  - eu: Geratuko gara?
-    es: Shall we meet?
+    - { eu: "agenda", es: "schedule" }
+    - { eu: "Asteko agenda", es: "Weekly schedule" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "What will you do on Monday?" }
+    - { eu: "Kiroldegira joango naiz", es: "I'll go to the sports centre" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "We'll go out for dinner with friends" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "This weekend we'll go to the mountains" }
+    - { eu: "Datorren astean lan asko izango dut", es: "Next week I'll have a lot of work" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "On Friday we'll go out partying" }
+    - { eu: "Bilera dut hamarretan", es: "I have a meeting at ten" }
+    - { eu: "Libre zaude?", es: "Are you free?" }
+    - { eu: "Geratuko gara?", es: "Shall we meet?" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ A natural answer would use the day + future tense:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> On Monday I'll go to the gym. On Tuesday I have Basque class. On Wednesday I'll have a meeting. On Thursday I'll take it easy. On Friday we'll go out for dinner with friends. On the weekend we'll go to the mountains.
+> On Monday I'll go to the sports centre. On Tuesday I have Basque class. On Wednesday I'll have a meeting. On Thursday I'll take it easy. On Friday we'll go out for dinner with friends. On the weekend we'll go to the mountains.
 
 ## Basic template
 
@@ -109,7 +98,7 @@ A natural answer would use the day + future tense:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ A natural answer would use the day + future tense:
 
 Read this made-up schedule and pay attention to the time markers:
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## Your turn: three model answers
 
@@ -163,7 +152,7 @@ Read this made-up schedule and pay attention to the time markers:
 Past      →  Present   →  Future
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **Cultural note:** in many places you'll see signs like *"Asteburu honetan jaiak"* or *"Datorren ostiralean kontzertua"*. Time markers like *datorren* and *asteburu honetan* appear both in conversation and on any information board in the neighborhood. When your ear recognizes them, reading the street becomes much easier.

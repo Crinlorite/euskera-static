@@ -40,49 +40,29 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: demasiado
-  - eu: gutxiegi
-    es: moi pouco / insuficiente
-  - eu: handiegia
-    es: demasiado grande
-  - eu: txikiegia
-    es: demasiado pequeno
-  - eu: garestiegia
-    es: demasiado caro
-  - eu: beroegia
-    es: demasiado quente
-  - eu: goizegi
-    es: demasiado pronto
-  - eu: beranduegi
-    es: demasiado tarde
-  - eu: gero eta hobea
-    es: cada vez mellor
-  - eu: gero eta okerragoa
-    es: cada vez peor
-  - eu: gero eta gehiago
-    es: cada vez máis
-  - eu: gero eta gutxiago
-    es: cada vez menos
-  - eu: pixka bat
-    es: un pouco
-  - eu: askoz
-    es: moito (intensifica)
+    - { eu: "gehiegi", es: "demasiado" }
+    - { eu: "gutxiegi", es: "demasiado pouco / insuficiente" }
+    - { eu: "handiegia", es: "demasiado grande" }
+    - { eu: "txikiegia", es: "demasiado pequeno" }
+    - { eu: "garestiegia", es: "demasiado caro" }
+    - { eu: "beroegia", es: "demasiado quente" }
+    - { eu: "goizegi", es: "demasiado pronto" }
+    - { eu: "beranduegi", es: "demasiado tarde" }
+    - { eu: "gero eta hobea", es: "cada vez mellor" }
+    - { eu: "gero eta okerragoa", es: "cada vez peor" }
+    - { eu: "gero eta gehiago", es: "cada vez máis" }
+    - { eu: "gero eta gutxiago", es: "cada vez menos" }
+    - { eu: "pixka bat", es: "un pouco" }
+    - { eu: "askoz", es: "moito (intensifica)" }
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: comer demasiado
-  - eu: gutxiegi lo egin
-    es: dormir poco / insuficiente
-  - eu: gero eta hotzago
-    es: cada vez máis frío
-  - eu: gero eta gutxiago
-    es: cada vez menos
-  - eu: pixka bat berandu
-    es: un pouco tarde
-  - eu: askoz hobeto
-    es: moito mellor
+    - { eu: "gehiegi jan", es: "comer demasiado" }
+    - { eu: "gutxiegi lo egin", es: "dormir demasiado pouco" }
+    - { eu: "gero eta hotzago", es: "cada vez máis frío" }
+    - { eu: "gero eta gutxiago", es: "cada vez menos" }
+    - { eu: "pixka bat berandu", es: "un pouco tarde" }
+    - { eu: "askoz hobeto", es: "moito mellor" }
 ---
 
 Esta lección completa as comparacións con dúas pezas máis:
@@ -121,7 +101,7 @@ Como adverbios independentes:
 | Demasiado | *gehiegi* |
 | Demasiado pouco / insuficiente | *gutxiegi* |
 | Demasiada xente | *jende **gehiegi*** |
-| Moi pouca auga | *ur **gutxiegi*** |
+| Demasiado pouca auga | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — Comín demasiado.
 >
@@ -176,13 +156,13 @@ Para matizar as comparacións:
 | Algo | *zerbait / zertxobait* | *Zertxobait txikiagoa* (algo máis pequeno) |
 | Bastante | *dezente* | *Dezente hobea* (bastante mellor) |
 | Moito | *askoz* | *Askoz hobea* (moito mellor) |
-| Moitísimo | *askoz hobea / askoz garestiagoa* | |
+| Moitísimo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Esta casa é moito máis grande ca a túa.
 >
 > *Pixka bat goizago etorriko naiz.* — Virei un pouco antes.
 
-## *Hain... ezen* / *hainbeste...* (rexistro alto)
+## *Hain... ezen* (rexistro alto) / *hainbeste...*
 
 Máis alá do A2 estrito, convén recoñecer:
 

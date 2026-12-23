@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = チケット（物理的な「入り口」の意味も）。Kontzertu**rako** = コンサートのために（目的格）。'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: 「公演は何時に始まりますか？」= zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi*（始まる）の現在習慣形は hasten da です。*Emanaldia* = 公演/上演。'
+  prompt: "「公演は何時に始まりますか？」= zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi*（始まる）の現在習慣形は hasten da です。*Emanaldia* = 公演/上演。"
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

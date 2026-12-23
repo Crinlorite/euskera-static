@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = téves: okerreko zenbakia = téves szám. A foglalt *komunikatzen ari da* lenne.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Hagyhatok üzenetet? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = üzenetet hagyni. A már ismert ahalera *dezaket* (tudok, -hatok/-hetek) alakjával.'
+  prompt: "Hagyhatok üzenetet? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = üzenetet hagyni. A már ismert ahalera *dezaket* (tudok) alakjával az ige tőben áll: **utz** dezaket (az *utzi dezaket* is elfogadott)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Később felhívlak = geroago ___ dizut.
@@ -109,13 +108,13 @@ Más nyelven telefonálni ijesztő — nem látod az arcot, nincsenek gesztusok.
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Figyeld meg: *esan behar diot* (meg kell mondanom neki), *esango diot* (megmondom neki), *deituko didala* (hogy hívjon fel) — a 03. egység NOR-NORI-NORK alakjai irányítanak a telefonban. A hívás *deitu* + NORI: *deitu diot* (felhívtam), *deituko dizut* (fel foglak hívni).
+Figyeld meg: *esan behar diot* (meg kell mondanom neki), *esango diot* (megmondom neki), *deitzeko* (hogy hívjon fel: a kérésnek szánt üzenetek *-t(z)eko*val állnak; a közlésnek szántak *-la*val, mint a *bilera bihar dela*) — a 03. egység NOR-NORI-NORK alakjai irányítanak a telefonban. A hívás *deitu* + NORI: *deitu diot* (felhívtam), *deituko dizut* (fel foglak hívni).
 
 ## Technikai gondok (a klasszikusok)
 

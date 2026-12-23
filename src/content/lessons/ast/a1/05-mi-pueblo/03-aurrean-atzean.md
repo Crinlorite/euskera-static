@@ -128,7 +128,7 @@ La fórmula básica ye **(referencia)-(r)en + posición**. La referencia toma'l 
 | **elizaren atzean** | detrás de la ilesia |
 | **parkearen ondoan** | al llau del parque |
 | **kutxaren barruan** | dientro de la caxa |
-| **bi mendien artean** | ente dos montes |
+| **bi mendien artean** | ente los dos montes |
 
 Patrón: la referencia va primero, **dempués** la posición. Ye xustamente al revés que l'asturianu.
 
@@ -142,7 +142,7 @@ Patrón: la referencia va primero, **dempués** la posición. Ye xustamente al r
 
 ## Alverbios de llugar: hemen / hor / han
 
-Pa señalar de forma rápida hai tres alverbios — y, güeyu, son **tres distancies**, non dos como l'asturianu:
+Pa señalar de forma rápida hai tres alverbios — son **tres distancies**, les mesmes que n'asturianu (*equí / ehí / allí*):
 
 | Euskera | Asturianu | Cuándo |
 |---|---|---|

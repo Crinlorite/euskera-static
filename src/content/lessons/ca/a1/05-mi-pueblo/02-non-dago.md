@@ -116,7 +116,7 @@ Per dir **on és** alguna cosa, afegeix el sufix **`-(e)an`** al lloc:
 | Final del lloc | Patró | Exemple |
 |---|---|---|
 | -a (orgànica, com *Donostia*) | + n | Donostia → **Donostian** |
-| Vocal sense -a final (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vocal sense -a final (*mendi*, *kale-*, *Bilbo*) | + an (noms comuns) / + n (noms propis) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonant (*Madril*, *lur*) | + en (noms propis) / + ean (noms comuns) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Avís per a paraules com *kale* (carrer): quan porten l'article *kalea* ("el carrer"), es treu la `-a` de l'article abans d'afegir el sufix: *kalea* → *kale-an* = **kalean** ("al carrer").

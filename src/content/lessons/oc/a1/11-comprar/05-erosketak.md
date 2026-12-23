@@ -36,47 +36,31 @@ exercises:
   explanation: 'Damb era negacion + objècte indefinit s''utilize eth partitiu *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"Quant ei tot?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* signifique "tot".'
+  prompt: "\"Quant ei tot?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* signifique \"tot\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Entà demanar se an un producte: "Auetz lèit?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Pregunta d'existéncia damb objècte indefinit = partitiu **-rik** (esne**rik**).
+  prompt: "Entà demanar se an un producte: \"Auetz lèit?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Pregunta d'existéncia damb objècte indefinit = partitiu **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: lista dera crompa
-  - eu: Zer behar dugu?
-    es: Qué auem besonh?
-  - eu: Ez dago ogirik
-    es: Non i a pan
-  - eu: Esnerik ba(d)aukazue?
-    es: Auetz lèit?
-  - eu: Bai, badago
-    es: Òc, i a
-  - eu: Ez, ez dago
-    es: Non, non i a
-  - eu: Erosketak egitera noa
-    es: Vau a hèr era crompa
-  - eu: barazkiak
-    es: verdures
-  - eu: frutak
-    es: frutes
-  - eu: haragia
-    es: carn
-  - eu: arraina
-    es: peish
-  - eu: esnea
-    es: lèit
-  - eu: ogia
-    es: pan
-  - eu: arrautzak
-    es: ueus
+    - { eu: "erosketa-zerrenda", es: "lista dera crompa" }
+    - { eu: "Zer behar dugu?", es: "Qué auem besonh?" }
+    - { eu: "Ez dago ogirik", es: "Non i a pan" }
+    - { eu: "Esnerik badaukazue?", es: "Auetz lèit?" }
+    - { eu: "Bai, badago", es: "Òc, i a" }
+    - { eu: "Ez, ez dago", es: "Non, non i a" }
+    - { eu: "Erosketak egitera noa", es: "Vau a hèr era crompa" }
+    - { eu: "barazkiak", es: "verdures" }
+    - { eu: "frutak", es: "frutes" }
+    - { eu: "haragia", es: "carn" }
+    - { eu: "arraina", es: "peish" }
+    - { eu: "esnea", es: "lèit" }
+    - { eu: "ogia", es: "pan" }
+    - { eu: "arrautzak", es: "ueus" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Entà demanar se ua botiga a un producte, utilize eth **partitiu `-rik`**:
 
 - *Ogi**rik** baduzu?* — As pan?
 - *Sagar**rik** ba al duzue?* — Auetz pomes?
-- *Esne**rik** behar dugu.* — Auem besonh de lèit.
+- *Esne**rik** behar al dugu?* — Auem besonh de lèit?
 
 E entà díder que NON i a:
 
 - *Ez dago ogi**rik**.* — Non i a pan.
 - *Ez daukat sagar**rik**.* — Non èi pomes.
 
-> Eth partitiu `-rik` s'utilize tostemp damb quantitats indefinides e en negacion. Era forma deth producte va sense article (*ogi**rik***, non *ogiarik*).
+> Eth partitiu `-rik` s'utilize damb causes indefinides en qüestions e en negacions; en afirmar se torne ar article (*Esnea behar dugu* — "auem besonh de lèit"). Era forma deth producte va sense article (*ogi**rik***, non *ogiarik*).
 
 ## Repartir era crompa entre es botigues
 

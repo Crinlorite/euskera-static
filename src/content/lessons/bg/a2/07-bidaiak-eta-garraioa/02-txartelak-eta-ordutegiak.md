@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = перонът. Високоговорителите на Euskotren и Renfe го повтарят по цял ден: *2. nasatik aterako da* (ще тръгне от перон 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: В колко часа тръгва следващият влак? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (тръгвам, излизам) в обичайно сегашно време: zer ordutan **ateratzen** da? За пристигането: *iristen da*.'
+  prompt: "В колко часа тръгва следващият влак? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (тръгвам, излизам) в обичайно сегашно време: zer ordutan **ateratzen** da? За пристигането: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Автобусът закъснява = autobusa berandu ___.

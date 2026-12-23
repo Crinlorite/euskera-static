@@ -22,14 +22,14 @@ exercises:
   explanation: 'A 04. egység *-egi* képzője (gehiegi/gutxiegi) a méretre alkalmazva: handi**egi**a = túl nagy; txiki**egi**a = túl kicsi.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Vissza akarsz vinni valamit, és visszakapni a pénzt. Ezt mondod…
+  prompt: "Vissza akarsz vinni valamit, és visszakapni a pénzt. Ezt mondod…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = visszaadni a pénzt. *Itzuli*: a lecke sztárigéje: visszaadni ÉS visszatérni.'
+  explanation: "*Dirua itzuliko didazue?* = visszaadjátok a pénzt? Az *Itzuli* a lecke sztárigéje: visszaadni ÉS visszatérni. Vigyázat: a *Dirua itzuli nahi nuke* azt jelentené, \"(én) szeretném visszaadni a pénzt\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Cseréhez vagy visszavételhez szinte mindig ezt kérik tőled…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = a blokk/nyugta. Blokk nélkül nincs paradicsom (és visszavétel sem).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Felpróbálhatom ezt a nadrágot? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = (fel)próbálni. Ahalerával: probatu **ditzaket** (többes szám: a "praka" többes számban áll, a magyar „nadrág” viszont egyes számban).'
+  prompt: "Felpróbálhatom ezt a nadrágot? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = (fel)próbálni. Ahalerával: probatu **ditzaket** vagy, a tővel, **proba ditzaket** (többes szám: a \"praka\" többes számban áll; a magyar „nadrág” viszont egyes számban)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Kicsi rám; ki szeretném cserélni = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: felpróbálni
-  - eu: probalekua
-    es: a próbafülke
-  - eu: neurria / talla
-    es: a méret
-  - eu: ondo geratzen zait
-    es: jól áll
-  - eu: txikiegia
-    es: túl kicsi
-  - eu: handiegia
-    es: túl nagy
-  - eu: aldatu
-    es: cserélni
-  - eu: itzuli
-    es: visszavinni
-  - eu: dirua itzuli
-    es: visszaadni a pénzt
-  - eu: tiketa
-    es: a blokk
-  - eu: merkealdiak
-    es: a leárazás
-  - eu: deskontua
-    es: a kedvezmény
-  - eu: beste kolore batean
-    es: más színben
-  - eu: akats bat dauka
-    es: hibás
+    - { eu: "probatu", es: "felpróbálni" }
+    - { eu: "probagela", es: "a próbafülke" }
+    - { eu: "neurria / talla", es: "a méret" }
+    - { eu: "ondo geratzen zait", es: "jól áll" }
+    - { eu: "txikiegia", es: "túl kicsi" }
+    - { eu: "handiegia", es: "túl nagy" }
+    - { eu: "aldatu", es: "cserélni" }
+    - { eu: "itzuli", es: "visszavinni" }
+    - { eu: "dirua itzuli", es: "visszaadni a pénzt" }
+    - { eu: "tiketa", es: "a blokk" }
+    - { eu: "merkealdiak", es: "a leárazás" }
+    - { eu: "deskontua", es: "a kedvezmény" }
+    - { eu: "beste kolore batean", es: "más színben" }
+    - { eu: "akats bat dauka", es: "hibás" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 | Magyar | Euskera |
 |---|---|
 | Felpróbálhatom? | *Probatu dezaket?* |
-| A próbafülke | *probalekua* |
+| A próbafülke | *probagela* |
 | A méret | *neurria / talla* |
 | Milyen méretet hordasz? | *Zein neurri erabiltzen duzu?* |
 | Jól / rosszul áll | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Figyeld meg a láncolt NOR-NORI-NORK-ot: *itzuliko didazue* (visszaadjátok neke
 
 ## Leárazások és árak (ismétlés egy kis szikrával)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Leárazás van: minden 50%-kal olcsóbb!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Leárazás van: minden 50%-kal olcsóbb!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — A kedvezménnyel csak 19,95 €.
 >

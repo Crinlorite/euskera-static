@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Comment dis-tu « Il/elle travaille à l'hôpital » ?
+  prompt: "Comment dis-tu « Il/elle travaille à l'hôpital » ?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: « Ospitalean » = à l'hôpital (locatif -ean), « lan egiten du » = il/elle travaille (3e personne).
+  explanation: "« Ospitalean » = à l'hôpital (ospitale + locatif -an), « lan egiten du » = il/elle travaille (3e personne)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Il/elle vit à Pampelune = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '« Bizi da » = il/elle vit (littéralement : « est en train de vivre »). Pour la 1re personne, ce serait « bizi naiz ».'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: « Bera euskaltegian lan egiten du » — à quelle profession cela correspond-il le mieux ?
+  prompt: "« Berak euskaltegian lan egiten du » — à quelle profession cela correspond-il le mieux ?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Si une personne travaille dans un euskaltegi, le plus probable est qu'elle soit professeur(e) (irakaslea).
+  explanation: "Si une personne travaille dans un euskaltegi, le plus probable est qu'elle soit professeur(e) (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Il/elle a 40 ans = Berrogei urte ___.
@@ -110,7 +110,7 @@ Le suffixe **`-(e)an`** (« à/dans ») t'est déjà familier depuis l'unité su
 
 | Lieu | Phrase |
 |---|---|
-| ospitala (hôpital) | *ospitale**an** lan egiten du* |
+| ospitalea (hôpital) | *ospitale**an** lan egiten du* |
 | eskola (école) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (bureau) | *bulego**an** lan egiten du* |

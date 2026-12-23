@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = „(ich) es ihm/ihr“ — das -o- in der Mitte markiert die 3. Person NORI.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Ich habe Ainara ein Geschenk gekauft = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1. Pers. mit NORI=er/sie. Und *Ainarari* trägt die NORI-Markierung -ari.'
+  prompt: "Ich habe Ainara ein Geschenk gekauft = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1. Pers. mit NORI=er/sie. Und *Ainarari* trägt die NORI-Markierung: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Wenn das Objekt im **Plural** steht („sie“), ändert sich die Form. Für A2 
 
 Das Subjekt von NOR-NORI-NORK ist ergativ (genau wie bei NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander hat Ainara ein Geschenk gegeben.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander hat Ainara ein Geschenk gegeben.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Der Großvater hat dem Sohn eine Geschichte erzählt.
 

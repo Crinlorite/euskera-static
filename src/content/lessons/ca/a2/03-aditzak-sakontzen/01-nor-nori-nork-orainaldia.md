@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = "(jo) l''hi (a ell/ella)" — l''-o- del mig marca el NORI de 3a persona.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: He comprat un regal a l'Ainara = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK 1a pers. amb NORI=ell/a. I *Ainarari* porta la marca NORI -ari.'
+  prompt: "He comprat un regal a l'Ainara = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK 1a pers. amb NORI=ell/a. I *Ainarari* porta la marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Si l'objecte és **plural** ("els", "les"), la forma canvia. Per a l'A2, convé 
 
 El subjecte de NOR-NORI-NORK és ergatiu (igual que en el NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — En Lander ha donat un regal a l'Ainara.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — En Lander ha donat un regal a l'Ainara.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — L'avi ha explicat una història al fill.
 

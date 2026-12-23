@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = ñaata, "gela" = néeg, "ditu" = am na (ay yëf yu bare).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: Sama kër leer na = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = bu leer (jóge "argi" = leer + sufiks -tsu bu bare).'
+  prompt: "Sama kër leer na = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = bu leer (jóge \"argi\" = leer + sufiks -tsu bu bare). \"argia\" itam mën na."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" mooy...'
@@ -135,7 +134,7 @@ Li ab mbind bu gàtt la, muy wax ni kër gi mel. Jàngal ko ci baat te xoolal me
 
 Defaral sa xët, tontu ci ni mu tëral:
 
-1. **Non bizi zara?** (Fan nga dëkk?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Fan nga dëkk?) → *X-(e)n bizi naiz* ak tur yu barab (*Bilbon*, *Gasteizen*) walla *X-(e)an bizi naiz* ak tur yu bare (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Naka la kër gi mel?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Ñaata néeg?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Lan am na?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

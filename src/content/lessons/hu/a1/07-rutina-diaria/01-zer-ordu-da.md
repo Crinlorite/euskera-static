@@ -114,7 +114,7 @@ Az időt a **Zer ordu da?** ("hány óra van?") kérdéssel kérdezzük.
 
 ## Az `-ak` toldalék
 
-Honnan jön ez a végső **-ak**? Ez a baszk többes szám (láttad a *gurasoak*, *aiton-amonak* szavakban). Itt is: *bost* (öt) → *bostak* ("az ötök") + *dira* ("vannak").
+Honnan jön ez a végső **-ak**? Ez a baszk többes szám (láttad a *gurasoak*, *aitona-amonak* szavakban). Itt is: *bost* (öt) → *bostak* ("az ötök") + *dira* ("vannak").
 
 > **Megjegyzés:** sokan a 12 órás számlálást használják a nap folyamán. Hogy megkülönböztesd a délelőttöt és a délutánt, elég eléjük tenni a *goizeko* (reggeli) vagy az *arratsaldeko* (délutáni) szót: *goizeko zortziak* (reggel nyolc óra). A 3. leckében látjuk majd.
 

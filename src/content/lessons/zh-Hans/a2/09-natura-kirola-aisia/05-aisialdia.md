@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = 门票（也指一个地方的物理“入口”）。Kontzertu**rako** = 为了音乐会（表目的）。'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: 表演几点开始？= zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi*（开始）的习惯现在时是：hasten da。*Emanaldia* = 场次/表演。'
+  prompt: "表演几点开始？= zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi*（开始）的习惯现在时是：hasten da。*Emanaldia* = 场次/表演。"
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

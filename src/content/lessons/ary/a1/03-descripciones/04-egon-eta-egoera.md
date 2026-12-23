@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "أنا (كاين/حالتي)". الفعل *egon* عندو التصريف ديالو، مختالف على *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: بغيتي تقول "أنا عيانة". شنو هو الشكل الطبيعي؟
+  prompt: "بغيتي تقول \"أنا عيانة\". شنو هو الشكل الطبيعي؟"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: لحالة مؤقتة ("اليوم أنا عيانة") ستعمل *egon* + *nekatuta* (بلا `-a` فالأخير).
+  explanation: "لحالة مؤقتة (\"اليوم أنا عيانة\") ستعمل *egon* + *nekatuta* (بلا `-a` فالأخير). مع *izan* كيتقال *nekatua naiz*؛ و*nekatuta naiz* غالطة."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen فرحانة)
@@ -115,11 +115,11 @@ exercises:
 | zuek | **zaudete** | نتوما |
 | haiek | **daude** | هوما |
 
-> لاحظ بلي ديجا شفتي شي وحدين من هاد الأشكال: ف *zer moduz?* الجواب الطبيعي هو *ondo nago* ("أنا مزيان"). النهايات كتشبه ل *izan* (*-zu* / *-zue* / *-de*) ولكن الجدر مختالف (`nag-`, `daud-`).
+> بهاد الأشكال دابا تقدر تجاوب على *zer moduz?* بجملة كاملة: *ondo nago* ("أنا مزيان"). كيبداو بحال ديال *izan* (**n**aiz / **n**ago، **z**ara / **z**aude، **d**a / **d**ago، **g**ara / **g**aude)، ولكن الباقي مختالف.
 
 ## حالات معروفة: بلا -a فالأخير
 
-الفخ الكبير: ملي الصفة كتجي مع **egon**، **ما** كتاخدش `-a` فالأخير. قارن:
+الفخ الكبير: كلمات الحالة اللي كتجي مع **egon** (*pozik*، *nekatuta*، *lasai*…) **ما** كتاخدش `-a` فالأخير. قارن:
 
 - **Izan** (صفة ثابتة): *أنا بطبعي فرحان* → *Ni alai**a** naiz.* (مع `-a`)
 - **Egon** (حالة مؤقتة): *أنا فرحانة اليوم* → *Ni pozik nago.* (بلا `-a`)
@@ -136,7 +136,7 @@ exercises:
 | *ondo* | مزيان |
 | *gaizki* | خايب |
 
-> شي وحدين كيساليو ب `-ik` (*pozik*, *gaixorik*) ولا `-ta` (*nekatuta*, *ezkonduta*)؛ وشي وحدين ظروف (*ondo*, *gaizki*)؛ وشي وحدين كلمات ما كتبدلش (*haserre*, *triste*). حتى واحد فيهم ما كياخد `-a` ديال الصفات مع *izan*.
+> شي وحدين كيساليو ب `-ik` (*pozik*، *gaixorik*) ولا `-ta` (*nekatuta*، *ezkonduta*)؛ وشي وحدين ظروف (*ondo*، *gaizki*)؛ وشي وحدين صفات بلا أداة، بحال الظروف (*haserre*، *triste*، *lasai*، *urduri*). حتى واحد فيهم ما كياخد `-a` ديال الصفات مع *izan*. هادي ماشي قاعدة عامة ديال *egon*: مع صفات أخرين غادي تسمع `-a`، خصوصاً ف Hegoalde (*Gazia dago zopa* — "الشوربة مالحة"؛ *Oso ona dago* — "بنينة بزاف").
 
 ## جمل معروفة
 

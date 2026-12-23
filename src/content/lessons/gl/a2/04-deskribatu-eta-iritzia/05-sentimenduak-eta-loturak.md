@@ -127,7 +127,7 @@ Algúns sentimentos profundos van con *izan*:
 
 > *Beldur naiz autoz joateko.* — Teño medo de ir en coche.
 
-## Sentimentos con *NOR-NORI*: *lotsa ematen dit*
+## Sentimentos con *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
 Unha fórmula moi do éuscaro: o sentimento "dáche":
 
@@ -239,7 +239,7 @@ Estas son construcións que aparecen en calquera exame A2:
 
 Cando che pidan opinar en A2, segue este modelo:
 
-> **1. Nire ustez** + tema + **-(e)la**.
+> **1. Nire ustez**, + opinión (frase normal). Ou ben: **Uste dut** + opinión + **-(e)la**.
 >
 > **2. Alde batetik**, + razón1 + **-lako**.
 >

@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: liggéey
-  - eu: lanbidea
-    es: metiye
-  - eu: soldata / lansaria
-    es: peyoor
-  - eu: lanaldia
-    es: bésu liggéey
-  - eu: lanaldi osokoa
-    es: bés bu mat
-  - eu: lanaldi erdikoa
-    es: digg-bés
-  - eu: lankidea
-    es: moroomu liggéey
-  - eu: nagusia
-    es: kilifa
-  - eu: langilea
-    es: liggéeykat
-  - eu: enpresa
-    es: sosete
-  - eu: kontratua
-    es: kontra
-  - eu: oporrak
-    es: wakaas
-  - eu: lan-elkarrizketa
-    es: waxtaanu liggéey
-  - eu: curriculuma
-    es: kurikulum
-  - eu: esperientzia
-    es: esperiyaas
-  - eu: lanpostua
-    es: palaasu liggéey
-  - eu: lanbide elkargoa
-    es: mbooloom metiye
+    - { eu: "lana", es: "liggéey" }
+    - { eu: "lanbidea", es: "metiye" }
+    - { eu: "soldata / lansaria", es: "peyoor" }
+    - { eu: "lanaldia", es: "bésu liggéey" }
+    - { eu: "lanaldi osoa", es: "bés bu mat" }
+    - { eu: "lanaldi erdia", es: "digg-bés" }
+    - { eu: "lankidea", es: "moroomu liggéey" }
+    - { eu: "nagusia", es: "kilifa" }
+    - { eu: "langilea", es: "liggéeykat" }
+    - { eu: "enpresa", es: "sosete" }
+    - { eu: "kontratua", es: "kontra" }
+    - { eu: "oporrak", es: "wakaas" }
+    - { eu: "lan-elkarrizketa", es: "waxtaanu liggéey" }
+    - { eu: "curriculuma", es: "kurikulum" }
+    - { eu: "esperientzia", es: "esperiyaas" }
+    - { eu: "lanpostua", es: "palaasu liggéey" }
+    - { eu: "lanbide elkargoa", es: "mbooloom metiye" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ A1 jàppoon na yu xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci A2 yokk ng
 | Jaaykat | *saltzailea* |
 | Tabaxkat | *igeltseroa* |
 | Plombiyee | *iturgina* |
-| Elektrisiyeŋ | *elektrizista* |
+| Elektrisiyeŋ | *elektrikaria* |
 
 > **Xel:** metiye yu bare jeex nañu ci **-le**, **-tzaile** walla **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Ay **sufiks** (suffixe) yu jur baat yu bare lañu.
 

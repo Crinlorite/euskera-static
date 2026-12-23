@@ -46,14 +46,14 @@ exercises:
   explanation: Vosotros = zuek؛ صيغة الفعل هي "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: كيف تقول "أنا لست طالبًا"؟
+  prompt: "كيف تقول \"أنا لست طالبًا\"؟"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'في اللغة الباسكية، يأتي النفي بالترتيب التالي: الفاعل + ez + الفعل + الصفة/الخبر.'
+  explanation: "في اللغة الباسكية، يأتي النفي بالترتيب التالي: الفاعل + ez + الفعل + الصفة/الخبر."
 ---
 
 في اللغة الباسكية القياسية (*euskara batua*)، هناك سبعة ضمائر شخصية:

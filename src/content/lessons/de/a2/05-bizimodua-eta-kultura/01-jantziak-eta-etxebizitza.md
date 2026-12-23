@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: die Kleidung
-  - eu: oinetakoak
-    es: das Schuhwerk
-  - eu: osagarriak
-    es: die Accessoires
-  - eu: gerrikoa
-    es: der Gürtel
-  - eu: eskularruak
-    es: die Handschuhe
-  - eu: lepokoa
-    es: die Halskette / der Schal
-  - eu: bufanda
-    es: der Schal
-  - eu: txapela
-    es: die Baskenmütze
-  - eu: kapela
-    es: der Hut
-  - eu: neurria
-    es: die Größe / das Maß
-  - eu: probatu
-    es: anprobieren
-  - eu: aldagela
-    es: die Umkleidekabine
-  - eu: etxebizitza
-    es: der Wohnraum
-  - eu: pisua
-    es: die Wohnung
-  - eu: alokairuan
-    es: zu vermieten
-  - eu: salgai
-    es: zum Verkauf
-  - eu: jabea
-    es: der Eigentümer
-  - eu: maizterra
-    es: der Mieter
-  - eu: auzoa
-    es: das Viertel
-  - eu: lorategia
-    es: der Garten
-  - eu: terraza
-    es: die Terrasse
-  - eu: garajea
-    es: die Garage
+    - { eu: "jantziak", es: "die Kleidung" }
+    - { eu: "oinetakoak", es: "das Schuhwerk" }
+    - { eu: "osagarriak", es: "die Accessoires" }
+    - { eu: "gerrikoa", es: "der Gürtel" }
+    - { eu: "eskularruak", es: "die Handschuhe" }
+    - { eu: "lepokoa", es: "die Halskette / der Schal" }
+    - { eu: "bufanda", es: "der Schal" }
+    - { eu: "txapela", es: "die Baskenmütze" }
+    - { eu: "kapela", es: "der Hut" }
+    - { eu: "neurria", es: "die Größe / das Maß" }
+    - { eu: "probatu", es: "anprobieren" }
+    - { eu: "probagela", es: "die Umkleidekabine" }
+    - { eu: "etxebizitza", es: "der Wohnraum" }
+    - { eu: "pisua", es: "die Wohnung" }
+    - { eu: "alokairuan", es: "zu vermieten" }
+    - { eu: "salgai", es: "zum Verkauf" }
+    - { eu: "jabea", es: "der Eigentümer" }
+    - { eu: "maizterra", es: "der Mieter" }
+    - { eu: "auzoa", es: "das Viertel" }
+    - { eu: "lorategia", es: "der Garten" }
+    - { eu: "terraza", es: "die Terrasse" }
+    - { eu: "garajea", es: "die Garage" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ In A1 hast du den Grundwortschatz für **Kleidung** und **Haus** gelernt. In A2 
 | Haben Sie eine Nummer größer? | *Neurri **handiagorik** baduzu?* |
 | Eine Nummer kleiner, bitte | *Neurri txikiago bat, mesedez* |
 | Kann ich das anprobieren? | *Proba dezaket?* |
-| Die Umkleidekabine | *Aldagela* |
+| Die Umkleidekabine | *Probagela* |
 | Wie viel kostet das? | *Zenbat balio du?* |
 | Es ist reduziert | *Beherapenetan dago* |
 | Ich nehme es | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ In A1 hast du den Grundwortschatz für **Kleidung** und **Haus** gelernt. In A2 
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

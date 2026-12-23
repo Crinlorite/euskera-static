@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — fizetést elfogadni; *al* — kérdő partikula; *didazu* — "(te) nekem". Udvarias alak.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Fizethetek kártyával?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — fizetni. *Ordain dezaket?* — "fizethetek?".'
+  prompt: "\"Fizethetek kártyával?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — fizetni. *Ordain dezaket?* — \"fizethetek?\". Az *ordaindu dezaket* is jó."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Nincs aprópénzem" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "nekem van" (az *eduki* igéből). Tagadással + határozatlan tárggyal → *kanbio**rik***.'
+  prompt: "\"Nincs aprópénzem\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"nekem van\" (az *eduki* igéből); a *dut* is jó. Tagadással + határozatlan tárggyal → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

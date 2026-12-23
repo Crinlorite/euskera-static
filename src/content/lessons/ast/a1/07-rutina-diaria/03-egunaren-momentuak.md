@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = mañana; col llocativu "-ean": "pela mañana".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Quies dicir "a les ocho de la mañana". ¿Cómo lo dices?
+  prompt: "Quies dicir \"les ocho de la mañana\". ¿Cómo lo dices?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'Pa precisar mañana/tarde antepónse la parte del día col sufixu "-(e)ko": *goizeko zortziak* (les ocho de la mañana).'
+  explanation: "Pa precisar mañana/tarde antepónse la parte del día col sufixu \"-(e)ko\": *goizeko zortziak* (les ocho de la mañana)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Pela tarde = ___ (rellena la pallabra completa).

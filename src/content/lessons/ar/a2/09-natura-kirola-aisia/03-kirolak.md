@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (كرة الباسك) تُلعب في ملعب *frontoia*. الرياضات الأخرى هي: السباحة، ركوب الدراجات، والتجديف.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: أتدرب مرتين في الأسبوع = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = يتدرب (أيضًا *entrenatu*). *Astean bitan* = مرتين في الأسبوع.'
+  prompt: "أتدرب مرتين في الأسبوع = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = يتدرّب؛ ويأتي مع NOR: entrenatzen naiz. *Astean bitan* = مرتين في الأسبوع."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: أعرف السباحة جيدًا = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = يسبح؛ مع الفعل *jakin*: *igeri dakit* (أعرف السباحة). مثل *hitz egiten dakit* — للتعبير عن المهارات مع الفعل JAKIN.'
+  prompt: "أعرف السباحة جيدًا = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = يسبح؛ مع الفعل *jakin*: *igeri dakit* (أعرف السباحة)؛ وأيضًا *igerian dakit*. مثل *hitz egiten dakit* — للتعبير عن المهارات مع الفعل JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ exercises:
 |---|---|
 | *pilota* | كرة الباسك، في ملعب *frontoia* |
 | *arrauna* | التجديف — قوارب *traineras* وراية لا كونشا |
-| *herri kirolak* | رياضة ريفية: *aizkora* (الفأس)، *harri-jasotzea* (الحجر)، *soka-tira* |
+| *herri kirolak* | رياضة ريفية: *aizkora* (الفأس)، *harri-jasotzea* (الحجر)، *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — يوم السبت هناك مباراة كرة باسكيّة في ملعب البلدة.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — في سبتمبر نشاهد سباقات القوارب: هيا لنشجع قارب بلدتنا!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — في سبتمبر نشاهد سباقات القوارب: هيا لنشجع قارب بلدتنا!
 
 ## الممارسة: الأفعال
 

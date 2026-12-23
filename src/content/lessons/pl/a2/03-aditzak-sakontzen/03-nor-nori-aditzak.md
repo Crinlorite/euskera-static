@@ -175,7 +175,7 @@ Jedna z najbardziej użytecznych formuł na poziomie A2:
 | Zapomniało mi się | *Ahaztu zait* |
 | Zapomniały mi się klucze | *Giltzak ahaztu zaizkit* |
 | On/ona wszystko zapomina | *Dena ahazten zaio* |
-| Nie zapomnij! | *Ez zaizula ahaztu!* |
+| Nie zapomnij! | *Ez ahaztu!* |
 
 ## Minidialog
 
@@ -191,6 +191,6 @@ Jedna z najbardziej użytecznych formuł na poziomie A2:
 
 1. **Tutaj NIE ma podmiotu w ergatiwie.** Nie mów *\*Nik gustatzen dut* (to bardzo częsty błąd): poprawnie jest *Niri gustatzen zait*. Osoba nie jest wykonawcą czynności.
 2. **Zgodność z NOR.** Jeśli rzecz jest w liczbie mnogiej, czasownik posiłkowy również jest w liczbie mnogiej: *zaizkit, zaizkio, zaizkigu...*
-3. **W niektórych regionach używa się innych wariantów** (*zaidak, zaidan* w *hitano*), ale w standardowym języku baskijskim (*batua*) obowiązują formy z tabeli.
+3. **Jest jeszcze poufała forma zwracania się, *hitanoa* albo *hika***, z własnymi formami (*zait* → *zaidak / zaidan*, zależnie od tego, czy mówi się do mężczyzny, czy do kobiety). To też *batua*, ale używa się jej tylko między bardzo bliskimi osobami; na A2 wystarczy wiedzieć, że istnieje, i używać form z tabeli.
 
 > **Ciekawostka kulturowa:** użytkownicy języka baskijskiego często (życzliwie) nadużywają *iruditzen zait*, aby wyrazić opinię z pewną ostrożnością: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. To baskijska wersja stonowanego „wydaje mi się, że...”.

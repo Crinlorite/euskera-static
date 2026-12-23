@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (avis)
+title: "Aitona-amonak (avis)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: avi
-  - eu: amona
-    es: àvia
-  - eu: aiton-amonak
-    es: els avis
-  - eu: biloba
-    es: nét/a
-  - eu: bilobak
-    es: els néts
+    - { eu: "aitona", es: "avi" }
+    - { eu: "amona", es: "àvia" }
+    - { eu: "aitona-amonak", es: "els avis" }
+    - { eu: "biloba", es: "nét/a" }
+    - { eu: "bilobak", es: "els néts" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Els meus avis = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: '"Aiton-amonak" combina "aitona" + "amona" en plural; una convenció freqüent en basc per a les parelles.'
+  prompt: "Els meus avis = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "\"Aitona-amonak\" combina \"aitona\" + \"amona\" en plural; una convenció freqüent en basc per a les parelles."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" és...'
@@ -41,7 +35,7 @@ exercises:
   explanation: '"Biloba" és nét/néta. No té marca de gènere.'
 ---
 
-Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefereix la forma combinada **aiton-amonak**, que significa "avis" (tots dos junts).
+Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefereix la forma combinada **aitona-amonak**, que significa "avis" (tots dos junts). També veuràs *aiton-amonak*, la forma tradicional; el diccionari d'Euskaltzaindia dona *aitona-amonak*.
 
 ## Vocabulari
 
@@ -49,7 +43,7 @@ Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefer
 |---|---|
 | *aitona* | avi |
 | *amona* | àvia |
-| *aiton-amonak* | els avis (tots dos) |
+| *aitona-amonak* | els avis (tots dos) |
 | *biloba* | nét/néta |
 | *bilobak* | els néts |
 
@@ -58,10 +52,10 @@ Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefer
 El basc té una manera elegant de parlar de parelles o grups del mateix tipus combinant els dos termes en plural:
 
 - **anai-arrebak** — germans i germanes
-- **aiton-amonak** — avis
+- **aitona-amonak** — avis
 - **seme-alabak** — fills i filles
 
-> Quan vulguis dir "els meus avis van venir a casa", n'hi ha prou amb **Nire aiton-amonak etxera etorri ziren**, sense haver de dir "avi i àvia".
+> Quan vulguis dir "els meus avis van venir a casa", n'hi ha prou amb **Nire aitona-amonak etxera etorri ziren**, sense haver de dir "avi i àvia".
 
 ## Frases útils
 

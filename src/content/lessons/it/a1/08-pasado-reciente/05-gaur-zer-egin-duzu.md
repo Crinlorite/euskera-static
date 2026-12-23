@@ -36,11 +36,9 @@ exercises:
   explanation: 'In basco il soggetto dei verbi transitivi ha la marca NORK (-k): Mikel**ek** ha letto il giornale.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Ho mangiato fette tostate e caffè per colazione = Tostadak eta kafea ___ ___ (completa: participio + ausiliare per "io").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Per "prendere/mangiare più cose" si usa *ditut* (ausiliare plurale di ukan): *hartu/jan ditut*.'
+  prompt: "Ho mangiato fette tostate e caffè per colazione = Tostadak eta kafea ___ ___ (completa: participio + ausiliare per \"io\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Per \"prendere/mangiare più cose\" si usa *ditut* (ausiliare plurale di ukan): *hartu/jan ditut*. Va bene anche *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Sono andato/a all''euskaltegi a piedi = Euskaltegira oinez ___ ___ (completa: participio + ausiliare).'
@@ -122,9 +120,9 @@ Segui lo stesso modello ma con le tue informazioni reali. Mentre scrivi, control
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* è intransitivo, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* è transitivo: soggetto con -k, ausiliare *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se vuoi il passato recente, non usare *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passato completo) | Con *atzo* e altri periodi già conclusi si usa il passato completo; il passato recente è per oggi. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passato completo) | Con *atzo* e altri periodi già conclusi in Hegoalde si usa il passato completo; il passato recente è per oggi. |
 
-> **Nota:** per le azioni di ieri si usa il passato completo (*joan nintzen*, *jan nuen*), che è proprio del livello A2. In A1 concentrati sul raccontare i fatti di **oggi** con il passato recente; se qualche volta dici *atzo joan naiz* ti capiranno, ma la forma standard è *atzo joan nintzen*.
+> **Nota:** per le azioni di ieri si usa il passato completo (*joan nintzen*, *jan nuen*), che è proprio del livello A2. In A1 concentrati sul raccontare i fatti di **oggi** con il passato recente; se qualche volta dici *atzo joan naiz* ti capiranno (in Iparralde si dice così), ma in Hegoalde il normale è *atzo joan nintzen*.
 
 ## Combinarlo con l'abituale
 

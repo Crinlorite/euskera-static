@@ -97,13 +97,13 @@ Für die sechs wichtigsten synthetischen Verben sieht die Vergangenheit in der 1
 | *eduki* (haben) | daukat | **neukan** | **zeukan** |
 | *jakin* (wissen) | dakit | **nekien** | **zekien** |
 
-> Was sie gemeinsam haben: Sie beginnen mit **n-** (ich) oder **z-** (3. Person, höfliches Du oder Ihr) und enden auf **-en**. Das ist das allgemeine Muster der synthetischen Vergangenheit.
+> Was sie gemeinsam haben: Sie beginnen mit **n-** (ich) oder **z-** (3. Person, höfliches Du oder Ihr) und enden auf **-n**, das Merkmal der Vergangenheit: fast immer **-en** (*nentorren, nengoen, nekien*) und **-an**, wenn der Stamm auf *-a* endet (*nindoan, neukan*). Das ist das allgemeine Muster der synthetischen Vergangenheit.
 
-## *Joan* (gehen) — vollständige Vergangenheit
+## *Joan* (gehen)
 
 | Pronomen | Form | Deutsch |
 |---|---|---|
-| ni | **nindoan** | ich ging (andauernd) |
+| ni | **nindoan** | ich ging |
 | zu | **zindoazen** | du gingst |
 | hura | **zihoan** | er/sie ging |
 | gu | **gindoazen** | wir gingen |
@@ -159,6 +159,6 @@ Andere synthetische NOR-NORK-Verben (*ekarri/zekarren*, *eraman/zeraman*) kommen
 
 ## Mini-Text
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Pädagogischer Hinweis:** Auf dem A2-Niveau ist es nicht notwendig, alle synthetischen Formen zu beherrschen. Wichtig ist, sie zu **erkennen**, wenn sie auftauchen, und zumindest *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* anwenden zu können. Der Rest wird sich durch das Lesen festigen.

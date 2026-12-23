@@ -23,64 +23,44 @@ exercises:
   explanation: A *Zaitezke* a *zaitez* ahalera (lehetőség) alakja = "tudsz (tárgyatlan)". *Etor zaitezke* = el tudsz jönni?
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: Az "Ezin dut joan" jelentése…
+  prompt: "Az \"Ezin naiz joan\" jelentése…"
   options:
-  - Nem megyek
-  - Nem tudok elmenni
-  - Nem fogok elmenni
-  - Nem mentem el
+    - "Nem megyek"
+    - "Nem tudok elmenni"
+    - "Nem fogok elmenni"
+    - "Nem mentem el"
   answer: 1
-  explanation: '*Ezin* + ige + segédige = nem tudni (nem lehet). *Ezin dut joan* = nem tudok elmenni.'
+  explanation: "*Ezin* + segédige + ige = nem tudni. A segédige az igéé: a *joan* a *naiz*zal áll → *Ezin naiz joan* = nem tudok elmenni."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: Meg tudom csinálni ezt = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = "én tudom (azt)" (NOR-NORK ahalera).'
+  prompt: "Meg tudom csinálni ezt = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = \"én tudom (azt)\" (NOR-NORK ahalera). Az *ahal dut* is jó: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: tudom (azt) [NOR-NORK]
-  - eu: dezakezu
-    es: tudod (azt)
-  - eu: dezake
-    es: tudja (azt)
-  - eu: dezakegu
-    es: tudjuk (azt)
-  - eu: dezakete
-    es: tudják (azt)
-  - eu: naiteke
-    es: tudok (NOR; menni, jönni, lenni)
-  - eu: zaitezke
-    es: tudsz (NOR)
-  - eu: daiteke
-    es: tud (NOR)
-  - eu: gaitezke
-    es: tudunk (NOR)
-  - eu: daitezke
-    es: tudnak (NOR)
-  - eu: ezin dut
-    es: nem tudom (NOR-NORK)
-  - eu: ezin naiz
-    es: nem tudok (NOR)
-  - eu: ahal duzu?
-    es: tudsz? (közvetlen változat)
+    - { eu: "dezaket", es: "tudom (azt) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "tudod (azt)" }
+    - { eu: "dezake", es: "tudja (azt)" }
+    - { eu: "dezakegu", es: "tudjuk (azt)" }
+    - { eu: "dezakete", es: "tudják (azt)" }
+    - { eu: "naiteke", es: "tudok (NOR; menni, jönni, lenni)" }
+    - { eu: "zaitezke", es: "tudsz (NOR)" }
+    - { eu: "daiteke", es: "tud (NOR)" }
+    - { eu: "gaitezke", es: "tudunk (NOR)" }
+    - { eu: "daitezke", es: "tudnak (NOR)" }
+    - { eu: "ezin dut", es: "nem tudom (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "nem tudok eljönni (NOR)" }
+    - { eu: "ahal duzu?", es: "tudsz? (közvetlen változat)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: El tudsz jönni?
-  - eu: Egin dezakezu
-    es: Meg tudod csinálni
-  - eu: Ezin dut etorri
-    es: Nem tudok eljönni
-  - eu: Ezin nintzen joan
-    es: Nem tudtam elmenni
-  - eu: Ahal duzu lagundu?
-    es: Tudsz segíteni?
-  - eu: Ezin daiteke jakin
-    es: Nem lehet tudni
+    - { eu: "Etor zaitezke", es: "El tudsz jönni?" }
+    - { eu: "Egin dezakezu", es: "Meg tudod csinálni" }
+    - { eu: "Ezin naiz etorri", es: "Nem tudok eljönni" }
+    - { eu: "Ezin nintzen joan", es: "Nem tudtam elmenni" }
+    - { eu: "Lagundu ahal duzu?", es: "Tudsz segíteni?" }
+    - { eu: "Ezin daiteke jakin", es: "Nem lehet tudni" }
 ---
 
 Ahhoz, hogy azt mondd: "tudok / tud / tudunk (valamit megtenni)", baszkul két lehetőséged van: egy **választékos** (ahalera különleges segédigével) és egy **közvetlen** (*ahal* szokásos segédigével). Az A2 szinten érdemes mindkettőt felismerni.
@@ -97,14 +77,14 @@ A legegyszerűbb, és ezt fogod a legtöbbet hallani:
 |---|---|
 | El tudsz jönni? | *Etorri **ahal zara**?* |
 | Bemehetek? | *Sartu **ahal naiz**?* |
-| Tudsz nekem segíteni? | *Lagundu **ahal didazu**?* |
+| Meg tudod nézni? | *Ikusi **ahal duzu**?* |
 | Beszélhetünk veled? | *Hitz egin **ahal dugu** zurekin?* |
 
-> Írásban vagy választékosabb nyelvhasználatban az **ahal izan** alak jelenik meg: *etorri ahal izango da*, *jakin ahal izan dut*. Az élő beszédben az *ahal* + segédige működik.
+> Az *Ahal* nem változtatja az alakját: a befejezett és a jövő időhöz **izan / izango** járul hozzá: *jakin ahal izan dut* (meg tudtam tudni), *etorri ahal izango da* (el tud majd jönni). Lentebb látod.
 
 ## 2. lehetőség: a "valódi" ahalera — *dezaket / naiteke*
 
-Ez a lehetőség (potenciális) mód szintetikus alakja. Két sorozata van, attól függően, hogy az ige tárgyas vagy tárgyatlan.
+Ez maga a lehetőség (potenciális) mód, külön segédigével. Két sorozata van, attól függően, hogy az ige tárgyas vagy tárgyatlan.
 
 ### Tárgyas igék (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ Ez a lehetőség (potenciális) mód szintetikus alakja. Két sorozata van, att�
 >
 > *Hori egia izan daiteke.* — Ez igaz lehet.
 
-## A szintetikus formula
+## A formula a lehetőség segédigéjével
 
 | Típus | Szerkezet | Példa |
 |---|---|---|
 | Tárgyas | partizipio (a jellegzetes végződés nélkül) + *dezaket* stb. | *Liburua **irakur dezakezu*** (el tudod olvasni a könyvet) |
-| Tárgyatlan | partizipio + *naiteke* stb. | *Etor **zaitezke**?* (el tudsz jönni?) |
+| Tárgyatlan | partizipio (a jellegzetes végső végződés nélkül) + *naiteke* stb. | *Etor **zaitezke**?* (el tudsz jönni?) |
 
-> **Helyesírási részlet:** az ahalerában egyes igéknél a partizipio "csonkítva" jelenik meg: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. A végső -i lemarad. Ez jellegzetes formai jegy.
+> **Az ige töve:** az ahalerában a partizipio "csonkítva" jelenik meg (ez a tő, vagy *aditzoina*): lemarad az *-i* végződés (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), és a *-tu / -du* is (*ulertu → uler*, *hartu → har*, *saldu → sal*); az *-n* végűek nem változnak (*jan → jan*, *egin → egin*). Ez jellegzetes formai jegy.
 
 ## *Ezin* — nem tudni
 
 A lehetőség tagadásának saját szava van: **ezin**.
 
-> **ezin + partizipioa + segédige**
+> **ezin + segédige + ige**
 
 | Magyar | Euskera |
 |---|---|
-| Nem tudok eljönni | *Ezin **dut etorri*** (NOR-NORK) vagy *Ezin **naiz etorri*** (NOR) |
+| Nem tudok eljönni | *Ezin **naiz etorri*** |
 | Nem tudok elmenni | *Ezin naiz joan* |
 | Ezt nem teheted | *Ezin duzu hori egin* |
 | Nem tudtam aludni | *Ezin nuen lo egin* |
 | Nem lehet tudni | *Ezin da jakin* |
 | Nem tudunk várni | *Ezin dugu itxaron* |
 
-> Az *ezin* az alany után áll, és partizipio + segédige követi. Nagyon termékeny.
+> Az *Ezin* a segédige elé kerül (mint az *ez*), az ige pedig mögé: *ezin naiz joan*. A segédige a főigéé: *naiz* a *joan, etorri* igéknél; *dut* az *egin, ikusi* igéknél. Nagyon termékeny.
 
 ## Múlt időben: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ A lehetőség tagadásának saját szava van: **ezin**.
 ## Módbeli vagy segédige: a "meg tudod csinálni" három formája
 
 1. **Közvetlen:** *Egin ahal duzu.* — A legtermészetesebb a beszédben.
-2. **Szintetikus:** *Egin dezakezu.* — Választékosabb vagy írott.
+2. **A lehetőség segédigéjével:** *Egin dezakezu.* — Választékosabb vagy írott.
 3. **Tagadó, ezin-nel:** *Ezin duzu egin.* — "Nem tudod megcsinálni".
 
 Mindhárom együtt él. Az A2 szinten az első kettőt használd, és mindegyiket ismerd fel.
@@ -192,7 +172,7 @@ Mindhárom együtt él. Az A2 szinten az első kettőt használd, és mindegyike
 
 ## Hétköznapi példák
 
-- *Lagundu ahal didazu, mesedez?* — Tudnál segíteni?
+- *Lagunduko didazu, mesedez?* — Segítesz, kérlek? (szívességkérésre a jövő időt használják, nem az *ahal* alakot)
 - *Bihar ezin naiz etorri.* — Holnap nem tudok eljönni.
 - *Hau uler dezaket.* — Ezt meg tudom érteni.
 - *Ezin duzu hori egin.* — Ezt nem teheted meg.
@@ -207,4 +187,4 @@ Mindhárom együtt él. Az A2 szinten az első kettőt használd, és mindegyike
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Pedagógiai megjegyzés:** az A2 szinten a leghasznosabb, ha jól kezeled az *ezin dut/naiz* alakot a "nem tudok" jelentésre, és az *ahal duzu?* kérdést. A szintetikus alakokat (*dezaket, naiteke*) az olvasással fokozatosan beépíted. A B1 egység elmélyíti őket.
+> **Pedagógiai megjegyzés:** az A2 szinten a leghasznosabb, ha jól kezeled az *ezin dut* / *ezin naiz etorri* alakot a "nem tudok" jelentésre, és az *ahal duzu?* kérdést. Az ahalera alakjait (*dezaket, naiteke*) az olvasással fokozatosan beépíted. A B1 egység elmélyíti őket.

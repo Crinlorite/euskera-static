@@ -25,12 +25,12 @@ exercises:
   type: multiple-choice
   prompt: Quieres decir "Estoy cansada". ¿Cuál es la forma natural?
   options:
-  - Ni nekatua naiz
+  - Ni nekatuta naiz
   - Ni nekatuta nago
   - Ni nekatuan nago
   - Ni nekatua dut
   answer: 1
-  explanation: Para un estado pasajero ("hoy estoy cansada") usa *egon* + *nekatuta* (sin `-a` final).
+  explanation: Para un estado pasajero ("hoy estoy cansada") usa *egon* + *nekatuta* (sin `-a` final). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* es incorrecto.
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contenta)
@@ -115,11 +115,11 @@ En euskera hay dos verbos que reparten de otra manera lo que en castellano decim
 | zuek | **zaudete** | estáis |
 | haiek | **daude** | están |
 
-> Fíjate que ya has visto algunas de estas formas: en *zer moduz?* la respuesta natural es *ondo nago* ("estoy bien"). Las terminaciones se parecen a las de *izan* (*-zu* / *-zue* / *-de*) pero la raíz es distinta (`nag-`, `daud-`).
+> Con estas formas ya puedes contestar a *zer moduz?* con una frase entera: *ondo nago* ("estoy bien"). Empiezan igual que las de *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero el resto es distinto.
 
 ## Estados típicos: sin -a final
 
-La gran trampa: cuando un adjetivo va con **egon**, **NO** lleva la `-a` final. Compara:
+La gran trampa: las palabras de estado que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** llevan la `-a` final. Compara:
 
 - **Izan** (cualidad estable): *Ni alegre soy* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estado pasajero): *Yo estoy contenta hoy* → *Ni pozik nago.* (sin `-a`)
@@ -136,7 +136,7 @@ La gran trampa: cuando un adjetivo va con **egon**, **NO** lleva la `-a` final. 
 | *ondo* | bien |
 | *gaizki* | mal |
 
-> Algunos de estos llevan formas terminadas en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); otros son adverbios (*ondo*, *gaizki*); otros directamente palabras invariables (*haserre*, *triste*). Ninguno lleva la `-a` típica de los adjetivos con *izan*.
+> Algunos de estos llevan formas terminadas en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); otros son adverbios (*ondo*, *gaizki*); otros son adjetivos usados sin artículo, como adverbios (*haserre*, *triste*, *lasai*, *urduri*). Ninguno lleva la `-a` típica de los adjetivos con *izan*. No es una regla general de *egon*: con otros adjetivos sí oirás la `-a`, sobre todo en Hegoalde (*Gazia dago zopa* — "la sopa está salada"; *Oso ona dago* — "está muy bueno").
 
 ## Frases típicas
 

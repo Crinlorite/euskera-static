@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: '"1990ean jaio nintzen Gasteizen" înseamnă…'
+  prompt: "\"1990ean jaio nintzen Gasteizen\" înseamnă…"
   options:
-  - În 1990 locuiam în Vitoria
-  - M-am născut în 1990 în Vitoria
-  - M-am mutat în Vitoria în 1990
-  - Am lucrat în Vitoria până în 1990
+    - "În 1990 locuiam în Vitoria"
+    - "M-am născut în 1990 în Vitoria"
+    - "M-am mutat în Vitoria în 1990"
+    - "Am lucrat în Vitoria până în 1990"
   answer: 1
-  explanation: '*Jaio* = a se naște: jaio nintzen = m-am născut. Cu anul la inesiv: 1990**ean** (în 1990).'
+  explanation: "*Jaio* = a se naște: jaio nintzen = m-am născut. Cu anul la inesiv: 1990**ean** (în 1990; *hamar* se termină în consoană: compară cu 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Care este ORDINEA naturală a unei biografii?
@@ -109,7 +109,7 @@ Ultima unitate a nivelului — cea în care **legăm firele**. Începem cu proba
 
 ## Datele și epocile
 
-> *1990**ean** jaio nintzen.* — M-am născut în 1990. (an + -ean)
+> *1990**ean** jaio nintzen.* — M-am născut în 1990. (an + *-ean* dacă numărul se termină în consoană când îl citești, ca 1990ean; *-an* dacă se termină în vocală, ca 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — În tinerețe a locuit în Pamplona.
 >

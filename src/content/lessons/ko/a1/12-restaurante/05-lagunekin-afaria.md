@@ -151,7 +151,7 @@ exercises:
 >
 > — *Bigarrenerako, niretzat legatza saltsan.*
 >
-> — *Niri, txuleta. Eta edateko, ardo gorria botila bat, mesedez.*
+> — *Niri, txuleta. Eta edateko, botila bat ardo beltz, mesedez.*
 
 ## 4. 음식에 대해 이야기하기
 

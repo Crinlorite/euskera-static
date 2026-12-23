@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Per dir "vine" (a una persona, informal) en basc, quina forma fas servir?
+  prompt: "Per dir \"vine\" a una persona (zu) en basc, quina forma fas servir?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* és la forma sintètica de l''imperatiu d''*etorri* (venir) per a *zu*. És la forma natural en ordres i peticions.'
+  explanation: "*Zatoz* és la forma sintètica de l'imperatiu d'*etorri* (venir) per a *zu*. És la forma natural en ordres i peticions."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" vol dir…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'L''imperatiu afirmatiu més usat es forma simplement amb el participi: *hartu* (pren), *eseri* (seu). El "si us plau" és *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Passa'm l'aigua, si us plau = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "dona''m" (forma de l''imperatiu NOR-NORI-NORK amb *eman*, dirigit a *zu* i a *niri*).'
+  prompt: "Dona'm l'aigua, si us plau = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"dona'm\" (forma de l'imperatiu NOR-NORI-NORK amb *eman*, dirigit a *zu* i a *niri*). També val el participi sol: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Alguns verbs molt freqüents tenen formes sintètiques específiques per a l'imp
 |---|---|---|
 | *etorri* (venir) | **Zatoz** | **Zatozte** |
 | *joan* (anar) | **Zoaz** | **Zoazte** |
-| *ekarri* (portar) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (portar) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (endur-se) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (estar) | **Egon** / **Lasai** (tranquil!) | **Egon** |
+| *egon* (estar) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ L'imperatiu és la forma estàndard en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nota cultural:** en basc el to **manaire** de l'imperatiu s'atenua amb l'entonació i el context, no tantes vegades amb perífrasis ("podries..."). Acompanyar l'ordre amb *mesedez* o amb un somriure sol ser suficient. Si vols una cosa més cortesa, digues *eman ahal didazu...?* (em pots donar...?).
+> **Nota cultural:** en basc el to **manaire** de l'imperatiu s'atenua amb l'entonació i el context, no tantes vegades amb perífrasis ("podries..."). Acompanyar l'ordre amb *mesedez* o amb un somriure sol ser suficient. Si vols una cosa més cortesa, pregunta en futur: *emango didazu...?* / *emango al didazu...?* (em dones...?, em donaràs...?).

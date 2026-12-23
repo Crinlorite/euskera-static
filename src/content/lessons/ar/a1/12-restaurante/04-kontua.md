@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — يحاسب؛ *al* — أداة استفهام؛ *didazu* — "(أنت) لي". صيغة مهذبة.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"هل يمكنني الدفع بالبطاقة؟" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — يدفع. *Ordain dezaket?* — "هل يمكنني أن أدفع؟".'
+  prompt: "\"هل يمكنني الدفع بالبطاقة؟\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — يدفع. *Ordain dezaket?* — \"هل يمكنني أن أدفع؟\". وتصلح أيضًا *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"ليس لدي فكة (صرف)" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — "لدي" (من الفعل *eduki*). مع النفي + المفعول به غير المعرّف ← *kanbio**rik***.'
+  prompt: "\"ليس لدي فكة (صرف)\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — \"لدي\" (من الفعل *eduki*)؛ وتصلح أيضًا *dut*. مع النفي + المفعول به غير المعرّف ← *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

@@ -22,14 +22,14 @@ exercises:
   explanation: ユニット04の *-egi* (*gehiegi*/*gutxiegi*) をサイズに適用します。handi**egi**a = 大きすぎる、txiki**egi**a = 小さすぎる。
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: 何かを返品してお金を取り戻したいとき、こう言います…
+  prompt: "何かを返品してお金を取り戻したいとき、こう言います…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = お金を返す。*Itzuli* はこのレッスンの花形動詞で、「返す」と「戻る」の両方の意味があります。'
+  explanation: "*Dirua itzuliko didazue?* = お金を返してくれますか？*Itzuli* はこのレッスンの花形動詞で、「返す」と「戻る」の両方の意味があります。注意：*Dirua itzuli nahi nuke* は「（私が）お金を返したい」になります。"
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: 何かを交換または返品するために、ほとんどの場合、…を求められます。
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = レシート／領収書。レシートなくして楽園（返品）なし。'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: このズボンを試着してもいいですか？ = *praka hauek ___ ditzaket?*
-  answers:
-  - probatu
-  explanation: '*Probatu* = 試着する。可能形（ahalera）では、*probatu **ditzaket*** となります（複数形："praka" は複数形で使われます）。'
+  prompt: "このズボンを試着してもいいですか？ = *praka hauek ___ ditzaket?*"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = 試着する。可能形（ahalera）では、*probatu **ditzaket***、語幹なら **proba ditzaket** となります（複数形：\"praka\" は複数形で使われます）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: 小さいです。交換したいです = *txikia geratzen zait; ___ nahi dut.*
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: 試着する
-  - eu: probalekua
-    es: 試着室
-  - eu: neurria / talla
-    es: サイズ
-  - eu: ondo geratzen zait
-    es: （サイズが）合います
-  - eu: txikiegia
-    es: 小さすぎる
-  - eu: handiegia
-    es: 大きすぎる
-  - eu: aldatu
-    es: 交換する
-  - eu: itzuli
-    es: 返品する
-  - eu: dirua itzuli
-    es: 返金する
-  - eu: tiketa
-    es: レシート
-  - eu: merkealdiak
-    es: セール
-  - eu: deskontua
-    es: 割引
-  - eu: beste kolore batean
-    es: 別の色で
-  - eu: akats bat dauka
-    es: 欠陥がある
+    - { eu: "probatu", es: "試着する" }
+    - { eu: "probagela", es: "試着室" }
+    - { eu: "neurria / talla", es: "サイズ" }
+    - { eu: "ondo geratzen zait", es: "（サイズが）合います" }
+    - { eu: "txikiegia", es: "小さすぎる" }
+    - { eu: "handiegia", es: "大きすぎる" }
+    - { eu: "aldatu", es: "交換する" }
+    - { eu: "itzuli", es: "返品する" }
+    - { eu: "dirua itzuli", es: "返金する" }
+    - { eu: "tiketa", es: "レシート" }
+    - { eu: "merkealdiak", es: "セール" }
+    - { eu: "deskontua", es: "割引" }
+    - { eu: "beste kolore batean", es: "別の色で" }
+    - { eu: "akats bat dauka", es: "欠陥がある" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 | 日本語 | バスク語 |
 |---|---|
 | 試着してもいいですか？ | *Probatu dezaket?* |
-| 試着室 | *probalekua* |
+| 試着室 | *probagela* |
 | サイズ | *neurria / talla* |
 | サイズはいくつ？ | *Zein neurri erabiltzen duzu?* |
 | 似合う／似合わない | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 
 ## セールと価格（ちょっとした復習）
 
-> ***Merkealdiak** daude: dena **%50ean**!* — セール中です！全品50%オフ！
+> ***Merkealdiak** daude: dena **% 50ean**!* — セール中です！全品50%オフ！
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — 割引で、たったの19.95ユーロです。
 >

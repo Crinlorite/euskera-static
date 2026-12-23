@@ -93,7 +93,7 @@ exercises:
 
 Tu connais déjà le **passé récent** (*joan naiz*, *jan dut*) du niveau A1. En A2, tu franchis une étape décisive : le **passé complet** (*iragan burutua*). C'est l'équivalent du « j'ai été / je fus / j'ai fait / je fis » que tu utilises pour raconter des faits terminés, lointains ou déjà distants dans le temps.
 
-Cette première leçon se concentre sur les verbes NOR : **izan** et **egon** au passé.
+Cette première leçon se concentre sur les verbes NOR : **izan** et **egon** au passé. Attention : *nintzen, zinen, zen…* est en plus l'auxiliaire avec lequel se forme le passé accompli des verbes NOR : **participe + nintzen** (*joan nintzen* = je suis allé, *etorri zen* = il/elle est venu, *egon ginen* = nous sommes restés).
 
 ## Passé de *izan* (être)
 
@@ -106,7 +106,7 @@ Cette première leçon se concentre sur les verbes NOR : **izan** et **egon** au
 | zuek | **zineten** | vous étiez / vous fûtes |
 | haiek | **ziren** | ils/elles étaient / furent |
 
-> Astuce : le **n** final apparaît dans toutes les formes (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). C'est la marque classique du passé en basque.
+> Astuce : le **n** final apparaît dans toutes les formes (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). C'est la marque classique du passé en basque.
 
 ## Passé de *egon* (être) — synthétique
 
@@ -114,14 +114,14 @@ Cette première leçon se concentre sur les verbes NOR : **izan** et **egon** au
 
 | Pronom | Passé | Français |
 |---|---|---|
-| ni | **nengoen** | j'étais / je fus |
-| zu | **zeunden** | tu étais / tu fus |
-| hura | **zegoen** | il/elle était / fut |
-| gu | **geunden** | nous étions / nous fûmes |
-| zuek | **zeundeten** | vous étiez / vous fûtes |
-| haiek | **zeuden** | ils/elles étaient / furent |
+| ni | **nengoen** | j'étais |
+| zu | **zeunden** | tu étais |
+| hura | **zegoen** | il/elle était |
+| gu | **geunden** | nous étions |
+| zuek | **zeundeten** | vous étiez |
+| haiek | **zeuden** | ils/elles étaient |
 
-> Dans la langue de tous les jours, il est aussi correct d'utiliser **egon nintzen / egon zen** etc., avec l'auxiliaire. Les formes synthétiques ont un son plus soutenu ou littéraire, mais tu les entendras souvent.
+> Attention : *nengoen* signifie « j'étais » (comment ou où j'étais à ce moment-là). Pour « je suis resté » (fait clos), on utilise le participe + auxiliaire : **egon nintzen / egon zen**, etc. Compare : *Atzo etxean **nengoen**, eta telefonoak jo zuen* (hier, j'étais à la maison et le téléphone a sonné) / *Atzo egun osoan etxean **egon nintzen*** (hier, je suis resté à la maison toute la journée).
 
 ## Distinction : *izan* au passé vs *egon* au passé
 
@@ -171,6 +171,6 @@ Comme au présent : **ez** avant le verbe.
 
 ## Mini-texte
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Remarque :** dans ce passage cohabitent *zen* (il/elle était), *zegoen* (il/elle était/se trouvait) et d'autres formes que nous verrons dans les prochaines leçons. C'est le cœur de l'unité 2 : assembler les formes du passé pour raconter.

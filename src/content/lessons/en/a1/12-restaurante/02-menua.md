@@ -130,7 +130,7 @@ The waiter usually asks:
 Salads, soups, and legumes are common:
 
 - *entsalada mistoa* — mixed salad
-- *errusiar entsalada* — Russian salad
+- *entsalada errusiarra* — Russian salad
 - *zopa* — soup
 - *porrusalda* — leek and potato soup
 - *babarrunak* — beans
@@ -160,7 +160,8 @@ Classic desserts in Basque jatetxeak:
 
 ## Edariak (drinks)
 
-- *ardo gorria / beltza* — red wine
+- *ardo beltza* — red wine
+- *ardo gorria* — rosé or claret
 - *ardo zuria* — white wine
 - *garagardoa* — beer
 - *sagardoa* — cider

@@ -128,9 +128,9 @@ A kiindulópont nevéhez kapcsolódik. A minta a végződéshez igazodik:
 |---|---|---|
 | -a (eredendő, *eskola*) | + tik | eskola → **eskolatik** |
 | Magánhangzó végső -a nélkül (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Mássalhangzó (*Madril*, *lan*) | + (e)tik vagy + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Mássalhangzó (*Madril*, *lan*) | + etik; helyneveknél + tik is (+ dik -n vagy -l után) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> Figyelem: mássalhangzó után mindkét változat létezik (*Madriletik* / *Madrildik*), és mindkettő elfogadott. Az `-etik` alak sztenderdebb, és írásban kisebb kockázattal jár.
+> Figyelem: a mássalhangzóra végződő helyneveknél mindkét változat létezik (*Madriletik* / *Madrildik*), és mindkettő helyes; a norma egyiket sem részesíti előnyben. A köznevek csak az `-etik` alakot fogadják el (*lanetik*), úgyhogy ez az alak sosem téved.
 
 ## Példák
 
@@ -146,7 +146,7 @@ A kiindulópont nevéhez kapcsolódik. A minta a végződéshez igazodik:
 Nagyon gyakori, hogy egyetlen mondatban kombináljuk a kettőt: **"honnan hová"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — A repülő Bilbaóból Madridba megy.
-- **Autobusa Iruñetik Tutera doa.** — A busz Pamplonából Tudelába megy.
+- **Autobusa Iruñetik Tuterara doa.** — A busz Pamplonából Tudelába megy.
 - **Idoia bankutik supermerkatura doa.** — Idoia a bankból a szupermarketbe megy.
 
 Az általános kérdés a **Nondik nora?**: "honnan hová?".
@@ -185,4 +185,4 @@ A három távolságnak is van NONDIK alakja:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Én is a szupermarketbe megyek! Menjünk együtt.
 
-> **Elkerülendő tipikus hibák:** összekeverni a *Bilbon* (Bilbaóban) alakot a *Bilbora* (Bilbaóba) vagy a *Bilbotik* (Bilbaóból) alakkal. A NONDIK esetnél pedig ne feledd: magánhangzó után `-tik` jön, mássalhangzó után közbeékelődik egy `-e-`, vagy elfogadott a `-dik` is. Gyakorold a három toldalékot ugyanazzal a szóval: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Ha már automatikusan megy, megvan.
+> **Elkerülendő tipikus hibák:** összekeverni a *Bilbon* (Bilbaóban) alakot a *Bilbora* (Bilbaóba) vagy a *Bilbotik* (Bilbaóból) alakkal. A NONDIK esetnél pedig ne feledd: magánhangzó után `-tik` jön, mássalhangzó után közbeékelődik egy `-e-` (a -n vagy -l végű helyneveknél a `-dik` is elfogadott: *Madrildik*). Gyakorold a három toldalékot ugyanazzal a szóval: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Ha már automatikusan megy, megvan.

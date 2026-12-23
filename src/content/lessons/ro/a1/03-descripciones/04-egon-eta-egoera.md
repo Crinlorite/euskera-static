@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "sunt / mă aflu". Verbul *egon* are propria conjugare, diferită de *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Vrei să spui "Sunt obosită". Care este forma firească?
+  prompt: "Vrei să spui \"Sunt obosită\". Care este forma firească?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Pentru o stare trecătoare ("azi sunt obosită") folosește *egon* + *nekatuta* (fără `-a` la final).
+  explanation: "Pentru o stare trecătoare (\"azi sunt obosită\") folosește *egon* + *nekatuta* (fără `-a` la final). Cu *izan* s-ar spune *nekatua naiz*; *nekatuta naiz* este incorect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen este mulțumită)
@@ -115,11 +115,11 @@ exercises:
 | zuek | **zaudete** | sunteți |
 | haiek | **daude** | sunt (ei/ele) |
 
-> Observă că ai văzut deja unele dintre aceste forme: la *zer moduz?* răspunsul firesc este *ondo nago* ("sunt bine"). Terminațiile seamănă cu cele ale lui *izan* (*-zu* / *-zue* / *-de*), dar rădăcina este diferită (`nag-`, `daud-`).
+> Cu aceste forme poți deja răspunde la *zer moduz?* cu o propoziție întreagă: *ondo nago* ("sunt bine"). Încep la fel ca cele ale lui *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), dar restul este diferit.
 
 ## Stări tipice: fără -a final
 
-Marea capcană: când un adjectiv merge cu **egon**, **NU** are `-a` la final. Compară:
+Marea capcană: cuvintele de stare care merg cu **egon** (*pozik*, *nekatuta*, *lasai*…) **NU** au `-a` la final. Compară:
 
 - **Izan** (însușire stabilă): *Sunt veselă* → *Ni alai**a** naiz.* (cu `-a`)
 - **Egon** (stare trecătoare): *Azi sunt mulțumită* → *Ni pozik nago.* (fără `-a`)
@@ -136,7 +136,7 @@ Marea capcană: când un adjectiv merge cu **egon**, **NU** are `-a` la final. C
 | *ondo* | bine |
 | *gaizki* | rău |
 
-> Unele dintre acestea au forme terminate în `-ik` (*pozik*, *gaixorik*) sau `-ta` (*nekatuta*, *ezkonduta*); altele sunt adverbe (*ondo*, *gaizki*); altele sunt direct cuvinte invariabile (*haserre*, *triste*). Niciunul nu are `-a`-ul tipic adjectivelor cu *izan*.
+> Unele dintre acestea au forme terminate în `-ik` (*pozik*, *gaixorik*) sau `-ta` (*nekatuta*, *ezkonduta*); altele sunt adverbe (*ondo*, *gaizki*); altele sunt adjective folosite fără articol, ca adverbe (*haserre*, *triste*, *lasai*, *urduri*). Niciunul nu are `-a`-ul tipic adjectivelor cu *izan*. Nu este o regulă generală a lui *egon*: cu alte adjective da, vei auzi `-a`, mai ales în Hegoalde (*Gazia dago zopa* — "supa este sărată"; *Oso ona dago* — "este foarte bun").
 
 ## Propoziții tipice
 

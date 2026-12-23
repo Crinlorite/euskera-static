@@ -128,7 +128,7 @@ A fórmula básica é **(referencia)-(r)en + posición**. A referencia toma o xe
 | **elizaren atzean** | detrás da igrexa |
 | **parkearen ondoan** | ao lado do parque |
 | **kutxaren barruan** | dentro da caixa |
-| **bi mendien artean** | entre dous montes |
+| **bi mendien artean** | entre os dous montes |
 
 Patrón: a referencia vai primeiro, **logo** a posición. É exactamente ao revés que o galego.
 
@@ -142,7 +142,7 @@ Patrón: a referencia vai primeiro, **logo** a posición. É exactamente ao rev�
 
 ## Adverbios de lugar: hemen / hor / han
 
-Para sinalar de forma rápida hai tres adverbios — e, ollo, son **tres distancias**, igual que en galego (aquí / aí / alí):
+Para sinalar de forma rápida hai tres adverbios — son **tres distancias**, as mesmas que en galego (*aquí / aí / alí*):
 
 | Euskera | Galego | Cando |
 |---|---|---|

@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota*（巴斯克回力球）在 *frontoia*（回力球场）进行。其他的选项是：游泳、自行车和赛艇。'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: 我每周训练两次 = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = 训练（也可以用 *entrenatu*）。*Astean bitan* = 每周两次。'
+  prompt: "我每周训练两次 = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = 训练；搭配 NOR：entrenatzen naiz。*Astean bitan* = 每周两次。"
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: 我游泳游得很好 = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = 游泳；与 *jakin* 连用：igeri dakit（我会游泳）。就像 *hitz egiten dakit* 一样——用 JAKIN 表示技能。'
+  prompt: "我游泳游得很好 = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = 游泳；与 *jakin* 连用：igeri dakit（我会游泳）；也可以说 *igerian dakit*。就像 *hitz egiten dakit* 一样——用 JAKIN 表示技能。"
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ exercises:
 |---|---|
 | *pilota* | 巴斯克回力球，在 *frontoia*（回力球场）进行 |
 | *arrauna* | 赛艇——*traineras*（一种传统赛艇）和“海螺旗”帆船赛 |
-| *herri kirolak* | 乡村运动：*aizkora*（伐木）、*harri-jasotzea*（举石）、*soka-tira*（拔河） |
+| *herri kirolak* | 乡村运动：*aizkora*（伐木）、*harri-jasotzea*（举石）、*sokatira*（拔河） |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — 周六镇上的回力球场有回力球比赛。
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — 九月我们去看帆船赛：为我们镇上的赛艇队加油！
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — 九月我们去看帆船赛：为我们镇上的赛艇队加油！
 
 ## 练习：动词
 

@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* ve d''*arrain* (peix). El sufix *-ra* indica destí: "vaig a la peixateria".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: La carnisseria = ___ (paraula completa, en singular amb l'article).
-  answers:
-  - harategia
-  - Harategia
-  explanation: D'*haragi* (carn) + *-tegi* (lloc, variant de *-degi*) + *-a* (article).
+  prompt: "La carnisseria = ___ (paraula completa, en singular amb l'article)."
+  answers: ["harategia", "Harategia"]
+  explanation: "D'*haragi* (carn) + *-tegi* (lloc; en algunes paraules, rere *n* o *l*, és *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ Quan vas a comprar a Euskal Herria, cada producte sol tenir la seva botiga espec
 | *hipermerkatua* | hipermercat | grans superfícies |
 | *azoka* / *plaza* | mercat / plaça | diverses parades |
 
-## La pista amagada: *-degi*
+## La pista amagada: *-tegi* / *-degi*
 
-Molts noms de botiga acaben en **-degi**, un sufix antic que significa "lloc on hi ha…":
+Molts noms de botiga acaben en **-tegi** (o **-degi** rere *n* o *l*, com a *okindegi* i *arrandegi*), un sufix antic que significa "lloc on hi ha…":
 
 - *ogi* (pa) → **okindegia** (forn de pa)
 - *haragi* (carn) → **harategia** (carnisseria)
 - *arrain* (peix) → **arrandegia** (peixateria)
 - *gozo* (dolç) → **gozotegia** (pastisseria)
 
-> Quan descobreixis el patró *-degi*, podràs reconèixer altres botigues encara que no les hagis vist abans.
+> Quan descobreixis el patró *-tegi* / *-degi*, podràs reconèixer altres botigues encara que no les hagis vist abans.
 
 ## Altres llocs útils
 

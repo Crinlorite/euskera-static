@@ -36,47 +36,31 @@ exercises:
   explanation: 否定句 + 不定宾语时，使用部分格 *-rik*：**ogi-rik**。
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: “一共多少钱？” = Zenbat da ___?
-  answers:
-  - dena
-  explanation: '*Dena* 的意思是“全部”。'
+  prompt: "“一共多少钱？” = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* 的意思是“全部”。"
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 询问他们是否有某种商品：“你们有牛奶吗？” = Esne___ ba(d)aukazue?
-  answers:
-  - rik
-  explanation: 询问存在性且宾语不定 = 部分格 **-rik** (esne**rik**)。
+  prompt: "询问他们是否有某种商品：“你们有牛奶吗？” = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "询问存在性且宾语不定 = 部分格 **-rik** (esne**rik**)。"
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: 购物清单
-  - eu: Zer behar dugu?
-    es: 我们需要什么？
-  - eu: Ez dago ogirik
-    es: 没有面包
-  - eu: Esnerik ba(d)aukazue?
-    es: 你们有牛奶吗？
-  - eu: Bai, badago
-    es: 是的，有
-  - eu: Ez, ez dago
-    es: 不，没有
-  - eu: Erosketak egitera noa
-    es: 我要去购物
-  - eu: barazkiak
-    es: 蔬菜
-  - eu: frutak
-    es: 水果
-  - eu: haragia
-    es: 肉
-  - eu: arraina
-    es: 鱼
-  - eu: esnea
-    es: 牛奶
-  - eu: ogia
-    es: 面包
-  - eu: arrautzak
-    es: 鸡蛋
+    - { eu: "erosketa-zerrenda", es: "购物清单" }
+    - { eu: "Zer behar dugu?", es: "我们需要什么？" }
+    - { eu: "Ez dago ogirik", es: "没有面包" }
+    - { eu: "Esnerik badaukazue?", es: "你们有牛奶吗？" }
+    - { eu: "Bai, badago", es: "是的，有" }
+    - { eu: "Ez, ez dago", es: "不，没有" }
+    - { eu: "Erosketak egitera noa", es: "我要去购物" }
+    - { eu: "barazkiak", es: "蔬菜" }
+    - { eu: "frutak", es: "水果" }
+    - { eu: "haragia", es: "肉" }
+    - { eu: "arraina", es: "鱼" }
+    - { eu: "esnea", es: "牛奶" }
+    - { eu: "ogia", es: "面包" }
+    - { eu: "arrautzak", es: "鸡蛋" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ exercises:
 
 - *Ogi**rik** baduzu?* — 你有面包吗？
 - *Sagar**rik** ba al duzue?* — 你们有苹果吗？
-- *Esne**rik** behar dugu.* — 我们需要牛奶。
+- *Esne**rik** behar al dugu?* — 我们需要牛奶吗？
 
 表示“没有”时：
 
 - *Ez dago ogi**rik**.* — 没有面包。
 - *Ez daukat sagar**rik**.* — 我没有苹果。
 
-> 部分格 `-rik` 总是用于不确定的数量和否定句中。商品的形式不带冠词 (*ogi**rik***，而不是 *ogiarik*)。
+> 部分格 `-rik` 用于疑问句和否定句中的不定事物；肯定时则回到冠词（*Esnea behar dugu* — “我们需要牛奶”）。商品的形式不带冠词 (*ogi**rik***，而不是 *ogiarik*)。
 
 ## 在不同商店间分配购物任务
 

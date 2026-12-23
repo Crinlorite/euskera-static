@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" vol dir…'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" vol dir…"
   options:
-  - He comprat un regal d'un amic
-  - He comprat un regal per a un amic
-  - He comprat un regal amb un amic
-  - He comprat un regal per un amic
+    - "He comprat un regal de l'amic"
+    - "He comprat un regal per a l'amic"
+    - "He comprat un regal amb l'amic"
+    - "He comprat un regal per l'amic"
   answer: 1
-  explanation: 'El sufix *-rentzat* és el cas destinatiu: "per a X". *Lagunarentzat* = per a l''amic.'
+  explanation: "El sufix *-rentzat* és el cas destinatiu: \"per a X\". *Lagunarentzat* = per a l'amic."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Què significa "Bilboraino joan zen"?
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* indica una direcció aproximada ("cap a"). *Mendirantz* = cap a la muntanya.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: Per culpa de l'amic = lagun___ .
-  answers:
-  - arengatik
-  explanation: Cas motivatiu NORENGATIK = -engatik. *Lagunarengatik* = per (causa de) l'amic.
+  prompt: "Per culpa de l'amic = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "Cas motivatiu NORENGATIK. En singular val amb o sense *-ren-*: *lagunarengatik* = *lagunagatik* = per (causa de) l'amic. En plural, *-engatik*: *lagunengatik* = pels amics."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: per a (destinatari, NORENTZAT)
-  - eu: -(r)aino
-    es: fins a (NORAINO)
-  - eu: -(r)antz
-    es: cap a (NORANTZ)
-  - eu: -engatik
-    es: per causa de (NORENGATIK)
-  - eu: -(e)ko
-    es: de (lloc/temps, NONGO/NOIZKO)
-  - eu: niretzat
-    es: per a mi
-  - eu: guretzat
-    es: per a nosaltres
-  - eu: mendira arte = mendiraino
-    es: fins a la muntanya
-  - eu: etxerantz
-    es: cap a casa
-  - eu: zergatik
-    es: per què? (motiu)
-  - eu: Bilboko
-    es: de Bilbao (atributiu)
-  - eu: gaurko
-    es: d'avui
-  - eu: atzoko
-    es: d'ahir
+    - { eu: "-(r)entzat", es: "per a (destinatari, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "fins a (NORAINO)" }
+    - { eu: "-(r)antz", es: "cap a (NORANTZ)" }
+    - { eu: "-engatik", es: "per causa de (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "de (lloc/temps, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "per a mi" }
+    - { eu: "guretzat", es: "per a nosaltres" }
+    - { eu: "mendiraino", es: "fins a la muntanya" }
+    - { eu: "etxerantz", es: "cap a casa" }
+    - { eu: "zergatik", es: "per què? (motiu)" }
+    - { eu: "Bilboko", es: "de Bilbao (atributiu)" }
+    - { eu: "gaurko", es: "d'avui" }
+    - { eu: "atzoko", es: "d'ahir" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Aquesta lliçó integradora repassa **quatre declinacions noves** que l'A2 afege
 
 | Substantiu | Forma | Català |
 |---|---|---|
-| niretzat | *niretzat* | per a mi |
-| zuretzat | *zuretzat* | per a tu |
-| beretzat / harentzat | *beretzat* | per a ell/ella |
-| guretzat | *guretzat* | per a nosaltres |
-| zuentzat | *zuentzat* | per a vosaltres |
-| haientzat | *haientzat* | per a ells/elles |
+| ni | *niretzat* | per a mi |
+| zu | *zuretzat* | per a tu |
+| bera / hura | *beretzat* / *harentzat* | per a ell/ella |
+| gu | *guretzat* | per a nosaltres |
+| zuek | *zuentzat* | per a vosaltres |
+| haiek | *haientzat* | per a ells/elles |
 | Lander | *Landerrentzat* | per a en Lander |
 | la mare | *amarentzat* | per a la mare |
 | els amics | *lagunentzat* | per als amics |
@@ -142,7 +128,7 @@ Aquesta lliçó integradora repassa **quatre declinacions noves** que l'A2 afege
 | Cap a la muntanya | *mendi**rantz*** |
 | Cap a casa | *etxe**rantz*** |
 | Cap al sud | *hego**rantz*** |
-| Cap a tu | *zu**rantz*** |
+| Cap a tu | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Em vaig dirigir cap a casa.
 >
@@ -156,9 +142,9 @@ Per preguntar el motiu: **zergatik?** (per què?). Per respondre amb un substant
 
 | Substantiu | Forma | Català |
 |---|---|---|
-| nigatik | *nigatik* | per mi (causa) |
-| zugatik | *zugatik* | per tu |
-| beragatik / harengatik | *beragatik* | per ell/ella |
+| ni | *nigatik* | per mi (causa) |
+| zu | *zugatik* | per tu |
+| bera / hura | *beragatik* / *harengatik* | per ell/ella |
 | Lander | *Landerrengatik* | per en Lander |
 | la mare | *amarengatik* | per la mare |
 | l'amor | *maitasunarengatik* | per l'amor |
@@ -170,7 +156,7 @@ Per preguntar el motiu: **zergatik?** (per què?). Per respondre amb un substant
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Per què ho has fet? — Per tu.
 
-> **Nota:** distingeix *-engatik* (causa: "per culpa de") de *-rentzat* (destinatari: "per a"). En català també es distingeixen («per» / «per a»), igual que en basc.
+> **Nota:** distingeix *-engatik* (causa: "per", "per culpa de") de *-rentzat* (destinatari: "per a"). Coincideix amb el català: *zuregatik egin dut* = ho he fet **per** tu; *zuretzat egin dut* = ho he fet **per a** tu.
 
 ## NONGO / NOIZKO — de quin lloc / moment
 
@@ -184,7 +170,7 @@ Ja vas veure *NON* (-an: a) a l'A1. **NONGO** i **NOIZKO** converteixen un lloc 
 | L'examen **de** demà | *Bihar**ko** azterketa* |
 | La festa **de** juliol | *Uztaileko jaia* |
 
-> És el cas **NONGO/NOIZKO** (-ko / -tako darrere de consonant): "d'on" / "de quan" en sentit atributiu.
+> És el cas **NONGO/NOIZKO** (-ko rere vocal: *Bilboko, etxeko*; -eko rere consonant: *uztaileko*; amb adverbis, -ko o -go: *gaurko, oraingo*): "d'on" / "de quan" en sentit atributiu.
 
 | Forma | Per a què |
 |---|---|
@@ -206,7 +192,7 @@ Ja vas veure *NON* (-an: a) a l'A1. **NONGO** i **NOIZKO** converteixen un lloc 
 | NORANTZ | -rantz | cap a on? | *etxerantz* |
 | NORENGATIK | -engatik | per causa de qui/què? | *euriagatik* |
 | NONGO | -ko | d'on (atribut)? | *Donostiako* |
-| NOIZKO | -ko / -tako | de quan? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | de quan? | *gaurko, atzoko, oraingo* |
 
 ## Mini-text integrador
 
@@ -231,9 +217,9 @@ Ara ja domines tots els casos bàsics:
 | NORAINO | fins on? | -raino | *etxeraino* |
 | NORANTZ | cap a on? | -rantz | *etxerantz* |
 | NORENGATIK | per qui? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumental | -z | *etxez* |
+| ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitiu (negació) | -rik | *etxerik (ez dago)* |
 
-> **Repte A2:** escriu una frase amb cada cas fent servir el substantiu *Garazi*. Veuràs com funciona tota la maquinària del basc en una sola persona.
+> **Repte A2:** escriu una frase amb cada cas fent servir el substantiu *herri* (poble). Veuràs com funciona tota la maquinària del basc en una sola paraula.
 
 > **Nota pedagògica:** aquestes declinacions són la "porta al B1": si les domines, ja pots construir frases riques en informació (destí, motiu, atribut, direcció). Al B1 s'aprofundeixen els usos abstractes i se n'afegeixen algunes més (instrumental amb valor causal, partitiu estès).

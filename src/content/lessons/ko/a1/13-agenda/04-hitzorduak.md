@@ -99,7 +99,7 @@ exercises:
 |---|---|
 | *hitzordua* | 약속 (누군가와 시간을 정하는 것) |
 | *bilera* | 회의 |
-| *errebisioa* | 검진 (병원, 치과) |
+| *osasun-azterketa* | 건강 검진 |
 | *medikua* | 의사 |
 | *dentista* | 치과 의사 |
 | *kontsulta* | 진료, 상담 |
@@ -110,7 +110,7 @@ exercises:
 
 - **Bilera dut.** — 회의가 있어요.
 - **Hitzordua dut medikuarekin.** — 의사와 약속이 있어요.
-- **Errebisioa du semearekin.** — 그는 아들과 함께 검진이 있어요.
+- **Osasun-azterketa du semearekin.** — 그는 아들과 함께 건강 검진이 있어요.
 
 > 시간을 명시하고 싶다면 문장 앞이나 뒤에 덧붙이면 됩니다: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ exercises:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## `-elako`로 이유 말하기
+## `-(e)lako`로 이유 말하기
 
-무언가를 거절할 때는 이유를 설명하기 위해 접미사 **-elako**(왜냐하면)를 사용하는 것이 자연스럽습니다:
+무언가를 거절할 때는 활용된 동사에 붙는 접미사 **-(e)lako**(왜냐하면)로 이유를 설명하는 것이 자연스럽습니다(*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — 안 돼요, 일해야 **하거든요**.
+- *Ezin dut, lan egin behar duda**lako**.* — 안 돼요, 일해야 **하거든요**.
 - *Ezin dut, gaixorik nago**elako**.* — 안 돼요, 아**프거든요**.
-- *Ezin dut, amarekin egon behar du**dalako**.* — 안 돼요, 엄마랑 같이 있어야 **하거든요**.
+- *Ezin dut, amarekin egon behar duda**lako**.* — 안 돼요, 엄마랑 같이 있어야 **하거든요**.
 
 > **문화 노트:** 바스크어 학교(*euskaltegi*)나 격식 있는 상황에서는 *hitzordua*를 구체적인 약속(병원, 미용실 등)에 사용합니다. 친구들 사이에서는 공식적인 약속임을 강조하고 싶을 때를 제외하고는 *hitzordua*라는 단어 없이 *geratu* + *-ekin*을 사용하는 것이 더 자연스럽습니다.

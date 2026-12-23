@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Чтобы представить пожилую соседку, которая живёт одна, какой порядок наиболее естественен?
+  prompt: "Чтобы представить пожилую соседку, которая живёт одна, какой порядок наиболее естественен?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Сначала вы представляете (*Hau X da*), затем добавляете данные (*Bera Y da*), и в конце рассказываете, что она делает (*Bera Z egiten du*).
+  explanation: "Сначала вы представляете (*Hau X da*), затем добавляете данные (*Bera Y da*), и в конце рассказываете, что она делает (*Berak Z egiten du*)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" означает…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = пенсионер 75 лет. Структура: "X-eko Y" указывает на возраст/атрибут + существительное.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Мои соседи симпатичные = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" или "jatorrak" — это два наиболее употребительных прилагательных для обозначения "симпатичные/приятные" во множественном числе.'
+  prompt: "Мои соседи симпатичные = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" или \"jatorrak\" — это два наиболее употребительных прилагательных для обозначения \"симпатичные/приятные\" во множественном числе. Подходит и \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

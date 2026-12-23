@@ -14,18 +14,12 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-  - eu: bakarrik
-    es: sol/a
-  - eu: lagunarekin
-    es: amb un/a amic/ga
-  - eu: gurasoekin
-    es: amb els pares
-  - eu: bikotekidearekin
-    es: amb la parella
-  - eu: anaiarekin
-    es: amb un germà
-  - eu: pisukideekin
-    es: amb companys de pis
+    - { eu: "bakarrik", es: "sol/a" }
+    - { eu: "lagunarekin", es: "amb el/la amic/ga" }
+    - { eu: "gurasoekin", es: "amb els pares" }
+    - { eu: "bikotekidearekin", es: "amb la parella" }
+    - { eu: "anaiarekin", es: "amb el germà" }
+    - { eu: "pisukideekin", es: "amb companys de pis" }
 - id: ex-09-04-mc1
   type: multiple-choice
   prompt: El sufix -rekin (sociatiu) significa…
@@ -55,34 +49,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: Amb qui vius?
-  - eu: bakarrik bizi naiz
-    es: visc sol/a
-  - eu: gurasoekin bizi naiz
-    es: visc amb els meus pares
-  - eu: lagunarekin bizi naiz
-    es: visc amb un/a amic/ga
-  - eu: lagunekin bizi naiz
-    es: visc amb els meus amics
-  - eu: bikotekidearekin
-    es: amb la meva parella
-  - eu: senarrarekin
-    es: amb el meu marit
-  - eu: emaztearekin
-    es: amb la meva dona
-  - eu: anaiarekin / arrebarekin
-    es: amb el meu germà / la meva germana
-  - eu: pisukidea
-    es: company/a de pis
-  - eu: txakurrarekin
-    es: amb el gos
-  - eu: katuarekin
-    es: amb el gat
-  - eu: alokairuan bizi naiz
-    es: visc de lloguer
-  - eu: nire pisua da
-    es: és el meu pis (en propietat)
+    - { eu: "Norekin bizi zara?", es: "Amb qui vius?" }
+    - { eu: "bakarrik bizi naiz", es: "visc sol/a" }
+    - { eu: "gurasoekin bizi naiz", es: "visc amb els meus pares" }
+    - { eu: "lagunarekin bizi naiz", es: "visc amb el meu amic/ga" }
+    - { eu: "lagunekin bizi naiz", es: "visc amb els meus amics" }
+    - { eu: "bikotekidearekin", es: "amb la meva parella" }
+    - { eu: "senarrarekin", es: "amb el meu marit" }
+    - { eu: "emaztearekin", es: "amb la meva dona" }
+    - { eu: "anaiarekin / arrebarekin", es: "amb el meu germà / la meva germana" }
+    - { eu: "pisukidea", es: "company/a de pis" }
+    - { eu: "txakurrarekin", es: "amb el gos" }
+    - { eu: "katuarekin", es: "amb el gat" }
+    - { eu: "alokairuan bizi naiz", es: "visc de lloguer" }
+    - { eu: "nire pisua da", es: "és el meu pis (en propietat)" }
 ---
 
 Una de les preguntes bàsiques per a conèixer algú és **Norekin bizi zara?** — «Amb qui vius?». La resposta fa servir el sufix **`-(r)ekin`**, anomenat **sociatiu**, que és el «amb» de companyia en basc.
@@ -99,7 +79,7 @@ S'afegeix al substantiu, ja amb el seu article:
 | txakurra (el gos) | **txakurrarekin** | amb el gos |
 | bikotekidea (la parella) | **bikotekidearekin** | amb la parella |
 
-> Amb noms propis i amb *bat* s'afegeix **-(e)kin** directament, sense article: *Miren + ekin → Mirenekin* (amb Miren), *lagun batekin* (amb un amic).
+> Amb noms propis i amb *bat* s'afegeix **-(r)ekin** directament, sense article (*-ekin* rere consonant, *-rekin* rere vocal): *Miren + ekin → Mirenekin* (amb Miren), *Ane + rekin → Anerekin* (amb Ane), *lagun batekin* (amb un amic).
 
 ## Plural
 
@@ -137,7 +117,7 @@ Si vius sense companyia, no cal fer servir `-rekin`:
 
 ## Conversa tipus
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

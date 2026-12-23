@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* è la formula breve e molto frequente per "quant''è?" alla fine della spesa.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"Il chilo sta a 5 euro" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: Per i prezzi "a X euro" si usa l'inessivo plurale *eurotan* ("in euro").
+  prompt: "\"Il chilo sta a 5 euro\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "Per i prezzi \"a X euro\" si usa l'inessivo senza articolo, perché c'è un numero davanti: *eurotan* (\"in euro\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ Ci sono due strutture frequenti:
 - **Kiloa X eurotan dago** — Il chilo sta a X euro.
    - *Kiloa hamar eurotan dago.* → Il chilo sta a 10 euro.
 
-> *Eurotan* è "in euro" (inessivo plurale). Nel parlato quotidiano è anche molto comune sentire semplicemente "*Hamar euro*" senza verbo, proprio come in italiano.
+> *Eurotan* è "in euro" (inessivo senza articolo, per il numero che lo precede). Nel parlato quotidiano è anche molto comune sentire semplicemente "*Hamar euro*" senza verbo, proprio come in italiano.
 
 ## Se ti sembra caro o economico
 

@@ -32,14 +32,14 @@ exercises:
   explanation: 'Moviment + **-tzera**: ikastera etorri naiz (he vingut A aprendre), bazkaltzera noa (vaig A dinar).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"He vingut a ajudar-te" = …'
+  prompt: "\"He vingut a ajudar-te\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (moviment) + laguntz**era** = he vingut a ajudar(-te). Les altres: "és per a ajudar-te", "et vaig ajudar" i "m''estàs ajudant tu a mi".'
+  explanation: "Etorri (moviment) + laguntz**era** = he vingut a ajudar(-te). Les altres: \"és per a ajudar-te\", \"et vaig ajudar\" i \"m'estàs ajudant tu a mi\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Necessito ulleres per a llegir = betaurrekoak behar ditut ___.

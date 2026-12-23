@@ -93,7 +93,7 @@ exercises:
 
 You already know the **recent past** (*joan naiz*, *jan dut*) from A1. In A2 you take a decisive step: the **complete past** (*iragan burutua*). It's the equivalent of "I was / I did / I said" that you use to narrate closed, distant, or long-past events.
 
-This first lesson focuses on NOR verbs: **izan** and **egon** in the past tense.
+This first lesson focuses on NOR verbs: **izan** and **egon** in the past tense. Watch out: *nintzen, zinen, zen…* is also the auxiliary used to form the full past of NOR verbs: **participle + nintzen** (*joan nintzen* = I went, *etorri zen* = he/she came, *egon ginen* = we were).
 
 ## Past tense of *izan* (to be)
 
@@ -106,7 +106,7 @@ This first lesson focuses on NOR verbs: **izan** and **egon** in the past tense.
 | zuek | **zineten** | you (pl.) were |
 | haiek | **ziren** | they were |
 
-> Tip: the final **n** appears in all forms (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). It's the classic mark of the past tense in Basque.
+> Tip: the final **n** appears in all forms (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). It's the classic mark of the past tense in Basque.
 
 ## Past tense of *egon* (to be) — synthetic
 
@@ -121,7 +121,7 @@ This first lesson focuses on NOR verbs: **izan** and **egon** in the past tense.
 | zuek | **zeundeten** | you (pl.) were |
 | haiek | **zeuden** | they were |
 
-> In everyday speech, it's also valid to use **egon nintzen / egon zen** etc., with an auxiliary. The synthetic forms sound more polished or literary, but you will hear them a lot.
+> Watch out: *nengoen* is "I was" (how or where someone was at that moment). For a completed stay, use the participle + auxiliary: **egon nintzen / egon zen**, and so on. Compare: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (yesterday I was at home and the phone rang) / *Atzo egun osoan etxean **egon nintzen*** (yesterday I was at home all day).
 
 ## Distinction: past *izan* vs. past *egon*
 
@@ -171,6 +171,6 @@ Just like in the present tense: **ez** before the verb.
 
 ## Mini-text
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Note:** in this passage, *zen* (was) and *zegoen* (was) coexist, along with other forms we will see in the next lessons. That is the heart of unit 2: weaving together past forms to narrate.

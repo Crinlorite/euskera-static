@@ -39,10 +39,9 @@ exercises:
   explanation: 'Mivel a tárgy többes számú (sarrerak), a segédige is többes számba kerül: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Landernek piros autója volt = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: Az *Eduki* szintetikus múlt ideje, egyes szám harmadik személy = *zeukan*.
+  prompt: "Landernek piros autója volt = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "Az *Eduki* szintetikus múlt ideje, egyes szám harmadik személy = *zeukan*. Helyes a *zuen* is (az *ukan*ból)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Ez a lecke a múlt időt a **NOR-NORK** (tárgyas: én …-t, te …-t, ő …-t
 | zuek | **zenuten** | ti …-t |
 | haiek | **zuten** | ők …-t |
 
-> Az alakok **mindig -n végűek**, és az első betű jelöli a személyt: **n-** (én), **z-** (te/ti/ők), **g-** (mi).
+> Az alakok **mindig -n végűek**, és az első betű jelöli a személyt: **n-** (én), **z-** (te, ő, ti, ők), **g-** (mi).
 
 ## Többes számú tárgy — *nituen*
 
@@ -142,10 +141,10 @@ Két nagyon gyakori ige múlt időben is **szintetikus** alakot tart meg, akárc
 
 | Névmás | Alak | Magyar |
 |---|---|---|
-| ni | **neukan** | nekem volt |
-| zu | **zeneukan** | neked volt |
-| hura | **zeukan** | neki volt |
-| gu | **geneukan** | nekünk volt |
+| nik | **neukan** | nekem volt |
+| zuk | **zeneukan** | neked volt |
+| hark | **zeukan** | neki volt |
+| guk | **geneukan** | nekünk volt |
 | zuek | **zeneukaten** | nektek volt |
 | haiek | **zeukaten** | nekik volt |
 
@@ -153,10 +152,10 @@ Két nagyon gyakori ige múlt időben is **szintetikus** alakot tart meg, akárc
 
 | Névmás | Alak | Magyar |
 |---|---|---|
-| ni | **nekien** | tudtam |
-| zu | **zenekien** | tudtad |
-| hura | **zekien** | tudta |
-| gu | **genekien** | tudtuk |
+| nik | **nekien** | tudtam |
+| zuk | **zenekien** | tudtad |
+| hark | **zekien** | tudta |
+| guk | **genekien** | tudtuk |
 | zuek | **zenekiten** | tudtátok |
 | haiek | **zekiten** | tudták |
 
@@ -182,7 +181,7 @@ Két nagyon gyakori ige múlt időben is **szintetikus** alakot tart meg, akárc
 >
 > *Ez genituen sarrerak erosi.* — Nem vettük meg a jegyeket.
 
-> Ha a tárgy tagadott, általában partitívuszban áll: *filmik, ezer, txikirik*. Ez ugyanaz a *-rik*, amelyet az A1-ben láttál.
+> Ha egy tagadó mondat tárgya határozatlan, általában partitívuszban áll (**-ik** mássalhangzó után, **-rik** magánhangzó után): *filmik*, *ogirik*. Az *Ezer* ("semmi") nem kap toldalékot: ez a tagadások és kérdések saját névmása. Ez ugyanaz a partitívusz, amelyet az A1-ben láttál.
 
 ## Mini-elbeszélés
 

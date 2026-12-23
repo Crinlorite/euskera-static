@@ -46,14 +46,14 @@ exercises:
   explanation: Vosati = zuek; era forma deth vèrb ei "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: Com ditzes "Jo non sò estudiant"?
+  prompt: "Com ditzes \"Jo non sò estudiant\"?"
   options:
-  - Ni ikaslea naiz
-  - Ni ez naiz ikaslea
-  - Ez ni ikaslea naiz
-  - Ni ikaslea ez naiz
+    - "Ni ikaslea naiz"
+    - "Ni ez naiz ikaslea"
+    - "Ez ni ikaslea naiz"
+    - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: 'En basc era negacion va: SUBJÈCTE + ez + VÈRB + atribut.'
+  explanation: "En basc era negacion va: SUBJÈCTE + ez + VÈRB + atribut."
 ---
 
 En basc estandard (*euskara batua*) i a sèt pronoms personaus:

@@ -35,10 +35,9 @@ exercises:
   explanation: 「Ez dago + X-rik」=「Xはありません」。分格の -rik は、否定文で不特定の名詞と共に使われます。
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: はい、あります = Bai, ___.
-  answers:
-  - badago
-  explanation: 「Badago」=「bai dago」の融合形：「ba al dago…?」に対する典型的な肯定の返事です。
+  prompt: "はい、あります = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "「Badago」=「bai dago」の融合形：「ba al dago…?」に対する典型的な肯定の返事です。複数なら「badaude」、そして「bada」も使えます。"
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 否定：ここにパン屋はありません = Hemen ez dago okindegi___.
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 「dago」と「badago」の主な違い：
+  prompt: "「dago」と「badago」の主な違い："
   options:
-  - dago = あります; badago = ありますか？ または はい、あります
-  - 違いはありません
-  - dago は現在形、badago は過去形です
-  - badago は複数形のみです
+    - "dago = あります; badago = ありますか？ または はい、あります"
+    - "違いはありません"
+    - "dago は現在形、badago は過去形です"
+    - "badago は複数形のみです"
   answer: 0
-  explanation: 「Dago」は中立的な「あります」です。「Bada(go)」は存在・有無のニュアンスを加えます。典型的には疑問文（Ba al dago?）や肯定の返事（Bai, badago）で使われます。
+  explanation: "「Dago」は中立的な「あります」です。「Ba-」は動詞にくっつく「はい」です。そのため、はい／いいえの疑問（Ba al dago?）や肯定の返事（Bai, badago）に現れ、何かがあるかどうかを言うときによく使われます。"
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: そのバルはどこにありますか？
 ---
 
-**存在**（「近所に薬局はありますか？」）と**所在**（「薬局はマヨール通りにあります」）は、二つの異なる意味です。バスク語ではこの二つを明確に区別し、これは早めに定着させたいポイントです。
+**存在**（「近所に薬局はありますか？」）と**所在**（「薬局はマヨール通りにあります」）は、二つの異なる意味です。バスク語では両方に同じ動詞 *egon* を使いますが、文の形によってこの二つを明確に区別します。これは早めに定着させたいポイントです。
 
 ## 存在 vs 所在
 
 | 概念 | バスク語のパターン | 例 |
 |---|---|---|
-| **存在**（「ある」） | **bada(go)** + 名詞の分格 | *Auzoan **badago** tabernarik?* — 近所にバルはありますか？ |
+| **存在**（「ある」） | **bada(go)** + 名詞（質問では部分格、肯定では *bat* か数） | *Auzoan **badago** tabernarik?* — 近所にバルはありますか？ |
 | **所在**（「〜にある」） | 具体的な名詞 + 場所 + **dago** | *Taberna kalean **dago***. — バルは通りにあります。 |
 
 何かが**存在するかどうか**（どこにあるかではなく、あるかどうか）を尋ねるときは、**bada(go)** を使ったパターンを使います。
@@ -166,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **記憶のヒント：** *存在*を表すには、「**ba**」（=「ある」）+ dago/daudeと考えましょう。*所在*を表すには、通常の *dago*/*daude* だけを考えます。そして `-rik` は、不特定の何かについて言ったり尋ねたりするときに、ほぼ必ず現れます。
+> **記憶のヒント：** *存在*を表すには、「**ba**」（動詞にくっつく「はい」：*badago* = 「はい、ある」）+ dago/daudeと考えましょう。*所在*を表すには、通常の *dago*/*daude* だけを考えます。そして `-rik` は質問と否定に現れ、動詞は常に単数です（*Ba al dago tabernarik?*、*Ez dago tabernarik*）。肯定では *bat* か数を使います（*taberna bat badago*）。

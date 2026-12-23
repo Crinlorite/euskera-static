@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = matin ; avec le locatif "-ean" : « le matin ».'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Vous voulez dire « à huit heures du matin ». Comment le dites-vous ?
+  prompt: "Vous voulez dire « huit heures du matin ». Comment le dites-vous ?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'Pour préciser matin/après-midi, on place la partie de la journée avec le suffixe "-(e)ko" avant l''heure : *goizeko zortziak* (huit heures du matin).'
+  explanation: "Pour préciser matin/après-midi, on place la partie de la journée avec le suffixe \"-(e)ko\" avant l'heure : *goizeko zortziak* (huit heures du matin)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: L'après-midi = ___ (complétez le mot).

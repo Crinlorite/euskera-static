@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (literauments: "eth des onze") ei aguest esmorzar de mieg maitin, un costum fòrça basc.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Minjar (vèrb) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = minjar. Fòrma basica der infinitiu.'
+  prompt: "Minjar (vèrb) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = minjar (en generau). Fòrma basica der infinitiu. Entà era minjada deth miei dia tanben vau *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Béuer (vèrb) = ___.

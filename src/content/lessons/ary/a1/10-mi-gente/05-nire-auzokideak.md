@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: باش تقدم جارة كبيرة فالعمر ساكنة بوحدها، أشنو هو الترتيب لي طبيعي كثر؟
+  prompt: "باش تقدم جارة كبيرة فالعمر ساكنة بوحدها، أشنو هو الترتيب لي طبيعي كثر؟"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: اللول كتقدم (Hau X da)، من بعد كتزيد معلومات (Bera Y da)، وفالأخير كتقول شنو كدير (Bera Z egiten du).
+  explanation: "اللول كتقدم (Hau X da)، من بعد كتزيد معلومات (Bera Y da)، وفالأخير كتقول شنو كدير (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" معناها…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = متقاعد عندو 75 عام. البنية: "X-eko Y" كتبين العمر/صفة + اسم.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: الجيران ديالي ظراف = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" ولا "jatorrak" هوما جوج الصفات لي كيتستعملو بزاف بمعنى "ظراف/زوينين فالتعامل" فالجمع.'
+  prompt: "الجيران ديالي ظراف = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" ولا \"jatorrak\" هوما جوج الصفات لي كيتستعملو بزاف بمعنى \"ظراف/زوينين فالتعامل\" فالجمع. وحتى \"sinpatikoak\" صالحة."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

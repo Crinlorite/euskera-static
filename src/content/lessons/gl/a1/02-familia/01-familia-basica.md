@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: pai
-  - eu: ama
-    es: nai
-  - eu: anaia
-    es: irmán (dun home ou dunha muller)
-  - eu: arreba
-    es: irmá (dita por un home)
-  - eu: ahizpa
-    es: irmá (dita por unha muller)
-  - eu: seme
-    es: fillo
-  - eu: alaba
-    es: filla
+    - { eu: "aita", es: "pai" }
+    - { eu: "ama", es: "nai" }
+    - { eu: "anaia", es: "irmán (dun home ou dunha muller)" }
+    - { eu: "arreba", es: "irmá (dun home)" }
+    - { eu: "ahizpa", es: "irmá (dunha muller)" }
+    - { eu: "seme", es: "fillo" }
+    - { eu: "alaba", es: "filla" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen ten unha irmá. Como se di "irmá" desde o punto de vista de Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: irmáns e irmás
 ---
 
-O éuscaro ten unha particularidade moi interesante no vocabulario familiar: **a palabra para "irmá" depende de quen fale**.
+O éuscaro ten unha particularidade moi interesante no vocabulario familiar: **a palabra para "irmá" depende de se é irmá dun home ou dunha muller**.
 
 ## Vocabulario base
 
@@ -75,9 +68,9 @@ O éuscaro ten unha particularidade moi interesante no vocabulario familiar: **a
 
 ## O detalle de "irmán/irmá"
 
-- **anaia** — irmán (dino tanto homes coma mulleres)
-- **arreba** — irmá, **dita por un home**
-- **ahizpa** — irmá, **dita por unha muller**
+- **anaia** — irmán (dun home ou dunha muller)
+- **arreba** — irmá **dun home**
+- **ahizpa** — irmá **dunha muller**
 
 Polo tanto:
 
@@ -86,6 +79,8 @@ Polo tanto:
 > **Maialen** di: *"Nire ahizpa Naia da."* (A miña irmá é Naia.)
 >
 > Tanto Egoitz coma Maialen din: *"Nire anaia Hodei da."* (O meu irmán é Hodei.)
+>
+> O que conta é de quen é irmá, non quen fala: da irmá de Egoitz todos din *arreba*; da de Maialen, *ahizpa*.
 
 Isto reflicte unha distinción moi antiga do éuscaro. Non ten equivalente directo en galego e apréndese co uso. Se te equivocas ao principio, non pasa nada — todo o mundo te entenderá.
 

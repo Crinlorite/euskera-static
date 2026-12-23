@@ -22,14 +22,14 @@ exercises:
   explanation: '*-egi* bu unites 04 (gehiegi/gutxiegi) ci tàyya: handi**egi**a = mag na lool; txiki**egi**a = tuuti na lool.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Bëgg nga delloo mbir te jot sa xaalis. Wax nga…
+  prompt: "Bëgg nga delloo mbir te jot sa xaalis. Wax nga…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = delloo xaalis. *Itzuli* mooy jëf bu njàng bi: delloo te dellu.'
+  explanation: "*Dirua itzuliko didazue?* = dingeen ma delloo xaalis bi? *Itzuli* mooy jëf bu njàng bi: delloo te dellu. Moytul: *Dirua itzuli nahi nuke* mooy \"(man) bëgg naa delloo xaalis bi\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Ngir soppi walla delloo mbir, lu nekk, ñu lay laaj…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = tike bi. Ñakk tike, amul paradi (amul delloo).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Mën naa lambatu pàntaloŋ yii? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = lambatu. Ak ahalera: probatu **ditzaket** (plireer: yére «praka» ci plireer la).'
+  prompt: "Mën naa lambatu pàntaloŋ yii? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = lambatu. Ak ahalera: probatu **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Tuuti na ma; bëgg naa ko soppi = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: lambatu
-  - eu: probalekua
-    es: néegu lambatu
-  - eu: neurria / talla
-    es: tàyya bi
-  - eu: ondo geratzen zait
-    es: dëpp na ma bu baax
-  - eu: txikiegia
-    es: tuuti na lool
-  - eu: handiegia
-    es: mag na lool
-  - eu: aldatu
-    es: soppi
-  - eu: itzuli
-    es: delloo
-  - eu: dirua itzuli
-    es: delloo xaalis
-  - eu: tiketa
-    es: tike bi
-  - eu: merkealdiak
-    es: solde yi
-  - eu: deskontua
-    es: wàññi bi
-  - eu: beste kolore batean
-    es: ci beneen melo
-  - eu: akats bat dauka
-    es: am na njuumte
+    - { eu: "probatu", es: "lambatu" }
+    - { eu: "probagela", es: "néegu lambatu" }
+    - { eu: "neurria / talla", es: "tàyya bi" }
+    - { eu: "ondo geratzen zait", es: "dëpp na ma bu baax" }
+    - { eu: "txikiegia", es: "tuuti na lool" }
+    - { eu: "handiegia", es: "mag na lool" }
+    - { eu: "aldatu", es: "soppi" }
+    - { eu: "itzuli", es: "delloo" }
+    - { eu: "dirua itzuli", es: "delloo xaalis" }
+    - { eu: "tiketa", es: "tike bi" }
+    - { eu: "merkealdiak", es: "solde yi" }
+    - { eu: "deskontua", es: "wàññi bi" }
+    - { eu: "beste kolore batean", es: "ci beneen melo" }
+    - { eu: "akats bat dauka", es: "am na njuumte" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: lambatu yére, xe
 | Wolof | Euskera |
 |---|---|
 | Mën naa ko lambatu? | *Probatu dezaket?* |
-| Néegu lambatu | *probalekua* |
+| Néegu lambatu | *probagela* |
 | Tàyya bi | *neurria / talla* |
 | Ban tàyya nga jëfandikoo? | *Zein neurri erabiltzen duzu?* |
 | Dëpp na ma bu baax / bu bon | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: lambatu yére, xe
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Xoolal NOR-NORI-NORK bu lëkk: *itzuliko didazue* (dinañu ma ko delloo), *itzul
 
 ## Solde ak njëg (seetati ak xiff)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Solde am na: lépp ci %50!
+> ***Merkealdiak** daude: dena **% 50ean**!* — Solde am na: lépp ci %50!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Ak wàññi bi, 19,95 euro rekk.
 >

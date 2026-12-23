@@ -41,14 +41,14 @@ exercises:
   explanation: 「*Jo ezkerrera*」（左に曲がれ）+ 場所を表す「*-an*」：「*semaforoan*」（信号で）。
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: 「*Zeharkatu*」の意味は…
+  prompt: "「*Zeharkatu*」の意味は…"
   options:
-  - まっすぐ進む
-  - 渡る
-  - 曲がる
-  - 上る
+    - "まっすぐ進む"
+    - "渡る"
+    - "曲がる"
+    - "上る"
   answer: 1
-  explanation: 「*zehar*」（〜を横切って）から来ています。「*Zeharkatu kalea / zebrabidea*」= 通りを渡る / 横断歩道を渡る。
+  explanation: "「*zehar*」（〜を横切って）から来ています。「*Zeharkatu kalea / zebra-bidea*」= 通りを渡る / 横断歩道を渡る。"
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: まっすぐ進め = ___ *aurrera*。
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: 左
-  - eu: eskuina
-    es: 右
-  - eu: aurrera
-    es: 前方へ
-  - eu: atzera
-    es: 後方へ
-  - eu: jo ezkerrera
-    es: 左に曲がる
-  - eu: jo eskuinera
-    es: 右に曲がる
-  - eu: segi aurrera
-    es: まっすぐ進む
-  - eu: jarraitu zuzen
-    es: まっすぐ進み続ける
-  - eu: zeharkatu
-    es: 渡る
-  - eu: zebrabidea
-    es: 横断歩道
-  - eu: semaforoa
-    es: 信号
-  - eu: bidegurutzea
-    es: 交差点
-  - eu: errepidea
-    es: 道路
-  - eu: kalea
-    es: 通り
-  - eu: aldapa
-    es: 坂
-  - eu: eskailerak
-    es: 階段
-  - eu: igo
-    es: 上る
-  - eu: jaitsi
-    es: 下る
-  - eu: gertu
-    es: 近い
-  - eu: urrun
-    es: 遠い
+    - { eu: "ezkerra", es: "左" }
+    - { eu: "eskuina", es: "右" }
+    - { eu: "aurrera", es: "前方へ" }
+    - { eu: "atzera", es: "後方へ" }
+    - { eu: "jo ezkerrera", es: "左に曲がる" }
+    - { eu: "jo eskuinera", es: "右に曲がる" }
+    - { eu: "segi aurrera", es: "まっすぐ進む" }
+    - { eu: "jarraitu zuzen", es: "まっすぐ進み続ける" }
+    - { eu: "zeharkatu", es: "渡る" }
+    - { eu: "zebra-bidea", es: "横断歩道" }
+    - { eu: "semaforoa", es: "信号" }
+    - { eu: "bidegurutzea", es: "交差点" }
+    - { eu: "errepidea", es: "道路" }
+    - { eu: "kalea", es: "通り" }
+    - { eu: "aldapa", es: "坂" }
+    - { eu: "eskailerak", es: "階段" }
+    - { eu: "igo", es: "上る" }
+    - { eu: "jaitsi", es: "下る" }
+    - { eu: "gertu", es: "近い" }
+    - { eu: "urrun", es: "遠い" }
 ---
 
 誰かに場所への行き方を尋ねられたり、自分が道に迷って尋ねたりするときには、いくつかの命令形の動詞と方向を示す副詞が必要になります。このレッスンでは、その基本をまとめます。
@@ -153,8 +133,8 @@ exercises:
 |---|---|
 | *semaforoa* | 信号 |
 | *bidegurutzea* | 交差点 |
-| *zebrabidea* | 横断歩道 |
-| *biribilgunea* / *errotonda* | ロータリー、環状交差点 |
+| *zebra-bidea* | 横断歩道 |
+| *biribilgunea* | ロータリー、環状交差点 |
 | *aldapa* | 坂 |
 | *eskailerak* | 階段 |
 | *zubia* | 橋 |
@@ -165,7 +145,7 @@ exercises:
 
 - **Jo ezkerrera bidegurutzean.** — 交差点を左に曲がってください。
 - **Segi aurrera semaforora arte.** — 信号までまっすぐ進んでください。
-- **Zeharkatu zebrabidea.** — 横断歩道を渡ってください。
+- **Zeharkatu zebra-bidea.** — 横断歩道を渡ってください。
 - **Igo eskailerak eta sartu eraikinean.** — 階段を上って、建物に入ってください。
 - **Jaitsi aldapa, eta gero jo eskuinera.** — 坂を下って、それから右に曲がってください。
 - **Egin atzera; gehiegi joan zara.** — 戻ってください。行き過ぎましたよ。
@@ -180,4 +160,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — はい、とても近いです。歩いて5分です。
 
-> **ヒント：** 多くの道案内は、命令形（*jo*, *segi*, *zeharkatu*）+ 接尾辞付きの場所（*ezkerrera*, *semaforora*, *zebrabidea*）という決まったパターンに従います。このパターンを覚えれば、パーツを組み合わせて長い指示を組み立てることができます。
+> **ヒント：** 多くの道案内は、命令形（*jo*, *segi*, *zeharkatu*）+ 接尾辞付きの場所（*ezkerrera*, *semaforora*, *zebra-bidea*）という決まったパターンに従います。このパターンを覚えれば、パーツを組み合わせて長い指示を組み立てることができます。

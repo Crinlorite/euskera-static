@@ -122,14 +122,14 @@ exercises:
 | الطرد | *paketea* |
 | الطابع | *zigilua* |
 | إرسال / استلام | *bidali / jaso* |
-| مسجل | *ziurtagiriarekin* |
+| مسجل | *ziurtatua* |
 | صندوق البريد | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — أريد إرسال هذا الطرد إلى بنبلونة. كم يكلف؟
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — عادي أم مسجل؟
+> *— **Arrunta ala ziurtatua**?* — عادي أم مسجل؟
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — ممتاز. وقّع هنا من فضلك.
 

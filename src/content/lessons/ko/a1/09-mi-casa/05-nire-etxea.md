@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = 몇, 얼마나, "gela" = 방, "ditu" = 가지고 있다 (복수 목적어).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: 우리 집은 밝다 = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = 밝은 ("argi" = 빛 + 풍부함을 나타내는 접미사 -tsu에서 유래).'
+  prompt: "우리 집은 밝다 = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = 밝은 (\"argi\" = 빛 + 풍부함을 나타내는 접미사 -tsu에서 유래). \"argia\"도 됩니다."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago"는 ...을 의미합니다.'
@@ -135,7 +134,7 @@ exercises:
 
 다음 순서에 따라 답하면서 자신만의 문단을 만들어 보세요:
 
-1. **Non bizi zara?** (어디에 사나요?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (어디에 사나요?) → 지명은 *X-(e)n bizi naiz*(*Bilbon*, *Gasteizen*), 보통 명사는 *X-(e)an bizi naiz*(*auzo lasai batean*).
 2. **Nolakoa da etxea?** (집은 어떤가요?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (방은 몇 개인가요?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (무엇이 있나요?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

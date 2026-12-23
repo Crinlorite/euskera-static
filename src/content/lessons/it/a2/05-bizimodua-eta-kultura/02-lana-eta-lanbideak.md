@@ -40,40 +40,23 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-  - eu: lana
-    es: il lavoro
-  - eu: lanbidea
-    es: il mestiere / la professione
-  - eu: soldata / lansaria
-    es: stipendio
-  - eu: lanaldia
-    es: orario di lavoro
-  - eu: lanaldi osokoa
-    es: tempo pieno
-  - eu: lanaldi erdikoa
-    es: part-time
-  - eu: lankidea
-    es: collega
-  - eu: nagusia
-    es: il capo / la capa
-  - eu: langilea
-    es: lavoratore / lavoratrice
-  - eu: enpresa
-    es: azienda
-  - eu: kontratua
-    es: contratto
-  - eu: oporrak
-    es: ferie
-  - eu: lan-elkarrizketa
-    es: colloquio di lavoro
-  - eu: curriculuma
-    es: CV
-  - eu: esperientzia
-    es: esperienza
-  - eu: lanpostua
-    es: posto di lavoro
-  - eu: lanbide elkargoa
-    es: ordine professionale
+    - { eu: "lana", es: "il lavoro" }
+    - { eu: "lanbidea", es: "il mestiere / la professione" }
+    - { eu: "soldata / lansaria", es: "stipendio" }
+    - { eu: "lanaldia", es: "orario di lavoro" }
+    - { eu: "lanaldi osoa", es: "tempo pieno" }
+    - { eu: "lanaldi erdia", es: "part-time" }
+    - { eu: "lankidea", es: "collega" }
+    - { eu: "nagusia", es: "il capo / la capa" }
+    - { eu: "langilea", es: "lavoratore / lavoratrice" }
+    - { eu: "enpresa", es: "azienda" }
+    - { eu: "kontratua", es: "contratto" }
+    - { eu: "oporrak", es: "ferie" }
+    - { eu: "lan-elkarrizketa", es: "colloquio di lavoro" }
+    - { eu: "curriculuma", es: "CV" }
+    - { eu: "esperientzia", es: "esperienza" }
+    - { eu: "lanpostua", es: "posto di lavoro" }
+    - { eu: "lanbide elkargoa", es: "ordine professionale" }
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
@@ -120,7 +103,7 @@ Il livello A1 copriva le professioni classiche (*medikua, ikaslea, irakaslea, su
 | Commesso/a | *saltzailea* |
 | Muratore | *igeltseroa* |
 | Idraulico/a | *iturgina* |
-| Elettricista | *elektrizista* |
+| Elettricista | *elektrikaria* |
 
 > **Consiglio:** molte professioni finiscono in **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Sono suffissi produttivi.
 

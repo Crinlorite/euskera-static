@@ -99,7 +99,7 @@ Kalendarz pełen jest spotkań i zobowiązań. Ta lekcja nauczy Cię, jak o nich
 |---|---|
 | *hitzordua* | umówione spotkanie, wizyta (umówiona na konkretną godzinę) |
 | *bilera* | spotkanie, zebranie |
-| *errebisioa* | kontrola (lekarska, dentystyczna) |
+| *osasun-azterketa* | kontrola lekarska |
 | *medikua* | lekarz |
 | *dentista* | dentysta |
 | *kontsulta* | konsultacja, wizyta |
@@ -110,7 +110,7 @@ Aby powiedzieć „mam X”, używa się czasownika *ukan* (`dut, du, dugu, ...`
 
 - **Bilera dut.** — Mam spotkanie.
 - **Hitzordua dut medikuarekin.** — Mam wizytę u lekarza.
-- **Errebisioa du semearekin.** — Ma kontrolę z synem.
+- **Osasun-azterketa du semearekin.** — Ma kontrolę lekarską z synem.
 
 > Jeśli chcesz podać godzinę, po prostu dodajesz ją na początku lub na końcu: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Typowe zwroty do ustalania szczegółów:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Podawanie wymówek z `-elako`
+## Podawanie wymówek z `-(e)lako`
 
-Kiedy czegoś odmawiasz, naturalne jest podanie powodu za pomocą sufiksu **-elako** (ponieważ):
+Kiedy czegoś odmawiasz, naturalne jest podanie powodu za pomocą sufiksu **-(e)lako** (ponieważ), który dokleja się do odmienionego czasownika (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Nie mogę, **ponieważ** muszę pracować.
+- *Ezin dut, lan egin behar duda**lako**.* — Nie mogę, **ponieważ** muszę pracować.
 - *Ezin dut, gaixorik nago**elako**.* — Nie mogę, **ponieważ** jestem chory/a.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Nie mogę, **ponieważ** muszę być z mamą.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Nie mogę, **ponieważ** muszę być z mamą.
 
 > **Wskazówka kulturowa:** w *euskaltegi* (szkołach języka baskijskiego) i w formalnych sytuacjach słowo *hitzordua* jest zarezerwowane dla konkretnych, umówionych wizyt (u lekarza, fryzjera). Wśród przyjaciół bardziej naturalne jest użycie *geratu* + *-ekin*, bez słowa *hitzordua*, chyba że chcesz podkreślić, że jest to coś formalnego.

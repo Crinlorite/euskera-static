@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "I am". The verb *egon* has its own conjugation, different from *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: You want to say "I am tired". What is the natural form?
+  prompt: "You want to say \"I am tired\". What is the natural form?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: For a temporary state ("today I am tired") use *egon* + *nekatuta* (without the final `-a`).
+  explanation: "For a temporary state (\"today I am tired\") use *egon* + *nekatuta* (without the final `-a`). With *izan* you would say *nekatua naiz*; *nekatuta naiz* is incorrect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen is happy)
@@ -115,11 +115,11 @@ In Basque there are two verbs where English uses just one. You already know **iz
 | zuek | **zaudete** | you (pl.) are |
 | haiek | **daude** | they are |
 
-> Notice you have already seen some of these forms: in *zer moduz?* the natural reply is *ondo nago* ("I am well"). The endings look like those of *izan* (*-zu* / *-zue* / *-de*) but the root is different (`nag-`, `daud-`).
+> With these forms you can already answer *zer moduz?* with a full sentence: *ondo nago* ("I am well"). They start the same way as those of *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), but the rest is different.
 
 ## Typical states: no final -a
 
-The big trap: when an adjective goes with **egon**, it does **NOT** take the final `-a`. Compare:
+The big trap: state words that go with **egon** (*pozik*, *nekatuta*, *lasai*…) do **NOT** take the final `-a`. Compare:
 
 - **Izan** (stable quality): *I am cheerful* → *Ni alai**a** naiz.* (with `-a`)
 - **Egon** (temporary state): *I am happy today* → *Ni pozik nago.* (without `-a`)
@@ -136,7 +136,7 @@ The big trap: when an adjective goes with **egon**, it does **NOT** take the fin
 | *ondo* | well |
 | *gaizki* | bad / unwell |
 
-> Some of these end in `-ik` (*pozik*, *gaixorik*) or `-ta` (*nekatuta*, *ezkonduta*); others are adverbs (*ondo*, *gaizki*); others are simply invariable words (*haserre*, *triste*). None of them takes the `-a` typical of adjectives with *izan*.
+> Some of these end in `-ik` (*pozik*, *gaixorik*) or `-ta` (*nekatuta*, *ezkonduta*); others are adverbs (*ondo*, *gaizki*); others are adjectives used without an article, like adverbs (*haserre*, *triste*, *lasai*, *urduri*). None of them takes the `-a` typical of adjectives with *izan*. This is not a general rule of *egon*: with other adjectives you will hear the `-a`, especially in Hegoalde (*Gazia dago zopa* — "the soup is salty"; *Oso ona dago* — "it's really good").
 
 ## Typical phrases
 

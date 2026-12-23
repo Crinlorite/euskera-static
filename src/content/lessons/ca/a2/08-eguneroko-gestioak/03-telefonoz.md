@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = equivocat: okerreko zenbakia = número equivocat. Ocupat seria *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Puc deixar un missatge? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = deixar un missatge. Amb el *dezaket* (puc) de l''ahalera que ja coneixes.'
+  prompt: "Puc deixar un missatge? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = deixar un missatge. Amb el *dezaket* (puc) de l'ahalera que ja coneixes, el verb va en arrel: **utz** dezaket (també s'admet *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Et trucaré més tard = geroago ___ dizut.
@@ -109,13 +108,13 @@ Parlar per telèfon en un altre idioma imposa: no veus la cara, no hi ha gestos.
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Fixa-t'hi: *esan behar diot* (li he de dir), *esango diot* (li diré), *deituko didala* (que em truqui) — el NOR-NORI-NORK de la unitat 03 manant al telèfon. Trucar és *deitu* + NORI: *deitu diot* (li he trucat), *deituko dizut* (et trucaré).
+Fixa-t'hi: *esan behar diot* (li he de dir), *esango diot* (li diré), *deitzeko* (que em truqui: els encàrrecs que són una petició van amb *-t(z)eko*; els que són una informació, amb *-la*, com *bilera bihar dela*) — el NOR-NORI-NORK de la unitat 03 manant al telèfon. Trucar és *deitu* + NORI: *deitu diot* (li he trucat), *deituko dizut* (et trucaré).
 
 ## Problemes tècnics (els clàssics)
 

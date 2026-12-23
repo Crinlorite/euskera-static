@@ -101,7 +101,7 @@ O A2 abre a porta para você falar sobre como se sente fisicamente: quando está
 
 ## Como dizer "estou doente"
 
-Em basco, você tem duas formas comuns:
+Em basco, você tem várias formas comuns:
 
 - **Gaixorik nago.** — Estou doente. (estado pontual, com *egon*)
 - **Ez nago ondo.** — Não estou bem.
@@ -149,7 +149,7 @@ Outra forma muito comum, especialmente quando algo dói "agora mesmo":
 | O que você tem? / O que está acontecendo com você? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Desde quando? | *Noiztik?* |
 | Está doendo? | *Min ematen dizu?* |
-| Tome um comprimido a cada oito horas | *Hartu pilula bat zortzi orduro* |
+| Tome um comprimido a cada oito horas | *Hartu pilula bat zortzi orduan behin* |
 | Descanse | *Hartu atseden* |
 | Volte dentro de uma semana | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ Outra forma muito comum, especialmente quando algo dói "agora mesmo":
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Nota cultural:** em Euskal Herria, o *"botikaria"* (farmacêutico/a) continua sendo, em muitas cidades pequenas, a primeira consulta para problemas leves: resfriados, picadas, tonturas. A farmácia funciona como um filtro antes do médico de família.

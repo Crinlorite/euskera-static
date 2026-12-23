@@ -176,13 +176,13 @@ To add nuance to comparisons:
 | A bit | *zerbait / zertxobait* | *Zertxobait txikiagoa* (a bit smaller) |
 | Quite a bit | *dezente* | *Dezente hobea* (quite a bit better) |
 | Much | *askoz* | *Askoz hobea* (much better) |
-| A whole lot | *askoz hobea / askoz garestiagoa* | |
+| A whole lot | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — This house is much bigger than yours.
 >
 > *Pixka bat goizago etorriko naiz.* — I'll come a little earlier.
 
-## *Hain... ezen* / *hainbeste...* (formal register)
+## *Hain... ezen* (formal register) / *hainbeste...*
 
 Beyond a strict A2 level, it's useful to recognize:
 

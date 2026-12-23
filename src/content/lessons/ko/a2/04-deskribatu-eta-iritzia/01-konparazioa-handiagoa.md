@@ -32,10 +32,9 @@ exercises:
   explanation: '형용사 + -agoa: *txikia → txikiagoa* (더 작은).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: 이 집은 저 집보다 더 크다 = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: '조사 *baino*는 비교되는 두 대상 **사이**에 위치합니다. 어순: *X baino Y-agoa*.'
+  prompt: "이 집은 저 집보다 더 크다 = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "조사 *baino*는 비교의 두 번째 항(한국어에서 '~보다' 앞에 오는 것) **바로 뒤**에 옵니다: *hura baino handiagoa* = 그것보다 크다."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ exercises:
 
 > **X baino Y-AGO(A)**
 
-- **baino**는 비교되는 두 대상 사이에 위치하며, '~보다'에 해당합니다.
+- **baino**는 '~보다'에 해당하며, 비교의 두 번째 항(X) 바로 뒤에 옵니다: *Olatz **baino** altuagoa* = Olatz보다 키가 크다.
 - **-ago**는 형용사나 부사에 붙습니다 (영어의 '-er'와 같습니다).
 - 정관사와 함께 쓰일 경우, 형용사는 평소처럼 **-a**를 붙입니다: *altuago**a***.
 
@@ -98,7 +97,7 @@ exercises:
 | 더 작은 | *txiki**agoa*** |
 | 더 비싼 | *garesti**agoa*** |
 | 더 예쁜 | *polit**agoa*** |
-| 더 빠른 | *azkar**agoa*** |
+| 더 빠른 | *azkarr**agoa*** |
 
 ## 예문
 
@@ -110,7 +109,7 @@ exercises:
 | 커피가 차보다 더 비싸다 | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi는 나보다 더 빨리 달린다 | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **어순:** 바스크어에서는 '~보다'(*baino*)가 형용사 뒤가 아니라 비교되는 두 대상 사이에 옵니다. **X baino Y-agoa**는 글자 그대로 'X 보다 Y-더'라는 의미입니다.
+> **어순:** 바스크어에서는 '~보다'(*baino*)가 비교 대상 뒤, 형용사 앞에 옵니다. 형용사 뒤가 아닙니다. **X baino Y-agoa**는 글자 그대로 'X 보다 Y-더'라는 의미입니다.
 
 ## 불규칙 형용사
 
@@ -137,7 +136,7 @@ exercises:
 | 그는 예전보다 덜 공부한다 | *Lehen **baino gutxiago** ikasten du* |
 | 나는 채소보다 과일을 더 많이 먹는다 | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago*와 *gutxiago*는 동사 **앞에**(*gehiago ikasten du*), 명사 **뒤에**(*fruta gehiago*) 오고, *baino*는 두 대상 사이의 자리를 지킵니다.
+> *Gehiago*와 *gutxiago*는 명사 **뒤에**(*fruta gehiago*) 옵니다. 명사가 없으면 동사 앞입니다(*gehiago ikasten du*). *baino*는 여전히 두 번째 항 뒤에 있습니다(*barazkiak baino*).
 
 ## 부사 비교
 
@@ -156,9 +155,9 @@ exercises:
 
 ## 부정: '~보다 덜'
 
-'~보다 덜'을 표현하려면, 자연스러운 공식은 **gutxiago + baino**입니다:
+'~보다 덜'을 표현하려면, 자연스러운 공식은 **baino + gutxiago**입니다:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander는 나보다 덜 일합니다.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander는 나보다 덜 일합니다.
 
 또는 비교급을 반대로 표현할 수도 있습니다:
 

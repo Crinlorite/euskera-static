@@ -102,7 +102,7 @@ Melokaan bu gëna yomb te nga koy gëna jëfandikoo:
 | Bul ragal | *Ez izan beldurrik* |
 | Bul daw | *Ez korrika egin* |
 
-> Partitif *-rik* dafay feeñ lu bare: *ez edan alkohol**ik***, *ez izan beldur**rik***. Maanaam mooy bul naan benn alkool. Gis nga ko ci A1, ci A2 war nga ko xàmmee.
+> Partitif (*-ik* gannaaw konsonan, *-rik* gannaaw vokàl) dafay feeñ lu bare: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Maanaam mooy bul naan benn alkool. Gis nga ko ci A1, ci A2 war nga ko xàmmee.
 
 ## Ndigal bu negasooŋ bu dëgër: *ez ezazu*
 

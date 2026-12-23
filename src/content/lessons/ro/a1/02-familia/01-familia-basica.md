@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: tată
-  - eu: ama
-    es: mamă
-  - eu: anaia
-    es: frate (al unui bărbat sau al unei femei)
-  - eu: arreba
-    es: soră (spus de un bărbat)
-  - eu: ahizpa
-    es: soră (spus de o femeie)
-  - eu: seme
-    es: fiu
-  - eu: alaba
-    es: fiică
+    - { eu: "aita", es: "tată" }
+    - { eu: "ama", es: "mamă" }
+    - { eu: "anaia", es: "frate (al unui bărbat sau al unei femei)" }
+    - { eu: "arreba", es: "soră (a unui bărbat)" }
+    - { eu: "ahizpa", es: "soră (a unei femei)" }
+    - { eu: "seme", es: "fiu" }
+    - { eu: "alaba", es: "fiică" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen are o soră. Cum se spune „soră” din punctul de vedere al lui Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: frați și surori
 ---
 
-Limba bască are o particularitate foarte interesantă în vocabularul familiei: **cuvântul pentru „soră” depinde de cine vorbește**.
+Limba bască are o particularitate foarte interesantă în vocabularul familiei: **cuvântul pentru „soră” depinde de dacă este sora unui bărbat sau a unei femei**.
 
 ## Vocabular de bază
 
@@ -75,9 +68,9 @@ Limba bască are o particularitate foarte interesantă în vocabularul familiei:
 
 ## Detaliul pentru „frate/soră”
 
-- **anaia** — frate (spus atât de bărbați, cât și de femei)
-- **arreba** — soră, **spus de un bărbat**
-- **ahizpa** — soră, **spus de o femeie**
+- **anaia** — frate (al unui bărbat sau al unei femei)
+- **arreba** — soră **a unui bărbat**
+- **ahizpa** — soră **a unei femei**
 
 Prin urmare:
 
@@ -86,6 +79,8 @@ Prin urmare:
 > **Maialen** spune: *"Nire ahizpa Naia da."* (Sora mea este Naia.)
 >
 > Atât Egoitz, cât și Maialen spun: *"Nire anaia Hodei da."* (Fratele meu este Hodei.)
+>
+> Ceea ce contează este a cui soră este, nu cine vorbește: despre sora lui Egoitz toți spun *arreba*; despre cea a Maialen, *ahizpa*.
 
 Acest lucru reflectă o distincție foarte veche a limbii basce. Nu are un echivalent direct în română și se învață prin practică. Dacă greșești la început, nu-i nimic — toată lumea te va înțelege.
 

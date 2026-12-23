@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: amic/ga
-  - eu: bizilaguna
-    es: veí/veïna
-  - eu: ikaskidea
-    es: company/a de classe
-  - eu: lankidea
-    es: company/a de feina
-  - eu: ezaguna
-    es: conegut/da
-  - eu: koadrila
-    es: quadrilla / grup d'amics
+    - { eu: "laguna", es: "amic/ga" }
+    - { eu: "bizilaguna", es: "veí/veïna" }
+    - { eu: "ikaskidea", es: "company/a de classe" }
+    - { eu: "lankidea", es: "company/a de feina" }
+    - { eu: "ezaguna", es: "conegut/da" }
+    - { eu: "kuadrilla", es: "quadrilla / grup d'amics" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Qui és el teu "bizilaguna"?
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (treball) + "kide" (membre/company) = "company de feina".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: La meva quadrilla = nire ___.
-  answers:
-  - koadrila
-  explanation: '"Koadrila" és un manlleu del castellà "cuadrilla", i a Euskal Herria és central en la vida social.'
+  prompt: "La meva quadrilla = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "\"Kuadrilla\" és un manlleu del castellà \"cuadrilla\", i a Euskal Herria és central en la vida social."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: amic/amiga
-  - eu: lagun mina
-    es: amic/amiga íntim/a
-  - eu: bizilaguna
-    es: veí/veïna
-  - eu: auzokidea
-    es: veí/veïna (del barri)
-  - eu: auzoa
-    es: barri
-  - eu: ikaskidea
-    es: company/a de classe
-  - eu: lankidea
-    es: company/a de feina
-  - eu: ezaguna
-    es: conegut/coneguda
-  - eu: ezezaguna
-    es: desconegut/desconeguda
-  - eu: koadrila
-    es: quadrilla
-  - eu: koadrilakide
-    es: membre de la quadrilla
-  - eu: bikotekidea
-    es: parella
-  - eu: nire ondoko bizilaguna
-    es: el meu veí / la meva veïna del costat
-  - eu: gazteen koadrila
-    es: la quadrilla dels joves
+    - { eu: "laguna", es: "amic/amiga" }
+    - { eu: "lagun mina", es: "amic/amiga íntim/a" }
+    - { eu: "bizilaguna", es: "veí/veïna" }
+    - { eu: "auzokidea", es: "veí/veïna (del barri)" }
+    - { eu: "auzoa", es: "barri" }
+    - { eu: "ikaskidea", es: "company/a de classe" }
+    - { eu: "lankidea", es: "company/a de feina" }
+    - { eu: "ezaguna", es: "conegut/coneguda" }
+    - { eu: "ezezaguna", es: "desconegut/desconeguda" }
+    - { eu: "kuadrilla", es: "quadrilla" }
+    - { eu: "kuadrillakide", es: "membre de la quadrilla" }
+    - { eu: "bikotekidea", es: "parella" }
+    - { eu: "nire ondoko bizilaguna", es: "el meu veí / la meva veïna del costat" }
+    - { eu: "gazteen kuadrilla", es: "la quadrilla dels joves" }
 ---
 
 En aquesta unitat ens centrem en la gent que t'envolta: els **bizilagunak** (veïns), els **lagunak** (amics), els de la feina i els de classe. El basc té paraules precises per distingir aquests tipus de relació, i moltes comparteixen el sufix **`-kide`** ("company/membre").
@@ -120,11 +99,11 @@ Totes dues es tradueixen com a "veí", però hi ha un matís:
 
 En la conversa quotidiana es barregen, però en contextos formals (juntes de comunitat, avisos al portal) sol aparèixer **bizilaguna**.
 
-## Koadrila: alguna cosa més que un grup d'amics
+## Kuadrilla: alguna cosa més que un grup d'amics
 
-La **koadrila** és una institució social molt d'Euskal Herria: un grup tancat d'amics/gues que es forma normalment a l'adolescència i es manté durant dècades.
+La **kuadrilla** és una institució social molt d'Euskal Herria: un grup tancat d'amics/gues que es forma normalment a l'adolescència i es manté durant dècades.
 
-- **Nire koadrilarekin afaltzera noa.** — Vaig a sopar amb la meva quadrilla.
-- **Bera nire koadrilakidea da.** — És de la meva quadrilla.
+- **Nire kuadrillarekin afaltzera noa.** — Vaig a sopar amb la meva quadrilla.
+- **Bera nire kuadrillakidea da.** — És de la meva quadrilla.
 
-> **Nota cultural:** la diferència entre "amics" i "koadrila" és que la quadrilla queda **regularment** (una setmana sí i l'altra també), té rituals propis (el dinar de diumenge, les festes del poble, la ronda per bars concrets) i sovint s'hereta: els fills i les filles es coneixen i formen la seva pròpia quadrilla seguint la dels pares.
+> **Nota cultural:** la diferència entre "amics" i "kuadrilla" és que la quadrilla queda **regularment** (una setmana sí i l'altra també), té rituals propis (el dinar de diumenge, les festes del poble, la ronda per bars concrets) i sovint s'hereta: els fills i les filles es coneixen i formen la seva pròpia quadrilla seguint la dels pares.

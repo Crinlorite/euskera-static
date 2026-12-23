@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (als Vorspeise) + *entsalada hartuko dut* (ich werde Salat nehmen). Typische Struktur.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: „Für mich den Fisch“ sagt man…
+  prompt: "„Für mich den Fisch“ sagt man…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — „für mich“ (Empfänger). Das ist die natürliche Redewendung, wenn man gemeinsam am Tisch bestellt.'
+  explanation: "*Niretzat* — „für mich“ (Empfänger). Das ist die natürliche Redewendung, wenn man gemeinsam am Tisch bestellt."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Um deine Begleitung zu fragen „und für dich?“ = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: Was möchtest du?
-  - eu: Zer hartuko duzu?
-    es: Was nimmst du?
-  - eu: Hartuko dut...
-    es: Ich nehme...
-  - eu: Niretzat...
-    es: Für mich...
-  - eu: Eta zuretzat?
-    es: Und für dich?
-  - eu: Hasteko...
-    es: Als Vorspeise...
-  - eu: Bigarrenerako...
-    es: Als Hauptgang...
-  - eu: Postrerako...
-    es: Als Nachtisch...
-  - eu: Edateko, ardo gorria
-    es: Zum Trinken, Rotwein
-  - eu: Nahiago dut...
-    es: Ich mag lieber...
-  - eu: Ez dut nahi
-    es: Ich möchte nicht
-  - eu: Ez zait gustatzen
-    es: Ich mag das nicht
+    - { eu: "Zer nahi duzu?", es: "Was möchtest du?" }
+    - { eu: "Zer hartuko duzu?", es: "Was nimmst du?" }
+    - { eu: "Hartuko dut...", es: "Ich nehme..." }
+    - { eu: "Niretzat...", es: "Für mich..." }
+    - { eu: "Eta zuretzat?", es: "Und für dich?" }
+    - { eu: "Hasteko...", es: "Als Vorspeise..." }
+    - { eu: "Bigarrenerako...", es: "Als Hauptgang..." }
+    - { eu: "Postrerako...", es: "Als Nachtisch..." }
+    - { eu: "Edateko, ardo beltza", es: "Zum Trinken, Rotwein" }
+    - { eu: "Nahiago dut...", es: "Ich mag lieber..." }
+    - { eu: "Ez dut nahi", es: "Ich möchte nicht" }
+    - { eu: "Ez zait gustatzen", es: "Ich mag das nicht" }
 ---
 
 In dieser Lektion lernst du die Redewendungen, um am Tisch zu bestellen: wie du deine Bestellung in lehen/bigarren/postrea gliederst, „für mich“ sagst und Vorlieben äußerst.
@@ -131,10 +119,10 @@ Beispiel:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Kultureller Hinweis:** In kleinen Restaurants ist es sehr üblich, dass ein Gast für die ganze Gruppe bestellt (*Niretzat legatza eta beretzat haragia* — für mich Seehecht und für ihn/sie Fleisch). Deshalb sind *niretzat / zuretzat / beretzat* von Anfang an sehr nützliche Wörter.

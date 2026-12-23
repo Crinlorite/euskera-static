@@ -102,7 +102,7 @@ exercises:
 | *gaur* | 今天 |
 | *bihar* | 明天 |
 | *etzi* | 后天 |
-| *etziluma / etzidamu* | “大后天”（不常用） |
+| *etzidamu* | “大后天”（不常用） |
 
 三个简短的词（*atzo, gaur, bihar*）和 *etzi* —— 有了它们，你几乎可以应对任何关于日期的日常对话。
 

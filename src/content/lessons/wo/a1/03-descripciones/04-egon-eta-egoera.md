@@ -23,14 +23,14 @@ exercises:
   explanation: '*nago* = "nekk naa". Jëf *egon* am na konjugesooŋam, wuute na ak *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Bëgg nga wax "Sonn naa". Ban mel moo gëna njëkk?
+  prompt: "Bëgg nga wax \"Sonn naa\". Ban mel moo gëna njëkk?"
   options:
-  - Ni nekatua naiz
-  - Ni nekatuta nago
-  - Ni nekatuan nago
-  - Ni nekatua dut
+    - "Ni nekatuta naiz"
+    - "Ni nekatuta nago"
+    - "Ni nekatuan nago"
+    - "Ni nekatua dut"
   answer: 1
-  explanation: Ci taxawaay bu léegi ("téy sonn naa") jëfandikool *egon* + *nekatuta* (amul `-a` ci muj).
+  explanation: "Ci taxawaay bu léegi (\"téy sonn naa\") jëfandikool *egon* + *nekatuta* (amul `-a` ci muj). Ak *izan* dañuy wax *nekatua naiz*; *nekatuta naiz* baaxul."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen kontaan na)
@@ -115,11 +115,11 @@ Ci euskera am na ñaari jëf (verbe) yu wuute. Xam nga **izan**: mooy nekk (kan 
 | zuek | **zaudete** | nekk ngeen |
 | haiek | **daude** | nekk nañu |
 
-> Gis nga yenn ci mel yii: ci *zer moduz?* tontu bu njëkk mooy *ondo nago* ("maa ngi ci jàmm"). Sufiks (suffixe) yi nirook yu *izan* (*-zu* / *-zue* / *-de*) waaye reen (racine) bi wuute na (`nag-`, `daud-`).
+> Ak mel yii mën nga tontu *zer moduz?* ak kàddu bu mat: *ondo nago* ("maa ngi ci jàmm"). Dañuy tambali ni yu *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), waaye li ci des wuute na.
 
 ## Taxawaay yu njëkk: amul -a ci muj
 
-Li gëna nax: bu melokaan (adjectif) àndee ak **egon**, amul `-a` ci muj. Seetal:
+Li gëna nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *nekatuta*, *lasai*…) amuñu `-a` ci muj. Seetal:
 
 - **Izan** (mel bu sax): *Man bég naa* → *Ni alai**a** naiz.* (ak `-a`)
 - **Egon** (taxawaay bu léegi): *Téy kontaan naa* → *Ni pozik nago.* (amul `-a`)
@@ -136,7 +136,7 @@ Li gëna nax: bu melokaan (adjectif) àndee ak **egon**, amul `-a` ci muj. Seeta
 | *ondo* | baax |
 | *gaizki* | bon |
 
-> Yenn ci yii jeex nañu ci `-ik` (*pozik*, *gaixorik*) walla `-ta` (*nekatuta*, *ezkonduta*); yeneen abverb (adverbe) lañu (*ondo*, *gaizki*); yeneen baat yu soppeekuñul lañu (*haserre*, *triste*). Kenn amul `-a` bu melokaan yi ak *izan*.
+> Yenn ci yii jeex nañu ci `-ik` (*pozik*, *gaixorik*) walla `-ta` (*nekatuta*, *ezkonduta*); yeneen abverb (adverbe) lañu (*ondo*, *gaizki*); yeneen melokaan (adjectif) lañu yu ñu jëfandikoo bu amul artikul, ni abverb (*haserre*, *triste*, *lasai*, *urduri*). Kenn amul `-a` bu melokaan yi ak *izan*. Du ndomb bu *egon* bu yaatu: ak yeneen melokaan dinga dégg `-a`, rawatina ci Hegoalde (*Gazia dago zopa* — "sup bi xorom na"; *Oso ona dago* — "baax na lool").
 
 ## Kàddu yu njëkk
 

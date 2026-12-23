@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "толкова… колкото" при сравнение за равенство. *Zu bezain altua* = толкова висок, колкото теб.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Как се казва "най-добрият"?
+  prompt: "Как се казва \"най-добрият\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (или *hoberena*) = "най-добрият". Превъзходната степен на *ona* е неправилна, но много честа.'
+  explanation: "*Onena* (или *hoberena*) = \"най-добрият\". *Onena* е правилна форма (*on* + *-ena*); *hoberena* се образува от *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Това е най-хубавият филм = Filmik ___ da.
@@ -133,7 +133,7 @@ exercises:
 > Сравни:
 >
 > - *Zu **bezain** altua* — толкова висок, колкото теб (качество)
-> - *Zu **bezala** hitz egiten du* — говори като теб (начин)
+> - *Zuk **bezala** hitz egiten du* — говори като теб (начин)
 > - *Zuk **adina** ikasten du* — учи толкова, колкото ти (количество)
 
 ## Превъзходна степен: *-en + a*
@@ -168,7 +168,7 @@ exercises:
 
 > *Klaseko ikasle **azkarrena** da.* — Той е най-бързият ученик в класа.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Най-високата планина в Euskal Herria е Hiru Errege Mahaia (Масата на тримата крале).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Най-високата планина в Euskal Herria е Hiru Erregeen Mahaia (Масата на тримата крале).
 
 ## *Gehien / gutxien* — който най-много / който най-малко
 
@@ -184,7 +184,7 @@ exercises:
 
 Типични изречения:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (Масата на тримата крале) е най-високият връх в Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Масата на тримата крале) е най-високият връх в Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika е най-голямата акция в подкрепа на баския.
 - *San Fermin festa famatuena da.* — Сан Фермин е най-известният празник.
 
@@ -192,9 +192,9 @@ exercises:
 
 | Форма | Пример |
 |---|---|
-| Сравнителна (по-X от…) | *X baino Y-**agoa*** |
-| Равенство (толкова X, колкото…) | *Y bezain X* |
-| Равенство в количество (толкова, колкото) | *Yk adina X* |
+| Сравнителна (по-X от Y) | *Y baino X-**agoa*** |
+| Равенство (толкова X, колкото Y) | *Y bezain X* |
+| Равенство в количество (толкова X, колкото Y) | *Yk adina X* |
 | Превъзходна (най-X) | *X-**ena*** |
 | Превъзходна в група | *Z-ko / Z-etan + X-**ena*** |
 
@@ -206,4 +206,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Културна бележка:** в типичните спорове в *Euskal Herri* фразата *Donostiako pintxoak Bilbokoak baino hobeak dira* ("пинчосите в Доностия са по-хубави от тези в Билбао") е класика на приятелския спор. Истината: всеки район защитава своите и всички са страхотни.
+> **Културна бележка:** в типичните спорове в *Euskal Herria* фразата *Donostiako pintxoak Bilbokoak baino hobeak dira* ("пинчосите в Доностия са по-хубави от тези в Билбао") е класика на приятелския спор. Истината: всеки район защитава своите и всички са страхотни.

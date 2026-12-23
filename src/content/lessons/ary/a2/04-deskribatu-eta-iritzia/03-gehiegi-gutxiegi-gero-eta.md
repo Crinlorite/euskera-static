@@ -40,49 +40,29 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: كثر من اللازم
-  - eu: gutxiegi
-    es: قليل بزاف / ما كافيش
-  - eu: handiegia
-    es: كبير بزاف
-  - eu: txikiegia
-    es: صغير بزاف
-  - eu: garestiegia
-    es: غالي بزاف
-  - eu: beroegia
-    es: سخون بزاف
-  - eu: goizegi
-    es: بكري بزاف
-  - eu: beranduegi
-    es: معطّل بزاف
-  - eu: gero eta hobea
-    es: كل مرة حسن
-  - eu: gero eta okerragoa
-    es: كل مرة كفس
-  - eu: gero eta gehiago
-    es: كل مرة كثر
-  - eu: gero eta gutxiago
-    es: كل مرة قل
-  - eu: pixka bat
-    es: شوية
-  - eu: askoz
-    es: بزاف (كيقوّي)
+    - { eu: "gehiegi", es: "كثر من اللازم" }
+    - { eu: "gutxiegi", es: "قليل كتر من اللازم / ما كافيش" }
+    - { eu: "handiegia", es: "كبير بزاف" }
+    - { eu: "txikiegia", es: "صغير بزاف" }
+    - { eu: "garestiegia", es: "غالي بزاف" }
+    - { eu: "beroegia", es: "سخون بزاف" }
+    - { eu: "goizegi", es: "بكري بزاف" }
+    - { eu: "beranduegi", es: "معطّل بزاف" }
+    - { eu: "gero eta hobea", es: "كل مرة حسن" }
+    - { eu: "gero eta okerragoa", es: "كل مرة كفس" }
+    - { eu: "gero eta gehiago", es: "كل مرة كثر" }
+    - { eu: "gero eta gutxiago", es: "كل مرة قل" }
+    - { eu: "pixka bat", es: "شوية" }
+    - { eu: "askoz", es: "بزاف (كيقوّي)" }
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: ياكل كثر من اللازم
-  - eu: gutxiegi lo egin
-    es: ينعس شوية / ما كافيش
-  - eu: gero eta hotzago
-    es: كل مرة كيزيد البرد
-  - eu: gero eta gutxiago
-    es: كل مرة قل
-  - eu: pixka bat berandu
-    es: معطّل شوية
-  - eu: askoz hobeto
-    es: حسن بزاف
+    - { eu: "gehiegi jan", es: "ياكل كثر من اللازم" }
+    - { eu: "gutxiegi lo egin", es: "ينعس قليل كتر من اللازم" }
+    - { eu: "gero eta hotzago", es: "كل مرة كيزيد البرد" }
+    - { eu: "gero eta gutxiago", es: "كل مرة قل" }
+    - { eu: "pixka bat berandu", es: "معطّل شوية" }
+    - { eu: "askoz hobeto", es: "حسن بزاف" }
 ---
 
 هاد الدرس كيكمّل المقارنات بجوج حوايج خرين:
@@ -121,7 +101,7 @@ exercises:
 | كثر من اللازم | *gehiegi* |
 | قليل بزاف / ما كافيش | *gutxiegi* |
 | ناس بزاف بزاف | *jende **gehiegi*** |
-| الما قليل بزاف | *ur **gutxiegi*** |
+| الما قليل كتر من اللازم | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — كليت كثر من اللازم.
 >
@@ -176,13 +156,13 @@ exercises:
 | شي شوية | *zerbait / zertxobait* | *Zertxobait txikiagoa* (صغر شي شوية) |
 | مزيان | *dezente* | *Dezente hobea* (حسن بمزيان) |
 | بزاف | *askoz* | *Askoz hobea* (حسن بزاف) |
-| بزاف بزاف | *askoz hobea / askoz garestiagoa* | |
+| بزاف بزاف | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — هاد الدار كبر بزاف من ديالك.
 >
 > *Pixka bat goizago etorriko naiz.* — غادي نجي بكري شوية.
 
-## *Hain... ezen* / *hainbeste...* (مستوى عالي)
+## *Hain... ezen* (مستوى عالي) / *hainbeste...*
 
 كثر من A2، مزيان تعرفهم:
 

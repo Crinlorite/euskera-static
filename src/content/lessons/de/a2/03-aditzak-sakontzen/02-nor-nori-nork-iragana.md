@@ -83,11 +83,11 @@ Das NOR-NORI-NORK in der Vergangenheit folgt der gleichen Logik wie das Präsens
 
 ## Die Formel
 
-> **partizipioa + n-i-NORI-NORK + n** (am Ende)
+> **partizipioa + NORK + i + NORI + n** (am Ende) — in der Vergangenheit steht der, der handelt, vorn: *n-i-zu-n* (ich dir), *zen-i-da-n* (du mir), *z-i-da-n* (er mir), *gen-i-o-n* (wir ihm/ihr), *z-i-o-te-n* (sie ihm/ihr)
 
 Im Vergleich zum Präsens ändert sich Folgendes:
 
-- Der Anlaut **d-** wird zu **n-** oder **z-** (genau wie *dut → nuen*).
+- Die Markierung dessen, der handelt (NORK), wandert vom Ende an den Anfang: **n-** (nik), **zen-** (zuk), **gen-** (guk); bei *hark / haiek* erscheint **z-** (genau wie *dut → nuen*, *du → zuen*).
 - Am Ende erscheint ein **-n** (das klassische Merkmal der Vergangenheit).
 
 ## Die nützlichsten Formen für A2
@@ -118,7 +118,7 @@ Vergleiche Präsens und Vergangenheit:
 | *digu* | **zigun** | er/sie es uns |
 | *digute* | **ziguten** | sie es uns |
 
-> **Muster:** Der Anlaut ändert sich (d → n/z), das NORI-Infix bleibt ähnlich, und du fügst am Ende ein **-n** hinzu.
+> **Muster:** Die Markierung dessen, der handelt, wandert vom Ende an den Anfang (*dizu**t** → **n**izun*); bei er/sie erscheint *z-* (*dio → zion*); das NORI-Infix bleibt ähnlich (*-t* → *-da-*: *dit → zidan*), und du fügst am Ende ein **-n** hinzu.
 
 ## Kongruenz mit NOR Plural
 
@@ -173,7 +173,7 @@ Eine A2-Erzählung mischt die drei Muster:
 
 ## Häufige Fallen
 
-1. **Unterscheide *zion* (er/sie gab es ihm/ihr, Vergangenheit) von *zen* (er/sie/es war, Vergangenheit).** Sie klingen ähnlich; der Kontext und das Vorhandensein von Objekt + Empfänger helfen dir.
+1. **Unterscheide *zion* (Hilfsverb „es ihm/ihr“, Vergangenheit: *eman zion* = er/sie gab es ihm/ihr) von *zen* (er/sie/es war, Vergangenheit).** Sie klingen ähnlich; der Kontext und das Vorhandensein von Objekt + Empfänger helfen dir.
 2. **Die Verneinung steht mit *ez* davor**: *Ez nion ezer esan* (ich habe ihm/ihr nichts gesagt). Bei einem verneinten Objekt erscheint *-rik*: *Ez nion liburu**rik** eman*.
 3. **Um auf A2-Niveau zu sprechen**, reichen dir **nion, zion, zidan, nizun**. Die anderen Felder erkennt man beim Lesen.
 

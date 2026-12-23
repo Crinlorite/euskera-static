@@ -146,7 +146,7 @@ Pentru a răspunde, adăugăm **`-ra`** la locul de destinație. Tiparul se adap
 | Madril | **Madrilera** | *Madrilera doaz.* — Se duc la Madrid. |
 | mendi (munte) | **mendira** | *Mendira goaz larunbatean.* — Mergem la munte sâmbătă. |
 
-> **Mini-truc:** *non* → *nora* urmează același tipar ca *kale-an* → *kale-ra*. Dacă știi să formezi *Bilbon* (în Bilbao), știi deja să formezi *Bilbora* (la Bilbao): schimbi *-n* cu *-ra*. Dacă știi să formezi *Madrilen*, știi să formezi *Madrilera*.
+> **Mini-truc:** *non* → *nora* urmează același tipar ca *kale-an* → *kale-ra*. Dacă știi să formezi *Bilbon* (în Bilbao), știi deja să formezi *Bilbora* (la Bilbao): schimbi *-n* cu *-ra*. Dacă știi să formezi *Madrilen*, știi să formezi *Madrilera*. Atenție la *Iruñea*: *-a* final este articolul și se pierde înainte de *-ra*: *Iruñean*, dar *Iruñera*.
 
 ## Zertara? — „Pentru ce?”
 
@@ -159,7 +159,7 @@ Pentru a întreba **pentru ce** te duci (cu ce scop), se folosește **Zertara zo
 | *Zertara goaz mendira?* | *Ibiltzera.* — Să ne plimbăm. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Să înoate. |
 
-> **Tipar:** *(verb la participiu) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Este în esență echivalentul construcției românești „să + verb”.
+> **Tipar:** *(rădăcina verbului: participiul fără -i, -tu sau -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Este în esență echivalentul construcției românești „să + verb”.
 
 ## Mini-conversație
 

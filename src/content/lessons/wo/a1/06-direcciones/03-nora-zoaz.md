@@ -146,7 +146,7 @@ Ngir tontu, danuy yokk **`-ra`** ci barab bu jëm. Melokaan bi soppeeku na ci mu
 | Madril | **Madrilera** | *Madrilera doaz.* — Ñuy dem Madrid. |
 | mendi (tund) | **mendira** | *Mendira goaz larunbatean.* — Nooy dem tund bi ci gaawu. |
 
-> **Ndimbal bu ndaw:** *non* → *nora* topp nañu benn melokaan ni *kale-an* → *kale-ra*. Bu xamoo def *Bilbon* (ci Bilbao), xam nga def *Bilbora* (jëm Bilbao): soppi *-n* ci *-ra*. Bu xamoo def *Madrilen*, xam nga def *Madrilera*.
+> **Ndimbal bu ndaw:** *non* → *nora* topp nañu benn melokaan ni *kale-an* → *kale-ra*. Bu xamoo def *Bilbon* (ci Bilbao), xam nga def *Bilbora* (jëm Bilbao): soppi *-n* ci *-ra*. Bu xamoo def *Madrilen*, xam nga def *Madrilera*. Moytul *Iruñea*: *-a* bu muj gi artikul la, te daanu na ci kanam *-ra*: *Iruñean*, waaye *Iruñera*.
 
 ## Zertara? — "Ngir lan?"
 
@@ -159,7 +159,7 @@ Ngir laaj **lan** ngay def (ngir lan), dees na wax **Zertara zoaz?** te dees na 
 | *Zertara goaz mendira?* | *Ibiltzera.* — Ngir dox. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Ngir féey. |
 
-> **Melokaan:** *(jëf ci partisip (participe)) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ci wolof, li ko yamal mooy "ngir" + jëf bi.
+> **Melokaan:** *(reen bu jëf bi: partisip bi amul -i, -tu walla -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ci wolof, li ko yamal mooy "ngir" + jëf bi.
 
 ## Waxtaan bu ndaw
 

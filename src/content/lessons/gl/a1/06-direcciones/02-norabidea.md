@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (xira á esquerda) + localización con "-an": "semaforoan" (no semáforo).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" significa…'
+  prompt: "\"Zeharkatu\" significa…"
   options:
-  - seguir recto
-  - cruzar
-  - xirar
-  - subir
+    - "seguir recto"
+    - "cruzar"
+    - "xirar"
+    - "subir"
   answer: 1
-  explanation: De "zehar" (a través). "Zeharkatu kalea / zebrabidea" = cruzar a rúa / o paso de peóns.
+  explanation: "De \"zehar\" (a través). \"Zeharkatu kalea / zebra-bidea\" = cruzar a rúa / o paso de peóns."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Segue recto = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: esquerda
-  - eu: eskuina
-    es: dereita
-  - eu: aurrera
-    es: cara a adiante
-  - eu: atzera
-    es: cara a atrás
-  - eu: jo ezkerrera
-    es: xira á esquerda
-  - eu: jo eskuinera
-    es: xira á dereita
-  - eu: segi aurrera
-    es: segue recto
-  - eu: jarraitu zuzen
-    es: continúa recto
-  - eu: zeharkatu
-    es: cruzar
-  - eu: zebrabidea
-    es: paso de peóns
-  - eu: semaforoa
-    es: semáforo
-  - eu: bidegurutzea
-    es: cruzamento
-  - eu: errepidea
-    es: estrada
-  - eu: kalea
-    es: rúa
-  - eu: aldapa
-    es: costa
-  - eu: eskailerak
-    es: escaleiras
-  - eu: igo
-    es: subir
-  - eu: jaitsi
-    es: baixar
-  - eu: gertu
-    es: preto
-  - eu: urrun
-    es: lonxe
+    - { eu: "ezkerra", es: "esquerda" }
+    - { eu: "eskuina", es: "dereita" }
+    - { eu: "aurrera", es: "cara a adiante" }
+    - { eu: "atzera", es: "cara a atrás" }
+    - { eu: "jo ezkerrera", es: "xira á esquerda" }
+    - { eu: "jo eskuinera", es: "xira á dereita" }
+    - { eu: "segi aurrera", es: "segue recto" }
+    - { eu: "jarraitu zuzen", es: "continúa recto" }
+    - { eu: "zeharkatu", es: "cruzar" }
+    - { eu: "zebra-bidea", es: "paso de peóns" }
+    - { eu: "semaforoa", es: "semáforo" }
+    - { eu: "bidegurutzea", es: "cruzamento" }
+    - { eu: "errepidea", es: "estrada" }
+    - { eu: "kalea", es: "rúa" }
+    - { eu: "aldapa", es: "costa" }
+    - { eu: "eskailerak", es: "escaleiras" }
+    - { eu: "igo", es: "subir" }
+    - { eu: "jaitsi", es: "baixar" }
+    - { eu: "gertu", es: "preto" }
+    - { eu: "urrun", es: "lonxe" }
 ---
 
 Cando alguén che pregunta como chegar a un sitio —ou cando te perdes e preguntas ti— necesitas unha manchea de verbos imperativos e de adverbios de dirección. Nesta lección reunimos o esencial.
@@ -153,8 +133,8 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 |---|---|
 | *semaforoa* | semáforo |
 | *bidegurutzea* | cruzamento, intersección |
-| *zebrabidea* | paso de peóns |
-| *biribilgunea* / *errotonda* | rotonda |
+| *zebra-bidea* | paso de peóns |
+| *biribilgunea* | rotonda |
 | *aldapa* | costa |
 | *eskailerak* | escaleiras |
 | *zubia* | ponte |
@@ -165,7 +145,7 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 
 - **Jo ezkerrera bidegurutzean.** — Xira á esquerda no cruzamento.
 - **Segi aurrera semaforora arte.** — Segue recto ata o semáforo.
-- **Zeharkatu zebrabidea.** — Cruza o paso de peóns.
+- **Zeharkatu zebra-bidea.** — Cruza o paso de peóns.
 - **Igo eskailerak eta sartu eraikinean.** — Sobe as escaleiras e entra no edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa a costa, e logo xira á dereita.
 - **Egin atzera; gehiegi joan zara.** — Volve atrás; pasáchesche.
@@ -180,4 +160,4 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Si, moi preto. Cinco minutos a pé.
 
-> **Truco:** moitas indicacións seguen un padrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufixo (*ezkerrera*, *semaforora*, *zebrabidea*). Se memorizas o padrón, podes encadear instrucións longas combinando pezas.
+> **Truco:** moitas indicacións seguen un padrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Se memorizas o padrón, podes encadear instrucións longas combinando pezas.

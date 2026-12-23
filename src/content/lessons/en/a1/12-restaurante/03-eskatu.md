@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (to start) + *entsalada hartuko dut* (I''ll have salad). Typical structure.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"For me, the fish" is said…'
+  prompt: "\"For me, the fish\" is said…"
   options:
-  - Niretzat, arraina
-  - Nire arraina
-  - Niri arraina
-  - Ni arraina dut
+    - "Niretzat, arraina"
+    - "Nire arraina"
+    - "Nirekin arraina"
+    - "Ni arraina dut"
   answer: 0
-  explanation: '*Niretzat* — "for me" (recipient). It''s the natural phrase to use when ordering at a shared table.'
+  explanation: "*Niretzat* — \"for me\" (recipient). It's the natural phrase to use when ordering at a shared table."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: To ask "and for you?" to your companion = Eta ___?
@@ -46,30 +46,18 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-  - eu: Zer nahi duzu?
-    es: What would you like?
-  - eu: Zer hartuko duzu?
-    es: What are you going to have?
-  - eu: Hartuko dut...
-    es: I'm going to have...
-  - eu: Niretzat...
-    es: For me...
-  - eu: Eta zuretzat?
-    es: And for you?
-  - eu: Hasteko...
-    es: To start...
-  - eu: Bigarrenerako...
-    es: For the main course...
-  - eu: Postrerako...
-    es: For dessert...
-  - eu: Edateko, ardo gorria
-    es: To drink, red wine
-  - eu: Nahiago dut...
-    es: I prefer...
-  - eu: Ez dut nahi
-    es: I don't want...
-  - eu: Ez zait gustatzen
-    es: I don't like it
+    - { eu: "Zer nahi duzu?", es: "What would you like?" }
+    - { eu: "Zer hartuko duzu?", es: "What are you going to have?" }
+    - { eu: "Hartuko dut...", es: "I'm going to have..." }
+    - { eu: "Niretzat...", es: "For me..." }
+    - { eu: "Eta zuretzat?", es: "And for you?" }
+    - { eu: "Hasteko...", es: "To start..." }
+    - { eu: "Bigarrenerako...", es: "For the main course..." }
+    - { eu: "Postrerako...", es: "For dessert..." }
+    - { eu: "Edateko, ardo beltza", es: "To drink, red wine" }
+    - { eu: "Nahiago dut...", es: "I prefer..." }
+    - { eu: "Ez dut nahi", es: "I don't want..." }
+    - { eu: "Ez zait gustatzen", es: "I don't like it" }
 ---
 
 This lesson brings together the phrases for ordering at a table: structuring your order with lehen/bigarren/postrea, saying "for me," and expressing preferences.
@@ -131,10 +119,10 @@ Complete example:
 >
 > **Maialen:** *Niretzat legatza, mesedez.*
 >
-> **Z:** *Edateko, zer nahi duzue, ardo gorria ala zuria?*
+> **Z:** *Edateko, zer nahi duzue, ardo beltza ala zuria?*
 >
 > **Maialen:** *Ardo zuria nahiago dut arrainarekin.*
 >
-> **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
+> **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
 > **Cultural note:** in small restaurants, it's very common for one diner to order for the whole group (*Niretzat legatza eta beretzat haragia* — for me hake and for him/her meat). That's why *niretzat / zuretzat / beretzat* are very useful words to know from day one.

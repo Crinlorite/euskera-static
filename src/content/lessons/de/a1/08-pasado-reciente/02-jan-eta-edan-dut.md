@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (lesen) + "dut" (ich + Objekt) = „ich habe gelesen“. Ohne *-tzen* markiert es das Perfekt.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: 'Wie würdest du sagen: „Mikel hat zu Hause gefrühstückt“?'
+  prompt: "Wie würdest du sagen: „Mikel hat zu Hause gefrühstückt“?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* ist transitiv (hat ein implizites Objekt: das Frühstück). Das Subjekt steht im NORK-Fall (-k): *Mikelek*; das Hilfsverb ist *du*.'
+  explanation: "In Hegoalde ist *gosaldu* transitiv (hat ein implizites Objekt: das Frühstück). Das Subjekt steht im NORK-Fall (-k): *Mikelek*; das Hilfsverb ist *du*. In Iparralde steht es mit *da* und ohne -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Wir haben Brot gekauft = Ogia erosi ___.

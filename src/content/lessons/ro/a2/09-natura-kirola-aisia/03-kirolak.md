@@ -32,16 +32,14 @@ exercises:
   explanation: '*Pilota* (*pelota* bască) se joacă pe *frontoia*. Celelalte: înot, ciclism și vâslit.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: Mă antrenez de două ori pe săptămână = astean bitan ___ egiten dut.
-  answers:
-  - entrenamendu
-  explanation: '*Entrenamendu egin* = a se antrena (și *entrenatu*). *Astean bitan* = de două ori pe săptămână.'
+  prompt: "Mă antrenez de două ori pe săptămână = astean bitan ___ naiz."
+  answers: ["entrenatzen"]
+  explanation: "*Entrenatu* = a (se) antrena; merge cu NOR: entrenatzen naiz. *Astean bitan* = de două ori pe săptămână."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: Știu să înot destul de bine = nahiko ondo ___ dakit.
-  answers:
-  - igeri
-  explanation: '*Igeri egin* = a înota; cu *jakin*: igeri dakit (știu să înot). Ca și *hitz egiten dakit* — abilități cu JAKIN.'
+  prompt: "Știu să înot destul de bine = nahiko ondo ___ dakit."
+  answers: ["igeri", "igerian"]
+  explanation: "*Igeri egin* = a înota; cu *jakin*: igeri dakit (știu să înot); și *igerian dakit*. Ca și *hitz egiten dakit* — abilități cu JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -111,11 +109,11 @@ A doua oprire a unității: **sportul** — cel de practicat și cel de privit. 
 |---|---|
 | *pilota* | *pelota* bască, pe *frontoia* |
 | *arrauna* | vâslitul — *traineras* și steagul La Concha |
-| *herri kirolak* | sport rural: *aizkora* (topor), *harri-jasotzea* (piatră), *soka-tira* |
+| *herri kirolak* | sport rural: *aizkora* (topor), *harri-jasotzea* (piatră), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Sâmbătă este meci de *pelota* pe *fronton*-ul din sat.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — În septembrie ne uităm la regate: să încurajăm *trainera* satului!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — În septembrie ne uităm la regate: să încurajăm *trainera* satului!
 
 ## A practica: verbele
 

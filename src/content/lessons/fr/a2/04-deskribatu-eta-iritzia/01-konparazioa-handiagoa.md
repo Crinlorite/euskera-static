@@ -32,10 +32,9 @@ exercises:
   explanation: 'Adjectif + -agoa: *txikia → txikiagoa* (plus petit/e).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Cette maison est plus grande que celle-là = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'La particule *baino* se place **entre** les deux termes comparés. Son ordre : *X baino Y-agoa*.'
+  prompt: "Cette maison est plus grande que celle-là = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "La particule *baino* se place juste **après** le second terme de la comparaison (celui qui, en français, suit « que ») : *hura baino handiagoa* = plus grand que celle-là."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus 
 
 > **X baino Y-AGO(A)**
 
-- **baino** se place entre les deux termes comparés — il équivaut à « que ».
+- **baino** équivaut à « que » et se place juste après le second terme de la comparaison (X) : *Olatz **baino** altuagoa* = plus grand qu'Olatz.
 - **-ago** s'ajoute à l'adjectif ou à l'adverbe (comme le « -er » anglais ou la marque du comparatif en français).
 - S'il accompagne un nom déterminé, l'adjectif prend son **-a** habituel : *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus 
 | Plus petit(e) | *txiki**agoa*** |
 | Plus cher/chère | *garesti**agoa*** |
 | Plus joli(e) | *polit**agoa*** |
-| Plus rapide | *azkar**agoa*** |
+| Plus rapide | *azkarr**agoa*** |
 
 ## Phrases types
 
@@ -110,7 +109,7 @@ Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus 
 | Le café est plus cher que le thé | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi court plus vite que moi | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ordre :** en basque, le « que » (*baino*) se place entre les deux choses comparées, et non après l'adjectif. **X baino Y-agoa** signifie littéralement « X que Y-plus ».
+> **Ordre :** en basque, le « que » (*baino*) se place après ce à quoi on compare et devant l'adjectif, et non après l'adjectif. **X baino Y-agoa** signifie littéralement « X que Y-plus ».
 
 ## Adjectifs irréguliers
 
@@ -137,7 +136,7 @@ Quand vous comparez des **actions** ou des **quantités**, *gehiago / gutxiago* 
 | Il/Elle étudie moins qu'avant | *Lehen **baino gutxiago** ikasten du* |
 | Je mange plus de fruits que de légumes | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* et *gutxiago* se placent **avant** le verbe (*gehiago ikasten du*) et **après** le nom (*fruta gehiago*), et *baino* reste entre les deux termes comparés.
+> *Gehiago* et *gutxiago* se placent **après** le nom (*fruta gehiago*) et, s'il n'y a pas de nom, devant le verbe (*gehiago ikasten du*) ; *baino* reste à sa place, après le second terme (*barazkiak baino*).
 
 ## Comparatif avec les adverbes
 
@@ -156,9 +155,9 @@ Quand vous comparez des **actions** ou des **quantités**, *gehiago / gutxiago* 
 
 ## Négation : « moins que »
 
-Pour « moins que », la formule naturelle est **gutxiago + baino** :
+Pour « moins que », la formule naturelle est **baino + gutxiago** :
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander travaille moins que moi.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander travaille moins que moi.
 
 Ou bien avec le comparatif inversé :
 

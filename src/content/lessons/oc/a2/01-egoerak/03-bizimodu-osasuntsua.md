@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: Qué vò díder "Birziklatu behar dugu"?
+  prompt: "Qué vò díder \"Birziklatu behar dugu\"?"
   options:
-  - Cau reciclar
-  - Cau codinar
-  - Cau córrer
-  - Cau pausar
+    - "Auem de reciclar"
+    - "Auem de codinar"
+    - "Auem de córrer"
+    - "Auem de pausar"
   answer: 0
-  explanation: '*Birziklatu* = reciclar. *Behar dugu* = auem de.'
+  explanation: "*Birziklatu* = reciclar. *Behar dugu* = auem de."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" vò díder…'

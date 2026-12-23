@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> بعد حرف ساكن، تتكيف اللاحقة إملائيًا (*Madril* → *Madrilgoa*). مع الممارسة، يصبح الأمر تلقائيًا.
+> بعد **-n** أو **-l** تتحول *k* اللاحقة إلى *g*: *Madril* → *Madrilgoa*، *Irun* → *Irungoa*. بعد بقية الحروف الساكنة تبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*. مع الممارسة، يصبح الأمر تلقائيًا.
 
 ## الإقامة: Non bizi zara? → ...n bizi naiz
 

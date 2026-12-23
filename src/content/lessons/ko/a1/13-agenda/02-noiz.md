@@ -102,7 +102,7 @@ exercises:
 | *gaur* | 오늘 |
 | *bihar* | 내일 |
 | *etzi* | 모레 |
-| *etziluma / etzidamu* | "글피" (거의 사용되지 않음) |
+| *etzidamu* | "글피" (거의 사용되지 않음) |
 
 세 개의 짧은 단어(*atzo, gaur, bihar*)와 *etzi* — 이것들만으로 날짜에 대한 거의 모든 일상 대화를 해결할 수 있습니다.
 

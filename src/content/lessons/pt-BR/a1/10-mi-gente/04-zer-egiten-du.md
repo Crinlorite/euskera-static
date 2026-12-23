@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Como você diz "Trabalha no hospital"?
+  prompt: "Como você diz \"Trabalha no hospital\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = no hospital (locativo -ean), "lan egiten du" = trabalha (3ª pessoa).'
+  explanation: "\"Ospitalean\" = no hospital (ospitale + locativo -an), \"lan egiten du\" = trabalha (3ª pessoa)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Mora em Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = mora (literal: "está morando"). Para a 1ª pessoa seria "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — em qual profissão isso se encaixa melhor?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — em qual profissão isso se encaixa melhor?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Se trabalha em um euskaltegi, o mais provável é que seja professor(a) (irakaslea).
+  explanation: "Se trabalha em um euskaltegi, o mais provável é que seja professor(a) (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Tem 40 anos = Berrogei urte ___.
@@ -110,7 +110,7 @@ O sufixo **`-(e)an`** ("em") você já conhece da unidade de bairro e de residê
 
 | Lugar | Frase |
 |---|---|
-| ospitala (hospital) | *ospitale**an** lan egiten du* |
+| ospitalea (hospital) | *ospitale**an** lan egiten du* |
 | eskola (escola) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (escritório) | *bulego**an** lan egiten du* |

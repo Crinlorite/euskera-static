@@ -100,15 +100,15 @@ A bárban rendelés az egyik leghasznosabb dolog, amit baszkul el tudsz majd mon
 
 Ez a helyzetek 80%-át megoldja. Két dologra figyelj:
 
-1. A főnév elveszíti a végső `-a` hangot, ha a **bat** szóval áll: *kafea* → *kafe bat*.
+1. A főnév elveszíti a végső `-a` hangot, ha a **bat** szóval áll: *kafea* → *kafe bat*. Ha az `-a` a szó része, és nem a névelő (*gazta*, *tortilla*), megmarad: *gazta bat*, *tortilla bat*.
 2. A **mesedez** a végére kerül, egy kis szünettel elválasztva.
 
 | Mit kérsz | Baszkul |
 |---|---|
 | Egy kávét | *Kafe bat, mesedez.* |
-| Egy kis sört | *Zurito bat, mesedez.* |
+| Egy zurito (kis pohár) | *Zurito bat, mesedez.* |
 | Egy vizet | *Ur bat, mesedez.* |
-| Egy vörösbort | *Ardo gorri bat, mesedez.* |
+| Egy vörösbort | *Ardo beltz bat, mesedez.* |
 | Egy almabort | *Sagardo bat, mesedez.* |
 
 ## Változatok igékkel

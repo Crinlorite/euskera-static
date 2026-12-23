@@ -128,9 +128,9 @@ S'afegeix al lloc d'origen. El patró s'adapta segons la terminació:
 |---|---|---|
 | -a (orgànica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal sense -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonant (*Madril*, *lan*) | + (e)tik o + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Consonant (*Madril*, *lan*) | + etik; en nombres de lugar también + tik (+ dik tras -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> Avís: rere consonant existeixen les dues variants (*Madriletik* / *Madrildik*) i totes dues són acceptades. La forma amb `-etik` és més estàndard i menys arriscada en escriure.
+> Avís: en els noms de lloc acabats en consonant existeixen les dues variants (*Madriletik* / *Madrildik*) i totes dues són correctes; la norma no en prefereix cap. Els noms comuns només admeten `-etik` (*lanetik*), així que aquesta forma no falla mai.
 
 ## Exemples
 
@@ -146,7 +146,7 @@ S'afegeix al lloc d'origen. El patró s'adapta segons la terminació:
 És molt freqüent combinar-los tots dos en una sola frase: **"d'on a on"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — L'avió va de Bilbao a Madrid.
-- **Autobusa Iruñetik Tutera doa.** — L'autobús va de Pamplona a Tudela.
+- **Autobusa Iruñetik Tuterara doa.** — L'autobús va de Pamplona a Tudela.
 - **Idoia bankutik supermerkatura doa.** — L'Idoia va del banc al supermercat.
 
 La pregunta general és **Nondik nora?**: "d'on a on?".
@@ -185,4 +185,4 @@ Les tres distàncies també tenen la seva forma NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Jo també vaig al supermercat! Anem-hi junts.
 
-> **Errors típics a evitar:** confondre *Bilbon* (a Bilbao) amb *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). I, dins de NONDIK, no oblidis que rere vocal va `-tik` i rere consonant s'intercala una `-e-` o s'admet `-dik`. Practica encadenant els tres sufixos amb la mateixa paraula: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan surti automàtic, ho tindràs.
+> **Errors típics a evitar:** confondre *Bilbon* (a Bilbao) amb *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). I, dins de NONDIK, no oblidis que rere vocal va `-tik` i rere consonant s'intercala una `-e-` (en noms de lloc acabats en -n o -l també s'admet `-dik`: *Madrildik*). Practica encadenant els tres sufixos amb la mateixa paraula: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan surti automàtic, ho tindràs.

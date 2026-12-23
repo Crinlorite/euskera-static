@@ -30,7 +30,7 @@ exercises:
     prompt: '"Zeharkatu" significa…'
     options: ["seguir recto", "cruzar", "girar", "subir"]
     answer: 1
-    explanation: 'De "zehar" (a través). "Zeharkatu kalea / zebrabidea" = cruzar la calle / el paso de cebra.'
+    explanation: 'De "zehar" (a través). "Zeharkatu kalea / zebra-bidea" = cruzar la calle / el paso de cebra.'
   - id: ex-no-fb1
     type: fill-in-blank
     prompt: 'Sigue recto = ___ aurrera.'
@@ -54,7 +54,7 @@ exercises:
       - { eu: segi aurrera, es: sigue recto }
       - { eu: jarraitu zuzen, es: continúa recto }
       - { eu: zeharkatu, es: cruzar }
-      - { eu: zebrabidea, es: paso de cebra }
+      - { eu: zebra-bidea, es: paso de cebra }
       - { eu: semaforoa, es: semáforo }
       - { eu: bidegurutzea, es: cruce }
       - { eu: errepidea, es: carretera }
@@ -107,8 +107,8 @@ En euskera, el imperativo afirmativo de los verbos de movimiento es muy directo:
 |---|---|
 | *semaforoa* | semáforo |
 | *bidegurutzea* | cruce, intersección |
-| *zebrabidea* | paso de cebra |
-| *biribilgunea* / *errotonda* | rotonda |
+| *zebra-bidea* | paso de cebra |
+| *biribilgunea* | rotonda |
 | *aldapa* | cuesta |
 | *eskailerak* | escaleras |
 | *zubia* | puente |
@@ -119,7 +119,7 @@ En euskera, el imperativo afirmativo de los verbos de movimiento es muy directo:
 
 - **Jo ezkerrera bidegurutzean.** — Gira a la izquierda en el cruce.
 - **Segi aurrera semaforora arte.** — Sigue recto hasta el semáforo.
-- **Zeharkatu zebrabidea.** — Cruza el paso de cebra.
+- **Zeharkatu zebra-bidea.** — Cruza el paso de cebra.
 - **Igo eskailerak eta sartu eraikinean.** — Sube las escaleras y entra en el edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baja la cuesta, y luego gira a la derecha.
 - **Egin atzera; gehiegi joan zara.** — Vuelve atrás; te has pasado.
@@ -134,4 +134,4 @@ En euskera, el imperativo afirmativo de los verbos de movimiento es muy directo:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, muy cerca. Cinco minutos a pie.
 
-> **Truco:** muchas indicaciones siguen un patrón fijo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufijo (*ezkerrera*, *semaforora*, *zebrabidea*). Si memorizas el patrón, puedes encadenar instrucciones largas combinando piezas.
+> **Truco:** muchas indicaciones siguen un patrón fijo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufijo (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memorizas el patrón, puedes encadenar instrucciones largas combinando piezas.

@@ -114,7 +114,7 @@ Eine typische Beschreibung eines Stadtviertels oder Dorfes folgt diesem Aufbau:
 1. **Wie** der Ort **ist** (Größe, Charakter): *Nire auzoa txikia eta polita da.*
 2. **Was es gibt** und was es nicht gibt: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Wo** die wichtigen Dinge **sind**: *Liburutegia plazaren ondoan dago.*
-4. **Wo du wohnst** und mit wem: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Wo du wohnst** und neben wem: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Wortschatz zur Beschreibung
 
@@ -147,7 +147,7 @@ Freie Übersetzung:
 
 | Frage | Art der Antwort |
 |---|---|
-| ***Non bizi zara?*** | Ort + Lokativ: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Ort + Lokativ: *X-(e)n bizi naiz* (Ortsnamen: *Bilbon*) oder *X-(e)an bizi naiz* (gewöhnliche Substantive: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adjektive: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existenz: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Ja/Nein: *Bai, badago / Ez, ez dago tabernarik.* |

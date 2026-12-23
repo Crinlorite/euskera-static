@@ -93,7 +93,7 @@ exercises:
 
 Yá conoces el **pasáu recién** (*joan naiz*, *jan dut*) d'A1. N'A2 das un pasu decisivu: el **pasáu completu** (*iragan burutua*). Ye l'equivalente al "fui / tuvi / fixi / dixi" qu'uses pa narrar fechos zarraos, alloñaos o yá distantes nel tiempu.
 
-Esta primer lleición céntrase nos verbos NOR: **izan** y **egon** en pasáu.
+Esta primer lleición céntrase nos verbos NOR: **izan** y **egon** en pasáu. Güeyu: *nintzen, zinen, zen…* ye amás l'auxiliar col que se forma'l pasáu completu de los verbos NOR: **participiu + nintzen** (*joan nintzen* = fui, *etorri zen* = vino, *egon ginen* = tuvimos).
 
 ## Pasáu de *izan* (ser)
 
@@ -106,7 +106,7 @@ Esta primer lleición céntrase nos verbos NOR: **izan** y **egon** en pasáu.
 | zuek | **zineten** | yerais / fuistis |
 | haiek | **ziren** | yeren / foron |
 
-> Conseyu: la **n** final apaez en toles formes (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Ye la marca clásica del pasáu n'eusquera.
+> Conseyu: la **n** final apaez en toles formes (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Ye la marca clásica del pasáu n'eusquera.
 
 ## Pasáu de *egon* (tar) — sintéticu
 
@@ -114,14 +114,14 @@ Esta primer lleición céntrase nos verbos NOR: **izan** y **egon** en pasáu.
 
 | Pronome | Pasáu | Asturianu |
 |---|---|---|
-| ni | **nengoen** | taba / tuvi |
-| zu | **zeunden** | tabes / tuvisti |
-| hura | **zegoen** | taba / tuvo |
-| gu | **geunden** | tábemos / tuvimos |
-| zuek | **zeundeten** | tabais / tuvistis |
-| haiek | **zeuden** | taben / tuvieron |
+| ni | **nengoen** | taba |
+| zu | **zeunden** | tabes |
+| hura | **zegoen** | taba |
+| gu | **geunden** | tábemos |
+| zuek | **zeundeten** | tabais |
+| haiek | **zeuden** | taben |
 
-> Na fala cotidiana tamién val **egon nintzen / egon zen** etc., con auxiliar. Les formes sintétiques suenen más cuidaes o lliteraries, pero vas sentiles muncho.
+> Güeyu: *nengoen* ye "taba" (cómo o ónde taba nesi momentu). Pa "tuvi" (fechu zarráu) úsase'l participiu + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ayeri taba en casa y sonó'l teléfonu) / *Atzo egun osoan etxean **egon nintzen*** (ayeri tuvi en casa tol día).
 
 ## Distinción: *izan* en pasáu vs *egon* en pasáu
 
@@ -171,6 +171,6 @@ Igual que en presente: **ez** delantre del verbu.
 
 ## Mini-testu
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Nota:** nesti pasaxe conviven *zen* (yera), *zegoen* (taba) y otres formes que vamos ver nes próximes lleiciones. Esi ye'l corazón de la unidá 2: enxareyar formes de pasáu pa narrar.

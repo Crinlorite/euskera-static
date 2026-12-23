@@ -39,10 +39,9 @@ exercises:
   explanation: 'Obje bi plireer la (sarrerak), jëf ju taxaw itam plireer la: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander amoon na wotoor bu xonq = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* ci pase bu dajee, persona 3 siŋgileer = *zeukan*.'
+  prompt: "Lander amoon na wotoor bu xonq = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* ci pase bu dajee, persona 3 siŋgileer = *zeukan*. *zuen* (ci *ukan*) itam baax na."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ Njàng bii di yaatal pase ci jëf (verbe) yu **NOR-NORK** (jëf yu am obje (tran
 | zuek | **zenuten** | yeen ko |
 | haiek | **zuten** | ñoom ko |
 
-> Melokaan yi dañuy jeex **saa su ne ci -n**, te araf bu njëkk mooy màndarga bu persona: **n-** (man), **z-** (yow / yeen / ñoom), **g-** (nun).
+> Melokaan yi dañuy jeex **saa su ne ci -n**, te araf bu njëkk mooy màndarga bu persona: **n-** (man), **z-** (yow, moom, yeen, ñoom), **g-** (nun).
 
 ## Obje bu plireer — *nituen*
 
@@ -142,10 +141,10 @@ Bu obje bi **plireer** (téere yi, tike yi, biyeer yi), jëf ju taxaw (auxiliair
 
 | Wuutu-tur | Melokaan | Wolof |
 |---|---|---|
-| ni | **neukan** | amoon naa |
-| zu | **zeneukan** | amoon nga |
-| hura | **zeukan** | amoon na |
-| gu | **geneukan** | amoon nanu |
+| nik | **neukan** | amoon naa |
+| zuk | **zeneukan** | amoon nga |
+| hark | **zeukan** | amoon na |
+| guk | **geneukan** | amoon nanu |
 | zuek | **zeneukaten** | amoon ngeen |
 | haiek | **zeukaten** | amoon nañu |
 
@@ -153,10 +152,10 @@ Bu obje bi **plireer** (téere yi, tike yi, biyeer yi), jëf ju taxaw (auxiliair
 
 | Wuutu-tur | Melokaan | Wolof |
 |---|---|---|
-| ni | **nekien** | xamoon naa |
-| zu | **zenekien** | xamoon nga |
-| hura | **zekien** | xamoon na |
-| gu | **genekien** | xamoon nanu |
+| nik | **nekien** | xamoon naa |
+| zuk | **zenekien** | xamoon nga |
+| hark | **zekien** | xamoon na |
+| guk | **genekien** | xamoon nanu |
 | zuek | **zenekiten** | xamoon ngeen |
 | haiek | **zekiten** | xamoon nañu |
 
@@ -182,7 +181,7 @@ Bu obje bi **plireer** (téere yi, tike yi, biyeer yi), jëf ju taxaw (auxiliair
 >
 > *Ez genituen sarrerak erosi.* — Jëndunu tike yi.
 
-> Bu obje bi negasooŋ, dafay faral a feeñ ci partitif: *filmik, ezer, txikirik*. Mooy *-rik* bi nga gis ci A1.
+> Bu obje bu kàddu bu negasooŋ amul digg, dafay faral a feeñ ci partitif (**-ik** gannaaw konsonan, **-rik** gannaaw vokàl): *filmik*, *ogirik*. *Ezer* ("dara") amul sufiks: pronon bu negasooŋ ak laaj la. Mooy partitif bi nga gis ci A1.
 
 ## Nettali bu gàtt
 

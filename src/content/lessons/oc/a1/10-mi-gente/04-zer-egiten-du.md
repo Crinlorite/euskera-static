@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Com ditzes "Trabalhe en espitau"?
+  prompt: "Com ditzes \"Trabalhe en espitau\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = en espitau (locatiu -ean), "lan egiten du" = trabalhe (3au persona).'
+  explanation: "\"Ospitalean\" = en espitau (ospitale + locatiu -an), \"lan egiten du\" = trabalhe (3au persona)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Viu en Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = viu (literaument: "ei viuents"). Tàra 1a persona serie "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — en quina profession encaixe melhor?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — en quina profession encaixe melhor?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Se trabalhe en un euskaltegi, lo mès probable ei que sigue professor/a (irakaslea).
+  explanation: "Se trabalhe en un euskaltegi, lo mès probable ei que sigue professor/a (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: A 40 ans = Berrogei urte ___.
@@ -110,7 +110,7 @@ Eth sufix **`-(e)an`** ("en") ja lo coneishes dera unitat de barri e de residén
 
 | Lòc | Frasa |
 |---|---|
-| ospitala (espitau) | *ospitale**an** lan egiten du* |
+| ospitalea (espitau) | *ospitale**an** lan egiten du* |
 | eskola (escòla) | *eskola**n** lan egiten du* |
 | taberna (tauèrna) | *taberna**n** lan egiten du* |
 | bulegoa (burèu) | *bulego**an** lan egiten du* |

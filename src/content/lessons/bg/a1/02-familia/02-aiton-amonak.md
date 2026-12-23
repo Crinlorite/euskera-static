@@ -5,7 +5,7 @@ code: 02-aiton-amonak
 unit: 02-familia
 level: a1
 order: 2
-title: Aiton-amonak (баба и дядо)
+title: "Aitona-amonak (баба и дядо)"
 estimatedMinutes: 10
 covers:
 - family-extended
@@ -13,22 +13,16 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-  - eu: aitona
-    es: дядо
-  - eu: amona
-    es: баба
-  - eu: aiton-amonak
-    es: баба и дядо
-  - eu: biloba
-    es: внук/внучка
-  - eu: bilobak
-    es: внуците
+    - { eu: "aitona", es: "дядо" }
+    - { eu: "amona", es: "баба" }
+    - { eu: "aitona-amonak", es: "баба и дядо" }
+    - { eu: "biloba", es: "внук/внучка" }
+    - { eu: "bilobak", es: "внуците" }
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Моите баба и дядо = nire ___.
-  answers:
-  - aiton-amonak
-  explanation: '"Aiton-amonak" съчетава aitona + amona в множествено число — често срещан в баския начин за назоваване на двойки.'
+  prompt: "Моите баба и дядо = nire ___."
+  answers: ["aitona-amonak", "aiton-amonak"]
+  explanation: "\"Aitona-amonak\" съчетава aitona + amona в множествено число — често срещан в баския начин за назоваване на двойки."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" означава...'
@@ -41,7 +35,7 @@ exercises:
   explanation: '"Biloba" означава внук или внучка. Няма граматически род.'
 ---
 
-На баски дядото е **aitona**, а бабата — **amona**. В множествено число се предпочита съчетаната форма **aiton-amonak**, която означава "баба и дядо" (двамата заедно).
+На баски дядото е **aitona**, а бабата — **amona**. В множествено число се предпочита съчетаната форма **aitona-amonak**, която означава "баба и дядо" (двамата заедно). Ще срещнеш и *aiton-amonak*, традиционната форма; речникът на Euskaltzaindia дава *aitona-amonak*.
 
 ## Речник
 
@@ -49,7 +43,7 @@ exercises:
 |---|---|
 | *aitona* | дядо |
 | *amona* | баба |
-| *aiton-amonak* | баба и дядо (двамата) |
+| *aitona-amonak* | баба и дядо (двамата) |
 | *biloba* | внук/внучка |
 | *bilobak* | внуците |
 
@@ -58,10 +52,10 @@ exercises:
 Баският има елегантен начин да говори за двойки или групи от един и същи вид, като съчетава двете думи в множествено число:
 
 - **anai-arrebak** — братя и сестри
-- **aiton-amonak** — баба и дядо
+- **aitona-amonak** — баба и дядо
 - **seme-alabak** — синове и дъщери
 
-> Когато искаш да кажеш "баба и дядо дойдоха у нас", достатъчно е **Nire aiton-amonak etxera etorri ziren** — без да казваш поотделно "дядо и баба".
+> Когато искаш да кажеш "баба и дядо дойдоха у нас", достатъчно е **Nire aitona-amonak etxera etorri ziren** — без да казваш поотделно "дядо и баба".
 
 ## Полезни изречения
 

@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: kawa
-  - eu: kafe hutsa
-    es: czarna kawa
-  - eu: kafesnea
-    es: kawa z mlekiem
-  - eu: kafe ebakia
-    es: kawa z odrobiną mleka (cortado)
-  - eu: kafe deskafeinatua
-    es: kawa bezkofeinowa
-  - eu: infusioa
-    es: napar ziołowy
-  - eu: tea
-    es: herbata
-  - eu: ura
-    es: woda
-  - eu: esnea
-    es: mleko
-  - eu: zumoa
-    es: sok
-  - eu: ardo gorria
-    es: wino czerwone
-  - eu: ardo zuria
-    es: wino białe
-  - eu: garagardoa
-    es: piwo
-  - eu: zuritoa
-    es: małe piwo (z beczki)
-  - eu: sagardoa
-    es: cydr
-  - eu: ogia
-    es: chleb
-  - eu: gazta
-    es: ser
-  - eu: urdaiazpikoa
-    es: szynka
-  - eu: tortilla
-    es: tortilla (omlet z ziemniakami)
+    - { eu: "kafea", es: "kawa" }
+    - { eu: "kafe hutsa", es: "czarna kawa" }
+    - { eu: "kafesnea", es: "kawa z mlekiem" }
+    - { eu: "kafe ebakia", es: "kawa z odrobiną mleka (cortado)" }
+    - { eu: "kafe deskafeinatua", es: "kawa bezkofeinowa" }
+    - { eu: "infusioa", es: "napar ziołowy" }
+    - { eu: "tea", es: "herbata" }
+    - { eu: "ura", es: "woda" }
+    - { eu: "esnea", es: "mleko" }
+    - { eu: "zukua", es: "sok" }
+    - { eu: "ardo beltza", es: "wino czerwone" }
+    - { eu: "ardo zuria", es: "wino białe" }
+    - { eu: "garagardoa", es: "piwo" }
+    - { eu: "zuritoa", es: "małe piwo (mała szklanka)" }
+    - { eu: "sagardoa", es: "cydr" }
+    - { eu: "ogia", es: "chleb" }
+    - { eu: "gazta", es: "ser" }
+    - { eu: "urdaiazpikoa", es: "szynka" }
+    - { eu: "tortilla", es: "tortilla (omlet z ziemniakami)" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: kawa
-  - eu: kafesnea
-    es: kawa z mlekiem
-  - eu: ura
-    es: woda
-  - eu: ardo gorria
-    es: czerwone wino
-  - eu: garagardoa
-    es: piwo
-  - eu: sagardoa
-    es: cydr
-  - eu: zumoa
-    es: sok
-  - eu: tea
-    es: herbata
+    - { eu: "kafea", es: "kawa" }
+    - { eu: "kafesnea", es: "kawa z mlekiem" }
+    - { eu: "ura", es: "woda" }
+    - { eu: "ardo beltza", es: "czerwone wino" }
+    - { eu: "garagardoa", es: "piwo" }
+    - { eu: "sagardoa", es: "cydr" }
+    - { eu: "zukua", es: "sok" }
+    - { eu: "tea", es: "herbata" }
 ---
 
 Duża część życia towarzyskiego w Euskal Herria toczy się w **tabernie** (barze). Znajomość podstawowych napojów i jedzenia po baskijsku natychmiast otworzy ci drzwi: paczka przyjaciół, wizyta w nowym miasteczku, *poteo*. Zacznijmy od słownictwa.
@@ -129,13 +102,13 @@ Kawa to prawdopodobnie to, co będziesz zamawiać najczęściej. Występuje w ki
 | Baskijski | Polski |
 |---|---|
 | *ura* | woda |
-| *zumoa* | sok |
+| *zukua* | sok |
 | *esnea* | mleko |
 | *ardoa* | wino |
-| *ardo gorria* | wino czerwone |
+| *ardo beltza* | wino czerwone |
 | *ardo zuria* | wino białe |
 | *garagardoa* | piwo |
-| *zuritoa* | małe piwo z beczki (typowe) |
+| *zuritoa* | zurito (małe piwo: typowe małe piwo z beczki) |
 | *sagardoa* | cydr |
 | *txakolina* | txakoli (baskijskie białe wino) |
 | *patxarana* | pacharán (likier z tarniny) |

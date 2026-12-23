@@ -22,14 +22,14 @@ exercises:
   explanation: 'Le *-egi* de l''unité 04 (gehiegi/gutxiegi) appliqué à la taille : handi**egi**a = trop grand ; txiki**egi**a = trop petit.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
-  prompt: Tu veux retourner un article et récupérer l'argent. Tu dis…
+  prompt: "Tu veux retourner un article et récupérer l'argent. Tu dis…"
   options:
-  - Probatzera noa
-  - Dirua itzuli nahi nuke
-  - Beste kolore bat baduzue?
-  - Poltsa bat nahi dut
+    - "Probatzera noa"
+    - "Dirua itzuliko didazue?"
+    - "Beste kolore bat baduzue?"
+    - "Poltsa bat nahi dut"
   answer: 1
-  explanation: '*Dirua itzuli* = rendre l''argent. *Itzuli* est le verbe star de la leçon : retourner (un article) ET revenir.'
+  explanation: "*Dirua itzuliko didazue?* = vous me rendez l'argent ? *Itzuli* est le verbe star de la leçon : rendre ET revenir. Attention : *Dirua itzuli nahi nuke* voudrait dire « (moi) je voudrais rendre l'argent »."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Pour échanger ou retourner un article, on te demandera presque toujours…
@@ -42,10 +42,9 @@ exercises:
   explanation: '*Tiketa* = le ticket de caisse/reçu. Sans ticket, pas de paradis (ni de retour).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: Puis-je essayer ce pantalon ? = praka hauek ___ ditzaket?
-  answers:
-  - probatu
-  explanation: '*Probatu* = essayer. Avec l''*ahalera* : probatu **ditzaket** (pluriel : le mot *praka*, ''pantalon'', est au pluriel).'
+  prompt: "Puis-je essayer ce pantalon ? = praka hauek ___ ditzaket?"
+  answers: ["probatu", "proba"]
+  explanation: "*Probatu* = essayer. Avec l'*ahalera* : probatu **ditzaket** ou, avec la racine, **proba ditzaket** (pluriel : le vêtement « praka » se met au pluriel)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: C'est trop petit pour moi ; je veux l'échanger = txikia geratzen zait; ___ nahi dut.
@@ -55,34 +54,20 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-  - eu: probatu
-    es: essayer
-  - eu: probalekua
-    es: la cabine d'essayage
-  - eu: neurria / talla
-    es: la taille
-  - eu: ondo geratzen zait
-    es: ça me va bien
-  - eu: txikiegia
-    es: trop petit
-  - eu: handiegia
-    es: trop grand
-  - eu: aldatu
-    es: échanger
-  - eu: itzuli
-    es: retourner
-  - eu: dirua itzuli
-    es: rembourser
-  - eu: tiketa
-    es: le ticket de caisse
-  - eu: merkealdiak
-    es: les soldes
-  - eu: deskontua
-    es: la réduction
-  - eu: beste kolore batean
-    es: dans une autre couleur
-  - eu: akats bat dauka
-    es: il a un défaut
+    - { eu: "probatu", es: "essayer" }
+    - { eu: "probagela", es: "la cabine d'essayage" }
+    - { eu: "neurria / talla", es: "la taille" }
+    - { eu: "ondo geratzen zait", es: "ça me va bien" }
+    - { eu: "txikiegia", es: "trop petit" }
+    - { eu: "handiegia", es: "trop grand" }
+    - { eu: "aldatu", es: "échanger" }
+    - { eu: "itzuli", es: "retourner" }
+    - { eu: "dirua itzuli", es: "rembourser" }
+    - { eu: "tiketa", es: "le ticket de caisse" }
+    - { eu: "merkealdiak", es: "les soldes" }
+    - { eu: "deskontua", es: "la réduction" }
+    - { eu: "beste kolore batean", es: "dans une autre couleur" }
+    - { eu: "akats bat dauka", es: "il a un défaut" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
@@ -107,7 +92,7 @@ Tu savais déjà faire des achats depuis le A1. Cette leçon, c'est le **niveau 
 | Français | Basque |
 |---|---|
 | Puis-je l'essayer ? | *Probatu dezaket?* |
-| La cabine d'essayage | *probalekua* |
+| La cabine d'essayage | *probagela* |
 | La taille | *neurria / talla* |
 | Quelle taille faites-vous ? | *Zein neurri erabiltzen duzu?* |
 | Ça me va bien / mal | *Ondo / gaizki geratzen zait* |
@@ -117,7 +102,7 @@ Tu savais déjà faire des achats depuis le A1. Cette leçon, c'est le **niveau 
 
 > *— Praka hauek **probatu ditzaket**?*
 >
-> *— Noski, **probalekua** hor atzean dago.*
+> *— Noski, **probagela** hor atzean dago.*
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
@@ -151,7 +136,7 @@ Remarquez le NOR-NORI-NORK enchaîné : *itzuliko didazue* (vous me le rembourse
 
 ## Soldes et prix (révision avec du peps)
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Ce sont les soldes : tout à 50 % !
+> ***Merkealdiak** daude: dena **% 50ean**!* — Ce sont les soldes : tout à 50 % !
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Avec la réduction, seulement 19,95 €.
 >

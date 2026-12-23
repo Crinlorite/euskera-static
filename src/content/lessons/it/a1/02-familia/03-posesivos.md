@@ -51,7 +51,7 @@ I possessivi in basco si collocano **prima del sostantivo**, come in italiano. N
 |---|---|---|---|
 | ni | **nire** | nire ama | mia madre |
 | zu | **zure** | zure aita | tuo padre |
-| hura | **bere** | bere arreba | sua sorella (di lui/lei) |
+| hura | **bere** | bere arreba | sua sorella (di lui) |
 | gu | **gure** | gure etxea | la nostra casa |
 | zuek | **zuen** | zuen lagunak | i vostri amici |
 | haiek | **beren** | beren autoa | la loro macchina |
@@ -65,4 +65,4 @@ Combina ciò che hai imparato per descrivere la tua famiglia:
 - *Nire aita Mattin da.* — Mio padre è Mattin.
 - *Zure ama nongoa da?* — Di dov'è tua madre?
 - *Bere arreba Donostiakoa da.* — Sua sorella è di Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — I nostri nonni vivono a Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — I nostri nonni vivono a Bilbao.

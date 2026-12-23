@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: ¿Cómo dices "Trabaya nel hospital"?
+  prompt: "¿Cómo dices \"Trabaya nel hospital\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = nel hospital (locativu -ean), "lan egiten du" = trabaya (3ª persona).'
+  explanation: "\"Ospitalean\" = nel hospital (ospitale + llocativu -an), \"lan egiten du\" = trabaya (3ª persona)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Vive en Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = vive (lliteral: "ta viviendo"). Pa la 1ª persona sería "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — ¿en qué oficiu encaxa meyor?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — ¿en qué oficiu encaxa meyor?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Si trabaya nun euskaltegi, lo más probable ye que seya profesor/a (irakaslea).
+  explanation: "Si trabaya nun euskaltegi, lo más probable ye que seya profesor/a (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Tien 40 años = Berrogei urte ___.
@@ -110,7 +110,7 @@ El sufixu **`-(e)an`** ("en") yá lu conoces de la unidá de barriu y de residen
 
 | Llugar | Frase |
 |---|---|
-| ospitala (hospital) | *ospitale**an** lan egiten du* |
+| ospitalea (hospital) | *ospitale**an** lan egiten du* |
 | eskola (escuela) | *eskola**n** lan egiten du* |
 | taberna (chigre) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |

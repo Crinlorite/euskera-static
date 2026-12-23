@@ -55,34 +55,20 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-  - eu: Norekin bizi zara?
-    es: Z kim mieszkasz?
-  - eu: bakarrik bizi naiz
-    es: mieszkam sam/a
-  - eu: gurasoekin bizi naiz
-    es: mieszkam z rodzicami
-  - eu: lagunarekin bizi naiz
-    es: mieszkam z przyjacielem/przyjaciółką
-  - eu: lagunekin bizi naiz
-    es: mieszkam z przyjaciółmi
-  - eu: bikotekidearekin
-    es: z moim partnerem/moją partnerką
-  - eu: senarrarekin
-    es: z moim mężem
-  - eu: emaztearekin
-    es: z moją żoną
-  - eu: anaiarekin / arrebarekin
-    es: z moim bratem / moją siostrą
-  - eu: pisukidea
-    es: współlokator/współlokatorka
-  - eu: txakurrarekin
-    es: z psem
-  - eu: katuarekin
-    es: z kotem
-  - eu: alokairuan bizi naiz
-    es: mieszkam w wynajmowanym mieszkaniu
-  - eu: nire pisua da
-    es: to moje mieszkanie (własnościowe)
+    - { eu: "Norekin bizi zara?", es: "Z kim mieszkasz?" }
+    - { eu: "bakarrik bizi naiz", es: "mieszkam sam/a" }
+    - { eu: "gurasoekin bizi naiz", es: "mieszkam z rodzicami" }
+    - { eu: "lagunarekin bizi naiz", es: "mieszkam z moim przyjacielem/moją przyjaciółką" }
+    - { eu: "lagunekin bizi naiz", es: "mieszkam z przyjaciółmi" }
+    - { eu: "bikotekidearekin", es: "z moim partnerem/moją partnerką" }
+    - { eu: "senarrarekin", es: "z moim mężem" }
+    - { eu: "emaztearekin", es: "z moją żoną" }
+    - { eu: "anaiarekin / arrebarekin", es: "z moim bratem / moją siostrą" }
+    - { eu: "pisukidea", es: "współlokator/współlokatorka" }
+    - { eu: "txakurrarekin", es: "z psem" }
+    - { eu: "katuarekin", es: "z kotem" }
+    - { eu: "alokairuan bizi naiz", es: "mieszkam w wynajmowanym mieszkaniu" }
+    - { eu: "nire pisua da", es: "to moje mieszkanie (własnościowe)" }
 ---
 
 Jednym z podstawowych pytań, aby kogoś poznać, jest **Norekin bizi zara?** — „Z kim mieszkasz?”. W odpowiedzi używa się sufiksu **`-(r)ekin`**, zwanego **sociativem**, który w języku baskijskim oznacza „z” w znaczeniu towarzystwa.
@@ -99,7 +85,7 @@ Dodaje się go do rzeczownika, już z jego rodzajnikiem:
 | txakurra (pies) | **txakurrarekin** | z psem |
 | bikotekidea (partner/partnerka) | **bikotekidearekin** | z partnerem/partnerką |
 
-> Do imion własnych i do *bat* dodaje się **-(e)kin** bezpośrednio, bez rodzajnika: *Miren + ekin → Mirenekin* (z Miren), *lagun batekin* (z przyjacielem).
+> Do imion własnych i do *bat* dodaje się **-(r)ekin** bezpośrednio, bez rodzajnika (*-ekin* po spółgłosce, *-rekin* po samogłosce): *Miren + ekin → Mirenekin* (z Miren), *Ane + rekin → Anerekin* (z Ane), *lagun batekin* (z przyjacielem).
 
 ## Liczba mnoga
 
@@ -137,7 +123,7 @@ Jeśli mieszkasz bez towarzystwa, nie trzeba używać `-rekin`:
 
 ## Przykładowa rozmowa
 
-> — *Kaixo Maialen! Norekin bizi zara?*
+> — *Kaixo, Maialen! Norekin bizi zara?*
 >
 > — *Bi pisukiderekin bizi naiz Iruñean. Eta zu?*
 >

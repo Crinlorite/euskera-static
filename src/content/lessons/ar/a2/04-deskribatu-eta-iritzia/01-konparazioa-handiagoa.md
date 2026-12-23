@@ -32,10 +32,9 @@ exercises:
   explanation: 'صفة + -agoa: *txikia → txikiagoa* (أصغر).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: هذا المنزل أكبر من ذاك = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'الأداة *baino* توضع **بين** العنصرين المقارنين. ترتيبها: *X baino Y-agoa*.'
+  prompt: "هذا المنزل أكبر من ذاك = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "الأداة *baino* تأتي مباشرة **بعد** الطرف الثاني في المقارنة (الذي في العربية يلي \"من\"): *hura baino handiagoa* = أكبر من تلك."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ exercises:
 
 > **X baino Y-AGO(A)**
 
-- **baino** توضع بين العنصرين المقارنين — تعادل "من".
+- **baino** تعادل "من" وتأتي مباشرة بعد الطرف الثاني في المقارنة (X): *Olatz **baino** altuagoa* = أطول من Olatz.
 - **-ago** تضاف إلى الصفة أو الظرف (مثل وزن «أفعل» في العربية: «أكبر»).
 - إذا جاءت مع اسم معرّف، تأخذ الصفة لاحقتها المعتادة **-a**: *altuago**a***.
 
@@ -98,7 +97,7 @@ exercises:
 | أصغر | *txiki**agoa*** |
 | أغلى | *garesti**agoa*** |
 | أجمل | *polit**agoa*** |
-| أسرع | *azkar**agoa*** |
+| أسرع | *azkarr**agoa*** |
 
 ## جمل نموذجية
 
@@ -110,7 +109,7 @@ exercises:
 | القهوة أغلى من الشاي | *Kafea tea **baino** garesti**ago** dago* |
 | *Garazi* يركض أسرع مني | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **الترتيب:** في اللغة الباسكية، أداة المقارنة "من" (*baino*) تأتي بين الشيئين المقارنين، وليس بعد الصفة. **X baino Y-agoa** تعني حرفيًا "X من Y-أكثر".
+> **الترتيب:** في اللغة الباسكية، أداة المقارنة "من" (*baino*) تأتي بعد ما نقارن به وقبل الصفة، وليس بعد الصفة. **X baino Y-agoa** تعني حرفيًا "X من Y-أكثر".
 
 ## الصفات الشاذة
 
@@ -137,7 +136,7 @@ exercises:
 | يدرس أقل من قبل | *Lehen **baino gutxiago** ikasten du* |
 | آكل فاكهة أكثر من الخضار | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* و *gutxiago* تأتيان **قبل** الفعل (*gehiago ikasten du*) و**بعد** الاسم (*fruta gehiago*)، وتبقى *baino* في مكانها بين العنصرين المقارنين.
+> *Gehiago* و *gutxiago* تأتيان **بعد** الاسم (*fruta gehiago*)، وإذا لم يكن هناك اسم، فقبل الفعل (*gehiago ikasten du*)؛ وتبقى *baino* في مكانها، بعد الطرف الثاني (*barazkiak baino*).
 
 ## المقارنة مع الظروف
 
@@ -156,9 +155,9 @@ exercises:
 
 ## النفي: "أقل من"
 
-للتعبير عن "أقل من"، الصيغة الطبيعية هي **gutxiago + baino**:
+للتعبير عن "أقل من"، الصيغة الطبيعية هي **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — *Lander* يعمل أقل مني.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — *Lander* يعمل أقل مني.
 
 أو باستخدام المقارنة المعكوسة:
 

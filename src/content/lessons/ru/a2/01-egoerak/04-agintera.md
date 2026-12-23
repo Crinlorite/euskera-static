@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Как по-баскски сказать «иди сюда» (одному человеку, неформально)?
+  prompt: "Как по-баскски сказать «иди сюда» одному человеку (*zu*)?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* — это синтетическая форма повелительного наклонения глагола *etorri* (приходить) для местоимения *zu* (ты). Это естественная форма для приказов и просьб.'
+  explanation: "*Zatoz* — это синтетическая форма повелительного наклонения глагола *etorri* (приходить) для местоимения *zu* (ты). Это естественная форма для приказов и просьб."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: «Eseri, mesedez» означает…
@@ -33,10 +33,9 @@ exercises:
   explanation: 'Самая распространенная форма утвердительного повелительного наклонения образуется просто с помощью причастия: *hartu* (возьми), *eseri* (садись). «Пожалуйста» — это *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Передай мне воду, пожалуйста = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = «дай мне» (форма повелительного наклонения NOR-NORI-NORK от глагола *eman*, обращенная к *zu* (ты) и относящаяся ко мне *niri* (мне)).'
+  prompt: "Дай мне воду, пожалуйста = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = «дай мне» (форма повелительного наклонения NOR-NORI-NORK от глагола *eman*, обращённая к *zu* и ко мне, *niri*). Подходит и одно причастие: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ exercises:
 |---|---|---|
 | *etorri* (приходить) | **Zatoz** | **Zatozte** |
 | *joan* (идти) | **Zoaz** | **Zoazte** |
-| *ekarri* (приносить) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (приносить) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (уносить) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (быть) | **Egon** / **Lasai** (спокойно!) | **Egon** |
+| *egon* (быть) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Культурная заметка:** в баскском языке **повелительный** тон смягчается интонацией и контекстом, а не описательными оборотами («не мог бы ты...»). Обычно достаточно сопроводить приказ словом *mesedez* или улыбкой. Если вы хотите быть более вежливым, скажите *eman ahal didazu...?* (можешь мне дать...?)
+> **Культурная заметка:** в баскском языке **повелительный** тон смягчается интонацией и контекстом, а не описательными оборотами («не мог бы ты...»). Обычно достаточно сопроводить приказ словом *mesedez* или улыбкой. Если вы хотите быть более вежливым, спросите в будущем времени: *emango didazu...?* / *emango al didazu...?* (дашь мне...?, дашь ли мне...?).

@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = prumèr; *gero* = demprèp; *azkenean* = finaument. Ei era cadena estandard entà encadenar accions.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Entà parlar dera scèna de hons (com ère eth dia, a on èren) en ua istòria, quin passat utilize?
+  prompt: "Entà parlar dera scèna de hons (com ère eth dia, a on èren) en ua istòria, quin passat utilize?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Present
-  - Passat recent (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Present"
+    - "Passat recent (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: Era scèna, era descripcion e es abituds van en imperfècte. Es accions puntuaus que hèn avançar era istòria van en burutua.
+  explanation: "Era scèna, era descripcion e es abituds van en imperfècte. Es accions puntuaus que hèn avançar era istòria van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Hè un mes anèri a Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Aguesta leccion ei **integradora**: combine eth passat complet, imperfècte e as
 Çò que ja as:
 
 - *Iragan burutua* (leccion 1 e 2): hèt puntuau.
-- *Iragan ez burutua* (leccion 4): abitud o descripcion.
+- *Iragan ez-burutua* (leccion 4): abitud o descripcion.
 - Vèrbs sintetics en passat (leccion 3): descriuen scènes en cors.
 - Marcadors temporaus deth passat (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ Aguestes estructures apareishen en quinsevolh biografia o relat personau:
 Fixa-te ena coreografia:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (accions puntuaus).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (scèna, hons, abitud).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (scèna, hons, abitud).
 
 ## Com bastir eth tòn pròpri relat
 
@@ -189,6 +189,6 @@ Ua recèpta practica entà A2:
 | Com ère eth tòn pòble? | *Nolakoa zen zure herria?* |
 | Per qué te mudères? | *Zergatik aldatu zinen etxez?* |
 
-> **Rèpte A2:** escriu era tua pròpria mini-biografia en cinc frases en barrejant burutua e ez burutua. Comence per *jaio nintzen*, seguís damb era scèna dera tua enfança (*bizi ginen, etxean...*), encadene tres hèts clau e barre en present.
+> **Rèpte A2:** escriu era tua pròpria mini-biografia en cinc frases en barrejant burutua e ez-burutua. Comence per *jaio nintzen*, seguís damb era scèna dera tua enfança (*bizi ginen, etxean...*), encadene tres hèts clau e barre en present.
 
 > **Nòta culturau:** es biografies e *bizipen-kontaketak* son un genre fòrça frequent en aprendissatge deth basc adult. Gaireben toti es manuaus A2 includissen entrevistes a persones granes, escrivans, esportistes. Ei era melhor manèra de consolidar eth passat e, ath madeish temps, descurbir referents culturaus coma Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.

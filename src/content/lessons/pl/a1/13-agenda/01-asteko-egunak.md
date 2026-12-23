@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — weekend, dosłownie „koniec tygodnia”.'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: „W poniedziałek idę na siłownię” = ___ kiroldegira noa.
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* przy dniach tygodnia = „w”. *Astelehenean* — „w poniedziałek”.'
+  prompt: "„W poniedziałek idę do ośrodka sportowego” = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* przy dniach tygodnia = „w”. *Astelehenean* — „w poniedziałek”."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: „W każdy poniedziałek” = ___
@@ -105,7 +103,7 @@ Zanim zaczniemy mówić o planach i harmonogramach, powtórzmy dni tygodnia i na
 | *larunbata* | sobota | larun + bata |
 | *igandea* | niedziela | historyczny dzień świąteczny |
 
-> **Wskazówka do zapamiętania:** słowo **aste** (tydzień) pojawia się na początku dni roboczych. *Astelehen-, astear-, asteazken-* prawie odliczają na głos początek, środek i koniec tygodnia.
+> **Wskazówka do zapamiętania:** słowo **aste** (tydzień) pojawia się na początku dni roboczych. *Astelehen-, astearte-, asteazken-* prawie odliczają na głos początek, środek i koniec tygodnia.
 
 ## Jak powiedzieć „w poniedziałek” — sufiks `-(e)an`
 
@@ -117,7 +115,7 @@ Aby określić datę wydarzenia, do dnia dodaje się `-(e)an`:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ Dla regularnej częstotliwości:
 - *larunbatero* — w każdą sobotę
 - *egunero* — każdego dnia
 - *astero* — co tydzień
-- *astebururo* — w każdy weekend
+- *asteburuero* — w każdy weekend
 
 ## Dzień + czynność: przykłady
 
 | Euskera | Polski |
 |---|---|
-| *Astelehenean kiroldegira noa.* | W poniedziałek idę na siłownię. |
+| *Astelehenean kiroldegira noa.* | W poniedziałek idę do ośrodka sportowego. |
 | *Asteartean euskara klasea dut.* | We wtorek mam lekcję baskijskiego. |
 | *Ostiralean parranda egiten dugu.* | W piątek wychodzimy poimprezować. |
 | *Larunbatean familiaren etxera joango naiz.* | W sobotę pojadę do domu rodzinnego. |

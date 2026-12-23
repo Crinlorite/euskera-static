@@ -114,7 +114,7 @@ Ua descripcion tipica de quartièr o pòble seguís aguest orde:
 1. **Com ei** eth lòc (grandor, caractèr): *Nire auzoa txikia eta polita da.*
 2. **Qué i a** e qué non i a: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **A on ei** cada causa importanta: *Liburutegia plazaren ondoan dago.*
-4. **A on viues tu** e damb qui: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **A on viues tu** e ath costat de qui: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabulari de descripcion
 
@@ -147,7 +147,7 @@ Traduccion liura:
 
 | Qüestion | Tipe de responsa |
 |---|---|
-| ***Non bizi zara?*** | Lòc + locatiu: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Lòc + locatiu: *X-(e)n bizi naiz* (nòms de lòc: *Bilbon*) o *X-(e)an bizi naiz* (nòms comuns: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adjectius: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existéncia: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Òc/non: *Bai, badago / Ez, ez dago tabernarik.* |

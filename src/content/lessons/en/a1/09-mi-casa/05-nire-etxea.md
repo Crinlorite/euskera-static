@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = how much/many, "gela" = room, "ditu" = it has (multiple objects).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: My house is bright = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = bright (from "argi" = light + the suffix -tsu for abundance).'
+  prompt: "My house is bright = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = bright (from \"argi\" = light + the suffix -tsu for abundance). \"argia\" also works."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" means...'
@@ -135,7 +134,7 @@ Here is a simple text describing a house. Read it out loud and pay attention to 
 
 Build your own paragraph by answering in this order:
 
-1. **Non bizi zara?** (Where do you live?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (Where do you live?) → *X-(e)n bizi naiz* with place names (*Bilbon*, *Gasteizen*) or *X-(e)an bizi naiz* with common nouns (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (What is it like?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (How many rooms?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (What is there?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

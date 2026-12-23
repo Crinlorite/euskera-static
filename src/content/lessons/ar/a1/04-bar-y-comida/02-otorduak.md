@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (حرفيًا: "الخاصة بالساعة الحادية عشرة") هي وجبة منتصف الصباح، وهي عادة باسكيّة جدًا.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: يأكل (فعل) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = يأكل. صيغة المصدر الأساسية.'
+  prompt: "يأكل (فعل) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = يأكل (بشكل عام). صيغة المصدر الأساسية. لوجبة الظهيرة تصلح أيضًا *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: يشرب (فعل) = ___.

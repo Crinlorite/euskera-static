@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: A "Lagunarentzat opari bat erosi dut" jelentése…
+  prompt: "A \"Lagunarentzat opari bat erosi dut\" jelentése…"
   options:
-  - Vettem egy ajándékot egy barátomtól
-  - Vettem egy ajándékot egy barátomnak
-  - Egy barátommal vettem egy ajándékot
-  - Egy barátom miatt vettem egy ajándékot
+    - "Vettem egy ajándékot a baráttól"
+    - "Vettem egy ajándékot a barátnak"
+    - "A baráttal vettem egy ajándékot"
+    - "A barát miatt vettem egy ajándékot"
   answer: 1
-  explanation: 'A *-rentzat* toldalék a célhatározó eset: "X számára". *Lagunarentzat* = a barátnak (a barát számára).'
+  explanation: "A *-rentzat* toldalék a célhatározó eset: \"X számára\". *Lagunarentzat* = a barátnak (a barát számára)."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Mit jelent az, hogy "Bilboraino joan zen"?
@@ -41,39 +41,25 @@ exercises:
   explanation: A *-rantz* hozzávetőleges irányt jelöl ("felé"). *Mendirantz* = a hegyek felé.
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: A barát miatt = lagun___ .
-  answers:
-  - arengatik
-  explanation: NORENGATIK okhatározó eset = -engatik. *Lagunarengatik* = a barát miatt.
+  prompt: "A barát miatt = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "NORENGATIK okhatározó eset. Egyes számban *-ren-*nel is, anélkül is jó: *lagunarengatik* = *lagunagatik* = a barát miatt. Többes számban *-engatik*: *lagunengatik* = a barátok miatt."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: számára (címzett, NORENTZAT)
-  - eu: -(r)aino
-    es: -ig (NORAINO)
-  - eu: -(r)antz
-    es: felé (NORANTZ)
-  - eu: -engatik
-    es: miatt (NORENGATIK)
-  - eu: -(e)ko
-    es: -i (hely/idő, NONGO/NOIZKO)
-  - eu: niretzat
-    es: nekem, a számomra
-  - eu: guretzat
-    es: nekünk, a számunkra
-  - eu: mendira arte = mendiraino
-    es: a hegyig
-  - eu: etxerantz
-    es: haza felé
-  - eu: zergatik
-    es: miért? (ok)
-  - eu: Bilboko
-    es: bilbaói (jelző)
-  - eu: gaurko
-    es: mai
-  - eu: atzoko
-    es: tegnapi
+    - { eu: "-(r)entzat", es: "számára (címzett, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "-ig (NORAINO)" }
+    - { eu: "-(r)antz", es: "felé (NORANTZ)" }
+    - { eu: "-engatik", es: "miatt (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "-i (hely/idő, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "nekem, a számomra" }
+    - { eu: "guretzat", es: "nekünk, a számunkra" }
+    - { eu: "mendiraino", es: "a hegyig" }
+    - { eu: "etxerantz", es: "haza felé" }
+    - { eu: "zergatik", es: "miért? (ok)" }
+    - { eu: "Bilboko", es: "bilbaói (jelző)" }
+    - { eu: "gaurko", es: "mai" }
+    - { eu: "atzoko", es: "tegnapi" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 
 | Főnév | Alak | Magyar |
 |---|---|---|
-| niretzat | *niretzat* | nekem, a számomra |
-| zuretzat | *zuretzat* | neked |
-| beretzat / harentzat | *beretzat* | neki |
-| guretzat | *guretzat* | nekünk |
-| zuentzat | *zuentzat* | nektek |
-| haientzat | *haientzat* | nekik |
+| ni | *niretzat* | nekem, a számomra |
+| zu | *zuretzat* | neked |
+| bera / hura | *beretzat* / *harentzat* | neki |
+| gu | *guretzat* | nekünk |
+| zuek | *zuentzat* | nektek |
+| haiek | *haientzat* | nekik |
 | Lander | *Landerrentzat* | Lander számára |
 | az anya | *amarentzat* | az anya számára |
 | a barátok | *lagunentzat* | a barátok számára |
@@ -142,7 +128,7 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 | A hegyek felé | *mendi**rantz*** |
 | Haza felé | *etxe**rantz*** |
 | Dél felé | *hego**rantz*** |
-| Feléd | *zu**rantz*** |
+| Feléd | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Haza felé indultam.
 >
@@ -156,9 +142,9 @@ Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel a **-engat
 
 | Főnév | Alak | Magyar |
 |---|---|---|
-| nigatik | *nigatik* | miattam |
-| zugatik | *zugatik* | miattad |
-| beragatik / harengatik | *beragatik* | miatta |
+| ni | *nigatik* | miattam |
+| zu | *zugatik* | miattad |
+| bera / hura | *beragatik* / *harengatik* | miatta |
 | Lander | *Landerrengatik* | Lander miatt |
 | az anya | *amarengatik* | az anya miatt |
 | a szerelem | *maitasunarengatik* | a szerelem miatt |
@@ -170,7 +156,7 @@ Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel a **-engat
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Miért csináltad? — Miattad.
 
-> **Megjegyzés:** különböztesd meg a *-engatik* (ok: "valami miatt") és a *-rentzat* (címzett: "valakinek a számára") alakot. A baszkban — akárcsak a magyarban a *miatt* és a *számára* — ez két külön alak.
+> **Megjegyzés:** különböztesd meg a *-engatik* (ok: "miatt", "valaki hibájából") és a *-rentzat* (címzett: "számára") alakot. Magyarul is két külön szó: *zuregatik egin dut* = **miattad** tettem; *zuretzat egin dut* = **neked** tettem.
 
 ## NONGO / NOIZKO — honnan való / mikori
 
@@ -184,7 +170,7 @@ A *NON* (-an: -ban/-ben) esetet az A1-ben láttad. A **NONGO** és a **NOIZKO** 
 | A holnapi vizsga | *Bihar**ko** azterketa* |
 | A júliusi ünnep | *Uztaileko jaia* |
 
-> Ez a **NONGO/NOIZKO** eset (-ko / mássalhangzó után -tako): "honnan való" / "mikori" jelzői értelemben — a magyar *-i* képzőnek felel meg.
+> Ez a **NONGO/NOIZKO** eset (-ko magánhangzó után: *Bilboko, etxeko*; -eko mássalhangzó után: *uztaileko*; határozószóknál -ko vagy -go: *gaurko, oraingo*): "honnan való" / "mikori" jelzői értelemben — a magyar *-i* képzőnek felel meg.
 
 | Alak | Mire |
 |---|---|
@@ -206,7 +192,7 @@ A *NON* (-an: -ban/-ben) esetet az A1-ben láttad. A **NONGO** és a **NOIZKO** 
 | NORANTZ | -rantz | merre, mi felé? | *etxerantz* |
 | NORENGATIK | -engatik | ki/mi miatt? | *euriagatik* |
 | NONGO | -ko | honnan való (jelző)? | *Donostiako* |
-| NOIZKO | -ko / -tako | mikori? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | mikori? | *gaurko, atzoko, oraingo* |
 
 ## Összefoglaló mini-szöveg
 
@@ -231,9 +217,9 @@ Most már minden alapesetet ismersz:
 | NORAINO | meddig? | -raino | *etxeraino* |
 | NORANTZ | mi felé? | -rantz | *etxerantz* |
 | NORENGATIK | ki/mi miatt? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | eszközhatározó | -z | *etxez* |
+| ZEREZ / ZERTAZ | eszközhatározó | -z | *etxez* |
 | -RIK | partitívusz (tagadás) | -rik | *etxerik (ez dago)* |
 
-> **A2-es kihívás:** írj egy-egy mondatot minden esettel a *Garazi* névvel. Meglátod, hogyan működik a baszk nyelv egész gépezete egyetlen személyen.
+> **A2-es kihívás:** írj egy-egy mondatot minden esettel a *herri* főnévvel (falu). Meglátod, hogyan működik a baszk nyelv egész gépezete egyetlen szón.
 
 > **Pedagógiai megjegyzés:** ezek az esetek jelentik a "kaput a B1 felé": ha elsajátítod őket, információban gazdag mondatokat építhetsz (cél, ok, jelző, irány). A B1-ben elmélyülnek az elvont használatok, és néhány újabb eset is hozzájön (az eszközhatározó okhatározói értelemben, a kiterjesztett partitívusz).

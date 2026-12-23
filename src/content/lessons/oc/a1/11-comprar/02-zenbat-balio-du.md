@@ -41,10 +41,9 @@ exercises:
   explanation: '*Zenbat da?* ei era formula cuerta e fòrça frequenta entà "quant ei?" ara fin dera crompa.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: '"Eth quilo ei a 5 èuros" = Kiloa bost ___ dago.'
-  answers:
-  - eurotan
-  explanation: Entàs prètzi "a X èuros" s'emplegue er inesiu plurau *eurotan* ("en èuros").
+  prompt: "\"Eth quilo ei a 5 èuros\" = Kiloa bost ___ dago."
+  answers: ["eurotan"]
+  explanation: "Entàs prètzi \"a X èuros\" s'emplegue er inesiu sense article, pr'amor que pòrte un nombre dauant: *eurotan* (\"en èuros\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -97,7 +96,7 @@ I a dues estructures frequentes:
 - **Kiloa X eurotan dago** — Eth quilo ei a X èuros.
    - *Kiloa hamar eurotan dago.* → Eth quilo ei a 10 èuros.
 
-> *Eurotan* ei "en èuros" (inesiu plurau). Ena parla de cada dia tanben ei fòrça comun sentir simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
+> *Eurotan* ei "en èuros" (inesiu sense article, peth nombre que pòrte dauant). Ena parla de cada dia tanben ei fòrça comun sentir simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
 
 ## Se t'ac semble car o bon mercat
 

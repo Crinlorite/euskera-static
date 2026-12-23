@@ -32,14 +32,14 @@ exercises:
   explanation: '이동 + **-tzera**: ikastera etorri naiz (배우러 왔어요), bazkaltzera noa (점심 먹으러 가요).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: '"당신을 도우러 왔어요" = …'
+  prompt: "\"당신을 도우러 왔어요\" = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: 'Etorri (이동) + laguntz**era** = (당신을) 도우러 왔어요. 다른 보기들: "당신을 돕기 위한 것입니다", "당신을 도왔어요", "당신이 나를 돕고 있어요".'
+  explanation: "Etorri (이동) + laguntz**era** = (당신을) 도우러 왔어요. 다른 보기들: \"당신을 돕기 위한 것입니다\", \"당신을 도왔어요\", \"당신이 나를 돕고 있어요\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: 책을 읽으려면 안경이 필요해요 = betaurrekoak behar ditut ___.

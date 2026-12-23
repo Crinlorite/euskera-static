@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — 주말, 직역하면 "주의 끝"입니다.'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"월요일에 체육관에 가요" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: 요일에 붙는 *-(e)an*은 "~에"라는 뜻입니다. *Astelehenean* — "월요일에".
+  prompt: "\"월요일에 종합체육관에 가요\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "요일에 붙는 *-(e)an*은 \"~에\"라는 뜻입니다. *Astelehenean* — \"월요일에\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"매주 월요일" = ___'
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | 토요일 | larun + bata |
 | *igandea* | 일요일 | 역사적인 공휴일 |
 
-> **암기 팁:** **aste**(주)라는 단어는 평일의 시작 부분에 나타납니다. *Astelehen-, astear-, asteazken-*은 거의 주의 시작, 중간, 끝을 소리 내어 세는 것과 같습니다.
+> **암기 팁:** **aste**(주)라는 단어는 평일의 시작 부분에 나타납니다. *Astelehen-, astearte-, asteazken-*은 거의 주의 시작, 중간, 끝을 소리 내어 세는 것과 같습니다.
 
 ## "월요일에"라고 말하기 — 접미사 `-(e)an`
 
@@ -117,7 +115,7 @@ exercises:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ exercises:
 - *larunbatero* — 매주 토요일
 - *egunero* — 매일
 - *astero* — 매주
-- *astebururo* — 매 주말
+- *asteburuero* — 매 주말
 
 ## 요일 + 활동: 예시
 
 | 바스크어 | 한국어 |
 |---|---|
-| *Astelehenean kiroldegira noa.* | 월요일에 체육관에 가요. |
+| *Astelehenean kiroldegira noa.* | 월요일에 종합체육관에 가요. |
 | *Asteartean euskara klasea dut.* | 화요일에 바스크어 수업이 있어요. |
 | *Ostiralean parranda egiten dugu.* | 금요일에 파티하러 나가요. |
 | *Larunbatean familiaren etxera joango naiz.* | 토요일에 가족 집에 갈 거예요. |

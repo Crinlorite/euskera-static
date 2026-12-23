@@ -13,18 +13,12 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-  - eu: laguna
-    es: صديق/صديقة
-  - eu: bizilaguna
-    es: جار/جارة
-  - eu: ikaskidea
-    es: زميل/ة دراسة
-  - eu: lankidea
-    es: زميل/ة عمل
-  - eu: ezaguna
-    es: معارف (شخص تعرفه)
-  - eu: koadrila
-    es: مجموعة أصدقاء / شلة
+    - { eu: "laguna", es: "صديق/صديقة" }
+    - { eu: "bizilaguna", es: "جار/جارة" }
+    - { eu: "ikaskidea", es: "زميل/ة دراسة" }
+    - { eu: "lankidea", es: "زميل/ة عمل" }
+    - { eu: "ezaguna", es: "معارف (شخص تعرفه)" }
+    - { eu: "kuadrilla", es: "مجموعة أصدقاء / شلة" }
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: من هو "bizilaguna" الخاص بك؟
@@ -47,41 +41,26 @@ exercises:
   explanation: '"Lan" (عمل) + "kide" (عضو/رفيق) = "زميل عمل".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: مجموعتي (koadrila) = nire ___.
-  answers:
-  - koadrila
-  explanation: كلمة "Koadrila" هي كلمة مستعارة من الإسبانية "cuadrilla"، وفي بلاد الباسك هي جزء أساسي من الحياة الاجتماعية.
+  prompt: "مجموعتي = nire ___."
+  answers: ["kuadrilla"]
+  explanation: "كلمة \"Kuadrilla\" هي كلمة مستعارة من الإسبانية \"cuadrilla\"، وفي بلاد الباسك هي جزء أساسي من الحياة الاجتماعية."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-  - eu: laguna
-    es: صديق/ة
-  - eu: lagun mina
-    es: صديق/ة مقرب/ة
-  - eu: bizilaguna
-    es: جار/ة
-  - eu: auzokidea
-    es: جار/ة (من الحي)
-  - eu: auzoa
-    es: حي
-  - eu: ikaskidea
-    es: زميل/ة دراسة
-  - eu: lankidea
-    es: زميل/ة عمل
-  - eu: ezaguna
-    es: معرفة
-  - eu: ezezaguna
-    es: غريب/ة
-  - eu: koadrila
-    es: مجموعة أصدقاء / شلة
-  - eu: koadrilakide
-    es: عضو في مجموعة الأصدقاء (koadrila)
-  - eu: bikotekidea
-    es: شريك/ة
-  - eu: nire ondoko bizilaguna
-    es: جاري/جارتي المجاور/ة
-  - eu: gazteen koadrila
-    es: مجموعة الشباب (koadrila)
+    - { eu: "laguna", es: "صديق/ة" }
+    - { eu: "lagun mina", es: "صديق/ة مقرب/ة" }
+    - { eu: "bizilaguna", es: "جار/ة" }
+    - { eu: "auzokidea", es: "جار/ة (من الحي)" }
+    - { eu: "auzoa", es: "حي" }
+    - { eu: "ikaskidea", es: "زميل/ة دراسة" }
+    - { eu: "lankidea", es: "زميل/ة عمل" }
+    - { eu: "ezaguna", es: "معرفة" }
+    - { eu: "ezezaguna", es: "غريب/ة" }
+    - { eu: "kuadrilla", es: "مجموعة أصدقاء / شلة" }
+    - { eu: "kuadrillakide", es: "عضو في مجموعة الأصدقاء" }
+    - { eu: "bikotekidea", es: "شريك/ة" }
+    - { eu: "nire ondoko bizilaguna", es: "جاري/جارتي المجاور/ة" }
+    - { eu: "gazteen kuadrilla", es: "مجموعة الشباب" }
 ---
 
 في هذه الوحدة، نركز على الناس من حولك: الـ **bizilagunak** (الجيران)، والـ **lagunak** (الأصدقاء)، وزملاء العمل وزملاء الدراسة. اللغة الباسكية لديها كلمات دقيقة للتمييز بين هذه الأنواع من العلاقات، والكثير منها تشترك في اللاحقة **`-kide`** ("رفيق/عضو").
@@ -120,11 +99,11 @@ exercises:
 
 في المحادثات اليومية يتم الخلط بينهما، ولكن في السياقات الرسمية (اجتماعات السكان، الإعلانات في مدخل المبنى) عادة ما تظهر كلمة **bizilaguna**.
 
-## Koadrila — أكثر من مجرد مجموعة أصدقاء
+## Kuadrilla — أكثر من مجرد مجموعة أصدقاء
 
-الـ **koadrila** هي مؤسسة اجتماعية خاصة جداً ببلاد الباسك: مجموعة مغلقة من الأصدقاء والصديقات تتشكل عادة في سن المراهقة وتستمر لعقود.
+الـ **kuadrilla** هي مؤسسة اجتماعية خاصة جداً ببلاد الباسك: مجموعة مغلقة من الأصدقاء والصديقات تتشكل عادة في سن المراهقة وتستمر لعقود.
 
-- **Nire koadrilarekin afaltzera noa.** — سأذهب لتناول العشاء مع مجموعتي (koadrila).
-- **Bera nire koadrilakidea da.** — هو/هي من مجموعتي (koadrila).
+- **Nire kuadrillarekin afaltzera noa.** — سأذهب لتناول العشاء مع مجموعتي (kuadrila).
+- **Bera nire kuadrillakidea da.** — هو/هي من مجموعتي (kuadrila).
 
-> **ملاحظة ثقافية:** الفرق بين "الأصدقاء" و"koadrila" هو أن الـ koadrila تلتقي **بانتظام** (كل أسبوع تقريباً)، ولديها طقوسها الخاصة (غداء يوم الأحد، احتفالات القرية، جولة على حانات معينة) وغالباً ما يتم توارثها: يتعرف الأبناء والبنات على بعضهم البعض ويشكلون الـ koadrila الخاصة بهم على خطى آبائهم.
+> **ملاحظة ثقافية:** الفرق بين "الأصدقاء" و"kuadrilla" هو أن الـ kuadrila تلتقي **بانتظام** (كل أسبوع تقريباً)، ولديها طقوسها الخاصة (غداء يوم الأحد، احتفالات القرية، جولة على حانات معينة) وغالباً ما يتم توارثها: يتعرف الأبناء والبنات على بعضهم البعض ويشكلون الـ kuadrila الخاصة بهم على خطى آبائهم.

@@ -97,9 +97,9 @@ exercises:
 | *eduki* (가지다) | daukat | **neukan** | **zeukan** |
 | *jakin* (알다) | dakit | **nekien** | **zekien** |
 
-> 공통점: **n-**(나) 또는 **z-**(3인칭, 격식 있는 2인칭 단수 또는 복수)로 시작하고 **-en**으로 끝납니다. 이것이 통합 동사 과거형의 일반적인 패턴입니다.
+> 공통점: **n-**(나) 또는 **z-**(3인칭, 격식 있는 2인칭 단수 또는 복수)로 시작하고, 과거의 표시인 **-n**으로 끝납니다. 거의 항상 **-en**(*nentorren, nengoen, nekien*)이고, 어간이 *-a*로 끝나면 **-an**(*nindoan, neukan*)입니다. 이것이 통합 동사 과거형의 일반적인 패턴입니다.
 
-## *Joan* (가다) — 전체 과거형
+## *Joan* (가다)
 
 | 대명사 | 형태 | 한국어 |
 |---|---|---|
@@ -159,6 +159,6 @@ exercises:
 
 ## 짧은 글
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **학습 팁:** A2 수준에서 모든 통합 동사 형태를 마스터할 필요는 없습니다. 중요한 것은 이 형태들이 나왔을 때 **알아보고**, 최소한 *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* 정도는 사용할 수 있는 것입니다. 나머지는 읽기를 통해 자연스럽게 익혀질 것입니다.

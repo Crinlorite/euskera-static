@@ -32,10 +32,9 @@ exercises:
   explanation: 'Aggettivo + -agoa: *txikia → txikiagoa* (più piccolo/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Questa casa è più grande di quella = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'La particella *baino* si colloca **tra** i due termini confrontati. Il suo ordine: *X baino Y-agoa*.'
+  prompt: "Questa casa è più grande di quella = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "La particella *baino* va proprio **dopo** il secondo termine del confronto (quello che in italiano segue \"di\"): *hura baino handiagoa* = più grande di quella."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Confrontare è uno degli atti più quotidiani del linguaggio: *questo è più gr
 
 > **X baino Y-AGO(A)**
 
-- **baino** si colloca tra i due termini confrontati — equivale a "che".
+- **baino** equivale a "che" e va proprio dopo il secondo termine del confronto (X): *Olatz **baino** altuagoa* = più alto di Olatz.
 - **-ago** si aggiunge all'aggettivo o all'avverbio (come il "-er" inglese o il marcatore del comparativo in italiano).
 - Se accompagna un sostantivo determinato, l'aggettivo prende la sua **-a** abituale: *altuago**a***.
 
@@ -98,7 +97,7 @@ Confrontare è uno degli atti più quotidiani del linguaggio: *questo è più gr
 | Più piccolo | *txiki**agoa*** |
 | Più caro | *garesti**agoa*** |
 | Più bello | *polit**agoa*** |
-| Più veloce | *azkar**agoa*** |
+| Più veloce | *azkarr**agoa*** |
 
 ## Frasi tipo
 
@@ -110,7 +109,7 @@ Confrontare è uno degli atti più quotidiani del linguaggio: *questo è più gr
 | Il caffè è più caro del tè | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre più velocemente di me | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ordine:** in basco il "che" (*baino*) va tra le due cose confrontate, non dopo l'aggettivo. **X baino Y-agoa** letteralmente "X che Y-più".
+> **Ordine:** in basco il "che" (*baino*) va dopo ciò con cui si confronta e prima dell'aggettivo, non dopo l'aggettivo. **X baino Y-agoa** letteralmente "X che Y-più".
 
 ## Aggettivi irregolari
 
@@ -137,7 +136,7 @@ Quando si confrontano **azioni** o **quantità**, *gehiago / gutxiago* funziona 
 | Studia meno di prima | *Lehen **baino gutxiago** ikasten du* |
 | Mangio più frutta che verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* e *gutxiago* vanno **prima** del verbo (*gehiago ikasten du*) e **dopo** il sostantivo (*fruta gehiago*), e *baino* mantiene il suo posto tra i due termini.
+> *Gehiago* e *gutxiago* vanno **dopo** il sostantivo (*fruta gehiago*) e, se non c'è un sostantivo, prima del verbo (*gehiago ikasten du*); *baino* resta al suo posto, dopo il secondo termine (*barazkiak baino*).
 
 ## Comparativo con avverbi
 
@@ -156,9 +155,9 @@ Quando si confrontano **azioni** o **quantità**, *gehiago / gutxiago* funziona 
 
 ## Negazione: "meno di"
 
-Per "meno di", la formula naturale è **gutxiago + baino**:
+Per "meno di", la formula naturale è **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander lavora meno di me.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander lavora meno di me.
 
 Oppure con il comparativo invertito:
 

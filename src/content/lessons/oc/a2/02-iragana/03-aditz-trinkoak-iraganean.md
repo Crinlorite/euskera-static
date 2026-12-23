@@ -97,9 +97,9 @@ Entàs sies vèrbs sintetics clau, atau demore eth passat en 1a e 3au persona:
 | *eduki* (auer) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Çò qu'an en comun: comencen per **n-** (jo) o **z-** (3au persona, tu formau o vosati) e acaben en **-en**. Ei eth patron generau deth passat sintetic.
+> Çò qu'an en comun: comencen per **n-** (jo) o **z-** (3au persona, tu formau o vosati) e acaben en **-n**, era marca de passat: quasi tostemp **-en** (*nentorren, nengoen, nekien*) e **-an** quan era arraïc acabe en *-a* (*nindoan, neukan*). Ei eth patron generau deth passat sintetic.
 
-## *Joan* (anar) — passat complet
+## *Joan* (anar)
 
 | Pronom | Fòrma | Aranés |
 |---|---|---|
@@ -159,6 +159,6 @@ Auti vèrbs sintetics NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apareishen 
 
 ## Mini-tèxte
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Nòta pedagogica:** non cau dominar totes es fòrmes sintetiches en A2. Er important ei **reconéisher-les** quan apareishen e utilizar aumens *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Era rèsta se fixarà damb era lectura.

@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — pretérito imperfecto e aspecto progresivo
+title: "Iragan ez-burutua — pretérito imperfecto e aspecto progresivo"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,16 +34,14 @@ exercises:
   explanation: 'É a oposición clave de A2: partizipioa = feito puntual; -tzen + auxiliar pasado = hábito ou acción en curso.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: De pequeno xogaba ao fútbol = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Para un hábito no pasado: verbo en *-tzen* + auxiliar pasado.'
+  prompt: "De pequeno xogaba ao fútbol = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Para un hábito no pasado: verbo en *-tzen* + auxiliar pasado. *Jokatu* = xogar (a un deporte): *futbolean jokatzen nuen*. Tamén vale *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: Estaba comendo cando chegou = Jaten ari ___ etorri zenean.
-  answers:
-  - nintzen
-  explanation: '*Ari + nintzen* = "estaba (facendo)". Aspecto progresivo en pasado.'
+  prompt: "Eu estaba comendo cando chegou = Jaten ari ___ etorri zenean."
+  answers: ["nintzen"]
+  explanation: "*Ari + nintzen* = \"estaba (facendo)\". Aspecto progresivo en pasado."
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -72,21 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Fui (puntual)
-  - eu: Joaten nintzen
-    es: Ía (hábito)
-  - eu: Joan nuen autoa
-    es: (non é válido)
-  - eu: Joaten ari nintzen
-    es: Ía camiño
-  - eu: Bizi nintzen Bilbon
-    es: Vivía en Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: Fun a Bilbao onte
+    - { eu: "Joan nintzen", es: "Fui (puntual)" }
+    - { eu: "Joaten nintzen", es: "Ía (hábito)" }
+    - { eu: "Joan naiz", es: "Teño ido" }
+    - { eu: "Joaten ari nintzen", es: "Ía camiño" }
+    - { eu: "Bizi nintzen Bilbon", es: "Vivía en Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Fun a Bilbao onte" }
 ---
 
-O **imperfecto** do éuscaro (*iragan ez burutua*) corresponde, a grandes trazos, ao "comía / vivía / ía / traballaba" do galego. Serve para contar:
+O **imperfecto** do éuscaro (*iragan ez-burutua*) corresponde, a grandes trazos, ao "comía / vivía / ía / traballaba" do galego. Serve para contar:
 
 - **Hábitos do pasado** (o que facías habitualmente).
 - **Descricións** (como era, onde vivías, que tiñas).
@@ -111,14 +103,16 @@ Compara presente vs. imperfecto:
 
 | Pronome | Imperfecto | Galego |
 |---|---|---|
-| ni | *…tzen* **nintzen** | eu ía/era/vivía |
+| ni | *…tzen* **nintzen** | eu ía |
 | zu | *…tzen* **zinen** | ti ías |
-| hura | *…tzen* **zen** | ía/era |
-| gu | *…tzen* **ginen** | iamos/eramos |
+| hura | *…tzen* **zen** | ía |
+| gu | *…tzen* **ginen** | iamos |
 | zuek | *…tzen* **zineten** | iades |
 | haiek | *…tzen* **ziren** | ían |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Por aquela época vivía en San Sebastián.
+>
+> Ollo: *bizi* úsase sen *-tzen* (*bizi naiz* → *bizi nintzen*, vivía), e "era" é simplemente *nintzen* (*irakasle nintzen*, era profesor).
 
 ## Conxugación co auxiliar NOR-NORK (transitivos)
 
@@ -133,12 +127,12 @@ Compara presente vs. imperfecto:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — O pai preparaba unha cea especial cada domingo.
 
-## Burutua vs. ez burutua: a oposición clave
+## Burutua vs. ez-burutua: a oposición clave
 
 | Tipo | Forma | Significado |
 |---|---|---|
 | Burutua (completo) | partizipioa + auxiliar pasado | feito puntual, pechado |
-| Ez burutua (imperfecto) | -tzen + auxiliar pasado | hábito ou acción en curso |
+| Ez-burutua (imperfecto) | -tzen + auxiliar pasado | hábito ou acción en curso |
 
 Compara:
 
@@ -182,9 +176,9 @@ Estes marcadores empurran a frase cara ao imperfecto/hábito:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Onte fun á casa de Irati, tomei un café e volvín ás doce.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Antes ía á casa de Irati cada semana. Alí tomabamos café e falabamos un bo anaco.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Antes ía á casa de Irati cada semana. Alí tomabamos café e falabamos un bo anaco.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Onte, mentres estabamos tomando café, soou o teléfono.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Onte, mentres estabamos tomando café, soou o teléfono.
 
 ## Trampas frecuentes
 
@@ -192,4 +186,4 @@ Estes marcadores empurran a frase cara ao imperfecto/hábito:
 2. **Non traduzas literalmente "estaba sendo"**: en éuscaro o imperfecto cobre boa parte dos usos do pasado descritivo, sen necesidade de engadir *ari*.
 3. **O auxiliar é o mesmo** que co participio (*nintzen, nuen*); o único que cambia é a forma do verbo principal.
 
-> **Resumo práctico:** se a frase responde a "que pasou?" → *partizipio + auxiliar* (burutua). Se responde a "que facías habitualmente?" ou "como era?" → *-tzen + auxiliar pasado* (ez burutua). Se responde a "que estabas facendo nese momento?" → *-tzen ari + izan pasado* (puntukaria).
+> **Resumo práctico:** se a frase responde a "que pasou?" → *partizipio + auxiliar* (burutua). Se responde a "que facías habitualmente?" ou "como era?" → *-tzen + auxiliar pasado* (ez-burutua). Se responde a "que estabas facendo nese momento?" → *-tzen ari + izan pasado* (puntukaria).

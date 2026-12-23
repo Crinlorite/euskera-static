@@ -32,10 +32,9 @@ exercises:
   explanation: '*Okerra* = falsch: okerreko zenbakia = falsche Nummer. Besetzt wäre *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: Kann ich eine Nachricht hinterlassen? = mezu bat ___ dezaket?
-  answers:
-  - utzi
-  explanation: '*Mezua utzi* = eine Nachricht hinterlassen. Mit dem *dezaket* (ich kann) der Ahalera, die du schon kennst.'
+  prompt: "Kann ich eine Nachricht hinterlassen? = mezu bat ___ dezaket?"
+  answers: ["utz", "utzi"]
+  explanation: "*Mezua utzi* = eine Nachricht hinterlassen. Mit dem *dezaket* (ich kann) der Ahalera, die du schon kennst, steht das Verb im Stamm: **utz** dezaket (auch *utzi dezaket* ist zulässig)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Ich rufe dich später an = geroago ___ dizut.
@@ -109,13 +108,13 @@ In einer anderen Sprache zu telefonieren, ist einschüchternd — man sieht das 
 >
 > *— Ez, **orain ez dago**. Zerbait **esan behar diot**?*
 >
-> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deituko didala**, libre dagoenean.*
+> *— Bai, mesedez: bilera **bihar dela**, ez gaur. Edo hobeto: **deitzeko**, libre dagoenean.*
 >
 > *— Ederki, **esango diot**. Nor zarela esango diot?*
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich werde es ihm/ihr sagen), *deituko didala* (dass er/sie mich anrufen soll) — das NOR-NORI-NORK aus Lektion 03 regiert am Telefon. Anrufen ist *deitu* + NORI: *deitu diot* (ich habe ihn/sie angerufen), *deituko dizut* (ich werde dich anrufen).
+Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich werde es ihm/ihr sagen), *deitzeko* (dass er/sie mich anrufen soll: Bitten gehen mit *-t(z)eko*; Mitteilungen mit *-la*, wie *bilera bihar dela*) — das NOR-NORI-NORK aus Lektion 03 regiert am Telefon. Anrufen ist *deitu* + NORI: *deitu diot* (ich habe ihn/sie angerufen), *deituko dizut* (ich werde dich anrufen).
 
 ## Technische Probleme (die Klassiker)
 

@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (حرفياً: "ديال الحداش") هي داك الماكلة الخفيفة ديال نص الصباح، عادة باسكية بزاف.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: كلا (فعل) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = كلا. الشكل الأساسي ديال المصدر.'
+  prompt: "كلا (فعل) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = كلا (عموماً). الشكل الأساسي ديال المصدر. لوجبة الضهر حتى *bazkaldu* صالحة."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: شرب (فعل) = ___.

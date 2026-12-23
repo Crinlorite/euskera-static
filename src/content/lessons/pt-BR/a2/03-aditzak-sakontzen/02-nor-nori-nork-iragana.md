@@ -83,11 +83,11 @@ O passado NOR-NORI-NORK segue a mesma lógica do presente, mas com marcas de **p
 
 ## A fórmula
 
-> **partizipioa + n-i-NORI-NORK + n** (final)
+> **partizipioa + NORK + i + NORI + n** (final) — no passado, quem faz vai na frente: *n-i-zu-n* (eu para você), *zen-i-da-n* (você para mim), *z-i-da-n* (ele para mim), *gen-i-o-n* (nós para ele), *z-i-o-te-n* (eles para ele)
 
 Comparado com o presente, o que muda é:
 
-- O **d-** inicial passa a **n-** ou **z-** (igual a *dut → nuen*).
+- A marca de quem faz (NORK) passa do final para o início: **n-** (nik), **zen-** (zuk), **gen-** (guk); com *hark / haiek* aparece **z-** (igual a *dut → nuen*, *du → zuen*).
 - Aparece um **-n** final (a marca clássica do passado).
 
 ## As formas mais úteis para o A2
@@ -118,7 +118,7 @@ Compare presente e passado:
 | *digu* | **zigun** | ele/ela... a nós |
 | *digute* | **ziguten** | eles/elas... a nós |
 
-> **Padrão:** a inicial muda (d → n/z), o infixo NORI se mantém parecido, e você adiciona um **-n** no final.
+> **Padrão:** a marca de quem faz passa do final para o início (*dizu**t** → **n**izun*); com ele/ela aparece *z-* (*dio → zion*); o infixo NORI se mantém parecido (*-t* → *-da-*: *dit → zidan*), e você adiciona um **-n** no final.
 
 ## Concordância com NOR plural
 
@@ -173,7 +173,7 @@ Uma narrativa A2 mistura os três padrões:
 
 ## Armadilhas frequentes
 
-1. **Diferencie *zion* (lhe deu, passado) de *zen* (era/estava, passado).** Soam parecidos; o contexto e a presença de objeto + destinatário ajudam você.
+1. **Diferencie *zion* (auxiliar "lhe", passado: *eman zion* = lhe deu) de *zen* (era/estava, passado).** Soam parecidos; o contexto e a presença de objeto + destinatário ajudam você.
 2. **A negação vai com *ez* antes**: *Ez nion ezer esan* (não lhe disse nada). Com objeto negado, aparece *-rik*: *Ez nion liburu**rik** eman*.
 3. **Para falar no nível A2**, **nion, zion, zidan, nizun** são suficientes. As outras formas são reconhecidas na leitura.
 

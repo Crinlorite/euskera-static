@@ -116,7 +116,7 @@ exercises:
 | 場所の語末 | パターン | 例 |
 |---|---|---|
 | -a（*Donostia* のように語幹の一部） | + n | Donostia → **Donostian** |
-| -a 以外の母音（*mendi*, *kale-*) | + an | mendi → **mendian** |
+| -a 以外の母音（*mendi*, *kale-*, *Bilbo*） | + an（普通名詞）/ + n（固有名詞） | mendi → **mendian**；Bilbo → **Bilbon** |
 | 子音（*Madril*, *lur*） | + en（固有名詞）/ + ean（普通名詞） | Madril → **Madrilen**; lur → **lurrean** |
 
 > *kale*（通り）のような単語についての注意点：定冠詞が付いて *kalea*（その通り）となっている場合、接尾辞を付ける前に、冠詞の`-a`を取り除きます：*kalea* → *kale-an* = **kalean**（通りに）。

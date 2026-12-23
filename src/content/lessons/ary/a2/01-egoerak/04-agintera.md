@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: باش تقول "أجي" (لشخص واحد، بطريقة عادية) بالباسكية، شنو هي الصيغة اللي كتستعمل؟
+  prompt: "باش تقول \"أجي\" لشخص (zu) بالباسكية، شنو هي الصيغة اللي كتستعمل؟"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* هي الصيغة التركيبية ديال الأمر من الفعل *etorri* (جا) مع *zu*. هي الصيغة الطبيعية فالأوامر والطلبات.'
+  explanation: "*Zatoz* هي الصيغة التركيبية ديال الأمر من الفعل *etorri* (جا) مع *zu*. هي الصيغة الطبيعية فالأوامر والطلبات."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" معناها…'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'الأمر الإيجابي اللي كيتستعمل بزاف كيتكون غير بالـparticipe: *hartu* (خود)، *eseri* (گلس). و"عافاك" هي *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: عطيني الما، عافاك = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "عطيني" (صيغة الأمر NOR-NORI-NORK مع *eman*، موجهة لـ*zu* و لـ*niri*).'
+  prompt: "عطيني الما، عافاك = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"عطيني\" (صيغة الأمر NOR-NORI-NORK مع *eman*، موجهة لـ*zu* و لـ*niri*). وحتى الـparticipio بوحدو صالح: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ exercises:
 |---|---|---|
 | *etorri* (جا) | **Zatoz** | **Zatozte** |
 | *joan* (مشى) | **Zoaz** | **Zoazte** |
-| *ekarri* (جاب) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (جاب) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (دّا) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (بقا/كان) | **Egon** / **Lasai** (هدن!) | **Egon** |
+| *egon* (بقا/كان) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **ملاحظة ثقافية:** فالباسكية، النبرة **الآمرة** ديال الأمر كتخف بطريقة الكلام والسياق، ماشي ديما بعبارات بحال ("واش تقدر..."). إلا زدتي *mesedez* ولا تبسيمة مع الأمر، غالبا كافي. وإلا بغيتي تكون مؤدب كتر، گول *eman ahal didazu...?* (واش تقدر تعطيني...؟).
+> **ملاحظة ثقافية:** فالباسكية، النبرة **الآمرة** ديال الأمر كتخف بطريقة الكلام والسياق، ماشي ديما بعبارات بحال ("واش تقدر..."). إلا زدتي *mesedez* ولا تبسيمة مع الأمر، غالبا كافي. وإلا بغيتي تكون مؤدب كتر، سول بالمستقبل: *emango didazu...?* / *emango al didazu...?* (واش تعطيني...؟، واش غادي تعطيني...؟).

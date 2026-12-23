@@ -205,7 +205,7 @@ Pa espresar la **causa** ("porque"), tienes dos víes:
 
 1. **Nun escaezas la doble cara: -ela n'afirmativu, -enik en negativu d'opinión.**
 2. **El sufixu -ela pégase al verbu conxugáu**, non al participiu: *etorriko da → etorriko **dela***.
-3. **N'asturianu, la dulda pide suxuntivu**, n'eusquera nun hai diferencia tayante: *uste dut ondo dagoela* (creo que ta bien) y *zalantza dut ondo dagoenik* (duldio de que tea bien) usen formes distintes pero non un «suxuntivu» formal.
+3. **Si la opinión ye mui fuerte, n'asturianu uses el suxuntivu**, n'eusquera nun hai diferencia tayante: *uste dut ondo dagoela* (creo que ta bien) y *ez dut uste ondo dagoenik* (nun creo que tea bien) usen sufixos distintos pero non un «suxuntivu» formal.
 
 > **Nota pedagóxica:** la fórmula *Nire ustez + frase + -lako + frase* ye probablemente la ferramienta d'A2 más rentable pa opinar y argumentar. Exemplu modelu:
 >

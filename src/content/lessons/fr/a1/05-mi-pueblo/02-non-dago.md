@@ -116,7 +116,7 @@ Pour dire **où se trouve** quelque chose, ajoutez le suffixe **`-(e)an`** au li
 | Terminaison du lieu | Modèle | Exemple |
 |---|---|---|
 | -a (organique, comme *Donostia*) | + n | Donostia → **Donostian** |
-| Voyelle sans -a final (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Voyelle sans -a final (*mendi*, *kale-*, *Bilbo*) | + an (noms communs) / + n (noms propres) | mendi → **mendian** ; Bilbo → **Bilbon** |
 | Consonne (*Madril*, *lur*) | + en (noms propres) / + ean (noms communs) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Remarque sur les mots comme *kale* (rue) : lorsqu'ils portent l'article *kalea* (« la rue »), on retire le `-a` de l'article avant d'ajouter le suffixe : *kalea* → *kale-an* = **kalean** (« dans la rue »).

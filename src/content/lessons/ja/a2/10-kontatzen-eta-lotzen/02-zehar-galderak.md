@@ -109,7 +109,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-**-n** の付け方：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*。（母音で終わる場合は -n、その他は -en を付けます。2日もすれば耳が慣れて自然にできるようになりますよ。）
+**-n** の付け方：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*。（一行で済む規則はありません。*da, gara, zara, dira* は *-a* を *-en* に変えます。*du, dago* と子音で終わるものは *-en* を足します。人称の印で終わるもの——*duzu, dugu, dute*——と *dauka* は *-n* だけです。語末の *-t* は *-da-* になります。2日もすれば耳が慣れて自然にできるようになりますよ。）
 
 ## "Ea" — 万能な単語
 
@@ -149,6 +149,6 @@ exercises:
 
 > *Esan dit etorriko **dela**.* — 彼は来ると言いました。（肯定 → **-la**）
 >
-> *Galdetu dit **ea** etorriko **den**.* — 彼は来るか**どうか**私に尋ねました。（疑問 → **-n**）
+> *Galdetu dit **ea** etorriko **den**.* — その人が来るか**どうか**、私に尋ねました。（疑問 → **-n**）
 
 **「〜と」= -la ·「〜か」= (ea) -n。** この早見表があれば、このレッスンはマスターしたも同然です。

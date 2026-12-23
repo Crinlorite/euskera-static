@@ -36,11 +36,9 @@ exercises:
   explanation: 在巴斯克语中，及物动词的主语带有 NORK 标记 (-k)：Mikel**ek** 读了报纸。
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 我早餐吃了烤面包片和咖啡 = Tostadak eta kafea ___ ___ （填空：分词 + 用于“我”的助动词）。
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 表示“吃/喝几样东西”时，使用 *ditut*（ukan 的复数助动词）：*hartu/jan ditut*。
+  prompt: "我早餐吃了烤面包片和咖啡 = Tostadak eta kafea ___ ___ （填空：分词 + 用于“我”的助动词）。"
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "表示“吃/喝几样东西”时，使用 *ditut*（ukan 的复数助动词）：*hartu/jan ditut*。也可以用 *gosaldu ditut*。"
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 我走路去了 euskaltegi = Euskaltegira oinez ___ ___ （填空：分词 + 助动词）。
@@ -122,9 +120,9 @@ exercises:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* 是不及物动词，与 *izan* (naiz) 连用。 |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* 是及物动词：主语带 -k，助动词为 *du*。 |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | 如果你想用最近过去时，不要加 *-tzen*。 |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen*（完整过去时） | 对于 *atzo* 和其他已经结束的时间段，使用完成过去时；最近过去时用于今天。 |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen*（完整过去时） | 对于 *atzo* 和其他已经结束的时间段，在 Hegoalde 使用完成过去时；最近过去时用于今天。 |
 
-> **注意：**对于昨天的动作，使用完成过去时（*joan nintzen*, *jan nuen*），这是 A2 级别的知识点。在 A1 阶段，请专注于用最近过去时讲述**今天**发生的事；如果你偶尔说了 *atzo joan naiz*，别人也能听懂，但标准用法是 *atzo joan nintzen*。
+> **注意：**对于昨天的动作，使用完成过去时（*joan nintzen*, *jan nuen*），这是 A2 级别的知识点。在 A1 阶段，请专注于用最近过去时讲述**今天**发生的事；如果你偶尔说了 *atzo joan naiz*，别人也能听懂（在 Iparralde 就是这么说的），但在 Hegoalde 通常说 *atzo joan nintzen*。
 
 ## 与习惯性动作结合
 

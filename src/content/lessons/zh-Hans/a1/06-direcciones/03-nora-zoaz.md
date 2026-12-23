@@ -146,7 +146,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — 他们去马德里。 |
 | mendi (山) | **mendira** | *Mendira goaz larunbatean.* — 我们周六去爬山。 |
 
-> **小技巧：** *non* → *nora* 的变化规则与 *kale-an* → *kale-ra* 相同。如果你知道如何构成 *Bilbon*（在毕尔巴鄂），你就知道如何构成 *Bilbora*（去毕尔巴鄂）：把 *-n* 换成 *-ra*。如果你知道如何构成 *Madrilen*，你就知道如何构成 *Madrilera*。
+> **小技巧：** *non* → *nora* 的变化规则与 *kale-an* → *kale-ra* 相同。如果你知道如何构成 *Bilbon*（在毕尔巴鄂），你就知道如何构成 *Bilbora*（去毕尔巴鄂）：把 *-n* 换成 *-ra*。如果你知道如何构成 *Madrilen*，你就知道如何构成 *Madrilera*。注意 *Iruñea*：词尾的 *-a* 是冠词，在 *-ra* 前会脱落：*Iruñean*，但 *Iruñera*。
 
 ## Zertara? — “去干什么？”
 
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 去走路/散步。 |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 去游泳。 |
 
-> **规则：** *（动词分词形式） + -t(z)era*：*erosi → erostera*，*jan → jatera*，*ikasi → ikastera*，*ikusi → ikustera*，*bisitatu → bisitatzera*。这基本上相当于中文的“去 + 动词”（去买、去吃）。
+> **规则：** *（动词词根：去掉分词的 -i、-tu 或 -du） + -t(z)era*：*erosi → erostera*，*jan → jatera*，*ikasi → ikastera*，*ikusi → ikustera*，*bisitatu → bisitatzera*。这基本上相当于中文的“去 + 动词”（去买、去吃）。
 
 ## 小对话
 

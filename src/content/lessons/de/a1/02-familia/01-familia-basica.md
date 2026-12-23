@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: Vater
-  - eu: ama
-    es: Mutter
-  - eu: anaia
-    es: Bruder (eines Mannes oder einer Frau)
-  - eu: arreba
-    es: Schwester (sagt ein Mann)
-  - eu: ahizpa
-    es: Schwester (sagt eine Frau)
-  - eu: seme
-    es: Sohn
-  - eu: alaba
-    es: Tochter
+    - { eu: "aita", es: "Vater" }
+    - { eu: "ama", es: "Mutter" }
+    - { eu: "anaia", es: "Bruder (eines Mannes oder einer Frau)" }
+    - { eu: "arreba", es: "Schwester (eines Mannes)" }
+    - { eu: "ahizpa", es: "Schwester (einer Frau)" }
+    - { eu: "seme", es: "Sohn" }
+    - { eu: "alaba", es: "Tochter" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen hat eine Schwester. Wie heißt „Schwester“ aus Maialens Sicht?
@@ -60,7 +53,7 @@ exercises:
     es: Brüder und Schwestern
 ---
 
-Das Baskische hat eine sehr interessante Besonderheit im Familienwortschatz: **Das Wort für „Schwester“ hängt davon ab, wer spricht**.
+Das Baskische hat eine sehr interessante Besonderheit im Familienwortschatz: **Das Wort für „Schwester“ hängt davon ab, ob sie die Schwester eines Mannes oder einer Frau ist**.
 
 ## Grundwortschatz
 
@@ -75,9 +68,9 @@ Das Baskische hat eine sehr interessante Besonderheit im Familienwortschatz: **D
 
 ## Die Besonderheit bei „Bruder/Schwester“
 
-- **anaia** — Bruder (sagen sowohl Männer als auch Frauen)
-- **arreba** — Schwester, **von einem Mann gesagt**
-- **ahizpa** — Schwester, **von einer Frau gesagt**
+- **anaia** — Bruder (eines Mannes oder einer Frau)
+- **arreba** — Schwester **eines Mannes**
+- **ahizpa** — Schwester **einer Frau**
 
 Daher:
 
@@ -86,6 +79,8 @@ Daher:
 > **Maialen** sagt: *"Nire ahizpa Naia da."* (Meine Schwester ist Naia.)
 >
 > Sowohl Egoitz als auch Maialen sagen: *"Nire anaia Hodei da."* (Mein Bruder ist Hodei.)
+>
+> Es kommt darauf an, wessen Schwester sie ist, nicht wer spricht: von der Schwester von Egoitz sagen alle *arreba*; von der von Maialen, *ahizpa*.
 
 Dies spiegelt eine sehr alte Unterscheidung im Baskischen wider. Es gibt keine direkte Entsprechung im Deutschen und man lernt es durch Anwendung. Wenn du am Anfang Fehler machst, ist das nicht schlimm — jeder wird dich verstehen.
 

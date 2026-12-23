@@ -100,15 +100,15 @@ Ordinare al bar è una delle cose più utili che imparerai a dire in basco. La f
 
 Questo risolve l'80% delle situazioni. Nota due cose:
 
-1. Il sostantivo perde la `-a` finale quando è accompagnato da **bat**: *kafea* → *kafe bat*.
+1. Il sostantivo perde la `-a` finale quando è accompagnato da **bat**: *kafea* → *kafe bat*. Se la `-a` fa parte della parola e non è l'articolo (*gazta*, *tortilla*), resta: *gazta bat*, *tortilla bat*.
 2. **mesedez** si mette alla fine, separato da una pausa.
 
 | Chiedi | In basco |
 |---|---|
 | Un caffè | *Kafe bat, mesedez.* |
-| Una birra piccola | *Zurito bat, mesedez.* |
+| Uno zurito (bicchiere piccolo) | *Zurito bat, mesedez.* |
 | Un'acqua | *Ur bat, mesedez.* |
-| Un vino rosso | *Ardo gorri bat, mesedez.* |
+| Un vino rosso | *Ardo beltz bat, mesedez.* |
 | Un sidro | *Sagardo bat, mesedez.* |
 
 ## Varianti con i verbi

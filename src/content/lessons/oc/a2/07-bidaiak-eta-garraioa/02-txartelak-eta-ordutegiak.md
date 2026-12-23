@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = er andador. Era megafonia d''Euskotren e Renfe ac repetís tot eth dia: *2. nasatik aterako da* (gesserà der andador 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: A quina ora gess eth pròplèu tren? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (gèsser) en present abituau: zer ordutan **ateratzen** da? Entar arribar: *iristen da*.'
+  prompt: "A quina ora gess eth pròplèu tren? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (gèsser) en present abituau: zer ordutan **ateratzen** da? Entar arribar: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Er autobús va damb retard = autobusa berandu ___.
@@ -135,7 +134,7 @@ Dusau arrêt: **comprar eth bilhet e non pèrder eth tren**. Ací recicles dues 
 | Aranés | Basc |
 |---|---|
 | Va damb retard | *berandu dabil* |
-| Arribe a temps | *garaiz iritsi da* |
+| Ei arribat a temps | *garaiz iritsi da* |
 | S'a anullat | *bertan behera geratu da* |
 | I a grèva | *greba dago* |
 

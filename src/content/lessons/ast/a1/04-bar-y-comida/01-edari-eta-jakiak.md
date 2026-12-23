@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: el café
-  - eu: kafe hutsa
-    es: café solu
-  - eu: kafesnea
-    es: café con lleche
-  - eu: kafe ebakia
-    es: café cortáu
-  - eu: kafe deskafeinatua
-    es: café descafeináu
-  - eu: infusioa
-    es: infusión
-  - eu: tea
-    es: té
-  - eu: ura
-    es: agua
-  - eu: esnea
-    es: lleche
-  - eu: zumoa
-    es: zume
-  - eu: ardo gorria
-    es: vinu tintu
-  - eu: ardo zuria
-    es: vinu blancu
-  - eu: garagardoa
-    es: cerveza
-  - eu: zuritoa
-    es: cerveza pequeña (caña)
-  - eu: sagardoa
-    es: sidra
-  - eu: ogia
-    es: pan
-  - eu: gazta
-    es: quesu
-  - eu: urdaiazpikoa
-    es: xamón
-  - eu: tortilla
-    es: tortiella
+    - { eu: "kafea", es: "el café" }
+    - { eu: "kafe hutsa", es: "café solu" }
+    - { eu: "kafesnea", es: "café con lleche" }
+    - { eu: "kafe ebakia", es: "café cortáu" }
+    - { eu: "kafe deskafeinatua", es: "café descafeináu" }
+    - { eu: "infusioa", es: "infusión" }
+    - { eu: "tea", es: "té" }
+    - { eu: "ura", es: "agua" }
+    - { eu: "esnea", es: "lleche" }
+    - { eu: "zukua", es: "zume" }
+    - { eu: "ardo beltza", es: "vinu tintu" }
+    - { eu: "ardo zuria", es: "vinu blancu" }
+    - { eu: "garagardoa", es: "cerveza" }
+    - { eu: "zuritoa", es: "cerveza pequeña (media caña)" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "ogia", es: "pan" }
+    - { eu: "gazta", es: "quesu" }
+    - { eu: "urdaiazpikoa", es: "xamón" }
+    - { eu: "tortilla", es: "tortiella" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: café
-  - eu: kafesnea
-    es: café con lleche
-  - eu: ura
-    es: agua
-  - eu: ardo gorria
-    es: vinu tintu
-  - eu: garagardoa
-    es: cerveza
-  - eu: sagardoa
-    es: sidra
-  - eu: zumoa
-    es: zumu
-  - eu: tea
-    es: té
+    - { eu: "kafea", es: "café" }
+    - { eu: "kafesnea", es: "café con lleche" }
+    - { eu: "ura", es: "agua" }
+    - { eu: "ardo beltza", es: "vinu tintu" }
+    - { eu: "garagardoa", es: "cerveza" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "zukua", es: "zumu" }
+    - { eu: "tea", es: "té" }
 ---
 
 Una bona parte de la vida social n'Euskal Herria pasa pela **taberna** (el bar). Conocer les bébores y comíes básiques n'euskera va abrite puertes darréu: una cuadriella d'amigos, una visita a un pueblu nuevu, un *poteo*. Entamamos pol vocabulariu.
@@ -129,13 +102,13 @@ El café ye dablemente lo que más vas pidir. Tien delles formes:
 | Euskera | Asturianu |
 |---|---|
 | *ura* | l'agua |
-| *zumoa* | zume |
+| *zukua* | zume |
 | *esnea* | la lleche |
 | *ardoa* | vinu |
-| *ardo gorria* | vinu tintu |
+| *ardo beltza* | vinu tintu |
 | *ardo zuria* | vinu blancu |
 | *garagardoa* | cerveza |
-| *zuritoa* | caña (cerveza pequeña, típica) |
+| *zuritoa* | zurito (media caña: la cerveza pequeña típica) |
 | *sagardoa* | sidra |
 | *txakolina* | txakoli (vinu blancu vascu) |
 | *patxarana* | pacharán |

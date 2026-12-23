@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: How do you say "He/she works at the hospital"?
+  prompt: "How do you say \"He/she works at the hospital\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = at the hospital (locative -ean), "lan egiten du" = he/she works (3rd person).'
+  explanation: "\"Ospitalean\" = at the hospital (ospitale + locative -an), \"lan egiten du\" = he/she works (3rd person)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: He/she lives in Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = he/she lives (literally: "is living"). For the 1st person it would be "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — which profession fits best?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — which profession fits best?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: If they work at an euskaltegi, they are most likely a teacher (irakaslea).
+  explanation: "If they work at an euskaltegi, they are most likely a teacher (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: He/she is 40 years old = Berrogei urte ___.
@@ -110,7 +110,7 @@ You already know the suffix **`-(e)an`** ("in/at") from the unit on neighborhood
 
 | Place | Sentence |
 |---|---|
-| ospitala (hospital) | *ospitale**an** lan egiten du* |
+| ospitalea (hospital) | *ospitale**an** lan egiten du* |
 | eskola (school) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (office) | *bulego**an** lan egiten du* |

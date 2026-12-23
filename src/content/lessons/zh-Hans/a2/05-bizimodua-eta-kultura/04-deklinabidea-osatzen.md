@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" 的意思是……'
+  prompt: "\"Lagunarentzat opari bat erosi dut\" 的意思是……"
   options:
-  - 我买了一件来自朋友的礼物
-  - 我为一位朋友买了一件礼物
-  - 我和一位朋友一起买了一件礼物
-  - 我因为一位朋友买了一件礼物
+    - "我买了那位朋友的一件礼物"
+    - "我为那位朋友买了一件礼物"
+    - "我和那位朋友一起买了一件礼物"
+    - "我因为那位朋友买了一件礼物"
   answer: 1
-  explanation: 后缀 *-rentzat* 是目的格：“为了X”。*Lagunarentzat* = 为了朋友。
+  explanation: "后缀 *-rentzat* 是目的格：“为了X”。*Lagunarentzat* = 为了朋友。"
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: '"Bilboraino joan zen" 是什么意思？'
@@ -41,39 +41,25 @@ exercises:
   explanation: '*-rantz* 表示大致方向（“朝向”）。*Mendirantz* = 朝向山。'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
-  prompt: 因为朋友的缘故 = lagun___ .
-  answers:
-  - arengatik
-  explanation: 原因格 NORENGATIK = -engatik。*Lagunarengatik* = 因为朋友。
+  prompt: "因为朋友的缘故 = lagun___ ."
+  answers: ["arengatik", "agatik"]
+  explanation: "原因格 NORENGATIK。单数可以带或不带 *-ren-*：*lagunarengatik* = *lagunagatik* = 因为那位朋友。复数是 *-engatik*：*lagunengatik* = 因为那些朋友。"
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-  - eu: -(r)entzat
-    es: 为了 (接收者, NORENTZAT)
-  - eu: -(r)aino
-    es: 直到 (NORAINO)
-  - eu: -(r)antz
-    es: 朝向 (NORANTZ)
-  - eu: -engatik
-    es: 因为 (NORENGATIK)
-  - eu: -(e)ko
-    es: 的 (地点/时间, NONGO/NOIZKO)
-  - eu: niretzat
-    es: 为我
-  - eu: guretzat
-    es: 为我们
-  - eu: mendira arte = mendiraino
-    es: 直到山
-  - eu: etxerantz
-    es: 朝向家
-  - eu: zergatik
-    es: 为什么？ (原因)
-  - eu: Bilboko
-    es: 毕尔巴鄂的 (定语)
-  - eu: gaurko
-    es: 今天的
-  - eu: atzoko
-    es: 昨天的
+    - { eu: "-(r)entzat", es: "为了 (接收者, NORENTZAT)" }
+    - { eu: "-(r)aino", es: "直到 (NORAINO)" }
+    - { eu: "-(r)antz", es: "朝向 (NORANTZ)" }
+    - { eu: "-engatik", es: "因为 (NORENGATIK)" }
+    - { eu: "-(e)ko", es: "的 (地点/时间, NONGO/NOIZKO)" }
+    - { eu: "niretzat", es: "为我" }
+    - { eu: "guretzat", es: "为我们" }
+    - { eu: "mendiraino", es: "直到山" }
+    - { eu: "etxerantz", es: "朝向家" }
+    - { eu: "zergatik", es: "为什么？ (原因)" }
+    - { eu: "Bilboko", es: "毕尔巴鄂的 (定语)" }
+    - { eu: "gaurko", es: "今天的" }
+    - { eu: "atzoko", es: "昨天的" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -99,12 +85,12 @@ exercises:
 
 | 名词 | 形式 | 中文 |
 |---|---|---|
-| niretzat | *niretzat* | 为我 |
-| zuretzat | *zuretzat* | 为你 |
-| beretzat / harentzat | *beretzat* | 为他/她 |
-| guretzat | *guretzat* | 为我们 |
-| zuentzat | *zuentzat* | 为你们 |
-| haientzat | *haientzat* | 为他们 |
+| ni | *niretzat* | 为我 |
+| zu | *zuretzat* | 为你 |
+| bera / hura | *beretzat* / *harentzat* | 为他/她 |
+| gu | *guretzat* | 为我们 |
+| zuek | *zuentzat* | 为你们 |
+| haiek | *haientzat* | 为他们 |
 | Lander | *Landerrentzat* | 为Lander |
 | 妈妈 | *amarentzat* | 为妈妈 |
 | 朋友们 | *lagunentzat* | 为朋友们 |
@@ -142,7 +128,7 @@ exercises:
 | 朝向山 | *mendi**rantz*** |
 | 朝向家 | *etxe**rantz*** |
 | 朝向南方 | *hego**rantz*** |
-| 朝向你 | *zu**rantz*** |
+| 朝向你 | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — 我朝家的方向走去。
 >
@@ -156,9 +142,9 @@ exercises:
 
 | 名词 | 形式 | 中文 |
 |---|---|---|
-| nigatik | *nigatik* | 因为我 |
-| zugatik | *zugatik* | 因为你 |
-| beragatik / harengatik | *beragatik* | 因为他/她 |
+| ni | *nigatik* | 因为我 |
+| zu | *zugatik* | 因为你 |
+| bera / hura | *beragatik* / *harengatik* | 因为他/她 |
 | Lander | *Landerrengatik* | 因为Lander |
 | 妈妈 | *amarengatik* | 因为妈妈 |
 | 爱 | *maitasunarengatik* | 因为爱 |
@@ -170,7 +156,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — 你为什么这么做？ — 因为你。
 
-> **注意：** 区分 *-engatik* (原因：“因为……的缘故”) 和 *-rentzat* (接收者：“为了”)。中文也用不同的词（“因为”/“为了”），巴斯克语同样区分。
+> **注意：** 区分 *-engatik*（原因：“因为”、“由于……的缘故”）和 *-rentzat*（接收者：“为了”）。这和中文一致：*zuregatik egin dut* = 我是**因为**你做的；*zuretzat egin dut* = 我是**为了**你做的。
 
 ## NONGO / NOIZKO — 来自何处/何时
 
@@ -184,7 +170,7 @@ exercises:
 | 明天**的**考试 | *Bihar**ko** azterketa* |
 | 七月**的**节日 | *Uztaileko jaia* |
 
-> 这就是 **NONGO/NOIZKO** 格 (-ko / -tako 辅音后)：“哪里的”/“什么时候的”的定语意义。
+> 这就是 **NONGO/NOIZKO** 格（元音后 -ko：*Bilboko, etxeko*；辅音后 -eko：*uztaileko*；副词用 -ko 或 -go：*gaurko, oraingo*）：“哪里的”/“什么时候的”的定语意义。
 
 | 形式 | 用途 |
 |---|---|
@@ -206,7 +192,7 @@ exercises:
 | NORANTZ | -rantz | 朝向哪里？ | *etxerantz* |
 | NORENGATIK | -engatik | 因为谁/什么？ | *euriagatik* |
 | NONGO | -ko | 哪里的（定语）？ | *Donostiako* |
-| NOIZKO | -ko / -tako | 什么时候的？ | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | 什么时候的？ | *gaurko, atzoko, oraingo* |
 
 ## 迷你综合短文
 
@@ -231,9 +217,9 @@ exercises:
 | NORAINO | 直到哪里？ | -raino | *etxeraino* |
 | NORANTZ | 朝向哪里？ | -rantz | *etxerantz* |
 | NORENGATIK | 因为谁？ | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | 工具格 | -z | *etxez* |
+| ZEREZ / ZERTAZ | 工具格 | -z | *etxez* |
 | -RIK | 部分格（否定） | -rik | *etxerik (ez dago)* |
 
-> **A2挑战：** 用名词 *Garazi* 对每个格各造一个句子。你会看到巴斯克语的整个机制如何在一个词上运作。
+> **A2挑战：** 用名词 *herri*（村庄）对每个格各造一个句子。你会看到巴斯克语的整个机制如何在一个词上运作。
 
 > **教学提示：** 这些变格是“通往B1的大门”：如果你掌握了它们，你就能构建包含丰富信息（目的地、原因、定语、方向）的句子。在B1级别，你将深化学习它们的抽象用法，并会增加一些新的格（具有原因价值的工具格，扩展的部分格）。

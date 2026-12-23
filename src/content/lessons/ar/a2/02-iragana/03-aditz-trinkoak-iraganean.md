@@ -97,15 +97,15 @@ exercises:
 | *eduki* (يملك) | daukat | **neukan** | **zeukan** |
 | *jakin* (يعرف) | dakit | **nekien** | **zekien** |
 
-> ما تشترك فيه: تبدأ بـ **n-** (أنا) أو **z-** (ضمير الغائب، أو المخاطب الرسمي أو الجمع) وتنتهي بـ **-en**. هذا هو النمط العام للماضي التركيبي.
+> ما تشترك فيه: تبدأ بـ **n-** (أنا) أو **z-** (ضمير الغائب، أو المخاطب الرسمي أو الجمع) وتنتهي بـ **-n**، علامة الماضي: غالبًا **-en** (*nentorren, nengoen, nekien*) و**-an** عندما ينتهي الجذر بـ *-a* (*nindoan, neukan*). هذا هو النمط العام للماضي التركيبي.
 
-## *Joan* (يذهب) — الماضي الكامل
+## *Joan* (يذهب)
 
 | الضمير | الصيغة | العربية |
 |---|---|---|
-| ni | **nindoan** | كنت أذهب / ذهبت (فعل مستمر) |
-| zu | **zindoazen** | كنت تذهب / ذهبت |
-| hura | **zihoan** | كان يذهب / ذهب |
+| ni | **nindoan** | كنت أذهب |
+| zu | **zindoazen** | كنت تذهب |
+| hura | **zihoan** | كان يذهب |
 | gu | **gindoazen** | كنا نذهب |
 | zuek | **zindoazten** | كنتم تذهبون |
 | haiek | **zihoazen** | كانوا يذهبون |
@@ -159,6 +159,6 @@ exercises:
 
 ## نص قصير
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **ملاحظة تعليمية:** ليس من الضروري إتقان جميع الصيغ التركيبية في المستوى A2. المهم هو **التعرف عليها** عند ظهورها وإتقان استخدام *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* على الأقل. البقية ستترسخ مع القراءة.

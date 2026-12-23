@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (fă la stânga) + locație cu "-an": "semaforoan" (la semafor).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" înseamnă…'
+  prompt: "\"Zeharkatu\" înseamnă…"
   options:
-  - a merge drept
-  - a traversa
-  - a coti
-  - a urca
+    - "a merge drept"
+    - "a traversa"
+    - "a coti"
+    - "a urca"
   answer: 1
-  explanation: De la "zehar" (peste, prin). "Zeharkatu kalea / zebrabidea" = a traversa strada / trecerea de pietoni.
+  explanation: "De la \"zehar\" (peste, prin). \"Zeharkatu kalea / zebra-bidea\" = a traversa strada / trecerea de pietoni."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Mergi drept înainte = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: stânga
-  - eu: eskuina
-    es: dreapta
-  - eu: aurrera
-    es: înainte
-  - eu: atzera
-    es: înapoi
-  - eu: jo ezkerrera
-    es: fă la stânga
-  - eu: jo eskuinera
-    es: fă la dreapta
-  - eu: segi aurrera
-    es: mergi drept înainte
-  - eu: jarraitu zuzen
-    es: continuă drept înainte
-  - eu: zeharkatu
-    es: a traversa
-  - eu: zebrabidea
-    es: trecere de pietoni
-  - eu: semaforoa
-    es: semafor
-  - eu: bidegurutzea
-    es: intersecție
-  - eu: errepidea
-    es: șosea
-  - eu: kalea
-    es: stradă
-  - eu: aldapa
-    es: pantă
-  - eu: eskailerak
-    es: scări
-  - eu: igo
-    es: a urca
-  - eu: jaitsi
-    es: a coborî
-  - eu: gertu
-    es: aproape
-  - eu: urrun
-    es: departe
+    - { eu: "ezkerra", es: "stânga" }
+    - { eu: "eskuina", es: "dreapta" }
+    - { eu: "aurrera", es: "înainte" }
+    - { eu: "atzera", es: "înapoi" }
+    - { eu: "jo ezkerrera", es: "fă la stânga" }
+    - { eu: "jo eskuinera", es: "fă la dreapta" }
+    - { eu: "segi aurrera", es: "mergi drept înainte" }
+    - { eu: "jarraitu zuzen", es: "continuă drept înainte" }
+    - { eu: "zeharkatu", es: "a traversa" }
+    - { eu: "zebra-bidea", es: "trecere de pietoni" }
+    - { eu: "semaforoa", es: "semafor" }
+    - { eu: "bidegurutzea", es: "intersecție" }
+    - { eu: "errepidea", es: "șosea" }
+    - { eu: "kalea", es: "stradă" }
+    - { eu: "aldapa", es: "pantă" }
+    - { eu: "eskailerak", es: "scări" }
+    - { eu: "igo", es: "a urca" }
+    - { eu: "jaitsi", es: "a coborî" }
+    - { eu: "gertu", es: "aproape" }
+    - { eu: "urrun", es: "departe" }
 ---
 
 Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăcești și întrebi tu — ai nevoie de o mână de verbe la imperativ și de adverbe de direcție. În această lecție am adunat esențialul.
@@ -153,8 +133,8 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 |---|---|
 | *semaforoa* | semafor |
 | *bidegurutzea* | intersecție |
-| *zebrabidea* | trecere de pietoni |
-| *biribilgunea* / *errotonda* | sens giratoriu |
+| *zebra-bidea* | trecere de pietoni |
+| *biribilgunea* | sens giratoriu |
 | *aldapa* | pantă |
 | *eskailerak* | scări |
 | *zubia* | pod |
@@ -165,7 +145,7 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 
 - **Jo ezkerrera bidegurutzean.** — Fă la stânga în intersecție.
 - **Segi aurrera semaforora arte.** — Mergi drept înainte până la semafor.
-- **Zeharkatu zebrabidea.** — Traversează trecerea de pietoni.
+- **Zeharkatu zebra-bidea.** — Traversează trecerea de pietoni.
 - **Igo eskailerak eta sartu eraikinean.** — Urcă scările și intră în clădire.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Coboară panta, și apoi fă la dreapta.
 - **Egin atzera; gehiegi joan zara.** — Mergi înapoi; ai trecut de locul respectiv.
@@ -180,4 +160,4 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Da, foarte aproape. Cinci minute pe jos.
 
-> **Sfat:** multe indicații urmează un model fix: imperativ (*jo*, *segi*, *zeharkatu*) + loc cu sufix (*ezkerrera*, *semaforora*, *zebrabidea*). Dacă memorezi modelul, poți înlănțui instrucțiuni lungi combinând piese.
+> **Sfat:** multe indicații urmează un model fix: imperativ (*jo*, *segi*, *zeharkatu*) + loc cu sufix (*ezkerrera*, *semaforora*, *zebra-bidea*). Dacă memorezi modelul, poți înlănțui instrucțiuni lungi combinând piese.

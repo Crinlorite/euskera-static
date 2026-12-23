@@ -49,10 +49,9 @@ exercises:
   explanation: 'Die Vorhersage verwendet *egin* im Futur: euria/elurra **egingo du**. Denk daran: Im Baskischen „macht“ das Wetter Regen.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Es ist sehr kalt = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Phänomene mit *egin* im gewohnheitsmäßigen Präsens: hotz/bero handia **egiten du** (es ist sehr kalt/heiß).'
+  prompt: "Es ist sehr kalt = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Phänomene mit *egin* im gewohnheitsmäßigen Präsens: hotz/bero handia **egiten du** (es ist sehr kalt/heiß). Für „gerade jetzt“ geht auch *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ Andere Ausdrücke mit eigenen Verben:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

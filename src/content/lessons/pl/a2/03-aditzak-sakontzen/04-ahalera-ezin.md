@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* to forma od *zaitez* w ahalera = „możesz (nieprzechodni)”. *Etor zaitezke* = możesz przyjść?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" to…'
+  prompt: "\"Ezin naiz joan\" to…"
   options:
-  - Nie idę
-  - Nie mogę iść
-  - Nie pójdę
-  - Nie poszedłem/poszłam
+    - "Nie idę"
+    - "Nie mogę iść"
+    - "Nie pójdę"
+    - "Nie poszedłem/poszłam"
   answer: 1
-  explanation: '*Ezin* + czasownik + czasownik posiłkowy = nie móc. *Ezin dut joan* = nie mogę iść.'
+  explanation: "*Ezin* + czasownik posiłkowy + czasownik = nie móc. Czasownik posiłkowy jest taki jak przy czasowniku: *joan* łączy się z *naiz* → *Ezin naiz joan* = nie mogę iść."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: Mogę to zrobić = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = „ja (to) mogę (NOR-NORK ahalera)”.'
+  prompt: "Mogę to zrobić = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = „ja (to) mogę (NOR-NORK ahalera)”. Pasuje też *ahal dut*: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: mogę (to) [NOR-NORK]
-  - eu: dezakezu
-    es: możesz (to)
-  - eu: dezake
-    es: może (to)
-  - eu: dezakegu
-    es: możemy (to)
-  - eu: dezakete
-    es: mogą (to)
-  - eu: naiteke
-    es: mogę (NOR; iść, przyjść, być)
-  - eu: zaitezke
-    es: możesz (NOR)
-  - eu: daiteke
-    es: może (NOR)
-  - eu: gaitezke
-    es: możemy (NOR)
-  - eu: daitezke
-    es: mogą (NOR)
-  - eu: ezin dut
-    es: nie mogę (NOR-NORK)
-  - eu: ezin naiz
-    es: nie mogę (NOR)
-  - eu: ahal duzu?
-    es: możesz? (wariant potoczny)
+    - { eu: "dezaket", es: "mogę (to) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "możesz (to)" }
+    - { eu: "dezake", es: "może (to)" }
+    - { eu: "dezakegu", es: "możemy (to)" }
+    - { eu: "dezakete", es: "mogą (to)" }
+    - { eu: "naiteke", es: "mogę (NOR; iść, przyjść, być)" }
+    - { eu: "zaitezke", es: "możesz (NOR)" }
+    - { eu: "daiteke", es: "może (NOR)" }
+    - { eu: "gaitezke", es: "możemy (NOR)" }
+    - { eu: "daitezke", es: "mogą (NOR)" }
+    - { eu: "ezin dut", es: "nie mogę (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "nie mogę przyjść (NOR)" }
+    - { eu: "ahal duzu?", es: "możesz? (wariant potoczny)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: Możesz przyjść?
-  - eu: Egin dezakezu
-    es: Możesz to zrobić
-  - eu: Ezin dut etorri
-    es: Nie mogę przyjść
-  - eu: Ezin nintzen joan
-    es: Nie mogłem/am iść
-  - eu: Ahal duzu lagundu?
-    es: Możesz pomóc?
-  - eu: Ezin daiteke jakin
-    es: Nie da się wiedzieć
+    - { eu: "Etor zaitezke", es: "Możesz przyjść?" }
+    - { eu: "Egin dezakezu", es: "Możesz to zrobić" }
+    - { eu: "Ezin naiz etorri", es: "Nie mogę przyjść" }
+    - { eu: "Ezin nintzen joan", es: "Nie mogłem/am iść" }
+    - { eu: "Lagundu ahal duzu?", es: "Możesz pomóc?" }
+    - { eu: "Ezin daiteke jakin", es: "Nie da się wiedzieć" }
 ---
 
 Aby powiedzieć „mogę / może / możemy” po baskijsku, masz dwie opcje: jedną **formalną** (ahalera ze specjalnym czasownikiem posiłkowym) i jedną **potoczną** (*ahal* ze zwykłym czasownikiem posiłkowym). Na poziomie A2 warto rozpoznawać obie.
@@ -97,14 +77,14 @@ Najprostsza i ta, którą usłyszysz najczęściej:
 |---|---|
 | Możesz przyjść? | *Etorri **ahal zara**?* |
 | Mogę wejść? | *Sartu **ahal naiz**?* |
-| Możesz mi pomóc? | *Lagundu **ahal didazu**?* |
+| Możesz to zobaczyć? | *Ikusi **ahal duzu**?* |
 | Możemy z tobą porozmawiać? | *Hitz egin **ahal dugu** zurekin?* |
 
-> W rejestrze pisanym lub bardziej formalnym pojawia się **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. W żywej mowie działa *ahal* + czasownik posiłkowy.
+> *Ahal* nie zmienia formy: do perfectum i do przyszłości dokleja się **izan / izango**: *jakin ahal izan dut* (udało mi się dowiedzieć), *etorri ahal izango da* (będzie mógł/mogła przyjść). Zobaczysz to niżej.
 
 ## Opcja 2: „prawdziwa” ahalera — *dezaket / naiteke*
 
-Jest to forma syntetyczna trybu potencjalnego (potentialis). Ma dwie serie, w zależności od tego, czy czasownik jest przechodni, czy nieprzechodni.
+To tryb potencjalny we właściwym sensie, ze specjalnym czasownikiem posiłkowym. Ma dwie serie, w zależności od tego, czy czasownik jest przechodni, czy nieprzechodni.
 
 ### Czasowniki przechodnie (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ Jest to forma syntetyczna trybu potencjalnego (potentialis). Ma dwie serie, w za
 >
 > *Hori egia izan daiteke.* — To może być prawda.
 
-## Formuła syntetyczna
+## Formuła z czasownikiem posiłkowym trybu potencjalnego
 
 | Typ | Struktura | Przykład |
 |---|---|---|
 | Przechodni | partizipio (bez typowej końcówki) + *dezaket* itd. | *Liburua **irakur dezakezu*** (możesz przeczytać książkę) |
-| Nieprzechodni | partizipio + *naiteke* itd. | *Etor **zaitezke**?* (możesz przyjść?) |
+| Nieprzechodni | imiesłów (bez typowej końcówki) + *naiteke* itd. | *Etor **zaitezke**?* (możesz przyjść?) |
 
-> **Szczegół ortograficzny:** w ahalera, partizipio w niektórych czasownikach pojawia się w formie „skróconej”: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. Końcowe -i odpada. Jest to typowa cecha formalna.
+> **Rdzeń czasownika:** w ahalera partizipio pojawia się w formie „skróconej” (to rdzeń albo *aditzoina*): odpada końcówka *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), a także *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); zakończone na *-n* się nie zmieniają (*jan → jan*, *egin → egin*). Jest to typowa cecha formalna.
 
 ## *Ezin* — nie móc
 
 Przeczenie w ahalera ma swoje własne słowo: **ezin**.
 
-> **ezin + partizipioa + czasownik posiłkowy**
+> **ezin + czasownik posiłkowy + czasownik**
 
 | Polski | Euskera |
 |---|---|
-| Nie mogę przyjść | *Ezin **dut etorri*** (NOR-NORK) lub *Ezin **naiz etorri*** (NOR) |
+| Nie mogę przyjść | *Ezin **naiz etorri*** |
 | Nie mogę iść | *Ezin naiz joan* |
 | Nie możesz tego zrobić | *Ezin duzu hori egin* |
 | Nie mogłem/am spać | *Ezin nuen lo egin* |
 | Nie da się wiedzieć | *Ezin da jakin* |
 | Nie możemy czekać | *Ezin dugu itxaron* |
 
-> *Ezin* występuje przed imiesłowem (partizipio) i czasownikiem posiłkowym. Jest to bardzo produktywna forma.
+> *Ezin* stoi przed czasownikiem posiłkowym (jak *ez*), a czasownik zostaje za nim: *ezin naiz joan*. Czasownik posiłkowy jest taki jak przy czasowniku głównym: *naiz* przy *joan, etorri*; *dut* przy *egin, ikusi*. Jest to bardzo produktywna forma.
 
 ## W czasie przeszłym: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ Przeczenie w ahalera ma swoje własne słowo: **ezin**.
 ## Modalny vs posiłkowy: trzy sposoby na „możesz to zrobić”
 
 1. **Potoczna:** *Egin ahal duzu.* — Najbardziej naturalna w mowie.
-2. **Syntetyczna:** *Egin dezakezu.* — Bardziej formalna lub pisemna.
+2. **Z czasownikiem posiłkowym trybu potencjalnego:** *Egin dezakezu.* — Bardziej formalna lub pisemna.
 3. **Przecząca z ezin:** *Ezin duzu egin.* — Dla „nie możesz tego zrobić”.
 
 Wszystkie trzy współistnieją. Na poziomie A2 używaj dwóch pierwszych i rozpoznawaj wszystkie.
@@ -192,7 +172,7 @@ Wszystkie trzy współistnieją. Na poziomie A2 używaj dwóch pierwszych i rozp
 
 ## Przykłady z życia codziennego
 
-- *Lagundu ahal didazu, mesedez?* — Możesz mi pomóc?
+- *Lagunduko didazu, mesedez?* — Pomożesz mi, proszę? (gdy prosisz o przysługę, używa się czasu przyszłego, nie *ahal*)
 - *Bihar ezin naiz etorri.* — Jutro nie mogę przyjść.
 - *Hau uler dezaket.* — Mogę to zrozumieć.
 - *Ezin duzu hori egin.* — Nie możesz tego zrobić.
@@ -207,4 +187,4 @@ Wszystkie trzy współistnieją. Na poziomie A2 używaj dwóch pierwszych i rozp
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Wskazówka dydaktyczna:** na poziomie A2 najbardziej przydatne jest dobre opanowanie *ezin dut/naiz* dla „nie mogę” i *ahal duzu?* do zadawania pytań. Formy syntetyczne (*dezaket, naiteke*) przyswoisz sobie poprzez czytanie. Rozdział na poziomie B1 je pogłębia.
+> **Wskazówka dydaktyczna:** na poziomie A2 najbardziej przydatne jest dobre opanowanie *ezin dut* / *ezin naiz etorri* dla „nie mogę” i *ahal duzu?* do zadawania pytań. Formy ahalera (*dezaket, naiteke*) przyswoisz sobie poprzez czytanie. Rozdział na poziomie B1 je pogłębia.

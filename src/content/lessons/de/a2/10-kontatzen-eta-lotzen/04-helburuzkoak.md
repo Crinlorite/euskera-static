@@ -32,14 +32,14 @@ exercises:
   explanation: 'Bewegung + **-tzera**: *ikastera etorri naiz* (ich bin gekommen, UM ZU lernen), *bazkaltzera noa* (ich gehe essen).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: „Ich bin gekommen, um dir zu helfen“ = …
+  prompt: "„Ich bin gekommen, um dir zu helfen“ = …"
   options:
-  - Zuri laguntzera etorri naiz
-  - Zuri laguntzeko da
-  - Zuri lagundu nizun
-  - Zuri laguntzen ari zara
+    - "Zuri laguntzera etorri naiz"
+    - "Zuri laguntzeko da"
+    - "Zuri lagundu nizun"
+    - "Niri laguntzen ari zara"
   answer: 0
-  explanation: '*Etorri* (Bewegung) + *laguntz***era** = ich bin gekommen, um (dir) zu helfen. Die anderen: „es ist, um dir zu helfen“, „ich habe dir geholfen“ und „du hilfst mir gerade“.'
+  explanation: "*Etorri* (Bewegung) + *laguntz***era** = ich bin gekommen, um (dir) zu helfen. Die anderen: „es ist, um dir zu helfen“, „ich habe dir geholfen“ und „du hilfst mir gerade“."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Ich brauche eine Brille zum Lesen = *betaurrekoak behar ditut* ___.

@@ -151,7 +151,7 @@ exercises:
 >
 > — *Bigarrenerako, niretzat legatza saltsan.* — На второе, мне хека в соусе.
 >
-> — *Niri, txuleta. Eta edateko, ardo gorria botila bat, mesedez.* — Мне — чулету. И из напитков, бутылку красного вина, пожалуйста.
+> — *Niri, txuleta. Eta edateko, botila bat ardo beltz, mesedez.* — Мне — чулету. И из напитков, бутылку красного вина, пожалуйста.
 
 ## 4. Обсуждение еды
 

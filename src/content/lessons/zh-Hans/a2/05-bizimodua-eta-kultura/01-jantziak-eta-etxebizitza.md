@@ -40,50 +40,28 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-  - eu: jantziak
-    es: 服装
-  - eu: oinetakoak
-    es: 鞋类
-  - eu: osagarriak
-    es: 配饰
-  - eu: gerrikoa
-    es: 腰带
-  - eu: eskularruak
-    es: 手套
-  - eu: lepokoa
-    es: 项链 / 围巾
-  - eu: bufanda
-    es: 围巾
-  - eu: txapela
-    es: 贝雷帽
-  - eu: kapela
-    es: 帽子
-  - eu: neurria
-    es: 尺码 / 尺寸
-  - eu: probatu
-    es: 试穿
-  - eu: aldagela
-    es: 试衣间
-  - eu: etxebizitza
-    es: 住房
-  - eu: pisua
-    es: 公寓
-  - eu: alokairuan
-    es: 出租
-  - eu: salgai
-    es: 出售
-  - eu: jabea
-    es: 房主
-  - eu: maizterra
-    es: 租户
-  - eu: auzoa
-    es: 街区
-  - eu: lorategia
-    es: 花园
-  - eu: terraza
-    es: 露台
-  - eu: garajea
-    es: 车库
+    - { eu: "jantziak", es: "服装" }
+    - { eu: "oinetakoak", es: "鞋类" }
+    - { eu: "osagarriak", es: "配饰" }
+    - { eu: "gerrikoa", es: "腰带" }
+    - { eu: "eskularruak", es: "手套" }
+    - { eu: "lepokoa", es: "项链 / 围巾" }
+    - { eu: "bufanda", es: "围巾" }
+    - { eu: "txapela", es: "贝雷帽" }
+    - { eu: "kapela", es: "帽子" }
+    - { eu: "neurria", es: "尺码 / 尺寸" }
+    - { eu: "probatu", es: "试穿" }
+    - { eu: "probagela", es: "试衣间" }
+    - { eu: "etxebizitza", es: "住房" }
+    - { eu: "pisua", es: "公寓" }
+    - { eu: "alokairuan", es: "出租" }
+    - { eu: "salgai", es: "出售" }
+    - { eu: "jabea", es: "房主" }
+    - { eu: "maizterra", es: "租户" }
+    - { eu: "auzoa", es: "街区" }
+    - { eu: "lorategia", es: "花园" }
+    - { eu: "terraza", es: "露台" }
+    - { eu: "garajea", es: "车库" }
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
@@ -138,7 +116,7 @@ exercises:
 | 你有更大一码的吗？ | *Neurri **handiagorik** baduzu?* |
 | 请给我小一码的 | *Neurri txikiago bat, mesedez* |
 | 我可以试穿吗？ | *Proba dezaket?* |
-| 试衣间 | *Aldagela* |
+| 试衣间 | *Probagela* |
 | 多少钱？ | *Zenbat balio du?* |
 | 它在打折 | *Beherapenetan dago* |
 | 我要了 | *Hartu egingo dut* |
@@ -221,7 +199,7 @@ exercises:
 >
 > *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
 >
-> *— Hartu hauek eta **proba itzazu**. **Aldagela** atze-atzean dago.*
+> *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >
 > *(Probatu ondoren)*
 >

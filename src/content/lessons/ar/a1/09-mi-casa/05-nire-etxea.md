@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = كم، "gela" = غرفة، "ditu" = لديه/لديها (لعدة أشياء).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: منزلي مضيء = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = مضيء/مضيئة (من "argi" = ضوء + اللاحقة -tsu التي تدل على الكثرة).'
+  prompt: "منزلي مضيء = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = مضيء/مضيئة (من \"argi\" = ضوء + اللاحقة -tsu التي تدل على الكثرة). وتصلح أيضًا \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" تعني...'
@@ -135,7 +134,7 @@ exercises:
 
 كوّن فقرتك الخاصة بالإجابة بهذا الترتيب:
 
-1. **Non bizi zara?** (أين تعيش؟) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (أين تعيش؟) → *X-(e)n bizi naiz* مع أسماء الأماكن (*Bilbon*، *Gasteizen*) أو *X-(e)an bizi naiz* مع الأسماء العامة (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (كيف هو المنزل؟) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (كم عدد الغرف؟) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (ماذا يوجد في المنزل؟) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

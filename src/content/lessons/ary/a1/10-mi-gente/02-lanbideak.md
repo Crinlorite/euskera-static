@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria" هو الميكانيسيان، غالبا كيخدم فالگاراجات مع الطوموبيلات.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: أنا طالب = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = طالب. عقل: فالباسكية "أنا X" كتقال "Ni X-a naiz"، بالاسم + الأداة "-a".'
+  prompt: "أنا طالب = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = طالب. عقل: فالباسكية \"أنا X\" كتقال \"Ni X-a naiz\"، بالاسم + الأداة \"-a\"."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ exercises:
 
 - **`-ari` / `-lari`** → "اللي خدام ف…": *kazetari*، *dantzari*، *mekanikari*، *sukaldari*.
 - **`-le`** → "اللي كيدير…": *irakasle*، *idazle*، *ikasle*، *arrantzale*.
-- **`-zain` / `-zai`** → "العساس ديال…": *erizain* (اللي كيتهلا فالمرضى = فرملي)، *atezaina* (البواب).
+- **`-zain`** → "العساس ديال…": *erizain* (اللي كيتهلا فالمرضى = فرملي)، *atezaina* (البواب).
 - **`-tzaile`** → شكل كيتستعمل بزاف: *saltzailea* (بياع)، *suhiltzailea* (پومپيي).
 
 إلا عرفتي هاد اللواحق، غادي تقدر **تخمّن** مهن جداد بلا قاموس.

@@ -71,18 +71,12 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: mangiare troppo
-  - eu: gutxiegi lo egin
-    es: dormire poco
-  - eu: gero eta hotzago
-    es: sempre più freddo
-  - eu: gero eta gutxiago
-    es: sempre meno
-  - eu: pixka bat berandu
-    es: un po' tardi
-  - eu: askoz hobeto
-    es: molto meglio
+    - { eu: "gehiegi jan", es: "mangiare troppo" }
+    - { eu: "gutxiegi lo egin", es: "dormire troppo poco" }
+    - { eu: "gero eta hotzago", es: "sempre più freddo" }
+    - { eu: "gero eta gutxiago", es: "sempre meno" }
+    - { eu: "pixka bat berandu", es: "un po' tardi" }
+    - { eu: "askoz hobeto", es: "molto meglio" }
 ---
 
 Questa lezione completa i comparativi con altri due elementi:
@@ -176,13 +170,13 @@ Per sfumare i comparativi:
 | Un po' / un pochino | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un po' più piccolo) |
 | Abbastanza / Parecchio | *dezente* | *Dezente hobea* (parecchio meglio) |
 | Molto | *askoz* | *Askoz hobea* (molto meglio) |
-| Moltissimo | *askoz hobea / askoz garestiagoa* | |
+| Moltissimo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Questa casa è molto più grande della tua.
 >
 > *Pixka bat goizago etorriko naiz.* — Verrò un po' prima.
 
-## *Hain... ezen* / *hainbeste...* (registro alto)
+## *Hain... ezen* (registro elevato) / *hainbeste...*
 
 Oltre il livello A2 stretto, è utile riconoscere:
 

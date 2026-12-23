@@ -48,10 +48,9 @@ exercises:
   explanation: '"Mekanikaria"는 정비사이며, 보통 정비소에서 자동차를 다룹니다.'
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: 저는 학생입니다 = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: '"Ikaslea" = 학생. 기억하세요: 바스크어에서 ''나는 X이다''는 명사 + 정관사 ''-a''를 붙여 "Ni X-a naiz"라고 말합니다.'
+  prompt: "저는 학생입니다 = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "\"Ikaslea\" = 학생. 기억하세요: 바스크어에서 '나는 X이다'는 명사 + 정관사 '-a'를 붙여 \"Ni X-a naiz\"라고 말합니다."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ exercises:
 
 - **`-ari` / `-lari`** → '...에 종사하는 사람'이라는 의미: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → '...하는 사람'이라는 의미: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → '...을 지키는/돌보는 사람'이라는 의미: *erizain* (환자를 돌보는 사람 = 간호사), *atezaina* (문지기).
+- **`-zain`** → '...을 지키는/돌보는 사람'이라는 의미: *erizain* (환자를 돌보는 사람 = 간호사), *atezaina* (문지기).
 - **`-tzaile`** → 생산적인 형태: *saltzailea* (판매원), *suhiltzailea* (소방관).
 
 이러한 접미사를 알아두면 사전을 찾지 않고도 새로운 직업의 의미를 **추측**하는 데 도움이 됩니다.

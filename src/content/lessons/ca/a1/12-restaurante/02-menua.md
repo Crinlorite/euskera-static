@@ -130,7 +130,7 @@ El cambrer sol preguntar:
 Amanides, sopes i llegums són habituals:
 
 - *entsalada mistoa* — amanida mixta
-- *errusiar entsalada* — amanida russa
+- *entsalada errusiarra* — amanida russa
 - *zopa* — sopa
 - *porrusalda* — sopa de porros i patata
 - *babarrunak* — mongetes
@@ -160,7 +160,8 @@ Postres clàssics als jatetxeak bascos:
 
 ## Edariak (begudes)
 
-- *ardo gorria / beltza* — vi negre
+- *ardo beltza* — vi negre
+- *ardo gorria* — vi rosat o clarete
 - *ardo zuria* — vi blanc
 - *garagardoa* — cervesa
 - *sagardoa* — sidra

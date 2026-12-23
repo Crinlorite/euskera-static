@@ -23,14 +23,14 @@ exercises:
   explanation: '*Bezain* = "tan... com" en comparatiu d''igualtat. *Zu bezain altua* = tan alt com tu.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: Com es diu "el millor"?
+  prompt: "Com es diu \"el millor\"?"
   options:
-  - hobea
-  - hobeagoa
-  - hoberena / onena
-  - oso ona
+    - "hobea"
+    - "hobeagoa"
+    - "hoberena / onena"
+    - "oso ona"
   answer: 2
-  explanation: '*Onena* (o *hoberena*) = "el/la millor". El superlatiu d''*ona* és irregular però molt freqüent.'
+  explanation: "*Onena* (o *hoberena*) = \"el/la millor\". *Onena* és regular (*on* + *-ena*); *hoberena* es forma sobre *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: És la pel·lícula més bonica = Filmik ___ da.
@@ -133,7 +133,7 @@ Una altra forma d'igualtat, aquest cop de **mode** o **manera**:
 > Compara:
 >
 > - *Zu **bezain** altua* — tan alt com tu (qualitat)
-> - *Zu **bezala** hitz egiten du* — parla com tu (mode)
+> - *Zuk **bezala** hitz egiten du* — parla com tu (mode)
 > - *Zuk **adina** ikasten du* — estudia tant com tu (quantitat)
 
 ## Superlatiu: *-en + a*
@@ -168,7 +168,7 @@ Quan indiques **dins de quin grup**, fas servir el cas locatiu o el genitiu:
 
 > *Klaseko ikasle **azkarrena** da.* — És l'alumne més ràpid de la classe.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — La muntanya més alta d'Euskal Herria és Hiru Errege Mahaia (la Taula dels Tres Reis).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — La muntanya més alta d'Euskal Herria és Hiru Erregeen Mahaia (la Taula dels Tres Reis).
 
 ## *Gehien / gutxien* — el que més / el que menys
 
@@ -184,7 +184,7 @@ Equivalents superlatius de quantitat o freqüència:
 
 Frases típiques:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (la Taula dels Tres Reis) és la muntanya més alta d'Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (la Taula dels Tres Reis) és la muntanya més alta d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — La Korrika és l'acció més gran a favor del basc.
 - *San Fermin festa famatuena da.* — San Fermín és la festa més famosa.
 
@@ -192,9 +192,9 @@ Frases típiques:
 
 | Forma | Exemple |
 |---|---|
-| Comparatiu (més X que…) | *X baino Y-**agoa*** |
-| Igualtat (tan X com…) | *Y bezain X* |
-| Igualtat de quantitat (tant com) | *Yk adina X* |
+| Comparatiu (més X que Y) | *Y baino X-**agoa*** |
+| Igualtat (tan X com Y) | *Y bezain X* |
+| Igualtat de quantitat (tant X com Y) | *Yk adina X* |
 | Superlatiu (el més X) | *X-**ena*** |
 | Superlatiu en grup | *Z-ko / Z-etan + X-**ena*** |
 

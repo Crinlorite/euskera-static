@@ -27,14 +27,14 @@ exercises:
     es: kivinni a szemetet
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: 'Hogyan mondod: "elmosogatni"?'
+  prompt: "Hogyan mondod: \"elmosogatni\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: 'Az "Ontziak garbitu" (szó szerint "megtisztítani az edényeket") = mosogatni. Úgy is mondják: "harrikoa egin".'
+  explanation: "Az \"Ontziak garbitu\" (szó szerint \"megtisztítani az edényeket\") = mosogatni. Úgy is mondják: \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: Az "Ohea jantzi" jelentése...
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: a házimunka
-  - eu: garbitu
-    es: takarítani
-  - eu: prestatu
-    es: elkészíteni
-  - eu: jaso
-    es: elpakolni
-  - eu: lisatu
-    es: vasalni
-  - eu: ohea jantzi
-    es: beágyazni
-  - eu: ontziak garbitu
-    es: elmosogatni
-  - eu: harrikoa egin
-    es: mosogatni (kifejezés)
-  - eu: arropa lisatu
-    es: kivasalni a ruhát
-  - eu: arropa zabaldu
-    es: kiteregetni a ruhát
-  - eu: zaborra atera
-    es: kivinni a szemetet
-  - eu: erosketak egin
-    es: bevásárolni
-  - eu: xurgagailua pasa
-    es: porszívózni
-  - eu: bazkaria prestatu
-    es: elkészíteni az ebédet
-  - eu: txakurra paseatu
-    es: megsétáltatni a kutyát
-  - eu: Nork egiten du?
-    es: Ki csinálja?
-  - eu: egunero
-    es: minden nap
-  - eu: astean behin
-    es: hetente egyszer
+    - { eu: "etxeko lanak", es: "a házimunka" }
+    - { eu: "garbitu", es: "takarítani" }
+    - { eu: "prestatu", es: "elkészíteni" }
+    - { eu: "jaso", es: "elpakolni" }
+    - { eu: "lisatu", es: "vasalni" }
+    - { eu: "ohea jantzi", es: "beágyazni" }
+    - { eu: "ontziak garbitu", es: "elmosogatni" }
+    - { eu: "harrikoa egin", es: "mosogatni (kifejezés)" }
+    - { eu: "arropa lisatu", es: "kivasalni a ruhát" }
+    - { eu: "arropa zabaldu", es: "kiteregetni a ruhát" }
+    - { eu: "zaborra atera", es: "kivinni a szemetet" }
+    - { eu: "erosketak egin", es: "bevásárolni" }
+    - { eu: "xurgagailua pasatu", es: "porszívózni" }
+    - { eu: "bazkaria prestatu", es: "elkészíteni az ebédet" }
+    - { eu: "txakurra paseatu", es: "megsétáltatni a kutyát" }
+    - { eu: "Nork egiten du?", es: "Ki csinálja?" }
+    - { eu: "egunero", es: "minden nap" }
+    - { eu: "astean behin", es: "hetente egyszer" }
 ---
 
 Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (házimunkáról) beszélj. Baszkul az igéket általában **partizipio** alakban adják meg (`-tu`, `-i`, `-n`), ez a "szótári" alak: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (ház
 |---|---|
 | Beágyazni | *ohea jantzi* |
 | Elmosogatni | *ontziak garbitu* / *harrikoa egin* |
-| Porszívózni | *xurgagailua pasa* |
+| Porszívózni | *xurgagailua pasatu* |
 | Kiteregetni a ruhát | *arropa zabaldu* |
 | Kivasalni a ruhát | *arropa lisatu* |
 | Kitakarítani a fürdőszobát | *komuna garbitu* |
@@ -125,7 +107,7 @@ Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (ház
 
 ## A szótári alaktól a szokásos jelen időig
 
-Ha egy cselekvés rendszeresen ismétlődik (minden nap, minden héten…), az ige a `-tzen` + **dut/duzu/du…** segédige (az *ukan* igéből már ismered) alakra változik:
+Ha egy cselekvés rendszeresen ismétlődik (minden nap, minden héten…), az ige a `-tzen` vagy `-ten` alakra vált (arra, amelyet a 7. egységben láttál) + a **dut/duzu/du…** segédige (az *ukan* igéből már ismered):
 
 | Személy | Példa | Magyar |
 |---|---|---|
@@ -134,7 +116,7 @@ Ha egy cselekvés rendszeresen ismétlődik (minden nap, minden héten…), az i
 | Berak | *Aitak bazkaria **prestatzen du**.* | Az apám készíti el az ebédet. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Mi vásárolunk be. |
 
-> Ebben a leckében nem kell uralnod a ragozást. Jegyezd meg a **`-tzen` + dut/du** mintát, hogy a napirendedről beszélhess.
+> Ebben a leckében nem kell uralnod a ragozást. Jegyezd meg a **`-t(z)en` + dut/du** mintát, hogy a napirendedről beszélhess.
 
 ## Gyakoriság
 

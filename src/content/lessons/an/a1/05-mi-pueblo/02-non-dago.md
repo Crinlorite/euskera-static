@@ -116,7 +116,7 @@ Pa decir **an ye** bella cosa, adhibe o sufixo **`-(e)an`** a o puesto:
 | Final d'o puesto | Patrón | Exemplo |
 |---|---|---|
 | -a (organica, como *Donostia*) | + n | Donostia → **Donostian** |
-| Vocal sin -a final (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Vocal sin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nombres comunes) / + n (nombres propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonant (*Madril*, *lur*) | + en (nombres propios) / + ean (nombres comuns) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Aviso pa parolas como *kale* (carrera): quan levan l'articlo *kalea* ("a carrera"), se quita a `-a` de l'articlo antes d'adhibir o sufixo: *kalea* → *kale-an* = **kalean** ("en a carrera").

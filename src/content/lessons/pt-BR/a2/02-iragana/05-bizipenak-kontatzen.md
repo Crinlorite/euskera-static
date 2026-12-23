@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehenengo* = primeiro; *gero* = depois; *azkenean* = finalmente. É a sequência padrão para conectar ações.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: Para falar da cena de fundo (como estava o dia, onde estavam) em uma história, que tempo passado eu uso?
+  prompt: "Para falar da cena de fundo (como estava o dia, onde estavam) em uma história, que tempo passado eu uso?"
   options:
-  - Iragan burutua (joan nintzen)
-  - Presente
-  - Passado recente (joan naiz)
-  - Iragan ez burutua (joaten nintzen / zen)
+    - "Iragan burutua (joan nintzen)"
+    - "Presente"
+    - "Passado recente (joan naiz)"
+    - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: A cena, a descrição e os hábitos vão no imperfeito. As ações pontuais que fazem a história avançar vão no burutua.
+  explanation: "A cena, a descrição e os hábitos vão no imperfeito. As ações pontuais que fazem a história avançar vão no burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Há um mês fui para Donosti = Duela hilabete Donostira joan ___ .
@@ -93,7 +93,7 @@ Esta lição é **integradora**: combina passado completo, imperfeito e o aspect
 O que você já tem:
 
 - *Iragan burutua* (lição 1 e 2): fato pontual.
-- *Iragan ez burutua* (lição 4): hábito ou descrição.
+- *Iragan ez-burutua* (lição 4): hábito ou descrição.
 - Verbos sintéticos no passado (lição 3): descrevem cenas em andamento.
 - Marcadores temporais do passado (atzo, joan den astean, duela...).
 
@@ -166,7 +166,7 @@ Estas estruturas aparecem em qualquer biografia ou relato pessoal:
 Observe a coreografia:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (ações pontuais).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (cena, plano de fundo, hábito).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (cena, plano de fundo, hábito).
 
 ## Como construir seu próprio relato
 
@@ -189,6 +189,6 @@ Uma receita prática para o nível A2:
 | Como era sua cidade? | *Nolakoa zen zure herria?* |
 | Por que você se mudou? | *Zergatik aldatu zinen etxez?* |
 
-> **Desafio A2:** escreva sua própria minibiografia em cinco frases misturando o burutua e o ez burutua. Comece com *jaio nintzen*, continue com a cena da sua infância (*bizi ginen, etxean...*), conecte três fatos chave e termine no presente.
+> **Desafio A2:** escreva sua própria minibiografia em cinco frases misturando o burutua e o ez-burutua. Comece com *jaio nintzen*, continue com a cena da sua infância (*bizi ginen, etxean...*), conecte três fatos chave e termine no presente.
 
 > **Nota cultural:** as biografias e *bizipen-kontaketak* são um gênero muito frequente no aprendizado de basco para adultos. Quase todos os manuais de nível A2 incluem entrevistas com idosos, escritores, esportistas. É a melhor forma de consolidar o passado e, de quebra, descobrir referências culturais como Bernardo Atxaga, Itziar Ituño ou Mikel Erentxun.

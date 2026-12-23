@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (fordulj balra) + hely az "-an" végződéssel: "semaforoan" (a lámpánál).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: A "Zeharkatu" jelentése…
+  prompt: "A \"Zeharkatu\" jelentése…"
   options:
-  - egyenesen menni
-  - átkelni
-  - fordulni
-  - felmenni
+    - "egyenesen menni"
+    - "átkelni"
+    - "fordulni"
+    - "felmenni"
   answer: 1
-  explanation: A "zehar" (át, keresztül) szóból. "Zeharkatu kalea / zebrabidea" = átkelni az utcán / a zebrán.
+  explanation: "A \"zehar\" (át, keresztül) szóból. \"Zeharkatu kalea / zebra-bidea\" = átkelni az utcán / a zebrán."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Menj egyenesen = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: bal
-  - eu: eskuina
-    es: jobb
-  - eu: aurrera
-    es: előre
-  - eu: atzera
-    es: hátra
-  - eu: jo ezkerrera
-    es: fordulj balra
-  - eu: jo eskuinera
-    es: fordulj jobbra
-  - eu: segi aurrera
-    es: menj egyenesen
-  - eu: jarraitu zuzen
-    es: haladj tovább egyenesen
-  - eu: zeharkatu
-    es: átkelni
-  - eu: zebrabidea
-    es: zebra (gyalogátkelő)
-  - eu: semaforoa
-    es: közlekedési lámpa
-  - eu: bidegurutzea
-    es: kereszteződés
-  - eu: errepidea
-    es: országút
-  - eu: kalea
-    es: utca
-  - eu: aldapa
-    es: lejtő, emelkedő
-  - eu: eskailerak
-    es: lépcső
-  - eu: igo
-    es: felmenni
-  - eu: jaitsi
-    es: lemenni
-  - eu: gertu
-    es: közel
-  - eu: urrun
-    es: messze
+    - { eu: "ezkerra", es: "bal" }
+    - { eu: "eskuina", es: "jobb" }
+    - { eu: "aurrera", es: "előre" }
+    - { eu: "atzera", es: "hátra" }
+    - { eu: "jo ezkerrera", es: "fordulj balra" }
+    - { eu: "jo eskuinera", es: "fordulj jobbra" }
+    - { eu: "segi aurrera", es: "menj egyenesen" }
+    - { eu: "jarraitu zuzen", es: "haladj tovább egyenesen" }
+    - { eu: "zeharkatu", es: "átkelni" }
+    - { eu: "zebra-bidea", es: "zebra (gyalogátkelő)" }
+    - { eu: "semaforoa", es: "közlekedési lámpa" }
+    - { eu: "bidegurutzea", es: "kereszteződés" }
+    - { eu: "errepidea", es: "országút" }
+    - { eu: "kalea", es: "utca" }
+    - { eu: "aldapa", es: "lejtő, emelkedő" }
+    - { eu: "eskailerak", es: "lépcső" }
+    - { eu: "igo", es: "felmenni" }
+    - { eu: "jaitsi", es: "lemenni" }
+    - { eu: "gertu", es: "közel" }
+    - { eu: "urrun", es: "messze" }
 ---
 
 Ha valaki megkérdezi, hogyan juthat el valahová — vagy ha eltévedsz, és te kérdezel —, szükséged van egy maréknyi felszólító igére és irányt jelölő határozószóra. Ebben a leckében összegyűjtöttük a lényeget.
@@ -153,8 +133,8 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 |---|---|
 | *semaforoa* | közlekedési lámpa |
 | *bidegurutzea* | kereszteződés |
-| *zebrabidea* | zebra (gyalogátkelő) |
-| *biribilgunea* / *errotonda* | körforgalom |
+| *zebra-bidea* | zebra (gyalogátkelő) |
+| *biribilgunea* | körforgalom |
 | *aldapa* | lejtő, emelkedő |
 | *eskailerak* | lépcső |
 | *zubia* | híd |
@@ -165,7 +145,7 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 
 - **Jo ezkerrera bidegurutzean.** — A kereszteződésnél fordulj balra.
 - **Segi aurrera semaforora arte.** — Menj egyenesen a lámpáig.
-- **Zeharkatu zebrabidea.** — Kelj át a zebrán.
+- **Zeharkatu zebra-bidea.** — Kelj át a zebrán.
 - **Igo eskailerak eta sartu eraikinean.** — Menj fel a lépcsőn, és menj be az épületbe.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Menj le a lejtőn, aztán fordulj jobbra.
 - **Egin atzera; gehiegi joan zara.** — Menj vissza; túlmentél.
@@ -180,4 +160,4 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Igen, nagyon közel. Öt perc gyalog.
 
-> **Trükk:** sok útbaigazítás állandó mintát követ: felszólító alak (*jo*, *segi*, *zeharkatu*) + toldalékos hely (*ezkerrera*, *semaforora*, *zebrabidea*). Ha megjegyzed a mintát, a darabokat kombinálva hosszú utasításokat is össze tudsz fűzni.
+> **Trükk:** sok útbaigazítás állandó mintát követ: felszólító alak (*jo*, *segi*, *zeharkatu*) + toldalékos hely (*ezkerrera*, *semaforora*, *zebra-bidea*). Ha megjegyzed a mintát, a darabokat kombinálva hosszú utasításokat is össze tudsz fűzni.

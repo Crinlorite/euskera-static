@@ -40,49 +40,29 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: أكثر من اللازم
-  - eu: gutxiegi
-    es: قليل جدًا / غير كافٍ
-  - eu: handiegia
-    es: كبير جدًا
-  - eu: txikiegia
-    es: صغير جدًا
-  - eu: garestiegia
-    es: غالٍ جدًا
-  - eu: beroegia
-    es: ساخن جدًا
-  - eu: goizegi
-    es: مبكر جدًا
-  - eu: beranduegi
-    es: متأخر جدًا
-  - eu: gero eta hobea
-    es: أفضل فأفضل
-  - eu: gero eta okerragoa
-    es: أسوأ فأسوأ
-  - eu: gero eta gehiago
-    es: أكثر فأكثر
-  - eu: gero eta gutxiago
-    es: أقل فأقل
-  - eu: pixka bat
-    es: قليلاً
-  - eu: askoz
-    es: كثيرًا (للتوكيد)
+    - { eu: "gehiegi", es: "أكثر من اللازم" }
+    - { eu: "gutxiegi", es: "أقل مما ينبغي / غير كافٍ" }
+    - { eu: "handiegia", es: "كبير جدًا" }
+    - { eu: "txikiegia", es: "صغير جدًا" }
+    - { eu: "garestiegia", es: "غالٍ جدًا" }
+    - { eu: "beroegia", es: "ساخن جدًا" }
+    - { eu: "goizegi", es: "مبكر جدًا" }
+    - { eu: "beranduegi", es: "متأخر جدًا" }
+    - { eu: "gero eta hobea", es: "أفضل فأفضل" }
+    - { eu: "gero eta okerragoa", es: "أسوأ فأسوأ" }
+    - { eu: "gero eta gehiago", es: "أكثر فأكثر" }
+    - { eu: "gero eta gutxiago", es: "أقل فأقل" }
+    - { eu: "pixka bat", es: "قليلاً" }
+    - { eu: "askoz", es: "كثيرًا (للتوكيد)" }
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-  - eu: gehiegi jan
-    es: الإفراط في الأكل
-  - eu: gutxiegi lo egin
-    es: قلّة النوم
-  - eu: gero eta hotzago
-    es: أبرد فأبرد
-  - eu: gero eta gutxiago
-    es: أقل فأقل
-  - eu: pixka bat berandu
-    es: متأخر قليلاً
-  - eu: askoz hobeto
-    es: أفضل بكثير
+    - { eu: "gehiegi jan", es: "الإفراط في الأكل" }
+    - { eu: "gutxiegi lo egin", es: "النوم أقل مما ينبغي" }
+    - { eu: "gero eta hotzago", es: "أبرد فأبرد" }
+    - { eu: "gero eta gutxiago", es: "أقل فأقل" }
+    - { eu: "pixka bat berandu", es: "متأخر قليلاً" }
+    - { eu: "askoz hobeto", es: "أفضل بكثير" }
 ---
 
 يكمل هذا الدرس المقارنات بجزأين إضافيين:
@@ -121,7 +101,7 @@ exercises:
 | أكثر من اللازم | *gehiegi* |
 | أقل من اللازم / غير كافٍ | *gutxiegi* |
 | ناس أكثر من اللازم | *jende **gehiegi*** |
-| ماء قليل جدًا | *ur **gutxiegi*** |
+| ماء أقل مما ينبغي | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — لقد أكلت أكثر من اللازم.
 >
@@ -176,13 +156,13 @@ exercises:
 | بعض الشيء | *zerbait / zertxobait* | *Zertxobait txikiagoa* (أصغر بعض الشيء) |
 | إلى حد كبير | *dezente* | *Dezente hobea* (أفضل بكثير) |
 | كثيرًا | *askoz* | *Askoz hobea* (أفضل بكثير) |
-| كثيرًا جدًا | *askoz hobea / askoz garestiagoa* | |
+| كثيرًا جدًا | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — هذا المنزل أكبر بكثير من منزلك.
 >
 > *Pixka bat goizago etorriko naiz.* — سآتي أبكر قليلاً.
 
-## *Hain... ezen* / *hainbeste...* (مستوى متقدم)
+## *Hain... ezen* (مستوى متقدم) / *hainbeste...*
 
 ما بعد المستوى A2 الصارم، من المفيد التعرف على:
 

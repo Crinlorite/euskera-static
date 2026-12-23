@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (to read) + "dut" (I + object) = "I have read". Without -tzen, it marks the recent past.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: How would you say "Mikel has had breakfast at home"?
+  prompt: "How would you say \"Mikel has had breakfast at home\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* is transitive (it takes an implicit object: breakfast). The subject takes the NORK case (-k): *Mikelek*; the auxiliary is *du*.'
+  explanation: "In Hegoalde *gosaldu* is transitive (it takes an implicit object: breakfast). The subject takes the NORK case (-k): *Mikelek*; the auxiliary is *du*. In Iparralde it takes *da* and no -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: We have bought bread = Ogia erosi ___.

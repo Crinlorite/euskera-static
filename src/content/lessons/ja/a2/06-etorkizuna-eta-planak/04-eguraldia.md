@@ -49,10 +49,9 @@ exercises:
   explanation: 天気予報では *egin* の未来形を使います：*euria/elurra **egingo du***。注目：バスク語では天気は雨を「する」と表現します。
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: 「とても寒いです」 = *hotz handia ___ du*.
-  answers:
-  - egiten
-  explanation: 気象現象を現在の習慣として言う場合は *egin* を使います：*hotz/bero handia **egiten du***（とても寒い／暑い）。
+  prompt: "「とても寒いです」 = *hotz handia ___ du*."
+  answers: ["egiten", "ari"]
+  explanation: "気象現象を現在の習慣として言う場合は *egin* を使います：*hotz/bero handia **egiten du***（とても寒い／暑い）。「今まさに」には *ari* も使えます：hotz handia **ari du**。"
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ exercises:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

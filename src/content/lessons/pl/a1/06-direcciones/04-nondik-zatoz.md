@@ -128,9 +128,9 @@ Dodaje się go do miejsca pochodzenia. Schemat dostosowuje się w zależności o
 |---|---|---|
 | -a (organiczne, *eskola*) | + tik | eskola → **eskolatik** |
 | Samogłoska bez końcowego -a (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Spółgłoska (*Madril*, *lan*) | + (e)tik lub + dik | Madril → **Madriletik** / **Madrildik**; lan → **lanetik** |
+| Spółgłoska (*Madril*, *lan*) | + etik; w nazwach miejsc też + tik (+ dik po -n lub -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> Uwaga: po spółgłosce istnieją dwa warianty (*Madriletik* / *Madrildik*) i oba są akceptowane. Forma z `-etik` jest bardziej standardowa i bezpieczniejsza w piśmie.
+> Uwaga: w nazwach miejsc zakończonych na spółgłoskę istnieją dwa warianty (*Madriletik* / *Madrildik*) i oba są poprawne; norma nie wybiera żadnego. Rzeczowniki pospolite dopuszczają tylko `-etik` (*lanetik*), więc ta forma nigdy nie zawiedzie.
 
 ## Przykłady
 
@@ -146,7 +146,7 @@ Dodaje się go do miejsca pochodzenia. Schemat dostosowuje się w zależności o
 Bardzo często łączy się oba w jednym zdaniu: **"skąd dokąd"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Samolot leci z Bilbao do Madrytu.
-- **Autobusa Iruñetik Tutera doa.** — Autobus jedzie z Pampeluny do Tudeli.
+- **Autobusa Iruñetik Tuterara doa.** — Autobus jedzie z Pampeluny do Tudeli.
 - **Idoia bankutik supermerkatura doa.** — Idoia idzie z banku do supermarketu.
 
 Ogólne pytanie to **Nondik nora?**: "skąd dokąd?".
@@ -185,4 +185,4 @@ Trzy odległości również mają swoją formę NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Ja też idę do supermarketu! Chodźmy razem.
 
-> **Typowe błędy do uniknięcia:** mylenie *Bilbon* (w Bilbao) z *Bilbora* (do Bilbao) lub *Bilbotik* (z Bilbao). A w przypadku NONDIK, nie zapominaj, że po samogłosce dodajemy `-tik`, a po spółgłosce wstawiamy `-e-` lub dopuszczalne jest `-dik`. Ćwicz, łącząc trzy przyrostki z tym samym słowem: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Kiedy będzie ci to wychodzić automatycznie, to znaczy, że już to umiesz.
+> **Typowe błędy do uniknięcia:** mylenie *Bilbon* (w Bilbao) z *Bilbora* (do Bilbao) lub *Bilbotik* (z Bilbao). A w przypadku NONDIK nie zapominaj, że po samogłosce dodajemy `-tik`, a po spółgłosce wstawiamy `-e-` (w nazwach miejsc na -n lub -l dopuszczalne jest też `-dik`: *Madrildik*). Ćwicz, łącząc trzy przyrostki z tym samym słowem: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Kiedy będzie ci to wychodzić automatycznie, to znaczy, że już to umiesz.

@@ -47,63 +47,36 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-  - eu: kafea
-    es: o café
-  - eu: kafe hutsa
-    es: café puro
-  - eu: kafesnea
-    es: café com leite
-  - eu: kafe ebakia
-    es: café cortado
-  - eu: kafe deskafeinatua
-    es: café descafeinado
-  - eu: infusioa
-    es: infusão
-  - eu: tea
-    es: chá
-  - eu: ura
-    es: água
-  - eu: esnea
-    es: leite
-  - eu: zumoa
-    es: suco
-  - eu: ardo gorria
-    es: vinho tinto
-  - eu: ardo zuria
-    es: vinho branco
-  - eu: garagardoa
-    es: cerveja
-  - eu: zuritoa
-    es: cerveja pequena (chope)
-  - eu: sagardoa
-    es: sidra
-  - eu: ogia
-    es: pão
-  - eu: gazta
-    es: queijo
-  - eu: urdaiazpikoa
-    es: presunto
-  - eu: tortilla
-    es: tortilha
+    - { eu: "kafea", es: "o café" }
+    - { eu: "kafe hutsa", es: "café puro" }
+    - { eu: "kafesnea", es: "café com leite" }
+    - { eu: "kafe ebakia", es: "café cortado" }
+    - { eu: "kafe deskafeinatua", es: "café descafeinado" }
+    - { eu: "infusioa", es: "infusão" }
+    - { eu: "tea", es: "chá" }
+    - { eu: "ura", es: "água" }
+    - { eu: "esnea", es: "leite" }
+    - { eu: "zukua", es: "suco" }
+    - { eu: "ardo beltza", es: "vinho tinto" }
+    - { eu: "ardo zuria", es: "vinho branco" }
+    - { eu: "garagardoa", es: "cerveja" }
+    - { eu: "zuritoa", es: "cerveja pequena (meio copo)" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "ogia", es: "pão" }
+    - { eu: "gazta", es: "queijo" }
+    - { eu: "urdaiazpikoa", es: "presunto" }
+    - { eu: "tortilla", es: "tortilha" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-  - eu: kafea
-    es: café
-  - eu: kafesnea
-    es: café com leite
-  - eu: ura
-    es: água
-  - eu: ardo gorria
-    es: vinho tinto
-  - eu: garagardoa
-    es: cerveja
-  - eu: sagardoa
-    es: sidra
-  - eu: zumoa
-    es: suco
-  - eu: tea
-    es: chá
+    - { eu: "kafea", es: "café" }
+    - { eu: "kafesnea", es: "café com leite" }
+    - { eu: "ura", es: "água" }
+    - { eu: "ardo beltza", es: "vinho tinto" }
+    - { eu: "garagardoa", es: "cerveja" }
+    - { eu: "sagardoa", es: "sidra" }
+    - { eu: "zukua", es: "suco" }
+    - { eu: "tea", es: "chá" }
 ---
 
 Uma boa parte da vida social em Euskal Herria passa pela **taberna** (o bar). Conhecer as bebidas e comidas básicas em basco abrirá portas para você imediatamente: um grupo de amigos, uma visita a uma cidade nova, um *poteo*. Começamos pelo vocabulário.
@@ -129,13 +102,13 @@ O café é provavelmente o que você mais vai pedir. Ele tem várias formas:
 | Euskera | Português |
 |---|---|
 | *ura* | a água |
-| *zumoa* | suco |
+| *zukua* | suco |
 | *esnea* | o leite |
 | *ardoa* | vinho |
-| *ardo gorria* | vinho tinto |
+| *ardo beltza* | vinho tinto |
 | *ardo zuria* | vinho branco |
 | *garagardoa* | cerveja |
-| *zuritoa* | chope (cerveja pequena, típica) |
+| *zuritoa* | zurito (meio copo: a cerveja pequena típica) |
 | *sagardoa* | sidra |
 | *txakolina* | txakoli (vinho branco basco) |
 | *patxarana* | patxaran |

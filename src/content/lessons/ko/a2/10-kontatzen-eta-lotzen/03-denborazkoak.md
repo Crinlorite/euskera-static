@@ -48,10 +48,9 @@ exercises:
   explanation: '현재형 + *-nean*: *egiten du* → *egiten du**enean*** (비가 올 때). 어제의 *-n* + 오늘의 *-ean*: 조각들이 딱 맞네요.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: 저녁 식사 후에, 우리는 산책하러 나간다 = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: '분사 + *ondoren* = ~한 후에…: *afaldu ondoren*. (*afaldu eta gero*도 가능합니다.)'
+  prompt: "저녁 식사 후에, 우리는 산책하러 나간다 = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "분사 + *ondoren* = ~한 후에…: *afaldu ondoren*. (*afaldu eta gero*도 가능합니다.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ exercises:
 
 ## 보너스: BITARTEAN (~하는 동안)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — 아이가 자는 동안, 할아버지 할머니는 커피를 마셔요.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — 아이가 자는 동안, 할아버지 할머니는 커피를 마셔요.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — 네가 준비하는 동안, 나는 차를 빼고 있을게.
 

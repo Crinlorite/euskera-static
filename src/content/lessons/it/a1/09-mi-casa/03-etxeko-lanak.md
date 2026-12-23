@@ -27,14 +27,14 @@ exercises:
     es: portare fuori la spazzatura
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Come si dice "lavare i piatti"?
+  prompt: "Come si dice \"lavare i piatti\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (letteralmente "pulire i piatti") = lavare i piatti. Si dice anche "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (letteralmente \"pulire i piatti\") = lavare i piatti. Si dice anche \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" significa...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: le faccende domestiche
-  - eu: garbitu
-    es: pulire
-  - eu: prestatu
-    es: preparare
-  - eu: jaso
-    es: raccogliere
-  - eu: lisatu
-    es: stirare
-  - eu: ohea jantzi
-    es: fare il letto
-  - eu: ontziak garbitu
-    es: lavare i piatti
-  - eu: harrikoa egin
-    es: lavare i piatti (espressione)
-  - eu: arropa lisatu
-    es: stirare i panni
-  - eu: arropa zabaldu
-    es: stendere il bucato
-  - eu: zaborra atera
-    es: portare fuori la spazzatura
-  - eu: erosketak egin
-    es: fare la spesa
-  - eu: xurgagailua pasa
-    es: passare l'aspirapolvere
-  - eu: bazkaria prestatu
-    es: preparare da mangiare
-  - eu: txakurra paseatu
-    es: portare a spasso il cane
-  - eu: Nork egiten du?
-    es: Chi lo fa?
-  - eu: egunero
-    es: tutti i giorni
-  - eu: astean behin
-    es: una volta a settimana
+    - { eu: "etxeko lanak", es: "le faccende domestiche" }
+    - { eu: "garbitu", es: "pulire" }
+    - { eu: "prestatu", es: "preparare" }
+    - { eu: "jaso", es: "raccogliere" }
+    - { eu: "lisatu", es: "stirare" }
+    - { eu: "ohea jantzi", es: "fare il letto" }
+    - { eu: "ontziak garbitu", es: "lavare i piatti" }
+    - { eu: "harrikoa egin", es: "lavare i piatti (espressione)" }
+    - { eu: "arropa lisatu", es: "stirare i panni" }
+    - { eu: "arropa zabaldu", es: "stendere il bucato" }
+    - { eu: "zaborra atera", es: "portare fuori la spazzatura" }
+    - { eu: "erosketak egin", es: "fare la spesa" }
+    - { eu: "xurgagailua pasatu", es: "passare l'aspirapolvere" }
+    - { eu: "bazkaria prestatu", es: "preparare da mangiare" }
+    - { eu: "txakurra paseatu", es: "portare a spasso il cane" }
+    - { eu: "Nork egiten du?", es: "Chi lo fa?" }
+    - { eu: "egunero", es: "tutti i giorni" }
+    - { eu: "astean behin", es: "una volta a settimana" }
 ---
 
 In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (faccende domestiche). In basco, i verbi si trovano solitamente in forma di **participio** (`-tu`, `-i`, `-n`), che è la forma "da dizionario": *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (fac
 |---|---|
 | Fare il letto | *ohea jantzi* |
 | Lavare i piatti | *ontziak garbitu* / *harrikoa egin* |
-| Passare l'aspirapolvere | *xurgagailua pasa* |
+| Passare l'aspirapolvere | *xurgagailua pasatu* |
 | Stendere il bucato | *arropa zabaldu* |
 | Stirare i panni | *arropa lisatu* |
 | Pulire il bagno | *komuna garbitu* |
@@ -125,7 +107,7 @@ In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (fac
 
 ## Dalla forma da dizionario al presente abituale
 
-Quando un'azione si ripete abitualmente (tutti i giorni, ogni settimana…), il verbo cambia alla forma con `-tzen` + l'ausiliare **dut/duzu/du…** (che già conosci da *ukan*):
+Quando un'azione si ripete abitualmente (tutti i giorni, ogni settimana…), il verbo cambia alla forma con `-tzen` o `-ten` (quella che hai visto nell'unità 7) + l'ausiliare **dut/duzu/du…** (che già conosci da *ukan*):
 
 | Persona | Esempio | Italiano |
 |---|---|---|
@@ -134,7 +116,7 @@ Quando un'azione si ripete abitualmente (tutti i giorni, ogni settimana…), il 
 | Berak | *Aitak bazkaria **prestatzen du**.* | Mio padre prepara da mangiare. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Noi facciamo la spesa. |
 
-> In questa lezione non è necessario padroneggiare la coniugazione. Tieni a mente lo schema **`-tzen` + dut/du** per parlare della routine.
+> In questa lezione non è necessario padroneggiare la coniugazione. Tieni a mente lo schema **`-t(z)en` + dut/du** per parlare della routine.
 
 ## Frequenza
 

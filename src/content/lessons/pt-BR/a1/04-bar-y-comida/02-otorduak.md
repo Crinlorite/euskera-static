@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (literalmente: "o das onze") é esse lanche do meio da manhã, um costume muito basco.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Comer (verbo) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = comer. Forma básica do infinitivo.'
+  prompt: "Comer (verbo) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = comer (em geral). Forma básica do infinitivo. Para a refeição do meio-dia, *bazkaldu* também serve."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Beber (verbo) = ___.

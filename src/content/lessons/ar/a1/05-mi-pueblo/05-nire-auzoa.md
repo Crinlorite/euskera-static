@@ -114,7 +114,7 @@ exercises:
 1. **كيف هو** المكان (الحجم، الطابع): *Nire auzoa txikia eta polita da.*
 2. **ماذا يوجد** وماذا لا يوجد: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **أين يقع** كل شيء مهم: *Liburutegia plazaren ondoan dago.*
-4. **أين تسكن أنت** ومع من: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **أين تسكن أنت** وبجانب مَن: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## مفردات الوصف
 
@@ -147,7 +147,7 @@ exercises:
 
 | السؤال | نوع الإجابة |
 |---|---|
-| ***Non bizi zara?*** | المكان + ظرف المكان: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | المكان + ظرف المكان: *X-(e)n bizi naiz* (أسماء الأماكن: *Bilbon*) أو *X-(e)an bizi naiz* (الأسماء العامة: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | صفات: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | وجود: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | نعم/لا: *Bai, badago / Ez, ez dago tabernarik.* |

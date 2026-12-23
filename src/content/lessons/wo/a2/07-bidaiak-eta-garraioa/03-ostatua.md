@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = résepsiyoŋ bi (jóge *hartu*, nangu). Yeneen yi: pisiin, waañ ak asansër.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: Def naa résërwe ngir ñaari guddi = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = def résërwe. *Bi gauetarako* = ngir ñaari guddi (kas bu ngir -rako).'
+  prompt: "Def naa résërwe ngir ñaari guddi = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = def résërwe. *Bi gautarako* = ngir ñaari guddi (kas bu ngir: ak *bi*, *gau* amul digg, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Ca ban waxtu war nañu bàyyi néeg bi? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ Xam nga ni ngay àgg; léegi **nelaw** la. Jóge otel ba kër ci àll (*landetxe
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Nanga def, bëgg naa def résërwe ngir diw-ayubés bu ñëw.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Néeg bu ñaar, ngir ñaari guddi, ngir Yàlla.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Néeg bu ñaar, ngir ñaari guddi, ngir Yàlla.
 >
-> ***Gosaria barne** dago?* — Ndékki bi bokk na?
+> ***Gosaria barne** da?* — Ndékki bi bokk na?
 >
 > ***Zenbat da gaua**?* — Ñaata la guddi gi?
 
@@ -116,7 +115,7 @@ Mbir bu njàng bii mooy **kas bu ngir -rako / -etarako** (destinatif): *gau bate
 
 ## Ci résepsiyoŋ bi
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

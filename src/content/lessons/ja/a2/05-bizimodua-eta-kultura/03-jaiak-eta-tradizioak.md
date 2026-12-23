@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '"San Juan sua" は…'
+  prompt: "\"San Joan sua\" は…"
   options:
-  - 労働の祭り
-  - 聖ヨハネの前夜祭の焚き火
-  - 聖ヨハネの前夜祭の夕食
-  - 聖ヨハネの市
+    - "労働の祭り"
+    - "聖ヨハネの前夜祭の焚き火"
+    - "聖ヨハネの前夜祭の夕食"
+    - "聖ヨハネの市"
   answer: 1
-  explanation: '*Sua* = 火、焚き火。*San Juan sua* は6月23日の伝統的な焚き火です。'
+  explanation: "*Sua* = 火、焚き火。*San Joan sua* は6月23日の伝統的な焚き火です。"
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" の意味は…'
@@ -45,53 +45,31 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-  - eu: jaia
-    es: 祭り
-  - eu: ospakizuna
-    es: お祝い
-  - eu: tradizioa
-    es: 伝統
-  - eu: ohitura
-    es: 習慣
-  - eu: sua
-    es: 火 / 焚き火
-  - eu: sukaldaritza
-    es: 美食、ガストロノミー
-  - eu: dantza
-    es: ダンス、踊り
-  - eu: kantua
-    es: 歌
-  - eu: bertsolaria
-    es: bertsolari（即興詩人）
-  - eu: San Juan sua
-    es: 聖ヨハネの前夜祭の焚き火
-  - eu: Olentzero
-    es: Olentzero（クリスマスの炭焼き職人）
-  - eu: Korrika
-    es: Korrika（バスク語のためのマラソン）
-  - eu: aratusteak / inauteriak
-    es: カーニバル
-  - eu: lehen
-    es: 以前は
-  - eu: orain
-    es: 今は
-  - eu: aldatu
-    es: 変わる、変える
+    - { eu: "jaia", es: "祭り" }
+    - { eu: "ospakizuna", es: "お祝い" }
+    - { eu: "tradizioa", es: "伝統" }
+    - { eu: "ohitura", es: "習慣" }
+    - { eu: "sua", es: "火 / 焚き火" }
+    - { eu: "sukaldaritza", es: "美食、ガストロノミー" }
+    - { eu: "dantza", es: "ダンス、踊り" }
+    - { eu: "kantua", es: "歌" }
+    - { eu: "bertsolaria", es: "bertsolari（即興詩人）" }
+    - { eu: "San Joan sua", es: "聖ヨハネの前夜祭の焚き火" }
+    - { eu: "Olentzero", es: "Olentzero（クリスマスの炭焼き職人）" }
+    - { eu: "Korrika", es: "Korrika（バスク語のためのマラソン）" }
+    - { eu: "aratusteak / inauteriak", es: "カーニバル" }
+    - { eu: "lehen", es: "以前は" }
+    - { eu: "orain", es: "今は" }
+    - { eu: "aldatu", es: "変わる、変える" }
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-  - eu: San Juan
-    es: 6月23日：焚き火
-  - eu: Olentzero
-    es: 12月24日：炭焼き職人
-  - eu: Korrika
-    es: バスク語のためのマラソン
-  - eu: Aste Nagusia
-    es: ビルバオのセマナ・グランデ（大週間）
-  - eu: Aratusteak
-    es: カーニバル
-  - eu: Santa Ageda
-    es: 家々を回る聖歌
+    - { eu: "San Joan", es: "6月23日：焚き火" }
+    - { eu: "Olentzero", es: "12月24日：炭焼き職人" }
+    - { eu: "Korrika", es: "バスク語のためのマラソン" }
+    - { eu: "Aste Nagusia", es: "ビルバオのセマナ・グランデ（大週間）" }
+    - { eu: "Aratusteak", es: "カーニバル" }
+    - { eu: "Santa Agata", es: "家々を回る聖歌" }
 ---
 
 このレッスンでは、**祭りや習慣**について話したり、**時代や場所を比較**したりする（「以前は...今は」、「XでもYでも」）ためのツールを学びます。A2レベルの文化的な会話に欠かせない語彙です。
@@ -100,11 +78,11 @@ exercises:
 
 | 日付 | 祭り | 簡単な説明 |
 |---|---|---|
-| 6月23日 | *San Juan sua* | 聖ヨハネの前夜祭の焚き火 |
+| 6月23日 | *San Joan sua* | 聖ヨハネの前夜祭の焚き火 |
 | 12月31日 | *Urtezahar* | 大晦日 |
 | 12月24日 | *Olentzero* | プレゼントを運んでくる炭焼き職人のキャラクター |
 | 2月 / 3月 | *Inauteriak / Aratusteak* | カーニバル |
-| 2月5日 | *Santa Ageda* | 家々を回って歌う伝統的な歌 |
+| 2月5日 | *Santa Agata* (popular: *Santa Ageda*) | 家々を回って歌う伝統的な歌 |
 | 2年ごと | *Korrika* | バスク語を支援するための市民マラソン |
 | 8月 | *Aste Nagusia* | ビルバオのセマナ・グランデ（大週間） |
 | 地域ごと（各村） | *Herriko jaiak* | 村祭り |
@@ -135,9 +113,9 @@ exercises:
 | Dantzari（ダンサー） | *dantzaria* |
 | Pelotari（ペロタ選手） | *pilotaria* |
 | Aizkolari（丸太切り職人） | *aizkolaria* |
-| Harrijasotzaile（石持ち上げ力士） | *harrijasotzaileak* |
+| Harri-jasotzaile（石持ち上げ力士） | *harri-jasotzailea* |
 
-> **文化メモ：** *kirol-jaiak*（田舎のスポーツ）は祭りの典型的なものです。石持ち上げ、斧での丸太割り、トライネラ（ボートレース）、*soka-tira*（綱引き）などがあります。これらはバスクのアイデンティティの象徴であり、どんな村の祭りのプログラムにも登場します。
+> **文化メモ：** *herri-kirolak*（田舎のスポーツ）は祭りの典型的なものです。石持ち上げ、斧での丸太割り、トライネラ（ボートレース）、*sokatira*（綱引き）などがあります。これらはバスクのアイデンティティの象徴であり、どんな村の祭りのプログラムにも登場します。
 
 ## 昔と今を比較する：*lehen / orain*
 
@@ -165,7 +143,7 @@ exercises:
 | XでもYでもない | *Ez X-(e)an, ez Y-(e)an* |
 | XだけでなくYも | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — 聖ヨハネの前夜祭の焚き火はドノスティアでもビルバオでも祝われます。
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — 聖ヨハネの前夜祭の焚き火はドノスティアでもビルバオでも祝われます。
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — *Korrika*は南バスク地方でも北バスク地方でも行われます。
 
@@ -175,17 +153,17 @@ exercises:
 
 > **祭り + いつ + どこで + 何をするか + なぜ特別か**
 
-> *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
+> *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
 ## 比較のミニテキスト
 
-> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
+> *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
 ## 対話：習慣を比較する
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
-> *— Ba, klasikoak: **San Juan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtero, oso garrantzitsua hori.*
+> *— Ba, klasikoak: **San Joan**, **herriko jaiak** abuztuan, **Olentzero** Eguberrian. **Korrika** ere bai bi urtean behin, oso garrantzitsua hori.*
 >
 > *— Eta Olentzero, oraindik etxez etxe ibiltzen da?*
 >

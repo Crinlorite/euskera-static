@@ -33,16 +33,14 @@ exercises:
   explanation: '*Kobratu* — kasować/pobierać opłatę; *al* — partykuła pytająca; *didazu* — „(ty) mnie/mi”. Forma grzecznościowa.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Czy mogę zapłacić kartą?" = Txartelaz ___ dezaket?'
-  answers:
-  - ordain
-  explanation: '*Ordaindu* — płacić. *Ordain dezaket?* — „czy mogę zapłacić?”.'
+  prompt: "\"Czy mogę zapłacić kartą?\" = Txartelaz ___ dezaket?"
+  answers: ["ordain", "ordaindu"]
+  explanation: "*Ordaindu* — płacić. *Ordain dezaket?* — „czy mogę zapłacić?”. Pasuje też *ordaindu dezaket*."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Nie mam reszty" = Ez ___ kanbiorik.'
-  answers:
-  - daukat
-  explanation: '*Daukat* — „mam” (od *eduki*). Z przeczeniem + dopełnienie w formie nieokreślonej → *kanbio**rik***.'
+  prompt: "\"Nie mam reszty\" = Ez ___ kanbiorik."
+  answers: ["daukat", "dut"]
+  explanation: "*Daukat* — „mam” (od *eduki*); pasuje też *dut*. Z przeczeniem + dopełnienie w formie nieokreślonej → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

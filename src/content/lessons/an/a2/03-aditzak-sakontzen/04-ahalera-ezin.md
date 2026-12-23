@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* ye a forma de *zaitez* en ahalera = "puez (intransitivo)". *Etor zaitezke* = puez venir?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: '"Ezin dut joan" ye…'
+  prompt: "\"Ezin naiz joan\" ye…"
   options:
-  - No voi
-  - No puedo ir
-  - No iré
-  - No he iu
+    - "No voi"
+    - "No puedo ir"
+    - "No iré"
+    - "No he iu"
   answer: 1
-  explanation: '*Ezin* + verbo + auxiliar = no poder. *Ezin dut joan* = no puedo ir.'
+  explanation: "*Ezin* + auxiliar + verbo = no poder. L'auxiliar ye o d'o verbo: *joan* va con *naiz* → *Ezin naiz joan* = no puedo ir."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: Puedo fer ixo = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = "yo lo puedo (NOR-NORK ahalera)".'
+  prompt: "Puedo fer ixo = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = \"yo lo puedo (NOR-NORK ahalera)\". Tamién vale *ahal dut*: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: puedo (lo) [NOR-NORK]
-  - eu: dezakezu
-    es: puez (lo)
-  - eu: dezake
-    es: puede (lo)
-  - eu: dezakegu
-    es: podemos (lo)
-  - eu: dezakete
-    es: pueden (lo)
-  - eu: naiteke
-    es: puedo (NOR; ir, vinir, estar)
-  - eu: zaitezke
-    es: puez (NOR)
-  - eu: daiteke
-    es: puede (NOR)
-  - eu: gaitezke
-    es: podemos (NOR)
-  - eu: daitezke
-    es: pueden (NOR)
-  - eu: ezin dut
-    es: no puedo (NOR-NORK)
-  - eu: ezin naiz
-    es: no puedo (NOR)
-  - eu: ahal duzu?
-    es: puez? (variant coloquial)
+    - { eu: "dezaket", es: "puedo (lo) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "puez (lo)" }
+    - { eu: "dezake", es: "puede (lo)" }
+    - { eu: "dezakegu", es: "podemos (lo)" }
+    - { eu: "dezakete", es: "pueden (lo)" }
+    - { eu: "naiteke", es: "puedo (NOR; ir, vinir, estar)" }
+    - { eu: "zaitezke", es: "puez (NOR)" }
+    - { eu: "daiteke", es: "puede (NOR)" }
+    - { eu: "gaitezke", es: "podemos (NOR)" }
+    - { eu: "daitezke", es: "pueden (NOR)" }
+    - { eu: "ezin dut", es: "no puedo (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "no puedo vinir (NOR)" }
+    - { eu: "ahal duzu?", es: "puez? (variant coloquial)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: Puez venir?
-  - eu: Egin dezakezu
-    es: Puetz fer-lo
-  - eu: Ezin dut etorri
-    es: No puedo vinir
-  - eu: Ezin nintzen joan
-    es: No podeba ir
-  - eu: Ahal duzu lagundu?
-    es: Puez aduyar?
-  - eu: Ezin daiteke jakin
-    es: No se puede saber
+    - { eu: "Etor zaitezke", es: "Puez venir?" }
+    - { eu: "Egin dezakezu", es: "Puetz fer-lo" }
+    - { eu: "Ezin naiz etorri", es: "No puedo vinir" }
+    - { eu: "Ezin nintzen joan", es: "No podeba ir" }
+    - { eu: "Lagundu ahal duzu?", es: "Puez aduyar?" }
+    - { eu: "Ezin daiteke jakin", es: "No se puede saber" }
 ---
 
 Pa decir "puedo / puede / podemos" en basco tiens dos opcions, una **formal** (ahalera con auxiliar especial) y una **coloquial** (*ahal* con auxiliar normal). En A2 te conviene reconoixer as dos.
@@ -97,14 +77,14 @@ A mas sencilla y a que mas sentirás:
 |---|---|
 | Puez venir? | *Etorri **ahal zara**?* |
 | Puedo entrar? | *Sartu **ahal naiz**?* |
-| Me puez aduyar? | *Lagundu **ahal didazu**?* |
+| Puez veyer-lo? | *Ikusi **ahal duzu**?* |
 | Podemos charrar con tu? | *Hitz egin **ahal dugu** zurekin?* |
 
-> En rechistro escrito u mas formal amaneix **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. En a fabla viva *ahal* + auxiliar funciona.
+> *Ahal* no cambea de forma: ta o perfecto y o futuro se li adhibe **izan / izango**: *jakin ahal izan dut* (he puesto saber), *etorri ahal izango da* (podrá vinir). Lo veyerás mas abaixo.
 
 ## Opción 2: l'ahalera "verdadera" — *dezaket / naiteke*
 
-Ye a forma sintetica d'o modo potencial. Tiene dos series, seguntes o verbo sía transitivo u intransitivo.
+Ye o modo potencial propiament dito, con un auxiliar especial. Tiene dos series, seguntes o verbo sía transitivo u intransitivo.
 
 ### Verbos transitivos (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ Ye a forma sintetica d'o modo potencial. Tiene dos series, seguntes o verbo sía
 >
 > *Hori egia izan daiteke.* — Ixo puede ser cierto.
 
-## A formula sintetica
+## A formula con auxiliar de potencial
 
 | Tipo | Estructura | Exemplo |
 |---|---|---|
 | Transitivo | partizipio (sin terminación final tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puez leyer o libro) |
-| Intransitivo | partizipio + *naiteke* etc. | *Etor **zaitezke**?* (puez venir?) |
+| Intransitivo | partizipio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (puez venir?) |
 
-> **Detalle ortografico:** en l'ahalera, o participio amaneix "retallau" en bels verbos: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. A terminación -i final caye. Ye una marca formal tipica.
+> **A radiz d'o verbo:** en l'ahalera, o participio amaneix "retallau" (ye a radiz u *aditzoina*): caye a terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y tamién *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); os remataus en *-n* no cambean (*jan → jan*, *egin → egin*). Ye una marca formal tipica.
 
 ## *Ezin* — no poder
 
 A negación de l'ahalera tiene a suya propia parola: **ezin**.
 
-> **ezin + partizipioa + auxiliar**
+> **ezin + auxiliar + verbo**
 
 | Aragonés | Basco |
 |---|---|
-| No puedo vinir | *Ezin **dut etorri*** (NOR-NORK) u *Ezin **naiz etorri*** (NOR) |
+| No puedo vinir | *Ezin **naiz etorri*** |
 | No puedo ir | *Ezin naiz joan* |
 | No puez fer ixo | *Ezin duzu hori egin* |
 | No podeba dormir | *Ezin nuen lo egin* |
 | No se puede saber | *Ezin da jakin* |
 | No podemos asperar | *Ezin dugu itxaron* |
 
-> *Ezin* sigue a o subchecto y va seguiu d'o participio + auxiliar. Ye muito productivo.
+> *Ezin* va debant de l'auxiliar (como *ez*), y o verbo queda dezaga: *ezin naiz joan*. L'auxiliar ye o d'o verbo prencipal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Ye muito productivo.
 
 ## En pasau: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ A negación de l'ahalera tiene a suya propia parola: **ezin**.
 ## Modal vs auxiliar: tres formas de "puez fer-lo"
 
 1. **Coloquial:** *Egin ahal duzu.* — A mas natural en a fabla.
-2. **Sintética:** *Egin dezakezu.* — Mas formal u escrita.
+2. **Con auxiliar de potencial:** *Egin dezakezu.* — Mas formal u escrita.
 3. **Negativa con ezin:** *Ezin duzu egin.* — Pa "no puez fer-lo".
 
 As tres conviven. En A2 produz as dos primeras y reconoix todas.
@@ -192,7 +172,7 @@ As tres conviven. En A2 produz as dos primeras y reconoix todas.
 
 ## Exemplos cutianos
 
-- *Lagundu ahal didazu, mesedez?* — Me puez aduyar?
+- *Lagunduko didazu, mesedez?* — M'aduyas, per favor? (ta pedir un favor se fa servir o futuro, no *ahal*)
 - *Bihar ezin naiz etorri.* — Maitín no puedo venir.
 - *Hau uler dezaket.* — Ixo lo puedo entender.
 - *Ezin duzu hori egin.* — No puez fer ixo.
@@ -207,4 +187,4 @@ As tres conviven. En A2 produz as dos primeras y reconoix todas.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagochica:** en A2 lo mas útil ye manullar bien *ezin dut/naiz* pa "no puedo" y *ahal duzu?* pa preguntar. As formas sinteticas (*dezaket, naiteke*) las irás integrando con a lectura. A unidat B1 las afonda.
+> **Nota pedagochica:** en A2 lo mas útil ye manullar bien *ezin dut* / *ezin naiz etorri* pa "no puedo" y *ahal duzu?* pa preguntar. As formas d'ahalera (*dezaket, naiteke*) las irás integrando con a lectura. A unidat B1 las afonda.

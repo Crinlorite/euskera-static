@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Naka nga laaj taabal ngir ñaari nit?
+  prompt: "Naka nga laaj taabal ngir ñaari nit?"
   options:
-  - Bi mahaiak, mesedez
-  - Mahai bat bi lagunentzat, mesedez
-  - Mahai bi lagunak, mesedez
-  - Bi lagun mahaian
+    - "Bi mahaiak, mesedez"
+    - "Mahai bat bi lagunentzat, mesedez"
+    - "Mahai bi lagunak, mesedez"
+    - "Bi lagun mahaian"
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "taabal benn ngir ñaari nit". *-entzat* mooy ki ñuy jagleel, ci plireer.'
+  explanation: "\"Mahai bat bi lagunentzat\" = \"taabal benn ngir ñaari nit\". *-entzat* mooy \"ngir\"; bu lim jiitu, tur bi amul artikul (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" maanaam mooy…'

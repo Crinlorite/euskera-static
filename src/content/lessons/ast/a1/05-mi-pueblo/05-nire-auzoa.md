@@ -114,7 +114,7 @@ Una descripción típica de barriu o pueblu sigue esti orde:
 1. **Cómo ye** el llugar (tamañu, calter): *Nire auzoa txikia eta polita da.*
 2. **Qué hai** y qué nun hai: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Ónde ta** cada cosa importante: *Liburutegia plazaren ondoan dago.*
-4. **Ónde vives tu** y con quién: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Ónde vives tu** y al llau de quién: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabulariu de descripción
 
@@ -147,7 +147,7 @@ Traducción llibre:
 
 | Entruga | Tipu de respuesta |
 |---|---|
-| ***Non bizi zara?*** | Llugar + llocativu: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Llugar + llocativu: *X-(e)n bizi naiz* (nomes de llugar: *Bilbon*) o *X-(e)an bizi naiz* (nomes comunes: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Axetivos: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Esistencia: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Sí/non: *Bai, badago / Ez, ez dago tabernarik.* |

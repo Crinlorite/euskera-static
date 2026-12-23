@@ -122,14 +122,14 @@ Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mu
 | O paquet | *paketea* |
 | O siello | *zigilua* |
 | Ninviar / recibir | *bidali / jaso* |
-| Certificau | *ziurtagiriarekin* |
+| Certificau | *ziurtatua* |
 | A bústia | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Quiero ninviar este paquet ta Pamplona. Cuánto vale?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — Normal u certificau?
+> *— **Arrunta ala ziurtatua**?* — Normal u certificau?
 >
-> *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
+> *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Perfecto. Signe aquí, por favor.
 

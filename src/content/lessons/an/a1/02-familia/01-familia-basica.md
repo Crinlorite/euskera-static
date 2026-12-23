@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: pai
-  - eu: ama
-    es: mai
-  - eu: anaia
-    es: chirmán (d'un hombre u d'una muller)
-  - eu: arreba
-    es: chirmana (dita por un hombre)
-  - eu: ahizpa
-    es: chirmana (dita por una muller)
-  - eu: seme
-    es: fillo
-  - eu: alaba
-    es: filla
+    - { eu: "aita", es: "pai" }
+    - { eu: "ama", es: "mai" }
+    - { eu: "anaia", es: "chirmán (d'un hombre u d'una muller)" }
+    - { eu: "arreba", es: "chirmana (d'un hombre)" }
+    - { eu: "ahizpa", es: "chirmana (d'una muller)" }
+    - { eu: "seme", es: "fillo" }
+    - { eu: "alaba", es: "filla" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen tien una chirmana. ¿Cómo se diz "chirmana" dende o punto de vista de Maialen?
@@ -60,7 +53,7 @@ exercises:
     es: chirmáns y chirmanas
 ---
 
-L'euskera tien una particularidat muito interesant en o vocabulario familiar: **a parola pa "chirmana" depende de qui charre**.
+L'euskera tien una particularidat muito interesant en o vocabulario familiar: **a parola pa "chirmana" depende de si ye chirmana d'un hombre u d'una muller**.
 
 ## Vocabulario base
 
@@ -75,9 +68,9 @@ L'euskera tien una particularidat muito interesant en o vocabulario familiar: **
 
 ## O detalle de "chirmán/a"
 
-- **anaia** — chirmán (dito tanto por hombres como por mullers)
-- **arreba** — chirmana, **dita por un hombre**
-- **ahizpa** — chirmana, **dita por una muller**
+- **anaia** — chirmán (d'un hombre u d'una muller)
+- **arreba** — chirmana **d'un hombre**
+- **ahizpa** — chirmana **d'una muller**
 
 Por tanto:
 
@@ -86,6 +79,8 @@ Por tanto:
 > **Maialen** diz: *"Nire ahizpa Naia da."* (A mía chirmana ye Naia.)
 >
 > Tanto Egoitz como Maialen dicen: *"Nire anaia Hodei da."* (O mío chirmán ye Hodei.)
+>
+> O que cuenta ye de qui ye chirmana, no qui charre: d'a chirmana d'Egoitz toz dicen *arreba*; d'a de Maialen, *ahizpa*.
 
 Isto reflexa una distinción muito antiga de l'euskera. No tien equivalent dreito en aragonés y s'aprende con l'uso. Si t'enganyas a o prencipio, no pasa cosa — toz t'entenderán.
 

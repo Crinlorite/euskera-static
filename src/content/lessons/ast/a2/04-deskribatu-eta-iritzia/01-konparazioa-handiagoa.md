@@ -32,10 +32,9 @@ exercises:
   explanation: 'Axetivu + -agoa: *txikia → txikiagoa* (más pequeñu/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Esta casa ye más grande qu'aquella = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'La partícula *baino* colócase **ente** los dos términos comparaos. El so orde: *X baino Y-agoa*.'
+  prompt: "Esta casa ye más grande qu'aquella = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "La partícula *baino* va xusto **detrás** del segundu términu de la comparanza (el que n'asturianu sigue a \"que\"): *hura baino handiagoa* = más grande qu'aquella."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Comparar ye ún de los actos más cotidianos del llinguaxe: *esti ye más grande
 
 > **X baino Y-AGO(A)**
 
-- **baino** colócase ente los dos términos comparaos — equival a "que".
+- **baino** equival a "que" y va xusto detrás del segundu términu de la comparanza (X): *Olatz **baino** altuagoa* = más altu qu'Olatz.
 - **-ago** añádese al axetivu o alverbiu (como'l "-er" inglés).
 - Si va con sustantivu determináu, l'axetivu lleva la so **-a** habitual: *altuago**a***.
 
@@ -98,7 +97,7 @@ Comparar ye ún de los actos más cotidianos del llinguaxe: *esti ye más grande
 | Más pequeñu | *txiki**agoa*** |
 | Más caru | *garesti**agoa*** |
 | Más guapu | *polit**agoa*** |
-| Más rápidu | *azkar**agoa*** |
+| Más rápidu | *azkarr**agoa*** |
 
 ## Frases tipu
 
@@ -110,7 +109,7 @@ Comparar ye ún de los actos más cotidianos del llinguaxe: *esti ye más grande
 | El café ta más caru que'l té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi cuerre más rápido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orde:** n'eusquera el "que" (*baino*) va ente les dos coses comparaes, non dempués del axetivu. **X baino Y-agoa** lliteralmente "X que Y-más".
+> **Orde:** n'eusquera el "que" (*baino*) va detrás d'aquello colo que se compara y delantre del axetivu, non dempués del axetivu. **X baino Y-agoa** lliteralmente "X que Y-más".
 
 ## Axetivos irregulares
 
@@ -137,7 +136,7 @@ Cuando compares **aiciones** o **cantidaes**, *gehiago / gutxiago* funciona como
 | Estudia menos qu'antes | *Lehen **baino gutxiago** ikasten du* |
 | Como más fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* y *gutxiago* van **delantre** del verbu (*gehiago ikasten du*) y **detrás** del sustantivu (*fruta gehiago*), y *baino* sigue nel so sitiu ente los dos términos.
+> *Gehiago* y *gutxiago* van **detrás** del sustantivu (*fruta gehiago*) y, si nun hai sustantivu, delantre del verbu (*gehiago ikasten du*); *baino* sigue nel so sitiu, detrás del segundu términu (*barazkiak baino*).
 
 ## Comparativu con alverbios
 
@@ -156,9 +155,9 @@ Cuando compares **aiciones** o **cantidaes**, *gehiago / gutxiago* funciona como
 
 ## Negación: "menos que"
 
-Pa "menos que", la fórmula natural ye **gutxiago + baino**:
+Pa "menos que", la fórmula natural ye **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander trabaya menos que yo.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander trabaya menos que yo.
 
 O bien col comparativu invertíu:
 

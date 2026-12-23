@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: a pè
-  - eu: kotxez / autoz
-    es: en cotxe
-  - eu: autobusez
-    es: en autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: hegazkinez
-    es: en avion
-  - eu: itsasontziz
-    es: en vaishèth
+    - { eu: "oinez", es: "a pè" }
+    - { eu: "autoz", es: "en cotxe" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "hegazkinez", es: "en avion" }
+    - { eu: "itsasontziz", es: "en vaishèth" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Cossi se ditz "Voi en autobús"?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: a pè
-  - eu: autoz / kotxez
-    es: en veitura
-  - eu: autobusez
-    es: en autobús
-  - eu: trenez
-    es: en tren
-  - eu: bizikletaz
-    es: en bicicleta
-  - eu: motorrez
-    es: en mòto
-  - eu: hegazkinez
-    es: en avion
-  - eu: itsasontziz
-    es: en vaishèth
-  - eu: taxiz
-    es: en taxi
-  - eu: metroz
-    es: en metro
-  - eu: Nola zoaz?
-    es: Cossi vas?
-  - eu: Zerez zoaz?
-    es: Damb qué miei vas?
-  - eu: garraiobide
-    es: miei de transpòrt
-  - eu: ibilbide
-    es: trajecte / itinerari
+    - { eu: "oinez", es: "a pè" }
+    - { eu: "autoz", es: "en veitura" }
+    - { eu: "autobusez", es: "en autobús" }
+    - { eu: "trenez", es: "en tren" }
+    - { eu: "bizikletaz", es: "en bicicleta" }
+    - { eu: "motorrez", es: "en mòto" }
+    - { eu: "hegazkinez", es: "en avion" }
+    - { eu: "itsasontziz", es: "en vaishèth" }
+    - { eu: "taxiz", es: "en taxi" }
+    - { eu: "metroz", es: "en metro" }
+    - { eu: "Nola zoaz?", es: "Cossi vas?" }
+    - { eu: "Zerez zoaz?", es: "Damb qué miei vas?" }
+    - { eu: "garraiobide", es: "miei de transpòrt" }
+    - { eu: "ibilbide", es: "trajecte / itinerari" }
 ---
 
 Per acabar era unitat mos cau ua pèça: **cossi te mòs**. En aranés utilizam "en + transpòrt" ("en veitura", "en autobús"). En basc s'utilize eth sufix **`-z`** (cas *instrumentau*), que s'apond ath miei de transpòrt e, susprenentaments, tanben ara paraula per "pè".
@@ -120,7 +99,7 @@ Es dues formes (*Nola* e *Zerez*) son valides e frecuentes. *Nola* ei mès gener
 | Miei | Fòrma damb -z | Aranés |
 |---|---|---|
 | oin (pè) | **oinez** | a pè |
-| kotxe / auto | **kotxez** / **autoz** | en veitura |
+| auto | **autoz** | en veitura |
 | autobus | **autobusez** | en autobús |
 | tren | **trenez** | en tren |
 | metro | **metroz** | en metro |
@@ -132,7 +111,7 @@ Es dues formes (*Nola* e *Zerez*) son valides e frecuentes. *Nola* ei mès gener
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (chivau) | **zaldiz** | a chivau |
 
-> Eth sufix ei **`-z`** darrèr vocau e **`-ez`** darrèr consonanta (*autobus → autobusez*). Ena practica, quasi toti es nòms de transpòrt acaben en vocau, donques era formula basica ei: **miei + z**.
+> Eth sufix ei **`-z`** darrèr vocau e **`-ez`** darrèr consonanta (*autobus → autobusez*). Ena practica, quasi toti es nòms de transpòrt acaben en vocau, donques era formula basica ei: **miei + z**. Ena carrèra tanben ausiràs *kotxez*; Euskaltzaindia recomane *auto* (*autoz*).
 
 ## Exemples complets
 

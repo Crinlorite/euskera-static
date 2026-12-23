@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: ¿Cómo dices "Treballa en l'hospital"?
+  prompt: "¿Cómo dices \"Treballa en l'hospital\"?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: '"Ospitalean" = en l''hospital (locativo -ean), "lan egiten du" = treballa (3ª persona).'
+  explanation: "\"Ospitalean\" = en l'hospital (ospitale + locativo -an), \"lan egiten du\" = treballa (3ª persona)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Vive en Irunya = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '"Bizi da" = vive (literal: "ye vivindo"). Ta la 1ª persona sería "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — ¿en quina profesión encaixa millor?'
+  prompt: "\"Berak euskaltegian lan egiten du\" — ¿en quina profesión encaixa millor?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Si treballa en un euskaltegi, lo más probable ye que siga profesor/a (irakaslea).
+  explanation: "Si treballa en un euskaltegi, lo más probable ye que siga profesor/a (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Tien 40 anyos = Berrogei urte ___.
@@ -110,7 +110,7 @@ O sufixo **`-(e)an`** ("en") ya lo conoixes d'a unidat de barrio y de residencia
 
 | Puesto | Frase |
 |---|---|
-| ospitala (hospital) | *ospitale**an** lan egiten du* |
+| ospitalea (hospital) | *ospitale**an** lan egiten du* |
 | eskola (escuela) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |

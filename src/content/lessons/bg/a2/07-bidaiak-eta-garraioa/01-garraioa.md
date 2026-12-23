@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: с влак
-  - eu: autobusez
-    es: с автобус
-  - eu: hegazkinez
-    es: със самолет
-  - eu: kotxez
-    es: с кола
-  - eu: oinez
-    es: пеша
-  - eu: bizikletaz
-    es: с колело
+    - { eu: "trenez", es: "с влак" }
+    - { eu: "autobusez", es: "с автобус" }
+    - { eu: "hegazkinez", es: "със самолет" }
+    - { eu: "autoz", es: "с кола" }
+    - { eu: "oinez", es: "пеша" }
+    - { eu: "bizikletaz", es: "с колело" }
 ---
 
 Започва разделът за пътуване. Първа спирка: **превозните средства** и глаголите за тях. С инструментала *-z*, който вече познаваш от A1, "с влак" или "с колело" е само една наставка.
@@ -100,7 +94,7 @@ exercises:
 | Автобусът | *autobusa* | *autobusez* |
 | Самолетът | *hegazkina* | *hegazkinez* |
 | Корабът | *itsasontzia* | *itsasontziz* |
-| Колата | *kotxea / autoa* | *kotxez / autoz* |
+| Колата | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Велосипедът | *bizikleta* | *bizikletaz* |
 | Пеша | — | *oinez* |
 

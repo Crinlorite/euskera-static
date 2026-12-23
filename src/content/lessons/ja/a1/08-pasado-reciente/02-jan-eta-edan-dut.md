@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (読む) + "dut" (私 + 目的語) = "読みました"。-tzen が付かない形は近過去を表します。'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: 「ミケルは家で朝食を食べました」はバスク語で何と言いますか？
+  prompt: "「ミケルは家で朝食を食べました」はバスク語で何と言いますか？"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* は他動詞です（暗示的な目的語：朝食、をとります）。主語には NORK 格 (-k) が付き *Mikelek* となり、助動詞は *du* です。'
+  explanation: "Hegoalde では *Gosaldu* は他動詞です（暗示的な目的語：朝食、をとります）。主語には NORK 格 (-k) が付き *Mikelek* となり、助動詞は *du* です。Iparralde では *da* を使い、-k は付きません：*Mikel gosaldu da*。"
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: 私たちはパンを買いました = Ogia erosi ___.

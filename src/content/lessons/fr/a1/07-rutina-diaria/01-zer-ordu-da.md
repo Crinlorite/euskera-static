@@ -114,7 +114,7 @@ Pour demander l'heure, on utilise **Zer ordu da?** (« quelle heure est-il ? »)
 
 ## Le suffixe `-ak`
 
-D'où vient ce **-ak** final ? C'est le pluriel basque (tu l'as vu dans *gurasoak*, *aiton-amonak*). Ici aussi : *bost* (cinq) → *bostak* (« les cinqs ») + *dira* (« sont »).
+D'où vient ce **-ak** final ? C'est le pluriel basque (tu l'as vu dans *gurasoak*, *aitona-amonak*). Ici aussi : *bost* (cinq) → *bostak* (« les cinqs ») + *dira* (« sont »).
 
 > **Note :** beaucoup de gens donnent l'heure en utilisant le format 12 heures, comme en français. Pour distinguer le matin de l'après-midi, il suffit d'ajouter *goizeko* (du matin) ou *arratsaldeko* (de l'après-midi) devant : *goizeko zortziak* (huit heures du matin). Nous le verrons dans la leçon 3.
 

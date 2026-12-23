@@ -48,10 +48,9 @@ exercises:
   explanation: 「Mekanikaria」は整備士のことで、通常は整備工場で車を扱って仕事をします。
 - id: ex-10-02-fb1
   type: fill-in-blank
-  prompt: 私は学生です = Ni ___ naiz.
-  answers:
-  - ikaslea
-  explanation: 「Ikaslea」= 学生。覚えておきましょう：バスク語で「私はXです」は、名詞に冠詞「-a」を付けて「Ni X-a naiz」と言います。
+  prompt: "私は学生です = Ni ___ naiz."
+  answers: ["ikaslea", "ikasle"]
+  explanation: "「Ikaslea」= 学生。覚えておきましょう：バスク語で「私はXです」は、名詞に冠詞「-a」を付けて「Ni X-a naiz」と言います。"
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -141,7 +140,7 @@ exercises:
 
 - **`-ari` / `-lari`** → 「～を専門とする人」：*kazetari*、*dantzari*、*mekanikari*、*sukaldari*。
 - **`-le`** → 「～する人」：*irakasle*、*idazle*、*ikasle*、*arrantzale*。
-- **`-zain` / `-zai`** → 「～の番人・世話人」：*erizain*（病人の世話人 = 看護師）、*atezaina*（ドアマン・門番）。
+- **`-zain`** → 「～の番人・世話人」：*erizain*（病人の世話人 = 看護師）、*atezaina*（ドアマン・門番）。
 - **`-tzaile`** → 「（新しい単語を）作る形」：*saltzailea*（販売員）、*suhiltzailea*（消防士）。
 
 これらの接尾辞を見分けられるようになると、辞書なしで新しい職業を**推測する**のに役立ちます。

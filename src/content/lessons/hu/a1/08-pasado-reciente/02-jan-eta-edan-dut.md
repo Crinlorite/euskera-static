@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (olvasni) + "dut" (én + tárgy) = "elolvastam". A -tzen hiánya jelzi a közelmúltat.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: 'Hogyan mondanád: "Mikel otthon reggelizett"?'
+  prompt: "Hogyan mondanád: \"Mikel otthon reggelizett\"?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: 'A *Gosaldu* tárgyas (rejtett tárgya van: a reggeli). Az alany NORK (-k) végződést kap: *Mikelek*; a segédige *du*.'
+  explanation: "Hegoaldéban a *gosaldu* tárgyas (rejtett tárgya van: a reggeli). Az alany NORK (-k) végződést kap: *Mikelek*; a segédige *du*. Iparraldéban *da*val áll, -k nélkül: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Vettünk kenyeret = Ogia erosi ___.

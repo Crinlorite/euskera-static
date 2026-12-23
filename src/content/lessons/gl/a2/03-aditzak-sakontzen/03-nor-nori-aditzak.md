@@ -175,7 +175,7 @@ Unha das fórmulas máis útiles para A2:
 | Esquecéuseme | *Ahaztu zait* |
 | Esquecéronseme as chaves | *Giltzak ahaztu zaizkit* |
 | Esquéceselle todo | *Dena ahazten zaio* |
-| Que non se che esqueza! | *Ez zaizula ahaztu!* |
+| Non o esquezas! | *Ez ahaztu!* |
 
 ## Minidiálogo
 
@@ -191,6 +191,6 @@ Unha das fórmulas máis útiles para A2:
 
 1. **O suxeito ergativo NON existe aquí.** Non digas *\*Nik gustatzen dut* (é un erro moi común): é *Niri gustatzen zait*. A persoa non é a que actúa.
 2. **Concordancia NOR.** Se a cousa é plural, o auxiliar é plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Algunhas rexións usan outras variantes** (*zaidak, zaidan* en hitano), pero en *batua* as formas estándar son as da táboa.
+3. **Existe ademais un tratamento de confianza, o *hitanoa* ou *hika***, con formas propias (*zait* → *zaidak / zaidan*, segundo se fale a un home ou a unha muller). Tamén é *batua*, pero só se usa entre xente moi próxima; en A2 abonda con saber que existe e usar as formas da táboa.
 
 > **Nota cultural:** os falantes de éuscaro adoitan abusar (con agarimo) de *iruditzen zait* para opinar con certa cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. É a versión vasca do "paréceme que..." matizado.

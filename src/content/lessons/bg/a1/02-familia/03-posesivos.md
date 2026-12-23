@@ -51,7 +51,7 @@ exercises:
 |---|---|---|---|
 | ni | **nire** | nire ama | моята майка |
 | zu | **zure** | zure aita | твоят баща |
-| hura | **bere** | bere arreba | неговата/нейната сестра |
+| hura | **bere** | bere arreba | неговата сестра |
 | gu | **gure** | gure etxea | нашата къща |
 | zuek | **zuen** | zuen lagunak | вашите приятели |
 | haiek | **beren** | beren autoa | тяхната кола |
@@ -65,4 +65,4 @@ exercises:
 - *Nire aita Mattin da.* — Баща ми е Матин.
 - *Zure ama nongoa da?* — Откъде е майка ти?
 - *Bere arreba Donostiakoa da.* — Сестра му/ѝ е от Доностия.
-- *Gure aiton-amonak Bilbon bizi dira.* — Нашите баба и дядо живеят в Билбао.
+- *Gure aitona-amonak Bilbon bizi dira.* — Нашите баба и дядо живеят в Билбао.

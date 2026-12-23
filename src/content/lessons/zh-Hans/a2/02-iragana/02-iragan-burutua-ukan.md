@@ -39,10 +39,9 @@ exercises:
   explanation: 因为宾语是复数 (sarrerak)，所以助动词要用复数形式：*nituen*。
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: Lander 有一辆红色的车 = Landerrek auto gorri bat ___ .
-  answers:
-  - zeukan
-  explanation: '*Eduki* 的综合过去时，第三人称单数形式是 *zeukan*。'
+  prompt: "Lander 有一辆红色的车 = Landerrek auto gorri bat ___ ."
+  answers: ["zeukan", "zuen"]
+  explanation: "*Eduki* 的综合过去时，第三人称单数形式是 *zeukan*。*zuen*（来自 *ukan*）也是正确的。"
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
@@ -108,7 +107,7 @@ exercises:
 | zuek | **zenuten** | 你们...它 |
 | haiek | **zuten** | 他们...它 |
 
-> 这些形式**总是以 -n 结尾**，首字母是人称标记：**n-** (我)，**z-** (你/你们/他们)，**g-** (我们)。
+> 这些形式**总是以 -n 结尾**，首字母是人称标记：**n-** (我)，**z-** (你、他/她、你们、他们)，**g-** (我们)。
 
 ## 复数宾语 — *nituen*
 
@@ -142,10 +141,10 @@ exercises:
 
 | 人称代词 | 形式 | 中文 |
 |---|---|---|
-| ni | **neukan** | 我曾有 |
-| zu | **zeneukan** | 你曾有 |
-| hura | **zeukan** | 他/她曾有 |
-| gu | **geneukan** | 我们曾有 |
+| nik | **neukan** | 我曾有 |
+| zuk | **zeneukan** | 你曾有 |
+| hark | **zeukan** | 他/她曾有 |
+| guk | **geneukan** | 我们曾有 |
 | zuek | **zeneukaten** | 你们曾有 |
 | haiek | **zeukaten** | 他们曾有 |
 
@@ -153,10 +152,10 @@ exercises:
 
 | 人称代词 | 形式 | 中文 |
 |---|---|---|
-| ni | **nekien** | 我（当时）知道 |
-| zu | **zenekien** | 你（当时）知道 |
-| hura | **zekien** | 他/她（当时）知道 |
-| gu | **genekien** | 我们（当时）知道 |
+| nik | **nekien** | 我（当时）知道 |
+| zuk | **zenekien** | 你（当时）知道 |
+| hark | **zekien** | 他/她（当时）知道 |
+| guk | **genekien** | 我们（当时）知道 |
 | zuek | **zenekiten** | 你们（当时）知道 |
 | haiek | **zekiten** | 他们（当时）知道 |
 
@@ -182,7 +181,7 @@ exercises:
 >
 > *Ez genituen sarrerak erosi.* — 我们没有买门票。
 
-> 当宾语被否定时，通常使用部分格：*filmik, ezer, txikirik*。这和你在 A1 级别学过的 *-rik* 是一样的。
+> 当否定句的宾语是不定的时候，通常使用部分格（辅音后 **-ik**，元音后 **-rik**）：*filmik*、*ogirik*。*Ezer*（“什么都没有”）不带后缀：它是专门用于否定和疑问的代词。这和你在 A1 级别学过的部分格是一样的。
 
 ## 小故事
 

@@ -48,10 +48,9 @@ exercises:
   explanation: 'الحاضر + -nean: egiten du → egiten du**enean** (ملي كتشتي). الـ-n ديال البارح + -ean ديال اليوم: القطع كيتركبو.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: من بعد العشا، كنخرجو نتساراو = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participe + *ondoren* = من بعد…: afaldu ondoren. (حتى *afaldu eta gero* صحيحة.)'
+  prompt: "من بعد العشا، كنخرجو نتساراو = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participe + *ondoren* = من بعد…: afaldu ondoren. (حتى *afaldu eta gero* صحيحة.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ exercises:
 
 ## البونوس: BITARTEAN (وانا/وهو…)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — والدري ناعس، الجد والجدة كيشربو القهوة.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — والدري ناعس، الجد والجدة كيشربو القهوة.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — وانت كتوجد راسك، أنا غادي نخرج الطوموبيل.
 

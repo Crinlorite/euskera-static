@@ -32,10 +32,9 @@ exercises:
   explanation: 'Przymiotnik + -agoa: *txikia → txikiagoa* (mniejszy/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: Ten dom jest większy niż tamten = Etxe hau hura ___ handiagoa da.
-  answers:
-  - baino
-  explanation: 'Partykułę *baino* umieszcza się **pomiędzy** dwoma porównywanymi elementami. Kolejność: *X baino Y-agoa*.'
+  prompt: "Ten dom jest większy niż tamten = Etxe hau hura ___ handiagoa da."
+  answers: ["baino"]
+  explanation: "Partykuła *baino* stoi tuż **za** drugim członem porównania (tym, który po polsku następuje po „niż”): *hura baino handiagoa* = większy niż tamten."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -88,7 +87,7 @@ Porównywanie to jedna z najczęstszych czynności językowych: *ten jest więks
 
 > **X baino Y-AGO(A)**
 
-- **baino** umieszcza się między dwoma porównywanymi elementami — odpowiada polskiemu "niż".
+- **baino** odpowiada polskiemu "niż" i stoi tuż za drugim członem porównania (X): *Olatz **baino** altuagoa* = wyższy niż Olatz.
 - **-ago** dodaje się do przymiotnika lub przysłówka (podobnie jak angielskie "-er" lub polskie "-szy"/"-iejszy").
 - Jeśli występuje z rzeczownikiem w formie określonej, przymiotnik otrzymuje swoją zwykłą końcówkę **-a**: *altuago**a***.
 
@@ -98,7 +97,7 @@ Porównywanie to jedna z najczęstszych czynności językowych: *ten jest więks
 | Mniejszy | *txiki**agoa*** |
 | Droższy | *garesti**agoa*** |
 | Ładniejszy | *polit**agoa*** |
-| Szybszy | *azkar**agoa*** |
+| Szybszy | *azkarr**agoa*** |
 
 ## Przykładowe zdania
 
@@ -110,7 +109,7 @@ Porównywanie to jedna z najczęstszych czynności językowych: *ten jest więks
 | Kawa jest droższa niż herbata | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi biega szybciej ode mnie | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Kolejność:** w języku baskijskim "niż" (*baino*) znajduje się między dwoma porównywanymi elementami, a nie po przymiotniku. **X baino Y-agoa** dosłownie "X niż Y-bardziej".
+> **Kolejność:** w języku baskijskim "niż" (*baino*) stoi za tym, z czym się porównuje, i przed przymiotnikiem, a nie po przymiotniku. **X baino Y-agoa** dosłownie "X niż Y-bardziej".
 
 ## Przymiotniki nieregularne
 
@@ -137,7 +136,7 @@ Gdy porównujesz **czynności** lub **ilości**, *gehiago / gutxiago* funkcjonuj
 | Uczy się mniej niż kiedyś | *Lehen **baino gutxiago** ikasten du* |
 | Jem więcej owoców niż warzyw | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* i *gutxiago* stoją **przed** czasownikiem (*gehiago ikasten du*) i **po** rzeczowniku (*fruta gehiago*), a *baino* pozostaje na swoim miejscu między dwoma porównywanymi elementami.
+> *Gehiago* i *gutxiago* stoją **po** rzeczowniku (*fruta gehiago*), a jeśli nie ma rzeczownika, przed czasownikiem (*gehiago ikasten du*); *baino* zostaje na swoim miejscu, za drugim członem (*barazkiak baino*).
 
 ## Porównania z przysłówkami
 
@@ -156,9 +155,9 @@ Gdy porównujesz **czynności** lub **ilości**, *gehiago / gutxiago* funkcjonuj
 
 ## Przeczenie: "mniej niż"
 
-Dla "mniej niż" naturalną formułą jest **gutxiago + baino**:
+Dla "mniej niż" naturalną formułą jest **baino + gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander pracuje mniej ode mnie.
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander pracuje mniej ode mnie.
 
 Lub z odwróconym porównaniem:
 

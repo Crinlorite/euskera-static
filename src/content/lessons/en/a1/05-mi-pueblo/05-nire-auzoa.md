@@ -114,7 +114,7 @@ A typical description of a neighborhood or town follows this order:
 1. **What** the place **is like** (size, character): *Nire auzoa txikia eta polita da.*
 2. **What there is** and what there isn't: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Where** each important thing **is**: *Liburutegia plazaren ondoan dago.*
-4. **Where you live** and with whom: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Where you live** and next to whom: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Description vocabulary
 
@@ -147,7 +147,7 @@ Free translation:
 
 | Question | Type of answer |
 |---|---|
-| ***Non bizi zara?*** | Place + locative: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Place + locative: *X-(e)n bizi naiz* (place names: *Bilbon*) or *X-(e)an bizi naiz* (common nouns: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adjectives: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existence: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Yes/no: *Bai, badago / Ez, ez dago tabernarik.* |

@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (انعطف يسارًا) + الموقع مع "-an": "semaforoan" (عند إشارة المرور).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" تعني...'
+  prompt: "\"Zeharkatu\" تعني..."
   options:
-  - المشي مباشرة
-  - يعبر
-  - ينعطف
-  - يصعد
+    - "المشي مباشرة"
+    - "يعبر"
+    - "ينعطف"
+    - "يصعد"
   answer: 1
-  explanation: من "zehar" (عبر). "Zeharkatu kalea / zebrabidea" = عبور الشارع / ممر المشاة.
+  explanation: "من \"zehar\" (عبر). \"Zeharkatu kalea / zebra-bidea\" = عبور الشارع / ممر المشاة."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: استمر مباشرة = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: يسار
-  - eu: eskuina
-    es: يمين
-  - eu: aurrera
-    es: إلى الأمام
-  - eu: atzera
-    es: إلى الخلف
-  - eu: jo ezkerrera
-    es: انعطف يسارًا
-  - eu: jo eskuinera
-    es: انعطف يمينًا
-  - eu: segi aurrera
-    es: استمر مباشرة
-  - eu: jarraitu zuzen
-    es: تابع مباشرة
-  - eu: zeharkatu
-    es: يعبر
-  - eu: zebrabidea
-    es: ممر مشاة
-  - eu: semaforoa
-    es: إشارة مرور
-  - eu: bidegurutzea
-    es: تقاطع
-  - eu: errepidea
-    es: طريق سريع
-  - eu: kalea
-    es: شارع
-  - eu: aldapa
-    es: منحدر
-  - eu: eskailerak
-    es: سلالم
-  - eu: igo
-    es: يصعد
-  - eu: jaitsi
-    es: ينزل
-  - eu: gertu
-    es: قريب
-  - eu: urrun
-    es: بعيد
+    - { eu: "ezkerra", es: "يسار" }
+    - { eu: "eskuina", es: "يمين" }
+    - { eu: "aurrera", es: "إلى الأمام" }
+    - { eu: "atzera", es: "إلى الخلف" }
+    - { eu: "jo ezkerrera", es: "انعطف يسارًا" }
+    - { eu: "jo eskuinera", es: "انعطف يمينًا" }
+    - { eu: "segi aurrera", es: "استمر مباشرة" }
+    - { eu: "jarraitu zuzen", es: "تابع مباشرة" }
+    - { eu: "zeharkatu", es: "يعبر" }
+    - { eu: "zebra-bidea", es: "ممر مشاة" }
+    - { eu: "semaforoa", es: "إشارة مرور" }
+    - { eu: "bidegurutzea", es: "تقاطع" }
+    - { eu: "errepidea", es: "طريق سريع" }
+    - { eu: "kalea", es: "شارع" }
+    - { eu: "aldapa", es: "منحدر" }
+    - { eu: "eskailerak", es: "سلالم" }
+    - { eu: "igo", es: "يصعد" }
+    - { eu: "jaitsi", es: "ينزل" }
+    - { eu: "gertu", es: "قريب" }
+    - { eu: "urrun", es: "بعيد" }
 ---
 
 عندما يسألك شخص ما عن كيفية الوصول إلى مكان ما — أو عندما تضيع وتسأل أنت — فإنك تحتاج إلى مجموعة من أفعال الأمر وظروف الاتجاه. في هذا الدرس، نجمع الأساسيات.
@@ -153,8 +133,8 @@ exercises:
 |---|---|
 | *semaforoa* | إشارة مرور |
 | *bidegurutzea* | تقاطع، مفترق طرق |
-| *zebrabidea* | ممر مشاة |
-| *biribilgunea* / *errotonda* | دوار |
+| *zebra-bidea* | ممر مشاة |
+| *biribilgunea* | دوار |
 | *aldapa* | منحدر |
 | *eskailerak* | سلالم |
 | *zubia* | جسر |
@@ -165,7 +145,7 @@ exercises:
 
 - **Jo ezkerrera bidegurutzean.** — انعطف يسارًا عند التقاطع.
 - **Segi aurrera semaforora arte.** — استمر مباشرة حتى إشارة المرور.
-- **Zeharkatu zebrabidea.** — اعبر ممر المشاة.
+- **Zeharkatu zebra-bidea.** — اعبر ممر المشاة.
 - **Igo eskailerak eta sartu eraikinean.** — اصعد السلالم وادخل المبنى.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — انزل المنحدر، ثم انعطف يمينًا.
 - **Egin atzera; gehiegi joan zara.** — ارجع للخلف؛ لقد تجاوزت المكان.
@@ -180,4 +160,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — نعم، قريبة جدًا. خمس دقائق سيرًا على الأقدام.
 
-> **نصيحة:** تتبع العديد من الإرشادات نمطًا ثابتًا: صيغة الأمر (*jo*, *segi*, *zeharkatu*) + مكان مع لاحقة (*ezkerrera*, *semaforora*, *zebrabidea*). إذا حفظت هذا النمط، يمكنك ربط تعليمات طويلة بدمج الأجزاء.
+> **نصيحة:** تتبع العديد من الإرشادات نمطًا ثابتًا: صيغة الأمر (*jo*, *segi*, *zeharkatu*) + مكان مع لاحقة (*ezkerrera*, *semaforora*, *zebra-bidea*). إذا حفظت هذا النمط، يمكنك ربط تعليمات طويلة بدمج الأجزاء.

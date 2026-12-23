@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = manhã; com o locativo "-ean": "de manhã".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Você quer dizer "às oito da manhã". Como se diz?
+  prompt: "Você quer dizer \"as oito da manhã\". Como se diz?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'Para especificar manhã/tarde, coloca-se a parte do dia com o sufixo "-(e)ko" antes: *goizeko zortziak* (as oito da manhã).'
+  explanation: "Para especificar manhã/tarde, coloca-se a parte do dia com o sufixo \"-(e)ko\" antes: *goizeko zortziak* (as oito da manhã)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: À tarde = ___ (preencha a palavra completa).

@@ -82,7 +82,7 @@ Ci jóge, jëfandikoo **Nongoa zara?** te tontu ak barab bi + sufiks **`-(e)ko`*
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Gannaaw konson, sufiks bi soppeeku na ci mbind (*Madril* → *Madrilgoa*). Bu nga ko faral a jëfandikoo, dina ñëw boppam.
+> Gannaaw **-n** walla **-l**, *k* bu sufiks bi di *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Gannaaw yeneen konsonan yi, *-ko* la: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Bu nga ko faral a jëfandikoo, dina ñëw boppam.
 
 ## Dëkkuwaay: Non bizi zara? → ...n bizi naiz
 

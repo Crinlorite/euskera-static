@@ -205,7 +205,7 @@ Per expressar la **causa** ("perquè"), tens dues vies:
 
 1. **No oblidis la doble cara: -ela en afirmatiu, -enik en negatiu d'opinió.**
 2. **El sufix -ela s'enganxa al verb conjugat**, no al participi: *etorriko da → etorriko **dela***.
-3. **En català, el dubte demana subjuntiu**; en basc no hi ha una diferència tan marcada: *uste dut ondo dagoela* (crec que està bé) i *zalantza dut ondo dagoenik* (dubto que estigui bé) fan servir formes diferents, però no un "subjuntiu" formal.
+3. **Si l'opinió és molt forta, en català fas servir el subjuntiu**; en basc no hi ha una diferència tan marcada: *uste dut ondo dagoela* (crec que està bé) i *ez dut uste ondo dagoenik* (no crec que estigui bé) fan servir sufixos diferents, però no un "subjuntiu" formal.
 
 > **Nota pedagògica:** la fórmula *Nire ustez + frase + -lako + frase* és probablement l'eina d'A2 més rendible per opinar i argumentar. Exemple model:
 >

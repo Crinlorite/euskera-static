@@ -36,11 +36,9 @@ exercises:
   explanation: 'Em euskera, o sujeito dos verbos transitivos leva a marca NORK (-k): Mikel**ek** leu o jornal.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Comi torradas e café no café da manhã = Tostadak eta kafea ___ ___ (preencha: particípio + auxiliar para "eu").'
-  answers:
-  - hartu ditut
-  - jan ditut
-  explanation: 'Para "tomar/comer várias coisas" usa-se *ditut* (auxiliar plural de ukan): *hartu/jan ditut*.'
+  prompt: "Comi torradas e café no café da manhã = Tostadak eta kafea ___ ___ (preencha: particípio + auxiliar para \"eu\")."
+  answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
+  explanation: "Para \"tomar/comer várias coisas\" usa-se *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. *gosaldu ditut* também serve."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Fui para o euskaltegi a pé = Euskaltegira oinez ___ ___ (preencha: particípio + auxiliar).'
@@ -122,9 +120,9 @@ Siga o mesmo modelo, mas com as suas informações reais. Verifique estas duas c
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* é intransitivo, vai com *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* é transitivo: sujeito com -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se você quer usar o passado recente, não use *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passado completo) | Com *atzo* e outros períodos já encerrados, usa-se o passado completo; o passado recente é para hoje. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passado completo) | Com *atzo* e outros períodos já encerrados, em Hegoalde usa-se o passado completo; o passado recente é para hoje. |
 
-> **Nota:** para ações de ontem, usa-se o passado completo (*joan nintzen*, *jan nuen*), que é próprio do nível A2. No A1, concentre-se em contar o que aconteceu **hoje** com o passado recente; se alguma vez você disser *atzo joan naiz*, vão te entender, mas o padrão é *atzo joan nintzen*.
+> **Nota:** para ações de ontem, usa-se o passado completo (*joan nintzen*, *jan nuen*), que é próprio do nível A2. No A1, concentre-se em contar o que aconteceu **hoje** com o passado recente; se alguma vez você disser *atzo joan naiz*, vão te entender (em Iparralde se diz assim), mas em Hegoalde o normal é *atzo joan nintzen*.
 
 ## Combinando com o habitual
 

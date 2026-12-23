@@ -61,7 +61,7 @@ exercises:
 
 Ya conoces el **pasado reciente** (*joan naiz*, *jan dut*) de A1. En A2 das un paso decisivo: el **pasado completo** (*iragan burutua*). Es el equivalente al "fui / estuve / hice / dije" que usas para narrar hechos cerrados, lejanos o ya distantes en el tiempo.
 
-Esta primera lección se centra en los verbos NOR: **izan** y **egon** en pasado.
+Esta primera lección se centra en los verbos NOR: **izan** y **egon** en pasado. Ojo: *nintzen, zinen, zen…* es además el auxiliar con el que se forma el pasado completo de los verbos NOR: **participio + nintzen** (*joan nintzen* = fui, *etorri zen* = vino, *egon ginen* = estuvimos).
 
 ## Pasado de *izan* (ser)
 
@@ -74,7 +74,7 @@ Esta primera lección se centra en los verbos NOR: **izan** y **egon** en pasado
 | zuek | **zineten** | erais / fuisteis |
 | haiek | **ziren** | eran / fueron |
 
-> Truco: la **n** final aparece en todas las formas (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Es la marca clásica del pasado en euskera.
+> Truco: la **n** final aparece en todas las formas (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Es la marca clásica del pasado en euskera.
 
 ## Pasado de *egon* (estar) — sintético
 
@@ -82,14 +82,14 @@ Esta primera lección se centra en los verbos NOR: **izan** y **egon** en pasado
 
 | Pronombre | Pasado | Castellano |
 |---|---|---|
-| ni | **nengoen** | estaba / estuve |
-| zu | **zeunden** | estabas / estuviste |
-| hura | **zegoen** | estaba / estuvo |
-| gu | **geunden** | estábamos / estuvimos |
-| zuek | **zeundeten** | estabais / estuvisteis |
-| haiek | **zeuden** | estaban / estuvieron |
+| ni | **nengoen** | estaba |
+| zu | **zeunden** | estabas |
+| hura | **zegoen** | estaba |
+| gu | **geunden** | estábamos |
+| zuek | **zeundeten** | estabais |
+| haiek | **zeuden** | estaban |
 
-> En el habla cotidiana también es válido **egon nintzen / egon zen** etc., con auxiliar. Las formas sintéticas suenan más cuidadas o literarias, pero las vas a oír mucho.
+> Ojo: *nengoen* es "estaba" (cómo o dónde estaba en ese momento). Para "estuve" (hecho cerrado) se usa el participio + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ayer estaba en casa y sonó el teléfono) / *Atzo egun osoan etxean **egon nintzen*** (ayer estuve en casa todo el día).
 
 ## Distinción: *izan* en pasado vs *egon* en pasado
 
@@ -139,6 +139,6 @@ Igual que en presente: **ez** antes del verbo.
 
 ## Mini-texto
 
-> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
+> *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
 > **Nota:** en este pasaje conviven *zen* (era), *zegoen* (estaba) y otras formas que veremos en las próximas lecciones. Ese es el corazón de la unidad 2: hilvanar formas de pasado para narrar.

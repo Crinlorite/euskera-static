@@ -42,10 +42,9 @@ exercises:
   explanation: '*Nasa* = o muelle. A megafonía d''Euskotren y Renfe lo repite tot o día: *2. nasatik aterako da* (saldrá d''o muelle 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: A qué hora sale o proximo tren? = zer ordutan ___ da hurrengo trena?
-  answers:
-  - ateratzen
-  explanation: '*Atera* (salir) en present habitual: zer ordutan **ateratzen** da? Pa la plegada: *iristen da*.'
+  prompt: "A qué hora sale o proximo tren? = zer ordutan ___ da hurrengo trena?"
+  answers: ["ateratzen", "irteten", "abiatzen"]
+  explanation: "*Atera* (salir) en present habitual: zer ordutan **ateratzen** da? Pa la plegada: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: L'autobús va con retardo = autobusa berandu ___.
@@ -135,7 +134,7 @@ Segunda parada: **mercar o billet y no paser o tren**. Aquí reciclas dos armas 
 | Aragonés | Euskera |
 |---|---|
 | Va con retardo | *berandu dabil* |
-| Plega a tiempo | *garaiz iritsi da* |
+| Ha plegau a tiempo | *garaiz iritsi da* |
 | S'ha cancelau | *bertan behera geratu da* |
 | Bi ha vaga | *greba dago* |
 

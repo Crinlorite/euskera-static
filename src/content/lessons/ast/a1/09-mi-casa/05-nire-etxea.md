@@ -26,10 +26,9 @@ exercises:
   explanation: '"Zenbat" = cuántu/os, "gela" = habitación, "ditu" = tien (pa dellos oxetos).'
 - id: ex-09-05-fb1
   type: fill-in-blank
-  prompt: La mio casa ye lluminosa = Nire etxea ___ da.
-  answers:
-  - argitsua
-  explanation: '"Argitsua" = lluminosu/a (de "argi" = lluz + sufixu -tsu d''abondanza).'
+  prompt: "La mio casa ye lluminosa = Nire etxea ___ da."
+  answers: ["argitsua", "argia"]
+  explanation: "\"Argitsua\" = lluminosu/a (de \"argi\" = lluz + sufixu -tsu d'abondanza). Tamién val \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" quier dicir...'
@@ -135,7 +134,7 @@ Equí tienes un testu cenciellu que describe una casa. Lléelu en voz alta y fí
 
 Fai'l to propiu párrafu respondiendo nesti orde:
 
-1. **Non bizi zara?** (¿Ónde vives?) → *X-(e)an bizi naiz.*
+1. **Non bizi zara?** (¿Ónde vives?) → *X-(e)n bizi naiz* con nomes de llugar (*Bilbon*, *Gasteizen*) o *X-(e)an bizi naiz* con nomes comunes (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (¿Cómo ye?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (¿Cuántes habitaciones?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (¿Qué hai?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*

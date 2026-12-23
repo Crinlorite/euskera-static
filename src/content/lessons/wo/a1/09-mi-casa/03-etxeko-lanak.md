@@ -27,14 +27,14 @@ exercises:
     es: génne mbalit
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Naka nga wax "fóot ndab yi"?
+  prompt: "Naka nga wax \"fóot ndab yi\"?"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (ci baat yi "setal ndab yi") = fóot. Dees na itam wax "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (ci baat yi \"setal ndab yi\") = fóot. Dees na itam wax \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" mooy...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: liggéeyu kër
-  - eu: garbitu
-    es: setal
-  - eu: prestatu
-    es: waajal
-  - eu: jaso
-    es: dajale
-  - eu: lisatu
-    es: pasa
-  - eu: ohea jantzi
-    es: def lal bi
-  - eu: ontziak garbitu
-    es: fóot ndab yi
-  - eu: harrikoa egin
-    es: fóot (kàddu)
-  - eu: arropa lisatu
-    es: pasa yére yi
-  - eu: arropa zabaldu
-    es: lëj yére yi
-  - eu: zaborra atera
-    es: génne mbalit
-  - eu: erosketak egin
-    es: def jënd
-  - eu: xurgagailua pasa
-    es: pasa aspiratëer bi
-  - eu: bazkaria prestatu
-    es: waajal añ bi
-  - eu: txakurra paseatu
-    es: doxloo xaj bi
-  - eu: Nork egiten du?
-    es: Kan moo ko def?
-  - eu: egunero
-    es: bés bu ne
-  - eu: astean behin
-    es: benn yoon ci ayubés
+    - { eu: "etxeko lanak", es: "liggéeyu kër" }
+    - { eu: "garbitu", es: "setal" }
+    - { eu: "prestatu", es: "waajal" }
+    - { eu: "jaso", es: "dajale" }
+    - { eu: "lisatu", es: "pasa" }
+    - { eu: "ohea jantzi", es: "def lal bi" }
+    - { eu: "ontziak garbitu", es: "fóot ndab yi" }
+    - { eu: "harrikoa egin", es: "fóot (kàddu)" }
+    - { eu: "arropa lisatu", es: "pasa yére yi" }
+    - { eu: "arropa zabaldu", es: "lëj yére yi" }
+    - { eu: "zaborra atera", es: "génne mbalit" }
+    - { eu: "erosketak egin", es: "def jënd" }
+    - { eu: "xurgagailua pasatu", es: "pasa aspiratëer bi" }
+    - { eu: "bazkaria prestatu", es: "waajal añ bi" }
+    - { eu: "txakurra paseatu", es: "doxloo xaj bi" }
+    - { eu: "Nork egiten du?", es: "Kan moo ko def?" }
+    - { eu: "egunero", es: "bés bu ne" }
+    - { eu: "astean behin", es: "benn yoon ci ayubés" }
 ---
 
 Ci njàng bii, dinga jàng jëf (verbe) yu njëkk ngir wax ci **etxeko lanak** (liggéeyu kër). Ci euskera, jëf yi dañu leen di joxe ci melo bu **partisip** (participe) (`-tu`, `-i`, `-n`): loolu mooy melo bu diksiyoner: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ Ci njàng bii, dinga jàng jëf (verbe) yu njëkk ngir wax ci **etxeko lanak** (
 |---|---|
 | Def lal bi | *ohea jantzi* |
 | Fóot ndab yi | *ontziak garbitu* / *harrikoa egin* |
-| Pasa aspiratëer bi | *xurgagailua pasa* |
+| Pasa aspiratëer bi | *xurgagailua pasatu* |
 | Lëj yére yi | *arropa zabaldu* |
 | Pasa yére yi | *arropa lisatu* |
 | Setal néegu ndox | *komuna garbitu* |
@@ -125,7 +107,7 @@ Ci njàng bii, dinga jàng jëf (verbe) yu njëkk ngir wax ci **etxeko lanak** (
 
 ## Jóge ci melo bu diksiyoner ba ci prezan bu faral
 
-Bu jëf bi di faral (bés bu ne, ayubés bu ne…), melo bi soppiku, di `-tzen` + jëf ju taxaw (auxiliaire) **dut/duzu/du…** (xam nga ko ci *ukan*):
+Bu jëf bi di faral (bés bu ne, ayubés bu ne…), melo bi soppiku, di `-tzen` walla `-ten` (li nga gis ci unites 7) + jëf ju taxaw (auxiliaire) **dut/duzu/du…** (xam nga ko ci *ukan*):
 
 | Persona | Misaal | Wolof |
 |---|---|---|
@@ -134,7 +116,7 @@ Bu jëf bi di faral (bés bu ne, ayubés bu ne…), melo bi soppiku, di `-tzen` 
 | Berak | *Aitak bazkaria **prestatzen du**.* | Sama baay moo ngi waajal añ bi. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nun, noo ngi def jënd bi. |
 
-> Ci njàng bii, soxul nga xam konjugesooŋ (conjugaison) bi bu mat. Jëlal melokaanu kàddu **`-tzen` + dut/du** ngir wax ci jëf ju bés.
+> Ci njàng bii, soxul nga xam konjugesooŋ (conjugaison) bi bu mat. Jëlal melokaanu kàddu **`-t(z)en` + dut/du** ngir wax ci jëf ju bés.
 
 ## Ñaata yoon
 

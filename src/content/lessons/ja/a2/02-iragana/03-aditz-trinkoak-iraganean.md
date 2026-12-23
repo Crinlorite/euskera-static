@@ -97,15 +97,15 @@ exercises:
 | *eduki* (持つ) | daukat | **neukan** | **zeukan** |
 | *jakin* (知る) | dakit | **nekien** | **zekien** |
 
-> 共通点：**n-**（私）または **z-**（三人称、丁寧な二人称単数・複数）で始まり、**-en** で終わります。これが統合動詞の過去形の一般的なパターンです。
+> 共通点：**n-**（私）または **z-**（三人称、丁寧な二人称単数・複数）で始まり、過去の印である **-n** で終わります。ほとんどは **-en**（*nentorren, nengoen, nekien*）で、語幹が *-a* で終わるときは **-an**（*nindoan, neukan*）です。これが統合動詞の過去形の一般的なパターンです。
 
-## *Joan* (行く) — 過去形の全活用
+## *Joan* (行く)
 
 | 人称代名詞 | 形 | 日本語 |
 |---|---|---|
-| ni | **nindoan** | 行っていた / 行った（進行中） |
-| zu | **zindoazen** | 君は行っていた / 行った |
-| hura | **zihoan** | 彼/彼女は行っていた / 行った |
+| ni | **nindoan** | 行っていた |
+| zu | **zindoazen** | 君は行っていた |
+| hura | **zihoan** | 彼/彼女は行っていた |
 | gu | **gindoazen** | 私たちは行っていた |
 | zuek | **zindoazten** | 君たちは行っていた |
 | haiek | **zihoazen** | 彼ら/彼女らは行っていた |
@@ -159,6 +159,6 @@ exercises:
 
 ## 短文
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **学習上の注意：**A2レベルで全ての統合動詞の形をマスターする必要はありません。重要なのは、出てきた時に**見分けられる**こと、そして少なくとも *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* を使いこなせることです。残りは読解を通じて定着していきます。

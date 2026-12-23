@@ -13,20 +13,13 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-  - eu: aita
-    es: père
-  - eu: ama
-    es: mère
-  - eu: anaia
-    es: frère (d'un homme ou d'une femme)
-  - eu: arreba
-    es: sœur (dit par un homme)
-  - eu: ahizpa
-    es: sœur (dit par une femme)
-  - eu: seme
-    es: fils
-  - eu: alaba
-    es: fille
+    - { eu: "aita", es: "père" }
+    - { eu: "ama", es: "mère" }
+    - { eu: "anaia", es: "frère (d'un homme ou d'une femme)" }
+    - { eu: "arreba", es: "sœur (d'un homme)" }
+    - { eu: "ahizpa", es: "sœur (d'une femme)" }
+    - { eu: "seme", es: "fils" }
+    - { eu: "alaba", es: "fille" }
 - id: ex-fb-mc1
   type: multiple-choice
   prompt: Maialen a une sœur. Comment dit-on « sœur » du point de vue de Maialen ?
@@ -60,7 +53,7 @@ exercises:
     es: frères et sœurs
 ---
 
-Le basque a une particularité très intéressante dans le vocabulaire de la famille : **le mot pour « sœur » dépend de qui parle**.
+Le basque a une particularité très intéressante dans le vocabulaire de la famille : **le mot pour « sœur » dépend de si elle est la sœur d'un homme ou d'une femme**.
 
 ## Vocabulaire de base
 
@@ -75,9 +68,9 @@ Le basque a une particularité très intéressante dans le vocabulaire de la fam
 
 ## Le cas de « frère/sœur »
 
-- **anaia** — frère (dit aussi bien par les hommes que par les femmes)
-- **arreba** — sœur, **dit par un homme**
-- **ahizpa** — sœur, **dit par une femme**
+- **anaia** — frère (d'un homme ou d'une femme)
+- **arreba** — sœur **d'un homme**
+- **ahizpa** — sœur **d'une femme**
 
 Ainsi :
 
@@ -86,6 +79,8 @@ Ainsi :
 > **Maialen** dit : *"Nire ahizpa Naia da."* (Ma sœur est Naia.)
 >
 > Egoitz et Maialen disent tous les deux : *"Nire anaia Hodei da."* (Mon frère est Hodei.)
+>
+> Ce qui compte, c'est de qui elle est la sœur, pas qui parle : de la sœur d'Egoitz, tout le monde dit *arreba* ; de celle de Maialen, *ahizpa*.
 
 Cela reflète une distinction très ancienne du basque. Elle n'a pas d'équivalent direct en français et s'apprend par l'usage. Si vous vous trompez au début, ce n'est pas grave — tout le monde vous comprendra.
 

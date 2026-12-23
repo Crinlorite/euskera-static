@@ -114,7 +114,7 @@ O descriere tipică a unui cartier sau sat urmează această ordine:
 1. **Cum este** locul (mărime, caracter): *Nire auzoa txikia eta polita da.*
 2. **Ce se află** și ce nu se află: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Unde este** fiecare lucru important: *Liburutegia plazaren ondoan dago.*
-4. **Unde locuiești tu** și cu cine: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Unde locuiești tu** și lângă cine: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabular pentru descriere
 
@@ -147,7 +147,7 @@ Traducere liberă:
 
 | Întrebare | Tip de răspuns |
 |---|---|
-| ***Non bizi zara?*** | Loc + locativ: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Loc + locativ: *X-(e)n bizi naiz* (nume de loc: *Bilbon*) sau *X-(e)an bizi naiz* (substantive comune: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adjective: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existență: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Da/nu: *Bai, badago / Ez, ez dago tabernarik.* |

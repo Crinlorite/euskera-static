@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: pieszo
-  - eu: kotxez / autoz
-    es: samochodem
-  - eu: autobusez
-    es: autobusem
-  - eu: trenez
-    es: pociągiem
-  - eu: bizikletaz
-    es: rowerem
-  - eu: hegazkinez
-    es: samolotem
-  - eu: itsasontziz
-    es: statkiem
+    - { eu: "oinez", es: "pieszo" }
+    - { eu: "autoz", es: "samochodem" }
+    - { eu: "autobusez", es: "autobusem" }
+    - { eu: "trenez", es: "pociągiem" }
+    - { eu: "bizikletaz", es: "rowerem" }
+    - { eu: "hegazkinez", es: "samolotem" }
+    - { eu: "itsasontziz", es: "statkiem" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Jak powiesz „Jadę autobusem”?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: pieszo
-  - eu: autoz / kotxez
-    es: samochodem
-  - eu: autobusez
-    es: autobusem
-  - eu: trenez
-    es: pociągiem
-  - eu: bizikletaz
-    es: rowerem
-  - eu: motorrez
-    es: motocyklem
-  - eu: hegazkinez
-    es: samolotem
-  - eu: itsasontziz
-    es: statkiem
-  - eu: taxiz
-    es: taksówką
-  - eu: metroz
-    es: metrem
-  - eu: Nola zoaz?
-    es: Jak jedziesz/idziesz?
-  - eu: Zerez zoaz?
-    es: Czym jedziesz/idziesz?
-  - eu: garraiobide
-    es: środek transportu
-  - eu: ibilbide
-    es: trasa / szlak
+    - { eu: "oinez", es: "pieszo" }
+    - { eu: "autoz", es: "samochodem" }
+    - { eu: "autobusez", es: "autobusem" }
+    - { eu: "trenez", es: "pociągiem" }
+    - { eu: "bizikletaz", es: "rowerem" }
+    - { eu: "motorrez", es: "motocyklem" }
+    - { eu: "hegazkinez", es: "samolotem" }
+    - { eu: "itsasontziz", es: "statkiem" }
+    - { eu: "taxiz", es: "taksówką" }
+    - { eu: "metroz", es: "metrem" }
+    - { eu: "Nola zoaz?", es: "Jak jedziesz/idziesz?" }
+    - { eu: "Zerez zoaz?", es: "Czym jedziesz/idziesz?" }
+    - { eu: "garraiobide", es: "środek transportu" }
+    - { eu: "ibilbide", es: "trasa / szlak" }
 ---
 
 Na zakończenie tej jednostki brakuje nam jednego elementu: **jak się poruszasz**. W języku polskim używamy narzędnika („samochodem”, „autobusem”). W języku baskijskim używa się sufiksu **`-z`** (przypadek *narzędnikowy*), który dodaje się do środka transportu i, co zaskakujące, również do słowa oznaczającego „stopę”.
@@ -120,7 +99,7 @@ Obie formy (*Nola* i *Zerez*) są poprawne i często używane. *Nola* jest bardz
 | Środek | Forma z -z | Polski |
 |---|---|---|
 | oin (stopa) | **oinez** | pieszo |
-| kotxe / auto | **kotxez** / **autoz** | samochodem |
+| auto | **autoz** | samochodem |
 | autobus | **autobusez** | autobusem |
 | tren | **trenez** | pociągiem |
 | metro | **metroz** | metrem |
@@ -132,7 +111,7 @@ Obie formy (*Nola* i *Zerez*) są poprawne i często używane. *Nola* jest bardz
 | furgoneta | **furgonetaz** | furgonetką |
 | zaldi (koń) | **zaldiz** | konno |
 
-> Sufiks to **`-z`** po samogłosce i **`-ez`** po spółgłosce (*autobus → autobusez*). W praktyce prawie wszystkie nazwy środków transportu kończą się na samogłoskę, więc podstawowy wzór to: **środek + z**.
+> Sufiks to **`-z`** po samogłosce i **`-ez`** po spółgłosce (*autobus → autobusez*). W praktyce prawie wszystkie nazwy środków transportu kończą się na samogłoskę, więc podstawowy wzór to: **środek + z**. Na ulicy usłyszysz też *kotxez*; Euskaltzaindia zaleca *auto* (*autoz*).
 
 ## Pełne przykłady
 

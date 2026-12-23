@@ -33,11 +33,9 @@ exercises:
   explanation: '*Asteburua* — уикенд, буквално "краят на седмицата".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"В понеделник ходя на фитнес" = ___ kiroldegira noa.'
-  answers:
-  - Astelehenean
-  - astelehenean
-  explanation: '*-(e)an* при дните = "в". *Astelehenean* — "в понеделник".'
+  prompt: "\"В понеделник ходя на спортен комплекс\" = ___ kiroldegira noa."
+  answers: ["Astelehenean", "astelehenean"]
+  explanation: "*-(e)an* при дните = \"в\". *Astelehenean* — \"в понеделник\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Всеки понеделник" = ___'
@@ -105,7 +103,7 @@ exercises:
 | *larunbata* | събота | larun + bata |
 | *igandea* | неделя | исторически празничен ден |
 
-> **Подсказка за запомняне:** думата **aste** (седмица) стои в началото на работните дни. *Astelehen-, astear-, asteazken-* почти изброяват на глас началото, средата и края на седмицата.
+> **Подсказка за запомняне:** думата **aste** (седмица) стои в началото на работните дни. *Astelehen-, astearte-, asteazken-* почти изброяват на глас началото, средата и края на седмицата.
 
 ## "В понеделник" — наставка `-(e)an`
 
@@ -117,7 +115,7 @@ exercises:
 | asteartea | astearte**an** |
 | asteazkena | asteazken**ean** |
 | osteguna | ostegun**ean** |
-| ostirala | ostirale**an** |
+| ostirala | ostiral**ean** |
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
@@ -132,13 +130,13 @@ exercises:
 - *larunbatero* — всяка събота
 - *egunero* — всеки ден
 - *astero* — всяка седмица
-- *astebururo* — всеки уикенд
+- *asteburuero* — всеки уикенд
 
 ## Ден + дейност: примери
 
 | Euskera | Български |
 |---|---|
-| *Astelehenean kiroldegira noa.* | В понеделник ходя на фитнес. |
+| *Astelehenean kiroldegira noa.* | В понеделник ходя на спортен комплекс. |
 | *Asteartean euskara klasea dut.* | Във вторник имам урок по баски. |
 | *Ostiralean parranda egiten dugu.* | В петък излизаме да купонясваме. |
 | *Larunbatean familiaren etxera joango naiz.* | В събота ще отида у семейството. |

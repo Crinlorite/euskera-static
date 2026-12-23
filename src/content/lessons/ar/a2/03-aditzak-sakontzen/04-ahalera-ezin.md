@@ -23,64 +23,44 @@ exercises:
   explanation: '*Zaitezke* هي صيغة *zaitez* في ahalera = "تستطيع (فعل لازم)". *Etor zaitezke* = هل يمكنك المجيء؟'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: تعبير "Ezin dut joan" هو...
+  prompt: "تعبير \"Ezin naiz joan\" هو..."
   options:
-  - أنا لا أذهب
-  - لا أستطيع الذهاب
-  - لن أذهب
-  - لم أذهب
+    - "أنا لا أذهب"
+    - "لا أستطيع الذهاب"
+    - "لن أذهب"
+    - "لم أذهب"
   answer: 1
-  explanation: '*Ezin* + فعل + فعل مساعد = عدم الاستطاعة. *Ezin dut joan* = لا أستطيع الذهاب.'
+  explanation: "*Ezin* + فعل مساعد + فعل = عدم الاستطاعة. والفعل المساعد هو فعل الفعل: *joan* يأتي مع *naiz* ← *Ezin naiz joan* = لا أستطيع الذهاب."
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
-  prompt: أستطيع فعل هذا = Hau egin ___ .
-  answers:
-  - dezaket
-  explanation: '*Dezaket* = "أنا أستطيعه (NOR-NORK ahalera)".'
+  prompt: "أستطيع فعل هذا = Hau egin ___ ."
+  answers: ["dezaket", "ahal dut"]
+  explanation: "*Dezaket* = \"أنا أستطيعه (NOR-NORK ahalera)\". وتصلح أيضًا *ahal dut*: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-  - eu: dezaket
-    es: أستطيع (ـه) [NOR-NORK]
-  - eu: dezakezu
-    es: تستطيع (ـه)
-  - eu: dezake
-    es: يستطيع (ـه)
-  - eu: dezakegu
-    es: نستطيع (ـه)
-  - eu: dezakete
-    es: يستطيعون (ـه)
-  - eu: naiteke
-    es: أستطيع (NOR؛ يذهب، يأتي، يكون)
-  - eu: zaitezke
-    es: تستطيع (NOR)
-  - eu: daiteke
-    es: يستطيع (NOR)
-  - eu: gaitezke
-    es: نستطيع (NOR)
-  - eu: daitezke
-    es: يستطيعون (NOR)
-  - eu: ezin dut
-    es: لا أستطيع (NOR-NORK)
-  - eu: ezin naiz
-    es: لا أستطيع (NOR)
-  - eu: ahal duzu?
-    es: هل تستطيع؟ (صيغة عامية)
+    - { eu: "dezaket", es: "أستطيع (ـه) [NOR-NORK]" }
+    - { eu: "dezakezu", es: "تستطيع (ـه)" }
+    - { eu: "dezake", es: "يستطيع (ـه)" }
+    - { eu: "dezakegu", es: "نستطيع (ـه)" }
+    - { eu: "dezakete", es: "يستطيعون (ـه)" }
+    - { eu: "naiteke", es: "أستطيع (NOR؛ يذهب، يأتي، يكون)" }
+    - { eu: "zaitezke", es: "تستطيع (NOR)" }
+    - { eu: "daiteke", es: "يستطيع (NOR)" }
+    - { eu: "gaitezke", es: "نستطيع (NOR)" }
+    - { eu: "daitezke", es: "يستطيعون (NOR)" }
+    - { eu: "ezin dut", es: "لا أستطيع (NOR-NORK)" }
+    - { eu: "ezin naiz etorri", es: "لا أستطيع المجيء (NOR)" }
+    - { eu: "ahal duzu?", es: "هل تستطيع؟ (صيغة عامية)" }
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-  - eu: Etor zaitezke
-    es: هل يمكنك المجيء؟
-  - eu: Egin dezakezu
-    es: يمكنك فعل ذلك
-  - eu: Ezin dut etorri
-    es: لا أستطيع المجيء
-  - eu: Ezin nintzen joan
-    es: لم أستطع الذهاب
-  - eu: Ahal duzu lagundu?
-    es: هل يمكنك المساعدة؟
-  - eu: Ezin daiteke jakin
-    es: لا يمكن المعرفة
+    - { eu: "Etor zaitezke", es: "هل يمكنك المجيء؟" }
+    - { eu: "Egin dezakezu", es: "يمكنك فعل ذلك" }
+    - { eu: "Ezin naiz etorri", es: "لا أستطيع المجيء" }
+    - { eu: "Ezin nintzen joan", es: "لم أستطع الذهاب" }
+    - { eu: "Lagundu ahal duzu?", es: "هل يمكنك المساعدة؟" }
+    - { eu: "Ezin daiteke jakin", es: "لا يمكن المعرفة" }
 ---
 
 لقول "أستطيع / تستطيع / نستطيع" في اللغة الباسكية، لديك خياران، أحدهما **رسمي** (ahalera مع فعل مساعد خاص) والآخر **عامي** (*ahal* مع فعل مساعد عادي). في المستوى A2، من الأفضل أن تتعرف على كليهما.
@@ -97,14 +77,14 @@ exercises:
 |---|---|
 | هل يمكنك المجيء؟ | *Etorri **ahal zara**?* |
 | هل يمكنني الدخول؟ | *Sartu **ahal naiz**?* |
-| هل يمكنك مساعدتي؟ | *Lagundu **ahal didazu**?* |
+| هل يمكنك رؤيته؟ | *Ikusi **ahal duzu**?* |
 | هل يمكننا التحدث معك؟ | *Hitz egin **ahal dugu** zurekin?* |
 
-> في السجل الكتابي أو الأكثر رسمية، تظهر **ahal izan**: *etorri ahal izango da*، *jakin ahal izan dut*. في الحديث اليومي، تعمل صيغة *ahal* + الفعل المساعد.
+> *Ahal* لا تتغير صيغتها: وللماضي التام والمستقبل تُضاف إليها **izan / izango**: *jakin ahal izan dut* (استطعت أن أعرف)، *etorri ahal izango da* (سيستطيع المجيء). ستراها أدناه.
 
 ## الخيار الثاني: صيغة ahalera "الحقيقية" — *dezaket / naiteke*
 
-هي الصيغة التركيبية لصيغة الإمكان. لها سلسلتان، حسب ما إذا كان الفعل متعديًا أم لازمًا.
+هي صيغة الإمكان بمعناها الدقيق، مع فعل مساعد خاص. لها سلسلتان، حسب ما إذا كان الفعل متعديًا أم لازمًا.
 
 ### الأفعال المتعدية (NOR-NORK): *dezaket*
 
@@ -136,31 +116,31 @@ exercises:
 >
 > *Hori egia izan daiteke.* — قد يكون ذلك صحيحًا.
 
-## الصيغة التركيبية
+## الصيغة مع فعل مساعد الإمكان
 
 | النوع | البنية | مثال |
 |---|---|---|
 | متعدٍ | partizipio (بدون النهاية النهائية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (يمكنك قراءة الكتاب) |
-| لازم | partizipio + *naiteke* إلخ. | *Etor **zaitezke**?* (هل يمكنك المجيء؟) |
+| لازم | اسم المفعول (بدون النهاية النموذجية) + *naiteke* إلخ. | *Etor **zaitezke**?* (هل يمكنك المجيء؟) |
 
-> **ملاحظة إملائية:** في صيغة ahalera، يظهر الـ partizipio "مبتورًا" في بعض الأفعال: *jan → jan*، *egin → egin*، *irakurri → irakur*، *ikusi → ikus*، *etorri → etor*. النهاية -i الأخيرة تسقط. إنها علامة رسمية نموذجية.
+> **جذر الفعل:** في صيغة ahalera، يظهر اسم المفعول "مبتورًا" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية نموذجية.
 
 ## *Ezin* — عدم الاستطاعة
 
 نفي صيغة ahalera له كلمته الخاصة: **ezin**.
 
-> **ezin + partizipioa + فعل مساعد**
+> **ezin + فعل مساعد + فعل**
 
 | العربية | الباسكية |
 |---|---|
-| لا أستطيع المجيء | *Ezin **dut etorri*** (NOR-NORK) أو *Ezin **naiz etorri*** (NOR) |
+| لا أستطيع المجيء | *Ezin **naiz etorri*** |
 | لا أستطيع الذهاب | *Ezin naiz joan* |
 | لا يمكنك فعل ذلك | *Ezin duzu hori egin* |
 | لم أستطع النوم | *Ezin nuen lo egin* |
 | لا يمكن المعرفة | *Ezin da jakin* |
 | لا يمكننا الانتظار | *Ezin dugu itxaron* |
 
-> *Ezin* تتبع الفاعل ويليها الـ partizipio + الفعل المساعد. وهي صيغة شائعة الاستخدام جدًا.
+> تأتي *Ezin* قبل الفعل المساعد (مثل *ez*)، ويبقى الفعل بعده: *ezin naiz joan*. والفعل المساعد هو فعل الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. وهي صيغة شائعة الاستخدام جدًا.
 
 ## في الماضي: *nezakeen / nintekeen / ezin nuen*
 
@@ -177,7 +157,7 @@ exercises:
 ## صيغة الإمكان مقابل الفعل المساعد: ثلاث طرق لقول "يمكنك فعله"
 
 1. **عامية:** *Egin ahal duzu.* — الأكثر طبيعية في الحديث.
-2. **تركيبية:** *Egin dezakezu.* — أكثر رسمية أو كتابية.
+2. **مع فعل مساعد الإمكان:** *Egin dezakezu.* — أكثر رسمية أو كتابية.
 3. **النفي بـ ezin:** *Ezin duzu egin.* — لقول "لا يمكنك فعله".
 
 تتعايش الصيغ الثلاث. في المستوى A2، استخدم الصيغتين الأوليين وتعرف على جميعها.
@@ -192,7 +172,7 @@ exercises:
 
 ## أمثلة يومية
 
-- *Lagundu ahal didazu, mesedez?* — هل يمكنك مساعدتي؟
+- *Lagunduko didazu, mesedez?* — هل تساعدني، من فضلك؟ (لطلب معروف تُستخدم صيغة المستقبل، لا *ahal*)
 - *Bihar ezin naiz etorri.* — غدًا لا أستطيع المجيء.
 - *Hau uler dezaket.* — أستطيع فهم هذا.
 - *Ezin duzu hori egin.* — لا يمكنك فعل ذلك.
@@ -207,4 +187,4 @@ exercises:
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **ملاحظة تعليمية:** في المستوى A2، الأكثر فائدة هو إتقان *ezin dut/naiz* لقول "لا أستطيع" و *ahal duzu?* للسؤال. أما الصيغ التركيبية (*dezaket, naiteke*) فستستوعبها مع القراءة. الوحدة B1 تتعمق فيها.
+> **ملاحظة تعليمية:** في المستوى A2، الأكثر فائدة هو إتقان *ezin dut* / *ezin naiz etorri* لقول "لا أستطيع" و *ahal duzu?* للسؤال. أما صيغ ahalera (*dezaket, naiteke*) فستستوعبها مع القراءة. الوحدة B1 تتعمق فيها.

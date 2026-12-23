@@ -32,10 +32,9 @@ exercises:
   explanation: '*Harrera* = ресепшен (от *hartu*, получать/принимать). Другие варианты: бассейн, кухня и лифт.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: Я забронировал(а) на две ночи = bi gauetarako ___ egin dut.
-  answers:
-  - erreserba
-  explanation: '*Erreserba egin* = сделать бронирование. *Bi gauetarako* = на две ночи (падеж предназначения -rako).'
+  prompt: "Я забронировал(а) на две ночи = bi gautarako ___ egin dut."
+  answers: ["erreserba"]
+  explanation: "*Erreserba egin* = сделать бронирование. *Bi gautarako* = на две ночи (падеж предназначения: с *bi* слово *gau* стоит без артикля, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Во сколько нужно освободить номер? = zer ordutan utzi behar da ___?
@@ -106,9 +105,9 @@ exercises:
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Здравствуйте, я хотел(а) бы забронировать номер на следующие выходные.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Двухместный номер на две ночи, пожалуйста.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Двухместный номер на две ночи, пожалуйста.
 >
-> ***Gosaria barne** dago?* — Завтрак включён?
+> ***Gosaria barne** da?* — Завтрак включён?
 >
 > ***Zenbat da gaua**?* — Сколько стоит одна ночь?
 
@@ -116,7 +115,7 @@ exercises:
 
 ## На ресепшене
 
-> *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
+> *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >
 > *— Bai, hemen dago: gela bikoitza, hiru gau. **Pasaportea edo NANa**, mesedez.*
 >

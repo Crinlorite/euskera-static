@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"Mâine voi merge la sală" =…'
+  prompt: "\"Mâine voi merge la polideportiv\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 'Viitor: *joan + go = joango* + *naiz* (eu). *Kiroldegira* = la sală (sufixul -ra de destinație).'
+  explanation: "Viitor: *joan + go = joango* + *naiz* (eu). *Kiroldegira* = la polideportiv (sufixul -ra de destinație)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"Sâmbătă mă voi întâlni cu Maialen la o cafea" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: agendă
-  - eu: Asteko agenda
-    es: Agenda săptămânii
-  - eu: Zer egingo duzu astelehenean?
-    es: Ce vei face luni?
-  - eu: Kiroldegira joango naiz
-    es: Voi merge la sală
-  - eu: Lagunekin afaltzera joango gara
-    es: Vom merge la cină cu prietenii
-  - eu: Asteburu honetan mendira joango gara
-    es: În acest weekend vom merge la munte
-  - eu: Datorren astean lan asko izango dut
-    es: Săptămâna viitoare voi avea mult de lucru
-  - eu: Ostiralean parranda egingo dugu
-    es: Vineri ieșim în oraș
-  - eu: Bilera dut hamarretan
-    es: Am o ședință la zece
-  - eu: Libre zaude?
-    es: Ești liber(ă)?
-  - eu: Geratuko gara?
-    es: Ne vedem?
+    - { eu: "agenda", es: "agendă" }
+    - { eu: "Asteko agenda", es: "Agenda săptămânii" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Ce vei face luni?" }
+    - { eu: "Kiroldegira joango naiz", es: "Voi merge la polideportiv" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "Vom merge la cină cu prietenii" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "În acest weekend vom merge la munte" }
+    - { eu: "Datorren astean lan asko izango dut", es: "Săptămâna viitoare voi avea mult de lucru" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "Vineri ieșim în oraș" }
+    - { eu: "Bilera dut hamarretan", es: "Am o ședință la zece" }
+    - { eu: "Libre zaude?", es: "Ești liber(ă)?" }
+    - { eu: "Geratuko gara?", es: "Ne vedem?" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ Un răspuns natural ar folosi ziua + viitorul:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Luni voi merge la sală. Marți am curs de bască. Miercuri voi avea o ședință. Joi voi sta liniștit. Vineri vom merge la cină cu prietenii. În weekend vom merge la munte.
+> Luni voi merge la polideportiv. Marți am curs de bască. Miercuri voi avea o ședință. Joi voi sta liniștit. Vineri vom merge la cină cu prietenii. În weekend vom merge la munte.
 
 ## Șablon de bază
 
@@ -109,7 +98,7 @@ Un răspuns natural ar folosi ziua + viitorul:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ Un răspuns natural ar folosi ziua + viitorul:
 
 Citește această agendă inventată și fii atent la marcatorii temporali:
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## Rândul tău: trei răspunsuri model
 
@@ -163,7 +152,7 @@ Citește această agendă inventată și fii atent la marcatorii temporali:
 Trecut    →  Prezent  →  Viitor
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **Notă culturală:** în multe locuri vei vedea afișe de genul *"Asteburu honetan jaiak"* sau *"Datorren ostiralean kontzertua"*. Marcatorii temporali precum *datorren* și *asteburu honetan* apar atât în conversație, cât și pe orice panou informativ din cartier. Când urechea îi recunoaște, devine mult mai ușor să citești strada.

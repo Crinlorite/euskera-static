@@ -48,11 +48,9 @@ exercises:
   explanation: '*Arrandegia* comes from *arrain* (fish). The suffix *-ra* indicates destination: "I''m going to the fishmonger''s".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: The butcher's shop = ___ (full word, singular with article).
-  answers:
-  - harategia
-  - Harategia
-  explanation: From *haragi* (meat) + *-tegi* (place, a variant of *-degi*) + *-a* (the article).
+  prompt: "The butcher's shop = ___ (full word, singular with article)."
+  answers: ["harategia", "Harategia"]
+  explanation: "From *haragi* (meat) + *-tegi* (place; in some words, after *n* or *l*, it is *-degi*) + *-a* (the article)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -100,16 +98,16 @@ When you go shopping in Euskal Herria, each product usually has its own speciali
 | *hipermerkatua* | hypermarket | large stores |
 | *azoka* / *plaza* | market / square | various stalls |
 
-## The hidden clue: *-degi*
+## The hidden clue: *-tegi* / *-degi*
 
-Many shop names end in **-degi**, an old suffix that means "place where there is…":
+Many shop names end in **-tegi** (or **-degi** after *n* or *l*, as in *okindegi* and *arrandegi*), an old suffix that means "place where there is…":
 
 - *ogi* (bread) → **okindegia** (bakery)
 - *haragi* (meat) → **harategia** (butcher's shop)
 - *arrain* (fish) → **arrandegia** (fishmonger's)
 - *gozo* (sweet) → **gozotegia** (pastry shop)
 
-> Once you discover the *-degi* pattern, you'll be able to recognize other shops even if you haven't seen them before.
+> Once you discover the *-tegi* / *-degi* pattern, you'll be able to recognize other shops even if you haven't seen them before.
 
 ## Other useful places
 

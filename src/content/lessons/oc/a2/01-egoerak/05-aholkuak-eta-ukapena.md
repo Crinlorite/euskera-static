@@ -102,7 +102,7 @@ Era forma mès sencilla e era que mès emplegaràs:
 | Non ages pòur | *Ez izan beldurrik* |
 | Non corragues | *Ez korrika egin* |
 
-> Eth partitiu *-rik* apareish damb frequéncia: *ez edan alkohol**ik***, *ez izan beldur**rik***. Equival a "cap de": *ez edan alkoholik* = cap d'alcòl. Lo veeres de passada en A1 e en A2 ja conven reconéisher-lo.
+> Eth partitiu (*-ik* darrèr consonanta, *-rik* darrèr vocau) apareish damb frequéncia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Equival a "cap de": *ez edan alkoholik* = cap d'alcòl. Lo veeres de passada en A1 e en A2 ja conven reconéisher-lo.
 
 ## Imperatiu negatiu enfatic: *ez ezazu*
 

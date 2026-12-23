@@ -20,7 +20,7 @@ exercises:
     prompt: '¿Cuál es el futuro correcto de "egin" (hacer)?'
     options: ['eginko', 'eginen bakarrik', 'egingo', 'egiten']
     answer: 2
-    explanation: 'Los participios acabados en *-n* toman *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* existe en dialecto navarro-labortano, pero el estándar que estudiamos usa *egingo*.)'
+    explanation: 'Los participios acabados en *-n* toman *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, la forma de Navarra e Iparralde, también es correcta en batua; en este curso practicamos *egingo*, la más extendida.)'
   - id: ex-a2-et1-mc3
     type: multiple-choice
     prompt: 'Completa: "Datorren urtean 30 urte ___ ditut."'
@@ -88,7 +88,7 @@ Hasta ahora sabías hablar del presente y del pasado. Esta unidad abre la tercer
 | **-n** | **-go** (la n se conserva) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocal o consonante (lo demás) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota de dialecto:** en Navarra e Iparralde oirás *eginen, joanen* (-en en vez de -go). Es correcto en esos dialectos; en el estándar de este curso usamos **-go**.
+> **Nota de dialecto:** en Navarra e Iparralde oirás *eginen, joanen* (-en en vez de -go). También es batua correcto (norma 85 de Euskaltzaindia); en este curso usamos **-go**, la forma más extendida.
 
 ## Los tres grandes: izan, ukan, egon
 

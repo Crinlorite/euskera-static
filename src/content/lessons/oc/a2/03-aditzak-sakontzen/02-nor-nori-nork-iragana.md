@@ -83,11 +83,11 @@ Eth passat NOR-NORI-NORK seguís era madeisha logica qu'eth present, mès damb m
 
 ## Era formula
 
-> **partizipioa + n-i-NORI-NORK + n** (finau)
+> **partizipioa + NORK + i + NORI + n** (finau) — en passat qui hè va dauant: *n-i-zu-n* (jo t'ac), *zen-i-da-n* (tu m'ac), *z-i-da-n* (eth m'ac), *gen-i-o-n* (nosati li'c), *z-i-o-te-n* (eri li'c)
 
 En comparança damb eth present, çò que cambie ei:
 
-- Era **d-** iniciau passe a **n-** o **z-** (parier que *dut → nuen*).
+- Era marca de qui hè (NORK) passe deth finau ath principi: **n-** (nik), **zen-** (zuk), **gen-** (guk); damb *hark / haiek* apareish **z-** (parier que *dut → nuen*, *du → zuen*).
 - Apareish ua **-n** finau (era marca classica deth passat).
 
 ## Es formes mès utiles entà A2
@@ -118,7 +118,7 @@ Compara present e passat:
 | *digu* | **zigun** | eth/era nos ac |
 | *digute* | **ziguten** | eri/eres nos ac |
 
-> **Patron:** cambie era iniciala (d → n/z), er infix NORI se manten semblant, e ahiges **-n** ath finau.
+> **Patron:** era marca de qui hè passe deth finau ath principi (*dizu**t** → **n**izun*); damb eth/era apareish *z-* (*dio → zion*); er infix NORI se manten semblant (*-t* → *-da-*: *dit → zidan*), e ahiges **-n** ath finau.
 
 ## Concordància damb NOR plurau
 
@@ -173,7 +173,7 @@ Ua narracion A2 mescle es tres patrons:
 
 ## Cèps frequenti
 
-1. **Destria *zion* (li dèc, passat) de *zen* (èra/èsteue, passat).** Sonen semblant; eth contèxt e era preséncia d'objècte + destinatari t'ajude.
+1. **Destria *zion* (auxiliar "li'c", passat: *eman zion* = li dèc) de *zen* (èra/èsteue, passat).** Sonen semblant; eth contèxt e era preséncia d'objècte + destinatari t'ajude.
 2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Damb objècte negat apareish *-rik*: *Ez nion liburu**rik** eman*.
 3. **Entà parlar a nivèu A2** n'as pro damb **nion, zion, zidan, nizun**. Es autes caishes se reconeishen en léger.
 

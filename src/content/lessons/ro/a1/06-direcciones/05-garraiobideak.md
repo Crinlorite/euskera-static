@@ -14,20 +14,13 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-  - eu: oinez
-    es: pe jos
-  - eu: kotxez / autoz
-    es: cu mașina
-  - eu: autobusez
-    es: cu autobuzul
-  - eu: trenez
-    es: cu trenul
-  - eu: bizikletaz
-    es: cu bicicleta
-  - eu: hegazkinez
-    es: cu avionul
-  - eu: itsasontziz
-    es: cu vaporul
+    - { eu: "oinez", es: "pe jos" }
+    - { eu: "autoz", es: "cu mașina" }
+    - { eu: "autobusez", es: "cu autobuzul" }
+    - { eu: "trenez", es: "cu trenul" }
+    - { eu: "bizikletaz", es: "cu bicicleta" }
+    - { eu: "hegazkinez", es: "cu avionul" }
+    - { eu: "itsasontziz", es: "cu vaporul" }
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Cum se spune „Merg cu autobuzul”?
@@ -73,34 +66,20 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-  - eu: oinez
-    es: pe jos
-  - eu: autoz / kotxez
-    es: cu mașina
-  - eu: autobusez
-    es: cu autobuzul
-  - eu: trenez
-    es: cu trenul
-  - eu: bizikletaz
-    es: cu bicicleta
-  - eu: motorrez
-    es: cu motocicleta
-  - eu: hegazkinez
-    es: cu avionul
-  - eu: itsasontziz
-    es: cu barca
-  - eu: taxiz
-    es: cu taxiul
-  - eu: metroz
-    es: cu metroul
-  - eu: Nola zoaz?
-    es: Cum mergi?
-  - eu: Zerez zoaz?
-    es: Cu ce mijloc de transport mergi?
-  - eu: garraiobide
-    es: mijloc de transport
-  - eu: ibilbide
-    es: traseu / itinerar
+    - { eu: "oinez", es: "pe jos" }
+    - { eu: "autoz", es: "cu mașina" }
+    - { eu: "autobusez", es: "cu autobuzul" }
+    - { eu: "trenez", es: "cu trenul" }
+    - { eu: "bizikletaz", es: "cu bicicleta" }
+    - { eu: "motorrez", es: "cu motocicleta" }
+    - { eu: "hegazkinez", es: "cu avionul" }
+    - { eu: "itsasontziz", es: "cu barca" }
+    - { eu: "taxiz", es: "cu taxiul" }
+    - { eu: "metroz", es: "cu metroul" }
+    - { eu: "Nola zoaz?", es: "Cum mergi?" }
+    - { eu: "Zerez zoaz?", es: "Cu ce mijloc de transport mergi?" }
+    - { eu: "garraiobide", es: "mijloc de transport" }
+    - { eu: "ibilbide", es: "traseu / itinerar" }
 ---
 
 Pentru a încheia unitatea, ne lipsește o piesă: **cum te deplasezi**. În română folosim „cu + mijloc de transport” („cu mașina”, „cu autobuzul”). În bască se folosește sufixul **`-z`** (cazul *instrumental*), care se adaugă la mijlocul de transport și, în mod surprinzător, și la cuvântul pentru „picior”.
@@ -120,7 +99,7 @@ Ambele forme (*Nola* și *Zerez*) sunt valide și frecvente. *Nola* este mai gen
 | Mijloc | Forma cu -z | Română |
 |---|---|---|
 | oin (picior) | **oinez** | pe jos |
-| kotxe / auto | **kotxez** / **autoz** | cu mașina |
+| auto | **autoz** | cu mașina |
 | autobus | **autobusez** | cu autobuzul |
 | tren | **trenez** | cu trenul |
 | metro | **metroz** | cu metroul |
@@ -132,7 +111,7 @@ Ambele forme (*Nola* și *Zerez*) sunt valide și frecvente. *Nola* este mai gen
 | furgoneta | **furgonetaz** | cu furgoneta |
 | zaldi (cal) | **zaldiz** | călare |
 
-> Sufixul este **`-z`** după vocală și **`-ez`** după consoană (*autobus → autobusez*). În practică, aproape toate numele de mijloace de transport se termină în vocală, deci formula de bază este: **mijloc + z**.
+> Sufixul este **`-z`** după vocală și **`-ez`** după consoană (*autobus → autobusez*). În practică, aproape toate numele de mijloace de transport se termină în vocală, deci formula de bază este: **mijloc + z**. Pe stradă vei auzi și *kotxez*; Euskaltzaindia recomandă *auto* (*autoz*).
 
 ## Exemple complete
 

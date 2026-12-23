@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (lire) + "dut" (je + objet) = "j''ai lu". Sans le -tzen, cela marque le passé récent.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: Comment dirais-tu « Mikel a pris son petit-déjeuner à la maison » ?
+  prompt: "Comment dirais-tu « Mikel a pris son petit-déjeuner à la maison » ?"
   options:
-  - Mikel etxean gosaldu da
-  - Mikelek etxean gosaldu du
-  - Mikelek etxean gosaltzen du
-  - Mikel etxean gosaltzen da
+    - "Mikelek etxean gosaldu da"
+    - "Mikelek etxean gosaldu du"
+    - "Mikelek etxean gosaltzen du"
+    - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: '*Gosaldu* est transitif (il a un objet implicite : le petit-déjeuner). Le sujet prend la marque NORK (-k) : *Mikelek* ; l''auxiliaire est *du*.'
+  explanation: "En Hegoalde, *gosaldu* est transitif (il a un objet implicite : le petit-déjeuner). Le sujet prend la marque NORK (-k) : *Mikelek* ; l'auxiliaire est *du*. En Iparralde, il va avec *da* et sans -k : *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Nous avons acheté du pain = Ogia erosi ___.

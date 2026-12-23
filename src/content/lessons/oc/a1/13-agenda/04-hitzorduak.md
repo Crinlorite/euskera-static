@@ -99,7 +99,7 @@ Ua agenda viva ei plea de rendètz-vos e compromisi. Aguesta leccion t'ensenhe a
 |---|---|
 | *hitzordua* | rendètz-vos (acòrd d'ora damb quauquarrés) |
 | *bilera* | reünion |
-| *errebisioa* | revision (medica, dentau) |
+| *osasun-azterketa* | revision medica |
 | *medikua* | eth metge |
 | *dentista* | dentista |
 | *kontsulta* | consulta |
@@ -110,7 +110,7 @@ Entà "è X" s'emplegue eth vèrb *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — È reünion.
 - **Hitzordua dut medikuarekin.** — È un rendètz-vos damb eth metge.
-- **Errebisioa du semearekin.** — A ua revision damb eth sòn hilh.
+- **Osasun-azterketa du semearekin.** — A ua revision medica damb eth sòn hilh.
 
 > Se vòs especificar era ora, simplaments l'ahiges ath començament o ath finau: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
@@ -165,12 +165,12 @@ Frases tipiques entà concretar:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Dar excuses damb `-elako`
+## Dar excuses damb `-(e)lako`
 
-Quan refuses quauquarren, çò naturau ei dar era rason damb eth sufix **-elako** (perque):
+Quan refuses quauquarren, çò naturau ei dar era rason damb eth sufix **-(e)lako** (perque), que s'apegue ath vèrb conjugat (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar du**dalako**.* — Non pòdi, **perque** è de trabalhar.
+- *Ezin dut, lan egin behar duda**lako**.* — Non pòdi, **perque** è de trabalhar.
 - *Ezin dut, gaixorik nago**elako**.* — Non pòdi, **perque** soi malaut.
-- *Ezin dut, amarekin egon behar du**dalako**.* — Non pòdi, **perque** è d'èster damb era mia mair.
+- *Ezin dut, amarekin egon behar duda**lako**.* — Non pòdi, **perque** è d'èster damb era mia mair.
 
 > **Nòta culturau:** en *euskaltegis* e contèxtes formali se resèrve *hitzordua* entà rendètz-vos concrèts (metge, perruqueria). Entre amics ei mès naturau emplegar *geratu* + *-ekin*, sense eth mot *hitzordua* sonque que volgues soslinhar qu'ei quauquarren de formau.

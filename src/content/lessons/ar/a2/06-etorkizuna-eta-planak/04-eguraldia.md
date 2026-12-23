@@ -49,10 +49,9 @@ exercises:
   explanation: 'النشرة الجوية تستخدم *egin* في صيغة المستقبل: euria/elurra **egingo du**. لاحظ: الطقس "يفعل" المطر في اللغة الباسكية.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: الجو بارد جدًا = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'الظواهر الجوية مع *egin* في المضارع المعتاد: hotz/bero handia **egiten du** (الجو بارد جدًا/حار جدًا).'
+  prompt: "الجو بارد جدًا = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "الظواهر الجوية مع *egin* في المضارع المعتاد: hotz/bero handia **egiten du** (الجو بارد جدًا/حار جدًا). وللتعبير عن \"الآن تمامًا\" تصلح أيضًا *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ exercises:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

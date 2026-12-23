@@ -130,7 +130,7 @@ exercises:
 السلطات والشوربات والبقوليات شائعة:
 
 - *entsalada mistoa* — سلطة مشكلة
-- *errusiar entsalada* — سلطة روسية
+- *entsalada errusiarra* — سلطة روسية
 - *zopa* — شوربة
 - *porrusalda* — شوربة الكراث والبطاطس
 - *babarrunak* — فاصوليا
@@ -160,7 +160,8 @@ exercises:
 
 ## Edariak (المشروبات)
 
-- *ardo gorria / beltza* — نبيذ أحمر
+- *ardo beltza* — نبيذ أحمر
+- *ardo gorria* — نبيذ وردي أو كلاريت
 - *ardo zuria* — نبيذ أبيض
 - *garagardoa* — بيرة
 - *sagardoa* — سيدر التفاح

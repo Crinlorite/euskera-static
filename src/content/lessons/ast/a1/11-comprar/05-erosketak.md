@@ -36,47 +36,31 @@ exercises:
   explanation: 'Cola negación + oxetu indefiníu úsase''l partitivu *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: '"¿Cuántu ye too?" = Zenbat da ___?'
-  answers:
-  - dena
-  explanation: '*Dena* significa "too".'
+  prompt: "\"¿Cuántu ye too?\" = Zenbat da ___?"
+  answers: ["dena", "denera"]
+  explanation: "*Dena* significa \"too\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: 'Pa entrugar si tienen un productu: "¿Tienen lleche?" = Esne___ ba(d)aukazue?'
-  answers:
-  - rik
-  explanation: Entruga d'esistencia con oxetu indefiníu = partitivu **-rik** (esne**rik**).
+  prompt: "Pa entrugar si tienen un productu: \"¿Tienen lleche?\" = Esne___ badaukazue?"
+  answers: ["rik"]
+  explanation: "Entruga d'esistencia con oxetu indefiníu = partitivu **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-  - eu: erosketa-zerrenda
-    es: llista de la compra
-  - eu: Zer behar dugu?
-    es: ¿Qué necesitamos?
-  - eu: Ez dago ogirik
-    es: Nun hai pan
-  - eu: Esnerik ba(d)aukazue?
-    es: ¿Tenéis lleche?
-  - eu: Bai, badago
-    es: Sí, hai
-  - eu: Ez, ez dago
-    es: Non, nun hai
-  - eu: Erosketak egitera noa
-    es: Voi facer la compra
-  - eu: barazkiak
-    es: verdures
-  - eu: frutak
-    es: frutes
-  - eu: haragia
-    es: carne
-  - eu: arraina
-    es: pexe
-  - eu: esnea
-    es: lleche
-  - eu: ogia
-    es: pan
-  - eu: arrautzak
-    es: güevos
+    - { eu: "erosketa-zerrenda", es: "llista de la compra" }
+    - { eu: "Zer behar dugu?", es: "¿Qué necesitamos?" }
+    - { eu: "Ez dago ogirik", es: "Nun hai pan" }
+    - { eu: "Esnerik badaukazue?", es: "¿Tenéis lleche?" }
+    - { eu: "Bai, badago", es: "Sí, hai" }
+    - { eu: "Ez, ez dago", es: "Non, nun hai" }
+    - { eu: "Erosketak egitera noa", es: "Voi facer la compra" }
+    - { eu: "barazkiak", es: "verdures" }
+    - { eu: "frutak", es: "frutes" }
+    - { eu: "haragia", es: "carne" }
+    - { eu: "arraina", es: "pexe" }
+    - { eu: "esnea", es: "lleche" }
+    - { eu: "ogia", es: "pan" }
+    - { eu: "arrautzak", es: "güevos" }
 - id: ex-eros-mp
   type: match-pairs
   pairs:
@@ -115,14 +99,14 @@ Pa entrugar si una tienda tien un productu, usa'l **partitivu `-rik`**:
 
 - *Ogi**rik** baduzu?* — ¿Tienes pan?
 - *Sagar**rik** ba al duzue?* — ¿Tenéis mazanes?
-- *Esne**rik** behar dugu.* — Necesitamos lleche.
+- *Esne**rik** behar al dugu?* — ¿Necesitamos lleche?
 
 Y pa dicir que NUN hai:
 
 - *Ez dago ogi**rik**.* — Nun hai pan.
 - *Ez daukat sagar**rik**.* — Nun tengo mazanes.
 
-> El partitivu `-rik` úsase siempre con cantidaes indefiníes y en negación. La forma del productu va ensin artículu (*ogi**rik***, non *ogiarik*).
+> El partitivu `-rik` úsase con coses indefiníes en preguntes y en negaciones; al afirmar vuélvese al artículu (*Esnea behar dugu* — "necesitamos lleche"). La forma del productu va ensin artículu (*ogi**rik***, non *ogiarik*).
 
 ## Repartir la compra ente tiendes
 

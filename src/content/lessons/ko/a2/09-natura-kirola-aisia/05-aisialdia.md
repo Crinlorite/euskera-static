@@ -38,10 +38,9 @@ exercises:
   explanation: '*Sarrera* = 입장권 (어떤 장소의 물리적인 ''입구''라는 뜻도 있습니다). Kontzertu**rako** = 콘서트를 위해 (목적격).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: 공연은 몇 시에 시작하나요? = zer ordutan ___ da emanaldia?
-  answers:
-  - hasten
-  explanation: '*Hasi*(시작하다)의 현재 시제형은 hasten da입니다. *Emanaldia* = 공연/상영.'
+  prompt: "공연은 몇 시에 시작하나요? = zer ordutan ___ da emanaldia?"
+  answers: ["hasten", "hasiko"]
+  explanation: "*Hasi*(시작하다)의 현재 시제형은 hasten da입니다. *Emanaldia* = 공연/상영."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

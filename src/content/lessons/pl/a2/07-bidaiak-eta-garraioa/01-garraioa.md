@@ -76,18 +76,12 @@ exercises:
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
-  - eu: trenez
-    es: pociągiem
-  - eu: autobusez
-    es: autobusem
-  - eu: hegazkinez
-    es: samolotem
-  - eu: kotxez
-    es: samochodem
-  - eu: oinez
-    es: pieszo
-  - eu: bizikletaz
-    es: rowerem
+    - { eu: "trenez", es: "pociągiem" }
+    - { eu: "autobusez", es: "autobusem" }
+    - { eu: "hegazkinez", es: "samolotem" }
+    - { eu: "autoz", es: "samochodem" }
+    - { eu: "oinez", es: "pieszo" }
+    - { eu: "bizikletaz", es: "rowerem" }
 ---
 
 Zaczynamy rozdział o podróżowaniu. Pierwszy przystanek: **środki transportu** i czasowniki, których z nimi używamy. Z przypadkiem instrumentalnym *-z*, który znasz już z poziomu A1, powiedzenie „pociągiem” lub „rowerem” to kwestia dodania przyrostka.
@@ -100,7 +94,7 @@ Zaczynamy rozdział o podróżowaniu. Pierwszy przystanek: **środki transportu*
 | Autobus | *autobusa* | *autobusez* |
 | Samolot | *hegazkina* | *hegazkinez* |
 | Statek | *itsasontzia* | *itsasontziz* |
-| Samochód | *kotxea / autoa* | *kotxez / autoz* |
+| Samochód | *autoa* (coloquial: *kotxea*) | *autoz* |
 | Rower | *bizikleta* | *bizikletaz* |
 | Pieszo | — | *oinez* |
 

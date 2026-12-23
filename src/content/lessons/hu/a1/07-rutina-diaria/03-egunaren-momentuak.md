@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = reggel, délelőtt; az "-ean" helyhatározó esettel: "reggel, délelőtt".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: 'Azt szeretnéd mondani: "reggel nyolckor". Hogyan mondod?'
+  prompt: "Azt szeretnéd mondani: \"reggel nyolc óra\". Hogyan mondod?"
   options:
-  - zortziak goizean
-  - goizeko zortziak
-  - goiz zortziak
-  - zortzi goizeko
+    - "zortziak goizean"
+    - "goizeko zortziak"
+    - "goiz zortziak"
+    - "zortzi goizeko"
   answer: 1
-  explanation: 'A délelőtt/délután pontosításához a napszakot az "-(e)ko" toldalékkal az óra elé tesszük: *goizeko zortziak* (reggel nyolc óra).'
+  explanation: "A délelőtt/délután pontosításához a napszakot az \"-(e)ko\" toldalékkal az óra elé tesszük: *goizeko zortziak* (reggel nyolc óra)."
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Délután = ___ (írd be a teljes szót).

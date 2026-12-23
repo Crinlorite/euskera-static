@@ -41,14 +41,14 @@ exercises:
   explanation: '"Jo ezkerrera" (skręć w lewo) + lokalizacja z "-an": "semaforoan" (na światłach).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: '"Zeharkatu" oznacza…'
+  prompt: "\"Zeharkatu\" oznacza…"
   options:
-  - iść prosto
-  - przechodzić (przez ulicę)
-  - skręcać
-  - wchodzić na górę
+    - "iść prosto"
+    - "przechodzić (przez ulicę)"
+    - "skręcać"
+    - "wchodzić na górę"
   answer: 1
-  explanation: Od "zehar" (przez). "Zeharkatu kalea / zebrabidea" = przejść przez ulicę / przejście dla pieszych.
+  explanation: "Od \"zehar\" (przez). \"Zeharkatu kalea / zebra-bidea\" = przejść przez ulicę / przejście dla pieszych."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Idź prosto = ___ aurrera.
@@ -71,46 +71,26 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-  - eu: ezkerra
-    es: lewo
-  - eu: eskuina
-    es: prawo
-  - eu: aurrera
-    es: do przodu
-  - eu: atzera
-    es: do tyłu
-  - eu: jo ezkerrera
-    es: skręć w lewo
-  - eu: jo eskuinera
-    es: skręć w prawo
-  - eu: segi aurrera
-    es: idź prosto
-  - eu: jarraitu zuzen
-    es: kontynuuj prosto
-  - eu: zeharkatu
-    es: przejść przez
-  - eu: zebrabidea
-    es: przejście dla pieszych
-  - eu: semaforoa
-    es: sygnalizacja świetlna
-  - eu: bidegurutzea
-    es: skrzyżowanie
-  - eu: errepidea
-    es: droga
-  - eu: kalea
-    es: ulica
-  - eu: aldapa
-    es: wzniesienie
-  - eu: eskailerak
-    es: schody
-  - eu: igo
-    es: iść w górę
-  - eu: jaitsi
-    es: iść w dół
-  - eu: gertu
-    es: blisko
-  - eu: urrun
-    es: daleko
+    - { eu: "ezkerra", es: "lewo" }
+    - { eu: "eskuina", es: "prawo" }
+    - { eu: "aurrera", es: "do przodu" }
+    - { eu: "atzera", es: "do tyłu" }
+    - { eu: "jo ezkerrera", es: "skręć w lewo" }
+    - { eu: "jo eskuinera", es: "skręć w prawo" }
+    - { eu: "segi aurrera", es: "idź prosto" }
+    - { eu: "jarraitu zuzen", es: "kontynuuj prosto" }
+    - { eu: "zeharkatu", es: "przejść przez" }
+    - { eu: "zebra-bidea", es: "przejście dla pieszych" }
+    - { eu: "semaforoa", es: "sygnalizacja świetlna" }
+    - { eu: "bidegurutzea", es: "skrzyżowanie" }
+    - { eu: "errepidea", es: "droga" }
+    - { eu: "kalea", es: "ulica" }
+    - { eu: "aldapa", es: "wzniesienie" }
+    - { eu: "eskailerak", es: "schody" }
+    - { eu: "igo", es: "iść w górę" }
+    - { eu: "jaitsi", es: "iść w dół" }
+    - { eu: "gertu", es: "blisko" }
+    - { eu: "urrun", es: "daleko" }
 ---
 
 Gdy ktoś pyta cię, jak gdzieś dotrzeć — lub gdy sam się zgubisz i pytasz o drogę — potrzebujesz garści czasowników w trybie rozkazującym i przysłówków kierunku. W tej lekcji zebraliśmy to, co najważniejsze.
@@ -153,8 +133,8 @@ W języku baskijskim, twierdzący tryb rozkazujący czasowników ruchu jest bard
 |---|---|
 | *semaforoa* | sygnalizacja świetlna |
 | *bidegurutzea* | skrzyżowanie |
-| *zebrabidea* | przejście dla pieszych |
-| *biribilgunea* / *errotonda* | rondo |
+| *zebra-bidea* | przejście dla pieszych |
+| *biribilgunea* | rondo |
 | *aldapa* | wzniesienie |
 | *eskailerak* | schody |
 | *zubia* | most |
@@ -165,7 +145,7 @@ W języku baskijskim, twierdzący tryb rozkazujący czasowników ruchu jest bard
 
 - **Jo ezkerrera bidegurutzean.** — Skręć w lewo na skrzyżowaniu.
 - **Segi aurrera semaforora arte.** — Idź prosto aż do świateł.
-- **Zeharkatu zebrabidea.** — Przejdź przez przejście dla pieszych.
+- **Zeharkatu zebra-bidea.** — Przejdź przez przejście dla pieszych.
 - **Igo eskailerak eta sartu eraikinean.** — Wejdź po schodach i wejdź do budynku.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Zejdź ze wzniesienia, a potem skręć w prawo.
 - **Egin atzera; gehiegi joan zara.** — Wróć się; poszedłeś/poszłaś za daleko.
@@ -180,4 +160,4 @@ W języku baskijskim, twierdzący tryb rozkazujący czasowników ruchu jest bard
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Tak, bardzo blisko. Pięć minut pieszo.
 
-> **Wskazówka:** wiele wskazówek ma stały schemat: tryb rozkazujący (*jo*, *segi*, *zeharkatu*) + miejsce z przyrostkiem (*ezkerrera*, *semaforora*, *zebrabidea*). Jeśli zapamiętasz ten schemat, możesz tworzyć długie instrukcje, łącząc elementy.
+> **Wskazówka:** wiele wskazówek ma stały schemat: tryb rozkazujący (*jo*, *segi*, *zeharkatu*) + miejsce z przyrostkiem (*ezkerrera*, *semaforora*, *zebra-bidea*). Jeśli zapamiętasz ten schemat, możesz tworzyć długie instrukcje, łącząc elementy.

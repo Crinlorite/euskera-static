@@ -90,7 +90,7 @@ La fórmula básica es **(referencia)-(r)en + posición**. La referencia toma el
 | **elizaren atzean** | detrás de la iglesia |
 | **parkearen ondoan** | al lado del parque |
 | **kutxaren barruan** | dentro de la caja |
-| **bi mendien artean** | entre dos montes |
+| **bi mendien artean** | entre los dos montes |
 
 Patrón: la referencia va primero, **luego** la posición. Es exactamente al revés que el castellano.
 
@@ -104,7 +104,7 @@ Patrón: la referencia va primero, **luego** la posición. Es exactamente al rev
 
 ## Adverbios de lugar: hemen / hor / han
 
-Para señalar de forma rápida hay tres adverbios — y, ojo, son **tres distancias**, no dos como el castellano:
+Para señalar de forma rápida hay tres adverbios — son **tres distancias**, las mismas que en castellano (*aquí / ahí / allí*):
 
 | Euskera | Castellano | Cuándo |
 |---|---|---|

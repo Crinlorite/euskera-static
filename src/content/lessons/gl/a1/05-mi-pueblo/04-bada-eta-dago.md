@@ -35,10 +35,9 @@ exercises:
   explanation: '"Ez dago + X-rik" = "non hai X". O partitivo -rik úsase con substantivos indefinidos en negación.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: Si, hai = Bai, ___.
-  answers:
-  - badago
-  explanation: '"Badago" = "bai dago" fundidos: resposta afirmativa típica a "ba al dago…?".'
+  prompt: "Si, hai = Bai, ___."
+  answers: ["badago", "badaude", "bada"]
+  explanation: "\"Badago\" = \"bai dago\" fundidos: resposta afirmativa típica a \"ba al dago…?\". Tamén valen \"badaude\" (se son varios) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Negación: Aquí non hai panadaría = Hemen ez dago okindegi___.'
@@ -46,14 +45,14 @@ exercises:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Diferenza clave entre "dago" e "badago":'
+  prompt: "Diferenza clave entre \"dago\" e \"badago\":"
   options:
-  - dago = está; badago = hai? ou Si, hai
-  - non hai diferenza
-  - dago é presente, badago é pasado
-  - badago é só plural
+    - "dago = está; badago = hai? ou Si, hai"
+    - "non hai diferenza"
+    - "dago é presente, badago é pasado"
+    - "badago é só plural"
   answer: 0
-  explanation: '"Dago" é a forma neutra "está". "Bada(go)" engade o matiz de existir/haber; tipicamente en preguntas (Ba al dago?) e respostas afirmativas (Bai, badago).'
+  explanation: "\"Dago\" é a forma neutra \"está\". \"Ba-\" é un \"si\" pegado ao verbo; por iso aparece en preguntas de si ou non (Ba al dago?) e en respostas afirmativas (Bai, badago), tan frecuentes ao dicir se hai algo."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,13 +91,13 @@ exercises:
     es: Onde está o bar?
 ---
 
-Son dúas ideas distintas: **existir** ("hai unha farmacia no barrio?") e **localizarse** ("a farmacia está na rúa Maior"). O éuscaro distingue moi claramente estas dúas cousas, e é algo que convén fixar pronto.
+En galego usamos dous verbos distintos, "haber" e "estar", para dúas ideas: **existir** ("hai unha farmacia no barrio?") e **localizarse** ("a farmacia está na rúa Maior"). O éuscaro usa o mesmo verbo, *egon*, para as dúas, pero distíngueas moi claramente pola forma da frase, e é algo que convén fixar pronto.
 
 ## Existir vs estar
 
 | Idea | Patrón en éuscaro | Exemplo |
 |---|---|---|
-| **Existir** ("hai") | **bada(go)** + substantivo en partitivo | *Auzoan **badago** tabernarik?* — Hai algún bar no barrio? |
+| **Existir** ("hai") | **bada(go)** + substantivo (en partitivo ao preguntar; con *bat* ou un número ao afirmar) | *Auzoan **badago** tabernarik?* — Hai algún bar no barrio? |
 | **Estar** (localizarse) | substantivo concreto + lugar + **dago** | *Taberna kalean **dago***. — O bar está na rúa. |
 
 Cando preguntas se algo **existe** (non onde está, senón se o hai), usa o patrón con **bada(go)**.
@@ -166,4 +165,4 @@ Unha vez che confirman que existe, o natural é preguntar **onde está**, e aí 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truco mnemotécnico:** para *existir* pensa "**ba**" (= "hai") + dago/daude. Para *estar* pensa só en *dago*/*daude* normais. E o `-rik` aparece case sempre que digas ou preguntes por algo de forma indefinida.
+> **Truco mnemotécnico:** para *existir* pensa "**ba**" (un "si" pegado ao verbo: *badago* = "si hai") + dago/daude. Para *estar* pensa só en *dago*/*daude* normais. E o `-rik` aparece ao preguntar e ao negar, sempre co verbo en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); ao afirmar úsase *bat* ou un número (*taberna bat badago*).

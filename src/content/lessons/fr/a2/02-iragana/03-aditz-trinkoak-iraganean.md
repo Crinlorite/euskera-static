@@ -97,9 +97,9 @@ Pour les six verbes synthétiques clés, voici comment se présente le passé à
 | *eduki* (avoir) | daukat | **neukan** | **zeukan** |
 | *jakin* (savoir) | dakit | **nekien** | **zekien** |
 
-> Ce qu'ils ont en commun : ils commencent par **n-** (je) ou **z-** (3ème personne, tu de vouvoiement ou vous) et se terminent par **-en**. C'est le modèle général du passé synthétique.
+> Ce qu'ils ont en commun : ils commencent par **n-** (je) ou **z-** (3ème personne, tu de vouvoiement ou vous) et se terminent par **-n**, la marque du passé : presque toujours **-en** (*nentorren, nengoen, nekien*) et **-an** quand la racine se termine en *-a* (*nindoan, neukan*). C'est le modèle général du passé synthétique.
 
-## *Joan* (aller) — passé complet
+## *Joan* (aller)
 
 | Pronom | Forme | Français |
 |---|---|---|
@@ -159,6 +159,6 @@ D'autres verbes synthétiques NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) app
 
 ## Mini-texte
 
-> *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
+> *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
 > **Note pédagogique :** il n'est pas nécessaire de maîtriser toutes les formes synthétiques au niveau A2. L'important est de les **reconnaître** quand elles apparaissent et de maîtriser au moins *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Le reste viendra avec la lecture.

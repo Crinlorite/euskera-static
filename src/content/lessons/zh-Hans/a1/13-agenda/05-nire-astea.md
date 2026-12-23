@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: '"明天我会去健身房" =…'
+  prompt: "\"明天我会去体育中心\" =…"
   options:
-  - Bihar kiroldegira joan naiz
-  - Bihar kiroldegira joango naiz
-  - Bihar kiroldegian nago
-  - Kiroldegira bihar dut
+    - "Bihar kiroldegira joan naiz"
+    - "Bihar kiroldegira joango naiz"
+    - "Bihar kiroldegian nago"
+    - "Kiroldegira bihar dut"
   answer: 1
-  explanation: 将来时：*joan + go = joango* + *naiz* (我)。*Kiroldegira* = 去健身房（后缀 -ra 表示目的地）。
+  explanation: "将来时：*joan + go = joango* + *naiz* (我)。*Kiroldegira* = 去体育中心（后缀 -ra 表示目的地）。"
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"周六我将和 Maialen 见面喝咖啡" =…'
@@ -49,28 +49,17 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-  - eu: agenda
-    es: 日程
-  - eu: Asteko agenda
-    es: 一周日程
-  - eu: Zer egingo duzu astelehenean?
-    es: 你周一要做什么？
-  - eu: Kiroldegira joango naiz
-    es: 我会去健身房
-  - eu: Lagunekin afaltzera joango gara
-    es: 我们会和朋友们去吃晚饭
-  - eu: Asteburu honetan mendira joango gara
-    es: 这个周末我们会去爬山
-  - eu: Datorren astean lan asko izango dut
-    es: 下周我有很多工作
-  - eu: Ostiralean parranda egingo dugu
-    es: 周五我们会出去玩
-  - eu: Bilera dut hamarretan
-    es: 我十点有个会
-  - eu: Libre zaude?
-    es: 你有空吗？
-  - eu: Geratuko gara?
-    es: 我们见面吗？
+    - { eu: "agenda", es: "日程" }
+    - { eu: "Asteko agenda", es: "一周日程" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "你周一要做什么？" }
+    - { eu: "Kiroldegira joango naiz", es: "我会去体育中心" }
+    - { eu: "Lagunekin afaltzera joango gara", es: "我们会和朋友们去吃晚饭" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "这个周末我们会去爬山" }
+    - { eu: "Datorren astean lan asko izango dut", es: "下周我有很多工作" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "周五我们会出去玩" }
+    - { eu: "Bilera dut hamarretan", es: "我十点有个会" }
+    - { eu: "Libre zaude?", es: "你有空吗？" }
+    - { eu: "Geratuko gara?", es: "我们见面吗？" }
 - id: ex-nast-mp
   type: match-pairs
   pairs:
@@ -98,7 +87,7 @@ exercises:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> 周一我会去健身房。周二我有巴斯克语课。周三我会有个会。周四我会休息一下。周五我们会和朋友们去吃晚饭。周末我们会去爬山。
+> 周一我会去体育中心。周二我有巴斯克语课。周三我会有个会。周四我会休息一下。周五我们会和朋友们去吃晚饭。周末我们会去爬山。
 
 ## 基本模板
 
@@ -109,7 +98,7 @@ exercises:
 | *Astelehenean...* | *...kiroldegira joango naiz* |
 | *Asteartean...* | *...lan egingo dut* |
 | *Asteazkenean...* | *...amarekin geratuko naiz* |
-| *Ostegunean...* | *...filma bat ikusiko dut* |
+| *Ostegunean...* | *...film bat ikusiko dut* |
 | *Ostiralean...* | *...lagunekin aterako naiz* |
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
@@ -134,7 +123,7 @@ exercises:
 
 阅读这个虚构的日程安排，并注意其中的时间标记：
 
-> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai filma bat ikusiko dut.*
+> *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
 ## 轮到你了：三个示范回答
 
@@ -163,7 +152,7 @@ exercises:
 过去      →  现在      →  将来
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
-ikusi dut    ikusten dut    ikusiko dut
+ikusi nuen   ikusten dut    ikusiko dut
 ```
 
 > **文化小贴士：**在很多地方，你会看到类似 *"Asteburu honetan jaiak"* 或 *"Datorren ostiralean kontzertua"* 这样的海报。像 *datorren* 和 *asteburu honetan* 这样的时间标记，不仅出现在对话中，也出现在社区的任何信息板上。当你的耳朵能识别它们时，看懂街上的信息就会变得容易得多。

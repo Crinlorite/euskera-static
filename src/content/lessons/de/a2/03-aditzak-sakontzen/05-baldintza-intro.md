@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" bedeutet...'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\" hier bedeutet \"banaiz\"..."
   options:
-  - Ich bin (irgendwo / in einem Zustand)
-  - Ich bin
-  - Wenn ich bin
-  - Ich bin nicht
+    - "Ich bin (irgendwo / in einem Zustand)"
+    - "Ich bin"
+    - "Wenn ich bin"
+    - "Ich bin nicht"
   answer: 2
-  explanation: 'Das Präfix *ba-* vor dem Verb führt im richtigen Kontext eine Bedingung ein: *banaiz* = „wenn ich bin“. Die andere Verwendung von *ba-* (als bekräftigende Bejahung „ja, ich bin“) kommt in anderen Kontexten vor.'
+  explanation: "Das Präfix *ba-* vor dem Verb führt im richtigen Kontext eine Bedingung ein: *banaiz* = „wenn ich bin“. Die andere Verwendung von *ba-* (als bekräftigende Bejahung „ja, ich bin“) kommt in anderen Kontexten vor."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" bedeutet...'

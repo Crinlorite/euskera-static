@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '"Banaiz" maanaam mooy…'
+  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": fii \"banaiz\" maanaam mooy…"
   options:
-  - Maa ngi ni nii léegi
-  - Man, ma nekk
-  - Bu ma nekk
-  - Nekkuma
+    - "Maa ngi ni nii léegi"
+    - "Man, ma nekk"
+    - "Bu ma nekk"
+    - "Nekkuma"
   answer: 2
-  explanation: '*Ba-* bu taq ci jëf bi, bu kontek bi baaxee, mooy ubbi kondisyon: *banaiz* = "bu ma nekk". Beneen jëf ci *ba-* (dëggal bu metti "waaw, ma nekk") feeñ na ci yeneen kontek.'
+  explanation: "*Ba-* bu taq ci jëf bi, bu kontek bi baaxee, mooy ubbi kondisyon: *banaiz* = \"bu ma nekk\". Beneen jëf ci *ba-* (dëggal bu metti \"waaw, ma nekk\") feeñ na ci yeneen kontek."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" maanaam mooy…'

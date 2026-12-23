@@ -32,10 +32,9 @@ exercises:
   explanation: '*Gustatzen zait* + глагол с *-tzea*: (asko) gustatzen zait sukalda**tzea**. Последното бърка NOR-NORI (zait, не naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
-  prompt: Обичам да снимам = argazkiak ___ gustatzen zait.
-  answers:
-  - ateratzea
-  explanation: Atera → atera**tzea** (снимането). С gustatzen zait глаголът е субстантивиран с -tzea.
+  prompt: "Обичам да снимам = argazkiak ___ gustatzen zait."
+  answers: ["ateratzea", "egitea"]
+  explanation: "Atera → atera**tzea** (снимането). С gustatzen zait глаголът е субстантивиран с -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Любимото ми хоби е да пътувам = nire ___ gogokoena bidaiatzea da.
@@ -121,7 +120,7 @@ exercises:
 | Да рисувам с бои / да рисувам | *margotzea / marraztea* |
 | Да пътувам | *bidaiatzea* |
 | Да се грижа за градината | *baratzea zaintzea* |
-| Видеоигрите | *bideo-jokoak* |
+| Видеоигрите | *bideojokoak* |
 | Да шия / да плета | *jostea / puntua egitea* |
 
 ## Да питаш и да се хвалиш

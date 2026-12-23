@@ -48,10 +48,9 @@ exercises:
   explanation: 'Prezent + -nean: egiten du → egiten du**enean** (când plouă). *-n*-ul de ieri + *-ean*-ul de azi: piesele se potrivesc.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: După cină, ieșim la plimbare = afaldu ___, paseatzera ateratzen gara.
-  answers:
-  - ondoren
-  explanation: 'Participiu + *ondoren* = după…: afaldu ondoren. (Este valabil și *afaldu eta gero*.)'
+  prompt: "După cină, ieșim la plimbare = afaldu ___, paseatzera ateratzen gara."
+  answers: ["ondoren", "eta gero", "ostean"]
+  explanation: "Participiu + *ondoren* = după…: afaldu ondoren. (Este valabil și *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -133,7 +132,7 @@ Se construiește pe **-n**-ul pe care l-ai învățat ieri la *zehar-galderak* (
 
 ## Bonusul: BITARTEAN (în timp ce)
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — În timp ce copilul doarme, bunicii beau cafea.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — În timp ce copilul doarme, bunicii beau cafea.
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — În timp ce te pregătești, eu scot mașina.
 

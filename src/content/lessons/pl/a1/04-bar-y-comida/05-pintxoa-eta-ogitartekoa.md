@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — zapożyczone z hiszpańskiego „plato combinado”, prawie bez adaptacji.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Dla mnie porcja sera = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = porcja; z *bat* traci `-a`. Forma "gazta razioa" (porcja sera) jest poprawna.'
+  prompt: "Dla mnie porcja sera = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = porcja; z *bat* traci `-a`. Forma \"gazta errazioa\" (porcja sera) jest poprawna."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: pintxo (mała przekąska)
-  - eu: ogitartekoa
-    es: kanapka
-  - eu: plater konbinatua
-    es: danie kombinowane
-  - eu: razioa
-    es: porcja
-  - eu: tortilla pintxoa
-    es: pintxo z tortillą
-  - eu: gilda
-    es: gilda (typowa szaszłyczka)
-  - eu: tortilla ogitartekoa
-    es: kanapka z tortillą
-  - eu: gazta ogitartekoa
-    es: kanapka z serem
-  - eu: urdaiazpiko ogitartekoa
-    es: kanapka z szynką
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra (cienka kiełbaska)
-  - eu: antxoa
-    es: anchois
-  - eu: Niretzat pintxo bat
-    es: Dla mnie jedno pintxo
-  - eu: Razio bat hartuko dugu
-    es: Weźmiemy porcję
+    - { eu: "pintxoa", es: "pintxo (mała przekąska)" }
+    - { eu: "ogitartekoa", es: "kanapka" }
+    - { eu: "plater konbinatua", es: "danie kombinowane" }
+    - { eu: "errazioa", es: "porcja" }
+    - { eu: "tortilla pintxoa", es: "pintxo z tortillą" }
+    - { eu: "gilda", es: "gilda (typowa szaszłyczka)" }
+    - { eu: "tortilla ogitartekoa", es: "kanapka z tortillą" }
+    - { eu: "gazta ogitartekoa", es: "kanapka z serem" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "kanapka z szynką" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra (cienka kiełbaska)" }
+    - { eu: "antxoa", es: "anchois" }
+    - { eu: "Niretzat pintxo bat", es: "Dla mnie jedno pintxo" }
+    - { eu: "Errazio bat hartuko dugu", es: "Weźmiemy porcję" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: pintxo
-  - eu: ogitartekoa
-    es: kanapka (bagietka)
-  - eu: plater konbinatua
-    es: danie zestawowe
-  - eu: razioa
-    es: porcja
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: ser
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "pintxo" }
+    - { eu: "ogitartekoa", es: "kanapka (bagietka)" }
+    - { eu: "plater konbinatua", es: "danie zestawowe" }
+    - { eu: "errazioa", es: "porcja" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "ser" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 Wspaniała kultura baskijskich barów kręci się wokół trzech głównych formatów: **pintxo** (małe, barowe), **ogitarteko** (kanapka) oraz **plater konbinatua** (danie kombinowane). Wiedza o tym, jak zamawiać ich warianty, pozwoli ci zjeść w każdym miejscu.
@@ -107,7 +83,7 @@ Wspaniała kultura baskijskich barów kręci się wokół trzech głównych form
 | *pintxoa* | przekąska / tapa | małe, barowe |
 | *ogitartekoa* | kanapka | średnie, w chlebie |
 | *plater konbinatua* | danie kombinowane | pełny posiłek |
-| *razioa* | porcja | do podziału |
+| *errazioa* | porcja | do podziału |
 
 > **Ogitarteko** dosłownie oznacza „to, co między chlebami”: *ogi* (chleb) + *arte* (między) + *-ko*. To tradycyjna kanapka, ale zrobiona z dobrego baskijskiego chleba i z obfitym nadzieniem.
 
@@ -132,7 +108,7 @@ Formuła to: **deskryptor + format + bat (mesedez)**. Deskryptor (to, co jest w 
 
 - *Tortilla **pintxo bat**, mesedez.* — Poproszę jedno pintxo z tortillą.
 - *Gazta **ogitartekoa**, mesedez.* — Poproszę kanapkę z serem.
-- *Txistorra **razio bat** hartuko dugu.* — Weźmiemy porcję txistorry.
+- *Txistor **errazio bat** hartuko dugu.* — Weźmiemy porcję txistorry.
 - *Ogitarteko **mistoa**, mesedez.* — Poproszę kanapkę mieszaną.
 
 > Gdy zamawiasz coś do podziału, używasz **dugu** („mamy / bierzemy”) lub **hartuko dugu** („weźmiemy”). W grupie bardzo często zamawia się kilka porcji dla wszystkich.
@@ -145,17 +121,17 @@ Formuła to: **deskryptor + format + bat (mesedez)**. Deskryptor (to, co jest w 
 - **hotza** — zimny / **beroa** — gorący:
   - *Ogitarteko beroa* — gorąca kanapka (z grilla)
 - **eta...** — i... (aby dodać):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — pintxo z tortillą i czerwone wino
+  - *Tortilla pintxoa **eta** ardo beltz bat* — pintxo z tortillą i czerwone wino
 
 ## Przy stoliku z paczką znajomych
 
 > — *Zer hartuko dugu?* — Co bierzemy?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Dla mnie pintxo z tortillą i małe piwo.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Dla mnie pintxo z tortillą i zurito.
 >
 > — *Eta zuretzat?* — A dla ciebie?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Ja wezmę porcję sera i czerwone wino.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Ja wezmę porcję sera i czerwone wino.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Ja, danie kombinowane: jajka, chorizo i frytki.
 >
@@ -166,6 +142,6 @@ Formuła to: **deskryptor + format + bat (mesedez)**. Deskryptor (to, co jest w 
 - **Pagatzera!** — Płacimy!
 - **Niri tokatzen zait.** — Moja kolej.
 - **Nik gonbidatzen zaitut.** — Ja stawiam.
-- **Erdibana.** — Na pół, po połowie. (do podziału)
+- **Erdi bana.** — Na pół, po połowie. (do podziału)
 
 > **Wskazówka kulturowa:** pintxos to tradycja szczególnie silna w Donostii, Bilbao i Iruñei. Każdy bar ma zazwyczaj swoją specjalność. Zwyczaj **poteo** polega na chodzeniu od baru do baru, jedząc w każdym po jednym pintxo i pijąc jednego drinka — to tradycja bardzo towarzyska i bardzo baskijska.

@@ -114,7 +114,7 @@ Egy környék vagy település tipikus leírása ezt a sorrendet követi:
 1. **Milyen** a hely (méret, jelleg): *Nire auzoa txikia eta polita da.*
 2. **Mi van** és mi nincs: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Hol van** minden fontos dolog: *Liburutegia plazaren ondoan dago.*
-4. **Hol élsz te** és kivel: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Hol élsz te** és ki mellett: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## A leírás szókincse
 
@@ -147,7 +147,7 @@ Szabad fordítás:
 
 | Kérdés | A válasz típusa |
 |---|---|
-| ***Non bizi zara?*** | Hely + helyhatározó: *X-(e)an bizi naiz.* |
+| ***Non bizi zara?*** | Hely + helyhatározó: *X-(e)n bizi naiz* (helynevek: *Bilbon*) vagy *X-(e)an bizi naiz* (köznevek: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Melléknevek: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Létezés: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Igen/nem: *Bai, badago / Ez, ez dago tabernarik.* |

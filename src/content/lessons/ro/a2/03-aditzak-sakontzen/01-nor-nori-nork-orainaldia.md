@@ -32,10 +32,9 @@ exercises:
   explanation: '*Diot* = „(eu) i-l/o (lui/ei)” — -o- din mijloc marchează NORI persoana a 3-a.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: I-am cumpărat un cadou Ainarai = Ainarari opari bat erosi ___ .
-  answers:
-  - diot
-  explanation: '*Diot* = NOR-NORI-NORK pers. 1 cu NORI=el/ea. Și *Ainarari* poartă marca NORI -ari.'
+  prompt: "I-am cumpărat un cadou Ainarai = Ainarari opari bat erosi ___ ."
+  answers: ["diot"]
+  explanation: "*Diot* = NOR-NORI-NORK pers. 1 cu NORI=el/ea. Și *Ainarari* poartă marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -147,7 +146,7 @@ Dacă obiectul este la **plural** („îi/le”), forma se schimbă. Pentru A2 e
 
 Subiectul lui NOR-NORI-NORK este ergativ (la fel ca la NOR-NORK):
 
-> *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander i-a dat un cadou Ainarai.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander i-a dat un cadou Ainarai.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Bunicul i-a spus o poveste fiului.
 

@@ -101,7 +101,7 @@ Nivelul A2 îți deschide ușa pentru a vorbi despre cum te simți fizic: când 
 
 ## Cum să spui "sunt bolnav"
 
-În limba bască ai două forme frecvente:
+În limba bască ai mai multe forme frecvente:
 
 - **Gaixorik nago.** — Sunt bolnav/ă. (stare punctuală, cu *egon*)
 - **Ez nago ondo.** — Nu sunt bine.
@@ -149,7 +149,7 @@ O altă formă foarte frecventă, mai ales când ceva te doare "chiar acum":
 | Ce ai? / Ce ți se întâmplă? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | De când? | *Noiztik?* |
 | Te doare? | *Min ematen dizu?* |
-| Ia o pastilă la fiecare opt ore | *Hartu pilula bat zortzi orduro* |
+| Ia o pastilă la fiecare opt ore | *Hartu pilula bat zortzi orduan behin* |
 | Odihnește-te | *Hartu atseden* |
 | Întoarce-te peste o săptămână | *Itzuli astebete barru* |
 
@@ -176,6 +176,6 @@ O altă formă foarte frecventă, mai ales când ceva te doare "chiar acum":
 >
 > *— Bai, baina ez asko.*
 >
-> *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
+> *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
 > **Notă culturală:** în Țara Bascilor, *"botikaria"* (farmacistul/a) continuă să fie, în multe sate mici, prima opțiune pentru probleme minore: răceli, înțepături, amețeli. Farmacia funcționează ca un filtru înainte de medicul de familie.

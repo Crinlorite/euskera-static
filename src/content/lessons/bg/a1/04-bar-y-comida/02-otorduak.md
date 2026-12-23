@@ -32,10 +32,9 @@ exercises:
   explanation: '*hamaiketakoa* (буквално: "това в единайсет") е тази предобедна закуска, много баски обичай.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Ям (глагол) = ___.
-  answers:
-  - jan
-  explanation: '*jan* = ям. Основната форма на глагола.'
+  prompt: "Ям (глагол) = ___."
+  answers: ["jan", "bazkaldu"]
+  explanation: "*jan* = ям (изобщо). Основната форма на глагола. За обедното ядене става и *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Пия (глагол) = ___.

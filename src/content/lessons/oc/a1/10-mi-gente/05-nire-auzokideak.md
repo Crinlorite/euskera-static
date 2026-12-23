@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Entà presentar ua vesia grana que viu sola, quin orde ei mès naturau?
+  prompt: "Entà presentar ua vesia grana que viu sola, quin orde ei mès naturau?"
   options:
-  - Hau ... da → bera ... da → bera ... egiten du
-  - Bera ... egiten du → hau ... da → bera ... da
-  - Hura ... egiten du → hau ... naiz → bera ... zara
-  - Ni ... naiz → zu ... zara → bera ... da
+    - "Hau ... da → bera ... da → berak ... egiten du"
+    - "Berak ... egiten du → hau ... da → bera ... da"
+    - "Hark ... egiten du → hau ... naiz → bera ... zara"
+    - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: Prumèr presentes (Hau X da), dempús ahiges donades (Bera Y da), e fin finau expliques qué hè (Bera Z egiten du).
+  explanation: "Prumèr presentes (Hau X da), dempús ahiges donades (Bera Y da), e fin finau expliques qué hè (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" signifique…'
@@ -36,11 +36,9 @@ exercises:
   explanation: '"75 urteko jubilatua" = un jubilat de 75 ans. Estructura: "X-eko Y" indique edat/atribut + substantiu.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Es mèns vesins son simpatics = Nire bizilagunak ___ dira.
-  answers:
-  - atseginak
-  - jatorrak
-  explanation: '"Atseginak" o "jatorrak" son es dus adjectius mès utilizadi entà "simpatics/agradables" en plurau.'
+  prompt: "Es mèns vesins son simpatics = Nire bizilagunak ___ dira."
+  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  explanation: "\"Atseginak\" o \"jatorrak\" son es dus adjectius mès utilizadi entà \"simpatics/agradables\" en plurau. Tanben vau \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

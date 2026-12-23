@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: Um "komm" (zu einer Person, informell) auf Baskisch zu sagen, welche Form verwendest du?
+  prompt: "Um \"komm\" zu einer Person (zu) auf Baskisch zu sagen, welche Form verwendest du?"
   options:
-  - Etorri zara
-  - Etortzen zara
-  - Etorriko zara
-  - Zatoz
+    - "Etorri zara"
+    - "Etortzen zara"
+    - "Etorriko zara"
+    - "Zatoz"
   answer: 3
-  explanation: '*Zatoz* ist die synthetische Imperativform von *etorri* (kommen) für *zu*. Es ist die natürliche Form bei Befehlen und Bitten.'
+  explanation: "*Zatoz* ist die synthetische Imperativform von *etorri* (kommen) für *zu*. Es ist die natürliche Form bei Befehlen und Bitten."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" bedeutet...'
@@ -33,10 +33,9 @@ exercises:
   explanation: 'Der gebräuchlichste bejahte Imperativ wird einfach mit dem Partizip gebildet: *hartu* (nimm), *eseri* (setz dich). Das "bitte" ist *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: Gib mir das Wasser, bitte = ___ ura, mesedez.
-  answers:
-  - emadazu
-  explanation: '*Emadazu* = "gib mir" (Form des NOR-NORI-NORK-Imperativs mit *eman*, gerichtet an *zu* und an *niri*).'
+  prompt: "Gib mir das Wasser, bitte = ___ ura, mesedez."
+  answers: ["emadazu", "eman"]
+  explanation: "*Emadazu* = \"gib mir\" (Form des NOR-NORI-NORK-Imperativs mit *eman*, gerichtet an *zu* und an *niri*). Es geht auch das Partizip allein: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -116,9 +115,9 @@ Einige sehr häufige Verben haben spezifische synthetische Imperativformen. Dies
 |---|---|---|
 | *etorri* (kommen) | **Zatoz** | **Zatozte** |
 | *joan* (gehen) | **Zoaz** | **Zoazte** |
-| *ekarri* (bringen) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *ekarri* (bringen) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (mitnehmen) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (sein/bleiben) | **Egon** / **Lasai** (ruhig!) | **Egon** |
+| *egon* (sein/bleiben) | **Egon** / **Zaude** | **Zaudete** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
@@ -165,4 +164,4 @@ Der Imperativ ist die Standardform in:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kultureller Hinweis:** Im Baskischen wird der **befehlende** Ton des Imperativs durch die Betonung und den Kontext abgemildert, nicht so oft durch Umschreibungen ("könntest du..."). Den Befehl mit *mesedez* oder einem Lächeln zu begleiten, ist normalerweise ausreichend. Wenn du etwas Höflicheres möchtest, sag *eman ahal didazu...?* (kannst du mir geben...?).
+> **Kultureller Hinweis:** Im Baskischen wird der **befehlende** Ton des Imperativs durch die Betonung und den Kontext abgemildert, nicht so oft durch Umschreibungen ("könntest du..."). Den Befehl mit *mesedez* oder einem Lächeln zu begleiten, ist normalerweise ausreichend. Wenn du etwas Höflicheres möchtest, frag im Futur: *emango didazu...?* / *emango al didazu...?* (gibst du mir...?, wirst du mir geben...?).

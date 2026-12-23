@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = я пойду. Будущее время образуется с помощью причастия + *-go* (joan → joango) и вспомогательного глагола в настоящем времени.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: Какая форма будущего времени правильная для "egin" (делать)?
+  prompt: "Какая форма будущего времени правильная для \"egin\" (делать)?"
   options:
-  - eginko
-  - eginen bakarrik
-  - egingo
-  - egiten
+    - "eginko"
+    - "eginen bakarrik"
+    - "egingo"
+    - "egiten"
   answer: 2
-  explanation: 'Причастия, оканчивающиеся на *-n*, принимают суффикс *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen* существует в наваррско-лабурданском диалекте, но в стандартном языке, который мы изучаем, используется *egingo*.)'
+  explanation: "Причастия, оканчивающиеся на *-n*, принимают суффикс *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, форма Наварры и Ипарральде, тоже правильна в batua; в этом курсе мы отрабатываем *egingo*, самую распространённую.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Заполните пропуск: "Datorren urtean 30 urte ___ ditut."'
@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (n сохраняется) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | гласную или другую согласную | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Диалектное примечание:** в Наварре и Ипарральде вы услышите *eginen, joanen* (-en вместо -go). Это правильно для этих диалектов; в стандартном баскском, который мы изучаем, используется **-go**.
+> **Диалектное примечание:** в Наварре и Ипарральде вы услышите *eginen, joanen* (-en вместо -go). Это тоже правильный batua (норма 85 Euskaltzaindia); в этом курсе мы используем **-go**, самую распространённую форму.
 
 ## Три главных глагола: izan, ukan, egon
 

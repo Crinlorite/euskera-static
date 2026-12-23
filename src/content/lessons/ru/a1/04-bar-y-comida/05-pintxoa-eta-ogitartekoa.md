@@ -41,61 +41,37 @@ exercises:
   explanation: '*plater konbinatua* — заимствовано из испанского «plato combinado» почти без изменений.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Для меня порция сыра = Niretzat ___ ___.
-  answers:
-  - gazta razioa
-  - gazta razio bat
-  explanation: '*razioa* = порция; с *bat* теряет окончание `-a`. Форма "gazta razioa" (порция сыра) тоже правильная.'
+  prompt: "Для меня порция сыра = Niretzat ___ ___."
+  answers: ["gazta errazioa", "gazta errazio bat"]
+  explanation: "*errazioa* = порция; с *bat* теряет окончание `-a`. Форма \"gazta errazioa\" (порция сыра) тоже правильная."
 - id: ex-pin-fc
   type: flashcards
   cards:
-  - eu: pintxoa
-    es: пинчо (маленькая закуска)
-  - eu: ogitartekoa
-    es: сэндвич
-  - eu: plater konbinatua
-    es: комплексное блюдо
-  - eu: razioa
-    es: порция
-  - eu: tortilla pintxoa
-    es: пинчо с тортильей
-  - eu: gilda
-    es: гильда (типичная закуска на шпажке)
-  - eu: tortilla ogitartekoa
-    es: сэндвич с тортильей
-  - eu: gazta ogitartekoa
-    es: сэндвич с сыром
-  - eu: urdaiazpiko ogitartekoa
-    es: сэндвич с хамоном
-  - eu: txorizoa
-    es: чоризо
-  - eu: txistorra
-    es: чисторра
-  - eu: antxoa
-    es: анчоус
-  - eu: Niretzat pintxo bat
-    es: Мне один пинчо
-  - eu: Razio bat hartuko dugu
-    es: Мы возьмём порцию
+    - { eu: "pintxoa", es: "пинчо (маленькая закуска)" }
+    - { eu: "ogitartekoa", es: "сэндвич" }
+    - { eu: "plater konbinatua", es: "комплексное блюдо" }
+    - { eu: "errazioa", es: "порция" }
+    - { eu: "tortilla pintxoa", es: "пинчо с тортильей" }
+    - { eu: "gilda", es: "гильда (типичная закуска на шпажке)" }
+    - { eu: "tortilla ogitartekoa", es: "сэндвич с тортильей" }
+    - { eu: "gazta ogitartekoa", es: "сэндвич с сыром" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "сэндвич с хамоном" }
+    - { eu: "txorizoa", es: "чоризо" }
+    - { eu: "txistorra", es: "чисторра" }
+    - { eu: "antxoa", es: "анчоус" }
+    - { eu: "Niretzat pintxo bat", es: "Мне один пинчо" }
+    - { eu: "Errazio bat hartuko dugu", es: "Мы возьмём порцию" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-  - eu: pintxoa
-    es: пинчо
-  - eu: ogitartekoa
-    es: бутерброд (багет)
-  - eu: plater konbinatua
-    es: комбинированное блюдо
-  - eu: razioa
-    es: порция
-  - eu: txorizoa
-    es: chorizo
-  - eu: txistorra
-    es: txistorra
-  - eu: gazta
-    es: сыр
-  - eu: tortilla
-    es: tortilla
+    - { eu: "pintxoa", es: "пинчо" }
+    - { eu: "ogitartekoa", es: "бутерброд (багет)" }
+    - { eu: "plater konbinatua", es: "комбинированное блюдо" }
+    - { eu: "errazioa", es: "порция" }
+    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "gazta", es: "сыр" }
+    - { eu: "tortilla", es: "tortilla" }
 ---
 
 Великая культура баскских баров строится вокруг трёх основных форматов: **pintxo** (маленькая закуска на стойке), **ogitarteko** (сэндвич) и **plater konbinatua** (комплексное блюдо). Зная, как заказывать их разновидности, вы сможете поесть где угодно.
@@ -107,7 +83,7 @@ exercises:
 | *pintxoa* | пинчо / тапас | маленький, на стойке |
 | *ogitartekoa* | сэндвич | средний, в хлебе |
 | *plater konbinatua* | комплексное блюдо | полноценный обед |
-| *razioa* | порция | на компанию |
+| *errazioa* | порция | на компанию |
 
 > **Ogitarteko** буквально означает «то, что между хлебом»: *ogi* (хлеб) + *arte* (между) + *-ko*. Это обычный сэндвич, но приготовленный с хорошим баскским хлебом и щедрой начинкой.
 
@@ -132,7 +108,7 @@ exercises:
 
 - *Tortilla **pintxo bat**, mesedez.* — Один пинчо с тортильей, пожалуйста.
 - *Gazta **ogitartekoa**, mesedez.* — Сэндвич с сыром, пожалуйста.
-- *Txistorra **razio bat** hartuko dugu.* — Мы возьмём порцию чисторры.
+- *Txistor **errazio bat** hartuko dugu.* — Мы возьмём порцию чисторры.
 - *Ogitarteko **mistoa**, mesedez.* — Смешанный сэндвич, пожалуйста.
 
 > Когда вы заказываете на компанию, используйте **dugu** («у нас есть / мы берём») или **hartuko dugu** («мы возьмём»). В компании очень распространено заказывать несколько порций на всех.
@@ -145,17 +121,17 @@ exercises:
 - **hotza** — холодный / **beroa** — горячий:
   - *Ogitarteko beroa* — горячий сэндвич (разогретый)
 - **eta...** — и... (чтобы добавить):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — пинчо с тортильей и бокал красного вина
+  - *Tortilla pintxoa **eta** ardo beltz bat* — пинчо с тортильей и бокал красного вина
 
 ## За столом в компании друзей
 
 > — *Zer hartuko dugu?* — Что будем брать?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Мне пинчо с тортильей и маленький бокал пива.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Мне пинчо с тортильей и zurito.
 >
 > — *Eta zuretzat?* — А тебе?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Я возьму порцию сыра и бокал красного вина.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Я возьму порцию сыра и бокал красного вина.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — А я — комплексное блюдо: яйца, чоризо и картофель фри.
 >
@@ -166,6 +142,6 @@ exercises:
 - **Pagatzera!** — Платить!
 - **Niri tokatzen zait.** — Моя очередь платить.
 - **Nik gonbidatzen zaitut.** — Я угощаю.
-- **Erdibana.** — Пополам, каждый по половине. (разделить счёт)
+- **Erdi bana.** — Пополам, каждый по половине. (разделить счёт)
 
 > **Культурная заметка:** пинчос — это особенно сильная традиция в Доностии, Бильбао и Ирунье. У каждого бара обычно есть своё фирменное блюдо. Обычай **poteo** заключается в том, чтобы ходить из бара в бар, съедая по одному пинчо и выпивая по одному напитку в каждом — это очень социальная и очень баскская традиция.

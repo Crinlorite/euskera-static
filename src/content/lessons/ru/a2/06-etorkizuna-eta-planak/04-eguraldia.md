@@ -49,10 +49,9 @@ exercises:
   explanation: 'В прогнозе погоды используется *egin* в будущем времени: euria/elurra **egingo du**. Обратите внимание: в баскском языке погода «делает» дождь.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
-  prompt: Очень холодно = hotz handia ___ du.
-  answers:
-  - egiten
-  explanation: 'Явления с *egin* в настоящем времени (для обычных действий): hotz/bero handia **egiten du** (очень холодно/жарко).'
+  prompt: "Очень холодно = hotz handia ___ du."
+  answers: ["egiten", "ari"]
+  explanation: "Явления с *egin* в настоящем времени (для обычных действий): hotz/bero handia **egiten du** (очень холодно/жарко). Для «прямо сейчас» подходит и *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -163,4 +162,4 @@ exercises:
 >
 > *— Goizean **eguzkitsu**, baina arratsaldean **euria egingo du**.*
 >
-> *— Orduan goiz **aterako gara**. **Zaparrada** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄
+> *— Orduan goiz **aterako gara**. **Zaparradak** harrapatzen bagaitu, hurrengoan ez naiz zurekin inora joango!* 😄

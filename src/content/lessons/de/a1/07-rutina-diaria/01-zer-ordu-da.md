@@ -114,7 +114,7 @@ Um nach der Uhrzeit zu fragen, benutzt man **Zer ordu da?** („Wie spät ist es
 
 ## Das Suffix `-ak`
 
-Woher kommt dieses **-ak** am Ende? Das ist der baskische Plural (du hast ihn bei *gurasoak* und *aiton-amonak* gesehen). Auch hier: *bost* (fünf) → *bostak* („die Fünfen“) + *dira* („sind“).
+Woher kommt dieses **-ak** am Ende? Das ist der baskische Plural (du hast ihn bei *gurasoak* und *aitona-amonak* gesehen). Auch hier: *bost* (fünf) → *bostak* („die Fünfen“) + *dira* („sind“).
 
 > **Hinweis:** Viele Leute verwenden, wie im Deutschen auch, das 12-Stunden-Format. Um zwischen Vormittag und Nachmittag zu unterscheiden, fügt man einfach *goizeko* (vormittags) oder *arratsaldeko* (nachmittags) davor hinzu: *goizeko zortziak* (acht Uhr morgens). Das sehen wir uns in Lektion 3 an.
 

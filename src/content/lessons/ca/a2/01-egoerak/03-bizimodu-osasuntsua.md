@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: Què significa "Birziklatu behar dugu"?
+  prompt: "Què significa \"Birziklatu behar dugu\"?"
   options:
-  - Cal reciclar
-  - Cal cuinar
-  - Cal córrer
-  - Cal descansar
+    - "Hem de reciclar"
+    - "Hem de cuinar"
+    - "Hem de córrer"
+    - "Hem de descansar"
   answer: 0
-  explanation: '*Birziklatu* = reciclar. *Behar dugu* = hem de.'
+  explanation: "*Birziklatu* = reciclar. *Behar dugu* = hem de."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" vol dir…'

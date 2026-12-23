@@ -120,7 +120,7 @@ curriculum:
 - id: nondik-ablative
   title: 'Kas NONDIK: -tik (jóge, cosaanu dox) — Etxetik nator'
 - id: instrumental-z
-  title: Ënsitirumaantal (instrumental) -z ngir yoonu dem ak anam (oinez, kotxez, autobusez, trenez, bizikletaz)
+  title: Ënsitirumaantal (instrumental) -z ngir yoonu dem ak anam (oinez, autoz, autobusez, trenez, bizikletaz)
 - id: route-instructions
   title: Ndigal ci yoon (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)
 - id: home-rooms
@@ -134,7 +134,7 @@ curriculum:
 - id: house-description
   title: Wax sa kër (gela kopurua, kokapena, altzariak)
 - id: social-relations
-  title: Jokkoo yu nit (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, koadrila)
+  title: Jokkoo yu nit (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, kuadrilla)
 - id: professions-extended
   title: 'Métiye (yaatal: erizaina, polizia, kazetaria, dendaria, mekanikaria)'
 - id: third-person-introductions
@@ -146,7 +146,7 @@ curriculum:
 - id: prices
   title: Njëg ak lim (Zenbat balio du? X euro)
 - id: pintxos
-  title: Ñam bu xam ne ci bar (pintxoa, ogitartekoa, plater konbinatua, razioa)
+  title: Ñam bu xam ne ci bar (pintxoa, ogitartekoa, plater konbinatua, errazioa)
 - id: shops
   title: Xeetu bitik (denda, harategia, okindegia, frutadenda, arrandegia, supermerkatua, kutxazaina)
 - id: quantities-units

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: Wie sagt man „Er/sie arbeitet im Krankenhaus“?
+  prompt: "Wie sagt man „Er/sie arbeitet im Krankenhaus“?"
   options:
-  - Ospitalean lan egiten du
-  - Ospitalean lan egiten dut
-  - Ospitala lan egiten du
-  - Ospitalean lan egin du
+    - "Ospitalean lan egiten du"
+    - "Ospitalean lan egiten dut"
+    - "Ospitalea lan egiten du"
+    - "Ospitalean lan egin du"
   answer: 0
-  explanation: „Ospitalean“ = im Krankenhaus (Lokativ -ean), „lan egiten du“ = er/sie arbeitet (3. Person).
+  explanation: "„Ospitalean“ = im Krankenhaus (ospitale + Lokativ -an), „lan egiten du“ = er/sie arbeitet (3. Person)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Er/sie wohnt in Pamplona = Iruñean ___ da.
@@ -30,14 +30,14 @@ exercises:
   explanation: '„Bizi da“ = er/sie wohnt (wörtlich: „ist am Wohnen“). Für die 1. Person wäre es „bizi naiz“.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: „Bera euskaltegian lan egiten du“ — zu welchem Beruf passt das am besten?
+  prompt: "„Berak euskaltegian lan egiten du“ — zu welchem Beruf passt das am besten?"
   options:
-  - sukaldaria
-  - irakaslea
-  - mekanikaria
-  - zerbitzaria
+    - "sukaldaria"
+    - "irakaslea"
+    - "mekanikaria"
+    - "zerbitzaria"
   answer: 1
-  explanation: Wenn jemand in einem Euskaltegi arbeitet, ist er/sie höchstwahrscheinlich Lehrer/in (irakaslea).
+  explanation: "Wenn jemand in einem Euskaltegi arbeitet, ist er/sie höchstwahrscheinlich Lehrer/in (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Er/sie ist 40 Jahre alt = Berrogei urte ___.
@@ -110,7 +110,7 @@ Das Suffix **`-(e)an`** („in“) kennst du bereits aus der Einheit zum Stadtvi
 
 | Ort | Satz |
 |---|---|
-| ospitala (Krankenhaus) | *ospitale**an** lan egiten du* |
+| ospitalea (Krankenhaus) | *ospitale**an** lan egiten du* |
 | eskola (Schule) | *eskola**n** lan egiten du* |
 | taberna (Bar) | *taberna**n** lan egiten du* |
 | bulegoa (Büro) | *bulego**an** lan egiten du* |

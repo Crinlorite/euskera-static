@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: Iragan ez burutua — czas przeszły niedokonany i aspekt progresywny
+title: "Iragan ez-burutua — czas przeszły niedokonany i aspekt progresywny"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -34,10 +34,9 @@ exercises:
   explanation: 'To kluczowe przeciwieństwo z poziomu A2: partizipioa = czynność jednorazowa; -tzen + czasownik posiłkowy w czasie przeszłym = nawyk lub czynność trwająca.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: Jako dziecko grałem w piłkę nożną = Txikitan futbolean ___ nuen.
-  answers:
-  - jokatzen
-  explanation: 'Dla nawyku w przeszłości: czasownik z końcówką *-tzen* + czasownik posiłkowy w czasie przeszłym.'
+  prompt: "Jako dziecko grałem w piłkę nożną = Txikitan futbolean ___ nuen."
+  answers: ["jokatzen", "egiten"]
+  explanation: "Dla nawyku w przeszłości: czasownik z końcówką *-tzen* + czasownik posiłkowy w czasie przeszłym. *Jokatu* = grać (w sport): *futbolean jokatzen nuen*. Pasuje też *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
   prompt: Jadłem, kiedy przyszedł = Jaten ari ___ etorri zenean.
@@ -72,21 +71,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-  - eu: Joan nintzen
-    es: Poszedłem/poszłam (raz)
-  - eu: Joaten nintzen
-    es: Chodziłem (nawyk)
-  - eu: Joan nuen autoa
-    es: (niepoprawne)
-  - eu: Joaten ari nintzen
-    es: Byłem/byłam w drodze
-  - eu: Bizi nintzen Bilbon
-    es: Mieszkałem w Bilbao
-  - eu: Bilbora joan nintzen atzo
-    es: Wczoraj pojechałem/pojechałam do Bilbao
+    - { eu: "Joan nintzen", es: "Poszedłem/poszłam (raz)" }
+    - { eu: "Joaten nintzen", es: "Chodziłem (nawyk)" }
+    - { eu: "Joan naiz", es: "Poszedłem/poszłam" }
+    - { eu: "Joaten ari nintzen", es: "Byłem/byłam w drodze" }
+    - { eu: "Bizi nintzen Bilbon", es: "Mieszkałem w Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Wczoraj pojechałem/pojechałam do Bilbao" }
 ---
 
-Baskijski **imperfect** (*iragan ez burutua*) odpowiada, ogólnie rzecz biorąc, polskim formom czasu przeszłego niedokonanego, takim jak „jadłem / mieszkałem / szedłem / pracowałem”. Służy do opowiadania o:
+Baskijski **imperfect** (*iragan ez-burutua*) odpowiada, ogólnie rzecz biorąc, polskim formom czasu przeszłego niedokonanego, takim jak „jadłem / mieszkałem / szedłem / pracowałem”. Służy do opowiadania o:
 
 - **Nawykach z przeszłości** (tym, co robiłeś regularnie).
 - **Opisach** (jaki ktoś/coś był, gdzie mieszkałeś, co miałeś).
@@ -111,14 +104,16 @@ Porównaj czas teraźniejszy i imperfect:
 
 | Zaimek | Imperfect | Polski |
 |---|---|---|
-| ni | *…tzen* **nintzen** | ja szedłem/byłem/mieszkałem |
+| ni | *…tzen* **nintzen** | ja szedłem/am |
 | zu | *…tzen* **zinen** | ty szedłeś |
-| hura | *…tzen* **zen** | szedł/był |
-| gu | *…tzen* **ginen** | szliśmy/byliśmy |
+| hura | *…tzen* **zen** | szedł/a |
+| gu | *…tzen* **ginen** | szliśmy |
 | zuek | *…tzen* **zineten** | szliście |
 | haiek | *…tzen* **ziren** | szli |
 
 > *Garai hartan Donostian **bizi nintzen**.* — W tamtych czasach mieszkałem w San Sebastián.
+>
+> Uwaga: *bizi* używa się bez *-tzen* (*bizi naiz* → *bizi nintzen*, mieszkałem/am), a „byłem” to po prostu *nintzen* (*irakasle nintzen*, byłem nauczycielem).
 
 ## Koniugacja z czasownikiem posiłkowym NOR-NORK (przechodnie)
 
@@ -133,12 +128,12 @@ Porównaj czas teraźniejszy i imperfect:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Ojciec przygotowywał specjalną kolację w każdą niedzielę.
 
-## Burutua vs ez burutua: kluczowe przeciwieństwo
+## Burutua vs ez-burutua: kluczowe przeciwieństwo
 
 | Typ | Forma | Znaczenie |
 |---|---|---|
 | Burutua (dokonany) | partizipioa + czasownik posiłkowy w czasie przeszłym | czynność jednorazowa, zakończona |
-| Ez burutua (niedokonany) | -tzen + czasownik posiłkowy w czasie przeszłym | nawyk lub czynność trwająca |
+| Ez-burutua (niedokonany) | -tzen + czasownik posiłkowy w czasie przeszłym | nawyk lub czynność trwająca |
 
 Porównaj:
 
@@ -182,9 +177,9 @@ Te określenia sugerują użycie imperfectu/formy nawykowej:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Wczoraj poszedłem do domu Irati, wypiłem kawę i wróciłem o dwunastej.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Kiedyś chodziłem do domu Irati co tydzień. Piliśmy tam kawę i długo rozmawialiśmy.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Kiedyś chodziłem do domu Irati co tydzień. Piliśmy tam kawę i długo rozmawialiśmy.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Wczoraj, gdy piliśmy kawę, zadzwonił telefon.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Wczoraj, gdy piliśmy kawę, zadzwonił telefon.
 
 ## Częste pułapki
 
@@ -192,4 +187,4 @@ Te określenia sugerują użycie imperfectu/formy nawykowej:
 2. **Nie tłumacz dosłownie form opisowych**: w języku baskijskim sam imperfect (*-tzen + nuen*) wystarcza do opisywania stanów i tła w przeszłości, bez potrzeby dodawania *ari*.
 3. **Czasownik posiłkowy jest ten sam** co w czasie dokonanym z imiesłowem (*nintzen, nuen*); zmienia się tylko forma głównego czasownika.
 
-> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *partizipio + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co robiłeś regularnie?” lub „jaki byłeś/jaki był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez burutua). Jeśli odpowiada na „co robiłeś w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (puntukaria).
+> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *partizipio + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co robiłeś regularnie?” lub „jaki byłeś/jaki był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co robiłeś w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (puntukaria).

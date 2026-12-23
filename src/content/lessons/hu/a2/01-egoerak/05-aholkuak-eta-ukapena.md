@@ -102,7 +102,7 @@ A legegyszerűbb és leggyakrabban használt alak:
 | Ne félj | *Ez izan beldurrik* |
 | Ne fuss | *Ez korrika egin* |
 
-> A *-rik* partitívusz gyakran megjelenik: *ez edan alkohol**ik***, *ez izan beldur**rik***. Úgy működik, mint a "ne igyál (semmi) alkoholt". Az A1-ben futólag láttad, az A2-ben már érdemes felismerni.
+> A partitívusz (*-ik* mássalhangzó után, *-rik* magánhangzó után) gyakran megjelenik: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Úgy működik, mint a "ne igyál (semmi) alkoholt". Az A1-ben futólag láttad, az A2-ben már érdemes felismerni.
 
 ## Nyomatékos tagadó felszólítás: *ez ezazu*
 

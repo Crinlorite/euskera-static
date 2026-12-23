@@ -100,15 +100,15 @@ In der Bar zu bestellen ist eine der nützlichsten Sachen, die du auf Baskisch s
 
 Das löst 80 % der Situationen für dich. Achte auf zwei Dinge:
 
-1. Das Substantiv verliert das `-a` am Ende, wenn es mit **bat** steht: *kafea* → *kafe bat*.
+1. Das Substantiv verliert das `-a` am Ende, wenn es mit **bat** steht: *kafea* → *kafe bat*. Wenn das `-a` Teil des Wortes ist und nicht der Artikel (*gazta*, *tortilla*), bleibt es: *gazta bat*, *tortilla bat*.
 2. **mesedez** wird am Ende platziert, durch eine Pause getrennt.
 
 | Du bestellst | Auf Baskisch |
 |---|---|
 | Einen Kaffee | *Kafe bat, mesedez.* |
-| Ein kleines Bier vom Fass | *Zurito bat, mesedez.* |
+| Ein Zurito (kleines Bier) | *Zurito bat, mesedez.* |
 | Ein Wasser | *Ur bat, mesedez.* |
-| Einen Rotwein | *Ardo gorri bat, mesedez.* |
+| Einen Rotwein | *Ardo beltz bat, mesedez.* |
 | Einen Apfelwein | *Sagardo bat, mesedez.* |
 
 ## Varianten mit Verben

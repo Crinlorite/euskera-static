@@ -27,14 +27,14 @@ exercises:
     es: إخراج القمامة
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: كيف تقول "غسل الأطباق"؟
+  prompt: "كيف تقول \"غسل الأطباق\"؟"
   options:
-  - arropa lisatu
-  - ohea jantzi
-  - ontziak garbitu
-  - lurra erratu
+    - "arropa lisatu"
+    - "ohea jantzi"
+    - "ontziak garbitu"
+    - "lurra eskobatu"
   answer: 2
-  explanation: '"Ontziak garbitu" (حرفيًا "تنظيف الأطباق") = غسل. يمكن أيضًا قول "harrikoa egin".'
+  explanation: "\"Ontziak garbitu\" (حرفيًا \"تنظيف الأطباق\") = غسل. يمكن أيضًا قول \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" تعني...'
@@ -54,42 +54,24 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-  - eu: etxeko lanak
-    es: الأعمال المنزلية
-  - eu: garbitu
-    es: ينظف
-  - eu: prestatu
-    es: يُحضِّر
-  - eu: jaso
-    es: يجمع / يرتب
-  - eu: lisatu
-    es: يكوي
-  - eu: ohea jantzi
-    es: ترتيب السرير
-  - eu: ontziak garbitu
-    es: غسل الأطباق
-  - eu: harrikoa egin
-    es: يغسل (تعبير)
-  - eu: arropa lisatu
-    es: كي الملابس
-  - eu: arropa zabaldu
-    es: نشر الغسيل
-  - eu: zaborra atera
-    es: إخراج القمامة
-  - eu: erosketak egin
-    es: القيام بالتسوق
-  - eu: xurgagailua pasa
-    es: يكنس بالمكنسة الكهربائية
-  - eu: bazkaria prestatu
-    es: تحضير الطعام
-  - eu: txakurra paseatu
-    es: تمشية الكلب
-  - eu: Nork egiten du?
-    es: من يفعل ذلك؟
-  - eu: egunero
-    es: كل يوم
-  - eu: astean behin
-    es: مرة في الأسبوع
+    - { eu: "etxeko lanak", es: "الأعمال المنزلية" }
+    - { eu: "garbitu", es: "ينظف" }
+    - { eu: "prestatu", es: "يُحضِّر" }
+    - { eu: "jaso", es: "يجمع / يرتب" }
+    - { eu: "lisatu", es: "يكوي" }
+    - { eu: "ohea jantzi", es: "ترتيب السرير" }
+    - { eu: "ontziak garbitu", es: "غسل الأطباق" }
+    - { eu: "harrikoa egin", es: "يغسل (تعبير)" }
+    - { eu: "arropa lisatu", es: "كي الملابس" }
+    - { eu: "arropa zabaldu", es: "نشر الغسيل" }
+    - { eu: "zaborra atera", es: "إخراج القمامة" }
+    - { eu: "erosketak egin", es: "القيام بالتسوق" }
+    - { eu: "xurgagailua pasatu", es: "يكنس بالمكنسة الكهربائية" }
+    - { eu: "bazkaria prestatu", es: "تحضير الطعام" }
+    - { eu: "txakurra paseatu", es: "تمشية الكلب" }
+    - { eu: "Nork egiten du?", es: "من يفعل ذلك؟" }
+    - { eu: "egunero", es: "كل يوم" }
+    - { eu: "astean behin", es: "مرة في الأسبوع" }
 ---
 
 في هذا الدرس، ستتعلم الأفعال الأساسية للتحدث عن **etxeko lanak** (الأعمال المنزلية). في اللغة الباسكية، عادة ما تأتي الأفعال في صيغة **partizipioa** (اسم المفعول) (`-tu`, `-i`, `-n`)، وهي الصيغة التي تجدها في القاموس: *garbitu*, *prestatu*, *jaso*…
@@ -114,7 +96,7 @@ exercises:
 |---|---|
 | ترتيب السرير | *ohea jantzi* |
 | غسل الأطباق | *ontziak garbitu* / *harrikoa egin* |
-| يكنس بالمكنسة الكهربائية | *xurgagailua pasa* |
+| يكنس بالمكنسة الكهربائية | *xurgagailua pasatu* |
 | نشر الغسيل | *arropa zabaldu* |
 | كي الملابس | *arropa lisatu* |
 | تنظيف الحمام | *komuna garbitu* |
@@ -125,7 +107,7 @@ exercises:
 
 ## من صيغة القاموس إلى المضارع الاعتيادي
 
-عندما يتكرر فعل ما بشكل معتاد (كل يوم، كل أسبوع...)، يتغير الفعل إلى الصيغة التي تنتهي بـ `-tzen` + الفعل المساعد **dut/duzu/du…** (الذي تعرفه بالفعل من *ukan*):
+عندما يتكرر فعل ما بشكل معتاد (كل يوم، كل أسبوع...)، يتغير الفعل إلى الصيغة التي تنتهي بـ `-tzen` أو `-ten` (التي رأيتها في الوحدة 7) + الفعل المساعد **dut/duzu/du…** (الذي تعرفه بالفعل من *ukan*):
 
 | الشخص | مثال | العربية |
 |---|---|---|
@@ -134,7 +116,7 @@ exercises:
 | Berak | *Aitak bazkaria **prestatzen du**.* | أبي يحضر الطعام. |
 | Guk | *Guk erosketak **egiten ditugu**.* | نحن نقوم بالتسوق. |
 
-> في هذا الدرس ليس من الضروري إتقان التصريف. تذكر فقط النمط **`-tzen` + dut/du** للتحدث عن الروتين.
+> في هذا الدرس ليس من الضروري إتقان التصريف. تذكر فقط النمط **`-t(z)en` + dut/du** للتحدث عن الروتين.
 
 ## التكرار
 

@@ -12,7 +12,7 @@ exercises:
   - id: ex-a2-bz4-mc1
     type: multiple-choice
     prompt: '"Lagunarentzat opari bat erosi dut" significa…'
-    options: ['He comprado un regalo de un amigo', 'He comprado un regalo para un amigo', 'He comprado un regalo con un amigo', 'He comprado un regalo por un amigo']
+    options: ['He comprado un regalo del amigo', 'He comprado un regalo para el amigo', 'He comprado un regalo con el amigo', 'He comprado un regalo por el amigo']
     answer: 1
     explanation: 'El sufijo *-rentzat* es el caso destinativo: "para X". *Lagunarentzat* = para el amigo.'
   - id: ex-a2-bz4-mc2
@@ -29,8 +29,8 @@ exercises:
   - id: ex-a2-bz4-fb2
     type: fill-in-blank
     prompt: 'Por culpa del amigo = lagun___ .'
-    answers: [arengatik]
-    explanation: 'Caso motivativo NORENGATIK = -engatik. *Lagunarengatik* = por (causa de) el amigo.'
+    answers: [arengatik, agatik]
+    explanation: 'Caso motivativo NORENGATIK. En singular vale con o sin *-ren-*: *lagunarengatik* = *lagunagatik* = por (causa de) el amigo. En plural, *-engatik*: *lagunengatik* = por los amigos.'
   - id: ex-a2-bz4-fc
     type: flashcards
     cards:
@@ -41,7 +41,7 @@ exercises:
       - { eu: '-(e)ko', es: 'de (lugar/tiempo, NONGO/NOIZKO)' }
       - { eu: 'niretzat', es: 'para mí' }
       - { eu: 'guretzat', es: 'para nosotros' }
-      - { eu: 'mendira arte = mendiraino', es: 'hasta el monte' }
+      - { eu: 'mendiraino', es: 'hasta el monte' }
       - { eu: 'etxerantz', es: 'hacia casa' }
       - { eu: 'zergatik', es: '¿por qué? (motivo)' }
       - { eu: 'Bilboko', es: 'de Bilbao (atributivo)' }
@@ -66,12 +66,12 @@ Esta lección integradora repasa **cuatro declinaciones nuevas** que A2 añade a
 
 | Sustantivo | Forma | Castellano |
 |---|---|---|
-| niretzat | *niretzat* | para mí |
-| zuretzat | *zuretzat* | para ti |
-| beretzat / harentzat | *beretzat* | para él/ella |
-| guretzat | *guretzat* | para nosotros |
-| zuentzat | *zuentzat* | para vosotros |
-| haientzat | *haientzat* | para ellos |
+| ni | *niretzat* | para mí |
+| zu | *zuretzat* | para ti |
+| bera / hura | *beretzat* / *harentzat* | para él/ella |
+| gu | *guretzat* | para nosotros |
+| zuek | *zuentzat* | para vosotros |
+| haiek | *haientzat* | para ellos |
 | Lander | *Landerrentzat* | para Lander |
 | la madre | *amarentzat* | para la madre |
 | los amigos | *lagunentzat* | para los amigos |
@@ -109,7 +109,7 @@ Esta lección integradora repasa **cuatro declinaciones nuevas** que A2 añade a
 | Hacia el monte | *mendi**rantz*** |
 | Hacia casa | *etxe**rantz*** |
 | Hacia el sur | *hego**rantz*** |
-| Hacia ti | *zu**rantz*** |
+| Hacia ti | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Me dirigí hacia casa.
 >
@@ -123,9 +123,9 @@ Para preguntar el motivo: **zergatik?** (¿por qué?). Para responder con un sus
 
 | Sustantivo | Forma | Castellano |
 |---|---|---|
-| nigatik | *nigatik* | por mí (causa) |
-| zugatik | *zugatik* | por ti |
-| beragatik / harengatik | *beragatik* | por él/ella |
+| ni | *nigatik* | por mí (causa) |
+| zu | *zugatik* | por ti |
+| bera / hura | *beragatik* / *harengatik* | por él/ella |
 | Lander | *Landerrengatik* | por Lander |
 | la madre | *amarengatik* | por la madre |
 | el amor | *maitasunarengatik* | por el amor |
@@ -137,7 +137,7 @@ Para preguntar el motivo: **zergatik?** (¿por qué?). Para responder con un sus
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — ¿Por qué lo hiciste? — Por ti.
 
-> **Nota:** distingue *-engatik* (causa: "por culpa de") de *-rentzat* (destinatario: "para"). En castellano "por" cubre las dos, pero en euskera son distintos.
+> **Nota:** distingue *-engatik* (causa: "por", "por culpa de") de *-rentzat* (destinatario: "para"). Coincide con el castellano: *zuregatik egin dut* = lo he hecho **por** ti; *zuretzat egin dut* = lo he hecho **para** ti.
 
 ## NONGO / NOIZKO — de qué lugar / momento
 
@@ -151,7 +151,7 @@ Ya viste *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un lugar o un 
 | El examen **de** mañana | *Bihar**ko** azterketa* |
 | La fiesta **de** julio | *Uztaileko jaia* |
 
-> Es el caso **NONGO/NOIZKO** (-ko / -tako tras consonante): "de dónde" / "de cuándo" en sentido atributivo.
+> Es el caso **NONGO/NOIZKO** (-ko tras vocal: *Bilboko, etxeko*; -eko tras consonante: *uztaileko*; con adverbios, -ko o -go: *gaurko, oraingo*): "de dónde" / "de cuándo" en sentido atributivo.
 
 | Forma | Para qué |
 |---|---|
@@ -173,7 +173,7 @@ Ya viste *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un lugar o un 
 | NORANTZ | -rantz | ¿hacia dónde? | *etxerantz* |
 | NORENGATIK | -engatik | ¿por causa de quién/qué? | *euriagatik* |
 | NONGO | -ko | ¿de dónde (atributo)? | *Donostiako* |
-| NOIZKO | -ko / -tako | ¿de cuándo? | *gaurko, atzoko* |
+| NOIZKO | -ko / -go | ¿de cuándo? | *gaurko, atzoko, oraingo* |
 
 ## Mini-texto integrador
 
@@ -198,9 +198,9 @@ Ahora ya manejas todos los casos básicos:
 | NORAINO | ¿hasta dónde? | -raino | *etxeraino* |
 | NORANTZ | ¿hacia dónde? | -rantz | *etxerantz* |
 | NORENGATIK | ¿por quién? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumental | -z | *etxez* |
+| ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitivo (negación) | -rik | *etxerik (ez dago)* |
 
-> **Reto A2:** escribe una frase con cada caso usando el sustantivo *Garazi*. Verás cómo funciona toda la maquinaria del euskera en una sola persona.
+> **Reto A2:** escribe una frase con cada caso usando el sustantivo *herri* (pueblo). Verás cómo funciona toda la maquinaria del euskera en una sola palabra.
 
 > **Nota pedagógica:** estas declinaciones son la "puerta a B1": si las dominas, ya puedes construir frases ricas en información (destino, motivo, atributo, dirección). En B1 se profundizan los usos abstractos y se añaden algunas más (instrumental con valor causal, partitivo extendido).

@@ -175,7 +175,7 @@ Una de les fórmules més útils per a l'A2:
 | Se m'ha oblidat | *Ahaztu zait* |
 | Se m'han oblidat les claus | *Giltzak ahaztu zaizkit* |
 | Se li oblida tot | *Dena ahazten zaio* |
-| Que no se t'oblidi! | *Ez zaizula ahaztu!* |
+| No ho oblidis! | *Ez ahaztu!* |
 
 ## Mini-diàleg
 
@@ -191,6 +191,6 @@ Una de les fórmules més útils per a l'A2:
 
 1. **El subjecte ergatiu NO existeix aquí.** No diguis *\*Nik gustatzen dut* (és un error molt comú): és *Niri gustatzen zait*. La persona no és qui actua.
 2. **Concordança NOR.** Si la cosa és plural, l'auxiliar és plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Algunes regions fan servir altres variants** (*zaidak, zaidan* en hitano), però en *batua* les formes estàndard són les de la taula.
+3. **A més, hi ha un tractament de confiança, l'*hitanoa* o *hika***, amb formes pròpies (*zait* → *zaidak / zaidan*, segons si es parla a un home o a una dona). També és *batua*, però només es fa servir entre gent molt propera; a l'A2 n'hi ha prou de saber que existeix i fer servir les formes de la taula.
 
 > **Nota cultural:** els parlants de basc solen abusar (amb afecte) d'*iruditzen zait* per opinar amb una certa cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. És la versió basca del "em sembla que..." matisat.
