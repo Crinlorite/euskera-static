@@ -96,7 +96,7 @@ curriculum:
 - id: places-town
   title: Llocs del poble (taberna, merkatua, hondartza, eliza, banketxea)
 - id: directions
-  title: Adreces (jo ezkerrera, segi aurrera, gainean/azpian)
+  title: Indicacions (jo ezkerrera, segi aurrera, gainean/azpian)
 - id: food-bar
   title: Bar i menjar (kafe hutsa, kafesnea, zuritoa, ogitartekoa, sagardoa)
 - id: meals

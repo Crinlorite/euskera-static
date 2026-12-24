@@ -3,7 +3,7 @@ code: 11-comprar
 level: a1
 title: Les compres
 order: 11
-description: Botigues, preus, quantitats i diàlegs bàsics per a fer la compra.
+description: Botigues, preus, quantitats i diàlegs bàsics per fer la compra.
 estimatedMinutes: 55
 covers:
 - shops
