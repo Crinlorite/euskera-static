@@ -157,6 +157,22 @@ test('el service worker no guarda otra copia del modelo', () => {
   assert.ok(sw.indexOf("startsWith('/models/whisper')) return") < sw.indexOf('event.respondWith(networkFirst'));
 });
 
+test('al activarse, el service worker borra sus caches viejas pero no el modelo de voz', async () => {
+  // Si lo borra a mitad de «Preparar», el motor no encuentra el modelo y sale un error;
+  // y con cada sw.js nuevo habria que volver a bajar los 40 MB.
+  const sw = readFileSync(new URL('../public/sw.js', import.meta.url), 'utf8');
+  const version = /CACHE_VERSION = '([^']+)'/.exec(sw)[1];
+  const nombres = new Set(['transformers-cache', 'pages-euskera-v1', 'static-euskera-v1', `pages-${version}`]);
+  const oyentes = {};
+  const self = { addEventListener: (n, f) => { oyentes[n] = f; }, skipWaiting() {}, clients: { claim: async () => {} }, location: { origin: 'https://x' } };
+  const caches = { keys: async () => [...nombres], delete: async (n) => nombres.delete(n) };
+  new Function('self', 'caches', sw)(self, caches);
+  let espera;
+  oyentes.activate({ waitUntil: (p) => { espera = p; } });
+  await espera;
+  assert.deepEqual([...nombres], ['transformers-cache', `pages-${version}`]);
+});
+
 test('el banco de audio no guarda formas que ya no ensena ninguna leccion', () => {
   const raiz = new URL('../src/content/lessons/', import.meta.url);
   let texto = '';

@@ -33,6 +33,11 @@ const STATIC_CACHE = `static-${CACHE_VERSION}`;
 const PAGES_CACHE = `pages-${CACHE_VERSION}`;
 const ASSETS_CACHE = `assets-${CACHE_VERSION}`;
 
+// El modelo de voz del gimnasio (40 MB) lo guarda su motor con este nombre, sin
+// versión. No es nuestra: borrarla al activarse dejaba sin modelo a quien lo estaba
+// preparando en su primera visita. Los modelos viejos los limpia lib/gimnasio.mjs.
+const MODELO_CACHE = 'transformers-cache';
+
 // Shell mínimo: lo que la app necesita para arrancar offline.
 // El resto se cachea on-demand al visitarse.
 const PRECACHE = [
@@ -69,7 +74,7 @@ self.addEventListener('activate', (event) => {
       .then((names) =>
         Promise.all(
           names
-            .filter((n) => !n.endsWith(CACHE_VERSION))
+            .filter((n) => n !== MODELO_CACHE && !n.endsWith(CACHE_VERSION))
             .map((n) => caches.delete(n))
         )
       )
