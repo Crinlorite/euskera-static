@@ -86,7 +86,7 @@ export const TEXTOS = {
     gracias: 'Eskerrik asko! Grazas polo teu apoio.',
     pendiente: 'Pagamento pendente: completarase cando o confirme a tenda.',
     fallo: 'Non se puido completar o pagamento.',
-    privacidad: '<strong>Propinas de «Apoia Kaixo» (só nas apps):</strong> págase coa compra integrada da tenda do teu dispositivo, que é quen xestiona o pagamento. Kaixo non ve nin garda os teus datos de pagamento, e a propina non desbloquea nada.',
+    privacidad: '<strong>Propinas de «Apoia Kaixo» (só nas apps):</strong> páganse coa compra integrada da tenda do teu dispositivo, que é quen xestiona o pagamento. Kaixo non ve nin garda os teus datos de pagamento, e a propina non desbloquea nada.',
   },
   oc: {
     titulo: 'Sosten Kaixo',

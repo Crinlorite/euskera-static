@@ -96,7 +96,7 @@ curriculum:
 - id: places-town
   title: Lugares da vila (taberna, merkatua, hondartza, eliza, banketxea)
 - id: directions
-  title: Enderezos (jo ezkerrera, segi aurrera, gainean/azpian)
+  title: Direccións (jo ezkerrera, segi aurrera, gainean/azpian)
 - id: food-bar
   title: Bar e comida (kafe hutsa, kafesnea, zuritoa, ogitartekoa, sagardoa)
 - id: meals
