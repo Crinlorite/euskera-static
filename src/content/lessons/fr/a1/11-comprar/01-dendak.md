@@ -126,4 +126,4 @@ Pour aller dans un magasin, utilise le cas **NORA** avec le suffixe `-ra` (desti
 - *Harategi**ra** joango naiz.* — J'irai à la boucherie.
 - *Fruta-denda**ra** joaten naiz astero.* — Je vais chez le primeur toutes les semaines.
 
-> **Note culturelle :** de nombreuses familles font encore leurs courses de manière séparée : le poisson à la *arrandegia* du quartier, le pain à la *okindegia*, et seulement le reste au supermarché. Il est courant d'entendre « *okindegira noa* » comme une expression routinière.
+> **Note culturelle :** de nombreuses familles font encore leurs courses de manière séparée : le poisson à l'*arrandegia* du quartier, le pain à l'*okindegia*, et seulement le reste au supermarché. Il est courant d'entendre « *okindegira noa* » comme une expression routinière.

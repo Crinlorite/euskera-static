@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Handiegia da" signifie que le vêtement est…'
   options:
-  - Trop chère
-  - Trop grande
-  - Très jolie
-  - Trop petite
+  - Trop cher
+  - Trop grand
+  - Très joli
+  - Trop petit
   answer: 1
   explanation: 'Le *-egi* de l''unité 04 (gehiegi/gutxiegi) appliqué à la taille : handi**egi**a = trop grand ; txiki**egi**a = trop petit.'
 - id: ex-a2-ge5-mc2
@@ -50,7 +50,7 @@ exercises:
   prompt: C'est trop petit pour moi ; je veux l'échanger = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = échanger. *Geratzen zait* = ça me va (NOR-NORI : le vêtement À MOI).'
+  explanation: '*Aldatu* = échanger. *Geratzen zait* = ça me va / ça me taille (selon l''adjectif ; NOR-NORI : le vêtement À MOI).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:

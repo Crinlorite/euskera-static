@@ -78,7 +78,7 @@ exercises:
     - { eu: "jo ezkerrera", es: "tourne à gauche" }
     - { eu: "jo eskuinera", es: "tourne à droite" }
     - { eu: "segi aurrera", es: "continue tout droit" }
-    - { eu: "jarraitu zuzen", es: "continue tout droit" }
+    - { eu: "jarraitu zuzen", es: "poursuis tout droit" }
     - { eu: "zeharkatu", es: "traverser" }
     - { eu: "zebra-bidea", es: "passage piéton" }
     - { eu: "semaforoa", es: "feu de signalisation" }
@@ -109,7 +109,7 @@ En basque, l'impératif affirmatif des verbes de mouvement est très direct :
 | **Sartu** | sartu | entre |
 | **Irten** | irten | sors |
 | **Zeharkatu** | zeharkatu | traverse |
-| **Iritsi** / **heldu** | iritsi / heldu | arrive (… arte = \"jusqu'à…\") |
+| **Iritsi** / **heldu** | iritsi / heldu | arrive (… arte = « jusqu'à… ») |
 
 > *Jo* signifie littéralement "frapper", mais s'utilise métaphoriquement comme "se diriger vers" : **jo ezkerrera** = "va vers la gauche".
 

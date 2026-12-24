@@ -60,7 +60,7 @@ exercises:
   - eu: hobe duzu...
     es: il vaut mieux que tu...
   - eu: komeni zaizu
-    es: il te convient
+    es: il est bon pour toi / tu as intérêt à
   - eu: aholkua ematea
     es: donner un conseil
   - eu: garrantzitsua da
@@ -130,13 +130,13 @@ Pour le niveau A2, voici deux formules qu'il est bon de mémoriser en bloc :
 
 Plus distant : **hobe litzateke** + *-tzea* — « il vaudrait mieux ».
 
-### *Komeni zaizu / komeni da* — « il te convient / il convient »
+### *Komeni zaizu / komeni da* — « il est bon pour toi / il convient »
 
 | Français | Basque |
 |---|---|
-| Il te convient de marcher plus | *Gehiago **ibiltzea** komeni zaizu* |
+| Tu as intérêt à marcher plus | *Gehiago **ibiltzea** komeni zaizu* |
 | Il convient de manger des fruits | *Fruta **jatea** komeni da* |
-| Il ne te convient pas de fumer | *Erretzea **ez zaizu komeni*** |
+| Ce n'est pas bon pour toi de fumer | *Erretzea **ez zaizu komeni*** |
 
 ### Autres formules utiles
 

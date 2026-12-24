@@ -89,7 +89,7 @@ exercises:
     es: Je te rappelle plus tard
 ---
 
-Parler au téléphone dans une autre langue est intimidant — on ne voit pas le visage, il n'y a pas de gestes. C'est pourquoi cette leçon est **purement formulaire** : des phrases toutes faites qui fonctionnent toujours, de l'appel formel au message vocal WhatsApp.
+Parler au téléphone dans une autre langue est intimidant — on ne voit pas le visage, il n'y a pas de gestes. C'est pourquoi cette leçon est **faite de formules toutes faites** : des phrases figées qui fonctionnent toujours, de l'appel formel au message vocal WhatsApp.
 
 ## Décrocher et demander
 

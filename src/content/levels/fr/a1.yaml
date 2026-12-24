@@ -172,15 +172,15 @@ curriculum:
 - id: daily-routine
   title: Routine quotidienne (esnatu, jaiki, gosaldu, dutxatu, lan egin, bazkaldu, afaldu, lo egin)
 - id: habitual-aspect
-  title: 'Aspect habituel : partizipioa + -tzen / -ten (egunero gosaltzen dut)'
+  title: 'Aspect habituel : participe + -tzen / -ten (egunero gosaltzen dut)'
 - id: frequency-adverbs
   title: Fréquence (egunero, beti, askotan, batzuetan, inoiz ez)
 - id: participle-form
   title: 'Partizipioa : forme du verbe pour le passé récent (jan, edan, joan, etorri)'
 - id: recent-past-dut
-  title: 'Passé récent NOR-NORK : partizipioa + dut/duzu/du (jan dut, ikusi dut)'
+  title: 'Passé récent NOR-NORK : participe + dut/duzu/du (jan dut, ikusi dut)'
 - id: recent-past-naiz
-  title: 'Passé récent NOR : partizipioa + naiz/zara/da (joan naiz, etorri naiz)'
+  title: 'Passé récent NOR : participe + naiz/zara/da (joan naiz, etorri naiz)'
 - id: recent-past-time-markers
   title: Marqueurs du passé récent (gaur, gaur goizean, atzo, atzo arratsaldean)
 - id: a1-exam-review

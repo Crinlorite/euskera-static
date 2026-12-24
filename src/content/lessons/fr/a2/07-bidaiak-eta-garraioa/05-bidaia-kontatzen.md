@@ -66,7 +66,7 @@ exercises:
   - eu: merezi izan zuen
     es: ça en valait la peine
   - eu: oroigarria
-    es: le souvenir (souvenir)
+    es: le souvenir (objet rapporté)
   - eu: paisaia ikusgarria
     es: un paysage impressionnant
   - eu: bertako janaria
@@ -114,7 +114,7 @@ Remarque le mélange des temps, que tu maîtrises déjà : *joan ginen* (ponctue
 
 ## Phrases pour le verdict
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | On s'est super bien amusés | *Primeran pasatu genuen* |
 | Ça en valait la peine | *Merezi izan zuen* |

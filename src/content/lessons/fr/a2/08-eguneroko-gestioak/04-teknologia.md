@@ -95,7 +95,7 @@ Du papier au pixel : la leçon de **technologie quotidienne**. Du vocabulaire qu
 
 ## Les appareils
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | L'ordinateur | *ordenagailua* |
 | L'ordinateur portable | *eramangarria* |
@@ -108,7 +108,7 @@ Du papier au pixel : la leçon de **technologie quotidienne**. Du vocabulaire qu
 
 ## Le web et les comptes
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Le réseau / internet | *sarea / internet* |
 | Le wifi | *wifia* |
@@ -126,7 +126,7 @@ Du papier au pixel : la leçon de **technologie quotidienne**. Du vocabulaire qu
 
 ## Les verbes numériques
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Allumer / éteindre | *piztu / itzali* |
 | Télécharger | *deskargatu / jaitsi* |

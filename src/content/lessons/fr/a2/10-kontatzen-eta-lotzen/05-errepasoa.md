@@ -78,7 +78,7 @@ exercises:
   - eu: bazkaldu ondoren
     es: après avoir mangé
   - eu: ikasteko / ikastera
-    es: pour apprendre / à apprendre
+    es: pour apprendre / pour apprendre (mouvement)
   - eu: handiegia
     es: trop grand
   - eu: euria egingo du
@@ -106,7 +106,7 @@ exercises:
     es: B1 maila!
 ---
 
-Dernière leçon du A2. **Pas de nouvelle grammaire** — il y a quelque chose de mieux : la preuve que tout ce que vous avez appris fonctionne ENSEMBLE. Format examen : lis, écoute ta voix intérieure en basque et réponds. *Ea zer moduz!*
+Dernière leçon du A2. **Pas de nouvelle grammaire** — il y a quelque chose de mieux : la preuve que tout ce que tu as appris fonctionne ENSEMBLE. Format examen : lis, écoute ta voix intérieure en basque et réponds. *Ea zer moduz!*
 
 ## La carte de ce qui est déjà à toi
 

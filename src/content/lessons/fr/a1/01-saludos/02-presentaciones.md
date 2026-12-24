@@ -41,14 +41,14 @@ exercises:
   - eu: Ondo, eskerrik asko
     es: Bien, merci
   - eu: Ni ere ondo
-    es: Moi aussi, bien
+    es: Moi aussi, ça va bien
 ---
 
-Pour te présenter en euskera, une formule très simple suffit : **Ni** (je) + ton prénom + **naiz** (suis).
+Pour te présenter en basque, une formule très simple suffit : **Ni** (je) + ton prénom + **naiz** (suis).
 
 ## Le modèle
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *Ni Egoitz naiz.* | Je suis Egoitz. |
 | *Ni Maialen naiz.* | Je suis Maialen. |
@@ -60,7 +60,7 @@ Le verbe **izan** (« être ») change selon la personne. Pour l'instant, mémor
 - *Zu* + **zara** → tu es
 - *Hura* + **da** → il/elle est
 
-> En euskera, le verbe n'a pas de genre grammatical : *Hura da* vaut aussi bien pour « il est » que pour « elle est ». C'est le contexte ou le prénom qui le précise.
+> En basque, le verbe n'a pas de genre grammatical : *Hura da* vaut aussi bien pour « il est » que pour « elle est ». C'est le contexte ou le prénom qui le précise.
 
 ## « Comment ça va ? »
 

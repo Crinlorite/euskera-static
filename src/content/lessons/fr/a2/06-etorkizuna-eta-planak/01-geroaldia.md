@@ -40,7 +40,7 @@ exercises:
   - izango
   - izanda
   answer: 2
-  explanation: '*Izango ditut* = j''aurai (je les aurai). *Izan* → *izango* est le futur du verbe être/avoir.'
+  explanation: '*Izango ditut* = j''aurai (je les fêterai). *Izan* → *izango* est le futur du verbe être/avoir.'
 - id: ex-a2-et1-fb1
   type: fill-in-blank
   prompt: J'achèterai du pain = ogia ___ dut. (erosi)

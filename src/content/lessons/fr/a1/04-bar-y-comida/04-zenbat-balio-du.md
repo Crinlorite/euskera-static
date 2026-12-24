@@ -23,14 +23,14 @@ exercises:
   explanation: '*zenbat* = combien ; *balio* = vaut/coûte ; *du* = « il/elle a/coûte ».'
 - id: ex-zbd-mc2
   type: multiple-choice
-  prompt: Comment dit-on « vingt » en euskera ?
+  prompt: Comment dit-on « vingt » en basque ?
   options:
   - hamar
   - hamabost
   - hogei
   - ehun
   answer: 2
-  explanation: '*hogei* = 20. C''est la base du système vigésimal de l''euskera.'
+  explanation: '*hogei* = 20. C''est la base du système vigésimal du basque.'
 - id: ex-zbd-fb1
   type: fill-in-blank
   prompt: Ça coûte 3 euros = ___ euro balio du.
@@ -101,11 +101,11 @@ exercises:
     es: euro
 ---
 
-Pour demander les prix en euskera et comprendre ce qu'on vous dit au moment de payer, vous avez besoin de deux choses : la formule **Zenbat balio du?** et les nombres jusqu'à 100. Le système de numération de l'euskera est **vigésimal** (il repose sur des groupes de 20), il demande donc un peu d'habitude.
+Pour demander les prix en basque et comprendre ce qu'on vous dit au moment de payer, vous avez besoin de deux choses : la formule **Zenbat balio du?** et les nombres jusqu'à 100. Le système de numération du basque est **vigésimal** (il repose sur des groupes de 20), il demande donc un peu d'habitude.
 
 ## La question clé
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *Zenbat balio du?* | Combien ça coûte ? |
 | *Zenbat da?* | Ça fait combien ? |
@@ -118,7 +118,7 @@ Pour demander les prix en euskera et comprendre ce qu'on vous dit au moment de p
 
 Vous avez déjà vu ceux de 1 à 10 dans l'unité sur la famille. Voici ceux de 11 à 20 :
 
-| Nombre | Euskera |
+| Nombre | Basque |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -135,9 +135,9 @@ Vous avez déjà vu ceux de 1 à 10 dans l'unité sur la famille. Voici ceux de 
 
 ## Les dizaines : le système vigésimal
 
-Voilà la surprise de l'euskera. Les dizaines se comptent **par groupes de 20** :
+Voilà la surprise du basque. Les dizaines se comptent **par groupes de 20** :
 
-| Nombre | Euskera | Logique |
+| Nombre | Basque | Logique |
 |---|---|---|
 | 20 | *hogei* | base |
 | 30 | *hogeita hamar* | « 20 et 10 » |
@@ -153,7 +153,7 @@ Voilà la surprise de l'euskera. Les dizaines se comptent **par groupes de 20** 
 
 ## Dire un prix
 
-| Prix | Euskera |
+| Prix | Basque |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |

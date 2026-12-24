@@ -24,7 +24,7 @@ exercises:
   explanation: '*ogitartekoa* vient de *ogi* (pain) + *arte* (entre) : "ce qui est entre deux pains" — le sandwich.'
 - id: ex-pin-mc2
   type: multiple-choice
-  prompt: Vous voulez un pincho de tortilla. Comment le demandez-vous ?
+  prompt: Vous voulez un pintxo de tortilla. Comment le demandez-vous ?
   options:
   - Tortillaren pintxoa
   - Tortilla pintxoa bat
@@ -34,7 +34,7 @@ exercises:
   explanation: '"Pintxo bat" perd le `-a` quand il est suivi de *bat* ; le descripteur (*tortilla*) se place avant.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plato combinado" en basque = ___ ___.'
+  prompt: '"Assiette composée" en basque = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu
@@ -47,7 +47,7 @@ exercises:
 - id: ex-pin-fc
   type: flashcards
   cards:
-    - { eu: "pintxoa", es: "pincho (petite tapa)" }
+    - { eu: "pintxoa", es: "pintxo (petite tapa)" }
     - { eu: "ogitartekoa", es: "sandwich" }
     - { eu: "plater konbinatua", es: "assiette composée" }
     - { eu: "errazioa", es: "portion" }
@@ -59,7 +59,7 @@ exercises:
     - { eu: "txorizoa", es: "chorizo" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "antxoa", es: "anchois" }
-    - { eu: "Niretzat pintxo bat", es: "Pour moi, un pincho" }
+    - { eu: "Niretzat pintxo bat", es: "Pour moi, un pintxo" }
     - { eu: "Errazio bat hartuko dugu", es: "Nous prendrons une portion" }
 - id: ex-pin-mp
   type: match-pairs
@@ -78,7 +78,7 @@ La grande culture des bars basques tourne autour de trois formats principaux : l
 
 ## Les trois formats
 
-| Euskera | Français | Taille |
+| Basque | Français | Taille |
 |---|---|---|
 | *pintxoa* | pintxo / tapa | petit, de comptoir |
 | *ogitartekoa* | sandwich | moyen, dans du pain |
@@ -91,7 +91,7 @@ La grande culture des bars basques tourne autour de trois formats principaux : l
 
 Voici les garnitures les plus courantes que vous verrez sur l'ardoise d'un bar :
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *tortilla* | tortilla (omelette de pommes de terre) |
 | *txistorra* | txistorra |
@@ -106,10 +106,10 @@ Voici les garnitures les plus courantes que vous verrez sur l'ardoise d'un bar :
 
 La formule est : **descripteur + format + bat (mesedez)**. Le descripteur (ce qu'il contient) se place avant.
 
-- *Tortilla **pintxo bat**, mesedez.* — Un pincho de tortilla, s'il vous plaît.
+- *Tortilla **pintxo bat**, mesedez.* — Un pintxo de tortilla, s'il vous plaît.
 - *Gazta **ogitartekoa**, mesedez.* — Un sandwich au fromage, s'il vous plaît.
 - *Txistor **errazio bat** hartuko dugu.* — Nous prendrons une portion de txistorra.
-- *Ogitarteko **mistoa**, mesedez.* — Un sandwich mixte, s'il vous plaît.
+- *Ogitarteko **mistoa**, mesedez.* — Un sandwich mixte (jambon-fromage), s'il vous plaît.
 
 > Quand vous commandez pour partager, vous utilisez **dugu** ("nous avons / nous prenons") ou **hartuko dugu** ("nous prendrons"). En groupe, il est très courant de commander plusieurs portions pour tout le monde.
 
@@ -121,13 +121,13 @@ La formule est : **descripteur + format + bat (mesedez)**. Le descripteur (ce qu
 - **hotza** — froid / **beroa** — chaud :
   - *Ogitarteko beroa* — sandwich chaud (passé à la plancha)
 - **eta...** — et... (pour ajouter) :
-  - *Tortilla pintxoa **eta** ardo beltz bat* — un pincho de tortilla et un vin rouge
+  - *Tortilla pintxoa **eta** ardo beltz bat* — un pintxo de tortilla et un vin rouge
 
 ## À table en groupe
 
 > — *Zer hartuko dugu?* — Qu'est-ce qu'on prend ?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Pour moi, un pincho de tortilla et un zurito.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Pour moi, un pintxo de tortilla et un zurito.
 >
 > — *Eta zuretzat?* — Et pour toi ?
 >

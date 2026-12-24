@@ -82,7 +82,7 @@ Cette leçon te donne les outils pour parler de **fêtes et coutumes** et pour *
 | 31 décembre | *Urtezahar* | Réveillon du Nouvel An |
 | 24 décembre | *Olentzero* | Personnage charbonnier qui apporte des cadeaux |
 | Février / mars | *Inauteriak / Aratusteak* | Carnavals |
-| 5 février | *Santa Agata* (popular: *Santa Ageda*) | Chants traditionnels de maison en maison |
+| 5 février | *Santa Agata* (populaire : *Santa Ageda*) | Chants traditionnels de maison en maison |
 | Tous les deux ans | *Korrika* | Course populaire en faveur de la langue basque |
 | Août | *Aste Nagusia* | Grande Semaine de Bilbao |
 | Local (chaque village) | *Herriko jaiak* | Fêtes de village |

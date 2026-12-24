@@ -128,7 +128,7 @@ Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** q
 | Vers la montagne | *mendi**rantz*** |
 | Vers la maison | *etxe**rantz*** |
 | Vers le sud | *hego**rantz*** |
-| Vers toi | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Vers toi | *zu**ganantz*** (avec les personnes, *-rantz* se place après *-gan-*, comme dans *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Je me suis dirigé(e) vers la maison.
 >
@@ -147,7 +147,7 @@ Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom
 | bera / hura | *beragatik* / *harengatik* | à cause de lui/elle |
 | Lander | *Landerrengatik* | à cause de Lander |
 | la mère | *amarengatik* | à cause de la mère |
-| l'amour | *maitasunarengatik* | pour l'amour |
+| l'amour | *maitasunarengatik* | par amour |
 | la pluie | *euriagatik* | à cause de la pluie |
 
 > *Eskerrik asko **etorri zarelako, niregatik**!* — Merci d'être venu(e), pour moi !
@@ -160,7 +160,7 @@ Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom
 
 ## NONGO / NOIZKO — de quel lieu / moment
 
-Vous avez déjà vu *NON* (-an : en) au niveau A1. **NONGO** et **NOIZKO** transforment un lieu ou un temps en **modificateur** (attribut) :
+Vous avez déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO** transforment un lieu ou un temps en **modificateur** (attribut) :
 
 | Français | Basque |
 |---|---|

@@ -45,7 +45,7 @@ exercises:
   - eu: argitsua
     es: lumineux/se
   - eu: handia
-    es: grand
+    es: grand/e
   - eu: txikia
     es: petit/e
   - eu: lasaia
@@ -106,9 +106,9 @@ Cette leçon intègre tout le contenu du thème 9 : les pièces, les meubles, le
 
 ## Adjectifs utiles pour décrire la maison
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
-| *handia* | grand |
+| *handia* | grande |
 | *txikia* | petite |
 | *argitsua* | lumineuse |
 | *iluna* | sombre |
@@ -143,7 +143,7 @@ Construis ton propre paragraphe en répondant dans cet ordre :
 
 ## Vocabulaire final
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *etxebizitza* | logement |
 | *etxejabea* | propriétaire |

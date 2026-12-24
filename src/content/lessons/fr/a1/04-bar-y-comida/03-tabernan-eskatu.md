@@ -85,7 +85,7 @@ exercises:
   - eu: Hartuko dut
     es: Je prendrai
   - eu: Aizu!
-    es: S'il vous plaît !
+    es: Eh ! (pour interpeller)
   - eu: Niretzat
     es: Pour moi
   - eu: ona
@@ -115,7 +115,7 @@ Cela résout 80 % des situations. Note deux choses :
 
 Pour avoir l'air un peu plus naturel et moins "robotique", il existe d'autres manières tout aussi correctes :
 
-- **Hartuko dut...** — *Je prendrai...* (littéralement : "je prendrai"). Très utilisé.
+- **Hartuko dut...** — *Je prendrai...* Très utilisé.
   - *Ebakia hartuko dut.* — Je prendrai un café noisette.
   - *Garagardo bat hartuko dut.* — Je prendrai une bière.
 - **Niretzat...** — *Pour moi...* (quand vous commandez à plusieurs).
@@ -157,4 +157,4 @@ En basque, le "eh !" ou "s'il vous plaît !" typique pour attirer l'attention es
 >
 > — *Ederki!* — Parfait !
 
-> **Note culturelle :** dans une taverne basque, il est normal de commander au comptoir, de boire debout et de parler fort. *Mesedez* et *eskerrik asko* sont basiques mais pas obligatoires dans chaque phrase — contrairement au français, un "*ebakia*" sec n'est pas considéré comme impoli, tant que le ton est cordial.
+> **Note culturelle :** dans un bar basque, il est normal de commander au comptoir, de boire debout et de parler fort. *Mesedez* et *eskerrik asko* sont basiques mais pas obligatoires dans chaque phrase — contrairement au français, un "*ebakia*" sec n'est pas considéré comme impoli, tant que le ton est cordial.

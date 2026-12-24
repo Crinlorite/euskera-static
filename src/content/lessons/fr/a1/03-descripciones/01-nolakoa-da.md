@@ -103,9 +103,9 @@ Quand tu veux décrire comment est une personne ou une chose de manière **stabl
 
 | Basque | Français |
 |---|---|
-| *Nolakoa zara?* | Comment es-tu ? (à « tu ») |
-| *Nolakoa da?* | Comment est-il/elle ? (à « il/elle ») |
-| *Nolakoak dira?* | Comment sont-ils/elles ? (à « ils/elles ») |
+| *Nolakoa zara?* | Comment es-tu ? (« tu ») |
+| *Nolakoa da?* | Comment est-il/elle ? (« il/elle ») |
+| *Nolakoak dira?* | Comment sont-ils/elles ? (« ils/elles ») |
 
 > **Nolakoa** = comment ? (dans le sens de la qualité). Ne confonds pas avec **nola** (« comment » pour un état : *nola dago?* = comment va-t-il/elle ?). Tu verras la différence avec *egon* dans la leçon 4.
 
@@ -128,7 +128,7 @@ Le schéma est très régulier. L'adjectif porte toujours le `-a` de l'article :
 | *altua* | grand/e (de taille) | *baxua* (petit/e de taille) |
 | *handia* | grand/e | *txikia* (petit/e) |
 | *lodia* | gros/se | *argala* (mince) |
-| *gaztea* | jeune | *zaharra* / *heldua* (âgé/e) |
+| *gaztea* | jeune | *zaharra* (vieux/vieille) / *heldua* (adulte) |
 | *polita* | joli/e, beau/belle | *itsusia* (laid/e) |
 | *ederra* | magnifique | — |
 | *dotorea* | élégant/e | — |
@@ -136,7 +136,7 @@ Le schéma est très régulier. L'adjectif porte toujours le `-a` de l'article :
 ## Exemples d'utilisation
 
 - *Nire ama altua eta argala da.* — Ma mère est grande et mince.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Le frère de Mikel est jeune, mais moi je suis âgé(e).
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Le frère de Mikel est jeune, mais moi je suis adulte.
 - *Etxe hau handia da; nire etxea txikia da.* — Cette maison est grande ; ma maison est petite.
 
 ## Négation et intensité

@@ -83,7 +83,7 @@ Pour les minutes en basque, il y a trois constructions qui couvrent presque tout
 
 Contrairement au reste, avec « et demie » le pluriel ne porte pas sur l'heure mais sur le mot « demie » : le nombre reste sans *-ak*, et c'est *erdiak* qui le porte. Le verbe reste au pluriel (*dira*), même à une heure et demie :
 
-| Heure | Euskera |
+| Heure | Basque |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -98,7 +98,7 @@ Contrairement au reste, avec « et demie » le pluriel ne porte pas sur l'heure 
 
 Quand des minutes se sont écoulées depuis l'heure exacte, tu utilises la formule **HEURE-ak eta MINUTES** :
 
-| Heure | Euskera |
+| Heure | Basque |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ Quand des minutes se sont écoulées depuis l'heure exacte, tu utilises la formu
 
 À partir de la demie, on parle en fonction de l'heure suivante avec le mot **gutxi** (« moins »). L'ordre est : **HEURE-ak + MINUTES + gutxi**.
 
-| Heure | Euskera |
+| Heure | Basque |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |

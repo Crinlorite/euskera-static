@@ -40,10 +40,10 @@ exercises:
   type: multiple-choice
   prompt: Un "mekanikaria" travaille avec...
   options:
-  - malades
-  - livres
-  - voitures
-  - enfants
+  - des malades
+  - des livres
+  - des voitures
+  - des enfants
   answer: 2
   explanation: '"Mekanikaria" est le mécanicien, il travaille généralement dans des garages avec des voitures.'
 - id: ex-10-02-fb1
@@ -97,14 +97,14 @@ exercises:
   - eu: Zer da zure lanbidea?
     es: Quelle est ta profession ?
   - eu: Zertan egiten duzu lan?
-    es: Dans quoi travailles-tu ?
+    es: Que fais-tu comme travail ?
 ---
 
 Cette leçon **approfondit** les métiers que tu as déjà vus dans l'unité sur la description personnelle. Voici un répertoire plus large, axé sur ceux qui apparaissent dans les histoires et les conversations quotidiennes sur les voisins.
 
 ## Révision rapide
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *ikaslea* | étudiant/e |
 | *irakaslea* | professeur/e |
@@ -115,7 +115,7 @@ Cette leçon **approfondit** les métiers que tu as déjà vus dans l'unité sur
 
 ## Approfondissement
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *erizaina* | infirmier/ère |
 | *sukaldaria* | cuisinier/ère |
@@ -160,7 +160,7 @@ Tu connais déjà le modèle des premières unités :
 | Question | Français |
 |---|---|
 | *Zer da zure lanbidea?* | Quelle est ta profession ? |
-| *Zertan egiten duzu lan?* | Dans quoi travailles-tu ? |
+| *Zertan egiten duzu lan?* | Que fais-tu comme travail ? |
 | *Non egiten duzu lan?* | Où travailles-tu ? |
 | *Zer da bere lana?* | Quel est son travail ? |
 

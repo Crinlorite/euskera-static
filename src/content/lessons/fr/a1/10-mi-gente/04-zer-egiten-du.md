@@ -130,7 +130,7 @@ Associer la profession au lieu, c'est ce qui donne de la cohérence à la prése
 
 ## État civil (vocabulaire utile)
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *ezkonduta dago* | est marié(e) |
 | *ezkongabea da* | est célibataire |

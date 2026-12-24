@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\" : ici, \"banaiz\" signifie..."
   options:
-    - "Je suis (quelque part / dans un état)"
+    - "J'étais"
     - "Je suis"
     - "Si je suis"
     - "Je ne suis pas"
@@ -95,7 +95,7 @@ Pour les hypothèses sur le **futur probable** ou le présent, le basque utilise
 
 > **ba- + présent de l'auxiliaire, ... + futur**
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | S'il pleut, je n'irai pas | *Euria egiten **badu**, ez naiz joango* |
 | Si tu as le temps, viens | *Astia **baduzu**, etorri* |
@@ -193,7 +193,7 @@ Le "j'achèter**ais** / j'irais / je serais" se forme avec **-ko/-go** (la même
 
 ## Expressions très utiles
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Voudrais-tu… ? | *Nahi **zenuke**…?* |
 | J'aimerais… | *Gustatuko **litzaidake**…* |

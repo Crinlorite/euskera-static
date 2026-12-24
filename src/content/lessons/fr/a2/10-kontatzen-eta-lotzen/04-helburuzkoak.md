@@ -22,7 +22,7 @@ exercises:
   explanation: '*-tzeko* = pour + infinitif : ikas**teko** = pour apprendre. (Oui, comme Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: Avec les verbes de mouvement (joan, etorri), « aller/venir + infinitif » se dit…
+  prompt: Avec les verbes de mouvement (joan, etorri), le complément de but (« pour + infinitif ») se forme avec…
   options:
   - -tzeko
   - -tzera

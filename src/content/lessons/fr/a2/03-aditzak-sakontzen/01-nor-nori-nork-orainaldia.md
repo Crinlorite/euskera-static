@@ -53,7 +53,7 @@ exercises:
   - eu: dizugu
     es: te le (nous)
   - eu: diote
-    es: le leur (eux)
+    es: le lui (eux)
   - eu: eman
     es: donner
   - eu: esan

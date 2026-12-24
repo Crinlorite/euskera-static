@@ -130,7 +130,7 @@ Au niveau A1, tu as vu le vocabulaire de base des **vêtements** et de la **mais
 |---|---|
 | Petite | *txikia (S)* |
 | Moyenne | *ertaina (M)* |
-| Grand | *handia (L)* |
+| Grande | *handia (L)* |
 | Taille 38, 40, 42 | *38, 40, 42 neurriak* |
 
 ## Logement : vocabulaire A2

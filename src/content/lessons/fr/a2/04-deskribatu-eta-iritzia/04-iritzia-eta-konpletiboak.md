@@ -163,7 +163,7 @@ Pour exprimer la **cause** (« parce que »), tu as deux options :
 | Français | Basque |
 |---|---|
 | Parce qu'il/elle est venu(e) | *Etorri **delako*** |
-| Parce que j'ai faim | *Goseak nagoelako* (o *gose naizelako*) |
+| Parce que j'ai faim | *Goseak nagoelako* (ou *gose naizelako*) |
 | Parce que c'est important | *Garrantzitsua **delako*** |
 | Parce que je n'aime pas ça | *Ez zaidalako gustatzen* |
 

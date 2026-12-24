@@ -52,7 +52,7 @@ exercises:
   - eu: lasai
     es: tranquille
   - eu: aspertuta
-    es: ennuyé/e
+    es: qui s'ennuie
   - eu: nekatuta
     es: fatigué/e
   - eu: beldur naiz
@@ -106,7 +106,7 @@ La plupart des sentiments passagers se construisent avec *egon* + adjectif ou ad
 | Fâché | *Haserre nago* |
 | Nerveux | *Urduri nago* |
 | Tranquille | *Lasai nago* |
-| Ennuyé | *Aspertuta nago* |
+| Je m'ennuie | *Aspertuta nago* |
 | Fatigué | *Nekatuta nago* |
 | Honteux | *Lotsatuta nago* |
 | Amoureux | *Maitemindurik nago* |

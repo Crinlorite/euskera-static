@@ -43,7 +43,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: jatorra
-    es: sympa (proche)
+    es: sympa (chaleureux/euse)
   - eu: atsegina
     es: agréable
   - eu: alaia
@@ -111,7 +111,7 @@ Pour chaque voisin, suis toujours ces étapes. Si tu les as, la description se c
 
 | Basque | Français |
 |---|---|
-| *jatorra* | sympa, proche |
+| *jatorra* | sympa, chaleureux/euse |
 | *atsegina* | agréable |
 | *alaia* | joyeux/euse |
 | *lasaia* | calme, tranquille |

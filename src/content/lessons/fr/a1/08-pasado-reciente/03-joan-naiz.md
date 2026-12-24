@@ -110,7 +110,7 @@ C'est **la règle fondamentale** du basque et la principale difficulté de cette
 
 ## Verbes intransitifs de base
 
-| Partizipioa | Moi (je suis / j'ai…) | Français |
+| Participe | Moi (je suis / j'ai…) | Français |
 |---|---|---|
 | *joan* | **joan naiz** | je suis allé |
 | *etorri* | **etorri naiz** | je suis venu |

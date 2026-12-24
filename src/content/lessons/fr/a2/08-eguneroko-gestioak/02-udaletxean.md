@@ -104,7 +104,7 @@ Le boss final de la vie d'adulte : **la paperasse**. Respirez : avec dix mots bi
 
 ## Le vocabulaire de la paperasse
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | La mairie | *udaletxea* |
 | Le registre municipal / s'inscrire au registre | *errolda / erroldatu* |

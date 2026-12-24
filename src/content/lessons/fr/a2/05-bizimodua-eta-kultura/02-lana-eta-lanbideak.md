@@ -173,7 +173,7 @@ Souviens-toi de ce suffixe du niveau A1 — productif pour les métiers :
 
 Pour décrire ton travail en des termes plus complexes, il est utile d'utiliser la **proposition relative** :
 
-> **verbe conjugado + -(e)n + sustantivo**
+> **verbe conjugué + -(e)n + nom**
 
 | Français | Basque |
 |---|---|

@@ -126,7 +126,7 @@ Pour bien raconter ce qui s'est passé, tu as besoin de dire **quand**. Cette le
 | *lehen* | avant |
 | *gero* | ensuite, après |
 
-> Si tu as remarqué, *atzo* (hier) et *bihar* (demain) sont deux mots si courts qu'ils s'apprennent d'un seul coup. *Etzi* (après-demain) est un mot que le français n'a pas en une seule pièce — un petit cadeau du basque.
+> Si tu l'as remarqué, *atzo* (hier) et *bihar* (demain) sont deux mots si courts qu'ils s'apprennent d'un seul coup. *Etzi* (après-demain) est un mot que le français n'a pas en une seule pièce — un petit cadeau du basque.
 
 ## Combinaison avec les moments de la journée
 

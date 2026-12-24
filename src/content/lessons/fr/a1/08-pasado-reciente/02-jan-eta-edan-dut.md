@@ -106,7 +106,7 @@ Les **verbes transitifs** sont ceux qui ont un objet : quelqu'un mange *quelque 
 
 ## Les verbes transitifs de base
 
-| Partizipioa | Je (j'ai…) | Français |
+| Participe | Je (j'ai…) | Français |
 |---|---|---|
 | *jan* | **jan dut** | j'ai mangé |
 | *edan* | **edan dut** | j'ai bu |

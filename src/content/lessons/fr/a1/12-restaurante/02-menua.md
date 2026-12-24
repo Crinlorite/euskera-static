@@ -133,12 +133,12 @@ Les salades, soupes et légumineuses sont courantes :
 - *entsalada errusiarra* — salade russe
 - *zopa* — soupe
 - *porrusalda* — soupe de poireaux et pomme de terre
-- *babarrunak* — haricots blancs
+- *babarrunak* — haricots
 - *paella* — paella
 
 ## Bigarren platera
 
-Ici, on distingue entre **arrainak** (poissons) et **haragiak** (viandes) :
+Ici, on fait la distinction entre **arrainak** (poissons) et **haragiak** (viandes) :
 
 | Arrainak | Haragiak |
 |---|---|
@@ -168,4 +168,4 @@ Desserts classiques dans les jatetxeak basques :
 - *ura* — eau
 - *kafea* — café
 
-> **Note culturelle :** **arroz-esnea, mamia et gazta-intxaurrak** sont les trois desserts les plus « du pays ». Si vous les voyez sur la carte, c'est bon signe que vous êtes dans un endroit avec une cuisine traditionnelle.
+> **Note culturelle :** **arroz-esnea, mamia et gazta-intxaurrak** sont les trois desserts les plus « du pays ». Si vous les voyez sur la carte, c'est bon signe : vous êtes dans un endroit qui propose une cuisine traditionnelle.

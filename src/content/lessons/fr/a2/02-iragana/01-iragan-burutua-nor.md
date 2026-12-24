@@ -134,7 +134,7 @@ Comme au présent, au passé, tu maintiens la distinction entre :
 
 Pour que la phrase exprime un passé révolu, le basque utilise des marqueurs temporels :
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Hier | *Atzo* |
 | Hier soir | *Bart* |

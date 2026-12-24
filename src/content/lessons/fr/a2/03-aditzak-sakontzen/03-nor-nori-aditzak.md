@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Que signifie "Ahaztu zait" ?
   options:
-  - Je l'ai oublié
-  - J'ai oublié
-  - Je l'ai oublié(e)
+  - Je l'ai oublié (verbe actif, une chose)
+  - J'ai oublié (ça m'est sorti de la tête)
+  - Je l'ai oublié(e) (une personne)
   - Il/Elle m'a oublié(e)
   answer: 1
   explanation: '*Ahaztu zait* = "j''ai oublié" — le sujet grammatical est la chose oubliée, et à moi (zait) "m''arrive" l''oubli.'
@@ -62,9 +62,9 @@ exercises:
   - eu: ahaztu zait
     es: j'ai oublié
   - eu: erori zaio
-    es: lui est tombé
+    es: ça lui est tombé
   - eu: gertatu zait
-    es: m'est arrivé
+    es: ça m'est arrivé
 - id: ex-a2-ad3-mp
   type: match-pairs
   pairs:
@@ -77,9 +77,9 @@ exercises:
   - eu: ahaztu zait
     es: j'ai oublié
   - eu: erori zait
-    es: m'est tombé
+    es: ça m'est tombé
   - eu: gertatu zait
-    es: m'est arrivé
+    es: ça m'est arrivé
 ---
 
 Les verbes **NOR-NORI** sont ceux où quelque chose (NOR) "arrive à quelqu'un" (NORI). Le sujet grammatical est **la chose**, pas la personne — exactement comme en français : *le cinéma me plaît* — c'est le cinéma qui est le sujet.
@@ -141,7 +141,7 @@ Pour NOR **pluriel** :
 | Le cinéma me plaît | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Les films me plaisent | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
 | Ça te semble bien | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
-| Un livre lui est tombé | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
+| Un livre lui est tombé des mains | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | J'ai oublié les clés | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
 > **Astuce :** la personne concernée est au cas NORI (-ari/-ei) et apparaît généralement au début. La chose est le sujet grammatical, et le verbe s'accorde avec elle.

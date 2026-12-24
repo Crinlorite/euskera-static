@@ -22,7 +22,7 @@ exercises:
   explanation: '*hutsa* vient de *huts* (« vide », « pur ») : café sans rien, café noir.'
 - id: ex-edj-mc2
   type: multiple-choice
-  prompt: Comment dit-on « eau » en euskera ?
+  prompt: Comment dit-on « eau » en basque ?
   options:
   - ardo
   - ura
@@ -32,7 +32,7 @@ exercises:
   explanation: '*ura* (avec l''article) ou *ur* (sans l''article).'
 - id: ex-edj-fb1
   type: fill-in-blank
-  prompt: Cidre (typique basque) = ___.
+  prompt: Cidre (typiquement basque) = ___.
   answers:
   - sagardoa
   - sagardo
@@ -79,13 +79,13 @@ exercises:
     - { eu: "tea", es: "thé" }
 ---
 
-Une bonne partie de la vie sociale en Euskal Herria passe par la **taberna** (le bar). Connaître les boissons et les plats de base en euskera t'ouvrira bien des portes : une bande d'amis, une visite dans un nouveau village, un *poteo*. Commençons par le vocabulaire.
+Une bonne partie de la vie sociale en Euskal Herria passe par la **taberna** (le bar). Connaître les boissons et les plats de base en basque t'ouvrira bien des portes : une bande d'amis, une visite dans un nouveau village, un *poteo*. Commençons par le vocabulaire.
 
 ## Le café et ses variantes
 
 Le café est probablement ce que tu commanderas le plus. Il en existe plusieurs variantes :
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *kafea* | le café (générique) |
 | *kafe hutsa* | café noir (littéral : « café pur/vide ») |
@@ -95,11 +95,11 @@ Le café est probablement ce que tu commanderas le plus. Il en existe plusieurs 
 | *infusioa* | infusion |
 | *tea* | thé |
 
-> *Kafesne* signifie littéralement « café-lait ». L'euskera forme beaucoup de mots composés ainsi, sans trait d'union et avec le mot principal à la fin.
+> *Kafesne* signifie littéralement « café-lait ». Le basque forme beaucoup de mots composés ainsi, sans trait d'union et avec le mot principal à la fin.
 
 ## Autres boissons
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *ura* | l'eau |
 | *zukua* | jus |
@@ -119,7 +119,7 @@ Le café est probablement ce que tu commanderas le plus. Il en existe plusieurs 
 
 Pour accompagner ce que tu bois :
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *ogia* | le pain |
 | *gazta* | fromage |

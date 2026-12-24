@@ -74,7 +74,7 @@ Le serveur commencera par l'une de ces phrases :
 
 Pour organiser votre commande, voici quatre expressions très utiles :
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *Hasteko...* | Pour commencer... |
 | *Bigarrenerako...* | Comme plat principal... |

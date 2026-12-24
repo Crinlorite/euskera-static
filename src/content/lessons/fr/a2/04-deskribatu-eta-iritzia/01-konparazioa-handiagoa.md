@@ -43,9 +43,9 @@ exercises:
   - eu: txikiagoa
     es: plus petit(e)
   - eu: altuagoa
-    es: plus grand(e)
+    es: plus grand(e) (en taille) / plus haut(e)
   - eu: baxuagoa
-    es: plus petit(e)
+    es: plus petit(e) (en taille) / plus bas(se)
   - eu: merkeagoa
     es: moins cher/chère
   - eu: garestiagoa
@@ -74,11 +74,11 @@ exercises:
   - eu: gutxiago
     es: moins
   - eu: hobea
-    es: mieux
+    es: meilleur(e)
   - eu: okerragoa
     es: pire
   - eu: azkarragoa
-    es: plus vite
+    es: plus rapide
 ---
 
 Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus grand que celui-là*, *je suis plus petit que toi*, *l'omelette est meilleure qu'hier*. En basque, la formule est très régulière et, une fois que vous la maîtrisez, elle ouvre la porte à une multitude de nouvelles phrases.
@@ -91,7 +91,7 @@ Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus 
 - **-ago** s'ajoute à l'adjectif ou à l'adverbe (comme le « -er » anglais ou la marque du comparatif en français).
 - S'il accompagne un nom déterminé, l'adjectif prend son **-a** habituel : *altuago**a***.
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Plus grand(e) | *handi**agoa*** |
 | Plus petit(e) | *txiki**agoa*** |
@@ -101,7 +101,7 @@ Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus 
 
 ## Phrases types
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Lander est plus grand qu'Olatz | *Lander Olatz **baino** altu**agoa** da* |
 | Cette maison est plus grande que celle-là | *Etxe hau hura **baino** handi**agoa** da* |
@@ -115,7 +115,7 @@ Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus 
 
 Certains adjectifs ne suivent pas la règle générale et il convient de les mémoriser :
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Bon → meilleur | *ona → **hobea*** |
 | Mauvais → pire | *txarra → **okerragoa*** |
@@ -130,7 +130,7 @@ Certains adjectifs ne suivent pas la règle générale et il convient de les mé
 
 Quand vous comparez des **actions** ou des **quantités**, *gehiago / gutxiago* fonctionnent comme des adverbes :
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Je travaille plus que toi | *Zuk **baino gehiago** lan egiten dut* |
 | Il/Elle étudie moins qu'avant | *Lehen **baino gutxiago** ikasten du* |
@@ -167,7 +167,7 @@ Ou bien avec le comparatif inversé :
 
 Une formule très productive :
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Ce n'est pas si cher | *Ez da **hain** garestia* |
 | Pas si vite | *Ez **hain** azkar* |

@@ -16,7 +16,7 @@ exercises:
   - eu: nire
     es: mon/ma
   - eu: zure
-    es: ton/le tien
+    es: ton/ta
   - eu: bere
     es: son/sa (à lui/elle)
   - eu: gure

@@ -102,7 +102,7 @@ Parler de **style de vie** et d'**environnement** est un bloc classique du nivea
 
 ## Habitudes saines
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Faire du sport | *kirola egin* |
 | Marcher / se promener | *paseatu* / *ibili* |
@@ -125,7 +125,7 @@ Parler de **style de vie** et d'**environnement** est un bloc classique du nivea
 
 Pour dire « X fois », tu utilises la formule **nombre + aldiz** :
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Une fois par jour | *Egunean behin* |
 | Deux fois par semaine | *Astean bi aldiz* / *birritan* |
@@ -137,7 +137,7 @@ Pour dire « X fois », tu utilises la formule **nombre + aldiz** :
 
 ## Environnement — *ingurumena*
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Environnement | *ingurumena* |
 | Nature | *natura* |
@@ -152,13 +152,13 @@ Pour dire « X fois », tu utilises la formule **nombre + aldiz** :
 
 ## Les conteneurs
 
-| Couleur habituelle | Euskera | Pour quoi |
+| Couleur habituelle | Basque | Pour quoi |
 |---|---|---|
 | Bleu | *edukiontzi urdina* | papera / papier |
 | Jaune | *edukiontzi horia* | plastikoa / plastique |
 | Vert | *edukiontzi berdea* | beira / verre |
 | Marron | *edukiontzi marroia* | organikoa / organique |
-| Gris | *edukiontzi grisa* | hondakinak / reste |
+| Gris | *edukiontzi grisa* | hondakinak / ordures ménagères |
 
 ## Phrases utiles pour donner son avis
 
@@ -171,7 +171,7 @@ Pour dire « X fois », tu utilises la formule **nombre + aldiz** :
 
 ## Vie de quartier
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Quartier | *auzoa* |
 | Voisin/e | *bizilaguna* |

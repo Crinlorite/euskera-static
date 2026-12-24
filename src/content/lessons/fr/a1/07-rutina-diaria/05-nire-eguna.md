@@ -80,7 +80,7 @@ exercises:
     es: au lit
 ---
 
-Cette leçon rassemble tout le contenu de l'unité : l'heure, les moments de la journée, les verbes de routine et la fréquence. L'objectif est que tu puisses raconter ta journée complète en euskera, du début à la fin.
+Cette leçon rassemble tout le contenu de l'unité : l'heure, les moments de la journée, les verbes de routine et la fréquence. L'objectif est que tu puisses raconter ta journée complète en basque, du début à la fin.
 
 ## La question clé : "Zer ordutan…?"
 

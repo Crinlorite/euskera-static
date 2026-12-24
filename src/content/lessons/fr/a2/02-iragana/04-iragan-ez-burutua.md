@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = je lisais ; "irakurtzen nuen" = j''ai lu'
   - '"Irakurri nuen" est au présent, "irakurtzen nuen" est au passé'
   answer: 0
-  explanation: 'C''est l''opposition clé du niveau A2 : *partizipioa* = fait ponctuel ; -tzen + auxiliaire passé = habitude ou action en cours.'
+  explanation: 'C''est l''opposition clé du niveau A2 : *participe* = fait ponctuel ; -tzen + auxiliaire passé = habitude ou action en cours.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Quand j'étais petit, je jouais au foot = Txikitan futbolean ___ nuen."
@@ -89,7 +89,7 @@ L'**imparfait** du basque (*iragan ez-burutua*) correspond, en gros, au « je ma
 
 > **verbe en -tzen / -ten + auxiliaire au passé**
 
-Comparez le présent et l'imparfait :
+Compare le présent et l'imparfait :
 
 | Présent (habitude aujourd'hui) | Imparfait (habitude hier) |
 |---|---|
@@ -132,10 +132,10 @@ Comparez le présent et l'imparfait :
 
 | Type | Forme | Signification |
 |---|---|---|
-| Burutua (accompli) | partizipioa + auxiliaire passé | fait ponctuel, terminé |
+| Burutua (accompli) | participe + auxiliaire passé | fait ponctuel, terminé |
 | Ez-burutua (imparfait) | -tzen + auxiliaire passé | habitude ou action en cours |
 
-Comparez :
+Compare :
 
 | Français | Basque |
 |---|---|
@@ -184,7 +184,7 @@ Ces marqueurs orientent la phrase vers l'imparfait/l'habitude :
 ## Pièges fréquents
 
 1. **Verbe régulier + -tzen** fonctionne presque toujours. Attention : *jan → jaten* (pas *jantzen*), *edan → edaten*, *egin → egiten*. Celles-ci se mémorisent en A1.
-2. **Ne traduisez pas littéralement « j'étais en train d'être »** : en basque, l'imparfait couvre une bonne partie des usages du passé descriptif, sans avoir besoin d'ajouter *ari*.
-3. **L'auxiliaire est le même** qu'avec le *partizipio* (*nintzen, nuen*) ; la seule chose qui change est la forme du verbe principal.
+2. **Ne traduis pas littéralement « j'étais en train d'être »** : en basque, l'imparfait couvre une bonne partie des usages du passé descriptif, sans avoir besoin d'ajouter *ari*.
+3. **L'auxiliaire est le même** qu'avec le *participe* (*nintzen, nuen*) ; la seule chose qui change est la forme du verbe principal.
 
-> **Résumé pratique :** si la phrase répond à « que s'est-il passé ? » → *partizipio + auxiliaire* (burutua). Si elle répond à « que faisais-tu habituellement ? » ou « comment était-ce ? » → *-tzen + auxiliaire passé* (ez-burutua). Si elle répond à « qu'étais-tu en train de faire à ce moment-là ? » → *-tzen ari + izan passé* (puntukaria).
+> **Résumé pratique :** si la phrase répond à « que s'est-il passé ? » → *participe + auxiliaire* (burutua). Si elle répond à « que faisais-tu habituellement ? » ou « comment était-ce ? » → *-tzen + auxiliaire passé* (ez-burutua). Si elle répond à « qu'étais-tu en train de faire à ce moment-là ? » → *-tzen ari + izan passé* (puntukaria).

@@ -30,7 +30,7 @@ exercises:
   - Soleil
   - Brouillard
   answer: 2
-  explanation: '*Eguzkia atera* = le soleil se lève ; au futur, *aterako da* — demain il fera soleil.'
+  explanation: '*Eguzkia atera* = le soleil sort (fait son apparition) ; au futur, *aterako da* — demain il fera soleil.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
   prompt: Comment demandes-tu la température ?
@@ -84,7 +84,7 @@ exercises:
   - eu: graduak
     es: les degrés
   - eu: iragarpena
-    es: la prévision / le pronostic
+    es: la prévision (météo)
   - eu: zaparrada
     es: l'averse
 - id: ex-a2-et4-mp
@@ -95,7 +95,7 @@ exercises:
   - eu: Euria egingo du
     es: Il pleuvra (prévision)
   - eu: Eguzkia aterako da
-    es: Le soleil se lèvera
+    es: Le soleil sortira
   - eu: Haizea dabil
     es: Il y a du vent
   - eu: Hotz handia egiten du
@@ -108,7 +108,7 @@ Dans un pays où il peut faire soleil, pleuvoir et de nouveau faire soleil dans 
 
 ## Le vocabulaire de base
 
-| Français | Euskera |
+| Français | Basque |
 |---|---|
 | Le temps | *eguraldia* |
 | Le soleil | *eguzkia* |
@@ -132,7 +132,7 @@ Dans un pays où il peut faire soleil, pleuvoir et de nouveau faire soleil dans 
 
 Autres tournures avec leur propre verbe :
 
-> *Eguzkia **atera da** / **aterako da**.* — Le soleil s'est levé / se lèvera.
+> *Eguzkia **atera da** / **aterako da**.* — Le soleil est sorti / sortira.
 >
 > *Haizea **dabil**.* — Il y a du vent (le vent « marche »).
 >

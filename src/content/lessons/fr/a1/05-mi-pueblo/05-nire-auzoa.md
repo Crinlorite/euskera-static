@@ -78,7 +78,7 @@ Une description typique de quartier ou de village suit cet ordre :
 
 ## Vocabulaire de description
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *handi* | grand |
 | *txiki* | petit |
@@ -93,7 +93,7 @@ Une description typique de quartier ou de village suit cet ordre :
 | *erdigunean* | au centre |
 | *kanpoaldean* | en périphérie |
 
-> Rappelle-toi : en euskera, les adjectifs se placent **après le nom** et on leur ajoute l'article `-a`. *Auzo + handi + a* → *auzo handia* (« le grand quartier ») ; *auzo + txiki + a* → *auzo txikia*.
+> Rappelle-toi : en basque, les adjectifs se placent **après le nom** et on leur ajoute l'article `-a`. *Auzo + handi + a* → *auzo handia* (« le grand quartier ») ; *auzo + txiki + a* → *auzo txikia*.
 
 ## Tout combiner : exemple modèle
 
@@ -101,7 +101,7 @@ Une description typique de quartier ou de village suit cet ordre :
 
 Traduction libre :
 
-> J'habite à Pamplona, dans le quartier Txantrea. Le quartier n'est pas très grand, mais il est tranquille et joli. Dans le quartier il y a un petit supermarché, deux bars et une boulangerie. L'école est à côté de la place, et la bibliothèque derrière l'école. Le parc est grand, et très bien pour les enfants. Dans le quartier il n'y a pas de cinéma, mais ce n'est pas un problème : le cinéma est au centre, et il est tout près. Ma maison est au deuxième étage, dans une rue tranquille.
+> J'habite à Pampelune, dans le quartier Txantrea. Le quartier n'est pas très grand, mais il est tranquille et joli. Dans le quartier il y a un petit supermarché, deux bars et une boulangerie. L'école est à côté de la place, et la bibliothèque derrière l'école. Le parc est grand, et très bien pour les enfants. Dans le quartier il n'y a pas de cinéma, mais ce n'est pas un problème : le cinéma est au centre, et il est tout près. Ma maison est au deuxième étage, dans une rue tranquille.
 
 ## Les questions qu'on va te poser
 

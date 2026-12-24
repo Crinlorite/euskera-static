@@ -76,7 +76,7 @@ exercises:
   - eu: bihurria
     es: espiègle
   - eu: zintzoa
-    es: sérieux, honnête
+    es: sage, honnête
   - eu: serioa
     es: sérieux
   - eu: lotsatia
@@ -110,7 +110,7 @@ Après avoir décrit quelqu'un physiquement, il est naturel de raconter **commen
 
 Les adjectifs viennent presque toujours par paires d'opposés :
 
-| Euskera | Français | Contraire |
+| Basque | Français | Contraire |
 |---|---|---|
 | *alaia* | joyeux | *triste* (triste — mais attention, c'est un état) |
 | *jatorra* | gentil, sympa | — |
@@ -120,7 +120,7 @@ Les adjectifs viennent presque toujours par paires d'opposés :
 | *lasaia* | tranquille, calme | *urduria* (nerveux) |
 | *langilea* | travailleur | *alferra* (fainéant, paresseux) |
 | *ausarta* | courageux | *beldurtia* (peureux) |
-| *zintzoa* | sérieux, honnête | *bihurria* (espiègle, turbulent) |
+| *zintzoa* | sage, honnête | *bihurria* (espiègle, turbulent) |
 | *serioa* | sérieux | — |
 | *lotsatia* | timide | — |
 | *bikaina* | excellent, super | — |
@@ -154,4 +154,4 @@ Une façon très naturelle de présenter quelqu'un est d'énoncer 3-4 traits de 
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Ma mère est très gentille et aimable. Elle est calme, mais mon père est nerveux. Mon frère est assez espiègle, mais moi, je suis sérieux !
+> Ma mère est très gentille et aimable. Elle est calme, mais mon père est nerveux. Mon frère est assez espiègle, mais moi, je suis sage !

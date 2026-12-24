@@ -137,7 +137,7 @@ Quand tu donnes un ordre avec un double objet ("donne-moi ceci", "dis-lui cela")
 
 Ces formes sont longues à apprendre ; au niveau A2, il suffit de connaître **emadazu / esadazu / emaiozu / esaiozu** et de comprendre qu'elles viennent des verbes *eman* / *esan*.
 
-## "S'il te plaît" et adoucisseurs
+## "S'il te plaît" et formules d'atténuation
 
 L'impératif en basque **ne sonne pas brusque** si tu ajoutes un mot de politesse :
 

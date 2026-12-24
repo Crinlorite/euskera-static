@@ -57,7 +57,7 @@ exercises:
     - { eu: "etxeko lanak", es: "les tâches ménagères" }
     - { eu: "garbitu", es: "nettoyer" }
     - { eu: "prestatu", es: "préparer" }
-    - { eu: "jaso", es: "ramasser" }
+    - { eu: "jaso", es: "ranger" }
     - { eu: "lisatu", es: "repasser" }
     - { eu: "ohea jantzi", es: "faire le lit" }
     - { eu: "ontziak garbitu", es: "faire la vaisselle" }
@@ -78,11 +78,11 @@ Dans cette leçon, tu apprends les verbes de base pour parler des **etxeko lanak
 
 ## Verbes clés
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *garbitu* | nettoyer |
 | *prestatu* | préparer |
-| *jaso* | ramasser |
+| *jaso* | ranger |
 | *jantzi* | habiller / mettre |
 | *atera* | sortir |
 | *zabaldu* | étendre / ouvrir |
@@ -107,7 +107,7 @@ Dans cette leçon, tu apprends les verbes de base pour parler des **etxeko lanak
 
 ## De la forme du dictionnaire au présent d'habitude
 
-Quand une action se répète habituellement (tous les jours, chaque semaine…), le verbe passe à la forme en `-tzen` ou `-ten` (celle que tu as vue dans l'unité 7) + l'auxiliaire **dut/duzu/du…** (que tu connais déjà de *ukan*) :
+Quand une action se répète habituellement (tous les jours, chaque semaine…), le verbe passe à la forme en `-tzen` ou `-ten` (celle que tu as vue dans l'unité 7) + l'auxiliaire **dut/duzu/du…** (issu de *ukan*, que tu connais déjà) :
 
 | Personne | Exemple | Français |
 |---|---|---|

@@ -34,14 +34,14 @@ exercises:
   explanation: "Pour préciser matin/après-midi, on place la partie de la journée avec le suffixe \"-(e)ko\" avant l'heure : *goizeko zortziak* (huit heures du matin)."
 - id: ex-03-em-fb1
   type: fill-in-blank
-  prompt: L'après-midi = ___ (complétez le mot).
+  prompt: Dans l'après-midi = ___ (complétez le mot).
   answers:
   - arratsaldean
   - Arratsaldean
-  explanation: '"Arratsalde" = après-midi ; avec le locatif "-(e)an" : *arratsaldean* (l''après-midi).'
+  explanation: '"Arratsalde" = après-midi ; avec le locatif "-(e)an" : *arratsaldean* (dans l''après-midi).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: La nuit = ___ (complétez le mot).
+  prompt: Pendant la nuit = ___ (complétez le mot).
   answers:
   - gauean
   - Gauean
@@ -79,15 +79,15 @@ exercises:
   - eu: gaua
     es: la nuit
   - eu: goizean
-    es: le matin
+    es: le matin (dans la matinée)
   - eu: eguerdian
     es: à midi
   - eu: arratsaldean
-    es: l'après-midi
+    es: l'après-midi (dans l'après-midi)
   - eu: iluntzean
     es: au crépuscule
   - eu: gauean
-    es: la nuit
+    es: la nuit (pendant la nuit)
   - eu: goizeko zortziak
     es: huit heures du matin
   - eu: arratsaldeko hirurak

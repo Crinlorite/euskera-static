@@ -132,7 +132,7 @@ Le point de grammaire de la leçon est le **destinatif -rako / -etarako** (pour)
 | Français | Basque |
 |---|---|
 | À quelle heure faut-il libérer la chambre ? | *Zer ordutan utzi behar da gela?* |
-| Y a-t-il des chambres de libre ? | *Gelarik badago libre?* |
+| Y a-t-il des chambres libres ? | *Gelarik badago libre?* |
 | La chambre a une belle vue | *Gelak bista ederra du* |
 | Pouvez-vous me réveiller à 7h ? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Tout est parfait, merci | *Dena primeran, eskerrik asko* |

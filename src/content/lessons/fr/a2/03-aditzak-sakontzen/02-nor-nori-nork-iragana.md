@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK passé : "il/elle le lui". Forme complète au passé : "il/elle lui a donné".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Comment dit-on "Je te l'ai dit" ?
+  prompt: Comment dit-on "Je te l'ai dit" (un autre jour / passé lointain) ?
   options:
   - Esan dizut
   - Esan nizun

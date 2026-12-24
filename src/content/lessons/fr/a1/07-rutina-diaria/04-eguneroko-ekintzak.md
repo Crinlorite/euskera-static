@@ -124,7 +124,7 @@ Pour dire ce que tu fais tous les jours, le basque utilise l'**aspect habituel**
 
 Ceux-ci s'utilisent **avec izan** car ils sont intransitifs — le sujet subit l'action sans objet :
 
-| Partizipioa | Aspect habituel | Signification |
+| Participe | Aspect habituel | Signification |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | je me réveille |
 | *jaiki* | *jaikitzen naiz* | je me lève |
@@ -140,7 +140,7 @@ Ceux-ci s'utilisent **avec izan** car ils sont intransitifs — le sujet subit l
 
 Ceux-ci s'utilisent **avec ukan** car ils ont un sujet et un objet :
 
-| Partizipioa | Aspect habituel | Signification |
+| Participe | Aspect habituel | Signification |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | je prends le petit-déjeuner |
 | *bazkaldu* | *bazkaltzen dut* | je déjeune |
@@ -153,7 +153,7 @@ Ceux-ci s'utilisent **avec ukan** car ils ont un sujet et un objet :
 | *irakurri* | *irakurtzen dut* | je lis |
 | *erosi* | *erosten dut* | j'achète |
 
-> **Pourquoi certains s'utilisent avec NAIZ et d'autres avec DUT ?** C'est la distinction clé du basque. *Esnatzen naiz* (je me réveille) est quelque chose qui m'arrive : il n'y a pas d'objet. *Jaten dut* (je mange) a un objet : *ogia jaten dut* (je mange du pain). Ceci sera vu en détail dans la prochaine unité — pour l'instant, mémorise les paires verbe + auxiliaire.
+> **Pourquoi certains s'utilisent-ils avec NAIZ et d'autres avec DUT ?** C'est la distinction clé du basque. *Esnatzen naiz* (je me réveille) est quelque chose qui m'arrive : il n'y a pas d'objet. *Jaten dut* (je mange) a un objet : *ogia jaten dut* (je mange du pain). Ceci sera vu en détail dans la prochaine unité — pour l'instant, mémorise les paires verbe + auxiliaire.
 
 ## Marqueurs de fréquence
 

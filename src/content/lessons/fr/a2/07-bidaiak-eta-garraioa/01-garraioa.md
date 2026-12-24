@@ -29,7 +29,7 @@ exercises:
   - Aireportuan
   - Errepidean
   answer: 2
-  explanation: '*Aireportua* = aéroport. La *geltokia* est pour le train/bus, le *portua* pour les bateaux et la *errepidea* est la route.'
+  explanation: '*Aireportua* = aéroport. La *geltokia* est pour le train/bus, le *portua* pour les bateaux et l''*errepidea* est la route.'
 - id: ex-a2-bi1-fb1
   type: fill-in-blank
   prompt: Je vais au travail à pied = lanera ___ joaten naiz.
@@ -94,7 +94,7 @@ L'unité sur le voyage commence. Premier arrêt : **les moyens de transport** et
 | Le bus | *autobusa* | *autobusez* |
 | L'avion | *hegazkina* | *hegazkinez* |
 | Le bateau | *itsasontzia* | *itsasontziz* |
-| La voiture | *autoa* (coloquial: *kotxea*) | *autoz* |
+| La voiture | *autoa* (familier : *kotxea*) | *autoz* |
 | Le vélo | *bizikleta* | *bizikletaz* |
 | À pied | — | *oinez* |
 

@@ -58,7 +58,7 @@ exercises:
     - { eu: "ezezaguna", es: "inconnu/e" }
     - { eu: "kuadrilla", es: "bande" }
     - { eu: "kuadrillakide", es: "membre de la bande" }
-    - { eu: "bikotekidea", es: "couple" }
+    - { eu: "bikotekidea", es: "partenaire" }
     - { eu: "nire ondoko bizilaguna", es: "mon voisin / ma voisine d'à côté" }
     - { eu: "gazteen kuadrilla", es: "la bande des jeunes" }
 ---
@@ -67,7 +67,7 @@ Dans cette unité, nous nous concentrons sur les gens qui t'entourent : les **bi
 
 ## Les mots-clés
 
-| Basque | Français | De quel type de relation |
+| Basque | Français | Type de relation |
 |---|---|---|
 | *laguna* | ami/e | confiance personnelle |
 | *lagun mina* | ami/e intime | confiance maximale |
@@ -106,4 +106,4 @@ La **kuadrilla** est une institution sociale très typique d'Euskal Herria : un 
 - **Nire kuadrillarekin afaltzera noa.** — Je vais dîner avec ma bande.
 - **Bera nire kuadrillakidea da.** — Il/Elle est de ma bande.
 
-> **Note culturelle :** la différence entre "amis" et "kuadrilla" est que la *kuadrila* se retrouve **régulièrement** (toutes les semaines ou presque), a ses propres rituels (le repas du dimanche, les fêtes du village, la tournée de bars spécifiques) et se transmet souvent : les fils et les filles se connaissent et forment leur propre *kuadrila* en suivant celle de leurs parents.
+> **Note culturelle :** la différence entre "amis" et "kuadrilla" est que la *kuadrilla* se retrouve **régulièrement** (toutes les semaines ou presque), a ses propres rituels (le repas du dimanche, les fêtes du village, la tournée de bars spécifiques) et se transmet souvent : les fils et les filles se connaissent et forment leur propre *kuadrilla* en suivant celle de leurs parents.

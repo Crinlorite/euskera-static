@@ -37,7 +37,7 @@ exercises:
   prompt: Il y a un mois, je suis allé(e) à Donosti = Duela hilabete Donostira joan ___ .
   answers:
   - nintzen
-  explanation: 'Fait ponctuel du passé : *partizipioa + nintzen*.'
+  explanation: 'Fait ponctuel du passé : *participe + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: rencontrer (quelqu'un)
   - eu: oroitzapen
-    es: je me souviens
+    es: souvenir
   - eu: bidaiatu
     es: voyager
   - eu: ezkondu
@@ -88,7 +88,7 @@ exercises:
     es: il/elle a quitté son travail
 ---
 
-Cette leçon est **intégrative** : elle combine le passé composé, l'imparfait et l'aspect progressif pour que tu apprennes à **raconter une expérience** avec la chorégraphie des temps qu'utilise le basque.
+Cette leçon est **intégrative** : elle combine le passé complet, l'imparfait et l'aspect progressif pour que tu apprennes à **raconter une expérience** avec la chorégraphie des temps qu'utilise le basque.
 
 Ce que tu as déjà :
 

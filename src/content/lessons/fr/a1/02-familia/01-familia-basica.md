@@ -53,11 +53,11 @@ exercises:
     es: frères et sœurs
 ---
 
-Le basque a une particularité très intéressante dans le vocabulaire de la famille : **le mot pour « sœur » dépend de si elle est la sœur d'un homme ou d'une femme**.
+Le basque a une particularité très intéressante dans le vocabulaire de la famille : **le mot pour « sœur » varie selon qu'il s'agit de la sœur d'un homme ou d'une femme**.
 
 ## Vocabulaire de base
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *aita* | père |
 | *ama* | mère |

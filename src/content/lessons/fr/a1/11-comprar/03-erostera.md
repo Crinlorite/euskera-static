@@ -101,7 +101,7 @@ Trois manières fréquentes, de la plus familière à la plus polie :
 - **Nolakoa nahi duzu?** — Comment le voulez-vous ? (quelle qualité / type)
 - **Zenbat nahi duzu?** — Combien en voulez-vous ?
 - **Besterik?** / **Besterik nahi duzu?** — Autre chose ? / Vous désirez autre chose ?
-- **Pentsatu duzu?** — Vous avez réfléchi ?
+- **Pentsatu duzu?** — Vous avez choisi ?
 
 Et pour finir :
 

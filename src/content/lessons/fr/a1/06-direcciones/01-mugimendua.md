@@ -159,7 +159,7 @@ Trois verbes de base apparaissent constamment : **joan** (aller), **etorri** (ve
 | *jaitsi* | descendre | *Aldapa jaitsi dut.* — J'ai descendu la pente. |
 | *iritsi / heldu* | arriver | *Iruñera iritsi naiz.* — Je suis arrivé(e) à Pampelune. |
 
-## Pourquoi les formes synthétiques sont-elles importantes
+## Pourquoi les formes synthétiques sont-elles importantes ?
 
 En basque, la plupart des verbes se conjuguent avec un **auxiliaire** : *jan dut* (j'ai mangé), *ikusi dut* (j'ai vu). Mais quelques verbes très fréquents — parmi lesquels **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — ont une conjugaison propre "compacte" (*synthétique*) qui s'utilise au présent. Comme ils apparaissent très souvent, il est plus facile de mémoriser les six formes que de faire des détours.
 

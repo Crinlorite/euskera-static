@@ -51,13 +51,13 @@ exercises:
   - eu: Atera kontua, mesedez
     es: Apportez-moi l'addition, s'il vous plaît
   - eu: Kobratuko al didazu?
-    es: Tu peux m'encaisser ?
+    es: Vous pouvez m'encaisser ?
   - eu: Zenbat da dena?
     es: Ça fait combien en tout ?
   - eu: Txartelaz ordain dezaket?
     es: Je peux payer par carte ?
   - eu: dirua
-    es: l'argent liquide, les espèces
+    es: l'argent
   - eu: txartela
     es: la carte
   - eu: kanbioa
@@ -76,11 +76,11 @@ La fin du repas a son petit scénario : demander l'addition, payer et prendre co
 
 Trois manières, toutes correctes :
 
-| Euskera | Français | Ton |
+| Basque | Français | Ton |
 |---|---|---|
 | **Kontua, mesedez.** | L'addition, s'il vous plaît. | neutre, clair |
 | **Atera kontua, mesedez.** | Apportez-moi l'addition, s'il vous plaît. | neutre |
-| **Kobratuko al didazu?** | Tu peux m'encaisser ? | poli (futur) |
+| **Kobratuko al didazu?** | Vous pouvez m'encaisser ? | poli (futur) |
 
 `Kobratuko al didazu?` s'entend énormément dans les bars et restaurants informels. *Al* est une particule d'interrogation et *didazu* signifie « (tu à) moi » (NOR-NORI-NORK).
 
@@ -91,7 +91,7 @@ Trois manières, toutes correctes :
 
 ## Payer
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *Txartelaz ordain dezaket?* | Je peux payer par carte ? |
 | *Eskudirutan ordainduko dut.* | Je paierai en espèces. |

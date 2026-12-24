@@ -48,7 +48,7 @@ exercises:
     - { eu: "jan baino lehen", es: "avant de manger" }
     - { eu: "jan ondoren", es: "après manger" }
     - { eu: "hobeto", es: "mieux (adv.)" }
-    - { eu: "okerrago", es: "pire (adv.)" }
+    - { eu: "okerrago", es: "plus mal (adv.)" }
     - { eu: "berdin", es: "pareil" }
     - { eu: "errezeta", es: "ordonnance" }
     - { eu: "baja", es: "l'arrêt maladie" }

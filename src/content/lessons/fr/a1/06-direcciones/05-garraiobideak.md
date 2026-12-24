@@ -118,7 +118,7 @@ Les deux formes (*Nola* et *Zerez*) sont valides et fréquentes. *Nola* est plus
 - **Oinez noa lanera.** — Je vais au travail à pied.
 - **Iruñera trenez goaz.** — Nous allons à Pampelune en train.
 - **Bilbora hegazkinez doaz.** — Ils/Elles vont à Bilbao en avion.
-- **Eskolara bizikletaz dator alaba.** — La fille vient à l'école à vélo.
+- **Eskolara bizikletaz dator alaba.** — Sa fille vient à l'école à vélo.
 - **Mendira oinez igotzen gara.** — Nous montons à la montagne à pied.
 
 ## Combiner NONDIK + NORA + NOLA

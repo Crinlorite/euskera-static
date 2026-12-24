@@ -40,7 +40,7 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'À partir de deux heures, les heures en basque sont au pluriel : « bostak dira » (littéralement : « ce sont les cinqs »).'
+  explanation: 'À partir de deux heures, les heures en basque sont au pluriel : « bostak dira » (littéralement : « ce sont les cinq »).'
 - id: ex-01-zod-fb1
   type: fill-in-blank
   prompt: Il est huit heures = Zortziak ___.
@@ -80,7 +80,7 @@ exercises:
     es: heure
 ---
 
-En basque, l'heure se construit avec le verbe **izan** (être) et, sauf dans le cas de « une heure », elle est toujours **au pluriel**. Littéralement : *« ce sont les cinqs »*, *« ce sont les huits »*. Cela paraît étrange au début, mais la structure est très régulière.
+En basque, l'heure se construit avec le verbe **izan** (être) et, sauf dans le cas de « une heure », elle est toujours **au pluriel**. Littéralement : *« ce sont les cinq »*, *« ce sont les huit »*. Cela paraît étrange au début, mais la structure est très régulière.
 
 ## La question
 
@@ -92,7 +92,7 @@ Pour demander l'heure, on utilise **Zer ordu da?** (« quelle heure est-il ? »)
 
 ## Les heures pile
 
-| Heure | Euskera |
+| Heure | Basque |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |
@@ -114,7 +114,7 @@ Pour demander l'heure, on utilise **Zer ordu da?** (« quelle heure est-il ? »)
 
 ## Le suffixe `-ak`
 
-D'où vient ce **-ak** final ? C'est le pluriel basque (tu l'as vu dans *gurasoak*, *aitona-amonak*). Ici aussi : *bost* (cinq) → *bostak* (« les cinqs ») + *dira* (« sont »).
+D'où vient ce **-ak** final ? C'est le pluriel basque (tu l'as vu dans *gurasoak*, *aitona-amonak*). Ici aussi : *bost* (cinq) → *bostak* (« les cinq ») + *dira* (« sont »).
 
 > **Note :** beaucoup de gens donnent l'heure en utilisant le format 12 heures, comme en français. Pour distinguer le matin de l'après-midi, il suffit d'ajouter *goizeko* (du matin) ou *arratsaldeko* (de l'après-midi) devant : *goizeko zortziak* (huit heures du matin). Nous le verrons dans la leçon 3.
 

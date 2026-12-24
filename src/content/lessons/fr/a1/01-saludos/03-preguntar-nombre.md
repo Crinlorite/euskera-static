@@ -25,7 +25,7 @@ exercises:
   prompt: Nire izena Maialen ___.
   answers:
   - da
-  explanation: « Da » est la forme de « izan » (être) à la 3ème personne ; le sujet ici est « izena ».
+  explanation: « Da » est la forme de « izan » (être) à la 3e personne ; le sujet ici est « izena ».
 - id: ex-03-pn-fc
   type: flashcards
   cards:
@@ -52,7 +52,7 @@ Il y a deux manières, tout aussi correctes, de demander le nom :
 
 - **Zein** = quel / lequel (dans les questions à choix)
 - **izena** = le nom (le `-a` final est l'article « le/la »)
-- **zure** = ton / le tien
+- **zure** = ton / ta
 - **da** = est
 
 ## Comment répondre

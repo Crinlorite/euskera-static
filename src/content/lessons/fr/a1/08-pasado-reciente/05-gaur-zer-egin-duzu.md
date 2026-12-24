@@ -122,7 +122,7 @@ Suis le même modèle, mais avec tes informations réelles. Vérifie ces deux ch
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Pour le passé récent, on n'utilise pas *-tzen*. |
 | *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passé accompli) | Avec *atzo* et d'autres périodes déjà closes, on utilise en Hegoalde le passé accompli ; le passé récent est pour aujourd'hui. |
 
-> **Note :** pour les actions d'hier, on utilise le passé accompli (*joan nintzen*, *jan nuen*), qui relève du niveau A2. En A1, concentre-toi pour raconter ta journée d'**aujourd'hui** avec le passé récent ; s'il t'arrive de dire *atzo joan naiz*, on te comprendra (en Iparralde, on le dit ainsi), mais en Hegoalde, le normal est *atzo joan nintzen*.
+> **Note :** pour les actions d'hier, on utilise le passé accompli (*joan nintzen*, *jan nuen*), qui relève du niveau A2. En A1, concentre-toi sur le fait de raconter ta journée d'**aujourd'hui** au passé récent ; s'il t'arrive de dire *atzo joan naiz*, on te comprendra (en Iparralde, on le dit ainsi), mais en Hegoalde, on dit normalement *atzo joan nintzen*.
 
 ## Combiner avec l'habituel
 

@@ -146,11 +146,11 @@ Pour répondre, on ajoute **`-ra`** au lieu de destination. Le modèle s'adapte 
 | Madril | **Madrilera** | *Madrilera doaz.* — Ils/Elles vont à Madrid. |
 | mendi (montagne) | **mendira** | *Mendira goaz larunbatean.* — Nous allons à la montagne samedi. |
 
-> **Mini-astuce :** *non* → *nora* suivent le même modèle que *kale-an* → *kale-ra*. Si tu sais former *Bilbon* (à Bilbao), tu sais déjà former *Bilbora* (à Bilbao) : il suffit de changer *-n* en *-ra*. Si tu sais former *Madrilen*, tu sais former *Madrilera*. Attention avec *Iruñea* : son *-a* final est l'article et disparaît devant *-ra* : *Iruñean*, mais *Iruñera*.
+> **Mini-astuce :** *non* → *nora* suivent le même modèle que *kale-an* → *kale-ra*. Si tu sais former *Bilbon* (à Bilbao, lieu), tu sais déjà former *Bilbora* (vers Bilbao, direction) : il suffit de changer *-n* en *-ra*. Si tu sais former *Madrilen*, tu sais former *Madrilera*. Attention avec *Iruñea* : son *-a* final est l'article et disparaît devant *-ra* : *Iruñean*, mais *Iruñera*.
 
 ## Zertara? — « Pour quoi faire ? »
 
-Pour demander **pourquoi** tu vas quelque part (dans quel but), on utilise **Zertara zoaz?** et on répond avec un verbe + le suffixe **`-tzera`** :
+Pour demander **pour quoi** tu vas quelque part (dans quel but), on utilise **Zertara zoaz?** et on répond avec un verbe + le suffixe **`-tzera`** :
 
 | Question | Réponse |
 |---|---|

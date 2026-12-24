@@ -115,7 +115,7 @@ Du paysage à ses habitants : **les animaux** — ceux de la maison, de la ferme
 | La poule / le coq | *oiloa / oilarra* |
 | L'âne | *astoa* |
 
-> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — À la ferme, ils ont des vaches, des brebis et des poules. Chaque matin, ils prennent du lait et des œufs.
+> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — À la ferme, ils ont des vaches, des brebis et des poules. Chaque matin, ils récoltent du lait et des œufs.
 
 ## Dans la forêt et le ciel
 

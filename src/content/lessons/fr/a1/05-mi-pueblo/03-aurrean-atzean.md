@@ -142,7 +142,7 @@ Modèle : la référence vient en premier, **puis** la position. C'est exactemen
 
 ## Adverbes de lieu : hemen / hor / han
 
-Pour indiquer rapidement un lieu, il y a trois adverbes — ce sont **trois distances**, les mêmes qu'en français (*ici / là / là-bas*) :
+Pour indiquer rapidement un lieu, il y a trois adverbes — ce sont **trois distances** (*ici / là / là-bas*, qui en basque distinguent strictement la proximité de celui qui parle, de celui qui écoute ou l'éloignement des deux) :
 
 | Basque | Français | Quand |
 |---|---|---|
@@ -155,7 +155,7 @@ Pour indiquer rapidement un lieu, il y a trois adverbes — ce sont **trois dist
 Exemples rapides :
 
 - **Hemen** taberna bat dago. — Ici, il y a un bar.
-- **Hor** parkea dago. — Là, il y a le parc.
+- **Hor** parkea dago. — Là, se trouve le parc.
 - **Han** dago euskaltegia. — L'euskaltegi est là-bas.
 
 ## Mini-conversation : jouer à cache-cache

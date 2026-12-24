@@ -95,7 +95,7 @@ exercises:
     es: sans prendre de petit-déjeuner
 ---
 
-Vos phrases savent déjà CE QUI s'est passé ; cette leçon leur apprend à dire **QUAND** avec une précision d'horloger : *quand je suis arrivé*, *avant de partir*, *après avoir mangé*, *pendant que tu dormais*. Trois pièces et les combinaisons se font toutes seules.
+Tes phrases savent déjà CE QUI s'est passé ; cette leçon leur apprend à dire **QUAND** avec une précision d'horloger : *quand je suis arrivé*, *avant de partir*, *après avoir mangé*, *pendant que tu dormais*. Trois pièces et les combinaisons se font toutes seules.
 
 ## Pièce 1 : -NEAN (quand)
 

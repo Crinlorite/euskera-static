@@ -79,7 +79,7 @@ exercises:
   - eu: igerilekua
     es: igeriketa
   - eu: itsasoa
-    es: arrauna (traineras)
+    es: arrauna (traînières)
   - eu: errepidea
     es: txirrindularitza
   - eu: zelaia
@@ -108,7 +108,7 @@ Deuxième arrêt de l'unité : **le sport** — celui qu'on pratique et celui qu
 | Sport | Qu'est-ce que c'est |
 |---|---|
 | *pilota* | la pelote basque, dans le *frontoia* |
-| *arrauna* | l'aviron — les *traineras* et le drapeau de La Concha |
+| *arrauna* | l'aviron — les traînières et le drapeau de La Concha |
 | *herri kirolak* | sport rural : *aizkora* (hache), *harri-jasotzea* (pierre), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Samedi, il y a un match de pelote au fronton du village.

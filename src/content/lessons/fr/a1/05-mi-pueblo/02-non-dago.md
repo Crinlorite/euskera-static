@@ -76,7 +76,7 @@ exercises:
   - eu: Donostian
     es: à Donostia
   - eu: Iruñean
-    es: à Pamplona
+    es: à Pampelune
   - eu: Madrilen
     es: à Madrid
   - eu: nago
@@ -98,7 +98,7 @@ Pour demander **où est... ?**, on utilise :
 - **Non zaude?** — Où es-tu ?
 - **Non nago?** — Où suis-je ?
 
-Le verbe est **egon** (« être », pour la localisation), que vous avez déjà vu dans les salutations. Rappelez-vous des formes :
+Le verbe est **egon** (« être », pour la localisation), que vous avez déjà vu dans les salutations. Rappelez-vous les formes :
 
 | Personne | Forme |
 |---|---|
@@ -128,7 +128,7 @@ Pour dire **où se trouve** quelque chose, ajoutez le suffixe **`-(e)an`** au li
 - **Ikaslea ikasgelan dago.** — L'élève est dans la salle de classe.
 - **Aita tabernan dago.** — Papa est au bar.
 - **Ni euskaltegian nago.** — Je suis à l'euskaltegi.
-- **Bilbo Bizkaian dago.** — Bilbao est en Bizkaia.
+- **Bilbo Bizkaian dago.** — Bilbao est en Biscaye.
 
 ## Mini-dialogue
 

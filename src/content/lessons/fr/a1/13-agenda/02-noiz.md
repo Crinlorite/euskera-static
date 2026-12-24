@@ -102,7 +102,7 @@ Pour parler de projets, il faut maîtriser les marqueurs temporels. Voici ceux d
 | *gaur* | aujourd'hui |
 | *bihar* | demain |
 | *etzi* | après-demain |
-| *etzidamu* | "le surlendemain" (peu utilisé) |
+| *etzidamu* | "après-après-demain" (dans trois jours, peu utilisé) |
 
 Trois mots courts (*atzo, gaur, bihar*) et *etzi* — avec ça, tu peux te débrouiller dans presque n'importe quelle conversation quotidienne sur les dates.
 
@@ -139,7 +139,7 @@ Pour dire "cette semaine", "ce week-end" :
 | *gaur gauean* | ce soir |
 | *bihar goizean* | demain matin |
 
-> *Goiza* = matin (partie de la journée). *Bihar* = demain (jour suivant). Ce sont deux mots différents, ne les confonds pas !
+> *Goiza* = matin (partie de la journée). *Bihar* = demain (jour suivant).
 
 ## Poser des questions sur le temps
 
@@ -154,4 +154,4 @@ Pour dire "cette semaine", "ce week-end" :
 - *Datorren astean lan asko izango dut.* — La semaine prochaine, j'aurai beaucoup de travail.
 - *Asteburu honetan ez dut planik.* — Ce week-end, je n'ai pas de programme.
 
-> **Note culturelle :** en basque, "matin" en tant que moment de la journée se dit *goiza* et "demain" en tant que jour suivant se dit *bihar*. L'expression *bihar goizean* ("demain matin") combine les deux. Dans les premières conversations, il est très fréquent de se tromper sur cette nuance, il est donc conseillé de bien la retenir dès le début.
+> **Note culturelle :** en basque, "matin" (moment de la journée) se dit *goiza* et "demain" (jour suivant) se dit *bihar*. L'expression *bihar goizean* ("demain matin") combine les deux.

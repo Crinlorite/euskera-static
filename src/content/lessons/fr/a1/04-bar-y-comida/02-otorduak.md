@@ -93,7 +93,7 @@ Chaque repas de la journée a son nom en basque, et les connaître t'aidera à p
 
 ## Les cinq repas de la journée
 
-| Euskera | Français | Quand |
+| Basque | Français | Quand |
 |---|---|---|
 | *gosaria* | petit-déjeuner | matin |
 | *hamaiketakoa* | en-cas de milieu de matinée | vers 11h |
@@ -105,7 +105,7 @@ Chaque repas de la journée a son nom en basque, et les connaître t'aidera à p
 
 ## Verbes : jan, edan et les verbes spécifiques
 
-| Euskera | Français |
+| Basque | Français |
 |---|---|
 | *jan* | manger (général) |
 | *edan* | boire |
@@ -128,7 +128,7 @@ Pour dire "j'ai faim" / "j'ai soif" en basque, **on n'utilise pas le verbe "avoi
 
 ## Phrases typiques
 
-- *Goizean gosaria hartzen dut.* — Le matin, je prends le petit-déjeuner (littéralement : "je prends le petit-déjeuner").
+- *Goizean gosaria hartzen dut.* — Le matin, je prends le petit-déjeuner.
 - *Hamaiketakoa egiten dugu lankideekin.* — Nous faisons le *hamaiketako* avec les collègues.
 - *Etxean bazkaltzen dut.* — Je déjeune à la maison.
 - *Afari ona prestatu dugu.* — Nous avons préparé un bon dîner.

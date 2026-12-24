@@ -94,4 +94,4 @@ Pour nier, on place **ez** avant le verbe :
 - **Hura** medikua **da**. — Il/elle est médecin.
 - **Gu** lagunak **gara**. — Nous sommes amis.
 - **Zuek** anaiak **zarete**. — Vous êtes frères.
-- **Haiek** umeak **dira**. — Ils sont des enfants.
+- **Haiek** umeak **dira**. — Ce sont des enfants.

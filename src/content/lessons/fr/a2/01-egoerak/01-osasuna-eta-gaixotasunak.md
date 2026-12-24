@@ -97,7 +97,7 @@ exercises:
     es: la pharmacie
 ---
 
-Le niveau A2 te permet de parler de comment tu te sens physiquement : quand tu es malade, ce qui te fait mal et ce que le médecin t'a prescrit. La structure de base que tu connais déjà du A1 (*mina daukat*) s'élargit avec du vocabulaire spécifique, les professionnels de la santé et des dialogues de consultation.
+Le niveau A2 te permet de dire comment tu te sens physiquement : quand tu es malade, ce qui te fait mal et ce que le médecin t'a prescrit. La structure de base que tu connais déjà du A1 (*mina daukat*) s'élargit avec du vocabulaire spécifique, les professionnels de la santé et des dialogues de consultation.
 
 ## Comment dire "je suis malade"
 
@@ -120,7 +120,7 @@ Comme en A1, les symptômes se construisent avec *eduki* (avoir) :
 | J'ai de la toux | *Eztula **daukat*** |
 | J'ai un rhume | *Katarroa **daukat*** |
 | J'ai la grippe | *Gripea **daukat*** |
-| J'ai le vertige | *Zorabiatuta nago* |
+| J'ai des vertiges / la tête qui tourne | *Zorabiatuta nago* |
 | J'ai la nausée | *Goragalea **daukat*** |
 
 ## Douleur : *mina*
@@ -164,7 +164,7 @@ Une autre forme très fréquente, surtout quand quelque chose te fait mal "maint
 | L'infirmière | *erizaina* |
 | Le pharmacien | *botikaria* |
 | La pharmacie | *botika* / *farmazia* |
-| Rendez-vous | *aurretiazko hitzordua* |
+| Rendez-vous préalable | *aurretiazko hitzordua* |
 
 ## Mini-dialogue
 

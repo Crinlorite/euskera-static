@@ -20,7 +20,7 @@ exercises:
   - eu: komuna
     es: salle de bains
   - eu: egongela
-    es: le salon
+    es: salon
   - eu: sarrera
     es: entrée
   - eu: korridorea

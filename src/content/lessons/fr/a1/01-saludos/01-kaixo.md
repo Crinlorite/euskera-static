@@ -87,7 +87,7 @@ exercises:
     es: Merci beaucoup
 ---
 
-En basque, les salutations changent selon le moment de la journée. La formule universelle et la plus courante est **Kaixo**, qui s'utilise à toute heure avec presque n'importe qui — tout comme « salut » en français. **Hepa** ou **Aupa** sont des alternatives encore plus informelles, surtout entre jeunes et amis.
+En basque, les salutations changent selon le moment de la journée. La formule universelle et la plus courante est **Kaixo**, qui s'utilise à toute heure avec presque n'importe qui — un peu comme « bonjour » ou « salut » en français. **Hepa** ou **Aupa** sont des alternatives encore plus informelles, surtout entre jeunes et amis.
 
 ## Salutations selon le moment de la journée
 

@@ -52,7 +52,7 @@ exercises:
   answers:
   - duen
   - daukan
-  explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). Les deux formes sont valables pour "s''il/elle a".'
+  explanation: 'Ea + -n: du → du**en** (ou dauka → dauka**n**). Les deux formes sont valables pour "s''il/elle a".'
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
@@ -109,7 +109,7 @@ Jusqu'à aujourd'hui, tu posais des questions directes : *Etorriko da?* Maintena
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Comment s'ajoute le **-n** : *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Il n'y a pas de règle en une ligne : *da, gara, zara, dira* changent le *-a* en *-en* ; *du, dago* et celles qui se terminent par une consonne ajoutent *-en* ; celles qui se terminent par une marque de personne —*duzu, dugu, dute*— et *dauka*, seulement *-n* ; le *-t* final passe à *-da-*. Ton oreille s'y fera toute seule en deux jours.)
+Comment s'ajoute le **-n** : *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Il n'y a pas de règle en une ligne : *da, gara, zara, dira* changent le *-a* en *-en* ; *du, dago* et les formes qui se terminent par une consonne ajoutent *-en* ; celles qui se terminent par une marque de personne —*duzu, dugu, dute*— et *dauka*, seulement *-n* ; le *-t* final passe à *-da-*. Ton oreille s'y fera toute seule en deux jours.)
 
 ## "Ea" — le mot passe-partout
 
@@ -131,7 +131,7 @@ Ce dernier *ea…!* utilisé seul est du pur basque parlé : un souhait + du sus
 | Sais-tu si… ? | *Badakizu … -(e)n?* |
 | Demande-lui si… | *Galdetu (iezaiozu) ea … -(e)n* |
 | Je ne me souviens pas si… | *Ez naiz gogoratzen … -(e)n* |
-| Je ne suis pas sûr(e) si… | *Ez nago ziur … -(e)n* |
+| Je ne suis pas sûr(e) de savoir si… | *Ez nago ziur … -(e)n* |
 
 ## En action
 
@@ -149,6 +149,6 @@ Ne confonds pas la question indirecte avec l'affirmation indirecte (unité 04) :
 
 > *Esan dit etorriko **dela**.* — Il/Elle m'a dit **qu'**il/elle viendra. (affirmation → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Il/Elle m'a demandé **si** il/elle viendra. (question → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Il/Elle m'a demandé **s'**il ou **si** elle viendra. (question → **-n**)
 
 **Que = -la · Si = (ea) -n.** Avec cette antisèche, la leçon est dans la poche.

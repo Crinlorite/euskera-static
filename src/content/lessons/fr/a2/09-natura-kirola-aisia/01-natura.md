@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Gailurrera igo gara" signifie que vous êtes montés…'
   options:
-  - Au train
+  - Dans le train
   - Au sommet
   - Dans l'ascenseur
   - Dans l'arbre

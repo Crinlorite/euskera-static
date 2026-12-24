@@ -21,7 +21,7 @@ exercises:
   - Que vas-tu faire demain ?
   - Quelle heure est-il ?
   answer: 1
-  explanation: '"Egin" est le *partizipio* de « faire » ; "duzu" est la forme de *ukan* pour « tu ». Ensemble, cela donne « as fait ».'
+  explanation: '"Egin" est le participe de « faire » ; "duzu" est la forme de *ukan* pour « tu ». Ensemble, cela donne « as fait ».'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'Compare : "egunero gosaltzen dut" vs "gaur gosaldu dut". Quelle est la différence ?'
@@ -31,7 +31,7 @@ exercises:
   - La seconde n'est pas correcte
   - Les deux signifient la même chose
   answer: 1
-  explanation: 'C''est la clé : le *partizipio* + auxiliaire SANS *-tzen* correspond au passé récent. Avec *-tzen*, il s''agit de l''aspect habituel.'
+  explanation: 'C''est la clé : le participe + auxiliaire SANS *-tzen* correspond au passé récent. Avec *-tzen*, il s''agit de l''aspect habituel.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: J'ai mangé = jan ___ (auxiliaire pour « je » + objet).
@@ -60,7 +60,7 @@ exercises:
   - eu: gaur arratsaldean
     es: cet après-midi
   - eu: partizipioa
-    es: 'partizipio (forme du verbe : jan, edan, joan, ikusi)'
+    es: 'participe (forme du verbe : jan, edan, joan, ikusi)'
   - eu: jan dut
     es: j'ai mangé
   - eu: joan naiz
@@ -75,13 +75,13 @@ exercises:
     es: je me suis réveillé
 ---
 
-En euskera, pour raconter ce que tu as fait récemment — surtout aujourd'hui — on utilise l'**orainaldi burutua** (littéralement « présent parfait »), qui équivaut au *j'ai mangé / je suis allé* du français. C'est ce qu'on appelle le **passé récent**.
+En basque, pour raconter ce que tu as fait récemment — surtout aujourd'hui — on utilise l'**orainaldi burutua** (littéralement « présent parfait »), qui équivaut au *j'ai mangé / je suis allé* du français. C'est ce qu'on appelle le **passé récent**.
 
 ## La formule est très simple
 
-> **Partizipioa + auxiliaire (izan ou ukan)**
+> **Participe + auxiliaire (izan ou ukan)**
 
-Comparé à l'aspect habituel que tu as vu dans l'unité précédente, la seule chose qui change est que le verbe va **sans -tzen / -ten** :
+Comparé à l'aspect habituel que tu as vu dans l'unité précédente, la seule chose qui change est que le verbe s'emploie **sans -tzen / -ten** :
 
 | Habituel | Passé récent | Français |
 |---|---|---|
@@ -102,7 +102,7 @@ Comparé à l'aspect habituel que tu as vu dans l'unité précédente, la seule 
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — J'ai travaillé, et ensuite je suis allé au cinéma.
 
-Remarque les deux formes : **lan egin dut** (avec *dut* parce que « travailler » prend un objet en euskera) et **joan naiz** (avec *naiz* parce que « aller » n'en prend pas).
+Remarque les deux formes : **lan egin dut** (avec *dut* parce que « travailler » prend un objet en basque) et **joan naiz** (avec *naiz* parce que « aller » n'en prend pas).
 
 ## Les deux auxiliaires — petite révision
 
@@ -138,4 +138,4 @@ Remarque les deux formes : **lan egin dut** (avec *dut* parce que « travailler 
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Résumé :** toute l'astuce est de savoir quel auxiliaire utilise chaque verbe (nous le verrons dans les deux prochaines leçons) et d'utiliser le *partizipio* sans la marque habituelle *-tzen/-ten*.
+> **Résumé :** toute l'astuce est de savoir quel auxiliaire utilise chaque verbe (nous le verrons dans les deux prochaines leçons) et d'utiliser le participe sans la marque habituelle *-tzen/-ten*.

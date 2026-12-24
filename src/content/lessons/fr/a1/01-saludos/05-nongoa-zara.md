@@ -112,5 +112,5 @@ Pour dire où tu habites maintenant, on utilise **Non bizi zara?** (« où habit
 - **herri** — village
 - **hiri** — ville
 - **herrialde** — territoire / province
-- **estatu** — état / pays
+- **estatu** — État / pays
 - **norekin bizi zara?** — avec qui habites-tu ? → *Bakarrik bizi naiz* (j'habite seul) / *Gurasoekin bizi naiz* (j'habite avec mes parents)

@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Pour présenter, tu utilises le démonstratif "hau" (ce/cette) + sujet + "da" (troisième personne du singulier).
+  explanation: Pour présenter, tu utilises le démonstratif "hau" (celui-ci/celle-ci) + sujet + "da" (troisième personne du singulier).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Il est mon voisin = ___ nire bizilaguna da.
@@ -45,11 +45,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: hau
-    es: ce/cette (proche)
+    es: celui-ci/celle-ci (proche)
   - eu: hori
-    es: ce/cette-là (à mi-distance)
+    es: celui-là/celle-là (à mi-distance)
   - eu: hura
-    es: ce/cette-là (loin)
+    es: celui-là/celle-là (loin)
   - eu: bera
     es: il/elle
   - eu: haiek
@@ -87,17 +87,17 @@ En basque, il y a trois niveaux de proximité avec trois démonstratifs. Tu les 
 
 | Démonstratif | Distance | Français |
 |---|---|---|
-| **hau** | près de moi | ce, cette |
-| **hori** | près de toi | ce, cette (-là) |
+| **hau** | près de moi | celui-ci, celle-ci |
+| **hori** | près de toi | celui-là, celle-là |
 | **hura** | loin de nous deux | celui-là, celle-là |
 
 Et leurs pluriels :
 
 | Pluriel | Français |
 |---|---|
-| **hauek** | ces |
-| **horiek** | ces (-là) |
-| **haiek** | ceux-là, celles-là |
+| **hauek** | ceux-ci, celles-ci |
+| **horiek** | ceux-là, celles-là (près de toi) |
+| **haiek** | ceux-là, celles-là (loin) |
 
 ## Présenter quelqu'un avec "Hau ... da"
 
@@ -136,7 +136,7 @@ Regarde cette présentation type, fréquente en classe ou lors d'une première r
 >
 > — *Baita ni ere!*
 
-## Négation : ce N'est PAS...
+## Négation : ce N'EST PAS...
 
 Comme tu le sais déjà avec *izan*, la négation se place avant le verbe :
 
