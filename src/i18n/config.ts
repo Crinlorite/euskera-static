@@ -23,9 +23,9 @@ export const LANGUAGES: Record<LocaleCode, LocaleInfo> = {
   // Cooficiales y reconocidas con protección legal en la Península
   'ca': { code: 'ca', name: 'Català', dir: 'ltr', status: 'beta' },
   'gl': { code: 'gl', name: 'Galego', dir: 'ltr', status: 'beta' },
-  'oc': { code: 'oc', name: 'Occitan (aranés)', dir: 'ltr', status: 'beta' },
-  'ast': { code: 'ast', name: 'Asturianu', dir: 'ltr', status: 'beta' },
-  'an': { code: 'an', name: 'Aragonés', dir: 'ltr', status: 'beta' },
+  'oc': { code: 'oc', name: 'Occitan (aranés)', dir: 'ltr', status: 'beta', sinRevisionNativa: true },
+  'ast': { code: 'ast', name: 'Asturianu', dir: 'ltr', status: 'beta', sinRevisionNativa: true },
+  'an': { code: 'an', name: 'Aragonés', dir: 'ltr', status: 'beta', sinRevisionNativa: true },
   // Resto del roadmap
   'en': { code: 'en', name: 'English', dir: 'ltr', status: 'active' },
   'ar': { code: 'ar', name: 'العربية', dir: 'rtl', status: 'beta', font: 'Noto Sans Arabic' },
