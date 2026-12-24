@@ -167,3 +167,9 @@ test('el banco de audio no guarda formas que ya no ensena ninguna leccion', () =
   // «ls-…» son los audios del simulacro
   assert.deepEqual(banco.filter((k) => !k.startsWith('ls-') && !texto.includes(k)), []);
 });
+
+test('las cabeceras de la web dejan usar el microfono a la propia pagina', () => {
+  // Con microphone=() Chrome, Edge y la app de Android lo niegan sin preguntar.
+  const h = readFileSync(new URL('../public/_headers', import.meta.url), 'utf8');
+  assert.match(h, /Permissions-Policy:.*microphone=\(self\)/);
+});
