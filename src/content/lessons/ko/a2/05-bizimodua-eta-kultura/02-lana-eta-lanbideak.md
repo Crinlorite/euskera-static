@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-bz2-mc1
   type: multiple-choice
-  prompt: '"Lan-elkarrizketa"는 무슨 뜻일까요…'
+  prompt: '"Lan-elkarrizketa"는 무슨 뜻일까요?'
   options:
   - 컨퍼런스
   - 채용 면접
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Elkarrizketa* = 면접. *Lan-elkarrizketa* = 채용 면접.'
 - id: ex-a2-bz2-mc2
   type: multiple-choice
-  prompt: '"Soldata"는 무슨 뜻일까요…'
+  prompt: '"Soldata"는 무슨 뜻일까요?'
   options:
   - 일
   - 월급
@@ -187,7 +187,7 @@ A1에서 배운 이 접미사를 기억하세요 — 직업을 나타낼 때 유
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (이미 -n으로 끝나는 경우, 추가로 붙이지 않습니다).
 
-> 이것은 A2 레벨의 핵심적인 표현으로, 5과에서 면접(*duzun esperientzia*)이나 소개(*ezagutzen dudan jendea*) 등 다양하게 사용됩니다. B1 레벨에서 더 깊이 다룹니다.
+> 이것은 A2 레벨의 핵심적인 표현으로, 5단원에서 면접(*duzun esperientzia*)이나 소개(*ezagutzen dudan jendea*) 등 다양하게 사용됩니다. B1 레벨에서 더 깊이 다룹니다.
 
 ## 짧은 대화: lan-elkarrizketa
 

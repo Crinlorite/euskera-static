@@ -41,7 +41,7 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
-  explanation: '*Zaletasuna* = 취미. "Nire zaletasun gogokoena" 또는 "nire zaletasunik gogokoena" — 둘 다 맞습니다 (-ik을 사용한 최상급, 04과 참고).'
+  explanation: '*Zaletasuna* = 취미. "Nire zaletasun gogokoena" 또는 "nire zaletasunik gogokoena" — 둘 다 맞습니다 (-ik을 사용한 최상급, 04단원 참고).'
 - id: ex-a2-na4-fc
   type: flashcards
   cards:
@@ -64,7 +64,7 @@ exercises:
   - eu: dantzatzea
     es: 춤추는 것
   - eu: margotzea
-    es: 페인팅하는 것
+    es: 채색하는 것 / 물감으로 그리는 것
   - eu: jostea
     es: 바느질하는 것
   - eu: baratzea zaintzea
@@ -83,7 +83,7 @@ exercises:
   - eu: Bidaiatzea gustatzen zaigu
     es: 우리는 여행을 좋아한다
   - eu: Margotzen dakit
-    es: 페인팅할 줄 알아요
+    es: 채색할 줄 알아요
   - eu: Dantzatzera noa
     es: 춤추러 가요
   - eu: Sukaldatzen ari naiz
@@ -117,7 +117,7 @@ A1 과정에서 사물과 함께 *gustatzen zait*를 사용하는 법을 배웠�
 | 노래하기 / 춤추기 | *abestea / dantzatzea* |
 | 요리하기 | *sukaldatzea* |
 | 사진 찍기 | *argazkiak ateratzea* |
-| 페인팅하기 / 그림 그리기 | *margotzea / marraztea* |
+| 채색하기 / 그림 그리기 | *margotzea / marraztea* |
 | 여행하기 | *bidaiatzea* |
 | 텃밭 가꾸기 | *baratzea zaintzea* |
 | 비디오 게임 | *bideojokoak* |

@@ -25,11 +25,11 @@ exercises:
   prompt: '"Ahaztu zait"의 의미는 무엇인가요?'
   options:
   - 내가 그것을 잊었다
-  - 잊어버렸다
+  - (나도 모르게) 잊혀졌다 / 깜빡했다
   - 내가 그를 잊었다
   - 그가 나를 잊었다
   answer: 1
-  explanation: '*Ahaztu zait* = "잊어버렸다" — 문법적 주어는 잊어버린 사물이며, ''나에게''(zait) 그 망각이 ''일어난'' 것입니다.'
+  explanation: '*Ahaztu zait* = "(나도 모르게) 잊혀졌다 / 깜빡했다" — 문법적 주어는 잊어버린 사물이며, ''나에게''(zait) 그 망각이 ''일어난'' 것입니다.'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
   prompt: Lander는 개를 좋아한다 = Landerri txakurrak gustatzen ___ .

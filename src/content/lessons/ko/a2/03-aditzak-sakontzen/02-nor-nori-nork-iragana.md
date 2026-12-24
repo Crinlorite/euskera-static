@@ -20,7 +20,7 @@ exercises:
   - 그에게 책을 주었다
   - 너에게 책을 주었다
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK 과거형: "그/그녀가 그/그녀에게 그것을". 전체 과거형: "그에게 주었다".'
+  explanation: '*Zion* = NOR-NORI-NORK 과거형: "그/그녀가 그/그녀에게 그것을". 완료 과거: "그에게 주었다".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
   prompt: '"너에게 그것을 말했다"는 어떻게 말하나요?'

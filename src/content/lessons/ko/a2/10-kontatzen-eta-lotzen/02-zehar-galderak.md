@@ -52,7 +52,7 @@ exercises:
   answers:
   - duen
   - daukan
-  explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). 두 형태 모두 "시간이 있는지"라는 뜻으로 사용할 수 있습니다.'
+  explanation: 'Ea + -n: du → du**en** (또는 dauka → dauka**n**). 두 형태 모두 "시간이 있는지"라는 뜻으로 사용할 수 있습니다.'
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
@@ -145,7 +145,7 @@ exercises:
 
 ## -la와의 비교 (헷갈리기 쉬운 표현)
 
-간접 의문문을 간접 서술문(4과)과 혼동하지 마세요:
+간접 의문문을 간접 서술문(4단원)과 혼동하지 마세요:
 
 > *Esan dit etorriko **dela**.* — 그가 올 **것이라고** 말했어요. (서술문 → **-la**)
 >

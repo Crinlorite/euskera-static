@@ -26,7 +26,7 @@ exercises:
   explanation: "미래 시제: *joan + go = joango* + *naiz* (나). *Kiroldegira* = 종합체육관에 (목적지 접미사 -ra)."
 - id: ex-nast-mc2
   type: multiple-choice
-  prompt: '"토요일에 Maialen과 커피 마시기로 했어" =…'
+  prompt: '"토요일에 Maialen과 커피 마시러 만날 거야" =…'
   options:
   - Larunbatean Maialenekin geratuko naiz kafea hartzeko
   - Larunbat Maialen kafea hartu

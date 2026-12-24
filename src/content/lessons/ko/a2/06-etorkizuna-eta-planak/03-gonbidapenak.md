@@ -39,7 +39,7 @@ exercises:
   - Nora joango gara?
   - Noiz etorriko zara menditik?
   answer: 0
-  explanation: '*Zergatik ez…?* + 현재 시제 동사는 한국어의 "~하는 게 어때?"처럼 부드럽게 제안하는 고전적인 방식입니다. 나머지 선택지는 과거, 목적지 또는 돌아오는 것에 대해 묻는 질문입니다.'
+  explanation: '*Zergatik ez…?* + 현재 시제 동사는 한국어의 "~하는 게 어때?"에 해당하는 부드러운 제안 표현입니다. 나머지 선택지는 과거, 목적지 또는 돌아오는 것에 대해 묻는 질문입니다.'
 - id: ex-a2-et3-fb1
   type: fill-in-blank
   prompt: 6시에 만날까? = seietan ___ gara?

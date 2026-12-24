@@ -30,7 +30,7 @@ exercises:
   - 나아졌어요
   - 그대로예요
   answer: 2
-  explanation: '*Hobeto* = 더 나은. *Hobe*는 ''더 좋은''이라는 형용사이고 *hobeto*는 부사입니다.'
+  explanation: '*Hobeto* = 더 잘 / 더 좋게. *Hobe*는 ''더 좋은''이라는 형용사이고 *hobeto*는 부사입니다.'
 - id: ex-a2-eg2-fb1
   type: fill-in-blank
   prompt: '''진료 예약을 하고 싶어요'' = Hitzordua eskatu nahi ___.'

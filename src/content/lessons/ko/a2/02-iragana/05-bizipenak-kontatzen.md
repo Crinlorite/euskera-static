@@ -28,10 +28,10 @@ exercises:
   options:
     - "Iragan burutua (joan nintzen)"
     - "현재 시제"
-    - "가까운 과거 (joan naiz)"
+    - "최근 과거 (joan naiz)"
     - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: "장면, 묘사, 습관은 불완료 과거로 표현합니다. 이야기를 진행시키는 특정 시점의 행동은 burutua로 표현합니다."
+  explanation: "장면, 묘사, 습관은 미완료 과거로 표현합니다. 이야기를 진행시키는 특정 시점의 행동은 burutua로 표현합니다."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: 한 달 전에 Donosti에 갔습니다 = Duela hilabete Donostira joan ___ .
@@ -44,7 +44,7 @@ exercises:
   - eu: lehenengo
     es: 처음에 / 맨 처음에
   - eu: ondoren
-    es: 그 다음에
+    es: 그다음에
   - eu: gero
     es: 그리고 나서
   - eu: azkenean
@@ -60,9 +60,9 @@ exercises:
   - eu: duela X urte
     es: X년 전에
   - eu: X-an jaio nintzen
-    es: X년에 태어났습니다
+    es: X에/X에서 태어났습니다
   - eu: X-an hasi nintzen
-    es: X년에 시작했습니다
+    es: X에/X에서 시작했습니다
   - eu: ezagutu
     es: (누군가를) 알게 되다
   - eu: oroitzapen
@@ -88,13 +88,13 @@ exercises:
     es: 그는/그녀는 일을 그만두었다
 ---
 
-이번 과는 **통합** 과입니다. 완료 과거, 불완료 과거, 진행상을 결합하여 바스크어에서 사용하는 시제의 조화를 통해 **경험을 이야기하는 법**을 배웁니다.
+이번 과는 **통합** 과입니다. 완료 과거, 미완료 과거, 진행상을 결합하여 바스크어에서 사용하는 시제의 조화를 통해 **경험을 이야기하는 법**을 배웁니다.
 
 이미 배운 내용:
 
 - *Iragan burutua* (1과, 2과): 특정 시점의 사건.
 - *Iragan ez-burutua* (4과): 습관 또는 묘사.
-- 과거형 종합 동사 (3과): 진행 중인 장면을 묘사합니다.
+- 과거형 통합 동사 (3과): 진행 중인 장면을 묘사합니다.
 - 과거 시간 표현 (atzo, joan den astean, duela...).
 
 이제 이것들을 **연결하는 법**을 배웁니다.
@@ -105,10 +105,10 @@ exercises:
 
 | 기능 | 시제 | 예시 |
 |---|---|---|
-| 시간적, 공간적 배경 | 불완료 과거 | *Garai hartan Bilbon **bizi ginen*** |
-| 어땠는지 / 어떤 상태였는지 | 불완료 과거 | *Iluna **zen** kalea* |
+| 시간적, 공간적 배경 | 미완료 과거 | *Garai hartan Bilbon **bizi ginen*** |
+| 어땠는지 / 어떤 상태였는지 | 미완료 과거 | *Iluna **zen** kalea* |
 | 무슨 일이 일어났는지 (특정 시점) | burutua | *Bat-batean atea **jo zuten*** |
-| 진행 중인 행동 | ari nintzen / 종합 동사 | *Afaria **prestatzen ari nintzen*** |
+| 진행 중인 행동 | ari nintzen / 통합 동사 | *Afaria **prestatzen ari nintzen*** |
 | 결과 | burutua | *Eta gauza guztiak **gertatu ziren*** |
 
 ## 시간 연결어
@@ -118,7 +118,7 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 처음에 / 맨 처음에 | *Lehenengo* / *Hasieran* |
-| 그 다음에 | *Ondoren* |
+| 그다음에 | *Ondoren* |
 | 그리고 나서 | *Gero* |
 | 그 후에 | *Geroago* |
 | 나중에 | *Beranduago* |
@@ -127,7 +127,7 @@ exercises:
 | 그때 | *Orduan* |
 | 마지막으로 / 결국 | *Azkenean* |
 
-## 주요 인물 소개 표현
+## 주요 전기(생애) 표현
 
 이 구조들은 모든 전기나 개인적인 이야기에서 나타납니다:
 
@@ -140,11 +140,11 @@ exercises:
 | Anboto를 만났습니다 | *Anboto **ezagutu nuen*** |
 | 사랑에 빠졌습니다 | *Maitemindu **nintzen*** |
 | 2015년에 결혼했습니다 | *2015ean **ezkondu ginen*** |
-| 딸이 한 명 있었습니다 | *Alaba bat **izan genuen*** |
+| 딸을 한 명 얻었습니다 | *Alaba bat **izan genuen*** |
 | 직업을 바꿨습니다 | *Lana **aldatu nuen*** |
 | Bilbao로 돌아왔습니다 | *Bilbora **itzuli ginen*** |
 
-## 인물 소개 관련 표현
+## 전기(생애) 관련 시간 표현
 
 | 한국어 | 바스크어 |
 |---|---|
@@ -173,7 +173,7 @@ exercises:
 A2 레벨을 위한 실용적인 방법:
 
 1. **시간적 배경**: 시간 표현(*Duela X urte... / X-ean...*)으로 시작하세요.
-2. **장면**: 불완료 과거로 모든 것이 어땠는지 묘사하세요 (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
+2. **장면**: 미완료 과거로 모든 것이 어땠는지 묘사하세요 (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **핵심 사건**: 이야기의 핵심 사건들을 burutua로 연결하세요 (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **연결어**: *lehenengo, gero, ondoren, bitartean, azkenean* 등을 사용하여 흐름을 자연스럽게 만드세요.
 5. **마무리**: 현재 시제로 끝내서 지금과 연결하세요 (*eta orain... bizi naiz / ari naiz / nago*).

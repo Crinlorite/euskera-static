@@ -115,7 +115,7 @@ exercises:
 >
 > *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — 9월에는 조정 경기를 봐요. 우리 마을 조정팀을 응원하러 가요!
 
-## 연습하기: 동사
+## 운동하기: 동사
 
 > *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — 저는 운동을 해요. 일주일에 두 번 훈련하고 일요일에는 달리기를 해요.
 >

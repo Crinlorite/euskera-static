@@ -34,7 +34,7 @@ exercises:
   explanation: '*Lehen... orain...*은 ''이전에는... 지금은...''이라는 시간 비교 공식으로, 문화적 변화에 대해 이야기할 때 매우 전형적으로 사용됩니다.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: «여름과 겨울 모두»는 어떻게 말하나요?
+  prompt: "'여름과 겨울 모두'는 어떻게 말하나요?"
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan
@@ -79,10 +79,10 @@ exercises:
 | 날짜 | 축제 | 한국어 요약 |
 |---|---|---|
 | 6월 23일 | *San Joan sua* | 산 후안 모닥불 |
-| 12월 31일 | *Urtezahar* | 섣달 그믐날 |
+| 12월 31일 | *Urtezahar* | 섣달그믐날 |
 | 12월 24일 | *Olentzero* | 선물을 가져오는 숯쟁이 캐릭터 |
 | 2월 / 3월 | *Inauteriak / Aratusteak* | 카니발 |
-| 2월 5일 | *Santa Agata* (popular: *Santa Ageda*) | 집집마다 부르는 전통 노래 |
+| 2월 5일 | *Santa Agata* (통칭: *Santa Ageda*) | 집집마다 부르는 전통 노래 |
 | 2년마다 | *Korrika* | 바스크어 지지를 위한 대중 달리기 |
 | 8월 | *Aste Nagusia* | 빌바오 대축제 주간 |
 | 지역 (각 마을) | *Herriko jaiak* | 마을 축제 |

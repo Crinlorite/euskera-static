@@ -103,7 +103,7 @@ exercises:
 
 ## Egongelan — 거실에서
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *sofa* | 소파 |
 | *besaulkia* | 안락의자 |
@@ -116,7 +116,7 @@ exercises:
 
 ## Logelan — 침실에서
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *ohea* | 침대 |
 | *gau-mahaia* | 침실용 탁자 / 협탁 |
@@ -127,7 +127,7 @@ exercises:
 
 ## Sukaldean — 부엌에서
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *hozkailua* | 냉장고 |
 | *labea* | 오븐 |
@@ -140,7 +140,7 @@ exercises:
 
 ## Komunean — 욕실에서
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *dutxa* | 샤워기 |
 | *bainuontzia* | 욕조 |

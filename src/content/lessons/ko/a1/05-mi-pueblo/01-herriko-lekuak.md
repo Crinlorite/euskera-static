@@ -60,7 +60,7 @@ exercises:
   type: flashcards
   cards:
   - eu: taberna
-    es: 술집
+    es: 바
   - eu: kafetegia
     es: 카페
   - eu: jatetxea
@@ -102,7 +102,7 @@ exercises:
   - eu: eskola
     es: 학교
   - eu: euskaltegia
-    es: 바스크어 학교
+    es: 바스크어 학원
   - eu: kiroldegia
     es: 종합 체육관
   - eu: parkea
@@ -121,7 +121,7 @@ exercises:
 
 | 바스크어 | 한국어 |
 |---|---|
-| *taberna* | 술집 |
+| *taberna* | 바 |
 | *kafetegia* | 카페 |
 | *jatetxea* | 식당 |
 | *okindegia* | 빵집 |
@@ -140,7 +140,7 @@ exercises:
 
 | 바스크어 | 한국어 |
 |---|---|
-| *banketxea* / *aurrezki-kutxa* | 은행 / 저축 은행 |
+| *banketxea* / *aurrezki-kutxa* | 은행 / 저축은행 |
 | *kutxazain automatikoa* | 현금 자동 입출금기 |
 | *postetxea* | 우체국 |
 | *udaletxea* | 시청 |
@@ -150,7 +150,7 @@ exercises:
 | *ile-apaindegia* | 미용실 |
 | *liburutegia* | 도서관 |
 | *eskola* / *ikastola* | 학교 |
-| *euskaltegia* | 바스크어 학교 |
+| *euskaltegia* | 바스크어 학원 |
 | *eliza* | 교회 |
 | *kiroldegia* | 종합 체육관 |
 | *parkea* | 공원 |

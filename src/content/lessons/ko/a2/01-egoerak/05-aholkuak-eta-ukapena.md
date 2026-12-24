@@ -54,7 +54,7 @@ exercises:
   - eu: ez gehiegi jan
     es: 너무 많이 먹지 마
   - eu: ez geratu ohean
-    es: 침대에 머물지 마
+    es: 침대에 계속 누워 있지 마
   - eu: ez hartu hotzik
     es: 감기 걸리지 마
   - eu: hobe duzu...
@@ -169,6 +169,6 @@ A2 레벨에서는 덩어리로 암기해두면 좋은 두 가지 표현이 있�
 - *EZ UKITU* — 만지지 마시오
 - *ARRETA: ZAKURRA. EZ SARTU* — 주의: 개 있음. 들어오지 마시오.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — 차도 중앙으로 걷지 마시오.
-- *MESEDEZ, EZ EGIN ZARATARIK* — 제발, 소음을 내지 마세요.
+- *MESEDEZ, EZ EGIN ZARATARIK* — 소음을 내지 말아 주세요.
 
 > **문화 노트:** 많은 바스크 마을에서 공공 표지판은 **두 언어**로 되어 있거나 바스크어로만 되어 있습니다. 가장 흔한 금지 표현(*ez sartu, ez ukitu, ez erre, ez aparkatu*)을 알아두면 자율적으로 이동하는 데 도움이 됩니다. 좋은 연습이 됩니다: 바스크어를 사용하는 지역을 산책할 때, 스페인어를 보기 전에 모든 표지판을 읽어보세요.

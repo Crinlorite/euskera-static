@@ -130,7 +130,7 @@ exercises:
 | **kutxaren barruan** | 상자 안에 |
 | **bi mendien artean** | 그 두 산 사이에 |
 
-패턴: 기준이 먼저 오고, **그 다음** 위치가 옵니다. 한국어의 "집 앞"과 같은 어순입니다.
+패턴: 기준이 먼저 오고, **그다음** 위치가 옵니다. 한국어의 "집 앞"과 같은 어순입니다.
 
 ## 전체 문장 예시
 
@@ -150,13 +150,13 @@ exercises:
 | *hor* | 거기 | 청자에게 가까울 때 |
 | *han* | 저기 | 두 사람 모두에게서 멀 때 |
 
-> 이 세 부사는 지시사 *hau / hori / hura* 및 장소 격 형태인 *honetan / horretan / hartan*("이것에 / 그것에 / 저것에")과 관련이 있습니다.
+> 이 세 부사는 지시사 *hau / hori / hura* 및 처격 형태인 *honetan / horretan / hartan*("이것에 / 그것에 / 저것에")과 관련이 있습니다.
 
 간단한 예시:
 
-- **Hemen** taberna bat dago. — 여기에 술집이 하나 있습니다.
+- **Hemen** taberna bat dago. — 여기에 바가 하나 있습니다.
 - **Hor** parkea dago. — 거기에 공원이 있습니다.
-- **Han** dago euskaltegia. — 바스크어 학교(*euskaltegi*)는 저기에 있습니다.
+- **Han** dago euskaltegia. — 바스크어 학원(*euskaltegi*)은 저기에 있습니다.
 
 ## 짧은 대화: 숨바꼭질
 

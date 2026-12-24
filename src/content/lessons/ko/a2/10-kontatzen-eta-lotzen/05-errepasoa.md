@@ -29,7 +29,7 @@ exercises:
   - Giltzak bizilagunarekin eman dut
   - Bizilaguna giltzei eman diot
   answer: 0
-  explanation: NOR (giltzak, 복수) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. 3과의 보석 같은 내용이 빛을 발하는 순간입니다.
+  explanation: NOR (giltzak, 복수) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. 3단원의 보석 같은 내용이 빛을 발하는 순간입니다.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
   prompt: 복습 · 과거의 습관을 묘사하는 것은 무엇인가요?
@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: '`Gaztetan` + `egunero` + `egiten nuen` = 습관적 과거를 나타내는 불완료 과거입니다. 오늘-최근 과거 / 미래 / 바로 지금이 나머지 세 보기입니다.'
+  explanation: '`Gaztetan` + `egunero` + `egiten nuen` = 습관적 과거를 나타내는 미완료 과거입니다. 오늘-최근 과거 / 미래 / 바로 지금이 나머지 세 보기입니다.'
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: 복습 · "박물관이 열려 있을지 모르겠다" = …
@@ -55,7 +55,7 @@ exercises:
   prompt: 복습 · 어렸을 때, 해변에 가곤 했다 = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
-  explanation: '과거 + `-nean` (시간) + `ohi` (습관): `txikia nintzen**ean**, joan **ohi** nintzen`. 한 과에서 배운 두 가지 요소가 함께 쓰였습니다.'
+  explanation: '과거 + `-nean` (시간) + `ohi` (습관): `txikia nintzen**ean**, joan **ohi** nintzen`. 이 단원에서 배운 두 가지 요소가 함께 쓰였습니다.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
   prompt: 복습 · 네 생일을 축하하러 왔어 = zure urtebetetzea ___ etorri gara.
@@ -70,13 +70,13 @@ exercises:
   - eu: eman dizkiot
     es: 그것들을 그/그녀에게 주었다
   - eu: hartu ohi dut
-    es: 보통 ~하다
+    es: 보통 가지다/받다
   - eu: ez dakit non dagoen
     es: 어디에 있는지 모르겠다
   - eu: iritsi nintzenean
     es: 내가 도착했을 때
   - eu: bazkaldu ondoren
-    es: 식사 후에
+    es: 점심 식사 후에
   - eu: ikasteko / ikastera
     es: 배우기 위해 / 배우러
   - eu: handiegia

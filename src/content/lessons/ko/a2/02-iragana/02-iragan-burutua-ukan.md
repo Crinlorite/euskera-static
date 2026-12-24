@@ -126,12 +126,12 @@ exercises:
 
 | 한국어 | 바스크어 |
 |---|---|
-| 핀초를 먹었다 | *Pintxoak jan **nituen*** |
-| 영화 한 편을 봤다 | *Film bat ikusi **nuen*** |
-| 저녁을 만들었다 | *Afaria egin **zuten*** |
+| (나는) 핀초를 먹었다 | *Pintxoak jan **nituen*** |
+| (나는) 영화 한 편을 봤다 | *Film bat ikusi **nuen*** |
+| (그들은) 저녁을 만들었다 | *Afaria egin **zuten*** |
 | 그가 뭐라고 말했어? | *Zer esan **zuen**?* |
-| 빵을 샀다 | *Ogia erosi **genuen*** |
-| 오토바이 두 대를 팔았다 | *Bi motoak saldu **zituen*** |
+| (우리는) 빵을 샀다 | *Ogia erosi **genuen*** |
+| (그/그녀는) 오토바이 두 대를 팔았다 | *Bi motoak saldu **zituen*** |
 
 ## 통합 동사: *eduki*와 *jakin*
 

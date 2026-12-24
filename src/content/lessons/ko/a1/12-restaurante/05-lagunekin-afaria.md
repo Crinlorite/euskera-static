@@ -47,7 +47,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
-  explanation: '*Bederatzietan* — "9시에" (시간을 나타내는 복수 내격).'
+  explanation: '*Bederatzietan* — "9시에" (시간을 나타내는 복수 처격).'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -155,7 +155,7 @@ exercises:
 
 ## 4. 음식에 대해 이야기하기
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *Oso goxoa zegoen!* | 정말 맛있었어요! |
 | *Hau betekada!* | 정말 배부르다! |

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ir3-mc1
   type: multiple-choice
-  prompt: '"Lanera nindoan goizeko zortzietan"는 무슨 뜻일까요?'
+  prompt: '"Lanera nindoan goizeko zortzietan"은 무슨 뜻일까요?'
   options:
   - 8시에 일하러 간다
   - 8시에 일하러 올 것이다
   - 8시에 일하러 갔다 (단발적 사건)
   - 8시에 일하러 가고 있었다
   answer: 3
-  explanation: '*Nindoan*은 *joan*의 통합 동사 반과거형입니다. 단발적으로 끝난 사건이 아니라, 과거에 진행 중이거나 습관적인 행동을 묘사합니다.'
+  explanation: '*Nindoan*은 *joan*의 통합 동사 미완료 과거형입니다. 단발적으로 끝난 사건이 아니라, 과거에 진행 중이거나 습관적인 행동을 묘사합니다.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
   prompt: '"etorri"의 ''나''에 대한 통합 동사 과거형은 무엇일까요?'
@@ -93,7 +93,7 @@ exercises:
 | *joan* (가다) | noa | **nindoan** | **zihoan** |
 | *etorri* (오다) | nator | **nentorren** | **zetorren** |
 | *ibili* (다니다, 걷다) | nabil | **nenbilen** | **zebilen** |
-| *egon* (있다, ~이다) | nago | **nengoen** | **zegoen** |
+| *egon* (~에 있다) | nago | **nengoen** | **zegoen** |
 | *eduki* (가지다) | daukat | **neukan** | **zeukan** |
 | *jakin* (알다) | dakit | **nekien** | **zekien** |
 

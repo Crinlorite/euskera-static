@@ -65,7 +65,7 @@ exercises:
   - eu: ostiralean
     es: 금요일에
   - eu: asteburuan
-    es: 주말
+    es: 주말에
   - eu: astelehenero
     es: 매주 월요일
   - eu: egunero

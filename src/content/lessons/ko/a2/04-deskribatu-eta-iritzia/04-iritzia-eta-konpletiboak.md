@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-de4-mc1
   type: multiple-choice
-  prompt: '"Uste dut ona dela"는 무슨 뜻일까요…'
+  prompt: '"Uste dut ona dela"는 무슨 뜻일까요?'
   options:
   - 좋다고 생각해
   - 좋은 사람이 되는 것을 생각해
@@ -107,14 +107,14 @@ A2 레벨에서 의견을 표현하는 것은 **핵심 역량** 중 하나입니
 
 | 접미사 없음 | -ela 사용 | 한국어 |
 |---|---|---|
-| *da* | *dela* | 이다/있다 라는 것 |
-| *naiz* | *naizela* | (내가) 이다 라는 것 |
-| *zara* | *zarela* | (네가) 이다 라는 것 |
-| *du* | *duela* | 그것을 가지고 있다 라는 것 |
-| *ditu* | *dituela* | 그것들을 가지고 있다 라는 것 |
-| *dut* | *dudala* | (내가) 그것을 가지고 있다 라는 것 |
-| *zen* | *zela* | 이었다 라는 것 |
-| *nuen* | *nuela* | (내가) 그것을 가지고 있었다 라는 것 |
+| *da* | *dela* | 이다/있다라는 것 |
+| *naiz* | *naizela* | (내가) 이다라는 것 |
+| *zara* | *zarela* | (네가) 이다라는 것 |
+| *du* | *duela* | 그것을 가지고 있다는 것 |
+| *ditu* | *dituela* | 그것들을 가지고 있다는 것 |
+| *dut* | *dudala* | (내가) 그것을 가지고 있다는 것 |
+| *zen* | *zela* | 이었다라는 것 |
+| *nuen* | *nuela* | (내가) 그것을 가지고 있었다라는 것 |
 | *etorriko da* | *etorriko **dela*** | 올 것이라는 것 |
 
 > *Uste dut Anboto pozik **dagoela**.* — Anboto가 행복하다고 생각해.

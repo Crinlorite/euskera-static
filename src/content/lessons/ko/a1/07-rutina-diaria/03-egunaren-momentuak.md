@@ -21,7 +21,7 @@ exercises:
   - 정오에
   - 바로 지금
   answer: 1
-  explanation: '"Goiz" = 아침; 장소격 접미사 "-ean"이 붙으면 "아침에"가 됩니다.'
+  explanation: '"Goiz" = 아침; 처격 접미사 "-ean"이 붙으면 "아침에"가 됩니다.'
 - id: ex-03-em-mc2
   type: multiple-choice
   prompt: '"아침 8시"라고 말하고 싶습니다. 어떻게 말할까요?'
@@ -38,14 +38,14 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
-  explanation: '"Arratsalde" = 오후; 장소격 접미사 "-(e)an"이 붙으면 *arratsaldean*(오후에)이 됩니다.'
+  explanation: '"Arratsalde" = 오후; 처격 접미사 "-(e)an"이 붙으면 *arratsaldean*(오후에)이 됩니다.'
 - id: ex-03-em-fb2
   type: fill-in-blank
   prompt: 밤에 = ___ (전체 단어를 채워 넣으세요).
   answers:
   - gauean
   - Gauean
-  explanation: '"Gau" = 밤; 장소격 접미사 "-ean"이 붙으면 *gauean*이 됩니다.'
+  explanation: '"Gau" = 밤; 처격 접미사 "-ean"이 붙으면 *gauean*이 됩니다.'
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
@@ -75,7 +75,7 @@ exercises:
   - eu: arratsaldea
     es: 오후
   - eu: iluntzea
-    es: 해질녘
+    es: 해 질 녘
   - eu: gaua
     es: 밤
   - eu: goizean
@@ -85,7 +85,7 @@ exercises:
   - eu: arratsaldean
     es: 오후에
   - eu: iluntzean
-    es: 해질녘에
+    es: 해 질 녘에
   - eu: gauean
     es: 밤에
   - eu: goizeko zortziak
@@ -111,10 +111,10 @@ exercises:
 | *goiza* | 아침 |
 | *eguerdia* | 정오 |
 | *arratsaldea* | 오후 |
-| *iluntzea* | 해질녘 |
+| *iluntzea* | 해 질 녘 |
 | *gaua* | 밤 |
 
-## '아침에 / 오후에' — 장소격 `-(e)an`
+## '아침에 / 오후에' — 처격 `-(e)an`
 
 언제(하루 중 어느 때) 어떤 일이 일어나는지 말하려면 어근에 **-(e)an**을 붙입니다:
 
@@ -123,7 +123,7 @@ exercises:
 | 아침에 | **goizean** |
 | 정오에 | **eguerdian** |
 | 오후에 | **arratsaldean** |
-| 해질녘에 | **iluntzean** |
+| 해 질 녘에 | **iluntzean** |
 | 밤에 | **gauean** |
 
 > *Goizean kafea hartzen dut.* — 아침에 커피를 마셔요.
@@ -171,4 +171,4 @@ exercises:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — 오늘 밤 10시에 저녁을 먹을 거예요.
 
-> **문화 노트:** 바스크 지방은 *iluntze*로 유명합니다. — 친구들이 *poteo*(가벼운 술자리를 돌며 마시는 것)를 하러 나가는 해질녘 시간입니다. 오후도 아니고 밤도 아닌, 그 자체로 고유한 정체성을 가진 시간대입니다.
+> **문화 노트:** 바스크 지방은 *iluntze*로 유명합니다. — 친구들이 *poteo*(가벼운 술자리를 돌며 마시는 것)를 하러 나가는 해 질 녘 시간입니다. 오후도 아니고 밤도 아닌, 그 자체로 고유한 정체성을 가진 시간대입니다.

@@ -34,7 +34,7 @@ exercises:
   explanation: '*Kafe bat, mesedez* — ''커피 한 잔 주세요''. 명사는 *bat*과 함께 쓰일 때 `-a`가 탈락합니다.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '''꼬르따도 한 잔 마실게요'' = Ebakia ___ ___.'
+  prompt: '''코르타도 한 잔 마실게요'' = Ebakia ___ ___.'
   answers:
   - hartuko dut
   explanation: '*hartuko dut* = ''마실게요''. 매우 흔한 주문 방식입니다.'
@@ -87,7 +87,7 @@ exercises:
   - eu: Aizu!
     es: 저기요!
   - eu: Niretzat
-    es: 저는
+    es: 저에게는 (나를 위해)
   - eu: ona
     es: 좋은
 ---
@@ -116,7 +116,7 @@ exercises:
 좀 더 자연스럽고 '로봇' 같지 않게 들리려면, 다음과 같은 올바른 방법들도 있습니다:
 
 - **Hartuko dut...** — *마실게요...* (직역: '마실 것이다'). 매우 자주 쓰입니다.
-  - *Ebakia hartuko dut.* — 꼬르따도 한 잔 마실게요.
+  - *Ebakia hartuko dut.* — 코르타도 한 잔 마실게요.
   - *Garagardo bat hartuko dut.* — 맥주 한 잔 마실게요.
 - **Niretzat...** — *저는...* (여러 명이 함께 주문할 때).
   - *Niretzat kafe hutsa, mesedez.* — 저는 블랙 커피로 주세요.
@@ -136,7 +136,7 @@ exercises:
 
 바스크어에서 주의를 끌기 위해 사용하는 일반적인 '저기요'는 **Aizu!** (비격식적이며 매우 자주 사용됨) 또는 **Mesedez!** (조금 더 격식적)입니다:
 
-> *Aizu, ebakia mesedez!* — 저기요, 꼬르따도 한 잔 주세요!
+> *Aizu, ebakia mesedez!* — 저기요, 코르타도 한 잔 주세요!
 
 ## 소감 말하기와 감사하기
 
@@ -149,7 +149,7 @@ exercises:
 
 > — *Kaixo! Zer nahi duzu?* — 안녕하세요! 무엇을 원하세요?
 >
-> — *Kafesnea hartuko dut, mesedez.* — 카페라떼 한 잔 마실게요.
+> — *Kafesnea hartuko dut, mesedez.* — 카페라테 한 잔 마실게요.
 >
 > — *Eta jateko? Ogitarteko bat?* — 먹을 건요? 샌드위치 하나 드릴까요?
 >
@@ -157,4 +157,4 @@ exercises:
 >
 > — *Ederki!* — 좋아요!
 
-> **문화 노트:** 바스크 술집에서는 바에서 주문하고, 서서 마시고, 큰 소리로 이야기하는 것이 일반적입니다. *Mesedez*와 *eskerrik asko*는 기본적이지만 모든 문장에 필수는 아닙니다 — 톤이 친절하다면 무뚝뚝하게 "*ebakia*"라고만 말하는 것이 무례하게 여겨지지 않습니다.
+> **문화 노트:** 바스크 바에서는 카운터에서 주문하고, 서서 마시고, 큰 소리로 이야기하는 것이 일반적입니다. *Mesedez*와 *eskerrik asko*는 기본적이지만 모든 문장에 필수는 아닙니다 — 톤이 친절하다면 간단하게 "*ebakia*"라고만 말하는 것이 무례하게 여겨지지 않습니다.

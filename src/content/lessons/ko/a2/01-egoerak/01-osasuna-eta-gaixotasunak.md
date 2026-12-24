@@ -5,7 +5,7 @@ code: 01-osasuna-eta-gaixotasunak
 unit: 01-egoerak
 level: a2
 order: 1
-title: Osasuna eta gaixotasunak — 건강과 통증
+title: Osasuna eta gaixotasunak — 건강과 질병
 estimatedMinutes: 12
 covers:
 - a2-health-vocab
@@ -30,7 +30,7 @@ exercises:
   - 어디서 오셨어요?
   - 언제였어요?
   answer: 0
-  explanation: '*Zer duzu?*는 의사가 진료를 시작할 때 하는 전형적인 질문입니다. 직역하면 "무엇을 가지고 있니?"입니다.'
+  explanation: '*Zer duzu?*는 의사가 진료를 시작할 때 하는 전형적인 질문입니다. 직역하면 "무엇을 가지고 있나요?"입니다.'
 - id: ex-a2-eg1-fb1
   type: fill-in-blank
   prompt: 머리가 아파요 = Buruko ___ daukat.

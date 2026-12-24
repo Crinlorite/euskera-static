@@ -19,7 +19,7 @@ exercises:
   - 아주 예뻐요
   - 너무 작아요
   answer: 1
-  explanation: '04과의 *-egi*(gehiegi/gutxiegi)가 사이즈에 적용된 것입니다: handi**egi**a = 너무 큰; txiki**egi**a = 너무 작은.'
+  explanation: '04단원의 *-egi*(gehiegi/gutxiegi)가 사이즈에 적용된 것입니다: handi**egi**a = 너무 큰; txiki**egi**a = 너무 작은.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "물건을 환불하고 돈을 돌려받고 싶을 때 이렇게 말합니다…"
@@ -50,7 +50,7 @@ exercises:
   prompt: 저한테 작아요. 교환하고 싶어요 = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = 바꾸다, 교환하다. *Geratzen zait* = 나에게 맞다 (NOR-NORI: 옷이 나에게).'
+  explanation: '*Aldatu* = 바꾸다, 교환하다. *Geratzen zait* = 나에게 (크기·모양이) 어떻다/맞다 (NOR-NORI: 옷이 나에게).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
@@ -61,7 +61,7 @@ exercises:
     - { eu: "txikiegia", es: "너무 작아요" }
     - { eu: "handiegia", es: "너무 커요" }
     - { eu: "aldatu", es: "교환하다" }
-    - { eu: "itzuli", es: "환불하다" }
+    - { eu: "itzuli", es: "돌려주다 / 반품하다" }
     - { eu: "dirua itzuli", es: "돈을 돌려주다" }
     - { eu: "tiketa", es: "영수증" }
     - { eu: "merkealdiak", es: "세일" }
@@ -132,7 +132,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 >
 > *— Primeran, eskerrik asko.*
 
-연결된 NOR-NORI-NORK 구문에 주목하세요: *itzuliko didazue*(당신들이 나에게 그것을 돌려줄 것이다), *itzuliko dizugu*(우리가 당신에게 그것을 돌려줄 것이다). 03과가 실생활에서 이렇게 쓰입니다.
+연결된 NOR-NORI-NORK 구문에 주목하세요: *itzuliko didazue*(당신들이 나에게 그것을 돌려줄 것이다), *itzuliko dizugu*(우리가 당신에게 그것을 돌려줄 것이다). 03단원이 실생활에서 이렇게 쓰입니다.
 
 ## 세일과 가격 (재미있는 복습)
 
@@ -140,7 +140,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — 할인해서 19.95유로입니다.
 >
-> *Bi erosita, **hirugarrena doan**.* — 2개 사면 1개는 무료.
+> *Bi erosita, **hirugarrena doan**.* — 2개 사면 세 번째는 무료.
 
 ## 포켓 요약
 

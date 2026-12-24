@@ -44,7 +44,7 @@ exercises:
   - 침대 사기
   - 침대 시트 빨기
   answer: 0
-  explanation: '"Jantzi"는 입다/놓다라는 뜻입니다. "ohea jantzi" = 침대를 정리하다.'
+  explanation: '"Jantzi"는 입다/씌우다라는 뜻입니다. "ohea jantzi" = 침대를 정리하다.'
 - id: ex-09-03-fb1
   type: fill-in-blank
   prompt: 나는 화장실을 청소해요 = Nik komuna ___.
@@ -67,7 +67,7 @@ exercises:
     - { eu: "zaborra atera", es: "쓰레기 버리기" }
     - { eu: "erosketak egin", es: "장보기" }
     - { eu: "xurgagailua pasatu", es: "진공청소기 돌리기" }
-    - { eu: "bazkaria prestatu", es: "음식 준비하기" }
+    - { eu: "bazkaria prestatu", es: "점심 준비하기" }
     - { eu: "txakurra paseatu", es: "개 산책시키기" }
     - { eu: "Nork egiten du?", es: "누가 하나요?" }
     - { eu: "egunero", es: "매일" }
@@ -83,7 +83,7 @@ exercises:
 | *garbitu* | 청소하다 |
 | *prestatu* | 준비하다 |
 | *jaso* | 정리하다 |
-| *jantzi* | 입다 / 놓다 |
+| *jantzi* | 입다 / 씌우다 |
 | *atera* | 꺼내다 |
 | *zabaldu* | 널다 / 열다 |
 | *lisatu* | 다림질하다 |
@@ -101,19 +101,19 @@ exercises:
 | 옷 다림질하기 | *arropa lisatu* |
 | 화장실 청소하기 | *komuna garbitu* |
 | 쓰레기 버리기 | *zaborra atera* |
-| 음식 준비하기 | *bazkaria prestatu* |
+| 점심 준비하기 | *bazkaria prestatu* |
 | 장보기 | *erosketak egin* |
 | 개 산책시키기 | *txakurra paseatu* |
 
 ## 사전형에서 현재 습관형으로
 
-어떤 행동이 습관적으로(매일, 매주 등) 반복될 때, 동사는 `-tzen` 또는 `-ten`(7과에서 본 형태)에 *ukan*에서 이미 배운 조동사 **dut/duzu/du…**를 더한 형태로 바뀝니다:
+어떤 행동이 습관적으로(매일, 매주 등) 반복될 때, 동사는 `-tzen` 또는 `-ten`(7단원에서 본 형태)에 *ukan*에서 이미 배운 조동사 **dut/duzu/du…**를 더한 형태로 바뀝니다:
 
 | 인칭 | 예시 | 한국어 |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | 나는 집을 청소해요. |
-| Zuk | *Zuk arropa **lisatzen duzu**.* | 너는 옷을 다림질해. |
-| Berak | *Aitak bazkaria **prestatzen du**.* | 아버지는 음식을 준비해요. |
+| Zuk | *Zuk arropa **lisatzen duzu**.* | 당신은 옷을 다림질해요. |
+| Berak | *Aitak bazkaria **prestatzen du**.* | 아버지는 점심을 준비해요. |
 | Guk | *Guk erosketak **egiten ditugu**.* | 우리는 장을 봐요. |
 
 > 이번 과에서는 동사 변화를 완벽히 익힐 필요는 없습니다. 일과에 대해 말할 때는 **`-t(z)en` + dut/du** 패턴만 기억하세요.

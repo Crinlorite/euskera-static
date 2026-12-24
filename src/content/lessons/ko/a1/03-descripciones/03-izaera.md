@@ -64,7 +64,7 @@ exercises:
   - eu: lasaia
     es: 차분한
   - eu: urduria
-    es: 신경질적인, 초조한
+    es: 예민한, 초조한
   - eu: langilea
     es: 부지런한
   - eu: alferra
@@ -95,7 +95,7 @@ exercises:
   - eu: lasaia
     es: 차분한
   - eu: urduria
-    es: 신경질적인
+    es: 예민한
   - eu: langilea
     es: 부지런한
   - eu: alferra
@@ -110,14 +110,14 @@ exercises:
 
 형용사는 거의 항상 반대말과 쌍으로 나옵니다:
 
-| Euskera | 한국어 | 반대말 |
+| 바스크어 | 한국어 | 반대말 |
 |---|---|---|
 | *alaia* | 쾌활한 | *triste* (슬픈 — 하지만 주의, 이것은 상태를 나타냅니다) |
 | *jatorra* | 상냥한, 친절한 | — |
 | *atsegina* | 다정한, 상냥한 | — |
 | *ona* | 좋은 | *txarra* (나쁜) |
 | *isila* | 과묵한 | *berritsua* (수다스러운) |
-| *lasaia* | 차분한 | *urduria* (신경질적인, 초조한) |
+| *lasaia* | 차분한 | *urduria* (예민한, 초조한) |
 | *langilea* | 부지런한 | *alferra* (게으른) |
 | *ausarta* | 용감한 | *beldurtia* (겁이 많은) |
 | *zintzoa* | 성실한, 정직한 | *bihurria* (장난꾸러기인, 개구쟁이인) |
@@ -154,4 +154,4 @@ exercises:
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> 우리 엄마는 매우 상냥하고 친절해요. 차분하시지만, 아빠는 좀 신경질적이세요. 남동생은 꽤 장난꾸러기지만, 저는 성실하답니다!
+> 우리 엄마는 매우 상냥하고 친절해요. 차분하시지만, 아빠는 예민하세요. 남동생은 꽤 장난꾸러기지만, 저는 성실하답니다!

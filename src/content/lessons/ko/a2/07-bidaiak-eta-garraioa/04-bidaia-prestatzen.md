@@ -51,7 +51,7 @@ exercises:
   prompt: '''박물관 세 곳을 방문할 생각이다'' = hiru museo bisitatzeko ___ dut.'
   answers:
   - asmoa
-  explanation: '06과 복습: *-tzeko asmoa dut* = ~할 생각이다. 여행은 순전히 의도와 계획의 영역이죠.'
+  explanation: '06단원 복습: *-tzeko asmoa dut* = ~할 생각이다. 여행은 순전히 의도와 계획의 영역이죠.'
 - id: ex-a2-bi4-fc
   type: flashcards
   cards:
@@ -100,7 +100,7 @@ exercises:
     es: 예산 정하기
 ---
 
-여행은 두 번 즐길 수 있습니다. 직접 경험할 때와 **계획할 때**죠. 이번 과는 순수한 응용 미래 시제입니다. 계획, 목록, 그리고 여행 가방까지, 06과에서 배운 모든 것을 실제로 활용해 볼 거예요.
+여행은 두 번 즐길 수 있습니다. 직접 경험할 때와 **계획할 때**죠. 이번 과는 순수한 응용 미래 시제입니다. 계획, 목록, 그리고 여행 가방까지, 06단원에서 배운 모든 것을 실제로 활용해 볼 거예요.
 
 ## 계획 결정하기
 
@@ -131,7 +131,7 @@ exercises:
 
 > *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — 수영복이랑 자외선 차단제를 넣을 거야… 그리고 우산도. 저는 바스크 지방 출신이거든요. **혹시 모르니까**.
 
-*Badaezpada* = 혹시 모르니까. 국가 생존 단어.
+*Badaezpada* = 혹시 모르니까. 국민 생존 단어.
 
 ## 준비 관련 동사
 

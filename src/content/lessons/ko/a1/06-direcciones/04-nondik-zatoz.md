@@ -44,7 +44,7 @@ exercises:
   - 직장에서 와요
   - 직장이 여기 있어요
   answer: 2
-  explanation: '"Lan" + etik = "lanetik" (직장에서, 출발점). "Nator" = 와요 (etorri 종합형).'
+  explanation: '"Lan" + etik = "lanetik" (직장에서, 출발점). "Nator" = 와요 (etorri 통합형).'
 - id: ex-nzt-mc3
   type: multiple-choice
   prompt: '출발지와 목적지를 합쳐 보세요: "은행에서 와서 슈퍼마켓으로 가요":'
@@ -79,7 +79,7 @@ exercises:
   - eu: eskolatik
     es: 학교에서
   - eu: tabernatik
-    es: 술집에서
+    es: 바에서
   - eu: dendatik
     es: 가게에서
   - eu: medikutik
@@ -137,7 +137,7 @@ exercises:
 - **Etxetik nator.** — 집에서 와요.
 - **Lanetik dator.** — 직장에서 와요.
 - **Eskolatik gatoz.** — 학교에서 와요.
-- **Tabernatik datoz.** — 술집에서 와요.
+- **Tabernatik datoz.** — 바에서 와요.
 - **Bilbotik etorri da.** — 빌바오에서 왔어요.
 - **Iruñetik Donostiara doa.** — 팜플로나에서 도노스티아로 가요.
 

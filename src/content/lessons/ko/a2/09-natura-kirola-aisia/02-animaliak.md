@@ -129,7 +129,7 @@ exercises:
 | 독수리 | *putrea* |
 | 다람쥐 | *urtxintxa* |
 
-> *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — 산에서 멧돼지 한 마리를 봤는데, 그 멧돼지가 우리를 쳐다보고 있었어요. 모두 꼼짝 마!
+> *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — 산에서 멧돼지 한 마리를 봤는데, 그 멧돼지가 우리를 쳐다보고 있었어요. 모두 꼼짝도 못 했어요!
 >
 > *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — 피레네 산맥에 다시 곰이 살고 있어요. 수는 적지만 있긴 합니다.
 

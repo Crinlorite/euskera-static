@@ -124,21 +124,21 @@ exercises:
 | **-n** | **-go** (n은 유지됨) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | 모음 또는 자음 (그 외) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **방언 참고:** 나바라와 이파랄데 지역에서는 *eginen, joanen*(-go 대신 -en)을 들을 수 있습니다. batua로도 맞는 표현입니다(Euskaltzaindia 규범 85). 이 과정에서는 더 널리 쓰이는 **-go**를 사용합니다.
+> **방언 참고:** 나바라와 Iparralde 지역에서는 *eginen, joanen*(-go 대신 -en)을 들을 수 있습니다. batua로도 맞는 표현입니다(Euskaltzaindia 규범 85). 이 과정에서는 더 널리 쓰이는 **-go**를 사용합니다.
 
 ## 3대 동사: izan, ukan, egon
 
 | 현재 | 미래 | 예시 |
 |---|---|---|
 | naiz (이다) | **izango naiz** | *Irakasle izango naiz.* — 저는 선생님이 될 것입니다. |
-| dut (가지다/하다) | **izango dut** | *Denbora izango dut.* — 시간이 있을 것입니다. |
+| dut (가지다/완료 조동사) | **izango dut** | *Denbora izango dut.* — 시간이 있을 것입니다. |
 | nago (있다) | **egongo naiz** | *Etxean egongo naiz.* — 집에 있을 것입니다. |
 
 참고: *izan*은 **'이다'**와 **'가지다'** 두 가지 의미로 쓰이며, 조동사(*izango naiz* / *izango dut*)로 구분합니다.
 
 ## 문맥 속 예시
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — 내일 아침에 운동을 하고, 그 다음에 친구들과 점심을 먹을 것입니다.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — 내일 아침에 운동을 하고, 그다음에 친구들과 점심을 먹을 것입니다.
 >
 > *Datorren astean amona **ikusiko dugu**.* — 다음 주에 할머니를 뵈러 갈 것입니다.
 >

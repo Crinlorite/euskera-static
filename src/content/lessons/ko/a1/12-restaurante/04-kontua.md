@@ -40,7 +40,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"잔돈이 없어요\" = Ez ___ kanbiorik."
   answers: ["daukat", "dut"]
-  explanation: "*Daukat* — '가지고 있다' (*eduki* 동사). *dut*도 됩니다. 부정문 + 부정 목적어와 함께 쓰이면 → *kanbio**rik***."
+  explanation: "*Daukat* — '가지고 있다' (*eduki* 동사). *dut*도 됩니다. 부정문 + 불특정 목적어와 함께 쓰이면 → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:

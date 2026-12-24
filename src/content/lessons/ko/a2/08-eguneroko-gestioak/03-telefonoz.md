@@ -24,12 +24,12 @@ exercises:
   type: multiple-choice
   prompt: '"Okerreko zenbakia da"는 무슨 뜻일까요...'
   options:
-  - 비밀 번호입니다
+  - 비밀번호입니다
   - 전화기가 꺼져 있습니다
   - 전화를 잘못 거셨습니다
   - 통화 중입니다
   answer: 2
-  explanation: '*Okerra* = 잘못된: okerreko zenbakia = 잘못된 번호. 통화 중은 *komunikatzen ari da* 입니다.'
+  explanation: '*Okerra* = 잘못된: okerreko zenbakia = 잘못된 번호. 통화 중은 *komunikatzen ari da*입니다.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "메시지를 남겨도 될까요? = mezu bat ___ dezaket?"
@@ -114,7 +114,7 @@ exercises:
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-주목하세요: *esan behar diot*(그에게 말해야 해요), *esango diot*(그에게 말할 거예요), *deitzeko*(나에게 전화하라고: 부탁인 전갈은 *-t(z)eko*, 정보인 전갈은 *-la*, 예를 들어 *bilera bihar dela*) — 03과에서 배운 NOR-NORI-NORK 용법이 전화 통화에서 핵심적인 역할을 합니다. 전화하다는 *deitu* + NORI입니다: *deitu diot*(그에게 전화했어요), *deituko dizut*(너에게 전화할게).
+주목하세요: *esan behar diot*(그에게 말해야 해요), *esango diot*(그에게 말할 거예요), *deitzeko*(나에게 전화하라고: 부탁인 전갈은 *-t(z)eko*, 정보인 전갈은 *-la*, 예를 들어 *bilera bihar dela*) — 03단원에서 배운 NOR-NORI-NORK 용법이 전화 통화에서 핵심적인 역할을 합니다. 전화하다는 *deitu* + NORI입니다: *deitu diot*(그에게 전화했어요), *deituko dizut*(너에게 전화할게).
 
 ## 기술적인 문제 (단골 문제들)
 

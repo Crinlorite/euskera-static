@@ -34,13 +34,13 @@ exercises:
   type: fill-in-blank
   prompt: "\"2박 예약을 했습니다\" = bi gautarako ___ egin dut."
   answers: ["erreserba"]
-  explanation: "*Erreserba egin* = 예약하다. *Bi gautarako* = 2박 동안 (향격: *bi*가 있으면 *gau*는 부정형, *gau-tarako*)."
+  explanation: "*Erreserba egin* = 예약하다. *Bi gautarako* = 2박으로 (목적·용도격: *bi*가 있으면 *gau*는 부정형, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: '"몇 시에 체크아웃해야 하나요?" = zer ordutan utzi behar da ___?'
   answers:
   - gela
-  explanation: '*Gela* = 방. *Utzi behar da* = 떠나야 한다 — 즉, 체크아웃입니다.'
+  explanation: '*Gela* = 방. *Utzi behar da* = 비워 줘야 한다 — 즉, 체크아웃입니다.'
 - id: ex-a2-bi3-fc
   type: flashcards
   cards:
@@ -65,7 +65,7 @@ exercises:
   - eu: gosaria barne
     es: 조식 포함
   - eu: gau baterako
-    es: 1박 동안
+    es: 1박으로
   - eu: bista ederra
     es: 좋은 전망
   - eu: igogailua
@@ -111,7 +111,7 @@ exercises:
 >
 > ***Zenbat da gaua**?* — 1박에 얼마인가요?
 
-이번 과의 문법 포인트는 **향격 -rako / -etarako** (위해)입니다: *gau baterako* (1박 동안), *astebururako* (주말 동안). A1에서 *norentzat* (누구를 위해)을 배우셨죠. 이것은 시간과 사물을 위한 버전입니다.
+이번 과의 문법 포인트는 **목적·용도격 -rako / -etarako** (~용/~을 위해)입니다: *gau baterako* (1박으로), *astebururako* (주말용). A1에서 *norentzat* (누구를 위해)을 배우셨죠. 이것은 시간과 사물을 위한 버전입니다.
 
 ## 리셉션에서
 

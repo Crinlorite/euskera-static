@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: 내가 어렸을 때
   - eu: bazkaldu aurretik
-    es: 먹기 전에
+    es: 점심 먹기 전에
   - eu: bazkaldu ondoren
-    es: 먹은 후에
+    es: 점심 먹은 후에
   - eu: lanera joan baino lehen
     es: 일하러 가기 전에
   - eu: afaldu eta gero

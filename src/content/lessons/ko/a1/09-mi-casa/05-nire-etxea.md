@@ -45,7 +45,7 @@ exercises:
   - eu: argitsua
     es: 밝은
   - eu: handia
-    es: 크다
+    es: 큰
   - eu: txikia
     es: 작은
   - eu: lasaia

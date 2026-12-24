@@ -70,9 +70,9 @@ exercises:
   - eu: haragia
     es: 고기
   - eu: legatza
-    es: 대구
+    es: 메를루사 (헤이크)
   - eu: bakailaoa
-    es: 염장 대구
+    es: 대구
   - eu: oilaskoa
     es: 닭고기
   - eu: txuleta
@@ -142,8 +142,8 @@ exercises:
 
 | Arrainak | Haragiak |
 |---|---|
-| *legatza* (대구) | *oilaskoa* (닭고기) |
-| *bakailaoa* (염장 대구) | *txuleta* (갈빗살 스테이크) |
+| *legatza* (메를루사/헤이크) | *oilaskoa* (닭고기) |
+| *bakailaoa* (대구) | *txuleta* (갈빗살 스테이크) |
 | *antxoak* (앤초비) | *xerra* (필레/스테이크) |
 | *itsas zapoa* (아귀) | *arkume txuletak* (양갈비) |
 

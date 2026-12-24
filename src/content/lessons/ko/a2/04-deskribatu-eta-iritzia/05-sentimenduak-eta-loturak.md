@@ -212,7 +212,7 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 한편으로는... 다른 한편으로는... | *Alde batetik... bestetik...* |
-| 먼저... 그 다음에... | *Lehenengo... gero...* |
+| 먼저... 그다음에... | *Lehenengo... gero...* |
 | 마지막으로 | *Azkenik* |
 | 요약하자면 | *Laburbilduz* |
 

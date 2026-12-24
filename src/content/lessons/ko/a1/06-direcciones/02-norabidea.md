@@ -20,9 +20,9 @@ exercises:
   - eu: jo eskuinera
     es: 우회전하세요
   - eu: segi aurrera
-    es: 쭉 가 / 앞으로
+    es: 쭉 가세요 / 앞으로
   - eu: zeharkatu
-    es: 건너
+    es: 건너세요
   - eu: igo eskailerak
     es: 계단을 올라가세요
   - eu: jaitsi aldapa
@@ -89,8 +89,8 @@ exercises:
     - { eu: "eskailerak", es: "계단" }
     - { eu: "igo", es: "올라가다" }
     - { eu: "jaitsi", es: "내려가다" }
-    - { eu: "gertu", es: "가까운" }
-    - { eu: "urrun", es: "먼" }
+    - { eu: "gertu", es: "가까이" }
+    - { eu: "urrun", es: "멀리" }
 ---
 
 누군가 길을 묻거나, 혹은 길을 잃어 직접 물어봐야 할 때 필요한 몇 가지 명령형 동사와 방향 부사들이 있습니다. 이번 과에서는 필수 표현들을 모아 보았습니다.

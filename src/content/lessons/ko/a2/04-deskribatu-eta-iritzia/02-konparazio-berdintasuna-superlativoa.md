@@ -126,7 +126,7 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 너처럼 | *Zu **bezala*** / *Zure **moduan*** |
-| 네가 한 것처럼 해 | *Zuk egin duzun **moduan** egiten dut* |
+| 나는 네가 한 것처럼 한다 | *Zuk egin duzun **moduan** egiten dut* |
 | 네 것과 같은 집 | *Zurea **bezalako** etxea* |
 | 그의 엄마처럼 말해 | *Amaren **moduan** hitz egiten du* |
 
@@ -153,7 +153,7 @@ exercises:
 
 > *Liburu hau **politena** da.* — 이 책이 가장 예뻐.
 >
-> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — 많은 사람들에 따르면, 도노스티아는 에우스칼 헤리아에서 가장 아름다운 도시야.
+> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — 많은 사람들에 따르면, 도노스티아는 바스크 지방에서 가장 아름다운 도시야.
 
 ## 최상급 + 그룹: *-etan / -etako*
 
@@ -168,7 +168,7 @@ exercises:
 
 > *Klaseko ikasle **azkarrena** da.* — 반에서 가장 빠른 학생이야.
 >
-> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — 에우스칼 헤리아에서 가장 높은 산은 Hiru Erregeen Mahaia(세 왕의 식탁)야.
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — 바스크 지방에서 가장 높은 산은 Hiru Erregeen Mahaia(세 왕의 식탁)야.
 
 ## *Gehien / gutxien* — 가장 많이 ...하는 것 / 가장 적게 ...하는 것
 
@@ -184,7 +184,7 @@ exercises:
 
 대표적인 문장들:
 
-- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia(세 왕의 식탁)는 에우스칼 헤리아에서 가장 높은 산입니다.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia(세 왕의 식탁)는 바스크 지방에서 가장 높은 산입니다.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika는 바스크어를 지지하는 가장 큰 행사입니다.
 - *San Fermin festa famatuena da.* — 산 페르민은 가장 유명한 축제입니다.
 

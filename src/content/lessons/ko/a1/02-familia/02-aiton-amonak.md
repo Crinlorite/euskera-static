@@ -16,7 +16,7 @@ exercises:
     - { eu: "aitona", es: "할아버지" }
     - { eu: "amona", es: "할머니" }
     - { eu: "aitona-amonak", es: "조부모" }
-    - { eu: "biloba", es: "손주/손녀" }
+    - { eu: "biloba", es: "손자/손녀" }
     - { eu: "bilobak", es: "손주들" }
 - id: ex-aa-fb1
   type: fill-in-blank
@@ -32,7 +32,7 @@ exercises:
   - 사촌
   - 시아버지/장인
   answer: 1
-  explanation: '"Biloba"는 손주/손녀입니다. 성별 구분이 없습니다.'
+  explanation: '"Biloba"는 손자/손녀(손주)입니다. 성별 구분이 없습니다.'
 ---
 
 바스크어로 조부모는 **aitona**(할아버지)와 **amona**(할머니)입니다. 복수형으로는 합성 형태인 **aitona-amonak**를 선호하며, 이는 "조부모"(두 분 모두)를 의미합니다. 전통 형태인 *aiton-amonak*도 보입니다. Euskaltzaindia 사전이 제시하는 형태는 *aitona-amonak*입니다.
@@ -44,7 +44,7 @@ exercises:
 | *aitona* | 할아버지 |
 | *amona* | 할머니 |
 | *aitona-amonak* | 조부모 (두 분 모두) |
-| *biloba* | 손주/손녀 |
+| *biloba* | 손자/손녀 |
 | *bilobak* | 손주들 |
 
 ## "X-Y-ak" 패턴
@@ -61,4 +61,4 @@ exercises:
 
 - *Nire aitona Ekaitz da.* — 제 할아버지는 Ekaitz입니다.
 - *Amona oso atsegina da.* — 할머니는 매우 친절하십니다.
-- *Bi biloba ditu.* — 그는 손주가 둘 있습니다.
+- *Bi biloba ditu.* — 손주가 둘 있습니다.

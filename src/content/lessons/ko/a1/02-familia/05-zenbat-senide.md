@@ -53,7 +53,7 @@ exercises:
   - eu: ditut
     es: 나는 (여럿) 가지고 있다
   - eu: ez dut anaiarik
-    es: 저는 형제자매가 없어요 (-rik를 쓴 부정문)
+    es: 저는 남자 형제가 없어요 (-rik를 쓴 부정문)
   - eu: Zenbat urte dituzu?
     es: 몇 살이에요?
 ---
@@ -85,7 +85,7 @@ exercises:
 - **Anaia bat dut.** — 저는 남자 형제가 한 명 있어요.
 - **Bi anaia ditut.** — 저는 남자 형제가 두 명 있어요.
 - **Hiru seme ditut.** — 저는 아들이 세 명 있어요.
-- **Ez dut anaiarik.** — 저는 형제자매가 없어요. (부정형)
+- **Ez dut anaiarik.** — 저는 남자 형제가 없어요. (부정형)
 
 > **dut**은 가지고 있는 것이 **하나**일 때, 즉 단수 명사일 때 사용합니다. **ditut**은 **여러 개**일 때 사용합니다. "책 한 권을 가지고 있다"(단수)와 "책 여러 권을 가지고 있다"(복수)의 차이와 같습니다.
 
@@ -93,7 +93,7 @@ exercises:
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — 저는 대가족이에요: 남자 형제 두 명과 여자 형제 한 명이 있어요.
 - *Senide bakarra naiz.* — 저는 외동이에요.
-- *Zure familia handia da?* — 가족이 대가족인가요?
+- *Zure familia handia da?* — 대가족이에요?
 
 ## 나이
 

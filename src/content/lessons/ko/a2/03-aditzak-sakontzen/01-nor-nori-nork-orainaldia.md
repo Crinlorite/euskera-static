@@ -19,7 +19,7 @@ exercises:
   - 너에게 그 책을 주었다
   - 그가 너에게 책 한 권을 주었다
   answer: 2
-  explanation: '*Eman dizut* = "(내가) 너에게 그것을 주었다" — NOR-NORI-NORK: NOR = libro (그것), NORI = 너에게 (-zu), NORK = 나.'
+  explanation: '*Eman dizut* = "(내가) 너에게 그것을 주었다" — NOR-NORI-NORK: NOR = 책 (그것), NORI = 너에게 (-zu), NORK = 나.'
 - id: ex-a2-ad1-mc2
   type: multiple-choice
   prompt: '"Esan diot"은 무슨 뜻인가요?'

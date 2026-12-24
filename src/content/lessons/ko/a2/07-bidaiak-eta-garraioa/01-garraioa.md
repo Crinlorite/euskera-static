@@ -94,7 +94,7 @@ exercises:
 | 버스 | *autobusa* | *autobusez* |
 | 비행기 | *hegazkina* | *hegazkinez* |
 | 배 | *itsasontzia* | *itsasontziz* |
-| 자동차 | *autoa* (coloquial: *kotxea*) | *autoz* |
+| 자동차 | *autoa* (구어체: *kotxea*) | *autoz* |
 | 자전거 | *bizikleta* | *bizikletaz* |
 | 걸어서 | — | *oinez* |
 

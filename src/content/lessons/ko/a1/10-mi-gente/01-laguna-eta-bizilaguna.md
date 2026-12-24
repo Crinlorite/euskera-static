@@ -23,10 +23,10 @@ exercises:
   type: multiple-choice
   prompt: 당신의 "bizilaguna"는 누구인가요?
   options:
-  - 네 형제
-  - 네 상사
-  - 네 이웃
-  - 네 선생님
+  - 당신의 형제
+  - 당신의 상사
+  - 당신의 이웃
+  - 당신의 선생님
   answer: 2
   explanation: '"Bizi"(살다) + "laguna"(동료) = "주거 동료" → 이웃(같은 현관이나 동네의).'
 - id: ex-10-01-mc2
@@ -103,7 +103,7 @@ exercises:
 
 **kuadrilla**는 바스크 지방의 매우 독특한 사회 제도로, 보통 청소년기에 형성되어 수십 년간 유지되는 폐쇄적인 친구 그룹입니다.
 
-- **Nire kuadrillarekin afaltzera noa.** — 내 *kuadrila*와 저녁 먹으러 가.
-- **Bera nire kuadrillakidea da.** — 그는 내 *kuadrila* 멤버야.
+- **Nire kuadrillarekin afaltzera noa.** — 내 *kuadrilla*와 저녁 먹으러 가.
+- **Bera nire kuadrillakidea da.** — 그는 내 *kuadrilla* 멤버야.
 
-> **문화 노트:** "친구"와 "kuadrilla"의 차이점은 *kuadrila*는 **정기적으로**(매주) 만나고, 고유한 의식(일요일 식사, 마을 축제, 특정 술집 순회 등)이 있으며, 종종 대물림된다는 것입니다. 즉, 자녀들이 서로 알게 되어 부모 세대의 *kuadrila*를 따라 자신들만의 *kuadrila*를 형성합니다.
+> **문화 노트:** "친구"와 "kuadrilla"의 차이점은 *kuadrilla*는 **정기적으로**(매주) 만나고, 고유한 의식(일요일 식사, 마을 축제, 특정 바 순회 등)이 있으며, 종종 대물림된다는 것입니다. 즉, 자녀들이 서로 알게 되어 부모 세대의 *kuadrilla*를 따라 자신들만의 *kuadrilla*를 형성합니다.

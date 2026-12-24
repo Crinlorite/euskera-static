@@ -64,7 +64,7 @@ exercises:
   - eu: datorren urtean
     es: 내년에
   - eu: asteburuan
-    es: 주말
+    es: 주말에
   - eu: aste honetan
     es: 이번 주에
   - eu: orain
@@ -96,7 +96,7 @@ exercises:
 
 ## 기본 축
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *atzo* | 어제 |
 | *gaur* | 오늘 |
@@ -110,7 +110,7 @@ exercises:
 
 "다음 주", "다음 달"에 대해 이야기하려면 **datorren** + 명사를 사용합니다:
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *datorren astean* | 다음 주에 |
 | *datorren astelehenean* | 다음 주 월요일에 |
@@ -129,7 +129,7 @@ exercises:
 
 ## 다른 주요 시간 표현
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *orain* | 지금 |
 | *gero* | 나중에, 후에 |

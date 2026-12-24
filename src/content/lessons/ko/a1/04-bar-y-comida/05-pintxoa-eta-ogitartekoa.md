@@ -16,9 +16,9 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko"는...을 의미합니다.'
   options:
-  - pintxo
+  - 핀초
   - 바게트 샌드위치
-  - 모둠 접시
+  - 정식
   - 디저트
   answer: 1
   explanation: '*ogitartekoa*는 *ogi*(빵) + *arte*(사이)에서 유래했습니다: "두 빵 사이에 있는 것" — 즉, 샌드위치입니다.'
@@ -66,12 +66,12 @@ exercises:
   pairs:
     - { eu: "pintxoa", es: "핀초" }
     - { eu: "ogitartekoa", es: "바게트 샌드위치" }
-    - { eu: "plater konbinatua", es: "모둠 접시" }
+    - { eu: "plater konbinatua", es: "정식" }
     - { eu: "errazioa", es: "라시온 (나눠 먹는 요리)" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "txorizoa", es: "초리소" }
+    - { eu: "txistorra", es: "치스토라" }
     - { eu: "gazta", es: "치즈" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "토르티야" }
 ---
 
 바스크 바(bar)의 위대한 문화는 세 가지 주요 형태를 중심으로 이루어집니다: **pintxo**(작은 바 음식), **ogitarteko**(샌드위치), 그리고 **plater konbinatua**(정식). 다양한 변형을 주문하는 법을 알면 어디서든 식사할 수 있습니다.

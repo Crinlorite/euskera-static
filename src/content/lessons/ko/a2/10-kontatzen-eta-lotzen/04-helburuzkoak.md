@@ -19,10 +19,10 @@ exercises:
   - 바스크어를 배우기 위한 앱입니다
   - 바스크어를 배우고 있는 앱입니다
   answer: 2
-  explanation: '*-tzeko* = ~하기 위해 + 동사 원형: ikas**teko** = 배우기 위해. (네, Kaixo처럼요 😄.)'
+  explanation: '*-tzeko* = 동사 원형 + ~기 위해: ikas**teko** = 배우기 위해. (네, Kaixo처럼요 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: 이동 동사(joan, etorri)와 함께 쓰이는 "~하러 + 동사 원형"은...
+  prompt: 이동 동사(joan, etorri)와 함께 쓰이는 "동사 원형 + ~하러"는...
   options:
   - -tzeko
   - -tzera
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: 배우러 (이동)
   - eu: bazkaltzera
-    es: 먹으러 (이동)
+    es: 점심 먹으러 (이동)
   - eu: erostera noa
     es: 사러 가요
   - eu: bisitatzera etorri dira
@@ -131,7 +131,7 @@ exercises:
 | 아니요 — '~하기 위해'일 때 | **-tzeko** | *Hau ikasteko da* |
 | 네 — '~하러' 가거나 올 때 | **-tzera** | *Ikastera noa* |
 
-> 고전적인 함정: "사러 가다"는 바스크어에서 미래 시제가 아니라 이동을 나타냅니다: *erostera noa*. 진짜 미래 시제는 이미 배웠습니다: *erosiko dut*.
+> 자주 하는 실수: *erostera noa*는 "살 것이다"라는 단순 미래가 아니라 실제로 "사러 가다"(이동)를 나타냅니다. 단순 미래 시제는 이미 배웠습니다: *erosiko dut*.
 
 ## 모두 함께 (그리고 어제의 시간 표현과 함께)
 

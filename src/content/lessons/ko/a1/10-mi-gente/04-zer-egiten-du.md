@@ -21,7 +21,7 @@ exercises:
     - "Ospitalea lan egiten du"
     - "Ospitalean lan egin du"
   answer: 0
-  explanation: "\"Ospitalean\" = 병원에서 (ospitale + 처소격 -an), \"lan egiten du\" = 일한다 (3인칭)."
+  explanation: "\"Ospitalean\" = 병원에서 (ospitale + 처격 -an), \"lan egiten du\" = 일한다 (3인칭)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: 팜플로나에 삽니다 = Iruñean ___ da.
@@ -104,7 +104,7 @@ exercises:
 | 직업 | *Bera **medikua da**.* — 의사입니다. |
 | 일 | *Bera**k ospitalean lan egiten du**.* — 병원에서 일합니다. |
 
-## 일하는 장소를 나타내는 처소격 `-(e)an`
+## 일하는 장소를 나타내는 처격 `-(e)an`
 
 접미사 **`-(e)an`**("~에서/~에")은 동네와 거주 단원에서 이미 배웠습니다. 여기서는 누군가가 어디에서 일하는지 말할 때 사용합니다.
 

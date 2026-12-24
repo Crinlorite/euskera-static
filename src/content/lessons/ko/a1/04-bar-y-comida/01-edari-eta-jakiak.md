@@ -52,7 +52,7 @@ exercises:
     - { eu: "kafesnea", es: "카페라테" }
     - { eu: "kafe ebakia", es: "코르타도 커피" }
     - { eu: "kafe deskafeinatua", es: "디카페인 커피" }
-    - { eu: "infusioa", es: "인퓨전 (허브차 등)" }
+    - { eu: "infusioa", es: "허브차 (침출차 등)" }
     - { eu: "tea", es: "차 (홍차, 녹차 등)" }
     - { eu: "ura", es: "물" }
     - { eu: "esnea", es: "우유" }
@@ -92,7 +92,7 @@ Euskal Herria 사회생활의 상당 부분은 **taberna**(바)에서 이루어�
 | *kafesnea* | 카페라테 (*kafe* + *esne*에서 유래) |
 | *kafe ebakia* | 코르타도 커피 (*ebaki* = "자른") |
 | *kafe deskafeinatua* | 디카페인 커피 |
-| *infusioa* | 인퓨전 (허브차 등) |
+| *infusioa* | 허브차 (침출차 등) |
 | *tea* | 차 (홍차, 녹차 등) |
 
 > *Kafesne*는 글자 그대로 "커피-우유"를 의미합니다. 바스크어는 이렇게 하이픈 없이 주요 단어를 뒤에 붙여 많은 합성어를 만듭니다.
@@ -113,7 +113,7 @@ Euskal Herria 사회생활의 상당 부분은 **taberna**(바)에서 이루어�
 | *txakolina* | 차콜리 (바스크 화이트 와인) |
 | *patxarana* | 파차란 |
 
-> 흥미로운 세 단어: **sagardo**(사과주) = *sagar*(사과) + *ardo*(와인); **garagardo**(맥주) = *garagar*(보리) + *ardo*; **txakolina**는 바스크 지방의 대표적인 가볍고 어린 화이트 와인입니다.
+> 흥미로운 세 단어: **sagardo**(사과주) = *sagar*(사과) + *ardo*(와인); **garagardo**(맥주) = *garagar*(보리) + *ardo*; **txakolina**는 바스크 지방의 대표적인 가볍고 신선한 화이트 와인입니다.
 
 ## 바의 기본 음식
 

@@ -15,7 +15,7 @@ covers:
 exercises:
 - id: ex-bd-mc1
   type: multiple-choice
-  prompt: '"동네에 술집이 있나요?"는 어떻게 물어보나요?'
+  prompt: '"동네에 바가 있나요?"는 어떻게 물어보나요?'
   options:
   - Auzoan dago tabernarik?
   - Auzoan badago tabernarik?
@@ -69,7 +69,7 @@ exercises:
   - eu: Bai, badaude
     es: 네, (여러 개) 있어요
   - eu: Ez dago tabernarik
-    es: 술집이 없어요
+    es: 바가 없어요
   - eu: Ez dago jatekorik
     es: 먹을 것이 없어요
   - eu: Ez dago dirurik
@@ -80,15 +80,15 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Ba al dago tabernarik?
-    es: 술집이 있나요?
+    es: 바가 있나요?
   - eu: Bai, badago
     es: 네, 있어요
   - eu: Ez, ez dago
     es: 아니요, 없어요
   - eu: tabernarik
-    es: 술집 (부분격 형태)
+    es: 바 (부분격 형태)
   - eu: Non dago taberna?
-    es: 그 술집은 어디에 있나요?
+    es: 그 바는 어디에 있나요?
 ---
 
 **존재**("동네에 약국이 있나요?")와 **위치**("약국은 마요르 거리에 있습니다")는 서로 다른 두 개념입니다. 바스크어는 둘 다 같은 동사 *egon*을 쓰지만, 문장의 형태로 이 두 가지를 매우 명확하게 구분합니다. 빨리 익혀두는 것이 좋습니다.
@@ -97,8 +97,8 @@ exercises:
 
 | 개념 | 바스크어 패턴 | 예시 |
 |---|---|---|
-| **존재**("...이/가 있다") | **bada(go)** + 명사 (물을 때는 부분격, 긍정할 때는 *bat*이나 수) | *Auzoan **badago** tabernarik?* — 동네에 술집이 있나요? |
-| **위치**(...에 있다) | 특정 명사 + 장소 + **dago** | *Taberna kalean **dago***. — 그 술집은 거리에 있습니다. |
+| **존재**("...이/가 있다") | **bada(go)** + 명사 (물을 때는 부분격, 긍정할 때는 *bat*이나 수) | *Auzoan **badago** tabernarik?* — 동네에 바가 있나요? |
+| **위치**(...에 있다) | 특정 명사 + 장소 + **dago** | *Taberna kalean **dago***. — 그 바는 거리에 있습니다. |
 
 무언가가 **존재**하는지 물어볼 때(어디에 있는지 묻는 것이 아니라, 있는지 없는지를 물을 때), **bada(go)** 패턴을 사용하세요.
 
@@ -132,7 +132,7 @@ exercises:
 
 | 바스크어 | 한국어 |
 |---|---|
-| *Ez dago **tabernarik**.* | 술집이 없어요. |
+| *Ez dago **tabernarik**.* | 바가 없어요. |
 | *Ez dago **supermerkaturik**.* | 슈퍼마켓이 없어요. |
 | *Ez dago **kafetegirik**.* | 카페가 없어요. |
 | *Ez dago **komun publikorik**.* | 공중 화장실이 없어요. |

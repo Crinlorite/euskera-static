@@ -53,10 +53,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zertara zoaz tabernara?"는 무슨 뜻인가요?'
   options:
-  - 누가 술집에 가나요?
-  - 어느 술집에서 오나요?
-  - 술집에 뭐 하러 가나요?
-  - 술집이 어디에 있나요?
+  - 누가 바에 가나요?
+  - 어느 바에서 오나요?
+  - 바에 뭐 하러 가나요?
+  - 바가 어디에 있나요?
   answer: 2
   explanation: '"Zertara" = 무엇을 하러; 보통 동사 + -tzera로 대답합니다: "kafe bat hartzera" (커피 마시러).'
 - id: ex-nz-fc
@@ -75,9 +75,9 @@ exercises:
   - eu: euskaltegira
     es: euskaltegi에
   - eu: tabernara
-    es: 술집에
+    es: 바에
   - eu: lanera
-    es: 일하러
+    es: 직장에
   - eu: hondartzara
     es: 해변에
   - eu: mendira
@@ -128,7 +128,7 @@ exercises:
 
 | 장소의 어미 | 패턴 | 예시 |
 |---|---|---|
-| -a (고유어, *eskola*) | + ra | eskola → **eskolara** |
+| -a (단어 고유의 어미, *eskola*) | + ra | eskola → **eskolara** |
 | 마지막 -a가 아닌 모음 (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
 | 자음 (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
 
@@ -139,14 +139,14 @@ exercises:
 | etxe (집) | **etxera** | *Etxera noa.* — 집에 갑니다. |
 | eskola | **eskolara** | *Eskolara doaz.* — 학교에 갑니다. |
 | euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — euskaltegi에 갑니다. |
-| taberna | **tabernara** | *Tabernara zoaz?* — 술집에 가세요? |
+| taberna | **tabernara** | *Tabernara zoaz?* — 바에 가세요? |
 | lan (일) | **lanera** | *Lanera nator.* — 일하러 옵니다. (자음 뒤에는 마찬가지로 -era) |
 | Bilbo | **Bilbora** | *Bilbora doa.* — 빌바오에 갑니다. |
 | Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — 주말에 도노스티아에 갑니다. |
 | Madril | **Madrilera** | *Madrilera doaz.* — 마드리드에 갑니다. |
 | mendi (산) | **mendira** | *Mendira goaz larunbatean.* — 토요일에 산에 갑니다. |
 
-> **미니 팁:** *non* → *nora*는 *kale-an* → *kale-ra*와 같은 패턴을 따릅니다. *Bilbon*(빌바오에서)을 만들 줄 안다면, *Bilbora*(빌바오로)도 만들 수 있습니다: *-n*을 *-ra*로 바꾸면 됩니다. *Madrilen*을 만들 줄 안다면, *Madrilera*도 만들 수 있습니다. *Iruñea*를 주의하세요. 끝의 *-a*는 관사이고 *-ra* 앞에서 떨어집니다. *Iruñean*이지만 *Iruñera*입니다.
+> **미니 팁:** *non* → *nora*는 *kale-an* → *kale-ra*와 같은 패턴을 따릅니다. *Bilbon*(빌바오에)을 만들 줄 안다면, *Bilbora*(빌바오로)도 만들 수 있습니다: *-n*을 *-ra*로 바꾸면 됩니다. *Madrilen*을 만들 줄 안다면, *Madrilera*도 만들 수 있습니다. *Iruñea*를 주의하세요. 끝의 *-a*는 관사이고 *-ra* 앞에서 떨어집니다. *Iruñean*이지만 *Iruñera*입니다.
 
 ## Zertara? — "무엇을 하러?"
 
@@ -173,7 +173,7 @@ exercises:
 >
 > — *Eta gero?* — 그러고 나서는?
 >
-> — *Tabernara goaz lagunekin pote bat hartzera.* — 친구들이랑 뭐 마시러 술집에 가.
+> — *Tabernara goaz lagunekin pote bat hartzera.* — 친구들이랑 뭐 마시러 바에 가.
 
 ## 방향 부사
 
@@ -188,4 +188,4 @@ exercises:
 - **Hona zatoz?** — 이쪽으로 오니?
 - **Hara doaz.** — 저쪽으로 갑니다.
 
-> **중요한 점:** 처음에는 많은 사람들이 헷갈려 합니다: *etxean*(집에서) ≠ *etxera*(집으로) ≠ *etxetik*(집에서부터, 04과). 세 단어 모두 "집"에 대해 이야기하기 때문에 비슷해 보이지만, 정보는 완전히 다릅니다. 기억해 두세요: **NON = -an (있다)**, **NORA = -ra (가다)**, **NONDIK = -tik (오다, 4과)**.
+> **중요한 점:** 처음에는 많은 사람들이 헷갈려 합니다: *etxean*(집에) ≠ *etxera*(집으로) ≠ *etxetik*(집에서, 04과). 세 단어 모두 "집"에 대해 이야기하기 때문에 비슷해 보이지만, 정보는 완전히 다릅니다. 기억해 두세요: **NON = -an (있다)**, **NORA = -ra (가다)**, **NONDIK = -tik (오다, 4과)**.

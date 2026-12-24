@@ -73,7 +73,7 @@ exercises:
   - eu: lanera
     es: 직장으로
   - eu: euskaltegira
-    es: 에우스칼테기(바스크어 학교)로
+    es: 에우스칼테기(바스크어 학원)로
   - eu: etxera
     es: 집으로
   - eu: ohera
@@ -136,7 +136,7 @@ exercises:
 ## 연결에 유용한 표현
 
 - *Lehenengo* — 먼저, 첫 번째로
-- *Gero / Ondoren* — 그 다음에, 후에
+- *Gero / Ondoren* — 그다음에, 후에
 - *Eta gero* — 그리고 나서
 - *Azkenik* — 마지막으로
 - *Egunero* — 매일

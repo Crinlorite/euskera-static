@@ -94,7 +94,7 @@ exercises:
 
 ## 인생의 주요 사건들
 
-| 한국어 | Euskera |
+| 한국어 | 바스크어 |
 |---|---|
 | 태어나다 | *jaio* (jaio nintzen/zen) |
 | 성장하다 | *hazi* |

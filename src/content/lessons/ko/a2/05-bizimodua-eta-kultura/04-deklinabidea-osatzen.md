@@ -128,7 +128,7 @@ exercises:
 | 산을 향해 | *mendi**rantz*** |
 | 집을 향해 | *etxe**rantz*** |
 | 남쪽을 향해 | *hego**rantz*** |
-| 너를 향해 | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| 너를 향해 | *zu**ganantz*** (사람 명사의 경우 *-rantz*가 *zugana*처럼 *-gan-* 뒤에 붙습니다) |
 
 > *Etxe**rantz** abiatu nintzen.* — 나는 집을 향해 출발했다.
 >
@@ -150,7 +150,7 @@ exercises:
 | 사랑 | *maitasunarengatik* | 사랑 때문에 |
 | 비 | *euriagatik* | 비 때문에 |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — 나를 위해 와줘서 고마워!
+> *Eskerrik asko **etorri zarelako, niregatik**!* — 나 때문에 와줘서 고마워!
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — 교통 체증 때문에 늦게 도착했습니다.
 >
@@ -170,7 +170,7 @@ A1에서 *NON*(-an: ~에)을 이미 배웠습니다. **NONGO**와 **NOIZKO**는 
 | 내일**의** 시험 | *Bihar**ko** azterketa* |
 | 7월**의** 축제 | *Uztaileko jaia* |
 
-> 이것은 **NONGO/NOIZKO** 격입니다(모음 뒤 -ko: *Bilboko, etxeko*. 자음 뒤 -eko: *uztaileko*. 부사에서는 -ko 또는 -go: *gaurko, oraingo*). 속격 의미의 "어디의" / "언제의"에 해당합니다.
+> 이것은 **NONGO/NOIZKO** 격입니다(모음 뒤 -ko: *Bilboko, etxeko*. 자음 뒤 -eko: *uztaileko*. 부사에서는 -ko 또는 -go: *gaurko, oraingo*). 관형적 의미의 "어디의" / "언제의"에 해당합니다.
 
 | 형태 | 용도 |
 |---|---|

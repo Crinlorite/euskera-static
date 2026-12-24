@@ -75,7 +75,7 @@ exercises:
   - eu: ondo
     es: 좋은, 잘
   - eu: gaizki
-    es: 나쁜, 잘못
+    es: 나쁜, 안 좋게
   - eu: Nola zaude?
     es: 어떻게 지내세요?
   - eu: Zer moduz zaude?

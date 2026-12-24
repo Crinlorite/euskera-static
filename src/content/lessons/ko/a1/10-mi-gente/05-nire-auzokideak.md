@@ -23,7 +23,7 @@ exercises:
     - "Hark ... egiten du → hau ... naiz → bera ... zara"
     - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: "먼저 소개하고(*Hau X da*), 그 다음 정보를 추가하고(*Bera Y da*), 마지막으로 무엇을 하는지 말합니다(*Berak Z egiten du*)."
+  explanation: "먼저 소개하고(*Hau X da*), 그다음 정보를 추가하고(*Bera Y da*), 마지막으로 무엇을 하는지 말합니다(*Berak Z egiten du*)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da"는... 라는 뜻입니다.'
@@ -45,7 +45,7 @@ exercises:
   - eu: jatorra
     es: 상냥한 (다정한)
   - eu: atsegina
-    es: 쾌적한
+    es: 친절한
   - eu: alaia
     es: 쾌활한
   - eu: lasaia
@@ -93,7 +93,7 @@ exercises:
     es: 항상 기분이 좋다
 ---
 
-이번 과에서는 10과의 모든 내용을 통합합니다. 여기서는 간단하지만 연결된 문장으로 **자신의 이웃 세 명을 묘사하는** 구체적이고 유용한 연습을 합니다. 이것은 A1 레벨의 최종 시험과 같으며, 수업 첫 자기소개 시간에 다루는 내용과 정확히 일치합니다.
+이번 과에서는 10단원의 모든 내용을 통합합니다. 여기서는 간단하지만 연결된 문장으로 **자신의 이웃 세 명을 묘사하는** 구체적이고 유용한 연습을 합니다. 이것은 A1 레벨의 최종 시험과 같으며, 수업 첫 자기소개 시간에 다루는 내용과 정확히 일치합니다.
 
 ## 기본 구조 (권장 순서)
 

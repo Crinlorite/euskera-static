@@ -64,5 +64,5 @@ exercises:
 
 - *Nire aita Mattin da.* — 나의 아버지는 Mattin입니다.
 - *Zure ama nongoa da?* — 너의 어머니는 어디 출신인가요?
-- *Bere arreba Donostiakoa da.* — 그의/그녀의 여자 형제는 도노스티아 출신입니다.
+- *Bere arreba Donostiakoa da.* — 그의 여자 형제는 도노스티아 출신입니다.
 - *Gure aitona-amonak Bilbon bizi dira.* — 우리의 조부모님은 빌바오에 사십니다.

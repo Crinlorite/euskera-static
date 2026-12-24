@@ -83,7 +83,7 @@ exercises:
 
 > **수량 + 제품 (관사 없음)**
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *kilo bat sagar* | 사과 1킬로 |
 | *bi kilo tomate* | 토마토 2킬로 |
@@ -107,7 +107,7 @@ exercises:
 
 ## 대략적인 수량
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *gehiago* | 더 |
 | *gutxiago* | 덜 |

@@ -52,7 +52,7 @@ exercises:
     - { eu: "neurria", es: "사이즈 / 치수" }
     - { eu: "probatu", es: "입어보다" }
     - { eu: "probagela", es: "탈의실" }
-    - { eu: "etxebizitza", es: "주거" }
+    - { eu: "etxebizitza", es: "주택" }
     - { eu: "pisua", es: "아파트" }
     - { eu: "alokairuan", es: "임대 중" }
     - { eu: "salgai", es: "매매 중" }
@@ -137,7 +137,7 @@ A1 레벨에서는 **의류**와 **집**에 대한 기본 어휘를 배웠습니
 
 | 한국어 | 바스크어 |
 |---|---|
-| 주거 | *etxebizitza* |
+| 주택 | *etxebizitza* |
 | 아파트 | *pisua* |
 | 단독 주택 | *familia bakarreko etxea* |
 | (바스크 전통) 농가 | *baserria* |

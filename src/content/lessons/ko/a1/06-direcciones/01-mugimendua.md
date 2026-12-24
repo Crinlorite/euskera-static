@@ -153,7 +153,7 @@ exercises:
 
 | 바스크어 | 한국어 | 예시 |
 |---|---|---|
-| *sartu* | 들어가다 | *Tabernan sartu naiz.* — 술집에 들어갔어. |
+| *sartu* | 들어가다 | *Tabernan sartu naiz.* — 바에 들어갔어. |
 | *irten* | 나가다 | *Etxetik irten naiz.* — 집에서 나왔어. |
 | *igo* | 올라가다 | *Eskailerak igo ditut.* — 계단을 올라갔어. |
 | *jaitsi* | 내려가다 | *Aldapa jaitsi dut.* — 언덕을 내려갔어. |

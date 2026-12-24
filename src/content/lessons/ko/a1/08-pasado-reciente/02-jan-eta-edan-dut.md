@@ -60,7 +60,7 @@ exercises:
   - eu: egin dut
     es: 했다
   - eu: hartu dut
-    es: 가져갔다 / 탔다
+    es: 잡았다 / 마셨다·먹었다
   - eu: ikasi dut
     es: 배웠다 / 공부했다
 - id: ex-02-jed-fc
@@ -83,7 +83,7 @@ exercises:
   - eu: eraman dut
     es: 가져갔다
   - eu: hartu dut
-    es: 가졌다 / 잡았다
+    es: 마셨다·먹었다 / 잡았다
   - eu: eskatu dut
     es: 요청했다 / 주문했다
   - eu: ikasi dut
@@ -115,7 +115,7 @@ exercises:
 | *entzun* | **entzun dut** | 들었다 |
 | *erosi* | **erosi dut** | 샀다 |
 | *egin* | **egin dut** | 했다 |
-| *hartu* | **hartu dut** | 잡았다 / 가졌다 |
+| *hartu* | **hartu dut** | 잡았다 / 마셨다·먹었다 |
 | *ekarri* | **ekarri dut** | 가져왔다 |
 | *eraman* | **eraman dut** | 가져갔다 |
 | *ikasi* | **ikasi dut** | 배웠다 / 공부했다 |

@@ -25,12 +25,12 @@ exercises:
   type: multiple-choice
   prompt: '"Eseri, mesedez"는... 라는 뜻입니다.'
   options:
-  - 자리에 앉으세요
+  - 자리에 앉아 주세요
   - 자리에 앉았습니다, 부탁합니다
   - 자리에 앉을까요?
   - 앉지 마세요
   answer: 0
-  explanation: '가장 많이 쓰이는 긍정 명령법은 단순히 분사 형태로 만듭니다: *hartu*(잡아), *eseri*(앉아). "부탁합니다"는 *mesedez*입니다.'
+  explanation: '가장 많이 쓰이는 긍정 명령법은 단순히 분사 형태로 만듭니다: *hartu*(잡아), *eseri*(앉아). *mesedez*는 "~해 주세요 / 부탁합니다"라는 정중한 표현입니다.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "물 좀 주세요 = ___ ura, mesedez."

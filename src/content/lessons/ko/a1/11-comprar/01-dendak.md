@@ -38,7 +38,7 @@ exercises:
   explanation: '"Okindegia"는 *ogi*(빵)에서 왔으며, 접미사 *-degi*는 ''...이 있는 곳''을 의미합니다.'
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: legatza(대구)를 사고 싶습니다. 어느 가게로 가야 할까요?
+  prompt: legatza(메를루사/헤이크)를 사고 싶습니다. 어느 가게로 가야 할까요?
   options:
   - Harategira
   - Okindegira

@@ -39,7 +39,7 @@ exercises:
   - eu: Zer moduz?
     es: 잘 지내요?
   - eu: Ondo, eskerrik asko
-    es: 좋아요, 고맙습니다
+    es: 잘 지내요, 고맙습니다
   - eu: Ni ere ondo
     es: 저도 잘 지내요
 ---
@@ -48,7 +48,7 @@ exercises:
 
 ## 패턴
 
-| Euskera | 한국어 |
+| 바스크어 | 한국어 |
 |---|---|
 | *Ni Egoitz naiz.* | 저는 Egoitz이에요. |
 | *Ni Maialen naiz.* | 저는 Maialen이에요. |
@@ -67,7 +67,7 @@ exercises:
 자기소개를 하고 나면, 상대방이 어떻게 지내는지 묻는 것이 자연스러워요.
 
 - *Zer moduz?* → 잘 지내요?
-- *Ondo, eskerrik asko.* → 좋아요, 고맙습니다.
+- *Ondo, eskerrik asko.* → 잘 지내요, 고맙습니다.
 - *Ni ere ondo.* → 저도 잘 지내요.
 
 이 세 문장이면 정중한 인사를 완벽하게 주고받을 수 있어요.

@@ -40,7 +40,7 @@ exercises:
   - astero
   - datorren astean
   answer: 3
-  explanation: '*Datorren*(오는)은 미래를 나타냅니다: *datorren astean/hilean/urtean*. *Joan den astean*은 정반대로 ''지난 주''를 의미합니다.'
+  explanation: '*Datorren*(오는)은 미래를 나타냅니다: *datorren astean/hilean/urtean*. *Joan den astean*은 정반대로 ''지난주''를 의미합니다.'
 - id: ex-a2-et2-fb1
   type: fill-in-blank
   prompt: 이번 주말에 뭐 할 거예요? = Zer ___ duzu asteburu honetan?
@@ -96,7 +96,7 @@ exercises:
   - eu: etzi
     es: 모레
   - eu: joan den astean
-    es: 지난 주
+    es: 지난주
   - eu: datorren astean
     es: 다음 주
 ---
@@ -117,7 +117,7 @@ exercises:
 | 곧 | *laster* |
 | 휴가 중에 | *oporretan* |
 
-> **유용한 대칭:** *atzo ↔ bihar* (어제 ↔ 내일) 및 *herenegun ↔ etzi* (그저께 ↔ 모레). *Joan den astean* (지난 주, 가버린 주) ↔ *datorren astean* (오는 주). 바스크어는 글자 그대로 표현합니다: **joan** = 가다, **etorri (dator)** = 오다.
+> **유용한 대칭:** *atzo ↔ bihar* (어제 ↔ 내일) 및 *herenegun ↔ etzi* (그저께 ↔ 모레). *Joan den astean* (지난주, 가버린 주) ↔ *datorren astean* (오는 주). 바스크어는 글자 그대로 표현합니다: **joan** = 가다, **etorri (dator)** = 오다.
 
 ## 핵심 질문
 
@@ -144,7 +144,7 @@ exercises:
 
 > *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — 내년에 바스크어 시험을 볼 생각이에요.
 >
-> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — 올해는 휴가를 가지 않을 거예요. 돈을 모아서 내년 여름에 그리스를 가볼 거예요.
+> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — 올해는 휴가를 가지 않을 거예요. 돈을 모아서 내년 여름에 그리스에 가볼 거예요.
 >
 > *Laster **jakingo dugu** emaitza.* — 곧 결과를 알게 될 거예요.
 

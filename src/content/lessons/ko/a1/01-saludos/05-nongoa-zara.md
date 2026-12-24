@@ -35,7 +35,7 @@ exercises:
   prompt: 도노스티아에 살아요 = Donostia___ bizi naiz.
   answers:
   - n
-  explanation: 거주지를 나타낼 때는 장소격 접미사 `-(e)n`("~에")을 사용합니다. Donostia + -n = Donostian (마지막 "a"는 유지됩니다).
+  explanation: 거주지를 나타낼 때는 처격 접미사 `-(e)n`("~에")을 사용합니다. Donostia + -n = Donostian (마지막 "a"는 유지됩니다).
 - id: ex-05-nz-mc2
   type: multiple-choice
   prompt: '"어디에 사세요?"는 어떻게 말하나요?'
@@ -86,7 +86,7 @@ exercises:
 
 ## 거주지: Non bizi zara? → ...n bizi naiz
 
-지금 어디에 사는지 물을 때는 **Non bizi zara?** ("어디에 사니?")를 사용하고, 장소에 장소격 접미사 **`-(e)n`**을 붙여 답합니다:
+지금 어디에 사는지 물을 때는 **Non bizi zara?** ("어디에 사니?")를 사용하고, 장소에 처격 접미사 **`-(e)n`**을 붙여 답합니다:
 
 | 장소 | 거주지 |
 |---|---|

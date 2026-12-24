@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nd-mc1
   type: multiple-choice
-  prompt: '"술집은 거리에 있다"는 어떻게 말하나요?'
+  prompt: '"바는 거리에 있다"는 어떻게 말하나요?'
   options:
   - Taberna kalea dago
   - Taberna kalean dago

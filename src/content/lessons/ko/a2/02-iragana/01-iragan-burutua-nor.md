@@ -95,7 +95,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 
 이번 첫 번째 강의에서는 NOR 동사, 즉 **izan**과 **egon**의 과거형에 초점을 맞춥니다. 주의: *nintzen, zinen, zen…*은 NOR 동사의 완료 과거를 만드는 조동사이기도 합니다. **분사 + nintzen** (*joan nintzen* = 갔다, *etorri zen* = 왔다, *egon ginen* = 있었다).
 
-## *izan* (ser)의 과거형
+## *izan* (~이다)의 과거형
 
 | 대명사 | 과거형 | 한국어 |
 |---|---|---|
@@ -108,7 +108,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 
 > 팁: 모든 형태(nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**)의 끝에 **n**이 나타납니다. 이것은 바스크어에서 과거를 나타내는 전형적인 표시입니다.
 
-## *egon* (estar)의 과거형 — 통합형
+## *egon* (~에 있다)의 과거형 — 통합형
 
 *Egon*은 현재형 *nago/zaude/dago...*와 유사하게 과거형에도 통합형이 있습니다:
 
