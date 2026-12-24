@@ -460,4 +460,7 @@
   .v-n { color: var(--c-text-muted); font-size: 0.85rem; margin-left: var(--s-2); }
   .v-read, .v-pending { color: var(--c-text-muted); }
   .v-regen { margin-top: var(--s-2); }
+  @media (max-width: 420px) {
+    .sim-tbl { overflow-wrap: anywhere; hyphens: auto; }
+  }
 </style>

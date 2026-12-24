@@ -112,7 +112,7 @@
 <style>
   .ex { padding: var(--s-5); border: 1px solid var(--c-border); border-radius: var(--r-lg); margin-block: var(--s-4); }
   .meta { color: var(--c-text-muted); margin: 0 0 var(--s-3); }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
   button {
     inline-size: 100%;
@@ -123,6 +123,11 @@
     text-align: center;
     transition: background 150ms, border-color 150ms;
     min-block-size: 44px;
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 420px) {
+    .ex { padding: var(--s-4) var(--s-3); }
+    button { padding: var(--s-2); }
   }
   button:hover:not([disabled]) { border-color: var(--c-text-dim); }
   button.selected { background: var(--c-red-soft); border-color: var(--c-red); }

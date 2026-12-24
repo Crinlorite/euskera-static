@@ -75,6 +75,7 @@
   .prompt { font-weight: 600; margin: 0 0 var(--s-3); }
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
   .opt {
+    overflow-wrap: anywhere;
     inline-size: 100%;
     text-align: start;
     padding: var(--s-3);

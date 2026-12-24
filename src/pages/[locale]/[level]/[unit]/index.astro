@@ -154,6 +154,8 @@ const conRepaso = !LOCKED_PATHS.includes(levelCode);
     line-height: 1.0;
     letter-spacing: var(--tr-tight);
     margin: 0 0 var(--s-2);
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
 
   .unit-desc {
@@ -251,7 +253,7 @@ const conRepaso = !LOCKED_PATHS.includes(levelCode);
 
   @media (max-width: 720px) {
     .unit { padding-block: var(--s-6); }
-    .unit-headline { grid-template-columns: 1fr; gap: var(--s-2); }
+    .unit-headline { grid-template-columns: minmax(0, 1fr); gap: var(--s-2); }
     .unit-header { margin-block-end: var(--s-7); padding-block-end: var(--s-5); }
     .unit-nav { grid-template-columns: 1fr; gap: var(--s-2); }
     .unit-nav-card.next { text-align: start; justify-content: flex-start; }

@@ -41,7 +41,7 @@ const { locale, prevHref, prevTitle, prevEyebrow, nextHref, nextTitle, nextEyebr
 <style>
   .lesson-nav {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--s-3);
     margin-block: var(--s-7);
   }
@@ -70,6 +70,11 @@ const { locale, prevHref, prevTitle, prevEyebrow, nextHref, nextTitle, nextEyebr
     font-size: 0.7rem;
   }
   .next { text-align: end; justify-content: end; }
+  .lesson-nav a > * { min-inline-size: 0; overflow-wrap: break-word; }
+  .lesson-nav a > svg { flex: none; }
+  @media (max-width: 420px) {
+    .lesson-nav { grid-template-columns: minmax(0, 1fr); }
+  }
   small { display: block; color: var(--c-text-muted); font-size: 0.8rem; }
   strong { display: block; }
 </style>

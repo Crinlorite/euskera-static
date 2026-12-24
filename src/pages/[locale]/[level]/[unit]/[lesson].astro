@@ -164,17 +164,19 @@ const hayNivel = await existeRuta(`${levelCode}/`, locale);
 <style>
   .lesson-grid {
     display: grid;
-    grid-template-columns: 280px 1fr;
+    grid-template-columns: 280px minmax(0, 1fr);
     gap: var(--s-6);
     padding-block: var(--s-6);
   }
   @media (max-width: 900px) {
-    .lesson-grid { grid-template-columns: 1fr; }
+    .lesson-grid { grid-template-columns: minmax(0, 1fr); }
   }
   .lesson { max-width: 720px; }
+  .lesson h1 { overflow-wrap: break-word; hyphens: auto; }
   .crumb { color: var(--c-text-muted); margin: 0 0 var(--s-2); }
   .crumb a { color: inherit; }
   .meta { color: var(--c-text-muted); }
+  .prose { overflow-wrap: break-word; }
   .prose :global(h2) { margin-block: var(--s-6) var(--s-3); }
   .prose :global(p) { margin-block: var(--s-3); }
   .prose :global(ul), .prose :global(ol) { padding-inline-start: var(--s-5); }
@@ -183,4 +185,9 @@ const hayNivel = await existeRuta(`${levelCode}/`, locale);
   .prose :global(table) { border-collapse: collapse; margin-block: var(--s-4); }
   .prose :global(th), .prose :global(td) { border: 1px solid var(--c-border); padding: var(--s-2) var(--s-3); }
   .prose :global(th) { background: var(--c-bg-alt); }
+  /* En el móvil, la tabla que no cabe se desplaza sola: no ensancha la página. */
+  @media (max-width: 720px) {
+    .prose :global(table) { display: block; inline-size: fit-content; max-inline-size: 100%; overflow-x: auto; }
+    .prose :global(th), .prose :global(td) { padding: var(--s-1) var(--s-2); }
+  }
 </style>

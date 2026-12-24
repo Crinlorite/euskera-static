@@ -116,7 +116,7 @@
     line-height: 1;
   }
   .tts-btn:hover { background: var(--c-bg-alt); }
-  .actions { display: flex; gap: var(--s-3); margin-block-start: var(--s-4); justify-content: center; }
+  .actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-block-start: var(--s-4); justify-content: center; }
   .round { color: var(--c-green-strong); text-align: center; font-size: 0.9rem; margin-block: var(--s-3) 0; }
   .solved { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); flex-wrap: wrap; }
   .solved .ok { color: var(--c-green-strong); font-weight: 600; }
