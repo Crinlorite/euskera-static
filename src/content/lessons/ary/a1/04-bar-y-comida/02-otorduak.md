@@ -29,7 +29,7 @@ exercises:
   - bazkaria
   - afaria
   answer: 1
-  explanation: '*hamaiketakoa* (حرفياً: "ديال الحداش") هي داك الماكلة الخفيفة ديال نص الصباح، عادة باسكية بزاف.'
+  explanation: '*hamaiketakoa* (حرفياً: "ديال الحداش") هي ديك الماكلة الخفيفة ديال نص الصباح، عادة باسكية بزاف.'
 - id: ex-otr-fb1
   type: fill-in-blank
   prompt: "كلا (فعل) = ___."

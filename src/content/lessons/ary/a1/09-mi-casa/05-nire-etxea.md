@@ -49,7 +49,7 @@ exercises:
   - eu: txikia
     es: صغير
   - eu: lasaia
-    es: هادي
+    es: مهدّن
   - eu: berria
     es: جديد
   - eu: zaharra
@@ -58,7 +58,7 @@ exercises:
   type: flashcards
   cards:
   - eu: Nolakoa da zure etxea?
-    es: كيفاش داير الدار ديالك؟
+    es: كيفاش دايرة الدار ديالك؟
   - eu: argitsua
     es: فيه الضو
   - eu: iluna
@@ -68,7 +68,7 @@ exercises:
   - eu: txikia
     es: صغير
   - eu: lasaia
-    es: هادي
+    es: مهدّن
   - eu: zaratatsua
     es: فيه الصداع
   - eu: berria

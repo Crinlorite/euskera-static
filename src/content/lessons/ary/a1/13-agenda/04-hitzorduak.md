@@ -63,7 +63,7 @@ exercises:
   - eu: Bederatziak aldera
     es: تقريبا مع التسعود
   - eu: Libre nago
-    es: أنا فاضي
+    es: أنا مسالي
   - eu: Lanpetuta nago
     es: أنا مشغول/مشغولة
   - eu: Ezin dut, beste plan bat dut
@@ -82,7 +82,7 @@ exercises:
   - eu: bilera
     es: اجتماع
   - eu: libre
-    es: فاضي
+    es: مسالي
   - eu: lanpetuta
     es: مشغول/مشغولة
   - eu: geratu
@@ -91,7 +91,7 @@ exercises:
     es: غادي نتلاقاو
 ---
 
-الأجندة العامرة فيها بزاف ديال المواعيد والالتزامات. هاد الدرس كيعلمك كيفاش تهضر عليهم: يكون عندك موعد، تتواعد مع شي واحد، تقول واش نتا فاضي.
+الأجندة العامرة فيها بزاف ديال المواعيد والالتزامات. هاد الدرس كيعلمك كيفاش تهضر عليهم: يكون عندك موعد، تتواعد مع شي واحد، تقول واش نتا مسالي.
 
 ## المفردات المهمة
 
@@ -146,10 +146,10 @@ exercises:
 | *Ederki!* | *Ezin dut, beste afari bat dudalako.* |
 | *Konforme!* | *Beste egun batean, mesedez.* |
 
-## فاضي / مشغول
+## مسالي / مشغول
 
-- **Libre nago.** — أنا فاضي.
-- **Ordu hori libre dut.** — هاديك الساعة فاضي فيها.
+- **Libre nago.** — أنا مسالي.
+- **Ordu hori libre dut.** — هاديك الساعة مسالي فيها.
 - **Lanpetuta nago.** — أنا مشغول/مشغولة.
 - **Gauza asko egin behar ditut.** — عندي بزاف ديال الحوايج نديرهم.
 

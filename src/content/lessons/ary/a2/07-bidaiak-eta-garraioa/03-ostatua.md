@@ -19,7 +19,7 @@ exercises:
   - جوج بيوت ديال واحد
   - طابلة لجوج مع الفطور
   answer: 1
-  explanation: '*Gela bikoitza* = بيت ديال جوج؛ *gosaria barne* = الفطور داخل. *Nahi nuke* = كنبغي (الصيغة المؤدبة اللي كتعرف من قبل).'
+  explanation: '*Gela bikoitza* = بيت ديال جوج؛ *gosaria barne* = الفطور داخل. *Nahi nuke* = بغيت (الصيغة المؤدبة اللي كتعرف من قبل).'
 - id: ex-a2-bi3-mc2
   type: multiple-choice
   prompt: فين كتاخد الساروت ملي كتوصل للأوطيل؟
@@ -47,7 +47,7 @@ exercises:
   - eu: hotela
     es: الأوطيل
   - eu: landetxea
-    es: دار فالعروبية
+    es: دار فالبادية
   - eu: aterpetxea
     es: الأوبيرج
   - eu: gela
@@ -89,7 +89,7 @@ exercises:
     es: الويفي فابور
 ---
 
-دابا عرفتي كيفاش توصل؛ دابا جا وقت **النعاس**. من الأوطيل حتى للدار فالعروبية (*landetxea* — معروفة بزاف فـEuskal Herria)، هاد الدرس فيه الحجز، الـcheck-in والأسئلة ديال الإقامة.
+دابا عرفتي كيفاش توصل؛ دابا جا وقت **النعاس**. من الأوطيل حتى للدار فالبادية (*landetxea* — معروفة بزاف فـEuskal Herria)، هاد الدرس فيه الحجز، الـcheck-in والأسئلة ديال الإقامة.
 
 ## فين تنعس
 
@@ -97,7 +97,7 @@ exercises:
 |---|---|
 | الأوطيل | *hotela* |
 | البانسيون | *pentsioa* |
-| دار فالعروبية | *landetxea* |
+| دار فالبادية | *landetxea* |
 | الأوبيرج | *aterpetxea* |
 | الكامبينغ | *kanpina* |
 
@@ -137,4 +137,4 @@ exercises:
 | تقدر تفيقني مع 7؟ | *Zazpietan esnatuko nauzu, mesedez?* |
 | كلشي مزيان، شكرا | *Dena primeran, eskerrik asko* |
 
-> **ملاحظة:** الـ*landetxeak* (السياحة القروية) هوما الجوهرة ديال السياحة الباسكية: دار عروبية، فطور بلدي والهدوء. إلا حجزتي فشي وحدة، غادي توصل وتقول *gela bikoitz bat nahi nuke* وتخرج وتقول *datorren urtean itzuliko gara*. 😄
+> **ملاحظة:** الـ*landetxeak* (السياحة القروية) هوما الجوهرة ديال السياحة الباسكية: دار فالبادية، فطور بلدي والهدوء. إلا حجزتي فشي وحدة، غادي توصل وتقول *gela bikoitz bat nahi nuke* وتخرج وتقول *datorren urtean itzuliko gara*. 😄

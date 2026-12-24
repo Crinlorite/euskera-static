@@ -34,7 +34,7 @@ exercises:
   explanation: '*Kafe bat, mesedez* — "قهوة وحدة، عافاك". الاسم كيطيح ليه `-a` ملي كيجي مع *bat*.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '"غادي ناخد قهوة مقطعة" = Ebakia ___ ___.'
+  prompt: '"غادي ناخد قهوة مهرسة" = Ebakia ___ ___.'
   answers:
   - hartuko dut
   explanation: '*hartuko dut* = "غادي ناخد". طريقة معروفة بزاف باش تطلب.'
@@ -66,7 +66,7 @@ exercises:
   - eu: Beste bat mesedez
     es: وحدة أخرى، عافاك
   - eu: Aizu!
-    es: عافاك! (باش تعيط على السرباي)
+    es: آ الشريف! (باش تعيط على السرباي)
   - eu: ona dago
     es: مزيان
   - eu: goxoa da
@@ -85,7 +85,7 @@ exercises:
   - eu: Hartuko dut
     es: غادي ناخد
   - eu: Aizu!
-    es: عافاك! (تعيط)
+    es: آ الشريف! (تعيط)
   - eu: Niretzat
     es: أنا
   - eu: ona
@@ -116,7 +116,7 @@ exercises:
 باش تبان طبيعي كثر وماشي بحال "روبو"، كاينين طرق أخرى صحيحة حتى هي:
 
 - **Hartuko dut...** — *غادي ناخد...* (حرفيا: "غادي ناخد"). مستعملة بزاف.
-  - *Ebakia hartuko dut.* — غادي ناخد قهوة مقطعة.
+  - *Ebakia hartuko dut.* — غادي ناخد قهوة مهرسة.
   - *Garagardo bat hartuko dut.* — غادي ناخد بيرة.
 - **Niretzat...** — *أنا...* / *ليا أنا...* (ملي كتكونو كتطلبو بزاف ديال الناس).
   - *Niretzat kafe hutsa, mesedez.* — أنا قهوة كحلة، عافاك.
@@ -136,7 +136,7 @@ exercises:
 
 بالباسكية باش تجبد الانتباه كيقولو **Aizu!** (عادية ومستعملة بزاف) ولا **Mesedez!** (رسمية شوية):
 
-> *Aizu, ebakia mesedez!* — عافاك، قهوة مقطعة!
+> *Aizu, ebakia mesedez!* — عافاك، قهوة مهرسة!
 
 ## تعلق وتشكر
 

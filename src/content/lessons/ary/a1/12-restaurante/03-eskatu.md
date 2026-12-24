@@ -33,16 +33,16 @@ exercises:
   explanation: "*Niretzat* — \"ليا / بالنسبة ليا\" (اللي موجه ليه الشي). هادي هي الطريقة الطبيعية ملي كاتطلبو فطبلة وحدة."
 - id: ex-esk-fb1
   type: fill-in-blank
-  prompt: باش تسول اللي معاك "ونتا؟" = Eta ___?
+  prompt: باش تسول اللي معاك "وليك نتا؟" = Eta ___?
   answers:
   - zuretzat
   explanation: '*Zuretzat* — "ليك / بالنسبة ليك" (بأدب).'
 - id: ex-esk-fb2
   type: fill-in-blank
-  prompt: '"فالطبسيل الثاني، اللحم" = Bigarrenerako, ___'
+  prompt: '"فالطبق الثاني، اللحم" = Bigarrenerako, ___'
   answers:
   - haragia
-  explanation: '*Bigarrenerako* — "فالثاني (للطبسيل الثاني)". *Haragia* — اللحم.'
+  explanation: '*Bigarrenerako* — "فالثاني (للطبق الثاني)". *Haragia* — اللحم.'
 - id: ex-esk-fc
   type: flashcards
   cards:
@@ -50,7 +50,7 @@ exercises:
     - { eu: "Zer hartuko duzu?", es: "شنو غادي تاخد؟" }
     - { eu: "Hartuko dut...", es: "غادي ناخد..." }
     - { eu: "Niretzat...", es: "بالنسبة ليا..." }
-    - { eu: "Eta zuretzat?", es: "ونتا؟" }
+    - { eu: "Eta zuretzat?", es: "وليك نتا؟" }
     - { eu: "Hasteko...", es: "باش نبداو..." }
     - { eu: "Bigarrenerako...", es: "فالثاني..." }
     - { eu: "Postrerako...", es: "فالديسير..." }
@@ -125,4 +125,4 @@ exercises:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **ملاحظة ثقافية:** فالريسطورات الصغار كايوقع بزاف أن واحد يطلب على المجموعة كاملة (*Niretzat legatza eta beretzat haragia* — ليا الميرلا وليه/ليها اللحم). داكشي علاش *niretzat / zuretzat / beretzat* كلمات نافعين بزاف من النهار الأول.
+> **ملاحظة ثقافية:** فالريسطورانات الصغار كايوقع بزاف أن واحد يطلب على المجموعة كاملة (*Niretzat legatza eta beretzat haragia* — ليا الميرلا وليه/ليها اللحم). داكشي علاش *niretzat / zuretzat / beretzat* كلمات نافعين بزاف من النهار الأول.

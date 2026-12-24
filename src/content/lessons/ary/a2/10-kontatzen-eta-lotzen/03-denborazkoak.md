@@ -27,9 +27,9 @@ exercises:
   - قبل الغدا
   - وسط الغدا
   - من بعد الغدا
-  - بلاصة الغدا
+  - فبلاصة الغدا
   answer: 2
-  explanation: '*Ondoren* (ولا *eta gero*) من بعد الـparticipe = من بعد: bazkaldu ondoren = من بعد الغدا. العكس: *bazkaldu aurretik*.'
+  explanation: '*Ondoren* (ولا *eta gero*) من بعد partizipioa = من بعد: bazkaldu ondoren = من بعد الغدا. العكس: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
   prompt: 'ختار الجملة الصحيحة ل "قبل ما تخرج من الدار، طفي الضو":'
@@ -42,15 +42,15 @@ exercises:
   explanation: '*Atera aurretik* = قبل ما تخرج. الأولى كتقول "من بعد"، والأخرين كيبدلو الزمن ولا المعنى.'
 - id: ex-a2-ko3-fb1
   type: fill-in-blank
-  prompt: ملي كتشتي، كنقرا فالدار = euria egiten ___, etxean irakurtzen dut.
+  prompt: ملي كطيح الشتا، كنقرا فالدار = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
-  explanation: 'الحاضر + -nean: egiten du → egiten du**enean** (ملي كتشتي). الـ-n ديال البارح + -ean ديال اليوم: القطع كيتركبو.'
+  explanation: 'الحاضر + -nean: egiten du → egiten du**enean** (ملي كطيح الشتا). الـ-n ديال البارح + -ean ديال اليوم: القطع كيتركبو.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "من بعد العشا، كنخرجو نتساراو = afaldu ___, paseatzera ateratzen gara."
   answers: ["ondoren", "eta gero", "ostean"]
-  explanation: "Participe + *ondoren* = من بعد…: afaldu ondoren. (حتى *afaldu eta gero* صحيحة.)"
+  explanation: "Partizipioa + *ondoren* = من بعد…: afaldu ondoren. (حتى *afaldu eta gero* صحيحة.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -59,7 +59,7 @@ exercises:
   - eu: iritsi nintzenean
     es: ملي وصلت
   - eu: euria egiten duenean
-    es: ملي كتشتي
+    es: ملي كطيح الشتا
   - eu: txikia nintzenean
     es: ملي كنت صغير/صغيرة
   - eu: bazkaldu aurretik
@@ -71,7 +71,7 @@ exercises:
   - eu: afaldu eta gero
     es: من بعد العشا
   - eu: bitartean
-    es: فهاد الوقت
+    es: فنفس الوقت
   - eu: lo egiten duen bitartean
     es: وهو ناعس
   - eu: ordurako
@@ -105,7 +105,7 @@ exercises:
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — ملي كنوصل |
 | *iritsi nintzen* | *iritsi nintzen**ean*** — ملي وصلت |
-| *euria egiten du* | *euria egiten du**enean*** — ملي كتشتي |
+| *euria egiten du* | *euria egiten du**enean*** — ملي كطيح الشتا |
 | *txikia nintzen* | *txikia nintzen**ean*** — ملي كنت صغير |
 
 > *Etxera **iristen naizenean**, kafe bat hartzen dut.* — ملي كنوصل للدار، كنشرب قهوة.
@@ -116,7 +116,7 @@ exercises:
 
 ## القطعة 2: AURRETIK / BAINO LEHEN (قبل)
 
-**Participe + aurretik** (ولا *baino lehen*، نفس الحاجة):
+**Partizipioa + aurretik** (ولا *baino lehen*، نفس الحاجة):
 
 > *Lanera joan **aurretik**, kirola egiten dut.* — قبل ما نمشي للخدمة، كندير الرياضة.
 >
@@ -124,7 +124,7 @@ exercises:
 
 ## القطعة 3: ONDOREN / ETA GERO (من بعد)
 
-**Participe + ondoren** (ولا *eta gero*):
+**Partizipioa + ondoren** (ولا *eta gero*):
 
 > *Bazkaldu **ondoren**, siesta txiki bat.* — من بعد الغدا، نعسة صغيرة.
 >

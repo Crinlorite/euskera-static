@@ -134,7 +134,7 @@ exercises:
 | gu | **genbiltzan** | كنا كنتساراو |
 | haiek | **zebiltzan** | كانو كيتساراو |
 
-> *Garazi mendian **zebilen** lagunekin.* — Garazi كانت كاتسارا فالجبل مع صحاباتها.
+> *Garazi mendian **zebilen** lagunekin.* — Garazi كانت كاتسارا فالجبل مع صحابها.
 
 ## فوقاش نستعمل *nindoan* وفوقاش *joan nintzen*؟
 
@@ -143,7 +143,7 @@ exercises:
 | الصيغة | نوع الماضي | مثال |
 |---|---|---|
 | **Joan nintzen** (تحليلية + partizipio) | حدث وقع مرة، سالا وكمل | *Atzo Bilbora **joan nintzen** zortzietan.* (= البارح مشيت لبيلباو) |
-| **Nindoan** (تركيبية) | حاجة كانت كاتوقع، عادة، وصف ديال الماضي | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= كنت ماشي لبيلباو ملي شفت واحد كنعرفو) |
+| **Nindoan** (تركيبية) | حاجة كانت كاتوقع، عادة، وصف ديال الماضي | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= كنت غادي لبيلباو ملي شفت واحد كنعرفو) |
 
 > **قاعدة سريعة:** الصيغة التركيبية (*nindoan, nentorren, nenbilen*) كتوصف **المشهد** ديال الماضي. والصيغة مع partizipio (*joan nintzen, etorri nintzen*) كتحكي **الحدث** ديال الماضي. الفرق قريب بزاف من «كنت كنمشي» و«مشيت» فالدارجة.
 

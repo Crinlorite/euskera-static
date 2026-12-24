@@ -5,7 +5,7 @@ code: 04-norekin-bizi
 unit: 09-mi-casa
 level: a1
 order: 4
-title: Norekin bizi zara? — مع منين ساكن
+title: Norekin bizi zara? — مع من ساكن
 estimatedMinutes: 10
 covers:
 - companions-rekin
@@ -49,7 +49,7 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-    - { eu: "Norekin bizi zara?", es: "مع منين ساكن؟" }
+    - { eu: "Norekin bizi zara?", es: "مع من ساكن؟" }
     - { eu: "bakarrik bizi naiz", es: "ساكن بوحدي" }
     - { eu: "gurasoekin bizi naiz", es: "ساكن مع والديا" }
     - { eu: "lagunarekin bizi naiz", es: "ساكن مع صاحبي/صاحبتي" }
@@ -65,7 +65,7 @@ exercises:
     - { eu: "nire pisua da", es: "الشقة ديالي (ملك)" }
 ---
 
-واحد من الأسئلة الأساسية باش تتعرف على شي حد هو **Norekin bizi zara?** — "مع منين ساكن؟". الجواب كيستعمل اللاحقة **`-(r)ekin`**، اللي كتسمى **ديال المصاحبة**، وهي "مع" ديال الصحبة فالباسكية.
+واحد من الأسئلة الأساسية باش تتعرف على شي حد هو **Norekin bizi zara?** — "مع من ساكن؟". الجواب كيستعمل اللاحقة **`-(r)ekin`**، اللي كتسمى **ديال المصاحبة**، وهي "مع" ديال الصحبة فالباسكية.
 
 ## اللاحقة `-rekin`
 

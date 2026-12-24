@@ -28,7 +28,7 @@ exercises:
   - اليوم أنا ف Bilbao
   - غدا غادي نكون ف Bilbao
   - البارح كنت ف Bilbao
-  - عمرني كنت ف Bilbao
+  - سبق ليا كنت ف Bilbao
   answer: 2
   explanation: 'Atzo = البارح. Egon nintzen = كنت. الماضي الكامل: حاجة محددة وسالات.'
 - id: ex-a2-ir1-fb1
@@ -93,7 +93,7 @@ exercises:
 
 ديجا كتعرف **الماضي القريب** (*joan naiz*، *jan dut*) من A1. ف A2 غادي تدير خطوة مهمة: **الماضي الكامل** (*iragan burutua*). هو اللي كتستعمل باش تحكي على حوايج سالات، بعيدة ولا فاتت بزاف فالوقت: "مشيت / كنت / درت / قلت".
 
-هاد الدرس الأول كيركز على أفعال NOR: **izan** و **egon** فالماضي. رد البال: *nintzen, zinen, zen…* حتى هو المساعد اللي كيتكون بيه الماضي الكامل ديال أفعال NOR: **participio + nintzen** (*joan nintzen* = مشيت، *etorri zen* = جا، *egon ginen* = بقينا).
+هاد الدرس الأول كيركز على أفعال NOR: **izan** و **egon** فالماضي. رد البال: *nintzen, zinen, zen…* حتى هو المساعد اللي كيتكون بيه الماضي الكامل ديال أفعال NOR: **partizipioa + nintzen** (*joan nintzen* = مشيت، *etorri zen* = جا، *egon ginen* = بقينا).
 
 ## الماضي ديال *izan* (كان: الصفة/الهوية)
 
@@ -121,7 +121,7 @@ exercises:
 | zuek | **zeundeten** | كنتو |
 | haiek | **zeuden** | كانو |
 
-> رد البال: *nengoen* هي "كنت" (كيفاش كنت ولا فين كنت فداك الوقت). و"بقيت" (حاجة سالات) كيتقال بالـparticipio + المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (البارح كنت فالدار والهاتف رن) / *Atzo egun osoan etxean **egon nintzen*** (البارح بقيت فالدار النهار كامل).
+> رد البال: *nengoen* هي "كنت" (كيفاش كنت ولا فين كنت فداك الوقت). و"بقيت" (حاجة سالات) كيتقال بـpartizipioa + المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (البارح كنت فالدار وصونا التيليفون) / *Atzo egun osoan etxean **egon nintzen*** (البارح بقيت فالدار النهار كامل).
 
 ## الفرق: *izan* فالماضي و *egon* فالماضي
 

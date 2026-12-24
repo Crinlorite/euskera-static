@@ -135,7 +135,7 @@ exercises:
 
 ## أفعال التوجاد
 
-> *Dena **prestatuko dut** asteazkenean.* — غادي نوجد كلشي نهار الربع.
+> *Dena **prestatuko dut** asteazkenean.* — غادي نوجد كلشي نهار لاربع.
 >
 > *Ez dut ezer **ahaztuko**… espero!* — ما غادي ننسى والو… إن شاء الله!
 >

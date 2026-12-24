@@ -86,7 +86,7 @@ exercises:
   - eu: itsasoari begira egon
     es: بقا كيشوف فالبحر
   - eu: argazkia atera
-    es: خرج التصويرة
+    es: خدا تصويرة
 ---
 
 وحدة جديدة: **الهوا الطلق**. غادي نبداو بالبلاصة — الجبل، الغابة، الواد والبحر — اللي فـEuskal Herria ماشي غير ديكور: هي البلان ديال نهار الحد، شبه دين، وموضوع ديال الهضرة ما كيساليش.
@@ -128,7 +128,7 @@ exercises:
 >
 > *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — فالخريف الغابة عندها ألوان زوينين بزاف.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — داك الشجرة قديمة بزاف: كثر من مية عام. (المقارنة ديال الوحدة 04.)
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — ديك الشجرة قديمة بزاف: كثر من مية عام. (المقارنة ديال الوحدة 04.)
 
 ## حوار: البلان ديال نهار الحد
 

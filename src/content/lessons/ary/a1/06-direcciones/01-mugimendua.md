@@ -15,7 +15,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: joan
-    es: مشى / ماشي
+    es: مشى / غادي
   - eu: etorri
     es: جا
   - eu: ibili
@@ -30,7 +30,7 @@ exercises:
     es: هبط
 - id: ex-mu-fb1
   type: fill-in-blank
-  prompt: أنا ماشي = Ni ___.
+  prompt: أنا غادي = Ni ___.
   answers:
   - noa
   explanation: الصيغة التركيبية ديال "joan" مع "أنا" هي "noa". كتجي بزاف فالأسئلة بحال "Nora noa?" → "فين غادي؟" (أنا).
@@ -65,17 +65,17 @@ exercises:
   - eu: joan
     es: مشى
   - eu: noa
-    es: ماشي (أنا)
+    es: غادي (أنا)
   - eu: zoaz
-    es: ماشي (نتا)
+    es: غادي (نتا)
   - eu: doa
-    es: ماشي (هو)
+    es: غادي (هو)
   - eu: goaz
-    es: ماشيين (حنا)
+    es: غاديين (حنا)
   - eu: zoazte
-    es: ماشيين (نتوما)
+    es: غاديين (نتوما)
   - eu: doaz
-    es: ماشيين (هوما)
+    es: غاديين (هوما)
   - eu: etorri
     es: جا
   - eu: nator
@@ -114,12 +114,12 @@ exercises:
 
 | الضمير | الصيغة | الدارجة |
 |---|---|---|
-| ni | **noa** | ماشي (أنا) |
-| zu | **zoaz** | ماشي (نتا) |
-| hura | **doa** | ماشي (هو) |
-| gu | **goaz** | ماشيين (حنا) |
-| zuek | **zoazte** | ماشيين (نتوما) |
-| haiek | **doaz** | ماشيين (هوما) |
+| ni | **noa** | غادي (أنا) |
+| zu | **zoaz** | غادي (نتا) |
+| hura | **doa** | غادي (هو) |
+| gu | **goaz** | غاديين (حنا) |
+| zuek | **zoazte** | غاديين (نتوما) |
+| haiek | **doaz** | غاديين (هوما) |
 
 > السؤال المهم: ***Nora zoaz?*** — فين غادي؟ غادي نخدموه فالدرس 03.
 
@@ -167,11 +167,11 @@ exercises:
 
 > — *Aupa, nora zoaz?* — أهلا! فين غادي؟
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — ماشي للبنكة. ونتا، منين جاي؟
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — غادي للبنكة. ونتا، منين جاي؟
 >
 > — *Lanetik **nator**.* — جاي من الخدمة.
 >
-> — *Eta Lide? Zer **dabil**?* — وليدي؟ شنو كدير؟
+> — *Eta Lide? Zer **dabil**?* — و Lide؟ هي شنو كدير؟
 >
 > — *Enkargutan **dabil**, batetik bestera.* — كدور فالقضيان، من بلاصة لبلاصة.
 

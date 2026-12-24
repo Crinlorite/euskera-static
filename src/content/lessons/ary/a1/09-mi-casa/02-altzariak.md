@@ -23,7 +23,7 @@ exercises:
   - eu: armairua
     es: دولاب
   - eu: sofa
-    es: فوطوي / صالون
+    es: كنبة
   - eu: telebista
     es: تلفازة
   - eu: hozkailua
@@ -66,7 +66,7 @@ exercises:
   - eu: besaulkia
     es: فوطوي
   - eu: sofa
-    es: صالون / كنبة
+    es: كنبة
   - eu: ohea
     es: ناموسية
   - eu: gau-mahaia

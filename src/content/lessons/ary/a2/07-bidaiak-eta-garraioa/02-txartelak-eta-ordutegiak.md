@@ -50,7 +50,7 @@ exercises:
   prompt: الطوبيس معطّل = autobusa berandu ___.
   answers:
   - dabil
-  explanation: '*Berandu dabil* = ماشي معطّل. الفعل *ibili* كيصلاح حتى للخدمة ديال شي حاجة: *ondo dabil* (خدام مزيان).'
+  explanation: '*Berandu dabil* = غادي معطّل. الفعل *ibili* كيصلاح حتى للخدمة ديال شي حاجة: *ondo dabil* (خدام مزيان).'
 - id: ex-a2-bi2-fc
   type: flashcards
   cards:
@@ -140,7 +140,7 @@ exercises:
 
 > *Trena **hamar minutu berandu** dabil.* — التران معطّل بعشر دقايق.
 >
-> *Gaur **greba dago**; autobus gutxiago daude.* — اليوم كاين الإضراب؛ الطوبيسات قلال.
+> *Gaur **greba dago**; autobus gutxiago daude.* — اليوم كاين الإضراب؛ الطوبيسات قل من العادة.
 
 ## حوار: مزروبين فالمحطة
 

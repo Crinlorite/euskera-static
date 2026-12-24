@@ -19,7 +19,7 @@ exercises:
     - "رحلت ل Vitoria ف 1990"
     - "خدمت ف Vitoria حتى ل 1990"
   answer: 1
-  explanation: "*Jaio* = تزاد: jaio nintzen = تزاديت. والعام فيه لاحقة المكان/الزمان (inesivo): 1990**ean** (ف 1990؛ *hamar* كيسالي بحرف ساكن: قارن مع 1982**an**)."
+  explanation: "*Jaio* = تزاد: jaio nintzen = تزاديت. والعام فيه لاحقة المكان/الزمان — الحالة NON (inesiboa): 1990**ean** (ف 1990؛ *hamar* كيسالي بحرف ساكن: قارن مع 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: شنو هو الترتيب الطبيعي ديال شي سيرة حياة؟
@@ -56,7 +56,7 @@ exercises:
   - eu: ezkondu
     es: تزوج
   - eu: seme-alabak izan
-    es: جاب الدراري
+    es: جاب ولاد
   - eu: bizi izan
     es: عاش (شي مرحلة)
   - eu: erretiroa hartu
@@ -102,7 +102,7 @@ exercises:
 | قرا (دار الدراسة) | *ikasketak egin* |
 | بدا يخدم | *lanean hasi* |
 | تزوج | *ezkondu* |
-| جاب الدراري | *seme-alabak izan* |
+| جاب ولاد | *seme-alabak izan* |
 | رحل | *bizitzera joan / etxez aldatu* |
 | تقاعد | *erretiroa hartu* |
 | مات | *hil* |

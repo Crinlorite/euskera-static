@@ -21,7 +21,7 @@ exercises:
     - "Ospitalea lan egiten du"
     - "Ospitalean lan egin du"
   answer: 0
-  explanation: "\"Ospitalean\" = فالسبيطار (ospitale + locative -an)، \"lan egiten du\" = كيخدم (الشخص الثالث)."
+  explanation: "\"Ospitalean\" = فالسبيطار (ospitale + اللاحقة ديال البلاصة -an)، \"lan egiten du\" = كيخدم (الشخص الثالث)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: ساكن فـ Pamplona = Iruñean ___ da.
@@ -43,7 +43,7 @@ exercises:
   prompt: عندو 40 عام = Berrogei urte ___.
   answers:
   - ditu
-  explanation: '"Ditu" = عندو (الشخص الثالث، مفعول به فالجمع — العمر كيتحسب بالجمع).'
+  explanation: '"Ditu" = عندو (الشخص الثالث، مفعول به فالجمع — العوام كيتحسبو بالجمع).'
 - id: ex-10-04-fc
   type: flashcards
   cards:

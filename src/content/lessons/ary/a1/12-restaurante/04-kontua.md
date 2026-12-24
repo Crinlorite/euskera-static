@@ -26,11 +26,11 @@ exercises:
   prompt: '"Kobratuko al didazu?" كاتعني…'
   options:
   - بشحال؟
-  - واش تخلّصني؟
+  - واش تحسب ليا؟
   - واش عندك الصرف؟
   - واش بغيتي كتر؟
   answer: 1
-  explanation: '*Kobratu* — خلّص (ياخد الفلوس)؛ *al* — أداة ديال السؤال؛ *didazu* — "(نتا) ليا". صيغة مؤدبة.'
+  explanation: '*Kobratu* — حسب وشدّ الفلوس؛ *al* — أداة ديال السؤال؛ *didazu* — "(نتا) ليا". صيغة مؤدبة.'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"واش نقدر نخلّص بالكارط؟\" = Txartelaz ___ dezaket?"
@@ -51,7 +51,7 @@ exercises:
   - eu: Atera kontua, mesedez
     es: جيب ليا الحساب، عافاك
   - eu: Kobratuko al didazu?
-    es: واش تخلّصني؟
+    es: واش تحسب ليا؟
   - eu: Zenbat da dena?
     es: بشحال كلشي؟
   - eu: Txartelaz ordain dezaket?
@@ -80,9 +80,9 @@ exercises:
 |---|---|---|
 | **Kontua, mesedez.** | الحساب، عافاك. | عادي، واضح |
 | **Atera kontua, mesedez.** | جيب ليا الحساب، عافاك. | عادي |
-| **Kobratuko al didazu?** | واش تخلّصني؟ | مؤدب (المستقبل) |
+| **Kobratuko al didazu?** | واش تحسب ليا؟ | مؤدب (المستقبل) |
 
-`Kobratuko al didazu?` كاتسمعها بزاف فالبارات والريسطورات البسيطة. *Al* أداة ديال السؤال و *didazu* هي "(نتا) ليا" (NOR-NORI-NORK).
+`Kobratuko al didazu?` كاتسمعها بزاف فالبارات والريسطورانات البسيطة. *Al* أداة ديال السؤال و *didazu* هي "(نتا) ليا" (NOR-NORI-NORK).
 
 ## الثمن الكامل
 
@@ -106,13 +106,13 @@ exercises:
 ف Euskal Herria **البوربوار ماشي واجب**. العادة هي:
 
 - فالبارات والماكلة البسيطة: كاتخلّي الصرف الصغير (من 50 سنتيم حتى 1 أورو).
-- فالريسطورات اللي الحساب فيها كبير: 1-2 أورو للشخص إلا عجبك الحال.
+- فالريسطورانات اللي الحساب فيها كبير: 1-2 أورو للشخص إلا عجبك الحال.
 - عمرك ما محتاج تعطي 10% بحال شي بلدان أخرين.
 
 ## التسليم
 
 - **Eskerrik asko, oso ondo zegoen!** — شكرا بزاف، كان بنين بزاف!
-- **Zuri! Agur!** — حتى نتا! بسلامة!
+- **Zuri! Agur!** — الشكر ليك! بسلامة!
 - **Hurrengora arte!** — حتى لمرة جاية!
 
 ## حوار صغير كامل

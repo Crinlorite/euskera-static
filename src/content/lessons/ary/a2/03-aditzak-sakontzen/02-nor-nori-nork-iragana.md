@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK الماضي: "هو/هي … ليه/ليها". ماضي كامل: "عطاه ليه".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: كيفاش كتقول "قلتها ليك"؟
+  prompt: كيفاش كتقول "قلتها ليك" (شحال هادي، بحال البارح)؟
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "أنا … ليك (الماضي)". *Esan nizun* = "قلتها ليك".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: عطاني كتاب = Liburu bat eman ___ .
+  prompt: عطاني كتاب (البارح) = Liburu bat eman ___ .
   answers:
   - zidan
   explanation: '*Zidan* = "هو/هي … ليا (الماضي)".'
@@ -83,7 +83,7 @@ exercises:
 
 ## القاعدة
 
-> **partizipioa + NORK + i + NORI + n** (فالآخر) — فالماضي اللي كيدير كيجي اللول: *n-i-zu-n* (أنا ليك إياه)، *zen-i-da-n* (نتا ليا إياه)، *z-i-da-n* (هو ليا إياه)، *gen-i-o-n* (حنا ليه إياه)، *z-i-o-te-n* (هوما ليه إياه)
+> **partizipioa + NORK + i + NORI + n** (فالآخر) — فالماضي اللي كيدير كيجي اللول: *n-i-zu-n* (أنا ـهولك)، *zen-i-da-n* (نتا ـهولي)، *z-i-da-n* (هو ـهولي)، *gen-i-o-n* (حنا ـهولو)، *z-i-o-te-n* (هوما ـهولو)
 
 مقارنة مع الحاضر، هادشي اللي كيتبدل:
 
@@ -136,7 +136,7 @@ exercises:
 | الدارجة | الباسكية |
 |---|---|
 | قلتها ليك السيمانة اللي فاتت | *Esan **nizun** joan den astean* |
-| عطيتو الساروت | *Giltzak eman **nizkion*** |
+| عطيتو السوارت | *Giltzak eman **nizkion*** |
 | هداتهالي جدتي | *Amonak oparitu **zidan*** |
 | علمهالنا الأستاذ | *Irakasleak erakutsi **zigun*** |
 | كتبت ليهم برية | *Eskutitz bat idatzi **nien*** |
@@ -173,7 +173,7 @@ exercises:
 
 ## غلطات كتوقع بزاف
 
-1. **فرّق بين *zion* (المساعد "ليه إياه"، الماضي: *eman zion* = عطاه ليه) و *zen* (كان، الماضي).** كيتشابهو فالنطق؛ السياق ووجود مفعول + اللي توصل بيه كيعاونوك.
+1. **فرّق بين *zion* (المساعد "ـهولو"، الماضي: *eman zion* = عطاه ليه) و *zen* (كان، الماضي).** كيتشابهو فالنطق؛ السياق ووجود مفعول + اللي توصل بيه كيعاونوك.
 2. **النفي كيجي بـ *ez* قبل**: *Ez nion ezer esan* (ما قلت ليه والو). ومع مفعول منفي كتبان *-rik*: *Ez nion liburu**rik** eman*.
 3. **باش تهضر فمستوى A2** كيكفيوك **nion, zion, zidan, nizun**. الخانات الأخرى غير تعرفهم ملي تقرا.
 

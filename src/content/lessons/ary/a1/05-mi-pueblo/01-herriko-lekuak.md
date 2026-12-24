@@ -14,7 +14,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: taberna
-    es: قهوة / بار
+    es: بار
   - eu: okindegia
     es: الفران / المخبزة
   - eu: botika
@@ -60,7 +60,7 @@ exercises:
   type: flashcards
   cards:
   - eu: taberna
-    es: قهوة / بار
+    es: بار
   - eu: kafetegia
     es: مقهى
   - eu: jatetxea
@@ -72,13 +72,13 @@ exercises:
   - eu: arrandegia
     es: الحوات
   - eu: fruta-denda
-    es: مول الفاكية
+    es: مول الفواكه
   - eu: botika
     es: الفرمسيان
   - eu: merkatua
     es: السوق
   - eu: supermerkatua
-    es: السوبيرماركي
+    es: السوبرمارشي
   - eu: banketxea
     es: البنكة
   - eu: kutxazain automatikoa
@@ -121,15 +121,15 @@ exercises:
 
 | الباسكية | الدارجة |
 |---|---|
-| *taberna* | قهوة / بار |
+| *taberna* | بار |
 | *kafetegia* | مقهى |
 | *jatetxea* | ريسطورة |
 | *okindegia* | المخبزة |
 | *harategia* | الگزارة |
 | *arrandegia* | الحوات |
-| *fruta-denda* | مول الفاكية |
+| *fruta-denda* | مول الفواكه |
 | *gozoki-denda* | حانوت الحلوة |
-| *merkatua* / *supermerkatua* | السوق / السوبيرماركي |
+| *merkatua* / *supermerkatua* | السوق / السوبرمارشي |
 | *jantzi-denda* | حانوت الحوايج |
 | *liburu-denda* | المكتبة (ديال بيع الكتب) |
 | *loradenda* | حانوت الورد |

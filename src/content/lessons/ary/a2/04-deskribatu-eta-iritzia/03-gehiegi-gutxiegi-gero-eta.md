@@ -25,29 +25,29 @@ exercises:
   type: multiple-choice
   prompt: '"Gero eta hotzago" معناها…'
   options:
-  - بارد شوية مزيان
+  - بارد نوعا ما
   - بارد بحال البارح
   - كل مرة كيزيد البرد
-  - بارد بزاف بزاف
+  - بارد كثر من اللازم
   answer: 2
   explanation: '*Gero eta* + صفة + اللاحقة -ago = "كل مرة كثر X". هادي هي صيغة المقارنة المتدرّجة.'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
-  prompt: هاد القميجة كبيرة بزاف = Alkandora hau ___ da.
+  prompt: هاد القميجة كبيرة كثر من اللازم = Alkandora hau ___ da.
   answers:
   - handiegia
-  explanation: 'اللاحقة -egi على الصفة + -a ف اللخر: *handi → handiegia* = كبيرة بزاف.'
+  explanation: 'اللاحقة -egi على الصفة + -a ف اللخر: *handi → handiegia* = كبيرة كثر من اللازم.'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
     - { eu: "gehiegi", es: "كثر من اللازم" }
     - { eu: "gutxiegi", es: "قليل كتر من اللازم / ما كافيش" }
-    - { eu: "handiegia", es: "كبير بزاف" }
-    - { eu: "txikiegia", es: "صغير بزاف" }
-    - { eu: "garestiegia", es: "غالي بزاف" }
-    - { eu: "beroegia", es: "سخون بزاف" }
-    - { eu: "goizegi", es: "بكري بزاف" }
-    - { eu: "beranduegi", es: "معطّل بزاف" }
+    - { eu: "handiegia", es: "كبير كثر من اللازم" }
+    - { eu: "txikiegia", es: "صغير كثر من اللازم" }
+    - { eu: "garestiegia", es: "غالي كثر من اللازم" }
+    - { eu: "beroegia", es: "سخون كثر من اللازم" }
+    - { eu: "goizegi", es: "بكري كثر من اللازم" }
+    - { eu: "beranduegi", es: "معطّل كثر من اللازم" }
     - { eu: "gero eta hobea", es: "كل مرة حسن" }
     - { eu: "gero eta okerragoa", es: "كل مرة كفس" }
     - { eu: "gero eta gehiago", es: "كل مرة كثر" }
@@ -78,19 +78,19 @@ exercises:
 
 | الصفة | زايدة |
 |---|---|
-| *handia* (كبير) | *handi**egia*** (كبير بزاف) |
+| *handia* (كبير) | *handi**egia*** (كبير كثر من اللازم) |
 | *txikia* (صغير) | *txiki**egia*** |
 | *garestia* (غالي) | *garesti**egia*** |
 | *beroa* (سخون) | *bero**egia*** |
 | *hotza* (بارد) | *hotz**egia*** |
 | *zaila* (صعيب) | *zail**egia*** |
-| *azkarra* (زربان) | *azkarr**egia*** |
+| *azkarra* (سريع) | *azkarr**egia*** |
 
-> *Alkandora hau **handiegia** da niretzat.* — هاد القميجة كبيرة عليا بزاف.
+> *Alkandora hau **handiegia** da niretzat.* — هاد القميجة كبيرة عليا كثر من اللازم.
 >
-> *Kafea **beroegi** dago.* — القهوة سخونة بزاف.
+> *Kafea **beroegi** dago.* — القهوة سخونة كثر من اللازم.
 >
-> *Ikastaroa **zailegia** zen guretzat.* — الدورة كانت صعيبة علينا بزاف.
+> *Ikastaroa **zailegia** zen guretzat.* — الدورة كانت صعيبة علينا كثر من اللازم.
 
 ## *Gehiegi* و *gutxiegi*
 
@@ -99,13 +99,13 @@ exercises:
 | الدارجة | الباسكية |
 |---|---|
 | كثر من اللازم | *gehiegi* |
-| قليل بزاف / ما كافيش | *gutxiegi* |
-| ناس بزاف بزاف | *jende **gehiegi*** |
+| قليل كثر من اللازم / ما كافيش | *gutxiegi* |
+| ناس كثر من اللازم | *jende **gehiegi*** |
 | الما قليل كتر من اللازم | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — كليت كثر من اللازم.
 >
-> *Gutxiegi lo egiten duzu.* — كتنعس شوية بزاف.
+> *Gutxiegi lo egiten duzu.* — كتنعس قليل كثر من اللازم.
 >
 > *Hori **gehiegi** da niretzat.* — هادشي بزاف عليا.
 
@@ -156,7 +156,7 @@ exercises:
 | شي شوية | *zerbait / zertxobait* | *Zertxobait txikiagoa* (صغر شي شوية) |
 | مزيان | *dezente* | *Dezente hobea* (حسن بمزيان) |
 | بزاف | *askoz* | *Askoz hobea* (حسن بزاف) |
-| بزاف بزاف | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| بزاف بزاف | *askoz ere* | *Askoz ere hobea* (حسن بزاف بزاف) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — هاد الدار كبر بزاف من ديالك.
 >

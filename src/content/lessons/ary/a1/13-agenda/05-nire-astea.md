@@ -58,7 +58,7 @@ exercises:
     - { eu: "Datorren astean lan asko izango dut", es: "السيمانة الجاية غادي يكون عندي بزاف ديال الخدمة" }
     - { eu: "Ostiralean parranda egingo dugu", es: "نهار الجمعة غادي نخرجو نتسارو" }
     - { eu: "Bilera dut hamarretan", es: "عندي اجتماع مع العشرة" }
-    - { eu: "Libre zaude?", es: "واش نتا فاضي؟" }
+    - { eu: "Libre zaude?", es: "واش نتا مسالي؟" }
     - { eu: "Geratuko gara?", es: "نتلاقاو؟" }
 - id: ex-nast-mp
   type: match-pairs
@@ -74,7 +74,7 @@ exercises:
   - eu: gaur arratsaldean
     es: هاد العشية
   - eu: libre nago
-    es: أنا فاضي
+    es: أنا مسالي
 ---
 
 الدرس الأخير ديال الوحدة: غادي نبنيو **سيمانة كاملة** ونجمعو فيها كلشي اللي تعلمنا. الأيام، المستقبل، المواعيد، الكلمات اللي كتقول إمتى... اللغة ديال التخطيط.
@@ -125,7 +125,7 @@ exercises:
 
 > *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
-## دورك: ثلاثة ديال الأجوبة نموذجية
+## دورك: تلاتة ديال الأجوبة النموذجية
 
 **السؤال:** *Bihar zer egingo duzu?*
 
@@ -141,7 +141,7 @@ exercises:
 
 ## جمل مهمة باش تنظم السيمانة
 
-- **Libre zaude X-(e)an?** — واش نتا فاضي نهار X؟
+- **Libre zaude X-(e)an?** — واش نتا مسالي نهار X؟
 - **Hamarretan ondo?** — مع العشرة مزيان؟
 - **Beste egun batean izan beharko du.** — خاصها تكون نهار آخر.
 - **Konforme, X-(e)an geratuko gara.** — واخا، نتلاقاو نهار X.
@@ -149,7 +149,7 @@ exercises:
 ## مراجعة بصرية
 
 ```
-Pasado    →  Presente  →  Futuro
+الماضي → الحاضر → المستقبل
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut

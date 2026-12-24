@@ -14,22 +14,22 @@ exercises:
   type: multiple-choice
   prompt: '"Euskara ikasteko aplikazio bat da" كتعني…'
   options:
-  - هي تطبيق كيتعلم الباسكية
-  - هي تطبيق مصاوب بالباسكية
-  - هي تطبيق باش تتعلم الباسكية
-  - هي تطبيق تايتعلم الباسكية دابا
+  - هادا تطبيق كيتعلم الباسكية
+  - هادا تطبيق مصاوب بالباسكية
+  - هادا تطبيق باش تتعلم الباسكية
+  - هادا تطبيق تايتعلم الباسكية دابا
   answer: 2
   explanation: '*-tzeko* = باش + فعل: ikas**teko** = باش تتعلم. (إيه، بحال Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: مع أفعال الحركة (joan, etorri)، "مشيت/جيت باش ندير شي حاجة" كتقال بـ…
+  prompt: مع أفعال الحركة (joan, etorri)، "مشيت/جيت ندير شي حاجة" كتقال بـ…
   options:
   - -tzeko
   - -tzera
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'حركة + **-tzera**: ikastera etorri naiz (جيت نتعلم)، bazkaltzera noa (غادي ناكل).'
+  explanation: 'حركة + **-tzera**: ikastera etorri naiz (جيت نتعلم)، bazkaltzera noa (غادي نتغدى).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "\"جيت نعاونك\" = …"
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: نتعلم (حركة)
   - eu: bazkaltzera
-    es: ناكل (حركة)
+    es: نتغدى (حركة)
   - eu: erostera noa
     es: غادي نشري
   - eu: bisitatzera etorri dira

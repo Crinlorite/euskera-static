@@ -114,7 +114,7 @@ exercises:
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-شوف: *esan behar diot* (خاصني نقول ليها)، *esango diot* (غادي نقول ليها)، *deitzeko* (تعيط ليا: الميسجات اللي طلب كيمشيو مع *-t(z)eko*؛ واللي معلومة، مع *-la*، بحال *bilera bihar dela*) — NOR-NORI-NORK ديال الوحدة 03 هو اللي حاكم فالتيليفون. عيّط هي *deitu* + NORI: *deitu diot* (عيطت ليه)، *deituko dizut* (غادي نعيط ليك).
+شوف: *esan behar diot* (خاصني نقول ليها)، *esango diot* (غادي نقول ليها)، *deitzeko* (تعيط ليا: الميساجات اللي طلب كيمشيو مع *-t(z)eko*؛ واللي معلومة، مع *-la*، بحال *bilera bihar dela*) — NOR-NORI-NORK ديال الوحدة 03 هو اللي حاكم فالتيليفون. عيّط هي *deitu* + NORI: *deitu diot* (عيطت ليه)، *deituko dizut* (غادي نعيط ليك).
 
 ## مشاكل تقنية (الكلاسيكيين)
 

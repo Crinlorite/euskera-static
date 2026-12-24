@@ -13,8 +13,8 @@ exercises:
 - id: ex-fb-mp
   type: match-pairs
   pairs:
-    - { eu: "aita", es: "الباك" }
-    - { eu: "ama", es: "الماما" }
+    - { eu: "aita", es: "الأب" }
+    - { eu: "ama", es: "الأم" }
     - { eu: "anaia", es: "خو (ديال راجل ولا ديال مرا)" }
     - { eu: "arreba", es: "خت (ديال راجل)" }
     - { eu: "ahizpa", es: "خت (ديال مرا)" }
@@ -34,9 +34,9 @@ exercises:
   type: flashcards
   cards:
   - eu: aita
-    es: الباك
+    es: الأب
   - eu: ama
-    es: الماما
+    es: الأم
   - eu: anaia
     es: خو
   - eu: arreba
@@ -59,8 +59,8 @@ exercises:
 
 | Euskera | الدارجة |
 |---|---|
-| *aita* | الباك |
-| *ama* | الماما |
+| *aita* | الأب |
+| *ama* | الأم |
 | *gurasoak* | الوالدين |
 | *seme* | ولد |
 | *alaba* | بنت |

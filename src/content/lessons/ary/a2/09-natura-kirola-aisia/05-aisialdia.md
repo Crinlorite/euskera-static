@@ -138,7 +138,7 @@ exercises:
 
 > *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — الكونسير كان واعر بزاف: جوج سوايع ونص، والناس كيشطحو من اللول. جو زوين بزاف.
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — المسرحية كانت زوينة، ولكن طويلة بزاف: ثلاث سوايع! (الـ*-egi*، ديما وفي.)
+> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — المسرحية كانت زوينة، ولكن طويلة كثر من القياس: ثلاث سوايع! (الـ*-egi*، ديما وفي.)
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — فالسوق شرينا الفرماج، الخبز والسيدر. كانت تستاهل.
 

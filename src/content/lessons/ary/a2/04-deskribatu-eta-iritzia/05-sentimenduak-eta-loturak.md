@@ -140,7 +140,7 @@ exercises:
 
 > *Hori esateak **lotsa ematen dit**.* — كنحشم نقولها.
 >
-> *Albiste horrek **pena handia ematen dit**.* — داك الخبر حزني بزاف.
+> *Albiste horrek **pena handia ematen dit**.* — داك الخبر كيحزني بزاف.
 
 ## *Jartzen naiz / jarri naiz*
 

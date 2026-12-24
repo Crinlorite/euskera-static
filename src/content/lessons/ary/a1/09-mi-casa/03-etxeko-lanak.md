@@ -40,7 +40,7 @@ exercises:
   prompt: '"Ohea jantzi" معناها...'
   options:
   - وجّد الناموسية
-  - فرشخ الناموسية
+  - خربق الناموسية
   - شرا ناموسية
   - غسل الليزار
   answer: 0
@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "مرة فالسيمانة" }
 ---
 
-فهاد الدرس غادي تتعلم الأفعال الأساسية باش تهضر على **etxeko lanak** (خدمة الدار). فالباسكية، الأفعال غالباً كتجي فشكل **participio** (`-tu`، `-i`، `-n`)، وهو الشكل ديال "القاموس": *garbitu*، *prestatu*، *jaso*…
+فهاد الدرس غادي تتعلم الأفعال الأساسية باش تهضر على **etxeko lanak** (خدمة الدار). فالباسكية، الأفعال غالباً كتجي فشكل **partizipioa** (`-tu`، `-i`، `-n`)، وهو الشكل ديال "القاموس": *garbitu*، *prestatu*، *jaso*…
 
 ## الأفعال المهمين
 
@@ -126,7 +126,7 @@ exercises:
 - **astean behin** — مرة فالسيمانة
 - **astean bitan / hirutan** — جوج / تلاتة ديال المرات فالسيمانة
 - **noizean behin** — مرة مرة
-- **inoiz ez** — عمرّ
+- **inoiz ez** — حتى مرة / عمري ما
 
 > *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — فدارنا كندوّز الحديدة مرة فالسيمانة، ولكن كننقّي الكوزينة كل نهار.
 

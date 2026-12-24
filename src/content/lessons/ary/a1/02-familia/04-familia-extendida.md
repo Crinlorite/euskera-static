@@ -14,9 +14,9 @@ exercises:
   type: match-pairs
   pairs:
   - eu: osaba
-    es: عمّي / خالي
+    es: عمّ / خال
   - eu: izeba
-    es: عمّتي / خالتي
+    es: عمّة / خالة
   - eu: lehengusu
     es: ولد العم / ولد الخال
   - eu: lehengusina
@@ -73,8 +73,8 @@ exercises:
 |---|---|
 | *aitaginarreba* | الحمو |
 | *amaginarreba* | الحماة |
-| *koinatu* | النسيب |
-| *koinata* | النسيبة |
+| *koinatu* | النسيب (خو الراجل/المرا) |
+| *koinata* | النسيبة (خت الراجل/المرا) |
 | *errain* | الكنّة (مرات الولد) |
 | *suhi* | النسيب (راجل البنت) |
 

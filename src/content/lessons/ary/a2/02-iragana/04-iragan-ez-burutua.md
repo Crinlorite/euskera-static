@@ -28,7 +28,7 @@ exercises:
   options:
   - '"Irakurri nuen" = قريت (حدث سالي)؛ "irakurtzen nuen" = كنت كنقرا (عادة)'
   - ما كاين حتى فرق
-  - '"Irakurri nuen" = كنت كنقرا؛ "irakurtzen nuen" = عمرني قريت'
+  - '"Irakurri nuen" = كنت كنقرا؛ "irakurtzen nuen" = يالاه قريت'
   - '"Irakurri nuen" حاضر، "irakurtzen nuen" ماضي'
   answer: 0
   explanation: 'هادي هي المقابلة الأساسية ديال A2: partizipioa = حدث محدد؛ -tzen + مساعد فالماضي = عادة ولا حاجة كانت جارية.'
@@ -56,11 +56,11 @@ exercises:
   - eu: joaten ginen
     es: كنا كنمشيو (عادة)
   - eu: irakasle nintzen
-    es: كان أستاذ
+    es: كنت أستاذ
   - eu: jaten ari nintzen
-    es: كنت كناكل (دابا داك الساعة)
+    es: كنت كناكل (ديك الساعة)
   - eu: lanean ari ginen
-    es: كنا كنخدمو (داك الساعة)
+    es: كنا كنخدمو (ديك الساعة)
   - eu: txikitan
     es: ملي كنت صغير
   - eu: garai hartan
@@ -72,16 +72,16 @@ exercises:
   pairs:
     - { eu: "Joan nintzen", es: "مشيت (مرة)" }
     - { eu: "Joaten nintzen", es: "كنت كنمشي (عادة)" }
-    - { eu: "Joan naiz", es: "مشيت" }
-    - { eu: "Joaten ari nintzen", es: "كنت ماشي (داك الساعة)" }
+    - { eu: "Joan naiz", es: "يالاه مشيت (اليوم)" }
+    - { eu: "Joaten ari nintzen", es: "كنت غادي (ديك الساعة)" }
     - { eu: "Bizi nintzen Bilbon", es: "كنت ساكن فـ Bilbao" }
     - { eu: "Bilbora joan nintzen atzo", es: "مشيت لـ Bilbao البارح" }
 ---
 
 الماضي **الناقص** فالباسكية (*iragan ez-burutua*) كيقابل تقريبا "كنت كناكل / كنت ساكن / كنت كنمشي / كنت كنخدم" فالدارجة. كيصلح باش تحكي:
 
-- **العادات ديال الماضي** (شنو كنت كدير ديما).
-- **الوصف** (كيفاش كان، فين كنت ساكن، شنو كان عندك).
+- **العادات ديال الماضي** (شنو كنتي كدير ديما).
+- **الوصف** (كيفاش كان، فين كنتي ساكن، شنو كان عندك).
 - **حوايج كانت جارية** وكتكون خلفية لحاجة أخرى وقعات مرة وحدة.
 
 ## القاعدة
@@ -104,7 +104,7 @@ exercises:
 | الضمير | الناقص | الدارجة |
 |---|---|---|
 | ni | *…tzen* **nintzen** | أنا كنت كنمشي |
-| zu | *…tzen* **zinen** | نتا كنت كتمشي |
+| zu | *…tzen* **zinen** | نتا كنتي كتمشي |
 | hura | *…tzen* **zen** | كان كيمشي |
 | gu | *…tzen* **ginen** | كنا كنمشيو |
 | zuek | *…tzen* **zineten** | نتوما كنتو كتمشيو |
@@ -112,20 +112,20 @@ exercises:
 
 > *Garai hartan Donostian **bizi nintzen**.* — فداك الوقت كنت ساكن فـ San Sebastián.
 >
-> رد البال: *bizi* كتستعمل بلا *-tzen* (*bizi naiz* → *bizi nintzen*، كنت ساكن)، و"كان" هي غير *nintzen* (*irakasle nintzen*، كنت أستاذ).
+> رد البال: *bizi* كتستعمل بلا *-tzen* (*bizi naiz* → *bizi nintzen*، كنت ساكن)، و"كنت" هي غير *nintzen* (*irakasle nintzen*، كنت أستاذ).
 
 ## التصريف مع المساعد NOR-NORK (الأفعال المتعدية)
 
 | الضمير | الناقص | الدارجة |
 |---|---|---|
 | nik | *…tzen* **nuen** | أنا كنت كندير |
-| zuk | *…tzen* **zenuen** | نتا كنت كدير |
+| zuk | *…tzen* **zenuen** | نتا كنتي كدير |
 | hark | *…tzen* **zuen** | هو/هي كان كيدير |
 | guk | *…tzen* **genuen** | كنا كنديرو |
 | zuek | *…tzen* **zenuten** | نتوما كنتو كديرو |
 | haiek | *…tzen* **zuten** | كانو كيديرو |
 
-> *Aitak afari berezia **prestatzen zuen** igandero.* — الباباه كان كيوجد عشا خاص كل حد.
+> *Aitak afari berezia **prestatzen zuen** igandero.* — الواليد كان كيوجد عشا خاص كل حد.
 
 ## Burutua ولا ez-burutua: المقابلة الأساسية
 
@@ -145,7 +145,7 @@ exercises:
 
 ## جانب الاستمرار: *ari nintzen*
 
-باش تقول "كنت كندير (داك الساعة)" كتخدم بالتركيب ديال **ari**:
+باش تقول "كنت كندير (ديك الساعة)" كتخدم بالتركيب ديال **ari**:
 
 > **-tzen + ari + izan فالماضي** (NOR)
 
@@ -154,7 +154,7 @@ exercises:
 | كنت كناكل | *Jaten **ari nintzen*** |
 | كنا كنخدمو | *Lanean **ari ginen*** |
 | كانت كتصب الشتا | *Euria **ari zuen*** |
-| شنو كنت كدير؟ | *Zer **ari zinen** egiten?* |
+| شنو كنتي كدير؟ | *Zer **ari zinen** egiten?* |
 
 > بحال فالحاضر *ari naiz*، فالماضي *ari nintzen*. كيصلح باش توري بلي الحاجة كانت **جارية** فوقت محدد.
 
@@ -186,4 +186,4 @@ exercises:
 2. **ما تترجمش حرفيا "كنت كنكون"**: فالباسكية الناقص كيغطي بزاف ديال الاستعمالات ديال الماضي الوصفي، بلا ما تزيد *ari*.
 3. **المساعد هو نفسو** اللي مع partizipio (*nintzen, nuen*)؛ غير الشكل ديال الفعل الرئيسي اللي كيتبدل.
 
-> **الخلاصة العملية:** إلا كانت الجملة كتجاوب على "شنو وقع؟" → *partizipio + مساعد* (burutua). إلا كانت كتجاوب على "شنو كنت كدير ديما؟" ولا "كيفاش كان؟" → *-tzen + مساعد فالماضي* (ez-burutua). إلا كانت كتجاوب على "شنو كنت كدير فداك الوقت بالضبط؟" → *-tzen ari + izan فالماضي* (puntukaria).
+> **الخلاصة العملية:** إلا كانت الجملة كتجاوب على "شنو وقع؟" → *partizipio + مساعد* (burutua). إلا كانت كتجاوب على "شنو كنتي كدير ديما؟" ولا "كيفاش كان؟" → *-tzen + مساعد فالماضي* (ez-burutua). إلا كانت كتجاوب على "شنو كنتي كدير فداك الوقت بالضبط؟" → *-tzen ari + izan فالماضي* (puntukaria).

@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: شنو كتعني "Birziklatu behar dugu"؟
   options:
-  - خاصنا نعاودو التدوير
+  - خاصنا نريسيكليو
   - خاصنا نطيبو
   - خاصنا نجريو
   - خاصنا نرتاحو
   answer: 0
-  explanation: '*Birziklatu* = نعاودو التدوير. *Behar dugu* = خاصنا.'
+  explanation: '*Birziklatu* = نريسيكليو. *Behar dugu* = خاصنا.'
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" كتعني…'
@@ -58,7 +58,7 @@ exercises:
   - eu: barazkiak
     es: الخضرة
   - eu: fruta
-    es: الفاكية
+    es: الفواكه
   - eu: ingurumena
     es: البيئة
   - eu: kutsadura
@@ -66,7 +66,7 @@ exercises:
   - eu: zaborra
     es: الزبل
   - eu: birziklatu
-    es: عاود التدوير
+    es: ريسيكلي
   - eu: edukiontzia
     es: الحاوية ديال الزبل
   - eu: berreskuratu
@@ -108,7 +108,7 @@ exercises:
 | تمشى / تسارا | *paseatu* / *ibili* |
 | جري | *korrika egin* |
 | سير بالبيكالة | *bizikletaz ibili* |
-| كول الفاكية والخضرة | *fruta eta barazkiak jan* |
+| كول الفواكه والخضرة | *fruta eta barazkiak jan* |
 | شرب الما | *ura edan* |
 | نعس مزيان | *ondo lo egin* |
 | كمي | *erre* |
@@ -133,7 +133,7 @@ exercises:
 | بزاف دالمرات | *Askotan* |
 | مرة مرة | *Batzuetan* |
 | قليل | *Gutxitan* |
-| عمر | *Inoiz ez* |
+| عمرني / حتى مرة | *Inoiz ez* |
 
 ## البيئة — *ingurumena*
 
@@ -143,7 +143,7 @@ exercises:
 | الطبيعة | *natura* |
 | التلوث | *kutsadura* |
 | الزبل | *zaborra* |
-| عاود التدوير | *birziklatu* |
+| ريسيكلي | *birziklatu* |
 | نقص | *gutxitu* / *murriztu* |
 | عاود استعمل | *berrerabili* |
 | طاقة متجددة | *energia berriztagarria* |
@@ -162,7 +162,7 @@ exercises:
 
 ## جمل مفيدة باش تعطي رأيك
 
-- *Garrantzitsua da birziklatzea.* — مهم نعاودو التدوير.
+- *Garrantzitsua da birziklatzea.* — مهم نريسيكليو.
 - *Komeni da kirola egitea.* — مزيان دير الرياضة.
 - *Beharrezkoa da kutsadura gutxitzea.* — ضروري ننقصو التلوث.
 - *Ez dut uste plastikoa ona denik.* — ما كنظنش البلاستيك مزيان.

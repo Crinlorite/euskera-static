@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Euria ari du" معناها…'
   options:
-  - كاتشتا دابا
-  - غادي تشتا
-  - شتات البارح
+  - كطيح الشتا دابا
+  - غادي طيح الشتا
+  - طاحت الشتا البارح
   - حبسات الشتا
   answer: 0
-  explanation: '*Ari du* مع ظواهر الجو = كاتوقع دابا: euria ari du (كاتشتا)، elurra ari du (كاطيح الثلج).'
+  explanation: '*Ari du* مع ظواهر الجو = كاتوقع دابا: euria ari du (كطيح الشتا)، elurra ari du (كاطيح الثلج).'
 - id: ex-a2-et4-mc2
   type: multiple-choice
   prompt: 'النشرة الجوية كاتقول: "Bihar eguzkia aterako da". شنو كايتسناك غدا؟'
@@ -43,7 +43,7 @@ exercises:
   explanation: '*Zenbat gradu daude?* = شحال من درجة كاينة؟ الأخرين كايسولو على الثمن، الساعة والعمر.'
 - id: ex-a2-et4-fb1
   type: fill-in-blank
-  prompt: غدا غادي تشتا = bihar euria ___ du.
+  prompt: غدا غادي طيح الشتا = bihar euria ___ du.
   answers:
   - egingo
   explanation: 'النشرة كاتستعمل *egin* فالمستقبل: euria/elurra **egingo du**. رد البال: فالباسكية الجو "كايدير" الشتا.'
@@ -86,14 +86,14 @@ exercises:
   - eu: iragarpena
     es: التوقعات / النشرة الجوية
   - eu: zaparrada
-    es: التبروري (شتا قوية وقصيرة)
+    es: الزخّة ديال الشتا (شتا قوية وقصيرة)
 - id: ex-a2-et4-mp
   type: match-pairs
   pairs:
   - eu: Euria ari du
-    es: كاتشتا (دابا)
+    es: كطيح الشتا (دابا)
   - eu: Euria egingo du
-    es: غادي تشتا (توقعات)
+    es: غادي طيح الشتا (توقعات)
   - eu: Eguzkia aterako da
     es: غادي تخرج الشمس
   - eu: Haizea dabil
@@ -104,7 +104,7 @@ exercises:
     es: الجو مغيّم
 ---
 
-فبلاد فين يقدر يكون الشمس، تشتا وترجع الشمس فنفس الصباح، **الهضرة على الجو رياضة وطنية**. وفيها جوج فوايد: المفردات ديال *eguraldia* هي أحسن بلاصة باش تتمرن على المستقبل اللي عاد تعلمتي، حيت التوقعات ديما كاتقال بـ *geroaldia*.
+فبلاد فين يقدر يكون الشمس، طيح الشتا وترجع الشمس فنفس الصباح، **الهضرة على الجو رياضة وطنية**. وفيها جوج فوايد: المفردات ديال *eguraldia* هي أحسن بلاصة باش تتمرن على المستقبل اللي عاد تعلمتي، حيت التوقعات ديما كاتقال بـ *geroaldia*.
 
 ## المفردات الأساسية
 
@@ -117,7 +117,7 @@ exercises:
 | الريح | *haizea* |
 | الضباب | *lainoa* |
 | السحاب | *hodeiak* |
-| التبروري | *zaparrada* |
+| الزخّة ديال الشتا | *zaparrada* |
 | درجة الحرارة | *tenperatura* |
 | الدرجات | *graduak* |
 | التوقعات | *iragarpena* |
@@ -126,9 +126,9 @@ exercises:
 
 | الوقت | التركيب | مثال |
 |---|---|---|
-| **دابا بالضبط** | الظاهرة + ***ari du*** | *Euria **ari du**.* — كاتشتا. |
+| **دابا بالضبط** | الظاهرة + ***ari du*** | *Euria **ari du**.* — كطيح الشتا. |
 | **بشكل عام / اليوم** | الظاهرة + ***egiten du*** | *Hotz handia **egiten du**.* — كاين برد بزاف. |
-| **التوقعات (المستقبل)** | الظاهرة + ***egingo du*** | *Bihar euria **egingo du**.* — غدا غادي تشتا. |
+| **التوقعات (المستقبل)** | الظاهرة + ***egingo du*** | *Bihar euria **egingo du**.* — غدا غادي طيح الشتا. |
 
 قطع أخرى عندها الفعل ديالها:
 
@@ -152,7 +152,7 @@ exercises:
 
 > *«Gaur, goizean **lainoa** izango dugu kostaldean, baina eguerdirako **eguzkia aterako da**. Arratsaldean **hodeiak** iritsiko dira mendebaldetik eta gauean **euria egingo du**, batez ere Bizkaian. Tenperaturak **behera egingo du**: 22 gradutik 16ra. Bihar, **haizea ibiliko da** eta **zaparradak** izango ditugu han-hemenka.»*
 
-(ضباب فالصباح فالساحل، الشمس فالنهار، سحاب جاي من الغرب، شتا فالليل، الحرارة كاتنقص، وغدا ريح وتبروري هنا وهنا — المنيو الأطلسي الكلاسيكي. 😄)
+(ضباب فالصباح فالساحل، الشمس فوسط النهار، سحاب جاي من الغرب، شتا فالليل، الحرارة كاتنقص، وغدا ريح وزخّات ديال الشتا هنا وهنا — المنيو الأطلسي الكلاسيكي. 😄)
 
 ## حوار: البرنامج مربوط بالسما
 

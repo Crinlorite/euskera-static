@@ -76,7 +76,7 @@ exercises:
   - eu: mundu zabaleko handiena
     es: الأكبر فالعالم
   - eu: denetan onena
-    es: الأحسن فكلشي
+    es: الأحسن فيهم كاملين
   - eu: lagun guztietan altuena
     es: الأطول بين الصحاب
   - eu: gehien gustatzen zaidana
@@ -163,7 +163,7 @@ exercises:
 |---|---|
 | الأطول فالقسم | *Klaseko **altuena*** |
 | الأسرع فالعالم | *Munduko **azkarrena*** |
-| الأحسن فكلشي | *Denetan **onena*** / *Guztietan **onena*** |
+| الأحسن فيهم كاملين | *Denetan **onena*** / *Guztietan **onena*** |
 | أخيب نهار فالأيام | *Egunetan **txarrena*** |
 
 > *Klaseko ikasle **azkarrena** da.* — هو أسرع تلميذ فالقسم.

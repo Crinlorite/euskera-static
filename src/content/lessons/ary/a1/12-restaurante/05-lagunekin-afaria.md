@@ -47,7 +47,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
-  explanation: '*Bederatzietan* — "مع التسعود" (حالة inesivo فالجمع مع الساعات).'
+  explanation: '*Bederatzietan* — "مع التسعود" (الحالة NON (inesiboa) فالجمع مع الساعات).'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -83,7 +83,7 @@ exercises:
   - eu: Bigarrenerako
     es: الطبق الثاني
   - eu: Postrerako
-    es: الديسير
+    es: فالديسير
   - eu: Edateko
     es: باش نشربو
   - eu: Kontua, mesedez
@@ -92,7 +92,7 @@ exercises:
     es: بالصحة والراحة!
 ---
 
-دابا عندك كاع الطرف: أنواع الريسطورات، المينو، الطلب، الخلاص. يالاه نجمعوهم فعشا مع الصحاب: نظمو الموعد، طلبو، وساليو الليلة.
+دابا عندك كاع الطرف: أنواع الريسطورانات، المينو، الطلب، الخلاص. يالاه نجمعوهم فعشا مع الصحاب: نظمو الموعد، طلبو، وساليو الليلة.
 
 ## 1. نتلاقاو باش نتعشاو
 

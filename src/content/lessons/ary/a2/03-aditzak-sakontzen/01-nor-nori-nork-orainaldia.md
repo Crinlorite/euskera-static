@@ -140,7 +140,7 @@ exercises:
 | dit | **dizkit** | ـهولي / ـهملي |
 | digute | **dizkigute** | ـهولنا / ـهملنا |
 
-> *Eman dizkizut bi liburuak.* — عطيتك جوج كتوبا.
+> *Eman dizkizut bi liburuak.* — عطيتك الكتوبة بجوج.
 
 ## وطبعا، الـ **NORK** فيه -k
 

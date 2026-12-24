@@ -22,7 +22,7 @@ exercises:
   explanation: '*Pasahitza* = كلمة السر (pasa + hitza، "كلمة الدوزان"). المصيبة الرقمية اللي كتوقع للكل.'
 - id: ex-a2-ge4-mc2
   type: multiple-choice
-  prompt: كيفاش تطلب كود الويفي فشي قهوة؟
+  prompt: كيفاش تطلب كود الويفي فشي بار؟
   options:
   - Wifia hondatuta dago?
   - Zein da wifiaren pasahitza?

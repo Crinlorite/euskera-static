@@ -22,7 +22,7 @@ exercises:
   type: fill-in-blank
   prompt: "جدودي = nire ___."
   answers: ["aitona-amonak", "aiton-amonak"]
-  explanation: "\"Aitona-amonak\" كتجمع aitona + amona فالجمع — هادي طريقة معروفة فالباسكية باش تهضر على الزوج."
+  explanation: "\"Aitona-amonak\" كتجمع aitona + amona فالجمع — هادي طريقة معروفة فالباسكية باش تهضر على جوج د الناس اللي كيجيو مع بعض."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" هي...'
@@ -51,7 +51,7 @@ exercises:
 
 الباسكية عندها طريقة زوينة باش تهضر على زوج ولا مجموعة من نفس النوع: كتجمع الكلمتين فالجمع:
 
-- **anai-arrebak** — الخوت والخوتات
+- **anai-arrebak** — الخوت والخواتات
 - **aitona-amonak** — الجدود
 - **seme-alabak** — الولاد والبنات
 

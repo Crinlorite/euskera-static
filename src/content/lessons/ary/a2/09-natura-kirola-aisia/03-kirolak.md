@@ -37,7 +37,7 @@ exercises:
   explanation: "*Entrenatu* = تدرب؛ وكيمشي مع NOR: entrenatzen naiz. *Astean bitan* = جوج مرات ف السيمانة."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: "كانعرف نعوم مزيان بزاف = nahiko ondo ___ dakit."
+  prompt: "كانعرف نعوم لا باس = nahiko ondo ___ dakit."
   answers: ["igeri", "igerian"]
   explanation: "*Igeri egin* = عام؛ مع *jakin*: igeri dakit (كانعرف نعوم)؛ وحتى *igerian dakit*. بحال *hitz egiten dakit* — المهارات كاتقال ب JAKIN."
 - id: ex-a2-na3-fc

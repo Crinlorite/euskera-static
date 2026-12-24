@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Handiegia da" معناها بلي الحوايج…'
   options:
-  - غالية بزاف
-  - كبيرة بزاف
+  - غالية كثر من اللازم
+  - كبيرة كثر من اللازم
   - زوينة بزاف
-  - صغيرة بزاف
+  - صغيرة كثر من اللازم
   answer: 1
-  explanation: '*-egi* ديال الوحدة 04 (gehiegi/gutxiegi) مستعمل مع القياس: handi**egi**a = كبير بزاف؛ txiki**egi**a = صغير بزاف.'
+  explanation: '*-egi* ديال الوحدة 04 (gehiegi/gutxiegi) مستعمل مع القياس: handi**egi**a = كبير كثر من اللازم؛ txiki**egi**a = صغير كثر من اللازم.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "بغيتي ترجع شي حاجة وتاخد فلوسك. كتقول…"
@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "واش نقدر نقيس هاد السروال؟ = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba"]
-  explanation: "*Probatu* = قاس (الحوايج). مع ahalera: probatu **ditzaket** ولا، بالجدر، **proba ditzaket** (الجمع: \"praka\" كتجي فالجمع فالباسكية، بحال \"les pantalons\" ولا \"des lunettes\" فالفرنسية)."
+  explanation: "*Probatu* = قاس (الحوايج). مع ahalera: probatu **ditzaket** ولا، بالجدر، **proba ditzaket** (الجمع: \"praka\" كتجي فالجمع فالباسكية، بحال \"los pantalones\" فالإسبانيولية)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: جاني صغير؛ بغيت نبدلو = txikia geratzen zait; ___ nahi dut.
@@ -58,8 +58,8 @@ exercises:
     - { eu: "probagela", es: "بلاصة القياس" }
     - { eu: "neurria / talla", es: "القياس (التاي)" }
     - { eu: "ondo geratzen zait", es: "جاني مزيان" }
-    - { eu: "txikiegia", es: "صغير بزاف" }
-    - { eu: "handiegia", es: "كبير بزاف" }
+    - { eu: "txikiegia", es: "صغير كثر من اللازم" }
+    - { eu: "handiegia", es: "كبير كثر من اللازم" }
     - { eu: "aldatu", es: "بدّل" }
     - { eu: "itzuli", es: "رجّع" }
     - { eu: "dirua itzuli", es: "رجّع الفلوس" }
@@ -85,7 +85,7 @@ exercises:
     es: فيه عيب
 ---
 
-الشرا راك عارفو من A1. هاد الدرس هو **المستوى 2 ديال الحانوت**: تقيس الحوايج، تتعارك مع القياسات و — الباطرون الأخير — **تبدل ولا ترجع** بلا ما تعرق. مع جوج صحاب قدام خدامين: *-egi* (بزاف) و NOR-NORI (*geratzen zait*).
+الشرا راك عارفو من A1. هاد الدرس هو **المستوى 2 ديال الحانوت**: تقيس الحوايج، تتعارك مع القياسات و — الباطرون الأخير — **تبدل ولا ترجع** بلا ما تعرق. مع جوج صحاب قدام خدامين: *-egi* (كثر من اللازم) و NOR-NORI (*geratzen zait*).
 
 ## فبلاصة القياس
 
@@ -96,7 +96,7 @@ exercises:
 | القياس | *neurria / talla* |
 | شمن قياس كتلبس؟ | *Zein neurri erabiltzen duzu?* |
 | جاني مزيان / ما جانيش | *Ondo / gaizki geratzen zait* |
-| كبير / صغير بزاف | *Handiegia / txikiegia* |
+| كبير / صغير كثر من اللازم | *Handiegia / txikiegia* |
 | واش عندكم بلون آخر؟ | *Beste kolore batean baduzue?* |
 | وبقياس كبر شوية؟ | *Eta neurri bat handiagoan?* |
 

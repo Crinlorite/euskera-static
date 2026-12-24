@@ -37,7 +37,7 @@ exercises:
   prompt: 'فرّق: "askotan" و "behin". شنو كيعنيو؟'
   options:
   - askotan = مرة وحدة؛ behin = بزاف ديال المرات
-  - askotan = عمرو؛ behin = ديما
+  - askotan = حتى مرة؛ behin = ديما
   - askotan = بزاف ديال المرات؛ behin = مرة وحدة
   - بجوج عندهم نفس المعنى
   answer: 2
@@ -90,7 +90,7 @@ exercises:
   - eu: gaur goizean
     es: هاد الصباح / اليوم فالصباح
   - eu: gaur eguerdian
-    es: اليوم فالقيلولة (نص النهار)
+    es: اليوم فنص النهار
   - eu: gaur arratsaldean
     es: هاد العشية
   - eu: gaur gauean
@@ -135,7 +135,7 @@ exercises:
 | الباسكية | الدارجة |
 |---|---|
 | *gaur goizean* | هاد الصباح / اليوم فالصباح |
-| *gaur eguerdian* | اليوم فالقيلولة (نص النهار) |
+| *gaur eguerdian* | اليوم فنص النهار |
 | *gaur arratsaldean* | هاد العشية |
 | *gaur gauean* | هاد الليلة |
 | *atzo goizean* | البارح فالصباح |
@@ -154,7 +154,7 @@ exercises:
 | *hiru aldiz* | تلاتة ديال المرات |
 | *askotan* | بزاف ديال المرات، غالبا |
 | *batzuetan* | شي مرات |
-| *inoiz ez* | عمرو |
+| *inoiz ez* | حتى مرة |
 | *gaur goizetik* | من هاد الصباح |
 | *aste honetan* | هاد السيمانة |
 | *hilabete honetan* | هاد الشهر |
@@ -167,7 +167,7 @@ exercises:
 >
 > *Gaur oso berandu esnatu naiz.* — اليوم فقت معطل بزاف.
 >
-> *Gaur eguerdian etxean bazkaldu dut.* — اليوم فالقيلولة تغديت فالدار.
+> *Gaur eguerdian etxean bazkaldu dut.* — اليوم فنص النهار تغديت فالدار.
 >
 > *Aste honetan bi aldiz egon naiz zinean.* — هاد السيمانة مشيت للسينما جوج مرات.
 

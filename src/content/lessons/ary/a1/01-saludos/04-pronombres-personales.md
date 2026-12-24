@@ -84,7 +84,7 @@ exercises:
 باش تنفي، كتحط **ez** قبل الفعل:
 
 - *Ni ez naiz Egoitz.* — أنا ماشي Egoitz.
-- *Hau ez da nire kalea.* — هادا ماشي الزنقة ديالي.
+- *Hau ez da nire kalea.* — هادي ماشي الزنقة ديالي.
 - *Gu ez gara ikasleak.* — حنا ماشي طلبة.
 
 ## النموذج الكامل

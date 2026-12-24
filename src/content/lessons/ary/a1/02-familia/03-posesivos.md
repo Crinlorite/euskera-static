@@ -62,7 +62,7 @@ exercises:
 
 جمع داكشي اللي تعلمتي باش توصف العائلة ديالك:
 
-- *Nire aita Mattin da.* — باّ سميتو Mattin.
+- *Nire aita Mattin da.* — بّا سميتو Mattin.
 - *Zure ama nongoa da?* — منين مّك؟
-- *Bere arreba Donostiakoa da.* — ختو/ختها من Donostia.
+- *Bere arreba Donostiakoa da.* — ختو من Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — جدودنا ساكنين فـ Bilbao.

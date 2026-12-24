@@ -113,7 +113,7 @@ exercises:
 | أنا عارض عليك | ***Gonbidatzen zaitut*** |
 | أنا اللي نخلص | ***Nire kontu*** |
 
-> **تريك:** أطبع طريقة بين الصحاب هي غير المستقبل فسؤال: *Kafe bat hartuko dugu?* (نشربو شي قهوة؟)، *Mendira joango gara larunbatean?* (نمشيو للجبل نهار السبت؟).
+> **تريك:** الطريقة الطبيعية كثر بين الصحاب هي غير المستقبل فسؤال: *Kafe bat hartuko dugu?* (نشربو شي قهوة؟)، *Mendira joango gara larunbatean?* (نمشيو للجبل نهار السبت؟).
 
 ## تواعد: فين وفوقاش
 

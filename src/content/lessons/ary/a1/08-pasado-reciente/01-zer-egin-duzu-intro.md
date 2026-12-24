@@ -21,7 +21,7 @@ exercises:
   - شنو غادي دير غدا؟
   - شحال فالساعة؟
   answer: 1
-  explanation: '"Egin" هو الـ partizipio ديال "دار"؛ "duzu" هي الشكل ديال ukan لـ "نتا". مجموعين = "درتي".'
+  explanation: '"Egin" هو الـ partizipio ديال "دار"؛ "duzu" هو الشكل ديال ukan لـ "نتا". مجموعين = "درتي".'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'قارن: "egunero gosaltzen dut" و "gaur gosaldu dut". شنو الفرق؟'
@@ -31,16 +31,16 @@ exercises:
   - التانية ماشي صحيحة
   - بجوج عندهم نفس المعنى
   answer: 1
-  explanation: 'هادي هي الساروت: partizipio + auxiliar بلا -tzen هو الماضي القريب. مع -tzen كيولي عادة.'
+  explanation: 'هادي هي الساروت: partizipio + المساعد بلا -tzen هو الماضي القريب. مع -tzen كيولي عادة.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: كليت = jan ___ (auxiliar ديال "أنا + مفعول").
+  prompt: كليت = jan ___ (المساعد ديال "أنا + مفعول").
   answers:
   - dut
   explanation: '"Jan" (كلا) فعل متعدي: كياخد ukan. "أنا" → *dut*. النتيجة: *jan dut* (كليت).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: مشيت = joan ___ (auxiliar ديال "أنا" بلا مفعول).
+  prompt: مشيت = joan ___ (المساعد ديال "أنا" بلا مفعول).
   answers:
   - naiz
   explanation: '"Joan" (مشى) فعل لازم: كياخد izan. "أنا" → *naiz*. النتيجة: *joan naiz* (مشيت).'
@@ -79,7 +79,7 @@ exercises:
 
 ## القاعدة ساهلة بزاف
 
-> **Partizipioa + auxiliar (izan ولا ukan)**
+> **Partizipioa + المساعد (izan ولا ukan)**
 
 إلا قارنتيها مع العادة اللي شفتي فالوحدة اللي فاتت، الحاجة الوحيدة اللي كتبدل هي أن الفعل كيجي **بلا -tzen / -ten**:
 
@@ -102,13 +102,13 @@ exercises:
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — خدمت، ومن بعد مشيت للسينما.
 
-رد البال للشكلين: **lan egin dut** (بـ *dut* حيت "خدم" كياخد مفعول فالباسكية) و **joan naiz** (بـ *naiz* حيت "مشى" ما كياخدش مفعول؛ ir).
+رد البال للشكلين: **lan egin dut** (بـ *dut* حيت "خدم" كياخد مفعول فالباسكية) و **joan naiz** (بـ *naiz* حيت "مشى" ما كياخدش مفعول).
 
-## جوج auxiliares — مراجعة سريعة
+## جوج المساعدين — مراجعة سريعة
 
 ### مع izan (NOR) — naiz / zara / da / gara / zarete / dira
 
-| الضمير | Auxiliar | مثال |
+| الضمير | المساعد | مثال |
 |---|---|---|
 | ni (أنا) | naiz | *joan **naiz*** (مشيت) |
 | zu (نتا) | zara | *etorri **zara*** (جيتي) |
@@ -119,7 +119,7 @@ exercises:
 
 ### مع ukan (NOR-NORK) — dut / duzu / du / dugu / duzue / dute
 
-| الضمير | Auxiliar | مثال |
+| الضمير | المساعد | مثال |
 |---|---|---|
 | nik (أنا) | dut | *jan **dut*** (كليت) |
 | zuk (نتا) | duzu | *ikusi **duzu*** (شفتي) |
@@ -138,4 +138,4 @@ exercises:
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **الخلاصة:** السر كامل هو تعرف شمن auxiliar كياخد كل فعل (غادي نشوفوه فجوج الدروس الجايين) وتخلي الـ partizipio بلا علامة العادة *-tzen/-ten*.
+> **الخلاصة:** السر كامل هو تعرف شمن مساعد كياخد كل فعل (غادي نشوفوه فجوج الدروس الجايين) وتخلي الـ partizipio بلا علامة العادة *-tzen/-ten*.

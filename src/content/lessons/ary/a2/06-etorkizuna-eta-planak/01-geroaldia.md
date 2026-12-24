@@ -18,9 +18,9 @@ exercises:
   - البارح مشيت لبلباو
   - غدا غادي نمشي لبلباو
   - ديما كنمشي لبلباو
-  - أنا ماشي دابا لبلباو
+  - أنا غادي دابا لبلباو
   answer: 1
-  explanation: '*Joango naiz* = غادي نمشي. المستقبل كيتكوّن من الـparticipe + *-go* (joan → joango) والفعل المساعد فالحاضر.'
+  explanation: '*Joango naiz* = غادي نمشي. المستقبل كيتكوّن من partizipioa + *-go* (joan → joango) والفعل المساعد فالحاضر.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
   prompt: "شنو هو المستقبل الصحيح ديال \"egin\" (دار)؟"
@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "الـparticipes اللي كيساليو بـ *-n* كياخدو *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (*Eginen*، الشكل ديال نافارا وإيبارالدي، حتى هي صحيحة ف batua؛ فهاد الكورس كنتمرنو على *egingo*، اللي منتشرة كتر.)"
+  explanation: "partizipioak اللي كيساليو بـ *-n* كياخدو *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (*Eginen*، الشكل ديال نافارا وإيبارالدي، حتى هي صحيحة ف batua؛ فهاد الكورس كنتمرنو على *egingo*، اللي منتشرة كتر.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'كمّل: "Datorren urtean 30 urte ___ ditut."'
@@ -46,13 +46,13 @@ exercises:
   prompt: غادي نشري الخبز = ogia ___ dut. (erosi)
   answers:
   - erosiko
-  explanation: 'الـparticipe اللي كيسالي بـ *-i* → *-iko*: erosi → eros**iko**. الكلمة اللي بين القوسين كتعطيك الفعل فالـparticipe.'
+  explanation: 'partizipioa اللي كيسالي بـ *-i* → *-iko*: erosi → eros**iko**. الكلمة اللي بين القوسين كتعطيك الفعل فـ partizipioa.'
 - id: ex-a2-et1-fb2
   type: fill-in-blank
   prompt: غدا غادي نكون فالدار = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
-  explanation: 'Egon → ego**ngo** (participe بـ -n + go). مع *egon* الفعل المساعد هو NOR: egongo naiz، egongo da…'
+  explanation: 'Egon → ego**ngo** (partizipioa بـ -n + go). مع *egon* الفعل المساعد هو NOR: egongo naiz، egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards
   cards:
@@ -101,11 +101,11 @@ exercises:
     es: bukatuko (غادي يكمّل)
 ---
 
-حتى لدابا كنتي كتعرف تهضر على الحاضر والماضي. هاد الوحدة كتحل الباب التالت: **المستقبل** (*geroaldia*). الخبر المزيان: إلا كنتي متحكم فالـparticipes (وراك متحكم فيهم من A1!)، المستقبل تقريبا هدية — كيتبنى **على الـparticipe**، بلا أشكال جديدة ديال الفعل المساعد.
+حتى لدابا كنتي كتعرف تهضر على الحاضر والماضي. هاد الوحدة كتحل الباب التالت: **المستقبل** (*geroaldia*). الخبر المزيان: إلا كنتي متحكم فـ partizipioak (وراك متحكم فيهم من A1!)، المستقبل تقريبا هدية — كيتبنى **على partizipioa**، بلا أشكال جديدة ديال الفعل المساعد.
 
 ## القاعدة
 
-> **participe + -ko / -go + الفعل المساعد فالحاضر**
+> **partizipioa + -ko / -go + الفعل المساعد فالحاضر**
 
 | الدارجة | الباسكية | كيفاش كيتركب |
 |---|---|---|
@@ -115,11 +115,11 @@ exercises:
 | غادي نشوفوها | *ikusiko dugu* | ikusi + **-ko** + dugu |
 | غادي يوصل | *helduko da* | heldu + **-ko** + da |
 
-**الفعل المساعد ما كيتبدلش**: هو نفس *naiz/da/dut/dugu…* ديال ديما. الجديد غير اللاحقة ديال الـparticipe.
+**الفعل المساعد ما كيتبدلش**: هو نفس *naiz/da/dut/dugu…* ديال ديما. الجديد غير اللاحقة ديال partizipioa.
 
 ## -ko ولا -go؟ القاعدة الوحيدة اللي خاصك تحفظ
 
-| الـparticipe كيسالي بـ… | اللاحقة | أمثلة |
+| partizipioa كيسالي بـ… | اللاحقة | أمثلة |
 |---|---|---|
 | **-n** | **-go** (الـn كتبقى) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | حرف علة ولا حرف آخر (الباقي) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
@@ -140,7 +140,7 @@ exercises:
 
 > *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — غدا الصباح غادي ندير الرياضة، ومن بعد غادي نتغدى مع صحابي.
 >
-> *Datorren astean amona **ikusiko dugu**.* — السيمانة الجاية غادي نشوفو جدّة.
+> *Datorren astean amona **ikusiko dugu**.* — السيمانة الجاية غادي نشوفو الجدّة.
 >
 > *Ez kezkatu, garaiz **helduko gara**.* — ما تخافش، غادي نوصلو فالوقت.
 >
@@ -158,4 +158,4 @@ exercises:
 
 ## حيلة للمراجعة
 
-المستقبل فالباسكية بحال "غادي + فعل" فالدارجة من جهة وحدة: **ما محتاجش تتعلم تصريفات جديدة**، غير القطعة *-ko/-go*. إلا شكّيتي، فكّر فالـparticipe (اللي راك عارفو من الماضي: *erosi dut* = شريتها) ولصق ليه اللاحقة: *erosiko dut*.
+المستقبل فالباسكية بحال "غادي + فعل" فالدارجة من جهة وحدة: **ما محتاجش تتعلم تصريفات جديدة**، غير القطعة *-ko/-go*. إلا شكّيتي، فكّر فـ partizipioa (اللي راك عارفو من الماضي: *erosi dut* = شريتها) ولصق ليه اللاحقة: *erosiko dut*.

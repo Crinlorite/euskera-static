@@ -58,11 +58,11 @@ exercises:
   - eu: txarra
     es: خايب/خايبة
   - eu: isila
-    es: ساكت/هادي
+    es: ساكت
   - eu: berritsua
     es: هضّار، كيهضر بزاف
   - eu: lasaia
-    es: هادي، رايق
+    es: مهدّن
   - eu: urduria
     es: متوتر
   - eu: langilea
@@ -93,7 +93,7 @@ exercises:
   - eu: berritsua
     es: هضّار
   - eu: lasaia
-    es: رايق
+    es: مهدّن
   - eu: urduria
     es: متوتر
   - eu: langilea
@@ -117,7 +117,7 @@ exercises:
 | *atsegina* | لطيف، مزيان فالتعامل | — |
 | *ona* | مزيان | *txarra* (خايب) |
 | *isila* | ساكت | *berritsua* (هضّار) |
-| *lasaia* | رايق | *urduria* (متوتر) |
+| *lasaia* | مهدّن | *urduria* (متوتر) |
 | *langilea* | خدّام | *alferra* (كسول، معڭاز) |
 | *ausarta* | شجاع | *beldurtia* (خوّاف) |
 | *zintzoa* | معقول، نية | *bihurria* (شيطان، مقلّق) |
@@ -146,7 +146,7 @@ exercises:
 ## "Oso" و"nahiko" باش تدقّق
 
 - **oso** alaia → فرحانة بزاف
-- **nahiko** isila → ساكتة شوية مزيانة
+- **nahiko** isila → ساكتة نوعا ما
 - **ez** oso urduria → ماشي متوترة بزاف
 - **ez** zara batere alferra → نتا ماشي كسول نهائيا (*batere* كتقوّي النفي)
 
@@ -154,4 +154,4 @@ exercises:
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> ماما ظريفة بزاف ولطيفة. هي رايقة، ولكن بابا متوتر. خويا شيطان شوية مزيانة، ولكن أنا معقول!
+> ماما ظريفة بزاف ولطيفة. هي مهدّنة، ولكن بابا متوتر. خويا شيطان نوعا ما، ولكن أنا معقول!

@@ -5,7 +5,7 @@ code: 03-aurrean-atzean
 unit: 05-mi-pueblo
 level: a1
 order: 3
-title: البلايص فالمكان (قدام، ور، حدا…)
+title: البلايص فالمكان (قدام، مور، حدا…)
 estimatedMinutes: 12
 covers:
 - spatial-positions
@@ -18,7 +18,7 @@ exercises:
   - eu: aurrean
     es: قدام
   - eu: atzean
-    es: ور
+    es: مور
   - eu: ondoan
     es: حدا
   - eu: gainean
@@ -72,7 +72,7 @@ exercises:
   - eu: aurrean
     es: قدام
   - eu: atzean
-    es: ور
+    es: مور
   - eu: ondoan
     es: حدا
   - eu: gainean
@@ -99,14 +99,14 @@ exercises:
     es: لهيه
 ---
 
-منين كتعرف تقول "راه ف X"، الخطوة الجاية هي تقول **فين بالضبط**: فوق، تحت، حدا، ور… فالباسكية هاد البلايص ديما كيتبناو بهاد الشكل: **البلاصة المرجعية + البلاصة**.
+منين كتعرف تقول "راه ف X"، الخطوة الجاية هي تقول **فين بالضبط**: فوق، تحت، حدا، مور… فالباسكية هاد البلايص ديما كيتبناو بهاد الشكل: **البلاصة المرجعية + البلاصة**.
 
 ## البلايص الأساسية
 
 | الباسكية | الدارجة |
 |---|---|
 | *aurrean* | قدام |
-| *atzean* | ور |
+| *atzean* | مور |
 | *ondoan* | حدا |
 | *gainean* | فوق، على |
 | *azpian* | تحت |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | **mahaiaren gainean** | فوق الطبلة (حرفيا "ديال الطبلة، فوق") |
 | **etxearen aurrean** | قدام الدار |
-| **elizaren atzean** | ور الكنيسة |
+| **elizaren atzean** | مور الكنيسة |
 | **parkearen ondoan** | حدا الجردة |
 | **kutxaren barruan** | لداخل الصندوق |
 | **bi mendien artean** | بين الجوج د الجبال |
@@ -164,7 +164,7 @@ exercises:
 >
 > — *Ez, pilota ez dago mahaiaren azpian.* — لا، الكورة ماشي تحت الطبلة.
 >
-> — *Aulkiaren atzean dago?* — واش هي ور الكرسي؟
+> — *Aulkiaren atzean dago?* — واش هي مور الكرسي؟
 >
 > — *Bai, hor dago!* — إيه، ها هي تما!
 

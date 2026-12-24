@@ -22,7 +22,7 @@ exercises:
   - شحال فعمرك؟
   - فين ساكن؟
   answer: 1
-  explanation: '"Nongoa" فيها "non" (فين/منين) + لاحقة ديال الأصل.'
+  explanation: '"Nongoa" فيها "non" (فين) + لاحقة ديال الأصل.'
 - id: ex-05-nz-fb1
   type: fill-in-blank
   prompt: Bilbo + -koa = ___ (من بلباو).
@@ -101,9 +101,9 @@ exercises:
 
 > — *Kaixo! Zein da zure izena?* — سلام، شنو سميتك؟
 >
-> — *Ni Maialen naiz. Eta zu?* — أنا مايالين. ونتا؟
+> — *Ni Maialen naiz. Eta zu?* — أنا Maialen. ونتا؟
 >
-> — *Egoitz naiz. **Nongoa zara?*** — أنا إيغويتز. منين نتي؟
+> — *Egoitz naiz. **Nongoa zara?*** — أنا Egoitz. منين نتي؟
 >
 > — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — أنا من بامبلونا، ولكن ساكنة فبلباو دابا.
 

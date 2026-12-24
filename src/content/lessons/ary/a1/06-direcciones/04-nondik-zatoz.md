@@ -44,10 +44,10 @@ exercises:
   - جاي من الخدمة
   - الخدمة هنا
   answer: 2
-  explanation: '"Lan" + etik = "lanetik" (من الخدمة، المصدر). "Nator" = جاي (etorri المباشر).'
+  explanation: '"Lan" + etik = "lanetik" (من الخدمة، المصدر). "Nator" = جاي (الصيغة التركيبية ديال etorri).'
 - id: ex-nzt-mc3
   type: multiple-choice
-  prompt: 'جمع بين المصدر والوجهة: "جاي من البنكة وغادي للسوپرماركي":'
+  prompt: 'جمع بين المصدر والوجهة: "جاي من البنكة وغادي للسوبرمارشي":'
   options:
   - Bankuan nator eta supermerkatuan noa
   - Bankutik nator eta supermerkatura noa
@@ -79,7 +79,7 @@ exercises:
   - eu: eskolatik
     es: من المدرسة
   - eu: tabernatik
-    es: من القهوة
+    es: من البار
   - eu: dendatik
     es: من الحانوت
   - eu: medikutik
@@ -137,7 +137,7 @@ exercises:
 - **Etxetik nator.** — جاي من الدار.
 - **Lanetik dator.** — جاي من الخدمة.
 - **Eskolatik gatoz.** — جايين من المدرسة.
-- **Tabernatik datoz.** — جايين من القهوة.
+- **Tabernatik datoz.** — جايين من البار.
 - **Bilbotik etorri da.** — جا من بلباو.
 - **Iruñetik Donostiara doa.** — غادي من بمبلونة لدونوستيا.
 
@@ -147,7 +147,7 @@ exercises:
 
 - **Hegazkina Bilbotik Madrilera doa.** — الطيارة غادية من بلباو لمدريد.
 - **Autobusa Iruñetik Tuterara doa.** — الطوبيس غادي من بمبلونة لتوديلا.
-- **Idoia bankutik supermerkatura doa.** — إيدويا غادية من البنكة للسوپرماركي.
+- **Idoia bankutik supermerkatura doa.** — Idoia غادية من البنكة للسوبرمارشي.
 
 السؤال العام هو **Nondik nora?**: "منين لفين؟".
 
@@ -181,8 +181,8 @@ exercises:
 >
 > — *Lanetik nator. Eta zu, **nora zoaz**?* — جاي من الخدمة. ونتا، فين غادي؟
 >
-> — *Supermerkatura noa, afaria erostera.* — غادي للسوپرماركي، نشري العشا.
+> — *Supermerkatura noa, afaria erostera.* — غادي للسوبرمارشي، نشري العشا.
 >
-> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — حتى أنا غادي للسوپرماركي! يالاه نمشيو بجوج.
+> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — حتى أنا غادي للسوبرمارشي! يالاه نمشيو بجوج.
 
 > **أخطاء معروفة خصك تتجنبها:** تخلط بين *Bilbon* (فبلباو) و*Bilbora* (لبلباو) ولا *Bilbotik* (من بلباو). ووسط NONDIK، ماتنساش بلي من بعد حرف العلة كاتجي `-tik` ومن بعد الحرف الساكن كاتدخل `-e-` (وفأسماء البلايص اللي كتسالي بـ -n ولا -l حتى `-dik` كاتتقبل: *Madrildik*). تمرن وتربط اللواحق الثلاثة مع نفس الكلمة: *etxean / etxera / etxetik*؛ *Bilbon / Bilbora / Bilbotik*. ملي تولي تخرج بوحدها، راك حفظتيها.

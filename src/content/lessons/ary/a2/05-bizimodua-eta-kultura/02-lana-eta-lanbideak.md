@@ -5,7 +5,7 @@ code: 02-lana-eta-lanbideak
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 2
-title: Lana eta lanbideak — الخدمة و l'entretien ديال الخدمة
+title: Lana eta lanbideak — الخدمة والمقابلة ديال الخدمة
 estimatedMinutes: 13
 covers:
 - a2-jobs-extended
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Soldata* = الخلصة. *Lansari* مرادف رسمي.'
 - id: ex-a2-bz2-fb1
   type: fill-in-blank
-  prompt: خدمة نص الوقت = ___ erdiko lana daukat.
+  prompt: عندي خدمة ديال نص الوقت = ___ erdiko lana daukat.
   answers:
   - Lanaldi
   explanation: '*Lanaldia* = وقت الخدمة. *Lanaldi erdiko lana* = خدمة نص الوقت.'
@@ -179,7 +179,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 |---|---|
 | الخدمة اللي عندي | *Daukadan lana* |
 | الشركة اللي خدام فيها | *Lan egiten dudan enpresa* |
-| الصحاب اللي كنعرف | *Ezagutzen ditudan lankideak* |
+| صحاب الخدمة اللي كنعرف | *Ezagutzen ditudan lankideak* |
 | الخلصة اللي كنشد | *Jasotzen dudan soldata* |
 | الدورة اللي درت | *Egin nuen ikastaroa* |
 
@@ -187,7 +187,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (إلا كان ديجا كيسالي بـ -n، ما كنزيدو والو).
 
-> هادي حاجة مهمة فـA2 وكتبان فالوحدة 5 بزاف ديال الاستعمالات: فالمقابلة (*duzun esperientzia*) وفالتقديم (*ezagutzen dudan jendea*). فـB1 غادي نتعمقو فيها.
+> هادي حاجة مهمة فـA2 وكتبان فالوحدة 5 ببزاف ديال الاستعمالات: فالمقابلة (*duzun esperientzia*) وفالتقديم (*ezagutzen dudan jendea*). فـB1 غادي نتعمقو فيها.
 
 ## حوار صغير: lan-elkarrizketa
 

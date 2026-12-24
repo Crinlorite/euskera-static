@@ -52,7 +52,7 @@ exercises:
   - eu: bat-batean
     es: فجأة
   - eu: bitartean
-    es: فهاد الوقت
+    es: فنفس الوقت
   - eu: geroago
     es: من بعد شوية
   - eu: orduan
@@ -83,7 +83,7 @@ exercises:
   - eu: ezagutu nuen
     es: تعرفت على
   - eu: maitemindu nintzen
-    es: تبليت بالحب
+    es: طحت فالحب
   - eu: utzi zuen lana
     es: خلا الخدمة
 ---
@@ -122,7 +122,7 @@ exercises:
 | من بعد | *Gero* |
 | من بعد (مورا) | *Geroago* |
 | من بعد شوية | *Beranduago* |
-| فهاد الوقت | *Bitartean* |
+| فنفس الوقت | *Bitartean* |
 | فجأة | *Bat-batean* |
 | ديك الساعة | *Orduan* |
 | فالأخير | *Azkenean* |
@@ -138,7 +138,7 @@ exercises:
 | قريت الباسكية | *Euskara **ikasi nuen*** |
 | بديت نخدم فعمري 22 عام | *22 urterekin lanean **hasi nintzen*** |
 | تعرفت على Anboto | *Anboto **ezagutu nuen*** |
-| تبليت بالحب | *Maitemindu **nintzen*** |
+| طحت فالحب | *Maitemindu **nintzen*** |
 | تزوجنا ف 2015 | *2015ean **ezkondu ginen*** |
 | جاتنا بنت | *Alaba bat **izan genuen*** |
 | بدلت الخدمة | *Lana **aldatu nuen*** |

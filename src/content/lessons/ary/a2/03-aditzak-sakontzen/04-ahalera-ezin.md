@@ -71,7 +71,7 @@ exercises:
 
 هي الساهلة وهي اللي غادي تسمع بزاف:
 
-> **partizipioa + ahal + auxiliar**
+> **partizipioa + ahal + المساعد**
 
 | الدارجة | الباسكية |
 |---|---|
@@ -123,13 +123,13 @@ exercises:
 | متعدي | partizipio (بلا النهاية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (تقدر تقرا الكتاب) |
 | لازم | partizipio (بلا النهاية المعروفة) + *naiteke* إلخ. | *Etor **zaitezke**?* (واش تقدر تجي؟) |
 
-> **جدر الفعل:** ف ahalera، الـpartizipio كيبان "مقطوع" (هو الجدر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلو ش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة.
+> **جدر الفعل:** ف ahalera، الـpartizipio كيبان "مقطوع" (هو الجدر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلوش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة.
 
 ## *Ezin* — ما نقدرش
 
 النفي ديال ahalera عندو كلمتو الخاصة: **ezin**.
 
-> **ezin + auxiliar + verbo**
+> **ezin + المساعد + الفعل**
 
 | الدارجة | الباسكية |
 |---|---|
@@ -154,7 +154,7 @@ exercises:
 
 > *Atzo ezin nintzen joan, gaixorik nengoen.* — البارح ما قدرتش نمشي، كنت مريض.
 
-## Modal ولا auxiliar: تلاتة ديال الطرق باش تقول "تقدر تديرها"
+## *ahal* ولا المساعد الخاص: تلاتة ديال الطرق باش تقول "تقدر تديرها"
 
 1. **عامية:** *Egin ahal duzu.* — هي الطبيعية ف الهضرة.
 2. **بمساعد الإمكان:** *Egin dezakezu.* — رسمية كتر ولا مكتوبة.

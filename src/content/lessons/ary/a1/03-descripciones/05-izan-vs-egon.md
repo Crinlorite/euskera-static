@@ -62,9 +62,9 @@ exercises:
   - eu: pozik nago
     es: أنا فرحانة (دابا)
   - eu: lasaia da
-    es: هو هادي (الطبع)
+    es: هو مهدّن (الطبع)
   - eu: lasai dago
-    es: هو هادي (دابا)
+    es: هو مهدّن (دابا)
   - eu: urduria naiz
     es: أنا عصبية (الطبع)
   - eu: urduri nago
@@ -90,7 +90,7 @@ exercises:
     es: لاباس عليه (حالة)
 ---
 
-هادي يمكن أصعب تفريقة فـ A1 ديال الباسكية. بحال الفرق فالفرنسية بين صفة دايمة وحالة مؤقتة (بالإسبانية "ser" و"estar")، ولكن كاين جوج فروق مهمين: **(1) الصفات كيتبدل الشكل ديالهم** و **(2) شي كلمات كيتستعملو غير مع واحد من الفعلين**.
+هادي يمكن أصعب تفريقة فـ A1 ديال الباسكية. بحال الفرق فالإسبانية بين "ser" (صفة دايمة) و"estar" (حالة مؤقتة)، ولكن كاين جوج فروق مهمين: **(1) الصفات كيتبدل الشكل ديالهم** و **(2) شي كلمات كيتستعملو غير مع واحد من الفعلين**.
 
 ## القاعدة فسطر واحد
 
@@ -107,7 +107,7 @@ exercises:
 |---|---|
 | *Alaia da.* (فرحانة بطبعها، هكا هي) | *Pozik dago.* (فرحانة دابا) |
 | *Urduria naiz.* (أنا عصبية بطبعي) | *Urduri nago.* (أنا متوترة اليوم) |
-| *Lasaia da.* (هو هادي بطبعو) | *Lasai dago.* (هو هادي دابا) |
+| *Lasaia da.* (هو مهدّن بطبعو) | *Lasai dago.* (هو مهدّن دابا) |
 | *Ona da.* (بنادم مزيان) | *Ondo dago.* (لاباس عليه) |
 | *Gaixotia da.* (ديما مريض) | *Gaixorik dago.* (مريض دابا) |
 
@@ -123,7 +123,7 @@ exercises:
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — أنا خدّامة، ولكن اليوم عيانة.
 - *Egoitz oso jatorra da, baina haserre dago.* — Egoitz ظريف بزاف، ولكن دابا مقلق.
-- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — الماما ديال Maialen صغيرة فالعمر. فرحانة حيت اليوم عيد ميلادها.
+- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — الأم ديال Maialen صغيرة فالعمر. فرحانة حيت اليوم عيد ميلادها.
 
 ## سوّل مزيان
 

@@ -35,7 +35,7 @@ exercises:
   prompt: كانمشي للخدمة على رجلي = lanera ___ joaten naiz.
   answers:
   - oinez
-  explanation: '*Oinez* = على رجلك، ماشي. هي حالة instrumental قديمة ديال *oin* (رجل).'
+  explanation: '*Oinez* = على رجلك، غادي. هي حالة instrumental قديمة ديال *oin* (رجل).'
 - id: ex-a2-bi1-fb2
   type: fill-in-blank
   prompt: فين كاينة لاكار ديال التران؟ = non dago tren-___?
@@ -94,7 +94,7 @@ exercises:
 | الطوبيس | *autobusa* | *autobusez* |
 | الطيارة | *hegazkina* | *hegazkinez* |
 | البابور | *itsasontzia* | *itsasontziz* |
-| الطوموبيل | *autoa* (coloquial: *kotxea*) | *autoz* |
+| الطوموبيل | *autoa* (فالهضرة العادية: *kotxea*) | *autoz* |
 | البشكليط | *bizikleta* | *bizikletaz* |
 | على رجلي | — | *oinez* |
 

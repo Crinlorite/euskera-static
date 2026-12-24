@@ -71,7 +71,7 @@ exercises:
   - eu: zauria
     es: الجرح
   - eu: hanka apurtu
-    es: تهرس ليه الرجل
+    es: تهرسات ليه رجلو
   - eu: errezeta
     es: الوصفة (لوردونونس)
   - eu: sendagaia / botika
@@ -151,7 +151,7 @@ exercises:
 | واش كيضرك؟ | *Min ematen dizu?* |
 | شرب حبة كل تمن سوايع | *Hartu pilula bat zortzi orduan behin* |
 | ريّح | *Hartu atseden* |
-| رجع من هنا سيمانة | *Itzuli astebete barru* |
+| رجع من هنا لسيمانة | *Itzuli astebete barru* |
 
 ## المهنيين والبلايص
 

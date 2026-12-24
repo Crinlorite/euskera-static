@@ -30,12 +30,12 @@ exercises:
   - واش نگلس؟
   - ما تگلسش
   answer: 0
-  explanation: 'الأمر الإيجابي اللي كيتستعمل بزاف كيتكون غير بالـparticipe: *hartu* (خود)، *eseri* (گلس). و"عافاك" هي *mesedez*.'
+  explanation: 'الأمر الإيجابي اللي كيتستعمل بزاف كيتكون غير بـpartizipioa: *hartu* (خود)، *eseri* (گلس). و"عافاك" هي *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "عطيني الما، عافاك = ___ ura, mesedez."
   answers: ["emadazu", "eman"]
-  explanation: "*Emadazu* = \"عطيني\" (صيغة الأمر NOR-NORI-NORK مع *eman*، موجهة لـ*zu* و لـ*niri*). وحتى الـparticipio بوحدو صالح: *Eman ura, mesedez*."
+  explanation: "*Emadazu* = \"عطيني\" (صيغة الأمر NOR-NORI-NORK مع *eman*، موجهة لـ*zu* و لـ*niri*). وحتى partizipioa بوحدو صالح: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -66,7 +66,7 @@ exercises:
   - eu: emadazu
     es: عطيني
   - eu: esadazu
-    es: گولي
+    es: گول ليا
   - eu: lasai
     es: هدن راسك (بشوية)
 - id: ex-a2-eg4-mp
@@ -79,18 +79,18 @@ exercises:
   - eu: Eseri hemen
     es: گلس هنا
   - eu: Esadazu egia
-    es: گولي الصح
+    es: گول ليا الصح
   - eu: Itxoin pixka bat
     es: تسنى شوية
   - eu: Errepikatu mesedez
     es: عاود عافاك
 ---
 
-**صيغة الأمر** (*agintera*) كتستعمل باش تعطي تعليمات، تطلب حوايج، ولا تعطي نصائح. فالباسكية هي **ساهلة بزاف كتر من داكشي اللي كيبان**: الصيغة اللي كتستعمل بزاف تقريبا ديما هي نفس **الـparticipe** ديال الفعل.
+**صيغة الأمر** (*agintera*) كتستعمل باش تعطي تعليمات، تطلب حوايج، ولا تعطي نصائح. فالباسكية هي **ساهلة بزاف كتر من داكشي اللي كيبان**: الصيغة اللي كتستعمل بزاف تقريبا ديما هي نفس **partizipioa** ديال الفعل.
 
-## القاعدة الأساسية: استعمل الـparticipe
+## القاعدة الأساسية: استعمل partizipioa
 
-فبزاف ديال الأوامر اليومية، الفعل كيجي فصيغة الـparticipe بلا فعل مساعد:
+فبزاف ديال الأوامر اليومية، الفعل كيجي فصيغة partizipioa بلا فعل مساعد:
 
 | الدارجة | الباسكية |
 |---|---|
@@ -124,14 +124,14 @@ exercises:
 
 ## الأمر NOR-NORI-NORK: *emadazu*، *esadazu*
 
-ملي كتعطي أمر فيه جوج مفعولات ("عطيني هادي"، "گولها ليه")، الباسكية عندها صيغ مجموعة نافعة بزاف:
+ملي كتعطي أمر فيه جوج مفعولات ("عطيني هادي"، "گولها ليه")، الباسكية عندها صيغ مختصرة نافعة بزاف:
 
 | الدارجة | الباسكية |
 |---|---|
 | عطيني | *Emadazu* / *Eman iezadazu* |
-| گولي | *Esadazu* / *Esan iezadazu* |
+| گول ليا | *Esadazu* / *Esan iezadazu* |
 | عطيه | *Emaiozu* / *Eman iezaiozu* |
-| گولو | *Esaiozu* / *Esan iezaiozu* |
+| گول ليه | *Esaiozu* / *Esan iezaiozu* |
 | عطينا | *Emaguzu* |
 | عطيوني | *Emadazue* |
 

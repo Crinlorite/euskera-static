@@ -57,7 +57,7 @@ exercises:
   - eu: dirua sartu
     es: تدخل الفلوس
   - eu: transferentzia
-    es: الفيرمة (التحويل)
+    es: التحويل (الفيرمون)
   - eu: kutxazaina
     es: الگيشي الأوتوماتيكي
   - eu: txartela
@@ -73,7 +73,7 @@ exercises:
   - eu: jaso
     es: توصل ب
   - eu: sinatu
-    es: سني
+    es: سيني
 - id: ex-a2-ge1-mp
   type: match-pairs
   pairs:
@@ -88,7 +88,7 @@ exercises:
   - eu: Paketea jaso
     es: توصل بكولي
   - eu: Hemen sinatu, mesedez
-    es: سني هنا عافاك
+    es: سيني هنا عافاك
 ---
 
 وحدة جديدة: **الحياة العملية**. حتى واحد ما كيسافر كل نهار، ولكن كلشي كيلقا راسو فالبنكة ولا فالبوسطة. غادي نبداو من تما — وغادي تشوف شحال د A1 غادي تعاود تخدم بيه: الأرقام، الأثمنة، *nahi dut*، *behar dut*…
@@ -131,7 +131,7 @@ exercises:
 >
 > *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — مزيان. سني هنا عافاك.
+> *— Ederki. **Hemen sinatu**, mesedez.* — مزيان. سيني هنا عافاك.
 
 ## ورقة الإشعار ديال الكولي (الورقة اللي كتنرفز)
 

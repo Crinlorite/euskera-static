@@ -21,7 +21,7 @@ exercises:
   - كميت
   - كنكمي دابا
   answer: 0
-  explanation: 'الأمر المنفي كيتكوّن من *ez* + participio: *ez erre* = ما تكميش.'
+  explanation: 'الأمر المنفي كيتكوّن من *ez* + partizipioa: *ez erre* = ما تكميش.'
 - id: ex-a2-eg5-mc2
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" هي…'
@@ -37,7 +37,7 @@ exercises:
   prompt: ما تاكلش بزاف هكا = ___ jan hainbeste.
   answers:
   - ez
-  explanation: 'الأمر المنفي البسيط هو *ez* + participio: *ez jan*.'
+  explanation: 'الأمر المنفي البسيط هو *ez* + partizipioa: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: كون كان حسن تمشي كثر = Hobe litzateke gehiago ___.
@@ -52,7 +52,7 @@ exercises:
   - eu: ez edan alkoholik
     es: ما تشربش الكحول
   - eu: ez gehiegi jan
-    es: ما تاكلش بزاف
+    es: ما تاكلش كثر من اللازم
   - eu: ez geratu ohean
     es: ما تبقاش فالناموسية
   - eu: ez hartu hotzik
@@ -81,22 +81,22 @@ exercises:
   - eu: Ondo lo egin
     es: نعس مزيان
   - eu: Saiatu lasai egoten
-    es: حاول تبقى هادي
+    es: حاول تبقى مهدّن
 ---
 
 هاد الدرس كيجمع التلاتة ديال المواضيع ديال الوحدة: كنعطيو **النصائح**، الممنوعات والتوصيات باش تعيش حياة صحية. غادي تتعلم **الأمر المنفي** وشوية ديال الصيغ ديال A2 نافعين بزاف باش تقول رأيك فشنو مزيان يتدار.
 
-## الأمر المنفي: *ez* + participio
+## الأمر المنفي: *ez* + partizipioa
 
 الصيغة الساهلة واللي غادي تستعمل كثر:
 
-> **ez + participio**
+> **ez + partizipioa**
 
 | الدارجة | الباسكية |
 |---|---|
 | ما تكميش | *Ez erre* |
 | ما تشربش الكحول | *Ez edan alkoholik* |
-| ما تاكلش بزاف | *Ez gehiegi jan* / *Ez jan gehiegi* |
+| ما تاكلش كثر من اللازم | *Ez gehiegi jan* / *Ez jan gehiegi* |
 | ما تتحركش | *Ez mugitu* |
 | ما تغوتش | *Ez oihu egin* |
 | ما تخافش | *Ez izan beldurrik* |
@@ -163,7 +163,7 @@ exercises:
 
 ## الممنوعات فاللوحات
 
-جمل معروفة غادي تشوفها فالقهاوي، الجردات، الطوبيسات:
+جمل معروفة غادي تشوفها فالبارات، الجردات، الطوبيسات:
 
 - *EZ ERRE* — ممنوع التدخين
 - *EZ UKITU* — ممنوع اللمس

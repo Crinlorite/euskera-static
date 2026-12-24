@@ -24,7 +24,7 @@ exercises:
   explanation: '"Irakurri" (قرا) + "dut" (أنا + مفعول) = "قريت". بلا -tzen كتدل على الماضي القريب.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: "كيفاش تقول \"ميكيل فطر فالدار\"؟"
+  prompt: "كيفاش تقول \"Mikel فطر فالدار\"؟"
   options:
     - "Mikelek etxean gosaldu da"
     - "Mikelek etxean gosaldu du"
@@ -142,14 +142,14 @@ exercises:
 | Zuek | **ikusi duzue** | شفتو |
 | Haiek | **ikusi dute** | شافو |
 
-> الفاعل ديال الأفعال المتعدية كياخد العلامة **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. غادي تشوفها بزاف، خصوصا ملي يكون الفاعل اسم: *Mikelek* (ميكيل…)، *Maialenek* (مايالين…). إلا تلفتي، فـ A1 تقدر تحيد الضمير وتخلي غير الفعل: السياق كافي.
+> الفاعل ديال الأفعال المتعدية كياخد العلامة **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. غادي تشوفها بزاف، خصوصا ملي يكون الفاعل اسم: *Mikelek* (Mikel…)، *Maialenek* (Maialen…). إلا تلفتي، فـ A1 تقدر تحيد الضمير وتخلي غير الفعل: السياق كافي.
 
 ## جمل معروفة
 
 - *Gaur goizean egunkaria irakurri dut.* — هاد الصباح قريت الجريدة.
 - *Bazkaltzeko arraina jan dut.* — فالغدا كليت الحوت.
 - *Lagunekin kafea hartu dut.* — شربت القهوة مع صحابي.
-- *Mikelek ardoa erosi du.* — ميكيل شرا الشراب.
+- *Mikelek ardoa erosi du.* — Mikel شرا الشراب.
 - *Guk pelikula bat ikusi dugu.* — شفنا واحد الفيلم.
 - *Haiek euskara ikasi dute gaur.* — قراو الباسكية اليوم.
 

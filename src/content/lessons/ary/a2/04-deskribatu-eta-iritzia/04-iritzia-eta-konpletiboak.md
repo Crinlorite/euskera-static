@@ -69,7 +69,7 @@ exercises:
   - eu: Uste dut etorriko dela
     es: كنظن بلي غادي يجي
   - eu: Badakit nahi duzula
-    es: عارف بلي باغي
+    es: عارف بلي نتا باغي
   - eu: Ez dut uste ona denik
     es: ما كنظنش بلي مزيان
   - eu: Etorri delako
@@ -146,7 +146,7 @@ exercises:
 | صحيح بلي… | *Egia da + -(e)la* |
 | ممكن… | *Posible da + -tzea* |
 | منطقي بلي… | *Logikoa da + -(e)la* |
-| مزيان / مفيد… | *Interesgarria da + -tzea* |
+| مثير للاهتمام… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — باين بلي كتقرا.
 >

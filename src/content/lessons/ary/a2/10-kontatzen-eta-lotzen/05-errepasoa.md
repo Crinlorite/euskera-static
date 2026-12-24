@@ -58,7 +58,7 @@ exercises:
   explanation: 'الماضي + -nean (ديال الوقت) + ohi (العادة): txikia nintzen**ean**, joan **ohi** nintzen. جوج قطع من الوحدة، مجموعين.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
-  prompt: مراجعة · جينا باش نحتافلو بعيد ميلادك = zure urtebetetzea ___ etorri gara.
+  prompt: مراجعة · جينا نحتافلو بعيد ميلادك = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
   explanation: 'حركة (etorri) + الهدف = -tzera: ospatzera etorri gara. درس البارح، فخدمة الحفلة.'
@@ -76,17 +76,17 @@ exercises:
   - eu: iritsi nintzenean
     es: ملي وصلت
   - eu: bazkaldu ondoren
-    es: من بعد الماكلة
+    es: من بعد الغدا
   - eu: ikasteko / ikastera
     es: باش نتعلم / نتعلم
   - eu: handiegia
-    es: كبير بزاف
+    es: كبير كثر من اللازم
   - eu: euria egingo du
-    es: غادي تشتي
+    es: غادي طيح الشتا
   - eu: merezi izan zuen
     es: كانت تستاهل
   - eu: ondo iruditzen zait
-    es: عجباتني الفكرة
+    es: كيبان ليا مزيان
   - eu: zorionak, A2 gaindituta!
     es: مبروك، دوزتي A2!
 - id: ex-a2-ko5-mp

@@ -19,7 +19,7 @@ exercises:
   - Ardia
   - Oiloa
   answer: 1
-  explanation: '*Basurdea* = الحلوف (basa + urde، "حلوف ديال الغابة"). البقرة، النعجة والدجاجة ديال الضيعة.'
+  explanation: '*Basurdea* = الحلوف ديال الغابة (basa + urde، "حلوف ديال الغابة"). البقرة، النعجة والدجاجة ديال الضيعة.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" معناها…'
@@ -73,7 +73,7 @@ exercises:
   - eu: azeria
     es: الثعلب
   - eu: putrea
-    es: النسر (بوجعران)
+    es: النسر
 - id: ex-a2-na2-mp
   type: match-pairs
   pairs:
@@ -82,7 +82,7 @@ exercises:
   - eu: katua
     es: كينعس 16 ساعة
   - eu: behia
-    es: كيعطي الحليب
+    es: كتعطي الحليب
   - eu: ardia
     es: كتعطي الصوف والجبن
   - eu: txoria
@@ -126,7 +126,7 @@ exercises:
 | الذيب | *otsoa* |
 | الدب | *hartza* |
 | الغزال (الأيل) | *oreina* |
-| النسر (بوجعران) | *putrea* |
+| النسر | *putrea* |
 | السنجاب | *urtxintxa* |
 
 > *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — فالجبل شفنا حلوف — والحلوف كيشوف فينا. كلشي بلا حركة!

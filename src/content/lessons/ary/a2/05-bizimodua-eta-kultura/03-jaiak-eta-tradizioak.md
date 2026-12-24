@@ -50,7 +50,7 @@ exercises:
     - { eu: "tradizioa", es: "التقليد" }
     - { eu: "ohitura", es: "العادة" }
     - { eu: "sua", es: "العافية / الشعالة" }
-    - { eu: "sukaldaritza", es: "الماكلة التقليدية" }
+    - { eu: "sukaldaritza", es: "الطياب / فن الطبخ" }
     - { eu: "dantza", es: "الرقص" }
     - { eu: "kantua", es: "الغنية" }
     - { eu: "bertsolaria", es: "البيرتسولاري (شاعر كيرتجل)" }
@@ -82,7 +82,7 @@ exercises:
 | 31 دجنبر | *Urtezahar* | ليلة راس العام |
 | 24 دجنبر | *Olentzero* | شخصية فحام كيجيب الهدايا |
 | فبراير / مارس | *Inauteriak / Aratusteak* | الكرنفال |
-| 5 فبراير | *Santa Agata* (popular: *Santa Ageda*) | أغاني تقليدية فالديور |
+| 5 فبراير | *Santa Agata* (عند الناس: *Santa Ageda*) | أغاني تقليدية فالديور |
 | كل جوج سنين | *Korrika* | سباق شعبي على قبل الباسكية |
 | غشت | *Aste Nagusia* | الأسبوع الكبير ديال بلباو |
 | محلي (كل قرية) | *Herriko jaiak* | أعياد القرية |
@@ -113,7 +113,7 @@ exercises:
 | راقص | *dantzaria* |
 | لاعب البيلوطا | *pilotaria* |
 | أيزكولاري (اللي كيقطع الجذوع) | *aizkolaria* |
-| Harri-jasotzaile (رافعي الحجر) | *harri-jasotzailea* |
+| Harri-jasotzaile (اللي كيهز الحجر) | *harri-jasotzailea* |
 
 > **ملاحظة ثقافية:** *herri-kirolak* (الرياضة القروية) معروفين فالأعياد: رفع الحجر، تقطيع الجذوع بالشاقور، سباق القوارب، *sokatira* (جر الحبل). هوما علامة ديال الهوية الباسكية وكيبانو فأي برنامج ديال أعياد القرية.
 

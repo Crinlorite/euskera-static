@@ -93,7 +93,7 @@ exercises:
 | NORI | الشكل | الدارجة |
 |---|---|---|
 | niri | **zait** | ليا |
-| zuri | **zaizu** | ليك (te) |
+| zuri | **zaizu** | ليك |
 | hari | **zaio** | ليه |
 | guri | **zaigu** | لينا |
 | zuei | **zaizue** | ليكم |
@@ -126,11 +126,11 @@ exercises:
 |---|---|---|
 | *gustatu* | عجب | *Filmak gustatzen zaizkit* (كيعجبوني الأفلام) |
 | *iruditu* | بان | *Ondo iruditzen zait* (كيبان ليا مزيان) |
-| *ahaztu* | تنسى | *Ahaztu zait izena* (تنسا ليا السمية) |
+| *ahaztu* | تنسى | *Ahaztu zait izena* (تنسات ليا السمية) |
 | *erori* | طاح | *Erori zaizu boligrafoa* (طاح ليك الستيلو) |
 | *gertatu* | وقع ل | *Zer gertatu zaizu?* (شنو وقع ليك؟) |
 | *interesatu* | همّ | *Politika interesatzen zait* (كتهمني السياسة) |
-| *axola izan* | فرق مع | *Ez zait axola* (ما فارقاش معايا) |
+| *axola izan* | همّ | *Ez zait axola* (ما كيهمنيش) |
 
 ## البنية: الفاعل هو الحاجة
 
@@ -142,7 +142,7 @@ exercises:
 | كيعجبوني الأفلام | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
 | كيبان ليك مزيان | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
 | طاح ليه كتاب | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
-| تنساو ليا الساروت | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
+| تنساو ليا السوارت | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
 > **حيلة:** الشخص المعني كيكون ف NORI (-ari/-ei) وغالبا كيجي فالأول. الحاجة هي الفاعل النحوي، والفعل كيتطابق معاها.
 
@@ -173,7 +173,7 @@ exercises:
 | الدارجة | الباسكية |
 |---|---|
 | تنسات ليا | *Ahaztu zait* |
-| تنساو ليا الساروت | *Giltzak ahaztu zaizkit* |
+| تنساو ليا السوارت | *Giltzak ahaztu zaizkit* |
 | كلشي كيتنسا ليه | *Dena ahazten zaio* |
 | ما تنساش! | *Ez ahaztu!* |
 

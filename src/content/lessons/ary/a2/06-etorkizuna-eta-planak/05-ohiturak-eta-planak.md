@@ -17,19 +17,19 @@ exercises:
   - نهار الحد غادي نمشي للجبل
   - نهار الحد عادةً كنمشي للجبل
   - الحد اللي فات مشيت للجبل
-  - راني ماشي للجبل دابا
+  - راني غادي للجبل دابا
   answer: 1
-  explanation: '*Ohi* بين الـparticipe والفعل المساعد = "تعوّدت": joan **ohi** naiz = عادةً كنمشي. هي العلامة ديال العادة.'
+  explanation: '*Ohi* بين partizipioa والفعل المساعد = "تعوّدت": joan **ohi** naiz = عادةً كنمشي. هي العلامة ديال العادة.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
   prompt: فين كتحط "ohi"؟
   options:
   - فاللخر ديال الجملة
   - قبل الفعل الرئيسي
-  - بين الـparticipe والفعل المساعد
+  - بين partizipioa والفعل المساعد
   - فاللول ديال الجملة
   answer: 2
-  explanation: 'Participe + **ohi** + الفعل المساعد: bazkaldu **ohi** dugu، etorri **ohi** da. لا اللول لا اللخر.'
+  explanation: 'Partizipioa + **ohi** + الفعل المساعد: bazkaldu **ohi** dugu، etorri **ohi** da. لا اللول لا اللخر.'
 - id: ex-a2-et5-mc3
   type: multiple-choice
   prompt: 'ختار الجملة اللي كتهضر على عادة فالماضي:'
@@ -42,10 +42,10 @@ exercises:
   explanation: '*Egin ohi nuen* = كنت عادةً كندير (ohi + مساعد فالماضي). الباقيين: غادي ندير / كندير / درت اليوم.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
-  prompt: عادةً كناكلو فدار جدّة = amonaren etxean bazkaldu ___ dugu.
+  prompt: عادةً كناكلو فدار الجدّة = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
-  explanation: 'الكليمة السحرية ديال العادة، بين الـparticipe والمساعد: bazkaldu **ohi** dugu.'
+  explanation: 'الكليمة السحرية ديال العادة، بين partizipioa والمساعد: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
   prompt: 'قبل كنت كنكمي، دابا ما كنكميش وغدا حتى هو ما غاديش نكمي: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
@@ -76,9 +76,9 @@ exercises:
   - eu: ia beti
     es: تقريبا ديما
   - eu: ia inoiz ez
-    es: تقريبا عمّر
+    es: تقريبا عمّرني ما
   - eu: igandeetan
-    es: نهار الحد
+    es: كل نهار حد
   - eu: goizero
     es: كل صباح
   - eu: urtero
@@ -97,25 +97,25 @@ exercises:
   - eu: Joan ohi nintzen
     es: 'الماضي (عادة): كنت متعوّد نمشي'
   - eu: Joaten ari naiz
-    es: 'دابا: راني ماشي'
+    es: 'دابا: راني غادي'
 ---
 
 آخر درس فالوحدة — وسدّان ديال مرحلة كبيرة: دابا مع المستقبل فجيبك، **ولّيتي متحكم فالأزمنة التلاتة**. هاد الدرس كيزيد الحبة اللي فوق الحلوى (*ohi*، "التعوّد" بالباسكية) وكيخليك تحرّك نفس الفكرة بين الماضي، الحاضر-العادة والمستقبل. وهادشي بالضبط اللي بغات تسمع لجنة ديال A2.
 
 ## "Ohi" — التعوّد بالباسكية
 
-> **participe + ohi + مساعد**
+> **partizipioa + ohi + مساعد**
 
 | الدارجة | الباسكية |
 |---|---|
 | عادةً كنمشي للخدمة بالبشكليط | *Lanera bizikletaz joan **ohi** naiz* |
-| عادةً كناكلو عند جدّة | *Amonaren etxean bazkaldu **ohi** dugu* |
+| عادةً كناكلو عند الجدّة | *Amonaren etxean bazkaldu **ohi** dugu* |
 | عادةً كيجي معطّل | *Berandu etorri **ohi** da* |
 | كنت كنكمي (دابا لا) | *Erre **ohi** nuen* |
 
 جوج ملاحظات:
 
-1. **البلاصة ثابتة**: بين الـparticipe والمساعد. *Joan ohi naiz* ✓ — عمّرك *ohi joan naiz*.
+1. **البلاصة ثابتة**: بين partizipioa والمساعد. *Joan ohi naiz* ✓ — عمّرك ما تقول *ohi joan naiz*.
 2. مع **المساعد فالماضي** كتخرج "كنت متعوّد": *joan ohi nintzen* (كنت كنمشي عادةً). قريبة بزاف للماضي المستمر اللي عارف (*joaten nintzen*) — *ohi* كتأكد على العادة.
 
 > **وبلا "ohi"؟** الحاضر ديال العادة (*joaten naiz*) ديجا كيعبّر على العادة. *Ohi* زيادة أنيقة، بزاف فالكتابة وفالامتحان. استعملها ملي بغيتي تبان مزيان: *Igandeetan hondartzara joan ohi gara.*
@@ -128,22 +128,22 @@ exercises:
 | أغلب المرات | *gehienetan* |
 | تقريبا ديما | *ia beti* |
 | مرات | *batzuetan* |
-| تقريبا عمّر | *ia inoiz ez* |
+| تقريبا عمّرني ما | *ia inoiz ez* |
 | كل صباح / كل عام | *goizero / urtero* |
-| نهار الحد | *igandeetan* |
+| كل نهار حد | *igandeetan* |
 
 ## الخريطة الكاملة ديال الأزمنة (الورقة ديالك النهائية)
 
 | الفكرة | الباسكية | الزمن |
 |---|---|---|
 | كنمشي (عادة) | *joaten naiz* / *joan ohi naiz* | الحاضر ديال العادة |
-| راني ماشي | *joaten ari naiz* | الحاضر المستمر |
+| راني غادي | *joaten ari naiz* | الحاضر المستمر |
 | مشيت (اليوم) | *joan naiz* | الماضي القريب |
 | مشيت (واحد النهار) | *joan nintzen* | الماضي (مرة وحدة) |
 | كنت كنمشي / كنت متعوّد نمشي | *joaten nintzen* / *joan ohi nintzen* | الماضي ديال العادة |
 | غادي نمشي | ***joango naiz*** | **المستقبل** |
 
-ستة خانات. فعل واحد. **كاملين ديالك.**
+ستة ديال الخانات. فعل واحد. **كاملين ديالك.**
 
 ## نص صغير: قبل، دابا وغدا
 

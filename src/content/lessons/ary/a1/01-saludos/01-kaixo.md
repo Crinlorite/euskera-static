@@ -65,7 +65,7 @@ exercises:
   - eu: Bihar arte
     es: حتى لغدا
   - eu: Ondo ibili
-    es: الله يسهل
+    es: الله يعاون
   - eu: Eskerrik asko
     es: شكرا بزاف
   - eu: Ez horregatik
@@ -112,7 +112,7 @@ exercises:
 - **Gero arte** — نتشاوفو من بعد
 - **Bihar arte** — حتى لغدا
 - **Hurrengora arte** — حتى للمرة الجاية
-- **Ondo ibili** / **Ondo segi** — الله يسهل (حرفيا: "تمشى مزيان")
+- **Ondo ibili** / **Ondo segi** — الله يعاون (حرفيا: "تمشى مزيان")
 
 ## "شكرا" و"بلا جميل"
 

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Joan ginen* (مشينا) + *ikusi genuen* (شفنا): الماضي ديال حدث واحد — هادا هو الزمن ديال الحكي على السفر. *Iaz* = العام اللي فات.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
-  prompt: شنو هي الجملة اللي كتعبر على شنو وقع ف وسط الطيارة؟
+  prompt: شنو هي الجملة اللي كتعبر على شنو وقع فوقت الرحلة فالطيارة؟
   options:
   - Hegazkina hartuko dugu
   - Hegazkinean lo egin nuen
@@ -119,8 +119,8 @@ exercises:
 | دوزناها هايلة | *Primeran pasatu genuen* |
 | كانت تستاهل | *Merezi izan zuen* |
 | غادي نرجعو أكيد | *Itzuliko gara, seguru* |
-| ما عجبني والو | *Ez zitzaidan batere gustatu* |
-| بزاف ديال الناس | *Jende gehiegi* |
+| ما عجبنيش كاع | *Ez zitzaidan batere gustatu* |
+| ناس كثر من اللازم | *Jende gehiegi* |
 | المرة الجاية، معاك | *Hurrengoan, zurekin* |
 
 ## حكاية الكارثة (ديما كتنجح)

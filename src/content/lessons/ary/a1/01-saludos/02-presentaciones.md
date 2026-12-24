@@ -26,7 +26,7 @@ exercises:
   - Ni Maialen zara
   - Ni Maialen gara
   answer: 0
-  explanation: مع الضمير المتكلم المفرد كنستعملو "naiz".
+  explanation: مع "أنا" (المتكلم المفرد) كنستعملو "naiz".
 - id: ex-02-pres-fc
   type: flashcards
   cards:

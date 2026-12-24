@@ -21,7 +21,7 @@ exercises:
   - Non dago?
   - Nork du hau?
   answer: 1
-  explanation: '"Zenbat balio du?" حرفياً معناها "بشحال كتسوا؟". وكيستعملو حتى "Zenbat da?" اللي هي عامية كثر.'
+  explanation: '"Zenbat balio du?" حرفياً معناها "شحال كتسوا؟". وكيستعملو حتى "Zenbat da?" اللي هي عامية كثر.'
 - id: ex-prec-mc2
   type: multiple-choice
   prompt: '"Kiloa zortzi eurotan dago" معناها…'
@@ -43,12 +43,12 @@ exercises:
   type: fill-in-blank
   prompt: "\"الكيلو ب 5 أورو\" = Kiloa bost ___ dago."
   answers: ["eurotan"]
-  explanation: "باش تقول الثمن \"ب X أورو\" كنستعملو inesivo بلا أداة، حيت قبلها عدد: *eurotan* (\"بالأورو\")."
+  explanation: "باش تقول الثمن \"ب X أورو\" كنستعملو الحالة NON (inesiboa) بلا أداة، حيت قبلها عدد: *eurotan* (\"بالأورو\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
   - eu: Zenbat balio du?
-    es: بشحال كتسوا؟
+    es: شحال كتسوا؟
   - eu: Zenbat da?
     es: شحال؟ (ملي كتخلص)
   - eu: Zenbatean dago kiloa?
@@ -62,9 +62,9 @@ exercises:
   - eu: merkea
     es: رخيص
   - eu: Garestia da
-    es: غالي
+    es: هادا غالي
   - eu: Merkea da
-    es: رخيص
+    es: هادا رخيص
   - eu: txartela
     es: لاكارط
   - eu: Txartelaz ordain dezaket?
@@ -81,7 +81,7 @@ exercises:
 
 | الباسكية | الدارجة | فوقاش |
 |---|---|---|
-| *Zenbat balio du?* | بشحال كتسوا؟ | ملي كتشوف حاجة معينة |
+| *Zenbat balio du?* | شحال كتسوا؟ | ملي كتشوف حاجة معينة |
 | *Zenbat da?* | شحال؟ | فالآخر، ملي كتخلص |
 | *Zenbatean dago kiloa?* | بشحال الكيلو؟ | ملي كتسول على الثمن ديال الوحدة |
 
@@ -96,14 +96,14 @@ exercises:
 - **Kiloa X eurotan dago** — الكيلو ب X أورو.
    - *Kiloa hamar eurotan dago.* → الكيلو ب 10 أورو.
 
-> *Eurotan* معناها "بالأورو" (inesivo بلا أداة، حيت قبلها عدد). وفالهضرة ديال كل نهار كتسمع بزاف غير "*Hamar euro*" بلا فعل، بحال ملي كنقولو فالدارجة "عشرة دراهم" وصافي.
+> *Eurotan* معناها "بالأورو" (الحالة NON (inesiboa) بلا أداة، حيت قبلها عدد). وفالهضرة ديال كل نهار كتسمع بزاف غير "*Hamar euro*" بلا فعل، بحال ملي كنقولو فالدارجة "عشرة دراهم" وصافي.
 
 ## إلا لقيتيها غالية ولا رخيصة
 
 - **Garestia da** — غالي.
 - **Merkea da** — رخيص.
 - **Hau garestia da!** — هادشي غالي!
-- **Merkeak ere ez!** — حتى رخاص ماشي! (حرفياً: "ولا حتى رخاص")
+- **Merkeak ere ez!** — حتى هوما ماشي رخاص! (حرفياً: "ولا حتى رخاص")
 
 ## الخلاص والصرف
 
