@@ -63,7 +63,7 @@ exercises:
     - { eu: "gazteen kuadrilla", es: "mbooloom ndaw yi" }
 ---
 
-Ci unites bii, nit ñi la wër: **bizilagunak** (dëkkandoo), **lagunak** (xarit), ñi ci liggéey ak ñi ci ekol. Euskera am na baat yu leer ngir xàjjante xeeti jokkoo yii, te yu bare ñoo bokk sufiks (suffixe) **`-kide`** ("moroom").
+Ci unite bii, nit ñi la wër: **bizilagunak** (dëkkandoo), **lagunak** (xarit), ñi ci liggéey ak ñi ci ekol. Euskera am na baat yu leer ngir xàjjante xeeti jokkoo yii, te yu bare ñoo bokk sufiks (suffixe) **`-kide`** ("moroom").
 
 ## Baat yu am solo
 

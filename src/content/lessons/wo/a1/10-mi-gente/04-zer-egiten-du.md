@@ -106,7 +106,7 @@ Boole li nga jàng. Tëral bi mooy: **sije + konplemaa + jëf** (verbe).
 
 ## Lokatif (locatif) `-(e)an` ngir barabu liggéey
 
-Sufiks (suffixe) **`-(e)an`** ("ci") xam nga ko ci unites bu gox ak bu dëkkuwaay. Fii, nga koy jëfandikoo ngir wax fan la nit ki liggéey.
+Sufiks (suffixe) **`-(e)an`** ("ci") xam nga ko ci unite bu gox ak bu dëkkuwaay. Fii, nga koy jëfandikoo ngir wax fan la nit ki liggéey.
 
 | Barab | Kàddu |
 |---|---|

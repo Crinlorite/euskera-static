@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Are bu ñaareel bu unites: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci Euskal Herria, loolu boole na sport yu doo gis fenn ci àdduna.
+Are bu ñaareel bu unite: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci Euskal Herria, loolu boole na sport yu doo gis fenn ci àdduna.
 
 ## Sport yu yàgg
 

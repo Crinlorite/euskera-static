@@ -145,7 +145,7 @@ Ngir laaj yu waaw/déedéet, euskera yokk ***ea*** (= «ndax / bu»):
 
 ## Wuute ak -la (xarit bu fen)
 
-Bul jaxase laaj bu wet ak dëggal bu wet (unites 04):
+Bul jaxase laaj bu wet ak dëggal bu wet (unite 04):
 
 > *Esan dit etorriko **dela**.* — Wax na ma **ne** dina ñëw. (dëggal → **-la**)
 >

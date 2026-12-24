@@ -84,8 +84,8 @@ const TEASERS: Partial<Record<LocaleCode, Teasers>> = {
         gym: 'Произнеси и провери дали те разбират — всичко работи на устройството ти и нищо не го напуска.' },
   ary: { sim: 'امتحان A1 كامل، كل مرة مختالف — فيه entzumena بصوت حقيقي، والقراية، والقواعد، والكتابة اللي كتصحح راسها.',
         gym: 'نطق وشوف واش كيتفهم كلامك — كلشي خدام فالجهاز ديالك، والو ما كيخرج منو.' },
-  wo: { sim: 'Ab egzame A1 bu mat, wu wuute saa su nekk — ak entzumena ci baat bu dëgg, jàng, grammeer ak bind bu ñu jubbanti.',
-        gym: 'Waxal te seetal ndax ñu la dégg — lépp ci sa aparey la, dara génnu ci.' },
+  wo: { sim: 'Ab egzame A1 bu mat, bu wuute saa su nekk — ak entzumena ci baat bu dëgg, jàng, grammeer ak bind bu ñu jubbanti.',
+        gym: 'Waxal te seetal ndax dégg nañu la — lépp ci sa aparey la, dara génnu ci.' },
 };
 const teasers = TEASERS[locale] ?? TEASERS.es!;
 const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), minimoDescripcion(locale));

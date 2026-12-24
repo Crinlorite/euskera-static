@@ -167,7 +167,7 @@ Ngir wax "X yoon" nga jëfandikoo kàddu **lim + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* — Soxla na wàññi polusiooŋ.
 - *Ez dut uste plastikoa ona denik.* — Gëmuma ne plastik baax na.
 
-> Anam yii (*-tzea + melokaan + da*) mooy kàddu bu A2 ngir "am na solo / baax na / soxla na def X". Dinanu leen jàng bu baax ci unites 4.
+> Anam yii (*-tzea + melokaan + da*) mooy kàddu bu A2 ngir "am na solo / baax na / soxla na def X". Dinanu leen jàng bu baax ci unite 4.
 
 ## Dundu ci gox
 

@@ -81,7 +81,7 @@ Ci euskera, ngir nettali li nga def bu yàggul — rawatina téy — dees na jë
 
 > **Partizipioa + jëf ju taxaw (auxiliaire) (izan walla ukan)**
 
-Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unites bi jiitu, li rekk soppiku mooy jëf bi dem **ñàkk -tzen / -ten**:
+Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unite bi jiitu, li rekk soppiku mooy jëf bi dem **ñàkk -tzen / -ten**:
 
 | Anam lu doon | Pase bu jege | Wolof |
 |---|---|---|

@@ -99,7 +99,7 @@ exercises:
 
 ## Wuute bu mag bi: NOR ak NOR-NORK
 
-Lii mooy **yos bu njëkk** ci euskera, te jafe-jafe bu mag ci unites bii:
+Lii mooy **yos bu njëkk** ci euskera, te jafe-jafe bu mag ci unite bii:
 
 | Xeetu | Am na obje | Jëf ju taxaw | Misaal |
 |---|---|---|---|

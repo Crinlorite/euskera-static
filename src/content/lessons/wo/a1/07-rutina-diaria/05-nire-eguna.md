@@ -80,7 +80,7 @@ exercises:
     es: jëm lal
 ---
 
-Njàng bii dafay boole lépp ci unites bi: waxtu, jamonoy bés bi, jëf yu yoonu bés ak yoon. Li ñuy wut mooy nga mën nettali sa bés bu mat ci euskera, dale ci njëkk ba ci muj.
+Njàng bii dafay boole lépp ci unite bi: waxtu, jamonoy bés bi, jëf yu yoonu bés ak yoon. Li ñuy wut mooy nga mën nettali sa bés bu mat ci euskera, dale ci njëkk ba ci muj.
 
 ## Laaj bu mag bi: "Zer ordutan…?"
 

@@ -51,7 +51,7 @@ exercises:
   prompt: Am naa yéene ngir seeti ñetti mize = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
-  explanation: 'Seetati bu unites 06: *-tzeko asmoa dut* = am naa yéene ngir. Tukki yi, barab bu yéene rekk la.'
+  explanation: 'Seetati bu unite 06: *-tzeko asmoa dut* = am naa yéene ngir. Tukki yi, barab bu yéene rekk la.'
 - id: ex-a2-bi4-fc
   type: flashcards
   cards:
@@ -100,7 +100,7 @@ exercises:
     es: Tëral kontu xaalis
 ---
 
-Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàng bii, futir (futur) bu jëfandikoo rekk la: plaan bi, lisiit bi ak valiis bi — ak lépp nga jàngoon ca unites 06, di liggéey ci dëgg.
+Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàng bii, futir (futur) bu jëfandikoo rekk la: plaan bi, lisiit bi ak valiis bi — ak lépp nga jàngoon ca unite 06, di liggéey ci dëgg.
 
 ## Tànneef yi ci plaan bi
 

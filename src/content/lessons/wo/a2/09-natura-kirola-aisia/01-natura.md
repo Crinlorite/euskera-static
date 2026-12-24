@@ -89,7 +89,7 @@ exercises:
     es: jël nataal bi
 ---
 
-Unites bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak géej — te ci Euskal Herria du nataal bu teg: mooy plaan bu dibéer, diine bu laayik, ak mbir bu waxtaan bu jeexul.
+Unite bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak géej — te ci Euskal Herria du nataal bu teg: mooy plaan bu dibéer, diine bu laayik, ak mbir bu waxtaan bu jeexul.
 
 ## Tund bi
 
@@ -128,7 +128,7 @@ Unites bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak g�
 >
 > *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ci lolli, gott bi am na melo yu rafet.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Garab boobu màgget na lool: lu ëpp téeméer at. (Konparatif (comparatif) yu unites 04.)
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Garab boobu màgget na lool: lu ëpp téeméer at. (Konparatif (comparatif) yu unite 04.)
 
 ## Waxtaan: plaan bu dibéer
 

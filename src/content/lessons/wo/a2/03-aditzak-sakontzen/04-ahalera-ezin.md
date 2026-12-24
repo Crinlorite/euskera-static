@@ -187,4 +187,4 @@ Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Kàddu ci njàng:** ci A2, li gën a jariñ mooy xam *ezin dut* / *ezin naiz etorri* ngir "mënuma" ak *ahal duzu?* ngir laaj. Melo yu ahalera (*dezaket, naiteke*) dinga leen di boole bu nga jàng. Unites B1 moo leen di xóot.
+> **Kàddu ci njàng:** ci A2, li gën a jariñ mooy xam *ezin dut* / *ezin naiz etorri* ngir "mënuma" ak *ahal duzu?* ngir laaj. Melo yu ahalera (*dezaket, naiteke*) dinga leen di boole bu nga jàng. Unite B1 moo leen di xóot.

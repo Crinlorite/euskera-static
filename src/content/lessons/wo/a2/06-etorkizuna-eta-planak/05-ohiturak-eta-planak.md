@@ -100,7 +100,7 @@ exercises:
     es: 'LÉEGI: maa ngi dem'
 ---
 
-Njàng bu muj ci unites bi — tëj na benn wàll bu mag: futir bi nekk na ci sa jàpp, **moom nga ñetti jamono yi**. Njàng bii yokk na *ohi* (faral bu euskera) te nga doxal benn xalaat ci pase, prezan-aada ak futir. Loolu la ñiy saytu egzame A2 bëgg dégg.
+Njàng bu muj ci unite bi — tëj na benn wàll bu mag: futir bi nekk na ci sa jàpp, **moom nga ñetti jamono yi**. Njàng bii yokk na *ohi* (faral bu euskera) te nga doxal benn xalaat ci pase, prezan-aada ak futir. Loolu la ñiy saytu egzame A2 bëgg dégg.
 
 ## "Ohi" — faral bu euskera
 

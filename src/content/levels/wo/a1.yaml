@@ -18,17 +18,17 @@ curriculum:
 - id: izan-nor
   title: 'Jëf (verbe) "izan" (NOR): naiz, haiz, da, gara, zara, zarete, dira'
 - id: izan-negation
-  title: 'Negasooŋ (négation): ez ci kanam jëf bi (ez naiz, ez da, ez gara)'
+  title: 'Negasooŋ (négation): ez ci kanamu jëf ji (ez naiz, ez da, ez gara)'
 - id: egon-nor
   title: 'Jëf "egon" (NOR): nago, hago, dago, gaude, zaude, zaudete, daude'
 - id: izan-vs-egon
-  title: 'Wuute izan/egon: melo bu sax vs nekkin bu yeeg'
+  title: 'Wuute izan/egon: melo bu sax vs nekkin bu dul sax'
 - id: ukan-basic
   title: 'Jëf "ukan" (NOR-NORK) — am: dut, duzu, du, dugu, duzue, dute'
 - id: ukan-plural-objects
   title: 'Obje (objet) bu plireer (pluriel) ci ukan: ditut, dituzu, ditu, ...'
 - id: partitive-rik
-  title: Partitif (partitif) -rik ci negasooŋ ak obje bu amul dig
+  title: Partitif (partitif) -rik ci negasooŋ ak obje bu ñu ràññeewul
 - id: gustatzen-zait
   title: '"Gustatzen zait/zaio" — jëf bu neex (njëlbéen NOR-NORI)'
 - id: personal-pronouns
@@ -48,11 +48,11 @@ curriculum:
 - id: residence-an
   title: 'Dëkkuwaay: Non bizi zara? → X-(e)an bizi naiz'
 - id: countries-nationalities
-  title: Réew yu xam ne ak nitu réew
+  title: Réew yu ñu miin ak nitu réew
 - id: companions-rekin
   title: 'Sosiyatif (sociatif): Norekin bizi zara? → X-(r)ekin'
 - id: nor-case
-  title: 'Kas (cas) NOR (abosilitif (absolutif)): -A siŋgileer (singulier), -AK plireer'
+  title: 'Kas (cas) NOR (absolitif (absolutif)): -A siŋgileer (singulier), -AK plireer'
 - id: nork-case
   title: 'Kas NORK (ergatif): -AK siŋgileer, -EK plireer'
 - id: nori-case
@@ -64,7 +64,7 @@ curriculum:
 - id: physical-description
   title: NOLAKOA da? — wax yaram ak izan + melokaan (adjectif)+A
 - id: mental-states
-  title: NOLA dago? — nekkin bu yeeg ak egon + melokaan (pozik, triste)
+  title: NOLA dago? — nekkin bu dul sax ak egon + melokaan (pozik, triste)
 - id: hair-eyes
   title: Kawar ak bët (ile beltza, begi urdinak, ile motza/luzea)
 - id: character
@@ -92,7 +92,7 @@ curriculum:
 - id: health-basics
   title: Wér-gi-yaram bu yomb (... mina daukat, sukarra, eztula)
 - id: clothes
-  title: Yéere bu yomb (alkandora, galtza, soineko, jertse, zapatak)
+  title: Yére bu yomb (alkandora, galtza, soineko, jertse, zapatak)
 - id: places-town
   title: Bérab yi ci dëkk bi (taberna, merkatua, hondartza, eliza, banketxea)
 - id: directions
@@ -112,7 +112,7 @@ curriculum:
 - id: existence-bada
   title: Am-am ak bada/badago (Ba al dago…?, Bai badago, Ez ez dago…rik)
 - id: spatial-adverbs
-  title: Abverb (adverbe) yu bérab hemen / hor / han ak wonekat honetan / horretan / hartan
+  title: Adverb (adverbe) yu bérab hemen / hor / han ak wonekat honetan / horretan / hartan
 - id: movement-verbs
   title: 'Jëf yu dox joan, etorri, ibili (sintetik (synthétique): noa/zoaz, nator/zatoz, nabil/zabiltza)'
 - id: nora-allative
@@ -126,13 +126,13 @@ curriculum:
 - id: home-rooms
   title: Néeg yi ci kër gi (sukaldea, logela, komuna, egongela, sarrera, korridorea)
 - id: furniture
-  title: Mobil ak mbir yu kër gi (mahaia, aulkia, ohea, armairua, sofa, hozkailua)
+  title: Mëbël ak mbir yu kër gi (mahaia, aulkia, ohea, armairua, sofa, hozkailua)
 - id: house-chores
   title: Liggéeyu kër (garbitu, prestatu, jaso, lisatu, fregatu, eskobatu)
 - id: living-arrangements
   title: Xeetu dëkkuwaay (bakarrik, lagunarekin, gurasoekin, bikotekidearekin)
 - id: house-description
-  title: Wax sa kër (gela kopurua, kokapena, altzariak)
+  title: Melal sa kër (gela kopurua, kokapena, altzariak)
 - id: social-relations
   title: Jokkoo yu nit (laguna, bizilaguna, ezaguna, ikaskidea, lankidea, kuadrilla)
 - id: professions-extended
@@ -146,7 +146,7 @@ curriculum:
 - id: prices
   title: Njëg ak lim (Zenbat balio du? X euro)
 - id: pintxos
-  title: Ñam bu xam ne ci bar (pintxoa, ogitartekoa, plater konbinatua, errazioa)
+  title: Ñam bu ñu miin ci bar (pintxoa, ogitartekoa, plater konbinatua, errazioa)
 - id: shops
   title: Xeetu bitik (denda, harategia, okindegia, frutadenda, arrandegia, supermerkatua, kutxazaina)
 - id: quantities-units
@@ -160,7 +160,7 @@ curriculum:
 - id: bill-payment
   title: Kont bi ak yoonu fey (Kontua, mesedez; Txartelaz ordain dezaket?)
 - id: weekly-planning
-  title: 'Plan bu ayubés: ajanda, ndaje ak dig (Bilera dut, X-rekin geratu)'
+  title: 'Plan bu ayubés: ajanda, randewu ak dig (Bilera dut, X-rekin geratu)'
 - id: future-koGo
   title: 'Futir bu jege (futur): partikil (particule) -ko/-go + jëf ju taxaw (auxiliaire) (joango naiz, ikusiko dut)'
 - id: time-when

@@ -105,7 +105,7 @@ exercises:
     es: benn dëkk bu mag bu rëy
 ---
 
-Njàng bii boole na lépp ci unites bi: kosu barab yi, lokatif (locatif) `-(e)an`, anat yu barab (*aurrean*, *ondoan*…), ak wuute gi **am / nekk ci barab** (*badago* / *dago*). Bu jeexee, mën nga nettali sa gox walla sa dëkk ak kàddu yu ñuy wax.
+Njàng bii boole na lépp ci unite bi: kosu barab yi, lokatif (locatif) `-(e)an`, anat yu barab (*aurrean*, *ondoan*…), ak wuute gi **am / nekk ci barab** (*badago* / *dago*). Bu jeexee, mën nga nettali sa gox walla sa dëkk ak kàddu yu ñuy wax.
 
 ## Modeelu nettali
 

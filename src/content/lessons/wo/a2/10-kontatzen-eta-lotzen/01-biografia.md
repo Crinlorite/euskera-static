@@ -90,7 +90,7 @@ exercises:
     es: Jël na retret ci 2020
 ---
 
-Unites bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu sa pase (passé): **nettali benn dund bépp**, sa bos walla ku nekk. Mooy egzersis bu xam-xam bu egzame A2, te itam mooy yoon bu gën a baax ngir xam kenn.
+Unite bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu sa pase (passé): **nettali benn dund bépp**, sa bos walla ku nekk. Mooy egzersis bu xam-xam bu egzame A2, te itam mooy yoon bu gën a baax ngir xam kenn.
 
 ## Tomb yu dund
 

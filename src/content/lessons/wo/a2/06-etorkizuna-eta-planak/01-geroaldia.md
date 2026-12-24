@@ -101,7 +101,7 @@ exercises:
     es: bukatuko (dina jeex)
 ---
 
-Ba tay xam nga wax prezan ak pase. Unites bii ubbi na bunt bu ñetteel: **futir** (*geroaldia*). Xibaar bu baax: bu nga moom **partisip** (participe) yi (moom nga leen dale ko A1!), futir bi nekk na kadóo — dañu koy tabax **ci partisip**, te amul anam yu bees ci **jëf ju taxaw** (auxiliaire).
+Ba tay xam nga wax prezan ak pase. Unite bii ubbi na bunt bu ñetteel: **futir** (*geroaldia*). Xibaar bu baax: bu nga moom **partisip** (participe) yi (moom nga leen dale ko A1!), futir bi nekk na kadóo — dañu koy tabax **ci partisip**, te amul anam yu bees ci **jëf ju taxaw** (auxiliaire).
 
 ## Kàddu bi
 

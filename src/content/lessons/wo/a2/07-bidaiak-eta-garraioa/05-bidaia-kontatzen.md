@@ -90,7 +90,7 @@ exercises:
     es: Beneen yoon, ak yow!
 ---
 
-Tëj bu unites bu tukki: dellu bi. Ndax tukki du jeex bu awiyoŋ wàccee — day jeex **bu nga ko nettalee**. Fii nga jëfandikoo LÉPP pase (passé) bu unites 02 ak kos bu bees bu njàng bii.
+Tëj bu unite bu tukki: dellu bi. Ndax tukki du jeex bu awiyoŋ wàccee — day jeex **bu nga ko nettalee**. Fii nga jëfandikoo LÉPP pase (passé) bu unite 02 ak kos bu bees bu njàng bii.
 
 ## Laaj yi ñuy la laaj
 

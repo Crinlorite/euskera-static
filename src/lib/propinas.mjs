@@ -243,11 +243,11 @@ export const TEXTOS = {
   },
   wo: {
     titulo: 'Jàppale Kaixo',
-    texto: 'Kaixo amul pay te dina des noonu. Su la neexee, mën nga bàyyi ab kado: du ubbi dara.',
+    texto: 'Kaixo amul njëg te dina des noonu. Su la neexee, mën nga bàyyi ab kado: du ubbi dara.',
     pequena: 'Kado bu ndaw', mediana: 'Kado bu digg', grande: 'Kado bu mag',
     gracias: 'Eskerrik asko! Jërëjëf ci sa ndimbal.',
     pendiente: 'Fey gi mi ngi xaar: dina mat bu bitig bi ko dëggalee.',
-    fallo: 'Manuñu woon a matal fey gi.',
-    privacidad: '<strong>Kado yu «Jàppale Kaixo» (ci aplikasooŋ yi rekk):</strong> dañu leen di fey ak jënd ci biir aplikasooŋ bi, ci bitiku aplikasooŋ bu sa aparey, te bitig bi moo yor fey gi. Kaixo du gis te du denc say xibaar yu fey, te kado bi du ubbi dara.',
+    fallo: 'Mënuñu woon a matal fey gi.',
+    privacidad: '<strong>Kado yu «Jàppale Kaixo» (ci aplikasiyoŋ yi rekk):</strong> dañu leen di fey ak jënd ci biir aplikasiyoŋ bi, ci bitiku aplikasiyoŋ bu sa aparey, te bitig bi moo yor fey gi. Kaixo du gis te du denc say xibaar yu fey, te kado bi du ubbi dara.',
   },
 };

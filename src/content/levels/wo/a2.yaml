@@ -6,7 +6,7 @@ status: active
 beta: false
 curriculum:
 - id: a2-health-vocab
-  title: Kos bu wér-gi-yaram (osasuna, gaixotasuna, sintomak, sendagaiak, botikariarengana)
+  title: Baat yu wér-gi-yaram (osasuna, gaixotasuna, sintomak, sendagaiak, botikariarengana)
 - id: a2-doctor-visit
   title: 'Ci kër doktoor (mediku-kontsultan: zer duzu?, mina daukat, hartu pilula bat)'
 - id: a2-healthy-habits
@@ -30,7 +30,7 @@ curriculum:
 - id: a2-past-time-markers
   title: Kàddu yu pase bu jeex (atzo, joan den astean, duela X urte, orduan, gero)
 - id: a2-past-narrative
-  title: 'Nettali ab am-am: jokkoo jëf ci pase (lehenengo... gero... azkenean)'
+  title: 'Nettali li nga dund: jokkoo jëf ci pase (lehenengo... gero... azkenean)'
 - id: a2-past-imperfect
   title: 'Pase bu jeexul: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
@@ -64,7 +64,7 @@ curriculum:
 - id: a2-comp-superlative
   title: 'Superlatif: -en (politena, onena, txikiena)'
 - id: a2-comp-excess
-  title: 'Lool ak tuuti: -egi, gehiegi, gutxiegi (handiegia, gehiegi jan dut)'
+  title: 'Torop ak tuuti: -egi, gehiegi, gutxiegi (handiegia, gehiegi jan dut)'
 - id: a2-comp-progressive
   title: 'Konparatif bu dox: gero eta ...ago (di gën a / di gën a néew)'
 - id: a2-opinion
@@ -72,13 +72,13 @@ curriculum:
 - id: a2-feelings
   title: 'Yëfi xol: pozik, triste, haserre, urduri, lasai, beldur naiz, lotsa ematen dit'
 - id: a2-connectors
-  title: 'Jokkoo: zeren/ze (ndax), beraz (kon), hala ere (teewul), gainera (rawatina)'
+  title: 'Jokkoo: zeren/ze (ndax), beraz (kon), hala ere (teewul), gainera (te it)'
 - id: a2-distributive
   title: 'Boole yu séddoo: bai...bai, ez...ez, baita...ere, baizik'
 - id: a2-relative-en
   title: 'Kàddu yu relatif ak -(e)n: ezagutzen dudan gizona, joaten naizen tabernan'
 - id: a2-causal-clauses
-  title: 'Kàddu yu sabab yu sut (subordonnée): -lako (ndax, sufiks (suffixe)), zeren...bait- (bu téere)'
+  title: 'Kàddu yu sabab yu topp (subordonnée): -lako (ndax, sufiks (suffixe)), zeren...bait- (bu téere)'
 - id: a2-completive-ela
   title: 'Kàddu yu mottali (complétive) ak -(e)la: uste dut etorriko dela, badakit egia dela'
 - id: a2-future-forms
@@ -104,9 +104,9 @@ curriculum:
 - id: a2-accommodation
   title: Dëkkuwaay (hotela, erreserba, gela bikoitza, gosaria barne)
 - id: a2-travel-planning
-  title: Def plan bu tukki (maleta, agiriak, planifikatu — futir bu jëfandikoo)
+  title: Def plan bu tukki (maleta, agiriak, planifikatu — futir bu ñu jëfandikoo)
 - id: a2-travel-narrative
-  title: 'Nettali tukki (pase bu jëfandikoo: joan ginen, ikusi genuen, galdu genuen trena)'
+  title: 'Nettali tukki (pase bu ñu jëfandikoo: joan ginen, ikusi genuen, galdu genuen trena)'
 - id: a2-bank-post
   title: Bank ak pos (kontua, dirua atera, transferentzia, paketea bidali)
 - id: a2-town-hall
@@ -138,7 +138,7 @@ curriculum:
 - id: a2-exam-review
   title: Seetati bu boole bu niwoo bi (ni nattu)
 - id: a2-clothes-extended
-  title: Yéere bu yaatu (jantziak, oinetakoak, osagarriak, neurriak, koloreak, sarrera-irteerak)
+  title: Yére bu yaatu (jantziak, oinetakoak, osagarriak, neurriak, koloreak, sarrera-irteerak)
 - id: a2-home-extended
   title: Kër bu yaatu (alokairua, etxebizitza, auzoa, garajea, lorategia, terraza)
 - id: a2-jobs-extended
@@ -146,4 +146,4 @@ curriculum:
 - id: a2-festivals
   title: Màggal ak aada (San Joan sua, Olentzero, Korrika, jai herrikoiak)
 - id: a2-routines-compare
-  title: Jëmale defiin ak aada (lehen... orain..., bertan... bestea... )
+  title: Méngale defiin ak aada (lehen... orain..., bertan... bestea... )

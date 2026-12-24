@@ -82,7 +82,7 @@ exercises:
     - { eu: "ibilbide", es: "yoon" }
 ---
 
-Ngir tëj unites bi, des na benn dog: **naka ngay dox**. Ci wolof, "ci + jumtukaayu tukki" lañuy wax ("ci wotoor", "ci bus"). Ci euskera, sufiks (suffixe) **`-z`** lañuy jëfandikoo, kas (cas) *ënsitirumaantal* (instrumental). Dees na ko yokk ci jumtukaayu tukki bi, te — lu jaaxal — ci baat bi "tànk" itam.
+Ngir tëj unite bi, des na benn dog: **naka ngay dox**. Ci wolof, "ci + jumtukaayu tukki" lañuy wax ("ci wotoor", "ci bus"). Ci euskera, sufiks (suffixe) **`-z`** lañuy jëfandikoo, kas (cas) *ënsitirumaantal* (instrumental). Dees na ko yokk ci jumtukaayu tukki bi, te — lu jaaxal — ci baat bi "tànk" itam.
 
 ## Laaj bi
 

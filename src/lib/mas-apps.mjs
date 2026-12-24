@@ -114,7 +114,7 @@ export const TEXTOS = {
     apps: { aulixa: 'Преговор за началното училище (на английски или испански)' } },
   ary: { antetitulo: 'من نفس الستوديو', antes: 'تطبيقات أخرى من', despues: '', entradilla: 'مصاوبين بنفس العناية، باش تراجع فالدار.',
     apps: { aulixa: 'مراجعة الابتدائي (بالنكليزية ولا بالإسبانية)' } },
-  wo: { antetitulo: 'Ci benn studio bi', antes: 'Yeneen aplikasooŋ yu', despues: '', entradilla: 'Defar nañu leen ci benn yoon bu baax, ngir seetati ci kër.',
+  wo: { antetitulo: 'Ci benn studio bi', antes: 'Yeneen aplikasiyoŋ yu', despues: '', entradilla: 'Defar nañu leen ci benn yoon bu baax, ngir seetati ci kër.',
     apps: { aulixa: 'Seetati bu ekol bu ndaw (ci angale walla ci espàñool)' } },
 };
 
@@ -216,7 +216,7 @@ export const AVISO_PRIVACIDAD = {
   hu: '<strong>Az eszközöd alkalmazásboltja vagy az app weboldala</strong>, de csak akkor, ha megérinted „A Crintech további appjai” blokk valamelyik kártyáját. A Kaixo nem rögzíti ezt az érintést, és semmilyen azonosítót nem fűz a hivatkozáshoz.',
   bg: '<strong>Магазинът за приложения на устройството ти или сайтът на приложението</strong> — само ако докоснеш някоя от картите „Още приложения от Crintech“. Kaixo не записва това докосване и не добавя никакъв идентификатор към връзката.',
   ary: '<strong>متجر التطبيقات ديال الجهاز ديالك، ولا الموقع ديال التطبيق</strong>، غير إلا كليكيتي على وحدة من البطاقات ديال «تطبيقات أخرى من Crintech». Kaixo ما كيسجلش هاد الكليك وما كيزيد حتى معرّف للرابط.',
-  wo: '<strong>Bitiku aplikasooŋ bu sa aparey, walla web bu aplikasooŋ bi</strong>, rekk su bësee benn kartu «Yeneen aplikasooŋ yu Crintech». Kaixo du denc bës boobu te du yokk ab tur ci lëkk bi.',
+  wo: '<strong>Bitiku aplikasiyoŋ bu sa aparey, walla web bu aplikasiyoŋ bi</strong>, rekk soo bësee benn kartu «Yeneen aplikasiyoŋ yu Crintech». Kaixo du denc bës boobu te du yokk ab tur ci lëkk bi.',
 };
 
 /** La línea de privacidad de un idioma, o null si ahí no sale el bloque. */

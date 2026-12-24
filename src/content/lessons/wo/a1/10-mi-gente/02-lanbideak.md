@@ -100,7 +100,7 @@ exercises:
     es: Ci lan ngay liggéey?
 ---
 
-Njàng bii dafay **yokk** ay métiye yi nga gisoon ci unites bu wax ni nit ki mel. Li fii ab mbooloo bu gën a yaatu la, te dafay jëm ci yi feeñ ci nettali ak waxtaan yu bés ci dëkkandoo.
+Njàng bii dafay **yokk** ay métiye yi nga gisoon ci unite bu wax ni nit ki mel. Li fii ab mbooloo bu gën a yaatu la, te dafay jëm ci yi feeñ ci nettali ak waxtaan yu bés ci dëkkandoo.
 
 ## Seetati bu gaaw
 
@@ -147,7 +147,7 @@ Xam sufiks yii dina la dimbali **xàmme** métiye yu bees, nga ñàkk diksiyoner
 
 ## "Nekk métiye X"
 
-Modeelu kàddu bi xam nga ko ci unites yu njëkk:
+Modeelu kàddu bi xam nga ko ci unite yu njëkk:
 
 - **Ni medikua naiz.** — Doktoor laa.
 - **Bera kazetaria da.** — Jurnalist la.

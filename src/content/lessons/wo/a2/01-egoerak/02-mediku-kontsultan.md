@@ -84,7 +84,7 @@ Yeneen:
 
 ## Ñaata yoon ak -**ero** / -**ro**
 
-Ngir wax "lu nekk + unites bu jamono", euskera dafay dolli ci tur (nom) bu jamono sufiks (suffixe) **-ero** (**-ro** bu mu jeexee ci *-a*, *-e* walla *-i*). Bu lim jiitu, deesul jëfandikoo sufiks bi: dañuy wax *X orduan behin* ("benn yoon ci X waxtu"):
+Ngir wax "lu nekk + unite bu jamono", euskera dafay dolli ci tur (nom) bu jamono sufiks (suffixe) **-ero** (**-ro** bu mu jeexee ci *-a*, *-e* walla *-i*). Bu lim jiitu, deesul jëfandikoo sufiks bi: dañuy wax *X orduan behin* ("benn yoon ci X waxtu"):
 
 | Wolof | Euskera |
 |---|---|
@@ -96,7 +96,7 @@ Ngir wax "lu nekk + unites bu jamono", euskera dafay dolli ci tur (nom) bu jamon
 | Weer wu ne | *hilero* |
 | At mu ne | *urtero* |
 
-> Mooy sufiks bi nga jëfandikoo woon ci *egunero* (bés bu ne) ci A1. Fii nga ko yaatal ci yeneen unites (*orduero*, *astero*, *hilero*, *urtero*); bu lim jiitu, fàttalikul: *bi orduan behin*, *zortzi orduan behin*.
+> Mooy sufiks bi nga jëfandikoo woon ci *egunero* (bés bu ne) ci A1. Fii nga ko yaatal ci yeneen unite (*orduero*, *astero*, *hilero*, *urtero*); bu lim jiitu, fàttalikul: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Balaa lekk / gannaaw lekk
 
@@ -118,7 +118,7 @@ Ngir tontu naka nga yaram:
 | Noonu | *Berdin nago* |
 | Gën a baax lool | *Askoz hobeto* |
 
-> **Kàddu:** *hobe* (melokaan) ak *hobeto* (abverb (adverbe)) duñu topp sàrti bi. Amul *\*onago* — konparatif (comparatif) bu *ona* mooy *hobea*. Dinanu ko seet bu baax ci unites 4.
+> **Kàddu:** *hobe* (melokaan) ak *hobeto* (abverb (adverbe)) duñu topp sàrti bi. Amul *\*onago* — konparatif (comparatif) bu *ona* mooy *hobea*. Dinanu ko seet bu baax ci unite 4.
 
 ## Waxtaan bu roy
 

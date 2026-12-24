@@ -36,7 +36,7 @@ exercises:
   prompt: '"Genn-wàll kilo tamaate" = kilo ___ tomate.'
   answers:
   - erdi
-  explanation: '*Kilo erdi* — "genn-wàll kilo". *Erdi* (genn-wàll) dafay topp unites bi, du ko jiitu.'
+  explanation: '*Kilo erdi* — "genn-wàll kilo". *Erdi* (genn-wàll) dafay topp unite bi, du ko jiitu.'
 - id: ex-neur-fb2
   type: fill-in-blank
   prompt: '"Lu ëpp" ci euskera (ngir laaj ñu yokkal la tuuti ci bitik) = ___.'

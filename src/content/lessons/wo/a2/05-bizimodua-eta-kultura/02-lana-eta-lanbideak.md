@@ -187,7 +187,7 @@ Ngir melal sa liggéey ci anam bu gën a xóot, jëfandikoo **kàddu bu aju** (r
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (bu jeexee ci -n, bul yokk dara).
 
-> Jumtukaay bu am solo la ci A2. Feeñ na ci unites 5 ci anam yu bare: ci waxtaan bi (*duzun esperientzia*) ak ci wonal (*ezagutzen dudan jendea*). Ci B1 dees na ko xóotal.
+> Jumtukaay bu am solo la ci A2. Feeñ na ci unite 5 ci anam yu bare: ci waxtaan bi (*duzun esperientzia*) ak ci wonal (*ezagutzen dudan jendea*). Ci B1 dees na ko xóotal.
 
 ## Waxtaan bu gàtt: lan-elkarrizketa
 

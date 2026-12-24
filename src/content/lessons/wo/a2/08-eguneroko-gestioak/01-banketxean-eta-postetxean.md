@@ -91,7 +91,7 @@ exercises:
     es: Xaatimal fii, ngir Yàlla
 ---
 
-Unites bu bees: **dund bu bés bu ne**. Kenn du tukki bés bu ne, waaye képp dafa àgg bank walla pos. Fi lanuy tàmbali — te dinga gis ñaata A1 nga jëfandikoo: lim, njëg, *nahi dut*, *behar dut*…
+Unite bu bees: **dund bu bés bu ne**. Kenn du tukki bés bu ne, waaye képp dafa àgg bank walla pos. Fi lanuy tàmbali — te dinga gis ñaata A1 nga jëfandikoo: lim, njëg, *nahi dut*, *behar dut*…
 
 ## Ci bank bi (banketxea)
 

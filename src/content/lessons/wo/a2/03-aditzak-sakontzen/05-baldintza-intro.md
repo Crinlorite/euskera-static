@@ -87,7 +87,7 @@ exercises:
 1. **Kondisyon bu dëgg (futir bu mën a ñëw):** *bu tawée ëllëg, duma dem*.
 2. **Kondisyon bu du dëgg (xalaat):** *bu ma amoon xaalis, kon dinaa jënd kër*.
 
-Njàng bii ab **ubbi** la: doy na nga xam melo yi te wax ay kàddu yu yomb. Unites B1 moo koy xóot.
+Njàng bii ab **ubbi** la: doy na nga xam melo yi te wax ay kàddu yu yomb. Unite B1 moo koy xóot.
 
 ## Xeet 1: kondisyon bu dëgg — *ba-* + prezan
 

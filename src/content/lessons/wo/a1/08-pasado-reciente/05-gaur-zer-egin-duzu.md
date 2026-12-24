@@ -74,7 +74,7 @@ exercises:
     es: Jàng naa lu bare
 ---
 
-Njàng bii dafay dajale lépp ci unites bi: pase bu jege (passé récent) ak ñaari jëf yu taxaw (auxiliaire), marku yu waxtu, jamonoy bés bi ak jëf yu bés bi. Li ñuy wut mooy nga mën nettali sa bés bu mat.
+Njàng bii dafay dajale lépp ci unite bi: pase bu jege (passé récent) ak ñaari jëf yu taxaw (auxiliaire), marku yu waxtu, jamonoy bés bi ak jëf yu bés bi. Li ñuy wut mooy nga mën nettali sa bés bu mat.
 
 ## Pàttali xel bi
 

@@ -173,4 +173,4 @@ Ni ci prezan: **ez** balaa jëf bi.
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **Kàddu:** ci mbind mii *zen* (nekkoon na, kan la), *zegoen* (nekkoon na, fu) ak yeneen anam yu nuy gis ci njàng yu ci topp dañu fay bokk. Loolu mooy xol bu unites 2: boole anam yu pase ngir nettali.
+> **Kàddu:** ci mbind mii *zen* (nekkoon na, kan la), *zegoen* (nekkoon na, fu) ak yeneen anam yu nuy gis ci njàng yu ci topp dañu fay bokk. Loolu mooy xol bu unite 2: boole anam yu pase ngir nettali.

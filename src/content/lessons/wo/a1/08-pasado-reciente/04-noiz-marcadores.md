@@ -130,7 +130,7 @@ Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi 
 
 ## Boole ak jamonoy bés bi
 
-Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci unites bi jiitu. Kàddu gi: **marku + jamonoy bés bi**.
+Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci unite bi jiitu. Kàddu gi: **marku + jamonoy bés bi**.
 
 | Euskera | Wolof |
 |---|---|

@@ -91,7 +91,7 @@ exercises:
     es: Ak kan nga dëkk?
 ---
 
-Njàng bii dafay boole lépp ci unites 9: néeg yi, mebel yi, liggéeyu kër yi, ak kan nga dëkk. Li ñu ci bëgg mooy nga mën **wax ni sa kër mel** ci kàddu yu gàtt, ni ku la laaj ci ekol walla ci waxtaan bu ñàkkar.
+Njàng bii dafay boole lépp ci unite 9: néeg yi, mebel yi, liggéeyu kër yi, ak kan nga dëkk. Li ñu ci bëgg mooy nga mën **wax ni sa kër mel** ci kàddu yu gàtt, ni ku la laaj ci ekol walla ci waxtaan bu ñàkkar.
 
 ## Laaj yu ñu miin
 
@@ -120,7 +120,7 @@ Njàng bii dafay boole lépp ci unites 9: néeg yi, mebel yi, liggéeyu kër yi,
 | *garestia* | seer |
 | *merkea* | tuuti njëg |
 
-> Fàttaliku modeelu kàddu **NOLAKOA da?** bi nga gis ci yeneen unites: tontu bi am na melokaan (adjectif) + `-a` ci muj + jëf *izan*. Misaal: *Nire etxea **handia da**.* — Sama kër mag na.
+> Fàttaliku modeelu kàddu **NOLAKOA da?** bi nga gis ci yeneen unite: tontu bi am na melokaan (adjectif) + `-a` ci muj + jëf *izan*. Misaal: *Nire etxea **handia da**.* — Sama kër mag na.
 
 ## Misaalu mbind
 

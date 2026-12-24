@@ -93,7 +93,7 @@ exercises:
     es: Saa su ne dafa kontaan
 ---
 
-Njàng bii dafay boole lépp ci unites 10. Fii dinga jëfandikoo lu am solo: **melal sa ñetti dëkkandoo** ci kàddu yu yomb waaye ñu ànd. Lii mooy nattu bu metti ci A1 — te loolu lañuy def ci wone yu njëkk ci ekol.
+Njàng bii dafay boole lépp ci unite 10. Fii dinga jëfandikoo lu am solo: **melal sa ñetti dëkkandoo** ci kàddu yu yomb waaye ñu ànd. Lii mooy nattu bu metti ci A1 — te loolu lañuy def ci wone yu njëkk ci ekol.
 
 ## Modeel (tëral bu gën a baax)
 

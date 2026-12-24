@@ -107,7 +107,7 @@ Ci njàng bii, dinga jàng jëf (verbe) yu ñu miin ngir wax ci **etxeko lanak**
 
 ## Jóge ci melo bu diksiyoner ba ci prezan bu faral
 
-Bu jëf bi di faral (bés bu ne, ayubés bu ne…), melo bi soppiku, di `-tzen` walla `-ten` (li nga gis ci unites 7) + jëf ju taxaw (auxiliaire) **dut/duzu/du…** (xam nga ko ci *ukan*):
+Bu jëf bi di faral (bés bu ne, ayubés bu ne…), melo bi soppiku, di `-tzen` walla `-ten` (li nga gis ci unite 7) + jëf ju taxaw (auxiliaire) **dut/duzu/du…** (xam nga ko ci *ukan*):
 
 | Persona | Misaal | Wolof |
 |---|---|---|

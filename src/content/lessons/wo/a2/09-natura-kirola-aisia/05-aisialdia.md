@@ -89,7 +89,7 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Tëj bu unites: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak fer. Fii lépp dafa dajee: plaan yi (unites 06), dajee (unites 06), bëgg-bëgg (njàng bu jiitu) ak xaalisu tike (A1). A2 tàmbali na mel ni dund bu dëgg.
+Tëj bu unite: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak fer. Fii lépp dafa dajee: plaan yi (unite 06), dajee (unite 06), bëgg-bëgg (njàng bu jiitu) ak xaalisu tike (A1). A2 tàmbali na mel ni dund bu dëgg.
 
 ## Menu bu diw-ayubés
 

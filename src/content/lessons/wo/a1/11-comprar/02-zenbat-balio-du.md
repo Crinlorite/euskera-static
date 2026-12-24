@@ -83,7 +83,7 @@ Ngir jëndi, war nga xam laaj njëg te dégg tontu bi. Ci euskera am na ñaari l
 |---|---|---|
 | *Zenbat balio du?* | Ñaata la jar? | bu nga xool njaay mu wóor |
 | *Zenbat da?* | Ñaata la? | ci muj, bu ñuy fey |
-| *Zenbatean dago kiloa?* | Kilo bi ñaata la? | bu nga laaj njëg ci unites |
+| *Zenbatean dago kiloa?* | Kilo bi ñaata la? | bu nga laaj njëg ci unite |
 
 `Zenbat` maanaam mooy "ñaata". *Balio* mooy "jar". *Du* mooy melo "am/def" ci jëf (verbe) *ukan*.
 

@@ -78,7 +78,7 @@ exercises:
     es: Am na leneen?
 ---
 
-Njàng bii dafay boole li nga jàng ci unites bi. Dinanu def **listu jënd**, séddale njaay yi ci bitik, te def ab waxtaan bu gàtt.
+Njàng bii dafay boole li nga jàng ci unite bi. Dinanu def **listu jënd**, séddale njaay yi ci bitik, te def ab waxtaan bu gàtt.
 
 ## Listu jënd bi (erosketa-zerrenda)
 

@@ -114,7 +114,7 @@ Wax ci telefon ci beneen làkk dafa të. Gisuloo kanam, amul yëngu. Loolu tax n
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deitzeko* (na ma woo: yónnee yu laaj ànd nañu ak *-t(z)eko*; yu xibaar, ak *-la*, ni *bilera bihar dela*) — NOR-NORI-NORK bu unites 03 mooy yilif telefon bi. Woo mooy *deitu* + NORI: *deitu diot* (woo naa ko), *deituko dizut* (dinaa la woo).
+Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deitzeko* (na ma woo: yónnee yu laaj ànd nañu ak *-t(z)eko*; yu xibaar, ak *-la*, ni *bilera bihar dela*) — NOR-NORI-NORK bu unite 03 mooy yilif telefon bi. Woo mooy *deitu* + NORI: *deitu diot* (woo naa ko), *deituko dizut* (dinaa la woo).
 
 ## Jafe-jafe yu teknik (yu bare)
 

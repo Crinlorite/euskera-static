@@ -29,7 +29,7 @@ exercises:
   - Giltzak bizilagunarekin eman dut
   - Bizilaguna giltzei eman diot
   answer: 0
-  explanation: NOR (giltzak, plireer) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. Per bu unites 03, di ler.
+  explanation: NOR (giltzak, plireer) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. Per bu unite 03, di ler.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
   prompt: SEETATI · Ban kàddu mooy wone LU DOON ci pase?
@@ -55,7 +55,7 @@ exercises:
   prompt: SEETATI · Bi ma nekkee ndaw, daan naa dem tefes = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
-  explanation: 'Pase + -nean (denborazkoak) + ohi (lu doon): txikia nintzen**ean**, joan **ohi** nintzen. Ñaari mbir bu unites, boole.'
+  explanation: 'Pase + -nean (denborazkoak) + ohi (lu doon): txikia nintzen**ean**, joan **ohi** nintzen. Ñaari mbir bu unite, boole.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
   prompt: SEETATI · Ñëw nanu ngir màggal sa bésu juddu = zure urtebetetzea ___ etorri gara.

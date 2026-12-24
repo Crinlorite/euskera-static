@@ -41,7 +41,7 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
-  explanation: '*Zaletasuna* = bëgg-bëgg. «Nire zaletasun gogokoena» walla «nire zaletasunik gogokoena» — ñoom ñépp mën nañu (superlatif ak -ik, unites 04).'
+  explanation: '*Zaletasuna* = bëgg-bëgg. «Nire zaletasun gogokoena» walla «nire zaletasunik gogokoena» — ñoom ñépp mën nañu (superlatif ak -ik, unite 04).'
 - id: ex-a2-na4-fc
   type: flashcards
   cards:

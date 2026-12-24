@@ -84,7 +84,7 @@ exercises:
     - { eu: "bizikletaz", es: "ci welo" }
 ---
 
-Unites bu tukki bi tàmbali na. Are bu njëkk: **jumtukaayi tukki yi** ak jëf yi ngir jëfandikoo leen. Ak ënsitirumaantal bi *-z* (instrumental) nga xamoon ca A1, wax «ci tren» walla «ci welo» ab sufiks la (suffixe).
+Unite bu tukki bi tàmbali na. Are bu njëkk: **jumtukaayi tukki yi** ak jëf yi ngir jëfandikoo leen. Ak ënsitirumaantal bi *-z* (instrumental) nga xamoon ca A1, wax «ci tren» walla «ci welo» ab sufiks la (suffixe).
 
 ## Jumtukaayi tukki yi
 

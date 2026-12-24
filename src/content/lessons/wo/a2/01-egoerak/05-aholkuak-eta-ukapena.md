@@ -84,7 +84,7 @@ exercises:
     es: Jéemal teey
 ---
 
-Njàng bii dafay boole ñetti mbir yu unites bi: danuy jox **digal**, tere, ak kàddu yu baax ngir dundu bu wér. Dinga jàng **ndigal bu negasooŋ** (impératif) ak ay kàddu yu A2 yu bare ngir wax lu war a def.
+Njàng bii dafay boole ñetti mbir yu unite bi: danuy jox **digal**, tere, ak kàddu yu baax ngir dundu bu wér. Dinga jàng **ndigal bu negasooŋ** (impératif) ak ay kàddu yu A2 yu bare ngir wax lu war a def.
 
 ## Ndigal bu negasooŋ: *ez* + partisip (participe)
 

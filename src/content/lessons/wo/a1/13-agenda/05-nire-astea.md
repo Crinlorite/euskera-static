@@ -77,7 +77,7 @@ exercises:
     es: féex naa
 ---
 
-Njàng bu mujj ci unites bi: nuy def **ayubés bu mat** boole lépp li nga jàng. Bés yi, futir, randewu, kàddu yu kañ... làkk wi ngir plan.
+Njàng bu mujj ci unite bi: nuy def **ayubés bu mat** boole lépp li nga jàng. Bés yi, futir, randewu, kàddu yu kañ... làkk wi ngir plan.
 
 ## Laaj bu ubbeeku
 

@@ -19,7 +19,7 @@ exercises:
   - Rafet na lool
   - Tuuti na torop
   answer: 1
-  explanation: '*-egi* bu unites 04 (gehiegi/gutxiegi) ci dayo: handi**egi**a = mag na torop; txiki**egi**a = tuuti na torop.'
+  explanation: '*-egi* bu unite 04 (gehiegi/gutxiegi) ci dayo: handi**egi**a = mag na torop; txiki**egi**a = tuuti na torop.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Bëgg nga delloo mbir te jot sa xaalis. Wax nga…"
@@ -132,7 +132,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex 
 >
 > *— Primeran, eskerrik asko.*
 
-Xoolal NOR-NORI-NORK yu lëkkaloo: *itzuliko didazue* (dingeen ma ko delloo), *itzuliko dizugu* (dinanu la ko delloo). Unites 03 di liggéey ci dund bu dëgg.
+Xoolal NOR-NORI-NORK yu lëkkaloo: *itzuliko didazue* (dingeen ma ko delloo), *itzuliko dizugu* (dinanu la ko delloo). Unite 03 di liggéey ci dund bu dëgg.
 
 ## Solde ak njëg (seetati bu neex)
 

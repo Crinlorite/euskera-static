@@ -153,7 +153,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 | *irakurri* | *irakurtzen dut* | damay jàng |
 | *erosi* | *erosten dut* | damay jënd |
 
-> **Lutax ñenn ànd nañu ak NAIZ, ñeneen ak DUT?** Wuute bu mag bi ci euskera la. *Esnatzen naiz* (damay yewwu) lu ma dikkal la: amul obje. *Jaten dut* (damay lekk) am na obje: *ogia jaten dut* (damay lekk mburu). Lii dees na ko xool bu baax ci unites bi ci topp — léegi dencal jëf bu ne ak jëfam ju taxaw.
+> **Lutax ñenn ànd nañu ak NAIZ, ñeneen ak DUT?** Wuute bu mag bi ci euskera la. *Esnatzen naiz* (damay yewwu) lu ma dikkal la: amul obje. *Jaten dut* (damay lekk) am na obje: *ogia jaten dut* (damay lekk mburu). Lii dees na ko xool bu baax ci unite bi ci topp — léegi dencal jëf bu ne ak jëfam ju taxaw.
 
 ## Marku yu yoon
 

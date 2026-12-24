@@ -93,7 +93,7 @@ Njàng bii di boole ñaari pàcc yu A2 yu jariñ:
 1. **Yëg-yëg** ak taxawaayu xol (yu ñu miin, xam nga leen ci A1; fii nga leen di yaatal).
 2. **Lëkkaloo yu waxtaan** ngir lay ak leeral: *gainera, hala ere, beraz, alde batetik...*
 
-Lii di tëj unites bi, te jox na la jumtukaay ngir xalaat yu gën a dëpp.
+Lii di tëj unite bi, te jox na la jumtukaay ngir xalaat yu gën a dëpp.
 
 ## Yëg-yëg: kàddu ak *egon* + taxawaayu
 

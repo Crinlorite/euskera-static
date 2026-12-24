@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = kàrtu nasyonaal bi. Li ci des, ngir valiis bu unites bu jiitu la 😄.'
+  explanation: '*NANa* (Nortasun Agiri Nazionala) = kàrtu nasyonaal bi. Li ci des, ngir valiis bu unite bu jiitu la 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Bëgg naa laaj randewu = ___ eskatu nahi dut.

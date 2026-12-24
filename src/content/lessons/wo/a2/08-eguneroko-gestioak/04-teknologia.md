@@ -38,7 +38,7 @@ exercises:
   explanation: '*Posta elektronikoa* = imeel bi (dinga dégg itam *emaila*, wóor).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
-  prompt: War nañu wàcce aplikasooŋ bi = aplikazioa ___ behar da.
+  prompt: War nañu wàcce aplikasiyoŋ bi = aplikazioa ___ behar da.
   answers:
   - deskargatu
   - jaitsi
@@ -65,7 +65,7 @@ exercises:
   - eu: posta elektronikoa
     es: imeel bi
   - eu: aplikazioa
-    es: aplikasooŋ bi
+    es: aplikasiyoŋ bi
   - eu: deskargatu
     es: wàcce
   - eu: piztu
@@ -141,7 +141,7 @@ Jóge kayit ba piksel: njàng bu **teknolosi bu bés**. Kos nga jëfandikoo tée
 >
 > *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — Denc nga nataal yi? Bul far dara!
 >
-> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Wàcce nga aplikasooŋ bi, sos nga kont bi, te jeex na.
+> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Wàcce nga aplikasiyoŋ bi, sos nga kont bi, te jeex na.
 
 ## Waxtaan: ndimbal bu njaboot
 
