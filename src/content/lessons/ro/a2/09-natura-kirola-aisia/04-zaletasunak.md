@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Îmi place să fac fotografii = argazkiak ___ gustatzen zait."
   answers: ["ateratzea", "egitea"]
-  explanation: "Atera → atera**tzea** (acțiunea de a face). Cu gustatzen zait, verbul este nominalizat în -tzea."
+  explanation: "Atera → atera**tzea** (a scoate / a face fotografii). Cu gustatzen zait, verbul este nominalizat în -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Hobby-ul meu preferat este călătoritul = nire ___ gogokoena bidaiatzea da.

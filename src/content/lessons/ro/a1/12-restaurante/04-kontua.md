@@ -26,7 +26,7 @@ exercises:
   prompt: '"Kobratuko al didazu?" înseamnă…'
   options:
   - Cât costă?
-  - Mă încasezi?
+  - Îmi încasezi nota?
   - Ai rest?
   - Mai vrei?
   answer: 1
@@ -51,7 +51,7 @@ exercises:
   - eu: Atera kontua, mesedez
     es: Adu-mi nota, te rog
   - eu: Kobratuko al didazu?
-    es: Mă încasezi?
+    es: Îmi încasezi nota?
   - eu: Zenbat da dena?
     es: Cât costă totul?
   - eu: Txartelaz ordain dezaket?
@@ -70,7 +70,7 @@ exercises:
     es: Mulțumesc mult, a fost foarte bun
 ---
 
-Sfârșitul mesei are propriul său mic scenariu: cererea notei de plată, plata și luarea la revedere.
+Sfârșitul mesei are propriul său mic scenariu: să ceri nota de plată, să plătești și să îți iei la revedere.
 
 ## Cererea notei de plată
 
@@ -80,7 +80,7 @@ Trei moduri, toate corecte:
 |---|---|---|
 | **Kontua, mesedez.** | Nota, vă rog. | neutru, clar |
 | **Atera kontua, mesedez.** | Adu-mi nota, te rog. | neutru |
-| **Kobratuko al didazu?** | Mă încasezi? | politicos (viitor) |
+| **Kobratuko al didazu?** | Îmi încasezi nota? | politicos (viitor) |
 
 `Kobratuko al didazu?` se aude foarte des în baruri și restaurante informale. *Al* este o particulă interogativă și *didazu* înseamnă „(tu) mie” (NOR-NORI-NORK).
 
@@ -109,7 +109,7 @@ Trei moduri, toate corecte:
 - În restaurante cu o notă de plată mai mare: 1-2 euro de persoană, dacă ți-a plăcut.
 - Niciodată nu este necesar tipicul 10% în stilul altor țări.
 
-## Luarea la revedere
+## Cum să îți iei la revedere
 
 - **Eskerrik asko, oso ondo zegoen!** — Mulțumesc mult, a fost foarte bun!
 - **Zuri! Agur!** — Ție! La revedere!

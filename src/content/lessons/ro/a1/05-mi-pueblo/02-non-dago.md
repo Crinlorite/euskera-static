@@ -80,11 +80,11 @@ exercises:
   - eu: Madrilen
     es: în Madrid
   - eu: nago
-    es: sunt
+    es: sunt (eu)
   - eu: dago
     es: este
   - eu: daude
-    es: sunt
+    es: sunt (ei/ele)
 ---
 
 Cunoști deja sufixul **`-(e)an`** din lecția „Unde locuiești” (*Bilbon bizi naiz*). Aici îl aplicăm la cartier: unde se află fiecare lucru.
@@ -138,4 +138,4 @@ Pentru a spune **unde se află** ceva, adaugă sufixul **`-(e)an`** la loc:
 >
 > — *Eskerrik asko!*
 
-> **Truc:** *non* = „unde” în euskera. Orice răspuns la *non…?* conține un substantiv cu sufixul `-(e)an` sau un adverb de loc (*hemen*, *hor*, *han* — le vei vedea în lecția următoare).
+> **Truc:** *non* = „unde” în bască. Orice răspuns la *non…?* conține un substantiv cu sufixul `-(e)an` sau un adverb de loc (*hemen*, *hor*, *han* — le vei vedea în lecția următoare).

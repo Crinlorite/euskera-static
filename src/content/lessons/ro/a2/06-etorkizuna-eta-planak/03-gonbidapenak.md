@@ -83,7 +83,7 @@ exercises:
   - eu: gonbidatzen zaitut
     es: te invit
   - eu: nire kontu
-    es: fac eu cinste / pe contul meu
+    es: fac eu cinste / pe cheltuiala mea
 - id: ex-a2-et3-mp
   type: match-pairs
   pairs:

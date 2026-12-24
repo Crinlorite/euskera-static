@@ -73,14 +73,14 @@ exercises:
   - eu: lanera
     es: la muncă
   - eu: euskaltegira
-    es: la euskaltegi (școală de euskera)
+    es: la euskaltegi (școală de bască)
   - eu: etxera
     es: acasă
   - eu: ohera
     es: la culcare
 ---
 
-Această lecție reunește tot ce s-a învățat în unitate: ora, momentele zilei, verbele de rutină și frecvența. Scopul este să poți povesti ziua ta întreagă în euskera de la început până la sfârșit.
+Această lecție reunește tot ce s-a învățat în unitate: ora, momentele zilei, verbele de rutină și frecvența. Scopul este să poți povesti ziua ta întreagă în bască de la început până la sfârșit.
 
 ## Întrebarea cheie: "Zer ordutan…?"
 
@@ -144,4 +144,4 @@ Urmează acest șablon cu informațiile tale reale. Este cea mai bună metodă d
 - *Beti* — întotdeauna
 - *Inoiz ez* — niciodată
 
-> **Notă culturală:** în Euskal Herria multă lume ia prânzul (*bazkaldu*) între 14:00 și 15:00 și cinează (*afaldu*) destul de târziu, pe la 21:00-22:00. *Hamaiketakoa* — gustarea de la ora unsprezece dimineața, de obicei un pintxo sau un sandviș — este o instituție. Dacă mergi cu o cuadrilă și la ora 11 cineva spune *hamaiketakoa egitera goaz*, deja știi ce urmează.
+> **Notă culturală:** în Euskal Herria multă lume ia prânzul (*bazkaldu*) între 14:00 și 15:00 și cinează (*afaldu*) destul de târziu, pe la 21:00-22:00. *Hamaiketakoa* — gustarea de la ora unsprezece dimineața, de obicei un pintxo sau un sandviș — este o instituție. Dacă mergi cu un grup de prieteni (*cuadrilla*) și la ora 11 cineva spune *hamaiketakoa egitera goaz*, deja știi ce urmează.

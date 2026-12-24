@@ -91,7 +91,7 @@ exercises:
   - eu: Madriletik
     es: din Madrid
   - eu: Nondik nora?
-    es: De unde la unde?
+    es: De unde încotro?
 - id: ex-nzt-mp
   type: match-pairs
   pairs:
@@ -143,13 +143,13 @@ Se adaugă la locul de origine. Tiparul se adaptează în funcție de terminați
 
 ## NORA și NONDIK împreună: nondik nora?
 
-Este foarte frecvent să le combini pe ambele într-o singură frază: **"de unde la unde"**.
+Este foarte frecvent să le combini pe ambele într-o singură frază: **"de unde încotro"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Avionul merge din Bilbao la Madrid.
 - **Autobusa Iruñetik Tuterara doa.** — Autobuzul merge din Pamplona la Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia merge de la bancă la supermarket.
 
-Întrebarea generală este **Nondik nora?**: "de unde la unde?".
+Întrebarea generală este **Nondik nora?**: "de unde încotro?".
 
 > **Mini-truc:** cele trei întrebări de bază despre loc sunt: ***Non?*** (a sta), ***Nora?*** (a merge), ***Nondik?*** (a veni). Iar cele trei sufixe corespunzătoare sunt: **-an / -ra / -tik**. Aproape tot ce vei spune despre locuri încape în acest trio.
 

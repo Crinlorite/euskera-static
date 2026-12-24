@@ -21,7 +21,7 @@ exercises:
     - { eu: "kuadrilla", es: "gașcă / grup de prieteni" }
 - id: ex-10-01-mc1
   type: multiple-choice
-  prompt: Cine este "bizilaguna" ta?
+  prompt: Cine este "bizilaguna" tău?
   options:
   - Fratele tău
   - Șeful tău
@@ -67,7 +67,7 @@ exercises:
 
 ## Cuvintele-cheie
 
-| Euskera | Română | Ce tip de relație |
+| Bască | Română | Ce tip de relație |
 |---|---|---|
 | *laguna* | prieten/ă | încredere personală |
 | *lagun mina* | prieten/ă apropiat/ă | încredere maximă |
@@ -80,7 +80,7 @@ exercises:
 
 ## Sufixul -kide
 
-Foarte productiv în euskera. Înseamnă "membru / coleg":
+Foarte productiv în bască. Înseamnă "membru / coleg":
 
 - **ikaskidea** = *ikas-* (a studia) + *kide* → coleg de studii
 - **lankidea** = *lan* (muncă) + *kide* → coleg de muncă
@@ -94,7 +94,7 @@ Foarte productiv în euskera. Înseamnă "membru / coleg":
 
 Ambele se traduc prin "vecin", dar există o nuanță:
 
-- **bizilaguna** → cine locuiește în aceeași clădire / scară ca tine. Îl vezi în lift, pe scară.
+- **bizilaguna** → cel care locuiește în aceeași clădire / scară ca tine. Îl vezi în lift, pe scară.
 - **auzokidea** → vecin din cartier, în sens mai larg.
 
 În conversația de zi cu zi se amestecă, dar în contexte formale (ședințe de proprietari, anunțuri pe scară) apare de obicei **bizilaguna**.

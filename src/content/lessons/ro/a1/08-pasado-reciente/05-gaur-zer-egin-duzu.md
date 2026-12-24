@@ -33,7 +33,7 @@ exercises:
   - Pentru că înseamnă plural
   - Este o greșeală, ar trebui să fie doar Mikel
   answer: 1
-  explanation: 'În euskera, subiectul verbelor tranzitive poartă marca NORK (-k): Mikel**ek** a citit ziarul.'
+  explanation: 'În bască, subiectul verbelor tranzitive poartă marca NORK (-k): Mikel**ek** a citit ziarul.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
   prompt: "Am luat la micul dejun pâine prăjită și cafea = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu\")."
@@ -41,7 +41,7 @@ exercises:
   explanation: "Pentru „a lua/a mânca mai multe lucruri” se folosește *ditut* (auxiliarul de plural al lui ukan): *hartu/jan ditut*. Merge și *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Am mers pe jos la euskaltegi = Euskaltegira oinez ___ ___ (completează: participiu + auxiliar).'
+  prompt: 'Am mers pe jos la euskaltegi = Euskaltegira oinez ___ ___ (completează: participiu + auxiliar pentru „eu”).'
   answers:
   - joan naiz
   explanation: „Joan" intranzitiv + „naiz" pentru persoana I = „joan naiz".
@@ -98,7 +98,7 @@ Pentru a povesti ziua, urmează acest traseu:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Traducere aproximativă:
-> *Azi m-am trezit la șapte dimineața. M-am ridicat imediat și am făcut un duș. La micul dejun am băut cafea cu lapte și am mâncat pâine prăjită. Apoi am ieșit din casă și am mers pe jos la euskaltegi. Dimineața am învățat euskera și am vorbit cu colegii.*
+> *Azi m-am trezit la șapte dimineața. M-am ridicat imediat și am făcut un duș. La micul dejun am băut cafea cu lapte și am mâncat pâine prăjită. Apoi am ieșit din casă și am mers pe jos la euskaltegi. Dimineața am învățat bască și am vorbit cu colegii.*
 >
 > *La prânz m-am întors acasă. La masă am mâncat salată și pește. Apoi am tras un pui de somn.*
 >
@@ -132,6 +132,6 @@ Acest lucru este esențial: cele două sisteme coexistă și deseori se amestec�
 >
 > *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — De obicei beau cafea, dar azi am băut ceai.
 
-A ști să alternezi este baza nivelului A1: dacă stăpânești ambele forme și ambele auxiliare, ai deja coloana vertebrală a euskerei orale de zi cu zi.
+A ști să alternezi este baza nivelului A1: dacă stăpânești ambele forme și ambele auxiliare, ai deja coloana vertebrală a limbii basce orale de zi cu zi.
 
-> **Ca încheiere:** cel mai bun mod de a fixa toate acestea este *să-ți povestești ziua cu voce tare în fiecare seară înainte de culcare*, timp de o săptămână. Dacă îți lipsește un cuvânt, caută-l — dar exercițiul mental de a trece totul în euskera este ceea ce automatizează sistemul NOR/NOR-NORK. Aurrera!
+> **Ca încheiere:** cel mai bun mod de a fixa toate acestea este *să-ți povestești ziua cu voce tare în fiecare seară înainte de culcare*, timp de o săptămână. Dacă îți lipsește un cuvânt, caută-l — dar exercițiul mental de a trece totul în bască este ceea ce automatizează sistemul NOR/NOR-NORK. Aurrera!

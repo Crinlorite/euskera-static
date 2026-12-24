@@ -97,7 +97,7 @@ exercises:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
-## Distingerea cheie: NOR vs NOR-NORK
+## Distincția cheie: NOR vs NOR-NORK
 
 Aceasta este **regula fundamentală** a limbii basce și principala dificultate a acestei unități:
 

@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: Gaztetan + egunero + egiten nuen = imperfect obișnuit. Azi-trecut recent / viitor / chiar acum sunt celelalte trei.
+  explanation: Gaztetan + egunero + egiten nuen = imperfect habitual. Azi-trecut recent / viitor / chiar acum sunt celelalte trei.
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: RECAPITULARE · "Nu știu dacă muzeul va fi deschis" = …
@@ -76,7 +76,7 @@ exercises:
   - eu: iritsi nintzenean
     es: când am ajuns
   - eu: bazkaldu ondoren
-    es: după ce am mâncat
+    es: după masă
   - eu: ikasteko / ikastera
     es: pentru a învăța / să învăț
   - eu: handiegia
@@ -139,7 +139,7 @@ Poți spune că stăpânești nivelul A2 dacă știi să faci asta fără să te
 
 1. ✅ Să povestești **ce ai făcut** weekendul trecut (3 propoziții la trecut).
 2. ✅ Să povestești **ce vei face** în următorul (3 propoziții la viitor).
-3. ✅ Să ceri ceva într-un magazin **și să returnezi** a doua zi.
+3. ✅ Să ceri ceva într-un magazin **și să-l returnezi** a doua zi.
 4. ✅ Să lași un **mesaj telefonic**: cine ești, ce vrei, să te sune înapoi.
 5. ✅ Să-ți povestești **viața** în șase propoziții (trecut → prezent → planuri).
 6. ✅ Să te plângi de **vreme** în cunoștință de cauză. ☔

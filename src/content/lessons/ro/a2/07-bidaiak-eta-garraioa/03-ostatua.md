@@ -5,7 +5,7 @@ code: 03-ostatua
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 3
-title: Cazarea — hotel, rezervare și ședere
+title: Ostatua — hotel, rezervare și ședere
 estimatedMinutes: 12
 covers:
 - a2-accommodation

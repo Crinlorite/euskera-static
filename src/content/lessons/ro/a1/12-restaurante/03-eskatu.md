@@ -36,7 +36,7 @@ exercises:
   prompt: Pentru a întreba „și pentru tine?” persoanei care te însoțește = Eta ___?
   answers:
   - zuretzat
-  explanation: '*Zuretzat* — „pentru tine” (forma standard, de politețe).'
+  explanation: '*Zuretzat* — „pentru tine” / „pentru dumneavoastră” (forma standard, de politețe).'
 - id: ex-esk-fb2
   type: fill-in-blank
   prompt: „Ca felul doi, carne” = Bigarrenerako, ___
@@ -74,7 +74,7 @@ Chelnerul va începe cu una dintre acestea:
 
 Pentru a-ți organiza comanda, există trei expresii foarte utile:
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *Hasteko...* | Pentru a începe... |
 | *Bigarrenerako...* | Ca felul doi... |
@@ -100,7 +100,7 @@ Exemplu complet:
 ## Preferințe
 
 - **Nahiago dut...** — Prefer...
-   - *Nahiago dut arraina haragia baino.* — Prefer peștele decât carnea.
+   - *Nahiago dut arraina haragia baino.* — Prefer peștele în locul cărnii.
 - **Ez dut ... nahi.** — Nu vreau...
 - **Ez zait gustatzen.** — Nu îmi place.
 - **... gustatzen zait.** — Îmi place...

@@ -103,7 +103,7 @@ Odată ce știi să spui „este în X”, următorul pas este să spui **unde a
 
 ## Pozițiile de bază
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *aurrean* | în față |
 | *atzean* | în spate |
@@ -121,7 +121,7 @@ Odată ce știi să spui „este în X”, următorul pas este să spui **unde a
 
 Formula de bază este **(referință)-(r)en + poziție**. Referința preia genitivul `-(r)en` (ceea ce corespunde cazului genitiv în română):
 
-| Euskera | Română (literal) |
+| Bască | Română (literal) |
 |---|---|
 | **mahaiaren gainean** | deasupra mesei (lit. „a mesei, deasupra”) |
 | **etxearen aurrean** | în fața casei |
@@ -144,13 +144,13 @@ Model: referința este prima, **apoi** poziția. Este exact invers față de rom
 
 Pentru a indica rapid, există trei adverbe — sunt **trei distanțe**:
 
-| Euskera | Română | Când |
+| Bască | Română | Când |
 |---|---|---|
 | *hemen* | aici | aproape de vorbitor |
 | *hor* | acolo | aproape de ascultător |
 | *han* | acolo (departe) | departe de amândoi |
 
-> Aceste trei adverbe corespund demonstrativelor *hau / hori / hura* și cu formele lor locative lungi *honetan / horretan / hartan* („în acesta / în acela / în acela de departe”).
+> Aceste trei adverbe corespund demonstrativelor *hau / hori / hura* și formelor lor locative lungi *honetan / horretan / hartan* („în acesta / în acela / în acela de departe”).
 
 Exemple rapide:
 

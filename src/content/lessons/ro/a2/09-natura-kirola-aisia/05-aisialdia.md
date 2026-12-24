@@ -93,7 +93,7 @@ exercises:
 
 ## Meniul de weekend
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Concertul | *kontzertua* |
 | Teatrul (clădirea) | *antzokia* |
@@ -107,7 +107,7 @@ exercises:
 
 ## Biletele
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Biletul | *sarrera* |
 | A cumpăra bilete | *sarrerak erosi* |
@@ -142,4 +142,4 @@ exercises:
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — La târg am cumpărat brânză, pâine și cidru. A meritat.
 
-> **Notă:** agenda culturală bască are propriile sale cuvinte: *gaztetxea* („colțul” autogestionat pentru concerte ieftine), *bertso-saioa* (sesiune de *bertsolari*), *herriko jaiak*… Și cel mai mare *Azoka* dintre toate: **Durangoko Azoka**, târgul de carte și discuri basce din decembrie — pelerinajul anual al cititorului *euskaldun*.
+> **Notă:** agenda culturală bască are propriile sale cuvinte: *gaztetxea* (clubul autogestionat pentru concerte ieftine), *bertso-saioa* (sesiune de *bertsolari*), *herriko jaiak*… Și cel mai mare *Azoka* dintre toate: **Durangoko Azoka**, târgul de carte și discuri basce din decembrie — pelerinajul anual al cititorului *euskaldun*.

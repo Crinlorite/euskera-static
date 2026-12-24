@@ -105,7 +105,7 @@ Pentru a întreba prețurile în bască și a înțelege ce ți se spune la cas�
 
 ## Întrebarea cheie
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *Zenbat balio du?* | Cât costă? |
 | *Zenbat da?* | Cât este? |
@@ -118,7 +118,7 @@ Pentru a întreba prețurile în bască și a înțelege ce ți se spune la cas�
 
 Ai văzut deja numerele de la 1 la 10 în unitatea despre familie. Iată-le pe cele de la 11 la 20:
 
-| Număr | Euskera |
+| Număr | Bască |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -137,7 +137,7 @@ Ai văzut deja numerele de la 1 la 10 în unitatea despre familie. Iată-le pe c
 
 Aici este surpriza limbii basce. Zecile se numără **în grupuri de 20**:
 
-| Număr | Euskera | Logică |
+| Număr | Bască | Logică |
 |---|---|---|
 | 20 | *hogei* | bază |
 | 30 | *hogeita hamar* | "20 și 10" |
@@ -153,7 +153,7 @@ Aici este surpriza limbii basce. Zecile se numără **în grupuri de 20**:
 
 ## Cum să spui un preț
 
-| Preț | Euskera |
+| Preț | Bască |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |

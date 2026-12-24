@@ -104,7 +104,7 @@ Boss-ul final al vieții de adult: **birocrația**. Respiră: cu zece cuvinte bi
 
 ## Vocabularul birocrației
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Primăria | *udaletxea* |
 | Registrul de evidență / a se înregistra | *errolda / erroldatu* |

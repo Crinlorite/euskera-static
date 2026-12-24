@@ -136,7 +136,7 @@ Compară prezentul cu imperfectul:
 
 Compară:
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Ieri am fost la muncă | *Atzo lanera **joan nintzen*** |
 | Înainte mergeam la muncă cu bicicleta | *Lehen lanera bizikletaz **joaten nintzen*** |
@@ -149,7 +149,7 @@ Pentru a spune „făceam” (ca acțiune în desfășurare), folosești perifra
 
 > **-tzen + ari + izan la trecut** (NOR)
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Mâncam | *Jaten **ari nintzen*** |
 | Lucram | *Lanean **ari ginen*** |
@@ -162,7 +162,7 @@ Pentru a spune „făceam” (ca acțiune în desfășurare), folosești perifra
 
 Acești marcatori de timp înclină propoziția spre imperfect/obicei:
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Când eram mic | *Txikitan* |
 | Când eram tânăr | *Gaztea nintzenean* |
@@ -182,8 +182,8 @@ Acești marcatori de timp înclină propoziția spre imperfect/obicei:
 
 ## Capcane frecvente
 
-1. **Verb regulat + -tzen** funcționează aproape întotdeauna. Atenție: *jan → jaten* (nu *jantzen*), *edan → edaten*, *egin → egiten*. Acestea se memorizează la A1.
+1. **Verb regulat + -tzen** funcționează aproape întotdeauna. Atenție: *jan → jaten* (nu *jantzen*), *edan → edaten*, *egin → egiten*. Acestea se memorează la A1.
 2. **Nu traduce literal „eram fiind”**: în bască, imperfectul acoperă o mare parte din utilizările trecutului descriptiv, fără a fi nevoie să adaugi *ari*.
 3. **Auxiliarul este același** ca și cu participiul (*nintzen, nuen*); singurul lucru care se schimbă este forma verbului principal.
 
-> **Rezumat practic:** dacă propoziția răspunde la „ce s-a întâmplat?” → *partizipio + auxiliar* (burutua). Dacă răspunde la „ce făceai în mod obișnuit?” sau „cum era?” → *-tzen + auxiliar la trecut* (ez-burutua). Dacă răspunde la „ce făceai în acel moment?” → *-tzen ari + izan la trecut* (puntukaria).
+> **Rezumat practic:** dacă propoziția răspunde la „ce s-a întâmplat?” → *participiu + auxiliar* (burutua). Dacă răspunde la „ce făceai în mod obișnuit?” sau „cum era?” → *-tzen + auxiliar la trecut* (ez-burutua). Dacă răspunde la „ce făceai în acel moment?” → *-tzen ari + izan la trecut* (puntukaria).

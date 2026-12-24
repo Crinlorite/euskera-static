@@ -21,7 +21,7 @@ exercises:
     - "Mahai bi lagunak, mesedez"
     - "Bi lagun mahaian"
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"o masă pentru două persoane\". *-entzat* înseamnă „pentru”; cu un număr în față, numele merge fără articol (bi lagun + -entzat)."
+  explanation: "\"Mahai bat bi lagunentzat\" = \"o masă pentru două persoane\". *-entzat* înseamnă „pentru”; cu un număr în față, substantivul stă fără articol (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" înseamnă…'

@@ -187,4 +187,4 @@ Pentru a spune „de X ori” folosești formula **număr + aldiz**:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Notă culturală:** *auzo-elkarteak* (asociațiile de locatari) sunt o piesă fundamentală a vieții sociale în multe localități din Euskal Herria. Organizează sărbători, ateliere de limba bască, ieșiri la munte și campanii de mediu. Participarea este una dintre cele mai bune modalități de a practica limba în uz real.
+> **Notă culturală:** *auzo-elkarteak* (asociațiile de cartier) sunt o piesă fundamentală a vieții sociale în multe localități din Euskal Herria. Organizează sărbători, ateliere de limba bască, ieșiri la munte și campanii de mediu. Participarea este una dintre cele mai bune modalități de a practica limba în uz real.

@@ -64,7 +64,7 @@ exercises:
   - eu: datorren urtean
     es: anul viitor
   - eu: asteburuan
-    es: weekendul
+    es: în weekend
   - eu: aste honetan
     es: săptămâna aceasta
   - eu: orain
@@ -96,7 +96,7 @@ Pentru a vorbi despre planuri, trebuie să stăpânești indicatorii temporali. 
 
 ## Axa de bază
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *atzo* | ieri |
 | *gaur* | astăzi |
@@ -110,7 +110,7 @@ Trei cuvinte scurte (*atzo, gaur, bihar*) și *etzi* — cu acestea rezolvi apro
 
 Pentru a spune „săptămâna viitoare”, „luna viitoare” se folosește **datorren** + substantiv:
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *datorren astean* | săptămâna viitoare |
 | *datorren astelehenean* | lunea viitoare |
@@ -129,7 +129,7 @@ Pentru „săptămâna aceasta”, „weekendul acesta”:
 
 ## Alți indicatori cheie
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *orain* | acum |
 | *gero* | apoi, după |

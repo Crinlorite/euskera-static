@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = pașaportul. *Errolda-agiria* este certificatul de rezidență, *ordutegia* este orarul iar *errezeta* este rețeta.'
+  explanation: '*Pasaportea* = pașaportul. *Errolda-agiria* este certificatul de rezidență, *ordutegia* este orarul, iar *errezeta* este rețeta.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Alege planul bine ordonat pentru vacanță:'
@@ -51,7 +51,7 @@ exercises:
   prompt: Am intenția să vizitez trei muzee = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
-  explanation: 'Recapitularea unității 06: *-tzeko asmoa dut* = am intenția de. Călătoriile sunt un teren pur al intențiilor.'
+  explanation: 'Recapitularea unității 06: *-tzeko asmoa dut* = am intenția să… Călătoriile sunt un teren pur al intențiilor.'
 - id: ex-a2-bi4-fc
   type: flashcards
   cards:
@@ -87,11 +87,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Alege destinația
+    es: A alege destinația
   - eu: Txartelak erosiko ditugu
-    es: Cumpără bilete
+    es: A cumpăra bilete
   - eu: Hotela erreserbatuko dugu
-    es: Rezervă cazarea
+    es: A rezerva cazarea
   - eu: Maleta prestatuko dut
     es: A face valiza
   - eu: Ez ahaztu kargagailua!

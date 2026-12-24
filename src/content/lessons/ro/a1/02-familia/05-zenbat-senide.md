@@ -22,7 +22,7 @@ exercises:
   explanation: „Ditut” = „eu am (mai mulți/multe)” — formă a verbului „ukan” (a avea) NOR-NORK.
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Cum se spune „trei” în euskera?
+  prompt: Cum se spune „trei” în bască?
   options:
   - bat
   - bi
@@ -65,7 +65,7 @@ Pentru a vorbi despre câți membri are o familie, folosim:
 
 ## Numerele de la 1 la 10
 
-| Număr | Euskera |
+| Număr | Bască |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |
@@ -84,7 +84,7 @@ Aici apare o primă formă a verbului **ukan** (a avea), pe care o vom vedea în
 
 - **Anaia bat dut.** — Am un frate.
 - **Bi anaia ditut.** — Am doi frați.
-- **Hiru seme ditut.** — Am trei copii.
+- **Hiru seme ditut.** — Am trei fii.
 - **Ez dut anaiarik.** — Nu am frați. (formă negativă)
 
 > **dut** se folosește când ceea ce ai este **un singur lucru** sau un substantiv la singular. **ditut** se folosește când sunt **mai multe lucruri**. Este ca diferența dintre „am o carte” (singular) și „am cărți” (plural).

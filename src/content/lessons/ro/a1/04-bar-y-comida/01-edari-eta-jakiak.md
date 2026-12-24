@@ -15,7 +15,7 @@ exercises:
   prompt: '"Kafe hutsa" înseamnă…'
   options:
   - cafea cu lapte
-  - cafea scurtă
+  - cafea scurtă cu puțin lapte
   - cafea simplă
   - cafea decofeinizată
   answer: 2
@@ -50,7 +50,7 @@ exercises:
     - { eu: "kafea", es: "cafeaua" }
     - { eu: "kafe hutsa", es: "cafea simplă" }
     - { eu: "kafesnea", es: "cafea cu lapte" }
-    - { eu: "kafe ebakia", es: "cafea scurtă" }
+    - { eu: "kafe ebakia", es: "cafea scurtă cu puțin lapte" }
     - { eu: "kafe deskafeinatua", es: "cafea decofeinizată" }
     - { eu: "infusioa", es: "infuzie" }
     - { eu: "tea", es: "ceai" }
@@ -90,7 +90,7 @@ Cafeaua este probabil ceea ce vei comanda cel mai des. Are mai multe forme:
 | *kafea* | cafeaua (generic) |
 | *kafe hutsa* | cafea simplă (literal: "cafea pură/goală") |
 | *kafesnea* | cafea cu lapte (din *kafe* + *esne*) |
-| *kafe ebakia* | cafea scurtă (*ebaki* = "tăiat") |
+| *kafe ebakia* | cafea scurtă cu puțin lapte (*ebaki* = "tăiat") |
 | *kafe deskafeinatua* | cafea decofeinizată |
 | *infusioa* | infuzie |
 | *tea* | ceai |
@@ -113,7 +113,7 @@ Cafeaua este probabil ceea ce vei comanda cel mai des. Are mai multe forme:
 | *txakolina* | txakoli (vin alb basc) |
 | *patxarana* | patxaran (lichior de porumbe) |
 
-> Trei cuvinte curioase: **sagardo** (cidru) = *sagar* (măr) + *ardo* (vin); **garagardo** (bere) = *garagar* (orz) + *ardo*; **txakolina** este un vin alb tânăr și ușor, marcă înregistrată în Euskadi.
+> Trei cuvinte curioase: **sagardo** (cidru) = *sagar* (măr) + *ardo* (vin); **garagardo** (bere) = *garagar* (orz) + *ardo*; **txakolina** este un vin alb tânăr și ușor, specialitatea casei în Euskadi.
 
 ## Mâncăruri de bază la bar
 

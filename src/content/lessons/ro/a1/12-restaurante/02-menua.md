@@ -97,7 +97,7 @@ exercises:
   - eu: eguneko menua
     es: meniul zilei
   - eu: karta
-    es: meniu
+    es: meniu à la carte
 ---
 
 Să știi să citești meniul îți deschide uși. În majoritatea *jatetxeak* vei vedea structura clasică din trei părți: felul întâi, felul doi și desert.

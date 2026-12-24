@@ -34,10 +34,10 @@ exercises:
   explanation: '*Hala ere* = cu toate acestea, totuși. Este un conector adversativ foarte util.'
 - id: ex-a2-de5-fb1
   type: fill-in-blank
-  prompt: Sunt nervos din cauza examenului = Azterketagatik urduri ___ .
+  prompt: Sunt agitat din cauza examenului = Azterketagatik urduri ___ .
   answers:
   - nago
-  explanation: 'Stări trecătoare cu *egon*: *urduri nago* = sunt nervos/nervoasă.'
+  explanation: 'Stări trecătoare cu *egon*: *urduri nago* = sunt agitat/agitată.'
 - id: ex-a2-de5-fc
   type: flashcards
   cards:
@@ -48,7 +48,7 @@ exercises:
   - eu: haserre
     es: supărat/ă
   - eu: urduri
-    es: nervos/nervoasă
+    es: agitat/ă
   - eu: lasai
     es: liniștit/ă
   - eu: aspertuta
@@ -85,7 +85,7 @@ exercises:
   - eu: Lotsa ematen dit
     es: Mi-e rușine
   - eu: Urduri jartzen naiz
-    es: Devin nervos
+    es: Devin agitat
 ---
 
 Această lecție integrează două blocuri A2 foarte productive:
@@ -104,7 +104,7 @@ Majoritatea sentimentelor trecătoare se formează cu *egon* + adjectiv sau adve
 | Bucuros | *Pozik nago* |
 | Trist | *Triste nago* |
 | Supărat | *Haserre nago* |
-| Nervos | *Urduri nago* |
+| Agitat | *Urduri nago* |
 | Liniștit | *Lasai nago* |
 | Plictisit | *Aspertuta nago* |
 | Obosit | *Nekatuta nago* |
@@ -136,7 +136,7 @@ O formulă foarte specifică limbii basce: sentimentul „îți dă”:
 | Mi-e rușine | *Lotsa ematen dit* |
 | Îmi pare rău | *Pena ematen dit* |
 | Mă enervează | *Amorrua ematen dit* |
-| Îmi dă frică | *Beldurra ematen dit* |
+| Îmi provoacă frică | *Beldurra ematen dit* |
 
 > *Hori esateak **lotsa ematen dit**.* — Mi-e rușine să spun asta.
 >
@@ -144,11 +144,11 @@ O formulă foarte specifică limbii basce: sentimentul „îți dă”:
 
 ## *Jartzen naiz / jarri naiz*
 
-Pentru a exprima **schimbarea stării** („a deveni nervos, bucuros, trist”):
+Pentru a exprima **schimbarea stării** („a deveni agitat, bucuros, trist”):
 
 | Română | Bască |
 |---|---|
-| Devin nervos | *Urduri **jartzen naiz*** |
+| Devin agitat | *Urduri **jartzen naiz*** |
 | A devenit trist | *Triste **jarri zen*** |
 | Am devenit bucuroși | *Pozik **jarri ginen*** |
 | Se supără din orice | *Edozergatik haserretzen da* |

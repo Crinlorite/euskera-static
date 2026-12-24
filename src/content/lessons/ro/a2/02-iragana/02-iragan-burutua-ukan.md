@@ -163,7 +163,7 @@ Două verbe foarte frecvente păstrează forma **sintetică** la trecut, la fel 
 >
 > *Ez **zekien** non bizi ginen.* — Nu știa unde locuiam.
 
-## Două detalii cheie ale NOR-NORK la trecut
+## Două detalii cheie ale verbelor NOR-NORK la trecut
 
 **1. Marca -k la subiect.** Ca și la prezent, subiectul care acționează poartă cazul ergativ:
 

@@ -65,7 +65,7 @@ exercises:
   - eu: bazkaldu aurretik
     es: înainte de a mânca
   - eu: bazkaldu ondoren
-    es: după ce am mâncat
+    es: după masă
   - eu: lanera joan baino lehen
     es: înainte de a merge la muncă
   - eu: afaldu eta gero

@@ -74,11 +74,11 @@ exercises:
   - eu: gutxiago
     es: mai puțin
   - eu: hobea
-    es: mai bine
+    es: mai bun/ă
   - eu: okerragoa
     es: mai rău
   - eu: azkarragoa
-    es: mai repede
+    es: mai rapid/ă
 ---
 
 Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta este mai mare decât acela*, *eu sunt mai scund decât tine*, *omleta este mai bună decât ieri*. În bască, formula este foarte regulată și, odată ce o stăpânești, deschide o mulțime de fraze noi.

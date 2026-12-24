@@ -57,7 +57,7 @@ exercises:
   - eu: beranduegi
     es: prea târziu
   - eu: gero eta hobea
-    es: din ce în ce mai bine
+    es: din ce în ce mai bun/ă
   - eu: gero eta okerragoa
     es: din ce în ce mai rău
   - eu: gero eta gehiago
@@ -102,7 +102,7 @@ Pentru a spune că ceva este **excesiv**, adaugi **-egi** la adjectiv (și apoi 
 | *txikia* (mic) | *txiki**egia*** |
 | *garestia* (scump) | *garesti**egia*** |
 | *beroa* (fierbinte) | *bero**egia*** |
-| *hotza* (frig) | *hotz**egia*** |
+| *hotza* (rece) | *hotz**egia*** |
 | *zaila* (dificil) | *zail**egia*** |
 | *azkarra* (rapid) | *azkarr**egia*** |
 
@@ -116,7 +116,7 @@ Pentru a spune că ceva este **excesiv**, adaugi **-egi** la adjectiv (și apoi 
 
 Ca adverbe independente:
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Prea mult | *gehiegi* |
 | Prea puțin / insuficient | *gutxiegi* |
@@ -135,11 +135,11 @@ Pentru "**din ce în ce mai X**" sau "**din ce în ce mai puțin X**", limba bas
 
 > **gero eta + adjectiv/adverb-ago(a)**
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Din ce în ce mai scump | *Gero eta **garestiagoa*** |
 | Din ce în ce mai frig | *Gero eta **hotzagoa*** |
-| Din ce în ce mai bine | *Gero eta **hobea*** |
+| Din ce în ce mai bun(ă) | *Gero eta **hobea*** |
 | Din ce în ce mai rău | *Gero eta **okerragoa*** |
 | Din ce în ce mai mult | *Gero eta **gehiago*** |
 | Din ce în ce mai puțin | *Gero eta **gutxiago*** |
@@ -156,7 +156,7 @@ Pentru "**din ce în ce mai X**" sau "**din ce în ce mai puțin X**", limba bas
 
 ## *Hain* — "atât de" (cu sau fără negație)
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Este atât de mare | *Hain handia da* |
 | Nu este atât de scump | *Ez da **hain** garestia* |
@@ -170,13 +170,13 @@ Pentru "**din ce în ce mai X**" sau "**din ce în ce mai puțin X**", limba bas
 
 Pentru a nuanța comparațiile:
 
-| Română | Euskera | Exemplu |
+| Română | Bască | Exemplu |
 |---|---|---|
 | Puțin | *pixka bat* | *Pixka bat handiagoa* (puțin mai mare) |
 | Ceva / un pic | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un pic mai mic) |
 | Destul de | *dezente* | *Dezente hobea* (considerabil mai bun) |
 | Mult | *askoz* | *Askoz hobea* (mult mai bun) |
-| Foarte mult | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Foarte mult | *askoz ere* | *Askoz ere hobea* (cu mult mai bun) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Această casă este mult mai mare decât a ta.
 >

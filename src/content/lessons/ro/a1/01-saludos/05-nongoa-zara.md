@@ -67,7 +67,7 @@ exercises:
     es: Locuiesc în Madrid
 ---
 
-Această lecție acoperă două întrebări care se confundă adesea: **de unde ești** (originea) și **unde locuiești** (reședința actuală). În euskera se construiesc cu sufixe diferite.
+Această lecție acoperă două întrebări care se confundă adesea: **de unde ești** (originea) și **unde locuiești** (reședința actuală). În bască se construiesc cu sufixe diferite.
 
 ## Origine: Nongoa zara? → ...koa naiz
 

@@ -94,7 +94,7 @@ exercises:
 | Autobuzul | *autobusa* | *autobusez* |
 | Avionul | *hegazkina* | *hegazkinez* |
 | Vaporul / Barca | *itsasontzia* | *itsasontziz* |
-| Mașina | *autoa* (coloquial: *kotxea*) | *autoz* |
+| Mașina | *autoa* (colocvial: *kotxea*) | *autoz* |
 | Bicicleta | *bizikleta* | *bizikletaz* |
 | Pe jos | — | *oinez* |
 

@@ -33,7 +33,7 @@ exercises:
   explanation: '*Asteburua* — weekend, literal "sfârșitul săptămânii".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"Merg la polideportiv luni\" = ___ kiroldegira noa."
+  prompt: "\"Merg la complexul sportiv luni\" = ___ kiroldegira noa."
   answers: ["Astelehenean", "astelehenean"]
   explanation: "*-(e)an* se adaugă la zile pentru a răspunde la întrebarea \"când?\". *Astelehenean* — \"luni\"."
 - id: ex-eg-fb2
@@ -61,9 +61,9 @@ exercises:
   - eu: igandea
     es: duminică
   - eu: astelehenean
-    es: luni
+    es: luni (când?)
   - eu: ostiralean
-    es: vineri
+    es: vineri (când?)
   - eu: asteburuan
     es: în weekend
   - eu: astelehenero
@@ -136,7 +136,7 @@ Pentru frecvență regulată:
 
 | Bască | Română |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Luni merg la polideportiv. |
+| *Astelehenean kiroldegira noa.* | Luni merg la complexul sportiv. |
 | *Asteartean euskara klasea dut.* | Marți am curs de limba bască. |
 | *Ostiralean parranda egiten dugu.* | Vineri ieșim în oraș. |
 | *Larunbatean familiaren etxera joango naiz.* | Sâmbătă voi merge acasă la familie. |

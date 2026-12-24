@@ -114,7 +114,7 @@ Observă amestecul de timpuri, pe care deja le stăpânești: *joan ginen* (punc
 
 ## Expresii de verdict
 
-| Română | Euskera |
+| Română | Bască |
 |---|---|
 | Ne-am simțit grozav | *Primeran pasatu genuen* |
 | A meritat | *Merezi izan zuen* |

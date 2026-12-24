@@ -22,7 +22,7 @@ exercises:
   explanation: '*-tzeko* = pentru + infinitiv: ikas**teko** = pentru a învăța. (Da, ca Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: Cu verbe de mișcare (joan, etorri), "la + infinitiv" este…
+  prompt: Cu verbe de mișcare (joan, etorri), "să + conjunctiv" este…
   options:
   - -tzeko
   - -tzera
@@ -110,7 +110,7 @@ Penultima lecție a nivelului: exprimarea **scopului** — la ce folosește ceva
 
 Întrebarea: ***Zertarako**?* (pentru ce?) → *Horretarako* (pentru asta).
 
-## -TZERA: "la" (cu verbe de mișcare)
+## -TZERA: "să" (cu verbe de mișcare)
 
 Când există deplasare — *joan, etorri, atera, igo…* — limba bască folosește **-tzera**:
 
@@ -129,7 +129,7 @@ Când există deplasare — *joan, etorri, atera, igo…* — limba bască folos
 | Există mișcare? | Sufix | Exemplu |
 |---|---|---|
 | Nu — este un "pentru" | **-tzeko** | *Hau ikasteko da* |
-| Da — mergi/vii LA | **-tzera** | *Ikastera noa* |
+| Da — mergi/vii SĂ | **-tzera** | *Ikastera noa* |
 
 > Capcană clasică: „merg să cumpăr” NU este viitor în bască — este mișcare: *erostera noa*. Viitorul adevărat îl ai deja: *erosiko dut*.
 

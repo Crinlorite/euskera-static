@@ -71,14 +71,14 @@ exercises:
     - { eu: "txorizoa", es: "chorizo" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "gazta", es: "brânză" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "omletă" }
 ---
 
 Marea cultură a barurilor basce se învârte în jurul a trei formate principale: **pintxo** (mic, de bar), **ogitarteko** (sandviș) și **plater konbinatua** (farfurie asortată). A ști cum să ceri variante îți permite să mănânci oriunde.
 
 ## Cele trei formate
 
-| Euskera | Română | Mărime |
+| Bască | Română | Mărime |
 |---|---|---|
 | *pintxoa* | aperitiv / tapa | mic, de bar |
 | *ogitartekoa* | sandviș | mediu, în pâine |
@@ -91,7 +91,7 @@ Marea cultură a barurilor basce se învârte în jurul a trei formate principal
 
 Acestea sunt cele mai obișnuite umpluturi pe care le vei vedea pe tabla unui bar:
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *tortilla* | omletă spaniolă (de cartofi) |
 | *txistorra* | txistorra |

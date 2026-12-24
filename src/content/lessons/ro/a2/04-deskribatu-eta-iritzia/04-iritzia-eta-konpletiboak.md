@@ -163,7 +163,7 @@ Pentru a exprima **cauza** („pentru că”), ai două opțiuni:
 | Română | Bască |
 |---|---|
 | Pentru că a venit | *Etorri **delako*** |
-| Pentru că mi-e foame | *Goseak nagoelako* (o *gose naizelako*) |
+| Pentru că mi-e foame | *Goseak nagoelako* (sau *gose naizelako*) |
 | Pentru că este important | *Garrantzitsua **delako*** |
 | Pentru că nu-mi place | *Ez zaidalako gustatzen* |
 

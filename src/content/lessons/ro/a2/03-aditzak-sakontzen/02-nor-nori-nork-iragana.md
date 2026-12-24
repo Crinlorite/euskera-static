@@ -16,11 +16,11 @@ exercises:
   prompt: '"Eman zion liburua" înseamnă…'
   options:
   - Îi dă cartea
-  - I-a dat cartea
-  - Îi dădu cartea
+  - I-a dat cartea (azi, recent)
+  - I-a dat cartea (în altă zi)
   - Ți-a dat cartea
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK la trecut: „el/ea i l-a (dat) (lui/ei)”. Forma completă la trecut: „îi dădu”.'
+  explanation: '*Zion* = NOR-NORI-NORK la trecut: „el/ea i l-a (dat) (lui/ei)”. Trecut complet (fapt încheiat): „i-a dat” (în altă zi).'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
   prompt: Cum se spune „Ți-am spus-o”?
@@ -138,7 +138,7 @@ Compară prezentul și trecutul:
 | Ți-am spus-o săptămâna trecută | *Esan **nizun** joan den astean* |
 | I-am dat cheile | *Giltzak eman **nizkion*** |
 | Mi l-a dăruit bunica mea | *Amonak oparitu **zidan*** |
-| Ne-a arătat profesorul | *Irakasleak erakutsi **zigun*** |
+| Ni l-a arătat profesorul | *Irakasleak erakutsi **zigun*** |
 | Le-am scris o scrisoare | *Eskutitz bat idatzi **nien*** |
 | De ce nu mi-ai spus-o? | *Zergatik ez **zenidan** esan?* |
 

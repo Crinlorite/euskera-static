@@ -17,7 +17,7 @@ exercises:
   options:
   - plictisitor
   - vesel
-  - nervos
+  - agitat
   - tăcut
   answer: 1
   explanation: '*alaia* înseamnă "vesel/veselă". Este unul dintre cele mai comune adjective de caracter.'
@@ -64,7 +64,7 @@ exercises:
   - eu: lasaia
     es: liniștit/liniștită
   - eu: urduria
-    es: nervos/nervoasă
+    es: agitat/agitată
   - eu: langilea
     es: muncitor/muncitoare
   - eu: alferra
@@ -76,7 +76,7 @@ exercises:
   - eu: bihurria
     es: neastâmpărat/neastâmpărată
   - eu: zintzoa
-    es: serios/serioasă, onest/onestă
+    es: cuminte, onest/onestă
   - eu: serioa
     es: serios/serioasă
   - eu: lotsatia
@@ -95,7 +95,7 @@ exercises:
   - eu: lasaia
     es: liniștit
   - eu: urduria
-    es: nervos
+    es: agitat
   - eu: langilea
     es: harnic
   - eu: alferra
@@ -117,10 +117,10 @@ Adjectivele vin aproape întotdeauna în perechi de antonime:
 | *atsegina* | amabil, plăcut | — |
 | *ona* | bun | *txarra* (rău) |
 | *isila* | tăcut | *berritsua* (vorbăreț) |
-| *lasaia* | liniștit | *urduria* (nervos) |
+| *lasaia* | liniștit | *urduria* (agitat) |
 | *langilea* | muncitor | *alferra* (leneș) |
 | *ausarta* | curajos | *beldurtia* (fricos) |
-| *zintzoa* | serios, onest | *bihurria* (neastâmpărat, pus pe șotii) |
+| *zintzoa* | cuminte, onest | *bihurria* (neastâmpărat, pus pe șotii) |
 | *serioa* | serios | — |
 | *lotsatia* | timid | — |
 | *bikaina* | excelent, grozav | — |
@@ -147,11 +147,11 @@ Un mod foarte natural de a prezenta pe cineva este să spui 3-4 trăsături la r
 
 - **oso** alaia → foarte vesel(ă)
 - **nahiko** isila → destul de tăcut(ă)
-- **ez** oso urduria → nu foarte nervos/nervoasă
+- **ez** oso urduria → nu foarte agitat/agitată
 - **ez** zara batere alferra → nu ești deloc leneș(ă) (*batere* întărește negația)
 
 ## Exemplu complet
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Mama mea este foarte drăguță și amabilă. Este liniștită, dar tatăl meu este nervos. Fratele meu este destul de neastâmpărat, dar eu sunt serios/serioasă!
+> Mama mea este foarte drăguță și amabilă. Este liniștită, dar tatăl meu este agitat. Fratele meu este destul de neastâmpărat, dar eu sunt cuminte!

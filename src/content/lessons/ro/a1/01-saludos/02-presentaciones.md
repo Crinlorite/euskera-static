@@ -44,23 +44,23 @@ exercises:
     es: Și eu sunt bine
 ---
 
-Pentru a te prezenta în euskera este suficientă o formulă foarte simplă: **Ni** (eu) + numele tău + **naiz** (sunt).
+Pentru a te prezenta în bască este suficientă o formulă foarte simplă: **Ni** (eu) + numele tău + **naiz** (sunt).
 
 ## Tiparul
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *Ni Egoitz naiz.* | Sunt Egoitz. |
 | *Ni Maialen naiz.* | Sunt Maialen. |
 | *Ni Hodei naiz.* | Sunt Hodei. |
 
-Verbul **izan** („a fi”) se schimbă în funcție de persoană. Deocamdată, memorizează doar trei forme:
+Verbul **izan** („a fi”) se schimbă în funcție de persoană. Deocamdată, memorează doar trei forme:
 
 - *Ni* + **naiz** → eu sunt
 - *Zu* + **zara** → tu ești
 - *Hura* + **da** → el/ea este
 
-> În euskera nu există gen gramatical la verb: *Hura da* se folosește atât pentru „el este”, cât și pentru „ea este”. Contextul sau numele lămuresc acest aspect.
+> În bască nu există gen gramatical la verb: *Hura da* se folosește atât pentru „el este”, cât și pentru „ea este”. Contextul sau numele lămuresc acest aspect.
 
 ## „Ce mai faci?”
 

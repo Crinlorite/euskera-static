@@ -115,7 +115,7 @@ Sufixul **`-(e)an`** („în/la”) îl cunoști deja din unitatea despre cartie
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (birou) | *bulego**an** lan egiten du* |
 | denda (magazin) | *denda**n** lan egiten du* |
-| euskaltegia (academie de euskera) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (academie de bască) | *euskaltegi**an** lan egiten du* |
 | etxean (acasă) | *etxean lan egiten du* |
 
 > Reține: dacă cuvântul se termină în `-a` organic (tabern**a**), se păstrează → *tabernan*. Dacă se termină în consoană (Madril), se intercalează `-e-` → *Madrilen*.
@@ -130,7 +130,7 @@ Combinarea profesiei cu locația este ceea ce dă coerență prezentării unui v
 
 ## Starea civilă (vocabular util)
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *ezkonduta dago* | este căsătorit/ă |
 | *ezkongabea da* | este necăsătorit/ă |

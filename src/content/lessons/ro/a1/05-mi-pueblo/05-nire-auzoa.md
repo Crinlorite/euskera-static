@@ -96,7 +96,7 @@ exercises:
   - eu: Zer dago auzoan?
     es: Ce se află în cartier?
   - eu: Non dago euskaltegia?
-    es: Unde este euskaltegi?
+    es: Unde este euskaltegi-ul?
   - eu: Ba al dago tabernarik?
     es: Există vreun bar?
   - eu: erdigunea
@@ -112,13 +112,13 @@ Această lecție reunește totul din unitate: vocabularul locurilor, locativul `
 O descriere tipică a unui cartier sau sat urmează această ordine:
 
 1. **Cum este** locul (mărime, caracter): *Nire auzoa txikia eta polita da.*
-2. **Ce se află** și ce nu se află: *Auzoan badago liburutegia, baina ez dago zinemarik.*
+2. **Ce există** și ce nu există: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Unde este** fiecare lucru important: *Liburutegia plazaren ondoan dago.*
 4. **Unde locuiești tu** și lângă cine: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabular pentru descriere
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *handi* | mare |
 | *txiki* | mic |

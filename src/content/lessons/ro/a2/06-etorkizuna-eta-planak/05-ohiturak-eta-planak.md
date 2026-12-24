@@ -19,7 +19,7 @@ exercises:
   - Duminica trecută am fost pe munte
   - Merg pe munte (acum)
   answer: 1
-  explanation: '*Ohi* între participiu și auxiliar = a obișnui: joan **ohi** naiz = obișnuiesc să merg. Este MARCHERUL de obicei.'
+  explanation: '*Ohi* între participiu și auxiliar = a obișnui: joan **ohi** naiz = obișnuiesc să merg. Este MARCATORUL obiceiului.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
   prompt: Unde se plasează "ohi"?

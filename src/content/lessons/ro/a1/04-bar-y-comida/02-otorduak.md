@@ -55,7 +55,7 @@ exercises:
   - eu: afaria
     es: cina
   - eu: otordua
-    es: mâncarea (generic)
+    es: masa (generic)
   - eu: jan
     es: a mânca
   - eu: edan

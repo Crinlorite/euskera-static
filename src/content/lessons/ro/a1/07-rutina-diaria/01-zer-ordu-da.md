@@ -40,7 +40,7 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'Începând de la ora două, orele în euskera sunt la plural: „bostak dira” (literal: „sunt orele cinci”).'
+  explanation: 'Începând de la ora două, orele în bască sunt la plural: „bostak dira” (literal: „sunt orele cinci”).'
 - id: ex-01-zod-fb1
   type: fill-in-blank
   prompt: Este ora opt = Zortziak ___.
@@ -80,7 +80,7 @@ exercises:
     es: oră
 ---
 
-În euskera, ora se construiește cu verbul **izan** (a fi) și, cu excepția cazului „ora unu”, este întotdeauna **la plural**. Literal: *„sunt orele cinci”*, *„sunt orele opt”*. La început sună ciudat, dar tiparul este foarte regulat.
+În bască, ora se construiește cu verbul **izan** (a fi) și, cu excepția cazului „ora unu”, este întotdeauna **la plural**. Literal: *„sunt orele cinci”*, *„sunt orele opt”*. La început sună ciudat, dar tiparul este foarte regulat.
 
 ## Întrebarea
 
@@ -88,11 +88,11 @@ Pentru a întreba cât e ceasul se folosește **Zer ordu da?** („cât e ceasul
 
 > *— Zer ordu da?*
 >
-> *— Zazpiak dira.* (Sunt orele șapte.)
+> *— Zazpiak dira.* (Este ora șapte.)
 
 ## Orele fixe
 
-| Oră | Euskera |
+| Oră | Bască |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |

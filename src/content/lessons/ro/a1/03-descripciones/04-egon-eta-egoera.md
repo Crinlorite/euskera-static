@@ -47,7 +47,7 @@ exercises:
   type: flashcards
   cards:
   - eu: nago
-    es: sunt
+    es: sunt (eu)
   - eu: zaude
     es: ești
   - eu: dago
@@ -57,7 +57,7 @@ exercises:
   - eu: zaudete
     es: sunteți
   - eu: daude
-    es: sunt
+    es: sunt (ei/ele)
   - eu: pozik
     es: mulțumit
   - eu: triste
@@ -101,7 +101,7 @@ exercises:
     es: liniștit (acum)
 ---
 
-În euskera există două verbe acolo unde în română folosim unul singur. Cunoști deja **izan** ("a fi" pentru însușiri). Acum urmează **egon**, care se traduce prin "a fi" atunci când vorbim despre **stări trecătoare**: cum se simte cineva azi, chiar acum, în acest moment.
+În bască există două verbe acolo unde în română folosim unul singur. Cunoști deja **izan** ("a fi" pentru însușiri). Acum urmează **egon**, care se traduce prin "a fi" atunci când vorbim despre **stări trecătoare**: cum se simte cineva azi, chiar acum, în acest moment.
 
 ## Paradigma lui egon
 

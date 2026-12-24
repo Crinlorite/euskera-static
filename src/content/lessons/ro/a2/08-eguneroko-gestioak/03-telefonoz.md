@@ -114,7 +114,7 @@ A vorbi la telefon într-o altă limbă este intimidant — nu vezi fața, nu ex
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Observă: *esan behar diot* (trebuie să-i spun), *esango diot* (îi voi spune), *deitzeko* (să mă sune: mesajele care sunt o cerere merg cu *-t(z)eko*; cele care sunt o informație, cu *-la*, ca *bilera bihar dela*) — cazul NOR-NORI-NORK din unitatea 03 este cel care domină la telefon. A suna este *deitu* + NORI: *deitu diot* (l-am/am sunat-o), *deituko dizut* (te voi suna).
+Observă: *esan behar diot* (trebuie să-i spun), *esango diot* (îi voi spune), *deitzeko* (să mă sune: mesajele care sunt o cerere merg cu *-t(z)eko*; cele care sunt o informație, cu *-la*, ca *bilera bihar dela*) — sistemul NOR-NORI-NORK din unitatea 03 este cel care domină la telefon. A suna este *deitu* + NORI: *deitu diot* (l-am sunat / am sunat-o), *deituko dizut* (te voi suna).
 
 ## Probleme tehnice (cele clasice)
 

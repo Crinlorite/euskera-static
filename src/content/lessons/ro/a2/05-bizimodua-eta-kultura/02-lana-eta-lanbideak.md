@@ -69,7 +69,7 @@ exercises:
   - eu: kazetari
     es: jurnalist/ă
   - eu: mekanikari
-    es: mecanic/ă
+    es: mecanic
   - eu: arkitekto
     es: arhitect/ă
 ---
@@ -89,7 +89,7 @@ La A1 ai acoperit profesiile clasice (*medikua, ikaslea, irakaslea, sukaldaria*)
 |---|---|
 | Jurnalist/ă | *kazetaria* |
 | Programator/oare | *programatzailea* |
-| Designer/ă | *diseinatzailea* |
+| Designer | *diseinatzailea* |
 | Inginer/ă | *ingeniaria* |
 | Arhitect/ă | *arkitektoa* |
 | Avocat/ă | *abokatua* |
@@ -97,7 +97,7 @@ La A1 ai acoperit profesiile clasice (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Antreprenor/oare | *enpresari* |
 | Comerciant/ă | *merkataria* |
 | Șofer/iță | *gidaria* |
-| Pompier/ă | *suhiltzailea* |
+| Pompier | *suhiltzailea* |
 | Funcționar/ă public/ă | *funtzionarioa* |
 | Asistent/ă | *laguntzailea* |
 | Vânzător/oare | *saltzailea* |

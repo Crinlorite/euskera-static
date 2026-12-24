@@ -72,7 +72,7 @@ exercises:
   - eu: arrandegia
     es: pescărie
   - eu: fruta-denda
-    es: fructărie
+    es: aprozar
   - eu: botika
     es: farmacie
   - eu: merkatua
@@ -127,7 +127,7 @@ exercises:
 | *okindegia* | brutărie |
 | *harategia* | măcelărie |
 | *arrandegia* | pescărie |
-| *fruta-denda* | fructărie |
+| *fruta-denda* | aprozar |
 | *gozoki-denda* | magazin de dulciuri |
 | *merkatua* / *supermerkatua* | piață / supermarket |
 | *jantzi-denda* | magazin de haine |

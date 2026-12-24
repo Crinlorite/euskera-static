@@ -155,7 +155,7 @@ Comanda, având deja toate piesele:
 
 ## 4. Comentarii despre mâncare
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *Oso goxoa zegoen!* | A fost foarte bun! |
 | *Hau betekada!* | Ce masă copioasă! |
@@ -187,4 +187,4 @@ Comanda, având deja toate piesele:
 5. Plata:                Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Notă culturală:** formula *On egin!* se folosește și dacă treci pe lângă oameni care mănâncă într-un loc public (terasă, magazin de fructe, oriunde). Este un gest politicos foarte tipic pe care este bine să-l auzi și să-l returnezi: răspunsul natural este *Eskerrik asko!*.
+> **Notă culturală:** formula *On egin!* se folosește și dacă treci pe lângă oameni care mănâncă într-un loc public (terasă, aprozar, oriunde). Este un gest politicos foarte tipic pe care este bine să-l auzi și la care să răspunzi: răspunsul natural este *Eskerrik asko!*.

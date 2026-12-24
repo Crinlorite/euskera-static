@@ -54,7 +54,7 @@ exercises:
   - eu: txirrindularitza
     es: ciclismul
   - eu: korrika egin
-    es: alergatul
+    es: a alerga
   - eu: pilota
     es: '*pelota* bască'
   - eu: arrauna

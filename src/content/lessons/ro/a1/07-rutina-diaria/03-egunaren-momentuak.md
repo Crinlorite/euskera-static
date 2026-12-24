@@ -69,25 +69,25 @@ exercises:
   type: flashcards
   cards:
   - eu: goiza
-    es: dimineața
+    es: dimineața (partea zilei)
   - eu: eguerdia
     es: amiaza
   - eu: arratsaldea
-    es: după-amiaza
+    es: după-amiaza (partea zilei)
   - eu: iluntzea
     es: înserarea
   - eu: gaua
-    es: noaptea
+    es: noaptea (partea zilei)
   - eu: goizean
-    es: dimineața
+    es: dimineața (când?)
   - eu: eguerdian
     es: la amiază
   - eu: arratsaldean
-    es: după-amiaza
+    es: după-amiaza (când?)
   - eu: iluntzean
     es: la înserat
   - eu: gauean
-    es: noaptea
+    es: noaptea (când?)
   - eu: goizeko zortziak
     es: ora opt dimineața
   - eu: arratsaldeko hirurak

@@ -106,7 +106,7 @@ Această lecție integrează tot ce ține de tema 9: camerele, mobilierul, trebu
 
 ## Adjective utile pentru a descrie casa
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *handia* | mare |
 | *txikia* | mică |
@@ -143,7 +143,7 @@ Construiește-ți propriul paragraf răspunzând în această ordine:
 
 ## Vocabular de încheiere
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *etxebizitza* | locuință |
 | *etxejabea* | proprietar |

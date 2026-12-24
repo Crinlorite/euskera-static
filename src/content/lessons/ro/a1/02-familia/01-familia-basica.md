@@ -53,7 +53,7 @@ exercises:
     es: frați și surori
 ---
 
-Limba bască are o particularitate foarte interesantă în vocabularul familiei: **cuvântul pentru „soră” depinde de dacă este sora unui bărbat sau a unei femei**.
+Limba bască are o particularitate foarte interesantă în vocabularul familiei: **cuvântul pentru „soră” depinde dacă este sora unui bărbat sau a unei femei**.
 
 ## Vocabular de bază
 
@@ -80,7 +80,7 @@ Prin urmare:
 >
 > Atât Egoitz, cât și Maialen spun: *"Nire anaia Hodei da."* (Fratele meu este Hodei.)
 >
-> Ceea ce contează este a cui soră este, nu cine vorbește: despre sora lui Egoitz toți spun *arreba*; despre cea a Maialen, *ahizpa*.
+> Ceea ce contează este a cui soră este, nu cine vorbește: despre sora lui Egoitz toți spun *arreba*; despre cea a lui Maialen, *ahizpa*.
 
 Acest lucru reflectă o distincție foarte veche a limbii basce. Nu are un echivalent direct în română și se învață prin practică. Dacă greșești la început, nu-i nimic — toată lumea te va înțelege.
 

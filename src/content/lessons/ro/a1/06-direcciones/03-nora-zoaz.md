@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: să cumpăr
   - eu: bazkaltzera
-    es: să mănânc
+    es: să iau prânzul
   - eu: ikastera
     es: să studiez
 - id: ex-nz-mp
@@ -111,7 +111,7 @@ exercises:
     es: La cumpărături
 ---
 
-**Cazul NORA** (numit și *adlativ*) marchează **destinația** unei mișcări: încotro te duci. În română se traduce de obicei cu prepoziția **„la”** („mă duc *acasă*”, „*la* Bilbao”, „*la* parc”).
+**Cazul NORA** (numit și *adlativ*) marchează **destinația** unei mișcări: încotro te duci. În română se traduce de obicei cu prepoziția **„la”** („*la* Bilbao”, „*la* parc”) sau cu adverbul *acasă* („mă duc *acasă*”).
 
 ## Întrebarea: Nora?
 
@@ -169,7 +169,7 @@ Pentru a întreba **pentru ce** te duci (cu ce scop), se folosește **Zertara zo
 >
 > — *Eta zertara?* — Și pentru ce?
 >
-> — *Klasera, noski! Euskara ikastera.* — La clasă, desigur. Să învăț euskera.
+> — *Klasera, noski! Euskara ikastera.* — La clasă, desigur. Să învăț bască.
 >
 > — *Eta gero?* — Și apoi?
 >

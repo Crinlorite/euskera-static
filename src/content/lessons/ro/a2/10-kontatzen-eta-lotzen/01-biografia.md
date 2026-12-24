@@ -139,4 +139,4 @@ Trecut → prezent → viitor. Trei timpuri, o viață: răspunsul perfect la �
 >
 > ***Noiz hasi zinen** lanean?* — Când ai început să lucrezi?
 >
-> ***Nolakoa zen** zure herria garai hartan?* — Cum era orașul tău în acea perioadă?
+> ***Nolakoa zen** zure herria garai hartan?* — Cum era satul tău în acea perioadă?

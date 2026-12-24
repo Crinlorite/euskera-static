@@ -39,16 +39,16 @@ exercises:
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-    - { eu: "dezaket", es: "pot (îl/o) [NOR-NORK]" }
+    - { eu: "dezaket", es: "pot (îl/o, eu) [NOR-NORK]" }
     - { eu: "dezakezu", es: "poți (îl/o)" }
     - { eu: "dezake", es: "poate (îl/o)" }
     - { eu: "dezakegu", es: "putem (îl/o)" }
-    - { eu: "dezakete", es: "pot (îl/o)" }
-    - { eu: "naiteke", es: "pot (NOR; a merge, a veni, a fi)" }
+    - { eu: "dezakete", es: "pot (îl/o, ei/ele)" }
+    - { eu: "naiteke", es: "pot (eu, NOR; a merge, a veni, a fi)" }
     - { eu: "zaitezke", es: "poți (NOR)" }
     - { eu: "daiteke", es: "poate (NOR)" }
     - { eu: "gaitezke", es: "putem (NOR)" }
-    - { eu: "daitezke", es: "pot (NOR)" }
+    - { eu: "daitezke", es: "pot (ei/ele, NOR)" }
     - { eu: "ezin dut", es: "nu pot (NOR-NORK)" }
     - { eu: "ezin naiz etorri", es: "nu pot veni (NOR)" }
     - { eu: "ahal duzu?", es: "poți? (variantă colocvială)" }
@@ -84,7 +84,7 @@ Cea mai simplă și cea pe care o vei auzi cel mai des:
 
 ## Opțiunea 2: „adevărata” ahalera — *dezaket / naiteke*
 
-Este modul potențial propriu-zis, cu un auxiliar special. Are două serii, în funcție de dacă verbul este tranzitiv sau intranzitiv.
+Este modul potențial propriu-zis, cu un auxiliar special. Are două serii, după cum verbul este tranzitiv sau intranzitiv.
 
 ### Verbe tranzitive (NOR-NORK): *dezaket*
 
@@ -129,7 +129,7 @@ Este modul potențial propriu-zis, cu un auxiliar special. Are două serii, în 
 
 Negația lui ahalera are propriul său cuvânt: **ezin**.
 
-> **ezin + auxiliar + verbo**
+> **ezin + auxiliar + verb**
 
 | Română | Bască |
 |---|---|

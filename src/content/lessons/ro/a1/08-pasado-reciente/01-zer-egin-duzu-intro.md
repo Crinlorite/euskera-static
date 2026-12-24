@@ -27,7 +27,7 @@ exercises:
   prompt: 'Compară: "egunero gosaltzen dut" vs "gaur gosaldu dut". Care este diferența?'
   options:
   - Prima este prezent, a doua este viitor
-  - Prima este obișnuit (iau micul dejun în fiecare zi), a doua este trecut recent (am luat micul dejun azi)
+  - Prima este aspectul obișnuit (iau micul dejun în fiecare zi), a doua este trecutul recent (am luat micul dejun azi)
   - A doua nu este corectă
   - Ambele înseamnă același lucru
   answer: 1
@@ -100,7 +100,7 @@ exercises:
 
 > *— **Zer egin duzu gaur?*** — Ce ai făcut azi?
 >
-> *— Lan egin dut, eta gero zinera joan naiz.* — Am muncit, și apoi am mers la cinema.
+> *— Lan egin dut, eta gero zinera joan naiz.* — Am muncit și apoi am mers la cinema.
 
 Fii atent la cele două forme: **lan egin dut** (cu *dut* pentru că „a munci” are complement direct în bască) și **joan naiz** (cu *naiz* pentru că „a merge” nu are complement direct).
 

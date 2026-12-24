@@ -55,7 +55,7 @@ exercises:
   - eu: Bilera dut
     es: Am o ședință
   - eu: Mikelekin geratu naiz
-    es: M-am întâlnit cu Mikel
+    es: Mi-am dat întâlnire cu Mikel
   - eu: Mikelekin geratuko naiz
     es: Mă voi întâlni cu Mikel
   - eu: Zer ordutan geratuko gara?
@@ -95,7 +95,7 @@ O agendă activă este plină de întâlniri și programări. Această lecție t
 
 ## Vocabular cheie
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *hitzordua* | programare (întâlnire stabilită cu cineva) |
 | *bilera* | ședință |
@@ -120,7 +120,7 @@ Pentru „am X” se folosește verbul *ukan* (`dut, du, dugu, ...`):
 
 | Model | Exemplu | Română |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | M-am întâlnit cu Egoitz |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Mi-am dat întâlnire cu Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Mă voi întâlni cu Egoitz |
 
 > Sufixul `-ekin` se lipește de nume. Dacă se termină în consoană, se adaugă *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Dacă se termină în vocală, se adaugă *-rekin*: *Garazirekin, Anerekin*.

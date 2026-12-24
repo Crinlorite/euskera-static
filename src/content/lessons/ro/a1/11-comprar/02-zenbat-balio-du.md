@@ -75,11 +75,11 @@ exercises:
     es: rest
 ---
 
-Pentru a face cumpărături, trebuie să știi cum să întrebi prețul și să înțelegi răspunsul. În bască există două întrebări de bază, în funcție de dacă te uiți la un produs pe tejghea sau vrei deja să plătești.
+Pentru a face cumpărături, trebuie să știi cum să întrebi prețul și să înțelegi răspunsul. În bască există două întrebări de bază, în funcție de faptul dacă te uiți la un produs pe tejghea sau vrei deja să plătești.
 
 ## Cele două întrebări cheie
 
-| Euskera | Română | Când |
+| Bască | Română | Când |
 |---|---|---|
 | *Zenbat balio du?* | Cât costă? | când te uiți la un produs anume |
 | *Zenbat da?* | Cât este? | la final, când plătești |

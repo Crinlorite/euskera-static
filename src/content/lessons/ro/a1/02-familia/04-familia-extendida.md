@@ -65,7 +65,7 @@ Dincolo de părinți, frați și copii, familia se extinde cu unchi, veri, nepo�
 | *izeba* | mătușă |
 | *lehengusu* | văr |
 | *lehengusina* | verișoară |
-| *iloba* | nepot/nepoată (în unele dialecte și „nepot/nepoată de la bunici” — contextul decide) |
+| *iloba* | nepot/nepoată (în unele dialecte și „nepot/nepoată de bunic” — contextul decide) |
 
 ## Familia prin alianță
 

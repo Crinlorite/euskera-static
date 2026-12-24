@@ -60,7 +60,7 @@ exercises:
   - eu: hobe duzu...
     es: e mai bine să...
   - eu: komeni zaizu
-    es: îți convine
+    es: îți este indicat / îți face bine
   - eu: aholkua ematea
     es: a da un sfat
   - eu: garrantzitsua da
@@ -130,13 +130,13 @@ Pentru A2, două formule pe care este bine să le memorezi ca atare:
 
 Mai distant: **hobe litzateke** + *-tzea* — „ar fi mai bine”.
 
-### *Komeni zaizu / komeni da* — „îți convine / convine”
+### *Komeni zaizu / komeni da* — „îți este indicat / este indicat”
 
 | Română | Bască |
 |---|---|
-| Îți convine să mergi mai mult pe jos | *Gehiago **ibiltzea** komeni zaizu* |
-| Convine să mănânci fructe | *Fruta **jatea** komeni da* |
-| Nu îți convine să fumezi | *Erretzea **ez zaizu komeni*** |
+| Este indicat să mergi mai mult pe jos | *Gehiago **ibiltzea** komeni zaizu* |
+| Este indicat să mănânci fructe | *Fruta **jatea** komeni da* |
+| Nu este indicat să fumezi | *Erretzea **ez zaizu komeni*** |
 
 ### Alte formule utile
 

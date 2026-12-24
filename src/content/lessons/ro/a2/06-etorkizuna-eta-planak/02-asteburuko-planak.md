@@ -101,7 +101,7 @@ exercises:
     es: săptămâna viitoare
 ---
 
-Știi deja să construiești viitorul. Acum e momentul să-l **folosești pentru ceea ce servește cu adevărat în viața de zi cu zi: să faci planuri**. Această lecție îți oferă indicatorii de timp viitor și structurile pentru a exprima intenții și decizii.
+Știi deja să construiești viitorul. Acum e momentul să-l **folosești pentru ce îți trebuie cu adevărat în viața de zi cu zi: să faci planuri**. Această lecție îți oferă indicatorii de timp viitor și structurile pentru a exprima intenții și decizii.
 
 ## Indicatorii de viitor
 

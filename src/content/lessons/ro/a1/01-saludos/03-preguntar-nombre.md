@@ -11,7 +11,7 @@ covers: [introductions]
 exercises:
   - id: ex-03-pn-mc1
     type: multiple-choice
-    prompt: Cum întrebi „Cum te cheamă?” în euskera?
+    prompt: Cum întrebi „Cum te cheamă?” în bască?
     options: ["Zein da zure izena?", "Nongoa zara?", "Zer moduz?", "Egun on?"]
     answer: 0
     explanation: '„Zein” înseamnă „care”; „izena” înseamnă „numele”; literal „Care este numele tău?”.'
@@ -39,7 +39,7 @@ Există două moduri la fel de corecte de a întreba numele:
 ## Structură
 
 - **Zein** = care / ce (în întrebări de alegere)
-- **izena** = numele (terminația `-a` este articolul „cel/cea”)
+- **izena** = numele (terminația `-a` este articolul hotărât)
 - **zure** = tău / al tău
 - **da** = este
 

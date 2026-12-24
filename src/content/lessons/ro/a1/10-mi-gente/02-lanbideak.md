@@ -19,7 +19,7 @@ exercises:
   - eu: ikaslea
     es: student/ă
   - eu: medikua
-    es: medic/ă
+    es: medic
   - eu: erizaina
     es: asistent/ă medical/ă
   - eu: sukaldaria
@@ -61,11 +61,11 @@ exercises:
   - eu: irakaslea
     es: profesor/oară
   - eu: medikua
-    es: medic/ă
+    es: medic
   - eu: erizaina
     es: asistent/ă medical/ă
   - eu: sukaldaria
-    es: bucătar/ăreasă
+    es: bucătar/bucătăreasă
   - eu: kazetaria
     es: jurnalist/ă
   - eu: polizia
@@ -75,7 +75,7 @@ exercises:
   - eu: zerbitzaria
     es: ospătar/iță
   - eu: mekanikaria
-    es: mecanic/ă
+    es: mecanic
   - eu: idazlea
     es: scriitor/oare
   - eu: abokatua
@@ -87,7 +87,7 @@ exercises:
   - eu: nekazaria
     es: agricultor/oare
   - eu: arrantzalea
-    es: pescar/ă
+    es: pescar
   - eu: langilea
     es: muncitor/oare
   - eu: jubilatua
@@ -104,33 +104,33 @@ Această lecție **extinde** profesiile pe care le-ai văzut deja în unitatea d
 
 ## Recapitulare rapidă
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *ikaslea* | student/ă |
 | *irakaslea* | profesor/oară |
-| *medikua* | medic/ă |
+| *medikua* | medic |
 | *langilea* | muncitor/oare |
 | *jubilatua* | pensionar/ă |
 | *langabea* | șomer/ă |
 
 ## Extindere
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *erizaina* | asistent/ă medical/ă |
-| *sukaldaria* | bucătar/ăreasă |
+| *sukaldaria* | bucătar/bucătăreasă |
 | *kazetaria* | jurnalist/ă |
 | *idazlea* | scriitor/oare |
 | *abokatua* | avocat/ă |
 | *arkitektoa* | arhitect/ă |
 | *polizia* | polițist/ă |
-| *suhiltzailea* | pompier/ă |
+| *suhiltzailea* | pompier |
 | *dendaria* | vânzător/oare |
 | *zerbitzaria* | ospătar/iță |
-| *mekanikaria* | mecanic/ă |
+| *mekanikaria* | mecanic |
 | *igeltseroa* | zidar |
 | *nekazaria* | agricultor/oare |
-| *arrantzalea* | pescar/ă |
+| *arrantzalea* | pescar |
 | *gidaria* | șofer/iță |
 | *administrazioko langilea* | funcționar/ă administrativ/ă |
 
@@ -140,8 +140,8 @@ Dacă ești atent/ă, multe profesii au sufixe tipice:
 
 - **`-ari` / `-lari`** → „cel/cea care se dedică...”: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → „cel/cea care face...”: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain`** → „paznic/ă de...”: *erizain* (îngrijitor/oare de bolnavi = asistent/ă medical/ă), *atezaina* (portar/ă).
-- **`-tzaile`** → formă productivă: *saltzailea* (vânzător/oare), *suhiltzailea* (pompier/ă).
+- **`-zain`** → „paznic/ă de...”: *erizain* (îngrijitor/oare de bolnavi = asistent/ă medical/ă), *atezaina* (portar/portăriță).
+- **`-tzaile`** → formă productivă: *saltzailea* (vânzător/oare), *suhiltzailea* (pompier).
 
 A ști să identifici aceste sufixe te ajută să **ghicești** profesii noi fără dicționar.
 

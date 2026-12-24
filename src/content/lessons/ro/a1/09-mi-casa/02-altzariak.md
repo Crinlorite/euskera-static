@@ -47,7 +47,7 @@ exercises:
   - noptieră
   - măsuță de cafea
   answer: 2
-  explanation: „Gau” = noapte, „mahaia” = masă. Literalmente „masă de noapte”.
+  explanation: „Gau” = noapte, „mahaia” = masă. Literal „masă de noapte”.
 - id: ex-09-02-fb1
   type: fill-in-blank
   prompt: Am două paturi în casă = Bi ohe ___ etxean.

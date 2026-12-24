@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Handiegia da" înseamnă că articolul vestimentar este…'
   options:
-  - Prea scumpă
+  - Prea scump
   - Prea mare
-  - Foarte frumoasă
-  - Prea mică
+  - Foarte frumos
+  - Prea mic
   answer: 1
   explanation: 'Sufixul *-egi* din unitatea 04 (gehiegi/gutxiegi) aplicat mărimii: handi**egi**a = prea mare; txiki**egi**a = prea mic.'
 - id: ex-a2-ge5-mc2
@@ -47,7 +47,7 @@ exercises:
   explanation: "*Probatu* = a proba. Cu *ahalera*: probatu **ditzaket** sau, cu rădăcina, **proba ditzaket** (plural: articolul vestimentar \"praka\" este la plural, la fel ca în română)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Îmi stă mic; vreau să îl schimb = txikia geratzen zait; ___ nahi dut.
+  prompt: Îmi este mic; vreau să îl schimb = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
   explanation: '*Aldatu* = a schimba. *Geratzen zait* = îmi stă (NOR-NORI: articolul vestimentar MIE).'
@@ -134,7 +134,7 @@ exercises:
 
 Fii atent la înlănțuirea NOR-NORI-NORK: *itzuliko didazue* (mi-l veți returna), *itzuliko dizugu* (ți-l vom returna). Unitatea 03 la treabă în viața reală.
 
-## Reduceri și prețuri (recapitulare cu scânteie)
+## Reduceri și prețuri (recapitulare cu haz)
 
 > ***Merkealdiak** daude: dena **% 50ean**!* — Sunt reduceri: totul la 50 %!
 >

@@ -43,7 +43,7 @@ exercises:
   explanation: '"Gure" este posesivul pentru "noi".'
 ---
 
-În bască, posesivele se plasează **înaintea substantivului**, la fel ca în română. Nu își schimbă forma în funcție de genul obiectului posedat (nu există „al meu/a mea”, ci doar *nire*).
+În bască, posesivele se plasează **înaintea substantivului**, spre deosebire de română. Nu își schimbă forma în funcție de genul obiectului posedat (nu există „al meu/a mea”, ci doar *nire*).
 
 ## Tabel complet
 

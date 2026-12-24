@@ -21,7 +21,7 @@ exercises:
   - eu: arrandegia
     es: pescărie
   - eu: fruta-denda
-    es: fructărie
+    es: aprozar
   - eu: supermerkatua
     es: supermarket
   - eu: kutxazain automatikoa
@@ -63,7 +63,7 @@ exercises:
   - eu: arrandegia
     es: pescărie
   - eu: fruta-denda
-    es: fructărie
+    es: aprozar
   - eu: supermerkatua
     es: supermarket
   - eu: hipermerkatua
@@ -93,9 +93,9 @@ Când mergi la cumpărături în Euskal Herria, fiecare produs are de obicei mag
 | *harategia* | măcelărie | haragia (carne) |
 | *okindegia* | brutărie | ogia (pâine) |
 | *arrandegia* | pescărie | arraina (pește) |
-| *fruta-denda* | fructărie | frutak, barazkiak |
+| *fruta-denda* | aprozar | frutak, barazkiak |
 | *supermerkatua* | supermarket | de toate |
-| *hipermerkatua* | hipermarket | suprafețe mari |
+| *hipermerkatua* | hipermarket | magazine de mari dimensiuni |
 | *azoka* / *plaza* | piață / piață publică | diverse tarabe |
 
 ## Indiciul ascuns: *-tegi* / *-degi*
@@ -124,6 +124,6 @@ Pentru a spune că mergi la un magazin, folosește cazul **NORA** cu sufixul `-r
 
 - *Okindegi**ra** noa.* — Merg la brutărie.
 - *Harategi**ra** joango naiz.* — Voi merge la măcelărie.
-- *Fruta-denda**ra** joaten naiz astero.* — Merg la fructărie în fiecare săptămână.
+- *Fruta-denda**ra** joaten naiz astero.* — Merg la aprozar în fiecare săptămână.
 
-> **Notă culturală:** multe familii încă fac cumpărăturile separat: peștele de la *arrandegia* din cartier, pâinea de la *okindegia*, și doar restul de la supermarket. Este obișnuit să auzi "*okindegira noa*" ca expresie de rutină.
+> **Notă culturală:** multe familii încă fac cumpărăturile separat: peștele de la *arrandegia* din cartier, pâinea de la *okindegia* și doar restul de la supermarket. Este obișnuit să auzi "*okindegira noa*" ca expresie de rutină.

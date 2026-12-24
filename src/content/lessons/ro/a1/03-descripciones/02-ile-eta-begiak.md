@@ -74,9 +74,9 @@ exercises:
   - eu: begi berdeak
     es: ochi verzi
   - eu: begi argiak
-    es: ochi deschiși
+    es: ochi deschiși la culoare
   - eu: begi ilunak
-    es: ochi închiși
+    es: ochi închiși la culoare
   - eu: betaurrekoduna
     es: care poartă ochelari
   - eu: bizarduna
@@ -139,15 +139,15 @@ Spre deosebire de păr, „ochii” este la **plural** (*begiak*). Prin urmare, 
 | *begi marroiak* | ochi căprui |
 | *begi berdeak* | ochi verzi |
 | *begi beltzak* | ochi negri |
-| *begi argiak* | ochi deschiși |
-| *begi ilunak* | ochi închiși |
+| *begi argiak* | ochi deschiși la culoare |
+| *begi ilunak* | ochi închiși la culoare |
 
 - *Begi urdinak **ditut**.* — Am ochii albaștri.
 - *Mikelek begi marroiak **ditu**.* — Mikel are ochii căprui.
 
 ## Alte trăsături: sufixul -dun
 
-Pentru a spune „care poartă X” sau „cu X”, limba bască are un sufix foarte productiv: **-duna** (singular) / **-dunak** (plural). Se adaugă la substantiv iar persoana devine „cel cu ochelari”, „cel cu barbă”...
+Pentru a spune „care poartă X” sau „cu X”, limba bască are un sufix foarte productiv: **-duna** (singular) / **-dunak** (plural). Se adaugă la substantiv, iar persoana devine „cel cu ochelari”, „cel cu barbă”...
 
 | Bască | Română |
 |---|---|

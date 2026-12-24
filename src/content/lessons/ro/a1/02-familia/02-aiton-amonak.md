@@ -22,7 +22,7 @@ exercises:
   type: fill-in-blank
   prompt: "Bunicii mei = nire ___."
   answers: ["aitona-amonak", "aiton-amonak"]
-  explanation: "„Aitona-amonak” combină aitona + amona la plural — o convenție frecventă în euskara pentru perechi."
+  explanation: "„Aitona-amonak” combină aitona + amona la plural — o convenție frecventă în bască pentru perechi."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: „Biloba” înseamnă...
@@ -35,11 +35,11 @@ exercises:
   explanation: „Biloba” înseamnă nepot/nepoată. Nu are marcă de gen.
 ---
 
-Bunicii în euskara sunt **aitona** (bunic) și **amona** (bunică). La plural, se preferă forma combinată **aitona-amonak**, care înseamnă „bunici” (amândoi împreună). Vei vedea și *aiton-amonak*, forma tradițională; dicționarul Euskaltzaindia dă *aitona-amonak*.
+Bunicii în bască sunt **aitona** (bunic) și **amona** (bunică). La plural, se preferă forma combinată **aitona-amonak**, care înseamnă „bunici” (amândoi împreună). Vei vedea și *aiton-amonak*, forma tradițională; dicționarul Euskaltzaindia dă *aitona-amonak*.
 
 ## Vocabular
 
-| Euskara | Română |
+| Bască | Română |
 |---|---|
 | *aitona* | bunic |
 | *amona* | bunică |
@@ -49,7 +49,7 @@ Bunicii în euskara sunt **aitona** (bunic) și **amona** (bunică). La plural, 
 
 ## Tiparul „X-Y-ak”
 
-Euskara are o modalitate elegantă de a vorbi despre perechi/grupuri de același tip, combinând ambii termeni la plural:
+Limba bască are o modalitate elegantă de a vorbi despre perechi/grupuri de același tip, combinând ambii termeni la plural:
 
 - **anai-arrebak** — frați și surori
 - **aitona-amonak** — bunici

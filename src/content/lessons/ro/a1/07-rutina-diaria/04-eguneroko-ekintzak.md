@@ -103,7 +103,7 @@ exercises:
     es: niciodată
 ---
 
-Pentru a spune ce faci în fiecare zi, limba bască folosește **aspectul habitual**: iei verbul (partizipio) și îi adaugi **-tzen** sau **-ten**, apoi combini cu verbul auxiliar **izan** (naiz, zara, da…) sau **ukan** (dut, duzu, du…).
+Pentru a spune ce faci în fiecare zi, limba bască folosește **aspectul habitual**: iei verbul (participiu) și îi adaugi **-tzen** sau **-ten**, apoi combini cu verbul auxiliar **izan** (naiz, zara, da…) sau **ukan** (dut, duzu, du…).
 
 ## Regula
 

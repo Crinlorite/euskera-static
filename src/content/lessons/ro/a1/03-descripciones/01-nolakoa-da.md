@@ -65,7 +65,7 @@ exercises:
   - eu: gaztea
     es: tânăr/tânără
   - eu: heldua
-    es: adult/adultă (în vârstă)
+    es: adult/adultă (matur/ă)
   - eu: zaharra
     es: bătrân/bătrână
   - eu: polita
@@ -97,17 +97,17 @@ exercises:
     es: urât
 ---
 
-Când vrei să descrii cum este o persoană sau un lucru într-un mod **stabil** (fizic, în general), în euskera folosim întrebarea **Nolakoa da?** („cum este?”) și răspundem cu verbul **izan** + un adjectiv cu terminația `-a`.
+Când vrei să descrii cum este o persoană sau un lucru într-un mod **stabil** (fizic, în general), în bască folosim întrebarea **Nolakoa da?** („cum este?”) și răspundem cu verbul **izan** + un adjectiv cu terminația `-a`.
 
 ## Întrebarea
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *Nolakoa zara?* | Cum ești? (către „tu”) |
 | *Nolakoa da?* | Cum este? (către „el/ea”) |
 | *Nolakoak dira?* | Cum sunt? (către „ei”) |
 
-> **Nolakoa** = cum? (în sens de calitate). Nu confunda cu **nola** („cum” în sens de stare: *nola dago?* = cum este?). Diferența față de *egon* o vei vedea în lecția 4.
+> **Nolakoa** = cum? (în sens de calitate). Nu confunda cu **nola** („cum” în sens de stare: *nola dago?* = cum se simte? / ce mai face?). Diferența față de *egon* o vei vedea în lecția 4.
 
 ## Structura: subiect + adjectiv + izan
 
@@ -119,16 +119,16 @@ Structura este foarte regulată. Adjectivul are întotdeauna articolul `-a`:
 - *Gu **gazteak** gara.* — Noi suntem tineri. (plural: `-ak`)
 - *Haiek **lodiak** dira.* — Ei sunt grași.
 
-> În euskera nu există gen gramatical. *Altua* înseamnă atât „înalt”, cât și „înaltă”.
+> În bască nu există gen gramatical. *Altua* înseamnă atât „înalt”, cât și „înaltă”.
 
 ## Adjective de bază privind aspectul general
 
-| Euskera | Română | Contrariul |
+| Bască | Română | Contrariul |
 |---|---|---|
 | *altua* | înalt/ă | *baxua* (scund/ă) |
 | *handia* | mare | *txikia* (mic/ă) |
 | *lodia* | gras/ă | *argala* (slab/ă) |
-| *gaztea* | tânăr/ă | *zaharra* / *heldua* (în vârstă) |
+| *gaztea* | tânăr/ă | *zaharra* (bătrân/ă) / *heldua* (adult/ă) |
 | *polita* | drăguț/ă, chipeș/ă | *itsusia* (urât/ă) |
 | *ederra* | frumos/oasă | — |
 | *dotorea* | elegant/ă | — |
@@ -136,7 +136,7 @@ Structura este foarte regulată. Adjectivul are întotdeauna articolul `-a`:
 ## Exemple în context
 
 - *Nire ama altua eta argala da.* — Mama mea este înaltă și slabă.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Fratele lui Mikel este tânăr, dar eu sunt în vârstă.
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Fratele lui Mikel este tânăr, dar eu sunt adult/ă.
 - *Etxe hau handia da; nire etxea txikia da.* — Această casă este mare; casa mea este mică.
 
 ## Negație și intensitate

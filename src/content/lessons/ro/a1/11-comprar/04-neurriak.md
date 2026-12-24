@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"Un kilogram de mere" în euskera este…'
+  prompt: '"Un kilogram de mere" în bască este…'
   options:
   - Sagar bat
   - Kilo bat sagar
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'În euskera cantitatea se pune **înainte**, iar produsul este fără articol: *kilo bat sagar*.'
+  explanation: 'În bască cantitatea se pune **înainte**, iar produsul este fără articol: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
   prompt: '"O duzină de ouă" se spune…'
@@ -39,7 +39,7 @@ exercises:
   explanation: '*Kilo erdi* — "jumătate de kilogram". *Erdi* (jumătate) se pune DUPĂ unitate, invers față de limba română.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Mai mult" în euskera (pentru a cere un pic mai mult la magazin) = ___.'
+  prompt: '"Mai mult" în bască (pentru a cere un pic mai mult la magazin) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -77,13 +77,13 @@ exercises:
     es: suficient
 ---
 
-A ști să ceri cantități concrete este diferența dintre "un măr" și "un kilogram de mere". Tiparul în euskera este foarte regulat și mereu același.
+A ști să ceri cantități concrete este diferența dintre "un măr" și "un kilogram de mere". Tiparul în bască este foarte regulat și mereu același.
 
 ## Tiparul de bază
 
 > **CANTITATE + PRODUS (fără articol)**
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *kilo bat sagar* | un kilogram de mere |
 | *bi kilo tomate* | două kilograme de roșii |
@@ -107,7 +107,7 @@ Ordinea este importantă:
 
 ## Cantități aproximative
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *gehiago* | mai mult |
 | *gutxiago* | mai puțin |

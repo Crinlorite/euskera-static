@@ -5,7 +5,7 @@ code: 03-etxeko-lanak
 unit: 09-mi-casa
 level: a1
 order: 3
-title: Trevurile casnice
+title: Treburile casnice
 estimatedMinutes: 12
 covers:
 - house-chores
@@ -34,7 +34,7 @@ exercises:
     - "ontziak garbitu"
     - "lurra eskobatu"
   answer: 2
-  explanation: "\"Ontziak garbitu\" (literal „a curăța vasele”) = a spăla. Se mai spune și \"harrikoa egin\"."
+  explanation: "\"Ontziak garbitu\" (literal „a curăța vasele”) = a spăla vasele. Se mai spune și \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" înseamnă...'
@@ -61,7 +61,7 @@ exercises:
     - { eu: "lisatu", es: "a călca" }
     - { eu: "ohea jantzi", es: "a face patul" }
     - { eu: "ontziak garbitu", es: "a spăla vasele" }
-    - { eu: "harrikoa egin", es: "a spăla (expresie)" }
+    - { eu: "harrikoa egin", es: "a spăla vasele (expresie)" }
     - { eu: "arropa lisatu", es: "a călca rufele" }
     - { eu: "arropa zabaldu", es: "a întinde rufele" }
     - { eu: "zaborra atera", es: "a duce gunoiul" }
@@ -78,7 +78,7 @@ exercises:
 
 ## Verbe cheie
 
-| Euskera | Română |
+| Bască | Română |
 |---|---|
 | *garbitu* | a curăța |
 | *prestatu* | a pregăti |

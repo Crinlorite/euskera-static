@@ -96,7 +96,7 @@ exercises:
 | Dimineața, până la prânz | *Egun on* | Bună dimineața |
 | La prânz / ora mesei | *Eguerdi on* | Bună ziua (la prânz) |
 | După-amiaza, după masă | *Arratsalde on* | Bună ziua |
-| Seara și ca formulă de noapte bună | *Gabon* | Noapte bună |
+| Seara și ca formulă de noapte bună | *Gabon* | Bună seara / Noapte bună |
 | Oricând | *Kaixo* / *Hepa* / *Aupa* | Salut |
 
 `On` înseamnă „bun” și apare în multe saluturi: *egun on* înseamnă literal „zi bună”.

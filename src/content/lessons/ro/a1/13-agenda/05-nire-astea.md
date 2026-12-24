@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"Mâine voi merge la polideportiv\" =…"
+  prompt: "\"Mâine voi merge la complexul sportiv\" =…"
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
     - "Bihar kiroldegian nago"
     - "Kiroldegira bihar dut"
   answer: 1
-  explanation: "Viitor: *joan + go = joango* + *naiz* (eu). *Kiroldegira* = la polideportiv (sufixul -ra de destinație)."
+  explanation: "Viitor: *joan + go = joango* + *naiz* (eu). *Kiroldegira* = la complexul sportiv (sufixul -ra de destinație)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"Sâmbătă mă voi întâlni cu Maialen la o cafea" =…'
@@ -52,7 +52,7 @@ exercises:
     - { eu: "agenda", es: "agendă" }
     - { eu: "Asteko agenda", es: "Agenda săptămânii" }
     - { eu: "Zer egingo duzu astelehenean?", es: "Ce vei face luni?" }
-    - { eu: "Kiroldegira joango naiz", es: "Voi merge la polideportiv" }
+    - { eu: "Kiroldegira joango naiz", es: "Voi merge la complexul sportiv" }
     - { eu: "Lagunekin afaltzera joango gara", es: "Vom merge la cină cu prietenii" }
     - { eu: "Asteburu honetan mendira joango gara", es: "În acest weekend vom merge la munte" }
     - { eu: "Datorren astean lan asko izango dut", es: "Săptămâna viitoare voi avea mult de lucru" }
@@ -66,7 +66,7 @@ exercises:
   - eu: datorren astean
     es: săptămâna viitoare
   - eu: asteburuan
-    es: weekendul
+    es: în weekend
   - eu: bihar
     es: mâine
   - eu: etzi
@@ -87,7 +87,7 @@ Un răspuns natural ar folosi ziua + viitorul:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Luni voi merge la polideportiv. Marți am curs de bască. Miercuri voi avea o ședință. Joi voi sta liniștit. Vineri vom merge la cină cu prietenii. În weekend vom merge la munte.
+> Luni voi merge la complexul sportiv. Marți am curs de bască. Miercuri voi avea o ședință. Joi voi sta liniștit. Vineri vom merge la cină cu prietenii. În weekend vom merge la munte.
 
 ## Șablon de bază
 
@@ -141,7 +141,7 @@ Citește această agendă inventată și fii atent la marcatorii temporali:
 
 ## Expresii cheie pentru a coordona săptămâna
 
-- **Libre zaude X-(e)an?** — Ești liber(ă) X?
+- **Libre zaude X-(e)an?** — Ești liber(ă) (în/pe) X?
 - **Hamarretan ondo?** — La zece e bine?
 - **Beste egun batean izan beharko du.** — Va trebui să fie în altă zi.
 - **Konforme, X-(e)an geratuko gara.** — De acord, ne vedem X.
@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Notă culturală:** în multe locuri vei vedea afișe de genul *"Asteburu honetan jaiak"* sau *"Datorren ostiralean kontzertua"*. Marcatorii temporali precum *datorren* și *asteburu honetan* apar atât în conversație, cât și pe orice panou informativ din cartier. Când urechea îi recunoaște, devine mult mai ușor să citești strada.
+> **Notă culturală:** în multe locuri vei vedea afișe de genul *"Asteburu honetan jaiak"* sau *"Datorren ostiralean kontzertua"*. Marcatorii temporali precum *datorren* și *asteburu honetan* apar atât în conversație, cât și pe orice panou informativ din cartier. Când urechea îi recunoaște, devine mult mai ușor să înțelegi ce scrie pe stradă.

@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: Este cinci și jumătate. Cum spui asta în euskera?
+  prompt: Este cinci și jumătate. Cum spui asta în bască?
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
@@ -40,7 +40,7 @@ exercises:
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'În euskera, „fără” se spune „gutxi” și se pune după. Literal: „ora nouă sfert fără”.'
+  explanation: 'În bască, „fără” se spune „gutxi” și se pune după. Literal: „ora nouă sfert fără”.'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: Este șapte și cinci = Zazpiak eta ___ dira.
@@ -77,13 +77,13 @@ exercises:
     es: Este șase și jumătate
 ---
 
-Pentru minutele în euskera există trei construcții care acoperă aproape totul: **eta erdiak** (și jumătate), **eta laurden** (și un sfert) și **gutxi** (fără). Trucul stă în a ști unde se așază fiecare.
+Pentru minutele în bască există trei construcții care acoperă aproape totul: **eta erdiak** (și jumătate), **eta laurden** (și un sfert) și **gutxi** (fără). Trucul stă în a ști unde se așază fiecare.
 
 ## „Și jumătate” — cazul special
 
 Spre deosebire de restul, cu „și jumătate” pluralul nu stă pe oră, ci pe cuvântul „jumătate”: numărul rămâne fără *-ak*, iar *erdiak* este cel care îl poartă. Verbul rămâne la plural (*dira*), chiar și la ora unu și jumătate:
 
-| Ora | Euskera |
+| Ora | Bască |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -98,7 +98,7 @@ Spre deosebire de restul, cu „și jumătate” pluralul nu stă pe oră, ci pe
 
 Când au trecut minute de la ora fixă, folosești formula **ORA-ak eta MINUTE**:
 
-| Ora | Euskera |
+| Ora | Bască |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ Când au trecut minute de la ora fixă, folosești formula **ORA-ak eta MINUTE**
 
 De la jumătate încolo, vorbim în funcție de ora următoare cu cuvântul **gutxi** („fără”). Ordinea este: **ORA-ak + MINUTE + gutxi**.
 
-| Ora | Euskera |
+| Ora | Bască |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |

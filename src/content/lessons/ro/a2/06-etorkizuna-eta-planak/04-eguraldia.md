@@ -30,7 +30,7 @@ exercises:
   - Soare
   - Ceață
   answer: 2
-  explanation: '*Eguzkia atera* = a răsări soarele; la viitor, *aterako da* — mâine va fi soare.'
+  explanation: '*Eguzkia atera* = a ieși soarele; la viitor, *aterako da* — mâine va fi soare.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
   prompt: Cum întrebi care este temperatura?
@@ -95,7 +95,7 @@ exercises:
   - eu: Euria egingo du
     es: Va ploua (prognoză)
   - eu: Eguzkia aterako da
-    es: Va răsări soarele
+    es: Va ieși soarele
   - eu: Haizea dabil
     es: Bate vântul
   - eu: Hotz handia egiten du
@@ -138,7 +138,7 @@ Alte piese cu verbul lor propriu:
 >
 > ***Hodeitsu / eguzkitsu dago**.* — Este înnorat / însorit.
 
-> **Observă:** în limba bască, vremea „**face**” lucruri cu verbul *egin* și auxiliarul **du** (fără subiect vizibil): *euria egingo du*, *bero handia egiten du*. Seamănă cu românescul „face frig” — doar că în bască și ploaia se „face”.
+> **Observă:** în limba bască, vremea „**face**” lucruri cu verbul *egin* și auxiliarul **du** (fără subiect vizibil): *euria egingo du*, *bero handia egiten du*. Spre deosebire de română, unde spunem „este frig”, în bască până și ploaia se „face”.
 
 ## Cum se întreabă
 

@@ -90,7 +90,7 @@ exercises:
   - eu: Ez dut askotan ikusten
     es: Nu o văd des
   - eu: Beti pozik dago
-    es: Este mereu vesel/ă
+    es: Este mereu bucuros/bucuroasă
 ---
 
 Această lecție integrează totul din tema 10. Aici exersezi ceva concret și util: **să descrii trei dintre vecinii tăi** cu propoziții simple, dar conectate. Este testul de foc pentru nivelul A1 — și este exact ceea ce se lucrează la primele prezentări în clasă.
@@ -118,7 +118,7 @@ Pentru fiecare vecin, urmează mereu aceste elemente. Dacă le ai, descrierea se
 | *isila* | tăcut/ă |
 | *berritsua* | vorbăreț/vorbăreață |
 | *zaratatsua* | zgomotos/zgomotoasă |
-| *zakarra* | nepoliticos/nepoliticoasă / brusc/ă |
+| *zakarra* | nepoliticos/nepoliticoasă / aspru/aspră |
 | *jakintsua* | înțelept/înțeleaptă |
 
 ## Text model

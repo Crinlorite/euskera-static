@@ -65,7 +65,7 @@ exercises:
   - eu: joan
     es: a merge
   - eu: noa
-    es: merg
+    es: merg (eu)
   - eu: zoaz
     es: mergi
   - eu: doa
@@ -75,11 +75,11 @@ exercises:
   - eu: zoazte
     es: mergeți
   - eu: doaz
-    es: merg
+    es: merg (ei/ele)
   - eu: etorri
     es: a veni
   - eu: nator
-    es: vin
+    es: vin (eu)
   - eu: zatoz
     es: vii
   - eu: dator
@@ -89,7 +89,7 @@ exercises:
   - eu: zatozte
     es: veniți
   - eu: datoz
-    es: vin
+    es: vin (ei/ele)
   - eu: ibili
     es: a umbla / a fi (mergând dintr-o parte în alta)
   - eu: nabil

@@ -128,7 +128,7 @@ Această lecție integratoare recapitulează **patru declinări noi** pe care A2
 | Spre munte | *mendi**rantz*** |
 | Spre casă | *etxe**rantz*** |
 | Spre sud | *hego**rantz*** |
-| Spre tine | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Spre tine | *zu**ganantz*** (cu persoane, *-rantz* merge după *-gan-*, ca în *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — M-am îndreptat spre casă.
 >
@@ -147,7 +147,7 @@ Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un subs
 | bera / hura | *beragatik* / *harengatik* | din cauza lui/ei |
 | Lander | *Landerrengatik* | din cauza lui Lander |
 | mama | *amarengatik* | din cauza mamei |
-| iubirea | *maitasunarengatik* | din cauza iubirii |
+| iubirea | *maitasunarengatik* | de dragul iubirii / pentru iubire |
 | ploaia | *euriagatik* | din cauza ploii |
 
 > *Eskerrik asko **etorri zarelako, niregatik**!* — Mulțumesc că ai venit, pentru mine!
@@ -156,7 +156,7 @@ Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un subs
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — De ce ai făcut asta? — Pentru tine.
 
-> **Notă:** fă distincția între *-engatik* (cauză: „din cauza”) și *-rentzat* (destinatar: „pentru”). *zuregatik egin dut* = am făcut-o **din cauza** ta; *zuretzat egin dut* = am făcut-o **pentru** tine.
+> **Notă:** fă distincția între *-engatik* (cauză: „din cauza / datorită / de dragul”) și *-rentzat* (destinatar: „pentru”). *zuregatik egin dut* = am făcut-o **din cauza ta** (sau **de dragul tău** / **datorită ție**); *zuretzat egin dut* = am făcut-o **pentru** tine.
 
 ## NONGO / NOIZKO — din ce loc / moment
 

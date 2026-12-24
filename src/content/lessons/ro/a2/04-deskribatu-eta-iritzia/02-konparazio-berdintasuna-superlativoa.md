@@ -63,9 +63,9 @@ exercises:
   - eu: azkarrena
     es: cel/cea mai rapid/rapidă
   - eu: gehien
-    es: ceea ce cel mai mult
+    es: cel mai mult
   - eu: gutxien
-    es: ceea ce cel mai puțin
+    es: cel mai puțin
 - id: ex-a2-de2-mp
   type: match-pairs
   pairs:
@@ -170,7 +170,7 @@ Când indici **în interiorul cărui grup**, folosești cazul locativ sau geniti
 >
 > *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Cel mai înalt munte din Euskal Herria este Hiru Erregeen Mahaia (Masa celor Trei Regi).
 
-## *Gehien / gutxien* — cel care cel mai mult / cel care cel mai puțin
+## *Gehien / gutxien* — cel mai mult / cel mai puțin
 
 Echivalente superlative de cantitate sau frecvență:
 
@@ -194,7 +194,7 @@ Expresii tipice:
 |---|---|
 | Comparativ (mai X decât Y) | *Y baino X-**agoa*** |
 | Egalitate (la fel de X ca Y) | *Y bezain X* |
-| Egalitate de cantitate (atât X cât Y) | *Yk adina X* |
+| Egalitate de cantitate (atâta X cât Y) | *Yk adina X* |
 | Superlativ (cel mai X) | *X-**ena*** |
 | Superlativ în grup | *Z-ko / Z-etan + X-**ena*** |
 

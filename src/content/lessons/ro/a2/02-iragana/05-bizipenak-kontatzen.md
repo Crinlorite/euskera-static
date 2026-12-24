@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: a cunoaște (pe cineva)
   - eu: oroitzapen
-    es: îmi amintesc
+    es: amintire
   - eu: bidaiatu
     es: a călători
   - eu: ezkondu
@@ -137,7 +137,7 @@ Aceste structuri apar în orice biografie sau relatare personală:
 | Am crescut în Tolosa | *Tolosan **hazi nintzen*** |
 | Am studiat limba bască | *Euskara **ikasi nuen*** |
 | Am început să lucrez la 22 de ani | *22 urterekin lanean **hasi nintzen*** |
-| Am cunoscut-o pe Anboto | *Anboto **ezagutu nuen*** |
+| L-am cunoscut pe Anboto | *Anboto **ezagutu nuen*** |
 | M-am îndrăgostit | *Maitemindu **nintzen*** |
 | Ne-am căsătorit în 2015 | *2015ean **ezkondu ginen*** |
 | Am avut o fiică | *Alaba bat **izan genuen*** |
