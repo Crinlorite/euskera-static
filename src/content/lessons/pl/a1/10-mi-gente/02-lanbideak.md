@@ -30,20 +30,20 @@ exercises:
   type: multiple-choice
   prompt: Kim jest „polizia”?
   options:
-  - Lekarz
-  - Policjant
-  - Dziennikarz
-  - Kucharz
+  - Lekarzem
+  - Policjantem
+  - Dziennikarzem
+  - Kucharzem
   answer: 1
   explanation: „Polizia” = policjant/ka. To zapożyczenie, ale baskijska forma z rodzajnikiem to „polizia” (bez dodatkowego `-a` na końcu).
 - id: ex-10-02-mc2
   type: multiple-choice
   prompt: „Mekanikaria” pracuje z...
   options:
-  - chorzy
-  - książki
-  - samochody
-  - dzieci
+  - chorymi
+  - książkami
+  - samochodami
+  - dziećmi
   answer: 2
   explanation: „Mekanikaria” to mechanik, zazwyczaj pracuje w warsztatach samochodowych.
 - id: ex-10-02-fb1
@@ -104,7 +104,7 @@ Ta lekcja **rozszerza** listę zawodów, które już poznałeś/aś w rozdziale 
 
 ## Szybka powtórka
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *ikaslea* | student/ka |
 | *irakaslea* | nauczyciel/ka |
@@ -115,7 +115,7 @@ Ta lekcja **rozszerza** listę zawodów, które już poznałeś/aś w rozdziale 
 
 ## Rozszerzenie
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *erizaina* | pielęgniarz/pielęgniarka |
 | *sukaldaria* | kucharz/kucharka |
@@ -140,7 +140,7 @@ Jeśli się przyjrzysz, wiele zawodów ma typowe przyrostki:
 
 - **`-ari` / `-lari`** → „ten/ta, kto się zajmuje…”: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → „ten/ta, kto robi…”: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain`** → „opiekun/ka / strażnik/czka…”: *erizain* (opiekun/ka chorych = pielęgniarz/pielęgniarka), *atezaina* (dozorca/dozorczyni).
+- **`-zain`** → „opiekun/ka / strażnik/strażniczka…”: *erizain* (opiekun/ka chorych = pielęgniarz/pielęgniarka), *atezaina* (dozorca/dozorczyni).
 - **`-tzaile`** → forma produktywna: *saltzailea* (sprzedawca/sprzedawczyni), *suhiltzailea* (strażak/strażaczka).
 
 Umiejętność rozpoznawania tych przyrostków pomoże ci **odgadnąć** nowe zawody bez słownika.

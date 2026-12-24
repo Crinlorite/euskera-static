@@ -109,7 +109,7 @@ Poziom A1 obejmował klasyczne zawody (*medikua, ikaslea, irakaslea, sukaldaria*
 
 ## Przyrostek -**dun** („który ma/nosi”)
 
-Pamiętaj ten przyrostek z A1 — jest produktywny w tworzeniu nazw zawodów:
+Pamiętaj o tym przyrostku z A1 — jest produktywny w tworzeniu nazw zawodów:
 
 | Polski | Baskijski |
 |---|---|
@@ -203,4 +203,4 @@ Aby opisać swoją pracę w bardziej złożony sposób, warto użyć **zdania wz
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **Nota kulturowa:** w Kraju Basków wiele ofert pracy w sektorze publicznym (Osakidetza, Eusko Jaurlaritza, urzędy miast) punktuje znajomość języka baskijskiego za pomocą systemu **„profili”** (PL1, PL2, PL3, PL4). Nauka baskijskiego to nie tylko kwestia kultury: w przypadku wielu stanowisk publicznych jest to atut dający przewagę.
+> **Wskazówka kulturowa:** w Kraju Basków wiele ofert pracy w sektorze publicznym (Osakidetza, Eusko Jaurlaritza, urzędy miast) punktuje znajomość języka baskijskiego za pomocą systemu **„profili”** (PL1, PL2, PL3, PL4). Nauka baskijskiego to nie tylko kwestia kultury: w przypadku wielu stanowisk publicznych jest to atut dający przewagę.

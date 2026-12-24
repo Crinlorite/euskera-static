@@ -96,7 +96,7 @@ Ta lekcja rozszerza czas przeszły o czasowniki **NOR-NORK** (przechodnie: ja go
 
 ## Formuła
 
-> **partizipioa + nuen / zenuen / zuen / genuen / zenuten / zuten**
+> **imiesłów + nuen / zenuen / zuen / genuen / zenuten / zuten**
 
 | Zaimek | Czas przeszły od *dut* | Polski |
 |---|---|---|
@@ -181,7 +181,7 @@ Dwa bardzo częste czasowniki zachowują formę **syntetyczną** w czasie przesz
 >
 > *Ez genituen sarrerak erosi.* — Nie kupiliśmy biletów.
 
-> Gdy dopełnienie zdania przeczącego jest nieokreślone, często występuje w partitiwie (**-ik** po spółgłosce, **-rik** po samogłosce): *filmik*, *ogirik*. *Ezer* („nic”) nie dostaje przyrostka: to osobny zaimek przeczeń i pytań. To ten sam partytyw, który poznałeś/aś na poziomie A1.
+> Gdy dopełnienie zdania przeczącego jest nieokreślone, często występuje w partytywie (**-ik** po spółgłosce, **-rik** po samogłosce): *filmik*, *ogirik*. *Ezer* („nic”) nie dostaje przyrostka: to osobny zaimek przeczeń i pytań. To ten sam partytyw, który poznałeś/aś na poziomie A1.
 
 ## Mini-opowiadanie
 

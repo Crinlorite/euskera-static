@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Drugi przystanek w tej jednostce: **sport** — ten do uprawiania i ten do oglądania. A w Kraju Basków obejmuje to sporty, których nie zobaczysz nigdzie indziej na świecie.
+Drugi przystanek w tym rozdziale: **sport** — ten do uprawiania i ten do oglądania. A w Kraju Basków obejmuje to sporty, których nie zobaczysz nigdzie indziej na świecie.
 
 ## Popularne sporty
 
@@ -108,7 +108,7 @@ Drugi przystanek w tej jednostce: **sport** — ten do uprawiania i ten do oglą
 | Sport | Co to jest |
 |---|---|
 | *pilota* | pelota baskijska, na *frontoia* |
-| *arrauna* | wioślarstwo — łodzie *traineras* i bandera La Concha |
+| *arrauna* | wioślarstwo — łodzie *traineras* i regaty o flagę La Concha (Bandera de La Concha) |
 | *herri kirolak* | sport wiejski: *aizkora* (topór), *harri-jasotzea* (kamień), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — W sobotę jest mecz peloty na wiejskim frontonie.

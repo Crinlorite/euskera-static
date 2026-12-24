@@ -29,7 +29,7 @@ exercises:
   - duela
   - dute
   answer: 1
-  explanation: 'Po *ea* (czy), czasownik posiłkowy przyjmuje **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) byłoby dla zdań twierdzących ("mówi, że…"), a nie pytań.'
+  explanation: 'Po *ea* (czy) czasownik posiłkowy przyjmuje **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) byłoby dla zdań twierdzących ("mówi, że…"), a nie pytań.'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
   prompt: Które zdanie poprawnie używa pytania zależnego z "non"?
@@ -113,7 +113,7 @@ Jak dodaje się **-n**: *da → den* · *dago → dagoen* · *du → duen* · *d
 
 ## "Ea" — słowo-wytrych
 
-W pytaniach typu tak/nie, język baskijski dodaje ***ea*** (= "zobaczymy, czy / czy"):
+W pytaniach typu tak/nie język baskijski dodaje ***ea*** (= "zobaczymy, czy / czy"):
 
 > *Galdetu diot **ea gurekin bazkalduko duen**.* — Zapytałem/am go, czy zje z nami obiad.
 >
@@ -145,7 +145,7 @@ To ostatnie, samodzielne *ea…!* to czysty, mówiony baskijski: życzenie + nap
 
 ## Kontrast z -la (fałszywy przyjaciel)
 
-Nie myl pytania zależnego ze zdaniem twierdzącym w mowie zależnej (jednostka 04):
+Nie myl pytania zależnego ze zdaniem twierdzącym w mowie zależnej (rozdział 04):
 
 > *Esan dit etorriko **dela**.* — Powiedział/a mi, **że** przyjdzie. (twierdzenie → **-la**)
 >

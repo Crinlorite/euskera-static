@@ -57,9 +57,9 @@ exercises:
   - eu: beranduegi
     es: zbyt późno
   - eu: gero eta hobea
-    es: coraz lepiej
+    es: coraz lepszy
   - eu: gero eta okerragoa
-    es: coraz gorzej
+    es: coraz gorszy
   - eu: gero eta gehiago
     es: coraz więcej
   - eu: gero eta gutxiago
@@ -80,7 +80,7 @@ exercises:
   - eu: gero eta gutxiago
     es: coraz mniej
   - eu: pixka bat berandu
-    es: trochę później
+    es: trochę późno
   - eu: askoz hobeto
     es: dużo lepiej
 ---
@@ -176,7 +176,7 @@ Do doprecyzowania porównań:
 | Nieco / trochę | *zerbait / zertxobait* | *Zertxobait txikiagoa* (nieco mniejszy) |
 | Całkiem / sporo | *dezente* | *Dezente hobea* (całkiem lepszy) |
 | Dużo / o wiele | *askoz* | *Askoz hobea* (o wiele lepszy) |
-| O wiele / znacznie | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| O wiele / znacznie | *askoz ere* | *Askoz ere hobea* (o wiele lepszy) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Ten dom jest o wiele większy niż twój.
 >
@@ -203,4 +203,4 @@ Poza ścisłym poziomem A2, warto rozpoznać:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **Notka kulturowa:** niedobór przystępnych cenowo mieszkań (*etxebizitza*) to powracający temat w każdej rozmowie na poziomie A2 o sprawach bieżących: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Ta lekcja daje ci słownictwo, aby wziąć w niej udział.
+> **Wskazówka kulturowa:** niedobór przystępnych cenowo mieszkań (*etxebizitza*) to powracający temat w każdej rozmowie na poziomie A2 o sprawach bieżących: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Ta lekcja daje ci słownictwo, aby wziąć w niej udział.

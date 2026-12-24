@@ -95,7 +95,7 @@ exercises:
     es: bez śniadania
 ---
 
-Twoje zdania już wiedzą, CO się stało; ta lekcja nauczy je mówić **KIEDY** z zegarmistrzowską precyzją: *kiedy przybyłem*, *przed wyjściem*, *po jedzeniu*, *podczas gdy spałeś*. Trzy elementy, a kombinacje tworzą się same.
+Twoje zdania już wiedzą, CO się stało; ta lekcja nauczy je mówić **KIEDY** z zegarmistrzowską precyzją: *kiedy przyszedłem*, *przed wyjściem*, *po jedzeniu*, *podczas gdy spałeś*. Trzy elementy, a kombinacje tworzą się same.
 
 ## Element 1: -NEAN (kiedy)
 
@@ -118,23 +118,23 @@ Tworzy się go na bazie **-n**, którego nauczyłeś/nauczyłaś się wczoraj pr
 
 **Imiesłów + aurretik** (lub *baino lehen*, odpowiednik):
 
-> *Lanera joan **aurretik**, kirola egiten dut.* — Przed pójściem do pracy, uprawiam sport.
+> *Lanera joan **aurretik**, kirola egiten dut.* — Przed pójściem do pracy uprawiam sport.
 >
-> *Atera **baino lehen**, leihoak itxi.* — Przed wyjściem, zamknij okna.
+> *Atera **baino lehen**, leihoak itxi.* — Przed wyjściem zamknij okna.
 
 ## Element 3: ONDOREN / ETA GERO (po)
 
 **Imiesłów + ondoren** (lub *eta gero*):
 
-> *Bazkaldu **ondoren**, siesta txiki bat.* — Po obiedzie, mała sjesta.
+> *Bazkaldu **ondoren**, siesta txiki bat.* — Po obiedzie mała sjesta.
 >
-> *Lana bukatu **eta gero**, poteo bat?* — Po skończeniu pracy, *poteo*?
+> *Lana bukatu **eta gero**, poteo bat?* — Po skończeniu pracy *poteo*?
 
 ## Bonus: BITARTEAN (podczas gdy)
 
 > *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Podczas gdy dziecko śpi, dziadkowie piją kawę.
 >
-> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Podczas gdy ty się przygotowujesz, ja wyciągam samochód.
+> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Podczas gdy ty się przygotowujesz, ja wyprowadzam samochód.
 
 ## Rutyna, teraz z łącznikami
 

@@ -21,7 +21,7 @@ exercises:
   - Będę pracować w Bilbao
   - Pracowałem w Bilbao jednego dnia
   answer: 0
-  explanation: '*Egiten nuen* to czas imperfect: nawyk lub czynność powtarzająca się w przeszłości.'
+  explanation: '*Egiten nuen* to czas przeszły niedokonany: nawyk lub czynność powtarzająca się w przeszłości.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Jaka jest różnica między "irakurri nuen" a "irakurtzen nuen"?
@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = czytałem; "irakurtzen nuen" = przeczytałem'
   - '"Irakurri nuen" to czas teraźniejszy, "irakurtzen nuen" to czas przeszły'
   answer: 0
-  explanation: 'To kluczowe przeciwieństwo z poziomu A2: partizipioa = czynność jednorazowa; -tzen + czasownik posiłkowy w czasie przeszłym = nawyk lub czynność trwająca.'
+  explanation: 'To kluczowe przeciwieństwo z poziomu A2: imiesłów = czynność jednorazowa; -tzen + czasownik posiłkowy w czasie przeszłym = nawyk lub czynność trwająca.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Jako dziecko grałem w piłkę nożną = Txikitan futbolean ___ nuen."
@@ -73,13 +73,13 @@ exercises:
   pairs:
     - { eu: "Joan nintzen", es: "Poszedłem/poszłam (raz)" }
     - { eu: "Joaten nintzen", es: "Chodziłem (nawyk)" }
-    - { eu: "Joan naiz", es: "Poszedłem/poszłam" }
+    - { eu: "Joan naiz", es: "Poszedłem/poszłam (właśnie / niedawno)" }
     - { eu: "Joaten ari nintzen", es: "Byłem/byłam w drodze" }
     - { eu: "Bizi nintzen Bilbon", es: "Mieszkałem w Bilbao" }
     - { eu: "Bilbora joan nintzen atzo", es: "Wczoraj pojechałem/pojechałam do Bilbao" }
 ---
 
-Baskijski **imperfect** (*iragan ez-burutua*) odpowiada, ogólnie rzecz biorąc, polskim formom czasu przeszłego niedokonanego, takim jak „jadłem / mieszkałem / szedłem / pracowałem”. Służy do opowiadania o:
+Baskijski **czas przeszły niedokonany** (*iragan ez-burutua*) odpowiada, ogólnie rzecz biorąc, polskim formom niedokonanym w czasie przeszłym, takim jak „jadłem / mieszkałem / szedłem / pracowałem”. Służy do opowiadania o:
 
 - **Nawykach z przeszłości** (tym, co robiłeś regularnie).
 - **Opisach** (jaki ktoś/coś był, gdzie mieszkałeś, co miałeś).
@@ -89,9 +89,9 @@ Baskijski **imperfect** (*iragan ez-burutua*) odpowiada, ogólnie rzecz biorąc,
 
 > **czasownik z końcówką -tzen / -ten + czasownik posiłkowy w czasie przeszłym**
 
-Porównaj czas teraźniejszy i imperfect:
+Porównaj czas teraźniejszy i czas przeszły niedokonany:
 
-| Czas teraźniejszy (nawyk dzisiaj) | Imperfect (nawyk w przeszłości) |
+| Czas teraźniejszy (nawyk dzisiaj) | Czas przeszły niedokonany (nawyk w przeszłości) |
 |---|---|
 | *Lan egiten dut* (pracuję) | *Lan egiten **nuen*** (pracowałem) |
 | *Bilbon bizi naiz* (mieszkam) | *Bilbon bizi **nintzen*** (mieszkałem) |
@@ -102,11 +102,11 @@ Porównaj czas teraźniejszy i imperfect:
 
 ## Koniugacja z czasownikiem posiłkowym NOR (nieprzechodnie)
 
-| Zaimek | Imperfect | Polski |
+| Zaimek | Czas przeszły niedokonany | Polski |
 |---|---|---|
-| ni | *…tzen* **nintzen** | ja szedłem/am |
-| zu | *…tzen* **zinen** | ty szedłeś |
-| hura | *…tzen* **zen** | szedł/a |
+| ni | *…tzen* **nintzen** | ja szedłem/szłam |
+| zu | *…tzen* **zinen** | ty szedłeś/szłaś |
+| hura | *…tzen* **zen** | szedł/szła |
 | gu | *…tzen* **ginen** | szliśmy |
 | zuek | *…tzen* **zineten** | szliście |
 | haiek | *…tzen* **ziren** | szli |
@@ -117,7 +117,7 @@ Porównaj czas teraźniejszy i imperfect:
 
 ## Koniugacja z czasownikiem posiłkowym NOR-NORK (przechodnie)
 
-| Zaimek | Imperfect | Polski |
+| Zaimek | Czas przeszły niedokonany | Polski |
 |---|---|---|
 | nik | *…tzen* **nuen** | ja to robiłem |
 | zuk | *…tzen* **zenuen** | ty to robiłeś |
@@ -132,7 +132,7 @@ Porównaj czas teraźniejszy i imperfect:
 
 | Typ | Forma | Znaczenie |
 |---|---|---|
-| Burutua (dokonany) | partizipioa + czasownik posiłkowy w czasie przeszłym | czynność jednorazowa, zakończona |
+| Burutua (dokonany) | imiesłów + czasownik posiłkowy w czasie przeszłym | czynność jednorazowa, zakończona |
 | Ez-burutua (niedokonany) | -tzen + czasownik posiłkowy w czasie przeszłym | nawyk lub czynność trwająca |
 
 Porównaj:
@@ -159,9 +159,9 @@ Aby powiedzieć „robiłem” (w sensie „byłem w trakcie robienia”), użyj
 
 > Tak jak w czasie teraźniejszym *ari naiz*, tak w przeszłym *ari nintzen*. Służy do zaznaczenia, że czynność była **w toku** w konkretnym momencie.
 
-## Określenia czasu, które wymagają imperfectu
+## Określenia czasu, które wymagają czasu przeszłego niedokonanego
 
-Te określenia sugerują użycie imperfectu/formy nawykowej:
+Te określenia sugerują użycie czasu przeszłego niedokonanego / formy nawykowej:
 
 | Polski | Baskijski |
 |---|---|
@@ -184,7 +184,7 @@ Te określenia sugerują użycie imperfectu/formy nawykowej:
 ## Częste pułapki
 
 1. **Czasownik regularny + -tzen** działa prawie zawsze. Uwaga: *jan → jaten* (nie *jantzen*), *edan → edaten*, *egin → egiten*. Tych form uczymy się na pamięć na poziomie A1.
-2. **Nie tłumacz dosłownie form opisowych**: w języku baskijskim sam imperfect (*-tzen + nuen*) wystarcza do opisywania stanów i tła w przeszłości, bez potrzeby dodawania *ari*.
+2. **Nie tłumacz dosłownie form opisowych**: w języku baskijskim sam czas przeszły niedokonany (*-tzen + nuen*) wystarcza do opisywania stanów i tła w przeszłości, bez potrzeby dodawania *ari*.
 3. **Czasownik posiłkowy jest ten sam** co w czasie dokonanym z imiesłowem (*nintzen, nuen*); zmienia się tylko forma głównego czasownika.
 
-> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *partizipio + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co robiłeś regularnie?” lub „jaki byłeś/jaki był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co robiłeś w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (puntukaria).
+> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *imiesłów + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co robiłeś regularnie?” lub „jaki byłeś/jaki był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co robiłeś w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (puntukaria).

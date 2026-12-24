@@ -22,17 +22,17 @@ exercises:
   - Auzoan tabernan dago?
   - Auzoan tabernara dago?
   answer: 1
-  explanation: '"Bada(go)" wyraża istnienie, a "tabernarik" to forma w partitivusie z końcówką "-rik", typowa dla pytań i przeczeń dotyczących istnienia.'
+  explanation: '"Bada(go)" wyraża istnienie, a "tabernarik" to forma w partytywie z końcówką "-rik", typowa dla pytań i przeczeń dotyczących istnienia.'
 - id: ex-bd-mc2
   type: multiple-choice
   prompt: '"Ez dago supermerkaturik" oznacza…'
   options:
   - Nie jestem w supermarkecie
-  - Supermarket nie znajduje się
+  - Supermarket nie znajduje się tam
   - Nie ma supermarketu
   - Idę do supermarketu
   answer: 2
-  explanation: '"Ez dago + X-rik" = "nie ma X". Partitivus -rik jest używany z rzeczownikami nieokreślonymi w przeczeniach.'
+  explanation: '"Ez dago + X-rik" = "nie ma X". Partytyw -rik jest używany z rzeczownikami nieokreślonymi w przeczeniach.'
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Tak, jest = Bai, ___."
@@ -67,7 +67,7 @@ exercises:
   - eu: Ba al daude…?
     es: Czy są…?
   - eu: Bai, badaude
-    es: Tak, są (kilka)
+    es: Tak, są (liczba mnoga)
   - eu: Ez dago tabernarik
     es: Nie ma baru
   - eu: Ez dago jatekorik
@@ -86,7 +86,7 @@ exercises:
   - eu: Ez, ez dago
     es: Nie, nie ma
   - eu: tabernarik
-    es: jakiś bar / bary (forma partitivus)
+    es: jakiś bar / bary (forma partytywu)
   - eu: Non dago taberna?
     es: Gdzie jest ten bar?
 ---
@@ -97,7 +97,7 @@ W polskim „jest” obejmuje dwie idee: **istnienie** („czy w dzielnicy jest 
 
 | Pojęcie | Schemat w baskijskim | Przykład |
 |---|---|---|
-| **Istnienie** („jest”) | **bada(go)** + rzeczownik (w partitivusie przy pytaniu; z *bat* lub liczbą przy twierdzeniu) | *Auzoan **badago** tabernarik?* — Czy w dzielnicy jest jakiś bar? |
+| **Istnienie** („jest”) | **bada(go)** + rzeczownik (w partytywie przy pytaniu; z *bat* lub liczbą przy twierdzeniu) | *Auzoan **badago** tabernarik?* — Czy w dzielnicy jest jakiś bar? |
 | **Położenie** (być, znajdować się) | konkretny rzeczownik + miejsce + **dago** | *Taberna kalean **dago***. — Bar jest na ulicy. |
 
 Gdy pytasz, czy coś **istnieje** (nie gdzie się znajduje, ale czy w ogóle jest), użyj schematu z **bada(go)**.
@@ -120,7 +120,7 @@ Przykłady:
 Aby odpowiedzieć **„tak, jest”**, odpowiada się zbitką **bai, badago**:
 
 - **Bai, badago.** — Tak, jest (jeden/jedna).
-- **Bai, badaude.** — Tak, są (kilka).
+- **Bai, badaude.** — Tak, są (liczba mnoga).
 
 I można ją rozwinąć:
 
@@ -128,7 +128,7 @@ I można ją rozwinąć:
 
 ## Odpowiedź przecząca: -rik
 
-Aby powiedzieć **„nie ma”**, używamy przy rzeczowniku sufiksu partitivus **`-rik`**:
+Aby powiedzieć **„nie ma”**, używamy przy rzeczowniku sufiksu partytywu **`-rik`**:
 
 | Baskijski | Polski |
 |---|---|
@@ -137,7 +137,7 @@ Aby powiedzieć **„nie ma”**, używamy przy rzeczowniku sufiksu partitivus *
 | *Ez dago **kafetegirik**.* | Nie ma kawiarni. |
 | *Ez dago **komun publikorik**.* | Nie ma toalet publicznych. |
 
-> Sufiks **`-rik`** (lub `-ik` po spółgłosce) to „partitivus”: oznacza nieokreślony rzeczownik w pytaniach i przeczeniach. Zobaczymy go również z innymi czasownikami (*Ez dut anaiarik* — „nie mam rodzeństwa”).
+> Sufiks **`-rik`** (lub `-ik` po spółgłosce) to „partytyw”: oznacza nieokreślony rzeczownik w pytaniach i przeczeniach. Zobaczymy go również z innymi czasownikami (*Ez dut anaiarik* — „nie mam rodzeństwa”).
 
 ## Gdy już wiesz, że istnieje — pytanie o lokalizację
 

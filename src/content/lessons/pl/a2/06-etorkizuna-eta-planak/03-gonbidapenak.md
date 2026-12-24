@@ -101,7 +101,7 @@ exercises:
     es: Ja stawiam kolację
 ---
 
-Znajomość przyszłości jest świetna, ale życie towarzyskie wymaga czegoś bardziej konkretnego: **zapraszania, proponowania planów, umawiania się i odpowiadania** — że tak, że nie, że innego dnia. Ta lekcja to czysta konwersacyjna siła.
+Znajomość czasu przyszłego jest świetna, ale życie towarzyskie wymaga czegoś bardziej konkretnego: **zapraszania, proponowania planów, umawiania się i odpowiadania** — że tak, że nie, że innego dnia. Ta lekcja to czysta konwersacyjna siła.
 
 ## Zapraszanie i proponowanie
 
@@ -145,7 +145,7 @@ Znajomość przyszłości jest świetna, ale życie towarzyskie wymaga czegoś b
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Dziękuję, ale mam już inny plan.
 
-> **Nota kulturowa:** w Kraju Basków typowym planem towarzyskim jest ***poteo*** (*potea*): chodzenie od baru do baru i picie *potes* z paczką znajomych. Jeśli ktoś ci powie *«Poteoa egingo dugu?»*, już wiesz, jak się zgodzić: *Primeran!*
+> **Wskazówka kulturowa:** w Kraju Basków typowym planem towarzyskim jest ***poteo*** (*potea*): chodzenie od baru do baru i picie małych lampek wina lub piwa (tzw. *pote*) z paczką znajomych. Jeśli ktoś ci powie *«Poteoa egingo dugu?»*, już wiesz, jak się zgodzić: *Primeran!*
 
 ## Pełny dialog
 

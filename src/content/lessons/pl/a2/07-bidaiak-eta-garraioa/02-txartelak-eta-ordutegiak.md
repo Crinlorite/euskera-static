@@ -22,7 +22,7 @@ exercises:
   explanation: '*Joan-etorria* = w obie strony (dosłownie „iść-przyjść”). *Joaneko txartela* to bilet w jedną stronę.'
 - id: ex-a2-bi2-mc2
   type: multiple-choice
-  prompt: '"Zenbat balio du Bilborako txartelak?" to pytanie o…'
+  prompt: '"Zenbat balio du Bilborako txartelak?" to pytanie:'
   options:
   - O której odjeżdża pociąg do Bilbao
   - Ile trwa podróż do Bilbao
@@ -103,7 +103,7 @@ Drugi przystanek: **kupić bilet i nie spóźnić się na pociąg**. Tutaj wykor
 
 ## W kasie biletowej
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Bilet | *txartela* |
 | W jedną stronę | *joaneko txartela* |
@@ -113,7 +113,7 @@ Drugi przystanek: **kupić bilet i nie spóźnić się na pociąg**. Tutaj wykor
 | Rozkład jazdy | *ordutegia* |
 | Peron | *nasa* |
 
-> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Cześć, poproszę bilet w obie strony do Bilbao.
+> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Dzień dobry, poproszę bilet w obie strony do Bilbao.
 >
 > *— **Zenbat balio du**?* — Ile kosztuje?
 >
@@ -131,7 +131,7 @@ Drugi przystanek: **kupić bilet i nie spóźnić się na pociąg**. Tutaj wykor
 
 ## Opóźnienia i punktualność
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Jest opóźniony | *berandu dabil* |
 | Przyjechał/a na czas | *garaiz iritsi da* |

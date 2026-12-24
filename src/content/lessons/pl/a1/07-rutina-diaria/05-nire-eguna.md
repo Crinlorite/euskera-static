@@ -73,7 +73,7 @@ exercises:
   - eu: lanera
     es: do pracy
   - eu: euskaltegira
-    es: do euskaltegi (szkoły euskery)
+    es: do euskaltegi (szkoły języka baskijskiego)
   - eu: etxera
     es: do domu
   - eu: ohera
@@ -129,7 +129,7 @@ Uzupełnij ten szablon swoimi danymi. To najlepszy sposób na utrwalenie materia
 
 1. **O której godzinie się budzisz:** *Goizeko ___etan esnatzen naiz.*
 2. **Co robisz po wstaniu:** *... dutxatzen naiz / gosaltzen dut / ...*
-3. **Jak dojeżdżasz do pracy lub na studia:** *... oinez / autoz / autobusez joaten naiz.*
+3. **Jak docierasz do pracy lub na studia:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Co robisz po południu:** *Arratsaldean ...*
 5. **O której godzinie jesz kolację i idziesz spać:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
 
@@ -144,4 +144,4 @@ Uzupełnij ten szablon swoimi danymi. To najlepszy sposób na utrwalenie materia
 - *Beti* — zawsze
 - *Inoiz ez* — nigdy
 
-> **Notka kulturowa:** w Kraju Basków wiele osób je obiad (*bazkaldu*) między 14:00 a 15:00, a kolację (*afaldu*) dość późno, około 21:00-22:00. *Hamaiketakoa* — drugie śniadanie około jedenastej, zwykle *pintxo* lub kanapka — to prawdziwa instytucja. Jeśli jesteś z paczką znajomych (*cuadrilla*) i o 11:00 ktoś powie *hamaiketakoa egitera goaz*, już wiesz, o co chodzi.
+> **Wskazówka kulturowa:** w Kraju Basków wiele osób je obiad (*bazkaldu*) między 14:00 a 15:00, a kolację (*afaldu*) dość późno, około 21:00-22:00. *Hamaiketakoa* — drugie śniadanie około jedenastej, zwykle *pintxo* lub kanapka — to prawdziwa instytucja. Jeśli jesteś z paczką znajomych (*cuadrilla*) i o 11:00 ktoś powie *hamaiketakoa egitera goaz*, już wiesz, o co chodzi.

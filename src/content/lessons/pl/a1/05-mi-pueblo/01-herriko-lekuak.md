@@ -119,7 +119,7 @@ Zanim nauczysz się wskazywać drogę, potrzebujesz podstawowego słownictwa do 
 
 ## Sklepy i handel
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *taberna* | bar |
 | *kafetegia* | kawiarnia |
@@ -138,7 +138,7 @@ Zanim nauczysz się wskazywać drogę, potrzebujesz podstawowego słownictwa do 
 
 ## Usługi
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *banketxea* / *aurrezki-kutxa* | bank / kasa oszczędnościowa |
 | *kutxazain automatikoa* | bankomat |
@@ -157,7 +157,7 @@ Zanim nauczysz się wskazywać drogę, potrzebujesz podstawowego słownictwa do 
 
 ## Transport i komunikacja
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *autobus-geltokia* | przystanek autobusowy |
 | *tren-geltokia* | stacja kolejowa |

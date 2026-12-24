@@ -33,7 +33,7 @@ exercises:
   prompt: Madril (Madryt) + miejscownik = Madril___.
   answers:
   - en
-  explanation: 'Po spółgłosce na końcu, miejscownik wstawia -e-: Madril → Madrilen.'
+  explanation: 'Po spółgłosce na końcu miejscownik wstawia -e-: Madril → Madrilen.'
 - id: ex-nd-fb3
   type: fill-in-blank
   prompt: 'Pytanie: „Gdzie jest apteka?” = ___ dago botika?'
@@ -87,14 +87,14 @@ exercises:
     es: są
 ---
 
-Znasz już sufiks **`-(e)an`** z lekcji „Gdzie mieszkasz” (*Bilbon bizi naiz*). Tutaj zastosujemy go do okolicy: gdzie co jest.
+Znasz już sufiks **`-(e)an`** z lekcji „Gdzie mieszkasz” (*Bilbon bizi naiz*). Tutaj zastosujemy go do dzielnicy: gdzie co jest.
 
 ## Pytanie: Non dago…?
 
 Aby zapytać **gdzie jest…?**, używamy:
 
-- **Non dago …?** — Gdzie jest + (pojedynczy podmiot)?
-- **Non daude …?** — Gdzie są + (mnogi podmiot)?
+- **Non dago …?** — Gdzie jest + (podmiot w liczbie pojedynczej)?
+- **Non daude …?** — Gdzie są + (podmiot w liczbie mnogiej)?
 - **Non zaude?** — Gdzie jesteś (ty)?
 - **Non nago?** — Gdzie jestem?
 
@@ -128,7 +128,7 @@ Aby powiedzieć, **gdzie coś jest**, dodaj sufiks **`-(e)an`** do nazwy miejsca
 - **Ikaslea ikasgelan dago.** — Uczeń jest w klasie.
 - **Aita tabernan dago.** — Tata jest w barze.
 - **Ni euskaltegian nago.** — Jestem w euskaltegi.
-- **Bilbo Bizkaian dago.** — Bilbao jest w Bizkaia.
+- **Bilbo Bizkaian dago.** — Bilbao jest w Bizkai.
 
 ## Mini-dialog
 

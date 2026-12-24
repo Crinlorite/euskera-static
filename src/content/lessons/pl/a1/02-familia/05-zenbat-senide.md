@@ -19,7 +19,7 @@ exercises:
   prompt: Mam dwóch braci = Bi anaia ___.
   answers:
   - ditut
-  explanation: '"Ditut" = "ja mam (w liczbie mnogiej)" — forma czasownika "ukan" (mieć) NOR-NORK.'
+  explanation: '"Ditut" = "ja mam (kilka rzeczy/osób)" — forma czasownika "ukan" (mieć) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
   prompt: Jak powiedzieć „trzy” po baskijsku?
@@ -47,7 +47,7 @@ exercises:
   - eu: Zenbat senide zarete?
     es: Ilu was jest w rodzeństwie?
   - eu: senide
-    es: rodzeństwo (ogólnie)
+    es: brat/siostra (ogólnie)
   - eu: dut
     es: mam (1 rzecz)
   - eu: ditut
@@ -65,7 +65,7 @@ Aby powiedzieć, ilu członków liczy rodzina, używamy:
 
 ## Liczby od 1 do 10
 
-| Liczba | Po baskijsku |
+| Liczba | Baskijski |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |

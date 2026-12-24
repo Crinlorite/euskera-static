@@ -83,7 +83,7 @@ Umiejętność proszenia o konkretne ilości to różnica między "jednym jabłk
 
 > **ILOŚĆ + PRODUKT (bez rodzajnika)**
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *kilo bat sagar* | kilogram jabłek |
 | *bi kilo tomate* | dwa kilogramy pomidorów |
@@ -98,7 +98,7 @@ Umiejętność proszenia o konkretne ilości to różnica między "jednym jabłk
 
 > **Uwaga:** produkt występuje **bez rodzajnika** (*sagar*, nie *sagarra*). To ważna zasada, którą opanujesz w praktyce.
 
-## Liczba przed, produkt po
+## Najpierw liczba, potem produkt
 
 Kolejność jest istotna:
 
@@ -107,7 +107,7 @@ Kolejność jest istotna:
 
 ## Ilości przybliżone
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *gehiago* | więcej |
 | *gutxiago* | mniej |
@@ -128,4 +128,4 @@ Typowe przykłady w warzywniaku:
 - *Litro bat esne hartuko dut.* — Wezmę litr mleka.
 - *Bi botila ur, mesedez.* — Dwie butelki wody, proszę.
 
-> **Notatka kulturowa:** na targach (*azoka*) i tradycyjnych placach wciąż wszystko waży się "na oko": prosisz o *kilo bat sagar*, a sprzedawca doważa produkt do żądanej wagi. Często słychać *pixka bat gehiago, mesedez*, gdy wskazówka wagi się podnosi.
+> **Wskazówka kulturowa:** na targach (*azoka*) i tradycyjnych placach wciąż wszystko waży się "na oko": prosisz o *kilo bat sagar*, a sprzedawca doważa produkt do żądanej wagi. Często słychać *pixka bat gehiago, mesedez*, gdy wskazówka wagi się podnosi.

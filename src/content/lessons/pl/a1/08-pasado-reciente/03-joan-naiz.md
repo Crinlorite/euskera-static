@@ -95,7 +95,7 @@ exercises:
 
 **Czasowniki nieprzechodnie** to te, które **nie mają dopełnienia bliższego**: nikt nie *budzi czegoś* ani nie *idzie czegoś* — po prostu *budzi się*, *idzie*, *przychodzi*. W języku baskijskim te czasowniki używają czasownika posiłkowego **izan** (naiz, zara, da…). W czasie przeszłym niedawnym wzór jest następujący:
 
-> **partizipioa + naiz/zara/da/gara/zarete/dira**
+> **imiesłów + naiz/zara/da/gara/zarete/dira**
 
 ## Kluczowe rozróżnienie: NOR vs NOR-NORK
 
@@ -110,7 +110,7 @@ To jest **fundamentalna zasada** języka baskijskiego i główna trudność w te
 
 ## Podstawowe czasowniki nieprzechodnie
 
-| Partizipioa | Ja (zrobiłem/am...) | Polski |
+| Imiesłów | Ja (zrobiłem/am...) | Polski |
 |---|---|---|
 | *joan* | **joan naiz** | poszedłem/poszłam |
 | *etorri* | **etorri naiz** | przyszedłem/przyszłam |

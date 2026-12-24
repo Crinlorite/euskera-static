@@ -89,7 +89,7 @@ Dla poziomu A2 wyrażanie opinii jest jedną z **kluczowych kompetencji**. Ta le
 
 ## Rozpoczynanie opinii
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Myślę, że… | *Uste dut...* |
 | Wydaje mi się, że… | *Iruditzen zait...* |
@@ -127,7 +127,7 @@ Gdy opinia wprowadza inne zdanie, czasownik w zdaniu podrzędnym otrzymuje przyr
 
 Gdy mówisz „**nie sądzę, że** + czasownik”, przyrostek w zdaniu podrzędnym zmienia się na **-enik**:
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Nie sądzę, żeby był dobry | *Ez dut uste ona **denik*** |
 | Nie sądzę, żeby przyszli | *Ez dut uste etorriko **direnik*** |
@@ -139,7 +139,7 @@ Gdy mówisz „**nie sądzę, że** + czasownik”, przyrostek w zdaniu podrzęd
 
 Te struktury łączą przymiotnik + *da* + zdanie z -ela:
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Jest jasne, że… | *Argi dago + -(e)la* |
 | Ważne jest, żeby… | *Garrantzitsua da + -tzea* |
@@ -160,10 +160,10 @@ Aby wyrazić **przyczynę** („ponieważ”), masz dwie możliwości:
 
 > **czasownik + -lako**
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Ponieważ przyszedł | *Etorri **delako*** |
-| Ponieważ jestem głodny | *Goseak nagoelako* (o *gose naizelako*) |
+| Ponieważ jestem głodny | *Goseak nagoelako* (lub *gose naizelako*) |
 | Ponieważ to ważne | *Garrantzitsua **delako*** |
 | Ponieważ tego nie lubię | *Ez zaidalako gustatzen* |
 
@@ -173,7 +173,7 @@ Aby wyrazić **przyczynę** („ponieważ”), masz dwie możliwości:
 
 ### Spójnik *zeren* (na początku zdania)
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | …, ponieważ jest to ważne | *…, **zeren** garrantzitsua baita* |
 | …, jako że przyszedł | *…, **zeren** etorri baita* |
@@ -192,7 +192,7 @@ Aby wyrazić **przyczynę** („ponieważ”), masz dwie możliwości:
 
 ## Przydatne struktury w pigułce
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Myślę, że to ważne | *Garrantzitsua **dela** uste dut* |
 | Wiem, że ma rację | *Arrazoia **duela** badakit* |

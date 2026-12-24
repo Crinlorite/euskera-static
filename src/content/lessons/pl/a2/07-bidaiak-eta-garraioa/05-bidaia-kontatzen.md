@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-bi5-mc1
   type: multiple-choice
-  prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" jest w czasie…'
+  prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" jest w (czasie/trybie)…'
   options:
   - Przyszłym
   - Teraźniejszym zwyczajowym

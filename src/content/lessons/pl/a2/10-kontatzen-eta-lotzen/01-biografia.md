@@ -19,7 +19,7 @@ exercises:
     - "Przeprowadziłem/am się do Vitorii w 1990 roku"
     - "Pracowałem/am w Vitorii do 1990 roku"
   answer: 1
-  explanation: "*Jaio* = urodzić się: jaio nintzen = urodziłem/am się. Z rokiem w inessivie: 1990**ean** (w 1990; *hamar* kończy się na spółgłoskę: porównaj z 1982**an**)."
+  explanation: "*Jaio* = urodzić się: jaio nintzen = urodziłem/am się. Z rokiem w miejscowniku: 1990**ean** (w 1990; *hamar* kończy się na spółgłoskę: porównaj z 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Jaka jest naturalna KOLEJNOŚĆ w biografii?
@@ -35,7 +35,7 @@ exercises:
   prompt: Pobrali się w 2015 = 2015ean ezkondu ___.
   answers:
   - ziren
-  explanation: 'Oni dwoje, NOR w liczbie mnogiej w czasie przeszłym: **ziren**. *Ezkondu* = pobrać się.'
+  explanation: 'Ich dwoje, NOR w liczbie mnogiej w czasie przeszłym: **ziren**. *Ezkondu* = pobrać się.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
   prompt: Studiował/a medycynę w Bilbao = medikuntza-ikasketak Bilbon egin ___.
@@ -90,7 +90,7 @@ exercises:
     es: Przeszedł/przeszła na emeryturę w 2020
 ---
 
-Ostatnia jednostka na tym poziomie — ta, w której **domykamy wszystkie wątki**. Zaczynamy od najważniejszego testu z twojej przeszłości: **opowiedzenie całego życia**, swojego lub kogokolwiek innego. To KLASYCZNE ćwiczenie na egzaminie A2, a przy okazji najlepszy sposób, by kogoś poznać.
+Ostatni rozdział na tym poziomie — ten, w którym **domykamy wszystkie wątki**. Zaczynamy od najważniejszego testu z twojej przeszłości: **opowiedzenia całego życia**, swojego lub kogokolwiek innego. To KLASYCZNE ćwiczenie na egzaminie A2, a przy okazji najlepszy sposób, by kogoś poznać.
 
 ## Kamienie milowe w życiu
 

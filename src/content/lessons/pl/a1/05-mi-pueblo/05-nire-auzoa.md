@@ -5,7 +5,7 @@ code: 05-nire-auzoa
 unit: 05-mi-pueblo
 level: a1
 order: 5
-title: Moja okolica (lekcja podsumowująca)
+title: Moja dzielnica (lekcja podsumowująca)
 estimatedMinutes: 12
 covers:
 - places-town
@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-na-mc1
   type: multiple-choice
-  prompt: Chcesz powiedzieć "Moja okolica jest mała i ładna". Jak to powiesz?
+  prompt: Chcesz powiedzieć "Moja dzielnica jest mała i ładna". Jak to powiesz?
   options:
   - Nire auzoa txikia eta polita da
   - Nire auzoa txikiak eta politak dira
@@ -26,14 +26,14 @@ exercises:
   explanation: 'Podmiot w liczbie pojedynczej z dwoma przymiotnikami: czasownik to "da", a przymiotniki mają na końcu -a.'
 - id: ex-na-mc2
   type: multiple-choice
-  prompt: '"W mojej okolicy jest duży park" mówi się:'
+  prompt: '"W mojej dzielnicy jest duży park" mówi się:'
   options:
   - Nire auzoa parke handi bat dago
   - Nire auzoan parke handi bat dago
   - Nire auzoa parke handian dago
   - Nire auzora parke handi bat dago
   answer: 1
-  explanation: '"Auzo + an" (w okolicy) to lokalizacja; "parke handi bat" to podmiot, który istnieje; "dago" to czasownik.'
+  explanation: '"Auzo + an" (w dzielnicy) to lokalizacja; "parke handi bat" to podmiot, który istnieje; "dago" to czasownik.'
 - id: ex-na-fb1
   type: fill-in-blank
   prompt: Mieszkam blisko centrum = Erdigunetik gertu ___ naiz.
@@ -59,7 +59,7 @@ exercises:
   type: flashcards
   cards:
   - eu: nire auzoa
-    es: moja okolica
+    es: moja dzielnica
   - eu: nire herria
     es: moja miejscowość
   - eu: hiri
@@ -83,9 +83,9 @@ exercises:
   - eu: lasai
     es: spokojny
   - eu: Nolakoa da zure auzoa?
-    es: Jaka jest twoja okolica?
+    es: Jaka jest twoja dzielnica?
   - eu: Zer dago zure auzoan?
-    es: Co jest w twojej okolicy?
+    es: Co jest w twojej dzielnicy?
   - eu: Non bizi zara?
     es: Gdzie mieszkasz?
 - id: ex-na-mp
@@ -94,7 +94,7 @@ exercises:
   - eu: Nolakoa da zure herria?
     es: Jaka jest twoja miejscowość?
   - eu: Zer dago auzoan?
-    es: Co jest w okolicy?
+    es: Co jest w dzielnicy?
   - eu: Non dago euskaltegia?
     es: Gdzie jest euskaltegi?
   - eu: Ba al dago tabernarik?
@@ -105,11 +105,11 @@ exercises:
     es: duże miasto
 ---
 
-Ta lekcja podsumowuje wszystko z tego rozdziału: słownictwo dotyczące miejsc, przypadek miejscownik `-(e)an`, określenia położenia (*aurrean*, *ondoan*…), oraz rozróżnienie między **istnieniem a lokalizacją** (*badago* / *dago*). Gdy ją ukończysz, będziesz w stanie opisać swoją okolicę lub miejscowość za pomocą prawdziwych zdań.
+Ta lekcja podsumowuje wszystko z tego rozdziału: słownictwo dotyczące miejsc, przypadek miejscownik `-(e)an`, określenia położenia (*aurrean*, *ondoan*…), oraz rozróżnienie między **istnieniem a lokalizacją** (*badago* / *dago*). Gdy ją ukończysz, będziesz w stanie opisać swoją dzielnicę lub miejscowość za pomocą prawdziwych zdań.
 
 ## Schemat opisu
 
-Typowy opis okolicy lub miejscowości ma następującą kolejność:
+Typowy opis dzielnicy lub miejscowości ma następującą kolejność:
 
 1. **Jaki jest** dany obszar (wielkość, charakter): *Nire auzoa txikia eta polita da.*
 2. **Co się tam znajduje**, a czego nie ma: *Auzoan badago liburutegia, baina ez dago zinemarik.*
@@ -118,7 +118,7 @@ Typowy opis okolicy lub miejscowości ma następującą kolejność:
 
 ## Słownictwo do opisu
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *handi* | duży |
 | *txiki* | mały |
@@ -133,7 +133,7 @@ Typowy opis okolicy lub miejscowości ma następującą kolejność:
 | *erdigunean* | w centrum |
 | *kanpoaldean* | na obrzeżach |
 
-> Pamiętaj: przymiotniki w języku baskijskim stoją **za rzeczownikiem** i dodaje się do nich rodzajnik `-a`. *Auzo + handi + a* → *auzo handia* ("duża okolica"); *auzo + txiki + a* → *auzo txikia*.
+> Pamiętaj: przymiotniki w języku baskijskim stoją **za rzeczownikiem** i dodaje się do nich rodzajnik `-a`. *Auzo + handi + a* → *auzo handia* ("duża dzielnica"); *auzo + txiki + a* → *auzo txikia*.
 
 ## Połączenie wszystkiego: przykładowy model
 
@@ -155,7 +155,7 @@ Swobodne tłumaczenie:
 
 ## Twoja kolej
 
-Wyobraź sobie, że twój kolega/twoja koleżanka nie zna twojej okolicy. Opisz:
+Wyobraź sobie, że twój kolega/twoja koleżanka nie zna twojej dzielnicy. Opisz:
 
 1. Jak się nazywa i gdzie się znajduje.
 2. Czy jest duża czy mała, stara czy nowoczesna.
@@ -163,4 +163,4 @@ Wyobraź sobie, że twój kolega/twoja koleżanka nie zna twojej okolicy. Opisz:
 4. Jakich trzech rzeczy tam **nie ma** (używając *ez dago … rik*).
 5. Gdzie dokładnie jest twój dom (ulica, piętro, obok czego).
 
-> **Ciekawostka kulturowa:** w wielu baskijskich dzielnicach i miasteczkach punktem odniesienia są **frontoia** (boisko do peloty) i **eliza** (kościół), zazwyczaj położone obok siebie i blisko głównego placu. Jeśli w twojej okolicy jest plac, boisko do peloty lub kościół, jest to najlepszy punkt orientacyjny, aby kogoś pokierować.
+> **Wskazówka kulturowa:** w wielu baskijskich dzielnicach i miasteczkach punktem odniesienia są **frontoia** (boisko do peloty) i **eliza** (kościół), zazwyczaj położone obok siebie i blisko głównego placu. Jeśli w twojej dzielnicy jest plac, boisko do peloty lub kościół, jest to najlepszy punkt orientacyjny, aby kogoś pokierować.

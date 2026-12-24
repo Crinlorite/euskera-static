@@ -32,10 +32,10 @@ exercises:
   explanation: '*Aireportua* = lotnisko. *Geltokia* to dworzec/stacja dla pociągu/autobusu, *portua* dla statków, a *errepidea* to droga.'
 - id: ex-a2-bi1-fb1
   type: fill-in-blank
-  prompt: Idę do pracy pieszo = lanera ___ joaten naiz.
+  prompt: Chodzę do pracy pieszo = lanera ___ joaten naiz.
   answers:
   - oinez
-  explanation: '*Oinez* = pieszo, na piechotę. To skamieniała forma instrumentala od *oin* (stopa).'
+  explanation: '*Oinez* = pieszo, na piechotę. To skamieniała forma narzędnika od *oin* (stopa).'
 - id: ex-a2-bi1-fb2
   type: fill-in-blank
   prompt: Gdzie jest dworzec kolejowy? = non dago tren-___?
@@ -84,23 +84,23 @@ exercises:
     - { eu: "bizikletaz", es: "rowerem" }
 ---
 
-Zaczynamy rozdział o podróżowaniu. Pierwszy przystanek: **środki transportu** i czasowniki, których z nimi używamy. Z przypadkiem instrumentalnym *-z*, który znasz już z poziomu A1, powiedzenie „pociągiem” lub „rowerem” to kwestia dodania przyrostka.
+Zaczynamy rozdział o podróżowaniu. Pierwszy przystanek: **środki transportu** i czasowniki, których z nimi używamy. Z narzędnikiem *-z*, który znasz już z poziomu A1, powiedzenie „pociągiem” lub „rowerem” to kwestia dodania przyrostka.
 
 ## Środki transportu
 
-| Polski | Euskera | „Czymś...” (instrumental) |
+| Polski | Baskijski | „Czym...” (narzędnik) |
 |---|---|---|
 | Pociąg | *trena* | *trenez* |
 | Autobus | *autobusa* | *autobusez* |
 | Samolot | *hegazkina* | *hegazkinez* |
 | Statek | *itsasontzia* | *itsasontziz* |
-| Samochód | *autoa* (coloquial: *kotxea*) | *autoz* |
+| Samochód | *autoa* (potocznie: *kotxea*) | *autoz* |
 | Rower | *bizikleta* | *bizikletaz* |
 | Pieszo | — | *oinez* |
 
 ## Miejsca
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Dworzec / stacja (kolejowa/autobusowa) | *(tren-/autobus-)geltokia* |
 | Lotnisko | *aireportua* |

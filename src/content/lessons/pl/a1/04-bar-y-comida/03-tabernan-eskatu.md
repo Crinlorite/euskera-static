@@ -103,7 +103,7 @@ To rozwiązuje 80% sytuacji. Zwróć uwagę na dwie rzeczy:
 1. Rzeczownik traci końcowe `-a`, gdy występuje z **bat**: *kafea* → *kafe bat*. Jeśli `-a` jest częścią słowa, a nie rodzajnikiem (*gazta*, *tortilla*), zostaje: *gazta bat*, *tortilla bat*.
 2. **mesedez** umieszcza się na końcu, oddzielone pauzą.
 
-| Zamawiasz | Po baskijsku |
+| Zamawiasz | Baskijski |
 |---|---|
 | Kawę | *Kafe bat, mesedez.* |
 | Zurito (małe piwo) | *Zurito bat, mesedez.* |
@@ -115,7 +115,7 @@ To rozwiązuje 80% sytuacji. Zwróć uwagę na dwie rzeczy:
 
 Aby brzmieć trochę bardziej naturalnie i mniej „jak robot”, istnieją inne, równie poprawne sposoby:
 
-- **Hartuko dut...** — *Wezmę...* (dosłownie: „wezmę”). Bardzo popularne.
+- **Hartuko dut...** — *Wezmę...* Bardzo popularne.
   - *Ebakia hartuko dut.* — Wezmę cortado.
   - *Garagardo bat hartuko dut.* — Wezmę piwo.
 - **Niretzat...** — *Dla mnie...* (gdy zamawia kilka osób).
@@ -157,4 +157,4 @@ Po baskijsku typowe „hej / proszę pana/pani”, aby zwrócić na siebie uwag�
 >
 > — *Ederki!* — Świetnie!
 
-> **Wskazówka kulturowa:** w baskijskiej tawernie normalne jest zamawianie przy barze, picie na stojąco i głośne rozmawianie. *Mesedez* i *eskerrik asko* są podstawowe, ale nie obowiązkowe w każdym zdaniu — w przeciwieństwie do polskiego, rzucone od niechcenia „*ebakia*” nie jest uważane za niegrzeczne, o ile ton jest serdeczny.
+> **Wskazówka kulturowa:** w baskijskim barze normalne jest zamawianie przy ladzie, picie na stojąco i głośne rozmawianie. *Mesedez* i *eskerrik asko* są podstawowe, ale nie obowiązkowe w każdym zdaniu — w przeciwieństwie do polskiego, rzucone od niechcenia „*ebakia*” nie jest uważane za niegrzeczne, o ile ton jest serdeczny.

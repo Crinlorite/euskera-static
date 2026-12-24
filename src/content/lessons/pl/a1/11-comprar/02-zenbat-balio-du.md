@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"Kilogram jest po 5 euro\" = Kiloa bost ___ dago."
   answers: ["eurotan"]
-  explanation: "Dla cen „po X euro” używa się inessivusa bez rodzajnika, bo stoi przed nim liczba: *eurotan* („w euro”)."
+  explanation: "Dla cen „po X euro” używa się miejscownika bez rodzajnika, bo stoi przed nim liczba: *eurotan* („w euro”)."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Istnieją dwie częste struktury:
 - **Kiloa X eurotan dago** — Kilogram jest po X euro.
    - *Kiloa hamar eurotan dago.* → Kilogram jest po 10 euro.
 
-> *Eurotan* to „w euro” (inessivus bez rodzajnika, bo stoi przed nim liczba). W mowie potocznej bardzo często można też usłyszeć po prostu „*Hamar euro*” bez czasownika, tak jak w języku polskim.
+> *Eurotan* to „w euro” (miejscownik bez rodzajnika, bo stoi przed nim liczba). W mowie potocznej bardzo często można też usłyszeć po prostu „*Hamar euro*” bez czasownika, tak jak w języku polskim.
 
 ## Jeśli uważasz, że jest drogo lub tanio
 

@@ -89,7 +89,7 @@ To najbardziej złożony czasownik w języku baskijskim, ale na poziomie A2 wyst
 
 ## Formuła
 
-> **partizipioa + d-i-NORI-NORK**
+> **imiesłów + d-i-NORI-NORK**
 
 Czasownik posiłkowy ma trzy wewnętrzne znaczniki:
 
@@ -144,7 +144,7 @@ Jeśli dopełnienie jest w **liczbie mnogiej** („ich”/„je”), forma się 
 
 ## I oczywiście **NORK** przyjmuje końcówkę -k
 
-Podmiot w NOR-NORI-NORK jest w ergatiwie (tak samo jak w NOR-NORK):
+Podmiot w NOR-NORI-NORK jest w ergatywie (tak samo jak w NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander dał Ainarze prezent.
 >

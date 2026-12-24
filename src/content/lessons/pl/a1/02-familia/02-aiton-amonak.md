@@ -32,14 +32,14 @@ exercises:
   - kuzyn
   - teść
   answer: 1
-  explanation: „Biloba” oznacza wnuk/wnuczka. Nie ma oznaczenia rodzaju.
+  explanation: „Biloba” oznacza wnuka/wnuczkę. Nie ma oznaczenia rodzaju.
 ---
 
 Dziadkowie w języku baskijskim to **aitona** (dziadek) i **amona** (babcia). W liczbie mnogiej preferowana jest forma łączona **aitona-amonak**, która oznacza „dziadkowie” (oboje razem). Zobaczysz też *aiton-amonak*, formę tradycyjną; słownik Euskaltzaindia podaje *aitona-amonak*.
 
 ## Słownictwo
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *aitona* | dziadek |
 | *amona* | babcia |

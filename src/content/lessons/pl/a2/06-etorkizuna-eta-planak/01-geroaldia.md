@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Imiesłowy zakończone na *-n* przyjmują końcówkę *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, forma z Nawarry i Iparralde, jest poprawna także w batua; na tym kursie ćwiczymy *egingo*, najbardziej rozpowszechnione.)"
+  explanation: "Imiesłowy zakończone na *-n* przyjmują końcówkę *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, forma z Nawarry i Iparralde, jest poprawna także w batua; na tym kursie ćwiczymy *egingo*, formę najbardziej rozpowszechnioną.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Uzupełnij: "Datorren urtean 30 urte ___ ditut."'

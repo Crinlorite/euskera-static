@@ -71,7 +71,7 @@ exercises:
     - { eu: "nire pisua da", es: "to moje mieszkanie (własnościowe)" }
 ---
 
-Jednym z podstawowych pytań, aby kogoś poznać, jest **Norekin bizi zara?** — „Z kim mieszkasz?”. W odpowiedzi używa się sufiksu **`-(r)ekin`**, zwanego **sociativem**, który w języku baskijskim oznacza „z” w znaczeniu towarzystwa.
+Jednym z podstawowych pytań, aby kogoś poznać, jest **Norekin bizi zara?** — „Z kim mieszkasz?”. W odpowiedzi używa się sufiksu **`-(r)ekin`**, zwanego **socjatywem**, który w języku baskijskim oznacza „z” w znaczeniu towarzystwa.
 
 ## Sufiks `-rekin`
 

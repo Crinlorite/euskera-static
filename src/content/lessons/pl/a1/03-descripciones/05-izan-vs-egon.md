@@ -130,4 +130,4 @@ Zobacz, jak zmienia się wybrane słowo w zależności od tego, czy mówisz o ce
 - **Nolakoa zara?** → opisz swój charakter / wygląd (użycie *izan*).
 - **Nola zaude?** lub **Zer moduz?** → powiedz, jak się dziś czujesz (użycie *egon*).
 
-> **Uwaga:** w języku polskim powiedzielibyśmy "jestem nerwowy" w obu przypadkach, nie zmieniając słowa. W baskijskim słowo się zmienia (*urduria* vs *urduri*). Na początku jest to trudne, ale z codzienną praktyką wchodzi w nawyk. Jeśli masz wątpliwości podczas prawdziwej rozmowy, bezpiecznym wyjściem jest użycie *egon* z jedną z tych form bez rodzajnika: *haserre nago*, *triste nago*, *nekatuta nago* — to zawsze działa.
+> **Uwaga:** w języku polskim w obu przypadkach używamy tego samego czasownika („jestem”), ale zmieniamy przymiotnik („jestem nerwowy” vs „jestem zdenerwowany”). W baskijskim zmienia się i czasownik, i forma słowa (*urduria naiz* vs *urduri nago*). Na początku jest to trudne, ale z codzienną praktyką wchodzi w nawyk. Jeśli masz wątpliwości podczas prawdziwej rozmowy, bezpiecznym wyjściem jest użycie *egon* z jedną z tych form bez rodzajnika: *haserre nago*, *triste nago*, *nekatuta nago* — to zawsze działa.

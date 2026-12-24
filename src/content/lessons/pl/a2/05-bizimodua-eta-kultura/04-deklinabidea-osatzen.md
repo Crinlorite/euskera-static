@@ -22,7 +22,7 @@ exercises:
   - Kupiłem prezent z przyjacielem
   - Kupiłem prezent z powodu przyjaciela
   answer: 1
-  explanation: 'Sufiks *-rentzat* to przypadek destinativus: „dla X”. *Lagunarentzat* = dla przyjaciela.'
+  explanation: 'Sufiks *-rentzat* to destynatyw (przypadek przeznaczeniowy): „dla X”. *Lagunarentzat* = dla przyjaciela.'
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Co oznacza "Bilboraino joan zen"?
@@ -79,7 +79,7 @@ exercises:
 
 Ta lekcja integracyjna powtarza **cztery nowe deklinacje**, które poziom A2 dodaje do repertuaru z A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Są to te, które pojawiają się na każdym egzaminie A2 i uzupełniają „różę” języka baskijskiego.
 
-## NORENTZAT — dla kogo (destinativus)
+## NORENTZAT — dla kogo (destynatyw)
 
 > **-(r)entzat** przy rzeczowniku w formie określonej
 
@@ -107,7 +107,7 @@ Ta lekcja integracyjna powtarza **cztery nowe deklinacje**, które poziom A2 dod
 
 > **-(r)aino** przy rzeczowniku (zgodnie z zasadą dla NORA: samogłoska → +raino, spółgłoska → +eraino)
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Aż do góry | *mendi**raino*** |
 | Aż do Bilbao | *Bilbo**raino*** |
@@ -123,12 +123,12 @@ Ta lekcja integracyjna powtarza **cztery nowe deklinacje**, które poziom A2 dod
 
 > **-(r)antz** przy rzeczowniku (ten sam wzorzec co NORA)
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | W kierunku góry | *mendi**rantz*** |
 | W kierunku domu | *etxe**rantz*** |
 | W kierunku południa | *hego**rantz*** |
-| W twoim kierunku | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| W twoim kierunku | *zu**ganantz*** (w przypadku osób *-rantz* stoi po *-gan-*, tak jak w *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Skierowałem się w kierunku domu.
 >
@@ -142,11 +142,11 @@ Aby zapytać o powód: **zergatik?** (dlaczego?). Aby odpowiedzieć za pomocą r
 
 | Rzeczownik | Forma | Polski |
 |---|---|---|
-| ni | *nigatik* | przeze mnie (powód) |
-| zu | *zugatik* | przez ciebie |
-| bera / hura | *beragatik* / *harengatik* | przez niego/nią |
-| Lander | *Landerrengatik* | przez Landera |
-| matka | *amarengatik* | przez matkę |
+| ni | *nigatik* | z mojego powodu (przeze mnie) |
+| zu | *zugatik* | z twojego powodu (przez ciebie) |
+| bera / hura | *beragatik* / *harengatik* | z jego/jej powodu (przez niego/nią) |
+| Lander | *Landerrengatik* | z powodu Landera (przez Landera) |
+| matka | *amarengatik* | z powodu matki (przez matkę) |
 | miłość | *maitasunarengatik* | z powodu miłości |
 | deszcz | *euriagatik* | z powodu deszczu |
 
@@ -162,7 +162,7 @@ Aby zapytać o powód: **zergatik?** (dlaczego?). Aby odpowiedzieć za pomocą r
 
 Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekształcają miejsce lub czas w **modyfikator** (przydawkę):
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Ludzie **z** Bilbao | *Bilbo**ko** jendea* |
 | Muzeum **w** Donostii | *Donostia**ko** museoa* |
@@ -217,9 +217,9 @@ Teraz znasz już wszystkie podstawowe przypadki:
 | NORAINO | aż dokąd? | -raino | *etxeraino* |
 | NORANTZ | w którym kierunku? | -rantz | *etxerantz* |
 | NORENGATIK | z czyjego powodu? | -arengatik | *etxearengatik* |
-| ZEREZ / ZERTAZ | instrumentalny | -z | *etxez* |
-| -RIK | partitivus (przeczenie) | -rik | *etxerik (ez dago)* |
+| ZEREZ / ZERTAZ | narzędnik | -z | *etxez* |
+| -RIK | partytyw (przeczenie) | -rik | *etxerik (ez dago)* |
 
 > **Wyzwanie A2:** napisz zdanie z każdym przypadkiem, używając rzeczownika *herri* (wieś). Zobaczysz, jak cała maszyneria języka baskijskiego działa na jednym słowie.
 
-> **Uwaga pedagogiczna:** te deklinacje są „bramą do B1”: jeśli je opanujesz, będziesz mógł budować zdania bogate w informacje (cel, powód, przydawka, kierunek). Na poziomie B1 pogłębia się abstrakcyjne zastosowania i dodaje kilka kolejnych (instrumentalis z wartością przyczynową, rozszerzony partitivus).
+> **Uwaga pedagogiczna:** te deklinacje są „bramą do B1”: jeśli je opanujesz, będziesz mógł budować zdania bogate w informacje (cel, powód, przydawka, kierunek). Na poziomie B1 pogłębia się abstrakcyjne zastosowania i dodaje kilka kolejnych (narzędnik z wartością przyczynową, rozszerzony partytyw).

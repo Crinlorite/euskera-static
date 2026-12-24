@@ -83,7 +83,7 @@ Czas przeszły NOR-NORI-NORK działa na tej samej zasadzie co czas teraźniejszy
 
 ## Formuła
 
-> **partizipioa + NORK + i + NORI + n** (na końcu) — w czasie przeszłym ten, kto działa, idzie na początek: *n-i-zu-n* (ja tobie), *zen-i-da-n* (ty mnie), *z-i-da-n* (on mnie), *gen-i-o-n* (my jemu/jej), *z-i-o-te-n* (oni jemu/jej)
+> **imiesłów + NORK + i + NORI + n** (na końcu) — w czasie przeszłym ten, kto działa, idzie na początek: *n-i-zu-n* (ja tobie), *zen-i-da-n* (ty mnie), *z-i-da-n* (on mnie), *gen-i-o-n* (my jemu/jej), *z-i-o-te-n* (oni jemu/jej)
 
 Porównując z czasem teraźniejszym, zmienia się:
 

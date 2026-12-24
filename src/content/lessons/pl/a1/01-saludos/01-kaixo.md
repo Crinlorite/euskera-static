@@ -87,11 +87,11 @@ exercises:
     es: Dziękuję bardzo
 ---
 
-W języku baskijskim powitania zmieniają się w zależności od pory dnia. Uniwersalną i najczęstszą formułą jest **Kaixo**, używane o każdej porze i w stosunku do niemal każdej osoby — tak jak „cześć” po polsku. **Hepa** lub **Aupa** to jeszcze bardziej nieformalne alternatywy, szczególnie wśród młodych ludzi i przyjaciół.
+W języku baskijskim powitania zmieniają się w zależności od pory dnia. Uniwersalną i najczęstszą formułą jest **Kaixo**, używaną o każdej porze i w stosunku do niemal każdej osoby — tak jak „cześć” po polsku. **Hepa** lub **Aupa** to jeszcze bardziej nieformalne alternatywy, szczególnie wśród młodych ludzi i przyjaciół.
 
 ## Powitania w zależności od pory dnia
 
-| Kiedy | Po baskijsku | Polski |
+| Kiedy | Baskijski | Polski |
 |---|---|---|
 | Rano, do południa | *Egun on* | Dzień dobry |
 | Południe / pora obiadowa | *Eguerdi on* | Dzień dobry (w południe) |

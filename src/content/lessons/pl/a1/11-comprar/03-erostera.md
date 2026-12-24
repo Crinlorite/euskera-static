@@ -45,7 +45,7 @@ exercises:
   answers:
   - Besterik
   - besterik
-  explanation: '*Besterik?* o *Besterik nahi duzu?* — "coś jeszcze?" / "chcesz coś jeszcze?"'
+  explanation: '*Besterik?* albo *Besterik nahi duzu?* — "coś jeszcze?" / "chcesz coś jeszcze?"'
 - id: ex-erostera-fc
   type: flashcards
   cards:

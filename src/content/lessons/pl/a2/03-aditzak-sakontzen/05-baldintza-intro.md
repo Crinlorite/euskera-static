@@ -95,7 +95,7 @@ Dla hipotez dotyczących **prawdopodobnej przyszłości** lub teraźniejszości,
 
 > **ba- + czas teraźniejszy czasownika posiłkowego, ... + czas przyszły**
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Jeśli będzie padać, nie pójdę | *Euria egiten **badu**, ez naiz joango* |
 | Jeśli masz czas, przyjdź | *Astia **baduzu**, etorri* |
@@ -175,7 +175,7 @@ Formy typu „kupił**bym** / poszedłbym / byłbym” tworzy się za pomocą **
 >
 > *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Gdybym mieszkał w nowym kraju, nauczyłbym się innego języka.
 >
-> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Gdyby Anboto było tutaj, bylibyśmy spokojniejsi.
+> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Gdyby Anboto był tutaj, bylibyśmy spokojniejsi.
 >
 > *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — Gdyby byli bogaci, zwiedziliby cały świat.
 
@@ -193,7 +193,7 @@ Formy typu „kupił**bym** / poszedłbym / byłbym” tworzy się za pomocą **
 
 ## Bardzo przydatne zwroty
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Czy chciałbyś/chciałabyś…? | *Nahi **zenuke**…?* |
 | Chciałbym/Chciałabym… | *Gustatuko **litzaidake**…* |

@@ -74,11 +74,11 @@ exercises:
   - eu: ez dakit non dagoen
     es: nie wiem, gdzie jest
   - eu: iritsi nintzenean
-    es: kiedy przybyłem/am
+    es: kiedy przyszedłem/przyszłam
   - eu: bazkaldu ondoren
     es: po jedzeniu
   - eu: ikasteko / ikastera
-    es: żeby się uczyć / uczyć się
+    es: żeby się uczyć / uczyć się (ruch)
   - eu: handiegia
     es: zbyt duży/a/e
   - eu: euria egingo du
@@ -140,7 +140,7 @@ Możesz powiedzieć, że opanowałeś/aś poziom A2, jeśli potrafisz zrobić to
 1. ✅ Opowiedzieć, **co robiłeś/aś** w zeszły weekend (3 zdania w czasie przeszłym).
 2. ✅ Opowiedzieć, **co będziesz robić** w następny weekend (3 zdania w czasie przyszłym).
 3. ✅ Poprosić o coś w sklepie **i zwrócić to** następnego dnia.
-4. ✅ Zostawić **wiadomość telefoniczną**: przedstawić się, powiedzieć, czego chcesz i poprosić o oddzwonienie.
+4. ✅ Zostawić **wiadomość telefoniczną**: przedstawić się, powiedzieć, czego chcesz, i poprosić o oddzwonienie.
 5. ✅ Opowiedzieć o **swoim życiu** w sześciu zdaniach (przeszłość → teraźniejszość → plany).
 6. ✅ Narzekać na **pogodę** ze znajomością rzeczy. ☔
 

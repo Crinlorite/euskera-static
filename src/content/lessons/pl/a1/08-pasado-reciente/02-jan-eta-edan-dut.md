@@ -62,7 +62,7 @@ exercises:
   - eu: hartu dut
     es: wziąłem/wzięłam
   - eu: ikasi dut
-    es: nauczyłem się / uczyłam się
+    es: nauczyłem/-am się / uczyłem/-am się
 - id: ex-02-jed-fc
   type: flashcards
   cards:
@@ -102,11 +102,11 @@ exercises:
 
 **Czasowniki przechodnie** to te, które przyjmują dopełnienie: ktoś je *coś*, widzi *coś*, czyta *coś*. W języku baskijskim te czasowniki używają czasownika posiłkowego **ukan** (dut, duzu, du…). W czasie przeszłym niedawnym wzór jest następujący:
 
-> **partizipioa + dut/duzu/du/dugu/duzue/dute**
+> **imiesłów + dut/duzu/du/dugu/duzue/dute**
 
 ## Podstawowe czasowniki przechodnie
 
-| Partizipioa | Ja (zrobiłem/-am…) | Polski |
+| Imiesłów | Ja (zrobiłem/-am…) | Polski |
 |---|---|---|
 | *jan* | **jan dut** | zjadłem/-am |
 | *edan* | **edan dut** | wypiłem/-am |
@@ -161,7 +161,7 @@ Aby powiedzieć „nie zrobiłem/-am X”, **ez** stawia się przed czasownikiem
 >
 > *Ez du egunkaria irakurri.* — Nie przeczytał/-a gazety.
 >
-> *Ez dugu ardorik edan.* — Nie piliśmy wina. (Zwróć uwagę na *ardorik*: w przeczeniu dopełnienie często przyjmuje partykułę **-rik**.)
+> *Ez dugu ardorik edan.* — Nie piliśmy wina. (Zwróć uwagę na *ardorik*: w przeczeniu dopełnienie często przyjmuje końcówkę partytywną **-rik**.)
 
 ## Mini-dialog
 

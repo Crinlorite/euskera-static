@@ -40,11 +40,11 @@ exercises:
   type: flashcards
   cards:
   - eu: nindoan
-    es: szedłem/am (ja)
+    es: szedłem/szłam (ja)
   - eu: zindoazen
-    es: szedłeś/aś (ty)
+    es: szedłeś/szłaś (ty)
   - eu: zihoan
-    es: szedł/a (on/ona)
+    es: szedł/szła (on/ona)
   - eu: gindoazen
     es: szliśmy
   - eu: zihoazen
@@ -103,14 +103,14 @@ Dla sześciu kluczowych czasowników syntetycznych, czas przeszły w 1. i 3. oso
 
 | Zaimek | Forma | Polski |
 |---|---|---|
-| ni | **nindoan** | szedłem/am |
-| zu | **zindoazen** | szedłeś/aś |
-| hura | **zihoan** | szedł/a |
+| ni | **nindoan** | szedłem/szłam |
+| zu | **zindoazen** | szedłeś/szłaś |
+| hura | **zihoan** | szedł/szła |
 | gu | **gindoazen** | szliśmy |
 | zuek | **zindoazten** | szliście |
 | haiek | **zihoazen** | szli |
 
-> *Egunero zortzietan lanera **nindoan**.* — Codziennie szedłem/am do pracy o ósmej.
+> *Egunero zortzietan lanera **nindoan**.* — Codziennie szedłem/szłam do pracy o ósmej.
 
 ## *Etorri* (przychodzić)
 
@@ -142,10 +142,10 @@ To kluczowe pytanie. W przybliżeniu:
 
 | Forma | Rodzaj czasu przeszłego | Przykład |
 |---|---|---|
-| **Joan nintzen** (analityczna + partizipio) | Czynność jednorazowa, zakończona, dokonana | *Atzo Bilbora **joan nintzen** zortzietan.* (= wczoraj pojechałem/am do Bilbao) |
-| **Nindoan** (syntetyczna) | Czynność trwająca, zwyczaj, opis w przeszłości | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= szedłem/am w kierunku Bilbao, kiedy zobaczyłem/am znajomego) |
+| **Joan nintzen** (analityczna + imiesłów) | Czynność jednorazowa, zakończona, dokonana | *Atzo Bilbora **joan nintzen** zortzietan.* (= wczoraj pojechałem/am do Bilbao) |
+| **Nindoan** (syntetyczna) | Czynność trwająca, zwyczaj, opis w przeszłości | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= szedłem/szłam w kierunku Bilbao, kiedy zobaczyłem/am znajomego) |
 
-> **Szybka zasada:** forma syntetyczna (*nindoan, nentorren, nenbilen*) opisuje **tło** wydarzeń w przeszłości. Forma z partizipio (*joan nintzen, etorri nintzen*) opowiada o **fakcie** z przeszłości. Różnica jest bardzo podobna do tej między polskim „szedłem” a „poszedłem”.
+> **Szybka zasada:** forma syntetyczna (*nindoan, nentorren, nenbilen*) opisuje **tło** wydarzeń w przeszłości. Forma z imiesłowem (*joan nintzen, etorri nintzen*) opowiada o **fakcie** z przeszłości. Różnica jest bardzo podobna do tej między polskim „szedłem” a „poszedłem”.
 
 ## Czasowniki syntetyczne NOR-NORK: *neukan*, *nekien*
 

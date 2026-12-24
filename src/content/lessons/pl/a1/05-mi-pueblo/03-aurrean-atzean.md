@@ -103,7 +103,7 @@ Gdy już umiesz powiedzieć "jest w X", kolejnym krokiem jest powiedzenie, **gdz
 
 ## Podstawowe określenia miejsca
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *aurrean* | przed |
 | *atzean* | za |
@@ -121,7 +121,7 @@ Gdy już umiesz powiedzieć "jest w X", kolejnym krokiem jest powiedzenie, **gdz
 
 Podstawowy wzór to **(punkt odniesienia)-(r)en + położenie**. Punkt odniesienia przyjmuje dopełniacz (genitivus) `-(r)en` (co odpowiada polskiemu dopełniaczowi, np. "stołu", "domu"):
 
-| Euskera | Polski (dosłownie) |
+| Baskijski | Polski (dosłownie) |
 |---|---|
 | **mahaiaren gainean** | na stole (dosł. "stołu, na") |
 | **etxearen aurrean** | przed domem |
@@ -144,13 +144,13 @@ Schemat: najpierw punkt odniesienia, **potem** położenie. To dokładnie odwrot
 
 Do szybkiego wskazywania służą trzy przysłówki — to **trzy odległości**:
 
-| Euskera | Polski | Kiedy |
+| Baskijski | Polski | Kiedy |
 |---|---|---|
 | *hemen* | tutaj | blisko mówiącego |
 | *hor* | tam (blisko ciebie) | blisko słuchacza |
 | *han* | tam (daleko) | daleko od obojga |
 
-> Te trzy przysłówki odpowiadają zaimkom wskazującym *hau / hori / hura* oraz ich dłuższym formom miejscownika *honetan / horretan / hartan* ("w tym / w tym / w tamtym").
+> Te trzy przysłówki odpowiadają zaimkom wskazującym *hau / hori / hura* oraz ich dłuższym formom miejscownika *honetan / horretan / hartan* ("w tym / w tym (blisko ciebie) / w tamtym").
 
 Szybkie przykłady:
 

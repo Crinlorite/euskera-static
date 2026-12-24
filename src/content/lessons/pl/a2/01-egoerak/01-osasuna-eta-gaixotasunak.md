@@ -114,7 +114,7 @@ W języku baskijskim masz kilka częstych form:
 
 Podobnie jak na poziomie A1, objawy tworzy się za pomocą *eduki* (mieć):
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Mam gorączkę | *Sukarra **daukat*** |
 | Mam kaszel | *Eztula **daukat*** |
@@ -129,7 +129,7 @@ Podobnie jak na poziomie A1, objawy tworzy się za pomocą *eduki* (mieć):
 
 > **część ciała + -ko + mina + daukat**
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Boli mnie głowa | *Buruko mina daukat* |
 | Boli mnie gardło | *Eztarriko mina daukat* |
@@ -144,7 +144,7 @@ Inna bardzo częsta forma, zwłaszcza gdy coś cię boli „w tej chwili”:
 
 ## W gabinecie lekarskim
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Co ci dolega? / Co ci jest? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Od kiedy? | *Noiztik?* |
@@ -155,7 +155,7 @@ Inna bardzo częsta forma, zwłaszcza gdy coś cię boli „w tej chwili”:
 
 ## Specjaliści i miejsca
 
-| Miejsce / Osoba | Euskera |
+| Miejsce / Osoba | Baskijski |
 |---|---|
 | Przychodnia | *anbulatorioa* |
 | Szpital | *ospitalea* |
@@ -178,4 +178,4 @@ Inna bardzo częsta forma, zwłaszcza gdy coś cię boli „w tej chwili”:
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Uwaga kulturowa:** w Kraju Basków *"botikaria"* (farmaceuta/farmaceutka) wciąż jest, w wielu małych miejscowościach, pierwszym miejscem konsultacji w przypadku łagodnych problemów: przeziębienia, ukąszeń, zawrotów głowy. Apteka działa jako filtr przed wizytą u lekarza rodzinnego.
+> **Wskazówka kulturowa:** w Kraju Basków *"botikaria"* (farmaceuta/farmaceutka) wciąż jest, w wielu małych miejscowościach, pierwszym miejscem konsultacji w przypadku łagodnych problemów: przeziębienia, ukąszeń, zawrotów głowy. Apteka działa jako filtr przed wizytą u lekarza rodzinnego.

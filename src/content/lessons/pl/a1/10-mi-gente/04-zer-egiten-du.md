@@ -130,7 +130,7 @@ Połączenie zawodu z miejscem to właśnie to, co nadaje spójności przedstawi
 
 ## Stan cywilny (przydatne słownictwo)
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *ezkonduta dago* | jest żonaty/zamężna |
 | *ezkongabea da* | jest kawalerem/panną |
@@ -146,4 +146,4 @@ Aby opisać, co ktoś zwykle robi, powtórz wzorzec **`-tzen` + du**, który wid
 - *Eguerdian **etxean bazkaltzen du**.* — W południe je obiad w domu.
 - *Arratsaldean **kirola egiten du**.* — Po południu uprawia sport.
 
-> Na poziomie A1 wystarczą pojedyncze zdania; nie trzeba opisywać całego dnia jeden po drugim. Jeśli potrafisz powiedzieć trzy jasne rzeczy o sąsiedzie, to już dobrze go przedstawiasz.
+> Na poziomie A1 wystarczą pojedyncze zdania; nie trzeba opisywać kolejno całego dnia. Jeśli potrafisz powiedzieć trzy jasne rzeczy o sąsiedzie, to już dobrze go przedstawiasz.

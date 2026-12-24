@@ -37,7 +37,7 @@ exercises:
   prompt: Miesiąc temu pojechałem/am do Donosti = *Duela hilabete Donostira joan* ___ .
   answers:
   - nintzen
-  explanation: 'Jednorazowe wydarzenie z przeszłości: *partizipioa + nintzen*.'
+  explanation: 'Jednorazowe wydarzenie z przeszłości: *imiesłów + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: poznać (kogoś)
   - eu: oroitzapen
-    es: pamiętam
+    es: wspomnienie
   - eu: bidaiatu
     es: podróżować
   - eu: ezkondu
@@ -77,7 +77,7 @@ exercises:
   - eu: jaio nintzen
     es: urodziłem/am się
   - eu: ezkondu zen
-    es: pobrał/a się
+    es: wziął/wzięła ślub
   - eu: bidaiatu zuten
     es: podróżowali
   - eu: ezagutu nuen

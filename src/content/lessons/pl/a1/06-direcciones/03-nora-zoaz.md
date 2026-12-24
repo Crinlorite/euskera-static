@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: na zakupy
   - eu: bazkaltzera
-    es: zjeść
+    es: zjeść obiad
   - eu: ikastera
     es: uczyć się
 - id: ex-nz-mp
@@ -111,7 +111,7 @@ exercises:
     es: Na zakupy
 ---
 
-**Przypadek NORA** (nazywany również *allatiwem*) oznacza **cel** ruchu: dokąd idziesz. W języku polskim odpowiada mu zazwyczaj przyimek **"do"** ("idę *do* domu", "*do* Bilbao", "*do* parku").
+**Przypadek NORA** (nazywany również *allatywem*) oznacza **cel** ruchu: dokąd idziesz. W języku polskim odpowiada mu zazwyczaj przyimek **"do"** ("idę *do* domu", "*do* Bilbao", "*do* parku").
 
 ## Pytanie: Nora?
 
@@ -179,7 +179,7 @@ Aby zapytać, **po co** gdzieś idziesz (w jakim celu), używa się **Zertara zo
 
 Zaimki wskazujące również mają swoją formę NORA:
 
-| NON (lokatyw) | NORA (kierunek) | Znaczenie |
+| NON (miejscownik) | NORA (kierunek) | Znaczenie |
 |---|---|---|
 | hemen | **hona** | tutaj (w tym kierunku) |
 | hor | **horra** | tam (w twoim kierunku) |
@@ -188,4 +188,4 @@ Zaimki wskazujące również mają swoją formę NORA:
 - **Hona zatoz?** — Idziesz tu?
 - **Hara doaz.** — Idą tam.
 
-> **Ważne przypomnienie:** na początku wiele osób to myli: *etxean* (w domu) ≠ *etxera* (do domu) ≠ *etxetik* (z domu, lekcja 04). Wszystkie trzy formy są podobne, bo dotyczą "domu", ale przekazują zupełnie inne informacje. Zapamiętaj: **NON = -an (być gdzieś)**, **NORA = -ra (iść dokądś)**, **NONDIK = -tik (pochodzić/przychodzić skądś, lekcja 4)**.
+> **Ważne przypomnienie:** na początku wiele osób to myli: *etxean* (w domu) ≠ *etxera* (do domu) ≠ *etxetik* (z domu, lekcja 04). Wszystkie trzy formy są podobne, bo dotyczą "domu", ale przekazują zupełnie inne informacje. Zapamiętaj: **NON = -an (być gdzieś)**, **NORA = -ra (iść dokądś)**, **NONDIK = -tik (przychodzić skądś, lekcja 4)**.

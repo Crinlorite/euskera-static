@@ -100,14 +100,14 @@ Kiedy robisz zakupy w Kraju Basków, każdy produkt ma zazwyczaj swój wyspecjal
 
 ## Ukryta wskazówka: *-tegi* / *-degi*
 
-Wiele nazw sklepów kończy się na **-tegi** (albo **-degi** po *n* lub *l*, jak w *okindegi* i *arrandegi*), starym przyrostkiem oznaczającym „miejsce, gdzie jest...":
+Wiele nazw sklepów kończy się na **-tegi** (albo **-degi** po *n* lub *l*, jak w *okindegi* i *arrandegi*), czyli stary przyrostek oznaczający „miejsce, gdzie jest...”:
 
 - *ogi* (chleb) → **okindegia** (piekarnia)
 - *haragi* (mięso) → **harategia** (sklep mięsny)
 - *arrain* (ryba) → **arrandegia** (sklep rybny)
 - *gozo* (słodki) → **gozotegia** (cukiernia)
 
-> Gdy odkryjesz wzorzec *-tegi* / *-degi*, będziesz w stanie rozpoznać inne sklepy, nawet jeśli ich wcześniej nie znasz.
+> Gdy odkryjesz wzorzec *-tegi* / *-degi*, będziesz w stanie rozpoznać inne sklepy, nawet jeśli ich wcześniej nie widziałeś/nie widziałaś.
 
 ## Inne przydatne miejsca
 

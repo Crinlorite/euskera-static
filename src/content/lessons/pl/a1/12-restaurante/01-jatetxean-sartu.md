@@ -140,4 +140,4 @@ Przez telefon lub osobiście, scenariusz jest prawie zawsze taki sam:
 - **Hemen daukazue.** — Proszę bardzo.
 - **Karta nahi duzue?** — Czy chcecie menu?
 
-> **Wskazówka kulturowa:** **elkarteak**, czyli stowarzyszenia gastronomiczne, to typowe dla Kraju Basków miejsca, w których posiłki przygotowuje i po nich sprząta ta sama grupa członków. Nie działają one jak publiczne restauracje, ale warto wiedzieć o ich istnieniu, ponieważ to słowo słyszy się bardzo często.
+> **Wskazówka kulturowa:** **elkarteak**, czyli stowarzyszenia gastronomiczne, to typowe dla Kraju Basków miejsca, w których posiłki przygotowują i po nich sprzątają sami członkowie. Nie działają one jak publiczne restauracje, ale warto wiedzieć o ich istnieniu, ponieważ to słowo słyszy się bardzo często.

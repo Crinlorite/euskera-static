@@ -90,7 +90,7 @@ Kawa to prawdopodobnie to, co będziesz zamawiać najczęściej. Występuje w ki
 | *kafea* | kawa (ogólnie) |
 | *kafe hutsa* | czarna kawa (dosłownie: "czysta/pusta kawa") |
 | *kafesnea* | kawa z mlekiem (od *kafe* + *esne*) |
-| *kafe ebakia* | café cortado (*ebaki* = "cięty") |
+| *kafe ebakia* | kawa z odrobiną mleka (cortado; *ebaki* = "cięty") |
 | *kafe deskafeinatua* | kawa bezkofeinowa |
 | *infusioa* | napar ziołowy |
 | *tea* | herbata |
@@ -117,7 +117,7 @@ Kawa to prawdopodobnie to, co będziesz zamawiać najczęściej. Występuje w ki
 
 ## Podstawowe jedzenie w barze
 
-Do picia:
+Jako dodatek do napojów:
 
 | Baskijski | Polski |
 |---|---|

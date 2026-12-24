@@ -106,7 +106,7 @@ A żeby powiedzieć, że czegoś NIE ma:
 - *Ez dago ogi**rik**.* — Nie ma chleba.
 - *Ez daukat sagar**rik**.* — Nie mam jabłek.
 
-> Partytyw `-rik` używa się przy rzeczach nieokreślonych w pytaniach i w przeczeniach; przy twierdzeniu wraca rodzajnik (*Esnea behar dugu* — "potrzebujemy mleka"). Forma produktu występuje bez rodzajnika (*ogi**rik***, nie *ogiarik*).
+> Partytywu `-rik` używa się przy rzeczach nieokreślonych w pytaniach i w przeczeniach; przy twierdzeniu wraca rodzajnik (*Esnea behar dugu* — "potrzebujemy mleka"). Forma produktu występuje bez rodzajnika (*ogi**rik***, nie *ogiarik*).
 
 ## Rozdzielanie zakupów między sklepy
 

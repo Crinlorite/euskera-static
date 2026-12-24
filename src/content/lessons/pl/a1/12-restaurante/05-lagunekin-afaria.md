@@ -47,7 +47,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
-  explanation: '*Bederatzietan* — „o dziewiątej” (przypadek inessivus w liczbie mnogiej dla godzin).'
+  explanation: '*Bederatzietan* — „o dziewiątej” (miejscownik w liczbie mnogiej dla godzin).'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -159,7 +159,7 @@ Zamawianie, łącząc wszystkie elementy:
 |---|---|
 | *Oso goxoa zegoen!* | Było bardzo dobre! |
 | *Hau betekada!* | Ale się najadłem/am! |
-| *Beste botila bat ardo, mesedez.* | Jeszcze jedna butelka wina, poproszę. |
+| *Beste botila bat ardo, mesedez.* | Jeszcze jedną butelkę wina, poproszę. |
 | *Postrerako, izozkia hartuko dut.* | Na deser wezmę lody. |
 | *Nik ez dut postrerik nahi.* | Ja nie chcę deseru. |
 
@@ -187,4 +187,4 @@ Zamawianie, łącząc wszystkie elementy:
 5. Płacenie:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Wskazówka kulturowa:** formuły *On egin!* używa się również, gdy przechodzisz obok osób jedzących w miejscu publicznym (na tarasie, w barze owocowym, w dowolnym miejscu). To bardzo typowy uprzejmy gest, który warto znać i odwzajemniać: naturalną odpowiedzią jest *Eskerrik asko!*.
+> **Wskazówka kulturowa:** formuły *On egin!* używa się również, gdy przechodzisz obok osób jedzących w miejscu publicznym (na tarasie, w warzywniaku, w dowolnym miejscu). To bardzo typowy uprzejmy gest, który warto znać i odwzajemniać: naturalną odpowiedzią jest *Eskerrik asko!*.

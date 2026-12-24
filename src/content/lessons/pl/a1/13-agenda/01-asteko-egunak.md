@@ -93,7 +93,7 @@ Zanim zaczniemy mówić o planach i harmonogramach, powtórzmy dni tygodnia i na
 
 ## Siedem dni
 
-| Euskera | Polski | Wskazówka |
+| Baskijski | Polski | Wskazówka |
 |---|---|---|
 | *astelehena* | poniedziałek | aste + lehen = „pierwszy dzień tygodnia” |
 | *asteartea* | wtorek | aste + arte = „w środku tygodnia” |
@@ -134,7 +134,7 @@ Dla regularnej częstotliwości:
 
 ## Dzień + czynność: przykłady
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *Astelehenean kiroldegira noa.* | W poniedziałek idę do ośrodka sportowego. |
 | *Asteartean euskara klasea dut.* | We wtorek mam lekcję baskijskiego. |

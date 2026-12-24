@@ -17,7 +17,7 @@ exercises:
   options:
   - Przychodzisz?
   - Możesz przyjść?
-  - Przyszedłeś/aś?
+  - Przyszedłeś/przyszłaś?
   - Przyjdziesz?
   answer: 1
   explanation: '*Zaitezke* to forma od *zaitez* w ahalera = „możesz (nieprzechodni)”. *Etor zaitezke* = możesz przyjść?'
@@ -71,9 +71,9 @@ Do wyrażenia „nie móc” istnieje ponadto dedykowane słowo: **ezin**.
 
 Najprostsza i ta, którą usłyszysz najczęściej:
 
-> **partizipioa + ahal + czasownik posiłkowy**
+> **imiesłów + ahal + czasownik posiłkowy**
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Możesz przyjść? | *Etorri **ahal zara**?* |
 | Mogę wejść? | *Sartu **ahal naiz**?* |
@@ -97,7 +97,7 @@ To tryb potencjalny we właściwym sensie, ze specjalnym czasownikiem posiłkowy
 | zuek | **dezakezue** | wy (to) możecie |
 | haiek | **dezakete** | oni/one (to) mogą |
 
-> **partizipioa bez końcówki + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
+> **imiesłów bez końcówki + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
 
 ### Czasowniki nieprzechodnie (NOR): *naiteke*
 
@@ -120,10 +120,10 @@ To tryb potencjalny we właściwym sensie, ze specjalnym czasownikiem posiłkowy
 
 | Typ | Struktura | Przykład |
 |---|---|---|
-| Przechodni | partizipio (bez typowej końcówki) + *dezaket* itd. | *Liburua **irakur dezakezu*** (możesz przeczytać książkę) |
+| Przechodni | imiesłów (bez typowej końcówki) + *dezaket* itd. | *Liburua **irakur dezakezu*** (możesz przeczytać książkę) |
 | Nieprzechodni | imiesłów (bez typowej końcówki) + *naiteke* itd. | *Etor **zaitezke**?* (możesz przyjść?) |
 
-> **Rdzeń czasownika:** w ahalera partizipio pojawia się w formie „skróconej” (to rdzeń albo *aditzoina*): odpada końcówka *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), a także *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); zakończone na *-n* się nie zmieniają (*jan → jan*, *egin → egin*). Jest to typowa cecha formalna.
+> **Rdzeń czasownika:** w ahalera imiesłów pojawia się w formie „skróconej” (to rdzeń albo *aditzoina*): odpada końcówka *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), a także *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); zakończone na *-n* się nie zmieniają (*jan → jan*, *egin → egin*). Jest to typowa cecha formalna.
 
 ## *Ezin* — nie móc
 
@@ -131,7 +131,7 @@ Przeczenie w ahalera ma swoje własne słowo: **ezin**.
 
 > **ezin + czasownik posiłkowy + czasownik**
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Nie mogę przyjść | *Ezin **naiz etorri*** |
 | Nie mogę iść | *Ezin naiz joan* |
@@ -164,7 +164,7 @@ Wszystkie trzy współistnieją. Na poziomie A2 używaj dwóch pierwszych i rozp
 
 ## *Ahal izan* w innych czasach
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Mogłem/am pójść | *Joan ahal izan naiz* |
 | Będę mógł/mogła pójść | *Joan ahal izango naiz* |

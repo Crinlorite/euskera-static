@@ -5,7 +5,7 @@ code: 01-zer-egin-duzu-intro
 unit: 08-pasado-reciente
 level: a1
 order: 1
-title: Co dzisiaj zrobiłeś? — czas przeszły bliski
+title: Co dzisiaj zrobiłeś? — czas przeszły niedawny
 estimatedMinutes: 10
 covers:
 - participle-form
@@ -27,11 +27,11 @@ exercises:
   prompt: 'Porównaj: "egunero gosaltzen dut" vs "gaur gosaldu dut". Jaka jest różnica?'
   options:
   - Pierwsze to czas teraźniejszy, drugie to czas przyszły
-  - Pierwsze to czynność powtarzalna (jem śniadanie codziennie), drugie to czas przeszły bliski (zjadłem dzisiaj śniadanie)
+  - Pierwsze to czynność powtarzalna (jem śniadanie codziennie), drugie to czas przeszły niedawny (zjadłem dzisiaj śniadanie)
   - Drugie zdanie nie jest poprawne
   - Oba znaczą to samo
   answer: 1
-  explanation: 'To jest kluczowe: imiesłów (partizipio) + czasownik posiłkowy BEZ -tzen to czas przeszły bliski. Z -tzen to czynność powtarzalna.'
+  explanation: 'To jest kluczowe: imiesłów (partizipio) + czasownik posiłkowy BEZ -tzen to czas przeszły niedawny. Z -tzen to czynność powtarzalna.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: Zjadłem = jan ___ (czasownik posiłkowy dla "ja + dopełnienie").
@@ -60,7 +60,7 @@ exercises:
   - eu: gaur arratsaldean
     es: dzisiaj po południu
   - eu: partizipioa
-    es: 'partizipio (forma czasownika: jan, edan, joan, ikusi)'
+    es: 'imiesłów (forma czasownika: jan, edan, joan, ikusi)'
   - eu: jan dut
     es: zjadłem
   - eu: joan naiz
@@ -75,15 +75,15 @@ exercises:
     es: obudziłem się
 ---
 
-W języku baskijskim, aby opowiedzieć o tym, co zrobiłeś niedawno — zwłaszcza dzisiaj — używa się **orainaldi burutua** (dosłownie "teraźniejszy dokonany"), który odpowiada polskiemu *zjadłem / poszedłem*. Jest to tak zwany **czas przeszły bliski**.
+W języku baskijskim, aby opowiedzieć o tym, co zrobiłeś niedawno — zwłaszcza dzisiaj — używa się **orainaldi burutua** (dosłownie "teraźniejszy dokonany"), który odpowiada polskiemu *zjadłem / poszedłem*. Jest to tak zwany **czas przeszły niedawny**.
 
 ## Formuła jest bardzo prosta
 
-> **Partizipioa + czasownik posiłkowy (izan lub ukan)**
+> **Imiesłów + czasownik posiłkowy (izan lub ukan)**
 
-Porównując z aspektem habitualnym, który poznałeś w poprzedniej lekcji, jedyną zmianą jest to, że czasownik występuje **bez -tzen / -ten**:
+Porównując z aspektem habitualnym, który poznałeś w poprzednim rozdziale, jedyną zmianą jest to, że czasownik występuje **bez -tzen / -ten**:
 
-| Czynności powtarzalne | Czas przeszły bliski | Polski |
+| Czynności powtarzalne | Czas przeszły niedawny | Polski |
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | jem śniadanie → zjadłem śniadanie |
 | *jaten dut* | **jan dut** | jem → zjadłem |

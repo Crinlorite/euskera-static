@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Handiegia da" oznacza, że ubranie jest…'
   options:
-  - Za droga
-  - Za duża
-  - Bardzo ładna
-  - Za mała
+  - Za drogie
+  - Za duże
+  - Bardzo ładne
+  - Za małe
   answer: 1
-  explanation: 'Końcówka *-egi* z lekcji 04 (gehiegi/gutxiegi) zastosowana do rozmiaru: handi**egi**a = zbyt duży; txiki**egi**a = zbyt mały.'
+  explanation: 'Końcówka *-egi* z rozdziału 04 (gehiegi/gutxiegi) zastosowana do rozmiaru: handi**egi**a = zbyt duży; txiki**egi**a = zbyt mały.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Chcesz coś zwrócić i odzyskać pieniądze. Mówisz…"
@@ -50,7 +50,7 @@ exercises:
   prompt: Jest na mnie za małe; chcę to wymienić = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = wymieniać. *Geratzen zait* = pasuje na mnie (NOR-NORI: ubranie NA MNIE).'
+  explanation: '*Aldatu* = wymieniać. *Geratzen zait* = leży na mnie (NOR-NORI: ubranie NA MNIE).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
@@ -108,7 +108,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 >
 > *— Ez… **txikiegiak dira**. **42an baduzue**?*
 
-*Geratzen zait / zaizkizu* — czysty NOR-NORI: ubranie (NOR) pasuje NA MNIE (NORI). W liczbie mnogiej: *geratzen zaizkit* (pasują na mnie).
+*Geratzen zait / zaizkizu* — czysty NOR-NORI: ubranie (NOR) leży NA MNIE (NORI). W liczbie mnogiej: *geratzen zaizkit* (leżą na mnie).
 
 ## Wymiana i zwrot
 
@@ -132,7 +132,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 >
 > *— Primeran, eskerrik asko.*
 
-Zwróć uwagę na połączony NOR-NORI-NORK: *itzuliko didazue* (zwrócicie mi to), *itzuliko dizugu* (zwrócimy ci to). Lekcja 03 w praktyce.
+Zwróć uwagę na połączony NOR-NORI-NORK: *itzuliko didazue* (zwrócicie mi to), *itzuliko dizugu* (zwrócimy ci to). Rozdział 03 w praktyce.
 
 ## Wyprzedaże i ceny (powtórka z jajem)
 

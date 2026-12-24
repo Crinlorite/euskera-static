@@ -93,7 +93,7 @@ Ta lekcja łączy dwa bardzo produktywne bloki z poziomu A2:
 1. **Uczucia** i stany ducha (podstawowe znasz z A1; tutaj je rozszerzysz).
 2. **Spójniki** do argumentowania i doprecyzowywania: *gainera, hala ere, beraz, alde batetik...*
 
-Dzięki temu zamykasz ten dział i zyskujesz narzędzia do wyrażania bardziej złożonych opinii.
+Dzięki temu zamykasz ten rozdział i zyskujesz narzędzia do wyrażania bardziej złożonych opinii.
 
 ## Uczucia: formuła z *egon* + stan
 
@@ -184,7 +184,7 @@ Do łączenia opinii i argumentów:
 | A także | *eta baita ere* / *...ere* |
 | Przede wszystkim | *batez ere* |
 
-> *Gainera, prezioa ere ona da.* — Ponadto, cena też jest dobra.
+> *Gainera, prezioa ere ona da.* — Ponadto cena też jest dobra.
 
 ### Przyczyna / skutek
 

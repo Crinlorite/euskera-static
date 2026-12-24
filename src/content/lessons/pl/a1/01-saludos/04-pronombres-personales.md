@@ -75,7 +75,7 @@ W standardowym języku baskijskim (*euskara batua*) istnieje siedem zaimków oso
 W języku baskijskim istnieją dwie formy dla „ty”:
 
 - **zu** → standardowe „ty”. Używa się go na zajęciach, w rozmowie z nieznajomymi, kolegami z pracy, z każdym w dowolnym neutralnym rejestrze. **Na poziomie A1 zawsze używaj `zu`.**
-- **hi** → poufałe „ty” (*hitano*). Tylko między bliskimi przyjaciółmi, rodziną lub w niektórych miejscowościach jako standardowy rejestr. Ma swoją własną koniugację (`haiz`, `duk`/`dun` ze znacznikiem rodzaju rozmówcy). Nie pracujemy nad nią na poziomie A1.
+- **hi** → poufałe „ty” (*hitano*). Tylko między bliskimi przyjaciółmi, rodziną lub w niektórych miejscowościach jako codzienny rejestr. Ma swoją własną koniugację (`haiz`, `duk`/`dun` ze znacznikiem rodzaju rozmówcy). Nie omawiamy jej na poziomie A1.
 
 Jeśli masz wątpliwości, **używaj `zu`** — działa zawsze.
 

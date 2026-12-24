@@ -48,7 +48,7 @@ Aby przedstawić się po baskijsku, wystarczy bardzo prosta formuła: **Ni** (ja
 
 ## Wzorzec
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *Ni Egoitz naiz.* | Jestem Egoitz. |
 | *Ni Maialen naiz.* | Jestem Maialen. |

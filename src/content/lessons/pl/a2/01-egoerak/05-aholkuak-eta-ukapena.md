@@ -102,7 +102,7 @@ Najprostsza forma, której będziesz używać najczęściej:
 | Nie bój się | *Ez izan beldurrik* |
 | Nie biegnij | *Ez korrika egin* |
 
-> Partitivus (*-ik* po spółgłosce, *-rik* po samogłosce) pojawia się często: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Działa podobnie jak w polskim „nie pij (żadnego) alkoholu”. Mignął ci na poziomie A1, a na A2 warto już go rozpoznawać.
+> Partytyw (*-ik* po spółgłosce, *-rik* po samogłosce) pojawia się często: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Działa podobnie jak w polskim „nie pij (żadnego) alkoholu”. Mignął ci na poziomie A1, a na A2 warto już go rozpoznawać.
 
 ## Tryb rozkazujący przeczący emfatyczny: *ez ezazu*
 

@@ -78,7 +78,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: hitzordua
-    es: spotkanie
+    es: umówiona wizyta
   - eu: bilera
     es: spotkanie, zebranie
   - eu: libre
@@ -95,7 +95,7 @@ Kalendarz pełen jest spotkań i zobowiązań. Ta lekcja nauczy Cię, jak o nich
 
 ## Kluczowe słownictwo
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *hitzordua* | umówione spotkanie, wizyta (umówiona na konkretną godzinę) |
 | *bilera* | spotkanie, zebranie |
@@ -116,7 +116,7 @@ Aby powiedzieć „mam X”, używa się czasownika *ukan* (`dut, du, dugu, ...`
 
 ## Umawianie się z kimś — `geratu` + `-ekin`
 
-`Geratu` oznacza „zostać, umówić się”, a w połączeniu z socjativem `-ekin` (z):
+`Geratu` oznacza „zostać, umówić się”, a w połączeniu z socjatywem `-ekin` (z):
 
 | Wzór | Przykład | Polski |
 |---|---|---|

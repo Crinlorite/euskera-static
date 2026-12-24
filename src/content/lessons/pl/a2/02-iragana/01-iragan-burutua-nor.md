@@ -91,7 +91,7 @@ exercises:
     es: Rok temu
 ---
 
-Znasz już **czas przeszły bliski** (*joan naiz*, *jan dut*) z poziomu A1. Na poziomie A2 robisz decydujący krok: poznajesz **czas przeszły dokonany** (*iragan burutua*). Jest to odpowiednik polskiego „byłem / byłam / zrobiłem / powiedziałem”, którego używasz do opowiadania o wydarzeniach zakończonych, odległych lub dawnych.
+Znasz już **czas przeszły niedawny** (*joan naiz*, *jan dut*) z poziomu A1. Na poziomie A2 robisz decydujący krok: poznajesz **czas przeszły dokonany** (*iragan burutua*). Jest to odpowiednik polskiego „byłem / byłam / zrobiłem / powiedziałem”, którego używasz do opowiadania o wydarzeniach zakończonych, odległych lub dawnych.
 
 Ta pierwsza lekcja skupia się na czasownikach NOR: **izan** i **egon** w czasie przeszłym. Uwaga: *nintzen, zinen, zen…* jest też czasownikiem posiłkowym, którym tworzy się pełny czas przeszły czasowników NOR: **imiesłów + nintzen** (*joan nintzen* = poszedłem/poszłam, *etorri zen* = przyszedł/przyszła, *egon ginen* = byliśmy).
 

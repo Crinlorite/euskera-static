@@ -124,7 +124,7 @@ Aby powiedzieć, co robisz na co dzień, w języku baskijskim używa się **aspe
 
 Te łączą się **z izan**, ponieważ są nieprzechodnie — podmiot doświadcza czynności bez dopełnienia:
 
-| Partizipioa | Aspekt habitualny | Znaczenie |
+| Imiesłów | Aspekt habitualny | Znaczenie |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | budzę się |
 | *jaiki* | *jaikitzen naiz* | wstaję |
@@ -140,7 +140,7 @@ Te łączą się **z izan**, ponieważ są nieprzechodnie — podmiot doświadcz
 
 Te łączą się **z ukan**, ponieważ mają podmiot i dopełnienie:
 
-| Partizipioa | Aspekt habitualny | Znaczenie |
+| Imiesłów | Aspekt habitualny | Znaczenie |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | jem śniadanie |
 | *bazkaldu* | *bazkaltzen dut* | jem obiad |
@@ -153,7 +153,7 @@ Te łączą się **z ukan**, ponieważ mają podmiot i dopełnienie:
 | *irakurri* | *irakurtzen dut* | czytam |
 | *erosi* | *erosten dut* | kupuję |
 
-> **Dlaczego niektóre łączą się z NAIZ, a inne z DUT?** To kluczowe rozróżnienie w języku baskijskim. *Esnatzen naiz* (budzę się) to coś, co mi się przydarza: nie ma dopełnienia. *Jaten dut* (jem) ma dopełnienie: *ogia jaten dut* (jem chleb). Omówimy to szczegółowo w następnej lekcji — na razie zapamiętaj pary czasownik + czasownik posiłkowy.
+> **Dlaczego niektóre łączą się z NAIZ, a inne z DUT?** To kluczowe rozróżnienie w języku baskijskim. *Esnatzen naiz* (budzę się) to coś, co mi się przydarza: nie ma dopełnienia. *Jaten dut* (jem) ma dopełnienie: *ogia jaten dut* (jem chleb). Omówimy to szczegółowo w następnym rozdziale — na razie zapamiętaj pary czasownik + czasownik posiłkowy.
 
 ## Określenia częstotliwości
 

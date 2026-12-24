@@ -152,7 +152,7 @@ Aby powiedzieć „X razy”, użyj formuły **liczba + aldiz**:
 
 ## Kontenery
 
-| Zazwyczaj kolor | Baskijski | Do czego |
+| Typowy kolor | Baskijski | Do czego |
 |---|---|---|
 | Niebieski | *edukiontzi urdina* | papera / papier |
 | Żółty | *edukiontzi horia* | plastikoa / plastik |
@@ -167,7 +167,7 @@ Aby powiedzieć „X razy”, użyj formuły **liczba + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* — Konieczne jest zmniejszenie zanieczyszczenia.
 - *Ez dut uste plastikoa ona denik.* — Nie sądzę, żeby plastik był dobry.
 
-> Te struktury (*-tzea + przymiotnik + da*) to formuła na poziomie A2 do wyrażania „ważne jest / warto / konieczne jest zrobienie X”. Będziemy nad nimi intensywnie pracować w jednostce 4.
+> Te struktury (*-tzea + przymiotnik + da*) to formuła na poziomie A2 do wyrażania „ważne jest / warto / konieczne jest zrobienie X”. Będziemy nad nimi intensywnie pracować w rozdziale 4.
 
 ## Życie w sąsiedztwie
 
@@ -187,4 +187,4 @@ Aby powiedzieć „X razy”, użyj formuły **liczba + aldiz**:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Nota kulturowa:** *auzo-elkarteak* (stowarzyszenia sąsiedzkie) są fundamentalną częścią życia społecznego w wielu miejscowościach Kraju Basków. Organizują festyny, warsztaty języka baskijskiego, wycieczki w góry i kampanie na rzecz środowiska. Uczestnictwo w nich to jeden z najlepszych sposobów na praktykowanie języka w realnym użyciu.
+> **Wskazówka kulturowa:** *auzo-elkarteak* (stowarzyszenia sąsiedzkie) są fundamentalną częścią życia społecznego w wielu miejscowościach Kraju Basków. Organizują festyny, warsztaty języka baskijskiego, wycieczki w góry i kampanie na rzecz środowiska. Uczestnictwo w nich to jeden z najlepszych sposobów na praktykowanie języka w realnym użyciu.

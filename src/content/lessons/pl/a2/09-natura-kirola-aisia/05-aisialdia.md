@@ -35,7 +35,7 @@ exercises:
   prompt: Kupiłem/am dwa bilety na koncert = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
-  explanation: '*Sarrera* = bilet (również fizyczne „wejście” do jakiegoś miejsca). Kontzertu**rako** = na koncert (celownik).'
+  explanation: '*Sarrera* = bilet (również fizyczne „wejście” do jakiegoś miejsca). Kontzertu**rako** = na koncert (destynatyw, przypadek przeznaczeniowy).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "O której godzinie zaczyna się seans/spektakl? = zer ordutan ___ da emanaldia?"
@@ -93,7 +93,7 @@ Zakończenie rozdziału: **czas wolny w mieście** — koncerty, teatr, muzea i 
 
 ## Weekendowe menu
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Koncert | *kontzertua* |
 | Teatr (budynek) | *antzokia* |
@@ -107,7 +107,7 @@ Zakończenie rozdziału: **czas wolny w mieście** — koncerty, teatr, muzea i 
 
 ## Bilety
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Bilet | *sarrera* |
 | Kupować bilety | *sarrerak erosi* |
@@ -142,4 +142,4 @@ Zakończenie rozdziału: **czas wolny w mieście** — koncerty, teatr, muzea i 
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Na targu kupiliśmy ser, chleb i cydr. Warto było.
 
-> **Uwaga:** baskijska agenda kulturalna ma swoje własne słowa: *gaztetxea* (samorządne miejsce z tanimi koncertami), *bertso-saioa* (sesja bertsolaris), *herriko jaiak*… I największy *Azoka* ze wszystkich: **Durangoko Azoka**, grudniowe targi książki i muzyki baskijskiej — coroczna pielgrzymka baskijskiego czytelnika.
+> **Uwaga:** baskijska agenda kulturalna ma swoje własne słowa: *gaztetxea* (samorządne miejsce z tanimi koncertami), *bertso-saioa* (sesja bertsolari), *herriko jaiak*… I największy *Azoka* ze wszystkich: **Durangoko Azoka**, grudniowe targi książki i muzyki baskijskiej — coroczna pielgrzymka baskijskiego czytelnika.

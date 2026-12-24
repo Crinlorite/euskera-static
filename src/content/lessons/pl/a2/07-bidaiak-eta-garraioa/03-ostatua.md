@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Zrobiłem/am rezerwację na dwie noce = bi gautarako ___ egin dut."
   answers: ["erreserba"]
-  explanation: "*Erreserba egin* = zrobić rezerwację. *Bi gautarako* = na dwie noce (celownik: przy *bi* słowo *gau* stoi w formie nieokreślonej, *gau-tarako*)."
+  explanation: "*Erreserba egin* = zrobić rezerwację. *Bi gautarako* = na dwie noce (przypadek przeznaczeniowy / destynatyw: przy *bi* słowo *gau* stoi w formie nieokreślonej, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: O której godzinie trzeba opuścić pokój? = zer ordutan utzi behar da ___?
@@ -111,7 +111,7 @@ Wiesz już, jak dotrzeć na miejsce; teraz czas na **spanie**. Od hotelu po wiej
 >
 > ***Zenbat da gaua**?* — Ile kosztuje noc?
 
-Gramatycznym zagadnieniem tej lekcji jest **celownik (destinativus) -rako / -etarako** (dla/na): *gau baterako* (na jedną noc), *astebururako* (na weekend). Poznałeś/aś go na poziomie A1 w formie *norentzat* (dla kogo); to jego kuzyn używany w odniesieniu do czasu i rzeczy.
+Gramatycznym zagadnieniem tej lekcji jest **przypadek przeznaczeniowy (destynatyw) -rako / -etarako** (dla/na): *gau baterako* (na jedną noc), *astebururako* (na weekend). Poznałeś/aś go na poziomie A1 w formie *norentzat* (dla kogo); to jego kuzyn używany w odniesieniu do czasu i rzeczy.
 
 ## W recepcji
 

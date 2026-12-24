@@ -66,15 +66,15 @@ W tej lekcji poznasz zwroty używane przy zamawianiu jedzenia: jak uporządkowa�
 
 Kelner zacznie od jednego z tych zwrotów:
 
-- **Zer nahi duzu(e)?** — Czego pan(i)/państwo sobie życzy(cie)?
-- **Zer hartuko duzu(e)?** — Co pan(i)/państwo weźmie(cie)?
+- **Zer nahi duzu(e)?** — Czego pan(i) sobie życzy / państwo sobie życzą?
+- **Zer hartuko duzu(e)?** — Co pan(i) weźmie / państwo wezmą?
 - **Pentsatu duzu(e)?** — Czy już pan(i)/państwo wybrał(a/i)?
 
 ## Układanie zamówienia
 
 Aby uporządkować zamówienie, mamy trzy bardzo przydatne zwroty:
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *Hasteko...* | Na początek... |
 | *Bigarrenerako...* | Na drugie... |
@@ -125,4 +125,4 @@ Pełny przykład:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Notatka kulturowa:** w małych restauracjach bardzo często jedna osoba zamawia za całą grupę (*Niretzat legatza eta beretzat haragia* — dla mnie morszczuk, a dla niego/niej mięso). Dlatego *niretzat / zuretzat / beretzat* to bardzo przydatne słowa już od pierwszego dnia.
+> **Wskazówka kulturowa:** w małych restauracjach bardzo często jedna osoba zamawia za całą grupę (*Niretzat legatza eta beretzat haragia* — dla mnie morszczuk, a dla niego/niej mięso). Dlatego *niretzat / zuretzat / beretzat* to bardzo przydatne słowa już od pierwszego dnia.

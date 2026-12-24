@@ -22,7 +22,7 @@ exercises:
   - eu: lehengusina
     es: kuzynka
   - eu: iloba
-    es: siostrzeniec/bratanica
+    es: bratanek/siostrzeniec, bratanica/siostrzenica
 - id: ex-fe-mc1
   type: multiple-choice
   prompt: '"Lehengusu" to...'
@@ -59,7 +59,7 @@ Oprócz rodziców, rodzeństwa i dzieci, rodzina obejmuje również wujków, cio
 
 ## Wujkowie, ciocie i kuzyni
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *osaba* | wujek |
 | *izeba* | ciocia |
@@ -69,7 +69,7 @@ Oprócz rodziców, rodzeństwa i dzieci, rodzina obejmuje również wujków, cio
 
 ## Powinowaci
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *aitaginarreba* | teść |
 | *amaginarreba* | teściowa |

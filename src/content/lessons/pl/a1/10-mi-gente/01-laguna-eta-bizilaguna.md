@@ -28,7 +28,7 @@ exercises:
   - Twój sąsiad
   - Twój nauczyciel
   answer: 2
-  explanation: „Bizi” (mieszkać) + „laguna” (kolega/koleżanka) = „współmieszkaniec” → sąsiad/sąsiadka (z twojej klatki lub okolicy).
+  explanation: „Bizi” (mieszkać) + „laguna” (kolega/koleżanka) = „współmieszkaniec” → sąsiad/sąsiadka (z twojej klatki lub dzielnicy).
 - id: ex-10-01-mc2
   type: multiple-choice
   prompt: „Lankidea” składa się z…
@@ -50,15 +50,15 @@ exercises:
     - { eu: "laguna", es: "przyjaciel/przyjaciółka" }
     - { eu: "lagun mina", es: "bliski przyjaciel/przyjaciółka" }
     - { eu: "bizilaguna", es: "sąsiad/sąsiadka" }
-    - { eu: "auzokidea", es: "sąsiad/sąsiadka (z okolicy)" }
-    - { eu: "auzoa", es: "okolica" }
+    - { eu: "auzokidea", es: "sąsiad/sąsiadka (z dzielnicy)" }
+    - { eu: "auzoa", es: "dzielnica" }
     - { eu: "ikaskidea", es: "kolega/koleżanka z klasy" }
     - { eu: "lankidea", es: "kolega/koleżanka z pracy" }
     - { eu: "ezaguna", es: "znajomy/znajoma" }
     - { eu: "ezezaguna", es: "nieznajomy/nieznajoma" }
     - { eu: "kuadrilla", es: "paczka (grupa przyjaciół)" }
     - { eu: "kuadrillakide", es: "członek paczki" }
-    - { eu: "bikotekidea", es: "para" }
+    - { eu: "bikotekidea", es: "partner/partnerka" }
     - { eu: "nire ondoko bizilaguna", es: "mój sąsiad/moja sąsiadka zza ściany" }
     - { eu: "gazteen kuadrilla", es: "paczka młodych" }
 ---
@@ -67,12 +67,12 @@ W tej lekcji skupimy się na ludziach, którzy cię otaczają: **bizilagunak** (
 
 ## Kluczowe słowa
 
-| Euskera | Polski | Rodzaj relacji |
+| Baskijski | Polski | Rodzaj relacji |
 |---|---|---|
 | *laguna* | przyjaciel/przyjaciółka | osobiste zaufanie |
 | *lagun mina* | bliski przyjaciel/przyjaciółka | maksymalne zaufanie |
 | *bizilaguna* | sąsiad/sąsiadka | mieszka w tym samym budynku / na tej samej klatce |
-| *auzokidea* | sąsiad/sąsiadka | z okolicy |
+| *auzokidea* | sąsiad/sąsiadka | z dzielnicy |
 | *ikaskidea* | kolega/koleżanka z klasy | euskaltegi, liceum, uniwersytet |
 | *lankidea* | kolega/koleżanka z pracy | z biura |
 | *ezaguna* | znajomy/znajoma | kojarzysz go/ją, ale macie słaby kontakt |
@@ -85,8 +85,8 @@ Bardzo produktywny w języku baskijskim. Oznacza „członek / kolega”:
 - **ikaskidea** = *ikas-* (uczyć się) + *kide* → kolega z nauki
 - **lankidea** = *lan* (praca) + *kide* → kolega z pracy
 - **bikotekidea** = *bikote* (para) + *kide* → partner/partnerka
-- **bizikide** = *bizi* (mieszkać) + *kide* → współlokator/współlokatorka
-- **pisukidea** = *pisu* (mieszkanie) + *kide* → współlokator/współlokatorka z mieszkania
+- **bizikide** = *bizi* (mieszkać) + *kide* → osoba wspólnie zamieszkująca / współmieszkaniec
+- **pisukidea** = *pisu* (mieszkanie) + *kide* → współlokator/współlokatorka
 
 > Jeśli kiedyś nie będziesz pamiętać konkretnego słowa, *X-kidea* zadziała jako rozwiązanie awaryjne: „członek/kolega grupy X”.
 
@@ -95,7 +95,7 @@ Bardzo produktywny w języku baskijskim. Oznacza „członek / kolega”:
 Oba słowa tłumaczy się jako „sąsiad”, ale jest między nimi subtelna różnica:
 
 - **bizilaguna** → ktoś, kto mieszka w tym samym budynku / na tej samej klatce. Widujesz go/ją w windzie, na schodach.
-- **auzokidea** → sąsiad z okolicy, w szerszym znaczeniu.
+- **auzokidea** → sąsiad z dzielnicy, w szerszym znaczeniu.
 
 W codziennej rozmowie używa się ich zamiennie, ale w formalnych kontekstach (zebrania wspólnoty mieszkaniowej, ogłoszenia na klatce) zwykle pojawia się **bizilaguna**.
 
@@ -106,4 +106,4 @@ W codziennej rozmowie używa się ich zamiennie, ale w formalnych kontekstach (z
 - **Nire kuadrillarekin afaltzera noa.** — Idę na kolację z moją paczką.
 - **Bera nire kuadrillakidea da.** — On/Ona jest z mojej paczki.
 
-> **Nota kulturowa:** różnica między „przyjaciółmi” a „kuadrilla” polega na tym, że paczka spotyka się **regularnie** (co tydzień), ma własne rytuały (niedzielny obiad, lokalne festyny, rundka po konkretnych barach) i często jest dziedziczona: dzieci członków paczki znają się i tworzą własną, wzorując się na paczce rodziców.
+> **Wskazówka kulturowa:** różnica między „przyjaciółmi” a „kuadrilla” polega na tym, że paczka spotyka się **regularnie** (co tydzień), ma własne rytuały (niedzielny obiad, lokalne festyny, rundka po konkretnych barach) i często jest dziedziczona: dzieci członków paczki znają się i tworzą własną, wzorując się na paczce rodziców.

@@ -57,7 +57,7 @@ Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodz
 
 ## Podstawowe słownictwo
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *aita* | ojciec |
 | *ama* | matka |

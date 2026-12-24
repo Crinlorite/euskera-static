@@ -86,7 +86,7 @@ exercises:
     es: Powtórz, proszę
 ---
 
-**Tryb rozkazujący** (*agintera*) służy do wydawania poleceń, próśb i udzielania rad. W języku baskijskim jest **znacznie prostszy, niż się wydaje**: najczęściej używana forma jest prawie zawsze taka sama jak **imiesłów bierny** (participio) czasownika.
+**Tryb rozkazujący** (*agintera*) służy do wydawania poleceń, próśb i udzielania rad. W języku baskijskim jest **znacznie prostszy, niż się wydaje**: najczęściej używana forma jest prawie zawsze taka sama jak **imiesłów** (partizipioa) czasownika.
 
 ## Podstawowa zasada: użyj imiesłowu (partizipioa)
 
@@ -135,7 +135,7 @@ Gdy wydajesz polecenie z podwójnym dopełnieniem („daj mi to”, „powiedz m
 | Daj nam | *Emaguzu* |
 | Dajcie mi | *Emadazue* |
 
-Te formy są trudne do nauczenia; na poziomie A2 wystarczy znać **emadazu / esadazu / emaiozu / esaiozu** i rozumieć, że pochodzą od czasowników *eman* / *esan*.
+Te formy są trudne do nauczenia się; na poziomie A2 wystarczy znać **emadazu / esadazu / emaiozu / esaiozu** i rozumieć, że pochodzą od czasowników *eman* / *esan*.
 
 ## „Proszę” i zwroty łagodzące
 

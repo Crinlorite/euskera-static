@@ -12,12 +12,12 @@ covers:
 exercises:
 - id: ex-a2-ge4-mc1
   type: multiple-choice
-  prompt: '"Pasahitza ahaztu dut" — co zapomniałeś/aś?'
+  prompt: '"Pasahitza ahaztu dut" — czego zapomniałeś/aś?'
   options:
-  - Ładowarkę
-  - Hasło
-  - Adres e-mail
-  - Nazwę użytkownika
+  - Ładowarki
+  - Hasła
+  - Adresu e-mail
+  - Nazwy użytkownika
   answer: 1
   explanation: '*Pasahitza* = hasło (pasa + hitza, „słowo-przepustka”). Uniwersalna cyfrowa tragedia.'
 - id: ex-a2-ge4-mc2
@@ -42,7 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
-  explanation: '*Deskargatu* (lub *jaitsi*, „zejść w dół”) = pobierać. Używa się obu form.'
+  explanation: '*Deskargatu* (lub *jaitsi*, „zejść / ściągnąć”) = pobierać. Używa się obu form.'
 - id: ex-a2-ge4-fc
   type: flashcards
   cards:
@@ -95,7 +95,7 @@ Od papieru do piksela: lekcja o **codziennej technologii**. Słownictwo, któreg
 
 ## Urządzenia
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Komputer | *ordenagailua* |
 | Laptop | *eramangarria* |
@@ -108,7 +108,7 @@ Od papieru do piksela: lekcja o **codziennej technologii**. Słownictwo, któreg
 
 ## Sieć i konta
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Sieć / internet | *sarea / internet* |
 | Wi-Fi | *wifia* |
@@ -126,7 +126,7 @@ Od papieru do piksela: lekcja o **codziennej technologii**. Słownictwo, któreg
 
 ## Cyfrowe czasowniki
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Włączać / wyłączać | *piztu / itzali* |
 | Pobierać / ściągać | *deskargatu / jaitsi* |

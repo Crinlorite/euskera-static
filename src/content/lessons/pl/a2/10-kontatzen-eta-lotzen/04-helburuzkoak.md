@@ -22,7 +22,7 @@ exercises:
   explanation: '*-tzeko* = żeby/aby + bezokolicznik: ikas**teko** = żeby się uczyć. (Tak, jak Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: Z czasownikami ruchu (joan, etorri), cel wyrażamy przez…
+  prompt: Z czasownikami ruchu (joan, etorri) cel wyrażamy przez…
   options:
   - -tzeko
   - -tzera
@@ -131,7 +131,7 @@ Pytanie: ***Zertara** etorri zara?* (po co przyszedłeś/aś?) → *Laguntzera!*
 | Nie — to jest „żeby”/„w celu” | **-tzeko** | *Hau ikasteko da* |
 | Tak — idziesz/przychodzisz, żeby... | **-tzera** | *Ikastera noa* |
 
-> Klasyczna pułapka: „idę kupić” to w baskijskim NIE jest czas przyszły — to ruch: *erostera noa*. Prawdziwy czas przyszły już znasz: *erosiko dut*.
+> Klasyczna pułapka (np. w języku hiszpańskim: *voy a comprar*): „idę kupić” to w baskijskim NIE jest czas przyszły — to ruch: *erostera noa*. Prawdziwy czas przyszły już znasz: *erosiko dut*.
 
 ## Wszystko razem (i z wczorajszymi konstrukcjami czasowymi)
 

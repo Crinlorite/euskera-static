@@ -117,7 +117,7 @@ Potrafisz już tworzyć czas przyszły. Teraz czas **użyć go do tego, do czego
 | Wkrótce | *laster* |
 | Na wakacjach | *oporretan* |
 
-> **Użyteczna symetria:** *atzo ↔ bihar* (wczoraj ↔ jutro) i *herenegun ↔ etzi* (przedwczoraj ↔ pojutrze). *Joan den astean* (w zeszłym tygodniu, ten, który odszedł) ↔ *datorren astean* (ten, który nadchodzi). Język baskijski mówi to dosłownie: **joan** = iść, odchodzić, **etorri (dator)** = przychodzić.
+> **Użyteczna symetria:** *atzo ↔ bihar* (wczoraj ↔ jutro) i *herenegun ↔ etzi* (przedwczoraj ↔ pojutrze). *Joan den astean* (w zeszłym tygodniu, dosł. w tym, który odszedł) ↔ *datorren astean* (w tym, który nadchodzi). Język baskijski mówi to dosłownie: **joan** = iść, odchodzić, **etorri (dator)** = przychodzić.
 
 ## Kluczowe pytanie
 

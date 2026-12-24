@@ -91,7 +91,7 @@ exercises:
     es: Proszę tu podpisać
 ---
 
-Nowa jednostka: **życie codzienne**. Nikt nie podróżuje codziennie, ale każdy w końcu trafia do banku lub na pocztę. Zaczniemy od tego — i zobaczysz, ile powtórzysz z poziomu A1: liczby, ceny, *nahi dut*, *behar dut*…
+Nowy rozdział: **życie codzienne**. Nikt nie podróżuje codziennie, ale każdy w końcu trafia do banku lub na pocztę. Zaczniemy od tego — i zobaczysz, ile powtórzysz z poziomu A1: liczby, ceny, *nahi dut*, *behar dut*…
 
 ## W banku (banketxea)
 

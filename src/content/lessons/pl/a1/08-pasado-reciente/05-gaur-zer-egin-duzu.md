@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-05-gze-mc1
   type: multiple-choice
-  prompt: Jakie jest poprawne tłumaczenie zdania „Dziś rano późno wstałem/am”?
+  prompt: Jakie jest poprawne tłumaczenie zdania „Dziś rano późno się obudziłem/am”?
   options:
   - Gaur goizean berandu esnatu dut
   - Gaur goizean berandu esnatu naiz
@@ -134,4 +134,4 @@ To jest kluczowe: oba systemy współistnieją i często mieszają się w tej sa
 
 Umiejętność przełączania się między nimi to podstawa poziomu A1: jeśli opanujesz obie formy i oba czasowniki posiłkowe, masz już kręgosłup codziennego mówionego języka baskijskiego.
 
-> **Na zakończenie:** najlepszym sposobem na utrwalenie tego wszystkiego jest *opowiadanie swojego dnia na głos każdej nocy przed pójściem spać*, przez tydzień. Jeśli brakuje ci jakiegoś słowa, poszukaj go — ale mentalne ćwiczenie polegające na przełożeniu wszystkiego na baskijski jest tym, co automatyzuje system NOR/NOR-NORK. Aurrera!
+> **Na zakończenie:** najlepszym sposobem na utrwalenie tego wszystkiego jest *opowiadanie swojego dnia na głos każdego wieczoru przed pójściem spać*, przez tydzień. Jeśli brakuje ci jakiegoś słowa, poszukaj go — ale mentalne ćwiczenie polegające na przełożeniu wszystkiego na baskijski jest tym, co automatyzuje system NOR/NOR-NORK. Aurrera!

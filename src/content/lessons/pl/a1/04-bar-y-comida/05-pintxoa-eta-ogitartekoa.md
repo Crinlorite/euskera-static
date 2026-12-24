@@ -34,7 +34,7 @@ exercises:
   explanation: '"Pintxo bat" traci `-a` w połączeniu z *bat*; deskryptor (*tortilla*) idzie na początek.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plato combinado" po baskijsku = ___ ___.'
+  prompt: 'Danie kombinowane ("plato combinado") po baskijsku = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu
@@ -52,7 +52,7 @@ exercises:
     - { eu: "plater konbinatua", es: "danie kombinowane" }
     - { eu: "errazioa", es: "porcja" }
     - { eu: "tortilla pintxoa", es: "pintxo z tortillą" }
-    - { eu: "gilda", es: "gilda (typowa szaszłyczka)" }
+    - { eu: "gilda", es: "gilda (typowy szaszłyczek)" }
     - { eu: "tortilla ogitartekoa", es: "kanapka z tortillą" }
     - { eu: "gazta ogitartekoa", es: "kanapka z serem" }
     - { eu: "urdaiazpiko ogitartekoa", es: "kanapka z szynką" }
@@ -144,4 +144,4 @@ Formuła to: **deskryptor + format + bat (mesedez)**. Deskryptor (to, co jest w 
 - **Nik gonbidatzen zaitut.** — Ja stawiam.
 - **Erdi bana.** — Na pół, po połowie. (do podziału)
 
-> **Wskazówka kulturowa:** pintxos to tradycja szczególnie silna w Donostii, Bilbao i Iruñei. Każdy bar ma zazwyczaj swoją specjalność. Zwyczaj **poteo** polega na chodzeniu od baru do baru, jedząc w każdym po jednym pintxo i pijąc jednego drinka — to tradycja bardzo towarzyska i bardzo baskijska.
+> **Wskazówka kulturowa:** pintxos to tradycja szczególnie silna w Donostii, Bilbao i Iruñei. Każdy bar ma zazwyczaj swoją specjalność. Zwyczaj **poteo** polega na chodzeniu od baru do baru, jedzeniu w każdym po jednym pintxo i piciu jednego napoju — to tradycja bardzo towarzyska i bardzo baskijska.

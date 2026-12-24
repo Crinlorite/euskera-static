@@ -66,7 +66,7 @@ exercises:
   - eu: datorren astean
     es: w przyszłym tygodniu
   - eu: asteburuan
-    es: weekend
+    es: w weekend
   - eu: bihar
     es: jutro
   - eu: etzi
@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Wskazówka kulturowa:** w wielu miejscach zobaczysz plakaty w stylu *"Asteburu honetan jaiak"* lub *"Datorren ostiralean kontzertua"*. Określenia czasu takie jak *datorren* i *asteburu honetan* pojawiają się zarówno w rozmowie, jak i na każdej tablicy informacyjnej w okolicy. Gdy ucho je rozpozna, odczytywanie informacji z ulicy staje się o wiele łatwiejsze.
+> **Wskazówka kulturowa:** w wielu miejscach zobaczysz plakaty w stylu *"Asteburu honetan jaiak"* lub *"Datorren ostiralean kontzertua"*. Określenia czasu takie jak *datorren* i *asteburu honetan* pojawiają się zarówno w rozmowie, jak i na każdej tablicy informacyjnej w dzielnicy. Gdy ucho je rozpozna, odczytywanie informacji z ulicy staje się o wiele łatwiejsze.

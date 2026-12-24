@@ -142,7 +142,7 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 | Dom jednorodzinny | *familia bakarreko etxea* |
 | Dom wiejski | *baserria* |
 | Stare miasto / dzielnica | *alde zaharra / auzoa* |
-| Nieruchomość | *eraikina* |
+| Budynek | *eraikina* |
 
 ### Nowe części
 

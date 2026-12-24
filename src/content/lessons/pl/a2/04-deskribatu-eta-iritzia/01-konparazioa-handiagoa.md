@@ -74,11 +74,11 @@ exercises:
   - eu: gutxiago
     es: mniej
   - eu: hobea
-    es: lepiej
+    es: lepszy
   - eu: okerragoa
-    es: gorzej
+    es: gorszy
   - eu: azkarragoa
-    es: szybciej
+    es: szybszy
 ---
 
 Porównywanie to jedna z najczęstszych czynności językowych: *ten jest większy niż tamten*, *jestem niższy od ciebie*, *tortilla jest lepsza niż wczoraj*. W języku baskijskim formuła jest bardzo regularna i gdy ją opanujesz, otworzy przed tobą mnóstwo nowych zdań.
@@ -91,7 +91,7 @@ Porównywanie to jedna z najczęstszych czynności językowych: *ten jest więks
 - **-ago** dodaje się do przymiotnika lub przysłówka (podobnie jak angielskie "-er" lub polskie "-szy"/"-iejszy").
 - Jeśli występuje z rzeczownikiem w formie określonej, przymiotnik otrzymuje swoją zwykłą końcówkę **-a**: *altuago**a***.
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Większy | *handi**agoa*** |
 | Mniejszy | *txiki**agoa*** |
@@ -101,7 +101,7 @@ Porównywanie to jedna z najczęstszych czynności językowych: *ten jest więks
 
 ## Przykładowe zdania
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Lander jest wyższy niż Olatz | *Lander Olatz **baino** altu**agoa** da* |
 | Ten dom jest większy niż tamten | *Etxe hau hura **baino** handi**agoa** da* |
@@ -115,7 +115,7 @@ Porównywanie to jedna z najczęstszych czynności językowych: *ten jest więks
 
 Niektóre przymiotniki nie podlegają tej regule i warto je zapamiętać:
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Dobry → lepszy | *ona → **hobea*** |
 | Zły → gorszy | *txarra → **okerragoa*** |
@@ -130,7 +130,7 @@ Niektóre przymiotniki nie podlegają tej regule i warto je zapamiętać:
 
 Gdy porównujesz **czynności** lub **ilości**, *gehiago / gutxiago* funkcjonuje jako przysłówek:
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Pracuję więcej niż ty | *Zuk **baino gehiago** lan egiten dut* |
 | Uczy się mniej niż kiedyś | *Lehen **baino gutxiago** ikasten du* |
@@ -167,7 +167,7 @@ Lub z odwróconym porównaniem:
 
 Bardzo produktywna formuła:
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Nie jest tak drogi | *Ez da **hain** garestia* |
 | Nie tak szybko | *Ez **hain** azkar* |

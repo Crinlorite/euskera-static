@@ -101,7 +101,7 @@ exercises:
     es: spokojny (teraz)
 ---
 
-W języku baskijskim istnieją dwa czasowniki, podczas gdy w polskim używamy jednego. Znasz już **izan** ("być" w odniesieniu do cech). Teraz pora na **egon**, które tłumaczy się jako "być" wtedy, gdy mówimy o **stanach przejściowych**: jak ktoś się czuje dzisiaj, w tej chwili, w danym momencie.
+W języku baskijskim istnieją dwa czasowniki, podczas gdy w polskim używamy jednego. Znasz już **izan** ("być" w odniesieniu do cech). Teraz pora na **egon**, który tłumaczy się jako "być" wtedy, gdy mówimy o **stanach przejściowych**: jak ktoś się czuje dzisiaj, w tej chwili, w danym momencie.
 
 ## Paradygmat egon
 

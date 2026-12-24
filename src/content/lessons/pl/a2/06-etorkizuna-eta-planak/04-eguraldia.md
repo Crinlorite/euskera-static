@@ -30,7 +30,7 @@ exercises:
   - Słońce
   - Mgła
   answer: 2
-  explanation: '*Eguzkia atera* = wschodzić słońce; w czasie przyszłym, *aterako da* — jutro będzie słonecznie.'
+  explanation: '*Eguzkia atera* = wyjść (o słońcu, np. zza chmur); w czasie przyszłym *aterako da* — jutro będzie słonecznie.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
   prompt: Jak zapytasz o temperaturę?
@@ -95,7 +95,7 @@ exercises:
   - eu: Euria egingo du
     es: Będzie padać (prognoza)
   - eu: Eguzkia aterako da
-    es: Wzejdzie słońce
+    es: Wyjdzie słońce
   - eu: Haizea dabil
     es: Wieje wiatr
   - eu: Hotz handia egiten du
@@ -104,7 +104,7 @@ exercises:
     es: Jest pochmurno
 ---
 
-W kraju, w którym słońce może świecić, padać deszcz i znowu wychodzić słońce tego samego poranka, **rozmowa o pogodzie to sport narodowy**. I jest podwójna nagroda: słownictwo dotyczące *eguraldia* to IDEALNY grunt do ćwiczenia świeżo poznanego czasu przyszłego, ponieważ prognozę zawsze podaje się w *geroaldia*.
+W kraju, w którym tego samego poranka może świecić słońce, padać deszcz i znowu wyjść słońce, **rozmowa o pogodzie to sport narodowy**. I jest podwójna nagroda: słownictwo dotyczące *eguraldia* to IDEALNY grunt do ćwiczenia świeżo poznanego czasu przyszłego, ponieważ prognozę zawsze podaje się w *geroaldia*.
 
 ## Podstawowe słownictwo
 
@@ -132,7 +132,7 @@ W kraju, w którym słońce może świecić, padać deszcz i znowu wychodzić s�
 
 Inne zwroty z własnymi czasownikami:
 
-> *Eguzkia **atera da** / **aterako da**.* — Wzeszło / wzejdzie słońce.
+> *Eguzkia **atera da** / **aterako da**.* — Wyszło / wyjdzie słońce.
 >
 > *Haizea **dabil**.* — Wieje wiatr (wiatr „chodzi”).
 >

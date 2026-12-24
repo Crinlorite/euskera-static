@@ -14,11 +14,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: garbitu
-    es: sprzątać
+    es: czyścić
   - eu: prestatu
     es: przygotowywać
   - eu: jaso
-    es: porządkować
+    es: zbierać / porządkować
   - eu: lisatu
     es: prasować
   - eu: erosketak egin
@@ -44,7 +44,7 @@ exercises:
   - kupować łóżko
   - prać pościel
   answer: 0
-  explanation: „Jantzi” znaczy ubierać/kłaść; „ohea jantzi” = ścielić łóżko.
+  explanation: „Jantzi” znaczy ubierać/zakładać; „ohea jantzi” = ścielić łóżko.
 - id: ex-09-03-fb1
   type: fill-in-blank
   prompt: Ja sprzątam łazienkę = Nik komuna ___.
@@ -67,23 +67,23 @@ exercises:
     - { eu: "zaborra atera", es: "wyrzucać śmieci" }
     - { eu: "erosketak egin", es: "robić zakupy" }
     - { eu: "xurgagailua pasatu", es: "odkurzać" }
-    - { eu: "bazkaria prestatu", es: "przygotowywać jedzenie" }
+    - { eu: "bazkaria prestatu", es: "przygotowywać obiad" }
     - { eu: "txakurra paseatu", es: "wyprowadzać psa" }
     - { eu: "Nork egiten du?", es: "Kto to robi?" }
     - { eu: "egunero", es: "codziennie" }
     - { eu: "astean behin", es: "raz w tygodniu" }
 ---
 
-W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lanak** (obowiązkach domowych). W języku baskijskim czasowniki zazwyczaj podaje się w formie **imiesłowu** (partizipioa) (imiesłowu) (`-tu`, `-i`, `-n`), która jest formą „słownikową”: *garbitu*, *prestatu*, *jaso*…
+W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lanak** (obowiązkach domowych). W języku baskijskim czasowniki zazwyczaj podaje się w formie **imiesłowu** (partizipioa) (`-tu`, `-i`, `-n`), która jest formą „słownikową”: *garbitu*, *prestatu*, *jaso*…
 
 ## Kluczowe czasowniki
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *garbitu* | sprzątać / czyścić |
 | *prestatu* | przygotowywać |
 | *jaso* | zbierać / sprzątać |
-| *jantzi* | ubierać / kłaść |
+| *jantzi* | ubierać / zakładać |
 | *atera* | wyjmować / wynosić |
 | *zabaldu* | wieszać / otwierać |
 | *lisatu* | prasować |
@@ -101,19 +101,19 @@ W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lan
 | Prasować ubrania | *arropa lisatu* |
 | Sprzątać łazienkę | *komuna garbitu* |
 | Wyrzucać śmieci | *zaborra atera* |
-| Przygotowywać jedzenie | *bazkaria prestatu* |
+| Przygotowywać obiad | *bazkaria prestatu* |
 | Robić zakupy | *erosketak egin* |
 | Wyprowadzać psa | *txakurra paseatu* |
 
 ## Od formy słownikowej do teraźniejszości
 
-Gdy czynność powtarza się regularnie (codziennie, co tydzień…), czasownik zmienia formę na `-tzen` lub `-ten` (tę z jednostki 7) + czasownik posiłkowy **dut/duzu/du…** (który już znasz z *ukan*):
+Gdy czynność powtarza się regularnie (codziennie, co tydzień…), czasownik zmienia formę na `-tzen` lub `-ten` (tę z rozdziału 7) + czasownik posiłkowy **dut/duzu/du…** (który już znasz z *ukan*):
 
 | Osoba | Przykład | Polski |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | Ja sprzątam dom. |
 | Zuk | *Zuk arropa **lisatzen duzu**.* | Ty prasujesz ubrania. |
-| Berak | *Aitak bazkaria **prestatzen du**.* | Mój tata przygotowuje jedzenie. |
+| Berak | *Aitak bazkaria **prestatzen du**.* | Mój tata przygotowuje obiad. |
 | Guk | *Guk erosketak **egiten ditugu**.* | My robimy zakupy. |
 
 > W tej lekcji nie musisz opanowywać całej koniugacji. Zapamiętaj schemat **`-t(z)en` + dut/du**, aby mówić o rutynowych czynnościach.
@@ -136,4 +136,4 @@ Aby powiedzieć, jak często wykonujesz daną czynność:
 - **Nor arduratzen da arropaz?** — Kto zajmuje się ubraniami?
 - **Zuri gustatzen zaizu sukaldatzea?** — Lubisz gotować?
 
-> **Ciekawostka kulturowa:** ankiety na temat podziału obowiązków domowych to klasyk w podręcznikach do nauki baskijskiego — i nie bez powodu. To bardzo przydatne słownictwo w prawdziwych rozmowach z przyjaciółmi i rodziną.
+> **Wskazówka kulturowa:** ankiety na temat podziału obowiązków domowych to klasyk w podręcznikach do nauki baskijskiego — i nie bez powodu. To bardzo przydatne słownictwo w prawdziwych rozmowach z przyjaciółmi i rodziną.

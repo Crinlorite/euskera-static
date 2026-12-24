@@ -171,4 +171,4 @@ Będziesz ich używać każdego dnia:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Dziś o dziesiątej w nocy zjem kolację.
 
-> **Ciekawostka kulturowa:** Kraj Basków słynie ze swojego *iluntze* — pory o zmierzchu, kiedy *cuadrillas* (grupy przyjaciół) wychodzą na *poteo* (rundkę po barach na małe piwa lub wina). To nie jest ani popołudnie, ani noc: to pora dnia z własną tożsamością.
+> **Wskazówka kulturowa:** Kraj Basków słynie ze swojego *iluntze* — pory o zmierzchu, kiedy *cuadrillas* (grupy przyjaciół) wychodzą na *poteo* (rundkę po barach na małe piwa lub wina). To nie jest ani popołudnie, ani noc: to pora dnia z własną tożsamością.

@@ -28,7 +28,7 @@ exercises:
   - eu: jaitsi aldapa
     es: zejdź ze wzniesienia
   - eu: egin atzera
-    es: wróć się
+    es: cofnij się
 - id: ex-no-mc1
   type: multiple-choice
   prompt: Jak powiesz "skręć w lewo na światłach"?
@@ -95,15 +95,15 @@ exercises:
 
 Gdy ktoś pyta cię, jak gdzieś dotrzeć — lub gdy sam się zgubisz i pytasz o drogę — potrzebujesz garści czasowników w trybie rozkazującym i przysłówków kierunku. W tej lekcji zebraliśmy to, co najważniejsze.
 
-## Podstawowe tryby rozkazujące
+## Podstawowe formy trybu rozkazującego
 
-W języku baskijskim, twierdzący tryb rozkazujący czasowników ruchu jest bardzo prosty:
+W języku baskijskim twierdzący tryb rozkazujący czasowników ruchu jest bardzo prosty:
 
 | Forma | Czasownik podstawowy | Znaczenie |
 |---|---|---|
 | **Jo** | jo | uderz / skieruj się (jo ezkerrera = skręć w lewo) |
 | **Segi** / **Jarraitu** | segitu / jarraitu | idź dalej, kontynuuj |
-| **Hartu** | hartu | weź (hartu kale hau = weź tę ulicę) |
+| **Hartu** | hartu | weź (hartu kale hau = skręć w tę ulicę) |
 | **Igo** | igo | idź w górę |
 | **Jaitsi** | jaitsi | idź w dół |
 | **Sartu** | sartu | wejdź |
@@ -115,7 +115,7 @@ W języku baskijskim, twierdzący tryb rozkazujący czasowników ruchu jest bard
 
 ## Przysłówki i określenia kierunku
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *ezkerra* | lewo |
 | *eskuina* | prawo |
@@ -129,7 +129,7 @@ W języku baskijskim, twierdzący tryb rozkazujący czasowników ruchu jest bard
 
 ## Typowe punkty orientacyjne
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *semaforoa* | sygnalizacja świetlna |
 | *bidegurutzea* | skrzyżowanie |
@@ -148,7 +148,7 @@ W języku baskijskim, twierdzący tryb rozkazujący czasowników ruchu jest bard
 - **Zeharkatu zebra-bidea.** — Przejdź przez przejście dla pieszych.
 - **Igo eskailerak eta sartu eraikinean.** — Wejdź po schodach i wejdź do budynku.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Zejdź ze wzniesienia, a potem skręć w prawo.
-- **Egin atzera; gehiegi joan zara.** — Wróć się; poszedłeś/poszłaś za daleko.
+- **Egin atzera; gehiegi joan zara.** — Cofnij się; poszedłeś/poszłaś za daleko.
 
 ## Pytanie o drogę i wskazywanie jej
 

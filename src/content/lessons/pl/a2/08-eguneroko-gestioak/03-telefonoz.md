@@ -114,7 +114,7 @@ Rozmowa przez telefon w innym języku onieśmiela — nie widzisz twarzy, nie ma
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Zwróć uwagę: *esan behar diot* (muszę mu/jej powiedzieć), *esango diot* (powiem mu/jej), *deitzeko* (żeby do mnie zadzwonił/a: prośby idą z *-t(z)eko*; informacje z *-la*, jak *bilera bihar dela*) — przypadek NOR-NORI-NORK z lekcji 03 rządzi przy telefonie. Dzwonić to *deitu* + NORI: *deitu diot* (zadzwoniłem/am do niego/niej), *deituko dizut* (zadzwonię do ciebie).
+Zwróć uwagę: *esan behar diot* (muszę mu/jej powiedzieć), *esango diot* (powiem mu/jej), *deitzeko* (żeby do mnie zadzwonił/a: prośby idą z *-t(z)eko*; informacje z *-la*, jak *bilera bihar dela*) — koniugacja NOR-NORI-NORK z rozdziału 03 rządzi przy telefonie. Dzwonić to *deitu* + NORI: *deitu diot* (zadzwoniłem/am do niego/niej), *deituko dizut* (zadzwonię do ciebie).
 
 ## Problemy techniczne (klasyka)
 

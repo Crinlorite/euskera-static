@@ -151,4 +151,4 @@ Pytania:
 - ***Etorriko al zara**?* — Przyjdziesz?
 - ***Joango al gara** mendira?* — Pójdziemy w góry?
 
-> **Notatka kulturowa:** w języku baskijskim czasu przyszłego z *-ko/-go* używa się również w wielu sytuacjach, w których po polsku użylibyśmy czasu teraźniejszego: *Zer hartuko duzu?* — "Co bierzesz / co weźmiesz?". To jedna z najbardziej charakterystycznych cech tego języka; im szybciej się z nią osłuchasz, tym lepiej.
+> **Wskazówka kulturowa:** w języku baskijskim czasu przyszłego z *-ko/-go* używa się również w wielu sytuacjach, w których po polsku użylibyśmy czasu teraźniejszego: *Zer hartuko duzu?* — "Co bierzesz / co weźmiesz?". To jedna z najbardziej charakterystycznych cech tego języka; im szybciej się z nią osłuchasz, tym lepiej.

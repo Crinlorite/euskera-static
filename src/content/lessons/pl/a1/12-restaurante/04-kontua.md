@@ -76,7 +76,7 @@ Zakończenie posiłku ma swój mały scenariusz: prośba o rachunek, płacenie i
 
 Trzy sposoby, wszystkie poprawne:
 
-| Język baskijski | Polski | Ton |
+| Baskijski | Polski | Ton |
 |---|---|---|
 | **Kontua, mesedez.** | Rachunek, proszę. | neutralny, jasny |
 | **Atera kontua, mesedez.** | Poproszę rachunek. | neutralny |
@@ -91,7 +91,7 @@ Trzy sposoby, wszystkie poprawne:
 
 ## Płacenie
 
-| Język baskijski | Polski |
+| Baskijski | Polski |
 |---|---|
 | *Txartelaz ordain dezaket?* | Czy mogę zapłacić kartą? |
 | *Eskudirutan ordainduko dut.* | Zapłacę gotówką. |
@@ -112,7 +112,7 @@ W Kraju Basków **napiwek nie jest obowiązkowy**. Zazwyczaj:
 ## Pożegnanie
 
 - **Eskerrik asko, oso ondo zegoen!** — Dziękuję bardzo, było bardzo dobre!
-- **Zuri! Agur!** — Tobie! Do widzenia!
+- **Zuri! Agur!** — Proszę! Do widzenia! (dosł. „Tobie!”)
 - **Hurrengora arte!** — Do następnego razu!
 
 ## Kompletna mini-scenka
@@ -129,4 +129,4 @@ W Kraju Basków **napiwek nie jest obowiązkowy**. Zazwyczaj:
 >
 > — *Zuri! Agur!*
 
-> **Nota kulturowa:** zostawienie monety o wartości kawy jako małego napiwku dla kelnera jest dość rozpowszechnionym gestem w baskijskich barach, zwłaszcza jeśli zostajesz na dłuższą pogawędkę. Nie jest to oczekiwane, ale mile widziane.
+> **Wskazówka kulturowa:** zostawienie drobnych z reszty za kawę jako małego napiwku dla kelnera jest dość rozpowszechnionym gestem w baskijskich barach, zwłaszcza jeśli zostajesz na dłuższą pogawędkę. Nie jest to oczekiwane, ale mile widziane.

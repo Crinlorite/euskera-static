@@ -138,7 +138,7 @@ Dwie uwagi:
 |---|---|---|
 | Chodzę / jeżdżę (nawyk) | *joaten naiz* / *joan ohi naiz* | teraźniejszy habitualny |
 | Idę / jadę (teraz) | *joaten ari naiz* | teraźniejszy ciągły |
-| Poszedłem / pojechałem (dzisiaj) | *joan naiz* | przeszły bliski |
+| Poszedłem / pojechałem (dzisiaj) | *joan naiz* | przeszły niedawny |
 | Poszedłem / pojechałem (pewnego dnia) | *joan nintzen* | przeszły dokonany (punktowy) |
 | Chodziłem / jeździłem / miałem w zwyczaju chodzić/jeździć | *joaten nintzen* / *joan ohi nintzen* | przeszły habitualny |
 | Pójdę / pojadę | ***joango naiz*** | **przyszły** |

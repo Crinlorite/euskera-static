@@ -31,7 +31,7 @@ exercises:
   - Deser
   - Danie główne
   answer: 2
-  explanation: '*Postrea* — deser. Tłumaczenie jest dosłowne.'
+  explanation: '*Postrea* — deser (zapożyczenie z hiszpańskiego *postre*).'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: '"Menu dnia" = Eguneko ___'
@@ -104,7 +104,7 @@ Umiejętność czytania menu otwiera drzwi. W większości *jatetxeak* zobaczysz
 
 ## Dwie opcje na posiłek
 
-| Euskera | Polski | Kiedy |
+| Baskijski | Polski | Kiedy |
 |---|---|---|
 | *eguneko menua* | menu dnia | stała cena, ograniczone opcje |
 | *karta* | karta | z karty, wybierasz dowolnie |
@@ -115,7 +115,7 @@ Kelner zazwyczaj pyta:
 
 ## Części menu
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *hasierakoak* | przystawki |
 | *lehen platera* | pierwsze danie |
@@ -123,7 +123,7 @@ Kelner zazwyczaj pyta:
 | *postrea* | deser |
 | *edaria* | napój |
 
-> *Lehen* = pierwszy. *Bigarren* = drugi. *Postrea* to oczywiste zapożyczenie i używa się go tak samo.
+> *Lehen* = pierwszy. *Bigarren* = drugi. *Postrea* to zapożyczenie z hiszpańskiego (*postre*).
 
 ## Lehen platera (typowe)
 

@@ -90,7 +90,7 @@ Zaczynamy od najbardziej podstawowej części każdego mieszkania: **pomieszcze�
 
 ## Podstawowe słownictwo
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *etxea* | dom |
 | *pisua* | mieszkanie (w bloku) |
@@ -116,7 +116,7 @@ Język baskijski jest bardzo przejrzysty w przypadku tych słów. Jeśli przyjrz
 
 ## Budynek: piętro i winda
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *solairua* | piętro (1., 2.…) |
 | *igogailua* | winda |
@@ -135,4 +135,4 @@ Aby powiedzieć, na którym piętrze mieszkasz:
 - **Non dago sukaldea?** — Gdzie jest kuchnia?
 - **Etxeak badu balkoirik?** — Czy dom ma balkon?
 
-> **Ciekawostka kulturowa:** w Nawarze i w części Kraju Basków należącej do Hiszpanii często mówi się *pisua* na mieszkanie w mieście, a *etxea* na dom rodzinny/na wsi. W życiu codziennym używa się ich zamiennie bez problemu.
+> **Wskazówka kulturowa:** w Nawarze i w części Kraju Basków należącej do Hiszpanii często mówi się *pisua* na mieszkanie w mieście, a *etxea* na dom rodzinny/na wsi. W życiu codziennym używa się ich zamiennie bez problemu.

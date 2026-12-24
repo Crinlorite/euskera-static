@@ -110,7 +110,7 @@ Po opisaniu czyjegoś wyglądu fizycznego, naturalne jest opowiedzenie, **jaki j
 
 Przymiotniki prawie zawsze występują w parach przeciwieństw:
 
-| Euskera | Polski | Przeciwieństwo |
+| Baskijski | Polski | Przeciwieństwo |
 |---|---|---|
 | *alaia* | wesoły | *triste* (smutny — ale uwaga, to jest stan) |
 | *jatorra* | fajny, sympatyczny | — |

@@ -64,7 +64,7 @@ exercises:
   - eu: datorren urtean
     es: w przyszłym roku
   - eu: asteburuan
-    es: weekend
+    es: w weekend
   - eu: aste honetan
     es: w tym tygodniu
   - eu: orain
@@ -96,7 +96,7 @@ Aby rozmawiać o planach, trzeba opanować określenia czasu. Oto te dotyczące 
 
 ## Podstawowa oś czasu
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *atzo* | wczoraj |
 | *gaur* | dzisiaj |
@@ -110,7 +110,7 @@ Trzy krótkie słowa (*atzo, gaur, bihar*) i *etzi* — dzięki nim poradzisz so
 
 Aby powiedzieć "w przyszłym tygodniu", "w przyszłym miesiącu", używa się **datorren** + rzeczownik:
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *datorren astean* | w przyszłym tygodniu |
 | *datorren astelehenean* | w przyszły poniedziałek |
@@ -129,7 +129,7 @@ Dla "w tym tygodniu", "w ten weekend":
 
 ## Inne kluczowe określenia czasu
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *orain* | teraz |
 | *gero* | potem, później |

@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = dowód osobisty. Reszta jest do walizki z poprzedniej lekcji 😄.'
+  explanation: '*NANa* (Nortasun Agiri Nazionala) = dowód osobisty. Reszta jest do walizki z poprzedniego rozdziału 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Chcę umówić wizytę = ___ eskatu nahi dut.
@@ -104,7 +104,7 @@ Ostateczny boss dorosłego życia: **papierkowa robota**. Oddychaj: z dziesięci
 
 ## Słownictwo urzędowe
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Urząd miasta | *udaletxea* |
 | Meldunek / zameldować się | *errolda / erroldatu* |
@@ -114,7 +114,7 @@ Ostateczny boss dorosłego życia: **papierkowa robota**. Oddychaj: z dziesięci
 | Prawo jazdy | *gidabaimena* |
 | Wniosek | *eskabidea* |
 | Wypełnić | *bete* |
-| Wizyta / termin | *hitzordua / txanda* |
+| Wizyta / kolejka | *hitzordua / txanda* |
 | Termin (ostateczny) | *epea* |
 | Okienko | *leihatila* |
 

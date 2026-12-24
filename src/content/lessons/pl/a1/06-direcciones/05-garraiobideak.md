@@ -48,11 +48,11 @@ exercises:
   prompt: „Bilbora hegazkinez doaz” oznacza…
   options:
   - Przyjeżdżają z Bilbao samolotem
-  - Jadą do Bilbao samolotem
+  - Lecą do Bilbao samolotem
   - Jest w samolocie do Bilbao
   - Bilbao ma lotnisko
   answer: 1
-  explanation: Bilbo + ra = do Bilbao; hegazkin + ez = samolotem; doaz = jadą.
+  explanation: Bilbo + ra = do Bilbao; hegazkin + ez = samolotem; doaz = jadą (w tym kontekście lecą).
 - id: ex-ga-mc3
   type: multiple-choice
   prompt: Jak zapytasz „Jak jedziesz/chodzisz do szkoły?”
@@ -82,7 +82,7 @@ exercises:
     - { eu: "ibilbide", es: "trasa / szlak" }
 ---
 
-Na zakończenie tej jednostki brakuje nam jednego elementu: **jak się poruszasz**. W języku polskim używamy narzędnika („samochodem”, „autobusem”). W języku baskijskim używa się sufiksu **`-z`** (przypadek *narzędnikowy*), który dodaje się do środka transportu i, co zaskakujące, również do słowa oznaczającego „stopę”.
+Na zakończenie tego rozdziału brakuje nam jednego elementu: **jak się poruszasz**. W języku polskim używamy narzędnika („samochodem”, „autobusem”). W języku baskijskim używa się sufiksu **`-z`** (przypadek *narzędnik*), który dodaje się do środka transportu i, co zaskakujące, również do słowa oznaczającego „stopę”.
 
 ## Pytanie
 
@@ -117,7 +117,7 @@ Obie formy (*Nola* i *Zerez*) są poprawne i często używane. *Nola* jest bardz
 
 - **Oinez noa lanera.** — Idę pieszo do pracy.
 - **Iruñera trenez goaz.** — Jedziemy pociągiem do Pampeluny.
-- **Bilbora hegazkinez doaz.** — Jadą samolotem do Bilbao.
+- **Bilbora hegazkinez doaz.** — Lecą samolotem do Bilbao.
 - **Eskolara bizikletaz dator alaba.** — Córka przyjeżdża do szkoły na rowerze.
 - **Mendira oinez igotzen gara.** — Wchodzimy na górę pieszo.
 

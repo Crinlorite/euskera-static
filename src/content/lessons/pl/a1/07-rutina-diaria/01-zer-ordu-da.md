@@ -92,7 +92,7 @@ Aby zapytać o godzinę, używa się **Zer ordu da?** ("która jest godzina?").
 
 ## Pełne godziny
 
-| Godzina | Euskera |
+| Godzina | Baskijski |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |

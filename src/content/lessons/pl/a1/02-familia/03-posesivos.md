@@ -64,5 +64,5 @@ Połącz zdobytą wiedzę, aby opisać swoją rodzinę:
 
 - *Nire aita Mattin da.* — Mój ojciec to Mattin.
 - *Zure ama nongoa da?* — Skąd jest twoja matka?
-- *Bere arreba Donostiakoa da.* — Jego/Jej siostra jest z Donostii.
+- *Bere arreba Donostiakoa da.* — Jego siostra jest z Donostii.
 - *Gure aitona-amonak Bilbon bizi dira.* — Nasi dziadkowie mieszkają w Bilbao.

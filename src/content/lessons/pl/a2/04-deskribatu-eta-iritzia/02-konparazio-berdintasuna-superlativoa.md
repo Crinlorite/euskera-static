@@ -99,7 +99,7 @@ Dla "tak... jak" z przymiotnikiem lub przysłówkiem:
 | Tak wysoki jak ty | *Zu **bezain** altua* |
 | Tak piękna jak Donostia | *Donostia **bezain** polita* |
 | Tak dobry jak jego ojciec | *Aita **bezain** ona* |
-| Nie tak szybko, jak myślałem | *Uste nuen **bezain** azkarra ez da* |
+| Nie jest tak szybki, jak myślałem | *Uste nuen **bezain** azkarra ez da* |
 
 > Pełne zdanie: *Lander **zu bezain altua** da.* — Lander jest tak wysoki jak ty.
 
@@ -157,7 +157,7 @@ Dla "naj-..." dodajesz **-en** do przymiotnika lub przysłówka + rodzajnik **-a
 
 ## Stopień najwyższy + grupa: *-etan / -etako*
 
-Kiedy wskazujesz, **w jakiej grupie**, używasz przypadka miejscowego lub dopełniacza:
+Kiedy wskazujesz, **w jakiej grupie**, używasz miejscownika lub dopełniacza:
 
 | Polski | Baskijski |
 |---|---|
@@ -206,4 +206,4 @@ Typowe zwroty:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Notatka kulturowa:** w typowych debatach w *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* to klasyk przyjacielskiej dyskusji. W rzeczywistości: każdy region broni swoich, a wszystkie są przepyszne.
+> **Wskazówka kulturowa:** w typowych debatach w *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* to klasyk przyjacielskiej dyskusji. W rzeczywistości: każdy region broni swoich, a wszystkie są przepyszne.

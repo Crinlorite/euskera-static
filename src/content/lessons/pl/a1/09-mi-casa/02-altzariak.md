@@ -103,7 +103,7 @@ Każdy pokój ma swoje meble. Ogólne słowo na "mebel" to **altzaria** (w liczb
 
 ## Egongelan — W salonie
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *sofa* | sofa |
 | *besaulkia* | fotel |
@@ -116,7 +116,7 @@ Każdy pokój ma swoje meble. Ogólne słowo na "mebel" to **altzaria** (w liczb
 
 ## Logelan — W sypialni
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *ohea* | łóżko |
 | *gau-mahaia* | stolik nocny |
@@ -127,7 +127,7 @@ Każdy pokój ma swoje meble. Ogólne słowo na "mebel" to **altzaria** (w liczb
 
 ## Sukaldean — W kuchni
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *hozkailua* | lodówka |
 | *labea* | piekarnik |
@@ -140,7 +140,7 @@ Każdy pokój ma swoje meble. Ogólne słowo na "mebel" to **altzaria** (w liczb
 
 ## Komunean — W łazience
 
-| Euskera | Polski |
+| Baskijski | Polski |
 |---|---|
 | *dutxa* | prysznic |
 | *bainuontzia* | wanna |

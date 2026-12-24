@@ -49,7 +49,7 @@ exercises:
   - eu: alaia
     es: wesoły
   - eu: lasaia
-    es: cichy
+    es: spokojny
   - eu: berritsua
     es: gadatliwy/a
   - eu: zaratatsua

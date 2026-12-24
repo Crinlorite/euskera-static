@@ -41,7 +41,7 @@ exercises:
   - ez udan, ez neguan
   - ala udan, ala neguan
   answer: 0
-  explanation: '*Bai... bai...* = "zarówno... jak i..." w konstrukcjach rozłącznych. Z *edo/ala* byłoby "albo... albo...", a *ez... ez...* = "ani... ani...".'
+  explanation: '*Bai... bai...* = "zarówno... jak i..." w konstrukcjach łącznych (dystrybutywnych). Z *edo/ala* byłoby "albo... albo...", a *ez... ez...* = "ani... ani...".'
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
@@ -82,14 +82,14 @@ Ta lekcja da ci narzędzia do mówienia o **świętach i zwyczajach** oraz do **
 | 31 grudnia | *Urtezahar* | Sylwester |
 | 24 grudnia | *Olentzero* | Postać węglarza, który przynosi prezenty |
 | Luty / marzec | *Inauteriak / Aratusteak* | Karnawał |
-| 5 lutego | *Santa Agata* (popular: *Santa Ageda*) | Tradycyjne śpiewy po domach |
+| 5 lutego | *Santa Agata* (popularnie: *Santa Ageda*) | Tradycyjne śpiewy po domach |
 | Co dwa lata | *Korrika* | Bieg ludowy na rzecz języka baskijskiego |
 | Sierpień | *Aste Nagusia* | Wielki Tydzień w Bilbao |
 | Lokalne (każda miejscowość) | *Herriko jaiak* | Święta wiejskie / miejskie |
 
 ## Słownictwo związane ze świętami
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Święto | *jaia* |
 | Uroczystość / obchody | *ospakizuna* |
@@ -105,7 +105,7 @@ Ta lekcja da ci narzędzia do mówienia o **świętach i zwyczajach** oraz do **
 
 ## Postacie i elementy kultury baskijskiej
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Bertsolari (improwizator wierszy) | *bertsolaria* |
 | Trikitilari (akordeonista) | *trikitilaria* |
@@ -115,13 +115,13 @@ Ta lekcja da ci narzędzia do mówienia o **świętach i zwyczajach** oraz do **
 | Aizkolari (drwal sportowy) | *aizkolaria* |
 | Harri-jasotzaile (podnoszący kamienie) | *harri-jasotzailea* |
 
-> **Ciekawostka kulturowa:** *herri-kirolak* (sport wiejski) są typowe dla świąt: podnoszenie kamieni, rąbanie pni siekierą, wyścigi łodzi (traineras), sokatira (przeciąganie liny). Są znakiem tożsamości baskijskiej i pojawiają się w każdym programie świąt wiejskich/miejskich.
+> **Wskazówka kulturowa:** *herri-kirolak* (sport wiejski) są typowe dla świąt: podnoszenie kamieni, rąbanie pni siekierą, wyścigi łodzi (traineras), sokatira (przeciąganie liny). Są znakiem tożsamości baskijskiej i pojawiają się w każdym programie świąt wiejskich/miejskich.
 
 ## Porównywanie kiedyś i dziś: *lehen / orain*
 
 Porównanie kulturowe opiera się na tych dwóch słowach:
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Kiedyś / dawniej | *lehen* |
 | Teraz | *orain* |
@@ -136,7 +136,7 @@ Porównanie kulturowe opiera się na tych dwóch słowach:
 
 ## Porównywanie miejsc: *bai... bai...*, *baita... ere*
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Zarówno w X, jak i w Y | *Bai X-(e)an, bai Y-(e)an* |
 | Również w X | *X-(e)an ere bai* |
@@ -171,7 +171,7 @@ Przydatna struktura:
 
 ## Przydatne struktury do porównywania kultur
 
-| Polski | Euskera |
+| Polski | Baskijski |
 |---|---|
 | Natomiast tutaj... | *Hemen, aldiz, ...* |
 | Tak jak w X | *X-(e)n bezala* |
@@ -179,4 +179,4 @@ Przydatna struktura:
 | Jest podobne do | *Antzekoa da* |
 | Jest bardzo różne | *Oso ezberdina da* |
 
-> **Ciekawostka kulturowa:** baskijskie święta to jeden z najczęstszych tematów na poziomie A2 na oficjalnych egzaminach i w prawdziwych rozmowach. Stwórz **opis swojego ulubionego święta** w pięciu zdaniach: kiedy, gdzie, co się robi, co ci się podoba i porównaj je z innym. To doskonałe ćwiczenie integrujące.
+> **Wskazówka kulturowa:** baskijskie święta to jeden z najczęstszych tematów na poziomie A2 na oficjalnych egzaminach i w prawdziwych rozmowach. Stwórz **opis swojego ulubionego święta** w pięciu zdaniach: kiedy, gdzie, co się robi, co ci się podoba i porównaj je z innym. To doskonałe ćwiczenie integrujące.

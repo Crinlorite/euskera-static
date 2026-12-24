@@ -83,7 +83,7 @@ W języku baskijskim do określania minut służą trzy konstrukcje, które domi
 
 W odróżnieniu od reszty, przy "i pół" liczba mnoga nie stoi przy godzinie, tylko przy słowie "połowa": liczebnik zostaje bez *-ak*, a liczbę mnogą niesie *erdiak*. Czasownik pozostaje w liczbie mnogiej (*dira*), także o 1:30:
 
-| Godzina | Euskera |
+| Godzina | Baskijski |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -98,7 +98,7 @@ W odróżnieniu od reszty, przy "i pół" liczba mnoga nie stoi przy godzinie, t
 
 Gdy minęły minuty po pełnej godzinie, używasz wzoru **GODZINA-ak eta MINUTY**:
 
-| Godzina | Euskera |
+| Godzina | Baskijski |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ Gdy minęły minuty po pełnej godzinie, używasz wzoru **GODZINA-ak eta MINUTY*
 
 Od połowy godziny mówimy w odniesieniu do następnej godziny, używając słowa **gutxi** ("za"). Kolejność jest następująca: **GODZINA-ak + MINUTY + gutxi**.
 
-| Godzina | Euskera |
+| Godzina | Baskijski |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |
@@ -142,4 +142,4 @@ Od połowy godziny mówimy w odniesieniu do następnej godziny, używając słow
 >
 > *— **Zortziak laurden gutxi dira.*** (Jest za kwadrans ósma.)
 
-> **Ciekawostka kulturowa:** w wielu baskijskich wioskach dzwony kościelne wciąż wybijają godziny i kwadranse. Jeśli zatrzymasz się, by ich posłuchać, twoje ucho przyzwyczai się do tego wzorca, zanim usta zdążą go zautomatyzować.
+> **Wskazówka kulturowa:** w wielu baskijskich wioskach dzwony kościelne wciąż wybijają godziny i kwadranse. Jeśli zatrzymasz się, by ich posłuchać, twoje ucho przyzwyczai się do tego wzorca, zanim usta zdążą go zautomatyzować.

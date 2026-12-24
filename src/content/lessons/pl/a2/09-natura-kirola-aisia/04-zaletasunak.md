@@ -41,7 +41,7 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
-  explanation: '*Zaletasuna* = hobby. "Nire zaletasun gogokoena" lub "nire zaletasunik gogokoena" — obie formy są poprawne (stopień najwyższy z -ik, jednostka 04).'
+  explanation: '*Zaletasuna* = hobby. "Nire zaletasun gogokoena" lub "nire zaletasunik gogokoena" — obie formy są poprawne (stopień najwyższy z -ik, rozdział 04).'
 - id: ex-a2-na4-fc
   type: flashcards
   cards:

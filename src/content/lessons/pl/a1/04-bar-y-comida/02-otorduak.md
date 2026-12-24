@@ -55,7 +55,7 @@ exercises:
   - eu: afaria
     es: kolacja
   - eu: otordua
-    es: jedzenie (ogólnie)
+    es: posiłek (ogólnie)
   - eu: jan
     es: jeść
   - eu: edan
@@ -101,7 +101,7 @@ Każdy posiłek w ciągu dnia ma swoją nazwę w języku baskijskim, a ich znajo
 | *askaria* | podwieczorek | po południu |
 | *afaria* | kolacja | wieczorem |
 
-> **Hamaiketakoa** dosłownie oznacza „ten o jedenastej” (*hamaika* = jedenaście). To typowa baskijska przerwa w środku poranka: *pintxo*, kawa lub *zurito* z czymś do jedzenia. To nie jest ani obfite śniadanie, ani obiad; to coś pośredniego, co je się na mieście, w tawernie, z kolegami z pracy lub paczką znajomych.
+> **Hamaiketakoa** dosłownie oznacza „ten o jedenastej” (*hamaika* = jedenaście). To typowa baskijska przerwa w środku poranka: *pintxo*, kawa lub *zurito* z czymś do jedzenia. To nie jest ani obfite śniadanie, ani obiad; to coś pośredniego, co je się na mieście, w barze, z kolegami z pracy lub paczką znajomych.
 
 ## Czasowniki: jan, edan i te szczegółowe
 
@@ -119,8 +119,8 @@ Każdy posiłek w ciągu dnia ma swoją nazwę w języku baskijskim, a ich znajo
 
 Aby powiedzieć „jestem głodny/a” / „jestem spragniony/a” po baskijsku, **nie używa się czasownika „mieć”** (jak w hiszpańskim czy francuskim), lecz czasownika **izan** („być”):
 
-- **Gose naiz.** — Jestem głodny/a. (dosłownie: „jestem głodny/a”)
-- **Egarri naiz.** — Jestem spragniony/a. (dosłownie: „jestem spragniony/a”)
+- **Gose naiz.** — Jestem głodny/a.
+- **Egarri naiz.** — Jestem spragniony/a.
 - **Maialen gose da.** — Maialen jest głodna.
 - **Gu egarri gara.** — Jesteśmy spragnieni.
 

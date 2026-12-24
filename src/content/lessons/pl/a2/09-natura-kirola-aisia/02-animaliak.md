@@ -42,7 +42,7 @@ exercises:
   answers:
   - kantu
   - kanta
-  explanation: '*Kantu egin* (lub *kanta egin*) = śpiewać. *Txoriek… dute*: ergativus w liczbie mnogiej — ptaki „robią śpiew”.'
+  explanation: '*Kantu egin* (lub *kanta egin*) = śpiewać. *Txoriek… dute*: ergatyw w liczbie mnogiej — ptaki „robią śpiew”.'
 - id: ex-a2-na2-fc
   type: flashcards
   cards:
@@ -86,7 +86,7 @@ exercises:
   - eu: ardia
     es: daje wełnę i ser
   - eu: txoria
-    es: pieje o świcie
+    es: śpiewa o świcie
   - eu: basurdea
     es: niszczy pole kukurydzy
 ---
