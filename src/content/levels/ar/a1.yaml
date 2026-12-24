@@ -50,13 +50,13 @@ curriculum:
 - id: countries-nationalities
   title: البلدان الشائعة والجنسيات
 - id: companions-rekin
-  title: 'الحالة الاجتماعية (مع من): Norekin bizi zara? → X-(r)ekin'
+  title: 'حالة المصاحبة (مع من): Norekin bizi zara? → X-(r)ekin'
 - id: nor-case
   title: 'حالة NOR (الحالة المطلقة): -A للمفرد، -AK للجمع'
 - id: nork-case
   title: 'حالة NORK (الحالة الإرجاتيفية): -AK للمفرد، -EK للجمع'
 - id: nori-case
-  title: 'حالة NORI (حالة المفعول لأجله): -ARI للمفرد، -EI للجمع'
+  title: 'حالة NORI (حالة المفعول غير المباشر): -ARI للمفرد، -EI للجمع'
 - id: noren-case
   title: 'حالة الإضافة NOREN: الملكية -(r)en (Beñaten aita)'
 - id: locative-non
