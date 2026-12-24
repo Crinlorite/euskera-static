@@ -46,7 +46,7 @@ curriculum:
 - id: a2-ahalera
   title: 'Глагол «мочь» (ahalera): -t(z)en + dezaket/daiteke (etor daiteke, egin dezakezu)'
 - id: a2-ezin
-  title: 'Немодальность (ezin izan): ezin dut, ezin nintzen joan, ezin daiteke'
+  title: 'Невозможность (ezin izan): ezin dut, ezin nintzen joan, ezin daiteke'
 - id: a2-baldintza-intro
   title: 'Условное наклонение (baldintza), основы: если... то... (banaiz, banu, joango nintzateke) — введение'
 - id: a2-norentzat
@@ -74,7 +74,7 @@ curriculum:
 - id: a2-connectors
   title: 'Союзы и связки: zeren/ze (потому что), beraz (поэтому), hala ere (однако), gainera (кроме того)'
 - id: a2-distributive
-  title: 'Разделительные союзы: bai...bai, ez...ez, baita...ere, baizik'
+  title: 'Сочинительные союзы: bai...bai, ez...ez, baita...ere, baizik'
 - id: a2-relative-en
   title: 'Относительные придаточные с -(e)n: ezagutzen dudan gizona, joaten naizen tabernan'
 - id: a2-causal-clauses
