@@ -138,7 +138,7 @@ exercises:
 | *edalontzia* | コップ |
 | *koilara / sardexka / labana* | スプーン / フォーク / ナイフ |
 
-## Komunean — バスルーム
+## Komunean — トイレ・浴室
 
 | バスク語 | 日本語 |
 |---|---|

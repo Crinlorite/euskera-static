@@ -16,8 +16,8 @@ exercises:
   type: multiple-choice
   prompt: 「Ogitarteko」の意味は…
   options:
-  - pintxo
-  - バゲットサンド
+  - ピンチョ
+  - サンドイッチ
   - ワンプレート料理
   - デザート
   answer: 1
@@ -65,13 +65,13 @@ exercises:
   type: match-pairs
   pairs:
     - { eu: "pintxoa", es: "ピンチョス" }
-    - { eu: "ogitartekoa", es: "バゲットサンド" }
+    - { eu: "ogitartekoa", es: "サンドイッチ" }
     - { eu: "plater konbinatua", es: "ワンプレート料理" }
     - { eu: "errazioa", es: "ラシオン（大皿）" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "txorizoa", es: "チョリソ" }
+    - { eu: "txistorra", es: "チストラ" }
     - { eu: "gazta", es: "チーズ" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "トルティージャ" }
 ---
 
 バスクのバル文化は、主に3つの形式を中心に成り立っています。**pintxo**（ピンチョ：カウンターで食べる小さな一品）、**ogitarteko**（オギタルテコ：サンドイッチ）、そして**plater konbinatua**（プラテル・コンビナトゥア：盛り合わせプレート）です。これらのバリエーションの頼み方を知っておけば、どこでも食事を楽しめます。

@@ -36,7 +36,7 @@ exercises:
   explanation: バスク語では、他動詞の主語にはNORK格（-k）のマークが付きます。*Mikel**ek***（ミケルが）新聞を読んだ。
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "「トーストとコーヒーを朝食に食べた」= *Tostadak eta kafea* ___ ___ （空欄を埋めてください：分詞 + 「私」の助動詞）。"
+  prompt: "「トーストとコーヒーで朝食をとった」= *Tostadak eta kafea* ___ ___ （空欄を埋めてください：分詞 + 「私」の助動詞）。"
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "「複数のものを食べる/飲む」には、*ditut*（*ukan*の複数形助動詞）を使います：*hartu/jan ditut*。*gosaldu ditut* も使えます。"
 - id: ex-05-gze-fb2
@@ -74,7 +74,7 @@ exercises:
     es: たくさん学びました
 ---
 
-このレッスンでは、このユニットで学んだ内容（2つの助動詞を使った現在完了、時を表すマーカー、一日の各時間帯、日常的な動詞）をすべてまとめます。目標は、あなたの一日を丸ごと語れるようになることです。
+このレッスンでは、このユニットで学んだ内容（2つの助動詞を使った最近の過去、時を表すマーカー、一日の各時間帯、日常的な動詞）をすべてまとめます。目標は、あなたの一日を丸ごと語れるようになることです。
 
 ## 基本的な構成
 
@@ -120,9 +120,9 @@ exercises:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan*は自動詞なので、*izan* (naiz) と一緒に使います。 |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri*は他動詞です。主語に-kが付き、助動詞は*du*になります。 |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | 最近の過去を表したい場合は、*-tzen*を付けません。 |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen*（完了過去） | *atzo*など、すでに完了した期間については、Hegoalde では完全過去形を使います。最近の過去は今日のことについて使います。 |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen*（完了過去形） | *atzo*など、すでに完了した期間については、南バスク地方では完了過去形を使います。最近の過去は今日のことについて使います。 |
 
-> **注：**昨日の行動については、完全過去形（*joan nintzen*, *jan nuen*）を使いますが、これはA2レベルの内容です。A1レベルでは、最近の過去を使って**今日**のことを語ることに集中しましょう。もし*atzo joan naiz*と言っても理解はしてもらえます（Iparralde ではそう言います）が、Hegoalde で普通なのは*atzo joan nintzen*です。
+> **注：**昨日の行動については、完了過去形（*joan nintzen*, *jan nuen*）を使いますが、これはA2レベルの内容です。A1レベルでは、最近の過去を使って**今日**のことを語ることに集中しましょう。もし*atzo joan naiz*と言っても理解はしてもらえます（北バスク地方ではそう言います）が、南バスク地方で普通なのは*atzo joan nintzen*です。
 
 ## 習慣的な行動との組み合わせ
 

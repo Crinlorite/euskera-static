@@ -38,7 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
-  explanation: '*Datorren* — 「来る」（直訳：「来る」）。*Datorren astean* が標準的な言い方です。'
+  explanation: '*Datorren* — 「次の／今度の」（直訳：「来る」）。*Datorren astean* が標準的な言い方です。'
 - id: ex-noiz-fb2
   type: fill-in-blank
   prompt: 「いつ来ますか？」= ___ zatoz?
@@ -139,7 +139,7 @@ exercises:
 | *gaur gauean* | 今夜 |
 | *bihar goizean* | 明日の朝 |
 
-> *Goiza* = 朝（一日のうちの時間帯）。*Bihar* = 明日（次の日）。これらは2つの異なる単語です。混同しないようにしましょう！
+> *Goiza* = 朝（一日のうちの時間帯）。*Bihar* = 明日（次の日）。日本語と同じく、2つの異なる単語です。
 
 ## 時間について質問する
 
@@ -154,4 +154,4 @@ exercises:
 - *Datorren astean lan asko izango dut.* — 来週はたくさん仕事があります。
 - *Asteburu honetan ez dut planik.* — 今週末は予定がありません。
 
-> **文化メモ:** バスク語では、一日の時間帯としての「朝」は *goiza*、次の日としての「明日」は *bihar* です。*bihar goizean*（「明日の朝」）というフレーズは、この2つを組み合わせたものです。最初のうちはこのニュアンスを間違えやすいので、初めからしっかり覚えておくと良いでしょう。
+> **文化メモ:** バスク語では、一日の時間帯としての「朝」は *goiza*、次の日としての「明日」は *bihar* です。*bihar goizean*（「明日の朝」）というフレーズは、この2つを組み合わせたものです。日本語と同じく別の単語として区別されているので、そのまま覚えておくと良いでしょう。

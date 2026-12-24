@@ -203,7 +203,7 @@ exercises:
 | しかしながら | *hala ere* |
 | しかし | *baina* |
 | 一方で | *bestetik* |
-| その代わりに | *aldiz* / *berriz* |
+| 一方で / それに対して | *aldiz* / *berriz* |
 
 > *Berandu da; **hala ere**, etorriko naiz.* — 遅いですが、それでも来ます。
 

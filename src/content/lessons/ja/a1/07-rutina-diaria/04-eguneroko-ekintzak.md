@@ -65,7 +65,7 @@ exercises:
   - eu: lo egin
     es: 眠る
   - eu: oheratu
-    es: 寝る
+    es: ベッドに入る
 - id: ex-04-ee-fc
   type: flashcards
   cards:

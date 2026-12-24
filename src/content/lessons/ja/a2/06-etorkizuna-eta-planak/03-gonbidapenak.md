@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-et3-mc1
   type: multiple-choice
-  prompt: '"Nirekin afaldu nahi duzu?" は、～する方法です。'
+  prompt: '"Nirekin afaldu nahi duzu?" は、～する言い方です。'
   options:
   - 謝る
   - 予定を断る

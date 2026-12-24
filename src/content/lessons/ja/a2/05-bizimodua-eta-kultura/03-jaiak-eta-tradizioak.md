@@ -34,7 +34,7 @@ exercises:
   explanation: '*Lehen... orain...* は「以前は...今は...」という時間を比較する形式で、文化的な変化について話す際によく使われます。'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: «夏でも冬でも» はどのように言いますか？
+  prompt: 「夏でも冬でも」はどのように言いますか？
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan
@@ -82,7 +82,7 @@ exercises:
 | 12月31日 | *Urtezahar* | 大晦日 |
 | 12月24日 | *Olentzero* | プレゼントを運んでくる炭焼き職人のキャラクター |
 | 2月 / 3月 | *Inauteriak / Aratusteak* | カーニバル |
-| 2月5日 | *Santa Agata* (popular: *Santa Ageda*) | 家々を回って歌う伝統的な歌 |
+| 2月5日 | *Santa Agata* (通称: *Santa Ageda*) | 家々を回って歌う伝統的な歌 |
 | 2年ごと | *Korrika* | バスク語を支援するための市民マラソン |
 | 8月 | *Aste Nagusia* | ビルバオのセマナ・グランデ（大週間） |
 | 地域ごと（各村） | *Herriko jaiak* | 村祭り |
@@ -113,9 +113,9 @@ exercises:
 | Dantzari（ダンサー） | *dantzaria* |
 | Pelotari（ペロタ選手） | *pilotaria* |
 | Aizkolari（丸太切り職人） | *aizkolaria* |
-| Harri-jasotzaile（石持ち上げ力士） | *harri-jasotzailea* |
+| Harri-jasotzaile（石持ち上げ競技者） | *harri-jasotzailea* |
 
-> **文化メモ：** *herri-kirolak*（田舎のスポーツ）は祭りの典型的なものです。石持ち上げ、斧での丸太割り、トライネラ（ボートレース）、*sokatira*（綱引き）などがあります。これらはバスクのアイデンティティの象徴であり、どんな村の祭りのプログラムにも登場します。
+> **文化メモ：** *herri-kirolak*（伝統スポーツ）は祭りの典型的なものです。石持ち上げ、斧での丸太割り、トライネラ（ボートレース）、*sokatira*（綱引き）などがあります。これらはバスクのアイデンティティの象徴であり、どんな村の祭りのプログラムにも登場します。
 
 ## 昔と今を比較する：*lehen / orain*
 

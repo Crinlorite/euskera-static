@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-bd-mc1
   type: multiple-choice
-  prompt: 「近所にバルはありますか？」と尋ねるには？
+  prompt: 「地区にバルはありますか？」と尋ねるには？
   options:
   - Auzoan dago tabernarik?
   - Auzoan badago tabernarik?
   - Auzoan tabernan dago?
   - Auzoan tabernara dago?
   answer: 1
-  explanation: 「Bada(go)」は存在を表し、「tabernarik」は存在に関する疑問文や否定文で典型的に使われる分格の「-rik」です。
+  explanation: 「Bada(go)」は存在を表し、「tabernarik」は存在に関する疑問文や否定文で典型的に使われる部分格の「-rik」です。
 - id: ex-bd-mc2
   type: multiple-choice
   prompt: 「Ez dago supermerkaturik」の意味は…
@@ -32,7 +32,7 @@ exercises:
   - スーパーはありません
   - 私はスーパーに行きます
   answer: 2
-  explanation: 「Ez dago + X-rik」=「Xはありません」。分格の -rik は、否定文で不特定の名詞と共に使われます。
+  explanation: 「Ez dago + X-rik」=「Xはありません」。部分格の -rik は、否定文で不特定の名詞と共に使われます。
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "はい、あります = Bai, ___."
@@ -75,7 +75,7 @@ exercises:
   - eu: Ez dago dirurik
     es: お金がありません
   - eu: Auzoan ez dago supermerkaturik
-    es: 近所にスーパーはありません
+    es: 地区にスーパーはありません
 - id: ex-bd-mp
   type: match-pairs
   pairs:
@@ -86,18 +86,18 @@ exercises:
   - eu: Ez, ez dago
     es: いいえ、ありません
   - eu: tabernarik
-    es: バル（分格の形）
+    es: バル（部分格の形）
   - eu: Non dago taberna?
     es: そのバルはどこにありますか？
 ---
 
-**存在**（「近所に薬局はありますか？」）と**所在**（「薬局はマヨール通りにあります」）は、二つの異なる意味です。バスク語では両方に同じ動詞 *egon* を使いますが、文の形によってこの二つを明確に区別します。これは早めに定着させたいポイントです。
+**存在**（「地区に薬局はありますか？」）と**所在**（「薬局はマヨール通りにあります」）は、二つの異なる意味です。バスク語では両方に同じ動詞 *egon* を使いますが、文の形によってこの二つを明確に区別します。これは早めに定着させたいポイントです。
 
 ## 存在 vs 所在
 
 | 概念 | バスク語のパターン | 例 |
 |---|---|---|
-| **存在**（「ある」） | **bada(go)** + 名詞（質問では部分格、肯定では *bat* か数） | *Auzoan **badago** tabernarik?* — 近所にバルはありますか？ |
+| **存在**（「ある」） | **bada(go)** + 名詞（質問では部分格、肯定では *bat* か数） | *Auzoan **badago** tabernarik?* — 地区にバルはありますか？ |
 | **所在**（「〜にある」） | 具体的な名詞 + 場所 + **dago** | *Taberna kalean **dago***. — バルは通りにあります。 |
 
 何かが**存在するかどうか**（どこにあるかではなく、あるかどうか）を尋ねるときは、**bada(go)** を使ったパターンを使います。
@@ -106,13 +106,13 @@ exercises:
 
 どちらの形もよく使われます：
 
-- **Ba al dago + X-rik?** — 標準形（疑問詞 *al* を使用）。
+- **Ba al dago + X-rik?** — 標準形（疑問助詞 *al* を使用）。
 - **Bada(go) + X-rik?** — 日常的な形（*al* なし）。
 
 例：
 
 - ***Ba al dago* botikarik herrian?** — 村に薬局はありますか？
-- ***Badago* supermerkaturik auzoan?** — 近所にスーパーはありますか？
+- ***Badago* supermerkaturik auzoan?** — 地区にスーパーはありますか？
 - ***Ba al dago* komun publikorik?** — 公衆トイレはありますか？
 
 ## 肯定の返事
@@ -128,7 +128,7 @@ exercises:
 
 ## 否定の返事：-rik
 
-「**ありません**」と言うには、名詞に分格の **`-rik`** を使います：
+「**ありません**」と言うには、名詞に部分格の **`-rik`** を使います：
 
 | バスク語 | 日本語 |
 |---|---|
@@ -137,7 +137,7 @@ exercises:
 | *Ez dago **kafetegirik**.* | カフェはありません。 |
 | *Ez dago **komun publikorik**.* | 公衆トイレはありません。 |
 
-> 接尾辞 **`-rik`**（子音の後では `-ik`）は「分格」です。疑問文や否定文で不特定の名詞を示します。他の動詞でも使われます（例：*Ez dut anaiarik* — 「私には兄弟がいません」）。
+> 接尾辞 **`-rik`**（子音の後では `-ik`）は「部分格」です。疑問文や否定文で不特定の名詞を示します。他の動詞でも使われます（例：*Ez dut anaiarik* — 「私には兄弟がいません」）。
 
 ## 存在がわかったら — 場所を尋ねる
 

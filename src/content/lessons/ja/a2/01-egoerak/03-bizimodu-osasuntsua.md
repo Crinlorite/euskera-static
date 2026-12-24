@@ -76,7 +76,7 @@ exercises:
   - eu: energia berriztagarria
     es: 再生可能エネルギー
   - eu: auzoa
-    es: 地域、地区
+    es: 地区
   - eu: jaiak
     es: お祭り
   - eu: boluntariotza
@@ -173,7 +173,7 @@ exercises:
 
 | 日本語 | バスク語 |
 |---|---|
-| 地域、地区 | *auzoa* |
+| 地区 | *auzoa* |
 | 隣人、住民 | *bizilaguna* |
 | 協会、団体 | *elkartea* |
 | ボランティア活動 | *boluntariotza* |

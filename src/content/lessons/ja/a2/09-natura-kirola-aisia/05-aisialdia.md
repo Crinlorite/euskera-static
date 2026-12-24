@@ -35,7 +35,7 @@ exercises:
   prompt: 「コンサートのチケットを2枚買いました」= kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
-  explanation: '*Sarrera* = チケット（物理的な「入り口」の意味も）。Kontzertu**rako** = コンサートのために（目的格）。'
+  explanation: '*Sarrera* = チケット（物理的な「入り口」の意味も）。Kontzertu**rako** = コンサートのために（為格）。'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "「公演は何時に始まりますか？」= zer ordutan ___ da emanaldia?"

@@ -15,7 +15,7 @@ exercises:
   pairs:
     - { eu: "aita", es: "父" }
     - { eu: "ama", es: "母" }
-    - { eu: "anaia", es: "兄弟（話者が男性でも女性でも）" }
+    - { eu: "anaia", es: "兄弟（男性の、または女性の）" }
     - { eu: "arreba", es: "姉妹（男性の）" }
     - { eu: "ahizpa", es: "姉妹（女性の）" }
     - { eu: "seme", es: "息子" }
@@ -40,9 +40,9 @@ exercises:
   - eu: anaia
     es: 兄弟
   - eu: arreba
-    es: 姉妹（男性から見た）
+    es: 姉妹（男性の）
   - eu: ahizpa
-    es: 姉妹（女性から見た）
+    es: 姉妹（女性の）
   - eu: seme
     es: 息子
   - eu: alaba
@@ -57,7 +57,7 @@ exercises:
 
 ## 基本単語
 
-| Euskera | 日本語 |
+| バスク語 | 日本語 |
 |---|---|
 | *aita* | 父 |
 | *ama* | 母 |

@@ -43,7 +43,7 @@ exercises:
   - 学校から来ます
   - 学校のものです
   answer: 1
-  explanation: 「Eskola」+ ra (NORA格) = 「eskolara」（学校へ）; 「doa」= 「va」（行く）。
+  explanation: 「Eskola」+ ra (NORA格) = 「eskolara」（学校へ）; 「doa」= 「行く」（彼／彼女は）。
 - id: ex-nz-fb3
   type: fill-in-blank
   prompt: 公園へ行きます = Parke___ goaz.

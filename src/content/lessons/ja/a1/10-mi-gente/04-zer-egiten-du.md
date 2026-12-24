@@ -21,7 +21,7 @@ exercises:
     - "Ospitalea lan egiten du"
     - "Ospitalean lan egin du"
   answer: 0
-  explanation: "\"Ospitalean\" = 病院で（ospitale + 位格 -an）、\"lan egiten du\" = 働いています（三人称）。"
+  explanation: "\"Ospitalean\" = 病院で（ospitale + 場所格 -an）、\"lan egiten du\" = 働いています（三人称）。"
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: パンプローナに住んでいます = Iruñean ___ da.
@@ -104,9 +104,9 @@ exercises:
 | 職業 | *Bera **medikua da**.* — 医者です。 |
 | 仕事 | *Bera**k ospitalean lan egiten du**.* — 病院で働いています。 |
 
-## 仕事場を表す位格 `-(e)an`
+## 仕事場を表す場所格 `-(e)an`
 
-接尾辞 **`-(e)an`**（「〜で」）は、地区や住居についての課ですでに学んでいるはずです。ここでは誰かがどこで働いているかを言うために使います。
+接尾辞 **`-(e)an`**（「〜で」）は、地区や住居についてのユニットですでに学んでいるはずです。ここでは誰かがどこで働いているかを言うために使います。
 
 | 場所 | 例文 |
 |---|---|

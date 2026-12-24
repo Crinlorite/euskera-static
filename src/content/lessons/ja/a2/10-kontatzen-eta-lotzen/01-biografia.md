@@ -19,7 +19,7 @@ exercises:
     - "1990年にビトリアに引っ越しました"
     - "1990年までビトリアで働いていました"
   answer: 1
-  explanation: "*Jaio* = 生まれる：jaio nintzen = 私は生まれました。年は処格で：1990**ean**（1990年に。*hamar* は子音で終わります。1982**an** と比べてください）。"
+  explanation: "*Jaio* = 生まれる：jaio nintzen = 私は生まれました。年は場所格で：1990**ean**（1990年に。*hamar* は子音で終わります。1982**an** と比べてください）。"
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: 伝記の自然な順序はどれですか？
@@ -41,7 +41,7 @@ exercises:
   prompt: 彼はビルバオで医学を学びました = medikuntza-ikasketak Bilbon egin ___。
   answers:
   - zituen
-  explanation: Ikasketak（複数形）+ 過去形の彼/彼女 → NOR-NORK複数形：egin **zituen**。
+  explanation: Ikasketak（複数形）+ 彼/彼女（過去形） → NOR-NORK複数形：egin **zituen**。
 - id: ex-a2-ko1-fc
   type: flashcards
   cards:
@@ -60,7 +60,7 @@ exercises:
   - eu: bizi izan
     es: （ある時代を）生きる
   - eu: erretiroa hartu
-    es: 退職する
+    es: 定年退職する
   - eu: hil
     es: 亡くなる
   - eu: gaztaroa
@@ -85,12 +85,12 @@ exercises:
   - eu: 1984an ezkondu ziren
     es: 1984年に結婚した
   - eu: Hiru seme-alaba izan zituzten
-    es: 三人の子どもが生まれた
+    es: 三人の子どもをもうけた
   - eu: 2020an erretiroa hartu zuen
-    es: 2020年に退職した
+    es: 2020年に定年退職した
 ---
 
-このレベル最後のユニット、**まとめ**の課です。あなたの過去に関する最重要課題、**人生全体を語る**ことから始めましょう。自分のでも、他の誰かのでも構いません。これはA2試験の典型的な課題であり、誰かを知るための最良の方法でもあります。
+このレベル最後の、**まとめ**のユニットです。あなたの過去に関する最重要課題、**人生全体を語る**ことから始めましょう。自分のでも、他の誰かのでも構いません。これはA2試験の典型的な課題であり、誰かを知るための最良の方法でもあります。
 
 ## 人生の節目
 
@@ -104,7 +104,7 @@ exercises:
 | 結婚する | *ezkondu* |
 | 子供を持つ | *seme-alabak izan* |
 | 引っ越す | *bizitzera joan / etxez aldatu* |
-| 退職する | *erretiroa hartu* |
+| 定年退職する | *erretiroa hartu* |
 | 亡くなる | *hil* |
 
 ## 日付と時代

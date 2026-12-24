@@ -170,7 +170,7 @@ exercises:
 | いくらか、若干 | *zerbait / zertxobait* | *Zertxobait txikiagoa* (若干小さい) |
 | かなり、相当 | *dezente* | *Dezente hobea* (かなり良い) |
 | ずっと、はるかに | *askoz* | *Askoz hobea* (ずっと良い) |
-| はるかに、ずっと | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| はるかに、ずっと | *askoz ere* | *Askoz ere hobea* (はるかに良い) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — この家はあなたの家よりずっと大きいです。
 >

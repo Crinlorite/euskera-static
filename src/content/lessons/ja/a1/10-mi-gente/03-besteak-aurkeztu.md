@@ -128,7 +128,7 @@ exercises:
 
 ## すべてを組み合わせる
 
-授業や新しい隣人との最初の自己紹介でよく使われる、典型的な紹介の例を見てみましょう：
+授業や新しい隣人との初対面の場面でよく使われる、典型的な紹介の例を見てみましょう：
 
 > — *Kaixo, **hau Maite da**. **Bera** Bilbokoa da, baina orain hemen bizi da. **Bera** kazetaria da.*
 >

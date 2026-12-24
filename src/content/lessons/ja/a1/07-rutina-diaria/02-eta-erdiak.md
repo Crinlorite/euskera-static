@@ -20,7 +20,7 @@ exercises:
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: 「〜時半」には「eta erdiak」（文字どおりには「と半分」で、複数形はここに付きます）を使います。「eta erdiak」の前では数字は「-ak」をつけません：「bost eta erdiak」。
+  explanation: 「〜時半」には「eta erdiak」（文字どおりには「と半分」で、複数形はここに付きます）を使います。「eta erdiak」の前では数字には「-ak」をつけません：「bost eta erdiak」。
 - id: ex-02-ee-mc2
   type: multiple-choice
   prompt: 3時15分です。どう言いますか。

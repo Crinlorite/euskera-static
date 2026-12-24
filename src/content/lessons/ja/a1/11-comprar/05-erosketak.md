@@ -149,6 +149,6 @@ exercises:
 1. **数量 + 商品:** *kilo bat sagar*, *litro erdi esne*, *dozena bat arrautza*.
 2. **丁寧に頼む:** *Jarriko al didazu...?* / *Eman..., mesedez*.
 3. **買い物を終える:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
-4. **商品についての否定:** *Ez dago ...rik* (部分格を使って).
+4. **商品についての否定:** *Ez dago ...rik* (部分格を使って)。
 
 > **文化メモ:** 多くの家庭では、「その日の」買い物を近所のお店 (fruta-denda, harategia) で行い、パック詰めされた商品だけをスーパーマーケットで買います。このような買い物の仕方を組み合わせるのはごく一般的で、特に土曜の朝にはどの町でもその光景が見られます。

@@ -18,7 +18,7 @@ exercises:
   - eu: logela
     es: 寝室
   - eu: komuna
-    es: 浴室
+    es: トイレ・浴室
   - eu: egongela
     es: リビング・居間
   - eu: sarrera
@@ -121,7 +121,7 @@ exercises:
 | *solairua* | 階（1階、2階…） |
 | *igogailua* | エレベーター |
 | *eskailera* | 階段 |
-| *ataria* | （建物の）玄関ホール |
+| *ataria* | （建物の）エントランス |
 
 何階に住んでいるか言うには：
 
@@ -135,4 +135,4 @@ exercises:
 - **Non dago sukaldea?** — キッチンはどこですか？
 - **Etxeak badu balkoirik?** — その家にはバルコニーがありますか？
 
-> **文化メモ：** ナバラ州やスペインのバスク地方では、都市部の住居には *pisua*、実家や田舎の家には *etxea* を使うのが一般的です。日常会話では問題なく混同して使われます。
+> **文化メモ：** ナバラ州やバスク語・スペイン語圏では、都市部の住居には *pisua*、実家や田舎の家には *etxea* を使うのが一般的です。日常会話では問題なく区別なく使われます。

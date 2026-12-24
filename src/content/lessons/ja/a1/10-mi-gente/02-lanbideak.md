@@ -91,7 +91,7 @@ exercises:
   - eu: langilea
     es: 労働者・従業員
   - eu: jubilatua
-    es: 退職者・年金生活者
+    es: 定年退職者・年金生活者
   - eu: langabea
     es: 失業者
   - eu: Zer da zure lanbidea?
@@ -110,7 +110,7 @@ exercises:
 | *irakaslea* | 先生・教師 |
 | *medikua* | 医者 |
 | *langilea* | 労働者・従業員 |
-| *jubilatua* | 退職者・年金生活者 |
+| *jubilatua* | 定年退職者・年金生活者 |
 | *langabea* | 失業者 |
 
 ## 応用編
@@ -141,7 +141,7 @@ exercises:
 - **`-ari` / `-lari`** → 「～を専門とする人」：*kazetari*、*dantzari*、*mekanikari*、*sukaldari*。
 - **`-le`** → 「～する人」：*irakasle*、*idazle*、*ikasle*、*arrantzale*。
 - **`-zain`** → 「～の番人・世話人」：*erizain*（病人の世話人 = 看護師）、*atezaina*（ドアマン・門番）。
-- **`-tzaile`** → 「（新しい単語を）作る形」：*saltzailea*（販売員）、*suhiltzailea*（消防士）。
+- **`-tzaile`** → 新しい語を作りやすい接尾辞（〜する人）：*saltzailea*（販売員）、*suhiltzailea*（消防士）。
 
 これらの接尾辞を見分けられるようになると、辞書なしで新しい職業を**推測する**のに役立ちます。
 

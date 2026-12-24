@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "「1キロ5ユーロです」= Kiloa bost ___ dago."
   answers: ["eurotan"]
-  explanation: "「Xユーロで」という値段を表すには、前に数があるので冠詞なしの処格 *eurotan* （「ユーロで」）を使います。"
+  explanation: "「Xユーロで」という値段を表すには、前に数があるので冠詞なしの場所格 *eurotan* （「ユーロで」）を使います。"
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -79,7 +79,7 @@ exercises:
 
 ## 2つの重要な質問
 
-| Euskera | 日本語 | いつ |
+| バスク語 | 日本語 | いつ |
 |---|---|---|
 | *Zenbat balio du?* | いくらですか？ | 特定の商品を見ながら |
 | *Zenbat da?* | （合計は）いくらですか？ | 最後に、支払う時に |
@@ -96,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — 1キロXユーロです。
    - *Kiloa hamar eurotan dago.* → 1キロ10ユーロです。
 
-> *Eurotan* は「ユーロで」（前に数があるので、冠詞なしの処格）です。日常会話では、日本語の「10ユーロ」と同じように、動詞なしで単に「*Hamar euro*」と言うのも非常に一般的です。
+> *Eurotan* は「ユーロで」（前に数があるので、冠詞なしの場所格）です。日常会話では、日本語の「10ユーロ」と同じように、動詞なしで単に「*Hamar euro*」と言うのも非常に一般的です。
 
 ## 高いか安いか
 

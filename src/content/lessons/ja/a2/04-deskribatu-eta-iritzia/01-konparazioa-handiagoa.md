@@ -157,7 +157,7 @@ exercises:
 
 「〜より少なく」を表すには、**baino + gutxiago** という形が自然です。
 
-> *Landerrek nik baino **gutxiago** lan egiten du.* — Landerは私より働きません。
+> *Landerrek nik baino **gutxiago** lan egiten du.* — Landerは私ほど働きません。
 
 または、比較を逆にして表現することもできます。
 

@@ -124,7 +124,7 @@ exercises:
 
 ## 定番フレーズ
 
-- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — りんご1キロと卵1ダースをください、お願いします。
+- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — りんご1キロと卵1ダースをお願いします。
 - *Litro bat esne hartuko dut.* — 牛乳を1リットル買っていきます。
 - *Bi botila ur, mesedez.* — 水2本、お願いします。
 

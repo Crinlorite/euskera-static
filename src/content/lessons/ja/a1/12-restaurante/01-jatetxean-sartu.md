@@ -54,7 +54,7 @@ exercises:
   - eu: erretegia
     es: グリル料理店、ロースト専門店
   - eu: sagardotegia
-    es: シードル専門店
+    es: シードルハウス
   - eu: pizzeria
     es: ピザ屋
   - eu: hanburgeseria
@@ -87,7 +87,7 @@ exercises:
 |---|---|
 | *jatetxea* | レストラン |
 | *erretegia* | グリル料理店 / ロースト専門店 |
-| *sagardotegia* | シードル専門店 |
+| *sagardotegia* | シードルハウス |
 | *taberna* | バル |
 | *pizzeria* | ピザ屋 |
 | *hanburgeseria* | ハンバーガー店 |

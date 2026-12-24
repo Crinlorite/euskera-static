@@ -16,7 +16,7 @@ exercises:
   prompt: '"Liburua irakurri nuen" は…という意味です。'
   options:
   - 本を読んでいます
-  - 本を読み終えました
+  - さっき本を読み終えました
   - 本を読んだ
   - 本を読むつもりです
   answer: 2

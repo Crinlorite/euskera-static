@@ -75,7 +75,7 @@ exercises:
   - eu: Zatoz hona
     es: ここに来て
   - eu: Hartu hau
-    es: これを飲んでください
+    es: これを取って
   - eu: Eseri hemen
     es: ここに座って
   - eu: Esadazu egia
@@ -164,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **文化メモ:** バスク語では、命令形の**命令的な響き**は、イントネーションや文脈によって和らぎ、（「〜していただけますか？」のような）回りくどい言い方はあまり使いません。命令に *mesedez* を付け加えたり、笑顔を添えたりするだけで十分な場合が多いです。もっと丁寧に言いたい場合は、未来形で尋ねます：*emango didazu...?* / *emango al didazu...?*（くれますか？、くれる？）。
+> **文化メモ:** バスク語では、命令形の**命令的な響き**は、イントネーションや文脈によって和らぎ、（「〜していただけますか？」のような）回りくどい言い方はあまり使いません。命令に *mesedez* を付け加えたり、笑顔を添えたりするだけで十分な場合が多いです。もっと丁寧に言いたい場合は、未来形で尋ねます：*emango didazu...?* / *emango al didazu...?*（くれますか？、くれませんか？）。

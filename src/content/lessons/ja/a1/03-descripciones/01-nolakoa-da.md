@@ -103,11 +103,11 @@ exercises:
 
 | バスク語 | 日本語 |
 |---|---|
-| *Nolakoa zara?* | 君はどんな人？（「tú」に対して） |
-| *Nolakoa da?* | 彼/彼女はどんな人？（「él/ella」に対して） |
-| *Nolakoak dira?* | 彼らはどんな人？（「ellos」に対して） |
+| *Nolakoa zara?* | 君はどんな人？（単数の相手に対して） |
+| *Nolakoa da?* | 彼/彼女はどんな人？（三人称単数に対して） |
+| *Nolakoak dira?* | 彼らはどんな人？（三人称複数に対して） |
 
-> **Nolakoa** = どんな？（性質を尋ねる意味で）。状態を尋ねる**nola**（「どう？」：*nola dago?* = 元気ですか？）と混同しないでください。*egon*との違いはレッスン4で学びます。
+> **Nolakoa** = どんな？（性質を尋ねる意味で）。状態を尋ねる**nola**（「どう？」：*nola dago?* = 彼/彼女はどうしていますか？）と混同しないでください。*egon*との違いはレッスン4で学びます。
 
 ## 構造：主語 + 形容詞 + izan
 
@@ -136,7 +136,7 @@ exercises:
 ## 使用例
 
 - *Nire ama altua eta argala da.* — 私の母は背が高くて痩せています。
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — ミケルのお兄さんは若いですが、私は年上です。
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — ミケルの兄弟は若いですが、私は年上です。
 - *Etxe hau handia da; nire etxea txikia da.* — この家は大きいです。私の家は小さいです。
 
 ## 否定と強調
@@ -145,4 +145,4 @@ exercises:
 - **Hura oso polita da.** — 彼/彼女はとてもきれいです。（*oso* = とても）
 - **Ez naiz oso lodia.** — 私はあまり太っていません。
 
-> 表現を和らげるには、**oso**（とても）や**nahiko**（かなり）を使います：*nahiko altua naiz*（「私はかなり背が高いです」）。否定するには、*izan*で学んだように、動詞の前に**ez**を置きます。
+> 程度を調節するには、**oso**（とても）や**nahiko**（かなり）を使います：*nahiko altua naiz*（「私はかなり背が高いです」）。否定するには、*izan*で学んだように、動詞の前に**ez**を置きます。

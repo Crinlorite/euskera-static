@@ -59,11 +59,11 @@ exercises:
   - eu: ziren
     es: 彼ら／彼女らは〜だった／いた
   - eu: nengoen
-    es: 私は〜いた (*egon*の統合形)
+    es: 私はいた (*egon*の統合形)
   - eu: zegoen
-    es: 彼／彼女は〜いた (統合形)
+    es: 彼／彼女はいた (統合形)
   - eu: zeuden
-    es: 彼ら／彼女らは〜いた (統合形)
+    es: 彼ら／彼女らはいた (統合形)
   - eu: atzo
     es: 昨日
   - eu: bart
@@ -93,7 +93,7 @@ exercises:
 
 A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはすでに学びましたね。A2では、決定的な一歩として**完了過去**（*iragan burutua*）を学びます。これは、時間的に完結した、遠い、あるいはすでに隔たりのある出来事を語る際に使う「私は〜だった／いた／した／言った」に相当します。
 
-この最初のレッスンでは、NOR動詞である**izan**と**egon**の過去形に焦点を当てます。注意：*nintzen, zinen, zen…* は、NOR動詞の完全過去を作る助動詞でもあります。**分詞 + nintzen**（*joan nintzen* = 行った、*etorri zen* = 来た、*egon ginen* = いた）。
+この最初のレッスンでは、NOR動詞である**izan**と**egon**の過去形に焦点を当てます。注意：*nintzen, zinen, zen…* は、NOR動詞の完了過去を作る助動詞でもあります。**分詞 + nintzen**（*joan nintzen* = 行った、*etorri zen* = 来た、*egon ginen* = いた）。
 
 ## *izan* (〜である) の過去形
 
@@ -114,12 +114,12 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 
 | 人称代名詞 | 過去形 | 日本語 |
 |---|---|---|
-| ni | **nengoen** | 〜いた、あった |
-| zu | **zeunden** | 〜いた、あった |
-| hura | **zegoen** | 〜いた、あった |
-| gu | **geunden** | 〜いた、あった |
-| zuek | **zeundeten** | 〜いた、あった |
-| haiek | **zeuden** | 〜いた、あった |
+| ni | **nengoen** | いた |
+| zu | **zeunden** | いた |
+| hura | **zegoen** | いた、あった |
+| gu | **geunden** | いた |
+| zuek | **zeundeten** | いた |
+| haiek | **zeuden** | いた、あった |
 
 > 注意：*nengoen* は「いた」（そのときの様子や場所）です。「いた」（区切られた事実）には分詞 + 助動詞を使います：**egon nintzen / egon zen** など。比べてみましょう。*Atzo etxean **nengoen**, eta telefonoak jo zuen*（昨日家にいて、電話が鳴った）/ *Atzo egun osoan etxean **egon nintzen***（昨日は一日中家にいた）。
 
@@ -173,4 +173,4 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **注：**この一節には、*zen* (〜だった)、*zegoen* (〜いた) と、今後のレッスンで学ぶ他の形が混在しています。これがユニット2の核心です：物語を語るために過去形を紡ぎ合わせること。
+> **注：**この一節には、*zen* (〜だった)、*zegoen* (いた) と、今後のレッスンで学ぶ他の形が混在しています。これがユニット2の核心です：物語を語るために過去形を紡ぎ合わせること。

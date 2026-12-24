@@ -126,7 +126,7 @@ exercises:
 
 | 場所の語末 | パターン | 例 |
 |---|---|---|
-| -a（定冠詞、*eskola*） | + tik | eskola → **eskolatik** |
+| -a（語幹の-a、*eskola*） | + tik | eskola → **eskolatik** |
 | -a以外の母音（*Bilbo*, *etxe*） | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | 子音（*Madril*, *lan*） | + etik。地名では + tik も可（-n または -l の後は + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；lan → **lanetik** |
 

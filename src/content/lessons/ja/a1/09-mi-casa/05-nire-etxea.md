@@ -149,7 +149,7 @@ exercises:
 | *etxejabea* | 家主、オーナー |
 | *alokairua* | 賃貸 |
 | *errenta* | 家賃 / 月々の賃料 |
-| *auzoa* | 近所、地区 |
+| *auzoa* | 地区 |
 | *erdigunea* | （街の）中心部 |
 | *aldiriak* | 郊外 |
 

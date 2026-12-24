@@ -107,7 +107,7 @@ A2レベルでは、意見を述べることが**重要な能力**の一つで�
 
 | 接尾辞なし | -ela 付き | 日本語 |
 |---|---|---|
-| *da* | *dela* | 〜であるということ / 〜いるということ |
+| *da* | *dela* | 〜であるということ / 〜にいるということ |
 | *naiz* | *naizela* | （私が）〜であるということ |
 | *zara* | *zarela* | （君が）〜であるということ |
 | *du* | *duela* | それを持っているということ |
@@ -163,7 +163,7 @@ A2レベルでは、意見を述べることが**重要な能力**の一つで�
 | 日本語 | バスク語 |
 |---|---|
 | 来たので | *Etorri **delako*** |
-| お腹が空いているので | *Goseak nagoelako* (o *gose naizelako*) |
+| お腹が空いているので | *Goseak nagoelako* (または *gose naizelako*) |
 | 重要なので | *Garrantzitsua **delako*** |
 | 好きではないので | *Ez zaidalako gustatzen* |
 

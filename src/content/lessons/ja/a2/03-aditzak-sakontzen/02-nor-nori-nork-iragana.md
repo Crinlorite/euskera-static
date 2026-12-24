@@ -20,7 +20,7 @@ exercises:
   - 彼/彼女に本をあげた
   - 君に本をあげた
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK 過去形：「彼/彼女が、彼/彼女に、それを」。完全な過去形：「彼/彼女にあげた」。'
+  explanation: '*Zion* = NOR-NORI-NORK 過去形：「彼/彼女が、彼/彼女に、それを」。完了過去形：「彼/彼女にあげた」。'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
   prompt: 「君にそれを言った」はバスク語で何と言いますか？

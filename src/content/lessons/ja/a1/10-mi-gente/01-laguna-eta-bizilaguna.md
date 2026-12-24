@@ -28,7 +28,7 @@ exercises:
   - あなたの隣人
   - あなたの先生
   answer: 2
-  explanation: '"Bizi" (住む) + "laguna" (仲間) = 「住まいの仲間」 → 隣人（あなたの玄関や近所の）。'
+  explanation: '"Bizi" (住む) + "laguna" (仲間) = 「住まいの仲間」 → 隣人（同じ建物や近所の）。'
 - id: ex-10-01-mc2
   type: multiple-choice
   prompt: '"Lankidea" は...で構成されています。'
@@ -51,15 +51,15 @@ exercises:
     - { eu: "lagun mina", es: "親友" }
     - { eu: "bizilaguna", es: "隣人" }
     - { eu: "auzokidea", es: "隣人（近所の）" }
-    - { eu: "auzoa", es: "近所、地区" }
+    - { eu: "auzoa", es: "地区" }
     - { eu: "ikaskidea", es: "クラスメート" }
     - { eu: "lankidea", es: "同僚" }
     - { eu: "ezaguna", es: "知り合い" }
     - { eu: "ezezaguna", es: "知らない人" }
     - { eu: "kuadrilla", es: "クアドリリャ" }
     - { eu: "kuadrillakide", es: "クアドリリャのメンバー" }
-    - { eu: "bikotekidea", es: "パートナー、カップル" }
-    - { eu: "nire ondoko bizilaguna", es: "私の隣人" }
+    - { eu: "bikotekidea", es: "パートナー" }
+    - { eu: "nire ondoko bizilaguna", es: "私の隣の家の隣人" }
     - { eu: "gazteen kuadrilla", es: "若者たちのクアドリリャ" }
 ---
 
@@ -71,7 +71,7 @@ exercises:
 |---|---|---|
 | *laguna* | 友達 | 個人的な信頼関係 |
 | *lagun mina* | 親友 | 最大限の信頼関係 |
-| *bizilaguna* | 隣人 | 同じ建物／玄関を共有 |
+| *bizilaguna* | 隣人 | 同じ建物／エントランスを共有 |
 | *auzokidea* | 隣人 | 近所の人 |
 | *ikaskidea* | クラスメート | バスク語学校、高校、大学 |
 | *lankidea* | 同僚 | オフィスの |
@@ -94,16 +94,16 @@ exercises:
 
 どちらも「隣人」と訳されますが、ニュアンスの違いがあります：
 
-- **bizilaguna** → 同じ建物／玄関に住んでいる人。エレベーターや階段で会う人。
+- **bizilaguna** → 同じ建物（同じエントランス）に住んでいる人。エレベーターや階段で会う人。
 - **auzokidea** → より広い意味での近所の人。
 
-日常会話では混同されますが、フォーマルな文脈（住民集会、玄関の掲示など）では通常**bizilaguna**が使われます。
+日常会話では区別なく使われますが、フォーマルな文脈（住民集会、エントランスの掲示など）では通常**bizilaguna**が使われます。
 
 ## Kuadrilla — 単なる友達グループ以上のもの
 
 **kuadrilla**はバスク地方特有の社会的な慣習です。通常、思春期に形成され、何十年も続く親しい友人たちのグループです。
 
 - **Nire kuadrillarekin afaltzera noa.** — 私のクアドリリャと夕食に行きます。
-- **Bera nire kuadrillakidea da.** — 彼は私のクアドリリャのメンバーです。
+- **Bera nire kuadrillakidea da.** — 彼/彼女は私のクアドリリャのメンバーです。
 
-> **文化メモ：**「友達」と「kuadrilla」の違いは、クアドリリャは**定期的**に（毎週のように）集まり、独自のお決まりごと（日曜の食事、村の祭り、決まったバルをはしごするなど）があり、しばしば世襲される点です。つまり、子供たちが知り合い、親のクアドリリャに倣って自分たちのクアドリリャを形成するのです。
+> **文化メモ：**「友達」と「kuadrilla」の違いは、クアドリリャは**定期的**に（毎週のように）集まり、独自のお決まりごと（日曜の食事、村の祭り、決まったバルをはしごするなど）があり、しばしば受け継がれる点です。つまり、子供たちが知り合い、親のクアドリリャに倣って自分たちのクアドリリャを形成するのです。

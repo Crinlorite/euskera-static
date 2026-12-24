@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "2泊分の予約をしました = bi gautarako ___ egin dut."
   answers: ["erreserba"]
-  explanation: "*Erreserba egin* = 予約をする。*Bi gautarako* = 2泊のために（目的格：*bi* があると *gau* は不定形、*gau-tarako*）。"
+  explanation: "*Erreserba egin* = 予約をする。*Bi gautarako* = 2泊のために（為格：*bi* があると *gau* は不定形、*gau-tarako*）。"
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: 部屋は何時にチェックアウトしなければなりませんか？ = zer ordutan utzi behar da ___?
@@ -111,7 +111,7 @@ exercises:
 >
 > ***Zenbat da gaua**?* — 一泊いくらですか？
 
-このレッスンの文法ポイントは**目的格の-rako / -etarako**（〜のために）です。*gau baterako*（一泊のために）、*astebururako*（週末のために）。A1で習った*norentzat*（誰のために）と似ていますが、こちらは時間や物に対して使います。
+このレッスンの文法ポイントは**為格の-rako / -etarako**（〜のために）です。*gau baterako*（一泊のために）、*astebururako*（週末のために）。A1で習った*norentzat*（誰のために）と似ていますが、こちらは時間や物に対して使います。
 
 ## 受付にて
 

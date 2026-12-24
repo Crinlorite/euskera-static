@@ -105,7 +105,7 @@ A1では基本的な職業（*medikua, ikaslea, irakaslea, sukaldaria*）を学�
 | 配管工 | *iturgina* |
 | 電気技師 | *elektrikaria* |
 
-> **ヒント：**多くの職業は **-le**, **-tzaile** o **-ari** で終わります：*saltzaile, irakasle, gidari, sukaldari, kazetari*。これらは生産的な接尾辞です。
+> **ヒント：**多くの職業は **-le**, **-tzaile** または **-ari** で終わります：*saltzaile, irakasle, gidari, sukaldari, kazetari*。これらは生産的な接尾辞です。
 
 ## 接尾辞 -**dun** （「〜を持つ／身につけている」）
 

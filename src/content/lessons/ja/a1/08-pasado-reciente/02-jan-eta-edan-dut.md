@@ -5,7 +5,7 @@ code: 02-jan-eta-edan-dut
 unit: 08-pasado-reciente
 level: a1
 order: 2
-title: 近過去の他動詞 (jan dut, ikusi dut)
+title: 最近の過去の他動詞 (jan dut, ikusi dut)
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -21,7 +21,7 @@ exercises:
   - 新聞を読むつもりです
   - 新聞が読んでいます
   answer: 1
-  explanation: '"Irakurri" (読む) + "dut" (私 + 目的語) = "読みました"。-tzen が付かない形は近過去を表します。'
+  explanation: '"Irakurri" (読む) + "dut" (私 + 目的語) = "読みました"。-tzen が付かない形は最近の過去を表します。'
 - id: ex-02-jed-mc2
   type: multiple-choice
   prompt: "「ミケルは家で朝食を食べました」はバスク語で何と言いますか？"
@@ -31,7 +31,7 @@ exercises:
     - "Mikelek etxean gosaltzen du"
     - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: "Hegoalde では *Gosaldu* は他動詞です（暗示的な目的語：朝食、をとります）。主語には NORK 格 (-k) が付き *Mikelek* となり、助動詞は *du* です。Iparralde では *da* を使い、-k は付きません：*Mikel gosaldu da*。"
+  explanation: "南バスク地方では *Gosaldu* は他動詞です（暗黙の目的語：朝食、をとります）。主語には NORK 格 (-k) が付き *Mikelek* となり、助動詞は *du* です。北バスク地方では *da* を使い、-k は付きません：*Mikel gosaldu da*。"
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: 私たちはパンを買いました = Ogia erosi ___.
@@ -54,7 +54,7 @@ exercises:
   - eu: ikusi dut
     es: 見た
   - eu: irakurri dut
-    es: 読みました
+    es: 読んだ
   - eu: erosi dut
     es: 買った
   - eu: egin dut
@@ -100,7 +100,7 @@ exercises:
     es: 寝ました
 ---
 
-**他動詞**とは目的語をとる動詞のことです。誰かが*何かを*食べる、*何かを*見る、*何かを*読む、など。バスク語では、これらの動詞は助動詞 **ukan** (dut, duzu, du…) を使います。近過去では、次の形になります：
+**他動詞**とは目的語をとる動詞のことです。誰かが*何かを*食べる、*何かを*見る、*何かを*読む、など。バスク語では、これらの動詞は助動詞 **ukan** (dut, duzu, du…) を使います。最近の過去では、次の形になります：
 
 > **partizipioa + dut/duzu/du/dugu/duzue/dute**
 
@@ -115,7 +115,7 @@ exercises:
 | *entzun* | **entzun dut** | 聞きました |
 | *erosi* | **erosi dut** | 買いました |
 | *egin* | **egin dut** | しました |
-| *hartu* | **hartu dut** | 取りました / 持ちました |
+| *hartu* | **hartu dut** | 取りました / 飲みました |
 | *ekarri* | **ekarri dut** | 持ってきました |
 | *eraman* | **eraman dut** | 持って行きました |
 | *ikasi* | **ikasi dut** | 学びました / 勉強しました |
@@ -171,4 +171,4 @@ exercises:
 >
 > *— Nik tortilla egin dut, baina ez dut postrerik jan.*
 
-> **視覚的なまとめ：** 行為に明示的または暗示的な目的語がある場合（何かを食べる、何かを見る、何かをする）、助動詞は **dut**（およびその派生形）になります。これらの動詞と助動詞のペアを覚えれば、あとは自然にできるようになります。
+> **視覚的なまとめ：** 行為に明示的または暗黙の目的語がある場合（何かを食べる、何かを見る、何かをする）、助動詞は **dut**（およびその派生形）になります。これらの動詞と助動詞のペアを覚えれば、あとは自然にできるようになります。

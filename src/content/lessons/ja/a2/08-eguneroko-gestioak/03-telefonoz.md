@@ -139,6 +139,6 @@ exercises:
 
 ## 留守番電話 / アナウンス
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — もしもし！ただ今電話に出ることができません。発信音の後にメッセージを残してください。折り返し、できるだけ早くお電話します。ありがとうございます！
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — こんにちは！ただ今電話に出ることができません。発信音の後にメッセージを残してください。折り返し、できるだけ早くお電話します。ありがとうございます！
 
 *Lehenbailehen* = できるだけ早く。あなたのバスク語レベルが2ポイントアップする、エレガントな単語です。😄

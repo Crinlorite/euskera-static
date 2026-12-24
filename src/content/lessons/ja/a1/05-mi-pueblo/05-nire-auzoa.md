@@ -5,7 +5,7 @@ code: 05-nire-auzoa
 unit: 05-mi-pueblo
 level: a1
 order: 5
-title: 私の近所（まとめのレッスン）
+title: 私の地区（まとめのレッスン）
 estimatedMinutes: 12
 covers:
 - places-town
@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-na-mc1
   type: multiple-choice
-  prompt: 「私の近所は小さくてきれいです」と言いたいとき、どう言いますか？
+  prompt: 「私の地区は小さくてきれいです」と言いたいとき、どう言いますか？
   options:
   - Nire auzoa txikia eta polita da
   - Nire auzoa txikiak eta politak dira
@@ -26,7 +26,7 @@ exercises:
   explanation: 単数主語に形容詞が2つ付く場合、動詞は "da" になり、形容詞の語尾には -a が付きます。
 - id: ex-na-mc2
   type: multiple-choice
-  prompt: 「私の近所には大きな公園があります」は、次のように言います：
+  prompt: 「私の地区には大きな公園があります」は、次のように言います：
   options:
   - Nire auzoa parke handi bat dago
   - Nire auzoan parke handi bat dago
@@ -59,7 +59,7 @@ exercises:
   type: flashcards
   cards:
   - eu: nire auzoa
-    es: 私の近所
+    es: 私の地区
   - eu: nire herria
     es: 私の町
   - eu: hiri
@@ -83,9 +83,9 @@ exercises:
   - eu: lasai
     es: 静かな
   - eu: Nolakoa da zure auzoa?
-    es: あなたの近所はどんなところですか？
+    es: あなたの地区はどんなところですか？
   - eu: Zer dago zure auzoan?
-    es: あなたの近所には何がありますか？
+    es: あなたの地区には何がありますか？
   - eu: Non bizi zara?
     es: どこに住んでいますか？
 - id: ex-na-mp
@@ -105,11 +105,11 @@ exercises:
     es: 大きな都市
 ---
 
-このレッスンでは、このユニットで学んだすべてをまとめます：場所に関する語彙、場所格 `-(e)an`、空間的な位置（*aurrean*、*ondoan*…）、そして**存在 / 所在**（*badago* / *dago*）の区別です。このレッスンを終えれば、自分の近所や町について、実践的な文章で説明できるようになります。
+このレッスンでは、このユニットで学んだすべてをまとめます：場所に関する語彙、場所格 `-(e)an`、空間的な位置（*aurrean*、*ondoan*…）、そして**存在 / 所在**（*badago* / *dago*）の区別です。このレッスンを終えれば、自分の地区や町について、実践的な文章で説明できるようになります。
 
 ## 説明の構成
 
-近所や町についての典型的な説明は、次のような順序で進みます：
+地区や町についての典型的な説明は、次のような順序で進みます：
 
 1. **どんな場所か**（大きさ、特徴）：*Nire auzoa txikia eta polita da.*
 2. **何があって**何がないか：*Auzoan badago liburutegia, baina ez dago zinemarik.*
@@ -155,7 +155,7 @@ exercises:
 
 ## あなたの番です
 
-あなたのパートナーがあなたの近所を知らないと想像して、説明してみましょう：
+あなたのパートナーがあなたの地区を知らないと想像して、説明してみましょう：
 
 1. 名前と場所。
 2. 大きいか小さいか、古いか新しいか。
@@ -163,4 +163,4 @@ exercises:
 4. **ない**ものを3つ（*ez dago … rik* を使って）。
 5. あなたの家が具体的にどこにあるか（通り、階数、何かの隣など）。
 
-> **文化メモ：**多くのバスクの地区や町では、**frontoia**（ペロタ競技場）と**eliza**（教会）が目印になります。これらは通常、メインの広場の近くに隣接しています。もしあなたの近所に広場、フロントン、教会があれば、誰かに道を教える際の最高の目印になります。
+> **文化メモ：**多くのバスクの地区や町では、**frontoia**（ペロタ競技場）と**eliza**（教会）が目印になります。これらは通常、メインの広場の近くに隣接しています。もしあなたの地区に広場、フロントン、教会があれば、誰かに道を教える際の最高の目印になります。

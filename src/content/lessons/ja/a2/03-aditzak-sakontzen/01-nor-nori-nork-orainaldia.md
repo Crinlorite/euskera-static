@@ -19,7 +19,7 @@ exercises:
   - 君にその本をあげた
   - 彼/彼女が君に本を1冊あげた
   answer: 2
-  explanation: '*Eman dizut* = 「（私が）君にそれをあげた」 — NOR-NORI-NORK: NOR = libro (それ), NORI = 君に (-zu), NORK = 私。'
+  explanation: '*Eman dizut* = 「（私が）君にそれをあげた」 — NOR-NORI-NORK: NOR = 本 (それ), NORI = 君に (-zu), NORK = 私。'
 - id: ex-a2-ad1-mc2
   type: multiple-choice
   prompt: '"Esan diot" の意味は？'

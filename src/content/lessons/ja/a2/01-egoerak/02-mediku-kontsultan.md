@@ -107,7 +107,7 @@ exercises:
 - *Goizean baraurik* — 朝、空腹時に
 - *Lo egin baino lehen* — 寝る前に
 
-## 「良い」/「悪い」
+## 「より良い」/「より悪い」
 
 体調を尋ねられたときの答え方：
 

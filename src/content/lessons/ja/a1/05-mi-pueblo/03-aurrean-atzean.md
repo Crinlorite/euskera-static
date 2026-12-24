@@ -150,7 +150,7 @@ exercises:
 | *hor* | そこ | 聞き手の近く |
 | *han* | あそこ | 両方から遠い |
 
-> この3つの副詞は、指示詞の*hau / hori / hura*や、その長い場所格の形*honetan / horretan / hartan*（「この中に / その中に / あのの中に」）に対応しています。
+> この3つの副詞は、指示詞の*hau / hori / hura*や、その長い場所格の形*honetan / horretan / hartan*（「この中に / その中に / あの中に」）に対応しています。
 
 簡単な例文：
 

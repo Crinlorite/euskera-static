@@ -109,7 +109,7 @@ exercises:
 |---|---|
 | *pilota* | バスク・ペロタ、*frontoia*（フロントン）で行われます |
 | *arrauna* | ボートレース — *traineras*（トライネラ）とコンチャの旗 |
-| *herri kirolak* | 田舎のスポーツ：*aizkora*（斧）、*harri-jasotzea*（石）、*sokatira*（綱引き） |
+| *herri kirolak* | 伝統スポーツ：*aizkora*（斧）、*harri-jasotzea*（石）、*sokatira*（綱引き） |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — 土曜日には村のフロントンでペロタの試合があります。
 >
@@ -152,4 +152,4 @@ exercises:
 >
 > *— Horretarako dira ikastaroak! Ni **astean bitan** joaten naiz. **Elkarrekin joango gara**?* — そのためのレッスンがあるじゃない！私は週に2回行ってるよ。一緒に行かない？
 >
-> *— Beno, ados. Baina gero **hamaiketakoa** ere elkarrekin, e?* 😄 — うん、わかった。でもその後、おやつも一緒にね？ 😄
+> *— Beno, ados. Baina gero **hamaiketakoa** ere elkarrekin, e?* 😄 — うん、わかった。でもその後、午前中の軽食も一緒にね？ 😄

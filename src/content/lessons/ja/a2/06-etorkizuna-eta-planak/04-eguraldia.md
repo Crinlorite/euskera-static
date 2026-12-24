@@ -97,7 +97,7 @@ exercises:
   - eu: Eguzkia aterako da
     es: 太陽が出るでしょう
   - eu: Haizea dabil
-    es: 風が強い
+    es: 風が吹いている
   - eu: Hotz handia egiten du
     es: とても寒いです
   - eu: Hodeitsu dago

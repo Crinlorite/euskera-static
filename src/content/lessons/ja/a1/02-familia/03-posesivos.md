@@ -40,10 +40,10 @@ exercises:
   - gure etxea
   - beren etxea
   answer: 2
-  explanation: '"Gure" は "nosotros" (私たち) の所有格です。'
+  explanation: '"Gure" は "gu"（私たち）の所有格です。'
 ---
 
-バスク語の所有格は、日本語の「私の〜」と同様に**名詞の前**に置かれます。所有されるモノの性によって形は変わらず （*nire* だけです）。
+バスク語の所有格は、日本語の「私の〜」と同様に**名詞の前**に置かれます。所有されるものの性によって形は変わりません（*nire* だけです）。
 
 ## 所有格一覧
 
@@ -64,5 +64,5 @@ exercises:
 
 - *Nire aita Mattin da.* — 私の父はMattinです。
 - *Zure ama nongoa da?* — あなたのお母さんはどこの出身ですか？
-- *Bere arreba Donostiakoa da.* — 彼/彼女の姉妹はドノスティア出身です。
+- *Bere arreba Donostiakoa da.* — 彼の姉妹はドノスティア出身です。
 - *Gure aitona-amonak Bilbon bizi dira.* — 私たちの祖父母はビルバオに住んでいます。

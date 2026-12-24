@@ -44,10 +44,10 @@ exercises:
   - ベッドを買う
   - シーツを洗う
   answer: 0
-  explanation: '"Jantzi" は「着せる／置く」を意味します。"ohea jantzi" = ベッドを整える。'
+  explanation: '"Jantzi" は「着る／着せる」を意味します。"ohea jantzi" = ベッドを整える。'
 - id: ex-09-03-fb1
   type: fill-in-blank
-  prompt: 「私はトイレを掃除します」 = Nik komuna ___。
+  prompt: 「私はトイレ・浴室を掃除します」 = Nik komuna ___。
   answers:
   - garbitzen dut
   explanation: 習慣的な行動には `-tzen` + 助動詞（現在形）を使います。"garbitzen dut" = 私は掃除します。
@@ -83,7 +83,7 @@ exercises:
 | *garbitu* | 掃除する |
 | *prestatu* | 準備する |
 | *jaso* | 片付ける |
-| *jantzi* | 着せる / 置く |
+| *jantzi* | 着る / 着せる |
 | *atera* | 出す |
 | *zabaldu* | 干す / 開ける |
 | *lisatu* | アイロンをかける |
@@ -99,7 +99,7 @@ exercises:
 | 掃除機をかける | *xurgagailua pasatu* |
 | 洗濯物を干す | *arropa zabaldu* |
 | 服にアイロンをかける | *arropa lisatu* |
-| トイレを掃除する | *komuna garbitu* |
+| トイレ・浴室を掃除する | *komuna garbitu* |
 | ゴミを出す | *zaborra atera* |
 | 食事を準備する | *bazkaria prestatu* |
 | 買い物をする | *erosketak egin* |
@@ -107,7 +107,7 @@ exercises:
 
 ## 辞書形から現在の習慣へ
 
-ある行動が習慣的に（毎日、毎週など）繰り返される場合、動詞は `-tzen` または `-ten`（第7課で見た形）+ 助動詞 **dut/duzu/du…**（*ukan* で学習済み）の形に変わります。
+ある行動が習慣的に（毎日、毎週など）繰り返される場合、動詞は `-tzen` または `-ten`（ユニット7で見た形）+ 助動詞 **dut/duzu/du…**（*ukan* で学習済み）の形に変わります。
 
 | 人称 | 例文 | 日本語 |
 |---|---|---|

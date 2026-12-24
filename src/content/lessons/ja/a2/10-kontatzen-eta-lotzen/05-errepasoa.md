@@ -68,7 +68,7 @@ exercises:
   - eu: joan nintzen / joaten nintzen / joango naiz
     es: 行きました / 行っていました / 行くでしょう
   - eu: eman dizkiot
-    es: 彼らにそれをあげた
+    es: 彼/彼女にそれらをあげた
   - eu: hartu ohi dut
     es: よく取る
   - eu: ez dakit non dagoen
@@ -76,7 +76,7 @@ exercises:
   - eu: iritsi nintzenean
     es: 着いたとき
   - eu: bazkaldu ondoren
-    es: 食べた後で
+    es: 昼食を食べた後で
   - eu: ikasteko / ikastera
     es: 学ぶために / 学びに
   - eu: handiegia

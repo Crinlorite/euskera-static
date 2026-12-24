@@ -30,7 +30,7 @@ exercises:
   - お釣りはありますか？
   - もっといりますか？
   answer: 1
-  explanation: '*Kobratu* は「請求する」、*al* は疑問詞、*didazu* は「（あなたが）私に」という意味です。丁寧な言い方です。'
+  explanation: '*Kobratu* は「請求する」、*al* は疑問の助詞、*didazu* は「（あなたが）私に」という意味です。丁寧な言い方です。'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "「カードで払えますか？」 = *Txartelaz* ___ *dezaket*?"
@@ -82,7 +82,7 @@ exercises:
 | **Atera kontua, mesedez.** | お会計をお願いします。 | ニュートラル |
 | **Kobratuko al didazu?** | お会計してもらえますか？ | 丁寧（未来形） |
 
-`Kobratuko al didazu?` は、バルやカジュアルなレストランで非常によく使われます。*Al* は疑問詞で、*didazu* は「（あなたが）私に」を意味します (NOR-NORI-NORK)。
+`Kobratuko al didazu?` は、バルやカジュアルなレストランで非常によく使われます。*Al* は疑問の助詞で、*didazu* は「（あなたが）私に」を意味します (NOR-NORI-NORK)。
 
 ## 合計金額
 

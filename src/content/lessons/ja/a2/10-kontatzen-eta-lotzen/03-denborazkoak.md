@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: 小さかったとき
   - eu: bazkaldu aurretik
-    es: 食べる前に
+    es: 昼食を食べる前に
   - eu: bazkaldu ondoren
-    es: 食べた後に
+    es: 昼食を食べた後に
   - eu: lanera joan baino lehen
     es: 仕事に行く前に
   - eu: afaldu eta gero

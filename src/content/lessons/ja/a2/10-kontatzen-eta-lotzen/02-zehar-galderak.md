@@ -29,7 +29,7 @@ exercises:
   - duela
   - dute
   answer: 1
-  explanation: '*ea*（〜かどうか）の後では、助動詞に **-n** が付きます：bazkalduko du → bazkalduko du**en**。*-la* (duela) は疑問ではなく、肯定（「〜だと言う」）で使います。'
+  explanation: '*ea*（〜かどうか）の後では、助動詞に **-n** が付きます：bazkalduko du → bazkalduko du**en**。*-la* (duela) は疑問ではなく、断定（「〜だと言う」）で使います。'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
   prompt: '"non" を使った間接疑問として正しいのはどれですか？'
@@ -52,7 +52,7 @@ exercises:
   answers:
   - duen
   - daukan
-  explanation: 'Ea + -n: du → du**en** (または dauka → dauka**n**)。どちらの形も「持っているかどうか」という意味で使えます。'
+  explanation: 'Ea + -n: du → du**en** (または dauka → dauka**n**)。どちらの形も「（時間が）あるかどうか」という意味で使えます。'
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
@@ -147,8 +147,8 @@ exercises:
 
 間接疑問と間接話法（ユニット04）を混同しないようにしましょう：
 
-> *Esan dit etorriko **dela**.* — 彼は来ると言いました。（肯定 → **-la**）
+> *Esan dit etorriko **dela**.* — 彼は来ると言いました。（断定 → **-la**）
 >
-> *Galdetu dit **ea** etorriko **den**.* — その人が来るか**どうか**、私に尋ねました。（疑問 → **-n**）
+> *Galdetu dit **ea** etorriko **den**.* — 彼は来るか**どうか**、私に尋ねました。（疑問 → **-n**）
 
 **「〜と」= -la ·「〜か」= (ea) -n。** この早見表があれば、このレッスンはマスターしたも同然です。

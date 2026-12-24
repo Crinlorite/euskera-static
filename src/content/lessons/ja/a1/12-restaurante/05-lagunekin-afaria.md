@@ -33,7 +33,7 @@ exercises:
   - Ezin dut etorri
   - Eta zu, nor zara?
   answer: 0
-  explanation: '*Ados* — わかった。*Geratuko gara* — 「私たちは会うでしょう」（*geratu* の未来形）。'
+  explanation: '*Ados* — わかった。*Geratuko gara* — 「会いましょう／会います」（*geratu* の未来形）。'
 - id: ex-laf-fb1
   type: fill-in-blank
   prompt: 「無理なんだ、明日は仕事がある」 = Ezin dut, bihar ___ dut.
@@ -47,7 +47,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
-  explanation: '*Bederatzietan* — 「9時に」（時間を示す複数内格）。'
+  explanation: '*Bederatzietan* — 「9時に」（時間を示す複数の場所格）。'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -104,7 +104,7 @@ exercises:
 >
 > — *Ados. Zer ordutan geratuko gara?* — いいよ。何時に会う？
 >
-> — *Bederatzi eta erdietan, taberna ondoan?* — 9時半に、バーの隣でどう？
+> — *Bederatzi eta erdietan, taberna ondoan?* — 9時半に、バルの隣でどう？
 >
 > — *Ederki!* — 完璧！
 
@@ -143,7 +143,7 @@ exercises:
 - **On egin!** — どうぞ召し上がれ！
 - **Topa!** — 乾杯！（杯を交わすとき）
 
-注文する、全てのピースを使って：
+これまでの表現を使って注文してみましょう：
 
 > — *Hasteko, niretzat entsalada mistoa, mesedez.*
 >

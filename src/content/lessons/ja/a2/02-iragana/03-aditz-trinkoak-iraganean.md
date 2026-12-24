@@ -19,7 +19,7 @@ exercises:
   - 8時に職場へ行きました（一回的）
   - 8時に職場へ行っていました
   answer: 3
-  explanation: '*Nindoan* は *joan* の統合動詞の未完了過去形です。過去の完結した一回的な出来事ではなく、進行中または習慣的な行動を描写します。'
+  explanation: '*Nindoan* は *joan* の統合動詞の半過去形です。過去の完結した一回的な出来事ではなく、進行中または習慣的な行動を描写します。'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
   prompt: '"etorri" の統合動詞の過去形、「私」の形はどれですか？'
@@ -69,7 +69,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: nindoan
-    es: 私は行くところだった
+    es: 私は行っていた（向かっていた）
   - eu: nentorren
     es: 来ていた（私）
   - eu: nenbilen
@@ -145,7 +145,7 @@ exercises:
 | **Joan nintzen** (分析形 + 分詞) | 一回的、完結した、完了した出来事 | *Atzo Bilbora **joan nintzen** zortzietan.* (= 昨日8時にビルバオへ行きました) |
 | **Nindoan** (統合形) | 進行中の行動、習慣、過去の描写 | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= ビルバオへ向かっていた時、知人を見かけました) |
 
-> **簡単なルール：**統合形 (*nindoan, nentorren, nenbilen*) は過去の**情景**を描写します。分詞を使った形 (*joan nintzen, etorri nintzen*) は過去の**出来事**を伝えます。この違いは、日本語の「行くところだった」（情景）と「行った」（出来事）の違いに似ています。
+> **簡単なルール：**統合形 (*nindoan, nentorren, nenbilen*) は過去の**情景**を描写します。分詞を使った形 (*joan nintzen, etorri nintzen*) は過去の**出来事**を伝えます。この違いは、日本語の「向かっていた／行っていた」（情景）と「行った」（出来事）の違いに似ています。
 
 ## NOR-NORK 型の統合動詞: *neukan*, *nekien*
 

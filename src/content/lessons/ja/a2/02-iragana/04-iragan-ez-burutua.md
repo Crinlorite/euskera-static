@@ -73,7 +73,7 @@ exercises:
   pairs:
     - { eu: "Joan nintzen", es: "行った（一回）" }
     - { eu: "Joaten nintzen", es: "行っていた（習慣）" }
-    - { eu: "Joan naiz", es: "行った" }
+    - { eu: "Joan naiz", es: "行った（最近の過去）" }
     - { eu: "Joaten ari nintzen", es: "向かっている途中だった" }
     - { eu: "Bizi nintzen Bilbon", es: "ビルバオに住んでいた" }
     - { eu: "Bilbora joan nintzen atzo", es: "昨日ビルバオに行った" }
@@ -185,6 +185,6 @@ exercises:
 
 1. **規則動詞 + -tzen** はほとんどの場合機能します。注意：*jan → jaten* (*jantzen* ではない)、*edan → edaten*、*egin → egiten*。これらはA1で覚えます。
 2. **何にでも *ari* を付けようとしないでください**：バスク語では、半過去が描写的な過去の用法の多くをカバーしており、*ari* を追加する必要はありません。
-3. **助動詞は**分詞 (*partizipio*) と同じです (*nintzen, nuen*)。変わるのは主動詞の形だけです。
+3. **助動詞は分詞 (*partizipio*) を使うときと同じです** (*nintzen, nuen*)。変わるのは主動詞の形だけです。
 
 > **実践的なまとめ：** 文が「何が起こったか？」という問いに答えるなら → *partizipio + 助動詞* (burutua)。「習慣的に何をしていたか？」または「どうだったか？」に答えるなら → *-tzen + 過去の助動詞* (ez-burutua)。「その瞬間、何をしていたか？」に答えるなら → *-tzen ari + izan の過去形* (puntukaria)。

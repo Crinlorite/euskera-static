@@ -66,16 +66,16 @@ exercises:
   - eu: erosiko dut
     es: それを買います
   - eu: esango diot
-    es: 彼にそれを言います
+    es: 彼／彼女にそれを言います
   - eu: egongo gara
-    es: いるでしょう
+    es: います／いる予定です
   - eu: izango da
     es: 〜でしょう
   - eu: ekarriko dut
     es: それを持ってきます
 ---
 
-バスク語の**近未来**は非常に規則的です。動詞の原形に特定の語尾をつけ、助動詞は現在形のまま使います。このレッスンを終えれば、「〜するでしょう」「行くでしょう」「見るでしょう」といった、ほとんどの未来表現が使えるようになります。
+バスク語の**近未来**は非常に規則的です。動詞の原形に特定の語尾をつけ、助動詞は現在形のまま使います。このレッスンを終えれば、「〜します」「行きます」「見ます」といった、ほとんどの未来表現が使えるようになります。
 
 ## 一行でわかるルール
 
@@ -83,11 +83,11 @@ exercises:
 
 | 動詞 | 原形 | 未来形 | 例 |
 |---|---|---|---|
-| *joan* (行く) | joan | joan**go** | *Bilbora **joango naiz*** (ビルバオへ行くでしょう) |
-| *etorri* (来る) | etorri | etorri**ko** | *Bihar **etorriko da*** (明日来るでしょう) |
-| *ikusi* (見る) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (その映画を見るでしょう) |
-| *jan* (食べる) | jan | jan**go** | *Pizza **jango dugu*** (ピザを食べるでしょう) |
-| *eskatu* (頼む) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (コーヒーを注文するでしょう) |
+| *joan* (行く) | joan | joan**go** | *Bilbora **joango naiz*** (ビルバオへ行きます) |
+| *etorri* (来る) | etorri | etorri**ko** | *Bihar **etorriko da*** (明日来ます) |
+| *ikusi* (見る) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (その映画を見ます) |
+| *jan* (食べる) | jan | jan**go** | *Pizza **jango dugu*** (ピザを食べます) |
+| *eskatu* (頼む) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (コーヒーを注文します) |
 
 ## `-ko` vs `-go` のルール
 

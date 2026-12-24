@@ -176,12 +176,12 @@ curriculum:
 - id: frequency-adverbs
   title: 頻度 (egunero, beti, askotan, batzuetan, inoiz ez)
 - id: participle-form
-  title: '分詞: 近過去を表す動詞の形 (jan, edan, joan, etorri)'
+  title: '分詞: 最近の過去を表す動詞の形 (jan, edan, joan, etorri)'
 - id: recent-past-dut
-  title: '近過去 NOR-NORK: 分詞 + dut/duzu/du (jan dut, ikusi dut)'
+  title: '最近の過去 NOR-NORK: 分詞 + dut/duzu/du (jan dut, ikusi dut)'
 - id: recent-past-naiz
-  title: '近過去 NOR: 分詞 + naiz/zara/da (joan naiz, etorri naiz)'
+  title: '最近の過去 NOR: 分詞 + naiz/zara/da (joan naiz, etorri naiz)'
 - id: recent-past-time-markers
-  title: 近過去を表す言葉 (gaur, gaur goizean, atzo, atzo arratsaldean)
+  title: 最近の過去を表す言葉 (gaur, gaur goizean, atzo, atzo arratsaldean)
 - id: a1-exam-review
   title: 'A1レベル模擬試験: euskaltegi (バスク語学校) の試験形式での自己評価'

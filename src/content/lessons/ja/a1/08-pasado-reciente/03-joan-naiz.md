@@ -5,7 +5,7 @@ code: 03-joan-naiz
 unit: 08-pasado-reciente
 level: a1
 order: 3
-title: 近過去における自動詞 (joan naiz, etorri naiz)
+title: 最近の過去における自動詞 (joan naiz, etorri naiz)
 estimatedMinutes: 12
 covers:
 - recent-past-naiz
@@ -21,7 +21,7 @@ exercises:
   - 家に来ます
   - 家にいます
   answer: 1
-  explanation: 「*Joan*」+「*naiz*」で *-tzen* が付かない形は近過去を表します：「行きました」。目的地には *-ra* が付きます：*etxera* (家へ)。
+  explanation: 「*Joan*」+「*naiz*」で *-tzen* が付かない形は最近の過去を表します：「行きました」。目的地には *-ra* が付きます：*etxera* (家へ)。
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: なぜ「joan」は助動詞 dut ではなく naiz を使うのですか？
@@ -93,7 +93,7 @@ exercises:
     es: いました / (ある状態)でした
 ---
 
-**自動詞**とは、**目的語を取らない**動詞のことです。誰かが「何かを目覚めさせる」とか「何かを行く」ということはありません。単に「目が覚める」「行く」「来る」だけです。バスク語では、これらの動詞は助動詞 **izan** (*naiz*, *zara*, *da*…) を使います。近過去の形は次のようになります：
+**自動詞**とは、**目的語を取らない**動詞のことです。誰かが「何かを目覚めさせる」とか「何かを行く」ということはありません。単に「目が覚める」「行く」「来る」だけです。バスク語では、これらの動詞は助動詞 **izan** (*naiz*, *zara*, *da*…) を使います。最近の過去の形は次のようになります：
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

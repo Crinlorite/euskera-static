@@ -29,7 +29,7 @@ exercises:
   - 〜と
   - 〜なしで
   answer: 2
-  explanation: 「-rekin」は仲間を表します：「lagunarekin」=「友達と」。
+  explanation: 「-rekin」は同伴を表します：「lagunarekin」=「友達と」。
 - id: ex-09-04-fb1
   type: fill-in-blank
   prompt: 「両親と住んでいます」= Gurasoe___ bizi naiz.
@@ -65,7 +65,7 @@ exercises:
     - { eu: "nire pisua da", es: "（これは）私の持ち家（アパート）です" }
 ---
 
-誰かと知り合うための基本的な質問の一つは **Norekin bizi zara?** —「誰と住んでいますか？」です。答えには、バスク語で仲間を表す「〜と」にあたる、**共格**と呼ばれる接尾辞 **`-(r)ekin`** を使います。
+誰かと知り合うための基本的な質問の一つは **Norekin bizi zara?** —「誰と住んでいますか？」です。答えには、バスク語で同伴を表す「〜と」にあたる、**共格**と呼ばれる接尾辞 **`-(r)ekin`** を使います。
 
 ## 接尾辞 `-rekin`
 
@@ -75,7 +75,7 @@ exercises:
 |---|---|---|
 | laguna (友達) | **lagunarekin** | 友達と |
 | ama (母) | **amarekin** | 母と |
-| anaia (兄・弟) | **anaiarekin** | 兄・弟と |
+| anaia (兄弟) | **anaiarekin** | 兄弟と |
 | txakurra (犬) | **txakurrarekin** | 犬と |
 | bikotekidea (パートナー) | **bikotekidearekin** | パートナーと |
 

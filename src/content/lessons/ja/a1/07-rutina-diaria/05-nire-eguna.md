@@ -121,7 +121,7 @@ exercises:
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 大まかな訳：
-> *私は朝7時に目を覚まします。ゆっくりと起きてトイレに行きます。シャワーを浴び、服を着て、台所へ行きます。台所で朝食の準備をして、ゆっくりと朝食をとります。その後、家を出て仕事に行きます。正午2時に昼食をとります。午後は、時々映画に行ったり、友達と過ごしたりします。夜は家で夕食をとり、テレビを見て、11時に寝ます。*
+> *私は朝7時に目を覚まします。ゆっくりと起きてトイレに行きます。シャワーを浴び、服を着て、台所へ行きます。台所で朝食の準備をして、ゆっくりと朝食をとります。その後、家を出て仕事に行きます。昼の2時に昼食をとります。午後は、時々映画に行ったり、友達と過ごしたりします。夜は家で夕食をとり、テレビを見て、11時に寝ます。*
 
 ## あなたの文を作ってみよう
 

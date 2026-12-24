@@ -114,7 +114,7 @@ exercises:
 | 忘れないでください | *Ez ezazu ahaztu* |
 | 開けないでください | *Ez ezazu ireki* |
 
-> この形は、書き言葉、看板、丁寧な表現でより多く見られます。日常会話では、*ez hartu*、*ez ahaztu*、*ez ireki* が全く問題なく使え、はるかに一般的です。
+> この形は、書き言葉、看板、改まった表現でより多く見られます。日常会話では、*ez hartu*、*ez ahaztu*、*ez ireki* が全く問題なく使え、はるかに一般的です。
 
 ## アドバイスをする：*hobe duzu / komeni zaizu*
 

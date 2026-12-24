@@ -96,7 +96,7 @@ exercises:
 | *fruta-denda* | 青果店 | frutak, barazkiak |
 | *supermerkatua* | スーパーマーケット | 何でも |
 | *hipermerkatua* | ハイパーマーケット | 大型店舗 |
-| *azoka* / *plaza* | 市場 | 様々な屋台 |
+| *azoka* / *plaza* | 市場 / 広場 | 様々な屋台 |
 
 ## 隠れたヒント：*-tegi* / *-degi*
 
@@ -123,7 +123,7 @@ exercises:
 お店に行くときは、目的地を表す接尾辞 `-ra` を伴う **NORA**（方向格）を使います。
 
 - *Okindegi**ra** noa.* — パン屋に行きます。
-- *Harategi**ra** joango naiz.* — 精肉店に行くでしょう。
+- *Harategi**ra** joango naiz.* — 精肉店に行きます。
 - *Fruta-denda**ra** joaten naiz astero.* — 毎週青果店に行きます。
 
 > **文化メモ：** 多くの家庭では今でも買い物を分担しています。魚は近所の *arrandegia* で、パンは *okindegia* で、そして残りのものだけをスーパーマーケットで買います。「*okindegira noa*」という表現を日常的な決まり文句として聞くのはよくあることです。

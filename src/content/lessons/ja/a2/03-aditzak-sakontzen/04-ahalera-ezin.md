@@ -56,7 +56,7 @@ exercises:
   type: match-pairs
   pairs:
     - { eu: "Etor zaitezke", es: "来られますか？" }
-    - { eu: "Egin dezakezu", es: "あなたならできる" }
+    - { eu: "Egin dezakezu", es: "それをすることができます" }
     - { eu: "Ezin naiz etorri", es: "来ることができません" }
     - { eu: "Ezin nintzen joan", es: "行くことができませんでした" }
     - { eu: "Lagundu ahal duzu?", es: "手伝ってもらえますか？" }
@@ -135,7 +135,7 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 |---|---|
 | 来られない | *Ezin **naiz etorri*** |
 | 行けない | *Ezin naiz joan* |
-| それはしてはいけない | *Ezin duzu hori egin* |
+| それはできません | *Ezin duzu hori egin* |
 | 眠れなかった | *Ezin nuen lo egin* |
 | 知りようがない | *Ezin da jakin* |
 | 待てない | *Ezin dugu itxaron* |

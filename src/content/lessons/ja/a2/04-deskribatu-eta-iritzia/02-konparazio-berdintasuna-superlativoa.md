@@ -111,7 +111,7 @@ exercises:
 |---|---|
 | 君と同じくらい | *Zuk **adina*** / *Zuk **beste*** |
 | 私と同じくらいのお金 | *Nik **adina** diru* |
-| アンボトと同じくらいの年月 | *Anbotok **adina** urte* |
+| アンボトと同じくらいの年齢 | *Anbotok **adina** urte* |
 
 > *Zuk adina urte ditut.* — 私は君と同じくらいの年齢です。
 >

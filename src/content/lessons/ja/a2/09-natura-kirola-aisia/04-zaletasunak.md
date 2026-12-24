@@ -72,7 +72,7 @@ exercises:
   - eu: denbora librea
     es: 自由時間
   - eu: gogokoena
-    es: お気に入りの
+    es: 一番お気に入りの
 - id: ex-a2-na4-mp
   type: match-pairs
   pairs:

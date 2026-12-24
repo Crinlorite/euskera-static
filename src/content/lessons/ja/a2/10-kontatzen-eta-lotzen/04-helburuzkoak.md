@@ -19,7 +19,7 @@ exercises:
   - バスク語を学ぶためのアプリです
   - バスク語を学んでいるアプリです
   answer: 2
-  explanation: '*-tzeko* = 〜するために + 動詞の原形：ikas**teko** = 学ぶために。（そう、Kaixoと同じアプリです 😄。）'
+  explanation: '*-tzeko* = 動詞の語幹 + 〜するために：ikas**teko** = 学ぶために。（そう、Kaixoと同じアプリです 😄。）'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
   prompt: 移動の動詞（joan, etorri）と共に使う「〜しに」は…
@@ -29,7 +29,7 @@ exercises:
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 移動 + **-tzera**：ikastera etorri naiz（習いに来た）、bazkaltzera noa（食べに行く）。
+  explanation: 移動 + **-tzera**：ikastera etorri naiz（習いに来た）、bazkaltzera noa（昼食を食べに行く）。
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "「君を手伝いに来た」= …"
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: 学びに行く（移動）
   - eu: bazkaltzera
-    es: 食べに行く（移動）
+    es: 昼食を食べに行く（移動）
   - eu: erostera noa
     es: 買いに行きます
   - eu: bisitatzera etorri dira
@@ -131,7 +131,7 @@ exercises:
 | いいえ — 「〜のために」 | **-tzeko** | *Hau ikasteko da* |
 | はい — 「〜しに」行く・来る | **-tzera** | *Ikastera noa* |
 
-> よくある間違い：「買いに行く」はバスク語では未来形ではなく、移動を表します → *erostera noa*。本当の未来形はすでに習いましたね → *erosiko dut*。
+> 注意：「〜しに行く」（例：*erostera noa*「買いに行く」）は未来の予定ではなく、移動を表します。単純な未来形はすでに習いましたね → *erosiko dut*。
 
 ## 全部まとめて（昨日の時を表す表現も一緒に）
 

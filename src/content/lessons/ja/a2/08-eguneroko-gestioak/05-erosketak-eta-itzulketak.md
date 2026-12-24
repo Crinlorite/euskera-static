@@ -76,7 +76,7 @@ exercises:
   - eu: Ondo geratzen zait
     es: （サイズが）合います
   - eu: Handiegia da
-    es: 大きいです
+    es: 大きすぎます
   - eu: Aldatu nahi nuke
     es: 交換したいのですが
   - eu: Tiketa badaukazu?

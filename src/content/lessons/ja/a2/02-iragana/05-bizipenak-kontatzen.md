@@ -28,10 +28,10 @@ exercises:
   options:
     - "Iragan burutua (joan nintzen)"
     - "現在形"
-    - "近い過去（joan naiz）"
+    - "最近の過去（joan naiz）"
     - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: "場面、描写、習慣は未完了過去を使います。物語を進める特定の時点での行動は *burutua* を使います。"
+  explanation: "場面、描写、習慣は半過去を使います。物語を進める特定の時点での行動は *burutua* を使います。"
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: 1ヶ月前にドノスティアに行きました = Duela hilabete Donostira joan ___ .
@@ -64,9 +64,9 @@ exercises:
   - eu: X-an hasi nintzen
     es: X年に始めた
   - eu: ezagutu
-    es: （誰かに）会う
+    es: （誰かと）知り合う／出会う
   - eu: oroitzapen
-    es: 覚えている
+    es: 思い出／記憶
   - eu: bidaiatu
     es: 旅行する
   - eu: ezkondu
@@ -81,14 +81,14 @@ exercises:
   - eu: bidaiatu zuten
     es: 彼らは旅行した
   - eu: ezagutu nuen
-    es: 私は会った
+    es: 私は知り合った／出会った
   - eu: maitemindu nintzen
     es: 私は恋に落ちた
   - eu: utzi zuen lana
     es: 彼は/彼女は仕事を辞めた
 ---
 
-このレッスンは**統合的**な内容です：完了過去、未完了過去、進行形を組み合わせて、バスク語で使われる時制の組み合わせ方で**経験を語る**方法を学びます。
+このレッスンは**統合的**な内容です：完了過去、半過去、進行形を組み合わせて、バスク語で使われる時制の組み合わせ方で**経験を語る**方法を学びます。
 
 すでに学んだこと：
 
@@ -105,8 +105,8 @@ exercises:
 
 | 機能 | 時制 | 例 |
 |---|---|---|
-| 時間的・空間的な設定 | 未完了過去 | *Garai hartan Bilbon **bizi ginen*** |
-| どのような様子だったか | 未完了過去 | *Iluna **zen** kalea* |
+| 時間的・空間的な設定 | 半過去 | *Garai hartan Bilbon **bizi ginen*** |
+| どのような様子だったか | 半過去 | *Iluna **zen** kalea* |
 | 何が起こったか（特定の時点） | burutua | *Bat-batean atea **jo zuten*** |
 | 進行中の行動 | ari nintzen / 統合動詞 | *Afaria **prestatzen ari nintzen*** |
 | 結果 | burutua | *Eta gauza guztiak **gertatu ziren*** |
@@ -140,7 +140,7 @@ exercises:
 | Anbotoに出会いました | *Anboto **ezagutu nuen*** |
 | 恋に落ちました | *Maitemindu **nintzen*** |
 | 2015年に結婚しました | *2015ean **ezkondu ginen*** |
-| 娘が一人いました | *Alaba bat **izan genuen*** |
+| 娘が一人生まれました（授かりました） | *Alaba bat **izan genuen*** |
 | 仕事を変えました | *Lana **aldatu nuen*** |
 | ビルバオに戻りました | *Bilbora **itzuli ginen*** |
 
@@ -173,7 +173,7 @@ exercises:
 A2レベル向けの実践的な手順：
 
 1. **時間設定**：マーカー (*Duela X urte... / X-ean...*) で始めます。
-2. **場面**：未完了過去を使って、全体の様子を描写します (*bizi nintzen, lan egiten nuen, urruti nengoen...*)。
+2. **場面**：半過去を使って、全体の様子を描写します (*bizi nintzen, lan egiten nuen, urruti nengoen...*)。
 3. **重要な出来事**：物語の要点を *burutua* でつなげます (*ezagutu nuen, joan ginen, hasi nintzen...*)。
 4. **接続詞**：*lehenengo, gero, ondoren, bitartean, azkenean* を散りばめて、話をスムーズにします。
 5. **結び**：現在形で終わり、今とつなげます (*eta orain... bizi naiz / ari naiz / nago*)。
