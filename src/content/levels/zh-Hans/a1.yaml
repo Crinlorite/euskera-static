@@ -28,7 +28,7 @@ curriculum:
 - id: ukan-plural-objects
   title: 'ukan 的复数宾语: ditut, dituzu, ditu, ...'
 - id: partitive-rik
-  title: 在否定句中对不定宾语使用分格 -rik
+  title: 在否定句中对不定宾语使用部分格 -rik
 - id: gustatzen-zait
   title: '"Gustatzen zait/zaio" — 喜好动词 (NOR-NORI格介绍)'
 - id: personal-pronouns
@@ -36,7 +36,7 @@ curriculum:
 - id: demonstratives
   title: 指示代词 hau/hori/hura 及其复数形式 hauek/horiek/haiek
 - id: possessives
-  title: 所有格代词 (nire, hire, zure, haren/bere, gure, zuen, haien/beren)
+  title: 所有格 (nire, hire, zure, haren/bere, gure, zuen, haien/beren)
 - id: family-types
   title: 家庭类型 (guraso bakarrekoa, bikote mistoa, ezkonduta)
 - id: family-basics
@@ -60,7 +60,7 @@ curriculum:
 - id: noren-case
   title: '属格 NOREN: 表示所属 -(r)en (Beñaten aita)'
 - id: locative-non
-  title: '位格 NON: -(e)n (Bilbon, Donostian, Madrilen)'
+  title: '方位格 NON: -(e)n (Bilbon, Donostian, Madrilen)'
 - id: physical-description
   title: NOLAKOA da? — 使用 izan + 形容词+A 描述外貌
 - id: mental-states
@@ -100,7 +100,7 @@ curriculum:
 - id: food-bar
   title: 酒吧与食物 (kafe hutsa, kafesnea, zuritoa, ogitartekoa, sagardoa)
 - id: meals
-  title: 一日三餐 (gosaria, hamaiketakoa, bazkaria, afaria)
+  title: 每日餐食 (gosaria, hamaiketakoa, bazkaria, afaria)
 - id: common-verbs
   title: 基本动词 (sartu/irten, jan, edan, ikusi, joan, etorri)
 - id: questions-basic
