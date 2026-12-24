@@ -96,7 +96,7 @@ exercises:
   - eu: Zer dago auzoan?
     es: Что есть в районе?
   - eu: Non dago euskaltegia?
-    es: Где находится euskaltegi?
+    es: Где находится эускальтеги?
   - eu: Ba al dago tabernarik?
     es: Есть ли какой-нибудь бар?
   - eu: erdigunea
@@ -111,14 +111,14 @@ exercises:
 
 Типичное описание района или города строится в таком порядке:
 
-1. **Какой** это место (размер, характер): *Nire auzoa txikia eta polita da.*
+1. **Какое** это место (размер, характер): *Nire auzoa txikia eta polita da.*
 2. **Что есть** и чего нет: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Где находится** каждый важный объект: *Liburutegia plazaren ondoan dago.*
-4. **Где живёшь ты** и рядом с кем: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Где живёте вы** и рядом с кем: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Словарь для описания
 
-| Euskera | Русский |
+| Баскский | Русский |
 |---|---|
 | *handi* | большой |
 | *txiki* | маленький |

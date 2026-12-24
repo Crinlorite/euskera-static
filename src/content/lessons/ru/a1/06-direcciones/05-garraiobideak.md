@@ -77,7 +77,7 @@ exercises:
     - { eu: "taxiz", es: "на такси" }
     - { eu: "metroz", es: "на метро" }
     - { eu: "Nola zoaz?", es: "Как ты едешь/идёшь?" }
-    - { eu: "Zerez zoaz?", es: "На чём ты едешь/идёшь?" }
+    - { eu: "Zerez zoaz?", es: "На чём ты добираешься?" }
     - { eu: "garraiobide", es: "вид транспорта" }
     - { eu: "ibilbide", es: "маршрут / путь" }
 ---
@@ -127,7 +127,7 @@ exercises:
 
 - **Iruñetik Donostiara autobusez doa.** — Он/она едет из Памплоны в Доностию на автобусе.
 - **Bilbotik Madrilera trenez gatoz.** — Мы едем из Бильбао в Мадрид на поезде.
-- **Etxetik euskaltegira oinez noa.** — Я иду из дома в *euskaltegi* пешком.
+- **Etxetik euskaltegira oinez noa.** — Я иду из дома в эускальтеги пешком.
 
 ## Мини-диалог
 

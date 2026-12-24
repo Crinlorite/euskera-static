@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: за покупками
   - eu: bazkaltzera
-    es: поесть
+    es: пообедать
   - eu: ikastera
     es: учиться
 - id: ex-nz-mp
@@ -182,7 +182,7 @@ exercises:
 | NON (локатив) | NORA (направление) | Значение |
 |---|---|---|
 | hemen | **hona** | сюда |
-| hor | **horra** | туда (близко) |
+| hor | **horra** | туда (к собеседнику) |
 | han | **hara** | туда (далеко) |
 
 - **Hona zatoz?** — Ты идёшь сюда?

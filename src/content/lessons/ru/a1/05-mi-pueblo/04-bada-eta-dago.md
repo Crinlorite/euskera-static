@@ -63,7 +63,7 @@ exercises:
   - eu: Bai, badago
     es: Да, есть
   - eu: Ez, ez dago
-    es: Нет, нету
+    es: Нет, не имеется
   - eu: Ba al daude…?
     es: Есть…? (мн. ч.)
   - eu: Bai, badaude
@@ -84,7 +84,7 @@ exercises:
   - eu: Bai, badago
     es: Да, есть
   - eu: Ez, ez dago
-    es: Нет, нету
+    es: Нет, не имеется
   - eu: tabernarik
     es: какой-нибудь бар / бары (партитивная форма)
   - eu: Non dago taberna?

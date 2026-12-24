@@ -32,7 +32,7 @@ exercises:
   explanation: '*Nentorren* = я приходил(а). Его пара в настоящем времени — *nator* (прихожу).'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
-  prompt: Garazi гуляла по горам = Garazi mendian ___ .
+  prompt: Гараси гуляла по горам = Garazi mendian ___ .
   answers:
   - zebilen
   explanation: '*Zebilen* = синтетическое прошедшее время от *ibili* для *hura* (он/она).'
@@ -123,7 +123,7 @@ exercises:
 | zuek | **zentozten** | приходили (вы) |
 | haiek | **zetozen** | приходили (они) |
 
-> *Lagunak Donostiatik **zetozen**.* — Друзья приезжали из Сан-Себастьяна.
+> *Lagunak Donostiatik **zetozen**.* — Друзья ехали из Сан-Себастьяна.
 
 ## *Ibili* (ходить, гулять)
 
@@ -134,7 +134,7 @@ exercises:
 | gu | **genbiltzan** | ходили, гуляли (мы) |
 | haiek | **zebiltzan** | ходили, гуляли (они) |
 
-> *Garazi mendian **zebilen** lagunekin.* — Garazi гуляла по горам с друзьями.
+> *Garazi mendian **zebilen** lagunekin.* — Гараси гуляла по горам с друзьями.
 
 ## Когда использовать *nindoan*, а когда *joan nintzen*?
 
@@ -145,7 +145,7 @@ exercises:
 | **Joan nintzen** (аналитическая + причастие) | Точечное, завершённое, законченное действие | *Atzo Bilbora **joan nintzen** zortzietan.* (= вчера я съездил(а) в Бильбао в восемь) |
 | **Nindoan** (синтетическая) | Действие в процессе, привычка, описание в прошлом | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= я ехал(а) в Бильбао, когда увидел(а) знакомого) |
 
-> **Короткое правило:** синтетическая форма (*nindoan, nentorren, nenbilen*) описывает **сцену** в прошлом. Форма с причастием (*joan nintzen, etorri nintzen*) сообщает о **факте** в прошлом. Разница очень похожа на разницу между несовершенным и совершенным видом в русском (например, *шёл* / *пришёл*).
+> **Короткое правило:** синтетическая форма (*nindoan, nentorren, nenbilen*) описывает **сцену** в прошлом. Форма с причастием (*joan nintzen, etorri nintzen*) сообщает о **факте** в прошлом. Разница очень похожа на разницу между несовершенным и совершенным видом в русском (например, *шёл* / *пошёл* или *ехал* / *съездил*).
 
 ## Синтетические глаголы NOR-NORK: *neukan*, *nekien*
 

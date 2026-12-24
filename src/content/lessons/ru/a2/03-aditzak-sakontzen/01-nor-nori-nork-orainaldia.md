@@ -146,7 +146,7 @@ exercises:
 
 Подлежащее при NOR-NORI-NORK стоит в эргативе (как и при NOR-NORK):
 
-> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Ландер подарил Айнаре подарок.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Ландер дал Айнаре подарок.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Дедушка рассказал сыну историю.
 

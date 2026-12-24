@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ko5-mc1
   type: multiple-choice
-  prompt: 'ПОВТОРЕНИЕ · Выбери единственную полностью правильную фразу:'
+  prompt: 'ПОВТОРЕНИЕ · Выберите единственную полностью правильную фразу:'
   options:
   - Bihar mendira joan nintzen lagunekin
   - Atzo mendira joango naiz lagunekin
@@ -29,7 +29,7 @@ exercises:
   - Giltzak bizilagunarekin eman dut
   - Bizilaguna giltzei eman diot
   answer: 0
-  explanation: NOR (giltzak, мн. ч.) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. Жемчужина 3-го блока во всём блеске.
+  explanation: NOR (giltzak, мн. ч.) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. Жемчужина раздела 03 во всём блеске.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
   prompt: ПОВТОРЕНИЕ · Какая фраза описывает ПРИВЫЧНОЕ ДЕЙСТВИЕ в прошлом?
@@ -55,7 +55,7 @@ exercises:
   prompt: ПОВТОРЕНИЕ · Когда я была маленькой, я обычно ходила на пляж = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
-  explanation: 'Прошедшее время + -nean (обозначение времени) + ohi (привычка): txikia nintzen**ean**, joan **ohi** nintzen. Две части из одного урока, вместе.'
+  explanation: 'Прошедшее время + -nean (обозначение времени) + ohi (привычка): txikia nintzen**ean**, joan **ohi** nintzen. Две части из одного раздела, вместе.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
   prompt: ПОВТОРЕНИЕ · Мы пришли отпраздновать твой день рождения = zure urtebetetzea ___ etorri gara.
@@ -76,9 +76,9 @@ exercises:
   - eu: iritsi nintzenean
     es: когда я пришёл/пришла
   - eu: bazkaldu ondoren
-    es: после еды
+    es: после обеда
   - eu: ikasteko / ikastera
-    es: чтобы учиться / учиться
+    es: чтобы учиться / учиться (с движением)
   - eu: handiegia
     es: слишком большой
   - eu: euria egingo du
@@ -106,13 +106,13 @@ exercises:
     es: B1 maila!
 ---
 
-Последний урок уровня A2. **Никакой новой грамматики** — есть кое-что получше: доказательство того, что всё выученное работает ВМЕСТЕ. Формат экзамена: читай, слушай свой внутренний голос на баскском и отвечай. *Ea zer moduz!*
+Последний урок уровня A2. **Никакой новой грамматики** — есть кое-что получше: доказательство того, что всё выученное работает ВМЕСТЕ. Формат экзамена: читайте, слушайте свой внутренний голос на баскском и отвечайте. *Ea zer moduz!*
 
-## Карта того, что уже твоё
+## Карта того, что уже ваше
 
-**С уровня A1 ты принёс**: настоящее время, NOR-NORK, падежи, время, покупки, предпочтения.
+**С уровня A1 вы принесли**: настоящее время, NOR-NORK, падежи, время, покупки, предпочтения.
 
-**Уровень A2 дал тебе:**
+**Уровень A2 дал вам:**
 
 | Блок | Звезда |
 |---|---|
@@ -131,16 +131,16 @@ exercises:
 
 > *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noiz arte iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
-Ты всё понял(а)? Именно это и значит владеть уровнем A2.
+Вы всё поняли? Именно это и значит владеть уровнем A2.
 
 ## Честная самооценка
 
-Можешь считать, что ты освоил(а) уровень A2, если умеешь делать это не подглядывая:
+Можете считать, что вы освоили уровень A2, если умеете делать это не подглядывая:
 
-1. ✅ Рассказать, **что ты делал(а)** на прошлых выходных (3 фразы в прошедшем времени).
-2. ✅ Рассказать, **что будешь делать** на следующих (3 фразы в будущем времени).
+1. ✅ Рассказать, **что вы делали** на прошлых выходных (3 фразы в прошедшем времени).
+2. ✅ Рассказать, **что будете делать** на следующих (3 фразы в будущем времени).
 3. ✅ Попросить что-то в магазине **и вернуть** на следующий день.
-4. ✅ Оставить **сообщение по телефону**: кто ты, что хочешь, и попросить перезвонить.
+4. ✅ Оставить **сообщение по телефону**: кто вы, что хотите, и попросить перезвонить.
 5. ✅ Рассказать **о своей жизни** в шести предложениях (прошлое → настоящее → планы).
 6. ✅ Пожаловаться на **погоду** со знанием дела. ☔
 

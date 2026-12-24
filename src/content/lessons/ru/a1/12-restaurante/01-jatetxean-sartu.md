@@ -131,7 +131,7 @@ exercises:
 >
 > — *Noren izenean?* — На чьё имя?
 >
-> — *Mikelen izenean.* — На имя Mikel.
+> — *Mikelen izenean.* — На имя Микеля.
 
 ## Фразы, которые вы услышите
 

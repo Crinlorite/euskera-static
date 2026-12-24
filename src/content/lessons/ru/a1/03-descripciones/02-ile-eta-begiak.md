@@ -37,7 +37,7 @@ exercises:
   prompt: У меня длинные волосы = Ile luzea ___.
   answers:
   - dut
-  explanation: Для «волос» (единственное число), форма глагола «ukan» — *dut*.
+  explanation: Для «волос» (единственное число) форма глагола «ukan» — *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: У него/неё зелёные глаза = Begi berdeak ___.

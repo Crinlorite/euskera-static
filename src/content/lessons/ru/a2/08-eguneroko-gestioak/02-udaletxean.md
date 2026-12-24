@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = удостоверение личности (DNI). Остальное — для чемодана из предыдущего урока 😄.'
+  explanation: '*NANa* (Nortasun Agiri Nazionala) = удостоверение личности (DNI). Остальное — для чемодана из предыдущего раздела 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Я хочу записаться на приём = ___ eskatu nahi dut.
@@ -104,7 +104,7 @@ exercises:
 
 ## Лексика для работы с документами
 
-| Русский | Euskera |
+| Русский | Баскский |
 |---|---|
 | Мэрия | *udaletxea* |
 | Регистрация по месту жительства / зарегистрироваться | *errolda / erroldatu* |

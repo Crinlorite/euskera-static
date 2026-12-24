@@ -151,7 +151,7 @@ exercises:
 >
 > — *Kafesnea hartuko dut, mesedez.* — Я возьму кофе с молоком, пожалуйста.
 >
-> — *Eta jateko? Ogitarteko bat?* — А из еды? Бутерброд?
+> — *Eta jateko? Ogitarteko bat?* — А из еды? Сэндвич?
 >
 > — *Ez, eskerrik asko. Kafea bakarrik.* — Нет, спасибо. Только кофе.
 >

@@ -3,7 +3,7 @@ code: 09-mi-casa
 level: a1
 title: Дом
 order: 9
-description: 'Расскажи о своём доме: комнаты, мебель и домашние дела. Опиши, с кем ты живёшь.'
+description: 'Расскажите о своём доме: комнаты, мебель и домашние дела. Опишите, с кем вы живёте.'
 estimatedMinutes: 55
 covers:
 - home-rooms

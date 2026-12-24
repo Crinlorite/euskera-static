@@ -40,10 +40,10 @@ exercises:
   type: multiple-choice
   prompt: '"Mekanikaria" работает с...'
   options:
-  - больные
-  - книги
-  - машины
-  - дети
+  - больными
+  - книгами
+  - машинами
+  - детьми
   answer: 2
   explanation: '"Mekanikaria" — это механик, он обычно работает в мастерских с машинами.'
 - id: ex-10-02-fb1
@@ -71,7 +71,7 @@ exercises:
   - eu: polizia
     es: полицейский
   - eu: dendaria
-    es: продавец/щица
+    es: продавец/продавщица
   - eu: zerbitzaria
     es: официант/ка
   - eu: mekanikaria
@@ -89,7 +89,7 @@ exercises:
   - eu: arrantzalea
     es: рыбак
   - eu: langilea
-    es: работник/ца
+    es: работник/работница
   - eu: jubilatua
     es: пенсионер/ка
   - eu: langabea
@@ -104,18 +104,18 @@ exercises:
 
 ## Краткое повторение
 
-| Euskera | Русский |
+| Баскский | Русский |
 |---|---|
 | *ikaslea* | студент/ка |
 | *irakaslea* | преподаватель/ница |
 | *medikua* | врач |
-| *langilea* | работник/ца |
+| *langilea* | работник/работница |
 | *jubilatua* | пенсионер/ка |
 | *langabea* | безработный/ая |
 
 ## Расширенный список
 
-| Euskera | Русский |
+| Баскский | Русский |
 |---|---|
 | *erizaina* | медбрат/медсестра |
 | *sukaldaria* | повар |
@@ -125,14 +125,14 @@ exercises:
 | *arkitektoa* | архитектор |
 | *polizia* | полицейский |
 | *suhiltzailea* | пожарный |
-| *dendaria* | продавец/щица |
+| *dendaria* | продавец/продавщица |
 | *zerbitzaria* | официант/ка |
 | *mekanikaria* | механик |
 | *igeltseroa* | каменщик |
 | *nekazaria* | фермер |
 | *arrantzalea* | рыбак |
 | *gidaria* | водитель |
-| *administrazioko langilea* | административный работник/ца |
+| *administrazioko langilea* | административный работник/работница |
 
 ## Суффиксы, указывающие на профессию
 
@@ -140,8 +140,8 @@ exercises:
 
 - **`-ari` / `-lari`** → «тот/та, кто занимается...»: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → «тот/та, кто делает...»: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain`** → «хранитель/ница...»: *erizain* (ухаживающий/ая за больными = медбрат/медсестра), *atezaina* (привратник/ца).
-- **`-tzaile`** → продуктивная форма: *saltzailea* (продавец/щица), *suhiltzailea* (пожарный).
+- **`-zain`** → «хранитель/ница...»: *erizain* (ухаживающий/ая за больными = медбрат/медсестра), *atezaina* (привратник/привратница).
+- **`-tzaile`** → продуктивная форма: *saltzailea* (продавец/продавщица), *suhiltzailea* (пожарный).
 
 Умение распознавать эти суффиксы поможет вам **угадывать** новые профессии без словаря.
 

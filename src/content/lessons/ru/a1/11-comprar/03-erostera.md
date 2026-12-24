@@ -34,7 +34,7 @@ exercises:
   explanation: '*Hartuko dut* — будущее время от *hartu* (брать/взять). Используется для подтверждения покупки.'
 - id: ex-erostera-fb1
   type: fill-in-blank
-  prompt: 'Чтобы спросить очередь: "Кто последний, пожалуйста?" → ___, mesedez?'
+  prompt: 'Чтобы занять очередь: "Кто последний, пожалуйста?" → ___, mesedez?'
   answers:
   - Azkena
   - azkena

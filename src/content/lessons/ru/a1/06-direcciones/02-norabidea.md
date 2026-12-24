@@ -5,7 +5,7 @@ code: 02-norabidea
 unit: 06-direcciones
 level: a1
 order: 2
-title: Как спросить дорогу
+title: Как объяснить дорогу
 estimatedMinutes: 10
 covers:
 - route-instructions

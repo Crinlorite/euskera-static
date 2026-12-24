@@ -119,13 +119,13 @@ exercises:
 | eraman | eramango dut | отнесу (это) |
 | erosi | erosiko dut | куплю (это) |
 
-## Мини-история: неделя Иратхе
+## Мини-история: неделя Ираче
 
-Прочитай это вымышленное расписание и обрати внимание на временные маркеры:
+Прочитайте это вымышленное расписание и обратите внимание на временные маркеры:
 
 > *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
-## Твоя очередь: три примера ответа
+## Ваша очередь: три примера ответа
 
 **Вопрос:** *Bihar zer egingo duzu?*
 
@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Культурная справка:** во многих местах ты увидишь вывески в стиле *"Asteburu honetan jaiak"* или *"Datorren ostiralean kontzertua"*. Временные маркеры, такие как *datorren* и *asteburu honetan*, встречаются как в разговоре, так и на любом информационном стенде в районе. Когда начинаешь узнавать их на слух, читать вывески на улице становится гораздо проще.
+> **Культурная справка:** во многих местах вы увидите вывески в стиле *"Asteburu honetan jaiak"* или *"Datorren ostiralean kontzertua"*. Временные маркеры, такие как *datorren* и *asteburu honetan*, встречаются как в разговоре, так и на любом информационном стенде в районе. Когда вы начинаете узнавать их на слух, читать вывески на улице становится гораздо проще.

@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Helburuzkoak — для чего и куда
+title: Helburuzkoak — для чего и зачем
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses
@@ -19,17 +19,17 @@ exercises:
   - Это приложение для изучения баскского
   - Это приложение, изучающее баскский
   answer: 2
-  explanation: '*-tzeko* = для + инфинитив: ikas**teko** = чтобы учить. (Да, как Kaixo 😄.)'
+  explanation: '*-tzeko* = чтобы + инфинитив: ikas**teko** = чтобы учить. (Да, как Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: С глаголами движения (*joan, etorri*), конструкция "a + инфинитив" — это…
+  prompt: С глаголами движения (*joan, etorri*) конструкция цели с инфинитивом — это…
   options:
   - -tzeko
   - -tzera
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'Движение + **-tzera**: *ikastera etorri naiz* (я пришёл учиться), *bazkaltzera noa* (иду есть).'
+  explanation: 'Движение + **-tzera**: *ikastera etorri naiz* (я пришёл учиться), *bazkaltzera noa* (иду обедать).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "\"Я пришёл помочь тебе\" = …"
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: учиться (с движением)
   - eu: bazkaltzera
-    es: есть (с движением)
+    es: обедать (с движением)
   - eu: erostera noa
     es: иду покупать
   - eu: bisitatzera etorri dira
@@ -96,7 +96,7 @@ exercises:
     es: Попрощаться
 ---
 
-Предпоследний урок уровня: выражение **цели** — для чего что-то служит и куда вы идёте. Два братских суффикса, одно очень чёткое правило их распределения.
+Предпоследний урок уровня: выражение **цели** — для чего что-то служит и зачем вы идёте. Два братских суффикса, одно очень чёткое правило их распределения.
 
 ## -TZEKO: "для" (цель, использование)
 
@@ -131,7 +131,7 @@ exercises:
 | Нет — это "для" | **-tzeko** | *Hau ikasteko da* |
 | Да — цель движения | **-tzera** | *Ikastera noa* |
 
-> Классическая ловушка: «иду покупать» в баскском — это НЕ будущее время, а движение: *erostera noa*. Настоящее будущее время вы уже знаете: *erosiko dut*.
+> Классическая ловушка: «иду покупать» в баскском — это НЕ будущее время, а движение: *erostera noa*. Собственно будущее время вы уже знаете: *erosiko dut*.
 
 ## Всё вместе (и со вчерашними временными конструкциями)
 

@@ -23,7 +23,7 @@ exercises:
   explanation: '*Ari du* с погодными явлениями = происходит ПРЯМО СЕЙЧАС: euria ari du (идёт дождь), elurra ari du (идёт снег).'
 - id: ex-a2-et4-mc2
   type: multiple-choice
-  prompt: 'В прогнозе говорится: "Bihar eguzkia aterako da". Что ждёт тебя завтра?'
+  prompt: 'В прогнозе говорится: "Bihar eguzkia aterako da". Что ждёт вас завтра?'
   options:
   - Дождь
   - Сильный ветер

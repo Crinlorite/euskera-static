@@ -77,7 +77,7 @@ exercises:
   - eu: gaizki
     es: плохо
   - eu: Nola zaude?
-    es: Как поживаете?
+    es: Как вы?
   - eu: Zer moduz zaude?
     es: Как дела?
 - id: ex-egon-mp

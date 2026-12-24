@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nzt-mc1
   type: multiple-choice
-  prompt: '«Я иду из Бильбао» будет:'
+  prompt: '«Я еду из Бильбао» будет:'
   options:
   - Bilbon nator
   - Bilbora nator
@@ -30,7 +30,7 @@ exercises:
   explanation: '"Etxe" + tik = "etxetik" (из дома, источник).'
 - id: ex-nzt-fb2
   type: fill-in-blank
-  prompt: Они идут из Мадрида = Madril___ datoz.
+  prompt: Они едут из Мадрида = Madril___ datoz.
   answers:
   - dik
   - etik

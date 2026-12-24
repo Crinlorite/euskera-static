@@ -50,7 +50,7 @@ exercises:
   - eu: irakurtzea
     es: чтение
   - eu: idaztea
-    es: писание
+    es: писательство / написание текстов
   - eu: sukaldatzea
     es: готовка
   - eu: bidaiatzea
@@ -66,7 +66,7 @@ exercises:
   - eu: margotzea
     es: рисование красками
   - eu: jostea
-    es: шитье
+    es: шитьё
   - eu: baratzea zaintzea
     es: уход за огородом
   - eu: denbora librea

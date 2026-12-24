@@ -55,7 +55,7 @@ exercises:
   - eu: Bilera dut
     es: У меня собрание
   - eu: Mikelekin geratu naiz
-    es: Я договорился/встретился с Mikel
+    es: Я договорился встретиться с Mikel
   - eu: Mikelekin geratuko naiz
     es: Я встречусь с Mikel
   - eu: Zer ordutan geratuko gara?
@@ -120,8 +120,8 @@ exercises:
 
 | Схема | Пример | Русский |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Я договорился/встретился с Egoitz |
-| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Я договорюсь/встречусь с Egoitz |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Я договорился встретиться с Egoitz |
+| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Я встречусь с Egoitz |
 
 > Суффикс `-ekin` присоединяется к имени. Если имя заканчивается на согласную, добавляется *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Если на гласную, добавляется *-rekin*: *Garazirekin, Anerekin*.
 
@@ -173,4 +173,4 @@ exercises:
 - *Ezin dut, gaixorik nago**elako**.* — Не могу, **потому что** я болен/больна.
 - *Ezin dut, amarekin egon behar duda**lako**.* — Не могу, **потому что** мне нужно быть с мамой.
 
-> **Культурная заметка:** в языковых школах (*euskaltegis*) и в формальной обстановке *hitzordua* используется для конкретных записей (к врачу, в парикмахерскую). Среди друзей естественнее использовать *geratu* + *-ekin*, без слова *hitzordua*, если только вы не хотите подчеркнуть, что это нечто официальное.
+> **Культурная заметка:** в языковых школах (*euskaltegiak*) и в формальной обстановке *hitzordua* используется для конкретных записей (к врачу, в парикмахерскую). Среди друзей естественнее использовать *geratu* + *-ekin*, без слова *hitzordua*, если только вы не хотите подчеркнуть, что это нечто официальное.

@@ -19,7 +19,7 @@ exercises:
   - Очень красивая
   - Слишком маленькая
   answer: 1
-  explanation: 'Суффикс *-egi* из урока 04 (*gehiegi/gutxiegi*), применённый к размеру: *handi***egi***a* = слишком большой; *txiki***egi***a* = слишком маленький.'
+  explanation: 'Суффикс *-egi* из раздела 04 (*gehiegi/gutxiegi*), применённый к размеру: *handi***egi***a* = слишком большой; *txiki***egi***a* = слишком маленький.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Вы хотите вернуть вещь и получить назад деньги. Вы говорите..."
@@ -50,7 +50,7 @@ exercises:
   prompt: Мне мало; я хочу обменять = *txikia geratzen zait;* ___ *nahi dut*.
   answers:
   - aldatu
-  explanation: '*Aldatu* = менять. *Geratzen zait* = мне подходит (NOR-NORI: вещь МНЕ).'
+  explanation: '*Aldatu* = менять. *Geratzen zait* = на мне сидит / оказывается мне (по размеру) (NOR-NORI: вещь МНЕ).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
@@ -108,7 +108,7 @@ exercises:
 >
 > *— Ez… **txikiegiak dira**. **42an baduzue**?*
 
-*Geratzen zait / zaizkizu* — чистый NOR-NORI: одежда (NOR) подходит МНЕ (NORI). Во множественном числе: *geratzen zaizkit* (подходят).
+*Geratzen zait / zaizkizu* — чистый NOR-NORI: одежда (NOR) оказывается мне мала, велика или впору (NORI: МНЕ). Во множественном числе: *geratzen zaizkit* (сидят на мне).
 
 ## Обмен и возврат
 
@@ -132,7 +132,7 @@ exercises:
 >
 > *— Primeran, eskerrik asko.*
 
-Обратите внимание на цепочку NOR-NORI-NORK: *itzuliko didazue* (вы мне вернёте), *itzuliko dizugu* (мы тебе вернём). Урок 03 в действии.
+Обратите внимание на цепочку NOR-NORI-NORK: *itzuliko didazue* (вы мне вернёте), *itzuliko dizugu* (мы тебе вернём). Раздел 03 в действии.
 
 ## Скидки и цены (весёлое повторение)
 

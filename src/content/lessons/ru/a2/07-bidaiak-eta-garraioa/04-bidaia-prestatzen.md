@@ -72,7 +72,7 @@ exercises:
   - eu: aseguru
     es: страховка
   - eu: prestatu
-    es: готовить
+    es: готовить / собирать
   - eu: sartu
     es: класть (внутрь)
   - eu: ahaztu

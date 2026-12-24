@@ -127,9 +127,9 @@ exercises:
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Я хочу отправить эту посылку в Памплону. Сколько это стоит?
 >
-> *— **Arrunta ala ziurtatua**?* — Обычное или заказное?
+> *— **Arrunta ala ziurtatua**?* — Обычной или заказной?
 >
-> *— Ziurtatua, mesedez. Garrantzitsua da.* — Заказным, пожалуйста. Это важно.
+> *— Ziurtatua, mesedez. Garrantzitsua da.* — Заказной, пожалуйста. Это важно.
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Отлично. Распишитесь здесь, пожалуйста.
 

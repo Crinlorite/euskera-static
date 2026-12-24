@@ -71,7 +71,7 @@ exercises:
 
 Самая простая и та, которую вы будете слышать чаще всего:
 
-> **partizipioa + ahal + вспомогательный глагол**
+> **причастие + ahal + вспомогательный глагол**
 
 | Русский | Баскский |
 |---|---|
@@ -97,7 +97,7 @@ exercises:
 | zuek | **dezakezue** | вы (это) можете |
 | haiek | **dezakete** | они (это) могут |
 
-> **partizipioa без окончания + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
+> **причастие без окончания + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
 
 ### Непереходные глаголы (NOR): *naiteke*
 
@@ -120,8 +120,8 @@ exercises:
 
 | Тип | Структура | Пример |
 |---|---|---|
-| Переходный | partizipio (без типичного конечного окончания) + *dezaket* и т.д. | *Liburua **irakur dezakezu*** (ты можешь прочитать книгу) |
-| Непереходный | partizipio (без типичного конечного окончания) + *naiteke* и т.д. | *Etor **zaitezke**?* (ты можешь прийти?) |
+| Переходный | причастие (без типичного конечного окончания) + *dezaket* и т.д. | *Liburua **irakur dezakezu*** (ты можешь прочитать книгу) |
+| Непереходный | причастие (без типичного конечного окончания) + *naiteke* и т.д. | *Etor **zaitezke**?* (ты можешь прийти?) |
 
 > **Основа глагола:** в ahalera причастие появляется в «усечённом» виде (это основа, или *aditzoina*): отпадает окончание *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а также *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); оканчивающиеся на *-n* не меняются (*jan → jan*, *egin → egin*). Это типичный формальный признак.
 
@@ -142,7 +142,7 @@ exercises:
 
 > *Ezin* стоит перед вспомогательным глаголом (как *ez*), а глагол — после: *ezin naiz joan*. Вспомогательный глагол — тот, что у основного глагола: *naiz* с *joan, etorri*; *dut* с *egin, ikusi*. Эта конструкция очень продуктивна.
 
-## В прошлом времени: *nezakeen / nintekeen / ezin nuen*
+## В прошедшем времени: *nezakeen / nintekeen / ezin nuen*
 
 | Форма | Значение |
 |---|---|

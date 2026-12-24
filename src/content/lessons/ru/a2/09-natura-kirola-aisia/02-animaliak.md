@@ -95,7 +95,7 @@ exercises:
 
 ## Дома
 
-| Русский | Euskera |
+| Русский | Баскский |
 |---|---|
 | Собака | *txakurra* |
 | Кошка | *katua* |
@@ -106,7 +106,7 @@ exercises:
 
 ## На хуторе (baserria)
 
-| Русский | Euskera |
+| Русский | Баскский |
 |---|---|
 | Корова | *behia* |
 | Овца / ягнёнок | *ardia / arkumea* |
@@ -115,11 +115,11 @@ exercises:
 | Курица / петух | *oiloa / oilarra* |
 | Осёл | *astoa* |
 
-> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — На хуторе у них есть коровы, овцы и куры. Каждое утро они берут молоко и яйца.
+> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — На хуторе у них есть коровы, овцы и куры. Каждое утро они получают молоко и собирают яйца.
 
 ## В лесу и в небе
 
-| Русский | Euskera |
+| Русский | Баскский |
 |---|---|
 | Кабан | *basurdea* |
 | Лиса | *azeria* |
@@ -133,7 +133,7 @@ exercises:
 >
 > *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — В Пиренеях снова есть медведи: мало, но они есть.
 
-## Разговор о твоём животном
+## Разговор о вашем животном
 
 > ***Animaliarik baduzu**?* — У тебя есть животные?
 >

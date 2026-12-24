@@ -136,7 +136,7 @@ exercises:
 |---|---|
 | Тебе полезно больше ходить | *Gehiago **ibiltzea** komeni zaizu* |
 | Полезно есть фрукты | *Fruta **jatea** komeni da* |
-| Тебе не полезно курить | *Erretzea **ez zaizu komeni*** |
+| Тебе не стоит курить | *Erretzea **ez zaizu komeni*** |
 
 ### Другие полезные формулы
 

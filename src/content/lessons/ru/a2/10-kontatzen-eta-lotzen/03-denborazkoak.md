@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: когда я был(а) маленьким(ой)
   - eu: bazkaldu aurretik
-    es: до еды
+    es: до обеда
   - eu: bazkaldu ondoren
-    es: после еды
+    es: после обеда
   - eu: lanera joan baino lehen
     es: перед тем как идти на работу
   - eu: afaldu eta gero
@@ -128,7 +128,7 @@ exercises:
 
 > *Bazkaldu **ondoren**, siesta txiki bat.* — После обеда — небольшая сиеста.
 >
-> *Lana bukatu **eta gero**, poteo bat?* — После окончания работы, пойдём на *poteo*?
+> *Lana bukatu **eta gero**, poteo bat?* — После окончания работы пойдём на *poteo*?
 
 ## Бонус: BITARTEAN (пока)
 

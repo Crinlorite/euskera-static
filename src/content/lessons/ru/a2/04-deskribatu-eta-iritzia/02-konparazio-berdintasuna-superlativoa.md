@@ -113,7 +113,7 @@ exercises:
 | Столько же денег, сколько у меня | *Nik **adina** diru* |
 | Столько же лет, сколько Анбото | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — У меня столько же лет, сколько у тебя.
+> *Zuk adina urte ditut.* — Мне столько же лет, сколько тебе.
 >
 > *Garazik nik beste irakurtzen du.* — Гарази читает столько же, сколько я.
 

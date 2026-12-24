@@ -28,7 +28,7 @@ exercises:
     es: банкомат
 - id: ex-dendak-mc1
   type: multiple-choice
-  prompt: Где ты покупаешь хлеб?
+  prompt: Где вы покупаете хлеб?
   options:
   - Harategian
   - Okindegian

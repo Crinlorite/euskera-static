@@ -79,7 +79,7 @@ exercises:
   - eu: igerilekua
     es: igeriketa
   - eu: itsasoa
-    es: arrauna (traineras)
+    es: arrauna (гребные лодки-трейнеры)
   - eu: errepidea
     es: txirrindularitza
   - eu: zelaia

@@ -42,7 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
-  explanation: '*Deskargatu* (или *jaitsi*, «спускать») = скачать. Используются оба варианта.'
+  explanation: '*Deskargatu* (или *jaitsi*, «спускаться, опускать») = скачать. Используются оба варианта.'
 - id: ex-a2-ge4-fc
   type: flashcards
   cards:
@@ -95,7 +95,7 @@ exercises:
 
 ## Устройства
 
-| Русский | Euskera |
+| Русский | Баскский |
 |---|---|
 | Компьютер | *ordenagailua* |
 | Ноутбук | *eramangarria* |
@@ -108,7 +108,7 @@ exercises:
 
 ## Сеть и аккаунты
 
-| Русский | Euskera |
+| Русский | Баскский |
 |---|---|
 | Сеть / интернет | *sarea / internet* |
 | Wi-Fi | *wifia* |
@@ -122,11 +122,11 @@ exercises:
 >
 > ***Pasahitza ahaztu dut** eta orain berri bat sortu behar dut. Berriro.* — Я забыл(а) пароль и теперь мне нужно создать новый. Опять.
 >
-> *Kontua sortzeko, **posta elektronikoa eta pasahitza** behar dituzu.* — Чтобы создать аккаунт, нужна электронная почта и пароль.
+> *Kontua sortzeko, **posta elektronikoa eta pasahitza** behar dituzu.* — Чтобы создать аккаунт, нужны электронная почта и пароль.
 
 ## Цифровые глаголы
 
-| Русский | Euskera |
+| Русский | Баскский |
 |---|---|
 | Включить / выключить | *piztu / itzali* |
 | Скачать | *deskargatu / jaitsi* |

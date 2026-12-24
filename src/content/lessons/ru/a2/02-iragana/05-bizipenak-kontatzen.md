@@ -37,7 +37,7 @@ exercises:
   prompt: Месяц назад я ездил(-а) в Доностию = *Duela hilabete Donostira joan* ___ .
   answers:
   - nintzen
-  explanation: 'Единичное действие в прошлом: *partizipioa + nintzen*.'
+  explanation: 'Единичное действие в прошлом: *причастие + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: познакомиться (с кем-то)
   - eu: oroitzapen
-    es: я помню
+    es: воспоминание
   - eu: bidaiatu
     es: путешествовать
   - eu: ezkondu
@@ -135,7 +135,7 @@ exercises:
 |---|---|
 | Я родился(-ась) в 1990 | *1990ean **jaio nintzen*** |
 | Я вырос(-ла) в Толосе | *Tolosan **hazi nintzen*** |
-| Я учил(-а) баскский язык | *Euskara **ikasi nuen*** |
+| Я выучил(-а) баскский язык | *Euskara **ikasi nuen*** |
 | Я начал(-а) работать в 22 года | *22 urterekin lanean **hasi nintzen*** |
 | Я познакомился(-ась) с Анбото | *Anboto **ezagutu nuen*** |
 | Я влюбился(-ась) | *Maitemindu **nintzen*** |

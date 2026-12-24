@@ -16,8 +16,8 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" означает…'
   options:
-  - pintxo
-  - бутерброд (багет)
+  - пинчо
+  - сэндвич
   - комбинированное блюдо
   - десерт
   answer: 1
@@ -34,7 +34,7 @@ exercises:
   explanation: В *Pintxo bat* слово *pintxoa* теряет окончание `-a` при использовании с *bat*; описание (*tortilla*) ставится в начале.
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plato combinado" на баскском = ___ ___.'
+  prompt: '"Комбинированное блюдо" на баскском = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu
@@ -49,7 +49,7 @@ exercises:
   cards:
     - { eu: "pintxoa", es: "пинчо (маленькая закуска)" }
     - { eu: "ogitartekoa", es: "сэндвич" }
-    - { eu: "plater konbinatua", es: "комплексное блюдо" }
+    - { eu: "plater konbinatua", es: "комбинированное блюдо" }
     - { eu: "errazioa", es: "порция" }
     - { eu: "tortilla pintxoa", es: "пинчо с тортильей" }
     - { eu: "gilda", es: "гильда (типичная закуска на шпажке)" }
@@ -65,24 +65,24 @@ exercises:
   type: match-pairs
   pairs:
     - { eu: "pintxoa", es: "пинчо" }
-    - { eu: "ogitartekoa", es: "бутерброд (багет)" }
+    - { eu: "ogitartekoa", es: "сэндвич" }
     - { eu: "plater konbinatua", es: "комбинированное блюдо" }
     - { eu: "errazioa", es: "порция" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "txorizoa", es: "чоризо" }
+    - { eu: "txistorra", es: "чисторра" }
     - { eu: "gazta", es: "сыр" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "тортилья" }
 ---
 
-Великая культура баскских баров строится вокруг трёх основных форматов: **pintxo** (маленькая закуска на стойке), **ogitarteko** (сэндвич) и **plater konbinatua** (комплексное блюдо). Зная, как заказывать их разновидности, вы сможете поесть где угодно.
+Великая культура баскских баров строится вокруг трёх основных форматов: **pintxo** (маленькая закуска на стойке), **ogitarteko** (сэндвич) и **plater konbinatua** (комбинированное блюдо). Зная, как заказывать их разновидности, вы сможете поесть где угодно.
 
 ## Три формата
 
-| Эускера | Русский | Размер |
+| Баскский | Русский | Размер |
 |---|---|---|
 | *pintxoa* | пинчо / тапас | маленький, на стойке |
 | *ogitartekoa* | сэндвич | средний, в хлебе |
-| *plater konbinatua* | комплексное блюдо | полноценный обед |
+| *plater konbinatua* | комбинированное блюдо | полноценный обед |
 | *errazioa* | порция | на компанию |
 
 > **Ogitarteko** буквально означает «то, что между хлебом»: *ogi* (хлеб) + *arte* (между) + *-ko*. Это обычный сэндвич, но приготовленный с хорошим баскским хлебом и щедрой начинкой.
@@ -91,7 +91,7 @@ exercises:
 
 Это самые распространённые начинки, которые вы увидите на доске в баре:
 
-| Эускера | Русский |
+| Баскский | Русский |
 |---|---|
 | *tortilla* | тортилья (картофельная) |
 | *txistorra* | чисторра |
@@ -109,7 +109,7 @@ exercises:
 - *Tortilla **pintxo bat**, mesedez.* — Один пинчо с тортильей, пожалуйста.
 - *Gazta **ogitartekoa**, mesedez.* — Сэндвич с сыром, пожалуйста.
 - *Txistor **errazio bat** hartuko dugu.* — Мы возьмём порцию чисторры.
-- *Ogitarteko **mistoa**, mesedez.* — Смешанный сэндвич, пожалуйста.
+- *Ogitarteko **mistoa**, mesedez.* — Сэндвич «миксто» (с ветчиной и сыром), пожалуйста.
 
 > Когда вы заказываете на компанию, используйте **dugu** («у нас есть / мы берём») или **hartuko dugu** («мы возьмём»). В компании очень распространено заказывать несколько порций на всех.
 
@@ -133,13 +133,13 @@ exercises:
 >
 > — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Я возьму порцию сыра и бокал красного вина.
 >
-> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — А я — комплексное блюдо: яйца, чоризо и картофель фри.
+> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — А я — комбинированное блюдо: яйца, чоризо и картофель фри.
 >
 > — *Bale, hiru eskaera dira.* — Хорошо, всего три заказа.
 
 ## Оплата
 
-- **Pagatzera!** — Платить!
+- **Pagatzera!** — Идём платить! / Пора платить!
 - **Niri tokatzen zait.** — Моя очередь платить.
 - **Nik gonbidatzen zaitut.** — Я угощаю.
 - **Erdi bana.** — Пополам, каждый по половине. (разделить счёт)

@@ -52,7 +52,7 @@ exercises:
     - { eu: "Ez dago ogirik", es: "Хлеба нет" }
     - { eu: "Esnerik badaukazue?", es: "У вас есть молоко?" }
     - { eu: "Bai, badago", es: "Да, есть" }
-    - { eu: "Ez, ez dago", es: "Нет, нету" }
+    - { eu: "Ez, ez dago", es: "Нет, (этого) нет" }
     - { eu: "Erosketak egitera noa", es: "Я иду за покупками" }
     - { eu: "barazkiak", es: "овощи" }
     - { eu: "frutak", es: "фрукты" }

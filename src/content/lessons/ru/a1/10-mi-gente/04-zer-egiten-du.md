@@ -37,7 +37,7 @@ exercises:
     - "mekanikaria"
     - "zerbitzaria"
   answer: 1
-  explanation: "Если человек работает в euskaltegi, то, скорее всего, он/она преподаватель (irakaslea)."
+  explanation: "Если человек работает в эускальтеги, то, скорее всего, он/она преподаватель (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Ему/ей 40 лет = Berrogei urte ___.
@@ -130,7 +130,7 @@ exercises:
 
 ## Семейное положение (полезная лексика)
 
-| Euskera | Русский |
+| Баскский | Русский |
 |---|---|
 | *ezkonduta dago* | женат / замужем |
 | *ezkongabea da* | холост / не замужем |

@@ -22,7 +22,7 @@ exercises:
   - Я купил(а) подарок с другом
   - Я купил(а) подарок из-за друга
   answer: 1
-  explanation: 'Суффикс *-rentzat* — это дательный падеж назначения: «для X». *Lagunarentzat* = для друга.'
+  explanation: 'Суффикс *-rentzat* — это падеж назначения (дестинатив): «для X». *Lagunarentzat* = для друга.'
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Что означает "Bilboraino joan zen"?
@@ -79,7 +79,7 @@ exercises:
 
 Этот обобщающий урок рассматривает **четыре новых склонения**, которые уровень A2 добавляет к набору падежей A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Именно они встречаются на любом экзамене уровня A2 и дополняют «розу» падежей баскского языка.
 
-## NORENTZAT — для кого (дательный назначения)
+## NORENTZAT — для кого (падеж назначения / дестинатив)
 
 > **-(r)entzat** с определённым существительным
 
@@ -128,7 +128,7 @@ exercises:
 | К горе / В сторону горы | *mendi**rantz*** |
 | К дому / В сторону дома | *etxe**rantz*** |
 | На юг / В сторону юга | *hego**rantz*** |
-| К тебе / В твою сторону | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| К тебе / В твою сторону | *zu**ganantz*** (с людьми суффикс *-rantz* ставится после *-gan-*, как в *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Я направился к дому.
 >
