@@ -1,6 +1,5 @@
 {
-  "_attn_implementation_autoset": true,
-  "_name_or_path": "zuazo/whisper-tiny-eu",
+  "_name_or_path": "openai/whisper-tiny",
   "activation_dropout": 0.0,
   "activation_function": "gelu",
   "apply_spec_augment": false,
@@ -41,8 +40,9 @@
   "num_mel_bins": 80,
   "pad_token_id": 50257,
   "scale_embedding": false,
-  "transformers_version": "4.46.3",
-  "use_cache": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.49.0.dev0",
+  "use_cache": false,
   "use_weighted_layer_sum": false,
   "vocab_size": 51865
 }

@@ -15,14 +15,16 @@
   import audioManifest from '../../data/audio-eu.json';
   import { t, tf } from '../../i18n/ui';
   import type { LocaleCode } from '../../i18n/config';
+  import { MODELO, entendidas, hayVoz, limpiaModelos, palabras, veredicto } from '../../lib/gimnasio.mjs';
 
   export let locale: LocaleCode = 'es';
 
   const M = audioManifest as Record<string, string>;
-  // whisper-tiny FINE-TUNED en euskera (zuazo, Common Voice 13, Apache-2.0):
-  // el A/B del 06-ago sobre 115 clips propios bajó el WER≈78% del tiny
-  // genérico a ≈43% con el MISMO peso de descarga.
-  const MODEL_BASE = '/models/whisper-tiny-eu';
+  // whisper-tiny afinado en euskera (xezpeleta, Apache-2.0; ver LICENCIA.txt en su
+  // carpeta). Sustituye al de zuazo con el mismo peso y la misma espera. Medido el
+  // 24-dic-2026 con 200 frases al azar del banco, bien dichas: enteras por buenas,
+  // del 45 al 73 %. Con hablantes nativos y frases más largas, del 11 al 33 %.
+  const MODEL_BASE = `/models/${MODELO}`;
   const DECODER_URL = `${MODEL_BASE}/onnx/decoder_model_merged_uint8.onnx`;
 
   type Phase = 'idle' | 'loading' | 'ready' | 'recording' | 'thinking' | 'result' | 'error';
@@ -65,9 +67,6 @@
   let recSrc: MediaStreamAudioSourceNode | null = null;
   let pcmChunks: Float32Array[] = [];
 
-  const norm = (s: string) =>
-    s.normalize('NFD').toLowerCase().split(/\s+/).map((w) => w.replace(/[^a-z0-9ñ]/g, '')).filter(Boolean);
-
   async function primeCache() {
     // transformers.js busca en SU caché ('transformers-cache') con la URL
     // ABSOLUTA como clave — sembrar exactamente ahí o el motor re-descarga
@@ -96,6 +95,8 @@
     phase = 'loading';
     errMsg = '';
     try {
+      // El modelo anterior se borra ANTES de bajar el nuevo: que no ocupen los dos a la vez.
+      await limpiaModelos(caches).catch(() => 0);
       await primeCache();
       loadMsg = t(locale, 'gym.load.start');
       const t2 = await import('@huggingface/transformers');
@@ -115,11 +116,13 @@
       const wasmFlags = t2.env.backends.onnx.wasm;
       if (!wasmFlags) throw new Error('onnxruntime: sin backend WASM');
       wasmFlags.wasmPaths = '/ort/';
-      transcriber = await t2.pipeline('automatic-speech-recognition', 'whisper-tiny-eu', {
+      transcriber = await t2.pipeline('automatic-speech-recognition', MODELO, {
         dtype: { encoder_model: 'q8', decoder_model_merged: 'uint8' },
         device: 'wasm',
       });
       phase = 'ready';
+      // Y la copia que haya hecho un service worker antiguo mientras se bajaba.
+      void limpiaModelos(caches).catch(() => 0);
     } catch (e) {
       errMsg = `${e}`.slice(0, 200);
       phase = 'error';
@@ -223,11 +226,16 @@
     try {
       if (raw.length < rate * 0.3) throw new Error(t(locale, 'gym.err.short'));
       const mono = await resampleTo16k(raw, rate);
-      const out = await transcriber(mono, { language: 'basque', task: 'transcribe' });
+      if (!hayVoz(mono)) {
+        heard = '';
+        hits = palabras(target).map(() => false);
+        phase = 'result';
+        return;
+      }
+      // Tope de texto: las frases son cortas y sin él, con ruido, no acaba nunca.
+      const out = await transcriber(mono, { language: 'basque', task: 'transcribe', max_new_tokens: 60 });
       heard = (out?.text ?? '').trim();
-      const tw = norm(target);
-      const hw = new Set(norm(heard));
-      hits = tw.map((w) => hw.has(w) || [...hw].some((h) => h.length > 2 && (w.includes(h) || h.includes(w))));
+      hits = entendidas(target, heard);
       phase = 'result';
     } catch (e) {
       errMsg = tf(locale, 'gym.err.analyze', `${e}`.slice(0, 120));
@@ -246,12 +254,7 @@
   }
 
   $: nOk = hits.filter(Boolean).length;
-  $: verdict =
-    hits.length === 0 ? '' :
-    nOk === hits.length ? t(locale, 'gym.v.all') :
-    nOk >= Math.ceil(hits.length * 0.6) ? t(locale, 'gym.v.most') :
-    nOk > 0 ? t(locale, 'gym.v.some') :
-    t(locale, 'gym.v.none');
+  $: verdict = hits.length === 0 ? '' : t(locale, `gym.v.${veredicto(hits)}`);
 
   onDestroy(() => { refAudio?.pause(); if (myUrl) URL.revokeObjectURL(myUrl); });
 </script>
@@ -298,6 +301,7 @@
           </p>
           <p class="score">{tf(locale, 'gym.score', nOk, hits.length)} · {verdict}</p>
           {#if heard}<p class="heard">{tf(locale, 'gym.heard', heard)}</p>{/if}
+          {#if nOk < hits.length}<p class="fine">{t(locale, 'gym.v.note')}</p>{/if}
         </div>
       {/if}
     </div>
@@ -326,7 +330,8 @@
   .result { display: grid; gap: var(--s-2); }
   .words { display: flex; gap: var(--s-2); flex-wrap: wrap; font-size: 1.2rem; font-weight: 700; margin: 0; }
   .words .ok { color: var(--c-green-strong); }
-  .words .ko { color: var(--c-red-strong); text-decoration: underline wavy; }
+  /* Sin rojo: puede ser el reconocedor el que no ha entendido. */
+  .words .ko { color: var(--c-text-muted); text-decoration: underline dashed; text-underline-offset: 0.25em; }
   .score { margin: 0; }
   .heard { color: var(--c-text-muted); font-style: italic; font-size: 0.9rem; margin: 0; }
 </style>

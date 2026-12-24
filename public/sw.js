@@ -85,6 +85,10 @@ self.addEventListener('fetch', (event) => {
   // Solo same-origin — no cacheamos third-party (CF analytics, etc.)
   if (url.origin !== self.location.origin) return;
 
+  // El reconocedor de voz del gimnasio (40 MB) lo guarda el propio motor en su
+  // caché: archivarlo aquí también ocupaba el doble en el dispositivo.
+  if (url.pathname.startsWith('/models/whisper')) return;
+
   // Astro-built assets son immutable por hash → cache-first
   const isImmutableAsset =
     url.pathname.startsWith('/_astro/') ||

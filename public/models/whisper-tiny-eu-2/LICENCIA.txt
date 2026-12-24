@@ -1,0 +1,4 @@
+Reconocedor de voz en euskera del gimnasio de pronunciación de Kaixo.
+Modelo: xezpeleta/whisper-tiny-eu (huggingface.co/xezpeleta/whisper-tiny-eu), licencia Apache 2.0, derivado de openai/whisper-tiny.
+Cambios: convertido a ONNX, cuantizado a 8 bits y con el decodificador partido en dos ficheros.
+Licencia: https://www.apache.org/licenses/LICENSE-2.0
