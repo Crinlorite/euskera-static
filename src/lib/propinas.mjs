@@ -135,7 +135,7 @@ export const TEXTOS = {
   },
   it: {
     titulo: 'Sostieni Kaixo',
-    texto: 'Kaixo è gratuita e lo resterà. Se vuoi, puoi lasciare una mancia: non sblocca nulla.',
+    texto: 'Kaixo è gratuito e lo resterà. Se vuoi, puoi lasciare una mancia: non sblocca nulla.',
     pequena: 'Mancia piccola', mediana: 'Mancia media', grande: 'Mancia grande',
     gracias: 'Eskerrik asko! Grazie per il tuo sostegno.',
     pendiente: 'Pagamento in sospeso: verrà completato quando lo store lo confermerà.',
