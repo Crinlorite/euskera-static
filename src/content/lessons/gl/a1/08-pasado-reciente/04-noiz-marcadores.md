@@ -59,7 +59,7 @@ exercises:
   - eu: bihar
     es: mañá
   - eu: etzi
-    es: pasado mañá
+    es: pasadomañá
   - eu: gaur goizean
     es: esta mañá
   - eu: gaur arratsaldean

@@ -14,7 +14,7 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-    - { eu: "bakarrik", es: "solo/a" }
+    - { eu: "bakarrik", es: "só/soa" }
     - { eu: "lagunarekin", es: "co/coa amigo/a" }
     - { eu: "gurasoekin", es: "cos pais" }
     - { eu: "bikotekidearekin", es: "coa parella" }

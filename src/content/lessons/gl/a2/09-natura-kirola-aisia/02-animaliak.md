@@ -42,7 +42,7 @@ exercises:
   answers:
   - kantu
   - kanta
-  explanation: '*Kantu egin* (o *kanta egin*) = cantar. *Txoriek… dute*: ergativo plural — os paxaros fan canto.'
+  explanation: '*Kantu egin* (ou *kanta egin*) = cantar. *Txoriek… dute*: ergativo plural — os paxaros fan canto.'
 - id: ex-a2-na2-fc
   type: flashcards
   cards:

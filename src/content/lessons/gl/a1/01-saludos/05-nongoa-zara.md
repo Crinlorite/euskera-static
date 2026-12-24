@@ -29,7 +29,7 @@ exercises:
   answers:
   - Bilbokoa
   - bilbokoa
-  explanation: O sufixo "-ko" indica procedencia/pertenencia; co "-a" do artigo queda "-koa".
+  explanation: O sufixo "-ko" indica procedencia/pertenza; co "-a" do artigo queda "-koa".
 - id: ex-05-nz-fb2
   type: fill-in-blank
   prompt: Vivo en Donostia = Donostia___ bizi naiz.

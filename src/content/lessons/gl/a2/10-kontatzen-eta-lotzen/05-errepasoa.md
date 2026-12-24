@@ -61,7 +61,7 @@ exercises:
   prompt: REPASO · Viñemos celebrar o teu aniversario = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
-  explanation: 'Movimiento (etorri) + finalidad = -tzera: ospatzera etorri gara. A lección de onte, ao servizo da festa.'
+  explanation: 'Movemento (etorri) + finalidade = -tzera: ospatzera etorri gara. A lección de onte, ao servizo da festa.'
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:

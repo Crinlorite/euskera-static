@@ -67,7 +67,7 @@ exercises:
   - eu: bateria gabe geratu naiz
     es: quedei sen batería
   - eu: gero deituko dizut
-    es: chámocho logo
+    es: chámote logo
   - eu: nor da?
     es: quen é?
   - eu: une batez
@@ -86,7 +86,7 @@ exercises:
   - eu: Mezu bat utziko diot
     es: Heille deixar unha mensaxe
   - eu: Gero deituko dizut
-    es: Chámocho logo
+    es: Chámote logo
 ---
 
 Falar por teléfono noutro idioma impón — non ves a cara, non hai xestos. Por iso esta lección é **pura fórmula feita**: frases fixas que funcionan sempre, da chamada formal ao audio de WhatsApp.
@@ -127,7 +127,7 @@ Fíxate: *esan behar diot* (teño que lle dicir), *esango diot* (heille dicir), 
 | Cortouse | *Deia moztu da* |
 | Número trabucado | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdoa, óese mal. Estou no ascensor — chámocho logo!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdoa, óese mal. Estou no ascensor — chámote logo!
 
 ## Mensaxes (gaur egungo bizitza)
 

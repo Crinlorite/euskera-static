@@ -148,7 +148,7 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 - **Zeharkatu zebra-bidea.** — Cruza o paso de peóns.
 - **Igo eskailerak eta sartu eraikinean.** — Sobe as escaleiras e entra no edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa a costa, e logo xira á dereita.
-- **Egin atzera; gehiegi joan zara.** — Volve atrás; pasáchesche.
+- **Egin atzera; gehiegi joan zara.** — Volve atrás; pasácheste.
 
 ## Pedir e dar indicacións
 
@@ -160,4 +160,4 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Si, moi preto. Cinco minutos a pé.
 
-> **Truco:** moitas indicacións seguen un padrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Se memorizas o padrón, podes encadear instrucións longas combinando pezas.
+> **Truco:** moitas indicacións seguen un patrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Se memorizas o patrón, podes encadear instrucións longas combinando pezas.

@@ -89,7 +89,7 @@ Para A2 expresar a opinión é unha das **competencias clave**. Esta lección d�
 
 ## Abrir unha opinión
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | Creo que… | *Uste dut...* |
 | Paréceme que… | *Iruditzen zait...* |
@@ -127,7 +127,7 @@ Cando a opinión introduce outra frase, o verbo subordinado leva o sufixo **-(e)
 
 Cando dis "**non creo que** + verbo", o sufixo do subordinado cambia a **-enik**:
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | Non creo que sexa bo | *Ez dut uste ona **denik*** |
 | Non creo que veñan | *Ez dut uste etorriko **direnik*** |
@@ -139,7 +139,7 @@ Cando dis "**non creo que** + verbo", o sufixo do subordinado cambia a **-enik**
 
 Estas estruturas combinan adxectivo + *da* + frase con -ela:
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | Está claro que… | *Argi dago + -(e)la* |
 | É importante que… | *Garrantzitsua da + -tzea* |
@@ -160,10 +160,10 @@ Para expresar a **causa** ("porque"), tes dúas vías:
 
 > **verbo + -lako**
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | Porque veu | *Etorri **delako*** |
-| Porque teño fame | *Goseak nagoelako* (o *gose naizelako*) |
+| Porque teño fame | *Goseak nagoelako* (ou *gose naizelako*) |
 | Porque é importante | *Garrantzitsua **delako*** |
 | Porque non me gusta | *Ez zaidalako gustatzen* |
 
@@ -173,7 +173,7 @@ Para expresar a **causa** ("porque"), tes dúas vías:
 
 ### Conxunción *zeren* (ao principio da frase)
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | Porque é importante | *…, **zeren** garrantzitsua baita* |
 | …, xa que veu | *…, **zeren** etorri baita* |
@@ -192,7 +192,7 @@ Para expresar a **causa** ("porque"), tes dúas vías:
 
 ## Estruturas útiles en lista
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | Penso que é importante | *Garrantzitsua **dela** uste dut* |
 | Sei que ten razón | *Arrazoia **duela** badakit* |

@@ -79,7 +79,7 @@ exercises:
   - eu: igerilekua
     es: igeriketa
   - eu: itsasoa
-    es: arrauna (traineras)
+    es: arrauna (traiñeiras)
   - eu: errepidea
     es: txirrindularitza
   - eu: zelaia
@@ -108,7 +108,7 @@ Segunda parada da unidade: **o deporte** — o de facer e o de ver. E en Euskal 
 | Deporte | Que é |
 |---|---|
 | *pilota* | a pelota vasca, no *frontoia* |
-| *arrauna* | o remo — as *traineras* e a bandeira da Concha |
+| *arrauna* | o remo — as *traiñeiras* e a bandeira da Concha |
 | *herri kirolak* | deporte rural: *aizkora* (machado), *harri-jasotzea* (pedra), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — O sábado hai partido de pelota no frontón da vila.
@@ -121,7 +121,7 @@ Segunda parada da unidade: **o deporte** — o de facer e o de ver. E en Euskal 
 >
 > ***Igeri badakizu**?* — Sabes nadar? (habilidades con *jakin*: *igeri dakit*, *dantzan dakit*…)
 >
-> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — De novo xogaba ao fútbol; agora só velo.
+> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — De mozo xogaba ao fútbol; agora só velo.
 
 ## O partido
 

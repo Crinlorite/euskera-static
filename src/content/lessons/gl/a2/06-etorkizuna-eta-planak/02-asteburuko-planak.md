@@ -94,7 +94,7 @@ exercises:
   - eu: herenegun
     es: antonte
   - eu: etzi
-    es: pasado mañá
+    es: pasadomañá
   - eu: joan den astean
     es: a semana pasada
   - eu: datorren astean
@@ -123,7 +123,7 @@ Xa sabes construír o futuro. Agora toca **usalo para o que serve de verdade no 
 
 > ***Zer egingo duzu** asteburuan?* — Que farás a fin de semana?
 
-Y as súas respostas típicas:
+E as súas respostas típicas:
 
 > *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — O sábado irei ao monte e o domingo quedarei na casa, tranquilo.
 >

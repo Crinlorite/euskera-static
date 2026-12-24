@@ -33,7 +33,7 @@ exercises:
   - Nire
 - id: ex-pos-mc1
   type: multiple-choice
-  prompt: Como se di "nosa casa" en éuscaro?
+  prompt: Como se di "a nosa casa" en éuscaro?
   options:
   - nire etxea
   - zure etxea

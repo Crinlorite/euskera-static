@@ -70,7 +70,7 @@ exercises:
   - eu: bihar
     es: mañá
   - eu: etzi
-    es: pasado mañá
+    es: pasadomañá
   - eu: gaur arratsaldean
     es: esta tarde
   - eu: libre nago
@@ -108,7 +108,7 @@ Unha resposta natural usaría o día + futuro:
 | Verbo | Forma futura | Galego |
 |---|---|---|
 | joan | joango naiz/da | irei, irá |
-| etorri | etorriko naiz/da | viréi, virá |
+| etorri | etorriko naiz/da | virei, virá |
 | egon | egongo naiz | estarei |
 | izan | izango da | será / haberá |
 | ikusi | ikusiko dut | (o) verei |
@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Nota cultural:** en moitos sitios verás carteis do estilo *"Asteburu honetan jaiak"* o *"Datorren ostiralean kontzertua"*. Os marcadores temporais como *datorren* e *asteburu honetan* aparecen tanto na conversa como en calquera panel informativo do barrio. Cando o oído os recoñece, ler a rúa vólvese moito máis fácil.
+> **Nota cultural:** en moitos sitios verás carteis do estilo *"Asteburu honetan jaiak"* ou *"Datorren ostiralean kontzertua"*. Os marcadores temporais como *datorren* e *asteburu honetan* aparecen tanto na conversa como en calquera panel informativo do barrio. Cando o oído os recoñece, ler a rúa vólvese moito máis fácil.

@@ -109,7 +109,7 @@ Saber o futuro está moi ben, pero a vida social pide algo máis concreto: **con
 |---|---|
 | Queres cear comigo? | *Nirekin afaldu **nahi duzu**?* |
 | Por que non imos ao cine? | ***Zergatik ez** goaz zinemara?* |
-| Apéceche un café? | *Kafe bat **hartuko dugu**?* |
+| Apetéceche un café? | *Kafe bat **hartuko dugu**?* |
 | Convídote | ***Gonbidatzen zaitut*** |
 | Convido eu (pago eu) | ***Nire kontu*** |
 

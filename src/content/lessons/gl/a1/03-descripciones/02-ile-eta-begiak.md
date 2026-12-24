@@ -156,7 +156,7 @@ Para dicir "que leva X" ou "con X", o éuscaro ten un sufixo moi produtivo: **-d
 | *biboteduna* | con bigote |
 | *burusoila* | calvo (literalmente "cabeza pelada") |
 
-Estes si que van con **izan**, porque describen unha calidade como un adxectivo:
+Estes si que van con **izan**, porque describen unha cualidade como un adxectivo:
 
 - *Hura biboteduna da.* — El leva bigote.
 - *Nire aitona burusoila da.* — O meu avó é calvo.
@@ -169,4 +169,4 @@ Un retrato típico mestura varias estruturas:
 >
 > Maialen é baixiña e delgada. Ten o pelo roxo e rizado. Ten os ollos verdes. Leva lentes.
 
-Fíxate como se reparte: **izan** para calidades xerais (*txikia da*), **ukan** para pelo/ollos (*ile … du*, *begi … ditu*), e *-dun*-a outra vez con **izan** para os accesorios.
+Fíxate como se reparte: **izan** para cualidades xerais (*txikia da*), **ukan** para pelo/ollos (*ile … du*, *begi … ditu*), e *-dun*-a outra vez con **izan** para os accesorios.

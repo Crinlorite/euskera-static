@@ -5,7 +5,7 @@ code: 05-izan-vs-egon
 unit: 03-descripciones
 level: a1
 order: 5
-title: Izan vs egon (calidade vs estado)
+title: Izan vs egon (cualidade vs estado)
 estimatedMinutes: 11
 covers:
 - izan-vs-egon
@@ -21,7 +21,7 @@ exercises:
   - Maialen pozik dago
   - Maialen alaia dago
   answer: 1
-  explanation: Calidade estable → *izan* + adxectivo con `-a`.
+  explanation: Cualidade estable → *izan* + adxectivo con `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
   prompt: "Para dicir \"Hoxe Maialen está alegre / contenta (é un estado)\" usamos…"
@@ -37,7 +37,7 @@ exercises:
   prompt: Meu pai é nervioso (é así) = Nire aita urduria ___.
   answers:
   - da
-  explanation: 'Calidade → *izan*: *da*.'
+  explanation: 'Cualidade → *izan*: *da*.'
 - id: ex-ive-fb2
   type: fill-in-blank
   prompt: Hoxe meu pai está nervioso (estado de hoxe) = Gaur nire aita urduri ___.
@@ -54,7 +54,7 @@ exercises:
   type: flashcards
   cards:
   - eu: Nolakoa zara?
-    es: Como es? (calidade)
+    es: Como es? (cualidade)
   - eu: Nola zaude?
     es: Como estás? (estado)
   - eu: alaia naiz
@@ -85,7 +85,7 @@ exercises:
   - eu: urduri nago
     es: estou nerviosa (agora)
   - eu: ona da
-    es: é bo (calidade)
+    es: é bo (cualidade)
   - eu: ondo dago
     es: está ben (estado)
 ---
@@ -96,14 +96,14 @@ Esta é probablemente a distinción máis escorregadiza do A1 en éuscaro. Como 
 
 | Cando falas de… | Verbo | O adxectivo leva `-a` |
 |---|---|---|
-| **Como é alguén sempre** (calidade, descrición) | **izan** | si (*alaia*, *altua*) |
+| **Como é alguén sempre** (cualidade, descrición) | **izan** | si (*alaia*, *altua*) |
 | **Como está agora** (estado, momento) | **egon** | non nas palabras de estado (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemplos en pares
 
-Mira como cambia a palabra elixida segundo fales de calidade ou de estado:
+Mira como cambia a palabra elixida segundo fales de cualidade ou de estado:
 
-| Calidade (izan) | Estado (egon) |
+| Cualidade (izan) | Estado (egon) |
 |---|---|
 | *Alaia da.* (É alegre, así é) | *Pozik dago.* (Está contenta) |
 | *Urduria naiz.* (Son nerviosa de carácter) | *Urduri nago.* (Estou nerviosa hoxe) |

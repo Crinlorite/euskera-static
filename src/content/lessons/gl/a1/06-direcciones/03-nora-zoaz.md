@@ -54,7 +54,7 @@ exercises:
   prompt: Que quere dicir "Zertara zoaz tabernara?"
   options:
   - Quen vai ao bar?
-  - De que bar ves?
+  - De que bar vés?
   - A que vas ao bar?
   - Onde está o bar?
   answer: 2
@@ -124,9 +124,9 @@ O **caso NORA** (tamén chamado *adlativo*) marca **o destino** dun movemento: c
 
 ## O sufixo: -ra
 
-Para responder, engadimos **`-ra`** ao lugar de destino. O padrón adáptase segundo como remate a palabra:
+Para responder, engadimos **`-ra`** ao lugar de destino. O patrón adáptase segundo como remate a palabra:
 
-| Final do lugar | Padrón | Exemplo |
+| Final do lugar | Patrón | Exemplo |
 |---|---|---|
 | -a (orgánica, *eskola*) | + ra | eskola → **eskolara** |
 | Vogal sen -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
@@ -146,7 +146,7 @@ Para responder, engadimos **`-ra`** ao lugar de destino. O padrón adáptase seg
 | Madril | **Madrilera** | *Madrilera doaz.* — Van a Madrid. |
 | mendi (monte) | **mendira** | *Mendira goaz larunbatean.* — Imos ao monte o sábado. |
 
-> **Mini-truco:** *non* → *nora* seguen o mesmo padrón que *kale-an* → *kale-ra*. Se sabes formar *Bilbon* (en Bilbao), xa sabes formar *Bilbora* (a Bilbao): cambia *-n* por *-ra*. Se sabes formar *Madrilen*, sabes formar *Madrilera*. Ollo con *Iruñea*: o seu *-a* final é o artigo e pérdese ante *-ra*: *Iruñean*, pero *Iruñera*.
+> **Mini-truco:** *non* → *nora* seguen o mesmo patrón que *kale-an* → *kale-ra*. Se sabes formar *Bilbon* (en Bilbao), xa sabes formar *Bilbora* (a Bilbao): cambia *-n* por *-ra*. Se sabes formar *Madrilen*, sabes formar *Madrilera*. Ollo con *Iruñea*: o seu *-a* final é o artigo e pérdese ante *-ra*: *Iruñean*, pero *Iruñera*.
 
 ## Zertara? — "A que?"
 
@@ -159,7 +159,7 @@ Para preguntar **a que** vas (con que obxectivo), úsase **Zertara zoaz?** e res
 | *Zertara goaz mendira?* | *Ibiltzera.* — A andar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nadar. |
 
-> **Padrón:** *(raíz del verbo: el participio sin -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "a + infinitivo" do galego.
+> **Patrón:** *(raíz do verbo: o participio sen -i, -tu ou -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "a + infinitivo" do galego.
 
 ## Mini-conversa
 
@@ -185,7 +185,7 @@ Os demostrativos tamén teñen a súa forma NORA:
 | hor | **horra** | cara a aí |
 | han | **hara** | cara a alí |
 
-- **Hona zatoz?** — Ves aquí?
+- **Hona zatoz?** — Vés aquí?
 - **Hara doaz.** — Van cara a alí.
 
 > **Recordatorio importante:** confunde a moita xente ao principio: *etxean* (na casa) ≠ *etxera* (á casa) ≠ *etxetik* (da casa, lección 04). As tres parécense porque todas falan da "casa", pero a información é totalmente distinta. Marca mentalmente: **NON = -an (estar)**, **NORA = -ra (ir)**, **NONDIK = -tik (vir, lección 4)**.

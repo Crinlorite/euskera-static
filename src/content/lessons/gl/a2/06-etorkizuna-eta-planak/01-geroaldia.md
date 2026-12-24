@@ -158,4 +158,4 @@ Fíxate: *izan* serve para **ser** e para **ter** — distíngueo o auxiliar (*i
 
 ## Truco de estudo
 
-O futuro éuscaro é como o "vou + verbo" do galego nun sentido: **non necesitas aprender conxugacións novas**, só a peza *-ko/-go*. Se dúbidas, pensa no participio (que xa o sabes do pasado: *erosi dut* = compreino) e pégalle o sufixo: *erosiko dut*.
+O futuro éuscaro é como o "vou + verbo" do galego nun sentido: **non necesitas aprender conxugacións novas**, só a peza *-ko/-go*. Se dubidas, pensa no participio (que xa o sabes do pasado: *erosi dut* = compreino) e pégalle o sufixo: *erosiko dut*.

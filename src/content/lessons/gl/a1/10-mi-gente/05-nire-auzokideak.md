@@ -118,7 +118,7 @@ Para cada veciño, segue sempre estas pezas. Se as tes, a descrición constrúes
 | *isila* | calado/a |
 | *berritsua* | falangueiro/a |
 | *zaratatsua* | ruidoso/a |
-| *zakarra* | borde / brusco |
+| *zakarra* | antipático / brusco |
 | *jakintsua* | sabio/a |
 
 ## Texto modelo

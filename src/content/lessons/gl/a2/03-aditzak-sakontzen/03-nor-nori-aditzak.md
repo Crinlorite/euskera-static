@@ -82,9 +82,9 @@ exercises:
     es: pasoume
 ---
 
-Os verbos **NOR-NORI** son aqueles nos que algo (NOR) "lle ocorre a alguén" (NORI). O suxeito gramatical é **a cousa**, non a persoa — exactamente como *gustar* en galego: *góstame o cine* (a min gústame el, o cine).
+Os verbos **NOR-NORI** son aqueles nos que algo (NOR) "lle ocorre a alguén" (NORI). O suxeito gramatical é **a cousa**, non a persoa — exactamente como *gustar* en galego: *gústame o cine* (a min gústame el, o cine).
 
-En A1 xa viches *gustatzen zait*. En A2 amplías o padrón a outros verbos moi útiles.
+En A1 xa viches *gustatzen zait*. En A2 amplías o patrón a outros verbos moi útiles.
 
 ## As formas do auxiliar NOR-NORI presente
 
@@ -93,7 +93,7 @@ Para NOR singular:
 | NORI | Forma | Galego |
 |---|---|---|
 | niri | **zait** | me |
-| zuri | **zaizu** | te |
+| zuri | **zaizu** | che |
 | hari | **zaio** | lle |
 | guri | **zaigu** | nos |
 | zuei | **zaizue** | vos |
@@ -104,7 +104,7 @@ Para NOR **plural**:
 | NORI | Forma plural | Galego |
 |---|---|---|
 | niri | **zaizkit** | me (cousas) |
-| zuri | **zaizkizu** | te |
+| zuri | **zaizkizu** | che |
 | hari | **zaizkio** | lle |
 | guri | **zaizkigu** | nos |
 | zuei | **zaizkizue** | vos |
@@ -120,7 +120,7 @@ Para NOR **plural**:
 | guri | **zitzaigun** | **zitzaizkigun** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
-## Verbos con este padrón
+## Verbos con este patrón
 
 | Verbo | Significado | Exemplo |
 |---|---|---|

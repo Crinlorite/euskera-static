@@ -119,7 +119,7 @@ Antes de saber dar indicacións, necesitas o vocabulario básico para falar do b
 
 ## Tendas e comercio
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *taberna* | bar |
 | *kafetegia* | cafetaría |
@@ -138,7 +138,7 @@ Antes de saber dar indicacións, necesitas o vocabulario básico para falar do b
 
 ## Servizos
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *banketxea* / *aurrezki-kutxa* | banco / caixa de aforros |
 | *kutxazain automatikoa* | caixeiro automático |
@@ -157,7 +157,7 @@ Antes de saber dar indicacións, necesitas o vocabulario básico para falar do b
 
 ## Transporte e comunicación
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *autobus-geltokia* | parada de autobús |
 | *tren-geltokia* | estación de tren |

@@ -143,7 +143,7 @@ Para precisar **a que hora do día**, antepós a palabra con **-(e)ko** diante d
 | as 5 da tarde | **arratsaldeko bostak** |
 | as 9 da noite | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — Espértome ás sete da mañá.
+> *Goizeko zazpietan esnatzen naiz.* — Esperto ás sete da mañá.
 >
 > *Arratsaldeko hirurak dira.* — Son as tres da tarde.
 
@@ -156,7 +156,7 @@ Estes vanche saír todos os días:
 | *gaur* | hoxe |
 | *atzo* | onte |
 | *bihar* | mañá (día seguinte) |
-| *etzi* | pasado mañá |
+| *etzi* | pasadomañá |
 | *orain* | agora |
 | *gero* | logo, despois |
 | *lehen* | antes |

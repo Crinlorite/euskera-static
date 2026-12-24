@@ -74,7 +74,7 @@ exercises:
   - eu: armairua
     es: armario
   - eu: apalategia
-    es: estante
+    es: estantería
   - eu: lanpara
     es: lámpada
   - eu: kuxina
@@ -103,7 +103,7 @@ Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (
 
 ## Egongelan — Na sala de estar
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *sofa* | sofá |
 | *besaulkia* | cadeira de brazos / butaca |
@@ -112,11 +112,11 @@ Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (
 | *kuxina* | coxín |
 | *lanpara* | lámpada |
 | *telebista* | televisión |
-| *apalategia* | estante |
+| *apalategia* | estantería |
 
 ## Logelan — No dormitorio
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *ohea* | cama |
 | *gau-mahaia* | mesiña de noite |
@@ -127,7 +127,7 @@ Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (
 
 ## Sukaldean — Na cociña
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *hozkailua* | neveira |
 | *labea* | forno |
@@ -140,7 +140,7 @@ Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (
 
 ## Komunean — No baño
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *dutxa* | ducha |
 | *bainuontzia* | bañeira |

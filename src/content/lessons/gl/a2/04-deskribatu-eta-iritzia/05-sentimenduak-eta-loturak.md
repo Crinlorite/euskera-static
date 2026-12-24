@@ -103,7 +103,7 @@ A maioría de sentimentos pasaxeiros van con *egon* + adxectivo ou adverbio en e
 |---|---|
 | Contento | *Pozik nago* |
 | Triste | *Triste nago* |
-| Enfado | *Haserre nago* |
+| Enfadado | *Haserre nago* |
 | Nervioso | *Urduri nago* |
 | Tranquilo | *Lasai nago* |
 | Aborrecido | *Aspertuta nago* |
@@ -111,7 +111,7 @@ A maioría de sentimentos pasaxeiros van con *egon* + adxectivo ou adverbio en e
 | Avergoñado | *Lotsatuta nago* |
 | Namorado | *Maitemindurik nago* |
 
-> É o mesmo padrón de A1 (*pozik, triste, lasai*) ampliado con *aspertuta, nekatuta, lotsatuta, maitemindurik*.
+> É o mesmo patrón de A1 (*pozik, triste, lasai*) ampliado con *aspertuta, nekatuta, lotsatuta, maitemindurik*.
 
 ## Sentimentos con *izan*: *beldur naiz*
 

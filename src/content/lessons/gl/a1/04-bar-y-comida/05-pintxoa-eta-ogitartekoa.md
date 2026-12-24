@@ -68,7 +68,7 @@ exercises:
     - { eu: "ogitartekoa", es: "bocadillo" }
     - { eu: "plater konbinatua", es: "prato combinado" }
     - { eu: "errazioa", es: "ración" }
-    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txorizoa", es: "chourizo" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "gazta", es: "queixo" }
     - { eu: "tortilla", es: "tortilla" }
@@ -78,7 +78,7 @@ A gran cultura do bar vasco xira arredor de tres formatos principais: o **pintxo
 
 ## Os tres formatos
 
-| Euskera | Galego | Tamaño |
+| Éuscaro | Galego | Tamaño |
 |---|---|---|
 | *pintxoa* | pincho / tapa | pequeno, de barra |
 | *ogitartekoa* | bocadillo | medio, en pan |
@@ -91,7 +91,7 @@ A gran cultura do bar vasco xira arredor de tres formatos principais: o **pintxo
 
 Estes son os recheos máis habituais que vas ver nunha lousa de bar:
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *tortilla* | tortilla (de pataca) |
 | *txistorra* | txistorra |
@@ -135,7 +135,7 @@ A fórmula é: **descritor + formato + bat (mesedez)**. O descritor (o que leva)
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Eu, un prato combinado: ovos, chourizo e patacas fritas.
 >
-> — *Bale, hiru eskaera dira.* — Vale, son tres cousas.
+> — *Bale, hiru eskaera dira.* — Vale, son tres pedidos.
 
 ## Pagar
 

@@ -139,7 +139,7 @@ Unha viaxe gózase dúas veces: ao vivila e **ao planificala**. Esta lección é
 >
 > *Ez dut ezer **ahaztuko**… espero!* — Non esquecerei nada… espero!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Collerás o cargador? O ano pasado esquecéchelo. (Zas: pasado + futuro na mesma frase, nivel A2 desbloqueado.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Collerás o cargador? O ano pasado esquecíchelo. (Zas: pasado + futuro na mesma frase, nivel A2 desbloqueado.)
 
 ## Diálogo: o plan da ponte
 

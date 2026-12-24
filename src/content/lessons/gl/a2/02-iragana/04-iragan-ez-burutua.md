@@ -70,7 +70,7 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Fui (puntual)" }
+    - { eu: "Joan nintzen", es: "Fun (puntual)" }
     - { eu: "Joaten nintzen", es: "Ía (hábito)" }
     - { eu: "Joan naiz", es: "Teño ido" }
     - { eu: "Joaten ari nintzen", es: "Ía camiño" }

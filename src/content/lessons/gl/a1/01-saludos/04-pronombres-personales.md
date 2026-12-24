@@ -77,7 +77,7 @@ En éuscaro hai dúas formas para "ti":
 - **zu** → ti estándar. É o que se usa na clase, con descoñecidos, con compañeiros de traballo, con todo o mundo en calquera rexistro neutro. **En A1 usa sempre `zu`.**
 - **hi** → ti íntimo (*hitano*). Só entre amigos próximos, familia, ou nalgunhas vilas como rexistro habitual. Ten a súa propia conxugación (`haiz`, `duk`/`dun` con marca de xénero do oínte). Non a traballamos en A1.
 
-Se dúbidas, **usa `zu`** — funciona sempre.
+Se dubidas, **usa `zu`** — funciona sempre.
 
 ## Negación
 

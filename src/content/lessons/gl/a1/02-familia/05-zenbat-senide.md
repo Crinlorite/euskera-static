@@ -19,7 +19,7 @@ exercises:
   prompt: Teño dous irmáns = Bi anaia ___.
   answers:
   - ditut
-  explanation: '"Ditut" = "eu teño (a varios)" — forma de "ukan" (ter) NOR-NORK.'
+  explanation: '"Ditut" = "eu teño (varios)" — forma de "ukan" (ter) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
   prompt: Como se di "tres" en éuscaro?
@@ -65,7 +65,7 @@ Para falar de cantos membros ten unha familia, usamos:
 
 ## Números do 1 ao 10
 
-| Número | Euskera |
+| Número | Éuscaro |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |

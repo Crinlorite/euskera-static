@@ -5,7 +5,7 @@ code: 03-besteak-aurkeztu
 unit: 10-mi-gente
 level: a1
 order: 3
-title: Presentar a outra persoa — Hau X da
+title: Presentar outra persoa — Hau X da
 estimatedMinutes: 10
 covers:
 - third-person-introductions
@@ -143,4 +143,4 @@ Igual que xa sabes con *izan*, a negación vai antes do verbo:
 - *Hau **ez da** Egoitz.* — Este non é Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — El/ela non é médico, é profesor.
 
-> **Truco:** para non te leres coa orde, lembra que na negación **ez vai sempre xusto diante do verbo conxugado**: *ez da*, *ez naiz*, *ez gara*.
+> **Truco:** para non te liares coa orde, lembra que na negación **ez vai sempre xusto diante do verbo conxugado**: *ez da*, *ez naiz*, *ez gara*.

@@ -24,14 +24,14 @@ exercises:
   explanation: '*Bihar* — mañá (o día seguinte).'
 - id: ex-noiz-mc2
   type: multiple-choice
-  prompt: '"Pasado mañá" dise…'
+  prompt: '"Pasadomañá" dise…'
   options:
   - bihar
   - etzi
   - atzo
   - gaur
   answer: 1
-  explanation: '*Etzi* — pasado mañá. É unha palabra curta e moi útil.'
+  explanation: '*Etzi* — pasadomañá. É unha palabra curta e moi útil.'
 - id: ex-noiz-fb1
   type: fill-in-blank
   prompt: '"A semana que vén" = ___ astean.'
@@ -56,7 +56,7 @@ exercises:
   - eu: bihar
     es: mañá
   - eu: etzi
-    es: pasado mañá
+    es: pasadomañá
   - eu: datorren astean
     es: a semana que vén
   - eu: datorren astelehenean
@@ -85,7 +85,7 @@ exercises:
   - eu: bihar
     es: mañá
   - eu: etzi
-    es: pasado mañá
+    es: pasadomañá
   - eu: datorren astean
     es: a semana que vén
   - eu: datorren urtean
@@ -101,8 +101,8 @@ Para falar de plans hai que dominar os marcadores temporais. Aquí tes os do eix
 | *atzo* | onte |
 | *gaur* | hoxe |
 | *bihar* | mañá |
-| *etzi* | pasado mañá |
-| *etzidamu* | "tras-pasado mañá" (pouco usado) |
+| *etzi* | pasadomañá |
+| *etzidamu* | "tras-pasadomañá" (pouco usado) |
 
 Tres palabras curtas (*atzo, gaur, bihar*) e *etzi* — con iso resolves case calquera conversa cotiá sobre datas.
 
@@ -150,7 +150,7 @@ Para "esta semana", "esta fin de semana":
 ## Exemplos en contexto
 
 - *Bihar mendira joango naiz.* — Mañá irei ao monte.
-- *Etzi euskara klasea dut.* — Pasado mañá teño clase de éuscaro.
+- *Etzi euskara klasea dut.* — Pasadomañá teño clase de éuscaro.
 - *Datorren astean lan asko izango dut.* — A semana que vén terei moito traballo.
 - *Asteburu honetan ez dut planik.* — Esta fin de semana non teño plan.
 

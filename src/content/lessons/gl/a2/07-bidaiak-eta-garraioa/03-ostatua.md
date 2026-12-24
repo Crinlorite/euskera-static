@@ -40,7 +40,7 @@ exercises:
   prompt: A que hora hai que deixar a habitación? = zer ordutan utzi behar da ___?
   answers:
   - gela
-  explanation: '*Gela* = a habitación. *Utzi behar da* = hai que deixar(la) — o check-out de toda a vida.'
+  explanation: '*Gela* = a habitación. *Utzi behar da* = hai que deixala — o check-out de toda a vida.'
 - id: ex-a2-bi3-fc
   type: flashcards
   cards:
@@ -137,4 +137,4 @@ A peza gramatical da lección é o **destinativo -rako / -etarako** (para): *gau
 | Pódeme espertar ás 7? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Todo perfecto, grazas | *Dena primeran, eskerrik asko* |
 
-> **Nota:** os *landetxeak* (agroturismos) son a xoia do turismo éuscaro: casarío, almorzo de aldea e silencio. Se reservas un, chegarás dicindo *gela bikoitz bat nahi nuke* e sairás dicindo *datorren urtean itzuliko gara*. 😄
+> **Nota:** os *landetxeak* (agroturismos) son a xoia do turismo vasco: casarío, almorzo de aldea e silencio. Se reservas un, chegarás dicindo *gela bikoitz bat nahi nuke* e sairás dicindo *datorren urtean itzuliko gara*. 😄

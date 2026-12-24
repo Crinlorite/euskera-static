@@ -19,7 +19,7 @@ exercises:
   explanation: '"Naiz" é a forma de "izan" (ser/estar) para "eu".'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Queres dicir "Son Maialen". ¿Como o dis?
+  prompt: Queres dicir "Son Maialen". Como o dis?
   options:
   - Ni Maialen naiz
   - Ni Maialen da
@@ -37,7 +37,7 @@ exercises:
   - eu: Hura da
     es: El/ela é
   - eu: Zer moduz?
-    es: ¿Que tal?
+    es: Que tal?
   - eu: Ondo, eskerrik asko
     es: Ben, grazas
   - eu: Ni ere ondo
@@ -46,7 +46,7 @@ exercises:
 
 Para te presentar en éuscaro abonda cunha fórmula moi sinxela: **Ni** (eu) + o teu nome + **naiz** (son).
 
-## O padrón
+## O patrón
 
 | Éuscaro | Galego |
 |---|---|
@@ -62,11 +62,11 @@ O verbo **izan** ("ser/estar") cambia segundo a persoa. Polo de agora memoriza s
 
 > En éuscaro non hai xénero gramatical no verbo: *Hura da* serve igual para "el é" ou "ela é". Aclárao o contexto ou o nome.
 
-## "¿Que tal?"
+## "Que tal?"
 
 Unha vez que te presentaches, o natural é preguntar como está a outra persoa:
 
-- *Zer moduz?* → ¿Que tal?
+- *Zer moduz?* → Que tal?
 - *Ondo, eskerrik asko.* → Ben, grazas.
 - *Ni ere ondo.* → Eu tamén ben.
 

@@ -167,7 +167,7 @@ Para dicir "X veces" usas a fórmula **número + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* — É necesario reducir a contaminación.
 - *Ez dut uste plastikoa ona denik.* — Non creo que o plástico sexa bo.
 
-> Estas estruturas (*-tzea + adjetivo + da*) son a fórmula A2 para "é importante / convén / é necesario facer X". Traballarémolas a fondo na unidade 4.
+> Estas estruturas (*-tzea + adxectivo + da*) son a fórmula A2 para "é importante / convén / é necesario facer X". Traballarémolas a fondo na unidade 4.
 
 ## Vida do barrio
 
@@ -183,7 +183,7 @@ Para dicir "X veces" usas a fórmula **número + aldiz**:
 
 > *Gure auzoan jaiak antolatzeko bilera dago ostegunean. Ainarak parte hartzen du beti.*
 
-## Mintexto modelo
+## Minitexto modelo
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 

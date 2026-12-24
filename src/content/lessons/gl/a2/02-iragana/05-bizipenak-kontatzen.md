@@ -28,7 +28,7 @@ exercises:
   options:
     - "Iragan burutua (joan nintzen)"
     - "Presente"
-    - "Pasado reciente (joan naiz)"
+    - "Pasado recente (joan naiz)"
     - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
   explanation: "A escena, a descrición e os hábitos van en imperfecto. As accións puntuais que fan avanzar a historia van en burutua."
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: coñecer (a alguén)
   - eu: oroitzapen
-    es: lembro
+    es: lembranza
   - eu: bidaiatu
     es: viaxar
   - eu: ezkondu

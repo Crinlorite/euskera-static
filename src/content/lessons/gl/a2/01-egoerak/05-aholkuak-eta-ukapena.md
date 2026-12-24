@@ -50,7 +50,7 @@ exercises:
   - eu: ez erre
     es: non fumes
   - eu: ez edan alkoholik
-    es: non bebas alcohol
+    es: non bebas alcol
   - eu: ez gehiegi jan
     es: non comas demasiado
   - eu: ez geratu ohean
@@ -95,7 +95,7 @@ A forma máis sinxela e a que máis usarás:
 | Galego | Éuscaro |
 |---|---|
 | Non fumes | *Ez erre* |
-| Non bebas alcohol | *Ez edan alkoholik* |
+| Non bebas alcol | *Ez edan alkoholik* |
 | Non comas demasiado | *Ez gehiegi jan* / *Ez jan gehiegi* |
 | Non te movas | *Ez mugitu* |
 | Non berres | *Ez oihu egin* |

@@ -147,7 +147,7 @@ Tradución libre:
 
 | Pregunta | Tipo de resposta |
 |---|---|
-| ***Non bizi zara?*** | Lugar + locativo: *X-(e)n bizi naiz* (nombres de lugar: *Bilbon*) o *X-(e)an bizi naiz* (nombres comunes: *auzo batean*). |
+| ***Non bizi zara?*** | Lugar + locativo: *X-(e)n bizi naiz* (nomes de lugar: *Bilbon*) ou *X-(e)an bizi naiz* (nomes comúns: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Adxectivos: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Existencia: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Si/non: *Bai, badago / Ez, ez dago tabernarik.* |

@@ -141,7 +141,7 @@ Unha frase típica de viaxe adoita ter tres pezas: **de onde + a onde + como**.
 
 ## Sobre "oinez"
 
-A primeira vista *oinez* parece un caso á parte ("con pé"), pero en realidade é exactamente o mesmo padrón que o resto: *oin* (pé) + *ez* (sufixo instrumental). O éuscaro trata "ir a pé" como calquera outro modo de transporte: usando o medio que te leva.
+A primeira vista *oinez* parece un caso á parte ("con pé"), pero en realidade é exactamente o mesmo patrón que o resto: *oin* (pé) + *ez* (sufixo instrumental). O éuscaro trata "ir a pé" como calquera outro modo de transporte: usando o medio que te leva.
 
 ## Repaso final do bloque NORA / NONDIK / NOLA
 

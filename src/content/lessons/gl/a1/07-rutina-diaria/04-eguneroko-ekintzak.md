@@ -15,14 +15,14 @@ covers:
 exercises:
 - id: ex-04-ee-mc1
   type: multiple-choice
-  prompt: ¿Que significa "esnatzen naiz"?
+  prompt: Que significa "esnatzen naiz"?
   options:
   - espertei
-  - espértome
+  - esperto
   - vou espertar
   - estaba espertando
   answer: 1
-  explanation: 'O aspecto habitual (-tzen + naiz/dut) expresa o que fas normalmente: "espértome" (cada día).'
+  explanation: 'O aspecto habitual (-tzen + naiz/dut) expresa o que fas normalmente: "esperto" (cada día).'
 - id: ex-04-ee-mc2
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" significa…'
@@ -35,7 +35,7 @@ exercises:
   explanation: '"Egunero" = todos os días; "gosaltzen dut" = almorzo (habitualmente).'
 - id: ex-04-ee-fb1
   type: fill-in-blank
-  prompt: Esnatu (espertarse) → forma habitual ___ (coa -n do aspecto habitual).
+  prompt: Esnatu (espertar) → forma habitual ___ (coa -n do aspecto habitual).
   answers:
   - esnatzen
   explanation: 'Os verbos rematados en -tu/-du cambian esa terminación por "-tzen" para o aspecto habitual: esna**tu** → esna**tzen**.'
@@ -63,14 +63,14 @@ exercises:
   - eu: lan egin
     es: traballar
   - eu: lo egin
-    es: dormir
+    es: durmir
   - eu: oheratu
     es: deitarse
 - id: ex-04-ee-fc
   type: flashcards
   cards:
   - eu: esnatu / esnatzen naiz
-    es: espertarse / espértome
+    es: espertar / esperto
   - eu: jaiki / jaikitzen naiz
     es: erguerse / érgome
   - eu: dutxatu / dutxatzen naiz
@@ -116,7 +116,7 @@ Para dicir o que fas todos os días, o vasco usa o **aspecto habitual**: tomas o
 
 > Dous avisos: tras *s, z, x, ts, tz, tx* tamén os verbos en *-tu* toman **-ten** (*ahaztu* → *ahazten*); e os que non rematan en *-tu/-du*, *-n* nin *-i* engaden **-tzen** sen máis (*atera* → *ateratzen*).
 
-> O verbo *jan* (comer) **non** se converte en *janten* senón en *jaten* — o "n" final desaparece. O mesmo con *edan* → *edaten*, *egon* → *egoten*.
+> O verbo *jan* (comer) **non** se converte en *janten* senón en *jaten* — a "n" final desaparece. O mesmo con *edan* → *edaten*, *egon* → *egoten*.
 
 ## Verbos do día a día
 
@@ -126,7 +126,7 @@ Estes van **con izan** porque son intransitivos — o suxeito experimenta a acci
 
 | Partizipioa | Aspecto habitual | Significado |
 |---|---|---|
-| *esnatu* | *esnatzen naiz* | espértome |
+| *esnatu* | *esnatzen naiz* | esperto |
 | *jaiki* | *jaikitzen naiz* | érgome |
 | *altxatu* | *altxatzen naiz* | érgome (variante de *jaiki*) |
 | *dutxatu* | *dutxatzen naiz* | dúchome |
@@ -153,11 +153,11 @@ Estes van **con ukan** porque teñen suxeito e obxecto:
 | *irakurri* | *irakurtzen dut* | leo |
 | *erosi* | *erosten dut* | compro |
 
-> **¿Por que algúns van con NAIZ e outros con DUT?** É a distinción clave do vasco. *Esnatzen naiz* (espértome) é algo que me pasa a min: non hai un obxecto. *Jaten dut* (como) ten obxecto: *ogia jaten dut* (como pan). Isto vese a fondo na próxima unidade — de momento memoriza as parellas verbo + auxiliar.
+> **Por que algúns van con NAIZ e outros con DUT?** É a distinción clave do vasco. *Esnatzen naiz* (esperto) é algo que me pasa a min: non hai un obxecto. *Jaten dut* (como) ten obxecto: *ogia jaten dut* (como pan). Isto vese a fondo na próxima unidade — de momento memoriza as parellas verbo + auxiliar.
 
 ## Marcadores de frecuencia
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *egunero* | cada día / todos os días |
 | *beti* | sempre |
@@ -172,7 +172,7 @@ Estes van **con ukan** porque teñen suxeito e obxecto:
 
 ## Exemplos enlazados
 
-> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Cada día espértome ás sete e dúchome.
+> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Cada día esperto ás sete e dúchome.
 >
 > *Goizean kafea hartzen dut.* — Pola mañá tomo café.
 >

@@ -156,9 +156,9 @@ Para matizar as comparacións:
 | Algo | *zerbait / zertxobait* | *Zertxobait txikiagoa* (algo máis pequeno) |
 | Bastante | *dezente* | *Dezente hobea* (bastante mellor) |
 | Moito | *askoz* | *Askoz hobea* (moito mellor) |
-| Moitísimo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Moitísimo | *askoz ere* | *Askoz ere hobea* (moitísimo mellor) |
 
-> *Etxe hau zurea **baino askoz** handiagoa da.* — Esta casa é moito máis grande ca a túa.
+> *Etxe hau zurea **baino askoz** handiagoa da.* — Esta casa é moito máis grande cá túa.
 >
 > *Pixka bat goizago etorriko naiz.* — Virei un pouco antes.
 

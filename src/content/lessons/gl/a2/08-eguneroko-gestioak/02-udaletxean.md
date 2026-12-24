@@ -27,7 +27,7 @@ exercises:
   - Podes ir sen cita
   - Hai que pedir cita na web
   - A web non funciona
-  - Hanche chamar eles
+  - Hante chamar eles
   answer: 1
   explanation: '*Hitzordua* = a cita (hitz + ordu: "hora da palabra") + *eskatu* = pedir. A frase do noso tempo.'
 - id: ex-a2-ge2-mc3

@@ -95,7 +95,7 @@ A máis sinxela e a que máis oirás:
 | hark | **dezake** | el/ela pódeo |
 | guk | **dezakegu** | nós podémolo |
 | zuek | **dezakezue** | vós podédelo |
-| haiek | **dezakete** | eles pódono |
+| haiek | **dezakete** | eles pódeno |
 
 > **participio sen terminación + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
 

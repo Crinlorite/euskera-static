@@ -99,7 +99,7 @@ Para "tan... coma" con adxectivo ou adverbio:
 | Tan alto coma ti | *Zu **bezain** altua* |
 | Tan bonita coma Donostia | *Donostia **bezain** polita* |
 | Tan bo coma o seu pai | *Aita **bezain** ona* |
-| Non tan rápido coma cría | *Uste nuen **bezain** azkarra ez da* |
+| Non tan rápido como cría | *Uste nuen **bezain** azkarra ez da* |
 
 > Frase completa: *Lander **zu bezain altua** da.* — Lander é tan alto coma ti.
 
@@ -117,7 +117,7 @@ Para "tanto coma" con substantivo ou cantidade:
 >
 > *Garazik nik beste irakurtzen du.* — Garazi le tanto coma min.
 
-> **Diferenza:** *bezain* vai con calidades (adxectivos/adverbios). *Adina/beste* vai con cantidades (substantivos contables ou de cantidade). Ás veces hai erros — a regra práctica: se a palabra que segue é **adxectivo** → *bezain*; se é **substantivo ou número** → *adina/beste*.
+> **Diferenza:** *bezain* vai con cualidades (adxectivos/adverbios). *Adina/beste* vai con cantidades (substantivos contables ou de cantidade). Ás veces hai erros — a regra práctica: se a palabra que segue é **adxectivo** → *bezain*; se é **substantivo ou número** → *adina/beste*.
 
 ## Comparación de modo: *bezala / moduan*
 
@@ -132,7 +132,7 @@ Outra forma de igualdade, esta vez de **modo** ou **maneira**:
 
 > Compara:
 >
-> - *Zu **bezain** altua* — tan alto coma ti (calidade)
+> - *Zu **bezain** altua* — tan alto coma ti (cualidade)
 > - *Zuk **bezala** hitz egiten du* — fala coma ti (modo)
 > - *Zuk **adina** ikasten du* — estuda tanto coma ti (cantidade)
 

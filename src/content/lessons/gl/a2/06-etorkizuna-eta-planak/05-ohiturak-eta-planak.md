@@ -111,7 +111,7 @@ exercises:
 | Adoito ir en bici ao traballo | *Lanera bizikletaz joan **ohi** naiz* |
 | Adoitamos comer na casa da avoa | *Amonaren etxean bazkaldu **ohi** dugu* |
 | Adoita vir tarde | *Berandu etorri **ohi** da* |
-| Adoitaba fumar (xa no) | *Erre **ohi** nuen* |
+| Adoitaba fumar (xa non) | *Erre **ohi** nuen* |
 
 Dúas notas:
 

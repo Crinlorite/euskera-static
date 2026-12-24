@@ -74,7 +74,7 @@ O camareiro abrirá con algunha destas:
 
 Para organizar o que pides, hai tres marcadores moi útiles:
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *Hasteko...* | Para comezar... |
 | *Bigarrenerako...* | De segundo... |

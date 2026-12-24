@@ -17,11 +17,11 @@ exercises:
   prompt: '"Etxera joan naiz" significa…'
   options:
   - Vou á casa
-  - Teño ido á casa
+  - Fun á casa
   - Virei á casa
   - Estou na casa
   answer: 1
-  explanation: '"Joan" + "naiz" sen -tzen marca o pasado recente: "teño ido". O destino leva -ra: *etxera* (á casa).'
+  explanation: '"Joan" + "naiz" sen -tzen marca o pasado recente: "fun". O destino leva -ra: *etxera* (á casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Por que "joan" usa o auxiliar naiz e non dut?
@@ -31,10 +31,10 @@ exercises:
   - Porque é un verbo irregular
   - Porque é un verbo da primeira conxugación
   answer: 1
-  explanation: Os verbos sen obxecto (ir, vir, espertarse...) levan izan (naiz/zara/da). Os que teñen obxecto levan ukan (dut/duzu/du).
+  explanation: Os verbos sen obxecto (ir, vir, espertar...) levan izan (naiz/zara/da). Os que teñen obxecto levan ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Queres dicir "Maialen ten vido tarde". Como o dis?
+  prompt: Queres dicir "Maialen veu tarde". Como o dis?
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (vir) é intransitivo: leva *izan*. "Ela" → *da*. Sen -k no suxeito. Resultado: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Téñome espertado tarde = Berandu esnatu ___.
+  prompt: Espertei tarde = Berandu esnatu ___.
   answers:
   - naiz
-  explanation: '"Esnatu" (espertarse) é intransitivo: leva izan; "eu" → *naiz*.'
+  explanation: '"Esnatu" (espertar) é intransitivo: leva izan; "eu" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Teñen ido ao cine = Zinera joan ___.
+  prompt: Foron ao cine = Zinera joan ___.
   answers:
   - dira
   explanation: '"Joan" leva izan; "eles" → *dira*. Resultado: *haiek zinera joan dira*.'
@@ -58,42 +58,42 @@ exercises:
   type: flashcards
   cards:
   - eu: joan naiz
-    es: teño ido
+    es: fun
   - eu: etorri naiz
-    es: teño vido
+    es: vin (de vir)
   - eu: ibili naiz
-    es: teño andado / teño estado por aí
+    es: andei / estiven por aí
   - eu: esnatu naiz
-    es: téñome espertado
+    es: espertei
   - eu: jaiki naiz
-    es: téñome erguido
+    es: erguinme
   - eu: dutxatu naiz
-    es: téñome duchado
+    es: ducheime
   - eu: jantzi naiz
-    es: téñome vestido
+    es: vestinme
   - eu: oheratu naiz
-    es: téñome deitado
+    es: deiteime
   - eu: lokartu naiz
-    es: téñome durmido
+    es: adormecín
   - eu: erori naiz
-    es: teño caído
+    es: caín
   - eu: eseri naiz
-    es: téñome sentado
+    es: senteime
   - eu: igo naiz
-    es: teño subido
+    es: subín
   - eu: jaitsi naiz
-    es: teño baixado
+    es: baixei
   - eu: sartu naiz
-    es: teño entrado
+    es: entrei
   - eu: atera naiz
-    es: teño saído
+    es: saín
   - eu: gaixotu naiz
-    es: teño enfermado / púxenme enfermo
+    es: enfermei / púxenme enfermo
   - eu: egon naiz
-    es: teño estado
+    es: estiven
 ---
 
-Os **verbos intransitivos** son os que **non levan obxecto**: ninguén *esperta algo* ou *vai algo*; sinxelamente, un *espértase*, *vai*, *vén*. En éuscaro, estes verbos usan o auxiliar **izan** (naiz, zara, da…). No pasado recente a fórmula é:
+Os **verbos intransitivos** son os que **non levan obxecto**: ninguén *esperta algo* ou *vai algo*; sinxelamente, un *esperta*, *vai*, *vén*. En éuscaro, estes verbos usan o auxiliar **izan** (naiz, zara, da…). No pasado recente a fórmula é:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
@@ -103,36 +103,36 @@ Esta é **a regra fundamental** do éuscaro e a dificultade principal desta unid
 
 | Tipo | Leva obxecto | Auxiliar | Exemplo |
 |---|---|---|---|
-| Intransitivo (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (teño ido) |
-| Transitivo (NOR-NORK) | SI | *ukan* (dut/duzu/du…) | *jan dut* (teño comido algo) |
+| Intransitivo (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (fun) |
+| Transitivo (NOR-NORK) | SI | *ukan* (dut/duzu/du…) | *jan dut* (comín algo) |
 
-> **Truco práctico:** se en galego podes preguntar "que?" despois do verbo (que teño comido? que teño visto?), é transitivo e vai con *dut*. Se non se pode ("que teño ido?" non funciona), é intransitivo e vai con *naiz*. Ollo: os verbos formados con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* aínda que en galego non admitan o "que?": *lan egin dut*, *lo egin dut*.
+> **Truco práctico:** se en galego podes preguntar "que?" despois do verbo (que comín? que vin?), é transitivo e vai con *dut*. Se non se pode ("que fun?" non funciona), é intransitivo e vai con *naiz*. Ollo: os verbos formados con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* aínda que en galego non admitan o "que?": *lan egin dut*, *lo egin dut*.
 
 ## Verbos intransitivos básicos
 
-| Partizipioa | Eu (teño…) | Galego |
+| Partizipioa | Eu (fun…) | Galego |
 |---|---|---|
-| *joan* | **joan naiz** | teño ido |
-| *etorri* | **etorri naiz** | teño vido |
-| *ibili* | **ibili naiz** | teño andado / teño estado por aí |
-| *sartu* | **sartu naiz** | teño entrado |
-| *atera* | **atera naiz** | teño saído |
-| *igo* | **igo naiz** | teño subido |
-| *jaitsi* | **jaitsi naiz** | teño baixado |
-| *itzuli* | **itzuli naiz** | teño volto |
-| *bueltatu* | **bueltatu naiz** | teño volto (variante) |
-| *iritsi* | **iritsi naiz** | teño chegado |
-| *esnatu* | **esnatu naiz** | téñome espertado |
-| *jaiki* | **jaiki naiz** | téñome erguido |
-| *altxatu* | **altxatu naiz** | téñome levantado |
-| *dutxatu* | **dutxatu naiz** | téñome duchado |
-| *jantzi* | **jantzi naiz** | téñome vestido |
-| *oheratu* | **oheratu naiz** | téñome deitado |
-| *lokartu* | **lokartu naiz** | téñome durmido |
-| *erori* | **erori naiz** | teño caído |
-| *eseri* | **eseri naiz** | téñome sentado |
-| *gaixotu* | **gaixotu naiz** | teño enfermado |
-| *egon* | **egon naiz** | teño estado |
+| *joan* | **joan naiz** | fun |
+| *etorri* | **etorri naiz** | vin (de vir) |
+| *ibili* | **ibili naiz** | andei / estiven por aí |
+| *sartu* | **sartu naiz** | entrei |
+| *atera* | **atera naiz** | saín |
+| *igo* | **igo naiz** | subín |
+| *jaitsi* | **jaitsi naiz** | baixei |
+| *itzuli* | **itzuli naiz** | volvín |
+| *bueltatu* | **bueltatu naiz** | volvín (variante) |
+| *iritsi* | **iritsi naiz** | cheguei |
+| *esnatu* | **esnatu naiz** | espertei |
+| *jaiki* | **jaiki naiz** | erguinme |
+| *altxatu* | **altxatu naiz** | levanteime |
+| *dutxatu* | **dutxatu naiz** | ducheime |
+| *jantzi* | **jantzi naiz** | vestinme |
+| *oheratu* | **oheratu naiz** | deiteime |
+| *lokartu* | **lokartu naiz** | adormecín |
+| *erori* | **erori naiz** | caín |
+| *eseri* | **eseri naiz** | senteime |
+| *gaixotu* | **gaixotu naiz** | enfermei |
+| *egon* | **egon naiz** | estiven |
 
 ## Conxugación completa
 
@@ -140,42 +140,42 @@ Con *joan* (ir):
 
 | Pronome | Forma | Galego |
 |---|---|---|
-| Ni | **joan naiz** | Teño ido |
-| Zu | **joan zara** | Tes ido |
-| Hura | **joan da** | Ten ido |
-| Gu | **joan gara** | Temos ido |
-| Zuek | **joan zarete** | Tendes ido |
-| Haiek | **joan dira** | Teñen ido |
+| Ni | **joan naiz** | Fun |
+| Zu | **joan zara** | Fuches |
+| Hura | **joan da** | Foi |
+| Gu | **joan gara** | Fomos |
+| Zuek | **joan zarete** | Fostes |
+| Haiek | **joan dira** | Foron |
 
-> Os pronomes aquí van **sen -k** (van con NOR, non con NORK): *ni*, non *nik*; *Maialen*, non *Maialenek*. Neste patrón os nomes propios van tal cal: *Egoitz etorri da* (Egoitz ten vido), *Maialen joan da* (Maialen ten ido).
+> Os pronomes aquí van **sen -k** (van con NOR, non con NORK): *ni*, non *nik*; *Maialen*, non *Maialenek*. Neste patrón os nomes propios van tal cal: *Egoitz etorri da* (Egoitz veu), *Maialen joan da* (Maialen foi).
 
 ## Comparación lado a lado
 
 | Intransitivo (NAIZ) | Transitivo (DUT) |
 |---|---|
-| *joan naiz* (teño ido) | *eraman dut* (teño levado) |
-| *etorri naiz* (teño vido) | *ekarri dut* (teño traído) |
-| *esnatu naiz* (téñome espertado) | *esnatu dut umea* (teño espertado o neno) |
-| *jaiki naiz* (téñome erguido) | *jaso dut* (teño recollido) |
+| *joan naiz* (fun) | *eraman dut* (levei) |
+| *etorri naiz* (vin) | *ekarri dut* (trouxen) |
+| *esnatu naiz* (espertei) | *esnatu dut umea* (espertei o neno) |
+| *jaiki naiz* (erguinme) | *jaso dut* (recollín) |
 
-> Algúns verbos poden ser intransitivos **ou** transitivos segundo o contexto: *esnatzen naiz* = espértome; *umea esnatu dut* = teño espertado o neno. En A1 céntrate nas parellas máis comúns.
+> Algúns verbos poden ser intransitivos **ou** transitivos segundo o contexto: *esnatzen naiz* = esperto; *umea esnatu dut* = espertei o neno. En A1 céntrate nas parellas máis comúns.
 
 ## Frases típicas
 
-- *Goizeko zazpietan esnatu naiz.* — Téñome espertado ás sete da mañá.
-- *Lanera autobusez joan naiz.* — Teño ido ao traballo en autobús.
-- *Etxera oinez etorri naiz.* — Teño vido á casa a pé.
-- *Egoitz berandu jaiki da gaur.* — Egoitz tense erguido tarde hoxe.
-- *Gu zinera joan gara.* — Nós temos ido ao cine.
-- *Haiek tabernan egon dira.* — Eles teñen estado no bar.
+- *Goizeko zazpietan esnatu naiz.* — Espertei ás sete da mañá.
+- *Lanera autobusez joan naiz.* — Fun ao traballo en autobús.
+- *Etxera oinez etorri naiz.* — Vin á casa a pé.
+- *Egoitz berandu jaiki da gaur.* — Egoitz ergueuse tarde hoxe.
+- *Gu zinera joan gara.* — Nós fomos ao cine.
+- *Haiek tabernan egon dira.* — Eles estiveron no bar.
 
 ## Negación
 
-> *Ez naiz lanera joan.* — Non teño ido ao traballo.
+> *Ez naiz lanera joan.* — Non fun ao traballo.
 >
-> *Ez da etorri.* — Non ten vido.
+> *Ez da etorri.* — Non veu.
 >
-> *Ez gara goiz esnatu.* — Non nos temos espertado cedo.
+> *Ez gara goiz esnatu.* — Non espertamos cedo.
 
 ## Mini-diálogo
 

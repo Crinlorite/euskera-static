@@ -140,7 +140,7 @@ No A1 viches o vocabulario básico de **roupa** e **casa**. No A2 amplías a rex
 | Vivenda | *etxebizitza* |
 | Piso | *pisua* |
 | Casa unifamiliar | *familia bakarreko etxea* |
-| Casa de labranza | *baserria* |
+| Casarío | *baserria* |
 | Centro histórico / barrio | *alde zaharra / auzoa* |
 | Inmoble | *eraikina* |
 

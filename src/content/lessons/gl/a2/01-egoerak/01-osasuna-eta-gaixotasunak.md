@@ -134,7 +134,7 @@ A **dor** é un substantivo en éuscaro (*mina*) e combínase coa parte do corpo
 | Dóeme a gorxa | *Eztarriko mina daukat* |
 | Dóeme a barriga | *Sabeleko mina daukat* |
 | Dóenme as moas | *Hortzeko mina daukat* |
-| Dóeme as costas | *Bizkarreko mina daukat* |
+| Dóenme as costas | *Bizkarreko mina daukat* |
 | Dóenme os pés | *Oinetako mina daukat* |
 
 Outra forma moi frecuente, sobre todo cando algo che doe "agora mesmo":

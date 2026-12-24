@@ -58,11 +58,11 @@ exercises:
     - { eu: "garbitu", es: "limpar" }
     - { eu: "prestatu", es: "preparar" }
     - { eu: "jaso", es: "recoller" }
-    - { eu: "lisatu", es: "pranchar" }
+    - { eu: "lisatu", es: "pasar o ferro" }
     - { eu: "ohea jantzi", es: "facer a cama" }
     - { eu: "ontziak garbitu", es: "fregar os pratos" }
     - { eu: "harrikoa egin", es: "fregar (expresión)" }
-    - { eu: "arropa lisatu", es: "pranchar a roupa" }
+    - { eu: "arropa lisatu", es: "pasar o ferro á roupa" }
     - { eu: "arropa zabaldu", es: "tender a roupa" }
     - { eu: "zaborra atera", es: "sacar o lixo" }
     - { eu: "erosketak egin", es: "facer a compra" }
@@ -86,7 +86,7 @@ Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tare
 | *jantzi* | vestir / poñer |
 | *atera* | sacar |
 | *zabaldu* | tender / abrir |
-| *lisatu* | pranchar |
+| *lisatu* | pasar o ferro |
 | *paseatu* | pasear |
 | *erosi* | comprar |
 
@@ -98,7 +98,7 @@ Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tare
 | Fregar os pratos | *ontziak garbitu* / *harrikoa egin* |
 | Pasar a aspiradora | *xurgagailua pasatu* |
 | Tender a roupa | *arropa zabaldu* |
-| Pranchar a roupa | *arropa lisatu* |
+| Pasar o ferro á roupa | *arropa lisatu* |
 | Limpar o baño | *komuna garbitu* |
 | Sacar o lixo | *zaborra atera* |
 | Preparar a comida | *bazkaria prestatu* |
@@ -112,11 +112,11 @@ Cando unha acción se repite habitualmente (todos os días, cada semana…), o v
 | Persoa | Exemplo | Galego |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | Eu limpo a casa. |
-| Zuk | *Zuk arropa **lisatzen duzu**.* | Ti pranchas a roupa. |
+| Zuk | *Zuk arropa **lisatzen duzu**.* | Ti pasas o ferro á roupa. |
 | Berak | *Aitak bazkaria **prestatzen du**.* | O meu pai prepara a comida. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nós facemos a compra. |
 
-> Nesta lección non fai falta dominar a conxugación. Fica co padrón **`-t(z)en` + dut/du** para falar da rutina.
+> Nesta lección non fai falta dominar a conxugación. Fica co patrón **`-t(z)en` + dut/du** para falar da rutina.
 
 ## Frecuencia
 
@@ -128,7 +128,7 @@ Para dicir cada canto fas unha tarefa:
 - **noizean behin** — de cando en vez
 - **inoiz ez** — nunca
 
-> *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — Na miña casa prancho unha vez por semana, pero limpo a cociña todos os días.
+> *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — Na miña casa paso o ferro unha vez por semana, pero limpo a cociña todos os días.
 
 ## Preguntar quen fai que
 

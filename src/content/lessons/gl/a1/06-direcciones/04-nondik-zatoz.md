@@ -122,9 +122,9 @@ Se na lección anterior aprendemos **NORA** (a onde vas), agora vén a súa pare
 
 ## O sufixo: -tik
 
-Engádese ao lugar de orixe. O padrón adáptase segundo a terminación:
+Engádese ao lugar de orixe. O patrón adáptase segundo a terminación:
 
-| Final do lugar | Padrón | Exemplo |
+| Final do lugar | Patrón | Exemplo |
 |---|---|---|
 | -a (orgánica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vogal sen -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |

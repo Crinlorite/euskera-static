@@ -39,7 +39,7 @@ Os avós en éuscaro son **aitona** (avó) e **amona** (avoa). En plural, prefí
 
 ## Vocabulario
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *aitona* | avó |
 | *amona* | avoa |

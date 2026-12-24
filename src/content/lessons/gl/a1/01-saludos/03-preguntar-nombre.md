@@ -60,6 +60,6 @@ Hai dúas maneiras igualmente correctas de preguntar o nome:
 Tes dúas opcións, igualmente válidas:
 
 1. **Nire izena Egoitz da.** — "O meu nome é Egoitz."
-2. **Egoitz naiz.** — "Son Egoitz." (o padrón da lección anterior)
+2. **Egoitz naiz.** — "Son Egoitz." (o patrón da lección anterior)
 
-> Os posesivos básicos son *nire* (meu), *zure* (teu), *bere* (seu). Verásos moitas veces máis adiante — empeza a familiarizarte con eles xa.
+> Os posesivos básicos son *nire* (meu), *zure* (teu), *bere* (seu). Veralos moitas veces máis adiante — empeza a familiarizarte con eles xa.

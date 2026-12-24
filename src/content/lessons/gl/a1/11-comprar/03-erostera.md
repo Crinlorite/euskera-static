@@ -21,7 +21,7 @@ exercises:
   - Agur!
   - Nor zara?
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Póñesme…, por favor?". Estrutura cortés e frecuente.'
+  explanation: '"Jarriko al didazu… mesedez?" = "Posme…, por favor?". Estrutura cortés e frecuente.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" significa…'
@@ -54,7 +54,7 @@ exercises:
   - eu: Zer nahi duzu?
     es: Que queres?
   - eu: Jarriko al didazu...?
-    es: Póñesme...?
+    es: Posme...?
   - eu: Hartuko dut
     es: Collereino / Lévoo
   - eu: Eman X mesedez
@@ -91,7 +91,7 @@ Tres maneiras frecuentes, da máis coloquial á máis cortés:
 | Éuscaro | Galego | Ton |
 |---|---|---|
 | **Eman kilo bat sagar, mesedez.** | Dáme un quilo de mazás, por favor. | directo, neutro |
-| **Jarriko al didazu kilo bat sagar?** | Póñesme un quilo de mazás? | cortés (futuro + cortesía) |
+| **Jarriko al didazu kilo bat sagar?** | Posme un quilo de mazás? | cortés (futuro + cortesía) |
 | **Hartuko dut kilo bat sagar.** | Levo un quilo de mazás. | confirmando a elección |
 
 > *-Ko / -go* é a marca do futuro: *jarri → jarriko*, *hartu → hartuko*. Úsase moitísimo para suavizar as peticións.

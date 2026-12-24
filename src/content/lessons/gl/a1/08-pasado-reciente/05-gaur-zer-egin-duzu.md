@@ -98,7 +98,7 @@ Para contar o día, segue este percorrido:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Tradución aproximada:
-> *Hoxe espertei ás sete da mañá. Axiña erguinme e ducheime. Para almorzar tomei café con leite e comín torradas. Logo saín da casa e fun andando ao euskaltegi. Pola mañá estudei éuscaro e falei cos compañeiros.*
+> *Hoxe espertei ás sete da mañá. Axiña me erguín e me duchei. Para almorzar tomei café con leite e comín torradas. Logo saín da casa e fun andando ao euskaltegi. Pola mañá estudei éuscaro e falei cos compañeiros.*
 >
 > *Ao mediodía volvín á casa. Para xantar comín ensalada e peixe. Logo botei a sesta.*
 >

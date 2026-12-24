@@ -124,7 +124,7 @@ Esta lección integra todo o do tema 9: as habitacións, os mobles, as tarefas e
 
 ## Un parágrafo modelo
 
-Aquí tes un texto sinxelo que describe unha casa. Léeo en voz alta e fíxate nos patróns.
+Aquí tes un texto sinxelo que describe unha casa. Le o texto en voz alta e fíxate nos patróns.
 
 > *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >

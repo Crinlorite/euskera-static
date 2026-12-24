@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK presente — doullo, dígochelo
+title: NOR-NORI-NORK presente — doullo, dígocho
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -76,14 +76,14 @@ exercises:
   - eu: eman digute
     es: déronnolo
   - eu: esan dizut
-    es: díxenchelo
+    es: díxencho
   - eu: esan diot
     es: díxenllo
   - eu: erakutsi dit
     es: ensinoumo
 ---
 
-O **NOR-NORI-NORK** é o verbo de **tres argumentos**: alguén (NORK) fai algo (NOR) **a alguén** (NORI). En galego corresponde ás construcións con dous pronomes — *dóucheo*, *díxenllo*, *ensinoumo*.
+O **NOR-NORI-NORK** é o verbo de **tres argumentos**: alguén (NORK) fai algo (NOR) **a alguén** (NORI). En galego corresponde ás construcións con dous pronomes — *dóucho*, *díxenllo*, *ensinoumo*.
 
 É o verbo máis complexo do éuscaro, pero en A2 chégache con dominar os **patróns máis usados**.
 
@@ -175,7 +175,7 @@ Compara os tres tipos de "dar":
 | NOR-NORK (transitivo simple) | *Opari bat eman dut.* | Dei un agasallo. |
 | NOR-NORI-NORK (con destinatario) | *Opari bat eman diot Ainarari.* | Deille un agasallo a Ainara. |
 
-> O destinatario leva o caso **NORI (-ari/-ei)**. Vístelo en A1; aquí é o **infixo** do verbo.
+> O destinatario leva o caso **NORI (-ari/-ei)**. Víchelo en A1; aquí é o **infixo** do verbo.
 
 ## Minidiálogo
 

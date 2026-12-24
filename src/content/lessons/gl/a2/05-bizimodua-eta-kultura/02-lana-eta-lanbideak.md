@@ -121,7 +121,7 @@ Lembra este sufixo do A1 — produtivo en oficios:
 
 | Galego | Éuscaro |
 |---|---|
-| ¿En que traballas? | *Zertan egiten duzu lan?* |
+| En que traballas? | *Zertan egiten duzu lan?* |
 | Traballo nunha oficina | *Bulego batean lan egiten dut* |
 | Son autónomo/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
 | Estou no paro | *Langabezian nago* |
@@ -163,11 +163,11 @@ Pasos típicos e vocabulario:
 | Galego | Éuscaro |
 |---|---|
 | Cóntame algo de ti | *Konta iezadazu zerbait zuri buruz* |
-| ¿Por que queres este posto? | *Zergatik nahi duzu lanpostu hau?* |
-| ¿Que experiencia tes? | *Zer esperientzia daukazu?* |
+| Por que queres este posto? | *Zergatik nahi duzu lanpostu hau?* |
+| Que experiencia tes? | *Zer esperientzia daukazu?* |
 | Falo éuscaro, castelán e inglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
 | Estou dispoñible desde xuño | *Ekainetik aurrera nago eskuragarri* |
-| ¿Que **soldo** queres? | *Zer **soldata** nahi duzu?* |
+| Que **soldo** queres? | *Zer **soldata** nahi duzu?* |
 
 ## Oracións de relativo con -**(e)n**
 

@@ -28,7 +28,7 @@ exercises:
   - Hoxe estou en Bilbao
   - Mañá estarei en Bilbao
   - Onte estiven en Bilbao
-  - Estiven en Bilbao
+  - Teño estado en Bilbao
   answer: 2
   explanation: '*Atzo* = onte. *Egon nintzen* = estiven. Pasado completo: feito concreto e pechado.'
 - id: ex-a2-ir1-fb1
@@ -147,7 +147,7 @@ Para que a frase soe a pasado pechado, o éuscaro usa marcadores temporais:
 | Daquela | *Orduan* |
 | En 2010 | *2010ean* |
 
-## Padróns típicos
+## Patróns típicos
 
 > *Atzo ni etxean **nintzen** goiz osoan.* — Onte estiven na casa toda a mañá.
 >

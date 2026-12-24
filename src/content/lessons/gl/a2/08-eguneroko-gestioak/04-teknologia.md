@@ -95,7 +95,7 @@ Do papel ao píxel: a lección de **tecnoloxía cotiá**. Vocabulario que usas c
 
 ## Os aparellos
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | O ordenador | *ordenagailua* |
 | O (ordenador) portátil | *eramangarria* |
@@ -108,7 +108,7 @@ Do papel ao píxel: a lección de **tecnoloxía cotiá**. Vocabulario que usas c
 
 ## A rede e as contas
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | A rede / internet | *sarea / internet* |
 | O wifi | *wifia* |
@@ -126,7 +126,7 @@ Do papel ao píxel: a lección de **tecnoloxía cotiá**. Vocabulario que usas c
 
 ## Os verbos dixitais
 
-| Galego | Euskera |
+| Galego | Éuscaro |
 |---|---|
 | Acender / apagar | *piztu / itzali* |
 | Descargar | *deskargatu / jaitsi* |

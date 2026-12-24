@@ -121,14 +121,14 @@ Nesta lección integradora repásanse **catro declinacións novas** que o A2 eng
 
 ## NORANTZ — cara a (dirección)
 
-> **-(r)antz** sobre o substantivo (mesmo padrón que NORA)
+> **-(r)antz** sobre o substantivo (mesmo patrón que NORA)
 
 | Galego | Éuscaro |
 |---|---|
 | Cara ao monte | *mendi**rantz*** |
 | Cara á casa | *etxe**rantz*** |
 | Cara ao sur | *hego**rantz*** |
-| Cara a ti | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Cara a ti | *zu**ganantz*** (con persoas, *-rantz* vai detrás de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Dirixinme cara á casa.
 >

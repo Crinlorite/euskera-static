@@ -20,7 +20,7 @@ exercises:
   - Como estás?
   - De onde es?
   answer: 1
-  explanation: '"Nolakoa" pregunta pola calidade ou o "como é" de algo ou alguén — descrición permanente, non estado pasaxeiro.'
+  explanation: '"Nolakoa" pregunta pola cualidade ou o "como é" de algo ou alguén — descrición permanente, non estado pasaxeiro.'
 - id: ex-nlk-mc2
   type: multiple-choice
   prompt: Queres dicir "Son alta". Como o dis?
@@ -36,7 +36,7 @@ exercises:
   prompt: Maialen é moi simpática = Maialen oso atsegin___ da.
   answers:
   - a
-  explanation: 'Adxectivo + artigo `-a` cando describes unha calidade: *atsegina*.'
+  explanation: 'Adxectivo + artigo `-a` cando describes unha cualidade: *atsegina*.'
 - id: ex-nlk-fb2
   type: fill-in-blank
   prompt: Hura ___ da. (El é baixo) — usa "baxu" + artigo.
@@ -107,7 +107,7 @@ Cando queres describir como é unha persoa ou unha cousa de maneira **estable** 
 | *Nolakoa da?* | Como é? (a "el/ela") |
 | *Nolakoak dira?* | Como son? (a "eles") |
 
-> **Nolakoa** = Como? (en sentido de calidade). Non confundas con **nola** ("como" en estado: *nola dago?* = Como está?). A diferenza con *egon* verala na lección 4.
+> **Nolakoa** = Como? (en sentido de cualidade). Non confundas con **nola** ("como" en estado: *nola dago?* = Como está?). A diferenza con *egon* verala na lección 4.
 
 ## A estrutura: suxeito + adxectivo + izan
 

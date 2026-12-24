@@ -16,7 +16,7 @@ exercises:
   prompt: '"Eman zion liburua" significa…'
   options:
   - Dálle o libro
-  - Telle dado o libro
+  - Tenlle dado o libro
   - Deulle o libro
   - Deuche o libro
   answer: 2
@@ -68,7 +68,7 @@ exercises:
   - eu: eman zidan
     es: deume
   - eu: eman nizun
-    es: dínche
+    es: dinche
   - eu: eman zion
     es: deulle
   - eu: eman nion
@@ -76,7 +76,7 @@ exercises:
   - eu: eman ziguten
     es: déronnos
   - eu: eman nizkion
-    es: dínlle (os)
+    es: dinlle (os)
 ---
 
 O pasado NOR-NORI-NORK segue a mesma lóxica que o presente, pero con marcas de **pasado** (as terminacións en -**n** e a inicial cambia).
@@ -118,7 +118,7 @@ Compara presente e pasado:
 | *digu* | **zigun** | el nolo |
 | *digute* | **ziguten** | eles nolo |
 
-> **Padrón:** a marca de quen fai pasa do final ao principio (*dizu**t** → **n**izun*); con el/ela aparece *z-* (*dio → zion*); o infixo NORI mantense parecido (*-t* → *-da-*: *dit → zidan*), e engades **-n** ao final.
+> **Patrón:** a marca de quen fai pasa do final ao principio (*dizu**t** → **n**izun*); con el/ela aparece *z-* (*dio → zion*); o infixo NORI mantense parecido (*-t* → *-da-*: *dit → zidan*), e engades **-n** ao final.
 
 ## Concordancia con NOR plural
 
@@ -159,7 +159,7 @@ Algúns verbos cotiáns van case sempre en NOR-NORI-NORK:
 
 ## Mestura con NOR e NOR-NORK
 
-Unha narración A2 mestura os tres padróns:
+Unha narración A2 mestura os tres patróns:
 
 | Frase | Tipo |
 |---|---|

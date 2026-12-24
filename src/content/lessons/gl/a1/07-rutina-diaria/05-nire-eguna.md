@@ -20,14 +20,14 @@ exercises:
   prompt: '"Zer ordutan esnatzen zara?" significa…'
   options:
   - Que hora é?
-  - A que hora te espertas?
+  - A que hora espertas?
   - Cando te deitas?
   - Que almorzas?
   answer: 1
   explanation: '"Zer ordutan…?" = "a que hora…?". O sufixo "-tan" fai as funcións de "ás (horas)".'
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: Como dirías "Ás sete espértome"?
+  prompt: Como dirías "Ás sete esperto"?
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
@@ -53,7 +53,7 @@ exercises:
   type: flashcards
   cards:
   - eu: Zer ordutan esnatzen zara?
-    es: A que hora te espertas?
+    es: A que hora espertas?
   - eu: Zer ordutan oheratzen zara?
     es: A que hora te deitas?
   - eu: Zer egiten duzu goizean?
@@ -86,7 +86,7 @@ Esta lección une todo o da unidade: hora, momentos do día, verbos de rutina e 
 
 | Pregunta | Galego |
 |---|---|
-| *Zer ordutan esnatzen zara?* | A que hora te espertas? |
+| *Zer ordutan esnatzen zara?* | A que hora espertas? |
 | *Zer ordutan jaikitzen zara?* | A que hora te ergues? |
 | *Zer ordutan gosaltzen duzu?* | A que hora almorzas? |
 | *Zer ordutan bazkaltzen duzu?* | A que hora xantas? |
@@ -98,7 +98,7 @@ Esta lección une todo o da unidade: hora, momentos do día, verbos de rutina e 
 
 ## "Ás X" — como dicilo
 
-Para responder "ás (horas)", colle a hora en plural e cambia *-ak* por **-etan** (*hiru* e *lau* conservan o seu -r-: *hiruretan*, *lauretan*):
+Para responder "ás (horas)", colle a hora en plural e cambia *-ak* por **-etan** (*hiru* e *lau* conservan a súa -r-: *hiruretan*, *lauretan*):
 
 | Hora | "Ás…" |
 |---|---|
@@ -121,13 +121,13 @@ Le este texto exemplo e fíxate en como se enlazan todas as pezas:
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Tradución aproximada:
-> *Eu espértome ás sete da mañá. Érgome amodiño e vou ao baño. Dúchome, vístome e vou á cociña. Na cociña preparo o almorzo e almorzo tranquilamente. Despois saio da casa e vou ao traballo. Ás dúas do mediodía xanto. Pola tarde ás veces vou ao cine, outras veces estou cos amigos. Pola noite, ceo na casa, vexo a tele e déitome ás once.*
+> *Eu esperto ás sete da mañá. Érgome amodiño e vou ao baño. Dúchome, vístome e vou á cociña. Na cociña preparo o almorzo e almorzo tranquilamente. Despois saio da casa e vou ao traballo. Ás dúas do mediodía xanto. Pola tarde ás veces vou ao cine, outras veces estou cos amigos. Pola noite, ceo na casa, vexo a tele e déitome ás once.*
 
 ## Constrúe o teu
 
 Segue este modelo coa túa información real. É a mellor maneira de fixar o aprendido:
 
-1. **A que hora te espertas:** *Goizeko ___etan esnatzen naiz.*
+1. **A que hora espertas:** *Goizeko ___etan esnatzen naiz.*
 2. **Que fas ao te ergueres:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Como vas ao traballo ou estudo:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Que fas pola tarde:** *Arratsaldean ...*
@@ -144,4 +144,4 @@ Segue este modelo coa túa información real. É a mellor maneira de fixar o apr
 - *Beti* — sempre
 - *Inoiz ez* — nunca
 
-> **Nota cultural:** en Euskal Herria moita xente xanta (*bazkaldu*) entre as 14:00 e as 15:00 e cea (*afaldu*) bastante tarde, sobre as 21:00-22:00. *Hamaiketakoa* — o xantar das once da mañá, xeralmente un pintxo ou bocadillo — é unha institución. Se vas a unha cuadrilla e ás 11h alguén di *hamaiketakoa egitera goaz*, xa sabes o que toca.
+> **Nota cultural:** en Euskal Herria moita xente xanta (*bazkaldu*) entre as 14:00 e as 15:00 e cea (*afaldu*) bastante tarde, sobre as 21:00-22:00. *Hamaiketakoa* — o petisco das once da mañá, xeralmente un pintxo ou bocadillo — é unha institución. Se vas a unha cuadrilla e ás 11h alguén di *hamaiketakoa egitera goaz*, xa sabes o que toca.

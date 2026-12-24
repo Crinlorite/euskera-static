@@ -22,7 +22,7 @@ exercises:
   - eu: ondoan
     es: ao lado
   - eu: gainean
-    es: encima
+    es: enriba
   - eu: azpian
     es: debaixo
   - eu: artean
@@ -103,7 +103,7 @@ Unha vez que sabes dicir "está en X", o seguinte paso é dicir **onde exactamen
 
 ## As posicións básicas
 
-| Euskera | Galego |
+| Éuscaro | Galego |
 |---|---|
 | *aurrean* | diante |
 | *atzean* | detrás |
@@ -121,7 +121,7 @@ Unha vez que sabes dicir "está en X", o seguinte paso é dicir **onde exactamen
 
 A fórmula básica é **(referencia)-(r)en + posición**. A referencia toma o xenitivo `-(r)en` (o que vale "do/da" en galego):
 
-| Euskera | Galego (literal) |
+| Éuscaro | Galego (literal) |
 |---|---|
 | **mahaiaren gainean** | enriba da mesa (lit. "da mesa, enriba") |
 | **etxearen aurrean** | diante da casa |
@@ -144,7 +144,7 @@ Patrón: a referencia vai primeiro, **logo** a posición. É exactamente ao rev�
 
 Para sinalar de forma rápida hai tres adverbios — son **tres distancias**, as mesmas que en galego (*aquí / aí / alí*):
 
-| Euskera | Galego | Cando |
+| Éuscaro | Galego | Cando |
 |---|---|---|
 | *hemen* | aquí | preto do falante |
 | *hor* | aí | preto do oínte |

@@ -140,7 +140,7 @@ Se te fixas, moitas profesións levan sufixos típicos:
 
 - **`-ari` / `-lari`** → "o/a que se dedica a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "o/a que fai…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain`** → "gardián/a de…": *erizain* (coidador/a de enfermos = enfermeiro/a), *atezaina* (porteiro/a).
+- **`-zain`** → "gardián/gardiá de…": *erizain* (coidador/a de enfermos = enfermeiro/a), *atezaina* (porteiro/a).
 - **`-tzaile`** → forma produtiva: *saltzailea* (vendedor/a), *suhiltzailea* (bombeiro/a).
 
 Saber identificar estes sufixos axúdache a **adiviñar** profesións novas sen dicionario.

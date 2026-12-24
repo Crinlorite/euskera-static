@@ -39,7 +39,7 @@ exercises:
   - Gidabaimena
   - Tiketa
   answer: 3
-  explanation: '*Tiketa* = o tícket/recibo. Sen tícket non hai paraíso (nin devolución).'
+  explanation: '*Tiketa* = o tique/recibo. Sen tique non hai paraíso (nin devolución).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Podo probar estes pantalóns? = praka hauek ___ ditzaket?"
@@ -63,7 +63,7 @@ exercises:
     - { eu: "aldatu", es: "cambiar" }
     - { eu: "itzuli", es: "devolver" }
     - { eu: "dirua itzuli", es: "devolver os cartos" }
-    - { eu: "tiketa", es: "o tícket" }
+    - { eu: "tiketa", es: "o tique" }
     - { eu: "merkealdiak", es: "as rebaixas" }
     - { eu: "deskontua", es: "o desconto" }
     - { eu: "beste kolore batean", es: "noutra cor" }
@@ -80,7 +80,7 @@ exercises:
   - eu: Aldatu nahi nuke
     es: Quería cambialo
   - eu: Tiketa badaukazu?
-    es: Ten o tícket?
+    es: Ten o tique?
   - eu: Akats bat dauka
     es: Ten un defecto
 ---
@@ -117,7 +117,7 @@ Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar r
 | Quero cambialo | *Aldatu nahi dut* |
 | Quero devolvelo | *Itzuli nahi dut* |
 | Devólvenme os cartos? | *Dirua itzuliko didazue?* |
-| O tícket | *tiketa* |
+| O tique | *tiketa* |
 | Ten un defecto | *Akats bat dauka* |
 | Está sen estrear | *Erabili gabe dago* |
 | O prazo de devolución | *Itzultzeko epea* |

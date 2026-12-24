@@ -154,7 +154,7 @@ O "comprar**ía** / iría / sería" fórmase con **-ko/-go** (a mesma marca que 
 | nik | **nuke** | eu o —ría |
 | zuk | **zenuke** | ti o —rías |
 | hark | **luke** | el o —ría |
-| guk | **genuke** | o —ríamos |
+| guk | **genuke** | o —riamos |
 | haiek | **lukete** | o —rían |
 
 ### NOR condicional ("eu —ría", intransitivo)

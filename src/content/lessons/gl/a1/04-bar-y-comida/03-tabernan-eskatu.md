@@ -66,7 +66,7 @@ exercises:
   - eu: Beste bat mesedez
     es: Outro, por favor
   - eu: Aizu!
-    es: ¡Oe! (chamar o camareiro)
+    es: Oe! (chamar o camareiro)
   - eu: ona dago
     es: está bo
   - eu: goxoa da
@@ -85,7 +85,7 @@ exercises:
   - eu: Hartuko dut
     es: Tomarei
   - eu: Aizu!
-    es: ¡Oia!
+    es: Oia!
   - eu: Niretzat
     es: Para min
   - eu: ona
@@ -136,13 +136,13 @@ Cando alguén che ofrece algo:
 
 En éuscaro o "oe / oia" típico para chamar a atención é **Aizu!** (informal e moi usado) ou **Mesedez!** (algo máis formal):
 
-> *Aizu, ebakia mesedez!* — ¡Oe, un cortado por favor!
+> *Aizu, ebakia mesedez!* — Oe, un cortado por favor!
 
 ## Comentar e agradecer
 
 - *Oso ona dago.* — Está moi bo.
 - *Goxoa da.* — Está rico / saboroso.
-- *Eskerrik asko!* — ¡Moitas grazas!
+- *Eskerrik asko!* — Moitas grazas!
 - *Ez horregatik.* — De nada.
 
 ## Minidiálogo de bar
@@ -155,6 +155,6 @@ En éuscaro o "oe / oia" típico para chamar a atención é **Aizu!** (informal 
 >
 > — *Ez, eskerrik asko. Kafea bakarrik.* — Non, grazas. Só o café.
 >
-> — *Ederki!* — ¡Estupendo!
+> — *Ederki!* — Estupendo!
 
 > **Nota cultural:** nunha taberna vasca o normal é pedir na barra, beber de pé e falar alto. *Mesedez* e *eskerrik asko* son básicos pero non obrigatorios en cada frase — ao contrario do que poderías pensar, non se considera maleducado un "*ebakia*" seco, sempre que o ton sexa cordial.

@@ -99,7 +99,7 @@ exercises:
     es: Chegamos a tempo
 ---
 
-Segunda parada: **comprar o billete e non perder o tren**. Aquí reciclas dúas armas do A1 — *zenbat balio du?* (prezos) e as horas — e póñelas a traballar no portelo.
+Segunda parada: **comprar o billete e non perder o tren**. Aquí reciclas dúas armas do A1 — *zenbat balio du?* (prezos) e as horas — e polas a traballar no portelo.
 
 ## No portelo
 

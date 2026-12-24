@@ -126,7 +126,7 @@ Móntase sobre o **-n** que aprendiches onte nas zehar-galderak (ves como encaix
 
 **Participio + ondoren** (ou *eta gero*):
 
-> *Bazkaldu **ondoren**, siesta txiki bat.* — Despois de xantar, unha sestriña.
+> *Bazkaldu **ondoren**, siesta txiki bat.* — Despois de xantar, unha sestiña.
 >
 > *Lana bukatu **eta gero**, poteo bat?* — Despois de acabar o traballo, un poteo?
 

@@ -50,21 +50,21 @@ exercises:
   - eu: amaginarreba
     es: sogra
   - eu: koinatu
-    es: cunhado
+    es: cuñado
   - eu: koinata
-    es: cunhada
+    es: cuñada
 ---
 
-Máis aló de pais, irmáns e fillos, a familia esténdese con tíos, primos, sobriños e a familia política. Aquí tes o vocabulario máis usado.
+Máis aló de pais, irmáns e fillos, a familia esténdese con tíos, curmáns, sobriños e a familia política. Aquí tes o vocabulario máis usado.
 
-## Tíos e primos
+## Tíos e curmáns
 
 | Éuscaro | Galego |
 |---|---|
 | *osaba* | tío |
 | *izeba* | tía |
-| *lehengusu* | primo |
-| *lehengusina* | prima |
+| *lehengusu* | curmán |
+| *lehengusina* | curmá |
 | *iloba* | sobriño/a (tamén "neto/a" nalgúns dialectos — o contexto decide) |
 
 ## Familia política
@@ -73,15 +73,15 @@ Máis aló de pais, irmáns e fillos, a familia esténdese con tíos, primos, so
 |---|---|
 | *aitaginarreba* | sogro |
 | *amaginarreba* | sogra |
-| *koinatu* | cunhado |
-| *koinata* | cunhada |
+| *koinatu* | cuñado |
+| *koinata* | cuñada |
 | *errain* | nora |
 | *suhi* | xenro |
 
-## Padróns de uso
+## Patróns de uso
 
 - *Nire osaba Bilbon bizi da.* — O meu tío vive en Bilbao.
-- *Bere lehengusinak hamabi urte ditu.* — A súa prima ten doce anos.
-- *Zure koinata euskalduna da?* — A túa cunhada é vasca?
+- *Bere lehengusinak hamabi urte ditu.* — A súa curmá ten doce anos.
+- *Zure koinata euskalduna da?* — A túa cuñada é vasca?
 
 > As palabras para a familia política fórmanse a miúdo combinando palabras existentes (*aita-* + *ginarreba*). Non fai falta memorizar a lóxica interna; co uso aséntanse.

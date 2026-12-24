@@ -129,7 +129,7 @@ A pregunta: ***Zertara** etorri zara?* (a que viñeches?) → *Laguntzera!* (a a
 | Hai movemento? | Sufixo | Exemplo |
 |---|---|---|
 | Non — é un "para" | **-tzeko** | *Hau ikasteko da* |
-| Si — vas/ves A | **-tzera** | *Ikastera noa* |
+| Si — vas/vés A | **-tzera** | *Ikastera noa* |
 
 > Trampa clásica: "vou comprar" (ir mercar) NON é futuro en éuscaro — é movemento: *erostera noa*. O futuro de verdade xa o tes: *erosiko dut*.
 

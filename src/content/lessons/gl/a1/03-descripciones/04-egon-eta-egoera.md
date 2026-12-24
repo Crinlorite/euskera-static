@@ -90,9 +90,9 @@ exercises:
   - eu: nekatuta
     es: cansado
   - eu: haserre
-    es: enfadado
+    es: anoxado
   - eu: gaixorik
-    es: enfermo
+    es: doente
   - eu: ondo
     es: ben
   - eu: gaizki
@@ -101,7 +101,7 @@ exercises:
     es: tranquilo (agora)
 ---
 
-En éuscaro hai dous verbos que reparten doutro xeito o que en galego dicimos con «ser» e «estar». Xa coñeces **izan** ("ser/estar" para calidades). Agora é a quenda de **egon**, que se traduce como "estar" cando falamos de **estados pasaxeiros**: como está alguén hoxe, agora mesmo, neste momento.
+En éuscaro hai dous verbos que reparten doutro xeito o que en galego dicimos con «ser» e «estar». Xa coñeces **izan** ("ser/estar" para cualidades). Agora é a quenda de **egon**, que se traduce como "estar" cando falamos de **estados pasaxeiros**: como está alguén hoxe, agora mesmo, neste momento.
 
 ## O paradigma de egon
 
@@ -121,7 +121,7 @@ En éuscaro hai dous verbos que reparten doutro xeito o que en galego dicimos co
 
 A gran trampa: as palabras de estado que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NON** levan o `-a` final. Compara:
 
-- **Izan** (calidade estable): *Eu alegre son* → *Ni alai**a** naiz.* (con `-a`)
+- **Izan** (cualidade estable): *Eu alegre son* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estado pasaxeiro): *Eu estou contenta hoxe* → *Ni pozik nago.* (sen `-a`)
 
 | Estado | Galego |
@@ -162,4 +162,4 @@ A gran trampa: as palabras de estado que van con **egon** (*pozik*, *nekatuta*, 
 - *Maialen lanean dago.* — Maialen está no traballo.
 - *Liburuak mahaian daude.* — Os libros están na mesa.
 
-> Isto solápase con *izan* de xeito curioso: *Ni ikaslea naiz* ("son estudante" = profesión, calidade), pero *Ni ikastetxean nago* ("estou na escola" = localización). Na próxima lección vémolo en contraste.
+> Isto solápase con *izan* de xeito curioso: *Ni ikaslea naiz* ("son estudante" = profesión, cualidade), pero *Ni ikastetxean nago* ("estou na escola" = localización). Na próxima lección vémolo en contraste.
