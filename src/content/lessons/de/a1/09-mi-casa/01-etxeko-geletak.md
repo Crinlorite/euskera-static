@@ -121,7 +121,7 @@ Das Baskische ist bei diesen Wörtern sehr transparent. Wenn du dir ansiehst, wi
 | *solairua* | Stockwerk (1., 2., …) |
 | *igogailua* | Aufzug |
 | *eskailera* | Treppe |
-| *ataria* | Hauseingang / Portal |
+| *ataria* | Hauseingang / Eingangsbereich |
 
 Um zu sagen, in welchem Stockwerk du wohnst:
 

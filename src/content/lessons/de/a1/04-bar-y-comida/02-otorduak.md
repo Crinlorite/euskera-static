@@ -63,9 +63,9 @@ exercises:
   - eu: gosaldu
     es: frühstücken
   - eu: bazkaldu
-    es: mittagessen
+    es: zu Mittag essen
   - eu: afaldu
-    es: abendessen
+    es: zu Abend essen
   - eu: gose naiz
     es: ich habe Hunger
   - eu: egarri naiz
@@ -101,7 +101,7 @@ Jede Mahlzeit des Tages hat im Baskischen ihren eigenen Namen. Diese zu kennen, 
 | *askaria* | Nachmittagsimbiss | nachmittags |
 | *afaria* | Abendessen | abends |
 
-> **Hamaiketakoa** bedeutet wörtlich „das von elf Uhr“ (*hamaika* = elf). Es ist die typisch baskische Pause am Vormittag: ein *pintxo*, ein Kaffee oder ein *zurito* mit einer Kleinigkeit. Es ist kein großes Frühstück und auch kein Mittagessen; es ist etwas dazwischen, das man auf der Straße, in der Taverne, mit Arbeitskollegen oder der *cuadrilla* (Freundesgruppe) einnimmt.
+> **Hamaiketakoa** bedeutet wörtlich „das von elf Uhr“ (*hamaika* = elf). Es ist die typisch baskische Pause am Vormittag: ein *pintxo*, ein Kaffee oder ein *zurito* mit einer Kleinigkeit. Es ist kein großes Frühstück und auch kein Mittagessen; es ist etwas dazwischen, das man auf der Straße, in der Bar, mit Arbeitskollegen oder der *cuadrilla* (Freundesgruppe) einnimmt.
 
 ## Verben: jan, edan und die spezifischen Verben
 
@@ -110,10 +110,10 @@ Jede Mahlzeit des Tages hat im Baskischen ihren eigenen Namen. Diese zu kennen, 
 | *jan* | essen (allgemein) |
 | *edan* | trinken |
 | *gosaldu* | frühstücken |
-| *bazkaldu* | mittagessen |
-| *afaldu* | abendessen |
+| *bazkaldu* | zu Mittag essen |
+| *afaldu* | zu Abend essen |
 
-> Es gibt spezifische Verben für jede Mahlzeit (genau wie im Deutschen „frühstücken / mittagessen / abendessen“). Auf A1-Niveau wirst du sie eher wiedererkennen als konjugieren – vorerst genügt es zu wissen, dass es sie gibt.
+> Es gibt spezifische Verben für jede Mahlzeit (anders als im Deutschen, wo nur „frühstücken“ ein eigenes Verb ist und man sonst „zu Mittag essen / zu Abend essen“ sagt). Auf A1-Niveau wirst du sie eher wiedererkennen als konjugieren – vorerst genügt es zu wissen, dass es sie gibt.
 
 ## Hunger und Durst
 
@@ -124,12 +124,12 @@ Um auf Baskisch „Ich habe Hunger“ / „Ich habe Durst“ zu sagen, wird **ni
 - **Maialen gose da.** — Maialen hat Hunger.
 - **Gu egarri gara.** — Wir haben Durst.
 
-> Diese Konstruktion mag dich überraschen. Im Baskischen werden körperliche Empfindungen wie Hunger, Durst oder Müdigkeit oft mit *izan* + Adjektiv ausgedrückt, als wären sie ein Seinszustand. Du wirst das auch bei *logura naiz* (ich bin müde / habe Schlaf) sehen. Achtung: „Mir ist kalt“ folgt diesem Muster nicht – man sagt *hotzak nago*, mit *egon*.
+> Diese Konstruktion mag dich überraschen. Im Baskischen werden körperliche Empfindungen wie Hunger, Durst oder Müdigkeit oft mit *izan* + Adjektiv ausgedrückt, als wären sie ein Seinszustand. Du wirst das auch bei *logura naiz* (ich bin müde / schläfrig) sehen. Achtung: „Mir ist kalt“ folgt diesem Muster nicht – man sagt *hotzak nago*, mit *egon*.
 
 ## Typische Sätze
 
 - *Goizean gosaria hartzen dut.* — Morgens frühstücke ich (wörtlich: „ich nehme das Frühstück“).
-- *Hamaiketakoa egiten dugu lankideekin.* — Wir machen den *hamaiketako* mit den Kollegen.
+- *Hamaiketakoa egiten dugu lankideekin.* — Wir machen das *hamaiketako* mit den Kollegen.
 - *Etxean bazkaltzen dut.* — Ich esse zu Hause zu Mittag.
 - *Afari ona prestatu dugu.* — Wir haben ein gutes Abendessen zubereitet.
 - *Gose naiz, zer dago jateko?* — Ich habe Hunger, was gibt es zu essen?

@@ -101,7 +101,7 @@ exercises:
     es: bukatuko (er/sie/es wird beenden)
 ---
 
-Bisher konntest du über die Gegenwart und die Vergangenheit sprechen. Diese Lektion öffnet die dritte Tür: **die Zukunft** (*geroaldia*). Die gute Nachricht: Wenn du die Partizipien bereits beherrschst (und das tust du seit A1!), ist das Futur fast ein Geschenk – es wird **auf dem Partizip** gebildet, ohne neue Hilfsverbformen.
+Bisher konntest du über die Gegenwart und die Vergangenheit sprechen. Diese Einheit öffnet die dritte Tür: **die Zukunft** (*geroaldia*). Die gute Nachricht: Wenn du die Partizipien bereits beherrschst (und das tust du seit A1!), ist das Futur fast ein Geschenk – es wird **auf dem Partizip** gebildet, ohne neue Hilfsverbformen.
 
 ## Die Formel
 

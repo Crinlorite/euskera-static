@@ -74,7 +74,7 @@ Der Kellner wird mit einer dieser Fragen beginnen:
 
 Um deine Bestellung zu strukturieren, gibt es vier sehr nützliche Ausdrücke:
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *Hasteko...* | Als Vorspeise... |
 | *Bigarrenerako...* | Als Hauptgang... |

@@ -37,7 +37,7 @@ exercises:
   options:
   - Ich bin sein/ihr Kollege/ihre Kollegin
   - Du bist mein Kollege
-  - Er/Sie ist mein/e Arbeitskollege/in
+  - Er/Sie ist mein/e Arbeitskollege/Arbeitskollegin
   - Wir haben einen Kollegen
   answer: 2
   explanation: „Bera“ = er/sie, „lankidea“ = Arbeitskollege/Arbeitskollegin, „da“ = ist.
@@ -112,7 +112,7 @@ Die Grundformel lautet:
 | *Hau nire bizilaguna da.* | Das ist mein Nachbar. |
 | *Hauek nire lankideak dira.* | Das sind meine Arbeitskollegen. |
 
-> Beachte: für eine einzelne Person verwendest du **da** und für mehrere **dira**. Es ist dieselbe Konjugation von *izan*, die du bereits kennst, in der dritten Person.
+> Beachte: Für eine einzelne Person verwendest du **da** und für mehrere **dira**. Es ist dieselbe Konjugation von *izan*, die du bereits kennst, in der dritten Person.
 
 ## Hura und bera
 
@@ -143,4 +143,4 @@ Wie du bereits von *izan* weißt, steht die Verneinung vor dem Verb:
 - *Hau **ez da** Egoitz.* — Das ist nicht Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Er/Sie ist kein Arzt, sondern Lehrer/in.
 
-> **Tipp:** um bei der Wortstellung nicht durcheinander zu kommen, merke dir, dass bei der Verneinung **ez immer direkt vor dem konjugierten Verb steht**: *ez da*, *ez naiz*, *ez gara*.
+> **Tipp:** Um bei der Wortstellung nicht durcheinanderzukommen, merke dir, dass bei der Verneinung **ez immer direkt vor dem konjugierten Verb steht**: *ez da*, *ez naiz*, *ez gara*.

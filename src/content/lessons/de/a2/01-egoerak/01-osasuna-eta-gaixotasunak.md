@@ -114,7 +114,7 @@ Im Baskischen gibt es mehrere gebräuchliche Formen:
 
 Wie in A1 werden Symptome mit *eduki* (haben) gebildet:
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Ich habe Fieber | *Sukarra **daukat*** |
 | Ich habe Husten | *Eztula **daukat*** |
@@ -129,7 +129,7 @@ Der **Schmerz** ist im Baskischen ein Substantiv (*mina*) und wird mit dem Körp
 
 > **Körperteil + -ko + mina + daukat**
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Ich habe Kopfschmerzen | *Buruko mina daukat* |
 | Ich habe Halsschmerzen | *Eztarriko mina daukat* |
@@ -144,7 +144,7 @@ Eine andere sehr gebräuchliche Form, besonders wenn etwas „genau jetzt“ weh
 
 ## In der Arztpraxis
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Was fehlt dir? / Was hast du? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Seit wann? | *Noiztik?* |
@@ -155,7 +155,7 @@ Eine andere sehr gebräuchliche Form, besonders wenn etwas „genau jetzt“ weh
 
 ## Fachpersonal und Orte
 
-| Ort / Person | Euskera |
+| Ort / Person | Baskisch |
 |---|---|
 | Das Gesundheitszentrum | *anbulatorioa* |
 | Das Krankenhaus | *ospitalea* |
@@ -164,7 +164,7 @@ Eine andere sehr gebräuchliche Form, besonders wenn etwas „genau jetzt“ weh
 | Die Krankenschwester | *erizaina* |
 | Der Apotheker | *botikaria* |
 | Die Apotheke | *botika* / *farmazia* |
-| Vereinbarter Termin | *aurretiazko hitzordua* |
+| Termin nach Vereinbarung | *aurretiazko hitzordua* |
 
 ## Mini-Dialog
 

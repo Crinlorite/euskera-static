@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-laf-mc1
   type: multiple-choice
-  prompt: 'Wie fragst du einen Freund: „Willst du zum Abendessen kommen?“?'
+  prompt: 'Wie fragst du einen Freund: „Willst du zum Abendessen kommen?“'
   options:
   - Etorri nahi duzu afaltzera?
   - Afari bat duzu?
@@ -36,7 +36,7 @@ exercises:
   explanation: '*Ados* — einverstanden. *Geratuko gara* — „wir werden uns treffen“ (Zukunft von *geratu*).'
 - id: ex-laf-fb1
   type: fill-in-blank
-  prompt: „Ich kann nicht, ich muss morgen arbeiten“ = Ezin dut, bihar ___ dut.
+  prompt: „Ich kann nicht, ich habe morgen Arbeit“ = Ezin dut, bihar ___ dut.
   answers:
   - lana
   - Lana
@@ -155,7 +155,7 @@ Bestellen, jetzt mit allen Teilen:
 
 ## 4. Über das Essen sprechen
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *Oso goxoa zegoen!* | Es war sehr lecker! |
 | *Hau betekada!* | Ich bin so satt! |

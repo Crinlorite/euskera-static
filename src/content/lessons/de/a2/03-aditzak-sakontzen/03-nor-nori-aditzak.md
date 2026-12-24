@@ -22,14 +22,14 @@ exercises:
   explanation: '*Zaizkit* = „sie gefallen mir“ — NOR-NORI mit NOR im Plural.'
 - id: ex-a2-ad3-mc2
   type: multiple-choice
-  prompt: Was bedeutet „Ahaztu zait“?
+  prompt: Was bedeutet „Ahaztu zait“ wörtlich?
   options:
   - Ich habe es vergessen
   - Es ist mir entfallen
   - Ich habe ihn/sie vergessen
   - Er/Sie hat mich vergessen
   answer: 1
-  explanation: '*Ahaztu zait* = „ich habe es vergessen“ — das grammatikalische Subjekt ist die vergessene Sache, und mich (zait) „erreicht“ das Vergessen.'
+  explanation: '*Ahaztu zait* = „es ist mir entfallen“ (sinngemäß „ich habe es vergessen“) — das grammatikalische Subjekt ist die vergessene Sache, und mich (zait) „erreicht“ das Vergessen.'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
   prompt: Lander gefallen Hunde = Landerri txakurrak gustatzen ___ .
@@ -62,7 +62,7 @@ exercises:
   - eu: ahaztu zait
     es: ich habe es vergessen
   - eu: erori zaio
-    es: es ist ihm/ihr hingefallen
+    es: es ist ihm/ihr heruntergefallen
   - eu: gertatu zait
     es: es ist mir passiert
 - id: ex-a2-ad3-mp
@@ -77,7 +77,7 @@ exercises:
   - eu: ahaztu zait
     es: ich habe es vergessen
   - eu: erori zait
-    es: es ist mir hingefallen
+    es: es ist mir heruntergefallen
   - eu: gertatu zait
     es: es ist mir passiert
 ---
@@ -127,7 +127,7 @@ Für NOR **Plural**:
 | *gustatu* | gefallen | *Filmak gustatzen zaizkit* (mir gefallen die Filme) |
 | *iruditu* | scheinen / finden | *Ondo iruditzen zait* (ich finde es gut) |
 | *ahaztu* | vergessen | *Ahaztu zait izena* (ich habe den Namen vergessen) |
-| *erori* | hinfallen | *Erori zaizu boligrafoa* (dir ist der Stift hingefallen) |
+| *erori* | fallen / herunterfallen | *Erori zaizu boligrafoa* (dir ist der Stift heruntergefallen) |
 | *gertatu* | passieren | *Zer gertatu zaizu?* (was ist dir passiert?) |
 | *interesatu* | interessieren | *Politika interesatzen zait* (Politik interessiert mich) |
 | *axola izan* | wichtig sein | *Ez zait axola* (es ist mir egal) |
@@ -141,7 +141,7 @@ Für NOR **Plural**:
 | Mir gefällt das Kino | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Mir gefallen die Filme | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
 | Du findest es gut | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
-| Ihm/Ihr ist ein Buch hingefallen | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
+| Ihm/Ihr ist ein Buch heruntergefallen | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Ich habe die Schlüssel vergessen | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
 > **Tipp:** Die betroffene Person steht im NORI (-ari/-ei) und erscheint normalerweise am Anfang. Die Sache ist das grammatikalische Subjekt, und das Verb wird damit konjugiert.

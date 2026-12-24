@@ -105,7 +105,7 @@ exercises:
     es: eine große Stadt
 ---
 
-Diese Lektion fasst alles aus der Lerneinheit zusammen: Wortschatz zu Orten, den Lokativ `-(e)an`, räumliche Positionen (*aurrean*, *ondoan*…) und die Unterscheidung zwischen **existieren / sich befinden** (*badago* / *dago*). Wenn du fertig bist, kannst du dein Stadtviertel oder dein Dorf mit echten Sätzen beschreiben.
+Diese Lektion fasst alles aus der Einheit zusammen: Wortschatz zu Orten, den Lokativ `-(e)an`, räumliche Positionen (*aurrean*, *ondoan*…) und die Unterscheidung zwischen **existieren / sich befinden** (*badago* / *dago*). Wenn du fertig bist, kannst du dein Stadtviertel oder dein Dorf mit echten Sätzen beschreiben.
 
 ## Der Aufbau einer Beschreibung
 
@@ -118,7 +118,7 @@ Eine typische Beschreibung eines Stadtviertels oder Dorfes folgt diesem Aufbau:
 
 ## Wortschatz zur Beschreibung
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *handi* | groß |
 | *txiki* | klein |
@@ -163,4 +163,4 @@ Stell dir vor, dein Partner / deine Partnerin kennt dein Viertel nicht. Beschrei
 4. Welche drei Dinge es **nicht gibt** (mit *ez dago … rik*).
 5. Wo genau dein Haus ist (Straße, Stockwerk, neben was).
 
-> **Kultureller Hinweis:** viele baskische Stadtviertel und Dörfer haben als Bezugspunkte den **frontoia** (Pelota-Spielfeld) und die **eliza** (Kirche), normalerweise nebeneinander und in der Nähe des Hauptplatzes. Wenn dein Viertel einen Platz, einen *frontoia* oder eine Kirche hat, ist das der beste Anhaltspunkt, um jemanden zu orientieren.
+> **Kultureller Hinweis:** Viele baskische Stadtviertel und Dörfer haben als Bezugspunkte den **frontoia** (Pelota-Spielfeld) und die **eliza** (Kirche), normalerweise nebeneinander und in der Nähe des Hauptplatzes. Wenn dein Viertel einen Platz, einen *frontoia* oder eine Kirche hat, ist das der beste Anhaltspunkt, um jemanden zu orientieren.

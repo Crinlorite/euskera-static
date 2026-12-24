@@ -84,7 +84,7 @@ exercises:
     - { eu: "bizikletaz", es: "mit dem Rad" }
 ---
 
-Die Reise-Lektion beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, um sie zu benutzen. Mit dem Instrumental *-z*, das du bereits aus A1 kennst, wird „mit dem Zug“ oder „mit dem Fahrrad“ zu einem Suffix.
+Die Reise-Einheit beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, um sie zu benutzen. Mit dem Instrumental *-z*, das du bereits aus A1 kennst, wird „mit dem Zug“ oder „mit dem Fahrrad“ zu einem Suffix.
 
 ## Die Verkehrsmittel
 
@@ -94,7 +94,7 @@ Die Reise-Lektion beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, u
 | Der Bus | *autobusa* | *autobusez* |
 | Das Flugzeug | *hegazkina* | *hegazkinez* |
 | Das Schiff | *itsasontzia* | *itsasontziz* |
-| Das Auto | *autoa* (coloquial: *kotxea*) | *autoz* |
+| Das Auto | *autoa* (umgangssprachlich: *kotxea*) | *autoz* |
 | Das Fahrrad | *bizikleta* | *bizikletaz* |
 | Zu Fuß | — | *oinez* |
 

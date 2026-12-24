@@ -115,7 +115,7 @@ Das löst 80 % der Situationen für dich. Achte auf zwei Dinge:
 
 Um etwas natürlicher und weniger wie ein „Roboter“ zu klingen, gibt es andere, ebenso korrekte Möglichkeiten:
 
-- **Hartuko dut...** — *Ich werde nehmen...* (wörtlich: „ich werde nehmen“). Sehr gebräuchlich.
+- **Hartuko dut...** — *Ich nehme...* (wörtlich: „ich werde nehmen“). Sehr gebräuchlich.
   - *Ebakia hartuko dut.* — Ich nehme einen Cortado.
   - *Garagardo bat hartuko dut.* — Ich nehme ein Bier.
 - **Niretzat...** — *Für mich...* (wenn ihr für mehrere Personen bestellt).
@@ -151,10 +151,10 @@ Auf Baskisch ist das typische „Hallo! / Entschuldigung!“, um Aufmerksamkeit 
 >
 > — *Kafesnea hartuko dut, mesedez.* — Ich nehme einen Milchkaffee, bitte.
 >
-> — *Eta jateko? Ogitarteko bat?* — Und zum Essen? Ein Sandwich?
+> — *Eta jateko? Ogitarteko bat?* — Und zum Essen? Ein belegtes Brötchen?
 >
 > — *Ez, eskerrik asko. Kafea bakarrik.* — Nein, danke. Nur den Kaffee.
 >
 > — *Ederki!* — Ausgezeichnet!
 
-> **Kultureller Hinweis:** In einer baskischen Taverne ist es normal, an der Theke zu bestellen, im Stehen zu trinken und laut zu sprechen. *Mesedez* und *eskerrik asko* sind grundlegend, aber nicht in jedem Satz obligatorisch — anders als im Deutschen gilt ein trockenes „*ebakia*“ nicht als unhöflich, solange der Ton freundlich ist.
+> **Kultureller Hinweis:** In einer baskischen Bar ist es normal, an der Theke zu bestellen, im Stehen zu trinken und laut zu sprechen. *Mesedez* und *eskerrik asko* sind grundlegend, aber nicht in jedem Satz obligatorisch — anders als im Deutschen gilt ein trockenes „*ebakia*“ nicht als unhöflich, solange der Ton freundlich ist.

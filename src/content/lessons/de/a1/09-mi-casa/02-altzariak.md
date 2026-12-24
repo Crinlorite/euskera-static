@@ -99,7 +99,7 @@ exercises:
     es: Badewanne
 ---
 
-Jedes Zimmer hat seine eigenen Möbel. Das allgemeine Wort für „Möbel“ ist **altzaria** (im Plural *altzariak*). Gehen wir durch die Zimmer des Hauses.
+Jedes Zimmer hat seine eigenen Möbel. Das allgemeine Wort für „Möbelstück“ ist **altzaria** (im Plural *altzariak*, „Möbel“). Gehen wir durch die Zimmer des Hauses.
 
 ## Egongelan — Im Wohnzimmer
 

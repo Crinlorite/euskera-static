@@ -12,12 +12,12 @@ covers:
 exercises:
 - id: ex-a2-bi3-mc1
   type: multiple-choice
-  prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" ist die Bitte für…'
+  prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" ist die Bitte um…'
   options:
   - Ein Einzelzimmer ohne Frühstück
   - Ein Doppelzimmer mit Frühstück inbegriffen
   - Zwei Einzelzimmer
-  - Ein Tisch für zwei mit Frühstück
+  - Einen Tisch für zwei mit Frühstück
   answer: 1
   explanation: '*Gela bikoitza* = Doppelzimmer; *gosaria barne* = Frühstück inbegriffen. *Nahi nuke* = ich möchte (die höfliche Form, die du bereits kennst).'
 - id: ex-a2-bi3-mc2
@@ -89,7 +89,7 @@ exercises:
     es: Das WLAN ist kostenlos
 ---
 
-Du weißt schon, wie man ankommt; jetzt ist es Zeit zu **schlafen**. Vom Hotel bis zum Landhaus (*landetxea* — sehr typisch für das Baskenland), behandelt diese Lektion die Reservierung, den Check-in und Fragen während des Aufenthalts.
+Du weißt schon, wie man ankommt; jetzt ist es Zeit zu **schlafen**. Vom Hotel bis zum Landhaus (*landetxea* — sehr typisch für das Baskenland) behandelt diese Lektion die Reservierung, den Check-in und Fragen während des Aufenthalts.
 
 ## Wo man schlafen kann
 

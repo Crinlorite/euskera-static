@@ -51,7 +51,7 @@ exercises:
   prompt: Ich habe die Absicht, drei Museen zu besuchen = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
-  explanation: 'Wiederholung aus Einheit 06: *-tzeko asmoa dut* = ich habe die Absicht zu. Reisen sind das reinste Feld der Absichten.'
+  explanation: 'Wiederholung aus Einheit 06: *-tzeko asmoa dut* = ich habe die Absicht zu … Reisen sind das reinste Feld der Absichten.'
 - id: ex-a2-bi4-fc
   type: flashcards
   cards:
@@ -118,7 +118,7 @@ Eine Reise genießt man zweimal: wenn man sie erlebt und **wenn man sie plant**.
 
 ## Der Koffer
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Der Koffer / der Rucksack | *maleta / motxila* |
 | Die Dokumente | *agiriak* |

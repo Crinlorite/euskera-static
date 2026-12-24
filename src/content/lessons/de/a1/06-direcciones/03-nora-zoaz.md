@@ -188,4 +188,4 @@ Auch die Demonstrativpronomen haben ihre NORA-Form:
 - **Hona zatoz?** — Kommst du hierher?
 - **Hara doaz.** — Sie gehen dorthin.
 
-> **Wichtige Erinnerung:** verwirrt am Anfang viele Leute: *etxean* (zu Hause) ≠ *etxera* (nach Hause) ≠ *etxetik* (von zu Hause, Lektion 04). Alle drei ähneln sich, weil sie sich alle auf „Haus“ beziehen, aber die Information ist völlig anders. Merke dir: **NON = -an (sein)**, **NORA = -ra (gehen)**, **NONDIK = -tik (kommen, Lektion 4)**.
+> **Wichtige Erinnerung:** Das verwirrt am Anfang viele Leute: *etxean* (zu Hause) ≠ *etxera* (nach Hause) ≠ *etxetik* (von zu Hause, Lektion 04). Alle drei ähneln sich, weil sie sich alle auf „Haus“ beziehen, aber die Information ist völlig anders. Merke dir: **NON = -an (sein)**, **NORA = -ra (gehen)**, **NONDIK = -tik (kommen, Lektion 4)**.

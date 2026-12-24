@@ -91,7 +91,7 @@ exercises:
     es: Unterschreiben Sie bitte hier
 ---
 
-Neue Lektion: **das praktische Leben**. Niemand reist jeden Tag, aber jeder landet irgendwann bei der Bank oder der Post. Fangen wir damit an — und du wirst sehen, wie viel A1 du wiederholst: Zahlen, Preise, *nahi dut*, *behar dut*…
+Neue Einheit: **das praktische Leben**. Niemand reist jeden Tag, aber jeder landet irgendwann bei der Bank oder der Post. Fangen wir damit an — und du wirst sehen, wie viel A1 du wiederholst: Zahlen, Preise, *nahi dut*, *behar dut*…
 
 ## Bei der Bank (banketxea)
 

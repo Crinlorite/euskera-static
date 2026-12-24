@@ -92,7 +92,7 @@ Um nach der Uhrzeit zu fragen, benutzt man **Zer ordu da?** („Wie spät ist es
 
 ## Die vollen Stunden
 
-| Uhrzeit | Euskera |
+| Uhrzeit | Baskisch |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |

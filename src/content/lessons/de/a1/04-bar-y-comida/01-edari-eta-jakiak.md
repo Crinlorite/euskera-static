@@ -124,7 +124,7 @@ Als Begleitung zu deinem Getränk:
 | *ogia* | das Brot |
 | *gazta* | Käse |
 | *urdaiazpikoa* | Schinken |
-| *tortilla* | Tortilla (Kartoffelomlett) |
+| *tortilla* | Tortilla (Kartoffelomelett) |
 | *patata frijituak* | Pommes frites |
 | *gozokia* | Süßigkeit (allgemein) |
 | *txokolatea* | Schokolade |
@@ -133,7 +133,7 @@ Als Begleitung zu deinem Getränk:
 
 Fast alle diese Wörter haben ein **`-a`** am Ende, wenn sie „neutral“ in einem Satz erscheinen: Das ist der Artikel „der / die / das“.
 
-- *Ardoa gustatzen zait.* — Ich mag den Wein.
+- *Ardoa gustatzen zait.* — Ich mag Wein.
 - *Ura nahi dut.* — Ich möchte Wasser.
 
 Wenn du „einen/eine/ein“ bestellst, verschwindet das `-a` und **bat** („eins/ein/eine“) tritt hinzu:

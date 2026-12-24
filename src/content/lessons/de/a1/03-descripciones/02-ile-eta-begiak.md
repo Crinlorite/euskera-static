@@ -112,7 +112,7 @@ Um Haare und Augen auf Baskisch zu beschreiben, verwendet man nicht **izan** (�
 
 Das Wort für „Haar“ ist **ile** (mit Artikel: *ilea*). Die Adjektive stehen dahinter, und nur das letzte trägt die Endung `-a`:
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *ile beltza* | schwarzes Haar |
 | *ile horia* | blondes Haar |
@@ -133,7 +133,7 @@ Das Wort für „Haar“ ist **ile** (mit Artikel: *ilea*). Die Adjektive stehen
 
 Im Gegensatz zum Haar ist „die Augen“ **Plural** (*begiak*). Daher stehen auch die Adjektive im Plural (`-ak`) und man verwendet **ditut / ditu**:
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *begi urdinak* | blaue Augen |
 | *begi marroiak* | braune Augen |
@@ -149,7 +149,7 @@ Im Gegensatz zum Haar ist „die Augen“ **Plural** (*begiak*). Daher stehen au
 
 Um „der/die X trägt“ oder „mit X“ zu sagen, hat das Baskische ein sehr produktives Suffix: **-duna** (Singular) / **-dunak** (Plural). Es wird an das Substantiv angehängt und die Person wird zu „der mit der Brille“, „der mit dem Bart“...
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *betaurrekoduna* | mit Brille / der/die mit der Brille |
 | *bizarduna* | mit Bart |

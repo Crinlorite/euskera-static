@@ -19,7 +19,7 @@ exercises:
   - Sehr hübsch
   - Zu klein
   answer: 1
-  explanation: 'Das *-egi* aus Lektion 04 (gehiegi/gutxiegi), angewendet auf die Größe: handi**egi**a = zu groß; txiki**egi**a = zu klein.'
+  explanation: 'Das *-egi* aus Einheit 04 (gehiegi/gutxiegi), angewendet auf die Größe: handi**egi**a = zu groß; txiki**egi**a = zu klein.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Du möchtest etwas zurückgeben und das Geld zurückbekommen. Du sagst …"
@@ -42,9 +42,9 @@ exercises:
   explanation: '*Tiketa* = der Kassenbon. Ohne Kassenbon kein Paradies (und keine Rückgabe).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: "Kann ich diese Hosen anprobieren? = praka hauek ___ ditzaket?"
+  prompt: "Kann ich diese Hose anprobieren? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba"]
-  explanation: "*Probatu* = anprobieren. Mit Ahalera: probatu **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: das Wort \"praka\" steht im Plural, wie „Hosen“ im Deutschen)."
+  explanation: "*Probatu* = anprobieren. Mit Ahalera: probatu **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: „praka“ steht im Baskischen im Plural, auch wenn es nur eine Hose ist)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Es ist mir zu klein; ich möchte es umtauschen = txikia geratzen zait; ___ nahi dut.
@@ -132,13 +132,13 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 >
 > *— Primeran, eskerrik asko.*
 
-Achte auf das verkettete NOR-NORI-NORK: *itzuliko didazue* (ihr werdet es mir zurückgeben), *itzuliko dizugu* (wir werden es dir zurückgeben). Lektion 03 im echten Leben.
+Achte auf das verkettete NOR-NORI-NORK: *itzuliko didazue* (ihr werdet es mir zurückgeben), *itzuliko dizugu* (wir werden es dir zurückgeben). Einheit 03 im echten Leben.
 
 ## Schlussverkauf und Preise (Wiederholung mit Pfiff)
 
 > ***Merkealdiak** daude: dena **% 50ean**!* — Es ist Schlussverkauf: alles 50 % reduziert!
 >
-> *Deskontuarekin, **19,95 euro** bakarrik.* — Mit dem Rabatt, nur 19,95 €.
+> *Deskontuarekin, **19,95 euro** bakarrik.* — Mit dem Rabatt nur 19,95 €.
 >
 > *Bi erosita, **hirugarrena doan**.* — Zwei kaufen, das dritte gratis.
 

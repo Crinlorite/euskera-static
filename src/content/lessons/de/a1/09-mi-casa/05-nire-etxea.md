@@ -76,7 +76,7 @@ exercises:
   - eu: zaharra
     es: alt
   - eu: erosoa
-    es: bequem
+    es: komfortabel / gemütlich
   - eu: Non dago zure etxea?
     es: Wo ist dein Haus?
   - eu: erdigunean
@@ -116,11 +116,11 @@ In dieser Lektion wird alles aus Thema 9 zusammengefasst: die Zimmer, die Möbel
 | *zaharra* | alt |
 | *lasaia* | ruhig |
 | *zaratatsua* | laut |
-| *erosoa* | bequem |
+| *erosoa* | komfortabel / gemütlich |
 | *garestia* | teuer |
 | *merkea* | billig |
 
-> Erinnere dich an das Muster **NOLAKOA da?**, das du schon in anderen Lektionen gesehen hast: Die Antwort enthält das Adjektiv + das finale `-a` + das Verb *izan*. Bsp.: *Nire etxea **handia da**.* — Mein Haus ist groß.
+> Erinnere dich an das Muster **NOLAKOA da?**, das du schon in anderen Einheiten gesehen hast: Die Antwort enthält das Adjektiv + das finale `-a` + das Verb *izan*. Bsp.: *Nire etxea **handia da**.* — Mein Haus ist groß.
 
 ## Ein Beispielabsatz
 

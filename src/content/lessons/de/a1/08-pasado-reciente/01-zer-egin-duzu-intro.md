@@ -79,9 +79,9 @@ Im Baskischen verwendet man, um zu erzählen, was man vor Kurzem – vor allem h
 
 ## Die Formel ist sehr einfach
 
-> **Partizipioa + Hilfsverb (izan oder ukan)**
+> **Partizip + Hilfsverb (izan oder ukan)**
 
-Im Vergleich zum habituellen Aspekt, den du in der vorigen Lektion kennengelernt hast, ist der einzige Unterschied, dass das Verb **ohne -tzen / -ten** steht:
+Im Vergleich zum habituellen Aspekt, den du in der vorigen Einheit kennengelernt hast, ist der einzige Unterschied, dass das Verb **ohne -tzen / -ten** steht:
 
 | Habituell | Nahe Vergangenheit | Deutsch |
 |---|---|---|

@@ -91,14 +91,14 @@ exercises:
     es: Wo ist die Bar?
 ---
 
-Im Deutschen verwenden wir zwei verschiedene Verben, „geben“ und „sein“, für zwei Ideen: **existieren** („Gibt es eine Apotheke im Viertel?“) und **sich befinden** („Die Apotheke ist in der Hauptstraße“). Das Baskische verwendet dasselbe Verb, *egon*, für beide, unterscheidet sie aber sehr deutlich durch die Form des Satzes, und das sollte man sich früh einprägen.
+Im Deutschen verwenden wir zwei verschiedene Verben, „geben“ („es gibt“) und „sein“, für zwei Ideen: **existieren** („Gibt es eine Apotheke im Viertel?“) und **sich befinden** („Die Apotheke ist in der Hauptstraße“). Das Baskische verwendet dasselbe Verb, *egon*, für beide, unterscheidet sie aber sehr deutlich durch die Form des Satzes, und das sollte man sich früh einprägen.
 
 ## Existieren vs. sein
 
 | Konzept | Muster im Baskischen | Beispiel |
 |---|---|---|
 | **Existieren** („es gibt“) | **bada(go)** + Substantiv (im Partitiv bei der Frage; mit *bat* oder einer Zahl bei der Aussage) | *Auzoan **badago** tabernarik?* — Gibt es eine Bar im Viertel? |
-| **Sein** (sich befinden) | konkretes Substantiv + Ort + **dago** | *Taberna kalean **dago***. — Die Bar ist auf der Straße. |
+| **Sein** (sich befinden) | konkretes Substantiv + Ort + **dago** | *Taberna kalean **dago***. — Die Bar ist in der Straße. |
 
 Wenn du fragst, ob etwas **existiert** (nicht wo es ist, sondern ob es das gibt), verwende das Muster mit **bada(go)**.
 

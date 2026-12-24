@@ -16,7 +16,7 @@ exercises:
   - eu: nire
     es: mein/meine
   - eu: zure
-    es: dein/deiner
+    es: dein/deine
   - eu: bere
     es: sein/ihr
   - eu: gure
@@ -64,5 +64,5 @@ Kombiniere das Gelernte, um deine Familie zu beschreiben:
 
 - *Nire aita Mattin da.* — Mein Vater ist Mattin.
 - *Zure ama nongoa da?* — Woher kommt deine Mutter?
-- *Bere arreba Donostiakoa da.* — Seine/Ihre Schwester ist aus Donostia.
+- *Bere arreba Donostiakoa da.* — Seine Schwester ist aus Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — Unsere Großeltern leben in Bilbao.

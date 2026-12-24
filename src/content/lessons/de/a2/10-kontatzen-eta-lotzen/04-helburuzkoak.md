@@ -22,7 +22,7 @@ exercises:
   explanation: '*-tzeko* = um zu + Infinitiv: ikas**teko** = um zu lernen. (Ja, wie Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: Bei Bewegungsverben (*joan, etorri*), ist „a + Infinitiv“ …
+  prompt: Bei Bewegungsverben (*joan, etorri*) verwendet man für „hin, um zu + Infinitiv“ …
   options:
   - -tzeko
   - -tzera

@@ -44,7 +44,7 @@ exercises:
   explanation: '"Askotan" = oft, viele Male. "Behin" = einmal (begleitet normalerweise einmalige Handlungen).'
 - id: ex-04-nm-fb1
   type: fill-in-blank
-  prompt: Übermorgen = ___ (fülle das Wort ein).
+  prompt: Übermorgen = ___ (ergänze das Wort).
   answers:
   - etzi
   - Etzi
@@ -115,7 +115,7 @@ Um gut erzählen zu können, was passiert ist, musst du sagen, **wann**. Diese L
 
 ## Die grundlegenden Marker
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *gaur* | heute |
 | *atzo* | gestern |
@@ -130,9 +130,9 @@ Um gut erzählen zu können, was passiert ist, musst du sagen, **wann**. Diese L
 
 ## Kombination mit Tageszeiten
 
-Die Marker werden mit *goizean*, *arratsaldean*, *gauean* und den anderen aus der vorherigen Lektion kombiniert. Die Formel lautet: **Marker + Tageszeit**.
+Die Marker werden mit *goizean*, *arratsaldean*, *gauean* und den anderen aus der vorherigen Einheit kombiniert. Die Formel lautet: **Marker + Tageszeit**.
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *gaur goizean* | heute Morgen |
 | *gaur eguerdian* | heute Mittag |
@@ -147,7 +147,7 @@ Die Marker werden mit *goizean*, *arratsaldean*, *gauean* und den anderen aus de
 
 ## Häufigkeit und Male
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *behin* | einmal |
 | *bi aldiz* | zweimal |

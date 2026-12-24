@@ -151,11 +151,11 @@ Der Imperativ im Baskischen **klingt nicht unhöflich**, wenn du ein Höflichkei
 
 ## Anweisungen (Rezepte, Anzeigen, Unterricht)
 
-Der Imperativ ist die Standardform in:
+Der Imperativ ist die Standardform:
 
-- **Rezepten:** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
-- **Schildern:** *Itxi atea. Ez ukitu. Erabili maskara.*
-- **Unterricht:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
+- **In Rezepten:** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
+- **Auf Schildern:** *Itxi atea. Ez ukitu. Erabili maskara.*
+- **Im Unterricht:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
 - **Beim Arzt:** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
 
 ## Mini-Text

@@ -116,7 +116,7 @@ Um auf Baskisch nach Preisen zu fragen und zu verstehen, was man dir beim Bezahl
 
 ## Zahlen bis 20 (Wiederholung)
 
-Die Zahlen von 1 bis 10 hast du schon in der Lektion über die Familie gesehen. Hier sind die von 11 bis 20:
+Die Zahlen von 1 bis 10 hast du schon in der Einheit über die Familie gesehen. Hier sind die von 11 bis 20:
 
 | Zahl | Baskisch |
 |---|---|

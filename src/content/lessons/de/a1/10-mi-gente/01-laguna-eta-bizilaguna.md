@@ -15,8 +15,8 @@ exercises:
   pairs:
     - { eu: "laguna", es: "Freund/in" }
     - { eu: "bizilaguna", es: "Nachbar/in" }
-    - { eu: "ikaskidea", es: "Mitschüler/in, Kommilitone/in" }
-    - { eu: "lankidea", es: "Arbeitskollege/in" }
+    - { eu: "ikaskidea", es: "Mitschüler/in, Kommilitone/Kommilitonin" }
+    - { eu: "lankidea", es: "Arbeitskollege/Arbeitskollegin" }
     - { eu: "ezaguna", es: "Bekannte/r" }
     - { eu: "kuadrilla", es: "Clique / Freundesgruppe" }
 - id: ex-10-01-mc1
@@ -28,7 +28,7 @@ exercises:
   - Dein Nachbar
   - Dein Lehrer
   answer: 2
-  explanation: '"Bizi" (leben) + "laguna" (Gefährte/in) = "Wohngenosse/in" → Nachbar/in (aus deinem Hauseingang oder Viertel).'
+  explanation: '"Bizi" (leben) + "laguna" (Gefährte/Gefährtin) = "Wohngenosse/Wohngenossin" → Nachbar/in (aus deinem Hauseingang oder Viertel).'
 - id: ex-10-01-mc2
   type: multiple-choice
   prompt: '"Lankidea" setzt sich zusammen aus…'
@@ -52,8 +52,8 @@ exercises:
     - { eu: "bizilaguna", es: "Nachbar/in" }
     - { eu: "auzokidea", es: "Nachbar/in (aus dem Viertel)" }
     - { eu: "auzoa", es: "Viertel" }
-    - { eu: "ikaskidea", es: "Mitschüler/in, Kommilitone/in" }
-    - { eu: "lankidea", es: "Arbeitskollege/in" }
+    - { eu: "ikaskidea", es: "Mitschüler/in, Kommilitone/Kommilitonin" }
+    - { eu: "lankidea", es: "Arbeitskollege/Arbeitskollegin" }
     - { eu: "ezaguna", es: "Bekannte/r" }
     - { eu: "ezezaguna", es: "Unbekannte/r" }
     - { eu: "kuadrilla", es: "Clique" }
@@ -73,9 +73,9 @@ In dieser Einheit konzentrieren wir uns auf die Menschen um dich herum: die **bi
 | *lagun mina* | enge/r Freund/in | maximales Vertrauen |
 | *bizilaguna* | Nachbar/in | teilt sich Gebäude / Hauseingang |
 | *auzokidea* | Nachbar/in | aus dem Viertel |
-| *ikaskidea* | Mitschüler/in, Kommilitone/in | euskaltegi, Schule, Universität |
-| *lankidea* | Arbeitskollege/in | aus dem Büro |
-| *ezaguna* | Bekannte/r | kennst du vom Sehen, aber wenig Beziehung |
+| *ikaskidea* | Mitschüler/in, Kommilitone/Kommilitonin | euskaltegi, Schule, Universität |
+| *lankidea* | Arbeitskollege/Arbeitskollegin | aus dem Büro |
+| *ezaguna* | Bekannte/r | kennst du vom Sehen, aber kaum Kontakt |
 | *ezezaguna* | Unbekannte/r | kennst du nicht |
 
 ## Das Suffix -kide
@@ -85,7 +85,7 @@ Sehr produktiv im Baskischen. Es bedeutet "Mitglied / Kollege":
 - **ikaskidea** = *ikas-* (lernen) + *kide* → Studienkollege/Mitschüler
 - **lankidea** = *lan* (Arbeit) + *kide* → Arbeitskollege
 - **bikotekidea** = *bikote* (Paar) + *kide* → Partner/in (in einer Beziehung)
-- **bizikide** = *bizi* (leben) + *kide* → Mitbewohner/in
+- **bizikide** = *bizi* (leben) + *kide* → Mitbewohner/in, zusammenlebende Person
 - **pisukidea** = *pisu* (Wohnung) + *kide* → Mitbewohner/in (in einer Wohnung)
 
 > Wenn du dich einmal nicht an das genaue Wort erinnerst, funktioniert *X-kidea* als Notlösung: "Mitglied/Kollege der Gruppe X".

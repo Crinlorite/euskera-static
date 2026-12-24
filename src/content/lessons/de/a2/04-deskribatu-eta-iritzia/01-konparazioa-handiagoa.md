@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Dieses Haus ist größer als jenes = Etxe hau hura ___ handiagoa da."
   answers: ["baino"]
-  explanation: "Die Partikel *baino* steht direkt **hinter** dem zweiten Glied des Vergleichs (dem, das im Deutschen auf „als“ folgt): *hura baino handiagoa* = größer als jene."
+  explanation: "Die Partikel *baino* steht direkt **hinter** dem zweiten Glied des Vergleichs (dem, das im Deutschen auf „als“ folgt): *hura baino handiagoa* = größer als jenes."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -43,9 +43,9 @@ exercises:
   - eu: txikiagoa
     es: kleiner
   - eu: altuagoa
-    es: größer
+    es: höher / größer (Körpergröße)
   - eu: baxuagoa
-    es: kleiner
+    es: niedriger / kleiner (Körpergröße)
   - eu: merkeagoa
     es: billiger
   - eu: garestiagoa
@@ -68,7 +68,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: baino...-ago
-    es: mehr... als
+    es: ...-er / mehr ... als
   - eu: gehiago
     es: mehr (Menge)
   - eu: gutxiago
@@ -193,4 +193,4 @@ Präge dir die Formel als einen Block ein:
 
 Und für die unregelmäßigen Formen: **hobea, okerragoa, gehiago, gutxiago**. Damit deckst du 95 % der Vergleiche der Überlegenheit auf A2-Niveau ab.
 
-> **Kultureller Hinweis:** In der Alltagssprache wirst du auch verstärkte Ausdrücke hören: *askoz handiagoa* (viel größer), *pixka bat handiagoa* (ein bisschen größer), *dezente handiagoa* (ziemlich größer). Das sind Nuancen, die, obwohl sie nicht streng zum A2-Niveau gehören, in jedem Gespräch vorkommen.
+> **Kultureller Hinweis:** In der Alltagssprache wirst du auch verstärkte Ausdrücke hören: *askoz handiagoa* (viel größer), *pixka bat handiagoa* (ein bisschen größer), *dezente handiagoa* (deutlich größer). Das sind Nuancen, die, obwohl sie nicht streng zum A2-Niveau gehören, in jedem Gespräch vorkommen.

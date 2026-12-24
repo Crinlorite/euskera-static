@@ -17,7 +17,7 @@ exercises:
   prompt: '"Lehen platera" bedeutet…'
   options:
   - Nachtisch
-  - Vorspeise
+  - erster Gang
   - Hauptgang
   - Getränk
   answer: 1
@@ -87,9 +87,9 @@ exercises:
   type: match-pairs
   pairs:
   - eu: lehen platera
-    es: Vorspeise
+    es: erster Gang
   - eu: bigarren platera
-    es: Hauptgang
+    es: zweiter Gang
   - eu: postrea
     es: Nachtisch
   - eu: edaria
@@ -104,7 +104,7 @@ Die Speisekarte lesen zu können, öffnet dir Türen. In den meisten jatetxeak f
 
 ## Die zwei Optionen zum Essen
 
-| Euskera | Deutsch | Wann |
+| Baskisch | Deutsch | Wann |
 |---|---|---|
 | *eguneko menua* | Tagesmenü | Festpreis, begrenzte Auswahl |
 | *karta* | Speisekarte | à la carte, du wählst frei |
@@ -115,7 +115,7 @@ Der Kellner fragt meistens:
 
 ## Die Teile des Menüs
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *hasierakoak* | Vorspeisen |
 | *lehen platera* | erster Gang |
@@ -130,7 +130,7 @@ Der Kellner fragt meistens:
 Salate, Suppen und Hülsenfrüchte sind üblich:
 
 - *entsalada mistoa* — gemischter Salat
-- *entsalada errusiarra* — russischer Eiersalat
+- *entsalada errusiarra* — russischer Salat
 - *zopa* — Suppe
 - *porrusalda* — Lauch-Kartoffel-Suppe
 - *babarrunak* — Bohnen

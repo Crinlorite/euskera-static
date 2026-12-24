@@ -90,7 +90,7 @@ exercises:
     es: Das nächste Mal mit dir!
 ---
 
-Abschluss der Reise-Einheit: die Rückkehr. Denn eine Reise endet nicht mit der Landung – sie endet **wenn du davon erzählst**. Hier wendest du die GESAMTE Vergangenheitsform aus Einheit 02 mit dem neuen Vokabular aus dieser Einheit an.
+Abschluss der Reise-Einheit: die Rückkehr. Denn eine Reise endet nicht mit der Landung – sie endet, **wenn du davon erzählst**. Hier wendest du die GESAMTE Vergangenheitsform aus Einheit 02 mit dem neuen Vokabular aus dieser Einheit an.
 
 ## Die Fragen, die man dir stellen wird
 
@@ -114,7 +114,7 @@ Achte auf die Mischung der Zeitformen, die du bereits beherrschst: *joan ginen* 
 
 ## Sätze für ein Fazit
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Wir hatten eine tolle Zeit | *Primeran pasatu genuen* |
 | Es hat sich gelohnt | *Merezi izan zuen* |

@@ -86,7 +86,7 @@ exercises:
   - eu: ardia
     es: gibt Wolle und Käse
   - eu: txoria
-    es: kräht im Morgengrauen
+    es: singt im Morgengrauen
   - eu: basurdea
     es: zerstört das Maisfeld
 ---

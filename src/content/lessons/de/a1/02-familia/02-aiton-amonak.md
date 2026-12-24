@@ -35,7 +35,7 @@ exercises:
   explanation: '"Biloba" ist Enkel/Enkelin. Es hat keine Geschlechtskennzeichnung.'
 ---
 
-Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmutter). Im Plural wird die kombinierte Form **aitona-amonak** bevorzugt, was „Großeltern“ (beide zusammen) bedeutet. Du wirst auch *aiton-amonak* sehen, die traditionelle Form; das Wörterbuch der Euskaltzaindia gibt *aitona-amonak*.
+Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmutter). Im Plural wird die kombinierte Form **aitona-amonak** bevorzugt, was „Großeltern“ (beide zusammen) bedeutet. Du wirst auch *aiton-amonak* sehen, die traditionelle Form; das Wörterbuch der Euskaltzaindia gibt *aitona-amonak* an.
 
 ## Vokabular
 

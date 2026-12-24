@@ -5,7 +5,7 @@ code: 01-herriko-lekuak
 unit: 05-mi-pueblo
 level: a1
 order: 1
-title: Orte in der Stadt
+title: Orte im Dorf
 estimatedMinutes: 10
 covers:
 - places-town
@@ -115,7 +115,7 @@ exercises:
     es: Tankstelle
 ---
 
-Bevor du lernst, Wegbeschreibungen zu geben, brauchst du den Grundwortschatz, um über das Viertel (**auzoa**) und die Stadt (**herria**) zu sprechen. In dieser Lektion stellen wir die typischsten Orte und Dienstleistungen zusammen.
+Bevor du lernst, Wegbeschreibungen zu geben, brauchst du den Grundwortschatz, um über das Viertel (**auzoa**) und das Dorf (**herria**) zu sprechen. In dieser Lektion stellen wir die typischsten Orte und Dienstleistungen zusammen.
 
 ## Geschäfte und Handel
 

@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — Sport, vom Frontón zum Fluss
+title: Kirolak — Sport, vom Frontoia zur Flussmündung
 estimatedMinutes: 13
 covers:
 - a2-sports
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Irabazi* = gewinnen; sein ewiger Gegner, *galdu* = verlieren. Unentschieden spielen ist *berdindu*.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
-  prompt: Welche Sportart wird im *frontón* gespielt?
+  prompt: Welche Sportart wird im *frontoia* gespielt?
   options:
   - Igeriketa
   - Pilota
@@ -79,7 +79,7 @@ exercises:
   - eu: igerilekua
     es: igeriketa
   - eu: itsasoa
-    es: arrauna (traineras)
+    es: arrauna (Ruderboote)
   - eu: errepidea
     es: txirrindularitza
   - eu: zelaia
@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Zweite Station dieser Lektion: **der Sport** – zum Mitmachen und zum Zuschauen. Und im Baskenland gehören dazu auch Sportarten, die du nirgendwo sonst auf der Welt sehen wirst.
+Zweite Station dieser Einheit: **der Sport** – zum Mitmachen und zum Zuschauen. Und im Baskenland gehören dazu auch Sportarten, die du nirgendwo sonst auf der Welt sehen wirst.
 
 ## Klassische Sportarten
 
@@ -108,14 +108,14 @@ Zweite Station dieser Lektion: **der Sport** – zum Mitmachen und zum Zuschauen
 | Sportart | Was es ist |
 |---|---|
 | *pilota* | das baskische Pelota, im *frontoia* |
-| *arrauna* | das Rudern — die *traineras* und die Flagge von La Concha |
+| *arrauna* | das Rudern — die traditionellen Ruderboote (*traineruak*) und die Flagge von La Concha |
 | *herri kirolak* | ländlicher Sport: *aizkora* (Axt), *harri-jasotzea* (Stein), *sokatira* |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — Am Samstag ist ein Pelota-Spiel im *frontón* des Dorfes.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — Am Samstag ist ein Pelota-Spiel im *frontoia* des Dorfes.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Im September schauen wir uns die Regatten an: um die *trainera* unseres Dorfes anzufeuern!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Im September schauen wir uns die Regatten an: um das Ruderboot (*trainerua*) unseres Dorfes anzufeuern!
 
-## Üben: die Verben
+## Sport treiben: die Verben
 
 > *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Ich mache Sport: Ich trainiere zweimal pro Woche und sonntags laufe ich.
 >

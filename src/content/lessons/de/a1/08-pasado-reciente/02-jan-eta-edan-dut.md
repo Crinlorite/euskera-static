@@ -5,7 +5,7 @@ code: 02-jan-eta-edan-dut
 unit: 08-pasado-reciente
 level: a1
 order: 2
-title: Transitive Verben im Perfekt (jan dut, ikusi dut)
+title: Transitive Verben in der nahen Vergangenheit (jan dut, ikusi dut)
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -21,7 +21,7 @@ exercises:
   - Ich werde die Zeitung lesen
   - Die Zeitung liest
   answer: 1
-  explanation: '"Irakurri" (lesen) + "dut" (ich + Objekt) = „ich habe gelesen“. Ohne *-tzen* markiert es das Perfekt.'
+  explanation: '"Irakurri" (lesen) + "dut" (ich + Objekt) = „ich habe gelesen“. Ohne *-tzen* markiert es die nahe Vergangenheit.'
 - id: ex-02-jed-mc2
   type: multiple-choice
   prompt: "Wie würdest du sagen: „Mikel hat zu Hause gefrühstückt“?"
@@ -54,7 +54,7 @@ exercises:
   - eu: ikusi dut
     es: ich habe gesehen
   - eu: irakurri dut
-    es: habe gelesen
+    es: ich habe gelesen
   - eu: erosi dut
     es: ich habe gekauft
   - eu: egin dut
@@ -100,13 +100,13 @@ exercises:
     es: habe geschlafen
 ---
 
-**Transitive Verben** sind solche, die ein Objekt haben: jemand isst *etwas*, sieht *etwas*, liest *etwas*. Im Baskischen verwenden diese Verben das Hilfsverb **ukan** (dut, duzu, du…). Im Perfekt lautet die Formel:
+**Transitive Verben** sind solche, die ein Objekt haben: jemand isst *etwas*, sieht *etwas*, liest *etwas*. Im Baskischen verwenden diese Verben das Hilfsverb **ukan** (dut, duzu, du…). In der nahen Vergangenheit lautet die Formel:
 
 > **partizipioa + dut/duzu/du/dugu/duzue/dute**
 
 ## Die grundlegenden transitiven Verben
 
-| Partizipioa | Ich (habe…) | Deutsch |
+| Partizip | Ich (habe…) | Deutsch |
 |---|---|---|
 | *jan* | **jan dut** | habe gegessen |
 | *edan* | **edan dut** | habe getrunken |

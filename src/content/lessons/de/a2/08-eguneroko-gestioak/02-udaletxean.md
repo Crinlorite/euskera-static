@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: 'Du brauchst die Meldebescheinigung. Du fragst:'
+  prompt: 'Du brauchst die Meldebescheinigung. Du bittest um:'
   options:
   - Errolda-agiria
   - Gidabaimena
@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = der Personalausweis. Der Rest gehört in den Koffer aus der vorigen Lektion 😄.'
+  explanation: '*NANa* (Nortasun Agiri Nazionala) = der Personalausweis. Der Rest gehört in den Koffer aus der vorigen Einheit 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Ich möchte einen Termin vereinbaren = ___ eskatu nahi dut.
@@ -104,7 +104,7 @@ Der Endgegner des Erwachsenenlebens: **der Papierkram**. Atme tief durch: Mit ze
 
 ## Der Wortschatz für den Papierkram
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Das Rathaus | *udaletxea* |
 | Das Melderegister / sich anmelden | *errolda / erroldatu* |

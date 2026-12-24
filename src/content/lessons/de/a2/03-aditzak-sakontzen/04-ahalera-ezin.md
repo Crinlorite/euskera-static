@@ -71,7 +71,7 @@ Für „nicht können“ gibt es außerdem ein eigenes Wort: **ezin**.
 
 Die einfachste und die, die du am häufigsten hören wirst:
 
-> **partizipioa + ahal + Hilfsverb**
+> **Partizip + ahal + Hilfsverb**
 
 | Deutsch | Baskisch |
 |---|---|

@@ -85,7 +85,7 @@ exercises:
   - eu: Sarrerak erosi nituen
     es: Ich kaufte die Eintrittskarten
   - eu: Egia jakin zuten
-    es: Sie wussten die Wahrheit
+    es: Sie erfuhren die Wahrheit
   - eu: Nik bizikleta neukan
     es: Ich hatte ein Fahrrad
   - eu: Zer esan zenuen?

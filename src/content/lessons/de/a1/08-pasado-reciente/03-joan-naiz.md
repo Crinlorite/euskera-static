@@ -5,7 +5,7 @@ code: 03-joan-naiz
 unit: 08-pasado-reciente
 level: a1
 order: 3
-title: Intransitive Verben im Perfekt (joan naiz, etorri naiz)
+title: Intransitive Verben in der nahen Vergangenheit (joan naiz, etorri naiz)
 estimatedMinutes: 12
 covers:
 - recent-past-naiz
@@ -21,7 +21,7 @@ exercises:
   - Ich werde nach Hause kommen
   - Ich bin zu Hause
   answer: 1
-  explanation: '"Joan" + "naiz" ohne -tzen kennzeichnet das Perfekt: „ich bin gegangen“. Das Ziel erhält die Endung -ra: *etxera* (nach Hause).'
+  explanation: '"Joan" + "naiz" ohne -tzen kennzeichnet die nahe Vergangenheit: „ich bin gegangen“. Das Ziel erhält die Endung -ra: *etxera* (nach Hause).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Warum verwendet „joan“ das Hilfsverb naiz und nicht dut?
@@ -93,13 +93,13 @@ exercises:
     es: ich bin gewesen
 ---
 
-**Intransitive Verben** sind solche, die **kein Objekt haben**: niemand *weckt etwas* oder *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). Im Perfekt lautet die Formel:
+**Intransitive Verben** sind solche, die **kein Objekt haben**: niemand *weckt etwas* oder *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
 ## Die entscheidende Unterscheidung: NOR vs. NOR-NORK
 
-Dies ist **die grundlegende Regel** des Baskischen und die Hauptschwierigkeit dieser Lektion:
+Dies ist **die grundlegende Regel** des Baskischen und die Hauptschwierigkeit dieser Einheit:
 
 | Typ | Hat Objekt | Hilfsverb | Beispiel |
 |---|---|---|---|

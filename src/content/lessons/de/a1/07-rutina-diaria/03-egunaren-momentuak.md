@@ -34,14 +34,14 @@ exercises:
   explanation: 'Um anzugeben, ob es morgens/nachmittags ist, stellt man die Tageszeit mit dem Suffix „-(e)ko“ voran: *goizeko zortziak* (acht Uhr morgens).'
 - id: ex-03-em-fb1
   type: fill-in-blank
-  prompt: Am Nachmittag = ___ (fülle das ganze Wort aus).
+  prompt: Am Nachmittag = ___ (ergänze das ganze Wort).
   answers:
   - arratsaldean
   - Arratsaldean
   explanation: '"Arratsalde" = Nachmittag; mit dem Lokativ "-(e)an": *arratsaldean* (am Nachmittag).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: In der Nacht = ___ (fülle das ganze Wort aus).
+  prompt: In der Nacht = ___ (ergänze das ganze Wort).
   answers:
   - gauean
   - Gauean

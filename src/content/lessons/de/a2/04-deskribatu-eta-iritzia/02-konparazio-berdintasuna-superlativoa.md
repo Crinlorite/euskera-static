@@ -63,9 +63,9 @@ exercises:
   - eu: azkarrena
     es: der/die/das Schnellste
   - eu: gehien
-    es: was am meisten
+    es: am meisten
   - eu: gutxien
-    es: was am wenigsten
+    es: am wenigsten
 - id: ex-a2-de2-mp
   type: match-pairs
   pairs:
@@ -113,7 +113,7 @@ Für „genauso viel/viele wie“ mit Substantiv oder Menge:
 | Genauso viel Geld wie ich | *Nik **adina** diru* |
 | Genauso viele Jahre wie Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — Ich habe genauso viele Jahre wie du.
+> *Zuk adina urte ditut.* — Ich bin genauso alt wie du (wörtl.: Ich habe genauso viele Jahre wie du).
 >
 > *Garazik nik beste irakurtzen du.* — Garazi liest genauso viel wie ich.
 
@@ -206,4 +206,4 @@ Typische Sätze:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Kultureller Hinweis:** In typischen Debatten im *Euskal Herria* ist *Donostiako pintxoak Bilbokoak baino hobeak dira* ein Klassiker für freundliche Diskussionen. Die Realität: Jede Region verteidigt ihre eigenen, und alle sind köstlich.
+> **Kultureller Hinweis:** In typischen Debatten in *Euskal Herria* ist *Donostiako pintxoak Bilbokoak baino hobeak dira* ein Klassiker für freundliche Diskussionen. Die Realität: Jede Region verteidigt ihre eigenen, und alle sind köstlich.

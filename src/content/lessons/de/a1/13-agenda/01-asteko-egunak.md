@@ -65,7 +65,7 @@ exercises:
   - eu: ostiralean
     es: am Freitag
   - eu: asteburuan
-    es: das Wochenende
+    es: am Wochenende
   - eu: astelehenero
     es: jeden Montag
   - eu: egunero
@@ -150,4 +150,4 @@ Für regelmäßige Häufigkeit:
 - *Asteburu honetan mendira joango naiz.* — Dieses Wochenende gehe ich in die Berge.
 - *Asteburu pasa egitea gustatzen zait.* — Ich mache gerne Wochenendausflüge.
 
-> **Kultureller Hinweis:** Neben *igandea* wirst du oft *jaieguna* (Feiertag) sehen: Die Formel *igandeak eta jaiegunak* ist typisch für Fahrpläne von Bussen, Geschäften und auf Schildern der Stadtverwaltung.
+> **Kultureller Hinweis:** Neben *igandea* wirst du oft *jaieguna* (Feiertag) sehen: Die Formel *igandeak eta jaiegunak* ist typisch für Fahrpläne von Bussen, Öffnungszeiten von Geschäften und auf Schildern der Stadtverwaltung.

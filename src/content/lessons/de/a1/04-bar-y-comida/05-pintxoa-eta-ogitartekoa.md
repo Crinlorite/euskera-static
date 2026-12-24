@@ -16,7 +16,7 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" bedeutet …'
   options:
-  - pintxo
+  - Pintxo
   - belegtes Brötchen
   - Tellergericht
   - Nachtisch
@@ -34,7 +34,7 @@ exercises:
   explanation: '"Pintxo bat" verliert das `-a`, wenn es mit *bat* steht; der Deskriptor (*tortilla*) steht davor.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plato combinado" auf Baskisch = ___ ___.'
+  prompt: '"Kombinierter Teller" (Tellergericht) auf Baskisch = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu
@@ -68,10 +68,10 @@ exercises:
     - { eu: "ogitartekoa", es: "belegtes Brötchen" }
     - { eu: "plater konbinatua", es: "Tellergericht" }
     - { eu: "errazioa", es: "Portion" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "txorizoa", es: "Chorizo" }
+    - { eu: "txistorra", es: "Txistorra" }
     - { eu: "gazta", es: "Käse" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "Tortilla" }
 ---
 
 Die große baskische Barkultur dreht sich um drei Hauptformate: den **pintxo** (klein, an der Theke), das **ogitarteko** (belegtes Brot) und den **plater konbinatua** (kombinierter Teller). Zu wissen, wie man Varianten bestellt, ermöglicht es dir, überall zu essen.
@@ -93,7 +93,7 @@ Das sind die häufigsten Füllungen, die du auf einer Tafel in einer Bar sehen w
 
 | Baskisch | Deutsch |
 |---|---|
-| *tortilla* | Tortilla (Kartoffelomlett) |
+| *tortilla* | Tortilla (Kartoffelomelett) |
 | *txistorra* | Txistorra |
 | *txorizoa* | Chorizo |
 | *gazta* | Käse |
@@ -127,7 +127,7 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 
 > — *Zer hartuko dugu?* — Was nehmen wir?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Für mich einen Tortilla-Pincho und einen Zurito.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Für mich einen Tortilla-Pincho und ein Zurito.
 >
 > — *Eta zuretzat?* — Und für dich?
 >

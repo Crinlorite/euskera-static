@@ -83,7 +83,7 @@ Für die Minuten gibt es im Baskischen drei Konstruktionen, die fast alles abdec
 
 Anders als bei den anderen Angaben steht bei „halb“ der Plural nicht an der Stunde, sondern am Wort für „halb“: Die Zahl bleibt ohne *-ak*, und *erdiak* trägt den Plural. Das Verb bleibt im Plural (*dira*), auch um 1:30:
 
-| Uhrzeit | Euskera |
+| Uhrzeit | Baskisch |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -98,7 +98,7 @@ Anders als bei den anderen Angaben steht bei „halb“ der Plural nicht an der 
 
 Wenn Minuten nach der vollen Stunde vergangen sind, verwendest du die Formel **STUNDE-ak eta MINUTEN**:
 
-| Uhrzeit | Euskera |
+| Uhrzeit | Baskisch |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ Wenn Minuten nach der vollen Stunde vergangen sind, verwendest du die Formel **S
 
 Nach der halben Stunde bezieht man sich auf die nächste volle Stunde und verwendet das Wort **gutxi** („vor“). Die Reihenfolge ist: **NÄCHSTE STUNDE-ak + MINUTEN + gutxi**.
 
-| Uhrzeit | Euskera |
+| Uhrzeit | Baskisch |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |
@@ -120,7 +120,7 @@ Nach der halben Stunde bezieht man sich auf die nächste volle Stunde und verwen
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> Wenn du aus dem Deutschen kommst, ist das Ungewöhnlichste, dass **gutxi** **hinter** der Zahl steht, nicht davor. *Bederatziak laurden gutxi* heißt wörtlich „die Neunen Viertel weniger“.
+> Wenn du aus dem Deutschen kommst, ist das Ungewöhnlichste, dass **gutxi** ganz am Ende nach der Stunde und den Minuten steht (nicht wie „vor“ vor der Stunde). *Bederatziak laurden gutxi* heißt wörtlich „die Neunen Viertel weniger“.
 
 ## Übersichtstabelle
 

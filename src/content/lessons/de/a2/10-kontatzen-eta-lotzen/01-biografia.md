@@ -90,7 +90,7 @@ exercises:
     es: Er/Sie ging 2020 in Rente
 ---
 
-Letzte Lektion des Niveaus – die, in der wir **alles zusammenfügen**. Wir beginnen mit der Königsdisziplin deiner Vergangenheit: **ein ganzes Leben zu erzählen**, deins oder das von jemand anderem. Das ist DIE klassische A2-Prüfungsaufgabe und zugleich die beste Art, jemanden kennenzulernen.
+Letzte Einheit des Niveaus – die, in der wir **alles zusammenfügen**. Wir beginnen mit der Königsdisziplin deiner Vergangenheit: **ein ganzes Leben zu erzählen**, deins oder das von jemand anderem. Das ist DIE klassische A2-Prüfungsaufgabe und zugleich die beste Art, jemanden kennenzulernen.
 
 ## Die Meilensteine eines Lebens
 

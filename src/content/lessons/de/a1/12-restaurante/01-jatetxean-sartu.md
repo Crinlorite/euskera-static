@@ -140,4 +140,4 @@ Am Telefon oder persönlich gibt es ein fast festes Skript:
 - **Hemen daukazue.** — Hier, bitte.
 - **Karta nahi duzue?** — Möchten Sie die Speisekarte?
 
-> **Kultureller Hinweis:** Die **elkarteak** oder gastronomischen Gesellschaften sind typische Orte in Euskal Herria, wo das Essen von den Mitgliedern selbst zubereitet und aufgeräumt wird. Sie funktionieren nicht wie öffentliche Restaurants, aber es ist gut zu wissen, dass es sie gibt, denn du wirst das Wort sehr oft hören.
+> **Kultureller Hinweis:** Die **elkarteak** oder gastronomischen Gesellschaften sind typische Orte in Euskal Herria, wo die Mitglieder das Essen selbst zubereiten und danach aufräumen. Sie funktionieren nicht wie öffentliche Restaurants, aber es ist gut zu wissen, dass es sie gibt, denn du wirst das Wort sehr oft hören.

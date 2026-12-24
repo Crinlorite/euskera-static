@@ -53,7 +53,7 @@ exercises:
     - "Ez ni ikaslea naiz"
     - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: "Im Baskischen ist die Wortstellung für die Verneinung: SUBJEKT + ez + VERB + Attribut."
+  explanation: "Im Baskischen ist die Wortstellung für die Verneinung: SUBJEKT + ez + VERB + Prädikatsnomen."
 ---
 
 Im Standardbaskischen (*euskara batua*) gibt es sieben Personalpronomen:

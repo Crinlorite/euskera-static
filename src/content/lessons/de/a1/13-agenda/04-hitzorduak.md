@@ -55,7 +55,7 @@ exercises:
   - eu: Bilera dut
     es: Ich habe eine Besprechung
   - eu: Mikelekin geratu naiz
-    es: Ich habe mich mit Mikel getroffen
+    es: Ich habe mich mit Mikel verabredet
   - eu: Mikelekin geratuko naiz
     es: Ich werde mich mit Mikel treffen
   - eu: Zer ordutan geratuko gara?
@@ -88,10 +88,10 @@ exercises:
   - eu: geratu
     es: sich verabreden
   - eu: geratuko gara
-    es: wir verabreden uns
+    es: wir werden uns treffen
 ---
 
-Ein voller Terminkalender ist voll von Terminen und Verabredungen. In dieser Lektion lernst du, darüber zu sprechen: einen Termin haben, sich mit jemandem treffen und sagen, ob du Zeit hast.
+Ein lebendiger Terminkalender ist voll von Terminen und Verabredungen. In dieser Lektion lernst du, darüber zu sprechen: einen Termin haben, sich mit jemandem treffen und sagen, ob du Zeit hast.
 
 ## Schlüsselvokabular
 
@@ -120,7 +120,7 @@ Für „ich habe X“ wird das Verb *ukan* (`dut, du, dugu, ...`) verwendet:
 
 | Muster | Beispiel | Deutsch |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Ich habe mich mit Egoitz getroffen |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Ich habe mich mit Egoitz verabredet |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Ich werde mich mit Egoitz treffen |
 
 > Das Suffix `-ekin` wird an den Namen angehängt. Endet er auf einen Konsonanten, wird *-ekin* hinzugefügt: *Mikel + ekin = Mikelekin*, *Maialenekin*. Endet er auf einen Vokal, wird *-rekin* hinzugefügt: *Garazirekin, Anerekin*.

@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: "Um eine ältere Nachbarin vorzustellen, die allein lebt, welche Reihenfolge ist am natürlichsten?"
+  prompt: "Welche Reihenfolge ist am natürlichsten, um eine ältere Nachbarin vorzustellen, die allein lebt?"
   options:
     - "Hau ... da → bera ... da → berak ... egiten du"
     - "Berak ... egiten du → hau ... da → bera ... da"

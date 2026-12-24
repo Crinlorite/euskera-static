@@ -30,7 +30,7 @@ exercises:
   - Sonne
   - Nebel
   answer: 2
-  explanation: '*Eguzkia atera* = die Sonne aufgehen; im Futur, *aterako da* – morgen wird es sonnig.'
+  explanation: '*Eguzkia atera* = die Sonne kommt heraus; im Futur *aterako da* – morgen wird es sonnig.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
   prompt: Wie fragst du nach der Temperatur?
@@ -82,7 +82,7 @@ exercises:
   - eu: tenperatura
     es: die Temperatur
   - eu: graduak
-    es: die Grad
+    es: die Grade
   - eu: iragarpena
     es: die Vorhersage / der Wetterbericht
   - eu: zaparrada
@@ -95,7 +95,7 @@ exercises:
   - eu: Euria egingo du
     es: Es wird regnen (Vorhersage)
   - eu: Eguzkia aterako da
-    es: Die Sonne wird aufgehen
+    es: Die Sonne wird herauskommen
   - eu: Haizea dabil
     es: Es ist windig
   - eu: Hotz handia egiten du
@@ -119,7 +119,7 @@ In einem Land, in dem es am selben Vormittag sonnig sein, regnen und wieder die 
 | Die Wolken | *hodeiak* |
 | Der Schauer | *zaparrada* |
 | Die Temperatur | *tenperatura* |
-| Die Grad | *graduak* |
+| Die Grade | *graduak* |
 | Die Vorhersage | *iragarpena* |
 
 ## Die drei wichtigsten Konstruktionen
@@ -132,7 +132,7 @@ In einem Land, in dem es am selben Vormittag sonnig sein, regnen und wieder die 
 
 Andere Ausdrücke mit eigenen Verben:
 
-> *Eguzkia **atera da** / **aterako da**.* — Die Sonne ist aufgegangen / wird aufgehen.
+> *Eguzkia **atera da** / **aterako da**.* — Die Sonne ist herausgekommen / wird herauskommen.
 >
 > *Haizea **dabil**.* — Es ist windig (der Wind „geht“).
 >

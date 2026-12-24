@@ -97,7 +97,7 @@ Für die sechs wichtigsten synthetischen Verben sieht die Vergangenheit in der 1
 | *eduki* (haben) | daukat | **neukan** | **zeukan** |
 | *jakin* (wissen) | dakit | **nekien** | **zekien** |
 
-> Was sie gemeinsam haben: Sie beginnen mit **n-** (ich) oder **z-** (3. Person, höfliches Du oder Ihr) und enden auf **-n**, das Merkmal der Vergangenheit: fast immer **-en** (*nentorren, nengoen, nekien*) und **-an**, wenn der Stamm auf *-a* endet (*nindoan, neukan*). Das ist das allgemeine Muster der synthetischen Vergangenheit.
+> Was sie gemeinsam haben: Sie beginnen mit **n-** (ich) oder **z-** (3. Person, höfliches du oder ihr) und enden auf **-n**, das Merkmal der Vergangenheit: fast immer **-en** (*nentorren, nengoen, nekien*) und **-an**, wenn der Stamm auf *-a* endet (*nindoan, neukan*). Das ist das allgemeine Muster der synthetischen Vergangenheit.
 
 ## *Joan* (gehen)
 

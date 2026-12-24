@@ -36,7 +36,7 @@ exercises:
   explanation: 'Bei Verneinung + unbestimmtem Objekt verwendet man den Partitiv *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: "\"Wie viel ist alles?\" = Zenbat da ___?"
+  prompt: "\"Wie viel macht das zusammen?\" = Zenbat da ___?"
   answers: ["dena", "denera"]
   explanation: "*Dena* bedeutet „alles“."
 - id: ex-eros-fb2
@@ -51,7 +51,7 @@ exercises:
     - { eu: "Zer behar dugu?", es: "Was brauchen wir?" }
     - { eu: "Ez dago ogirik", es: "Es gibt kein Brot" }
     - { eu: "Esnerik badaukazue?", es: "Habt ihr Milch?" }
-    - { eu: "Bai, badago", es: "Ja, es gibt" }
+    - { eu: "Bai, badago", es: "Ja, gibt es" }
     - { eu: "Ez, ez dago", es: "Nein, gibt es nicht" }
     - { eu: "Erosketak egitera noa", es: "Ich gehe einkaufen" }
     - { eu: "barazkiak", es: "Gemüse" }
@@ -116,7 +116,7 @@ Ein typisches Gespräch bei der Planung:
 >
 > — *Okindegian, jakina!* — In der Bäckerei, natürlich.
 >
-> — *Eta arraina?* — Und der Fisch?
+> — *Eta arraina?* — Und den Fisch?
 >
 > — *Auzoko arrandegian.* — Im Fischgeschäft im Viertel.
 >

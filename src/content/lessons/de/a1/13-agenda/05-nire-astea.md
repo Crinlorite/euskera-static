@@ -66,7 +66,7 @@ exercises:
   - eu: datorren astean
     es: nächste Woche
   - eu: asteburuan
-    es: das Wochenende
+    es: am Wochenende
   - eu: bihar
     es: morgen
   - eu: etzi

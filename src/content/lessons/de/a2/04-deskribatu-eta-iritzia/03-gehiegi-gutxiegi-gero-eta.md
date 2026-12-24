@@ -30,7 +30,7 @@ exercises:
   - Immer kälter
   - Zu kalt
   answer: 2
-  explanation: '*Gero eta + adjetivo-ago* = „immer mehr X“. Das ist die Formel für den progressiven Komparativ.'
+  explanation: '*Gero eta + Adjektiv-ago* = „immer mehr X“. Das ist die Formel für den progressiven Komparativ.'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
   prompt: Dieses Hemd ist zu groß = Alkandora hau ___ da.
@@ -160,9 +160,9 @@ Um Vergleiche zu nuancieren:
 |---|---|---|
 | Ein bisschen | *pixka bat* | *Pixka bat handiagoa* (ein bisschen größer) |
 | Etwas | *zerbait / zertxobait* | *Zertxobait txikiagoa* (etwas kleiner) |
-| Ziemlich | *dezente* | *Dezente hobea* (ziemlich besser) |
+| Deutlich / Ziemlich viel | *dezente* | *Dezente hobea* (deutlich besser) |
 | Viel | *askoz* | *Askoz hobea* (viel besser) |
-| Sehr viel | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Sehr viel | *askoz ere* | *Askoz ere hobea* (noch viel besser) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Dieses Haus ist viel größer als deins.
 >

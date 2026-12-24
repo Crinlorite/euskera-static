@@ -103,9 +103,9 @@ Wenn du beschreiben möchtest, wie eine Person oder eine Sache **dauerhaft** ist
 
 | Baskisch | Deutsch |
 |---|---|
-| *Nolakoa zara?* | Wie bist du? (zu „du“) |
-| *Nolakoa da?* | Wie ist er/sie? (zu „er/sie“) |
-| *Nolakoak dira?* | Wie sind sie? (zu „sie“ Plural) |
+| *Nolakoa zara?* | Wie bist du? („du“) |
+| *Nolakoa da?* | Wie ist er/sie? („er/sie“) |
+| *Nolakoak dira?* | Wie sind sie? („sie“ Plural) |
 
 > **Nolakoa** = wie? (im Sinne einer Eigenschaft). Verwechsle es nicht mit **nola** („wie“ im Sinne eines Zustands: *nola dago?* = wie geht es ihm/ihr?). Den Unterschied zu *egon* wirst du in Lektion 4 sehen.
 
@@ -125,8 +125,8 @@ Das Schema ist sehr regelmäßig. Das Adjektiv trägt immer das `-a` des Artikel
 
 | Baskisch | Deutsch | Gegenteil |
 |---|---|---|
-| *altua* | groß | *baxua* (klein) |
-| *handia* | groß | *txikia* (klein) |
+| *altua* | groß (Körpergröße) | *baxua* (klein, Körpergröße) |
+| *handia* | groß (Größe/Umfang) | *txikia* (klein) |
 | *lodia* | dick | *argala* (dünn/schlank) |
 | *gaztea* | jung | *zaharra* / *heldua* (alt/erwachsen) |
 | *polita* | hübsch, schön | *itsusia* (hässlich) |

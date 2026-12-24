@@ -57,7 +57,7 @@ Das Baskische hat eine sehr interessante Besonderheit im Familienwortschatz: **D
 
 ## Grundwortschatz
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *aita* | Vater |
 | *ama* | Mutter |
@@ -80,7 +80,7 @@ Daher:
 >
 > Sowohl Egoitz als auch Maialen sagen: *"Nire anaia Hodei da."* (Mein Bruder ist Hodei.)
 >
-> Es kommt darauf an, wessen Schwester sie ist, nicht wer spricht: von der Schwester von Egoitz sagen alle *arreba*; von der von Maialen, *ahizpa*.
+> Es kommt darauf an, wessen Schwester sie ist, nicht wer spricht: von der Schwester von Egoitz sagen alle *arreba*; von der von Maialen *ahizpa*.
 
 Dies spiegelt eine sehr alte Unterscheidung im Baskischen wider. Es gibt keine direkte Entsprechung im Deutschen und man lernt es durch Anwendung. Wenn du am Anfang Fehler machst, ist das nicht schlimm — jeder wird dich verstehen.
 

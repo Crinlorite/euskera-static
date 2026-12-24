@@ -17,7 +17,7 @@ exercises:
   - Das Ladegerät
   - Das Passwort
   - Die E-Mail
-  - Der Benutzername
+  - Den Benutzernamen
   answer: 1
   explanation: '*Pasahitza* = das Passwort (pasa + hitza, „Wort zum Passieren“). Die universelle digitale Tragödie.'
 - id: ex-a2-ge4-mc2
@@ -95,7 +95,7 @@ Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du
 
 ## Die Geräte
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Der Computer | *ordenagailua* |
 | Der Laptop | *eramangarria* |
@@ -108,7 +108,7 @@ Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du
 
 ## Das Netz und die Konten
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Das Netz / Internet | *sarea / internet* |
 | Das WLAN | *wifia* |
@@ -126,7 +126,7 @@ Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du
 
 ## Digitale Verben
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Einschalten / ausschalten | *piztu / itzali* |
 | Herunterladen | *deskargatu / jaitsi* |

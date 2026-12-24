@@ -41,14 +41,14 @@ exercises:
   - eu: Ondo, eskerrik asko
     es: Gut, danke
   - eu: Ni ere ondo
-    es: Auch gut
+    es: Mir geht es auch gut
 ---
 
 Um dich auf Baskisch vorzustellen, genügt eine sehr einfache Formel: **Ni** (ich) + dein Name + **naiz** (bin).
 
 ## Das Muster
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *Ni Egoitz naiz.* | Ich bin Egoitz. |
 | *Ni Maialen naiz.* | Ich bin Maialen. |

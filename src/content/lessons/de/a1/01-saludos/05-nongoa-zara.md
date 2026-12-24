@@ -86,7 +86,7 @@ Für die Herkunft verwendest du **Nongoa zara?** und antwortest mit dem Ort + Su
 
 ## Wohnsitz: Non bizi zara? → ...n bizi naiz
 
-Um zu fragen, wo du jetzt wohnst, verwendest du **Non bizi zara?** („Wo wohnst du?“) + Ort mit dem Lokativ-Suffix **`-(e)n`**:
+Für deinen aktuellen Wohnort fragst du **Non bizi zara?** („Wo wohnst du?“) und antwortest mit dem Ort + Lokativ-Suffix **`-(e)n`**:
 
 | Ort | Wohnsitz |
 |---|---|

@@ -100,7 +100,7 @@ exercises:
     es: 'JETZT: ich bin unterwegs'
 ---
 
-Letzte Lektion der Einheit — und der Abschluss eines riesigen Zyklus: Mit der Zukunft bereits in der Tasche, **beherrschst du die drei Zeitformen**. Diese Lektion setzt dem Ganzen das i-Tüpfelchen auf (*ohi*, das baskische "pflegen zu") und lässt dich dieselbe Idee durch Vergangenheit, Gegenwart-Gewohnheit und Zukunft bewegen. Das ist genau das, was ein A2-Prüfer hören will.
+Letzte Lektion der Einheit — und der Abschluss eines riesigen Zyklus: Mit der Zukunft bereits in der Tasche **beherrschst du die drei Zeitformen**. Diese Lektion setzt dem Ganzen das i-Tüpfelchen auf (*ohi*, das baskische "pflegen zu") und lässt dich dieselbe Idee durch Vergangenheit, Gegenwart-Gewohnheit und Zukunft bewegen. Das ist genau das, was ein A2-Prüfer hören will.
 
 ## "Ohi" — das baskische "pflegen zu"
 
@@ -138,7 +138,7 @@ Zwei Anmerkungen:
 |---|---|---|
 | Ich gehe (gewohnheitsmäßig) | *joaten naiz* / *joan ohi naiz* | Präsens (Gewohnheit) |
 | Ich gehe gerade | *joaten ari naiz* | Verlaufsform Präsens |
-| Ich bin (heute) gegangen | *joan naiz* | nahes Perfekt |
+| Ich bin (heute) gegangen | *joan naiz* | nahe Vergangenheit |
 | Ich ging (eines Tages) | *joan nintzen* | punktuelle Vergangenheit |
 | Ich ging / pflegte zu gehen | *joaten nintzen* / *joan ohi nintzen* | Imperfekt (Gewohnheit) |
 | Ich werde gehen | ***joango naiz*** | **Futur** |

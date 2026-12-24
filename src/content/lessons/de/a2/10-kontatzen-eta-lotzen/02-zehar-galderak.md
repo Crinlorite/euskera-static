@@ -90,7 +90,7 @@ exercises:
   - eu: Zer nahi du? → ez dakit zer nahi duen
     es: was will er/sie → ich weiß nicht, was er/sie will
   - eu: Etorriko da? → ea etorriko den
-    es: er/sie wird kommen → mal sehen, ob er/sie kommt
+    es: wird er/sie kommen? → mal sehen, ob er/sie kommt
   - eu: Noiz da? → badakizu noiz den?
     es: wann ist es → weißt du, wann es ist?
   - eu: Nola egiten da? → ez dakit nola egiten den
@@ -109,7 +109,7 @@ Bisher hast du direkt gefragt: *Etorriko da?* Jetzt lernst du, **indirekt** zu f
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Wie das **-n** angehängt wird: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Es gibt keine Einzeiler-Regel: *da, gara, zara, dira* ersetzen das *-a* durch *-en*; *du, dago* und die auf Konsonant fügen *-en* an; die auf eine Personenmarkierung enden —*duzu, dugu, dute*— und *dauka* nur *-n*; das auslautende *-t* wird zu *-da-*. Dein Gehör macht das in zwei Tagen von allein.)
+Wie das **-n** angehängt wird: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Es gibt keine Einzeiler-Regel: *da, gara, zara, dira* ersetzen das *-a* durch *-en*; *du, dago* und die auf einen Konsonanten endenden Formen fügen *-en* an; die Formen, die auf eine Personenmarkierung enden —*duzu, dugu, dute*— und *dauka* nur *-n*; das auslautende *-t* wird zu *-da-*. Dein Gehör macht das in zwei Tagen von allein.)
 
 ## „Ea“ — das Joker-Wort
 

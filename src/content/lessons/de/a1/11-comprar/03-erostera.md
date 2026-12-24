@@ -21,7 +21,7 @@ exercises:
   - Agur!
   - Nor zara?
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Gibst du mir…, bitte?". Eine höfliche und gebräuchliche Struktur.'
+  explanation: '"Jarriko al didazu… mesedez?" = "Könntest du mir… geben, bitte?". Eine höfliche und gebräuchliche Struktur.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" bedeutet …'
@@ -34,7 +34,7 @@ exercises:
   explanation: '*Hartuko dut* — Futur von *hartu* (nehmen). Wird verwendet, um den Kauf zu bestätigen.'
 - id: ex-erostera-fb1
   type: fill-in-blank
-  prompt: 'Um nach der Reihe zu fragen: "Der Letzte, bitte?" → ___, mesedez?'
+  prompt: 'Um nach der Reihe zu fragen: "Wer ist der Letzte, bitte?" → ___, mesedez?'
   answers:
   - Azkena
   - azkena
@@ -50,11 +50,11 @@ exercises:
   type: flashcards
   cards:
   - eu: Azkena, mesedez?
-    es: Der Letzte, bitte? (in der Schlange)
+    es: Wer ist der Letzte, bitte? (in der Schlange)
   - eu: Zer nahi duzu?
     es: Was möchtest du?
   - eu: Jarriko al didazu...?
-    es: Gibst du mir...?
+    es: Könntest du mir... geben?
   - eu: Hartuko dut
     es: Ich nehme es
   - eu: Eman X mesedez
@@ -68,7 +68,7 @@ exercises:
   - eu: Eskerrik asko!
     es: Vielen Dank!
   - eu: Zuri!
-    es: Gern geschehen! (Antwort auf Danke)
+    es: Danke ebenfalls! (Antwort auf Danke)
 ---
 
 In dieser Lektion lernst du die Sätze, die im Laden immer wieder vorkommen. Mit vier oder fünf Formulierungen kannst du fast jede Situation meistern.
@@ -77,7 +77,7 @@ In dieser Lektion lernst du die Sätze, die im Laden immer wieder vorkommen. Mit
 
 In kleinen Läden stellt man sich an. Die grundlegende Formulierung beim Eintreten ist:
 
-- **Azkena, mesedez?** — Der Letzte, bitte?
+- **Azkena, mesedez?** — Wer ist der Letzte, bitte?
 
 Wenn du an der Reihe bist, wird man dich fragen:
 
@@ -91,7 +91,7 @@ Drei gängige Arten, von umgangssprachlicher zu höflicher:
 | Baskisch | Deutsch | Tonfall |
 |---|---|---|
 | **Eman kilo bat sagar, mesedez.** | Gib mir ein Kilo Äpfel, bitte. | direkt, neutral |
-| **Jarriko al didazu kilo bat sagar?** | Gibst du mir ein Kilo Äpfel? | höflich (Futur + Höflichkeit) |
+| **Jarriko al didazu kilo bat sagar?** | Könntest du mir ein Kilo Äpfel geben? | höflich (Futur + Höflichkeit) |
 | **Hartuko dut kilo bat sagar.** | Ich nehme ein Kilo Äpfel. | bestätigt die Wahl |
 
 > *-Ko / -go* ist die Endung für das Futur: *jarri → jarriko*, *hartu → hartuko*. Sie wird sehr oft verwendet, um Bitten höflicher zu formulieren.
@@ -101,7 +101,7 @@ Drei gängige Arten, von umgangssprachlicher zu höflicher:
 - **Nolakoa nahi duzu?** — Wie möchtest du es? (welche Qualität / Sorte)
 - **Zenbat nahi duzu?** — Wie viel möchtest du?
 - **Besterik?** / **Besterik nahi duzu?** — Sonst noch etwas?
-- **Pentsatu duzu?** — Hast du es dir überlegt?
+- **Pentsatu duzu?** — Hast du dich schon entschieden?
 
 Und zum Abschluss:
 
@@ -112,6 +112,6 @@ Und zum Abschluss:
 - **Zenbat da dena?** — Wie viel macht das zusammen?
 - **Tori!** — Hier, bitte! (beim Übergeben des Geldes)
 - **Eskerrik asko! Agur!** — Danke! Tschüss!
-- **Zuri! Agur!** — Gern geschehen! Tschüss! (Antwort des Verkäufers)
+- **Zuri! Agur!** — Danke ebenfalls! Tschüss! (Antwort des Verkäufers)
 
 > **Kultureller Hinweis:** *Tori* ist ein kurzes Wort, das sehr häufig verwendet wird, wenn man etwas von Hand zu Hand weitergibt: Geld, eine Tasche, einen Schlüssel. Es ist sehr nützlich, es früh zu lernen.

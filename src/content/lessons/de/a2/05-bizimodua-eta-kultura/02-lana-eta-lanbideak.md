@@ -85,7 +85,7 @@ A2 eröffnet dir die Welt der **Arbeit** jenseits von „Ich bin Student / Ich b
 
 In A1 wurden die Klassiker behandelt (*medikua, ikaslea, irakaslea, sukaldaria*). In A2 fügst du hinzu:
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Journalist/in | *kazetaria* |
 | Programmierer/in | *programatzailea* |
@@ -111,7 +111,7 @@ In A1 wurden die Klassiker behandelt (*medikua, ikaslea, irakaslea, sukaldaria*)
 
 Erinnere dich an dieses Suffix aus A1 – es ist bei Berufen produktiv:
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Baskischsprecher/in | *euskalduna* |
 | Champion (der/die die *txapela* hat) | *txapelduna* |
@@ -119,7 +119,7 @@ Erinnere dich an dieses Suffix aus A1 – es ist bei Berufen produktiv:
 
 ## Über die Arbeit sprechen
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Was arbeitest du? | *Zertan egiten duzu lan?* |
 | Ich arbeite in einem Büro | *Bulego batean lan egiten dut* |
@@ -132,7 +132,7 @@ Erinnere dich an dieses Suffix aus A1 – es ist bei Berufen produktiv:
 
 ## Arbeitszeit und Arbeitsplan
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Vollzeit | *Lanaldi osoa* |
 | Teilzeit | *Lanaldi erdia* |
@@ -146,7 +146,7 @@ Erinnere dich an dieses Suffix aus A1 – es ist bei Berufen produktiv:
 
 Typische Schritte und Vokabular:
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Stellenangebot | *lan-eskaintza* |
 | Lebenslauf | *curriculuma* |
@@ -160,7 +160,7 @@ Typische Schritte und Vokabular:
 
 ## Typische Sätze in einem Vorstellungsgespräch
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Erzählen Sie mir etwas über sich | *Konta iezadazu zerbait zuri buruz* |
 | Warum möchten Sie diese Stelle? | *Zergatik nahi duzu lanpostu hau?* |
@@ -175,7 +175,7 @@ Um deine Arbeit komplexer zu beschreiben, solltest du den **Relativsatz** verwen
 
 > **konjugiertes Verb + -(e)n + Substantiv**
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Die Arbeit, die ich habe | *Daukadan lana* |
 | Die Firma, in der ich arbeite | *Lan egiten dudan enpresa* |
@@ -187,7 +187,7 @@ Um deine Arbeit komplexer zu beschreiben, solltest du den **Relativsatz** verwen
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (wenn es bereits auf -n endet, wird nichts extra hinzugefügt).
 
-> Dies ist ein Schlüsselkonzept für A2, das in Lektion 5 mit verschiedenen Anwendungen vorkommt: im Vorstellungsgespräch (*duzun esperientzia*) und bei Vorstellungen (*ezagutzen dudan jendea*). In B1 wird es vertieft.
+> Dies ist ein Schlüsselkonzept für A2, das in Einheit 5 mit verschiedenen Anwendungen vorkommt: im Vorstellungsgespräch (*duzun esperientzia*) und bei Vorstellungen (*ezagutzen dudan jendea*). In B1 wird es vertieft.
 
 ## Mini-Dialog: lan-elkarrizketa
 

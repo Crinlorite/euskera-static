@@ -115,7 +115,7 @@ Wenn du alleine wohnst, musst du `-rekin` nicht verwenden:
 - **Nire pisua da.** — Das ist meine eigene Wohnung.
 - **Errenta gora doa.** — Die Miete steigt. *(umgangssprachlich)*
 
-## Beispiel-Gespräch
+## Beispielgespräch
 
 > — *Kaixo, Maialen! Norekin bizi zara?*
 >

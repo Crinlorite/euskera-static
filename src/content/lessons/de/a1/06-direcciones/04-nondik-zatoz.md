@@ -173,7 +173,7 @@ Die drei Entfernungen haben auch ihre NONDIK-Form:
 
 - **Hemendik gertu dago.** — Es ist in der Nähe von hier.
 - **Handik nator.** — Ich komme von dort.
-- **Hortik aurrera, jo eskuinera.** — Von da an, biege rechts ab.
+- **Hortik aurrera, jo eskuinera.** — Biege von dort aus rechts ab.
 
 ## Mini-Konversation
 

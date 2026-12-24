@@ -26,7 +26,7 @@ exercises:
   - eu: igo eskailerak
     es: geh die Treppe hinauf
   - eu: jaitsi aldapa
-    es: geh die Steigung hinunter
+    es: geh den Hang hinunter
   - eu: egin atzera
     es: geh zurück
 - id: ex-no-mc1
@@ -117,8 +117,8 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 
 | Baskisch | Deutsch |
 |---|---|
-| *ezkerra* | die Linke |
-| *eskuina* | die Rechte |
+| *ezkerra* | links (die linke Seite) |
+| *eskuina* | rechts (die rechte Seite) |
 | *aurrera* | vorwärts |
 | *atzera* | rückwärts |
 | *zuzen* | geradeaus |
@@ -147,7 +147,7 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 - **Segi aurrera semaforora arte.** — Geh geradeaus bis zur Ampel.
 - **Zeharkatu zebra-bidea.** — Überquere den Zebrastreifen.
 - **Igo eskailerak eta sartu eraikinean.** — Geh die Treppe hinauf und betritt das Gebäude.
-- **Jaitsi aldapa, eta gero jo eskuinera.** — Geh die Steigung hinunter und biege dann rechts ab.
+- **Jaitsi aldapa, eta gero jo eskuinera.** — Geh den Hang hinunter und biege dann rechts ab.
 - **Egin atzera; gehiegi joan zara.** — Geh zurück; du bist zu weit gegangen.
 
 ## Nach dem Weg fragen und ihn beschreiben

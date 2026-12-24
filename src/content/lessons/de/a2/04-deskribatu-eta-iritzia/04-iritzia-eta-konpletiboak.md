@@ -169,7 +169,7 @@ Um einen **Grund** auszudrücken ("weil"), hast du zwei Möglichkeiten:
 
 > *Etxean nago **gaixorik nagoelako**.* — Ich bin zu Hause, weil ich krank bin.
 >
-> *Bilbora joaten naiz lana **bertan dudalako**.* — Ich fahre nach Bilbao, weil ich dort die Arbeit habe.
+> *Bilbora joaten naiz lana **bertan dudalako**.* — Ich fahre nach Bilbao, weil meine Arbeit dort ist.
 
 ### Konjunktion *zeren* (am Satzanfang)
 

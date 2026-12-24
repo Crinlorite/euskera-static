@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = ich las (gewohnheitsmäßig); "irakurtzen nuen" = ich habe gelesen'
   - '"Irakurri nuen" ist Präsens, "irakurtzen nuen" ist Vergangenheit'
   answer: 0
-  explanation: 'Das ist der entscheidende Gegensatz in A2: partizipioa = punktuelle Handlung; -tzen + Hilfsverb in der Vergangenheit = Gewohnheit oder laufende Handlung.'
+  explanation: 'Das ist der entscheidende Gegensatz in A2: Partizip = punktuelle Handlung; -tzen + Hilfsverb in der Vergangenheit = Gewohnheit oder laufende Handlung.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Als Kind spielte ich Fußball = Txikitan futbolean ___ nuen."
@@ -57,7 +57,7 @@ exercises:
   - eu: joaten ginen
     es: wir gingen (gewohnheitsmäßig)
   - eu: irakasle nintzen
-    es: er war Lehrer
+    es: ich war Lehrer
   - eu: jaten ari nintzen
     es: ich aß gerade
   - eu: lanean ari ginen
@@ -132,12 +132,12 @@ Vergleich Präsens vs. Imperfekt:
 
 | Typ | Form | Bedeutung |
 |---|---|---|
-| Burutua (abgeschlossen) | partizipioa + Hilfsverb in der Vergangenheit | punktuelle, abgeschlossene Handlung |
+| Burutua (abgeschlossen) | Partizip + Hilfsverb in der Vergangenheit | punktuelle, abgeschlossene Handlung |
 | Ez-burutua (Imperfekt) | -tzen + Hilfsverb in der Vergangenheit | Gewohnheit oder laufende Handlung |
 
 Vergleiche:
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Gestern ging ich zur Arbeit | *Atzo lanera **joan nintzen*** |
 | Früher fuhr ich mit dem Rad zur Arbeit | *Lehen lanera bizikletaz **joaten nintzen*** |
@@ -150,7 +150,7 @@ Um "ich tat gerade" auszudrücken, verwendest du die Umschreibung mit **ari**:
 
 > **-tzen + ari + izan in der Vergangenheit** (NOR)
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Ich aß gerade | *Jaten **ari nintzen*** |
 | Wir arbeiteten gerade | *Lanean **ari ginen*** |
@@ -163,7 +163,7 @@ Um "ich tat gerade" auszudrücken, verwendest du die Umschreibung mit **ari**:
 
 Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hin:
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Als Kind | *Txikitan* |
 | Als ich jung war | *Gaztea nintzenean* |
@@ -187,4 +187,4 @@ Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hi
 2. **Übersetze nicht wörtlich "ich war dabei zu sein"**: Im Baskischen deckt das Imperfekt die beschreibende Vergangenheit bereits ab, ohne dass man *ari* hinzufügen muss.
 3. **Das Hilfsverb ist dasselbe** wie beim Partizip (*nintzen, nuen*); das Einzige, was sich ändert, ist die Form des Hauptverbs.
 
-> **Praktische Zusammenfassung:** Wenn der Satz die Frage "Was ist passiert?" beantwortet → *partizipio + Hilfsverb in der Vergangenheit* (burutua). Wenn er "Was hast du normalerweise getan?" oder "Wie war es?" beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez-burutua). Wenn er "Was hast du in diesem Moment gerade getan?" beantwortet → *-tzen ari + izan in der Vergangenheit* (puntukaria).
+> **Praktische Zusammenfassung:** Wenn der Satz die Frage "Was ist passiert?" beantwortet → *Partizip + Hilfsverb in der Vergangenheit* (burutua). Wenn er "Was hast du normalerweise getan?" oder "Wie war es?" beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez-burutua). Wenn er "Was hast du in diesem Moment gerade getan?" beantwortet → *-tzen ari + izan in der Vergangenheit* (puntukaria).

@@ -64,7 +64,7 @@ exercises:
   - eu: datorren urtean
     es: nächstes Jahr
   - eu: asteburuan
-    es: das Wochenende
+    es: am Wochenende
   - eu: aste honetan
     es: diese Woche
   - eu: orain

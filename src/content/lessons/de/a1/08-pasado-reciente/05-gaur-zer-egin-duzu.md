@@ -23,7 +23,7 @@ exercises:
   - Atzo goizean berandu esnatu naiz
   - Bihar goizean berandu esnatzen naiz
   answer: 1
-  explanation: '"Esnatu" ist intransitiv (steht mit izan); "ich" → naiz. "Esta mañana" → gaur goizean.'
+  explanation: '"Esnatu" ist intransitiv (steht mit izan); "ich" → naiz. "Heute Morgen" → gaur goizean.'
 - id: ex-05-gze-mc2
   type: multiple-choice
   prompt: Warum trägt „Mikelek“ im Satz „Mikelek egunkaria irakurri du“ die Endung -k?
@@ -74,7 +74,7 @@ exercises:
     es: Ich habe viel gelernt
 ---
 
-Diese Lektion fasst den gesamten Stoff der Einheit zusammen: die jüngste Vergangenheit mit beiden Hilfsverben, Zeitangaben, Tageszeiten und Alltagsverben. Ziel ist es, dass du von deinem ganzen Tag erzählen kannst.
+Diese Lektion fasst den gesamten Stoff der Einheit zusammen: die nahe Vergangenheit mit beiden Hilfsverben, Zeitangaben, Tageszeiten und Alltagsverben. Ziel ist es, dass du von deinem ganzen Tag erzählen kannst.
 
 ## Der Ablauf
 
@@ -111,7 +111,7 @@ Ungefähre Übersetzung:
 Folge derselben Vorlage, aber mit deinen echten Informationen. Überprüfe beim Schreiben diese beiden Punkte:
 
 1. **Ist das Verb transitiv oder intransitiv?** Wenn es ein Objekt hat → *dut/duzu/du…* (mit Subjekt auf -k). Wenn nicht → *naiz/zara/da…*
-2. **Ist die Handlung gewohnheitsmäßig oder fand sie in der jüngsten Vergangenheit statt?** Gewohnheitsmäßig = *-tzen/-ten + Hilfsverb*. Jüngste Vergangenheit = Partizip ohne Suffix + Hilfsverb.
+2. **Ist die Handlung gewohnheitsmäßig oder fand sie in der nahen Vergangenheit statt?** Gewohnheitsmäßig = *-tzen/-ten + Hilfsverb*. Nahe Vergangenheit = Partizip ohne Suffix + Hilfsverb.
 
 ## Typische Fehler, die du vermeiden solltest
 
@@ -119,10 +119,10 @@ Folge derselben Vorlage, aber mit deinen echten Informationen. Überprüfe beim 
 |---|---|---|
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ist intransitiv und steht mit *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ist transitiv: Subjekt mit -k, Hilfsverb *du*. |
-| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Für die jüngste Vergangenheit: ohne *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (abgeschlossene Vergangenheit) | Bei *atzo* und anderen bereits abgeschlossenen Zeiträumen verwendet man in Hegoalde die abgeschlossene Vergangenheit; die jüngste Vergangenheit ist für heute. |
+| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Für die nahe Vergangenheit: ohne *-tzen*. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (abgeschlossene Vergangenheit) | Bei *atzo* und anderen bereits abgeschlossenen Zeiträumen verwendet man in Hegoalde die abgeschlossene Vergangenheit; die nahe Vergangenheit ist für heute. |
 
-> **Hinweis:** Für Handlungen von gestern wird die abgeschlossene Vergangenheit verwendet (*joan nintzen*, *jan nuen*), die zum Niveau A2 gehört. Konzentriere dich auf A1 darauf, von **heute** in der jüngsten Vergangenheit zu erzählen; wenn du einmal *atzo joan naiz* sagst, wird man dich verstehen (in Iparralde sagt man das so), aber in Hegoalde ist *atzo joan nintzen* das Übliche.
+> **Hinweis:** Für Handlungen von gestern wird die abgeschlossene Vergangenheit verwendet (*joan nintzen*, *jan nuen*), die zum Niveau A2 gehört. Konzentriere dich auf A1 darauf, von **heute** in der nahen Vergangenheit zu erzählen; wenn du einmal *atzo joan naiz* sagst, wird man dich verstehen (in Iparralde sagt man das so), aber in Hegoalde ist *atzo joan nintzen* das Übliche.
 
 ## Kombination mit der Gewohnheitsform
 

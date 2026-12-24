@@ -89,7 +89,7 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Abschluss der Lektion: **städtische Freizeit** — Konzerte, Theater, Museen und Märkte. Hier kommt alles zusammen: die Pläne (Lektion 06), das Verabreden (Lektion 06), die Vorlieben (vorherige Lektion) und das Geld für die Eintrittskarten (A1). A2 fängt an, sich wie das echte Leben anzufühlen.
+Abschluss der Einheit: **städtische Freizeit** — Konzerte, Theater, Museen und Märkte. Hier kommt alles zusammen: die Pläne (Einheit 06), das Verabreden (Einheit 06), die Vorlieben (vorherige Lektion) und das Geld für die Eintrittskarten (A1). A2 fängt an, sich wie das echte Leben anzufühlen.
 
 ## Das Menü fürs Wochenende
 

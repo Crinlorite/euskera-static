@@ -140,7 +140,7 @@ Eine sehr baskische Formel: Das Gefühl „gibt dir“:
 
 > *Hori esateak **lotsa ematen dit**.* — Es ist mir peinlich, das zu sagen.
 >
-> *Albiste horrek **pena handia ematen dit**.* — Diese Nachricht tut mir sehr leid.
+> *Albiste horrek **pena handia ematen dit**.* — Diese Nachricht macht mich sehr traurig.
 
 ## *Jartzen naiz / jarri naiz*
 
@@ -151,7 +151,7 @@ Um den **Zustandswechsel** auszudrücken („nervös/froh/traurig werden“):
 | Ich werde nervös | *Urduri **jartzen naiz*** |
 | Er/Sie/Es wurde traurig | *Triste **jarri zen*** |
 | Wir wurden froh | *Pozik **jarri ginen*** |
-| Er/Sie/Es wird wegen nichts wütend | *Edozergatik haserretzen da* |
+| Er/Sie/Es wird wegen jeder Kleinigkeit wütend | *Edozergatik haserretzen da* |
 
 ## Häufige psychologische Verben
 

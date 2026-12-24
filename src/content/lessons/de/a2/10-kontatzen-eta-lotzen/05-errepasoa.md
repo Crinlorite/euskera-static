@@ -29,17 +29,17 @@ exercises:
   - Giltzak bizilagunarekin eman dut
   - Bizilaguna giltzei eman diot
   answer: 0
-  explanation: NOR (*giltzak*, Plural) - NORI (*bizilagunari*) - NORK (*nik*) → eman **dizkiot**. Das Juwel aus Lektion 03, in vollem Glanz.
+  explanation: NOR (*giltzak*, Plural) - NORI (*bizilagunari*) - NORK (*nik*) → eman **dizkiot**. Das Juwel aus Einheit 03, in vollem Glanz.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
-  prompt: WIEDERHOLUNG · Welcher beschreibt eine GEWOHNHEIT in der Vergangenheit?
+  prompt: WIEDERHOLUNG · Welcher Satz beschreibt eine GEWOHNHEIT in der Vergangenheit?
   options:
   - Gaur goizean korrika egin dut
   - Gaztetan egunero korrika egiten nuen
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: '*Gaztetan* + *egunero* + *egiten nuen* = Imperfekt der Gewohnheit. Heute-kürzliche Vergangenheit / Zukunft / genau jetzt sind die anderen drei.'
+  explanation: '*Gaztetan* + *egunero* + *egiten nuen* = Imperfekt der Gewohnheit. Heute-nahe Vergangenheit / Zukunft / genau jetzt sind die anderen drei.'
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: WIEDERHOLUNG · "Ich weiß nicht, ob das Museum geöffnet sein wird" = …
@@ -55,7 +55,7 @@ exercises:
   prompt: WIEDERHOLUNG · Als ich klein war, ging ich für gewöhnlich an den Strand = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
-  explanation: 'Vergangenheit + *-nean* (temporal) + *ohi* (Gewohnheit): *txikia nintzen**ean**, joan **ohi** nintzen*. Zwei Teile aus der Lektion, zusammengefügt.'
+  explanation: 'Vergangenheit + *-nean* (temporal) + *ohi* (Gewohnheit): *txikia nintzen**ean**, joan **ohi** nintzen*. Zwei Teile aus der Einheit, zusammengefügt.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
   prompt: WIEDERHOLUNG · Wir sind gekommen, um deinen Geburtstag zu feiern = *zure urtebetetzea* ___ *etorri gara*.
@@ -68,7 +68,7 @@ exercises:
   - eu: joan nintzen / joaten nintzen / joango naiz
     es: ich ging / ich pflegte zu gehen / ich werde gehen
   - eu: eman dizkiot
-    es: ich habe sie ihnen/ihm/ihr gegeben
+    es: ich habe sie ihm/ihr gegeben
   - eu: hartu ohi dut
     es: ich nehme für gewöhnlich
   - eu: ez dakit non dagoen
@@ -78,7 +78,7 @@ exercises:
   - eu: bazkaldu ondoren
     es: nach dem Essen
   - eu: ikasteko / ikastera
-    es: um zu lernen / zum Lernen
+    es: um zu lernen / um zu lernen (mit Bewegung)
   - eu: handiegia
     es: zu groß
   - eu: euria egingo du
@@ -136,8 +136,6 @@ Hast du alles verstanden? Genau das bedeutet es, das A2-Niveau zu haben.
 ## Die ehrliche Selbsteinschätzung
 
 Du kannst sagen, dass du A2 beherrschst, wenn du das hier ohne Nachschauen kannst:
-
-Du kannst sagen, dass du das A2-Niveau beherrschst, wenn du Folgendes auswendig kannst:
 
 1. ✅ Erzählen, **was du** letztes Wochenende **gemacht hast** (3 Sätze in der Vergangenheit).
 2. ✅ Erzählen, **was du** nächstes Wochenende **machen wirst** (3 Sätze in der Zukunft).

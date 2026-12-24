@@ -21,7 +21,7 @@ exercises:
     - "Das Johannis-Abendessen"
     - "Der Johannismarkt"
   answer: 1
-  explanation: "*Sua* = das Feuer, das Johannisfeuer. *San Joan sua* ist das traditionelle Johannisfeuer am 23. Juni."
+  explanation: "*Sua* = das Feuer, das Freudenfeuer. *San Joan sua* ist das traditionelle Johannisfeuer am 23. Juni."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" bedeutet…'
@@ -82,7 +82,7 @@ Diese Lektion gibt dir die Werkzeuge, um über **Feste und Bräuche** zu spreche
 | 31. Dezember | *Urtezahar* | Silvester |
 | 24. Dezember | *Olentzero* | Köhlerfigur, die Geschenke bringt |
 | Februar / März | *Inauteriak / Aratusteak* | Karneval |
-| 5. Februar | *Santa Agata* (popular: *Santa Ageda*) | Traditionelle Gesänge von Haus zu Haus |
+| 5. Februar | *Santa Agata* (im Volksmund: *Santa Ageda*) | Traditionelle Gesänge von Haus zu Haus |
 | Alle zwei Jahre | *Korrika* | Volkslauf zur Förderung des Baskischen |
 | August | *Aste Nagusia* | Große Woche von Bilbao |
 | Lokal (jedes Dorf) | *Herriko jaiak* | Dorffeste |
@@ -177,6 +177,6 @@ Nützliche Struktur:
 | Genauso wie in X | *X-(e)n bezala* |
 | Im Gegensatz zu X | *X ez bezala* |
 | Es ist ähnlich wie | *Antzekoa da* |
-| Es ist sehr anders | *Oso ezberdina da* |
+| Es ist ganz anders | *Oso ezberdina da* |
 
 > **Kultureller Hinweis:** Baskische Feste sind eines der häufigsten A2-Themen in offiziellen Prüfungen und echten Gesprächen. Verfasse eine **Beschreibung deines eigenen Lieblingsfestes** in fünf Sätzen: wann, wo, was man macht, was dir gefällt und vergleiche es mit einem anderen. Das ist eine perfekte integrative Übung.

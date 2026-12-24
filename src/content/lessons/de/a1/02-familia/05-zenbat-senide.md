@@ -47,7 +47,7 @@ exercises:
   - eu: Zenbat senide zarete?
     es: Wie viele Geschwister seid ihr?
   - eu: senide
-    es: Geschwister (Sammelbegriff)
+    es: Geschwisterteil (Bruder/Schwester)
   - eu: dut
     es: ich habe (1 Sache)
   - eu: ditut
@@ -87,7 +87,7 @@ Hier kommt eine erste Form des Verbs **ukan** (haben) ins Spiel, die wir in den 
 - **Hiru seme ditut.** — Ich habe drei Söhne.
 - **Ez dut anaiarik.** — Ich habe keine Brüder. (verneinte Form)
 
-> **dut** wird verwendet, wenn man **nur eine Sache** oder ein Substantiv im Singular besitzt. **ditut** wird verwendet, wenn es **mehrere Sachen** sind. Das ist wie der Unterschied zwischen "ich habe ein Buch" (Singular) und "ich habe Bücher" (Plural).
+> **dut** wird verwendet, wenn es **nur eine Sache** (Substantiv im Singular) ist. **ditut** wird verwendet, wenn es **mehrere Sachen** sind. Das ist wie der Unterschied zwischen "ich habe ein Buch" (Singular) und "ich habe Bücher" (Plural).
 
 ## Typische Sätze bei Vorstellungen
 

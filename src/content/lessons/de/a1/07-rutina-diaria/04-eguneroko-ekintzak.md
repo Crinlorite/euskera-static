@@ -124,7 +124,7 @@ Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habituale
 
 Diese werden **mit izan** verwendet, weil sie intransitiv sind — das Subjekt erfährt die Handlung ohne ein Objekt:
 
-| Partizipioa | Habitualer Aspekt | Bedeutung |
+| Partizip | Habitualer Aspekt | Bedeutung |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | ich wache auf |
 | *jaiki* | *jaikitzen naiz* | ich stehe auf |
@@ -140,7 +140,7 @@ Diese werden **mit izan** verwendet, weil sie intransitiv sind — das Subjekt e
 
 Diese werden **mit ukan** verwendet, weil sie ein Subjekt und ein Objekt haben:
 
-| Partizipioa | Habitualer Aspekt | Bedeutung |
+| Partizip | Habitualer Aspekt | Bedeutung |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | ich frühstücke |
 | *bazkaldu* | *bazkaltzen dut* | ich esse zu Mittag |
@@ -153,7 +153,7 @@ Diese werden **mit ukan** verwendet, weil sie ein Subjekt und ein Objekt haben:
 | *irakurri* | *irakurtzen dut* | ich lese |
 | *erosi* | *erosten dut* | ich kaufe |
 
-> **Warum werden einige mit NAIZ und andere mit DUT verwendet?** Das ist die zentrale Unterscheidung im Baskischen. *Esnatzen naiz* (ich wache auf) ist etwas, das mir passiert: Es gibt kein Objekt. *Jaten dut* (ich esse) hat ein Objekt: *ogia jaten dut* (ich esse Brot). Dies wird in der nächsten Lektion ausführlich behandelt — für den Moment merke dir die Verb + Hilfsverb-Paare.
+> **Warum werden einige mit NAIZ und andere mit DUT verwendet?** Das ist die zentrale Unterscheidung im Baskischen. *Esnatzen naiz* (ich wache auf) ist etwas, das mir passiert: Es gibt kein Objekt. *Jaten dut* (ich esse) hat ein Objekt: *ogia jaten dut* (ich esse Brot). Dies wird in der nächsten Einheit ausführlich behandelt — für den Moment merke dir die Verb + Hilfsverb-Paare.
 
 ## Häufigkeitsadverbien
 

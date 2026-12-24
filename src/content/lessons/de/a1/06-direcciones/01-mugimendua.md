@@ -19,7 +19,7 @@ exercises:
   - eu: etorri
     es: kommen
   - eu: ibili
-    es: gehen / sich bewegen
+    es: umhergehen / sich bewegen
   - eu: sartu
     es: hineingehen
   - eu: irten

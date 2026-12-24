@@ -80,7 +80,7 @@ exercises:
     es: ins Bett
 ---
 
-Diese Lektion verbindet alles aus dieser Einheit: Uhrzeit, Tageszeiten, Verben für den Tagesablauf und Häufigkeit. Das Ziel ist, dass du deinen ganzen Tag von Anfang bis Ende auf Euskera erzählen kannst.
+Diese Lektion verbindet alles aus dieser Einheit: Uhrzeit, Tageszeiten, Verben für den Tagesablauf und Häufigkeit. Das Ziel ist, dass du deinen ganzen Tag von Anfang bis Ende auf Baskisch erzählen kannst.
 
 ## Die Schlüsselfrage: "Zer ordutan…?"
 

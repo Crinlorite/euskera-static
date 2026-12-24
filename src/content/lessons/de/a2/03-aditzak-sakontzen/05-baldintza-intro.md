@@ -95,7 +95,7 @@ Für Hypothesen über die **wahrscheinliche Zukunft** oder die Gegenwart verwend
 
 > **ba- + Präsens des Hilfsverbs, ... + Futur**
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Wenn es regnet, gehe ich nicht | *Euria egiten **badu**, ez naiz joango* |
 | Wenn du Zeit hast, komm | *Astia **baduzu**, etorri* |
@@ -193,7 +193,7 @@ Das deutsche „kaufen **würde** / gehen würde / wäre“ wird mit **-ko/-go**
 
 ## Sehr nützliche Redewendungen
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Möchtest du…? | *Nahi **zenuke**…?* |
 | Ich würde gerne… | *Gustatuko **litzaidake**…* |

@@ -78,7 +78,7 @@ In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** 
 
 ## Schlüsselverben
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *garbitu* | putzen |
 | *prestatu* | vorbereiten |
@@ -87,7 +87,7 @@ In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** 
 | *atera* | hinausbringen |
 | *zabaldu* | aufhängen / öffnen |
 | *lisatu* | bügeln |
-| *paseatu* | Gassi gehen / spazieren gehen |
+| *paseatu* | spazieren gehen / ausführen (z. B. den Hund) |
 | *erosi* | kaufen |
 
 ## Typische Aufgaben
@@ -105,7 +105,7 @@ In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** 
 | Einkaufen gehen | *erosketak egin* |
 | Mit dem Hund Gassi gehen | *txakurra paseatu* |
 
-## Von der Wörterbuchform zum regelmäßigen Präsens
+## Von der Wörterbuchform zum habituellen Präsens
 
 Wenn eine Handlung regelmäßig wiederholt wird (jeden Tag, jede Woche…), wechselt das Verb in die Form mit `-tzen` oder `-ten` (die du in Einheit 7 gesehen hast) + dem Hilfsverb **dut/duzu/du…** (das du bereits von *ukan* kennst):
 

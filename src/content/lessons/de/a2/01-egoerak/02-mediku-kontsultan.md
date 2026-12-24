@@ -118,7 +118,7 @@ Um zu antworten, wie es dir geht:
 | Unverändert | *Berdin nago* |
 | Viel besser | *Askoz hobeto* |
 
-> **Hinweis:** *hobe* (Adjektiv) und *hobeto* (Adverb) sind unregelmäßig. Es gibt kein *\*onago* — der Komparativ von *ona* ist *hobea*. Wir werden das in Lektion 4 im Detail behandeln.
+> **Hinweis:** *hobe* (Adjektiv) und *hobeto* (Adverb) sind unregelmäßig. Es gibt kein *\*onago* — der Komparativ von *ona* ist *hobea*. Wir werden das in Einheit 4 im Detail behandeln.
 
 ## Beispieldialog
 

@@ -40,10 +40,10 @@ exercises:
   type: multiple-choice
   prompt: Ein "Mekanikaria" arbeitet mit...
   options:
-  - Kranke
-  - Bücher
+  - Kranken
+  - Büchern
   - Autos
-  - Kinder
+  - Kindern
   answer: 2
   explanation: '"Mekanikaria" ist der Mechaniker, er arbeitet normalerweise in Werkstätten mit Autos.'
 - id: ex-10-02-fb1
@@ -138,8 +138,8 @@ Diese Lektion **erweitert** die Berufe, die du bereits in der Einheit zur Person
 
 Wenn du genau hinsiehst, haben viele Berufe typische Suffixe:
 
-- **`-ari` / `-lari`** → "der/diejenige, der/die sich ... widmet:": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "der/diejenige, der/die ... macht:": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-ari` / `-lari`** → "der/diejenige, der/die sich ... widmet": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
+- **`-le`** → "der/diejenige, der/die ... macht": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
 - **`-zain`** → "Wächter/in von...": *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
 - **`-tzaile`** → produktive Form: *saltzailea* (Verkäufer/in), *suhiltzailea* (Feuerwehrmann/-frau).
 

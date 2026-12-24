@@ -37,7 +37,7 @@ exercises:
   prompt: Vor einem Monat fuhr ich nach Donosti = *Duela hilabete Donostira joan* ___ .
   answers:
   - nintzen
-  explanation: 'Punktuelles Ereignis in der Vergangenheit: *partizipioa + nintzen*.'
+  explanation: 'Punktuelles Ereignis in der Vergangenheit: *Partizip + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: kennenlernen (jemanden)
   - eu: oroitzapen
-    es: ich erinnere mich
+    es: Erinnerung
   - eu: bidaiatu
     es: reisen
   - eu: ezkondu
@@ -88,7 +88,7 @@ exercises:
     es: er/sie hat die Arbeit gekündigt
 ---
 
-Diese Lektion ist **integrativ**: Sie kombiniert das Perfekt, das Imperfekt und den Verlaufsaspekt, damit du lernst, **eine Erfahrung zu erzählen**, und zwar mit der Zeitformen-Choreografie, die das Baskische verwendet.
+Diese Lektion ist **integrativ**: Sie kombiniert die abgeschlossene Vergangenheit, das Imperfekt und den Verlaufsaspekt, damit du lernst, **eine Erfahrung zu erzählen**, und zwar mit der Zeitformen-Choreografie, die das Baskische verwendet.
 
 Was du bereits kannst:
 

@@ -91,7 +91,7 @@ exercises:
     es: Vor einem Jahr
 ---
 
-Du kennst bereits das **Perfekt** (*joan naiz*, *jan dut*) aus A1. In A2 machst du einen entscheidenden Schritt: die **abgeschlossene Vergangenheit** (*iragan burutua*). Das ist das Äquivalent zum deutschen Präteritum („ich war / ich hatte / ich machte / ich sagte“), das du verwendest, um abgeschlossene, weit zurückliegende oder zeitlich ferne Ereignisse zu erzählen.
+Du kennst bereits die **nahe Vergangenheit** (*joan naiz*, *jan dut*) aus A1. In A2 machst du einen entscheidenden Schritt: die **abgeschlossene Vergangenheit** (*iragan burutua*). Das ist das Äquivalent zum deutschen Präteritum („ich war / ich hatte / ich machte / ich sagte“), das du verwendest, um abgeschlossene, weit zurückliegende oder zeitlich ferne Ereignisse zu erzählen.
 
 Diese erste Lektion konzentriert sich auf die NOR-Verben: **izan** und **egon** in der Vergangenheit. Achtung: *nintzen, zinen, zen…* ist außerdem das Hilfsverb, mit dem die abgeschlossene Vergangenheit der NOR-Verben gebildet wird: **Partizip + nintzen** (*joan nintzen* = ich ging, *etorri zen* = er/sie kam, *egon ginen* = wir waren).
 

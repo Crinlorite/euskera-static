@@ -31,7 +31,7 @@ exercises:
   - Ruh dich nicht aus
   - Es ist besser, dass du dich ausruhst
   answer: 3
-  explanation: '*Hobe duzu + -tzea* = „es ist besser, dass du…“ — eine Schlüsselfomel, um Ratschläge zu geben.'
+  explanation: '*Hobe duzu + -tzea* = „es ist besser, dass du…“ — eine Schlüsselformel, um Ratschläge zu geben.'
 - id: ex-a2-eg5-fb1
   type: fill-in-blank
   prompt: Iss nicht so viel = ___ jan hainbeste.
@@ -92,7 +92,7 @@ Die einfachste Form und die, die du am häufigsten verwenden wirst:
 
 > **ez + Partizip**
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Rauch nicht | *Ez erre* |
 | Trink keinen Alkohol | *Ez edan alkoholik* |
@@ -108,7 +108,7 @@ Die einfachste Form und die, die du am häufigsten verwenden wirst:
 
 In formelleren Texten oder wenn du das Verbot betonen möchtest, erscheint die Form mit *ezazu*:
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Nimm das nicht | *Ez ezazu hartu hau* |
 | Vergiss nicht | *Ez ezazu ahaztu* |
@@ -122,7 +122,7 @@ Für A2 gibt es zwei Formeln, die man sich am besten als Block merkt:
 
 ### *Hobe duzu + -tzea* — „es ist besser, dass du...“
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Es ist besser, dass du dich ausruhst | *Hobe duzu **deskantsatzea*** |
 | Es ist besser, dass du früh gehst | *Hobe duzu goiz **joatea*** |
@@ -132,7 +132,7 @@ Distanzierter: **hobe litzateke** + *-tzea* — „es wäre besser“.
 
 ### *Komeni zaizu / komeni da* — „es ist gut für dich / es ist ratsam“
 
-| Deutsch | Euskera |
+| Deutsch | Baskisch |
 |---|---|
 | Es ist gut für dich, mehr zu Fuß zu gehen | *Gehiago **ibiltzea** komeni zaizu* |
 | Es ist ratsam, Obst zu essen | *Fruta **jatea** komeni da* |

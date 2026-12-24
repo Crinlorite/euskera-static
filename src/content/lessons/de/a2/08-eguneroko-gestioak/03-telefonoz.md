@@ -40,7 +40,7 @@ exercises:
   prompt: Ich rufe dich später an = geroago ___ dizut.
   answers:
   - deituko
-  explanation: '*Deitu* + -ko = deituko. Achte auf das NOR-NORI-NORK: deituko **dizut** (ich werde dich anrufen — dich).'
+  explanation: '*Deitu* + -ko = deituko. Achte auf das NOR-NORI-NORK: deituko **dizut** (ich werde dich anrufen — wörtl. „dir“, da *deitu* im Baskischen mit dem Dativ steht).'
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
@@ -114,7 +114,7 @@ In einer anderen Sprache zu telefonieren, ist einschüchternd — man sieht das 
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich werde es ihm/ihr sagen), *deitzeko* (dass er/sie mich anrufen soll: Bitten gehen mit *-t(z)eko*; Mitteilungen mit *-la*, wie *bilera bihar dela*) — das NOR-NORI-NORK aus Lektion 03 regiert am Telefon. Anrufen ist *deitu* + NORI: *deitu diot* (ich habe ihn/sie angerufen), *deituko dizut* (ich werde dich anrufen).
+Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich werde es ihm/ihr sagen), *deitzeko* (dass er/sie mich anrufen soll: Bitten gehen mit *-t(z)eko*; Mitteilungen mit *-la*, wie *bilera bihar dela*) — das NOR-NORI-NORK aus Einheit 03 regiert am Telefon. Anrufen ist *deitu* + NORI: *deitu diot* (ich habe ihn/sie angerufen), *deituko dizut* (ich werde dich anrufen).
 
 ## Technische Probleme (die Klassiker)
 
@@ -123,11 +123,11 @@ Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich 
 | Es ist besetzt | *Komunikatzen ari da* |
 | Kein Empfang | *Estaldurarik ez dago* |
 | Mein Akku ist leer | *Bateria gabe geratu naiz* |
-| Man hört es schlecht | *Gaizki entzuten da* |
+| Man versteht dich/Sie schlecht | *Gaizki entzuten da* |
 | Die Verbindung wurde unterbrochen | *Deia moztu da* |
 | Falsche Nummer | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Entschuldigung, man hört es schlecht. Ich bin im Aufzug — ich rufe dich später an!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Entschuldigung, ich höre dich schlecht. Ich bin im Aufzug — ich rufe dich später an!
 
 ## Nachrichten (gaur egungo bizitza)
 

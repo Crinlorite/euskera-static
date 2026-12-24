@@ -142,7 +142,7 @@ Muster: Zuerst der Bezugspunkt, **dann** die Position. Es ist genau umgekehrt wi
 
 ## Ortsadverbien: hemen / hor / han
 
-Um schnell auf etwas zu zeigen, gibt es drei Adverbien — es sind **drei Entfernungen**, dieselben wie im Deutschen (*hier / da / dort*):
+Um schnell auf etwas zu zeigen, gibt es drei Adverbien — es sind **drei Entfernungen** (näherungsweise vergleichbar mit *hier / da / dort* im Deutschen):
 
 | Baskisch | Deutsch | Wann |
 |---|---|---|
@@ -156,7 +156,7 @@ Schnelle Beispiele:
 
 - **Hemen** taberna bat dago. — Hier gibt es eine Bar.
 - **Hor** parkea dago. — Da ist der Park.
-- **Han** dago euskaltegia. — Der *euskaltegi* ist dort.
+- **Han** dago euskaltegia. — Das *euskaltegi* ist dort.
 
 ## Mini-Konversation: Verstecken spielen
 
@@ -168,4 +168,4 @@ Schnelle Beispiele:
 >
 > — *Bai, hor dago!* — Ja, da ist er!
 
-> **Tipp:** alle Positionen haben bereits das Suffix `-an` eingebaut (*aurr-ean*, *atz-ean*, *azp-ian*…). Du musst nichts weiter hinzufügen.
+> **Tipp:** Alle Positionen haben bereits das Suffix `-an` eingebaut (*aurr-ean*, *atz-ean*, *azp-ian*…). Du musst nichts weiter hinzufügen.

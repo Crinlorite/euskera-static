@@ -5,19 +5,19 @@ code: 01-natura
 unit: 09-natura-kirola-aisia
 level: a2
 order: 1
-title: Natur — der Berg, das Meer und die Landschaft
+title: Natura — der Berg, das Meer und die Landschaft
 estimatedMinutes: 12
 covers:
 - a2-nature-vocab
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" bedeutet, dass ihr ... hinaufgestiegen seid.'
+  prompt: '"Gailurrera igo gara" bedeutet, dass ihr ... seid.'
   options:
-  - Zum Zug
-  - Auf den Gipfel
-  - Zum Aufzug
-  - Auf den Baum
+  - In den Zug gestiegen
+  - Auf den Gipfel gestiegen
+  - In den Aufzug gestiegen
+  - Auf den Baum geklettert
   answer: 1
   explanation: '*Gailurra* = der Gipfel. *Gailurrera igo* = auf den Gipfel steigen — der Satz für das obligatorische Gipfelfoto.'
 - id: ex-a2-na1-mc2
@@ -89,7 +89,7 @@ exercises:
     es: das Foto machen
 ---
 
-Neue Lektion: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss und Meer – die im Baskenland keine reine Dekoration ist: Sie ist Sonntagsplan, weltliche Religion und unendliches Gesprächsthema.
+Neue Einheit: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss und Meer – die im Baskenland keine reine Dekoration ist: Sie ist Sonntagsplan, weltliche Religion und unendliches Gesprächsthema.
 
 ## Der Berg
 
@@ -128,7 +128,7 @@ Neue Lektion: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss 
 >
 > *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Im Herbst hat der Wald wunderschöne Farben.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Dieser Baum ist sehr alt: mehr als hundert Jahre. (Komparative aus Lektion 04.)
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Dieser Baum ist sehr alt: mehr als hundert Jahre. (Komparative aus Einheit 04.)
 
 ## Dialog: Der Sonntagsplan
 

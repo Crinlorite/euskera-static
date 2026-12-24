@@ -141,7 +141,7 @@ Dasselbe gilt für das transitive Hilfsverb (*ukan*), wenn es ein Objekt gibt:
 
 ## Die Verneinung
 
-Für die Verneinung stellst du *ez* vor das Hilfsverb:
+Für die Verneinung stellst du *ez* vor das Hilfsverb (das dabei nach vorne rückt):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Morgen werde ich nicht nach Bilbao gehen.
 - *Filma **ez dut** ikusi**ko**.* — Ich werde den Film nicht sehen.

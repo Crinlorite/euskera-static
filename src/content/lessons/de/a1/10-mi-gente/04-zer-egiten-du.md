@@ -130,7 +130,7 @@ Die Kombination von Beruf und Ort macht die Vorstellung eines Nachbarn stimmig:
 
 ## Familienstand (nützlicher Wortschatz)
 
-| Euskera | Deutsch |
+| Baskisch | Deutsch |
 |---|---|
 | *ezkonduta dago* | er/sie ist verheiratet |
 | *ezkongabea da* | er/sie ist ledig |

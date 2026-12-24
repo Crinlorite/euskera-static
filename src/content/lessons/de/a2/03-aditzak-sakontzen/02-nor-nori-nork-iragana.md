@@ -23,14 +23,14 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK Vergangenheit: „er/sie es ihm/ihr“. Vollständige Vergangenheitsform: „er/sie gab ihm/ihr“.'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Wie sagt man „Ich habe es dir gesagt“?
+  prompt: Wie sagt man „Ich sagte es dir“?
   options:
   - Esan dizut
   - Esan nizun
   - Esan zenidan
   - Esan didazu
   answer: 1
-  explanation: '*Nizun* = „ich es dir (Vergangenheit)“. *Esan nizun* = „ich habe es dir gesagt“.'
+  explanation: '*Nizun* = „ich es dir (Vergangenheit)“. *Esan nizun* = „ich sagte es dir“.'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
   prompt: Er/Sie gab mir ein Buch = Liburu bat eman ___ .
