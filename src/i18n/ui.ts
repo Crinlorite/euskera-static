@@ -8370,7 +8370,7 @@ const STRINGS: Record<LocaleCode, Partial<Record<StringKey, string>>> = {
     "lang.upcoming": "Ci kanam · dimbali nu ci GitHub",
     "lang.help-translate": "Ndax wax nga làkk bii? Dimbali nu ci tekki",
     "about.title": "Ci mbir mi",
-    "beta.banner": "Tekki bii mi ngi ci beta: mën na am kàddu yu ñu tekkiwul walla njuumte.",
+    "beta.banner": "Tekki bii mu ngi ci beta: kenn ci ñi wolof di seen làkku ndey seetaatagu ko. Soo déggee wolof, wax nu li ñu war a jubbanti. Jërëjëf!",
     "beta.report": "Yegël ci Feedback",
     "common.cancel": "Neenal",
     "common.continue": "Kontine",
