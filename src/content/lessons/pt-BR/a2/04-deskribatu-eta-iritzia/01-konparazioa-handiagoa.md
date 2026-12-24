@@ -91,7 +91,7 @@ Comparar é um dos atos mais cotidianos da linguagem: *este é maior que aquele*
 - **-ago** é adicionado ao adjetivo ou advérbio (como o "-er" em inglês).
 - Se for acompanhado por um substantivo determinado, o adjetivo leva seu **-a** habitual: *altuago**a***.
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Maior | *handi**agoa*** |
 | Menor | *txiki**agoa*** |
@@ -101,7 +101,7 @@ Comparar é um dos atos mais cotidianos da linguagem: *este é maior que aquele*
 
 ## Frases de exemplo
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Lander é mais alto que Olatz | *Lander Olatz **baino** altu**agoa** da* |
 | Esta casa é maior que aquela | *Etxe hau hura **baino** handi**agoa** da* |
@@ -115,7 +115,7 @@ Comparar é um dos atos mais cotidianos da linguagem: *este é maior que aquele*
 
 Alguns adjetivos não seguem a regra geral e convém memorizá-los:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Bom → melhor | *ona → **hobea*** |
 | Mau → pior | *txarra → **okerragoa*** |
@@ -130,7 +130,7 @@ Alguns adjetivos não seguem a regra geral e convém memorizá-los:
 
 Quando você compara **ações** ou **quantidades**, *gehiago / gutxiago* funciona como advérbio:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Trabalho mais que você | *Zuk **baino gehiago** lan egiten dut* |
 | Estuda menos que antes | *Lehen **baino gutxiago** ikasten du* |
@@ -167,7 +167,7 @@ Ou com o comparativo invertido:
 
 Uma fórmula muito produtiva:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Não é tão caro | *Ez da **hain** garestia* |
 | Não tão rápido | *Ez **hain** azkar* |

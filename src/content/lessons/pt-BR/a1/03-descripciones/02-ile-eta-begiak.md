@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ileg-mc1
   type: multiple-choice
-  prompt: Como se diz "pelo negro" em basco?
+  prompt: Como se diz "cabelo preto" em basco?
   options:
   - ile beltza
   - ile zuria

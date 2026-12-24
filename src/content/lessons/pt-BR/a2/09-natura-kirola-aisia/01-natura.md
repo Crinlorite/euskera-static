@@ -5,7 +5,7 @@ code: 01-natura
 unit: 09-natura-kirola-aisia
 level: a2
 order: 1
-title: Natureza — a montanha, o mar e a paisagem
+title: Natura — a montanha, o mar e a paisagem
 estimatedMinutes: 12
 covers:
 - a2-nature-vocab
@@ -113,7 +113,7 @@ Nova unidade: **ar livre**. Começamos pelo cenário — montanha, floresta, rio
 | Português | Basco |
 |---|---|
 | O rio | *ibaia* |
-| A represa / o pântano | *urtegia* |
+| A represa / o reservatório | *urtegia* |
 | A cachoeira | *ur-jauzia* |
 | O mar | *itsasoa* |
 | A praia | *hondartza* |

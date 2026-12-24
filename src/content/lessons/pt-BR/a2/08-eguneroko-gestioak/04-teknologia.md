@@ -95,7 +95,7 @@ Do papel ao pixel: a lição de **tecnologia cotidiana**. Vocabulário que você
 
 ## Os aparelhos
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | O computador | *ordenagailua* |
 | O notebook | *eramangarria* |
@@ -108,7 +108,7 @@ Do papel ao pixel: a lição de **tecnologia cotidiana**. Vocabulário que você
 
 ## A rede e as contas
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | A rede / a internet | *sarea / internet* |
 | O wi-fi | *wifia* |
@@ -126,7 +126,7 @@ Do papel ao pixel: a lição de **tecnologia cotidiana**. Vocabulário que você
 
 ## Os verbos digitais
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Ligar / desligar | *piztu / itzali* |
 | Baixar / fazer download | *deskargatu / jaitsi* |

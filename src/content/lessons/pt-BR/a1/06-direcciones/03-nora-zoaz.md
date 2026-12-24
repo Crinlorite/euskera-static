@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: fazer compras
   - eu: bazkaltzera
-    es: comer
+    es: para almoçar
   - eu: ikastera
     es: estudar
 - id: ex-nz-mp

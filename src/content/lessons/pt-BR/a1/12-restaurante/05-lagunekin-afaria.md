@@ -155,10 +155,10 @@ Pedir, já com todas as peças:
 
 ## 4. Comentar a comida
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *Oso goxoa zegoen!* | Estava muito bom! |
-| *Hau betekada!* | Que fartura! |
+| *Hau betekada!* | Que comilança! |
 | *Beste botila bat ardo, mesedez.* | Outra garrafa de vinho, por favor. |
 | *Postrerako, izozkia hartuko dut.* | De sobremesa, vou querer sorvete. |
 | *Nik ez dut postrerik nahi.* | Eu não quero sobremesa. |

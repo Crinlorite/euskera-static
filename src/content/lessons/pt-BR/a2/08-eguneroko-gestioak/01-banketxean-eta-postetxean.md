@@ -36,7 +36,7 @@ exercises:
   answers:
   - ireki
   - zabaldu
-  explanation: '*Kontua ireki* (o *zabaldu*) = abrir uma conta. Ambos os verbos servem.'
+  explanation: '*Kontua ireki* (ou *zabaldu*) = abrir uma conta. Ambos os verbos servem.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Quero enviar este pacote para a Alemanha = pakete hau Alemaniara ___ nahi dut.

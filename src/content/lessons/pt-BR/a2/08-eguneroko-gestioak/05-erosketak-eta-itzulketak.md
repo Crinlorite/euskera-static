@@ -50,7 +50,7 @@ exercises:
   prompt: Fica pequeno em mim; quero trocar = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = trocar. *Geratzen zait* = fica bem em mim (NOR-NORI: a peça de roupa EM MIM).'
+  explanation: '*Aldatu* = trocar. *Geratzen zait* = fica em mim (NOR-NORI: a peça de roupa EM MIM).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
@@ -108,7 +108,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 >
 > *— Ez… **txikiegiak dira**. **42an baduzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI puro: a peça de roupa (NOR) fica bem EM MIM (NORI). No plural: *geratzen zaizkit* (ficam bem em mim).
+*Geratzen zait / zaizkizu* — NOR-NORI puro: a peça de roupa (NOR) fica EM MIM (NORI). No plural: *geratzen zaizkit* (ficam em mim).
 
 ## Trocar e devolver
 

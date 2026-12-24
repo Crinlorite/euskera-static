@@ -171,6 +171,6 @@ Repare nestes sufixos produtivos: eles aparecem o tempo todo.
 
 - **-tegi** → lugar de algo: *euskal·tegi* (lugar do basco), *ile-apain·degi* (lugar de arrumar o cabelo), *liburu·tegi* (lugar dos livros).
 - **-degi / -tegi** → variante com a mesma ideia: *gasolin·degi*, *okin·degi*.
-- **-etxe** ("casa") → *udal·etxe* (casa da câmara municipal), *osasun·etxe* (casa da saúde), *jatetxe* (lugar de comer).
+- **-etxe** ("casa") → *udal·etxe* (casa do conselho municipal), *osasun·etxe* (casa da saúde), *jatetxe* (lugar de comer).
 
 > **Nota cultural:** em muitos bairros e cidades bascas, a **taberna** e a **plaza** são os pontos de encontro por excelência, e o **frontoia** (frontão) costuma ficar ao lado da igreja. Um *euskaltegi* é justamente a escola onde você está aprendendo este idioma.

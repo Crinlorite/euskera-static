@@ -103,7 +103,7 @@ exercises:
     es: nunca
 ---
 
-Para dizer o que você faz todos os dias, o basco usa o **aspecto habitual**: você pega o verbo (partizipio) e adiciona **-tzen** ou **-ten**, depois combina com o verbo auxiliar **izan** (naiz, zara, da…) ou **ukan** (dut, duzu, du…).
+Para dizer o que você faz todos os dias, o basco usa o **aspecto habitual**: você pega o verbo (particípio) e adiciona **-tzen** ou **-ten**, depois combina com o verbo auxiliar **izan** (naiz, zara, da…) ou **ukan** (dut, duzu, du…).
 
 ## A regra
 
@@ -124,7 +124,7 @@ Para dizer o que você faz todos os dias, o basco usa o **aspecto habitual**: vo
 
 Estes vão **com izan** porque são intransitivos — o sujeito vivencia a ação sem um objeto:
 
-| Partizipioa | Aspecto habitual | Significado |
+| Particípio | Aspecto habitual | Significado |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | eu acordo |
 | *jaiki* | *jaikitzen naiz* | eu me levanto |
@@ -140,7 +140,7 @@ Estes vão **com izan** porque são intransitivos — o sujeito vivencia a açã
 
 Estes vão **com ukan** porque têm sujeito e objeto:
 
-| Partizipioa | Aspecto habitual | Significado |
+| Particípio | Aspecto habitual | Significado |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | tomo café da manhã |
 | *bazkaldu* | *bazkaltzen dut* | almoço |
@@ -153,11 +153,11 @@ Estes vão **com ukan** porque têm sujeito e objeto:
 | *irakurri* | *irakurtzen dut* | leio |
 | *erosi* | *erosten dut* | compro |
 
-> **Por que alguns vão com NAIZ e outros com DUT?** É a distinção chave do basco. *Esnatzen naiz* (eu acordo) é algo que acontece comigo: não há um objeto. *Jaten dut* (eu como) tem um objeto: *ogia jaten dut* (eu como pão). Isso será visto a fundo na próxima unidade — por enquanto, memorize os pares de verbo + auxiliar.
+> **Por que alguns vão com NAIZ e outros com DUT?** É a distinção-chave do basco. *Esnatzen naiz* (eu acordo) é algo que acontece comigo: não há um objeto. *Jaten dut* (eu como) tem um objeto: *ogia jaten dut* (eu como pão). Isso será visto a fundo na próxima unidade — por enquanto, memorize os pares de verbo + auxiliar.
 
 ## Marcadores de frequência
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *egunero* | todo dia / todos os dias |
 | *beti* | sempre |

@@ -17,8 +17,8 @@ exercises:
   prompt: '"Lehen platera" significa…'
   options:
   - Sobremesa
-  - Entrada
-  - Prato principal
+  - Primeiro prato
+  - Segundo prato
   - Bebida
   answer: 1
   explanation: '*Lehen platera* — primeiro prato. *Lehen* significa "primeiro".'
@@ -48,9 +48,9 @@ exercises:
   type: flashcards
   cards:
   - eu: menua
-    es: cardápio
+    es: menu
   - eu: karta
-    es: à la carte
+    es: cardápio
   - eu: eguneko menua
     es: menu do dia
   - eu: lehen platera
@@ -87,9 +87,9 @@ exercises:
   type: match-pairs
   pairs:
   - eu: lehen platera
-    es: entrada
+    es: primeiro prato
   - eu: bigarren platera
-    es: prato principal
+    es: segundo prato
   - eu: postrea
     es: sobremesa
   - eu: edaria
@@ -107,11 +107,11 @@ Saber ler o cardápio abre portas. Na maioria dos *jatetxeak*, você verá a est
 | Basco | Português | Quando |
 |---|---|---|
 | *eguneko menua* | menu do dia | preço fixo, opções limitadas |
-| *karta* | à la carte | à la carte, você escolhe livremente |
+| *karta* | cardápio | à la carte, você escolhe livremente |
 
 O garçom costuma perguntar:
 
-- **Menua ala karta nahi duzue?** — Vocês querem o menu ou à la carte?
+- **Menua ala karta nahi duzue?** — Vocês querem o menu ou o cardápio?
 
 ## As partes do cardápio
 

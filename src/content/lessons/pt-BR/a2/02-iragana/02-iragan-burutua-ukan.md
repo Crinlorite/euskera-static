@@ -16,7 +16,7 @@ exercises:
   prompt: '"Liburua irakurri nuen" significa…'
   options:
   - Estou lendo o livro
-  - Tenho lido o livro
+  - Li o livro (passado recente)
   - Li o livro
   - Vou ler o livro
   answer: 2

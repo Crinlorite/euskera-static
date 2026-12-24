@@ -93,13 +93,13 @@ exercises:
     es: estive
 ---
 
-Os **verbos intransitivos** são aqueles que **não levam objeto**: ninguém *acorda algo* ou *vai algo* — a pessoa simplesmente *acorda*, *vai*, *vem*. Em euskera, esses verbos usam o auxiliar **izan** (naiz, zara, da…). No passado recente, a fórmula é:
+Os **verbos intransitivos** são aqueles que **não levam objeto**: ninguém *acorda algo* ou *vai algo* — a pessoa simplesmente *acorda*, *vai*, *vem*. Em basco, esses verbos usam o auxiliar **izan** (naiz, zara, da…). No passado recente, a fórmula é:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
 ## A distinção fundamental: NOR vs NOR-NORK
 
-Esta é **a regra fundamental** do euskera e a principal dificuldade desta unidade:
+Esta é **a regra fundamental** do basco e a principal dificuldade desta unidade:
 
 | Tipo | Leva objeto | Auxiliar | Exemplo |
 |---|---|---|---|
@@ -110,7 +110,7 @@ Esta é **a regra fundamental** do euskera e a principal dificuldade desta unida
 
 ## Verbos intransitivos básicos
 
-| Partizipioa | Eu | Português |
+| Particípio | Eu | Português |
 |---|---|---|
 | *joan* | **joan naiz** | fui |
 | *etorri* | **etorri naiz** | vim |
@@ -183,6 +183,6 @@ Com *joan* (ir):
 >
 > *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Repare como o auxiliar muda entre os verbos: *joan **naiz*** (intransitivo) vs *bazkaldu **dut*** (transitivo). É a coreografia constante do euskera.
+Repare como o auxiliar muda entre os verbos: *joan **naiz*** (intransitivo) vs *bazkaldu **dut*** (transitivo). É a coreografia constante do basco.
 
 > **Para fixar a ideia:** memorize em bloco "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". É o pelotão dos **NAIZ**. Os demais (jan, edan, ikusi, hartu, egin, erosi…) caem quase todos no time **DUT**.

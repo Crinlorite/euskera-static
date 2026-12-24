@@ -73,7 +73,7 @@ exercises:
   - eu: aurten
     es: este ano
   - eu: asteburuan
-    es: o fim de semana
+    es: no fim de semana
   - eu: oporretan
     es: de férias
   - eu: asmoa dut
@@ -105,12 +105,12 @@ Você já sabe construir o futuro. Agora é hora de **usá-lo para o que realmen
 
 ## Os marcadores de futuro
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Amanhã | *bihar* |
 | Depois de amanhã | *etzi* |
 | Esta tarde / esta noite | *gaur arratsaldean / gaur gauean* |
-| O fim de semana | *asteburuan* |
+| No fim de semana | *asteburuan* |
 | A semana que vem | *datorren astean* |
 | O mês que vem | *datorren hilean* |
 | O ano que vem | *datorren urtean* |
@@ -131,7 +131,7 @@ E suas respostas típicas:
 
 ## Intenções e decisões
 
-| Português | Euskera | Matiz |
+| Português | Basco | Matiz |
 |---|---|---|
 | Tenho a intenção de viajar | *Bidaiatzeko **asmoa dut*** | plano na cabeça |
 | Decidi mudar de emprego | *Lanez aldatzea **erabaki dut*** | decisão tomada |

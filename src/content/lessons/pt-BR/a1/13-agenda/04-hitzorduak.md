@@ -21,7 +21,7 @@ exercises:
   - Bihar Mikel naiz
   - Bihar Mikelan geratuko naiz
   answer: 1
-  explanation: '*Mikel + -ekin* (com) = *Mikelekin*. *Geratuko naiz* — encontrarei.'
+  explanation: '*Mikel + -ekin* (com) = *Mikelekin*. *Geratuko naiz* — vou me encontrar (com ele).'
 - id: ex-hit-mc2
   type: multiple-choice
   prompt: '"Tenho reunião às cinco" =…'

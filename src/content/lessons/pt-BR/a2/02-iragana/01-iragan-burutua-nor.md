@@ -28,7 +28,7 @@ exercises:
   - Hoje estou em Bilbao
   - Amanhã estarei em Bilbao
   - Ontem estive em Bilbao
-  - Estive em Bilbao
+  - Estive em Bilbao (passado recente)
   answer: 2
   explanation: 'Atzo = ontem. Egon nintzen = estive. Passado completo: fato concreto e concluído.'
 - id: ex-a2-ir1-fb1
@@ -69,7 +69,7 @@ exercises:
   - eu: bart
     es: ontem à noite
   - eu: joan den astean
-    es: a semana passada
+    es: na semana passada
   - eu: duela bi urte
     es: há dois anos
   - eu: orduan
@@ -134,7 +134,7 @@ Assim como no presente, no passado você mantém a distinção entre:
 
 Para que a frase soe como um passado concluído, o basco usa marcadores temporais:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Ontem | *Atzo* |
 | Ontem à noite | *Bart* |

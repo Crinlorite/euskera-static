@@ -91,7 +91,7 @@ Em basco, os cumprimentos mudam dependendo do momento do dia. A fórmula univers
 
 ## Cumprimentos por momento do dia
 
-| Quando | Euskera | Português |
+| Quando | Basco | Português |
 |---|---|---|
 | Manhã, até o meio-dia | *Egun on* | Bom dia |
 | Meio-dia / hora do almoço | *Eguerdi on* | Bom meio-dia |

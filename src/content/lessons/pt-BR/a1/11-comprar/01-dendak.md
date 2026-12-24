@@ -95,7 +95,7 @@ Quando você vai fazer compras em Euskal Herria, cada produto costuma ter sua lo
 | *arrandegia* | peixaria | arraina (peixe) |
 | *fruta-denda* | frutaria | frutak, barazkiak |
 | *supermerkatua* | supermercado | de tudo |
-| *hipermerkatua* | hipermercado | grandes superfícies |
+| *hipermerkatua* | hipermercado | grandes redes / lojas |
 | *azoka* / *plaza* | mercado / feira | várias barracas |
 
 ## A dica escondida: *-tegi* / *-degi*

@@ -40,7 +40,7 @@ exercises:
   - izango
   - izanda
   answer: 2
-  explanation: '*Izango ditut* = terei (farei). *Izan* → *izango* é o futuro do verbo ser/ter.'
+  explanation: '*Izango ditut* = terei (completarei). *Izan* → *izango* é o futuro do verbo ser/ter.'
 - id: ex-a2-et1-fb1
   type: fill-in-blank
   prompt: Comprarei pão = ogia ___ dut. (erosi)
@@ -138,7 +138,7 @@ Note: *izan* serve para **ser** e para **ter** — o que os diferencia é o auxi
 
 ## Exemplos em contexto
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Amanhã de manhã praticarei esporte, e depois comerei com amigos.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Amanhã de manhã praticarei esporte, e depois almoçarei com amigos.
 >
 > *Datorren astean amona **ikusiko dugu**.* — Na semana que vem veremos a avó.
 >

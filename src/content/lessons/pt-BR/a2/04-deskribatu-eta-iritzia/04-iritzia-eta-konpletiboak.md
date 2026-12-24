@@ -89,7 +89,7 @@ Para o nível A2, expressar opinião é uma das **competências-chave**. Esta li
 
 ## Iniciar uma opinião
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Acho que… | *Uste dut...* |
 | Me parece que… | *Iruditzen zait...* |
@@ -127,7 +127,7 @@ Quando a opinião introduz outra frase, o verbo subordinado leva o sufixo **-(e)
 
 Quando você diz "**não acho que** + verbo", o sufixo do verbo subordinado muda para **-enik**:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Não acho que seja bom | *Ez dut uste ona **denik*** |
 | Não acho que venham | *Ez dut uste etorriko **direnik*** |
@@ -139,7 +139,7 @@ Quando você diz "**não acho que** + verbo", o sufixo do verbo subordinado muda
 
 Estas estruturas combinam adjetivo + *da* + frase com -ela:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Está claro que… | *Argi dago + -(e)la* |
 | É importante que… | *Garrantzitsua da + -tzea* |
@@ -160,10 +160,10 @@ Para expressar **causa** ("porque"), você tem duas opções:
 
 > **verbo + -lako**
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Porque veio | *Etorri **delako*** |
-| Porque estou com fome | *Goseak nagoelako* (o *gose naizelako*) |
+| Porque estou com fome | *Goseak nagoelako* (ou *gose naizelako*) |
 | Porque é importante | *Garrantzitsua **delako*** |
 | Porque eu não gosto | *Ez zaidalako gustatzen* |
 
@@ -173,7 +173,7 @@ Para expressar **causa** ("porque"), você tem duas opções:
 
 ### Conjunção *zeren* (no início da frase)
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Porque é importante | *…, **zeren** garrantzitsua baita* |
 | …, já que veio | *…, **zeren** etorri baita* |
@@ -192,7 +192,7 @@ Para expressar **causa** ("porque"), você tem duas opções:
 
 ## Estruturas úteis em lista
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Acho que é importante | *Garrantzitsua **dela** uste dut* |
 | Sei que ele/ela tem razão | *Arrazoia **duela** badakit* |

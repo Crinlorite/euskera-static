@@ -84,7 +84,7 @@ O A2 abre para você o mundo do **trabalho** além de "sou estudante / sou profe
 
 O A1 cobria as clássicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2, você adiciona:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Jornalista | *kazetaria* |
 | Programador(a) | *programatzailea* |
@@ -110,7 +110,7 @@ O A1 cobria as clássicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2, vo
 
 Lembre-se deste sufixo do A1 — produtivo em profissões:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Falante de basco | *euskalduna* |
 | Campeão (que tem a txapela) | *txapelduna* |
@@ -118,7 +118,7 @@ Lembre-se deste sufixo do A1 — produtivo em profissões:
 
 ## Falar sobre o trabalho
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Com o que você trabalha? | *Zertan egiten duzu lan?* |
 | Trabalho em um escritório | *Bulego batean lan egiten dut* |
@@ -131,7 +131,7 @@ Lembre-se deste sufixo do A1 — produtivo em profissões:
 
 ## Jornada e horário
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Jornada integral | *Lanaldi osoa* |
 | Meio período | *Lanaldi erdia* |
@@ -145,7 +145,7 @@ Lembre-se deste sufixo do A1 — produtivo em profissões:
 
 Passos típicos e vocabulário:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Vaga de emprego | *lan-eskaintza* |
 | Currículo / CV | *curriculuma* |
@@ -159,7 +159,7 @@ Passos típicos e vocabulário:
 
 ## Frases típicas em uma entrevista
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Fale um pouco sobre você | *Konta iezadazu zerbait zuri buruz* |
 | Por que você quer esta vaga? | *Zergatik nahi duzu lanpostu hau?* |
@@ -174,7 +174,7 @@ Para descrever seu trabalho em termos mais complexos, é bom usar a **relativa**
 
 > **verbo conjugado + -(e)n + substantivo**
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | O trabalho que eu tenho | *Daukadan lana* |
 | A empresa onde eu trabalho | *Lan egiten dudan enpresa* |

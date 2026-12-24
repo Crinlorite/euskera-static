@@ -75,11 +75,11 @@ exercises:
     es: acordei
 ---
 
-No euskera, para contar o que você fez há pouco tempo — principalmente hoje — usa-se o **orainaldi burutua** (literalmente "presente perfeito"), que em português equivale a *comi / fui*. É o que conhecemos como **passado recente**.
+No basco, para contar o que você fez há pouco tempo — principalmente hoje — usa-se o **orainaldi burutua** (literalmente "presente perfeito"), que em português equivale a *comi / fui*. É o que conhecemos como **passado recente**.
 
 ## A fórmula é muito simples
 
-> **Partizipioa + auxiliar (izan ou ukan)**
+> **Particípio + auxiliar (izan ou ukan)**
 
 Comparado com o aspecto habitual que você viu na unidade anterior, a única coisa que muda é que o verbo vai **sem -tzen / -ten**:
 
@@ -102,7 +102,7 @@ Comparado com o aspecto habitual que você viu na unidade anterior, a única coi
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — Trabalhei, e depois fui ao cinema.
 
-Repare nas duas formas: **lan egin dut** (com *dut* porque "trabalhar" leva objeto em euskera) e **joan naiz** (com *naiz* porque "ir" não leva objeto).
+Repare nas duas formas: **lan egin dut** (com *dut* porque "trabalhar" leva objeto em basco) e **joan naiz** (com *naiz* porque "ir" não leva objeto).
 
 ## Os dois auxiliares — revisão rápida
 

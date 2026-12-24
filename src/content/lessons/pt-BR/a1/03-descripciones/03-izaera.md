@@ -110,7 +110,7 @@ Depois de descrever como alguém é fisicamente, o natural é contar **como é p
 
 Os adjetivos quase sempre vêm em pares de opostos:
 
-| Euskera | Português | Contrário |
+| Basco | Português | Contrário |
 |---|---|---|
 | *alaia* | alegre | *triste* (triste — mas atenção, isso é um estado) |
 | *jatorra* | gente boa, simpático | — |

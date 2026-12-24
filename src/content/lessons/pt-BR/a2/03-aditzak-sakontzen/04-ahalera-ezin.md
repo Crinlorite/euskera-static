@@ -97,7 +97,7 @@ A mais simples e a que você mais vai ouvir:
 | zuek | **dezakezue** | vocês podem (algo) |
 | haiek | **dezakete** | eles/elas podem (algo) |
 
-> **partizipioa sem terminação + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
+> **particípio sem terminação + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
 
 ### Verbos intransitivos (NOR): *naiteke*
 
@@ -157,7 +157,7 @@ A negação da ahalera tem sua própria palavra: **ezin**.
 ## Modal vs. auxiliar: três formas de "você pode fazer isso"
 
 1. **Coloquial:** *Egin ahal duzu.* — A mais natural na fala.
-2. **Con auxiliar de potencial:** *Egin dezakezu.* — Mais formal ou escrita.
+2. **Com auxiliar de potencial:** *Egin dezakezu.* — Mais formal ou escrita.
 3. **Negativa com ezin:** *Ezin duzu egin.* — Para "você não pode fazer isso".
 
 As três coexistem. No A2, use as duas primeiras e reconheça todas.

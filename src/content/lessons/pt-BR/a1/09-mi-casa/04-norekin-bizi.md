@@ -97,7 +97,7 @@ Se você mora sem companhia, não é preciso usar `-rekin`:
 - **Bakarrik bizi naiz.** — Moro sozinho/a.
 - **Bakarrik bizi naiz, baina katu batekin.** — Moro sozinho, mas com um gato.
 
-## Tipos de moradia mais comuns
+## Tipos de convivência mais comuns
 
 | Situação | Como se diz |
 |---|---|
@@ -125,4 +125,4 @@ Se você mora sem companhia, não é preciso usar `-rekin`:
 >
 > — *Ez, txikia. Hiru logela ditu.*
 
-> **Nota:** *bikotekide* é uma palavra moderna e neutra, válida tanto para casais (casados ou não), heterossexuais ou homossexuais. Para "marido" e "esposa" continuam sendo usadas **senarra** e **emaztea**.
+> **Nota:** *bikotekide* é uma palavra moderna e neutra, válida tanto para casais casados quanto não casados, heterossexuais ou homossexuais. Para "marido" e "esposa" continuam sendo usadas **senarra** e **emaztea**.

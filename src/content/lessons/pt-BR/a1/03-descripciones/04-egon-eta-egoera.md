@@ -84,7 +84,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: pozik
-    es: contento
+    es: contente
   - eu: triste
     es: triste
   - eu: nekatuta

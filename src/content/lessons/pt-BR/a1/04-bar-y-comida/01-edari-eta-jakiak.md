@@ -15,7 +15,7 @@ exercises:
   prompt: '"Kafe hutsa" significa…'
   options:
   - café com leite
-  - café cortado
+  - café pingado
   - café puro
   - café descafeinado
   answer: 2
@@ -50,7 +50,7 @@ exercises:
     - { eu: "kafea", es: "o café" }
     - { eu: "kafe hutsa", es: "café puro" }
     - { eu: "kafesnea", es: "café com leite" }
-    - { eu: "kafe ebakia", es: "café cortado" }
+    - { eu: "kafe ebakia", es: "café pingado" }
     - { eu: "kafe deskafeinatua", es: "café descafeinado" }
     - { eu: "infusioa", es: "infusão" }
     - { eu: "tea", es: "chá" }
@@ -85,12 +85,12 @@ Uma boa parte da vida social em Euskal Herria passa pela **taberna** (o bar). Co
 
 O café é provavelmente o que você mais vai pedir. Ele tem várias formas:
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *kafea* | o café (genérico) |
 | *kafe hutsa* | café puro (literalmente: "café puro/vazio") |
 | *kafesnea* | café com leite (de *kafe* + *esne*) |
-| *kafe ebakia* | café cortado (*ebaki* = "cortado") |
+| *kafe ebakia* | café pingado (*ebaki* = "cortado") |
 | *kafe deskafeinatua* | café descafeinado |
 | *infusioa* | infusão |
 | *tea* | chá |
@@ -99,7 +99,7 @@ O café é provavelmente o que você mais vai pedir. Ele tem várias formas:
 
 ## Outras bebidas
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *ura* | a água |
 | *zukua* | suco |
@@ -119,7 +119,7 @@ O café é provavelmente o que você mais vai pedir. Ele tem várias formas:
 
 Para acompanhar o que você bebe:
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *ogia* | o pão |
 | *gazta* | queijo |

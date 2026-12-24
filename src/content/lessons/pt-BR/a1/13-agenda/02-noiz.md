@@ -96,7 +96,7 @@ Para falar sobre planos, é preciso dominar os marcadores temporais. Aqui estão
 
 ## O eixo básico
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *atzo* | ontem |
 | *gaur* | hoje |
@@ -110,7 +110,7 @@ Três palavras curtas (*atzo, gaur, bihar*) e *etzi* — com isso você resolve 
 
 Para falar sobre "a próxima semana", "o próximo mês", usa-se **datorren** + substantivo:
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *datorren astean* | na semana que vem |
 | *datorren astelehenean* | na segunda-feira que vem |
@@ -129,7 +129,7 @@ Para "esta semana", "este fim de semana":
 
 ## Outros marcadores-chave
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *orain* | agora |
 | *gero* | logo, depois |

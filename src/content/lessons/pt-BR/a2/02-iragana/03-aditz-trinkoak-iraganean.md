@@ -42,7 +42,7 @@ exercises:
   - eu: nindoan
     es: ia (eu)
   - eu: zindoazen
-    es: ias (tu/você)
+    es: ia (você)
   - eu: zihoan
     es: ia (ele/ela)
   - eu: gindoazen
@@ -52,7 +52,7 @@ exercises:
   - eu: nentorren
     es: vinha (eu)
   - eu: zentozen
-    es: vinhas (tu/você)
+    es: vinha (você)
   - eu: zetorren
     es: vinha (ele/ela)
   - eu: gentozen
@@ -107,7 +107,7 @@ Para os seis verbos sintéticos principais, o passado na 1ª e 3ª pessoa fica a
 | zu | **zindoazen** | ia |
 | hura | **zihoan** | ia |
 | gu | **gindoazen** | íamos / estávamos indo |
-| zuek | **zindoazten** | íeis / estáveis indo |
+| zuek | **zindoazten** | iam / estavam indo (vocês) |
 | haiek | **zihoazen** | iam / estavam indo |
 
 > *Egunero zortzietan lanera **nindoan**.* — Todo dia eu ia para o trabalho às oito.
@@ -117,10 +117,10 @@ Para os seis verbos sintéticos principais, o passado na 1ª e 3ª pessoa fica a
 | Pronome | Forma | Português |
 |---|---|---|
 | ni | **nentorren** | vinha |
-| zu | **zentozen** | vinhas |
+| zu | **zentozen** | vinha |
 | hura | **zetorren** | vinha |
 | gu | **gentozen** | vínhamos |
-| zuek | **zentozten** | vínheis |
+| zuek | **zentozten** | vinham (vocês) |
 | haiek | **zetozen** | vinham |
 
 > *Lagunak Donostiatik **zetozen**.* — Os amigos vinham de San Sebastián.

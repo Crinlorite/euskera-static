@@ -94,7 +94,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | Saias e vestidos | saia | *gona* |
 | | vestido | *soineko* |
 | Agasalhos | suéter | *jertsea* |
-| | agasalho | *txandala* |
+| | agasalho esportivo / conjunto de moletom | *txandala* |
 | | jaqueta | *jaka* |
 | | casaco | *beroki(a)* |
 | | capa de chuva | *euri-jantzia* |
@@ -154,7 +154,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | Garagem | *garajea* |
 | Depósito | *trastelekua* |
 | Elevador | *igogailua* |
-| Portaria | *atari* |
+| Entrada do prédio / hall de entrada | *atari* |
 
 ## Alugar / comprar
 
@@ -182,7 +182,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | Pequeno | *Txikia* |
 | Antigo | *Zaharra* |
 | Reformado | *Berriztatua* / *Berritua* |
-| Bem localizado | *Ondo komunikatua* |
+| Bem servido de transporte | *Ondo komunikatua* |
 | Tranquilo | *Lasaia* |
 | Barulhento | *Zaratatsua* |
 | Central | *Erdialdean dago* |

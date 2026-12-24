@@ -103,7 +103,7 @@ Cada cômodo tem sua mobília. A palavra geral para "móvel" é **altzaria** (no
 
 ## Egongelan — Na sala de estar
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *sofa* | sofá |
 | *besaulkia* | poltrona |
@@ -116,7 +116,7 @@ Cada cômodo tem sua mobília. A palavra geral para "móvel" é **altzaria** (no
 
 ## Logelan — No quarto
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *ohea* | cama |
 | *gau-mahaia* | mesa de cabeceira |
@@ -127,7 +127,7 @@ Cada cômodo tem sua mobília. A palavra geral para "móvel" é **altzaria** (no
 
 ## Sukaldean — Na cozinha
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *hozkailua* | geladeira |
 | *labea* | forno |
@@ -140,7 +140,7 @@ Cada cômodo tem sua mobília. A palavra geral para "móvel" é **altzaria** (no
 
 ## Komunean — No banheiro
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *dutxa* | chuveiro |
 | *bainuontzia* | banheira |

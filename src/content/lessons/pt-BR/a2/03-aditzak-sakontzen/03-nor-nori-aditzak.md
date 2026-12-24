@@ -24,8 +24,8 @@ exercises:
   type: multiple-choice
   prompt: O que significa "Ahaztu zait"?
   options:
-  - Esqueci-o
-  - Esqueci
+  - Eu o esqueci (transitivo)
+  - Esqueci (lit. "esqueceu-se a mim")
   - Esqueci-o/a (pessoa)
   - Ele/ela me esqueceu
   answer: 1
@@ -48,7 +48,7 @@ exercises:
   - eu: zaigu
     es: nos (para nós, sing.)
   - eu: zaizue
-    es: vos (para vós/vocês, sing.)
+    es: vos (para vocês, sing.)
   - eu: zaie
     es: lhes (para eles/elas, sing.)
   - eu: zaizkit
@@ -62,7 +62,7 @@ exercises:
   - eu: ahaztu zait
     es: esqueci
   - eu: erori zaio
-    es: caiu dele/dela
+    es: ele/ela deixou cair (lit. caiu para ele/ela)
   - eu: gertatu zait
     es: me aconteceu
 - id: ex-a2-ad3-mp
@@ -77,7 +77,7 @@ exercises:
   - eu: ahaztu zait
     es: esqueci
   - eu: erori zait
-    es: caiu de mim
+    es: deixei cair / caiu da minha mão
   - eu: gertatu zait
     es: me aconteceu
 ---
@@ -125,7 +125,7 @@ Para NOR **plural**:
 | Verbo | Significado | Exemplo |
 |---|---|---|
 | *gustatu* | gostar | *Filmak gustatzen zaizkit* (gosto dos filmes) |
-| *iruditu* | parecer | *Ondo iruditzen zait* (me parece bom) |
+| *iruditu* | parecer | *Ondo iruditzen zait* (me parece bem) |
 | *ahaztu* | esquecer-se | *Ahaztu zait izena* (esqueci o nome) |
 | *erori* | cair | *Erori zaizu boligrafoa* (sua caneta caiu) |
 | *gertatu* | acontecer a | *Zer gertatu zaizu?* (o que te aconteceu?) |
@@ -140,8 +140,8 @@ Para NOR **plural**:
 |---|---|---|
 | Gosto de cinema | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Gosto de filmes | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| Te parece bom | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
-| Um livro caiu dele/dela | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
+| Te parece bem | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Ele/ela deixou cair um livro | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Esqueci as chaves | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
 > **Dica:** a pessoa afetada vai em NORI (-ari/-ei) e geralmente aparece no início. A coisa é o sujeito gramatical, e o verbo concorda com ela.
@@ -162,7 +162,7 @@ Uma das fórmulas mais úteis para o A2:
 
 | Português | Basco |
 |---|---|
-| Me parece bom | *Ondo iruditzen zait* |
+| Me parece bem | *Ondo iruditzen zait* |
 | Me parece interessante | *Interesgarria iruditzen zait* |
 | O que você acha? | *Zer iruditzen zaizu?* |
 | Me parece estranho | *Bitxia iruditzen zait* |

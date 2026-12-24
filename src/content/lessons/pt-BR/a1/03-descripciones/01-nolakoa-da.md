@@ -97,11 +97,11 @@ exercises:
     es: feio
 ---
 
-Quando você quer descrever como é uma pessoa ou uma coisa de maneira **estável** (fisicamente, em geral), em euskera usamos a pergunta **Nolakoa da?** ("como é?") e respondemos com o verbo **izan** + um adjetivo com a marca `-a` final.
+Quando você quer descrever como é uma pessoa ou uma coisa de maneira **estável** (fisicamente, em geral), em basco usamos a pergunta **Nolakoa da?** ("como é?") e respondemos com o verbo **izan** + um adjetivo com a marca `-a` final.
 
 ## A pergunta
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *Nolakoa zara?* | Como você é? (para "você") |
 | *Nolakoa da?* | Como é? (para "ele/ela") |
@@ -119,11 +119,11 @@ O esquema é bem regular. O adjetivo leva sempre o `-a` do artigo:
 - *Gu **gazteak** gara.* — Nós somos jovens. (plural: `-ak`)
 - *Haiek **lodiak** dira.* — Eles são gordos/gordas.
 
-> Em euskera não há gênero gramatical. *Altua* serve igual para "alto" e "alta".
+> Em basco não há gênero gramatical. *Altua* serve igual para "alto" e "alta".
 
 ## Adjetivos básicos de aspecto geral
 
-| Euskera | Português | Contrário |
+| Basco | Português | Contrário |
 |---|---|---|
 | *altua* | alto/a | *baxua* (baixo/a) |
 | *handia* | grande | *txikia* (pequeno/a) |

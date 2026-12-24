@@ -22,14 +22,14 @@ exercises:
   explanation: '*-tzeko* = para + infinitivo: ikas**teko** = para aprender. (Sim, como o Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
-  prompt: Com verbos de movimento (joan, etorri), o "a + infinitivo" é…
+  prompt: Com verbos de movimento (joan, etorri), o propósito (ir/vir fazer ou para fazer) usa…
   options:
   - -tzeko
   - -tzera
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'Movimento + **-tzera**: ikastera etorri naiz (vim PARA aprender), bazkaltzera noa (vou comer).'
+  explanation: 'Movimento + **-tzera**: ikastera etorri naiz (vim PARA aprender), bazkaltzera noa (vou almoçar).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "\"Vim te ajudar\" = …"
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: para aprender (movimento)
   - eu: bazkaltzera
-    es: comer (movimento)
+    es: para almoçar (movimento)
   - eu: erostera noa
     es: vou comprar
   - eu: bisitatzera etorri dira
@@ -110,7 +110,7 @@ Penúltima lição do nível: expressar **o propósito** — para que serve algo
 
 A pergunta: ***Zertarako**?* (para quê?) → *Horretarako* (para isso).
 
-## -TZERA: "a" (com verbos de movimento)
+## -TZERA: propósito com verbos de movimento
 
 Quando há deslocamento — *joan, etorri, atera, igo…* — o basco usa **-tzera**:
 
@@ -129,7 +129,7 @@ A pergunta: ***Zertara** etorri zara?* (a que você veio?) → *Laguntzera!* (Pa
 | Há movimento? | Sufixo | Exemplo |
 |---|---|---|
 | Não — é um "para" | **-tzeko** | *Hau ikasteko da* |
-| Sim — você vai/vem A | **-tzera** | *Ikastera noa* |
+| Sim — você vai/vem (para) fazer | **-tzera** | *Ikastera noa* |
 
 > Armadilha clássica: "vou comprar" (ir a algum lugar para comprar) NÃO é futuro em basco — é movimento: *erostera noa*. O futuro de verdade você já tem: *erosiko dut*.
 

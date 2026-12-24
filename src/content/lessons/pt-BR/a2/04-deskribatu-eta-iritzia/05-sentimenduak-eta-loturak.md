@@ -99,7 +99,7 @@ Com isso, você fecha a unidade e obtém ferramentas para opiniões mais elabora
 
 A maioria dos sentimentos passageiros usa *egon* + adjetivo ou advérbio de estado:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Contente | *Pozik nago* |
 | Triste | *Triste nago* |
@@ -117,7 +117,7 @@ A maioria dos sentimentos passageiros usa *egon* + adjetivo ou advérbio de esta
 
 Alguns sentimentos profundos usam *izan*:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Tenho medo | *Beldur naiz* |
 | Você tem razão | *Arrazoia duzu* |
@@ -131,7 +131,7 @@ Alguns sentimentos profundos usam *izan*:
 
 Uma fórmula muito basca: o sentimento "te dá":
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Me dá vergonha | *Lotsa ematen dit* |
 | Me dá pena | *Pena ematen dit* |
@@ -146,7 +146,7 @@ Uma fórmula muito basca: o sentimento "te dá":
 
 Para expressar a **mudança de estado** ("ficar nervoso, contente, triste"):
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Eu fico nervoso | *Urduri **jartzen naiz*** |
 | Ele/Ela ficou triste | *Triste **jarri zen*** |
@@ -178,7 +178,7 @@ Para conectar opiniões e argumentos:
 
 ### Adição
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Além disso | *gainera* |
 | E também | *eta baita ere* / *...ere* |
@@ -188,7 +188,7 @@ Para conectar opiniões e argumentos:
 
 ### Causa / consequência
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Portanto | *beraz* |
 | Por isso | *horregatik* |
@@ -198,7 +198,7 @@ Para conectar opiniões e argumentos:
 
 ### Contraste / oposição
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | No entanto | *hala ere* |
 | Mas | *baina* |
@@ -209,7 +209,7 @@ Para conectar opiniões e argumentos:
 
 ### Organizar o discurso
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Por um lado… por outro | *Alde batetik... bestetik...* |
 | Primeiro… depois… | *Lehenengo... gero...* |
@@ -220,7 +220,7 @@ Para conectar opiniões e argumentos:
 
 Estas são construções que aparecem em qualquer prova A2:
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Nem... nem... | *Ez... ez...* |
 | Tanto... como... | *Bai... bai...* / *Hala... nola...* |

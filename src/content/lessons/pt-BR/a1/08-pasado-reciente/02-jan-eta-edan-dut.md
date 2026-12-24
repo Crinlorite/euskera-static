@@ -91,7 +91,7 @@ exercises:
   - eu: gosaldu dut
     es: tomei café da manhã
   - eu: bazkaldu dut
-    es: comi (almocei)
+    es: almocei
   - eu: afaldu dut
     es: jantei
   - eu: lan egin dut
@@ -106,7 +106,7 @@ Os **verbos transitivos** são aqueles que têm um objeto: alguém come *algo*, 
 
 ## Os verbos transitivos básicos
 
-| Partizipioa | Eu (tenho…) | Português |
+| Particípio | Eu | Português |
 |---|---|---|
 | *jan* | **jan dut** | comi |
 | *edan* | **edan dut** | bebi |
@@ -125,7 +125,7 @@ Os **verbos transitivos** são aqueles que têm um objeto: alguém come *algo*, 
 | *prestatu* | **prestatu dut** | preparei |
 | *garbitu* | **garbitu dut** | limpei |
 | *gosaldu* | **gosaldu dut** | tomei café da manhã |
-| *bazkaldu* | **bazkaldu dut** | comi (almocei) |
+| *bazkaldu* | **bazkaldu dut** | almocei |
 | *afaldu* | **afaldu dut** | jantei |
 | *lan egin* | **lan egin dut** | trabalhei |
 
@@ -136,11 +136,11 @@ Tomamos *ikusi* (ver) como exemplo:
 | Pronome + sujeito | Forma | Português |
 |---|---|---|
 | Nik | **ikusi dut** | Vi |
-| Zuk | **ikusi duzu** | Viste |
+| Zuk | **ikusi duzu** | Você viu |
 | Hark | **ikusi du** | Viu (ele/ela) |
 | Guk | **ikusi dugu** | Vimos |
-| Zuek | **ikusi duzue** | Viram |
-| Haiek | **ikusi dute** | Viram |
+| Zuek | **ikusi duzue** | Vocês viram |
+| Haiek | **ikusi dute** | Eles/elas viram |
 
 > O sujeito dos verbos transitivos leva a marcação **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. Você a verá com frequência, especialmente quando o sujeito é um nome: *Mikelek* (Mikel...), *Maialenek* (Maialen...). Se isso te confundir, no A1 você pode omitir o pronome e deixar só o verbo: o contexto é suficiente.
 
@@ -157,7 +157,7 @@ Tomamos *ikusi* (ver) como exemplo:
 
 Para dizer "não fiz X", **ez** vai na frente do auxiliar:
 
-> *Ez dut bazkaldu.* — Não comi.
+> *Ez dut bazkaldu.* — Não almocei.
 >
 > *Ez du egunkaria irakurri.* — Não leu o jornal.
 >

@@ -103,7 +103,7 @@ Uma vez que você sabe dizer "está em X", o próximo passo é dizer **onde exat
 
 ## As posições básicas
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *aurrean* | na frente |
 | *atzean* | atrás |
@@ -121,7 +121,7 @@ Uma vez que você sabe dizer "está em X", o próximo passo é dizer **onde exat
 
 A fórmula básica é **(referência)-(r)en + posição**. A referência leva o genitivo `-(r)en` (o que equivale a "do/da" em português):
 
-| Euskera | Português (literal) |
+| Basco | Português (literal) |
 |---|---|
 | **mahaiaren gainean** | em cima da mesa (lit. "da mesa, em cima") |
 | **etxearen aurrean** | na frente da casa |
@@ -144,7 +144,7 @@ Padrão: a referência vem primeiro, **depois** a posição. É exatamente o con
 
 Para indicar de forma rápida, existem três advérbios — são **três distâncias**, as mesmas que no português (*aqui / aí / lá*):
 
-| Euskera | Português | Quando |
+| Basco | Português | Quando |
 |---|---|---|
 | *hemen* | aqui | perto de quem fala |
 | *hor* | aí | perto de quem ouve |

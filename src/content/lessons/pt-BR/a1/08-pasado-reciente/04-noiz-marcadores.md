@@ -126,7 +126,7 @@ Para contar bem o que aconteceu, você precisa dizer **quando**. Esta lição te
 | *lehen* | antes |
 | *gero* | logo, depois |
 
-> Se você reparou, *atzo* (ontem) e *bihar* (amanhã) são duas palavras tão curtas que se aprende de uma vez só. *Etzi* (depois de amanhã) é uma palavra que o português não tem em uma só peça — um pequeno presente do basco.
+> Se você reparou, *atzo* (ontem) e *bihar* (amanhã) são duas palavras tão curtas que se aprendem de uma vez só. *Etzi* (depois de amanhã) é uma palavra que o português não tem em uma só peça — um pequeno presente do basco.
 
 ## Combinando com momentos do dia
 

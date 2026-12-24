@@ -56,7 +56,7 @@ Os possessivos em basco vêm **antes do substantivo**, assim como em português.
 | zuek | **zuen** | zuen lagunak | os amigos de vocês |
 | haiek | **beren** | beren autoa | o carro deles/delas |
 
-> Diferentemente do português, o substantivo **mantém o artigo `-a`** mesmo quando acompanhado por um possessivo: *gure etxea* (nossa casa), *zuen lagunak* (os amigos de vocês), *beren autoa* (o carro deles). Em palavras que já terminam em `-a` (como *ama* ou *arreba*), o artigo não é perceptível: *nire ama*.
+> Em basco, o substantivo **sempre mantém o artigo `-a`** mesmo quando acompanhado por um possessivo (não é opcional como em português): *gure etxea* (nossa casa), *zuen lagunak* (os amigos de vocês), *beren autoa* (o carro deles). Em palavras que já terminam em `-a` (como *ama* ou *arreba*), o artigo não é perceptível: *nire ama*.
 
 ## Família + possessivos
 
@@ -64,5 +64,5 @@ Combine o que você aprendeu para descrever sua família:
 
 - *Nire aita Mattin da.* — Meu pai é Mattin.
 - *Zure ama nongoa da?* — De onde é sua mãe?
-- *Bere arreba Donostiakoa da.* — A irmã dele/dela é de Donostia.
+- *Bere arreba Donostiakoa da.* — A irmã dele é de Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — Nossos avós moram em Bilbao.

@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: São cinco e meia. Como você diz isso em euskera?
+  prompt: São cinco e meia. Como você diz isso em basco?
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
@@ -40,7 +40,7 @@ exercises:
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'Em euskera, "menos" se diz "gutxi" e vai depois. Literal: "as nove um quarto menos".'
+  explanation: 'Em basco, "menos" se diz "gutxi" e vai depois. Literal: "as nove um quarto menos".'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: São sete e cinco = Zazpiak eta ___ dira.
@@ -49,7 +49,7 @@ exercises:
   explanation: Os minutos passados se dizem com "eta + número". Cinco = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
-  prompt: São quatro menos dez = Laurak hamar ___ dira.
+  prompt: 'São dez para as quatro (literalmente: quatro menos dez) = Laurak hamar ___ dira.'
   answers:
   - gutxi
   - gutxiago
@@ -72,18 +72,18 @@ exercises:
   - eu: Hamarrak eta hamar dira
     es: São dez e dez
   - eu: Zortziak hamar gutxi dira
-    es: São oito menos dez
+    es: São dez para as oito
   - eu: Sei eta erdiak dira
     es: São seis e meia
 ---
 
-Para os minutos em euskera, há três construções que dominam quase tudo: **eta erdiak** (e meia), **eta laurden** (e um quarto) e **gutxi** (menos). O truque está em saber onde se coloca cada coisa.
+Para os minutos em basco, há três construções que dominam quase tudo: **eta erdiak** (e meia), **eta laurden** (e um quarto) e **gutxi** (menos). O truque está em saber onde se coloca cada coisa.
 
 ## "E meia" — o caso especial
 
 Diferentemente do resto, com "e meia" o plural não vai na hora, mas na palavra "meia": o número fica sem *-ak* e é *erdiak* que o leva. O verbo continua no plural (*dira*), mesmo à uma e meia:
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -98,7 +98,7 @@ Diferentemente do resto, com "e meia" o plural não vai na hora, mas na palavra 
 
 Quando já passaram minutos da hora exata, você usa a fórmula **HORA-ak eta MINUTOS**:
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -110,9 +110,9 @@ Quando já passaram minutos da hora exata, você usa a fórmula **HORA-ak eta MI
 
 ## "Menos" — gutxi vai depois
 
-A partir da meia em diante, falamos em função da hora seguinte com a palavra **gutxi** ("menos"). A ordem é: **HORA-ak + MINUTOS + gutxi**.
+Da meia em diante, falamos em função da hora seguinte com a palavra **gutxi** ("menos"). A ordem é: **HORA-ak + MINUTOS + gutxi**.
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |

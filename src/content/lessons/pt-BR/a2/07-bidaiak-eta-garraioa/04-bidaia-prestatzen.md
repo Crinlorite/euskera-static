@@ -147,7 +147,7 @@ Uma viagem é aproveitada duas vezes: ao vivê-la e **ao planejá-la**. Esta li�
 >
 > *— **Zergatik ez gara** Zuberoara **joaten**? Landetxe bat **erreserbatuko dugu** eta mendian **ibiliko gara**.* — **Por que não vamos** para Zuberoa? **Reservaremos** uma casa de campo e **andaremos** pelo monte.
 >
-> *— **Ondo iruditzen zait**! Nik txartelak eta ibilbideak **begiratuko ditut** gaur gauean.* — **Acho uma boa ideia**! Eu **vou ver** as passagens e os roteiros hoje à noite.
+> *— **Ondo iruditzen zait**! Nik txartelak eta ibilbideak **begiratuko ditut** gaur gauean.* — **Me parece bem**! Eu **vou ver** as passagens e os roteiros hoje à noite.
 >
 > *— Eta nik maletak **prestatuko ditut**. Aterkia **sartuko dut**, badaezpada.* — E eu **prepararei** as malas. **Vou colocar** o guarda-chuva, por via das dúvidas.
 >

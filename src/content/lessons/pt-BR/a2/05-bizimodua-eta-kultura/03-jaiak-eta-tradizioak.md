@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" significa…'
   options:
-  - Antes morávamos no caserío, agora moramos na cidade
-  - Moramos no caserío e na cidade
-  - Iremos do caserío para a cidade
-  - Antes era cidade, agora é caserío
+  - Antes morávamos na casa de campo, agora moramos na cidade
+  - Moramos na casa de campo e na cidade
+  - Iremos da casa de campo para a cidade
+  - Antes era cidade, agora é casa de campo
   answer: 0
   explanation: '*Lehen... orain...* é a fórmula de comparação temporal "antes... agora..." muito típica para falar de mudanças culturais.'
 - id: ex-a2-bz3-mc3
@@ -130,7 +130,7 @@ A comparação cultural passa por estas duas palavras:
 | Antes... agora... | *Lehen... orain...* |
 | Há alguns anos | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Antes morávamos no caserío, agora moramos na cidade.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Antes morávamos na casa de campo, agora moramos na cidade.
 >
 > *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Antigamente tudo se fazia em basco; hoje em dia, também se faz muito em espanhol.
 

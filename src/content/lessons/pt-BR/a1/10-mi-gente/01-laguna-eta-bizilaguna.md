@@ -63,11 +63,11 @@ exercises:
     - { eu: "gazteen kuadrilla", es: "a turma dos jovens" }
 ---
 
-Nesta unidade, vamos focar nas pessoas que te rodeiam: os **bizilagunak** (vizinhos), os **lagunak** (amigos), os colegas de trabalho e de aula. O euskera tem palavras precisas para distinguir esses tipos de relação, e muitas compartilham o sufixo **`-kide`** ("companheiro/membro").
+Nesta unidade, vamos focar nas pessoas que te rodeiam: os **bizilagunak** (vizinhos), os **lagunak** (amigos), os colegas de trabalho e de aula. O basco tem palavras precisas para distinguir esses tipos de relação, e muitas compartilham o sufixo **`-kide`** ("companheiro/membro").
 
 ## As palavras-chave
 
-| Euskera | Português | De que tipo de relação |
+| Basco | Português | De que tipo de relação |
 |---|---|---|
 | *laguna* | amigo/a | confiança pessoal |
 | *lagun mina* | amigo/a íntimo/a | confiança máxima |
@@ -80,7 +80,7 @@ Nesta unidade, vamos focar nas pessoas que te rodeiam: os **bizilagunak** (vizin
 
 ## O sufixo -kide
 
-Muito produtivo em euskera. Significa "membro / companheiro":
+Muito produtivo em basco. Significa "membro / companheiro":
 
 - **ikaskidea** = *ikas-* (estudar) + *kide* → colega de estudos
 - **lankidea** = *lan* (trabalho) + *kide* → colega de trabalho

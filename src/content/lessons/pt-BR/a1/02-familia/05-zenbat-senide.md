@@ -22,7 +22,7 @@ exercises:
   explanation: '"Ditut" = "eu tenho (vários)" — forma de "ukan" (ter) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Como se diz "três" em euskera?
+  prompt: Como se diz "três" em basco?
   options:
   - bat
   - bi
@@ -65,7 +65,7 @@ Para falar sobre quantos membros uma família tem, usamos:
 
 ## Números de 1 a 10
 
-| Número | Euskera |
+| Número | Basco |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |

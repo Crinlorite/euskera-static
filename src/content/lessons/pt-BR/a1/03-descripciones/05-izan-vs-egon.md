@@ -90,7 +90,7 @@ exercises:
     es: está bem (estado)
 ---
 
-Esta é provavelmente a distinção mais escorregadia do A1 em euskera. Como em português "ser" vs "estar", mas com duas diferenças importantes: **(1) os adjetivos mudam de forma** e **(2) algumas palavras só são usadas com um dos dois verbos**.
+Esta é provavelmente a distinção mais escorregadia do A1 em basco. Como em português "ser" vs "estar", mas com duas diferenças importantes: **(1) os adjetivos mudam de forma** e **(2) algumas palavras só são usadas com um dos dois verbos**.
 
 ## A regra em uma linha
 
@@ -130,4 +130,4 @@ Veja como muda a palavra escolhida conforme você fale de qualidade ou de estado
 - **Nolakoa zara?** → descreve seu caráter / físico (uso *izan*).
 - **Nola zaude?** ou **Zer moduz?** → conta como você está hoje (uso *egon*).
 
-> **Nota:** em português você diria "sou nervoso" ou "estou nervoso" sem mudar a palavra. Em euskera a palavra muda (*urduria* vs *urduri*). No começo custa; com a prática diária, sai naturalmente. Se você ficar na dúvida em uma conversa real, uma saída segura é usar *egon* com uma dessas formas sem artigo: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionam.
+> **Nota:** em português você diria "sou nervoso" ou "estou nervoso" sem mudar a palavra. Em basco a palavra muda (*urduria* vs *urduri*). No começo custa; com a prática diária, sai naturalmente. Se você ficar na dúvida em uma conversa real, uma saída segura é usar *egon* com uma dessas formas sem artigo: *haserre nago*, *triste nago*, *nekatuta nago* — sempre funcionam.

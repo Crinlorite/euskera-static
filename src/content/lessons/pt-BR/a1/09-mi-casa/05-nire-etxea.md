@@ -106,7 +106,7 @@ Esta lição integra tudo o que vimos no tema 9: os cômodos, os móveis, as tar
 
 ## Adjetivos úteis para descrever a casa
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *handia* | grande |
 | *txikia* | pequena |
@@ -143,7 +143,7 @@ Monte o seu próprio parágrafo respondendo nesta ordem:
 
 ## Vocabulário de encerramento
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *etxebizitza* | moradia |
 | *etxejabea* | proprietário |

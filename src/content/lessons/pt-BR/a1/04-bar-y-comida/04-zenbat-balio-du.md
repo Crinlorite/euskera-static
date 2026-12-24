@@ -23,14 +23,14 @@ exercises:
   explanation: '*zenbat* = quanto/quantos; *balio* = vale/custa; *du* = "tem/custa ele/ela".'
 - id: ex-zbd-mc2
   type: multiple-choice
-  prompt: Como se diz "vinte" em euskera?
+  prompt: Como se diz "vinte" em basco?
   options:
   - hamar
   - hamabost
   - hogei
   - ehun
   answer: 2
-  explanation: '*hogei* = 20. É a base do sistema vigesimal do euskera.'
+  explanation: '*hogei* = 20. É a base do sistema vigesimal do basco.'
 - id: ex-zbd-fb1
   type: fill-in-blank
   prompt: Custa 3 euros = ___ euro balio du.
@@ -101,16 +101,16 @@ exercises:
     es: euro
 ---
 
-Para perguntar preços em euskera e entender o que lhe dizem na hora de cobrar, você precisa de duas coisas: a fórmula **Zenbat balio du?** e os números até 100. O sistema de números do euskera é **vigesimal** (baseia-se em grupos de 20), por isso exige um pouco de costume.
+Para perguntar preços em basco e entender o que lhe dizem na hora de cobrar, você precisa de duas coisas: a fórmula **Zenbat balio du?** e os números até 100. O sistema de números do basco é **vigesimal** (baseia-se em grupos de 20), por isso exige um pouco de costume.
 
 ## A pergunta-chave
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *Zenbat balio du?* | Quanto custa? |
 | *Zenbat da?* | Quanto é? |
 | *Zenbat dira denera?* | Quanto é no total? |
-| *Pagatu daiteke?* | Pode pagar? (pedir a conta) |
+| *Pagatu daiteke?* | Dá para pagar? (pedir a conta) |
 
 > **Zenbat** é "quanto / quantos" — você já viu isso com *Zenbat urte dituzu?* ("Quantos anos você tem?"). **Balio** = "vale / custa".
 
@@ -118,7 +118,7 @@ Para perguntar preços em euskera e entender o que lhe dizem na hora de cobrar, 
 
 Você já viu os de 1 a 10 na unidade da família. Aqui estão os de 11 a 20:
 
-| Número | Euskera |
+| Número | Basco |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -135,9 +135,9 @@ Você já viu os de 1 a 10 na unidade da família. Aqui estão os de 11 a 20:
 
 ## As dezenas: o sistema vigesimal
 
-Aqui está a surpresa do euskera. As dezenas são contadas **em grupos de 20**:
+Aqui está a surpresa do basco. As dezenas são contadas **em grupos de 20**:
 
-| Número | Euskera | Lógica |
+| Número | Basco | Lógica |
 |---|---|---|
 | 20 | *hogei* | base |
 | 30 | *hogeita hamar* | "20 e 10" |
@@ -153,7 +153,7 @@ Aqui está a surpresa do euskera. As dezenas são contadas **em grupos de 20**:
 
 ## Dizer um preço
 
-| Preço | Euskera |
+| Preço | Basco |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |
@@ -183,7 +183,7 @@ Quando você pede mais de um item, lembre-se de usar **ditut** ou **ditugu** em 
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >
-> Um café expresso e um sanduíche. Quanto é no total?
+> Um café puro e um sanduíche. Quanto é no total?
 >
 > — *Lau euro eta berrogeita hamar.*
 >

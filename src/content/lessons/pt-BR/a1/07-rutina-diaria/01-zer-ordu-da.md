@@ -40,7 +40,7 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'A partir das duas, as horas em euskera vão no plural: "bostak dira" (literal: "são as cincos").'
+  explanation: 'A partir das duas, as horas em basco vão no plural: "bostak dira" (literal: "são as cincos").'
 - id: ex-01-zod-fb1
   type: fill-in-blank
   prompt: São oito horas = Zortziak ___.
@@ -80,7 +80,7 @@ exercises:
     es: hora
 ---
 
-Em euskera, as horas são formadas com o verbo **izan** (ser) e, com exceção de "uma hora", a hora vai sempre **no plural**. Literalmente: *"são as cincos"*, *"são as oitos"*. Soa estranho no começo, mas o padrão é bem regular.
+Em basco, as horas são formadas com o verbo **izan** (ser) e, com exceção de "uma hora", a hora vai sempre **no plural**. Literalmente: *"são as cincos"*, *"são as oitos"*. Soa estranho no começo, mas o padrão é bem regular.
 
 ## A pergunta
 
@@ -92,7 +92,7 @@ Para perguntar as horas, usa-se **Zer ordu da?** ("que horas são?").
 
 ## As horas em ponto
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |

@@ -52,7 +52,7 @@ exercises:
   - eu: jatetxea
     es: restaurante
   - eu: erretegia
-    es: churrascaria, assador
+    es: churrascaria
   - eu: sagardotegia
     es: sidreria
   - eu: pizzeria
@@ -86,7 +86,7 @@ O primeiro passo ao ir a um restaurante: entrar, cumprimentar, pedir uma mesa ou
 | Basco | Português |
 |---|---|
 | *jatetxea* | restaurante |
-| *erretegia* | churrascaria / assador |
+| *erretegia* | churrascaria |
 | *sagardotegia* | sidreria |
 | *taberna* | bar |
 | *pizzeria* | pizzaria |

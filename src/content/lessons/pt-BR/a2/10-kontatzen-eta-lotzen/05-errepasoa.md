@@ -68,7 +68,7 @@ exercises:
   - eu: joan nintzen / joaten nintzen / joango naiz
     es: fui / ia / irei
   - eu: eman dizkiot
-    es: lhos dei
+    es: dei-os a ele/ela
   - eu: hartu ohi dut
     es: costumo pegar
   - eu: ez dakit non dagoen
@@ -76,9 +76,9 @@ exercises:
   - eu: iritsi nintzenean
     es: quando cheguei
   - eu: bazkaldu ondoren
-    es: depois de comer
+    es: depois de almoçar
   - eu: ikasteko / ikastera
-    es: para aprender / a aprender
+    es: para aprender / para aprender (movimento)
   - eu: handiegia
     es: grande demais
   - eu: euria egingo du
@@ -86,7 +86,7 @@ exercises:
   - eu: merezi izan zuen
     es: valeu a pena
   - eu: ondo iruditzen zait
-    es: acho bom
+    es: me parece bem
   - eu: zorionak, A2 gaindituta!
     es: parabéns, A2 superado!
 - id: ex-a2-ko5-mp

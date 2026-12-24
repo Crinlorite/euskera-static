@@ -16,10 +16,10 @@ exercises:
   options:
     - "Estou"
     - "Sou"
-    - "Se eu sou"
+    - "Se eu for"
     - "Não sou"
   answer: 2
-  explanation: "*Ba-* prefixado ao verbo no contexto adequado introduz uma condição: *banaiz* = \"se eu sou / se eu estou\". O outro uso de *ba-* (afirmativo intensivo \"sim, eu sou\") aparece em outros contextos."
+  explanation: "*Ba-* prefixado ao verbo no contexto adequado introduz uma condição: *banaiz* = \"se eu for / se eu estiver\" (ou \"se eu sou / se eu estou\"). O outro uso de *ba-* (afirmativo intensivo \"sim, eu sou\") aparece em outros contextos."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" significa…'
@@ -95,7 +95,7 @@ Para hipóteses sobre o **futuro provável** ou o presente, o basco usa o prefix
 
 > **ba- + presente do auxiliar, ... + futuro**
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Se chover, não irei | *Euria egiten **badu**, ez naiz joango* |
 | Se você tiver tempo, venha | *Astia **baduzu**, etorri* |
@@ -193,7 +193,7 @@ O "comprar**ia** / iria / seria" se forma com **-ko/-go** (a mesma marca do futu
 
 ## Frases prontas muito úteis
 
-| Português | Euskera |
+| Português | Basco |
 |---|---|
 | Você gostaria de…? | *Nahi **zenuke**…?* |
 | Eu gostaria de… | *Gustatuko **litzaidake**…* |

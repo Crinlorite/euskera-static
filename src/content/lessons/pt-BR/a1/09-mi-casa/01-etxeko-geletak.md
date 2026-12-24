@@ -90,7 +90,7 @@ Começamos pelo mais básico de qualquer moradia: os **cômodos**. A palavra ger
 
 ## Vocabulário básico
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *etxea* | a casa |
 | *pisua* | o apartamento (moradia em um prédio) |
@@ -106,7 +106,7 @@ Começamos pelo mais básico de qualquer moradia: os **cômodos**. A palavra ger
 
 ## Como se formam alguns nomes
 
-O euskera é muito transparente com essas palavras. Se você observar como são compostas, memoriza melhor:
+O basco é muito transparente com essas palavras. Se você observar como são compostas, memoriza melhor:
 
 - **logela** → *lo* (sono) + *gela* (sala) = "sala do sono" → quarto
 - **egongela** → *egon* (estar) + *gela* = "sala de estar" → sala de estar
@@ -116,7 +116,7 @@ O euskera é muito transparente com essas palavras. Se você observar como são 
 
 ## Prédio: andar e elevador
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *solairua* | andar (1º, 2º…) |
 | *igogailua* | elevador |

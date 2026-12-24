@@ -24,7 +24,7 @@ exercises:
   explanation: '*ogitartekoa* vem de *ogi* (pão) + *arte* (entre): "o que vai entre dois pães" — o sanduíche.'
 - id: ex-pin-mc2
   type: multiple-choice
-  prompt: Você quer um espetinho de omelete. Como você pede?
+  prompt: Você quer um pintxo de omelete. Como você pede?
   options:
   - Tortillaren pintxoa
   - Tortilla pintxoa bat
@@ -47,19 +47,19 @@ exercises:
 - id: ex-pin-fc
   type: flashcards
   cards:
-    - { eu: "pintxoa", es: "espetinho (tira-gosto pequeno)" }
+    - { eu: "pintxoa", es: "pintxo (petisco pequeno)" }
     - { eu: "ogitartekoa", es: "sanduíche" }
     - { eu: "plater konbinatua", es: "prato feito" }
     - { eu: "errazioa", es: "porção" }
-    - { eu: "tortilla pintxoa", es: "espetinho de omelete" }
-    - { eu: "gilda", es: "gilda (espetinho típico)" }
+    - { eu: "tortilla pintxoa", es: "pintxo de omelete" }
+    - { eu: "gilda", es: "gilda (pintxo típico)" }
     - { eu: "tortilla ogitartekoa", es: "sanduíche de omelete" }
     - { eu: "gazta ogitartekoa", es: "sanduíche de queijo" }
     - { eu: "urdaiazpiko ogitartekoa", es: "sanduíche de presunto" }
     - { eu: "txorizoa", es: "chouriço" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "antxoa", es: "anchova" }
-    - { eu: "Niretzat pintxo bat", es: "Para mim, um espetinho" }
+    - { eu: "Niretzat pintxo bat", es: "Para mim, um pintxo" }
     - { eu: "Errazio bat hartuko dugu", es: "Vamos pegar uma porção" }
 - id: ex-pin-mp
   type: match-pairs
@@ -68,10 +68,10 @@ exercises:
     - { eu: "ogitartekoa", es: "sanduíche" }
     - { eu: "plater konbinatua", es: "prato feito" }
     - { eu: "errazioa", es: "porção" }
-    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txorizoa", es: "chouriço" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "gazta", es: "queijo" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "omelete" }
 ---
 
 A grande cultura dos bares bascos gira em torno de três formatos principais: o **pintxo** (pequeno, de balcão), o **ogitarteko** (sanduíche) e o **plater konbinatua** (prato feito). Saber como pedir variações permite que você coma em qualquer lugar.
@@ -80,7 +80,7 @@ A grande cultura dos bares bascos gira em torno de três formatos principais: o 
 
 | Basco | Português | Tamanho |
 |---|---|---|
-| *pintxoa* | espetinho / tira-gosto | pequeno, de balcão |
+| *pintxoa* | pintxo (petisco) | pequeno, de balcão |
 | *ogitartekoa* | sanduíche | médio, no pão |
 | *plater konbinatua* | prato feito | refeição completa |
 | *errazioa* | porção | para compartilhar |
@@ -106,7 +106,7 @@ Estes são os recheios mais comuns que você verá em uma lousa de bar:
 
 A fórmula é: **descritor + formato + bat (mesedez)**. O descritor (o recheio) vem antes.
 
-- *Tortilla **pintxo bat**, mesedez.* — Um espetinho de omelete, por favor.
+- *Tortilla **pintxo bat**, mesedez.* — Um pintxo de omelete, por favor.
 - *Gazta **ogitartekoa**, mesedez.* — Um sanduíche de queijo, por favor.
 - *Txistor **errazio bat** hartuko dugu.* — Vamos pegar uma porção de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Um sanduíche misto, por favor.
@@ -121,13 +121,13 @@ A fórmula é: **descritor + formato + bat (mesedez)**. O descritor (o recheio) 
 - **hotza** — frio / **beroa** — quente:
   - *Ogitarteko beroa* — sanduíche quente (na chapa)
 - **eta...** — e... (para adicionar):
-  - *Tortilla pintxoa **eta** ardo beltz bat* — um espetinho de omelete e um vinho tinto
+  - *Tortilla pintxoa **eta** ardo beltz bat* — um pintxo de omelete e um vinho tinto
 
 ## Uma mesa de amigos
 
 > — *Zer hartuko dugu?* — O que vamos beber/comer?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Para mim, um espetinho de omelete e um zurito.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Para mim, um pintxo de omelete e um zurito.
 >
 > — *Eta zuretzat?* — E para você?
 >

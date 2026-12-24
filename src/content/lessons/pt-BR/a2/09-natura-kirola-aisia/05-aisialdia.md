@@ -5,7 +5,7 @@ code: 05-aisialdia
 unit: 09-natura-kirola-aisia
 level: a2
 order: 5
-title: Aisialdia — concertos, museus e o plano do fim de semana
+title: Aisialdia — shows, museus e o plano do fim de semana
 estimatedMinutes: 13
 covers:
 - a2-weekend-leisure
@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Sarrerak agortu dira" — más notícias: …'
   options:
-  - O concerto começa tarde
+  - O show começa tarde
   - Os ingressos se esgotaram
   - Baixaram o preço
   - A viagem foi cancelada
@@ -32,10 +32,10 @@ exercises:
   explanation: '*Doan* = grátis. Anote os dias *doan* dos museus — um truque de mestre da agenda cultural.'
 - id: ex-a2-na5-fb1
   type: fill-in-blank
-  prompt: Comprei dois ingressos para o concerto = kontzerturako bi ___ erosi ditut.
+  prompt: Comprei dois ingressos para o show = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
-  explanation: '*Sarrera* = o ingresso (também "a entrada" física de um lugar). Kontzertu**rako** = para o concerto (destinativo).'
+  explanation: '*Sarrera* = o ingresso (também "a entrada" física de um lugar). Kontzertu**rako** = para o show (destinativo).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "A que horas começa a função? = zer ordutan ___ da emanaldia?"
@@ -47,7 +47,7 @@ exercises:
   - eu: aisialdia
     es: o lazer
   - eu: kontzertua
-    es: o concerto
+    es: o show
   - eu: antzokia
     es: o teatro (prédio)
   - eu: antzezlana
@@ -89,13 +89,13 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Fechamento da unidade: **o lazer urbano** — concertos, teatro, museus e feiras. Aqui tudo se junta: os planos (unidade 06), o ato de marcar encontros (unidade 06), os gostos (lição anterior) e o dinheiro dos ingressos (A1). O A2 começa a soar como a vida real.
+Fechamento da unidade: **o lazer urbano** — shows, teatro, museus e feiras. Aqui tudo se junta: os planos (unidade 06), o ato de marcar encontros (unidade 06), os gostos (lição anterior) e o dinheiro dos ingressos (A1). O A2 começa a soar como a vida real.
 
 ## O cardápio do fim de semana
 
 | Português | Basco |
 |---|---|
-| O concerto | *kontzertua* |
+| O show | *kontzertua* |
 | O teatro (prédio) | *antzokia* |
 | A peça de teatro | *antzezlana* |
 | O cinema | *zinema* |
@@ -116,7 +116,7 @@ Fechamento da unidade: **o lazer urbano** — concertos, teatro, museus e feiras
 | A função / a sessão | *emanaldia* |
 | A fila | *ilara* |
 
-> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Comprei os ingressos para o concerto — os últimos! Estavam quase esgotados.
+> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Comprei os ingressos para o show — os últimos! Estavam quase esgotados.
 >
 > *Museoa **doan da** asteazken arratsaldetan.* — O museu é grátis nas quartas-feiras à tarde.
 >
@@ -136,7 +136,7 @@ Fechamento da unidade: **o lazer urbano** — concertos, teatro, museus e feiras
 
 ## Contar como foi (passado + opinião)
 
-> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — O concerto foi incrível: duas horas e meia, o pessoal dançando desde o início. Um clima ótimo.
+> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — O show foi incrível: duas horas e meia, o pessoal dançando desde o início. Um clima ótimo.
 >
 > *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — A peça era bonita, mas longa demais: três horas! (O *-egi*, sempre fiel.)
 >

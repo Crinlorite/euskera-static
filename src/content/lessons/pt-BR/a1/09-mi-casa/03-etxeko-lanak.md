@@ -18,7 +18,7 @@ exercises:
   - eu: prestatu
     es: preparar
   - eu: jaso
-    es: arrumar
+    es: recolher
   - eu: lisatu
     es: passar roupa
   - eu: erosketak egin
@@ -78,7 +78,7 @@ Nesta lição, você aprende os verbos básicos para falar sobre as **etxeko lan
 
 ## Verbos-chave
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *garbitu* | limpar |
 | *prestatu* | preparar |

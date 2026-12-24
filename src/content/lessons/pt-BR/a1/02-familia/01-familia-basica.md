@@ -15,7 +15,7 @@ exercises:
   pairs:
     - { eu: "aita", es: "pai" }
     - { eu: "ama", es: "mãe" }
-    - { eu: "anaia", es: "irmão (dito por um homem ou por uma mulher)" }
+    - { eu: "anaia", es: "irmão (de um homem ou de uma mulher)" }
     - { eu: "arreba", es: "irmã (de um homem)" }
     - { eu: "ahizpa", es: "irmã (de uma mulher)" }
     - { eu: "seme", es: "filho" }
@@ -29,7 +29,7 @@ exercises:
   - anaia
   - ama
   answer: 1
-  explanation: Em euskera, uma mulher chama a irmã de "ahizpa"; um homem a chama de "arreba".
+  explanation: Em basco, uma mulher chama a irmã de "ahizpa"; um homem a chama de "arreba".
 - id: ex-fb-fc
   type: flashcards
   cards:
@@ -53,11 +53,11 @@ exercises:
     es: irmãos e irmãs
 ---
 
-O euskera tem uma particularidade muito interessante no vocabulário familiar: **a palavra para "irmã" depende de ela ser irmã de um homem ou de uma mulher**.
+O basco tem uma particularidade muito interessante no vocabulário familiar: **a palavra para "irmã" depende de ela ser irmã de um homem ou de uma mulher**.
 
 ## Vocabulário base
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *aita* | pai |
 | *ama* | mãe |
@@ -82,7 +82,7 @@ Portanto:
 >
 > O que importa é de quem ela é irmã, não quem fala: da irmã de Egoitz todo mundo diz *arreba*; da de Maialen, *ahizpa*.
 
-Isso reflete uma distinção muito antiga do euskera. Não tem equivalente direto em português e se aprende com o uso. Se você errar no começo, não tem problema — todo mundo vai te entender.
+Isso reflete uma distinção muito antiga do basco. Não tem equivalente direto em português e se aprende com o uso. Se você errar no começo, não tem problema — todo mundo vai te entender.
 
 ## Plurais úteis
 

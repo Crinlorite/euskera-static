@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Diferença principal entre \"dago\" e \"badago\":"
   options:
-    - "dago = está; badago = há? ou Sim, há"
+    - "dago = está; badago = está? ou Sim, está"
     - "não há diferença"
     - "dago é presente, badago é passado"
     - "badago é apenas plural"

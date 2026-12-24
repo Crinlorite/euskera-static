@@ -29,7 +29,7 @@ exercises:
   - Beste egun batean, mesedez
   - Ez zait batere gustatzen
   answer: 1
-  explanation: '*Ondo iruditzen zait* = me parece bom. As outras recusam ou adiam: não posso / outro dia / não gosto nem um pouco.'
+  explanation: '*Ondo iruditzen zait* = me parece bem. As outras recusam ou adiam: não posso / outro dia / não gosto nem um pouco.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
   prompt: '"Por que não vamos para o monte?" (propondo um plano) = …'
@@ -42,11 +42,11 @@ exercises:
   explanation: '*Zergatik ez…?* + verbo no presente é a proposta suave clássica, igual em português. As outras perguntam sobre o passado, o destino ou a volta.'
 - id: ex-a2-et3-fb1
   type: fill-in-blank
-  prompt: Vamos combinar às seis? = seietan ___ gara?
+  prompt: Vamos marcar às seis? = seietan ___ gara?
   answers:
   - geratuko
   - geldituko
-  explanation: '*Geratu* (ou *gelditu*) = combinar/encontrar-se. No futuro: combinaremos às seis? Ambas as formas são válidas.'
+  explanation: '*Geratu* (ou *gelditu*) = marcar/encontrar-se. No futuro: vamos marcar às seis? Ambas as formas são válidas.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank
   prompt: Não posso, tenho outro plano = ezin ___, beste plan bat daukat.
@@ -61,9 +61,9 @@ exercises:
   - eu: zergatik ez…?
     es: por que não…?
   - eu: geratuko gara?
-    es: vamos combinar?
+    es: vamos marcar?
   - eu: ondo iruditzen zait
-    es: me parece bom
+    es: me parece bem
   - eu: primeran!
     es: ótimo!
   - eu: ados
@@ -90,7 +90,7 @@ exercises:
   - eu: Nahi duzu etorri?
     es: Você quer vir?
   - eu: Ondo iruditzen zait
-    es: Me parece bom
+    es: Me parece bem
   - eu: Ezin dut, lana daukat
     es: Não posso, tenho trabalho
   - eu: Non geratuko gara?
@@ -119,7 +119,7 @@ Saber o futuro é muito bom, mas a vida social pede algo mais concreto: **convid
 
 | Português | Basco |
 |---|---|
-| Vamos combinar? | ***Geratuko gara?*** |
+| Vamos marcar? | ***Geratuko gara?*** |
 | Onde vamos nos encontrar? | ***Non** geratuko gara?* |
 | A que horas? | ***Zer ordutan?*** |
 | Às oito na praça | *Zortzietan plazan* |
@@ -129,7 +129,7 @@ Saber o futuro é muito bom, mas a vida social pede algo mais concreto: **convid
 
 ## Aceitar
 
-> ***Ondo iruditzen zait!*** — Me parece bom!
+> ***Ondo iruditzen zait!*** — Me parece bem!
 >
 > ***Primeran!*** — Ótimo!
 >
@@ -141,7 +141,7 @@ Saber o futuro é muito bom, mas a vida social pede algo mais concreto: **convid
 
 > ***Ezin dut**, sentitzen dut. Lana daukat.* — Não posso, sinto muito. Tenho trabalho.
 >
-> *Gaur ezin dut, baina **beste egun batean** bai?* — Hoje não posso, mas em **outro dia**, sim?
+> *Gaur ezin dut, baina **beste egun batean** bai?* — Hoje não posso, mas **outro dia**, sim?
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Obrigado, mas **tenho outro plano**.
 

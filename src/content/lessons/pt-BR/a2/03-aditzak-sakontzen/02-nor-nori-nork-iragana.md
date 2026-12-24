@@ -16,14 +16,14 @@ exercises:
   prompt: '"Eman zion liburua" significa…'
   options:
   - Dá-lhe o livro
-  - Tem lhe dado o livro
+  - Deu-lhe o livro (passado recente)
   - Deu-lhe o livro
   - Te deu o livro
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK passado: "ele/ela... a ele/ela". Passado completo: "lhe deu".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Como se diz "Eu te disse"?
+  prompt: Como se diz "Eu te disse" (passado completo)?
   options:
   - Esan dizut
   - Esan nizun
@@ -151,7 +151,7 @@ Alguns verbos cotidianos vão quase sempre em NOR-NORI-NORK:
 - *Galdetu zion* — lhe perguntou
 - *Erantzun nion* — lhe respondi
 - *Ekarri ziguten* — nos trouxeram
-- *Erosi nion* — comprei dele/dela
+- *Erosi nion* — comprei para ele/ela (ou dele/dela)
 
 ## Mini-narrativa
 

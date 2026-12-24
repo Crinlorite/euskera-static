@@ -130,7 +130,7 @@ Combinar profissão com localização é o que dá consistência à apresentaç�
 
 ## Estado civil (vocabulário útil)
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *ezkonduta dago* | está casado(a) |
 | *ezkongabea da* | é solteiro(a) |

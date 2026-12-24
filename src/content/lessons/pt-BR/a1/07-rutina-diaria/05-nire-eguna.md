@@ -73,14 +73,14 @@ exercises:
   - eu: lanera
     es: para o trabalho
   - eu: euskaltegira
-    es: para o euskaltegi (escola de euskera)
+    es: para o euskaltegi (escola de basco)
   - eu: etxera
     es: para casa
   - eu: ohera
     es: para a cama
 ---
 
-Esta lição reúne tudo o que vimos na unidade: horas, momentos do dia, verbos de rotina e frequência. O objetivo é que você consiga contar o seu dia inteiro em euskera do começo ao fim.
+Esta lição reúne tudo o que vimos na unidade: horas, momentos do dia, verbos de rotina e frequência. O objetivo é que você consiga contar o seu dia inteiro em basco do começo ao fim.
 
 ## A pergunta-chave: "Zer ordutan…?"
 

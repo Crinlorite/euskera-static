@@ -67,37 +67,37 @@ exercises:
   - eu: noa
     es: vou
   - eu: zoaz
-    es: vai
+    es: você vai
   - eu: doa
-    es: vai
+    es: ele/ela vai
   - eu: goaz
     es: vamos
   - eu: zoazte
-    es: vão
+    es: vocês vão
   - eu: doaz
-    es: vão
+    es: eles/elas vão
   - eu: etorri
     es: vir
   - eu: nator
     es: venho
   - eu: zatoz
-    es: vem
+    es: você vem
   - eu: dator
-    es: vem
+    es: ele/ela vem
   - eu: gatoz
     es: vimos
   - eu: zatozte
-    es: vêm
+    es: vocês vêm
   - eu: datoz
-    es: vêm
+    es: eles/elas vêm
   - eu: ibili
     es: andar / estar (indo de um lado para o outro)
   - eu: nabil
     es: ando
   - eu: zabiltza
-    es: anda
+    es: você anda
   - eu: dabil
-    es: anda
+    es: ele/ela anda
   - eu: sartu
     es: entrar
   - eu: irten

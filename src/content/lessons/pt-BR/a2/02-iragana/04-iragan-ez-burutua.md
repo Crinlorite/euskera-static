@@ -17,7 +17,7 @@ exercises:
   prompt: '"Lan egiten nuen Bilbon" significa…'
   options:
   - Eu trabalhava em Bilbao (hábito)
-  - Trabalhei em Bilbao
+  - Trabalhei em Bilbao (passado recente)
   - Vou trabalhar em Bilbao
   - Trabalhei em Bilbao um dia
   answer: 0
@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = lia; "irakurtzen nuen" = li'
   - '"Irakurri nuen" é presente, "irakurtzen nuen" é passado'
   answer: 0
-  explanation: 'É a oposição chave do A2: partizipioa = fato pontual; -tzen + auxiliar passado = hábito ou ação em andamento.'
+  explanation: 'É a oposição-chave do A2: particípio = fato pontual; -tzen + auxiliar passado = hábito ou ação em andamento.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Quando pequeno eu jogava futebol = Txikitan futbolean ___ nuen."
@@ -73,7 +73,7 @@ exercises:
   pairs:
     - { eu: "Joan nintzen", es: "Fui (pontual)" }
     - { eu: "Joaten nintzen", es: "Ia (hábito)" }
-    - { eu: "Joan naiz", es: "Eu fui" }
+    - { eu: "Joan naiz", es: "Fui (passado recente)" }
     - { eu: "Joaten ari nintzen", es: "Estava indo" }
     - { eu: "Bizi nintzen Bilbon", es: "Morava em Bilbao" }
     - { eu: "Bilbora joan nintzen atzo", es: "Fui a Bilbao ontem" }
@@ -128,11 +128,11 @@ Compare presente vs. imperfeito:
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — O pai preparava um jantar especial todo domingo.
 
-## Burutua vs ez-burutua: a oposição chave
+## Burutua vs ez-burutua: a oposição-chave
 
 | Tipo | Forma | Significado |
 |---|---|---|
-| Burutua (completo) | partizipioa + auxiliar passado | fato pontual, concluído |
+| Burutua (completo) | particípio + auxiliar passado | fato pontual, concluído |
 | Ez-burutua (imperfeito) | -tzen + auxiliar passado | hábito ou ação em andamento |
 
 Compare:
@@ -187,4 +187,4 @@ Estes marcadores levam a frase para o imperfeito/hábito:
 2. **Não traduza literalmente "estava sendo"**: no basco, o imperfeito cobre boa parte dos usos do passado descritivo, sem necessidade de adicionar *ari*.
 3. **O auxiliar é o mesmo** que com o particípio (*nintzen, nuen*); a única coisa que muda é a forma do verbo principal.
 
-> **Resumo prático:** se a frase responde a "o que aconteceu?" → *partizipio + auxiliar* (burutua). Se responde a "o que você fazia habitualmente?" ou "como era?" → *-tzen + auxiliar passado* (ez-burutua). Se responde a "o que você estava fazendo naquele momento?" → *-tzen ari + izan passado* (puntukaria).
+> **Resumo prático:** se a frase responde a "o que aconteceu?" → *particípio + auxiliar* (burutua). Se responde a "o que você fazia habitualmente?" ou "como era?" → *-tzen + auxiliar passado* (ez-burutua). Se responde a "o que você estava fazendo naquele momento?" → *-tzen ari + izan passado* (puntukaria).

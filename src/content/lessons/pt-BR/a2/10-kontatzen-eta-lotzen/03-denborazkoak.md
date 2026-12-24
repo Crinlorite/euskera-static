@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: quando eu era pequeno/a
   - eu: bazkaldu aurretik
-    es: antes de comer
+    es: antes de almoçar
   - eu: bazkaldu ondoren
-    es: depois de comer
+    es: depois de almoçar
   - eu: lanera joan baino lehen
     es: antes de ir trabalhar
   - eu: afaldu eta gero
@@ -95,7 +95,7 @@ exercises:
     es: sem tomar café da manhã
 ---
 
-Suas frases já sabem O QUE aconteceu; esta lição ensina a dizer **QUANDO** com precisão de relojoeiro: *quando cheguei*, *antes de sair*, *depois de comer*, *enquanto dormia*. Três peças e as combinações saem sozinhas.
+Suas frases já sabem O QUE aconteceu; esta lição ensina a dizer **QUANDO** com precisão de relojoeiro: *quando cheguei*, *antes de sair*, *depois de almoçar*, *enquanto dormia*. Três peças e as combinações saem sozinhas.
 
 ## Peça 1: -NEAN (quando)
 

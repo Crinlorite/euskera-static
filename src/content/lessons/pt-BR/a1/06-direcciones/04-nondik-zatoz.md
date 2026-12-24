@@ -30,7 +30,7 @@ exercises:
   explanation: '"Etxe" + tik = "etxetik" (de casa, origem).'
 - id: ex-nzt-fb2
   type: fill-in-blank
-  prompt: Vêm de Madrid = Madril___ datoz.
+  prompt: Vêm de Madri = Madril___ datoz.
   answers:
   - dik
   - etik
@@ -89,9 +89,9 @@ exercises:
   - eu: Iruñetik
     es: de Pamplona
   - eu: Madriletik
-    es: de Madrid
+    es: de Madri
   - eu: Nondik nora?
-    es: De onde a aonde?
+    es: De onde para onde?
 - id: ex-nzt-mp
   type: match-pairs
   pairs:
@@ -115,7 +115,7 @@ Se na lição anterior aprendemos **NORA** (aonde você vai), agora vem o seu pa
 |---|---|
 | ***Nondik* zatoz?** | De onde você vem? |
 | ***Nondik* dator?** | De onde ele/ela vem? |
-| ***Nondik* gatoz?** | De onde nós viemos? |
+| ***Nondik* gatoz?** | De onde nós vimos? |
 | ***Nondik* datoz?** | De onde eles/elas vêm? |
 
 > O verbo natural com NONDIK é **etorri** (vir): *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. A pergunta básica que vai iniciar conversas o tempo todo é **Nondik zatoz?**.
@@ -136,22 +136,22 @@ Se na lição anterior aprendemos **NORA** (aonde você vai), agora vem o seu pa
 
 - **Etxetik nator.** — Venho de casa.
 - **Lanetik dator.** — Vem do trabalho.
-- **Eskolatik gatoz.** — Viemos da escola.
+- **Eskolatik gatoz.** — Vimos da escola.
 - **Tabernatik datoz.** — Vêm do bar.
 - **Bilbotik etorri da.** — Veio de Bilbao.
 - **Iruñetik Donostiara doa.** — Vai de Pamplona a Donostia.
 
 ## NORA e NONDIK juntos: nondik nora?
 
-É muito comum combinar ambos em uma única frase: **"de onde a aonde"**.
+É muito comum combinar ambos em uma única frase: **"de onde para onde"**.
 
-- **Hegazkina Bilbotik Madrilera doa.** — O avião vai de Bilbao a Madrid.
+- **Hegazkina Bilbotik Madrilera doa.** — O avião vai de Bilbao a Madri.
 - **Autobusa Iruñetik Tuterara doa.** — O ônibus vai de Pamplona a Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia vai do banco ao supermercado.
 
-A pergunta geral é **Nondik nora?**: "de onde a aonde?".
+A pergunta geral é **Nondik nora?**: "de onde para onde?".
 
-> **Mini-dica:** as três perguntas básicas de lugar são: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (vir). E os três sufixos correspondentes são: **-an / -ra / -tik**. Quase tudo o que você dirá sobre lugares se encaixa neste trio.
+> **Minidica:** as três perguntas básicas de lugar são: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (vir). E os três sufixos correspondentes são: **-an / -ra / -tik**. Quase tudo o que você dirá sobre lugares se encaixa neste trio.
 
 ## Tabela resumo NON / NORA / NONDIK
 
@@ -175,7 +175,7 @@ As três distâncias também têm sua forma NONDIK:
 - **Handik nator.** — Venho de lá.
 - **Hortik aurrera, jo eskuinera.** — Daí em diante, vire à direita.
 
-## Mini-conversa
+## Miniconversa
 
 > — *Aupa, **nondik zatoz**?* — Olá! De onde você vem?
 >

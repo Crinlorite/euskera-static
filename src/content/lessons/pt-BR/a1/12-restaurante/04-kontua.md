@@ -76,7 +76,7 @@ O encerramento da refeição tem seu pequeno roteiro: pedir a conta, pagar e se 
 
 Três maneiras, todas corretas:
 
-| Euskera | Português | Tom |
+| Basco | Português | Tom |
 |---|---|---|
 | **Kontua, mesedez.** | A conta, por favor. | neutro, claro |
 | **Atera kontua, mesedez.** | Me traga a conta, por favor. | neutro |
@@ -91,7 +91,7 @@ Três maneiras, todas corretas:
 
 ## Pagar
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *Txartelaz ordain dezaket?* | Posso pagar com cartão? |
 | *Eskudirutan ordainduko dut.* | Vou pagar em dinheiro. |
@@ -115,7 +115,7 @@ Em Euskal Herria **a gorjeta não é obrigatória**. O habitual:
 - **Zuri! Agur!** — A você! Tchau!
 - **Hurrengora arte!** — Até a próxima!
 
-## Mini-sequência completa
+## Minissequência completa
 
 > — *Aizu, kobratuko al didazu, mesedez?*
 >

@@ -39,21 +39,21 @@ exercises:
   type: flashcards
   cards:
   - eu: dit
-    es: ele/ela me o
+    es: ele/ela... a mim
   - eu: dizut
-    es: eu te o
+    es: eu... a você
   - eu: diozu
-    es: você lho
+    es: você... a ele/ela
   - eu: diot
-    es: eu lho
+    es: eu... a ele/ela
   - eu: dio
-    es: ele/ela lho
+    es: ele/ela... a ele/ela
   - eu: digute
-    es: eles no-lo
+    es: eles/elas... a nós
   - eu: dizugu
-    es: nós te o
+    es: nós... a você
   - eu: diote
-    es: eles lho
+    es: eles/elas... a ele/ela
   - eu: eman
     es: dar
   - eu: esan
@@ -80,7 +80,7 @@ exercises:
   - eu: esan diot
     es: eu lhe disse
   - eu: erakutsi dit
-    es: ele me ensinou
+    es: ele me mostrou isso
 ---
 
 O **NOR-NORI-NORK** é o verbo de **três argumentos**: alguém (NORK) faz algo (NOR) **para alguém** (NORI). Em português, corresponde às construções com pronome duplo — *te dou*, *lhe disse*, *me ensinou*.
@@ -121,11 +121,11 @@ Leia as formas seguindo esta ordem interna:
 
 | Forma | Leitura | Significado |
 |---|---|---|
-| **d-i-zu-t** | "presente + [i] + para você + eu" | eu te o |
-| **d-i-o-t** | "presente + [i] + para ele + eu" | eu lho |
-| **d-i-t** | "presente + [i] + para mim + (ele)" | ele mo |
-| **d-i-o** | "presente + [i] + para ele + (ele)" | ele lho |
-| **d-i-gu-te** | "presente + [i] + para nós + eles" | eles no-lo |
+| **d-i-zu-t** | "presente + [i] + para você + eu" | eu... a você |
+| **d-i-o-t** | "presente + [i] + para ele + eu" | eu... a ele |
+| **d-i-t** | "presente + [i] + para mim + (ele)" | ele... a mim |
+| **d-i-o** | "presente + [i] + para ele + (ele)" | ele... a ele |
+| **d-i-gu-te** | "presente + [i] + para nós + eles" | eles... a nós |
 
 > As marcas de NORI são **-da- (para mim), -zu- (para você), -o- (para ele), -gu- (para nós), -zue- (para vocês), -e- (para eles)**.
 
@@ -135,10 +135,10 @@ Se o objeto for **plural** ("os"), a forma muda. Para o A2, convém reconhecer o
 
 | Objeto singular | Objeto plural | Português |
 |---|---|---|
-| dizut | **dizkizut** | te o / te os |
-| diot | **dizkiot** | lho / lhos |
-| dit | **dizkit** | mo / mos |
-| digute | **dizkigute** | no-lo / no-los |
+| dizut | **dizkizut** | a você (sing. / pl.) |
+| diot | **dizkiot** | a ele/ela (sing. / pl.) |
+| dit | **dizkit** | a mim (sing. / pl.) |
+| digute | **dizkigute** | eles a nós (sing. / pl.) |
 
 > *Eman dizkizut bi liburuak.* — Eu te dei os dois livros.
 
@@ -189,7 +189,7 @@ Compare os três tipos de "dar":
 
 ## Armadilhas frequentes
 
-1. **Não confunda *dut* com *diot*.** *Dut* = NOR-NORK ("o"). *Diot* = NOR-NORI-NORK ("lho"). Se a frase tem um **destinatário** (para alguém), geralmente é NOR-NORI-NORK.
+1. **Não confunda *dut* com *diot*.** *Dut* = NOR-NORK ("o"). *Diot* = NOR-NORI-NORK ("algo a ele/ela"). Se a frase tem um **destinatário** (para alguém), geralmente é NOR-NORI-NORK.
 2. **O destinatário leva -ri/-ei**: *Anboto**ri** esan diot* (para Anboto), não *Anbotok* (que seria o sujeito).
 3. **O sujeito continua levando -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 

@@ -68,7 +68,7 @@ exercises:
   - eu: mendiraino
     es: até o monte
   - eu: etxerantz
-    es: para casa
+    es: em direção a casa
   - eu: lagunarengatik
     es: por (causa do) amigo
   - eu: Bilboko jendea
@@ -128,7 +128,7 @@ Esta lição integradora revisa **quatro novas declinações** que o nível A2 a
 | Em direção ao monte | *mendi**rantz*** |
 | Em direção a casa | *etxe**rantz*** |
 | Em direção ao sul | *hego**rantz*** |
-| Em sua direção | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Em sua direção | *zu**ganantz*** (com pessoas, *-rantz* vai depois de *-gan-*, como em *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Fui em direção a casa.
 >

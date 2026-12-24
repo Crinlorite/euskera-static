@@ -33,7 +33,7 @@ exercises:
   - Porque significa plural
   - É um erro, deveria ser só Mikel
   answer: 1
-  explanation: 'Em euskera, o sujeito dos verbos transitivos leva a marca NORK (-k): Mikel**ek** leu o jornal.'
+  explanation: 'Em basco, o sujeito dos verbos transitivos leva a marca NORK (-k): Mikel**ek** leu o jornal.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
   prompt: "Comi torradas e café no café da manhã = Tostadak eta kafea ___ ___ (preencha: particípio + auxiliar para \"eu\")."
@@ -98,7 +98,7 @@ Para contar o dia, siga este roteiro:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Tradução aproximada:
-> *Hoje acordei às sete da manhã. Logo me levantei e tomei banho. No café da manhã, tomei café com leite e comi torradas. Depois saí de casa e fui andando para o euskaltegi. De manhã, estudei euskera e conversei com colegas.*
+> *Hoje acordei às sete da manhã. Logo me levantei e tomei banho. No café da manhã, tomei café com leite e comi torradas. Depois saí de casa e fui andando para o euskaltegi. De manhã, estudei basco e conversei com colegas.*
 >
 > *Ao meio-dia, voltei para casa. No almoço, comi salada e peixe. Depois, tirei uma soneca.*
 >
@@ -132,6 +132,6 @@ Isto é fundamental: os dois sistemas convivem e muitas vezes se misturam em uma
 >
 > *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normalmente eu tomo café, mas hoje tomei chá.
 
-Saber alternar é a base do nível A1: se você domina as duas formas e os dois auxiliares, já tem a espinha dorsal do euskera oral do dia a dia.
+Saber alternar é a base do nível A1: se você domina as duas formas e os dois auxiliares, já tem a espinha dorsal do basco oral do dia a dia.
 
-> **Para terminar:** a melhor maneira de fixar tudo isto é *contar o seu dia em voz alta toda noite antes de dormir*, durante uma semana. Se faltar uma palavra, procure-a — mas o exercício mental de passar tudo para o euskera é o que automatiza o sistema NOR/NOR-NORK. Aurrera!
+> **Para terminar:** a melhor maneira de fixar tudo isto é *contar o seu dia em voz alta toda noite antes de dormir*, durante uma semana. Se faltar uma palavra, procure-a — mas o exercício mental de passar tudo para o basco é o que automatiza o sistema NOR/NOR-NORK. Aurrera!

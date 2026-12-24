@@ -42,7 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
-  explanation: 'O sufixo *-ero* indica "cada / todo(a)s os/as": *astelehenero* = "todas as segundas-feiras".'
+  explanation: 'O sufixo *-ero* indica "cada / todos os, todas as": *astelehenero* = "todas as segundas-feiras".'
 - id: ex-eg-fc
   type: flashcards
   cards:
@@ -122,7 +122,7 @@ Para datar um evento, adiciona-se `-(e)an` ao dia:
 - *Astelehenean lan egiten dut.* — Eu trabalho na segunda-feira.
 - *Larunbatean afaltzera joango gara.* — No sábado, vamos jantar fora.
 
-## Dizer "toda(s) as X" — sufixo `-ero`
+## Dizer "todas as X" — sufixo `-ero`
 
 Para frequência regular:
 

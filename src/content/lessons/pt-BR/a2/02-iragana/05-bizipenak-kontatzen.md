@@ -37,7 +37,7 @@ exercises:
   prompt: Há um mês fui para Donosti = Duela hilabete Donostira joan ___ .
   answers:
   - nintzen
-  explanation: 'Fato pontual do passado: *partizipioa + nintzen*.'
+  explanation: 'Fato pontual do passado: *particípio + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
@@ -127,7 +127,7 @@ Para conectar o que aconteceu:
 | Então | *Orduan* |
 | Finalmente / no final | *Azkenean* |
 
-## Frases biográficas chave
+## Frases-chave biográficas
 
 Estas estruturas aparecem em qualquer biografia ou relato pessoal:
 
@@ -174,7 +174,7 @@ Uma receita prática para o nível A2:
 
 1. **Contexto temporal**: comece com um marcador (*Duela X urte... / X-ean...*).
 2. **Cena**: descreva no imperfeito como tudo era (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
-3. **Fatos chave**: conecte os pontos da história no burutua (*ezagutu nuen, joan ginen, hasi nintzen...*).
+3. **Fatos-chave**: conecte os pontos da história no burutua (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Conectores**: salpique *lehenengo, gero, ondoren, bitartean, azkenean* para dar fluidez.
 5. **Fechamento**: termine no presente para conectar com o agora (*eta orain... bizi naiz / ari naiz / nago*).
 
@@ -189,6 +189,6 @@ Uma receita prática para o nível A2:
 | Como era sua cidade? | *Nolakoa zen zure herria?* |
 | Por que você se mudou? | *Zergatik aldatu zinen etxez?* |
 
-> **Desafio A2:** escreva sua própria minibiografia em cinco frases misturando o burutua e o ez-burutua. Comece com *jaio nintzen*, continue com a cena da sua infância (*bizi ginen, etxean...*), conecte três fatos chave e termine no presente.
+> **Desafio A2:** escreva sua própria minibiografia em cinco frases misturando o burutua e o ez-burutua. Comece com *jaio nintzen*, continue com a cena da sua infância (*bizi ginen, etxean...*), conecte três fatos-chave e termine no presente.
 
 > **Nota cultural:** as biografias e *bizipen-kontaketak* são um gênero muito frequente no aprendizado de basco para adultos. Quase todos os manuais de nível A2 incluem entrevistas com idosos, escritores, esportistas. É a melhor forma de consolidar o passado e, de quebra, descobrir referências culturais como Bernardo Atxaga, Itziar Ituño ou Mikel Erentxun.

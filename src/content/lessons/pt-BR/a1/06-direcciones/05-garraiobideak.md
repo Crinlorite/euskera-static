@@ -126,7 +126,7 @@ As duas formas (*Nola* e *Zerez*) são válidas e frequentes. *Nola* é mais ger
 Uma frase típica de viagem costuma ter três partes: **de onde + para onde + como**.
 
 - **Iruñetik Donostiara autobusez doa.** — Ele/Ela vai de Pamplona a Donostia de ônibus.
-- **Bilbotik Madrilera trenez gatoz.** — Viemos de Bilbao a Madri de trem.
+- **Bilbotik Madrilera trenez gatoz.** — Vimos de Bilbao a Madri de trem.
 - **Etxetik euskaltegira oinez noa.** — Vou de casa para o euskaltegi a pé.
 
 ## Miniconversa

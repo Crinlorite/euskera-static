@@ -138,4 +138,4 @@ Para dizer **onde está** algo, acrescente o sufixo **`-(e)an`** ao lugar:
 >
 > — *Eskerrik asko!*
 
-> **Dica:** *non* = "onde" em euskera. Qualquer resposta a *non…?* leva um substantivo com sufixo `-(e)an` ou um advérbio de lugar (*hemen*, *hor*, *han* — você os verá na próxima lição).
+> **Dica:** *non* = "onde" em basco. Qualquer resposta a *non…?* leva um substantivo com sufixo `-(e)an` ou um advérbio de lugar (*hemen*, *hor*, *han* — você os verá na próxima lição).

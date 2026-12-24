@@ -74,7 +74,7 @@ O garçom começará com uma destas perguntas:
 
 Para organizar o que você pede, existem três marcadores muito úteis:
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *Hasteko...* | Para começar... |
 | *Bigarrenerako...* | Como prato principal... |

@@ -93,7 +93,7 @@ exercises:
   - eu: organikoa
     es: orgânico
   - eu: pila
-    es: pila
+    es: pilha
   - eu: olioa
     es: óleo
 ---
@@ -158,7 +158,7 @@ Para dizer "X vezes" você usa a fórmula **número + aldiz**:
 | Amarelo | *edukiontzi horia* | plastikoa / plástico |
 | Verde | *edukiontzi berdea* | beira / vidro |
 | Marrom | *edukiontzi marroia* | organikoa / orgânico |
-| Cinza | *edukiontzi grisa* | hondakinak / resto |
+| Cinza | *edukiontzi grisa* | hondakinak / rejeito (lixo comum) |
 
 ## Frases úteis para opinar
 

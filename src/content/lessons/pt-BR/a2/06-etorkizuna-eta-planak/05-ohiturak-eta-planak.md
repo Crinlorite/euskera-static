@@ -42,7 +42,7 @@ exercises:
   explanation: '*Egin ohi nuen* = costumava fazer (ohi + auxiliar no passado). As outras: farei / faço / fiz hoje.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
-  prompt: Costumamos comer na casa da avó = amonaren etxean bazkaldu ___ dugu.
+  prompt: Costumamos almoçar na casa da avó = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
   explanation: 'A palavrinha mágica do hábito, entre o particípio e o auxiliar: bazkaldu **ohi** dugu.'
@@ -60,7 +60,7 @@ exercises:
   - eu: egin ohi dut
     es: costumo fazer
   - eu: bazkaldu ohi dugu
-    es: costumamos comer
+    es: costumamos almoçar
   - eu: etorri ohi da
     es: costuma vir
   - eu: erre ohi nuen
@@ -109,7 +109,7 @@ exercises:
 | Português | Basco |
 |---|---|
 | Costumo ir de bicicleta para o trabalho | *Lanera bizikletaz joan **ohi** naiz* |
-| Costumamos comer na casa da avó | *Amonaren etxean bazkaldu **ohi** dugu* |
+| Costumamos almoçar na casa da avó | *Amonaren etxean bazkaldu **ohi** dugu* |
 | Costuma chegar tarde | *Berandu etorri **ohi** da* |
 | Costumava fumar (não mais) | *Erre **ohi** nuen* |
 
@@ -143,7 +143,7 @@ Duas observações:
 | Ia / costumava ir | *joaten nintzen* / *joan ohi nintzen* | passado habitual |
 | Irei | ***joango naiz*** | **futuro** |
 
-Seis lacunas. Um só verbo. **Todas suas.**
+Seis casas. Um só verbo. **Todas suas.**
 
 ## Mini-texto: antes, agora e amanhã
 

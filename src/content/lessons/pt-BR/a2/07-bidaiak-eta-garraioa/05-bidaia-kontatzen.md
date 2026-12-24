@@ -35,7 +35,7 @@ exercises:
   prompt: Perdemos o trem de volta = itzulerako trena galdu ___.
   answers:
   - genuen
-  explanation: 'NOR-NORK no passado, nós: **genuen**. A anedota clássica de toda viagem que se preze.'
+  explanation: 'NOR-NORK no passado, nós: **genuen**. A história clássica de toda viagem que se preze.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
   prompt: Nós nos divertimos muito = oso ondo pasatu ___.
@@ -106,7 +106,7 @@ Fechamento da unidade sobre viagens: a volta. Porque uma viagem não termina ao 
 
 ## O relato: a estrutura que funciona
 
-**Quando + onde + o que vocês fizeram + uma anedota + o veredito.**
+**Quando + onde + o que vocês fizeram + uma história + o veredito.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
@@ -123,7 +123,7 @@ Repare na mistura de tempos verbais, que você já domina: *joan ginen* (pontual
 | Gente demais | *Jende gehiegi* |
 | Da próxima vez, com você | *Hurrengoan, zurekin* |
 
-## A anedota do desastre (sempre faz sucesso)
+## A história do desastre (sempre faz sucesso)
 
 > *Itzuleran, **trena galdu genuen**. Hurrengoa bi ordu geroago **ateratzen zen**, eta geltokian afaldu **behar izan genuen**: makinako sandwich bat. Orain barre egiten dugu, baina momentuan… ez zen batere barregarria!* 😄
 

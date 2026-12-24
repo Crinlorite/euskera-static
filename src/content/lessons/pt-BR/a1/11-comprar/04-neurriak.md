@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"Um quilo de maçãs" em euskera é…'
+  prompt: '"Um quilo de maçãs" em basco é…'
   options:
   - Sagar bat
   - Kilo bat sagar
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'Em euskera a quantidade vai **antes** e o produto vai sem artigo: *kilo bat sagar*.'
+  explanation: 'Em basco a quantidade vai **antes** e o produto vai sem artigo: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
   prompt: '"Uma dúzia de ovos" se diz…'
@@ -39,7 +39,7 @@ exercises:
   explanation: '*Kilo erdi* — "meio quilo". *Erdi* (meio) vai **DEPOIS** da unidade, ao contrário do português.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Mais" em euskera (para pedir um pouco mais na loja) = ___.'
+  prompt: '"Mais" em basco (para pedir um pouco mais na loja) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -77,13 +77,13 @@ exercises:
     es: suficiente
 ---
 
-Saber pedir quantidades concretas é a diferença entre "uma maçã" e "um quilo de maçãs". O padrão em euskera é muito regular e sempre o mesmo.
+Saber pedir quantidades concretas é a diferença entre "uma maçã" e "um quilo de maçãs". O padrão em basco é muito regular e sempre o mesmo.
 
 ## O padrão básico
 
 > **QUANTIDADE + PRODUTO (sem artigo)**
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *kilo bat sagar* | um quilo de maçãs |
 | *bi kilo tomate* | dois quilos de tomate |
@@ -107,7 +107,7 @@ A ordem é importante:
 
 ## Quantidades aproximadas
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *gehiago* | mais |
 | *gutxiago* | menos |

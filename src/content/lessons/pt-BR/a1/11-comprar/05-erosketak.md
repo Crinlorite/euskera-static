@@ -122,7 +122,7 @@ Uma conversa típica ao planejar:
 >
 > — *Frutak eta barazkiak?* — E as frutas e as verduras?
 >
-> — *Plazan, beti bezala.* — Na praça, como sempre.
+> — *Plazan, beti bezala.* — Na feira, como sempre.
 
 ## Minidiálogo na quitanda
 

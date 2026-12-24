@@ -104,7 +104,7 @@ exercises:
 
 As partes do dia em basco funcionam com dois sufixos-chave: **`-(e)an`** ("em") e **`-(e)ko`** ("de"), dependendo de como você os usa. O bom é que eles se combinam de forma regular com todas as palavras.
 
-## As palavras base
+## As palavras-base
 
 | Basco | Português |
 |---|---|

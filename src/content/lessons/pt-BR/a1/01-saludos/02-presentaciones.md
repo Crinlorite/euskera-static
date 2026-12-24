@@ -44,11 +44,11 @@ exercises:
     es: Eu também estou bem
 ---
 
-Para se apresentar em euskera, basta uma fórmula muito simples: **Ni** (eu) + seu nome + **naiz** (sou).
+Para se apresentar em basco, basta uma fórmula muito simples: **Ni** (eu) + seu nome + **naiz** (sou).
 
 ## O padrão
 
-| Euskera | Português |
+| Basco | Português |
 |---|---|
 | *Ni Egoitz naiz.* | Eu sou Egoitz. |
 | *Ni Maialen naiz.* | Eu sou Maialen. |
@@ -60,7 +60,7 @@ O verbo **izan** ("ser/estar") muda de acordo com a pessoa. Por enquanto, memori
 - *Zu* + **zara** → você é
 - *Hura* + **da** → ele/ela é
 
-> Em euskera não há gênero gramatical no verbo: *Hura da* serve tanto para "ele é" quanto para "ela é". O contexto ou o nome deixa isso claro.
+> Em basco não há gênero gramatical no verbo: *Hura da* serve tanto para "ele é" quanto para "ela é". O contexto ou o nome deixa isso claro.
 
 ## "Tudo bem?"
 

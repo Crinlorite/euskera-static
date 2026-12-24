@@ -123,13 +123,13 @@ Todo o NOR-NORI que você já sabe (*zait, zaio, zaigu…*) continua no comando;
 | Videogames | *bideojokoak* |
 | Costurar / tricotar | *jostea / puntua egitea* |
 
-## Perguntar e exibir
+## Perguntar e se exibir
 
 > ***Zer egitea gustatzen zaizu** denbora librean?* — O que você gosta de fazer no seu tempo livre?
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Qual é o seu hobby favorito?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Meu hobby favorito é cozinhar: todo fim de semana eu provo uma receita nova.
+> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Meu hobby favorito é cozinhar: todo fim de semana eu testo uma receita nova.
 
 ## Três estruturas, três nuances (revisão refinada)
 
