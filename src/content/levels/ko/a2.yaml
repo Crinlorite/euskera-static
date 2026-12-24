@@ -26,13 +26,13 @@ curriculum:
 - id: a2-past-nor-nork
   title: 'ukan 동사의 과거형 — NOR-NORK: nuen, zenuen, zuen, genuen, zenuten, zuten / nituen, zituen'
 - id: a2-past-trinkoak
-  title: '합성 동사의 과거형 (joan/etorri/ibili/eduki/jakin: nindoan, nentorren, nenbilen, neukan, nekien)'
+  title: '통합 동사의 과거형 (joan/etorri/ibili/eduki/jakin: nindoan, nentorren, nenbilen, neukan, nekien)'
 - id: a2-past-time-markers
   title: 완료 과거 시제 표현 (atzo, joan den astean, duela X urte, orduan, gero)
 - id: a2-past-narrative
   title: '경험 이야기하기: 과거 행동 연결하기 (lehenengo... gero... azkenean)'
 - id: a2-past-imperfect
-  title: '과거 미완료: 동사-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
+  title: '미완료 과거: 동사-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
   title: 'burutua/ez-burutua 대조: 단발성 사건 vs 과거의 습관 및 묘사'
 - id: a2-past-progressive
@@ -78,7 +78,7 @@ curriculum:
 - id: a2-relative-en
   title: '-(e)n을 사용한 관계절: ezagutzen dudan gizona, joaten naizen tabernan'
 - id: a2-causal-clauses
-  title: '종속 이유절: -lako (왜냐하면, 접미사), zeren...bait- (책)'
+  title: '종속 이유절: -lako (왜냐하면, 접미사), zeren...bait- (문어체)'
 - id: a2-completive-ela
   title: '-(e)la를 사용한 보문절: uste dut etorriko dela, badakit egia dela'
 - id: a2-future-forms
@@ -128,7 +128,7 @@ curriculum:
 - id: a2-weekend-leisure
   title: 주말 여가 (kontzertua, museoa, erakusketa, sarrera, doan)
 - id: a2-biography
-  title: 인물 소개 (jaio zen, ikasketak egin zituen, ezkondu ziren, hil zen)
+  title: 전기 (jaio zen, ikasketak egin zituen, ezkondu ziren, hil zen)
 - id: a2-indirect-questions
   title: '간접 의문문 (ea + -(e)n: ez dakit etorriko den)'
 - id: a2-time-clauses

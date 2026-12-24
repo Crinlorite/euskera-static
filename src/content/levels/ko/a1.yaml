@@ -28,7 +28,7 @@ curriculum:
 - id: ukan-plural-objects
   title: 'ukan 동사의 복수 목적어: ditut, dituzu, ditu, ...'
 - id: partitive-rik
-  title: 부정관사 목적어 부정문에서의 부분격 -rik
+  title: 불특정 목적어 부정문에서의 부분격 -rik
 - id: gustatzen-zait
   title: '"Gustatzen zait/zaio" — 기호 동사 (NOR-NORI 입문)'
 - id: personal-pronouns
@@ -114,11 +114,11 @@ curriculum:
 - id: spatial-adverbs
   title: 장소 부사 hemen / hor / han 및 지시사 honetan / horretan / hartan
 - id: movement-verbs
-  title: '이동 동사 joan, etorri, ibili (종합형: noa/zoaz, nator/zatoz, nabil/zabiltza)'
+  title: '이동 동사 joan, etorri, ibili (통합형: noa/zoaz, nator/zatoz, nabil/zabiltza)'
 - id: nora-allative
   title: 'NORA 격: -ra (방향, 목적지) — Etxera noa, Bilbora doa'
 - id: nondik-ablative
-  title: 'NONDIK 격: -tik (출발지, 이동의 기원) — Etxetik nator'
+  title: 'NONDIK 격: -tik (출발지, 이동의 기점) — Etxetik nator'
 - id: instrumental-z
   title: 교통수단 및 방법을 나타내는 도구격 -z (oinez, autoz, autobusez, trenez, bizikletaz)
 - id: route-instructions
@@ -162,7 +162,7 @@ curriculum:
 - id: weekly-planning
   title: '주간 계획: 일정, 약속 (Bilera dut, X-rekin geratu)'
 - id: future-koGo
-  title: '가까운 미래: 조사 -ko/-go + 조동사 (joango naiz, ikusiko dut)'
+  title: '가까운 미래: 접미사 -ko/-go + 조동사 (joango naiz, ikusiko dut)'
 - id: time-when
   title: 시간 표현 (bihar, etzi, datorren astean, asteburuan, datorren urtean)
 - id: time-detail
