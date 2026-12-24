@@ -94,7 +94,7 @@ Cuando vas facer la compra n'Euskal Herria, cada productu suel tener la so tiend
 | *okindegia* | panadería | ogia (pan) |
 | *arrandegia* | pescadería | arraina (pescáu) |
 | *fruta-denda* | frutería | frutak, barazkiak |
-| *supermerkatua* | supermarcáu | de todo |
+| *supermerkatua* | supermercáu | de too |
 | *hipermerkatua* | hipermercáu | grandes superficies |
 | *azoka* / *plaza* | mercáu / plaza | dellos puestos |
 
@@ -126,4 +126,4 @@ Pa dir a una tienda usa'l casu **NORA** col sufixu `-ra` (destín):
 - *Harategi**ra** joango naiz.* — Voi dir a la carnicería.
 - *Fruta-denda**ra** joaten naiz astero.* — Voi a la frutería toles selmanes.
 
-> **Nota cultural:** munches families tovía faen les compres estremaes: el pescáu na *arrandegia* del barriu, el pan na *okindegia*, y solo lo demás nel supermarcáu. Ye habitual oyer "*okindegira noa*" como espresión rutinaria.
+> **Nota cultural:** munches families tovía faen les compres estremaes: el pescáu na *arrandegia* del barriu, el pan na *okindegia*, y solo lo demás nel supermercáu. Ye habitual oyer "*okindegira noa*" como espresión rutinaria.

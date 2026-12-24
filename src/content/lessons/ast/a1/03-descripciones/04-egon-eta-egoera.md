@@ -101,7 +101,7 @@ exercises:
     es: tranquilu (agora)
 ---
 
-En vascu hai dos verbos pa "ser" y "tar". Yá conoces **izan** ("ser/tar" pa cualidaes). Agora toca **egon**, que se traduz como "tar" cuando falamos d'**estaos pasaxeros**: cómo ta daquién güei, agora mesmo, nesti momentu.
+N'eusquera hai dos verbos que reparten d'otra manera lo que n'asturianu dicimos con «ser» y «tar». Yá conoces **izan** ("ser/tar" pa cualidaes). Agora toca **egon**, que se traduz como "tar" cuando falamos d'**estaos pasaxeros**: cómo ta daquién güei, agora mesmo, nesti momentu.
 
 ## El paradigma d'egon
 
@@ -162,4 +162,4 @@ Amás d'estaos, **egon** úsase pa dicir **ónde** ta daquién o daqué:
 - *Maialen lanean dago.* — Maialen ta nel trabayu.
 - *Liburuak mahaian daude.* — Los llibros tán na mesa.
 
-> Esto solápase con *izan* de manera curiosa: *Ni ikaslea naiz* ("soi estudiante" = oficiu, cualidá), pero *Ni ikastetxean nago* ("toi na escuela" = allugamientu). Na próxima lleición vemuslo en contraste.
+> Esto solápase con *izan* de manera curiosa: *Ni ikaslea naiz* ("soi estudiante" = oficiu, cualidá), pero *Ni ikastetxean nago* ("toi na escuela" = allugamientu). Na próxima lleición vémoslo en contraste.

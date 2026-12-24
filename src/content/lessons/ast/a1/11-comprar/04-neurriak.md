@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"Un quilu de mazanes" n''euskera ye…'
+  prompt: '"Un quilu de mazanes" n''eusquera ye…'
   options:
   - Sagar bat
   - Kilo bat sagar
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'N''euskera la cantidá va **enantes** y el productu va ensin artículu: *kilo bat sagar*.'
+  explanation: 'N''eusquera la cantidá va **enantes** y el productu va ensin artículu: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
   prompt: '"Una docena de güevos" dizse…'
@@ -39,7 +39,7 @@ exercises:
   explanation: '*Kilo erdi* — "mediu quilu". *Erdi* (mediu) va DETRÁS de la unidá, al revés que n''asturianu.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Más" n''euskera (pa pidir un poco más na tienda) = ___.'
+  prompt: '"Más" n''eusquera (pa pidir un poco más na tienda) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -77,13 +77,13 @@ exercises:
     es: abondo
 ---
 
-Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu de mazanes". El patrón n'euskera ye perregular y siempre'l mesmu.
+Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu de mazanes". El patrón n'eusquera ye perregular y siempre'l mesmu.
 
 ## El patrón básicu
 
 > **CANTIDÁ + PRODUCTU (ensin artículu)**
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *kilo bat sagar* | un quilu de mazanes |
 | *bi kilo tomate* | dos quilos de tomate |
@@ -96,18 +96,18 @@ Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu d
 | *botila bat ardo* | una botella de vinu |
 | *lata bat tomate* | una llata de tomate |
 
-> **Atención:** el productu va **ensin artículu** (*sagar*, non *sagarra*). Esto ye distinto del asturianu y depréndese cola práctica.
+> **Atención:** el productu va **ensin artículu** (*sagar*, non *sagarra*). Esto ye distinto del asturianu y depréndese cola práutica.
 
 ## El númberu enantes, el productu dempués
 
 Ye importante l'orde:
 
-- *Bi kilo sagar* — dos quilos de mazanes (CORRECTO)
+- *Bi kilo sagar* — dos quilos de mazanes (CORREUTO)
 - ~~Sagar bi kilo~~ — nun se diz asina
 
 ## Cantidaes aproximaes
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *gehiago* | más |
 | *gutxiago* | menos |

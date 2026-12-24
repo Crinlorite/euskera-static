@@ -44,23 +44,23 @@ exercises:
     es: Yo tamién bien
 ---
 
-Pa presentase n'euskera abonda una fórmula bien cenciella: **Ni** (yo) + el to nome + **naiz** (soi).
+Pa presentase n'eusquera abonda una fórmula bien cenciella: **Ni** (yo) + el to nome + **naiz** (soi).
 
 ## El patrón
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *Ni Egoitz naiz.* | Soi Egoitz. |
 | *Ni Maialen naiz.* | Soi Maialen. |
 | *Ni Hodei naiz.* | Soi Hodei. |
 
-El verbu **izan** ("ser/tar") camuda según la persona. Por agora memoriza namás trés formes:
+El verbu **izan** ("ser/tar") camuda según la persona. Por agora memoriza namás tres formes:
 
 - *Ni* + **naiz** → yo soi
 - *Zu* + **zara** → tu yes
 - *Hura* + **da** → él/ella ye
 
-> N'euskera nun hai xéneru gramatical nel verbu: *Hura da* val igual pa "él ye" o "ella ye". Acláralo'l contestu o'l nome.
+> N'eusquera nun hai xéneru gramatical nel verbu: *Hura da* val igual pa "él ye" o "ella ye". Acláralo'l contestu o'l nome.
 
 ## "¿Qué tal?"
 

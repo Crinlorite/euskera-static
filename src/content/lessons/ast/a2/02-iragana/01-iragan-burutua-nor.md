@@ -28,7 +28,7 @@ exercises:
   - Güei toi en Bilbao
   - Mañana voi tar en Bilbao
   - Ayeri tuvi en Bilbao
-  - Tuvi en Bilbao
+  - Tengo tao en Bilbao
   answer: 2
   explanation: 'Atzo = ayeri. Egon nintzen = tuvi. Pasáu completu: fechu concretu y zarráu.'
 - id: ex-a2-ir1-fb1
@@ -84,7 +84,7 @@ exercises:
   - eu: Ikasleak ginen
     es: Yéramos estudiantes
   - eu: Bart pozik nengoen
-    es: Anoche taba contentu
+    es: Anuechi taba contentu
   - eu: Zergatik zineten han?
     es: ¿Por qué tabais ellí?
   - eu: Duela urtebete
@@ -93,7 +93,7 @@ exercises:
 
 Yá conoces el **pasáu recién** (*joan naiz*, *jan dut*) d'A1. N'A2 das un pasu decisivu: el **pasáu completu** (*iragan burutua*). Ye l'equivalente al "fui / tuvi / fixi / dixi" qu'uses pa narrar fechos zarraos, alloñaos o yá distantes nel tiempu.
 
-Esta primer lleición céntrase nos verbos NOR: **izan** y **egon** en pasáu. Güeyu: *nintzen, zinen, zen…* ye amás l'auxiliar col que se forma'l pasáu completu de los verbos NOR: **participiu + nintzen** (*joan nintzen* = fui, *etorri zen* = vino, *egon ginen* = tuvimos).
+Esta primer lleición céntrase nos verbos NOR: **izan** y **egon** en pasáu. Güeyu: *nintzen, zinen, zen…* ye amás l'auxiliar col que se forma'l pasáu completu de los verbos NOR: **participiu + nintzen** (*joan nintzen* = fui, *etorri zen* = vieno, *egon ginen* = tuvimos).
 
 ## Pasáu de *izan* (ser)
 
@@ -132,7 +132,7 @@ Igual que en presente, en pasáu caltienes la distinción ente:
 
 ## Marcadores de pasáu completu
 
-Pa que la fras suene a pasáu zarráu, l'eusquera usa marcadores temporales:
+Pa que la frase suene a pasáu zarráu, l'eusquera usa marcadores temporales:
 
 | Asturianu | Eusquera |
 |---|---|

@@ -106,7 +106,7 @@ Esta lleición integra tolo del tema 9: les habitaciones, los muebles, les xeres
 
 ## Axetivos útiles pa describir la casa
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *handia* | grande |
 | *txikia* | pequeña |
@@ -143,7 +143,7 @@ Fai'l to propiu párrafu respondiendo nesti orde:
 
 ## Vocabulariu final
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *etxebizitza* | vivienda |
 | *etxejabea* | propietariu |

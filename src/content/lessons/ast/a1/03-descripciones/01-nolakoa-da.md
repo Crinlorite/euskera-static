@@ -101,9 +101,9 @@ Cuando quies describir cómo ye una persona o una cosa de manera **estable** (f�
 
 ## La entruga
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
-| *Nolakoa zara?* | ¿Cómo yes? (a "tú") |
+| *Nolakoa zara?* | ¿Cómo yes? (a "tu") |
 | *Nolakoa da?* | ¿Cómo ye? (a "él/ella") |
 | *Nolakoak dira?* | ¿Cómo son? (a "ellos") |
 
@@ -123,7 +123,7 @@ L'esquema ye bien regular. L'axetivu lleva siempre la `-a` del artículu:
 
 ## Axetivos básicos d'aspeutu xeneral
 
-| Euskera | Asturianu | Contrariu |
+| Eusquera | Asturianu | Contrariu |
 |---|---|---|
 | *altua* | altu/a | *baxua* (baxu/a) |
 | *handia* | grande | *txikia* (pequeñu/a) |
@@ -135,9 +135,9 @@ L'esquema ye bien regular. L'axetivu lleva siempre la `-a` del artículu:
 
 ## Exemplos n'usu
 
-- *Nire ama altua eta argala da.* — La mi ma ye alta y delgada.
+- *Nire ama altua eta argala da.* — La mio ma ye alta y delgada.
 - *Mikelen anaia gaztea da, baina ni heldua naiz.* — El hermanu de Mikel ye mozu, pero yo soi mayor.
-- *Etxe hau handia da; nire etxea txikia da.* — Esta casa ye grande; la mi casa ye pequeña.
+- *Etxe hau handia da; nire etxea txikia da.* — Esta casa ye grande; la mio casa ye pequeña.
 
 ## Negación ya intensidá
 

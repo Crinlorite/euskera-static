@@ -28,7 +28,7 @@ exercises:
   - Lluvia
   - Vientu fuerte
   - Sol
-  - Nublina
+  - Borrina
   answer: 2
   explanation: '*Eguzkia atera* = salir el sol; en futuru, *aterako da* — mañana va facer sol.'
 - id: ex-a2-et4-mc3
@@ -104,11 +104,11 @@ exercises:
     es: Ta ñubláu
 ---
 
-Nun país onde pue facer sol, llover y volver a salir el sol na mesma mañana, **falar del tiempu ye deporte nacional**. Y tien premiu doble: el vocabulariu del *eguraldia* ye EL terrén perfectu pa prauticar el to futuru recién aprendíu, porque la previsión dizse siempre en *geroaldia*.
+Nun país onde pue facer sol, llover y volver a salir el sol na mesma mañana, **falar del tiempu ye deporte nacional**. Y tien premiu doble: el vocabulariu del *eguraldia* ye EL terrén perfeutu pa prauticar el to futuru recién aprendíu, porque la previsión dizse siempre en *geroaldia*.
 
 ## El vocabulariu básicu
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | El tiempu | *eguraldia* |
 | El sol | *eguzkia* |

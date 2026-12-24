@@ -31,7 +31,7 @@ exercises:
   - Porque voi venir
   - Si voi venir
   answer: 1
-  explanation: '*Hala ere* = sicasí, aun así. Ye un conector adversativu mui útil.'
+  explanation: '*Hala ere* = sicasí, entá asina. Ye un conector adversativu mui útil.'
 - id: ex-a2-de5-fb1
   type: fill-in-blank
   prompt: Toi nerviosu pol exame = Azterketagatik urduri ___ .
@@ -103,7 +103,7 @@ La mayoría de los sentimientos pasaxeros van con *egon* + axetivu o alverbiu n'
 |---|---|
 | Contentu | *Pozik nago* |
 | Murniu | *Triste nago* |
-| Enfadá(u) | *Haserre nago* |
+| Enfadáu | *Haserre nago* |
 | Nerviosu | *Urduri nago* |
 | Sele | *Lasai nago* |
 | Aborrecíu | *Aspertuta nago* |
@@ -115,7 +115,7 @@ La mayoría de los sentimientos pasaxeros van con *egon* + axetivu o alverbiu n'
 
 ## Sentimientos con *izan*: *beldur naiz*
 
-Delllos sentimientos fondos van con *izan*:
+Dellos sentimientos fondos van con *izan*:
 
 | Asturianu | Eusquera |
 |---|---|
@@ -150,7 +150,7 @@ Pa espresar el **cambiu d'estáu** ("ponese nerviosu, contentu, murniu"):
 |---|---|
 | Póngome nerviosu | *Urduri **jartzen naiz*** |
 | Púnxose murniu | *Triste **jarri zen*** |
-| Punximos contentos | *Pozik **jarri ginen*** |
+| Punxímonos contentos | *Pozik **jarri ginen*** |
 | Enfádase por nada | *Edozergatik haserretzen da* |
 
 ## Verbos sicolóxicos frecuentes
@@ -165,7 +165,7 @@ Pa espresar el **cambiu d'estáu** ("ponese nerviosu, contentu, murniu"):
 | *haserretu* | enfadase |
 | *lasaitu* | asosegar |
 | *poztu* | allegrase |
-| *triste jarri* / *atsekabetu* | aponer |
+| *triste jarri* / *atsekabetu* | amurniase / ponese murniu |
 | *kezkatu* | esmolecese |
 
 > *Asko **maite ditut** nire gurasoak.* — Quiero muncho a los mios padres.
@@ -235,11 +235,11 @@ Estes son construcciones qu'apaecen en cualquier exame A2:
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 
-## Trucu p'A2: el "cadarma d'opinión"
+## Trucu p'A2: la "cadarma d'opinión"
 
 Cuando te pidan opinar n'A2, sigue esta plantía:
 
-> **1. Nire ustez**, + opinión (fras normal). O bien: **Uste dut** + opinión + **-(e)la**.
+> **1. Nire ustez**, + opinión (frase normal). O bien: **Uste dut** + opinión + **-(e)la**.
 >
 > **2. Alde batetik**, + razón1 + **-lako**.
 >
@@ -249,6 +249,6 @@ Cuando te pidan opinar n'A2, sigue esta plantía:
 >
 > **5. Beraz**, + conclusión.
 
-Con eso construis un párrafu completu d'A2.
+Con eso construyes un párrafu completu d'A2.
 
-> **Nota cultural:** munchos testos A2 oficiales (carta al editor, foru, redaición d'exame) piden esta estructura argumentativa. Practicala con temes cotidianes: el deporte, la comida, les redes sociales, el trabayu, les fiestes del pueblu.
+> **Nota cultural:** munchos testos A2 oficiales (carta al editor, foru, redaición d'exame) piden esta estructura argumentativa. Prautícala con temes cotidianes: el deporte, la comida, les redes sociales, el trabayu, les fiestes del pueblu.

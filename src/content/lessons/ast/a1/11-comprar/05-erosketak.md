@@ -36,7 +36,7 @@ exercises:
   explanation: 'Cola negación + oxetu indefiníu úsase''l partitivu *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: "\"¿Cuántu ye too?\" = Zenbat da ___?"
+  prompt: "\"¿Cuánto ye too?\" = Zenbat da ___?"
   answers: ["dena", "denera"]
   explanation: "*Dena* significa \"too\"."
 - id: ex-eros-fb2
@@ -71,7 +71,7 @@ exercises:
   - eu: arrandegia
     es: pescadería
   - eu: Zenbat da?
-    es: ¿Cuántu ye?
+    es: ¿Cuánto ye?
   - eu: Hartuko dut
     es: Llévolo
   - eu: Besterik?
@@ -82,7 +82,7 @@ Esta lleición integra lo deprendío na unidá. Vamos montar una **llista de la 
 
 ## La llista de la compra (erosketa-zerrenda)
 
-Enantes de salir, miramos la ñevera (*hozkailua*) y l'armariu (*armairua*). Lo que falta apúntamoslo. Dalgunos productos típicos:
+Enantes de salir, miramos la ñevera (*hozkailua*) y l'armariu (*armairua*). Lo que falta apuntámoslo. Dalgunos productos típicos:
 
 | Categoría | Productos |
 |---|---|
@@ -151,4 +151,4 @@ Una conversación típica al preparala:
 3. **Pagar la compra:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
 4. **Negación con productu:** *Ez dago ...rik* (con partitivu).
 
-> **Nota cultural:** munches families faen les compres "del día" nes tiendes de barriu (fruta-denda, harategia) y van al supermercáu namás pa los productos envasaos. Ye una amiestura mui avezada que se nota especialmente los sábados pela mañana en cualquier pueblu.
+> **Nota cultural:** munches families faen les compres "del día" nes tiendes de barriu (fruta-denda, harategia) y van al supermercáu namás pa los productos envasaos. Ye una mestura mui avezada que se nota especialmente los sábados pela mañana en cualquier pueblu.

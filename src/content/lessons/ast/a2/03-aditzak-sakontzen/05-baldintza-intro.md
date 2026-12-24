@@ -71,7 +71,7 @@ exercises:
   - eu: Bihar euria egiten badu
     es: Si mañana llueve
   - eu: Astia banu
-    es: Si tuviera tiempo
+    es: Si tuviera tiempu
   - eu: Erosiko nuke
     es: Mercaríalo
   - eu: Joango nintzateke
@@ -82,7 +82,7 @@ exercises:
     es: Si tuviéremos
 ---
 
-El **condicional** (*baldintza*) n'eusquera tien delles formes. N'A2 quedamos coles **dos más preseos**:
+El **condicional** (*baldintza*) n'eusquera tien delles formes. N'A2 quedamos coles **dos más útiles**:
 
 1. **Condición real (futuru probable):** *si mañana llueve, nun voi dir*.
 2. **Condición irreal (hipótesis):** *si tuviera perres, mercaría una casa*.
@@ -100,7 +100,7 @@ Pa hipótesis sobre'l **futuru probable** o presente, l'eusquera usa'l prefixu *
 | Si llueve, nun voi dir | *Euria egiten **badu**, ez naiz joango* |
 | Si tienes tiempu, ven | *Astia **baduzu**, etorri* |
 | Si quies, llámame | *Nahi **baduzu**, deitu niri* |
-| Si dalgún día soy ricu… | *Aberatsa **banaiz** noizbait...* |
+| Si dalgún día soi ricu… | *Aberatsa **banaiz** noizbait...* |
 
 ### Formes con *ba-* (presente)
 
@@ -114,7 +114,7 @@ Pa hipótesis sobre'l **futuru probable** o presente, l'eusquera usa'l prefixu *
 | *du* | lo (él) | **badu** (si lo tien) |
 | *dute* | lo (ellos) | **badute** (si lo tienen) |
 
-> **¡Cuidáu!** *Ba-* tamién tien un usu afirmativu: *bai, badator* = "sí, vien". Ye'l contestu lo que lo desambigua: si la fras tien una segunda parte ("...entós..."), ye condicional.
+> **¡Cuidáu!** *Ba-* tamién tien un usu afirmativu: *bai, badator* = "sí, vien". Ye'l contestu lo que lo desambigua: si la frase tien una segunda parte ("...entós..."), ye condicional.
 
 ## Tipu 2: condición irreal — *banintz / banu*
 
@@ -141,7 +141,7 @@ Pa hipótesis irreales o mui pocu probables ("si yo fora...", "si tuviera..."), 
 | guk | **bagenu** | si lo tuviéremos |
 | haiek | **balute** | si lo tuvieren |
 
-> **Memoria primero estes seis**: *banintz, balitz, banu, balu, bagenu, balute*. Son les qu'apaecen en cualquier fras condicional irreal.
+> **Memoriza primero estes seis**: *banintz, balitz, banu, balu, bagenu, balute*. Son les qu'apaecen en cualquier frase condicional irreal.
 
 ## La consecuencia: *-ko/-go + nuke / nintzateke*
 
@@ -167,7 +167,7 @@ El "mercar**ía** / diría / sería" fórmase con **-ko/-go** (la mesma marca qu
 | gu | **ginateke** | —ríemos |
 | haiek | **lirateke** | —ríen |
 
-## Fras modelu
+## Frase modelu
 
 > **baldintza + ondorioa**
 
@@ -191,7 +191,7 @@ El "mercar**ía** / diría / sería" fórmase con **-ko/-go** (la mesma marca qu
 - **Real:** *Astia **baduzu**, lagunduko **dizut**.* — Si tienes tiempu, voi ayudate.
 - **Irreal:** *Astia **bazenu**, lagunduko **zenidake**.* — Si tuvieres tiempu, ayudaríesme.
 
-## Frases feches mui preseos
+## Frases feches mui útiles
 
 | Asturianu | Eusquera |
 |---|---|

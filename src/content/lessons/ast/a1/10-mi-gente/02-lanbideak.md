@@ -50,7 +50,7 @@ exercises:
   type: fill-in-blank
   prompt: "Soi estudiante = Ni ___ naiz."
   answers: ["ikaslea", "ikasle"]
-  explanation: "«Ikaslea» = estudiante. Alcuérdate: n'euskera «soi X» dizse «Ni X-a naiz», col sustantivu + artículu «-a»."
+  explanation: "«Ikaslea» = estudiante. Alcuérdate: n'eusquera «soi X» dizse «Ni X-a naiz», col sustantivu + artículu «-a»."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -104,7 +104,7 @@ Nesta lleición **amplíense** les profesiones que yá visti na unidá de descri
 
 ## Repasu rápidu
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *ikaslea* | estudiante |
 | *irakaslea* | profesor/a |
@@ -115,7 +115,7 @@ Nesta lleición **amplíense** les profesiones que yá visti na unidá de descri
 
 ## Ampliación
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *erizaina* | enfermeru/a |
 | *sukaldaria* | cocineru/a |
@@ -143,7 +143,7 @@ Si te fixes, munches profesiones lleven sufixos típicos:
 - **`-zain`** → «guardián/a de…»: *erizain* (curiador/a d'enfermos = enfermeru/a), *atezaina* (porteru/a).
 - **`-tzaile`** → forma productiva: *saltzailea* (vendedor/a), *suhiltzailea* (bomberu/a).
 
-Saber identificar estos sufixos aídate a **adivinar** profesiones nueves ensin diccionariu.
+Saber identificar estos sufixos ayúdate a **adivinar** profesiones nueves ensin diccionariu.
 
 ## «Ser de profesión X»
 
@@ -169,4 +169,4 @@ Y pa responder sobre ún mesmu o sobre otra persona:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Soi estudiante, pero tamién trabayo de dependiente.
 - *Bera erizaina da, ospitalean lan egiten du.* — Ye enfermeru/a, trabaya nel hospital.
 
-> **Nota:** n'euskera, dicir «soi enfermeru» o «soi enfermera» dizse igual: **erizaina naiz**. Nun hai marques de xéneru nos sustantivos. Acláriase col contestu o col nome de la persona.
+> **Nota:** n'eusquera, dicir «soi enfermeru» o «soi enfermera» dizse igual: **erizaina naiz**. Nun hai marques de xéneru nos sustantivos. Acláriase col contestu o col nome de la persona.

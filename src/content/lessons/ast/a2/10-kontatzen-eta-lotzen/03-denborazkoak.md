@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondoren* (o *eta gero*) tres del participiu = dempués de: bazkaldu ondoren = dempués de comer. Lo contrario: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
-  prompt: 'Escueyi la fras correcta pa «enantes de salir de casa, apaga les lluces»:'
+  prompt: 'Escueyi la frase correuta pa «enantes de salir de casa, apaga les lluces»:'
   options:
   - Etxetik atera ondoren, itzali argiak
   - Etxetik ateratzen zarenean ez itzali
@@ -95,13 +95,13 @@ exercises:
     es: ensin almorzar
 ---
 
-Les tos frases yá saben QUÉ pasó; esta lleición enséñate a dicir **CUÁNDO** con precisión de reloxeru: *cuando llegué*, *antes de salir*, *dempués de comer*, *mientres dormíes*. Tres pieces y les combinaciones salen soles.
+Les tos frases yá saben QUÉ pasó; esta lleición enséñate a dicir **CUÁNDO** con precisión de reloxeru: *cuando llegué*, *enantes de salir*, *dempués de comer*, *mientres dormíes*. Tres pieces y les combinaciones salen soles.
 
 ## Pieza 1: -NEAN (cuando)
 
 Móntase sobre la **-n** qu'aprendisti ayeri nes *zehar-galderak* (¿ves cómo encaxa too?):
 
-| Directa | Con «cuando» |
+| Direuta | Con «cuando» |
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — cuando llego |
 | *iritsi nintzen* | *iritsi nintzen**ean*** — cuando llegué |
@@ -136,7 +136,7 @@ Móntase sobre la **-n** qu'aprendisti ayeri nes *zehar-galderak* (¿ves cómo e
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mientres te prepares, yo voi sacando'l coche.
 
-## La rutina, agora con cordures
+## La rutina, agora con costures
 
 > *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 

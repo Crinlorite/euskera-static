@@ -99,7 +99,7 @@ exercises:
     es: Llegamos a tiempu
 ---
 
-Segunda parada: **mercar el billete y non perder el tren**. Equí recicles dos armes del A1 — *zenbat balio du?* (precios) y les hores — y pónesles a trabayar na taquilla.
+Segunda parada: **mercar el billete y nun perder el tren**. Equí recicles dos armes del A1 — *zenbat balio du?* (precios) y les hores — y pónesles a trabayar na taquilla.
 
 ## Na taquilla
 

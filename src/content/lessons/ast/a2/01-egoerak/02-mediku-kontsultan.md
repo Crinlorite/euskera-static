@@ -84,7 +84,7 @@ Variantes:
 
 ## Frecuencia con -**ero** / -**ro**
 
-Pa indicar "cada + unidá de tiempu", l'eusquera añede al sustantivu de tiempu'l sufixu **-ero** (**-ro** si acaba en *-a*, *-e* o *-i*). Si hai un númberu delantre nun s'usa'l sufixu: dizse *X orduan behin* ("una vez cada X hores"):
+Pa indicar "cada + unidá de tiempu", l'eusquera añade al sustantivu de tiempu'l sufixu **-ero** (**-ro** si acaba en *-a*, *-e* o *-i*). Si hai un númberu delantre nun s'usa'l sufixu: dizse *X orduan behin* ("una vez cada X hores"):
 
 | Asturianu | Eusquera |
 |---|---|
@@ -137,7 +137,7 @@ Pa responder cómo t'atopes:
 ## Frases clave pa memorizar
 
 - *Hitzordua eskatu nahi dut.* — Quiero pidir cita.
-- *Min handia daukat hemen.* — Dueleme muncho equí.
+- *Min handia daukat hemen.* — Duéleme muncho equí.
 - *Duela bi egun hasi zen.* — Empezó hai dos díes.
 - *Errezeta emango dizut.* — Voi da-y receta.
 - *Errezetarik gabe saltzen al duzue?* — ¿Véndenlo ensin receta?

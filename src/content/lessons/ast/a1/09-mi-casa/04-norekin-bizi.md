@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: El sufixu -rekin (sociativu) significa…
   options:
-  - hacia
+  - escontra
   - dende
   - con
   - ensin

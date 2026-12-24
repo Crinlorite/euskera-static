@@ -51,7 +51,7 @@ exercises:
   - eu: eztula
     es: tos
   - eu: doministikua
-    es: espiríu
+    es: espirriu
   - eu: marranta
     es: ronquera / catarru
   - eu: katarroa
@@ -75,9 +75,9 @@ exercises:
   - eu: errezeta
     es: la receta
   - eu: sendagaia / botika
-    es: el melecamentu
+    es: el medicamentu
   - eu: pilula
-    es: pastiya
+    es: pastilla
   - eu: txertoa
     es: la vacuna
 - id: ex-a2-eg1-mp
@@ -99,12 +99,12 @@ exercises:
 
 A2 ábrete la puerta a falar de cómo te sientes físicamente: cuándo tas malu, qué te duel y qué te mandó'l médicu. La estructura básica que yá conoces d'A1 (*mina daukat*) amplíase con vocabulariu específicu, profesionales sanitarios y diálogos de consulta.
 
-## Cómo dicir "to malu"
+## Cómo dicir "toi malu"
 
 N'eusquera tienes delles formes frecuentes:
 
-- **Gaixorik nago.** — To malu/a. (estáu puntual, con *egon*)
-- **Ez nago ondo.** — Nun to bien.
+- **Gaixorik nago.** — Toi malu/a. (estáu puntual, con *egon*)
+- **Ez nago ondo.** — Nun toi bien.
 - **Min hartu dut.** — Fíxime dañu.
 - **Gaixotu egin naiz.** — Púseme malu (verbu intransitivu, *naiz*).
 
@@ -114,13 +114,13 @@ N'eusquera tienes delles formes frecuentes:
 
 Como n'A1, los síntomes constrúyense con *eduki* (tener):
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | Tengo fiebre | *Sukarra **daukat*** |
 | Tengo tos | *Eztula **daukat*** |
 | Tengo catarru | *Katarroa **daukat*** |
 | Tengo gripe | *Gripea **daukat*** |
-| To mareáu/ada | *Zorabiatuta nago* |
+| Toi mareáu/ada | *Zorabiatuta nago* |
 | Tengo basca | *Goragalea **daukat*** |
 
 ## Dolor: *mina*
@@ -129,7 +129,7 @@ El **dolor** ye un sustantivu n'eusquera (*mina*) y combínase cola parte del cu
 
 > **parte del cuerpu + -ko + mina + daukat**
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | Duéleme la cabeza | *Buruko mina daukat* |
 | Duéleme'l gargüelu | *Eztarriko mina daukat* |
@@ -144,18 +144,18 @@ Otra forma mui frecuente, sobremanera cuando daqué te duel "agora mesmo":
 
 ## Na consulta
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | ¿Qué te pasa? / ¿Qué tienes? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | ¿Dende cuándo? | *Noiztik?* |
 | ¿Duélete? | *Min ematen dizu?* |
-| Toma una pastiya cada ocho hores | *Hartu pilula bat zortzi orduan behin* |
+| Toma una pastilla cada ocho hores | *Hartu pilula bat zortzi orduan behin* |
 | Descansa | *Hartu atseden* |
 | Vuelvi dientro d'una selmana | *Itzuli astebete barru* |
 
 ## Profesionales y llugares
 
-| Llugar / Persona | Euskera |
+| Llugar / Persona | Eusquera |
 |---|---|
 | El centru de salú | *anbulatorioa* |
 | L'hospital | *ospitalea* |

@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: Son les cinco y media. ¿Cómo lo dices n'euskera?
+  prompt: Son les cinco y media. ¿Cómo lo dices n'eusquera?
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
@@ -23,14 +23,14 @@ exercises:
   explanation: 'Pa "y media" úsase "eta erdiak" (lliteralmente "y medies"; el plural va equí). El númberu va ensin "-ak" enantes de "eta erdiak": "bost eta erdiak".'
 - id: ex-02-ee-mc2
   type: multiple-choice
-  prompt: Son les trés y cuartu. ¿Cómo lo dices?
+  prompt: Son les tres y cuartu. ¿Cómo lo dices?
   options:
   - Hiruak eta laurden
   - Hiruak eta laurdenak dira
   - Hirurak eta laurden dira
   - Laurden eta hirurak dira
   answer: 2
-  explanation: '"Eta laurden" significa "y cuartu"; la hora va en plural, y *hiru* fai *hirurak* (non *hiruak*): *Hirurak eta laurden dira*. Tamién ye correcto *hiru eta laurdenak*, col plural namás en *laurdenak*.'
+  explanation: '"Eta laurden" significa "y cuartu"; la hora va en plural, y *hiru* fai *hirurak* (non *hiruak*): *Hirurak eta laurden dira*. Tamién ye correuto *hiru eta laurdenak*, col plural namás en *laurdenak*.'
 - id: ex-02-ee-mc3
   type: multiple-choice
   prompt: Son les nueve menos cuartu. ¿Cómo lo dices?
@@ -40,13 +40,13 @@ exercises:
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'N''euskera "menos" dizse "gutxi" y va detrás. Lliteral: "les nueves cuartu menos".'
+  explanation: 'N''eusquera "menos" dizse "gutxi" y va detrás. Lliteral: "les nueves cuartu menos".'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: Son les siete y cinco = Zazpiak eta ___ dira.
   answers:
   - bost
-  explanation: Los minutos pasaos dicen con "eta + númberu". Cinco = bost.
+  explanation: Los minutos pasaos dícense con "eta + númberu". Cinco = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
   prompt: Son les cuatro menos diez = Laurak hamar ___ dira.
@@ -66,7 +66,7 @@ exercises:
   - eu: gutxi
     es: menos (nes espresiones de hora)
   - eu: Hirurak eta laurden dira
-    es: Son les trés y cuartu
+    es: Son les tres y cuartu
   - eu: Bederatziak laurden gutxi dira
     es: Son les nueve menos cuartu
   - eu: Hamarrak eta hamar dira
@@ -77,13 +77,13 @@ exercises:
     es: Son les seis y media
 ---
 
-Pa los minutos n'euskera hai trés construcciones que dominen casi too: **eta erdiak** (y media), **eta laurden** (y cuartu) y **gutxi** (menos). El truco ta en saber ónde se pon cada cosa.
+Pa los minutos n'eusquera hai tres construcciones que dominen casi too: **eta erdiak** (y media), **eta laurden** (y cuartu) y **gutxi** (menos). El trucu ta en saber ónde se pon cada cosa.
 
 ## "Y media" — el casu especial
 
 A diferencia del restu, con "y media" el plural nun va na hora sinón na pallabra "media": el númberu queda ensin *-ak* y ye *erdiak* la que lleva'l plural. El verbu sigue en plural (*dira*), tamién a la una y media:
 
-| Hora | Euskera |
+| Hora | Eusquera |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -96,9 +96,9 @@ A diferencia del restu, con "y media" el plural nun va na hora sinón na pallabr
 
 ## "Y cuartu" y minutos pasaos
 
-Cuando pasaron minutos de la hora exacta uses la fórmula **HORA-ak eta MINUTOS**:
+Cuando pasaron minutos de la hora exauta uses la fórmula **HORA-ak eta MINUTOS**:
 
-| Hora | Euskera |
+| Hora | Eusquera |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ Cuando pasaron minutos de la hora exacta uses la fórmula **HORA-ak eta MINUTOS*
 
 A partir de la media p'alantre, falamos en función de la hora siguiente cola pallabra **gutxi** ("menos"). L'orde ye: **HORA-ak + MINUTOS + gutxi**.
 
-| Hora | Euskera |
+| Hora | Eusquera |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |

@@ -31,7 +31,7 @@ exercises:
     - "Pasáu recién (joan naiz)"
     - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
-  explanation: "La escena, la descripción y los vezos van n'imperfectu. Les aiciones puntuales que faen avanzar la historia van en burutua."
+  explanation: "La escena, la descripción y los vezos van n'imperfeutu. Les aiciones puntuales que faen avanzar la historia van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: Fai un mes fui a Donosti = Duela hilabete Donostira joan ___ .
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: conocer (a daquién)
   - eu: oroitzapen
-    es: alcuerdo
+    es: alcuerdu
   - eu: bidaiatu
     es: viaxar
   - eu: ezkondu
@@ -88,7 +88,7 @@ exercises:
     es: dexó'l trabayu
 ---
 
-Esta lleición ye **integradora**: combina pasáu completu, imperfectu y aspeutu progresivu pa qu'apriendas a **cuntar una esperiencia** cola coreografía de tiempos qu'usa l'eusquera.
+Esta lleición ye **integradora**: combina pasáu completu, imperfeutu y aspeutu progresivu pa qu'apriendas a **cuntar una esperiencia** cola coreografía de tiempos qu'usa l'eusquera.
 
 Lo que yá tienes:
 
@@ -105,8 +105,8 @@ Una narración típica en pasáu amesta tiempos según la función:
 
 | Función | Tiempu | Exemplu |
 |---|---|---|
-| Marcu temporal y espacial | imperfectu | *Garai hartan Bilbon **bizi ginen*** |
-| Cómo yera / cómo taba | imperfectu | *Iluna **zen** kalea* |
+| Marcu temporal y espacial | imperfeutu | *Garai hartan Bilbon **bizi ginen*** |
+| Cómo yera / cómo taba | imperfeutu | *Iluna **zen** kalea* |
 | Qué pasó (puntual) | burutua | *Bat-batean atea **jo zuten*** |
 | Aición en cursu | ari nintzen / sintéticu | *Afaria **prestatzen ari nintzen*** |
 | Resultáu | burutua | *Eta gauza guztiak **gertatu ziren*** |
@@ -173,9 +173,9 @@ Fíxate na coreografía:
 Una receta práutica p'A2:
 
 1. **Marcu temporal**: empieza con un marcador (*Duela X urte... / X-ean...*).
-2. **Escena**: describe n'imperfectu cómo yera too (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
+2. **Escena**: describe n'imperfeutu cómo yera too (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fechos clave**: encadena en burutua los puntos de la historia (*ezagutu nuen, joan ginen, hasi nintzen...*).
-4. **Coneutores**: chiscónalo con *lehenengo, gero, ondoren, bitartean, azkenean* por que fluya.
+4. **Coneutores**: chíscalo con *lehenengo, gero, ondoren, bitartean, azkenean* pa que fluya.
 5. **Zarru**: termina en presente pa coneutar col agora (*eta orain... bizi naiz / ari naiz / nago*).
 
 ## Entrugues pa entrevistar a daquién

@@ -69,7 +69,7 @@ exercises:
   - eu: hurrengo egunean
     es: al día siguiente
   - eu: laster
-    es: priesa
+    es: llueu
   - eu: aurten
     es: esti añu
   - eu: asteburuan
@@ -114,7 +114,7 @@ Yá sabes construyir el futuru. Agora toca **usalo pa lo que val de verdá nel d
 | La selmana que vien | *datorren astean* |
 | El mes que vien | *datorren hilean* |
 | L'añu que vien | *datorren urtean* |
-| Priesa | *laster* |
+| Llueu | *laster* |
 | De vacaciones | *oporretan* |
 
 > **Simetría útil:** *atzo ↔ bihar* (ayeri ↔ mañana) y *herenegun ↔ etzi* (antayeri ↔ pasao mañana). *Joan den astean* (la selmana pasada, la que se foi) ↔ *datorren astean* (la que vien). L'eusquera dizlo lliteralmente: **joan** = dise, **etorri (dator)** = venir.
@@ -138,7 +138,7 @@ Y les sos respuestes típiques:
 | Tengo ganes de dir | *Joateko **gogoa daukat*** | ganes |
 | Pienso dir | *Joateko **asmotan nabil*** | ando cola idea |
 
-La estructura común: **verbo + -t(z)eko + sustantivu (asmoa/gogoa)**. Con lo que yá sabes de *-tzeko* (finalidá), esto sálete solo.
+La estructura común: **verbu + -t(z)eko + sustantivu (asmoa/gogoa)**. Con lo que yá sabes de *-tzeko* (finalidá), esto sálete solo.
 
 ## Exemplos en contestu
 
@@ -146,7 +146,7 @@ La estructura común: **verbo + -t(z)eko + sustantivu (asmoa/gogoa)**. Con lo qu
 >
 > *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — Esti añu nun vamos coyer vacaciones; vamos aforrar y el branu que vien vamos conocer Grecia.
 >
-> *Laster **jakingo dugu** emaitza.* — Priesa vamos saber la resultancia.
+> *Laster **jakingo dugu** emaitza.* — Llueu vamos saber la resultancia.
 
 ## Diálogu
 

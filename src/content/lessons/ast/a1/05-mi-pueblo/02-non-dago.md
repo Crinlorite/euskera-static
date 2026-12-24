@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nd-mc1
   type: multiple-choice
-  prompt: ¿Cómo se diz "El bar ta na cai"?
+  prompt: ¿Cómo se diz "El chigre ta na cai"?
   options:
   - Taberna kalea dago
   - Taberna kalean dago
@@ -24,16 +24,16 @@ exercises:
   explanation: 'Pa "en + llugar" amestamos -an a la pallabra: kale + an = kalean ("na cai").'
 - id: ex-nd-fb1
   type: fill-in-blank
-  prompt: Donostia + locativu (en Donostia) = Donostia___.
+  prompt: Donostia + llocativu (en Donostia) = Donostia___.
   answers:
   - n
   explanation: 'Les pallabres acabaes en -a orgánica namái amiesten -n: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
-  prompt: Madril (Madrid) + locativu = Madril___.
+  prompt: Madril (Madrid) + llocativu = Madril___.
   answers:
   - en
-  explanation: 'Tres consonante final, el locativu intercala -e-: Madril → Madrilen.'
+  explanation: 'Tres consonante final, el llocativu intercala -e-: Madril → Madrilen.'
 - id: ex-nd-fb3
   type: fill-in-blank
   prompt: 'Entruga: "¿Ónde ta la farmacia?" = ___ dago botika?'
@@ -68,7 +68,7 @@ exercises:
   - eu: euskaltegian
     es: nel euskaltegi
   - eu: tabernan
-    es: nel bar
+    es: nel chigre
   - eu: parkean
     es: nel parque
   - eu: Bilbon
@@ -98,7 +98,7 @@ Pa entrugar **¿ónde ta…?** usamos:
 - **Non zaude?** — ¿Ónde tas (tu)?
 - **Non nago?** — ¿Ónde toi?
 
-El verbu ye **egon** ("tar"), que yá viesti nos saludos. Alcuérdate de les formes:
+El verbu ye **egon** ("tar"), que yá visti nos saludos. Alcuérdate de les formes:
 
 | Persona | Forma |
 |---|---|
@@ -116,7 +116,7 @@ Pa dicir **ónde ta** daqué, amiesta'l sufixu **`-(e)an`** al llugar:
 | Final del llugar | Patrón | Exemplu |
 |---|---|---|
 | -a (orgánica, como *Donostia*) | + n | Donostia → **Donostian** |
-| Vocal ensin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nombres comunes) / + n (nombres propios) | mendi → **mendian**; Bilbo → **Bilbon** |
+| Vocal ensin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nomes comunes) / + n (nomes propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonante (*Madril*, *lur*) | + en (nomes propios) / + ean (nomes comunes) | Madril → **Madrilen**; lur → **lurrean** |
 
 > Avisu pa pallabres como *kale* (cai): cuando lleven l'artículu *kalea* ("la cai"), quítase la `-a` del artículu enantes d'amestar el sufixu: *kalea* → *kale-an* = **kalean** ("na cai").
@@ -126,7 +126,7 @@ Pa dicir **ónde ta** daqué, amiesta'l sufixu **`-(e)an`** al llugar:
 - **Botika kalean dago.** — La farmacia ta na cai.
 - **Liburuak mahaian daude.** — Los llibros tán na mesa.
 - **Ikaslea ikasgelan dago.** — L'alumnu ta na aula.
-- **Aita tabernan dago.** — Pá ta nel bar.
+- **Aita tabernan dago.** — Pá ta nel chigre.
 - **Ni euskaltegian nago.** — Yo toi nel euskaltegi.
 - **Bilbo Bizkaian dago.** — Bilbao ta en Bizkaia.
 
@@ -138,4 +138,4 @@ Pa dicir **ónde ta** daqué, amiesta'l sufixu **`-(e)an`** al llugar:
 >
 > — *Eskerrik asko!*
 
-> **Trucu:** *non* = "ónde" n'euskera. Cualquier rempuesta a *non…?* lleva un sustantivu con sufixu `-(e)an` o un alverbiu de llugar (*hemen*, *hor*, *han* — vaslos ver na lleición siguiente).
+> **Trucu:** *non* = "ónde" n'eusquera. Cualquier rempuesta a *non…?* lleva un sustantivu con sufixu `-(e)an` o un alverbiu de llugar (*hemen*, *hor*, *han* — vaslos ver na lleición siguiente).

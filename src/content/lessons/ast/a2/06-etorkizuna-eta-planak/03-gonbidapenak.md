@@ -19,7 +19,7 @@ exercises:
   - Dar les gracies
   - Convidar a daquién
   answer: 3
-  explanation: '*Nahi duzu…?* (¿quies…?) + verbu ye la invitación más directa: ¿quies cenar conmigo?'
+  explanation: '*Nahi duzu…?* (¿quies…?) + verbu ye la invitación más direuta: ¿quies cenar conmigo?'
 - id: ex-a2-et3-mc2
   type: multiple-choice
   prompt: ¿Cuál d'estes respuestes ACEPTA'l plan?
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondo iruditzen zait* = paréceme bien. Les otres refuguen o aplacen: nun puedo / otru día / nun me presta nada.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"¿Por qué non vamos al monte?" (proponiendo un plan) = …'
+  prompt: '"¿Por qué nun vamos al monte?" (proponiendo un plan) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?
@@ -101,15 +101,15 @@ exercises:
     es: A la cena convido yo
 ---
 
-Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **convidar, proponer planes, quedar y responder** — que sí, que non, que otru día. Esta lleición ye puro músculu conversacional.
+Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **convidar, proponer planes, quedar y responder** — que sí, que non, que otru día. Esta lleición ye puru músculu conversacional.
 
 ## Convidar y proponer
 
 | Asturianu | Eusquera |
 |---|---|
 | ¿Quies cenar conmigo? | *Nirekin afaldu **nahi duzu**?* |
-| ¿Por qué non vamos al cine? | ***Zergatik ez** goaz zinemara?* |
-| ¿Prestate un café? | *Kafe bat **hartuko dugu**?* |
+| ¿Por qué nun vamos al cine? | ***Zergatik ez** goaz zinemara?* |
+| ¿Préstate un café? | *Kafe bat **hartuko dugu**?* |
 | Convídote | ***Gonbidatzen zaitut*** |
 | Convido yo (pago yo) | ***Nire kontu*** |
 

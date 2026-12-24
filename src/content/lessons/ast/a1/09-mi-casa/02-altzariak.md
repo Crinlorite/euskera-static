@@ -103,7 +103,7 @@ Cada cuartu tien el so mobiliariu. La pallabra xeneral pa "mueble" ye **altzaria
 
 ## Egongelan — Na sala
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *sofa* | sofá |
 | *besaulkia* | sillón / butaca |
@@ -116,7 +116,7 @@ Cada cuartu tien el so mobiliariu. La pallabra xeneral pa "mueble" ye **altzaria
 
 ## Logelan — Nel cuartu
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *ohea* | cama |
 | *gau-mahaia* | mesina de nueche |
@@ -127,20 +127,20 @@ Cada cuartu tien el so mobiliariu. La pallabra xeneral pa "mueble" ye **altzaria
 
 ## Sukaldean — Na cocina
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *hozkailua* | nevera |
 | *labea* | fornu |
 | *mikrouhina* | microondes |
 | *garbigailua* | llavadora |
-| *ontzi-garbigailua* | llavavaxíes |
+| *ontzi-garbigailua* | llavavaxelles |
 | *zartagina* | sartén |
 | *edalontzia* | vasu |
 | *koilara / sardexka / labana* | cuyar / tenedor / cuchiellu |
 
 ## Komunean — Nel bañu
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *dutxa* | ducha |
 | *bainuontzia* | bañera |
@@ -157,4 +157,4 @@ Recuerda lo que yá sabes de **ukan** (tener) y aplícalo:
 - *Egongelan bi besaulki ditugu.* — Na sala tenemos dos sillones.
 - *Logelan ez dut posterrik.* — Nel cuartu nun tengo pósters. *(negación con `-rik`)*
 
-> **Nota:** *garbigailua* (llavadora) y *ontzi-garbigailua* (llavavaxíes) comparten el raigañu *garbi-* (llimpiar). Ye un bon exemplu de cómo l'euskera constrúi pallabres compuestes mui tresparentes.
+> **Nota:** *garbigailua* (llavadora) y *ontzi-garbigailua* (llavavaxelles) comparten el raigañu *garbi-* (llimpiar). Ye un bon exemplu de cómo l'eusquera constrúi pallabres compuestes mui tresparentes.

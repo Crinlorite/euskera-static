@@ -110,7 +110,7 @@ Pa "tanto como" con sustantivu o cantidá:
 | Asturianu | Eusquera |
 |---|---|
 | Tanto como tu | *Zuk **adina*** / *Zuk **beste*** |
-| Tantos perres como yo | *Nik **adina** diru* |
+| Tantes perres como yo | *Nik **adina** diru* |
 | Tantos años como Anboto | *Anbotok **adina** urte* |
 
 > *Zuk adina urte ditut.* — Tengo tantos años como tu.
@@ -157,7 +157,7 @@ Pa "el más..." añades **-en** al axetivu o alverbiu + l'artículu **-a**:
 
 ## Superlativu + grupu: *-etan / -etako*
 
-Cuando indiques **dientro de qué grupu**, uses el casu locativu o'l xenitivu:
+Cuando indiques **dientro de qué grupu**, uses el casu llocativu o'l xenitivu:
 
 | Asturianu | Eusquera |
 |---|---|

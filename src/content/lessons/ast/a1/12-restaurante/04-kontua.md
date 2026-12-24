@@ -30,7 +30,7 @@ exercises:
   - ¿Ties cambiu?
   - ¿Quies más?
   answer: 1
-  explanation: '*Kobratu* — cobrar; *al* — partícula d''entruga; *didazu* — "(tú) me/a mí". Forma cortés.'
+  explanation: '*Kobratu* — cobrar; *al* — partícula d''entruga; *didazu* — "(tú) me/a min". Forma cortés.'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"¿Puedo pagar con tarxeta?\" = Txartelaz ___ dezaket?"
@@ -76,13 +76,13 @@ El zarru de la comida tien el so pequeñu guión: pidir la cuenta, pagar y despi
 
 Tres maneres, toes correutes:
 
-| Euskera | Asturianu | Tonu |
+| Eusquera | Asturianu | Tonu |
 |---|---|---|
 | **Kontua, mesedez.** | La cuenta, por favor. | neutru, claru |
 | **Atera kontua, mesedez.** | Ponme la cuenta, por favor. | neutru |
 | **Kobratuko al didazu?** | ¿Cóbresme? | cortés (futuru) |
 
-`Kobratuko al didazu?` óyese permucho en bares y restoranes informales. *Al* ye partícula de pregunta y *didazu* ye "(tú a) mí" (NOR-NORI-NORK).
+`Kobratuko al didazu?` óyese permuncho en chigres y restoranes informales. *Al* ye partícula de pregunta y *didazu* ye "(tú a) min" (NOR-NORI-NORK).
 
 ## El preciu total
 
@@ -91,7 +91,7 @@ Tres maneres, toes correutes:
 
 ## Pagar
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *Txartelaz ordain dezaket?* | ¿Puedo pagar con tarxeta? |
 | *Eskudirutan ordainduko dut.* | Pagaré n'efeutivu. |
@@ -105,7 +105,7 @@ Tres maneres, toes correutes:
 
 N'Euskal Herria **la propina nun ye obligatoria**. Lo avezao:
 
-- En bares y comíes informales: dexar les monedes sueltes del cambiu (50 céntimos a 1 euro).
+- En chigres y comíes informales: dexar les monedes sueltes del cambiu (50 céntimos a 1 euro).
 - En restoranes con cuenta más alta: 1-2 euros per persona si te prestó.
 - Enxamás fai falta el típicu 10% al estilu d'otros países.
 
@@ -129,4 +129,4 @@ N'Euskal Herria **la propina nun ye obligatoria**. Lo avezao:
 >
 > — *Zuri! Agur!*
 
-> **Nota cultural:** dexar la moneda del café como pequeña propina al camareru ye un xestu bastante estendíu en bares vascos, sobre too si te quedes un cachu a charrar. Nun s'espera, pero agradezse.
+> **Nota cultural:** dexar la moneda del café como pequeña propina al camareru ye un xestu bastante estendíu en chigres vascos, sobre too si te quedes un cachu a charrar. Nun s'espera, pero agradezse.

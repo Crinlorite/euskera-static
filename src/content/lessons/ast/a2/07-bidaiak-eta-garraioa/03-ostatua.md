@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" pide…'
   options:
-  - Una habitación individual ensin déjeuner
-  - Una habitación doble con déjeuner incluyíu
+  - Una habitación individual ensin almuerzu
+  - Una habitación doble con almuerzu incluyíu
   - Dos habitaciones individuales
-  - Una mesa pa dos con déjeuner
+  - Una mesa pa dos con almuerzu
   answer: 1
-  explanation: '*Gela bikoitza* = habitación doble; *gosaria barne* = déjeuner incluyíu. *Nahi nuke* = quixera (la forma educada que yá conoces).'
+  explanation: '*Gela bikoitza* = habitación doble; *gosaria barne* = almuerzu incluyíu. *Nahi nuke* = quixera (la forma educada que yá conoces).'
 - id: ex-a2-bi3-mc2
   type: multiple-choice
   prompt: ¿Ónde recueyes la llave al llegar al hotel?
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Harrera* = la receición (de *hartu*, recibir). Les otres: piscina, cocina y ascensor.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: "Fice una reserva pa dos nueches = bi gautarako ___ egin dut."
+  prompt: "Fixi una reserva pa dos nueches = bi gautarako ___ egin dut."
   answers: ["erreserba"]
   explanation: "*Erreserba egin* = facer una reserva. *Bi gautarako* = pa dos nueches (destinativu: con *bi*, *gau* va n'indefiníu, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
@@ -63,7 +63,7 @@ exercises:
   - eu: giltza
     es: la llave
   - eu: gosaria barne
-    es: déjeuner incluyíu
+    es: almuerzu incluyíu
   - eu: gau baterako
     es: pa una nueche
   - eu: bista ederra
@@ -82,7 +82,7 @@ exercises:
   - eu: Hemen duzu giltza
     es: Equí tien la llave
   - eu: Zer ordutan da gosaria?
-    es: ¿A qué hora ye'l déjeuner?
+    es: ¿A qué hora ye l'almuerzu?
   - eu: Bista ederra du gelak
     es: L'habitación tien bones vistes
   - eu: Wifia doan da
@@ -93,7 +93,7 @@ Yá sabes llegar; agora toca **dormir**. Del hotel a la casa rural (*landetxea* 
 
 ## Ónde dormir
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | L'hotel | *hotela* |
 | La pensión | *pentsioa* |
@@ -129,12 +129,12 @@ La pieza gramatical de la lleición ye'l **destinativu -rako / -etarako** (pa): 
 
 ## Pidir y entrugar demientres la estancia
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | ¿A qué hora hai que dexar l'habitación? | *Zer ordutan utzi behar da gela?* |
 | ¿Hai habitaciones llibres? | *Gelarik badago libre?* |
 | L'habitación tien bones vistes | *Gelak bista ederra du* |
 | ¿Puédesme espertar a les 7? | *Zazpietan esnatuko nauzu, mesedez?* |
-| Too perfecto, gracies | *Dena primeran, eskerrik asko* |
+| Too perfeuto, gracies | *Dena primeran, eskerrik asko* |
 
-> **Nota:** los *landetxeak* (agroturismos) son la xoya del turismu vascu: caseríu, déjeuner de pueblu y silenciu. Si reserves ún, vas llegar diciendo *gela bikoitz bat nahi nuke* y vas colar diciendo *datorren urtean itzuliko gara*. 😄
+> **Nota:** los *landetxeak* (agroturismos) son la xoya del turismu vascu: caseríu, almuerzu de pueblu y silenciu. Si reserves ún, vas llegar diciendo *gela bikoitz bat nahi nuke* y vas colar diciendo *datorren urtean itzuliko gara*. 😄

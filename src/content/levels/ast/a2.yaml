@@ -32,7 +32,7 @@ curriculum:
 - id: a2-past-narrative
   title: 'Narrar una esperiencia: encadenar aiciones en pasáu (lehenengo... gero... azkenean)'
 - id: a2-past-imperfect
-  title: 'Pasáu imperfectu: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
+  title: 'Pasáu imperfeutu: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)'
 - id: a2-perfect-vs-imperfect
   title: 'Contraste burutua/ez-burutua: fechos puntuales vs vezos y descripciones del pasáu'
 - id: a2-past-progressive
@@ -52,7 +52,7 @@ curriculum:
 - id: a2-norentzat
   title: 'Casu destinativu NORENTZAT: para quién (lagunarentzat, niretzat, guretzat)'
 - id: a2-noraino-norantz
-  title: Casos NORAINO (-raino, hasta) y NORANTZ (-rantz, hacia)
+  title: Casos NORAINO (-raino, hasta) y NORANTZ (-rantz, escontra)
 - id: a2-norengatik
   title: Casu motivativu ZERGATIK / NORENGATIK (lagunarengatik, ekonomiaz)
 - id: a2-nongo-noizko
@@ -130,7 +130,7 @@ curriculum:
 - id: a2-biography
   title: Biografíes (jaio zen, ikasketak egin zituen, ezkondu ziren, hil zen)
 - id: a2-indirect-questions
-  title: 'Entrugues indirectes (ea + -(e)n: ez dakit etorriko den)'
+  title: 'Entrugues indireutes (ea + -(e)n: ez dakit etorriko den)'
 - id: a2-time-clauses
   title: Oraciones temporales (-nean, aurretik, ondoren)
 - id: a2-purpose-clauses

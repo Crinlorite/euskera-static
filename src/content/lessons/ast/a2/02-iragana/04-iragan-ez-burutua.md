@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: "Iragan ez-burutua — pasáu imperfectu y aspeutu progresivu"
+title: "Iragan ez-burutua — pasáu imperfeutu y aspeutu progresivu"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -17,11 +17,11 @@ exercises:
   prompt: '"Lan egiten nuen Bilbon" quier dicir…'
   options:
   - Trabayaba en Bilbao (vezu)
-  - Trabayé en Bilbao
+  - Tengo trabayao en Bilbao
   - Voi trabayar en Bilbao
   - Trabayé en Bilbao un día
   answer: 0
-  explanation: '*Egiten nuen* ye imperfectu: vezu o aición repetida nel pasáu.'
+  explanation: '*Egiten nuen* ye imperfeutu: vezu o aición repetida nel pasáu.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: ¿Cuál ye la diferencia ente "irakurri nuen" y "irakurtzen nuen"?
@@ -72,13 +72,13 @@ exercises:
   pairs:
     - { eu: "Joan nintzen", es: "Fui (puntual)" }
     - { eu: "Joaten nintzen", es: "Diba (vezu)" }
-    - { eu: "Joan naiz", es: "Fui" }
+    - { eu: "Joan naiz", es: "Tengo dío" }
     - { eu: "Joaten ari nintzen", es: "Taba diendo" }
     - { eu: "Bizi nintzen Bilbon", es: "Vivía en Bilbao" }
     - { eu: "Bilbora joan nintzen atzo", es: "Fui a Bilbao ayeri" }
 ---
 
-L'**imperfectu** del eusquera (*iragan ez-burutua*) correspuende, a grandes rasgos, al "comía / vivía / diba / trabayaba" del asturianu. Sirve pa cuntar:
+L'**imperfeutu** del eusquera (*iragan ez-burutua*) correspuende, a grandes rasgos, al "comía / vivía / diba / trabayaba" del asturianu. Sirve pa cuntar:
 
 - **Vezos del pasáu** (lo que facíes davezu).
 - **Descripciones** (cómo yera, ónde vivíes, qué teníes).
@@ -88,9 +88,9 @@ L'**imperfectu** del eusquera (*iragan ez-burutua*) correspuende, a grandes rasg
 
 > **verbu en -tzen / -ten + auxiliar en pasáu**
 
-Compara presente vs imperfectu:
+Compara presente vs imperfeutu:
 
-| Presente (vezu güei) | Imperfectu (vezu ayeri) |
+| Presente (vezu güei) | Imperfeutu (vezu ayeri) |
 |---|---|
 | *Lan egiten dut* (trabayo) | *Lan egiten **nuen*** (trabayaba) |
 | *Bilbon bizi naiz* (vivo) | *Bilbon bizi **nintzen*** (vivía) |
@@ -101,7 +101,7 @@ Compara presente vs imperfectu:
 
 ## Conxugación con auxiliar NOR (intransitivos)
 
-| Pronome | Imperfectu | Asturianu |
+| Pronome | Imperfeutu | Asturianu |
 |---|---|---|
 | ni | *…tzen* **nintzen** | yo diba |
 | zu | *…tzen* **zinen** | tu dibes |
@@ -116,12 +116,12 @@ Compara presente vs imperfectu:
 
 ## Conxugación con auxiliar NOR-NORK (transitivos)
 
-| Pronome | Imperfectu | Asturianu |
+| Pronome | Imperfeutu | Asturianu |
 |---|---|---|
 | nik | *…tzen* **nuen** | yo facíalo |
 | zuk | *…tzen* **zenuen** | tu facíeslo |
 | hark | *…tzen* **zuen** | él/ella facíalo |
-| guk | *…tzen* **genuen** | facíamuslo |
+| guk | *…tzen* **genuen** | facíamoslo |
 | zuek | *…tzen* **zenuten** | facíaislo |
 | haiek | *…tzen* **zuten** | facíenlo |
 
@@ -132,11 +132,11 @@ Compara presente vs imperfectu:
 | Tipu | Forma | Significáu |
 |---|---|---|
 | Burutua (completu) | partizipioa + auxiliar pasáu | fechu puntual, zarráu |
-| Ez-burutua (imperfectu) | -tzen + auxiliar pasáu | vezu o aición en cursu |
+| Ez-burutua (imperfeutu) | -tzen + auxiliar pasáu | vezu o aición en cursu |
 
 Compara:
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | Ayeri fui al trabayu | *Atzo lanera **joan nintzen*** |
 | Enantes diba al trabayu en bici | *Lehen lanera bizikletaz **joaten nintzen*** |
@@ -149,7 +149,7 @@ Pa dicir "taba faciendo" uses la perífrasis con **ari**:
 
 > **-tzen + ari + izan en pasáu** (NOR)
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | Taba comiendo | *Jaten **ari nintzen*** |
 | Tábemos trabayando | *Lanean **ari ginen*** |
@@ -158,17 +158,17 @@ Pa dicir "taba faciendo" uses la perífrasis con **ari**:
 
 > Igual que en presente *ari naiz*, en pasáu *ari nintzen*. Sirve pa señalar que l'aición taba **en procesu** nun momentu concretu.
 
-## Marcadores que piden imperfectu
+## Marcadores que piden imperfeutu
 
-Estos marcadores emburrien la fras hacia l'imperfectu/vezu:
+Estos marcadores emburrien la frase escontra l'imperfeutu/vezu:
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | De pequeñu | *Txikitan* |
 | Cuando yera mozu | *Gaztea nintzenean* |
 | N'aquella dómina | *Garai hartan* |
 | Enantes / antiguamente | *Lehen* / *Lehenago* |
-| Siempres | *Beti* |
+| Siempre | *Beti* |
 | Acaldía | *Egunero* |
 | De cutiu | *Sarri* / *Askotan* |
 
@@ -182,8 +182,8 @@ Estos marcadores emburrien la fras hacia l'imperfectu/vezu:
 
 ## Trampes frecuentes
 
-1. **Verbu regular + -tzen** funciona casi siempres. Cuidáu: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Estes memorícense n'A1.
-2. **Nun traduzas lliteralmente "taba siendo"**: n'eusquera l'imperfectu cubre bona parte de los usos del pasáu descriptivu, ensin necesidá d'añader *ari*.
-3. **L'auxiliar ye'l mesmu** que col partizipio (*nintzen, nuen*); lo único que camuda ye la forma del verbu principal.
+1. **Verbu regular + -tzen** funciona casi siempre. Cuidáu: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Estes memorícense n'A1.
+2. **Nun traduzas lliteralmente "taba siendo"**: n'eusquera l'imperfeutu cubre bona parte de los usos del pasáu descriptivu, ensin necesidá d'añader *ari*.
+3. **L'auxiliar ye'l mesmu** que col participiu (*nintzen, nuen*); lo único que camuda ye la forma del verbu principal.
 
-> **Resume práuticu:** si la fras respuende a "¿qué pasó?" → *partizipio + auxiliar* (burutua). Si respuende a "¿qué facíes davezu?" o "¿cómo yera?" → *-tzen + auxiliar pasáu* (ez-burutua). Si respuende a "¿qué tabes faciendo nesi momentu?" → *-tzen ari + izan pasáu* (puntukaria).
+> **Resume práuticu:** si la frase respuende a "¿qué pasó?" → *participiu + auxiliar* (burutua). Si respuende a "¿qué facíes davezu?" o "¿cómo yera?" → *-tzen + auxiliar pasáu* (ez-burutua). Si respuende a "¿qué tabes faciendo nesi momentu?" → *-tzen ari + izan pasáu* (puntukaria).

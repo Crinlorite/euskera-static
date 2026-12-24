@@ -29,9 +29,9 @@ exercises:
   - Bilera dut bostetan
   - Bilera bostak da
   - Bostetan bilera dut
-  - Les opciones 1 y 3 son correctes
+  - Les opciones 1 y 3 son correutes
   answer: 3
-  explanation: 'N''eusquera l''orde ye flexible: *Bostetan bilera dut* y *Bilera dut bostetan* son dambos correctos.'
+  explanation: 'N''eusquera l''orde ye flexible: *Bostetan bilera dut* y *Bilera dut bostetan* son dambos correutos.'
 - id: ex-hit-fb1
   type: fill-in-blank
   prompt: «¿A qué hora quedamos?» = ___ ordutan geratuko gara?
@@ -95,7 +95,7 @@ Una axenda viva ta llena de cites y compromisos. Esta lleición enséñate a fal
 
 ## Vocabulariu clave
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *hitzordua* | cita (acuerdu d'hora con daquién) |
 | *bilera* | xunta |
@@ -123,7 +123,7 @@ Pa «tengo X» úsase'l verbu *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Quedé con Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Voi quedar con Egoitz |
 
-> El sufixu `-ekin` péga-y al nome. Si acaba en consonante añádese *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Si acaba en vocal añádese *-rekin*: *Garazirekin, Anerekin*.
+> El sufixu `-ekin` pégase al nome. Si acaba en consonante añádese *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Si acaba en vocal añádese *-rekin*: *Garazirekin, Anerekin*.
 
 ## Acordar la hora
 

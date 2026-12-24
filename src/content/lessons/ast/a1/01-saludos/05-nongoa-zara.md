@@ -67,11 +67,11 @@ exercises:
     es: Vivo en Madrid
 ---
 
-Esta lleición cubre dos preguntes que s'entemecen de cutiu: **d'ónde yes** (oríxene) y **ónde vives** (residencia actual). N'eusquera constrúinse con sufixos distintos.
+Esta lleición cubre dos preguntes que s'entemecen de cutiu: **d'ónde yes** (orixe) y **ónde vives** (residencia actual). N'eusquera constrúinse con sufixos distintos.
 
-## Oríxene: Nongoa zara? → ...koa naiz
+## Orixe: Nongoa zara? → ...koa naiz
 
-Pal oríxene usa **Nongoa zara?** y respuende col llugar + sufixu **`-(e)ko`** (con artículu: `-koa`):
+Pal orixe usa **Nongoa zara?** y respuende col llugar + sufixu **`-(e)ko`** (con artículu: `-koa`):
 
 | Llugar | Procedencia |
 |---|---|

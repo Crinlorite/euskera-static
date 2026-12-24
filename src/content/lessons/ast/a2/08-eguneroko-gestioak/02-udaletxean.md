@@ -32,7 +32,7 @@ exercises:
   explanation: '*Hitzordua* = la cita (hitz + ordu: «hora de pallabra») + *eskatu* = pidir. La frase del nuesu tiempu.'
 - id: ex-a2-ge2-mc3
   type: multiple-choice
-  prompt: ¿Qué documentu te van pidir cuasi seguro en cualquier ventanu?
+  prompt: ¿Qué documentu te van pidir cuasi seguro en cualquier ventanilla?
   options:
   - Aterkia
   - Bainujantzia
@@ -76,7 +76,7 @@ exercises:
   - eu: epea
     es: el plazu
   - eu: leihatila
-    es: la ventanu
+    es: la ventanilla
   - eu: fotokopia
     es: la fotocopia
   - eu: gidabaimena
@@ -93,14 +93,14 @@ exercises:
   - eu: NANaren fotokopia
     es: Fotocopia del DNI
   - eu: Zein leihatilatan?
-    es: ¿En qué ventanu?
+    es: ¿En qué ventanilla?
   - eu: Epea bukatu da
     es: El plazu terminó
   - eu: Doan da
     es: Ye de baldre
 ---
 
-El xefe final de la vida adulta: **el papeleo**. Respira: con diez palabres bien escoyíes (*agiria, hitzordua, bete, epea…*) sobrevives a cualquier ventanu — n'eusquera, amás, con una sorrisa del funcionariu de regalu.
+El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bien escoyíes (*agiria, hitzordua, bete, epea…*) sobrevives a cualquier ventanilla — n'eusquera, amás, con una sorrisa del funcionariu de regalu.
 
 ## El vocabulariu del papeleo
 
@@ -116,7 +116,7 @@ El xefe final de la vida adulta: **el papeleo**. Respira: con diez palabres bien
 | Rellenar | *bete* |
 | La cita / la vez | *hitzordua / txanda* |
 | El plazu | *epea* |
-| La ventanu | *leihatila* |
+| La ventanilla | *leihatila* |
 
 ## Pidir cita (el ritual modernu)
 
@@ -124,7 +124,7 @@ El xefe final de la vida adulta: **el papeleo**. Respira: con diez palabres bien
 >
 > *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Tengo cita pa güei, a les once, pal padrón.
 
-## Na ventanu
+## Na ventanilla
 
 > *— Egun on. **Errolda-agiri bat behar dut**, banketxerako.*
 >

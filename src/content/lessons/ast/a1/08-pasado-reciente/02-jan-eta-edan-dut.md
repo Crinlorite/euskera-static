@@ -95,7 +95,7 @@ exercises:
   - eu: afaldu dut
     es: cené
   - eu: lan egin dut
-    es: trabaxé
+    es: trabayé
   - eu: lo egin dut
     es: dormí
 ---
@@ -127,7 +127,7 @@ Los **verbos transitivos** son los que lleven oxetu: daquién come *daqué*, ve 
 | *gosaldu* | **gosaldu dut** | almorcé |
 | *bazkaldu* | **bazkaldu dut** | comí (xinté) |
 | *afaldu* | **afaldu dut** | cené |
-| *lan egin* | **lan egin dut** | trabaxé |
+| *lan egin* | **lan egin dut** | trabayé |
 
 ## Conxugación completa con un verbu
 
@@ -171,4 +171,4 @@ Pa dicir "nun fixi X", **ez** va delantre del auxiliar:
 >
 > *— Nik tortilla egin dut, baina ez dut postrerik jan.*
 
-> **Resume visual:** si l'aición tien oxetu esplícitu o implícitu (comer daqué, ver daqué, facer daqué), l'auxiliar ye **dut** (y derivaos). Memóriza estes pareyes verbu-auxiliar y el restu sal solo.
+> **Resume visual:** si l'aición tien oxetu esplícitu o implícitu (comer daqué, ver daqué, facer daqué), l'auxiliar ye **dut** (y derivaos). Memoriza estes pareyes verbu-auxiliar y el restu sal solo.

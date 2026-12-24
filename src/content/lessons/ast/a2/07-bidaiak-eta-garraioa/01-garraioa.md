@@ -19,7 +19,7 @@ exercises:
   - Coyí'l tren
   - El tren llega tarde
   answer: 1
-  explanation: '*Galdu* = perder. La fras más triste de cualquier estación: perdí''l tren.'
+  explanation: '*Galdu* = perder. La frase más triste de cualquier estación: perdí''l tren.'
 - id: ex-a2-bi1-mc2
   type: multiple-choice
   prompt: ¿Ónde esperes pol avión?
@@ -88,7 +88,7 @@ Empieza la unidá viaxera. Primer parada: **los medios de tresporte** y los verb
 
 ## Los medios
 
-| Asturianu | Euskera | "En…" (instrumental) |
+| Asturianu | Eusquera | "En…" (instrumental) |
 |---|---|---|
 | El tren | *trena* | *trenez* |
 | L'autobús | *autobusa* | *autobusez* |
@@ -100,7 +100,7 @@ Empieza la unidá viaxera. Primer parada: **los medios de tresporte** y los verb
 
 ## Los sitios
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | La estación (tren/bus) | *(tren-/autobus-)geltokia* |
 | L'aeropuertu | *aireportua* |

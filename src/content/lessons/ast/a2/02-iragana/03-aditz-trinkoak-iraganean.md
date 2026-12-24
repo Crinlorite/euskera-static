@@ -19,7 +19,7 @@ exercises:
   - Fui al trabayu a les ocho (puntual)
   - Diba al trabayu a les ocho
   answer: 3
-  explanation: '*Nindoan* ye l''imperfectu sintéticu de *joan*: describe una aición en cursu o habitual nel pasáu, non un fechu puntual zarráu.'
+  explanation: '*Nindoan* ye l''imperfeutu sintéticu de *joan*: describe una aición en cursu o habitual nel pasáu, non un fechu puntual zarráu.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
   prompt: ¿Qué forma ye'l pasáu sintéticu de "etorri" pa "yo"?
@@ -69,7 +69,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: nindoan
-    es: iba yo
+    es: diba yo
   - eu: nentorren
     es: venía yo
   - eu: nenbilen
@@ -93,7 +93,7 @@ Pa los seis verbos sintéticos clave, asina queda'l pasáu en 1ª y 3ª persona:
 | *joan* (ir) | noa | **nindoan** | **zihoan** |
 | *etorri* (venir) | nator | **nentorren** | **zetorren** |
 | *ibili* (andar) | nabil | **nenbilen** | **zebilen** |
-| *egon* (estar) | nago | **nengoen** | **zegoen** |
+| *egon* (tar) | nago | **nengoen** | **zegoen** |
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
@@ -142,7 +142,7 @@ Ye la entruga clave. Aproximao:
 
 | Forma | Tipu de pasáu | Exemplu |
 |---|---|---|
-| **Joan nintzen** (analítica + partizipio) | Fechu puntual, zarráu, completu | *Atzo Bilbora **joan nintzen** zortzietan.* (= ayeri fui a Bilbao) |
+| **Joan nintzen** (analítica + participiu) | Fechu puntual, zarráu, completu | *Atzo Bilbora **joan nintzen** zortzietan.* (= ayeri fui a Bilbao) |
 | **Nindoan** (sintética) | Aición en cursu, vezu, descripción del pasáu | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= diba pa Bilbao cuando vi a un conocíu) |
 
 > **Regla rápida:** la forma sintética (*nindoan, nentorren, nenbilen*) describe la **escena** del pasáu. La forma con participiu (*joan nintzen, etorri nintzen*) cuenta'l **fechu** del pasáu. La diferencia ye mui asemeyada a diba / fui n'asturianu.
@@ -153,7 +153,7 @@ Estos dos recordámoslos de la lleición anterior porque tamién pertenecen a la
 
 > *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz tenía una bici bermeya.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — Naide sabía por qué vino.
+> *Inork ez **zekien** zergatik etorri zen.* — Naide sabía por qué vieno.
 
 Otros verbos sintéticos NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apaecen menos nel A2 cotidianu; basta con reconocelos.
 

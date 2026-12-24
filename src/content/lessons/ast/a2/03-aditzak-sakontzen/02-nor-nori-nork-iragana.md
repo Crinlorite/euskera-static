@@ -61,7 +61,7 @@ exercises:
   - eu: zizkidan
     es: él/ella a min (pl., pasáu)
   - eu: nizkion
-    es: yo a ellos/elles (pl., pasáu)
+    es: yo y los (oxetu pl., pasáu)
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
@@ -70,7 +70,7 @@ exercises:
   - eu: eman nizun
     es: dite
   - eu: eman zion
-    es: dió-y
+    es: dio-y
   - eu: eman nion
     es: di-y
   - eu: eman ziguten
@@ -83,7 +83,7 @@ El pasáu NOR-NORI-NORK sigue la mesma lóxica que'l presente, pero con marques 
 
 ## La fórmula
 
-> **partizipioa + NORK + i + NORI + n** (final) — en pasáu quien fai va delantre: *n-i-zu-n* (yo te lo), *zen-i-da-n* (tu me lo), *z-i-da-n* (él me lo), *gen-i-o-n* (nós se lo), *z-i-o-te-n* (ellos se lo)
+> **partizipioa + NORK + i + NORI + n** (final) — en pasáu quien fai va delantre: *n-i-zu-n* (yo te lo), *zen-i-da-n* (tu me lo), *z-i-da-n* (él me lo), *gen-i-o-n* (nós y lo), *z-i-o-te-n* (ellos y lo)
 
 En comparanza col presente, lo que camuda ye:
 
@@ -124,10 +124,10 @@ Compara presente y pasáu:
 
 | Oxetu singular | Oxetu plural | Asturianu |
 |---|---|---|
-| nion | **nizkion** | yo a él/ella / yo a ellos/elles |
-| zion | **zizkion** | él a él/ella / él a ellos/elles |
-| zidan | **zizkidan** | él a min (singular) / él a min (plural) |
-| genion | **genizkion** | nós a él/ella / nós a ellos/elles |
+| nion | **nizkion** | yo y lo / yo y los |
+| zion | **zizkion** | él y lo / él y los |
+| zidan | **zizkidan** | él a min (oxetu sing.) / él a min (oxetu pl.) |
+| genion | **genizkion** | nós y lo / nós y los |
 
 > *Aitak liburu bi **eman zizkidan** atzo.* — Mio pá diome dos llibros ayeri.
 
@@ -140,11 +140,11 @@ Compara presente y pasáu:
 | Regalómo mio güela | *Amonak oparitu **zidan*** |
 | Enseñónoslo'l profesor | *Irakasleak erakutsi **zigun*** |
 | Escribí-yos una carta | *Eskutitz bat idatzi **nien*** |
-| ¿Por qué non me lo dixisti? | *Zergatik ez **zenidan** esan?* |
+| ¿Por qué nun me lo dixisti? | *Zergatik ez **zenidan** esan?* |
 
 ## Verbos especiales con NOR-NORI-NORK pasáu
 
-Delllos verbos cotidianos van cuasi siempre en NOR-NORI-NORK:
+Dellos verbos cotidianos van cuasi siempre en NOR-NORI-NORK:
 
 - *Esan zion* — díxo-y
 - *Eman zidan* — diome
@@ -173,8 +173,8 @@ Una narración A2 amesta los tres patrones:
 
 ## Trampes frecuentes
 
-1. **Estrema *zion* (auxiliar "se lo", pasáu: *eman zion* = dio-y) de *zen* (yera/taba, pasáu).** Suenen asemeyao; el contestu y la presencia d'oxetu + destinatariu ayúdate.
-2. **La negación va con *ez* delantre**: *Ez nion ezer esan* (non-y dixi nada). Con oxetu negáu apaez *-rik*: *Ez nion liburu**rik** eman*.
+1. **Estrema *zion* (auxiliar "y lo", pasáu: *eman zion* = dio-y) de *zen* (yera/taba, pasáu).** Suenen asemeyao; el contestu y la presencia d'oxetu + destinatariu ayúdate.
+2. **La negación va con *ez* delantre**: *Ez nion ezer esan* (nun-y dixi nada). Con oxetu negáu apaez *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pa falar a nivel A2** bástente **nion, zion, zidan, nizun**. Les demás caxelles reconócense al lleer.
 
 > **Nota pedagóxica:** la tabla NOR-NORI-NORK pasáu ye trupa, pero'l so rendimientu ye enorme: ábrete la narración con tres argumentos, que ye mui frecuente en cualquier historia. Si memorices un solu verbu modelu (por exemplu *eman*), les demás formes cálquense.

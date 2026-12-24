@@ -14,7 +14,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: taberna
-    es: bar
+    es: chigre
   - eu: okindegia
     es: panadería
   - eu: botika
@@ -60,7 +60,7 @@ exercises:
   type: flashcards
   cards:
   - eu: taberna
-    es: bar
+    es: chigre
   - eu: kafetegia
     es: cafetería
   - eu: jatetxea
@@ -102,7 +102,7 @@ exercises:
   - eu: eskola
     es: escuela
   - eu: euskaltegia
-    es: escuela de vascu
+    es: escuela d'eusquera
   - eu: kiroldegia
     es: polideportivu
   - eu: parkea
@@ -119,9 +119,9 @@ Enantes de saber dar indicaciones, precises el vocabulariu básicu pa falar del 
 
 ## Tiendes y comerciu
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
-| *taberna* | bar |
+| *taberna* | chigre |
 | *kafetegia* | cafetería |
 | *jatetxea* | restorán |
 | *okindegia* | panadería |
@@ -134,11 +134,11 @@ Enantes de saber dar indicaciones, precises el vocabulariu básicu pa falar del 
 | *liburu-denda* | llibrería |
 | *loradenda* | floristería |
 
-> Munches pallabres siguen el patrón **producto + denda** ("tienda de…"): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Si conoces el productu, sabes el llugar.
+> Munches pallabres siguen el patrón **productu + denda** ("tienda de…"): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Si conoces el productu, sabes el llugar.
 
 ## Servicios
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *banketxea* / *aurrezki-kutxa* | bancu / caxa d'aforros |
 | *kutxazain automatikoa* | caxeru automáticu |
@@ -150,14 +150,14 @@ Enantes de saber dar indicaciones, precises el vocabulariu básicu pa falar del 
 | *ile-apaindegia* | peluquería |
 | *liburutegia* | biblioteca |
 | *eskola* / *ikastola* | escuela |
-| *euskaltegia* | escuela de vascu |
+| *euskaltegia* | escuela d'eusquera |
 | *eliza* | ilesia |
 | *kiroldegia* | polideportivu |
 | *parkea* | parque |
 
 ## Tresporte y comunicación
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *autobus-geltokia* | parada d'autobús |
 | *tren-geltokia* | estación de tren |
@@ -169,7 +169,7 @@ Enantes de saber dar indicaciones, precises el vocabulariu básicu pa falar del 
 
 Fíxate nestos sufixos productivos: apaecen una y otra vez.
 
-- **-tegi** → llugar onde daqué: *euskal·tegi* (llugar del vascu), *ile-apain·degi* (llugar d'arreglar el pelo), *liburu·tegi* (llugar de los llibros).
+- **-tegi** → llugar onde daqué: *euskal·tegi* (llugar del eusquera), *ile-apain·degi* (llugar d'arreglar el pelo), *liburu·tegi* (llugar de los llibros).
 - **-degi / -tegi** → variante cola mesma idea: *gasolin·degi*, *okin·degi*.
 - **-etxe** ("casa") → *udal·etxe* (casa del conceyu), *osasun·etxe* (casa de la salú), *jatetxe* (llugar de comer).
 

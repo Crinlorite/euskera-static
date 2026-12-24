@@ -34,7 +34,7 @@ exercises:
   explanation: '"X eurotan dago" — "ta a X euros" (preciu activu na tienda).'
 - id: ex-prec-fb1
   type: fill-in-blank
-  prompt: '"¿Cuánto ye?" (al pagar) en vascu = ___ da?'
+  prompt: '"¿Cuánto ye?" (al pagar) n''eusquera = ___ da?'
   answers:
   - Zenbat
   - zenbat
@@ -75,11 +75,11 @@ exercises:
     es: cambiu (vuelta)
 ---
 
-Pa facer la compra fai falta saber entrugar pol preciu y entender la respuesta. En vascu hai dos entrugues básiques, según si mires un productu nel mostrador o yá quies pagar.
+Pa facer la compra fai falta saber entrugar pol preciu y entender la respuesta. N'eusquera hai dos entrugues básiques, según si mires un productu nel mostrador o yá quies pagar.
 
 ## Les dos entrugues clave
 
-| Vascu | Asturianu | Cuándo |
+| Eusquera | Asturianu | Cuándo |
 |---|---|---|
 | *Zenbat balio du?* | ¿Cuánto val? | mirando un productu concretu |
 | *Zenbat da?* | ¿Cuánto ye? | a la fin, al pagar |
@@ -112,4 +112,4 @@ Hai dos estructures frecuentes:
 - **Txartelaz ordain dezaket?** — ¿Puedo pagar con tarxeta?
 - **Hemen daukazu kanbioa.** — Equí tien el cambiu.
 
-> **Nota cultural:** en munches tiendes pequeñes de barriu'l pagu n'efectivu sigue siendo lo habitual, asina que *txartelaz ordain dezaket?* ye una entruga útil cuando entres per primer vegada.
+> **Nota cultural:** en munches tiendes pequeñes de barriu'l pagu n'efeutivu sigue siendo lo habitual, asina que *txartelaz ordain dezaket?* ye una entruga útil cuando entres per primer vegada.

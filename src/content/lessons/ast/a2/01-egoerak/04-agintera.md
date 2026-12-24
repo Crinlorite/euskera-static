@@ -109,7 +109,7 @@ Pa munches órdenes cotidianes, el verbu apaez na so forma de participiu ensin a
 
 ## Formes sintétiques (trinkoak): *zatoz*, *zoaz*
 
-Dellos verbos muy frecuentes tienen formes sintétiques específiques pal imperativu. Estes son les que convien memorizar:
+Dellos verbos mui frecuentes tienen formes sintétiques específiques pal imperativu. Estes son les que convien memorizar:
 
 | Verbu | Tu (zu) | Vós (zuek) |
 |---|---|---|
@@ -124,7 +124,7 @@ Dellos verbos muy frecuentes tienen formes sintétiques específiques pal impera
 
 ## Imperativu NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Cuando das una orde con doble oxetu ("dame esto", "diz-y aquello"), l'eusquera tien formes compactes muy útiles:
+Cuando das una orde con doble oxetu ("dame esto", "diz-y aquello"), l'eusquera tien formes compactes mui útiles:
 
 | Asturianu | Eusquera |
 |---|---|
@@ -139,7 +139,7 @@ Estes formes son llargues d'aprender; n'A2 val con **emadazu / esadazu / emaiozu
 
 ## "Por favor" y suavizadores
 
-L'imperativu n'eusquera **nun suena brusu** si añedes dalguna pallabra de cortesía:
+L'imperativu n'eusquera **nun suena bruscu** si añades dalguna pallabra de cortesía:
 
 - *Mesedez* — por favor
 - *Ahal baduzu* — si puedes
@@ -164,4 +164,4 @@ L'imperativu ye la forma estándar en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nota cultural:** n'eusquera'l tonu **mandón** del imperativu atenúase cola entonación y el contestu, non tantes vegaes con perífrasis ("podríes..."). Acompañar la orde con *mesedez* o con una sorrisa suel ser abondo. Si quies daqué más cortés, pregunta en futuru: *emango didazu...?* / *emango al didazu...?* (¿dásme...?, ¿daráme...?).
+> **Nota cultural:** n'eusquera'l tonu **mandón** del imperativu atenúase cola entonación y el contestu, non tantes vegaes con perífrasis ("podríes..."). Acompañar la orde con *mesedez* o con una sorrisa suel ser abondo. Si quies daqué más cortés, pregunta en futuru: *emango didazu...?* / *emango al didazu...?* (¿dasme...?, ¿darásme...?).

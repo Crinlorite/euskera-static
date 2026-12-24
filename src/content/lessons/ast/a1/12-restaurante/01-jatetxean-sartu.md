@@ -109,7 +109,7 @@ Frases útiles:
 
 - **Mahai bat, mesedez.** — Una mesa, por favor.
 - **Bi lagunentzat / lau lagunentzat.** — Pa dos / cuatro persones.
-- **Eserlekurik baduzue?** — ¿Teneis sitiu?
+- **Eserlekurik baduzue?** — ¿Tenéis sitiu?
 
 ## Facer una reserva
 
@@ -125,9 +125,9 @@ Per teléfonu o presencial, hai un guión cuasi fixu:
 >
 > — *Lau lagun izango gara.* — Vamos ser cuatro persones.
 >
-> — *Zer ordutan afaldu nahi duzue?* — ¿A qué hora quereis cenar?
+> — *Zer ordutan afaldu nahi duzue?* — ¿A qué hora queréis cenar?
 >
-> — *Bederatziak aldera.* — Sobro les nueve.
+> — *Bederatziak aldera.* — Sobre les nueve.
 >
 > — *Noren izenean?* — ¿A nome de quién?
 >
@@ -140,4 +140,4 @@ Per teléfonu o presencial, hai un guión cuasi fixu:
 - **Hemen daukazue.** — Equí lo tienen.
 - **Karta nahi duzue?** — ¿Quieren la carta?
 
-> **Nota cultural:** los **elkarteak** o sociedaes gastronómiques son espacios típicos d'Euskal Herria onde la comida prepárala y límpiala'l mesmu grupu de socios. Nun funcionen como restoranes públicos, pero convien saber qu'esisten porque vas sentir la pallabra bien de veces.
+> **Nota cultural:** los **elkarteak** o sociedaes gastronómiques son espacios típicos d'Euskal Herria onde la comida la prepara y la llimpia'l mesmu grupu de socios. Nun funcionen como restoranes públicos, pero convien saber qu'esisten porque vas sentir la pallabra bien de veces.

@@ -93,13 +93,13 @@ exercises:
     es: estuvi
 ---
 
-Los **verbos intransitivos** son los que **nun lleven oxetu**: naide *espierta daqué* o *va daqué* — ún cenciellamente *espiértase*, *va*, *vien*. N'euskera, estos verbos usen l'auxiliar **izan** (naiz, zara, da…). Nel pasáu recién la fórmula ye:
+Los **verbos intransitivos** son los que **nun lleven oxetu**: naide *espierta daqué* o *va daqué* — ún cenciellamente *espiértase*, *va*, *vien*. N'eusquera, estos verbos usen l'auxiliar **izan** (naiz, zara, da…). Nel pasáu recién la fórmula ye:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
 ## La distinción clave: NOR vs NOR-NORK
 
-Esta ye **la regla fundamental** del euskera y la dificultá principal d'esta unidá:
+Esta ye **la regla fundamental** del eusquera y la dificultá principal d'esta unidá:
 
 | Tipu | Lleva oxetu | Auxiliar | Exemplu |
 |---|---|---|---|
@@ -167,7 +167,7 @@ Con *joan* (dir):
 - *Etxera oinez etorri naiz.* — Vini a casa a cuerpu.
 - *Egoitz berandu jaiki da gaur.* — Egoitz llevantóse tarde güei.
 - *Gu zinera joan gara.* — Nós fuimos al cine.
-- *Haiek tabernan egon dira.* — Ellos tuvieron na tabierna.
+- *Haiek tabernan egon dira.* — Ellos tuvieron nel chigre.
 
 ## Negación
 
@@ -183,6 +183,6 @@ Con *joan* (dir):
 >
 > *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Fíxate cómo camuda l'auxiliar ente verbos: *joan **naiz*** (intransitivu) vs *bazkaldu **dut*** (transitivu). Ye la coreografía constante del euskera.
+Fíxate cómo camuda l'auxiliar ente verbos: *joan **naiz*** (intransitivu) vs *bazkaldu **dut*** (transitivu). Ye la coreografía constante del eusquera.
 
 > **Pa fixar la idea:** memoriza en bloque "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ye'l pelotón de los **NAIZ**. Los demás (jan, edan, ikusi, hartu, egin, erosi…) cayen cuasi toos nel equipu **DUT**.

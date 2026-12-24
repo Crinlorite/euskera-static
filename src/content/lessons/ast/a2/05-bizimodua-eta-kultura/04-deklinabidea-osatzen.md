@@ -35,31 +35,31 @@ exercises:
   explanation: '*-raino* = "hasta" (llende del movimientu). *Bilboraino* = hasta Bilbao.'
 - id: ex-a2-bz4-fb1
   type: fill-in-blank
-  prompt: Hacia'l monte = mendi___ .
+  prompt: Escontra'l monte = mendi___ .
   answers:
   - rantz
-  explanation: '*-rantz* indica direición averada ("hacia"). *Mendirantz* = hacia''l monte.'
+  explanation: '*-rantz* indica direición averada ("escontra"). *Mendirantz* = escontra''l monte.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Por culpa del amigu = lagun___ ."
   answers: ["arengatik", "agatik"]
-  explanation: "Casu motivativu NORENGATIK. En singular val con o ensin *-ren-*: *lagunarengatik* = *lagunagatik* = por (causa d')el amigu. En plural, *-engatik*: *lagunengatik* = polos amigos."
+  explanation: "Casu motivativu NORENGATIK. En singular val con o ensin *-ren-*: *lagunarengatik* = *lagunagatik* = por (causa del) amigu. En plural, *-engatik*: *lagunengatik* = polos amigos."
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
     - { eu: "-(r)entzat", es: "pa (destinatariu, NORENTZAT)" }
     - { eu: "-(r)aino", es: "hasta (NORAINO)" }
-    - { eu: "-(r)antz", es: "hacia (NORANTZ)" }
+    - { eu: "-(r)antz", es: "escontra (NORANTZ)" }
     - { eu: "-engatik", es: "por causa de (NORENGATIK)" }
     - { eu: "-(e)ko", es: "de (llugar/tiempu, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "pa min" }
     - { eu: "guretzat", es: "pa nós" }
     - { eu: "mendiraino", es: "hasta'l monte" }
-    - { eu: "etxerantz", es: "hacia casa" }
+    - { eu: "etxerantz", es: "escontra casa" }
     - { eu: "zergatik", es: "¿por qué? (motivu)" }
     - { eu: "Bilboko", es: "de Bilbao (atributivu)" }
     - { eu: "gaurko", es: "d'hoi" }
-    - { eu: "atzoko", es: "d'ayer" }
+    - { eu: "atzoko", es: "d'ayeri" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -68,9 +68,9 @@ exercises:
   - eu: mendiraino
     es: hasta'l monte
   - eu: etxerantz
-    es: hacia casa
+    es: escontra casa
   - eu: lagunarengatik
-    es: por (culpa d')el amigu
+    es: por (culpa del) amigu
   - eu: Bilboko jendea
     es: la xente de Bilbao
   - eu: gaurko egunkaria
@@ -117,24 +117,24 @@ Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta 
 
 > *Korrika egin dugu **plazaraino**.* — Corrimos hasta la plaza.
 >
-> *Bilbo**raino** etorri zen eta gero itzuli.* — Vino hasta Bilbao y depués volvió.
+> *Bilbo**raino** etorri zen eta gero itzuli.* — Vieno hasta Bilbao y depués volvió.
 
-## NORANTZ — hacia (direición)
+## NORANTZ — escontra (direición)
 
 > **-(r)antz** sobre'l sustantivu (mesmu patrón que NORA)
 
 | Asturianu | Eusquera |
 |---|---|
-| Hacia'l monte | *mendi**rantz*** |
-| Hacia casa | *etxe**rantz*** |
-| Hacia'l sur | *hego**rantz*** |
-| Hacia ti | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Escontra'l monte | *mendi**rantz*** |
+| Escontra casa | *etxe**rantz*** |
+| Escontra'l sur | *hego**rantz*** |
+| Escontra ti | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
 
-> *Etxe**rantz** abiatu nintzen.* — Dirixíme hacia casa.
+> *Etxe**rantz** abiatu nintzen.* — Dirixime escontra casa.
 >
-> *Itsaso**rantz** dago etxea.* — La casa ta empobinada hacia la mar.
+> *Itsaso**rantz** dago etxea.* — La casa ta empobinada escontra la mar.
 
-> **Diferencia con NORA (-ra):** *NORA* indica destín concretu ("voi a Bilbao"); *NORANTZ* indica direición averada ("voi hacia Bilbao", ensin garantía de llegar).
+> **Diferencia con NORA (-ra):** *NORA* indica destín concretu ("voi a Bilbao"); *NORANTZ* indica direición averada ("voi escontra Bilbao", ensin garantía de llegar).
 
 ## ZERGATIK / NORENGATIK — por causa de (motivativu)
 
@@ -147,7 +147,7 @@ Pa preguntar el motivu: **zergatik?** (¿por qué?). Pa responder con un sustant
 | bera / hura | *beragatik* / *harengatik* | por él/ella |
 | Lander | *Landerrengatik* | por Lander |
 | la madre | *amarengatik* | por la madre |
-| el amor | *maitasunarengatik* | pol amor |
+| l'amor | *maitasunarengatik* | pol amor |
 | la lluvia | *euriagatik* | pola lluvia |
 
 > *Eskerrik asko **etorri zarelako, niregatik**!* — ¡Gracies por venir, por min!
@@ -177,7 +177,7 @@ Yá visti *NON* (-an: en) n'A1. **NONGO** y **NOIZKO** converten un llugar o un 
 | **-ko** singular | *Bilboko, etxeko, gaurko* |
 | **-etako** plural | *etxe**etako**, mendi**etako**, urte**etako*** |
 
-> *Atzo**ko** afari**a** ona zen.* — La cena d'ayer taba bona.
+> *Atzo**ko** afari**a** ona zen.* — La cena d'ayeri taba bona.
 >
 > *Bilbo**ko** etxebizitzak garestiak dira.* — Les viviendes de Bilbao son cares.
 >
@@ -189,7 +189,7 @@ Yá visti *NON* (-an: en) n'A1. **NONGO** y **NOIZKO** converten un llugar o un 
 |---|---|---|---|
 | NORENTZAT | -rentzat | ¿pa quién? | *Garazirentzat* |
 | NORAINO | -raino | ¿hasta ónde? | *Bilboraino* |
-| NORANTZ | -rantz | ¿hacia ónde? | *etxerantz* |
+| NORANTZ | -rantz | ¿escontra ónde? | *etxerantz* |
 | NORENGATIK | -engatik | ¿por causa de quién/qué? | *euriagatik* |
 | NONGO | -ko | ¿d'ónde (atributu)? | *Donostiako* |
 | NOIZKO | -ko / -go | ¿de cuándo? | *gaurko, atzoko, oraingo* |
@@ -215,11 +215,11 @@ Agora yá remanes tolos casos básicos:
 | NONGO | ¿d'ónde (at.)? | -ko | *etxeko* |
 | NORENTZAT | ¿pa quién? | -arentzat | *etxearentzat* |
 | NORAINO | ¿hasta ónde? | -raino | *etxeraino* |
-| NORANTZ | ¿hacia ónde? | -rantz | *etxerantz* |
+| NORANTZ | ¿escontra ónde? | -rantz | *etxerantz* |
 | NORENGATIK | ¿por quién? | -arengatik | *etxearengatik* |
 | ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitivu (negación) | -rik | *etxerik (ez dago)* |
 
-> **Retu A2:** escribe una fras con cada casu usando'l sustantivu *herri* (pueblu). Vas ver cómo funciona tola maquinaria del eusquera nuna sola pallabra.
+> **Retu A2:** escribe una frase con cada casu usando'l sustantivu *herri* (pueblu). Vas ver cómo funciona tola maquinaria del eusquera nuna sola pallabra.
 
 > **Nota pedagóxica:** estes declinaciones son la "puerta a B1": si les domines, yá pues construyir frases riques n'información (destín, motivu, atributu, direición). En B1 afóndense los usos astrautos y amiéstense dalgunes más (instrumental con valor causal, partitivu estendíu).

@@ -60,9 +60,9 @@ exercises:
   - eu: toki askotara joan ginen
     es: fuimos a munchos sitios
   - eu: jende jatorra ezagutu genuen
-    es: conocimos xente afayadizo
+    es: conocimos xente prestoso
   - eu: galdu egin ginen
-    es: perdimos
+    es: perdímonos
   - eu: merezi izan zuen
     es: valió la pena
   - eu: oroigarria
@@ -123,7 +123,7 @@ Fíxate nel amiestu de tiempos, que yá controles: *joan ginen* (puntual) + *jai
 | Demasiada xente | *Jende gehiegi* |
 | La próxima vegada, contigo | *Hurrengoan, zurekin* |
 
-## L'anécdota del desastre (siempres trunfa)
+## L'anécdota del desastre (siempre trunfa)
 
 > *Itzuleran, **trena galdu genuen**. Hurrengoa bi ordu geroago **ateratzen zen**, eta geltokian afaldu **behar izan genuen**: makinako sandwich bat. Orain barre egiten dugu, baina momentuan… ez zen batere barregarria!* 😄
 

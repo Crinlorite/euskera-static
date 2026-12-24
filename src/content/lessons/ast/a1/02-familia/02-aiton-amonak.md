@@ -22,7 +22,7 @@ exercises:
   type: fill-in-blank
   prompt: "Los mios güelos = nire ___."
   answers: ["aitona-amonak", "aiton-amonak"]
-  explanation: "«Aitona-amonak» combina aitona + amona en plural — convención frecuente n'euskera pa pareyes."
+  explanation: "«Aitona-amonak» combina aitona + amona en plural — convención frecuente n'eusquera pa pareyes."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: «Biloba» ye...
@@ -35,11 +35,11 @@ exercises:
   explanation: «Biloba» ye nietu/nieta. Nun tien marca de xéneru.
 ---
 
-Los güelos n'euskera son **aitona** (güelu) y **amona** (güela). En plural, prefierse la forma combinada **aitona-amonak**, que significa «güelos» (los dos xuntos). Tamién vas ver *aiton-amonak*, la forma tradicional; el diccionariu d'Euskaltzaindia da *aitona-amonak*.
+Los güelos n'eusquera son **aitona** (güelu) y **amona** (güela). En plural, prefierse la forma combinada **aitona-amonak**, que significa «güelos» (los dos xuntos). Tamién vas ver *aiton-amonak*, la forma tradicional; el diccionariu d'Euskaltzaindia da *aitona-amonak*.
 
 ## Vocabulariu
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *aitona* | güelu |
 | *amona* | güela |
@@ -49,7 +49,7 @@ Los güelos n'euskera son **aitona** (güelu) y **amona** (güela). En plural, p
 
 ## El patrón «X-Y-ak»
 
-L'euskera tien una forma elegante de falar de pareyes/grupos del mesmu tipu combinando dambos términos en plural:
+L'eusquera tien una forma elegante de falar de pareyes/grupos del mesmu tipu combinando dambos términos en plural:
 
 - **anai-arrebak** — hermanos y hermanes
 - **aitona-amonak** — güelos

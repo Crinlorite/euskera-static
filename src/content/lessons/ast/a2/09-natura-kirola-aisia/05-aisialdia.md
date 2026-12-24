@@ -112,7 +112,7 @@ Zarru de la unidá: **l'ociu urbanu** — conciertos, teatru, museos y feries. E
 | La entrada | *sarrera* |
 | Mercar entraes | *sarrerak erosi* |
 | De baldre | *doan* |
-| Esgotao | *agortuta* |
+| Esgotáu | *agortuta* |
 | La función / el pase | *emanaldia* |
 | La cola | *ilara* |
 
@@ -136,9 +136,9 @@ Zarru de la unidá: **l'ociu urbanu** — conciertos, teatru, museos y feries. E
 
 ## Cuntar cómo foi (pasáu + opinión)
 
-> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — El conciertu foi terrible: dos hores y media, la xente baillando dende'l principiu. Un ambiente preciosu.
+> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — El conciertu foi tremendu: dos hores y media, la xente baillando dende'l principiu. Un ambiente preciosu.
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — La obra yera guapa, pero demasiao llarga: ¡tres hores! (L'*-egi*, siempres fiel.)
+> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — La obra yera guapa, pero demasiao llarga: ¡tres hores! (L'*-egi*, siempre fiel.)
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Na feria mercamos quesu, pan y sidra. Valió la pena.
 

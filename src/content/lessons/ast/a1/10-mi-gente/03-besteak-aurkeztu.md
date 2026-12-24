@@ -53,7 +53,7 @@ exercises:
   - eu: bera
     es: él/ella
   - eu: haiek
-    es: ellos/ellas
+    es: ellos/elles
   - eu: Nor da hau?
     es: ¿Quién ye esti/a?
 - id: ex-10-03-fc
@@ -76,7 +76,7 @@ exercises:
   - eu: Aspaldiko!
     es: ¡Cuánto tiempu!
   - eu: Ezagutzen al duzu?
-    es: ¿Conócesla/lo?
+    es: ¿Conócesla/lu?
 ---
 
 Hasta agora aprendisti a falar de ti (*Ni X naiz*) y del to interlocutor (*Zu X zara*). Nesta lleición amiestes la pieza que falta: **falar d'otra persona**, presentala, dicir quién ye y qué fai.

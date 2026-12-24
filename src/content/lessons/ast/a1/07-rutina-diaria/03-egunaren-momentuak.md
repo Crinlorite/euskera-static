@@ -38,14 +38,14 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
-  explanation: '"Arratsalde" = tarde; con llocativu "-(e)an": *arratsaldean* (pela tarde).'
+  explanation: '"Arratsalde" = tarde; col llocativu "-(e)an": *arratsaldean* (pela tarde).'
 - id: ex-03-em-fb2
   type: fill-in-blank
   prompt: Pela nueche = ___ (rellena la pallabra completa).
   answers:
   - gauean
   - Gauean
-  explanation: '"Gau" = nueche; con llocativu "-ean": *gauean*.'
+  explanation: '"Gau" = nueche; col llocativu "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
@@ -149,7 +149,7 @@ Pa precisar **a qué hora del día**, antepones la pallabra con **-(e)ko** delan
 
 ## Marcadores temporales básicos
 
-Estos van a salite tolos díes:
+Estos van salite tolos díes:
 
 | Eusquera | Asturianu |
 |---|---|

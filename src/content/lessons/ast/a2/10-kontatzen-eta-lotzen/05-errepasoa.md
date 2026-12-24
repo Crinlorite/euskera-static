@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: Gaztetan + egunero + egiten nuen = imperfectu habitual. Güei-pasáu recién / futuru / agora mesmo son les otres tres.
+  explanation: Gaztetan + egunero + egiten nuen = imperfeutu habitual. Güei-pasáu recién / futuru / agora mesmo son les otres tres.
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: REPASU · "Nun sé si'l muséu va tar abiertu" = …
@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Pregunta indireuta en futuru: egongo da → egongo de**n**. Con -la sería una afirmación («que ta»), non una duda.'
+  explanation: 'Pregunta indireuta en futuru: egongo da → egongo de**n**. Con -la sería una afirmación («que ta»), non una dulda.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: REPASU · Cuando yera pequeña, solía dir a la playa = txikia ___, hondartzara joan ohi nintzen.
@@ -131,7 +131,7 @@ exercises:
 
 > *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noiz arte iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
-¿Entendístilo entero? Eso, exautamente, ye tener un A2.
+¿Entendístilu enteru? Eso, exautamente, ye tener un A2.
 
 ## L'autoevaluación honesta
 

@@ -72,7 +72,7 @@ exercises:
   - eu: esnatu / esnatzen naiz
     es: espertar / espierto
   - eu: jaiki / jaikitzen naiz
-    es: llevantase / llévome
+    es: llevantase / llevántome
   - eu: dutxatu / dutxatzen naiz
     es: duchase / dúchome
   - eu: jantzi / janzten naiz
@@ -84,7 +84,7 @@ exercises:
   - eu: afaldu / afaltzen dut
     es: cenar / ceno
   - eu: lan egin / lan egiten dut
-    es: trabayar / trabaixo
+    es: trabayar / trabayo
   - eu: lo egin / lo egiten dut
     es: dormir / duermo
   - eu: oheratu / oheratzen naiz
@@ -94,7 +94,7 @@ exercises:
   - eu: egunero
     es: cada día / tolos díes
   - eu: beti
-    es: siempres
+    es: siempre
   - eu: askotan
     es: de cutiu
   - eu: batzuetan
@@ -103,7 +103,7 @@ exercises:
     es: nunca
 ---
 
-Pa dicir lo que faes tolos díes, l'eusquera usa l'**aspeutu habitual**: garres el verbu (partizipiu) y añádes-y **-tzen** o **-ten**, dempués combíneslo col verbu auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
+Pa dicir lo que faes tolos díes, l'eusquera usa l'**aspeutu habitual**: garres el verbu (participiu) y añádes-y **-tzen** o **-ten**, dempués combíneslo col verbu auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
 
 ## La regla
 
@@ -127,8 +127,8 @@ Estos van **con izan** porque son intransitivos — el suxetu esperimenta l'aici
 | Partizipioa | Aspeutu habitual | Significáu |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | espierto |
-| *jaiki* | *jaikitzen naiz* | llévome |
-| *altxatu* | *altxatzen naiz* | llévome (variante de *jaiki*) |
+| *jaiki* | *jaikitzen naiz* | llevántome |
+| *altxatu* | *altxatzen naiz* | llevántome (variante de *jaiki*) |
 | *dutxatu* | *dutxatzen naiz* | dúchome |
 | *jantzi* | *janzten naiz* | vístome |
 | *joan* | *joaten naiz* | voi |
@@ -147,7 +147,7 @@ Estos van **con ukan** porque tienen suxetu y oxetu:
 | *afaldu* | *afaltzen dut* | ceno |
 | *jan* | *jaten dut* | como |
 | *edan* | *edaten dut* | bebo |
-| *lan egin* | *lan egiten dut* | trabaixo |
+| *lan egin* | *lan egiten dut* | trabayo |
 | *lo egin* | *lo egiten dut* | duermo |
 | *ikusi* | *ikusten dut* | veo |
 | *irakurri* | *irakurtzen dut* | lleo |
@@ -160,7 +160,7 @@ Estos van **con ukan** porque tienen suxetu y oxetu:
 | Eusquera | Asturianu |
 |---|---|
 | *egunero* | cada día / tolos díes |
-| *beti* | siempres |
+| *beti* | siempre |
 | *askotan* | de cutiu |
 | *batzuetan* | a vegaes |
 | *normalean* | de normal |

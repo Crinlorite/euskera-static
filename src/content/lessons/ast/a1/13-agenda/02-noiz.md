@@ -96,7 +96,7 @@ Pa falar de planes hai que dominar los marcadores temporales. Equí tienes los d
 
 ## La exa básica
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *atzo* | ayeri |
 | *gaur* | güei |
@@ -110,7 +110,7 @@ Tres pallabres curties (*atzo, gaur, bihar*) y *etzi* — con eso resuelves cuas
 
 Pa falar de "la selmana que vien", "el mes que vien" úsase **datorren** + nome:
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *datorren astean* | la selmana que vien |
 | *datorren astelehenean* | el llunes que vien |
@@ -129,7 +129,7 @@ Pa "esta selmana", "esti fin de selmana":
 
 ## Otros marcadores clave
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *orain* | agora |
 | *gero* | llueu, dempués |
@@ -154,4 +154,4 @@ Pa "esta selmana", "esti fin de selmana":
 - *Datorren astean lan asko izango dut.* — La selmana que vien voi tener munchu trabayu.
 - *Asteburu honetan ez dut planik.* — Esti fin de selmana nun tengo plan.
 
-> **Nota cultural:** n'eusquera "mañana" como momentu del día ye *goiza* y "mañana" como día siguiente ye *bihar*. La fras *bihar goizean* ("mañana pela mañana") xunta los dos. Nes primeres conversaciones ye mui frecuente fallar esti matiz, asina que convien afitalo dende'l principiu.
+> **Nota cultural:** n'eusquera "mañana" como momentu del día ye *goiza* y "mañana" como día siguiente ye *bihar*. La frase *bihar goizean* ("mañana pela mañana") xunta los dos. Nes primeres conversaciones ye mui frecuente fallar esti matiz, asina que convien afitalo dende'l principiu.

@@ -22,9 +22,9 @@ exercises:
   - eu: hura
     es: él/ella
   - eu: gu
-    es: nosotros
+    es: nós
   - eu: zuek
-    es: vosotros
+    es: vós
   - eu: haiek
     es: ellos/ellas
 - id: ex-04-pp-fb1

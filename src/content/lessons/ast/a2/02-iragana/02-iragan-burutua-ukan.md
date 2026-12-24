@@ -20,7 +20,7 @@ exercises:
   - Lleí'l llibru
   - Voi lleer el llibru
   answer: 2
-  explanation: '*Nuen* ye''l pasáu de *dut* (yo lo). *Irakurri nuen* = "leí" (pasáu completu).'
+  explanation: '*Nuen* ye''l pasáu de *dut* (yo lo). *Irakurri nuen* = "lleí" (pasáu completu).'
 - id: ex-a2-ir2-mc2
   type: multiple-choice
   prompt: ¿Qué forma d'"ukan" en pasáu correspuende a "ellos lo"?
@@ -107,7 +107,7 @@ Esta lleición amplía'l pasáu a los verbos **NOR-NORK** (transitivos: yo lo, t
 | zuek | **zenuten** | vós lo |
 | haiek | **zuten** | ellos lo |
 
-> Les formes terminen **siempres en -n**, y la primer lletra ye la marca de persona: **n-** (yo), **z-** (tu, él/ella, vós, ellos), **g-** (nós).
+> Les formes terminen **siempre en -n**, y la primer lletra ye la marca de persona: **n-** (yo), **z-** (tu, él/ella, vós, ellos), **g-** (nós).
 
 ## Oxetu plural — *nituen*
 
@@ -135,7 +135,7 @@ Si l'oxetu ye **plural** (los llibros, les entraes, les cerveces), l'auxiliar ca
 
 ## Verbos sintéticos: *eduki* y *jakin*
 
-Dos verbos muy frecuentes caltienen forma **sintética** en pasáu, igual que en presente (*daukat, dakit*):
+Dos verbos mui frecuentes caltienen forma **sintética** en pasáu, igual que en presente (*daukat, dakit*):
 
 ### *Eduki* (tener, posesión)
 

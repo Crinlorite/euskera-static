@@ -53,10 +53,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Qué quier dicir «Zertara zoaz tabernara»?
   options:
-  - ¿Quién va al bar?
-  - ¿De qué bar vienes?
-  - ¿A qué vas al bar?
-  - ¿Aú ta'l bar?
+  - ¿Quién va al chigre?
+  - ¿De qué chigre vienes?
+  - ¿A qué vas al chigre?
+  - ¿Aú ta'l chigre?
   answer: 2
   explanation: '«Zertara» = a qué (a facer qué); davezu respuéndese con verbu + -tzera: «kafe bat hartzera» (a tomar un café).'
 - id: ex-nz-fc
@@ -75,7 +75,7 @@ exercises:
   - eu: euskaltegira
     es: al euskaltegi
   - eu: tabernara
-    es: al bar
+    es: al chigre
   - eu: lanera
     es: al trabayu
   - eu: hondartzara
@@ -108,7 +108,7 @@ exercises:
   - eu: Zertara zoaz?
     es: ¿A qué vas?
   - eu: Erostera
-    es: A comprar
+    es: A mercar
 ---
 
 El **casu NORA** (tamién llamáu *adlativu*) marca **el destín** d'un movimientu: aú vas. N'asturianu suel traducise cola preposición **«a»** («voi *a* casa», «*a* Bilbao», «*al* parque»).
@@ -139,7 +139,7 @@ Pa responder, amestamos **`-ra`** al llugar de destín. El patrón axústase seg
 | etxe (casa) | **etxera** | *Etxera noa.* — Voi a casa. |
 | eskola | **eskolara** | *Eskolara doaz.* — Van a la escuela. |
 | euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Vamos al euskaltegi. |
-| taberna | **tabernara** | *Tabernara zoaz?* — ¿Vas al bar? |
+| taberna | **tabernara** | *Tabernara zoaz?* — ¿Vas al chigre? |
 | lan (trabayu) | **lanera** | *Lanera nator.* — Vengo al trabayu. (igualmente -era tres consonante) |
 | Bilbo | **Bilbora** | *Bilbora doa.* — Va a Bilbao. |
 | Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Vamos a Donostia la fin de selmana. |
@@ -169,20 +169,20 @@ Pa entrugar a **qué** vas (con qué oxetivu), úsase **Zertara zoaz?** y respu�
 >
 > — *Eta zertara?* — ¿Y a qué?
 >
-> — *Klasera, noski! Euskara ikastera.* — A clase, claro. A deprender euskera.
+> — *Klasera, noski! Euskara ikastera.* — A clase, claro. A deprender eusquera.
 >
 > — *Eta gero?* — ¿Y llueu?
 >
-> — *Tabernara goaz lagunekin pote bat hartzera.* — Vamos al bar colos collacios a tomar daqué.
+> — *Tabernara goaz lagunekin pote bat hartzera.* — Vamos al chigre colos collacios a tomar daqué.
 
-## Adverbios direccionales
+## Alverbios direicionales
 
 Los demostrativos tamién tienen la so forma NORA:
 
-| NON (locativu) | NORA (direición) | Significáu |
+| NON (llocativu) | NORA (direición) | Significáu |
 |---|---|---|
 | hemen | **hona** | p'acá |
-| hor | **horra** | p'ahí |
+| hor | **horra** | p'ehí |
 | han | **hara** | p'allá |
 
 - **Hona zatoz?** — ¿Vienes equí?

@@ -109,7 +109,7 @@ exercises:
 
 ## Les feches y les époques
 
-> *1990**ean** jaio nintzen.* — Nací en 1990. (añu + *-ean* si'l númberu acaba en consonante al lleelo, como 1990ean; *-an* si acaba en vocal, como 1982an)
+> *1990**ean** jaio nintzen.* — Nací en 1990. (añu + *-ean* si'l númberu acaba en consonante al lleelu, como 1990ean; *-an* si acaba en vocal, como 1982an)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Na so mocedá vivió en Pamplona.
 >
@@ -127,7 +127,7 @@ Fíxate nel equipu completu: *jaio zen / hazi zen* (NOR), *egin zituen / irakast
 
 > *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
-Pasáu → presente → futuru. Tres tiempos, una vida: la respuesta perfecta a "fálame de ti".
+Pasáu → presente → futuru. Tres tiempos, una vida: la respuesta perfeuta a "fálame de ti".
 
 ## Preguntar pola vida del otru
 

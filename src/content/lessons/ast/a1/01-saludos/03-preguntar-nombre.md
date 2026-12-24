@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-03-pn-mc1
   type: multiple-choice
-  prompt: ¿Cómo entrugues "¿Cómo te llames?" n'euskera?
+  prompt: ¿Cómo entrugues "¿Cómo te llames?" n'eusquera?
   options:
   - Zein da zure izena?
   - Nongoa zara?
@@ -52,7 +52,7 @@ Hai dos maneres igualmente correutes d'entrugar el nome:
 
 - **Zein** = cuál / qué (n'entrugues d'eleición)
 - **izena** = el nome (la `-a` final ye l'artículu "el/la")
-- **zure** = to / tuyo
+- **zure** = to / tuyu
 - **da** = ye
 
 ## Cómo responder

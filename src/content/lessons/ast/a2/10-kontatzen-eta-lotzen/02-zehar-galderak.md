@@ -19,7 +19,7 @@ exercises:
   - Nun quiero que venga
   - Diz que nun vien
   answer: 0
-  explanation: 'Pregunta indirecta: ez dakit + verbu con **-n** (etorriko de**n**) = nun sé si va venir.'
+  explanation: 'Pregunta indireuta: ez dakit + verbu con **-n** (etorriko de**n**) = nun sé si va venir.'
 - id: ex-a2-ko2-mc2
   type: multiple-choice
   prompt: 'Completa: "Galdetu diot ea gurekin bazkalduko ___."'
@@ -32,7 +32,7 @@ exercises:
   explanation: 'Dempués de *ea* (si), l''auxiliar toma **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) sería p''afirmaciones ("diz que…"), non preguntes.'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
-  prompt: ¿Cuál usa bien la pregunta indirecta con "non"?
+  prompt: ¿Cuál usa bien la pregunta indireuta con "non"?
   options:
   - Ez dakit non dago geltokia
   - Ez dakit non dagoen geltokia
@@ -97,11 +97,11 @@ exercises:
     es: cómo se fai → nun sé cómo se fai
 ---
 
-Hasta güei preguntabes de frente: *Etorriko da?* Agora vas aprender a preguntar **de llau**: *nun sé **si va venir***, *pregúnta-y **si tien tiempu***. Son les *zehar-galderak* (preguntes indirectes), y el so truco ye una sola lletra: **-n**.
+Hasta güei preguntabes de frente: *Etorriko da?* Agora vas aprender a preguntar **de llau**: *nun sé **si va venir***, *pregúnta-y **si tien tiempu***. Son les *zehar-galderak* (preguntes indireutes), y el so trucu ye una sola lletra: **-n**.
 
 ## La regla: l'auxiliar toma -n
 
-| Directa | Indirecta |
+| Direuta | Indireuta |
 |---|---|
 | *Etorriko **da**?* | *Ez dakit etorriko **den*** |
 | *Nor **da**?* | *Ez dakit nor **den*** |
@@ -145,7 +145,7 @@ Esi últimu *ea…!* sueltu ye eusquera faláu puru: deséu + suspense nuna pall
 
 ## El contraste con -la (el falsu amigu)
 
-Nun confundas la pregunta indirecta cola afirmación indirecta (unidá 04):
+Nun confundas la pregunta indireuta cola afirmación indireuta (unidá 04):
 
 > *Esan dit etorriko **dela**.* — Díxome **que** va venir. (afirmación → **-la**)
 >

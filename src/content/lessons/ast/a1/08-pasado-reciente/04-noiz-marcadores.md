@@ -24,7 +24,7 @@ exercises:
   explanation: '"Atzo" = ayeri; "arratsaldean" = pela tarde. Combinaos: "ayeri pela tarde".'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: Quies dicir "Esta mañana desayuné en casa". ¿Cómo lo dices?
+  prompt: Quies dicir "Esta mañana almorcé en casa". ¿Cómo lo dices?
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
@@ -37,11 +37,11 @@ exercises:
   prompt: 'Estrema: "askotan" vs "behin". ¿Qué quieren dicir?'
   options:
   - askotan = una vez; behin = de cutiu
-  - askotan = nunca; behin = siempres
+  - askotan = nunca; behin = siempre
   - askotan = de cutiu; behin = una vez
   - Les dos signifiquen lo mesmo
   answer: 2
-  explanation: '"Askotan" = de cutiu, munches vegaes. "Behin" = una vez (suele acompañar aiciones puntuales).'
+  explanation: '"Askotan" = de cutiu, munches vegaes. "Behin" = una vez (suel acompañar aiciones puntuales).'
 - id: ex-04-nm-fb1
   type: fill-in-blank
   prompt: Pasao mañana = ___ (rellena la pallabra).
@@ -65,7 +65,7 @@ exercises:
   - eu: gaur arratsaldean
     es: esta tarde
   - eu: atzo gauean
-    es: anoche
+    es: anueche
   - eu: orain
     es: agora
   - eu: lehen
@@ -115,7 +115,7 @@ Pa cuntar bien lo que pasó, precises dicir **cuándo**. Esta lleición date los
 
 ## Los marcadores básicos
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *gaur* | güei |
 | *atzo* | ayeri |
@@ -132,7 +132,7 @@ Pa cuntar bien lo que pasó, precises dicir **cuándo**. Esta lleición date los
 
 Los marcadores combínense con *goizean*, *arratsaldean*, *gauean* y compañía de la unidá anterior. La fórmula ye: **marcador + parte del día**.
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *gaur goizean* | esta mañana / güei pela mañana |
 | *gaur eguerdian* | güei a mediudía |
@@ -147,7 +147,7 @@ Los marcadores combínense con *goizean*, *arratsaldean*, *gauean* y compañía 
 
 ## Frecuencia y vegaes
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *behin* | una vez |
 | *bi aldiz* | dos vegaes |

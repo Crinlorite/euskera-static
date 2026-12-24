@@ -31,7 +31,7 @@ exercises:
   - hala ere
   - -lako
   answer: 3
-  explanation: '*-lako* ye''l sufixu causal subordináu: *etorri delako* = "porque vino". *Zeren* ye la conxunción inicial alternativa.'
+  explanation: '*-lako* ye''l sufixu causal subordináu: *etorri delako* = "porque vieno". *Zeren* ye la conxunción inicial alternativa.'
 - id: ex-a2-de4-fb1
   type: fill-in-blank
   prompt: Sé que va venir = Badakit etorriko ___ .
@@ -162,7 +162,7 @@ Pa espresar la **causa** ("porque"), tienes dos víes:
 
 | Asturianu | Eusquera |
 |---|---|
-| Porque vino | *Etorri **delako*** |
+| Porque vieno | *Etorri **delako*** |
 | Porque tengo fame | *Goseak nagoelako* (o *gose naizelako*) |
 | Porque ye importante | *Garrantzitsua **delako*** |
 | Porque nun me gusta | *Ez zaidalako gustatzen* |
@@ -176,7 +176,7 @@ Pa espresar la **causa** ("porque"), tienes dos víes:
 | Asturianu | Eusquera |
 |---|---|
 | Porque ye importante | *…, **zeren** garrantzitsua baita* |
-| …, yá que vino | *…, **zeren** etorri baita* |
+| …, yá que vieno | *…, **zeren** etorri baita* |
 
 > Ye la forma "romana" de causa, más formal o periodística. Na fala prefierse *-lako*.
 

@@ -16,14 +16,14 @@ exercises:
   prompt: '"Alaia" quier dicir…'
   options:
   - aburríu
-  - alegre
+  - allegre
   - nerviosu
-  - caláu
+  - calláu
   answer: 1
   explanation: '*alaia* ye "allegre". Ye ún de los axetivos de calter más comunes.'
 - id: ex-iza-mc2
   type: multiple-choice
-  prompt: Quies dicir "El mio pá ye trabayador". ¿Cuál ye la forma correcta?
+  prompt: Quies dicir "El mio pá ye trabayador". ¿Cuál ye la forma correuta?
   options:
   - Nire aita lan da
   - Nire aita langilea da
@@ -37,7 +37,7 @@ exercises:
   answers:
   - atsegina
   - jatorra
-  explanation: '*atsegina* o *jatorra* sirven pa "simpática" / "maja".'
+  explanation: '*atsegina* o *jatorra* sirven pa "simpática" / "maca".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Él ye calláu, pero yo soi parllador)
@@ -50,7 +50,7 @@ exercises:
   - eu: alaia
     es: allegre
   - eu: jatorra
-    es: maja, simpática
+    es: maca, simpática
   - eu: atsegina
     es: amable, prestosa
   - eu: ona
@@ -87,11 +87,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: alaia
-    es: alegre
+    es: allegre
   - eu: isila
-    es: caláu
+    es: calláu
   - eu: berritsua
-    es: falador
+    es: parllador
   - eu: lasaia
     es: tranquilu
   - eu: urduria
@@ -99,7 +99,7 @@ exercises:
   - eu: langilea
     es: trabayador
   - eu: alferra
-    es: vagu
+    es: folganzán
   - eu: jatorra
     es: simpáticu
 ---
@@ -113,7 +113,7 @@ Los axetivos vienen cuasi siempre por pareyes d'opuestos:
 | Eusquera | Asturianu | Contrariu |
 |---|---|---|
 | *alaia* | allegre | *triste* (triste — pero güeyu, eso ye un estáu) |
-| *jatorra* | majo, simpáticu | — |
+| *jatorra* | macu, simpáticu | — |
 | *atsegina* | amable, prestosu | — |
 | *ona* | bonu | *txarra* (malu) |
 | *isila* | calláu | *berritsua* (parllador) |
@@ -154,4 +154,4 @@ Una manera mui natural de presentar a daquién ye soltar 3-4 traces siguíes. L'
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> La mio ma ye mui maja y amable. Ye tranquila, pero'l mio pá ye nerviosu. El mio hermanu ye abondo traviesu, ¡pero yo soi formal!
+> La mio ma ye mui maca y amable. Ye tranquila, pero'l mio pá ye nerviosu. El mio hermanu ye abondo traviesu, ¡pero yo soi formal!

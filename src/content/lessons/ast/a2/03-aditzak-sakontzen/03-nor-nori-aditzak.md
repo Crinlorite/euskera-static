@@ -26,7 +26,7 @@ exercises:
   options:
   - Escaecílo
   - Escaecióseme
-  - Escaecílo/la
+  - Escaecílu/la
   - Escaecióme (él a min)
   answer: 1
   explanation: '*Ahaztu zait* = "escaecióseme" — el suxetu gramatical ye la cosa escaecida, y a min (zait) "llégame" l''escaezu.'
@@ -82,7 +82,7 @@ exercises:
     es: asocedióme
 ---
 
-Los verbos **NOR-NORI** son aquellos onde daqué (NOR) "asocéde-y a daquién" (NORI). El suxetu gramatical ye **la cosa**, non la persona — esactamente como *prestar* n'asturianu: *préstame'l cine* (a min préstame él, el cine).
+Los verbos **NOR-NORI** son aquellos onde daqué (NOR) "asocéde-y a daquién" (NORI). El suxetu gramatical ye **la cosa**, non la persona — exautamente como *prestar* n'asturianu: *préstame'l cine* (a min préstame él, el cine).
 
 N'A1 yá viste *gustatzen zait*. N'A2 amplíes el patrón a otros verbos bien útiles.
 
@@ -130,13 +130,13 @@ Pa NOR **plural**:
 | *erori* | cayer | *Erori zaizu boligrafoa* (cayósete'l bolígrafu) |
 | *gertatu* | asoceder | *Zer gertatu zaizu?* (¿qué t'asocedió?) |
 | *interesatu* | interesar | *Politika interesatzen zait* (interésame la política) |
-| *axola izan* | importar | *Ez zait axola* (non m'importa) |
+| *axola izan* | importar | *Ez zait axola* (nun m'importa) |
 
 ## Estructura: el suxetu ye la cosa
 
 > **NORI + NOR + verbu + auxiliar NOR-NORI**
 
-| Asturianu | Vascu | Notación |
+| Asturianu | Eusquera | Notación |
 |---|---|---|
 | Préstame'l cine | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Préstenme les películes | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
@@ -160,7 +160,7 @@ Pa falar de gustos nel pasáu:
 
 Una de les fórmules más útiles pa A2:
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | Paezme bien | *Ondo iruditzen zait* |
 | Paezme interesante | *Interesgarria iruditzen zait* |
@@ -170,7 +170,7 @@ Una de les fórmules más útiles pa A2:
 
 ## *Ahaztu zait* — escaecióseme
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | Escaecióseme | *Ahaztu zait* |
 | Escaeciéronseme les llaves | *Giltzak ahaztu zaizkit* |
@@ -193,4 +193,4 @@ Una de les fórmules más útiles pa A2:
 2. **Concordancia NOR.** Si la cosa ye plural, l'auxiliar ye plural: *zaizkit, zaizkio, zaizkigu...*
 3. **Esiste amás un tratu de confianza, el *hitanoa* o *hika***, con formes propies (*zait* → *zaidak / zaidan*, según se fale a un home o a una muyer). Tamién ye *batua*, pero solo s'usa ente xente mui cercana; n'A2 abasta con saber qu'esiste y usar les formes de la tabla.
 
-> **Nota cultural:** los falantes de vascu suelen abusar (con ciñu) de *iruditzen zait* pa opinar con cierta cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ye la versión vasca del "paezme que..." matizáu.
+> **Nota cultural:** los falantes d'eusquera suelen abusar (con ciñu) de *iruditzen zait* pa opinar con cierta cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ye la versión vasca del "paezme que..." matizáu.

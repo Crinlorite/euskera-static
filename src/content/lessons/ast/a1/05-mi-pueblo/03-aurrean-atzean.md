@@ -26,7 +26,7 @@ exercises:
   - eu: azpian
     es: debaxo
   - eu: artean
-    es: entre
+    es: ente
   - eu: ezkerrean
     es: a la esquierda
   - eu: eskuinean
@@ -65,7 +65,7 @@ exercises:
   - ehí, equí, ellí
   - equí, ellí, ehí
   answer: 1
-  explanation: 'Les tres distancies del euskera: HEMEN (cerca de min, "equí"), HOR (cerca del oyente, "ehí"), HAN (lloñe de los dos, "ellí").'
+  explanation: 'Les tres distancies del eusquera: HEMEN (cerca de min, "equí"), HOR (cerca del oyente, "ehí"), HAN (lloñe de los dos, "ellí").'
 - id: ex-aatz-fc
   type: flashcards
   cards:
@@ -99,11 +99,11 @@ exercises:
     es: ellí
 ---
 
-Una vegada sabes dicir "ta en X", el siguiente pasu ye dicir **ónde exactamente**: enriba, debaxo, al llau, detrás… N'euskera estes posiciones constrúyense siempre col patrón **llugar de referencia + posición**.
+Una vegada sabes dicir "ta en X", el siguiente pasu ye dicir **ónde exautamente**: enriba, debaxo, al llau, detrás… N'eusquera estes posiciones constrúyense siempre col patrón **llugar de referencia + posición**.
 
 ## Les posiciones básiques
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *aurrean* | delantre |
 | *atzean* | detrás |
@@ -121,7 +121,7 @@ Una vegada sabes dicir "ta en X", el siguiente pasu ye dicir **ónde exactamente
 
 La fórmula básica ye **(referencia)-(r)en + posición**. La referencia toma'l xenitivu `-(r)en` (lo que val "del/de la" n'asturianu):
 
-| Euskera | Asturianu (lliteral) |
+| Eusquera | Asturianu (lliteral) |
 |---|---|
 | **mahaiaren gainean** | enriba de la mesa (lit. "de la mesa, enriba") |
 | **etxearen aurrean** | delantre de la casa |
@@ -142,9 +142,9 @@ Patrón: la referencia va primero, **dempués** la posición. Ye xustamente al r
 
 ## Alverbios de llugar: hemen / hor / han
 
-Pa señalar de forma rápida hai tres alverbios — son **tres distancies**, les mesmes que n'asturianu (*equí / ehí / allí*):
+Pa señalar de forma rápida hai tres alverbios — son **tres distancies**, les mesmes que n'asturianu (*equí / ehí / ellí*):
 
-| Euskera | Asturianu | Cuándo |
+| Eusquera | Asturianu | Cuándo |
 |---|---|---|
 | *hemen* | equí | cerca del falante |
 | *hor* | ehí | cerca del oyente |

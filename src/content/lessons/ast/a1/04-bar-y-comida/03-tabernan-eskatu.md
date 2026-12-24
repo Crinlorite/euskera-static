@@ -34,7 +34,7 @@ exercises:
   explanation: '*Kafe bat, mesedez* — "Un café, por favor". El sustantivu pierde la `-a` al dir con *bat*.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '"Voi tomar un cortao" = Ebakia ___ ___.'
+  prompt: '"Voi tomar un cortáu" = Ebakia ___ ___.'
   answers:
   - hartuko dut
   explanation: '*hartuko dut* = "voi tomar". Ye una manera mui común de pedir.'
@@ -92,7 +92,7 @@ exercises:
     es: bonu
 ---
 
-Pedir nel chigre ye una de les coses más útiles que vas saber dicir n'eusquera. La fórmula básica ye mui directa: nome de lo que quies + **bat** (unu) + **mesedez** (por favor). Y yá ta.
+Pedir nel chigre ye una de les coses más útiles que vas saber dicir n'eusquera. La fórmula básica ye mui direuta: nome de lo que quies + **bat** (unu) + **mesedez** (por favor). Y yá ta.
 
 ## La fórmula mínima
 
@@ -101,26 +101,26 @@ Pedir nel chigre ye una de les coses más útiles que vas saber dicir n'eusquera
 Eso resuélvete'l 80% de les situaciones. Fíxate en dos coses:
 
 1. El sustantivu pierde la `-a` final cuando va con **bat**: *kafea* → *kafe bat*. Si la `-a` ye parte de la pallabra y non l'artículu (*gazta*, *tortilla*), queda: *gazta bat*, *tortilla bat*.
-2. **mesedez** ponse a la fin, separtao por una posa.
+2. **mesedez** ponse a la fin, separtáu por una posa.
 
 | Pides | N'eusquera |
 |---|---|
 | Un café | *Kafe bat, mesedez.* |
 | Un zurito (media caña) | *Zurito bat, mesedez.* |
 | Un agua | *Ur bat, mesedez.* |
-| Un vinu tinto | *Ardo beltz bat, mesedez.* |
+| Un vinu tintu | *Ardo beltz bat, mesedez.* |
 | Una sidra | *Sagardo bat, mesedez.* |
 
 ## Variantes con verbos
 
 Pa sonar un poco más natural y menos "robot", hai otres maneres igualmente correutes:
 
-- **Hartuko dut...** — *Voi tomar...* (lliteral: "tomaré"). Mui usao.
-  - *Ebakia hartuko dut.* — Voi tomar un cortao.
+- **Hartuko dut...** — *Voi tomar...* (lliteral: "tomaré"). Mui usáu.
+  - *Ebakia hartuko dut.* — Voi tomar un cortáu.
   - *Garagardo bat hartuko dut.* — Voi tomar una cerveza.
 - **Niretzat...** — *Pa min...* (cuando tais pidiendo delles persones).
   - *Niretzat kafe hutsa, mesedez.* — Pa min un café solo, por favor.
-- **Nahi dut...** — *Quiero...* (más directu, en dellos contestos pue sonar briscu; meyor *hartuko dut*).
+- **Nahi dut...** — *Quiero...* (más direutu, en dellos contestos pue sonar bruscu; meyor *hartuko dut*).
 
 ## Ufrir y aceptar
 
@@ -134,9 +134,9 @@ Cuando daquién te ufre daqué:
 
 ## Llamar al camareru
 
-N'eusquera el "ei" típicu pa llamar l'atención ye **Aizu!** (informal y mui usao) o **Mesedez!** (daqué más formal):
+N'eusquera el "ei" típicu pa llamar l'atención ye **Aizu!** (informal y mui usáu) o **Mesedez!** (daqué más formal):
 
-> *Aizu, ebakia mesedez!* — ¡Ei, un cortao por favor!
+> *Aizu, ebakia mesedez!* — ¡Ei, un cortáu por favor!
 
 ## Comentar y estimar
 
@@ -157,4 +157,4 @@ N'eusquera el "ei" típicu pa llamar l'atención ye **Aizu!** (informal y mui us
 >
 > — *Ederki!* — ¡Estupendu!
 
-> **Nota cultural:** nuna tabierna vasca lo normal ye pedir na barra, beber de pie y falar alto. *Mesedez* y *eskerrik asko* son básicos pero non obligatorios en cada frase — al contrariu de lo que podríes pensar, nun se considera de mala educación un "*ebakia*" secu, siempres que'l tonu seya cordial.
+> **Nota cultural:** nun chigre vascu lo normal ye pedir na barra, beber de pie y falar alto. *Mesedez* y *eskerrik asko* son básicos pero non obligatorios en cada frase — al contrariu de lo que podríes pensar, nun se considera de mala educación un "*ebakia*" secu, siempre que'l tonu seya cordial.

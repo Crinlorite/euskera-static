@@ -24,7 +24,7 @@ exercises:
   - eu: erosketak egin
     es: facer la compra
   - eu: zaborra atera
-    es: sacar la basura
+    es: sacar la basoria
 - id: ex-09-03-mc1
   type: multiple-choice
   prompt: "¿Cómo se diz «fregar los platos»?"
@@ -64,7 +64,7 @@ exercises:
     - { eu: "harrikoa egin", es: "fregar (espresión)" }
     - { eu: "arropa lisatu", es: "planchar la ropa" }
     - { eu: "arropa zabaldu", es: "tender la ropa" }
-    - { eu: "zaborra atera", es: "sacar la basura" }
+    - { eu: "zaborra atera", es: "sacar la basoria" }
     - { eu: "erosketak egin", es: "facer la compra" }
     - { eu: "xurgagailua pasatu", es: "pasar l'aspiradora" }
     - { eu: "bazkaria prestatu", es: "preparar la comida" }
@@ -74,11 +74,11 @@ exercises:
     - { eu: "astean behin", es: "una vez per selmana" }
 ---
 
-Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (xeres de casa). N'euskera, los verbos suelen dase en forma de **participiu** (`-tu`, `-i`, `-n`), que ye la forma «de diccionariu»: *garbitu*, *prestatu*, *jaso*…
+Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (xeres de casa). N'eusquera, los verbos suelen dase en forma de **participiu** (`-tu`, `-i`, `-n`), que ye la forma «de diccionariu»: *garbitu*, *prestatu*, *jaso*…
 
 ## Verbos clave
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *garbitu* | llimpiar |
 | *prestatu* | preparar |
@@ -100,7 +100,7 @@ Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (
 | Tender la ropa | *arropa zabaldu* |
 | Planchar la ropa | *arropa lisatu* |
 | Llimpiar el bañu | *komuna garbitu* |
-| Sacar la basura | *zaborra atera* |
+| Sacar la basoria | *zaborra atera* |
 | Preparar la comida | *bazkaria prestatu* |
 | Facer la compra | *erosketak egin* |
 | Pasiar al perru | *txakurra paseatu* |

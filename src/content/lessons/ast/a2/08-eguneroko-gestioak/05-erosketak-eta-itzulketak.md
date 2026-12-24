@@ -5,7 +5,7 @@ code: 05-erosketak-eta-itzulketak
 unit: 08-eguneroko-gestioak
 level: a2
 order: 5
-title: Erosketak eta itzulketak — cambeos y devoluciones
+title: Erosketak eta itzulketak — cambios y devoluciones
 estimatedMinutes: 13
 covers:
 - a2-shopping-returns
@@ -32,7 +32,7 @@ exercises:
   explanation: "*Dirua itzuliko didazue?* = ¿devolvéisme'l dineru? *Itzuli* ye'l verbu estrella de la lleición: devolver Y volver. Güeyu: *Dirua itzuli nahi nuke* sería \"(yo) querría devolver el dineru\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
-  prompt: Pa cambear o devolver daqué, casi siempre te van pidir…
+  prompt: Pa cambiar o devolver daqué, casi siempre te van pidir…
   options:
   - Pasahitza
   - Errolda-agiria
@@ -42,62 +42,62 @@ exercises:
   explanation: '*Tiketa* = el tique/recibu. Ensin tique nun hai paraísu (nin devolución).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: "¿Podo probar estos pantalones? = praka hauek ___ ditzaket?"
+  prompt: "¿Puedo probar estos pantalones? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba"]
   explanation: "*Probatu* = probar(se). Con ahalera: probatu **ditzaket** o, col raigañu, **proba ditzaket** (plural: les prendes \"praka\" van en plural, como n'asturianu)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Quéda-yme pequeñu; quiero cambealo = txikia geratzen zait; ___ nahi dut.
+  prompt: Quédame pequeñu; quiero cambialo = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = cambear. *Geratzen zait* = quéda-yme (NOR-NORI: la prenda A MÍ).'
+  explanation: '*Aldatu* = cambiar. *Geratzen zait* = quédame (NOR-NORI: la prenda A MÍ).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
     - { eu: "probatu", es: "probar(se)" }
     - { eu: "probagela", es: "el probador" }
     - { eu: "neurria / talla", es: "la talla" }
-    - { eu: "ondo geratzen zait", es: "quéda-yme bien" }
+    - { eu: "ondo geratzen zait", es: "quédame bien" }
     - { eu: "txikiegia", es: "demasiáu pequeñu" }
     - { eu: "handiegia", es: "demasiáu grande" }
-    - { eu: "aldatu", es: "cambear" }
+    - { eu: "aldatu", es: "cambiar" }
     - { eu: "itzuli", es: "devolver" }
     - { eu: "dirua itzuli", es: "devolver el dineru" }
     - { eu: "tiketa", es: "el tique" }
     - { eu: "merkealdiak", es: "les rebaixes" }
     - { eu: "deskontua", es: "el descuentu" }
     - { eu: "beste kolore batean", es: "n'otru color" }
-    - { eu: "akats bat dauka", es: "tien un defectu" }
+    - { eu: "akats bat dauka", es: "tien un defeutu" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
   - eu: Probatu dezaket?
-    es: ¿Podo probalo?
+    es: ¿Puedo probalo?
   - eu: Ondo geratzen zait
-    es: Quéda-yme bien
+    es: Quédame bien
   - eu: Handiegia da
-    es: Quéda-yme grande
+    es: Quédame grande
   - eu: Aldatu nahi nuke
-    es: Querría cambealo
+    es: Querría cambialo
   - eu: Tiketa badaukazu?
     es: ¿Tien el tique?
   - eu: Akats bat dauka
-    es: Tien un defectu
+    es: Tien un defeutu
 ---
 
-Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: probar ropa, engarrase coles talles y — el xefe final — **cambear o devolver** ensin sudar. Con dos vieyos amigos trabayando: el *-egi* (demasiáu) y el NOR-NORI (*geratzen zait*).
+Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: probar ropa, engarrase coles talles y — el xefe final — **cambiar o devolver** ensin sudar. Con dos vieyos amigos trabayando: el *-egi* (demasiáu) y el NOR-NORI (*geratzen zait*).
 
 ## Nel probador
 
 | Asturianu | Eusquera |
 |---|---|
-| ¿Podo probalo? | *Probatu dezaket?* |
+| ¿Puedo probalo? | *Probatu dezaket?* |
 | El probador | *probagela* |
 | La talla | *neurria / talla* |
 | ¿Qué talla uses? | *Zein neurri erabiltzen duzu?* |
-| Quéda-yme bien / mal | *Ondo / gaizki geratzen zait* |
+| Quédame bien / mal | *Ondo / gaizki geratzen zait* |
 | Demasiáu grande / pequeñu | *Handiegia / txikiegia* |
-| ¿Teníaislo n'otru color? | *Beste kolore batean baduzue?* |
+| ¿Tenéislo n'otru color? | *Beste kolore batean baduzue?* |
 | ¿Y nuna talla más? | *Eta neurri bat handiagoan?* |
 
 > *— Praka hauek **probatu ditzaket**?*
@@ -108,17 +108,17 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 >
 > *— Ez… **txikiegiak dira**. **42an baduzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI puru: la prenda (NOR) quéda-yme A MÍ (NORI). En plural: *geratzen zaizkit* (quédenme).
+*Geratzen zait / zaizkizu* — NOR-NORI puru: la prenda (NOR) quédame A MÍ (NORI). En plural: *geratzen zaizkit* (quédenme).
 
-## Cambear y devolver
+## Cambiar y devolver
 
 | Asturianu | Eusquera |
 |---|---|
-| Quiero cambealo | *Aldatu nahi dut* |
+| Quiero cambialo | *Aldatu nahi dut* |
 | Quiero devolvelo | *Itzuli nahi dut* |
 | ¿Devuélvenme'l dineru? | *Dirua itzuliko didazue?* |
 | El tique | *tiketa* |
-| Tien un defectu | *Akats bat dauka* |
+| Tien un defeutu | *Akats bat dauka* |
 | Ta ensin estrenar | *Erabili gabe dago* |
 | El plazu de devolución | *Itzultzeko epea* |
 
@@ -132,7 +132,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 >
 > *— Primeran, eskerrik asko.*
 
-Fíxate nel NOR-NORI-NORK encadenáu: *itzuliko didazue* (vais devolve-ylo), *itzuliko dizugu* (vamos devolvete-ylo). La unidá 03 trabayando na vida real.
+Fíxate nel NOR-NORI-NORK encadenáu: *itzuliko didazue* (vais devolvémelo), *itzuliko dizugu* (vamos devolvételo). La unidá 03 trabayando na vida real.
 
 ## Rebaixes y precios (repasu con chispa)
 
@@ -145,5 +145,5 @@ Fíxate nel NOR-NORI-NORK encadenáu: *itzuliko didazue* (vais devolve-ylo), *it
 ## El resume de bolsu
 
 1. **Probar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* pa les talles.
-2. **Cambear**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
+2. **Cambiar**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Devolver**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

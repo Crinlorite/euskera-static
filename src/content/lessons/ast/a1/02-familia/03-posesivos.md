@@ -43,7 +43,7 @@ exercises:
   explanation: '"Gure" ye''l posesivu de "nós".'
 ---
 
-Los posesivos n'eusquera colóquense **delantre del sustantivu**, igual que n'asturianu. Nun cambien de forma según el xéneru del oxetu teníu (nun hai "míu/mía", solo *nire*).
+Los posesivos n'eusquera colóquense **delantre del sustantivu**, igual que n'asturianu. Nun cambien de forma según el xéneru del oxetu poseyíu (nun hai "míu/mía", solo *nire*).
 
 ## Tabla completa
 
@@ -63,6 +63,6 @@ Los posesivos n'eusquera colóquense **delantre del sustantivu**, igual que n'as
 Combina lo aprendío pa describir a la to familia:
 
 - *Nire aita Mattin da.* — El mio padre ye Mattin.
-- *Zure ama nongoa da?* — ¿De ónde ye la to madre?
+- *Zure ama nongoa da?* — ¿D'ónde ye la to madre?
 - *Bere arreba Donostiakoa da.* — La so hermana ye de Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — Los nuesos güelos viven en Bilbao.

@@ -41,7 +41,7 @@ exercises:
   explanation: '*Ikusi* + *-ko* = *ikusiko*. La partícula -ko marca''l futuru.'
 - id: ex-fut-fb2
   type: fill-in-blank
-  prompt: '"Diré con vosotros" = Zuekin joan___ naiz.'
+  prompt: '"Diré con vós" = Zuekin joan___ naiz.'
   answers:
   - go
   - GO
@@ -75,7 +75,7 @@ exercises:
     es: traerélo
 ---
 
-El **futuru próximu** n'euskera ye perregular: añades una partícula al verbu na so forma base y mantién l'auxiliar conxugáu en presente. Con esta lleición desbloquies casi cualquier "faré, diré, veré...".
+El **futuru próximu** n'eusquera ye perregular: añades una partícula al verbu na so forma base y mantienes l'auxiliar conxugáu en presente. Con esta lleición desbloquies casi cualquier "faré, diré, veré...".
 
 ## La regla nuna llinia
 
@@ -151,4 +151,4 @@ Y la entruga:
 - ***Etorriko al zara**?* — ¿Vendrás?
 - ***Joango al gara** mendira?* — ¿Diremos al monte?
 
-> **Nota cultural:** n'euskera el futuru con *-ko/-go* úsase tamién pa munches coses que n'asturianu son presente simple: *Zer hartuko duzu?* — "¿Qué tomes / vas tomar?". Ye una de les "voces" más carauterístiques del idioma; cuanto antes s'avece l'oyíu, meyor.
+> **Nota cultural:** n'eusquera el futuru con *-ko/-go* úsase tamién pa munches coses que n'asturianu son presente simple: *Zer hartuko duzu?* — "¿Qué tomes / vas tomar?". Ye una de les "voces" más carauterístiques del idioma; cuanto antes s'avece l'oyíu, meyor.

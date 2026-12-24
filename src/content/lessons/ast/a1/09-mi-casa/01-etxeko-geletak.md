@@ -18,7 +18,7 @@ exercises:
   - eu: logela
     es: dormitoriu
   - eu: komuna
-    es: baño
+    es: bañu
   - eu: egongela
     es: salón
   - eu: sarrera
@@ -90,7 +90,7 @@ Entamamos polo más básico de cualquier vivienda: les **habitaciones**. La pall
 
 ## Vocabulariu base
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *etxea* | la casa |
 | *pisua* | el pisu (vivienda nun edificiu) |
@@ -106,7 +106,7 @@ Entamamos polo más básico de cualquier vivienda: les **habitaciones**. La pall
 
 ## Cómo se formen dellos nomes
 
-L'euskera ye perclaru con estes pallabres. Si mires cómo tán compuestes, recuérdesles meyor:
+L'eusquera ye perclaru con estes pallabres. Si mires cómo tán compuestes, recuérdesles meyor:
 
 - **logela** → *lo* (suañu) + *gela* (sala) = "sala del suañu" → dormitoriu
 - **egongela** → *egon* (tar) + *gela* = "sala d'estar" → salón
@@ -116,7 +116,7 @@ L'euskera ye perclaru con estes pallabres. Si mires cómo tán compuestes, recu�
 
 ## Edificiu: planta y ascensor
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *solairua* | planta (1ª, 2ª…) |
 | *igogailua* | ascensor |
@@ -135,4 +135,4 @@ Pa dicir en qué planta vives:
 - **Non dago sukaldea?** — ¿Ónde ta la cocina?
 - **Etxeak badu balkoirik?** — ¿Tien balcón la casa?
 
-> **Nota cultural:** en Navarra y na zona vasco-castellana ye davezu dicir *pisua* pa la vivienda urbana y *etxea* pa la casa familiar/pueblu. Nel día a día entemécense ensin problema.
+> **Nota cultural:** en Navarra y na zona vasco-castellana ye habitual dicir *pisua* pa la vivienda urbana y *etxea* pa la casa familiar/pueblu. Nel día a día entemécense ensin problema.

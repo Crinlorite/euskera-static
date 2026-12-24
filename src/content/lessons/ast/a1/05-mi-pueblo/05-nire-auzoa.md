@@ -39,7 +39,7 @@ exercises:
   prompt: Vivu cerca del centru = Erdigunetik gertu ___ naiz.
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "vivu" (yo). Acuérdate de que pa "vivir en" usamos siempre "bizi".'
+  explanation: '"Bizi naiz" = "vivu" (yo). Alcuérdate de que pa "vivir en" usamos siempre "bizi".'
 - id: ex-na-fb2
   type: fill-in-blank
   prompt: Nel mio pueblu nun hai hospital = Nire herrian ez dago ospitale___.
@@ -96,9 +96,9 @@ exercises:
   - eu: Zer dago auzoan?
     es: ¿Qué hai nel barriu?
   - eu: Non dago euskaltegia?
-    es: ¿Ónde ta'l euskaltegi?
+    es: ¿Ónde ta l'euskaltegi?
   - eu: Ba al dago tabernarik?
-    es: ¿Hai dalgún bar?
+    es: ¿Hai dalgún chigre?
   - eu: erdigunea
     es: el centru
   - eu: hiri handi bat
@@ -118,7 +118,7 @@ Una descripción típica de barriu o pueblu sigue esti orde:
 
 ## Vocabulariu de descripción
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *handi* | grande |
 | *txiki* | pequeñu |
@@ -133,7 +133,7 @@ Una descripción típica de barriu o pueblu sigue esti orde:
 | *erdigunean* | nel centru |
 | *kanpoaldean* | nes afueres |
 
-> Acuérdate: los axetivos n'euskera van **detrás del sustantivu** y añádeseyos l'artículu `-a`. *Auzo + handi + a* → *auzo handia* ("el barriu grande"); *auzo + txiki + a* → *auzo txikia*.
+> Alcuérdate: los axetivos n'eusquera van **detrás del sustantivu** y añádeseyos l'artículu `-a`. *Auzo + handi + a* → *auzo handia* ("el barriu grande"); *auzo + txiki + a* → *auzo txikia*.
 
 ## Combinar too: exemplu modelu
 
@@ -141,7 +141,7 @@ Una descripción típica de barriu o pueblu sigue esti orde:
 
 Traducción llibre:
 
-> Vivu en Pamplona, nel barriu Txantrea. El barriu nun ye pergrande, pero ye tranquilu y guapu. Nel barriu hai un supermercáu pequeñu, dos bares y una panadería. La escuela ta al llau de la plaza, y la biblioteca detrás de la escuela. El parque ye grande, y perbonu pa los neños. Nel barriu nun hai cine, pero eso nun ye problema: el cine ta nel centru, y queda cerca. La mio casa ta nel segundu pisu, nuna cai tranquila.
+> Vivu en Pamplona, nel barriu Txantrea. El barriu nun ye pergrande, pero ye tranquilu y guapu. Nel barriu hai un supermercáu pequeñu, dos chigres y una panadería. La escuela ta al llau de la plaza, y la biblioteca detrás de la escuela. El parque ye grande, y perbonu pa los neños. Nel barriu nun hai cine, pero eso nun ye problema: el cine ta nel centru, y queda cerca. La mio casa ta nel segundu pisu, nuna cai tranquila.
 
 ## Entrugues que te van facer
 

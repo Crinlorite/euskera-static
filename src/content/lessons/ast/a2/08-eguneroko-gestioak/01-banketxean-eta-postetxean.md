@@ -95,7 +95,7 @@ Unidá nueva: **la vida práutica**. Naide viaxa tolos díes, pero tol mundu aca
 
 ## Nel bancu (banketxea)
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | La cuenta | *kontua* |
 | Abrir una cuenta | *kontua ireki / zabaldu* |
@@ -106,7 +106,7 @@ Unidá nueva: **la vida práutica**. Naide viaxa tolos díes, pero tol mundu aca
 | El caxeru automáticu | *kutxazaina* |
 | La comisión | *komisioa* |
 
-> *Egun on, **kontu bat ireki nahi nuke**.* — Bonos díes, querdría abrir una cuenta.
+> *Egun on, **kontu bat ireki nahi nuke**.* — Bonos díes, querría abrir una cuenta.
 >
 > ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* — Tengo que facer una tresferencia a Alemaña. ¿Hai comisión?
 >
@@ -116,7 +116,7 @@ Unidá nueva: **la vida práutica**. Naide viaxa tolos díes, pero tol mundu aca
 
 ## En correos (postetxea)
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | La carta | *gutuna* |
 | El paquete | *paketea* |

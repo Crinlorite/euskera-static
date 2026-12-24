@@ -90,7 +90,7 @@ exercises:
     es: ta bien (estáu)
 ---
 
-Esta ye probablemente la distinción más esbaxinadiza del A1 n'eusquera. Como n'asturianu "ser" vs "tar", pero con dos diferencies importantes: **(1) los axetivos camuden de forma** y **(2) delles pallabres solo s'usen con ún de los dos verbos**.
+Esta ye probablemente la distinción más esnidiosa del A1 n'eusquera. Como n'asturianu "ser" vs "tar", pero con dos diferencies importantes: **(1) los axetivos camuden de forma** y **(2) delles pallabres solo s'usen con ún de los dos verbos**.
 
 ## La regla nuna llinia
 
@@ -122,7 +122,7 @@ Mira cómo camuda la pallabra escoyida según fales de cualidá o d'estáu:
 ## Casos típicos d'A1
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — Soi trabayadora, pero güei toi cansada.
-- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz ye muy macu, pero ta enfadáu.
+- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz ye mui macu, pero ta enfadáu.
 - *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — La ma de Maialen ye moza. Ta contenta porque güei ye'l so cumpleaños.
 
 ## Pregunta correutamente

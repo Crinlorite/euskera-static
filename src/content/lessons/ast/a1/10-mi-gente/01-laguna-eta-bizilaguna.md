@@ -24,9 +24,9 @@ exercises:
   prompt: ¿Quién ye'l to "bizilaguna"?
   options:
   - To hermanu
-  - To xefe
-  - To vecín
-  - To profesor
+  - El to xefe
+  - El to vecín
+  - El to profesor
   answer: 2
   explanation: '"Bizi" (vivir) + "laguna" (compañeru/a) = "compañeru/a de vivienda" → vecín/a (del to portal o barriu).'
 - id: ex-10-01-mc2
@@ -41,7 +41,7 @@ exercises:
   explanation: '"Lan" (trabayu) + "kide" (miembru/compañeru) = "compañeru de trabayu".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: "La mió cuadrila = nire ___."
+  prompt: "La mio cuadrila = nire ___."
   answers: ["kuadrilla"]
   explanation: "\"Kuadrilla\" ye un préstamu del castellán \"cuadrilla\", y n'Euskal Herria ye central na vida social."
 - id: ex-10-01-fc
@@ -59,7 +59,7 @@ exercises:
     - { eu: "kuadrilla", es: "cuadrila" }
     - { eu: "kuadrillakide", es: "miembru de la cuadrila" }
     - { eu: "bikotekidea", es: "pareya" }
-    - { eu: "nire ondoko bizilaguna", es: "el mió vecín/a de la vera" }
+    - { eu: "nire ondoko bizilaguna", es: "el mio vecín/a de la vera" }
     - { eu: "gazteen kuadrilla", es: "la cuadrila de los mozos" }
 ---
 
@@ -67,7 +67,7 @@ Nesta unidá centrámonos na xente que te rodea: los **bizilagunak** (vecinos), 
 
 ## Les pallabres clave
 
-| Euskera | Asturianu | De qué tipu de rellación |
+| Eusquera | Asturianu | De qué tipu de rellación |
 |---|---|---|
 | *laguna* | amigu/a | confianza personal |
 | *lagun mina* | amigu/a íntimu/a | confianza máxima |
@@ -97,13 +97,13 @@ Les dos tradúcense como "vecín", pero hai un matiz:
 - **bizilaguna** → quien vive nel to mesmu edificiu / portal. Veslu nel ascensor, na escalera.
 - **auzokidea** → vecín del barriu, en sentíu más ampliu.
 
-En conversación cotidiana méclense, pero en contestos formales (xuntes de comunidá, avisos nel portal) suel apaecer **bizilaguna**.
+En conversación cotidiana entemécense, pero en contestos formales (xuntes de comunidá, avisos nel portal) suel apaecer **bizilaguna**.
 
 ## Kuadrilla — daqué más qu'un grupu d'amigos
 
 La **kuadrilla** ye una institución social mui d'Euskal Herria: un grupu zarráu d'amigos/es que se forma normalmente na adolescencia y se caltién décades.
 
-- **Nire kuadrillarekin afaltzera noa.** — Voi cenar cola mió cuadrila.
-- **Bera nire kuadrillakidea da.** — Ye de la mió cuadrila.
+- **Nire kuadrillarekin afaltzera noa.** — Voi cenar cola mio cuadrila.
+- **Bera nire kuadrillakidea da.** — Ye de la mio cuadrila.
 
 > **Nota cultural:** la diferencia ente "amigos" y "kuadrilla" ye que la cuadrila queda **regularmente** (selmana sí, selmana tamién), tien rituales propios (la comida del domingu, les fiestes del pueblu, la ronda en chigres concretos) y de cutiu herédase: fíos y fíes conócense y formen la so propia cuadrila siguiendo a la de los padres.

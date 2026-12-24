@@ -76,7 +76,7 @@ Esta lleición date les ferramientes pa falar de **fiestes y costumes** y pa **c
 
 ## Fiestes vasques: vocabulariu nuclear
 
-| Data | Fiesta | Castellán curtiu |
+| Data | Fiesta | Asturianu curtiu |
 |---|---|---|
 | 23 de xunu | *San Joan sua* | Foguera de San Xuan |
 | 31 d'avientu | *Urtezahar* | Nuechevieya |
@@ -179,4 +179,4 @@ Estructura útil:
 | Ye asemeyáu a | *Antzekoa da* |
 | Ye mui distintu | *Oso ezberdina da* |
 
-> **Nota cultural:** les fiestes vasques son ún de los temes A2 más recurrentes n'exámenes oficiales y conversaciones reales. Compón una **descripción de la to propia fiesta favorita** en cinco frases: cuándo, ónde, qué se fai, qué te gusta y compárala con otra. Ye un exerciciu integrador perfectu.
+> **Nota cultural:** les fiestes vasques son ún de los temes A2 más recurrentes n'exámenes oficiales y conversaciones reales. Compón una **descripción de la to propia fiesta favorita** en cinco frases: cuándo, ónde, qué se fai, qué te gusta y compárala con otra. Ye un exerciciu integrador perfeutu.

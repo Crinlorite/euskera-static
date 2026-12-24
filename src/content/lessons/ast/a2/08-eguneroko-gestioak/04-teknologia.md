@@ -78,7 +78,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: piztu
-    es: encender
+    es: prender
   - eu: itzali
     es: apagar
   - eu: gorde
@@ -91,11 +91,11 @@ exercises:
     es: compartir
 ---
 
-Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que uses cien veces al día — agora n'euskera, que perriba presume de pallabres tresparentes y bien construyíes (*pasahitza* = pallabra de pasu; *sakelakoa* = "el de bolsu").
+Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que uses cien veces al día — agora n'eusquera, que amás presume de pallabres tresparentes y bien construyíes (*pasahitza* = pallabra de pasu; *sakelakoa* = "el de bolsu").
 
 ## Los aparatos
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | L'ordenador | *ordenagailua* |
 | El (ordenador) portátil | *eramangarria* |
@@ -108,7 +108,7 @@ Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que 
 
 ## La rede y les cuentes
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | La rede / internet | *sarea / internet* |
 | El wifi | *wifia* |
@@ -126,7 +126,7 @@ Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que 
 
 ## Los verbos dixitales
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | Prender / apagar | *piztu / itzali* |
 | Descargar / baxar | *deskargatu / jaitsi* |
@@ -137,7 +137,7 @@ Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que 
 | Buscar (na rede) | *bilatu* |
 | Funcionar / furrular | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — L'ordenador va mal; apágalo y préndilo — la solución de siempre.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — L'ordenador va mal; apágalu y préndilu — la solución de siempre.
 >
 > *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — ¿Guardasti les semeyes? ¡Nun desanicies nada!
 >
@@ -157,4 +157,4 @@ Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que 
 >
 > *— **Hurrengoan kobratu egingo dizut**.* 😄
 
-> **Nota:** l'euskera dixital ta muy vivu: el software llibre y la Wikipedia n'euskera son potentes, y el to móvil enteru pue dir n'euskera (*Ezarpenak → Hizkuntza*). Ponelo ye, de fechu, un truquín d'estudiu brutal: inmersión diaria gratis.
+> **Nota:** l'eusquera dixital ta muy vivu: el software llibre y la Wikipedia n'eusquera son potentes, y el to móvil enteru pue dir n'eusquera (*Ezarpenak → Hizkuntza*). Ponelo ye, de fechu, un truquín d'estudiu brutal: inmersión diaria gratis.

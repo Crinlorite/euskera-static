@@ -23,14 +23,14 @@ exercises:
   explanation: '*zenbat* = cuánto/cuántos; *balio* = val/cuesta; *du* = "tien/cuesta él/ella".'
 - id: ex-zbd-mc2
   type: multiple-choice
-  prompt: ¿Cómo se diz "venti" n'euskera?
+  prompt: ¿Cómo se diz "venti" n'eusquera?
   options:
   - hamar
   - hamabost
   - hogei
   - ehun
   answer: 2
-  explanation: '*hogei* = 20. Ye la base del sistema vixesimal del euskera.'
+  explanation: '*hogei* = 20. Ye la base del sistema vixesimal del eusquera.'
 - id: ex-zbd-fb1
   type: fill-in-blank
   prompt: Cuesta 3 euros = ___ euro balio du.
@@ -98,14 +98,14 @@ exercises:
   - eu: ehun
     es: '100'
   - eu: euroa
-    es: euro
+    es: euru
 ---
 
-Pa preguntar polos precios n'euskera y entender lo que te dicen al cobrar, precises dos coses: la fórmula **Zenbat balio du?** y los númberos hasta'l 100. El sistema de númberos del euskera ye **vixesimal** (básase en grupos de 20), asina que rique un poco de costume.
+Pa preguntar polos precios n'eusquera y entender lo que te dicen al cobrar, precises dos coses: la fórmula **Zenbat balio du?** y los númberos hasta'l 100. El sistema de númberos del eusquera ye **vixesimal** (básase en grupos de 20), asina que rique un poco de costume.
 
 ## La entruga clave
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *Zenbat balio du?* | ¿Cuánto cuesta? |
 | *Zenbat da?* | ¿Cuánto ye? |
@@ -118,7 +118,7 @@ Pa preguntar polos precios n'euskera y entender lo que te dicen al cobrar, preci
 
 Yá viste los del 1 al 10 na unidá de la familia. Equí tienes los del 11 al 20:
 
-| Númberu | Euskera |
+| Númberu | Eusquera |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -135,9 +135,9 @@ Yá viste los del 1 al 10 na unidá de la familia. Equí tienes los del 11 al 20
 
 ## Les decenes: el sistema vixesimal
 
-Equí ta la sorpresa del euskera. Les decenes cuéntense **en grupos de 20**:
+Equí ta la sorpresa del eusquera. Les decenes cuéntense **en grupos de 20**:
 
-| Númberu | Euskera | Lóxica |
+| Númberu | Eusquera | Lóxica |
 |---|---|---|
 | 20 | *hogei* | base |
 | 30 | *hogeita hamar* | "20 y 10" |
@@ -149,11 +149,11 @@ Equí ta la sorpresa del euskera. Les decenes cuéntense **en grupos de 20**:
 | 90 | *laurogeita hamar* | "cuatro 20 y 10" |
 | 100 | *ehun* | base |
 
-> Pa los númberos intermedios, sigues la mesma lóxica: 25 = *hogeita bost* ("20 y 5"), 67 = *hirurogeita zazpi* ("tres 20 y 7"). Cuesta al principiu; cola práctica del bar y los precios sal solo.
+> Pa los númberos intermedios, sigues la mesma lóxica: 25 = *hogeita bost* ("20 y 5"), 67 = *hirurogeita zazpi* ("tres 20 y 7"). Cuesta al principiu; cola práutica del chigre y los precios sal solo.
 
 ## Dicir un preciu
 
-| Preciu | Euskera |
+| Preciu | Eusquera |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |
@@ -161,7 +161,7 @@ Equí ta la sorpresa del euskera. Les decenes cuéntense **en grupos de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fíxate que **euro** nun lleva la `-a` cuando va precedíu d'un númberu (igual qu'en *bi anaia*, "dos hermanos"). Les cantidaes exactes en céntimos dícense como n'asturianu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fíxate que **euro** nun lleva la `-a` cuando va precedíu d'un númberu (igual qu'en *bi anaia*, "dos hermanos"). Les cantidaes exautes en céntimos dícense como n'asturianu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Mercar dellos elementos
 

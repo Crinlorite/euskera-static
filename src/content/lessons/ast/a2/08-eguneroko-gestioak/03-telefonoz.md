@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "¿Puedo dexar un mensaxe? = mezu bat ___ dezaket?"
   answers: ["utz", "utzi"]
-  explanation: "*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de la ahalera que ya conoces, el verbu va en raigañu: **utz** dezaket (tamién s'almite *utzi dezaket*)."
+  explanation: "*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de la ahalera que yá conoces, el verbu va en raigañu: **utz** dezaket (tamién s'almite *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Voi llamate más tarde = geroago ___ dizut.
@@ -63,7 +63,7 @@ exercises:
   - eu: komunikatzen ari da
     es: ta comunicando
   - eu: estaldurarik ez
-    es: ensin cobertoria
+    es: ensin cobertura
   - eu: bateria gabe geratu naiz
     es: quedé ensin batería
   - eu: gero deituko dizut
@@ -82,7 +82,7 @@ exercises:
   - eu: Ane dago?
     es: ¿Ta Ane?
   - eu: Une batez, orain jarriko da
-    es: Un momentu, agora se pon
+    es: Un momentu, agora ponse
   - eu: Mezu bat utziko diot
     es: Voi dexa-y un mensaxe
   - eu: Gero deituko dizut
@@ -99,7 +99,7 @@ Falar per teléfonu n'otru idioma impón — nun ves la cara, nun hai xestos. Po
 | ¿Quién ye? | *Nor da?* |
 | ¿Ta Ane? | *Ane dago?* |
 | Soi Mikel | *Mikel naiz* |
-| Un momentu, agora se pon | *Une batez, orain jarriko da* |
+| Un momentu, agora ponse | *Une batez, orain jarriko da* |
 | Agora nun ta | *Orain ez dago* |
 
 ## Cuando nun puede ponese
@@ -121,7 +121,7 @@ Fíxate: *esan behar diot* (tengo que dici-y), *esango diot* (voi dici-y), *deit
 | Asturianu | Eusquera |
 |---|---|
 | Ta comunicando | *Komunikatzen ari da* |
-| Nun hai cobertoria | *Estaldurarik ez dago* |
+| Nun hai cobertura | *Estaldurarik ez dago* |
 | Quedé ensin batería | *Bateria gabe geratu naiz* |
 | Óyese mal | *Gaizki entzuten da* |
 | Cortóse | *Deia moztu da* |

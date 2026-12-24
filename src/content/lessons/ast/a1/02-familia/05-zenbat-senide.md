@@ -22,7 +22,7 @@ exercises:
   explanation: '"Ditut" = "yo tengo (a dellos)" — forma de "ukan" (tener) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Cómo se diz "tres" n'euskera?
+  prompt: Cómo se diz "tres" n'eusquera?
   options:
   - bat
   - bi
@@ -65,7 +65,7 @@ Pa falar de cuántos miembros tien una familia, usamos:
 
 ## Númberos del 1 al 10
 
-| Númberu | Euskera |
+| Númberu | Eusquera |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |

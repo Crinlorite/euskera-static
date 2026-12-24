@@ -83,15 +83,15 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 
 ## Ropa: vocabulariu A2
 
-| Categoría | Asturianu | Vascu |
+| Categoría | Asturianu | Eusquera |
 |---|---|---|
 | Camises | camisa | *alkandora* |
 | | camiseta | *kamiseta* |
 | | polu | *poloa* |
 | Pantalones | pantalones | *galtzak* / *prakak* |
 | | vaqueros | *bakeroak* |
-| | mayes | *galtza estuak* |
-| Fales y vistíos | fala | *gona* |
+| | malles | *galtza estuak* |
+| Faldes y vistíos | falda | *gona* |
 | | vistíu | *soineko* |
 | Abrigos | xersei | *jertsea* |
 | | chándal | *txandala* |
@@ -100,8 +100,8 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 | | impermeable | *euri-jantzia* |
 | Calzáu | zapatos | *zapatak* |
 | | botes | *botak* |
-| | zapatielles | *zapatilak* |
-| | sandialies | *sandaliak* |
+| | zapatilles | *zapatilak* |
+| | sandalies | *sandaliak* |
 | Complementos | cintu | *gerrikoa* |
 | | corbata | *gorbata* |
 | | bufanda | *bufanda / lepokoa* |
@@ -111,7 +111,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 
 ## Na tienda de ropa
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | ¿Tienes una talla más grande? | *Neurri **handiagorik** baduzu?* |
 | Una talla más pequeña, por favor | *Neurri txikiago bat, mesedez* |
@@ -126,7 +126,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 
 ## Talles
 
-| Talla | Vascu |
+| Talla | Eusquera |
 |---|---|
 | Pequeña | *txikia (S)* |
 | Mediana | *ertaina (M)* |
@@ -135,7 +135,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 
 ## Vivienda: vocabulariu A2
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | Vivienda | *etxebizitza* |
 | Pisu | *pisua* |
@@ -146,7 +146,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 
 ### Partes nueves
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | Terraza | *terraza* |
 | Balcón | *balkoia* |
@@ -158,7 +158,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 
 ## Arrendar / mercar
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | Ta n'arriendu | *Alokairuan dago* |
 | Ta a la venta | *Salgai dago* |
@@ -174,9 +174,9 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 
 ## Describir una vivienda
 
-| Carauterística | Vascu |
+| Carauterística | Eusquera |
 |---|---|
-| Solludu | *Eguzkitsua* |
+| Soliegu | *Eguzkitsua* |
 | Lluminosu | *Argitsua* |
 | Espaciosu | *Zabala* |
 | Pequeñu | *Txikia* |
@@ -184,7 +184,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 | Reformáu | *Berriztatua* / *Berritua* |
 | Bien comunicáu | *Ondo komunikatua* |
 | Tranquilu | *Lasaia* |
-| Ruidiosu | *Zaratatsua* |
+| Ruidosu | *Zaratatsua* |
 | Céntricu | *Erdialdean dago* |
 
 ## Minitestu: anunciu de pisu
@@ -209,4 +209,4 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota cultural:** en munchos pueblos vascos el comerciu de proximidá sigue siendo fuerte. *Dendari* y *bezeroa* (cliente) suelen tener un tratu cercanu: les entrugues son direutes, hai menos formalismu y puen negociase los precios nes tiendes pequeñes. Apriendi tamién a dicir *eskerrik asko* y *agur* al salir — siempres.
+> **Nota cultural:** en munchos pueblos vascos el comerciu de proximidá sigue siendo fuerte. *Dendari* y *bezeroa* (cliente) suelen tener un tratu cercanu: les entrugues son direutes, hai menos formalismu y puen negociase los precios nes tiendes pequeñes. Apriendi tamién a dicir *eskerrik asko* y *agur* al salir — siempre.

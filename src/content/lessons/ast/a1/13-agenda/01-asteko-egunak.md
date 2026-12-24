@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-eg-mc1
   type: multiple-choice
-  prompt: '"Llunes" n''euskera ye…'
+  prompt: '"Llunes" n''eusquera ye…'
   options:
   - astelehena
   - asteartea
@@ -80,9 +80,9 @@ exercises:
   - eu: asteazkena
     es: miércoles
   - eu: osteguna
-    es: jueves
+    es: xueves
   - eu: ostirala
-    es: viernes
+    es: vienres
   - eu: larunbata
     es: sábadu
   - eu: igandea
@@ -93,7 +93,7 @@ Enantes de falar de planes y axenda, repasamos los díes de la selmana y deprend
 
 ## Los siete díes
 
-| Euskera | Asturianu | Pista |
+| Eusquera | Asturianu | Pista |
 |---|---|---|
 | *astelehena* | llunes | aste + lehen = "primer día de la selmana" |
 | *asteartea* | martes | aste + arte = "ente selmana" |
@@ -134,10 +134,10 @@ Pa una frecuencia regular:
 
 ## Día + actividá: exemplos
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *Astelehenean kiroldegira noa.* | El llunes voi al polideportivu. |
-| *Asteartean euskara klasea dut.* | El martes tengo clase d'euskera. |
+| *Asteartean euskara klasea dut.* | El martes tengo clase d'eusquera. |
 | *Ostiralean parranda egiten dugu.* | El vienres salimos de folixa. |
 | *Larunbatean familiaren etxera joango naiz.* | El sábadu diré a casa de la familia. |
 | *Igandean lasai gelditzen naiz etxean.* | El domingu quédome tranquilu en casa. |

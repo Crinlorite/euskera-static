@@ -20,7 +20,7 @@ exercises:
   - Por favor
   - Gracies
   answer: 0
-  explanation: '"Kaixo" ye''l saludu más común n''euskera, equivalente a "hola".'
+  explanation: '"Kaixo" ye''l saludu más común n''eusquera, equivalente a "hola".'
 - id: ex-01-kaixo-mc2
   type: multiple-choice
   prompt: Ye de nueche y atópeste con un amigu. ¿Cómo lu saludes?
@@ -87,11 +87,11 @@ exercises:
     es: Munches gracies
 ---
 
-N'euskera, los saludos camuden según el momentu del día. La fórmula universal y la más común ye **Kaixo**, que s'usa a cualquier hora con cuasi cualquier persona — igual que'l "hola" n'asturianu. **Hepa** o **Aupa** son alternatives entá más informales, sobre too ente la xente moza y los amigos.
+N'eusquera, los saludos camuden según el momentu del día. La fórmula universal y la más común ye **Kaixo**, que s'usa a cualquier hora con cuasi cualquier persona — igual que'l "hola" n'asturianu. **Hepa** o **Aupa** son alternatives entá más informales, sobre too ente la xente moza y los amigos.
 
 ## Saludos por momentu del día
 
-| Cuándo | Euskera | Asturianu |
+| Cuándo | Eusquera | Asturianu |
 |---|---|---|
 | Mañana, hasta'l mediudía | *Egun on* | Bonos díes |
 | Mediudía / hora de comer | *Eguerdi on* | Bon mediudía |
@@ -121,4 +121,4 @@ Dos frases que vas usar de contino:
 - **Eskerrik asko** (o **Mila esker**) — munches gracies
 - **Ez horregatik** — de nada
 
-> **Nota cultural:** n'Euskal Herria muncha xente alterna castellanu y euskera con naturalidá. Entamar la conversación con *Kaixo* o *Egun on* ye una manera amable d'amosar que conoces la llingua.
+> **Nota cultural:** n'Euskal Herria muncha xente alterna castellanu y eusquera con naturalidá. Entamar la conversación con *Kaixo* o *Egun on* ye una manera amable d'amosar que conoces la llingua.

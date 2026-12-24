@@ -85,7 +85,7 @@ exercises:
   - eu: Margotzen dakit
     es: Sé pintar
   - eu: Dantzatzera noa
-    es: Voi bailar
+    es: Voi baillar
   - eu: Sukaldatzen ari naiz
     es: Toi cocinando
 ---
@@ -106,7 +106,7 @@ Del A1 conoces *gustatzen zait* con coses (*kafea gustatzen zait*). Pa que te pr
 | Préstanos viaxar | *Bidaiatzea gustatzen zaigu* |
 | Nun me presta nada madrugar | *Ez zait batere gustatzen goiz jaikitzea* |
 
-Tolo NOR-NORI que yá sabes (*zait, zaio, zaigu…*) sigue mandando; solo camuda'l "qué".
+Tol NOR-NORI que yá sabes (*zait, zaio, zaigu…*) sigue mandando; solo camuda'l "qué".
 
 ## El catálogu d'aficiones
 

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Joango naiz* = voi dir. El futuru fórmase col participiu + *-go* (joan → joango) y l''auxiliar en presente.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: "¿Cuál ye'l futuru correctu de \"egin\" (facer)?"
+  prompt: "¿Cuál ye'l futuru correutu de \"egin\" (facer)?"
   options:
     - "eginko"
     - "eginen bakarrik"
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Los participios acabaos en *-n* lleven *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, la forma de Navarra y Iparralde, tamién ye correuta en batua; nesti cursu practicamos *egingo*, la más estendida.)"
+  explanation: "Los participios acabaos en *-n* lleven *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, la forma de Navarra ya Iparralde, tamién ye correuta en batua; nesti cursu prauticamos *egingo*, la más estendida.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Completa: "Datorren urtean 30 urte ___ ditut."'
@@ -101,7 +101,7 @@ exercises:
     es: bukatuko (va acabar)
 ---
 
-Hasta agora sabíes falar del presente y del pasáu. Esta unidá abre la tercer puerta: **el futuru** (*geroaldia*). La bona noticia: si yá domines los participios (¡y domíneslos dende l'A1!), el futuru ye casi un regalu — constrúise **sobro'l participiu**, ensin formes nueves del auxiliar.
+Hasta agora sabíes falar del presente y del pasáu. Esta unidá abre la tercer puerta: **el futuru** (*geroaldia*). La bona noticia: si yá domines los participios (¡y domíneslos dende l'A1!), el futuru ye casi un regalu — constrúise **sobre'l participiu**, ensin formes nueves del auxiliar.
 
 ## La fórmula
 
@@ -124,14 +124,14 @@ Hasta agora sabíes falar del presente y del pasáu. Esta unidá abre la tercer 
 | **-n** | **-go** (la n caltiénse) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocal o consonante (lo demás) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota de dialectu:** en Navarra y Iparralde vas sentir *eginen, joanen* (-en en cuenta de -go). Tamién ye batua correutu (norma 85 d'Euskaltzaindia); nesti cursu usamos **-go**, la forma más estendida.
+> **Nota de dialeutu:** en Navarra ya Iparralde vas sentir *eginen, joanen* (-en en cuenta de -go). Tamién ye batua correutu (norma 85 d'Euskaltzaindia); nesti cursu usamos **-go**, la forma más estendida.
 
 ## Los tres grandes: izan, ukan, egon
 
 | Presente | Futuru | Exemplu |
 |---|---|---|
 | naiz (soi) | **izango naiz** | *Irakasle izango naiz.* — Voi ser profesor. |
-| dut (tengo/hé) | **izango dut** | *Denbora izango dut.* — Voi tener tiempu. |
+| dut (tengo/he) | **izango dut** | *Denbora izango dut.* — Voi tener tiempu. |
 | nago (toi) | **egongo naiz** | *Etxean egongo naiz.* — Voi tar en casa. |
 
 Fíxate: *izan* sirve pa **ser** y pa **tener** — estrémalo l'auxiliar (*izango naiz* / *izango dut*).
@@ -142,7 +142,7 @@ Fíxate: *izan* sirve pa **ser** y pa **tener** — estrémalo l'auxiliar (*izan
 >
 > *Datorren astean amona **ikusiko dugu**.* — La selmana que vien vamos ver a la güela.
 >
-> *Ez kezkatu, garaiz **helduko gara**.* — Nun te esmolezas, vamos llegar a tiempu.
+> *Ez kezkatu, garaiz **helduko gara**.* — Nun t'esmolezas, vamos llegar a tiempu.
 >
 > *Noiz **esango diozu** egia?* — ¿Cuándo-y vas dicir la verdá?
 
@@ -158,4 +158,4 @@ Fíxate: *izan* sirve pa **ser** y pa **tener** — estrémalo l'auxiliar (*izan
 
 ## Trucu d'estudiu
 
-El futuru eusquera ye como'l «voi + verbu» del asturianu nun sentíu: **nun precises aprender conxugaciones nueves**, solo la pieza *-ko/-go*. Si duldes, piensa nel participiu (que yá lu sabes del pasáu: *erosi dut* = mercáilo) y péga-y el sufixu: *erosiko dut*.
+El futuru eusquera ye como'l «voi + verbu» del asturianu nun sentíu: **nun precises aprender conxugaciones nueves**, solo la pieza *-ko/-go*. Si duldes, piensa nel participiu (que yá lu sabes del pasáu: *erosi dut* = merquélo) y péga-y el sufixu: *erosiko dut*.

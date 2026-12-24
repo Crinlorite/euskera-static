@@ -57,7 +57,7 @@ L'eusquera tien una particularidá mui interesante nel vocabulariu familiar: **l
 
 ## Vocabulariu base
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *aita* | padre |
 | *ama* | madre |

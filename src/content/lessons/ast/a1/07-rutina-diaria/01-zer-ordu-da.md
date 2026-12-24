@@ -17,7 +17,7 @@ exercises:
   options:
   - ¿Cuántos años tienes?
   - ¿Qué hora ye?
-  - ¿Cuándo te llevánteste?
+  - ¿Cuándo te llevantes?
   - ¿D'ónde yes?
   answer: 1
   explanation: '"Zer" = qué; "ordu" = hora; "da" = ye. Lliteralmente: "¿Qué hora ye?".'
@@ -40,7 +40,7 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'A partir de les dos, les hores n''euskera van en plural: "bostak dira" (lliteralmente: "son les cincos").'
+  explanation: 'A partir de les dos, les hores n''eusquera van en plural: "bostak dira" (lliteralmente: "son les cincos").'
 - id: ex-01-zod-fb1
   type: fill-in-blank
   prompt: Son les ocho = Zortziak ___.
@@ -57,7 +57,7 @@ exercises:
   - eu: Ordu biak dira
     es: Son les dos
   - eu: Hirurak dira
-    es: Son les trés
+    es: Son les tres
   - eu: Laurak dira
     es: Son les cuatro
   - eu: Bostak dira
@@ -80,7 +80,7 @@ exercises:
     es: hora
 ---
 
-N'euskera la hora constrúyese col verbu **izan** (ser) y, sacante nel casu de "la una", la hora va siempre **en plural**. Lliteralmente: *"son les cincos"*, *"son les ochos"*. Suena raro al principiu, pero'l patrón ye perregular.
+N'eusquera la hora constrúyese col verbu **izan** (ser) y, sacante nel casu de "la una", la hora va siempre **en plural**. Lliteralmente: *"son les cincos"*, *"son les ochos"*. Suena raro al principiu, pero'l patrón ye perregular.
 
 ## La entruga
 
@@ -92,7 +92,7 @@ Pa entrugar la hora úsase **Zer ordu da?** ("¿qué hora ye?").
 
 ## Les hores en puntu
 
-| Hora | Euskera |
+| Hora | Eusquera |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |
@@ -110,13 +110,13 @@ Pa entrugar la hora úsase **Zer ordu da?** ("¿qué hora ye?").
 ## Por qué la una y les dos son especiales
 
 - **Ordu bata** (la una) ye **singular**, asina que se diz con **da**: *Ordu bata da*.
-- **Ordu biak** (les dos) tamién lleva *ordu* delantre: *biak* sola significa amás "los dos / dambos". Ye la forma habitual en batua (tamién s'almite *biak* sola). A partir de les trés yá nun se pon *ordu*: *hirurak*, *laurak*, *bostak*… (non *hiru orduak*).
+- **Ordu biak** (les dos) tamién lleva *ordu* delantre: *biak* sola significa amás "los dos / dambos". Ye la forma habitual en batua (tamién s'almite *biak* sola). A partir de les tres yá nun se pon *ordu*: *hirurak*, *laurak*, *bostak*… (non *hiru orduak*).
 
 ## El sufixu `-ak`
 
-¿D'ónde sal esi **-ak** final? Ye'l plural euskéricu (vístelo en *gurasoak*, *aitona-amonak*). Equí tamién: *bost* (cinco) → *bostak* ("les cincos") + *dira* ("son").
+¿D'ónde sal esi **-ak** final? Ye'l plural euskéricu (vístilo en *gurasoak*, *aitona-amonak*). Equí tamién: *bost* (cinco) → *bostak* ("les cincos") + *dira* ("son").
 
-> **Nota:** muncha xente cuenta la hora del día col reló de 12 hores, igual qu'en asturianu. Pa estremar la mañana o la tarde abonda con amestar *goizeko* (de la mañana) o *arratsaldeko* (de la tarde) delantre: *goizeko zortziak* (les ocho de la mañana). Verémoslo na lleición 3.
+> **Nota:** muncha xente cuenta la hora del día col reló de 12 hores, igual que n'asturianu. Pa estremar la mañana o la tarde abonda con amestar *goizeko* (de la mañana) o *arratsaldeko* (de la tarde) delantre: *goizeko zortziak* (les ocho de la mañana). Verémoslo na lleición 3.
 
 ## Práutica
 

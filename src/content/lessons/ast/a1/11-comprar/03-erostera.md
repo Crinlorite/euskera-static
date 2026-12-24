@@ -58,7 +58,7 @@ exercises:
   - eu: Hartuko dut
     es: Voi coyelo / Llévolo
   - eu: Eman X mesedez
-    es: Dami X por favor
+    es: Dame X por favor
   - eu: Besterik?
     es: ¿Daqué más?
   - eu: Ez, besterik ez
@@ -90,7 +90,7 @@ Tres maneres frecuentes, de más coloquial a más cortés:
 
 | Eusquera | Asturianu | Tonu |
 |---|---|---|
-| **Eman kilo bat sagar, mesedez.** | Dami un quilu mazanes, por favor. | directu, neutru |
+| **Eman kilo bat sagar, mesedez.** | Dame un quilu mazanes, por favor. | direutu, neutru |
 | **Jarriko al didazu kilo bat sagar?** | ¿Pónesme un quilu mazanes? | cortés (futuru + cortesía) |
 | **Hartuko dut kilo bat sagar.** | Llevo un quilu mazanes. | confirmando la eleición |
 

@@ -66,15 +66,15 @@ Esta lleición axunta les fórmules pa pidir na mesa: estructurar lehen/bigarren
 
 El camareru va empezar con dalguna d'estes:
 
-- **Zer nahi duzu(e)?** — ¿Qué quiés/queréis?
+- **Zer nahi duzu(e)?** — ¿Qué quies/queréis?
 - **Zer hartuko duzu(e)?** — ¿Qué vas/vais tomar?
-- **Pentsatu duzu(e)?** — ¿Tiéneslo/Ténislo pensao yá?
+- **Pentsatu duzu(e)?** — ¿Tiéneslo/Tenéislo pensao yá?
 
 ## Estructurar el pidíu
 
-Pa entamar lo que pides, hai tres marcadores perútiles:
+Pa organizar lo que pides, hai tres marcadores perútiles:
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *Hasteko...* | Pa entamar... |
 | *Bigarrenerako...* | De segundu... |

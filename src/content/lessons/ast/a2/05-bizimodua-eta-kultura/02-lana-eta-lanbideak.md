@@ -81,7 +81,7 @@ A2 ábrete'l mundu del **trabayu** más allá de "soi estudiante / soi profesor"
 - Currículum y esperiencia.
 - Facer una **descripción del trabayu** que tienes o quies.
 
-## Profesiones — repás ampliau
+## Profesiones — repasu ampliáu
 
 A1 cubría les clásiques (*medikua, ikaslea, irakaslea, sukaldaria*). N'A2 amiestes:
 
@@ -171,7 +171,7 @@ Pasos típicos y vocabulariu:
 
 ## Oraciones de relativu con -**(e)n**
 
-Pa describir el to trabayu en términos más complexos, conviénte usar la **relativa**:
+Pa describir el to trabayu en términos más complexos, conviente usar la **relativa**:
 
 > **verbu conxugáu + -(e)n + sustantivu**
 

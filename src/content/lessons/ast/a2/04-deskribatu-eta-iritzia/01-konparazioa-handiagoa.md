@@ -113,7 +113,7 @@ Comparar ye ún de los actos más cotidianos del llinguaxe: *esti ye más grande
 
 ## Axetivos irregulares
 
-Dellos axetivos nun siguen la regla regular y convien memorizalos:
+Dellos axetivos nun siguen la regla regular y convién memorizalos:
 
 | Asturianu | Eusquera |
 |---|---|

@@ -19,10 +19,10 @@ exercises:
   - café solu
   - café descafeináu
   answer: 2
-  explanation: '*hutsa* vien de *huts* ("vacíu", "puru"): café ensin nada, café solo.'
+  explanation: '*hutsa* vien de *huts* ("vacíu", "puru"): café ensin nada, café solu.'
 - id: ex-edj-mc2
   type: multiple-choice
-  prompt: ¿Cómo se diz "agua" n'euskera?
+  prompt: ¿Cómo se diz "agua" n'eusquera?
   options:
   - ardo
   - ura
@@ -75,31 +75,31 @@ exercises:
     - { eu: "ardo beltza", es: "vinu tintu" }
     - { eu: "garagardoa", es: "cerveza" }
     - { eu: "sagardoa", es: "sidra" }
-    - { eu: "zukua", es: "zumu" }
+    - { eu: "zukua", es: "zume" }
     - { eu: "tea", es: "té" }
 ---
 
-Una bona parte de la vida social n'Euskal Herria pasa pela **taberna** (el bar). Conocer les bébores y comíes básiques n'euskera va abrite puertes darréu: una cuadriella d'amigos, una visita a un pueblu nuevu, un *poteo*. Entamamos pol vocabulariu.
+Una bona parte de la vida social n'Euskal Herria pasa pela **taberna** (el chigre). Conocer les bébores y comíes básiques n'eusquera va abrite puertes darréu: una cuadriella d'amigos, una visita a un pueblu nuevu, un *poteo*. Entamamos pol vocabulariu.
 
 ## El café y les sos variantes
 
 El café ye dablemente lo que más vas pidir. Tien delles formes:
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *kafea* | el café (xenéricu) |
-| *kafe hutsa* | café solo (lliteral: "café puru/vacíu") |
+| *kafe hutsa* | café solu (lliteral: "café puru/vacíu") |
 | *kafesnea* | café con lleche (de *kafe* + *esne*) |
 | *kafe ebakia* | café cortáu (*ebaki* = "cortáu") |
 | *kafe deskafeinatua* | café descafeináu |
 | *infusioa* | infusión |
 | *tea* | té |
 
-> *Kafesne* lliteralmente significa "café-lleche". L'euskera forma munches pallabres compuestes asina, ensin guión y cola pallabra principal a la fin.
+> *Kafesne* lliteralmente significa "café-lleche". L'eusquera forma munches pallabres compuestes asina, ensin guión y cola pallabra principal a la fin.
 
 ## Otres bébores
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *ura* | l'agua |
 | *zukua* | zume |
@@ -115,11 +115,11 @@ El café ye dablemente lo que más vas pidir. Tien delles formes:
 
 > Tres pallabres curioses: **sagardo** (sidra) = *sagar* (mazana) + *ardo* (vinu); **garagardo** (cerveza) = *garagar* (cebada) + *ardo*; **txakolina** ye un vinu blancu xoven y llixeru, marca de la casa n'Euskadi.
 
-## Comíes básiques nel bar
+## Comíes básiques nel chigre
 
 Pa acompañar lo que bebes:
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *ogia* | el pan |
 | *gazta* | quesu |
@@ -131,7 +131,7 @@ Pa acompañar lo que bebes:
 
 ## L'artículu `-a`
 
-Cuasi toles pallabres lleven **`-a`** a la fin cuando apaecen "neutres" nuna frase: ye l'artículu "el / la".
+Cuasi toes estes pallabres lleven **`-a`** a la fin cuando apaecen "neutres" nuna frase: ye l'artículu "el / la".
 
 - *Ardoa gustatzen zait.* — Préstame'l vinu.
 - *Ura nahi dut.* — Quiero agua.
@@ -141,4 +141,4 @@ Cuando pides "ún", desapaez la `-a` y entra **bat** ("ún/una"):
 - *Kafe **bat**, mesedez.* — Un café, por favor.
 - *Garagardo **bat**.* — Una cerveza.
 
-> Na lleición 3 vas ver esto en detalle. Pel momentu memoriza les formes con `-a` pa reconoceles na carta del bar.
+> Na lleición 3 vas ver esto en detalle. Pel momentu memoriza les formes con `-a` pa reconoceles na carta del chigre.

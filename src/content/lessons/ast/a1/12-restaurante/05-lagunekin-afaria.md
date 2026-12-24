@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-laf-mc1
   type: multiple-choice
-  prompt: ¿Cómo-y propones a un amigu "¿quieres venir a cenar?"
+  prompt: ¿Cómo-y propones a un amigu "¿quies venir cenar?"
   options:
   - Etorri nahi duzu afaltzera?
   - Afari bat duzu?
   - Afaria zara?
   - Afaltzen ari naiz
   answer: 0
-  explanation: '*Etorri nahi duzu...?* — "¿quieres venir...?". *Afaltzera* = "a cenar" (casu NORA con verbu).'
+  explanation: '*Etorri nahi duzu...?* — "¿quies venir...?". *Afaltzera* = "a cenar" (casu NORA con verbu).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"D''acuerdu, ¿a qué hora quedamos?" dizse…'
@@ -36,7 +36,7 @@ exercises:
   explanation: '*Ados* — d''acuerdu. *Geratuko gara* — "quedaremos" (futuru de *geratu*).'
 - id: ex-laf-fb1
   type: fill-in-blank
-  prompt: '"Non puedo, mañana tengo trabayu" = Ezin dut, bihar ___ dut.'
+  prompt: '"Nun puedo, mañana tengo trabayu" = Ezin dut, bihar ___ dut.'
   answers:
   - lana
   - Lana
@@ -54,9 +54,9 @@ exercises:
   - eu: Etorri nahi duzu afaltzera?
     es: ¿Quies venir cenar?
   - eu: Bai, oso ongi
-    es: Sí, perfectu
+    es: Sí, perfeutu
   - eu: Ezin dut
-    es: Non puedo
+    es: Nun puedo
   - eu: Geratuko gara
     es: Quedaremos
   - eu: Bederatzietan
@@ -92,7 +92,7 @@ exercises:
     es: ¡Que aproveche!
 ---
 
-Yá tienes toles pieces: tipos de restaurante, menú, pidir, pagar. Vamos integrales nuna cena con amigos: organizar la cita, pidir y zarrar la nueche.
+Yá tienes toles pieces: tipos de restorán, menú, pidir, pagar. Vamos integrales nuna cena con amigos: organizar la cita, pidir y zarrar la nueche.
 
 ## 1. Quedar pa cenar
 
@@ -100,18 +100,18 @@ Yá tienes toles pieces: tipos de restaurante, menú, pidir, pagar. Vamos integr
 >
 > — *Bai, ideia ona!* — ¡Sí, bona idea!
 >
-> — *Nik ezin dut ostiralean. Larunbatean ondo?* — Yo non puedo'l vienres. ¿El sábadu bien?
+> — *Nik ezin dut ostiralean. Larunbatean ondo?* — Yo nun puedo'l vienres. ¿El sábadu bien?
 >
 > — *Ados. Zer ordutan geratuko gara?* — D'acuerdu. ¿A qué hora quedamos?
 >
 > — *Bederatzi eta erdietan, taberna ondoan?* — ¿A les nueve y media, al llau del chigre?
 >
-> — *Ederki!* — ¡Perfectu!
+> — *Ederki!* — ¡Perfeutu!
 
-Frases pa escusase cuando non puedes:
+Frases pa escusase cuando nun puedes:
 
-- **Ezin dut, beste plan bat dut.** — Non puedo, tengo otru plan.
-- **Ezin dut, bihar lan egin behar dut.** — Non puedo, mañana tengo que trabayar.
+- **Ezin dut, beste plan bat dut.** — Nun puedo, tengo otru plan.
+- **Ezin dut, bihar lan egin behar dut.** — Nun puedo, mañana tengo que trabayar.
 - **Beste egun batean izan beharko du.** — Va tener que ser otru día.
 
 ## 2. Facer la reserva
@@ -155,13 +155,13 @@ Pedir, yá con toles pieces:
 
 ## 4. Comentar la comida
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *Oso goxoa zegoen!* | ¡Taba perbono! |
 | *Hau betekada!* | ¡Qué fartura! |
 | *Beste botila bat ardo, mesedez.* | Otra botella de vinu, por favor. |
 | *Postrerako, izozkia hartuko dut.* | De postre, voi tomar xeláu. |
-| *Nik ez dut postrerik nahi.* | Yo non quiero postre. |
+| *Nik ez dut postrerik nahi.* | Yo nun quiero postre. |
 
 ## 5. Zarrar la nueche
 

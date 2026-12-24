@@ -68,10 +68,10 @@ exercises:
     - { eu: "ogitartekoa", es: "bocadiellu" }
     - { eu: "plater konbinatua", es: "platu combináu" }
     - { eu: "errazioa", es: "ración" }
-    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txorizoa", es: "chorizu" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "gazta", es: "quesu" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "tortiella" }
 ---
 
 La gran cultura del chigre vascu xira al rodiu de tres formatos principales: el **pintxo** (pequeñu, de barra), el **ogitarteko** (bocadiellu) y el **plater konbinatua** (platu combináu). Conocer cómo pidir variantes permítete comer en cualquier sitiu.
@@ -121,7 +121,7 @@ La fórmula ye: **descriptor + formatu + bat (mesedez)**. El descriptor (lo que 
 - **hotza** — fríu / **beroa** — caliente:
   - *Ogitarteko beroa* — bocadiellu caliente (con plancha)
 - **eta...** — y... (p'añader):
-  - *Tortilla pintxoa **eta** ardo beltz bat* — un pinchu de tortiella y un vinu tinto
+  - *Tortilla pintxoa **eta** ardo beltz bat* — un pinchu de tortiella y un vinu tintu
 
 ## Una mesa de cuadrilla
 
@@ -131,7 +131,7 @@ La fórmula ye: **descriptor + formatu + bat (mesedez)**. El descriptor (lo que 
 >
 > — *Eta zuretzat?* — ¿Y pa ti?
 >
-> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo voi tomar una ración de quesu y un vinu tinto.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo voi tomar una ración de quesu y un vinu tintu.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Yo, un platu combináu: güevos, chorizu y pataques frites.
 >

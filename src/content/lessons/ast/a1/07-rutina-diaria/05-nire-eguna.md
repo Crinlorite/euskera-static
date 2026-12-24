@@ -22,7 +22,7 @@ exercises:
   - ¿Qué hora ye?
   - ¿A qué hora te despiertes?
   - ¿Cuándo te acuestes?
-  - ¿Qué desayunes?
+  - ¿Qué almuerces?
   answer: 1
   explanation: '"Zer ordutan…?" = "¿a qué hora…?". El sufixu "-tan" funciona como "a les (hores)".'
 - id: ex-05-ne-mc2
@@ -73,14 +73,14 @@ exercises:
   - eu: lanera
     es: al trabayu
   - eu: euskaltegira
-    es: al euskaltegi (escuela d'euskera)
+    es: al euskaltegi (escuela d'eusquera)
   - eu: etxera
     es: a casa
   - eu: ohera
     es: a la cama
 ---
 
-Esta lleición xunta too lo de la unidá: hora, momentos del día, verbos de rutina y frecuencia. L'oxetivu ye que puedas contar el to día completu n'euskera de principiu a fin.
+Esta lleición xunta too lo de la unidá: hora, momentos del día, verbos de rutina y frecuencia. L'oxetivu ye que puedas contar el to día completu n'eusquera de principiu a fin.
 
 ## La entruga clave: "Zer ordutan…?"
 
@@ -88,7 +88,7 @@ Esta lleición xunta too lo de la unidá: hora, momentos del día, verbos de rut
 |---|---|
 | *Zer ordutan esnatzen zara?* | ¿A qué hora te despiertes? |
 | *Zer ordutan jaikitzen zara?* | ¿A qué hora te llevantes? |
-| *Zer ordutan gosaltzen duzu?* | ¿A qué hora desayunes? |
+| *Zer ordutan gosaltzen duzu?* | ¿A qué hora almuerces? |
 | *Zer ordutan bazkaltzen duzu?* | ¿A qué hora comes? |
 | *Zer ordutan ateratzen zara etxetik?* | ¿A qué hora sales de casa? |
 | *Zer ordutan afaltzen duzu?* | ¿A qué hora cenes? |
@@ -121,7 +121,7 @@ Llei esti testu d'exemplu y fíxate en cómo s'enllacen toles pieces:
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Traducción averada:
-> *Despiértome a les siete de la mañana. Llevántome adulces y voi al bañu. Dúchome, vístome y voi a la cocina. Na cocina preparo'l desayunu y desayuno con calma. Dempués salgo de casa y voi al trabayu. A les dos del mediudía como. Pela tarde a vegaes voi al cine, otres vegaes toi colos amigos. Pela nueche, ceno en casa, veo la tele y acuéstome a les once.*
+> *Despiértome a les siete de la mañana. Llevántome adulces y voi al bañu. Dúchome, vístome y voi a la cocina. Na cocina preparo l'almuerzu y almuerzo con calma. Dempués salgo de casa y voi al trabayu. A les dos del mediudía como. Pela tarde a vegaes voi al cine, otres vegaes toi colos amigos. Pela nueche, ceno en casa, veo la tele y acuéstome a les once.*
 
 ## Construye'l tuyu
 
@@ -144,4 +144,4 @@ Sigui esta plantía cola to información real. Ye la meyor manera de fixar lo de
 - *Beti* — siempre
 - *Inoiz ez* — nunca
 
-> **Nota cultural:** n'Euskal Herria muncha xente come (*bazkaldu*) ente les 14:00 y les 15:00 y cena (*afaldu*) bien sero, sobre les 21:00-22:00. *Hamaiketakoa* — l'almuerzu de les once de la mañana, polo xeneral un pintxo o bocadiellu — ye una institución. Si vas a una cuadrilla y a les 11h daquién diz *hamaiketakoa egitera goaz*, yá sabes lo que toca.
+> **Nota cultural:** n'Euskal Herria muncha xente come (*bazkaldu*) ente les 14:00 y les 15:00 y cena (*afaldu*) bien sero, sobre les 21:00-22:00. *Hamaiketakoa* — la comida de les once de la mañana, polo xeneral un pintxo o bocadiellu — ye una institución. Si vas a una cuadrilla y a les 11h daquién diz *hamaiketakoa egitera goaz*, yá sabes lo que toca.

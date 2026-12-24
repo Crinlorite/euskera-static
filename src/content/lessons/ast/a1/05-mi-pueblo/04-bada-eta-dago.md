@@ -27,12 +27,12 @@ exercises:
   type: multiple-choice
   prompt: '"Ez dago supermerkaturik" quier dicir…'
   options:
-  - Non toi nel supermercáu
-  - El supermercáu non ta
-  - Non hai supermercáu
+  - Nun toi nel supermercáu
+  - El supermercáu nun ta
+  - Nun hai supermercáu
   - Voi al supermercáu
   answer: 2
-  explanation: '"Ez dago + X-rik" = "non hai X". El partitivu -rik úsase con sustantivos indefiníos en negación.'
+  explanation: '"Ez dago + X-rik" = "nun hai X". El partitivu -rik úsase con sustantivos indefiníos en negación.'
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Sí, hai = Bai, ___."
@@ -40,7 +40,7 @@ exercises:
   explanation: "\"Badago\" = \"bai dago\" fundíos: respuesta afirmativa típica a \"ba al dago…?\". Tamién valen \"badaude\" (si son dellos) y \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
-  prompt: 'Negación: Equí non hai panadería = Hemen ez dago okindegi___.'
+  prompt: 'Negación: Equí nun hai panadería = Hemen ez dago okindegi___.'
   answers:
   - rik
 - id: ex-bd-mc3
@@ -63,19 +63,19 @@ exercises:
   - eu: Bai, badago
     es: Sí, hai
   - eu: Ez, ez dago
-    es: Non, non hai
+    es: Non, nun hai
   - eu: Ba al daude…?
     es: ¿Hai…? (plural)
   - eu: Bai, badaude
     es: Sí, hai (varios)
   - eu: Ez dago tabernarik
-    es: Non hai chigre
+    es: Nun hai chigre
   - eu: Ez dago jatekorik
-    es: Non hai nada pa comer
+    es: Nun hai nada pa comer
   - eu: Ez dago dirurik
-    es: Non hai dineru
+    es: Nun hai dineru
   - eu: Auzoan ez dago supermerkaturik
-    es: Nel barriu non hai supermercáu
+    es: Nel barriu nun hai supermercáu
 - id: ex-bd-mp
   type: match-pairs
   pairs:
@@ -84,14 +84,14 @@ exercises:
   - eu: Bai, badago
     es: Sí, hai
   - eu: Ez, ez dago
-    es: Non, non hai
+    es: Non, nun hai
   - eu: tabernarik
     es: dalgún chigre / chigres (forma partitiva)
   - eu: Non dago taberna?
     es: ¿Ónde ta'l chigre?
 ---
 
-N'asturianu usamos dos verbos distintos, "haber" y "tar", pa dos idees: **esistir** ("¿hai una farmacia nel barriu?") y **allugase** ("la farmacia ta na cai Mayor"). L'eusquera usa'l mesmu verbu, *egon*, pa les dos, pero estremales mui claramente pola forma de la frase, y ye daqué que convien afitar ceo.
+N'asturianu usamos dos verbos distintos, "haber" y "tar", pa dos idees: **esistir** ("¿hai una farmacia nel barriu?") y **allugase** ("la farmacia ta na cai Mayor"). L'eusquera usa'l mesmu verbu, *egon*, pa les dos, pero estrémales mui claramente pola forma de la frase, y ye daqué que convien afitar ceo.
 
 ## Esistir vs tar
 
@@ -128,16 +128,16 @@ Y puédese ampliar:
 
 ## La respuesta negativa: -rik
 
-Pa dicir **"non hai"** usamos el partitivu **`-rik`** sobre'l sustantivu:
+Pa dicir **"nun hai"** usamos el partitivu **`-rik`** sobre'l sustantivu:
 
 | Eusquera | Asturianu |
 |---|---|
-| *Ez dago **tabernarik**.* | Non hai chigre(s). |
-| *Ez dago **supermerkaturik**.* | Non hai supermercáu. |
-| *Ez dago **kafetegirik**.* | Non hai cafetería. |
-| *Ez dago **komun publikorik**.* | Non hai baños públicos. |
+| *Ez dago **tabernarik**.* | Nun hai chigre(s). |
+| *Ez dago **supermerkaturik**.* | Nun hai supermercáu. |
+| *Ez dago **kafetegirik**.* | Nun hai cafetería. |
+| *Ez dago **komun publikorik**.* | Nun hai baños públicos. |
 
-> El sufixu **`-rik`** (o `-ik` tres consonante) ye'l "partitivu": marca un sustantivu indefiníu en preguntes y negaciones. Verémoslo tamién con otros verbos (*Ez dut anaiarik* — "non tengo hermanos").
+> El sufixu **`-rik`** (o `-ik` tres consonante) ye'l "partitivu": marca un sustantivu indefiníu en preguntes y negaciones. Verémoslo tamién con otros verbos (*Ez dut anaiarik* — "nun tengo hermanos").
 
 ## Cuando yá sabes qu'esiste — pregunta pol allugamientu
 

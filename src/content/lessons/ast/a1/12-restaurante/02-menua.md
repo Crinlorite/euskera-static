@@ -40,10 +40,10 @@ exercises:
   explanation: '*Eguneko menua* — lliteralmente "el menú del día" (eguneko = del día).'
 - id: ex-menu-fb2
   type: fill-in-blank
-  prompt: 'Pides "ensalada y pescao". El camareru confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
+  prompt: 'Pides "ensalada y pescáu". El camareru confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
-  explanation: '*Arraina* — pescao. *Bigarrenerako* — "pal segundu (platu)".'
+  explanation: '*Arraina* — pescáu. *Bigarrenerako* — "pal segundu (platu)".'
 - id: ex-menu-fc
   type: flashcards
   cards:
@@ -66,7 +66,7 @@ exercises:
   - eu: zopa
     es: sopa
   - eu: arraina
-    es: pescao
+    es: pescáu
   - eu: haragia
     es: carne
   - eu: legatza
@@ -104,7 +104,7 @@ Saber lleer el menú ábrete puertes. Na mayoría de los *jatetxeak* vas ver la 
 
 ## Les dos opciones pa comer
 
-| Euskera | Asturianu | Cuándo |
+| Eusquera | Asturianu | Cuándo |
 |---|---|---|
 | *eguneko menua* | menú del día | preciu fixu, opciones llimitaes |
 | *karta* | carta | a la carta, escueyes llibremente |
@@ -115,7 +115,7 @@ El camareru suel preguntar:
 
 ## Les partes del menú
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *hasierakoak* | entrantes / aperitivos |
 | *lehen platera* | primer platu |
@@ -127,7 +127,7 @@ El camareru suel preguntar:
 
 ## Lehen platera (típicos)
 
-Ensadaes, sopes y llegumes son habituales:
+Ensalaes, sopes y llegumes son habituales:
 
 - *entsalada mistoa* — ensalada mista
 - *entsalada errusiarra* — ensaladilla rusa
@@ -160,7 +160,7 @@ Postres clásicos nos *jatetxeak* vascos:
 
 ## Edariak (bebides)
 
-- *ardo beltza* — vinu tinto
+- *ardo beltza* — vinu tintu
 - *ardo gorria* — vinu rosáu o clarete
 - *ardo zuria* — vinu blancu
 - *garagardoa* — cerveza

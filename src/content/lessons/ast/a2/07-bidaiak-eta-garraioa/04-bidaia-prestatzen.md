@@ -39,7 +39,7 @@ exercises:
   - Atzo hotela erreserbatuko dugu
   - Maleta prestatu nuen bihar
   answer: 0
-  explanation: Los conectores d'orde que yá conoces (*lehenengo, gero, azkenik*) + futuru = el plan perfectu. Les otres amiesten tiempos imposibles (atzo/bihar col tiempu equivocáu).
+  explanation: Los conectores d'orde que yá conoces (*lehenengo, gero, azkenik*) + futuru = el plan perfeutu. Les otres amiesten tiempos imposibles (atzo/bihar col tiempu equivocáu).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Voi meter el bañador na maleta = bainujantzia maletan ___ dut.

@@ -24,15 +24,15 @@ exercises:
   type: multiple-choice
   prompt: ¿Ónde se coloca "ohi"?
   options:
-  - A la fin de la fras
+  - A la fin de la frase
   - Primero del verbu principal
   - Ente'l participiu y l'auxiliar
-  - Al principiu de la fras
+  - Al principiu de la frase
   answer: 2
   explanation: 'Participiu + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Nin delantre nin a la fin.'
 - id: ex-a2-et5-mc3
   type: multiple-choice
-  prompt: 'Escueyi la fras que fala d''un VEZU DEL PASÁU:'
+  prompt: 'Escueyi la frase que fala d''un VEZU DEL PASÁU:'
   options:
   - Kirola egingo dut
   - Kirola egiten dut
@@ -48,10 +48,10 @@ exercises:
   explanation: 'La pallabrina máxica del vezu, ente participiu y auxiliar: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
-  prompt: 'Enantes solía fumar, agora non fumo y mañana tampoco nun fumaré: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
+  prompt: 'Enantes solía fumar, agora nun fumo y mañana tampoco nun fumaré: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
   answers:
   - nuen
-  explanation: 'Vezu en pasáu = ohi + auxiliar en PASÁU: erre ohi **nuen** (solía fumar). Los tres tiempos nuna fras — yá los domines toos.'
+  explanation: 'Vezu en pasáu = ohi + auxiliar en PASÁU: erre ohi **nuen** (solía fumar). Los tres tiempos nuna frase — yá los domines toos.'
 - id: ex-a2-et5-fc
   type: flashcards
   cards:
@@ -100,7 +100,7 @@ exercises:
     es: 'AGORA: toi diendo'
 ---
 
-Última lleición de la unidá — y zarru d'un ciclu enorme: col futuru yá nel bolsu, **domines los tres tiempos**. Esta lleición pon la guinda (*ohi*, el "soler" eusquera) y te fai mover una mesma idea per pasáu, presente-hábitu y futuru. Esto ye, esautamente, lo qu'un tribunal d'A2 quier oyer.
+Última lleición de la unidá — y zarru d'un ciclu enorme: col futuru yá nel bolsu, **domines los tres tiempos**. Esta lleición pon la guinda (*ohi*, el "soler" eusquera) y te fai mover una mesma idea per pasáu, presente-vezu y futuru. Esto ye, exautamente, lo qu'un tribunal d'A2 quier oyer.
 
 ## "Ohi" — el soler eusquera
 
@@ -116,7 +116,7 @@ exercises:
 Dos apuntes:
 
 1. **La posición ye fixa**: ente participiu y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*.
-2. Col **auxiliar en pasáu** obtienes "solía": *joan ohi nintzen* (solía dir). Ye primu hermanu del imperfectu que yá conoces (*joaten nintzen*) — *ohi* sorraya'l vezu.
+2. Col **auxiliar en pasáu** obtienes "solía": *joan ohi nintzen* (solía dir). Ye primu hermanu del imperfeutu que yá conoces (*joaten nintzen*) — *ohi* sorraya'l vezu.
 
 > **¿Y ensin "ohi"?** El presente habitual (*joaten naiz*) yá espresa vezu. *Ohi* ye un refuerzu elegante, mui de testu escritu y d'esame. Úsalu cuando quieras sonar finu: *Igandeetan hondartzara joan ohi gara.*
 
@@ -143,13 +143,13 @@ Dos apuntes:
 | Diba / solía dir | *joaten nintzen* / *joan ohi nintzen* | pasáu habitual |
 | Diré | ***joango naiz*** | **futuru** |
 
-Seis caxelles. Un solu verbu. **Toes toes.**
+Seis caxelles. Un solu verbu. **Toes tuyes.**
 
 ## Mini-testu: enantes, agora y mañana
 
 > *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
-## Diálogu de repás (los tres tiempos n'aición)
+## Diálogu de repasu (los tres tiempos n'aición)
 
 > *— Zer egin **ohi duzu** igandeetan?*
 >

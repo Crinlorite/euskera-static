@@ -21,7 +21,7 @@ exercises:
   - ¿Qué vas facer mañana?
   - ¿Qué hora ye?
   answer: 1
-  explanation: «Egin» ye'l participiu de «facer»; «duzu» ye la forma d'ukan pa «tu». Xunto = «tienes fecho».
+  explanation: «Egin» ye'l participiu de «facer»; «duzu» ye la forma d'ukan pa «tú». Xunto = «tienes fecho».
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'Compara: «egunero gosaltzen dut» vs «gaur gosaldu dut». ¿Cuál ye la diferencia?'
@@ -72,12 +72,12 @@ exercises:
   - eu: gosaldu dut
     es: tengo almorzao
   - eu: esnatu naiz
-    es: tengo esconsoñao
+    es: esperté
 ---
 
-N'euskera, pa cuntar lo que tienes fecho hai poco —sobremanera güei— úsase l'**orainaldi burutua** (lliteralmente «presente perfectu»), qu'equival al *tengo comío / tengo dío* del asturianu. Ye lo que se conoz como **pasáu recién**.
+N'eusquera, pa cuntar lo que tienes fecho hai poco —sobremanera güei— úsase l'**orainaldi burutua** (lliteralmente «presente perfeutu»), qu'equival al *tengo comío / tengo dío* del asturianu. Ye lo que se conoz como **pasáu recién**.
 
-## La fórmula ye per simple
+## La fórmula ye persimple
 
 > **Partizipioa + auxiliar (izan o ukan)**
 
@@ -91,10 +91,10 @@ Comparada col aspeutu habitual que visti na unidá anterior, lo único que camud
 | *etortzen naiz* | **etorri naiz** | vengo → tengo venío |
 | *ikusten dut* | **ikusi dut** | veo → tengo visto |
 
-> **Ye la mesma diferencia que n'asturianu** ente presente habitual y pretéritu perfeutu compuestu:
+> **N'asturianu usamos el pasáu simple** pa estremar lo habitual d'una aición acabada güei:
 >
 > - *Egunero euskaltegira **joaten naiz**.* — Cada día voi al euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* — Esta mañana tengo dío al euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* — Esta mañana fui al euskaltegi.
 
 ## La entruga más natural
 
@@ -102,7 +102,7 @@ Comparada col aspeutu habitual que visti na unidá anterior, lo único que camud
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — Tengo trabayao, y dempués tengo dío al cine.
 
-Fíxate nes dos formes: **lan egin dut** (con *dut* porque «trabayar» lleva oxetu n'euskera) y **joan naiz** (con *naiz* porque «dir» nun lleva oxetu).
+Fíxate nes dos formes: **lan egin dut** (con *dut* porque «trabayar» lleva oxetu n'eusquera) y **joan naiz** (con *naiz* porque «dir» nun lleva oxetu).
 
 ## Los dos auxiliares — repasu rápidu
 
@@ -112,7 +112,7 @@ Fíxate nes dos formes: **lan egin dut** (con *dut* porque «trabayar» lleva ox
 |---|---|---|
 | ni (yo) | naiz | *joan **naiz*** (tengo dío) |
 | zu (tú) | zara | *etorri **zara*** (tienes venío) |
-| hura (él/ella) | da | *esnatu **da*** (tien esconsoñao) |
+| hura (él/ella) | da | *esnatu **da*** (espertó) |
 | gu (nós) | gara | *joan **gara*** (tenemos dío) |
 | zuek (vós) | zarete | *etorri **zarete*** (tenéis venío) |
 | haiek (ellos) | dira | *joan **dira*** (tienen dío) |

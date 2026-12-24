@@ -63,7 +63,7 @@ exercises:
     - { eu: "Ezin daiteke jakin", es: "Nun se pue saber" }
 ---
 
-Pa dicir "puedo / puede / podemos" n'euskera tienes dos opciones, una **formal** (ahalera con auxiliar especial) y una **coloquial** (*ahal* con auxiliar normal). N'A2 conviénte reconocer les dos.
+Pa dicir "puedo / puede / podemos" n'eusquera tienes dos opciones, una **formal** (ahalera con auxiliar especial) y una **coloquial** (*ahal* con auxiliar normal). N'A2 conviénte reconocer les dos.
 
 Pa "nun poder" hai amás una pallabra dedicada: **ezin**.
 
@@ -73,14 +73,14 @@ La más cenciella y la que más vas sentir:
 
 > **partizipioa + ahal + auxiliar**
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | ¿Pues venir? | *Etorri **ahal zara**?* |
 | ¿Puedo entrar? | *Sartu **ahal naiz**?* |
 | ¿Pues velo? | *Ikusi **ahal duzu**?* |
 | ¿Podemos falar contigo? | *Hitz egin **ahal dugu** zurekin?* |
 
-> *Ahal* nun camuda de forma: pal perfectu y el futuru añádes-y **izan / izango**: *jakin ahal izan dut* (pudi sabelo), *etorri ahal izango da* (va poder venir). Vas velo más abaxo.
+> *Ahal* nun camuda de forma: pal perfeutu y el futuru añádes-y **izan / izango**: *jakin ahal izan dut* (pudi sabelo), *etorri ahal izango da* (va poder venir). Vas velo más abaxo.
 
 ## Opción 2: l'ahalera "verdadera" — *dezaket / naiteke*
 
@@ -93,7 +93,7 @@ Ye'l mou potencial puramente dichu, con un auxiliar especial. Tien dos series, s
 | nik | **dezaket** | yo puédolo |
 | zuk | **dezakezu** | tu puédeslo |
 | hark | **dezake** | él/ella puédelo |
-| guk | **dezakegu** | nós podemoslo |
+| guk | **dezakegu** | nós podémoslo |
 | zuek | **dezakezue** | vós podéislo |
 | haiek | **dezakete** | ellos/elles puédenlo |
 
@@ -129,9 +129,9 @@ Ye'l mou potencial puramente dichu, con un auxiliar especial. Tien dos series, s
 
 La negación de l'ahalera tien la so propia pallabra: **ezin**.
 
-> **ezin + auxiliar + verbo**
+> **ezin + auxiliar + verbu**
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | Nun puedo venir | *Ezin **naiz etorri*** |
 | Nun puedo dir | *Ezin naiz joan* |
@@ -164,7 +164,7 @@ Les tres conviven. N'A2 produz les dos primeres y reconoz toes.
 
 ## *Ahal izan* n'otros tiempos
 
-| Asturianu | Euskera |
+| Asturianu | Eusquera |
 |---|---|
 | Pudi dir | *Joan ahal izan naiz* |
 | Voi poder dir | *Joan ahal izango naiz* |

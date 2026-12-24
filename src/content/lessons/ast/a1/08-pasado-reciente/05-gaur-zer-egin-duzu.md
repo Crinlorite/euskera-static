@@ -33,15 +33,15 @@ exercises:
   - Porque quier dicir plural
   - Ye un error, tendría que ser namás Mikel
   answer: 1
-  explanation: 'N''euskera el suxetu de los verbos transitivos lleva la marca NORK (-k): Mikel**ek** lleó''l periódicu.'
+  explanation: 'N''eusquera el suxetu de los verbos transitivos lleva la marca NORK (-k): Mikel**ek** lleó''l periódicu.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Almorcé tostaes y café = Tostadak eta kafea ___ ___ (rellena: partizipiu + auxiliar pa \"yo\")."
+  prompt: "Almorcé tostaes y café = Tostadak eta kafea ___ ___ (rellena: participiu + auxiliar pa \"yo\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Pa \"tomar/comer delles coses\" úsase *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. Tamién val *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Fui al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: partizipiu + auxiliar).'
+  prompt: 'Fui al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: participiu + auxiliar).'
   answers:
   - joan naiz
   explanation: '"Joan" intransitivu + "naiz" pa 1ª persona = "joan naiz".'
@@ -55,7 +55,7 @@ exercises:
   - eu: Etxean gosaldu dut
     es: Almorcé en casa
   - eu: Eguerdian lagunekin bazkaldu dut
-    es: A meudía comí con amigos
+    es: A mediudía comí con amigos
   - eu: Arratsaldean kafea hartu dut
     es: Pela tarde tomé café
   - eu: Buelta bat eman dut
@@ -98,9 +98,9 @@ Pa contar el día, sigui esti recorríu:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Traducción averada:
-> *Güei espertéme a les siete de la mañana. Darréu llevantéme y duchéme. Pa xintar tomé café con lleche y comí tostaes. Llueu salí de casa y fui andando al euskaltegi. Pela mañana estudié euskera y falé colos compañeros.*
+> *Güei espertéme a les siete de la mañana. Darréu llevantéme y duchéme. P'almorzar tomé café con lleche y comí tostaes. Llueu salí de casa y fui andando al euskaltegi. Pela mañana estudié eusquera y falé colos compañeros.*
 >
-> *A meudía volví a casa. Pa comer comí ensalada y pexe. Llueu eché la siesta.*
+> *A mediudía volví a casa. Pa comer comí ensalada y pexe. Llueu eché la siesta.*
 >
 > *Pela tarde fici la compra: merqué pan, fruta y lleche. Dempués tomé café con un amigu nel chigre.*
 >
@@ -111,7 +111,7 @@ Traducción averada:
 Sigui la mesma plantilla pero cola to información real. Revisa estes dos coses mientres escribes:
 
 1. **¿El verbu ye transitivu o intransitivu?** Si tien oxetu → *dut/duzu/du…* (col suxetu -k). Si non → *naiz/zara/da…*
-2. **¿L'aición ye habitual o pasáu reciente?** Habitual = *-tzen/-ten + auxiliar*. Pasáu reciente = partizipiu ensin sufixu + auxiliar.
+2. **¿L'aición ye habitual o pasáu reciente?** Habitual = *-tzen/-ten + auxiliar*. Pasáu reciente = participiu ensin sufixu + auxiliar.
 
 ## Errores típicos a evitar
 
@@ -126,12 +126,12 @@ Sigui la mesma plantilla pero cola to información real. Revisa estes dos coses 
 
 ## Combinándolo col habitual
 
-Esto ye clave: los dos sistemes conviven y davezu méstiense nuna mesma conversación.
+Esto ye clave: los dos sistemes conviven y davezu mécense nuna mesma conversación.
 
 > *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Cada día espiértome a les siete, pero güei espertéme a les siete y media.
 >
 > *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Davezu tomo café, pero güei tomé té.
 
-Saber alternar ye la base del nivel A1: si domines les dos formes y los dos auxiliares, yá tienes la columna vertebral del euskera oral cotidianu.
+Saber alternar ye la base del nivel A1: si domines les dos formes y los dos auxiliares, yá tienes la columna vertebral del eusquera oral cotidianu.
 
-> **Pa rematar:** la meyor manera de fixar to esto ye *contar el to día en voz alta cada nueche enantes d'acostate*, mientres una selmana. Si te falta una pallabra, búscala — pero l'exerciciu mental de pasalo too a euskera ye lo qu'automatiza'l sistema NOR/NOR-NORK. Aurrera!
+> **Pa rematar:** la meyor manera de fixar too esto ye *contar el to día en voz alta cada nueche enantes d'acostate*, mientres una selmana. Si te falta una pallabra, búscala — pero l'exerciciu mental de pasalo too a eusquera ye lo qu'automatiza'l sistema NOR/NOR-NORK. Aurrera!

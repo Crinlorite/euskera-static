@@ -16,13 +16,13 @@ exercises:
   type: match-pairs
   pairs:
   - eu: jo ezkerrera
-    es: xira a la izquierda
+    es: xira a la esquierda
   - eu: jo eskuinera
     es: xira a la derecha
   - eu: segi aurrera
     es: sigue rectu / p'alantre
   - eu: zeharkatu
-    es: cruza
+    es: crucia
   - eu: igo eskailerak
     es: xube les escaleres
   - eu: jaitsi aldapa
@@ -31,20 +31,20 @@ exercises:
     es: vuelvi atrás
 - id: ex-no-mc1
   type: multiple-choice
-  prompt: ¿Cómo diríes "xira a la izquierda nel semáforu"?
+  prompt: ¿Cómo diríes "xira a la esquierda nel semáforu"?
   options:
   - Jo ezkerrera semaforora
   - Jo ezkerrera semaforoan
   - Joan semaforoa ezkerrera
   - Semaforora ezkerrera
   answer: 1
-  explanation: '"Jo ezkerrera" (xira a la izquierda) + ubicación con "-an": "semaforoan" (nel semáforu).'
+  explanation: '"Jo ezkerrera" (xira a la esquierda) + ubicación con "-an": "semaforoan" (nel semáforu).'
 - id: ex-no-mc2
   type: multiple-choice
   prompt: "\"Zeharkatu\" quier dicir…"
   options:
     - "siguir rectu"
-    - "cruzar"
+    - "cruciar"
     - "xirar"
     - "xubir"
   answer: 1
@@ -67,15 +67,15 @@ exercises:
   - Nondik dator ospitalea?
   - Nongoa da ospitalea?
   answer: 0
-  explanation: '"Non dago…?" pregunta ú ta; ideal pa pidir señes.'
+  explanation: '"Non dago…?" pregunta ónde ta; ideal pa pidir señes.'
 - id: ex-no-fc
   type: flashcards
   cards:
-    - { eu: "ezkerra", es: "izquierda" }
+    - { eu: "ezkerra", es: "esquierda" }
     - { eu: "eskuina", es: "derecha" }
-    - { eu: "aurrera", es: "hacia alantre" }
+    - { eu: "aurrera", es: "p'alantre" }
     - { eu: "atzera", es: "p'atrás" }
-    - { eu: "jo ezkerrera", es: "xira a la izquierda" }
+    - { eu: "jo ezkerrera", es: "xira a la esquierda" }
     - { eu: "jo eskuinera", es: "xira a la derecha" }
     - { eu: "segi aurrera", es: "sigue rectu" }
     - { eu: "jarraitu zuzen", es: "continúa rectu" }
@@ -99,9 +99,9 @@ Cuando daquién te pregunta cómo llegar a un sitiu — o cuando te pierdes y pr
 
 N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 
-| Forma | Verbo base | Sentido |
+| Forma | Verbu base | Sentíu |
 |---|---|---|
-| **Jo** | jo | golpia / dirixe (jo ezkerrera = xira a la izquierda) |
+| **Jo** | jo | golpia / dirixe (jo ezkerrera = xira a la esquierda) |
 | **Segi** / **Jarraitu** | segitu / jarraitu | sigue, continúa |
 | **Hartu** | hartu | toma (hartu kale hau = toma esta cai) |
 | **Igo** | igo | xube |
@@ -111,25 +111,25 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 | **Zeharkatu** | zeharkatu | crucia |
 | **Iritsi** / **heldu** | iritsi / heldu | llega (… arte = "hasta…") |
 
-> *Jo* lliteralmente significa "golpiar", pero úsase metafóricamente como "dirixise hacia": **jo ezkerrera** = "tira pa la izquierda".
+> *Jo* lliteralmente significa "golpiar", pero úsase metafóricamente como "dirixise escontra": **jo ezkerrera** = "tira pa la esquierda".
 
 ## Alverbios y referencies direicionales
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
-| *ezkerra* | la izquierda |
+| *ezkerra* | la esquierda |
 | *eskuina* | la derecha |
-| *aurrera* | hacia alantre |
+| *aurrera* | p'alantre |
 | *atzera* | p'atrás |
 | *zuzen* | rectu, derechu |
 | *gora* | p'arriba |
-| *behera* | hacia abaxo |
+| *behera* | p'abaxo |
 
-> Fíxate: pa indicar **direición hacia** úsase'l sufixu `-ra` (que vas ver a fondu na lleición 03): *ezkerre-ra* (a la izquierda), *aurre-ra* (hacia alantre), *atze-ra* (hacia atrás). Lo mesmo pa *gora*, *behera*.
+> Fíxate: pa indicar **direición escontra** úsase'l sufixu `-ra` (que vas ver a fondu na lleición 03): *ezkerre-ra* (a la esquierda), *aurre-ra* (p'alantre), *atze-ra* (p'atrás). Lo mesmo pa *gora*, *behera*.
 
 ## Llugares de referencia típicos
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *semaforoa* | semáforu |
 | *bidegurutzea* | cruce, interseición |
@@ -143,16 +143,16 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 
 ## Frases tipu
 
-- **Jo ezkerrera bidegurutzean.** — Xira a la izquierda nel cruce.
+- **Jo ezkerrera bidegurutzean.** — Xira a la esquierda nel cruce.
 - **Segi aurrera semaforora arte.** — Sigue rectu hasta'l semáforu.
 - **Zeharkatu zebra-bidea.** — Crucia'l pasu de cebra.
 - **Igo eskailerak eta sartu eraikinean.** — Xube les escaleres y entra nel edificiu.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baxa la cuesta, y depués xira a la derecha.
-- **Egin atzera; gehiegi joan zara.** — Vuelvi atrás; pasasti.
+- **Egin atzera; gehiegi joan zara.** — Vuelvi atrás; pasástite.
 
 ## Pidir y dar señes
 
-> — *Barkatu, **non dago** udaletxea?* — Perdona, ¿ú ta'l conceyu?
+> — *Barkatu, **non dago** udaletxea?* — Perdona, ¿ónde ta'l conceyu?
 >
 > — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue rectu hasta'l semáforu. Ellí xira a la derecha y crucia la plaza. El conceyu ta al llau de la ilesia.
 >

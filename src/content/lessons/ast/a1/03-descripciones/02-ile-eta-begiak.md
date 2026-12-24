@@ -24,7 +24,7 @@ exercises:
   explanation: '*beltz* = negru; con artículu *beltza*. El sustantivu "ile" (pelu) va delantre.'
 - id: ex-ileg-mc2
   type: multiple-choice
-  prompt: Quies dicir "Tengo los güeyos azules". ¿Cuál ye la forma correcta?
+  prompt: Quies dicir "Tengo los güeyos azules". ¿Cuál ye la forma correuta?
   options:
   - Begi urdina dut
   - Begi urdinak ditut
@@ -89,13 +89,13 @@ exercises:
   type: match-pairs
   pairs:
   - eu: ile beltza
-    es: pelo negru
+    es: pelu negru
   - eu: ile horia
-    es: pelo rubiu
+    es: pelu roxu
   - eu: ile motza
-    es: pelo curtiu
+    es: pelu curtiu
   - eu: ile luzea
-    es: pelo llargu
+    es: pelu llargu
   - eu: begi urdinak
     es: güeyos azules
   - eu: begi marroiak
@@ -112,7 +112,7 @@ Pa describir el pelu y los güeyos n'eusquera nun s'usa **izan** ("ser") como n'
 
 La pallabra pa "pelu" ye **ile** (con artículu: *ilea*). Los axetivos van detrás, y namás l'últimu lleva la marca `-a`:
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *ile beltza* | pelu negru |
 | *ile horia* | pelu roxu |
@@ -133,7 +133,7 @@ La pallabra pa "pelu" ye **ile** (con artículu: *ilea*). Los axetivos van detr�
 
 A diferencia del pelu, "los güeyos" ye **plural** (*begiak*). Poro, los axetivos van tamién en plural (`-ak`) y úsase **ditut / ditu**:
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *begi urdinak* | güeyos azules |
 | *begi marroiak* | güeyos marrones |
@@ -149,7 +149,7 @@ A diferencia del pelu, "los güeyos" ye **plural** (*begiak*). Poro, los axetivo
 
 Pa dicir "que lleva X" o "con X", l'eusquera tien un sufixu mui productivu: **-duna** (singular) / **-dunak** (plural). Añádese al sustantivu y la persona pasa a ser "el de les gafes", "el de la barba"...
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *betaurrekoduna* | con gafes / el de les gafes |
 | *bizarduna* | con barba |

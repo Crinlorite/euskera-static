@@ -93,7 +93,7 @@ exercises:
     es: Siempre ta contentu/a
 ---
 
-Esta lleición integra tolo del tema 10. Equí practiques daqué concreto y útil: **describir a tres vecinos tuyos** con frases simples pero coneutaes. Ye la prueba de fueu d'A1 — y ye esautamente lo que se trabaya nes primeres presentaciones d'aula.
+Esta lleición integra tolo del tema 10. Equí prautiques daqué concreto y útil: **describir a tres vecinos tuyos** con frases simples pero coneutaes. Ye la prueba de fueu d'A1 — y ye exautamente lo que se trabaya nes primeres presentaciones d'aula.
 
 ## Estructura tipo (orde recomendáu)
 
@@ -105,7 +105,7 @@ Pa cada vecín, sigui siempre estes pieces. Si les tienes, la descripción const
 4. **Caráuter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
 5. **Detalle propiu** — daqué que tu observes: cuándo lu ves, qué fai.
 
-> Nun precises dicir les cinco coses. Con trés yá hai descripción.
+> Nun precises dicir les cinco coses. Con tres yá hai descripción.
 
 ## Vocabulariu pal caráuter del vecín
 
@@ -115,7 +115,7 @@ Pa cada vecín, sigui siempre estes pieces. Si les tienes, la descripción const
 | *atsegina* | agradable |
 | *alaia* | allegre |
 | *lasaia* | tranquilu/a |
-| *isila* | calláu/ina |
+| *isila* | calláu/ada |
 | *berritsua* | charlatán/ana |
 | *zaratatsua* | ruidosu/a |
 | *zakarra* | borde / toscu |
@@ -145,7 +145,7 @@ Sigui esta plantía y completa colos tos datos reales (o inventaos, si quies):
 
 ## Frases conectores útiles
 
-Si quies encadenar meyor les descripciones, estos conectores cenciellos ayúdenten:
+Si quies encadenar meyor les descripciones, estos conectores cenciellos ayúdente:
 
 | Eusquera | Asturianu |
 |---|---|

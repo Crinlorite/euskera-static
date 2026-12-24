@@ -15,7 +15,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: joan
-    es: ir
+    es: dir
   - eu: etorri
     es: venir
   - eu: ibili
@@ -36,7 +36,7 @@ exercises:
   explanation: La forma sintética de "joan" pa "yo" ye "noa". Frecuente n'entrugues como "Nora noa?" → "¿Aú voi?".
 - id: ex-mu-fb2
   type: fill-in-blank
-  prompt: Tú vienes = Zu ___.
+  prompt: Tu vienes = Zu ___.
   answers:
   - zatoz
   explanation: '"Zatoz" ye la forma sintética de "etorri" pa "zu".'
@@ -52,11 +52,11 @@ exercises:
   explanation: '"Nora" = aú; "zoaz" = vas (forma sintética de "joan" pa "zu").'
 - id: ex-mu-mc2
   type: multiple-choice
-  prompt: '"Sartu" y el so contrariu "irten" signifiquen, respectivamente:'
+  prompt: '"Sartu" y el so contrariu "irten" signifiquen, respeutivamente:'
   options:
   - entrar / salir
   - xubir / baxar
-  - ir / venir
+  - dir / venir
   - abrir / zarrar
   answer: 0
 - id: ex-mu-fc
@@ -108,7 +108,7 @@ exercises:
     es: baxar
 ---
 
-Trés verbos básicos van apaecer tol tiempu: **joan** (dir), **etorri** (venir) ya **ibili** (andar, "movese d'un llau pa otru"). Los trés tienen formes **sintétiques** (ensin auxiliar) que s'usen muncho en presente — y convien deprendeles como bloque.
+Tres verbos básicos van apaecer tol tiempu: **joan** (dir), **etorri** (venir) ya **ibili** (andar, "movese d'un llau pa otru"). Los tres tienen formes **sintétiques** (ensin auxiliar) que s'usen muncho en presente — y convien deprendeles como bloque.
 
 ## Joan — dir
 
@@ -151,23 +151,23 @@ Trés verbos básicos van apaecer tol tiempu: **joan** (dir), **etorri** (venir)
 
 ## Otros verbos de movimientu útiles
 
-| Euskera | Asturianu | Exemplu |
+| Eusquera | Asturianu | Exemplu |
 |---|---|---|
 | *sartu* | entrar | *Tabernan sartu naiz.* — Entré nel chigre. |
 | *irten* | salir | *Etxetik irten naiz.* — Salí de casa. |
 | *igo* | xubir | *Eskailerak igo ditut.* — Xubí les escaleres. |
 | *jaitsi* | baxar | *Aldapa jaitsi dut.* — Baxé la cuesta. |
-| *iritsi / heldu* | llegar | *Iruñera iritsi naiz.* — Llegué a Iruña. |
+| *iritsi / heldu* | llegar | *Iruñera iritsi naiz.* — Llegué a Pamplona. |
 
 ## Por qué importen les formes sintétiques
 
-En euskera, la mayoría de los verbos conxúguense con un **auxiliar**: *jan dut* (comí), *ikusi dut* (vi). Pero unos pocos verbos perfrecuentes — ente ellos **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — tienen una conxugación propia "compacta" (*sintética*) que s'usa en presente. Como apaecen muncho, ye más fácil memorizar les seis formes que dar mil arrodeos.
+N'eusquera, la mayoría de los verbos conxúguense con un **auxiliar**: *jan dut* (comí), *ikusi dut* (vi). Pero unos pocos verbos perfrecuentes — ente ellos **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — tienen una conxugación propia "compacta" (*sintética*) que s'usa en presente. Como apaecen muncho, ye más fácil memorizar les seis formes que dar mil arrodeos.
 
 ## Mini-conversación
 
 > — *Aupa, nora zoaz?* — ¡Hola! ¿Aú vas?
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Voi al bancu. ¿Y tú, d'aú vienes?
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Voi al bancu. ¿Y tu, d'aú vienes?
 >
 > — *Lanetik **nator**.* — Vengo del trabayu.
 >
@@ -175,4 +175,4 @@ En euskera, la mayoría de los verbos conxúguense con un **auxiliar**: *jan dut
 >
 > — *Enkargutan **dabil**, batetik bestera.* — Anda faciendo recaos, d'un llau pa otru.
 
-> **Nota:** les formes sintétiques son un lladriyu central d'A1. Memorízales en bloques de 2 (ni/zu) o de 3 (gu/zuek/haiek) cantando, escribiendo, repitiendo. La inversión vendrá sola cola práctica.
+> **Nota:** les formes sintétiques son un lladriyu central d'A1. Memorízales en bloques de 2 (ni/zu) o de 3 (gu/zuek/haiek) cantando, escribiendo, repitiendo. La inversión vendrá sola cola práutica.

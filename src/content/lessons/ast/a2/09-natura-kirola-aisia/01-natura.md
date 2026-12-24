@@ -19,7 +19,7 @@ exercises:
   - Al ascensor
   - Al árbol
   answer: 1
-  explanation: '*Gailurra* = el cume. *Gailurrera igo* = xubir al cume — la fras de la foto de rigor.'
+  explanation: '*Gailurra* = el cume. *Gailurrera igo* = xubir al cume — la frase de la foto de rigor.'
 - id: ex-a2-na1-mc2
   type: multiple-choice
   prompt: ¿Qué ye un "bidezidorra"?
@@ -120,7 +120,7 @@ Unidá nueva: **aire llibre**. Empezamos pol escenariu — monte, viesca, ríu y
 | Les foles | *olatuak* |
 | L'acantiláu | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Esti branu vamos bañanos nel ríu, que na playa hai demasia xente. (El *-egi* y el *eta* causal, trabayando.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Esti branu vamos bañanos nel ríu, que na playa hai demasiada xente. (El *-egi* y el *eta* causal, trabayando.)
 
 ## Describir el paisaxe
 
@@ -140,4 +140,4 @@ Unidá nueva: **aire llibre**. Empezamos pol escenariu — monte, viesca, ríu y
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Nota:** el *mendizaletasuna* (afición al monte) ye identidá pura: cada pueblu tien el so monte "propiu" y el so cume con buzón. La pallabra *hamaiketakoa* — l'almuerzu de les once — ye la verdadera razón pola que munchos xuben. Nun lo digas mui alto.
+> **Nota:** el *mendizaletasuna* (afición al monte) ye identidá pura: cada pueblu tien el so monte "propiu" y el so cume con buzón. La pallabra *hamaiketakoa* — la comida de les once — ye la verdadera razón pola que munchos xuben. Nun lo digas mui alto.

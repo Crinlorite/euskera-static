@@ -79,7 +79,7 @@ exercises:
     es: Vive colos sos amigos
 ---
 
-Una vez sabes presentar a daquién (*Hau X da*), el siguiente pasu natural ye **cuntar qué fai esa persona**: ónde vive, ónde trabaya, cuántos años tien, cómo ye'l so día a día. Tola conxugación va en **tercera persona**, asina qu'equí practicamos eso.
+Una vez sabes presentar a daquién (*Hau X da*), el siguiente pasu natural ye **cuntar qué fai esa persona**: ónde vive, ónde trabaya, cuántos años tien, cómo ye'l so día a día. Tola conxugación va en **tercera persona**, asina qu'equí prauticamos eso.
 
 ## Les entrugues
 
@@ -104,7 +104,7 @@ Combina lo deprendío. La estructura ye: **suxetu + complementos + verbu**.
 | Profesión | *Bera **medikua da**.* — Ye médicu/a. |
 | Trabayu | *Bera**k ospitalean lan egiten du**.* — Trabaya nel hospital. |
 
-## Locativu `-(e)an` pal llugar de trabayu
+## Llocativu `-(e)an` pal llugar de trabayu
 
 El sufixu **`-(e)an`** ("en") yá lu conoces de la unidá de barriu y de residencia. Equí úseslu pa dicir ónde trabaya daquién.
 
@@ -115,7 +115,7 @@ El sufixu **`-(e)an`** ("en") yá lu conoces de la unidá de barriu y de residen
 | taberna (chigre) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |
 | denda (tienda) | *denda**n** lan egiten du* |
-| euskaltegia (academia d'euskera) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (academia d'eusquera) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
 > Recuerda: si la pallabra acaba en `-a` orgánica (tabern**a**), caltiénse → *tabernan*. Si acaba en consonante (Madril), intercala `-e-` → *Madrilen*.
@@ -130,7 +130,7 @@ Combinar l'oficiu col llugar ye lo que da consistencia a la presentación d'un v
 
 ## Estáu civil (vocabulariu útil)
 
-| Euskera | Asturianu |
+| Eusquera | Asturianu |
 |---|---|
 | *ezkonduta dago* | ta casáu/ada |
 | *ezkongabea da* | ye solteru/a |
@@ -143,7 +143,7 @@ Combinar l'oficiu col llugar ye lo que da consistencia a la presentación d'un v
 Pa describir lo que fai daquién davezu, repasa'l patrón **`-tzen` + du** que yá vieres pa les xeres doméstiques:
 
 - *Goizean **lana hasten du** zortzietan.* — Entama'l trabayu a les ocho.
-- *Eguerdian **etxean bazkaltzen du**.* — A mediu día come en casa.
+- *Eguerdian **etxean bazkaltzen du**.* — A mediudía come en casa.
 - *Arratsaldean **kirola egiten du**.* — Pela tarde fai deporte.
 
 > Pa A1 abóndate con frases sueltes; nun fai falta encadenar la xornada completa. Si puedes dicir tres coses clares d'un vecín, yá lu tas presentando bien.

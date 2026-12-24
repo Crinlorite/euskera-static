@@ -156,7 +156,7 @@ Pa matizar les comparances:
 | Daqué | *zerbait / zertxobait* | *Zertxobait txikiagoa* (daqué más pequeñu) |
 | Abondo | *dezente* | *Dezente hobea* (abondo meyor) |
 | Muncho | *askoz* | *Askoz hobea* (muncho meyor) |
-| Munchísimo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Munchísimo | *askoz ere* | *Askoz ere hobea* (munchísimo meyor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Esta casa ye muncho más grande que la tuya.
 >

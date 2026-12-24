@@ -88,11 +88,11 @@ exercises:
     es: mendi-ibilia
 ---
 
-Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Euskal Herria eso inclúi deportes que non verás en nengún otru sitiu del mundu.
+Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Euskal Herria eso inclúi deportes que nun verás en nengún otru sitiu del mundu.
 
 ## Deportes de siempre
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | El deporte | *kirola* |
 | El fútbol | *futbola* |
@@ -115,7 +115,7 @@ Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Eus
 >
 > *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — En setiembre vemos les regates: ¡a animar a la trainera del pueblu!
 
-## Practicar: los verbos
+## Prauticar: los verbos
 
 > *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Fago deporte: entreno dos vegaes per selmana y los domingos corro.
 >
@@ -125,7 +125,7 @@ Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Eus
 
 ## El partíu
 
-| Asturianu | Vascu |
+| Asturianu | Eusquera |
 |---|---|
 | L'equipu | *taldea* |
 | El partíu | *partida* |

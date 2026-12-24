@@ -156,7 +156,7 @@ Pa dicir "X vegaes" uses la fórmula **númberu + aldiz**:
 |---|---|---|
 | Azul | *edukiontzi urdina* | papera / papel |
 | Mariellu | *edukiontzi horia* | plastikoa / plásticu |
-| Verde | *edukiontzi berdea* | beira / vidru |
+| Verde | *edukiontzi berdea* | beira / vidriu |
 | Marrón | *edukiontzi marroia* | organikoa / orgánicu |
 | Gris | *edukiontzi grisa* | hondakinak / restu |
 
