@@ -57,7 +57,7 @@ exercises:
   - eu: Txartelaz ordain dezaket?
     es: Can I pay by card?
   - eu: dirua
-    es: cash
+    es: money
   - eu: txartela
     es: card
   - eu: kanbioa
@@ -76,7 +76,7 @@ The end of the meal has its own little script: asking for the bill, paying, and 
 
 Three ways, all correct:
 
-| Euskera | English | Tone |
+| Basque | English | Tone |
 |---|---|---|
 | **Kontua, mesedez.** | The bill, please. | neutral, clear |
 | **Atera kontua, mesedez.** | Bring me the bill, please. | neutral |
@@ -91,7 +91,7 @@ Three ways, all correct:
 
 ## Paying
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *Txartelaz ordain dezaket?* | Can I pay by card? |
 | *Eskudirutan ordainduko dut.* | I'll pay in cash. |
@@ -112,7 +112,7 @@ In the Basque Country, **tipping is not mandatory**. The usual practice is:
 ## Saying goodbye
 
 - **Eskerrik asko, oso ondo zegoen!** — Thank you very much, it was delicious!
-- **Zuri! Agur!** — You're welcome! Goodbye!
+- **Zuri! Agur!** — Thank you! Goodbye! (lit. 'To you!')
 - **Hurrengora arte!** — Until next time!
 
 ## Full mini-sequence
@@ -127,6 +127,6 @@ In the Basque Country, **tipping is not mandatory**. The usual practice is:
 >
 > — *Eskerrik asko! Oso ondo zegoen.* (Thank you! It was delicious.)
 >
-> — *Zuri! Agur!* (You're welcome! Goodbye!)
+> — *Zuri! Agur!* (Thank you! Goodbye!)
 
 > **Cultural note:** leaving the change from your coffee as a small tip for the waiter is a fairly common gesture in Basque bars, especially if you stay for a while to chat. It's not expected, but it's appreciated.

@@ -14,7 +14,7 @@ exercises:
   type: match-pairs
   pairs:
     - { eu: "laguna", es: "friend" }
-    - { eu: "bizilaguna", es: "neighbour" }
+    - { eu: "bizilaguna", es: "neighbor" }
     - { eu: "ikaskidea", es: "classmate" }
     - { eu: "lankidea", es: "coworker" }
     - { eu: "ezaguna", es: "acquaintance" }
@@ -25,7 +25,7 @@ exercises:
   options:
   - Your brother
   - Your boss
-  - Your neighbour
+  - Your neighbor
   - Your teacher
   answer: 2
   explanation: '"Bizi" (to live) + "laguna" (companion) = "living companion" → neighbor (in your building or neighborhood).'
@@ -103,7 +103,7 @@ In daily conversation they are used interchangeably, but in formal contexts (hom
 
 The **kuadrilla** is a social institution very typical of the Basque Country: a close-knit group of friends that usually forms during adolescence and is maintained for decades.
 
-- **Nire kuadrillarekin afaltzera noa.** — I'm going to have dinner with my kuadrila.
-- **Bera nire kuadrillakidea da.** — He/She is a member of my kuadrila.
+- **Nire kuadrillarekin afaltzera noa.** — I'm going to have dinner with my kuadrilla.
+- **Bera nire kuadrillakidea da.** — He/She is a member of my kuadrilla.
 
-> **Cultural note:** the difference between "friends" and a "kuadrilla" is that the kuadrila meets **regularly** (week in, week out), has its own rituals (Sunday lunch, town festivals, rounds at specific bars) and is often inherited: sons and daughters get to know each other and form their own kuadrila, following their parents' one.
+> **Cultural note:** the difference between "friends" and a "kuadrilla" is that the kuadrilla meets **regularly** (week in, week out), has its own rituals (Sunday lunch, town festivals, rounds at specific bars) and is often inherited: sons and daughters get to know each other and form their own kuadrilla, following their parents'.

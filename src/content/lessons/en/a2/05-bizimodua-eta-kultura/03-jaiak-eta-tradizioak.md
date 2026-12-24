@@ -26,7 +26,7 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" means…'
   options:
-  - Before we lived in the farmhouse, now we live in the city
+  - Before, we lived in the farmhouse; now we live in the city
   - We live in the farmhouse and the city
   - We will go from the farmhouse to the city
   - Before it was a city, now it's a farmhouse
@@ -130,7 +130,7 @@ Cultural comparison revolves around these two words:
 | Before... now... | *Lehen... orain...* |
 | Years ago | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Before we lived in the farmhouse, now we live in the city.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Before, we lived in the farmhouse; now we live in the city.
 >
 > *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — In the old days everything was done in Basque; nowadays, a lot is also done in Spanish.
 

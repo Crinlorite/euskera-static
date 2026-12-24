@@ -59,7 +59,7 @@ exercises:
   - eu: pisua
     es: the flat / apartment
   - eu: gela
-    es: room / hall
+    es: room
   - eu: sukaldea
     es: kitchen
   - eu: logela
@@ -86,7 +86,7 @@ exercises:
     es: Where is the kitchen?
 ---
 
-Let's start with the most basic part of any home: the **rooms**. The general word for "room / hall" is **gela**, and most names for rooms are formed by combining a root with `-gela`.
+Let's start with the most basic part of any home: the **rooms**. The general word for "room" is **gela**, and most names for rooms are formed by combining a root with `-gela`.
 
 ## Basic Vocabulary
 
@@ -94,7 +94,7 @@ Let's start with the most basic part of any home: the **rooms**. The general wor
 |---|---|
 | *etxea* | the house |
 | *pisua* | the flat / apartment (a home in a building) |
-| *gela* | room / hall |
+| *gela* | room |
 | *sukaldea* | kitchen |
 | *logela* | bedroom |
 | *komuna* | bathroom |
@@ -112,7 +112,7 @@ Basque is very transparent with these words. If you look at how they're composed
 - **egongela** → *egon* (to be) + *gela* = "being room" → living room
 - **sukaldea** → *su* (fire) + *aldea* (area) = "fire area" → kitchen
 
-> **Komuna** and **bainugela** are synonyms: *komuna* is the everyday word, while *bainugela* (literally "bathroom") is a bit more formal.
+> **Komuna** and **bainugela** are synonyms: *komuna* is the everyday word, while *bainugela* (literally "bath room") is a bit more formal.
 
 ## Building: floor and elevator
 

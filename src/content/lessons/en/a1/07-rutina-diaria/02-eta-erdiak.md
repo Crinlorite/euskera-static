@@ -120,7 +120,7 @@ From half past onwards, we speak in terms of the next hour with the word **gutxi
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> For an English speaker, the strangest thing is that **gutxi** goes **after** the number, not before. *Bederatziak laurden gutxi* is literally "the nines quarter less".
+> For an English speaker, the strangest thing is that **gutxi** goes at the **end** (after the hour and the minutes), not between the minutes and the hour. *Bederatziak laurden gutxi* is literally "the nines quarter less".
 
 ## Summary table
 

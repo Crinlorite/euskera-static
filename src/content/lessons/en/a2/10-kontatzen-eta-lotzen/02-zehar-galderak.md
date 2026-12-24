@@ -109,7 +109,7 @@ Until now, you asked directly: *Etorriko da?* Now you'll learn to ask **indirect
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-How to attach the **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (There is no one-line rule: *da, gara, zara, dira* change the *-a* for *-en*; *du, dago* and those ending in a consonant add *-en*; those that end in a person marker —*duzu, dugu, dute*— and *dauka* take only *-n*; a final *-t* becomes *-da-*. Your ear will get it on its own in a couple of days.)
+How to attach the **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (There is no one-line rule: *da, gara, zara, dira* change the *-a* to *-en*; *du, dago* and those ending in a consonant add *-en*; those that end in a person marker —*duzu, dugu, dute*— and *dauka* take only *-n*; a final *-t* becomes *-da-*. Your ear will get it on its own in a couple of days.)
 
 ## "Ea" — the wildcard word
 

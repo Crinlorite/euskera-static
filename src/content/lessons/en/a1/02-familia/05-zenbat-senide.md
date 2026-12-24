@@ -45,7 +45,7 @@ exercises:
   - eu: hamar
     es: ten
   - eu: Zenbat senide zarete?
-    es: How many siblings are you?
+    es: How many siblings are there (including you)?
   - eu: senide
     es: sibling (generic)
   - eu: dut

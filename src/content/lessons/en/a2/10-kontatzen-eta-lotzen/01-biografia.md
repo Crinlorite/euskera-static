@@ -66,7 +66,7 @@ exercises:
   - eu: gaztaroa
     es: youth
   - eu: ezaguna egin zen
-    es: he/she became famous
+    es: he/she became well-known
   - eu: sari bat irabazi zuen
     es: he/she won an award
   - eu: garai hartan

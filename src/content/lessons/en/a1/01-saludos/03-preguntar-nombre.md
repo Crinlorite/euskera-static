@@ -19,7 +19,7 @@ exercises:
   - Zer moduz?
   - Egun on?
   answer: 0
-  explanation: '"Zein" means “which”; "izena" means “the name”; literally “What is your name?".'
+  explanation: '"Zein" means "which"; "izena" means "the name"; literally "Which is your name?".'
 - id: ex-03-pn-fb1
   type: fill-in-blank
   prompt: Nire izena Maialen ___.

@@ -65,7 +65,7 @@ exercises:
   - eu: ostiralean
     es: on Friday
   - eu: asteburuan
-    es: the weekend
+    es: on the weekend
   - eu: astelehenero
     es: every Monday
   - eu: egunero

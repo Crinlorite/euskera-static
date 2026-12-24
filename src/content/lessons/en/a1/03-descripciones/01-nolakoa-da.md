@@ -104,8 +104,8 @@ When you want to describe what a person or a thing is like in a **stable** way (
 | Basque | English |
 |---|---|
 | *Nolakoa zara?* | What are you like? (to "you") |
-| *Nolakoa da?* | What is he/she like? (to "he/she") |
-| *Nolakoak dira?* | What are they like? (to "they") |
+| *Nolakoa da?* | What is he/she like? (about "he/she") |
+| *Nolakoak dira?* | What are they like? (about "they") |
 
 > **Nolakoa** = what... like? (in the sense of quality). Don't confuse it with **nola** ("how" in the sense of state: *nola dago?* = how is it?). You'll see the difference with *egon* in lesson 4.
 

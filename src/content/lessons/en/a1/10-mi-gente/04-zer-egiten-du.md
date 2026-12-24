@@ -79,7 +79,7 @@ exercises:
     es: He/she lives with their friends
 ---
 
-Once you know how to introduce someone (*Hau X da*), the next natural step is to **tell what that person does**: where they live, where they work, how old they are, and what their day-to-day life is like. All the conjugation is in the **third person**, so that's what we'll practice here.
+Once you know how to introduce someone (*Hau X da*), the next natural step is to **talk about what that person does**: where they live, where they work, how old they are, and what their day-to-day life is like. All the conjugation is in the **third person**, so that's what we'll practice here.
 
 ## The questions
 
@@ -130,7 +130,7 @@ Combining a profession with a location is what fleshes out your description of a
 
 ## Marital status (useful vocabulary)
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *ezkonduta dago* | he/she is married |
 | *ezkongabea da* | he/she is single |

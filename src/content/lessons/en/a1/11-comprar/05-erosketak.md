@@ -151,4 +151,4 @@ A typical conversation when planning:
 3. **Closing the purchase:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
 4. **Negation with a product:** *Ez dago ...rik* (with the partitive).
 
-> **Cultural note:** many families do their "daily" shopping at neighborhood stores (fruta-denda, harategia) and only go to the supermarket for packaged goods. This is a very common mix of channels, especially noticeable on Saturday mornings in any town.
+> **Cultural note:** many families do their "daily" shopping at neighborhood stores (fruta-denda, harategia) and only go to the supermarket for packaged goods. This is a very common way of splitting the shopping, especially noticeable on Saturday mornings in any town.

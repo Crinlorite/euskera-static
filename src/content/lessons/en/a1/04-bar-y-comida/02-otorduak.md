@@ -119,12 +119,12 @@ Each meal of the day has its name in Basque, and knowing them will help you talk
 
 To say "I'm hungry" / "I'm thirsty", Basque uses the verb **izan** ("to be"), just like English — not "to have", as Spanish or French do:
 
-- **Gose naiz.** — I'm hungry. (literally: "I am hungry")
-- **Egarri naiz.** — I'm thirsty. (literally: "I am thirsty")
+- **Gose naiz.** — I'm hungry.
+- **Egarri naiz.** — I'm thirsty.
 - **Maialen gose da.** — Maialen is hungry.
 - **Gu egarri gara.** — We are thirsty.
 
-> This construction might surprise you. In Basque, physical sensations like hunger, thirst, and sleepiness are often expressed with *izan* + adjective, as if they were a state of being. You'll also see it with *logura naiz* (I'm sleepy). Be careful: "I'm cold" doesn't follow this pattern — it's said *hotzak nago*, with *egon*.
+> This construction might surprise you. In Basque, physical sensations like hunger, thirst, and sleepiness are often expressed with *izan* + adjective, as if they were a state of being. You'll also see it with *logura naiz* (I'm sleepy). Be careful: "I'm cold" doesn't follow this pattern — you say *hotzak nago*, with *egon*.
 
 ## Typical phrases
 

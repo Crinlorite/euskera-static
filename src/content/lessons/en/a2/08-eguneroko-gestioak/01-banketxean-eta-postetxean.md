@@ -80,7 +80,7 @@ exercises:
   - eu: Dirua atera
     es: Withdraw money
   - eu: Dirua sartu
-    es: Pay in money
+    es: Deposit money
   - eu: Transferentzia egin
     es: To make a transfer
   - eu: Paketea bidali

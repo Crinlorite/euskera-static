@@ -144,4 +144,4 @@ Follow this template with your own information. It's the best way to solidify wh
 - *Beti* — always
 - *Inoiz ez* — never
 
-> **Cultural note:** In the Basque Country, many people have lunch (*bazkaldu*) between 14:00 and 15:00 and have dinner (*afaldu*) quite late, around 21:00-22:00. The *Hamaiketakoa* — the eleven o'clock snack, usually a *pintxo* or a small sandwich — is an institution. If you are with a *cuadrilla* and at 11h someone says *hamaiketakoa egitera goaz*, you know what it's time for.
+> **Cultural note:** In the Basque Country, many people have lunch (*bazkaldu*) between 14:00 and 15:00 and have dinner (*afaldu*) quite late, around 21:00-22:00. The *Hamaiketakoa* — the eleven o'clock snack, usually a *pintxo* or a small sandwich — is an institution. If you are with a *cuadrilla* and at 11:00 someone says *hamaiketakoa egitera goaz*, you know what it's time for.

@@ -90,7 +90,7 @@ exercises:
 
 Second stop in the unit: **sports** — the ones you do and the ones you watch. And in the Basque Country, that includes sports you won't see anywhere else in the world.
 
-## All-time sports
+## Classic sports
 
 | English | Basque |
 |---|---|

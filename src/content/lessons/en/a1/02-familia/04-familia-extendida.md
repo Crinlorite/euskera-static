@@ -55,11 +55,11 @@ exercises:
     es: sister-in-law
 ---
 
-Beyond parents, siblings, and children, the family extends to uncles, cousins, nephews/nieces, and in-laws. Here is the most common vocabulary.
+Beyond parents, siblings, and children, the family extends to aunts and uncles, cousins, nephews/nieces, and in-laws. Here is the most common vocabulary.
 
 ## Uncles and cousins
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *osaba* | uncle |
 | *izeba* | aunt |
@@ -69,7 +69,7 @@ Beyond parents, siblings, and children, the family extends to uncles, cousins, n
 
 ## In-laws
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *aitaginarreba* | father-in-law |
 | *amaginarreba* | mother-in-law |

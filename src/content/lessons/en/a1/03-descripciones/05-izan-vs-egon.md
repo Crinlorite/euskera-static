@@ -97,7 +97,7 @@ This is probably the trickiest distinction in A1 Basque. English uses one verb (
 | When you talk about… | Verb | Adjective takes `-a` |
 |---|---|---|
 | **What someone is like always** (quality, description) | **izan** | yes (*alaia*, *altua*) |
-| **How someone is now** (state, moment) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
+| **How someone is now** (state, moment) | **egon** | no, in state words (*pozik*, *nekatuta*, *urduri*) |
 
 ## Paired examples
 

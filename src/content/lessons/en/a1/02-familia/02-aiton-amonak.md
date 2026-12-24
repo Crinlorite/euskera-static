@@ -39,7 +39,7 @@ Grandparents in Basque are **aitona** (grandfather) and **amona** (grandmother).
 
 ## Vocabulary
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *aitona* | grandfather |
 | *amona* | grandmother |

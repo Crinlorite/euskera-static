@@ -20,7 +20,7 @@ exercises:
   - He/she gave him/her the book
   - He/she gave you the book
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK past: "he/she... it to him/her". Full past tense: "he/she gave him/her".'
+  explanation: '*Zion* = NOR-NORI-NORK past: "he/she... it to him/her". Completed past: "he/she gave him/her".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
   prompt: How do you say "I told you"?

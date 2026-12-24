@@ -126,7 +126,7 @@ To properly recount what happened, you need to say **when**. This lesson gives y
 | *lehen* | before |
 | *gero* | later, after |
 
-> If you've noticed, *atzo* (yesterday) and *bihar* (tomorrow) are two words so short you can learn them in one go. *Etzi* (the day after tomorrow) is a word that English doesn't have in a single piece — a small gift from Basque.
+> If you've noticed, *atzo* (yesterday) and *bihar* (tomorrow) are two words so short you can learn them in one go. *Etzi* (the day after tomorrow) is a concept that English doesn't express as a single word — a small gift from Basque.
 
 ## Combining with times of day
 

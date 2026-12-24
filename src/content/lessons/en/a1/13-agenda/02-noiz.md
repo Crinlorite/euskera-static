@@ -64,7 +64,7 @@ exercises:
   - eu: datorren urtean
     es: next year
   - eu: asteburuan
-    es: the weekend
+    es: on the weekend
   - eu: aste honetan
     es: this week
   - eu: orain
@@ -139,7 +139,7 @@ For "this week," "this weekend":
 | *gaur gauean* | tonight |
 | *bihar goizean* | tomorrow morning |
 
-> *Goiza* = morning (part of the day). *Bihar* = tomorrow (the next day). They are two different words, don't mix them up!
+> *Goiza* = morning (part of the day). *Bihar* = tomorrow (the next day). Just like in English, they are two different words.
 
 ## Asking questions about time
 
@@ -149,9 +149,9 @@ For "this week," "this weekend":
 
 ## Examples in context
 
-- *Bihar mendira joango naiz.* — Tomorrow I will go to the mountain.
+- *Bihar mendira joango naiz.* — Tomorrow I will go to the mountains.
 - *Etzi euskara klasea dut.* — The day after tomorrow I have Basque class.
 - *Datorren astean lan asko izango dut.* — Next week I will have a lot of work.
 - *Asteburu honetan ez dut planik.* — This weekend I don't have any plans.
 
-> **Cultural note:** in Basque, "morning" as a time of day is *goiza*, and "tomorrow" as the next day is *bihar*. The phrase *bihar goizean* ("tomorrow morning") combines both. It's very common to get this nuance wrong in early conversations, so it's a good idea to get it straight from the beginning.
+> **Cultural note:** in Basque, "morning" as a time of day is *goiza*, and "tomorrow" as the next day is *bihar*. The phrase *bihar goizean* ("tomorrow morning") combines both. Just like in English, they are two completely different words, so it's easy to keep them straight once you learn them.

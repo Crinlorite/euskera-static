@@ -29,10 +29,10 @@ exercises:
   options:
   - He/She returned from Bilbao
   - He/She passed through Bilbao
-  - He/She went up to Bilbao
+  - He/She went as far as Bilbao
   - He/She lives in Bilbao
   answer: 2
-  explanation: '*-raino* = "up to" (limit of movement). *Bilboraino* = up to Bilbao.'
+  explanation: '*-raino* = "as far as" (limit of movement). *Bilboraino* = as far as Bilbao.'
 - id: ex-a2-bz4-fb1
   type: fill-in-blank
   prompt: Towards the mountain = mendi___ .
@@ -48,13 +48,13 @@ exercises:
   type: flashcards
   cards:
     - { eu: "-(r)entzat", es: "for (recipient, NORENTZAT)" }
-    - { eu: "-(r)aino", es: "up to (NORAINO)" }
+    - { eu: "-(r)aino", es: "as far as (NORAINO)" }
     - { eu: "-(r)antz", es: "towards (NORANTZ)" }
     - { eu: "-engatik", es: "because of (NORENGATIK)" }
     - { eu: "-(e)ko", es: "of/from (place/time, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "for me" }
     - { eu: "guretzat", es: "for us" }
-    - { eu: "mendiraino", es: "up to the mountain" }
+    - { eu: "mendiraino", es: "as far as the mountain" }
     - { eu: "etxerantz", es: "towards home" }
     - { eu: "zergatik", es: "why? (motive)" }
     - { eu: "Bilboko", es: "from Bilbao (attributive)" }
@@ -66,7 +66,7 @@ exercises:
   - eu: lagunarentzat
     es: for the friend
   - eu: mendiraino
-    es: up to the mountain
+    es: as far as the mountain
   - eu: etxerantz
     es: towards home
   - eu: lagunarengatik
@@ -103,21 +103,21 @@ This integrative lesson reviews **four new declensions** that A2 adds to the A1 
 
 > **Variant:** there is also the form **-(r)endako**, synonymous in many dialects: *Garazirendako, niretzako/niretako*. The standard form is *-rentzat*.
 
-## NORAINO — up to (limit)
+## NORAINO — as far as (limit)
 
 > **-(r)aino** on the noun (follows the NORA rule: vowel → +raino, consonant → +eraino)
 
 | English | Basque |
 |---|---|
-| Up to the mountain | *mendi**raino*** |
-| Up to Bilbao | *Bilbo**raino*** |
-| Up to here | *hona**ino*** |
-| Up to where | *nora**ino*** |
-| Up to the summit | *tontorr**eraino*** |
+| As far as the mountain | *mendi**raino*** |
+| As far as Bilbao | *Bilbo**raino*** |
+| As far as here | *hona**ino*** |
+| As far as where | *nora**ino*** |
+| As far as the summit | *tontorr**eraino*** |
 
-> *Korrika egin dugu **plazaraino**.* — We ran up to the square.
+> *Korrika egin dugu **plazaraino**.* — We ran as far as the square.
 >
-> *Bilbo**raino** etorri zen eta gero itzuli.* — He/She came up to Bilbao and then returned.
+> *Bilbo**raino** etorri zen eta gero itzuli.* — He/She came as far as Bilbao and then returned.
 
 ## NORANTZ — towards (direction)
 
@@ -128,7 +128,7 @@ This integrative lesson reviews **four new declensions** that A2 adds to the A1 
 | Towards the mountain | *mendi**rantz*** |
 | Towards home | *etxe**rantz*** |
 | Towards the south | *hego**rantz*** |
-| Towards you | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Towards you | *zu**ganantz*** (with people, *-rantz* comes after *-gan-*, as in *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — I headed towards home.
 >
@@ -188,7 +188,7 @@ You already saw *NON* (-an: in) in A1. **NONGO** and **NOIZKO** turn a place or 
 | Case | Suffix | Question | Example |
 |---|---|---|---|
 | NORENTZAT | -rentzat | for whom? | *Garazirentzat* |
-| NORAINO | -raino | up to where? | *Bilboraino* |
+| NORAINO | -raino | as far as where? | *Bilboraino* |
 | NORANTZ | -rantz | towards where? | *etxerantz* |
 | NORENGATIK | -engatik | because of whom/what? | *euriagatik* |
 | NONGO | -ko | from where (attribute)? | *Donostiako* |
@@ -214,7 +214,7 @@ Now you can handle all the basic cases:
 | NOREN | whose? | -aren | *etxearen* |
 | NONGO | from where (att.)? | -ko | *etxeko* |
 | NORENTZAT | for whom? | -arentzat | *etxearentzat* |
-| NORAINO | up to where? | -raino | *etxeraino* |
+| NORAINO | as far as where? | -raino | *etxeraino* |
 | NORANTZ | towards where? | -rantz | *etxerantz* |
 | NORENGATIK | because of whom? | -arengatik | *etxearengatik* |
 | ZEREZ / ZERTAZ | instrumental | -z | *etxez* |

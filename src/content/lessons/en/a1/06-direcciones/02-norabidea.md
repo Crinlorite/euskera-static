@@ -144,8 +144,8 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 ## Example Phrases
 
 - **Jo ezkerrera bidegurutzean.** — Turn left at the crossing.
-- **Segi aurrera semaforora arte.** — Go straight until the traffic light.
-- **Zeharkatu zebra-bidea.** — Cross the crosswalk.
+- **Segi aurrera semaforora arte.** — Go straight to the traffic light.
+- **Zeharkatu zebra-bidea.** — Cross at the crosswalk.
 - **Igo eskailerak eta sartu eraikinean.** — Go up the stairs and enter the building.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Go down the hill, and then turn right.
 - **Egin atzera; gehiegi joan zara.** — Go back; you've gone too far.
@@ -154,7 +154,7 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 
 > — *Barkatu, **non dago** udaletxea?* — Excuse me, where is the town hall?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Go straight until the traffic light. There, turn right and cross the square. The town hall is next to the church.
+> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Go straight to the traffic light. There, turn right and cross the square. The town hall is next to the church.
 >
 > — *Eta gertu **dago**?* — And is it nearby?
 >

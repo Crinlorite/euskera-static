@@ -74,7 +74,7 @@ exercises:
   - eu: prestatu
     es: to prepare
   - eu: sartu
-    es: to pack
+    es: to put in
   - eu: ahaztu
     es: to forget
   - eu: bidaia-plana
@@ -93,11 +93,11 @@ exercises:
   - eu: Hotela erreserbatuko dugu
     es: Book accommodation
   - eu: Maleta prestatuko dut
-    es: To pack the suitcase
+    es: Pack the suitcase
   - eu: Ez ahaztu kargagailua!
     es: Don't forget the charger!
   - eu: Aurrekontua zenbatekoa da?
-    es: To set the budget
+    es: Set the budget
 ---
 
 A trip is enjoyed twice: when you live it and **when you plan it**. This lesson is pure applied future tense: the plan, the list, and the suitcase — with everything you learned in unit 06 really at work.

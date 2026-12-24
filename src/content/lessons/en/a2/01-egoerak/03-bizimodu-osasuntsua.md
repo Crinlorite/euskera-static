@@ -78,7 +78,7 @@ exercises:
   - eu: auzoa
     es: the neighborhood
   - eu: jaiak
-    es: the parties
+    es: the festivals
   - eu: boluntariotza
     es: volunteering
 - id: ex-a2-eg3-mp
@@ -177,7 +177,7 @@ To say "X times" you use the formula **number + aldiz**:
 | Neighbor | *bizilaguna* |
 | Association | *elkartea* |
 | Volunteering | *boluntariotza* |
-| Neighborhood parties | *auzoko jaiak* |
+| Neighborhood festivals | *auzoko jaiak* |
 | To participate | *parte hartu* |
 | Meeting | *bilera* |
 
@@ -187,4 +187,4 @@ To say "X times" you use the formula **number + aldiz**:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Cultural note:** the *auzo-elkarteak* (neighborhood associations) are a fundamental part of social life in many towns in Euskal Herria. They organize parties, Basque workshops, mountain outings, and environmental campaigns. Participating is one of the best ways to practice the language in real use.
+> **Cultural note:** the *auzo-elkarteak* (neighborhood associations) are a fundamental part of social life in many towns in Euskal Herria. They organize local festivals, Basque workshops, mountain outings, and environmental campaigns. Participating is one of the best ways to practice the language in real use.

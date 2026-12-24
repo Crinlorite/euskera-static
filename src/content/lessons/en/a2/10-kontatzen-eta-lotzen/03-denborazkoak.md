@@ -24,12 +24,12 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaldu ondoren, siesta" — when is the siesta?'
   options:
-  - Before eating
-  - During the meal
-  - After eating
-  - Instead of eating
+  - Before having lunch
+  - During lunch
+  - After having lunch
+  - Instead of having lunch
   answer: 2
-  explanation: '*Ondoren* (or *eta gero*) after the participle = after: bazkaldu ondoren = after eating. The opposite: *bazkaldu aurretik*.'
+  explanation: '*Ondoren* (or *eta gero*) after the participle = after: bazkaldu ondoren = after having lunch. The opposite: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
   prompt: 'Choose the correct sentence for "before leaving home, turn off the lights":'
@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: when I was little
   - eu: bazkaldu aurretik
-    es: before eating
+    es: before having lunch
   - eu: bazkaldu ondoren
-    es: after eating
+    es: after having lunch
   - eu: lanera joan baino lehen
     es: before going to work
   - eu: afaldu eta gero
@@ -95,7 +95,7 @@ exercises:
     es: without having breakfast
 ---
 
-Your sentences already know WHAT happened; this lesson teaches them to say **WHEN** with clockwork precision: *when I arrived*, *before leaving*, *after eating*, *while you were sleeping*. Three pieces, and the combinations come together on their own.
+Your sentences already know WHAT happened; this lesson teaches them to say **WHEN** with clockwork precision: *when I arrived*, *before leaving*, *after having lunch*, *while you were sleeping*. Three pieces, and the combinations come together on their own.
 
 ## Piece 1: -NEAN (when)
 
@@ -126,7 +126,7 @@ It's built on the **-n** you learned yesterday in the zehar-galderak (see how it
 
 **Participle + ondoren** (or *eta gero*):
 
-> *Bazkaldu **ondoren**, siesta txiki bat.* — After eating, a little siesta.
+> *Bazkaldu **ondoren**, siesta txiki bat.* — After having lunch, a little siesta.
 >
 > *Lana bukatu **eta gero**, poteo bat?* — After finishing work, a *poteo*?
 

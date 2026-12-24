@@ -69,7 +69,7 @@ exercises:
   - eu: Nora doa?
     es: Where is he/she going?
   - eu: etxera
-    es: to home
+    es: (to) home
   - eu: eskolara
     es: to the school
   - eu: euskaltegira
@@ -81,7 +81,7 @@ exercises:
   - eu: hondartzara
     es: to the beach
   - eu: mendira
-    es: to the mountain
+    es: to the mountains
   - eu: Bilbora
     es: to Bilbao
   - eu: Iruñera
@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: to buy
   - eu: bazkaltzera
-    es: to eat
+    es: to have lunch
   - eu: ikastera
     es: to study
 - id: ex-nz-mp
@@ -111,7 +111,7 @@ exercises:
     es: To go shopping
 ---
 
-The **NORA case** (also called *adlative*) marks the **destination** of a movement: where you are going. In English, it's usually translated with the preposition **"to"** ("I'm going *to* the house", "*to* Bilbao", "*to the* park").
+The **NORA case** (also called *allative*) marks the **destination** of a movement: where you are going. In English, it's usually translated with the preposition **"to"** ("I'm going *to* the house", "*to* Bilbao", "*to the* park").
 
 ## The question: Nora?
 
@@ -144,7 +144,7 @@ To answer, we add **`-ra`** to the destination. The pattern adapts depending on 
 | Bilbo | **Bilbora** | *Bilbora doa.* — He/She is going to Bilbao. |
 | Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — We're going to Donostia on the weekend. |
 | Madril | **Madrilera** | *Madrilera doaz.* — They are going to Madrid. |
-| mendi (mountain) | **mendira** | *Mendira goaz larunbatean.* — We're going to the mountain on Saturday. |
+| mendi (mountain) | **mendira** | *Mendira goaz larunbatean.* — We're going to the mountains on Saturday. |
 
 > **Quick tip:** *non* → *nora* follow the same pattern as *kale-an* → *kale-ra*. If you know how to form *Bilbon* (in Bilbao), you already know how to form *Bilbora* (to Bilbao): just change *-n* to *-ra*. If you know how to form *Madrilen*, you know how to form *Madrilera*. Watch out for *Iruñea*: its final *-a* is the article and drops before *-ra*: *Iruñean*, but *Iruñera*.
 

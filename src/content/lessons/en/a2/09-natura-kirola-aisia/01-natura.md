@@ -113,7 +113,7 @@ New unit: **the outdoors**. We'll start with the scenery—mountains, forest, ri
 | English | Basque |
 |---|---|
 | The river | *ibaia* |
-| The reservoir / dam | *urtegia* |
+| The reservoir | *urtegia* |
 | The waterfall | *ur-jauzia* |
 | The sea | *itsasoa* |
 | The beach | *hondartza* |

@@ -134,7 +134,7 @@ Second stop: **buying the ticket and not missing the train**. Here you'll recycl
 | English | Basque |
 |---|---|
 | It's running late | *berandu dabil* |
-| He/She has arrived on time | *garaiz iritsi da* |
+| It has arrived on time | *garaiz iritsi da* |
 | It has been canceled | *bertan behera geratu da* |
 | There's a strike | *greba dago* |
 

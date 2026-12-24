@@ -68,7 +68,7 @@ exercises:
   - eu: Eskerrik asko!
     es: Thank you very much!
   - eu: Zuri!
-    es: You're welcome! (reply to 'thank you')
+    es: Thank you! (lit. 'To you!', reply to 'thank you')
 ---
 
 This lesson teaches the phrases that are repeated over and over again in a shop. With four or five formulas, you can handle almost any situation.
@@ -82,7 +82,7 @@ In small shops, people take turns. The basic formula upon entering is:
 When it's your turn, they'll say:
 
 - **Zer nahi duzu?** — What do you want?
-- **Esan!** — Tell me!
+- **Esan!** — Go ahead! / How can I help? (lit. 'Tell me!')
 
 ## Asking for What You Want
 
@@ -112,6 +112,6 @@ And to finish:
 - **Zenbat da dena?** — How much is it all together?
 - **Tori!** — Here you go! (when handing over money)
 - **Eskerrik asko! Agur!** — Thank you! Goodbye!
-- **Zuri! Agur!** — You're welcome! Goodbye! (the shopkeeper's reply)
+- **Zuri! Agur!** — Thank you! Goodbye! (lit. 'To you!'; the shopkeeper's reply)
 
 > **Cultural note:** *Tori* is a short word that's used a lot when passing something from hand to hand: money, a bag, a key. It's very useful to learn it early on.

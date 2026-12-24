@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondo iruditzen zait* = sounds good to me. The others decline or postpone: I can''t / another day / I don''t like it at all.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"Why don''t we go to the mountain?" (proposing a plan) = …'
+  prompt: '"Why don''t we go to the mountains?" (proposing a plan) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?
@@ -113,7 +113,7 @@ Knowing the future is all well and good, but social life calls for something mor
 | I'm inviting you | ***Gonbidatzen zaitut*** |
 | It's on me (I'm paying) | ***Nire kontu*** |
 
-> **Tip:** the most natural way to suggest something among friends is simply using the future tense as a question: *Kafe bat hartuko dugu?* (shall we have a coffee?), *Mendira joango gara larunbatean?* (shall we go to the mountain on Saturday?).
+> **Tip:** the most natural way to suggest something among friends is simply using the future tense as a question: *Kafe bat hartuko dugu?* (shall we have a coffee?), *Mendira joango gara larunbatean?* (shall we go to the mountains on Saturday?).
 
 ## Meeting Up: Where and When
 

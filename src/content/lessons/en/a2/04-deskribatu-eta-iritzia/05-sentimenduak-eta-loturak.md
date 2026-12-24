@@ -203,7 +203,7 @@ To string together opinions and arguments:
 | However | *hala ere* |
 | But | *baina* |
 | On the other hand | *bestetik* |
-| Instead | *aldiz* / *berriz* |
+| In contrast | *aldiz* / *berriz* |
 
 > *Berandu da; **hala ere**, etorriko naiz.* — It's late; however, I'll come.
 

@@ -56,7 +56,7 @@ exercises:
   - eu: geroago
     es: later
   - eu: orduan
-    es: then
+    es: then (at that time)
   - eu: duela X urte
     es: X years ago
   - eu: X-an jaio nintzen
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: to meet (someone)
   - eu: oroitzapen
-    es: I remember
+    es: memory
   - eu: bidaiatu
     es: to travel
   - eu: ezkondu
@@ -88,7 +88,7 @@ exercises:
     es: he/she left the job
 ---
 
-This is an **integrative** lesson: it combines the perfect past, imperfect, and progressive aspect so you can learn to **narrate an experience** with the tense choreography used in Basque.
+This is an **integrative** lesson: it combines the completed past, imperfect, and progressive aspect so you can learn to **narrate an experience** with the tense choreography used in Basque.
 
 What you already have:
 

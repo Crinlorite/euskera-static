@@ -133,7 +133,7 @@ The same goes for the transitive auxiliary (*ukan*) when there is an object:
 
 ## Examples in context
 
-- *Bihar mendira **joango naiz**.* — Tomorrow I will go to the mountain.
+- *Bihar mendira **joango naiz**.* — Tomorrow I will go to the mountains.
 - *Datorren astean klasera **etorriko zara**?* — Will you come to class next week?
 - *Asteburuan film bat **ikusiko dugu**.* — This weekend we will watch a film.
 - *Etzi familia **etorriko da**.* — The day after tomorrow the family will come.
@@ -149,6 +149,6 @@ To negate, add *ez* before the auxiliary verb, which then moves before the main 
 And for questions:
 
 - ***Etorriko al zara**?* — Will you come?
-- ***Joango al gara** mendira?* — Shall we go to the mountain?
+- ***Joango al gara** mendira?* — Shall we go to the mountains?
 
 > **Cultural note:** In Basque, the future tense with *-ko/-go* is often used in situations such as ordering at a bar. For an English speaker, this usage feels quite natural: *Zer hartuko duzu?* translates to "What will you have?" or "What are you having?". It's one of the most characteristic features of the language; the sooner your ear gets used to it, the better.

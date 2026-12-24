@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nd-mc1
   type: multiple-choice
-  prompt: How do you say "The bar is in the street"?
+  prompt: How do you say "The bar is on the street"?
   options:
   - Taberna kalea dago
   - Taberna kalean dago
@@ -123,7 +123,7 @@ To say **where** something **is**, add the suffix **`-(e)an`** to the place:
 
 ## Complete examples
 
-- **Botika kalean dago.** — The pharmacy is in the street.
+- **Botika kalean dago.** — The pharmacy is on the street.
 - **Liburuak mahaian daude.** — The books are on the table.
 - **Ikaslea ikasgelan dago.** — The student is in the classroom.
 - **Aita tabernan dago.** — Dad is at the bar.

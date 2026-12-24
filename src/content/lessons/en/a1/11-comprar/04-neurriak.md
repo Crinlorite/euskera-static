@@ -33,7 +33,7 @@ exercises:
   explanation: '"*Dozena bat*" follows the same pattern as *kilo bat*: quantity + product without an article.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Half a kilo of tomato" = kilo ___ tomate.'
+  prompt: '"Half a kilo of tomatoes" = kilo ___ tomate.'
   answers:
   - erdi
   explanation: '*Kilo erdi* — "half a kilo". *Erdi* (half) goes AFTER the unit, the opposite of how it works in English.'
@@ -83,10 +83,10 @@ Knowing how to ask for specific quantities is the difference between "an apple" 
 
 > **QUANTITY + PRODUCT (without an article)**
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *kilo bat sagar* | a kilo of apples |
-| *bi kilo tomate* | two kilos of tomato |
+| *bi kilo tomate* | two kilos of tomatoes |
 | *kilo erdi piper* | half a kilo of peppers |
 | *200 g txorizo* | 200 grams of chorizo |
 | *litro bat ur* | a litre of water |
@@ -94,7 +94,7 @@ Knowing how to ask for specific quantities is the difference between "an apple" 
 | *dozena bat arrautza* | a dozen eggs |
 | *pakete bat makarroi* | a packet of macaroni |
 | *botila bat ardo* | a bottle of wine |
-| *lata bat tomate* | a can of tomato |
+| *lata bat tomate* | a can of tomatoes |
 
 > **Attention:** the product goes **without an article** (*sagar*, not *sagarra*). This differs from English and is learned with practice.
 
@@ -107,7 +107,7 @@ The order matters:
 
 ## Approximate quantities
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *gehiago* | more |
 | *gutxiago* | less |

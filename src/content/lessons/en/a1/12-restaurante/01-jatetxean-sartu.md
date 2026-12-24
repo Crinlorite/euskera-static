@@ -140,4 +140,4 @@ By phone or in person, there's a pretty standard script:
 - **Hemen daukazue.** — Here you are.
 - **Karta nahi duzue?** — Would you like the menu?
 
-> **Cultural note:** The **elkarteak** or gastronomic societies are typical spaces in the Basque Country where the food is prepared and cleaned up by the group of members themselves. They don't operate as public restaurants, but it's good to know they exist because you'll hear the word a lot.
+> **Cultural note:** The **elkarteak** or gastronomic societies are typical spaces in the Basque Country where the members themselves prepare the food and clean up afterwards. They don't operate as public restaurants, but it's good to know they exist because you'll hear the word a lot.

@@ -66,7 +66,7 @@ exercises:
   - eu: datorren astean
     es: next week
   - eu: asteburuan
-    es: the weekend
+    es: on the weekend
   - eu: bihar
     es: tomorrow
   - eu: etzi
@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Cultural note:** in many places you'll see signs like *"Asteburu honetan jaiak"* or *"Datorren ostiralean kontzertua"*. Time markers like *datorren* and *asteburu honetan* appear both in conversation and on any information board in the neighborhood. When your ear recognizes them, reading the street becomes much easier.
+> **Cultural note:** in many places you'll see signs like *"Asteburu honetan jaiak"* or *"Datorren ostiralean kontzertua"*. Time markers like *datorren* and *asteburu honetan* appear both in conversation and on any information board in the neighborhood. When your ear recognizes them, reading street signs becomes much easier.

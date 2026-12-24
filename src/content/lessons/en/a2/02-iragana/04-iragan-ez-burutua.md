@@ -57,7 +57,7 @@ exercises:
   - eu: joaten ginen
     es: we used to go (habitually)
   - eu: irakasle nintzen
-    es: I/he/she was a teacher
+    es: I was a teacher
   - eu: jaten ari nintzen
     es: I was eating
   - eu: lanean ari ginen
@@ -126,7 +126,7 @@ Compare present vs. imperfect:
 | zuek | *…tzen* **zenuten** | you (pl.) were doing it |
 | haiek | *…tzen* **zuten** | they were doing it |
 
-> *Aitak afari berezia **prestatzen zuen** igandero.* — The father used to prepare a special dinner every Sunday.
+> *Aitak afari berezia **prestatzen zuen** igandero.* — Dad used to prepare a special dinner every Sunday.
 
 ## Burutua vs ez-burutua: the key opposition
 
@@ -187,4 +187,4 @@ These markers push the sentence towards the imperfect/habitual:
 2. **Don't literally translate "was being"**: in Basque, the imperfect covers many uses of the descriptive past, without needing to add *ari*.
 3. **The auxiliary is the same** as with the participle (*nintzen, nuen*); the only thing that changes is the form of the main verb.
 
-> **Practical summary:** if the sentence answers "what happened?" → *participle + auxiliary* (burutua). If it answers "what did you used to do?" or "what was it like?" → *-tzen + past auxiliary* (ez-burutua). If it answers "what were you doing at that moment?" → *-tzen ari + izan past* (puntukaria).
+> **Practical summary:** if the sentence answers "what happened?" → *participle + auxiliary* (burutua). If it answers "what did you use to do?" or "what was it like?" → *-tzen + past auxiliary* (ez-burutua). If it answers "what were you doing at that moment?" → *-tzen ari + izan past* (puntukaria).

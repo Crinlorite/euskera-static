@@ -91,7 +91,7 @@ Compared to the habitual aspect you saw in the previous unit, the only thing tha
 | *etortzen naiz* | **etorri naiz** | I come → I have come |
 | *ikusten dut* | **ikusi dut** | I see → I have seen |
 
-> **It's the same difference as in English** between the simple present and the present perfect:
+> **It's a similar contrast to the one in English** between the simple present and the present perfect (though for completed actions earlier today, English usually uses the simple past):
 >
 > - *Egunero euskaltegira **joaten naiz**.* — Every day I go to the euskaltegi.
 > - *Gaur goizean euskaltegira **joan naiz**.* — This morning I have gone to the euskaltegi.
@@ -100,7 +100,7 @@ Compared to the habitual aspect you saw in the previous unit, the only thing tha
 
 > *— **Zer egin duzu gaur?*** — What have you done today?
 >
-> *— Lan egin dut, eta gero zinera joan naiz.* — I have worked, and then I have gone to the cinema.
+> *— Lan egin dut, eta gero zinera joan naiz.* — I worked, and then I went to the cinema.
 
 Notice the two forms: **lan egin dut** (with *dut* because "to work" takes an object in Basque) and **joan naiz** (with *naiz* because "to go" doesn't take an object).
 

@@ -47,7 +47,7 @@ exercises:
   - eu: hotela
     es: the hotel
   - eu: landetxea
-    es: the rural house
+    es: the rural guesthouse
   - eu: aterpetxea
     es: the hostel
   - eu: gela
@@ -89,7 +89,7 @@ exercises:
     es: The Wi-Fi is free
 ---
 
-You already know how to get there; now it's time to **sleep**. From the hotel to the rural house (*landetxea* — very typical in the Basque Country), this lesson covers booking, check-in, and questions during your stay.
+You already know how to get there; now it's time to **sleep**. From the hotel to the rural guesthouse (*landetxea* — very typical in the Basque Country), this lesson covers booking, check-in, and questions during your stay.
 
 ## Where to sleep
 
@@ -97,7 +97,7 @@ You already know how to get there; now it's time to **sleep**. From the hotel to
 |---|---|
 | The hotel | *hotela* |
 | The guesthouse | *pentsioa* |
-| The rural house | *landetxea* |
+| The rural guesthouse | *landetxea* |
 | The hostel | *aterpetxea* |
 | The campsite | *kanpina* |
 

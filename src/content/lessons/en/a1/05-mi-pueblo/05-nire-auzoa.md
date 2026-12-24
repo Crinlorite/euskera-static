@@ -96,7 +96,7 @@ exercises:
   - eu: Zer dago auzoan?
     es: What is there in the neighborhood?
   - eu: Non dago euskaltegia?
-    es: Where is the *euskaltegi*?
+    es: Where is the euskaltegi?
   - eu: Ba al dago tabernarik?
     es: Is there a bar?
   - eu: erdigunea

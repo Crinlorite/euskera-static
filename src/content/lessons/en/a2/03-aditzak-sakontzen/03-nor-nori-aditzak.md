@@ -16,15 +16,15 @@ exercises:
   options:
   - I like the cinema
   - I like a movie
-  - I like the movies
-  - You like the movies
+  - I like movies
+  - You like movies
   answer: 2
   explanation: '*Zaizkit* = "I like them" — NOR-NORI with a plural NOR.'
 - id: ex-a2-ad3-mc2
   type: multiple-choice
   prompt: What does "Ahaztu zait" mean?
   options:
-  - I have forgotten it
+  - I have forgotten them
   - I have forgotten
   - I have forgotten him/her
   - He has forgotten me
@@ -124,7 +124,7 @@ For **plural** NOR:
 
 | Verb | Meaning | Example |
 |---|---|---|
-| *gustatu* | to like | *Filmak gustatzen zaizkit* (I like the movies) |
+| *gustatu* | to like | *Filmak gustatzen zaizkit* (I like movies) |
 | *iruditu* | to seem | *Ondo iruditzen zait* (it seems fine to me) |
 | *ahaztu* | to be forgotten | *Ahaztu zait izena* (I've forgotten the name) |
 | *erori* | to fall | *Erori zaizu boligrafoa* (you've dropped the pen) |
@@ -139,7 +139,7 @@ For **plural** NOR:
 | English | Basque | Notation |
 |---|---|---|
 | I like the cinema | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
-| I like the movies | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
+| I like movies | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
 | It seems fine to you | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
 | He/She has dropped a book | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | I have forgotten the keys | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |

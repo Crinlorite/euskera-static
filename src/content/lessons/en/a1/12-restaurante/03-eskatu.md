@@ -74,7 +74,7 @@ The waiter will likely start with one of these:
 
 To organize your order, there are three very useful phrases:
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *Hasteko...* | To start... |
 | *Bigarrenerako...* | For the main course... |

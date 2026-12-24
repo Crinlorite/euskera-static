@@ -94,7 +94,7 @@ The travel unit begins. First stop: **means of transport** and the verbs to use 
 | The bus | *autobusa* | *autobusez* |
 | The plane | *hegazkina* | *hegazkinez* |
 | The boat | *itsasontzia* | *itsasontziz* |
-| The car | *autoa* (coloquial: *kotxea*) | *autoz* |
+| The car | *autoa* (colloquial: *kotxea*) | *autoz* |
 | The bicycle | *bizikleta* | *bizikletaz* |
 | On foot | — | *oinez* |
 

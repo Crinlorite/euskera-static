@@ -148,7 +148,7 @@ Typical steps and vocabulary:
 
 | English | Basque |
 |---|---|
-| Job offer | *lan-eskaintza* |
+| Job posting / opening | *lan-eskaintza* |
 | Resume / CV | *curriculuma* |
 | Cover letter | *aurkezpen-gutuna* |
 | Job interview | *lan-elkarrizketa* |

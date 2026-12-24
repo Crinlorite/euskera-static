@@ -157,7 +157,7 @@ These go **with ukan** because they have a subject and an object:
 
 ## Frequency markers
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *egunero* | every day |
 | *beti* | always |
@@ -170,7 +170,7 @@ These go **with ukan** because they have a subject and an object:
 | *astero* | every week |
 | *hilero* | every month |
 
-## Linked examples
+## Examples in context
 
 > *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Every day I wake up at seven and take a shower.
 >

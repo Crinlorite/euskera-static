@@ -18,7 +18,7 @@ exercises:
   - eu: ni
     es: I
   - eu: zu
-    es: you (informal)/you (formal)
+    es: you (standard)
   - eu: hura
     es: he/she
   - eu: gu

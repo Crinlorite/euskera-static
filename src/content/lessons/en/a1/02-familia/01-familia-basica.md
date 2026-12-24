@@ -48,7 +48,7 @@ exercises:
   - eu: alaba
     es: daughter
   - eu: gurasoak
-    es: parents (the)
+    es: parents
   - eu: anai-arrebak
     es: brothers and sisters
 ---
@@ -57,7 +57,7 @@ Basque has a very interesting feature in its family vocabulary: **the word for "
 
 ## Basic vocabulary
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *aita* | father |
 | *ama* | mother |

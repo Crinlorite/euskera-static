@@ -64,5 +64,5 @@ Combine what you've learned to describe your family:
 
 - *Nire aita Mattin da.* — My father is Mattin.
 - *Zure ama nongoa da?* — Where is your mother from?
-- *Bere arreba Donostiakoa da.* — His/Her sister is from Donostia.
+- *Bere arreba Donostiakoa da.* — His sister is from Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — Our grandparents live in Bilbao.

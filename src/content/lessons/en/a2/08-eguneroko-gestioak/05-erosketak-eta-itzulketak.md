@@ -89,7 +89,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 
 ## In the fitting room
 
-| English | Euskera |
+| English | Basque |
 |---|---|
 | Can I try it on? | *Probatu dezaket?* |
 | The fitting room | *probagela* |
@@ -112,7 +112,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 
 ## Exchanging and returning
 
-| English | Euskera |
+| English | Basque |
 |---|---|
 | I want to exchange it | *Aldatu nahi dut* |
 | I want to return it | *Itzuli nahi dut* |

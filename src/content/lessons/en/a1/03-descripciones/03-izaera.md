@@ -110,7 +110,7 @@ After describing what someone is like physically, the natural next step is to ta
 
 The adjectives almost always come in pairs of opposites:
 
-| Euskera | English | Opposite |
+| Basque | English | Opposite |
 |---|---|---|
 | *alaia* | cheerful | *triste* (sad — but careful, that's a state) |
 | *jatorra* | nice, friendly | — |

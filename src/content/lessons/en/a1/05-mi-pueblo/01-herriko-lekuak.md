@@ -119,7 +119,7 @@ Before you can give directions, you need the basic vocabulary to talk about the 
 
 ## Shops and Commerce
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *taberna* | bar |
 | *kafetegia* | café |
@@ -138,7 +138,7 @@ Before you can give directions, you need the basic vocabulary to talk about the 
 
 ## Services
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *banketxea* / *aurrezki-kutxa* | bank / savings bank |
 | *kutxazain automatikoa* | ATM |
@@ -157,7 +157,7 @@ Before you can give directions, you need the basic vocabulary to talk about the 
 
 ## Transportation and Communication
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *autobus-geltokia* | bus stop |
 | *tren-geltokia* | train station |

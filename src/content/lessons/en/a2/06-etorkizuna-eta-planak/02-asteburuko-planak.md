@@ -73,7 +73,7 @@ exercises:
   - eu: aurten
     es: this year
   - eu: asteburuan
-    es: the weekend
+    es: on the weekend
   - eu: oporretan
     es: on vacation
   - eu: asmoa dut
@@ -110,7 +110,7 @@ You already know how to build the future tense. Now it's time to **use it for wh
 | Tomorrow | *bihar* |
 | The day after tomorrow | *etzi* |
 | This afternoon / tonight | *gaur arratsaldean / gaur gauean* |
-| The weekend | *asteburuan* |
+| On the weekend | *asteburuan* |
 | Next week | *datorren astean* |
 | Next month | *datorren hilean* |
 | Next year | *datorren urtean* |
@@ -125,7 +125,7 @@ You already know how to build the future tense. Now it's time to **use it for wh
 
 And its typical answers:
 
-> *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — On Saturday I'll go to the mountain and on Sunday I'll stay home, relaxing.
+> *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — On Saturday I'll go to the mountains and on Sunday I'll stay home, relaxing.
 >
 > *Oraindik ez dakit. Agian lagunekin **aterako naiz**.* — I don't know yet. Maybe I'll go out with friends.
 

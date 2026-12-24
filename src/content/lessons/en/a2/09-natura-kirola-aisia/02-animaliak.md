@@ -86,7 +86,7 @@ exercises:
   - eu: ardia
     es: gives wool and cheese
   - eu: txoria
-    es: crows at dawn
+    es: sings at dawn
   - eu: basurdea
     es: destroys the cornfield
 ---
@@ -137,7 +137,7 @@ From the landscape to its inhabitants: **animals** — those at home, on the far
 
 > ***Animaliarik baduzu**?* — Do you have any pets?
 >
-> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Yes, I have a dog. I take it to the mountain daily.
+> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Yes, I have a dog. I take it to the mountains daily.
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — The cat does nothing… and yet, everything is his. 😄
 

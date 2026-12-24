@@ -137,7 +137,7 @@ To say **"there isn't/aren't any"**, we use the partitive **`-rik`** on the noun
 | *Ez dago **kafetegirik**.* | There is no café. |
 | *Ez dago **komun publikorik**.* | There are no public restrooms. |
 
-> The suffix **`-rik`** (or `-ik` after a consonant) is the "partitive": it marks an indefinite noun in questions and negations. We will also see it with other verbs (*Ez dut anaiarik* — "I don't have any siblings").
+> The suffix **`-rik`** (or `-ik` after a consonant) is the "partitive": it marks an indefinite noun in questions and negations. We will also see it with other verbs (*Ez dut anaiarik* — "I don't have any brothers").
 
 ## When you already know it exists — asking for the location
 

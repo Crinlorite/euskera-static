@@ -30,7 +30,7 @@ exercises:
   - Yesterday I was in Bilbao
   - I have been in Bilbao
   answer: 2
-  explanation: 'Atzo = yesterday. Egon nintzen = I was. Complete past: a specific, closed event.'
+  explanation: 'Atzo = yesterday. Egon nintzen = I was. Completed past: a specific, closed event.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
   prompt: Two years ago we were neighbors = Duela bi urte bizilagunak ___ .
@@ -91,9 +91,9 @@ exercises:
     es: One year ago
 ---
 
-You already know the **recent past** (*joan naiz*, *jan dut*) from A1. In A2 you take a decisive step: the **complete past** (*iragan burutua*). It's the equivalent of "I was / I did / I said" that you use to narrate closed, distant, or long-past events.
+You already know the **recent past** (*joan naiz*, *jan dut*) from A1. In A2 you take a decisive step: the **completed past** (*iragan burutua*). It's the equivalent of "I was / I did / I said" that you use to narrate closed, distant, or long-past events.
 
-This first lesson focuses on NOR verbs: **izan** and **egon** in the past tense. Watch out: *nintzen, zinen, zen…* is also the auxiliary used to form the full past of NOR verbs: **participle + nintzen** (*joan nintzen* = I went, *etorri zen* = he/she came, *egon ginen* = we were).
+This first lesson focuses on NOR verbs: **izan** and **egon** in the past tense. Watch out: *nintzen, zinen, zen…* is also the auxiliary used to form the completed past of NOR verbs: **participle + nintzen** (*joan nintzen* = I went, *etorri zen* = he/she came, *egon ginen* = we were).
 
 ## Past tense of *izan* (to be)
 
@@ -130,7 +130,7 @@ Just like in the present tense, in the past tense you maintain the distinction b
 - **Quality / identity** → *izan*: *Egoitz medikua zen* (Egoitz was a doctor).
 - **Temporary state / location** → *egon*: *Egoitz pozik zegoen* (Egoitz was happy) / *Egoitz Bilbon zegoen* (Egoitz was in Bilbao).
 
-## Complete past markers
+## Completed past markers
 
 To make the sentence sound like a closed past event, Basque uses time markers:
 

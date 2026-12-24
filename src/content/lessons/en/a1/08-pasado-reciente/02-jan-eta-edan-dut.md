@@ -112,7 +112,7 @@ exercises:
 | *edan* | **edan dut** | I have drunk |
 | *ikusi* | **ikusi dut** | I have seen |
 | *irakurri* | **irakurri dut** | I have read |
-| *entzun* | **entzun dut** | I have listened |
+| *entzun* | **entzun dut** | I have listened (to) / heard |
 | *erosi* | **erosi dut** | I have bought |
 | *egin* | **egin dut** | I have done / made |
 | *hartu* | **hartu dut** | I have taken |
@@ -147,7 +147,7 @@ Let's take *ikusi* (to see) as an example:
 ## Typical sentences
 
 - *Gaur goizean egunkaria irakurri dut.* — This morning I have read the newspaper.
-- *Bazkaltzeko arraina jan dut.* — For lunch I have had fish.
+- *Bazkaltzeko arraina jan dut.* — For lunch I had fish.
 - *Lagunekin kafea hartu dut.* — I have had coffee with friends.
 - *Mikelek ardoa erosi du.* — Mikel has bought wine.
 - *Guk pelikula bat ikusi dugu.* — We have seen a movie.
@@ -157,7 +157,7 @@ Let's take *ikusi* (to see) as an example:
 
 To say "I haven't done X", **ez** goes before the auxiliary:
 
-> *Ez dut bazkaldu.* — I haven't eaten.
+> *Ez dut bazkaldu.* — I haven't had lunch.
 >
 > *Ez du egunkaria irakurri.* — He/She hasn't read the newspaper.
 >

@@ -17,8 +17,8 @@ exercises:
   prompt: '"Lehen platera" means…'
   options:
   - Dessert
-  - Starter
-  - Main course
+  - First course
+  - Second course
   - Drink
   answer: 1
   explanation: '*Lehen platera* — first course. *Lehen* means "first".'
@@ -27,7 +27,7 @@ exercises:
   prompt: '"Postrea" in English is…'
   options:
   - Drink
-  - Appetiser
+  - Appetizer
   - Dessert
   - Main dish
   answer: 2
@@ -87,9 +87,9 @@ exercises:
   type: match-pairs
   pairs:
   - eu: lehen platera
-    es: starter
+    es: first course
   - eu: bigarren platera
-    es: main course
+    es: second course
   - eu: postrea
     es: dessert
   - eu: edaria
@@ -97,7 +97,7 @@ exercises:
   - eu: eguneko menua
     es: menu of the day
   - eu: karta
-    es: menu
+    es: à la carte menu
 ---
 
 Knowing how to read the menu opens doors. In most jatetxeak, you'll see the classic three-part structure: first course, second course, and dessert.

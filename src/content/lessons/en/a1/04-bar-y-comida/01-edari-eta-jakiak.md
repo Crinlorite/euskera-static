@@ -133,7 +133,7 @@ To go with your drink:
 
 Almost all these words have **`-a`** at the end when they appear in a "neutral" form in a sentence: it's the article "the".
 
-- *Ardoa gustatzen zait.* — I like the wine.
+- *Ardoa gustatzen zait.* — I like wine.
 - *Ura nahi dut.* — I want water.
 
 When you ask for "one", the `-a` disappears and **bat** ("one/a/an") is used:

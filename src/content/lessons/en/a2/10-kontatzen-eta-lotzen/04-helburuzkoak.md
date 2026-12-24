@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Purpose — what for and to what
+title: Purpose — what for and to do what
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses
@@ -19,7 +19,7 @@ exercises:
   - It's an app for learning Basque
   - It's an app learning Basque
   answer: 2
-  explanation: '*-tzeko* = to + verb: ikas**teko** = to learn. (Yes, like Kaixo 😄.)'
+  explanation: '*-tzeko* = for + -ing / (in order) to + verb: ikas**teko** = for learning / to learn. (Yes, like Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
   prompt: With verbs of movement (joan, etorri), "to + infinitive" is…
@@ -29,7 +29,7 @@ exercises:
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'Movement + **-tzera**: ikastera etorri naiz (I have come TO learn), bazkaltzera noa (I''m going TO eat).'
+  explanation: 'Movement + **-tzera**: ikastera etorri naiz (I have come TO learn), bazkaltzera noa (I''m going TO have lunch).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "\"I've come to help you\" = …"
@@ -56,17 +56,17 @@ exercises:
   type: flashcards
   cards:
   - eu: ikasteko
-    es: to learn
+    es: for learning
   - eu: irakurtzeko
-    es: to read
+    es: for reading
   - eu: lo egiteko
-    es: to sleep
+    es: for sleeping
   - eu: ordaintzeko
-    es: to pay
+    es: for paying
   - eu: ikastera
     es: to learn (movement)
   - eu: bazkaltzera
-    es: to eat (movement)
+    es: to have lunch (movement)
   - eu: erostera noa
     es: I'm going to buy
   - eu: bisitatzera etorri dira

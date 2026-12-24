@@ -5,7 +5,7 @@ code: 05-gaur-zer-egin-duzu
 unit: 08-pasado-reciente
 level: a1
 order: 5
-title: Tell about your day today (review lesson)
+title: Talk about your day today (review lesson)
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -120,9 +120,9 @@ Follow the same template but with your real information. Check these two things 
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* is intransitive, it goes with *izan* (*naiz*). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* is transitive: subject with -k, auxiliary *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | If you want the recent past, don't use *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (simple past) | With *atzo* and other completed time periods, Hegoalde uses the simple past; the recent past is for today. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (completed past) | With *atzo* and other closed time periods, Hegoalde uses the completed past; the recent past is for today. |
 
-> **Note:** for yesterday's actions, the simple past is used (*joan nintzen*, *jan nuen*), which is typical of the A2 level. At A1, focus on talking about **today** with the recent past; if you ever say *atzo joan naiz* you will be understood (that's how it's said in Iparralde), but in Hegoalde the usual form is *atzo joan nintzen*.
+> **Note:** for yesterday's actions, the completed past is used (*joan nintzen*, *jan nuen*), which is typical of the A2 level. At A1, focus on talking about **today** with the recent past; if you ever say *atzo joan naiz* you will be understood (that's how it's said in Iparralde), but in Hegoalde the usual form is *atzo joan nintzen*.
 
 ## Combining it with the habitual
 

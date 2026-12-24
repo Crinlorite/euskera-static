@@ -5,7 +5,7 @@ code: 05-lagunekin-afaria
 unit: 12-restaurante
 level: a1
 order: 5
-title: Dinner with friends (integrating lesson)
+title: Dinner with friends (review lesson)
 estimatedMinutes: 12
 covers:
 - restaurant-vocab
@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-laf-mc1
   type: multiple-choice
-  prompt: How do you propose to a friend "do you want to come for dinner?"
+  prompt: How do you ask a friend "do you want to come for dinner?"
   options:
   - Etorri nahi duzu afaltzera?
   - Afari bat duzu?

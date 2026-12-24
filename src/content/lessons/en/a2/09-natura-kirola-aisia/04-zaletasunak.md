@@ -81,7 +81,7 @@ exercises:
   - eu: Abestea gustatzen zaio
     es: He/she likes singing
   - eu: Bidaiatzea gustatzen zaigu
-    es: We like travelling
+    es: We like traveling
   - eu: Margotzen dakit
     es: I know how to paint
   - eu: Dantzatzera noa

@@ -44,7 +44,7 @@ exercises:
   - to buy a bed
   - to wash the sheets
   answer: 0
-  explanation: '"Jantzi" means to dress/to put on; "ohea jantzi" = to put on/make the bed.'
+  explanation: '"Jantzi" means to dress/to put on; "ohea jantzi" = to dress/make the bed.'
 - id: ex-09-03-fb1
   type: fill-in-blank
   prompt: I clean the bathroom = Nik komuna ___.
@@ -67,7 +67,7 @@ exercises:
     - { eu: "zaborra atera", es: "to take out the trash" }
     - { eu: "erosketak egin", es: "to do the shopping" }
     - { eu: "xurgagailua pasatu", es: "to vacuum" }
-    - { eu: "bazkaria prestatu", es: "to prepare the meal" }
+    - { eu: "bazkaria prestatu", es: "to prepare lunch" }
     - { eu: "txakurra paseatu", es: "to walk the dog" }
     - { eu: "Nork egiten du?", es: "Who does it?" }
     - { eu: "egunero", es: "every day" }
@@ -78,7 +78,7 @@ In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (hou
 
 ## Key verbs
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *garbitu* | to clean |
 | *prestatu* | to prepare |
@@ -101,7 +101,7 @@ In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (hou
 | To iron the clothes | *arropa lisatu* |
 | To clean the bathroom | *komuna garbitu* |
 | To take out the trash | *zaborra atera* |
-| To prepare the meal | *bazkaria prestatu* |
+| To prepare lunch | *bazkaria prestatu* |
 | To do the shopping | *erosketak egin* |
 | To walk the dog | *txakurra paseatu* |
 
@@ -113,7 +113,7 @@ When an action is repeated habitually (every day, every week…), the verb chang
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | I clean the house. |
 | Zuk | *Zuk arropa **lisatzen duzu**.* | You iron the clothes. |
-| Berak | *Aitak bazkaria **prestatzen du**.* | My father prepares the meal. |
+| Berak | *Aitak bazkaria **prestatzen du**.* | My father prepares lunch. |
 | Guk | *Guk erosketak **egiten ditugu**.* | We do the shopping. |
 
 > You don't need to master the conjugation in this lesson. Just remember the pattern **`-t(z)en` + dut/du** to talk about routines.

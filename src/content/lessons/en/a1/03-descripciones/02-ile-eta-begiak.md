@@ -112,7 +112,7 @@ To describe hair and eyes in Basque, you don't use **izan** ("to be") but **ukan
 
 The word for "hair" is **ile** (with the article: *ilea*). Adjectives come after it, and only the last one takes the `-a` ending:
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *ile beltza* | black hair |
 | *ile horia* | blond hair |
@@ -133,7 +133,7 @@ The word for "hair" is **ile** (with the article: *ilea*). Adjectives come after
 
 Unlike hair, "eyes" is **plural** (*begiak*). Therefore, the adjectives are also plural (`-ak`) and you use **ditut / ditu**:
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *begi urdinak* | blue eyes |
 | *begi marroiak* | brown eyes |
@@ -149,12 +149,12 @@ Unlike hair, "eyes" is **plural** (*begiak*). Therefore, the adjectives are also
 
 To say "who has X" or "with X", Basque has a very productive suffix: **-duna** (singular) / **-dunak** (plural). It's added to a noun, and the person becomes "the one with glasses", "the one with the beard"...
 
-| Euskera | English |
+| Basque | English |
 |---|---|
 | *betaurrekoduna* | with glasses / the one with glasses |
 | *bizarduna* | with a beard |
 | *biboteduna* | with a mustache |
-| *burusoila* | bald (literally "peeled head") |
+| *burusoila* | bald (literally "bare head") |
 
 These ones do go with **izan**, because they describe a quality, like an adjective:
 

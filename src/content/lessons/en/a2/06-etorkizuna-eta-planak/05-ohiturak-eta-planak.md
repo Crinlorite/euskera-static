@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Igandeetan mendira joan ohi naiz" means…'
   options:
-  - On Sunday I will go to the mountain
-  - On Sundays I usually go to the mountain
-  - Last Sunday I went to the mountain
-  - I am going to the mountain
+  - On Sunday I will go to the mountains
+  - On Sundays I usually go to the mountains
+  - Last Sunday I went to the mountains
+  - I am going to the mountains
   answer: 1
   explanation: '*Ohi* between the participle and the auxiliary = to usually do: joan **ohi** naiz = I usually go. It''s THE habit marker.'
 - id: ex-a2-et5-mc2
@@ -42,7 +42,7 @@ exercises:
   explanation: '*Egin ohi nuen* = I used to do (ohi + auxiliary in the past). The others: I will do / I do / I have done today.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
-  prompt: We usually eat at grandma's house = amonaren etxean bazkaldu ___ dugu.
+  prompt: We usually have lunch at grandma's house = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
   explanation: 'The magic little word for habits, between the participle and the auxiliary: bazkaldu **ohi** dugu.'
@@ -60,7 +60,7 @@ exercises:
   - eu: egin ohi dut
     es: I usually do
   - eu: bazkaldu ohi dugu
-    es: we usually eat
+    es: we usually have lunch
   - eu: etorri ohi da
     es: he/she usually comes
   - eu: erre ohi nuen
@@ -109,7 +109,7 @@ Last lesson of the unit — and the end of a huge cycle: with the future tense i
 | English | Basque |
 |---|---|
 | I usually go to work by bike | *Lanera bizikletaz joan **ohi** naiz* |
-| We usually eat at grandma's | *Amonaren etxean bazkaldu **ohi** dugu* |
+| We usually have lunch at grandma's | *Amonaren etxean bazkaldu **ohi** dugu* |
 | He/She usually comes late | *Berandu etorri **ohi** da* |
 | I used to smoke (not anymore) | *Erre **ohi** nuen* |
 

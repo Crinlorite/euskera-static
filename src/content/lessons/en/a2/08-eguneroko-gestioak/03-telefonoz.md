@@ -114,7 +114,7 @@ Speaking on the phone in another language can be intimidating — you can't see 
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Notice: *esan behar diot* (I have to tell them), *esango diot* (I will tell them), *deitzeko* (that they call me: errands that are a request take *-t(z)eko*; those that are a piece of information take *-la*, as in *bilera bihar dela*) — the NOR-NORI-NORK from unit 03 rules the phone. To call is *deitu* + NORI: *deitu diot* (I have called them), *deituko dizut* (I will call you).
+Notice: *esan behar diot* (I have to tell them), *esango diot* (I will tell them), *deitzeko* (that they call me: messages that are a request take *-t(z)eko*; those that are a piece of information take *-la*, as in *bilera bihar dela*) — the NOR-NORI-NORK from unit 03 rules the phone. To call is *deitu* + NORI: *deitu diot* (I have called them), *deituko dizut* (I will call you).
 
 ## Technical problems (the classics)
 
@@ -135,7 +135,7 @@ Notice: *esan behar diot* (I have to tell them), *esango diot* (I will tell them
 >
 > ***Audioa entzun duzu**?* — Have you listened to the voice note?
 >
-> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Instead of calling, please write: I'm in a meeting.
+> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Instead of calling, please text: I'm in a meeting.
 
 ## The answering machine / voicemail
 

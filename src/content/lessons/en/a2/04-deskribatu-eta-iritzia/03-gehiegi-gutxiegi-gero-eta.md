@@ -5,7 +5,7 @@ code: 03-gehiegi-gutxiegi-gero-eta
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 3
-title: Gehiegi, gutxiegi, gero eta — excess, defect, and progressive
+title: Gehiegi, gutxiegi, gero eta — excess, insufficiency, and progressive
 estimatedMinutes: 12
 covers:
 - a2-comp-excess
@@ -87,7 +87,7 @@ exercises:
 
 This lesson completes comparisons with two more pieces:
 
-1. **Excess and defect** (-egi, gehiegi, gutxiegi).
+1. **Excess and insufficiency** (-egi, gehiegi, gutxiegi).
 2. **Progressive comparative** (more and more / less and less: *gero eta...*).
 
 Plus some useful modifiers to add nuance (*pixka bat, askoz, dezente*).
@@ -176,7 +176,7 @@ To add nuance to comparisons:
 | A bit | *zerbait / zertxobait* | *Zertxobait txikiagoa* (a bit smaller) |
 | Quite a bit | *dezente* | *Dezente hobea* (quite a bit better) |
 | Much | *askoz* | *Askoz hobea* (much better) |
-| A whole lot | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| A whole lot | *askoz ere* | *Askoz ere hobea* (much, much better) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — This house is much bigger than yours.
 >
