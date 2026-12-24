@@ -154,7 +154,7 @@ exercises:
 - **Nekatuta nago.** — 我累了。
 - **Pixka bat gaixorik nago.** — 我有点不舒服。
 
-## egon 也表示方位
+## egon 也表示位置
 
 除了状态，**egon** 还用来说明某人或某物**在哪里**：
 

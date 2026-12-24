@@ -40,7 +40,7 @@ exercises:
   prompt: 我晚点打给你 = geroago ___ dizut.
   answers:
   - deituko
-  explanation: '*Deitu* + -ko = deituko。注意NOR-NORI-NORK格：deituko **dizut**（我将打给你——是“你”）。'
+  explanation: '*Deitu* + -ko = deituko。注意NOR-NORI-NORK变位：deituko **dizut**（我将打给你）。'
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
@@ -114,7 +114,7 @@ exercises:
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-请注意：*esan behar diot* (我得告诉他/她), *esango diot* (我会告诉他/她), *deitzeko* (叫他/她打给我：作为请求的转告用 *-t(z)eko*；作为信息的转告用 *-la*，如 *bilera bihar dela*) ——第03单元的NOR-NORI-NORK格在电话中起主导作用。打电话是 *deitu* + NORI格：*deitu diot* (我打过电话给他/她), *deituko dizut* (我会打给你)。
+请注意：*esan behar diot* (我得告诉他/她), *esango diot* (我会告诉他/她), *deitzeko* (叫他/她打给我：作为请求的转告用 *-t(z)eko*；作为信息的转告用 *-la*，如 *bilera bihar dela*) ——第03单元的NOR-NORI-NORK变位在电话中起主导作用。打电话是 *deitu* + NORI格：*deitu diot* (我打过电话给他/她), *deituko dizut* (我会打给你)。
 
 ## 技术问题（经典场景）
 
@@ -129,7 +129,7 @@ exercises:
 
 > *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — 抱歉，听不太清楚。我在电梯里——待会儿打给你！
 
-## 短信 (gaur egungo bizitza)
+## 消息 (gaur egungo bizitza)
 
 > ***Mezu bat bidali dizut** WhatsAppez.* — 我通过WhatsApp给你发了一条消息。
 >

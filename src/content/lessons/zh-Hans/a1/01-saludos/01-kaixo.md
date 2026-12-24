@@ -96,7 +96,7 @@ exercises:
 | 早上，直到中午 | *Egun on* | 早上好 |
 | 中午/午餐时间 | *Eguerdi on* | 中午好 |
 | 下午，午饭后 | *Arratsalde on* | 下午好 |
-| 晚上和晚间告别 | *Gabon* | 晚上好 |
+| 晚上和晚间告别 | *Gabon* | 晚上好 / 晚安 |
 | 任何时间 | *Kaixo* / *Hepa* / *Aupa* | 你好 |
 
 `On` 的意思是“好”，出现在许多问候语中：*egun on* 的字面意思就是“好日子”。

@@ -86,7 +86,7 @@ exercises:
   - eu: ardia
     es: 产羊毛和奶酪
   - eu: txoria
-    es: 黎明时打鸣
+    es: 黎明时歌唱
   - eu: basurdea
     es: 毁坏玉米地
 ---

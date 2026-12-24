@@ -128,7 +128,7 @@ exercises:
 | 朝向山 | *mendi**rantz*** |
 | 朝向家 | *etxe**rantz*** |
 | 朝向南方 | *hego**rantz*** |
-| 朝向你 | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| 朝向你 | *zu**ganantz***（接人称时，*-rantz* 放在 *-gan-* 后面，如 *zugana*） |
 
 > *Etxe**rantz** abiatu nintzen.* — 我朝家的方向走去。
 >

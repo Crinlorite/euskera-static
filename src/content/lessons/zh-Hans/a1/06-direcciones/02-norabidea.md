@@ -115,7 +115,7 @@ exercises:
 
 ## 方向副词和参照物
 
-| Euskera | 中文 |
+| 巴斯克语 | 中文 |
 |---|---|
 | *ezkerra* | 左边 |
 | *eskuina* | 右边 |
@@ -129,7 +129,7 @@ exercises:
 
 ## 常见的地标
 
-| Euskera | 中文 |
+| 巴斯克语 | 中文 |
 |---|---|
 | *semaforoa* | 红绿灯 |
 | *bidegurutzea* | 十字路口，交叉口 |

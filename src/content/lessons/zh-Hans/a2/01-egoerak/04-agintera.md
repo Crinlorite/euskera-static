@@ -75,7 +75,7 @@ exercises:
   - eu: Zatoz hona
     es: 到这里来
   - eu: Hartu hau
-    es: 把这个吃了
+    es: 拿着这个
   - eu: Eseri hemen
     es: 坐在这里
   - eu: Esadazu egia

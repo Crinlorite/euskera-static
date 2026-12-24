@@ -165,7 +165,7 @@ exercises:
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — 今天下午我和 Mikel 待在一起了。
 >
-> *Gaur oso berandu esnatu naiz.* — 今天我起得很晚。
+> *Gaur oso berandu esnatu naiz.* — 今天我醒得很晚。
 >
 > *Gaur eguerdian etxean bazkaldu dut.* — 今天中午我在家吃的饭。
 >

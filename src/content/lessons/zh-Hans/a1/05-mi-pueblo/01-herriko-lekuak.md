@@ -44,11 +44,11 @@ exercises:
   prompt: '"Osasun-etxea" 是……'
   options:
   - 市政厅
-  - 健康中心
+  - 社区卫生服务中心
   - 邮局
   - 理发店
   answer: 1
-  explanation: '"Osasun" 的意思是“健康”，"etxe(a)" 的意思是“房子”：字面意思是“健康之屋”= 门诊或健康中心。'
+  explanation: '"Osasun" 的意思是“健康”，"etxe(a)" 的意思是“房子”：字面意思是“健康之屋”= 门诊或社区卫生服务中心。'
 - id: ex-hl-fb1
   type: fill-in-blank
   prompt: 我要去取钱，我去银行 = ___ noa。
@@ -94,7 +94,7 @@ exercises:
   - eu: udaletxea
     es: 市政厅
   - eu: osasun-etxea
-    es: 健康中心
+    es: 社区卫生服务中心
   - eu: ospitalea
     es: 医院
   - eu: eliza
@@ -144,7 +144,7 @@ exercises:
 | *kutxazain automatikoa* | 自动取款机 |
 | *postetxea* | 邮局 |
 | *udaletxea* | 市政厅 |
-| *osasun-etxea* | 健康中心 |
+| *osasun-etxea* | 社区卫生服务中心 |
 | *ospitalea* | 医院 |
 | *botika* / *farmazia* | 药店 |
 | *ile-apaindegia* | 理发店 |

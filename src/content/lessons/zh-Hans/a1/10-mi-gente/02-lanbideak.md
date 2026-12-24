@@ -28,7 +28,7 @@ exercises:
     es: 记者
 - id: ex-10-02-mc1
   type: multiple-choice
-  prompt: “polizia”是谁？
+  prompt: “polizia”指什么人？
   options:
   - 一名医生
   - 一名警察

@@ -143,7 +143,7 @@ exercises:
 >
 > 我的姐姐开朗、友好且勤奋。
 
-## 用 "Oso" 和 "nahiko" 来调整语气
+## 用 "Oso" 和 "nahiko" 来表示程度
 
 - **oso** alaia → 非常开朗
 - **nahiko** isila → 相当安静

@@ -34,14 +34,14 @@ exercises:
   explanation: '*Erreserba egin* — “预订”。*Nahi dut* — “我想要”。'
 - id: ex-jat1-fb1
   type: fill-in-blank
-  prompt: 服务员问：“以谁的名义？” = “___ izenean?”
+  prompt: 服务员问：“记在谁的名下？” = “___ izenean?”
   answers:
   - Noren
   - noren
   explanation: '*Noren?* — 疑问属格：“谁的？”。*Noren izenean?* 是标准说法。'
 - id: ex-jat1-fb2
   type: fill-in-blank
-  prompt: “明天晚上” = Bihar ___
+  prompt: “为了明天晚上” = Bihar ___
   answers:
   - gauerako
   - Gauerako
@@ -72,11 +72,11 @@ exercises:
   - eu: Mahai bat, mesedez
     es: 请给一张桌子
   - eu: Lau lagunentzat
-    es: 四人桌
+    es: 供四人（四位）
   - eu: Noren izenean?
-    es: 以谁的名义？
+    es: 记在谁的名下？
   - eu: Bihar gauerako
-    es: 明天晚上
+    es: 为了明天晚上
 ---
 
 去餐厅的第一步：进去、打招呼、要桌子或确认预订。以下是一些基本表达方式。
@@ -108,7 +108,7 @@ exercises:
 实用短语：
 
 - **Mahai bat, mesedez.** — 请给一张桌子。
-- **Bi lagunentzat / lau lagunentzat.** — 两人/四人桌。
+- **Bi lagunentzat / lau lagunentzat.** — 供两人/四人。
 - **Eserlekurik baduzue?** — 有位子吗？
 
 ## 预订
@@ -125,13 +125,13 @@ exercises:
 >
 > — *Lau lagun izango gara.* — 我们一共四个人。
 >
-> — *Zer ordutan afaldu nahi duzue?* — 你们想几点用餐？
+> — *Zer ordutan afaldu nahi duzue?* — 你们想几点吃晚饭？
 >
 > — *Bederatziak aldera.* — 九点左右。
 >
-> — *Noren izenean?* — 以谁的名义预订？
+> — *Noren izenean?* — 请问记在谁的名下？
 >
-> — *Mikelen izenean.* — 以Mikel的名义。
+> — *Mikelen izenean.* — 记在Mikel名下。
 
 ## 你会听到的话
 

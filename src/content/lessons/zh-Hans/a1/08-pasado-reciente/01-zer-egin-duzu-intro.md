@@ -27,11 +27,11 @@ exercises:
   prompt: 比较：“egunero gosaltzen dut” vs “gaur gosaldu dut”。有什么区别？
   options:
   - 第一个是现在时，第二个是将来时
-  - 第一个是惯常体（我每天吃早餐），第二个是最近过去时（我今天吃过早餐了）
+  - 第一个是习惯体（我每天吃早餐），第二个是最近过去时（我今天吃过早餐了）
   - 第二个不正确
   - 两个意思相同
   answer: 1
-  explanation: 这是关键：分词 + 助动词，不带 -tzen 是最近过去时。带 -tzen 是惯常体。
+  explanation: 这是关键：分词 + 助动词，不带 -tzen 是最近过去时。带 -tzen 是习惯体。
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 我吃过了 = jan ___ （用于“我 + 宾语”的助动词）。
@@ -81,9 +81,9 @@ exercises:
 
 > **Partizipioa + 助动词 (izan 或 ukan)**
 
-与你在上一单元学过的惯常体相比，唯一的变化是动词**不带 -tzen / -ten**：
+与你在上一单元学过的习惯体相比，唯一的变化是动词**不带 -tzen / -ten**：
 
-| 惯常体 | 最近过去时 | 中文 |
+| 习惯体 | 最近过去时 | 中文 |
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | 我吃早餐 → 我吃过早餐了 |
 | *jaten dut* | **jan dut** | 我吃 → 我吃过了 |
@@ -110,23 +110,23 @@ exercises:
 
 | 代词 | 助动词 | 例子 |
 |---|---|---|
-| ni (我) | naiz | *joan **naiz*** (我去过了) |
-| zu (你) | zara | *etorri **zara*** (你来过了) |
+| ni (我) | naiz | *joan **naiz*** (我去了) |
+| zu (你) | zara | *etorri **zara*** (你来了) |
 | hura (他/她) | da | *esnatu **da*** (他/她醒了) |
-| gu (我们) | gara | *joan **gara*** (我们去过了) |
-| zuek (你们) | zarete | *etorri **zarete*** (你们来过了) |
-| haiek (他们) | dira | *joan **dira*** (他们去过了) |
+| gu (我们) | gara | *joan **gara*** (我们去了) |
+| zuek (你们) | zarete | *etorri **zarete*** (你们来了) |
+| haiek (他们) | dira | *joan **dira*** (他们去了) |
 
 ### 使用 ukan (NOR-NORK) — dut / duzu / du / dugu / duzue / dute
 
 | 代词 | 助动词 | 例子 |
 |---|---|---|
-| nik (我) | dut | *jan **dut*** (我吃过了) |
-| zuk (你) | duzu | *ikusi **duzu*** (你看过了) |
-| hark (他/她) | du | *erosi **du*** (他/她买过了) |
-| guk (我们) | dugu | *egin **dugu*** (我们做过了) |
-| zuek (你们) | duzue | *jan **duzue*** (你们吃过了) |
-| haiek (他们) | dute | *ikusi **dute*** (他们看过了) |
+| nik (我) | dut | *jan **dut*** (我吃了) |
+| zuk (你) | duzu | *ikusi **duzu*** (你看了) |
+| hark (他/她) | du | *erosi **du*** (他/她买了) |
+| guk (我们) | dugu | *egin **dugu*** (我们做了) |
+| zuek (你们) | duzue | *jan **duzue*** (你们吃了) |
+| haiek (他们) | dute | *ikusi **dute*** (他们看了) |
 
 ## 迷你对话
 
@@ -138,4 +138,4 @@ exercises:
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **基本总结：**关键在于知道每个动词使用哪个助动词（我们将在接下来的两课中学习），并且保持分词形式，不加惯常体标记 *-tzen/-ten*。
+> **基本总结：**关键在于知道每个动词使用哪个助动词（我们将在接下来的两课中学习），并且保持分词形式，不加习惯体标记 *-tzen/-ten*。

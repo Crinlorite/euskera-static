@@ -24,7 +24,7 @@ exercises:
   explanation: '*ogitartekoa* 来自 *ogi*（面包）+ *arte*（之间）：“两片面包之间的东西”——也就是三明治。'
 - id: ex-pin-mc2
   type: multiple-choice
-  prompt: 你想要一个土豆煎蛋饼 pincho。你该怎么点？
+  prompt: 你想要一个土豆煎蛋饼 pintxo。你该怎么点？
   options:
   - Tortillaren pintxoa
   - Tortilla pintxoa bat
@@ -47,11 +47,11 @@ exercises:
 - id: ex-pin-fc
   type: flashcards
   cards:
-    - { eu: "pintxoa", es: "pincho (小份tapa)" }
+    - { eu: "pintxoa", es: "吧台小吃（pintxo）" }
     - { eu: "ogitartekoa", es: "三明治" }
     - { eu: "plater konbinatua", es: "套餐" }
     - { eu: "errazioa", es: "一份 (菜)" }
-    - { eu: "tortilla pintxoa", es: "土豆煎蛋饼 pincho" }
+    - { eu: "tortilla pintxoa", es: "土豆煎蛋饼 pintxo" }
     - { eu: "gilda", es: "gilda (典型小串)" }
     - { eu: "tortilla ogitartekoa", es: "土豆煎蛋饼三明治" }
     - { eu: "gazta ogitartekoa", es: "奶酪三明治" }
@@ -59,7 +59,7 @@ exercises:
     - { eu: "txorizoa", es: "西班牙香肠" }
     - { eu: "txistorra", es: "细香肠（txistorra）" }
     - { eu: "antxoa", es: "凤尾鱼" }
-    - { eu: "Niretzat pintxo bat", es: "我要一个 pincho" }
+    - { eu: "Niretzat pintxo bat", es: "我要一个 pintxo" }
     - { eu: "Errazio bat hartuko dugu", es: "我们要一份" }
 - id: ex-pin-mp
   type: match-pairs
@@ -68,10 +68,10 @@ exercises:
     - { eu: "ogitartekoa", es: "长棍三明治" }
     - { eu: "plater konbinatua", es: "组合套餐" }
     - { eu: "errazioa", es: "一份 (菜)" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "txorizoa", es: "西班牙香肠" }
+    - { eu: "txistorra", es: "细香肠（txistorra）" }
     - { eu: "gazta", es: "奶酪" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "土豆煎蛋饼" }
 ---
 
 伟大的巴斯克酒吧文化围绕着三种主要形式：**pintxo**（小份，吧台小吃）、**ogitarteko**（三明治）和 **plater konbinatua**（套餐）。了解如何点不同种类的食物，你就能在任何地方吃饭了。
@@ -80,7 +80,7 @@ exercises:
 
 | 巴斯克语 | 中文 | 份量 |
 |---|---|---|
-| *pintxoa* | pincho / tapa (小吃) | 小份，吧台小吃 |
+| *pintxoa* | 吧台小吃（pintxo） | 小份，吧台小吃 |
 | *ogitartekoa* | 三明治 | 中等份量，夹在面包里 |
 | *plater konbinatua* | 套餐 | 一顿正餐 |
 | *errazioa* | 一份 (菜) | 供分享 |
@@ -106,7 +106,7 @@ exercises:
 
 公式是：**描述词 + 形式 + bat (mesedez)**。描述词（馅料）放在前面。
 
-- *Tortilla **pintxo bat**, mesedez.* — 请给我一个土豆煎蛋饼 pincho。
+- *Tortilla **pintxo bat**, mesedez.* — 请给我一个土豆煎蛋饼 pintxo。
 - *Gazta **ogitartekoa**, mesedez.* — 请给我一个奶酪三明治。
 - *Txistor **errazio bat** hartuko dugu.* — 我们要一份 txistorra。
 - *Ogitarteko **mistoa**, mesedez.* — 请给我一个混合三明治。
@@ -121,13 +121,13 @@ exercises:
 - **hotza** — 凉的 / **beroa** — 热的：
   - *Ogitarteko beroa* — 热三明治（用烤盘加热）
 - **eta...** — 和... (用于添加)：
-  - *Tortilla pintxoa **eta** ardo beltz bat* — 一个土豆煎蛋饼 pincho 和一杯红酒
+  - *Tortilla pintxoa **eta** ardo beltz bat* — 一个土豆煎蛋饼 pintxo 和一杯红酒
 
 ## 一桌朋友
 
 > — *Zer hartuko dugu?* — 我们吃点什么？
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — 我要一个土豆煎蛋饼 pincho 和一杯 zurito。
+> — *Niretzat tortilla pintxoa eta zurito bat.* — 我要一个土豆煎蛋饼 pintxo 和一杯 zurito。
 >
 > — *Eta zuretzat?* — 你呢？
 >

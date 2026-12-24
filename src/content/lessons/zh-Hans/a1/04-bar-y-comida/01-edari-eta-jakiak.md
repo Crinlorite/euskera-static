@@ -15,7 +15,7 @@ exercises:
   prompt: '"Kafe hutsa" 的意思是……'
   options:
   - 拿铁/牛奶咖啡
-  - 玛奇朵/短浓缩咖啡
+  - 加少许奶的浓缩咖啡
   - 黑咖啡
   - 无因咖啡
   answer: 2
@@ -50,7 +50,7 @@ exercises:
     - { eu: "kafea", es: "咖啡" }
     - { eu: "kafe hutsa", es: "黑咖啡" }
     - { eu: "kafesnea", es: "拿铁/牛奶咖啡" }
-    - { eu: "kafe ebakia", es: "玛奇朵/短浓缩咖啡" }
+    - { eu: "kafe ebakia", es: "加少许奶的浓缩咖啡（可塔朵）" }
     - { eu: "kafe deskafeinatua", es: "无因咖啡" }
     - { eu: "infusioa", es: "花草茶/冲泡饮品" }
     - { eu: "tea", es: "茶" }
@@ -90,7 +90,7 @@ exercises:
 | *kafea* | 咖啡（泛指） |
 | *kafe hutsa* | 黑咖啡（字面意思：“纯/空的咖啡”） |
 | *kafesnea* | 拿铁/牛奶咖啡（来自 *kafe* + *esne*） |
-| *kafe ebakia* | 玛奇朵/短浓缩咖啡 (*ebaki* = “切断的”） |
+| *kafe ebakia* | 加少许奶的浓缩咖啡（可塔朵）（*ebaki* = “切断的”） |
 | *kafe deskafeinatua* | 无因咖啡 |
 | *infusioa* | 花草茶/冲泡饮品 |
 | *tea* | 茶 |

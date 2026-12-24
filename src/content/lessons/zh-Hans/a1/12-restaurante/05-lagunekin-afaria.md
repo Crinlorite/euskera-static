@@ -23,7 +23,7 @@ exercises:
   - Afaria zara?
   - Afaltzen ari naiz
   answer: 0
-  explanation: '*Etorri nahi duzu...?* — “你想来……吗？”。*Afaltzera* = “去吃晚饭”（动词与向格 NORA）。'
+  explanation: '*Etorri nahi duzu...?* — “你想来……吗？”。*Afaltzera* = “去吃晚饭”（动词的向格 NORA 形式）。'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: “好的，我们几点见？”要怎么说……
@@ -47,7 +47,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
-  explanation: '*Bederatzietan* — “九点”（表示时间，使用复数位格）。'
+  explanation: '*Bederatzietan* — “九点”（表示时间，使用复数方位格）。'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -159,7 +159,7 @@ exercises:
 |---|---|
 | *Oso goxoa zegoen!* | 非常好吃！ |
 | *Hau betekada!* | 吃得好撑！ |
-| *Beste botila bat ardo, mesedez.* | 请再来一瓶红酒。 |
+| *Beste botila bat ardo, mesedez.* | 请再来一瓶葡萄酒。 |
 | *Postrerako, izozkia hartuko dut.* | 甜点我要冰淇淋。 |
 | *Nik ez dut postrerik nahi.* | 我不要甜点。 |
 

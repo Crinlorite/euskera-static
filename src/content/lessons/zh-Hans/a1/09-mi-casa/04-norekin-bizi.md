@@ -18,7 +18,7 @@ exercises:
     - { eu: "lagunarekin", es: "和那位朋友" }
     - { eu: "gurasoekin", es: "和父母" }
     - { eu: "bikotekidearekin", es: "和伴侣" }
-    - { eu: "anaiarekin", es: "和那位兄弟" }
+    - { eu: "anaiarekin", es: "和兄弟" }
     - { eu: "pisukideekin", es: "和室友们" }
 - id: ex-09-04-mc1
   type: multiple-choice
@@ -69,7 +69,7 @@ exercises:
 
 ## 后缀 `-rekin`
 
-它加在已经带有关词的名词后面：
+它加在已经带有冠词的名词后面：
 
 | 名词 | + -(r)ekin | 意思 |
 |---|---|---|

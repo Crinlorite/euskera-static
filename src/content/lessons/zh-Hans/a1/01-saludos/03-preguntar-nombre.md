@@ -62,4 +62,4 @@ exercises:
 1. **Nire izena Egoitz da.** — “我的名字是 Egoitz。”
 2. **Egoitz naiz.** — “我是 Egoitz。”（上一课的句型）
 
-> 基本的物主代词是 *nire*（我的）、*zure*（你的）、*bere*（他/她的）。你以后会多次见到它们——现在就开始熟悉它们吧。
+> 基本的所有格是 *nire*（我的）、*zure*（你的）、*bere*（他/她的）。你以后会多次见到它们——现在就开始熟悉它们吧。

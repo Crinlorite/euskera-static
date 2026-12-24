@@ -89,7 +89,7 @@ exercises:
 
 ## 开启一个观点
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 我认为… | *Uste dut...* |
 | 在我看来… | *Iruditzen zait...* |
@@ -111,7 +111,7 @@ exercises:
 | *naiz* | *naizela* | （我）是... |
 | *zara* | *zarela* | 你是... |
 | *du* | *duela* | （他/她/它）有... |
-| *ditu* | *dituela* | （他/她/它）有（复数）... |
+| *ditu* | *dituela* | （他/她/它）有（复数宾语）... |
 | *dut* | *dudala* | （我）有... |
 | *zen* | *zela* | 曾是... |
 | *nuen* | *nuela* | （我）曾有... |
@@ -127,7 +127,7 @@ exercises:
 
 当你说“**我不认为** + 动词”时，从句的后缀变为 **-enik**：
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 我不认为这很好 | *Ez dut uste ona **denik*** |
 | 我不认为他们会来 | *Ez dut uste etorriko **direnik*** |
@@ -139,7 +139,7 @@ exercises:
 
 这些结构组合了形容词 + *da* + 带-ela的句子：
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 很明显… | *Argi dago + -(e)la* |
 | 重要的是… | *Garrantzitsua da + -tzea* |
@@ -160,7 +160,7 @@ exercises:
 
 > **动词 + -lako**
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 因为他/她来了 | *Etorri **delako*** |
 | 因为我饿了 | *Goseak nagoelako* (或 *gose naizelako*) |
@@ -173,7 +173,7 @@ exercises:
 
 ### 连词 *zeren*（在句首）
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 因为这很重要 | *…, **zeren** garrantzitsua baita* |
 | …，因为他/她来了 | *…, **zeren** etorri baita* |
@@ -192,7 +192,7 @@ exercises:
 
 ## 实用结构列表
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 我认为这很重要 | *Garrantzitsua **dela** uste dut* |
 | 我知道他/她是对的 | *Arrazoia **duela** badakit* |

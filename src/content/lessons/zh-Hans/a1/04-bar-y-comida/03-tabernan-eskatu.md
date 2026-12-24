@@ -34,7 +34,7 @@ exercises:
   explanation: '*Kafe bat, mesedez* — “一杯咖啡，请”。名词与 *bat* 连用时会去掉词尾的 `-a`。'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: “我要一杯浓缩玛奇朵” = Ebakia ___ ___.
+  prompt: “我要一杯加少许奶的浓缩咖啡（可塔朵）” = Ebakia ___ ___.
   answers:
   - hartuko dut
   explanation: '*hartuko dut* = “我要喝/拿”。这是一种非常常见的点单方式。'
@@ -60,7 +60,7 @@ exercises:
   - eu: Kafe bat mesedez
     es: 一杯咖啡，请
   - eu: Hartuko dut...
-    es: 我要喝...
+    es: 我要（点/拿）...
   - eu: Niretzat...
     es: 给我的...
   - eu: Beste bat mesedez
@@ -115,8 +115,8 @@ exercises:
 
 为了听起来更自然、不那么“机械”，还有其他同样正确的说法：
 
-- **Hartuko dut...** — *我要喝...* (字面意思：“我将喝”)。非常常用。
-  - *Ebakia hartuko dut.* — 我要一杯浓缩玛奇朵。
+- **Hartuko dut...** — *我要（点）...* (字面意思：“我将拿/取”)。非常常用。
+  - *Ebakia hartuko dut.* — 我要一杯加少许奶的浓缩咖啡（可塔朵）。
   - *Garagardo bat hartuko dut.* — 我要一杯啤酒。
 - **Niretzat...** — *给我的...* (当多个人一起点单时)。
   - *Niretzat kafe hutsa, mesedez.* — 给我一杯黑咖啡，请。
@@ -136,7 +136,7 @@ exercises:
 
 在巴斯克语中，用来引起注意的典型说法“嘿/请问”是 **Aizu!** (非正式，非常常用) 或 **Mesedez!** (稍微正式一些)：
 
-> *Aizu, ebakia mesedez!* — 嘿，请来一杯浓缩玛奇朵！
+> *Aizu, ebakia mesedez!* — 嘿，请来一杯加少许奶的浓缩咖啡（可塔朵）！
 
 ## 评论与感谢
 

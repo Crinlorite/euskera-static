@@ -87,7 +87,7 @@ exercises:
 | *atera* | 拿出 |
 | *zabaldu* | 晾晒 / 打开 |
 | *lisatu* | 熨烫 |
-| *paseatu* | 散步 |
+| *paseatu* | 散步 / 遛 |
 | *erosi* | 购买 |
 
 ## 常见的家务

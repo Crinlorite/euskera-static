@@ -19,7 +19,7 @@ exercises:
   - 我把那本书给你了
   - 他/她给了你一本书
   answer: 2
-  explanation: '*Eman dizut* = “我把它给了你” — NOR-NORI-NORK: NOR = libro (它), NORI = 对你 (-zu), NORK = 我。'
+  explanation: '*Eman dizut* = “我把它给了你” — NOR-NORI-NORK: NOR = 书 (它), NORI = 对你 (-zu), NORK = 我。'
 - id: ex-a2-ad1-mc2
   type: multiple-choice
   prompt: '"Esan diot" 是什么意思？'
@@ -80,7 +80,7 @@ exercises:
   - eu: esan diot
     es: 我告诉他/她了
   - eu: erakutsi dit
-    es: 他/她教我了
+    es: 他/她把它展示给我看了
 ---
 
 **NOR-NORI-NORK** 是一个**三论元**动词：某人 (NORK) 对**某人** (NORI) 做某事 (NOR)。在中文里，它对应于双宾语结构 —— “我给你它”、“我告诉他了”、“他教我了”。
@@ -136,7 +136,7 @@ NOR 为单数 (“它”) 的表格。行 = 对谁 (NORI)，列 = 谁做 (NORK)�
 | 单数宾语 | 复数宾语 | 中文 |
 |---|---|---|
 | dizut | **dizkizut** | 给你/它 / 给你/它们 |
-| diot | **dizkiot** | 给他/它 / 给他们/它们 |
+| diot | **dizkiot** | 给他/她/它 / 给他/她/它们 |
 | dit | **dizkit** | 给我/它 / 给我/它们 |
 | digute | **dizkigute** | 给我们/它 / 给我们/它们 |
 

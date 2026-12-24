@@ -40,7 +40,7 @@ exercises:
   - izango
   - izanda
   answer: 2
-  explanation: '*Izango ditut* = 我将有 (我将满...岁)。*Izan* → *izango* 是动词 ser/haber 的将来时形式。'
+  explanation: '*Izango ditut* = 我将有 (我将满...岁)。*Izan* → *izango* 是表示“是/有”的动词的将来时形式。'
 - id: ex-a2-et1-fb1
   type: fill-in-blank
   prompt: 我将买面包 = ogia ___ dut. (erosi)
@@ -59,7 +59,7 @@ exercises:
   - eu: joango naiz
     es: 我将去
   - eu: etorriko da
-    es: 他/她/它将回来
+    es: 他/她/它将来
   - eu: egingo dut
     es: 我将做（它）
   - eu: ikusiko dugu
@@ -134,7 +134,7 @@ exercises:
 | dut (我有/我已经) | **izango dut** | *Denbora izango dut.* — 我将有时间。 |
 | nago (我在) | **egongo naiz** | *Etxean egongo naiz.* — 我将在家。 |
 
-注意：*izan* 既可以表示**是**，也可以表示**有**——通过助动词来区分 (*izango naiz* / *izango dut*）。
+注意：*izan* 既可以表示**是**，也可以表示**有**——通过助动词来区分 （*izango naiz* / *izango dut*）。
 
 ## 语境示例
 

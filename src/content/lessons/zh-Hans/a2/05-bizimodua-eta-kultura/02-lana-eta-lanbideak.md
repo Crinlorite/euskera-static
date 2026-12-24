@@ -125,7 +125,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 | 我在办公室工作 | *Bulego batean lan egiten dut* |
 | 我是自由职业者 | *Autonomoa naiz* / *Autoenplegatua naiz* |
 | 我失业了 | *Langabezian nago* |
-| 我在休假 | *Bajan nago* |
+| 我在休病假 | *Bajan nago* |
 | 我签了无固定期限合同 | *Kontratu mugagabea daukat* |
 | 我签了临时合同 | *Kontratu mugatua daukat* |
 | 我轮班工作 | *Txandaka egiten dut lan* |
@@ -140,7 +140,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 | 从9点工作到5点 | *Bederatzietatik bostetara lan egin* |
 | 早班 / 下午班 / 夜班 | *Goizeko / arratsaldeko / gaueko txanda* |
 | 假期 | *Oporrak* |
-| 准假 | *Baimena* |
+| 休假许可 / 事假 | *Baimena* |
 
 ## 求职面试
 

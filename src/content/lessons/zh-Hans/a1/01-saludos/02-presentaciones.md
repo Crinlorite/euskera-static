@@ -48,7 +48,7 @@ exercises:
 
 ## 句型
 
-| Euskera | 中文 |
+| 巴斯克语 | 中文 |
 |---|---|
 | *Ni Egoitz naiz.* | 我是 Egoitz。 |
 | *Ni Maialen naiz.* | 我是 Maialen。 |

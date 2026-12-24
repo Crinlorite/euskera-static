@@ -38,7 +38,7 @@ exercises:
   explanation: '*Oinez* = 步行。它是 *oin*（脚）这个词的工具格固化形式。'
 - id: ex-a2-bi1-fb2
   type: fill-in-blank
-  prompt: 火车站​​在哪？ = non dago tren-___?
+  prompt: 火车站在哪？ = non dago tren-___?
   answers:
   - geltokia
   explanation: '*Geltokia* = 车站/停靠点（来自 *gelditu*，停下）。Tren-geltokia（火车站），autobus-geltokia（公交车站）。'
@@ -94,7 +94,7 @@ exercises:
 | 公交车 | *autobusa* | *autobusez* |
 | 飞机 | *hegazkina* | *hegazkinez* |
 | 船 | *itsasontzia* | *itsasontziz* |
-| 汽车 | *autoa* (coloquial: *kotxea*) | *autoz* |
+| 汽车 | *autoa*（口语：*kotxea*） | *autoz* |
 | 自行车 | *bizikleta* | *bizikletaz* |
 | 步行 | — | *oinez* |
 

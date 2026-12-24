@@ -30,7 +30,7 @@ exercises:
   - 越来越冷
   - 太冷了
   answer: 2
-  explanation: '*Gero eta + adjetivo-ago* = “越来越 X”。这是渐进比较级的公式。'
+  explanation: '*Gero eta + 形容词-ago* = “越来越 X”。这是渐进比较级的公式。'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
   prompt: 这件衬衫太大了 = Alkandora hau ___ da.
@@ -174,9 +174,9 @@ exercises:
 |---|---|---|
 | 一点 | *pixka bat* | *Pixka bat handiagoa* (大一点) |
 | 一些 | *zerbait / zertxobait* | *Zertxobait txikiagoa* (小一些) |
-| 相当 | *dezente* | *Dezente hobea* (好得多) |
+| 相当 | *dezente* | *Dezente hobea* (好不少) |
 | 很，多 | *askoz* | *Askoz hobea* (好得多) |
-| 非常，极其 | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| 非常，极其 | *askoz ere* | *Askoz ere hobea* (好太多了) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — 这所房子比你的大得多。
 >

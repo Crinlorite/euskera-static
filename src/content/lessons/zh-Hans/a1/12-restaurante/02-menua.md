@@ -31,7 +31,7 @@ exercises:
   - 甜点
   - 主菜
   answer: 2
-  explanation: '*Postrea* — 甜点。这是一个直接的翻译。'
+  explanation: '*Postrea* — 甜点。'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: “今日套餐” = Eguneko ___
@@ -123,7 +123,7 @@ exercises:
 | *postrea* | 甜点 |
 | *edaria* | 饮料 |
 
-> *Lehen* = 第一。*Bigarren* = 第二。*Postrea* 明显是个外来词，用法也一样。
+> *Lehen* = 第一。*Bigarren* = 第二。*Postrea* 是个外来词，意思是“甜点”。
 
 ## *Lehen platera*（典型菜肴）
 
@@ -144,7 +144,7 @@ exercises:
 |---|---|
 | *legatza* (无须鳕) | *oilaskoa* (鸡肉) |
 | *bakailaoa* (鳕鱼) | *txuleta* (肉排) |
-| *antxoak* (凤尾鱼) | *xerra* (肉片) |
+| *antxoak* (凤尾鱼) | *xerra* (肉扒) |
 | *itsas zapoa* (鮟鱇鱼) | *arkume txuletak* (羊排) |
 
 ## *Postrea*

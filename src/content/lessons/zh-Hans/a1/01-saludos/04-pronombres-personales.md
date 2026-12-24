@@ -29,7 +29,7 @@ exercises:
     es: 他们/她们
 - id: ex-04-pp-fb1
   type: fill-in-blank
-  prompt: Gu lagunak ___ (（我们）是)。
+  prompt: Gu lagunak ___（我们是）。
   answers:
   - gara
   explanation: 对于“我们”，动词“izan”的形式是“gara”。

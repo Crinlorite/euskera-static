@@ -68,7 +68,7 @@ exercises:
   - eu: hitzordua
     es: 预约
   - eu: txanda
-    es: 号
+    es: 排队号 / 轮次
   - eu: eskabidea
     es: 申请表
   - eu: bete

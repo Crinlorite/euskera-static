@@ -52,11 +52,11 @@ exercises:
   - eu: badu
     es: 如果他有它
   - eu: banintz
-    es: 如果我是
+    es: 如果我是（假设）
   - eu: banu
-    es: 如果我有它
+    es: 如果我有它（假设）
   - eu: balitz
-    es: 如果是
+    es: 如果是（假设）
   - eu: izango nintzateke
     es: 我会是 (我)
   - eu: erosiko nuke

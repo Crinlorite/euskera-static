@@ -62,7 +62,7 @@ exercises:
   - eu: gaur
     es: 今天
   - eu: bihar
-    es: 明天（后一天）
+    es: 明天（第二天）
   - eu: atzo
     es: 昨天
 - id: ex-03-em-fc
@@ -99,7 +99,7 @@ exercises:
   - eu: atzo
     es: 昨天
   - eu: bihar
-    es: 明天（后一天）
+    es: 明天（第二天）
 ---
 
 在巴斯克语中，表示一天中不同时段的词语主要使用两个关键后缀：**`-(e)an`**（意为“在”）和 **`-(e)ko`**（意为“的”），具体取决于你的用途。好消息是，它们与所有相关词语的组合都非常有规律。
@@ -143,7 +143,7 @@ exercises:
 | 下午5点 | **arratsaldeko bostak** |
 | 晚上9点 | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — 我早上七点起床。
+> *Goizeko zazpietan esnatzen naiz.* — 我早上七点醒来。
 >
 > *Arratsaldeko hirurak dira.* — 现在是下午三点。
 
@@ -155,13 +155,13 @@ exercises:
 |---|---|
 | *gaur* | 今天 |
 | *atzo* | 昨天 |
-| *bihar* | 明天（后一天） |
+| *bihar* | 明天（第二天） |
 | *etzi* | 后天 |
 | *orain* | 现在 |
 | *gero* | 然后，之后 |
 | *lehen* | 以前 |
 
-> 注意：请小心区分 **bihar**（后一天，“明天”）和 **goiza**（早上，指中午之前的时段）。这是两个不同的词，就像中文的“明天”和“早上”。
+> 注意：请小心区分 **bihar**（第二天，“明天”）和 **goiza**（早上，指中午之前的时段）。这是两个不同的词，就像中文的“明天”和“早上”。
 
 ## 综合运用
 

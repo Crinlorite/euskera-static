@@ -35,7 +35,7 @@ exercises:
   type: fill-in-blank
   prompt: "“我星期一去体育中心” = ___ kiroldegira noa."
   answers: ["Astelehenean", "astelehenean"]
-  explanation: "在日期后加 *-(e)an* = “在……时候”。*Astelehenean* — “在星期一”。"
+  explanation: "在星期几后加 *-(e)an* = “在……时候”。*Astelehenean* — “在星期一”。"
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: “每个星期一” = ___
@@ -107,9 +107,9 @@ exercises:
 
 ## 表达“在星期一” — 后缀 `-(e)an`
 
-要表示某事发生在某一天，可以在日期后加上 `-(e)an`：
+要表示某事发生在某一天，可以在星期几后加上 `-(e)an`：
 
-| 日期 | “在 + 日期” |
+| 星期 | “在 + 星期” |
 |---|---|
 | astelehena | astelehen**ean** |
 | asteartea | astearte**an** |
@@ -132,7 +132,7 @@ exercises:
 - *astero* — 每一周
 - *asteburuero* — 每个周末
 
-## 日期 + 活动：示例
+## 星期 + 活动：示例
 
 | 巴斯克语 | 中文 |
 |---|---|

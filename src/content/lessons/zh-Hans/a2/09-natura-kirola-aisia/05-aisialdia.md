@@ -69,7 +69,7 @@ exercises:
   - eu: azoka
     es: 市场 / 集市
   - eu: jaialdia
-    es: 节日
+    es: 节庆活动
   - eu: giroa
     es: 气氛
 - id: ex-a2-na5-mp
@@ -101,7 +101,7 @@ exercises:
 | 电影院 | *zinema* |
 | 博物馆 | *museoa* |
 | 展览 | *erakusketa* |
-| 节日 | *jaialdia* |
+| 节庆活动 | *jaialdia* |
 | 市场 / 集市 | *azoka* |
 | 公园 | *parkea* |
 

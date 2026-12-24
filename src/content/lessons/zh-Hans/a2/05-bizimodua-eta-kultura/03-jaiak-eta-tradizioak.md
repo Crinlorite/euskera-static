@@ -82,7 +82,7 @@ exercises:
 | 12月31日 | *Urtezahar* | 除夕 |
 | 12月24日 | *Olentzero* | 送礼物的烧炭工角色 |
 | 2月/3月 | *Inauteriak / Aratusteak* | 狂欢节 |
-| 2月5日 | *Santa Agata* (popular: *Santa Ageda*) | 挨家挨户唱传统歌曲 |
+| 2月5日 | *Santa Agata*（俗称：*Santa Ageda*） | 挨家挨户唱传统歌曲 |
 | 每两年一次 | *Korrika* | 支持巴斯克语的民众长跑 |
 | 8月 | *Aste Nagusia* | 毕尔巴鄂大周节 |
 | 地方性（各村镇） | *Herriko jaiak* | 村镇节日 |

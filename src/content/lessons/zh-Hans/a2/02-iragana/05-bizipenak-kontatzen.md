@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: 认识（某人）
   - eu: oroitzapen
-    es: 我记得
+    es: 回忆
   - eu: bidaiatu
     es: 旅行
   - eu: ezkondu

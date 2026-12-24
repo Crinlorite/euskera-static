@@ -86,7 +86,7 @@ exercises:
   - eu: ospitalea
     es: 医院
   - eu: anbulatorioa
-    es: 健康中心
+    es: 社区卫生服务中心
   - eu: medikua
     es: 医生
   - eu: erizaina
@@ -157,7 +157,7 @@ A2为你打开了谈论身体感受的大门：什么时候生病，哪里疼痛
 
 | 场所 / 人员 | 巴斯克语 |
 |---|---|
-| 健康中心 | *anbulatorioa* |
+| 社区卫生服务中心 | *anbulatorioa* |
 | 医院 | *ospitalea* |
 | 急诊 | *larrialdiak* |
 | 家庭医生 | *familia-medikua* |

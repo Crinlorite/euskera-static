@@ -45,7 +45,7 @@ exercises:
   - eu: hamar
     es: 十
   - eu: Zenbat senide zarete?
-    es: 你们有几个兄弟姐妹？
+    es: 你们兄弟姐妹有几个？
   - eu: senide
     es: 兄弟姐妹（通称）
   - eu: dut
@@ -60,7 +60,7 @@ exercises:
 
 要谈论一个家庭有几个成员，我们用：
 
-- **Zenbat senide zarete?** →“你们有几个兄弟姐妹？”（用复数提问：兄弟姐妹的总数，包括你自己在内）
+- **Zenbat senide zarete?** →“你们兄弟姐妹有几个？”（用复数提问：兄弟姐妹的总数，包括你自己在内）
 - **Familia handi/txiki bat dut.** →“我有一个大／小家庭。”
 
 ## 1 到 10 的数字

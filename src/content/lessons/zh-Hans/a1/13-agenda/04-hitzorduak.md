@@ -5,7 +5,7 @@ code: 04-hitzorduak
 unit: 13-agenda
 level: a1
 order: 4
-title: 约会和约定 (hitzorduak)
+title: 预约和约定 (hitzorduak)
 estimatedMinutes: 10
 covers:
 - weekly-planning
@@ -49,7 +49,7 @@ exercises:
   type: flashcards
   cards:
   - eu: hitzordua
-    es: 约会
+    es: 预约
   - eu: bilera
     es: 会议
   - eu: Bilera dut
@@ -78,7 +78,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: hitzordua
-    es: 约会
+    es: 预约
   - eu: bilera
     es: 会议
   - eu: libre
@@ -91,25 +91,25 @@ exercises:
     es: 我们会见面
 ---
 
-一本排得满满的日程表上全是约会和约定。本课将教你如何谈论这些事情：预约、与某人见面、说明自己是否有空。
+一本排得满满的日程表上全是预约和约定。本课将教你如何谈论这些事情：预约、与某人见面、说明自己是否有空。
 
 ## 核心词汇
 
 | 巴斯克语 | 中文 |
 |---|---|
-| *hitzordua* | 约会（与某人约定的时间） |
+| *hitzordua* | 预约（与某人约定的时间） |
 | *bilera* | 会议 |
 | *osasun-azterketa* | 体检 |
 | *medikua* | 医生 |
 | *dentista* | 牙医 |
 | *kontsulta* | 问诊，咨询 |
 
-## 有约会或会议
+## 有预约或会议
 
 要表达“我有X”，使用动词 *ukan* (`dut, du, dugu, ...`)：
 
 - **Bilera dut.** — 我有个会。
-- **Hitzordua dut medikuarekin.** — 我和医生有个约会。
+- **Hitzordua dut medikuarekin.** — 我和医生有预约。
 - **Osasun-azterketa du semearekin.** — 他/她要带儿子去体检。
 
 > 如果想指明时间，只需将其加在句首或句末即可：*Bostetan bilera dut* / *Bilera dut bostetan*。
@@ -173,4 +173,4 @@ exercises:
 - *Ezin dut, gaixorik nago**elako**.* — 我不行，**因为**我病了。
 - *Ezin dut, amarekin egon behar duda**lako**.* — 我不行，**因为**我得陪我妈妈。
 
-> **文化小贴士：**在 *euskaltegis* 和正式场合，*hitzordua* 通常指具体的预约（看医生、理发）。在朋友之间，使用 *geratu* + *-ekin* 更为自然，一般不用 *hitzordua* 这个词，除非你想强调这是一件正式的事情。
+> **文化小贴士：**在巴斯克语学校（*euskaltegi*）和正式场合，*hitzordua* 通常指具体的预约（看医生、理发）。在朋友之间，使用 *geratu* + *-ekin* 更为自然，一般不用 *hitzordua* 这个词，除非你想强调这是一件正式的事情。

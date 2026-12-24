@@ -50,9 +50,9 @@ exercises:
   - eu: amaginarreba
     es: 岳母/婆婆
   - eu: koinatu
-    es: 内兄/弟，姐/妹夫
+    es: 内兄/弟，夫兄/弟，姐/妹夫
   - eu: koinata
-    es: 姑/姨，嫂/弟媳
+    es: 夫姐/夫妹，妻姐/妻妹，嫂/弟媳
 ---
 
 除了父母、兄弟姐妹和子女，家庭成员还包括叔伯、堂表亲、侄甥和姻亲。以下是一些最常用的词汇。
@@ -73,8 +73,8 @@ exercises:
 |---|---|
 | *aitaginarreba* | 岳父/公公 |
 | *amaginarreba* | 岳母/婆婆 |
-| *koinatu* | 内兄/弟，姐/妹夫 |
-| *koinata* | 姑/姨，嫂/弟媳 |
+| *koinatu* | 内兄/弟，夫兄/弟，姐/妹夫 |
+| *koinata* | 夫姐/夫妹，妻姐/妻妹，嫂/弟媳 |
 | *errain* | 儿媳 |
 | *suhi* | 女婿 |
 

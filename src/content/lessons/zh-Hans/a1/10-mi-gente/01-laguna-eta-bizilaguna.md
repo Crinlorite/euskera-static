@@ -28,7 +28,7 @@ exercises:
   - 你的邻居
   - 你的老师
   answer: 2
-  explanation: '*Bizi* (生活) + *laguna* (同伴) = “同住的伙伴” → 邻居（指你的门洞或街区的）。'
+  explanation: '*Bizi* (生活) + *laguna* (同伴) = “同住的伙伴” → 邻居（指你的单元或街区的）。'
 - id: ex-10-01-mc2
   type: multiple-choice
   prompt: '*Lankidea* 由……组成'
@@ -67,11 +67,11 @@ exercises:
 
 ## 关键词
 
-| Euskera | 中文 | 关系描述 |
+| 巴斯克语 | 中文 | 关系描述 |
 |---|---|---|
 | *laguna* | 朋友 | 私人信任关系 |
 | *lagun mina* | 密友 | 极为亲密的关系 |
-| *bizilaguna* | 邻居 | 住同一栋楼/门洞 |
+| *bizilaguna* | 邻居 | 住同一栋楼/同一单元 |
 | *auzokidea* | 邻居 | 同一个街区的 |
 | *ikaskidea* | 同学 | 巴斯克语学校、高中、大学 |
 | *lankidea* | 同事 | 办公室的 |
@@ -80,7 +80,7 @@ exercises:
 
 ## 后缀 -kide
 
-在巴斯克语中非常多产。意思是“成员/同伴”：
+在巴斯克语中构词能力很强。意思是“成员/同伴”：
 
 - **ikaskidea** = *ikas-* (学习) + *kide* → 同学
 - **lankidea** = *lan* (工作) + *kide* → 同事
@@ -94,14 +94,14 @@ exercises:
 
 这两个词都翻译为“邻居”，但有细微差别：
 
-- **bizilaguna** → 住在同一栋楼/门洞里的人。你会在电梯里、楼梯上见到他们。
+- **bizilaguna** → 住在同一栋楼/同一单元里的人。你会在电梯里、楼梯上见到他们。
 - **auzokidea** → 街坊邻居，含义更广。
 
-在日常对话中，这两个词可以混用，但在正式场合（如社区会议、门洞通知）通常会用 **bizilaguna**。
+在日常对话中，这两个词可以混用，但在正式场合（如社区会议、楼道公告）通常会用 **bizilaguna**。
 
 ## *Kuadrilla* — 不仅仅是一群朋友
 
-**kuadrilla** 是巴斯克地区一种非常独特的社会制度：它是一个封闭的朋友圈子，通常在青春期形成，并维持数十年之久。
+**kuadrilla** 是巴斯克地区一种非常独特的社会传统：它是一个封闭的朋友圈子，通常在青春期形成，并维持数十年之久。
 
 - **Nire kuadrillarekin afaltzera noa.** — 我要去和我的朋友帮一起吃晚饭。
 - **Bera nire kuadrillakidea da.** — 他是我的朋友帮里的人。

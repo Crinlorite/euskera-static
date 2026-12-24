@@ -108,12 +108,12 @@ exercises:
 | 运动 | 简介 |
 |---|---|
 | *pilota* | 巴斯克回力球，在 *frontoia*（回力球场）进行 |
-| *arrauna* | 赛艇——*traineras*（一种传统赛艇）和“海螺旗”帆船赛 |
+| *arrauna* | 赛艇——*traineras*（一种传统赛艇）和“海螺旗”赛艇比赛 |
 | *herri kirolak* | 乡村运动：*aizkora*（伐木）、*harri-jasotzea*（举石）、*sokatira*（拔河） |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — 周六镇上的回力球场有回力球比赛。
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — 九月我们去看帆船赛：为我们镇上的赛艇队加油！
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — 九月我们去看赛艇比赛：为我们镇上的赛艇队加油！
 
 ## 练习：动词
 

@@ -59,11 +59,11 @@ exercises:
   - eu: ziren
     es: 他们曾是/他们曾在
   - eu: nengoen
-    es: 我曾在 (综合形式, egon)
+    es: 我当时在 (综合形式, egon)
   - eu: zegoen
-    es: 他/她曾在 (综合形式)
+    es: 他/她当时在 (综合形式)
   - eu: zeuden
-    es: 他们曾在 (综合形式)
+    es: 他们当时在 (综合形式)
   - eu: atzo
     es: 昨天
   - eu: bart
@@ -93,7 +93,7 @@ exercises:
 
 你已经在A1级别学过**最近过去时** (*joan naiz*, *jan dut*)。在A2级别，你将迈出决定性的一步：学习**完成过去时** (*iragan burutua*)。它相当于中文里的“曾是/曾在/做过/说过”等，用于叙述已经结束、遥远或久远的事情。
 
-这第一课的重点是 NOR 类动词：**izan** 和 **egon** 的过去时形式。注意：*nintzen, zinen, zen…* 同时也是构成 NOR 动词完整过去时的助动词：**分词 + nintzen**（*joan nintzen* = 我去了，*etorri zen* = 他/她来了，*egon ginen* = 我们待过）。
+这第一课的重点是 NOR 类动词：**izan** 和 **egon** 的过去时形式。注意：*nintzen, zinen, zen…* 同时也是构成 NOR 动词完成过去时的助动词：**分词 + nintzen**（*joan nintzen* = 我去了，*etorri zen* = 他/她来了，*egon ginen* = 我们待过）。
 
 ## *izan* 的过去时 (是)
 

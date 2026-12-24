@@ -64,5 +64,5 @@ exercises:
 
 - *Nire aita Mattin da.* — 我的爸爸是 Mattin。
 - *Zure ama nongoa da?* — 你的妈妈是哪里人？
-- *Bere arreba Donostiakoa da.* — 他/她的姐姐或妹妹是 Donostia 人。
+- *Bere arreba Donostiakoa da.* — 他的姐姐或妹妹是 Donostia 人。
 - *Gure aitona-amonak Bilbon bizi dira.* — 我们的祖父母住在毕尔巴鄂。

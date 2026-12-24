@@ -111,7 +111,7 @@ exercises:
 |---|---|
 | 和你一样多 | *Zuk **adina*** / *Zuk **beste*** |
 | 和我一样多的钱 | *Nik **adina** diru* |
-| 和 Anboto 一样多的年份 | *Anbotok **adina** urte* |
+| 和 Anboto 一样大的年龄 | *Anbotok **adina** urte* |
 
 > *Zuk adina urte ditut.* — 我的年龄和你一样大。
 >

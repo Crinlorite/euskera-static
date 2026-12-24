@@ -5,7 +5,7 @@ code: 03-denborazkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 3
-title: Denborazkoak — 何时、之前和之后
+title: Denborazkoak — 当……时、之前和之后
 estimatedMinutes: 14
 covers:
 - a2-time-clauses
@@ -19,7 +19,7 @@ exercises:
   - 我到家后会给你打电话
   - 在我正到家时，你打来了电话
   answer: 1
-  explanation: 过去时 + **-nean** = “当……时”：*iritsi nintzen* + *-ean* → *iritsi nintzen**ean*** (当我到达了时)。
+  explanation: 过去时 + **-nean** = “当……时”：*iritsi nintzen* + *-ean* → *iritsi nintzen**ean*** (当我到达时)。
 - id: ex-a2-ko3-mc2
   type: multiple-choice
   prompt: '"Bazkaldu ondoren, siesta" — 什么时候午睡？'
@@ -27,7 +27,7 @@ exercises:
   - 吃饭前
   - 吃饭时
   - 吃饭后
-  - 不吃饭，而是……
+  - 不吃饭，而是午睡
   answer: 2
   explanation: '*Ondoren* (或 *eta gero*) 跟在分词后 = 在……之后：*bazkaldu ondoren* = 吃完午饭后。反义词：*bazkaldu aurretik*。'
 - id: ex-a2-ko3-mc3
@@ -57,7 +57,7 @@ exercises:
   - eu: iristen naizenean
     es: 当我到达时
   - eu: iritsi nintzenean
-    es: 当我到达了时
+    es: 当我到达时（过去）
   - eu: euria egiten duenean
     es: 当下雨时
   - eu: txikia nintzenean
@@ -88,7 +88,7 @@ exercises:
   - eu: gosaltzen dudanean
     es: 我吃早餐的时候
   - eu: gosaltzen ari naizen bitartean
-    es: 我一边吃早餐
+    es: 在我吃早餐期间
   - eu: gosaldu bezain laster
     es: 我一吃完早餐
   - eu: gosaldu gabe
@@ -101,10 +101,10 @@ exercises:
 
 它构建于你昨天在 *zehar-galderak* 中学到的 **-n** 之上（看到一切是如何衔接的了吗？）：
 
-| 直接形式 | 使用“cuando” |
+| 直接形式 | 使用“当……时” |
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — 当我到达时 |
-| *iritsi nintzen* | *iritsi nintzen**ean*** — 当我到达了时 |
+| *iritsi nintzen* | *iritsi nintzen**ean*** — 当我到达时（过去） |
 | *euria egiten du* | *euria egiten du**enean*** — 当下雨时 |
 | *txikia nintzen* | *txikia nintzen**ean*** — 当我小时候 |
 

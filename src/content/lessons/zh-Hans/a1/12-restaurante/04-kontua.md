@@ -30,7 +30,7 @@ exercises:
   - 你有零钱吗？
   - 你还想要吗？
   answer: 1
-  explanation: '*Kobratu* — 收钱；*al* — 疑问助词；*didazu* — “你对我”。一种礼貌的形式。'
+  explanation: '*Kobratu* — 收钱；*al* — 疑问助词；*didazu* — “你向我/给我”。一种礼貌的形式。'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "“我能用卡支付吗？” = Txartelaz ___ dezaket?"
@@ -82,7 +82,7 @@ exercises:
 | **Atera kontua, mesedez.** | 请给我账单。 | 中性 |
 | **Kobratuko al didazu?** | 可以结账吗？ | 礼貌（将来时） |
 
-`Kobratuko al didazu?` 在非正式的酒吧和餐厅里经常听到。*Al* 是疑问助词，而 *didazu* 是“你对我”（NOR-NORI-NORK）。
+`Kobratuko al didazu?` 在非正式的酒吧和餐厅里经常听到。*Al* 是疑问助词，而 *didazu* 是“你向我/给我”（NOR-NORI-NORK）。
 
 ## 总价
 

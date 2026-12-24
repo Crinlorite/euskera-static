@@ -132,7 +132,7 @@ exercises:
 | 一月三次 | *Hilean hiru aldiz* |
 | 很多次 | *Askotan* |
 | 有时 | *Batzuetan* |
-| 很少次 | *Gutxitan* |
+| 很少 | *Gutxitan* |
 | 从不 | *Inoiz ez* |
 
 ## 环境 — *ingurumena*

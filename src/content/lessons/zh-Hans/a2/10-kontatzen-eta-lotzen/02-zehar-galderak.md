@@ -17,7 +17,7 @@ exercises:
   - 我不知道他/她是否会来
   - 我知道他/她不会来
   - 我不想让他/她来
-  - 他/她说他不来
+  - 他/她说不来
   answer: 0
   explanation: 间接问句：ez dakit + 带 **-n** 的动词 (etorriko de**n**) = 我不知道他/她是否会来。
 - id: ex-a2-ko2-mc2

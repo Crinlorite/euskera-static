@@ -118,7 +118,7 @@ exercises:
 >
 > — *Eta arraina?* — 那鱼呢？
 >
-> — *Auzoko arrandegian.* — 在小区的鱼店。
+> — *Auzoko arrandegian.* — 在社区的鱼店。
 >
 > — *Frutak eta barazkiak?* — 那水果和蔬菜呢？
 >

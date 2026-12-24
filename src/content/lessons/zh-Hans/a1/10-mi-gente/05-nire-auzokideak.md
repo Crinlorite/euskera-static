@@ -45,7 +45,7 @@ exercises:
   - eu: jatorra
     es: 友善的（亲切的）
   - eu: atsegina
-    es: 宜人
+    es: 和蔼
   - eu: alaia
     es: 开朗
   - eu: lasaia

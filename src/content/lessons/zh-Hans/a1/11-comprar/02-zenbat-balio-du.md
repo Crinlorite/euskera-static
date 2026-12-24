@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "“一公斤5欧元” = Kiloa bost ___ dago。"
   answers: ["eurotan"]
-  explanation: "对于“每……X欧元”这样的价格，使用不带冠词的内格，因为前面有数字：*eurotan*（意为“在欧元里”）。"
+  explanation: "对于“每……X欧元”这样的价格，使用不带冠词的方位格，因为前面有数字：*eurotan*（意为“以欧元计”）。"
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -91,19 +91,19 @@ exercises:
 
 有两种常见的句式：
 
-- **X euro balio du** — 价值 X 欧元。
-   - *Botilak lau euro balio du.* → 这瓶价值4欧元。
+- **X euro balio du** — 值 X 欧元。
+   - *Botilak lau euro balio du.* → 这瓶值4欧元。
 - **Kiloa X eurotan dago** — 每公斤 X 欧元。
    - *Kiloa hamar eurotan dago.* → 每公斤10欧元。
 
-> *Eurotan* 的意思是“以欧元计”（不带冠词的内格，因为前面有数字）。在日常对话中，也经常省略动词，只说“*Hamar euro*”。
+> *Eurotan* 的意思是“以欧元计”（不带冠词的方位格，因为前面有数字）。在日常对话中，也经常省略动词，只说“*Hamar euro*”。
 
 ## 如果你觉得贵或便宜
 
 - **Garestia da** — 很贵。
 - **Merkea da** — 很便宜。
 - **Hau garestia da!** — 这个太贵了！
-- **Merkeak ere ez!** — 一点也不便宜！（字面意思：“连便宜都算不上”）
+- **Merkeak ere ez!** — 也不便宜！（字面意思：“连便宜都算不上”）
 
 ## 付款和找零
 

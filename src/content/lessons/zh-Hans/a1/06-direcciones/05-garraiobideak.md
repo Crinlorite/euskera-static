@@ -123,7 +123,7 @@ exercises:
 
 ## 组合 NONDIK + NORA + NOLA
 
-一个典型的旅行句子通常包含三个部分：**从哪里 + 到哪里 + 怎么样**。
+一个典型的旅行句子通常包含三个部分：**从哪里 + 到哪里 + 怎么（去）**。
 
 - **Iruñetik Donostiara autobusez doa.** — 他/她乘公共汽车从潘普洛纳去多诺斯蒂亚。
 - **Bilbotik Madrilera trenez gatoz.** — 我们乘火车从毕尔巴鄂来马德里。

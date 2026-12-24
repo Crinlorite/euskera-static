@@ -124,10 +124,10 @@ NOR-NORI-NORK 的过去时遵循与现在时相同的逻辑，但带有**过去�
 
 | 单数宾语 | 复数宾语 | 中文 |
 |---|---|---|
-| nion | **nizkion** | 我给他/她 / 我给他们/她们 |
-| zion | **zizkion** | 他/她给他/她 / 他/她给他们/她们 |
+| nion | **nizkion** | 我给他/她 / 我给他/她（复数宾语） |
+| zion | **zizkion** | 他/她给他/她 / 他/她给他/她（复数宾语） |
 | zidan | **zizkidan** | 他/她给我 / 他/她给我（复数宾语） |
-| genion | **genizkion** | 我们给他/她 / 我们给他们/她们 |
+| genion | **genizkion** | 我们给他/她 / 我们给他/她（复数宾语） |
 
 > *Aitak liburu bi **eman zizkidan** atzo.* — 我父亲昨天给了我两本书。
 

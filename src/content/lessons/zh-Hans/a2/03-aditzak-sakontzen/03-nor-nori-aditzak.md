@@ -56,13 +56,13 @@ exercises:
   - eu: zaizkio
     es: 他/她 (NOR复数)
   - eu: gustatu zait
-    es: 我喜欢过
+    es: 我很喜欢（它）
   - eu: iruditzen zait
     es: 我觉得
   - eu: ahaztu zait
     es: 我忘记了
   - eu: erori zaio
-    es: 他/她掉了
+    es: 他/她（的东西）掉了
   - eu: gertatu zait
     es: 发生在我身上
 - id: ex-a2-ad3-mp
@@ -77,7 +77,7 @@ exercises:
   - eu: ahaztu zait
     es: 我忘记了
   - eu: erori zait
-    es: 我掉了
+    es: 我（的东西）掉了
   - eu: gertatu zait
     es: 发生在我身上
 ---

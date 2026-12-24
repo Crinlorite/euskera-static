@@ -19,17 +19,17 @@ exercises:
   - 上周日我去了山上
   - 我正在去山上
   answer: 1
-  explanation: '*Ohi* 位于过去分词和助动词之间，表示“通常”：joan **ohi** naiz = 我通常去。这是表示习惯的标志。'
+  explanation: '*Ohi* 位于分词和助动词之间，表示“通常”：joan **ohi** naiz = 我通常去。这是表示习惯的标志。'
 - id: ex-a2-et5-mc2
   type: multiple-choice
   prompt: '"ohi" 放在哪里？'
   options:
   - 句子末尾
   - 主动词之前
-  - 过去分词和助动词之间
+  - 分词和助动词之间
   - 句子开头
   answer: 2
-  explanation: 过去分词 + **ohi** + 助动词：bazkaldu **ohi** dugu, etorri **ohi** da。既不在前面也不在末尾。
+  explanation: 分词 + **ohi** + 助动词：bazkaldu **ohi** dugu, etorri **ohi** da。既不在前面也不在末尾。
 - id: ex-a2-et5-mc3
   type: multiple-choice
   prompt: 选择描述过去习惯的句子：
@@ -45,7 +45,7 @@ exercises:
   prompt: 我们通常在奶奶家吃饭 = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
-  explanation: 表示习惯的那个神奇小词，放在过去分词和助动词之间：bazkaldu **ohi** dugu。
+  explanation: 表示习惯的那个神奇小词，放在分词和助动词之间：bazkaldu **ohi** dugu。
 - id: ex-a2-et5-fb2
   type: fill-in-blank
   prompt: 以前我常抽烟，现在不抽，明天也不会抽：lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko。
@@ -60,7 +60,7 @@ exercises:
   - eu: egin ohi dut
     es: 我通常做
   - eu: bazkaldu ohi dugu
-    es: 我们通常吃
+    es: 我们通常吃午饭
   - eu: etorri ohi da
     es: 他/她通常来
   - eu: erre ohi nuen
@@ -104,7 +104,7 @@ exercises:
 
 ## "Ohi" — 巴斯克语中的“通常”
 
-> **过去分词 + ohi + 助动词**
+> **分词 + ohi + 助动词**
 
 | 中文 | 巴斯克语 |
 |---|---|
@@ -115,7 +115,7 @@ exercises:
 
 两点说明：
 
-1. **位置是固定的**：在过去分词和助动词之间。*Joan ohi naiz* ✓ — 绝不是 *ohi joan naiz*。
+1. **位置是固定的**：在分词和助动词之间。*Joan ohi naiz* ✓ — 绝不是 *ohi joan naiz*。
 2. 当**助动词为过去时**时，就得到“过去常常”的意思：*joan ohi nintzen* (过去常常去)。它和你已经学过的未完成时（*joaten nintzen*）非常相似 — *ohi* 更加强调习惯性。
 
 > **不用 "ohi" 可以吗？** 现在习惯时（*joaten naiz*）本身就表达习惯。*Ohi* 是一种更优雅的强调方式，常见于书面语和考试中。当你想让表达听起来更地道时，可以使用它：*Igandeetan hondartzara joan ohi gara.*

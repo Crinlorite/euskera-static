@@ -29,7 +29,7 @@ exercises:
     - "Beste kolore bat baduzue?"
     - "Poltsa bat nahi dut"
   answer: 1
-  explanation: "*Dirua itzuliko didazue?* = 你们把钱退给我吗？*Itzuli* 是本课的明星动词：既表示“归还”，也表示“返回”。注意：*Dirua itzuli nahi nuke* 则是“（我）想退钱”。"
+  explanation: "*Dirua itzuliko didazue?* = 你们把钱退给我吗？*Itzuli* 是本课的明星动词：既表示“归还”，也表示“返回”。注意：*Dirua itzuli nahi nuke* 则是“（我）想把钱退还（给你们）”。"
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: 要换货或退货，他们几乎总会向你要……
@@ -50,7 +50,7 @@ exercises:
   prompt: “我穿着小了；我想换一下” = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = 更换。*Geratzen zait* = 我穿着合身（NOR-NORI格：衣服对我来说）。'
+  explanation: '*Aldatu* = 更换。*Geratzen zait* = 我穿着……（NOR-NORI变位：衣服对我来说）。'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
@@ -85,7 +85,7 @@ exercises:
     es: 它有瑕疵
 ---
 
-从A1级别起你就已经会购物了。这节课是**商店购物的第二级**：试穿衣服、跟尺码作斗争，以及——最终大boss——轻松**换货或退货**。有两个老朋友在帮忙：后缀*-egi*（太……）和NOR-NORI格（*geratzen zait*）。
+从A1级别起你就已经会购物了。这节课是**商店购物的第二级**：试穿衣服、跟尺码作斗争，以及——最终大boss——轻松**换货或退货**。有两个老朋友在帮忙：后缀*-egi*（太……）和NOR-NORI变位（*geratzen zait*）。
 
 ## 在试衣间
 
@@ -108,7 +108,7 @@ exercises:
 >
 > *— Ez… **txikiegiak dira**. **42an baduzue**?*
 
-*Geratzen zait / zaizkizu* — 纯粹的NOR-NORI格：衣服（NOR）对我（NORI）来说很合身。复数形式是 *geratzen zaizkit*（它们对我来说很合身）。
+*Geratzen zait / zaizkizu* — 纯粹的NOR-NORI变位：衣服（NOR）对我（NORI）来说如何（合身、大了或小了）。复数形式是 *geratzen zaizkit*（它们对我来说……）。
 
 ## 换货与退货
 
@@ -132,7 +132,7 @@ exercises:
 >
 > *— Primeran, eskerrik asko.*
 
-注意这个连锁的NOR-NORI-NORK格：*itzuliko didazue*（你们将把它退给我），*itzuliko dizugu*（我们将把它退给你）。第03单元在现实生活中的应用。
+注意这个连锁的NOR-NORI-NORK变位：*itzuliko didazue*（你们将把它退给我），*itzuliko dizugu*（我们将把它退给你）。第03单元在现实生活中的应用。
 
 ## 折扣与价格（趣味复习）
 

@@ -18,7 +18,7 @@ exercises:
   - eu: logela
     es: 卧室
   - eu: komuna
-    es: 浴室
+    es: 卫生间
   - eu: egongela
     es: 客厅
   - eu: sarrera

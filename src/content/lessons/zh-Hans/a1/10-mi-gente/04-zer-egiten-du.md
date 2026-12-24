@@ -21,7 +21,7 @@ exercises:
     - "Ospitalea lan egiten du"
     - "Ospitalean lan egin du"
   answer: 0
-  explanation: "“Ospitalean” = 在医院（ospitale + 位格 -an），“lan egiten du” = 工作（第三人称）。"
+  explanation: "“Ospitalean” = 在医院（ospitale + 方位格 -an），“lan egiten du” = 工作（第三人称）。"
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: 住在潘普洛纳 = Iruñean ___ da。
@@ -104,7 +104,7 @@ exercises:
 | 职业 | *Bera **medikua da**.* —— 他/她是医生。 |
 | 工作 | *Bera**k ospitalean lan egiten du**.* —— 他/她在医院工作。 |
 
-## 表示工作地点的位格 `-(e)an`
+## 表示工作地点的方位格 `-(e)an`
 
 后缀 **`-(e)an`**（“在”）你在街区和居住那一单元已经认识了。这里你用它来说某人在哪里工作。
 

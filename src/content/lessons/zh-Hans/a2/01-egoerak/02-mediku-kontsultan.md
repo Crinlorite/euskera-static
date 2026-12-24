@@ -86,7 +86,7 @@ exercises:
 
 要表示“每 + 时间单位”，巴斯克语在时间名词后加后缀 **-ero**（如果以 *-a*、*-e* 或 *-i* 结尾则为 **-ro**）。如果前面有数字，则不用这个后缀，而说 *X orduan behin*（“每 X 小时一次”）：
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 每小时 | *orduero* |
 | 每两小时 | *bi orduan behin* |
@@ -111,7 +111,7 @@ exercises:
 
 用于回答你感觉如何：
 
-| 中文 | Euskera |
+| 中文 | 巴斯克语 |
 |---|---|
 | 我好点了 | *Hobeto nago* |
 | 我更糟了 | *Okerrago nago* |

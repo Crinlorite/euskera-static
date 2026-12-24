@@ -73,7 +73,7 @@ exercises:
   pairs:
     - { eu: "Joan nintzen", es: "我去了（一次）" }
     - { eu: "Joaten nintzen", es: "我过去常去（习惯）" }
-    - { eu: "Joan naiz", es: "我去了" }
+    - { eu: "Joan naiz", es: "我去过了" }
     - { eu: "Joaten ari nintzen", es: "我正在去的路上" }
     - { eu: "Bizi nintzen Bilbon", es: "我过去住在毕尔巴鄂" }
     - { eu: "Bilbora joan nintzen atzo", es: "我昨天去了毕尔巴鄂" }
