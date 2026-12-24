@@ -38,7 +38,7 @@ exercises:
   explanation: Entara residéncia s'utilize eth locatiu `-(e)n` ("en"). Donostia + -n = Donostian (era "a" finau se manten).
 - id: ex-05-nz-mc2
   type: multiple-choice
-  prompt: Quin ditzes "On vius?"
+  prompt: Com dides "On vius?"
   options:
   - Nongoa zara?
   - Non bizi zara?
@@ -60,18 +60,18 @@ exercises:
   - eu: Non bizi zara?
     es: On vius?
   - eu: Bilbon bizi naiz
-    es: Viu en Bilbao
+    es: Visqui en Bilbao
   - eu: Donostian bizi naiz
-    es: Viu en Donostia
+    es: Visqui en Donostia
   - eu: Madrilen bizi naiz
-    es: Viu en Madrid
+    es: Visqui en Madrid
 ---
 
 Aguesta leccion tracte dues qüestions que se confonen soent: **d'on ès** (origina) e **on vius** (residéncia actuau). En basc se bastissen damb sufixes diferenti.
 
 ## Origina: Nongoa zara? → ...koa naiz
 
-Entara origina, utilize **Nongoa zara?** e respon damb eth lòc + sufix **`-(e)ko`** (damb article: `-koa`):
+Entara origina, utiliza **Nongoa zara?** e respon damb eth lòc + sufix **`-(e)ko`** (damb article: `-koa`):
 
 | Lòc | Procedéncia |
 |---|---|
@@ -86,7 +86,7 @@ Entara origina, utilize **Nongoa zara?** e respon damb eth lòc + sufix **`-(e)k
 
 ## Residéncia: Non bizi zara? → ...n bizi naiz
 
-Entà saber on vius ara, utilize **Non bizi zara?** ("on vius?") + lòc damb locatiu **`-(e)n`**:
+Entà saber on vius ara, utiliza **Non bizi zara?** ("on vius?") + lòc damb locatiu **`-(e)n`**:
 
 | Lòc | Residéncia |
 |---|---|
@@ -95,7 +95,7 @@ Entà saber on vius ara, utilize **Non bizi zara?** ("on vius?") + lòc damb loc
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Es mots acabadi en `-a` organica (Donostia) mantien era `a`. Es mots acabadi en consonanta (Madril) intercauhen `-e-`.
+> Es mots acabadi en `-a` organica (Donostia) mantien era `a`. Es mots acabadi en consonanta (Madril) intercalen `-e-`.
 
 ## Es dues causes en ua conversacion
 
@@ -105,7 +105,7 @@ Entà saber on vius ara, utilize **Non bizi zara?** ("on vius?") + lòc damb loc
 >
 > — *Egoitz naiz. **Nongoa zara?*** — Sò Egoitz. D'on ès?
 >
-> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Sò de Pampalona, mès ara viu en Bilbao.
+> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Sò de Pampalona, mès ara visqui en Bilbao.
 
 ## Vocabulari util
 
@@ -113,4 +113,4 @@ Entà saber on vius ara, utilize **Non bizi zara?** ("on vius?") + lòc damb loc
 - **hiri** — ciutat
 - **herrialde** — territòri / província
 - **estatu** — estat / país
-- **norekin bizi zara?** — damb qui vius? → *Bakarrik bizi naiz* (viu solet) / *Gurasoekin bizi naiz* (viu damb es mèns pairs)
+- **norekin bizi zara?** — damb qui vius? → *Bakarrik bizi naiz* (visqui solet) / *Gurasoekin bizi naiz* (visqui damb es mèns pairs)

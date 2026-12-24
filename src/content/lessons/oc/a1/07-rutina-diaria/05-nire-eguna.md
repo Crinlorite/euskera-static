@@ -22,7 +22,7 @@ exercises:
   - Quina ora ei?
   - A quina ora te desvelhes?
   - Quan te gites?
-  - Qué desdejunes?
+  - Qué esdejoes?
   answer: 1
   explanation: '"Zer ordutan…?" = "a quina ora…?". Eth sufix "-tan" hè era foncion de "as (ores)".'
 - id: ex-05-ne-mc2
@@ -41,7 +41,7 @@ exercises:
   answers:
   - bederatzietan
   - Bederatzietan
-  explanation: 'Era ora "as X" se fòrme damb "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
+  explanation: 'Era ora "as X" se forme damb "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
 - id: ex-05-ne-fb2
   type: fill-in-blank
   prompt: Peth maitin vau ath trabalh = Goizean ___ joaten naiz.
@@ -73,22 +73,22 @@ exercises:
   - eu: lanera
     es: ath trabalh
   - eu: euskaltegira
-    es: ath euskaltegi (escòla d'euskera)
+    es: ath euskaltegi (escòla de basc)
   - eu: etxera
     es: tà casa
   - eu: ohera
     es: ath lieit
 ---
 
-Aguesta leçon amasse tot çò dera unitat: era ora, es moments deth dia, es vèrbs de rutina e era frequéncia. Er objectiu ei que pogues contar eth tòn dia complet en euskera deth principi ara fin.
+Aguesta leccion amasse tot çò dera unitat: era ora, es moments deth dia, es vèrbs de rutina e era frequéncia. Er objectiu ei que pogues contar eth tòn dia complet en basc deth principi ara fin.
 
-## Era pregunta clau: "Zer ordutan…?"
+## Era qüestion clau: "Zer ordutan…?"
 
-| Pregunta | Aranés |
+| Qüestion | Aranés |
 |---|---|
 | *Zer ordutan esnatzen zara?* | A quina ora te desvelhes? |
 | *Zer ordutan jaikitzen zara?* | A quina ora te lhèues? |
-| *Zer ordutan gosaltzen duzu?* | A quina ora desdejunes? |
+| *Zer ordutan gosaltzen duzu?* | A quina ora esdejoes? |
 | *Zer ordutan bazkaltzen duzu?* | A quina ora dines? |
 | *Zer ordutan ateratzen zara etxetik?* | A quina ora ges de casa? |
 | *Zer ordutan afaltzen duzu?* | A quina ora sopes? |
@@ -116,12 +116,12 @@ Entà respóner "as (ores)", pren era ora en plurau e cambia *-ak* per **-etan**
 
 ## Un dia complet — modèl
 
-Liei aguest exemple de tèxte e fixa-te en cossí s'enliacen totes es pèces:
+Liei aguest exemple de tèxte e fixa-te en cossí s'enlacen totes es pèces:
 
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Traduccion aproximada:
-> *Jo me desvelhi as sèt deth maitin. Me lhèui a plaser e vau ath banh. Me dochi, me vestissi e vau tara codina. Ena codina prepari eth desdejun e desdejuni tranquillament. Dempús gessi de casa e vau ath trabalh. As dues deth meddia dini. Pera tard, bèri còps vau ath cinèma; d'auti còps, estigui damb es amics. Pera net, sopi en casa, guardi era television e me giti as onze.*
+> *Jo me desvelhi as sèt deth maitin. Me lhèui a plaser e vau ath banh. Me dochi, me vestissi e vau tara codina. Ena codina prepari er esdejoar e esdejoi tranquillament. Dempús gessi de casa e vau ath trabalh. As dues deth meddia dini. Peth vrèspe, bèri còps vau ath cinèma; d'auti còps, estau damb es amics. Pera net, sopi en casa, guardi era television e me giti as onze.*
 
 ## Construís eth tòn
 
@@ -130,10 +130,10 @@ Seguís aguest modèl damb era tua informacion reau. Ei era melhor manèra de fi
 1. **A quina ora te desvelhes:** *Goizeko ___etan esnatzen naiz.*
 2. **Qué hès en lhèuar-te:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Cossí vas ath trabalh o a estudiar:** *... oinez / autoz / autobusez joaten naiz.*
-4. **Qué hès pera tard:** *Arratsaldean ...*
+4. **Qué hès peth vrèspe:** *Arratsaldean ...*
 5. **A quina ora sopes e te gites:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
 
-## Frases utiles entà enliaçar
+## Frases utiles entà enlaçar
 
 - *Lehenengo* — prumèr
 - *Gero / Ondoren* — dempús, après

@@ -59,15 +59,15 @@ exercises:
     - { eu: "kuadrilla", es: "grop d'amics" }
     - { eu: "kuadrillakide", es: "membre deth grop d'amics" }
     - { eu: "bikotekidea", es: "parelha" }
-    - { eu: "nire ondoko bizilaguna", es: "mèn/mia vesin/vesia de man" }
+    - { eu: "nire ondoko bizilaguna", es: "mèn/mia vesin/vesia de man costat" }
     - { eu: "gazteen kuadrilla", es: "eth grop d'amics des joeni" }
 ---
 
-En aguesta unitat mos centram ena gent que t'entorege: es **bizilagunak** (vesins), es **lagunak** (amics), es deth trabalh e es de classe. Er èuscar a paraules precises entà distinguir aguesti tipe de relacion, e fòrça compartissen eth sufixe **`-kide`** ("companh/membre").
+En aguesta unitat mos centram ena gent que t'entornege: es **bizilagunak** (vesins), es **lagunak** (amics), es deth trabalh e es de classe. Eth basc a paraules precises entà distinguir aguesti tipes de relacion, e fòrça compartissen eth sufixe **`-kide`** ("companh/membre").
 
 ## Es paraules clau
 
-| Èuscar | Aranés | De qué tipe de relacion |
+| Basc | Aranés | De qué tipe de relacion |
 |---|---|---|
 | *laguna* | amic/amiga | confidança personau |
 | *lagun mina* | amic/amiga intime/a | confidança maxima |
@@ -80,21 +80,21 @@ En aguesta unitat mos centram ena gent que t'entorege: es **bizilagunak** (vesin
 
 ## Eth sufixe -kide
 
-Fòrça productiu en èuscar. Signifique "membre / companh":
+Fòrça productiu en basc. Signifique "membre / companh":
 
 - **ikaskidea** = *ikas-* (estudiar) + *kide* → companh d'estudis
 - **lankidea** = *lan* (trabalh) + *kide* → companh de trabalh
 - **bikotekidea** = *bikote* (parelha) + *kide* → membre dera parelha
 - **bizikide** = *bizi* (víuer) + *kide* → convivent
-- **pisukidea** = *pisu* (pish) + *kide* → companh de pish
+- **pisukidea** = *pisu* (pis) + *kide* → companh de pis
 
-> S'un còp non tebrembes era paraula concreta, *X-kidea* foncione coma solucion d'emergéncia: "membre/companh deth grop X".
+> S'un còp non te brembes era paraula concreta, *X-kidea* foncione coma solucion d'emergéncia: "membre/companh deth grop X".
 
 ## Bizilaguna vs auzokidea
 
 Ambdús se tradusissen coma "vesin", mès i a un matís:
 
-- **bizilaguna** → qui viu en tòn madeish bastiment / portau. Eth ves ena ascensor, ena escala.
+- **bizilaguna** → qui viu en tòn madeish bastiment / portau. Lo ves en ascensor, ena escala.
 - **auzokidea** → vesin deth barri, en un sentit mès ample.
 
 Ena conversacion quotidiana se barregen, mès en contèxtes formaus (assemblades de comunitat, avisi en portau) sòl aparéisher **bizilaguna**.

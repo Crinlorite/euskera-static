@@ -20,7 +20,7 @@ exercises:
     - "Etorriko zara"
     - "Zatoz"
   answer: 3
-  explanation: "*Zatoz* ei era forma sintètica der imperatiu de *etorri* (vier) entà *zu*. Ei era forma naturau en òrdes e demanes."
+  explanation: "*Zatoz* ei era forma sintetica der imperatiu de *etorri* (vier) entà *zu*. Ei era forma naturau en òrdes e demanes."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" signifique…'
@@ -42,7 +42,7 @@ exercises:
   - eu: zatoz
     es: ven (tu)
   - eu: zatozte
-    es: vier (vosatri)
+    es: venetz (vosati)
   - eu: zoaz
     es: vè-te (tu)
   - eu: zoazte
@@ -107,11 +107,11 @@ Entà fòrça òrdes quotidianes, eth vèrb apareish ena sua forma de participi 
 
 > Aguesta ei era **forma mès utilizada** en aula, ena carrèra e en instruccions escrites. Servís tant entà *zu* coma entà *zuek*.
 
-## Fòrmes sintètiques (trinkoak): *zatoz*, *zoaz*
+## Formes sintetiques (trinkoak): *zatoz*, *zoaz*
 
-Quauqui vèrbs plan frequents an fòrmes sintètiques especifiques entar imperatiu. Aguestes son es que conven memorizar:
+Quauqui vèrbs plan frequents an formes sintetiques especifiques entar imperatiu. Aguestes son es que conven memorizar:
 
-| Vèrb | Tu (zu) | Vosatri (zuek) |
+| Vèrb | Tu (zu) | Vosati (zuek) |
 |---|---|---|
 | *etorri* (vier) | **Zatoz** | **Zatozte** |
 | *joan* (anar) | **Zoaz** | **Zoazte** |
@@ -124,7 +124,7 @@ Quauqui vèrbs plan frequents an fòrmes sintètiques especifiques entar imperat
 
 ## Imperatiu NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Quan das un òrde damb doble objècte ("dona-me açò", "ditz-li aquerò"), eth basc a fòrmes compactes plan utiles:
+Quan das un òrde damb doble objècte ("dona-me açò", "ditz-li aquerò"), eth basc a formes compactes plan utiles:
 
 | Aranés | Basc |
 |---|---|
@@ -135,11 +135,11 @@ Quan das un òrde damb doble objècte ("dona-me açò", "ditz-li aquerò"), eth 
 | Dona-mos | *Emaguzu* |
 | Donatz-me | *Emadazue* |
 
-Aguestes fòrmes son longues d'apréner; en A2 ne i a pro damb **emadazu / esadazu / emaiozu / esaiozu** e enténer que vien deth vèrb *eman* / *esan*.
+Aguestes formes son longues d'apréner; en A2 ne i a pro damb **emadazu / esadazu / emaiozu / esaiozu** e enténer que vien deth vèrb *eman* / *esan*.
 
 ## "Per favor" e suavizadors
 
-Er imperatiu en basc **non sone brusc** s'aherís bèra paraula de cortesia:
+Er imperatiu en basc **non sone brusc** s'ahig bèra paraula de cortesia:
 
 - *Mesedez* — per favor
 - *Ahal baduzu* — se pòdes
@@ -164,4 +164,4 @@ Er imperatiu ei era forma estandard en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nòta culturau:** en basc eth ton **autoritari** der imperatiu s'atenue damb era entonacion e eth contèxte, non tantes viatges damb perifrasis ("poderies..."). Acompanhar er òrde damb *mesedez* o damb un sorríder sòl èster pro. Se vòs quauquarren de mès cortés, demande en futur: *emango didazu...?* / *emango al didazu...?* (me des...?, me daràs...?).
+> **Nòta culturau:** en basc eth ton **autoritari** der imperatiu s'atenue damb era entonacion e eth contèxte, non tantes viatges damb perifrasis ("poderies..."). Acompanhar er òrde damb *mesedez* o damb un sorríder sòl èster pro. Se vòs quauquarren de mès cortés, demande en futur: *emango didazu...?* / *emango al didazu...?* (me das...?, me daràs...?).

@@ -33,10 +33,10 @@ exercises:
   explanation: '*Hobeto* = melhor. *Hobe* ei er adjectiu "melhor" e *hobeto* er advèrbi.'
 - id: ex-a2-eg2-fb1
   type: fill-in-blank
-  prompt: Voi demanar ora = Hitzordua eskatu nahi ___.
+  prompt: Vòi demanar ora = Hitzordua eskatu nahi ___.
   answers:
   - dut
-  explanation: '*Nahi izan* ei transitiu: pòrte *dut*. *Hitzordua eskatu nahi dut* — voi demanar ora.'
+  explanation: '*Nahi izan* ei transitiu: pòrte *dut*. *Hitzordua eskatu nahi dut* — vòi demanar ora.'
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
@@ -59,7 +59,7 @@ exercises:
   - eu: Zer duzu?
     es: Qué te passe?
   - eu: Noiztik?
-    es: De quando ençà?
+    es: De quan ençà?
   - eu: Min ematen dizu?
     es: Te hè mau?
   - eu: Hartu hau
@@ -80,7 +80,7 @@ Variants:
 
 - *Hitzordua emango didazu?* — Me pòt dar ora?
 - *Larrialdietara joan behar dut.* — È de besonh anar a urgéncies.
-- *Bihar goizerako badago tarterik?* — I a lòc entad ager deman?
+- *Bihar goizerako badago tarterik?* — I a lòc entà deman peth maitin?
 
 ## Frequéncia damb -**ero** / -**ro**
 
@@ -113,14 +113,14 @@ Entà respóner coma te tròbes:
 
 | Aranés | Basc |
 |---|---|
-| Estò melhor | *Hobeto nago* |
-| Estò pèger | *Okerrago nago* |
+| Estau melhor | *Hobeto nago* |
+| Estau pèger | *Okerrago nago* |
 | Parier | *Berdin nago* |
 | Fòrça melhor | *Askoz hobeto* |
 
 > **Nòta:** *hobe* (adjectiu) e *hobeto* (advèrbi) son irregulars. Non i a *\*onago* — eth comparatiu de *ona* ei *hobea*. Ac vederam en detalh ena unitat 4.
 
-## Dialòg modèle
+## Dialòg modèl
 
 > *— Egun on. **Zer duzu**?*
 >
@@ -136,11 +136,11 @@ Entà respóner coma te tròbes:
 
 ## Frases clau entà memorizar
 
-- *Hitzordua eskatu nahi dut.* — Voi demanar ora.
+- *Hitzordua eskatu nahi dut.* — Vòi demanar ora.
 - *Min handia daukat hemen.* — Me hè fòrça mau ací.
 - *Duela bi egun hasi zen.* — Comencèc hè dus dies.
 - *Errezeta emango dizut.* — Vos darè ua recepta.
 - *Errezetarik gabe saltzen al duzue?* — Ac venetz sense recepta?
-- *Bajan nago.* — Estò de baisha.
+- *Bajan nago.* — Estau de baisha.
 
 > **Nòta culturau:** Osakidetza (eth servici public de salut basc) a era sua pròpria terminologia bilingüa; fòrça formularis e cartèls apareishen en basc prumèr. Familiarizar-te damb paraules coma *anbulatorioa*, *larrialdiak* o *errezeta* t'oriente en quinsevolh centre.

@@ -128,7 +128,7 @@ Abantes de saber dar indicacions, as de besonh eth vocabulari basic entà parlar
 | *harategia* | carnisseria |
 | *arrandegia* | peisheria |
 | *fruta-denda* | fruteria |
-| *gozoki-denda* | botiga de chucherias |
+| *gozoki-denda* | botiga de golosines |
 | *merkatua* / *supermerkatua* | mercat / supermercat |
 | *jantzi-denda* | botiga de ròba |
 | *liburu-denda* | libreria |
@@ -173,4 +173,4 @@ Fixa-te en aguesti sufixes productius: apareishen un còp e un aute.
 - **-degi / -tegi** → variant damb era madeisha idèa: *gasolin·degi*, *okin·degi*.
 - **-etxe** ("casa") → *udal·etxe* (casa der ajuntament), *osasun·etxe* (casa dera salut), *jatetxe* (lòc de manjar).
 
-> **Nòta culturau:** en fòrça barris e pòbles bascos era **taberna** e era **plaça** son es punts de amassada per excelléncia, e eth **frontoia** (fronton) solet èster ath costat dera glèisa. Un *euskaltegi* ei justament era escòla a on aprenes aguesta lengua.
+> **Nòta culturau:** en fòrça barris e pòbles bascs era **taberna** e era **plaça** son es punts d'amassada per excelléncia, e eth **frontoia** (fronton) sòl èster ath costat dera glèisa. Un *euskaltegi* ei justament era escòla a on aprenes aguesta lengua.

@@ -52,7 +52,7 @@ I a dues manères igualment corrèctes de demandar eth nòm:
 
 - **Zein** = quin / qué (en qüestions d'eleccion)
 - **izena** = eth nòm (era `-a` finau ei er article "eth/era")
-- **zure** = eth tòn / era tòua
+- **zure** = eth tòn / era tua
 - **da** = ei
 
 ## Com respóner
@@ -62,4 +62,4 @@ As dues opcions, igualment valides:
 1. **Nire izena Egoitz da.** — "Eth mèn nòm ei Egoitz."
 2. **Egoitz naiz.** — "Sò Egoitz." (eth patron dera leccion anteriora)
 
-> Es possessius basics son *nire* (mèn), *zure* (tòn), *bere* (sòn). Es veirès fòrça còps mès endauant — comence a familiarizar-te damb eri ja.
+> Es possessius basics son *nire* (mèn), *zure* (tòn), *bere* (sòn). Es veiràs fòrça còps mès endauant — comença a familiarizar-te damb eri ja.

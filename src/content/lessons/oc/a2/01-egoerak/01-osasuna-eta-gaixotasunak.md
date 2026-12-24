@@ -30,7 +30,7 @@ exercises:
   - D'on vens?
   - Quan siguec?
   answer: 0
-  explanation: '*Zer duzu?* ei era qüestion classica deth metge entà daurir era consulta — literauments "qué as".'
+  explanation: '*Zer duzu?* ei era qüestion classica deth metge entà daurir era consulta — literaument "qué as".'
 - id: ex-a2-eg1-fb1
   type: fill-in-blank
   prompt: M'hè mau eth cap = Buruko ___ daukat.
@@ -97,18 +97,18 @@ exercises:
     es: era farmacia
 ---
 
-A2 te daurís era pòrta a parlar de coma te sentes fisicaments: quan estás malaut, qué te hè mau e qué t'a manat eth metge. Era estructura basica que ja coneishes de A1 (*mina daukat*) s'amplie damb vocabulari especific, professionaus sanitaris e dialògs de consulta.
+A2 te daurís era pòrta a parlar de coma te sentes fisicament: quan estás malaut, qué te hè mau e qué t'a manat eth metge. Era estructura basica que ja coneishes de A1 (*mina daukat*) s'amplie damb vocabulari especific, professionaus sanitaris e dialògs de consulta.
 
-## Com díder "estói malaut"
+## Com díder "estau malaut"
 
 En basc as diuèrses formes frequentes:
 
-- **Gaixorik nago.** — Estói malaut/a. (estat pontuau, damb *egon*)
-- **Ez nago ondo.** — Non estói ben.
+- **Gaixorik nago.** — Estau malaut/a. (estat pontuau, damb *egon*)
+- **Ez nago ondo.** — Non estau ben.
 - **Min hartu dut.** — M'èi hèit mau.
 - **Gaixotu egin naiz.** — M'èi metut malaut (vèrb intransitiu, *naiz*).
 
-> **Nòta gramaticau:** *gaixorik* pòrte eth sufix -**rik** (estat), ath laguens que *pozik* (content), *nekatuta*, *triste*. Recòrda: estat = *egon*.
+> **Nòta gramaticau:** *gaixorik* pòrte eth sufix -**rik** (estat), coma *pozik* (content), *nekatuta*, *triste*. Recòrda: estat = *egon*.
 
 ## Simptòmes — formula universau X **daukat**
 
@@ -120,7 +120,7 @@ Com en A1, es simptòmes se bastissen damb *eduki* (auer):
 | Èi tòs | *Eztula **daukat*** |
 | Èi un refredat | *Katarroa **daukat*** |
 | Èi grip | *Gripea **daukat*** |
-| Estói balandran/a | *Zorabiatuta nago* |
+| Estau balandran/a | *Zorabiatuta nago* |
 | Èi nausèes | *Goragalea **daukat*** |
 
 ## Mau: *mina*
@@ -133,7 +133,7 @@ Era **dolor** ei un substantiu en basc (*mina*) e se combine damb era part deth 
 |---|---|
 | M'hè mau eth cap | *Buruko mina daukat* |
 | M'hè mau era garganta | *Eztarriko mina daukat* |
-| M'hè mau era ventre | *Sabeleko mina daukat* |
+| M'hè mau eth ventre | *Sabeleko mina daukat* |
 | M'hèn mau es queishaus | *Hortzeko mina daukat* |
 | M'hè mau era esquia | *Bizkarreko mina daukat* |
 | M'hèn mau es pès | *Oinetako mina daukat* |
@@ -147,7 +147,7 @@ Ua auta forma fòrça frequenta, sustot quan quauquarren te hè mau "ara madeish
 | Aranés | Basc |
 |---|---|
 | Qué te passe? / Qué as? | *Zer duzu?* / *Zer gertatzen zaizu?* |
-| De quando ençà? | *Noiztik?* |
+| De quan ençà? | *Noiztik?* |
 | Te hè mau? | *Min ematen dizu?* |
 | Pren ua pastilha cada ueit ores | *Hartu pilula bat zortzi orduan behin* |
 | Repausa | *Hartu atseden* |

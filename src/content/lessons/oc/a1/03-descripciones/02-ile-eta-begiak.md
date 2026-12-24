@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ileg-mc1
   type: multiple-choice
-  prompt: Com se ditz "pelo negro" en basc?
+  prompt: Com se ditz "peu nere" en basc?
   options:
   - ile beltza
   - ile zuria
@@ -24,7 +24,7 @@ exercises:
   explanation: '*beltz* = nere; damb article *beltza*. Eth substantiu "ile" (peu) va abans.'
 - id: ex-ileg-mc2
   type: multiple-choice
-  prompt: Vòs díder "È es uelhs blaus". Quina ei era forma corrècta?
+  prompt: Vòs díder "È es uelhs blus". Quina ei era forma corrècta?
   options:
   - Begi urdina dut
   - Begi urdinak ditut
@@ -34,7 +34,7 @@ exercises:
   explanation: Es uelhs van en plurau ("begi urdinak") e per açò utilizam *ditut* (auer diuèrses causes), non *dut*.
 - id: ex-ileg-fb1
   type: fill-in-blank
-  prompt: Agui eth peu long = Ile luzea ___.
+  prompt: È eth peu long = Ile luzea ___.
   answers:
   - dut
   explanation: Tà "peu" (singular), forma de "ukan" = *dut*.
@@ -97,7 +97,7 @@ exercises:
   - eu: ile luzea
     es: peu long
   - eu: begi urdinak
-    es: uelhs blaus
+    es: uelhs blus
   - eu: begi marroiak
     es: uelhs marrons
   - eu: bizarduna
@@ -106,7 +106,7 @@ exercises:
     es: damb ulhères
 ---
 
-Tà descríuer eth peu e es uelhs en basc non s'utilize **izan** ("èster") coma en espanhòu ("soi moreno"), senon **ukan** ("auer"): *agui eth peu nere*, *agui es uelhs blus*.
+Tà descríuer eth peu e es uelhs en basc non s'utilize **izan** ("èster") coma en espanhòu ("sò moreno"), senon **ukan** ("auer"): *è eth peu nere*, *è es uelhs blus*.
 
 ## Peu: ile
 
@@ -126,7 +126,7 @@ Eth mot tà "peu" ei **ile** (damb article: *ilea*). Es adjectius van darrèr, e
 
 > Eth peu en basc se tracte coma **singular**, ath parièr qu'en espanhòu. Per açò s'utilize *dut* / *du* (non *ditut* / *ditu*).
 
-- *Ile beltza eta luzea **dut**.* — Agui eth peu nere e long.
+- *Ile beltza eta luzea **dut**.* — È eth peu nere e long.
 - *Maialenek ile kizkurra **du**.* — Maialen a eth peu risat.
 
 ## Uelhs: begiak
@@ -138,14 +138,14 @@ A diferéncia deth peu, "es uelhs" ei **plurau** (*begiak*). Per tant, es adject
 | *begi urdinak* | uelhs blus |
 | *begi marroiak* | uelhs marrons |
 | *begi berdeak* | uelhs verds |
-| *begi beltzak* | uelhs neres |
+| *begi beltzak* | uelhs neri |
 | *begi argiak* | uelhs clars |
 | *begi ilunak* | uelhs escurs |
 
-- *Begi urdinak **ditut**.* — Agui es uelhs blus.
+- *Begi urdinak **ditut**.* — È es uelhs blus.
 - *Mikelek begi marroiak **ditu**.* — Mikel a es uelhs marrons.
 
-## Auti trèti: eth sufix -dun
+## Auti trèts: eth sufix -dun
 
 Tà díder "que pòrte X" o "damb X", eth basc a un sufix fòrça productiu: **-duna** (singular) / **-dunak** (plurau). S'ahig ath substantiu e era persona passe a èster "eth des ulhères", "eth dera barba"...
 

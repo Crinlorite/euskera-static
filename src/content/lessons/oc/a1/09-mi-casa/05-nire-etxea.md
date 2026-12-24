@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-09-05-mc1
   type: multiple-choice
-  prompt: Entà demanar "Quantes abitacions a?" ditzes…
+  prompt: Entà demanar "Quantes abitacions a?" dides…
   options:
   - Non dago etxea?
   - Zenbat gela ditu?
@@ -70,7 +70,7 @@ exercises:
   - eu: lasaia
     es: tranquil/a
   - eu: zaratatsua
-    es: boirèr/a
+    es: bruient/a
   - eu: berria
     es: nau/a
   - eu: zaharra
@@ -91,7 +91,7 @@ exercises:
     es: Damb qui viues?
 ---
 
-Aguesta leccion intègre tot çò deth tème 9: es abitacions, es mòbles, es prètzhèts e damb qui viues. Er objectiu ei que pogues **descríuer era tua casa** en frases simples, coma se te demanèssen en classe o en ua conversacion informau.
+Aguesta leccion intègre tot çò deth tèma 9: es abitacions, es mòbles, es prètzhèts e damb qui viues. Er objectiu ei que pogues **descríuer era tua casa** en frases simples, coma se te demanèssen en classe o en ua conversacion informau.
 
 ## Es qüestions basiques
 
@@ -115,14 +115,14 @@ Aguesta leccion intègre tot çò deth tème 9: es abitacions, es mòbles, es pr
 | *berria* | naua |
 | *zaharra* | vielha |
 | *lasaia* | tranquila |
-| *zaratatsua* | boirèra |
+| *zaratatsua* | bruienta |
 | *erosoa* | comòda |
 | *garestia* | cara |
 | *merkea* | barata |
 
 > Recòrda eth patron **NOLAKOA da?** ja vist en autes unitats: era responsa pòrte er adjectiu + `-a` finau + vèrb *izan*. Ex.: *Nire etxea **handia da**.* — Era mia casa ei gran.
 
-## Un paragraf modèle
+## Un paragraf modèl
 
 Ací as un tèxte simple que descriu ua casa. Lig-lo en votz nauta e fixe-te enes patrons.
 
@@ -153,4 +153,4 @@ Bastís eth tòn pròpri paragraf en tot respóner en aguest orde:
 | *erdigunea* | centre (dera ciutat) |
 | *aldiriak* | periferia / dehòres |
 
-> **Conselh:** quan parles dera tua casa en classe, non ensages de tradusir cada detalh. Arrèsta-te damb frases cuertes e ben hèites. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* ei ua melhor descripcion qu'ua frasa longa plea d'errors.
+> **Conselh:** quan parles dera tua casa en classe, non ensages de tradusir cada detalh. Queda-te damb frases cuertes e ben hèites. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* ei ua melhor descripcion qu'ua frasa longa plea d'errors.

@@ -16,7 +16,7 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen platera" vò díder…'
   options:
-  - Postres
+  - Pòstres
   - Prumèr plat
   - Dusau plat
   - Beguda
@@ -24,14 +24,14 @@ exercises:
   explanation: '*Lehen platera* — prumèr plat. *Lehen* vò díder "prumèr".'
 - id: ex-menu-mc2
   type: multiple-choice
-  prompt: '"Postrea" en occitan ei…'
+  prompt: '"Postrea" en aranés ei…'
   options:
   - Beguda
   - Aperitiu
-  - Postres
+  - Pòstres
   - Plat principau
   answer: 2
-  explanation: '*Postrea* — pòstre. Era traduccion ei dirècta.'
+  explanation: '*Postrea* — pòstres. Era traduccion ei dirècta.'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: '"Menú deth dia" = Eguneko ___'
@@ -60,7 +60,7 @@ exercises:
   - eu: postrea
     es: pòstre
   - eu: edaria
-    es: beuenda
+    es: beguda
   - eu: entsalada
     es: ensalada
   - eu: zopa
@@ -91,7 +91,7 @@ exercises:
   - eu: bigarren platera
     es: dusau plat
   - eu: postrea
-    es: postres
+    es: pòstres
   - eu: edaria
     es: beguda
   - eu: eguneko menua
@@ -104,7 +104,7 @@ Saber liéger eth menú te daurís pòrtes. Ena màger part des jatetxeak veirà
 
 ## Es dues opcions entà minjar
 
-| Euskera | Aranés | Quan |
+| Basc | Aranés | Quan |
 |---|---|---|
 | *eguneko menua* | menú deth dia | prètz fixe, opcions limitades |
 | *karta* | carta | ara carta, causisses liurament |
@@ -115,13 +115,13 @@ Eth cambrèr acostume a preguntar:
 
 ## Es parts deth menú
 
-| Euskera | Aranés |
+| Basc | Aranés |
 |---|---|
 | *hasierakoak* | entrants / aperitius |
 | *lehen platera* | prumèr plat |
 | *bigarren platera* | dusau plat |
 | *postrea* | pòstre |
-| *edaria* | beuenda |
+| *edaria* | beguda |
 
 > *Lehen* = prumèr. *Bigarren* = dusau. *Postrea* ei un manlhèu clar e s'emplègue parièr.
 
@@ -149,21 +149,21 @@ Aciu se separe entre **arrainak** (peishi) e **haragiak** (carns):
 
 ## Postrea
 
-Pòstres classics enes jatetxeak bascos:
+Pòstres classics enes jatetxeak bascs:
 
 - *flana* — flam
 - *izozkia* — gelat
 - *sagar tarta* — tarta de poma
 - *mamia* — calhada
 - *arroz-esnea* — arrós damb lèit
-- *gazta eta intxaurrak* — hormatge damb anèths
+- *gazta eta intxaurrak* — hormatge damb esquilhòts
 
-## Edariak (beuendes)
+## Edariak (begudes)
 
-- *ardo beltza* — vin roi
-- *ardo gorria* — vin rosat o clarete
+- *ardo beltza* — vin nere
+- *ardo gorria* — vin rosat o claret
 - *ardo zuria* — vin blanc
-- *garagardoa* — cervesa
+- *garagardoa* — bièrra
 - *sagardoa* — sidra
 - *ura* — aigua
 - *kafea* — cafè

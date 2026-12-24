@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Kiloa zortzi eurotan dago" vò díder…'
   options:
-  - Eth quilo còste ueit èuros
-  - Eth quilo ei agotat
-  - Pese ueit quilos
-  - Agi ueit èuros
+  - Eth quilò còste ueit èuros
+  - Eth quilò ei agotat
+  - Pese ueit quilòs
+  - È ueit èuros
   answer: 0
   explanation: '"X eurotan dago" — "ei a X èuros" (prètz actiu ena botiga).'
 - id: ex-prec-fb1
@@ -41,7 +41,7 @@ exercises:
   explanation: '*Zenbat da?* ei era formula cuerta e fòrça frequenta entà "quant ei?" ara fin dera crompa.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: "\"Eth quilo ei a 5 èuros\" = Kiloa bost ___ dago."
+  prompt: "\"Eth quilò ei a 5 èuros\" = Kiloa bost ___ dago."
   answers: ["eurotan"]
   explanation: "Entàs prètzi \"a X èuros\" s'emplegue er inesiu sense article, pr'amor que pòrte un nombre dauant: *eurotan* (\"en èuros\")."
 - id: ex-prec-fc
@@ -52,9 +52,9 @@ exercises:
   - eu: Zenbat da?
     es: Quant ei? (en tot pagar)
   - eu: Zenbatean dago kiloa?
-    es: A quant ei eth quilo?
+    es: A quant ei eth quilò?
   - eu: Kiloa hamar eurotan dago
-    es: Eth quilo ei a 10 èuros
+    es: Eth quilò ei a 10 èuros
   - eu: X euro balio du
     es: Vau X èuros
   - eu: garestia
@@ -66,9 +66,9 @@ exercises:
   - eu: Merkea da
     es: Ei bon mercat
   - eu: txartela
-    es: carta
+    es: targeta
   - eu: Txartelaz ordain dezaket?
-    es: Pòdi pagar damb carta?
+    es: Pòdi pagar damb targeta?
   - eu: dirua
     es: sòs
   - eu: kanbioa
@@ -83,33 +83,33 @@ Tà anar a crompar que cau saber demandar eth prètz e enténer era responsa. En
 |---|---|---|
 | *Zenbat balio du?* | Quant vau? | en tot guardar un producte concrèt |
 | *Zenbat da?* | Quant ei? | ara fin, en tot pagar |
-| *Zenbatean dago kiloa?* | A quant ei eth quilo? | en tot demandar eth prètz per unitat |
+| *Zenbatean dago kiloa?* | A quant ei eth quilò? | en tot demandar eth prètz per unitat |
 
 `Zenbat` vò díder "quant/quanti". *Balio* ei "valer". *Du* ei era forma "a/he" deth vèrb *ukan*.
 
-## Responér damb eth prètz
+## Respóner damb eth prètz
 
 I a dues estructures frequentes:
 
 - **X euro balio du** — Vau X èuros.
    - *Botilak lau euro balio du.* → Era botelha vau 4 èuros.
-- **Kiloa X eurotan dago** — Eth quilo ei a X èuros.
-   - *Kiloa hamar eurotan dago.* → Eth quilo ei a 10 èuros.
+- **Kiloa X eurotan dago** — Eth quilò ei a X èuros.
+   - *Kiloa hamar eurotan dago.* → Eth quilò ei a 10 èuros.
 
 > *Eurotan* ei "en èuros" (inesiu sense article, peth nombre que pòrte dauant). Ena parla de cada dia tanben ei fòrça comun sentir simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
 
-## Se t'ac semble car o bon mercat
+## Se te semble car o bon mercat
 
 - **Garestia da** — Ei car.
 - **Merkea da** — Ei bon mercat.
 - **Hau garestia da!** — Açò ei car!
-- **Merkeak ere ez!** — Tampòc son bon mercat! (literaument: "ne bon mercat tan siquiera")
+- **Merkeak ere ez!** — Tampòc son bon mercat! (literaument: "ne sonque bon mercat")
 
 ## Pagar e eth retorn
 
 - **Zenbat da dena?** — Quant ei tot?
 - **Tori!** — Tè! (en tot dar es sòs, fòrça comun)
-- **Txartelaz ordain dezaket?** — Pòdi pagar damb carta?
+- **Txartelaz ordain dezaket?** — Pòdi pagar damb targeta?
 - **Hemen daukazu kanbioa.** — Aciu auetz eth retorn.
 
-> **Nòta culturau:** en fòrça botigues petites de quartièr eth pagament en efectiu seguís en tot èster çò d'abituau, atau que *txartelaz ordain dezaket?* ei ua qüestion utiau quan entres entà prumèr còp.
+> **Nòta culturau:** en fòrça botigues petites de quartièr eth pagament en efectiu seguís en tot èster çò d'abituau, atau que *txartelaz ordain dezaket?* ei ua qüestion util quan entres peth prumèr còp.

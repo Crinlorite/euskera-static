@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: "Com ditzes \"Trabalhe en espitau\"?"
+  prompt: "Com dides \"Trabalhe en espitau\"?"
   options:
     - "Ospitalean lan egiten du"
     - "Ospitalean lan egiten dut"
@@ -27,7 +27,7 @@ exercises:
   prompt: Viu en Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = viu (literaument: "ei viuents"). Tàra 1a persona serie "bizi naiz".'
+  explanation: '"Bizi da" = viu (literaument: "ei viuent"). Tàra 1a persona serie "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — en quina profession encaixe melhor?"
@@ -54,7 +54,7 @@ exercises:
   - eu: Non lan egiten du?
     es: On trabalhe?
   - eu: Bera medikua da
-    es: Eth/era ei mètge/messa
+    es: Eth/era ei mètge/metgessa
   - eu: Ospitalean lan egiten du
     es: Trabalhe en espitau
   - eu: Eskolan lan egiten du
@@ -81,9 +81,9 @@ exercises:
 
 Un còp sabes presentar a quauquarrés (*Hau X da*), eth pas següent naturau ei **condar qué hè aguesta persona**: on viu, on trabalhe, quanti ans a, com ei eth sòn dia a dia. Tota era conjugacion va ena **tresau persona**, atau qu'ací practicam aquerò.
 
-## Es preguntes
+## Es qüestions
 
-| Pregunta | Aranés |
+| Qüestion | Aranés |
 |---|---|
 | *Non bizi da?* | On viu? |
 | *Norekin bizi da?* | Damb qui viu? |
@@ -101,7 +101,7 @@ Combina çò aprés. Era estructura ei: **subjècte + complements + vèrb**.
 | Residéncia | *Bera **Iruñean bizi da**.* — Viu en Pamplona. |
 | Companhia | *Bera **bikotekidearekin bizi da**.* — Viu damb era sua parelha. |
 | Edat | *Bera**k hogeita hamar urte ditu**.* — A 30 ans. |
-| Profession | *Bera **medikua da**.* — Ei mètge/messa. |
+| Profession | *Bera **medikua da**.* — Ei mètge/metgessa. |
 | Trabalh | *Bera**k ospitalean lan egiten du**.* — Trabalhe en espitau. |
 
 ## Locatiu `-(e)an` tath lòc de trabalh
@@ -144,6 +144,6 @@ Entà descríuer çò que hè quauquarrés abitualment, repassa eth patron **`-t
 
 - *Goizean **lana hasten du** zortzietan.* — Comence eth trabalh as ueit.
 - *Eguerdian **etxean bazkaltzen du**.* — Ath meddia minge en casa.
-- *Arratsaldean **kirola egiten du**.* — Pera tarde hè espòrt.
+- *Arratsaldean **kirola egiten du**.* — Peth vrèspe hè espòrt.
 
 > Tath A1 te baste damb frases soltes; non cau encadenar era jornada completa. Se pòs díder tres causes clares d'un vesin, ja l'estàs presentant plan.

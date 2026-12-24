@@ -27,10 +27,10 @@ exercises:
   options:
   - Aué sò en Bilbao
   - Demà serè en Bilbao
-  - Ier sigueri en Bilbao
+  - Ager sigueri en Bilbao
   - È estat en Bilbao
   answer: 2
-  explanation: 'Atzo = ier. Egon nintzen = sigueri. Passat complet: hèt concrèt e barrat.'
+  explanation: 'Atzo = ager. Egon nintzen = sigueri. Passat complet: hèt concrèt e barrat.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
   prompt: Hè dos ans èrem vesins = Duela bi urte bizilagunak ___ .
@@ -65,7 +65,7 @@ exercises:
   - eu: zeuden
     es: èren (sintetic)
   - eu: atzo
-    es: ier
+    es: ager
   - eu: bart
     es: anet
   - eu: joan den astean
@@ -78,13 +78,13 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Atzo etxean nintzen
-    es: Ger estèri/èri en casa
+    es: Ager estèri/èri en casa
   - eu: Joan den astean Donostian
     es: Era setmana passada en Sant Sebastian
   - eu: Ikasleak ginen
     es: Èrem estudiants
   - eu: Bart pozik nengoen
-    es: Ger ath ser èri content
+    es: Ager ath ser èri content
   - eu: Zergatik zineten han?
     es: Perqué èretz alà?
   - eu: Duela urtebete
@@ -110,7 +110,7 @@ Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passa
 
 ## Passat de *egon* (èster) — sintetic
 
-*Egon* a formes sintetiches en passat, parallèles ath present *nago/zaude/dago...*:
+*Egon* a formes sintetiques en passat, parallèles ath present *nago/zaude/dago...*:
 
 | Pronom | Passat | Aranés |
 |---|---|---|
@@ -121,7 +121,7 @@ Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passa
 | zuek | **zeundeten** | èretz |
 | haiek | **zeuden** | èren |
 
-> Atencion: *nengoen* ei "èri" (com o a on èri en aqueth moment). Entà "sigueri" (hèt barrat) s'emplegue eth participi + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ièr èri en casa e eth telefòn sonèc) / *Atzo egun osoan etxean **egon nintzen*** (ièr sigueri en casa tot eth dia).
+> Atencion: *nengoen* ei "èri" (com o a on èri en aqueth moment). Entà "sigueri" (hèt barrat) s'emplegue eth participi + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ager èri en casa e eth telefòn sonèc) / *Atzo egun osoan etxean **egon nintzen*** (ager sigueri en casa tot eth dia).
 
 ## Distincion: *izan* en passat vs *egon* en passat
 
@@ -136,9 +136,9 @@ Entà que era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 
 | Aranés | Basc |
 |---|---|
-| Ier | *Atzo* |
+| Ager | *Atzo* |
 | Anet | *Bart* |
-| Abans-d'ier | *Herenegun* |
+| Abans-d'ager | *Herenegun* |
 | Era setmana passada | *Joan den astean* / *Aurreko astean* |
 | Eth mes passat | *Joan den hilean* |
 | Er an passat | *Joan den urtean* / *Iaz* |
@@ -149,7 +149,7 @@ Entà que era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 
 ## Patrons tipics
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ier sigueri en casa tot eth maitin.
+> *Atzo ni etxean **nintzen** goiz osoan.* — Ager sigueri en casa tot eth maitin.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — Er an passat Garazi ère en França.
 >
@@ -163,7 +163,7 @@ Entà que era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 
 Igual qu'en present: **ez** deuant deth vèrb.
 
-> *Atzo ez nintzen lanean egon.* — Ier non sigueri en trabalh.
+> *Atzo ez nintzen lanean egon.* — Ager non sigueri en trabalh.
 >
 > *Ainara ez zegoen pozik orduan.* — Ainara non ère contenta alavetz.
 >
@@ -173,4 +173,4 @@ Igual qu'en present: **ez** deuant deth vèrb.
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **Nòta:** en aguest passatge conviven *zen* (ère), *zegoen* (ère) e autes formes que veiram enes pròplèus leccions. Aguest ei eth còr dera unitat 2: hilvanar formes de passat entà narrar.
+> **Nòta:** en aguest passatge conviven *zen* (ère), *zegoen* (ère) e autes formes que veiram enes pròplèus leccions. Aguest ei eth còr dera unitat 2: enfilar formes de passat entà narrar.

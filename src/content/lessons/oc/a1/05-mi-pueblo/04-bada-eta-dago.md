@@ -27,7 +27,7 @@ exercises:
   type: multiple-choice
   prompt: '"Ez dago supermerkaturik" signifique…'
   options:
-  - Non soi en supermercat
+  - Non sò en supermercat
   - Eth supermercat non i ei
   - Non i a supermercat
   - Vau ath supermercat
@@ -40,7 +40,7 @@ exercises:
   explanation: "\"Badago\" = \"bai dago\" fusionadi: responsa afirmatiua tipica a \"ba al dago…?\". Tanben valen \"badaude\" (se son diuèrsi) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
-  prompt: 'Negacion: Ací non i a paneteria = Hemen ez dago okindegi___.'
+  prompt: 'Negacion: Ací non i a forn de pan = Hemen ez dago okindegi___.'
   answers:
   - rik
 - id: ex-bd-mc3
@@ -52,7 +52,7 @@ exercises:
     - "dago ei present, badago ei passat"
     - "badago ei sonque plurau"
   answer: 0
-  explanation: "\"Dago\" ei era forma neutra \"ei\". \"Ba-\" ei un \"òc\" apegat ath vèrb; per açò apareish en qüestions d'òc o non (Ba al dago?) e en responsas afirmatiues (Bai, badago), tan frequentes en díder se i a quauquarren."
+  explanation: "\"Dago\" ei era forma neutra \"ei\". \"Ba-\" ei un \"òc\" apegat ath vèrb; per açò apareish en qüestions d'òc o non (Ba al dago?) e en responses afirmatiues (Bai, badago), tan frequentes en díder se i a quauquarren."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -91,14 +91,14 @@ exercises:
     es: A on ei eth bar?
 ---
 
-En aranés utilizam dus vèrbs diferents, "aver" e "èster", entà dues idèes: **existir** ("i a ua farmàcia en quartièr?") e **trobàr-se** ("era farmàcia ei ena carrèra Major"). Eth basc emplegue eth madeish vèrb, *egon*, entà eres dues, mès les desseparèc fòrça clarament pera forma dera frasa, e ei quauquarren que conven fixar lèu.
+En aranés utilizam dus vèrbs diferents, "aver" e "èster", entà dues idèes: **existir** ("i a ua farmàcia en quartièr?") e **trobar-se** ("era farmàcia ei ena carrèra Major"). Eth basc emplegue eth madeish vèrb, *egon*, entà ambdues, mès les distinguís fòrça clarament pera forma dera frasa, e ei quauquarren que conven fixar lèu.
 
 ## Existir vs èster
 
 | Idèa | Modèl en basc | Exemple |
 |---|---|---|
 | **Existir** ("i a") | **bada(go)** + substantiu (en partitiu en demanar; damb *bat* o un nombre en afirmar) | *Auzoan **badago** tabernarik?* — I a bèth bar en quartièr? |
-| **Èster** (trobàr-se) | substantiu concrèt + lòc + **dago** | *Taberna kalean **dago***. — Eth bar ei ena carrèra. |
+| **Èster** (trobar-se) | substantiu concrèt + lòc + **dago** | *Taberna kalean **dago***. — Eth bar ei ena carrèra. |
 
 Quan demandes se quauquarren **existís** (non pas a on ei, senon se n'i a), utilize eth modèl damb **bada(go)**.
 
@@ -141,9 +141,9 @@ Entà díder **"non i a"** utilizam eth partitiu **`-rik`** sus eth substantiu:
 
 ## Quan ja sabes qu'existís — demanda pera localizacion
 
-Un còp que te confirmen qu'existís, çò naturau ei demandar **a on ei**, e alavetz cambies ath modèl dera leçon anteriora:
+Un còp que te confirmen qu'existís, çò naturau ei demandar **a on ei**, e alavetz cambies ath modèl dera leccion anteriora:
 
-> — *Ba al dago kutxazain automatikorik herrian?* — I a un caissèr automatic en pòble?
+> — *Ba al dago kutxazain automatikorik herrian?* — I a un caishièr automatic en pòble?
 >
 > — *Bai, badago.* — Òc, i a.
 >
@@ -165,4 +165,4 @@ Un còp que te confirmen qu'existís, çò naturau ei demandar **a on ei**, e al
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Tric mnemotecnic:** entà *existir* pensa "**ba**" (un "òc" apegat ath vèrb: *badago* = "òc, i a") + dago/daude. Entà *èster* pensa sonque en *dago*/*daude* normaus. E eth `-rik` apareish en demanar e en negar, tostemp damb eth vèrb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar s'emplegue *bat* o un nombre (*taberna bat badago*).
+> **Truc mnemotecnic:** entà *existir* pensa "**ba**" (un "òc" apegat ath vèrb: *badago* = "òc, i a") + dago/daude. Entà *èster* pensa sonque en *dago*/*daude* normaus. E eth `-rik` apareish en demanar e en negar, tostemp damb eth vèrb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar s'emplegue *bat* o un nombre (*taberna bat badago*).

@@ -29,7 +29,7 @@ exercises:
     - "Beste kolore bat baduzue?"
     - "Poltsa bat nahi dut"
   answer: 1
-  explanation: "*Dirua itzuliko didazue?* = me tornatz es sòs? *Itzuli* ei eth vèrb estela dera leccion: tornar (devolver) E tornar (volver). Atencion: *Dirua itzuli nahi nuke* serie \"(jo) volerí tornar es sòs\"."
+  explanation: "*Dirua itzuliko didazue?* = me tornatz es sòs? *Itzuli* ei eth vèrb estela dera leccion: tornar (render) E tornar (arribar un aute còp). Atencion: *Dirua itzuli nahi nuke* serie \"(jo) volerie tornar es sòs\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Entà escambiar o tornar quauquarren, quasi tostemp te demanaràn…
@@ -44,10 +44,10 @@ exercises:
   type: fill-in-blank
   prompt: "Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba"]
-  explanation: "*Probatu* = emprovar(-se). Damb ahalera: probatu **ditzaket** o, damb era arraïc, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
+  explanation: "*Probatu* = emprovar(-se). Damb ahalera: probatu **ditzaket** o, damb era arraïtz, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Me va petit; lo vòli escambiar = txikia geratzen zait; ___ nahi dut.
+  prompt: Me va petit; lo vòi escambiar = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
   explanation: '*Aldatu* = escambiar. *Geratzen zait* = me va (NOR-NORI: era peça de ròba A JO).'
@@ -80,7 +80,7 @@ exercises:
   - eu: Aldatu nahi nuke
     es: Lo volerie escambiar
   - eu: Tiketa badaukazu?
-    es: A eth tiquet?
+    es: Auetz eth tiquet?
   - eu: Akats bat dauka
     es: A un defècte
 ---
@@ -114,8 +114,8 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 
 | Aranés | Basc |
 |---|---|
-| Lo vòli escambiar | *Aldatu nahi dut* |
-| Lo vòli tornar | *Itzuli nahi dut* |
+| Lo vòi escambiar | *Aldatu nahi dut* |
+| Lo vòi tornar | *Itzuli nahi dut* |
 | Me tornaratz es sòs? | *Dirua itzuliko didazue?* |
 | Eth tiquet | *tiketa* |
 | A un defècte | *Akats bat dauka* |
@@ -140,7 +140,7 @@ Fixa-te en NOR-NORI-NORK encadenat: *itzuliko didazue* (me'l tornaratz), *itzuli
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Damb eth descompte, sonque 19,95 €.
 >
-> *Bi erosita, **hirugarrena doan**.* — En comprar-ne dus, eth tresau a gratis.
+> *Bi erosita, **hirugarrena doan**.* — En comprar-ne dus, eth tresau de franc.
 
 ## Eth resumit de pòcha
 

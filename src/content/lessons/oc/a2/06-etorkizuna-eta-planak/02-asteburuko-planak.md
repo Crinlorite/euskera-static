@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Etzi" signifique…'
   options:
-  - Abans-d'ièr
+  - Abans-d'ager
   - Anueit
   - Passat deman
   - Er an passat
   answer: 2
-  explanation: Era parelha deth passat *herenegun* (abans-d'ièr) ei *etzi* (passat deman). Bihar → etzi, coma atzo → herenegun.
+  explanation: Era parelha deth passat *herenegun* (abans-d'ager) ei *etzi* (passat deman). Bihar → etzi, coma atzo → herenegun.
 - id: ex-a2-et2-mc2
   type: multiple-choice
   prompt: Quina exprimís ua INTENCION (non un hèt segur)?
@@ -43,7 +43,7 @@ exercises:
   explanation: '*Datorren* (que ven) marque eth futur: datorren astean/hilean/urtean. *Joan den astean* ei just eth contrari: era setmana passada.'
 - id: ex-a2-et2-fb1
   type: fill-in-blank
-  prompt: Qué haràs aguest fin de setmana? = Zer ___ duzu asteburu honetan?
+  prompt: Qué haràs aguesta fin de setmana? = Zer ___ duzu asteburu honetan?
   answers:
   - egingo
   explanation: 'ERA qüestion estela des plans: *Zer egingo duzu?* — egin + -go + duzu.'
@@ -73,7 +73,7 @@ exercises:
   - eu: aurten
     es: enguan
   - eu: asteburuan
-    es: eth fin de setmana
+    es: era fin de setmana
   - eu: oporretan
     es: de vacances
   - eu: asmoa dut
@@ -88,11 +88,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: atzo
-    es: ger (passat)
+    es: ager (passat)
   - eu: bihar
     es: deman (futur)
   - eu: herenegun
-    es: abans-de-ger
+    es: abans-d'ager
   - eu: etzi
     es: depús deman
   - eu: joan den astean
@@ -110,18 +110,18 @@ Ja sabs bastir eth futur. Ara tòque **emplega'c entad aquerò que servís de ve
 | Deman | *bihar* |
 | Passat deman | *etzi* |
 | Aguest vrèspe / aguesta net | *gaur arratsaldean / gaur gauean* |
-| Eth fin de setmana | *asteburuan* |
+| Era fin de setmana | *asteburuan* |
 | Era setmana que ven | *datorren astean* |
 | Eth mes que ven | *datorren hilean* |
 | Er an que ven | *datorren urtean* |
 | Lèu | *laster* |
 | De vacances | *oporretan* |
 
-> **Simetria utila:** *atzo ↔ bihar* (ièr ↔ deman) e *herenegun ↔ etzi* (abans-d'ièr ↔ passat deman). *Joan den astean* (era setmana passada, era que se n'anèc) ↔ *datorren astean* (era que ven). Eth basc ac ditz literaument: **joan** = anar-se'n, **etorri (dator)** = vier.
+> **Simetria utila:** *atzo ↔ bihar* (ager ↔ deman) e *herenegun ↔ etzi* (abans-d'ager ↔ passat deman). *Joan den astean* (era setmana passada, era que se n'anèc) ↔ *datorren astean* (era que ven). Eth basc ac ditz literaument: **joan** = anar-se'n, **etorri (dator)** = vier.
 
 ## Era qüestion estela
 
-> ***Zer egingo duzu** asteburuan?* — Qué haràs eth fin de setmana?
+> ***Zer egingo duzu** asteburuan?* — Qué haràs era fin de setmana?
 
 E es sues responsates tipiques:
 
@@ -144,7 +144,7 @@ Era estructura comuna: **vèrb + -t(z)eko + substantiu (asmoa/gogoa)**. Damb ç�
 
 > *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — Er an que ven è intencion de presentar-me a un examen de basc.
 >
-> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — Enguan non preneram vacances; estauviarem e eth pròplèu ostiu coneisheram Grècia.
+> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — Enguan non preneram vacances; estauviaram e eth pròplèu ostiu coneisheram Grècia.
 >
 > *Laster **jakingo dugu** emaitza.* — Lèu saberam eth resultat.
 

@@ -42,7 +42,7 @@ exercises:
   explanation: '*NANa* (Nortasun Agiri Nazionala) = eth DNI. Era rèsta ei entara maleta dera unitat anteriora 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
-  prompt: Voi demanar un rendètz-vos = ___ eskatu nahi dut.
+  prompt: Vòi demanar un rendètz-vos = ___ eskatu nahi dut.
   answers:
   - hitzordua
   explanation: '*Hitzordua eskatu* = demanar un rendètz-vos. Tanben ac sentiràs coma *txanda eskatu* (demanar torn).'
@@ -122,7 +122,7 @@ Eth patron finau dera vida adulta: **era papièra**. Respira: damb dètz paraule
 
 > ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Cau demanar un rendètz-vos abans, ena web o per telefòn.
 >
-> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — È un rendètz-vos entà aué, a onze ores, entad eth padron.
+> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — È un rendètz-vos entà aué, as onze ores, entath padron.
 
 ## Ena finestrèla
 
@@ -142,7 +142,7 @@ Eth patron finau dera vida adulta: **era papièra**. Respira: damb dètz paraule
 
 > ***Zer agiri ekarri behar ditut**?* — Quini documents è de portar?
 >
-> ***Noiz arte** daukat epea?* — D'ençà quan è de termini?
+> ***Noiz arte** daukat epea?* — Enquià quan è de termini?
 >
 > ***Nork sinatu behar du**?* — Qui a de signar?
 

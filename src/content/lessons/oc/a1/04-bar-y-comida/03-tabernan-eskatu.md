@@ -34,10 +34,10 @@ exercises:
   explanation: '*Kafe bat, mesedez* — "Un cafè, per favor". Eth substantiu pèrd era `-a` en anar damb *bat*.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '"Preneré un talhat" = Ebakia ___ ___.'
+  prompt: '"Prenerè un talhat" = Ebakia ___ ___.'
   answers:
   - hartuko dut
-  explanation: '*hartuko dut* = "preneré". Ei ua manèra fòrça comuna de comandar.'
+  explanation: '*hartuko dut* = "prenerè". Ei ua manèra fòrça comuna de comandar.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Vòs cafè?" = ___ ___ kafea?'
@@ -52,7 +52,7 @@ exercises:
   - eu: eskerrik asko
     es: fòrça gràcies
   - eu: ez horregatik
-    es: de arren
+    es: d'arren
   - eu: Zer nahi duzu?
     es: Qué vòs?
   - eu: Nahi duzu kafea?
@@ -60,7 +60,7 @@ exercises:
   - eu: Kafe bat mesedez
     es: Un cafè, per favor
   - eu: Hartuko dut...
-    es: Preneré...
+    es: Prenerè...
   - eu: Niretzat...
     es: Tà jo...
   - eu: Beste bat mesedez
@@ -79,11 +79,11 @@ exercises:
   - eu: eskerrik asko
     es: fòrça gràcies
   - eu: ez horregatik
-    es: de arren
+    es: d'arren
   - eu: Nahi duzu...?
     es: Vòs...?
   - eu: Hartuko dut
-    es: Preneré
+    es: Prenerè
   - eu: Aizu!
     es: Escotatz!
   - eu: Niretzat
@@ -98,7 +98,7 @@ Comandar en bar ei ua des causes mès utiles que saberàs díder en basc. Era fo
 
 > *Kafe bat, mesedez.* — Un cafè, per favor.
 
-Açò te resolc eth 80% des situacions. Fixa-te en dues causes:
+Açò te resòlv eth 80% des situacions. Fixa-te en dues causes:
 
 1. Eth substantiu pèrd era `-a` finau quan va damb **bat**: *kafea* → *kafe bat*. Se era `-a` ei part deth mot e non er article (*gazta*, *tortilla*), se quede: *gazta bat*, *tortilla bat*.
 2. **mesedez** se place ath finau, separat per ua pausa.
@@ -115,14 +115,14 @@ Açò te resolc eth 80% des situacions. Fixa-te en dues causes:
 
 Tà sonar un shinhau mès naturau e mens "robòt", i a d'autes manères igualment corrèctes:
 
-- **Hartuko dut...** — *Preneré...* (literaument: "preneré"). Fòrça emplegat.
-  - *Ebakia hartuko dut.* — Preneré un talhat.
-  - *Garagardo bat hartuko dut.* — Preneré ua cervesa.
+- **Hartuko dut...** — *Prenerè...* (literaument: "prenerè"). Fòrça emplegat.
+  - *Ebakia hartuko dut.* — Prenerè un talhat.
+  - *Garagardo bat hartuko dut.* — Prenerè ua bièrra.
 - **Niretzat...** — *Tà jo...* (quan ètz a comandar diuèrses persones).
   - *Niretzat kafe hutsa, mesedez.* — Tà jo un cafè solet, per favor.
 - **Nahi dut...** — *Vòi...* (mès dirècte, en bèri contèxtes pòt sonar brusc; melhor *hartuko dut*).
 
-## Aufir e acceptar
+## Aufrir e acceptar
 
 Quan bèth un t'aufrís quauquarren:
 
@@ -130,7 +130,7 @@ Quan bèth un t'aufrís quauquarren:
 - **Bai, mesedez.** — Òc, per favor.
 - **Ez, eskerrik asko.** — Non, gràcies.
 - **Beste bat?** — Un aute?
-- **Bai, beste bat hartuko dut.** — Òc, ne preneré un aute.
+- **Bai, beste bat hartuko dut.** — Òc, ne prenerè un aute.
 
 ## Cridar eth cambrèr
 
@@ -143,18 +143,18 @@ En basc, eth "escota / escotatz" tipic tà cridar era atencion ei **Aizu!** (inf
 - *Oso ona dago.* — Ei fòrça bon.
 - *Goxoa da.* — Ei gostós / saborós.
 - *Eskerrik asko!* — Fòrça gràcies!
-- *Ez horregatik.* — De arren.
+- *Ez horregatik.* — D'arren.
 
 ## Mini-dialòg de bar
 
 > — *Kaixo! Zer nahi duzu?* — Adiu, qué vòs?
 >
-> — *Kafesnea hartuko dut, mesedez.* — Preneré un cafè damb lèt, per favor.
+> — *Kafesnea hartuko dut, mesedez.* — Prenerè un cafè damb lèt, per favor.
 >
 > — *Eta jateko? Ogitarteko bat?* — E tà minjar? Un entrepan?
 >
 > — *Ez, eskerrik asko. Kafea bakarrik.* — Non, gràcies. Sonque eth cafè.
 >
-> — *Ederki!* — Suber!
+> — *Ederki!* — Super!
 
-> **Nòta culturau:** en ua taverna basca, çò normau ei comandar ena barra, béuer de pè e parlar fòrt. *Mesedez* e *eskerrik asko* son basics mès non obligatòris en cada frasa — ath contrari de çò que poderies pensar, non se considère maeducat un "*ebakia*" sec, tostemps qu'eth ton seja cordiau.
+> **Nòta culturau:** en ua tavèrna basca, çò normau ei comandar ena barra, béuer de pè e parlar fòrt. *Mesedez* e *eskerrik asko* son basics mès non obligatòris en cada frasa — ath contrari de çò que poderies pensar, non se considère maueducat un "*ebakia*" sec, tostemps qu'eth ton seja cordiau.

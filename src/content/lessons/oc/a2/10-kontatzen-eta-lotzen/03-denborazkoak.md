@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondoren* (o *eta gero*) darrèr deth participi = dempús de: bazkaldu ondoren = dempús de dinar. Eth contrari: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
-  prompt: 'Trèa era frasa corrècta entà "abans de sortir de casa, apaga es lums":'
+  prompt: 'Tria era frasa corrècta entà "abans de sortir de casa, apaga es lums":'
   options:
   - Etxetik atera ondoren, itzali argiak
   - Etxetik ateratzen zarenean ez itzali
@@ -45,7 +45,7 @@ exercises:
   prompt: Quan plou, liegi en casa = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
-  explanation: 'Present + -nean: egiten du → egiten du**enean** (quan plou). Eth -n d''anit + -ean d''aué: es pèces encaixen.'
+  explanation: 'Present + -nean: egiten du → egiten du**enean** (quan plou). Eth -n d''ager + -ean d''aué: es pèces encaishen.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Dempús de sopar, sortim a passejar = afaldu ___, paseatzera ateratzen gara."
@@ -82,9 +82,9 @@ exercises:
   type: match-pairs
   pairs:
   - eu: gosaldu aurretik
-    es: abans de dejunar
+    es: abans d'esdejoar
   - eu: gosaldu ondoren
-    es: dempús de dejunar
+    es: dempús d'esdejoar
   - eu: gosaltzen dudanean
     es: quan esdejoi
   - eu: gosaltzen ari naizen bitartean
@@ -95,11 +95,11 @@ exercises:
     es: sense esdejoar
 ---
 
-Es tues frases ja saben QUÉ passèc; aguesta leccion les ensenhe a díder **QUAN** damb precision de relotgèr: *quan arribèri*, *abans de sortir*, *dempús de dinar*, *mentre dormies*. Tres pèces e es combinacions gessen suenles.
+Es tues frases ja saben QUÉ passèc; aguesta leccion les ensenhe a díder **QUAN** damb precision de relotgèr: *quan arribèri*, *abans de sortir*, *dempús de dinar*, *mentre dormies*. Tres pèces e es combinacions gessen soletes.
 
 ## Pèça 1: -NEAN (quan)
 
-Se monte sus eth **-n** qu'aprengueres anit enes zehar-galderak (ves coma encaixe tot?):
+Se monte sus eth **-n** qu'aprengueres ager enes zehar-galderak (ves coma encaishe tot?):
 
 | Dirècta | Damb "quan" |
 |---|---|
@@ -132,9 +132,9 @@ Se monte sus eth **-n** qu'aprengueres anit enes zehar-galderak (ves coma encaix
 
 ## Eth bonus: BITARTEAN (mentre)
 
-> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mentre er mainatge dòrm, es grands prenen cafè.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mentre eth mainatge dòrm, es grands prenen cafè.
 >
-> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mentre te prepares, jo voi trèient era veitura.
+> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mentre te prepares, jo vau trèient era veitura.
 
 ## Era rotina, ara damb costures
 

@@ -74,14 +74,14 @@ exercises:
   - eu: Oso goxoa zegoen
     es: Ère fòrça bon
   - eu: Hurrengora arte!
-    es: Dètz ara pròplèu!
+    es: Enquia era pròplèu!
 - id: ex-laf-mp
   type: match-pairs
   pairs:
   - eu: Hasteko
     es: Entà començar
   - eu: Bigarrenerako
-    es: De segon
+    es: De dusau
   - eu: Postrerako
     es: De pòstres
   - eu: Edateko
@@ -96,7 +96,7 @@ Ja as totes es pèces: tipes de restaurant, menú, demanar, pagar. Anam a integr
 
 ## 1. Quedar entà sopar
 
-> — *Aizue, ostiralean afaltzera joango gara?* — Olá, anam a sopar eth diuendres?
+> — *Aizue, ostiralean afaltzera joango gara?* — Escotatz, anam a sopar eth diuendres?
 >
 > — *Bai, ideia ona!* — Òc, bona idèa!
 >
@@ -158,10 +158,10 @@ Demanar, ja damb totes es pèces:
 | Basc | Aranés |
 |---|---|
 | *Oso goxoa zegoen!* | Ère fòrça bon! |
-| *Hau betekada!* | Quin hartèra! |
+| *Hau betekada!* | Quina hartèra! |
 | *Beste botila bat ardo, mesedez.* | Ua auta botelha de vin, se vos platz. |
 | *Postrerako, izozkia hartuko dut.* | De pòstres, prenerè un gelat. |
-| *Nik ez dut postrerik nahi.* | Jo non voi pòstres. |
+| *Nik ez dut postrerik nahi.* | Jo non vòi pòstres. |
 
 ## 5. Acabar era net
 
@@ -181,7 +181,7 @@ Demanar, ja damb totes es pèces:
 
 ```
 1. Trobar-se:   Etorri nahi duzu afaltzera?  →  Bai, ados!
-2. Reserva:     Erreserba egin nahi dut...   →  Noren izenean?
+2. Resèrva:     Erreserba egin nahi dut...   →  Noren izenean?
 3. Demanar:     Hasteko... Bigarrenerako...  →  Postrerako...
 4. Gaudir:      On egin! / Topa! / Goxoa zegoen!
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?

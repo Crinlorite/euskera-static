@@ -63,9 +63,9 @@ exercises:
   - eu: Bederatziak aldera
     es: Cap as nau
   - eu: Libre nago
-    es: Soi liure
+    es: Sò liure
   - eu: Lanpetuta nago
-    es: Soi ocupat/ada
+    es: Sò ocupat/ada
   - eu: Ezin dut, beste plan bat dut
     es: Non pòdi, è un aute plan
   - eu: Ados!
@@ -112,7 +112,7 @@ Entà "è X" s'emplegue eth vèrb *ukan* (`dut, du, dugu, ...`):
 - **Hitzordua dut medikuarekin.** — È un rendètz-vos damb eth metge.
 - **Osasun-azterketa du semearekin.** — A ua revision medica damb eth sòn hilh.
 
-> Se vòs especificar era ora, simplaments l'ahiges ath començament o ath finau: *Bostetan bilera dut* / *Bilera dut bostetan*.
+> Se vòs especificar era ora, simplament l'ahiges ath començament o ath finau: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
 ## Quedar damb quauquarrés — `geratu` + `-ekin`
 
@@ -148,9 +148,9 @@ Frases tipiques entà concretar:
 
 ## Èster liure / ocupat
 
-- **Libre nago.** — Soi liure.
+- **Libre nago.** — Sò liure.
 - **Ordu hori libre dut.** — È aguesta ora liura.
-- **Lanpetuta nago.** — Soi ocupat/ada.
+- **Lanpetuta nago.** — Sò ocupat/ada.
 - **Gauza asko egin behar ditut.** — È fòrça causes a hèr.
 
 ## Mini-dialòg
@@ -170,7 +170,7 @@ Frases tipiques entà concretar:
 Quan refuses quauquarren, çò naturau ei dar era rason damb eth sufix **-(e)lako** (perque), que s'apegue ath vèrb conjugat (*dut* → *dudalako*, *nago* → *nagoelako*):
 
 - *Ezin dut, lan egin behar duda**lako**.* — Non pòdi, **perque** è de trabalhar.
-- *Ezin dut, gaixorik nago**elako**.* — Non pòdi, **perque** soi malaut.
+- *Ezin dut, gaixorik nago**elako**.* — Non pòdi, **perque** sò malaut.
 - *Ezin dut, amarekin egon behar duda**lako**.* — Non pòdi, **perque** è d'èster damb era mia mair.
 
 > **Nòta culturau:** en *euskaltegis* e contèxtes formali se resèrve *hitzordua* entà rendètz-vos concrèts (metge, perruqueria). Entre amics ei mès naturau emplegar *geratu* + *-ekin*, sense eth mot *hitzordua* sonque que volgues soslinhar qu'ei quauquarren de formau.

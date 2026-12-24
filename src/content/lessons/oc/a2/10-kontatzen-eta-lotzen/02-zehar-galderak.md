@@ -16,7 +16,7 @@ exercises:
   options:
   - Non sabi se vierà
   - Sabi que non vierà
-  - Non voi que vengue
+  - Non vòi que vengue
   - Ditz que non ven
   answer: 0
   explanation: 'Demanda indirècta: ez dakit + vèrb damb **-n** (etorriko de**n**) = non sabi se vierà.'
@@ -75,7 +75,7 @@ exercises:
   - eu: ikusiko dugu ea...
     es: veiram a veir se...
   - eu: ziur ez nago
-    es: non soi segur/a
+    es: non sò segur/a
   - eu: baietz uste dut
     es: creigui que òc
   - eu: ezetz uste dut
@@ -97,7 +97,7 @@ exercises:
     es: com se hè → non sabi com se hè
 ---
 
-Enquia aué demanaue directament: *Etorriko da?* Ara aprenderàs a demanar **de biais indirècte**: *non sabi **se vierà***, *demana-li **se a temps***. Son es *zehar-galderak* (demandes indirèctes), e eth sòn truc ei ua soleta letra: **-n**.
+Enquia aué demanaues directament: *Etorriko da?* Ara aprenderàs a demanar **de biais indirècte**: *non sabi **se vierà***, *demana-li **se a temps***. Son es *zehar-galderak* (demandes indirèctes), e eth sòn truc ei ua soleta letra: **-n**.
 
 ## Era nòrma: er auxiliar pren -n
 
@@ -127,8 +127,8 @@ Aguest darrèr *ea…!* isolat ei basc parlat pur: desir + suspens en un mot.
 
 | Aranés | Basc |
 |---|---|
-| Non sai se… | *Ez dakit … -(e)n* |
-| Sabes se…? | *Badakizu … -(e)n?* |
+| Non sabi se… | *Ez dakit … -(e)n* |
+| Sabs se…? | *Badakizu … -(e)n?* |
 | Demana-li se… | *Galdetu (iezaiozu) ea … -(e)n* |
 | Non me'n brembi se… | *Ez naiz gogoratzen … -(e)n* |
 | Non sò segur se… | *Ez nago ziur … -(e)n* |
@@ -145,7 +145,7 @@ Aguest darrèr *ea…!* isolat ei basc parlat pur: desir + suspens en un mot.
 
 ## Eth contraste damb -la (eth faus amic)
 
-Non confones era demanda indirècta damb era afirmacion indirècta (unitat 04):
+Non confonesques era demanda indirècta damb era afirmacion indirècta (unitat 04):
 
 > *Esan dit etorriko **dela**.* — M'a dit **que** vierà. (afirmacion → **-la**)
 >

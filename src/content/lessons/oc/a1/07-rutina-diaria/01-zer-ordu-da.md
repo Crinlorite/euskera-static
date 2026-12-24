@@ -18,7 +18,7 @@ exercises:
   - Quanti ans as?
   - Quina ora ei?
   - Quan te lhèues?
-  - D'a on ès?
+  - D'on ès?
   answer: 1
   explanation: '"Zer" = qué; "ordu" = ora; "da" = ei. Literaument: "Quina ora ei?".'
 - id: ex-01-zod-mc2
@@ -46,7 +46,7 @@ exercises:
   prompt: Son es ueit = Zortziak ___.
   answers:
   - dira
-  explanation: '"Dira" ei era 3au persona deth plurau deth vèrb "izan". Es ores (exceptat era ua) son pluraes.'
+  explanation: '"Dira" ei era 3au persona deth plurau deth vèrb "izan". Es ores (exceptat era ua) son plurales.'
 - id: ex-01-zod-fc
   type: flashcards
   cards:
@@ -82,7 +82,7 @@ exercises:
 
 En basc era ora se bastís damb eth vèrb **izan** (èster) e, exceptat en cas de "la ua", era ora va tostemp **en plurau**. Literaument: *"son es cincs"*, *"son es ueits"*. Sòne estranh ath començament, mès eth patron ei plan regular.
 
-## Era pregunta
+## Era qüestion
 
 Entà preguntar era ora s'emplègue **Zer ordu da?** ("quina ora ei?").
 
@@ -92,7 +92,7 @@ Entà preguntar era ora s'emplègue **Zer ordu da?** ("quina ora ei?").
 
 ## Es ores en punt
 
-| Ora | Euskera |
+| Ora | Basc |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |
@@ -107,16 +107,16 @@ Entà preguntar era ora s'emplègue **Zer ordu da?** ("quina ora ei?").
 | 11:00 | **Hamaikak dira** |
 | 12:00 | **Hamabiak dira** |
 
-## Perqué la ua e es dues son especiaes
+## Perqué la ua e es dues son especiales
 
 - **Ordu bata** (la ua) ei **singular**, atau que se ditz damb **da**: *Ordu bata da*.
 - **Ordu biak** (es dues) tanben pòrte *ordu* dauant: *biak* soleta vò díder, ath delà, "es dus / toti dus". Ei era forma abituau en batua (tanben s'admet *biak* soleta). A compdar des tres ja non s'ahig *ordu*: *hirurak*, *laurak*, *bostak*… (non *hiru orduak*).
 
 ## Eth sufix `-ak`
 
-D'a on gess aguest **-ak** finau? Ei eth plurau basc (ac visques en *gurasoak*, *aitona-amonak*). Ací tanben: *bost* (cinc) → *bostak* ("es cincs") + *dira* ("son").
+D'on ges aguest **-ak** finau? Ei eth plurau basc (ac veeres en *gurasoak*, *aitona-amonak*). Ací tanben: *bost* (cinc) → *bostak* ("es cincs") + *dira* ("son").
 
-> **Nòta:** fòrça gent compde era ora deth dia damb eth relòtge de 12 ores, parièr coma en aranés. Entà distinguir maitin o tarde, basta d'ahíger *goizeko* (deth maitin) o *arratsaldeko* (dera tarde) dauant: *goizeko zortziak* (es ueit deth maitin). Ac veiram ena leiçon 3.
+> **Nòta:** fòrça gent compde era ora deth dia damb eth relòtge de 12 ores, parièr coma en aranés. Entà distinguir maitin o vrèspe, basta d'ahíger *goizeko* (deth maitin) o *arratsaldeko* (deth vrèspe) dauant: *goizeko zortziak* (es ueit deth maitin). Ac veiram ena leccion 3.
 
 ## Practica
 

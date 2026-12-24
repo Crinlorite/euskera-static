@@ -15,7 +15,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: harategia
-    es: carniceria
+    es: carnisseria
   - eu: okindegia
     es: forn
   - eu: arrandegia
@@ -38,17 +38,17 @@ exercises:
   explanation: '"Okindegia" ven de *ogi* (pan); eth sufixe *-degi* vò díder "lòc a on i a…".'
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: Vòs crompar legatza (merluç). A quina botiga vas?
+  prompt: Vòs crompar legatza (lui). A quina botiga vas?
   options:
   - Harategira
   - Okindegira
   - Arrandegira
   - Fruta-dendara
   answer: 2
-  explanation: '*Arrandegia* ven de *arrain* (peish). Eth sufixe *-ra* indique destinacion: "voi ara peishateria".'
+  explanation: '*Arrandegia* ven de *arrain* (peish). Eth sufixe *-ra* indique destinacion: "vau ara peishateria".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: "Era carniceria = ___ (mot complet, en singular damb article)."
+  prompt: "Era carnisseria = ___ (mot complet, en singular damb article)."
   answers: ["harategia", "Harategia"]
   explanation: "De *haragi* (carn) + *-tegi* (lòc; en quauques mots, darrèr *n* o *l*, ei *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
@@ -57,7 +57,7 @@ exercises:
   - eu: denda
     es: botiga (generau)
   - eu: harategia
-    es: carniceria
+    es: carnisseria
   - eu: okindegia
     es: forn
   - eu: arrandegia
@@ -90,20 +90,20 @@ Quan vas a hèr era crompa en Euskal Herria, cada producte sòl auer era sua bot
 
 | Basc | Aranés | Çò que se ven |
 |---|---|---|
-| *harategia* | carniceria | haragia (carn) |
-| *okindegia* | forn | ogia (pan) |
+| *harategia* | carnisseria | haragia (carn) |
+| *okindegia* | forn de pan | ogia (pan) |
 | *arrandegia* | peishateria | arraina (peish) |
 | *fruta-denda* | fruteria | frutak, barazkiak |
 | *supermerkatua* | supermercat | de tot |
-| *hipermerkatua* | ipermercat | grandes superfícies |
+| *hipermerkatua* | ipermercat | granes superfícies |
 | *azoka* / *plaza* | mercat / plaça | diuèrses parades |
 
 ## Era pista amagada: *-tegi* / *-degi*
 
 Fòrça nòms de botiga acaben en **-tegi** (o **-degi** darrèr *n* o *l*, coma en *okindegi* e *arrandegi*), un sufixe ancian que vò díder "lòc a on i a…":
 
-- *ogi* (pan) → **okindegia** (forn)
-- *haragi* (carn) → **harategia** (carniceria)
+- *ogi* (pan) → **okindegia** (forn de pan)
+- *haragi* (carn) → **harategia** (carnisseria)
 - *arrain* (peish) → **arrandegia** (peishateria)
 - *gozo* (doç) → **gozotegia** (pastisseria)
 
@@ -122,8 +122,8 @@ Fòrça nòms de botiga acaben en **-tegi** (o **-degi** darrèr *n* o *l*, coma
 
 Entà anar a ua botiga, utilize eth cas **NORA** damb eth sufixe `-ra` (destinacion):
 
-- *Okindegi**ra** noa.* — Voi ath forn.
-- *Harategi**ra** joango naiz.* — Anarè ara carniceria.
-- *Fruta-denda**ra** joaten naiz astero.* — Voi ara fruteria totes es setmanes.
+- *Okindegi**ra** noa.* — Vau ath forn de pan.
+- *Harategi**ra** joango naiz.* — Anarè ara carnisseria.
+- *Fruta-denda**ra** joaten naiz astero.* — Vau ara fruteria totes es setmanes.
 
-> **Nòta culturau:** fòrça familhes encara hèn es crompes dividides: eth peish ena *arrandegia* deth barri, eth pan en *okindegia*, e sonque era rèsta en supermercat. Ei abituau enténer "*okindegira noa*" coma expression rotinària.
+> **Nòta culturau:** fòrça familhes encara hèn es crompes dividides: eth peish ena *arrandegia* deth barri, eth pan ena *okindegia*, e sonque era rèsta en supermercat. Ei abituau enténer "*okindegira noa*" coma expression rotinària.

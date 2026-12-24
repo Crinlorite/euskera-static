@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Pòdi deishar un messatge? = mezu bat ___ dezaket?"
   answers: ["utz", "utzi"]
-  explanation: "*Mezua utzi* = deishar un messatge. Damb eth *dezaket* (pòdi) dera ahalera que ja coneishes, eth vèrb va en arraïc: **utz** dezaket (tanben s'admet *utzi dezaket*)."
+  explanation: "*Mezua utzi* = deishar un messatge. Damb eth *dezaket* (pòdi) dera ahalera que ja coneishes, eth vèrb va en arraïtz: **utz** dezaket (tanben s'admet *utzi dezaket*)."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: T'aperarè mès tard = geroago ___ dizut.
@@ -127,7 +127,7 @@ Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deitze
 | S'a talhat | *Deia moztu da* |
 | Numèro erronèu | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdone, se sent malament. Sò ena ascensor — t'apèri dempús!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdone, se sent malament. Sò en ascensor — t'apèri dempús!
 
 ## Messatges (gaur egungo bizitza)
 
@@ -139,6 +139,6 @@ Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deitze
 
 ## Eth contestador / era locucion
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Olá! Ara non pòdi agafar eth telefòn. Deisha un messatge dempús deth senhau e t'aperarè tan lèu com pogue. Gràcies!
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Adishatz! Ara non pòdi agafar eth telefòn. Deisha un messatge dempús deth senhau e t'aperarè tan lèu com pogue. Gràcies!
 
-*Lehenbailehen* = tan lèu com pogue. Paraula eleganta que puges eth tòn nivèu percebut dus punts. 😄
+*Lehenbailehen* = tan lèu com pogue. Paraula eleganta que puge eth tòn nivèu percebut dus punts. 😄

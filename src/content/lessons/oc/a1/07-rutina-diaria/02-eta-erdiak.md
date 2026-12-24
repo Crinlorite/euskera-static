@@ -13,17 +13,17 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: Son es cinc e mieja. Cossí ac ditz en euskera?
+  prompt: Son es cinc e mieja. Cossí ac dides en basc?
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: 'Entà "e mieja" s''emplegue "eta erdiak" (literaument "e miejas"; eth plurau va aciu). Eth nombre va sense "-ak" abans de "eta erdiak": "bost eta erdiak".'
+  explanation: 'Entà "e mieja" s''emplegue "eta erdiak" (literaument "e miejes"; eth plurau va aciu). Eth nombre va sense "-ak" abans de "eta erdiak": "bost eta erdiak".'
 - id: ex-02-ee-mc2
   type: multiple-choice
-  prompt: Son es tres e quart. Cossí ac ditz?
+  prompt: Son es tres e quart. Cossí ac dides?
   options:
   - Hiruak eta laurden
   - Hiruak eta laurdenak dira
@@ -33,14 +33,14 @@ exercises:
   explanation: '"Eta laurden" vò díder "e quart"; era ora va en plurau, e *hiru* hè *hirurak* (non *hiruak*): *Hirurak eta laurden dira*. Tanben ei corrècte *hiru eta laurdenak*, damb eth plurau sonque en *laurdenak*.'
 - id: ex-02-ee-mc3
   type: multiple-choice
-  prompt: Son es nau mens quart. Cossí ac ditz?
+  prompt: Son es nau mens quart. Cossí ac dides?
   options:
   - Bederatziak laurden gutxi dira
   - Bederatziak gutxi laurden
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'En euskera "mens" se ditz "gutxi" e va darrèr. Literaument: "es nau quart mens".'
+  explanation: 'En basc "mens" se ditz "gutxi" e va darrèr. Literaument: "es nau quart mens".'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: Son es sèt e cinc = Zazpiak eta ___ dira.
@@ -77,13 +77,13 @@ exercises:
     es: Son es sies e mieja
 ---
 
-Entàs minutes en euskera i a tres construccions que dominen quasiment tot: **eta erdiak** (e mieja), **eta laurden** (e quart) e **gutxi** (mens). Eth truc ei en saber a on se met cada causa.
+Entàs minutes en basc i a tres construccions que dominen quasiment tot: **eta erdiak** (e mieja), **eta laurden** (e quart) e **gutxi** (mens). Eth truc ei en saber a on se met cada causa.
 
 ## "E mieja" — eth cas especiau
 
 A diferéncia dera rèsta, damb "e mieja" eth plurau non va ena ora senon ena paraula "mieja": eth nombre se demore sense *-ak* e ei *erdiak* era que lo pòrte. Eth vèrb contunhe en plurau (*dira*), tanben ara ua e mieja:
 
-| Ora | Euskera |
+| Ora | Basc |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -94,11 +94,11 @@ A diferéncia dera rèsta, damb "e mieja" eth plurau non va ena ora senon ena pa
 
 > Hè-te'n compde: damb *eta erdiak* eth nombre va **sense eth -ak** (*bost eta erdiak*, non *bostak eta erdiak*), pr'amor qu'eth plurau lo pòrte sonque *erdiak*. Damb era ua e es dues, parièr: *ordu bat eta erdiak*, *ordu bi eta erdiak* (non *ordu bata…* ni *ordu biak…*). Ei era forma deth batua; en Iparralde sentiràs eth plurau enes dus lòcs (*bost orenak eta erdiak*, *bostak eta erdiak*).
 
-## "E quart" e minutes passats
+## "E quart" e minuts passats
 
 Quan an passat minutes dera ora exacta, s'emplegue era formula **ORA-ak eta MINUTES**:
 
-| Ora | Euskera |
+| Ora | Basc |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ Quan an passat minutes dera ora exacta, s'emplegue era formula **ORA-ak eta MINU
 
 A compdar dera mieja, parlam en foncion dera ora seguenta damb era paraula **gutxi** ("mens"). Er orde ei: **ORA-ak + MINUTES + gutxi**.
 
-| Ora | Euskera |
+| Ora | Basc |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |
@@ -142,4 +142,4 @@ A compdar dera mieja, parlam en foncion dera ora seguenta damb era paraula **gut
 >
 > *— **Zortziak laurden gutxi dira.*** (Son es ueit mens quart.)
 
-> **Nòta culturau:** en fòrça pòbles bascos es campanes dera glèisa contunhen de marcar es ores e es quarts. Se t'artures a escotar-les, era tua aurelha s'acostumarà ath ritme abans que era tua boca l'automatize.
+> **Nòta culturau:** en fòrça pòbles bascs es campanes dera glèisa contunhen de marcar es ores e es quarts. Se t'artures a escotar-les, era tua aurelha s'acostumarà ath ritme abans que era tua boca l'automatize.

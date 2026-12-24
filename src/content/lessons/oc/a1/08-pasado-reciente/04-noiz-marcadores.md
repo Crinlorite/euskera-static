@@ -17,14 +17,14 @@ exercises:
   prompt: '"Atzo arratsaldean" signifique…'
   options:
   - deman de vrèspe
-  - ièr de vrèspe
+  - ager de vrèspe
   - aguest vrèspe
   - ara madeish
   answer: 1
-  explanation: '"Atzo" = ièr; "arratsaldean" = de vrèspe. Combinadi: "ièr de vrèspe".'
+  explanation: '"Atzo" = ager; "arratsaldean" = de vrèspe. Combinadi: "ager de vrèspe".'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: Vòs díder "Aguest maitin èi dejunat en casa". Com ac ditzes?
+  prompt: Vòs díder "Aguest maitin èi esdejoat en casa". Com ac dides?
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
@@ -44,18 +44,18 @@ exercises:
   explanation: '"Askotan" = soent, fòrça còps. "Behin" = un còp (acostume a acompanhar accions puntuaus).'
 - id: ex-04-nm-fb1
   type: fill-in-blank
-  prompt: Deman passat = ___ (remplís era paraula).
+  prompt: Deman passat = ___ (emplena era paraula).
   answers:
   - etzi
   - Etzi
-  explanation: '"Etzi" = deman passat. Era cadena temporau: atzo (ièr) → gaur (aué) → bihar (deman) → etzi (deman passat).'
+  explanation: '"Etzi" = deman passat. Era cadena temporau: atzo (ager) → gaur (aué) → bihar (deman) → etzi (deman passat).'
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
   - eu: gaur
     es: aué
   - eu: atzo
-    es: ger
+    es: ager
   - eu: bihar
     es: deman
   - eu: etzi
@@ -63,9 +63,9 @@ exercises:
   - eu: gaur goizean
     es: aguest maitin
   - eu: gaur arratsaldean
-    es: aguesta tarde
+    es: aguest vrèspe
   - eu: atzo gauean
-    es: ger ath ser
+    es: ager ath ser
   - eu: orain
     es: ara
   - eu: lehen
@@ -76,7 +76,7 @@ exercises:
   - eu: gaur
     es: aué
   - eu: atzo
-    es: ièr
+    es: ager
   - eu: bihar
     es: deman
   - eu: etzi
@@ -96,11 +96,11 @@ exercises:
   - eu: gaur gauean
     es: aguesta net
   - eu: atzo goizean
-    es: ièr de maitin
+    es: ager de maitin
   - eu: atzo arratsaldean
-    es: ièr de vrèspe
+    es: ager de vrèspe
   - eu: atzo gauean
-    es: ièr de net
+    es: ager de net
   - eu: aste honetan
     es: aguesta setmana
   - eu: behin
@@ -118,7 +118,7 @@ Entà explicar ben çò que s'a passat, as de besonh de díder **quan**. Aguesta
 | Basc | Aranés |
 |---|---|
 | *gaur* | aué |
-| *atzo* | ièr |
+| *atzo* | ager |
 | *bihar* | deman |
 | *etzi* | deman passat |
 | *orain* | ara |
@@ -126,7 +126,7 @@ Entà explicar ben çò que s'a passat, as de besonh de díder **quan**. Aguesta
 | *lehen* | abans |
 | *gero* | dempús, après |
 
-> S'as estat atent, *atzo* (ièr) e *bihar* (deman) son dues paraules tan cuertes que s'aprenen d'un còp. *Etzi* (deman passat) ei ua soleta paraula, quan en aranés ne cau dues — un petit present deth basc.
+> S'as estat atent, *atzo* (ager) e *bihar* (deman) son dues paraules tan cuertes que s'aprenen d'un còp. *Etzi* (deman passat) ei ua soleta paraula, quan en aranés ne cau dues — un petit present deth basc.
 
 ## En tot combinar damb moments deth dia
 
@@ -138,12 +138,12 @@ Es marcaires se combinen damb *goizean*, *arratsaldean*, *gauean* e companhia de
 | *gaur eguerdian* | aué a meddia |
 | *gaur arratsaldean* | aguest vrèspe |
 | *gaur gauean* | aguesta net |
-| *atzo goizean* | ièr de maitin |
-| *atzo arratsaldean* | ièr de vrèspe |
-| *atzo gauean* | ièr de net |
+| *atzo goizean* | ager de maitin |
+| *atzo arratsaldean* | ager de vrèspe |
+| *atzo gauean* | ager de net |
 | *bihar goizean* | deman de maitin |
 
-> **Atencion:** *gaur gauean* ei "aguesta net" (era net que t'espere o era que viues); *atzo gauean* ei "ièr de net". Eth basc hè ua distincion fòrça clara.
+> **Atencion:** *gaur gauean* ei "aguesta net" (era net que t'espere o era que viues); *atzo gauean* ei "ager de net". Eth basc hè ua distincion fòrça clara.
 
 ## Frequéncia e còps
 

@@ -14,37 +14,37 @@ exercises:
   type: match-pairs
   pairs:
   - eu: garbitu
-    es: netejar
+    es: netear
   - eu: prestatu
     es: preparar
   - eu: jaso
     es: recuélher
   - eu: lisatu
-    es: planchar
+    es: lissar
   - eu: erosketak egin
     es: hèr es crompes
   - eu: zaborra atera
     es: trèir es escobilhes
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: "Com ditzes \"hèr era sietada\"?"
+  prompt: "Com dides \"lauar es plats\"?"
   options:
     - "arropa lisatu"
     - "ohea jantzi"
     - "ontziak garbitu"
     - "lurra eskobatu"
   answer: 2
-  explanation: "\"Ontziak garbitu\" (literaument \"netejar es plats\") = hèr era sietada. Tanben se ditz \"harrikoa egin\"."
+  explanation: "\"Ontziak garbitu\" (literaument \"netear es plats\") = lauar es plats. Tanben se ditz \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" ei...'
   options:
-  - hèr eth lit
-  - deshèr eth lit
-  - crompar un lit
+  - hèr eth lheit
+  - deshèr eth lheit
+  - crompar un lheit
   - lauar es linçòs
   answer: 0
-  explanation: '"Jantzi" signifique vestir/méter; "ohea jantzi" = méter/hèr eth lit.'
+  explanation: '"Jantzi" signifique vestir/méter; "ohea jantzi" = méter/hèr eth lheit.'
 - id: ex-09-03-fb1
   type: fill-in-blank
   prompt: Jo netegi eth banh = Nik komuna ___.
@@ -55,13 +55,13 @@ exercises:
   type: flashcards
   cards:
     - { eu: "etxeko lanak", es: "es trabalhs de casa" }
-    - { eu: "garbitu", es: "netejar" }
+    - { eu: "garbitu", es: "netear" }
     - { eu: "prestatu", es: "preparar" }
     - { eu: "jaso", es: "amassar" }
     - { eu: "lisatu", es: "lissar" }
-    - { eu: "ohea jantzi", es: "hèr eth lit" }
-    - { eu: "ontziak garbitu", es: "hèr era sietada" }
-    - { eu: "harrikoa egin", es: "hèr era sietada (expression)" }
+    - { eu: "ohea jantzi", es: "hèr eth lheit" }
+    - { eu: "ontziak garbitu", es: "lauar es plats" }
+    - { eu: "harrikoa egin", es: "lauar es plats (expression)" }
     - { eu: "arropa lisatu", es: "lissar era ròba" }
     - { eu: "arropa zabaldu", es: "esténer era ròba" }
     - { eu: "zaborra atera", es: "trèir es escobilhes" }
@@ -80,7 +80,7 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 | Basc | Aranés |
 |---|---|
-| *garbitu* | netejar |
+| *garbitu* | netear |
 | *prestatu* | preparar |
 | *jaso* | amassar |
 | *jantzi* | vestir / méter |
@@ -94,12 +94,12 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 | Trabalh | Com se ditz |
 |---|---|
-| Hèr eth lit | *ohea jantzi* |
-| Hèr era sietada | *ontziak garbitu* / *harrikoa egin* |
+| Hèr eth lheit | *ohea jantzi* |
+| Lauar es plats | *ontziak garbitu* / *harrikoa egin* |
 | Passar er aspirador | *xurgagailua pasatu* |
 | Esténer era ròba | *arropa zabaldu* |
 | Lissar era ròba | *arropa lisatu* |
-| Netejar eth banh | *komuna garbitu* |
+| Netear eth banh | *komuna garbitu* |
 | Trèir es escobilhes | *zaborra atera* |
 | Preparar eth dinar | *bazkaria prestatu* |
 | Hèr es crompes | *erosketak egin* |
@@ -107,16 +107,16 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 ## Dera forma de diccionari ath present abituau
 
-Quan ua accion se repetís abituament (cada dia, cada setmana…), eth vèrb cambie ara forma damb `-tzen` o `-ten` (era que vedes ena unitat 7) + er auxiliar **dut/duzu/du…** (que ja coneishes de *ukan*):
+Quan ua accion se repetís abituaument (cada dia, cada setmana…), eth vèrb cambie ara forma damb `-tzen` o `-ten` (era que vedes ena unitat 7) + er auxiliar **dut/duzu/du…** (que ja coneishes de *ukan*):
 
 | Persona | Exemple | Aranés |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | Jo netegi era casa. |
 | Zuk | *Zuk arropa **lisatzen duzu**.* | Tu lisses era ròba. |
-| Berak | *Aitak bazkaria **prestatzen du**.* | Mèn pair prepaare eth dinar. |
+| Berak | *Aitak bazkaria **prestatzen du**.* | Mèn pair prepare eth dinar. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nosati hèm es crompes. |
 
-> En aguesta leccion non cau dominar era conjugason. Reten eth patron **`-t(z)en` + dut/du** entà parlar dera rotina.
+> En aguesta leccion non cau dominar era conjugacion. Reten eth patron **`-t(z)en` + dut/du** entà parlar dera rotina.
 
 ## Frequéncia
 
@@ -128,11 +128,11 @@ Entà díder cada quan hès un trabalh:
 - **noizean behin** — de quan en quan
 - **inoiz ez** — jamès
 
-> *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — En mèn casa lissi un còp per setmana, mais netegi era codina cada dia.
+> *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — Ena mia casa lissi un còp per setmana, mès netegi era codina cada dia.
 
 ## Demanar qui hè qué
 
-- **Nork garbitzen ditu ontziak?** — Qui hè era sietada?
+- **Nork garbitzen ditu ontziak?** — Qui laue es plats?
 - **Nor arduratzen da arropaz?** — Qui s'encargue dera ròba?
 - **Zuri gustatzen zaizu sukaldatzea?** — T'agrade codinar?
 

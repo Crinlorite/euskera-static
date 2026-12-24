@@ -46,7 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
-  explanation: '*Geratu* (o *gelditu*) = quedar(-se). En futur: quedaràm as sies? Ambes formes valen.'
+  explanation: '*Geratu* (o *gelditu*) = quedar(-se). En futur: quedaram as sies? Ambes formes valen.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank
   prompt: Non pòdi, è un aute plan = ezin ___, beste plan bat daukat.
@@ -71,7 +71,7 @@ exercises:
   - eu: ezin dut
     es: non pòdi
   - eu: sentitzen dut
-    es: m'a sap grèu
+    es: me sap grèu
   - eu: beste plan bat daukat
     es: è un aute plan
   - eu: beste egun batean
@@ -92,7 +92,7 @@ exercises:
   - eu: Ondo iruditzen zait
     es: M'està ben
   - eu: Ezin dut, lana daukat
-    es: Non pòdi, è trabalhi
+    es: Non pòdi, è trabalh
   - eu: Non geratuko gara?
     es: A on quedam?
   - eu: Plaza Nagusian, zortzietan
@@ -139,13 +139,13 @@ Saber eth futur ei fòrça ben, mès era vida sociau demane quauquarren de mès 
 
 ## Refusar (damb estil)
 
-> ***Ezin dut**, sentitzen dut. Lana daukat.* — Non pòdi, m'a sap grèu. È trabalhi.
+> ***Ezin dut**, sentitzen dut. Lana daukat.* — Non pòdi, me sap grèu. È trabalh.
 >
 > *Gaur ezin dut, baina **beste egun batean** bai?* — Aué non pòdi, mès un aute dia òc?
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gràcies, mès è un aute plan.
 
-> **Nòta culturau:** en Euskal Herria eth plan sociau per excelléncia ei eth ***poteo*** (*potea*): anar de bar en bar en tot préner *potes* damb era còla. Se te dideen *«Poteoa egingo dugu?»*, ja sabs acceptar: *Primeran!*
+> **Nòta culturau:** en Euskal Herria eth plan sociau per excelléncia ei eth ***poteo*** (*potea*): anar de bar en bar en tot préner *potes* damb era còla. Se te diden *«Poteoa egingo dugu?»*, ja sabs acceptar: *Primeran!*
 
 ## Dialòg complet
 

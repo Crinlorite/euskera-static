@@ -22,7 +22,7 @@ exercises:
     - { eu: "alaba", es: "hilha" }
 - id: ex-fb-mc1
   type: multiple-choice
-  prompt: Maialen a ua sòr. Cossi se ditz "sòr" deth punt de vista de Maialen?
+  prompt: Maialen a ua sòr. Cossí se ditz "sòr" deth punt de vista de Maialen?
   options:
   - arreba
   - ahizpa
@@ -82,7 +82,7 @@ Per tant:
 >
 > Çò que compde ei de qui ei sòr, non qui parle: dera sòr d'Egoitz toti díden *arreba*; dera de Maialen, *ahizpa*.
 
-Açò reflectís ua distincion fòrça anciana deth basc. Non a equivalent dirècte en occitan e s'apren peth usatge. Se t'enganhes ath començament, non ei arren: toti te comprenderàn.
+Açò reflectís ua distincion fòrça anciana deth basc. Non a equivalent dirècte en aranés e s'apren peth usatge. Se t'enganhes ath començament, non ei arren: toti te comprenderàn.
 
 ## Plurals utils
 

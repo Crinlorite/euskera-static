@@ -39,7 +39,7 @@ exercises:
   explanation: '*hiru* = 3.'
 - id: ex-zbd-fb2
   type: fill-in-blank
-  prompt: Preneré dus cafès = Bi kafe ___ ___.
+  prompt: Prenerè dus cafès = Bi kafe ___ ___.
   answers:
   - hartuko ditut
   explanation: Tà "diuèrses causes" s'use *ditut* en lòc de *dut*.
@@ -131,7 +131,7 @@ Ja vedes es numèros der 1 ath 10 ena unitat dera familha. Ací es der 11 ath 20
 | 19 | *hemeretzi* |
 | 20 | *hogei* |
 
-> Deth 12 ath 17, fixe-te coma ei *hamar* ("dètz") + eth chifre: *hamabi* = "dètz-dus" = dotze. *Hamaika* (11) e *hemezortzi*/*hemeretzi* (18, 19) son irregulars.
+> Deth 12 ath 17, fixa-te coma ei *hamar* ("dètz") + eth chifre: *hamabi* = "dètz-dus" = dotze. *Hamaika* (11) e *hemezortzi*/*hemeretzi* (18, 19) son irregulars.
 
 ## Es detzenes: eth sistèma vigesimau
 
@@ -149,7 +149,7 @@ Ací ei era suspresa deth basc. Es detzenes se compden **en grops de 20**:
 | 90 | *laurogeita hamar* | "quate 20 e 10" |
 | 100 | *ehun* | basa |
 
-> Tàs numèros intermedis, seguisses era madeisha logica: 25 = *hogeita bost* ("20 e 5"), 67 = *hirurogeita zazpi* ("tres 20 e 7"). Còste ath començament; damb era practica deth bar e es prètzi gèsse solet.
+> Tàs numèros intermedis, seguisses era madeisha logica: 25 = *hogeita bost* ("20 e 5"), 67 = *hirurogeita zazpi* ("tres 20 e 7"). Còste ath començament; damb era practica deth bar e es prètzi ges solet.
 
 ## Díder un prètzi
 
@@ -161,20 +161,20 @@ Ací ei era suspresa deth basc. Es detzenes se compden **en grops de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fixe-te qu'**euro** non pòrte era `-a` quan va precedit d'un numèro (parier qu'en *bi anaia*, "dus frairs"). Es quantitats exactes en centims se diden atau: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fixa-te qu'**euro** non pòrte era `-a` quan va precedit d'un numèro (parier qu'en *bi anaia*, "dus frairs"). Es quantitats exactes en centims se diden atau: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Crompar diuèrsi elements
 
 Quan demandes mès d'un, bremba-te d'usar **ditut** o **ditugu** en lòc de *dut*/*dugu*:
 
-- *Bi kafe hartuko ditut.* — Preneré dus cafès.
+- *Bi kafe hartuko ditut.* — Prenerè dus cafès.
 - *Hiru ogitarteko hartuko ditugu.* — Prenerem tres entrepans.
 
 ## Adjectius tà parlar de prètzi
 
 - **garesti** — car (tanben *garestia* damb article)
 - **merke** — barat (*merkea* damb article)
-- **doan** — a gratis
+- **doan** — de franc
 
 > *Hau oso garestia da!* — Açò ei fòrça car!
 > *Bilbon kafea merkea da.* — En Bilbao eth cafè ei barat.

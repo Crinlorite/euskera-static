@@ -42,7 +42,7 @@ exercises:
   explanation: "Etorri (movement) + laguntz**era** = èi viengut a ajudar(-te). Es autes: \"ei entà ajudar-te\", \"t'ajudèri\" e \"m'estàs ajudant tu a jo\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
-  prompt: A besonh uelhes entà liéger = betaurrekoak behar ditut ___.
+  prompt: Èi besonh ulhères entà liéger = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
   explanation: 'Finalitat: irakur(ri) + **-tzeko** = entà liéger.'
@@ -96,11 +96,11 @@ exercises:
     es: A díder adiu
 ---
 
-Penultima leccion deth nivèu: exprimir **eth perpaus** — entà qué servís quauquarren e a qué vas. Dus sufixes frairs, ua règla de repartiment plan clara.
+Penultima leccion deth nivèu: exprimir **eth propòsit** — entà qué servís quauquarren e a qué vas. Dus sufixes frairs, ua règla de repartiment plan clara.
 
 ## -TZEKO: "entà" (finalitat, us)
 
-> *Betaurrekoak **irakurtzeko** dira.* — Es uelhes son entà liéger.
+> *Betaurrekoak **irakurtzeko** dira.* — Es ulhères son entà liéger.
 >
 > *Euskara **ikasteko** aplikazioa.* — Ua aplicacion entà apréner basc. (Adiu. 👋)
 >
@@ -124,14 +124,14 @@ Quan i a desplaçament — *joan, etorri, atera, igo…* — eth basc utilize **
 
 Era qüestion: ***Zertara** etorri zara?* (a qué as viengut?) → *Laguntzera!* (a ajudar!)
 
-## Era règla de repartiment (chuleta)
+## Era règla de repartiment (resumit)
 
 | I a movement? | Sufix | Exemple |
 |---|---|---|
 | Non — ei un "entà" | **-tzeko** | *Hau ikasteko da* |
 | Òc — vas/venes A | **-tzera** | *Ikastera noa* |
 
-> Parapèga classic: "vau a crompar" NON ei futur en basc — ei movement: *erostera noa*. Eth futur de veritat ja l'as: *erosiko dut*.
+> Parany classic: "vau a crompar" NON ei futur en basc — ei movement: *erostera noa*. Eth futur de veritat ja l'as: *erosiko dut*.
 
 ## Tot ath còp (e damb es temporaus d'ager)
 

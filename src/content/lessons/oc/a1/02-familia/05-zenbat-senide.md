@@ -16,13 +16,13 @@ covers:
 exercises:
 - id: ex-zs-fb1
   type: fill-in-blank
-  prompt: È dus germans = Bi anaia ___.
+  prompt: È dus frairs = Bi anaia ___.
   answers:
   - ditut
   explanation: '"Ditut" = "jo è (a diuèrsi)" — forma de "ukan" (auer) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Cossí se ditz "tres" en euskera?
+  prompt: Cossí se ditz "tres" en basc?
   options:
   - bat
   - bi
@@ -53,7 +53,7 @@ exercises:
   - eu: ditut
     es: è (diuèrses causes)
   - eu: ez dut anaiarik
-    es: non è cap german (negacion damb -rik)
+    es: non è cap de frair (negacion damb -rik)
   - eu: Zenbat urte dituzu?
     es: Quanti ans as?
 ---
@@ -65,7 +65,7 @@ Entà parlar de quanti membres a ua familha, emplegam:
 
 ## Numèros der 1 ath 10
 
-| Numèro | Euskera |
+| Numèro | Basc |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |
@@ -80,18 +80,18 @@ Entà parlar de quanti membres a ua familha, emplegam:
 
 ## Díder quanti n'as
 
-Aciu vedem ua prumèra forma deth vèrb **ukan** (auer), que vederam a hons enes pròplèu leçons:
+Aciu vedem ua prumèra forma deth vèrb **ukan** (auer), que vederam a hons enes pròplèu leccions:
 
-- **Anaia bat dut.** — È un german.
-- **Bi anaia ditut.** — È dus germans.
+- **Anaia bat dut.** — È un frair.
+- **Bi anaia ditut.** — È dus frairs.
 - **Hiru seme ditut.** — È tres hilhs.
-- **Ez dut anaiarik.** — Non è cap german. (forma negativa)
+- **Ez dut anaiarik.** — Non è cap de frair. (forma negativa)
 
 > **dut** s'emplègue quan çò qu'as ei **ua soleta causa** o un substantiu en singular. **ditut** s'emplègue quan son **mès d'ua causa**. Ei coma era diferéncia entre "è un libre" (singular) e "è libres" (plurau).
 
 ## Frases tipiques enes presentacions
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — È ua familha grana: dus germans e ua sòr.
+- *Familia handi bat dut: bi anaia eta arreba bat.* — È ua familha grana: dus frairs e ua sòr.
 - *Senide bakarra naiz.* — Sò hilh unic.
 - *Zure familia handia da?* — Era tua familha ei grana?
 

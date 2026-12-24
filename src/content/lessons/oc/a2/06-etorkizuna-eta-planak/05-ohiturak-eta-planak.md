@@ -32,20 +32,20 @@ exercises:
   explanation: 'Participi + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Ne deuant ne ath finau.'
 - id: ex-a2-et5-mc3
   type: multiple-choice
-  prompt: 'Trèa era frasa que parle d''un ABITUD DETH PASSAT:'
+  prompt: 'Tria era frasa que parle d''ua ABITUD DETH PASSAT:'
   options:
   - Kirola egingo dut
   - Kirola egiten dut
   - Kirola egin ohi nuen
   - Kirola egin dut gaur
   answer: 2
-  explanation: '*Egin ohi nuen* = solie hèr (ohi + auxiliar en passat). Es autes: harè / hèigui / è hèt aué.'
+  explanation: '*Egin ohi nuen* = solie hèr (ohi + auxiliar en passat). Es autes: harè / hè / è hèt aué.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
   prompt: Solim dinar en casa dera mairia = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
-  explanation: 'Era parauleta magica der abitud, entre participi e auxiliar: bazkaldu **ohi** dugu.'
+  explanation: 'Era parauleta magica dera abitud, entre participi e auxiliar: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
   prompt: 'Abans solie fumar, ara non fumi e deman tanpòc fumarè: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
@@ -120,7 +120,7 @@ Duès nòtes:
 
 > **E sense "ohi"?** Eth present abituau (*joaten naiz*) ja exprimís abitud. *Ohi* ei un renfort elegant, fòrça de tèxte escrit e d'examen. Emplega'l quan volgues sonar fin: *Igandeetan hondartzara joan ohi gara.*
 
-## Es advèrbis qu'acompanhen er abitud
+## Es advèrbis qu'acompanhen era abitud
 
 | Aranés | Basc |
 |---|---|
@@ -132,14 +132,14 @@ Duès nòtes:
 | Cada maitin / cada an | *goizero / urtero* |
 | Es dimenges | *igandeetan* |
 
-## Era mapa completa des temps (era tua chuleta definitiva)
+## Era mapa completa des temps (eth tòn resum definitiu)
 
 | Idèa | Basc | Temps |
 |---|---|---|
 | Vau (abitud) | *joaten naiz* / *joan ohi naiz* | present abituau |
 | Sò anant | *joaten ari naiz* | present en cors |
 | È anat (aué) | *joan naiz* | passat recent |
-| Anè (un dia) | *joan nintzen* | passat puntuaU |
+| Anè (un dia) | *joan nintzen* | passat pontuau |
 | Anaue / solie anar | *joaten nintzen* / *joan ohi nintzen* | passat abituau |
 | Anarè | ***joango naiz*** | **futur** |
 

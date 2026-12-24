@@ -33,16 +33,16 @@ exercises:
   - Un mètge
   - Un policièr
   - Un jornalista
-  - Un cosinèr
+  - Un codinèr
   answer: 1
-  explanation: '"Polizia" = policièr/a. Ei un manlèu, mès era fòrma basca damb article ei "polizia" (sense -a finau addicionau).'
+  explanation: '"Polizia" = policièr/a. Ei un manlèu, mès era forma basca damb article ei "polizia" (sense -a finau addicionau).'
 - id: ex-10-02-mc2
   type: multiple-choice
   prompt: '"Mekanikaria" trabalhe damb...'
   options:
   - malauts
   - libres
-  - cotxes
+  - veitures
   - mainatges
   answer: 2
   explanation: '"Mekanikaria" ei eth mecanic, trabalhe soent en talhèrs damb veitures.'
@@ -65,7 +65,7 @@ exercises:
   - eu: erizaina
     es: infirmèr/a
   - eu: sukaldaria
-    es: cosinèr/a
+    es: codinèr/a
   - eu: kazetaria
     es: jornalista
   - eu: polizia
@@ -83,7 +83,7 @@ exercises:
   - eu: arkitektoa
     es: arquitecte/a
   - eu: igeltseroa
-    es: paleta
+    es: maçon
   - eu: nekazaria
     es: agricultor/a
   - eu: arrantzalea
@@ -100,7 +100,7 @@ exercises:
     es: De qué trabalhes?
 ---
 
-Aguesta leccion **amplie** es professions que ja vedes enla unitat de descripcion personau. Ací as un repertòri mès gran, centrat en es que apareishen en istòries e conversacions quotidianes sus vesins.
+Aguesta leccion **amplie** es professions que ja vedes ena unitat de descripcion personau. Ací as un repertòri mès gran, centrat en es que apareishen en istòries e conversacions quotidianes sus vesins.
 
 ## Repàs rapid
 
@@ -118,7 +118,7 @@ Aguesta leccion **amplie** es professions que ja vedes enla unitat de descripcio
 | Basc | Aranés |
 |---|---|
 | *erizaina* | infirmèr/a |
-| *sukaldaria* | cosinèr/a |
+| *sukaldaria* | codinèr/a |
 | *kazetaria* | jornalista |
 | *idazlea* | escrivan/a |
 | *abokatua* | avocat/a |
@@ -128,10 +128,10 @@ Aguesta leccion **amplie** es professions que ja vedes enla unitat de descripcio
 | *dendaria* | dependent/a |
 | *zerbitzaria* | servidor/a |
 | *mekanikaria* | mecanic/a |
-| *igeltseroa* | paleta |
+| *igeltseroa* | maçon |
 | *nekazaria* | agricultor/a |
 | *arrantzalea* | pescaire/a |
-| *gidaria* | conducent/a |
+| *gidaria* | conductor/a |
 | *administrazioko langilea* | trabalhador/a dera administracion |
 
 ## Sufixes que delaten era profession
@@ -141,7 +141,7 @@ Se te fixes, fòrça professions an sufixes tipics:
 - **`-ari` / `-lari`** → "eth/era que se dedique a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "eth/era que hè…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
 - **`-zain`** → "guardian/a de…": *erizain* (cuidador/a de malauts = infirmèr/a), *atezaina* (portèr/a).
-- **`-tzaile`** → fòrma productiva: *saltzailea* (venedor/a), *suhiltzailea* (pompèr/a).
+- **`-tzaile`** → forma productiva: *saltzailea* (venedor/a), *suhiltzailea* (pompèr/a).
 
 Saber identificar aguesti sufixes t'ajude a **endevinar** professions naues sense diccionari.
 
@@ -153,18 +153,18 @@ Eth patron ja lo coneishes des prumères unitats:
 - **Bera kazetaria da.** — Eth/Era ei jornalista.
 - **Gu ikasleak gara.** — Nosati èm estudiants.
 
-> Important: entà nomentar ua profession en generau, va damb article `-a`: *medikua*, *kazetaria*. (En parlar tanben sentiràs *mediku naiz*, sense article; es dues fòrmes son valides, mès en aguest cors utilizam era fòrma damb `-a`.)
+> Important: entà nomentar ua profession en generau, va damb article `-a`: *medikua*, *kazetaria*. (En parlar tanben sentiràs *mediku naiz*, sense article; es dues formes son valides, mès en aguest cors utilizam era forma damb `-a`.)
 
 ## Demandar pera profession
 
-| Pregunta | Aranés |
+| Qüestion | Aranés |
 |---|---|
 | *Zer da zure lanbidea?* | Quina ei era tua profession? |
 | *Zertan egiten duzu lan?* | De qué trabalhes? |
 | *Non egiten duzu lan?* | A on trabalhes? |
 | *Zer da bere lana?* | Quin ei eth sòn trabalh? |
 
-Y entà respóner sus un madeish o sus ua auta persona:
+E entà respóner sus un madeish o sus ua auta persona:
 
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Sò estudiant, mès tanben trabalhi de dependent.
 - *Bera erizaina da, ospitalean lan egiten du.* — Ei infirmèr/a, trabalhe en espitau.

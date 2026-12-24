@@ -26,9 +26,9 @@ exercises:
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" vò díder…'
   options:
-  - Hèsqui espòrt tres ores ara setmana
-  - Hèsqui tres espòrts
-  - Hèsqui espòrt tres còps ara setmana
+  - Hèi espòrt tres ores ara setmana
+  - Hèi tres espòrts
+  - Hèi espòrt tres còps ara setmana
   - Tres setmanes hènt espòrt
   answer: 2
   explanation: '*X aldiz* = X còps. *Astean hiru aldiz* = tres còps ara setmana.'
@@ -117,7 +117,7 @@ Parlar de **estil de vida** e **miei ambient** ei un blòc classic deth A2: se b
 
 > Frases tipiques:
 >
-> - *Kirola egiten dut astean hiru aldiz.* — Hèsqui espòrt tres còps ara setmana.
+> - *Kirola egiten dut astean hiru aldiz.* — Hèi espòrt tres còps ara setmana.
 > - *Erretzeari utzi diot.* — È deishat de humar.
 > - *Ez dut alkoholik edaten astegunetan.* — Non beui alcòl entre setmana.
 
@@ -167,7 +167,7 @@ Entà díder "X còps" emplegues era formula **nombre + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* — Ei de besonh redusir era contaminacion.
 - *Ez dut uste plastikoa ona denik.* — Non credi que eth plastic sigue bon.
 
-> Aguestes estructures (*-tzea + adjetivo + da*) son era formula A2 entà "ei important / convien / ei de besonh hèr X". Es trabalharam a hons ena unitat 4.
+> Aguestes estructures (*-tzea + adjectiu + da*) son era formula A2 entà "ei important / convien / ei de besonh hèr X". Es trabalharam a hons ena unitat 4.
 
 ## Vida deth barri
 
@@ -183,8 +183,8 @@ Entà díder "X còps" emplegues era formula **nombre + aldiz**:
 
 > *Gure auzoan jaiak antolatzeko bilera dago ostegunean. Ainarak parte hartzen du beti.*
 
-## Mini-tèxte modèle
+## Mini-tèxte modèl
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Nòta culturau:** es *auzo-elkarteak* (associacions de vesins) son ua pèça fondamentau dera vida sociau en fòrça pòbles d'Euskal Herria. Organizènen hèstes, talhèrs de basc, gessudes ara montanha e campanhes meientambientaus. Participar ei ua des melhores manères de practicar era lengua en usatge reau.
+> **Nòta culturau:** es *auzo-elkarteak* (associacions de vesins) son ua pèça fondamentau dera vida sociau en fòrça pòbles d'Euskal Herria. Organizen hèstes, talhèrs de basc, gessudes ara montanha e campanhes deth miei ambient. Participar ei ua des melhores manères de practicar era lengua en usatge reau.

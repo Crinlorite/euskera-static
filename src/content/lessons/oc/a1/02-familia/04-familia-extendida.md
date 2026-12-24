@@ -20,7 +20,7 @@ exercises:
   - eu: lehengusu
     es: cosin
   - eu: lehengusina
-    es: cosina
+    es: cosia
   - eu: iloba
     es: nebot/neboda
 - id: ex-fe-mc1

@@ -74,7 +74,7 @@ exercises:
     es: arquitècte/a
 ---
 
-A2 t'daurís eth mon deth **trabalh** ath delà de "sò estudiant / sò professor". Ara entres a parlar de:
+A2 te daurís eth mon deth **trabalh** ath delà de "sò estudiant / sò professor". Ara entres a parlar de:
 
 - Tipes de trabalh e jornades.
 - Entrevista laborau.
@@ -138,7 +138,7 @@ Recòrda aguest sufix d'A1 — productiu en mestièrs:
 | Mieja jornada | *Lanaldi erdia* |
 | Ora extra | *Aparteko ordua* |
 | Trabalhar de 9 a 5 | *Bederatzietatik bostetara lan egin* |
-| Torn de maitin / tarde / net | *Goizeko / arratsaldeko / gaueko txanda* |
+| Torn de maitin / vrèspe / net | *Goizeko / arratsaldeko / gaueko txanda* |
 | Vacances | *Oporrak* |
 | Permís | *Baimena* |
 
@@ -181,13 +181,13 @@ Entà descríuer eth tòn trabalh en tèrmes mès complèxes, te conven usar era
 | Era empresa a on trabalhi | *Lan egiten dudan enpresa* |
 | Es companhs que coneishi | *Ezagutzen ditudan lankideak* |
 | Eth sòlde que guenhi | *Jasotzen dudan soldata* |
-| Eth cors que hec | *Egin nuen ikastaroa* |
+| Eth cors que hèi | *Egin nuen ikastaroa* |
 
 > **Com se forme:** vèrb en present o passat + sufix **-(e)n** + substantiu.
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (quan ja acabe en -n, non s'ahig cap causa extra).
 
-> Ei un recors clau entà A2 qu'apareish ena unitat 5 damb diuèrsi usatges: ena entrevista (*duzun esperientzia*) e en presentacions (*ezagutzen dudan jendea*). En B1 s'apraprofondís.
+> Ei un recors clau entà A2 qu'apareish ena unitat 5 damb diuèrsi usatges: ena entrevista (*duzun esperientzia*) e en presentacions (*ezagutzen dudan jendea*). En B1 s'aprofondís.
 
 ## Mini-dialòg: lan-elkarrizketa
 

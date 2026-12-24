@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bihar Bilbora joango naiz" signifique…'
   options:
-  - Ier anèc a Bilbao
+  - Ager anè a Bilbao
   - Deman anarè a Bilbao
   - Sòli anar a Bilbao
-  - Estoi en tot anar a Bilbao
+  - Estau en tot anar a Bilbao
   answer: 1
   explanation: '*Joango naiz* = anarè. Eth futur se forme damb eth participi + *-go* (joan → joango) e er auxiliar en present.'
 - id: ex-a2-et1-mc2
@@ -63,7 +63,7 @@ exercises:
   - eu: egingo dut
     es: ac harè
   - eu: ikusiko dugu
-    es: ac veirèm
+    es: ac veiram
   - eu: hartuko duzu
     es: ac preneràs
   - eu: jango dute
@@ -77,11 +77,11 @@ exercises:
   - eu: izango dut
     es: ac aurè
   - eu: egongo gara
-    es: estarèm
+    es: estaram
   - eu: ikasiko dut
     es: aprenerè / estudiarè
   - eu: erosiko dugu
-    es: ac cromparèm
+    es: ac cromparam
   - eu: helduko da
     es: arribarà
 - id: ex-a2-et1-mp
@@ -101,9 +101,9 @@ exercises:
     es: bukatuko (acabarà)
 ---
 
-Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era tresau pòrta: **eth futur** (*geroaldia*). Era bona notícia: se ja domines es participis (e es domines dempús der A1!), eth futur ei quasi un present — se bastís **sus eth participi**, sense formes naues der auxiliar.
+Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era tresau pòrta: **eth futur** (*geroaldia*). Era bona notícia: se ja domines es participis (e es domines dempús der A1!), eth futur ei quasi un regau — se bastís **sus eth participi**, sense formes naues der auxiliar.
 
-## Era formula
+## Era fòrmula
 
 > **participi + -ko / -go + auxiliar en PRESENT**
 
@@ -112,10 +112,10 @@ Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era 
 | Anarè | *joango naiz* | joan + **-go** + naiz |
 | Mengerè | *jango dut* | jan + **-go** + dut |
 | Cromparè | *erosiko dut* | erosi + **-ko** + dut |
-| Ac veirèm | *ikusiko dugu* | ikusi + **-ko** + dugu |
+| Ac veiram | *ikusiko dugu* | ikusi + **-ko** + dugu |
 | Arribarà | *helduko da* | heldu + **-ko** + da |
 
-**Er auxiliar non cambie**: ei eth madeish *naiz/da/dut/dugu…* de tostemp. L'unica causa naua ei eth sufixe deth participi.
+**Er auxiliar non cambie**: ei eth madeish *naiz/da/dut/dugu…* de tostemp. Era unica causa naua ei eth sufixe deth participi.
 
 ## -ko o -go? Era unica nòrma que cau memorizar
 
@@ -130,9 +130,9 @@ Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era 
 
 | Present | Futur | Exemple |
 |---|---|---|
-| naiz (soi) | **izango naiz** | *Irakasle izango naiz.* — Serè professor. |
-| dut (è/è) | **izango dut** | *Denbora izango dut.* — Aurè temps. |
-| nago (estoi) | **egongo naiz** | *Etxean egongo naiz.* — Estarè en casa. |
+| naiz (sò) | **izango naiz** | *Irakasle izango naiz.* — Serè professor. |
+| dut (è / è [auxiliar]) | **izango dut** | *Denbora izango dut.* — Aurè temps. |
+| nago (estau) | **egongo naiz** | *Etxean egongo naiz.* — Estarè en casa. |
 
 Fixa-te: *izan* servís entà **èster** e entà **auer** — ac diferéncie er auxiliar (*izango naiz* / *izango dut*).
 
@@ -140,9 +140,9 @@ Fixa-te: *izan* servís entà **èster** e entà **auer** — ac diferéncie er 
 
 > *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Deman ath maitin harè espòrt, e dempús mengerè damb es amics.
 >
-> *Datorren astean amona **ikusiko dugu**.* — Era setmana que ven veirèm era pairina.
+> *Datorren astean amona **ikusiko dugu**.* — Era setmana que ven veiram era mairia.
 >
-> *Ez kezkatu, garaiz **helduko gara**.* — Non te preocupes, arribarèm a temps.
+> *Ez kezkatu, garaiz **helduko gara**.* — Non te preocupes, arribaram a temps.
 >
 > *Noiz **esango diozu** egia?* — Quan li diràs era vertat?
 
@@ -158,4 +158,4 @@ Fixa-te: *izan* servís entà **èster** e entà **auer** — ac diferéncie er 
 
 ## Truc d'estudi
 
-Eth futur basc ei coma eth "anar a + vèrb" en un sentit: **non as de besonh d'apréner conjugacions naues**, sonque era pèça *-ko/-go*. Se dobtes, pense en participi (que ja eth sabs deth passat: *erosi dut* = l'è crompat) e pega-li eth sufixe: *erosiko dut*.
+Eth futur basc ei coma eth "anar a + vèrb" en un sentit: **non as de besonh d'apréner conjugacions naues**, sonque era pèça *-ko/-go*. Se dobtes, pense en participi (que ja ac sabs deth passat: *erosi dut* = l'è crompat) e pega-li eth sufixe: *erosiko dut*.

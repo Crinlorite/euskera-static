@@ -18,12 +18,12 @@ exercises:
   - Coma te clames?
   - Coma ès?
   - Coma estàs?
-  - De on ès?
+  - D'on ès?
   answer: 1
   explanation: '"Nolakoa" qüestione pera qualitat o eth "coma ei" de quauquarren o quauquarrés — descripcion permanenta, non estat passatgèr.'
 - id: ex-nlk-mc2
   type: multiple-choice
-  prompt: Vòs díder "Soi nauta". Coma ac ditzes?
+  prompt: Vòs díder "Sò nauta". Coma ac dides?
   options:
   - Ni altu naiz
   - Ni altua naiz
@@ -42,7 +42,7 @@ exercises:
   prompt: Hura ___ da. (Eth ei baish) — utilize "baxu" + article.
   answers:
   - baxua
-  explanation: 'Fòrma estandard: er adjectiu tostemp damb `-a` finau.'
+  explanation: 'Forma estandard: er adjectiu tostemp damb `-a` finau.'
 - id: ex-nlk-fc
   type: flashcards
   cards:
@@ -94,7 +94,7 @@ exercises:
   - eu: polita
     es: polit
   - eu: itsusia
-    es: lèg
+    es: lèd
 ---
 
 Quan vòs descríuer coma ei ua persona o ua causa de manèra **establa** (fisicament, en generau), en basc utilizam era qüestion **Nolakoa da?** ("coma ei?") e responem damb eth vèrb **izan** + un adjectiu damb era marca `-a` finau.
@@ -107,13 +107,13 @@ Quan vòs descríuer coma ei ua persona o ua causa de manèra **establa** (fisic
 | *Nolakoa da?* | Coma ei? (a "eth/era") |
 | *Nolakoak dira?* | Coma son? (a "eri/eres") |
 
-> **Nolakoa** = coma? (en sentit de qualitat). Non confones damb **nola** ("coma" en estat: *nola dago?* = coma està?). Era diferéncia damb *egon* l'as a veir ena leçon 4.
+> **Nolakoa** = coma? (en sentit de qualitat). Non confongues damb **nola** ("coma" en estat: *nola dago?* = coma està?). Era diferéncia damb *egon* l'as a veir ena leccion 4.
 
 ## Era estructura: subjècte + adjectiu + izan
 
 Er esquema ei fòrça regular. Er adjectiu pòrte tostemp era `-a` der article:
 
-- *Ni **altua** naiz.* — Jo soi naut/nauta.
+- *Ni **altua** naiz.* — Jo sò naut/nauta.
 - *Zu **txikia** zara.* — Tu ès petit/petita.
 - *Hura **polita** da.* — Eth/era ei polit/polida.
 - *Gu **gazteak** gara.* — Nosati èm joeni. (plurau: `-ak`)
@@ -136,13 +136,13 @@ Er esquema ei fòrça regular. Er adjectiu pòrte tostemp era `-a` der article:
 ## Exemples en us
 
 - *Nire ama altua eta argala da.* — Ma maire ei nauta e prima.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Eth frair de Mikel ei joen, mès jo soi gran.
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Eth frair de Mikel ei joen, mès jo sò gran.
 - *Etxe hau handia da; nire etxea txikia da.* — Aguesta casa ei grana; ma casa ei petita.
 
 ## Negacion e intensitat
 
-- **Ni ez naiz altua.** — Non soi nauta.
+- **Ni ez naiz altua.** — Non sò nauta.
 - **Hura oso polita da.** — Eth/era ei fòrça polit/a. (*oso* = fòrça)
-- **Ez naiz oso lodia.** — Non soi fòrça grassa.
+- **Ez naiz oso lodia.** — Non sò fòrça grassa.
 
-> Entà suavizar utilize **oso** (fòrça) o **nahiko** (pro): *nahiko altua naiz* ("soi pro nauta"). Entà negar metes **ez** deuant deth vèrb, coma ja vedes damb *izan*.
+> Entà suavizar utilize **oso** (fòrça) o **nahiko** (pro): *nahiko altua naiz* ("sò pro nauta"). Entà negar metes **ez** deuant deth vèrb, coma ja vedes damb *izan*.

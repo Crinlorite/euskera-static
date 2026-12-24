@@ -29,12 +29,12 @@ exercises:
   - Perque comence damb J
   - Perque ei un vèrb intransitiu (non a objècte)
   - Perque ei un vèrb irregular
-  - Perque ei un vèrb dera prumèra conjugason
+  - Perque ei un vèrb dera prumèra conjugacion
   answer: 1
   explanation: Es vèrbs sense objècte (anar, vier, desvelhar-se...) an izan (naiz/zara/da). Es que an objècte an ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Vòs díder "Maialen a vengut tard". Quin ac ditzes?
+  prompt: Vòs díder "Maialen a vengut tard". Quin ac dides?
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
@@ -53,7 +53,7 @@ exercises:
   prompt: An anat ath cinèma = Zinera joan ___.
   answers:
   - dira
-  explanation: '"Joan" a izan; "eths" → *dira*. Resultat: *haiek zinera joan dira*.'
+  explanation: '"Joan" a izan; "eri" → *dira*. Resultat: *haiek zinera joan dira*.'
 - id: ex-03-jn-fc
   type: flashcards
   cards:
@@ -68,7 +68,7 @@ exercises:
   - eu: jaiki naiz
     es: m'è lheuada/lheuat
   - eu: dutxatu naiz
-    es: m'è duchada/duchat
+    es: m'è dochat
   - eu: jantzi naiz
     es: m'è vestida/vestit
   - eu: oheratu naiz
@@ -76,7 +76,7 @@ exercises:
   - eu: lokartu naiz
     es: m'è adormida/adormit
   - eu: erori naiz
-    es: m'è queiguda/queigut
+    es: è cadut
   - eu: eseri naiz
     es: m'è assetada/assetat
   - eu: igo naiz
@@ -125,29 +125,29 @@ Aguesta ei **era règla fondamentau** deth basc e era dificultat principau d'agu
 | *esnatu* | **esnatu naiz** | m'è desvelhada/desvelhat |
 | *jaiki* | **jaiki naiz** | m'è lheuada/lheuat |
 | *altxatu* | **altxatu naiz** | m'è lheuada/lheuat |
-| *dutxatu* | **dutxatu naiz** | m'è duchada/duchat |
+| *dutxatu* | **dutxatu naiz** | m'è dochat |
 | *jantzi* | **jantzi naiz** | m'è vestida/vestit |
 | *oheratu* | **oheratu naiz** | m'è anada/anat a dormir |
 | *lokartu* | **lokartu naiz** | m'è adormida/adormit |
-| *erori* | **erori naiz** | m'è queiguda/queigut |
+| *erori* | **erori naiz** | è cadut |
 | *eseri* | **eseri naiz** | m'è assetada/assetat |
 | *gaixotu* | **gaixotu naiz** | m'è malautida/malautit |
 | *egon* | **egon naiz** | è estada/estat |
 
-## Conjugason completa
+## Conjugacion completa
 
 Damb *joan* (anar):
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
-| Ni | **joan naiz** | È anada/anat |
-| Zu | **joan zara** | As anada/anat |
-| Hura | **joan da** | A anada/anat |
-| Gu | **joan gara** | Auem anada/anat |
-| Zuek | **joan zarete** | Auetz anada/anat |
-| Haiek | **joan dira** | An anada/anat |
+| Ni | **joan naiz** | È anat |
+| Zu | **joan zara** | As anat |
+| Hura | **joan da** | A anat |
+| Gu | **joan gara** | Auem anat |
+| Zuek | **joan zarete** | Auetz anat |
+| Haiek | **joan dira** | An anat |
 
-> Es pronoms aciu van **sense -k** (van damb NOR, non damb NORK): *ni*, non *nik*; *Maialen*, non *Maialenek*. En aguest patron es nòms pròpis van coma tau: *Egoitz etorri da* (Egoitz a vengut), *Maialen joan da* (Maialen a anada/anat).
+> Es pronoms aciu van **sense -k** (van damb NOR, non damb NORK): *ni*, non *nik*; *Maialen*, non *Maialenek*. En aguest patron es nòms pròpis van coma tau: *Egoitz etorri da* (Egoitz a vengut), *Maialen joan da* (Maialen a anat).
 
 ## Comparason costat a costat
 
@@ -166,8 +166,8 @@ Damb *joan* (anar):
 - *Lanera autobusez joan naiz.* — È anada/anat ath trabalh en autobús.
 - *Etxera oinez etorri naiz.* — È venguda/vengut a casa a pè.
 - *Egoitz berandu jaiki da gaur.* — Egoitz s'a lheuat tard aué.
-- *Gu zinera joan gara.* — Nosati/Nautes auem anat ath cinèma.
-- *Haiek tabernan egon dira.* — Eths an estat ena taverna.
+- *Gu zinera joan gara.* — Nosati/Nosates auem anat ath cinèma.
+- *Haiek tabernan egon dira.* — Eri an estat ena tavèrna.
 
 ## Negacion
 
@@ -185,4 +185,4 @@ Damb *joan* (anar):
 
 Fixa-te en coma cambie er auxiliar entre vèrbs: *joan **naiz*** (intransitiu) vs *bazkaldu **dut*** (transitiu). Ei era coreografia constanta deth basc.
 
-> **Entà fixar era idèa:** memoriza en blòc "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ei eth peloton des **NAIZ**. Es auti (jan, edan, ikusi, hartu, egin, erosi…) quèden quasi toti ena equipa **DUT**.
+> **Entà fixar era idèa:** memoriza en blòc "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ei eth peloton des **NAIZ**. Es auti (jan, edan, ikusi, hartu, egin, erosi…) quèien quasi toti ena equipa **DUT**.

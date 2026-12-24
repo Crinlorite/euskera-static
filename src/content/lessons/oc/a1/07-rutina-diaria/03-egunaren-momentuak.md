@@ -18,30 +18,30 @@ exercises:
   options:
   - pera net
   - peth maitin
-  - a mieidia
+  - a meddia
   - ara madeish
   answer: 1
   explanation: '"Goiz" = maitin; damb eth locatiu "-ean": "peth maitin".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Vòs díder "es ueit deth maitin". Com ac ditzes?
+  prompt: Vòs díder "es ueit deth maitin". Com ac dides?
   options:
   - zortziak goizean
   - goizeko zortziak
   - goiz zortziak
   - zortzi goizeko
   answer: 1
-  explanation: 'Entà precisar maitin/tarde se met dauant era part deth dia damb eth sufix "-(e)ko": *goizeko zortziak* (es ueit deth maitin).'
+  explanation: 'Entà precisar maitin/vrèspe se met dauant era part deth dia damb eth sufix "-(e)ko": *goizeko zortziak* (es ueit deth maitin).'
 - id: ex-03-em-fb1
   type: fill-in-blank
-  prompt: Pera tarde = ___ (remplís era paraula completa).
+  prompt: Peth vrèspe = ___ (emplena era paraula completa).
   answers:
   - arratsaldean
   - Arratsaldean
-  explanation: '"Arratsalde" = tarde; damb locatiu "-(e)an": *arratsaldean* (pera tarde).'
+  explanation: '"Arratsalde" = vrèspe; damb locatiu "-(e)an": *arratsaldean* (peth vrèspe).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: Pera net = ___ (remplís era paraula completa).
+  prompt: Pera net = ___ (emplena era paraula completa).
   answers:
   - gauean
   - Gauean
@@ -52,9 +52,9 @@ exercises:
   - eu: goizean
     es: peth maitin
   - eu: eguerdian
-    es: a mieidia
+    es: a meddia
   - eu: arratsaldean
-    es: pera tarde
+    es: peth vrèspe
   - eu: iluntzean
     es: ath capvèspre
   - eu: gauean
@@ -64,16 +64,16 @@ exercises:
   - eu: bihar
     es: deman (dia següent)
   - eu: atzo
-    es: ger
+    es: ager
 - id: ex-03-em-fc
   type: flashcards
   cards:
   - eu: goiza
     es: eth maitin
   - eu: eguerdia
-    es: eth mieidia
+    es: eth meddia
   - eu: arratsaldea
-    es: era tarde
+    es: eth vrèspe
   - eu: iluntzea
     es: eth vespre
   - eu: gaua
@@ -81,9 +81,9 @@ exercises:
   - eu: goizean
     es: peth maitin
   - eu: eguerdian
-    es: a mieidia
+    es: a meddia
   - eu: arratsaldean
-    es: pera tarde
+    es: peth vrèspe
   - eu: iluntzean
     es: ath vespre
   - eu: gauean
@@ -91,7 +91,7 @@ exercises:
   - eu: goizeko zortziak
     es: es ueit deth maitin
   - eu: arratsaldeko hirurak
-    es: es tres dera tarde
+    es: es tres deth vrèspe
   - eu: gaueko hamarrak
     es: es dètz dera net
   - eu: gaur
@@ -102,56 +102,56 @@ exercises:
     es: deman (dia següent)
 ---
 
-Es parts deth dia en euscaro foncionen damb dus sufixes clau: **`-(e)an`** ("en/per") e **`-(e)ko`** ("de") segon entà qué es hèsques servir. Çò de bon ei que se combinen de manèra regulara damb totes es paraules.
+Es parts deth dia en basc foncionen damb dus sufixes clau: **`-(e)an`** ("en/per") e **`-(e)ko`** ("de") segon entà qué es hèsques servir. Çò de bon ei que se combinen de manèra regulara damb totes es paraules.
 
 ## Es paraules de basa
 
-| Euscaro | Aranés |
+| Basc | Aranés |
 |---|---|
 | *goiza* | eth maitin |
-| *eguerdia* | eth mieidia |
-| *arratsaldea* | era tarde |
+| *eguerdia* | eth meddia |
+| *arratsaldea* | eth vrèspe |
 | *iluntzea* | eth vespre |
 | *gaua* | era net |
 
-## "Peth maitin / pera tarde" — locatiu `-(e)an`
+## "Peth maitin / peth vrèspe" — locatiu `-(e)an`
 
-Entà díder quan (en quin moment deth dia) se passe quauquarren, afig **-(e)an** ara arraditz:
+Entà díder quan (en quin moment deth dia) se passe quauquarren, ahig **-(e)an** ara arraïtz:
 
-| Quan | Euscaro |
+| Quan | Basc |
 |---|---|
 | peth maitin | **goizean** |
-| a mieidia | **eguerdian** |
-| pera tarde | **arratsaldean** |
+| a meddia | **eguerdian** |
+| peth vrèspe | **arratsaldean** |
 | ath vespre | **iluntzean** |
 | pera net | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Peth maitin preni cafè.
 >
-> *Arratsaldean lagunekin egoten naiz.* — Pera tarde sò damb es amics.
+> *Arratsaldean lagunekin egoten naiz.* — Peth vrèspe sò damb es amics.
 >
 > *Gauean lo egiten dut.* — Pera net duèrmi.
 
-## "Deth maitin / dera tarde" — sufix `-(e)ko`
+## "Deth maitin / deth vrèspe" — sufix `-(e)ko`
 
 Entà precisar **a quina ora deth dia**, metes era paraula damb **-(e)ko** dauant dera ora:
 
-| Ora exacta | Euscaro |
+| Ora exacta | Basc |
 |---|---|
 | es 8 deth maitin | **goizeko zortziak** |
-| es 12 deth mieidia | **eguerdiko hamabiak** |
-| es 5 dera tarde | **arratsaldeko bostak** |
+| es 12 deth meddia | **eguerdiko hamabiak** |
+| es 5 deth vrèspe | **arratsaldeko bostak** |
 | es 9 dera net | **gaueko bederatziak** |
 
 > *Goizeko zazpietan esnatzen naiz.* — M'aishèqui as sèt deth maitin.
 >
-> *Arratsaldeko hirurak dira.* — Son es tres dera tarde.
+> *Arratsaldeko hirurak dira.* — Son es tres deth vrèspe.
 
 ## Marcaires temporaus basics
 
 Aguesti te gesseràn cada dia:
 
-| Euscaro | Aranés |
+| Basc | Aranés |
 |---|---|
 | *gaur* | aué |
 | *atzo* | ager |
@@ -161,14 +161,14 @@ Aguesti te gesseràn cada dia:
 | *gero* | dempús |
 | *lehen* | abans |
 
-> Atencion: hè atencion a **bihar** (eth dia següent, "deman") e **goiza** (eth maitin, enquiath mieidia). Son dues paraules diferentes, coma en aranés ("deman" e "maitin").
+> Atencion: hè atencion a **bihar** (eth dia següent, "deman") e **goiza** (eth maitin, enquiath meddia). Son dues paraules diferentes, coma en aranés ("deman" e "maitin").
 
 ## En tot combinar-ac tot
 
 > *Bihar goizean lanera joango naiz.* — Deman peth maitin anarè a trabalhar.
 >
-> *Atzo arratsaldean zinemara joan ginen.* — Ager pera tarde anèrem ath cinèma.
+> *Atzo arratsaldean zinemara joan ginen.* — Ager peth vrèspe anèrem ath cinèma.
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Aué as dètz dera net soparè.
 
-> **Nòta culturau:** Euskal Herria ei famosa peth sòn *iluntze* — aquera ora deth vespre ena quau es *cuadrillas* gessen a hèr eth *poteo* (ronda de *potes/zuritos*). Non ei era tarde ne era net: ei un moment deth dia damb identitat pròpria.
+> **Nòta culturau:** Euskal Herria ei famosa peth sòn *iluntze* — aquera ora deth vespre ena quau es *cuadrillas* gessen a hèr eth *poteo* (ronda de *potes/zuritos*). Non ei eth vrèspe ne era net: ei un moment deth dia damb identitat pròpria.

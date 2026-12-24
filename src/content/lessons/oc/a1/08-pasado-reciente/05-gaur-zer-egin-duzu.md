@@ -5,7 +5,7 @@ code: 05-gaur-zer-egin-duzu
 unit: 08-pasado-reciente
 level: a1
 order: 5
-title: Conda eth tòn dia de uei (leçon integradora)
+title: Conda eth tòn dia d'aué (leccion integradora)
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -28,20 +28,20 @@ exercises:
   type: multiple-choice
   prompt: Ena frasa "Mikelek egunkaria irakurri du", per qué "Mikelek" pòrte -k?
   options:
-  - Pr'amor qu'ei un nòm basco
+  - Pr'amor qu'ei un nòm basc
   - Pr'amor qu'ei eth subjècte d'un vèrb transitiu (NORK)
   - Pr'amor que signifique plurau
   - Ei un error, aurie d'èster sonque Mikel
   answer: 1
-  explanation: 'En euskèra eth subjècte des vèrbs transitius pòrte era marca NORK (-k): Mikel**ek** a liejut eth diari.'
+  explanation: 'En basc eth subjècte des vèrbs transitius pòrte era marca NORK (-k): Mikel**ek** a liejut eth diari.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Èi dejuat torrades e cafè = Tostadak eta kafea ___ ___ (aumplís: partizipio + auxiliar entà \"jo\")."
+  prompt: "Èi esdejoat torrades e cafè = Tostadak eta kafea ___ ___ (aumplís: participi + auxiliar entà \"jo\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Entà \"préner/minjar diuèrses causes\" s'emplegue *ditut* (auxiliar plurau d'ukan): *hartu/jan ditut*. Tanben vau *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Sò anat ar euskaltegi a pè = Euskaltegira oinez ___ ___ (aumplís: partizipio + auxiliar).'
+  prompt: 'Sò anat ar euskaltegi a pè = Euskaltegira oinez ___ ___ (aumplís: participi + auxiliar).'
   answers:
   - joan naiz
   explanation: '"Joan" intransitiu + "naiz" entara 1a persona = "joan naiz".'
@@ -49,15 +49,15 @@ exercises:
   type: flashcards
   cards:
   - eu: Gaur zer egin duzu?
-    es: Qué as hèt uei?
+    es: Qué as hèt aué?
   - eu: Gaur goizean lanera joan naiz
     es: Aguest maitin sò anat ath trabalh
   - eu: Etxean gosaldu dut
-    es: Èi dejuat a casa
+    es: Èi esdejoat a casa
   - eu: Eguerdian lagunekin bazkaldu dut
     es: A meddia èi dinat damb amics
   - eu: Arratsaldean kafea hartu dut
-    es: Pera vrespada èi pres cafè
+    es: Peth vrèspe èi pres cafè
   - eu: Buelta bat eman dut
     es: Èi hèta ua virada
   - eu: Erosketak egin ditut
@@ -74,7 +74,7 @@ exercises:
     es: Èi aprés fòrça
 ---
 
-Aguesta leçon amasse tot eth materiau dera unitat: passat recent damb es dus auxiliars, marcaires temporaus, parts deth dia e vèrbs quotidians. Er objectiu ei que pogues condar eth tòn dia complet.
+Aguesta leccion amasse tot eth materiau dera unitat: passat recent damb es dus auxiliars, marcaires temporaus, parts deth dia e vèrbs quotidians. Er objectiu ei que pogues condar eth tòn dia complet.
 
 ## Er esquèma mentau
 
@@ -83,8 +83,8 @@ Entà condar eth dia, seguís aguest recorregut:
 1. **Quan t'as desvelhat** → *Gaur ___etan esnatu naiz.*
 2. **Qué as hèt peth maitin** → *Goizean ...*
 3. **Cossí ès anat en bèth lòc** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Qué as minjat / beuut** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
-5. **Qué as hèt pera vrespada** → *Arratsaldean ...*
+4. **Qué as minjat / begut** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+5. **Qué as hèt peth vrèspe** → *Arratsaldean ...*
 6. **Quan e cossí t'as ajaçat** → *Gauean ___etan oheratu naiz.*
 
 ## Modèl: eth dia de Maialen
@@ -98,11 +98,11 @@ Entà condar eth dia, seguís aguest recorregut:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Traduccion aproximada:
-> *Uei me sò desvelhat as sèt deth maitin. De seguit me sò lheuat e me sò dochat. Entà dejuar èi pres cafè damb lèit e èi minjat torrades. Dempús èi gessut de casa e sò anat a pè ar euskaltegi. Peth maitin èi estudiat euskèra e èi parlat damb companhs.*
+> *Aué me sò desvelhat as sèt deth maitin. De seguit me sò lheuat e me sò dochat. Entà esdejoar èi pres cafè damb lèit e èi minjat torrades. Dempús èi gessut de casa e sò anat a pè ar euskaltegi. Peth maitin èi estudiat basc e èi parlat damb companhs.*
 >
 > *A meddia sò tornat a casa. Entà dinar èi minjat ensalada e peish. Dempús m'èi hèt era sièsta.*
 >
-> *Pera vrespada èi hèt era crompa: èi crompat pan, fruta e lèit. Après èi pres cafè damb un amic en bar.*
+> *Peth vrèspe èi hèt era crompa: èi crompat pan, fruta e lèit. Après èi pres cafè damb un amic en bar.*
 >
 > *Èi sopat a casa, èi vist un shinhau era television e me sò ajaçat as onze.*
 
@@ -111,7 +111,7 @@ Traduccion aproximada:
 Seguís era madeisha plantilha mès damb era tua informacion reau. Repassa aguestes dues causes mentre escriues:
 
 1. **Eth vèrb ei transitiu o intransitiu?** S'a objècte → *dut/duzu/du…* (damb subjècte -k). Se non → *naiz/zara/da…*
-2. **Era accion ei abituau o passat recent?** Abituau = *-tzen/-ten + auxiliar*. Passat recent = partizipio sense sufix + auxiliar.
+2. **Era accion ei abituau o passat recent?** Abituau = *-tzen/-ten + auxiliar*. Passat recent = participi sense sufix + auxiliar.
 
 ## Errors tipics a evitar
 
@@ -120,18 +120,18 @@ Seguís era madeisha plantilha mès damb era tua informacion reau. Repassa agues
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ei intransitiu, va damb *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ei transitiu: subjècte damb -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se vòs passat recent, sense *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complet) | Damb *atzo* e autri periòdes ja barrats s'emplegue en Hegoalde eth passat complet; eth passat recent ei entà uei. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complet) | Damb *atzo* e autri periòdes ja barrats s'emplegue en Hegoalde eth passat complet; eth passat recent ei entà aué. |
 
-> **Nòta:** entàs accions d'ièr s'emplegue eth passat complet (*joan nintzen*, *jan nuen*), qu'ei pròpri deth nivèu A2. En A1 centra-te en condar çò de **uei** damb eth passat recent; se bèth còp dides *atzo joan naiz* te compreneràn (en Iparralde se ditz atau), mès en Hegoalde çò normau ei *atzo joan nintzen*.
+> **Nòta:** entàs accions d'ager s'emplegue eth passat complet (*joan nintzen*, *jan nuen*), qu'ei pròpri deth nivèu A2. En A1 centra-te en condar çò de **aué** damb eth passat recent; se bèth còp dides *atzo joan naiz* te compreneràn (en Iparralde se ditz atau), mès en Hegoalde çò normau ei *atzo joan nintzen*.
 
 ## Combinant-ac damb er abituau
 
 Açò ei clau: es dus sistèmes conviuen e soent se barregen ena madeisha convèrsa.
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Cada dia me desvelhi as sèt, mès uei me sò desvelhat as sèt e mieja.
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Cada dia me desvelhi as sèt, mès aué me sò desvelhat as sèt e mieja.
 >
-> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normaument prengui cafè, mès uei èi pres tè.
+> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normaument prengui cafè, mès aué èi pres tè.
 
-Saber alternar ei era basa deth nivèu A1: se dominès es dues formes e es dus auxiliars, ja as era colomna vertebrau dera euskèra orau quotidiana.
+Saber alternar ei era basa deth nivèu A1: se domines es dues formes e es dus auxiliars, ja as era colomna vertebrau deth basc orau quotidian.
 
-> **Entà acabar:** era melhor manèra de fixar tot açò ei *condar eth tòn dia en votz nauta cada net abans d'ajaçar-te*, pendent ua setmana. Se te manque ua paraula, cèrca-la — mès er exercici mentau de passar-ac tot a euskèra ei çò qu'automatize eth sistèma NOR/NOR-NORK. Aurrera!
+> **Entà acabar:** era melhor manèra de fixar tot açò ei *condar eth tòn dia en votz nauta cada net abans d'ajaçar-te*, pendent ua setmana. Se te manque ua paraula, cèrca-la — mès er exercici mentau de passar-ac tot ath basc ei çò qu'automatize eth sistèma NOR/NOR-NORK. Aurrera!

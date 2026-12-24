@@ -113,7 +113,7 @@ Entà "tant coma" damb substantiu o quantitat:
 | Tant de sòs coma jo | *Nik **adina** diru* |
 | Tanti ans coma Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — Agi tanti ans coma tu.
+> *Zuk adina urte ditut.* — Èi tanti ans coma tu.
 >
 > *Garazik nik beste irakurtzen du.* — Garazi lieg tant coma jo.
 
@@ -126,7 +126,7 @@ Ua auta forma d'egalitat, aguest còp de **mòde** o **manèra**:
 | Aranés | Basc |
 |---|---|
 | Coma tu | *Zu **bezala*** / *Zure **moduan*** |
-| Hèigui coma tu | *Zuk egin duzun **moduan** egiten dut* |
+| Hèi coma tu | *Zuk egin duzun **moduan** egiten dut* |
 | Ua casa coma era tua | *Zurea **bezalako** etxea* |
 | Parle coma sa maire | *Amaren **moduan** hitz egiten du* |
 
@@ -134,7 +134,7 @@ Ua auta forma d'egalitat, aguest còp de **mòde** o **manèra**:
 >
 > - *Zu **bezain** altua* — tan naut coma tu (qualitat)
 > - *Zuk **bezala** hitz egiten du* — parle coma tu (mòde)
-> - *Zuk **adina** ikasten du* — estúdie tant coma tu (quantitat)
+> - *Zuk **adina** ikasten du* — estudie tant coma tu (quantitat)
 
 ## Superlatiu: *-en + a*
 
@@ -177,8 +177,8 @@ Equivalents superlatius de quantitat o frequéncia:
 | Aranés | Basc |
 |---|---|
 | Çò que mès me shauta | *Gehien gustatzen zaidana* |
-| Çò que mens hèigui | *Gutxien egiten dudana* |
-| Qui mès estúdie | *Gehien ikasten duena* |
+| Çò que mens hèi | *Gutxien egiten dudana* |
+| Qui mès estudie | *Gehien ikasten duena* |
 
 ## Mini-comparason culturau
 
@@ -188,9 +188,9 @@ Frases tipiques:
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ei era accion mès grana en favor deth basc.
 - *San Fermin festa famatuena da.* — San Fermin ei era hèsta mès famosa.
 
-## Tric entà memorizar
+## Truc entà memorizar
 
-| Fòrma | Exemple |
+| Forma | Exemple |
 |---|---|
 | Comparatiu (mès X que Y) | *Y baino X-**agoa*** |
 | Egalitat (tan X coma Y) | *Y bezain X* |

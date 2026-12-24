@@ -27,7 +27,7 @@ exercises:
     es: corredor
 - id: ex-09-01-mc1
   type: multiple-choice
-  prompt: Te vòs duchar. A quina abitacion vas?
+  prompt: Te vòs dochar. A quina abitacion vas?
   options:
   - sukaldea
   - logela
@@ -40,7 +40,7 @@ exercises:
   prompt: '"Egongela" ei...'
   options:
   - era cramba
-  - era cosina
+  - era codina
   - eth salon
   - era terrassa
   answer: 2
@@ -50,7 +50,7 @@ exercises:
   prompt: 'Dromim ena ___ (en aranés: cramba).'
   answers:
   - logela
-  explanation: '"Logela" = "lo" (sòmn) + "gela" (sala).'
+  explanation: '"Logela" = "lo" (sòm) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards
   cards:
@@ -61,7 +61,7 @@ exercises:
   - eu: gela
     es: abitacion / sala
   - eu: sukaldea
-    es: cosina
+    es: codina
   - eu: logela
     es: cramba
   - eu: komuna
@@ -83,10 +83,10 @@ exercises:
   - eu: Zenbat logela ditu?
     es: Quantes crambes a?
   - eu: Non dago sukaldea?
-    es: A on ei era cosina?
+    es: A on ei era codina?
 ---
 
-Començam per çò de mès basic de quinsevolhe abitatge: es **abitacions**. Eth mot generau entà "sala / abitacion" ei **gela**, e era major part des nòms des pièces se bastissen en tot combinar ua arradic damb `-gela`.
+Començam per çò de mès basic de quinsevolhe abitatge: es **abitacions**. Eth mot generau entà "sala / abitacion" ei **gela**, e era major part des nòms des pèces se bastissen en tot combinar ua arraïtz damb `-gela`.
 
 ## Vocabulari de basa
 
@@ -95,7 +95,7 @@ Començam per çò de mès basic de quinsevolhe abitatge: es **abitacions**. Eth
 | *etxea* | er ostau |
 | *pisua* | eth pis (abitatge en un edifici) |
 | *gela* | abitacion / sala |
-| *sukaldea* | cosina |
+| *sukaldea* | codina |
 | *logela* | cramba |
 | *komuna* | banh |
 | *egongela* | salon |
@@ -108,9 +108,9 @@ Començam per çò de mès basic de quinsevolhe abitatge: es **abitacions**. Eth
 
 Eth basc ei fòrça transparent damb aguesti mots. Se guardes coma son compausadi, te'n brembes melhor d'eri:
 
-- **logela** → *lo* (sòmn) + *gela* (sala) = "sala deth sòmn" → cramba
+- **logela** → *lo* (sòm) + *gela* (sala) = "sala deth sòm" → cramba
 - **egongela** → *egon* (èster) + *gela* = "sala d'èster" → salon
-- **sukaldea** → *su* (huec) + *aldea* (zòna) = "zòna deth huec" → cosina
+- **sukaldea** → *su* (huec) + *aldea* (zòna) = "zòna deth huec" → codina
 
 > **Komuna** e **bainugela** son sinònims: *komuna* ei eth mot quotidian, deth temps que *bainugela* (literaument "sala de banh") ei un shinhau mès formau.
 
@@ -130,9 +130,9 @@ Entà díder en quin solèr demòres:
 
 ## Qüestions utiles
 
-- **Zenbat gela ditu zure etxeak?** — Quantes abitacions a eth ostau tiu?
+- **Zenbat gela ditu zure etxeak?** — Quantes abitacions a eth tòn ostau?
 - **Zenbat logela ditu?** — Quantes crambes a?
-- **Non dago sukaldea?** — A on ei era cosina?
+- **Non dago sukaldea?** — A on ei era codina?
 - **Etxeak badu balkoirik?** — A er ostau un balcon?
 
 > **Nòta culturau:** en Navarra e ena zòna basco-castelhana ei abituau díder *pisua* entar abitatge urban e *etxea* entar ostau familhar/pòble. En dia a dia se barregen sense problèma.

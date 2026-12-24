@@ -104,7 +104,7 @@ exercises:
     es: Ei anivolat
 ---
 
-En un país a on pòt hèr solei, plòir e tornar a gessir eth solei ena madeisha maitiada, **parlar deth temps ei espòrt nacionau**. E a prèmi doble: eth vocabulari der *eguraldia* ei ETH terrenh perfecte entà practicar eth futur que acabes d'apréner, perque era prevision se ditz tostemp en *geroaldia*.
+En un país a on pòt hèr solei, plòir e tornar a gessir eth solei ena madeisha maitiada, **parlar deth temps ei espòrt nacionau**. E a prèmi doble: eth vocabulari der *eguraldia* ei ETH terrenh perfecte entà practicar eth futur qu'acabes d'apréner, perque era prevision se ditz tostemp en *geroaldia*.
 
 ## Eth vocabulari basic
 
@@ -134,7 +134,7 @@ Autes pèces damb eth sòn pròpri vèrb:
 
 > *Eguzkia **atera da** / **aterako da**.* — A gessit / gesserà eth solei.
 >
-> *Haizea **dabil**.* — Hè vent (eth vent "camie").
+> *Haizea **dabil**.* — Hè vent (eth vent "camine").
 >
 > ***Hodeitsu / eguzkitsu dago**.* — Ei anivolat / assolelhat.
 

@@ -29,7 +29,7 @@ exercises:
   - Hegazkinez joaten naiz beti
   - Hegazkina garestia da
   answer: 1
-  explanation: '*Hegazkinean lo egin nuen* = dormic ena avion (passat). Es autes: futur, abitud e ua opinion en present.'
+  explanation: '*Hegazkinean lo egin nuen* = dromí en er avion (passat). Es autes: futur, abitud e ua opinion en present.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
   prompt: Perdèrem eth tren de tornada = itzulerako trena galdu ___.
@@ -56,15 +56,15 @@ exercises:
   - eu: oso ondo pasatu genuen
     es: mos ac passèrem fòrça ben
   - eu: argazkiak atera genituen
-    es: herem fòtos
+    es: hèrem fòtos
   - eu: toki askotara joan ginen
     es: anèrem a fòrça endrets
   - eu: jende jatorra ezagutu genuen
-    es: coneishem gent simpatica
+    es: coneishèrem gent simpatica
   - eu: galdu egin ginen
     es: mos perdèrem
   - eu: merezi izan zuen
-    es: valec era pena
+    es: valèc era pena
   - eu: oroigarria
     es: eth rebrembe (souvenir)
   - eu: paisaia ikusgarria
@@ -85,7 +85,7 @@ exercises:
   - eu: Zer moduz bidaia?
     es: Qué tal eth viatge?
   - eu: Primeran, merezi izan zuen
-    es: Geniau, valec era pena
+    es: Geniau, valèc era pena
   - eu: Hurrengoan zurekin!
     es: Eth pròplèu còp damb tu!
 ---
@@ -102,22 +102,22 @@ Barrament dera unitat viatgèra: era tornada. Perque un viatge non acabe en ater
 >
 > ***Zer ikusi zenuten**?* — Qué vedèretz?
 >
-> ***Eguraldi ona** egin zuen?* — Heic bon temps?
+> ***Eguraldi ona** egin zuen?* — Hèc bon temps?
 
 ## Eth relat: era estructura que foncione
 
-**Quan + a on + qué herètz + ua anecdòta + eth veredicte.**
+**Quan + a on + qué hèretz + ua anecdòta + eth veredicte.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
-Fixa-te ena barreja de temps verbals, que ja contròles: *joan ginen* (pontuau) + *jaisten ginen* (abitud deth viatge) + *zen* (descripcion).
+Fixa-te ena barreja de temps verbaus, que ja contròles: *joan ginen* (pontuau) + *jaisten ginen* (abitud deth viatge) + *zen* (descripcion).
 
 ## Frases de veredicte
 
 | Aranés | Basc |
 |---|---|
 | Mos ac passèrem fòrça ben | *Primeran pasatu genuen* |
-| Valec era pena | *Merezi izan zuen* |
+| Valèc era pena | *Merezi izan zuen* |
 | Tornaram, segur | *Itzuliko gara, seguru* |
 | Non me gradèc arren | *Ez zitzaidan batere gustatu* |
 | Massa gent | *Jende gehiegi* |

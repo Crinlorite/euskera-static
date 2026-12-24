@@ -19,7 +19,7 @@ exercises:
   - eu: aulkia
     es: cadièra
   - eu: ohea
-    es: lhet
+    es: lheit
   - eu: armairua
     es: armari
   - eu: sofa
@@ -37,7 +37,7 @@ exercises:
   - komunean
   - egongelan
   answer: 1
-  explanation: '"Hozkailua" (frigoric) ei tostemp ena codina (sukaldean).'
+  explanation: '"Hozkailua" (frigorific) ei tostemp ena codina (sukaldean).'
 - id: ex-09-02-mc2
   type: multiple-choice
   prompt: '"Gau-mahaia" signifique…'
@@ -50,7 +50,7 @@ exercises:
   explanation: '"Gau" = net, "mahaia" = taula. Literaument "taula de net".'
 - id: ex-09-02-fb1
   type: fill-in-blank
-  prompt: È dues lheits en mèn ostau = Bi ohe ___ etxean.
+  prompt: È dus lheits en mèn ostau = Bi ohe ___ etxean.
   answers:
   - ditut
   explanation: '"Ditut" = "jo è (diuèrses causes)" — vèrb "ukan" damb objècte plurau.'
@@ -62,7 +62,7 @@ exercises:
   - eu: mahaia
     es: taula
   - eu: aulkia
-    es: cadira
+    es: cadièra
   - eu: besaulkia
     es: poltrona / butaca
   - eu: sofa
@@ -84,7 +84,7 @@ exercises:
   - eu: ordenagailua
     es: ordinador
   - eu: hozkailua
-    es: frigoric
+    es: frigorific
   - eu: labea
     es: horn
   - eu: mikrouhina
@@ -94,7 +94,7 @@ exercises:
   - eu: ispilua
     es: espilh
   - eu: dutxa
-    es: duta
+    es: docha
   - eu: bainuontzia
     es: banhèra
 ---
@@ -103,12 +103,12 @@ Cada cramba a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria**
 
 ## Egongelan — Ena sala
 
-| Eusquera | Aranés |
+| Basc | Aranés |
 |---|---|
 | *sofa* | sofà |
 | *besaulkia* | poltrona / butaca |
 | *mahaia* | taula |
-| *aulkia* | cadira |
+| *aulkia* | cadièra |
 | *kuxina* | coishin |
 | *lanpara* | lampa |
 | *telebista* | television |
@@ -116,7 +116,7 @@ Cada cramba a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria**
 
 ## Logelan — Ena cramba
 
-| Eusquera | Aranés |
+| Basc | Aranés |
 |---|---|
 | *ohea* | lheit |
 | *gau-mahaia* | tauleta de net |
@@ -127,9 +127,9 @@ Cada cramba a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria**
 
 ## Sukaldean — Ena codina
 
-| Eusquera | Aranés |
+| Basc | Aranés |
 |---|---|
-| *hozkailua* | frigoric |
+| *hozkailua* | frigorific |
 | *labea* | horn |
 | *mikrouhina* | microones |
 | *garbigailua* | lauadora |
@@ -140,9 +140,9 @@ Cada cramba a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria**
 
 ## Komunean — En banh
 
-| Eusquera | Aranés |
+| Basc | Aranés |
 |---|---|
-| *dutxa* | duta |
+| *dutxa* | docha |
 | *bainuontzia* | banhèra |
 | *konketa* | lavabo |
 | *ispilua* | espilh |
@@ -153,8 +153,8 @@ Cada cramba a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria**
 
 Recòrda çò que ja sàs de **ukan** (auer) e aplica-ac:
 
-- *Sukaldean hozkailu bat dut.* — Ena codina è un frigoric.
+- *Sukaldean hozkailu bat dut.* — Ena codina è un frigorific.
 - *Egongelan bi besaulki ditugu.* — Ena sala auem dues poltrones.
 - *Logelan ez dut posterrik.* — Ena cramba non è pòsters. *(negacion damb `-rik`)*
 
-> **Nòta:** *garbigailua* (lauadora) e *ontzi-garbigailua* (lauavaishèra) compartissen era raiç *garbi-* (netear). Ei un bon exemple de coma er eusquera bastís mots compausadi fòrça transparents.
+> **Nòta:** *garbigailua* (lauadora) e *ontzi-garbigailua* (lauavaishèra) compartissen era arraïtz *garbi-* (netear). Ei un bon exemple de coma eth basc bastís mots compausadi fòrça transparents.

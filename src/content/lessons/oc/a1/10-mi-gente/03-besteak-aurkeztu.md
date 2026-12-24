@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-10-03-mc1
   type: multiple-choice
-  prompt: Com presentes a bèth'un qu'ei ath tòn costat? "Aguest/a ei era mia amiga"
+  prompt: Com presentes a bèth un qu'ei ath tòn costat? "Aguest/a ei era mia amiga"
   options:
   - Hau nire laguna da
   - Ni nire laguna naiz
@@ -30,7 +30,7 @@ exercises:
   - bera
   - Hura
   - hura
-  explanation: '"Bera" o "hura" signifique eth/era en basc. "Bera" ei era fòrma mès utilizada en parlar quotidian.'
+  explanation: '"Bera" o "hura" signifique eth/era en basc. "Bera" ei era forma mès utilizada en parlar quotidian.'
 - id: ex-10-03-mc2
   type: multiple-choice
   prompt: '"Bera nire lankidea da" signifique...'
@@ -72,18 +72,18 @@ exercises:
   - eu: Hauek nire lankideak dira.
     es: Aguesti son es mèns companhs de trabalh.
   - eu: Pozten naiz zu ezagutzeaz
-    es: Encatat/ada de conéisher-te.
+    es: Encantat/ada de conéisher-te.
   - eu: Aspaldiko!
     es: Quant de temps!
   - eu: Ezagutzen al duzu?
     es: La/lo coneishes?
 ---
 
-D'ençà d'ara as aprés a parlar de tu (*Ni X naiz*) e deth tòn interlocutor (*Zu X zara*). En aguesta leccion ahiges era pèça que manca: **parlar d'ua auta persona**, presentar-la, díder qui ei e qué hè.
+Enquia ara as aprés a parlar de tu (*Ni X naiz*) e deth tòn interlocutor (*Zu X zara*). En aguesta leccion ahiges era pèça que manca: **parlar d'ua auta persona**, presentar-la, díder qui ei e qué hè.
 
 ## Es demostratius
 
-En basc i a tres nivèus de proximitat damb tres demostratius. Les utilizaràs constantament entà presentar a bèth'un.
+En basc i a tres nivèus de proximitat damb tres demostratius. Les utilizaràs constantament entà presentar a bèth un.
 
 | Demostratiu | Distància | Aranés |
 |---|---|---|
@@ -99,7 +99,7 @@ E es sòns pluraus:
 | **horiek** | aquethi, aqueres |
 | **haiek** | aquethi, aqueres |
 
-## Presentar a bèth'un damb "Hau ... da"
+## Presentar a bèth un damb "Hau ... da"
 
 Era formula basica ei:
 
@@ -112,11 +112,11 @@ Era formula basica ei:
 | *Hau nire bizilaguna da.* | Aguest ei eth mèn vesin. |
 | *Hauek nire lankideak dira.* | Aguesti son es mèns companhs de trabalh. |
 
-> Fixa-t'i: entà ua sola persona utilizas **da**, e entà diuèrses **dira**. Ei era madeisha conjugason de *izan* que ja coneishes, ena tresau persona.
+> Fixa-t'i: entà ua sola persona utilizas **da**, e entà diuèrses **dira**. Ei era madeisha conjugacion de *izan* que ja coneishes, ena tresau persona.
 
 ## Hura e bera
 
-Quan ja as presentat a bèth'un, o quan parles d'ua persona que non ei dauant, utilizas **hura** (fòrma estandard) o **bera** (fòrma quotidiana, fòrça mès frequenta).
+Quan ja as presentat a bèth un, o quan parles d'ua persona que non ei dauant, utilizas **hura** (forma estandard) o **bera** (forma quotidiana, fòrça mès frequenta).
 
 | Frasa | Aranés |
 |---|---|

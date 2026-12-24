@@ -19,30 +19,30 @@ exercises:
   - Dubrir un compde
   - Trèir sòs
   answer: 3
-  explanation: '*Dirua atera* = trèir sòs (atera = trèir/sòrtir). Ingressar ei *dirua sartu* — era parelha de tostemp.'
+  explanation: '*Dirua atera* = trèir sòs (atera = trèir/sortir). Ingressar ei *dirua sartu* — era parelha de tostemp.'
 - id: ex-a2-ge1-mc2
   type: multiple-choice
-  prompt: A on crompes sagèths entà tramèr ua letra?
+  prompt: A on crompes sagèths entà trameter ua letra?
   options:
   - Postetxean
   - Banketxean
   - Kutxazainean
   - Udaletxean
   answer: 0
-  explanation: '*Postetxea* = er ofici de corrèus (posta + etxea). Eth *kutxazaina* ei eth caishèr automatic.'
+  explanation: '*Postetxea* = era oficina de corrèus (posta + etxea). Eth *kutxazaina* ei eth caishèr automatic.'
 - id: ex-a2-ge1-fb1
   type: fill-in-blank
-  prompt: Vòli dubrir un compde = kontu bat ___ nahi dut.
+  prompt: Vòi dubrir un compde = kontu bat ___ nahi dut.
   answers:
   - ireki
   - zabaldu
   explanation: '*Kontua ireki* (o *zabaldu*) = dubrir un compde. Es dus vèrbs servissen.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
-  prompt: Vòli tramèr aguest paquet en Alemanha = pakete hau Alemaniara ___ nahi dut.
+  prompt: Vòi trameter aguest paquet en Alemanha = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
-  explanation: '*Bidali* = tramèr. En corrèus: paketea bidali, gutuna bidali.'
+  explanation: '*Bidali* = trameter. En corrèus: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards
   cards:
@@ -69,7 +69,7 @@ exercises:
   - eu: zigilua
     es: eth sagèth
   - eu: bidali
-    es: tramèr
+    es: trameter
   - eu: jaso
     es: arrecéber
   - eu: sinatu
@@ -84,14 +84,14 @@ exercises:
   - eu: Transferentzia egin
     es: Hèr ua transferéncia
   - eu: Paketea bidali
-    es: Tramèr un paquet
+    es: Trameter un paquet
   - eu: Paketea jaso
     es: Arrecéber un paquet
   - eu: Hemen sinatu, mesedez
     es: Signatz ací, se vos platz
 ---
 
-Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon acabe ena banca o en corrèus. Començam per ací — e vedràs quant A1 recicles: numèros, près, *nahi dut*, *behar dut*…
+Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon acabe ena banca o en corrèus. Començam per ací — e veiràs quant A1 recicles: numèros, prètzi, *nahi dut*, *behar dut*…
 
 ## Ena banca (banketxea)
 
@@ -121,11 +121,11 @@ Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon
 | Era letra | *gutuna* |
 | Eth paquet | *paketea* |
 | Eth sagèth | *zigilua* |
-| Tramèr / arrecéber | *bidali / jaso* |
+| Trameter / arrecéber | *bidali / jaso* |
 | Certificat | *ziurtatua* |
 | Era bóstia | *postontzia* |
 
-> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Vòli tramèr aguest paquet en Pamplona. Quant còste?
+> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Vòi trameter aguest paquet a Pamplona. Quant còste?
 >
 > *— **Arrunta ala ziurtatua**?* — Normau o certificat?
 >

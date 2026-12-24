@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-na-mc1
   type: multiple-choice
-  prompt: Vòs díder "Eth mèn quartièr ei petit e polit". Com ac ditzes?
+  prompt: Vòs díder "Eth mèn quartièr ei petit e polit". Com ac dides?
   options:
   - Nire auzoa txikia eta polita da
   - Nire auzoa txikiak eta politak dira
@@ -131,11 +131,11 @@ Ua descripcion tipica de quartièr o pòble seguís aguest orde:
 | *jendetsu* | damb fòrça gent |
 | *modernoa* | modèrne |
 | *erdigunean* | en centre |
-| *kanpoaldean* | as afòres |
+| *kanpoaldean* | as dehòres |
 
 > Recòrda: es adjectius en basc van **darrèr deth substantiu** e se les hig er article `-a`. *Auzo + handi + a* → *auzo handia* ("eth quartièr gran"); *auzo + txiki + a* → *auzo txikia*.
 
-## Combinar-ho tot: exemple modèl
+## Combinar-ac tot: exemple modèl
 
 > *Ni Iruñean bizi naiz, Txantrea auzoan. Auzoa ez da oso handia, baina lasaia eta polita da. Auzoan badago supermerkatu txiki bat, bi taberna eta okindegi bat. Eskola plazaren ondoan dago, eta liburutegia eskolaren atzean. Parkea handia da, eta umeentzat oso ona. Auzoan ez dago zinemarik, baina hori ez da arazoa: zinema erdigunean dago, eta gertu dago. Nire etxea bigarren solairuan dago, kale lasai batean.*
 
@@ -163,4 +163,4 @@ Imagina qu'eth tòn companh/a non coneish eth tòn quartièr. Descriu:
 4. Quines tres causes **non i a** (damb *ez dago … rik*).
 5. A on ei eth tòn ostau concretament (carrèra, solèr, ath costat de qué).
 
-> **Nòta culturau:** fòrça quartièrs e pòbles bascos an coma referéncia eth **frontoia** (fronton) e era **eliza** (glèisa), normaument un ath costat der aute e apròp dera plaça principau. S'eth tòn quartièr a plaça, fronton o glèisa, ei era melhor referéncia entà orientar a bèth un.
+> **Nòta culturau:** fòrça quartièrs e pòbles bascs an coma referéncia eth **frontoia** (fronton) e era **eliza** (glèisa), normaument un ath costat der aute e apròp dera plaça principau. S'eth tòn quartièr a plaça, fronton o glèisa, ei era melhor referéncia entà orientar a bèth un.

@@ -15,7 +15,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua irakurri nuen" signifique…'
   options:
-  - Ligesqui eth libre
+  - Sò en tot liéger eth libre
   - Èi legit eth libre
   - Ligí eth libre
   - Vau a liéger eth libre
@@ -89,7 +89,7 @@ exercises:
   - eu: Nik bizikleta neukan
     es: Jo auia bicicleta
   - eu: Zer esan zenuen?
-    es: Qué dides?
+    es: Qué diguères?
 ---
 
 Aguesta leccion amplie eth passat as vèrbs **NOR-NORK** (transitius: jo l', tu l', eth/era l'). Ei era basa entà narrar totes es accions qu'an objècte: *mengèri, vedí, hèri, didí, crompèri, clamèri...*
@@ -111,7 +111,7 @@ Aguesta leccion amplie eth passat as vèrbs **NOR-NORK** (transitius: jo l', tu 
 
 ## Objècte plurau — *nituen*
 
-S'er objècte ei **plurau** (es libres, es entrades, es cervesi), er auxiliar cambie ara sèrie en **-itu-**:
+S'er objècte ei **plurau** (es libres, es entrades, es bièrres), er auxiliar cambie ara sèrie en **-itu-**:
 
 | Pronom | Auxiliar plurau | Aranés |
 |---|---|---|
@@ -129,9 +129,9 @@ S'er objècte ei **plurau** (es libres, es entrades, es cervesi), er auxiliar ca
 | Mengèri pintxos | *Pintxoak jan **nituen*** |
 | Vedí un filme | *Film bat ikusi **nuen*** |
 | Hèren eth sopar | *Afaria egin **zuten*** |
-| Qué didie? | *Zer esan **zuen**?* |
+| Qué diguec? | *Zer esan **zuen**?* |
 | Crompèrem pan | *Ogia erosi **genuen*** |
-| Venie es dues mòtos | *Bi motoak saldu **zituen*** |
+| Venèc es dues mòtos | *Bi motoak saldu **zituen*** |
 
 ## Vèrbs sintetics: *eduki* e *jakin*
 
@@ -175,13 +175,13 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 
 ## Negacion
 
-> *Atzo ez nuen filmik ikusi.* — Ier non vedí cap filme.
+> *Atzo ez nuen filmik ikusi.* — Ager non vedí cap filme.
 >
-> *Ainarak ez zuen ezer esan.* — Ainara non didie arren.
+> *Ainarak ez zuen ezer esan.* — Ainara non diguec arren.
 >
 > *Ez genituen sarrerak erosi.* — Non crompèrem es entrades.
 
-> Quan er objècte d'ua frasa negativa ei indefinit, sòl aparéisher en partitiu (**-ik** darrèr consonanta, **-rik** darrèr vocau): *filmik*, *ogirik*. *Ezer* ("arren") non pòrte sufix: ei un pronom pròpri de negatives e qüestions. Ei eth madeish partitiu que vedes en A1.
+> Quan er objècte d'ua frasa negativa ei indefinit, sòl aparéisher en partitiu (**-ik** darrèr consonanta, **-rik** darrèr vocau): *filmik*, *ogirik*. *Ezer* ("arren") non pòrte sufix: ei un pronom pròpri de negatives e qüestions. Ei eth madeish partitiu que vederes en A1.
 
 ## Mini-narracion
 
@@ -189,4 +189,4 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 
 Fixa-te coma se barregen es formes NOR (*joan ziren, egon ziren*) e NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). Es dues leccions se combinen entà narrar.
 
-> **Nòta:** ena pròplèu leccion veirès es **vèrbs sintetics en passat** (*nindoan, nentorren, nenbilen*) que completen eth passat NOR.
+> **Nòta:** ena pròplèu leccion veiràs es **vèrbs sintetics en passat** (*nindoan, nentorren, nenbilen*) que completen eth passat NOR.

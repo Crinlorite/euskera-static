@@ -61,14 +61,14 @@ exercises:
   - eu: zizkidan
     es: eth/era m'es (pl., passat)
   - eu: nizkion
-    es: jo les-i es (pl., passat)
+    es: jo li es (pl., passat)
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
   - eu: eman zidan
     es: me dèc
   - eu: eman nizun
-    es: te deiguí
+    es: te dèri
   - eu: eman zion
     es: li dèc
   - eu: eman nion
@@ -76,14 +76,14 @@ exercises:
   - eu: eman ziguten
     es: mos dèren
   - eu: eman nizkion
-    es: li deiguí (es)
+    es: li dèri (es)
 ---
 
 Eth passat NOR-NORI-NORK seguís era madeisha logica qu'eth present, mès damb marques de **passat** (es terminacions en -**n** e era iniciala que cambie).
 
 ## Era formula
 
-> **partizipioa + NORK + i + NORI + n** (finau) — en passat qui hè va dauant: *n-i-zu-n* (jo t'ac), *zen-i-da-n* (tu m'ac), *z-i-da-n* (eth m'ac), *gen-i-o-n* (nosati li'c), *z-i-o-te-n* (eri li'c)
+> **partizipioa + NORK + i + NORI + n** (finau) — en passat qui hè va dauant: *n-i-zu-n* (jo t'ac), *zen-i-da-n* (tu m'ac), *z-i-da-n* (eth m'ac), *gen-i-o-n* (nosati li ac), *z-i-o-te-n* (eri li ac)
 
 En comparança damb eth present, çò que cambie ei:
 
@@ -124,20 +124,20 @@ Compara present e passat:
 
 | Objècte singular | Objècte plurau | Aranés |
 |---|---|---|
-| nion | **nizkion** | jo li ac / jo les-i es |
-| zion | **zizkion** | eth/era li ac / eth/era les-i es |
+| nion | **nizkion** | jo li ac / jo li es |
+| zion | **zizkion** | eth/era li ac / eth/era li es |
 | zidan | **zizkidan** | eth/era m'ac / eth/era m'es |
-| genion | **genizkion** | nosati li ac / nosati les-i es |
+| genion | **genizkion** | nosati li ac / nosati li es |
 
-> *Aitak liburu bi **eman zizkidan** atzo.* — Mèn pair me dèc dus libres er anèr.
+> *Aitak liburu bi **eman zizkidan** atzo.* — Mèn pair me dèc dus libres ager.
 
 ## Exemples en contèxt
 
 | Aranés | Basc |
 |---|---|
 | T'ac diguí era setmana passada | *Esan **nizun** joan den astean* |
-| Li deiguí es claus | *Giltzak eman **nizkion*** |
-| M'ac aufriguèc era mia monina | *Amonak oparitu **zidan*** |
+| Li dèri es claus | *Giltzak eman **nizkion*** |
+| M'ac regalèc era mia ajòa | *Amonak oparitu **zidan*** |
 | Nos ac ensenhèc eth professor | *Irakasleak erakutsi **zigun*** |
 | Les-i escriví ua letra | *Eskutitz bat idatzi **nien*** |
 | Per qué non m'ac diguères? | *Zergatik ez **zenidan** esan?* |
@@ -171,9 +171,9 @@ Ua narracion A2 mescle es tres patrons:
 
 > **Truc:** se era frasa respon a "qué hec?" → NOR-NORK (*dut/nuen*). Se respon a "qué li hec a qui?" → NOR-NORI-NORK (*diot/nion*). Se respon a "qué li passèc?" sense acusatiu → NOR (*naiz/nintzen*).
 
-## Cèps frequenti
+## Trampes frecuentes
 
-1. **Destria *zion* (auxiliar "li'c", passat: *eman zion* = li dèc) de *zen* (èra/èsteue, passat).** Sonen semblant; eth contèxt e era preséncia d'objècte + destinatari t'ajude.
+1. **Destria *zion* (auxiliar "li ac", passat: *eman zion* = li dèc) de *zen* (èra/ère, passat).** Sonen semblant; eth contèxt e era preséncia d'objècte + destinatari t'ajude.
 2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Damb objècte negat apareish *-rik*: *Ez nion liburu**rik** eman*.
 3. **Entà parlar a nivèu A2** n'as pro damb **nion, zion, zidan, nizun**. Es autes caishes se reconeishen en léger.
 

@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-eros-mc1
   type: multiple-choice
-  prompt: Ès ena fruteraria. Com demanes un miei quilo de pomes?
+  prompt: Ès ena fruteria. Com demanes miei quilò de pomes?
   options:
   - Sagar erdi kilo bat, mesedez
   - Kilo erdi sagar, mesedez
   - Erdia bat kilo sagar
   - Sagarra erdi mesedez
   answer: 1
-  explanation: 'Modèl quantitat + producte sense article: **kilo erdi sagar** (un miei quilo de pomes).'
+  explanation: 'Modèl quantitat + producte sense article: **kilo erdi sagar** (un miei quilò de pomes).'
 - id: ex-eros-mc2
   type: multiple-choice
   prompt: '"Non i a pan" se ditz…'
@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "Entà demanar se an un producte: \"Auetz lèit?\" = Esne___ badaukazue?"
   answers: ["rik"]
-  explanation: "Pregunta d'existéncia damb objècte indefinit = partitiu **-rik** (esne**rik**)."
+  explanation: "Qüestion d'existéncia damb objècte indefinit = partitiu **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
@@ -67,7 +67,7 @@ exercises:
   - eu: harategia
     es: carnisseria
   - eu: okindegia
-    es: paneteria
+    es: forn de pan
   - eu: arrandegia
     es: peishateria
   - eu: Zenbat da?
@@ -114,7 +114,7 @@ Ua conversacion tipica en tot planificar:
 
 > — *Non erosiko dugu ogia?* — On cromparam eth pan?
 >
-> — *Okindegian, jakina!* — Ena paneteria, clar.
+> — *Okindegian, jakina!* — En forn de pan, clar.
 >
 > — *Eta arraina?* — E eth peish?
 >
@@ -124,7 +124,7 @@ Ua conversacion tipica en tot planificar:
 >
 > — *Plazan, beti bezala.* — Ena plaça, coma tostemp.
 
-## Mini-dialòg ena fruteraria
+## Mini-dialòg ena fruteria
 
 > **Frutèr:** *Egun on! Zer nahi duzu?*
 >

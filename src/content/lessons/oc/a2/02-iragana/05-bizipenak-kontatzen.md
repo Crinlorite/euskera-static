@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-ir5-mc1
   type: multiple-choice
-  prompt: Entà "prumèr", "demprèp", "finaument" en ua narracion, quin orde ei eth corrècte?
+  prompt: Entà "prumèr", "dempús", "finaument" en ua narracion, quin orde ei eth corrècte?
   options:
   - lehenengo... gero... azkenean
   - azkenean... lehenengo... gero
   - gero... lehenengo... azkenean
   - beti... askotan... inoiz
   answer: 0
-  explanation: '*Lehenengo* = prumèr; *gero* = demprèp; *azkenean* = finaument. Ei era cadena estandard entà encadenar accions.'
+  explanation: '*Lehenengo* = prumèr; *gero* = dempús; *azkenean* = finaument. Ei era cadena estandard entà encadenar accions.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
   prompt: "Entà parlar dera scèna de hons (com ère eth dia, a on èren) en ua istòria, quin passat utilize?"
@@ -46,7 +46,7 @@ exercises:
   - eu: ondoren
     es: a continuacion
   - eu: gero
-    es: demprèp
+    es: dempús
   - eu: azkenean
     es: finaument / ara fin
   - eu: bat-batean
@@ -106,7 +106,7 @@ Ua narracion tipica en passat barrege temps segons era foncion:
 | Foncion | Temps | Exemple |
 |---|---|---|
 | Marc temporau e espaciau | imperfècte | *Garai hartan Bilbon **bizi ginen*** |
-| Com ère / com ère | imperfècte | *Iluna **zen** kalea* |
+| Com ère / en quin estat ère | imperfècte | *Iluna **zen** kalea* |
 | Qué passèc (puntuau) | burutua | *Bat-batean atea **jo zuten*** |
 | Accion en cors | ari nintzen / sintetic | *Afaria **prestatzen ari nintzen*** |
 | Resultat | burutua | *Eta gauza guztiak **gertatu ziren*** |
@@ -119,7 +119,7 @@ Entà encadenar çò que succedic:
 |---|---|
 | Prumèr / ath començament | *Lehenengo* / *Hasieran* |
 | A continuacion | *Ondoren* |
-| Demprèp | *Gero* |
+| Dempús | *Gero* |
 | Après | *Geroago* |
 | Mès tard | *Beranduago* |
 | Mentretant | *Bitartean* |
@@ -134,13 +134,13 @@ Aguestes estructures apareishen en quinsevolh biografia o relat personau:
 | Aranés | Basc |
 |---|---|
 | Neishegui en 1990 | *1990ean **jaio nintzen*** |
-| Me crieigui en Tolosa | *Tolosan **hazi nintzen*** |
+| Me crièri en Tolosa | *Tolosan **hazi nintzen*** |
 | Estudièri basc | *Euskara **ikasi nuen*** |
 | Comencèri a trabalhar as 22 ans | *22 urterekin lanean **hasi nintzen*** |
 | Coneishí Anboto | *Anboto **ezagutu nuen*** |
 | M'enamorèri | *Maitemindu **nintzen*** |
 | Mos maridèrem en 2015 | *2015ean **ezkondu ginen*** |
-| Auem ua hilha | *Alaba bat **izan genuen*** |
+| Auérem ua hilha | *Alaba bat **izan genuen*** |
 | Cambièri de trabalh | *Lana **aldatu nuen*** |
 | Tornèrem a Bilbao | *Bilbora **itzuli ginen*** |
 
@@ -155,7 +155,7 @@ Aguestes estructures apareishen en quinsevolh biografia o relat personau:
 | Aqueth an | *Urte hartan* |
 | En aquera epòca | *Garai hartan* |
 
-## Tèxte modèle: ua petita biografia
+## Tèxte modèl: ua petita biografia
 
 > *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
 >
@@ -175,8 +175,8 @@ Ua recèpta practica entà A2:
 1. **Marc temporau**: comence damb un marcador (*Duela X urte... / X-ean...*).
 2. **Scèna**: descriu en imperfècte com ère tot (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Hèts clau**: encadene en burutua es punts dera istòria (*ezagutu nuen, joan ginen, hasi nintzen...*).
-4. **Connectors**: hig-i un shinhau de *lehenengo, gero, ondoren, bitartean, azkenean* entà que flueixi.
-5. **Barratge**: acabe en present entà connectar damb er ara (*eta orain... bizi naiz / ari naiz / nago*).
+4. **Connectors**: hig-i un shinhau de *lehenengo, gero, ondoren, bitartean, azkenean* entà que fluisque.
+5. **Barrada**: acabe en present entà connectar damb er ara (*eta orain... bizi naiz / ari naiz / nago*).
 
 ## Qüestions entà entrevistar a bèth un
 

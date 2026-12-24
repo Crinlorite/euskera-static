@@ -15,11 +15,11 @@ exercises:
   prompt: '"Maleta prestatuko dut gaur gauean" signifique…'
   options:
   - Prepararè era maleta aguesta net
-  - Preparèri era maleta ier ser
+  - Preparèri era maleta ager ser
   - Sò a preparar era maleta
   - Sòli preparar era maleta de net
   answer: 0
-  explanation: '*Prestatuko dut* = futur (prestatu + -ko). Ier seré *prestatu nuen*; ara madeish, *prestatzen ari naiz*.'
+  explanation: '*Prestatuko dut* = futur (prestatu + -ko). Ager ser serie *prestatu nuen*; ara madeish, *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
   type: multiple-choice
   prompt: Quin document as de besonh entà viatjar ar estrangèr?
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Pasaportea* = eth passapòrt. Er *errolda-agiria* ei eth padron, er *ordutegia* er orari e era *errezeta* era recèpta.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
-  prompt: 'Trìa eth plan ben ordenat entàs vacances:'
+  prompt: 'Tria eth plan ben ordenat entàs vacances:'
   options:
   - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
   - Azkenik hotela, lehenengo maleta, gero ezer ez
@@ -42,7 +42,7 @@ exercises:
   explanation: Es connectors d'orde que ja coneishes (*lehenengo, gero, azkenik*) + futur = eth plan perfècte. Es autes mesclen temps impossibles (atzo/bihar damb eth temps equivocat).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
-  prompt: Metarè eth banhador ena maleta = bainujantzia maletan ___ dut.
+  prompt: Meterè eth banhador ena maleta = bainujantzia maletan ___ dut.
   answers:
   - sartuko
   explanation: '*Sartu* (méter) + -ko = sartuko. Eth sòn contrari: *atera* (trèir) → aterako.'
@@ -76,7 +76,7 @@ exercises:
   - eu: sartu
     es: méter
   - eu: ahaztu
-    es: devarar
+    es: desbrembar
   - eu: bidaia-plana
     es: eth plan de viatge
   - eu: helmuga
@@ -95,7 +95,7 @@ exercises:
   - eu: Maleta prestatuko dut
     es: Hèr era maleta
   - eu: Ez ahaztu kargagailua!
-    es: Non devarar eth cargador!
+    es: Non desbrembar eth cargador!
   - eu: Aurrekontua zenbatekoa da?
     es: Fixar eth pressupòst
 ---
@@ -106,11 +106,11 @@ Un viatge se gaudís dues viatges: en tot viuer-lo e **en tot planificar-lo**. A
 
 > ***Nora joango gara**?* — A on anaram?
 >
-> ***Noiz aterako gara** eta **noiz itzuliko gara**?* — Quan gesseram e quan tornararam?
+> ***Noiz aterako gara** eta **noiz itzuliko gara**?* — Quan gesseram e quan tornaram?
 >
 > ***Non lo egingo dugu**?* — A on dormiram?
 >
-> ***Zenbat gastatuko dugu**? Aurrekontua!* — Quant despenaram? Eth pressupòst!
+> ***Zenbat gastatuko dugu**? Aurrekontua!* — Quant despeneram? Eth pressupòst!
 
 ## Er orde deth plan (connectors + futur)
 
@@ -129,17 +129,17 @@ Un viatge se gaudís dues viatges: en tot viuer-lo e **en tot planificar-lo**. A
 | Era assegurança (de viatge) | *(bidaia-)asegurua* |
 | Eth paraigües | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Metarè eth banhador e era crèma… e eth paraigües tanben. Vengui d'Euskal Herria: **per se de cas**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Meterè eth banhador e era crèma… e eth paraigües tanben. Vengui d'Euskal Herria: **se de cas**.
 
-*Badaezpada* = per se de cas. Paraula de supervivéncia nacionau.
+*Badaezpada* = se de cas. Paraula de supervivéncia nacionau.
 
 ## Vèrbs deth preparatiu
 
 > *Dena **prestatuko dut** asteazkenean.* — Ac prepararè tot eth dimèrcles.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Non devararè arren… espèri!
+> *Ez dut ezer **ahaztuko**… espero!* — Non desbrembarè arren… espèri!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Agarraràs eth cargador? Er an passat ac devarères. (Zas: passat + futur ena madeisha frasa, nivèu A2 desbloquejat.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Agarraràs eth cargador? Er an passat ac desbrembères. (Zas: passat + futur ena madeisha frasa, nivèu A2 desbloquejat.)
 
 ## Dialòg: eth plan deth pònt
 

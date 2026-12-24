@@ -65,7 +65,7 @@ exercises:
   - eu: ostiralean
     es: eth diuendres
   - eu: asteburuan
-    es: eth fin de setmana
+    es: era fin de setmana
   - eu: astelehenero
     es: toti es deluns
   - eu: egunero
@@ -99,7 +99,7 @@ Abantes de parlar de plans e agenda, repassam es dies dera setmana e aprenem a a
 | *asteartea* | dimars | aste + arte = "entre setmana" |
 | *asteazkena* | dimèrcles | aste + azken = "darrèr dia dera setmana laborau" (hist.) |
 | *osteguna* | dijaus | egun = dia |
-| *ostirala* | diuendres | compartís era raiç *ortzi/osti-* (cèu) damb *osteguna* |
+| *ostirala* | diuendres | compartís era arraïtz *ortzi/osti-* (cèu) damb *osteguna* |
 | *larunbata* | dissabte | larun + bata |
 | *igandea* | dimenge | dia festiu istoric |
 
@@ -119,7 +119,7 @@ Entà datar un eveniment s'ahig `-(e)an` ath dia:
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
-- *Astelehenean lan egiten dut.* — Trabalhe eth deluns.
+- *Astelehenean lan egiten dut.* — Trabalhi eth deluns.
 - *Larunbatean afaltzera joango gara.* — Eth dissabte anaram a sopar.
 
 ## Díder "toti es X" — sufix `-ero`
@@ -142,12 +142,12 @@ Entà frequéncia regulara:
 | *Larunbatean familiaren etxera joango naiz.* | Eth dissabte anarè a casa dera familha. |
 | *Igandean lasai gelditzen naiz etxean.* | Eth dimenge demori tranquil en casa. |
 
-## Asteburua — eth fin de setmana
+## Asteburua — era fin de setmana
 
 `Asteburua` (fin de setmana) ei un mot fòrça util:
 
-- *Asteburuan zer egingo duzu?* — Qué vas a hèr eth fin de setmana?
-- *Asteburu honetan mendira joango naiz.* — Aguest fin de setmana anarè ara montanha.
+- *Asteburuan zer egingo duzu?* — Qué vas a hèr era fin de setmana?
+- *Asteburu honetan mendira joango naiz.* — Aguesta fin de setmana anarè ara montanha.
 - *Asteburu pasa egitea gustatzen zait.* — M'agrade hèr escapades de fin de setmana.
 
-> **Nòta culturau:** ath costat de *igandea* veiràs soent *jaieguna* (dia festiu): era formula *igandeak eta jaiegunak* ei tipica en oraris d'autobuses, comèrci e cartèls d'ajuntament.
+> **Nòta culturau:** ath costat de *igandea* veiràs soent *jaieguna* (dia festiu): era formula *igandeak eta jaiegunak* ei tipica en oraris d'autobuses, comèrcis e cartèls d'ajuntament.

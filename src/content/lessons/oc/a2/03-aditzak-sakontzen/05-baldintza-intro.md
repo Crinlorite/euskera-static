@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": ací \"banaiz\" vò díder…"
   options:
-    - "Estoi"
-    - "Soi"
-    - "Se soi"
-    - "Non soi"
+    - "Estau"
+    - "Sò"
+    - "Se sò"
+    - "Non sò"
   answer: 2
-  explanation: "*Ba-* prefixat ath vèrb en context adequat introdusís ua condicion: *banaiz* = \"se soi / s'estoi\". Er aute usatge de *ba-* (afirmatiu intensiu \"òc que soi\") apareish en d'auti contèxtes."
+  explanation: "*Ba-* prefixat ath vèrb en context adequat introdusís ua condicion: *banaiz* = \"se sò / s'estau\". Er aute usatge de *ba-* (afirmatiu intensiu \"òc que sò\") apareish en d'auti contèxtes."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" vò díder...'
@@ -27,7 +27,7 @@ exercises:
   - È fòrça sòs, compri ua casa
   - Aurè fòrça sòs, comprarè ua casa
   - S'aués fòrça sòs, comprarie ua casa
-  - S'auí fòrça sòs, comprè ua casa
+  - S'auí fòrça sòs, comprèri ua casa
   answer: 2
   explanation: 'Condicionau irreau: *banu* (s''ac aués) + *erosiko nuke* (comprarie).'
 - id: ex-a2-ad5-fb1
@@ -40,7 +40,7 @@ exercises:
   type: flashcards
   cards:
   - eu: banaiz
-    es: se soi/estoi (jo)
+    es: se sò/estau (jo)
   - eu: bazara
     es: se ès/estàs (tu)
   - eu: bada
@@ -98,15 +98,15 @@ Entàs ipotèsis sus eth **futur probable** o present, eth basc utilize eth pref
 | Aranés | Basc |
 |---|---|
 | Se plòu, non anarè | *Euria egiten **badu**, ez naiz joango* |
-| S'as temps, vier | *Astia **baduzu**, etorri* |
+| S'as temps, vin | *Astia **baduzu**, etorri* |
 | Se vòs, crida-me | *Nahi **baduzu**, deitu niri* |
-| Se soi ric bèth dia… | *Aberatsa **banaiz** noizbait...* |
+| Se sò ric bèth dia… | *Aberatsa **banaiz** noizbait...* |
 
-### Fòrmes damb *ba-* (present)
+### Formes damb *ba-* (present)
 
-| Vèrb | Sensa ba- | Damb ba- |
+| Vèrb | Sense ba- | Damb ba- |
 |---|---|---|
-| *naiz* | jo soi | **banaiz** (se soi) |
+| *naiz* | jo sò | **banaiz** (se sò) |
 | *zara* | tu ès | **bazara** (se ès) |
 | *da* | ei | **bada** (se ei) |
 | *gara* | sèm | **bagara** (se sèm) |
@@ -118,11 +118,11 @@ Entàs ipotèsis sus eth **futur probable** o present, eth basc utilize eth pref
 
 ## Tipe 2: condicion irreau — *banintz / banu*
 
-Entàs ipotèsis irreales o fòrça pòc probables ("s'èra...", "s'aués..."), eth basc utilize fòrmes dedicades:
+Entàs ipotèsis irreales o fòrça pòc probables ("s'èra...", "s'aués..."), eth basc utilize formes dedicades:
 
-### Fòrmes de *izan* en condicion irreau
+### Formes de *izan* en condicion irreau
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
 | ni | **banintz** | s'èra/estès |
 | zu | **bazina** | se tu ères/estèsses |
@@ -131,9 +131,9 @@ Entàs ipotèsis irreales o fòrça pòc probables ("s'èra...", "s'aués..."), 
 | zuek | **bazinete** | s'èretz/estèssetz |
 | haiek | **balira** | s'èren/estèssen |
 
-### Fòrmes de *ukan* en condicion irreau
+### Formes de *ukan* en condicion irreau
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
 | nik | **banu** | s'ac aués |
 | zuk | **bazenu** | s'ac auesses |
@@ -145,11 +145,11 @@ Entàs ipotèsis irreales o fòrça pòc probables ("s'èra...", "s'aués..."), 
 
 ## Era conseqüéncia: *-ko/-go + nuke / nintzateke*
 
-Eth "comprar**ie** / anar**ie** / ser**ie**" se fòrme damb **-ko/-go** (era madeisha marca qu'eth futur) + un auxiliar especiau:
+Eth "comprar**ie** / anar**ie** / ser**ie**" se forme damb **-ko/-go** (era madeisha marca qu'eth futur) + un auxiliar especiau:
 
 ### NOR-NORK condicionau ("jo ac + -rie")
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
 | nik | **nuke** | jo ac —rie |
 | zuk | **zenuke** | tu ac —ries |
@@ -159,7 +159,7 @@ Eth "comprar**ie** / anar**ie** / ser**ie**" se fòrme damb **-ko/-go** (era mad
 
 ### NOR condicionau ("jo —rie", intransitiu)
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
 | ni | **nintzateke** | jo —rie |
 | zu | **zinateke** | tu —ries |
@@ -177,7 +177,7 @@ Eth "comprar**ie** / anar**ie** / ser**ie**" se fòrme damb **-ko/-go** (era mad
 >
 > *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — S'Anboto estèsse ací, seríem mès tranquils.
 >
-> *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — S'èren rics, visitaríen eth mond sancèr.
+> *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — S'èren rics, visitarien eth mond sancèr.
 
 ## Comparason des dus tipes
 
@@ -209,4 +209,4 @@ Eth "comprar**ie** / anar**ie** / ser**ie**" se fòrme damb **-ko/-go** (era mad
 >
 > *— Lasai. Bihar **etortzen bazara**, sarrera bat **erosiko dizut**.*
 
-> **Nòta pedagogica:** era *baldintza* ei un des punts a on A2 te daurís era pòrta a B1. En A2 oficiau ne n'i a pro damb **reconéisher-la** e produsir frases simples deth tipe *banintz... -ko nuke*. Era conjugason completa deth condicionau se trabalhe en B1.
+> **Nòta pedagogica:** era *baldintza* ei un des punts a on A2 te daurís era pòrta a B1. En A2 oficiau ne n'i a pro damb **reconéisher-la** e produsir frases simples deth tipe *banintz... -ko nuke*. Era conjugacion completa deth condicionau se trabalhe en B1.

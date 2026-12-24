@@ -26,12 +26,12 @@ exercises:
   type: multiple-choice
   prompt: '"Hartuko dut" vò díder…'
   options:
-  - Que l'aganharèi (lo crompi)
-  - Non lo voi
+  - Lo prenerè (lo crompi)
+  - Non lo vòi
   - L'as?
   - Ei car
   answer: 0
-  explanation: '*Hartuko dut* — futur de *hartu* (aganhar/préner). S''emplega entà confirmar la crompa.'
+  explanation: '*Hartuko dut* — futur de *hartu* (préner/gafar). S''emplega entà confirmar era crompa.'
 - id: ex-erostera-fb1
   type: fill-in-blank
   prompt: 'Entà demanar quauquarren: "Eth darrèr, se vos platz?" → ___, mesedez?'
@@ -41,7 +41,7 @@ exercises:
   explanation: '*Azkena, mesedez?* ei era formula universau entà demanar qui ei eth darrèr en ua coa.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'Venedor: "Quauquarren mès?" en euskera = "___?"'
+  prompt: 'Venedor: "Quauquarren mès?" en basc = "___?"'
   answers:
   - Besterik
   - besterik
@@ -56,7 +56,7 @@ exercises:
   - eu: Jarriko al didazu...?
     es: Me'n botatz...?
   - eu: Hartuko dut
-    es: L'aganharèi / M'ac emportarè
+    es: Lo prenerè / M'ac emportarè
   - eu: Eman X mesedez
     es: Da'm X se vos platz
   - eu: Besterik?
@@ -71,7 +71,7 @@ exercises:
     es: A tu! (responsa as gràcies)
 ---
 
-Aguesta leçon ensenhe es frases que se repetissen un còp e un aute ena botiga. Damb quate o cinc formules pòs resòlver quasi quina situacion que sia.
+Aguesta leccion ensenhe es frases que se repetissen un còp e un aute ena botiga. Damb quate o cinc formules pòs resòlver quasi quina situacion que sia.
 
 ## Eth rituau deth torn
 
@@ -79,7 +79,7 @@ Enes botigues petites i a torn. Era formula basica en entrar ei:
 
 - **Azkena, mesedez?** — Eth darrèr, se vos platz?
 
-Quan arribe eth tòn torn te diràn:
+Quan arribe eth ton torn te diràn:
 
 - **Zer nahi duzu?** — Qué vòs?
 - **Esan!** — Di'm!
@@ -88,7 +88,7 @@ Quan arribe eth tòn torn te diràn:
 
 Tres manères frequentes, dera mès colloquiau ara mès cortesa:
 
-| Euskera | Aranés | Ton |
+| Basc | Aranés | Ton |
 |---|---|---|
 | **Eman kilo bat sagar, mesedez.** | Da'm un quilò de pomes, se vos platz. | dirècte, neutre |
 | **Jarriko al didazu kilo bat sagar?** | Me'n botatz un quilò de pomes? | cortés (futur + cortesia) |
@@ -96,7 +96,7 @@ Tres manères frequentes, dera mès colloquiau ara mès cortesa:
 
 > *-Ko / -go* ei era marca deth futur: *jarri → jarriko*, *hartu → hartuko*. S'emplega fòrça entà suavizar es demanes.
 
-## Es preguntes deth venedor
+## Es qüestions deth venedor
 
 - **Nolakoa nahi duzu?** — Com lo vòs? (quina qualitat / tipe)
 - **Zenbat nahi duzu?** — Quant ne vòs?

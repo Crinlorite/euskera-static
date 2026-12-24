@@ -19,7 +19,7 @@ exercises:
   - Non fumes
   - Fuma
   - Èi fumat
-  - Estoi en tot fumar
+  - Estau en tot fumar
   answer: 0
   explanation: 'Er imperatiu negatiu se forme damb *ez* + participi: *ez erre* = non fumes.'
 - id: ex-a2-eg5-mc2
@@ -40,10 +40,10 @@ exercises:
   explanation: 'Er imperatiu negatiu simple ei *ez* + participi: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
-  prompt: Seré melhor caminar mès = Hobe litzateke gehiago ___.
+  prompt: Serie melhor caminar mès = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
-  explanation: 'Darrèr de *hobe litzateke* (seré melhor) emplegam eth vèrb nominalizat en *-tzea*: *ibiltzea*.'
+  explanation: 'Darrèr de *hobe litzateke* (serie melhor) emplegam eth vèrb nominalizat en *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
@@ -56,7 +56,7 @@ exercises:
   - eu: ez geratu ohean
     es: non te quedes en lèit
   - eu: ez hartu hotzik
-    es: non cates heired
+    es: non prengues heired
   - eu: hobe duzu...
     es: ei melhor que tu...
   - eu: komeni zaizu
@@ -114,7 +114,7 @@ En tèxtes mès formali o quan vòs emfatizar era proïbicion, apareish era form
 | Non desbrembes | *Ez ezazu ahaztu* |
 | Non daurisses | *Ez ezazu ireki* |
 
-> Aguesta forma se ve mès en escrits, en cartèls e en registre elevat. Ena parla quotidiana, *ez hartu*, *ez ahaztu*, *ez ireki* son perfèctaments valides e fòrça mès comunes.
+> Aguesta forma se ve mès en escrits, en cartèls e en registre elevat. Ena parla quotidiana, *ez hartu*, *ez ahaztu*, *ez ireki* son perfèctament valides e fòrça mès comunes.
 
 ## Dar conselhs: *hobe duzu / komeni zaizu*
 
@@ -128,7 +128,7 @@ Entà A2, dues formules que conven memorizar coma un blòc:
 | Ei melhor que vages de d'ora | *Hobe duzu goiz **joatea*** |
 | Ei melhor que non manges tant | *Hobe duzu hainbeste **ez jatea*** |
 
-Mès distant: **hobe litzateke** + *-tzea* — "seré melhor".
+Mès distant: **hobe litzateke** + *-tzea* — "serie melhor".
 
 ### *Komeni zaizu / komeni da* — "te conven / conven"
 
@@ -163,7 +163,7 @@ Amassa diuèrses formules: ua recomandacion + ua proïbicion + ua explicacion.
 
 ## Proïbicions de cartèl
 
-Frases tipiques que veiràs en bars, parcs, autobusos:
+Frases tipiques que veiràs en bars, parcs, autobuses:
 
 - *EZ ERRE* — Non fumar
 - *EZ UKITU* — Non tocar
@@ -171,4 +171,4 @@ Frases tipiques que veiràs en bars, parcs, autobusos:
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Non caminatz peth miei dera cauçada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Se vos platz, non hètz brut.
 
-> **Nòta culturau:** en fòrça pòbles bascos, es cartèls publics son **bilingües** o sonque en basc. Reconéisher es proïbicions mès comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajude a mòir-te damb autonomia. Ei un bon exercici: quan te passeges per ua localitat *euskaldun*, pròva de liéger toti es cartèls abantes de mirar eth castelhan.
+> **Nòta culturau:** en fòrça pòbles bascs, es cartèls publics son **bilingües** o sonque en basc. Reconéisher es proïbicions mès comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajude a mòir-te damb autonomia. Ei un bon exercici: quan te passeges per ua localitat *euskaldun*, pròva de liéger toti es cartèls abantes de mirar eth castelhan.

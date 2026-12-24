@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ahaztu zait* = "m''èi desbrembat" — eth subjècte gramaticau ei era causa desbrembada, e a jo (zait) "m''arribe" eth desbrembe.'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
-  prompt: A Lander li agraden es cani = Landerri txakurrak gustatzen ___ .
+  prompt: A Lander li agraden es cans = Landerri txakurrak gustatzen ___ .
   answers:
   - zaizkio
   explanation: '*Zaizkio* = "li agraden (a eth/era)". NOR plurau + NORI 3au pers.'
@@ -84,7 +84,7 @@ exercises:
 
 Es vèrbs **NOR-NORI** son aqueri a on quauquarren (NOR) "li succedís a quauquarrés" (NORI). Eth subjècte gramaticau ei **era causa**, non era persona — exactament coma *agradar* en aranés: *m'agrade eth cinèma* (a jo m'agrade eth, eth cinèma).
 
-En A1 ja vedes *gustatzen zait*. En A2 amplies eth patron a d'auti vèrbs fòrça utils.
+En A1 ja vederes *gustatzen zait*. En A2 amplies eth patron a d'auti vèrbs fòrça utils.
 
 ## Es formes der auxiliar NOR-NORI en present
 
@@ -154,7 +154,7 @@ Tà parlar de gosts en passat:
 >
 > *Ez zitzaion gustatu opari hori.* — Non li gradèc aguest present.
 
-> Atencion: *gustatu zitzaidan* (= me gradèc, accion acabada) vs *gustatzen zitzaidan* (= me gradaue, abitud).
+> Atencion: *gustatu zitzaidan* (= m'agradèc, accion acabada) vs *gustatzen zitzaidan* (= m'agradaue, abitud).
 
 ## *Iruditu* (semblar) — opinion personau
 
@@ -187,10 +187,10 @@ Ua des formules mès utiles tà A2:
 >
 > *— Bai, izenak ez **zaizkit gogoratzen**, baina arraina zen, ziur.*
 
-## Pèrtes frecuentes
+## Trampes frecuentes
 
 1. **Eth subjècte ergatiu NON existís ací.** Non digues *\*Nik gustatzen dut* (ei un error fòrça comun): ei *Niri gustatzen zait*. Era persona non ei era que hè era accion.
 2. **Concordància NOR.** Se era causa ei plurau, er auxiliar ei plurau: *zaizkit, zaizkio, zaizkigu...*
 3. **Existís ath delà un tractament de confiança, eth *hitanoa* o *hika***, damb formes pròpries (*zait* → *zaidak / zaidan*, segontes se parle a un òme o a ua hemna). Tanben ei *batua*, mès sonque s'emplegue entre gent fòrça pròcha; en A2 baste saber qu'existís e emplegar es formes dera taula.
 
-> **Nòta culturau:** es parlants de basc sòlen abusar (damb carinho) de *iruditzen zait* tà opinar damb ua cèrta prudéncia: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ei era version basca deth "me semble que..." matisat.
+> **Nòta culturau:** es parlants de basc sòlen abusar (damb afècte) de *iruditzen zait* tà opinar damb ua cèrta prudéncia: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ei era version basca deth "me semble que..." matisat.

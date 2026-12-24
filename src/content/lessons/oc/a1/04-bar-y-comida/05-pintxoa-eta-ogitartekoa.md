@@ -19,9 +19,9 @@ exercises:
   - pintxo
   - entrepan
   - plat combinat
-  - postres
+  - pòstres
   answer: 1
-  explanation: '*ogitartekoa* ven de *ogi* (pan) + *arte* (entre): "cau d''entre pans" — eth sandwitch.'
+  explanation: '*ogitartekoa* ven de *ogi* (pan) + *arte* (entre): "çò d''entre pans" — er entrepan.'
 - id: ex-pin-mc2
   type: multiple-choice
   prompt: Vòs un pintxo de tortilha. Com ac demanes?
@@ -41,26 +41,26 @@ exercises:
   explanation: '*plater konbinatua* — pres deth castelhan «plato combinado», sense grana adaptacion.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: "Entà jo, ua racion de hromatge = Niretzat ___ ___."
+  prompt: "Entà jo, ua racion de hormatge = Niretzat ___ ___."
   answers: ["gazta errazioa", "gazta errazio bat"]
-  explanation: "*errazioa* = racion; damb *bat* pèrd era `-a`. Era forma \"gazta errazioa\" (era racion de hromatge) ei valida."
+  explanation: "*errazioa* = racion; damb *bat* pèrd era `-a`. Era forma \"gazta errazioa\" (era racion de hormatge) ei valida."
 - id: ex-pin-fc
   type: flashcards
   cards:
     - { eu: "pintxoa", es: "pintxo (tapa petita)" }
-    - { eu: "ogitartekoa", es: "sandwitch" }
+    - { eu: "ogitartekoa", es: "entrepan" }
     - { eu: "plater konbinatua", es: "plat combinat" }
     - { eu: "errazioa", es: "racion" }
     - { eu: "tortilla pintxoa", es: "pintxo de tortilha" }
     - { eu: "gilda", es: "gilda (banderilha tipica)" }
-    - { eu: "tortilla ogitartekoa", es: "sandwitch de tortilha" }
-    - { eu: "gazta ogitartekoa", es: "sandwitch de hromatge" }
-    - { eu: "urdaiazpiko ogitartekoa", es: "sandwitch de jambon" }
+    - { eu: "tortilla ogitartekoa", es: "entrepan de tortilha" }
+    - { eu: "gazta ogitartekoa", es: "entrepan de hormatge" }
+    - { eu: "urdaiazpiko ogitartekoa", es: "entrepan de jambon" }
     - { eu: "txorizoa", es: "chorizo" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "antxoa", es: "anchòia" }
     - { eu: "Niretzat pintxo bat", es: "Entà jo, un pintxo" }
-    - { eu: "Errazio bat hartuko dugu", es: "Preneram ua racion" }
+    - { eu: "Errazio bat hartuko dugu", es: "Prenerem ua racion" }
 - id: ex-pin-mp
   type: match-pairs
   pairs:
@@ -71,21 +71,21 @@ exercises:
     - { eu: "txorizoa", es: "chorizo" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "gazta", es: "hormatge" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "tortilha" }
 ---
 
-Era grana cultura deth bar basc gire ath torn de tres formadi principaus: eth **pintxo** (petit, de barra), er **ogitarteko** (sandwitch) e eth **plater konbinatua** (plat combinat). Conéisher coma demanar variantes te permet de manjar en quinsevolh lòc.
+Era grana cultura deth bar basc gire ath torn de tres formats principaus: eth **pintxo** (petit, de barra), er **ogitarteko** (entrepan) e eth **plater konbinatua** (plat combinat). Conéisher coma demanar variantes te permet de minjar en quinsevolh lòc.
 
-## Es tres formadi
+## Es tres formats
 
 | Basc | Aranés | Mesura |
 |---|---|---|
 | *pintxoa* | pintxo / tapa | petit, de barra |
-| *ogitartekoa* | sandwitch | miei, en pan |
+| *ogitartekoa* | entrepan | miei, en pan |
 | *plater konbinatua* | plat combinat | menjar complet |
 | *errazioa* | racion | entà compartir |
 
-> **Ogitarteko** signifique literaument "cau d'entre pans": *ogi* (pan) + *arte* (entre) + *-ko*. Ei eth sandwitch de tota era vida, mès hèt damb bon pan basc e farciments generosi.
+> **Ogitarteko** signifique literaument "çò d'entre pans": *ogi* (pan) + *arte* (entre) + *-ko*. Ei er entrepan de tota era vida, mès hèt damb bon pan basc e farciments generosi.
 
 ## Farciments tipics
 
@@ -93,10 +93,10 @@ Aguesti son es farciments mès abituaus que vedràs en ua lausa de bar:
 
 | Basc | Aranés |
 |---|---|
-| *tortilla* | tortilha (de trufa) |
+| *tortilla* | tortilha (de truha) |
 | *txistorra* | txistorra |
 | *txorizoa* | chorizo |
-| *gazta* | hromatge |
+| *gazta* | hormatge |
 | *urdaiazpikoa* | jambon |
 | *antxoa* | anchòia |
 | *atuna* | ton |
@@ -107,19 +107,19 @@ Aguesti son es farciments mès abituaus que vedràs en ua lausa de bar:
 Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò que pòrte) va deuant.
 
 - *Tortilla **pintxo bat**, mesedez.* — Un pintxo de tortilha, se vos platz.
-- *Gazta **ogitartekoa**, mesedez.* — Un sandwitch de hromatge, se vos platz.
-- *Txistor **errazio bat** hartuko dugu.* — Preneram ua racion de txistorra.
-- *Ogitarteko **mistoa**, mesedez.* — Un sandwitch mixte, se vos platz.
+- *Gazta **ogitartekoa**, mesedez.* — Un entrepan de hormatge, se vos platz.
+- *Txistor **errazio bat** hartuko dugu.* — Prenerem ua racion de txistorra.
+- *Ogitarteko **mistoa**, mesedez.* — Un entrepan mixte, se vos platz.
 
-> Quan demanes entà compartir, utilizes **dugu** ("auem / prenem nosati") o **hartuko dugu** ("preneram"). En grop ei fòrça comun demanar diuèrses racions entà toti.
+> Quan demanes entà compartir, utilizes **dugu** ("auem / prenem nosati") o **hartuko dugu** ("prenerem"). En grop ei fòrça comun demanar diuèrses racions entà toti.
 
 ## Variantes e matisi
 
 - **handia** — gran / **txikia** — petit:
-  - *Garagardo handia* — cervesa grana
+  - *Garagardo handia* — bièrra grana
   - *Kafe txikia* — cafè petit (poca tassa)
 - **hotza** — heired / **beroa** — caud:
-  - *Ogitarteko beroa* — sandwitch caud (ar rostidor)
+  - *Ogitarteko beroa* — entrepan caud (ath rostidor)
 - **eta...** — e... (entà híger):
   - *Tortilla pintxoa **eta** ardo beltz bat* — un pintxo de tortilha e un vin nere
 
@@ -131,9 +131,9 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 >
 > — *Eta zuretzat?* — E entà tu?
 >
-> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Jo prenerè ua racion de hromatge e un vin nere.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Jo prenerè ua racion de hormatge e un vin nere.
 >
-> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Jo, un plat combinat: ueus, chorizo e trufes hestajades.
+> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Jo, un plat combinat: ueus, chorizo e truhes herides.
 >
 > — *Bale, hiru eskaera dira.* — D'acòrd, son tres comandes.
 

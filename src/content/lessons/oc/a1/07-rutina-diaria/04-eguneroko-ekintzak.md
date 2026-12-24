@@ -18,21 +18,21 @@ exercises:
   prompt: Qué signifique "esnatzen naiz"?
   options:
   - m'è despertat
-  - m'a despert
+  - me desvelhi
   - m'anarè a despertar
   - m'èri en tot despertar
   answer: 1
-  explanation: 'Er aspècte abituau (-tzen + naiz/dut) exprimís çò que hès normaument: "m''a despert" (cada dia).'
+  explanation: 'Er aspècte abituau (-tzen + naiz/dut) exprimís çò que hès normaument: "me desvelhi" (cada dia).'
 - id: ex-04-ee-mc2
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" signifique…'
   options:
-  - È desdejunat aué
-  - Desdejuni toti es dies
-  - Anarè a desdejunar
-  - Sò en tot desdejunar
+  - È esdejoat aué
+  - Esdejoi toti es dies
+  - Anarè a esdejoar
+  - Sò en tot esdejoar
   answer: 1
-  explanation: '"Egunero" = toti es dies; "gosaltzen dut" = desdejuni (abituaument).'
+  explanation: '"Egunero" = toti es dies; "gosaltzen dut" = esdejoi (abituaument).'
 - id: ex-04-ee-fb1
   type: fill-in-blank
   prompt: Esnatu (despertar-se) → forma abituau ___ (damb era -n der aspècte abituau).
@@ -70,25 +70,25 @@ exercises:
   type: flashcards
   cards:
   - eu: esnatu / esnatzen naiz
-    es: despertar-se / m'a despert
+    es: desvelhar-se / me desvelhi
   - eu: jaiki / jaikitzen naiz
-    es: levar-se / m'a lèu
+    es: lheuar-se / me lhèui
   - eu: dutxatu / dutxatzen naiz
-    es: duchar-se / m'a duchi
+    es: dochar-se / me dochi
   - eu: jantzi / janzten naiz
-    es: vestir-se / m'a vestisqui
+    es: vestir-se / me vestissi
   - eu: gosaldu / gosaltzen dut
-    es: desdejunar / desdejuni
+    es: esdejoar / esdejoi
   - eu: bazkaldu / bazkaltzen dut
     es: dinar / dini
   - eu: afaldu / afaltzen dut
     es: sopar / sopi
   - eu: lan egin / lan egiten dut
-    es: trebalhar / trebalhi
+    es: trabalhar / trabalhi
   - eu: lo egin / lo egiten dut
-    es: dromir / dromisqui
+    es: dromir / dromi
   - eu: oheratu / oheratzen naiz
-    es: coucher-se / m'a couchi
+    es: gitar-se / me giti
   - eu: lo-kuluxka egin
     es: hèr era becada
   - eu: egunero
@@ -103,7 +103,7 @@ exercises:
     es: jamès
 ---
 
-Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**: prènes eth vèrb (partizipio) e li ahiges **-tzen** o **-ten**, dempús combines damb eth vèrb auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
+Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**: prènes eth vèrb (participi) e li ahiges **-tzen** o **-ten**, dempús combines damb eth vèrb auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
 
 ## Era règla
 
@@ -124,38 +124,38 @@ Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**
 
 Aguesti van **damb izan** perque son intransitius — eth subjècte experimente era accion sense un objècte:
 
-| Partizipioa | Aspècte abituau | Significat |
+| Participi | Aspècte abituau | Significat |
 |---|---|---|
-| *esnatu* | *esnatzen naiz* | m'a despert |
-| *jaiki* | *jaikitzen naiz* | m'a lèu |
-| *altxatu* | *altxatzen naiz* | m'a lèu (varianta de *jaiki*) |
-| *dutxatu* | *dutxatzen naiz* | m'a duchi |
-| *jantzi* | *janzten naiz* | m'a vestisqui |
-| *joan* | *joaten naiz* | vaig |
+| *esnatu* | *esnatzen naiz* | me desvelhi |
+| *jaiki* | *jaikitzen naiz* | me lhèui |
+| *altxatu* | *altxatzen naiz* | me lhèui (varianta de *jaiki*) |
+| *dutxatu* | *dutxatzen naiz* | me dochi |
+| *jantzi* | *janzten naiz* | me vestissi |
+| *joan* | *joaten naiz* | vau |
 | *etorri* | *etortzen naiz* | vengui |
-| *oheratu* | *oheratzen naiz* | m'a couchi |
-| *lokartu* | *lokartzen naiz* | m'a adromisqui |
+| *oheratu* | *oheratzen naiz* | me giti |
+| *lokartu* | *lokartzen naiz* | m'adromi |
 
 ### NOR-NORK (auxiliar **ukan**: dut, duzu, du…)
 
 Aguesti van **damb ukan** perque an subjècte e objècte:
 
-| Partizipioa | Aspècte abituau | Significat |
+| Participi | Aspècte abituau | Significat |
 |---|---|---|
-| *gosaldu* | *gosaltzen dut* | desdejuni |
+| *gosaldu* | *gosaltzen dut* | esdejoi |
 | *bazkaldu* | *bazkaltzen dut* | dini |
 | *afaldu* | *afaltzen dut* | sopi |
 | *jan* | *jaten dut* | minji |
 | *edan* | *edaten dut* | beui |
-| *lan egin* | *lan egiten dut* | trebalhi |
-| *lo egin* | *lo egiten dut* | dromisqui |
-| *ikusi* | *ikusten dut* | veigui |
-| *irakurri* | *irakurtzen dut* | ligisqui |
-| *erosi* | *erosten dut* | cròmpi |
+| *lan egin* | *lan egiten dut* | trabalhi |
+| *lo egin* | *lo egiten dut* | dromi |
+| *ikusi* | *ikusten dut* | vedi |
+| *irakurri* | *irakurtzen dut* | liegi |
+| *erosi* | *erosten dut* | crompi |
 
-> **Per qué quauqui uns van damb NAIZ e auti damb DUT?** Ei era distincion clau deth basc. *Esnatzen naiz* (m'a despert) ei quauquarren que me passe a jo: non i a un objècte. *Jaten dut* (minji) a un objècte: *ogia jaten dut* (minji pan). Aguest tèma se ve en pregondor ena pròplèu unitat — de momento, memoriza es parelhes vèrb + auxiliar.
+> **Per qué quauqui uns van damb NAIZ e auti damb DUT?** Ei era distincion clau deth basc. *Esnatzen naiz* (me desvelhi) ei quauquarren que me passe a jo: non i a un objècte. *Jaten dut* (minji) a un objècte: *ogia jaten dut* (minji pan). Aguest tèma se ve en pregondor ena pròplèu unitat — de moment, memoriza es parelhes vèrb + auxiliar.
 
-## Marcaires de freqüéncia
+## Marcaires de frequéncia
 
 | Basc | Aranés |
 |---|---|
@@ -172,7 +172,7 @@ Aguesti van **damb ukan** perque an subjècte e objècte:
 
 ## Exemples religadi
 
-> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Cada dia m'a despert as sèt e m'a duchi.
+> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Cada dia me desvelhi as sèt e me dochi.
 >
 > *Goizean kafea hartzen dut.* — Peth maitin preni cafè.
 >

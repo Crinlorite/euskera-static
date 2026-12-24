@@ -24,14 +24,14 @@ exercises:
   explanation: '"Irakurri" (léger) + "dut" (jo + objècte) = "è legit". Sense eth -tzen marque eth passat recent.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: "Quin diries \"Mikel a dejunat en casa\"?"
+  prompt: "Quin diries \"Mikel a esdejoat en casa\"?"
   options:
     - "Mikelek etxean gosaldu da"
     - "Mikelek etxean gosaldu du"
     - "Mikelek etxean gosaltzen du"
     - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: "En Hegoalde *gosaldu* ei transitiu (pòrte un objècte implicit: eth dejunar). Eth subjècte va damb NORK (-k): *Mikelek*; er auxiliar ei *du*. En Iparralde va damb *da* e sense -k: *Mikel gosaldu da*."
+  explanation: "En Hegoalde *gosaldu* ei transitiu (pòrte un objècte implicit: er esdejoar). Eth subjècte va damb NORK (-k): *Mikelek*; er auxiliar ei *du*. En Iparralde va damb *da* e sense -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Auem crompat pan = Ogia erosi ___.
@@ -89,7 +89,7 @@ exercises:
   - eu: ikasi dut
     es: è aprés
   - eu: gosaldu dut
-    es: è dejunat
+    es: è esdejoat
   - eu: bazkaldu dut
     es: è dinat
   - eu: afaldu dut
@@ -100,13 +100,13 @@ exercises:
     es: è dromit
 ---
 
-Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés menge *quauquarren*, ved *quauquarren*, lieg *quauquarren*. En basc, aguesti vèrbs empleguen er auxiliar **ukan** (dut, duzu, du…). En passat recent, era formula ei:
+Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés minje *quauquarren*, ved *quauquarren*, lieg *quauquarren*. En basc, aguesti vèrbs empleguen er auxiliar **ukan** (dut, duzu, du…). En passat recent, era formula ei:
 
 > **partizipioa + dut/duzu/du/dugu/duzue/dute**
 
 ## Es vèrbs transitius basics
 
-| Partizipioa | Jo (è…) | Aranés |
+| Participi | Jo (è…) | Aranés |
 |---|---|---|
 | *jan* | **jan dut** | è manjat |
 | *edan* | **edan dut** | è begut |
@@ -124,16 +124,16 @@ Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés menge 
 | *idatzi* | **idatzi dut** | è escrit |
 | *prestatu* | **prestatu dut** | è preparat |
 | *garbitu* | **garbitu dut** | è netejat |
-| *gosaldu* | **gosaldu dut** | è dejunat |
+| *gosaldu* | **gosaldu dut** | è esdejoat |
 | *bazkaldu* | **bazkaldu dut** | è dinat |
 | *afaldu* | **afaldu dut** | è sopat |
 | *lan egin* | **lan egin dut** | è trabalhat |
 
-## Conjugason completa d'un vèrb
+## Conjugacion completa d'un vèrb
 
 Prenem *ikusi* (véder) coma exemple:
 
-| Pronom + subjècte | Fòrma | Aranés |
+| Pronom + subjècte | Forma | Aranés |
 |---|---|---|
 | Nik | **ikusi dut** | È vist |
 | Zuk | **ikusi duzu** | As vist |
@@ -142,7 +142,7 @@ Prenem *ikusi* (véder) coma exemple:
 | Zuek | **ikusi duzue** | Auetz vist |
 | Haiek | **ikusi dute** | An vist |
 
-> Eth subjècte des vèrbs transitius pòrte era marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. La veirès soent, sustot quan eth subjècte ei un nòm: *Mikelek* (Mikel a…), *Maialenek* (Maialen a…). Se te confon, en A1 pòdes deishar eth pronom e meter sonque eth vèrb: eth contèxte ei pro.
+> Eth subjècte des vèrbs transitius pòrte era marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. La veiràs soent, sustot quan eth subjècte ei un nòm: *Mikelek* (Mikel a…), *Maialenek* (Maialen a…). Se te confon, en A1 pòdes omitir eth pronom e meter sonque eth vèrb: eth contèxte ei pro.
 
 ## Frases tipiques
 
@@ -171,4 +171,4 @@ Tà díder "non è hèit X", **ez** se met deuant der auxiliar:
 >
 > *— Nik tortilla egin dut, baina ez dut postrerik jan.*
 
-> **Arresumit visuau:** se era accion a un objècte explicit o implicit (manjar quauquarren, véder quauquarren, hèr quauquarren), er auxiliar ei **dut** (e derivats). Memoriza aguesti parelhs vèrb-auxiliar e eth rèste gesserà tot solet.
+> **Resum visuau:** se era accion a un objècte explicit o implicit (manjar quauquarren, véder quauquarren, hèr quauquarren), er auxiliar ei **dut** (e derivats). Memoriza aguesti parelhs vèrb-auxiliar e eth rèste gesserà tot solet.

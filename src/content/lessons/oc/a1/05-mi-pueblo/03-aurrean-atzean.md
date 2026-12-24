@@ -60,12 +60,12 @@ exercises:
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" signifiquen, respectivament:'
   options:
-  - alià, aí, ací
-  - ací, aí, alià
-  - aí, ací, alià
-  - ací, alià, aí
+  - alià, aquí, ací
+  - ací, aquí, alià
+  - aquí, ací, alià
+  - ací, alià, aquí
   answer: 1
-  explanation: 'Es tres distàncies deth basc: HEMEN (près de jo, "ací"), HOR (près de qui escote, "aí"), HAN (luenh des dus, "alià").'
+  explanation: 'Es tres distàncies deth basc: HEMEN (près de jo, "ací"), HOR (près de qui escote, "aquí"), HAN (luenh des dus, "alià").'
 - id: ex-aatz-fc
   type: flashcards
   cards:
@@ -94,7 +94,7 @@ exercises:
   - eu: hemen
     es: ací
   - eu: hor
-    es: aí
+    es: aquí
   - eu: han
     es: alià
 ---
@@ -130,7 +130,7 @@ Era formula basica ei **(referéncia)-(r)en + posicion**. Era referéncia pren e
 | **kutxaren barruan** | laguens dera caisha |
 | **bi mendien artean** | entre es dues montanhes |
 
-Patron: era referéncia va prumèr, **demús** era posicion. Ei exactament ath revèrs que er aranés.
+Patron: era referéncia va prumèr, **dempús** era posicion. Ei exactament ath revèrs qu'er aranés.
 
 ## Exemples complets
 
@@ -138,7 +138,7 @@ Patron: era referéncia va prumèr, **demús** era posicion. Ei exactament ath r
 - **Katua aulkiaren azpian dago.** — Eth gat ei dejós dera cadira.
 - **Eliza plazaren erdian dago.** — Era glèisa ei en centre dera plaça.
 - **Botika eskolaren ondoan dago.** — Era farmacia ei ath costat dera escòla.
-- **Ni Maiteren eta Anaren artean nago.** — Jo soi entre Maite e Ana.
+- **Ni Maiteren eta Anaren artean nago.** — Jo sò entre Maite e Ana.
 
 ## Advèrbis de lòc: hemen / hor / han
 
@@ -147,15 +147,15 @@ Entà senhalar de forma rapida i a tres advèrbis — son **tres distàncies**:
 | Basc | Aranés | Quan |
 |---|---|---|
 | *hemen* | ací | près de qui parla |
-| *hor* | aí | près de qui escote |
+| *hor* | aquí | près de qui escote |
 | *han* | alià | luenh des dus |
 
-> Aguesti tres advèrbis se corresponen damb es demostratius *hau / hori / hura* e damb es sues formes locatives longues *honetan / horretan / hartan* ("en aguest / en aguest / en aqueth").
+> Aguesti tres advèrbis se corresponen damb es demostratius *hau / hori / hura* e damb es sues formes locatives longues *honetan / horretan / hartan* ("en aguest / en aqueth [d'aquí] / en aqueth [d'alià]").
 
 Exemples rapids:
 
 - **Hemen** taberna bat dago. — Ací i a un bar.
-- **Hor** parkea dago. — Aí ei eth parc.
+- **Hor** parkea dago. — Aquí ei eth parc.
 - **Han** dago euskaltegia. — Er euskaltegi ei alià.
 
 ## Mini-conversacion: jogar a amagar
@@ -166,6 +166,6 @@ Exemples rapids:
 >
 > — *Aulkiaren atzean dago?* — Ei darrèr dera cadira?
 >
-> — *Bai, hor dago!* — Óc, aí ei!
+> — *Bai, hor dago!* — Óc, aquí ei!
 
 > **Truc:** totes es posicions pòrten ja eth sufix `-an` incorporat (*aurr-ean*, *atz-ean*, *azp-ian*…). Non as d'ahíger arren mès.

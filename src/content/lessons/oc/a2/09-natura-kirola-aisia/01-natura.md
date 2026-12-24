@@ -63,7 +63,7 @@ exercises:
   - eu: olatuak
     es: es vagues
   - eu: harkaitza
-    es: era ròca / pena
+    es: era ròca / penha
   - eu: belarra
     es: era èrba
   - eu: lorea
@@ -89,7 +89,7 @@ exercises:
     es: hèr era fòto
 ---
 
-Unitat naua: **aire liure**. Començam per scenari — montanha, bòsc, arriu e mar — qu'en Euskal Herria non ei un decorat: ei un plan de dimenge, religion laica e un tèma de conversacion infinit.
+Unitat naua: **aire liure**. Començam per er escenari — montanha, bòsc, arriu e mar — qu'en Euskal Herria non ei un decorat: ei un plan de dimenge, religion laica e un tèma de conversacion infinit.
 
 ## Era montanha
 
@@ -108,7 +108,7 @@ Unitat naua: **aire liure**. Començam per scenari — montanha, bòsc, arriu e 
 >
 > *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Caminèrem peth bòsc e non vedérem a arrés. Patz.
 
-## Er aigua
+## Era aigua
 
 | Aranés | Basc |
 |---|---|
@@ -118,15 +118,15 @@ Unitat naua: **aire liure**. Començam per scenari — montanha, bòsc, arriu e 
 | Era mar | *itsasoa* |
 | Era platja | *hondartza* |
 | Es vagues | *olatuak* |
-| Eth penya-segat | *labarra* |
+| Eth baus | *labarra* |
 
 > *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Aguest ostiu mos banharam en arriu, pr'amor qu'ena platja i a massa gent. (Eth *-egi* e eth *eta* causau, en tot foncionar.)
 
 ## Descríuer eth paisatge
 
-> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — D'aciu i a ua vista espectaclosa: era val, eth bòsc e ath luenh era mar.
+> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — D'aciu i a ua vista espectaculosa: era val, eth bòsc e ath luenh era mar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En agor eth bòsc a de fòrça beròges colors.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En agòr eth bòsc a de fòrça beròies colors.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Aqueth arbre ei fòrça vielh: a mès de cent ans. (Comparatius dera unitat 04.)
 
@@ -140,4 +140,4 @@ Unitat naua: **aire liure**. Començam per scenari — montanha, bòsc, arriu e 
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Nòta:** eth *mendizaletasuna* (afeccion pera montanha) ei identitat pura: cada pòble a era sua montanha "pròpria" e eth sòn tuc damb ua bóstia. Eth mot *hamaiketakoa* — er esdejuar des onze — ei era vertadèra rason per qué molti i pugen. Non ac digues fòrça fòrt.
+> **Nòta:** eth *mendizaletasuna* (afeccion pera montanha) ei identitat pura: cada pòble a era sua montanha "pròpria" e eth sòn tuc damb ua bóstia. Eth mot *hamaiketakoa* — er esdejoar des onze — ei era vertadèra rason per qué molti i pugen. Non ac digues fòrça fòrt.

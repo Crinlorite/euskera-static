@@ -20,26 +20,26 @@ exercises:
   - dut
   - daude
   answer: 1
-  explanation: '*nago* = "soi". Eth vèrb *egon* a era sua pròpia conjugason, distinta de *izan*.'
+  explanation: '*nago* = "sò". Eth vèrb *egon* a era sua pròpia conjugacion, distinta de *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: "Vòs díder \"Soi cansada\". Quina ei era forma naturau?"
+  prompt: "Vòs díder \"Sò cansada\". Quina ei era forma naturau?"
   options:
     - "Ni nekatuta naiz"
     - "Ni nekatuta nago"
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Entà un estat passatgèr (\"uei soi cansada\") emplega *egon* + *nekatuta* (sense `-a` finau). Damb *izan* se dirie *nekatua naiz*; *nekatuta naiz* ei incorrècte."
+  explanation: "Entà un estat passatgèr (\"aué sò cansada\") emplega *egon* + *nekatuta* (sense `-a` finau). Damb *izan* se dirie *nekatua naiz*; *nekatuta naiz* ei incorrècte."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ei contenta)
   answers:
   - dago
-  explanation: '*dago* = "ei" (3a persona).'
+  explanation: '*dago* = "ei" (3au persona).'
 - id: ex-egon-fb2
   type: fill-in-blank
-  prompt: Gu nekatuta ___. (Nosauti èm cansats)
+  prompt: Gu nekatuta ___. (Nosati èm cansats)
   answers:
   - gaude
   explanation: '*gaude* = "èm".'
@@ -47,7 +47,7 @@ exercises:
   type: flashcards
   cards:
   - eu: nago
-    es: soi
+    es: sò
   - eu: zaude
     es: ès
   - eu: dago
@@ -101,13 +101,13 @@ exercises:
     es: tranquil (ara)
 ---
 
-En basc i a dus vèrbs diferents entà çò qu'en aranés didem damb «èster» e «estar». Ja coneishes **izan** ("èster" entàs qualitats). Ara vedem **egon**, que se tradusís coma "èster" quan parlam d'**estats passatgèrs**: coma ei quauquarrés uei, ara madeish, en aguest moment.
+En basc i a dus vèrbs diferents entà çò qu'en castelhan se ditz damb «ser» e «estar» (en aranés s'emplegue «èster»). Ja coneishes **izan** ("èster" entàs qualitats). Ara vedem **egon**, que se tradusís coma "èster" quan parlam d'**estats passatgèrs**: coma ei quauquarrés aué, ara madeish, en aguest moment.
 
 ## Eth paradigma de egon
 
 | Pronòm | Egon | Aranés |
 |---|---|---|
-| ni | **nago** | soi |
+| ni | **nago** | sò |
 | hi | **hago** | ès (informau, non l'emplegam en A1) |
 | zu | **zaude** | ès |
 | hura | **dago** | ei |
@@ -115,14 +115,14 @@ En basc i a dus vèrbs diferents entà çò qu'en aranés didem damb «èster» 
 | zuek | **zaudete** | ètz |
 | haiek | **daude** | son |
 
-> Damb aguestes formes ja pòdes respóner a *zer moduz?* damb ua frasa entièra: *ondo nago* ("soi ben"). Comencen parièr qu'es d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), mès era rèsta ei distinta.
+> Damb aguestes formes ja pòdes respóner a *zer moduz?* damb ua frasa entièra: *ondo nago* ("sò ben"). Comencen parièr qu'es d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), mès era rèsta ei distinta.
 
 ## Estats tipics: sense -a finau
 
 Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *nekatuta*, *lasai*…) **NON** pòrten era `-a` finau. Compara:
 
-- **Izan** (qualitat establa): *Jo alègre soi* → *Ni alai**a** naiz.* (damb `-a`)
-- **Egon** (estat passatgèr): *Jo soi contenta uei* → *Ni pozik nago.* (sense `-a`)
+- **Izan** (qualitat establa): *Jo alègre sò* → *Ni alai**a** naiz.* (damb `-a`)
+- **Egon** (estat passatgèr): *Jo sò contenta aué* → *Ni pozik nago.* (sense `-a`)
 
 | Estat | Aranés |
 |---|---|
@@ -140,26 +140,26 @@ Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *nekatuta*,
 
 ## Frases tipiques
 
-- *Ni pozik **nago**.* — Soi contenta.
+- *Ni pozik **nago**.* — Sò contenta.
 - *Maialen triste **dago**.* — Maialen ei trista.
 - *Zu nekatuta **zaude**?* — Ès cansat?
 - *Gu haserre **gaude**.* — Èm enrabiats.
 - *Haiek gaixorik **daude**.* — Eri son malauts.
 
-## Preguntar peth estat
+## Preguntar per er estat
 
 - **Nola zaude?** — Com vas?
 - **Zer moduz?** — Quin tau? (çò mès coloquiau)
 - **Ondo, eskerrik asko. Eta zu?** — Ben, mercés. E tu?
-- **Nekatuta nago.** — Soi cansat.
-- **Pixka bat gaixorik nago.** — Soi un shinhau malaut.
+- **Nekatuta nago.** — Sò cansat.
+- **Pixka bat gaixorik nago.** — Sò un shinhau malaut.
 
 ## Egon tanben localize
 
 En mès des estats, **egon** s'emplegue entà díder **a on** ei quauquarrés o quauquarren:
 
-- *Etxean nago.* — Soi en casa.
+- *Etxean nago.* — Sò en casa.
 - *Maialen lanean dago.* — Maialen ei ath trabalh.
 - *Liburuak mahaian daude.* — Es libres son ena taula.
 
-> Aquò se solape damb *izan* d'ua manèra curiosa: *Ni ikaslea naiz* ("soi estudiant" = profession, qualitat), mès *Ni ikastetxean nago* ("soi ena escòla" = localizacion). Ena proplèu leçon ac vedem en contraste.
+> Aquò se solape damb *izan* d'ua manèra curiosa: *Ni ikaslea naiz* ("sò estudiant" = profession, qualitat), mès *Ni ikastetxean nago* ("sò ena escòla" = localizacion). Ena proplèu leccion ac vedem en contraste.

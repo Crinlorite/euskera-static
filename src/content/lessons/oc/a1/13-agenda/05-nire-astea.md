@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"Doman aniré ath poliesportiu\" =…"
+  prompt: "\"Deman anarè ath poliesportiu\" =…"
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
@@ -51,10 +51,10 @@ exercises:
   cards:
     - { eu: "agenda", es: "agenda" }
     - { eu: "Asteko agenda", es: "Agenda dera setmana" }
-    - { eu: "Zer egingo duzu astelehenean?", es: "Qué haràs dilluns?" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Qué haràs eth deluns?" }
     - { eu: "Kiroldegira joango naiz", es: "Aniré ath poliesportiu" }
     - { eu: "Lagunekin afaltzera joango gara", es: "Aniram sopar damb es amics" }
-    - { eu: "Asteburu honetan mendira joango gara", es: "Aguest fin de setmana aniram ara montanha" }
+    - { eu: "Asteburu honetan mendira joango gara", es: "Aguesta fin de setmana aniram ara montanha" }
     - { eu: "Datorren astean lan asko izango dut", es: "Era setmana que ven auré fòrça trabalh" }
     - { eu: "Ostiralean parranda egingo dugu", es: "Diuendres gessiram de hèsta" }
     - { eu: "Bilera dut hamarretan", es: "È ua amassada as dètz" }
@@ -66,20 +66,20 @@ exercises:
   - eu: datorren astean
     es: era setmana que ven
   - eu: asteburuan
-    es: eth fin de setmana
+    es: era fin de setmana
   - eu: bihar
     es: deman
   - eu: etzi
     es: depús deman
   - eu: gaur arratsaldean
-    es: aguesta tarde
+    es: aguest vrèspe
   - eu: libre nago
     es: sò liure
 ---
 
 Leccion finau dera unitat: anam a organizar **ua setmana entièra** en tot amassar tot çò qu'auem aprés. Dies, futurs, rendètz-vos, marcadors temporaus... eth lengatge dera planificacion.
 
-## Pregunta dubèrta
+## Qüestion dubèrta
 
 > *Zer egingo duzu aste honetan?* — Qué haràs aguesta setmana?
 
@@ -87,7 +87,7 @@ Ua responsa naturau emplegarie eth dia + futur:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Dilluns aniré ath poliesportiu. Dimars è classa d'euscaro. Dimèrcles auré ua amassada. Dijaus seré tranquil. Diuendres aniram sopar damb es amics. Eth fin de setmana aniram ara montanha.
+> Eth deluns anarè ath poliesportiu. Eth dimars è classa de basc. Eth dimèrcles aurè ua amassada. Eth dijaus serè tranquil. Eth diuendres anaram a sopar damb es amics. Era fin de setmana aniram ara montanha.
 
 ## Plantilha basica
 
@@ -107,7 +107,7 @@ Ua responsa naturau emplegarie eth dia + futur:
 
 | Vèrb | Forma futura | Aranés |
 |---|---|---|
-| joan | joango naiz/da | aniré, anirà |
+| joan | joango naiz/da | anarè, anarà |
 | etorri | etorriko naiz/da | vieré, vierà |
 | egon | egongo naiz | seré |
 | izan | izango da | serà / i aurà |
@@ -125,7 +125,7 @@ Ligeish aguesta agenda inventada e para mènt enes marcadors temporaus:
 
 > *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
-## Eth tòn torn: tres respondes modèu
+## Eth tòn torn: tres responsas modèl
 
 **Pregunta:** *Bihar zer egingo duzu?*
 

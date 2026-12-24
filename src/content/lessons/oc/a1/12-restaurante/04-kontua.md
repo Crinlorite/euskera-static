@@ -30,7 +30,7 @@ exercises:
   - As cambi?
   - Ne vòs mès?
   answer: 1
-  explanation: '*Kobratu* — cobrar; *al* — particula de question; *didazu* — "(tu) me/a jo". Forma cortesa.'
+  explanation: '*Kobratu* — cobrar; *al* — particula de qüestion; *didazu* — "(tu) me/a jo". Forma cortesa.'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"Pòdi pagar damb targeta?\" = Txartelaz ___ dezaket?"
@@ -70,19 +70,19 @@ exercises:
     es: Fòrça gràcies, ère fòrça bon
 ---
 
-Era fin deth repàs a eth sòn petit guion: demanar era nòta, pagar e díder-se adiu.
+Era fin deth minjar a eth sòn petit guion: demanar era nòta, pagar e díder-se adiu.
 
 ## Demanar era nòta
 
 Tres manères, totes corrèctes:
 
-| Euskera | Aranés | Ton |
+| Basc | Aranés | Ton |
 |---|---|---|
 | **Kontua, mesedez.** | Era nòta, se vos platz. | neutre, clar |
 | **Atera kontua, mesedez.** | Trè-me era nòta, se vos platz. | neutre |
 | **Kobratuko al didazu?** | Me cobraràs? | cortés (futur) |
 
-`Kobratuko al didazu?` s'escote fòrça en bars e restaurants informaus. *Al* ei era particula de question e *didazu* ei "(tu a) jo" (NOR-NORI-NORK).
+`Kobratuko al didazu?` s'escote fòrça en bars e restaurants informaus. *Al* ei era particula de qüestion e *didazu* ei "(tu a) jo" (NOR-NORI-NORK).
 
 ## Eth prètz totau
 
@@ -91,7 +91,7 @@ Tres manères, totes corrèctes:
 
 ## Pagar
 
-| Euskera | Aranés |
+| Basc | Aranés |
 |---|---|
 | *Txartelaz ordain dezaket?* | Pòdi pagar damb targeta? |
 | *Eskudirutan ordainduko dut.* | Pagarèi en efectiu. |
@@ -105,7 +105,7 @@ Tres manères, totes corrèctes:
 
 En Euskal Herria **era prepina non ei obligatòria**. Çò abituau:
 
-- En bars e repàs informaus: deishar es monedes sueltes deth cambi (de 50 centims a 1 èuro).
+- En bars e minjars informaus: deishar es monedes petites deth cambi (de 50 centims a 1 èuro).
 - En restaurants damb ua nòta mès elevada: 1-2 èuros per persona se t'a agradat.
 - Jamès non cau eth tipic 10% ar estil d'auti païsi.
 

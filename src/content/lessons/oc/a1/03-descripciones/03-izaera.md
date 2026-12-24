@@ -18,9 +18,9 @@ exercises:
   - avorrit
   - alègre
   - nerviós
-  - calat
+  - calhat
   answer: 1
-  explanation: '*alaia* ei "alegre". Ei un des adjectius de caractèr mès comuns.'
+  explanation: '*alaia* ei "alègre". Ei un des adjectius de caractèr mès comuns.'
 - id: ex-iza-mc2
   type: multiple-choice
   prompt: Vòs díder "Mèn pair ei trabalhador". Quina ei era forma corrècta?
@@ -40,10 +40,10 @@ exercises:
   explanation: '*atsegina* o *jatorra* servissen entà "simpatica" / "agradable".'
 - id: ex-iza-fb2
   type: fill-in-blank
-  prompt: Hura isila da, baina ni ___ naiz. (Eth ei calhat, mès jo soi parlaire)
+  prompt: Hura isila da, baina ni ___ naiz. (Eth ei calhat, mès jo sò parlaire)
   answers:
   - berritsua
-  explanation: '*berritsua* = parlaire — eth contràri de *isila*.'
+  explanation: '*berritsua* = parlaire — eth contrari de *isila*.'
 - id: ex-iza-fc
   type: flashcards
   cards:
@@ -89,7 +89,7 @@ exercises:
   - eu: alaia
     es: alègre
   - eu: isila
-    es: calat
+    es: calhat
   - eu: berritsua
     es: parlaire
   - eu: lasaia
@@ -99,20 +99,20 @@ exercises:
   - eu: langilea
     es: trabalhador
   - eu: alferra
-    es: gandulàs
+    es: mandrós
   - eu: jatorra
     es: simpatic
 ---
 
-Après de descríuer com ei ua persona fisicament, çò naturau ei explicar **com ei per laguens**: eth sòn caractèr, era sua manèra d'èster. En basc, aguesti adjectius tanben se bastissen damb **izan** + adjectiu + `-a`, ath madeish que es fisics.
+Après de descríuer com ei ua persona fisicament, çò naturau ei explicar **com ei per laguens**: eth sòn caractèr, era sua manèra d'èster. En basc, aguesti adjectius tanben se bastissen damb **izan** + adjectiu + `-a`, parièr qu'es fisics.
 
 ## Vocabulari basic de caractèr
 
 Es adjectius vien quasi tostemp per parelhes d'opausadi:
 
-| Euskera | Aranés | Contràri |
+| Basc | Aranés | Contrari |
 |---|---|---|
-| *alaia* | alegre | *triste* (triste — mès atencion, açò ei un estat) |
+| *alaia* | alègre | *triste* (triste — mès atencion, açò ei un estat) |
 | *jatorra* | simpatic, agradable | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bon | *txarra* (maishant) |
@@ -120,20 +120,20 @@ Es adjectius vien quasi tostemp per parelhes d'opausadi:
 | *lasaia* | tranquille | *urduria* (nerviós) |
 | *langilea* | trabalhador | *alferra* (mandrós, pigre) |
 | *ausarta* | valent | *beldurtia* (medrós) |
-| *zintzoa* | formau, onrat | *bihurria* (trast, esverat) |
+| *zintzoa* | formau, onrat | *bihurria* (trast, entremaliat) |
 | *serioa* | seriós | — |
 | *lotsatia* | timid | — |
 | *bikaina* | excellent, estupend | — |
 
 > Fòrça d'aguesti adjectius deriven d'un substantiu + sufix. Per exemple, *langile* ven de *lan* ("trabalh"); *beldurti* ven de *beldur* ("paur"). Non cau qu'aprengues era logica intèrna en A1, mès t'ajudarà a memorizar.
 
-## Estructura: ath madeish qu'es fisics
+## Estructura: parièr qu'es fisics
 
-- *Maialen oso **alaia** da.* — Maialen ei fòrça alegre.
+- *Maialen oso **alaia** da.* — Maialen ei fòrça alègre.
 - *Egoitz **isila eta serioa** da.* — Egoitz ei calhat e seriós.
 - *Gu **langileak** gara.* — Nosati èm trabalhadors.
 - *Haiek **bihurriak** dira.* — Eri son trasts.
-- *Ni ez naiz oso **lotsatia**.* — Jo non soi fòrça timida.
+- *Ni ez naiz oso **lotsatia**.* — Jo non sò fòrça timida.
 
 ## Encadenar diuèrsi adjectius
 
@@ -141,17 +141,17 @@ Ua manèra fòrça naturau de presentar a ua persona ei díder 3-4 trèits segui
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
-> Ma sòr ei alegre, simpatica e trabalhadora.
+> Ma sòr ei alègre, simpatica e trabalhadora.
 
 ## "Oso" e "nahiko" entà matisar
 
-- **oso** alaia → fòrça alegre
+- **oso** alaia → fòrça alègre
 - **nahiko** isila → pro calhada
 - **ez** oso urduria → non fòrça nerviosa
-- **ez** zara batere alferra → non ès gota mandrosa (*batere* renforce era negacion)
+- **ez** zara batere alferra → non ès gota mandrosa (*batere* renfòrça era negacion)
 
 ## Exemple complet
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Ma maire ei fòrça simpatica e amable. Ei tranquille, mès mèn pair ei nerviós. Mèn frair ei pro trast, mès jo soi formau!
+> Ma maire ei fòrça simpatica e amable. Ei tranquilla, mès mèn pair ei nerviós. Mèn frair ei pro trast, mès jo sò formau!

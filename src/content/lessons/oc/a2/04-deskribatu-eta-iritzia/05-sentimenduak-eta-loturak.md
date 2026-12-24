@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Beldur naiz" signifique…'
   options:
-  - Soi enrabiat
-  - Aui heired
-  - Aui pòur
-  - Soi content
+  - Sò enrabiat
+  - È heired
+  - È pòur
+  - Sò content
   answer: 2
-  explanation: '*Beldur* = pòur. *Beldur naiz* = "aui pòur" (literaument: "soi pòur"). En basc fòrça sentiments van damb *izan*.'
+  explanation: '*Beldur* = pòur. *Beldur naiz* = "è pòur" (literaument: "sò pòur"). En basc fòrça sentiments van damb *izan*.'
 - id: ex-a2-de5-mc2
   type: multiple-choice
   prompt: '"Hala ere, etorriko naiz" signifique…'
@@ -34,10 +34,10 @@ exercises:
   explanation: '*Hala ere* = totun. Ei un connector adversatiu fòrça util.'
 - id: ex-a2-de5-fb1
   type: fill-in-blank
-  prompt: Soi nerviós per examen = Azterketagatik urduri ___ .
+  prompt: Sò nerviós per er examen = Azterketagatik urduri ___ .
   answers:
   - nago
-  explanation: 'Estats passatgèrs damb *egon*: *urduri nago* = soi nerviós/a.'
+  explanation: 'Estats passatgèrs damb *egon*: *urduri nago* = sò nerviós/a.'
 - id: ex-a2-de5-fc
   type: flashcards
   cards:
@@ -56,7 +56,7 @@ exercises:
   - eu: nekatuta
     es: lassat/ada
   - eu: beldur naiz
-    es: aui pòur
+    es: è pòur
   - eu: lotsatuta
     es: vergonhós/a
   - eu: maitemindurik
@@ -90,7 +90,7 @@ exercises:
 
 Aguesta leccion intègre dus blòcs A2 fòrça productius:
 
-1. **Sentiments** e estats d'aimor (es basics ja es coneishes de A1; ací amplies).
+1. **Sentiments** e estats d'ànim (es basics ja es coneishes de A1; ací amplies).
 2. **Connectors discursius** entà argumentar e matisar: *gainera, hala ere, beraz, alde batetik...*
 
 Damb açò barres era unitat e obténs esturments entà opinions mès elaborades.
@@ -119,13 +119,13 @@ Quauqui sentiments prigonds van damb *izan*:
 
 | Aranés | Basc |
 |---|---|
-| Aui pòur | *Beldur naiz* |
+| È pòur | *Beldur naiz* |
 | As rason | *Arrazoia duzu* |
-| Aui curiositat | *Jakin-mina dut* |
-| Aui ganes | *Gogoa dut* / *Gogoz nago* |
-| Non aui ganes | *Gogorik ez dut* |
+| È curiositat | *Jakin-mina dut* |
+| È ganes | *Gogoa dut* / *Gogoz nago* |
+| Non è ganes | *Gogorik ez dut* |
 
-> *Beldur naiz autoz joateko.* — Aui pòur d'anar en veitura.
+> *Beldur naiz autoz joateko.* — È pòur d'anar en veitura.
 
 ## Sentiments damb *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
@@ -168,7 +168,7 @@ Entà exprimir eth **cambi d'estat** ("meter-se nerviós, content, triste"):
 | *triste jarri* / *atsekabetu* | entristir-se |
 | *kezkatu* | preocupar-se |
 
-> *Asko **maite ditut** nire gurasoak.* — Vòli fòrça as miei parents.
+> *Asko **maite ditut** nire gurasoak.* — Vòi fòrça as miei parents.
 >
 > *Ez **kezkatu**, dena ondo aterako da.* — Non te preocupes, tot anarà ben.
 
@@ -229,7 +229,7 @@ Aguestes son construccions qu'apareishen en quinsevolh examen A2:
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ne Anboto ne Olatz an vengut.
 >
-> *Bai goizean, bai arratsaldean, lan egin behar dut.* — Tant peth maitin coma pera tarde aui de trabalhar.
+> *Bai goizean, bai arratsaldean, lan egin behar dut.* — Tant peth maitin coma peth vrèspe è de trabalhar.
 
 ## Mini-tèxte opinion
 
@@ -251,4 +251,4 @@ Quan te demanden opinar en A2, seguís aguest modèl:
 
 Damb açò bastisses un paragraf complet de A2.
 
-> **Nòta culturau:** fòrça tèxtes A2 oficiaus (lètra ar editor, fòrum, redaccion d'examen) demanden aguesta estructura argumentativa. Practica-la damb tèmes quotidians: er espòrt, eth menjar, es hilats sociaus, eth trabalh, es hèstes deth pòble.
+> **Nòta culturau:** fòrça tèxtes A2 oficiaus (lètra ar editor, fòrum, redaccion d'examen) demanden aguesta estructura argumentativa. Practica-la damb tèmes quotidians: er espòrt, eth manjar, es hilats sociaus, eth trabalh, es hèstes deth pòble.

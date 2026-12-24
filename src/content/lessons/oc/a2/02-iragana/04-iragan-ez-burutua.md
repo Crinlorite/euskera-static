@@ -19,7 +19,7 @@ exercises:
   - Trabalhaue en Bilbao (abitud)
   - È trabalhat en Bilbao
   - Vau a trabalhar en Bilbao
-  - Trabalhèc en Bilbao un dia
+  - Trabalhèri en Bilbao un dia
   answer: 0
   explanation: '*Egiten nuen* ei imperfècte: abitud o accion repetida en passat.'
 - id: ex-a2-ir4-mc2
@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = liegia; "irakurtzen nuen" = è liejut'
   - '"Irakurri nuen" ei present, "irakurtzen nuen" ei passat'
   answer: 0
-  explanation: 'Ei era oposicion clau de A2: partizipioa = hèt pontuau; -tzen + auxiliar passat = abitud o accion en cors.'
+  explanation: 'Ei era oposicion clau de A2: participi = hèt pontuau; -tzen + auxiliar passat = abitud o accion en cors.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De petit jogaua ath fotbòl = Txikitan futbolean ___ nuen."
@@ -70,15 +70,15 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Anè (un còp)" }
+    - { eu: "Joan nintzen", es: "Anèri (un còp)" }
     - { eu: "Joaten nintzen", es: "Anaua (abitud)" }
     - { eu: "Joan naiz", es: "Èi anat" }
-    - { eu: "Joaten ari nintzen", es: "Èri en camin" }
+    - { eu: "Joaten ari nintzen", es: "Èri en tot anar" }
     - { eu: "Bizi nintzen Bilbon", es: "Viuia en Bilbao" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Ger anè a Bilbao" }
+    - { eu: "Bilbora joan nintzen atzo", es: "Ager anèri a Bilbao" }
 ---
 
-Er **imperfècte** der èuscar (*iragan ez-burutua*) correspón, en grani trèti, ar "menjaua / viuia / anaua / trabalhaue" der occitan. Servís entà explicar:
+Er **imperfècte** deth basc (*iragan ez-burutua*) correspón, en grani trèts, ar "minjaua / viuia / anaua / trabalhaua" der aranés. Servís entà explicar:
 
 - **Abituds deth passat** (çò que heues abitualment).
 - **Descripcions** (cossi ère, a on viuies, qué auies).
@@ -97,9 +97,9 @@ Compara present vs imperfècte:
 | *Filmak ikusten ditut* (vedi) | *Filmak ikusten **nituen*** (vedia) |
 | *Egunero joaten naiz* (vau) | *Egunero **joaten nintzen*** (anaua) |
 
-> Eth vèrb principau va ena sua forma **abituau** (-tzen / -ten — era madeisha de A1) e er auxiliar va en **passat** (es formes des leçons 1 e 2).
+> Eth vèrb principau va ena sua forma **abituau** (-tzen / -ten — era madeisha de A1) e er auxiliar va en **passat** (es formes des leccions 1 e 2).
 
-## Conjugason damb er auxiliar NOR (intransitius)
+## Conjugacion damb er auxiliar NOR (intransitius)
 
 | Pronom | Imperfècte | Aranés |
 |---|---|---|
@@ -114,7 +114,7 @@ Compara present vs imperfècte:
 >
 > Atencion: *bizi* s'emplegue sense *-tzen* (*bizi naiz* → *bizi nintzen*, viuia), e "èri" ei simplament *nintzen* (*irakasle nintzen*, èri professor).
 
-## Conjugason damb er auxiliar NOR-NORK (transitius)
+## Conjugacion damb er auxiliar NOR-NORK (transitius)
 
 | Pronom | Imperfècte | Aranés |
 |---|---|---|
@@ -131,16 +131,16 @@ Compara present vs imperfècte:
 
 | Tipe | Forma | Significat |
 |---|---|---|
-| Burutua (complet) | partizipioa + auxiliar passat | hèt pontuau, barrat |
+| Burutua (complet) | participi + auxiliar passat | hèt pontuau, barrat |
 | Ez-burutua (imperfècte) | -tzen + auxiliar passat | abitud o accion en cors |
 
 Compara:
 
-| Aranés | Èuscar |
+| Aranés | Basc |
 |---|---|
-| Ager anèc tath trabalh | *Atzo lanera **joan nintzen*** |
+| Ager anèri tath trabalh | *Atzo lanera **joan nintzen*** |
 | Abantes anaua tath trabalh en bicicleta | *Lehen lanera bizikletaz **joaten nintzen*** |
-| Vedèc un filme eth dissabte | *Larunbatean film bat **ikusi nuen*** |
+| Vedí un filme eth dissabte | *Larunbatean film bat **ikusi nuen*** |
 | Vedia filmes cada dissabte | *Larunbatero filmak **ikusten nituen*** |
 
 ## Aspècte progressiu: *ari nintzen*
@@ -149,7 +149,7 @@ Entà díder "èri en tot hèr" emplegues era perifrasi damb **ari**:
 
 > **-tzen + ari + izan en passat** (NOR)
 
-| Aranés | Èuscar |
+| Aranés | Basc |
 |---|---|
 | Èri en tot manjar | *Jaten **ari nintzen*** |
 | Èrem en tot trabalhar | *Lanean **ari ginen*** |
@@ -162,7 +162,7 @@ Entà díder "èri en tot hèr" emplegues era perifrasi damb **ari**:
 
 Aguesti marcaires pòrten era frasa cap ar imperfècte/abitud:
 
-| Aranés | Èuscar |
+| Aranés | Basc |
 |---|---|
 | De petit | *Txikitan* |
 | Quan èri joen | *Gaztea nintzenean* |
@@ -174,16 +174,16 @@ Aguesti marcaires pòrten era frasa cap ar imperfècte/abitud:
 
 ## Mini-tèxte comparatiu
 
-> **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ager anèc tà casa d'Irati, prenec un cafè e tornèc a es dotze.
+> **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ager anèri tà casa d'Irati, prenguí un cafè e tornèri as dotze.
 >
-> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Abantes anaua tà casa d'Irati cada setmana. Aquí preníem cafè e parlaum longament.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Abantes anaua tà casa d'Irati cada setmana. Aquí preníem cafè e parlàuem longament.
 >
 > **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Ager, pendent que èrem en tot préner cafè, sonèc eth telefòn.
 
-## Pèges frecuentes
+## Trampes frecuentes
 
 1. **Vèrb regular + -tzen** foncione quasi tostemp. Atencion: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Aguestes se memorizen en A1.
-2. **Non tradusiques literaument "èri en tot èster"**: en èuscar er imperfècte cobrís bona part des usatges deth passat descriptiu, sense besonh d'ahíger *ari*.
+2. **Non tradusiques literaument "èri en tot èster"**: en basc er imperfècte cobrís bona part des usatges deth passat descriptiu, sense besonh d'ahíger *ari*.
 3. **Er auxiliar ei eth madeish** qu'eth deth participi (*nintzen, nuen*); l'unica causa que cambie ei era forma deth vèrb principau.
 
 > **Resumit practic:** se era frasa respon a "qué passèc?" → *partizipio + auxiliar* (burutua). Se respon a "qué heues abitualment?" o "cossi ère?" → *-tzen + auxiliar passat* (ez-burutua). Se respon a "qué ères en tot hèr en aqueth moment?" → *-tzen ari + izan passat* (puntukaria).

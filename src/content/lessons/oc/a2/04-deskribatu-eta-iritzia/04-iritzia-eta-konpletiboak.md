@@ -107,13 +107,13 @@ Quan era opinion introdusís ua auta frasa, eth vèrb subordinat pòrte eth sufi
 
 | Sense sufix | Damb -ela | Aranés |
 |---|---|---|
-| *da* | *dela* | qu'ei / qu'ei |
+| *da* | *dela* | qu'ei |
 | *naiz* | *naizela* | que (jo) sò |
-| *zara* | *zarela* | que tu sés |
+| *zara* | *zarela* | que tu ès |
 | *du* | *duela* | que l'a |
 | *ditu* | *dituela* | que les a |
 | *dut* | *dudala* | que (jo) l'è |
-| *zen* | *zela* | qu'èra |
+| *zen* | *zela* | qu'ère |
 | *nuen* | *nuela* | que (jo) l'auia |
 | *etorriko da* | *etorriko **dela*** | que vierà |
 
@@ -125,7 +125,7 @@ Quan era opinion introdusís ua auta frasa, eth vèrb subordinat pòrte eth sufi
 
 ## Negacion dera opinion: -**enik**
 
-Quan ditzes "**non credi que** + vèrb", eth sufix deth subordinat cambie a **-enik**:
+Quan dides "**non credi que** + vèrb", eth sufix deth subordinat cambie a **-enik**:
 
 | Aranés | Basc |
 |---|---|
@@ -169,7 +169,7 @@ Tà exprimir era **causa** ("perque"), as dues vies:
 
 > *Etxean nago **gaixorik nagoelako**.* — Sò en casa perque sò malaut.
 >
-> *Bilbora joaten naiz lana **bertan dudalako**.* — Vè entà Bilbao perque è eth trabalh aciu.
+> *Bilbora joaten naiz lana **bertan dudalako**.* — Vau entà Bilbao perque è eth trabalh ailà.
 
 ### Conjuncion *zeren* (ath començament dera frasa)
 
@@ -197,15 +197,15 @@ Tà exprimir era **causa** ("perque"), as dues vies:
 | Pensi qu'ei important | *Garrantzitsua **dela** uste dut* |
 | Sèi qu'a rason | *Arrazoia **duela** badakit* |
 | Non credi que vengan | *Ez dut uste etorriko **direnik*** |
-| Ei clar qu'a problèmes | *Argi dago arazoak **dituela*** |
+| Ei clar qu'a problèmas | *Argi dago arazoak **dituela*** |
 | Perque ei malaut | *Gaixorik **dagoelako*** |
 | Perque hè heired | *Hotz **egiten duelako*** |
 
-## Pèrtes frecuentes
+## Trampes frecuentes
 
 1. **Non te'n desbrembes dera doble cara: -ela en afirmatiu, -enik en negatiu d'opinion.**
 2. **Eth sufix -ela se pegue ath vèrb conjugat**, non ath participi: *etorriko da → etorriko **dela***.
-3. **Se era opinion ei fòrça fòrta, en aranés emplegues eth subjontiu**, en basc non i a cap de diferéncia clara: *uste dut ondo dagoela* (credi qu'ei ben) e *ez dut uste ondo dagoenik* (non credi que sigue ben) empleguen sufixi diferents mès non un "subjontiu" formau.
+3. **Se era opinion ei fòrça fòrta, en aranés emplegues eth subjontiu**, en basc non i a cap de diferéncia clara: *uste dut ondo dagoela* (credi qu'ei ben) e *ez dut uste ondo dagoenik* (non credi que sigue ben) empleguen sufixes diferents mès non un "subjontiu" formau.
 
 > **Nòta pedagogica:** era formula *Nire ustez + frasa + -lako + frasa* ei probablament era esturmenta de A2 mès rendabla tà opinar e argumentar. Exemple modèl:
 >

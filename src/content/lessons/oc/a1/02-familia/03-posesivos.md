@@ -33,7 +33,7 @@ exercises:
   - Nire
 - id: ex-pos-mc1
   type: multiple-choice
-  prompt: Com ditzes "era nòsta casa" en basc?
+  prompt: Com dides "era nòsta casa" en basc?
   options:
   - nire etxea
   - zure etxea
@@ -60,9 +60,9 @@ Es possessius en basc se plaçen **dauant deth substantiu**, com en aranés. Non
 
 ## Familha + possessius
 
-Combine çò qu'as aprés entà descríuer era tua familha:
+Combina çò qu'as aprés entà descríuer era tua familha:
 
 - *Nire aita Mattin da.* — Eth mèn pair ei Mattin.
-- *Zure ama nongoa da?* — De on ei era tua maire?
+- *Zure ama nongoa da?* — D'on ei era tua maire?
 - *Bere arreba Donostiakoa da.* — Era sua sòr ei de Donostia.
-- *Gure aitona-amonak Bilbon bizi dira.* — Es nòsti grands viuen en Bilbao.
+- *Gure aitona-amonak Bilbon bizi dira.* — Es nòsti pairins viuen en Bilbao.

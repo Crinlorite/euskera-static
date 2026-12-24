@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" demane…'
   options:
-  - Ua cramba individuau sense dejunar
-  - Ua cramba doble damb dejunar includit
+  - Ua cramba individuau sense esdejoar
+  - Ua cramba doble damb esdejoar includit
   - Dues crambes individuaus
-  - Ua taula entà dus damb dejunar
+  - Ua taula entà dus damb esdejoar
   answer: 1
-  explanation: '*Gela bikoitza* = cramba doble; *gosaria barne* = dejunar includit. *Nahi nuke* = voleria (era forma educada que ja coneishes).'
+  explanation: '*Gela bikoitza* = cramba doble; *gosaria barne* = esdejoar includit. *Nahi nuke* = voleria (era forma educada que ja coneishes).'
 - id: ex-a2-bi3-mc2
   type: multiple-choice
   prompt: A on recuelhes era clau en arribar ar otèl?
@@ -63,7 +63,7 @@ exercises:
   - eu: giltza
     es: era clau
   - eu: gosaria barne
-    es: dejunar includit
+    es: esdejoar includit
   - eu: gau baterako
     es: entà ua net
   - eu: bista ederra
@@ -82,11 +82,11 @@ exercises:
   - eu: Hemen duzu giltza
     es: Ací a era clau
   - eu: Zer ordutan da gosaria?
-    es: A quina ora ei eth dejunar?
+    es: A quina ora ei er esdejoar?
   - eu: Bista ederra du gelak
     es: Era cramba a bones vistes
   - eu: Wifia doan da
-    es: Eth wifi ei a gratis
+    es: Eth wifi ei de franc
 ---
 
 Ja sabs arribar; ara tòque **dromir**. Der otèl ara casa rurau (*landetxea* — fòrça tipic d'Euskal Herria), aguesta leccion tracte era resèrva, eth check-in e es qüestions dera estada.
@@ -103,15 +103,15 @@ Ja sabs arribar; ara tòque **dromir**. Der otèl ara casa rurau (*landetxea* �
 
 ## Era resèrva
 
-> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Bonjorn, voleria hèr ua resèrva entath pròplèu fin de setmana.
+> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Bonjorn, voleria hèr ua resèrva entara pròplèu fin de setmana.
 >
 > ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Ua cramba doble, entà dues nets, se vos platz.
 >
-> ***Gosaria barne** da?* — Ei includit eth dejunar?
+> ***Gosaria barne** da?* — Ei includit er esdejoar?
 >
 > ***Zenbat da gaua**?* — Quant còste era net?
 
-Era pèça gramaticau dera leccion ei eth **destinatiu -rako / -etarako** (entà): *gau baterako* (entà ua net), *astebururako* (entath fin de setmana). Lo veigueres en A1 damb *norentzat* (entà qui); aguest ei eth sòn cosin entàs temps e es causes.
+Era pèça gramaticau dera leccion ei eth **destinatiu -rako / -etarako** (entà): *gau baterako* (entà ua net), *astebururako* (entara fin de setmana). Lo veigueres en A1 damb *norentzat* (entà qui); aguest ei eth sòn cosin entàs temps e es causes.
 
 ## Ena recepcion
 
@@ -127,7 +127,7 @@ Era pèça gramaticau dera leccion ei eth **destinatiu -rako / -etarako** (entà
 >
 > *— Bai, **doan**. Pasahitza giltzarekin batera daukazu.*
 
-## Demanar e prepausar pendent era estada
+## Demanar e preguntar pendent era estada
 
 | Aranés | Basc |
 |---|---|
@@ -137,4 +137,4 @@ Era pèça gramaticau dera leccion ei eth **destinatiu -rako / -etarako** (entà
 | Me podetz desvelhar as 7? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Tot perfècte, gràcies | *Dena primeran, eskerrik asko* |
 
-> **Nòta:** es *landetxeak* (agroturismes) son era jòia deth torisme basc: ostau tradicionau, dejunar de pòble e silenci. S'en resèrves un, arribaràs en tot díder *gela bikoitz bat nahi nuke* e gesseràs en tot díder *datorren urtean itzuliko gara*. 😄
+> **Nòta:** es *landetxeak* (agroturismes) son era jòia deth torisme basc: ostau tradicionau, esdejoar de pòble e silenci. S'en resèrves un, arribaràs en tot díder *gela bikoitz bat nahi nuke* e gesseràs en tot díder *datorren urtean itzuliko gara*. 😄

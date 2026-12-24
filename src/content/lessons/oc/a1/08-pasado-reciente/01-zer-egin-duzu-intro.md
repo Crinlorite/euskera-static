@@ -27,7 +27,7 @@ exercises:
   prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". Quina ei era diferéncia?'
   options:
   - Era prumèra ei present; era dusau, futur
-  - Era prumèra ei abituau (esdejoï cada dia); era dusau, passat recent (è esdejoat aué)
+  - Era prumèra ei abituau (esdejoi cada dia); era dusau, passat recent (è esdejoat aué)
   - Era dusau non ei corrècta
   - Es dues vòlen díder eth madeish
   answer: 1
@@ -58,7 +58,7 @@ exercises:
   - eu: gaur goizean
     es: aué de maitin
   - eu: gaur arratsaldean
-    es: aué de vrespada
+    es: aué de vrèspe
   - eu: partizipioa
     es: 'participi (forma deth vèrb: jan, edan, joan, ikusi)'
   - eu: jan dut
@@ -75,7 +75,7 @@ exercises:
     es: m'è desvelhat
 ---
 
-En basc, entà condar çò qu'as hèt hè pòc — sustot aué — s'emplegue eth **orainaldi burutua** (literaument "present perfèt"), qu'equival ath *è minjat / è anat* der occitan. Ei çò que se coneish coma **passat recent**.
+En basc, entà condar çò qu'as hèt hè pòc — sustot aué — s'emplegue eth **orainaldi burutua** (literaument "present perfèt"), qu'equival ath *è minjat / è anat* der aranés. Ei çò que se coneish coma **passat recent**.
 
 ## Era formula ei plan simpla
 
@@ -85,18 +85,18 @@ Comparat damb er aspècte abituau que veeres ena unitat anteriora, er unic que c
 
 | Abituau | Passat recent | Aranés |
 |---|---|---|
-| *gosaltzen dut* | **gosaldu dut** | esdejoï → è esdejoat |
+| *gosaltzen dut* | **gosaldu dut** | esdejoi → è esdejoat |
 | *jaten dut* | **jan dut** | minji → è minjat |
 | *joaten naiz* | **joan naiz** | vau → è anat |
 | *etortzen naiz* | **etorri naiz** | vengui → è vengut |
 | *ikusten dut* | **ikusi dut** | vedi → è vist |
 
-> **Ei era madeisha diferéncia qu'en occitan** entre present abituau e passat compausat:
+> **Ei era madeisha diferéncia qu'en aranés** entre present abituau e passat compausat:
 >
 > - *Egunero euskaltegira **joaten naiz**.* — Cada dia vau ar euskaltegi.
 > - *Gaur goizean euskaltegira **joan naiz**.* — Aguest maitin è anat ar euskaltegi.
 
-## Era pregunta mès naturau
+## Era qüestion mès naturau
 
 > *— **Zer egin duzu gaur?*** — Qué as hèt aué?
 >
@@ -138,4 +138,4 @@ Fixa-te enes dues formes: **lan egin dut** (damb *dut* pr'amor que "trabalhar" p
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Resum de partida:** tot eth truc consistís en saber quin auxiliar emplegue cada vèrb (ac veiram enes dues pròplèu lisons) e mantier eth participi sense era marca abituau *-tzen/-ten*.
+> **Resum de partida:** tot eth truc consistís en saber quin auxiliar emplegue cada vèrb (ac veiram enes dues pròplèu leccions) e mantier eth participi sense era marca abituau *-tzen/-ten*.

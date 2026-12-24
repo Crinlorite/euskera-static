@@ -22,14 +22,14 @@ exercises:
   explanation: '*Nindoan* ei er imperfèit sintetic de *joan*: descriu ua accion en cors o abituau en passat, non un hèt pontuau e barrat.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
-  prompt: Quina fòrma ei eth passat sintetic de "etorri" entà "jo"?
+  prompt: Quina forma ei eth passat sintetic de "etorri" entà "jo"?
   options:
   - nator
   - etorri nintzen
   - nentorren
   - nintzen
   answer: 2
-  explanation: '*Nentorren* = jo vieu. Eth sòn parelh en present ei *nator* (veng).'
+  explanation: '*Nentorren* = jo via. Eth sòn parelh en present ei *nator* (vengi).'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
   prompt: Garazi caminèue (se passetjaue) pera montanha = Garazi mendian ___ .
@@ -40,40 +40,40 @@ exercises:
   type: flashcards
   cards:
   - eu: nindoan
-    es: anèue (jo)
+    es: anaua (jo)
   - eu: zindoazen
-    es: anèues (tu)
+    es: anaues (tu)
   - eu: zihoan
-    es: anèue (eth/era)
+    es: anaue (eth/era)
   - eu: gindoazen
-    es: anèuem
+    es: anàuem
   - eu: zihoazen
-    es: anèuen
+    es: anauen
   - eu: nentorren
-    es: vieu (jo)
+    es: via (jo)
   - eu: zentozen
-    es: vieues
+    es: vies
   - eu: zetorren
-    es: vieu (eth/era)
+    es: vie (eth/era)
   - eu: gentozen
-    es: viéuem
+    es: víem
   - eu: zetozen
-    es: vieuen
+    es: vien
   - eu: nenbilen
-    es: caminèue (jo)
+    es: caminaua (jo)
   - eu: zebilen
-    es: caminèue (eth/era)
+    es: caminaue (eth/era)
   - eu: zebiltzan
-    es: caminèuen
+    es: caminauen
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:
   - eu: nindoan
-    es: jo anava
+    es: jo anaua
   - eu: nentorren
-    es: vieu jo
+    es: jo via
   - eu: nenbilen
-    es: jo caminava
+    es: jo caminaua
   - eu: neukan
     es: auie jo
   - eu: nekien
@@ -82,7 +82,7 @@ exercises:
     es: jo èri (en un lòc)
 ---
 
-Es **vèrbs sintetics** (*aditz trinkoak*) son es pòqui vèrbs der euscar que se conjuguen **sense auxiliar**, en un solet mot. Ja coneishes es sues fòrmes en present: *noa, nator, nabil, daukat, dakit, nago*. En passat an fòrmes parallèles que conven reconéisher e, es mès freqüentes, utilizar.
+Es **vèrbs sintetics** (*aditz trinkoak*) son es pòqui vèrbs deth basc que se conjuguen **sense auxiliar**, en un solet mot. Ja coneishes es sues formes en present: *noa, nator, nabil, daukat, dakit, nago*. En passat an formes parallèles que conven reconéisher e, es mès freqüentes, utilizar.
 
 ## Resumit visuau
 
@@ -97,42 +97,42 @@ Entàs sies vèrbs sintetics clau, atau demore eth passat en 1a e 3au persona:
 | *eduki* (auer) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Çò qu'an en comun: comencen per **n-** (jo) o **z-** (3au persona, tu formau o vosati) e acaben en **-n**, era marca de passat: quasi tostemp **-en** (*nentorren, nengoen, nekien*) e **-an** quan era arraïc acabe en *-a* (*nindoan, neukan*). Ei eth patron generau deth passat sintetic.
+> Çò qu'an en comun: comencen per **n-** (jo) o **z-** (3au persona, tu formau o vosati) e acaben en **-n**, era marca de passat: quasi tostemp **-en** (*nentorren, nengoen, nekien*) e **-an** quan era arraïtz acabe en *-a* (*nindoan, neukan*). Ei eth patron generau deth passat sintetic.
 
 ## *Joan* (anar)
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
-| ni | **nindoan** | anèue |
-| zu | **zindoazen** | anèues |
-| hura | **zihoan** | anèue |
-| gu | **gindoazen** | anèuem |
-| zuek | **zindoazten** | anèuetz |
-| haiek | **zihoazen** | anèuen |
+| ni | **nindoan** | anaua |
+| zu | **zindoazen** | anaues |
+| hura | **zihoan** | anaue |
+| gu | **gindoazen** | anàuem |
+| zuek | **zindoazten** | anàuetz |
+| haiek | **zihoazen** | anauen |
 
 > *Egunero zortzietan lanera **nindoan**.* — Cada dia anèue a trabalhar tàs ueit.
 
 ## *Etorri* (vier)
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
-| ni | **nentorren** | vieu |
-| zu | **zentozen** | vieues |
-| hura | **zetorren** | vieu |
-| gu | **gentozen** | viéuem |
-| zuek | **zentozten** | viéuetz |
-| haiek | **zetozen** | vieuen |
+| ni | **nentorren** | via |
+| zu | **zentozen** | vies |
+| hura | **zetorren** | vie |
+| gu | **gentozen** | víem |
+| zuek | **zentozten** | víetz |
+| haiek | **zetozen** | vien |
 
-> *Lagunak Donostiatik **zetozen**.* — Es amics vieuen de Sant Sebastian.
+> *Lagunak Donostiatik **zetozen**.* — Es amics vien de Sant Sebastian.
 
 ## *Ibili* (caminar)
 
-| Pronom | Fòrma | Aranés |
+| Pronom | Forma | Aranés |
 |---|---|---|
-| ni | **nenbilen** | caminèue |
-| hura | **zebilen** | caminèue |
-| gu | **genbiltzan** | caminèuem |
-| haiek | **zebiltzan** | caminèuen |
+| ni | **nenbilen** | caminaua |
+| hura | **zebilen** | caminaue |
+| gu | **genbiltzan** | caminàuem |
+| haiek | **zebiltzan** | caminauen |
 
 > *Garazi mendian **zebilen** lagunekin.* — Garazi caminèue pera montanha damb es sòns amics.
 
@@ -140,18 +140,18 @@ Entàs sies vèrbs sintetics clau, atau demore eth passat en 1a e 3au persona:
 
 Ei era qüestion clau. Aproximadament:
 
-| Fòrma | Tipe de passat | Exemple |
+| Forma | Tipe de passat | Exemple |
 |---|---|---|
 | **Joan nintzen** (analitica + participi) | Hèt pontuau, barrat, complet | *Atzo Bilbora **joan nintzen** zortzietan.* (= ager anèri a Bilbao) |
 | **Nindoan** (sintetica) | Accion en cors, abitud, descripcion deth passat | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= anèue cap a Bilbao quan vedí un coneishut) |
 
-> **Règle rapida:** era fòrma sintetica (*nindoan, nentorren, nenbilen*) descriu era **scèna** deth passat. Era fòrma damb participi (*joan nintzen, etorri nintzen*) compde eth **hèt** deth passat. Era diferéncia ei fòrça semblanta a *anèue / anèri* en occitan.
+> **Règla rapida:** era forma sintetica (*nindoan, nentorren, nenbilen*) descriu era **scèna** deth passat. Era forma damb participi (*joan nintzen, etorri nintzen*) compde eth **hèt** deth passat. Era diferéncia ei fòrça semblanta a *anèue / anèri* en aranés.
 
 ## Vèrbs sintetics NOR-NORK: *neukan*, *nekien*
 
-Aguesti dus lesbrem dera leçon anteriora pr'amor que tanben apartien ara familha *trinkoak*:
+Aguesti dus es brembam dera leccion anteriora pr'amor que tanben apartien ara familha *trinkoak*:
 
-> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz auie ua bicicleta arroia.
+> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz auie ua bicicleta arroja.
 >
 > *Inork ez **zekien** zergatik etorri zen.* — Arrès non sabie perqué venguec.
 
@@ -161,4 +161,4 @@ Auti vèrbs sintetics NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apareishen 
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **Nòta pedagogica:** non cau dominar totes es fòrmes sintetiches en A2. Er important ei **reconéisher-les** quan apareishen e utilizar aumens *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Era rèsta se fixarà damb era lectura.
+> **Nòta pedagogica:** non cau dominar totes es formes sintetiques en A2. Er important ei **reconéisher-les** quan apareishen e utilizar aumens *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Era rèsta se fixarà damb era lectura.

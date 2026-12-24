@@ -50,7 +50,7 @@ exercises:
   type: flashcards
   cards:
   - eu: atzo
-    es: ier
+    es: ager
   - eu: gaur
     es: aué
   - eu: bihar
@@ -64,7 +64,7 @@ exercises:
   - eu: datorren urtean
     es: er an que ven
   - eu: asteburuan
-    es: eth fin de setmana
+    es: era fin de setmana
   - eu: aste honetan
     es: aguesta setmana
   - eu: orain
@@ -79,7 +79,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: atzo
-    es: ger
+    es: ager
   - eu: gaur
     es: aué
   - eu: bihar
@@ -96,9 +96,9 @@ Tà parlar de plans cau dominar es marcaires temporaus. Ací as es der ais passa
 
 ## Er ais basic
 
-| Euskera | Aranés |
+| Basc | Aranés |
 |---|---|
-| *atzo* | ier |
+| *atzo* | ager |
 | *gaur* | aué |
 | *bihar* | deman |
 | *etzi* | deman passat |
@@ -110,7 +110,7 @@ Tres mots cuerts (*atzo, gaur, bihar*) e *etzi* — damb açò resolgues quasi q
 
 Tà parlar de "era setmana que ven", "eth mes que ven" s'emplegue **datorren** + nòm:
 
-| Euskera | Aranés |
+| Basc | Aranés |
 |---|---|
 | *datorren astean* | era setmana que ven |
 | *datorren astelehenean* | eth deluns que ven |
@@ -121,15 +121,15 @@ Tà parlar de "era setmana que ven", "eth mes que ven" s'emplegue **datorren** +
 
 ## "Aguest/aguesta" — `hau` / `honetan`
 
-Tà "aguesta setmana", "aguest fin de setmana":
+Tà "aguesta setmana", "aguesta fin de setmana":
 
 - *aste honetan* — aguesta setmana
-- *asteburu honetan* — aguest fin de setmana
+- *asteburu honetan* — aguesta fin de setmana
 - *hilabete honetan* — aguest mes
 
 ## Auti marcaires clau
 
-| Euskera | Aranés |
+| Basc | Aranés |
 |---|---|
 | *orain* | ara |
 | *gero* | dempús, après |
@@ -150,8 +150,8 @@ Tà "aguesta setmana", "aguest fin de setmana":
 ## Exemples en contèxt
 
 - *Bihar mendira joango naiz.* — Deman anarè ara montanha.
-- *Etzi euskara klasea dut.* — Deman passat è de classa de basc.
+- *Etzi euskara klasea dut.* — Deman passat è classa de basc.
 - *Datorren astean lan asko izango dut.* — Era setmana que ven aurè fòrça trabalh.
-- *Asteburu honetan ez dut planik.* — Aguest fin de setmana non è cap de plan.
+- *Asteburu honetan ez dut planik.* — Aguesta fin de setmana non è cap de plan.
 
-> **Nòta culturau:** en basc "maitin" coma moment deth dia ei *goiza* e "deman" coma dia següent ei *bihar*. Era frasa *bihar goizean* ("deman peth maitin") amasse es dus. Enes prumères conversacions ei fòrça frequent falhar aguest matís, donques que conven fixar-lo des deth començament.
+> **Nòta culturau:** en basc "maitin" coma moment deth dia ei *goiza* e "deman" coma dia següent ei *bihar*. Era frasa *bihar goizean* ("deman peth maitin") amasse es dus. Enes prumères conversacions ei fòrça frequent falhar aguest matís, donques conven fixar-lo des deth començament.

@@ -5,7 +5,7 @@ code: 04-teknologia
 unit: 08-eguneroko-gestioak
 level: a2
 order: 4
-title: Teknologia — er ordinator, eth mobil e era hilat
+title: Teknologia — er ordinator, eth mobil e eth hilat
 estimatedMinutes: 12
 covers:
 - a2-tech-basics
@@ -55,7 +55,7 @@ exercises:
   - eu: teklatua
     es: eth clavièr
   - eu: sarea
-    es: era hilat
+    es: eth hilat
   - eu: wifia
     es: eth wifi
   - eu: pasahitza
@@ -71,7 +71,7 @@ exercises:
   - eu: piztu
     es: alugar
   - eu: itzali
-    es: desamassar
+    es: atudar
   - eu: gorde
     es: sauvar
 - id: ex-a2-ge4-mp
@@ -84,14 +84,14 @@ exercises:
   - eu: gorde
     es: sauvar
   - eu: ezabatu
-    es: esborrar
+    es: esfaçar
   - eu: deskargatu
     es: telecargar
   - eu: partekatu
     es: partejar
 ---
 
-Deth papèr ath pixèl: era leçon de **tecnologia quotidiana**. Vocabulari que hès servir cent còps ath dia — ara en basc, que, ath delà, a paraules transparentes e ben bastides (*pasahitza* = paraula de pas; *sakelakoa* = "eth de boishaca").
+Deth papèr ath pixèl: era leccion de **tecnologia quotidiana**. Vocabulari que hès servir cent còps ath dia — ara en basc, que, ath delà, a paraules transparentes e ben bastides (*pasahitza* = paraula de pas; *sakelakoa* = "eth de boishaca").
 
 ## Es aparelhs
 
@@ -106,11 +106,11 @@ Deth papèr ath pixèl: era leçon de **tecnologia quotidiana**. Vocabulari que 
 | Era arrat | *sagua* (òc, er animau!) |
 | Es auriculars | *entzungailuak* |
 
-## Era hilat e es compdes
+## Eth hilat e es compdes
 
 | Aranés | Basc |
 |---|---|
-| Era hilat / internet | *sarea / internet* |
+| Eth hilat / internet | *sarea / internet* |
 | Eth wifi | *wifia* |
 | Eth corrèu electronic | *posta elektronikoa* |
 | Er usatgèr | *erabiltzailea* |
@@ -128,18 +128,18 @@ Deth papèr ath pixèl: era leçon de **tecnologia quotidiana**. Vocabulari que 
 
 | Aranés | Basc |
 |---|---|
-| Alugar / desamassar | *piztu / itzali* |
+| Alugar / atudar | *piztu / itzali* |
 | Telecargar / baishar | *deskargatu / jaitsi* |
 | Installar | *instalatu* |
 | Sauvar | *gorde* |
 | Esfaçar | *ezabatu* |
 | Trameter / compartir | *bidali / partekatu* |
-| Cercar (ena hilat) | *bilatu* |
+| Cercar (en hilat) | *bilatu* |
 | Foncionar / anar | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Er ordinator non va ben; desamassa-lo e aluga-lo — era solucion de tostemp.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Er ordinator non va ben; atuda-lo e aluga-lo — era solucion de tostemp.
 >
-> *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — As guardat es fòtos? Non esfaces arren!
+> *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — As sauvat es fòtos? Non esfaces arren!
 >
 > *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Telecargues era aplicacion, crees eth compde e prèst.
 
@@ -157,4 +157,4 @@ Deth papèr ath pixèl: era leçon de **tecnologia quotidiana**. Vocabulari que 
 >
 > *— **Hurrengoan kobratu egingo dizut**.* 😄
 
-> **Nòta:** eth basc digitau ei plan viu: eth software liure e era Wikipedia en basc son potentes, e tot eth tòn mobil pòt anar en basc (*Ezarpenak → Hizkuntza*). Configurar-lo ei, de hèt, un truc d'estudi brutau: immersion quotidiana a gratis.
+> **Nòta:** eth basc digitau ei plan viu: eth software liure e era Wikipedia en basc son potenti, e tot eth tòn mobil pòt anar en basc (*Ezarpenak → Hizkuntza*). Configurar-lo ei, de hèt, un truc d'estudi brutau: immersion quotidiana de franc.

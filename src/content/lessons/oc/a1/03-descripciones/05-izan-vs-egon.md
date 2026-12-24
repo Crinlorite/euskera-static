@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ive-mc1
   type: multiple-choice
-  prompt: Entà díder "Maialen ei alegre (en generau, ei atau)" utilizam…
+  prompt: Entà díder "Maialen ei alègre (en generau, ei atau)" utilizam…
   options:
   - Maialen alai dago
   - Maialen alaia da
@@ -24,7 +24,7 @@ exercises:
   explanation: Qualitat establa → *izan* + adjectiu damb `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: "Entà díder \"Aué Maialen ei alegre / contenta (ei un estat)\" utilizam…"
+  prompt: "Entà díder \"Aué Maialen ei alègre / contenta (ei un estat)\" utilizam…"
   options:
     - "Maialen pozik dago"
     - "Maialen alaia da"
@@ -46,10 +46,10 @@ exercises:
   explanation: 'Estat passatgèr → *egon*: *dago*. E nòta com er adjectiu pèrd eth `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
-  prompt: Sèm cançadi = Nekatuta ___.
+  prompt: Èm cansadi = Nekatuta ___.
   answers:
   - gaude
-  explanation: Fòrma de *egon* entà "nosati" = *gaude*.
+  explanation: Forma de *egon* entà "nosati" = *gaude*.
 - id: ex-ive-fc
   type: flashcards
   cards:
@@ -58,7 +58,7 @@ exercises:
   - eu: Nola zaude?
     es: Com te tròbes? (estat)
   - eu: alaia naiz
-    es: sò alegre (tostemp)
+    es: sò alègre (tostemp)
   - eu: pozik nago
     es: sò contenta (ara)
   - eu: lasaia da
@@ -72,12 +72,12 @@ exercises:
   - eu: gaztea da
     es: ei joen
   - eu: nekatuta dago
-    es: ei cançat
+    es: ei cansat
 - id: ex-ive-mp
   type: match-pairs
   pairs:
   - eu: alaia da
-    es: ei alegre (tostemp)
+    es: ei alègre (tostemp)
   - eu: pozik dago
     es: ei content (ara)
   - eu: urduria naiz
@@ -105,13 +105,13 @@ Guarda com cambie era paraula trigada segons se parles de qualitat o d'estat:
 
 | Qualitat (izan) | Estat (egon) |
 |---|---|
-| *Alaia da.* (Ei alegre, ei atau) | *Pozik dago.* (Ei contenta) |
+| *Alaia da.* (Ei alègre, ei atau) | *Pozik dago.* (Ei contenta) |
 | *Urduria naiz.* (Sò nerviosa de caractèr) | *Urduri nago.* (Sò nerviosa aué) |
 | *Lasaia da.* (Ei tranquille) | *Lasai dago.* (Ei tranquille ara) |
 | *Ona da.* (Ei bona persona) | *Ondo dago.* (Ei ben) |
 | *Gaixotia da.* (Ei malautís) | *Gaixorik dago.* (Ei malaut) |
 
-> Atencion: **alaia** e **pozik** se tradusissen toti dus per "alegre/content", mès non son intercambiables. *Alaia* descriu eth caractèr; *pozik* er estat d'aimor d'un moment.
+> Atencion: **alaia** e **pozik** se tradusissen toti dus per "alègre/content", mès non son intercambiables. *Alaia* descriu eth caractèr; *pozik* er estat d'ànim d'un moment.
 
 ## Trucs entà encertar
 
@@ -121,7 +121,7 @@ Guarda com cambie era paraula trigada segons se parles de qualitat o d'estat:
 
 ## Casos tipics d'A1
 
-- *Ni langilea naiz, baina gaur nekatuta nago.* — Sò trabalhadora, mès aué sò cançada.
+- *Ni langilea naiz, baina gaur nekatuta nago.* — Sò trabalhadora, mès aué sò cansada.
 - *Egoitz oso jatorra da, baina haserre dago.* — Egoitz ei fòrça simpatic, mès ei enrabiat.
 - *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Era mair de Maialen ei joena. Ei contenta perque aué ei eth sòn aniversari.
 
@@ -130,4 +130,4 @@ Guarda com cambie era paraula trigada segons se parles de qualitat o d'estat:
 - **Nolakoa zara?** → descriu eth tòn caractèr / fisic (utilizi *izan*).
 - **Nola zaude?** o **Zer moduz?** → explica com te tròbes aué (utilizi *egon*).
 
-> **Nòta:** en aranés era paraula "nerviós" non cambie. En basc era paraula cambie (*urduria* vs *urduri*). Ath començament còste; damb era practica jornalièra gèsse solet. Se dobtes en ua conversacion reau, ua gessuda segura ei utilizar *egon* damb ua d'aguestes formes sense article: *haserre nago*, *triste nago*, *nekatuta nago* — tostemp foncionen.
+> **Nòta:** en aranés era paraula "nerviós" non cambie. En basc era paraula cambie (*urduria* vs *urduri*). Ath començament còste; damb era practica jornalièra ges solet. Se dobtes en ua conversacion reau, ua gessuda segura ei utilizar *egon* damb ua d'aguestes formes sense article: *haserre nago*, *triste nago*, *nekatuta nago* — tostemp foncionen.

@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nz-mc1
   type: multiple-choice
-  prompt: Com se ditz "Voy a Bilbao"?
+  prompt: Com se ditz "Vau tà Bilbao"?
   options:
   - Bilbon noa
   - Bilbora noa
@@ -24,13 +24,13 @@ exercises:
   explanation: '"Bilbo" + sufix -ra (cas NORA) = "Bilbora", "tà Bilbao".'
 - id: ex-nz-fb1
   type: fill-in-blank
-  prompt: Voi tà casa = Etxe___ noa.
+  prompt: Vau tà casa = Etxe___ noa.
   answers:
   - ra
   explanation: '"Etxe" + ra = "etxera" (tà casa). Eth sufix -ra ei eth cas NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
-  prompt: Voi tà Madrid = Madril___ noa.
+  prompt: Vau tà Madrid = Madril___ noa.
   answers:
   - era
   explanation: 'Darrèr de consonanta, eth sufix intercale -e-: "Madril" → "Madrilera".'
@@ -39,11 +39,11 @@ exercises:
   prompt: Qué signifique "Eskolara doa"?
   options:
   - Ei ena escòla
-  - Va tà era escòla
+  - Va tara escòla
   - Ven dera escòla
   - Ei dera escòla
   answer: 1
-  explanation: '"Eskola" + ra (cas NORA) = "eskolara" (tà era escòla); "doa" = "va".'
+  explanation: '"Eskola" + ra (cas NORA) = "eskolara" (tara escòla); "doa" = "va".'
 - id: ex-nz-fb3
   type: fill-in-blank
   prompt: Anam ath parc = Parke___ goaz.
@@ -71,7 +71,7 @@ exercises:
   - eu: etxera
     es: tà casa
   - eu: eskolara
-    es: tà era escòla
+    es: tara escòla
   - eu: euskaltegira
     es: ath euskaltegi
   - eu: tabernara
@@ -79,9 +79,9 @@ exercises:
   - eu: lanera
     es: ath trabalh
   - eu: hondartzara
-    es: tà era platja
+    es: tara platja
   - eu: mendira
-    es: tà era montanha
+    es: tara montanha
   - eu: Bilbora
     es: tà Bilbao
   - eu: Iruñera
@@ -104,14 +104,14 @@ exercises:
   - eu: Etxera noa
     es: Vau entà casa
   - eu: Eskolara noa
-    es: Voi tà era escòla
+    es: Vau tara escòla
   - eu: Zertara zoaz?
     es: Tà qué vas?
   - eu: Erostera
     es: A crompar
 ---
 
-Eth **cas NORA** (tanben nomentat *adlatiu*) marque **era destinacion** d'un moviment: tà on vas. En aranés se tradusís normaument damb era preposicion **"tà"** ("vau *tà* casa", "*tà* Bilbao", "*tath* parc").
+Eth **cas NORA** (tanben nomentat *adlatiu*) marque **era destinacion** d'un movement: tà on vas. En aranés se tradusís normaument damb era preposicion **"tà"** ("vau *tà* casa", "*tà* Bilbao", "*tath* parc").
 
 ## Era qüestion: Nora?
 
@@ -134,17 +134,17 @@ Entà respóner, ajustam **`-ra`** ath lòc de destinacion. Eth patron s'adapte 
 
 ## Taula d'exemples
 
-| Lòc | Fòrma -ra | Frasa modèle |
+| Lòc | Forma -ra | Frasa modèl |
 |---|---|---|
-| etxe (casa) | **etxera** | *Etxera noa.* — Voi tà casa. |
-| eskola | **eskolara** | *Eskolara doaz.* — Van tà era escòla. |
+| etxe (casa) | **etxera** | *Etxera noa.* — Vau tà casa. |
+| eskola | **eskolara** | *Eskolara doaz.* — Van tara escòla. |
 | euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Anam ath euskaltegi. |
 | taberna | **tabernara** | *Tabernara zoaz?* — Vas ath bar? |
 | lan (trabalh) | **lanera** | *Lanera nator.* — Vengui ath trabalh. (parierament -era darrèr de consonanta) |
 | Bilbo | **Bilbora** | *Bilbora doa.* — Va tà Bilbao. |
-| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Anam tà Donostia eth fin de setmana. |
+| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Anam tà Donostia era fin de setmana. |
 | Madril | **Madrilera** | *Madrilera doaz.* — Van tà Madrid. |
-| mendi (montanha) | **mendira** | *Mendira goaz larunbatean.* — Anam tà era montanha eth dissabte. |
+| mendi (montanha) | **mendira** | *Mendira goaz larunbatean.* — Anam tara montanha eth dissabte. |
 
 > **Mini-truc:** *non* → *nora* seguissen eth madeish patron que *kale-an* → *kale-ra*. Se sabs formar *Bilbon* (en Bilbao), ja sabs formar *Bilbora* (tà Bilbao): cambia *-n* per *-ra*. Se sabs formar *Madrilen*, sabs formar *Madrilera*. Atencion damb *Iruñea*: era sua `-a` finau ei er article e se pèrd dauant *-ra*: *Iruñean*, mès *Iruñera*.
 
@@ -159,13 +159,13 @@ Entà demandar tà **qué** vas (damb quin objectiu), s'use **Zertara zoaz?** e 
 | *Zertara goaz mendira?* | *Ibiltzera.* — Tà caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Tà nadar. |
 
-> **Patron:** *(arraïc deth vèrb: eth participi sense -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "anar a + infinitiu".
+> **Patron:** *(arraïtz deth vèrb: eth participi sense -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "anar a + infinitiu".
 
-## Mini-convèrsa
+## Mini-conversacion
 
 > — *Nora zoaz, Maialen?* — Tà on vas, Maialen?
 >
-> — *Euskaltegira noa.* — Voi ath euskaltegi.
+> — *Euskaltegira noa.* — Vau ath euskaltegi.
 >
 > — *Eta zertara?* — E tà qué?
 >
@@ -177,15 +177,15 @@ Entà demandar tà **qué** vas (damb quin objectiu), s'use **Zertara zoaz?** e 
 
 ## Advèrbis direccionaus
 
-Es demostratius tanben an era sua fòrma NORA:
+Es demostratius tanben an era sua forma NORA:
 
 | NON (locatiu) | NORA (direccion) | Significat |
 |---|---|---|
 | hemen | **hona** | tà ací |
-| hor | **horra** | tà aí |
+| hor | **horra** | tà aquí |
 | han | **hara** | tà alià |
 
-- **Hona zatoz?** — Vens ací?
+- **Hona zatoz?** — Vies ací?
 - **Hara doaz.** — Van tà alià.
 
-> **Remembrador important:** confon a fòrça gent ath començament: *etxean* (en casa) ≠ *etxera* (tà casa) ≠ *etxetik* (de casa, leçon 04). Es tres s'assemblen pr'amor que totes parlen de "casa", mès era informacion ei totaument diferenta. Mèrque mentaument: **NON = -an (èster)**, **NORA = -ra (anar)**, **NONDIK = -tik (vier, leçon 4)**.
+> **Remembrador important:** confon a fòrça gent ath començament: *etxean* (en casa) ≠ *etxera* (tà casa) ≠ *etxetik* (de casa, leccion 04). Es tres s'assemblen pr'amor que totes parlen de "casa", mès era informacion ei totaument diferenta. Marca mentaument: **NON = -an (èster)**, **NORA = -ra (anar)**, **NONDIK = -tik (vier, leccion 4)**.

@@ -27,13 +27,13 @@ exercises:
   options:
   - È ua mesura mès grana
   - È ua talha mès petita
-  - A besonh d'ua talha
+  - È besonh d'ua talha
   - Sò mès petit
   answer: 1
   explanation: '*Neurri* = talha / mesura. *Neurri txikiagoa* = ua talha mès petita.'
 - id: ex-a2-bz1-fb1
   type: fill-in-blank
-  prompt: A besonh d'ua talha mès grana = ___ handiagoa behar dut.
+  prompt: È besonh d'ua talha mès grana = ___ handiagoa behar dut.
   answers:
   - Neurri
   explanation: '*Neurri* = talha.'
@@ -79,7 +79,7 @@ exercises:
     es: abric
 ---
 
-En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a registres mès concrèts: **talhes, emprovador, complements**, e ar **abitatge coma espaci sociau** (loguèr, proprietari, quartièr, jardin).
+En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a registres mès concrèts: **talhes, emprovador, complements**, e ar **abitatge coma espaci sociau** (loguèr, proprietari, quartièr, jardin).
 
 ## Vestits: vocabulari A2
 
@@ -90,13 +90,13 @@ En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a re
 | | pòlo | *poloa* |
 | Pantalons | pantalons | *galtzak* / *prakak* |
 | | texans | *bakeroak* |
-| | males | *galtza estuak* |
+| | malhes | *galtza estuak* |
 | Gones e vestits | gona | *gona* |
 | | vestit | *soineko* |
-| Abracs | jersei | *jertsea* |
+| Abrics | jersei | *jertsea* |
 | | shandall | *txandala* |
 | | jaqueta | *jaka* |
-| | abrac | *beroki(a)* |
+| | abric | *beroki(a)* |
 | | impermeable | *euri-jantzia* |
 | Cauçat | sabates | *zapatak* |
 | | bòtes | *botak* |
@@ -140,7 +140,7 @@ En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a re
 | Abitatge | *etxebizitza* |
 | Pís | *pisua* |
 | Casa unifamiliau | *familia bakarreko etxea* |
-| Mas | *baserria* |
+| Bòrda | *baserria* |
 | Barri antic / quartièr | *alde zaharra / auzoa* |
 | Immòble | *eraikina* |
 
@@ -152,7 +152,7 @@ En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a re
 | Balcon | *balkoia* |
 | Jardin | *lorategia* |
 | Garatge | *garajea* |
-| Trasèr | *trastelekua* |
+| Trastèr | *trastelekua* |
 | Ascensor | *igogailua* |
 | Vestibul | *atari* |
 
@@ -162,8 +162,8 @@ En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a re
 |---|---|
 | Ei de loguèr | *Alokairuan dago* |
 | Ei en venta | *Salgai dago* |
-| Voi logar | *Alokatu nahi dut* |
-| Voi comprar | *Erosi nahi dut* |
+| Vòi logar | *Alokatu nahi dut* |
+| Vòi comprar | *Erosi nahi dut* |
 | Proprietari | *Jabea* |
 | Logatari | *Maizterra* |
 | Contracte | *Kontratua* |
@@ -209,4 +209,4 @@ En A1 vedes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a re
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nòta culturau:** en fòrça pòbles bascos eth comèrç de proximitat ei encara fòrt. *Dendari* e *bezeroa* (client) an soent un tracte proche: es qüestions son dirèctes, i a mens de formalisme e se pòden negociar es près enes botigues petites. Apren tanben a díder *eskerrik asko* e *agur* en sortir — tostemp.
+> **Nòta culturau:** en fòrça pòbles bascs eth comèrç de proximitat ei encara fòrt. *Dendari* e *bezeroa* (client) an soent un tracte proche: es qüestions son dirèctes, i a mens de formalisme e se pòden negociar es prètzes enes botigues petites. Apren tanben a díder *eskerrik asko* e *agur* en sortir — tostemp.

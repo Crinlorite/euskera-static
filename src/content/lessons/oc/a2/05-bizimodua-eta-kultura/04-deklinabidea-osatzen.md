@@ -32,7 +32,7 @@ exercises:
   - Anèc dinc a Bilbao
   - Viu en Bilbao
   answer: 2
-  explanation: '*-raino* = "dinc a" (limit deth moviment). *Bilboraino* = dinc a Bilbao.'
+  explanation: '*-raino* = "dinc a" (limit deth movement). *Bilboraino* = dinc a Bilbao.'
 - id: ex-a2-bz4-fb1
   type: fill-in-blank
   prompt: Cap ara montanha = mendi___ .
@@ -59,7 +59,7 @@ exercises:
     - { eu: "zergatik", es: "perqué? (motiu)" }
     - { eu: "Bilboko", es: "de Bilbao (atributiu)" }
     - { eu: "gaurko", es: "d'aué" }
-    - { eu: "atzoko", es: "d'èr" }
+    - { eu: "atzoko", es: "d'ager" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -68,7 +68,7 @@ exercises:
   - eu: mendiraino
     es: dinc ara montanha
   - eu: etxerantz
-    es: entà casa
+    es: cap a casa
   - eu: lagunarengatik
     es: per (causa de) er amic
   - eu: Bilboko jendea
@@ -77,13 +77,13 @@ exercises:
     es: eth jornau d'aué
 ---
 
-Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath repertòri de A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son es que apareishen en quinsevolh examen A2 e complèten era "ròsa" der euscaro.
+Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath repertòri de A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son es que apareishen en quinsevolh examen A2 e complèten era "ròsa" deth basc.
 
 ## NORENTZAT — entà qui (destinatiu)
 
 > **-(r)entzat** sus eth substantiu determinat
 
-| Substantiu | Fòrma | Aranés |
+| Substantiu | Forma | Aranés |
 |---|---|---|
 | ni | *niretzat* | entà jo |
 | zu | *zuretzat* | entà tu |
@@ -101,13 +101,13 @@ Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath 
 >
 > *Liburu hau **gazte ikasleentzat** da.* — Aguest libre ei entàs joeni estudiants.
 
-> **Variant:** existís tanben era fòrma **-(r)endako**, sinonima en fòrça dialèctes: *Garazirendako, niretzako/niretako*. Era estandard ei *-rentzat*.
+> **Variant:** existís tanben era forma **-(r)endako**, sinonima en fòrça dialèctes: *Garazirendako, niretzako/niretako*. Era estandard ei *-rentzat*.
 
 ## NORAINO — dinc a (limit)
 
 > **-(r)aino** sus eth substantiu (seguís era nòrma de NORA: vocau → +raino, consonanta → +eraino)
 
-| Aranés | Euscaro |
+| Aranés | Basc |
 |---|---|
 | Dinc ara montanha | *mendi**raino*** |
 | Dinc a Bilbao | *Bilbo**raino*** |
@@ -123,24 +123,24 @@ Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath 
 
 > **-(r)antz** sus eth substantiu (madeish patron que NORA)
 
-| Aranés | Euscaro |
+| Aranés | Basc |
 |---|---|
 | Cap ara montanha | *mendi**rantz*** |
 | Cap a casa | *etxe**rantz*** |
 | Cap ath sud | *hego**rantz*** |
-| Cap a tu | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Cap a tu | *zu**ganantz*** (damb persones, *-rantz* va darrèr de *-gan-*, coma en *zugana*) |
 
-> *Etxe**rantz** abiatu nintzen.* — Me dirigic cap a casa.
+> *Etxe**rantz** abiatu nintzen.* — Me dirigí cap a casa.
 >
 > *Itsaso**rantz** dago etxea.* — Era casa ei orientada cap ara mar.
 
-> **Diferéncia damb NORA (-ra):** *NORA* indique un destin concret ("voi a Bilbao"); *NORANTZ* indique ua direccion aproximada ("voi cap a Bilbao", sense garantia d'arribar-i).
+> **Diferéncia damb NORA (-ra):** *NORA* indique un destin concret ("vau a Bilbao"); *NORANTZ* indique ua direccion aproximada ("vau cap a Bilbao", sense garantia d'arribar-i).
 
 ## ZERGATIK / NORENGATIK — per causa de (motiu)
 
 Entà demanar eth motiu: **zergatik?** (perqué?). Entà respóner damb un substantiu: **-engatik**.
 
-| Substantiu | Fòrma | Aranés |
+| Substantiu | Forma | Aranés |
 |---|---|---|
 | ni | *nigatik* | per jo (causa) |
 | zu | *zugatik* | per tu |
@@ -152,9 +152,9 @@ Entà demanar eth motiu: **zergatik?** (perqué?). Entà respóner damb un subst
 
 > *Eskerrik asko **etorri zarelako, niregatik**!* — Gràcies per vier, per jo!
 >
-> *Berandu iritsi nintzen **trafikoarengatik**.* — Arribèc tard per causa deth trafic.
+> *Berandu iritsi nintzen **trafikoarengatik**.* — Arribè tard per causa deth trafic.
 >
-> *Zergatik egin duzu hori? — **Zugatik**.* — Perqué ac hès? — Per tu.
+> *Zergatik egin duzu hori? — **Zugatik**.* — Perqué ac as hèit? — Per tu.
 
 > **Nòta:** desseparatz *-engatik* (causa: "per", "per causa de") de *-rentzat* (destinatari: "entà"). Coincidís damb er aranés: *zuregatik egin dut* = ac èi hèit **per** tu; *zuretzat egin dut* = ac èi hèit **entà** tu.
 
@@ -162,7 +162,7 @@ Entà demanar eth motiu: **zergatik?** (perqué?). Entà respóner damb un subst
 
 Ja vedetz *NON* (-an: en) en A1. **NONGO** e **NOIZKO** convertissen un lòc o un temps en **modificador** (atribut):
 
-| Aranés | Euscaro |
+| Aranés | Basc |
 |---|---|
 | Era gent **de** Bilbao | *Bilbo**ko** jendea* |
 | Eth musèu **de** Donosti | *Donostia**ko** museoa* |
@@ -172,12 +172,12 @@ Ja vedetz *NON* (-an: en) en A1. **NONGO** e **NOIZKO** convertissen un lòc o u
 
 > Ei eth cas **NONGO/NOIZKO** (-ko darrèr vocau: *Bilboko, etxeko*; -eko darrèr consonanta: *uztaileko*; damb advèrbis, -ko o -go: *gaurko, oraingo*): "d'on" / "de quan" en sentit atributiu.
 
-| Fòrma | Entà qué |
+| Forma | Entà qué |
 |---|---|
 | **-ko** singular | *Bilboko, etxeko, gaurko* |
 | **-etako** plurau | *etxe**etako**, mendi**etako**, urte**etako*** |
 
-> *Atzo**ko** afari**a** ona zen.* — Eth sopar d'èr ère bon.
+> *Atzo**ko** afari**a** ona zen.* — Eth sopar d'ager ère bon.
 >
 > *Bilbo**ko** etxebizitzak garestiak dira.* — Es abitatges de Bilbao son cari.
 >
@@ -185,7 +185,7 @@ Ja vedetz *NON* (-an: en) en A1. **NONGO** e **NOIZKO** convertissen un lòc o u
 
 ## Mini-taula resum
 
-| Cas | Sufix | Demanada | Exemple |
+| Cas | Sufix | Qüestion | Exemple |
 |---|---|---|---|
 | NORENTZAT | -rentzat | entà qui? | *Garazirentzat* |
 | NORAINO | -raino | dinc a on? | *Bilboraino* |
@@ -202,7 +202,7 @@ Ja vedetz *NON* (-an: en) en A1. **NONGO** e **NOIZKO** convertissen un lòc o u
 
 Ara ja utilizatz toti es casi basics:
 
-| Cas | Demanada | Sufix | Exemple (etxe) |
+| Cas | Qüestion | Sufix | Exemple (etxe) |
 |---|---|---|---|
 | NOR | qui? | -a | *etxea* |
 | NORK | qui hè? | -ak | *etxeak* (subjècte) |
@@ -220,6 +220,6 @@ Ara ja utilizatz toti es casi basics:
 | ZEREZ / ZERTAZ | instrumentau | -z | *etxez* |
 | -RIK | partitiu (negacion) | -rik | *etxerik (ez dago)* |
 
-> **Rèpte A2:** escrevètz ua frasa damb cada cas en tot emplegar eth substantiu *herri* (pòble). Vederatz coma foncione tota era maquina der euscaro en un sol mot.
+> **Rèpte A2:** escriuetz ua frasa damb cada cas en tot emplegar eth substantiu *herri* (pòble). Vederatz coma foncione tota era maquina deth basc en un sol mot.
 
 > **Nòta pedagogica:** aguestes declinacions son era "pòrta a B1": se es dominatz, ja podetz bastir frases riques en informacion (destin, motiu, atribut, direccion). En B1 s'aprefondissen es usatges abstractes e se n'ahigen bèri uns auti (instrumentau damb valor causau, partitiu estenut).

@@ -41,7 +41,7 @@ exercises:
   explanation: '*Ikusi* + *-ko* = *ikusiko*. La particula -ko marque eth futur.'
 - id: ex-fut-fb2
   type: fill-in-blank
-  prompt: '"Anarèi damb vosautes" = Zuekin joan___ naiz.'
+  prompt: '"Anarè damb vosati" = Zuekin joan___ naiz.'
   answers:
   - go
   - GO
@@ -64,7 +64,7 @@ exercises:
   - eu: lan egingo dut
     es: trabalharèi
   - eu: erosiko dut
-    es: ac crompararèi
+    es: ac cromparè
   - eu: esango diot
     es: ac li dirèi
   - eu: egongo gara
@@ -75,7 +75,7 @@ exercises:
     es: ac portarèi
 ---
 
-Eth **futur pròche** en basco ei plan regular: hi gès ua particula ath vèrb ena sua forma de basa e mantengues er auxiliar conjugat en present. Damb aguesta leçon desblòques lèu quinsevolh "harèi, anarèi, veirèi...".
+Eth **futur pròche** en basc ei plan regular: ahiges ua particula ath vèrb ena sua forma de basa e mantengues er auxiliar conjugat en present. Damb aguesta leccion desblòques quasi quinsevolh "harèi, anarèi, veirèi...".
 
 ## La règla en ua linha
 
@@ -109,7 +109,7 @@ Exemples:
 
 ## Er auxiliar va en **present**
 
-Maugrat que la frasa guarde tà’r avier, er auxiliar **non cambie**:
+Maugrat que la frasa guarde entath futur, er auxiliar **non cambie**:
 
 | Persona | Auxiliar (NOR) | Exemple |
 |---|---|---|
@@ -133,7 +133,7 @@ Eth madeish damb er auxiliar transitiu (*ukan*) quan i a un objècte:
 
 ## Exemples en contèxte
 
-- *Bihar mendira **joango naiz**.* — Deman anarèi ena montanha.
+- *Bihar mendira **joango naiz**.* — Deman anarè ara montanha.
 - *Datorren astean klasera **etorriko zara**?* — Vieràs a classa la setmana que ven?
 - *Asteburuan film bat **ikusiko dugu**.* — Aguest cap de setmana veiram un filme.
 - *Etzi familia **etorriko da**.* — Delà deman vierà la familha.
@@ -141,14 +141,14 @@ Eth madeish damb er auxiliar transitiu (*ukan*) quan i a un objècte:
 
 ## La negacion
 
-Tà negar hi gès *ez* dauant der auxiliar (que passe en prumèra posicion):
+Tà negar ahig *ez* dauant der auxiliar (que passe en prumèra posicion):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Deman non anarèi a Bilbo.
 - *Filma **ez dut** ikusi**ko**.* — Non veirèi eth filme.
 
-E la pregunta:
+E la qüestion:
 
 - ***Etorriko al zara**?* — Vieràs?
-- ***Joango al gara** mendira?* — Anaram ena montanha?
+- ***Joango al gara** mendira?* — Anaram ara montanha?
 
-> **Nòta culturau:** en basco eth futur damb *-ko/-go* s’emplègue tanben tà fòrça causes qu'en aranés son simple present: *Zer hartuko duzu?* — "Qué prenes / vas a préner?". Ei ua des "votzes" mès caracteristiques dera lengua; quant abans s’i acostume era aurelha, melhor.
+> **Nòta culturau:** en basc eth futur damb *-ko/-go* s’emplègue tanben tà fòrça causes qu'en aranés son simple present: *Zer hartuko duzu?* — "Qué prenes / vas a préner?". Ei ua des "votzes" mès caracteristiques dera lengua; quant abans s’i acostume era aurelha, melhor.

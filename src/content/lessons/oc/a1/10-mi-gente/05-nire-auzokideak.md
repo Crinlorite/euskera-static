@@ -53,7 +53,7 @@ exercises:
   - eu: berritsua
     es: parlaire/a
   - eu: zaratatsua
-    es: sorrollós/osa
+    es: bruient/a
 - id: ex-10-05-fc
   type: flashcards
   cards:
@@ -78,7 +78,7 @@ exercises:
   - eu: berritsua
     es: parlaire/a
   - eu: zaratatsua
-    es: boherós/a
+    es: bruient/a
   - eu: jubilatua
     es: jubilat/ada
   - eu: gaztea
@@ -93,13 +93,13 @@ exercises:
     es: Tostemp ei content/a
 ---
 
-Aguesta leccion intègre tot çò deth tème 10. Ací practiques quauquarren de concrèt e util: **descríuer a tres vesins tòns** damb frases simples mès connectades. Ei era pròva de fuòc d'A1 — e ei exactament çò que se trabalhe enes primeres presentacions de classe.
+Aguesta leccion intègre tot çò deth tèma 10. Ací practiques quauquarren de concrèt e util: **descríuer a tres vesins tòns** damb frases simples mès connectades. Ei era pròva de huec d'A1 — e ei exactament çò que se trabalhe enes prumères presentacions de classe.
 
 ## Estructura tipe (orde recomanat)
 
 Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se bastís sola:
 
-1. **Presentacion** — *Hau nire bizilaguna da. Bera X-koa da.* (d'a on ei)
+1. **Presentacion** — *Hau nire bizilaguna da. Bera X-koa da.* (d'on ei)
 2. **Edat / estat civil** — *X urte ditu. Ezkonduta / Bakarrik dago.*
 3. **Profession** — *Bera Y da.* o *Y-an lan egiten du.*
 4. **Caractèr** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
@@ -117,11 +117,11 @@ Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se ba
 | *lasaia* | tranquil/a |
 | *isila* | calhat/ada |
 | *berritsua* | parlaire/a |
-| *zaratatsua* | boherós/a |
+| *zaratatsua* | bruient/a |
 | *zakarra* | desagradable / brusc |
 | *jakintsua* | sàvi/a |
 
-## Tèxte modèle
+## Tèxte modèl
 
 > *Nire atarian hiru bizilagun nagusi ditugu — bakoitza solairu batean.*
 >
@@ -133,7 +133,7 @@ Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se ba
 
 ## Ara tu: descriu tres vesins tòns
 
-Seguís aguest modèle e complete-lo damb es tues donades reaus (o inventades, se vòs):
+Seguís aguest modèl e complete-lo damb es tues donades reaus (o inventades, se vòs):
 
 > *Nire bizilagunetatik hiru aukeratuko ditut.*
 >
@@ -158,4 +158,4 @@ Se vòs encadenar melhor es descripcions, aguesti connectors senzilli t'ajuden:
 
 > Ex.: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
 
-> **Conselh finau:** es primeres descripcions de vesins non seràn pas perfèctes. Er important ei qu'era persona que t'escote entene **qui ei**, **qué hè** e **cossí lo ves tu**. Damb aguesta base, es correccions de gramatica arriben soletes damb era practica.
+> **Conselh finau:** es prumères descripcions de vesins non seràn pas perfèctes. Er important ei qu'era persona que t'escote entene **qui ei**, **qué hè** e **cossí lo ves tu**. Damb aguesta base, es correccions de gramatica arriben soletes damb era practica.

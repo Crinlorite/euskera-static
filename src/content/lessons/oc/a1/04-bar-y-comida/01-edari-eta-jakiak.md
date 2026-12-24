@@ -63,7 +63,7 @@ exercises:
     - { eu: "zuritoa", es: "bièrra petita (mieja canha)" }
     - { eu: "sagardoa", es: "sidra" }
     - { eu: "ogia", es: "pan" }
-    - { eu: "gazta", es: "hromatge" }
+    - { eu: "gazta", es: "hormatge" }
     - { eu: "urdaiazpikoa", es: "cambajon" }
     - { eu: "tortilla", es: "tortilha" }
 - id: ex-edj-mp
@@ -72,14 +72,14 @@ exercises:
     - { eu: "kafea", es: "cafè" }
     - { eu: "kafesnea", es: "cafè damb lèt" }
     - { eu: "ura", es: "aigua" }
-    - { eu: "ardo beltza", es: "vin roi" }
-    - { eu: "garagardoa", es: "cervesa" }
+    - { eu: "ardo beltza", es: "vin nere" }
+    - { eu: "garagardoa", es: "bièrra" }
     - { eu: "sagardoa", es: "sidra" }
     - { eu: "zukua", es: "suc" }
     - { eu: "tea", es: "tè" }
 ---
 
-Ua bona part dera vida sociau en Euskal Herria passe pera **tabèrna** (eth bar). Conéisher es bevudes e es minjars basics en basc te daurirà pòrtes subitèntes: ua còlha d'amics, ua visita a un pòble nau, un *poteo*. Començam peth vocabulari.
+Ua bona part dera vida sociau en Euskal Herria passe pera **tavèrna** (eth bar). Conéisher es bevudes e es minjars basics en basc te daurirà pòrtes immediates: ua còlha d'amics, ua visita a un pòble nau, un *poteo*. Començam peth vocabulari.
 
 ## Eth cafè e es sues variantes
 
@@ -95,7 +95,7 @@ Eth cafè ei probablament çò que mès demandaràs. A diuèrses formes:
 | *infusioa* | infusion |
 | *tea* | tè |
 
-> *Kafesne* literaument vò díder "cafè-lèt". Eth basc fòrme fòrça mots compausadi atau, sense guionet e damb eth mot principau ath finau.
+> *Kafesne* literaument vò díder "cafè-lèt". Eth basc forme fòrça mots compausadi atau, sense guionet e damb eth mot principau ath finau.
 
 ## Autes bevudes
 
@@ -122,9 +122,9 @@ Tà acompanhar çò que beues:
 | Basc | Aranés |
 |---|---|
 | *ogia* | eth pan |
-| *gazta* | hromatge |
+| *gazta* | hormatge |
 | *urdaiazpikoa* | cambajon |
-| *tortilla* | tortilha (de trufa) |
+| *tortilla* | tortilha (de truha) |
 | *patata frijituak* | truhes herides |
 | *gozokia* | doç (generic) |
 | *txokolatea* | chicolate |
@@ -134,11 +134,11 @@ Tà acompanhar çò que beues:
 Quasi toti aguesti mots pòrten **`-a`** ath finau quan apareishen "neutres" en ua frasa: ei er article "eth / era".
 
 - *Ardoa gustatzen zait.* — M'agrade eth vin.
-- *Ura nahi dut.* — Voi aigua.
+- *Ura nahi dut.* — Vòi aigua.
 
 Quan demandes "un", desapareish era `-a` e entre **bat** ("un/ua"):
 
 - *Kafe **bat**, mesedez.* — Un cafè, se vos platz.
 - *Garagardo **bat**.* — Ua bièrra.
 
-> Ena leçon 3 vedaràs açò damb detalh. Ara per ara, memoriza es fòrmes damb `-a` tà reconéisher-les ena carta deth bar.
+> Ena leccion 3 veiràs açò damb detalh. Ara per ara, memoriza es formes damb `-a` tà reconéisher-les ena carta deth bar.

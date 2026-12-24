@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Irakurtzea gustatzen zait" signifique…'
   options:
-  - Voi liéger ara
+  - Vòi liéger ara
   - M'agrade liéger
   - Sabi liéger
-  - Estoi en tot liéger
+  - Estau en tot liéger
   answer: 1
   explanation: 'Eth vèrb en *-tzea* se convertís en "causa": irakur**tzea** = eth liéger → m''agrade LIÉGER. Er element clau dera leccion.'
 - id: ex-a2-na4-mc2
@@ -64,11 +64,11 @@ exercises:
   - eu: dantzatzea
     es: (eth) dançar
   - eu: margotzea
-    es: (eth) píntar
+    es: (eth) pintar
   - eu: jostea
     es: (eth) cóser
   - eu: baratzea zaintzea
-    es: occupar-se der òrt
+    es: ocupar-se der òrt
   - eu: denbora librea
     es: eth temps liure
   - eu: gogokoena
@@ -83,14 +83,14 @@ exercises:
   - eu: Bidaiatzea gustatzen zaigu
     es: Mos agrade viatjar
   - eu: Margotzen dakit
-    es: Sabi píntar
+    es: Sabi pintar
   - eu: Dantzatzera noa
     es: Vau a balhar
   - eu: Sukaldatzen ari naiz
     es: Sò en tot codinar
 ---
 
-Qué hès quan non hès arren? Aguesta leccion tracte sus es **aficions** — e der element de gramatica que les governè: eth vèrb convertit en substantiu damb **-tzea** (*irakurtzea* = "eth liéger").
+Qué hès quan non hès arren? Aguesta leccion tracte sus es **aficions** — e der element de gramatica que les govèrne: eth vèrb convertit en substantiu damb **-tzea** (*irakurtzea* = "eth liéger").
 
 ## Er element: -t(z)ea
 
@@ -117,9 +117,9 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 | Cantar / dançar | *abestea / dantzatzea* |
 | Codinar | *sukaldatzea* |
 | Hèr fòtos | *argazkiak ateratzea* |
-| Píntar / dessenhar | *margotzea / marraztea* |
+| Pintar / dessenhar | *margotzea / marraztea* |
 | Viatjar | *bidaiatzea* |
-| Occupar-se der òrt | *baratzea zaintzea* |
+| Ocupar-se der òrt | *baratzea zaintzea* |
 | Es videojòcs | *bideojokoak* |
 | Cóser / teishir | *jostea / puntua egitea* |
 
@@ -137,7 +137,7 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 |---|---|---|
 | **-tzea gustatzen zait** | *Margotzea gustatzen zait* | m'agrade (aficion) |
 | **-tzen dakit** | *Margotzen dakit* | ac sabi hèr (abilitat) |
-| **-tzen ari naiz** | *Margotzen ari naiz* | ac estoi en tot hèr (ara) |
+| **-tzen ari naiz** | *Margotzen ari naiz* | ac estau en tot hèr (ara) |
 
 > *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Non sabi teishir, mès m'agradarie apréner. (Aguest *gustatuko litzaidake* elegant eth dominaràs en B1 — te'l deisham ací coma aperitiu.)
 

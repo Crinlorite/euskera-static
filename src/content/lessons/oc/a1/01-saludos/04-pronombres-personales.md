@@ -46,7 +46,7 @@ exercises:
   explanation: Vosati = zuek; era forma deth vèrb ei "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: "Com ditzes \"Jo non sò estudiant\"?"
+  prompt: "Com dides \"Jo non sò estudiant\"?"
   options:
     - "Ni ikaslea naiz"
     - "Ni ez naiz ikaslea"
@@ -61,7 +61,7 @@ En basc estandard (*euskara batua*) i a sèt pronoms personaus:
 | Pronom | Qui | Vèrb "izan" (NOR) |
 |---|---|---|
 | **ni** | jo | naiz |
-| **hi** | tu (informau/familhar) | haiz |
+| **hi** | tu (informau/familiar) | haiz |
 | **zu** | tu (estandard) | zara |
 | **hura** / **bera** | eth, era | da |
 | **gu** | nosati, nosates | gara |
@@ -74,10 +74,10 @@ En basc estandard (*euskara batua*) i a sèt pronoms personaus:
 
 En basc i a dues formes de "tu":
 
-- **zu** → tu estandard. Ei çò que s'emplegue en classa, damb desconeishuts, damb companhs de trabalh, damb tot eth món en quinsevolh registre neutre. **En A1 emplegue tostemp `zu`.**
-- **hi** → tu intim (*hitano*). Sonque entre amics pròplèus, familha, o en bèri pòbles coma registre abituau. A era sua pròpria conjugason (`haiz`, `duk`/`dun` damb marca de genre der auditor). Non la trabalham en A1.
+- **zu** → tu estandard. Ei çò que s'emplegue en classa, damb desconeishuts, damb companhs de trabalh, damb tot eth món en quinsevolh registre neutre. **En A1 emplega tostemp `zu`.**
+- **hi** → tu intim (*hitano*). Sonque entre amics pròplèus, familha, o en bèri pòbles coma registre abituau. A era sua pròpria conjugacion (`haiz`, `duk`/`dun` damb marca de genre der interlocutor). Non la trabalham en A1.
 
-Se dobtes, **emplegue `zu`** — foncione tostemp.
+Se dobtes, **emplega `zu`** — foncione tostemp.
 
 ## Negacion
 

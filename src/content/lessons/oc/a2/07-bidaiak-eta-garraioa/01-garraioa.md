@@ -16,10 +16,10 @@ exercises:
   options:
   - Èi crompat eth tren
   - Èi perdut eth tren
-  - Èi agafat eth tren
+  - Èi pres eth tren
   - Eth tren arribe tard
   answer: 1
-  explanation: '*Galdu* = pèrder. Era frasa mès trista de quina estancion que siga: èi perdut eth tren.'
+  explanation: '*Galdu* = pèrder. Era frasa mès trista de quina estacion que siga: èi perdut eth tren.'
 - id: ex-a2-bi1-mc2
   type: multiple-choice
   prompt: A on espères er avion?
@@ -38,10 +38,10 @@ exercises:
   explanation: '*Oinez* = a pè, en tot caminar. Instrumentau fossilizat de *oin* (pè).'
 - id: ex-a2-bi1-fb2
   type: fill-in-blank
-  prompt: A on ei era estancion de tren? = non dago tren-___?
+  prompt: A on ei era estacion de tren? = non dago tren-___?
   answers:
   - geltokia
-  explanation: '*Geltokia* = estancion/parada (de *gelditu*, arrèster-se). Tren-geltokia, autobus-geltokia.'
+  explanation: '*Geltokia* = estacion/parada (de *gelditu*, arrestar-se). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards
   cards:
@@ -58,7 +58,7 @@ exercises:
   - eu: oinez
     es: a pè
   - eu: geltokia
-    es: era estancion / parada
+    es: era estacion / parada
   - eu: aireportua
     es: er aeropòrt
   - eu: portua
@@ -68,18 +68,18 @@ exercises:
   - eu: gidaria
     es: eth conductor
   - eu: trena hartu
-    es: agafar eth tren
+    es: préner eth tren
   - eu: trena galdu
     es: pèrder eth tren
   - eu: norabidea
-    es: era direccion / eth rumbo
+    es: era direccion / eth rumbe
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
     - { eu: "trenez", es: "en tren" }
     - { eu: "autobusez", es: "en autobús" }
     - { eu: "hegazkinez", es: "en avion" }
-    - { eu: "autoz", es: "en cotxe" }
+    - { eu: "autoz", es: "en auto" }
     - { eu: "oinez", es: "a pè" }
     - { eu: "bizikletaz", es: "en bici" }
 ---
@@ -102,7 +102,7 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 
 | Aranés | Basc |
 |---|---|
-| Era estancion (tren/bus) | *(tren-/autobus-)geltokia* |
+| Era estacion (tren/bus) | *(tren-/autobus-)geltokia* |
 | Er aeropòrt | *aireportua* |
 | Eth pòrt | *portua* |
 | Era parada de taxi | *taxi-geltokia* |
@@ -110,9 +110,9 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 
 ## Es vèrbs deth viatge
 
-> *Trena **hartu** dut.* — Èi agafat eth tren.
+> *Trena **hartu** dut.* — Èi pres eth tren.
 >
-> *Autobusa **galdu** dugu!* — Èm perdut er autobús!
+> *Autobusa **galdu** dugu!* — Auem perdut er autobús!
 >
 > *Hegazkina berandu **atera da**.* — Er avion a gessut tard.
 >
@@ -132,4 +132,4 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nòta:** en Euskal Herria eth tren de rodalies de tota era vida ei eth *topoa* (eth "tupin", entre Sant Sebastian e Hendaia, perque passe jos tèrra) e *Euskotren* connecte era còsta. S'escotes *«topoa hartuko dugu»*, ja ac sabs: eth trenulet verd.
+> **Nòta:** en Euskal Herria eth tren de proximitat de tota era vida ei eth *topoa* (era "taupa", entre Sant Sebastian e Hendaia, perque passe jos tèrra) e *Euskotren* connecte era còsta. S'escotes *«topoa hartuko dugu»*, ja ac sabs: eth trenulet verd.

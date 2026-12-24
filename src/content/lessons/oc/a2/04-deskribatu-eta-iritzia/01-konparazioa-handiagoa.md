@@ -76,12 +76,12 @@ exercises:
   - eu: hobea
     es: melhor
   - eu: okerragoa
-    es: pejor
+    es: pièger
   - eu: azkarragoa
     es: mès rapid
 ---
 
-Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu'aqueth*, *jo soi mès baish que tu*, *era truita ei melhor qu'ager*. En basc era formula ei fòrça regulara e, un còp la mestreges, da accès a un sarròt de frases naues.
+Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu'aqueth*, *jo sò mès baish que tu*, *era truita ei melhor qu'ager*. En basc era formula ei fòrça regulara e, un còp la mestreges, da accès a un sarròt de frases naues.
 
 ## Era formula
 
@@ -113,7 +113,7 @@ Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu
 
 ## Adjectius irregulars
 
-Quauqui adjectius non seguissen era nòrma regulara e conven de memoriza'ls:
+Quauqui adjectius non seguissen era nòrma regulara e conven de memorizar-los:
 
 | Aranés | Basc |
 |---|---|
@@ -193,4 +193,4 @@ Memorize era formula coma un blòc:
 
 E tàs irregulars: **hobea, okerragoa, gehiago, gutxiago**. Damb açò cobrisses eth 95% des comparacions de superioritat de A2.
 
-> **Nòta culturau:** en parlar quotidian tanben sentiràs expressions arrefortilhades: *askoz handiagoa* (fòrça mès gran), *pixka bat handiagoa* (un shinhau mès gran), *dezente handiagoa* (pro mal mès gran). Son matisi que, sense èster estricaments de A2, apareishen en totes es converses.
+> **Nòta culturau:** en parlar quotidian tanben sentiràs expressions arrefortilhades: *askoz handiagoa* (fòrça mès gran), *pixka bat handiagoa* (un shinhau mès gran), *dezente handiagoa* (pro mès gran). Son matisi que, sense èster estrictament de A2, apareishen en totes es converses.

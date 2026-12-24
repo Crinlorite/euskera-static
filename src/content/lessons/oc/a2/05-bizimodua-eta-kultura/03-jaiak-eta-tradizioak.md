@@ -68,7 +68,7 @@ exercises:
     - { eu: "Olentzero", es: "24 de deseme: carbonèr" }
     - { eu: "Korrika", es: "corsa peth basc" }
     - { eu: "Aste Nagusia", es: "Setmana Grana de Bilbao" }
-    - { eu: "Aratusteak", es: "carnauaus" }
+    - { eu: "Aratusteak", es: "carnavaus" }
     - { eu: "Santa Agata", es: "cants pes cases" }
 ---
 
@@ -76,9 +76,9 @@ Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e ent�
 
 ## Hèstes basques: vocabulari nuclear
 
-| Data | Hèsta | Castelhan brèu |
+| Data | Hèsta | Aranés brèu |
 |---|---|---|
-| 23 de junh | *San Joan sua* | Hoguèra de Sant Joan |
+| 23 de junh | *San Joan sua* | Huecada de Sant Joan |
 | 31 de deseme | *Urtezahar* | Net de Cap d'An |
 | 24 de deseme | *Olentzero* | Personatge carbonèr que pòrte presents |
 | Herèr / març | *Inauteriak / Aratusteak* | Carnavaus |
@@ -95,7 +95,7 @@ Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e ent�
 | Celebracion | *ospakizuna* |
 | Tradicion | *tradizioa* |
 | Costum | *ohitura* |
-| Hoguèra | *sua* |
+| Huecada | *sua* |
 | Huecs artificiaus | *su artifizialak* |
 | Bal popular (verbena) | *berbena* |
 | Processon | *prozesioa* |
@@ -113,9 +113,9 @@ Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e ent�
 | Dantzari | *dantzaria* |
 | Pelotari | *pilotaria* |
 | Aizkolari (talhador de troncs) | *aizkolaria* |
-| Harri-jasotzaile (leuhòssi de pèires) | *harri-jasotzailea* |
+| Harri-jasotzaile (lheuaire de pèires) | *harri-jasotzailea* |
 
-> **Nòta culturau:** es *herri-kirolak* (espòrt rurau) son tipics des hèstes: leuhòsser pèires, talhar troncs damb pigassa, traineres, sokatira (tirar dera còrda). Son un senhau d'identitat basc e apareishen en quinsevolh programa festiu de pòble.
+> **Nòta culturau:** es *herri-kirolak* (espòrt rurau) son tipics des hèstes: lheuar pèires, talhar troncs damb pigassa, traineres, sokatira (tirar dera còrda). Son un senhau d'identitat basca e apareishen en quinsevolh programa festiu de pòble.
 
 ## Comparar abans e ara: *lehen / orain*
 

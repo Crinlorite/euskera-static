@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" signifique…'
   options:
-  - eth dejunar
+  - er esdejoar
   - eth dinar
   - eth berenar
   - eth sopar
   answer: 1
-  explanation: '*bazkaria* ei eth dinar principau de meddia.'
+  explanation: '*bazkaria* ei eth dinar principau de miegdia.'
 - id: ex-otr-mc2
   type: multiple-choice
   prompt: Com se ditz "er esmorzar de mieg maitin" (era pausa des 11)?
@@ -29,12 +29,12 @@ exercises:
   - bazkaria
   - afaria
   answer: 1
-  explanation: '*hamaiketakoa* (literauments: "eth des onze") ei aguest esmorzar de mieg maitin, un costum fòrça basc.'
+  explanation: '*hamaiketakoa* (literaument: "eth des onze") ei aguest esmorzar de mieg maitin, un costum fòrça basc.'
 - id: ex-otr-fb1
   type: fill-in-blank
   prompt: "Minjar (vèrb) = ___."
   answers: ["jan", "bazkaldu"]
-  explanation: "*jan* = minjar (en generau). Fòrma basica der infinitiu. Entà era minjada deth miei dia tanben vau *bazkaldu*."
+  explanation: "*jan* = minjar (en generau). Forma basica der infinitiu. Entà era minjada deth miei dia tanben vau *bazkaldu*."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Béuer (vèrb) = ___.
@@ -45,7 +45,7 @@ exercises:
   type: flashcards
   cards:
   - eu: gosaria
-    es: eth dejunar
+    es: er esdejoar
   - eu: hamaiketakoa
     es: er esmorzar de mieg maitin
   - eu: bazkaria
@@ -61,7 +61,7 @@ exercises:
   - eu: edan
     es: béuer
   - eu: gosaldu
-    es: dejunar
+    es: esdejoar
   - eu: bazkaldu
     es: dinar
   - eu: afaldu
@@ -89,19 +89,19 @@ exercises:
     es: béuer
 ---
 
-Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a parlar dera tua rotina quotidiana. I a ath delà un repaish especificaments basc qu'en aranés non a un equivalent dirècte: eth **hamaiketako**.
+Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a parlar dera tua rotina quotidiana. I a ath delà un repaish especificament basc qu'en aranés non a un equivalent dirècte: eth **hamaiketako**.
 
 ## Es cinc repaishi deth dia
 
 | Basc | Aranés | Quan |
 |---|---|---|
-| *gosaria* | dejunar | maitin |
+| *gosaria* | esdejoar | maitin |
 | *hamaiketakoa* | esmorzar de mieg maitin | cap as 11h |
 | *bazkaria* | dinar (eth principau) | 13h-14h |
-| *askaria* | berenar | tarde |
+| *askaria* | berenar | vrèspe |
 | *afaria* | sopar | net |
 
-> **Hamaiketakoa** literauments ei "eth des onze" (*hamaika* = onze). Ei era pausa tipica basca a mieg maitin: un *pintxo*, un cafè o un *zurito* damb quauquarren. Non ei un dejunar fòrt ne un dinar; ei quauquarren intermedi que se hè ena carrèra, ena tavèrna, damb companhs de trabalh o de còla.
+> **Hamaiketakoa** literaument ei "eth des onze" (*hamaika* = onze). Ei era pausa tipica basca a mieg maitin: un *pintxo*, un cafè o un *zurito* damb quauquarren. Non ei un esdejoar fòrt ne un dinar; ei quauquarren intermedi que se hè ena carrèra, ena tavèrna, damb companhs de trabalh o de còlha.
 
 ## Vèrbs: jan, edan e es especifics
 
@@ -109,7 +109,7 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 |---|---|
 | *jan* | minjar (generau) |
 | *edan* | béuer |
-| *gosaldu* | dejunar |
+| *gosaldu* | esdejoar |
 | *bazkaldu* | dinar |
 | *afaldu* | sopar |
 
@@ -117,21 +117,21 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 
 ## Hami e set
 
-Entà díder qu'as hame o set en basc **non s'emplegue eth vèrb "auer"** (coma en castelhan o francés), mès eth vèrb **izan** ("èster"):
+Entà díder qu'as hami o set en basc **non s'emplegue eth vèrb "auer"** (coma en castelhan o francés), mès eth vèrb **izan** ("èster"):
 
-- **Gose naiz.** — Èi hami. (literauments: "sò famelic/a")
-- **Egarri naiz.** — Èi set. (literauments: "sò assedat/ada")
+- **Gose naiz.** — Èi hami. (literaument: "sò famelic/a")
+- **Egarri naiz.** — Èi set. (literaument: "sò assedat/ada")
 - **Maialen gose da.** — Maialen a hami.
 - **Gu egarri gara.** — Nosati auem set.
 
-> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hami, era set, eth sòn s'exprimissen soent damb *izan* + adjectiu, coma se fossen un estat der èster. Ac veiràs tanben damb *logura naiz* (èi sòn). Atencion: "tengo frío" non seguís aguest patron — se ditz *hotzak nago*, damb *egon*.
+> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hami, era set, eth sòm s'exprimissen soent damb *izan* + adjectiu, coma se fossen un estat der èster. Ac veiràs tanben damb *logura naiz* (èi sòm). Atencion: "èi heired" non seguís aguest patron — se ditz *hotzak nago*, damb *egon*.
 
 ## Frases tipiques
 
-- *Goizean gosaria hartzen dut.* — Peth maitin dejuni (literauments: "preni eth dejunar").
+- *Goizean gosaria hartzen dut.* — Peth maitin esdejoi (literaument: "preni er esdejoar").
 - *Hamaiketakoa egiten dugu lankideekin.* — Hèm eth *hamaiketako* damb es companhs.
 - *Etxean bazkaltzen dut.* — Dini en casa.
 - *Afari ona prestatu dugu.* — Auem preparat un bon sopar.
 - *Gose naiz, zer dago jateko?* — Èi hami, qué i a entà minjar?
 
-> **Nòta culturau:** es ores des repaishi en Euskal Herria sòlen èster semblantes ara rèsta dera peninsula: dejunar lèu, *hamaiketako* cap as onze, *bazkaria* cap as 14h-15h, berenar cap as 18h, sopar as 21h o mès tard.
+> **Nòta culturau:** es ores des repaishi en Euskal Herria sòlen èster semblantes ara rèsta dera peninsula: esdejoar lèu, *hamaiketako* cap as onze, *bazkaria* cap as 14h-15h, berenar cap as 18h, sopar as 21h o mès tard.

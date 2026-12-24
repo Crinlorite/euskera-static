@@ -22,13 +22,13 @@ exercises:
   - eu: segi aurrera
     es: contunha dret / entà dauant
   - eu: zeharkatu
-    es: travèssa
+    es: trauèssa
   - eu: igo eskailerak
-    es: puge es escalèrs
+    es: puja es escalèrs
   - eu: jaitsi aldapa
-    es: baishe era pujada
+    es: baisha era còsta
   - eu: egin atzera
-    es: torne entà darrèr
+    es: torna entà darrèr
 - id: ex-no-mc1
   type: multiple-choice
   prompt: Com diries "vira a man esquèrra en semafòr"?
@@ -44,11 +44,11 @@ exercises:
   prompt: "\"Zeharkatu\" signifique…"
   options:
     - "seguir dret"
-    - "traversar"
+    - "trauessar"
     - "virar"
     - "pujar"
   answer: 1
-  explanation: "De \"zehar\" (a trauès). \"Zeharkatu kalea / zebra-bidea\" = trauessar era carrèra / eth pas de peatons."
+  explanation: "De \"zehar\" (a trauès). \"Zeharkatu kalea / zebra-bidea\" = trauessar era carrèra / eth pas de pedons."
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Seguís tot dret = ___ aurrera.
@@ -60,7 +60,7 @@ exercises:
   explanation: '"Segi aurrera" o "jarraitu aurrera" — toti dus valids entà "seguís tot dret".'
 - id: ex-no-mc3
   type: multiple-choice
-  prompt: Vòs demanar indicacions entà arribar ar espitau. Qué ditzes?
+  prompt: Vòs demanar indicacions entà arribar ar espitau. Qué dides?
   options:
   - Non dago ospitalea?
   - Nora doa ospitalea?
@@ -80,12 +80,12 @@ exercises:
     - { eu: "segi aurrera", es: "seguís tot dret" }
     - { eu: "jarraitu zuzen", es: "contunhe tot dret" }
     - { eu: "zeharkatu", es: "trauessar" }
-    - { eu: "zebra-bidea", es: "pas de peatons" }
+    - { eu: "zebra-bidea", es: "pas de pedons" }
     - { eu: "semaforoa", es: "semafòr" }
     - { eu: "bidegurutzea", es: "crotzament" }
     - { eu: "errepidea", es: "carretèra" }
     - { eu: "kalea", es: "carrèra" }
-    - { eu: "aldapa", es: "pujada" }
+    - { eu: "aldapa", es: "còsta" }
     - { eu: "eskailerak", es: "escalèrs" }
     - { eu: "igo", es: "pujar" }
     - { eu: "jaitsi", es: "baishar" }
@@ -99,17 +99,17 @@ Quan bèth un te demande com arribar a un lòc — o quan te pèrdes e demandes 
 
 En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 
-| Fòrma | Vèrb base | Significacion |
+| Forma | Vèrb base | Significacion |
 |---|---|---|
-| **Jo** | jo | truque / dirigís (jo ezkerrera = vira a man esquèrra) |
-| **Segi** / **Jarraitu** | segitu / jarraitu | seguís, contunhe |
+| **Jo** | jo | truca / dirigís (jo ezkerrera = vira a man esquèrra) |
+| **Segi** / **Jarraitu** | segitu / jarraitu | seguís, contunha |
 | **Hartu** | hartu | pren (hartu kale hau = pren aguesta carrèra) |
-| **Igo** | igo | puge |
-| **Jaitsi** | jaitsi | baishe |
-| **Sartu** | sartu | entre |
+| **Igo** | igo | puja |
+| **Jaitsi** | jaitsi | baisha |
+| **Sartu** | sartu | entra |
 | **Irten** | irten | sortís |
-| **Zeharkatu** | zeharkatu | trauèsse |
-| **Iritsi** / **heldu** | iritsi / heldu | arribe (… arte = "enquià…") |
+| **Zeharkatu** | zeharkatu | trauèssa |
+| **Iritsi** / **heldu** | iritsi / heldu | arriba (… arte = "enquià…") |
 
 > *Jo* literaument signifique "trucar", mès s'emplegue metaforicament com "dirigir-se entà": **jo ezkerrera** = "tòrce entà man esquèrra".
 
@@ -133,9 +133,9 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 |---|---|
 | *semaforoa* | semafòr |
 | *bidegurutzea* | crotzament, interseccion |
-| *zebra-bidea* | pas de peatons |
+| *zebra-bidea* | pas de pedons |
 | *biribilgunea* | redona |
-| *aldapa* | pujada |
+| *aldapa* | còsta |
 | *eskailerak* | escalèrs |
 | *zubia* | pònt |
 | *errepidea* | carretèra |
@@ -145,16 +145,16 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 
 - **Jo ezkerrera bidegurutzean.** — Vira a man esquèrra en crotzament.
 - **Segi aurrera semaforora arte.** — Seguís tot dret enquiath semafòr.
-- **Zeharkatu zebra-bidea.** — Trauèsse eth pas de peatons.
-- **Igo eskailerak eta sartu eraikinean.** — Puge es escalèrs e entre en edifici.
-- **Jaitsi aldapa, eta gero jo eskuinera.** — Baishe era pujada, e dempús vire a man dreta.
-- **Egin atzera; gehiegi joan zara.** — Torne entà darrèr; t'as passat.
+- **Zeharkatu zebra-bidea.** — Trauèssa eth pas de pedons.
+- **Igo eskailerak eta sartu eraikinean.** — Puja es escalèrs e entra en edifici.
+- **Jaitsi aldapa, eta gero jo eskuinera.** — Baisha era còsta, e dempús vira a man dreta.
+- **Egin atzera; gehiegi joan zara.** — Torna entà darrèr; t'as passat.
 
 ## Demanar e dar indicacions
 
 > — *Barkatu, **non dago** udaletxea?* — Perdona, a on ei era casa dera vila?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Seguís tot dret enquiath semafòr. Alà vire a man dreta e trauèsse era plaça. Era casa dera vila ei ath costat dera glèisa.
+> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Seguís tot dret enquiath semafòr. Alà vira a man dreta e trauèssa era plaça. Era casa dera vila ei ath costat dera glèisa.
 >
 > — *Eta gertu **dago**?* — E ei apròp?
 >

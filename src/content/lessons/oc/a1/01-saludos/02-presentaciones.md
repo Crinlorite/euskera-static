@@ -19,7 +19,7 @@ exercises:
   explanation: '"Naiz" ei era forma de "izan" (èster/estar) entà "jo".'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Vòs díder "Sò Maialen". Cossí ac dises?
+  prompt: Vòs díder "Sò Maialen". Cossí ac dides?
   options:
   - Ni Maialen naiz
   - Ni Maialen da
@@ -44,11 +44,11 @@ exercises:
     es: Jo tanben plan
 ---
 
-Entà presentar-te en euskera n'i a pro damb ua formula plan simpla: **Ni** (jo) + ton nòm + **naiz** (sò).
+Entà presentar-te en basc n'i a pro damb ua formula plan simpla: **Ni** (jo) + ton nòm + **naiz** (sò).
 
 ## Eth modèl
 
-| Euskera | Aranés |
+| Basc | Aranés |
 |---|---|
 | *Ni Egoitz naiz.* | Sò Egoitz. |
 | *Ni Maialen naiz.* | Sò Maialen. |
@@ -60,7 +60,7 @@ Eth vèrb **izan** ("èster/estar") càmbie segon era persona. Per ara memoriza 
 - *Zu* + **zara** → tu ès
 - *Hura* + **da** → eth/era ei
 
-> En euskera non i a genre gramaticau en vèrb: *Hura da* servís parièr entà "eth ei" o "era ei". Ac aclarís eth contèxt o eth nòm.
+> En basc non i a genre gramaticau en vèrb: *Hura da* servís parièr entà "eth ei" o "era ei". Ac aclarís eth contèxt o eth nòm.
 
 ## "Quin va?"
 

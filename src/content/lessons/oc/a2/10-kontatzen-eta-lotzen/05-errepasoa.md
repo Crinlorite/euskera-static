@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ko5-mc1
   type: multiple-choice
-  prompt: 'REPÀS · Trèa era unica frasa completament corrècta:'
+  prompt: 'REPÀS · Tria era unica frasa completament corrècta:'
   options:
   - Bihar mendira joan nintzen lagunekin
   - Atzo mendira joango naiz lagunekin
   - Bihar mendira joango naiz lagunekin
   - Bihar mendira joaten ari nintzen
   answer: 2
-  explanation: '*Bihar* (deman) demane futur: *joango naiz*. Es autes mesclen mercadors e temps impossibles — era error classica qu''er A2 ja non perdone.'
+  explanation: '*Bihar* (deman) demane futur: *joango naiz*. Es autes mesclen marcadors e temps impossibles — era error classica qu''er A2 ja non perdone.'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
   prompt: REPÀS · "Li è dat es claus ath vesin" = …
@@ -32,7 +32,7 @@ exercises:
   explanation: NOR (giltzak, plurau) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. Era jòia dera unitat 03, brilhant.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
-  prompt: REPÀS · Quin descriu un ABIT deth passat?
+  prompt: REPÀS · Quin descriu ua ABITUD deth passat?
   options:
   - Gaur goizean korrika egin dut
   - Gaztetan egunero korrika egiten nuen
@@ -49,24 +49,24 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Pregunta indirècta en futur: *egongo da* → *egongo de**n***. Damb *-la* serie ua afirmacion («que i ei»), non un dobte.'
+  explanation: 'Qüestion indirècta en futur: *egongo da* → *egongo de**n***. Damb *-la* serie ua afirmacion («que i ei»), non un dobte.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: REPÀS · Quan èri petita, solie anar ara platja = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
-  explanation: 'Passat + *-nean* (*denborazkoak*) + *ohi* (abit): *txikia nintzen**ean***, *joan **ohi** nintzen*. Dues pèces dera unitat, amassa.'
+  explanation: 'Passat + *-nean* (*denborazkoak*) + *ohi* (abitud): *txikia nintzen**ean***, *joan **ohi** nintzen*. Dues pèces dera unitat, amassa.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
-  prompt: REPÀS · Auem viengut a celebrar eth tiu aniversari = *zure urtebetetzea* ___ *etorri gara*.
+  prompt: REPÀS · Auem viengut a celebrar eth tòn aniversari = *zure urtebetetzea* ___ *etorri gara*.
   answers:
   - ospatzera
-  explanation: 'Movement (*etorri*) + finalitat = *-tzera*: *ospatzera etorri gara*. Era leccion d''èr, ath servici dera hèsta.'
+  explanation: 'Movement (*etorri*) + finalitat = *-tzera*: *ospatzera etorri gara*. Era leccion d''ager, ath servici dera hèsta.'
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
   - eu: joan nintzen / joaten nintzen / joango naiz
-    es: anèc / anaua / anarè
+    es: anèri / anaua / anarè
   - eu: eman dizkiot
     es: les i è dat
   - eu: hartu ohi dut
@@ -74,7 +74,7 @@ exercises:
   - eu: ez dakit non dagoen
     es: non sabi a on ei
   - eu: iritsi nintzenean
-    es: quan arribèc
+    es: quan arribèri
   - eu: bazkaldu ondoren
     es: dempús de dinar
   - eu: ikasteko / ikastera
@@ -82,13 +82,13 @@ exercises:
   - eu: handiegia
     es: tròp gran
   - eu: euria egingo du
-    es: plojarà
+    es: plourà
   - eu: merezi izan zuen
-    es: pagèc era pena
+    es: paguèc era pena
   - eu: ondo iruditzen zait
     es: me semble ben
   - eu: zorionak, A2 gaindituta!
-    es: Orabendida, A2 superat!
+    es: Enorabona, A2 superat!
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:
@@ -106,11 +106,11 @@ exercises:
     es: B1 maila!
 ---
 
-Darrèra leccion deth A2. **Non i a gramatica nava** — i a quauquarren de melhor: era pròva que tot çò qu'as aprés foncione ENSEMBLE. Format examen: lieg, escota era tua votz interiora en euscarà e respon. *Ea zer moduz!*
+Darrèra leccion deth A2. **Non i a gramatica nava** — i a quauquarren de melhor: era pròva que tot çò qu'as aprés foncione ENSEMBLE. Format examen: lieg, escota era tua votz interiora en basc e respon. *Ea zer moduz!*
 
 ## Era mapa de çò que ja ei tiu
 
-**Der A1 portèes**: present, NOR-NORK, casi, ores, crompes, gòsts.
+**Der A1 portères**: present, NOR-NORK, casi, ores, crompes, gòsts.
 
 **Er A2 t'a dat:**
 
@@ -137,7 +137,7 @@ L'as entenut sancer? Aquò, exactament, ei auer un A2.
 
 Pòdes díder que mestreges er A2 se sabs hèr açò sense mirar:
 
-1. ✅ Explicar **qué hestèc** eth darrèr cap de setmana (3 frases en passat).
+1. ✅ Explicar **qué hères** eth darrèr cap de setmana (3 frases en passat).
 2. ✅ Explicar **qué haràs** eth pròplèu (3 frases en futur).
 3. ✅ Demanar quauquarren en ua botiga **e retornà'c** eth dia següent.
 4. ✅ Deishar un **messatge telefonic**: qui ès, qué vòs, que te truquen.

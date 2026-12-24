@@ -26,7 +26,7 @@ exercises:
   prompt: '"Gero eta hotzago" signifique…'
   options:
   - Pro fret
-  - Tan fret coma ièr
+  - Tan fret coma ager
   - Cada viatge mès fret
   - Tròp fret
   answer: 2
@@ -71,7 +71,7 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-    - { eu: "gehiegi jan", es: "minjar massa" }
+    - { eu: "gehiegi jan", es: "manjar tròp" }
     - { eu: "gutxiegi lo egin", es: "dormir tròp pòc" }
     - { eu: "gero eta hotzago", es: "cada viatge mès fret" }
     - { eu: "gero eta gutxiago", es: "cada còp mens" }
@@ -119,7 +119,7 @@ Coma advèrbis independents:
 
 > *Gehiegi jan dut.* — Èi manjat tròp.
 >
-> *Gutxiegi lo egiten duzu.* — Duermes (tròp) pòc.
+> *Gutxiegi lo egiten duzu.* — Dormisses (tròp) pòc.
 >
 > *Hori **gehiegi** da niretzat.* — Açò ei tròp entà jo.
 
@@ -138,7 +138,7 @@ Entà "**cada viatge mès X**" o "**cada viatge mens X**", eth basc emplegue ua 
 | Cada viatge mès | *Gero eta **gehiago*** |
 | Cada viatge mens | *Gero eta **gutxiago*** |
 | Cada viatge mès rapide | *Gero eta **azkarrago*** |
-| Cada viatge mès a poc a pòc | *Gero eta **polikiago*** |
+| Cada viatge mès a pòc a pòc | *Gero eta **polikiago*** |
 
 > *Bilbo gero eta handiagoa da.* — Bilbao ei cada viatge mès gran.
 >
@@ -146,7 +146,7 @@ Entà "**cada viatge mès X**" o "**cada viatge mens X**", eth basc emplegue ua 
 >
 > *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Es joeni parlen cada viatge mens en basc.
 
-> **Tric mnemotecnic:** *gero eta* literaument "dempús e" — era idèa ei "dempús, e dempús, e dempús mès...". Ei era forma basca d'expressar progression.
+> **Truc mnemotecnic:** *gero eta* literaument "dempús e" — era idèa ei "dempús, e dempús, e dempús mès...". Ei era forma basca d'expressar progression.
 
 ## *Hain* — "tan" (damb o sense negacion)
 
@@ -170,7 +170,7 @@ Entà matisar es comparacions:
 | Un shinhau / un bric | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un shinhau mès petit) |
 | Pro | *dezente* | *Dezente hobea* (pro melhor) |
 | Fòrça | *askoz* | *Askoz hobea* (fòrça melhor) |
-| Fòrça mès | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Fòrça mès | *askoz ere* | *Askoz ere hobea* (fòrça melhor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Aguesta casa ei fòrça mès grana qu'era tua.
 >
@@ -197,4 +197,4 @@ En delà der A2 estricte, conven de reconéisher:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **Nòta culturau:** era fauta d'abitatge assequible (*etxebizitza*) ei un tème recurrent en quinsevolha conversacion A2 sus era actualitat: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Aguesta leccion te da eth vocabulari entà participar-i.
+> **Nòta culturau:** era fauta d'abitatge assequible (*etxebizitza*) ei un tèma recurrent en quinsevolha conversacion A2 sus era actualitat: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Aguesta leccion te da eth vocabulari entà participar-i.

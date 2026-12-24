@@ -24,25 +24,25 @@ exercises:
   type: multiple-choice
   prompt: '"Zenbat balio du Bilborako txartelak?" demane…'
   options:
-  - A quina ora gess eth tren a Bilbao
+  - A quina ora ges eth tren a Bilbao
   - Quant de temps se met entà anar a Bilbao
   - Quant còste eth bilhet a Bilbao
-  - De quin andador gess eth tren a Bilbao
+  - De quina andana ges eth tren a Bilbao
   answer: 2
-  explanation: '*Zenbat balio du?* = quant vau/còste? — era qüestion de prètzi que ja emplegues enes crompes, ara ena bilhetaria.'
+  explanation: '*Zenbat balio du?* = quant vau/còste? — era qüestion de prètzi que ja emplegues enes crompes, ara ena bilheteria.'
 - id: ex-a2-bi2-mc3
   type: multiple-choice
   prompt: '"Trena nasatik aterako da" — qué ei era "nasa"?'
   options:
-  - Era bilhetaria
+  - Era bilheteria
   - Era via
   - Era maleta
-  - Er andador
+  - Era andana
   answer: 3
-  explanation: '*Nasa* = er andador. Era megafonia d''Euskotren e Renfe ac repetís tot eth dia: *2. nasatik aterako da* (gesserà der andador 2).'
+  explanation: '*Nasa* = era andana. Era megafonia d''Euskotren e Renfe ac repetís tot eth dia: *2. nasatik aterako da* (gesserà dera andana 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: "A quina ora gess eth pròplèu tren? = zer ordutan ___ da hurrengo trena?"
+  prompt: "A quina ora ges eth pròplèu tren? = zer ordutan ___ da hurrengo trena?"
   answers: ["ateratzen", "irteten", "abiatzen"]
   explanation: "*Atera* (gèsser) en present abituau: zer ordutan **ateratzen** da? Entar arribar: *iristen da*."
 - id: ex-a2-bi2-fb2
@@ -63,15 +63,15 @@ exercises:
   - eu: ordutegia
     es: er orari
   - eu: nasa
-    es: er andador
+    es: era andana
   - eu: leihatila
-    es: era bilhetaria / finestrèla
+    es: era bilheteria / finestrèla
   - eu: makina
     es: era maquina (expenedora)
   - eu: zenbat balio du?
     es: quant còste?
   - eu: noiz ateratzen da?
-    es: quan gess?
+    es: quan ges?
   - eu: noiz iritsiko gara?
     es: quan arribaram?
   - eu: berandu dabil
@@ -88,9 +88,9 @@ exercises:
   - eu: Zenbat balio du?
     es: Quant còste?
   - eu: Zer ordutan ateratzen da?
-    es: A quina ora gess?
+    es: A quina ora ges?
   - eu: Zein nasatatik?
-    es: De quin andador?
+    es: De quina andana?
   - eu: Joan-etorria, mesedez
     es: Anar e tornar, se vos platz
   - eu: Berandu dabil
@@ -99,35 +99,35 @@ exercises:
     es: Auem arribat a temps
 ---
 
-Dusau arrêt: **comprar eth bilhet e non pèrder eth tren**. Ací recicles dues armes der A1 — *zenbat balio du?* (prètzi) e es ores — e es hès a trabalhar ena bilhetaria.
+Dusau parada: **comprar eth bilhet e non pèrder eth tren**. Ací recicles dues armes der A1 — *zenbat balio du?* (prètzi) e es ores — e es hès a trabalhar ena bilheteria.
 
-## Ena bilhetaria
+## Ena bilheteria
 
 | Aranés | Basc |
 |---|---|
 | Eth bilhet | *txartela* |
 | Sonque anar | *joaneko txartela* |
 | Anar e tornar | *joan-etorria* |
-| Era bilhetaria / finestrèla | *leihatila* |
+| Era bilheteria / finestrèla | *leihatila* |
 | Era maquina expenedora | *makina* |
 | Er orari | *ordutegia* |
-| Er andador | *nasa* |
+| Era andana | *nasa* |
 
 > *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Adiu, un bilhet d'anar e tornar a Bilbao, se vos platz.
 >
 > *— **Zenbat balio du**?* — Quant còste?
 >
-> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 €. Eth tren gesserà der andador 2, a es dètz e un quart.
+> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 €. Eth tren gesserà dera andana 2, as dètz e un quart.
 
 ## Es qüestions der orari
 
-> ***Zer ordutan ateratzen da** hurrengo trena?* — A quina ora gess eth pròplèu tren?
+> ***Zer ordutan ateratzen da** hurrengo trena?* — A quina ora ges eth pròplèu tren?
 >
 > ***Noiz iritsiko gara** Gasteizera?* — Quan arribaram a Vitòria?
 >
 > ***Zenbat denbora** behar da Iruñera?* — Quant de temps se met entà anar a Pamplona?
 >
-> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Eth darrèr autobús gess a es onze dera net.
+> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Eth darrèr autobús ges as onze dera net.
 
 ## Retards e puntualitat
 
@@ -140,9 +140,9 @@ Dusau arrêt: **comprar eth bilhet e non pèrder eth tren**. Ací recicles dues 
 
 > *Trena **hamar minutu berandu** dabil.* — Eth tren va damb dètz menutes de retard.
 >
-> *Gaur **greba dago**; autobus gutxiago daude.* — Aué i a grèva; i a mens autobusos.
+> *Gaur **greba dago**; autobus gutxiago daude.* — Aué i a grèva; i a mens autobusi.
 
-## Dialòg: de prescia ena estancion
+## Dialòg: damb pressa ena estacion
 
 > *— Aizu! **Zer ordutan ateratzen da** Donostiarako trena?*
 >

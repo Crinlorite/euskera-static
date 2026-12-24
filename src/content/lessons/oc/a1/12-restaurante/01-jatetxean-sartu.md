@@ -26,12 +26,12 @@ exercises:
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" signifique…'
   options:
-  - Voi pagar
-  - Voi hèr ua resèrva
+  - Vòi pagar
+  - Vòi hèr ua resèrva
   - I a lòc?
   - È fam
   answer: 1
-  explanation: '*Erreserba egin* — "hèr ua resèrva". *Nahi dut* — "voi".'
+  explanation: '*Erreserba egin* — "hèr ua resèrva". *Nahi dut* — "vòi".'
 - id: ex-jat1-fb1
   type: fill-in-blank
   prompt: 'Eth cambrèr demane: "A nòm de qui?" = "___ izenean?"'
@@ -117,9 +117,9 @@ Per telefòn o presenciaument, i a un guion quasi fix:
 
 > — *Egun on! "Kutixi" jatetxea al da?* — Ei eth restaurant "Kutixi"?
 >
-> — *Bai, hala da. Zer nahi duzu?* — Òc. Qué desire?
+> — *Bai, hala da. Zer nahi duzu?* — Òc. Qué desiratz?
 >
-> — *Erreserba bat egin nahi dut, bihar gauerako.* — Voi hèr ua resèrva, entara net de deman.
+> — *Erreserba bat egin nahi dut, bihar gauerako.* — Vòi hèr ua resèrva, entara net de deman.
 >
 > — *Zenbat lagunentzat?* — Entà quantes persones?
 >
@@ -140,4 +140,4 @@ Per telefòn o presenciaument, i a un guion quasi fix:
 - **Hemen daukazue.** — Ací ac avetz.
 - **Karta nahi duzue?** — Voletz era carta?
 
-> **Nòta culturau:** es **elkarteak** o societats gastronomiques son espacis tipics d'Euskal Herria a on eth menjar eth prepare e netege eth madeish grop de sòcis. Non foncionen coma restaurants publics, mès que conven saber qu'existen pr'amor que sentiràs eth mot fòrça soent.
+> **Nòta culturau:** es **elkarteak** o societats gastronomiques son espacis tipics d'Euskal Herria a on eth menjar lo prepare e netege eth madeish grop de sòcis. Non foncionen coma restaurants publics, mès que conven saber qu'existen pr'amor que sentiràs eth mot fòrça soent.

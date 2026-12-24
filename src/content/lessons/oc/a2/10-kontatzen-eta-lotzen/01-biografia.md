@@ -17,7 +17,7 @@ exercises:
     - "En 1990 demorèri en Vitòria"
     - "Neishegui en 1990 en Vitòria"
     - "Me mudèri a Vitòria en 1990"
-    - "Trabalhèri en Vitòria enquiath 1990"
+    - "Trabalhèri en Vitòria enquia 1990"
   answer: 1
   explanation: "*Jaio* = néisher: jaio nintzen = neishegui. Damb er an en inesiu: 1990**ean** (en 1990; *hamar* acabe en consonanta: compare damb 1982**an**)."
 - id: ex-a2-ko1-mc2
@@ -72,7 +72,7 @@ exercises:
   - eu: garai hartan
     es: en aquera epòca
   - eu: urte askoan
-    es: penden fòrça ans
+    es: pendent fòrça ans
 - id: ex-a2-ko1-mp
   type: match-pairs
   pairs:
@@ -92,7 +92,7 @@ exercises:
 
 Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva reina deth tòn passat: **explicar ua vida sancera**, era tua o era de quinsevolha. Ei ER exercici classic d'examen A2 e, ath madeish temps, era melhor manèra de conéisher a quauquarrés.
 
-## Es hitos d'ua vida
+## Es momens clau d'ua vida
 
 | Aranés | Basc |
 |---|---|
@@ -117,11 +117,11 @@ Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva
 >
 > ***Urte askoan** irakasle ibili zen.* — Pendent fòrça ans trabalhèc de mèstra.
 
-## Ua biografia redona (modèu d'examen)
+## Ua biografia redona (modèl d'examen)
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Fixa-te en equip complet: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden / zegoen* (descripcions)… **Tot eth passat der A2 en un paragraf.**
+Fixa-te en er equip complet: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden / zegoen* (descripcions)… **Tot eth passat der A2 en un paragraf.**
 
 ## Eth tòn torn: er esquelet
 

@@ -14,9 +14,9 @@ exercises:
   type: multiple-choice
   prompt: '"Partida irabazi dugu!" — cossí a anat?'
   options:
-  - Avetz perdut
-  - Avetz empatat
-  - Avetz guanhat
+  - Auetz perdut
+  - Auetz empatat
+  - Auetz guanhat
   - S'a anullat
   answer: 2
   explanation: '*Irabazi* = guanhar; eth sòn rivau etèrn, *galdu* = pèrder. Empatar ei *berdindu*.'
@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Dusau parçan dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Euskal Herria açò includís espòrts que non veirès en cap aute lòc deth mon.
+Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Euskal Herria açò includís espòrts que non veiràs en cap aute lòc deth mon.
 
 ## Espòrts de tostemp
 
@@ -117,7 +117,7 @@ Dusau parçan dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Eu
 
 ## Practicar: es vèrbs
 
-> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Hèsqui espòrt: m'entreni dus còps per setmana e es dimenges corrí.
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Hèi espòrt: m'entreni dus còps per setmana e es dimenges corri.
 >
 > ***Igeri badakizu**?* — Sabs nadar? (abilitats damb *jakin*: *igeri dakit*, *dantzan dakit*…)
 >

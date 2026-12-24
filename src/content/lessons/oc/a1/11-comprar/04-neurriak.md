@@ -5,7 +5,7 @@ code: 04-neurriak
 unit: 11-comprar
 level: a1
 order: 4
-title: Quantitats e mesuras (neurriak)
+title: Quantitats e mesures (neurriak)
 estimatedMinutes: 10
 covers:
 - quantities-units
@@ -20,7 +20,7 @@ exercises:
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'En basc era quantitat va **abans** e eth produsit va sense article: *kilo bat sagar*.'
+  explanation: 'En basc era quantitat va **abans** e eth producte va sense article: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
   prompt: '"Ua dotzena d''ueus" se ditz…'
@@ -30,16 +30,16 @@ exercises:
   - Dozena bat arrautza
   - Dozena arrautzak
   answer: 2
-  explanation: '"*Dozena bat*" seguís eth madeish patron qu''*kilo bat*: quantitat + produsit sense article.'
+  explanation: '"*Dozena bat*" seguís eth madeish patron que *kilo bat*: quantitat + producte sense article.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Mieg quilò de tomata" = kilo ___ tomate.'
+  prompt: '"Miei quilò de tomata" = kilo ___ tomate.'
   answers:
   - erdi
-  explanation: '*Kilo erdi* — "mieg quilò". *Erdi* (mieg) va **DARRÈR** dera unitat, ath revèrs qu''en aranés.'
+  explanation: '*Kilo erdi* — "miei quilò". *Erdi* (miei) va **DARRÈR** dera unitat, ath revèrs qu''en aranés.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Mès" en basc (entà demanar un shinhau mès ena botica) = ___.'
+  prompt: '"Mès" en basc (entà demanar un shinhau mès ena botiga) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -50,7 +50,7 @@ exercises:
   - eu: kilo bat
     es: un quilò
   - eu: kilo erdi
-    es: mieg quilò
+    es: miei quilò
   - eu: bi kilo
     es: dus quilòs
   - eu: 200 g (berrehun gramo)
@@ -58,7 +58,7 @@ exercises:
   - eu: litro bat
     es: un litre
   - eu: litro erdi
-    es: mieg litre
+    es: miei litre
   - eu: dozena bat
     es: ua dotzena
   - eu: pakete bat
@@ -81,24 +81,24 @@ Saber demanar quantitats concrètes ei era diferéncia entre "ua poma" e "un qui
 
 ## Eth patron basic
 
-> **QUANTITAT + PRODUSIT (sense article)**
+> **QUANTITAT + PRODUCTE (sense article)**
 
 | Basc | Aranés |
 |---|---|
 | *kilo bat sagar* | un quilò de pomes |
 | *bi kilo tomate* | dus quilòs de tomata |
-| *kilo erdi piper* | mieg quilò de pebres |
+| *kilo erdi piper* | miei quilò de pebres |
 | *200 g txorizo* | 200 grams de chorizo |
 | *litro bat ur* | un litre d'aigua |
-| *litro erdi esne* | mieg litre de lèt |
+| *litro erdi esne* | miei litre de lèt |
 | *dozena bat arrautza* | ua dotzena d'ueus |
 | *pakete bat makarroi* | un paquet de macarrons |
 | *botila bat ardo* | ua botelha de vin |
 | *lata bat tomate* | ua lata de tomata |
 
-> **Atencion:** eth produsit va **sense article** (*sagar*, non *sagarra*). Aquò s'apren damb era practica.
+> **Atencion:** eth producte va **sense article** (*sagar*, non *sagarra*). Aquò s'apren damb era practica.
 
-## Eth numèro abans, eth produsit darrèr
+## Eth numèro abans, eth producte darrèr
 
 Ei important er orde:
 
@@ -116,7 +116,7 @@ Ei important er orde:
 | *gutxi* | pòc |
 | *nahikoa* | pro |
 
-Exemples tipics ena frutaria:
+Exemples tipics ena fruteria:
 
 - *Gehiago, mesedez.* — Un shinhau mès, se vos platz.
 - *Hori da, nahikoa da.* — Aquò ei, ja n'i a pro.
@@ -128,4 +128,4 @@ Exemples tipics ena frutaria:
 - *Litro bat esne hartuko dut.* — M'emportarè un litre de lèt.
 - *Bi botila ur, mesedez.* — Dues botelhes d'aigua, se vos platz.
 
-> **Nòta culturau:** enes mercats (azoka) e es places tradicionaus se contunha de pesar tot "a uelh": demanes *kilo bat sagar* e eth venedor l'ajusta enquia balhar eth pes just. Ei abituau d'enténer *pixka bat gehiago, mesedez* mentre era balança puja.
+> **Nòta culturau:** enes mercats (azoka) e es places tradicionaus se contunha de pesar tot "a uelh": demanes *kilo bat sagar* e eth venedor l'ajusta enquia balhar eth pes just. Ei abituau d'enténer *pixka bat gehiago, mesedez* mentre era balança puje.
