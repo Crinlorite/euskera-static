@@ -30,7 +30,7 @@ curriculum:
 - id: partitive-rik
   title: اللاحقة -rik فالنفي مع مفعول غير معرّف
 - id: gustatzen-zait
-  title: '"Gustatzen zait/zaio" — فعل ديال العجب (مدخل لـ NOR-NORI)'
+  title: '"Gustatzen zait/zaio" — فعل ديال الإعجاب (مدخل لـ NOR-NORI)'
 - id: personal-pronouns
   title: الضمائر الشخصية (ni, hi, zu, hura, gu, zuek, haiek)
 - id: demonstratives
@@ -52,11 +52,11 @@ curriculum:
 - id: companions-rekin
   title: 'مع من: Norekin bizi zara? → X-(r)ekin'
 - id: nor-case
-  title: 'الحالة NOR (absolutivo): -A المفرد، -AK الجمع'
+  title: 'الحالة NOR (المطلق): -A المفرد، -AK الجمع'
 - id: nork-case
-  title: 'الحالة NORK (ergativo): -AK المفرد، -EK الجمع'
+  title: 'الحالة NORK (الفاعل المتعدي): -AK المفرد، -EK الجمع'
 - id: nori-case
-  title: 'الحالة NORI (dativo): -ARI المفرد، -EI الجمع'
+  title: 'الحالة NORI (المفعول غير المباشر): -ARI المفرد، -EI الجمع'
 - id: noren-case
   title: 'الملكية NOREN: -(r)en (Beñaten aita)'
 - id: locative-non
@@ -160,7 +160,7 @@ curriculum:
 - id: bill-payment
   title: الحساب وطرق الخلاص (Kontua, mesedez; Txartelaz ordain dezaket?)
 - id: weekly-planning
-  title: 'تنظيم السيمانة: الأجندة، المواعد والالتزامات (Bilera dut, X-rekin geratu)'
+  title: 'تنظيم السيمانة: الأجندة، المواعيد والالتزامات (Bilera dut, X-rekin geratu)'
 - id: future-koGo
   title: 'المستقبل القريب: ‎-ko/-go‎ + الفعل المساعد (joango naiz, ikusiko dut)'
 - id: time-when

@@ -113,7 +113,7 @@ export const TEXTOS = {
   bg: { antetitulo: 'От същото студио', antes: 'Още приложения от', despues: '', entradilla: 'Направени със същата грижа — за упражнения у дома.',
     apps: { aulixa: 'Викторина за началното училище (на английски или испански)' } },
   ary: { antetitulo: 'من نفس الستوديو', antes: 'تطبيقات أخرى من', despues: '', entradilla: 'مصاوبين بنفس العناية، باش تراجع فالدار.',
-    apps: { aulixa: 'كويز ديال المراجعة للابتدائي (بالنكليزية ولا بالإسبانية)' } },
+    apps: { aulixa: 'مراجعة الابتدائي (بالنكليزية ولا بالإسبانية)' } },
   wo: { antetitulo: 'Ci benn studio bi', antes: 'Yeneen aplikasooŋ yu', despues: '', entradilla: 'Defar nañu leen ci benn yoon bu baax, ngir seetati ci kër.',
     apps: { aulixa: 'Seetati bu ekol bu ndaw (ci angale walla ci espàñool)' } },
 };
