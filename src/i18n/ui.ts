@@ -1909,7 +1909,7 @@ const STRINGS: Record<LocaleCode, Partial<Record<StringKey, string>>> = {
     "app.title": "Descarga l'app",
     "site.name": "Eusquera",
     "site.tagline": "Deprendi eusquera, de baldre y pa toos.",
-    "site.description": "Cursu de eusquera dende cero, de baldre: niveles A1 y A2 completos, cada lleición n'eusquera y asturianu, con voz real y exercicios. Ensin cuentes nin anuncios.",
+    "site.description": "Cursu d'eusquera dende cero, de baldre: niveles A1 y A2 completos, cada lleición n'eusquera y asturianu, con voz real y exercicios. Ensin cuentes nin anuncios.",
     "hiz.title": "Hiztegia",
     "hiz.sub": "El vocabulariu del cursu, pallabra a pallabra",
     "hiz.lead": "Too vien de les lleiciones de Kaixo: nun hai nada inventao. Ta en beta, asina que si ves daqué raro, dinoslo.",
