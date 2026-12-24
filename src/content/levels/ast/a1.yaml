@@ -6,7 +6,7 @@ status: active
 beta: false
 curriculum:
 - id: greetings
-  title: Saldos y despidíes (kaixo, hepa, agur, gero arte)
+  title: Saludos y despidíes (kaixo, hepa, agur, gero arte)
 - id: courtesy
   title: Cortesía y aula (mesedez, eskerrik asko, ez horregatik, errepikatu)
 - id: introductions
@@ -142,7 +142,7 @@ curriculum:
 - id: daily-routine-third-person
   title: Rutina y oficiu d'otros (Bera medikua da, ospitalean lan egiten du)
 - id: bar-ordering
-  title: Pidire nel chigre (Kafe bat mesedez, Hartuko dut, Nahi duzu)
+  title: Pidir nel chigre (Kafe bat mesedez, Hartuko dut, Nahi duzu)
 - id: prices
   title: Precios y cantidaes (Zenbat balio du? X euro)
 - id: pintxos
