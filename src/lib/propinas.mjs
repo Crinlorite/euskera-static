@@ -156,7 +156,7 @@ export const TEXTOS = {
     texto: 'Kaixo este gratuită și va rămâne așa. Dacă vrei, poți lăsa un bacșiș: nu deblochează nimic.',
     pequena: 'Bacșiș mic', mediana: 'Bacșiș mediu', grande: 'Bacșiș mare',
     gracias: 'Eskerrik asko! Mulțumim pentru sprijin.',
-    pendiente: 'Plată în așteptare: se va finaliza când magazinul o confirmă.',
+    pendiente: 'Plată în așteptare: se va finaliza când magazinul o va confirma.',
     fallo: 'Plata nu a putut fi finalizată.',
     privacidad: '<strong>Bacșișuri „Susține Kaixo” (doar în aplicații):</strong> se plătesc prin achiziția integrată a magazinului de aplicații de pe dispozitivul tău, care gestionează plata. Kaixo nu vede și nu păstrează datele tale de plată, iar bacșișul nu deblochează nimic.',
   },
