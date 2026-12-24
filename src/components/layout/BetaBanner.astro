@@ -68,6 +68,9 @@ const isBeta = LANGUAGES[locale]?.status === 'beta';
   .bb-dismiss:hover { background: rgba(255, 255, 255, 0.18); }
   @media (max-width: 540px) {
     .beta-banner { font-size: 0.8rem; gap: var(--s-2); padding-inline: var(--s-3); }
-    .bb-link { font-size: 0.78rem; }
+    /* El enlace baja a su propia línea: al lado no cabe en todos los idiomas. */
+    .beta-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; row-gap: 2px; }
+    .bb-link { grid-area: 2 / 2; justify-self: start; white-space: normal; font-size: 0.78rem; }
+    .bb-dismiss { grid-area: 1 / 3 / span 2; }
   }
 </style>

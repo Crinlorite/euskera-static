@@ -234,7 +234,7 @@ const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), mi
   .unit-item { display: contents; }
   .unit-card {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: auto minmax(0, 1fr) auto;
     gap: var(--s-5);
     align-items: center;
     padding: var(--s-5) var(--s-6);
@@ -290,6 +290,8 @@ const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), mi
     font-size: 1.25rem;
     font-weight: 700;
     letter-spacing: -0.01em;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
   .unit-meta { color: var(--c-text-muted); font-size: 0.92rem; margin: 0; }
   /* Progreso de la unidad pegado a la meta (lo escribe UnitDots); oculto sin progreso. */

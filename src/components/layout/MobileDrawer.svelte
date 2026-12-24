@@ -104,6 +104,7 @@
     /* Sin margin auto: el botón de idioma de Header.astro empuja a los dos al
        final de la fila y la hamburguesa va pegada a él, no en mitad del hueco. */
     padding: var(--s-2);
+    flex-shrink: 0;
     color: var(--c-text);
   }
   @media (max-width: 768px) {

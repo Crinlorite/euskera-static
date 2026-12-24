@@ -289,7 +289,9 @@ const activo = activeNavHref(here, navItems.map((i) => i.href));
   /* Pantallas muy estrechas: acorta más el nombre para que nunca se desborde. */
   @media (max-width: 380px) {
     .lang-mobile .lang-name { max-inline-size: 7ch; }
-    .lang-mobile { padding-inline: var(--s-2); gap: var(--s-1); }
+    /* Si falta sitio encoge el nombre del idioma, nunca la hamburguesa. */
+    .row { gap: var(--s-3); }
+    .lang-mobile { min-inline-size: 0; padding-inline: var(--s-2); gap: var(--s-1); margin-inline-end: calc(var(--s-1) - var(--s-3)); }
   }
 </style>
 

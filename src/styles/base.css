@@ -229,3 +229,6 @@ input, textarea, select {
    se veía «.Alaia da (…)» y los paréntesis y comas junto al euskera saltaban de sitio. */
 [dir="rtl"] .lesson :is(em, strong, code) { unicode-bidi: plaintext; }
 [dir="rtl"] .explain :is(em, strong, code) { unicode-bidi: plaintext; }
+
+/* Títulos de una sola palabra larga (Datenschutzerklärung) en pantallas estrechas. */
+.prose h1 { overflow-wrap: break-word; hyphens: auto; }
