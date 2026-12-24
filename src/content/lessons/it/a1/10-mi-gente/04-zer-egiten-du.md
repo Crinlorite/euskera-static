@@ -115,7 +115,7 @@ Il suffisso **`-(e)an`** ("in") lo conosci già dall'unità sul quartiere e sull
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (ufficio) | *bulego**an** lan egiten du* |
 | denda (negozio) | *denda**n** lan egiten du* |
-| euskaltegia (accademia di euskera) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (accademia di basco) | *euskaltegi**an** lan egiten du* |
 | etxean (a casa) | *etxean lan egiten du* |
 
 > Ricorda: se la parola finisce in `-a` organica (tabern**a**), si mantiene → *tabernan*. Se finisce in consonante (Madril), si intercala `-e-` → *Madrilen*.
@@ -130,7 +130,7 @@ Combinare professione e luogo è ciò che dà coerenza alla presentazione di un 
 
 ## Stato civile (vocabolario utile)
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *ezkonduta dago* | è sposato/a |
 | *ezkongabea da* | è single |

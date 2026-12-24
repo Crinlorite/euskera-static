@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — sport, dal frontone al fiume
+title: Kirolak — sport, dal frontone all'estuario
 estimatedMinutes: 13
 covers:
 - a2-sports

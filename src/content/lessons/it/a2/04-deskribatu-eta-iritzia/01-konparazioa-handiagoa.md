@@ -74,11 +74,11 @@ exercises:
   - eu: gutxiago
     es: meno
   - eu: hobea
-    es: meglio
+    es: migliore
   - eu: okerragoa
-    es: peggio
+    es: peggiore
   - eu: azkarragoa
-    es: più velocemente
+    es: più veloce
 ---
 
 Confrontare è uno degli atti più quotidiani del linguaggio: *questo è più grande di quello*, *io sono più basso di te*, *la frittata è più buona di ieri*. In basco la formula è molto regolare e, una volta che la padroneggi, apre un sacco di frasi nuove.
@@ -87,7 +87,7 @@ Confrontare è uno degli atti più quotidiani del linguaggio: *questo è più gr
 
 > **X baino Y-AGO(A)**
 
-- **baino** equivale a "che" e va proprio dopo il secondo termine del confronto (X): *Olatz **baino** altuagoa* = più alto di Olatz.
+- **baino** equivale a "di" (o "che") e va proprio dopo il secondo termine del confronto (X): *Olatz **baino** altuagoa* = più alto di Olatz.
 - **-ago** si aggiunge all'aggettivo o all'avverbio (come il "-er" inglese o il marcatore del comparativo in italiano).
 - Se accompagna un sostantivo determinato, l'aggettivo prende la sua **-a** abituale: *altuago**a***.
 

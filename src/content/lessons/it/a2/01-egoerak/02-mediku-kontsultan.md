@@ -65,7 +65,7 @@ exercises:
   - eu: Hartu hau
     es: Prendi questo
   - eu: Itzuli astebete barru
-    es: Torni tra una settimana
+    es: Torna tra una settimana
   - eu: Atseden hartu
     es: Riposare
 ---
@@ -86,7 +86,7 @@ Varianti:
 
 Per indicare "ogni + unità di tempo", il basco aggiunge al sostantivo di tempo il suffisso **-ero** (**-ro** se finisce in *-a*, *-e* o *-i*). Se c'è un numero davanti non si usa il suffisso: si dice *X orduan behin* ("una volta ogni X ore"):
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Ogni ora | *orduero* |
 | Ogni due ore | *bi orduan behin* |
@@ -111,7 +111,7 @@ Le indicazioni del medico di solito includono queste formule:
 
 Per rispondere a come ti senti:
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Sto meglio | *Hobeto nago* |
 | Sto peggio | *Okerrago nago* |
@@ -137,7 +137,7 @@ Per rispondere a come ti senti:
 ## Frasi chiave da memorizzare
 
 - *Hitzordua eskatu nahi dut.* — Voglio chiedere un appuntamento.
-- *Min handia daukat hemen.* — Ho molto dolore qui.
+- *Min handia daukat hemen.* — Mi fa molto male qui.
 - *Duela bi egun hasi zen.* — È iniziato due giorni fa.
 - *Errezeta emango dizut.* — Le do una ricetta.
 - *Errezetarik gabe saltzen al duzue?* — Lo vendete senza ricetta?

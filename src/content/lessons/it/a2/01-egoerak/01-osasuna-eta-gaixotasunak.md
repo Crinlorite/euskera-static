@@ -114,13 +114,13 @@ In basco ci sono diverse forme comuni:
 
 Come nell'A1, i sintomi si costruiscono con *eduki* (avere):
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Ho la febbre | *Sukarra **daukat*** |
 | Ho la tosse | *Eztula **daukat*** |
 | Ho il raffreddore | *Katarroa **daukat*** |
 | Ho l'influenza | *Gripea **daukat*** |
-| Ho le vertigini | *Zorabiatuta nago* |
+| Mi gira la testa / sono stordito/a | *Zorabiatuta nago* |
 | Ho la nausea | *Goragalea **daukat*** |
 
 ## Dolore: *mina*
@@ -129,7 +129,7 @@ Il **dolore** è un sostantivo in basco (*mina*) e si combina con la parte del c
 
 > **parte del corpo + -ko + mina + daukat**
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Ho mal di testa | *Buruko mina daukat* |
 | Ho mal di gola | *Eztarriko mina daukat* |
@@ -144,7 +144,7 @@ Un'altra forma molto comune, soprattutto quando qualcosa ti fa male "proprio ade
 
 ## In ambulatorio
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Cosa ti succede? / Che cos'hai? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Da quando? | *Noiztik?* |
@@ -155,7 +155,7 @@ Un'altra forma molto comune, soprattutto quando qualcosa ti fa male "proprio ade
 
 ## Professionisti e luoghi
 
-| Luogo / Persona | Euskera |
+| Luogo / Persona | Basco |
 |---|---|
 | L'ambulatorio | *anbulatorioa* |
 | L'ospedale | *ospitalea* |
@@ -164,7 +164,7 @@ Un'altra forma molto comune, soprattutto quando qualcosa ti fa male "proprio ade
 | L'infermiera | *erizaina* |
 | Il farmacista | *botikaria* |
 | La farmacia | *botika* / *farmazia* |
-| Appuntamento | *aurretiazko hitzordua* |
+| Appuntamento anticipato / prenotazione | *aurretiazko hitzordua* |
 
 ## Mini-dialogo
 

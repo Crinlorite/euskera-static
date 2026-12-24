@@ -40,7 +40,7 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'Dalle due in poi, le ore in basco vanno al plurale: "bostak dira" (letteralmente: "sono le cinque").'
+  explanation: 'Dalle due in poi, le ore in basco vanno al plurale: "bostak dira" (letteralmente: "sono le cinque", con "cinque" al plurale).'
 - id: ex-01-zod-fb1
   type: fill-in-blank
   prompt: Sono le otto = Zortziak ___.
@@ -80,7 +80,7 @@ exercises:
     es: ora
 ---
 
-In basco l'ora si costruisce con il verbo **izan** (essere) e, tranne nel caso di "l'una", l'ora va sempre **al plurale**. Letteralmente: *"sono le cinque"*, *"sono le otto"*. All'inizio suona strano, ma lo schema è molto regolare.
+In basco l'ora si costruisce con il verbo **izan** (essere) e, tranne nel caso di "l'una", l'ora va sempre **al plurale**. Letteralmente: *"sono le cinque"*, *"sono le otto"* (con il numero stesso al plurale). All'inizio suona strano, ma lo schema è molto regolare.
 
 ## La domanda
 
@@ -114,7 +114,7 @@ Per chiedere l'ora si usa **Zer ordu da?** ("che ore sono?").
 
 ## Il suffisso `-ak`
 
-Da dove viene questo **-ak** finale? È il plurale basco (l'hai visto in *gurasoak*, *aitona-amonak*). Anche qui: *bost* (cinque) → *bostak* ("le cinque") + *dira* ("sono").
+Da dove viene questo **-ak** finale? È il plurale basco (l'hai visto in *gurasoak*, *aitona-amonak*). Anche qui: *bost* (cinque) → *bostak* ("le cinque", al plurale) + *dira* ("sono").
 
 > **Nota:** molte persone indicano l'ora usando il formato a 12 ore, proprio come in italiano. Per distinguere tra mattina e pomeriggio/sera, basta aggiungere *goizeko* (della mattina) o *arratsaldeko* (del pomeriggio/della sera) prima dell'ora: *goizeko zortziak* (le otto di mattina). Lo vedremo nella lezione 3.
 

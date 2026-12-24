@@ -16,8 +16,8 @@ exercises:
     - { eu: "aitona", es: "nonno" }
     - { eu: "amona", es: "nonna" }
     - { eu: "aitona-amonak", es: "i nonni" }
-    - { eu: "biloba", es: "nipote (m/f)" }
-    - { eu: "bilobak", es: "i nipoti" }
+    - { eu: "biloba", es: "nipote di nonno/a (m/f)" }
+    - { eu: "bilobak", es: "i nipoti (di nonno/a)" }
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "I miei nonni = nire ___."
@@ -32,20 +32,20 @@ exercises:
   - il cugino
   - il suocero
   answer: 1
-  explanation: '"Biloba" significa nipote (maschile/femminile). Non ha una marca di genere.'
+  explanation: '"Biloba" significa nipote di nonno/a (maschile/femminile). Non ha una marca di genere.'
 ---
 
 I nonni in basco sono **aitona** (nonno) e **amona** (nonna). Al plurale, si preferisce la forma combinata **aitona-amonak**, che significa "nonni" (entrambi insieme). Vedrai anche *aiton-amonak*, la forma tradizionale; il dizionario di Euskaltzaindia dà *aitona-amonak*.
 
 ## Vocabolario
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *aitona* | nonno |
 | *amona* | nonna |
 | *aitona-amonak* | i nonni (entrambi) |
-| *biloba* | nipote (maschile/femminile) |
-| *bilobak* | i nipoti |
+| *biloba* | nipote di nonno/a (maschile/femminile) |
+| *bilobak* | i nipoti (di nonno/a) |
 
 ## Il modello "X-Y-ak"
 

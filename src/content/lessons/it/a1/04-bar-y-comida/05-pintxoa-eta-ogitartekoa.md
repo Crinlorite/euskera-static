@@ -78,7 +78,7 @@ La grande cultura dei bar baschi ruota attorno a tre formati principali: il **pi
 
 ## I tre formati
 
-| Euskera | Italiano | Dimensione |
+| Basco | Italiano | Dimensione |
 |---|---|---|
 | *pintxoa* | stuzzichino / tapa | piccolo, da bancone |
 | *ogitartekoa* | panino imbottito | medio, nel pane |
@@ -91,7 +91,7 @@ La grande cultura dei bar baschi ruota attorno a tre formati principali: il **pi
 
 Queste sono le farciture più comuni che vedrai sulla lavagna di un bar:
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *tortilla* | frittata (di patate) |
 | *txistorra* | txistorra |
@@ -123,7 +123,7 @@ La formula è: **descrittore + formato + bat (mesedez)**. Il descrittore (l'ingr
 - **eta...** — e... (per aggiungere):
   - *Tortilla pintxoa **eta** ardo beltz bat* — uno stuzzichino di frittata e un vino rosso
 
-## A tavola con la comitiva
+## A tavola con la compagnia
 
 > — *Zer hartuko dugu?* — Cosa prendiamo?
 >

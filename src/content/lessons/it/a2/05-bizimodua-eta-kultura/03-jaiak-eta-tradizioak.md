@@ -79,17 +79,17 @@ Questa lezione ti fornisce gli strumenti per parlare di **feste e usanze** e per
 | Data | Festa | Italiano breve |
 |---|---|---|
 | 23 giugno | *San Joan sua* | Falò di San Giovanni |
-| 31 dicembre | *Urtezahar* | Capodanno |
+| 31 dicembre | *Urtezahar* | Vigilia di Capodanno (San Silvestro) |
 | 24 dicembre | *Olentzero* | Personaggio carbonaio che porta regali |
 | Febbraio / marzo | *Inauteriak / Aratusteak* | Carnevali |
-| 5 febbraio | *Santa Agata* (popular: *Santa Ageda*) | Canti tradizionali di casa in casa |
+| 5 febbraio | *Santa Agata* (popolare: *Santa Ageda*) | Canti tradizionali di casa in casa |
 | Ogni due anni | *Korrika* | Corsa popolare a favore della lingua basca |
 | Agosto | *Aste Nagusia* | Settimana Grande di Bilbao |
 | Locale (ogni paese) | *Herriko jaiak* | Feste di paese |
 
 ## Vocabolario delle feste
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Festa | *jaia* |
 | Celebrazione | *ospakizuna* |
@@ -105,7 +105,7 @@ Questa lezione ti fornisce gli strumenti per parlare di **feste e usanze** e per
 
 ## Personaggi ed elementi della cultura basca
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Bertsolari (improvvisatore di versi) | *bertsolaria* |
 | Trikitilari (suonatore di organetto) | *trikitilaria* |
@@ -115,13 +115,13 @@ Questa lezione ti fornisce gli strumenti per parlare di **feste e usanze** e per
 | Aizkolari (tagliatore di tronchi) | *aizkolaria* |
 | Harri-jasotzaile (sollevatore di pietre) | *harri-jasotzailea* |
 
-> **Nota culturale:** i *herri-kirolak* (sport rurale) sono tipici delle feste: sollevare pietre, tagliare tronchi con l'ascia, regate di traineras, sokatira (tiro alla fune). Sono un segno d'identità basca e compaiono in qualsiasi programma di festa di paese.
+> **Nota culturale:** gli *herri-kirolak* (sport rurale) sono tipici delle feste: sollevare pietre, tagliare tronchi con l'ascia, regate di traineras, sokatira (tiro alla fune). Sono un segno d'identità basca e compaiono in qualsiasi programma di festa di paese.
 
 ## Confrontare prima e adesso: *lehen / orain*
 
 Il confronto culturale passa attraverso queste due parole:
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Prima | *lehen* |
 | Adesso | *orain* |
@@ -136,7 +136,7 @@ Il confronto culturale passa attraverso queste due parole:
 
 ## Confrontare luoghi: *bai... bai...*, *baita... ere*
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Sia in X che in Y | *Bai X-(e)an, bai Y-(e)an* |
 | Anche in X | *X-(e)an ere bai* |
@@ -171,7 +171,7 @@ Struttura utile:
 
 ## Strutture utili per confrontare culture
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Invece, qui... | *Hemen, aldiz, ...* |
 | Come in X | *X-(e)n bezala* |

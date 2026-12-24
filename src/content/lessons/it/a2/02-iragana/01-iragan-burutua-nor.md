@@ -39,7 +39,7 @@ exercises:
   explanation: Passato di "izan" per "gu" (noi) = *ginen*.
 - id: ex-a2-ir1-fb2
   type: fill-in-blank
-  prompt: Ieri notte siamo stati al cinema = Bart zinean egon ___ .
+  prompt: Ieri sera siamo stati al cinema = Bart zinean egon ___ .
   answers:
   - ginen
   explanation: '*Egon ginen* = siamo stati.'
@@ -67,7 +67,7 @@ exercises:
   - eu: atzo
     es: ieri
   - eu: bart
-    es: ieri notte
+    es: ieri sera / ieri notte
   - eu: joan den astean
     es: la settimana scorsa
   - eu: duela bi urte
@@ -91,7 +91,7 @@ exercises:
     es: Un anno fa
 ---
 
-Conosci già il **passato recente** (*joan naiz*, *jan dut*) dall'A1. In A2 fai un passo decisivo: il **passato completo** (*iragan burutua*). È l'equivalente di "fui / stetti / feci / dissi" che usi per narrare fatti conclusi, lontani o già distanti nel tempo.
+Conosci già il **passato prossimo** (*joan naiz*, *jan dut*) dall'A1. In A2 fai un passo decisivo: il **passato completo** (*iragan burutua*). È l'equivalente di "fui / stetti / feci / dissi" che usi per narrare fatti conclusi, lontani o già distanti nel tempo.
 
 Questa prima lezione si concentra sui verbi NOR: **izan** e **egon** al passato. Attenzione: *nintzen, zinen, zen…* è anche l'ausiliare con cui si forma il passato completo dei verbi NOR: **participio + nintzen** (*joan nintzen* = sono andato, *etorri zen* = è venuto, *egon ginen* = siamo stati).
 
@@ -134,10 +134,10 @@ Come al presente, al passato mantieni la distinzione tra:
 
 Per far sì che la frase suoni come un passato concluso, il basco usa marcatori temporali:
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Ieri | *Atzo* |
-| Ieri notte | *Bart* |
+| Ieri sera / ieri notte | *Bart* |
 | L'altro ieri | *Herenegun* |
 | La settimana scorsa | *Joan den astean* / *Aurreko astean* |
 | Il mese scorso | *Joan den hilean* |
@@ -155,7 +155,7 @@ Per far sì che la frase suoni come un passato concluso, il basco usa marcatori 
 >
 > *Duela hamar urte ikaskideak **ginen**.* — Dieci anni fa eravamo compagni di classe.
 >
-> *Bart kalean jende asko **zegoen**.* — Ieri notte c'era molta gente per strada.
+> *Bart kalean jende asko **zegoen**.* — Ieri sera c'era molta gente per strada.
 >
 > *Haurrak gu **ginen**, eta orain helduak gara.* — I bambini eravamo noi, e ora siamo adulti.
 

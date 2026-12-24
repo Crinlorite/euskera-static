@@ -5,7 +5,7 @@ code: 01-zer-egin-duzu-intro
 unit: 08-pasado-reciente
 level: a1
 order: 1
-title: Cosa hai fatto oggi? — il passato recente
+title: Cosa hai fatto oggi? — il passato prossimo
 estimatedMinutes: 10
 covers:
 - participle-form
@@ -27,11 +27,11 @@ exercises:
   prompt: 'Confronta: "egunero gosaltzen dut" vs "gaur gosaldu dut". Qual è la differenza?'
   options:
   - La prima è presente, la seconda è futuro
-  - La prima è abituale (faccio colazione ogni giorno), la seconda è passato recente (ho fatto colazione oggi)
+  - La prima è abituale (faccio colazione ogni giorno), la seconda è passato prossimo (ho fatto colazione oggi)
   - La seconda non è corretta
   - Entrambe significano la stessa cosa
   answer: 1
-  explanation: 'È il punto chiave: il participio + ausiliare SENZA -tzen è il passato recente. Con -tzen è l''abituale.'
+  explanation: 'È il punto chiave: il participio + ausiliare SENZA -tzen è il passato prossimo. Con -tzen è l''abituale.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: Ho mangiato = jan ___ (ausiliare per "io + oggetto").
@@ -75,15 +75,15 @@ exercises:
     es: mi sono svegliato
 ---
 
-In basco, per raccontare ciò che hai fatto da poco — soprattutto oggi — si usa l'**orainaldi burutua** (letteralmente "presente perfetto"), che equivale al *ho mangiato / sono andato* dell'italiano. È ciò che si conosce come **passato recente**.
+In basco, per raccontare ciò che hai fatto da poco — soprattutto oggi — si usa l'**orainaldi burutua** (letteralmente "presente perfetto"), che equivale al *ho mangiato / sono andato* dell'italiano. È ciò che si conosce come **passato prossimo**.
 
 ## La formula è molto semplice
 
-> **Partizipioa + ausiliare (izan o ukan)**
+> **Participio + ausiliare (izan o ukan)**
 
 Rispetto all'aspetto abituale che hai visto nell'unità precedente, l'unica cosa che cambia è che il verbo va **senza -tzen / -ten**:
 
-| Abituale | Passato recente | Italiano |
+| Abituale | Passato prossimo | Italiano |
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | faccio colazione → ho fatto colazione |
 | *jaten dut* | **jan dut** | mangio → ho mangiato |

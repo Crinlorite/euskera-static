@@ -50,7 +50,7 @@ exercises:
   - eu: hazi
     es: crescere
   - eu: ikasketak egin
-    es: studiare (fare studi)
+    es: studiare (fare degli studi)
   - eu: lanean hasi
     es: iniziare a lavorare
   - eu: ezkondu
@@ -85,7 +85,7 @@ exercises:
   - eu: 1984an ezkondu ziren
     es: Si sono sposati nel 1984
   - eu: Hiru seme-alaba izan zituzten
-    es: Ebbero tre figli
+    es: Hanno avuto tre figli
   - eu: 2020an erretiroa hartu zuen
     es: È andato/a in pensione nel 2020
 ---
@@ -99,7 +99,7 @@ Ultima unità del livello — quella in cui **tirare le somme**. Iniziamo con la
 | Nascere | *jaio* (jaio nintzen/zen) |
 | Crescere | *hazi* |
 | Andare a scuola | *eskolara joan* |
-| Studiare (fare studi) | *ikasketak egin* |
+| Studiare (fare degli studi) | *ikasketak egin* |
 | Iniziare a lavorare | *lanean hasi* |
 | Sposarsi | *ezkondu* |
 | Avere figli | *seme-alabak izan* |

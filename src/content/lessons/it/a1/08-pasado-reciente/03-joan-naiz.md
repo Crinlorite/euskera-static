@@ -110,7 +110,7 @@ Questa è **la regola fondamentale** del basco e la difficoltà principale di qu
 
 ## Verbi intransitivi di base
 
-| Partizipioa | Io (sono... / mi sono...) | Italiano |
+| Participio | Io (sono... / mi sono...) | Italiano |
 |---|---|---|
 | *joan* | **joan naiz** | sono andato/a |
 | *etorri* | **etorri naiz** | sono venuto/a |

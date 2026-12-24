@@ -74,7 +74,7 @@ exercises:
   - eu: bete
     es: compilare
   - eu: epea
-    es: la scadenza
+    es: il termine / la scadenza
   - eu: leihatila
     es: lo sportello
   - eu: fotokopia
@@ -115,7 +115,7 @@ Il boss finale della vita adulta: **la burocrazia**. Respira: con dieci parole s
 | La richiesta / il modulo | *eskabidea* |
 | Compilare | *bete* |
 | L'appuntamento / il turno | *hitzordua / txanda* |
-| La scadenza | *epea* |
+| Il termine / la scadenza | *epea* |
 | Lo sportello | *leihatila* |
 
 ## Chiedere un appuntamento (il rito moderno)

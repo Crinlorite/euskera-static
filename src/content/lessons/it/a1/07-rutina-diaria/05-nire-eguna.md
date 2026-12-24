@@ -135,7 +135,7 @@ Segui questo modello con le tue informazioni reali. È il modo migliore per fiss
 
 ## Frasi utili per collegare
 
-- *Lehenengo* — prima
+- *Lehenengo* — per prima cosa / prima
 - *Gero / Ondoren* — poi, dopo
 - *Eta gero* — e poi
 - *Azkenik* — infine
@@ -144,4 +144,4 @@ Segui questo modello con le tue informazioni reali. È il modo migliore per fiss
 - *Beti* — sempre
 - *Inoiz ez* — mai
 
-> **Nota culturale:** nei Paesi Baschi molte persone pranzano (*bazkaldu*) tra le 14:00 e le 15:00 e cenano (*afaldu*) abbastanza tardi, verso le 21:00-22:00. L'*hamaiketakoa* — lo spuntino delle undici di mattina, di solito un *pintxo* o un panino — è un'istituzione. Se sei con un gruppo di amici e alle 11 qualcuno dice *hamaiketakoa egitera goaz*, sai già cosa ti aspetta.
+> **Nota culturale:** nei Paesi Baschi molte persone pranzano (*bazkaldu*) tra le 14:00 e le 15:00 e cenano (*afaldu*) abbastanza tardi, verso le 21:00-22:00. L'*hamaiketakoa* — lo spuntino delle undici di mattina, di solito un *pintxo* o un panino — è un'istituzione. Se sei con una compagnia di amici e alle 11 qualcuno dice *hamaiketakoa egitera goaz*, sai già cosa ti aspetta.

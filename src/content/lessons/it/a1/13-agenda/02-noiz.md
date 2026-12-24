@@ -108,7 +108,7 @@ Tre parole brevi (*atzo, gaur, bihar*) e *etzi* — con queste risolvi quasi ogn
 
 ## `Datorren` (che viene)
 
-Per parlare de "la prossima settimana", "il prossimo mese" si usa **datorren** + nome:
+Per parlare di "la prossima settimana", "il prossimo mese" si usa **datorren** + nome:
 
 | Basco | Italiano |
 |---|---|
@@ -154,4 +154,4 @@ Per "questa settimana", "questo fine settimana":
 - *Datorren astean lan asko izango dut.* — La settimana prossima avrò molto lavoro.
 - *Asteburu honetan ez dut planik.* — Questo fine settimana non ho programmi.
 
-> **Nota culturale:** in basco "mattina" come momento della giornata è *goiza* e "domani" come giorno seguente è *bihar*. La frase *bihar goizean* ("domattina") li unisce. Nelle prime conversazioni è molto frequente sbagliare questa sfumatura, quindi conviene fissarla fin dall'inizio.
+> **Nota culturale:** in basco "mattina" come momento della giornata è *goiza* e "domani" come giorno seguente è *bihar*. La frase *bihar goizean* ("domattina") li unisce. Conviene fissare bene la differenza fin dall'inizio (alcune lingue, come lo spagnolo, usano la stessa parola per entrambi i significati).

@@ -95,7 +95,7 @@ Dal paesaggio ai suoi abitanti: **gli animali** — quelli di casa, quelli del c
 
 ## A casa
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Il cane | *txakurra* |
 | Il gatto | *katua* |
@@ -106,7 +106,7 @@ Dal paesaggio ai suoi abitanti: **gli animali** — quelli di casa, quelli del c
 
 ## Nel casolare (baserria)
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | La mucca | *behia* |
 | La pecora / l'agnello | *ardia / arkumea* |
@@ -119,7 +119,7 @@ Dal paesaggio ai suoi abitanti: **gli animali** — quelli di casa, quelli del c
 
 ## Nel bosco e nel cielo
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Il cinghiale | *basurdea* |
 | La volpe | *azeria* |

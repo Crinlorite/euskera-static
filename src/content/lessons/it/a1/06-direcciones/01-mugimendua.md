@@ -151,12 +151,12 @@ Tre verbi fondamentali appariranno in continuazione: **joan** (andare), **etorri
 
 ## Altri verbi di movimento utili
 
-| Euskera | Italiano | Esempio |
+| Basco | Italiano | Esempio |
 |---|---|---|
 | *sartu* | entrare | *Tabernan sartu naiz.* — Sono entrato/a al bar. |
 | *irten* | uscire | *Etxetik irten naiz.* — Sono uscito/a di casa. |
 | *igo* | salire | *Eskailerak igo ditut.* — Ho salito le scale. |
-| *jaitsi* | scendere | *Aldapa jaitsi dut.* — Ho sceso la discesa. |
+| *jaitsi* | scendere | *Aldapa jaitsi dut.* — Ho sceso il pendio. |
 | *iritsi / heldu* | arrivare | *Iruñera iritsi naiz.* — Sono arrivato/a a Pamplona. |
 
 ## Perché sono importanti le forme sintetiche

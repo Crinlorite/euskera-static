@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: Gaztetan + egunero + egiten nuen = imperfetto abituale. Oggi-passato recente / futuro / adesso sono le altre tre.
+  explanation: Gaztetan + egunero + egiten nuen = imperfetto abituale. Oggi-passato prossimo / futuro / adesso sono le altre tre.
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: RIPASSO · "Non so se il museo sarà aperto" = …
@@ -76,7 +76,7 @@ exercises:
   - eu: iritsi nintzenean
     es: quando sono arrivato/a
   - eu: bazkaldu ondoren
-    es: dopo aver mangiato
+    es: dopo aver pranzato
   - eu: ikasteko / ikastera
     es: per imparare / a imparare
   - eu: handiegia

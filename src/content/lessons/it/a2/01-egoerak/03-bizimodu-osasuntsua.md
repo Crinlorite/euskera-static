@@ -102,7 +102,7 @@ Parlare di **stile di vita** e **ambiente** è un blocco classico del livello A2
 
 ## Abitudini sane
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Fare sport | *kirola egin* |
 | Camminare / passeggiare | *paseatu* / *ibili* |
@@ -125,7 +125,7 @@ Parlare di **stile di vita** e **ambiente** è un blocco classico del livello A2
 
 Per dire "X volte" si usa la formula **numero + aldiz**:
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Una volta al giorno | *Egunean behin* |
 | Due volte a settimana | *Astean bi aldiz* / *birritan* |
@@ -137,7 +137,7 @@ Per dire "X volte" si usa la formula **numero + aldiz**:
 
 ## Ambiente — *ingurumena*
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Ambiente | *ingurumena* |
 | Natura | *natura* |
@@ -152,7 +152,7 @@ Per dire "X volte" si usa la formula **numero + aldiz**:
 
 ## I cassonetti
 
-| Colore abituale | Euskera | Per cosa |
+| Colore abituale | Basco | Per cosa |
 |---|---|---|
 | Blu | *edukiontzi urdina* | papera / carta |
 | Giallo | *edukiontzi horia* | plastikoa / plastica |
@@ -171,7 +171,7 @@ Per dire "X volte" si usa la formula **numero + aldiz**:
 
 ## Vita di quartiere
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Quartiere | *auzoa* |
 | Vicino/a | *bizilaguna* |

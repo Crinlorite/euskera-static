@@ -97,8 +97,8 @@ Prima di uscire, guardiamo il frigorifero (*hozkailua*) e la dispensa (*armairua
 
 Per chiedere se un negozio ha un prodotto, usa il **partitivo `-rik`**:
 
-- *Ogi**rik** baduzu?* — Hai il pane?
-- *Sagar**rik** ba al duzue?* — Avete le mele?
+- *Ogi**rik** baduzu?* — Hai del pane?
+- *Sagar**rik** ba al duzue?* — Avete delle mele?
 - *Esne**rik** behar al dugu?* — Abbiamo bisogno di latte?
 
 E per dire che NON c'è:

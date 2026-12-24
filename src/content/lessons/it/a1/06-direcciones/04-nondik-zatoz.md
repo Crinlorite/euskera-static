@@ -128,7 +128,7 @@ Si aggiunge al luogo di origine. Lo schema si adatta a seconda della terminazion
 |---|---|---|
 | -a (organica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocale senza -a finale (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonante (*Madril*, *lan*) | + etik; en nombres de lugar también + tik (+ dik tras -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonante (*Madril*, *lan*) | + etik; nei nomi di luogo anche + tik (+ dik dopo -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
 > Attenzione: nei nomi di luogo che finiscono in consonante esistono entrambe le varianti (*Madriletik* / *Madrildik*) ed entrambe sono corrette; la norma non ne preferisce nessuna. I nomi comuni ammettono solo `-etik` (*lanetik*), quindi quella forma non sbaglia mai.
 
@@ -185,4 +185,4 @@ Anche le tre distanze hanno la loro forma NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Anch'io vado al supermercato! Andiamo insieme.
 
-> **Errori tipici da evitare:** confondere *Bilbon* (a Bilbao) con *Bilbora* (a Bilbao) o *Bilbotik* (da Bilbao). E, all'interno di NONDIK, non dimenticare che dopo una vocale si usa `-tik` e dopo una consonante si intercala una `-e-` (nei nomi di luogo che finiscono in -n o -l si ammette anche `-dik`: *Madrildik*). Esercitati concatenando i tre suffissi con la stessa parola: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quando ti verrà automatico, ce l'avrai fatta.
+> **Errori tipici da evitare:** confondere *Bilbon* (a Bilbao, stato in luogo) con *Bilbora* (a Bilbao, moto a luogo) o *Bilbotik* (da Bilbao). E, all'interno di NONDIK, non dimenticare che dopo una vocale si usa `-tik` e dopo una consonante si intercala una `-e-` (nei nomi di luogo che finiscono in -n o -l si ammette anche `-dik`: *Madrildik*). Esercitati concatenando i tre suffissi con la stessa parola: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quando ti verrà automatico, ce l'avrai fatta.

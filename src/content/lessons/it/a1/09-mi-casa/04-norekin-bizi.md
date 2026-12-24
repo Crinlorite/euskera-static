@@ -65,7 +65,7 @@ exercises:
     - { eu: "nire pisua da", es: "è il mio appartamento (di proprietà)" }
 ---
 
-Una delle domande basilari per conoscere qualcuno è **Norekin bizi zara?** — "Con chi vivi?". La risposta usa il suffisso **`-(r)ekin`**, chiamato **sociativo**, che è il "con" di compagnia in euskera.
+Una delle domande basilari per conoscere qualcuno è **Norekin bizi zara?** — "Con chi vivi?". La risposta usa il suffisso **`-(r)ekin`**, chiamato **sociativo**, che è il "con" di compagnia in basco.
 
 ## Il suffisso `-rekin`
 

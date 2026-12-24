@@ -119,7 +119,7 @@ Per suonare un po' più naturali e meno "robotici", ci sono altri modi ugualment
   - *Ebakia hartuko dut.* — Prenderò un macchiato.
   - *Garagardo bat hartuko dut.* — Prenderò una birra.
 - **Niretzat...** — *Per me...* (quando si ordina in gruppo).
-  - *Niretzat kafe hutsa, mesedez.* — Per me un caffè liscio, per favore.
+  - *Niretzat kafe hutsa, mesedez.* — Per me un caffè nero, per favore.
 - **Nahi dut...** — *Voglio...* (più diretto, in alcuni contesti può suonare brusco; meglio *hartuko dut*).
 
 ## Offrire e accettare
@@ -157,4 +157,4 @@ In basco il tipico "senti / scusi" per richiamare l'attenzione è **Aizu!** (inf
 >
 > — *Ederki!* — Ottimo!
 
-> **Nota culturale:** in una taverna basca è normale ordinare al bancone, bere in piedi e parlare a voce alta. *Mesedez* e *eskerrik asko* sono basilari ma non obbligatori in ogni frase — a differenza dell'italiano, un "*ebakia*" secco non è considerato maleducato, a patto che il tono sia cordiale.
+> **Nota culturale:** in un bar basco è normale ordinare al bancone, bere in piedi e parlare a voce alta. *Mesedez* e *eskerrik asko* sono basilari ma non obbligatori in ogni frase — a differenza dell'italiano, un "*ebakia*" secco non è considerato maleducato, a patto che il tono sia cordiale.

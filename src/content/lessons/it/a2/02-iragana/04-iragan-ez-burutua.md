@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = leggevo; "irakurtzen nuen" = ho letto'
   - '"Irakurri nuen" è presente, "irakurtzen nuen" è passato'
   answer: 0
-  explanation: 'È l''opposizione chiave dell''A2: partizipioa = fatto puntuale; -tzen + ausiliare passato = abitudine o azione in corso.'
+  explanation: 'È l''opposizione chiave dell''A2: participio = fatto puntuale; -tzen + ausiliare passato = abitudine o azione in corso.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Da piccolo giocavo a calcio = Txikitan futbolean ___ nuen."
@@ -57,7 +57,7 @@ exercises:
   - eu: joaten ginen
     es: andavamo (abitualmente)
   - eu: irakasle nintzen
-    es: era professore
+    es: ero professore
   - eu: jaten ari nintzen
     es: stavo mangiando
   - eu: lanean ari ginen
@@ -132,7 +132,7 @@ Confronta presente vs imperfetto:
 
 | Tipo | Forma | Significato |
 |---|---|---|
-| Burutua (compiuto) | partizipioa + ausiliare passato | fatto puntuale, concluso |
+| Burutua (compiuto) | participio + ausiliare passato | fatto puntuale, concluso |
 | Ez-burutua (imperfetto) | -tzen + ausiliare passato | abitudine o azione in corso |
 
 Confronta:
@@ -185,6 +185,6 @@ Questi indicatori spingono la frase verso l'imperfetto/l'abitudine:
 
 1. **Verbo regolare + -tzen** funziona quasi sempre. Attenzione: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Questi si memorizzano nell'A1.
 2. **Non tradurre letteralmente "stavo essendo"**: in basco l'imperfetto copre buona parte degli usi del passato descrittivo, senza bisogno di aggiungere *ari*.
-3. **L'ausiliare è lo stesso** che con il *partizipio* (*nintzen, nuen*); l'unica cosa che cambia è la forma del verbo principale.
+3. **L'ausiliare è lo stesso** che con il *participio* (*nintzen, nuen*); l'unica cosa che cambia è la forma del verbo principale.
 
-> **Riepilogo pratico:** se la frase risponde a "cosa è successo?" → *partizipio + ausiliare* (burutua). Se risponde a "cosa facevi abitualmente?" o "com'era?" → *-tzen + ausiliare passato* (ez-burutua). Se risponde a "cosa stavi facendo in quel momento?" → *-tzen ari + izan passato* (puntukaria).
+> **Riepilogo pratico:** se la frase risponde a "cosa è successo?" → *participio + ausiliare* (burutua). Se risponde a "cosa facevi abitualmente?" o "com'era?" → *-tzen + ausiliare passato* (ez-burutua). Se risponde a "cosa stavi facendo in quel momento?" → *-tzen ari + izan passato* (puntukaria).

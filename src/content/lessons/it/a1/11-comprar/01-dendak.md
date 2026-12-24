@@ -126,4 +126,4 @@ Per andare in un negozio, usa il caso **NORA** con il suffisso `-ra` (destinazio
 - *Harategi**ra** joango naiz.* — Andrò in macelleria.
 - *Fruta-denda**ra** joaten naiz astero.* — Vado dal fruttivendolo ogni settimana.
 
-> **Nota culturale:** molte famiglie fanno ancora la spesa in modo separato: il pesce nella *arrandegia* del quartiere, il pane nell'*okindegia*, e solo il resto al supermercato. È comune sentire "*okindegira noa*" come espressione di routine.
+> **Nota culturale:** molte famiglie fanno ancora la spesa in modo separato: il pesce nell'*arrandegia* del quartiere, il pane nell'*okindegia*, e solo il resto al supermercato. È comune sentire "*okindegira noa*" come espressione di routine.

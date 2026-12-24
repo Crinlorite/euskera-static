@@ -47,7 +47,7 @@ exercises:
   - eu: beste
     es: tanto quanto
   - eu: zu bezain
-    es: alto/a come te
+    es: così... come te
   - eu: zuk adina
     es: tanto quanto te
   - eu: politena
@@ -110,10 +110,10 @@ Per "tanto quanto" con sostantivo o quantità:
 | Italiano | Basco |
 |---|---|
 | Tanto quanto te | *Zuk **adina*** / *Zuk **beste*** |
-| Tanti soldi quanti me | *Nik **adina** diru* |
-| Tanti anni quanti Anboto | *Anbotok **adina** urte* |
+| Tanti soldi quanti ne ho io | *Nik **adina** diru* |
+| Tanti anni quanti ne ha Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — Ho tanti anni quanti te.
+> *Zuk adina urte ditut.* — Ho tanti anni quanti ne hai tu.
 >
 > *Garazik nik beste irakurtzen du.* — Garazi legge tanto quanto me.
 
@@ -170,7 +170,7 @@ Quando indichi **all'interno di quale gruppo**, usi il caso locativo o il geniti
 >
 > *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — La montagna più alta di Euskal Herria è Hiru Erregeen Mahaia (la Tavola dei Tre Re).
 
-## *Gehien / gutxien* — chi più / chi meno
+## *Gehien / gutxien* — quello che più / quello che meno
 
 Equivalenti superlativi di quantità o frequenza:
 

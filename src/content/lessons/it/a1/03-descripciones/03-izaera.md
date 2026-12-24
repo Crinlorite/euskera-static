@@ -17,7 +17,7 @@ exercises:
   options:
   - noioso
   - allegro
-  - nervioso
+  - nervoso
   - silenzioso
   answer: 1
   explanation: '*alaia* significa "allegro/a". È uno degli aggettivi di carattere più comuni.'
@@ -76,7 +76,7 @@ exercises:
   - eu: bihurria
     es: birichino/a
   - eu: zintzoa
-    es: serio/a, onesto/a
+    es: perbene, onesto/a
   - eu: serioa
     es: serio/a
   - eu: lotsatia
@@ -95,7 +95,7 @@ exercises:
   - eu: lasaia
     es: tranquillo
   - eu: urduria
-    es: nervioso
+    es: nervoso
   - eu: langilea
     es: lavoratore
   - eu: alferra
@@ -120,7 +120,7 @@ Gli aggettivi si presentano quasi sempre in coppie di opposti:
 | *lasaia* | tranquillo | *urduria* (nervoso) |
 | *langilea* | lavoratore | *alferra* (pigro, fannullone) |
 | *ausarta* | coraggioso | *beldurtia* (pauroso) |
-| *zintzoa* | serio, onesto | *bihurria* (birichino, vivace) |
+| *zintzoa* | perbene, onesto | *bihurria* (birichino, vivace) |
 | *serioa* | serio | — |
 | *lotsatia* | timido | — |
 | *bikaina* | eccellente, stupendo | — |

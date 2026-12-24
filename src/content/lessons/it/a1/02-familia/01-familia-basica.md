@@ -29,7 +29,7 @@ exercises:
   - anaia
   - ama
   answer: 1
-  explanation: In euskera, una donna chiama "ahizpa" la propria sorella; un uomo la chiama "arreba".
+  explanation: In basco, una donna chiama "ahizpa" la propria sorella; un uomo la chiama "arreba".
 - id: ex-fb-fc
   type: flashcards
   cards:
@@ -53,11 +53,11 @@ exercises:
     es: fratelli e sorelle
 ---
 
-L'euskera ha una particolarità molto interessante nel vocabolario familiare: **la parola per "sorella" dipende dal fatto che sia sorella di un uomo o di una donna**.
+Il basco ha una particolarità molto interessante nel vocabolario familiare: **la parola per "sorella" dipende dal fatto che sia sorella di un uomo o di una donna**.
 
 ## Vocabolario di base
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *aita* | padre |
 | *ama* | madre |
@@ -82,7 +82,7 @@ Quindi:
 >
 > Quello che conta è di chi è sorella, non chi parla: della sorella di Egoitz tutti dicono *arreba*; di quella di Maialen, *ahizpa*.
 
-Questo riflette una distinzione molto antica dell'euskera. Non ha un equivalente diretto in italiano e si impara con l'uso. Se all'inizio sbagli, non è un problema: tutti ti capiranno.
+Questo riflette una distinzione molto antica del basco. Non ha un equivalente diretto in italiano e si impara con l'uso. Se all'inizio sbagli, non è un problema: tutti ti capiranno.
 
 ## Plurali utili
 

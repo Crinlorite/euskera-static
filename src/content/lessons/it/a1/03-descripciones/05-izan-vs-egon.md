@@ -97,7 +97,7 @@ Questa è probabilmente la distinzione più scivolosa del livello A1 in basco. R
 | Quando parli di... | Verbo | L'aggettivo prende `-a` |
 |---|---|---|
 | **Com'è qualcuno sempre** (qualità, descrizione) | **izan** | sì (*alaia*, *altua*) |
-| **Come sta ora** (stato, momento) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
+| **Come sta ora** (stato, momento) | **egon** | no nelle parole di stato (*pozik*, *nekatuta*, *urduri*) |
 
 ## Esempi in coppia
 

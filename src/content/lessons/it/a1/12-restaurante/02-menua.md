@@ -31,7 +31,7 @@ exercises:
   - Dolce
   - Piatto principale
   answer: 2
-  explanation: '*Postrea* — dolce. La traduzione è diretta.'
+  explanation: '*Postrea* — dolce (prestito dallo spagnolo *postre*).'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: '"Menù del giorno" = Eguneko ___'
@@ -97,14 +97,14 @@ exercises:
   - eu: eguneko menua
     es: menù del giorno
   - eu: karta
-    es: menù
+    es: menù alla carta
 ---
 
 Saper leggere il menù ti apre molte porte. Nella maggior parte dei jatetxeak vedrai la struttura classica in tre parti: primo, secondo e dolce.
 
 ## Le due opzioni per mangiare
 
-| Euskera | Italiano | Quando |
+| Basco | Italiano | Quando |
 |---|---|---|
 | *eguneko menua* | menù del giorno | prezzo fisso, opzioni limitate |
 | *karta* | menù alla carta | alla carta, scegli liberamente |
@@ -115,7 +115,7 @@ Il cameriere di solito chiede:
 
 ## Le parti del menù
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *hasierakoak* | antipasti / stuzzichini |
 | *lehen platera* | primo piatto |
@@ -123,7 +123,7 @@ Il cameriere di solito chiede:
 | *postrea* | dolce |
 | *edaria* | bevanda |
 
-> *Lehen* = primo. *Bigarren* = secondo. *Postrea* è un prestito evidente e si usa allo stesso modo.
+> *Lehen* = primo. *Bigarren* = secondo. *Postrea* è un prestito dallo spagnolo (*postre*).
 
 ## Lehen platera (tipici)
 

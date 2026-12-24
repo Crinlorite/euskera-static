@@ -93,7 +93,7 @@ Nuova unità: **aria aperta**. Iniziamo dallo scenario — montagna, bosco, fium
 
 ## La montagna
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | La montagna | *mendia* |
 | La cima | *gailurra* |
@@ -110,7 +110,7 @@ Nuova unità: **aria aperta**. Iniziamo dallo scenario — montagna, bosco, fium
 
 ## L'acqua
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Il fiume | *ibaia* |
 | Il bacino / la diga | *urtegia* |

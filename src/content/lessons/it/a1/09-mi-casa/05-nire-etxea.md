@@ -106,7 +106,7 @@ Questa lezione integra tutto ciò che è stato trattato nel tema 9: le stanze, i
 
 ## Aggettivi utili per descrivere la casa
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *handia* | grande |
 | *txikia* | piccola |
@@ -143,7 +143,7 @@ Costruisci il tuo paragrafo rispondendo in quest'ordine:
 
 ## Vocabolario di chiusura
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *etxebizitza* | abitazione |
 | *etxejabea* | proprietario |

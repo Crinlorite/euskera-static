@@ -93,7 +93,7 @@ Parlare al telefono in un'altra lingua mette a disagio: non vedi il viso, non ci
 
 ## Rispondere e chiedere
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Sì? Pronto? | *Bai, esan?* |
 | Chi è? | *Nor da?* |
@@ -118,7 +118,7 @@ Nota bene: *esan behar diot* (devo dirgli/le), *esango diot* (gli/le dirò), *de
 
 ## Problemi tecnici (i classici)
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | La linea è occupata | *Komunikatzen ari da* |
 | Non c'è campo | *Estaldurarik ez dago* |

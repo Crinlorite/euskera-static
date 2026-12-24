@@ -48,7 +48,7 @@ exercises:
   explanation: 'La parolina magica dell''abitudine, tra participio e ausiliare: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
-  prompt: 'Prima ero solito fumare, ora non fumo e domani non fumerò: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
+  prompt: 'Prima ero solito fumare, ora non fumo e domani non fumerò neanche: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
   answers:
   - nuen
   explanation: 'Abitudine al passato = ohi + ausiliare al PASSATO: erre ohi **nuen** (ero solito fumare). I tre tempi verbali in una frase — li padroneggi già tutti.'
@@ -106,7 +106,7 @@ Ultima lezione dell'unità — e la chiusura di un ciclo enorme: con il futuro g
 
 > **participio + ohi + ausiliare**
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Di solito vado al lavoro in bici | *Lanera bizikletaz joan **ohi** naiz* |
 | Di solito pranziamo dalla nonna | *Amonaren etxean bazkaldu **ohi** dugu* |
@@ -122,7 +122,7 @@ Due appunti:
 
 ## Gli avverbi che accompagnano l'abitudine
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Normalmente | *normalean* |
 | La maggior parte delle volte | *gehienetan* |
@@ -134,7 +134,7 @@ Due appunti:
 
 ## La mappa completa dei tempi verbali (il tuo schema definitivo)
 
-| Idea | Euskera | Tempo verbale |
+| Idea | Basco | Tempo verbale |
 |---|---|---|
 | Vado (abitudine) | *joaten naiz* / *joan ohi naiz* | presente abituale |
 | Sto andando | *joaten ari naiz* | presente progressivo |

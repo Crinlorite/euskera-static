@@ -26,7 +26,7 @@ exercises:
   - eu: igo eskailerak
     es: sali le scale
   - eu: jaitsi aldapa
-    es: scendi la salita
+    es: scendi il pendio
   - eu: egin atzera
     es: torna indietro
 - id: ex-no-mc1
@@ -77,7 +77,7 @@ exercises:
     - { eu: "atzera", es: "indietro" }
     - { eu: "jo ezkerrera", es: "gira a sinistra" }
     - { eu: "jo eskuinera", es: "gira a destra" }
-    - { eu: "segi aurrera", es: "continua dritto" }
+    - { eu: "segi aurrera", es: "vai dritto" }
     - { eu: "jarraitu zuzen", es: "continua dritto" }
     - { eu: "zeharkatu", es: "attraversare" }
     - { eu: "zebra-bidea", es: "strisce pedonali" }
@@ -85,7 +85,7 @@ exercises:
     - { eu: "bidegurutzea", es: "incrocio" }
     - { eu: "errepidea", es: "strada" }
     - { eu: "kalea", es: "via" }
-    - { eu: "aldapa", es: "salita" }
+    - { eu: "aldapa", es: "pendio / salita" }
     - { eu: "eskailerak", es: "scale" }
     - { eu: "igo", es: "salire" }
     - { eu: "jaitsi", es: "scendere" }
@@ -135,7 +135,7 @@ In basco, l'imperativo affermativo dei verbi di movimento è molto diretto:
 | *bidegurutzea* | incrocio, intersezione |
 | *zebra-bidea* | strisce pedonali |
 | *biribilgunea* | rotonda |
-| *aldapa* | salita |
+| *aldapa* | pendio (salita / discesa) |
 | *eskailerak* | scale |
 | *zubia* | ponte |
 | *errepidea* | strada |
@@ -147,7 +147,7 @@ In basco, l'imperativo affermativo dei verbi di movimento è molto diretto:
 - **Segi aurrera semaforora arte.** — Continua dritto fino al semaforo.
 - **Zeharkatu zebra-bidea.** — Attraversa le strisce pedonali.
 - **Igo eskailerak eta sartu eraikinean.** — Sali le scale ed entra nell'edificio.
-- **Jaitsi aldapa, eta gero jo eskuinera.** — Scendi la salita, e poi gira a destra.
+- **Jaitsi aldapa, eta gero jo eskuinera.** — Scendi il pendio, e poi gira a destra.
 - **Egin atzera; gehiegi joan zara.** — Torna indietro; sei andato troppo oltre.
 
 ## Chiedere e dare indicazioni

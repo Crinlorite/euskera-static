@@ -94,7 +94,7 @@ Inizia l'unità di viaggio. Prima fermata: **i mezzi di trasporto** e i verbi pe
 | L'autobus | *autobusa* | *autobusez* |
 | L'aereo | *hegazkina* | *hegazkinez* |
 | La nave | *itsasontzia* | *itsasontziz* |
-| L'auto | *autoa* (coloquial: *kotxea*) | *autoz* |
+| L'auto | *autoa* (colloquiale: *kotxea*) | *autoz* |
 | La bicicletta | *bizikleta* | *bizikletaz* |
 | A piedi | — | *oinez* |
 

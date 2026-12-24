@@ -20,17 +20,17 @@ exercises:
   - Gli/Le diede il libro
   - Ti diede il libro
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK passato: "lui/lei lo (a lui/lei)". Forma completa al passato: "gli/le diede".'
+  explanation: '*Zion* = NOR-NORI-NORK passato: "lui/lei glielo (a lui/lei)". Forma completa al passato: "gli/le diede".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Come si dice "Te l'ho detto"?
+  prompt: Come si dice "Te lo dissi"?
   options:
   - Esan dizut
   - Esan nizun
   - Esan zenidan
   - Esan didazu
   answer: 1
-  explanation: '*Nizun* = "io te lo (passato)". *Esan nizun* = "te l''ho detto".'
+  explanation: '*Nizun* = "io te lo (passato)". *Esan nizun* = "te lo dissi".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
   prompt: Mi diede un libro = Liburu bat eman ___ .

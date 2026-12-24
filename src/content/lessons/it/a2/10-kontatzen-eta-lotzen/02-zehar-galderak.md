@@ -151,4 +151,4 @@ Non confondere la domanda indiretta con l'affermazione indiretta (unità 04):
 >
 > *Galdetu dit **ea** etorriko **den**.* — Mi ha chiesto **se** verrà. (domanda → **-n**)
 
-**Che = -la · Se = (ea) -n.** Con questo trucchetto, la lezione è vinta.
+**Che = -la · Se = (ea) -n.** Con questo trucchetto, hai la lezione in pugno.

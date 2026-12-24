@@ -74,7 +74,7 @@ exercises:
     es: Ho imparato molto
 ---
 
-Questa lezione raccoglie tutto il materiale dell'unità: passato recente con i due ausiliari, espressioni di tempo, parti della giornata e verbi quotidiani. L'obiettivo è che tu possa raccontare tutta la tua giornata.
+Questa lezione raccoglie tutto il materiale dell'unità: passato prossimo con i due ausiliari, espressioni di tempo, parti della giornata e verbi quotidiani. L'obiettivo è che tu possa raccontare tutta la tua giornata.
 
 ## Lo schema mentale
 
@@ -111,7 +111,7 @@ Traduzione approssimativa:
 Segui lo stesso modello ma con le tue informazioni reali. Mentre scrivi, controlla queste due cose:
 
 1. **Il verbo è transitivo o intransitivo?** Se ha un oggetto → *dut/duzu/du…* (con soggetto -k). Altrimenti → *naiz/zara/da…*
-2. **L'azione è abituale o un passato recente?** Abituale = *-tzen/-ten + ausiliare*. Passato recente = participio senza suffisso + ausiliare.
+2. **L'azione è abituale o un passato prossimo?** Abituale = *-tzen/-ten + ausiliare*. Passato prossimo = participio senza suffisso + ausiliare.
 
 ## Errori tipici da evitare
 
@@ -119,10 +119,10 @@ Segui lo stesso modello ma con le tue informazioni reali. Mentre scrivi, control
 |---|---|---|
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* è intransitivo, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* è transitivo: soggetto con -k, ausiliare *du*. |
-| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se vuoi il passato recente, non usare *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passato completo) | Con *atzo* e altri periodi già conclusi in Hegoalde si usa il passato completo; il passato recente è per oggi. |
+| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se vuoi il passato prossimo, non usare *-tzen*. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passato completo) | Con *atzo* e altri periodi già conclusi in Hegoalde si usa il passato completo; il passato prossimo è per oggi. |
 
-> **Nota:** per le azioni di ieri si usa il passato completo (*joan nintzen*, *jan nuen*), che è proprio del livello A2. In A1 concentrati sul raccontare i fatti di **oggi** con il passato recente; se qualche volta dici *atzo joan naiz* ti capiranno (in Iparralde si dice così), ma in Hegoalde il normale è *atzo joan nintzen*.
+> **Nota:** per le azioni di ieri si usa il passato completo (*joan nintzen*, *jan nuen*), che è proprio del livello A2. In A1 concentrati sul raccontare i fatti di **oggi** con il passato prossimo; se qualche volta dici *atzo joan naiz* ti capiranno (in Iparralde si dice così), ma in Hegoalde di solito si dice *atzo joan nintzen*.
 
 ## Combinarlo con l'abituale
 
@@ -134,4 +134,4 @@ Questo è fondamentale: i due sistemi convivono e spesso si mescolano nella stes
 
 Saper alternare è la base del livello A1: se padroneggi le due forme e i due ausiliari, hai già la colonna vertebrale del basco parlato quotidianamente.
 
-> **Per concludere:** il modo migliore per fissare tutto questo è *raccontare la tua giornata ad alta voce ogni sera prima di andare a letto*, per una settimana. Se ti manca una parola, cercala — ma l'esercizio mentale di passare tutto al basco è ciò che automatizza il sistema NOR/NOR-NORK. Aurrera!
+> **Per concludere:** il modo migliore per fissare tutto questo è *raccontare la tua giornata ad alta voce ogni sera prima di andare a letto*, per una settimana. Se ti manca una parola, cercala — ma l'esercizio mentale di tradurre tutto in basco è ciò che automatizza il sistema NOR/NOR-NORK. Aurrera!

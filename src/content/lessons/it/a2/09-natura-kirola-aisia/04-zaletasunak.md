@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Mi piace fare foto = argazkiak ___ gustatzen zait."
   answers: ["ateratzea", "egitea"]
-  explanation: "Atera → atera**tzea** (il fare). Con *gustatzen zait*, il verbo viene nominalizzato in -tzea."
+  explanation: "Atera → atera**tzea** (lo scattare / tirare fuori). Con *gustatzen zait*, il verbo viene nominalizzato in -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: Il mio hobby preferito è viaggiare = nire ___ gogokoena bidaiatzea da.

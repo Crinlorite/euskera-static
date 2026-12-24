@@ -47,7 +47,7 @@ exercises:
   - eu: atsegina
     es: piacevole
   - eu: alaia
-    es: allegro
+    es: allegro/a
   - eu: lasaia
     es: tranquillo/a
   - eu: berritsua
@@ -143,7 +143,9 @@ Segui questo modello e completa con i tuoi dati reali (o inventati, se preferisc
 >
 > *Hirugarrena _________ da. Hau nire _________ ere bada. _________ ditu, eta _________(e)an lan egiten du. _________-rekin bizi da.*
 
-## Frasi connettive utili
+## Connettori utili
+
+Se vuoi collegare meglio le descrizioni, questi semplici connettori ti aiutano:
 
 | Basco | Italiano |
 |---|---|

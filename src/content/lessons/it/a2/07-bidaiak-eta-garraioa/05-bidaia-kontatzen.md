@@ -114,7 +114,7 @@ Nota il mix di tempi verbali, che ormai padroneggi: *joan ginen* (azione puntual
 
 ## Frasi per il verdetto
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Siamo stati benissimo | *Primeran pasatu genuen* |
 | Ne è valsa la pena | *Merezi izan zuen* |

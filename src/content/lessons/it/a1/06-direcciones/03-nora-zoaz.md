@@ -55,7 +55,7 @@ exercises:
   options:
   - Chi va al bar?
   - Da quale bar vieni?
-  - A cosa vai al bar?
+  - A fare cosa vai al bar?
   - Dov'è il bar?
   answer: 2
   explanation: '"Zertara" = a cosa (a fare cosa); tipicamente si risponde con un verbo + -tzera: "kafe bat hartzera" (a prendere un caffè).'
@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: a comprare
   - eu: bazkaltzera
-    es: a mangiare
+    es: a pranzare
   - eu: ikastera
     es: a studiare
 - id: ex-nz-mp
@@ -111,7 +111,7 @@ exercises:
     es: A fare la spesa
 ---
 
-Il **caso NORA** (chiamato anche *adlativo*) indica **la destinazione** di un movimento: dove vai. In italiano si traduce normalmente con la preposizione **"a"** ("vado *a* casa", "*a* Bilbao", "*al* parco").
+Il **caso NORA** (chiamato anche *allativo*) indica **la destinazione** di un movimento: dove vai. In italiano si traduce normalmente con la preposizione **"a"** ("vado *a* casa", "*a* Bilbao", "*al* parco").
 
 ## La domanda: Nora?
 
@@ -146,7 +146,7 @@ Per rispondere, aggiungiamo **`-ra`** al luogo di destinazione. Lo schema si ada
 | Madril | **Madrilera** | *Madrilera doaz.* — Vanno a Madrid. |
 | mendi (montagna) | **mendira** | *Mendira goaz larunbatean.* — Andiamo in montagna sabato. |
 
-> **Mini-trucco:** *non* → *nora* seguono lo stesso schema di *kale-an* → *kale-ra*. Se sai formare *Bilbon* (a Bilbao), sai già formare *Bilbora* (a Bilbao): cambia *-n* con *-ra*. Se sai formare *Madrilen*, sai formare *Madrilera*. Attenzione a *Iruñea*: la sua *-a* finale è l'articolo e cade davanti a *-ra*: *Iruñean*, ma *Iruñera*.
+> **Mini-trucco:** *non* → *nora* seguono lo stesso schema di *kale-an* → *kale-ra*. Se sai formare *Bilbon* (a Bilbao, stato in luogo), sai già formare *Bilbora* (a Bilbao, moto a luogo): cambia *-n* con *-ra*. Se sai formare *Madrilen*, sai formare *Madrilera*. Attenzione a *Iruñea*: la sua *-a* finale è l'articolo e cade davanti a *-ra*: *Iruñean*, ma *Iruñera*.
 
 ## Zertara? — "A cosa?"
 

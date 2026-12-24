@@ -115,7 +115,7 @@ Per raccontare bene ciò che è successo, devi dire **quando**. Questa lezione t
 
 ## Gli indicatori di base
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *gaur* | oggi |
 | *atzo* | ieri |
@@ -132,7 +132,7 @@ Per raccontare bene ciò che è successo, devi dire **quando**. Questa lezione t
 
 Gli indicatori si combinano con *goizean*, *arratsaldean*, *gauean* e simili dell'unità precedente. La formula è: **indicatore + parte del giorno**.
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *gaur goizean* | stamattina / questa mattina |
 | *gaur eguerdian* | oggi a mezzogiorno |
@@ -147,7 +147,7 @@ Gli indicatori si combinano con *goizean*, *arratsaldean*, *gauean* e simili del
 
 ## Frequenza e volte
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *behin* | una volta |
 | *bi aldiz* | due volte |

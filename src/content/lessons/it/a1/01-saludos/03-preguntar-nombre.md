@@ -62,4 +62,4 @@ Hai due opzioni, ugualmente valide:
 1. **Nire izena Egoitz da.** — "Il mio nome è Egoitz."
 2. **Egoitz naiz.** — "Sono Egoitz." (lo schema della lezione precedente)
 
-> I possessivi di base sono *nire* (mio), *zure* (tuo), *bere* (suo). Li vedrai molte volte più avanti — inizia a familiarizzare con loro.
+> I possessivi di base sono *nire* (mio), *zure* (tuo), *bere* (suo). Li vedrai molte volte più avanti — inizia a familiarizzarci.

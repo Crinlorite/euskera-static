@@ -76,7 +76,7 @@ La conclusione del pasto ha il suo piccolo copione: chiedere il conto, pagare e 
 
 Tre modi, tutti corretti:
 
-| Euskera | Italiano | Tono |
+| Basco | Italiano | Tono |
 |---|---|---|
 | **Kontua, mesedez.** | Il conto, per favore. | neutro, chiaro |
 | **Atera kontua, mesedez.** | Mi porti il conto, per favore. | neutro |
@@ -91,7 +91,7 @@ Tre modi, tutti corretti:
 
 ## Pagare
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *Txartelaz ordain dezaket?* | Posso pagare con la carta? |
 | *Eskudirutan ordainduko dut.* | Pagherò in contanti. |
@@ -99,7 +99,7 @@ Tre modi, tutti corretti:
 | *Hemen daukazu kanbioa.* | Ecco il resto. |
 | *Ez daukat kanbiorik.* | Non ho resto. |
 
-> *Eskudiru* = "denaro a portata di mano" → in contanti. *Txartel* = carta. *Kanbio* è un prestito linguistico e si usa normalmente.
+> *Eskudiru* = "denaro a portata di mano" → in contanti. *Txartel* = carta. *Kanbio* è un prestito dallo spagnolo (*cambio*) e si usa normalmente.
 
 ## Mance
 

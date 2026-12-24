@@ -95,7 +95,7 @@ Dalla carta al pixel: la lezione di **tecnologia quotidiana**. Vocaboli che usi 
 
 ## I dispositivi
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Il computer | *ordenagailua* |
 | Il (computer) portatile | *eramangarria* |
@@ -108,7 +108,7 @@ Dalla carta al pixel: la lezione di **tecnologia quotidiana**. Vocaboli che usi 
 
 ## La rete e gli account
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | La rete / internet | *sarea / internet* |
 | Il wifi | *wifia* |
@@ -126,7 +126,7 @@ Dalla carta al pixel: la lezione di **tecnologia quotidiana**. Vocaboli che usi 
 
 ## I verbi digitali
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Accendere / spegnere | *piztu / itzali* |
 | Scaricare | *deskargatu / jaitsi* |

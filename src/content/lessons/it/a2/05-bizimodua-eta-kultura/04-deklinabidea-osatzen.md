@@ -70,7 +70,7 @@ exercises:
   - eu: etxerantz
     es: verso casa
   - eu: lagunarengatik
-    es: per (a causa de) l'amico
+    es: per (a causa dell') amico
   - eu: Bilboko jendea
     es: la gente di Bilbao
   - eu: gaurko egunkaria
@@ -128,7 +128,7 @@ Questa lezione integrativa ripassa **quattro nuove declinazioni** che il livello
 | Verso il monte | *mendi**rantz*** |
 | Verso casa | *etxe**rantz*** |
 | Verso sud | *hego**rantz*** |
-| Verso di te | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Verso di te | *zu**ganantz*** (con le persone, *-rantz* va dopo *-gan-*, come in *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Mi sono diretto/a verso casa.
 >
@@ -208,7 +208,7 @@ Ora conosci tutti i casi di base:
 | NORK | chi (fa l'azione)? | -ak | *etxeak* (soggetto) |
 | NORI | a chi? | -ari | *etxeari* |
 | NON | dove? | -an | *etxean* |
-| NORA | verso dove (destinazione)? | -ra | *etxera* |
+| NORA | dove (destinazione)? | -ra | *etxera* |
 | NONDIK | da dove? | -tik | *etxetik* |
 | NOREKIN | con chi? | -arekin | *etxearekin* |
 | NOREN | di chi? | -aren | *etxearen* |

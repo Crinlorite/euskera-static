@@ -103,7 +103,7 @@ exercises:
     es: mai
 ---
 
-Per dire ciò che fai tutti i giorni, il basco usa l'**aspetto abituale**: prendi il verbo (partizipio) e aggiungi **-tzen** o **-ten**, poi lo combini con il verbo ausiliare **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
+Per dire ciò che fai tutti i giorni, il basco usa l'**aspetto abituale**: prendi il verbo (participio) e aggiungi **-tzen** o **-ten**, poi lo combini con il verbo ausiliare **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
 
 ## La regola
 
@@ -122,9 +122,9 @@ Per dire ciò che fai tutti i giorni, il basco usa l'**aspetto abituale**: prend
 
 ### NOR (ausiliare **izan**: naiz, zara, da…)
 
-Questi verbi usano **izan** perché sono intransitivi — il soggetto subisce l'azione senza un oggetto:
+Questi verbi usano **izan** perché sono intransitivi — il soggetto sperimenta l'azione senza un oggetto:
 
-| Partizipioa | Aspetto abituale | Significato |
+| Participio | Aspetto abituale | Significato |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | mi sveglio |
 | *jaiki* | *jaikitzen naiz* | mi alzo |
@@ -140,7 +140,7 @@ Questi verbi usano **izan** perché sono intransitivi — il soggetto subisce l'
 
 Questi verbi usano **ukan** perché hanno un soggetto e un oggetto:
 
-| Partizipioa | Aspetto abituale | Significato |
+| Participio | Aspetto abituale | Significato |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | faccio colazione |
 | *bazkaldu* | *bazkaltzen dut* | pranzo |

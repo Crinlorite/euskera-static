@@ -74,7 +74,7 @@ Il cameriere esordirà con una di queste frasi:
 
 Per organizzare la tua ordinazione, ci sono alcune espressioni molto utili:
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *Hasteko...* | Per cominciare... |
 | *Bigarrenerako...* | Come secondo... |

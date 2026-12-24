@@ -19,10 +19,10 @@ exercises:
   prompt: Ho due fratelli = Bi anaia ___.
   answers:
   - ditut
-  explanation: '"Ditut" = "io ho (più cose)" — forma di "ukan" (avere) NOR-NORK.'
+  explanation: '"Ditut" = "io ho (più persone/cose)" — forma di "ukan" (avere) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Come si dice "tre" in euskera?
+  prompt: Come si dice "tre" in basco?
   options:
   - bat
   - bi
@@ -65,7 +65,7 @@ Per parlare di quanti membri ha una famiglia, usiamo:
 
 ## Numeri da 1 a 10
 
-| Numero | Euskera |
+| Numero | Basco |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |

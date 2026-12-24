@@ -92,7 +92,7 @@ L'**imperativo** (*agintera*) serve per dare istruzioni, fare richieste e dare c
 
 Per molti ordini quotidiani, il verbo appare nella sua forma di participio senza ausiliare:
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Prendi | *Hartu* |
 | Siediti | *Eseri* |
@@ -126,7 +126,7 @@ Alcuni verbi molto frequenti hanno forme sintetiche specifiche per l'imperativo.
 
 Quando dai un ordine con un doppio oggetto ("dammi questo", "digli quello"), il basco ha forme compatte molto utili:
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Dammi | *Emadazu* / *Eman iezadazu* |
 | Dimmi | *Esadazu* / *Esan iezadazu* |

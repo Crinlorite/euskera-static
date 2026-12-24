@@ -89,7 +89,7 @@ exercises:
     es: bere
 ---
 
-Ogni pasto della giornata ha il suo nome in basco, e conoscerli ti aiuterà a parlare della tua routine quotidiana. C'è inoltre un pasto specificamente basco che in italiano non ha un equivalente diretto: il **hamaiketako**.
+Ogni pasto della giornata ha il suo nome in basco, e conoscerli ti aiuterà a parlare della tua routine quotidiana. C'è inoltre un pasto specificamente basco che in italiano non ha un equivalente diretto: l'**hamaiketako**.
 
 ## I cinque pasti della giornata
 
@@ -101,7 +101,7 @@ Ogni pasto della giornata ha il suo nome in basco, e conoscerli ti aiuterà a pa
 | *askaria* | merenda | pomeriggio |
 | *afaria* | cena | sera |
 
-> **Hamaiketakoa** letteralmente è "quello delle undici" (*hamaika* = undici). È la tipica pausa basca di metà mattina: un *pintxo*, un caffè o un *zurito* con qualcosa. Non è una colazione abbondante né un pranzo; è qualcosa di intermedio che si fa per strada, in taverna, con i colleghi di lavoro o la compagnia di amici.
+> **Hamaiketakoa** letteralmente è "quello delle undici" (*hamaika* = undici). È la tipica pausa basca di metà mattina: un *pintxo*, un caffè o un *zurito* con qualcosa. Non è una colazione abbondante né un pranzo; è qualcosa di intermedio che si fa per strada, al bar, con i colleghi di lavoro o la compagnia di amici.
 
 ## Verbi: jan, edan e quelli specifici
 

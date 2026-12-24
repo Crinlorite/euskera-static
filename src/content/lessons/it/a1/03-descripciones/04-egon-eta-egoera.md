@@ -101,7 +101,7 @@ exercises:
     es: tranquillo (adesso)
 ---
 
-In euskera ci sono due verbi che si dividono in modo diverso ciò che in italiano diciamo con «essere» e «stare». Conosci già **izan** ("essere/stare" per le qualità). Ora tocca a **egon**, che si traduce come "stare/essere" quando parliamo di **stati passeggeri**: come sta qualcuno oggi, proprio ora, in questo momento.
+In basco ci sono due verbi che si dividono in modo diverso ciò che in italiano diciamo con «essere» e «stare». Conosci già **izan** ("essere/stare" per le qualità). Ora tocca a **egon**, che si traduce come "stare/essere" quando parliamo di **stati passeggeri**: come sta qualcuno oggi, proprio ora, in questo momento.
 
 ## Il paradigma di egon
 

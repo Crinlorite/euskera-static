@@ -96,7 +96,7 @@ In basco, i saluti cambiano a seconda del momento della giornata. La formula uni
 | Mattina, fino a mezzogiorno | *Egun on* | Buongiorno |
 | Mezzogiorno / ora di pranzo | *Eguerdi on* | Buon mezzogiorno |
 | Pomeriggio, dopo pranzo | *Arratsalde on* | Buon pomeriggio |
-| Sera e commiato notturno | *Gabon* | Buonasera |
+| Sera e commiato notturno | *Gabon* | Buonasera / Buonanotte |
 | Qualsiasi momento | *Kaixo* / *Hepa* / *Aupa* | Ciao |
 
 `On` significa "buono", e compare in molti saluti: *egun on* letteralmente è "giorno buono".
@@ -107,7 +107,7 @@ Quando vedi qualcuno che non vedevi da tempo, il saluto naturale è **Aspaldiko!
 
 ## Commiati
 
-Il commiato più universale è **Agur**, equivalente a "addio". Sono frequenti anche:
+Il commiato più universale è **Agur**, equivalente a "arrivederci" / "addio". Sono frequenti anche:
 
 - **Gero arte** — a dopo
 - **Bihar arte** — a domani

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Euskara ikasteko aplikazio bat da" significa…'
   options:
-  - È un'app che impara l'euskera
-  - È un'app fatta in euskera
-  - È un'app per imparare l'euskera
-  - È un'app che sta imparando l'euskera
+  - È un'app che impara il basco
+  - È un'app fatta in basco
+  - È un'app per imparare il basco
+  - È un'app che sta imparando il basco
   answer: 2
   explanation: '*-tzeko* = per + infinito: ikas**teko** = per imparare. (Sì, come Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
@@ -29,7 +29,7 @@ exercises:
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'Movimento + **-tzera**: ikastera etorri naiz (sono venuto/a AD imparare), bazkaltzera noa (vado A mangiare).'
+  explanation: 'Movimento + **-tzera**: ikastera etorri naiz (sono venuto/a AD imparare), bazkaltzera noa (vado A pranzare).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "\"Sono venuto/a ad aiutarti\" = …"
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: a imparare (movimento)
   - eu: bazkaltzera
-    es: a mangiare (movimento)
+    es: a pranzare (movimento)
   - eu: erostera noa
     es: vado a comprare
   - eu: bisitatzera etorri dira
@@ -91,18 +91,18 @@ exercises:
   - eu: Ogia erostera
     es: A comprare il pane
   - eu: Zertara etorri da?
-    es: A cosa è venuto/a?
+    es: Cosa è venuto/a a fare?
   - eu: Agur esatera
     es: A dire addio
 ---
 
-Penultima lezione del livello: esprimere **lo scopo** — a cosa serve qualcosa e a cosa vai. Due suffissi fratelli, una regola di distribuzione chiarissima.
+Penultima lezione del livello: esprimere **lo scopo** — a cosa serve qualcosa e cosa vai a fare. Due suffissi fratelli, una regola di distribuzione chiarissima.
 
 ## -TZEKO: "per" (scopo, uso)
 
 > *Betaurrekoak **irakurtzeko** dira.* — Gli occhiali sono per leggere.
 >
-> *Euskara **ikasteko** aplikazioa.* — Un'applicazione per imparare l'euskera. (Ciao. 👋)
+> *Euskara **ikasteko** aplikazioa.* — Un'applicazione per imparare il basco. (Ciao. 👋)
 >
 > *Denbora **aurrezteko**, trenez joango gara.* — Per risparmiare tempo, andremo in treno.
 >
@@ -112,17 +112,17 @@ La domanda: ***Zertarako**?* (per cosa?) → *Horretarako* (per quello).
 
 ## -TZERA: "a" (con verbi di movimento)
 
-Quando c'è uno spostamento — *joan, etorri, atera, igo…* — l'euskera usa **-tzera**:
+Quando c'è uno spostamento — *joan, etorri, atera, igo…* — il basco usa **-tzera**:
 
 > *Ogia **erostera** noa.* — Vado a comprare il pane.
 >
-> *Euskara **ikastera** etorri naiz.* — Sono venuto/a a imparare l'euskera.
+> *Euskara **ikastera** etorri naiz.* — Sono venuto/a a imparare il basco.
 >
 > *Lagunak **bisitatzera** joango gara.* — Andremo a trovare gli amici.
 >
 > *Atera zaitez **arnasa hartzera**!* — Esci a prendere aria!
 
-La domanda: ***Zertara** etorri zara?* (a cosa sei venuto/a?) → *Laguntzera!* (ad aiutare!)
+La domanda: ***Zertara** etorri zara?* (cosa sei venuto/a a fare?) → *Laguntzera!* (ad aiutare!)
 
 ## La regola di distribuzione (schema)
 
@@ -131,7 +131,7 @@ La domanda: ***Zertara** etorri zara?* (a cosa sei venuto/a?) → *Laguntzera!* 
 | No — è un "per" | **-tzeko** | *Hau ikasteko da* |
 | Sì — vai/vieni A | **-tzera** | *Ikastera noa* |
 
-> Classica trappola: «vado a comprare» NON è futuro in euskera — è movimento: *erostera noa*. Il futuro vero e proprio ce l'hai già: *erosiko dut*.
+> Nota: «vado a comprare» NON è futuro in basco — è movimento: *erostera noa*. Il futuro vero e proprio ce l'hai già: *erosiko dut*.
 
 ## Tutto insieme (e con le temporali di ieri)
 

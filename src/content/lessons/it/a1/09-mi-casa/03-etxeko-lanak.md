@@ -57,7 +57,7 @@ exercises:
     - { eu: "etxeko lanak", es: "le faccende domestiche" }
     - { eu: "garbitu", es: "pulire" }
     - { eu: "prestatu", es: "preparare" }
-    - { eu: "jaso", es: "raccogliere" }
+    - { eu: "jaso", es: "riordinare" }
     - { eu: "lisatu", es: "stirare" }
     - { eu: "ohea jantzi", es: "fare il letto" }
     - { eu: "ontziak garbitu", es: "lavare i piatti" }
@@ -78,11 +78,11 @@ In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (fac
 
 ## Verbi chiave
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *garbitu* | pulire |
 | *prestatu* | preparare |
-| *jaso* | raccogliere |
+| *jaso* | riordinare |
 | *jantzi* | vestire / mettere |
 | *atera* | tirare fuori |
 | *zabaldu* | stendere / aprire |

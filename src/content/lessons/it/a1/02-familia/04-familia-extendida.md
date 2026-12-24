@@ -22,7 +22,7 @@ exercises:
   - eu: lehengusina
     es: cugina
   - eu: iloba
-    es: nipote
+    es: nipote (di zio/a)
 - id: ex-fe-mc1
   type: multiple-choice
   prompt: '"Lehengusu" è...'
@@ -44,7 +44,7 @@ exercises:
   - eu: lehengusina
     es: cugina
   - eu: iloba
-    es: nipote
+    es: nipote (di zio/a)
   - eu: aitaginarreba
     es: suocero
   - eu: amaginarreba
@@ -59,7 +59,7 @@ Oltre a genitori, fratelli e figli, la famiglia si estende a zii, cugini, nipoti
 
 ## Zii e cugini
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *osaba* | zio |
 | *izeba* | zia |
@@ -69,7 +69,7 @@ Oltre a genitori, fratelli e figli, la famiglia si estende a zii, cugini, nipoti
 
 ## Parenti acquisiti
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *aitaginarreba* | suocero |
 | *amaginarreba* | suocera |

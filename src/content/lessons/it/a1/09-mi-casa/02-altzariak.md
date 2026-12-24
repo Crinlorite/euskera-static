@@ -103,7 +103,7 @@ Ogni stanza ha il suo arredamento. La parola generica per "mobile" è **altzaria
 
 ## Egongelan — Nel soggiorno
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *sofa* | divano |
 | *besaulkia* | poltrona |
@@ -116,7 +116,7 @@ Ogni stanza ha il suo arredamento. La parola generica per "mobile" è **altzaria
 
 ## Logelan — In camera da letto
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *ohea* | letto |
 | *gau-mahaia* | comodino |
@@ -127,7 +127,7 @@ Ogni stanza ha il suo arredamento. La parola generica per "mobile" è **altzaria
 
 ## Sukaldean — In cucina
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *hozkailua* | frigorifero |
 | *labea* | forno |
@@ -140,7 +140,7 @@ Ogni stanza ha il suo arredamento. La parola generica per "mobile" è **altzaria
 
 ## Komunean — In bagno
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *dutxa* | doccia |
 | *bainuontzia* | vasca da bagno |

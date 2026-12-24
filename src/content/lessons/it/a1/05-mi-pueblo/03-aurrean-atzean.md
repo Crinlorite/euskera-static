@@ -103,7 +103,7 @@ Una volta che sai dire "è in X", il passo successivo è dire **dove esattamente
 
 ## Le posizioni di base
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *aurrean* | davanti |
 | *atzean* | dietro |
@@ -121,7 +121,7 @@ Una volta che sai dire "è in X", il passo successivo è dire **dove esattamente
 
 La formula di base è **(riferimento)-(r)en + posizione**. Il riferimento prende il genitivo `-(r)en` (che equivale a "del/dello/della" in italiano):
 
-| Euskera | Italiano (letterale) |
+| Basco | Italiano (letterale) |
 |---|---|
 | **mahaiaren gainean** | sopra il tavolo (lett. "del tavolo, sopra") |
 | **etxearen aurrean** | davanti alla casa |
@@ -142,9 +142,9 @@ Schema: prima il riferimento, **poi** la posizione. È esattamente il contrario 
 
 ## Avverbi di luogo: hemen / hor / han
 
-Per indicare rapidamente un luogo ci sono tre avverbi — sono **tre distanze**, le stesse dell'italiano (*qui / lì / là*):
+Per indicare rapidamente un luogo ci sono tre avverbi — sono **tre distanze** diverse (che in italiano possiamo approssimare con *qui / lì / là*):
 
-| Euskera | Italiano | Quando |
+| Basco | Italiano | Quando |
 |---|---|---|
 | *hemen* | qui | vicino a chi parla |
 | *hor* | lì | vicino a chi ascolta |

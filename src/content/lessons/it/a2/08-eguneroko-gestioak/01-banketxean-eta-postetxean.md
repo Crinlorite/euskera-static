@@ -127,11 +127,11 @@ Nuova unità: **la vita pratica**. Nessuno viaggia tutti i giorni, ma tutti fini
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Voglio spedire questo pacco a Pamplona. Quanto costa?
 >
-> *— **Arrunta ala ziurtatua**?* — — Normale o raccomandata?
+> *— **Arrunta ala ziurtatua**?* — Normale o raccomandata?
 >
 > *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — — Perfetto. Firmi qui, per favore.
+> *— Ederki. **Hemen sinatu**, mesedez.* — Perfetto. Firmi qui, per favore.
 
 ## Avviso di giacenza (il foglietto della discordia)
 

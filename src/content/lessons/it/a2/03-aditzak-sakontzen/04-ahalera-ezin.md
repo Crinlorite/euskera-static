@@ -71,7 +71,7 @@ Per "non potere" c'è inoltre una parola dedicata: **ezin**.
 
 La più semplice e quella che sentirai più spesso:
 
-> **partizipioa + ahal + ausiliare**
+> **participio + ahal + ausiliare**
 
 | Italiano | Basco |
 |---|---|

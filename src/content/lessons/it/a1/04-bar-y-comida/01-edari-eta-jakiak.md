@@ -16,10 +16,10 @@ exercises:
   options:
   - caffellatte
   - caffè macchiato
-  - caffè liscio
+  - caffè nero
   - caffè decaffeinato
   answer: 2
-  explanation: '*hutsa* deriva da *huts* ("vuoto", "puro"): caffè senza niente, caffè liscio.'
+  explanation: '*hutsa* deriva da *huts* ("vuoto", "puro"): caffè senza niente, caffè nero.'
 - id: ex-edj-mc2
   type: multiple-choice
   prompt: Come si dice "acqua" in basco?
@@ -48,7 +48,7 @@ exercises:
   type: flashcards
   cards:
     - { eu: "kafea", es: "il caffè" }
-    - { eu: "kafe hutsa", es: "caffè liscio" }
+    - { eu: "kafe hutsa", es: "caffè nero" }
     - { eu: "kafesnea", es: "caffellatte" }
     - { eu: "kafe ebakia", es: "caffè macchiato" }
     - { eu: "kafe deskafeinatua", es: "caffè decaffeinato" }
@@ -79,7 +79,7 @@ exercises:
     - { eu: "tea", es: "tè" }
 ---
 
-Una buona parte della vita sociale in Euskal Herria passa per la **taberna** (il bar). Conoscere le bevande e i cibi di base in basco ti aprirà porte immediate: una comitiva di amici, una visita a un paese nuovo, un *poteo*. Iniziamo dal vocabolario.
+Una buona parte della vita sociale in Euskal Herria passa per la **taberna** (il bar). Conoscere le bevande e i cibi di base in basco ti aprirà porte immediate: una compagnia di amici, una visita a un paese nuovo, un *poteo*. Iniziamo dal vocabolario.
 
 ## Il caffè e le sue varianti
 
@@ -88,7 +88,7 @@ Il caffè è probabilmente ciò che ordinerai più spesso. Esiste in diverse for
 | Basco | Italiano |
 |---|---|
 | *kafea* | il caffè (generico) |
-| *kafe hutsa* | caffè liscio (letteralmente: "caffè puro/vuoto") |
+| *kafe hutsa* | caffè nero (letteralmente: "caffè puro/vuoto") |
 | *kafesnea* | caffellatte (da *kafe* + *esne*) |
 | *kafe ebakia* | caffè macchiato (*ebaki* = "tagliato") |
 | *kafe deskafeinatua* | caffè decaffeinato |

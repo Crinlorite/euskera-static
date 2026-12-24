@@ -105,7 +105,7 @@ Per chiedere i prezzi in basco e capire cosa ti dicono quando paghi, hai bisogno
 
 ## La domanda chiave
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *Zenbat balio du?* | Quanto costa? |
 | *Zenbat da?* | Quant'è? |
@@ -118,7 +118,7 @@ Per chiedere i prezzi in basco e capire cosa ti dicono quando paghi, hai bisogno
 
 Hai già visto i numeri da 1 a 10 nell'unità sulla famiglia. Ecco quelli da 11 a 20:
 
-| Numero | Euskera |
+| Numero | Basco |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -137,7 +137,7 @@ Hai già visto i numeri da 1 a 10 nell'unità sulla famiglia. Ecco quelli da 11 
 
 Ecco la sorpresa del basco. Le decine si contano **a gruppi di 20**:
 
-| Numero | Euskera | Logica |
+| Numero | Basco | Logica |
 |---|---|---|
 | 20 | *hogei* | base |
 | 30 | *hogeita hamar* | "20 e 10" |
@@ -153,7 +153,7 @@ Ecco la sorpresa del basco. Le decine si contano **a gruppi di 20**:
 
 ## Dire un prezzo
 
-| Prezzo | Euskera |
+| Prezzo | Basco |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |

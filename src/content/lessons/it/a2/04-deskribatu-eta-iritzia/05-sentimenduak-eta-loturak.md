@@ -83,7 +83,7 @@ exercises:
   - eu: Haserre dago
     es: È arrabbiato
   - eu: Lotsa ematen dit
-    es: Mi dà vergogna
+    es: Mi fa vergogna
   - eu: Urduri jartzen naiz
     es: Divento nervoso
 ---
@@ -133,7 +133,7 @@ Una formula molto basca: il sentimento "ti dà":
 
 | Italiano | Basco |
 |---|---|
-| Mi dà vergogna | *Lotsa ematen dit* |
+| Mi fa vergogna | *Lotsa ematen dit* |
 | Mi fa pena | *Pena ematen dit* |
 | Mi fa rabbia | *Amorrua ematen dit* |
 | Mi fa paura | *Beldurra ematen dit* |

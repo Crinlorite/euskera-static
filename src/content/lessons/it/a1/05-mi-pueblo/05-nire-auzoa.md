@@ -118,7 +118,7 @@ Una tipica descrizione di un quartiere o di un paese segue questo ordine:
 
 ## Vocabolario per descrivere
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *handi* | grande |
 | *txiki* | piccolo |
@@ -163,4 +163,4 @@ Immagina che il tuo compagno/la tua compagna non conosca il tuo quartiere. Descr
 4. Quali tre cose **non ci sono** (con *ez dago … rik*).
 5. Dove si trova esattamente la tua casa (via, piano, accanto a cosa).
 
-> **Nota culturale:** molti quartieri e paesi baschi hanno come punto di riferimento il **frontoia** (sferisterio) e la **eliza** (chiesa), solitamente uno accanto all'altra e vicino alla piazza principale. Se il tuo quartiere ha una piazza, uno sferisterio o una chiesa, è il miglior riferimento per orientare qualcuno.
+> **Nota culturale:** molti quartieri e paesi baschi hanno come punto di riferimento il **frontoia** (sferisterio) e la **eliza** (chiesa), solitamente l'uno accanto all'altra e vicino alla piazza principale. Se il tuo quartiere ha una piazza, uno sferisterio o una chiesa, è il miglior riferimento per orientare qualcuno.

@@ -95,7 +95,7 @@ Per ipotesi sul **futuro probabile** o sul presente, il basco usa il prefisso **
 
 > **ba- + presente dell'ausiliare, ... + futuro**
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Se piove, non andrò | *Euria egiten **badu**, ez naiz joango* |
 | Se hai tempo, vieni | *Astia **baduzu**, etorri* |
@@ -193,7 +193,7 @@ Il "comprer**ei** / andrei / sarei" si forma con **-ko/-go** (lo stesso marcator
 
 ## Frasi fatte molto utili
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Vorresti…? | *Nahi **zenuke**…?* |
 | Mi piacerebbe… | *Gustatuko **litzaidake**…* |

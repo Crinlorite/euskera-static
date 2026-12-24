@@ -48,7 +48,7 @@ Per presentarti in basco basta una formula molto semplice: **Ni** (io) + il tuo 
 
 ## Lo schema
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *Ni Egoitz naiz.* | Sono Egoitz. |
 | *Ni Maialen naiz.* | Sono Maialen. |

@@ -29,7 +29,7 @@ exercises:
   - Dopo aver mangiato
   - Invece di mangiare
   answer: 2
-  explanation: '*Ondoren* (o *eta gero*) dopo il participio = dopo: bazkaldu ondoren = dopo aver mangiato. Il contrario: *bazkaldu aurretik*.'
+  explanation: '*Ondoren* (o *eta gero*) dopo il participio = dopo: bazkaldu ondoren = dopo aver pranzato. Il contrario: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
   prompt: 'Scegli la frase corretta per "prima di uscire di casa, spegni le luci":'
@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: quando ero piccolo/a
   - eu: bazkaldu aurretik
-    es: prima di mangiare
+    es: prima di pranzare
   - eu: bazkaldu ondoren
-    es: dopo aver mangiato
+    es: dopo aver pranzato
   - eu: lanera joan baino lehen
     es: prima di andare a lavorare
   - eu: afaldu eta gero

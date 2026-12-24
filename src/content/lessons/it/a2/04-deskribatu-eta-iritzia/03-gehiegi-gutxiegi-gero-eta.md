@@ -170,7 +170,7 @@ Per sfumare i comparativi:
 | Un po' / un pochino | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un po' più piccolo) |
 | Abbastanza / Parecchio | *dezente* | *Dezente hobea* (parecchio meglio) |
 | Molto | *askoz* | *Askoz hobea* (molto meglio) |
-| Moltissimo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Moltissimo | *askoz ere* | *Askoz ere hobea* (moltissimo meglio) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Questa casa è molto più grande della tua.
 >

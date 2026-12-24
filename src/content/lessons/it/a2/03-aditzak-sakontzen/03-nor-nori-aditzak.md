@@ -25,11 +25,11 @@ exercises:
   prompt: Cosa significa "Ahaztu zait"?
   options:
   - L'ho dimenticato
-  - Mi sono scordato
+  - Mi si è dimenticato (mi è passato di mente)
   - L'ho dimenticato/a (lui/lei)
   - Mi ha dimenticato (lui)
   answer: 1
-  explanation: '*Ahaztu zait* = "mi sono scordato" — il soggetto grammaticale è la cosa dimenticata, e a me (zait) "arriva" la dimenticanza.'
+  explanation: '*Ahaztu zait* = lett. "mi si è dimenticato" (cioè "mi è passato di mente / l''ho scordato") — in basco il soggetto grammaticale è la cosa dimenticata, e a me (zait) "arriva" la dimenticanza.'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
   prompt: A Lander piacciono i cani = Landerri txakurrak gustatzen ___ .
@@ -136,7 +136,7 @@ Per NOR **plurale**:
 
 > **NORI + NOR + verbo + ausiliare NOR-NORI**
 
-| Italiano | Euskera | Notazione |
+| Italiano | Basco | Notazione |
 |---|---|---|
 | Mi piace il cinema | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Mi piacciono i film | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
@@ -160,7 +160,7 @@ Per parlare di gusti nel passato:
 
 Una delle formule più utili per il livello A2:
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Mi sembra bene | *Ondo iruditzen zait* |
 | Mi sembra interessante | *Interesgarria iruditzen zait* |
@@ -170,7 +170,7 @@ Una delle formule più utili per il livello A2:
 
 ## *Ahaztu zait* — mi sono scordato
 
-| Italiano | Euskera |
+| Italiano | Basco |
 |---|---|
 | Mi sono scordato | *Ahaztu zait* |
 | Mi sono scordato le chiavi | *Giltzak ahaztu zaizkit* |

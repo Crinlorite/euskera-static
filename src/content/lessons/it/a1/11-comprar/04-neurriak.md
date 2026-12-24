@@ -39,7 +39,7 @@ exercises:
   explanation: '*Kilo erdi* — "mezzo chilo". *Erdi* (mezzo) va DOPO l''unità, al contrario dell''italiano.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Più" in basco (per chiedere un po'' di più al negozio) = ___.'
+  prompt: '"Più" in basco (per chiedere un po'' di più in negozio) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -83,7 +83,7 @@ Saper chiedere quantità precise è la differenza tra "una mela" e "un chilo di 
 
 > **QUANTITÀ + PRODOTTO (senza articolo)**
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *kilo bat sagar* | un chilo di mele |
 | *bi kilo tomate* | due chili di pomodoro |
@@ -94,7 +94,7 @@ Saper chiedere quantità precise è la differenza tra "una mela" e "un chilo di 
 | *dozena bat arrautza* | una dozzina di uova |
 | *pakete bat makarroi* | un pacchetto di maccheroni |
 | *botila bat ardo* | una bottiglia di vino |
-| *lata bat tomate* | una lattina di pomodoro |
+| *lata bat tomate* | una scatola di pomodoro |
 
 > **Attenzione:** il prodotto va **senza articolo** (*sagar*, non *sagarra*). Questo è diverso dall'italiano e si impara con la pratica.
 
@@ -107,7 +107,7 @@ L'ordine è importante:
 
 ## Quantità approssimative
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *gehiago* | più |
 | *gutxiago* | meno |

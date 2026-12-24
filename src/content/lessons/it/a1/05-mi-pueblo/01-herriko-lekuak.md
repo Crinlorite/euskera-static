@@ -119,7 +119,7 @@ Prima di imparare a dare indicazioni, hai bisogno del vocabolario di base per pa
 
 ## Negozi e commercio
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *taberna* | bar |
 | *kafetegia* | caffetteria |
@@ -138,7 +138,7 @@ Prima di imparare a dare indicazioni, hai bisogno del vocabolario di base per pa
 
 ## Servizi
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *banketxea* / *aurrezki-kutxa* | banca / cassa di risparmio |
 | *kutxazain automatikoa* | bancomat |
@@ -157,7 +157,7 @@ Prima di imparare a dare indicazioni, hai bisogno del vocabolario di base per pa
 
 ## Trasporti e comunicazioni
 
-| Euskera | Italiano |
+| Basco | Italiano |
 |---|---|
 | *autobus-geltokia* | fermata dell'autobus |
 | *tren-geltokia* | stazione ferroviaria |

@@ -171,4 +171,4 @@ Questi ti serviranno tutti i giorni:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Stasera cenerò alle dieci.
 
-> **Nota culturale:** Euskal Herria (i Paesi Baschi) è famosa per il suo *iluntze* — quell'ora del tramonto in cui le *cuadrillas* (compagnie di amici) escono per il *poteo* (giro di bar per bere qualcosa). Non è né pomeriggio né sera: è un momento della giornata con una sua identità.
+> **Nota culturale:** Euskal Herria (i Paesi Baschi) è famosa per il suo *iluntze* — quell'ora del tramonto in cui le compagnie di amici escono per il *poteo* (giro di bar per bere qualcosa). Non è né pomeriggio né sera: è un momento della giornata con una sua identità.
