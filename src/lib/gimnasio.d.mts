@@ -4,6 +4,7 @@ export declare function duracionEsperada(frase: string): number;
 export declare class Oreja {
   constructor(frase: string, hz: number);
   voz: boolean;
+  readonly poco: boolean;
   nivel: number;
   tope: number;
   oye(trozo: Float32Array): 'fin' | 'nada' | 'tope' | null;

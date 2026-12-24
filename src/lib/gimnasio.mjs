@@ -71,6 +71,14 @@ export class Oreja {
     this.acabado = null;
   }
 
+  /**
+   * Lo que ha sonado dura mucho menos que la frase: seguramente un ruidito de la casa
+   * (hay móviles que dejan el fondo a cero y ahí cualquier cosa parece voz). No se deja
+   * de analizar, porque con mucho ruido también le pasa a quien sí ha hablado; pero si
+   * además no se reconoce ninguna palabra, lo «oído» es un invento y no se enseña.
+   */
+  get poco() { return this.hablado < this.esperada * 0.3; }
+
   oye(trozo) {
     if (this.acabado) return null;
     for (let i = 0; i < trozo.length; i++) {

@@ -93,6 +93,22 @@ test('si no oye nada, para a los 6 segundos y dice que no ha habido voz', () => 
   assert.equal(escucha(FRASE, [[1, 0], [0.05, 0.6], [20, 0]]).r, 'nada');
 });
 
+test('un ruidito suelto dura demasiado poco para ser la frase; hablar, no', () => {
+  const ruidito = escucha(FRASE, [[0.5, 0], [0.15, 0.02], [20, 0]], { ruido: 0 });
+  assert.equal(ruidito.o.poco, true);
+  for (const [tramos, op] of [
+    [[[0.8, 0], [1.1, 0.2], [6, 0]], {}],
+    [[[0.8, 0], [0.5, 0.2], [1.5, 0], [0.6, 0.2], [6, 0]], {}],
+    [[[0.8, 0], [1.1, 0.012], [6, 0]], { ruido: 0.0004 }],
+    [[[0.8, 0], [1.1, 0.2], [6, 0]], { ruido: 0.04 }],
+  ]) assert.equal(escucha(FRASE, tramos, op).o.poco, false);
+});
+
+test('el gimnasio solo calla lo oido si ha sonado poco y no se reconoce ninguna palabra', () => {
+  const gym = readFileSync(new URL('../src/components/exercises/MintzamenaGym.svelte', import.meta.url), 'utf8');
+  assert.match(gym, /if \(oreja\.poco && !hits\.some\(Boolean\)\) heard = '';/);
+});
+
 test('tiene un tope si el ruido no baja nunca', () => {
   const { r, t, o } = escucha(FRASE, [[0.8, 0], [60, 0.2]]);
   assert.ok(['tope', 'fin'].includes(r));

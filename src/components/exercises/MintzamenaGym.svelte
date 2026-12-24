@@ -274,6 +274,7 @@
       const out = await transcriber(mono, { language: 'basque', task: 'transcribe', max_new_tokens: 60 });
       heard = (out?.text ?? '').trim();
       hits = entendidas(target, heard);
+      if (oreja.poco && !hits.some(Boolean)) heard = '';
       performance.measure('kaixo-gimnasio', { start: inicio });
       phase = 'result';
     } catch (e) {
