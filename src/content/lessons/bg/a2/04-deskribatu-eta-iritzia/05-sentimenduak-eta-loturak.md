@@ -99,7 +99,7 @@ exercises:
 
 Повечето временни чувства са с *egon* + прилагателно или наречие за състояние:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Доволен | *Pozik nago* |
 | Тъжен | *Triste nago* |
@@ -117,7 +117,7 @@ exercises:
 
 Някои дълбоки чувства са с *izan*:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Страх ме е | *Beldur naiz* |
 | Прав си | *Arrazoia duzu* |
@@ -131,7 +131,7 @@ exercises:
 
 Много баска формула: чувството "ти дава" нещо:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Срам ме е | *Lotsa ematen dit* |
 | Жал ми е | *Pena ematen dit* |
@@ -146,7 +146,7 @@ exercises:
 
 За да изразиш **промяна на състоянието** ("изнервям се, развеселявам се, натъжавам се"):
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Изнервям се | *Urduri **jartzen naiz*** |
 | Натъжи се | *Triste **jarri zen*** |
@@ -164,7 +164,7 @@ exercises:
 | *aspertu* | отегчавам се |
 | *haserretu* | ядосвам се |
 | *lasaitu* | успокоявам се |
-| *poztu* | зарадвам се |
+| *poztu* | радвам се |
 | *triste jarri* / *atsekabetu* | натъжавам се |
 | *kezkatu* | тревожа се |
 
@@ -178,7 +178,7 @@ exercises:
 
 ### Добавяне
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Освен това | *gainera* |
 | И също | *eta baita ere* / *...ere* |
@@ -188,7 +188,7 @@ exercises:
 
 ### Причина / следствие
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Следователно | *beraz* |
 | Затова | *horregatik* |
@@ -198,7 +198,7 @@ exercises:
 
 ### Противопоставяне
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Въпреки това | *hala ere* |
 | Но | *baina* |
@@ -209,7 +209,7 @@ exercises:
 
 ### Подреждане на изказването
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | От една страна… от друга | *Alde batetik... bestetik...* |
 | Първо… после… | *Lehenengo... gero...* |
@@ -220,7 +220,7 @@ exercises:
 
 Тези конструкции се появяват на всеки изпит A2:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Нито… нито… | *Ez... ez...* |
 | И… и… | *Bai... bai...* / *Hala... nola...* |
@@ -231,7 +231,7 @@ exercises:
 >
 > *Bai goizean, bai arratsaldean, lan egin behar dut.* — И сутрин, и следобед трябва да работя.
 
-## Мини текст с мнение
+## Минитекст с мнение
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 

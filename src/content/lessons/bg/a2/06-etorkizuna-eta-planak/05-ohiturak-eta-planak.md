@@ -60,7 +60,7 @@ exercises:
   - eu: egin ohi dut
     es: обикновено правя
   - eu: bazkaldu ohi dugu
-    es: обикновено ядем
+    es: обикновено обядваме
   - eu: etorri ohi da
     es: обикновено идва
   - eu: erre ohi nuen
@@ -78,7 +78,7 @@ exercises:
   - eu: ia inoiz ez
     es: почти никога
   - eu: igandeetan
-    es: в неделите
+    es: през неделите
   - eu: goizero
     es: всяка сутрин
   - eu: urtero
@@ -106,7 +106,7 @@ exercises:
 
 > **причастие + ohi + спомагателен глагол**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Обикновено ходя на работа с колело | *Lanera bizikletaz joan **ohi** naiz* |
 | Обикновено обядваме у баба | *Amonaren etxean bazkaldu **ohi** dugu* |
@@ -122,7 +122,7 @@ exercises:
 
 ## Наречията, които придружават навика
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Обикновено | *normalean* |
 | В повечето случаи | *gehienetan* |
@@ -130,11 +130,11 @@ exercises:
 | Понякога | *batzuetan* |
 | Почти никога | *ia inoiz ez* |
 | Всяка сутрин / всяка година | *goizero / urtero* |
-| В неделите | *igandeetan* |
+| През неделите | *igandeetan* |
 
 ## Пълната карта на времената (твоят окончателен пищов)
 
-| Идея | Euskera | Време |
+| Идея | Баски | Време |
 |---|---|---|
 | Ходя (навик) | *joaten naiz* / *joan ohi naiz* | обичайно сегашно |
 | В момента отивам | *joaten ari naiz* | сегашно в ход |
@@ -145,7 +145,7 @@ exercises:
 
 Шест клетки. Един-единствен глагол. **Всичките са твои.**
 
-## Мини текст: преди, сега и утре
+## Минитекст: преди, сега и утре
 
 > *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 

@@ -129,7 +129,7 @@ exercises:
 - **Bilbotik Madrilera trenez gatoz.** — Идваме от Билбао до Мадрид с влак.
 - **Etxetik euskaltegira oinez noa.** — Отивам от вкъщи до euskaltegi пеша.
 
-## Мини разговор
+## Миниразговор
 
 > — *Aupa! Bihar Bilbora **noa**.* — Здравей! Утре отивам в Билбао.
 >

@@ -133,7 +133,7 @@ exercises:
 
 ## Примери в контекст
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Казах ти го миналата седмица | *Esan **nizun** joan den astean* |
 | Дадох му ключовете | *Giltzak eman **nizkion*** |
@@ -153,7 +153,7 @@ exercises:
 - *Ekarri ziguten* — донесоха ни
 - *Erosi nion* — купих му/ѝ
 
-## Мини разказ
+## Миниразказ
 
 > *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azken aldian Donostian zegoela bizitzen.*
 

@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: да пазарувам
   - eu: bazkaltzera
-    es: да ям
+    es: да обядвам
   - eu: ikastera
     es: да уча
 - id: ex-nz-mp
@@ -146,7 +146,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — Отиват в Мадрид. |
 | mendi (планина) | **mendira** | *Mendira goaz larunbatean.* — В събота отиваме в планината. |
 
-> **Мини трик:** *non* → *nora* следват същия модел като *kale-an* → *kale-ra*. Ако знаеш как да образуваш *Bilbon* (в Билбао — местоположение), знаеш и *Bilbora* (към Билбао): смени *-n* с *-ra*. Ако знаеш *Madrilen*, знаеш и *Madrilera*. Внимавай с *Iruñea*: крайното *-a* е членът и отпада пред *-ra*: *Iruñean*, но *Iruñera*.
+> **Минитрик:** *non* → *nora* следват същия модел като *kale-an* → *kale-ra*. Ако знаеш как да образуваш *Bilbon* (в Билбао — местоположение), знаеш и *Bilbora* (към Билбао): смени *-n* с *-ra*. Ако знаеш *Madrilen*, знаеш и *Madrilera*. Внимавай с *Iruñea*: крайното *-a* е членът и отпада пред *-ra*: *Iruñean*, но *Iruñera*.
 
 ## Zertara? — "За какво?"
 
@@ -161,7 +161,7 @@ exercises:
 
 > **Модел:** *(корен на глагола: причастието без -i, -tu или -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. По същество това е българското "отивам да + глагол".
 
-## Мини разговор
+## Миниразговор
 
 > — *Nora zoaz, Maialen?* — Накъде отиваш, Маялен?
 >

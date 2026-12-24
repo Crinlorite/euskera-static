@@ -95,7 +95,7 @@ exercises:
 
 > **ba- + спомагателен глагол в сегашно време, ... + бъдеще време**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Ако вали, няма да отида | *Euria egiten **badu**, ez naiz joango* |
 | Ако имаш време, ела | *Astia **baduzu**, etorri* |
@@ -193,7 +193,7 @@ exercises:
 
 ## Много полезни устойчиви изрази
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Би ли искал…? | *Nahi **zenuke**…?* |
 | Бих искал… | *Gustatuko **litzaidake**…* |
@@ -201,7 +201,7 @@ exercises:
 | С удоволствие бих отишъл | *Gustura **joango nintzateke*** |
 | Бих си помислил | *Pentsatuko **nuke*** |
 
-## Мини диалог
+## Минидиалог
 
 > *— Olatz, **nahi zenuke** zinemara joan?*
 >

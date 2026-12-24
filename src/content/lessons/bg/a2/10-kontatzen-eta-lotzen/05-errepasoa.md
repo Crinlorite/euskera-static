@@ -19,7 +19,7 @@ exercises:
   - Bihar mendira joango naiz lagunekin
   - Bihar mendira joaten ari nintzen
   answer: 2
-  explanation: 'Bihar (утре) изисква бъдеще време: joango naiz. Останалите смесват невъзможни думи за време и времена — класическата грешка, която A2 вече не прощава.'
+  explanation: 'Bihar (утре) изисква бъдеще време: joango naiz. Останалите смесват несъвместими показатели за време и глаголни времена — класическата грешка, която A2 вече не прощава.'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
   prompt: ПРЕГОВОР · "Дадох ключовете на съседа" = …
@@ -76,7 +76,7 @@ exercises:
   - eu: iritsi nintzenean
     es: когато пристигнах
   - eu: bazkaldu ondoren
-    es: след ядене
+    es: след обяда
   - eu: ikasteko / ikastera
     es: за да уча / (отивам) да уча
   - eu: handiegia
@@ -110,7 +110,7 @@ exercises:
 
 ## Картата на това, което вече е твое
 
-**От A1 донесе**: сегашно време, NOR-NORK, падежи, часове, пазаруване, вкусове.
+**От A1 донесе**: сегашно време, NOR-NORK, падежи, часове, пазаруване, предпочитания.
 
 **A2 ти даде:**
 
@@ -124,7 +124,7 @@ exercises:
 | **Бъдеще време и планове** | *joango naiz · asmoa dut* |
 | **Пътувания** | *joan-etorria, erreserba* |
 | **Ежедневни задачи** | *hitzordua, transferentzia* |
-| **Свободно време и вкусове** | *irakurtzea gustatzen zait* |
+| **Свободно време и предпочитания** | *irakurtzea gustatzen zait* |
 | **Свързване** | *-nean · aurretik/ondoren · -tzeko/-tzera · ea -n* |
 
 ## Финалният текст (цялото ниво в един абзац)

@@ -92,7 +92,7 @@ exercises:
 
 В много ежедневни заповеди глаголът се появява във формата на причастие без спомагателен глагол:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Вземи | *Hartu* |
 | Седни | *Eseri* |
@@ -126,7 +126,7 @@ exercises:
 
 Когато даваш заповед с две допълнения ("дай ми това", "кажи му онова"), баският има много полезни кратки форми:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Дай ми | *Emadazu* / *Eman iezadazu* |
 | Кажи ми | *Esadazu* / *Esan iezadazu* |
@@ -158,7 +158,7 @@ exercises:
 - **Клас:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
 - **Лекар:** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
 
-## Мини текст
+## Минитекст
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >

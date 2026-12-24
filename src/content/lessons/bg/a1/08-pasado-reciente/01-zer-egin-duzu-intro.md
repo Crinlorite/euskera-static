@@ -60,7 +60,7 @@ exercises:
   - eu: gaur arratsaldean
     es: днес следобед
   - eu: partizipioa
-    es: 'partizipio (формата на глагола: jan, edan, joan, ikusi)'
+    es: 'причастие (формата на глагола: jan, edan, joan, ikusi)'
   - eu: jan dut
     es: ядох
   - eu: joan naiz
@@ -79,7 +79,7 @@ exercises:
 
 ## Формулата е много проста
 
-> **Partizipioa + спомагателен глагол (izan или ukan)**
+> **Причастие + спомагателен глагол (izan или ukan)**
 
 В сравнение с обичайното действие от предишния раздел се променя само едно: глаголът е **без -tzen / -ten**:
 
@@ -128,7 +128,7 @@ exercises:
 | zuek (вие) | duzue | *jan **duzue*** (ядохте) |
 | haiek (те) | dute | *ikusi **dute*** (видяха) |
 
-## Мини разговор
+## Миниразговор
 
 > *— Kaixo, Maialen! Zer moduz?*
 >

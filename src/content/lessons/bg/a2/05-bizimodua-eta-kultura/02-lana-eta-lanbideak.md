@@ -85,7 +85,7 @@ A2 ти отваря света на **работата** отвъд "студе
 
 A1 обхващаше класическите (*medikua, ikaslea, irakaslea, sukaldaria*). В A2 добавяш:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Журналист/ка | *kazetaria* |
 | Програмист | *programatzailea* |
@@ -111,7 +111,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 
 Припомни си тази наставка от A1 — продуктивна е и при занаятите:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Баскоговорящ | *euskalduna* |
 | Шампион (който има txapela) | *txapelduna* |
@@ -119,7 +119,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 
 ## Да говорим за работата
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Какво работиш? | *Zertan egiten duzu lan?* |
 | Работя в офис | *Bulego batean lan egiten dut* |
@@ -132,7 +132,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 
 ## Работен ден и разписание
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Пълен работен ден | *Lanaldi osoa* |
 | Половин работен ден | *Lanaldi erdia* |
@@ -146,7 +146,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 
 Типични стъпки и речник:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Обява за работа | *lan-eskaintza* |
 | Автобиография / CV | *curriculuma* |
@@ -160,7 +160,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 
 ## Типични изрази на интервю
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Разкажи ми нещо за себе си | *Konta iezadazu zerbait zuri buruz* |
 | Защо искаш тази позиция? | *Zergatik nahi duzu lanpostu hau?* |
@@ -175,7 +175,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 
 > **спрегнат глагол + -(e)n + съществително**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Работата, която имам | *Daukadan lana* |
 | Фирмата, в която работя | *Lan egiten dudan enpresa* |
@@ -189,7 +189,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 
 > Това е ключово средство на ниво A2, което в раздел 5 се появява с няколко употреби: на интервюто (*duzun esperientzia*) и при представяне (*ezagutzen dudan jendea*). В B1 се задълбочава.
 
-## Мини диалог: lan-elkarrizketa
+## Минидиалог: lan-elkarrizketa
 
 > *— Egun on. Eseri, mesedez. **Konta iezadazu** zertan **lan egin duzun** orain arte.*
 >
@@ -199,7 +199,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 >
 > *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
 
-## Мини текст: описание на работата
+## Минитекст: описание на работата
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 

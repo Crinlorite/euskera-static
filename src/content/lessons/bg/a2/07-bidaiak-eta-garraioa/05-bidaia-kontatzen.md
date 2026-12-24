@@ -114,7 +114,7 @@ exercises:
 
 ## Изрази за присъда
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Прекарахме страхотно | *Primeran pasatu genuen* |
 | Струваше си | *Merezi izan zuen* |

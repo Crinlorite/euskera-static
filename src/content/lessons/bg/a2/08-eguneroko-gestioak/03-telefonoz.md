@@ -93,7 +93,7 @@ exercises:
 
 ## Вдигане и въпроси
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Да? Кажете? | *Bai, esan?* |
 | Кой е? | *Nor da?* |
@@ -114,11 +114,11 @@ exercises:
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Обърни внимание: *esan behar diot* (трябва да ѝ кажа), *esango diot* (ще ѝ кажа), *deitzeko* (да ми се обади: поръчките, които са молба, вървят с *-t(z)eko*; тези, които са сведения — с *-la*, както *bilera bihar dela*) — NOR-NORI-NORK от раздел 03 командва по телефона. Обаждането е *deitu* + NORI: *deitu diot* (обадих ѝ се), *deituko dizut* (ще ти се обадя).
+Обърни внимание: *esan behar diot* (трябва да ѝ кажа), *esango diot* (ще ѝ кажа), *deitzeko* (да ми се обади: поръченията, които са молба, вървят с *-t(z)eko*; тези, които са сведения — с *-la*, като *bilera bihar dela*) — NOR-NORI-NORK от раздел 03 командва по телефона. Обаждането е *deitu* + NORI: *deitu diot* (обадих ѝ се), *deituko dizut* (ще ти се обадя).
 
 ## Технически проблеми (класиката)
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Дава заето | *Komunikatzen ari da* |
 | Няма обхват | *Estaldurarik ez dago* |

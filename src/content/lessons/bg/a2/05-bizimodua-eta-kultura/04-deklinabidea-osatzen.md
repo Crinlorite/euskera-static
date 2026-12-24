@@ -107,7 +107,7 @@ exercises:
 
 > **-(r)aino** към съществителното (следва правилото на NORA: гласна → +raino, съгласна → +eraino)
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | До планината | *mendi**raino*** |
 | До Билбао | *Bilbo**raino*** |
@@ -123,12 +123,12 @@ exercises:
 
 > **-(r)antz** към съществителното (същият модел като NORA)
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Към планината | *mendi**rantz*** |
 | Към вкъщи | *etxe**rantz*** |
 | На юг | *hego**rantz*** |
-| Към теб | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Към теб | *zu**ganantz*** (при хора *-rantz* стои след *-gan-*, както при *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Тръгнах към вкъщи.
 >
@@ -162,7 +162,7 @@ exercises:
 
 Вече видя *NON* (-an: в) в A1. **NONGO** и **NOIZKO** превръщат място или време в **определение**:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Хората **от** Билбао | *Bilbo**ko** jendea* |
 | Музеят **в** Доностия | *Donostia**ko** museoa* |
@@ -183,7 +183,7 @@ exercises:
 >
 > *Mendi**etako** loreak ederrak dira.* — Планинските цветя са красиви.
 
-## Обобщителна мини таблица
+## Обобщителна минитаблица
 
 | Падеж | Наставка | Въпрос | Пример |
 |---|---|---|---|
@@ -194,7 +194,7 @@ exercises:
 | NONGO | -ko | откъде (определение)? | *Donostiako* |
 | NOIZKO | -ko / -go | откога? | *gaurko, atzoko, oraingo* |
 
-## Обобщителен мини текст
+## Обобщителен минитекст
 
 > *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
@@ -215,7 +215,7 @@ exercises:
 | NONGO | откъде (опр.)? | -ko | *etxeko* |
 | NORENTZAT | за кого? | -arentzat | *etxearentzat* |
 | NORAINO | докъде? | -raino | *etxeraino* |
-| NORANTZ | към какво? | -rantz | *etxerantz* |
+| NORANTZ | накъде? | -rantz | *etxerantz* |
 | NORENGATIK | заради кого? | -arengatik | *etxearengatik* |
 | ZEREZ / ZERTAZ | инструментал | -z | *etxez* |
 | -RIK | партитив (отрицание) | -rik | *etxerik (ez dago)* |

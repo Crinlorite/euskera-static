@@ -130,13 +130,13 @@ exercises:
 | *erori* | падам | *Erori zaizu boligrafoa* (падна ти химикалката) |
 | *gertatu* | случва ми се | *Zer gertatu zaizu?* (какво ти се случи?) |
 | *interesatu* | интересува ме | *Politika interesatzen zait* (интересува ме политиката) |
-| *axola izan* | има значение за мен | *Ez zait axola* (не ме интересува) |
+| *axola izan* | има значение | *Ez zait axola* (няма значение за мен) |
 
 ## Структура: подлогът е нещото
 
 > **NORI + NOR + глагол + спомагателен NOR-NORI**
 
-| Български | Euskera | Обозначение |
+| Български | Баски | Обозначение |
 |---|---|---|
 | Харесва ми киното | *Niri zinea **gustatzen zait*** | NORI + NOR ед.ч. + zait |
 | Харесват ми филмите | *Niri filmak **gustatzen zaizkit*** | NORI + NOR мн.ч. + zaizkit |
@@ -160,7 +160,7 @@ exercises:
 
 Една от най-полезните формули на ниво A2:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Струва ми се добре | *Ondo iruditzen zait* |
 | Струва ми се интересно | *Interesgarria iruditzen zait* |
@@ -170,14 +170,14 @@ exercises:
 
 ## *Ahaztu zait* — забравих
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Забравих | *Ahaztu zait* |
 | Забравих си ключовете | *Giltzak ahaztu zaizkit* |
 | Всичко забравя | *Dena ahazten zaio* |
 | Да не забравиш! | *Ez ahaztu!* |
 
-## Мини диалог
+## Минидиалог
 
 > *— Olatz, **zer iruditzen zaizu** Bilboko jatetxe berria?*
 >

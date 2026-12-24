@@ -41,7 +41,7 @@ exercises:
   explanation: '"Lan" (работа) + "kide" (член/другар) = "колега".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: "Моята компания = nire ___."
+  prompt: "Моята компания (група приятели) = nire ___."
   answers: ["kuadrilla"]
   explanation: "\"Kuadrilla\" е заемка от испанското \"cuadrilla\" и в Euskal Herria е централна част от обществения живот."
 - id: ex-10-01-fc
@@ -57,8 +57,8 @@ exercises:
     - { eu: "ezaguna", es: "познат/а" }
     - { eu: "ezezaguna", es: "непознат/а" }
     - { eu: "kuadrilla", es: "компания" }
-    - { eu: "kuadrillakide", es: "член на компанията" }
-    - { eu: "bikotekidea", es: "партньор, двойка" }
+    - { eu: "kuadrillakide", es: "член на приятелската компания" }
+    - { eu: "bikotekidea", es: "партньор" }
     - { eu: "nire ondoko bizilaguna", es: "съседът/съседката ми от съседния апартамент" }
     - { eu: "gazteen kuadrilla", es: "компанията на младите" }
 ---
@@ -67,7 +67,7 @@ exercises:
 
 ## Ключовите думи
 
-| Euskera | Български | Вид отношение |
+| Баски | Български | Вид отношение |
 |---|---|---|
 | *laguna* | приятел/ка | лично доверие |
 | *lagun mina* | най-добър приятел | максимално доверие |
@@ -75,7 +75,7 @@ exercises:
 | *auzokidea* | съсед/ка | от квартала |
 | *ikaskidea* | съученик, състудент | euskaltegi, гимназия, университет |
 | *lankidea* | колега | от офиса |
-| *ezaguna* | познат/а | струва ти се познат, но отношенията са малко |
+| *ezaguna* | познат/а | струва ти се познат, но не сте близки |
 | *ezezaguna* | непознат/а | не го познаваш |
 
 ## Наставката -kide

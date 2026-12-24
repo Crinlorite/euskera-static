@@ -71,9 +71,9 @@ exercises:
 
 Най-простата и тази, която ще чуваш най-често:
 
-> **partizipioa + ahal + спомагателен глагол**
+> **причастие + ahal + спомагателен глагол**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Можеш ли да дойдеш? | *Etorri **ahal zara**?* |
 | Може ли да вляза? | *Sartu **ahal naiz**?* |
@@ -131,7 +131,7 @@ exercises:
 
 > **ezin + спомагателен глагол + глагол**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Не мога да дойда | *Ezin **naiz etorri*** |
 | Не мога да отида | *Ezin naiz joan* |
@@ -164,7 +164,7 @@ exercises:
 
 ## *Ahal izan* в други времена
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Успях да отида | *Joan ahal izan naiz* |
 | Ще мога да отида | *Joan ahal izango naiz* |
@@ -172,14 +172,14 @@ exercises:
 
 ## Ежедневни примери
 
-- *Lagunduko didazu, mesedez?* — Помагаш ли ми, моля? (за да поискаш услуга, се използва бъдеще време, а не *ahal*)
+- *Lagunduko didazu, mesedez?* — Ще ми помогнеш ли, моля? (за да поискаш услуга, се използва бъдеще време, а не *ahal*)
 - *Bihar ezin naiz etorri.* — Утре не мога да дойда.
 - *Hau uler dezaket.* — Това мога да го разбера.
 - *Ezin duzu hori egin.* — Не можеш да направиш това.
 - *Goazen lasai, denbora dugu eta.* — Да вървим спокойно, имаме време.
 - *Etxea bihar eros daiteke.* — Къщата може да се купи утре.
 
-## Мини диалог
+## Минидиалог
 
 > *— Anboto, **etor zaitezke** bihar afaltzera?*
 >

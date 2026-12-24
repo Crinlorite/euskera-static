@@ -95,7 +95,7 @@ exercises:
 
 ## В банката (banketxea)
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Сметката | *kontua* |
 | Откривам сметка | *kontua ireki / zabaldu* |
@@ -104,7 +104,7 @@ exercises:
 | Преводът | *transferentzia* |
 | Картата | *txartela* |
 | Банкоматът | *kutxazaina* |
-| Таксата, комисионната | *komisioa* |
+| Таксата, комисионата | *komisioa* |
 
 > *Egun on, **kontu bat ireki nahi nuke**.* — Добър ден, бих искал да открия сметка.
 >
@@ -116,7 +116,7 @@ exercises:
 
 ## В пощата (postetxea)
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Писмото | *gutuna* |
 | Колетът | *paketea* |
@@ -133,7 +133,7 @@ exercises:
 >
 > *— Ederki. **Hemen sinatu**, mesedez.* — Чудесно. Подпишете тук, моля.
 
-## Известие за колет (спорното листче)
+## Известие за колет (листчето на раздора)
 
 > *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* — Можете да получите колета си в пощата, от понеделник до петък, от 8:30 до 14:30. Моля, носете личната си карта.
 

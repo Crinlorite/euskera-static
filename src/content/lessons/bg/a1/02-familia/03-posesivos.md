@@ -64,5 +64,5 @@ exercises:
 
 - *Nire aita Mattin da.* — Баща ми е Матин.
 - *Zure ama nongoa da?* — Откъде е майка ти?
-- *Bere arreba Donostiakoa da.* — Сестра му/ѝ е от Доностия.
+- *Bere arreba Donostiakoa da.* — Сестра му е от Доностия.
 - *Gure aitona-amonak Bilbon bizi dira.* — Нашите баба и дядо живеят в Билбао.

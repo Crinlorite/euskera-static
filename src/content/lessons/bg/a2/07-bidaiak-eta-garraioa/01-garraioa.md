@@ -88,19 +88,19 @@ exercises:
 
 ## Средствата
 
-| Български | Euskera | "С…" (инструментал) |
+| Български | Баски | "С…" (инструментал) |
 |---|---|---|
 | Влакът | *trena* | *trenez* |
 | Автобусът | *autobusa* | *autobusez* |
 | Самолетът | *hegazkina* | *hegazkinez* |
 | Корабът | *itsasontzia* | *itsasontziz* |
-| Колата | *autoa* (coloquial: *kotxea*) | *autoz* |
+| Колата | *autoa* (разговорно: *kotxea*) | *autoz* |
 | Велосипедът | *bizikleta* | *bizikletaz* |
 | Пеша | — | *oinez* |
 
 ## Местата
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Гарата (влак/автобус) | *(tren-/autobus-)geltokia* |
 | Летището | *aireportua* |

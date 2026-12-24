@@ -74,7 +74,7 @@ exercises:
 
 За да организираш поръчката си, има три много полезни думи:
 
-| Euskera | Български |
+| Баски | Български |
 |---|---|
 | *Hasteko...* | За начало... |
 | *Bigarrenerako...* | За второ... |
@@ -105,7 +105,7 @@ exercises:
 - **Ez zait gustatzen.** — Не ми харесва.
 - **... gustatzen zait.** — Харесвам...
 
-## Мини диалог на масата
+## Минидиалог на масата
 
 > **Zerbitzaria:** *Egun on! Zer nahi duzue bazkaltzeko?*
 >

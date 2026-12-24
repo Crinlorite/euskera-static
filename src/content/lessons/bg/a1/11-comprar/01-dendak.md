@@ -19,9 +19,9 @@ exercises:
   - eu: okindegia
     es: пекарна
   - eu: arrandegia
-    es: рибарски магазин
+    es: рибен магазин
   - eu: fruta-denda
-    es: плодове и зеленчуци
+    es: магазин за плодове и зеленчуци
   - eu: supermerkatua
     es: супермаркет
   - eu: kutxazain automatikoa
@@ -45,7 +45,7 @@ exercises:
   - Arrandegira
   - Fruta-dendara
   answer: 2
-  explanation: '*Arrandegia* идва от *arrain* (риба). Наставката *-ra* показва целта: "отивам в рибарския магазин".'
+  explanation: '*Arrandegia* идва от *arrain* (риба). Наставката *-ra* показва посоката: "отивам в рибния магазин".'
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Месарницата = ___ (цялата дума, в единствено число с член)."
@@ -61,9 +61,9 @@ exercises:
   - eu: okindegia
     es: пекарна
   - eu: arrandegia
-    es: рибарски магазин
+    es: рибен магазин
   - eu: fruta-denda
-    es: плодове и зеленчуци
+    es: магазин за плодове и зеленчуци
   - eu: supermerkatua
     es: супермаркет
   - eu: hipermerkatua
@@ -88,12 +88,12 @@ exercises:
 
 ## Хранителни магазини
 
-| Euskera | Български | Какво се продава |
+| Баски | Български | Какво се продава |
 |---|---|---|
 | *harategia* | месарница | haragia (месо) |
 | *okindegia* | пекарна | ogia (хляб) |
-| *arrandegia* | рибарски магазин | arraina (риба) |
-| *fruta-denda* | плодове и зеленчуци | frutak, barazkiak |
+| *arrandegia* | рибен магазин | arraina (риба) |
+| *fruta-denda* | магазин за плодове и зеленчуци | frutak, barazkiak |
 | *supermerkatua* | супермаркет | всичко |
 | *hipermerkatua* | хипермаркет | големи търговски обекти |
 | *azoka* / *plaza* | пазар / пазарен площад | различни сергии |
@@ -104,14 +104,14 @@ exercises:
 
 - *ogi* (хляб) → **okindegia** (пекарна)
 - *haragi* (месо) → **harategia** (месарница)
-- *arrain* (риба) → **arrandegia** (рибарски магазин)
+- *arrain* (риба) → **arrandegia** (рибен магазин)
 - *gozo* (сладко) → **gozotegia** (сладкарница)
 
 > Когато откриеш модела *-tegi* / *-degi*, ще можеш да разпознаваш и други магазини, дори да не си ги виждал преди.
 
 ## Други полезни места
 
-| Euskera | Български |
+| Баски | Български |
 |---|---|
 | *kutxazain automatikoa* | банкомат |
 | *banketxea* | банка |
@@ -120,7 +120,7 @@ exercises:
 
 ## Как да кажеш накъде отиваш
 
-За да отидеш в магазин, използвай падежа **NORA** с наставката `-ra` (цел):
+За да отидеш в магазин, използвай падежа **NORA** с наставката `-ra` (посока):
 
 - *Okindegi**ra** noa.* — Отивам в пекарната.
 - *Harategi**ra** joango naiz.* — Ще отида в месарницата.

@@ -92,7 +92,7 @@ exercises:
 
 > **ez + причастие**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Не пуши | *Ez erre* |
 | Не пий алкохол | *Ez edan alkoholik* |
@@ -108,7 +108,7 @@ exercises:
 
 В по-официални текстове или когато искаш да подчертаеш забраната, се появява формата с *ezazu*:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Не взимай това | *Ez ezazu hartu hau* |
 | Не забравяй | *Ez ezazu ahaztu* |
@@ -122,7 +122,7 @@ exercises:
 
 ### *Hobe duzu + -tzea* — "по-добре (ти) да..."
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | По-добре си почини | *Hobe duzu **deskantsatzea*** |
 | По-добре тръгни рано | *Hobe duzu goiz **joatea*** |
@@ -132,7 +132,7 @@ exercises:
 
 ### *Komeni zaizu / komeni da* — "добре е за теб / добре е"
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Добре ще е да ходиш повече | *Gehiago **ibiltzea** komeni zaizu* |
 | Добре е да се ядат плодове | *Fruta **jatea** komeni da* |
@@ -153,7 +153,7 @@ exercises:
 
 > *Bizimodu osasuntsua eduki nahi duzu? **Hartu** fruta egunero. **Egin** kirola astean hiru aldiz. **Ez erre** eta **ez edan alkohol askorik**. Eta gauean, **saiatu** zazpi-zortzi ordu lo egiten. **Hobe duzu** lasai egotea, urduri egotea baino.*
 
-## Мини диалог: при диетолога
+## Минидиалог: при диетолога
 
 > *— Olatz, gehiegi pisatzen duzu eta tentsioa altu daukazu. Aldatu egin behar duzu.*
 >

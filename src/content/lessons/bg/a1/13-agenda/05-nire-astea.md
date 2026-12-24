@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"Утре ще отида на спортен комплекс\" =…"
+  prompt: "\"Утре ще отида в спортния комплекс\" =…"
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
     - "Bihar kiroldegian nago"
     - "Kiroldegira bihar dut"
   answer: 1
-  explanation: "Бъдеще време: *joan + go = joango* + *naiz* (аз). *Kiroldegira* = на спортния комплекс (наставката за цел -ra)."
+  explanation: "Бъдеще време: *joan + go = joango* + *naiz* (аз). *Kiroldegira* = в спортния комплекс (наставката за посока -ra)."
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"В събота ще се видя с Маялен на кафе" =…'
@@ -52,7 +52,7 @@ exercises:
     - { eu: "agenda", es: "график, бележник" }
     - { eu: "Asteko agenda", es: "Седмичният график" }
     - { eu: "Zer egingo duzu astelehenean?", es: "Какво ще правиш в понеделник?" }
-    - { eu: "Kiroldegira joango naiz", es: "Ще отида на спортен комплекс" }
+    - { eu: "Kiroldegira joango naiz", es: "Ще отида в спортния комплекс" }
     - { eu: "Lagunekin afaltzera joango gara", es: "Ще отидем на вечеря с приятелите" }
     - { eu: "Asteburu honetan mendira joango gara", es: "Този уикенд ще отидем в планината" }
     - { eu: "Datorren astean lan asko izango dut", es: "Следващата седмица ще имам много работа" }
@@ -87,7 +87,7 @@ exercises:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> В понеделник ще отида на спортен комплекс. Във вторник имам урок по баски. В сряда ще имам събрание. В четвъртък ще почивам. В петък ще отидем на вечеря с приятелите. През уикенда ще отидем в планината.
+> В понеделник ще отида в спортния комплекс. Във вторник имам урок по баски. В сряда ще имам събрание. В четвъртък ще почивам. В петък ще отидем на вечеря с приятелите. През уикенда ще отидем в планината.
 
 ## Основен шаблон
 
@@ -119,7 +119,7 @@ exercises:
 | eraman | eramango dut | ще (го) занеса |
 | erosi | erosiko dut | ще (го) купя |
 
-## Мини история: седмицата на Ирачe
+## Миниистория: седмицата на Ираче
 
 Прочети този измислен график и обърни внимание на думите за време:
 

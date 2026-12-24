@@ -95,7 +95,7 @@ exercises:
 
 ## Вкъщи
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Кучето | *txakurra* |
 | Котката | *katua* |
@@ -106,7 +106,7 @@ exercises:
 
 ## В стопанството (baserria)
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Кравата | *behia* |
 | Овцата / агнето | *ardia / arkumea* |
@@ -115,11 +115,11 @@ exercises:
 | Кокошката / петелът | *oiloa / oilarra* |
 | Магарето | *astoa* |
 
-> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — В стопанството имат крави, овце и кокошки. Всяка сутрин събират мляко и яйца.
+> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — В стопанството имат крави, овце и кокошки. Всяка сутрин вземат мляко и яйца.
 
 ## В гората и в небето
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Глиганът | *basurdea* |
 | Лисицата | *azeria* |

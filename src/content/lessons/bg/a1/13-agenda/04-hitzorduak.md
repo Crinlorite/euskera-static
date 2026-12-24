@@ -95,7 +95,7 @@ exercises:
 
 ## Ключов речник
 
-| Euskera | Български |
+| Баски | Български |
 |---|---|
 | *hitzordua* | среща, час (уговорен с някого) |
 | *bilera* | събрание |
@@ -153,7 +153,7 @@ exercises:
 - **Lanpetuta nago.** — Зает/заета съм.
 - **Gauza asko egin behar ditut.** — Имам много неща за вършене.
 
-## Мини диалог
+## Минидиалог
 
 > — *Aizu, kafe bat hartuko dugu bihar?*
 >

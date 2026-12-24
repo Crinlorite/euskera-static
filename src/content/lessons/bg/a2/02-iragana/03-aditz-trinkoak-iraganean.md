@@ -157,7 +157,7 @@ exercises:
 
 Други синтетични глаголи NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) се срещат по-рядко в ежедневното A2; достатъчно е да ги разпознаваш.
 
-## Мини текст
+## Минитекст
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 

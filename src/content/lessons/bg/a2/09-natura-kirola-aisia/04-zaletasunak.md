@@ -98,7 +98,7 @@ exercises:
 
 > **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Обичам да чета | *Irakurtzea gustatzen zait* |
 | Обожавам да готвя | *Asko gustatzen zait sukaldatzea* |
@@ -110,7 +110,7 @@ exercises:
 
 ## Каталогът на хобитата
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Да чета / да пиша | *irakurtzea / idaztea* |
 | Да слушам музика | *musika entzutea* |

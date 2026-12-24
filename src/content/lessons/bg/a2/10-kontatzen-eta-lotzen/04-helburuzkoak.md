@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Helburuzkoak — за какво и защо
+title: Helburuzkoak — за какво и с каква цел
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: да уча (с движение)
   - eu: bazkaltzera
-    es: да ям (с движение)
+    es: да обядвам (с движение)
   - eu: erostera noa
     es: отивам да купя
   - eu: bisitatzera etorri dira

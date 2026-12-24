@@ -56,7 +56,7 @@ exercises:
     - { eu: "bertsolaria", es: "бертсоларият (импровизиращ певец на стихове)" }
     - { eu: "San Joan sua", es: "еньовденският огън" }
     - { eu: "Olentzero", es: "Олентсеро (коледният въглищар)" }
-    - { eu: "Korrika", es: "Korrika (бяг в подкрепа на баския)" }
+    - { eu: "Korrika", es: "Korrika (пробег в подкрепа на баския език)" }
     - { eu: "aratusteak / inauteriak", es: "карнавал" }
     - { eu: "lehen", es: "преди" }
     - { eu: "orain", es: "сега" }
@@ -66,7 +66,7 @@ exercises:
   pairs:
     - { eu: "San Joan", es: "23 юни: огньове" }
     - { eu: "Olentzero", es: "24 декември: въглищарят" }
-    - { eu: "Korrika", es: "бяг в подкрепа на баския" }
+    - { eu: "Korrika", es: "пробег в подкрепа на баския език" }
     - { eu: "Aste Nagusia", es: "Голямата седмица в Билбао" }
     - { eu: "Aratusteak", es: "карнавал" }
     - { eu: "Santa Agata", es: "песни от къща на къща" }
@@ -82,14 +82,14 @@ exercises:
 | 31 декември | *Urtezahar* | Новогодишна нощ |
 | 24 декември | *Olentzero* | Въглищар, който носи подаръци |
 | Февруари / март | *Inauteriak / Aratusteak* | Карнавал |
-| 5 февруари | *Santa Agata* (popular: *Santa Ageda*) | Традиционни песни от къща на къща |
-| На всеки две години | *Korrika* | Народен бяг в подкрепа на баския |
+| 5 февруари | *Santa Agata* (народно: *Santa Ageda*) | Традиционни песни от къща на къща |
+| На всеки две години | *Korrika* | Народен пробег в подкрепа на баския език |
 | Август | *Aste Nagusia* | Голямата седмица в Билбао |
 | Местен (във всяко село) | *Herriko jaiak* | Празникът на селото |
 
 ## Речник за празници
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Празник | *jaia* |
 | Празнуване | *ospakizuna* |
@@ -105,7 +105,7 @@ exercises:
 
 ## Персонажи и елементи на баската култура
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Бертсоларий (импровизиращ стихове) | *bertsolaria* |
 | Трикитиларий (акордеонист) | *trikitilaria* |
@@ -121,7 +121,7 @@ exercises:
 
 Културното сравнение минава през тези две думи:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Преди | *lehen* |
 | Сега | *orain* |
@@ -136,7 +136,7 @@ exercises:
 
 ## Сравняване на места: *bai... bai...*, *baita... ere*
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | И в X, и в Y | *Bai X-(e)an, bai Y-(e)an* |
 | И в X | *X-(e)an ere bai* |
@@ -155,7 +155,7 @@ exercises:
 
 > *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
-## Сравнителен мини текст
+## Сравнителен минитекст
 
 > *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
@@ -171,7 +171,7 @@ exercises:
 
 ## Полезни структури за сравняване на култури
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Тук, за разлика от това... | *Hemen, aldiz, ...* |
 | Както в X | *X-(e)n bezala* |

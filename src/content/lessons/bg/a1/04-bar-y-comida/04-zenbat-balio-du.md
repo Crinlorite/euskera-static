@@ -20,7 +20,7 @@ exercises:
   - Колко тежи?
   - Колко има?
   answer: 0
-  explanation: '*zenbat* = колко; *balio* = струва; *du* = "струва (то)".'
+  explanation: '*zenbat* = колко; *balio* = стойност/струва; *du* = "има (то)" (буквално: "каква стойност има").'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Как се казва "двайсет" на баски?
@@ -105,7 +105,7 @@ exercises:
 
 ## Ключовият въпрос
 
-| Euskera | Български |
+| Баски | Български |
 |---|---|
 | *Zenbat balio du?* | Колко струва? |
 | *Zenbat da?* | Колко е? |
@@ -118,7 +118,7 @@ exercises:
 
 Числата от 1 до 10 вече видя в раздела за семейството. Ето от 11 до 20:
 
-| Число | Euskera |
+| Число | Баски |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -137,7 +137,7 @@ exercises:
 
 Тук е изненадата на баския. Десетиците се броят **на групи по 20**:
 
-| Число | Euskera | Логика |
+| Число | Баски | Логика |
 |---|---|---|
 | 20 | *hogei* | основа |
 | 30 | *hogeita hamar* | "20 и 10" |
@@ -153,7 +153,7 @@ exercises:
 
 ## Как се казва цена
 
-| Цена | Euskera |
+| Цена | Баски |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |
@@ -179,7 +179,7 @@ exercises:
 > *Hau oso garestia da!* — Това е много скъпо!
 > *Bilbon kafea merkea da.* — В Билбао кафето е евтино.
 
-## Мини диалог
+## Минидиалог
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >

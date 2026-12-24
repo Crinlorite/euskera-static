@@ -114,7 +114,7 @@ exercises:
 
 Както в A1, симптомите се образуват с *eduki* (имам):
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Имам температура | *Sukarra **daukat*** |
 | Кашлям | *Eztula **daukat*** |
@@ -129,7 +129,7 @@ exercises:
 
 > **част на тялото + -ko + mina + daukat**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Боли ме главата | *Buruko mina daukat* |
 | Боли ме гърлото | *Eztarriko mina daukat* |
@@ -144,7 +144,7 @@ exercises:
 
 ## В кабинета
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Какво ви има? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Откога? | *Noiztik?* |
@@ -155,7 +155,7 @@ exercises:
 
 ## Специалисти и места
 
-| Място / Човек | Euskera |
+| Място / Човек | Баски |
 |---|---|
 | Здравният център (поликлиника) | *anbulatorioa* |
 | Болницата | *ospitalea* |
@@ -166,7 +166,7 @@ exercises:
 | Аптеката | *botika* / *farmazia* |
 | Предварително записан час | *aurretiazko hitzordua* |
 
-## Мини диалог
+## Минидиалог
 
 > *— Egun on. **Zer duzu**?*
 >

@@ -130,7 +130,7 @@ exercises:
 
 За "няма" използваме партитива **`-rik`** върху съществителното:
 
-| Euskera | Български |
+| Баски | Български |
 |---|---|
 | *Ez dago **tabernarik**.* | Няма бар(ове). |
 | *Ez dago **supermerkaturik**.* | Няма супермаркет. |
@@ -151,7 +151,7 @@ exercises:
 >
 > — *Banketxearen ondoan dago.* — До банката е.
 
-## Цял мини диалог
+## Цял минидиалог
 
 > — *Egun on, barkatu! Auzoan **ba al dago** liburutegirik?*
 >

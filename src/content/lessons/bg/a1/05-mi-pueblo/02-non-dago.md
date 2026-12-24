@@ -128,9 +128,9 @@ exercises:
 - **Ikaslea ikasgelan dago.** — Ученикът е в класната стая.
 - **Aita tabernan dago.** — Татко е в бара.
 - **Ni euskaltegian nago.** — Аз съм в euskaltegi.
-- **Bilbo Bizkaian dago.** — Билбао е в Бискайя.
+- **Bilbo Bizkaian dago.** — Билбао е в Биская.
 
-## Мини диалог
+## Минидиалог
 
 > — *Aupa! **Non dago** liburutegia?* — Здравей! Къде е библиотеката?
 >

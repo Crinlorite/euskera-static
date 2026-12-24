@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: когато бях малък/малка
   - eu: bazkaldu aurretik
-    es: преди ядене
+    es: преди обяда
   - eu: bazkaldu ondoren
-    es: след ядене
+    es: след обяда
   - eu: lanera joan baino lehen
     es: преди да отида на работа
   - eu: afaldu eta gero
@@ -136,7 +136,7 @@ exercises:
 >
 > *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Докато се приготвяш, аз изкарвам колата.
 
-## Ежедневието, вече с шевове
+## Ежедневието, вече свързано
 
 > *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 

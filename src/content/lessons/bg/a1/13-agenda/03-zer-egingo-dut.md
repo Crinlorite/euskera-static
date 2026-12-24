@@ -41,7 +41,7 @@ exercises:
   explanation: '*Ikusi* + *-ko* = *ikusiko*. Частицата -ko бележи бъдеще време.'
 - id: ex-fut-fb2
   type: fill-in-blank
-  prompt: '"Ще дойда с вас" = Zuekin joan___ naiz.'
+  prompt: '"Ще отида с вас" = Zuekin joan___ naiz.'
   answers:
   - go
   - GO

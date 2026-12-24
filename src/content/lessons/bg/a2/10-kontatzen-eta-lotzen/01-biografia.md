@@ -58,7 +58,7 @@ exercises:
   - eu: seme-alabak izan
     es: имам деца
   - eu: bizi izan
-    es: живея (през период)
+    es: живея (през определен период)
   - eu: erretiroa hartu
     es: пенсионирам се
   - eu: hil
@@ -94,7 +94,7 @@ exercises:
 
 ## Етапите на един живот
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Раждам се | *jaio* (jaio nintzen/zen) |
 | Израствам | *hazi* |
@@ -117,7 +117,7 @@ exercises:
 >
 > ***Urte askoan** irakasle ibili zen.* — В продължение на много години работи като учителка.
 
-## Закръглена биография (изпитен модел)
+## Завършена биография (изпитен модел)
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 

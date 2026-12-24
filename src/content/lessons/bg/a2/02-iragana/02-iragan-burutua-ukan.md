@@ -124,7 +124,7 @@ exercises:
 
 ## Примери
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Ядох пинчоси | *Pintxoak jan **nituen*** |
 | Гледах един филм | *Film bat ikusi **nuen*** |
@@ -181,9 +181,9 @@ exercises:
 >
 > *Ez genituen sarrerak erosi.* — Не купихме билетите.
 
-> Когато допълнението в отрицателно изречение е неопределено, обикновено е в партитив (**-ik** след съгласна, **-rik** след гласна): *filmik*, *ogirik*. *Ezer* ("нищо") не приема наставка: това е собствено местоимение за отрицания и въпроси. Това е същият партитив, който видя в A1.
+> Когато допълнението в отрицателно изречение е неопределено, обикновено е в партитив (**-ik** след съгласна, **-rik** след гласна): *filmik*, *ogirik*. *Ezer* ("нищо") не приема наставка: това е местоимение, характерно за отрицания и въпроси. Това е същият партитив, който видя в A1.
 
-## Мини разказ
+## Миниразказ
 
 > *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 

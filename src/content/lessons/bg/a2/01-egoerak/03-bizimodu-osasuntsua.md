@@ -102,7 +102,7 @@ exercises:
 
 ## Здравословни навици
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Спортувам | *kirola egin* |
 | Вървя / разхождам се | *paseatu* / *ibili* |
@@ -125,7 +125,7 @@ exercises:
 
 За "X пъти" използваш формулата **число + aldiz**:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Веднъж на ден | *Egunean behin* |
 | Два пъти седмично | *Astean bi aldiz* / *birritan* |
@@ -137,7 +137,7 @@ exercises:
 
 ## Околна среда — *ingurumena*
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Околна среда | *ingurumena* |
 | Природа | *natura* |
@@ -152,7 +152,7 @@ exercises:
 
 ## Контейнерите
 
-| Обичаен цвят | Euskera | За какво |
+| Обичаен цвят | Баски | За какво |
 |---|---|---|
 | Син | *edukiontzi urdina* | papera / хартия |
 | Жълт | *edukiontzi horia* | plastikoa / пластмаса |
@@ -171,7 +171,7 @@ exercises:
 
 ## Животът в квартала
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Квартал | *auzoa* |
 | Съсед/ка | *bizilaguna* |
@@ -183,7 +183,7 @@ exercises:
 
 > *Gure auzoan jaiak antolatzeko bilera dago ostegunean. Ainarak parte hartzen du beti.*
 
-## Мини примерен текст
+## Примерен минитекст
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 

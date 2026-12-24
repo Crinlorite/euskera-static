@@ -57,9 +57,9 @@ exercises:
   - eu: beranduegi
     es: прекалено късно
   - eu: gero eta hobea
-    es: все по-добре
+    es: все по-добър
   - eu: gero eta okerragoa
-    es: все по-зле
+    es: все по-лош
   - eu: gero eta gehiago
     es: все повече
   - eu: gero eta gutxiago
@@ -116,7 +116,7 @@ exercises:
 
 Като самостоятелни наречия:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Прекалено много | *gehiegi* |
 | Твърде малко / недостатъчно | *gutxiegi* |
@@ -135,7 +135,7 @@ exercises:
 
 > **gero eta + прилагателно/наречие-ago(a)**
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Все по-скъп | *Gero eta **garestiagoa*** |
 | Все по-студен | *Gero eta **hotzagoa*** |
@@ -156,13 +156,13 @@ exercises:
 
 ## *Hain* — "толкова" (с или без отрицание)
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Толкова е голям | *Hain handia da* |
 | Не е толкова скъп | *Ez da **hain** garestia* |
 | Толкова е хубаво! | *Hain polita da!* |
 
-> За "не е толкова…, колкото…" се използва *bezain* (предишния урок):
+> За "не е толкова…, колкото…" се използва *bezain* (в предишния урок):
 >
 > *Ez da zuk uste duzun bezain ona.* — Не е толкова добър, колкото си мислиш.
 
@@ -170,13 +170,13 @@ exercises:
 
 За нюансиране на сравненията:
 
-| Български | Euskera | Пример |
+| Български | Баски | Пример |
 |---|---|---|
 | Малко | *pixka bat* | *Pixka bat handiagoa* (малко по-голям) |
-| Нещо | *zerbait / zertxobait* | *Zertxobait txikiagoa* (нещо по-малък) |
+| Донякъде / леко | *zerbait / zertxobait* | *Zertxobait txikiagoa* (донякъде по-малък) |
 | Доста | *dezente* | *Dezente hobea* (доста по-добър) |
 | Много | *askoz* | *Askoz hobea* (много по-добър) |
-| Много, много | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Много, много | *askoz ere* | *Askoz ere hobea* (много, много по-добър) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Тази къща е много по-голяма от твоята.
 >
@@ -189,11 +189,11 @@ exercises:
 - *Hain* + прилагателно + *non/ezen* — толкова…, че: *Hain pozik zegoen, non kantatzen hasi zen* (беше толкова доволен, че запя).
 - *Hainbeste* — толкова много (подчертано количество): *Hainbeste lan dago!*
 
-## Мини текст
+## Минитекст
 
 > *Garazi sukaldari ona da, baina kafea **beroegi** ipintzen du beti. Lehengo egunean **hain bero** zegoen, ezen ezin nuen edan! Eta hori ez da dena: pintxo bakoitzean olio **gehiegi** botatzen du. **Pixka bat gutxiago** beharko luke. Hala ere, hura **gero eta hobea** da: orain dela urtebete askoz **okerragoa** zen.*
 
-## Мини диалог
+## Минидиалог
 
 > *— Olatz, etxe berri hori zer moduz?*
 >

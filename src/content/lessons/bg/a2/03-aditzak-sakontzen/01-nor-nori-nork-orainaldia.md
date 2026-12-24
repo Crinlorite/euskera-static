@@ -59,7 +59,7 @@ exercises:
   - eu: esan
     es: казвам
   - eu: erakutsi
-    es: показвам / уча
+    es: показвам / уча (някого)
   - eu: oparitu
     es: подарявам
   - eu: erosi
@@ -177,7 +177,7 @@ exercises:
 
 > Получателят е в падежа **NORI (-ari/-ei)**. Видя го в A1; тук той е **вътрешната наставка** на глагола.
 
-## Мини диалог
+## Минидиалог
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >

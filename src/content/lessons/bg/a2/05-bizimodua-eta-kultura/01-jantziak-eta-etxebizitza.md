@@ -83,7 +83,7 @@ exercises:
 
 ## Облекло: речник за A2
 
-| Категория | Български | Euskera |
+| Категория | Български | Баски |
 |---|---|---|
 | Ризи | риза | *alkandora* |
 | | тениска | *kamiseta* |
@@ -111,7 +111,7 @@ exercises:
 
 ## В магазина за дрехи
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Имате ли един размер по-голям? | *Neurri **handiagorik** baduzu?* |
 | Един размер по-малък, моля | *Neurri txikiago bat, mesedez* |
@@ -126,7 +126,7 @@ exercises:
 
 ## Размери
 
-| Размер | Euskera |
+| Размер | Баски |
 |---|---|
 | Малък | *txikia (S)* |
 | Среден | *ertaina (M)* |
@@ -135,7 +135,7 @@ exercises:
 
 ## Жилище: речник за A2
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Жилище | *etxebizitza* |
 | Апартамент | *pisua* |
@@ -146,7 +146,7 @@ exercises:
 
 ### Нови части
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Тераса | *terraza* |
 | Балкон | *balkoia* |
@@ -158,7 +158,7 @@ exercises:
 
 ## Наемане / купуване
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Дава се под наем | *Alokairuan dago* |
 | Продава се | *Salgai dago* |
@@ -174,7 +174,7 @@ exercises:
 
 ## Описание на жилище
 
-| Характеристика | Euskera |
+| Характеристика | Баски |
 |---|---|
 | Слънчево | *Eguzkitsua* |
 | Светло | *Argitsua* |
@@ -187,11 +187,11 @@ exercises:
 | Шумно | *Zaratatsua* |
 | В центъра | *Erdialdean dago* |
 
-## Мини текст: обява за апартамент
+## Минитекст: обява за апартамент
 
 > *Donostiako alde zaharrean **etxebizitza** berria **alokairuan**. Hiru logela, sukalde berriztatua, egongela zabala eta bi komun. **Terraza** txiki bat **lorategira** ematen duena. Eraikinak **igogailua** dauka, eta auzoa oso **lasaia eta argitsua** da. Hileko alokairua: 1.100 euro. **Fidantza**: bi hilabete. Interesatuek deitu **jabeari**.*
 
-## Мини диалог в магазина
+## Минидиалог в магазина
 
 > *— Egun on. **Galtza beltzak** behar ditut.*
 >

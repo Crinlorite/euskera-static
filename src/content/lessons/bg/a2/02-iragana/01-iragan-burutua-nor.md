@@ -121,7 +121,7 @@ exercises:
 | zuek | **zeundeten** | бяхте |
 | haiek | **zeuden** | бяха |
 
-> Внимание: *nengoen* е "бях" (какъв или къде беше в онзи момент). За "постоях / бях" като приключил факт се използва причастие + спомагателен глагол: **egon nintzen / egon zen** и т.н. Сравни: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (вчера бях вкъщи и телефонът звънна) / *Atzo egun osoan etxean **egon nintzen*** (вчера стоях вкъщи цял ден).
+> Внимание: *nengoen* е "бях" (как или къде беше в онзи момент). За "постоях / бях" като приключил факт се използва причастие + спомагателен глагол: **egon nintzen / egon zen** и т.н. Сравни: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (вчера бях вкъщи и телефонът звънна) / *Atzo egun osoan etxean **egon nintzen*** (вчера стоях вкъщи цял ден).
 
 ## Разлика: *izan* в минало или *egon* в минало
 
@@ -134,7 +134,7 @@ exercises:
 
 За да звучи изречението като приключило минало, баският използва думи за време:
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Вчера | *Atzo* |
 | Снощи | *Bart* |
@@ -169,7 +169,7 @@ exercises:
 >
 > *Gu ez ginen ikaskideak.* — Ние не бяхме съученици.
 
-## Мини текст
+## Минитекст
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 

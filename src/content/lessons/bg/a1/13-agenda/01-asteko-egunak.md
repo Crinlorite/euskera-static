@@ -33,7 +33,7 @@ exercises:
   explanation: '*Asteburua* — уикенд, буквално "краят на седмицата".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"В понеделник ходя на спортен комплекс\" = ___ kiroldegira noa."
+  prompt: "\"В понеделник ходя в спортния комплекс\" = ___ kiroldegira noa."
   answers: ["Astelehenean", "astelehenean"]
   explanation: "*-(e)an* при дните = \"в\". *Astelehenean* — \"в понеделник\"."
 - id: ex-eg-fb2
@@ -93,7 +93,7 @@ exercises:
 
 ## Седемте дни
 
-| Euskera | Български | Подсказка |
+| Баски | Български | Подсказка |
 |---|---|---|
 | *astelehena* | понеделник | aste + lehen = "първият ден на седмицата" |
 | *asteartea* | вторник | aste + arte = "средата на седмицата" |
@@ -134,12 +134,12 @@ exercises:
 
 ## Ден + дейност: примери
 
-| Euskera | Български |
+| Баски | Български |
 |---|---|
-| *Astelehenean kiroldegira noa.* | В понеделник ходя на спортен комплекс. |
+| *Astelehenean kiroldegira noa.* | В понеделник ходя в спортния комплекс. |
 | *Asteartean euskara klasea dut.* | Във вторник имам урок по баски. |
 | *Ostiralean parranda egiten dugu.* | В петък излизаме да купонясваме. |
-| *Larunbatean familiaren etxera joango naiz.* | В събота ще отида у семейството. |
+| *Larunbatean familiaren etxera joango naiz.* | В събота ще отида при семейството. |
 | *Igandean lasai gelditzen naiz etxean.* | В неделя си стоя спокойно вкъщи. |
 
 ## Asteburua — уикендът

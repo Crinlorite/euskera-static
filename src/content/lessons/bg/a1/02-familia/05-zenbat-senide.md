@@ -53,7 +53,7 @@ exercises:
   - eu: ditut
     es: имам (няколко неща)
   - eu: ez dut anaiarik
-    es: нямам братя и сестри (отрицание с -rik)
+    es: нямам братя (отрицание с -rik)
   - eu: Zenbat urte dituzu?
     es: На колко години си?
 ---
@@ -65,7 +65,7 @@ exercises:
 
 ## Числата от 1 до 10
 
-| Число | Euskera |
+| Число | Баски |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |

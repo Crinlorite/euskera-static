@@ -105,7 +105,7 @@ exercises:
 
 ## Думи за бъдеще време
 
-| Български | Euskera |
+| Български | Баски |
 |---|---|
 | Утре | *bihar* |
 | Вдругиден | *etzi* |
@@ -131,7 +131,7 @@ exercises:
 
 ## Намерения и решения
 
-| Български | Euskera | Нюанс |
+| Български | Баски | Нюанс |
 |---|---|---|
 | Имам намерение да пътувам | *Bidaiatzeko **asmoa dut*** | план в главата |
 | Реших да сменя работата си | *Lanez aldatzea **erabaki dut*** | взето решение |
@@ -158,6 +158,6 @@ exercises:
 >
 > *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
-## Мини текст: моите планове
+## Минитекст: моите планове
 
 > *Datorren hilean lan berria hasiko dut. Lehenengo astean jende berria ezagutuko dut eta dena ikasi beharko dut. Urduri nago, baina gogotsu: azkenean, benetan gustatzen zaidan zerbait **egingo dut**. Asteburuan lagunekin ospatuko dut — afari eder bat **prestatuko dugu** eta berandu arte **egongo gara** hizketan.*
