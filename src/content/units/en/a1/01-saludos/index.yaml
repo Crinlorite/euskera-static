@@ -3,7 +3,7 @@ code: 01-saludos
 level: a1
 title: Greetings and first words
 order: 1
-description: Learn how to greet, say goodbye and introduce yourself in Basque.
+description: Learn how to greet people, say goodbye and introduce yourself in Basque.
 estimatedMinutes: 50
 covers:
 - greetings
