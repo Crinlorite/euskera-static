@@ -304,7 +304,7 @@
   <section class="sync">
     <div class="sync-txt">
       <strong>{t(locale, 'sync.title')}</strong>
-      <span>{t(locale, 'sync.hint')}</span>
+      <span>{t(locale, enAndroid ? 'sync.hint.android' : 'sync.hint')}</span>
     </div>
     <button
       class="btn {syncOn ? 'btn-primary' : 'btn-secondary'}"
