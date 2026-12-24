@@ -15,17 +15,17 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: "\"Lagunarentzat opari bat erosi dut\" quiere dicir…"
+  prompt: "\"Lagunarentzat opari bat erosi dut\" quiere decir…"
   options:
     - "He mercau un regalo de l'amigo"
-    - "He mercau un regalo ta l'amigo"
+    - "He mercau un regalo pa l'amigo"
     - "He mercau un regalo con l'amigo"
-    - "He mercau un regalo per l'amigo"
+    - "He mercau un regalo por l'amigo"
   answer: 1
   explanation: "O sufixo *-rentzat* ye o caso destinativo: \"pa X\". *Lagunarentzat* = pa l'amigo."
 - id: ex-a2-bz4-mc2
   type: multiple-choice
-  prompt: Qué quiere dicir "Bilboraino joan zen"?
+  prompt: Qué quiere decir "Bilboraino joan zen"?
   options:
   - Tornó de Bilbau
   - Pasó por Bilbau
@@ -59,7 +59,7 @@ exercises:
     - { eu: "zergatik", es: "por qué? (motivo)" }
     - { eu: "Bilboko", es: "de Bilbau (atributivo)" }
     - { eu: "gaurko", es: "de hue" }
-    - { eu: "atzoko", es: "d'ahier" }
+    - { eu: "atzoko", es: "d'ahiere" }
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
@@ -77,7 +77,7 @@ exercises:
     es: o periodico de hue
 ---
 
-Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a o repertorio d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son as que amaneixen en qualsequier examen A2 y completan a "rosa" d'o basco.
+Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a o repertorio d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son as que amaneixen en cualsiquier examen A2 y completan a "rosa" d'o basco.
 
 ## NORENTZAT — pa qui (destinativo)
 
@@ -107,7 +107,7 @@ Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a 
 
 > **-(r)aino** sobre o substantivo (sigue a regla d'o NORA: vocal → +raino, consonante → +eraino)
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Dica o mont | *mendi**raino*** |
 | Dica Bilbau | *Bilbo**raino*** |
@@ -123,18 +123,18 @@ Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a 
 
 > **-(r)antz** sobre o substantivo (mesmo patrón que NORA)
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Enta o mont | *mendi**rantz*** |
 | Enta casa | *etxe**rantz*** |
 | Enta o sud | *hego**rantz*** |
-| Enta tu | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Enta tu | *zu**ganantz*** (con personas, *-rantz* va dezaga de *-gan-*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Me dirichí enta casa.
 >
 > *Itsaso**rantz** dago etxea.* — A casa ye orientada enta a mar.
 
-> **Diferenza con NORA (-ra):** *NORA* indica destín concreto ("voi ta Bilbau"); *NORANTZ* indica dirección aproximada ("voi enta Bilbau", sin guarencía de plegar-ie).
+> **Diferencia con NORA (-ra):** *NORA* indica destín concreto ("voi ta Bilbau"); *NORANTZ* indica dirección aproximada ("voi enta Bilbau", sin guarencia de plegar-ie).
 
 ## ZERGATIK / NORENGATIK — por causa de (motivativo)
 
@@ -144,7 +144,7 @@ Pa preguntar o motivo: **zergatik?** (por qué?). Pa responder con un substantiv
 |---|---|---|
 | ni | *nigatik* | por yo (causa) |
 | zu | *zugatik* | por tu |
-| bera / hura | *beragatik* / *harengatik* | por ell/ella |
+| bera / hura | *beragatik* / *harengatik* | por él/ella |
 | Lander | *Landerrengatik* | por Lander |
 | a mai | *amarengatik* | por la mai |
 | l'amor | *maitasunarengatik* | por l'amor |
@@ -152,22 +152,22 @@ Pa preguntar o motivo: **zergatik?** (por qué?). Pa responder con un substantiv
 
 > *Eskerrik asko **etorri zarelako, niregatik**!* — Gracias por venir, por yo!
 >
-> *Berandu iritsi nintzen **trafikoarengatik**.* — Plegué tarde por culpa d'o trafico.
+> *Berandu iritsi nintzen **trafikoarengatik**.* — Plegué tardi por culpa d'o trafico.
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Por qué lo ficiés? — Por tu.
 
-> **Nota:** distingue *-engatik* (causa: "per", "por culpa de") de *-rentzat* (destinatario: "ta"). Coincide con l'aragonés: *zuregatik egin dut* = lo he feito **per** tu; *zuretzat egin dut* = lo he feito **ta** tu.
+> **Nota:** distingue *-engatik* (causa: "por", "por culpa de") de *-rentzat* (destinatario: "pa"). Coincide con l'aragonés: *zuregatik egin dut* = lo he feito **por** tu; *zuretzat egin dut* = lo he feito **pa** tu.
 
 ## NONGO / NOIZKO — de qué puesto / momento
 
 Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un tiempo en **modificador** (atributo):
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | A chent **de** Bilbau | *Bilbo**ko** jendea* |
 | O museu **de** Donosti | *Donostia**ko** museoa* |
 | O periodico **de** hue | *Gaur**ko** egunkaria* |
-| L'examen **de** maitín | *Bihar**ko** azterketa* |
+| L'examen **de** manyana | *Bihar**ko** azterketa* |
 | A fiesta **de** chulio | *Uztaileko jaia* |
 
 > Ye o caso **NONGO/NOIZKO** (-ko dezaga de vocal: *Bilboko, etxeko*; -eko dezaga de consonant: *uztaileko*; con adverbios, -ko u -go: *gaurko, oraingo*): "d'an" / "de cuan" en sentiu atributivo.
@@ -177,7 +177,7 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 | **-ko** singular | *Bilboko, etxeko, gaurko* |
 | **-etako** plural | *etxe**etako**, mendi**etako**, urte**etako*** |
 
-> *Atzo**ko** afari**a** ona zen.* — A cena d'ahier yera buena.
+> *Atzo**ko** afari**a** ona zen.* — A cena d'ahiere yera buena.
 >
 > *Bilbo**ko** etxebizitzak garestiak dira.* — As viviendas de Bilbau son caras.
 >
@@ -185,7 +185,7 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 
 ## Mini-tabla resumen
 
-| Caso | Sufixo | Pregunta | Exemplo |
+| Caso | Sufixo | Pregunta | Eixemplo |
 |---|---|---|---|
 | NORENTZAT | -rentzat | pa qui? | *Garazirentzat* |
 | NORAINO | -raino | dica an? | *Bilboraino* |
@@ -202,7 +202,7 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 
 Agora ya maneyas toz os casos basicos:
 
-| Caso | Pregunta | Sufixo | Exemplo (etxe) |
+| Caso | Pregunta | Sufixo | Eixemplo (etxe) |
 |---|---|---|---|
 | NOR | qui? | -a | *etxea* |
 | NORK | qui fa? | -ak | *etxeak* (subchecto) |

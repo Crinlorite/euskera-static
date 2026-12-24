@@ -18,7 +18,7 @@ exercises:
     - { eu: "lagunarekin", es: "con o/a amigo/a" }
     - { eu: "gurasoekin", es: "con os pais" }
     - { eu: "bikotekidearekin", es: "con a parella" }
-    - { eu: "anaiarekin", es: "con o chermano" }
+    - { eu: "anaiarekin", es: "con o chirmán" }
     - { eu: "pisukideekin", es: "con companyers de piso" }
 - id: ex-09-04-mc1
   type: multiple-choice
@@ -43,7 +43,7 @@ exercises:
   - Vivo solo
   - Vivo con a mía parella
   - Vivo con un companyer
-  - Vivo con o mío chermano
+  - Vivo con o mío chirmán
   answer: 1
   explanation: '"Bikotekide" = parella (literal: "miembro d''a parella"). Con -arekin = "con a parella".'
 - id: ex-09-04-fc
@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "con a mía parella" }
     - { eu: "senarrarekin", es: "con o mío mariu" }
     - { eu: "emaztearekin", es: "con a mía muller" }
-    - { eu: "anaiarekin / arrebarekin", es: "con o mío chermano / chermana" }
+    - { eu: "anaiarekin / arrebarekin", es: "con o mío chirmán / chirmana" }
     - { eu: "pisukidea", es: "companyer/a de piso" }
     - { eu: "txakurrarekin", es: "con o can" }
     - { eu: "katuarekin", es: "con o gato" }
@@ -65,7 +65,7 @@ exercises:
     - { eu: "nire pisua da", es: "ye o mío piso (en propiedat)" }
 ---
 
-Una d'as preguntas basicas ta conoixer a belún ye **Norekin bizi zara?** — "¿Con quí vives?". A respuesta fa servir o sufixo **`-(r)ekin`**, clamau **sociativo**, que ye o "con" de compañía en euskera.
+Una d'as preguntas basicas pa conoixer a belún ye **Norekin bizi zara?** — "¿Con quí vives?". A respuesta fa servir o sufixo **`-(r)ekin`**, clamau **sociativo**, que ye o "con" de compañía en basco.
 
 ## O sufixo `-rekin`
 
@@ -75,7 +75,7 @@ S'adhibe a o substantivo, ya con o suyo articlo:
 |---|---|---|
 | laguna (o/a amigo/a) | **lagunarekin** | con o/a amigo/a |
 | ama (a mai) | **amarekin** | con a mai |
-| anaia (o chermano) | **anaiarekin** | con o chermano |
+| anaia (o chirmán) | **anaiarekin** | con o chirmán |
 | txakurra (o can) | **txakurrarekin** | con o can |
 | bikotekidea (a parella) | **bikotekidearekin** | con a parella |
 
@@ -97,7 +97,7 @@ Si vives sin de compañía, no cal fer servir `-rekin`:
 - **Bakarrik bizi naiz.** — Vivo solo/a.
 - **Bakarrik bizi naiz, baina katu batekin.** — Vivo solo, pero con un gato.
 
-## Tipos de convivencia más comuns
+## Tipos de convivencia mas comuns
 
 | Situación | Cómo se diz |
 |---|---|
@@ -125,4 +125,4 @@ Si vives sin de compañía, no cal fer servir `-rekin`:
 >
 > — *Ez, txikia. Hiru logela ditu.*
 
-> **Nota:** *bikotekide* ye una parola moderna y neutra, valida tanto ta parellas casadas como no casadas, hetero u homosexuals. Ta "mariu" y "muller" se siguen fendo servir **senarra** y **emaztea**.
+> **Nota:** *bikotekide* ye una parola moderna y neutra, valida tanto pa parellas casadas como no casadas, hetero u homosexuals. Pa "mariu" y "muller" se siguen fendo servir **senarra** y **emaztea**.

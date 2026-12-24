@@ -29,7 +29,7 @@ exercises:
   - duela
   - dute
   answer: 1
-  explanation: 'Dimppués d''*ea* (si), l''auxiliar prene **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) sería pa afirmacions ("diz que…"), no preguntas.'
+  explanation: 'Dimpués d''*ea* (si), l''auxiliar prene **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) sería pa afirmacions ("diz que…"), no preguntas.'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
   prompt: Cuál fa servir bien a pregunta indirecta con "non"?
@@ -52,7 +52,7 @@ exercises:
   answers:
   - duen
   - daukan
-  explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). As dos formas valen pa "si tiene".'
+  explanation: 'Ea + -n: du → du**en** (u dauka → dauka**n**). As dos formas valen pa "si tiene".'
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
@@ -65,7 +65,7 @@ exercises:
   - eu: erantzun
     es: responder
   - eu: ez dakit non dagoen
-    es: no sé án ye
+    es: no sé an ye
   - eu: ez dakit zer nahi duen
     es: no sé qué quiere
   - eu: ez dakit nola egiten den
@@ -86,7 +86,7 @@ exercises:
   - eu: Nor da? → ez dakit nor den
     es: qui ye → no sé qui ye
   - eu: Non dago? → ez dakit non dagoen
-    es: án ye → no sé án ye
+    es: an ye → no sé an ye
   - eu: Zer nahi du? → ez dakit zer nahi duen
     es: qué quiere → no sé qué quiere
   - eu: Etorriko da? → ea etorriko den
@@ -113,7 +113,7 @@ Cómo s'apega a **-n**: *da → den* · *dago → dagoen* · *du → duen* · *d
 
 ## "Ea" — a palabra comodín
 
-Pa as preguntas de sí/no, l'euskera adhibe ***ea*** (= "a veyer si / si"):
+Pa as preguntas de sí/no, o basco adhibe ***ea*** (= "a veyer si / si"):
 
 > *Galdetu diot **ea gurekin bazkalduko duen**.* — Le he preguntau si minchará con nusatros.
 >
@@ -121,11 +121,11 @@ Pa as preguntas de sí/no, l'euskera adhibe ***ea*** (= "a veyer si / si"):
 >
 > ***Ea garaiz iristen garen**!* — ¡A veyer si plegamos a tiempo!
 
-Ixe zaguer *ea…!* suelto ye euskera parlau puro: deseyo + suspense en una palabra.
+Ixe zaguer *ea…!* suelto ye basco charrau puro: deseyo + suspense en una palabra.
 
 ## Os verbos que las piden
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | No sé si… | *Ez dakit … -(e)n* |
 | Sabes si…? | *Badakizu … -(e)n?* |
@@ -149,6 +149,6 @@ No confundas a pregunta indirecta con l'afirmación indirecta (unidat 04):
 
 > *Esan dit etorriko **dela**.* — M'ha dito **que** venrá. (afirmación → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — M'ha preguntau **si** vendrá. (pregunta → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — M'ha preguntau **si** venrá. (pregunta → **-n**)
 
 **Que = -la · Si = (ea) -n.** Con ista chuleta, ista lección ye ganada.

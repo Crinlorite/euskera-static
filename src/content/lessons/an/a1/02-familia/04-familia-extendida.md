@@ -28,8 +28,8 @@ exercises:
   prompt: '"Lehengusu" ye...'
   options:
   - primo
-  - chermano
-  - yayo
+  - chirmán
+  - güelo
   - suegro
   answer: 0
 - id: ex-fe-fc
@@ -81,7 +81,7 @@ Dillá de pais, chirmans y fillos, a familia s'estendilla con tíos, primos, sob
 ## Patrons d'uso
 
 - *Nire osaba Bilbon bizi da.* — O mío tío vive en Bilbau.
-- *Bere lehengusinak hamabi urte ditu.* — A suya prima tiene doce anyos.
+- *Bere lehengusinak hamabi urte ditu.* — A suya prima tien doce anyos.
 - *Zure koinata euskalduna da?* — A tuya cunyada ye basca?
 
-> As parolas ta la familia politica se forman a sobén combinando parolas existents (*aita-* + *ginarreba*). No cal memorizar a lochica interna; con l'uso s'asientan.
+> As parolas pa la familia politica se forman a sobén combinando parolas existents (*aita-* + *ginarreba*). No cal memorizar a lochica interna; con l'uso s'asientan.

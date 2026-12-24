@@ -27,12 +27,12 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" significa…'
   options:
-  - He desayunau hue
-  - Desayuno toz os días
-  - Voi a desayunar
-  - Soi desayunando
+  - He almorzau hue
+  - Almuerzo toz os días
+  - Voi a almorzar
+  - Soi almorzando
   answer: 1
-  explanation: '"Egunero" = toz os días; "gosaltzen dut" = desayuno (habitualment).'
+  explanation: '"Egunero" = toz os días; "gosaltzen dut" = almuerzo (habitualment).'
 - id: ex-04-ee-fb1
   type: fill-in-blank
   prompt: Esnatu (dispertar-se) → forma habitual ___ (con a -n de l'aspecto habitual).
@@ -51,7 +51,7 @@ exercises:
   - eu: esnatu
     es: espertar-se
   - eu: jaiki
-    es: levantar-se
+    es: devantar-se
   - eu: dutxatu
     es: duchar-se
   - eu: gosaldu
@@ -72,7 +72,7 @@ exercises:
   - eu: esnatu / esnatzen naiz
     es: dispertar-se / me dispierto
   - eu: jaiki / jaikitzen naiz
-    es: Plevantar-se / me Plevanto
+    es: devantar-se / me devanto
   - eu: dutxatu / dutxatzen naiz
     es: duchar-se / me ducho
   - eu: jantzi / janzten naiz
@@ -80,7 +80,7 @@ exercises:
   - eu: gosaldu / gosaltzen dut
     es: almorzar / almuerzo
   - eu: bazkaldu / bazkaltzen dut
-    es: minchar / mincho (almuerzo)
+    es: minchar / mincho (a meyodía)
   - eu: afaldu / afaltzen dut
     es: cenar / ceno
   - eu: lan egin / lan egiten dut
@@ -103,18 +103,18 @@ exercises:
     es: nunca
 ---
 
-Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas o verbo (partizipio) y li adhibes **-tzen** u **-ten**, dimpués combinas con o verbo auxiliar **izan** (naiz, zara, da…) u **ukan** (dut, duzu, du…).
+Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas o verbo (participio) y li adhibes **-tzen** u **-ten**, dimpués combinas con o verbo auxiliar **izan** (naiz, zara, da…) u **ukan** (dut, duzu, du…).
 
 ## A regla
 
-| Final d'o verbo | Sufixo habitual | Exemplo |
+| Final d'o verbo | Sufixo habitual | Eixemplo |
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` dimpués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
 | `-i` en os atros casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
-> Dos avisos: dimpués de *s, z, x, ts, tz, tx* tamién os verbos en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); y os que no rematan en *-tu/-du*, *-n* ni *-i* adhiben **-tzen** sin más (*atera* → *ateratzen*).
+> Dos avisos: dimpués de *s, z, x, ts, tz, tx* tamién os verbos en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); y os que no rematan en *-tu/-du*, *-n* ni *-i* adhiben **-tzen** sin mas (*atera* → *ateratzen*).
 
 > O verbo *jan* (minchar) **no** se torna *janten* sino *jaten* — a "n" final desapareixe. Lo mesmo con *edan* → *edaten*, *egon* → *egoten*.
 
@@ -127,8 +127,8 @@ Istos van **con izan** porque son intransitivos — o subchecto experimenta l'ac
 | Partizipioa | Aspecto habitual | Significau |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | me dispierto |
-| *jaiki* | *jaikitzen naiz* | me Plevanto |
-| *altxatu* | *altxatzen naiz* | me Plevanto (variant de *jaiki*) |
+| *jaiki* | *jaikitzen naiz* | me devanto |
+| *altxatu* | *altxatzen naiz* | me devanto (variant de *jaiki*) |
 | *dutxatu* | *dutxatzen naiz* | me ducho |
 | *jantzi* | *janzten naiz* | me visto |
 | *joan* | *joaten naiz* | voi |
@@ -143,7 +143,7 @@ Istos van **con ukan** porque tienen subchecto y obchecto:
 | Partizipioa | Aspecto habitual | Significau |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | almuerzo |
-| *bazkaldu* | *bazkaltzen dut* | mincho (almuerzo) |
+| *bazkaldu* | *bazkaltzen dut* | mincho (a meyodía) |
 | *afaldu* | *afaltzen dut* | ceno |
 | *jan* | *jaten dut* | mincho |
 | *edan* | *edaten dut* | bebo |
@@ -153,7 +153,7 @@ Istos van **con ukan** porque tienen subchecto y obchecto:
 | *irakurri* | *irakurtzen dut* | leyo |
 | *erosi* | *erosten dut* | merco |
 
-> **Per qué bels uns van con NAIZ y atros con DUT?** Ye a distinción clau d'o basco. *Esnatzen naiz* (me dispierto) ye bella cosa que me pasa a yo: no i hai un obchecto. *Jaten dut* (mincho) tiene obchecto: *ogia jaten dut* (mincho pan). Isto se veye a fundo en a proxima unidat — de momento memoriza as parellas verbo + auxiliar.
+> **Por qué bels uns van con NAIZ y atros con DUT?** Ye a distinción clau d'o basco. *Esnatzen naiz* (me dispierto) ye bella cosa que me pasa a yo: no bi ha un obchecto. *Jaten dut* (mincho) tiene obchecto: *ogia jaten dut* (mincho pan). Isto se veye a fundo en a proxima unidat — de momento memoriza as parellas verbo + auxiliar.
 
 ## Marcadors de frecuencia
 
@@ -170,9 +170,9 @@ Istos van **con ukan** porque tienen subchecto y obchecto:
 | *astero* | cada semana |
 | *hilero* | cada mes |
 
-## Exemplos ligaus
+## Eixemplos ligaus
 
-> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Cada día me dispierto a las siet y me ducho.
+> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Cada día me dispierto a as siet y me ducho.
 >
 > *Goizean kafea hartzen dut.* — De maitins prengo café.
 >

@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-hit-mc1
   type: multiple-choice
-  prompt: '"Quedo con Mikel maitín" se diz…'
+  prompt: '"Quedo con Mikel manyana" se diz…'
   options:
   - Bihar Mikelarekin geratuko naiz
   - Bihar Mikelekin geratuko naiz
@@ -31,7 +31,7 @@ exercises:
   - Bostetan bilera dut
   - As opcions 1 y 3 son correctas
   answer: 3
-  explanation: 'En euskera l''orden ye flexible: *Bostetan bilera dut* y *Bilera dut bostetan* son os dos correctos.'
+  explanation: 'En basco l''orden ye flexible: *Bostetan bilera dut* y *Bilera dut bostetan* son os dos correctos.'
 - id: ex-hit-fb1
   type: fill-in-blank
   prompt: '"¿A qué hora quedamos?" = ___ ordutan geratuko gara?'
@@ -91,22 +91,22 @@ exercises:
     es: quedaremos
 ---
 
-Una achenda viva ye plena de citas y compromisos. Ista lección t'amuestra a charrar-ne: tener una cita, quedar con belún, dicir si yes libre.
+Una achenda viva ye plena de citas y compromisos. Ista lección t'amuestra a charrar-ne: tener una cita, quedar con belún, decir si yes libre.
 
 ## Vocabulario clau
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *hitzordua* | cita (alcuerdo d'hora con belún) |
 | *bilera* | reunión |
-| *osasun-azterketa* | revisión médica |
+| *osasun-azterketa* | revisión medica |
 | *medikua* | o medico |
 | *dentista* | dentista |
 | *kontsulta* | consulta |
 
 ## Tener una cita u reunión
 
-Ta "tiengo X" s'emplega o verbo *ukan* (`dut, du, dugu, ...`):
+Pa "tiengo X" s'emplega o verbo *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — Tiengo reunión.
 - **Hitzordua dut medikuarekin.** — Tiengo cita con o medico.
@@ -118,7 +118,7 @@ Ta "tiengo X" s'emplega o verbo *ukan* (`dut, du, dugu, ...`):
 
 `Geratu` significa "quedar(se)", y combinau con o sociativo `-ekin` (con):
 
-| Patrón | Exemplo | Aragonés |
+| Patrón | Eixemplo | Aragonés |
 |---|---|---|
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | He quedau con Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Quedaré con Egoitz |
@@ -127,7 +127,7 @@ Ta "tiengo X" s'emplega o verbo *ukan* (`dut, du, dugu, ...`):
 
 ## Alcordar a hora
 
-Frases tipicas ta concretar:
+Frases tipicas pa concretar:
 
 - **Zer ordutan geratuko gara?** — ¿A qué hora quedamos?
 - **Bostetan ondo?** — ¿A as cinco bien?
@@ -137,7 +137,7 @@ Frases tipicas ta concretar:
 
 `Aldera` = "arredol de", "sobre". Muito útil cuan no quieres comprometer-te con una hora exacta.
 
-## Acceptar y refusar
+## Aceptar y refusar
 
 | Sí | No / excusa |
 |---|---|
@@ -173,4 +173,4 @@ Cuan refusas bella cosa, lo natural ye dar a razón con o sufixo **-(e)lako** (p
 - *Ezin dut, gaixorik nago**elako**.* — No puedo, **porque** soi malauto.
 - *Ezin dut, amarekin egon behar duda**lako**.* — No puedo, **porque** he d'estar con a mía mai.
 
-> **Nota cultural:** en euskaltegis y entornos formals se reserva *hitzordua* ta citas concretas (medico, peluquería). Entre amigos ye más natural emplegar *geratu* + *-ekin*, sin a palabra *hitzordua* fueras si quieres subrayar que ye bella cosa formal.
+> **Nota cultural:** en euskaltegis y entornos formals se reserva *hitzordua* pa citas concretas (medico, peluquería). Entre amigos ye mas natural emplegar *geratu* + *-ekin*, sin a palabra *hitzordua* fueras si quieres subrayar que ye bella cosa formal.

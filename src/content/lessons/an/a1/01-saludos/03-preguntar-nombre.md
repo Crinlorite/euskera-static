@@ -62,4 +62,4 @@ Tiens dos opcions, igualment validas:
 1. **Nire izena Egoitz da.** — "O mío nombre ye Egoitz."
 2. **Egoitz naiz.** — "Soi Egoitz." (o patrón d'a lición anterior)
 
-> Os posesivos basicos son *nire* (mío), *zure* (tuyo), *bere* (suyo). Os veyerás muitas vegadas más adebant — prencipia a familiarizar-te con éls ya.
+> Os posesivos basicos son *nire* (mío), *zure* (tuyo), *bere* (suyo). Os veyerás muitas vegadas mas adebant — prencipia a familiarizar-te con éls ya.

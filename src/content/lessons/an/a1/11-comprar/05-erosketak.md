@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-eros-mc1
   type: multiple-choice
-  prompt: Yes en a fruitería. Cómo demandas meyo kilo de manzanas?
+  prompt: Yes en a frutería. Cómo demandas meyo kilo de manzanas?
   options:
   - Sagar erdi kilo bat, mesedez
   - Kilo erdi sagar, mesedez
@@ -54,7 +54,7 @@ exercises:
     - { eu: "Bai, badago", es: "Sí, bi ha" }
     - { eu: "Ez, ez dago", es: "No, no bi ha" }
     - { eu: "Erosketak egitera noa", es: "Voi a fer a compra" }
-    - { eu: "barazkiak", es: "verchuras" }
+    - { eu: "barazkiak", es: "verduras" }
     - { eu: "frutak", es: "fruitas" }
     - { eu: "haragia", es: "carne" }
     - { eu: "arraina", es: "peix" }
@@ -67,9 +67,9 @@ exercises:
   - eu: harategia
     es: carnicería
   - eu: okindegia
-    es: furno
+    es: forno
   - eu: arrandegia
-    es: peixatería
+    es: pescatería
   - eu: Zenbat da?
     es: Cuánto ye?
   - eu: Hartuko dut
@@ -82,11 +82,11 @@ Ista lección integra lo aprendiu en a unidat. Imos a fer una **lista d'a compra
 
 ## A lista d'a compra (erosketa-zerrenda)
 
-Antes de salir, cosiremos a nevera (*hozkailua*) y l'armario (*armairua*). Lo que falta lo apuntamos. Bellos productos tipicos:
+Antes de salir, miramos a nevera (*hozkailua*) y l'armario (*armairua*). Lo que falta lo apuntamos. Bellos productos tipicos:
 
 | Categoría | Productos |
 |---|---|
-| **Barazkiak** (verchuras) | tipula, letxuga, tomatea, piperra, baratxuria |
+| **Barazkiak** (verduras) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (fruitas) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carne) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
 | **Arraina** (peix) | legatza, antxoak, ganbak, bakailaoa |
@@ -112,19 +112,19 @@ Y pa decir que NO bi ha:
 
 Una conversación tipica en planificar:
 
-> — *Non erosiko dugu ogia?* — A on mercaremos o pan?
+> — *Non erosiko dugu ogia?* — An mercaremos o pan?
 >
-> — *Okindegian, jakina!* — En o furno, platero.
+> — *Okindegian, jakina!* — En o forno, claro.
 >
 > — *Eta arraina?* — Y o peix?
 >
-> — *Auzoko arrandegian.* — En a peixatería d'o vico.
+> — *Auzoko arrandegian.* — En a pescatería d'o vico.
 >
-> — *Frutak eta barazkiak?* — Y a fruita y a verchura?
+> — *Frutak eta barazkiak?* — Y a fruita y a verdura?
 >
 > — *Plazan, beti bezala.* — En a plaza, como siempre.
 
-## Mini-dialogo en a fruitería
+## Mini-dialogo en a frutería
 
 > **Frutaria:** *Egun on! Zer nahi duzu?*
 >
@@ -151,4 +151,4 @@ Una conversación tipica en planificar:
 3. **Zarrar a compra:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
 4. **Negación con producto:** *Ez dago ...rik* (con partitivo).
 
-> **Nota cultural:** muitas familias fan as compras "d'o día" en as botigas de vico (fruta-denda, harategia) y van a o supermercaus nomás pa os productos envasaus. Ye una mezcla muit habitual de canals que se nota especialment os sabados de maitins en cualsiquier lugar.
+> **Nota cultural:** muitas familias fan as compras "d'o día" en as botigas de vico (fruta-denda, harategia) y van a o supermercau nomás pa os productos envasaus. Ye una mezcla muit habitual de canals que se nota especialment os sabados de maitins en cualsiquier lugar.

@@ -43,11 +43,11 @@ exercises:
   explanation: '"Gure" ye o posesivo de "nusatros".'
 ---
 
-Os posesivos en basco se colocan **antes d'o substantivo**, igual que en aragonés. No cambean de forma seguntes o chenero de l'obchecto poseyiu (no i hai "mío/mía", solo *nire*).
+Os posesivos en basco se colocan **antes d'o substantivo**, igual que en aragonés. No cambian de forma seguntes o chenero de l'obchecto poseyiu (no bi ha "mío/mía", solo *nire*).
 
 ## Tabla completa
 
-| Persona | Posesivo | Exemplo | Aragonés |
+| Persona | Posesivo | Eixemplo | Aragonés |
 |---|---|---|---|
 | ni | **nire** | nire ama | mi mai |
 | zu | **zure** | zure aita | tu pai |
@@ -56,13 +56,13 @@ Os posesivos en basco se colocan **antes d'o substantivo**, igual que en aragon�
 | zuek | **zuen** | zuen lagunak | vuestros amigos |
 | haiek | **beren** | beren autoa | su auto (d'éls/ellas, plural) |
 
-> Como en aragonés («a mía casa»), o substantivo **conserva l'articlo `-a`** anque leve posesivo: *gure etxea* (nuestra casa), *zuen lagunak* (vuestros amigos), *beren autoa* (su auto). En parolas que ya rematan en `-a` (como *ama* u *arreba*) l'articlo no s'aprecia: *nire ama*.
+> Como en aragonés («a mía casa»), o substantivo **conserva l'articlo `-a`** anque leve posesivo: *gure etxea* (a nuestra casa), *zuen lagunak* (os vuestros amigos), *beren autoa* (o suyo auto). En parolas que ya rematan en `-a` (como *ama* u *arreba*) l'articlo no s'aprecia: *nire ama*.
 
 ## Familia + posesivos
 
 Combina lo aprendiu pa describir a tuya familia:
 
 - *Nire aita Mattin da.* — Mi pai ye Mattin.
-- *Zure ama nongoa da?* — D'a on ye tu mai?
+- *Zure ama nongoa da?* — D'an ye tu mai?
 - *Bere arreba Donostiakoa da.* — Su chirmana ye de Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — Nuestros güelos viven en Bilbau.

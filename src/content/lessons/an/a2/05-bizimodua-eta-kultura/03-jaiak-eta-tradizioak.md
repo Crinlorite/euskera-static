@@ -31,7 +31,7 @@ exercises:
   - Iremos d'o caserío ta la ciudat
   - Antes yera ciudat, agora ye caserío
   answer: 0
-  explanation: '*Lehen... orain...* ye a formula de comparanza temporal "antes... agora..." muy tipica pa charrar de cambios culturals.'
+  explanation: '*Lehen... orain...* ye a formula de comparanza temporal "antes... agora..." muito tipica pa charrar de cambios culturals.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
   prompt: ¿Cómo se diz «tanto en verano como en hibierno»?
@@ -72,11 +72,11 @@ exercises:
     - { eu: "Santa Agata", es: "cantos por as casas" }
 ---
 
-Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa **comparar epocas y puestos** ("antes... agora", "tanto en X como en Y"). Ye o vocabulario imprescindible pa qualsequier conversación cultural en A2.
+Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa **comparar epocas y puestos** ("antes... agora", "tanto en X como en Y"). Ye o vocabulario imprescindible pa cualsiquier conversación cultural en A2.
 
 ## Fiestas bascas: vocabulario nuclear
 
-| Fecha | Fiesta | Castellano breu |
+| Fecha | Fiesta | Aragonés breu |
 |---|---|---|
 | 23 de chunio | *San Joan sua* | Foguera de Sant Chuan |
 | 31 d'aviento | *Urtezahar* | Nit de Cabo d'anyo |
@@ -89,7 +89,7 @@ Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa 
 
 ## Vocabulario de fiestas
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Fiesta | *jaia* |
 | Celebración | *ospakizuna* |
@@ -105,7 +105,7 @@ Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa 
 
 ## Personaches y elementos d'a cultura basca
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Bertsolari (improvisador de versos) | *bertsolaria* |
 | Trikitilari (acordeonista) | *trikitilaria* |
@@ -113,15 +113,15 @@ Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa 
 | Dantzari | *dantzaria* |
 | Pelotari | *pilotaria* |
 | Aizkolari (tallador de trallos) | *aizkolaria* |
-| Harri-jasotzaile (levantador de piedras) | *harri-jasotzailea* |
+| Harri-jasotzaile (devantador de piedras) | *harri-jasotzailea* |
 
-> **Nota cultural:** os *herri-kirolak* (esporte rural) son tipicos d'as fiestas: levantar piedras, tallar trallos con estral, traineras, sokatira (tirar d'a cuerda). Son un sinyal d'identidat basca y amaneixen en qualsequier programa festivo de lugar.
+> **Nota cultural:** os *herri-kirolak* (esporte rural) son tipicos d'as fiestas: devantar piedras, tallar trallos con estral, traineras, sokatira (tirar d'a cuerda). Son un sinyal d'identidat basca y amaneixen en cualsiquier programa festivo de lugar.
 
 ## Comparar antes y agora: *lehen / orain*
 
 La comparanza cultural pasa por istas dos parolas:
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Antes | *lehen* |
 | Agora | *orain* |
@@ -136,7 +136,7 @@ La comparanza cultural pasa por istas dos parolas:
 
 ## Comparar puestos: *bai... bai...*, *baita... ere*
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Tanto en X como en Y | *Bai X-(e)an, bai Y-(e)an* |
 | Tamién en X | *X-(e)an ere bai* |
@@ -171,12 +171,12 @@ Estructura útil:
 
 ## Estructuras útils pa comparar culturas
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | En cambio, aquí... | *Hemen, aldiz, ...* |
 | Igual que en X | *X-(e)n bezala* |
 | A diferencia de X | *X ez bezala* |
 | Ye pareixiu a | *Antzekoa da* |
-| Ye muy diferent | *Oso ezberdina da* |
+| Ye muito diferent | *Oso ezberdina da* |
 
 > **Nota cultural:** as fiestas bascas son un d'os temas A2 mas recurrents en examens oficials y conversacions reals. Compón una **descripción d'a tuya propia fiesta favorita** en cinco frases: cuan, an, qué se fa, qué te fa goyo y compara-la con una atra. Ye un exercicio integrador perfecto.

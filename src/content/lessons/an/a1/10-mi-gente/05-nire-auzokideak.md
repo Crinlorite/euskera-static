@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: "Pa presentar a una vecina mayor que vive sola, qué orden ye más natural?"
+  prompt: "Pa presentar a una vecina mayor que vive sola, qué orden ye mas natural?"
   options:
     - "Hau ... da → bera ... da → berak ... egiten du"
     - "Berak ... egiten du → hau ... da → bera ... da"
@@ -38,12 +38,12 @@ exercises:
   type: fill-in-blank
   prompt: "Os míos vecins son simpaticos = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak"]
-  explanation: "\"Atseginak\" u \"jatorrak\" son os dos adchectivos más usaus pa \"simpaticos/agradables\" en plural. Tamién vale \"sinpatikoak\"."
+  explanation: "\"Atseginak\" u \"jatorrak\" son os dos adchectivos mas usaus pa \"simpaticos/agradables\" en plural. Tamién vale \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
   - eu: jatorra
-    es: simpatico/a (amán)
+    es: simpatico/a (cordial)
   - eu: atsegina
     es: agradable
   - eu: alaia
@@ -98,19 +98,19 @@ Ista lección integra tot lo d'o tema 10. Aquí practicas bella cosa concreta y 
 
 Pa cada vecín, sigue siempre istas piezas. Si las tiens, a descripción se construye sola:
 
-1. **Presentación** — *Hau nire bizilaguna da. Bera X-koa da.* (d'a on ye)
+1. **Presentación** — *Hau nire bizilaguna da. Bera X-koa da.* (d'an ye)
 2. **Edat / estau civil** — *X urte ditu. Ezkonduta / Bakarrik dago.*
 3. **Profesión** — *Bera Y da.* o *Y-an lan egiten du.*
 4. **Caracter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
 5. **Detalle propio** — bella cosa que tu observas: cuan lo ves, qué fa.
 
-> No cal que digas as cinco cosas. Con tres ya i hai descripción.
+> No cal que digas as cinco cosas. Con tres ya bi ha descripción.
 
 ## Vocabulario pa o caracter d'o vecín
 
 | Basco | Aragonés |
 |---|---|
-| *jatorra* | simpatico/a, amán |
+| *jatorra* | simpatico/a, cordial |
 | *atsegina* | agradable |
 | *alaia* | alegre |
 | *lasaia* | tranquilo/a |

@@ -29,10 +29,10 @@ exercises:
   - Entre o participio y o auxiliar
   - A o principio d'a frase
   answer: 2
-  explanation: 'Participio + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Ni debant ni a la fin.'
+  explanation: 'Participio + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Ni devant ni a la fin.'
 - id: ex-a2-et5-mc3
   type: multiple-choice
-  prompt: 'Triga a frase que parla d''un HABITO D''O PASAU:'
+  prompt: 'Tría a frase que charra d''un HABITO D''O PASAU:'
   options:
   - Kirola egingo dut
   - Kirola egiten dut
@@ -42,13 +42,13 @@ exercises:
   explanation: '*Egin ohi nuen* = soleba fer (ohi + auxiliar en pasau). As atras: feré / foi / he feito hue.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
-  prompt: Solemos minchar en casa d'a yaya = amonaren etxean bazkaldu ___ dugu.
+  prompt: Solemos minchar en casa d'a güela = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
   explanation: 'A palabreta machica de l''habito, entre participio y auxiliar: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
-  prompt: 'Antes soleba fumar, agora no fumo y maitín tampoco no fumaré: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
+  prompt: 'Antes soleba fumar, agora no fumo y manyana tampoco no fumaré: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
   answers:
   - nuen
   explanation: 'Habito en pasau = ohi + auxiliar en PASAU: erre ohi **nuen** (soleba fumar). Os tres tiempos en una frase — ya los dominas toz.'
@@ -109,8 +109,8 @@ Zaguera lección d'a unidat — y zarre d'un ciclo enorme: con o futuro ya en a 
 | Aragonés | Basco |
 |---|---|
 | Suelo ir en bici a o treballo | *Lanera bizikletaz joan **ohi** naiz* |
-| Solemos minchar en casa d'a yaya | *Amonaren etxean bazkaldu **ohi** dugu* |
-| Suele vinir tarde | *Berandu etorri **ohi** da* |
+| Solemos minchar en casa d'a güela | *Amonaren etxean bazkaldu **ohi** dugu* |
+| Suele vinir tardi | *Berandu etorri **ohi** da* |
 | Soleba fumar (ya no) | *Erre **ohi** nuen* |
 
 Dos apuntes:
@@ -118,7 +118,7 @@ Dos apuntes:
 1. **A posición ye fixa**: entre participio y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*.
 2. Con l'**auxiliar en pasau** obtienes "soleba": *joan ohi nintzen* (soleba ir). Ye primo chirmán de l'imperfecto que ya conoixes (*joaten nintzen*) — *ohi* subraya o costumbre.
 
-> **Y sin "ohi"?** O present habitual (*joaten naiz*) ya expresa habito. *Ohi* ye un refuerzo elegant, muit de texto escrito y d'examen. Fè-lo servir quan quieras sonar fino: *Igandeetan hondartzara joan ohi gara.*
+> **Y sin "ohi"?** O present habitual (*joaten naiz*) ya expresa habito. *Ohi* ye un refuerzo elegant, muit de texto escrito y d'examen. Fe-lo servir cuan quieras sonar fino: *Igandeetan hondartzara joan ohi gara.*
 
 ## Os adverbios que acompanyan a l'habito
 
@@ -136,8 +136,8 @@ Dos apuntes:
 
 | Idea | Basco | Tiempo |
 |---|---|---|
-| Voi (habito) | *joaten naiz* / *joan ohi naiz* | presente habitual |
-| Soi indo | *joaten ari naiz* | presente en curso |
+| Voi (habito) | *joaten naiz* / *joan ohi naiz* | present habitual |
+| Soi indo | *joaten ari naiz* | present en curso |
 | He iu (hue) | *joan naiz* | pasau recient |
 | Fui (un día) | *joan nintzen* | pasau puntual |
 | Iba / soleba ir | *joaten nintzen* / *joan ohi nintzen* | pasau habitual |
@@ -145,7 +145,7 @@ Dos apuntes:
 
 Seis caixetas. Un solo verbo. **Todas tuyas.**
 
-## Mini-texto: antes, agora y maitín
+## Mini-texto: antes, agora y manyana
 
 > *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 

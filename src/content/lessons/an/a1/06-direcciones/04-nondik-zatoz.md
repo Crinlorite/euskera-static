@@ -34,7 +34,7 @@ exercises:
   answers:
   - dik
   - etik
-  explanation: 'Dezaga de consonant, o sufixo s''adapta: "Madril" → "Madrildik" u "Madriletik" (as dos formas s''acceptan).'
+  explanation: 'Dezaga de consonant, o sufixo s''adapta: "Madril" → "Madrildik" u "Madriletik" (as dos formas s''aceptan).'
 - id: ex-nzt-mc2
   type: multiple-choice
   prompt: Qué significa "Lanetik nator"?
@@ -75,7 +75,7 @@ exercises:
   - eu: lanetik
     es: d'o treballo
   - eu: euskaltegitik
-    es: d'o euskaltegi
+    es: de l'euskaltegi
   - eu: eskolatik
     es: d'a escuela
   - eu: tabernatik
@@ -124,7 +124,7 @@ Si en a lección anterior aprendiemos **NORA** (t'an vas), agora viene a suya pa
 
 S'adhibe a o puesto d'orichen. O patrón s'adapta seguntes a terminación:
 
-| Final d'o puesto | Patrón | Exemplo |
+| Final d'o puesto | Patrón | Eixemplo |
 |---|---|---|
 | -a (organica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal sin -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
@@ -132,7 +132,7 @@ S'adhibe a o puesto d'orichen. O patrón s'adapta seguntes a terminación:
 
 > Aviso: en os nombres de puesto remataus en consonant existen as dos variants (*Madriletik* / *Madrildik*) y todas dos son correctas; a norma no en prefiere garra. Os nombres comuns solo admiten `-etik` (*lanetik*), asinas que ixa forma no falla nunca.
 
-## Exemplos
+## Eixemplos
 
 - **Etxetik nator.** — Viengo de casa.
 - **Lanetik dator.** — Viene d'o treballo.
@@ -155,7 +155,7 @@ A pregunta cheneral ye **Nondik nora?**: "d'an ta an?".
 
 ## Tabla resumen NON / NORA / NONDIK
 
-| Pregunta | Sufixo | Verbo tipico | Exemplo |
+| Pregunta | Sufixo | Verbo tipico | Eixemplo |
 |---|---|---|---|
 | **Non?** (an?) | **-an** | egon (estar) | *Etxe**an** nago.* — Soi en casa. |
 | **Nora?** (t'an?) | **-ra** | joan (ir-ne) | *Etxe**ra** noa.* — Voi ta casa. |
@@ -168,12 +168,12 @@ As tres distancias tamién tienen a suya forma NONDIK:
 | NON | NORA | NONDIK | Significau |
 |---|---|---|---|
 | hemen | hona | **hemendik** | dende aquí |
-| hor | horra | **hortik** | dende ahí |
+| hor | horra | **hortik** | dende astí |
 | han | hara | **handik** | dende allí |
 
 - **Hemendik gertu dago.** — Ye amán d'aquí.
 - **Handik nator.** — Viengo d'allí.
-- **Hortik aurrera, jo eskuinera.** — D'ahí enta debant, chira a la dreita.
+- **Hortik aurrera, jo eskuinera.** — D'astí enta devant, chira a la dreita.
 
 ## Mini-conversación
 

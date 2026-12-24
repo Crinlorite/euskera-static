@@ -20,7 +20,7 @@ exercises:
   - eu: jo eskuinera
     es: chira a la dreita
   - eu: segi aurrera
-    es: sigue dreito / enta debant
+    es: sigue dreito / enta devant
   - eu: zeharkatu
     es: cruza
   - eu: igo eskailerak
@@ -45,7 +45,7 @@ exercises:
   options:
     - "seguir dreito"
     - "cruzar"
-    - "girar"
+    - "chirar"
     - "puyar"
   answer: 1
   explanation: "De \"zehar\" (a traviés). \"Zeharkatu kalea / zebra-bidea\" = cruzar a carrera / o paso de cebra."
@@ -60,7 +60,7 @@ exercises:
   explanation: '"Segi aurrera" u "jarraitu aurrera" — toz dos validos pa "sigue recto".'
 - id: ex-no-mc3
   type: multiple-choice
-  prompt: Quiers demandar indicacions pa plegar a o hespital. Qué dices?
+  prompt: Quiers demandar indicacions pa plegar a l'hespital. Qué dices?
   options:
   - Non dago ospitalea?
   - Nora doa ospitalea?
@@ -73,7 +73,7 @@ exercises:
   cards:
     - { eu: "ezkerra", es: "ezquierda" }
     - { eu: "eskuina", es: "dreita" }
-    - { eu: "aurrera", es: "enta debant" }
+    - { eu: "aurrera", es: "enta devant" }
     - { eu: "atzera", es: "enta dezaga" }
     - { eu: "jo ezkerrera", es: "chira a la ezquierda" }
     - { eu: "jo eskuinera", es: "chira a la dreita" }
@@ -93,7 +93,7 @@ exercises:
     - { eu: "urrun", es: "luent" }
 ---
 
-Quan belún te pregunta cómo plegar ta un puesto — u quan te pierdes y preguntas tu — amenistas una man de verbos imperativos y d'adverbios de dirección. En ista lección aplegamos lo esencial.
+Cuan belún te pregunta cómo plegar ta un puesto — u cuan te pierdes y preguntas tu — amenistas una man de verbos imperativos y d'adverbios de dirección. En ista lección aplegamos lo esencial.
 
 ## Imperativos basicos
 
@@ -119,13 +119,13 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 |---|---|
 | *ezkerra* | a ezquierda |
 | *eskuina* | a dreita |
-| *aurrera* | enta debant |
+| *aurrera* | enta devant |
 | *atzera* | enta dezaga |
 | *zuzen* | recto, dreito |
 | *gora* | enta alto |
 | *behera* | enta baixo |
 
-> Para cuenta: pa indicar **dirección enta** se fa servir o sufixo `-ra` (que veyerás a fundo en a lección 03): *ezkerre-ra* (a la ezquierda), *aurre-ra* (enta debant), *atze-ra* (enta dezaga). Lo mesmo pa *gora*, *behera*.
+> Para cuenta: pa indicar **dirección enta** se fa servir o sufixo `-ra` (que veyerás a fundo en a lección 03): *ezkerre-ra* (a la ezquierda), *aurre-ra* (enta devant), *atze-ra* (enta dezaga). Lo mesmo pa *gora*, *behera*.
 
 ## Puestos de referencia tipicos
 
@@ -146,7 +146,7 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 - **Jo ezkerrera bidegurutzean.** — Chira a la ezquierda en o cruce.
 - **Segi aurrera semaforora arte.** — Sigue recto dica o semaforo.
 - **Zeharkatu zebra-bidea.** — Cruza o paso de cebra.
-- **Igo eskailerak eta sartu eraikinean.** — Puya as escaleras y dentra en o edificio.
+- **Igo eskailerak eta sartu eraikinean.** — Puya as escaleras y dentra en l'edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa a cuesta, y dimpués chira a la dreita.
 - **Egin atzera; gehiegi joan zara.** — Torna enta dezaga; te n'has pasau.
 

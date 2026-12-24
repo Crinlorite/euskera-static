@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-bi4-mc1
   type: multiple-choice
-  prompt: '"Maleta prestatuko dut gaur gauean" quiere dicir...'
+  prompt: '"Maleta prestatuko dut gaur gauean" quiere decir...'
   options:
   - Prepararé a maleta ista nueit
   - Preparé a maleta anueit
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Prestatuko dut* = futuro (prestatu + -ko). Anueit sería *prestatu nuen*; agora mesmo, *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
   type: multiple-choice
-  prompt: Qué documento cal ta viachar a l'extranchero?
+  prompt: Qué documento cal pa viachar a l'extranchero?
   options:
   - Errolda-agiria
   - Pasaportea
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Pasaportea* = o pasaport. O *errolda-agiria* ye o padrón, o *ordutegia* l''horario y a *errezeta* a receta.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
-  prompt: 'Triga o plan bien ordenau t''as vacanzas:'
+  prompt: 'Tría o plan bien ordenau t''as vacanzas:'
   options:
   - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
   - Azkenik hotela, lehenengo maleta, gero ezer ez
@@ -87,9 +87,9 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Triar destino
+    es: Triar destín
   - eu: Txartelak erosiko ditugu
-    es: Crompar billetes
+    es: Mercar billetz
   - eu: Hotela erreserbatuko dugu
     es: Reservar alochamiento
   - eu: Maleta prestatuko dut
@@ -104,13 +104,13 @@ Un viache se desfruta dos vegadas: en vivir-lo y **en planificar-lo**. Ista lecc
 
 ## As decisions d'o plan
 
-> ***Nora joango gara**?* — T'án iremos?
+> ***Nora joango gara**?* — T'an iremos?
 >
 > ***Noiz aterako gara** eta **noiz itzuliko gara**?* — Cuan saldremos y cuan tornaremos?
 >
 > ***Non lo egingo dugu**?* — An dormiremos?
 >
-> ***Zenbat gastatuko dugu**? Aurrekontua!* — Quanto gastaremos? O presupuesto!
+> ***Zenbat gastatuko dugu**? Aurrekontua!* — Cuánto gastaremos? O presupuesto!
 
 ## L'orden d'o plan (conectors + futuro)
 
@@ -135,11 +135,11 @@ Un viache se desfruta dos vegadas: en vivir-lo y **en planificar-lo**. Ista lecc
 
 ## Verbos d'o preparativo
 
-> *Dena **prestatuko dut** asteazkenean.* — Lo prepararé tot o miércoles.
+> *Dena **prestatuko dut** asteazkenean.* — Lo prepararé tot o miércols.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — No me'n xubliré de brenca... espero!
+> *Ez dut ezer **ahaztuko**… espero!* — No me'n xublidaré de brenca... espero!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Pillarás o cargador? L'anyo pasau te'n xubliés. (Zas: pasau + futuro en a mesma frase, livel A2 desbloquiau.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Pillarás o cargador? L'anyo pasau te'n xublidés. (Zas: pasau + futuro en a mesma frase, livel A2 desbloquiau.)
 
 ## Dialogo: o plan d'a puent
 

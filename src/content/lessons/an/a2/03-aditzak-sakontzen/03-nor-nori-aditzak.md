@@ -44,7 +44,7 @@ exercises:
   - eu: zaizu
     es: te (a tu, sing.)
   - eu: zaio
-    es: le (a ell/ella, sing.)
+    es: le (a él/ella, sing.)
   - eu: zaigu
     es: nos (sing.)
   - eu: zaizue
@@ -122,12 +122,12 @@ Pa NOR **plural**:
 
 ## Verbos con iste patrón
 
-| Verbo | Significau | Exemplo |
+| Verbo | Significau | Eixemplo |
 |---|---|---|
 | *gustatu* | gustar | *Filmak gustatzen zaizkit* (me fan goyo as pelis) |
 | *iruditu* | pareixer | *Ondo iruditzen zait* (me pareix bien) |
 | *ahaztu* | ixuplidar-se | *Ahaztu zait izena* (m'he ixuplidau o nombre) |
-| *erori* | cahier-se | *Erori zaizu boligrafoa* (t'ha cayiu o boligrafo) |
+| *erori* | cayer-se | *Erori zaizu boligrafoa* (t'ha cayiu o boligrafo) |
 | *gertatu* | pasar-le | *Zer gertatu zaizu?* (qué t'ha pasau?) |
 | *interesatu* | interesar | *Politika interesatzen zait* (m'interesa a politica) |
 | *axola izan* | importar | *Ez zait axola* (no m'importa) |
@@ -154,7 +154,7 @@ Pa charrar de gustos en o pasau:
 >
 > *Ez zitzaion gustatu opari hori.* — No le fació goyo ixe regalo.
 
-> Cudiu: *gustatu zitzaidan* (= me fació goyo, feito zarrato) vs *gustatzen zitzaidan* (= me feba goyo, habito).
+> Cudiau: *gustatu zitzaidan* (= me fació goyo, feito zarrau) vs *gustatzen zitzaidan* (= me feba goyo, habito).
 
 ## *Iruditu* (pareixer) — opinión personal
 
@@ -177,7 +177,7 @@ Una d'as formulas mas útils pa A2:
 | Le s'ixuplida tot | *Dena ahazten zaio* |
 | No lo ixuplides! | *Ez ahaztu!* |
 
-## Mini-dialgo
+## Mini-dialogo
 
 > *— Olatz, **zer iruditzen zaizu** Bilboko jatetxe berria?*
 >

@@ -22,7 +22,7 @@ exercises:
   explanation: '*hutsa* provién de *huts* ("vuedo", "puro"): café sin cosa, café solo.'
 - id: ex-edj-mc2
   type: multiple-choice
-  prompt: ¿Cómo se diz "augua" en euskera?
+  prompt: ¿Cómo se diz "augua" en basco?
   options:
   - ardo
   - ura
@@ -56,16 +56,16 @@ exercises:
     - { eu: "tea", es: "té" }
     - { eu: "ura", es: "l'augua" }
     - { eu: "esnea", es: "a leit" }
-    - { eu: "zukua", es: "chugo" }
+    - { eu: "zukua", es: "suco" }
     - { eu: "ardo beltza", es: "vin tinto" }
     - { eu: "ardo zuria", es: "vin blanco" }
     - { eu: "garagardoa", es: "cervesa" }
     - { eu: "zuritoa", es: "cervesa chicota (media canya)" }
     - { eu: "sagardoa", es: "sidra" }
     - { eu: "ogia", es: "o pan" }
-    - { eu: "gazta", es: "formache" }
-    - { eu: "urdaiazpikoa", es: "chamón" }
-    - { eu: "tortilla", es: "truita" }
+    - { eu: "gazta", es: "queso" }
+    - { eu: "urdaiazpikoa", es: "pernil" }
+    - { eu: "tortilla", es: "tortilla" }
 - id: ex-edj-mp
   type: match-pairs
   pairs:
@@ -75,17 +75,17 @@ exercises:
     - { eu: "ardo beltza", es: "vin tinto" }
     - { eu: "garagardoa", es: "cervesa" }
     - { eu: "sagardoa", es: "sidra" }
-    - { eu: "zukua", es: "chugo" }
+    - { eu: "zukua", es: "suco" }
     - { eu: "tea", es: "té" }
 ---
 
-Una buena part d'a vida social en Euskal Herria pasa por a **taberna** (o bar). Coneixer as bebidas y minchadas basicas en euskera t'ubrirá puertas a l'inte: una colla d'amigos, una visita a un lugar nuevo, un *poteo*. Empecipiamos por o vocabulario.
+Una buena part d'a vida social en Euskal Herria pasa por a **taberna** (o bar). Coneixer as bebidas y minchadas basicas en basco t'ubrirá puertas a l'inte: una colla d'amigos, una visita a un lugar nuevo, un *poteo*. Empecipiamos por o vocabulario.
 
 ## O café y as suyas variants
 
-O café ye probablement o que más demandarás. Tiene cuantas formas:
+O café ye probablement o que mas demandarás. Tiene cuantas formas:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *kafea* | o café (chenerico) |
 | *kafe hutsa* | café solo (literal: "café puro/vuedo") |
@@ -95,14 +95,14 @@ O café ye probablement o que más demandarás. Tiene cuantas formas:
 | *infusioa* | infusión |
 | *tea* | té |
 
-> *Kafesne* literalment significa "café-leit". L'euskera forma muitas parolas compuestas asinas, sin de guión y con a parola prencipal a la fin.
+> *Kafesne* literalment significa "café-leit". O basco forma muitas parolas compuestas asinas, sin de guión y con a parola prencipal a la fin.
 
 ## Atras bebidas
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *ura* | l'augua |
-| *zukua* | chugo |
+| *zukua* | suco |
 | *esnea* | a leit |
 | *ardoa* | vin |
 | *ardo beltza* | vin tinto |
@@ -119,26 +119,26 @@ O café ye probablement o que más demandarás. Tiene cuantas formas:
 
 Pa acompanyar o que bebes:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *ogia* | o pan |
-| *gazta* | formache |
-| *urdaiazpikoa* | chamón |
-| *tortilla* | truita (de patata) |
-| *patata frijituak* | patacas fritas |
+| *gazta* | queso |
+| *urdaiazpikoa* | pernil |
+| *tortilla* | tortilla (de trunfa) |
+| *patata frijituak* | trunfas fritas |
 | *gozokia* | dulce (chenerico) |
 | *txokolatea* | chicolate |
 
 ## L'articlo `-a`
 
-Cuasi todas estas parolas levan **`-a`** a la fin quan amaneixen "neutras" en una frase: ye l'articlo "o / a".
+Cuasi todas estas parolas levan **`-a`** a la fin cuan amaneixen "neutras" en una frase: ye l'articlo "o / a".
 
 - *Ardoa gustatzen zait.* — M'agrada o vin.
 - *Ura nahi dut.* — Quiero augua.
 
-Quan pides "un", desaparixe a `-a` y dentra **bat** ("un/una"):
+Cuan pides "un", desaparixe a `-a` y dentra **bat** ("un/una"):
 
-- *Kafe **bat**, mesedez.* — Un café, per favor.
+- *Kafe **bat**, mesedez.* — Un café, por favor.
 - *Garagardo **bat**.* — Una cervesa.
 
-> En a lección 3 veyerás isto en detalle. Per agora memoriza as formas con `-a` pa reconoixer-las en a carta d'o bar.
+> En a lección 3 veyerás isto en detalle. Por agora memoriza as formas con `-a` pa reconoixer-las en a carta d'o bar.

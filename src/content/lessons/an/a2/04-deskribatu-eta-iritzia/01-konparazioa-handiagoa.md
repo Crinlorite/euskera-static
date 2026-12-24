@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-de1-mc1
   type: multiple-choice
-  prompt: '"Lander Olatz baino altuagoa da" quiere dicir…'
+  prompt: '"Lander Olatz baino altuagoa da" quiere decir…'
   options:
   - Lander ye tan alto como Olatz
   - Lander ye mas alto que Olatz
@@ -109,11 +109,11 @@ Comparar ye un d'os actos mas cutianos d'o lenguache: *iste ye mas gran que aque
 | O café ye mas caro que o té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre mas rapido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orden:** en basco o "que" (*baino*) va dezaga d'ixo con o que se compara y debant de l'adchectivo, no dimpués de l'adchectivo. **X baino Y-agoa** literalment "X que Y-mas".
+> **Orden:** en basco o "que" (*baino*) va dezaga d'ixo con o que se compara y devant de l'adchectivo, no dimpués de l'adchectivo. **X baino Y-agoa** literalment "X que Y-mas".
 
 ## Adchectivos irregulars
 
-Beluns adchectivos no siguen a regla regular y conviene memorizar-los:
+Bels adchectivos no siguen a regla regular y conviene memorizar-los:
 
 | Aragonés | Basco |
 |---|---|
@@ -128,7 +128,7 @@ Beluns adchectivos no siguen a regla regular y conviene memorizar-los:
 
 ## Comparativo con verbos
 
-Quan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adverbio:
+Cuan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adverbio:
 
 | Aragonés | Basco |
 |---|---|
@@ -136,14 +136,14 @@ Quan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adv
 | Estudia menos que antes | *Lehen **baino gutxiago** ikasten du* |
 | Mincho mas fruita que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* y *gutxiago* van **dezaga** d'o substantivo (*fruta gehiago*) y, si no bi ha substantivo, debant d'o verbo (*gehiago ikasten du*); *baino* sigue en o suyo puesto, dezaga d'o segundo termin (*barazkiak baino*).
+> *Gehiago* y *gutxiago* van **dezaga** d'o substantivo (*fruta gehiago*) y, si no bi ha substantivo, devant d'o verbo (*gehiago ikasten du*); *baino* sigue en o suyo puesto, dezaga d'o segundo termin (*barazkiak baino*).
 
 ## Comparativo con adverbios
 
 | Adverbio | Comparativo |
 |---|---|
-| *azkar* (rápido) | *azkarrago* |
-| *poliki* (despacio) | *polikiago* |
+| *azkar* (rapido) | *azkarrago* |
+| *poliki* (a monico) | *polikiago* |
 | *ondo* (bien) | *hobeto* (irregular) |
 | *gaizki* (mal) | *okerrago* |
 | *berandu* (tardi) | *beranduago* |
@@ -151,7 +151,7 @@ Quan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adv
 
 > *Hobeto egiten duzu lan.* — Treballas millor.
 >
-> *Goizago etorriko naiz bihar.* — Vendré antes maitín.
+> *Goizago etorriko naiz bihar.* — Vendré antes manyana.
 
 ## Negación: "menos que"
 
@@ -175,7 +175,7 @@ Una formula bien productiva:
 
 > *Hain* sirve pa "tan" (= asinas de). Combinau con *ez* funciona pa suavizar comparacions.
 
-## Mini-dialgo
+## Mini-dialogo
 
 > *— Anboto, etxe berria zer moduz?*
 >

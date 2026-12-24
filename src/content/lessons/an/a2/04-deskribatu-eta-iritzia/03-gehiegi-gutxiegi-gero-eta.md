@@ -17,51 +17,51 @@ exercises:
   options:
   - He minchau muito
   - He minchau poco
-  - He minchau masiáu
+  - He minchau masiau
   - No he minchau
   answer: 2
-  explanation: '*Gehiegi* = "masiáu" (cantidat excesiva). Diferent de *asko* (muito).'
+  explanation: '*Gehiegi* = "masiau" (cantidat excesiva). Diferent de *asko* (muito).'
 - id: ex-a2-de3-mc2
   type: multiple-choice
   prompt: '"Gero eta hotzago" significa…'
   options:
-  - Pro prou frío
-  - Tan frío como ahier
-  - Cada vegada más frío
-  - Masiáu frío
+  - Prou frío
+  - Tan frío como ahiere
+  - Cada vegada mas frío
+  - Masiau frío
   answer: 2
-  explanation: '*Gero eta + adchectivo-ago* = "cada vegada más X". Ye a formula d''o comparativo progresivo.'
+  explanation: '*Gero eta + adchectivo-ago* = "cada vegada mas X". Ye a formula d''o comparativo progresivo.'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
-  prompt: Ista camisa ye masiáu gran = Alkandora hau ___ da.
+  prompt: Ista camisa ye masiau gran = Alkandora hau ___ da.
   answers:
   - handiegia
-  explanation: 'Sufixo -egi sobre adchectivo + -a final: *handi → handiegia* = masiáu gran.'
+  explanation: 'Sufixo -egi sobre adchectivo + -a final: *handi → handiegia* = masiau gran.'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
   - eu: gehiegi
-    es: masiáu
+    es: masiau
   - eu: gutxiegi
-    es: masiáu poco / insuficient
+    es: masiau poco / insuficient
   - eu: handiegia
-    es: masiáu gran
+    es: masiau gran
   - eu: txikiegia
-    es: masiáu chico
+    es: masiau chico
   - eu: garestiegia
-    es: masiáu caro
+    es: masiau caro
   - eu: beroegia
-    es: masiáu calient
+    es: masiau calient
   - eu: goizegi
-    es: masiáu luego
+    es: masiau luego
   - eu: beranduegi
-    es: masiáu tarde
+    es: masiau tardi
   - eu: gero eta hobea
     es: cada vegada millor
   - eu: gero eta okerragoa
     es: cada vegada pior
   - eu: gero eta gehiago
-    es: cada vegada más
+    es: cada vegada mas
   - eu: gero eta gutxiago
     es: cada vegada menos
   - eu: pixka bat
@@ -72,27 +72,27 @@ exercises:
   type: match-pairs
   pairs:
     - { eu: "gehiegi jan", es: "minchar masiau" }
-    - { eu: "gutxiegi lo egin", es: "dormir masiáu poco" }
-    - { eu: "gero eta hotzago", es: "cada vegada más frío" }
-    - { eu: "gero eta gutxiago", es: "cada vez menos" }
-    - { eu: "pixka bat berandu", es: "un poco tarde" }
+    - { eu: "gutxiegi lo egin", es: "dormir masiau poco" }
+    - { eu: "gero eta hotzago", es: "cada vegada mas frío" }
+    - { eu: "gero eta gutxiago", es: "cada vegada menos" }
+    - { eu: "pixka bat berandu", es: "un poco tardi" }
     - { eu: "askoz hobeto", es: "muito millor" }
 ---
 
-Ista lección completa as comparanzas con dos piezas más:
+Ista lección completa as comparanzas con dos piezas mas:
 
 1. **Exceso y defecto** (-egi, gehiegi, gutxiegi).
-2. **Comparativo progresivo** (cada vegada más / menos: *gero eta...*).
+2. **Comparativo progresivo** (cada vegada mas / menos: *gero eta...*).
 
-Más bels modificadors útils pa matizar (*pixka bat, askoz, dezente*).
+Mas bels modificadors útils pa matizar (*pixka bat, askoz, dezente*).
 
-## O sufixo -**egi** — "masiáu"
+## O sufixo -**egi** — "masiau"
 
 Pa decir que bella cosa ye **excesiva**, adhibes **-egi** a l'adchectivo (y dimpués a **-a** final si va con substantivo determinau):
 
 | Adchectivo | Excesivo |
 |---|---|
-| *handia* (gran) | *handi**egia*** (masiáu gran) |
+| *handia* (gran) | *handi**egia*** (masiau gran) |
 | *txikia* (chico) | *txiki**egia*** |
 | *garestia* (caro) | *garesti**egia*** |
 | *beroa* (calient) | *bero**egia*** |
@@ -100,11 +100,11 @@ Pa decir que bella cosa ye **excesiva**, adhibes **-egi** a l'adchectivo (y dimp
 | *zaila* (dificil) | *zail**egia*** |
 | *azkarra* (rapido) | *azkarr**egia*** |
 
-> *Alkandora hau **handiegia** da niretzat.* — Ista camisa ye masiáu gran pa yo.
+> *Alkandora hau **handiegia** da niretzat.* — Ista camisa ye masiau gran pa yo.
 >
-> *Kafea **beroegi** dago.* — O café ye masiáu calient.
+> *Kafea **beroegi** dago.* — O café ye masiau calient.
 >
-> *Ikastaroa **zailegia** zen guretzat.* — O curso yera masiáu dificil pa nusatros.
+> *Ikastaroa **zailegia** zen guretzat.* — O curso yera masiau dificil pa nusatros.
 
 ## *Gehiegi* y *gutxiegi*
 
@@ -112,41 +112,41 @@ Como adverbios independients:
 
 | Aragonés | Basco |
 |---|---|
-| Masiáu | *gehiegi* |
-| Masiáu poco / insuficient | *gutxiegi* |
+| Masiau | *gehiegi* |
+| Masiau poco / insuficient | *gutxiegi* |
 | Masiada chent | *jende **gehiegi*** |
-| Masiáu poca augua | *ur **gutxiegi*** |
+| Masiau poca augua | *ur **gutxiegi*** |
 
-> *Gehiegi jan dut.* — He minchau masiáu.
+> *Gehiegi jan dut.* — He minchau masiau.
 >
-> *Gutxiegi lo egiten duzu.* — Duermes (masiáu) poco.
+> *Gutxiegi lo egiten duzu.* — Duermes (masiau) poco.
 >
-> *Hori **gehiegi** da niretzat.* — Ixó ye masiáu pa yo.
+> *Hori **gehiegi** da niretzat.* — Ixó ye masiau pa yo.
 
 ## O comparativo progresivo: *gero eta + -ago*
 
-Pa "**cada vegada más X**" u "**cada vegada menos X**", o basco fa servir una formula muito expresiva:
+Pa "**cada vegada mas X**" u "**cada vegada menos X**", o basco fa servir una formula muito expresiva:
 
 > **gero eta + adchectivo/adverbio-ago(a)**
 
 | Aragonés | Basco |
 |---|---|
-| Cada vegada más caro | *Gero eta **garestiagoa*** |
-| Cada vegada más frío | *Gero eta **hotzagoa*** |
+| Cada vegada mas caro | *Gero eta **garestiagoa*** |
+| Cada vegada mas frío | *Gero eta **hotzagoa*** |
 | Cada vegada millor | *Gero eta **hobea*** |
 | Cada vegada pior | *Gero eta **okerragoa*** |
-| Cada vegada más | *Gero eta **gehiago*** |
+| Cada vegada mas | *Gero eta **gehiago*** |
 | Cada vegada menos | *Gero eta **gutxiago*** |
-| Cada vegada más rapido | *Gero eta **azkarrago*** |
-| Cada vegada más a monico | *Gero eta **polikiago*** |
+| Cada vegada mas rapido | *Gero eta **azkarrago*** |
+| Cada vegada mas a monico | *Gero eta **polikiago*** |
 
-> *Bilbo gero eta handiagoa da.* — Bilbau ye cada vegada más gran.
+> *Bilbo gero eta handiagoa da.* — Bilbau ye cada vegada mas gran.
 >
 > *Eguraldia gero eta okerrago dago.* — O tiempo ye cada vegada pior.
 >
 > *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Os chóvens charran cada vegada menos en basco.
 
-> **Truco mnemotecnico:** *gero eta* literalment "dimpués y" — a ideya ye "dimpués, y dimpués, y dimpués más...". Ye a forma basca d'expresar progresión.
+> **Truco mnemotecnico:** *gero eta* literalment "dimpués y" — a ideya ye "dimpués, y dimpués, y dimpués mas...". Ye a forma basca d'expresar progresión.
 
 ## *Hain* — "tan" (con u sin negación)
 
@@ -164,21 +164,21 @@ Pa "**cada vegada más X**" u "**cada vegada menos X**", o basco fa servir una f
 
 Pa matizar as comparanzas:
 
-| Aragonés | Basco | Exemplo |
+| Aragonés | Basco | Eixemplo |
 |---|---|---|
-| Un poco | *pixka bat* | *Pixka bat handiagoa* (un poco más gran) |
-| Bella cosa / un poquet | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un poquet más chico) |
-| Pro prou | *dezente* | *Dezente hobea* (pro prou millor) |
+| Un poco | *pixka bat* | *Pixka bat handiagoa* (un poco mas gran) |
+| Bella cosa / un poquet | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un poquet mas chico) |
+| Prou | *dezente* | *Dezente hobea* (prou millor) |
 | Muito | *askoz* | *Askoz hobea* (muito millor) |
-| Muitismo | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Muitismo | *askoz ere* | *Askoz ere hobea* (muitismo millor) |
 
-> *Etxe hau zurea **baino askoz** handiagoa da.* — Ista casa ye muito más gran que a tuya.
+> *Etxe hau zurea **baino askoz** handiagoa da.* — Ista casa ye muito mas gran que a tuya.
 >
-> *Pixka bat goizago etorriko naiz.* — Vendre un poco antes.
+> *Pixka bat goizago etorriko naiz.* — Vendré un poco antes.
 
 ## *Hain... ezen* (rechistro alto) / *hainbeste...*
 
-Más dillá de l'A2 estricto, conviene reconoixer:
+Mas dillá de l'A2 estricto, conviene reconoixer:
 
 - *Hain* + adchectivo + *non/ezen* — tan... que: *Hain pozik zegoen, non kantatzen hasi zen* (yera tan contento que se metió a cantar).
 - *Hainbeste* — tanto/a (cantidat enfatica): *Hainbeste lan dago!*
@@ -197,4 +197,4 @@ Más dillá de l'A2 estricto, conviene reconoixer:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **Nota cultural:** a escaseza de vivienda asequible (*etxebizitza*) ye un tema recurrent en qualsequier conversación A2 sobre l'actualidat: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Ista lección te da o vocabulario pa participar-ie.
+> **Nota cultural:** a escaseza de vivienda asequible (*etxebizitza*) ye un tema recurrent en cualsiquier conversación A2 sobre l'actualidat: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Ista lección te da o vocabulario pa participar-ie.

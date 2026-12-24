@@ -27,7 +27,7 @@ exercises:
   - A qué hora sale o tren ta Bilbau
   - Cuánto se tarda ta Bilbau
   - Cuánto cuesta o billet ta Bilbau
-  - De qué muelle sale o tren ta Bilbau
+  - De qué andén sale o tren ta Bilbau
   answer: 2
   explanation: '*Zenbat balio du?* = ¿cuánto vale/cuesta? — a pregunta de precios que ya febas servir en as compras, agora en a taquilla.'
 - id: ex-a2-bi2-mc3
@@ -37,9 +37,9 @@ exercises:
   - A taquilla
   - A vía
   - A maleta
-  - O muelle
+  - L'andén
   answer: 3
-  explanation: '*Nasa* = o muelle. A megafonía d''Euskotren y Renfe lo repite tot o día: *2. nasatik aterako da* (saldrá d''o muelle 2).'
+  explanation: '*Nasa* = l''andén. A megafonía d''Euskotren y Renfe lo repite tot o día: *2. nasatik aterako da* (saldrá de l''andén 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "A qué hora sale o proximo tren? = zer ordutan ___ da hurrengo trena?"
@@ -63,7 +63,7 @@ exercises:
   - eu: ordutegia
     es: o horario
   - eu: nasa
-    es: o muelle
+    es: l'andén
   - eu: leihatila
     es: a taquilla / ventaneta
   - eu: makina
@@ -90,7 +90,7 @@ exercises:
   - eu: Zer ordutan ateratzen da?
     es: ¿A qué hora sale?
   - eu: Zein nasatatik?
-    es: ¿De qué muelle?
+    es: ¿De qué andén?
   - eu: Joan-etorria, mesedez
     es: Ida y tornada, por favor
   - eu: Berandu dabil
@@ -99,11 +99,11 @@ exercises:
     es: Hemos plegau a tiempo
 ---
 
-Segunda parada: **mercar o billet y no paser o tren**. Aquí reciclas dos armas de l'A1 — *zenbat balio du?* (precios) y as horas — y las metes a treballar en a taquilla.
+Segunda parada: **mercar o billet y no perder o tren**. Aquí reciclas dos armas de l'A1 — *zenbat balio du?* (precios) y as horas — y las metes a treballar en a taquilla.
 
 ## En a taquilla
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | O billet | *txartela* |
 | Nomás d'ida | *joaneko txartela* |
@@ -111,13 +111,13 @@ Segunda parada: **mercar o billet y no paser o tren**. Aquí reciclas dos armas 
 | A taquilla / ventaneta | *leihatila* |
 | A maquina expendedora | *makina* |
 | O horario | *ordutegia* |
-| O muelle | *nasa* |
+| L'andén | *nasa* |
 
 > *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Ola, un billet d'ida y tornada ta Bilbau, por favor.
 >
 > *— **Zenbat balio du**?* — ¿Cuánto vale?
 >
-> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 €. O tren saldrá d'o muelle 2, a as diez y quarto.
+> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 €. O tren saldrá de l'andén 2, a as diez y cuarto.
 
 ## As preguntas de l'horario
 
@@ -131,18 +131,18 @@ Segunda parada: **mercar o billet y no paser o tren**. Aquí reciclas dos armas 
 
 ## Retardos y puntualidat
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Va con retardo | *berandu dabil* |
 | Ha plegau a tiempo | *garaiz iritsi da* |
 | S'ha cancelau | *bertan behera geratu da* |
-| Bi ha vaga | *greba dago* |
+| Bi ha folga | *greba dago* |
 
 > *Trena **hamar minutu berandu** dabil.* — O tren va con diez minutos de retardo.
 >
-> *Gaur **greba dago**; autobus gutxiago daude.* — Hué bi ha vaga; bi ha menos autobuses.
+> *Gaur **greba dago**; autobus gutxiago daude.* — Hue bi ha folga; bi ha menos autobuses.
 
-## Dialogo: apuraus en a gara
+## Dialogo: apuraus en l'estación
 
 > *— Aizu! **Zer ordutan ateratzen da** Donostiarako trena?*
 >

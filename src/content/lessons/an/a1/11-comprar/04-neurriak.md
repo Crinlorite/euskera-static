@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"Un quilo de mazanas" en euskera ye…'
+  prompt: '"Un quilo de mazanas" en basco ye…'
   options:
   - Sagar bat
   - Kilo bat sagar
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'En euskera la cantidat va **antis** y o producto va sin articlo: *kilo bat sagar*.'
+  explanation: 'En basco la cantidat va **antis** y o producto va sin articlo: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
   prompt: '"Una docena de uegos" se diz…'
@@ -39,11 +39,11 @@ exercises:
   explanation: '*Kilo erdi* — "meyo quilo". *Erdi* (meyo) va DEZAGA d''a unidat, a o revés que en aragonés.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Mas" en euskera (ta demandar un poquet mas en a botiga) = ___.'
+  prompt: '"Mas" en basco (pa demandar un poquet mas en a botiga) = ___.'
   answers:
   - gehiago
   - Gehiago
-  explanation: '*Gehiago* (mas) y *gutxiago* (menos) son os dos comparativos basicos ta regular as cantidatz.'
+  explanation: '*Gehiago* (mas) y *gutxiago* (menos) son os dos comparativos basicos pa regular as cantidatz.'
 - id: ex-neur-fc
   type: flashcards
   cards:
@@ -77,13 +77,13 @@ exercises:
     es: prou
 ---
 
-Saber demandar cantidatz concretas ye a diferencia entre "una mazana" y "un quilo de mazanas". O patrón en euskera ye muit regular y siempre o mesmo.
+Saber demandar cantidatz concretas ye a diferencia entre "una mazana" y "un quilo de mazanas". O patrón en basco ye muit regular y siempre o mesmo.
 
 ## O patrón basico
 
 > **CANTIDAT + PRODUCTO (sin articlo)**
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *kilo bat sagar* | un quilo de mazanas |
 | *bi kilo tomate* | dos quilos de tomate |
@@ -107,7 +107,7 @@ Ye important l'orden:
 
 ## Cantidatz aproximadas
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *gehiago* | mas |
 | *gutxiago* | menos |
@@ -118,14 +118,14 @@ Ye important l'orden:
 
 Eixemplos tipicos en a frutería:
 
-- *Gehiago, mesedez.* — Un poquet mas, per favor.
+- *Gehiago, mesedez.* — Un poquet mas, por favor.
 - *Hori da, nahikoa da.* — Ixo ye, ya ye prou.
-- *Gutxiago, mesedez.* — Menos, per favor.
+- *Gutxiago, mesedez.* — Menos, por favor.
 
 ## Frases tipo
 
-- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Da-me un quilo de mazanas y una docena de uegos, per favor.
-- *Litro bat esne hartuko dut.* — M'en levaré un litro de leit.
-- *Bi botila ur, mesedez.* — Dos botellas d'augua, per favor.
+- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Da-me un quilo de mazanas y una docena de uegos, por favor.
+- *Litro bat esne hartuko dut.* — Me'n levaré un litro de leit.
+- *Bi botila ur, mesedez.* — Dos botellas d'augua, por favor.
 
 > **Nota cultural:** en mercaus (azoka) y plazas tradicionals se contina pesando tot "a güello": demandas *kilo bat sagar* y o vendedor achusta dica dar o peso chusto. Ye habitual escuitar *pixka bat gehiago, mesedez* mientres a balanza puya.

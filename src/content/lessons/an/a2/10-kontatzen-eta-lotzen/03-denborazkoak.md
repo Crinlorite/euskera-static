@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondoren* (u *eta gero*) dezaga d''o participio = dimpués de: bazkaldu ondoren = dimpués de minchar. O contrario: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
-  prompt: 'Tría a frase correcta ta "antis de salir de casa, amorta as luces":'
+  prompt: 'Tría a frase correcta pa "antis de salir de casa, amorta as luces":'
   options:
   - Etxetik atera ondoren, itzali argiak
   - Etxetik ateratzen zarenean ez itzali
@@ -45,7 +45,7 @@ exercises:
   prompt: Cuan pleve, leigo en casa = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
-  explanation: 'Present + -nean: egiten du → egiten du**enean** (cuan pleve). O -n d''ahier + -ean de hue: as piezas encaixan.'
+  explanation: 'Present + -nean: egiten du → egiten du**enean** (cuan pleve). O -n d''ahiere + -ean de hue: as piezas encaixan.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Dimpués de cenar, salimos a paseyar = afaldu ___, paseatzera ateratzen gara."
@@ -75,7 +75,7 @@ exercises:
   - eu: lo egiten duen bitartean
     es: mientres duerme
   - eu: ordurako
-    es: ta allora
+    es: pa allora
   - eu: harrezkero
     es: dende allora
 - id: ex-a2-ko3-mp
@@ -99,7 +99,7 @@ As tuyas frases ya saben QUÉ pasó; ista lección les amuestra a decir **CUAN**
 
 ## Pieza 1: -NEAN (cuan)
 
-Se monta sobre o **-n** que aprendiés ahier en as zehar-galderak (vies cómo encaixa todo?):
+Se monta sobre o **-n** que aprendiés ahiere en as zehar-galderak (vies cómo encaixa tot?):
 
 | Directa | Con "cuan" |
 |---|---|

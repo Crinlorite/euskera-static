@@ -25,15 +25,15 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" quiere decir…'
   options:
-  - Hué soi en Bilbao
-  - Maitín seré en Bilbao
-  - Ahier estié en Bilbao
+  - Hue soi en Bilbao
+  - Manyana seré en Bilbao
+  - Ahiere estié en Bilbao
   - He estau en Bilbao
   answer: 2
-  explanation: 'Atzo = ahier. Egon nintzen = estié. Pasau completo: feito concreto y zarrau.'
+  explanation: 'Atzo = ahiere. Egon nintzen = estié. Pasau completo: feito concreto y zarrau.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
-  prompt: Fa dos anyos yébanos vecins = Duela bi urte bizilagunak ___ .
+  prompt: Fa dos anyos yéranos vecins = Duela bi urte bizilagunak ___ .
   answers:
   - ginen
   explanation: Pasau d'*izan* pa *gu* (nusatros) = *ginen*.
@@ -53,19 +53,19 @@ exercises:
   - eu: zen
     es: él/ella yera / estió
   - eu: ginen
-    es: yébanos / estiemos
+    es: yéranos / estiemos
   - eu: zineten
     es: yéraz / estiez
   - eu: ziren
     es: yeran / estioron
   - eu: nengoen
-    es: yo yera (sintetico, egon)
+    es: yo estaba (sintetico, egon)
   - eu: zegoen
-    es: él/ella yera (sintetico)
+    es: él/ella estaba (sintetico)
   - eu: zeuden
-    es: yeran (sintetico)
+    es: estaban (sintetico)
   - eu: atzo
-    es: ahier
+    es: ahiere
   - eu: bart
     es: anueit
   - eu: joan den astean
@@ -78,13 +78,13 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Atzo etxean nintzen
-    es: Ahier estié/estaba en casa
+    es: Ahiere estié/estaba en casa
   - eu: Joan den astean Donostian
     es: A semana pasada en Sant Sabastián
   - eu: Ikasleak ginen
-    es: Yébanos estudiants
+    es: Yéranos estudiants
   - eu: Bart pozik nengoen
-    es: Anit estaba contento
+    es: Anueit estaba contento
   - eu: Zergatik zineten han?
     es: Por qué yéraz astí?
   - eu: Duela urtebete
@@ -93,7 +93,7 @@ exercises:
 
 Ya conoixes o **pasau recient** (*joan naiz*, *jan dut*) d'A1. En A2 fas un trango decisivo: o **pasau completo** (*iragan burutua*). Ye o equivalent a o "estié / facié / dicié" que fas servir pa narrar feitos zarraus, leixans u ya distants en o tiempo.
 
-Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. Cuenta: *nintzen, zinen, zen…* ye antimás l'auxiliar con o qual se forma o pasau completo d'os verbos NOR: **participio + nintzen** (*joan nintzen* = fui, *etorri zen* = vino, *egon ginen* = estiemos).
+Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. Cuenta: *nintzen, zinen, zen…* ye antimás l'auxiliar con o cual se forma o pasau completo d'os verbos NOR: **participio + nintzen** (*joan nintzen* = fui, *etorri zen* = vino, *egon ginen* = estiemos).
 
 ## Pasau d'*izan* (ser)
 
@@ -102,7 +102,7 @@ Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. 
 | ni | **nintzen** | yera / estié |
 | zu | **zinen** | yeras / estiés |
 | hura | **zen** | yera / estió |
-| gu | **ginen** | yébanos / estiemos |
+| gu | **ginen** | yéranos / estiemos |
 | zuek | **zineten** | yéraz / estiez |
 | haiek | **ziren** | yeran / estioron |
 
@@ -114,21 +114,21 @@ Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. 
 
 | Pronombre | Pasau | Aragonés |
 |---|---|---|
-| ni | **nengoen** | yera |
-| zu | **zeunden** | yeras |
-| hura | **zegoen** | yera |
-| gu | **geunden** | yébanos |
-| zuek | **zeundeten** | yéraz |
-| haiek | **zeuden** | yeran |
+| ni | **nengoen** | estaba |
+| zu | **zeunden** | estabas |
+| hura | **zegoen** | estaba |
+| gu | **geunden** | estabanos |
+| zuek | **zeundeten** | estabaz |
+| haiek | **zeuden** | estaban |
 
-> Cuenta: *nengoen* ye "yera" (cómo u an yera en ixe momento). Pa "estié" (feito zarrau) se fa servir o participio + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ahier yera en casa y sonó o telefono) / *Atzo egun osoan etxean **egon nintzen*** (ahier estié en casa tot o día).
+> Cuenta: *nengoen* ye "estaba" (cómo u an estaba en ixe momento). Pa "estié" (feito zarrau) se fa servir o participio + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ahiere estaba en casa y sonó o telefono) / *Atzo egun osoan etxean **egon nintzen*** (ahiere estié en casa tot o día).
 
 ## Distinción: *izan* en pasau vs *egon* en pasau
 
 Igual que en present, en pasau mantienes a distinción entre:
 
 - **Cualidat / identidat** → *izan*: *Egoitz medikua zen* (Egoitz yera medico).
-- **Estau pasachero / ubicación** → *egon*: *Egoitz pozik zegoen* (Egoitz yera contento) / *Egoitz Bilbon zegoen* (Egoitz yera en Bilbao).
+- **Estau pasachero / ubicación** → *egon*: *Egoitz pozik zegoen* (Egoitz estaba contento) / *Egoitz Bilbon zegoen* (Egoitz estaba en Bilbao).
 
 ## Marcadors de pasau completo
 
@@ -136,9 +136,9 @@ Pa que a frase suene a pasau zarrau, o basco fa servir marcadors temporals:
 
 | Aragonés | Basco |
 |---|---|
-| Ahier | *Atzo* |
+| Ahiere | *Atzo* |
 | Anueit | *Bart* |
-| Antisd'ahier | *Herenegun* |
+| Antis d'ahiere | *Herenegun* |
 | A semana pasada | *Joan den astean* / *Aurreko astean* |
 | O mes pasau | *Joan den hilean* |
 | L'anyo pasau | *Joan den urtean* / *Iaz* |
@@ -149,28 +149,28 @@ Pa que a frase suene a pasau zarrau, o basco fa servir marcadors temporals:
 
 ## Patrons tipicos
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ahier estié en casa tot o maitín.
+> *Atzo ni etxean **nintzen** goiz osoan.* — Ahiere estié en casa tot o maitín.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — L'anyo pasau Garazi yera en Francia.
 >
-> *Duela hamar urte ikaskideak **ginen**.* — Fa diez anyos yébanos companyers de clase.
+> *Duela hamar urte ikaskideak **ginen**.* — Fa diez anyos yéranos companyers de clase.
 >
-> *Bart kalean jende asko **zegoen**.* — Anueit i heba muita chent en a carrera.
+> *Bart kalean jende asko **zegoen**.* — Anueit bi heba muita chent en a carrera.
 >
-> *Haurrak gu **ginen**, eta orain helduak gara.* — Os ninos yébanos nusatros, y agora somos adultos.
+> *Haurrak gu **ginen**, eta orain helduak gara.* — Os ninos yéranos nusatros, y agora somos adultos.
 
 ## A negación
 
 Igual que en present: **ez** antes d'o verbo.
 
-> *Atzo ez nintzen lanean egon.* — Ahier no estié en o treballo.
+> *Atzo ez nintzen lanean egon.* — Ahiere no estié en o treballo.
 >
 > *Ainara ez zegoen pozik orduan.* — Ainara no yera contenta allora.
 >
-> *Gu ez ginen ikaskideak.* — Nusatros no yébanos companyers.
+> *Gu ez ginen ikaskideak.* — Nusatros no yéranos companyers.
 
 ## Mini-texto
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **Nota:** en iste pasache conviven *zen* (yera), *zegoen* (yera) y atras formas que veremos en as proximas leccions. Ixe ye o corazón d'a unidat 2: enlazar formas de pasau pa narrar.
+> **Nota:** en iste pasache conviven *zen* (yera), *zegoen* (estaba) y atras formas que veremos en as proximas leccions. Ixe ye o corazón d'a unidat 2: enlazar formas de pasau pa narrar.

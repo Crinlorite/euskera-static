@@ -5,7 +5,7 @@ code: 04-zenbat-balio-du
 unit: 04-bar-y-comida
 level: a1
 order: 4
-title: Zenbat balio du? Pres y cantidatz
+title: Zenbat balio du? Precios y cantidatz
 estimatedMinutes: 11
 covers:
 - prices
@@ -18,19 +18,19 @@ exercises:
   - Cuánto cuesta?
   - Cuántos anyos tiens?
   - Cuánto pesa?
-  - Cuántos i hai?
+  - Cuántos bi ha?
   answer: 0
   explanation: '*zenbat* = cuánto/cuántos; *balio* = vale/cuesta; *du* = "tien/cuesta él/ella".'
 - id: ex-zbd-mc2
   type: multiple-choice
-  prompt: Cómo se diz "vint" en euskera?
+  prompt: Cómo se diz "vint" en basco?
   options:
   - hamar
   - hamabost
   - hogei
   - ehun
   answer: 2
-  explanation: '*hogei* = 20. Ye a base d''o sistema vichesimal d''o euskera.'
+  explanation: '*hogei* = 20. Ye a base d''o sistema vichesimal d''o basco.'
 - id: ex-zbd-fb1
   type: fill-in-blank
   prompt: Cuesta 3 euros = ___ euro balio du.
@@ -101,11 +101,11 @@ exercises:
     es: euro
 ---
 
-Pa preguntar pres en euskera y entender lo que te dicen cuan te cobran, amenestas dos cosas: a formula **Zenbat balio du?** y os numers dica 100. O sistema de numers d'o euskera ye **vichesimal** (se basa en grupos de 20), asinas que requiere un poquet de costumbre.
+Pa preguntar precios en basco y entender lo que te dicen cuan te cobran, amenestas dos cosas: a formula **Zenbat balio du?** y os numers dica 100. O sistema de numers d'o basco ye **vichesimal** (se basa en grupos de 20), asinas que requiere un poquet de costumbre.
 
 ## A pregunta clau
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *Zenbat balio du?* | Cuánto cuesta? |
 | *Zenbat da?* | Cuánto ye? |
@@ -118,7 +118,7 @@ Pa preguntar pres en euskera y entender lo que te dicen cuan te cobran, amenesta
 
 Ya viés os d'o 1 a o 10 en a unidat d'a familia. Aquí os d'o 11 a o 20:
 
-| Numero | Euskera |
+| Numero | Basco |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -135,9 +135,9 @@ Ya viés os d'o 1 a o 10 en a unidat d'a familia. Aquí os d'o 11 a o 20:
 
 ## As decenas: o sistema vichesimal
 
-Aquí ye a sorpresa d'o euskera. As decenas se cuentan **en grupos de 20**:
+Aquí ye a sorpresa d'o basco. As decenas se cuentan **en grupos de 20**:
 
-| Numero | Euskera | Lochica |
+| Numero | Basco | Lochica |
 |---|---|---|
 | 20 | *hogei* | base |
 | 30 | *hogeita hamar* | "20 y 10" |
@@ -149,11 +149,11 @@ Aquí ye a sorpresa d'o euskera. As decenas se cuentan **en grupos de 20**:
 | 90 | *laurogeita hamar* | "cuatro 20 y 10" |
 | 100 | *ehun* | base |
 
-> Pa os numers intermeyos, sigues a mesma lochica: 25 = *hogeita bost* ("20 y 5"), 67 = *hirurogeita zazpi* ("tres 20 y 7"). A o prencipio cuesta; con a practica d'o bar y os pres sale solo.
+> Pa os numers intermeyos, sigues a mesma lochica: 25 = *hogeita bost* ("20 y 5"), 67 = *hirurogeita zazpi* ("tres 20 y 7"). A o prencipio cuesta; con a practica d'o bar y os precios sale solo.
 
 ## Decir un pre
 
-| Pre | Euskera |
+| Precio | Basco |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |
@@ -165,12 +165,12 @@ Aquí ye a sorpresa d'o euskera. As decenas se cuentan **en grupos de 20**:
 
 ## Mercar varios elementos
 
-Cuan demandas más d'un, acuerda-te d'emplegar **ditut** u **ditugu** en cuenta de *dut*/*dugu*:
+Cuan demandas mas d'un, acuerda-te d'emplegar **ditut** u **ditugu** en cuenta de *dut*/*dugu*:
 
 - *Bi kafe hartuko ditut.* — Prenderé dos cafés.
 - *Hiru ogitarteko hartuko ditugu.* — Prenderemos tres entrepans.
 
-## Adchetivos pa charrar de pres
+## Adchetivos pa charrar de precios
 
 - **garesti** — caro (tamién *garestia* con articlo)
 - **merke** — barato (*merkea* con articlo)
@@ -187,7 +187,7 @@ Cuan demandas más d'un, acuerda-te d'emplegar **ditut** u **ditugu** en cuenta 
 >
 > — *Lau euro eta berrogeita hamar.*
 >
-> Cuatro euros con cincuanta.
+> Cuatro euros con cincuenta.
 >
 > — *Tori, bost euro.*
 >

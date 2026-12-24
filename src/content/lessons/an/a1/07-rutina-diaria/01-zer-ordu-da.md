@@ -13,12 +13,12 @@ covers:
 exercises:
 - id: ex-01-zod-mc1
   type: multiple-choice
-  prompt: ¿Qué quiere dicir "Zer ordu da?"
+  prompt: ¿Qué quiere decir "Zer ordu da?"
   options:
   - ¿Cuántos anyos tiens?
   - ¿Qué hora ye?
-  - ¿Cuán te debantas?
-  - ¿D'án yes?
+  - ¿Cuán te devantas?
+  - ¿D'an yes?
   answer: 1
   explanation: '"Zer" = qué; "ordu" = hora; "da" = ye. Literalment: "¿Qué hora ye?".'
 - id: ex-01-zod-mc2
@@ -40,10 +40,10 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'A partir d''as dos, as horas en euskera van en plural: "bostak dira" (literal: "son as cincos").'
+  explanation: 'A partir d''as dos, as horas en basco van en plural: "bostak dira" (literal: "son as cincos").'
 - id: ex-01-zod-fb1
   type: fill-in-blank
-  prompt: Son las ueito = Zortziak ___.
+  prompt: Son as ueito = Zortziak ___.
   answers:
   - dira
   explanation: '"Dira" ye la 3ª persona d''o plural d''o verbo "izan". Las horas (fueras d''a una) son plurals.'
@@ -65,34 +65,34 @@ exercises:
   - eu: Seiak dira
     es: Son as seis
   - eu: Zazpiak dira
-    es: Son las siet
+    es: Son as siet
   - eu: Zortziak dira
-    es: Son las ueito
+    es: Son as ueito
   - eu: Bederatziak dira
-    es: Son las nueu
+    es: Son as nueu
   - eu: Hamarrak dira
     es: Son as diez
   - eu: Hamaikak dira
-    es: Son as onze
+    es: Son as once
   - eu: Hamabiak dira
-    es: Son las dotze
+    es: Son as doce
   - eu: ordu
     es: hora
 ---
 
-En euskera la hora se construye con o verbo **izan** (ser) y, sacando o caso de "la una", la hora va siempre **en plural**. Literalment: *"son as cincos"*, *"son as ueitos"*. Sona raro a o principio, pero o patrón ye muito regular.
+En basco la hora se construye con o verbo **izan** (ser) y, sacando o caso de "la una", la hora va siempre **en plural**. Literalment: *"son as cincos"*, *"son as ueitos"*. Sona raro a o principio, pero o patrón ye muito regular.
 
 ## A pregunta
 
-Ta preguntar la hora s'emplega **Zer ordu da?** ("¿qué hora ye?").
+Pa preguntar la hora s'emplega **Zer ordu da?** ("¿qué hora ye?").
 
 > *— Zer ordu da?*
 >
-> *— Zazpiak dira.* (Son las siet.)
+> *— Zazpiak dira.* (Son as siet.)
 
 ## As horas en punto
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |
@@ -107,17 +107,17 @@ Ta preguntar la hora s'emplega **Zer ordu da?** ("¿qué hora ye?").
 | 11:00 | **Hamaikak dira** |
 | 12:00 | **Hamabiak dira** |
 
-## Por qué la una y las dos son especials
+## Por qué la una y as dos son especials
 
 - **Ordu bata** (la una) ye **singular**, asinas que se diz con **da**: *Ordu bata da*.
-- **Ordu biak** (las dos) tamién leva *ordu* debant: *biak* sola significa amás "os dos / entrambos". Ye la forma habitual en batua (tamién s'admite *biak* sola). A partir d'as tres ya no s'adhibe *ordu*: *hirurak*, *laurak*, *bostak*… (no *hiru orduak*).
+- **Ordu biak** (as dos) tamién leva *ordu* devant: *biak* sola significa amás "os dos / entrambos". Ye la forma habitual en batua (tamién s'admite *biak* sola). A partir d'as tres ya no s'adhibe *ordu*: *hirurak*, *laurak*, *bostak*… (no *hiru orduak*).
 
 ## O sufixo `-ak`
 
-¿D'án sale ixe **-ak** final? Ye o plural euskérico (lo viemos en *gurasoak*, *aitona-amonak*). Aquí tamién: *bost* (cinco) → *bostak* ("las cincos") + *dira* ("son").
+¿D'an sale ixe **-ak** final? Ye o plural euskérico (lo viemos en *gurasoak*, *aitona-amonak*). Aquí tamién: *bost* (cinco) → *bostak* ("as cincos") + *dira* ("son").
 
-> **Nota:** muita chent cuenta la hora d'o día con o reloch de 12 horas, igual que en aragonés. Ta distinguir maitín u tardi, ye pro con adhibir *goizeko* (d'o maitín) u *arratsaldeko* (d'a tardi) debant: *goizeko zortziak* (las ueito d'o maitín). Lo veyeremos en a lección 3.
+> **Nota:** muita chent cuenta la hora d'o día con o reloch de 12 horas, igual que en aragonés. Pa distinguir maitín u tardi, ye prou con adhibir *goizeko* (d'o maitín) u *arratsaldeko* (d'a tardi) devant: *goizeko zortziak* (as ueito d'o maitín). Lo veyeremos en a lección 3.
 
 ## Prautica
 
-Mira o reloch d'o tuyo móbil agora mesmo y diz-lo en voz alta. Si son las once: *hamaikak dira*. Si ye la una: *ordu bata da*. Fe-lo toda la semana cada vegada que mires o reloch — ye la millor traza d'automatizar-lo.
+Mira o reloch d'o tuyo móbil agora mesmo y diz-lo en voz alta. Si son as once: *hamaikak dira*. Si ye la una: *ordu bata da*. Fe-lo toda la semana cada vegada que mires o reloch — ye la millor traza d'automatizar-lo.

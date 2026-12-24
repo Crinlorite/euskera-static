@@ -40,7 +40,7 @@ exercises:
   type: multiple-choice
   prompt: '"Mekanikaria" treballa con...'
   options:
-  - malos
+  - malautos
   - libros
   - coches
   - ninos
@@ -93,7 +93,7 @@ exercises:
   - eu: jubilatua
     es: chubilau/chubilada
   - eu: langabea
-    es: en o paro / desemplegau/desempegada
+    es: en o paro / desemplegau/desemplegada
   - eu: Zer da zure lanbidea?
     es: Cuál ye a tuya profesión?
   - eu: Zertan egiten duzu lan?
@@ -167,6 +167,6 @@ O patrón ya lo conoixes d'as primeras unidaz:
 Y pa responder sobre un mesmo u sobre unatra persona:
 
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Soi estudiant, pero tamién treballo de dependent.
-- *Bera erizaina da, ospitalean lan egiten du.* — Ye enfermero/a, treballa en o hespital.
+- *Bera erizaina da, ospitalean lan egiten du.* — Ye enfermero/a, treballa en l'hespital.
 
-> **Nota:** en basco, decir "soi enfermero" u "soi enfermera" se diz igual: **erizaina naiz**. No i hai marcas de chenero en os substantivos. Lo aclaras con o contexto u con o nombre d'a persona.
+> **Nota:** en basco, decir "soi enfermero" u "soi enfermera" se diz igual: **erizaina naiz**. No bi ha marcas de chenero en os substantivos. Lo aclaras con o contexto u con o nombre d'a persona.

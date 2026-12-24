@@ -5,7 +5,7 @@ code: 05-nongoa-zara
 unit: 01-saludos
 level: a1
 order: 5
-title: D'on yes y on vives
+title: D'an yes y an vives
 estimatedMinutes: 12
 covers:
 - origin-koa
@@ -18,11 +18,11 @@ exercises:
   prompt: Qué quier decir "Nongoa zara?"
   options:
   - Cómo te clamas?
-  - D'on yes?
+  - D'an yes?
   - Qué edat tiens?
-  - On vives?
+  - An vives?
   answer: 1
-  explanation: '"Nongoa" combina "non" (on) + sufixo de procedencia.'
+  explanation: '"Nongoa" combina "non" (an) + sufixo de procedencia.'
 - id: ex-05-nz-fb1
   type: fill-in-blank
   prompt: Bilbo + -koa = ___ (de Bilbau).
@@ -35,22 +35,22 @@ exercises:
   prompt: Vivo en Donostia = Donostia___ bizi naiz.
   answers:
   - n
-  explanation: Pa la residencia se fa servir o locativo `-(e)n` ("en"). Donostia + -n = Donostian (a "a" final se mantiene).
+  explanation: Pa la residencia s'emplega o locativo `-(e)n` ("en"). Donostia + -n = Donostian (a "a" final se mantiene).
 - id: ex-05-nz-mc2
   type: multiple-choice
-  prompt: Cómo dices "On vives?"
+  prompt: Cómo dices "An vives?"
   options:
   - Nongoa zara?
   - Non bizi zara?
   - Nor zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Non" ye "on", "bizi zara" ye "vives" — literal: "On vives?"'
+  explanation: '"Non" ye "an", "bizi zara" ye "vives" — literal: "An vives?"'
 - id: ex-05-nz-fc
   type: flashcards
   cards:
   - eu: Nongoa zara?
-    es: D'on yes?
+    es: D'an yes?
   - eu: Bilbokoa naiz
     es: Soi de Bilbau
   - eu: Iruñekoa naiz
@@ -58,7 +58,7 @@ exercises:
   - eu: Espainiakoa naiz
     es: Soi d'Espanya
   - eu: Non bizi zara?
-    es: On vives?
+    es: An vives?
   - eu: Bilbon bizi naiz
     es: Vivo en Bilbau
   - eu: Donostian bizi naiz
@@ -67,11 +67,11 @@ exercises:
     es: Vivo en Madrit
 ---
 
-Ista lección cubre dos preguntas que se confunden a sobén: **d'on yes** (orichen) y **on vives** (residencia actual). En basco se construyen con sufixos diferents.
+Ista lección cubre dos preguntas que se confunden a sobén: **d'an yes** (orichen) y **an vives** (residencia actual). En basco se construyen con sufixos diferents.
 
 ## Orichen: Nongoa zara? → ...koa naiz
 
-Pa l'orichen fa servir **Nongoa zara?** y responde con o puesto + sufixo **`-(e)ko`** (con articlo: `-koa`):
+Pa l'orichen emplega **Nongoa zara?** y responde con o puesto + sufixo **`-(e)ko`** (con articlo: `-koa`):
 
 | Puesto | Procedencia |
 |---|---|
@@ -82,11 +82,11 @@ Pa l'orichen fa servir **Nongoa zara?** y responde con o puesto + sufixo **`-(e)
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Dimppués de **-n** u **-l** a *k* d'o sufixo pasa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Dimppués d'as demás consonants sigue estando *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con a practica sale solo.
+> Dimpués de **-n** u **-l** a *k* d'o sufixo pasa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Dimpués d'as demás consonants sigue sendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con a practica sale solo.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 
-Pa on vives agora fa servir **Non bizi zara?** ("on vives?") + puesto con locativo **`-(e)n`**:
+Pa an vives agora emplega **Non bizi zara?** ("an vives?") + puesto con locativo **`-(e)n`**:
 
 | Puesto | Residencia |
 |---|---|
@@ -103,7 +103,7 @@ Pa on vives agora fa servir **Non bizi zara?** ("on vives?") + puesto con locati
 >
 > — *Ni Maialen naiz. Eta zu?* — Soi Maialen. Y tu?
 >
-> — *Egoitz naiz. **Nongoa zara?*** — Soi Egoitz. D'on yes?
+> — *Egoitz naiz. **Nongoa zara?*** — Soi Egoitz. D'an yes?
 >
 > — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Soi de Pamplona, pero vivo en Bilbau agora.
 

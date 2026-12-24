@@ -14,25 +14,25 @@ exercises:
   type: multiple-choice
   prompt: '"Sarrerak agortu dira" — malas noticias: …'
   options:
-  - O concierto prencipia tarde
-  - As entradas s'han exautau
-  - Han baixau o pre
+  - O concierto prencipia tardi
+  - As entradas s'han agotau
+  - Han baixau o precio
   - S'ha cancelau o viache
   answer: 1
-  explanation: '*Agortu* = exautar-se: sarrerak agortu dira = entradas exautas. O drama de tot fan.'
+  explanation: '*Agortu* = agotar-se: sarrerak agortu dira = entradas agotadas. O drama de tot fan.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" significa que os martes…'
+  prompt: '"Museoa doan da asteartetan" significa que os martz…'
   options:
   - O museu zarra
   - O museu ubre por a tardi
-  - A entrada ye debalde
+  - A entrada ye de baldes
   - Bi ha visita guiada
   answer: 2
-  explanation: '*Doan* = debalde. Apunta-te os días *doan* d''os museus — truco d''achenda cultural de livel.'
+  explanation: '*Doan* = de baldes. Apunta-te os días *doan* d''os museus — truco d''achenda cultural de livel.'
 - id: ex-a2-na5-fb1
   type: fill-in-blank
-  prompt: He mercau dos entradas t'o concierto = kontzerturako bi ___ erosi ditut.
+  prompt: He mercau dos entradas pa o concierto = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
   explanation: '*Sarrera* = a entrada (tamién "a entrada" fisica d''un puesto). Kontzertu**rako** = t''o concierto (destinativo).'
@@ -61,9 +61,9 @@ exercises:
   - eu: sarrera
     es: a entrada
   - eu: doan
-    es: debalde
+    es: de baldes
   - eu: agortu
-    es: exautar-se
+    es: agotar-se
   - eu: parkea
     es: o parque
   - eu: azoka
@@ -93,7 +93,7 @@ Zarradura d'a unidat: **o tiempo libre urbano** — conciertos, teatro, museus y
 
 ## O menú d'a fin de semana
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | O concierto | *kontzertua* |
 | O teatro (edificio) | *antzokia* |
@@ -107,18 +107,18 @@ Zarradura d'a unidat: **o tiempo libre urbano** — conciertos, teatro, museus y
 
 ## As entradas
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | A entrada | *sarrera* |
 | Mercar entradas | *sarrerak erosi* |
-| Debalde | *doan* |
-| Exauto | *agortuta* |
+| De baldes | *doan* |
+| Agotau | *agortuta* |
 | A función / o pase | *emanaldia* |
-| A coda | *ilara* |
+| A ringlera | *ilara* |
 
-> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — He mercau as entradas t'o concierto — ¡as zagueras! Cuasi yeran exautas.
+> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — He mercau as entradas pa o concierto — ¡as zagueras! Cuasi yeran agotadas.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — O museu ye debalde os miércols por a tardi.
+> *Museoa **doan da** asteazken arratsaldetan.* — O museu ye de baldes os miércols por a tardi.
 >
 > ***Zer ordutan hasten da** emanaldia?* — A qué hora prencipia a función?
 
@@ -140,6 +140,6 @@ Zarradura d'a unidat: **o tiempo libre urbano** — conciertos, teatro, museus y
 >
 > *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — A obra yera polida, pero masiau larga: ¡tres horas! (O *-egi*, siempre fiel.)
 >
-> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — En a feria mercamos queso, pan y sidra. Valeba a pena.
+> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — En a feria mercamos queso, pan y sidra. Valió a pena.
 
 > **Nota:** l'achenda cultural basca tiene parola propia: *gaztetxea* (o "txoko" autogestionau de conciertos baratos), *bertso-saioa* (sesión de bertsolaris), *herriko jaiak*… Y l'*Azoka* mayor de toz: **Durangoko Azoka**, a feria d'o libro y disco basco d'aviento — pelegrinache anyal d'o euskaldun lector.

@@ -5,7 +5,7 @@ code: 02-nor-nori-nork-iragana
 unit: 03-aditzak-sakontzen
 level: a2
 order: 2
-title: NOR-NORI-NORK pasau — le'n dicié, me'n dió
+title: NOR-NORI-NORK pasau — le lo dicié, me lo dio
 estimatedMinutes: 13
 covers:
 - a2-nor-nori-nork-past
@@ -13,60 +13,60 @@ covers:
 exercises:
 - id: ex-a2-ad2-mc1
   type: multiple-choice
-  prompt: '"Eman zion liburua" quiere dicir…'
+  prompt: '"Eman zion liburua" quiere decir…'
   options:
   - Le da o libro
   - Le ha dau o libro
-  - Le dió o libro
-  - Te dió o libro
+  - Le dio o libro
+  - Te dio o libro
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK pasau: "él/ella le''n (a él/ella)". Pasau completo: "le dió".'
+  explanation: '*Zion* = NOR-NORI-NORK pasau: "él/ella le lo (a él/ella)". Pasau completo: "le dio".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Cómo se diz "Te'n dicié"?
+  prompt: Cómo se diz "Te lo dicié"?
   options:
   - Esan dizut
   - Esan nizun
   - Esan zenidan
   - Esan didazu
   answer: 1
-  explanation: '*Nizun* = "yo te''n (pasau)". *Esan nizun* = "te''n dicié".'
+  explanation: '*Nizun* = "yo te lo (pasau)". *Esan nizun* = "te lo dicié".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Me dió un libro = Liburu bat eman ___ .
+  prompt: Me dio un libro = Liburu bat eman ___ .
   answers:
   - zidan
-  explanation: '*Zidan* = "él/ella me''n (pasau)".'
+  explanation: '*Zidan* = "él/ella me lo (pasau)".'
 - id: ex-a2-ad2-fc
   type: flashcards
   cards:
   - eu: nizun
-    es: yo te'n (pasau)
+    es: yo te lo (pasau)
   - eu: nion
-    es: yo le'n (pasau)
+    es: yo le lo (pasau)
   - eu: zenidan
-    es: tu me'n (pasau)
+    es: tu me lo (pasau)
   - eu: zion
-    es: él/ella le'n (pasau)
+    es: él/ella le lo (pasau)
   - eu: zidan
-    es: él/ella me'n (pasau)
+    es: él/ella me lo (pasau)
   - eu: zigun
     es: él/ella nos ne (pasau)
   - eu: genion
-    es: nusatros le'n (pasau)
+    es: nusatros le lo (pasau)
   - eu: zioten
-    es: éls le'n (pasau)
+    es: éls le lo (pasau)
   - eu: ziguten
     es: éls nos ne (pasau)
   - eu: zizkidan
-    es: él/ella me'ls (pl., pasau)
+    es: él/ella me los (pl., pasau)
   - eu: nizkion
-    es: yo le'ls (pl., pasau)
+    es: yo le los (pl., pasau)
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
   - eu: eman zidan
-    es: me dió
+    es: me dio
   - eu: eman nizun
     es: te dié
   - eu: eman zion
@@ -83,7 +83,7 @@ O pasau NOR-NORI-NORK sigue a mesma lochica que o present, pero con marcas de **
 
 ## A formula
 
-> **partizipioa + NORK + i + NORI + n** (final) — en pasau qui fa va debant: *n-i-zu-n* (yo te lo), *zen-i-da-n* (tu me lo), *z-i-da-n* (el me lo), *gen-i-o-n* (nusatros se lo), *z-i-o-te-n* (éls se lo)
+> **partizipioa + NORK + i + NORI + n** (final) — en pasau qui fa va devant: *n-i-zu-n* (yo te lo), *zen-i-da-n* (tu me lo), *z-i-da-n* (el me lo), *gen-i-o-n* (nusatros se lo), *z-i-o-te-n* (éls se lo)
 
 Contimparau con o present, o que cambea ye:
 
@@ -103,7 +103,7 @@ Tabla pasau, NOR singular ("lo"):
 | zuei | **nizuen** | — | **zizuen** | **genizuen** | — | **zizueten** |
 | haiei | **nien** | **zenien** | **zien** | **genien** | **zenieten** | **zieten** |
 
-> As quatro caixetas que mas farás servir en A2: **nion (yo le'n), zion (él le'n), nizun (yo te'n), zidan (él me'n)**. A partir d'astí se construyen as atras.
+> As cuatro caixetas que mas farás servir en A2: **nion (yo le lo), zion (él le lo), nizun (yo te lo), zidan (él me lo)**. A partir d'astí se construyen as atras.
 
 ## Pista mnemotecnica
 
@@ -111,10 +111,10 @@ Contimpara present y pasau:
 
 | Present | Pasau | Aragonés |
 |---|---|---|
-| *dizut* | **nizun** | yo te'n |
-| *diot* | **nion** | yo le'n |
-| *dit* | **zidan** | él me'n |
-| *dio* | **zion** | él le'n |
+| *dizut* | **nizun** | yo te lo |
+| *diot* | **nion** | yo le lo |
+| *dit* | **zidan** | él me lo |
+| *dio* | **zion** | él le lo |
 | *digu* | **zigun** | él nos ne |
 | *digute* | **ziguten** | éls nos ne |
 
@@ -124,30 +124,30 @@ Contimpara present y pasau:
 
 | Obchecto singular | Obchecto plural | Aragonés |
 |---|---|---|
-| nion | **nizkion** | yo le'n / yo le'ls |
-| zion | **zizkion** | él le'n / él le'ls |
-| zidan | **zizkidan** | él me'n / él me'ls |
-| genion | **genizkion** | nusatros le'n / le'ls |
+| nion | **nizkion** | yo le lo / yo le los |
+| zion | **zizkion** | él le lo / él le los |
+| zidan | **zizkidan** | él me lo / él me los |
+| genion | **genizkion** | nusatros le lo / le los |
 
-> *Aitak liburu bi **eman zizkidan** atzo.* — Mio pai me dió dos libros ahier.
+> *Aitak liburu bi **eman zizkidan** atzo.* — Mio pai me dio dos libros ahiere.
 
 ## Eixemplos en contexto
 
 | Aragonés | Basco |
 |---|---|
-| Te'n dicié a semana pasada | *Esan **nizun** joan den astean* |
-| Le'n dié as claus | *Giltzak eman **nizkion*** |
-| Me'n regaló a mía güela | *Amonak oparitu **zidan*** |
+| Te lo dicié a semana pasada | *Esan **nizun** joan den astean* |
+| Le dié as claus | *Giltzak eman **nizkion*** |
+| Me lo regaló a mía güela | *Amonak oparitu **zidan*** |
 | Nos ne amostró o mayestro | *Irakasleak erakutsi **zigun*** |
 | Les escribié una carta | *Eskutitz bat idatzi **nien*** |
-| ¿Por qué no me'n diciés? | *Zergatik ez **zenidan** esan?* |
+| ¿Por qué no me lo diciés? | *Zergatik ez **zenidan** esan?* |
 
 ## Verbos especials con NOR-NORI-NORK pasau
 
-Beluns verbos cutianos van cuasi siempre en NOR-NORI-NORK:
+Bels verbos cutianos van cuasi siempre en NOR-NORI-NORK:
 
 - *Esan zion* — le dició
-- *Eman zidan* — me dió
+- *Eman zidan* — me dio
 - *Galdetu zion* — le preguntó
 - *Erantzun nion* — le contesté
 - *Ekarri ziguten* — nos trayioron
@@ -173,8 +173,8 @@ Una narración A2 mezcla os tres patrons:
 
 ## Trampas frecuents
 
-1. **Distingue *zion* (auxiliar "se lo", pasau: *eman zion* = le dió) de *zen* (yera/taba, pasau).** Suenan pareixiu; o contexto y a presencia d'obchecto + destinatario t'aduya.
-2. **A negación va con *ez* debant**: *Ez nion ezer esan* (no le dicié cosa). Con obchecto negau amaneixe *-rik*: *Ez nion liburu**rik** eman*.
+1. **Distingue *zion* (auxiliar "se lo", pasau: *eman zion* = le dio) de *zen* (yera/estaba, pasau).** Suenan pareixiu; o contexto y a presencia d'obchecto + destinatario t'aduya.
+2. **A negación va con *ez* devant**: *Ez nion ezer esan* (no le dicié cosa). Con obchecto negau amaneixe *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pa charrar a livel A2** en tiens prou con **nion, zion, zidan, nizun**. As atras caixetas se reconoixen en leyer.
 
 > **Nota pedagochica:** a tabla NOR-NORI-NORK pasau ye densa, pero o suyo rendimiento ye enorme: t'ubre a narración con tres argumentos, que ye muito frecuent en cualsiquier historia. Si memorizas un solo verbo modelo (por eixemplo *eman*), as atras formas se calcan.

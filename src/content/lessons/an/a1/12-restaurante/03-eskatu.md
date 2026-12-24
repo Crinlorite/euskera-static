@@ -55,12 +55,12 @@ exercises:
     - { eu: "Bigarrenerako...", es: "De segundo..." }
     - { eu: "Postrerako...", es: "De postre..." }
     - { eu: "Edateko, ardo beltza", es: "Pa beber, vin tinto" }
-    - { eu: "Nahiago dut...", es: "M'estimo más..." }
+    - { eu: "Nahiago dut...", es: "M'estimo mas..." }
     - { eu: "Ez dut nahi", es: "No quiero" }
     - { eu: "Ez zait gustatzen", es: "No me fa goyo" }
 ---
 
-Ista lección aplega as formulas pa demandar en a mesa: estructurar *lehen/bigarren/postrea*, dicir "pa mí" y amostrar preferencias.
+Ista lección aplega as formulas pa demandar en a mesa: estructurar *lehen/bigarren/postrea*, decir "pa mí" y amostrar preferencias.
 
 ## A pregunta d'o cambrero
 
@@ -74,7 +74,7 @@ O cambrero ubrirá con bella d'istas:
 
 Pa organizar o que demandas, bi ha tres marcadors muito útils:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *Hasteko...* | Pa prencipiar... |
 | *Bigarrenerako...* | De segundo... |
@@ -99,8 +99,8 @@ Eixemplo completo:
 
 ## Preferencias
 
-- **Nahiago dut...** — M'estimo más...
-   - *Nahiago dut arraina haragia baino.* — M'estimo más o peix que a carne.
+- **Nahiago dut...** — M'estimo mas...
+   - *Nahiago dut arraina haragia baino.* — M'estimo mas o peix que a carne.
 - **Ez dut ... nahi.** — No quiero...
 - **Ez zait gustatzen.** — No me fa goyo.
 - **... gustatzen zait.** — Me fa goyo...
@@ -125,4 +125,4 @@ Eixemplo completo:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Nota cultural:** en restaurants chicoz ye muito frequent que un comensal demande pa tot o grupo (*Niretzat legatza eta beretzat haragia* — pa mí merluza y pa él/ella carne). Por ixo *niretzat / zuretzat / beretzat* son palabras de muito proveito dende o primer día.
+> **Nota cultural:** en restaurants chicoz ye muito frecuent que un comensal demande pa tot o grupo (*Niretzat legatza eta beretzat haragia* — pa mí merluza y pa él/ella carne). Por ixo *niretzat / zuretzat / beretzat* son palabras de muito proveito dende o primer día.

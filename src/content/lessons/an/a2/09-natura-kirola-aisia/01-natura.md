@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" significa que soz puyatos…'
+  prompt: '"Gailurrera igo gara" significa que soz puyaus…'
   options:
   - A o tren
   - Ta la tuca
@@ -37,7 +37,7 @@ exercises:
   explanation: "*Harana* = a val; con -tik: haran**e**tik (dezaga de consonant, os nombres comuns meten una -e- d'enlace; compara con mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
-  prompt: Hemos baixato d'a tuca = gailurretik ___ gara.
+  prompt: Hemos baixau d'a tuca = gailurretik ___ gara.
   answers:
   - jaitsi
   explanation: '*Igo* (puyar) ↔ *jaitsi* (baixar), a parella d''o mont: gailurrera igo, gailurretik jaitsi.'
@@ -128,7 +128,7 @@ Nueva unidat: **aire libre**. Empecipiamos por o escenario — mont, selva, río
 >
 > *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En agüerro a selva tiene colors preciosas.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Ixe árbol ye muito viello: más de cient anyos. (Comparativos d'a unidat 04.)
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Ixe árbol ye muito viello: mas de cient anyos. (Comparativos d'a unidat 04.)
 
 ## Dialogo: o plan de domingo
 
@@ -140,4 +140,4 @@ Nueva unidat: **aire libre**. Empecipiamos por o escenario — mont, selva, río
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Nota:** o *mendizaletasuna* (afición a o mont) ye identidat pura: cada lugar tiene o suyo mont "propio" y a suya tuca con una bústia. A parola *hamaiketakoa* — o almuerzo d'as once — ye a verdadera razón por a que muitos puyan. No lo digas guaire alto.
+> **Nota:** o *mendizaletasuna* (afición a o mont) ye identidat pura: cada lugar tiene o suyo mont "propio" y a suya tuca con un buzón. A parola *hamaiketakoa* — o almuerzo d'as once — ye a verdadera razón por a que muitos puyan. No lo digas guaire alto.

@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-bz2-mc1
   type: multiple-choice
-  prompt: '"Lan-elkarrizketa" quiere dicir…'
+  prompt: '"Lan-elkarrizketa" quiere decir…'
   options:
   - Conferencia
   - Entrevista de treballo
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Elkarrizketa* = entrevista. *Lan-elkarrizketa* = entrevista de treballo.'
 - id: ex-a2-bz2-mc2
   type: multiple-choice
-  prompt: '"Soldata" quiere dicir…'
+  prompt: '"Soldata" quiere decir…'
   options:
   - Treballo
   - Sueldo
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Soldata* = sueldo. *Lansari* ye sinonimo formal.'
 - id: ex-a2-bz2-fb1
   type: fill-in-blank
-  prompt: Trebello a meya chornada = ___ erdiko lana daukat.
+  prompt: Treballo a meya chornada = ___ erdiko lana daukat.
   answers:
   - Lanaldi
   explanation: '*Lanaldia* = chornada laboral. *Lanaldi erdiko lana* = treballo a meya chornada.'
@@ -85,7 +85,7 @@ A2 t'ubre o mundo d'o **treballo** dillá de "soi estudiant / soi profesor". Ago
 
 A1 cubriba as clasicas (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 adhibes:
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Periodista | *kazetaria* |
 | Programador/a | *programatzailea* |
@@ -111,34 +111,34 @@ A1 cubriba as clasicas (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 adhibe
 
 Recuerda este sufixo d'A1 — productivo en oficios:
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
-| Parlant de basco | *euskalduna* |
+| Charrador de basco | *euskalduna* |
 | Campión (que tiene a *txapela*) | *txapelduna* |
 | Camionero | *kamioiduna* |
 
 ## Charrar d'o treballo
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | En qué treballas? | *Zertan egiten duzu lan?* |
-| Trebello en una oficina | *Bulego batean lan egiten dut* |
+| Treballo en una oficina | *Bulego batean lan egiten dut* |
 | Soi autonomo/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
 | Soi en o paro | *Langabezian nago* |
 | Soi de baixa | *Bajan nago* |
 | Tiengo un contracto indefiniu | *Kontratu mugagabea daukat* |
 | Tiengo un contracto temporal | *Kontratu mugatua daukat* |
-| Trebello a turnos | *Txandaka egiten dut lan* |
+| Treballo a turnos | *Txandaka egiten dut lan* |
 
 ## Chornada y horario
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Chornada completa | *Lanaldi osoa* |
 | Meya chornada | *Lanaldi erdia* |
 | Hora extra | *Aparteko ordua* |
 | Treballar de 9 a 5 | *Bederatzietatik bostetara lan egin* |
-| Turno de maitín / tarde / nueit | *Goizeko / arratsaldeko / gaueko txanda* |
+| Turno de maitín / tardi / nueit | *Goizeko / arratsaldeko / gaueko txanda* |
 | Vacanzas | *Oporrak* |
 | Permiso | *Baimena* |
 
@@ -146,7 +146,7 @@ Recuerda este sufixo d'A1 — productivo en oficios:
 
 Pasos tipicos y vocabulario:
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Uferta de treballo | *lan-eskaintza* |
 | Curriculum / CV | *curriculuma* |
@@ -160,32 +160,32 @@ Pasos tipicos y vocabulario:
 
 ## Frases tipicas en una entrevista
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Cuenta-me bella cosa de tu | *Konta iezadazu zerbait zuri buruz* |
 | Por qué quiers este puesto? | *Zergatik nahi duzu lanpostu hau?* |
 | Qué experiencia tiens? | *Zer esperientzia daukazu?* |
-| Parlo basco, castellano y anglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
+| Charro basco, castellano y anglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
 | Soi disponible dende chunio | *Ekainetik aurrera nago eskuragarri* |
-| Qué **soldata** quiers? | *Zer **soldata** nahi duzu?* |
+| Qué **sueldo** quiers? | *Zer **soldata** nahi duzu?* |
 
 ## Oracions de relativo con -**(e)n**
 
-Pa describir o tuyo treballo en termins más complexos, te conviene fer servir a **relativa**:
+Pa describir o tuyo treballo en termins mas complexos, te conviene fer servir a **relativa**:
 
 > **verbo conchugau + -(e)n + substantivo**
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | O treballo que tiengo | *Daukadan lana* |
-| A empresa an trebelo | *Lan egiten dudan enpresa* |
+| A empresa an treballo | *Lan egiten dudan enpresa* |
 | Os companyers que conoixo | *Ezagutzen ditudan lankideak* |
 | O sueldo que cobro | *Jasotzen dudan soldata* |
-| O curso que fizié | *Egin nuen ikastaroa* |
+| O curso que ficié | *Egin nuen ikastaroa* |
 
 > **Cómo se forma:** verbo en present u pasau + sufixo **-(e)n** + substantivo.
 >
-> *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (quan ya remata en -n, no s'adhibe cosa extra).
+> *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (cuan ya remata en -n, no s'adhibe cosa extra).
 
 > Ye un recurso clau pa A2 que amaneixe en a unidat 5 con cuantos usos: en a entrevista (*duzun esperientzia*) y en presentacions (*ezagutzen dudan jendea*). En B1 se afonda.
 

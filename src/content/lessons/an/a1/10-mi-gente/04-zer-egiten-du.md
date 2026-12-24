@@ -27,17 +27,17 @@ exercises:
   prompt: Vive en Irunya = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = vive (literal: "ye vivindo"). Ta la 1ª persona sería "bizi naiz".'
+  explanation: '"Bizi da" = vive (literal: "ye vivindo"). Pa la 1ª persona sería "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: "\"Berak euskaltegian lan egiten du\" — ¿en quina profesión encaixa millor?"
+  prompt: "\"Berak euskaltegian lan egiten du\" — ¿en qué profesión encaixa millor?"
   options:
     - "sukaldaria"
     - "irakaslea"
     - "mekanikaria"
     - "zerbitzaria"
   answer: 1
-  explanation: "Si treballa en un euskaltegi, lo más probable ye que siga profesor/a (irakaslea)."
+  explanation: "Si treballa en un euskaltegi, lo mas probable ye que siga profesor/a (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Tien 40 anyos = Berrogei urte ___.
@@ -50,11 +50,11 @@ exercises:
   - eu: Zer egiten du?
     es: ¿Qué fa?
   - eu: Non bizi da?
-    es: ¿On vive?
+    es: ¿An vive?
   - eu: Non lan egiten du?
-    es: ¿On treballa?
+    es: ¿An treballa?
   - eu: Bera medikua da
-    es: Er/era ye medico/a
+    es: Él/ella ye medico/a
   - eu: Ospitalean lan egiten du
     es: Treballa en l'hospital
   - eu: Eskolan lan egiten du
@@ -79,17 +79,17 @@ exercises:
     es: Vive con os suyos amigos
 ---
 
-Una vegada sabes presentar a belún (*Hau X da*), o siguient paso natural ye **contar qué fa ixa persona**: on vive, on treballa, quantos anyos tien, cómo ye o suyo día a día. Tota la conchugación va en **tercera persona**, asinas que aquí practicamos ixo.
+Una vegada sabes presentar a belún (*Hau X da*), o siguient paso natural ye **contar qué fa ixa persona**: an vive, an treballa, cuantos anyos tien, cómo ye o suyo día a día. Tota la conchugación va en **tercera persona**, asinas que aquí practicamos ixo.
 
 ## As preguntas
 
 | Pregunta | Aragonés |
 |---|---|
-| *Non bizi da?* | ¿On vive? |
+| *Non bizi da?* | ¿An vive? |
 | *Norekin bizi da?* | ¿Con quí vive? |
-| *Zenbat urte ditu?* | ¿Quantos anyos tien? |
+| *Zenbat urte ditu?* | ¿Cuántos anyos tien? |
 | *Zer da bera?* / *Zer egiten du?* | ¿Qué ye? / ¿Qué fa? |
-| *Non egiten du lan?* | ¿On treballa? |
+| *Non egiten du lan?* | ¿An treballa? |
 | *Ezkonduta dago?* | ¿Ye casau/ada? |
 
 ## Patrons de respuesta
@@ -104,9 +104,9 @@ Combina lo aprendiu. La estructura ye: **suchecto + complementos + verbo**.
 | Profesión | *Bera **medikua da**.* — Ye medico/a. |
 | Treballo | *Bera**k ospitalean lan egiten du**.* — Treballa en l'hospital. |
 
-## Locativo `-(e)an` ta o puesto de treballo
+## Locativo `-(e)an` pa o puesto de treballo
 
-O sufixo **`-(e)an`** ("en") ya lo conoixes d'a unidat de barrio y de residencia. Aquí lo usas ta dicir on treballa belún.
+O sufixo **`-(e)an`** ("en") ya lo conoixes d'a unidat de barrio y de residencia. Aquí lo usas pa decir an treballa belún.
 
 | Puesto | Frase |
 |---|---|
@@ -115,7 +115,7 @@ O sufixo **`-(e)an`** ("en") ya lo conoixes d'a unidat de barrio y de residencia
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |
 | denda (botiga) | *denda**n** lan egiten du* |
-| euskaltegia (academia d'euskera) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (academia de basco) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
 > Remera: si la parola remata en `-a` organica (tabern**a**), se mantién → *tabernan*. Si remata en consonant (Madril), intercala `-e-` → *Madrilen*.
@@ -130,7 +130,7 @@ Combinar profesión con puesto ye lo que da consistencia a la presentación d'un
 
 ## Estau civil (vocabulario util)
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *ezkonduta dago* | ye casau/ada |
 | *ezkongabea da* | ye solter/a |
@@ -140,10 +140,10 @@ Combinar profesión con puesto ye lo que da consistencia a la presentación d'un
 
 ## Una rutina sencilla
 
-Ta describir lo que fa belún habitualment, repasa o patrón **`-tzen` + du** que ya veyés ta as fainas domesticas:
+Pa describir lo que fa belún habitualment, repasa o patrón **`-tzen` + du** que ya veyés pa as fainas domesticas:
 
-- *Goizean **lana hasten du** zortzietan.* — Prencipia o treballo a las ueito.
+- *Goizean **lana hasten du** zortzietan.* — Prencipia o treballo a as ueito.
 - *Eguerdian **etxean bazkaltzen du**.* — A meyodía mincha en casa.
-- *Arratsaldean **kirola egiten du**.* — Per la tardada fa esporte.
+- *Arratsaldean **kirola egiten du**.* — Por la tardada fa esporte.
 
-> Ta A1 te basta con frases sueltas; no fa falta encadenar la chornada completa. Si puez dicir tres cosas claras d'un vecín, ya lo estas presentando bien.
+> Pa A1 te basta con frases sueltas; no fa falta encadenar la chornada completa. Si puez decir tres cosas claras d'un vecín, ya lo estás presentando bien.

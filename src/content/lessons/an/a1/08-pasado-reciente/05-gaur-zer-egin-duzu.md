@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-05-gze-mc1
   type: multiple-choice
-  prompt: ¿Cuál ye a traducción correcta de "Iste maitín m'he dispertau tarde"?
+  prompt: ¿Cuál ye a traducción correcta de "Iste maitín m'he dispertau tardi"?
   options:
   - Gaur goizean berandu esnatu dut
   - Gaur goizean berandu esnatu naiz
@@ -26,32 +26,32 @@ exercises:
   explanation: '"Esnatu" ye intransitivo (leva izan); "yo" → naiz. "Iste maitín" → gaur goizean.'
 - id: ex-05-gze-mc2
   type: multiple-choice
-  prompt: En a frase "Mikelek egunkaria irakurri du", ¿per qué "Mikelek" leva -k?
+  prompt: En a frase "Mikelek egunkaria irakurri du", ¿por qué "Mikelek" leva -k?
   options:
   - Porque ye un nombre basco
   - Porque ye o subchecto d'un verbo transitivo (NORK)
   - Porque significa plural
   - Ye un error, habría d'estar nomás Mikel
   answer: 1
-  explanation: 'En euskera o subchecto d''os verbos transitivos leva a marca NORK (-k): Mikel**ek** ha leito o periodico.'
+  explanation: 'En basco o subchecto d''os verbos transitivos leva a marca NORK (-k): Mikel**ek** ha leyiu o periodico.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "He almorzau tostadas y café = Tostadak eta kafea ___ ___ (plena: participio + auxiliar ta \"yo\")."
+  prompt: "He almorzau tostadas y café = Tostadak eta kafea ___ ___ (plena: participio + auxiliar pa \"yo\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Ta \"prener/minchar cuantas cosas\" s'emplega *ditut* (auxiliar plural d'ukan): *hartu/jan ditut*. Tamién vale *gosaldu ditut*."
+  explanation: "Pa \"prener/minchar cuantas cosas\" s'emplega *ditut* (auxiliar plural d'ukan): *hartu/jan ditut*. Tamién vale *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'He ito ta o euskaltegi a piet = Euskaltegira oinez ___ ___ (plena: participio + auxiliar).'
+  prompt: 'He iu ta l''euskaltegi a piet = Euskaltegira oinez ___ ___ (plena: participio + auxiliar).'
   answers:
   - joan naiz
-  explanation: '"Joan" intransitivo + "naiz" ta 1ª persona = "joan naiz".'
+  explanation: '"Joan" intransitivo + "naiz" pa 1ª persona = "joan naiz".'
 - id: ex-05-gze-fc
   type: flashcards
   cards:
   - eu: Gaur zer egin duzu?
     es: ¿Qué has feito hue?
   - eu: Gaur goizean lanera joan naiz
-    es: Iste maitín he ito a o treballo
+    es: Iste maitín he iu a o treballo
   - eu: Etxean gosaldu dut
     es: He almorzau en casa
   - eu: Eguerdian lagunekin bazkaldu dut
@@ -67,22 +67,22 @@ exercises:
   - eu: Telebista ikusi dut
     es: He visto a tele
   - eu: Hamaiketan oheratu naiz
-    es: M'he chitau a las once
+    es: M'he chitau a as once
   - eu: Lasai egon naiz
     es: He estau tranquilo/a
   - eu: Asko ikasi dut
-    es: He aprendito muito
+    es: He aprendiu muito
 ---
 
 Ista lección achunta tot o material d'a unidat: pasau recient con os dos auxiliars, marcadors temporals, partis d'o día y verbos cutianos. L'obchectivo ye que puedas contar o teu día completo.
 
 ## L'esquema mental
 
-Ta contar o día, sigue iste recorriu:
+Pa contar o día, sigue iste recorriu:
 
 1. **Cuan t'has dispertau** → *Gaur ___etan esnatu naiz.*
 2. **Qué has feito de maitín** → *Goizean ...*
-3. **Cómo has ito ta bel puesto** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
+3. **Cómo has iu ta bel puesto** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
 4. **Qué has minchau / bebiu** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
 5. **Qué has feito de tardi** → *Arratsaldean ...*
 6. **Cuan y cómo t'has chitau** → *Gauean ___etan oheratu naiz.*
@@ -98,13 +98,13 @@ Ta contar o día, sigue iste recorriu:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Traducción aproximada:
-> *Hue m'he dispertau a las siet d'o maitín. De seguida m'he devantau y m'he duchau. Ta almorzar he preso café con leit y he minchau tostadas. Dimpués he saliu de casa y he ito andando ta l'euskaltegi. De maitín he estudiau euskera y he charrau con companyers.*
+> *Hue m'he dispertau a as siet d'o maitín. De seguida m'he devantau y m'he duchau. Pa almorzar he preso café con leit y he minchau tostadas. Dimpués he saliu de casa y he iu andando ta l'euskaltegi. De maitín he estudiau basco y he charrau con companyers.*
 >
-> *A meyodía he tornau ta casa. Ta minchar he minchau ensalada y peix. Dimpués he feito a siesta.*
+> *A meyodía he tornau ta casa. Pa minchar he minchau ensalada y peix. Dimpués he feito a siesta.*
 >
 > *De tardi he feito a compra: he mercau pan, fruita y leit. Dimpués he preso un café con un amigo en o bar.*
 >
-> *He chentau en casa, he visto un poquet a tele y m'he chitau a las once.*
+> *He cenau en casa, he visto un poquet a tele y m'he chitau a as once.*
 
 ## O teu turno
 
@@ -115,23 +115,23 @@ Sigue a mesma plantilla pero con a tuya información real. Revisa istas dos cosa
 
 ## Errors tipicos a privar
 
-| Incorreuto | Correuto | Per qué |
+| Incorreuto | Correuto | Por qué |
 |---|---|---|
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ye intransitivo, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ye transitivo: subchecto con -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quieres pasau recient, sin *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasau completo) | Con *atzo* y atros periodos ya zarraus s'emplega en Hegoalde o pasau completo; o pasau recient ye ta hue. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasau completo) | Con *atzo* y atros periodos ya zarraus s'emplega en Hegoalde o pasau completo; o pasau recient ye pa hue. |
 
-> **Nota:** t'accions d'ahier s'emplega o pasau completo (*joan nintzen*, *jan nuen*), que ye propio d'o ran A2. En A1 centra-te en contar lo de **hue** con o pasau recient; si bella vegada dices *atzo joan naiz* t'entenderán (en Iparralde se diz asinas), pero en Hegoalde lo normal ye *atzo joan nintzen*.
+> **Nota:** t'accions d'ahiere s'emplega o pasau completo (*joan nintzen*, *jan nuen*), que ye propio d'o ran A2. En A1 centra-te en contar lo de **hue** con o pasau recient; si bella vegada dices *atzo joan naiz* t'entenderán (en Iparralde se diz asinas), pero en Hegoalde lo normal ye *atzo joan nintzen*.
 
 ## Combinando-lo con l'habitual
 
 Isto ye clau: os dos sistemas conviven y a sobén se mesclan en una mesma conversa.
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Cada día me despierto a las siet, pero hue m'he dispertau a las siet y meya.
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Cada día me despierto a as siet, pero hue m'he dispertau a as siet y meya.
 >
 > *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normalment prengo café, pero hue he preso te.
 
-Saber alternar ye a base d'o ran A1: si dominas as dos formas y os dos auxiliars, ya tiens a columna vertebral d'o euskera oral cutiano.
+Saber alternar ye a base d'o ran A1: si dominas as dos formas y os dos auxiliars, ya tiens a columna vertebral d'o basco oral cutiano.
 
-> **Ta rematar:** a millor traza de fixar tot isto ye *contar o teu día en voz alta cada nueit antes de chitar-te*, durant una semana. Si te falta una parola, busca-la — pero l'eixercicio mental de pasar-lo tot a euskera ye lo que automatiza o sistema NOR/NOR-NORK. Aurrera!
+> **Pa rematar:** a millor traza de fixar tot isto ye *contar o teu día en voz alta cada nueit antes de chitar-te*, durant una semana. Si te falta una parola, busca-la — pero l'eixercicio mental de pasar-lo tot a o basco ye lo que automatiza o sistema NOR/NOR-NORK. Aurrera!

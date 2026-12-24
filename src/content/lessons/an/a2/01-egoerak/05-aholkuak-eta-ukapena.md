@@ -43,7 +43,7 @@ exercises:
   prompt: Sería millor caminar mas = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
-  explanation: 'Dimppués de *hobe litzateke* (sería millor) usamos o verbo nominalizau en *-tzea*: *ibiltzea*.'
+  explanation: 'Dimpués de *hobe litzateke* (sería millor) usamos o verbo nominalizau en *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
@@ -153,7 +153,7 @@ Achunta cuantas formulas: una recomendación + una prohibición + una explicaci�
 
 > *Bizimodu osasuntsua eduki nahi duzu? **Hartu** fruta egunero. **Egin** kirola astean hiru aldiz. **Ez erre** eta **ez edan alkohol askorik**. Eta gauean, **saiatu** zazpi-zortzi ordu lo egiten. **Hobe duzu** lasai egotea, urduri egotea baino.*
 
-## Mini-dialgo: en a consulta de nutrición
+## Mini-dialogo: en a consulta de nutrición
 
 > *— Olatz, gehiegi pisatzen duzu eta tentsioa altu daukazu. Aldatu egin behar duzu.*
 >
@@ -169,6 +169,6 @@ Frases tipicas que veyerás en tabiernas, parques, autobuses:
 - *EZ UKITU* — No tocar
 - *ARRETA: ZAKURRA. EZ SARTU* — Atención: can. No entrar.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — No camine por o centro d'a calzada.
-- *MESEDEZ, EZ EGIN ZARATARIK* — Per favor, no faigaz estrapalucio.
+- *MESEDEZ, EZ EGIN ZARATARIK* — Por favor, no faigaz estrapalucio.
 
 > **Nota cultural:** en muitos lugars bascos, os cartels publicos son **bilingües** u nomás en basco. Reconoixer as prohibicions mas comuns (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'aduya a mover-te con autonomía. Ye un buen exercicio: cuan pases por una localidat *euskaldun*, preba de leyer toz os cartels antes de mirar o castellano.

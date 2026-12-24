@@ -5,7 +5,7 @@ code: 05-sentimenduak-eta-loturak
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 5
-title: Sentimenduak eta loturak — sentimientos y connectors
+title: Sentimenduak eta loturak — sentimientos y conectors
 estimatedMinutes: 13
 covers:
 - a2-feelings
@@ -79,7 +79,7 @@ exercises:
   - eu: Triste dago
     es: Ye triste
   - eu: Beldur naiz
-    es: Tiengo miedo
+    es: Tiengo medrana
   - eu: Haserre dago
     es: Ye enfadau
   - eu: Lotsa ematen dit
@@ -91,9 +91,9 @@ exercises:
 Ista lección integra dos bloques A2 muito productivos:
 
 1. **Sentimientos** y estaus d'animo (os basicos os conoixes d'A1; aquí amplías).
-2. **Connectors discursivos** pa argumentar y matizar: *gainera, hala ere, beraz, alde batetik...*
+2. **Conectors discursivos** pa argumentar y matizar: *gainera, hala ere, beraz, alde batetik...*
 
-Con isto zarras a unidat y obtienes ferramientas pa opinions más elaboradas.
+Con isto zarras a unidat y obtienes ferramientas pa opinions mas elaboradas.
 
 ## Sentimientos: a formula con *egon* + estau
 
@@ -115,7 +115,7 @@ A mayoría de sentimientos pasachers van con *egon* + adchectivo u adverbio en e
 
 ## Sentimientos con *izan*: *beldur naiz*
 
-Beluns sentimientos fundos van con *izan*:
+Bels sentimientos fundos van con *izan*:
 
 | Aragonés | Basco |
 |---|---|
@@ -172,7 +172,7 @@ Pa expresar o **cambio d'estau** ("meter-se nervioso, contento, triste"):
 >
 > *Ez **kezkatu**, dena ondo aterako da.* — No te preocupes, tot saldrá bien.
 
-## Connectors discursivos
+## Conectors discursivos
 
 Pa filvanar opinions y argumentos:
 
@@ -184,7 +184,7 @@ Pa filvanar opinions y argumentos:
 | Y tamién | *eta baita ere* / *...ere* |
 | Sobre tot | *batez ere* |
 
-> *Gainera, prezioa ere ona da.* — Amás, o pre tamién ye bueno.
+> *Gainera, prezioa ere ona da.* — Amás, o precio tamién ye bueno.
 
 ### Causa / consecuencia
 
@@ -194,7 +194,7 @@ Pa filvanar opinions y argumentos:
 | Por ixo | *horregatik* |
 | Por ixa razón | *arrazoi horregatik* |
 
-> *Berandu da; **beraz**, joango naiz.* — Ye tarde; por tanto, me'n voi.
+> *Berandu da; **beraz**, joango naiz.* — Ye tardi; por tanto, me'n voi.
 
 ### Contraste / oposición
 
@@ -205,7 +205,7 @@ Pa filvanar opinions y argumentos:
 | D'atra man | *bestetik* |
 | En cambio | *aldiz* / *berriz* |
 
-> *Berandu da; **hala ere**, etorriko naiz.* — Ye tarde; manimenos, vendré.
+> *Berandu da; **hala ere**, etorriko naiz.* — Ye tardi; manimenos, vendré.
 
 ### Organizar o discurso
 
@@ -218,18 +218,18 @@ Pa filvanar opinions y argumentos:
 
 ## Estructuras coordinadas A2
 
-Istas son construccions que amaneixen en qualsequier examen A2:
+Istas son construccions que amaneixen en cualsiquier examen A2:
 
 | Aragonés | Basco |
 |---|---|
 | Ni... ni... | *Ez... ez...* |
 | Tanto... como... | *Bai... bai...* / *Hala... nola...* |
 | No solo..., sino tamién | *Ez bakarrik..., baita ere...* |
-| ...tamién (incluसो) | *...ere bai* |
+| ...tamién (incluyiu) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ni Anboto ni Olatz no han veniu.
 >
-> *Bai goizean, bai arratsaldean, lan egin behar dut.* — Tanto de maitins como de tardes he de treballar.
+> *Bai goizean, bai arratsaldean, lan egin behar dut.* — Tanto de maitins como de tardis he de treballar.
 
 ## Mini-texto opinión
 
@@ -237,7 +237,7 @@ Istas son construccions que amaneixen en qualsequier examen A2:
 
 ## Truco pa A2: o "esqueleto opinativo"
 
-Quan te demanden opinar en A2, sigue ista plantilla:
+Cuan te demanden opinar en A2, sigue ista plantilla:
 
 > **1. Nire ustez**, + opinión (frase normal). U bien: **Uste dut** + opinión + **-(e)la**.
 >

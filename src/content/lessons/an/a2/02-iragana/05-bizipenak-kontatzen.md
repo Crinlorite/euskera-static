@@ -27,7 +27,7 @@ exercises:
   prompt: "Pa charrar d'a escena de fundo (cómo yera o día, an yeran) en una historia, qué pasau faigo servir?"
   options:
     - "Iragan burutua (joan nintzen)"
-    - "Presente"
+    - "Present"
     - "Pasau recient (joan naiz)"
     - "Iragan ez-burutua (joaten nintzen / zen)"
   answer: 3
@@ -103,10 +103,10 @@ Agora aprendes a **encadenar-los**.
 
 Una narración tipica en pasau mezcla tiempos seguntes a función:
 
-| Función | Tiempo | Exemplo |
+| Función | Tiempo | Eixemplo |
 |---|---|---|
 | Marco temporal y espacial | imperfecto | *Garai hartan Bilbon **bizi ginen*** |
-| Cómo yera / cómo yera | imperfecto | *Iluna **zen** kalea* |
+| Cómo yera / cómo estaba | imperfecto | *Iluna **zen** kalea* |
 | Qué pasó (puntual) | burutua | *Bat-batean atea **jo zuten*** |
 | Acción en curso | ari nintzen / sintetico | *Afaria **prestatzen ari nintzen*** |
 | Resultau | burutua | *Eta gauza guztiak **gertatu ziren*** |
@@ -129,7 +129,7 @@ Pa encadenar lo que succedió:
 
 ## Frases biograficas clau
 
-Istas estructuras amaneixen en qualsequier biografía u relato personal:
+Istas estructuras amaneixen en cualsiquier biografía u relato personal:
 
 | Aragonés | Basco |
 |---|---|
@@ -151,7 +151,7 @@ Istas estructuras amaneixen en qualsequier biografía u relato personal:
 | Fa X anyos | *Duela X urte* |
 | En 1985 | *1985ean* |
 | Con X anyos | *X urterekin* |
-| Quan teneba X anyos | *X urte nituenean* |
+| Cuan teneba X anyos | *X urte nituenean* |
 | Ixe anyo | *Urte hartan* |
 | En ixa epoca | *Garai hartan* |
 
@@ -176,19 +176,19 @@ Una receta practica pa A2:
 2. **Escena**: describe en imperfecto cómo yera tot (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Feitos clau**: encadena en burutua os puntos d'a historia (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Conectors**: chita *lehenengo, gero, ondoren, bitartean, azkenean* pa que fluya.
-5. **Zierre**: remata en present pa conectar con l'agora (*eta orain... bizi naiz / ari naiz / nago*).
+5. **Cierre**: remata en present pa conectar con l'agora (*eta orain... bizi naiz / ari naiz / nago*).
 
 ## Preguntas pa entrevistar a belún
 
 | Aragonés | Basco |
 |---|---|
-| An naixies? | *Non jaio zinen?* |
-| Quan prencipies a treballar? | *Noiz hasi zinen lanean?* |
+| An naixiés? | *Non jaio zinen?* |
+| Cuan prencipiés a treballar? | *Noiz hasi zinen lanean?* |
 | Qué febas de chicot? | *Zer egiten zenuen txikitan?* |
-| A qui conoixies primero, a Lander u a Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
+| A qui conoixiés primero, a Lander u a Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
 | Cómo yera o tuyo lugar? | *Nolakoa zen zure herria?* |
-| Por qué te cambiaste de casa? | *Zergatik aldatu zinen etxez?* |
+| Por qué te cambiés de casa? | *Zergatik aldatu zinen etxez?* |
 
 > **Reto A2:** escribe a tuya propia mini-biografía en cinco frases mezclando burutua y ez-burutua. Prencipia por *jaio nintzen*, sigue con a escena d'a tuya infancia (*bizi ginen, etxean...*), encadena tres feitos clau y remata en present.
 
-> **Nota cultural:** as biografías y *bizipen-kontaketak* son un chenero muit frecuent en l'aprendizache d'o basco adulto. Cuasi tozs os manuals A2 incluyen entrevistas a personas mayors, escritors, esportistas. Ye a millor traza d'afianzar o pasau y, de paso, descubrir referents culturals como Bernardo Atxaga, Itziar Ituño u Mikel Erentxun.
+> **Nota cultural:** as biografías y *bizipen-kontaketak* son un chenero muit frecuent en l'aprendizache d'o basco adulto. Cuasi toz os manuals A2 incluyen entrevistas a personas mayors, escritors, esportistas. Ye a millor traza d'afianzar o pasau y, de paso, descubrir referents culturals como Bernardo Atxaga, Itziar Ituño u Mikel Erentxun.

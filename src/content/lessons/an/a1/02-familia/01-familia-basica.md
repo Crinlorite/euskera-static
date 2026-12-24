@@ -29,7 +29,7 @@ exercises:
   - anaia
   - ama
   answer: 1
-  explanation: En euskera, una muller clama "ahizpa" a la suya chirmana; un hombre la clama "arreba".
+  explanation: En basco, una muller clama "ahizpa" a la suya chirmana; un hombre la clama "arreba".
 - id: ex-fb-fc
   type: flashcards
   cards:
@@ -50,14 +50,14 @@ exercises:
   - eu: gurasoak
     es: pais (os)
   - eu: anai-arrebak
-    es: chirmáns y chirmanas
+    es: chirmans y chirmanas
 ---
 
-L'euskera tien una particularidat muito interesant en o vocabulario familiar: **a parola pa "chirmana" depende de si ye chirmana d'un hombre u d'una muller**.
+O basco tien una particularidat muito interesant en o vocabulario familiar: **a parola pa "chirmana" depende de si ye chirmana d'un hombre u d'una muller**.
 
 ## Vocabulario base
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *aita* | pai |
 | *ama* | mai |
@@ -80,12 +80,12 @@ Por tanto:
 >
 > Tanto Egoitz como Maialen dicen: *"Nire anaia Hodei da."* (O mío chirmán ye Hodei.)
 >
-> O que cuenta ye de qui ye chirmana, no qui charre: d'a chirmana d'Egoitz toz dicen *arreba*; d'a de Maialen, *ahizpa*.
+> O que cuenta ye de qui ye chirmana, no qui charra: d'a chirmana d'Egoitz toz dicen *arreba*; d'a de Maialen, *ahizpa*.
 
-Isto reflexa una distinción muito antiga de l'euskera. No tien equivalent dreito en aragonés y s'aprende con l'uso. Si t'enganyas a o prencipio, no pasa cosa — toz t'entenderán.
+Isto reflexa una distinción muito antiga d'o basco. No tien equivalent dreito en aragonés y s'aprende con l'uso. Si t'enganyas a o prencipio, no pasa cosa — toz t'entenderán.
 
 ## Plurals útils
 
-- **anai-arrebak** — chirmáns y chirmanas (forma chenerica, sin distinción)
+- **anai-arrebak** — chirmans y chirmanas (forma chenerica, sin distinción)
 - **gurasoak** — os pais
 - **seme-alabak** — fillos y fillas

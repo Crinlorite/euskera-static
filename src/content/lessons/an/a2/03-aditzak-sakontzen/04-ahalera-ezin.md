@@ -80,7 +80,7 @@ A mas sencilla y a que mas sentirás:
 | Puez veyer-lo? | *Ikusi **ahal duzu**?* |
 | Podemos charrar con tu? | *Hitz egin **ahal dugu** zurekin?* |
 
-> *Ahal* no cambea de forma: ta o perfecto y o futuro se li adhibe **izan / izango**: *jakin ahal izan dut* (he puesto saber), *etorri ahal izango da* (podrá vinir). Lo veyerás mas abaixo.
+> *Ahal* no cambea de forma: pa o perfecto y o futuro se li adhibe **izan / izango**: *jakin ahal izan dut* (he puesto saber), *etorri ahal izango da* (podrá vinir). Lo veyerás mas abaixo.
 
 ## Opción 2: l'ahalera "verdadera" — *dezaket / naiteke*
 
@@ -118,7 +118,7 @@ Ye o modo potencial propiament dito, con un auxiliar especial. Tiene dos series,
 
 ## A formula con auxiliar de potencial
 
-| Tipo | Estructura | Exemplo |
+| Tipo | Estructura | Eixemplo |
 |---|---|---|
 | Transitivo | partizipio (sin terminación final tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puez leyer o libro) |
 | Intransitivo | partizipio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (puez venir?) |
@@ -140,7 +140,7 @@ A negación de l'ahalera tiene a suya propia parola: **ezin**.
 | No se puede saber | *Ezin da jakin* |
 | No podemos asperar | *Ezin dugu itxaron* |
 
-> *Ezin* va debant de l'auxiliar (como *ez*), y o verbo queda dezaga: *ezin naiz joan*. L'auxiliar ye o d'o verbo prencipal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Ye muito productivo.
+> *Ezin* va devant de l'auxiliar (como *ez*), y o verbo queda dezaga: *ezin naiz joan*. L'auxiliar ye o d'o verbo prencipal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Ye muito productivo.
 
 ## En pasau: *nezakeen / nintekeen / ezin nuen*
 
@@ -152,7 +152,7 @@ A negación de l'ahalera tiene a suya propia parola: **ezin**.
 | **ezin nintzen** | no podeba (NOR) |
 | **ezin nuen** | no podeba (NOR-NORK) |
 
-> *Atzo ezin nintzen joan, gaixorik nengoen.* — Ahier no podeba ir, yera malauto.
+> *Atzo ezin nintzen joan, gaixorik nengoen.* — Ahiere no podeba ir, yera malauto.
 
 ## Modal vs auxiliar: tres formas de "puez fer-lo"
 
@@ -170,14 +170,14 @@ As tres conviven. En A2 produz as dos primeras y reconoix todas.
 | Podré ir | *Joan ahal izango naiz* |
 | No he puesto | *Ezin izan dut* |
 
-## Exemplos cutianos
+## Eixemplos cutianos
 
-- *Lagunduko didazu, mesedez?* — M'aduyas, per favor? (ta pedir un favor se fa servir o futuro, no *ahal*)
-- *Bihar ezin naiz etorri.* — Maitín no puedo venir.
+- *Lagunduko didazu, mesedez?* — M'aduyas, por favor? (pa pedir un favor se fa servir o futuro, no *ahal*)
+- *Bihar ezin naiz etorri.* — Manyana no puedo venir.
 - *Hau uler dezaket.* — Ixo lo puedo entender.
 - *Ezin duzu hori egin.* — No puez fer ixo.
 - *Goazen lasai, denbora dugu eta.* — Imos tranquilos, que tenemos tiempo.
-- *Etxea bihar eros daiteke.* — A casa se puede mercar maitín.
+- *Etxea bihar eros daiteke.* — A casa se puede mercar manyana.
 
 ## Mini-dialogo
 

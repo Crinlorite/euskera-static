@@ -5,7 +5,7 @@ code: 05-zenbat-senide
 unit: 02-familia
 level: a1
 order: 5
-title: ¿Quántos chirmans tiens? (Zenbat senide?)
+title: ¿Cuántos chirmans tiens? (Zenbat senide?)
 estimatedMinutes: 12
 covers:
 - ukan-basic
@@ -22,7 +22,7 @@ exercises:
   explanation: '"Ditut" = "yo tiengo (a varios)" — forma de "ukan" (tener) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: ¿Cómo se diz "tres" en euskera?
+  prompt: ¿Cómo se diz "tres" en basco?
   options:
   - bat
   - bi
@@ -45,7 +45,7 @@ exercises:
   - eu: hamar
     es: diez
   - eu: Zenbat senide zarete?
-    es: ¿Quántos chirmans soz?
+    es: ¿Cuántos chirmans soz?
   - eu: senide
     es: chirmán/a (chenerico)
   - eu: dut
@@ -55,17 +55,17 @@ exercises:
   - eu: ez dut anaiarik
     es: no tiengo chirmans (negación con -rik)
   - eu: Zenbat urte dituzu?
-    es: ¿Quántos años tiens?
+    es: ¿Cuántos anyos tiens?
 ---
 
-Pa charrar de quántos miembros tien una familia, emplegamos:
+Pa charrar de cuántos miembros tien una familia, emplegamos:
 
-- **Zenbat senide zarete?** → "¿Quántos chirmans soz?" (se pregunta en plural: o total de chirmans, contigo incluyiu)
+- **Zenbat senide zarete?** → "¿Cuántos chirmans soz?" (se pregunta en plural: o total de chirmans, contigo incluyiu)
 - **Familia handi/txiki bat dut.** → "Tiengo una familia gran/chicota."
 
 ## Números d'o 1 a o 10
 
-| Número | Euskera |
+| Número | Basco |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |
@@ -80,7 +80,7 @@ Pa charrar de quántos miembros tien una familia, emplegamos:
 
 ## Decir quántos tiens
 
-Aquí dentra una primera forma d'o verbo **ukan** (tener), que veremos a fundo en proximas leccions:
+Aquí dentra una primera forma d'o verbo **ukan** (tener), que veyeremos a fundo en proximas leccions:
 
 - **Anaia bat dut.** — Tiengo un chirmán.
 - **Bi anaia ditut.** — Tiengo dos chirmans.
@@ -97,6 +97,6 @@ Aquí dentra una primera forma d'o verbo **ukan** (tener), que veremos a fundo e
 
 ## Edat
 
-- **Zenbat urte dituzu?** — ¿Quántos años tiens?
-- **Hogeita hamar urte ditut.** — Tiengo trenta años.
-- **Hirurogeita hamabost urte ditu.** — Tien setanta y cinco años.
+- **Zenbat urte dituzu?** — ¿Cuántos anyos tiens?
+- **Hogeita hamar urte ditut.** — Tiengo trenta anyos.
+- **Hirurogeita hamabost urte ditu.** — Tien setanta y cinco anyos.

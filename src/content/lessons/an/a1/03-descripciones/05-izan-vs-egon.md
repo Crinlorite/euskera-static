@@ -46,7 +46,7 @@ exercises:
   explanation: 'Estau pasachero → *egon*: *dago*. Y para cuenta de cómo l''adchectivo pierde a `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
-  prompt: Somos cansados = Nekatuta ___.
+  prompt: Estamos cansaus = Nekatuta ___.
   answers:
   - gaude
   explanation: Forma de *egon* pa "nusatros" = *gaude*.
@@ -56,7 +56,7 @@ exercises:
   - eu: Nolakoa zara?
     es: ¿Cómo yes? (cualidat)
   - eu: Nola zaude?
-    es: ¿Cómo yes? (estau)
+    es: ¿Cómo estás? (estau)
   - eu: alaia naiz
     es: soi alegre (siempre)
   - eu: pozik nago
@@ -97,7 +97,7 @@ Ista ye probablement a distinción mas esbarizosa de l'A1 en basco. Como en arag
 | Cuan charras de… | Verbo | L'adchectivo leva `-a` |
 |---|---|---|
 | **Cómo ye belún siempre** (cualidat, descripción) | **izan** | sí (*alaia*, *altua*) |
-| **Cómo ye agora** (estau, momento) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
+| **Cómo ye agora** (estau, momento) | **egon** | no en as parolas d'estau (*pozik*, *nekatuta*, *urduri*) |
 
 ## Eixemplos en parellas
 

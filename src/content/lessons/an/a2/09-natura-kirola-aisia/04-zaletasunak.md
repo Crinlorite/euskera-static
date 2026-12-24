@@ -129,17 +129,17 @@ Tot o NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue manando; nomás cambi
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Cuál ye a tuya afición favorita?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — A mía afición favorita ye cocinar: cada cabo de semana prebo una receta nueva.
+> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — A mía afición favorita ye cocinar: cada fin de semana prebo una receta nueva.
 
 ## Tres estructuras, tres matices (repaso fino)
 
-| Estructura | Exemplo | Significau |
+| Estructura | Eixemplo | Significau |
 |---|---|---|
 | **-tzea gustatzen zait** | *Margotzea gustatzen zait* | me cuaca (afición) |
 | **-tzen dakit** | *Margotzen dakit* | en sé (habilidat) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | lo soi fendo (agora) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — No sé fer punto, pero me cuacaría aprender. (Ixe *gustatuko litzaidake* elegant o dominarás en B1 — te lo deixamos aquí d'aperitivo.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — No sé fer punto, pero me cuacaría aprender. (Ixe *gustatuko litzaidake* elegant lo dominarás en B1 — te lo deixamos aquí d'aperitivo.)
 
 ## Dialogo
 

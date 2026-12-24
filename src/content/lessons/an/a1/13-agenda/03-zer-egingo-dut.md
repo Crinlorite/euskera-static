@@ -14,17 +14,17 @@ covers:
 exercises:
 - id: ex-fut-mc1
   type: multiple-choice
-  prompt: '"Iré ta Bilbau maitín" se diz…'
+  prompt: '"Iré ta Bilbau manyana" se diz…'
   options:
   - Bihar Bilbora joaten naiz
   - Bihar Bilbora joango naiz
   - Bihar Bilbora joan naiz
   - Bilbora bihar dut
   answer: 1
-  explanation: '*Joango naiz* — futuro de *joan* (ir-ie): particla *-go* + auxiliar *naiz*.'
+  explanation: '*Joango naiz* — futuro de *joan* (ir): particla *-go* + auxiliar *naiz*.'
 - id: ex-fut-mc2
   type: multiple-choice
-  prompt: Qual ye o futuro de "ikusi" (veyer)?
+  prompt: Cuál ye o futuro de "ikusi" (veyer)?
   options:
   - ikusten
   - ikusiko
@@ -34,7 +34,7 @@ exercises:
   explanation: 'Verbos remataus en *-i* adhiben *-ko*: *ikusi → ikusiko*.'
 - id: ex-fut-fb1
   type: fill-in-blank
-  prompt: '"Maitín lo veyeré" = Bihar ikusi___ dut.'
+  prompt: '"Manyana lo veyeré" = Bihar ikusi___ dut.'
   answers:
   - ko
   - KO
@@ -66,25 +66,25 @@ exercises:
   - eu: erosiko dut
     es: lo mercaré
   - eu: esango diot
-    es: le'n diré
+    es: le lo diré
   - eu: egongo gara
     es: estaremos
   - eu: izango da
     es: será
   - eu: ekarriko dut
-    es: lo trahieré
+    es: lo trayeré
 ---
 
-O **futuro proximo** en basco ye muito regular: adhibes una particla a o verbo en a suya forma base y mantienes l'auxiliar conchugau en present. Con ista lección desbloqueyas quasi qualsiquier "feré, iré, veyeré...".
+O **futuro proximo** en basco ye muito regular: adhibes una particla a o verbo en a suya forma base y mantienes l'auxiliar conchugau en present. Con ista lección desbloqueyas cuasi cualsiquier "feré, iré, veyeré...".
 
 ## A regla en una linia
 
 > **Verbo base + `-ko` u `-go` + auxiliar (present)**
 
-| Verbo | Forma base | Futuro | Exemplo |
+| Verbo | Forma base | Futuro | Eixemplo |
 |---|---|---|---|
-| *joan* (ir-ie) | joan | joan**go** | *Bilbora **joango naiz*** (Iré ta Bilbau) |
-| *etorri* (venir) | etorri | etorri**ko** | *Bihar **etorriko da*** (Vendrá maitín) |
+| *joan* (ir) | joan | joan**go** | *Bilbora **joango naiz*** (Iré ta Bilbau) |
+| *etorri* (venir) | etorri | etorri**ko** | *Bihar **etorriko da*** (Vendrá manyana) |
 | *ikusi* (veyer) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (Veyeré a cinta) |
 | *jan* (minchar) | jan | jan**go** | *Pizza **jango dugu*** (Mincharemos pizza) |
 | *eskatu* (demandar) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (Demandaré café) |
@@ -94,9 +94,9 @@ O **futuro proximo** en basco ye muito regular: adhibes una particla a o verbo e
 Ye una elección purament fonetica:
 
 - **-go** dimpués de **n** (os remataus en -n: *joan, jan, izan, egon, eraman*).
-- **-ko** dimpués de qualsiquier atra cosa.
+- **-ko** dimpués de cualsiquier atra cosa.
 
-Exemplos:
+Eixemplos:
 
 - *joa**n*** → *joa**ngo*** (n + go)
 - *ja**n*** → *ja**ngo*** (n + go)
@@ -111,7 +111,7 @@ Exemplos:
 
 Anque a frase mire ta o futuro, l'auxiliar **no cambia**:
 
-| Persona | Auxiliar (NOR) | Exemplo |
+| Persona | Auxiliar (NOR) | Eixemplo |
 |---|---|---|
 | ni | naiz | Bilbora joa**ngo naiz** |
 | zu | zara | Bilbora joa**ngo zara** |
@@ -120,9 +120,9 @@ Anque a frase mire ta o futuro, l'auxiliar **no cambia**:
 | zuek | zarete | Bilbora joa**ngo zarete** |
 | haiek | dira | Bilbora joa**ngo dira** |
 
-O mesmo con l'auxiliar transitivo (*ukan*) quan bi ha obchecto:
+O mesmo con l'auxiliar transitivo (*ukan*) cuan bi ha obchecto:
 
-| Persona | Auxiliar (NOR-NORK) | Exemplo |
+| Persona | Auxiliar (NOR-NORK) | Eixemplo |
 |---|---|---|
 | nik | dut | Filma ikusi**ko dut** |
 | zuk | duzu | Filma ikusi**ko duzu** |
@@ -131,19 +131,19 @@ O mesmo con l'auxiliar transitivo (*ukan*) quan bi ha obchecto:
 | zuek | duzue | Filma ikusi**ko duzue** |
 | haiek | dute | Filma ikusi**ko dute** |
 
-## Exemplos en contexto
+## Eixemplos en contexto
 
-- *Bihar mendira **joango naiz**.* — Maitín iré ta o mont.
+- *Bihar mendira **joango naiz**.* — Manyana iré ta o mont.
 - *Datorren astean klasera **etorriko zara**?* — Vendrás ta clase a semana que viene?
-- *Asteburuan film bat **ikusiko dugu**.* — Ista cabo de semana veyeremos una cinta.
-- *Etzi familia **etorriko da**.* — Pasau maitín vendrá a familia.
+- *Asteburuan film bat **ikusiko dugu**.* — Ista fin de semana veyeremos una cinta.
+- *Etzi familia **etorriko da**.* — Pasau manyana vendrá a familia.
 - *Larunbatean **lan egingo dut**.* — O sabado treballaré.
 
 ## A negación
 
-Pa negar adhibe *ez* debant de l'auxiliar (que pasa a la primera posición):
+Pa negar adhibe *ez* devant de l'auxiliar (que pasa a la primera posición):
 
-- *Bihar **ez naiz** Bilbora **joango**.* — Maitín no iré ta Bilbau.
+- *Bihar **ez naiz** Bilbora **joango**.* — Manyana no iré ta Bilbau.
 - *Filma **ez dut** ikusi**ko**.* — No veyeré a cinta.
 
 Y a pregunta:
@@ -151,4 +151,4 @@ Y a pregunta:
 - ***Etorriko al zara**?* — Vendrás?
 - ***Joango al gara** mendira?* — Iremos ta o mont?
 
-> **Nota cultural:** en basco o futuro con *-ko/-go* se fa servir tamién pa muitas cosas que en aragonés son present simple: *Zer hartuko duzu?* — "Qué prens / vas a prener?". Ye una d'as "voces" mas caracteristicas de l'idioma; quanto antes la faiga l'orella, millor.
+> **Nota cultural:** en basco o futuro con *-ko/-go* se fa servir tamién pa muitas cosas que en aragonés son present simple: *Zer hartuko duzu?* — "Qué prens / vas a prener?". Ye una d'as "voces" mas caracteristicas de l'idioma; cuanto antes se la faiga l'orella, millor.

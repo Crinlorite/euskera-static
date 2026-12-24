@@ -5,7 +5,7 @@ code: 03-nora-zoaz
 unit: 06-direcciones
 level: a1
 order: 3
-title: ¿T'a on vas? — o caso NORA
+title: ¿T'an vas? — o caso NORA
 estimatedMinutes: 12
 covers:
 - nora-allative
@@ -51,7 +51,7 @@ exercises:
   - ra
 - id: ex-nz-mc3
   type: multiple-choice
-  prompt: ¿Qué quier dicir "Zertara zoaz tabernara?"
+  prompt: ¿Qué quier decir "Zertara zoaz tabernara?"
   options:
   - ¿Qui va a o bar?
   - ¿De qué bar viens?
@@ -63,17 +63,17 @@ exercises:
   type: flashcards
   cards:
   - eu: Nora?
-    es: ¿T'a on?
+    es: ¿T'an?
   - eu: Nora zoaz?
-    es: ¿T'a on vas?
+    es: ¿T'an vas?
   - eu: Nora doa?
-    es: ¿T'a on va?
+    es: ¿T'an va?
   - eu: etxera
     es: ta casa
   - eu: eskolara
     es: ta la escuela
   - eu: euskaltegira
-    es: a o euskaltegi
+    es: a l'euskaltegi
   - eu: tabernara
     es: a o bar
   - eu: lanera
@@ -100,7 +100,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora zoaz?
-    es: ¿T'a on vas?
+    es: ¿T'an vas?
   - eu: Etxera noa
     es: Voi ta casa
   - eu: Eskolara noa
@@ -108,45 +108,45 @@ exercises:
   - eu: Zertara zoaz?
     es: ¿A qué vas?
   - eu: Erostera
-    es: A crompar
+    es: A mercar
 ---
 
-O **caso NORA** (tamién clamau *adlativo*) marca **o destín** d'un movimiento: enta on vas. En aragonés se traduce normalment con a preposición **"ta"** ("voi *ta* casa", "*ta* Bilbao", "*ta'l* parque").
+O **caso NORA** (tamién clamau *adlativo*) marca **o destín** d'un movimiento: t'an vas. En aragonés se traduce normalment con a preposición **"ta"** ("voi *ta* casa", "*ta* Bilbao", "*ta'l* parque").
 
 ## A pregunta: Nora?
 
 | Pregunta | Aragonés |
 |---|---|
-| ***Nora* zoaz?** | ¿T'a on vas? |
-| ***Nora* doa?** | ¿T'a on va? |
-| ***Nora* goaz?** | ¿T'a on imos? |
-| ***Nora* doaz?** | ¿T'a on van? |
+| ***Nora* zoaz?** | ¿T'an vas? |
+| ***Nora* doa?** | ¿T'an va? |
+| ***Nora* goaz?** | ¿T'an imos? |
+| ***Nora* doaz?** | ¿T'an van? |
 
 ## O sufixo: -ra
 
 Pa responder, adhibimos **`-ra`** a o puesto de destín. O patrón s'adapta seguntes cómo remate a parola:
 
-| Final d'o puesto | Patrón | Exemplo |
+| Final d'o puesto | Patrón | Eixemplo |
 |---|---|---|
 | -a (orgánica, *eskola*) | + ra | eskola → **eskolara** |
 | Vocal sin -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
 | Consonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
 
-## Tabla d'exemplos
+## Tabla d'eixemplos
 
 | Puesto | Forma -ra | Frase modelo |
 |---|---|---|
 | etxe (casa) | **etxera** | *Etxera noa.* — Voi ta casa. |
 | eskola | **eskolara** | *Eskolara doaz.* — Van ta la escuela. |
-| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Imos a o euskaltegi. |
+| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Imos a l'euskaltegi. |
 | taberna | **tabernara** | *Tabernara zoaz?* — ¿Vas a o bar? |
-| lan (treballo) | **lanera** | *Lanera nator.* — Vengo a o treballo. (igualment -era dezaga de consonant) |
+| lan (treballo) | **lanera** | *Lanera nator.* — Viengo a o treballo. (igualment -era dezaga de consonant) |
 | Bilbo | **Bilbora** | *Bilbora doa.* — Va ta Bilbao. |
 | Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Imos ta Donostia a fin de semana. |
 | Madril | **Madrilera** | *Madrilera doaz.* — Van ta Madrit. |
 | mendi (monte) | **mendira** | *Mendira goaz larunbatean.* — Imos ta o mont o sabado. |
 
-> **Mini-truco:** *non* → *nora* siguen o mesmo patrón que *kale-an* → *kale-ra*. Si sabes formar *Bilbon* (en Bilbao), ya sabes formar *Bilbora* (ta Bilbao): cambea *-n* por *-ra*. Si sabes formar *Madrilen*, sabes formar *Madrilera*. Cuenta con *Iruñea*: a suya *-a* final ye l'articlo y se pierde debant de *-ra*: *Iruñean*, pero *Iruñera*.
+> **Mini-truco:** *non* → *nora* siguen o mesmo patrón que *kale-an* → *kale-ra*. Si sabes formar *Bilbon* (en Bilbao), ya sabes formar *Bilbora* (ta Bilbao): cambea *-n* por *-ra*. Si sabes formar *Madrilen*, sabes formar *Madrilera*. Cuenta con *Iruñea*: a suya *-a* final ye l'articlo y se pierde devant de *-ra*: *Iruñean*, pero *Iruñera*.
 
 ## Zertara? — "¿A qué?"
 
@@ -159,17 +159,17 @@ Pa preguntar **a qué** vas (con qué obchectivo), se fa servir **Zertara zoaz?*
 | *Zertara goaz mendira?* | *Ibiltzera.* — A caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nadar. |
 
-> **Patrón:** *(raíz del verbo: el participio sin -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye basicament o "a + infinitivo" ("voi a minchar").
+> **Patrón:** *(radiz d'o verbo: o participio sin -i, -tu u -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye basicament o "a + infinitivo" ("voi a minchar").
 
 ## Mini-conversación
 
-> — *Nora zoaz, Maialen?* — ¿T'a on vas, Maialen?
+> — *Nora zoaz, Maialen?* — ¿T'an vas, Maialen?
 >
-> — *Euskaltegira noa.* — Voi a o euskaltegi.
+> — *Euskaltegira noa.* — Voi a l'euskaltegi.
 >
 > — *Eta zertara?* — Y a qué?
 >
-> — *Klasera, noski! Euskara ikastera.* — A clase, platero. A aprender euskera.
+> — *Klasera, noski! Euskara ikastera.* — A clase, claro. A aprender basco.
 >
 > — *Eta gero?* — Y dimpués?
 >
@@ -182,10 +182,10 @@ Os demostrativos tamién tienen a suya forma NORA:
 | NON (locativo) | NORA (dirección) | Significau |
 |---|---|---|
 | hemen | **hona** | enta aquí |
-| hor | **horra** | enta ahí |
+| hor | **horra** | enta astí |
 | han | **hara** | enta allí |
 
 - **Hona zatoz?** — Viens aquí?
 - **Hara doaz.** — Van enta allí.
 
-> **Recordatorio important:** confunde a muita chent a o principio: *etxean* (en casa) ≠ *etxera* (ta casa) ≠ *etxetik* (de casa, lección 04). As tres s'asemellan porque todas parlan de "casa", pero a información ye de tot diferent. Marca mentalment: **NON = -an (estar)**, **NORA = -ra (ir)**, **NONDIK = -tik (venir, lección 4)**.
+> **Recordatorio important:** confunde a muita chent a o principio: *etxean* (en casa) ≠ *etxera* (ta casa) ≠ *etxetik* (de casa, lección 04). As tres s'asemellan porque todas charran de "casa", pero a información ye de tot diferent. Marca mentalment: **NON = -an (estar)**, **NORA = -ra (ir)**, **NONDIK = -tik (venir, lección 4)**.

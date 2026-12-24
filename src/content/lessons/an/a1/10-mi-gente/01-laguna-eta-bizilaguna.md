@@ -23,7 +23,7 @@ exercises:
   type: multiple-choice
   prompt: Qui ye o tuyo "bizilaguna"?
   options:
-  - O tuyo chermano
+  - O tuyo chirmán
   - O tuyo chefe
   - O tuyo vecino
   - O tuyo profesor
@@ -67,7 +67,7 @@ En ista unidat nos centramos en a chent que te rodeya: os **bizilagunak** (vecin
 
 ## As parolas clau
 
-| Euskera | Aragonés | De qué tipo de relación |
+| Basco | Aragonés | De qué tipo de relación |
 |---|---|---|
 | *laguna* | amigo/a | confianza personal |
 | *lagun mina* | amigo/a intimo/a | confianza maxima |
@@ -94,14 +94,14 @@ Muito productivo en basco. Significa "miembro / companyero":
 
 As dos se traducen como "vecín", pero bi ha un matiz:
 
-- **bizilaguna** → qui vive en o tuyo mesmo edificio / portal. Lo veyes en o elevador, en a escalera.
+- **bizilaguna** → qui vive en o tuyo mesmo edificio / portal. Lo veyes en l'ascensor, en a escalera.
 - **auzokidea** → vecín d'o barrio, en un sentiu mas amplo.
 
 En a conversa cotidiana se mezclan, pero en contextos formals (chuntas de comunidat, avisos en o portal) gosa amaneixer **bizilaguna**.
 
 ## Kuadrilla — bella cosa mas que un grupo d'amigos
 
-A **kuadrilla** ye una institución social muito d'Euskal Herria: un grupo zarrato d'amigos/as que se forma normalment en l'adolescencia y se mantiene mientres decadas.
+A **kuadrilla** ye una institución social muito d'Euskal Herria: un grupo zarrau d'amigos/as que se forma normalment en l'adolescencia y se mantiene mientres decadas.
 
 - **Nire kuadrillarekin afaltzera noa.** — Me'n voi a cenar con a mía cuadrilla.
 - **Bera nire kuadrillakidea da.** — Ye d'a mía cuadrilla.

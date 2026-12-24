@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"Maitín iré a o polideportivo\" =…"
+  prompt: "\"Manyana iré a o polideportivo\" =…"
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
@@ -26,14 +26,14 @@ exercises:
   explanation: "Futuro: *joan + go = joango* + *naiz* (yo). *Kiroldegira* = a o polideportivo (sufixo -ra de destín)."
 - id: ex-nast-mc2
   type: multiple-choice
-  prompt: '"O sabado quedaré con Maialen ta fer un café" =…'
+  prompt: '"O sabado quedaré con Maialen pa fer un café" =…'
   options:
   - Larunbatean Maialenekin geratuko naiz kafea hartzeko
   - Larunbat Maialen kafea hartu
   - Maialen larunbatean kafea du
   - Larunbatean kafea Maialenekin
   answer: 0
-  explanation: '*Larunbatean* (o sabado) + *Maialenekin* (con Maialen) + *geratuko naiz* (quedaré) + *kafea hartzeko* (ta fer un café).'
+  explanation: '*Larunbatean* (o sabado) + *Maialenekin* (con Maialen) + *geratuko naiz* (quedaré) + *kafea hartzeko* (pa fer un café).'
 - id: ex-nast-fb1
   type: fill-in-blank
   prompt: '"A semana que viene tendré examens" = ___ astean azterketak izango ditut.'
@@ -51,7 +51,7 @@ exercises:
   cards:
     - { eu: "agenda", es: "achenda" }
     - { eu: "Asteko agenda", es: "Achenda d'a semana" }
-    - { eu: "Zer egingo duzu astelehenean?", es: "Qué ferás o lunes?" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Qué ferás o luns?" }
     - { eu: "Kiroldegira joango naiz", es: "Iré a o polideportivo" }
     - { eu: "Lagunekin afaltzera joango gara", es: "Iremos a cenar con os amigos" }
     - { eu: "Asteburu honetan mendira joango gara", es: "Ista fin de semana iremos a o mont" }
@@ -72,7 +72,7 @@ exercises:
   - eu: etzi
     es: pasau manyana
   - eu: gaur arratsaldean
-    es: esta tarde
+    es: ista tardi
   - eu: libre nago
     es: soi libre
 ---
@@ -87,7 +87,7 @@ Una respuesta natural usaría o día + futuro:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> O lunes iré a o polideportivo. O martes tiengo clase de basco. O miércoles tendré una reunión. O chueves estaré tranquilo. O viernes iremos a cenar con os amigos. A fin de semana iremos a o mont.
+> O luns iré a o polideportivo. O martz tiengo clase de basco. O miércols tendré una reunión. O chueves estaré tranquilo. O viernes iremos a cenar con os amigos. A fin de semana iremos a o mont.
 
 ## Plantilla basica
 
@@ -103,14 +103,14 @@ Una respuesta natural usaría o día + futuro:
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
 
-## Verbos útils ta l'achenda
+## Verbos útils pa l'achenda
 
 | Verbo | Forma futura | Aragonés |
 |---|---|---|
 | joan | joango naiz/da | iré, irá |
 | etorri | etorriko naiz/da | vendré, vendrá |
 | egon | egongo naiz | estaré |
-| izan | izango da | será / i habrá |
+| izan | izango da | será / bi habrá |
 | ikusi | ikusiko dut | (lo) veyeré |
 | egin | egingo dut | (lo) feré |
 | jan | jango dut | (lo) mincharé |
@@ -139,7 +139,7 @@ Leye ista achenda inventada y para cuenta en os marcadors temporals:
 
 > *Asteburu honetan mendira joango gara lagunekin. Larunbatean Aralarrera joango gara, eta igandean lasai geldituko gara etxean.*
 
-## Frases clau ta coordinar a semana
+## Frases clau pa coordinar a semana
 
 - **Libre zaude X-(e)an?** — Yes libre o X?
 - **Hamarretan ondo?** — A as diez bien?
@@ -149,10 +149,10 @@ Leye ista achenda inventada y para cuenta en os marcadors temporals:
 ## Repaso visual
 
 ```
-Pasau    →  Presente  →  Futuro
+Pasau    →  Present  →  Futuro
 atzo         gaur          bihar — etzi — datorren astean
 joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Nota cultural:** en muitos puestos veyerás cartels de l'estilo *"Asteburu honetan jaiak"* o *"Datorren ostiralean kontzertua"*. Os marcadors temporals como *datorren* y *asteburu honetan* amaneixen tanto en a conversación como en qualsiquier panel informativo d'o barrio. Cuan a orella los reconoixe, leyer a carrera se fa muito mas fácil.
+> **Nota cultural:** en muitos puestos veyerás cartels de l'estilo *"Asteburu honetan jaiak"* u *"Datorren ostiralean kontzertua"*. Os marcadors temporals como *datorren* y *asteburu honetan* amaneixen tanto en a conversación como en cualsiquier panel informativo d'o barrio. Cuan a orella los reconoixe, leyer a carrera se fa muito mas fácil.

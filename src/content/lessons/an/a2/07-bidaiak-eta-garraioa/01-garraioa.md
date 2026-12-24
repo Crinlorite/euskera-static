@@ -5,7 +5,7 @@ code: 01-garraioa
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 1
-title: Garraioa — mover-se per o mundo
+title: Garraioa — mover-se por o mundo
 estimatedMinutes: 12
 covers:
 - a2-transport-vocab
@@ -17,9 +17,9 @@ exercises:
   - He mercau o tren
   - He perdiu o tren
   - He pillau o tren
-  - O tren plega tarde
+  - O tren plega tardi
   answer: 1
-  explanation: '*Galdu* = perder. A frase mas trista de qualsequier gara: he perdiu o tren.'
+  explanation: '*Galdu* = perder. A frase mas trista de cualsiquier estación: he perdiu o tren.'
 - id: ex-a2-bi1-mc2
   type: multiple-choice
   prompt: An esperas l'avión?
@@ -38,10 +38,10 @@ exercises:
   explanation: '*Oinez* = a piet, andando. Instrumental fosilizau d''*oin* (piet).'
 - id: ex-a2-bi1-fb2
   type: fill-in-blank
-  prompt: An ye a gara de tren? = non dago tren-___?
+  prompt: An ye l'estación de tren? = non dago tren-___?
   answers:
   - geltokia
-  explanation: '*Geltokia* = gara/aturada (de *gelditu*, aturar-se). Tren-geltokia, autobus-geltokia.'
+  explanation: '*Geltokia* = estación/aturada (de *gelditu*, aturar-se). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards
   cards:
@@ -58,7 +58,7 @@ exercises:
   - eu: oinez
     es: a piet
   - eu: geltokia
-    es: a gara / aturada
+    es: l'estación / aturada
   - eu: aireportua
     es: l'aeropuerto
   - eu: portua
@@ -102,7 +102,7 @@ Empecipia a unidat viachera. Primera aturada: **os medios de transporte** y os v
 
 | Aragonés | Basco |
 |---|---|
-| A gara (tren/bus) | *(tren-/autobus-)geltokia* |
+| L'estación (tren/bus) | *(tren-/autobus-)geltokia* |
 | L'aeropuerto | *aireportua* |
 | O puerto | *portua* |
 | L'aturada de taxi | *taxi-geltokia* |
@@ -114,7 +114,7 @@ Empecipia a unidat viachera. Primera aturada: **os medios de transporte** y os v
 >
 > *Autobusa **galdu** dugu!* — Hemos perdiu l'autobús!
 >
-> *Hegazkina berandu **atera da**.* — L'avión ha saliu tarde.
+> *Hegazkina berandu **atera da**.* — L'avión ha saliu tardi.
 >
 > *Trena Gasteizen **gelditzen da**.* — O tren s'atura en Vitoria.
 >

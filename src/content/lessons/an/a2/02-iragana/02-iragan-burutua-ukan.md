@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-ir2-mc1
   type: multiple-choice
-  prompt: '"Liburua irakurri nuen" quiere dicir…'
+  prompt: '"Liburua irakurri nuen" quiere decir…'
   options:
   - Soi leyendo o libro
   - He leyiu o libro
@@ -92,7 +92,7 @@ exercises:
     es: Qué diciés?
 ---
 
-Ista lección amplía o pasau a os verbos **NOR-NORK** (transitivos: yo lo, tu lo, él lo). Ye a base ta narrar todas as accions que tienen obchecto: *minché, vié, facié, dicié, merqué, clamé...*
+Ista lección amplía o pasau a os verbos **NOR-NORK** (transitivos: yo lo, tu lo, él lo). Ye a base pa narrar todas as accions que tienen obchecto: *minché, vié, facié, dicié, merqué, clamé...*
 
 ## A formula
 
@@ -102,7 +102,7 @@ Ista lección amplía o pasau a os verbos **NOR-NORK** (transitivos: yo lo, tu l
 |---|---|---|
 | nik | **nuen** | yo lo |
 | zuk | **zenuen** | tu lo |
-| hark | **zuen** | ell/ella lo |
+| hark | **zuen** | él/ella lo |
 | guk | **genuen** | nusatros lo |
 | zuek | **zenuten** | vusatros lo |
 | haiek | **zuten** | éls lo |
@@ -117,14 +117,14 @@ Si o obchecto ye **plural** (os libros, as entradas, as cervesas), l'auxiliar ca
 |---|---|---|
 | nik | **nituen** | yo los |
 | zuk | **zenituen** | tu los |
-| hark | **zituen** | ell/ella los |
+| hark | **zituen** | él/ella los |
 | guk | **genituen** | nusatros los |
 | zuek | **zenituzten** | vusatros los |
 | haiek | **zituzten** | éls los |
 
 ## Eixemplos
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Minché pintxos | *Pintxoak jan **nituen*** |
 | Vié una cinta | *Film bat ikusi **nuen*** |
@@ -169,24 +169,24 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 
 > *Garazi**k** afaria egin **zuen**.* — Garazi fició a cena.
 >
-> *Lander**rek** sarrerak erosi **zituen**.* — Lander merqué as entradas.
+> *Lander**rek** sarrerak erosi **zituen**.* — Lander mercó as entradas.
 
 **2. Concordancia con o obchecto.** Si o obchecto ye singular → *nuen / zuen*; si ye plural → *nituen / zituen*. Ye a mesma regla que en present.
 
 ## Negación
 
-> *Atzo ez nuen filmik ikusi.* — Ahier no vié garra cinta.
+> *Atzo ez nuen filmik ikusi.* — Ahiere no vié garra cinta.
 >
 > *Ainarak ez zuen ezer esan.* — Ainara no dicié cosa.
 >
 > *Ez genituen sarrerak erosi.* — No merquemos as entradas.
 
-> Cuan o obchecto d'una frase negativa ye indefinito, gosa amaneixer en partitivo (**-ik** dezaga de consonant, **-rik** dezaga de vocal): *filmik*, *ogirik*. *Ezer* ("brenca") no leva sufixo: ye un pronombre propio de negativas y preguntas. Ye o mesmo partitivo que viés en A1.
+> Cuan o obchecto d'una frase negativa ye indefiniu, gosa amaneixer en partitivo (**-ik** dezaga de consonant, **-rik** dezaga de vocal): *filmik*, *ogirik*. *Ezer* ("brenca") no leva sufixo: ye un pronombre propio de negativas y preguntas. Ye o mesmo partitivo que viés en A1.
 
 ## Mini-narración
 
 > *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
-Para cuenta en cómo se mezclan formas NOR (*joan ziren, egon ziren*) y NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). As dos leccions se combinan ta narrar.
+Para cuenta en cómo se mezclan formas NOR (*joan ziren, egon ziren*) y NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). As dos leccions se combinan pa narrar.
 
 > **Nota:** en a proxima lección viyerás os **verbos sinteticos en pasau** (*nindoan, nentorren, nenbilen*) que completan o pasau NOR.

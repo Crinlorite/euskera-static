@@ -22,24 +22,24 @@ exercises:
   type: fill-in-blank
   prompt: "Os míos güelos = nire ___."
   answers: ["aitona-amonak", "aiton-amonak"]
-  explanation: "\"Aitona-amonak\" combina aitona + amona en plural — convención frequent en euskera ta parellas."
+  explanation: "\"Aitona-amonak\" combina aitona + amona en plural — convención frecuent en basco pa parellas."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" ye...'
   options:
-  - o nebot
+  - o sobrino
   - o nieto
-  - o cusín
+  - o primo
   - o suegro
   answer: 1
   explanation: '"Biloba" ye nieto/nieta. No tien marca de chenero.'
 ---
 
-Os güelos en euskera son **aitona** (güelo) y **amona** (güela). En plural, se prefiere la forma combinada **aitona-amonak**, que significa "güelos" (os dos chuntos). Tamién veyerás *aiton-amonak*, a forma tradicional; o diccionario d'Euskaltzaindia da *aitona-amonak*.
+Os güelos en basco son **aitona** (güelo) y **amona** (güela). En plural, se prefiere la forma combinada **aitona-amonak**, que significa "güelos" (os dos chuntos). Tamién veyerás *aiton-amonak*, a forma tradicional; o diccionario d'Euskaltzaindia da *aitona-amonak*.
 
 ## Vocabulario
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *aitona* | güelo |
 | *amona* | güela |
@@ -49,13 +49,13 @@ Os güelos en euskera son **aitona** (güelo) y **amona** (güela). En plural, s
 
 ## O patrón "X-Y-ak"
 
-O euskera tien una forma elegant de charrar de parellas/grupos d'o mesmo tipo combinando os dos termins en plural:
+O basco tien una forma elegant de charrar de parellas/grupos d'o mesmo tipo combinando os dos termins en plural:
 
 - **anai-arrebak** — chirmans y chirmanas
 - **aitona-amonak** — güelos
 - **seme-alabak** — fillos y fillas
 
-> Quan quieras decir "os míos güelos vinioron ta casa", abasta con **Nire aitona-amonak etxera etorri ziren** — sin haber de decir "güelo y güela".
+> Cuan quieras decir "os míos güelos vinioron ta casa", abasta con **Nire aitona-amonak etxera etorri ziren** — sin haber de decir "güelo y güela".
 
 ## Frases útils
 

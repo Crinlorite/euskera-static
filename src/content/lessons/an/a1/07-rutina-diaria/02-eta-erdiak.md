@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: Son as cinco y meya. Cómo lo dices en euskera?
+  prompt: Son as cinco y meya. Cómo lo dices en basco?
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
@@ -40,7 +40,7 @@ exercises:
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'En euskera "menos" se diz "gutxi" y va dezaga. Literal: "as nueu cuarto menos".'
+  explanation: 'En basco "menos" se diz "gutxi" y va dezaga. Literal: "as nueu cuarto menos".'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: Son as siet y cinco = Zazpiak eta ___ dira.
@@ -77,13 +77,13 @@ exercises:
     es: Son as seis y meya
 ---
 
-Pa os minutos en euskera bi ha tres construccions que dominan cuasi tot: **eta erdiak** (y meya), **eta laurden** (y cuarto) y **gutxi** (menos). O truco ye en saber án se mete cada cosa.
+Pa os minutos en basco bi ha tres construccions que dominan cuasi tot: **eta erdiak** (y meya), **eta laurden** (y cuarto) y **gutxi** (menos). O truco ye en saber an se mete cada cosa.
 
 ## "Y meya" — o caso especial
 
 A diferencia d'a resta, con "y meya" o plural no va en a hora sino en a parola "meya": o numero se queda sin *-ak* y ye *erdiak* la que leva o plural. O verbo sigue en plural (*dira*), tamién a la una y meya:
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -96,9 +96,9 @@ A diferencia d'a resta, con "y meya" o plural no va en a hora sino en a parola "
 
 ## "Y cuarto" y minutos pasaus
 
-Quan han pasau minutos d'a hora exacta emplegas a formula **HORA-ak eta MINUTOS**:
+Cuan han pasau minutos d'a hora exacta emplegas a formula **HORA-ak eta MINUTOS**:
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -110,9 +110,9 @@ Quan han pasau minutos d'a hora exacta emplegas a formula **HORA-ak eta MINUTOS*
 
 ## "Menos" — gutxi va dezaga
 
-A partir d'a meya enta debant, charramos en función d'a hora siguient con a parola **gutxi** ("menos"). L'orden ye: **HORA-ak + MINUTOS + gutxi**.
+A partir d'a meya enta devant, charramos en función d'a hora siguient con a parola **gutxi** ("menos"). L'orden ye: **HORA-ak + MINUTOS + gutxi**.
 
-| Hora | Euskera |
+| Hora | Basco |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |
@@ -120,7 +120,7 @@ A partir d'a meya enta debant, charramos en función d'a hora siguient con a par
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> Ta qui charra aragonés, lo más raro ye que **gutxi** vaiga **dezaga** d'o numero, no debant. *Bederatziak laurden gutxi* literalment ye "as nueu cuarto menos".
+> Pa qui charra aragonés, lo mas raro ye que **gutxi** vaiga **dezaga** d'o numero, no devant. *Bederatziak laurden gutxi* literalment ye "as nueu cuarto menos".
 
 ## Tabla resumen
 

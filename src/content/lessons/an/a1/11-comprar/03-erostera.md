@@ -71,15 +71,15 @@ exercises:
     es: A tu! (respuesta a as gracias)
 ---
 
-Ista lección amostra as frases que se repiten una y unatra vegada en a botiga. Con cuatre u cinco formulas puez resolver quasi cualsiquier situación.
+Ista lección amostra as frases que se repiten una y unatra vegada en a botiga. Con cuatre u cinco formulas puez resolver cuasi cualsiquier situación.
 
-## O ritual d'o vez
+## O ritual d'a vez
 
 En as botigas chicotas bi ha vez. A formula basica en dentrar ye:
 
 - **Azkena, mesedez?** — O zaguero, por favor?
 
-Cuan plegue o tuyo vez te dirán:
+Cuan plegue a tuya vez te dirán:
 
 - **Zer nahi duzu?** — Qué quiers?
 - **Esan!** — Di-me!

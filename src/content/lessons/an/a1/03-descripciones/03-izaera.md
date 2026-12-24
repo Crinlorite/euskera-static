@@ -5,7 +5,7 @@ code: 03-izaera
 unit: 03-descripciones
 level: a1
 order: 3
-title: Cómo ye per adintro (izaera)
+title: Cómo ye por adintro (izaera)
 estimatedMinutes: 10
 covers:
 - character
@@ -37,7 +37,7 @@ exercises:
   answers:
   - atsegina
   - jatorra
-  explanation: '*atsegina* u *jatorra* sirven ta "simpatica" / "maixica".'
+  explanation: '*atsegina* u *jatorra* sirven pa "simpatica" / "maja".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Él ye callau, pero yo soi charrador)
@@ -50,7 +50,7 @@ exercises:
   - eu: alaia
     es: alegre
   - eu: jatorra
-    es: maixica, simpatica
+    es: maja, simpatica
   - eu: atsegina
     es: amable, agradable
   - eu: ona
@@ -104,7 +104,7 @@ exercises:
     es: simpatico
 ---
 
-Dimpués de describir cómo ye belún fisicament, lo natural ye contar **cómo ye per adintro**: o suyo caracter, a suya traza d'estar. En basco istos adchectivos tamién se construyen con **izan** + adchectivo + `-a`, igual que os fisicos.
+Dimpués de describir cómo ye belún fisicament, lo natural ye contar **cómo ye por adintro**: o suyo caracter, a suya traza d'estar. En basco istos adchectivos tamién se construyen con **izan** + adchectivo + `-a`, igual que os fisicos.
 
 ## Vocabulario base de caracter
 
@@ -113,7 +113,7 @@ Os adchectivos vienen cuasi siempre por parellas de contrarios:
 | Basco | Aragonés | Contrario |
 |---|---|---|
 | *alaia* | alegre | *triste* (triste — pero cuenta, ixo ye estau) |
-| *jatorra* | maixico, simpatico | — |
+| *jatorra* | majo, simpatico | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bueno | *txarra* (malo) |
 | *isila* | callau | *berritsua* (charrador) |
@@ -141,9 +141,9 @@ Una traza muito natural de presentar a belún ye soltar 3-4 rasgos seguius. O ba
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
-> A mía chermana ye alegre, simpatica y treballadora.
+> A mía chirmana ye alegre, simpatica y treballadora.
 
-## "Oso" y "nahiko" ta matizar
+## "Oso" y "nahiko" pa matizar
 
 - **oso** alaia → muito alegre
 - **nahiko** isila → pro callada
@@ -154,4 +154,4 @@ Una traza muito natural de presentar a belún ye soltar 3-4 rasgos seguius. O ba
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> A mía mai ye muito maixica y amable. Ye tranquila, pero o mío pai ye nervioso. O mío chermano ye pro trapacero, ¡pero yo soi formal!
+> A mía mai ye muito maja y amable. Ye tranquila, pero o mío pai ye nervioso. O mío chirmán ye pro trapacero, ¡pero yo soi formal!

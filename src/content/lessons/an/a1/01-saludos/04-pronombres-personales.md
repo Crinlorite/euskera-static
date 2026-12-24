@@ -20,22 +20,22 @@ exercises:
   - eu: zu
     es: tú/vusté
   - eu: hura
-    es: ell/ella
+    es: él/ella
   - eu: gu
     es: nusatros
   - eu: zuek
     es: vusatros
   - eu: haiek
-    es: ells/ellas
+    es: éls/ellas
 - id: ex-04-pp-fb1
   type: fill-in-blank
   prompt: Gu lagunak ___ (somos).
   answers:
   - gara
-  explanation: Ta "nusatros" la forma de "izan" ye "gara".
+  explanation: Pa "nusatros" la forma de "izan" ye "gara".
 - id: ex-04-pp-mc1
   type: multiple-choice
-  prompt: ¿Cuál ye la forma de "ser/estar" ta "vusatros"?
+  prompt: ¿Cuál ye la forma de "ser/estar" pa "vusatros"?
   options:
   - naiz
   - zara
@@ -53,35 +53,35 @@ exercises:
     - "Ez ni ikaslea naiz"
     - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: "En euskera la negación va: SUBCHECTO + ez + VERBO + atributo."
+  explanation: "En basco la negación va: SUBCHECTO + ez + VERBO + atributo."
 ---
 
-En euskera estándard (*euskara batua*) i ha siet pronombres personals:
+En basco estándar (*euskara batua*) bi ha siet pronombres personals:
 
 | Pronombre | Quién | Verbo "izan" (NOR) |
 |---|---|---|
 | **ni** | yo | naiz |
-| **hi** | tú (informal/amán) | haiz |
-| **zu** | tú (estándard) | zara |
-| **hura** / **bera** | ell, ella | da |
+| **hi** | tú (informal/de confianza) | haiz |
+| **zu** | tú (estándar) | zara |
+| **hura** / **bera** | él, ella | da |
 | **gu** | nusatros, nusatras | gara |
 | **zuek** | vusatros, vusatras | zarete |
 | **haiek** | éls, ellas | dira |
 
-> No existe distinción de chenero: *hura* sirve ta él y ella; *haiek* ta éls y ellas. **Bera** ye una variant muito frequent de *hura* en a fabla cutiana.
+> No existe distinción de chenero: *hura* sirve pa él y ella; *haiek* pa éls y ellas. **Bera** ye una variant muito frecuent de *hura* en a fabla cutiana.
 
 ## Hi vs zu (important)
 
-En euskera i ha dos formas de "tú":
+En basco bi ha dos formas de "tú":
 
-- **zu** → tú estándard. Ye lo que s'emplega en clase, con desconoixius, con companyers de treballo, con tot o mundo en qualsequier rechistro neutro. **En A1 emplega siempre `zu`.**
-- **hi** → tú íntimo (*hitano*). Nomás entre amigos amans, familia, u en bells lugars como rechistro habitual. Tien la suya propia conchugación (`haiz`, `duk`/`dun` con marca de chenero de qui escuita). No la treballamos en A1.
+- **zu** → tú estándar. Ye lo que s'emplega en clase, con desconoixius, con companyers de treballo, con tot o mundo en cualsiquier rechistro neutro. **En A1 emplega siempre `zu`.**
+- **hi** → tú íntimo (*hitano*). Nomás entre amigos de confianza, familia, u en bells lugars como rechistro habitual. Tien la suya propia conchugación (`haiz`, `duk`/`dun` con marca de chenero de qui escuita). No la treballamos en A1.
 
-Si dandaliyas, **emplega `zu`** — funciona siempre.
+Si dandalias, **emplega `zu`** — funciona siempre.
 
 ## Negación
 
-Ta negar, anteposas **ez** a o verbo:
+Pa negar, anteposas **ez** a o verbo:
 
 - *Ni ez naiz Egoitz.* — Yo no soi Egoitz.
 - *Hau ez da nire kalea.* — Ista no ye la mía carrera.
@@ -93,5 +93,5 @@ Ta negar, anteposas **ez** a o verbo:
 - **Zu** irakaslea **zara**. — Tú yes mayestro/a.
 - **Hura** medikua **da**. — Él/ella ye medico.
 - **Gu** lagunak **gara**. — Nusatros somos amigos.
-- **Zuek** anaiak **zarete**. — Vusatros soz chermans.
+- **Zuek** anaiak **zarete**. — Vusatros soz chirmans.
 - **Haiek** umeak **dira**. — Éls son ninos.

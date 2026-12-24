@@ -5,7 +5,7 @@ code: 05-lagunekin-afaria
 unit: 12-restaurante
 level: a1
 order: 5
-title: Zena con amigos (lección integradora)
+title: Cena con amigos (lección integradora)
 estimatedMinutes: 12
 covers:
 - restaurant-vocab
@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-laf-mc1
   type: multiple-choice
-  prompt: ¿Cómo li proposas a un amigo "quieres venir a zenar?"
+  prompt: ¿Cómo li proposas a un amigo "quiers venir a cenar?"
   options:
   - Etorri nahi duzu afaltzera?
   - Afari bat duzu?
   - Afaria zara?
   - Afaltzen ari naiz
   answer: 0
-  explanation: '*Etorri nahi duzu...?* — "¿quieres venir...?". *Afaltzera* = "a zenar" (caso NORA con verbo).'
+  explanation: '*Etorri nahi duzu...?* — "¿quiers venir...?". *Afaltzera* = "a cenar" (caso NORA con verbo).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"D''alcuerdo, ¿a qué hora quedamos?" se diz…'
@@ -36,7 +36,7 @@ exercises:
   explanation: '*Ados* — d''alcuerdo. *Geratuko gara* — "quedaremos" (futuro de *geratu*).'
 - id: ex-laf-fb1
   type: fill-in-blank
-  prompt: '"No puedo, maitín tiengo treballo" = Ezin dut, bihar ___ dut.'
+  prompt: '"No puedo, manyana tiengo treballo" = Ezin dut, bihar ___ dut.'
   answers:
   - lana
   - Lana
@@ -52,7 +52,7 @@ exercises:
   type: flashcards
   cards:
   - eu: Etorri nahi duzu afaltzera?
-    es: ¿Quieres venir a zenar?
+    es: ¿Quiers venir a cenar?
   - eu: Bai, oso ongi
     es: Sí, perfecto
   - eu: Ezin dut
@@ -64,7 +64,7 @@ exercises:
   - eu: Erreserba egingo dut
     es: Feré a reserva
   - eu: Hasteko, niretzat...
-    es: Ta prencipiar, ta yo...
+    es: Pa prencipiar, pa yo...
   - eu: Zer iruditzen zaizu?
     es: ¿Qué te pareix?
   - eu: Topa!
@@ -72,31 +72,31 @@ exercises:
   - eu: On egin!
     es: ¡Buen proveito!
   - eu: Oso goxoa zegoen
-    es: Yera muy bueno
+    es: Yera muito bueno
   - eu: Hurrengora arte!
     es: ¡Dica a proxima!
 - id: ex-laf-mp
   type: match-pairs
   pairs:
   - eu: Hasteko
-    es: Ta prencipiar
+    es: Pa prencipiar
   - eu: Bigarrenerako
     es: De segundo
   - eu: Postrerako
     es: De postre
   - eu: Edateko
-    es: Ta beber
+    es: Pa beber
   - eu: Kontua, mesedez
     es: A cuenta, por favor
   - eu: On egin!
     es: ¡Buen proveito!
 ---
 
-Ya tiens todas as piezas: tipos de restaurant, menú, demandar, pagar. Imos a integrar-las en una zena con amigos: organizar a cita, demandar y zarrar a nueit.
+Ya tiens todas as piezas: tipos de restaurant, menú, demandar, pagar. Imos a integrar-las en una cena con amigos: organizar a cita, demandar y zarrar a nueit.
 
-## 1. Quedar ta zenar
+## 1. Quedar pa cenar
 
-> — *Aizue, ostiralean afaltzera joango gara?* — Escuita, imos a zenar o viernes?
+> — *Aizue, ostiralean afaltzera joango gara?* — Escuita, imos a cenar o viernes?
 >
 > — *Bai, ideia ona!* — ¡Sí, buena ideya!
 >
@@ -108,10 +108,10 @@ Ya tiens todas as piezas: tipos de restaurant, menú, demandar, pagar. Imos a in
 >
 > — *Ederki!* — ¡Perfecto!
 
-Frases ta excusar-se cuan no puez:
+Frases pa excusar-se cuan no puez:
 
 - **Ezin dut, beste plan bat dut.** — No puedo, tiengo unatro plan.
-- **Ezin dut, bihar lan egin behar dut.** — No puedo, maitín he de treballar.
+- **Ezin dut, bihar lan egin behar dut.** — No puedo, manyana he de treballar.
 - **Beste egun batean izan beharko du.** — Habrá d'estar unatro día.
 
 ## 2. Fer a reserva
@@ -155,9 +155,9 @@ Demandar, ya con todas as piezas:
 
 ## 4. Comentar a comida
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
-| *Oso goxoa zegoen!* | ¡Yera muy bueno! |
+| *Oso goxoa zegoen!* | ¡Yera muito bueno! |
 | *Hau betekada!* | ¡Qué fartalla! |
 | *Beste botila bat ardo, mesedez.* | Unatra botella de vin, por favor. |
 | *Postrerako, izozkia hartuko dut.* | De postre, preneré chelau. |
@@ -187,4 +187,4 @@ Demandar, ya con todas as piezas:
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Nota cultural:** a formula *On egin!* se fa servir tamién si pasas a o canto de chent que ye minchando en un puesto publico (terraza, frutería, cualsiquier puesto). Ye un chesto educau muy tipico que conviene sentir y tornar: a respuesta natural ye *Eskerrik asko!*.
+> **Nota cultural:** a formula *On egin!* se fa servir tamién si pasas a o canto de chent que ye minchando en un puesto publico (terraza, frutería, cualsiquier puesto). Ye un chesto educau muito tipico que conviene sentir y tornar: a respuesta natural ye *Eskerrik asko!*.

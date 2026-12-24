@@ -33,26 +33,26 @@ exercises:
   prompt: Yo voi = Ni ___.
   answers:
   - noa
-  explanation: A forma sintetica de "joan" ta "ni" (yo) ye "noa". Frecuent en preguntas como "Nora noa?" → "T'a on voi?".
+  explanation: A forma sintetica de "joan" pa "ni" (yo) ye "noa". Frecuent en preguntas como "Nora noa?" → "T'an voi?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu viens = Zu ___.
   answers:
   - zatoz
-  explanation: '"Zatoz" ye a forma sintetica d''"etorri" ta "zu".'
+  explanation: '"Zatoz" ye a forma sintetica d''"etorri" pa "zu".'
 - id: ex-mu-mc1
   type: multiple-choice
-  prompt: '"Nora zoaz?" quiere dicir…'
+  prompt: '"Nora zoaz?" quiere decir…'
   options:
-  - D'a on viens?
-  - T'a on vas?
+  - D'an viens?
+  - T'an vas?
   - An yes?
   - Por an andas?
   answer: 1
-  explanation: '"Nora" = t''a on; "zoaz" = vas (forma sintetica de "joan" ta "zu").'
+  explanation: '"Nora" = t''an; "zoaz" = vas (forma sintetica de "joan" pa "zu").'
 - id: ex-mu-mc2
   type: multiple-choice
-  prompt: '"Sartu" y o suyo oposau "irten" quieren dicir, respectivament:'
+  prompt: '"Sartu" y o suyo oposau "irten" quieren decir, respectivament:'
   options:
   - entrar / salir
   - puyar / baixar
@@ -121,7 +121,7 @@ Tres verbos basicos amaneixerán de contino: **joan** (ir), **etorri** (venir) y
 | zuek | **zoazte** | iz |
 | haiek | **doaz** | van |
 
-> A pregunta clau: ***Nora zoaz?*** — T'a on vas? La treballaremos en a lección 03.
+> A pregunta clau: ***Nora zoaz?*** — T'an vas? La treballaremos en a lección 03.
 
 ## Etorri — vinir
 
@@ -134,7 +134,7 @@ Tres verbos basicos amaneixerán de contino: **joan** (ir), **etorri** (venir) y
 | zuek | **zatozte** | veniz |
 | haiek | **datoz** | vienen |
 
-> A pregunta clau: ***Nondik zatoz?*** — D'a on viens? La treballaremos en a lección 04.
+> A pregunta clau: ***Nondik zatoz?*** — D'an viens? La treballaremos en a lección 04.
 
 ## Ibili — andar, mover-se
 
@@ -147,11 +147,11 @@ Tres verbos basicos amaneixerán de contino: **joan** (ir), **etorri** (venir) y
 | zuek | **zabiltzate** | andaz |
 | haiek | **dabiltza** | andan |
 
-> *Ibili* tamién sirve ta preguntar "qué andas fendo": **Zer zabiltza?** — Qué tal? / En qué andas? Ye muito frecuent como saludo entre personas que se conoixen.
+> *Ibili* tamién sirve pa preguntar "qué andas fendo": **Zer zabiltza?** — Qué tal? / En qué andas? Ye muito frecuent como saludo entre personas que se conoixen.
 
 ## Atros verbos de movimiento útils
 
-| Basco | Aragonés | Exemplo |
+| Basco | Aragonés | Eixemplo |
 |---|---|---|
 | *sartu* | dentrar | *Tabernan sartu naiz.* — He dentrau en a tabierna. |
 | *irten* | salir | *Etxetik irten naiz.* — He saliu de casa. |
@@ -165,9 +165,9 @@ En basco, a mayoría d'os verbos se conchugan con un **auxiliar**: *jan dut* (he
 
 ## Mini-conversación
 
-> — *Aupa, nora zoaz?* — Ola! T'a on vas?
+> — *Aupa, nora zoaz?* — Ola! T'an vas?
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Voi ta o banco. Y tu, d'a on viens?
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Voi ta o banco. Y tu, d'an viens?
 >
 > — *Lanetik **nator**.* — Viengo d'o treballo.
 >

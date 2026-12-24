@@ -17,21 +17,21 @@ exercises:
   prompt: '"Mesedez" significa…'
   options:
   - gracias
-  - per favor
+  - por favor
   - perdón
   - ola
   answer: 1
-  explanation: '*mesedez* ye "per favor". *Eskerrik asko* ye "gracias".'
+  explanation: '*mesedez* ye "por favor". *Eskerrik asko* ye "gracias".'
 - id: ex-tab-mc2
   type: multiple-choice
-  prompt: Quiers demandar un café. Quál ye a formula natural?
+  prompt: Quiers demandar un café. Cuál ye a formula natural?
   options:
   - Kafea bat
   - Kafe bat mesedez
   - Kafe nahi dut
   - Kafea da mesedez
   answer: 1
-  explanation: '*Kafe bat, mesedez* — "Un café, per favor". O substantivo pierde a `-a` en indo con *bat*.'
+  explanation: '*Kafe bat, mesedez* — "Un café, por favor". O substantivo pierde a `-a` cuan va con *bat*.'
 - id: ex-tab-fb1
   type: fill-in-blank
   prompt: '"Preneré un tallau" = Ebakia ___ ___.'
@@ -48,7 +48,7 @@ exercises:
   type: flashcards
   cards:
   - eu: mesedez
-    es: per favor
+    es: por favor
   - eu: eskerrik asko
     es: muitas gracias
   - eu: ez horregatik
@@ -58,13 +58,13 @@ exercises:
   - eu: Nahi duzu kafea?
     es: Quiers café?
   - eu: Kafe bat mesedez
-    es: Un café, per favor
+    es: Un café, por favor
   - eu: Hartuko dut...
     es: Preneré...
   - eu: Niretzat...
     es: Pa yo...
   - eu: Beste bat mesedez
-    es: Un atro, per favor
+    es: Un atro, por favor
   - eu: Aizu!
     es: Oye! (clamar a o cambrero)
   - eu: ona dago
@@ -75,7 +75,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: mesedez
-    es: per favor
+    es: por favor
   - eu: eskerrik asko
     es: muitas gracias
   - eu: ez horregatik
@@ -92,15 +92,15 @@ exercises:
     es: bueno
 ---
 
-Demandar en a tabierna ye una d'as cosas mas útils que sabrás decir en basco. A formula basica ye bien directa: nombre d'ixo que quiers + **bat** (un) + **mesedez** (per favor). Y ya ye.
+Demandar en a tabierna ye una d'as cosas mas útils que sabrás decir en basco. A formula basica ye bien directa: nombre d'ixo que quiers + **bat** (un) + **mesedez** (por favor). Y ya ye.
 
 ## A formula minima
 
-> *Kafe bat, mesedez.* — Un café, per favor.
+> *Kafe bat, mesedez.* — Un café, por favor.
 
 Ixo te resuelve o 80% d'as situacions. Para cuenta en dos cosas:
 
-1. O substantivo pierde a `-a` final quan va con **bat**: *kafea* → *kafe bat*. Si a `-a` ye parte d'a parola y no l'articlo (*gazta*, *tortilla*), se queda: *gazta bat*, *tortilla bat*.
+1. O substantivo pierde a `-a` final cuan va con **bat**: *kafea* → *kafe bat*. Si a `-a` ye parte d'a parola y no l'articlo (*gazta*, *tortilla*), se queda: *gazta bat*, *tortilla bat*.
 2. **mesedez** se mete a la fin, deseparau por una pausa.
 
 | Demandes | En basco |
@@ -118,38 +118,38 @@ Pa sonar un poquet mas natural y menos "robot", bi ha atras trazas igualment cor
 - **Hartuko dut...** — *Preneré...* (literal: "preneré"). Mui usau.
   - *Ebakia hartuko dut.* — Preneré un tallau.
   - *Garagardo bat hartuko dut.* — Preneré una cervesa.
-- **Niretzat...** — *Pa yo...* (quan soz demandando cuantas personas).
-  - *Niretzat kafe hutsa, mesedez.* — Pa yo un café solo, per favor.
+- **Niretzat...** — *Pa yo...* (cuan estaz demandando cuantas personas).
+  - *Niretzat kafe hutsa, mesedez.* — Pa yo un café solo, por favor.
 - **Nahi dut...** — *Quiero...* (mas directo, en bels contextos puede sonar brusco; millor *hartuko dut*).
 
 ## Ufrir y acceptar
 
-Quan belún t'ufre bella cosa:
+Cuan belún t'ufre bella cosa:
 
 - **Nahi duzu kafea?** — Quiers café?
-- **Bai, mesedez.** — Sí, per favor.
+- **Bai, mesedez.** — Sí, por favor.
 - **Ez, eskerrik asko.** — No, gracias.
 - **Beste bat?** — Un atro?
 - **Bai, beste bat hartuko dut.** — Sí, en preneré un atro.
 
 ## Clamar a o cambrero
 
-En basco o "oye / oiga" tipico pa clamar o ficacio ye **Aizu!** (informal y mui usau) u **Mesedez!** (un poquet mas formal):
+En basco o "oye / oiga" tipico pa clamar l'atención ye **Aizu!** (informal y mui usau) u **Mesedez!** (un poquet mas formal):
 
-> *Aizu, ebakia mesedez!* — Oye, un tallau per favor!
+> *Aizu, ebakia mesedez!* — Oye, un tallau por favor!
 
 ## Comentar y agradeixer
 
 - *Oso ona dago.* — Ye mui bueno.
 - *Goxoa da.* — Ye rico / sabroso.
 - *Eskerrik asko!* — Muitas gracias!
-- *Ez horregatik.* — De res.
+- *Ez horregatik.* — De nada.
 
 ## Mini-dialogo de tabierna
 
 > — *Kaixo! Zer nahi duzu?* — Ola, qué quiers?
 >
-> — *Kafesnea hartuko dut, mesedez.* — Preneré un café con leit, per favor.
+> — *Kafesnea hartuko dut, mesedez.* — Preneré un café con leit, por favor.
 >
 > — *Eta jateko? Ogitarteko bat?* — Y pa minchar? Un entropán?
 >

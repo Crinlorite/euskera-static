@@ -30,10 +30,10 @@ exercises:
   - bera
   - Hura
   - hura
-  explanation: '"Bera" u "hura" significan él/ella en euskera. "Bera" ye a forma mas usada en a fabla cotidiana.'
+  explanation: '"Bera" u "hura" significan él/ella en basco. "Bera" ye a forma mas usada en a fabla cotidiana.'
 - id: ex-10-03-mc2
   type: multiple-choice
-  prompt: '"Bera nire lankidea da" sinifica...'
+  prompt: '"Bera nire lankidea da" significa...'
   options:
   - Soi a suya companyera
   - Yes o mío companyer
@@ -45,15 +45,15 @@ exercises:
   type: match-pairs
   pairs:
   - eu: hau
-    es: este/a (cerca)
+    es: iste/a (amán)
   - eu: hori
-    es: ese/a (a media distancia)
+    es: ixe/a (a meya distancia)
   - eu: hura
     es: aquel/aquella
   - eu: bera
-    es: ell/ella
+    es: él/ella
   - eu: haiek
-    es: ells/ellas
+    es: éls/ellas
   - eu: Nor da hau?
     es: Qui ye iste/a?
 - id: ex-10-03-fc
@@ -83,7 +83,7 @@ Dica agora has aprendiu a charrar de tu (*Ni X naiz*) y d'o tuyo interlocutor (*
 
 ## Os demostrativos
 
-En euskera bi ha tres livels de cercanía con tres demostrativos. Os farás servir de contino pa presentar a belún.
+En basco bi ha tres livels de cercanía con tres demostrativos. Os farás servir de contino pa presentar a belún.
 
 | Demostrativo | Distancia | Aragonés |
 |---|---|---|
@@ -116,7 +116,7 @@ A formula basica ye:
 
 ## Hura y bera
 
-Cuan ya has presentau a belún, u cuan charras d'una persona que no ye debant, fas servir **hura** (forma estándard) u **bera** (forma cotidiana, muito mas frecuent).
+Cuan ya has presentau a belún, u cuan charras d'una persona que no ye devant, fas servir **hura** (forma estándard) u **bera** (forma cotidiana, muito mas frecuent).
 
 | Frase | Aragonés |
 |---|---|
@@ -124,7 +124,7 @@ Cuan ya has presentau a belún, u cuan charras d'una persona que no ye debant, f
 | *Bera nire bizilaguna da.* | Él/ella ye o mío/a vecín/a. |
 | *Bera medikua da.* | Él/ella ye medico/a. |
 
-> En euskera **no bi ha distinción de chenero** en os pronombres: *bera* sirve tanto pa "él" como pa "ella". Lo aclara o contexto u o nombre.
+> En basco **no bi ha distinción de chenero** en os pronombres: *bera* sirve tanto pa "él" como pa "ella". Lo aclara o contexto u o nombre.
 
 ## Combinando-lo tot
 
@@ -143,4 +143,4 @@ Igual que ya sabes con *izan*, a negación va antes d'o verbo:
 - *Hau **ez da** Egoitz.* — Iste no ye Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Él/ella no ye medico, ye mayestro/a.
 
-> **Truco:** pa no liar-te con l'orden, recuerda que en a negación **ez va siempre chusto debant d'o verbo conchugau**: *ez da*, *ez naiz*, *ez gara*.
+> **Truco:** pa no liar-te con l'orden, recuerda que en a negación **ez va siempre chusto devant d'o verbo conchugau**: *ez da*, *ez naiz*, *ez gara*.

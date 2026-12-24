@@ -23,12 +23,12 @@ exercises:
   - eu: fruta-denda
     es: frutería
   - eu: supermerkatua
-    es: supermercado
+    es: supermercau
   - eu: kutxazain automatikoa
     es: caixero automatico
 - id: ex-dendak-mc1
   type: multiple-choice
-  prompt: An compras pan?
+  prompt: An mercas pan?
   options:
   - Harategian
   - Okindegian
@@ -38,7 +38,7 @@ exercises:
   explanation: '"Okindegia" viene de *ogi* (pan); o sufixo *-degi* significa "puesto an bi ha…".'
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: Quieres mercar legatza (merluza). Ta qué botiga vas?
+  prompt: Quiers mercar legatza (merluza). Ta qué botiga vas?
   options:
   - Harategira
   - Okindegira
@@ -84,7 +84,7 @@ exercises:
     es: librería
 ---
 
-Quan vas a fer a compra en Euskal Herria, cada producto gosa tener a suya botiga especializada, sobretot en lugars e barrios. Aprender os nombres te aduya a mover-te y tamién a entender os cartels.
+Cuan vas a fer a compra en Euskal Herria, cada producto gosa tener a suya botiga especializada, sobretot en lugars y barrios. Aprender os nombres te aduya a mover-te y tamién a entender os cartels.
 
 ## Botigas de comida
 
@@ -107,7 +107,7 @@ Muitos nombres de botiga acaban en **-tegi** (u **-degi** dezaga de *n* u *l*, c
 - *arrain* (pescato) → **arrandegia** (pescatería)
 - *gozo* (doz) → **gozotegia** (pastelería)
 
-> Quan descubras o patrón *-tegi* / *-degi*, podrás reconoixer atras botigas anque no las haigas visto antes.
+> Cuan descubras o patrón *-tegi* / *-degi*, podrás reconoixer atras botigas anque no las haigas visto antes.
 
 ## Atros puestos útils
 

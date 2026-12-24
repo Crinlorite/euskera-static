@@ -20,7 +20,7 @@ exercises:
   - Tiengo fambre
   - Tiengo fredor
   answer: 0
-  explanation: '*Sukarra* ye a calentura. A estructura *X daukat* (tiengo X) sirve pa quasi cualsiquier simptoma.'
+  explanation: '*Sukarra* ye a calentura. A estructura *X daukat* (tiengo X) sirve pa cuasi cualsiquier simptoma.'
 - id: ex-a2-eg1-mc2
   type: multiple-choice
   prompt: En a consulta o medico te diz "Zer duzu?". Qué te ye preguntando?
@@ -51,7 +51,7 @@ exercises:
   - eu: eztula
     es: tos
   - eu: doministikua
-    es: ixorruto
+    es: estornudo
   - eu: marranta
     es: ronquera / catarro
   - eu: katarroa
@@ -84,7 +84,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: ospitalea
-    es: o hespital
+    es: l'hespital
   - eu: anbulatorioa
     es: o centro de salut
   - eu: medikua
@@ -114,13 +114,13 @@ En basco tienes cuantas formas frecuents:
 
 Como en l'A1, os simptomas se construyen con *eduki* (tener):
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Tiengo calentura | *Sukarra **daukat*** |
 | Tiengo tos | *Eztula **daukat*** |
 | Tiengo catarro | *Katarroa **daukat*** |
 | Tiengo gripe | *Gripea **daukat*** |
-| Soi amortiu/da | *Zorabiatuta nago* |
+| Soi mareau/da | *Zorabiatuta nago* |
 | Tiengo ansias | *Goragalea **daukat*** |
 
 ## Dolor: *mina*
@@ -129,7 +129,7 @@ O **dolor** ye un substantivo en basco (*mina*) y se combina con a parte d'o cue
 
 > **parte d'o cuerpo + -ko + mina + daukat**
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Me fa mal a cabeza | *Buruko mina daukat* |
 | Me fa mal o garganchón | *Eztarriko mina daukat* |
@@ -144,7 +144,7 @@ Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 
 ## En a consulta
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Qué te pasa? / Qué tienes? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Dende cuan? | *Noiztik?* |
@@ -155,13 +155,13 @@ Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 
 ## Profesionals y puestos
 
-| Puesto / Persona | Euskera |
+| Puesto / Persona | Basco |
 |---|---|
 | O centro de salut | *anbulatorioa* |
-| O hespital | *ospitalea* |
+| L'hespital | *ospitalea* |
 | Urchencias | *larrialdiak* |
 | O medico de cabecera | *familia-medikua* |
-| A enfermera | *erizaina* |
+| A infermera | *erizaina* |
 | O farmaceutico | *botikaria* |
 | A farmacia | *botika* / *farmazia* |
 | Cita previa | *aurretiazko hitzordua* |
@@ -178,4 +178,4 @@ Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Nota cultural:** en Euskal Herria *"botikaria"* (farmaceutico/a) contina estando, en muitos lugars chicoz, a primera consulta pa problemas leves: catarros, fizaduras, amportes. A farmacia funciona como filtro antes d'o medico de cabecera.
+> **Nota cultural:** en Euskal Herria *"botikaria"* (farmaceutico/a) contina estando, en muitos lugars chicoz, a primera consulta pa problemas leves: catarros, fizaduras, mareos. A farmacia funciona como filtro antes d'o medico de cabecera.

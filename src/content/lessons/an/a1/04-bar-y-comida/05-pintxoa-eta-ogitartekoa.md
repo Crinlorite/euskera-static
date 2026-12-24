@@ -18,7 +18,7 @@ exercises:
   options:
   - pintxo
   - bocadillo
-  - plato combinado
+  - plato combinau
   - postre
   answer: 1
   explanation: '*ogitartekoa* provién de *ogi* (pan) + *arte* (entre): "lo d''entre dos pans" — o bocadillo.'
@@ -31,10 +31,10 @@ exercises:
   - Tortilla pintxo bat
   - Pintxoa tortilla
   answer: 2
-  explanation: '"Pintxo bat" pierde la `-a` quan va con *bat*; o descriptor (*tortilla*) va debant.'
+  explanation: '"Pintxo bat" pierde la `-a` cuan va con *bat*; o descriptor (*tortilla*) va devant.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plato combinau" en euskera = ___ ___.'
+  prompt: '"Plato combinau" en basco = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu
@@ -66,7 +66,7 @@ exercises:
   pairs:
     - { eu: "pintxoa", es: "pincho" }
     - { eu: "ogitartekoa", es: "bocadillo" }
-    - { eu: "plater konbinatua", es: "plato combinado" }
+    - { eu: "plater konbinatua", es: "plato combinau" }
     - { eu: "errazioa", es: "ración" }
     - { eu: "txorizoa", es: "chorizo" }
     - { eu: "txistorra", es: "txistorra" }
@@ -74,11 +74,11 @@ exercises:
     - { eu: "tortilla", es: "tortilla" }
 ---
 
-A gran cultura d'o bar vasco chira arredol de tres formatos prencipals: o **pintxo** (chicot, de barra), o **ogitarteko** (bocadillo) y o **plater konbinatua** (plato combinau). Saber cómo demandar variants te permite minchar en qualsiquier puesto.
+A gran cultura d'o bar vasco chira arredol de tres formatos prencipals: o **pintxo** (chicot, de barra), l'**ogitarteko** (bocadillo) y o **plater konbinatua** (plato combinau). Saber cómo demandar variants te permite minchar en cualsiquier puesto.
 
 ## Os tres formatos
 
-| Euskera | Aragonés | Grandaria |
+| Basco | Aragonés | Grandaria |
 |---|---|---|
 | *pintxoa* | pincho / tapa | chicot, de barra |
 | *ogitartekoa* | bocadillo | mediano, en pan |
@@ -89,9 +89,9 @@ A gran cultura d'o bar vasco chira arredol de tres formatos prencipals: o **pint
 
 ## Replenos tipicos
 
-Istos son os replenos más habituals que vierás en una pizarra de bar:
+Istos son os replenos mas habituals que vierás en una pizarra de bar:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *tortilla* | tortilla (de trunfa) |
 | *txistorra* | txistorra |
@@ -104,14 +104,14 @@ Istos son os replenos más habituals que vierás en una pizarra de bar:
 
 ## Cómo combinar pa demandar
 
-A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que leva) va debant.
+A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que leva) va devant.
 
-- *Tortilla **pintxo bat**, mesedez.* — Un pincho de tortilla, per favor.
-- *Gazta **ogitartekoa**, mesedez.* — Un bocadillo de queso, per favor.
+- *Tortilla **pintxo bat**, mesedez.* — Un pincho de tortilla, por favor.
+- *Gazta **ogitartekoa**, mesedez.* — Un bocadillo de queso, por favor.
 - *Txistor **errazio bat** hartuko dugu.* — Prenderemos una ración de txistorra.
-- *Ogitarteko **mistoa**, mesedez.* — Un bocadillo misto, per favor.
+- *Ogitarteko **mistoa**, mesedez.* — Un bocadillo misto, por favor.
 
-> Quan demandas pa compartir, fas servir **dugu** ("tenemos / prenemos") u **hartuko dugu** ("prenderemos"). En grupo ye muito común demandar bellas racions pa toz.
+> Cuan demandas pa compartir, fas servir **dugu** ("tenemos / prenemos") u **hartuko dugu** ("prenderemos"). En grupo ye muito común demandar bellas racions pa toz.
 
 ## Variants y matices
 
@@ -121,7 +121,7 @@ A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que lev
 - **hotza** — fredo / **beroa** — calient:
   - *Ogitarteko beroa* — bocadillo calient (con plancha)
 - **eta...** — y... (pa adhibir):
-  - *Tortilla pintxoa **eta** ardo beltz bat* — un pincho de tortilla y un vin royo
+  - *Tortilla pintxoa **eta** ardo beltz bat* — un pincho de tortilla y un vin tinto
 
 ## Una mesa de cuadrilla
 
@@ -131,7 +131,7 @@ A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que lev
 >
 > — *Eta zuretzat?* — ¿Y pa tu?
 >
-> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo prenderé una ración de queso y un vin royo.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo prenderé una ración de queso y un vin tinto.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Yo, un plato combinau: uegos, chorizo y trunfas fritas.
 >

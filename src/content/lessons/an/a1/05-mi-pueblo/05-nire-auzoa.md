@@ -39,7 +39,7 @@ exercises:
   prompt: Vivo amán d'o centro = Erdigunetik gertu ___ naiz.
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "vivo" (yo). Recuerda que ta "vivir en" femos servir siempre "bizi".'
+  explanation: '"Bizi naiz" = "vivo" (yo). Recuerda que pa "vivir en" femos servir siempre "bizi".'
 - id: ex-na-fb2
   type: fill-in-blank
   prompt: En o mío lugar no bi ha hespital = Nire herrian ez dago ospitale___.
@@ -96,7 +96,7 @@ exercises:
   - eu: Zer dago auzoan?
     es: Qué bi ha en o barrio?
   - eu: Non dago euskaltegia?
-    es: An ye o euskaltegi?
+    es: An ye l'euskaltegi?
   - eu: Ba al dago tabernarik?
     es: Bi ha garra tabierna?
   - eu: erdigunea
@@ -105,7 +105,7 @@ exercises:
     es: una ciudat gran
 ---
 
-Ista lección aplega tot o d'a unidat: vocabulario de puestos, locativo `-(e)an`, posicions espacials (*aurrean*, *ondoan*…), y a distinción **existir / ubicar-se** (*badago* / *dago*). Quan remates, podrás describir o tuyo barrio u lugar con frases reals.
+Ista lección aplega tot o d'a unidat: vocabulario de puestos, locativo `-(e)an`, posicions espacials (*aurrean*, *ondoan*…), y a distinción **existir / ubicar-se** (*badago* / *dago*). Cuan remates, podrás describir o tuyo barrio u lugar con frases reals.
 
 ## O esquema d'una descripción
 
@@ -141,7 +141,7 @@ Una descripción tipica de barrio u lugar sigue ista orden:
 
 Traducción libre:
 
-> Vivo en Pamplona, en o barrio Txantrea. O barrio no ye guaire gran, pero ye tranquilo y poliu. En o barrio bi ha un supermercaú chico, dos tabiernas y una panadería. A escuela ye a o costau d'a plaza, y a biblioteca dezaga d'a escuela. O parque ye gran, y muit bueno ta os ninos. En o barrio no bi ha cine, pero ixo no ye un problema: o cine ye en o centro, y ye amán. A mía casa ye en o segundo piso, en una carrera tranquila.
+> Vivo en Pamplona, en o barrio Txantrea. O barrio no ye guaire gran, pero ye tranquilo y poliu. En o barrio bi ha un supermercau chico, dos tabiernas y una panadería. A escuela ye a o costau d'a plaza, y a biblioteca dezaga d'a escuela. O parque ye gran, y muit bueno pa os ninos. En o barrio no bi ha cine, pero ixo no ye un problema: o cine ye en o centro, y ye amán. A mía casa ye en o segundo piso, en una carrera tranquila.
 
 ## Preguntas que te ferán
 
@@ -163,4 +163,4 @@ Imachina que o tuyo companyero/a no conoixe o tuyo barrio. Describe:
 4. Qué tres cosas **no bi ha** (con *ez dago … rik*).
 5. An ye a tuya casa concretament (carrera, planta, a o costau de qué).
 
-> **Nota cultural:** muitos barrios y lugars bascos tienen como referencia o **frontoia** (frontón) y a **eliza** (ilesia), normalment un a o costau de l'atro y amán d'a plaza principal. Si o tuyo barrio tiene plaza, frontón u ilesia, ye a millor referencia ta orientar a belún.
+> **Nota cultural:** muitos barrios y lugars bascos tienen como referencia o **frontoia** (frontón) y a **eliza** (ilesia), normalment un a o costau de l'atro y amán d'a plaza principal. Si o tuyo barrio tiene plaza, frontón u ilesia, ye a millor referencia pa orientar a belún.

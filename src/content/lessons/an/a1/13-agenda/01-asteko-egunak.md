@@ -30,7 +30,7 @@ exercises:
   - fin de semana (sabado-domingo)
   - miércols
   answer: 2
-  explanation: '*Asteburua* — fin de semana, literal "a final d''a semana".'
+  explanation: '*Asteburua* — fin de semana, literal "o final d''a semana".'
 - id: ex-eg-fb1
   type: fill-in-blank
   prompt: "\"Voi a o polideportivo o luns\" = ___ kiroldegira noa."
@@ -53,7 +53,7 @@ exercises:
   - eu: asteazkena
     es: miércols
   - eu: osteguna
-    es: chueus
+    es: chueves
   - eu: ostirala
     es: viernes
   - eu: larunbata
@@ -74,9 +74,9 @@ exercises:
   type: match-pairs
   pairs:
   - eu: astelehena
-    es: lunes
+    es: luns
   - eu: asteartea
-    es: martes
+    es: martz
   - eu: asteazkena
     es: miércols
   - eu: osteguna
@@ -98,7 +98,7 @@ Antes de charrar de plans y achenda, repasamos os días d'a semana y aprendemos 
 | *astelehena* | luns | aste + lehen = "primer día d'a semana" |
 | *asteartea* | martz | aste + arte = "entre semana" |
 | *asteazkena* | miércols | aste + azken = "zaguer día d'a semana laboral" (hist.) |
-| *osteguna* | chueus | egun = día |
+| *osteguna* | chueves | egun = día |
 | *ostirala* | viernes | comparte a radiz *ortzi/osti-* (cielo) con *osteguna* |
 | *larunbata* | sabado | larun + bata |
 | *igandea* | domingo | día festivo historico |
@@ -132,7 +132,7 @@ Pa frecuencia regular:
 - *astero* — todas as semanas
 - *asteburuero* — todas as fins de semana
 
-## Día + actividat: exemplos
+## Día + actividat: eixemplos
 
 | Basco | Aragonés |
 |---|---|

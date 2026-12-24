@@ -19,7 +19,7 @@ exercises:
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = o padrón; *errolda-agiria* = o certificau d''empadronamiento. O paper más demandau d''o concello.'
+  explanation: '*Errolda* = o padrón; *errolda-agiria* = o certificau d''empadronamiento. O paper mas demandau d''o concello.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
@@ -27,12 +27,12 @@ exercises:
   - Puedes ir-ie sin cita
   - Cal demandar cita en a web
   - A web no funciona
-  - Te clamorán éls
+  - Te clamarán éls
   answer: 1
   explanation: '*Hitzordua* = a cita (hitz + ordu: "hora de parola") + *eskatu* = demandar. A frase d''o nuestro tiempo.'
 - id: ex-a2-ge2-mc3
   type: multiple-choice
-  prompt: Qué documento te demandarán cuasi seguro en qualsequier ventaneta?
+  prompt: Qué documento te demandarán cuasi seguro en cualsiquier ventaneta?
   options:
   - Aterkia
   - Bainujantzia
@@ -48,7 +48,7 @@ exercises:
   explanation: '*Hitzordua eskatu* = demandar cita. Tamién lo sentirás como *txanda eskatu* (demandar turno).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank
-  prompt: Qué papers he de trahier? = zer agiri ekarri behar ___?
+  prompt: Qué papers he de trayer? = zer agiri ekarri behar ___?
   answers:
   - ditut
   explanation: 'Plural (agiriak = cuantos papers) → NOR-NORK plural: behar **ditut**. O paperamen siempre ye en plural, por desgracia.'
@@ -100,11 +100,11 @@ exercises:
     es: Ye de baldes
 ---
 
-O chefe final d'a vida adulta: **o paperamen**. Respira: con diez parolas bien trigadas (*agiria, hitzordua, bete, epea…*) sobrevives a qualsequier ventaneta — en basco, amás, con una sonriseta d'o funcionario de regalo.
+O chefe final d'a vida adulta: **o paperamen**. Respira: con diez parolas bien trigadas (*agiria, hitzordua, bete, epea…*) sobrevives a cualsiquier ventaneta — en basco, amás, con una sonriseta d'o funcionario de regalo.
 
 ## O vocabulario d'o paperamen
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | O concello | *udaletxea* |
 | O padrón / empadronar-se | *errolda / erroldatu* |
@@ -122,7 +122,7 @@ O chefe final d'a vida adulta: **o paperamen**. Respira: con diez parolas bien t
 
 > ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Cal demandar cita antes, en a web u por telefono.
 >
-> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Tiengo cita pa hue, a las once, pa o padrón.
+> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Tiengo cita pa hue, a as once, pa o padrón.
 
 ## En a ventaneta
 
@@ -140,7 +140,7 @@ O chefe final d'a vida adulta: **o paperamen**. Respira: con diez parolas bien t
 
 ## Tres frases de supervivencia
 
-> ***Zer agiri ekarri behar ditut**?* — Qué documentos he de trahier?
+> ***Zer agiri ekarri behar ditut**?* — Qué documentos he de trayer?
 >
 > ***Noiz arte** daukat epea?* — Dica cuan tiengo de plazo?
 >

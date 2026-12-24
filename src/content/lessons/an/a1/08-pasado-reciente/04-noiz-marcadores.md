@@ -16,15 +16,15 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo arratsaldean" quiere decir…'
   options:
-  - maitín tardi
-  - ahier tardi
+  - manyana por a tardi
+  - ahiere tardi
   - ista tardi
   - agora mesmo
   answer: 1
-  explanation: '"Atzo" = ahier; "arratsaldean" = tardi. Combinaus: "ahier tardi".'
+  explanation: '"Atzo" = ahiere; "arratsaldean" = tardi. Combinaus: "ahiere tardi".'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: Quiers decir "Iste maitín he desayuno en casa". Cómo lo dices?
+  prompt: Quiers decir "Iste maitín he almorzau en casa". Cómo lo dices?
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
@@ -44,28 +44,28 @@ exercises:
   explanation: '"Askotan" = a sobén, muitas vegadas. "Behin" = una vegada (gosa acompanyar accions puntuals).'
 - id: ex-04-nm-fb1
   type: fill-in-blank
-  prompt: Pasau maitín = ___ (replena a parola).
+  prompt: Pasau manyana = ___ (replena a parola).
   answers:
   - etzi
   - Etzi
-  explanation: '"Etzi" = pasau maitín. A cadena temporal: atzo (ahier) → gaur (hue) → bihar (maitín) → etzi (pasau maitín).'
+  explanation: '"Etzi" = pasau manyana. A cadena temporal: atzo (ahiere) → gaur (hue) → bihar (manyana) → etzi (pasau manyana).'
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
   - eu: gaur
     es: hue
   - eu: atzo
-    es: ahier
+    es: ahiere
   - eu: bihar
     es: manyana
   - eu: etzi
     es: pasau manyana
   - eu: gaur goizean
-    es: iste maitino
+    es: iste maitín
   - eu: gaur arratsaldean
-    es: esta tarde
+    es: ista tardi
   - eu: atzo gauean
-    es: anit
+    es: anueit
   - eu: orain
     es: agora
   - eu: lehen
@@ -76,11 +76,11 @@ exercises:
   - eu: gaur
     es: hue
   - eu: atzo
-    es: ahier
+    es: ahiere
   - eu: bihar
-    es: maitín
+    es: manyana
   - eu: etzi
-    es: pasau maitín
+    es: pasau manyana
   - eu: orain
     es: agora
   - eu: lehen
@@ -90,17 +90,17 @@ exercises:
   - eu: gaur goizean
     es: iste maitín / hue de maitins
   - eu: gaur eguerdian
-    es: hue a meyo día
+    es: hue a meyodía
   - eu: gaur arratsaldean
     es: ista tardi
   - eu: gaur gauean
     es: ista nueit
   - eu: atzo goizean
-    es: ahier de maitins
+    es: ahiere de maitins
   - eu: atzo arratsaldean
-    es: ahier tardi
+    es: ahiere tardi
   - eu: atzo gauean
-    es: ahier nueit
+    es: anueit
   - eu: aste honetan
     es: ista semana
   - eu: behin
@@ -115,39 +115,39 @@ Pa contar bien o que ha pasau, precisas decir **cuan**. Ista lección te da os m
 
 ## Os marcadors basicos
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *gaur* | hue |
-| *atzo* | ahier |
-| *bihar* | maitín |
-| *etzi* | pasau maitín |
+| *atzo* | ahiere |
+| *bihar* | manyana |
+| *etzi* | pasau manyana |
 | *orain* | agora |
 | *oraintxe* | agora mesmo |
 | *lehen* | antes |
 | *gero* | dimpués |
 
-> Si t'has fixau, *atzo* (ahier) y *bihar* (maitín) son dos parolas tan curtas que s'aprenden d'un truco. *Etzi* (pasau maitín) ye una parola sola, mientres que en aragonés en fan falta dos — un chiquet present de l'euskera.
+> Si t'has fixau, *atzo* (ahiere) y *bihar* (manyana) son dos parolas tan curtas que s'aprenden d'un golpe. *Etzi* (pasau manyana) ye una parola sola, mientres que en aragonés en fan falta dos — un chiquet present d'o basco.
 
 ## Combinando con momentos d'o día
 
 Os marcadors se combinan con *goizean*, *arratsaldean*, *gauean* y companyía d'a unidat anterior. A formula ye: **marcador + parte d'o día**.
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *gaur goizean* | iste maitín / hue de maitins |
-| *gaur eguerdian* | hue a meyo día |
+| *gaur eguerdian* | hue a meyodía |
 | *gaur arratsaldean* | ista tardi |
 | *gaur gauean* | ista nueit |
-| *atzo goizean* | ahier de maitins |
-| *atzo arratsaldean* | ahier tardi |
-| *atzo gauean* | ahier nueit |
-| *bihar goizean* | maitín de maitins |
+| *atzo goizean* | ahiere de maitins |
+| *atzo arratsaldean* | ahiere tardi |
+| *atzo gauean* | anueit |
+| *bihar goizean* | manyana de maitins |
 
-> **Pare cuenta:** *gaur gauean* ye "ista nueit" (a nueit que tienes per debant u a que yes vivindo); *atzo gauean* ye "ahier nueit". L'euskera distingue muit clarament.
+> **Para cuenta:** *gaur gauean* ye "ista nueit" (a nueit que tienes por devant u a que yes vivindo); *atzo gauean* ye "anueit". O basco distingue muit clarament.
 
 ## Frecuencia y vegadas
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *behin* | una vegada |
 | *bi aldiz* | dos vegadas |
@@ -165,21 +165,21 @@ Os marcadors se combinan con *goizean*, *arratsaldean*, *gauean* y companyía d'
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — Ista tardi he estau con Mikel.
 >
-> *Gaur oso berandu esnatu naiz.* — Hue m'he espertato muit tardi.
+> *Gaur oso berandu esnatu naiz.* — Hue m'he dispertau muit tardi.
 >
-> *Gaur eguerdian etxean bazkaldu dut.* — Hue a meyo día he minchau en casa.
+> *Gaur eguerdian etxean bazkaldu dut.* — Hue a meyodía he minchau en casa.
 >
 > *Aste honetan bi aldiz egon naiz zinean.* — Ista semana he estau dos vegadas en o cine.
 
 ## L'orden d'a frase
 
-En euskera l'orden tipico d'una frase con marcador temporal ye:
+En basco l'orden tipico d'una frase con marcador temporal ye:
 
 > **CUAN + AON + QUÉ + VERBO**
 
-> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Iste maitín he estudiau euskera en o euskaltegi.
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Iste maitín he estudiau basco en l'euskaltegi.
 
-No ye a unica posibilidat — l'euskera permite mover os elementos pa emfatizar — pero si sigues iste orden no t'entivocas.
+No ye a unica posibilidat — o basco permite mover os elementos pa emfatizar — pero si sigues iste orden no t'entivocas.
 
 ## Mini-charrada
 

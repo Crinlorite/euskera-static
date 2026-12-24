@@ -89,11 +89,11 @@ exercises:
     es: Te clamo luego
 ---
 
-Parlar per telefono en un atro idioma imposa — no veyes a cara, no i hai chestos. Per ixo ista lección ye **pura formula feita**: frases fixas que funcionan siempre, dende a clamada formal a l'audio de WhatsApp.
+Charrar por telefono en un atro idioma imposa — no veyes a cara, no bi ha chestos. Por ixo ista lección ye **pura formula feita**: frases fixas que funcionan siempre, dende a clamada formal a l'audio de WhatsApp.
 
 ## Despenchar y preguntar
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Sí? Diga-me? | *Bai, esan?* |
 | Qui ye? | *Nor da?* |
@@ -114,31 +114,31 @@ Parlar per telefono en un atro idioma imposa — no veyes a cara, no i hai chest
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Para cuenta: *esan behar diot* (le he de dicir), *esango diot* (le diré), *deitzeko* (que me clame: os recaus que son una petición van con *-t(z)eko*; os que son una información, con *-la*, como *bilera bihar dela*) — o NOR-NORI-NORK d'a unidat 03 manando en o telefono. Clamar ye *deitu* + NORI: *deitu diot* (l'he clamau), *deituko dizut* (te clamaré).
+Para cuenta: *esan behar diot* (le he de decir), *esango diot* (le diré), *deitzeko* (que me clame: os recaus que son una petición van con *-t(z)eko*; os que son una información, con *-la*, como *bilera bihar dela*) — o NOR-NORI-NORK d'a unidat 03 manando en o telefono. Clamar ye *deitu* + NORI: *deitu diot* (l'he clamau), *deituko dizut* (te clamaré).
 
 ## Problemas tecnicos (os clasicos)
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Comunica | *Komunikatzen ari da* |
-| No i hai cobertura | *Estaldurarik ez dago* |
+| No bi ha cobertura | *Estaldurarik ez dago* |
 | M'he quedau sin batería | *Bateria gabe geratu naiz* |
 | Se siente mal | *Gaizki entzuten da* |
 | S'ha tallau | *Deia moztu da* |
 | Numero entivocau | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Desincusa, se siente mal. Soi en l'ascensor — te clamo luego!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdona, se siente mal. Soi en l'ascensor — te clamo luego!
 
 ## Mensaches (gaur egungo bizitza)
 
-> ***Mezu bat bidali dizut** WhatsAppez.* — T'he ninviau un mensache per WhatsApp.
+> ***Mezu bat bidali dizut** WhatsAppez.* — T'he ninviau un mensache por WhatsApp.
 >
 > ***Audioa entzun duzu**?* — Has escuitau l'audio?
 >
-> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — En cuenta de clamar, escribe, per favor: soi de reunión.
+> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — En cuenta de clamar, escribe, por favor: soi de reunión.
 
 ## O contestador / a locución
 
 > *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Ola! Agora no puedo pillar o telefono. Deixa un mensache dimpués d'o sinyal y te clamaré tan luego como pueda. ¡Gracias!
 
-*Lehenbailehen* = tan luego como pueda. Parola elegant que puya o tuyo livel percipiu dos puntos. 😄
+*Lehenbailehen* = tan luego como pueda. Parola elegant que puya o tuyo livel percibiu dos puntos. 😄

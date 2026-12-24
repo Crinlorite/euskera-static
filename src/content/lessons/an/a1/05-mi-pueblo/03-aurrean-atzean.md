@@ -16,7 +16,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: aurrean
-    es: debant
+    es: devant
   - eu: atzean
     es: dezaga
   - eu: ondoan
@@ -99,11 +99,11 @@ exercises:
     es: allí
 ---
 
-Una vegada sabes decir "ye en X", o siguient paso ye decir **án exactament**: encima, debaixo, a o canto, dezaga… En basco istas posicions se construyen siempre con o patrón **puesto de referencia + posición**.
+Una vegada sabes decir "ye en X", o siguient paso ye decir **an exactament**: encima, debaixo, a o canto, dezaga… En basco istas posicions se construyen siempre con o patrón **puesto de referencia + posición**.
 
 ## As posicions basicas
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *aurrean* | debán |
 | *atzean* | dezaga |
@@ -121,7 +121,7 @@ Una vegada sabes decir "ye en X", o siguient paso ye decir **án exactament**: e
 
 A formula basica ye **(referencia)-(r)en + posición**. A referencia prene o chenitivo `-(r)en` (o que val "d'o/de la" en aragonés):
 
-| Euskera | Aragonés (literal) |
+| Basco | Aragonés (literal) |
 |---|---|
 | **mahaiaren gainean** | encima d'a mesa (lit. "d'a mesa, encima") |
 | **etxearen aurrean** | debán d'a casa |
@@ -132,7 +132,7 @@ A formula basica ye **(referencia)-(r)en + posición**. A referencia prene o che
 
 Patrón: a referencia va primero, **dimpués** a posición. Ye exactament a o revés que en aragonés.
 
-## Exemplos completos
+## Eixemplos completos
 
 - **Liburua mahaiaren gainean dago.** — O libro ye encima d'a mesa.
 - **Katua aulkiaren azpian dago.** — O gato ye debaixo d'a siella.
@@ -144,19 +144,19 @@ Patrón: a referencia va primero, **dimpués** a posición. Ye exactament a o re
 
 Pa sinyalar de traza rapida bi ha tres adverbios — son **tres distancias**, as mesmas que en aragonés (*aquí / astí / allí*):
 
-| Euskera | Aragonés | Cuan |
+| Basco | Aragonés | Cuan |
 |---|---|---|
-| *hemen* | aquí | amán de qui parla |
+| *hemen* | aquí | amán de qui charra |
 | *hor* | astí | amán de qui escuita |
 | *han* | allí | luent d'os dos |
 
 > Istos tres adverbios se corresponden con os demostrativos *hau / hori / hura* y con as suyas formas locativas largas *honetan / horretan / hartan* ("en iste / en ixe / en aquel").
 
-Exemplos rapidos:
+Eixemplos rapidos:
 
 - **Hemen** taberna bat dago. — Aquí bi ha un bar.
 - **Hor** parkea dago. — Astí ye o parque.
-- **Han** dago euskaltegia. — O euskaltegi ye allí.
+- **Han** dago euskaltegia. — L'euskaltegi ye allí.
 
 ## Mini-conversación: chugar a l'amagatorio
 

@@ -43,7 +43,7 @@ exercises:
   prompt: 'Demandas "ensalada y peix". O cambrero confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
-  explanation: '*Arraina* — peix. *Bigarrenerako* — "ta o segundo (plato)".'
+  explanation: '*Arraina* — peix. *Bigarrenerako* — "pa o segundo (plato)".'
 - id: ex-menu-fc
   type: flashcards
   cards:
@@ -74,7 +74,7 @@ exercises:
   - eu: bakailaoa
     es: bacalau
   - eu: oilaskoa
-    es: pollastre
+    es: pollo
   - eu: txuleta
     es: chuleta
   - eu: izozkia
@@ -102,11 +102,11 @@ exercises:
 
 Saber leyer o menú t'ubre puertas. En a mayoría de jatetxeak veyerás a estructura clásica de tres partes: primero, segundo y postre.
 
-## As dos opcions ta minchar
+## As dos opcions pa minchar
 
-| Euskera | Aragonés | Cuan |
+| Basco | Aragonés | Cuan |
 |---|---|---|
-| *eguneko menua* | menú d'o día | preu fixo, opcions limitadas |
+| *eguneko menua* | menú d'o día | precio fixo, opcions limitadas |
 | *karta* | carta | a la carta, trigas librement |
 
 O cambrero gosa preguntar:
@@ -115,7 +115,7 @@ O cambrero gosa preguntar:
 
 ## As partes d'o menú
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *hasierakoak* | entrants / aperitivos |
 | *lehen platera* | primer plato |
@@ -142,7 +142,7 @@ Astí se deseparan entre **arrainak** (peixes) y **haragiak** (carnes):
 
 | Arrainak | Haragiak |
 |---|---|
-| *legatza* (merluza) | *oilaskoa* (pollastre) |
+| *legatza* (merluza) | *oilaskoa* (pollo) |
 | *bakailaoa* (bacalau) | *txuleta* (chuleta) |
 | *antxoak* (anchoas) | *xerra* (filet) |
 | *itsas zapoa* (rape) | *arkume txuletak* (chuletas de cordero) |
@@ -154,8 +154,8 @@ Postres clasicos en os jatetxeak bascos:
 - *flana* — flan
 - *izozkia* — chelau
 - *sagar tarta* — tarta de mazana
-- *mamia* — collada
-- *arroz-esnea* — roz con leit
+- *mamia* — cuallada
+- *arroz-esnea* — arroz con leit
 - *gazta eta intxaurrak* — queso con nueces
 
 ## Edariak (bebidas)
@@ -168,4 +168,4 @@ Postres clasicos en os jatetxeak bascos:
 - *ura* — augua
 - *kafea* — café
 
-> **Nota cultural:** **arroz-esnea, mamia y gazta-intxaurrak** son os tres postres más "d'o país". Si los veyes en a carta, ye buena sinyal de que yes en un puesto con cocina tradicional.
+> **Nota cultural:** **arroz-esnea, mamia y gazta-intxaurrak** son os tres postres mas "d'o país". Si los veyes en a carta, ye buena sinyal de que yes en un puesto con cocina tradicional.

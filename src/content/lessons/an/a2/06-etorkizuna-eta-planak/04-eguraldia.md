@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-et4-mc1
   type: multiple-choice
-  prompt: '"Euria ari du" quiere dicir…'
+  prompt: '"Euria ari du" quiere decir…'
   options:
   - Ye pleviendo
   - Va a plever
@@ -23,14 +23,14 @@ exercises:
   explanation: '*Ari du* con fenomenos meteorolochicos = ye pasando AGORA: euria ari du (pleve), elurra ari du (nieva).'
 - id: ex-a2-et4-mc2
   type: multiple-choice
-  prompt: 'A previsión diz: "Bihar eguzkia aterako da". Qué t''aspera maitín?'
+  prompt: 'A previsión diz: "Bihar eguzkia aterako da". Qué t''aspera manyana?'
   options:
   - Pluvia
   - Viento fuerte
   - Sol
   - Boira
   answer: 2
-  explanation: '*Eguzkia atera* = salir o sol; en futuro, *aterako da* — maitín ferá sol.'
+  explanation: '*Eguzkia atera* = salir o sol; en futuro, *aterako da* — manyana ferá sol.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
   prompt: Cómo preguntas a temperatura?
@@ -40,10 +40,10 @@ exercises:
   - Zenbat urte dituzu?
   - Zenbat gradu daude?
   answer: 3
-  explanation: '*Zenbat gradu daude?* = cuantos graus bi ha? As atras preguntan o pre, a hora y a edat.'
+  explanation: '*Zenbat gradu daude?* = cuantos graus bi ha? As atras preguntan o precio, a hora y a edat.'
 - id: ex-a2-et4-fb1
   type: fill-in-blank
-  prompt: Maitín pleverá = bihar euria ___ du.
+  prompt: Manyana pleverá = bihar euria ___ du.
   answers:
   - egingo
   explanation: 'A previsión fa servir *egin* en futuro: euria/elurra **egingo du**. Para cuenta: l''orache "fa" plebia en basco.'
@@ -51,7 +51,7 @@ exercises:
   type: fill-in-blank
   prompt: "Fa muita fredor = hotz handia ___ du."
   answers: ["egiten", "ari"]
-  explanation: "Os fenomenos con *egin* en present habitual: hotz/bero handia **egiten du** (fa muita fredor/calor). Ta \"agora mesmo\" tamién vale *ari*: hotz handia **ari du**."
+  explanation: "Os fenomenos con *egin* en present habitual: hotz/bero handia **egiten du** (fa muita fredor/calor). Pa \"agora mesmo\" tamién vale *ari*: hotz handia **ari du**."
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
@@ -104,7 +104,7 @@ exercises:
     es: Ye anublau
 ---
 
-En un país an que puede fer sol, plever y tornar a salir o sol en a mesma maitinada, **charrar de l'orache ye esporte nacional**. Y tiene premio doble: o vocabulario de l'*eguraldia* ye O terreno perfecto pa practicar o tuyo futuro recient aprendiu, porque a previsión se diz siempre en *geroaldia*.
+En un país an que puede fer sol, plever y tornar a salir o sol en o mesmo maitín, **charrar de l'orache ye esporte nacional**. Y tiene premio doble: o vocabulario de l'*eguraldia* ye O terreno perfecto pa practicar o tuyo futuro recient aprendiu, porque a previsión se diz siempre en *geroaldia*.
 
 ## O vocabulario basico
 
@@ -124,11 +124,11 @@ En un país an que puede fer sol, plever y tornar a salir o sol en a mesma maiti
 
 ## As tres construccions que lo mueven tot
 
-| Inte | Construcción | Exemplo |
+| Inte | Construcción | Eixemplo |
 |---|---|---|
 | **Agora mesmo** | fenomeno + ***ari du*** | *Euria **ari du**.* — Ye pleviendo. |
 | **En cheneral / hue** | fenomeno + ***egiten du*** | *Hotz handia **egiten du**.* — Fa muita fredor. |
-| **Previsión (futuro)** | fenomeno + ***egingo du*** | *Bihar euria **egingo du**.* — Maitín pleverá. |
+| **Previsión (futuro)** | fenomeno + ***egingo du*** | *Bihar euria **egingo du**.* — Manyana pleverá. |
 
 Atras piezas con o suyo propio verbo:
 
@@ -144,7 +144,7 @@ Atras piezas con o suyo propio verbo:
 
 > ***Zer eguraldi egiten du** zure herrian?* — Qué orache fa en o tuyo lugar?
 >
-> ***Zer dio iragarpenak** biharko?* — Qué diz a previsión pa maitín?
+> ***Zer dio iragarpenak** biharko?* — Qué diz a previsión pa manyana?
 >
 > ***Zenbat gradu daude** kanpoan?* — Cuantos graus bi ha difuera?
 
@@ -152,7 +152,7 @@ Atras piezas con o suyo propio verbo:
 
 > *«Gaur, goizean **lainoa** izango dugu kostaldean, baina eguerdirako **eguzkia aterako da**. Arratsaldean **hodeiak** iritsiko dira mendebaldetik eta gauean **euria egingo du**, batez ere Bizkaian. Tenperaturak **behera egingo du**: 22 gradutik 16ra. Bihar, **haizea ibiliko da** eta **zaparradak** izango ditugu han-hemenka.»*
 
-(Boira de maitins en a costa, sol a meyodía, nubles por o ponient, plebia de nueiz, baixada de temperatura, maitín aire y ruixazos isolaus — o clasico menú atlantico. 😄)
+(Boira de maitins en a costa, sol a meyodía, nubles por o ponient, plebia de nueiz, baixada de temperatura, manyana aire y ruixazos isolaus — o clasico menú atlantico. 😄)
 
 ## Dialogo: o plan pende d'o cielo
 

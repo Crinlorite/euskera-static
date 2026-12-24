@@ -20,17 +20,17 @@ exercises:
   - dut
   - daude
   answer: 1
-  explanation: '*nago* = "estó". O verbo *egon* tiene a suya propia conchugación, diferent d''*izan*.'
+  explanation: '*nago* = "estoi". O verbo *egon* tiene a suya propia conchugación, diferent d''*izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: "Quiers decir \"Estó cansada\". Cuál ye a forma natural?"
+  prompt: "Quiers decir \"Estoi cansada\". Cuál ye a forma natural?"
   options:
     - "Ni nekatuta naiz"
     - "Ni nekatuta nago"
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pa un estau pasacher (\"hue estó cansada\") fa servir *egon* + *nekatuta* (sin `-a` final). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* ye incorrecto."
+  explanation: "Pa un estau pasacher (\"hue estoi cansada\") fa servir *egon* + *nekatuta* (sin `-a` final). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* ye incorrecto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contenta)
@@ -47,7 +47,7 @@ exercises:
   type: flashcards
   cards:
   - eu: nago
-    es: estó
+    es: estoi
   - eu: zaude
     es: estás
   - eu: dago
@@ -101,13 +101,13 @@ exercises:
     es: tranquilo (agora)
 ---
 
-En basco bi ha dos verbos ta "ser" y "estar". Ya conoixes **izan** ("ser/estar" pa cualidaz). Agora toca **egon**, que se treslada como "estar" cuan charramos d'**estaus pasachers**: cómo está belún hue, agora mesmo, en iste inte.
+En basco bi ha dos verbos pa "ser" y "estar". Ya conoixes **izan** ("ser/estar" pa cualidaz). Agora toca **egon**, que se treslada como "estar" cuan charramos d'**estaus pasachers**: cómo está belún hue, agora mesmo, en iste inte.
 
 ## O paradigma d'egon
 
 | Pronombre | Egon | Aragonés |
 |---|---|---|
-| ni | **nago** | estó |
+| ni | **nago** | estoi |
 | hi | **hago** | estás (informal, no la femos servir en A1) |
 | zu | **zaude** | estás |
 | hura | **dago** | está |
@@ -115,14 +115,14 @@ En basco bi ha dos verbos ta "ser" y "estar". Ya conoixes **izan** ("ser/estar" 
 | zuek | **zaudete** | estaz |
 | haiek | **daude** | están |
 
-> Con istas formas ya puez contestar a *zer moduz?* con una frase entera: *ondo nago* ("estó bien"). Empecipian igual que as d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero a resta ye diferent.
+> Con istas formas ya puez contestar a *zer moduz?* con una frase entera: *ondo nago* ("estoi bien"). Empecipian igual que as d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero a resta ye diferent.
 
 ## Estaus tipicos: sin -a final
 
 A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** levan l'`-a` final. Compara:
 
 - **Izan** (cualidat estable): *Yo soi alegre* → *Ni alai**a** naiz.* (con `-a`)
-- **Egon** (estau pasacher): *Yo estó contenta hue* → *Ni pozik nago.* (sin `-a`)
+- **Egon** (estau pasacher): *Yo estoi contenta hue* → *Ni pozik nago.* (sin `-a`)
 
 | Estau | Aragonés |
 |---|---|
@@ -140,7 +140,7 @@ A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *nekatuta*, *la
 
 ## Frases tipicas
 
-- *Ni pozik **nago**.* — Estó contenta.
+- *Ni pozik **nago**.* — Estoi contenta.
 - *Maialen triste **dago**.* — Maialen está triste.
 - *Zu nekatuta **zaude**?* — ¿Estás cansau?
 - *Gu haserre **gaude**.* — Estamos enfadaus.
@@ -151,15 +151,15 @@ A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *nekatuta*, *la
 - **Nola zaude?** — Cómo estás?
 - **Zer moduz?** — Qué tal? (o mas coloquial)
 - **Ondo, eskerrik asko. Eta zu?** — Bien, gracias. Y tu?
-- **Nekatuta nago.** — Estó cansau.
-- **Pixka bat gaixorik nago.** — Estó un poquet malauto.
+- **Nekatuta nago.** — Estoi cansau.
+- **Pixka bat gaixorik nago.** — Estoi un poquet malauto.
 
 ## Egon tamién localiza
 
-Amás d'estaus, **egon** se fa servir pa decir **án** está belún u bella cosa:
+Amás d'estaus, **egon** se fa servir pa decir **an** está belún u bella cosa:
 
-- *Etxean nago.* — Estó en casa.
+- *Etxean nago.* — Estoi en casa.
 - *Maialen lanean dago.* — Maialen está en o treballo.
 - *Liburuak mahaian daude.* — Os libros están en a mesa.
 
-> Isto se solapa con *izan* de traza curiosa: *Ni ikaslea naiz* ("soi estudiant" = profesión, cualidat), pero *Ni ikastetxean nago* ("estó en a escuela" = ubicación). En a proxima lección lo veremos en contraste.
+> Isto se solapa con *izan* de traza curiosa: *Ni ikaslea naiz* ("soi estudiant" = profesión, cualidat), pero *Ni ikastetxean nago* ("estoi en a escuela" = ubicación). En a proxima lección lo veremos en contraste.

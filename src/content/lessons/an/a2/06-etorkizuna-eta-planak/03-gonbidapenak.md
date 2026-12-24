@@ -14,32 +14,32 @@ exercises:
   type: multiple-choice
   prompt: '"Nirekin afaldu nahi duzu?" ye una traza de…'
   options:
-  - Demandrar perdón
+  - Demandar perdón
   - Refusar un plan
   - Dar as gracias
   - Convidar a belún
   answer: 3
-  explanation: '*Nahi duzu…?* (¿quiers…?) + verbo ye o convite más directo: ¿quiers cenar con yo?'
+  explanation: '*Nahi duzu…?* (¿quiers…?) + verbo ye o convite mas directo: ¿quiers cenar con yo?'
 - id: ex-a2-et3-mc2
   type: multiple-choice
-  prompt: ¿Cuál d'istas respuestas ACCEPTA o plan?
+  prompt: ¿Cuál d'istas respuestas ACEPTA o plan?
   options:
   - Ezin dut, beste plan bat daukat
   - Ondo iruditzen zait!
   - Beste egun batean, mesedez
   - Ez zait batere gustatzen
   answer: 1
-  explanation: '*Ondo iruditzen zait* = me pareix bien. As atras refusan u apratan: no puedo / unatro día / no me fa goyo brenca.'
+  explanation: '*Ondo iruditzen zait* = me pareix bien. As atras refusan u aplazan: no puedo / unatro día / no me fa goyo brenca.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"¿Per qué no imos ta o mont?" (proposando un plan) = …'
+  prompt: '"¿Por qué no imos ta o mont?" (proposando un plan) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?
   - Nora joango gara?
   - Noiz etorriko zara menditik?
   answer: 0
-  explanation: '*Zergatik ez…?* + verbo en present ye a propuesta suau clasica, como l''aragonés «per qué no…?». As atras preguntan por o pasau, o destín u a tornada.'
+  explanation: '*Zergatik ez…?* + verbo en present ye a propuesta suau clasica, como l''aragonés «por qué no…?». As atras preguntan por o pasau, o destín u a tornada.'
 - id: ex-a2-et3-fb1
   type: fill-in-blank
   prompt: ¿Quedamos a as seis? = seietan ___ gara?
@@ -101,7 +101,7 @@ exercises:
     es: A cena la convido yo
 ---
 
-Saber o futuro ye bien, pero a vida social pide bella cosa más concreta: **convidar, proposar plans, quedar y responder** — que sí, que no, que unatro día. Ista lección ye puro musclo conversacional.
+Saber o futuro ye bien, pero a vida social pide bella cosa mas concreta: **convidar, proposar plans, quedar y responder** — que sí, que no, que unatro día. Ista lección ye puro musclo conversacional.
 
 ## Convidar y proposar
 
@@ -113,7 +113,7 @@ Saber o futuro ye bien, pero a vida social pide bella cosa más concreta: **conv
 | Te convido | ***Gonbidatzen zaitut*** |
 | Convido yo (pago yo) | ***Nire kontu*** |
 
-> **Truco:** a propuesta más natural entre amigos ye simplament o futuro en pregunta: *Kafe bat hartuko dugu?* (¿mos prenem un café?), *Mendira joango gara larunbatean?* (¿imos a o mont o sabado?).
+> **Truco:** a propuesta mas natural entre amigos ye simplament o futuro en pregunta: *Kafe bat hartuko dugu?* (¿mos prenem un café?), *Mendira joango gara larunbatean?* (¿imos a o mont o sabado?).
 
 ## Quedar: an y cuan
 
@@ -127,7 +127,7 @@ Saber o futuro ye bien, pero a vida social pide bella cosa más concreta: **conv
 
 *Geratu* y *gelditu* son intercambiables aquí; sentirás as dos seguntes a zona.
 
-## Acceptar
+## Aceptar
 
 > ***Ondo iruditzen zait!*** — ¡Me pareix bien!
 >
@@ -141,7 +141,7 @@ Saber o futuro ye bien, pero a vida social pide bella cosa más concreta: **conv
 
 > ***Ezin dut**, sentitzen dut. Lana daukat.* — No puedo, lo siento. Tiengo treballo.
 >
-> *Gaur ezin dut, baina **beste egun batean** bai?* — Hué no puedo, pero unatro día sí?
+> *Gaur ezin dut, baina **beste egun batean** bai?* — Hue no puedo, pero unatro día sí?
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gracias, pero tiengo unatro plan.
 
@@ -163,7 +163,7 @@ Saber o futuro ye bien, pero a vida social pide bella cosa más concreta: **conv
 
 ## Pa fixar
 
-Tres piezas y tienes qualsequier conversación de plans resolta:
+Tres piezas y tienes cualsiquier conversación de plans resolta:
 
 1. **Proposar**: *…nahi duzu?* / *Zergatik ez…?* / futuro en pregunta.
 2. **Concretar**: *Non? Zer ordutan? — X-etan, Y-n.*

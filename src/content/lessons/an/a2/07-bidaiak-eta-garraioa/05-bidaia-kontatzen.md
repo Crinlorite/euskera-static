@@ -15,14 +15,14 @@ exercises:
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" ye en…'
   options:
   - Futuro
-  - Presente habitual
+  - Present habitual
   - Pasau (contando un viache)
   - Imperativo
   answer: 2
-  explanation: '*Joan ginen* (fuemos) + *ikusi genuen* (viemos): pasau puntual — o tiempo de contar viaches. *Iaz* = l''any pasau.'
+  explanation: '*Joan ginen* (fuemos) + *ikusi genuen* (viemos): pasau puntual — o tiempo de contar viaches. *Iaz* = l''anyo pasau.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
-  prompt: Quál expresa lo que pasó DURANT o vuelo?
+  prompt: Cuál expresa lo que pasó DURANT o vuelo?
   options:
   - Hegazkina hartuko dugu
   - Hegazkinean lo egin nuen
@@ -50,7 +50,7 @@ exercises:
   - eu: oporrak
     es: as vacanzas
   - eu: iaz
-    es: l'any pasau
+    es: l'anyo pasau
   - eu: itzulera
     es: a tornada / o regreso
   - eu: oso ondo pasatu genuen
@@ -60,7 +60,7 @@ exercises:
   - eu: toki askotara joan ginen
     es: fuemos ta muitos puestos
   - eu: jende jatorra ezagutu genuen
-    es: conociemos chent maca
+    es: conociemos chent maixica
   - eu: galdu egin ginen
     es: nos perdiemos
   - eu: merezi izan zuen
@@ -77,7 +77,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joan zineten?
-    es: T'a on fuérez?
+    es: T'an fuérez?
   - eu: Norekin joan zinen?
     es: Con qui fués?
   - eu: Zer ikusi zenuten?
@@ -90,15 +90,15 @@ exercises:
     es: A proxima vegada con tu!
 ---
 
-Zierre d'a unidat viachera: a tornada. Porque un viache no remata en aterrizar — remata **quan lo cuentas**. Aquí metes a treballar TOT o pasau d'a unidat 02 con o vocabulario nuevo d'ista.
+Cierre d'a unidat viachera: a tornada. Porque un viache no remata en aterrizar — remata **cuan lo cuentas**. Aquí metes a treballar TOT o pasau d'a unidat 02 con o vocabulario nuevo d'ista.
 
 ## As preguntas que te ferán
 
 > ***Zer moduz** oporrak?* — Qué tal as vacanzas?
 >
-> ***Nora joan zineten**?* — T'a on fuérez?
+> ***Nora joan zineten**?* — T'an fuérez?
 >
-> ***Zenbat egun** egon zineten?* — Quántos días i estiéz?
+> ***Zenbat egun** egon zineten?* — Cuántos días i estiéz?
 >
 > ***Zer ikusi zenuten**?* — Qué viéz?
 >
@@ -106,7 +106,7 @@ Zierre d'a unidat viachera: a tornada. Porque un viache no remata en aterrizar �
 
 ## O relato: a estructura que funciona
 
-**Quán + an + qué faciéz + una anecdota + o veredicto.**
+**Cuán + an + qué faciéz + una anecdota + o veredicto.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
@@ -118,7 +118,7 @@ Para cuenta en a mezcla de tiempos, que ya controlas: *joan ginen* (puntual) + *
 |---|---|
 | Lo pasemos chenial | *Primeran pasatu genuen* |
 | Valió la pena | *Merezi izan zuen* |
-| Torraremos, seguro | *Itzuliko gara, seguru* |
+| Tornaremos, seguro | *Itzuliko gara, seguru* |
 | No me prestó brenca | *Ez zitzaidan batere gustatu* |
 | Masiada chent | *Jende gehiegi* |
 | A proxima vegada, con tu | *Hurrengoan, zurekin* |

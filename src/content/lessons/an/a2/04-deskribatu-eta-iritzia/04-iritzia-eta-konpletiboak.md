@@ -24,7 +24,7 @@ exercises:
   explanation: '*Uste dut + -ela* = "creigo que..." con verbo subordinau en -ela. *Da → dela*.'
 - id: ex-a2-de4-mc2
   type: multiple-choice
-  prompt: Cómo se diz "porque" como sufixo subordinant en euskera?
+  prompt: Cómo se diz "porque" como sufixo subordinant en basco?
   options:
   - zeren
   - beraz
@@ -73,7 +73,7 @@ exercises:
   - eu: Ez dut uste ona denik
     es: No creigo que sía bueno
   - eu: Etorri delako
-    es: Porque ha vinido
+    es: Porque ha veniu
   - eu: Egia delako
     es: Porque ye verdat
   - eu: Argi dago zaila dela
@@ -89,7 +89,7 @@ Pa A2 exprisar opinión ye una d'as **competencias clau**. Ista lección te da:
 
 ## Encetar una opinión
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Creigo que… | *Uste dut...* |
 | Me pareix que… | *Iruditzen zait...* |
@@ -103,11 +103,11 @@ Pa A2 exprisar opinión ye una d'as **competencias clau**. Ista lección te da:
 
 ## A completiva con -**ela**
 
-Quan a opinión introduce una atra frase, o verbo subordinau leva o sufixo **-(e)la** ("que…"). O cambio ye muito regular:
+Cuan a opinión introduce una atra frase, o verbo subordinau leva o sufixo **-(e)la** ("que…"). O cambio ye muito regular:
 
 | Sin sufixo | Con -ela | Aragonés |
 |---|---|---|
-| *da* | *dela* | que ye / que ye |
+| *da* | *dela* | que ye (ser / estar) |
 | *naiz* | *naizela* | que (yo) soi |
 | *zara* | *zarela* | que tu yes |
 | *du* | *duela* | que lo tien |
@@ -121,13 +121,13 @@ Quan a opinión introduce una atra frase, o verbo subordinau leva o sufixo **-(e
 >
 > *Badakit gauza zailak gertatu **direla**.* — Sé que han pasau cosas dificils.
 >
-> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Ye claro que parla millor en euskera.
+> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Ye claro que charra millor en basco.
 
 ## Negación d'opinión: -**enik**
 
-Quan dices "**no creigo que** + verbo", o sufixo d'o subordinau cambia a **-enik**:
+Cuan dices "**no creigo que** + verbo", o sufixo d'o subordinau cambia a **-enik**:
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | No creigo que sía bueno | *Ez dut uste ona **denik*** |
 | No creigo que viengan | *Ez dut uste etorriko **direnik*** |
@@ -139,7 +139,7 @@ Quan dices "**no creigo que** + verbo", o sufixo d'o subordinau cambia a **-enik
 
 Istas estructuras combinan adchectivo + *da* + frase con -ela:
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Ye claro que… | *Argi dago + -(e)la* |
 | Ye important que… | *Garrantzitsua da + -tzea* |
@@ -148,9 +148,9 @@ Istas estructuras combinan adchectivo + *da* + frase con -ela:
 | Ye lochico que… | *Logikoa da + -(e)la* |
 | Ye intresant… | *Interesgarria da + -tzea* |
 
-> *Argi dago ikasten ari **zarela**.* — Ye claro que yes estudiand.
+> *Argi dago ikasten ari **zarela**.* — Ye claro que yes estudiando.
 >
-> *Garrantzitsua da euskaraz **hitz egitea**.* — Ye important parlar en euskera.
+> *Garrantzitsua da euskaraz **hitz egitea**.* — Ye important charrar en basco.
 
 ## Causals: *-lako* y *zeren*
 
@@ -160,7 +160,7 @@ Pa exprisar **causa** ("porque"), tiens dos vías:
 
 > **verbo + -lako**
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Porque ha veniu | *Etorri **delako*** |
 | Porque tiengo fambre | *Goseak nagoelako* (o *gose naizelako*) |
@@ -173,7 +173,7 @@ Pa exprisar **causa** ("porque"), tiens dos vías:
 
 ### Conchunción *zeren* (a o principio d'a frase)
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Porque ye important | *…, **zeren** garrantzitsua baita* |
 | …, ya que ha veniu | *…, **zeren** etorri baita* |
@@ -192,7 +192,7 @@ Pa exprisar **causa** ("porque"), tiens dos vías:
 
 ## Estructuras útils en lista
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Pienso que ye important | *Garrantzitsua **dela** uste dut* |
 | Sé que tien razón | *Arrazoia **duela** badakit* |
@@ -205,9 +205,9 @@ Pa exprisar **causa** ("porque"), tiens dos vías:
 
 1. **No xublides a doble cara: -ela en afirmativo, -enik en negativo d'opinión.**
 2. **O sufixo -ela s'apega a o verbo conchugau**, no a o participio: *etorriko da → etorriko **dela***.
-3. **Si a opinión ye muit fuerte, en aragonés fas servir o subchuntivo**, en euskera no i hai diferencia tallant: *uste dut ondo dagoela* (creigo que ye bien) y *ez dut uste ondo dagoenik* (no creigo que sía bien) fan servir sufixos distintos pero no un "subchuntivo" formal.
+3. **Si a opinión ye muit fuerte, en aragonés fas servir o subchuntivo**, en basco no bi ha diferencia tallant: *uste dut ondo dagoela* (creigo que ye bien) y *ez dut uste ondo dagoenik* (no creigo que sía bien) fan servir sufixos distintos pero no un "subchuntivo" formal.
 
-> **Nota pedagochica:** a formula *Nire ustez + frase + -lako + frase* ye probablement a ferramienta d'A2 mas rentable pa opinar y argumentar. Exemplo modelo:
+> **Nota pedagochica:** a formula *Nire ustez + frase + -lako + frase* ye probablement a ferramienta d'A2 mas rentable pa opinar y argumentar. Eixemplo modelo:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
-> ("En a mía opinión, aprender euskera ye important porque ye a luenga d'o nuestro pueblo".)
+> ("En a mía opinión, aprender basco ye important porque ye a luenga d'o nuestro pueblo".)

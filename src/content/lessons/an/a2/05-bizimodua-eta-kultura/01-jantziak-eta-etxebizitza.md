@@ -25,15 +25,15 @@ exercises:
   type: multiple-choice
   prompt: Qué significa "neurri txikiagoa daukat"?
   options:
-  - Tiengo una mida más gran
-  - Tiengo una talla más chicota
+  - Tiengo una mida mas gran
+  - Tiengo una talla mas chicota
   - Necesito una talla
-  - Soi más chicot
+  - Soi mas chicot
   answer: 1
-  explanation: '*Neurri* = talla / mida. *Neurri txikiagoa* = una talla más chicota.'
+  explanation: '*Neurri* = talla / mida. *Neurri txikiagoa* = una talla mas chicota.'
 - id: ex-a2-bz1-fb1
   type: fill-in-blank
-  prompt: Necesito una talla más gran = ___ handiagoa behar dut.
+  prompt: Necesito una talla mas gran = ___ handiagoa behar dut.
   answers:
   - Neurri
   explanation: '*Neurri* = talla.'
@@ -50,8 +50,8 @@ exercises:
     - { eu: "txapela", es: "a boina" }
     - { eu: "kapela", es: "o sombrero" }
     - { eu: "neurria", es: "a talla / a mida" }
-    - { eu: "probatu", es: "embrecar-se" }
-    - { eu: "probagela", es: "l'embrecador" }
+    - { eu: "probatu", es: "prebar-se" }
+    - { eu: "probagela", es: "o prebador" }
     - { eu: "etxebizitza", es: "a vivienda" }
     - { eu: "pisua", es: "o piso" }
     - { eu: "alokairuan", es: "de loguero" }
@@ -79,7 +79,7 @@ exercises:
     es: abrigo
 ---
 
-En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechistros más concretos: **tallas, embrecador, complementos**, y a la **vivienda como espacio social** (loguero, propietario, barrio, chardín).
+En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechistros mas concretos: **tallas, prebador, complementos**, y a la **vivienda como espacio social** (loguero, propietario, barrio, chardín).
 
 ## Ropa: vocabulario A2
 
@@ -89,7 +89,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | | camiseta | *kamiseta* |
 | | polo | *poloa* |
 | Pantalons | pantalons | *galtzak* / *prakak* |
-| | vacanyos | *bakeroak* |
+| | vaqueros | *bakeroak* |
 | | mallas | *galtza estuak* |
 | Sayas y vestius | saya | *gona* |
 | | vestiu | *soineko* |
@@ -103,7 +103,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | | zapatiellas | *zapatilak* |
 | | sandalias | *sandaliak* |
 | Complementos | centurón | *gerrikoa* |
-| | corvata | *gorbata* |
+| | corbata | *gorbata* |
 | | bufanda | *bufanda / lepokoa* |
 | | guants | *eskularruak* |
 | | calcetins | *galtzerdiak* |
@@ -113,10 +113,10 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 
 | Aragonés | Basco |
 |---|---|
-| En tienes una talla más gran? | *Neurri **handiagorik** baduzu?* |
-| Una talla más chicota, per favor | *Neurri txikiago bat, mesedez* |
-| Me lo puedo embrecar? | *Proba dezaket?* |
-| L'embrecador | *Probagela* |
+| En tienes una talla mas gran? | *Neurri **handiagorik** baduzu?* |
+| Una talla mas chicota, por favor | *Neurri txikiago bat, mesedez* |
+| Me lo puedo prebar? | *Proba dezaket?* |
+| O prebador | *Probagela* |
 | Cuánto cuesta? | *Zenbat balio du?* |
 | Ye rebaxau | *Beherapenetan dago* |
 | Me lo levo | *Hartu egingo dut* |
@@ -187,7 +187,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | Ruidoso | *Zaratatsua* |
 | Centrico | *Erdialdean dago* |
 
-## Mini-texto: anucio de piso
+## Mini-texto: anuncio de piso
 
 > *Donostiako alde zaharrean **etxebizitza** berria **alokairuan**. Hiru logela, sukalde berriztatua, egongela zabala eta bi komun. **Terraza** txiki bat **lorategira** ematen duena. Eraikinak **igogailua** dauka, eta auzoa oso **lasaia eta argitsua** da. Hileko alokairua: 1.100 euro. **Fidantza**: bi hilabete. Interesatuek deitu **jabeari**.*
 

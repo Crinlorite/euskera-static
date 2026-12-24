@@ -15,11 +15,11 @@ exercises:
   prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" demanda…'
   options:
   - Una habitación individual sin almuerzo
-  - Una habitación doble con desayuno incluyiu
+  - Una habitación doble con almuerzo incluyiu
   - Dos habitacions individuals
-  - Una mesa ta dos con desayuno
+  - Una mesa pa dos con almuerzo
   answer: 1
-  explanation: '*Gela bikoitza* = habitación doble; *gosaria barne* = desayuno incluyiu. *Nahi nuke* = querese (a forma educada que ya conoixes).'
+  explanation: '*Gela bikoitza* = habitación doble; *gosaria barne* = almuerzo incluyiu. *Nahi nuke* = querese (a forma educada que ya conoixes).'
 - id: ex-a2-bi3-mc2
   type: multiple-choice
   prompt: An agafas a clau en plegar a l'hotel?
@@ -32,9 +32,9 @@ exercises:
   explanation: '*Harrera* = a recepción (de *hartu*, recibir). As atras: piscina, cocina y ascensor.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
-  prompt: "He feito una reserva ta dos nueiz = bi gautarako ___ egin dut."
+  prompt: "He feito una reserva pa dos nueiz = bi gautarako ___ egin dut."
   answers: ["erreserba"]
-  explanation: "*Erreserba egin* = fer una reserva. *Bi gautarako* = ta dos nueiz (destinativo: con *bi*, *gau* va en indefinito, *gau-tarako*)."
+  explanation: "*Erreserba egin* = fer una reserva. *Bi gautarako* = pa dos nueiz (destinativo: con *bi*, *gau* va en indefiniu, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: A qué hora cal dixar l'habitación? = zer ordutan utzi behar da ___?
@@ -63,9 +63,9 @@ exercises:
   - eu: giltza
     es: a clau
   - eu: gosaria barne
-    es: desayuno incluyiu
+    es: almuerzo incluyiu
   - eu: gau baterako
-    es: ta una nueit
+    es: pa una nueit
   - eu: bista ederra
     es: buenas vistas
   - eu: igogailua
@@ -82,7 +82,7 @@ exercises:
   - eu: Hemen duzu giltza
     es: Aquí tiene a clau
   - eu: Zer ordutan da gosaria?
-    es: A qué hora ye o desayuno?
+    es: A qué hora ye l'almuerzo?
   - eu: Bista ederra du gelak
     es: L'habitación tiene buenas vistas
   - eu: Wifia doan da
@@ -105,13 +105,13 @@ Ya sabes plegar; agora toca **dormir**. De l'hotel a la casa rural (*landetxea* 
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Ola, querese fer una reserva t'a proxima fin de semana.
 >
-> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Una habitación doble, ta dos nueiz, por favor.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Una habitación doble, pa dos nueiz, por favor.
 >
-> ***Gosaria barne** da?* — Ye incluyiu o desayuno?
+> ***Gosaria barne** da?* — Ye incluyiu l'almuerzo?
 >
-> ***Zenbat da gaua**?* — Quanto ye a nueit?
+> ***Zenbat da gaua**?* — Cuánto ye a nueit?
 
-A pieza gramatical d'a lección ye o **destinativo -rako / -etarako** (ta): *gau baterako* (ta una nueit), *astebururako* (t'o finde). Lo viés en A1 con *norentzat* (ta qui); isto ye o suyo primo ta tiempos y cosas.
+A pieza gramatical d'a lección ye o **destinativo -rako / -etarako** (pa): *gau baterako* (pa una nueit), *astebururako* (pa a fin de semana). Lo viés en A1 con *norentzat* (pa qui); isto ye o suyo primo pa tiempos y cosas.
 
 ## En a recepción
 
@@ -134,7 +134,7 @@ A pieza gramatical d'a lección ye o **destinativo -rako / -etarako** (ta): *gau
 | A qué hora cal dixar l'habitación? | *Zer ordutan utzi behar da gela?* |
 | Bi ha habitacions libres? | *Gelarik badago libre?* |
 | L'habitación tiene buenas vistas | *Gelak bista ederra du* |
-| Me puede dispertar a las 7? | *Zazpietan esnatuko nauzu, mesedez?* |
+| Me puede dispertar a as 7? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Tot perfecto, gracias | *Dena primeran, eskerrik asko* |
 
-> **Nota:** os *landetxeak* (agroturismos) son a choya d'o turismo basco: caserío, desayuno de lugar y silencio. Si en reservas un, plegarás dicindo *gela bikoitz bat nahi nuke* y saldrás dicindo *datorren urtean itzuliko gara*. 😄
+> **Nota:** os *landetxeak* (agroturismos) son a choya d'o turismo basco: caserío, almuerzo de lugar y silencio. Si en reservas un, plegarás dicindo *gela bikoitz bat nahi nuke* y saldrás dicindo *datorren urtean itzuliko gara*. 😄

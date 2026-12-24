@@ -64,7 +64,7 @@ exercises:
   - eu: aulkia
     es: cadiera
   - eu: besaulkia
-    es: siyón / butaca
+    es: sillón / butaca
   - eu: sofa
     es: sofá
   - eu: ohea
@@ -99,14 +99,14 @@ exercises:
     es: banyera
 ---
 
-Cada cambra tien o suyo moblache. A parola cheneral ta "mueble" ye **altzaria** (en plural *altzariak*). Anem a recorrer a casa por gelas.
+Cada cambra tien o suyo moblache. A parola cheneral pa "mueble" ye **altzaria** (en plural *altzariak*). Anem a recorrer a casa por gelas.
 
 ## Egongelan — En a sala
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *sofa* | sofá |
-| *besaulkia* | siyón / butaca |
+| *besaulkia* | sillón / butaca |
 | *mahaia* | mesa |
 | *aulkia* | cadiera |
 | *kuxina* | coixín |
@@ -116,7 +116,7 @@ Cada cambra tien o suyo moblache. A parola cheneral ta "mueble" ye **altzaria** 
 
 ## Logelan — En a cambra
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *ohea* | leito |
 | *gau-mahaia* | meseta de nueit |
@@ -127,7 +127,7 @@ Cada cambra tien o suyo moblache. A parola cheneral ta "mueble" ye **altzaria** 
 
 ## Sukaldean — En a cocina
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *hozkailua* | nevera |
 | *labea* | forno |
@@ -140,7 +140,7 @@ Cada cambra tien o suyo moblache. A parola cheneral ta "mueble" ye **altzaria** 
 
 ## Komunean — En o banyo
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *dutxa* | ducha |
 | *bainuontzia* | banyera |
@@ -157,4 +157,4 @@ Acuerda-te de lo que ya sabes de **ukan** (tener) y aplica-lo:
 - *Egongelan bi besaulki ditugu.* — En a sala tenemos dos butacas.
 - *Logelan ez dut posterrik.* — En a cambra no tiengo pósters. *(negación con `-rik`)*
 
-> **Nota:** *garbigailua* (lavadora) y *ontzi-garbigailua* (rentaplatos) comparten a radiz *garbi-* (limpiar). Ye un buen eixemplo de cómo o euskera construye parolas composadas muit transparents.
+> **Nota:** *garbigailua* (lavadora) y *ontzi-garbigailua* (rentaplatos) comparten a radiz *garbi-* (limpiar). Ye un buen eixemplo de cómo o basco construye parolas composadas muit transparents.

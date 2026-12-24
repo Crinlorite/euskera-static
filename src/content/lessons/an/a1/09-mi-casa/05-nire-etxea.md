@@ -120,7 +120,7 @@ Ista lección integra tot o d'o tema 9: as habitacions, os muebles, as fainas y 
 | *garestia* | cara |
 | *merkea* | barata |
 
-> Recuerda o patrón **NOLAKOA da?** ya visto en atras unidaz: a respuesta leva l'adchectivo + `-a` final + verbo *izan*. Ej.: *Nire etxea **handia da**.* — A mía casa ye gran.
+> Recuerda o patrón **NOLAKOA da?** ya visto en atras unidaz: a respuesta leva l'adchectivo + `-a` final + verbo *izan*. Eix.: *Nire etxea **handia da**.* — A mía casa ye gran.
 
 ## Un paragrafo modelo
 
@@ -137,7 +137,7 @@ Construye o tuyo propio paragrafo respondendo en ista orden:
 1. **Non bizi zara?** (An vives?) → *X-(e)n bizi naiz* con nombres de puesto (*Bilbon*, *Gasteizen*) u *X-(e)an bizi naiz* con nombres comuns (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Cómo ye?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Cuantas habitacions?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Qué i hai?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Qué bi ha?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 
@@ -153,4 +153,4 @@ Construye o tuyo propio paragrafo respondendo en ista orden:
 | *erdigunea* | centro (d'a ciudat) |
 | *aldiriak* | extrarradio / afueras |
 
-> **Consello:** quan parles d'a tuya casa en clase, no mires de traducir cada detalle. Queda-te con frases curtas y bien feitas. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* ye millor descripción que una frase larga plena d'errors.
+> **Consello:** cuan charres d'a tuya casa en clase, no mires de traducir cada detalle. Queda-te con frases curtas y bien feitas. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* ye millor descripción que una frase larga plena d'errors.

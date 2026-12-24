@@ -29,10 +29,10 @@ exercises:
   - Si tenese muitos diners, mercaría una casa
   - Si tenié muitos diners, merqué una casa
   answer: 2
-  explanation: 'Condicional irreal: *banu* (si yo lo tenese) + *erosiko nuke* (mercaríai).'
+  explanation: 'Condicional irreal: *banu* (si yo lo tenese) + *erosiko nuke* (mercaría).'
 - id: ex-a2-ad5-fb1
   type: fill-in-blank
-  prompt: Si pleve maitín, no i iré = Bihar euria egiten ___, ez naiz joango.
+  prompt: Si pleve manyana, no i iré = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
   explanation: 'Condicional reyal: *ba-* + auxiliar present (*ba-* + *du* = *badu*).'
@@ -58,9 +58,9 @@ exercises:
   - eu: balitz
     es: si fuese
   - eu: izango nintzateke
-    es: seríai (yo)
+    es: sería (yo)
   - eu: erosiko nuke
-    es: mercaríai (yo)
+    es: mercaría (yo)
   - eu: joango ginateke
     es: iríanos
   - eu: lukete
@@ -69,13 +69,13 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Bihar euria egiten badu
-    es: Si manyana plueve
+    es: Si manyana pleve
   - eu: Astia banu
     es: Si tenese tiempo
   - eu: Erosiko nuke
-    es: Lo mercaríai
+    es: Lo mercaría
   - eu: Joango nintzateke
-    es: Iríai
+    es: Iría
   - eu: Aberatsa banintz
     es: Si yo fuese rico
   - eu: Edukiko bagenu
@@ -84,16 +84,16 @@ exercises:
 
 O **condicional** (*baldintza*) en basco tiene cuantas formas. En A2 nos quedamos con as **dos mas útils**:
 
-1. **Condición reyal (esdevenidero probable):** *si pleve maitín, no i iré*.
+1. **Condición reyal (futuro probable):** *si pleve manyana, no i iré*.
 2. **Condición irreal (hipotesi):** *si tenese diners, mercaría una casa*.
 
 Ista lección ye una **introducción**: en tiens prou con reconoixer as formas y producir frases sencillas. A unidat B1 l'afundeix.
 
 ## Tipo 1: condición reyal — *ba-* + present
 
-Pa hipotesis sobre l'**esdevenidero probable** u present, o basco fa servir o prefixo **ba-** sobre l'auxiliar en present.
+Pa hipotesis sobre o **futuro probable** u present, o basco fa servir o prefixo **ba-** sobre l'auxiliar en present.
 
-> **ba- + present de l'auxiliar, ... + esdevenidero**
+> **ba- + present de l'auxiliar, ... + futuro**
 
 | Aragonés | Basco |
 |---|---|
@@ -111,14 +111,14 @@ Pa hipotesis sobre l'**esdevenidero probable** u present, o basco fa servir o pr
 | *da* | ye | **bada** (si ye) |
 | *gara* | somos | **bagara** (si somos) |
 | *dut* | yo lo | **badut** (si lo tiengo) |
-| *du* | lo (ell) | **badu** (si lo tiene) |
+| *du* | lo (él) | **badu** (si lo tiene) |
 | *dute* | lo (éls) | **badute** (si lo tienen) |
 
 > **¡Cudiau!** *Ba-* tiene tamién un uso afirmativo: *bai, badator* = "sí, viene". Ye o contexto o que lo desambigua: si a frase tiene una segunda parte ("...alavez..."), ye condicional.
 
 ## Tipo 2: condición irreal — *banintz / banu*
 
-Pa hipotesis irreals u bien poco probables ("si yo fuese...", "si tenese..."), o basco fa servir formas adedicadas:
+Pa hipotesis irreals u bien poco probables ("si yo fuese...", "si tenese..."), o basco fa servir formas dedicadas:
 
 ### Formas d'*izan* en condición irreal
 
@@ -141,11 +141,11 @@ Pa hipotesis irreals u bien poco probables ("si yo fuese...", "si tenese..."), o
 | guk | **bagenu** | si nusatros lo tenesemos |
 | haiek | **balute** | si éls lo tenesen |
 
-> **Memoriza primero istas seis**: *banintz, balitz, banu, balu, bagenu, balute*. Son as que amaneixen en qualsequier frase condicional irreal.
+> **Memoriza primero istas seis**: *banintz, balitz, banu, balu, bagenu, balute*. Son as que amaneixen en cualsiquier frase condicional irreal.
 
 ## A consecuencia: *-ko/-go + nuke / nintzateke*
 
-O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que l'esdevenidero) + auxiliar especial:
+O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que o futuro) + auxiliar especial:
 
 ### NOR-NORK condicional ("yo lo + ría")
 
@@ -153,7 +153,7 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que l
 |---|---|---|
 | nik | **nuke** | yo lo —ría |
 | zuk | **zenuke** | tú lo —rías |
-| hark | **luke** | ell lo —ría |
+| hark | **luke** | él lo —ría |
 | guk | **genuke** | lo —ríanos |
 | haiek | **lukete** | lo —rían |
 
@@ -163,7 +163,7 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que l
 |---|---|---|
 | ni | **nintzateke** | yo —ría |
 | zu | **zinateke** | tú —rías |
-| hura | **litzateke** | ell —ría / sería |
+| hura | **litzateke** | él —ría / sería |
 | gu | **ginateke** | —ríanos |
 | haiek | **lirateke** | —rían |
 
@@ -183,7 +183,7 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que l
 
 | Tipo | "si" | "alavez" |
 |---|---|---|
-| Reyal (esdevenidero probable) | *ba-* + present: *baduzu, bada* | esdevenidero: *-ko/-go + naiz/dut* (joango naiz, erosiko dut) |
+| Reyal (futuro probable) | *ba-* + present: *baduzu, bada* | futuro: *-ko/-go + naiz/dut* (joango naiz, erosiko dut) |
 | Irreal (hipotesi) | *ba-* + condicional: *banu, balitz* | condicional: *-ko/-go + nuke/nintzateke* |
 
 ## Eixemplos en contraste
@@ -198,10 +198,10 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que l
 | Querrías…? | *Nahi **zenuke**…?* |
 | Me faría goyo… | *Gustatuko **litzaidake**…* |
 | Sería poliu… | *Polita **litzateke**…* |
-| Iríai de buen implaz | *Gustura **joango nintzateke*** |
-| M'o pensaríai | *Pentsatuko **nuke*** |
+| Iría de buen implaz | *Gustura **joango nintzateke*** |
+| M'o pensaría | *Pentsatuko **nuke*** |
 
-## Mini-dialgo
+## Mini-dialogo
 
 > *— Olatz, **nahi zenuke** zinemara joan?*
 >
@@ -209,4 +209,4 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que l
 >
 > *— Lasai. Bihar **etortzen bazara**, sarrera bat **erosiko dizut**.*
 
-> **Nota pedagochica:** a *baldintza* ye un d'os puntos an A2 teubre a puerta a B1. En A2 oficial en ye prou con **reconoixer-la** y producir frases simples d'o tipo *banintz... -ko nuke*. A conchugación completa d'o condicional se treballa en B1.
+> **Nota pedagochica:** a *baldintza* ye un d'os puntos an A2 t'ubre a puerta a B1. En A2 oficial en ye prou con **reconoixer-la** y producir frases simples d'o tipo *banintz... -ko nuke*. A conchugación completa d'o condicional se treballa en B1.

@@ -82,7 +82,7 @@ exercises:
     - { eu: "ibilbide", es: "trayecto / itinerario" }
 ---
 
-Pa zarrar a unidat nos falta una pieza: **cómo te mueves**. En aragonés s'emplega "en + transporte" ("en coche", "en autobús"). En euskera s'emplega o sufixo **`-z`** (caso *instrumental*), que s'adhibe a o medio de transporte y, de traza sorprendent, tamién a la parola pa "piet".
+Pa zarrar a unidat nos falta una pieza: **cómo te mueves**. En aragonés s'emplega "en + transporte" ("en coche", "en autobús"). En basco s'emplega o sufixo **`-z`** (caso *instrumental*), que s'adhibe a o medio de transporte y, de traza sorprendent, tamién a la parola pa "piet".
 
 ## A pregunta
 
@@ -92,7 +92,7 @@ Pa zarrar a unidat nos falta una pieza: **cómo te mueves**. En aragonés s'empl
 | ***Zerez* zoaz?** | ¿Con qué (medio) vas? |
 | ***Nola* doa Iruñera?** | ¿Cómo va ta Pamplona? |
 
-As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye más cheneral; *zerez* implica directament "con qué medio".
+As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye mas cheneral; *zerez* implica directament "con qué medio".
 
 ## Os medios de transporte
 
@@ -123,11 +123,11 @@ As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye más chenera
 
 ## Combinando NONDIK + NORA + NOLA
 
-Una frase tipica de viache gosa tener tres piezas: **d'on + t'a on + cómo**.
+Una frase tipica de viache gosa tener tres piezas: **d'an + t'an + cómo**.
 
 - **Iruñetik Donostiara autobusez doa.** — Va de Pamplona ta Donostia en autobús.
 - **Bilbotik Madrilera trenez gatoz.** — Venimos de Bilbao ta Madrid en tren.
-- **Etxetik euskaltegira oinez noa.** — Voi de casa a o euskaltegi a piet.
+- **Etxetik euskaltegira oinez noa.** — Voi de casa a l'euskaltegi a piet.
 
 ## Mini-conversación
 
@@ -141,14 +141,14 @@ Una frase tipica de viache gosa tener tres piezas: **d'on + t'a on + cómo**.
 
 ## Sobre "oinez"
 
-A primera vista *oinez* pareixe un caso aparte ("con piet"), pero en realidat ye exactament o mesmo patrón que a resta: *oin* (piet) + *ez* (sufixo instrumental). O euskera trata "ir a piet" como cualsiquier atra traza de transporte: fendo servir o medio que te leva.
+A primera vista *oinez* pareixe un caso aparte ("con piet"), pero en realidat ye exactament o mesmo patrón que a resta: *oin* (piet) + *ez* (sufixo instrumental). O basco trata "ir a piet" como cualsiquier atra traza de transporte: fendo servir o medio que te leva.
 
 ## Repaso final d'o bloque NORA / NONDIK / NOLA
 
 | Pregunta | Sufixo | Pregunta-tipo | Respuesta-tipo |
 |---|---|---|---|
-| **Nora?** | -ra | T'a on? | *Bilbo**ra** noa.* |
-| **Nondik?** | -tik | D'on? | *Bilbo**tik** nator.* |
+| **Nora?** | -ra | T'an? | *Bilbo**ra** noa.* |
+| **Nondik?** | -tik | D'an? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | ¿Cómo? / ¿Con qué? | *Tren**ez** noa.* |
 
 > **Truco:** os tres sufixos chuntos forman cuasi cualsiquier frase de viache. Por eixemplo: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Imos de Bilbao ta Donostia en autobús, a visitar a un amigo." Si dominas istos tres sufixos + as formas sinteticas de *joan* y *etorri*, puedes fablar de cualsiquier desplazamiento d'o tuyo día a día.

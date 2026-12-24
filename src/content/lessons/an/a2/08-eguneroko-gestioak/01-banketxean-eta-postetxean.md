@@ -15,14 +15,14 @@ exercises:
   prompt: '"Dirua atera nahi dut" — qué quiers fer?'
   options:
   - Ingresar diners
-  - Demandiar un ampre
+  - Demandar un ampre
   - Ubrir una cuenta
   - Quitar diners
   answer: 3
   explanation: '*Dirua atera* = quitar diners (atera = quitar/salir). Ingresar ye *dirua sartu* — a parella de siempre.'
 - id: ex-a2-ge1-mc2
   type: multiple-choice
-  prompt: An compras siellos pa ninviar una carta?
+  prompt: An mercas siellos pa ninviar una carta?
   options:
   - Postetxean
   - Banketxean
@@ -78,7 +78,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Dirua atera
-    es: Sacar diners
+    es: Quitar diners
   - eu: Dirua sartu
     es: Ingresar diners
   - eu: Transferentzia egin
@@ -91,7 +91,7 @@ exercises:
     es: Signe aquí, por favor
 ---
 
-Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mundo remata en o banco u en correyos. Prencipiamos por astí — y veyerás cuánto A1 reciclas: numeros, pres, *nahi dut*, *behar dut*…
+Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mundo remata en o banco u en correyos. Prencipiamos por astí — y veyerás cuánto A1 reciclas: numeros, precios, *nahi dut*, *behar dut*…
 
 ## En o banco (banketxea)
 
@@ -112,7 +112,7 @@ Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mu
 >
 > *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — O caixero ye espatarrau; puede quitar diners adintro.
 
-*Hondatuta dago* = ye espatarrau. Palabra útil pa caixeros, maquinas de billez y guardaguas en Bilbau.
+*Hondatuta dago* = ye espatarrau. Palabra útil pa caixeros, maquinas de billez y paraugas en Bilbau.
 
 ## En correyos (postetxea)
 
@@ -123,7 +123,7 @@ Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mu
 | O siello | *zigilua* |
 | Ninviar / recibir | *bidali / jaso* |
 | Certificau | *ziurtatua* |
-| A bústia | *postontzia* |
+| O buzón | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Quiero ninviar este paquet ta Pamplona. Cuánto vale?
 >

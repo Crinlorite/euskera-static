@@ -22,7 +22,7 @@ exercises:
   explanation: '*Basurdea* = o chabalín (basa + urde, "tocín d''a selva"). Vaca, uella y gallina son d''o mas.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
-  prompt: '"Txakurra kalera atera behar dut" quiere dicir…'
+  prompt: '"Txakurra kalera atera behar dut" quiere decir…'
   options:
   - He de banyar a o can
   - He de sacar a o can a la carrera
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Kalera atera* = sacar a la carrera. O paseyo d''o can: rutina universal.'
 - id: ex-a2-na2-fb1
   type: fill-in-blank
-  prompt: En o mas i hai vacas y uellas = baserrian behiak eta ___ daude.
+  prompt: En o mas bi ha vacas y uellas = baserrian behiak eta ___ daude.
   answers:
   - ardiak
   explanation: '*Ardia* = a uella; en plural, ardiak. D''o rabanyo sale o famoso *ardi-gazta* (queso de uella).'
@@ -95,18 +95,18 @@ D'o paisache a os suyos habitants: **os animals** — os de casa, os d'o mas y o
 
 ## En casa
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | O can | *txakurra* |
 | O gato | *katua* |
 | O paixaro | *txoria* |
 | O peix | *arraina* |
 
-> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua — noski.* — O nuestro can tiene tres anyos y o gato once. O chefe, o gato — platero.
+> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua — noski.* — O nuestro can tiene tres anyos y o gato once. O chefe, o gato — claro.
 
 ## En o mas (baserria)
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | A vaca | *behia* |
 | A uella / o cordero | *ardia / arkumea* |
@@ -119,7 +119,7 @@ D'o paisache a os suyos habitants: **os animals** — os de casa, os d'o mas y o
 
 ## En a selva y o cielo
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | O chabalín | *basurdea* |
 | A rabosa | *azeria* |
@@ -131,7 +131,7 @@ D'o paisache a os suyos habitants: **os animals** — os de casa, os d'o mas y o
 
 > *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — En o mont viemos un chabalín — y o chabalín mirando-nos. ¡Toz quietos!
 >
-> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — En os Pireneus torna a haber-ie onsos: pocos, pero n'i hai.
+> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — En os Pireneus torna a haber-ie onsos: pocos, pero en bi ha.
 
 ## Charrar d'o tuyo animal
 
@@ -141,4 +141,4 @@ D'o paisache a os suyos habitants: **os animals** — os de casa, os d'o mas y o
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — O gato no fa cosa… y encara asinas, tot ye suyo. 😄
 
-> **Nota:** os animals pueblan l'euskera entero: *Otsoa aipatu eta otsoa atarian* (charrando d'o lupo, o lupo en a puerta = mentar a o ruín y se presenta), *azeria baino azkarragoa* (más espabilau que una rabosa)… Y muitos apellius: Otxoa (lupo), Artzak (onsos), Azeri… Os animals levan sieglos aquí, tamién en os nombres.
+> **Nota:** os animals pueblan o basco entero: *Otsoa aipatu eta otsoa atarian* (charrando d'o lupo, o lupo en a puerta = mentar a o ruín y se presenta), *azeria baino azkarragoa* (mas espabilau que una rabosa)… Y muitos apellius: Otxoa (lupo), Artzak (onsos), Azeri… Os animals levan sieglos aquí, tamién en os nombres.

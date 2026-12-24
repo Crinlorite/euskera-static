@@ -21,7 +21,7 @@ exercises:
     - "Mahai bi lagunak, mesedez"
     - "Bi lagun mahaian"
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"una mesa pa dos personas\". *-entzat* ye \"pa\"; con un numero debant o nombre va sin articlo (bi lagun + -entzat)."
+  explanation: "\"Mahai bat bi lagunentzat\" = \"una mesa pa dos personas\". *-entzat* ye \"pa\"; con un numero devant o nombre va sin articlo (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" significa…'
@@ -41,7 +41,7 @@ exercises:
   explanation: '*Noren?* — chenitivo interrogativo: "de qui?". *Noren izenean?* ye a formula estandar.'
 - id: ex-jat1-fb2
   type: fill-in-blank
-  prompt: '"Pa maitín per a nueit" = Bihar ___'
+  prompt: '"Pa manyana por a nueit" = Bihar ___'
   answers:
   - gauerako
   - Gauerako
@@ -76,14 +76,14 @@ exercises:
   - eu: Noren izenean?
     es: A nombre de qui?
   - eu: Bihar gauerako
-    es: Pa maitín per a nueit
+    es: Pa manyana por a nueit
 ---
 
 O primer trango en ir a un restaurant: dentrar, saludar, demandar mesa u confirmar a reserva. Aquí tiens as formulas basicas.
 
 ## Tipos de puestos an do minchar
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *jatetxea* | restaurant |
 | *erretegia* | parrilla / asador |
@@ -113,13 +113,13 @@ Frases útils:
 
 ## Fer una reserva
 
-Per telefono u presencial, bi ha un guión cuasi fixo:
+Por telefono u presencial, bi ha un guión cuasi fixo:
 
 > — *Egun on! "Kutixi" jatetxea al da?* — Ye o restaurant "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Sí. Qué deseya?
 >
-> — *Erreserba bat egin nahi dut, bihar gauerako.* — Quiero fer una reserva, pa maitín per a nueit.
+> — *Erreserba bat egin nahi dut, bihar gauerako.* — Quiero fer una reserva, pa manyana por a nueit.
 >
 > — *Zenbat lagunentzat?* — Pa cuantas personas?
 >

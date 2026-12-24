@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" se composa de "egon" (estar) + "gela" (sala) — a sala an s''está, o salón.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Adormimos en a ___ (en aragonés: dormitorio).'
+  prompt: 'Dormimos en a ___ (en aragonés: dormitorio).'
   answers:
   - logela
   explanation: '"Logela" = "lo" (suenio) + "gela" (sala).'
@@ -79,14 +79,14 @@ exercises:
   - eu: igogailua
     es: ascensor
   - eu: solairua
-    es: planta / piso (ran d'o edificio)
+    es: planta / piso (ran de l'edificio)
   - eu: Zenbat logela ditu?
-    es: Quántos dormitorios tiene?
+    es: Cuántos dormitorios tiene?
   - eu: Non dago sukaldea?
     es: An ye a cocina?
 ---
 
-Empecipiamos por o mas basico de qualsiquier vivienda: as **estancias**. A parola cheneral pa "sala / habitación" ye **gela**, y a mayor parte d'os nombres d'as estancias se construyen combinando una radiz con `-gela`.
+Empecipiamos por o mas basico de cualsiquier vivienda: as **estancias**. A parola cheneral pa "sala / habitación" ye **gela**, y a mayor parte d'os nombres d'as estancias se construyen combinando una radiz con `-gela`.
 
 ## Vocabulario base
 
@@ -130,8 +130,8 @@ Pa decir en qué planta vives:
 
 ## Preguntas útils
 
-- **Zenbat gela ditu zure etxeak?** — Quántas estancias tiene a tuya casa?
-- **Zenbat logela ditu?** — Quántos dormitorios tiene?
+- **Zenbat gela ditu zure etxeak?** — Cuántas estancias tiene a tuya casa?
+- **Zenbat logela ditu?** — Cuántos dormitorios tiene?
 - **Non dago sukaldea?** — An ye a cocina?
 - **Etxeak badu balkoirik?** — Tiene balcón a casa?
 

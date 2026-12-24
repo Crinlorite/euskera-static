@@ -44,11 +44,11 @@ exercises:
     es: Yo tamién bien
 ---
 
-Pa presentar-te en euskera basta con una fórmula muito simple: **Ni** (yo) + o tuyo nombre + **naiz** (soi).
+Pa presentar-te en basco basta con una fórmula muito simple: **Ni** (yo) + o tuyo nombre + **naiz** (soi).
 
 ## O patrón
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *Ni Egoitz naiz.* | Soi Egoitz. |
 | *Ni Maialen naiz.* | Soi Maialen. |
@@ -60,7 +60,7 @@ O verbo **izan** ("ser/estar") cambia seguntes la persona. Por agora memoriza no
 - *Zu* + **zara** → tu yes
 - *Hura* + **da** → él/ella ye
 
-> En euskera no bi ha chenero gramatical en o verbo: *Hura da* sirve igual pa "él ye" u "ella ye". L'aclara o contexto u o nombre.
+> En basco no bi ha chenero gramatical en o verbo: *Hura da* sirve igual pa "él ye" u "ella ye". L'aclara o contexto u o nombre.
 
 ## "¿Qué tal?"
 

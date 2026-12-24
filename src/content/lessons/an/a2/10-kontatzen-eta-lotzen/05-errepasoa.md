@@ -19,7 +19,7 @@ exercises:
   - Bihar mendira joango naiz lagunekin
   - Bihar mendira joaten ari nintzen
   answer: 2
-  explanation: 'Bihar (maitín) pide futuro: joango naiz. As atras mezclan marcadors y tiempos imposibles — a error clasica que l''A2 ya no perdona.'
+  explanation: 'Bihar (manyana) pide futuro: joango naiz. As atras mezclan marcadors y tiempos imposibles — a error clasica que l''A2 ya no perdona.'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
   prompt: REPASO · "Le he dau as claus a o vecín" = …
@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: Gaztetan + egunero + egiten nuen = imperfecto habitual. Hué-pasau recient / futuro / agora mesmo son as atras tres.
+  explanation: Gaztetan + egunero + egiten nuen = imperfecto habitual. Hue-pasau recient / futuro / agora mesmo son as atras tres.
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: REPASO · "No sé si o museu será ubierto" = …
@@ -61,7 +61,7 @@ exercises:
   prompt: REPASO · Hemos veniu a celebrar o tuyo cabo d'anyo = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
-  explanation: 'Movimiento (etorri) + finalidat = -tzera: ospatzera etorri gara. A lición d''ahier, a o servicio d''a fiesta.'
+  explanation: 'Movimiento (etorri) + finalidat = -tzera: ospatzera etorri gara. A lición d''ahiere, a o servicio d''a fiesta.'
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
@@ -72,13 +72,13 @@ exercises:
   - eu: hartu ohi dut
     es: goso pillar
   - eu: ez dakit non dagoen
-    es: no sé án ye
+    es: no sé an ye
   - eu: iritsi nintzenean
     es: cuan plegué
   - eu: bazkaldu ondoren
     es: dimpués de minchar
   - eu: ikasteko / ikastera
-    es: pa emparar / a emparar
+    es: pa aprender / a aprender
   - eu: handiegia
     es: masiau gran
   - eu: euria egingo du
@@ -106,7 +106,7 @@ exercises:
     es: B1 maila!
 ---
 
-Zaguera lición de l'A2. **No i hai gramatica nueva** — i hai bella cosa millor: a preba de que tot lo que has emparau funciona CHUNTO. Formato examen: leye, escuita a tuya voz interior en basco y responde. *Ea zer moduz!*
+Zaguera lición de l'A2. **No bi ha gramatica nueva** — bi ha bella cosa millor: a preba de que tot lo que has aprendiu funciona CHUNTO. Formato examen: leye, escuita a tuya voz interior en basco y responde. *Ea zer moduz!*
 
 ## O mapa d'o que ya ye tuyo
 

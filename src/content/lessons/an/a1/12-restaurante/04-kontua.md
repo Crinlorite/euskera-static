@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-kont-mc1
   type: multiple-choice
-  prompt: Cómo demandas la cuenta?
+  prompt: Cómo demandas a cuenta?
   options:
   - Eskerrik asko
   - Kontua, mesedez
   - Zer da hau?
   - Bukatu dut
   answer: 1
-  explanation: '*Kontua, mesedez* ye a formula universal ta demandar a cuenta.'
+  explanation: '*Kontua, mesedez* ye a formula universal pa demandar a cuenta.'
 - id: ex-kont-mc2
   type: multiple-choice
   prompt: '"Kobratuko al didazu?" significa…'
@@ -28,7 +28,7 @@ exercises:
   - Cuánto cuesta?
   - Me cobras?
   - Tiens cambio?
-  - Quiers más?
+  - Quiers mas?
   answer: 1
   explanation: '*Kobratu* — cobrar; *al* — particla de pregunta; *didazu* — "(tu) me/a yo". Forma cortés.'
 - id: ex-kont-fb1
@@ -40,7 +40,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"No tiengo cambio\" = Ez ___ kanbiorik."
   answers: ["daukat", "dut"]
-  explanation: "*Daukat* — \"tiengo\" (de *eduki*); tamién vale *dut*. Con negación + obchecto indefinito → *kanbio**rik***."
+  explanation: "*Daukat* — \"tiengo\" (de *eduki*); tamién vale *dut*. Con negación + obchecto indefiniu → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:
@@ -76,7 +76,7 @@ O final d'a chenta tien o suyo chicot guión: demandar a cuenta, pagar y despedi
 
 Tres maneras, todas correctas:
 
-| Euskera | Aragonés | Tono |
+| Basco | Aragonés | Tono |
 |---|---|---|
 | **Kontua, mesedez.** | A cuenta, por favor. | neutro, claro |
 | **Atera kontua, mesedez.** | Posa-me a cuenta, por favor. | neutro |
@@ -84,14 +84,14 @@ Tres maneras, todas correctas:
 
 `Kobratuko al didazu?` s'ascuita muito en bars y restaurants informals. *Al* ye una particla de pregunta y *didazu* ye "(tu a) yo" (NOR-NORI-NORK).
 
-## O pre total
+## O precio total
 
 - **Zenbat da dena?** — Cuánto ye tot?
-- **Hamabost euro eta hogei zentimo.** — Quinze euros con vint centimos.
+- **Hamabost euro eta hogei zentimo.** — Quince euros con vint centimos.
 
 ## Pagar
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *Txartelaz ordain dezaket?* | Puedo pagar con tarcheta? |
 | *Eskudirutan ordainduko dut.* | Pagaré en efectivo. |
@@ -106,7 +106,7 @@ Tres maneras, todas correctas:
 En Euskal Herria **a propina no ye obligatoria**. Lo habitual:
 
 - En bars y chentas informals: deixar as monedas sueltas d'o cambio (50 centimos a 1 euro).
-- En restaurants con cuenta más alta: 1-2 euros por persona si t'ha cuacau.
+- En restaurants con cuenta mas alta: 1-2 euros por persona si t'ha cuacau.
 - Nunca no fa falta o tipico 10% a l'estilo d'atros países.
 
 ## Despedir-se
@@ -129,4 +129,4 @@ En Euskal Herria **a propina no ye obligatoria**. Lo habitual:
 >
 > — *Zuri! Agur!*
 
-> **Nota cultural:** deixar a moneda d'o café como chicota propina a o camarero ye un chesto pro estendillau en bars vascos, sobre tot si te quedas una miqueta a charrar. No s'aspera, pero s'agradeixe.
+> **Nota cultural:** deixar a moneda d'o café como chicota propina a o cambrero ye un chesto pro estendillau en bars bascos, sobre tot si te quedas una miqueta a charrar. No s'aspera, pero s'agradeixe.

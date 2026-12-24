@@ -5,7 +5,7 @@ code: 02-zenbat-balio-du
 unit: 11-comprar
 level: a1
 order: 2
-title: Preguntar prezios (Zenbat balio du?)
+title: Preguntar precios (Zenbat balio du?)
 estimatedMinutes: 10
 covers:
 - prices
@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-prec-mc1
   type: multiple-choice
-  prompt: Cómo preguntas o prezio d'un producto?
+  prompt: Cómo preguntas o precio d'un producto?
   options:
   - Zer da hau?
   - Zenbat balio du?
@@ -31,7 +31,7 @@ exercises:
   - Pesa ueito kilos
   - Tiengo ueito euros
   answer: 0
-  explanation: '"X eurotan dago" — "ye a X euros" (prezio activo en a botiga).'
+  explanation: '"X eurotan dago" — "ye a X euros" (precio activo en a botiga).'
 - id: ex-prec-fb1
   type: fill-in-blank
   prompt: '"Cuánto ye?" (en pagar) en basco = ___ da?'
@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"O kilo ye a 5 euros\" = Kiloa bost ___ dago."
   answers: ["eurotan"]
-  explanation: "Pa prezios \"a X euros\" se fa servir o inesivo sin articlo, porque leva un numero debant: *eurotan* (\"en euros\")."
+  explanation: "Pa precios \"a X euros\" se fa servir o inesivo sin articlo, porque leva un numero devant: *eurotan* (\"en euros\")."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -75,7 +75,7 @@ exercises:
     es: cambeo (torna)
 ---
 
-Pa fer a compra cal saber preguntar o prezio y entender a respuesta. En basco bi ha dos preguntas basicas, seguntes si miras un producto en o mostrador u ya quiers pagar.
+Pa fer a compra cal saber preguntar o precio y entender a respuesta. En basco bi ha dos preguntas basicas, seguntes si miras un producto en o mostrador u ya quiers pagar.
 
 ## As dos preguntas clau
 
@@ -83,11 +83,11 @@ Pa fer a compra cal saber preguntar o prezio y entender a respuesta. En basco bi
 |---|---|---|
 | *Zenbat balio du?* | Cuánto vale? | mirando un producto concreto |
 | *Zenbat da?* | Cuánto ye? | a la fin, en pagar |
-| *Zenbatean dago kiloa?* | A cuánto ye o kilo? | preguntando o prezio por unidat |
+| *Zenbatean dago kiloa?* | A cuánto ye o kilo? | preguntando o precio por unidat |
 
 `Zenbat` significa "cuánto/cuántos". *Balio* ye "valer". *Du* ye a forma "tiene/fa" d'o verbo *ukan*.
 
-## Responder con o prezio
+## Responder con o precio
 
 Bi ha dos estructuras frecuents:
 
@@ -96,14 +96,14 @@ Bi ha dos estructuras frecuents:
 - **Kiloa X eurotan dago** — O kilo ye a X euros.
    - *Kiloa hamar eurotan dago.* → O kilo ye a 10 euros.
 
-> *Eurotan* ye "en euros" (inesivo sin articlo, por o numero que leva debant). En a fabla diaria tamién ye muito común sentir simplament "*Hamar euro*" sin verbo, igual que en aragonés.
+> *Eurotan* ye "en euros" (inesivo sin articlo, por o numero que leva devant). En a fabla diaria tamién ye muito común sentir simplament "*Hamar euro*" sin verbo, igual que en aragonés.
 
 ## Si lo ves caro u barato
 
 - **Garestia da** — Ye caro.
 - **Merkea da** — Ye barato.
-- **Hau garestia da!** — Ixo ye caro!
-- **Merkeak ere ez!** — Tampoc no son baratos! (literal: "ni baratos sisquiera")
+- **Hau garestia da!** — Isto ye caro!
+- **Merkeak ere ez!** — Tampoco no son baratos! (literal: "ni baratos sisquiera")
 
 ## Pagar y o cambeo
 

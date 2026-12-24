@@ -34,14 +34,14 @@ exercises:
   explanation: Os verbos sin obchecto (ir, venir, dispertar-se...) levan izan (naiz/zara/da). Os que tienen obchecto levan ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Quiers dicir "Maialen ha veniu tardi". ¿Cómo lo dices?
+  prompt: Quiers decir "Maialen ha veniu tardi". ¿Cómo lo dices?
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
   - Maialen berandu etorri du
   - Maialenek berandu etorri da
   answer: 1
-  explanation: '*Etorri* (venir) ye intransitivo: leva *izan*. "Era" → *da*. Sin -k en o sucheto. Resultau: *Maialen berandu etorri da*.'
+  explanation: '*Etorri* (venir) ye intransitivo: leva *izan*. "Ella" → *da*. Sin -k en o subchecto. Resultau: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
   prompt: M'he dispertau tardi = Berandu esnatu ___.
@@ -66,7 +66,7 @@ exercises:
   - eu: esnatu naiz
     es: m'he dispertau
   - eu: jaiki naiz
-    es: m'he debantau
+    es: m'he devantau
   - eu: dutxatu naiz
     es: m'he duchau
   - eu: jantzi naiz
@@ -93,13 +93,13 @@ exercises:
     es: he estau
 ---
 
-Os **verbos intransitivos** son os que **no levan obchecto**: dengún *dispierta bella cosa* o *va bella cosa* — uno simplement *se dispierta*, *va*, *vien*. En euskera, istos verbos emplegan l'auxiliar **izan** (naiz, zara, da…). En o pasau recient a formula ye:
+Os **verbos intransitivos** son os que **no levan obchecto**: dengún *dispierta bella cosa* o *va bella cosa* — uno simplement *se dispierta*, *va*, *vien*. En basco, istos verbos emplegan l'auxiliar **izan** (naiz, zara, da…). En o pasau recient a formula ye:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
 ## A distinción clau: NOR vs NOR-NORK
 
-Ista ye **a regla fundamental** de l'euskera y a dificultat prencipal d'ista unidat:
+Ista ye **a regla fundamental** d'o basco y a dificultat prencipal d'ista unidat:
 
 | Tipo | Leva obchecto | Auxiliar | Eixemplo |
 |---|---|---|---|
@@ -123,8 +123,8 @@ Ista ye **a regla fundamental** de l'euskera y a dificultat prencipal d'ista uni
 | *bueltatu* | **bueltatu naiz** | he tornau (variant) |
 | *iritsi* | **iritsi naiz** | he plegau |
 | *esnatu* | **esnatu naiz** | m'he dispertau |
-| *jaiki* | **jaiki naiz** | m'he debantau |
-| *altxatu* | **altxatu naiz** | m'he debantau |
+| *jaiki* | **jaiki naiz** | m'he devantau |
+| *altxatu* | **altxatu naiz** | m'he devantau |
 | *dutxatu* | **dutxatu naiz** | m'he duchau |
 | *jantzi* | **jantzi naiz** | m'he vestiu |
 | *oheratu* | **oheratu naiz** | m'he chitau |
@@ -154,18 +154,18 @@ Con *joan* (ir):
 | Intransitivo (NAIZ) | Transitivo (DUT) |
 |---|---|
 | *joan naiz* (he iu) | *eraman dut* (he levau) |
-| *etorri naiz* (he veniu) | *ekarri dut* (he traíto) |
+| *etorri naiz* (he veniu) | *ekarri dut* (he trayiu) |
 | *esnatu naiz* (m'he dispertau) | *esnatu dut umea* (he dispertau a o ninón) |
-| *jaiki naiz* (m'he debantau) | *jaso dut* (he replegau) |
+| *jaiki naiz* (m'he devantau) | *jaso dut* (he replegau) |
 
-> Bels verbos pueden ser intransitivos **o** transitivos seguntes o contexto: *esnatzen naiz* = me dispierto; *umea esnatu dut* = he dispertau a o ninón. En A1 centra-te en as parellas más comuns.
+> Bels verbos pueden ser intransitivos **o** transitivos seguntes o contexto: *esnatzen naiz* = me dispierto; *umea esnatu dut* = he dispertau a o ninón. En A1 centra-te en as parellas mas comuns.
 
 ## Frases tipicas
 
-- *Goizeko zazpietan esnatu naiz.* — M'he dispertau a las siet d'o maitín.
+- *Goizeko zazpietan esnatu naiz.* — M'he dispertau a as siet d'o maitín.
 - *Lanera autobusez joan naiz.* — He iu ta o treballo en autobús.
 - *Etxera oinez etorri naiz.* — He veniu ta casa a piet.
-- *Egoitz berandu jaiki da gaur.* — Egoitz s'ha debantau tardi hue.
+- *Egoitz berandu jaiki da gaur.* — Egoitz s'ha devantau tardi hue.
 - *Gu zinera joan gara.* — Nusatros hemos iu ta o cine.
 - *Haiek tabernan egon dira.* — Éls han estau en a taberna.
 
@@ -183,6 +183,6 @@ Con *joan* (ir):
 >
 > *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Fixa-te cómo cambia l'auxiliar entre verbos: *joan **naiz*** (intransitivo) vs *bazkaldu **dut*** (transitivo). Ye a coreografía constant de l'euskera.
+Fixa-te cómo cambia l'auxiliar entre verbos: *joan **naiz*** (intransitivo) vs *bazkaldu **dut*** (transitivo). Ye a coreografía constant d'o basco.
 
-> **Ta fixar a ideya:** memoriza en bloque "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ye o pelotón d'os **NAIZ**. Os demás (jan, edan, ikusi, hartu, egin, erosi…) cayen quasi toz en l'equipo **DUT**.
+> **Pa fixar a ideya:** memoriza en bloque "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ye o pelotón d'os **NAIZ**. Os demás (jan, edan, ikusi, hartu, egin, erosi…) cayen cuasi toz en l'equipo **DUT**.

@@ -14,24 +14,24 @@ covers:
 exercises:
 - id: ex-noiz-mc1
   type: multiple-choice
-  prompt: '"Maitín" en basco ye…'
+  prompt: '"Manyana" en basco ye…'
   options:
   - atzo
   - gaur
   - bihar
   - etzi
   answer: 2
-  explanation: '*Bihar* — maitín (o día siguient).'
+  explanation: '*Bihar* — manyana (o día siguient).'
 - id: ex-noiz-mc2
   type: multiple-choice
-  prompt: '"Pasau maitín" se diz…'
+  prompt: '"Pasau manyana" se diz…'
   options:
   - bihar
   - etzi
   - atzo
   - gaur
   answer: 1
-  explanation: '*Etzi* — pasau maitín. Ye una parola curta y muito útil.'
+  explanation: '*Etzi* — pasau manyana. Ye una parola curta y muito útil.'
 - id: ex-noiz-fb1
   type: fill-in-blank
   prompt: '"A semana que viene" = ___ astean.'
@@ -41,7 +41,7 @@ exercises:
   explanation: '*Datorren* — "o/a que viene" (literal: "que viene"). *Datorren astean* ye a forma estándard.'
 - id: ex-noiz-fb2
   type: fill-in-blank
-  prompt: '"Cuan viéns?" = ___ zatoz?'
+  prompt: '"Cuan viens?" = ___ zatoz?'
   answers:
   - Noiz
   - noiz
@@ -50,21 +50,21 @@ exercises:
   type: flashcards
   cards:
   - eu: atzo
-    es: ahier
+    es: ahiere
   - eu: gaur
     es: hue
   - eu: bihar
-    es: maitín
+    es: manyana
   - eu: etzi
-    es: pasau maitín
+    es: pasau manyana
   - eu: datorren astean
     es: a semana que viene
   - eu: datorren astelehenean
-    es: o lunes que viene
+    es: o luns que viene
   - eu: datorren urtean
     es: l'anyo que viene
   - eu: asteburuan
-    es: a cabo de semana
+    es: a fin de semana
   - eu: aste honetan
     es: ista semana
   - eu: orain
@@ -79,7 +79,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: atzo
-    es: ahier
+    es: ahiere
   - eu: gaur
     es: hue
   - eu: bihar
@@ -96,24 +96,24 @@ Pa charrar de plans cal dominar os marcadors temporals. Aquí tiens os de l'eixe
 
 ## L'eixe basico
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
-| *atzo* | ahier |
+| *atzo* | ahiere |
 | *gaur* | hue |
-| *bihar* | maitín |
-| *etzi* | pasau maitín |
-| *etzidamu* | "oatro pasau maitín" (poco emplegau) |
+| *bihar* | manyana |
+| *etzi* | pasau manyana |
+| *etzidamu* | "l'atro pasau manyana" (poco emplegau) |
 
-Tres parolas curtas (*atzo, gaur, bihar*) y *etzi* — con ixo resuelves cuasi qualsequier conversa cotidiana sobre datas.
+Tres parolas curtas (*atzo, gaur, bihar*) y *etzi* — con ixo resuelves cuasi cualsiquier conversa cotidiana sobre datas.
 
 ## `Datorren` (que viene)
 
 Pa charrar de "a semana que viene", "o mes que viene" s'emplega **datorren** + nombre:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *datorren astean* | a semana que viene |
-| *datorren astelehenean* | o lunes que viene |
+| *datorren astelehenean* | o luns que viene |
 | *datorren hilean* | o mes que viene |
 | *datorren urtean* | l'anyo que viene |
 
@@ -121,25 +121,25 @@ Pa charrar de "a semana que viene", "o mes que viene" s'emplega **datorren** + n
 
 ## "Iste/ista" — `hau` / `honetan`
 
-Pa "ista semana", "ista cabo de semana":
+Pa "ista semana", "ista fin de semana":
 
 - *aste honetan* — ista semana
-- *asteburu honetan* — ista cabo de semana
+- *asteburu honetan* — ista fin de semana
 - *hilabete honetan* — iste mes
 
 ## Atros marcadors clau
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *orain* | agora |
 | *gero* | dimpués |
 | *lehen* | antes |
 | *gaur goizean* | iste maitín |
-| *gaur arratsaldean* | ista tarde |
+| *gaur arratsaldean* | ista tardi |
 | *gaur gauean* | ista nueit |
-| *bihar goizean* | maitín por o maitín |
+| *bihar goizean* | manyana por o maitín |
 
-> *Goiza* = maitín (part d'o día). *Bihar* = maitín (o día siguient). Son dos parolas distintas, no las confundas!
+> *Goiza* = maitín (part d'o día). *Bihar* = manyana (o día siguient). Igual que en aragonés, son dos parolas distintas!
 
 ## Fer preguntas sobre o tiempo
 
@@ -147,11 +147,11 @@ Pa "ista semana", "ista cabo de semana":
 - **Noiz etorriko zara?** — Cuan vendrás?
 - **Noiz egingo dugu afaria?** — Cuan faremos a cena?
 
-## Exemplos en contexto
+## Eixemplos en contexto
 
-- *Bihar mendira joango naiz.* — Maitín iré a o mont.
-- *Etzi euskara klasea dut.* — Pasau maitín tiengo clase de basco.
+- *Bihar mendira joango naiz.* — Manyana iré a o mont.
+- *Etzi euskara klasea dut.* — Pasau manyana tiengo clase de basco.
 - *Datorren astean lan asko izango dut.* — A semana que viene tendré muito treballo.
-- *Asteburu honetan ez dut planik.* — Ista cabo de semana no tiengo plan.
+- *Asteburu honetan ez dut planik.* — Ista fin de semana no tiengo plan.
 
-> **Nota cultural:** en basco "maitín" como momento d'o día ye *goiza* y "maitín" como día siguient ye *bihar*. A frase *bihar goizean* ("maitín por o maitín") achunta os dos. En as primeras conversas ye muito frecuent fallar en iste matiz, asinas que conviene fixar-lo dende o prencipio.
+> **Nota cultural:** en basco o momento d'o día ye *goiza* ("maitín") y o día siguient ye *bihar* ("manyana"). A frase *bihar goizean* ("manyana por o maitín") achunta os dos. En as primeras conversas ye muito frecuent fallar en iste matiz, asinas que conviene fixar-lo dende o prencipio.

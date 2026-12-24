@@ -54,11 +54,11 @@ exercises:
   - eu: ile beltza
     es: pelo negro
   - eu: ile horia
-    es: pelo royo
+    es: pelo rubio
   - eu: ile zuria
     es: pelo blanco/cano
   - eu: ile gorria
-    es: pelo peliroyo
+    es: pelo pelirroyo
   - eu: ile motza
     es: pelo curto
   - eu: ile luzea
@@ -91,7 +91,7 @@ exercises:
   - eu: ile beltza
     es: pelo negro
   - eu: ile horia
-    es: pelo royo
+    es: pelo rubio
   - eu: ile motza
     es: pelo curto
   - eu: ile luzea
@@ -112,12 +112,12 @@ Pa describir o pelo y os uellos en basco no se fa servir **izan** ("ser"), sino 
 
 A parola pa "pelo" ye **ile** (con articlo: *ilea*). Os adchectivos van dezaga, y solo o zaguer leva a marca `-a`:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *ile beltza* | pelo negro |
-| *ile horia* | pelo royo |
+| *ile horia* | pelo rubio |
 | *ile zuria* | pelo blanco / cano |
-| *ile gorria* | pelo peliroyo |
+| *ile gorria* | pelo pelirroyo |
 | *ile urdina* | pelo griso |
 | *ile motza* | pelo curto |
 | *ile luzea* | pelo largo |
@@ -133,7 +133,7 @@ A parola pa "pelo" ye **ile** (con articlo: *ilea*). Os adchectivos van dezaga, 
 
 A diferencia d'o pelo, "os uellos" ye **plural** (*begiak*). Por tanto os adchectivos van tamién en plural (`-ak`) y se fa servir **ditut / ditu**:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *begi urdinak* | uellos azuls |
 | *begi marroiak* | uellos marrons |
@@ -149,7 +149,7 @@ A diferencia d'o pelo, "os uellos" ye **plural** (*begiak*). Por tanto os adchec
 
 Pa decir "que leva X" u "con X", o basco tiene un sufixo muit productivo: **-duna** (singular) / **-dunak** (plural). S'adhibe a o substantivo y a persona pasa a estar "o d'as gafas", "o d'a barba"...
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *betaurrekoduna* | con gafas / o d'as gafas |
 | *bizarduna* | con barba |
@@ -167,6 +167,6 @@ Un retrato tipico mezcla cuantas estructuras:
 
 > *Maialen txikia eta argala da. Ile gorria eta kizkurra du. Begi berdeak ditu. Betaurrekoduna da.*
 >
-> Maialen ye baixeta y delgada. Tiene o pelo peliroyo y rizau. Tiene os uellos verdes. Leva gafas.
+> Maialen ye baixeta y delgada. Tiene o pelo pelirroyo y rizau. Tiene os uellos verdes. Leva gafas.
 
 Para cuenta en cómo se reparte: **izan** pa cualidaz chenerals (*txikia da*), **ukan** pa pelo/uellos (*ile … du*, *begi … ditu*), y *-dun*-a atra vegada con **izan** pa os accesorios.

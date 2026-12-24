@@ -5,7 +5,7 @@ code: 04-teknologia
 unit: 08-eguneroko-gestioak
 level: a2
 order: 4
-title: Teknologia — l'ordinador, o móbil y o ret
+title: Teknologia — l'ordinador, o móbil y a ret
 estimatedMinutes: 12
 covers:
 - a2-tech-basics
@@ -35,7 +35,7 @@ exercises:
   prompt: T'he ninviau un correu electronico = posta ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = o correu electronico (tamién sentirás *emaila*, platero).'
+  explanation: '*Posta elektronikoa* = o correu electronico (tamién sentirás *emaila*, claro).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Cal descargar l'aplicación = aplikazioa ___ behar da.
@@ -55,7 +55,7 @@ exercises:
   - eu: teklatua
     es: o teclau
   - eu: sarea
-    es: o ret
+    es: a ret
   - eu: wifia
     es: o wifi
   - eu: pasahitza
@@ -78,11 +78,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: piztu
-    es: encender
+    es: prender
   - eu: itzali
-    es: apagar
+    es: amortar
   - eu: gorde
-    es: guardar
+    es: alzar
   - eu: ezabatu
     es: borrar
   - eu: deskargatu
@@ -95,7 +95,7 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 
 ## Os aparatos
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | L'ordinador | *ordenagailua* |
 | O (ordinador) portatil | *eramangarria* |
@@ -108,9 +108,9 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 
 ## O ret y as cuentas
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
-| O ret / internet | *sarea / internet* |
+| A ret / internet | *sarea / internet* |
 | O wifi | *wifia* |
 | O correu electronico | *posta elektronikoa* |
 | O usuario | *erabiltzailea* |
@@ -126,7 +126,7 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 
 ## Os verbos dichitals
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
 | Prender / amortar | *piztu / itzali* |
 | Descargar | *deskargatu / jaitsi* |
@@ -134,7 +134,7 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 | Alzar | *gorde* |
 | Borrar | *ezabatu* |
 | Ninviar / compartir | *bidali / partekatu* |
-| Buscar (en o ret) | *bilatu* |
+| Buscar (en a ret) | *bilatu* |
 | Funcionar | *ibili / funtzionatu* |
 
 > *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — L'ordinador va malament; amorta-lo y prende-lo — a solución de siempre.

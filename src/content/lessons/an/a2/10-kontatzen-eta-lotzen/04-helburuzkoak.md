@@ -87,16 +87,16 @@ exercises:
   - eu: Idazteko da
     es: Ye pa escribir
   - eu: Nora zoaz?
-    es: T'a on vas?
+    es: T'an vas?
   - eu: Ogia erostera
-    es: A crompar pan
+    es: A mercar pan
   - eu: Zertara etorri da?
     es: A qué ha veniu?
   - eu: Agur esatera
-    es: A dicir adiós
+    es: A decir adiós
 ---
 
-Penultima lección d'o livel: expresar **o proposito** — pa qué sirve bella cosa y a qué vas. Dos sufixos chirmans, una regla de reparto clarisma.
+Penultima lección d'o livel: expresar **o proposito** — pa qué sirve bella cosa y a qué vas. Dos sufixos chirmans, una regla de reparto clarisima.
 
 ## -TZEKO: "pa" (finalidat, uso)
 
@@ -112,7 +112,7 @@ A pregunta: ***Zertarako**?* (pa qué?) → *Horretarako* (pa ixo).
 
 ## -TZERA: "a" (con verbos de movimiento)
 
-Quan bi ha desplazamiento — *joan, etorri, atera, igo…* — o basco fa servir **-tzera**:
+Cuan bi ha desplazamiento — *joan, etorri, atera, igo…* — o basco fa servir **-tzera**:
 
 > *Ogia **erostera** noa.* — Voi a mercar pan.
 >
@@ -131,9 +131,9 @@ A pregunta: ***Zertara** etorri zara?* (a qué has veniu?) → *Laguntzera!* (a 
 | No — ye un "pa" | **-tzeko** | *Hau ikasteko da* |
 | Sí — vas/viens A | **-tzera** | *Ikastera noa* |
 
-> Trampa clasica: "voi a crompar" NO ye futuro en basco — ye movimiento: *erostera noa*. O futuro de verdat ya lo tienes: *erosiko dut*.
+> Trampa clasica: "voi a mercar" NO ye futuro en basco — ye movimiento: *erostera noa*. O futuro de verdat ya lo tienes: *erosiko dut*.
 
-## Tot chunto (y con as temporals d'ahier)
+## Tot chunto (y con as temporals d'ahiere)
 
 > *Goizean, lanera joan **aurretik**, ogia **erostera** jaisten naiz. Okindegian beti daukate zerbait **probatzeko**. Lanetik **ateratzen naizenean**, gimnasiora noa **entrenatzera**. Eta etxera itzultzen naiz… sofan **etzatera**.* 😄
 

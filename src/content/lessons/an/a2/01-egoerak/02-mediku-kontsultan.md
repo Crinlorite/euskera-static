@@ -13,17 +13,17 @@ covers:
 exercises:
 - id: ex-a2-eg2-mc1
   type: multiple-choice
-  prompt: "En o medico, \"Hartu pilula bat zortzi orduan behin\" quiere dicir…"
+  prompt: "En o medico, \"Hartu pilula bat zortzi orduan behin\" quiere decir…"
   options:
-    - "Prene una pastilla a las ueito"
+    - "Prene una pastilla a as ueito"
     - "Prene una pastilla durant ueito horas"
     - "Prene ueito pastillas"
     - "Prene una pastilla cada ueito horas"
   answer: 3
-  explanation: "*Behin* = una vegada: *zortzi orduan behin* = una vegada cada ueito horas. Sin numero debant se fa servir o sufixo *-ero*: *orduero* (cada hora), *egunero* (cada día)."
+  explanation: "*Behin* = una vegada: *zortzi orduan behin* = una vegada cada ueito horas. Sin numero devant se fa servir o sufixo *-ero*: *orduero* (cada hora), *egunero* (cada día)."
 - id: ex-a2-eg2-mc2
   type: multiple-choice
-  prompt: '"Hobeto nago" quiere dicir…'
+  prompt: '"Hobeto nago" quiere decir…'
   options:
   - Soi pior
   - Soi bien
@@ -80,11 +80,11 @@ Variants:
 
 - *Hitzordua emango didazu?* — Me puede dar cita?
 - *Larrialdietara joan behar dut.* — He d'ir a urchencias.
-- *Bihar goizerako badago tarterik?* — Bi ha puesto pa maitín de maitins?
+- *Bihar goizerako badago tarterik?* — Bi ha puesto pa manyana de maitins?
 
 ## Frecuencia con -**ero** / -**ro**
 
-Pa indicar "cada + unidat de tiempo", o basco adhibe a o substantivo de tiempo o sufixo **-ero** (**-ro** si remata en *-a*, *-e* u *-i*). Si bi ha un numero debant no se fa servir o sufixo: se diz *X orduan behin* ("una vegada cada X horas"):
+Pa indicar "cada + unidat de tiempo", o basco adhibe a o substantivo de tiempo o sufixo **-ero** (**-ro** si remata en *-a*, *-e* u *-i*). Si bi ha un numero devant no se fa servir o sufixo: se diz *X orduan behin* ("una vegada cada X horas"):
 
 | Aragonés | Basco |
 |---|---|
@@ -96,7 +96,7 @@ Pa indicar "cada + unidat de tiempo", o basco adhibe a o substantivo de tiempo o
 | Cada mes | *hilero* |
 | Cada anyo | *urtero* |
 
-> Ye o mesmo sufixo que ya febas servir en *egunero* (cada día) en A1. Aquí l'amplas a atras unidaz (*orduero*, *astero*, *hilero*, *urtero*); con un numero debant, recuerda: *bi orduan behin*, *zortzi orduan behin*.
+> Ye o mesmo sufixo que ya febas servir en *egunero* (cada día) en A1. Aquí l'amplas a atras unidaz (*orduero*, *astero*, *hilero*, *urtero*); con un numero devant, recuerda: *bi orduan behin*, *zortzi orduan behin*.
 
 ## Antes / dimpués de minchar
 

@@ -66,7 +66,7 @@ exercises:
   - eu: etxean
     es: en casa
   - eu: euskaltegian
-    es: en o euskaltegi
+    es: en l'euskaltegi
   - eu: tabernan
     es: en o bar
   - eu: parkean
@@ -91,7 +91,7 @@ Ya conoixes o sufixo **`-(e)an`** d'a lección "An vives" (*Bilbon bizi naiz*). 
 
 ## A pregunta: Non dago…?
 
-Pa preguntar **an ye…?** fem servir:
+Pa preguntar **an ye…?** femos servir:
 
 - **Non dago …?** — An ye + (subchecto singular)?
 - **Non daude …?** — An son + (subchecto plural)?
@@ -113,21 +113,21 @@ O verbo ye **egon** ("estar"), que ya viés en os saludos. Recuerda as formas:
 
 Pa decir **an ye** bella cosa, adhibe o sufixo **`-(e)an`** a o puesto:
 
-| Final d'o puesto | Patrón | Exemplo |
+| Final d'o puesto | Patrón | Eixemplo |
 |---|---|---|
 | -a (organica, como *Donostia*) | + n | Donostia → **Donostian** |
-| Vocal sin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nombres comunes) / + n (nombres propios) | mendi → **mendian**; Bilbo → **Bilbon** |
+| Vocal sin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nombres comuns) / + n (nombres propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonant (*Madril*, *lur*) | + en (nombres propios) / + ean (nombres comuns) | Madril → **Madrilen**; lur → **lurrean** |
 
-> Aviso pa parolas como *kale* (carrera): quan levan l'articlo *kalea* ("a carrera"), se quita a `-a` de l'articlo antes d'adhibir o sufixo: *kalea* → *kale-an* = **kalean** ("en a carrera").
+> Aviso pa parolas como *kale* (carrera): cuan levan l'articlo *kalea* ("a carrera"), se quita a `-a` de l'articlo antes d'adhibir o sufixo: *kalea* → *kale-an* = **kalean** ("en a carrera").
 
-## Exemplos completos
+## Eixemplos completos
 
 - **Botika kalean dago.** — A farmacia ye en a carrera.
 - **Liburuak mahaian daude.** — Os libros son en a mesa.
 - **Ikaslea ikasgelan dago.** — L'alumno ye en l'aula.
 - **Aita tabernan dago.** — O pai ye en o bar.
-- **Ni euskaltegian nago.** — Yo soi en o euskaltegi.
+- **Ni euskaltegian nago.** — Yo soi en l'euskaltegi.
 - **Bilbo Bizkaian dago.** — Bilbau ye en Bizkaia.
 
 ## Mini-dialogo
@@ -138,4 +138,4 @@ Pa decir **an ye** bella cosa, adhibe o sufixo **`-(e)an`** a o puesto:
 >
 > — *Eskerrik asko!*
 
-> **Truco:** *non* = "an" en basco. Qualsiquier respuesta a *non…?* leva un substantivo con sufixo `-(e)an` u un adverbio de puesto (*hemen*, *hor*, *han* — os veyerás en a siguient lección).
+> **Truco:** *non* = "an" en basco. Cualsiquier respuesta a *non…?* leva un substantivo con sufixo `-(e)an` u un adverbio de puesto (*hemen*, *hor*, *han* — os veyerás en a siguient lección).

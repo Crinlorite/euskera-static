@@ -67,7 +67,7 @@ exercises:
   - eu: Ba al daude…?
     es: Bi ha…? (plural)
   - eu: Bai, badaude
-    es: Sí, bi ha (uns quants)
+    es: Sí, bi ha (uns cuantos)
   - eu: Ez dago tabernarik
     es: No bi ha tabierna
   - eu: Ez dago jatekorik
@@ -88,19 +88,19 @@ exercises:
   - eu: tabernarik
     es: garra tabierna / tabiernas (forma partitiva)
   - eu: Non dago taberna?
-    es: A on ye a tabierna?
+    es: An ye a tabierna?
 ---
 
-En aragonés femos servir dos verbos diferents, "haber" y "ser", ta dos ideas: **existir** ("bi ha una farmacia en o barrio?") y **ubicar-se** ("a farmacia ye en a carrera Mayor"). O basco fa servir o mesmo verbo, *egon*, ta las dos, pero las distingue muit clarament por a forma d'a frase, y ye bella cosa que conviene fixar luego.
+En aragonés femos servir dos verbos diferents, "haber" y "ser", pa dos ideas: **existir** ("bi ha una farmacia en o barrio?") y **ubicar-se** ("a farmacia ye en a carrera Mayor"). O basco fa servir o mesmo verbo, *egon*, pa as dos, pero las distingue muit clarament por a forma d'a frase, y ye bella cosa que conviene fixar luego.
 
 ## Existir vs estar
 
-| Idea | Patrón en basco | Exemplo |
+| Idea | Patrón en basco | Eixemplo |
 |---|---|---|
 | **Existir** ("bi ha") | **bada(go)** + substantivo (en partitivo en preguntar; con *bat* u un numero en afirmar) | *Auzoan **badago** tabernarik?* — Bi ha garra tabierna en o barrio? |
 | **Estar** (ubicar-se) | substantivo concreto + puesto + **dago** | *Taberna kalean **dago***. — A tabierna ye en a carrera. |
 
-Cuan preguntas si bella cosa **existe** (no si a on ye, sino si bi ha), fa servir o patrón con **bada(go)**.
+Cuan preguntas si bella cosa **existe** (no si an ye, sino si bi ha), fa servir o patrón con **bada(go)**.
 
 ## A pregunta: Ba al dago…?
 
@@ -109,7 +109,7 @@ As dos formas son frecuents:
 - **Ba al dago + X-rik?** — forma estándar (con a particla interrogativa *al*).
 - **Bada(go) + X-rik?** — forma cotidiana, sin *al*.
 
-Exemplos:
+Eixemplos:
 
 - ***Ba al dago* botikarik herrian?** — Bi ha farmacia en o lugar?
 - ***Badago* supermerkaturik auzoan?** — Bi ha supermercau en o barrio?
@@ -120,7 +120,7 @@ Exemplos:
 Pa responder **"sí, bi ha"** se responde con a fusión **bai, badago**:
 
 - **Bai, badago.** — Sí, bi ha (un).
-- **Bai, badaude.** — Sí, bi ha (uns quants).
+- **Bai, badaude.** — Sí, bi ha (uns cuantos).
 
 Y se puede ampliar:
 
@@ -128,7 +128,7 @@ Y se puede ampliar:
 
 ## A respuesta negativa: -rik
 
-Pa decir **"no bi ha"** fem servir o partitivo **`-rik`** sobre o substantivo:
+Pa decir **"no bi ha"** femos servir o partitivo **`-rik`** sobre o substantivo:
 
 | Basco | Aragonés |
 |---|---|
@@ -141,17 +141,17 @@ Pa decir **"no bi ha"** fem servir o partitivo **`-rik`** sobre o substantivo:
 
 ## Cuan ya sabes que existe — pregunta por a ubicación
 
-Una vegada te confirman que existe, lo natural ye preguntar **a on ye**, y allora cambias a o patrón d'a lección anterior:
+Una vegada te confirman que existe, lo natural ye preguntar **an ye**, y allora cambias a o patrón d'a lección anterior:
 
 > — *Ba al dago kutxazain automatikorik herrian?* — Bi ha un caixero automatico en o lugar?
 >
 > — *Bai, badago.* — Sí, bi ha.
 >
-> — ***Non dago?*** — A on ye?
+> — ***Non dago?*** — An ye?
 >
 > — *Banketxearen ondoan dago.* — Ye a o costau d'o banco.
 
-## Mini-dialgo completo
+## Mini-dialogo completo
 
 > — *Egun on, barkatu! Auzoan **ba al dago** liburutegirik?*
 >

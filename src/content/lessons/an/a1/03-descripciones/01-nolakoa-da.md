@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-nlk-mc1
   type: multiple-choice
-  prompt: ¿Qué quiere dicir "Nolakoa zara?"
+  prompt: ¿Qué quiere decir "Nolakoa zara?"
   options:
   - ¿Cómo te clamas?
   - ¿Cómo yes?
@@ -23,7 +23,7 @@ exercises:
   explanation: '"Nolakoa" pregunta por a cualidat u o "cómo ye" de bella cosa u belún — descripción permanent, no un estau pasachero.'
 - id: ex-nlk-mc2
   type: multiple-choice
-  prompt: Quiers dicir "Soi alta". ¿Cómo lo dices?
+  prompt: Quiers decir "Soi alta". ¿Cómo lo dices?
   options:
   - Ni altu naiz
   - Ni altua naiz
@@ -36,7 +36,7 @@ exercises:
   prompt: Maialen ye muito simpatica = Maialen oso atsegin___ da.
   answers:
   - a
-  explanation: 'Adchectivo + articlo `-a` quan describes una cualidat: *atsegina*.'
+  explanation: 'Adchectivo + articlo `-a` cuan describes una cualidat: *atsegina*.'
 - id: ex-nlk-fb2
   type: fill-in-blank
   prompt: Hura ___ da. (Él ye baixo) — usa "baxu" + articlo.
@@ -97,11 +97,11 @@ exercises:
     es: feo
 ---
 
-Quan quiers describir cómo ye una persona u una cosa de traza **estable** (fisicament, en cheneral), en euskera emplegamos a pregunta **Nolakoa da?** ("¿cómo ye?") y respondemos con o verbo **izan** + un adchectivo con a marca `-a` final.
+Cuan quiers describir cómo ye una persona u una cosa de traza **estable** (fisicament, en cheneral), en basco emplegamos a pregunta **Nolakoa da?** ("¿cómo ye?") y respondemos con o verbo **izan** + un adchectivo con a marca `-a` final.
 
 ## A pregunta
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *Nolakoa zara?* | ¿Cómo yes? (a "tú") |
 | *Nolakoa da?* | ¿Cómo ye? (a "él/ella") |
@@ -119,11 +119,11 @@ O esquema ye muito regular. L'adchectivo leva siempre a `-a` de l'articlo:
 - *Gu **gazteak** gara.* — Nusatros semos chovens. (plural: `-ak`)
 - *Haiek **lodiak** dira.* — Ellos/ellas son gordos/gordas.
 
-> En euskera no i hai chenero gramatical. *Altua* sirve igual pa "alto" y "alta".
+> En basco no bi ha chenero gramatical. *Altua* sirve igual pa "alto" y "alta".
 
 ## Adchectivos basicos d'aspecto cheneral
 
-| Euskera | Aragonés | Contrario |
+| Basco | Aragonés | Contrario |
 |---|---|---|
 | *altua* | alto/a | *baxua* (baixo/a) |
 | *handia* | gran | *txikia* (chicot/a) |
@@ -145,4 +145,4 @@ O esquema ye muito regular. L'adchectivo leva siempre a `-a` de l'articlo:
 - **Hura oso polita da.** — Él/ella ye muito guapa. (*oso* = muito)
 - **Ez naiz oso lodia.** — No soi muito gorda.
 
-> Pa suavizar faye servir **oso** (muito) u **nahiko** (prou): *nahiko altua naiz* ("soi prou alta"). Pa negar ficas **ez** debant d'o verbo, como ya viés con *izan*.
+> Pa suavizar fe servir **oso** (muito) u **nahiko** (prou): *nahiko altua naiz* ("soi prou alta"). Pa negar ficas **ez** devant d'o verbo, como ya viés con *izan*.

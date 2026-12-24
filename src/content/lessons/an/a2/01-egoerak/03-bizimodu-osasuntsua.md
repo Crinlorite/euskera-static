@@ -64,7 +64,7 @@ exercises:
   - eu: kutsadura
     es: contaminación
   - eu: zaborra
-    es: vasura
+    es: basura
   - eu: birziklatu
     es: reciclar
   - eu: edukiontzia
@@ -98,7 +98,7 @@ exercises:
     es: olio
 ---
 
-Parlar d'**estilo de vida** y **medio ambient** ye un bloque clasico de l'A2: se mestura vocabulario nuevo con frases d'obligación y consello (*behar dugu*, *komeni da*, *garrantzitsua da*) que ya fas servir dende l'A1.
+Charrar d'**estilo de vida** y **medio ambient** ye un bloque clasico de l'A2: se mestura vocabulario nuevo con frases d'obligación y consello (*behar dugu*, *komeni da*, *garrantzitsua da*) que ya fas servir dende l'A1.
 
 ## Habitos saludables
 
@@ -121,7 +121,7 @@ Parlar d'**estilo de vida** y **medio ambient** ye un bloque clasico de l'A2: se
 > - *Erretzeari utzi diot.* — He deixau de fumar.
 > - *Ez dut alkoholik edaten astegunetan.* — No bebo alcol entre semana.
 
-## Frequencia: *X aldiz*
+## Frecuencia: *X aldiz*
 
 Pa decir "X vegadas" fas servir a formula **numero + aldiz**:
 
@@ -142,7 +142,7 @@ Pa decir "X vegadas" fas servir a formula **numero + aldiz**:
 | Medio ambient | *ingurumena* |
 | Naturaleza | *natura* |
 | Contaminación | *kutsadura* |
-| Vasura | *zaborra* |
+| Basura | *zaborra* |
 | Reciclar | *birziklatu* |
 | Reducir | *gutxitu* / *murriztu* |
 | Reutilizar | *berrerabili* |
@@ -167,7 +167,7 @@ Pa decir "X vegadas" fas servir a formula **numero + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* — Ye necesario reducir a contaminación.
 - *Ez dut uste plastikoa ona denik.* — No creigo que o plastico sía bueno.
 
-> Istas estructuras (*-tzea + adjetivo + da*) son a formula A2 pa "ye important / convién / ye necesario fer X". Las treballaremos a fundo en a unidat 4.
+> Istas estructuras (*-tzea + adchectivo + da*) son a formula A2 pa "ye important / convién / ye necesario fer X". Las treballaremos a fundo en a unidat 4.
 
 ## Vida d'o vico
 

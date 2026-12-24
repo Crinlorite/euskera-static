@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: "\"1990ean jaio nintzen Gasteizen\" quiere dicir…"
+  prompt: "\"1990ean jaio nintzen Gasteizen\" quiere decir…"
   options:
     - "En 1990 viviba en Vitoria"
     - "Naixié en 1990 en Vitoria"
@@ -35,7 +35,7 @@ exercises:
   prompt: Se casoron en 2015 = 2015ean ezkondu ___.
   answers:
   - ziren
-  explanation: 'Els dos, NOR plural en pasau: **ziren**. *Ezkondu* = casar-se.'
+  explanation: 'Os dos, NOR plural en pasau: **ziren**. *Ezkondu* = casar-se.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
   prompt: Estudió medicina en Bilbao = medikuntza-ikasketak Bilbon egin ___.
@@ -90,7 +90,7 @@ exercises:
     es: Se chubiló en 2020
 ---
 
-Zaguera unidat d'o livel — la de **ligar capezos**. Prencipiamos con a preba reina d'o tuyo pasau: **contar una vida entera**, a tuya u la de cualsiquier. Ye O exercicio clasico d'examen A2 y, de paso, a millor traza de conoixer a belún.
+Zaguera unidat d'o livel — la de **ligar cabos**. Prencipiamos con a preba reina d'o tuyo pasau: **contar una vida entera**, a tuya u la de cualsiquiera. Ye O exercicio clasico d'examen A2 y, de paso, a millor traza de conoixer a belún.
 
 ## As fitas d'una vida
 
@@ -113,7 +113,7 @@ Zaguera unidat d'o livel — la de **ligar capezos**. Prencipiamos con a preba r
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — En a suya choventut vivió en Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — En ixa epoca no i heba internet.
+> ***Garai hartan** ez zegoen internetik.* — En ixa epoca no bi heba internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Mientres muitas anyadas treballó de profesora.
 
@@ -123,11 +123,11 @@ Zaguera unidat d'o livel — la de **ligar capezos**. Prencipiamos con a preba r
 
 Para cuenta en l'equipo completo: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK y NORI), *zeuden / zegoen* (descripcions)… **Tot o pasau de l'A2 en un paragrafo.**
 
-## O tuyo turno: o escleto
+## O tuyo turno: l'esqueleto
 
 > *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
-Pasau → present → futuro. Tres tiempos, una vida: a respuesta perfecta a "parla-me de tu".
+Pasau → present → futuro. Tres tiempos, una vida: a respuesta perfecta a "charra-me de tu".
 
 ## Preguntar por a vida de l'atro
 

@@ -15,8 +15,8 @@ exercises:
   type: multiple-choice
   prompt: '"Bihar Bilbora joango naiz" quiere decir…'
   options:
-  - Ahier fui ta Bilbao
-  - Maitín iré ta Bilbao
+  - Ahiere fui ta Bilbao
+  - Manyana iré ta Bilbao
   - Goso ir ta Bilbao
   - Soi indo ta Bilbao
   answer: 1
@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Os participios remataus en *-n* prenen *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, a forma de Navarra y Iparralde, tamién ye correcta en batua; en iste curso practicamos *egingo*, a mas estendita.)"
+  explanation: "Os participios remataus en *-n* prenen *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, a forma de Navarra y Iparralde, tamién ye correcta en batua; en iste curso practicamos *egingo*, a mas estendida.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Completa: "Datorren urtean 30 urte ___ ditut."'
@@ -49,7 +49,7 @@ exercises:
   explanation: 'Participio en *-i* → *-iko*: erosi → eros**iko**. A pista entre parentesis te da o verbo en participio.'
 - id: ex-a2-et1-fb2
   type: fill-in-blank
-  prompt: Maitín seré en casa = bihar etxean ___ naiz. (egon)
+  prompt: Manyana seré en casa = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
   explanation: 'Egon → ego**ngo** (participio en -n + go). Con *egon* l''auxiliar ye NOR: egongo naiz, egongo da…'
@@ -71,7 +71,7 @@ exercises:
   - eu: emango dizut
     es: te lo daré
   - eu: esango diot
-    es: le'n diré
+    es: le lo diré
   - eu: izango da
     es: será
   - eu: izango dut
@@ -101,7 +101,7 @@ exercises:
     es: bukatuko (rematará)
 ---
 
-Dica agora sabebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera puerta: **o futuro** (*geroaldia*). A buena noticia: si ya dominas os participios (y los dominas dende l'A1!), o futuro ye quasi un regalo — se construye **sobre o participio**, sin formas nuevas de l'auxiliar.
+Dica agora sabebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera puerta: **o futuro** (*geroaldia*). A buena noticia: si ya dominas os participios (y los dominas dende l'A1!), o futuro ye cuasi un regalo — se construye **sobre o participio**, sin formas nuevas de l'auxiliar.
 
 ## A formula
 
@@ -119,26 +119,26 @@ Dica agora sabebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera p
 
 ## ¿-ko u -go? A sola regla que cal memorizar
 
-| O participio remata en… | Sufixo | Exemplos |
+| O participio remata en… | Sufixo | Eixemplos |
 |---|---|---|
 | **-n** | **-go** (a n se conserva) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocal u consonant (a resta) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota de dialecto:** en Navarra y Iparralde sentirás *eginen, joanen* (-en en cuenta de -go). Tamién ye batua correcto (norma 85 d'Euskaltzaindia); en iste curso femos servir **-go**, a forma mas estendita.
+> **Nota de dialecto:** en Navarra y Iparralde sentirás *eginen, joanen* (-en en cuenta de -go). Tamién ye batua correcto (norma 85 d'Euskaltzaindia); en iste curso femos servir **-go**, a forma mas estendida.
 
 ## Os tres grans: izan, ukan, egon
 
-| Present | Futuro | Exemplo |
+| Present | Futuro | Eixemplo |
 |---|---|---|
 | naiz (soi) | **izango naiz** | *Irakasle izango naiz.* — Seré mayestro. |
 | dut (tiengo/he) | **izango dut** | *Denbora izango dut.* — Tendré tiempo. |
 | nago (soi) | **egongo naiz** | *Etxean egongo naiz.* — Seré en casa. |
 
-Para cuenta: *izan* sirve ta **ser** y ta **tener** — lo distingue l'auxiliar (*izango naiz* / *izango dut*).
+Para cuenta: *izan* sirve pa **ser** y pa **tener** — lo distingue l'auxiliar (*izango naiz* / *izango dut*).
 
-## Exemplos en contexto
+## Eixemplos en contexto
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Maitín por o maitín feré esporte, y dimpués mincharé con os amigos.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Manyana por o maitín feré esporte, y dimpués mincharé con os amigos.
 >
 > *Datorren astean amona **ikusiko dugu**.* — A semana que viene veremos a la güela.
 >

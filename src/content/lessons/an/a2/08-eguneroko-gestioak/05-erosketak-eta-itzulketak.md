@@ -19,7 +19,7 @@ exercises:
   - Muit polita
   - Masiau chicota
   answer: 1
-  explanation: 'El *-egi* de la unidad 04 (gehiegi/gutxiegi) aplicau a la talla: handi**egi**a = masiau gran; txiki**egi**a = masiau chicota.'
+  explanation: 'O *-egi* d''a unidat 04 (gehiegi/gutxiegi) aplicau a la talla: handi**egi**a = masiau gran; txiki**egi**a = masiau chicota.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Quiers tornar bella cosa y recuperar os diners. Dices…"
@@ -39,7 +39,7 @@ exercises:
   - Gidabaimena
   - Tiketa
   answer: 3
-  explanation: '*Tiketa* = o tiquet/recibo. Sin tiquet no i hai paradiso (ni torna).'
+  explanation: '*Tiketa* = o tiquet/recibo. Sin tiquet no bi ha paradiso (ni torna).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Me puedo prebar istos pantalons? = praka hauek ___ ditzaket?"
@@ -78,7 +78,7 @@ exercises:
   - eu: Handiegia da
     es: Me queda gran
   - eu: Aldatu nahi nuke
-    es: Quererba cambear-lo
+    es: Querría cambear-lo
   - eu: Tiketa badaukazu?
     es: Tiene o tiquet?
   - eu: Akats bat dauka
@@ -96,7 +96,7 @@ Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 | A talla | *neurria / talla* |
 | Qué talla fas servir? | *Zein neurri erabiltzen duzu?* |
 | Me queda bien / mal | *Ondo / gaizki geratzen zait* |
-| Masiáu gran / chicot | *Handiegia / txikiegia* |
+| Masiau gran / chicot | *Handiegia / txikiegia* |
 | En teniz en unatra color? | *Beste kolore batean baduzue?* |
 | Y en una talla mas? | *Eta neurri bat handiagoan?* |
 
@@ -144,6 +144,6 @@ Para cuenta en o NOR-NORI-NORK encadenau: *itzuliko didazue* (me lo tornarez), *
 
 ## O resumen de pocha
 
-1. **Prebar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* ta las tallas.
+1. **Prebar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* pa las tallas.
 2. **Cambear**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Tornar**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

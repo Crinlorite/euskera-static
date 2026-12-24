@@ -15,7 +15,7 @@ exercises:
   prompt: '"Partida irabazi dugu!" — cómo ha iu?'
   options:
   - Hez perdiu
-  - Hez empatato
+  - Hez empatau
   - Hez ganau
   - S'ha suspendiu
   answer: 2
@@ -37,9 +37,9 @@ exercises:
   explanation: "*Entrenatu* = entrenar(se); va con NOR: entrenatzen naiz. *Astean bitan* = dos vegadas por semana."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: "En sei nadar pro bien = nahiko ondo ___ dakit."
+  prompt: "Sé nadar pro bien = nahiko ondo ___ dakit."
   answers: ["igeri", "igerian"]
-  explanation: "*Igeri egin* = nadar; con *jakin*: igeri dakit (en sei nadar); tamién *igerian dakit*. Como *hitz egiten dakit* — habilidaz con JAKIN."
+  explanation: "*Igeri egin* = nadar; con *jakin*: igeri dakit (sé nadar); tamién *igerian dakit*. Como *hitz egiten dakit* — habilidaz con JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
@@ -101,7 +101,7 @@ Segunda aturada d'a unidat: **o esporte** — o de fer y o de veyer. Y en Euskal
 | O ciclismo | *txirrindularitza* |
 | Correr | *korrika egin* |
 | O senderismo | *mendi-ibilia* |
-| O chymnasio | *gimnasioa* |
+| O chimnasio | *gimnasioa* |
 
 ## Os d'aquí
 
@@ -119,7 +119,7 @@ Segunda aturada d'a unidat: **o esporte** — o de fer y o de veyer. Y en Euskal
 
 > *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Faigo esporte: m'entreno dos vegadas por semana y os domingos corro.
 >
-> ***Igeri badakizu**?* — En sabes nadar? (habilidaz con *jakin*: *igeri dakit*, *dantzan dakit*…)
+> ***Igeri badakizu**?* — Sabes nadar? (habilidaz con *jakin*: *igeri dakit*, *dantzan dakit*…)
 >
 > *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — De choven chugaba a lo fútbol; agora nomás veyer-lo.
 

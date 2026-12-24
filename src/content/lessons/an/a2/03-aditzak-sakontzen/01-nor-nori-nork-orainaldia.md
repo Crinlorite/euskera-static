@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK present — le'n doi, te'n digo
+title: NOR-NORI-NORK present — le lo doi, te lo digo
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -39,7 +39,7 @@ exercises:
   type: flashcards
   cards:
   - eu: dit
-    es: me lo (ell/ella)
+    es: me lo (él/ella)
   - eu: dizut
     es: te lo (yo)
   - eu: diozu
@@ -47,7 +47,7 @@ exercises:
   - eu: diot
     es: se lo (yo)
   - eu: dio
-    es: se lo (ell/ella)
+    es: se lo (él/ella)
   - eu: digute
     es: nos lo (éls)
   - eu: dizugu
@@ -57,7 +57,7 @@ exercises:
   - eu: eman
     es: dar
   - eu: esan
-    es: dicir
+    es: decir
   - eu: erakutsi
     es: amostrar
   - eu: oparitu
@@ -65,25 +65,25 @@ exercises:
   - eu: erosi
     es: mercar
   - eu: ekarri
-    es: trahier
+    es: trayer
 - id: ex-a2-ad1-mp
   type: match-pairs
   pairs:
   - eu: eman dizut
     es: te l'he dau
   - eu: eman diot
-    es: le l'he dau
+    es: le lo he dau
   - eu: eman digute
     es: nos l'han dau
   - eu: esan dizut
     es: te l'he dito
   - eu: esan diot
-    es: le l'he dito
+    es: le lo he dito
   - eu: erakutsi dit
     es: me l'ha amostrau
 ---
 
-O **NOR-NORI-NORK** ye o verbo de **tres argumentos**: belún (NORK) fa bella cosa (NOR) **a belún** (NORI). En aragonés corresponde a las construccions con pronombre doble — *te'n doi*, *le'n dicié*, *me l'amostró*.
+O **NOR-NORI-NORK** ye o verbo de **tres argumentos**: belún (NORK) fa bella cosa (NOR) **a belún** (NORI). En aragonés corresponde a las construccions con pronombre doble — *te lo doi*, *le lo dicié*, *me l'amostró*.
 
 Ye o verbo mas complexo d'o basco, pero en A2 en tiens pro con dominar os **patrons mas emplegaus**.
 
@@ -106,12 +106,12 @@ Tabla con NOR singular ("lo"). Filas = a qui (NORI), columnas = qui fa (NORK):
 |---|---|---|---|---|---|---|
 | niri (a yo) | — | **didazu** | **dit** | — | **didazue** | **didate** |
 | zuri (a tu) | **dizut** | — | **dizu** | **dizugu** | — | **dizute** |
-| hari (a ell/ella) | **diot** | **diozu** | **dio** | **diogu** | **diozue** | **diote** |
+| hari (a él/ella) | **diot** | **diozu** | **dio** | **diogu** | **diozue** | **diote** |
 | guri (a nus.) | — | **diguzu** | **digu** | — | **diguzue** | **digute** |
 | zuei (a vus.) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
 | haiei (a éls) | **diet** | **diezu** | **die** | **diegu** | **diezue** | **diete** |
 
-> **No memorices toda a tabla** de golp. Pa A2 centra-te primero en cuatre caixetas: **dizut, diot, dit, dio**. Con ixas cuatre y as suyas derivadas (digu, dizu, didate, diote) charras o 80% d'o tiempo.
+> **No memorices toda a tabla** de golpe. Pa A2 centra-te primero en cuatre caixetas: **dizut, diot, dit, dio**. Con ixas cuatre y as suyas derivadas (digu, dizu, didate, diote) charras o 80% d'o tiempo.
 
 ## Patrón mnemotecnico: as tres letras
 
@@ -142,7 +142,7 @@ Si l'obchecto ye **plural** ("los"), a forma cambia. Pa A2 conviene reconoixer a
 
 > *Eman dizkizut bi liburuak.* — T'he dau os dos libros.
 
-## Y, platero, o **NORK** leva -k
+## Y, claro, o **NORK** leva -k
 
 O subchecto de NOR-NORI-NORK ye ergativo (igual que en NOR-NORK):
 
@@ -152,10 +152,10 @@ O subchecto de NOR-NORI-NORK ye ergativo (igual que en NOR-NORK):
 
 ## Verbos tipicos NOR-NORI-NORK
 
-| Verbo | Significau | Exemplo |
+| Verbo | Significau | Eixemplo |
 |---|---|---|
 | *eman* | dar | *Liburua eman dit.* |
-| *esan* | dicir | *Egia esan didazu.* |
+| *esan* | decir | *Egia esan didazu.* |
 | *erakutsi* | amostrar | *Argazkia erakutsi diot.* |
 | *oparitu* | regalar | *Loreak oparitu dizkiote.* |
 | *erosi* | mercar (a belún) | *Janaria erosi diot amari.* |
@@ -169,7 +169,7 @@ O subchecto de NOR-NORI-NORK ye ergativo (igual que en NOR-NORK):
 
 Compara os tres tipos de "dar":
 
-| Tipo | Estructura | Exemplo |
+| Tipo | Estructura | Eixemplo |
 |---|---|---|
 | NOR (sin obchecto): no s'aplica a *eman* | — | — |
 | NOR-NORK (transitivo simple) | *Opari bat eman dut.* | He dau un regalo. |

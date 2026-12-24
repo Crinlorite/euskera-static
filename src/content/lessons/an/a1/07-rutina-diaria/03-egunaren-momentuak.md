@@ -31,7 +31,7 @@ exercises:
   - goiz zortziak
   - zortzi goizeko
   answer: 1
-  explanation: 'Ta precisar maitín/tardi se mete debant a parti d''o día con o sufixo "-(e)ko": *goizeko zortziak* (as ueito d''o maitín).'
+  explanation: 'Pa precisar maitín/tardi se mete devant a parti d''o día con o sufixo "-(e)ko": *goizeko zortziak* (as ueito d''o maitín).'
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Por a tardi = ___ (replena a parola completa).
@@ -56,15 +56,15 @@ exercises:
   - eu: arratsaldean
     es: por a tardi
   - eu: iluntzean
-    es: a l'atardecer
+    es: a o tardecer
   - eu: gauean
     es: de nueiz
   - eu: gaur
     es: hue
   - eu: bihar
-    es: maitín (día siguient)
+    es: manyana (día siguient)
   - eu: atzo
-    es: ahier
+    es: ahiere
 - id: ex-03-em-fc
   type: flashcards
   cards:
@@ -97,16 +97,16 @@ exercises:
   - eu: gaur
     es: hue
   - eu: atzo
-    es: ahier
+    es: ahiere
   - eu: bihar
-    es: maitín (día siguient)
+    es: manyana (día siguient)
 ---
 
-As partis d'o día en basco funcionan con dos sufixos clau: **`-(e)an`** ("en/por") y **`-(e)ko`** ("de") seguntes ta qué los faigas servir. Lo bueno ye que se combinan de traza regular con todas as parolas.
+As partis d'o día en basco funcionan con dos sufixos clau: **`-(e)an`** ("en/por") y **`-(e)ko`** ("de") seguntes pa qué los faigas servir. Lo bueno ye que se combinan de traza regular con todas as parolas.
 
 ## As parolas base
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *goiza* | o maitín |
 | *eguerdia* | o meyodía |
@@ -116,9 +116,9 @@ As partis d'o día en basco funcionan con dos sufixos clau: **`-(e)an`** ("en/po
 
 ## "De maitins / por a tardi" — locativo `-(e)an`
 
-Ta decir cuan (en qué momento d'o día) ocurre bella cosa, adhibe **-(e)an** a la radiz:
+Pa decir cuan (en qué momento d'o día) ocurre bella cosa, adhibe **-(e)an** a la radiz:
 
-| Cuan | Euskera |
+| Cuan | Basco |
 |---|---|
 | de maitins | **goizean** |
 | a meyodía | **eguerdian** |
@@ -134,16 +134,16 @@ Ta decir cuan (en qué momento d'o día) ocurre bella cosa, adhibe **-(e)an** a 
 
 ## "D'o maitín / d'a tardi" — sufixo `-(e)ko`
 
-Ta precisar **a qué hora d'o día**, metes debant a parola con **-(e)ko** d'a hora:
+Pa precisar **a qué hora d'o día**, metes devant a parola con **-(e)ko** d'a hora:
 
-| Hora exacta | Euskera |
+| Hora exacta | Basco |
 |---|---|
 | as 8 d'o maitín | **goizeko zortziak** |
 | as 12 d'o meyodía | **eguerdiko hamabiak** |
 | as 5 d'a tardi | **arratsaldeko bostak** |
 | as 9 d'a nueit | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — Me dispierto a las siet d'o maitín.
+> *Goizeko zazpietan esnatzen naiz.* — Me dispierto a as siet d'o maitín.
 >
 > *Arratsaldeko hirurak dira.* — Son as tres d'a tardi.
 
@@ -151,24 +151,24 @@ Ta precisar **a qué hora d'o día**, metes debant a parola con **-(e)ko** d'a h
 
 Estos t'amaneixerán toz os días:
 
-| Euskera | Aragonés |
+| Basco | Aragonés |
 |---|---|
 | *gaur* | hue |
-| *atzo* | ahier |
-| *bihar* | maitín (día siguient) |
-| *etzi* | pasau maitín |
+| *atzo* | ahiere |
+| *bihar* | manyana (día siguient) |
+| *etzi* | pasau manyana |
 | *orain* | agora |
 | *gero* | dimpués |
 | *lehen* | antes |
 
-> Ficacio: para cuenta con **bihar** (o día siguient, "maitín") y **goiza** (o maitín, dica o meyodía). En aragonés femos servir a mesma parola ta as dos cosas, pero en basco no.
+> Ficacio: para cuenta con **bihar** (o día siguient, "manyana") y **goiza** (o maitín, dica o meyodía). Igual que en aragonés, en basco son dos parolas distintas.
 
 ## Combinando-lo tot
 
-> *Bihar goizean lanera joango naiz.* — Maitín de maitins iré a treballar.
+> *Bihar goizean lanera joango naiz.* — Manyana de maitins iré a treballar.
 >
-> *Atzo arratsaldean zinemara joan ginen.* — Ahier por a tardi fomos a o cine.
+> *Atzo arratsaldean zinemara joan ginen.* — Ahiere por a tardi fomos a o cine.
 >
-> *Gaur gaueko hamarretan afalduko dut.* — Hue a las diez d'a nueit cenaré.
+> *Gaur gaueko hamarretan afalduko dut.* — Hue a as diez d'a nueit cenaré.
 
-> **Nota cultural:** Euskal Herria ye famosa por o suyo *iluntze* — ixa hora d'o tardecer en que as cuadriellas salen de *poteo* (ronda de potes/zuritos). No ye ni a tardi ni a nueit: ye un momento d'o día con identidat propia.
+> **Nota cultural:** Euskal Herria ye famosa por o suyo *iluntze* — ixa hora d'o tardecer en que as cuadrillas salen de *poteo* (ronda de potes/zuritos). No ye ni a tardi ni a nueit: ye un momento d'o día con identidat propia.

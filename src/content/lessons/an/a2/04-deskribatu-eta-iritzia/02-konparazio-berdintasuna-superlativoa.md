@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-de2-mc1
   type: multiple-choice
-  prompt: '"Hura zu bezain altua da" quiere dicir…'
+  prompt: '"Hura zu bezain altua da" quiere decir…'
   options:
   - Él ye mas alto que tu
   - Él ye tan alto como tu
@@ -51,7 +51,7 @@ exercises:
   - eu: zuk adina
     es: tanto como tu
   - eu: politena
-    es: o/a mas poliu/a
+    es: o/a mas poliu/da
   - eu: handiena
     es: o/a mas gran
   - eu: txikiena
@@ -128,12 +128,12 @@ Atra forma d'igualdat, ista vegada de **modo** u **manera**:
 | Como tu | *Zu **bezala*** / *Zure **moduan*** |
 | Faigo como tu | *Zuk egin duzun **moduan** egiten dut* |
 | Una casa como a tuya | *Zurea **bezalako** etxea* |
-| Parla como su mai | *Amaren **moduan** hitz egiten du* |
+| Charra como su mai | *Amaren **moduan** hitz egiten du* |
 
 > Compara:
 >
 > - *Zu **bezain** altua* — tan alto como tu (cualidat)
-> - *Zuk **bezala** hitz egiten du* — parla como tu (modo)
+> - *Zuk **bezala** hitz egiten du* — charra como tu (modo)
 > - *Zuk **adina** ikasten du* — estudeya tanto como tu (cantidat)
 
 ## Superlativo: *-en + a*
@@ -168,7 +168,7 @@ Cuan indicas **drento de qué grupo**, fas servir o caso locativo u o chenitivo:
 
 > *Klaseko ikasle **azkarrena** da.* — Ye l'alumno mas rapido d'a clase.
 >
-> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — A montanya mas alta d'Euskal Herria ye Hiru Erregeen Mahaia (a Meseta d'os Tres Reis).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — A montanya mas alta d'Euskal Herria ye Hiru Erregeen Mahaia (a Mesa d'os Tres Reis).
 
 ## *Gehien / gutxien* — o que mas / o que menos
 
@@ -184,13 +184,13 @@ Equivalents superlativos de cantidat u frecuencia:
 
 Frases tipicas:
 
-- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (a Meseta d'os Tres Reis) ye o mont mas alto d'Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (a Mesa d'os Tres Reis) ye o mont mas alto d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ye l'acción mas gran a favor d'o basco.
 - *San Fermin festa famatuena da.* — Sant Fermín ye a fiesta mas famosa.
 
 ## Truco pa memorizar
 
-| Forma | Exemplo |
+| Forma | Eixemplo |
 |---|---|
 | Comparativo (mas X que Y) | *Y baino X-**agoa*** |
 | Igualdat (tan X como Y) | *Y bezain X* |

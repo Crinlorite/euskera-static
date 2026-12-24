@@ -17,10 +17,10 @@ exercises:
   options:
   - Antihier
   - Anueit
-  - Pasau maitín
+  - Pasau manyana
   - L'anyo pasau
   answer: 2
-  explanation: A parella d'o pasau *herenegun* (antihier) ye *etzi* (pasau maitín). Bihar → etzi, como atzo → herenegun.
+  explanation: A parella d'o pasau *herenegun* (antihier) ye *etzi* (pasau manyana). Bihar → etzi, como atzo → herenegun.
 - id: ex-a2-et2-mc2
   type: multiple-choice
   prompt: ¿Cuál expresa una INTENCIÓN (no un feito seguro)?
@@ -49,7 +49,7 @@ exercises:
   explanation: 'A pregunta estrela d''os plans: *Zer egingo duzu?* — egin + -go + duzu.'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
-  prompt: Tiengo intención d'estudiar euskera = euskara ikasteko ___ dut.
+  prompt: Tiengo intención d'estudiar basco = euskara ikasteko ___ dut.
   answers:
   - asmoa
   explanation: '*Asmoa* = a intención. Estructura: verbo + *-t(z)eko* + **asmoa** + ukan.'
@@ -57,9 +57,9 @@ exercises:
   type: flashcards
   cards:
   - eu: bihar
-    es: maitín
+    es: manyana
   - eu: etzi
-    es: pasau maitín
+    es: pasau manyana
   - eu: datorren astean
     es: a semana que viene
   - eu: datorren hilean
@@ -88,11 +88,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: atzo
-    es: ahier (pasau)
+    es: ahiere (pasau)
   - eu: bihar
     es: manyana (futuro)
   - eu: herenegun
-    es: antiyer
+    es: antihier
   - eu: etzi
     es: pasau manyana
   - eu: joan den astean
@@ -105,11 +105,11 @@ Ya sabes construir o futuro. Agora toca **fer-lo servir pa lo que sirve de verda
 
 ## Os marcadors de futuro
 
-| Aragonés | Euskera |
+| Aragonés | Basco |
 |---|---|
-| Maitín | *bihar* |
-| Pasau maitín | *etzi* |
-| Ista tarde / ista nueit | *gaur arratsaldean / gaur gauean* |
+| Manyana | *bihar* |
+| Pasau manyana | *etzi* |
+| Ista tardi / ista nueit | *gaur arratsaldean / gaur gauean* |
 | A fin de semana | *asteburuan* |
 | A semana que viene | *datorren astean* |
 | O mes que viene | *datorren hilean* |
@@ -117,7 +117,7 @@ Ya sabes construir o futuro. Agora toca **fer-lo servir pa lo que sirve de verda
 | Luego | *laster* |
 | De vacanzas | *oporretan* |
 
-> **Simetría útil:** *atzo ↔ bihar* (ahier ↔ maitín) y *herenegun ↔ etzi* (antihier ↔ pasau maitín). *Joan den astean* (a semana pasada, a que se'n fue) ↔ *datorren astean* (a que viene). O euskera lo diz literalment: **joan** = ir-se, **etorri (dator)** = venir.
+> **Simetría útil:** *atzo ↔ bihar* (ahiere ↔ manyana) y *herenegun ↔ etzi* (antihier ↔ pasau manyana). *Joan den astean* (a semana pasada, a que se'n fue) ↔ *datorren astean* (a que viene). O basco lo diz literalment: **joan** = ir-se, **etorri (dator)** = venir.
 
 ## A pregunta estrela
 
@@ -131,7 +131,7 @@ Y as suyas respuestas tipicas:
 
 ## Intencions y decisions
 
-| Aragonés | Euskera | Matiz |
+| Aragonés | Basco | Matiz |
 |---|---|---|
 | Tiengo intención de viachar | *Bidaiatzeko **asmoa dut*** | plan en a cabeza |
 | He decidiu cambiar de treballo | *Lanez aldatzea **erabaki dut*** | decisión presa |
@@ -142,9 +142,9 @@ La estructura común: **verbo + -t(z)eko + sustantivo (asmoa/gogoa)**. Con o que
 
 ## Eixemplos en contexto
 
-> *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — L'anyo que viene tiengo intención de presentar-me a un examen d'euskera.
+> *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — L'anyo que viene tiengo intención de presentar-me a un examen de basco.
 >
-> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — Iste anyo no cogeremos vacanzas; estalviaremos y o proximo verano conoixeremos Grecia.
+> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — Iste anyo no pillaremos vacanzas; estalviaremos y o proximo verano conoixeremos Grecia.
 >
 > *Laster **jakingo dugu** emaitza.* — Luego sabremos o resultau.
 
