@@ -28,7 +28,7 @@ curriculum:
 - id: ukan-plural-objects
   title: 'Liczba mnoga dopełnienia z ukan: ditut, dituzu, ditu, ...'
 - id: partitive-rik
-  title: Partitivus -rik w przeczeniach z dopełnieniem nieokreślonym
+  title: Partytyw -rik w przeczeniach z dopełnieniem nieokreślonym
 - id: gustatzen-zait
   title: '"Gustatzen zait/zaio" — czasownik oznaczający upodobanie (wprowadzenie do NOR-NORI)'
 - id: personal-pronouns
@@ -60,7 +60,7 @@ curriculum:
 - id: noren-case
   title: 'Genetivus NOREN: dzierżawczość -(r)en (Beñaten aita)'
 - id: locative-non
-  title: 'Locativus NON: -(e)n (Bilbon, Donostian, Madrilen)'
+  title: 'Miejscownik NON: -(e)n (Bilbon, Donostian, Madrilen)'
 - id: physical-description
   title: NOLAKOA da? — opis wyglądu z izan + przymiotnik+A
 - id: mental-states
@@ -98,7 +98,7 @@ curriculum:
 - id: directions
   title: Wskazywanie drogi (jo ezkerrera, segi aurrera, gainean/azpian)
 - id: food-bar
-  title: W barze i jedzenie (kafe hutsa, kafesnea, zuritoa, ogitartekoa, sagardoa)
+  title: Bar i jedzenie (kafe hutsa, kafesnea, zuritoa, ogitartekoa, sagardoa)
 - id: meals
   title: Posiłki w ciągu dnia (gosaria, hamaiketakoa, bazkaria, afaria)
 - id: common-verbs
@@ -120,7 +120,7 @@ curriculum:
 - id: nondik-ablative
   title: 'Przypadek NONDIK: -tik (pochodzenie, punkt wyjścia ruchu) — Etxetik nator'
 - id: instrumental-z
-  title: Instrumentalis -z dla środków transportu i sposobu (oinez, autoz, autobusez, trenez, bizikletaz)
+  title: Narzędnik -z dla środków transportu i sposobu (oinez, autoz, autobusez, trenez, bizikletaz)
 - id: route-instructions
   title: Wskazówki dotyczące trasy (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)
 - id: home-rooms
@@ -176,12 +176,12 @@ curriculum:
 - id: frequency-adverbs
   title: Częstotliwość (egunero, beti, askotan, batzuetan, inoiz ez)
 - id: participle-form
-  title: 'Partizipioa: forma czasownika dla czasu przeszłego bliskiego (jan, edan, joan, etorri)'
+  title: 'Partizipioa: forma czasownika dla czasu przeszłego niedawnego (jan, edan, joan, etorri)'
 - id: recent-past-dut
   title: 'Czas przeszły niedawny NOR-NORK: imiesłów + dut/duzu/du (jan dut, ikusi dut)'
 - id: recent-past-naiz
   title: 'Czas przeszły niedawny NOR: imiesłów + naiz/zara/da (joan naiz, etorri naiz)'
 - id: recent-past-time-markers
-  title: Określenia czasu przeszłego bliskiego (gaur, gaur goizean, atzo, atzo arratsaldean)
+  title: Określenia czasu przeszłego niedawnego (gaur, gaur goizean, atzo, atzo arratsaldean)
 - id: a1-exam-review
   title: 'Symulacje egzaminu na poziomie A1: samoocena w stylu testów euskaltegi'

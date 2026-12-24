@@ -171,7 +171,7 @@ export const TEXTOS = {
   },
   pl: {
     titulo: 'Wesprzyj Kaixo',
-    texto: 'Kaixo jest darmowa i taka pozostanie. Jeśli chcesz, możesz zostawić napiwek: niczego nie odblokowuje.',
+    texto: 'Kaixo jest darmowe i takie pozostanie. Jeśli chcesz, możesz zostawić napiwek: niczego nie odblokowuje.',
     pequena: 'Mały napiwek', mediana: 'Średni napiwek', grande: 'Duży napiwek',
     gracias: 'Eskerrik asko! Dziękujemy za wsparcie.',
     pendiente: 'Płatność oczekuje: zostanie sfinalizowana, gdy sklep ją potwierdzi.',

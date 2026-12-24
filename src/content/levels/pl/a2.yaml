@@ -50,7 +50,7 @@ curriculum:
 - id: a2-baldintza-intro
   title: 'Podstawowy tryb warunkowy (baldintza): jeśli... to... (banaiz, banu, joango nintzateke) — wprowadzenie'
 - id: a2-norentzat
-  title: 'Przypadek celowy NORENTZAT: dla kogo (lagunarentzat, niretzat, guretzat)'
+  title: 'Destynatyw NORENTZAT: dla kogo (lagunarentzat, niretzat, guretzat)'
 - id: a2-noraino-norantz
   title: Przypadki NORAINO (-raino, do) i NORANTZ (-rantz, w kierunku)
 - id: a2-norengatik
@@ -74,7 +74,7 @@ curriculum:
 - id: a2-connectors
   title: 'Spójniki: zeren/ze (ponieważ), beraz (dlatego), hala ere (jednakże), gainera (ponadto)'
 - id: a2-distributive
-  title: 'Zdania współrzędne rozłączne: bai...bai, ez...ez, baita...ere, baizik'
+  title: 'Zdania współrzędne dystrybutywne: bai...bai, ez...ez, baita...ere, baizik'
 - id: a2-relative-en
   title: 'Zdania względne z -(e)n: ezagutzen dudan gizona, joaten naizen tabernan'
 - id: a2-causal-clauses

@@ -103,7 +103,7 @@ export const TEXTOS = {
   ru: { antetitulo: 'От той же студии', antes: 'Другие приложения от', despues: '', entradilla: 'Сделано с той же заботой — для повторения дома.',
     apps: { aulixa: 'Викторина для начальной школы (на английском или испанском)' } },
   pl: { antetitulo: 'Od tego samego studia', antes: 'Więcej aplikacji od', despues: '', entradilla: 'Zrobione z tą samą starannością, do powtórek w domu.',
-    apps: { aulixa: 'Quiz dla szkoły podstawowej (po angielsku lub hiszpańsku)' } },
+    apps: { aulixa: 'Powtórki dla szkoły podstawowej (po angielsku lub hiszpańsku)' } },
   ja: { antetitulo: '同じスタジオから', antes: '', despues: 'のほかのアプリ', entradilla: '同じこだわりで作りました。おうちでの復習に。',
     apps: { aulixa: '小学校の復習クイズ（英語・スペイン語）' } },
   ko: { antetitulo: '같은 스튜디오에서', antes: '', despues: '의 다른 앱', entradilla: '같은 정성으로 만들었습니다. 집에서 복습할 때 좋아요.',
