@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { MODELO, comoSuena, entendidas, hayVoz, limpiaModelos, palabras, veredicto } from '../src/lib/gimnasio.mjs';
+import { MODELO, Oreja, comoSuena, entendidas, limpiaModelos, palabras, veredicto } from '../src/lib/gimnasio.mjs';
 
 const todo = (o, h) => entendidas(o, h).every(Boolean);
 
@@ -45,16 +45,64 @@ test('sin nada oido, o ruido, no entiende nada y no falla', () => {
   assert.deepEqual(palabras(null), []);
 });
 
-test('distingue la voz del silencio y del ruido de fondo', () => {
-  const onda = (a, n = 16000) => Float32Array.from({ length: n }, (_, i) => a * Math.sin(i / 12));
-  assert.equal(hayVoz(new Float32Array(16000)), false);
-  assert.equal(hayVoz(onda(0.004)), false);
-  assert.equal(hayVoz(onda(0.05)), true);
-  // una palabra corta en medio de un silencio largo cuenta
-  const corta = new Float32Array(48000);
-  corta.set(onda(0.06, 4000), 20000);
-  assert.equal(hayVoz(corta), true);
-  assert.equal(hayVoz(new Float32Array(100)), false);
+/** Escena a 16 kHz: [segundos, volumen]… de «voz» (tono), sobre un ruido de fondo. */
+function escucha(frase, tramos, { ruido = 0.0008, hz = 16000 } = {}) {
+  const o = new Oreja(frase, hz);
+  let s = 7, t = 0;
+  const azar = () => ((s = (s * 16807) % 2147483647) / 2147483647) * 2 - 1;
+  for (const [dur, vol] of tramos) {
+    const n = Math.round(dur * hz);
+    for (let i = 0; i < n; i += 128) {
+      const c = Float32Array.from({ length: 128 }, (_, k) => vol * Math.sin((i + k) / 9) + ruido * azar());
+      const r = o.oye(c);
+      t += 128 / hz;
+      if (r) return { r, t, o };
+    }
+  }
+  return { r: null, t, o };
+}
+const FRASE = 'etxera noa orain'; // ~1,1 s
+
+test('corta sola algo mas de un segundo despues de hablar', () => {
+  const { r, t } = escucha(FRASE, [[0.8, 0], [1.1, 0.2], [6, 0]]);
+  assert.equal(r, 'fin');
+  assert.ok(t - 1.9 > 1.1 && t - 1.9 < 1.6, `espera ${t - 1.9}`);
+});
+
+test('no corta a quien duda un segundo y medio a mitad de frase', () => {
+  const { r, t } = escucha(FRASE, [[0.8, 0], [0.5, 0.2], [1.5, 0], [0.6, 0.2], [6, 0]]);
+  assert.equal(r, 'fin');
+  assert.ok(t > 3.4 + 1.1, `ha cortado en ${t}`);
+});
+
+test('el umbral es relativo: microfono flojo, calle y ruido que sube', () => {
+  assert.equal(escucha(FRASE, [[0.8, 0], [1.1, 0.012], [6, 0]], { ruido: 0.0004 }).r, 'fin');
+  const calle = escucha(FRASE, [[0.8, 0], [1.1, 0.2], [6, 0]], { ruido: 0.04 });
+  assert.equal(calle.r, 'fin');
+  assert.ok(calle.t < 3.8);
+});
+
+test('si no oye nada, para a los 6 segundos y dice que no ha habido voz', () => {
+  for (const ruido of [0, 0.0008, 0.03]) {
+    const { r, t, o } = escucha(FRASE, [[20, 0]], { ruido });
+    assert.equal(r, 'nada');
+    assert.ok(Math.abs(t - 6) < 0.1);
+    assert.equal(o.voz, false);
+  }
+  // un golpe en la mesa no es voz
+  assert.equal(escucha(FRASE, [[1, 0], [0.05, 0.6], [20, 0]]).r, 'nada');
+});
+
+test('tiene un tope si el ruido no baja nunca', () => {
+  const { r, t, o } = escucha(FRASE, [[0.8, 0], [60, 0.2]]);
+  assert.ok(['tope', 'fin'].includes(r));
+  assert.ok(t <= 0.8 + o.tope + 0.1);
+});
+
+test('avisa una sola vez y funciona a 44,1 y 48 kHz', () => {
+  for (const hz of [44100, 48000]) assert.equal(escucha(FRASE, [[0.8, 0], [1.1, 0.2], [6, 0]], { hz }).r, 'fin');
+  const { o } = escucha(FRASE, [[0.8, 0], [1.1, 0.2], [6, 0]]);
+  assert.equal(o.oye(new Float32Array(48000)), null);
 });
 
 test('el veredicto', () => {

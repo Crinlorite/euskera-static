@@ -33,19 +33,85 @@ export async function limpiaModelos(caches, actual = MODELO) {
   return borrados;
 }
 
+/** Segundos que se tarda en decir la frase sin prisa: unas 13 letras por segundo. */
+export function duracionEsperada(frase) {
+  return Math.max(0.5, palabras(frase).join('').length / 13);
+}
+
 /**
- * ¿Hay voz en la grabación (16 kHz)? Con silencio el reconocedor se inventa frases
- * larguísimas («eta hiru, eta hiru…») y tiene al alumno esperando para nada. Mira el
- * tramo de 30 ms más fuerte: el ruido de un cuarto queda muy por debajo.
+ * Decide cuándo cortar la grabación, solo con el volumen de lo que va entrando.
+ *
+ * - El umbral es RELATIVO al ruido de fondo del momento (tele, calle, micrófono
+ *   flojo): lo que más bajo ha sonado en los últimos segundos. Si el ruido sube y se
+ *   queda, el umbral sube con él.
+ * - Corta tras una pausa. Un alumno va despacio y duda entre palabra y palabra, así
+ *   que la pausa es más larga mientras le falte frase por decir, y en frases largas.
+ *   Medido el 24-dic-2026 con 200 frases: si alguien se para 1 s a mitad, lo corta
+ *   en 7; y al acabar espera 1,3 s (con 1,1 s cortaba a 61).
+ * - Si no oye voz en 6 s, para. Y hay un tope, por si el ruido no baja nunca.
+ *
+ * Uso: `oye(trozo)` con cada trozo de audio; devuelve null mientras escucha, o
+ * 'fin' | 'nada' | 'tope' una sola vez.
  */
-export function hayVoz(muestras, minimo = 0.008) {
-  const n = 480;
-  for (let i = 0; i + n <= muestras.length; i += n) {
-    let s = 0;
-    for (let k = i; k < i + n; k++) s += muestras[k] * muestras[k];
-    if (Math.sqrt(s / n) >= minimo) return true;
+export class Oreja {
+  constructor(frase, hz) {
+    this.n = Math.round(hz * 0.03);             // tramos de 30 ms
+    this.suma = 0; this.k = 0; this.tramos = 0;
+    this.esperada = duracionEsperada(frase);
+    this.pausaLarga = Math.min(2.8, 2.2 + 0.1 * Math.max(0, palabras(frase).length - 3));
+    this.pausaCorta = Math.min(1.7, 1.3 + 0.08 * Math.max(0, palabras(frase).length - 3));
+    this.tope = 4 + 3 * this.esperada;           // desde que empieza a hablar
+    this.ultimos = [];                           // volumen de los últimos 3 s
+    this.racha = 0;
+    this.empezo = 0; this.ultimaVoz = 0; this.hablado = 0;
+    /** ¿Ha oído voz? Lo mira también quien pulsa «Parar». */
+    this.voz = false;
+    /** 0-1, para el medidor. */
+    this.nivel = 0;
+    this.acabado = null;
   }
-  return false;
+
+  oye(trozo) {
+    if (this.acabado) return null;
+    for (let i = 0; i < trozo.length; i++) {
+      this.suma += trozo[i] * trozo[i];
+      if (++this.k < this.n) continue;
+      const v = Math.sqrt(this.suma / this.n);
+      this.suma = 0; this.k = 0;
+      this.acabado = this.tramo(v);
+      if (this.acabado) return this.acabado;
+    }
+    return null;
+  }
+
+  tramo(v) {
+    const t = ++this.tramos * 0.03;
+    this.ultimos.push(v);
+    if (this.ultimos.length > 100) this.ultimos.shift();
+    // Ruido de fondo: el décimo más bajo de los últimos 3 s.
+    const orden = [...this.ultimos].sort((a, b) => a - b);
+    const ruido = orden[Math.floor(orden.length * 0.1)];
+    const pico = orden[orden.length - 1];
+    // Por encima del ruido y, además, no muy por debajo de lo más fuerte que ha sonado:
+    // la tele del cuarto de al lado también es voz, pero suena más floja que el alumno.
+    const umbral = Math.max(0.003, ruido * 3, this.voz ? Math.max(pico, this.fuerte ?? 0) * 0.12 : 0);
+    this.nivel = Math.min(1, Math.max(0, v - ruido) / Math.max(0.05, (this.fuerte ?? pico) * 0.8));
+    if (v >= umbral) {
+      this.racha++;
+      // Un golpe o un clic no es voz: hacen falta unos 120 ms seguidos.
+      if (this.racha >= 4) {
+        if (!this.voz) { this.voz = true; this.empezo = t - 0.12; }
+        // Lo hablado incluye los huecos cortos (consonantes flojas), no las pausas.
+        this.hablado += Math.min(t - (this.ultimaVoz || this.empezo), t - this.ultimaVoz > 0.3 ? 0.12 : 0.3);
+        this.ultimaVoz = t;
+        this.fuerte = Math.max(v, (this.fuerte ?? 0) * 0.995);
+      }
+    } else this.racha = 0;
+    if (!this.voz) return t >= 6 ? 'nada' : null;
+    const pausa = this.hablado < this.esperada * 0.7 ? this.pausaLarga : this.pausaCorta;
+    if (t - this.ultimaVoz >= pausa) return 'fin';
+    return t - this.empezo >= this.tope ? 'tope' : null;
+  }
 }
 
 /** Minúsculas, sin tildes ni signos; el guion no separa («aitona-amonak» es una). */

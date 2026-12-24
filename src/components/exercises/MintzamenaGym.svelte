@@ -11,11 +11,11 @@
   //
   // El veredicto compara la transcripción con la frase OBJETIVO (sabemos qué
   // debe decir): palabras reconocidas, en positivo. No puntúa el examen.
-  import { onDestroy } from 'svelte';
+  import { onDestroy, tick } from 'svelte';
   import audioManifest from '../../data/audio-eu.json';
   import { t, tf } from '../../i18n/ui';
   import type { LocaleCode } from '../../i18n/config';
-  import { MODELO, entendidas, hayVoz, limpiaModelos, palabras, veredicto } from '../../lib/gimnasio.mjs';
+  import { MODELO, Oreja, entendidas, limpiaModelos, palabras, veredicto } from '../../lib/gimnasio.mjs';
 
   export let locale: LocaleCode = 'es';
 
@@ -66,6 +66,12 @@
   let recNode: AudioWorkletNode | ScriptProcessorNode | null = null;
   let recSrc: MediaStreamAudioSourceNode | null = null;
   let pcmChunks: Float32Array[] = [];
+  // Decide sola cuándo ha terminado de hablar (lib/gimnasio.mjs).
+  let oreja: Oreja | null = null;
+  let nivel = 0;
+  // Por si el micrófono deja de mandar audio (una llamada, el bloqueo): sin trozos,
+  // la Oreja no puede cortar.
+  let guardia: ReturnType<typeof setTimeout> | null = null;
 
   async function primeCache() {
     // transformers.js busca en SU caché ('transformers-cache') con la URL
@@ -147,24 +153,34 @@
       recStream = await navigator.mediaDevices.getUserMedia({ audio: true });
       recCtx = new AudioContext();               // rate nativo del dispositivo
       pcmChunks = [];
+      oreja = new Oreja(target, recCtx.sampleRate);
+      nivel = 0;
+      const trozo = (c: Float32Array) => {
+        if (!recCtx || !oreja) return;
+        pcmChunks.push(c);
+        const fin = oreja.oye(c);
+        nivel = oreja.nivel;
+        if (fin) stopRec();
+      };
       recSrc = recCtx.createMediaStreamSource(recStream);
       try {
         const url = URL.createObjectURL(new Blob([WORKLET_SRC], { type: 'application/javascript' }));
         await recCtx.audioWorklet.addModule(url);
         URL.revokeObjectURL(url);
         const node = new AudioWorkletNode(recCtx, 'pcm-tap');
-        node.port.onmessage = (e) => pcmChunks.push(e.data);
+        node.port.onmessage = (e) => trozo(e.data);
         recSrc.connect(node);
         recNode = node;
       } catch {
         // Fallback: ScriptProcessor (viejuno pero universal)
         const sp = recCtx.createScriptProcessor(4096, 1, 1);
-        sp.onaudioprocess = (e) => pcmChunks.push(new Float32Array(e.inputBuffer.getChannelData(0)));
+        sp.onaudioprocess = (e) => trozo(new Float32Array(e.inputBuffer.getChannelData(0)));
         recSrc.connect(sp);
         sp.connect(recCtx.destination);
         recNode = sp;
       }
       phase = 'recording';
+      guardia = setTimeout(stopRec, (8 + oreja.tope) * 1000);
     } catch (e: any) {
       errMsg = e?.name === 'NotFoundError'
         ? t(locale, 'gym.err.mic.none')
@@ -173,13 +189,21 @@
     }
   }
 
+  /** Cierra el micrófono. Siempre: al terminar, al cambiar de frase y al salir de la página. */
+  function cierraMicro() {
+    if (guardia) { clearTimeout(guardia); guardia = null; }
+    try { recSrc?.disconnect(); recNode?.disconnect(); } catch {}
+    recStream?.getTracks().forEach((tr) => tr.stop());
+    void recCtx?.close().catch(() => {});
+    recCtx = null; recNode = null; recSrc = null; recStream = null;
+    nivel = 0;
+  }
+
+  /** Corta la grabación y la corrige. La llama la Oreja, o quien pulsa «Parar». */
   function stopRec() {
     if (!recCtx) return;
     const rate = recCtx.sampleRate;
-    try { recSrc?.disconnect(); recNode?.disconnect(); } catch {}
-    recStream?.getTracks().forEach((tr) => tr.stop());
-    recCtx.close();
-    recCtx = null; recNode = null; recSrc = null; recStream = null;
+    cierraMicro();
     const total = pcmChunks.reduce((a, c) => a + c.length, 0);
     const raw = new Float32Array(total);
     let off = 0;
@@ -219,6 +243,15 @@
     return rendered.getChannelData(0);
   }
 
+  /** Espera a que lo último que ha cambiado esté en pantalla (o 150 ms, si no se ve). */
+  async function pintado() {
+    await tick();
+    await new Promise<void>((r) => {
+      setTimeout(r, 150);
+      requestAnimationFrame(() => setTimeout(r, 0));
+    });
+  }
+
   async function analyze(raw: Float32Array<ArrayBuffer>, rate: number) {
     phase = 'thinking';
     if (myUrl) URL.revokeObjectURL(myUrl);
@@ -226,16 +259,22 @@
     try {
       if (raw.length < rate * 0.3) throw new Error(t(locale, 'gym.err.short'));
       const mono = await resampleTo16k(raw, rate);
-      if (!hayVoz(mono)) {
+      // El motor ocupa el hilo de la página: sin esperar a que se pinte «Analizando…»,
+      // se seguiría viendo «Te escucho…» un par de segundos con la grabación ya cortada.
+      await pintado();
+      // Sin voz no se analiza: el reconocedor se inventaría una frase.
+      if (!oreja?.voz) {
         heard = '';
         hits = palabras(target).map(() => false);
         phase = 'result';
         return;
       }
       // Tope de texto: las frases son cortas y sin él, con ruido, no acaba nunca.
+      const inicio = performance.now();
       const out = await transcriber(mono, { language: 'basque', task: 'transcribe', max_new_tokens: 60 });
       heard = (out?.text ?? '').trim();
       hits = entendidas(target, heard);
+      performance.measure('kaixo-gimnasio', { start: inicio });
       phase = 'result';
     } catch (e) {
       errMsg = tf(locale, 'gym.err.analyze', `${e}`.slice(0, 120));
@@ -244,11 +283,15 @@
   }
 
   function next() {
+    cierraMicro();
     idx = (idx + 1) % phrases.length;
     heard = ''; hits = []; myUrl = null;
     phase = 'ready';
   }
   function reshuffle() {
+    const grababa = phase === 'recording';
+    cierraMicro();
+    if (grababa) phase = 'ready';
     phrases = pick10(); idx = 0; heard = ''; hits = []; myUrl = null;
     if (phase === 'result') phase = 'ready';
   }
@@ -256,7 +299,7 @@
   $: nOk = hits.filter(Boolean).length;
   $: verdict = hits.length === 0 ? '' : t(locale, `gym.v.${veredicto(hits)}`);
 
-  onDestroy(() => { refAudio?.pause(); if (myUrl) URL.revokeObjectURL(myUrl); });
+  onDestroy(() => { cierraMicro(); refAudio?.pause(); if (myUrl) URL.revokeObjectURL(myUrl); });
 </script>
 
 <div class="gym">
@@ -291,6 +334,13 @@
           <button class="btn btn-secondary" on:click={playMine}>▶ {t(locale, 'gym.mine')}</button>
         {/if}
       </div>
+
+      {#if phase === 'recording'}
+        <div class="escucha" role="status">
+          <span class="nivel" aria-hidden="true"><span style={`transform: scaleX(${Math.max(0.03, nivel)})`}></span></span>
+          <span>{t(locale, 'gym.listening')}</span>
+        </div>
+      {/if}
 
       {#if phase === 'result'}
         <div class="result">
@@ -327,6 +377,10 @@
   .row { display: flex; gap: var(--s-3); flex-wrap: wrap; align-items: center; }
   .row.foot { justify-content: space-between; }
   .rec { animation: pulse 1s ease-in-out infinite; }
+  .escucha { display: grid; gap: var(--s-2); color: var(--c-text-muted); font-size: 0.95rem; }
+  .nivel { display: block; block-size: 8px; border-radius: var(--r-pill); background: var(--c-border); overflow: hidden; }
+  .nivel > span { display: block; block-size: 100%; border-radius: inherit; background: var(--c-green-strong); transform-origin: left; transition: transform 80ms linear; }
+  :global([dir='rtl']) .nivel > span { transform-origin: right; }
   .result { display: grid; gap: var(--s-2); }
   .words { display: flex; gap: var(--s-2); flex-wrap: wrap; font-size: 1.2rem; font-weight: 700; margin: 0; }
   .words .ok { color: var(--c-green-strong); }
