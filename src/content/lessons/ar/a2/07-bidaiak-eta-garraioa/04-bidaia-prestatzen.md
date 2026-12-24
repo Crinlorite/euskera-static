@@ -19,7 +19,7 @@ exercises:
   - أنا أجهز حقيبة السفر
   - عادةً أجهز حقيبة السفر ليلاً
   answer: 0
-  explanation: '*Prestatuko dut* = مستقبل (*prestatu* + *-ko*). الليلة الماضية كانت ستكون *prestatu nuen*؛ الآن, *prestatzen ari naiz*.'
+  explanation: '*Prestatuko dut* = مستقبل (*prestatu* + *-ko*). الليلة الماضية كانت ستكون *prestatu nuen*؛ الآن، *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
   type: multiple-choice
   prompt: ما هي الوثيقة التي تحتاجها للسفر إلى الخارج؟
@@ -118,7 +118,7 @@ exercises:
 
 ## حقيبة السفر
 
-| العربية | اللغة الباسكية |
+| العربية | الباسكية |
 |---|---|
 | حقيبة السفر / حقيبة الظهر | *maleta / motxila* |
 | الوثائق | *agiriak* |

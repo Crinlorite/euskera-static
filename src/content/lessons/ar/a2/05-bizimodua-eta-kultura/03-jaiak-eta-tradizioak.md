@@ -45,7 +45,7 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-    - { eu: "jaia", es: "الاحتفال" }
+    - { eu: "jaia", es: "العيد / المهرجان" }
     - { eu: "ospakizuna", es: "الاحتفال" }
     - { eu: "tradizioa", es: "التقليد" }
     - { eu: "ohitura", es: "العادة" }
@@ -82,7 +82,7 @@ exercises:
 | 31 ديسمبر | *Urtezahar* | ليلة رأس السنة |
 | 24 ديسمبر | *Olentzero* | شخصية بائع الفحم الذي يجلب الهدايا |
 | فبراير / مارس | *Inauteriak / Aratusteak* | الكرنفالات |
-| 5 فبراير | *Santa Agata* (popular: *Santa Ageda*) | أغاني تقليدية تُغنى عند البيوت |
+| 5 فبراير | *Santa Agata* (شعبيًا: *Santa Ageda*) | أغاني تقليدية تُغنى عند البيوت |
 | كل عامين | *Korrika* | سباق شعبي لدعم اللغة الباسكية |
 | أغسطس | *Aste Nagusia* | الأسبوع الكبير في بلباو |
 | محلي (كل قرية) | *Herriko jaiak* | احتفالات القرية |
@@ -91,7 +91,7 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| احتفال | *jaia* |
+| عيد / مهرجان | *jaia* |
 | احتفال | *ospakizuna* |
 | تقليد | *tradizioa* |
 | عادة | *ohitura* |
@@ -143,7 +143,7 @@ exercises:
 | لا في س ولا في ص | *Ez X-(e)an, ez Y-(e)an* |
 | ليس فقط س، بل ص أيضاً | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — يُحتفل بنار سان خوان في كل من دونستيا وبلباو.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — يُحتفل بنار سان خوان في كل من دونوستيا وبلباو.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — يقام سباق *Korrika* في كل من هيغوالدي وإيبارالدي.
 

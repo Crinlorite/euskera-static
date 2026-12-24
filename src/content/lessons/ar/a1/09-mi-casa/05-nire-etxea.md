@@ -102,7 +102,7 @@ exercises:
 | *Zenbat gela ditu?* | كم غرفة فيه؟ |
 | *Norekin bizi zara?* | مع من تعيش؟ |
 | *Zenbatgarren solairuan bizi zara?* | في أي طابق تعيش؟ |
-| *Etxeak badu igogailua / balkoia / terraza?* | هل في البيت مصعد / شرفة / سطح؟ |
+| *Etxeak badu igogailua / balkoia / terraza?* | هل في البيت مصعد / شرفة / تراس؟ |
 
 ## صفات مفيدة لوصف المنزل
 

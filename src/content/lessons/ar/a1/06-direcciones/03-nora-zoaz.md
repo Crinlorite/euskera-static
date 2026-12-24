@@ -128,7 +128,7 @@ exercises:
 
 | نهاية المكان | النمط | مثال |
 |---|---|---|
-| -a (عضوية، *eskola*) | + ra | eskola → **eskolara** |
+| -a (أصلية، *eskola*) | + ra | eskola → **eskolara** |
 | حرف علة بدون -a في النهاية (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
 | حرف ساكن (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
 
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — للمشي. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — للسباحة. |
 
-> **النمط:** *(جذر الفعل: اسم المفعول بدون -i أو -tu أو -du) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هذا يعادل بشكل أساسي "لـِ + المصدر" في العربية.
+> **النمط:** *(جذر الفعل: صيغة partizipioa بدون -i أو -tu أو -du) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هذا يعادل بشكل أساسي "لـِ + المصدر" في العربية.
 
 ## محادثة قصيرة
 

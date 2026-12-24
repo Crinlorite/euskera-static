@@ -33,7 +33,7 @@ exercises:
   explanation: '*Atzo* = أمس. *Egon nintzen* = كنتُ. ماضٍ تام: حدث محدد ومنتهٍ.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
-  prompt: قبل عامين كنا جيران = *Duela bi urte bizilagunak* ___ .
+  prompt: قبل عامين كنا جيرانًا = *Duela bi urte bizilagunak* ___ .
   answers:
   - ginen
   explanation: صيغة الماضي من *izan* للضمير *gu* (نحن) هي *ginen*.
@@ -80,7 +80,7 @@ exercises:
   - eu: Atzo etxean nintzen
     es: أمس كنتُ في البيت
   - eu: Joan den astean Donostian
-    es: الأسبوع الماضي في سان سيباستيان
+    es: الأسبوع الماضي في دونوستيا
   - eu: Ikasleak ginen
     es: كنا طلاباً
   - eu: Bart pozik nengoen
@@ -93,7 +93,7 @@ exercises:
 
 أنت تعرف بالفعل **الماضي القريب** (*joan naiz*, *jan dut*) من المستوى A1. في المستوى A2، ستخطو خطوة حاسمة: **الماضي التام** (*iragan burutua*). إنه يعادل "كنت / فعلت / قلت" الذي تستخدمه لسرد أحداث منتهية، بعيدة أو مضى عليها وقت طويل.
 
-يركز هذا الدرس الأول على أفعال NOR: **izan** و **egon** في صيغة الماضي. انتبه: *nintzen, zinen, zen…* هي أيضًا الفعل المساعد الذي يُكوَّن به الماضي التام لأفعال NOR: **اسم المفعول + nintzen** (*joan nintzen* = ذهبت، *etorri zen* = جاء، *egon ginen* = بقينا).
+يركز هذا الدرس الأول على أفعال NOR: **izan** و **egon** في صيغة الماضي. انتبه: *nintzen, zinen, zen…* هي أيضًا الفعل المساعد الذي يُكوَّن به الماضي التام لأفعال NOR: **partizipioa + nintzen** (*joan nintzen* = ذهبت، *etorri zen* = جاء، *egon ginen* = بقينا).
 
 ## ماضي الفعل *izan* (يكون)
 
@@ -121,7 +121,7 @@ exercises:
 | zuek | **zeundeten** | كنتم / كنتن (متواجدين/ات) |
 | haiek | **zeuden** | كانوا / كن (متواجدين/ات) |
 
-> انتبه: *nengoen* تعني "كنتُ" (كيف كنت أو أين كنت في تلك اللحظة). وللتعبير عن "مكثتُ" (حدث منتهٍ) يُستخدم اسم المفعول + الفعل المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (كنت في البيت أمس ورنّ الهاتف) / *Atzo egun osoan etxean **egon nintzen*** (مكثت في البيت طوال يوم أمس).
+> انتبه: *nengoen* تعني "كنتُ" (كيف كنت أو أين كنت في تلك اللحظة). وللتعبير عن "مكثتُ" (حدث منتهٍ) يُستخدم partizipioa + الفعل المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (كنت في البيت أمس ورنّ الهاتف) / *Atzo egun osoan etxean **egon nintzen*** (مكثت في البيت طوال يوم أمس).
 
 ## التمييز: *izan* في الماضي مقابل *egon* في الماضي
 

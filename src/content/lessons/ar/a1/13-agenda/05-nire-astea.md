@@ -121,7 +121,7 @@ exercises:
 
 ## قصة قصيرة: أسبوع Iratxe
 
-اقرأ جدول المواعيد المُختلق هذا ولاحظ علامات التوقيت:
+اقرأ جدول المواعيد الافتراضي هذا ولاحظ علامات التوقيت:
 
 > *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 

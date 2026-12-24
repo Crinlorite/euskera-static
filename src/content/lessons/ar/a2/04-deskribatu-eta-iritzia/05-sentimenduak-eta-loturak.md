@@ -85,7 +85,7 @@ exercises:
   - eu: Lotsa ematen dit
     es: يُشعرني بالخجل
   - eu: Urduri jartzen naiz
-    es: أصبحت متوتراً
+    es: أتوتّر / أصير متوتراً
 ---
 
 يدمج هذا الدرس قسمين مهمين جداً من المستوى A2:
@@ -106,7 +106,7 @@ exercises:
 | غاضب | *Haserre nago* |
 | متوتر | *Urduri nago* |
 | هادئ | *Lasai nago* |
-| ملل | *Aspertuta nago* |
+| شاعر بالملل | *Aspertuta nago* |
 | متعب | *Nekatuta nago* |
 | خجلان | *Lotsatuta nago* |
 | مغرم | *Maitemindurik nago* |
@@ -148,7 +148,7 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| أصبحت متوتراً | *Urduri **jartzen naiz*** |
+| أتوتّر (أصير متوتراً) | *Urduri **jartzen naiz*** |
 | أصبح حزيناً | *Triste **jarri zen*** |
 | أصبحنا سعداء | *Pozik **jarri ginen*** |
 | يغضب لأتفه الأسباب | *Edozergatik haserretzen da* |
@@ -229,7 +229,7 @@ exercises:
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — لم يأتِ لا Anboto ولا Olatz.
 >
-> *Bai goizean, bai arratsaldean, lan egin behar dut.* — يجب أن أعمل سواء في الصباح أو في المساء.
+> *Bai goizean, bai arratsaldean, lan egin behar dut.* — يجب أن أعمل سواء في الصباح أو بعد الظهر.
 
 ## نص رأي قصير
 

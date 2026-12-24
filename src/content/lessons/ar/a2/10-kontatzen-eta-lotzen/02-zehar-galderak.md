@@ -29,7 +29,7 @@ exercises:
   - duela
   - dute
   answer: 1
-  explanation: 'بعد *ea* (إذا)، يأخذ الفعل المساعد **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) تُستخدم للتأكيدات ("يقول أن...")، وليس للأسئلة.'
+  explanation: 'بعد *ea* (إذا)، يأخذ الفعل المساعد **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) تُستخدم للتأكيدات ("يقول إن...")، وليس للأسئلة.'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
   prompt: أي جملة تستخدم السؤال غير المباشر مع "non" بشكل صحيح؟
@@ -52,7 +52,7 @@ exercises:
   answers:
   - duen
   - daukan
-  explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). كلا الشكلين صالحان للتعبير عن "إذا كان لديه/لديها".'
+  explanation: 'Ea + -n: du → du**en** (أو dauka → dauka**n**). كلا الشكلين صالحان للتعبير عن "إذا كان لديه/لديها".'
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
@@ -61,9 +61,9 @@ exercises:
   - eu: ea etorriko den
     es: لنرى ما إذا كان سيأتي
   - eu: galdetu
-    es: أن تسأل
+    es: يسأل
   - eu: erantzun
-    es: أن تجيب
+    es: يجيب
   - eu: ez dakit non dagoen
     es: لا أعرف أين هو
   - eu: ez dakit zer nahi duen
@@ -147,7 +147,7 @@ exercises:
 
 لا تخلط بين السؤال غير المباشر والتأكيد غير المباشر (الوحدة 04):
 
-> *Esan dit etorriko **dela**.* — لقد قال لي **أنه** سيأتي. (تأكيد → **-la**)
+> *Esan dit etorriko **dela**.* — لقد قال لي **إنه** سيأتي. (تأكيد → **-la**)
 >
 > *Galdetu dit **ea** etorriko **den**.* — لقد سألني **ما إذا كان** سيأتي. (سؤال → **-n**)
 

@@ -19,7 +19,7 @@ exercises:
     - "انتقلت إلى فيتوريا عام 1990"
     - "عملت في فيتوريا حتى عام 1990"
   answer: 1
-  explanation: "*Jaio* = يولد: jaio nintzen = ولدتُ. مع السنة في صيغة inesivo: 1990**ean** (في 1990؛ *hamar* ينتهي بحرف ساكن: قارن مع 1982**an**)."
+  explanation: "*Jaio* = يولد: jaio nintzen = ولدتُ. مع السنة في صيغة ظرف المكان: 1990**ean** (في 1990؛ *hamar* ينتهي بحرف ساكن: قارن مع 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: ما هو الترتيب الطبيعي للسيرة الذاتية؟

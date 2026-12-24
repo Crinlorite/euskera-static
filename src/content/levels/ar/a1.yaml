@@ -172,15 +172,15 @@ curriculum:
 - id: daily-routine
   title: الروتين اليومي (esnatu, jaiki, gosaldu, dutxatu, lan egin, bazkaldu, afaldu, lo egin)
 - id: habitual-aspect
-  title: 'صيغة العادة: اسم المفعول + -tzen / -ten (egunero gosaltzen dut)'
+  title: 'صيغة العادة: partizipioa + -tzen / -ten (egunero gosaltzen dut)'
 - id: frequency-adverbs
   title: التكرار (egunero, beti, askotan, batzuetan, inoiz ez)
 - id: participle-form
   title: 'Partizipioa: صيغة الفعل للماضي القريب (jan, edan, joan, etorri)'
 - id: recent-past-dut
-  title: 'الماضي القريب NOR-NORK: اسم المفعول + dut/duzu/du (jan dut, ikusi dut)'
+  title: 'الماضي القريب NOR-NORK: partizipioa + dut/duzu/du (jan dut, ikusi dut)'
 - id: recent-past-naiz
-  title: 'الماضي القريب NOR: اسم المفعول + naiz/zara/da (joan naiz, etorri naiz)'
+  title: 'الماضي القريب NOR: partizipioa + naiz/zara/da (joan naiz, etorri naiz)'
 - id: recent-past-time-markers
   title: ظروف الماضي القريب (gaur, gaur goizean, atzo, atzo arratsaldean)
 - id: a1-exam-review

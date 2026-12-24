@@ -121,9 +121,9 @@ exercises:
 | النوع | البنية | مثال |
 |---|---|---|
 | متعدٍ | partizipio (بدون النهاية النهائية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (يمكنك قراءة الكتاب) |
-| لازم | اسم المفعول (بدون النهاية النموذجية) + *naiteke* إلخ. | *Etor **zaitezke**?* (هل يمكنك المجيء؟) |
+| لازم | partizipioa (بدون النهاية المعتادة) + *naiteke* إلخ. | *Etor **zaitezke**?* (هل يمكنك المجيء؟) |
 
-> **جذر الفعل:** في صيغة ahalera، يظهر اسم المفعول "مبتورًا" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية نموذجية.
+> **جذر الفعل:** في صيغة ahalera، تظهر صيغة partizipioa "مبتورةً" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية معتادة.
 
 ## *Ezin* — عدم الاستطاعة
 
@@ -148,7 +148,7 @@ exercises:
 |---|---|
 | **nezakeen** | كنت أستطيعه (صيغة الإمكان في الماضي) |
 | **zezakeen** | كان يستطيعه |
-| **nintekeen** | كنت أستطيع (NOR ماضي) |
+| **nintekeen** | كنت أستطيع (NOR ماضٍ) |
 | **ezin nintzen** | لم أكن أستطيع (NOR) |
 | **ezin nuen** | لم أكن أستطيعه (NOR-NORK) |
 

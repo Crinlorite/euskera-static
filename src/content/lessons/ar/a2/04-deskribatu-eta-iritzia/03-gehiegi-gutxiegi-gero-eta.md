@@ -33,21 +33,21 @@ exercises:
   explanation: '*Gero eta + صفة-ago* = "أكثر فأكثر X". إنها صيغة المقارنة التدريجية.'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
-  prompt: هذا القميص كبير جدًا = Alkandora hau ___ da.
+  prompt: هذا القميص كبير أكثر من اللازم = Alkandora hau ___ da.
   answers:
   - handiegia
-  explanation: 'اللاحقة -egi مع الصفة + -a النهائية: *handi → handiegia* = كبير جدًا.'
+  explanation: 'اللاحقة -egi مع الصفة + -a النهائية: *handi → handiegia* = كبير أكثر من اللازم.'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
     - { eu: "gehiegi", es: "أكثر من اللازم" }
     - { eu: "gutxiegi", es: "أقل مما ينبغي / غير كافٍ" }
-    - { eu: "handiegia", es: "كبير جدًا" }
-    - { eu: "txikiegia", es: "صغير جدًا" }
-    - { eu: "garestiegia", es: "غالٍ جدًا" }
-    - { eu: "beroegia", es: "ساخن جدًا" }
-    - { eu: "goizegi", es: "مبكر جدًا" }
-    - { eu: "beranduegi", es: "متأخر جدًا" }
+    - { eu: "handiegia", es: "كبير أكثر من اللازم" }
+    - { eu: "txikiegia", es: "صغير أكثر من اللازم" }
+    - { eu: "garestiegia", es: "غالٍ أكثر من اللازم" }
+    - { eu: "beroegia", es: "ساخن أكثر من اللازم" }
+    - { eu: "goizegi", es: "مبكر أكثر من اللازم" }
+    - { eu: "beranduegi", es: "متأخر أكثر من اللازم" }
     - { eu: "gero eta hobea", es: "أفضل فأفضل" }
     - { eu: "gero eta okerragoa", es: "أسوأ فأسوأ" }
     - { eu: "gero eta gehiago", es: "أكثر فأكثر" }
@@ -154,9 +154,9 @@ exercises:
 |---|---|---|
 | قليلاً | *pixka bat* | *Pixka bat handiagoa* (أكبر قليلاً) |
 | بعض الشيء | *zerbait / zertxobait* | *Zertxobait txikiagoa* (أصغر بعض الشيء) |
-| إلى حد كبير | *dezente* | *Dezente hobea* (أفضل بكثير) |
+| إلى حد كبير | *dezente* | *Dezente hobea* (أفضل إلى حد كبير) |
 | كثيرًا | *askoz* | *Askoz hobea* (أفضل بكثير) |
-| كثيرًا جدًا | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| كثيرًا جدًا | *askoz ere* | *Askoz ere hobea* (أفضل بكثير جدًا) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — هذا المنزل أكبر بكثير من منزلك.
 >
@@ -167,7 +167,7 @@ exercises:
 ما بعد المستوى A2 الصارم، من المفيد التعرف على:
 
 - *Hain* + صفة + *non/ezen* — جدًا... لدرجة أن: *Hain pozik zegoen, non kantatzen hasi zen* (كان سعيدًا جدًا لدرجة أنه بدأ يغني).
-- *Hainbeste* — الكثير (كمية مؤكدة): *Hainbeste lan dago!*
+- *Hainbeste* — كل هذا القدر / الكثير جدًا (كمية توكيدية): *Hainbeste lan dago!*
 
 ## نص قصير
 

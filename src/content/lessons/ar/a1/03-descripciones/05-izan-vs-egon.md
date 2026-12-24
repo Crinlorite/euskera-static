@@ -119,7 +119,7 @@ exercises:
 2. **هل تنتهي الكلمة بـ `-ik` أو `-ta` أو هل هي ظرف (مثل `ondo`، `gaizki`)؟** غالبًا ما تأتي مع *egon*.
 3. **هل أصف سمة جسدية دائمة (طويل، سمين، شاب)؟** تأتي مع *izan* + `-a`.
 
-## حالات نموذجية في المستوى A1
+## حالات شائعة في المستوى A1
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — أنا مجتهدة، ولكني اليوم متعبة.
 - *Egoitz oso jatorra da, baina haserre dago.* — Egoitz لطيف جدًا، ولكنه غاضب.

@@ -40,7 +40,7 @@ exercises:
   explanation: '*atsegina* أو *jatorra* تصلحان لـ "لطيفة" / "ودودة".'
 - id: ex-iza-fb2
   type: fill-in-blank
-  prompt: Hura isila da, baina ni ___ naiz. (هو هادئ، لكنني أنا ثرثار)
+  prompt: Hura isila da, baina ni ___ naiz. (هو قليل الكلام، لكنني أنا ثرثار)
   answers:
   - berritsua
   explanation: '*berritsua* = ثرثار — عكس *isila*.'
@@ -50,15 +50,15 @@ exercises:
   - eu: alaia
     es: سعيد، مَرِح
   - eu: jatorra
-    es: لطيفة، ودودة
+    es: ودودة، ظريفة
   - eu: atsegina
-    es: لطيف، ودود
+    es: لطيف، دمث
   - eu: ona
     es: جيد/جيدة
   - eu: txarra
     es: سيء/سيئة
   - eu: isila
-    es: هادئ/صامت
+    es: قليل الكلام/صامت
   - eu: berritsua
     es: ثرثار
   - eu: lasaia
@@ -76,7 +76,7 @@ exercises:
   - eu: bihurria
     es: مشاغب
   - eu: zintzoa
-    es: جاد، أمين
+    es: مهذّب، أمين
   - eu: serioa
     es: جاد
   - eu: lotsatia
@@ -110,17 +110,17 @@ exercises:
 
 تأتي الصفات دائمًا تقريبًا في أزواج من الأضداد:
 
-| Euskera | العربية | العكس |
+| الباسكية | العربية | العكس |
 |---|---|---|
 | *alaia* | سعيد، مَرِح | *triste* (حزين — لكن انتبه، هذه حالة) |
-| *jatorra* | لطيف، ودود | — |
-| *atsegina* | لطيف، ودود | — |
+| *jatorra* | ودود، ظريف | — |
+| *atsegina* | لطيف، دمث | — |
 | *ona* | جيد | *txarra* (سيء) |
-| *isila* | هادئ، صامت | *berritsua* (ثرثار) |
+| *isila* | قليل الكلام، صامت | *berritsua* (ثرثار) |
 | *lasaia* | هادئ، مطمئن | *urduria* (متوتر) |
 | *langilea* | مجتهد، عامل | *alferra* (كسول) |
 | *ausarta* | شجاع | *beldurtia* (جبان) |
-| *zintzoa* | جاد، أمين | *bihurria* (مشاغب) |
+| *zintzoa* | مهذّب، أمين | *bihurria* (مشاغب) |
 | *serioa* | جاد | — |
 | *lotsatia* | خجول | — |
 | *bikaina* | ممتاز، رائع | — |
@@ -154,4 +154,4 @@ exercises:
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> أمي لطيفة وودودة جدًا. هي هادئة، لكن أبي متوتر. أخي مشاغب إلى حد ما، لكنني أنا جاد!
+> أمي لطيفة وودودة جدًا. هي هادئة، لكن أبي متوتر. أخي مشاغب إلى حد ما، لكنني أنا مهذّب!

@@ -101,7 +101,7 @@ exercises:
 - **Nolakoa nahi duzu?** — كيف تريده؟ (أي جودة / نوع)
 - **Zenbat nahi duzu?** — كم تريد؟
 - **Besterik?** / **Besterik nahi duzu?** — هل تريد شيئًا آخر؟
-- **Pentsatu duzu?** — هل فكرت في الأمر؟
+- **Pentsatu duzu?** — هل قررت؟
 
 وللإنهاء:
 

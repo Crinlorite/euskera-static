@@ -28,9 +28,9 @@ exercises:
   - eu: artean
     es: بين
   - eu: ezkerrean
-    es: إلى اليسار
+    es: على اليسار
   - eu: eskuinean
-    es: إلى اليمين
+    es: على اليمين
 - id: ex-aatz-mc1
   type: multiple-choice
   prompt: '"القطة تحت الطاولة" — الكلمة الصحيحة هي:'
@@ -50,7 +50,7 @@ exercises:
   - elizara aurrean
   - elizako aurrean
   answer: 0
-  explanation: 'الصيغة هي "X-(r)en + الوضع": elizaren aurrean (من الكنيسة + أمام).'
+  explanation: 'الصيغة هي "X-(r)en + الوضع": elizaren aurrean (الكنيسةِ + أمام).'
 - id: ex-aatz-fb1
   type: fill-in-blank
   prompt: Mahaiaren ___ daude liburuak (الكتب فوق الطاولة).
@@ -82,9 +82,9 @@ exercises:
   - eu: artean
     es: بين
   - eu: ezkerrean
-    es: إلى اليسار
+    es: على اليسار
   - eu: eskuinean
-    es: إلى اليمين
+    es: على اليمين
   - eu: barruan
     es: داخل
   - eu: kanpoan
@@ -111,19 +111,19 @@ exercises:
 | *gainean* | فوق، على |
 | *azpian* | تحت |
 | *artean* | بين |
-| *ezkerrean* | إلى اليسار |
-| *eskuinean* | إلى اليمين |
+| *ezkerrean* | على اليسار |
+| *eskuinean* | على اليمين |
 | *barruan* | داخل |
 | *kanpoan* | خارج |
 | *erdian* | في الوسط، في المركز |
 
 ## كيفية بنائها: -(r)en + الوضع
 
-الصيغة الأساسية هي **(المرجع)-(r)en + الوضع**. يأخذ المرجع صيغة المضاف إليه `-(r)en` (وهو ما يعادل "مِن" أو "الخاص بـ" في العربية):
+الصيغة الأساسية هي **(المرجع)-(r)en + الوضع**. يأخذ المرجع صيغة المضاف إليه `-(r)en` (وهو ما يعادل الإضافة أو "الخاص بـ" في العربية):
 
 | الباسكية | العربية (حرفيًا) |
 |---|---|
-| **mahaiaren gainean** | فوق الطاولة (حرفيًا: "من الطاولة، فوق") |
+| **mahaiaren gainean** | فوق الطاولة (حرفيًا: "الطاولةِ، فوق") |
 | **etxearen aurrean** | أمام المنزل |
 | **elizaren atzean** | خلف الكنيسة |
 | **parkearen ondoan** | بجانب الحديقة |

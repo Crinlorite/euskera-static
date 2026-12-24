@@ -109,7 +109,7 @@ exercises:
 |---|---|
 | غدًا | *bihar* |
 | بعد غد | *etzi* |
-| هذا المساء / هذه الليلة | *gaur arratsaldean / gaur gauean* |
+| بعد ظهر اليوم / هذه الليلة | *gaur arratsaldean / gaur gauean* |
 | في نهاية الأسبوع | *asteburuan* |
 | الأسبوع القادم | *datorren astean* |
 | الشهر القادم | *datorren hilean* |
@@ -123,7 +123,7 @@ exercises:
 
 > ***Zer egingo duzu** asteburuan?* — ماذا ستفعل في نهاية الأسبوع؟
 
-وإجاباتها النموذجية:
+وإجاباته المعتادة:
 
 > *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — يوم السبت سأذهب إلى الجبل ويوم الأحد سأبقى في المنزل، بهدوء.
 >
@@ -135,10 +135,10 @@ exercises:
 |---|---|---|
 | لدي نية السفر | *Bidaiatzeko **asmoa dut*** | خطة في الرأس |
 | قررت تغيير عملي | *Lanez aldatzea **erabaki dut*** | قرار متخذ |
-| لدي رغبة في الذهاب | *Joateko **gogoa daukat*** | رغبة/شهية |
+| لدي رغبة في الذهاب | *Joateko **gogoa daukat*** | رغبة/ميل |
 | أفكر في الذهاب | *Joateko **asmotan nabil*** | لدي الفكرة |
 
-التركيب الشائع: **فعل + -t(z)eko + اسم (asmoa/gogoa)**. مع ما تعرفه بالفعل عن *-tzeko* (للغاية)، سيأتيك هذا بشكل طبيعي.
+التركيب الشائع: **فعل + -t(z)eko + اسم (asmoa/gogoa)**. مع ما تعرفه بالفعل عن *-tzeko* (للدلالة على الغاية)، سيأتيك هذا بشكل طبيعي.
 
 ## أمثلة في السياق
 

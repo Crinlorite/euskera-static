@@ -114,13 +114,13 @@ exercises:
 
 ## عبارات الحكم النهائي
 
-| العربية | اللغة الباسكية |
+| العربية | الباسكية |
 |---|---|
 | قضينا وقتاً رائعاً | *Primeran pasatu genuen* |
 | كان الأمر يستحق العناء | *Merezi izan zuen* |
 | سنعود بالتأكيد | *Itzuliko gara, seguru* |
 | لم يعجبني على الإطلاق | *Ez zitzaidan batere gustatu* |
-| كان هناك الكثير من الناس | *Jende gehiegi* |
+| أناس أكثر من اللازم | *Jende gehiegi* |
 | في المرة القادمة، معك | *Hurrengoan, zurekin* |
 
 ## حكاية الكارثة (دائماً ما تنجح)

@@ -47,7 +47,7 @@ exercises:
 
 ## الجدول الكامل
 
-| الشخص | صفة الملكية | مثال | العربية |
+| الضمير | صفة الملكية | مثال | العربية |
 |---|---|---|---|
 | ni | **nire** | nire ama | أمي |
 | zu | **zure** | zure aita | أبوك |
@@ -64,5 +64,5 @@ exercises:
 
 - *Nire aita Mattin da.* — أبي هو Mattin.
 - *Zure ama nongoa da?* — من أين والدتك؟
-- *Bere arreba Donostiakoa da.* — أخته/أختها من Donostia.
+- *Bere arreba Donostiakoa da.* — أخته من Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — أجدادنا يعيشون في Bilbao.

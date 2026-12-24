@@ -34,14 +34,14 @@ exercises:
   explanation: '"Pintxo bat" تفقد اللاحقة `-a` عندما تأتي مع *bat*؛ الوصف (*tortilla*) يأتي في البداية.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plato combinado" باللغة الباسكية = ___ ___.'
+  prompt: '"طبق مشكّل" باللغة الباسكية = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu
   explanation: '*plater konbinatua* — مأخوذ من الإسبانية «plato combinado» بدون تعديل كبير.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: "بالنسبة لي، حصة جبن = Niretzat ___ ___."
+  prompt: "لي، حصة جبن = Niretzat ___ ___."
   answers: ["gazta errazioa", "gazta errazio bat"]
   explanation: "*errazioa* = حصة؛ مع *bat* تفقد اللاحقة `-a`. صيغة \"gazta errazioa\" (حصة الجبن) صحيحة أيضًا."
 - id: ex-pin-fc
@@ -59,7 +59,7 @@ exercises:
     - { eu: "txorizoa", es: "تشوريزو" }
     - { eu: "txistorra", es: "تشيستورا" }
     - { eu: "antxoa", es: "أنشوجة" }
-    - { eu: "Niretzat pintxo bat", es: "بالنسبة لي، pintxo واحد" }
+    - { eu: "Niretzat pintxo bat", es: "لي، pintxo واحد" }
     - { eu: "Errazio bat hartuko dugu", es: "سنأخذ حصة" }
 - id: ex-pin-mp
   type: match-pairs
@@ -68,17 +68,17 @@ exercises:
     - { eu: "ogitartekoa", es: "شطيرة" }
     - { eu: "plater konbinatua", es: "طبق مشكّل" }
     - { eu: "errazioa", es: "حصة (طبق)" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
+    - { eu: "txorizoa", es: "تشوريزو" }
+    - { eu: "txistorra", es: "تشيستورا" }
     - { eu: "gazta", es: "جبن" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "تورتيا" }
 ---
 
 تدور ثقافة الحانات الباسكية العظيمة حول ثلاثة أشكال رئيسية: **pintxo** (صغير، يؤكل على البار)، و**ogitarteko** (ساندويتش)، و**plater konbinatua** (طبق مشكل). معرفة كيفية طلب الأنواع المختلفة تتيح لك تناول الطعام في أي مكان.
 
 ## الأشكال الثلاثة
 
-| بالباسكية | العربية | الحجم |
+| الباسكية | العربية | الحجم |
 |---|---|---|
 | *pintxoa* | مقبلات / طبق صغير | صغير، يؤكل على البار |
 | *ogitartekoa* | ساندويتش | متوسط، في خبز |
@@ -91,7 +91,7 @@ exercises:
 
 هذه هي الحشوات الأكثر شيوعًا التي ستراها على سبورة في حانة:
 
-| بالباسكية | العربية |
+| الباسكية | العربية |
 |---|---|
 | *tortilla* | تورتيا (عجة بطاطس) |
 | *txistorra* | تشيستورا |
@@ -127,7 +127,7 @@ exercises:
 
 > — *Zer hartuko dugu?* — ماذا سنأخذ؟
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — بالنسبة لي، قطعة *pintxo* تورتيا وزوريتو.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — لي، قطعة *pintxo* تورتيا وزوريتو.
 >
 > — *Eta zuretzat?* — وأنت؟
 >
@@ -144,4 +144,4 @@ exercises:
 - **Nik gonbidatzen zaitut.** — أنا أعزمك.
 - **Erdi bana.** — بالنصف، كل واحد النصف. (للمشاركة)
 
-> **ملاحظة ثقافية:** الـ *pintxos* هي تقليد قوي بشكل خاص في دونستيا، وبلباو، وبامبلونا. كل حانة عادة ما يكون لديها طبق خاص بها. عادة الـ **poteo** تتمثل في التنقل من حانة إلى أخرى لتناول *pintxo* ومشروب في كل منها — وهو تقليد اجتماعي وباسكي للغاية.
+> **ملاحظة ثقافية:** الـ *pintxos* هي تقليد قوي بشكل خاص في دونوستيا، وبلباو، وبامبلونا. كل حانة عادة ما يكون لديها طبق خاص بها. عادة الـ **poteo** تتمثل في التنقل من حانة إلى أخرى لتناول *pintxo* ومشروب في كل منها — وهو تقليد اجتماعي وباسكي للغاية.

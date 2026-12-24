@@ -40,7 +40,7 @@ exercises:
   type: fill-in-blank
   prompt: "في أي ساعة يبدأ العرض؟ = zer ordutan ___ da emanaldia?"
   answers: ["hasten", "hasiko"]
-  explanation: "*Hasi* (يبدأ) في المضارع البسيط: hasten da. *Emanaldia* = العرض/الجلسة."
+  explanation: "*Hasi* (يبدأ) في المضارع الاعتيادي: hasten da. *Emanaldia* = العرض/الجلسة."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:
@@ -67,7 +67,7 @@ exercises:
   - eu: parkea
     es: الحديقة
   - eu: azoka
-    es: السوق / المعرض التجاري
+    es: السوق / المعرض
   - eu: jaialdia
     es: المهرجان
   - eu: giroa
@@ -102,7 +102,7 @@ exercises:
 | المتحف | *museoa* |
 | المعرض | *erakusketa* |
 | المهرجان | *jaialdia* |
-| السوق / المعرض التجاري | *azoka* |
+| السوق / المعرض | *azoka* |
 | الحديقة | *parkea* |
 
 ## التذاكر
@@ -134,12 +134,12 @@ exercises:
 >
 > *— Zortzietan. **Zazpietan geratuko gara**, zerbait afaltzeko.*
 
-## الحكي عن كيف كانت (الماضي + الرأي)
+## الحديث عن كيف كان الأمر (الماضي + الرأي)
 
 > *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — كان الحفل الموسيقي رائعًا: ساعتان ونصف، والناس يرقصون منذ البداية. جو جميل.
 >
 > *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — كانت المسرحية جميلة، لكنها طويلة جدًا: ثلاث ساعات! (اللاحقة *-egi*، دائمًا حاضرة.)
 >
-> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — في المعرض اشترينا جبنًا وخبزًا وعصير التفاح. كان الأمر يستحق العناء.
+> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — في المعرض اشترينا جبنًا وخبزًا وعصير التفاح المخمّر (السيدر). كان الأمر يستحق العناء.
 
 > **ملاحظة:** الأجندة الثقافية الباسكية لها كلماتها الخاصة: *gaztetxea* (الـ "txoko" المدار ذاتيًا للحفلات الموسيقية الرخيصة)، *bertso-saioa* (جلسة *bertsolaris*)، *herriko jaiak*… وأكبر *Azoka* على الإطلاق: **Durangoko Azoka**، معرض الكتاب والأسطوانات الباسكية في ديسمبر — الحج السنوي للقارئ الباسكي.

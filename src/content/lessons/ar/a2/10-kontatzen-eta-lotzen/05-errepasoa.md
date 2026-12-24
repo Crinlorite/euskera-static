@@ -55,7 +55,7 @@ exercises:
   prompt: مراجعة · عندما كنت صغيرة، كنت أعتاد الذهاب إلى الشاطئ = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
-  explanation: 'ماضي + -nean (ظرف زمان) + ohi (عادة): txikia nintzen**ean**, joan **ohi** nintzen. قطعتان من الوحدة، معًا.'
+  explanation: 'ماضٍ + -nean (ظرف زمان) + ohi (عادة): txikia nintzen**ean**, joan **ohi** nintzen. قطعتان من الوحدة، معًا.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
   prompt: مراجعة · لقد أتينا للاحتفال بعيد ميلادك = *zure urtebetetzea* ___ *etorri gara*.
@@ -68,7 +68,7 @@ exercises:
   - eu: joan nintzen / joaten nintzen / joango naiz
     es: ذهبتُ / كنت أذهب / سأذهب
   - eu: eman dizkiot
-    es: أعطيتها لهم
+    es: أعطيتها له/لها
   - eu: hartu ohi dut
     es: أعتاد أن آخذ
   - eu: ez dakit non dagoen
@@ -140,8 +140,8 @@ exercises:
 1. ✅ أن تحكي **ماذا فعلت** في عطلة نهاية الأسبوع الماضية (3 جمل في الماضي).
 2. ✅ أن تحكي **ماذا ستفعل** في العطلة القادمة (3 جمل في المستقبل).
 3. ✅ أن تطلب شيئًا في متجر **وتعيده** في اليوم التالي.
-4. ✅ أن تترك **رسالة هاتفية**: من أنت، ماذا تريد، وأن يطلبوا منهم معاودة الاتصال بك.
-5. ✅ أن تحكي **قصة حياتك** في ست جمل (ماضي → حاضر → خطط).
+4. ✅ أن تترك **رسالة هاتفية**: من أنت، ماذا تريد، وأن يعاودوا الاتصال بك.
+5. ✅ أن تحكي **قصة حياتك** في ست جمل (ماضٍ → حاضر → خطط).
 6. ✅ أن تتذمر من **الطقس** عن دراية. ☔
 
 ## Zorionak!

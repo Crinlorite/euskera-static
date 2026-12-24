@@ -26,7 +26,7 @@ exercises:
   options:
   - جسر
   - طريق سريع
-  - ممر
+  - درب
   - نهر
   answer: 2
   explanation: '*Bidezidorra* = الممر (*bide* + *zidor*، طريق ضيق). من حيث يسير الـ *mendizale* الحقيقي.'
@@ -69,7 +69,7 @@ exercises:
   - eu: lorea
     es: الزهرة
   - eu: bidezidorra
-    es: الممر
+    es: الدرب
   - eu: paisaia
     es: المنظر الطبيعي
 - id: ex-a2-na1-mp
@@ -84,7 +84,7 @@ exercises:
   - eu: ibaian bainatu
     es: السباحة في النهر
   - eu: itsasoari begira egon
-    es: التطلّع إلى البحر
+    es: النظر إلى البحر
   - eu: argazkia atera
     es: التقاط الصورة
 ---
@@ -100,11 +100,11 @@ exercises:
 | سفح الجبل | *magala* |
 | الغابة | *basoa* |
 | الشجرة | *zuhaitza* |
-| الممر | *bidezidorra* |
+| الدرب | *bidezidorra* |
 | الصخرة / الجرف | *harkaitza* |
 | الوادي | *harana* |
 
-> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — صعودًا مع الممر، في غضون ساعتين سنصل إلى القمة.
+> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — صعودًا عبر الدرب، في غضون ساعتين سنصل إلى القمة.
 >
 > *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — مشينا عبر الغابة ولم نرَ أحدًا. سلام.
 

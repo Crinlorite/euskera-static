@@ -83,7 +83,7 @@ exercises:
     - { eu: "zebra-bidea", es: "ممر مشاة" }
     - { eu: "semaforoa", es: "إشارة مرور" }
     - { eu: "bidegurutzea", es: "تقاطع" }
-    - { eu: "errepidea", es: "طريق سريع" }
+    - { eu: "errepidea", es: "طريق" }
     - { eu: "kalea", es: "شارع" }
     - { eu: "aldapa", es: "منحدر" }
     - { eu: "eskailerak", es: "سلالم" }
@@ -115,7 +115,7 @@ exercises:
 
 ## ظروف وإشارات الاتجاه
 
-| Euskera | العربية |
+| الباسكية | العربية |
 |---|---|
 | *ezkerra* | اليسار |
 | *eskuina* | اليمين |
@@ -129,7 +129,7 @@ exercises:
 
 ## أماكن مرجعية شائعة
 
-| Euskera | العربية |
+| الباسكية | العربية |
 |---|---|
 | *semaforoa* | إشارة مرور |
 | *bidegurutzea* | تقاطع، مفترق طرق |
@@ -138,7 +138,7 @@ exercises:
 | *aldapa* | منحدر |
 | *eskailerak* | سلالم |
 | *zubia* | جسر |
-| *errepidea* | طريق سريع |
+| *errepidea* | طريق |
 | *kalea* | شارع |
 
 ## جمل نموذجية

@@ -19,7 +19,7 @@ exercises:
   - أعطيتك الكتاب
   - أعطاك كتابًا
   answer: 2
-  explanation: '*Eman dizut* = "(أنا) أعطيتك إياه" — NOR-NORI-NORK: NOR = libro (إياه)، NORI = لك (-zu)، NORK = أنا.'
+  explanation: '*Eman dizut* = "(أنا) أعطيتك إياه" — NOR-NORI-NORK: NOR = الكتاب (إياه)، NORI = لك (-zu)، NORK = أنا.'
 - id: ex-a2-ad1-mc2
   type: multiple-choice
   prompt: ماذا تعني "Esan diot"؟
@@ -150,7 +150,7 @@ exercises:
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — الجد حكى قصة للابن.
 
-## أفعال نموذجية لصيغة NOR-NORI-NORK
+## أفعال شائعة لصيغة NOR-NORI-NORK
 
 | الفعل | المعنى | مثال |
 |---|---|---|

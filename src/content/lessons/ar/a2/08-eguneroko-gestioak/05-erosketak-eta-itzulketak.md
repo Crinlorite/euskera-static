@@ -5,7 +5,7 @@ code: 05-erosketak-eta-itzulketak
 unit: 08-eguneroko-gestioak
 level: a2
 order: 5
-title: Erosketak eta itzulketak — التغييرات والاسترجاع
+title: Erosketak eta itzulketak — الاستبدال والاسترجاع
 estimatedMinutes: 13
 covers:
 - a2-shopping-returns
@@ -50,7 +50,7 @@ exercises:
   prompt: إنه صغير عليّ؛ أريد تغييره = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = يغيّر. *Geratzen zait* = يناسبني (NOR-NORI: قطعة الملابس لي أنا).'
+  explanation: '*Aldatu* = يغيّر. *Geratzen zait* = يكون مقاسه عليّ / يبدو عليّ (NOR-NORI: قطعة الملابس بالنسبة لي).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
@@ -89,13 +89,13 @@ exercises:
 
 ## في غرفة القياس
 
-| العربية | اللغة الباسكية |
+| العربية | الباسكية |
 |---|---|
 | هل يمكنني تجربته؟ | *Probatu dezaket?* |
 | غرفة القياس | *probagela* |
 | المقاس | *neurria / talla* |
 | ما هو مقاسك؟ | *Zein neurri erabiltzen duzu?* |
-| يناسبني جيدًا / سيئًا | *Ondo / gaizki geratzen zait* |
+| يناسبني / لا يناسبني | *Ondo / gaizki geratzen zait* |
 | كبير جدًا / صغير جدًا | *Handiegia / txikiegia* |
 | هل لديكم منه بلون آخر؟ | *Beste kolore batean baduzue?* |
 | وفي مقاس أكبر؟ | *Eta neurri bat handiagoan?* |
@@ -110,9 +110,9 @@ exercises:
 
 *Geratzen zait / zaizkizu* — هو فعل NOR-NORI خالص: قطعة الملابس (NOR) تناسبني أنا (NORI). في صيغة الجمع: *geratzen zaizkit* (تناسبني).
 
-## التغيير والاسترجاع
+## الاستبدال والاسترجاع
 
-| العربية | اللغة الباسكية |
+| العربية | الباسكية |
 |---|---|
 | أريد تغييره | *Aldatu nahi dut* |
 | أريد إرجاعه | *Itzuli nahi dut* |

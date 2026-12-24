@@ -14,7 +14,7 @@ exercises:
 - id: ex-09-04-mp
   type: match-pairs
   pairs:
-    - { eu: "bakarrik", es: "وحيد/وحيدة" }
+    - { eu: "bakarrik", es: "بمفرده/بمفردها" }
     - { eu: "lagunarekin", es: "مع الصديق/ة" }
     - { eu: "gurasoekin", es: "مع الوالدين" }
     - { eu: "bikotekidearekin", es: "مع الشريك/ة" }
@@ -45,7 +45,7 @@ exercises:
   - أعيش مع زميل
   - أعيش مع أخي
   answer: 1
-  explanation: '"Bikotekide" = شريك/ة (حرفيًا: "عضو الزوجين"). مع -arekin = "مع الشريك/ة".'
+  explanation: '"Bikotekide" = شريك/ة (حرفيًا: "أحد الشريكين"). مع -arekin = "مع الشريك/ة".'
 - id: ex-09-04-fc
   type: flashcards
   cards:

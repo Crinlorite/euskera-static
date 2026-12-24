@@ -19,17 +19,17 @@ exercises:
   - يوم الأحد الماضي ذهبت إلى الجبل
   - أنا ذاهب إلى الجبل
   answer: 1
-  explanation: '*Ohi* بين اسم المفعول والفعل المساعد = للتعبير عن العادة: joan **ohi** naiz = أذهب عادةً. إنها العلامة الأبرز للعادة.'
+  explanation: '*Ohi* بين partizipioa والفعل المساعد = للتعبير عن العادة: joan **ohi** naiz = أذهب عادةً. إنها العلامة الأبرز للعادة.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
   prompt: أين توضع "ohi"؟
   options:
   - في نهاية الجملة
   - قبل الفعل الرئيسي
-  - بين اسم المفعول والفعل المساعد
+  - بين partizipioa والفعل المساعد
   - في بداية الجملة
   answer: 2
-  explanation: 'اسم المفعول + **ohi** + فعل مساعد: bazkaldu **ohi** dugu, etorri **ohi** da. لا في البداية ولا في النهاية.'
+  explanation: 'partizipioa + **ohi** + فعل مساعد: bazkaldu **ohi** dugu, etorri **ohi** da. لا في البداية ولا في النهاية.'
 - id: ex-a2-et5-mc3
   type: multiple-choice
   prompt: 'اختر الجملة التي تتحدث عن عادة في الماضي:'
@@ -45,7 +45,7 @@ exercises:
   prompt: نأكل عادةً في منزل الجدة = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
-  explanation: 'الكلمة السحرية للعادة، بين اسم المفعول والفعل المساعد: bazkaldu **ohi** dugu.'
+  explanation: 'الكلمة السحرية للعادة، بين partizipioa والفعل المساعد: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
   prompt: 'سابقًا كنت أدخن، الآن لا أدخن وغدًا لن أدخن أيضًا: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
@@ -104,7 +104,7 @@ exercises:
 
 ## "Ohi" — ما يعادل "عادةً" في اللغة الباسكية
 
-> **اسم المفعول + ohi + فعل مساعد**
+> **partizipioa + ohi + فعل مساعد**
 
 | العربية | الباسكية |
 |---|---|
@@ -115,8 +115,8 @@ exercises:
 
 ملاحظتان:
 
-1. **الموضع ثابت**: بين اسم المفعول والفعل المساعد. *Joan ohi naiz* ✓ — وليس *ohi joan naiz* أبدًا.
-2. مع **الفعل المساعد في الماضي** تحصل على "كنت أفعل": *joan ohi nintzen* (كنت أذهب). إنه قريب جدًا من الماضي المستمر الذي تعرفه بالفعل (*joaten nintzen*) — *ohi* تؤكد على العادة.
+1. **الموضع ثابت**: بين partizipioa والفعل المساعد. *Joan ohi naiz* ✓ — وليس *ohi joan naiz* أبدًا.
+2. مع **الفعل المساعد في الماضي** تحصل على "كنت أفعل": *joan ohi nintzen* (كنت أذهب). إنه قريب جدًا من الماضي الاعتيادي الذي تعرفه بالفعل (*joaten nintzen*) — *ohi* تؤكد على العادة.
 
 > **وماذا بدون "ohi"؟** المضارع الاعتيادي (*joaten naiz*) يعبر بالفعل عن العادة. *Ohi* هي تقوية أنيقة، تستخدم كثيرًا في النصوص المكتوبة والامتحانات. استخدمها عندما تريد أن تبدو متقنًا: *Igandeetan hondartzara joan ohi gara.*
 

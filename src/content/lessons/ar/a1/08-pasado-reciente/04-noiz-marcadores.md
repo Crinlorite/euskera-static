@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo arratsaldean" تعني...'
   options:
-  - مساء الغد
-  - مساء أمس
-  - هذا المساء
+  - بعد ظهر الغد
+  - بعد ظهر أمس
+  - بعد ظهر اليوم
   - الآن حالاً
   answer: 1
-  explanation: '"Atzo" = أمس؛ "arratsaldean" = بعد الظهر. معاً: "مساء أمس".'
+  explanation: '"Atzo" = أمس؛ "arratsaldean" = بعد الظهر. معًا: "بعد ظهر أمس".'
 - id: ex-04-nm-mc2
   type: multiple-choice
   prompt: تريد أن تقول "تناولتُ الفطور في البيت هذا الصباح". كيف تقولها؟
@@ -92,13 +92,13 @@ exercises:
   - eu: gaur eguerdian
     es: اليوم ظهراً
   - eu: gaur arratsaldean
-    es: هذا المساء
+    es: بعد ظهر اليوم
   - eu: gaur gauean
     es: هذه الليلة
   - eu: atzo goizean
     es: صباح أمس
   - eu: atzo arratsaldean
-    es: مساء أمس
+    es: بعد ظهر أمس
   - eu: atzo gauean
     es: الليلة الماضية
   - eu: aste honetan
@@ -136,10 +136,10 @@ exercises:
 |---|---|
 | *gaur goizean* | هذا الصباح / صباح اليوم |
 | *gaur eguerdian* | اليوم ظهراً |
-| *gaur arratsaldean* | هذا المساء |
+| *gaur arratsaldean* | بعد ظهر اليوم |
 | *gaur gauean* | هذه الليلة |
 | *atzo goizean* | صباح أمس |
-| *atzo arratsaldean* | مساء أمس |
+| *atzo arratsaldean* | بعد ظهر أمس |
 | *atzo gauean* | الليلة الماضية |
 | *bihar goizean* | صباح الغد |
 
@@ -163,7 +163,7 @@ exercises:
 
 > *Gaur goizean lanera joan naiz autoz.* — هذا الصباح ذهبتُ إلى العمل بالسيارة.
 >
-> *Gaur arratsaldean Mikelekin egon naiz.* — هذا المساء كنتُ مع Mikel.
+> *Gaur arratsaldean Mikelekin egon naiz.* — بعد ظهر اليوم كنتُ مع Mikel.
 >
 > *Gaur oso berandu esnatu naiz.* — اليوم استيقظتُ متأخراً جداً.
 >
@@ -173,7 +173,7 @@ exercises:
 
 ## ترتيب الجملة
 
-في لغة الباسك، الترتيب النموذجي لجملة تحتوي على ظرف زمني هو:
+في لغة الباسك، الترتيب المعتاد لجملة تحتوي على ظرف زمني هو:
 
 > **متى + أين + ماذا + الفعل**
 

@@ -96,7 +96,7 @@ exercises:
   - eu: Non geratuko gara?
     es: أين نلتقي؟
   - eu: Plaza Nagusian, zortzietan
-    es: في الساحة الكبرى (Plaza Mayor)، في الساعة الثامنة
+    es: في الساحة الكبرى، في الساعة الثامنة
   - eu: Nire kontu afaria
     es: العشاء على حسابي
 ---

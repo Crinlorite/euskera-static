@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "هذا المنزل أكبر من ذاك = Etxe hau hura ___ handiagoa da."
   answers: ["baino"]
-  explanation: "الأداة *baino* تأتي مباشرة **بعد** الطرف الثاني في المقارنة (الذي في العربية يلي \"من\"): *hura baino handiagoa* = أكبر من تلك."
+  explanation: "الأداة *baino* تأتي مباشرة **بعد** الطرف الثاني في المقارنة (الذي في العربية يلي \"من\"): *hura baino handiagoa* = أكبر من ذاك."
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
@@ -107,7 +107,7 @@ exercises:
 | هذا المنزل أكبر من ذاك | *Etxe hau hura **baino** handi**agoa** da* |
 | *Bilbao* أكبر من *Donosti* | *Bilbo Donostia **baino** handi**agoa** da* |
 | القهوة أغلى من الشاي | *Kafea tea **baino** garesti**ago** dago* |
-| *Garazi* يركض أسرع مني | *Garazik nik **baino** azkarrago **egiten du korrika*** |
+| *Garazi* تركض أسرع مني | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
 > **الترتيب:** في اللغة الباسكية، أداة المقارنة "من" (*baino*) تأتي بعد ما نقارن به وقبل الصفة، وليس بعد الصفة. **X baino Y-agoa** تعني حرفيًا "X من Y-أكثر".
 
@@ -124,7 +124,7 @@ exercises:
 
 > *Liburu hau hura **baino hobea** da.* — هذا الكتاب أفضل من ذاك.
 >
-> *Garazik nik **baino gehiago** ikasten du.* — *Garazi* يدرس أكثر مني.
+> *Garazik nik **baino gehiago** ikasten du.* — *Garazi* تدرس أكثر مني.
 
 ## المقارنة مع الأفعال
 
@@ -147,7 +147,7 @@ exercises:
 | *ondo* (جيدًا) | *hobeto* (شاذ) |
 | *gaizki* (بشكل سيء) | *okerrago* |
 | *berandu* (متأخرًا) | *beranduago* |
-| *goiz* (بكرًا) | *goizago* |
+| *goiz* (مبكرًا) | *goizago* |
 
 > *Hobeto egiten duzu lan.* — أنت تعمل بشكل أفضل.
 >

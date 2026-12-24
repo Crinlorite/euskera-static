@@ -37,7 +37,7 @@ exercises:
   prompt: لدي شعر طويل = Ile luzea ___.
   answers:
   - dut
-  explanation: لكلمة "pelo" (شعر) (مفرد)، صيغة الفعل "ukan" هي *dut*.
+  explanation: لكلمة "ile" (شعر، مفرد)، صيغة الفعل "ukan" هي *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: لديه عيون خضراء = Begi berdeak ___.
@@ -154,7 +154,7 @@ exercises:
 | *betaurrekoduna* | يرتدي نظارات / ذو النظارات |
 | *bizarduna* | ذو لحية |
 | *biboteduna* | ذو شارب |
-| *burusoila* | أصلع (حرفياً "رأس مقشر") |
+| *burusoila* | أصلع (حرفياً "رأس عارٍ/أجرد") |
 
 هذه الكلمات تأتي مع الفعل **izan**، لأنها تصف سمة كأنها صفة:
 
@@ -163,7 +163,7 @@ exercises:
 
 ## دمج كل شيء
 
-الوصف النموذجي يمزج بين عدة تراكيب:
+الوصف المعتاد يمزج بين عدة تراكيب:
 
 > *Maialen txikia eta argala da. Ile gorria eta kizkurra du. Begi berdeak ditu. Betaurrekoduna da.*
 >

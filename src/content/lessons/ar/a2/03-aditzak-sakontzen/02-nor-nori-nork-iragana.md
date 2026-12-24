@@ -61,7 +61,7 @@ exercises:
   - eu: zizkidan
     es: هو/هي لي (جمع، في الماضي)
   - eu: nizkion
-    es: أنا لهم (جمع، في الماضي)
+    es: أنا له/لها إياهم (جمع، في الماضي)
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
@@ -124,10 +124,10 @@ exercises:
 
 | مفعول به مفرد | مفعول به جمع | العربية |
 |---|---|---|
-| nion | **nizkion** | أنا له / أنا لهم |
-| zion | **zizkion** | هو له / هو لهم |
-| zidan | **zizkidan** | هو لي / هو لي (جمع) |
-| genion | **genizkion** | نحن له / نحن لهم |
+| nion | **nizkion** | أنا له إياه / أنا له إياهم |
+| zion | **zizkion** | هو له إياه / هو له إياهم |
+| zidan | **zizkidan** | هو لي إياه / هو لي إياهم |
+| genion | **genizkion** | نحن له إياه / نحن له إياهم |
 
 > *Aitak liburu bi **eman zizkidan** atzo.* — أعطاني أبي كتابين أمس.
 
@@ -163,17 +163,17 @@ exercises:
 
 | الجملة | النوع |
 |---|---|
-| *Etorri zen* | NOR ماضي |
-| *Eman zidan* | NOR-NORI-NORK ماضي |
-| *Esan zidan* | NOR-NORI-NORK ماضي |
-| *Erosi zuen* | NOR-NORK ماضي |
-| *Kontatu zidan* | NOR-NORI-NORK ماضي |
+| *Etorri zen* | NOR ماضٍ |
+| *Eman zidan* | NOR-NORI-NORK ماضٍ |
+| *Esan zidan* | NOR-NORI-NORK ماضٍ |
+| *Erosi zuen* | NOR-NORK ماضٍ |
+| *Kontatu zidan* | NOR-NORI-NORK ماضٍ |
 
 > **نصيحة:** إذا كانت الجملة تجيب على "ماذا فعل؟" → NOR-NORK (*dut/nuen*). إذا كانت تجيب على "ماذا فعل لمن؟" → NOR-NORI-NORK (*diot/nion*). إذا كانت تجيب على "ماذا حدث له؟" بدون مفعول به مباشر → NOR (*naiz/nintzen*).
 
 ## أخطاء شائعة
 
-1. **فرّق بين *zion* (الفعل المساعد "له إياه"، ماضي: *eman zion* = أعطاه) و *zen* (كان، ماضي).** لهما نفس النطق تقريبًا؛ يساعدك السياق ووجود مفعول به + متلقي على التمييز.
+1. **فرّق بين *zion* (الفعل المساعد "له إياه"، ماضٍ: *eman zion* = أعطاه) و *zen* (كان، ماضٍ).** لهما نفس النطق تقريبًا؛ يساعدك السياق ووجود مفعول به + متلقٍ على التمييز.
 2. **النفي يأتي مع *ez* قبله**: *Ez nion ezer esan* (لم أقل له شيئًا). مع المفعول به المنفي، تظهر *-rik*: *Ez nion liburu**rik** eman*.
 3. **للتحدث في المستوى A2** يكفيك استخدام **nion, zion, zidan, nizun**. أما بقية الخانات فيمكن التعرف عليها عند القراءة.
 

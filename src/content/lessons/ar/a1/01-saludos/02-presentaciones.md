@@ -48,7 +48,7 @@ exercises:
 
 ## النمط
 
-| Euskera | العربية |
+| الباسكية | العربية |
 |---|---|
 | *Ni Egoitz naiz.* | أنا Egoitz. |
 | *Ni Maialen naiz.* | أنا Maialen. |

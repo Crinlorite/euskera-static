@@ -49,7 +49,7 @@ exercises:
   - eu: zu bezain
     es: بنفس قدرك
   - eu: zuk adina
-    es: بقدر ما تفعل أنت
+    es: بقدرك أنت
   - eu: politena
     es: الأجمل
   - eu: handiena
@@ -97,7 +97,7 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | بنفس طولك | *Zu **bezain** altua* |
-| جميلة مثل دونستيا | *Donostia **bezain** polita* |
+| جميلة مثل دونوستيا | *Donostia **bezain** polita* |
 | جيد مثل والده | *Aita **bezain** ona* |
 | ليس بالسرعة التي اعتقدتها | *Uste nuen **bezain** azkarra ez da* |
 
@@ -109,15 +109,15 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| بقدر ما تفعل أنت | *Zuk **adina*** / *Zuk **beste*** |
-| نفس مقدار مالي | *Nik **adina** diru* |
+| بقدرك أنت | *Zuk **adina*** / *Zuk **beste*** |
+| مال بقدري | *Nik **adina** diru* |
 | نفس عدد سنوات أنبوتو | *Anbotok **adina** urte* |
 
 > *Zuk adina urte ditut.* — عمري نفس عمرك.
 >
 > *Garazik nik beste irakurtzen du.* — غارازي تقرأ بقدر ما أقرأ أنا.
 
-> **الفرق:** تُستخدم *bezain* مع الصفات (adjetivos/adverbios). وتُستخدم *Adina/beste* مع الكميات (أسماء قابلة للعد أو كميات). يخطئ الناس أحيانًا — القاعدة العملية: إذا كانت الكلمة التالية **صفة** → *bezain*؛ وإذا كانت **اسمًا أو رقمًا** → *adina/beste*.
+> **الفرق:** تُستخدم *bezain* مع الصفات والظروف. وتُستخدم *Adina/beste* مع الكميات (أسماء قابلة للعد أو كميات). يخطئ الناس أحيانًا — القاعدة العملية: إذا كانت الكلمة التالية **صفة** → *bezain*؛ وإذا كانت **اسمًا أو رقمًا** → *adina/beste*.
 
 ## مقارنة الطريقة: *bezala / moduan*
 
@@ -153,7 +153,7 @@ exercises:
 
 > *Liburu hau **politena** da.* — هذا الكتاب هو الأجمل.
 >
-> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — دونستيا هي أجمل مدينة في بلاد الباسك، حسب رأي الكثيرين.
+> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — دونوستيا هي أجمل مدينة في بلاد الباسك، حسب رأي الكثيرين.
 
 ## صيغة التفضيل + المجموعة: *-etan / -etako*
 
@@ -182,7 +182,7 @@ exercises:
 
 ## مقارنة ثقافية مصغرة
 
-عبارات نموذجية:
+عبارات شائعة:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (طاولة الملوك الثلاثة) هو أعلى جبل في بلاد الباسك.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika هو أكبر حدث لدعم اللغة الباسكية.
@@ -206,4 +206,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **ملاحظة ثقافية:** في النقاشات النموذجية في *Euskal Herria* (بلاد الباسك)، تعتبر جملة *Donostiako pintxoak Bilbokoak baino hobeak dira* (مقبلات دونستيا أفضل من مقبلات بلباو) من كلاسيكيات النقاش الودي. الحقيقة: كل منطقة تدافع عن مقبلاتها، وكلها لذيذة جدًا.
+> **ملاحظة ثقافية:** في النقاشات الشائعة في *Euskal Herria* (بلاد الباسك)، تعتبر جملة *Donostiako pintxoak Bilbokoak baino hobeak dira* (مقبلات دونوستيا أفضل من مقبلات بلباو) من كلاسيكيات النقاش الودي. الحقيقة: كل منطقة تدافع عن مقبلاتها، وكلها لذيذة جدًا.

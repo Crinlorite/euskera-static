@@ -20,23 +20,23 @@ exercises:
   - Entsalada bat hartzen
   - Hasteko, entsaladarik
   answer: 0
-  explanation: '*Hasteko* (للبداية) + *entsalada hartuko dut* (سآخذ سلطة). بنية نموذجية.'
+  explanation: '*Hasteko* (للبداية) + *entsalada hartuko dut* (سآخذ سلطة). بنية شائعة.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: "«بالنسبة لي، السمك» تُقال…"
+  prompt: "«لي، السمك» تُقال…"
   options:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
     - "Ni arraina dut"
   answer: 0
-  explanation: "*Niretzat* — «بالنسبة لي». إنها الصيغة الطبيعية عند الطلب على طاولة مشتركة."
+  explanation: "*Niretzat* — «لي». إنها الصيغة الطبيعية عند الطلب على طاولة مشتركة."
 - id: ex-esk-fb1
   type: fill-in-blank
-  prompt: لتسأل «وبالنسبة لك؟» لمرافقك = Eta ___?
+  prompt: لتسأل «ولك؟» لمرافقك = Eta ___?
   answers:
   - zuretzat
-  explanation: '*Zuretzat* — «بالنسبة لك» (للمخاطب).'
+  explanation: '*Zuretzat* — «لك» (للمخاطب).'
 - id: ex-esk-fb2
   type: fill-in-blank
   prompt: «للطبق الثاني، لحم» = Bigarrenerako, ___
@@ -49,8 +49,8 @@ exercises:
     - { eu: "Zer nahi duzu?", es: "ماذا تريد؟" }
     - { eu: "Zer hartuko duzu?", es: "ماذا ستطلب؟" }
     - { eu: "Hartuko dut...", es: "سآخذ..." }
-    - { eu: "Niretzat...", es: "بالنسبة لي..." }
-    - { eu: "Eta zuretzat?", es: "وبالنسبة لك؟" }
+    - { eu: "Niretzat...", es: "لي..." }
+    - { eu: "Eta zuretzat?", es: "ولك؟" }
     - { eu: "Hasteko...", es: "للبداية..." }
     - { eu: "Bigarrenerako...", es: "للطبق الثاني..." }
     - { eu: "Postrerako...", es: "للتحلية..." }
@@ -60,7 +60,7 @@ exercises:
     - { eu: "Ez zait gustatzen", es: "لا يعجبني" }
 ---
 
-يجمع هذا الدرس صيغ طلب الطعام في المطعم: تنظيم الطلب إلى مقبلات (*lehen*) وطبق رئيسي (*bigarren*) وتحلية (*postrea*)، وقول «بالنسبة لي»، والتعبير عن التفضيلات.
+يجمع هذا الدرس صيغ طلب الطعام في المطعم: تنظيم الطلب إلى طبق أول (*lehen*) وطبق ثانٍ (*bigarren*) وتحلية (*postrea*)، وقول «لي...»، والتعبير عن التفضيلات.
 
 ## سؤال النادل
 
@@ -74,7 +74,7 @@ exercises:
 
 لتنظيم طلبك، هناك ثلاث عبارات مفيدة جداً:
 
-| Euskera | العربية |
+| الباسكية | العربية |
 |---|---|
 | *Hasteko...* | للبداية... |
 | *Bigarrenerako...* | للطبق الثاني... |
@@ -93,9 +93,9 @@ exercises:
 |---|---|---|
 | **... hartuko dut** | *Legatza hartuko dut* | سآخذ... |
 | **... nahi dut** | *Legatza nahi dut* | أريد... |
-| **Niretzat...** | *Niretzat, legatza* | بالنسبة لي... |
+| **Niretzat...** | *Niretzat, legatza* | لي... |
 
-كلمة `Niretzat` مفيدة جداً عندما يطلب أحد الجالسين للجميع: «*Niretzat legatza, eta zuretzat?*» (بالنسبة لي، سمك النازلي، وبالنسبة لك؟).
+كلمة `Niretzat` مفيدة جداً عندما يطلب أحد الجالسين للجميع: «*Niretzat legatza, eta zuretzat?*» (لي، سمك النازلي، ولك؟).
 
 ## التفضيلات
 
@@ -125,4 +125,4 @@ exercises:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **ملاحظة ثقافية:** في المطاعم الصغيرة من الشائع جداً أن يطلب أحد الجالسين لكامل المجموعة (*Niretzat legatza eta beretzat haragia* — بالنسبة لي سمك النازلي وبالنسبة له/لها لحم). لذلك فإنّ *niretzat / zuretzat / beretzat* كلمات مفيدة جداً منذ اليوم الأول.
+> **ملاحظة ثقافية:** في المطاعم الصغيرة من الشائع جداً أن يطلب أحد الجالسين لكامل المجموعة (*Niretzat legatza eta beretzat haragia* — لي سمك النازلي وله/لها لحم). لذلك فإنّ *niretzat / zuretzat / beretzat* كلمات مفيدة جداً منذ اليوم الأول.

@@ -107,7 +107,7 @@ exercises:
 
 > **-(r)aino** تُضاف إلى الاسم (تتبع قاعدة NORA: حرف علة → +raino، حرف ساكن → +eraino)
 
-| العربية | بالباسكية |
+| العربية | الباسكية |
 |---|---|
 | حتى الجبل | *mendi**raino*** |
 | حتى بلباو | *Bilbo**raino*** |
@@ -123,12 +123,12 @@ exercises:
 
 > **-(r)antz** تُضاف إلى الاسم (بنفس نمط NORA)
 
-| العربية | بالباسكية |
+| العربية | الباسكية |
 |---|---|
 | نحو الجبل | *mendi**rantz*** |
 | نحو المنزل | *etxe**rantz*** |
 | نحو الجنوب | *hego**rantz*** |
-| نحوك | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| نحوك | *zu**ganantz*** (مع الأشخاص، تأتي *-rantz* بعد *-gan-*، كما في *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — توجهت نحو المنزل.
 >
@@ -162,10 +162,10 @@ exercises:
 
 لقد رأيت بالفعل *NON* (-an: في) في المستوى A1. تحوّل **NONGO** و **NOIZKO** المكان أو الزمان إلى **صفة** (نعت):
 
-| العربية | بالباسكية |
+| العربية | الباسكية |
 |---|---|
 | الناس **من** بلباو | *Bilbo**ko** jendea* |
-| متحف **سان سيباستيان** | *Donostia**ko** museoa* |
+| متحف **دونوستيا** | *Donostia**ko** museoa* |
 | جريدة **اليوم** | *Gaur**ko** egunkaria* |
 | امتحان **الغد** | *Bihar**ko** azterketa* |
 | حفلة **يوليو** | *Uztaileko jaia* |

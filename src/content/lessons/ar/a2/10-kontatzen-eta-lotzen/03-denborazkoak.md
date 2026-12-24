@@ -29,7 +29,7 @@ exercises:
   - بعد الغداء
   - بدلاً من الغداء
   answer: 2
-  explanation: '*Ondoren* (أو *eta gero*) بعد اسم المفعول = بعد: bazkaldu ondoren = بعد الغداء. العكس: *bazkaldu aurretik*.'
+  explanation: '*Ondoren* (أو *eta gero*) بعد partizipioa = بعد: bazkaldu ondoren = بعد الغداء. العكس: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
   prompt: 'اختر الجملة الصحيحة لـ "قبل مغادرة المنزل، أطفئ الأنوار":'
@@ -39,7 +39,7 @@ exercises:
   - Etxetik atera aurretik, itzali argiak
   - Argiak itzali eta gero atera zinen
   answer: 2
-  explanation: '*Atera aurretik* = قبل الخروج. الجملة الأولى تقول "بعد"، والأخريات تغير الزمن أو المعنى.'
+  explanation: '*Atera aurretik* = قبل الخروج. الجملة الأولى تقول "بعد"، والأخرى تغير الزمن أو المعنى.'
 - id: ex-a2-ko3-fb1
   type: fill-in-blank
   prompt: عندما تمطر، أقرأ في المنزل = euria egiten ___, etxean irakurtzen dut.
@@ -50,7 +50,7 @@ exercises:
   type: fill-in-blank
   prompt: "بعد العشاء، نخرج للتنزه = afaldu ___, paseatzera ateratzen gara."
   answers: ["ondoren", "eta gero", "ostean"]
-  explanation: "اسم المفعول + *ondoren* = بعد...: afaldu ondoren. (يمكن أيضًا استخدام *afaldu eta gero*.)"
+  explanation: "partizipioa + *ondoren* = بعد...: afaldu ondoren. (يمكن أيضًا استخدام *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -116,7 +116,7 @@ exercises:
 
 ## القطعة 2: AURRETIK / BAINO LEHEN (قبل)
 
-**اسم المفعول + aurretik** (أو *baino lehen*، وهي مرادفة لها):
+**partizipioa + aurretik** (أو *baino lehen*، وهي مرادفة لها):
 
 > *Lanera joan **aurretik**, kirola egiten dut.* — قبل الذهاب إلى العمل، أمارس الرياضة.
 >
@@ -124,7 +124,7 @@ exercises:
 
 ## القطعة 3: ONDOREN / ETA GERO (بعد)
 
-**اسم المفعول + ondoren** (أو *eta gero*):
+**partizipioa + ondoren** (أو *eta gero*):
 
 > *Bazkaldu **ondoren**, siesta txiki bat.* — بعد الغداء، قيلولة صغيرة.
 >

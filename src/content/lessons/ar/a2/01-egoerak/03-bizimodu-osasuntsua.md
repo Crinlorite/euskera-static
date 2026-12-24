@@ -21,7 +21,7 @@ exercises:
     - "يجب علينا الجري"
     - "يجب علينا الاستراحة"
   answer: 0
-  explanation: "*Birziklatu* = يعيد تدوير. *Behar dugu* = يجب علينا."
+  explanation: "*Birziklatu* = يعيد التدوير. *Behar dugu* = يجب علينا."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" تعني...'
@@ -115,7 +115,7 @@ exercises:
 | شرب الكحول | *alkohola edan* |
 | عدم الإفراط في الملح | *gatzaz ez abusatu* |
 
-> عبارات نموذجية:
+> عبارات شائعة:
 >
 > - *Kirola egiten dut astean hiru aldiz.* — أمارس الرياضة ثلاث مرات في الأسبوع.
 > - *Erretzeari utzi diot.* — لقد أقلعت عن التدخين.

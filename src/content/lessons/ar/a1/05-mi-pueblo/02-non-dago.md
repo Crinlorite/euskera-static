@@ -24,16 +24,16 @@ exercises:
   explanation: 'للتعبير عن "في + مكان" نضيف -an إلى الكلمة: kale + an = kalean ("في الشارع").'
 - id: ex-nd-fb1
   type: fill-in-blank
-  prompt: Donostia + ظرف المكان (في دونستيا) = Donostia___.
+  prompt: Donostia + حالة المكان (في دونوستيا) = Donostia___.
   answers:
   - n
   explanation: 'الكلمات التي تنتهي بـ -a أصلية تضيف -n فقط: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
-  prompt: Madril (مدريد) + ظرف المكان = Madril___.
+  prompt: Madril (مدريد) + حالة المكان = Madril___.
   answers:
   - en
-  explanation: 'بعد حرف ساكن في النهاية، يُقحم ظرف المكان -e-: Madril → Madrilen.'
+  explanation: 'بعد حرف ساكن في النهاية، تُقحم حالة المكان -e-: Madril → Madrilen.'
 - id: ex-nd-fb3
   type: fill-in-blank
   prompt: 'سؤال: "أين الصيدلية؟" = ___ dago botika?'
@@ -74,7 +74,7 @@ exercises:
   - eu: Bilbon
     es: في بلباو
   - eu: Donostian
-    es: في دونستيا
+    es: في دونوستيا
   - eu: Iruñean
     es: في بنبلونة
   - eu: Madrilen
@@ -100,7 +100,7 @@ exercises:
 
 الفعل هو **egon** ("يكون")، الذي رأيته بالفعل في التحيات. تذكر الصيغ:
 
-| الشخص | الصيغة |
+| الضمير | الصيغة |
 |---|---|
 | ni | **nago** |
 | zu | **zaude** |

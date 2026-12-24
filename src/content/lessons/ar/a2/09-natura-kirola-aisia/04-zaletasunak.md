@@ -64,7 +64,7 @@ exercises:
   - eu: dantzatzea
     es: الرقص
   - eu: margotzea
-    es: التلوين
+    es: الرسم بالألوان
   - eu: jostea
     es: الخياطة
   - eu: baratzea zaintzea
@@ -83,7 +83,7 @@ exercises:
   - eu: Bidaiatzea gustatzen zaigu
     es: نحب السفر
   - eu: Margotzen dakit
-    es: أعرف التلوين
+    es: أعرف الرسم بالألوان
   - eu: Dantzatzera noa
     es: أنا ذاهب للرقص
   - eu: Sukaldatzen ari naiz
@@ -117,7 +117,7 @@ exercises:
 | الغناء / الرقص | *abestea / dantzatzea* |
 | الطبخ | *sukaldatzea* |
 | التقاط الصور | *argazkiak ateratzea* |
-| التلوين / الرسم | *margotzea / marraztea* |
+| الرسم بالألوان / الرسم | *margotzea / marraztea* |
 | السفر | *bidaiatzea* |
 | العناية بالبستان | *baratzea zaintzea* |
 | ألعاب الفيديو | *bideojokoak* |

@@ -47,7 +47,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
-  explanation: '*Bederatzietan* — "في التاسعة" (حالة الإينيسيف الجمع في الساعات).'
+  explanation: '*Bederatzietan* — "في التاسعة" (حالة المكان بصيغة الجمع في الساعات).'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -64,7 +64,7 @@ exercises:
   - eu: Erreserba egingo dut
     es: سأقوم بالحجز
   - eu: Hasteko, niretzat...
-    es: للبداية، بالنسبة لي...
+    es: للبداية، لي...
   - eu: Zer iruditzen zaizu?
     es: ما رأيك؟
   - eu: Topa!
@@ -141,7 +141,7 @@ exercises:
 تحيات عند الجلوس:
 
 - **On egin!** — بالهناء والشفاء!
-- **Topa!** — في صحتكم! (عند نخب الكؤوس)
+- **Topa!** — في صحتكم! (عند قرع الكؤوس)
 
 الطلب، مع كل القطع الآن:
 
@@ -155,7 +155,7 @@ exercises:
 
 ## 4. التعليق على الطعام
 
-| Euskera | العربية |
+| الباسكية | العربية |
 |---|---|
 | *Oso goxoa zegoen!* | كان لذيذًا جدًا! |
 | *Hau betekada!* | يا لها من شبعة! |
@@ -187,4 +187,4 @@ exercises:
 5. الدفع:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **ملاحظة ثقافية:** تُستخدم صيغة *On egin!* أيضًا إذا مررت بجانب أشخاص يأكلون في مكان عام (شرفة، متجر فواكه، أي مكان). إنها لفتة مهذبة نموذجية جدًا من الجيد سماعها وردها: الرد الطبيعي هو *Eskerrik asko!*.
+> **ملاحظة ثقافية:** تُستخدم صيغة *On egin!* أيضًا إذا مررت بجانب أشخاص يأكلون في مكان عام (شرفة، متجر فواكه، أي مكان). إنها لفتة مهذبة شائعة جدًا من الجيد سماعها وردها: الرد الطبيعي هو *Eskerrik asko!*.

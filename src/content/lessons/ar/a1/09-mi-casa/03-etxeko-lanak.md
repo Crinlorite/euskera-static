@@ -34,7 +34,7 @@ exercises:
     - "ontziak garbitu"
     - "lurra eskobatu"
   answer: 2
-  explanation: "\"Ontziak garbitu\" (حرفيًا \"تنظيف الأطباق\") = غسل. يمكن أيضًا قول \"harrikoa egin\"."
+  explanation: "\"Ontziak garbitu\" (حرفيًا \"تنظيف الأطباق\") = غسل الأطباق. يمكن أيضًا قول \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" تعني...'
@@ -61,12 +61,12 @@ exercises:
     - { eu: "lisatu", es: "يكوي" }
     - { eu: "ohea jantzi", es: "ترتيب السرير" }
     - { eu: "ontziak garbitu", es: "غسل الأطباق" }
-    - { eu: "harrikoa egin", es: "يغسل (تعبير)" }
+    - { eu: "harrikoa egin", es: "غسل الأطباق (تعبير)" }
     - { eu: "arropa lisatu", es: "كي الملابس" }
     - { eu: "arropa zabaldu", es: "نشر الغسيل" }
     - { eu: "zaborra atera", es: "إخراج القمامة" }
     - { eu: "erosketak egin", es: "القيام بالتسوق" }
-    - { eu: "xurgagailua pasatu", es: "يكنس بالمكنسة الكهربائية" }
+    - { eu: "xurgagailua pasatu", es: "الكنس بالمكنسة الكهربائية" }
     - { eu: "bazkaria prestatu", es: "تحضير الطعام" }
     - { eu: "txakurra paseatu", es: "تمشية الكلب" }
     - { eu: "Nork egiten du?", es: "من يفعل ذلك؟" }
@@ -74,11 +74,11 @@ exercises:
     - { eu: "astean behin", es: "مرة في الأسبوع" }
 ---
 
-في هذا الدرس، ستتعلم الأفعال الأساسية للتحدث عن **etxeko lanak** (الأعمال المنزلية). في اللغة الباسكية، عادة ما تأتي الأفعال في صيغة **partizipioa** (اسم المفعول) (`-tu`, `-i`, `-n`)، وهي الصيغة التي تجدها في القاموس: *garbitu*, *prestatu*, *jaso*…
+في هذا الدرس، ستتعلم الأفعال الأساسية للتحدث عن **etxeko lanak** (الأعمال المنزلية). في اللغة الباسكية، عادة ما تأتي الأفعال في صيغة **partizipioa** (صيغة الفعل الأساسية) (`-tu`, `-i`, `-n`)، وهي الصيغة التي تجدها في القاموس: *garbitu*, *prestatu*, *jaso*…
 
 ## الأفعال الرئيسية
 
-| اللغة الباسكية | العربية |
+| الباسكية | العربية |
 |---|---|
 | *garbitu* | ينظف |
 | *prestatu* | يُحضِّر |
@@ -90,13 +90,13 @@ exercises:
 | *paseatu* | يتنزه |
 | *erosi* | يشتري |
 
-## مهام نموذجية
+## مهام شائعة
 
 | المهمة | كيف تُقال |
 |---|---|
 | ترتيب السرير | *ohea jantzi* |
 | غسل الأطباق | *ontziak garbitu* / *harrikoa egin* |
-| يكنس بالمكنسة الكهربائية | *xurgagailua pasatu* |
+| الكنس بالمكنسة الكهربائية | *xurgagailua pasatu* |
 | نشر الغسيل | *arropa zabaldu* |
 | كي الملابس | *arropa lisatu* |
 | تنظيف الحمام | *komuna garbitu* |
@@ -109,7 +109,7 @@ exercises:
 
 عندما يتكرر فعل ما بشكل معتاد (كل يوم، كل أسبوع...)، يتغير الفعل إلى الصيغة التي تنتهي بـ `-tzen` أو `-ten` (التي رأيتها في الوحدة 7) + الفعل المساعد **dut/duzu/du…** (الذي تعرفه بالفعل من *ukan*):
 
-| الشخص | مثال | العربية |
+| الضمير | مثال | العربية |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | أنا أنظف المنزل. |
 | Zuk | *Zuk arropa **lisatzen duzu**.* | أنت تكوي الملابس. |

@@ -20,7 +20,7 @@ exercises:
   - عادةً ما أذهب إلى بلباو
   - أنا ذاهب إلى بلباو الآن
   answer: 1
-  explanation: '*Joango naiz* = سأذهب. يُصاغ المستقبل باستخدام اسم المفعول + *-go* (joan → joango) والفعل المساعد في صيغة الحاضر.'
+  explanation: '*Joango naiz* = سأذهب. يُصاغ المستقبل باستخدام partizipioa + *-go* (joan → joango) والفعل المساعد في صيغة الحاضر.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
   prompt: "ما هي صيغة المستقبل الصحيحة للفعل \"egin\" (يفعل)؟"
@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "أسماء المفعول المنتهية بـ *-n* تأخذ اللاحقة *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (صيغة *Eginen*، صيغة نافارا وإيبارالدي، صحيحة أيضًا في batua؛ وفي هذا المساق نتدرّب على *egingo*، الأكثر انتشارًا.)"
+  explanation: "صيغ partizipioa المنتهية بـ *-n* تأخذ اللاحقة *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (صيغة *Eginen*، صيغة نافارا وإيبارالدي، صحيحة أيضًا في batua؛ وفي هذا المساق نتدرّب على *egingo*، الأكثر انتشارًا.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'أكمل: "Datorren urtean 30 urte ___ ditut."'
@@ -46,13 +46,13 @@ exercises:
   prompt: سأشتري خبزاً = ogia ___ dut. (erosi)
   answers:
   - erosiko
-  explanation: 'اسم المفعول المنتهي بـ *-i* → *-iko*: erosi → eros**iko**. الدليل بين القوسين يعطيك الفعل في صيغة اسم المفعول.'
+  explanation: 'صيغة partizipioa المنتهية بـ *-i* → *-iko*: erosi → eros**iko**. الدليل بين القوسين يعطيك الفعل في صيغة partizipioa.'
 - id: ex-a2-et1-fb2
   type: fill-in-blank
   prompt: غداً سأكون في المنزل = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
-  explanation: 'Egon → ego**ngo** (اسم مفعول ينتهي بـ -n + go). مع الفعل *egon*، يكون الفعل المساعد من نوع NOR: egongo naiz, egongo da…'
+  explanation: 'Egon → ego**ngo** (صيغة partizipioa تنتهي بـ -n + go). مع الفعل *egon*، يكون الفعل المساعد من نوع NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards
   cards:
@@ -71,7 +71,7 @@ exercises:
   - eu: emango dizut
     es: سأعطيك إياه
   - eu: esango diot
-    es: سأقول له/لها
+    es: سأقول له/لها ذلك
   - eu: izango da
     es: سيكون
   - eu: izango dut
@@ -101,11 +101,11 @@ exercises:
     es: bukatuko (سينهي)
 ---
 
-حتى الآن، كنت تعرف كيف تتحدث عن الحاضر والماضي. هذه الوحدة تفتح الباب الثالث: **المستقبل** (*geroaldia*). الخبر السار هو: إذا كنت تتقن بالفعل صيغ اسم المفعول (وأنت تتقنها منذ المستوى A1!)، فإن المستقبل يكاد يكون هدية — فهو يُبنى **على صيغة اسم المفعول**، بدون أشكال جديدة للفعل المساعد.
+حتى الآن، كنت تعرف كيف تتحدث عن الحاضر والماضي. هذه الوحدة تفتح الباب الثالث: **المستقبل** (*geroaldia*). الخبر السار هو: إذا كنت تتقن بالفعل صيغ partizipioa (وأنت تتقنها منذ المستوى A1!)، فإن المستقبل يكاد يكون هدية — فهو يُبنى **على صيغة partizipioa**، بدون أشكال جديدة للفعل المساعد.
 
 ## الصيغة
 
-> **اسم المفعول + -ko / -go + الفعل المساعد في الحاضر**
+> **partizipioa + -ko / -go + الفعل المساعد في الحاضر**
 
 | العربية | الباسكية | كيفية التركيب |
 |---|---|---|
@@ -115,11 +115,11 @@ exercises:
 | سنراه | *ikusiko dugu* | ikusi + **-ko** + dugu |
 | سيصل | *helduko da* | heldu + **-ko** + da |
 
-**الفعل المساعد لا يتغير**: إنه نفس *naiz/da/dut/dugu…* المعتاد. الشيء الجديد الوحيد هو اللاحقة التي تضاف إلى اسم المفعول.
+**الفعل المساعد لا يتغير**: إنه نفس *naiz/da/dut/dugu…* المعتاد. الشيء الجديد الوحيد هو اللاحقة التي تضاف إلى partizipioa.
 
 ## متى نستخدم -ko أو -go؟ القاعدة الوحيدة التي يجب حفظها
 
-| اسم المفعول ينتهي بـ... | اللاحقة | أمثلة |
+| ينتهي partizipioa بـ... | اللاحقة | أمثلة |
 |---|---|---|
 | **-n** | **-go** (يتم الاحتفاظ بحرف n) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | حرف صوتي أو ساكن (البقية) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
@@ -158,4 +158,4 @@ exercises:
 
 ## نصيحة للمذاكرة
 
-المستقبل في اللغة الباسكية يشبه «سوف + فعل» في العربية من ناحية واحدة: **لا تحتاج إلى تعلم تصريفات جديدة**، فقط المقطع *-ko/-go*. إذا شككت، فكر في صيغة اسم المفعول (التي تعرفها بالفعل من صيغة الماضي: *erosi dut* = لقد اشتريته) وأضف إليها اللاحقة: *erosiko dut*.
+المستقبل في اللغة الباسكية يشبه «سوف + فعل» في العربية من ناحية واحدة: **لا تحتاج إلى تعلم تصريفات جديدة**، فقط المقطع *-ko/-go*. إذا شككت، فكر في صيغة partizipioa (التي تعرفها بالفعل من صيغة الماضي: *erosi dut* = لقد اشتريته) وأضف إليها اللاحقة: *erosiko dut*.

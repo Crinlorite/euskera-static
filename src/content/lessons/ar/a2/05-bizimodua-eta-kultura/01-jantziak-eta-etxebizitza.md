@@ -20,7 +20,7 @@ exercises:
   - السكن للبيع
   - السكن جديد
   answer: 1
-  explanation: '*Alokairua* = إيجار. *Alokairuan dago* = هي للإيجار.'
+  explanation: '*Alokairua* = إيجار. *Alokairuan dago* = هو للإيجار.'
 - id: ex-a2-bz1-mc2
   type: multiple-choice
   prompt: ماذا تعني "neurri txikiagoa daukat"؟

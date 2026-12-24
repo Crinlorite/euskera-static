@@ -31,14 +31,14 @@ exercises:
   - Bostetan bilera dut
   - الخياران 1 و 3 صحيحان
   answer: 3
-  explanation: 'في اللغة الباسكية، ترتيب الكلمات مرن: كلا من *Bostetan bilera dut* و *Bilera dut bostetan* صحيحتان.'
+  explanation: 'في اللغة الباسكية، ترتيب الكلمات مرن: كلتا الصيغتين *Bostetan bilera dut* و *Bilera dut bostetan* صحيحتان.'
 - id: ex-hit-fb1
   type: fill-in-blank
   prompt: '"في أي ساعة نلتقي؟" = ___ ordutan geratuko gara?'
   answers:
   - Zer
   - zer
-  explanation: '*Zer ordutan?* — "في أي ساعة؟" (حرفيًا: "في أي ساعة؟").'
+  explanation: '*Zer ordutan?* — "في أي ساعة؟".'
 - id: ex-hit-fb2
   type: fill-in-blank
   prompt: '"حوالي التاسعة" = Bederatziak ___'
@@ -95,7 +95,7 @@ exercises:
 
 ## المفردات الأساسية
 
-| اللغة الباسكية | العربية |
+| الباسكية | العربية |
 |---|---|
 | *hitzordua* | موعد (اتفاق على وقت مع شخص ما) |
 | *bilera* | اجتماع |
@@ -127,7 +127,7 @@ exercises:
 
 ## الاتفاق على الوقت
 
-عبارات نموذجية للتحديد:
+عبارات شائعة للتحديد:
 
 - **Zer ordutan geratuko gara?** — في أي ساعة نلتقي؟
 - **Bostetan ondo?** — هل الخامسة مناسبة؟

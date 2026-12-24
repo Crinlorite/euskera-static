@@ -21,13 +21,13 @@ exercises:
     - "Ospitalea lan egiten du"
     - "Ospitalean lan egin du"
   answer: 0
-  explanation: "\"Ospitalean\" = في المستشفى (ospitale + حالة المكان -an)، \"lan egiten du\" = يعمل (الشخص الثالث)."
+  explanation: "\"Ospitalean\" = في المستشفى (ospitale + حالة المكان -an)، \"lan egiten du\" = يعمل (صيغة الغائب)."
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: يعيش في Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = يعيش (حرفياً: "يكون عائشاً"). للشخص الأول تكون "bizi naiz".'
+  explanation: '"Bizi da" = يعيش (حرفياً: "يكون عائشاً"). للمتكلم تكون "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — مع أي مهنة يتناسب هذا أكثر؟"
@@ -43,7 +43,7 @@ exercises:
   prompt: عمره 40 عاماً = Berrogei urte ___.
   answers:
   - ditu
-  explanation: '"Ditu" = لديه (الشخص الثالث، مفعول به جمع — تُعدّ السنوات بصيغة الجمع).'
+  explanation: '"Ditu" = لديه (صيغة الغائب، مفعول به جمع — تُعدّ السنوات بصيغة الجمع).'
 - id: ex-10-04-fc
   type: flashcards
   cards:
@@ -79,7 +79,7 @@ exercises:
     es: يعيش مع أصدقائه
 ---
 
-بمجرد أن تعرف كيف تُقدّم شخصاً ما (*Hau X da*)، تكون الخطوة الطبيعية التالية هي **الحديث عمّا يفعله ذلك الشخص**: أين يعيش، أين يعمل، كم عمره، كيف يبدو يومه. كل التصريفات تأتي في **الشخص الثالث**، لذا نتدرّب هنا على ذلك.
+بمجرد أن تعرف كيف تُقدّم شخصاً ما (*Hau X da*)، تكون الخطوة الطبيعية التالية هي **الحديث عمّا يفعله ذلك الشخص**: أين يعيش، أين يعمل، كم عمره، كيف يبدو يومه. كل التصريفات تأتي في **صيغة الغائب**، لذا نتدرّب هنا على ذلك.
 
 ## الأسئلة
 
@@ -88,7 +88,7 @@ exercises:
 | *Non bizi da?* | أين يعيش؟ |
 | *Norekin bizi da?* | مع من يعيش؟ |
 | *Zenbat urte ditu?* | كم عمره؟ |
-| *Zer da bera?* / *Zer egiten du?* | ما هو؟ / ماذا يفعل؟ |
+| *Zer da bera?* / *Zer egiten du?* | ما مهنته؟ / ماذا يفعل؟ |
 | *Non egiten du lan?* | أين يعمل؟ |
 | *Ezkonduta dago?* | هل هو متزوج/ة؟ |
 
@@ -130,7 +130,7 @@ exercises:
 
 ## الحالة الاجتماعية (مفردات مفيدة)
 
-| Euskera | العربية |
+| الباسكية | العربية |
 |---|---|
 | *ezkonduta dago* | متزوج/ة |
 | *ezkongabea da* | أعزب/عزباء |

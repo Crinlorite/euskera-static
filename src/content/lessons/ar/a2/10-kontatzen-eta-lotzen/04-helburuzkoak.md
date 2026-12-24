@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: الغائيات — لأي غرض وإلى ماذا
+title: الغائيات — لأي غرض ولفعل ماذا
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses
@@ -19,7 +19,7 @@ exercises:
   - إنه تطبيق لتعلم لغة الباسك
   - إنه تطبيق يتعلم لغة الباسك حاليًا
   answer: 2
-  explanation: '*-tzeko* = لـِ + المصدر: ikas**teko** = لِتَتَعَلَّم. (نعم، مثل Kaixo 😄.)'
+  explanation: '*-tzeko* = لـِ + المصدر: ikas**teko** = لِلتَّعَلُّم. (نعم، مثل Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
   prompt: مع أفعال الحركة (joan, etorri)، فإن "لـِ + المصدر" تكون...
@@ -51,7 +51,7 @@ exercises:
   prompt: أنا ذاهب لشراء الخبز = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (أذهب، حركة) + eros(i) + **-tzera** → erostera. لِشراء.
+  explanation: Noa (أذهب، حركة) + eros(i) + **-tzera** → erostera. لِلشِّراء.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

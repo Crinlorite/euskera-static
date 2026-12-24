@@ -104,7 +104,7 @@ exercises:
   - eu: Hemendik hara
     es: من هنا إلى هنالك
   - eu: Bilbotik Donostiara
-    es: من بلباو إلى دونستيا
+    es: من بلباو إلى دونوستيا
 ---
 
 إذا تعلمنا في الدرس السابق **NORA** (إلى أين تذهب)، فالآن يأتي نظيرها: **NONDIK** — *من أين* تأتي. اللاحقة هي **`-tik`**. ليست صعبة في حد ذاتها؛ المهم هو **عدم الخلط بينها** وبين NORA.
@@ -126,7 +126,7 @@ exercises:
 
 | نهاية المكان | النمط | مثال |
 |---|---|---|
-| -a (عضوية، *eskola*) | + tik | eskola → **eskolatik** |
+| -a (أصلية، *eskola*) | + tik | eskola → **eskolatik** |
 | حرف علة بدون -a في النهاية (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | حرف ساكن (*Madril*، *lan*) | + etik؛ وفي أسماء الأماكن أيضًا + tik (+ dik بعد -n أو -l) | Madril → **Madriletik** / **Madrildik**؛ Gasteiz → **Gasteizetik** / **Gasteiztik**؛ lan → **lanetik** |
 
@@ -139,7 +139,7 @@ exercises:
 - **Eskolatik gatoz.** — نحن قادمون من المدرسة.
 - **Tabernatik datoz.** — هم قادمون من الحانة.
 - **Bilbotik etorri da.** — لقد أتى/أتت من بلباو.
-- **Iruñetik Donostiara doa.** — يذهب من بنبلونة إلى دونستيا.
+- **Iruñetik Donostiara doa.** — يذهب من بنبلونة إلى دونوستيا.
 
 ## NORA و NONDIK معًا: nondik nora؟
 
@@ -155,7 +155,7 @@ exercises:
 
 ## جدول ملخص لـ NON / NORA / NONDIK
 
-| سؤال | لاحقة | فعل نموذجي | مثال |
+| سؤال | لاحقة | فعل شائع | مثال |
 |---|---|---|---|
 | **Non?** (أين؟) | **-an** | egon (يكون) | *Etxe**an** nago.* — أنا في المنزل. |
 | **Nora?** (إلى أين؟) | **-ra** | joan (يذهب) | *Etxe**ra** noa.* — أنا ذاهب إلى المنزل. |
