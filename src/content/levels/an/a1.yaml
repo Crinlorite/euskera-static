@@ -1,6 +1,6 @@
 code: a1
 name: A1 Maila
-description: Nivel inicial. Comprensión y producción basica en situacions quotidianas.
+description: Nivel inicial. Comprensión y producción basica en situacions cotidianas.
 order: 1
 status: active
 beta: false
@@ -84,13 +84,13 @@ curriculum:
 - id: seasons
   title: Estacions (udaberria, uda, udazkena, negua)
 - id: time-basics
-  title: Dicir la hora (Hamabiak dira, sei eta erdiak)
+  title: Decir l'hora (Hamabiak dira, sei eta erdiak)
 - id: time-expressions
   title: 'Tiempo: lehen/orain/gero, atzo/gaur/bihar/etzi'
 - id: body-parts
   title: Partis d'o cuerpo (burua, eskua, hanka, sabela)
 - id: health-basics
-  title: Salú basica (... mina daukat, sukarra, eztula)
+  title: Salut basica (... mina daukat, sukarra, eztula)
 - id: clothes
   title: Ropa basica (alkandora, galtza, soineko, jertse, zapatak)
 - id: places-town
@@ -142,9 +142,9 @@ curriculum:
 - id: daily-routine-third-person
   title: Rotina y profesión d'atros (Bera medikua da, ospitalean lan egiten du)
 - id: bar-ordering
-  title: Demandare en o bar (Kafe bat mesedez, Hartuko dut, Nahi duzu)
+  title: Demandar en o bar (Kafe bat mesedez, Hartuko dut, Nahi duzu)
 - id: prices
-  title: Prez y cantidaz (Zenbat balio du? X euro)
+  title: Precios y cantidaz (Zenbat balio du? X euro)
 - id: pintxos
   title: Minchar tipico de bar (pintxoa, ogitartekoa, plater konbinatua, errazioa)
 - id: shops
@@ -156,7 +156,7 @@ curriculum:
 - id: restaurant-vocab
   title: 'Restaurant: tipos (jatetxea, sagardotegia, erretegia) y partis d''o menú (lehen platera, bigarrena, postrea)'
 - id: ordering-food
-  title: Demandare en a mesa (Hartuko dut..., Niretzat..., Hasteko/Bigarrenerako/Postrerako)
+  title: Demandar en a mesa (Hartuko dut..., Niretzat..., Hasteko/Bigarrenerako/Postrerako)
 - id: bill-payment
   title: A cuenta y formas de pago (Kontua, mesedez; Txartelaz ordain dezaket?)
 - id: weekly-planning
@@ -174,7 +174,7 @@ curriculum:
 - id: habitual-aspect
   title: 'Aspecto habitual: partizipioa + -tzen / -ten (egunero gosaltzen dut)'
 - id: frequency-adverbs
-  title: Frequencia (egunero, beti, askotan, batzuetan, inoiz ez)
+  title: Frecuencia (egunero, beti, askotan, batzuetan, inoiz ez)
 - id: participle-form
   title: 'Partizipioa: forma d''o verbo pa lo pasau recient (jan, edan, joan, etorri)'
 - id: recent-past-dut
@@ -184,4 +184,4 @@ curriculum:
 - id: recent-past-time-markers
   title: Marcadors de pasau recient (gaur, gaur goizean, atzo, atzo arratsaldean)
 - id: a1-exam-review
-  title: 'Simulacros d''o nivel A1: autoavaliación a l''estilo d''as prebas d''euskaltegi'
+  title: 'Simulacros d''o nivel A1: autoevaluación a l''estilo d''as prebas d''euskaltegi'

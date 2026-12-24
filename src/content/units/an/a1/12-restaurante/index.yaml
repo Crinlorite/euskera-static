@@ -3,7 +3,7 @@ code: 12-restaurante
 level: a1
 title: En o restaurant
 order: 12
-description: Plegar t'o restaurant, leyer o menú, pedir, pagar e compartir mesa con amigos.
+description: Plegar t'o restaurant, leyer o menú, pedir, pagar y compartir mesa con amigos.
 estimatedMinutes: 55
 covers:
 - restaurant-vocab

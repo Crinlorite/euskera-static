@@ -3,7 +3,7 @@ code: 11-comprar
 level: a1
 title: As compras
 order: 11
-description: Botigas, precios, cantidatz e dialogos basicos pa fer a compra.
+description: Botigas, precios, cantidatz y diálogos básicos pa fer a compra.
 estimatedMinutes: 55
 covers:
 - shops

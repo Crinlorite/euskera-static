@@ -108,10 +108,10 @@ export const TEXTOS = {
   },
   an: {
     titulo: 'Achuda a Kaixo',
-    texto: 'Kaixo ye de baldes y o seguirá estando. Si quiers, puetz deixar una propina: no desbloqueya cosa.',
+    texto: 'Kaixo ye de baldes y lo seguirá seyendo. Si quiers, puetz deixar una propina: no desbloqueya cosa.',
     pequena: 'Propina chicota', mediana: 'Propina meyana', grande: 'Propina gran',
-    gracias: 'Eskerrik asko! Gracias por la tuya achuda.',
-    pendiente: 'Pago pendient: se completará quan lo confirme la botiga.',
+    gracias: 'Eskerrik asko! Gracias por a tuya achuda.',
+    pendiente: 'Pago pendient: se completará cuan lo confirme a botiga.',
     fallo: 'No s’ha puesto completar o pago.',
     privacidad: '<strong>Propinas d’«Achuda a Kaixo» (nomás en as apps):</strong> se pagan con a compra integrada d’a botiga d’o tuyo dispositivo, que ye qui chestiona o pago. Kaixo no veye ni alza os tuyos datos de pago, y a propina no desbloqueya cosa.',
   },

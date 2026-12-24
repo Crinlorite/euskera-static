@@ -1,6 +1,6 @@
 code: a2
 name: A2 Maila
-description: Nivel elemental. Comprensión y producción autonoma en situacions quotidianas habituals, con narración en pasau, plans de futuro y opinions simples.
+description: Nivel elemental. Comprensión y producción autonoma en situacions cotidianas habituals, con narración en pasau, plans de futuro y opinions simples.
 order: 2
 status: active
 beta: false
@@ -72,13 +72,13 @@ curriculum:
 - id: a2-feelings
   title: 'Sentimientos: pozik, triste, haserre, urduri, lasai, beldur naiz, lotsa ematen dit'
 - id: a2-connectors
-  title: 'Conectors: zeren/ze (perque), beraz (por tanto), hala ere (manimenos), gainera (amás)'
+  title: 'Conectors: zeren/ze (porque), beraz (por tanto), hala ere (manimenos), gainera (amás)'
 - id: a2-distributive
   title: 'Coordinadas distributivas: bai...bai, ez...ez, baita...ere, baizik'
 - id: a2-relative-en
   title: 'Oracions de relativo con -(e)n: ezagutzen dudan gizona, joaten naizen tabernan'
 - id: a2-causal-clauses
-  title: 'Causals subordinadas: -lako (perque, sufixau), zeren...bait- (libro)'
+  title: 'Causals subordinadas: -lako (porque, sufixau), zeren...bait- (libro)'
 - id: a2-completive-ela
   title: 'Completivas con -(e)la: uste dut etorriko dela, badakit egia dela'
 - id: a2-future-forms
