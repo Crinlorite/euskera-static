@@ -21,7 +21,7 @@ exercises:
   - Què faràs demà?
   - Quina hora és?
   answer: 1
-  explanation: '"Egin" és el partizipio de "fer"; "duzu" és la forma d''ukan per a "tu". Junts = "has fet".'
+  explanation: '"Egin" és el participi de "fer"; "duzu" és la forma d''ukan per a "tu". Junts = "has fet".'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". Quina és la diferència?'
@@ -31,7 +31,7 @@ exercises:
   - La segona no és correcta
   - Totes dues signifiquen el mateix
   answer: 1
-  explanation: 'És la clau: el partizipio + auxiliar SENSE -tzen és passat recent. Amb -tzen és habitual.'
+  explanation: 'És la clau: el participi + auxiliar SENSE -tzen és passat recent. Amb -tzen és habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: He menjat = jan ___ (auxiliar per a "jo + objecte").
@@ -60,7 +60,7 @@ exercises:
   - eu: gaur arratsaldean
     es: avui a la tarda
   - eu: partizipioa
-    es: 'partizipio (forma del verb: jan, edan, joan, ikusi)'
+    es: 'participi (forma del verb: jan, edan, joan, ikusi)'
   - eu: jan dut
     es: he menjat
   - eu: joan naiz
@@ -75,7 +75,7 @@ exercises:
     es: m'he despertat
 ---
 
-En basc, per explicar el que has fet fa poc —sobretot avui—, s'utilitza l'**orainaldi burutua** (literalment "present perfet"), que equival al *he menjat / he anat* del català. És el que es coneix com a **passat recent**.
+En basc, per explicar el que has fet fa poc —sobretot avui—, s'utilitza l'**orainaldi burutua** (literalment "present perfet"), que equival a l'*he menjat / he anat* del català. És el que es coneix com a **passat recent**.
 
 ## La fórmula és molt senzilla
 
@@ -138,4 +138,4 @@ Fixa't en les dues formes: **lan egin dut** (amb *dut* perquè "treballar" porta
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **En resum:** la clau és saber quin auxiliar fa servir cada verb (ho veurem en les dues lliçons següents) i mantenir el partizipio sense la marca habitual *-tzen/-ten*.
+> **En resum:** la clau és saber quin auxiliar fa servir cada verb (ho veurem en les dues lliçons següents) i mantenir el participi sense la marca habitual *-tzen/-ten*.

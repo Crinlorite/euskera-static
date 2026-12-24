@@ -44,11 +44,11 @@ exercises:
     es: Jo també bé
 ---
 
-Per presentar-te en euskera n'hi ha prou amb una fórmula molt senzilla: **Ni** (jo) + el teu nom + **naiz** (soc).
+Per presentar-te en basc n'hi ha prou amb una fórmula molt senzilla: **Ni** (jo) + el teu nom + **naiz** (soc).
 
 ## El patró
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *Ni Egoitz naiz.* | Soc Egoitz. |
 | *Ni Maialen naiz.* | Soc Maialen. |
@@ -60,7 +60,7 @@ El verb **izan** ("ser/estar") canvia segons la persona. De moment, memoritza no
 - *Zu* + **zara** → tu ets
 - *Hura* + **da** → ell/ella és
 
-> En euskera no hi ha gènere gramatical en el verb: *Hura da* serveix igual per a "ell és" o "ella és". Ho aclareix el context o el nom.
+> En basc no hi ha gènere gramatical en el verb: *Hura da* serveix igual per a "ell és" o "ella és". Ho aclareix el context o el nom.
 
 ## "Com va?"
 

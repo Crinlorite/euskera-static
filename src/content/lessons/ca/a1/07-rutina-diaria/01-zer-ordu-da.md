@@ -92,7 +92,7 @@ Per preguntar l'hora s'utilitza **Zer ordu da?** ("quina hora és?").
 
 ## Les hores en punt
 
-| Hora | Euskera |
+| Hora | Basc |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |

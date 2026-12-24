@@ -31,7 +31,7 @@ exercises:
   - Postres
   - Plat principal
   answer: 2
-  explanation: '*Postrea* — postre. La traducció és directa.'
+  explanation: '*Postrea* — postres. La traducció és directa.'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: '"Menú del dia" = Eguneko ___'
@@ -100,11 +100,11 @@ exercises:
     es: carta
 ---
 
-Saber llegir el menú t'obre portes. A la majoria de jatetxeak veuràs l'estructura clàssica de tres parts: primer, segon i postre.
+Saber llegir el menú t'obre portes. A la majoria de jatetxeak veuràs l'estructura clàssica de tres parts: primer, segon i postres.
 
 ## Les dues opcions per menjar
 
-| Euskera | Català | Quan |
+| Basc | Català | Quan |
 |---|---|---|
 | *eguneko menua* | menú del dia | preu fix, opcions limitades |
 | *karta* | carta | a la carta, tries lliurement |
@@ -115,7 +115,7 @@ El cambrer sol preguntar:
 
 ## Les parts del menú
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *hasierakoak* | entrants / aperitius |
 | *lehen platera* | primer plat |
@@ -149,7 +149,7 @@ Aquí se separa entre **arrainak** (peixos) i **haragiak** (carns):
 
 ## Postrea
 
-Postres clàssics als jatetxeak bascos:
+Postres clàssiques als jatetxeak bascos:
 
 - *flana* — flam
 - *izozkia* — gelat
@@ -161,11 +161,11 @@ Postres clàssics als jatetxeak bascos:
 ## Edariak (begudes)
 
 - *ardo beltza* — vi negre
-- *ardo gorria* — vi rosat o clarete
+- *ardo gorria* — vi rosat o claret
 - *ardo zuria* — vi blanc
 - *garagardoa* — cervesa
 - *sagardoa* — sidra
 - *ura* — aigua
 - *kafea* — cafè
 
-> **Nota cultural:** **arroz-esnea, mamia i gazta-intxaurrak** són els tres postres més "del país". Si els veus a la carta, és bon senyal que ets en un lloc amb cuina tradicional.
+> **Nota cultural:** **arroz-esnea, mamia i gazta-intxaurrak** són les tres postres més "del país". Si les veus a la carta, és bon senyal que ets en un lloc amb cuina tradicional.

@@ -142,7 +142,7 @@ Per als sis verbs sintètics clau, així queda el passat en 1a i 3a persona:
 
 | Forma | Tipus de passat | Exemple |
 |---|---|---|
-| **Joan nintzen** (analítica + partizipio) | Fet puntual, tancat, complet | *Atzo Bilbora **joan nintzen** zortzietan.* (= ahir vaig anar a Bilbao) |
+| **Joan nintzen** (analítica + participi) | Fet puntual, tancat, complet | *Atzo Bilbora **joan nintzen** zortzietan.* (= ahir vaig anar a Bilbao) |
 | **Nindoan** (sintètica) | Acció en curs, hàbit, descripció del passat | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= anava cap a Bilbao quan vaig veure un conegut) |
 
 > **Regla ràpida:** la forma sintètica (*nindoan, nentorren, nenbilen*) descriu l'**escena** del passat. La forma amb participi (*joan nintzen, etorri nintzen*) narra el **fet** del passat. La diferència és molt similar a *anava* / *vaig anar* en català.

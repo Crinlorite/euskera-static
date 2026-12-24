@@ -90,7 +90,7 @@ exercises:
     es: Es va jubilar el 2020
 ---
 
-Última unitat del nivell: la de **lligar caps**. Comencem amb la prova reina del teu passat: **explicar una vida sencera**, la teva o la de qualsevol. És L'exercici clàssic d'examen A2 i, de passada, la millor manera de conèixer algú.
+Última unitat del nivell: la de **lligar caps**. Comencem amb la prova reina del teu passat: **explicar una vida sencera**, la teva o la de qualsevol. És L'EXERCICI clàssic d'examen A2 i, de passada, la millor manera de conèixer algú.
 
 ## Les fites d'una vida
 

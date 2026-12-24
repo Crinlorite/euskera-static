@@ -111,7 +111,7 @@ Aquesta lliçó et dona les eines per parlar de **festes i costums** i per **com
 | Trikitilari (acordionista) | *trikitilaria* |
 | Txistulari (flautista tradicional) | *txistularia* |
 | Dantzari | *dantzaria* |
-| Pelotari | *pilotaria* |
+| Pilotari | *pilotaria* |
 | Aizkolari (tallador de troncs) | *aizkolaria* |
 | Harri-jasotzaile (aixecador de pedres) | *harri-jasotzailea* |
 

@@ -73,14 +73,14 @@ exercises:
   - eu: lanera
     es: a la feina
   - eu: euskaltegira
-    es: a l'euskaltegi (escola d'euskera)
+    es: a l'euskaltegi (escola de basc)
   - eu: etxera
     es: a casa
   - eu: ohera
     es: al llit
 ---
 
-Aquesta lliçó uneix tot el que hem après en aquesta unitat: l'hora, els moments del dia, els verbs de rutina i la freqüència. L'objectiu és que puguis explicar el teu dia complet en euskera de principi a fi.
+Aquesta lliçó uneix tot el que hem après en aquesta unitat: l'hora, els moments del dia, els verbs de rutina i la freqüència. L'objectiu és que puguis explicar el teu dia complet en basc de principi a fi.
 
 ## La pregunta clau: "Zer ordutan…?"
 

@@ -74,7 +74,7 @@ El cambrer obrirà amb alguna d'aquestes:
 
 Per organitzar el que demanes, hi ha tres marcadors molt útils:
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *Hasteko...* | Per començar... |
 | *Bigarrenerako...* | De segon... |

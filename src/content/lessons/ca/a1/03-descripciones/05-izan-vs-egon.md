@@ -97,7 +97,7 @@ Aquesta és probablement la distinció més relliscosa de l'A1 de basc. Com en c
 | Quan parles de… | Verb | L'adjectiu porta `-a` |
 |---|---|---|
 | **Com és algú sempre** (qualitat, descripció) | **izan** | sí (*alaia*, *altua*) |
-| **Com està ara** (estat, moment) | **egon** | no en las palabras de estado (*pozik*, *nekatuta*, *urduri*) |
+| **Com està ara** (estat, moment) | **egon** | no en les paraules d'estat (*pozik*, *nekatuta*, *urduri*) |
 
 ## Exemples en parelles
 

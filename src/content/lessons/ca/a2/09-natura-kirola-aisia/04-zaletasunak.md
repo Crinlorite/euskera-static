@@ -50,7 +50,7 @@ exercises:
   - eu: irakurtzea
     es: (el) llegir
   - eu: idaztea
-    es: (el) escriure
+    es: (l')escriure
   - eu: sukaldatzea
     es: (el) cuinar
   - eu: bidaiatzea
@@ -98,7 +98,7 @@ De l'A1 coneixes *gustatzen zait* amb coses (*kafea gustatzen zait*). Perquè t'
 
 > **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
 
-| Català | Eusquera |
+| Català | Basc |
 |---|---|
 | M'agrada llegir | *Irakurtzea gustatzen zait* |
 | M'encanta cuinar | *Asko gustatzen zait sukaldatzea* |
@@ -110,7 +110,7 @@ Tot el NOR-NORI que ja saps (*zait, zaio, zaigu…*) continua manant; només can
 
 ## El catàleg d'aficions
 
-| Català | Eusquera |
+| Català | Basc |
 |---|---|
 | Llegir / escriure | *irakurtzea / idaztea* |
 | Escoltar música | *musika entzutea* |
@@ -129,7 +129,7 @@ Tot el NOR-NORI que ja saps (*zait, zaio, zaigu…*) continua manant; només can
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Quina és la teva afició preferida?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — La meva afició preferida és cuinar: cada cap de setmana tasto una recepta nova.
+> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — La meva afició preferida és cuinar: cada cap de setmana provo una recepta nova.
 
 ## Tres estructures, tres matisos (repàs fi)
 

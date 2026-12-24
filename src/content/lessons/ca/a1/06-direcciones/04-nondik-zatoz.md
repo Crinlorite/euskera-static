@@ -102,7 +102,7 @@ exercises:
   - eu: Etxetik dator
     es: Ve de casa
   - eu: Hemendik hara
-    es: D'aquí a allà
+    es: D'ací a allà
   - eu: Bilbotik Donostiara
     es: De Bilbao a Donostia
 ---
@@ -128,7 +128,7 @@ S'afegeix al lloc d'origen. El patró s'adapta segons la terminació:
 |---|---|---|
 | -a (orgànica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal sense -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonant (*Madril*, *lan*) | + etik; en nombres de lugar también + tik (+ dik tras -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonant (*Madril*, *lan*) | + etik; en noms de lloc també + tik (+ dik rere -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
 > Avís: en els noms de lloc acabats en consonant existeixen les dues variants (*Madriletik* / *Madrildik*) i totes dues són correctes; la norma no en prefereix cap. Els noms comuns només admeten `-etik` (*lanetik*), així que aquesta forma no falla mai.
 
@@ -167,13 +167,13 @@ Les tres distàncies també tenen la seva forma NONDIK:
 
 | NON | NORA | NONDIK | Significat |
 |---|---|---|---|
-| hemen | hona | **hemendik** | des d'aquí |
-| hor | horra | **hortik** | des d'allà |
+| hemen | hona | **hemendik** | des d'ací |
+| hor | horra | **hortik** | des d'aquí |
 | han | hara | **handik** | des d'allà |
 
-- **Hemendik gertu dago.** — És a prop d'aquí.
+- **Hemendik gertu dago.** — És a prop d'ací.
 - **Handik nator.** — Vinc d'allà.
-- **Hortik aurrera, jo eskuinera.** — D'allà en endavant, gira a la dreta.
+- **Hortik aurrera, jo eskuinera.** — D'aquí en endavant, gira a la dreta.
 
 ## Mini-conversa
 
@@ -185,4 +185,4 @@ Les tres distàncies també tenen la seva forma NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Jo també vaig al supermercat! Anem-hi junts.
 
-> **Errors típics a evitar:** confondre *Bilbon* (a Bilbao) amb *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). I, dins de NONDIK, no oblidis que rere vocal va `-tik` i rere consonant s'intercala una `-e-` (en noms de lloc acabats en -n o -l també s'admet `-dik`: *Madrildik*). Practica encadenant els tres sufixos amb la mateixa paraula: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan surti automàtic, ho tindràs.
+> **Errors típics a evitar:** confondre *Bilbon* (estant a Bilbao) amb *Bilbora* (cap a Bilbao) o *Bilbotik* (de Bilbao). I, dins de NONDIK, no oblidis que rere vocal va `-tik` i rere consonant s'intercala una `-e-` (en noms de lloc acabats en -n o -l també s'admet `-dik`: *Madrildik*). Practica encadenant els tres sufixos amb la mateixa paraula: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan surti automàtic, ho tindràs.

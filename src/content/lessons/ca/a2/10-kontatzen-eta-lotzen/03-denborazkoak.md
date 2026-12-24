@@ -75,7 +75,7 @@ exercises:
   - eu: lo egiten duen bitartean
     es: mentre dorm
   - eu: ordurako
-    es: aleshores
+    es: per a aleshores
   - eu: harrezkero
     es: des de llavors
 - id: ex-a2-ko3-mp

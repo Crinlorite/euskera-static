@@ -103,7 +103,7 @@ Un cop saps dir "és a X", el pas següent és dir **on exactament**: a sobre, a
 
 ## Les posicions bàsiques
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *aurrean* | davant |
 | *atzean* | darrere |
@@ -121,7 +121,7 @@ Un cop saps dir "és a X", el pas següent és dir **on exactament**: a sobre, a
 
 La fórmula bàsica és **(referència)-(r)en + posició**. La referència pren el genitiu `-(r)en` (el que equival a "del/de la" en català):
 
-| Euskera | Català (literal) |
+| Basc | Català (literal) |
 |---|---|
 | **mahaiaren gainean** | a sobre de la taula (lit. "de la taula, a sobre") |
 | **etxearen aurrean** | davant de la casa |
@@ -144,7 +144,7 @@ Patró: la referència va primer, **després** la posició. És exactament a l'i
 
 Per assenyalar de forma ràpida hi ha tres adverbis — són **tres distàncies**:
 
-| Euskera | Català | Quan |
+| Basc | Català | Quan |
 |---|---|---|
 | *hemen* | ací | a prop del parlant |
 | *hor* | aquí | a prop de l'oient |
@@ -155,7 +155,7 @@ Per assenyalar de forma ràpida hi ha tres adverbis — són **tres distàncies*
 Exemples ràpids:
 
 - **Hemen** taberna bat dago. — Ací hi ha un bar.
-- **Hor** parkea dago. — Aquí hi ha el parc.
+- **Hor** parkea dago. — Aquí és el parc.
 - **Han** dago euskaltegia. — L'euskaltegi és allà.
 
 ## Miniconversa: jugar a fet i amagar

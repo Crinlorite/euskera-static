@@ -137,4 +137,4 @@ La peça gramatical de la lliçó és el **destinatiu -rako / -etarako** (per a)
 | Em pot despertar a les 7? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Tot perfecte, gràcies | *Dena primeran, eskerrik asko* |
 
-> **Nota:** els *landetxeak* (agroturismes) són la joia del turisme basc: masia, esmorzar de poble i silenci. Si en reserves un, arribaràs dient *gela bikoitz bat nahi nuke* i en sortiràs dient *datorren urtean itzuliko gara*. 😄
+> **Nota:** els *landetxeak* (agroturismes) són la joia del turisme basc: mas, esmorzar de poble i silenci. Si en reserves un, arribaràs dient *gela bikoitz bat nahi nuke* i en sortiràs dient *datorren urtean itzuliko gara*. 😄

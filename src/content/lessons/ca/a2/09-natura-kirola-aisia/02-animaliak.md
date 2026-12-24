@@ -84,7 +84,7 @@ exercises:
   - eu: behia
     es: dona llet
   - eu: ardia
-    es: dóna llana i formatge
+    es: dona llana i formatge
   - eu: txoria
     es: canta a trenc d'alba
   - eu: basurdea
@@ -95,7 +95,7 @@ Del paisatge als seus habitants: **els animals** — els de casa, els del mas i 
 
 ## A casa
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | El gos | *txakurra* |
 | El gat | *katua* |
@@ -106,7 +106,7 @@ Del paisatge als seus habitants: **els animals** — els de casa, els del mas i 
 
 ## Al mas (baserria)
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | La vaca | *behia* |
 | L'ovella / el xai | *ardia / arkumea* |
@@ -119,7 +119,7 @@ Del paisatge als seus habitants: **els animals** — els de casa, els del mas i 
 
 ## Al bosc i al cel
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | El senglar | *basurdea* |
 | La guineu | *azeria* |

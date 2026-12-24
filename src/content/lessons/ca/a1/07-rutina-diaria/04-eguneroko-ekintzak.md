@@ -103,7 +103,7 @@ exercises:
     es: mai
 ---
 
-Per dir el que fas cada dia, el basc fa servir l'**aspecte habitual**: prens el verb (*partizipio*) i hi afegeixes **-tzen** o **-ten**, després combines amb el verb auxiliar **izan** (*naiz, zara, da*…) o **ukan** (*dut, duzu, du*…).
+Per dir el que fas cada dia, el basc fa servir l'**aspecte habitual**: prens el verb (*participi*) i hi afegeixes **-tzen** o **-ten**, després combines amb el verb auxiliar **izan** (*naiz, zara, da*…) o **ukan** (*dut, duzu, du*…).
 
 ## La regla
 

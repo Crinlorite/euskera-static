@@ -118,7 +118,7 @@ Una descripció típica de barri o poble segueix aquest ordre:
 
 ## Vocabulari de descripció
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *handi* | gran |
 | *txiki* | petit |

@@ -50,7 +50,7 @@ exercises:
   - eu: zaizue
     es: us (sing.)
   - eu: zaie
-    es: els/les (sing.)
+    es: els (sing.)
   - eu: zaizkit
     es: em (pl.)
   - eu: zaizkio
@@ -97,7 +97,7 @@ Per a NOR singular:
 | hari | **zaio** | li |
 | guri | **zaigu** | ens |
 | zuei | **zaizue** | us |
-| haiei | **zaie** | els/les |
+| haiei | **zaie** | els |
 
 Per a NOR **plural**:
 
@@ -108,7 +108,7 @@ Per a NOR **plural**:
 | hari | **zaizkio** | li |
 | guri | **zaizkigu** | ens |
 | zuei | **zaizkizue** | us |
-| haiei | **zaizkie** | els/les |
+| haiei | **zaizkie** | els |
 
 ## Passat: *zitzaidan, zitzaion*
 

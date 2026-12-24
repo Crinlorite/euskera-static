@@ -102,7 +102,7 @@ exercises:
     es: demà (l'endemà)
 ---
 
-Les parts del dia en basc funcionen amb dos sufixos clau: **`-(e)an`** ("a/per") i **`-(e)ko`** ("de") segons per a què els facis servir. La part bona és que es combinen de manera regular amb totes les paraules.
+Les parts del dia en basc funcionen amb dos sufixos clau: **`-(e)an`** ("a/al") i **`-(e)ko`** ("de") segons per a què els facis servir. La part bona és que es combinen de manera regular amb totes les paraules.
 
 ## Les paraules base
 

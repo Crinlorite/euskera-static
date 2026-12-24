@@ -34,7 +34,7 @@ exercises:
     - "ontziak garbitu"
     - "lurra eskobatu"
   answer: 2
-  explanation: "\"Ontziak garbitu\" (literalment \"netejar els plats\") = rentar. També es diu \"harrikoa egin\"."
+  explanation: "\"Ontziak garbitu\" (literalment \"netejar els plats\") = rentar els plats. També es diu \"harrikoa egin\"."
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" és...'

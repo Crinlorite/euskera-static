@@ -139,7 +139,7 @@ Un viatge es gaudeix dues vegades: vivint-lo i **planificant-lo**. Aquesta lliç
 >
 > *Ez dut ezer **ahaztuko**… espero!* — No oblidaré res… espero!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Agafaràs el carregador? L'any passat te'l vas oblidar. (Zas: passat + futur a la mateixa frase, nivell A2 desbloquejat.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Agafaràs el carregador? L'any passat el vas oblidar. (Zas: passat + futur a la mateixa frase, nivell A2 desbloquejat.)
 
 ## Diàleg: el pla del pont
 

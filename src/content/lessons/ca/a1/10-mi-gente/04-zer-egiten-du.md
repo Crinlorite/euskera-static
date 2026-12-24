@@ -30,7 +30,7 @@ exercises:
   explanation: '«Bizi da» = viu (literalment: «està vivint»). Per a la 1a persona seria «bizi naiz».'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: "«Berak euskaltegian lan egiten du». A quina professió encaixa millor?"
+  prompt: "«Berak euskaltegian lan egiten du». En quina professió encaixa millor?"
   options:
     - "sukaldaria"
     - "irakaslea"
@@ -54,7 +54,7 @@ exercises:
   - eu: Non lan egiten du?
     es: On treballa?
   - eu: Bera medikua da
-    es: És metge/essa
+    es: És metge/metgessa
   - eu: Ospitalean lan egiten du
     es: Treballa a l'hospital
   - eu: Eskolan lan egiten du
@@ -101,7 +101,7 @@ Combina el que has après. L'estructura és: **subjecte + complements + verb**.
 | Residència | *Bera **Iruñean bizi da**.* — Viu a Pamplona. |
 | Companyia | *Bera **bikotekidearekin bizi da**.* — Viu amb la seva parella. |
 | Edat | *Bera**k hogeita hamar urte ditu**.* — Té 30 anys. |
-| Professió | *Bera **medikua da**.* — És metge/essa. |
+| Professió | *Bera **medikua da**.* — És metge/metgessa. |
 | Treball | *Bera**k ospitalean lan egiten du**.* — Treballa a l'hospital. |
 
 ## Locatiu `-(e)an` per al lloc de treball
@@ -115,7 +115,7 @@ El sufix **`-(e)an`** («en») ja el coneixes de la unitat del barri i de la res
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |
 | denda (botiga) | *denda**n** lan egiten du* |
-| euskaltegia (acadèmia d'eusquera) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (acadèmia de basc) | *euskaltegi**an** lan egiten du* |
 | etxean (a casa) | *etxean lan egiten du* |
 
 > Recorda: si la paraula acaba en `-a` orgànica (tabern**a**), es manté → *tabernan*. Si acaba en consonant (Madril), s'hi intercala una `-e-` → *Madrilen*.
@@ -130,7 +130,7 @@ Combinar la professió amb el lloc és el que dona consistència a la presentaci
 
 ## Estat civil (vocabulari útil)
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *ezkonduta dago* | està casat/da |
 | *ezkongabea da* | és solter/a |

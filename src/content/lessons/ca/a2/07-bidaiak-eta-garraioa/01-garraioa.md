@@ -29,7 +29,7 @@ exercises:
   - Aireportuan
   - Errepidean
   answer: 2
-  explanation: '*Aireportua* = aeroport. La *geltokia* és per a tren/bus, el *portua* per a vaixells i la *errepidea* és la carretera.'
+  explanation: '*Aireportua* = aeroport. La *geltokia* és per a tren/bus, el *portua* per a vaixells i l''*errepidea* és la carretera.'
 - id: ex-a2-bi1-fb1
   type: fill-in-blank
   prompt: Vaig a la feina a peu = lanera ___ joaten naiz.
@@ -94,7 +94,7 @@ Comença la unitat viatgera. Primera parada: **els mitjans de transport** i els 
 | L'autobús | *autobusa* | *autobusez* |
 | L'avió | *hegazkina* | *hegazkinez* |
 | El vaixell | *itsasontzia* | *itsasontziz* |
-| El cotxe | *autoa* (coloquial: *kotxea*) | *autoz* |
+| El cotxe | *autoa* (col·loquial: *kotxea*) | *autoz* |
 | La bicicleta | *bizikleta* | *bizikletaz* |
 | A peu | — | *oinez* |
 

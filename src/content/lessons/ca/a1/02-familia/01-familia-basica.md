@@ -29,7 +29,7 @@ exercises:
   - anaia
   - ama
   answer: 1
-  explanation: En eusquera, una dona anomena "ahizpa" la seva germana; un home l'anomena "arreba".
+  explanation: En basc, una dona anomena "ahizpa" la seva germana; un home l'anomena "arreba".
 - id: ex-fb-fc
   type: flashcards
   cards:
@@ -53,11 +53,11 @@ exercises:
     es: germans i germanes
 ---
 
-L'eusquera té una particularitat molt interessant en el vocabulari familiar: **la paraula per a "germana" depèn de si és germana d'un home o d'una dona**.
+El basc té una particularitat molt interessant en el vocabulari familiar: **la paraula per a "germana" depèn de si és germana d'un home o d'una dona**.
 
 ## Vocabulari base
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *aita* | pare |
 | *ama* | mare |
@@ -82,7 +82,7 @@ Per tant:
 >
 > El que compta és de qui és germana, no qui parla: de la germana d'Egoitz tothom diu *arreba*; de la de Maialen, *ahizpa*.
 
-Això reflecteix una distinció molt antiga de l'eusquera. No té un equivalent directe en català i s'aprèn amb l'ús. Si t'equivoques al principi, no passa res: tothom t'entendrà.
+Això reflecteix una distinció molt antiga del basc. No té un equivalent directe en català i s'aprèn amb l'ús. Si t'equivoques al principi, no passa res: tothom t'entendrà.
 
 ## Plurals útils
 

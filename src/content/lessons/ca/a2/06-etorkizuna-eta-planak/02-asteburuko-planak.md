@@ -135,7 +135,7 @@ I les seves respostes típiques:
 |---|---|---|
 | Tinc intenció de viatjar | *Bidaiatzeko **asmoa dut*** | pla al cap |
 | He decidit canviar de feina | *Lanez aldatzea **erabaki dut*** | decisió presa |
-| Tinc ganes d'anar-hi | *Joateko **gogoa daukat*** | gana |
+| Tinc ganes d'anar-hi | *Joateko **gogoa daukat*** | desig |
 | Penso anar-hi | *Joateko **asmotan nabil*** | estic pensant-hi |
 
 L'estructura comuna: **verb + -t(z)eko + substantiu (asmoa/gogoa)**. Amb el que ja saps de *-tzeko* (finalitat), això et surt sol.

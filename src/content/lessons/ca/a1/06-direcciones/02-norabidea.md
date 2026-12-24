@@ -26,7 +26,7 @@ exercises:
   - eu: igo eskailerak
     es: puja les escales
   - eu: jaitsi aldapa
-    es: baixa la pujada
+    es: baixa la costa
   - eu: egin atzera
     es: torna enrere
 - id: ex-no-mc1
@@ -85,7 +85,7 @@ exercises:
     - { eu: "bidegurutzea", es: "cruïlla" }
     - { eu: "errepidea", es: "carretera" }
     - { eu: "kalea", es: "carrer" }
-    - { eu: "aldapa", es: "pujada" }
+    - { eu: "aldapa", es: "costa" }
     - { eu: "eskailerak", es: "escales" }
     - { eu: "igo", es: "pujar" }
     - { eu: "jaitsi", es: "baixar" }
@@ -134,8 +134,8 @@ En basc, l'imperatiu afirmatiu dels verbs de moviment és molt directe:
 | *semaforoa* | semàfor |
 | *bidegurutzea* | cruïlla, intersecció |
 | *zebra-bidea* | pas de zebra |
-| *biribilgunea* | rotonda (rotonda) |
-| *aldapa* | pujada |
+| *biribilgunea* | rotonda |
+| *aldapa* | costa |
 | *eskailerak* | escales |
 | *zubia* | pont |
 | *errepidea* | carretera |
@@ -147,7 +147,7 @@ En basc, l'imperatiu afirmatiu dels verbs de moviment és molt directe:
 - **Segi aurrera semaforora arte.** — Segueix recte fins al semàfor.
 - **Zeharkatu zebra-bidea.** — Creua el pas de zebra.
 - **Igo eskailerak eta sartu eraikinean.** — Puja les escales i entra a l'edifici.
-- **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa la pujada, i després gira a la dreta.
+- **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa la costa, i després gira a la dreta.
 - **Egin atzera; gehiegi joan zara.** — Torna enrere; t'has passat.
 
 ## Demanar i donar indicacions

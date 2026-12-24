@@ -39,7 +39,7 @@ exercises:
   - Ez dakit geltokia non dago da
   - Non dagoen? Ez dakit dago
   answer: 1
-  explanation: 'Amb partícula interrogativa també: non dago? → ez dakit non dago**en**. L''-n és obligatori a la subordinada.'
+  explanation: 'Amb partícula interrogativa també: non dago? → ez dakit non dago**en**. L''-n és obligatòria a la subordinada.'
 - id: ex-a2-ko2-fb1
   type: fill-in-blank
   prompt: No sé qui és = ez dakit nor ___.

@@ -15,7 +15,7 @@ exercises:
   type: match-pairs
   pairs:
     - { eu: "bakarrik", es: "sol/a" }
-    - { eu: "lagunarekin", es: "amb el/la amic/ga" }
+    - { eu: "lagunarekin", es: "amb l'amic/l'amiga" }
     - { eu: "gurasoekin", es: "amb els pares" }
     - { eu: "bikotekidearekin", es: "amb la parella" }
     - { eu: "anaiarekin", es: "amb el germà" }
@@ -29,7 +29,7 @@ exercises:
   - amb
   - sense
   answer: 2
-  explanation: '«-rekin» indica companyia: «lagunarekin» = «amb l''amic/ga».'
+  explanation: '«-rekin» indica companyia: «lagunarekin» = «amb l''amic/amiga».'
 - id: ex-09-04-fb1
   type: fill-in-blank
   prompt: Visc amb els meus pares = Gurasoe___ bizi naiz.
@@ -52,7 +52,7 @@ exercises:
     - { eu: "Norekin bizi zara?", es: "Amb qui vius?" }
     - { eu: "bakarrik bizi naiz", es: "visc sol/a" }
     - { eu: "gurasoekin bizi naiz", es: "visc amb els meus pares" }
-    - { eu: "lagunarekin bizi naiz", es: "visc amb el meu amic/ga" }
+    - { eu: "lagunarekin bizi naiz", es: "visc amb el meu amic / la meva amiga" }
     - { eu: "lagunekin bizi naiz", es: "visc amb els meus amics" }
     - { eu: "bikotekidearekin", es: "amb la meva parella" }
     - { eu: "senarrarekin", es: "amb el meu marit" }
@@ -65,7 +65,7 @@ exercises:
     - { eu: "nire pisua da", es: "és el meu pis (en propietat)" }
 ---
 
-Una de les preguntes bàsiques per a conèixer algú és **Norekin bizi zara?** — «Amb qui vius?». La resposta fa servir el sufix **`-(r)ekin`**, anomenat **sociatiu**, que és el «amb» de companyia en basc.
+Una de les preguntes bàsiques per conèixer algú és **Norekin bizi zara?** — «Amb qui vius?». La resposta fa servir el sufix **`-(r)ekin`**, anomenat **sociatiu**, que és el «amb» de companyia en basc.
 
 ## El sufix `-rekin`
 
@@ -73,7 +73,7 @@ S'afegeix al substantiu, ja amb el seu article:
 
 | Substantiu | + -(r)ekin | Significat |
 |---|---|---|
-| laguna (l'amic/ga) | **lagunarekin** | amb l'amic/ga |
+| laguna (l'amic/amiga) | **lagunarekin** | amb l'amic/amiga |
 | ama (la mare) | **amarekin** | amb la mare |
 | anaia (el germà) | **anaiarekin** | amb el germà |
 | txakurra (el gos) | **txakurrarekin** | amb el gos |

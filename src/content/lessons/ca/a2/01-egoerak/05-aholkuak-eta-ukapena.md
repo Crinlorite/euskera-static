@@ -92,7 +92,7 @@ La forma més senzilla i la que més faràs servir:
 
 > **ez + participi**
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | No fumis | *Ez erre* |
 | No beguis alcohol | *Ez edan alkoholik* |
@@ -108,7 +108,7 @@ La forma més senzilla i la que més faràs servir:
 
 En textos més formals o quan vols emfatitzar la prohibició, apareix la forma amb *ezazu*:
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | No agafis això | *Ez ezazu hartu hau* |
 | No oblidis | *Ez ezazu ahaztu* |
@@ -122,7 +122,7 @@ Per a l'A2, dues fórmules que convé memoritzar com un bloc:
 
 ### *Hobe duzu + -tzea* — "és millor que (tu)..."
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | És millor que descansis | *Hobe duzu **deskantsatzea*** |
 | És millor que hi vagis aviat | *Hobe duzu goiz **joatea*** |
@@ -132,7 +132,7 @@ Més distant: **hobe litzateke** + *-tzea* — "seria millor".
 
 ### *Komeni zaizu / komeni da* — "et convé / convé"
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | Et convé caminar més | *Gehiago **ibiltzea** komeni zaizu* |
 | Convé menjar fruita | *Fruta **jatea** komeni da* |
@@ -171,4 +171,4 @@ Frases típiques que veuràs en bars, parcs, autobusos:
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — No camini pel mig de la calçada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Si us plau, no feu soroll.
 
-> **Nota cultural:** en molts pobles bascos, els cartells públics són **bilingües** o només en basc. Reconèixer les prohibicions més comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajuda a moure't amb autonomia. És un bon exercici: quan passeges per una localitat *euskaldun*, intenta llegir tots els cartells abans de mirar el castellà.
+> **Nota cultural:** en molts pobles bascos, els cartells públics són **bilingües** o només en basc. Reconèixer les prohibicions més comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajuda a moure't amb autonomia. És un bon exercici: quan passegis per una localitat *euskaldun*, intenta llegir tots els cartells abans de mirar el castellà.

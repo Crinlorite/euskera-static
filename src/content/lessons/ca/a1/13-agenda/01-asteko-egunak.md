@@ -93,7 +93,7 @@ Abans de parlar de plans i agenda, repassem els dies de la setmana i aprenem a a
 
 ## Els set dies
 
-| Euskera | Català | Pista |
+| Basc | Català | Pista |
 |---|---|---|
 | *astelehena* | dilluns | aste + lehen = "primer dia de la setmana" |
 | *asteartea* | dimarts | aste + arte = "entre setmana" |
@@ -134,7 +134,7 @@ Per a freqüència regular:
 
 ## Dia + activitat: exemples
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *Astelehenean kiroldegira noa.* | El dilluns vaig al poliesportiu. |
 | *Asteartean euskara klasea dut.* | El dimarts tinc classe de basc. |
@@ -150,4 +150,4 @@ Per a freqüència regular:
 - *Asteburu honetan mendira joango naiz.* — Aquest cap de setmana aniré a la muntanya.
 - *Asteburu pasa egitea gustatzen zait.* — M'agrada fer escapades de cap de setmana.
 
-> **Nota cultural:** al costat de *igandea* veuràs sovint *jaieguna* (dia festiu): la fórmula *igandeak eta jaiegunak* és típica en horaris d'autobusos, comerços i cartells d'ajuntament.
+> **Nota cultural:** al costat d'*igandea* veuràs sovint *jaieguna* (dia festiu): la fórmula *igandeak eta jaiegunak* és típica en horaris d'autobusos, comerços i cartells d'ajuntament.

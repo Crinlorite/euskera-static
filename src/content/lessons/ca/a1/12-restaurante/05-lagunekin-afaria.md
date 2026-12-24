@@ -155,7 +155,7 @@ Demanar, ja amb totes les peces:
 
 ## 4. Comentar el menjar
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *Oso goxoa zegoen!* | Estava molt bo! |
 | *Hau betekada!* | Quin fart! |

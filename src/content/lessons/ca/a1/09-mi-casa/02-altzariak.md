@@ -30,14 +30,14 @@ exercises:
     es: nevera
 - id: ex-09-02-mc1
   type: multiple-choice
-  prompt: A quina habitació està el "hozkailua"?
+  prompt: A quina habitació és el "hozkailua"?
   options:
   - logelan
   - sukaldean
   - komunean
   - egongelan
   answer: 1
-  explanation: '"Hozkailua" (nevera) està sempre a la cuina (sukaldean).'
+  explanation: '"Hozkailua" (nevera) és sempre a la cuina (sukaldean).'
 - id: ex-09-02-mc2
   type: multiple-choice
   prompt: '"Gau-mahaia" vol dir…'
@@ -103,7 +103,7 @@ Cada habitació té el seu mobiliari. La paraula general per a "moble" és **alt
 
 ## Egongelan — A la sala d'estar
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *sofa* | sofà |
 | *besaulkia* | butaca |
@@ -116,7 +116,7 @@ Cada habitació té el seu mobiliari. La paraula general per a "moble" és **alt
 
 ## Logelan — Al dormitori
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *ohea* | llit |
 | *gau-mahaia* | tauleta de nit |
@@ -127,7 +127,7 @@ Cada habitació té el seu mobiliari. La paraula general per a "moble" és **alt
 
 ## Sukaldean — A la cuina
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *hozkailua* | nevera |
 | *labea* | forn |
@@ -140,7 +140,7 @@ Cada habitació té el seu mobiliari. La paraula general per a "moble" és **alt
 
 ## Komunean — Al bany
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *dutxa* | dutxa |
 | *bainuontzia* | banyera |

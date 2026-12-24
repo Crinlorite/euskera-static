@@ -34,7 +34,7 @@ exercises:
   explanation: '"Pintxo bat" perd la `-a` en anar amb *bat*; el descriptor (*tortilla*) va al davant.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plat combinat" en euskera = ___ ___.'
+  prompt: '"Plat combinat" en basc = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu
@@ -68,22 +68,22 @@ exercises:
     - { eu: "ogitartekoa", es: "entrepà" }
     - { eu: "plater konbinatua", es: "plat combinat" }
     - { eu: "errazioa", es: "ració" }
-    - { eu: "txorizoa", es: "chorizo" }
+    - { eu: "txorizoa", es: "xoriço" }
     - { eu: "txistorra", es: "txistorra" }
     - { eu: "gazta", es: "formatge" }
-    - { eu: "tortilla", es: "tortilla" }
+    - { eu: "tortilla", es: "truita" }
 ---
 
 La gran cultura del bar basc gira al voltant de tres formats principals: el **pintxo** (petit, de barra), l'**ogitarteko** (entrepà) i el **plater konbinatua** (plat combinat). Saber com demanar-ne variants et permet menjar a qualsevol lloc.
 
 ## Els tres formats
 
-| Euskera | Català | Mida |
+| Basc | Català | Mida |
 |---|---|---|
 | *pintxoa* | pinxo / tapa | petit, de barra |
 | *ogitartekoa* | entrepà | mitjà, en pa |
 | *plater konbinatua* | plat combinat | àpat complet |
-| *errazioa* | ració | per a compartir |
+| *errazioa* | ració | per compartir |
 
 > **Ogitarteko** literalment significa "allò d'entre pans": *ogi* (pa) + *arte* (entre) + *-ko*. És l'entrepà de tota la vida, però fet amb bon pa basc i farciments generosos.
 
@@ -91,7 +91,7 @@ La gran cultura del bar basc gira al voltant de tres formats principals: el **pi
 
 Aquests són els farciments més habituals que veuràs en una pissarra de bar:
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *tortilla* | truita (de patata) |
 | *txistorra* | txistorra |

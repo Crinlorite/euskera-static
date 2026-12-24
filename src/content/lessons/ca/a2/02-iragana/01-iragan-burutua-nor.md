@@ -91,7 +91,7 @@ exercises:
     es: Fa un any
 ---
 
-Ja coneixes el **passat recent** (*joan naiz*, *jan dut*) d'A1. A A2 fas un pas decisiu: el **passat complet** (*iragan burutua*). És l'equivalent al "vaig ser / vaig estar / vaig fer / vaig dir" que fas servir per narrar fets tancats, llunyans o ja distants en el temps.
+Ja coneixes el **passat recent** (*joan naiz*, *jan dut*) d'A1. A l'A2 fas un pas decisiu: el **passat complet** (*iragan burutua*). És l'equivalent al "vaig ser / vaig estar / vaig fer / vaig dir" que fas servir per narrar fets tancats, llunyans o ja distants en el temps.
 
 Aquesta primera lliçó se centra en els verbs NOR: **izan** i **egon** en passat. Compte: *nintzen, zinen, zen…* és, a més, l'auxiliar amb què es forma el passat complet dels verbs NOR: **participi + nintzen** (*joan nintzen* = vaig anar, *etorri zen* = va venir, *egon ginen* = vam estar).
 

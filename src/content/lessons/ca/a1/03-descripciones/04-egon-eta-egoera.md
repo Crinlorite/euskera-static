@@ -86,7 +86,7 @@ exercises:
   - eu: pozik
     es: content
   - eu: triste
-    es: triste
+    es: trist
   - eu: nekatuta
     es: cansat
   - eu: haserre
@@ -96,7 +96,7 @@ exercises:
   - eu: ondo
     es: bé
   - eu: gaizki
-    es: mal
+    es: malament
   - eu: lasai
     es: tranquil (ara)
 ---
@@ -121,7 +121,7 @@ En basc hi ha dos verbs que reparteixen d'una altra manera el que en català die
 
 La gran trampa: les paraules d'estat que van amb **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** porten la `-a` final. Compara:
 
-- **Izan** (qualitat estable): *Sóc alegre* → *Ni alai**a** naiz.* (amb `-a`)
+- **Izan** (qualitat estable): *Soc alegre* → *Ni alai**a** naiz.* (amb `-a`)
 - **Egon** (estat passatger): *Jo estic contenta avui* → *Ni pozik nago.* (sense `-a`)
 
 | Estat | Català |
@@ -158,8 +158,8 @@ La gran trampa: les paraules d'estat que van amb **egon** (*pozik*, *nekatuta*, 
 
 A part d'estats, **egon** s'utilitza per dir **on** és algú o alguna cosa:
 
-- *Etxean nago.* — Sóc a casa.
+- *Etxean nago.* — Soc a casa.
 - *Maialen lanean dago.* — La Maialen és a la feina.
 - *Liburuak mahaian daude.* — Els llibres són a la taula.
 
-> Això se superposa amb *izan* d'una manera curiosa: *Ni ikaslea naiz* ("sóc estudiant" = professió, qualitat), però *Ni ikastetxean nago* ("sóc a l'escola" = ubicació). A la pròxima lliçó ho veurem en contrast.
+> Això se superposa amb *izan* d'una manera curiosa: *Ni ikaslea naiz* ("soc estudiant" = professió, qualitat), però *Ni ikastetxean nago* ("soc a l'escola" = ubicació). A la pròxima lliçó ho veurem en contrast.

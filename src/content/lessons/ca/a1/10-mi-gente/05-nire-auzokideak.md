@@ -49,7 +49,7 @@ exercises:
   - eu: alaia
     es: alegre
   - eu: lasaia
-    es: tranquil/il·la
+    es: tranquil/tranquil·la
   - eu: berritsua
     es: xerraire
   - eu: zaratatsua
@@ -74,7 +74,7 @@ exercises:
   - eu: alaia
     es: alegre
   - eu: lasaia
-    es: tranquil/a
+    es: tranquil/tranquil·la
   - eu: berritsua
     es: xerraire
   - eu: zaratatsua
@@ -114,12 +114,12 @@ Per a cada veí, segueix sempre aquestes peces. Si les tens, la descripció es c
 | *jatorra* | simpàtic/a, proper |
 | *atsegina* | agradable |
 | *alaia* | alegre |
-| *lasaia* | tranquil/a |
+| *lasaia* | tranquil/tranquil·la |
 | *isila* | callat/da |
 | *berritsua* | xerraire |
 | *zaratatsua* | sorollós/a |
 | *zakarra* | brusc/a / esquerp/a |
-| *jakintsua* | savi/àvia |
+| *jakintsua* | savi/sàvia |
 
 ## Text model
 

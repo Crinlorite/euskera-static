@@ -79,7 +79,7 @@ exercises:
   - eu: igerilekua
     es: igeriketa
   - eu: itsasoa
-    es: arrauna (traineras)
+    es: arrauna (traineres)
   - eu: errepidea
     es: txirrindularitza
   - eu: zelaia
@@ -108,7 +108,7 @@ Segona parada de la unitat: **l'esport** — el de fer i el de veure. I a Euskal
 | Esport | Què és |
 |---|---|
 | *pilota* | la pilota basca, al *frontoia* |
-| *arrauna* | el rem — les *traineras* i la bandera de La Concha |
+| *arrauna* | el rem — les *traineres* i la bandera de La Concha |
 | *herri kirolak* | esport rural: *aizkora* (destral), *harri-jasotzea* (pedra), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Dissabte hi ha partit de pilota al frontó del poble.

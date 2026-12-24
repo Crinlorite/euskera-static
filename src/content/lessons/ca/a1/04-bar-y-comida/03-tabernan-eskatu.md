@@ -134,7 +134,7 @@ Quan algú t'ofereix alguna cosa:
 
 ## Cridar el cambrer
 
-En basc el "escolta / escolti" típic per cridar l'atenció és **Aizu!** (informal i molt utilitzat) o **Mesedez!** (una mica més formal):
+En basc l'"escolta / escolti" típic per cridar l'atenció és **Aizu!** (informal i molt utilitzat) o **Mesedez!** (una mica més formal):
 
 > *Aizu, ebakia mesedez!* — Escolta, un tallat si us plau!
 

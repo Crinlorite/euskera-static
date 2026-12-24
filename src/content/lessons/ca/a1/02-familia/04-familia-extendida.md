@@ -59,17 +59,17 @@ Més enllà de pares, germans i fills, la família s'estén amb oncles, cosins, 
 
 ## Oncles i cosins
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *osaba* | oncle |
 | *izeba* | tia |
 | *lehengusu* | cosí |
 | *lehengusina* | cosina |
-| *iloba* | nebot/da (també "net/a" en alguns dialectes — el context decideix) |
+| *iloba* | nebot/neboda (també "net/a" en alguns dialectes — el context decideix) |
 
 ## Família política
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *aitaginarreba* | sogre |
 | *amaginarreba* | sogra |

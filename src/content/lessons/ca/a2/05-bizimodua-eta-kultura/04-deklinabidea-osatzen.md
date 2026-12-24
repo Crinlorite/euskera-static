@@ -128,7 +128,7 @@ Aquesta lliçó integradora repassa **quatre declinacions noves** que l'A2 afege
 | Cap a la muntanya | *mendi**rantz*** |
 | Cap a casa | *etxe**rantz*** |
 | Cap al sud | *hego**rantz*** |
-| Cap a tu | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Cap a tu | *zu**ganantz*** (amb persones, *-rantz* va darrere de *-gan-*, com a *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Em vaig dirigir cap a casa.
 >

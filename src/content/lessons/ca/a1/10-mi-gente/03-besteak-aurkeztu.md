@@ -88,7 +88,7 @@ En basc hi ha tres nivells de proximitat amb tres demostratius. Els faràs servi
 | Demostratiu | Distància | Català |
 |---|---|---|
 | **hau** | a prop meu | aquest, aquesta |
-| **hori** | a prop teu | aquest, aquesta |
+| **hori** | a prop teu | aqueix, aqueixa |
 | **hura** | lluny de tots dos | aquell, aquella |
 
 I els seus plurals:
@@ -96,7 +96,7 @@ I els seus plurals:
 | Plural | Català |
 |---|---|
 | **hauek** | aquests, aquestes |
-| **horiek** | aquests, aquestes |
+| **horiek** | aqueixos, aqueixes |
 | **haiek** | aquells, aquelles |
 
 ## Presentar algú amb "Hau ... da"

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Dirua atera* = treure diners (atera = treure/sortir). Ingressar és *dirua sartu* — la parella de sempre.'
 - id: ex-a2-ge1-mc2
   type: multiple-choice
-  prompt: On compres segells per a enviar una carta?
+  prompt: On compres segells per enviar una carta?
   options:
   - Postetxean
   - Banketxean

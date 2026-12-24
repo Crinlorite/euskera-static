@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" vol dir…'
   options:
-  - Vénen de Bilbo en avió
-  - Van a Bilbo en avió
-  - Està a l'avió cap a Bilbo
-  - Bilbo té aeroport
+  - Venen de Bilbao en avió
+  - Van a Bilbao en avió
+  - Està a l'avió cap a Bilbao
+  - Bilbao té aeroport
   answer: 1
-  explanation: Bilbo + ra = a Bilbo; hegazkin + ez = en avió; doaz = van.
+  explanation: Bilbo + ra = a Bilbao; hegazkin + ez = en avió; doaz = van.
 - id: ex-ga-mc3
   type: multiple-choice
   prompt: Com preguntes "Com vas a l'escola?"
@@ -117,7 +117,7 @@ Les dues formes (*Nola* i *Zerez*) són vàlides i freqüents. *Nola* és més g
 
 - **Oinez noa lanera.** — Vaig a peu a la feina.
 - **Iruñera trenez goaz.** — Anem a Pamplona en tren.
-- **Bilbora hegazkinez doaz.** — Van a Bilbo en avió.
+- **Bilbora hegazkinez doaz.** — Van a Bilbao en avió.
 - **Eskolara bizikletaz dator alaba.** — La filla ve a l'escola en bicicleta.
 - **Mendira oinez igotzen gara.** — Pugem a peu a la muntanya.
 
@@ -126,12 +126,12 @@ Les dues formes (*Nola* i *Zerez*) són vàlides i freqüents. *Nola* és més g
 Una frase típica de viatge sol tenir tres peces: **d'on + cap a on + com**.
 
 - **Iruñetik Donostiara autobusez doa.** — Va de Pamplona a Donostia en autobús.
-- **Bilbotik Madrilera trenez gatoz.** — Venim de Bilbo a Madrid en tren.
+- **Bilbotik Madrilera trenez gatoz.** — Venim de Bilbao a Madrid en tren.
 - **Etxetik euskaltegira oinez noa.** — Vaig de casa a l'euskaltegi a peu.
 
 ## Mini-conversa
 
-> — *Aupa! Bihar Bilbora **noa**.* — Hola! Demà vaig a Bilbo.
+> — *Aupa! Bihar Bilbora **noa**.* — Hola! Demà vaig a Bilbao.
 >
 > — *Eta **nola** zoaz?* — I com vas?
 >
@@ -151,4 +151,4 @@ A primera vista *oinez* sembla un cas a part ("amb peu"), però en realitat és 
 | **Nondik?** | -tik | D'on? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | Com? / Amb què? | *Tren**ez** noa.* |
 
-> **Truc:** els tres sufixos junts formen gairebé qualsevol frase de viatge. Per exemple: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Anem de Bilbo a Donostia en autobús, a visitar un amic." Si domines aquests tres sufixos + les formes sintètiques de *joan* i *etorri*, pots parlar de qualsevol desplaçament del teu dia a dia.
+> **Truc:** els tres sufixos junts formen gairebé qualsevol frase de viatge. Per exemple: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Anem de Bilbao a Donostia en autobús, a visitar un amic." Si domines aquests tres sufixos + les formes sintètiques de *joan* i *etorri*, pots parlar de qualsevol desplaçament del teu dia a dia.

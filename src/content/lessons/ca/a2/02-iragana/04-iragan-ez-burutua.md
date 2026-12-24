@@ -73,12 +73,12 @@ exercises:
     - { eu: "Joan nintzen", es: "Vaig anar (puntual)" }
     - { eu: "Joaten nintzen", es: "Anava (hàbit)" }
     - { eu: "Joan naiz", es: "He anat" }
-    - { eu: "Joaten ari nintzen", es: "Hi anava" }
+    - { eu: "Joaten ari nintzen", es: "Estava anant" }
     - { eu: "Bizi nintzen Bilbon", es: "Vivia a Bilbao" }
     - { eu: "Bilbora joan nintzen atzo", es: "Ahir vaig anar a Bilbao" }
 ---
 
-L'**imperfet** del basc (*iragan ez-burutua*) correspon, a grans trets, al "menjava / vivia / anava / treballava" del català. Serveix per a explicar:
+L'**imperfet** del basc (*iragan ez-burutua*) correspon, a grans trets, al "menjava / vivia / anava / treballava" del català. Serveix per explicar:
 
 - **Hàbits del passat** (el que feies habitualment).
 - **Descripcions** (com era, on vivies, què tenies).
@@ -145,7 +145,7 @@ Compara:
 
 ## Aspecte progressiu: *ari nintzen*
 
-Per a dir "estava fent" fas servir la perífrasi amb **ari**:
+Per dir "estava fent" fas servir la perífrasi amb **ari**:
 
 > **-tzen + ari + izan en passat** (NOR)
 
@@ -156,7 +156,7 @@ Per a dir "estava fent" fas servir la perífrasi amb **ari**:
 | Estava plovent | *Euria **ari zuen*** |
 | Què estaves fent? | *Zer **ari zinen** egiten?* |
 
-> Igual que en present *ari naiz*, en passat *ari nintzen*. Serveix per a assenyalar que l'acció estava **en procés** en un moment concret.
+> Igual que en present *ari naiz*, en passat *ari nintzen*. Serveix per assenyalar que l'acció estava **en procés** en un moment concret.
 
 ## Marcadors que demanen imperfet
 
@@ -184,6 +184,6 @@ Aquests marcadors empenyen la frase cap a l'imperfet/hàbit:
 
 1. **Verb regular + -tzen** funciona gairebé sempre. Compte: *jan → jaten* (no *jantzen*), *edan → edaten*, *egin → egiten*. Aquestes es memoritzen a l'A1.
 2. **No tradueixis literalment "estava sent"**: en basc l'imperfet cobreix bona part dels usos del passat descriptiu, sense necessitat d'afegir-hi *ari*.
-3. **L'auxiliar és el mateix** que amb el partizipio (*nintzen, nuen*); l'únic que canvia és la forma del verb principal.
+3. **L'auxiliar és el mateix** que amb el participi (*nintzen, nuen*); l'únic que canvia és la forma del verb principal.
 
-> **Resum pràctic:** si la frase respon a "què va passar?" → *partizipio + auxiliar* (burutua). Si respon a "què feies habitualment?" o "com era?" → *-tzen + auxiliar passat* (ez-burutua). Si respon a "què estaves fent en aquell moment?" → *-tzen ari + izan passat* (puntukaria).
+> **Resum pràctic:** si la frase respon a "què va passar?" → *participi + auxiliar* (burutua). Si respon a "què feies habitualment?" o "com era?" → *-tzen + auxiliar passat* (ez-burutua). Si respon a "què estaves fent en aquell moment?" → *-tzen ari + izan passat* (puntukaria).

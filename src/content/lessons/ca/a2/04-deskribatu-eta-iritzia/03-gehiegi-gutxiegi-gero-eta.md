@@ -170,7 +170,7 @@ Per matisar les comparacions:
 | Una mica / un xic | *zerbait / zertxobait* | *Zertxobait txikiagoa* (una mica més petit) |
 | Força / bastant | *dezente* | *Dezente hobea* (força millor) |
 | Molt | *askoz* | *Askoz hobea* (molt millor) |
-| Moltíssim | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Moltíssim | *askoz ere* | *Askoz ere hobea* (moltíssim millor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Aquesta casa és molt més gran que la teva.
 >

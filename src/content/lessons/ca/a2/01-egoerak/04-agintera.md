@@ -68,7 +68,7 @@ exercises:
   - eu: esadazu
     es: digues-me
   - eu: lasai
-    es: tranquil/a (calma't)
+    es: tranquil/tranquil·la (calma't)
 - id: ex-a2-eg4-mp
   type: match-pairs
   pairs:
@@ -124,7 +124,7 @@ Alguns verbs molt freqüents tenen formes sintètiques específiques per a l'imp
 
 ## Imperatiu NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Quan dónes una ordre amb doble objecte ("dona'm això", "digues-li allò"), el basc té formes compactes molt útils:
+Quan dones una ordre amb doble objecte ("dona'm això", "digues-li allò"), el basc té formes compactes molt útils:
 
 | Català | Basc |
 |---|---|

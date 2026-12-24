@@ -102,7 +102,7 @@ Parlar d'**estil de vida** i **medi ambient** és un bloc clàssic de l'A2: es b
 
 ## Hàbits saludables
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | Fer esport | *kirola egin* |
 | Caminar / passejar | *paseatu* / *ibili* |
@@ -125,7 +125,7 @@ Parlar d'**estil de vida** i **medi ambient** és un bloc clàssic de l'A2: es b
 
 Per dir «X cops» fas servir la fórmula **número + aldiz**:
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | Un cop al dia | *Egunean behin* |
 | Dos cops per setmana | *Astean bi aldiz* / *birritan* |
@@ -137,7 +137,7 @@ Per dir «X cops» fas servir la fórmula **número + aldiz**:
 
 ## Medi ambient — *ingurumena*
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | Medi ambient | *ingurumena* |
 | Natura | *natura* |
@@ -152,7 +152,7 @@ Per dir «X cops» fas servir la fórmula **número + aldiz**:
 
 ## Els contenidors
 
-| Color habitual | Euskera | Per a què |
+| Color habitual | Basc | Per a què |
 |---|---|---|
 | Blau | *edukiontzi urdina* | papera / paper |
 | Groc | *edukiontzi horia* | plastikoa / plàstic |
@@ -171,7 +171,7 @@ Per dir «X cops» fas servir la fórmula **número + aldiz**:
 
 ## Vida del barri
 
-| Català | Euskera |
+| Català | Basc |
 |---|---|
 | Barri | *auzoa* |
 | Veí/veïna | *bizilaguna* |

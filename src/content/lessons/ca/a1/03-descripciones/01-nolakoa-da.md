@@ -101,7 +101,7 @@ Quan vols descriure com és una persona o una cosa de manera **estable** (físic
 
 ## La pregunta
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *Nolakoa zara?* | Com ets? (a "tu") |
 | *Nolakoa da?* | Com és? (a "ell/ella") |
@@ -123,7 +123,7 @@ L'esquema és molt regular. L'adjectiu sempre porta la `-a` de l'article:
 
 ## Adjectius bàsics d'aspecte general
 
-| Euskera | Català | Contrari |
+| Basc | Català | Contrari |
 |---|---|---|
 | *altua* | alt/a | *baxua* (baix/a) |
 | *handia* | gran | *txikia* (petit/a) |

@@ -86,7 +86,7 @@ Per a l'origen, fes servir **Nongoa zara?** i respon amb el lloc + sufix **`-(e)
 
 ## Residència: Non bizi zara? → ...n bizi naiz
 
-Per a on vius ara, fes servir **Non bizi zara?** ("on vius?") + lloc amb el locatiu **`-(e)n`**:
+Per preguntar on vius ara, fes servir **Non bizi zara?** ("on vius?") + lloc amb el locatiu **`-(e)n`**:
 
 | Lloc | Residència |
 |---|---|

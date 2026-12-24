@@ -30,7 +30,7 @@ exercises:
   - Tens canvi?
   - En vols més?
   answer: 1
-  explanation: '*Kobratu* — cobrar; *al* — partícula de pregunta; *didazu* — "(tu) em/a mi". Forma cortès.'
+  explanation: '*Kobratu* — cobrar; *al* — partícula de pregunta; *didazu* — "(tu) em/a mi". Forma cortesa.'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"Puc pagar amb targeta?\" = Txartelaz ___ dezaket?"
@@ -61,7 +61,7 @@ exercises:
   - eu: txartela
     es: targeta
   - eu: kanbioa
-    es: canvi (de tornada)
+    es: canvi (la torna)
   - eu: Ez daukat kanbiorik
     es: No tinc canvi
   - eu: Tori!
@@ -76,7 +76,7 @@ El final de l'àpat té el seu petit guió: demanar el compte, pagar i acomiadar
 
 Tres maneres, totes correctes:
 
-| Euskera | Català | To |
+| Basc | Català | To |
 |---|---|---|
 | **Kontua, mesedez.** | El compte, si us plau. | neutre, clar |
 | **Atera kontua, mesedez.** | Porta'm el compte, si us plau. | neutre |
@@ -91,7 +91,7 @@ Tres maneres, totes correctes:
 
 ## Pagar
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *Txartelaz ordain dezaket?* | Puc pagar amb targeta? |
 | *Eskudirutan ordainduko dut.* | Pagaré en efectiu. |

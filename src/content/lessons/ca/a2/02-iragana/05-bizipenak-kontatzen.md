@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: conèixer (algú)
   - eu: oroitzapen
-    es: recordo
+    es: record
   - eu: bidaiatu
     es: viatjar
   - eu: ezkondu
@@ -120,7 +120,7 @@ Per encadenar el que va succeir:
 | Primer / al principi | *Lehenengo* / *Hasieran* |
 | A continuació | *Ondoren* |
 | Després | *Gero* |
-| Més tard | *Geroago* |
+| Després / més endavant | *Geroago* |
 | Més tard | *Beranduago* |
 | Mentrestant | *Bitartean* |
 | De sobte | *Bat-batean* |

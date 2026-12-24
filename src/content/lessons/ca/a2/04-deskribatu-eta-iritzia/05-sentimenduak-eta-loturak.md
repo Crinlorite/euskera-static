@@ -50,7 +50,7 @@ exercises:
   - eu: urduri
     es: nerviós/osa
   - eu: lasai
-    es: tranquil/il·la
+    es: tranquil/tranquil·la
   - eu: aspertuta
     es: avorrit/ida
   - eu: nekatuta

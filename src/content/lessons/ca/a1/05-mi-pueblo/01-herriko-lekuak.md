@@ -119,7 +119,7 @@ Abans de saber donar indicacions, necessites el vocabulari bàsic per parlar del
 
 ## Botigues i comerç
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *taberna* | bar |
 | *kafetegia* | cafeteria |
@@ -138,7 +138,7 @@ Abans de saber donar indicacions, necessites el vocabulari bàsic per parlar del
 
 ## Serveis
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *banketxea* / *aurrezki-kutxa* | banc / caixa d'estalvis |
 | *kutxazain automatikoa* | caixer automàtic |
@@ -157,7 +157,7 @@ Abans de saber donar indicacions, necessites el vocabulari bàsic per parlar del
 
 ## Transport i comunicació
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *autobus-geltokia* | parada d'autobús |
 | *tren-geltokia* | estació de tren |

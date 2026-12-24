@@ -129,7 +129,7 @@ La més senzilla i la que sentiràs més:
 
 La negació de l'ahalera té la seva pròpia paraula: **ezin**.
 
-> **ezin + auxiliar + verbo**
+> **ezin + auxiliar + verb**
 
 | Català | Basc |
 |---|---|
@@ -187,4 +187,4 @@ Les tres conviuen. A l'A2, convé produir les dues primeres i reconèixer-les to
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagògica:** a l'A2, el més útil és dominar bé *ezin dut* / *ezin naiz etorri* per a "no puc" i *ahal duzu?* per a preguntar. Les formes d'ahalera (*dezaket, naiteke*) les aniràs integrant amb la lectura. La unitat B1 les aprofundeix.
+> **Nota pedagògica:** a l'A2, el més útil és dominar bé *ezin dut* / *ezin naiz etorri* per a "no puc" i *ahal duzu?* per preguntar. Les formes d'ahalera (*dezaket, naiteke*) les aniràs integrant amb la lectura. La unitat B1 les aprofundeix.

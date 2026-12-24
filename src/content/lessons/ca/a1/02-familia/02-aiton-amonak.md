@@ -16,8 +16,8 @@ exercises:
     - { eu: "aitona", es: "avi" }
     - { eu: "amona", es: "àvia" }
     - { eu: "aitona-amonak", es: "els avis" }
-    - { eu: "biloba", es: "nét/a" }
-    - { eu: "bilobak", es: "els néts" }
+    - { eu: "biloba", es: "net/a" }
+    - { eu: "bilobak", es: "els nets" }
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "Els meus avis = nire ___."
@@ -28,11 +28,11 @@ exercises:
   prompt: '"Biloba" és...'
   options:
   - el nebot
-  - el nét
+  - el net
   - el cosí
   - el sogre
   answer: 1
-  explanation: '"Biloba" és nét/néta. No té marca de gènere.'
+  explanation: '"Biloba" és net/neta. No té marca de gènere.'
 ---
 
 Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefereix la forma combinada **aitona-amonak**, que significa "avis" (tots dos junts). També veuràs *aiton-amonak*, la forma tradicional; el diccionari d'Euskaltzaindia dona *aitona-amonak*.
@@ -44,8 +44,8 @@ Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefer
 | *aitona* | avi |
 | *amona* | àvia |
 | *aitona-amonak* | els avis (tots dos) |
-| *biloba* | nét/néta |
-| *bilobak* | els néts |
+| *biloba* | net/neta |
+| *bilobak* | els nets |
 
 ## El patró "X-Y-ak"
 
@@ -61,4 +61,4 @@ El basc té una manera elegant de parlar de parelles o grups del mateix tipus co
 
 - *Nire aitona Ekaitz da.* — El meu avi és l'Ekaitz.
 - *Amona oso atsegina da.* — L'àvia és molt amable.
-- *Bi biloba ditu.* — Té dos néts.
+- *Bi biloba ditu.* — Té dos nets.

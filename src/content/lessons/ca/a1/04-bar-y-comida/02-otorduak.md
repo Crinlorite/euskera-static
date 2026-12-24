@@ -89,11 +89,11 @@ exercises:
     es: beure
 ---
 
-Cada àpat del dia té el seu nom en euskera, i conèixer-los t'ajudarà a parlar de la teva rutina diària. A més, hi ha un àpat específicament basc que en català no té equivalent directe: el **hamaiketako**.
+Cada àpat del dia té el seu nom en basc, i conèixer-los t'ajudarà a parlar de la teva rutina diària. A més, hi ha un àpat específicament basc que en català no té equivalent directe: el **hamaiketako**.
 
 ## Els cinc àpats del dia
 
-| Euskera | Català | Quan |
+| Basc | Català | Quan |
 |---|---|---|
 | *gosaria* | esmorzar | matí |
 | *hamaiketakoa* | mos de mig matí | cap a les 11h |
@@ -105,7 +105,7 @@ Cada àpat del dia té el seu nom en euskera, i conèixer-los t'ajudarà a parla
 
 ## Verbs: jan, edan i els específics
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *jan* | menjar (general) |
 | *edan* | beure |
@@ -117,14 +117,14 @@ Cada àpat del dia té el seu nom en euskera, i conèixer-los t'ajudarà a parla
 
 ## Gana i set
 
-Per dir "tinc gana" / "tinc set" en euskera **no s'utilitza el verb "tenir"** (com en català o francès), sinó el verb **izan** ("ser"):
+Per dir "tinc gana" / "tinc set" en basc **no s'utilitza el verb "tenir"** (com en català o francès), sinó el verb **izan** ("ser"):
 
-- **Gose naiz.** — Tinc gana. (literal: "sóc afamat/da")
-- **Egarri naiz.** — Tinc set. (literal: "sóc assedegat/da")
+- **Gose naiz.** — Tinc gana. (literal: "soc afamat/da")
+- **Egarri naiz.** — Tinc set. (literal: "soc assedegat/da")
 - **Maialen gose da.** — Maialen té gana.
 - **Gu egarri gara.** — Nosaltres tenim set.
 
-> Aquesta construcció et pot sorprendre. En euskera, les sensacions físiques com la gana, la set o la son s'expressen sovint amb *izan* + adjectiu, com si fossin un estat de ser. També ho veuràs amb *logura naiz* (tinc son). Compte: "tinc fred" no segueix aquest patró — es diu *hotzak nago*, amb *egon*.
+> Aquesta construcció et pot sorprendre. En basc, les sensacions físiques com la gana, la set o la son s'expressen sovint amb *izan* + adjectiu, com si fossin un estat de ser. També ho veuràs amb *logura naiz* (tinc son). Compte: "tinc fred" no segueix aquest patró — es diu *hotzak nago*, amb *egon*.
 
 ## Frases típiques
 

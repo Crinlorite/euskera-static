@@ -58,7 +58,7 @@ exercises:
   - eu: ile zuria
     es: cabells blancs/canosos
   - eu: ile gorria
-    es: cabells pèl-rojos
+    es: cabells rojos
   - eu: ile motza
     es: cabells curts
   - eu: ile luzea
@@ -117,7 +117,7 @@ La paraula per a "cabells" és **ile** (amb article: *ilea*). Els adjectius van 
 | *ile beltza* | cabells negres |
 | *ile horia* | cabells rossos |
 | *ile zuria* | cabells blancs / canosos |
-| *ile gorria* | cabells pèl-rojos |
+| *ile gorria* | cabells rojos |
 | *ile urdina* | cabells grisos |
 | *ile motza* | cabells curts |
 | *ile luzea* | cabells llargs |
@@ -167,6 +167,6 @@ Un retrat típic barreja diverses estructures:
 
 > *Maialen txikia eta argala da. Ile gorria eta kizkurra du. Begi berdeak ditu. Betaurrekoduna da.*
 >
-> La Maialen és baixeta i prima. Té els cabells pèl-rojos i arrissats. Té els ulls verds. Porta ulleres.
+> La Maialen és baixeta i prima. Té els cabells rojos i arrissats. Té els ulls verds. Porta ulleres.
 
 Fixa't com es reparteix: **izan** per a qualitats generals (*txikia da*), **ukan** per a cabells/ulls (*ile … du*, *begi … ditu*), i *-dun*-a una altra vegada amb **izan** per als accessoris.

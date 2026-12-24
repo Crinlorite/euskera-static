@@ -76,7 +76,7 @@ exercises:
   - eu: lokartu naiz
     es: m'he adormit
   - eu: erori naiz
-    es: m'he caigut
+    es: he caigut
   - eu: eseri naiz
     es: m'he assegut
   - eu: igo naiz
@@ -93,13 +93,13 @@ exercises:
     es: he estat
 ---
 
-Els **verbs intransitius** són els que **no porten objecte**: ningú *desperta alguna cosa* o *va a algun lloc* — un, simplement, *es desperta*, *hi va*, *en ve*. En euskera, aquests verbs fan servir l'auxiliar **izan** (naiz, zara, da…). En el passat recent, la fórmula és:
+Els **verbs intransitius** són els que **no porten objecte**: ningú *desperta alguna cosa* o *va alguna cosa* — un, simplement, *es desperta*, *hi va*, *en ve*. En basc, aquests verbs fan servir l'auxiliar **izan** (naiz, zara, da…). En el passat recent, la fórmula és:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
 ## La distinció clau: NOR vs NOR-NORK
 
-Aquesta és **la regla fonamental** de l'euskera i la dificultat principal d'aquesta unitat:
+Aquesta és **la regla fonamental** del basc i la dificultat principal d'aquesta unitat:
 
 | Tipus | Porta objecte | Auxiliar | Exemple |
 |---|---|---|---|
@@ -129,7 +129,7 @@ Aquesta és **la regla fonamental** de l'euskera i la dificultat principal d'aqu
 | *jantzi* | **jantzi naiz** | m'he vestit |
 | *oheratu* | **oheratu naiz** | me n'he anat al llit |
 | *lokartu* | **lokartu naiz** | m'he adormit |
-| *erori* | **erori naiz** | m'he caigut |
+| *erori* | **erori naiz** | he caigut |
 | *eseri* | **eseri naiz** | m'he assegut |
 | *gaixotu* | **gaixotu naiz** | m'he posat malalt |
 | *egon* | **egon naiz** | he estat |
@@ -153,8 +153,8 @@ Amb *joan* (anar):
 
 | Intransitiu (NAIZ) | Transitiu (DUT) |
 |---|---|
-| *joan naiz* (he anat) | *eraman dut* (he portat) |
-| *etorri naiz* (he vingut) | *ekarri dut* (he portat) |
+| *joan naiz* (he anat) | *eraman dut* (he dut / he portat cap allà) |
+| *etorri naiz* (he vingut) | *ekarri dut* (he portat cap aquí) |
 | *esnatu naiz* (m'he despertat) | *esnatu dut umea* (he despertat el nen) |
 | *jaiki naiz* (m'he llevat) | *jaso dut* (he recollit) |
 
@@ -183,6 +183,6 @@ Amb *joan* (anar):
 >
 > *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Fixa't com canvia l'auxiliar entre verbs: *joan **naiz*** (intransitiu) vs. *bazkaldu **dut*** (transitiu). És la coreografia constant de l'euskera.
+Fixa't com canvia l'auxiliar entre verbs: *joan **naiz*** (intransitiu) vs. *bazkaldu **dut*** (transitiu). És la coreografia constant del basc.
 
 > **Per fixar la idea:** memoritza en bloc "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". És l'escamot dels **NAIZ**. Els altres (jan, edan, ikusi, hartu, egin, erosi…) cauen gairebé tots a l'equip **DUT**.

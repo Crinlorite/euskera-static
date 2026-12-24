@@ -79,7 +79,7 @@ exercises:
     - { eu: "tea", es: "te" }
 ---
 
-Una bona part de la vida social a Euskal Herria passa per la **taberna** (el bar). Conèixer les begudes i els menjars bàsics en basc t'obrirà portes immediatament: una *cuadrilla* d'amics, una visita a un poble nou, un *poteo*. Comencem pel vocabulari.
+Una bona part de la vida social a Euskal Herria passa per la **taberna** (el bar). Conèixer les begudes i els menjars bàsics en basc t'obrirà portes immediatament: una colla d'amics, una visita a un poble nou, un *poteo*. Comencem pel vocabulari.
 
 ## El cafè i les seves variants
 

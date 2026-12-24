@@ -101,7 +101,7 @@ Tres maneres freqüents, de més col·loquial a més cortès:
 - **Nolakoa nahi duzu?** — Com el vols? (quina qualitat / tipus)
 - **Zenbat nahi duzu?** — Quant en vols?
 - **Besterik?** / **Besterik nahi duzu?** — Alguna cosa més?
-- **Pentsatu duzu?** — T'ho has pensat?
+- **Pentsatu duzu?** — Ja ho has pensat?
 
 I per acabar:
 
@@ -111,7 +111,7 @@ I per acabar:
 
 - **Zenbat da dena?** — Quant és tot?
 - **Tori!** — Té! (en lliurar els diners)
-- **Eskerrik asko! Agur!** — Gràcies! Adéu!
-- **Zuri! Agur!** — A tu! Adéu! (resposta del venedor)
+- **Eskerrik asko! Agur!** — Gràcies! Adeu!
+- **Zuri! Agur!** — A tu! Adeu! (resposta del venedor)
 
 > **Nota cultural:** *Tori* és una paraula curteta que s'utilitza moltíssim en passar alguna cosa de mà en mà: diners, una bossa, una clau. És molt útil aprendre-la aviat.

@@ -36,7 +36,7 @@ exercises:
   explanation: La forma sintètica de "joan" per a "jo" és "noa". Freqüent en preguntes com "Nora noa?" → "A on vaig?".
 - id: ex-mu-fb2
   type: fill-in-blank
-  prompt: Tu véns = Zu ___.
+  prompt: Tu vens = Zu ___.
   answers:
   - zatoz
   explanation: '"Zatoz" és la forma sintètica d''"etorri" per a "zu".'
@@ -44,7 +44,7 @@ exercises:
   type: multiple-choice
   prompt: '"Nora zoaz?" vol dir…'
   options:
-  - D'on véns?
+  - D'on vens?
   - A on vas?
   - On ets?
   - Per on vas?
@@ -81,7 +81,7 @@ exercises:
   - eu: nator
     es: vinc
   - eu: zatoz
-    es: véns
+    es: vens
   - eu: dator
     es: ve
   - eu: gatoz
@@ -89,7 +89,7 @@ exercises:
   - eu: zatozte
     es: veniu
   - eu: datoz
-    es: vénen
+    es: venen
   - eu: ibili
     es: anar (d'un lloc a l'altre), moure's
   - eu: nabil
@@ -128,13 +128,13 @@ Tres verbs bàsics apareixeran tota l'estona: **joan** (anar), **etorri** (venir
 | Persona | Forma | Català |
 |---|---|---|
 | ni | **nator** | vinc |
-| zu | **zatoz** | véns |
+| zu | **zatoz** | vens |
 | hura | **dator** | ve |
 | gu | **gatoz** | venim |
 | zuek | **zatozte** | veniu |
-| haiek | **datoz** | vénen |
+| haiek | **datoz** | venen |
 
-> La pregunta clau: ***Nondik zatoz?*** — D'on véns? La treballarem a la lliçó 04.
+> La pregunta clau: ***Nondik zatoz?*** — D'on vens? La treballarem a la lliçó 04.
 
 ## Ibili — anar d'un lloc a l'altre, moure's
 
@@ -151,23 +151,23 @@ Tres verbs bàsics apareixeran tota l'estona: **joan** (anar), **etorri** (venir
 
 ## Altres verbs de moviment útils
 
-| Euskera | Català | Exemple |
+| Basc | Català | Exemple |
 |---|---|---|
 | *sartu* | entrar | *Tabernan sartu naiz.* — He entrat al bar. |
 | *irten* | sortir | *Etxetik irten naiz.* — He sortit de casa. |
 | *igo* | pujar | *Eskailerak igo ditut.* — He pujat les escales. |
 | *jaitsi* | baixar | *Aldapa jaitsi dut.* — He baixat la costa. |
-| *iritsi / heldu* | arribar | *Iruñera iritsi naiz.* — He arribat a Iruña. |
+| *iritsi / heldu* | arribar | *Iruñera iritsi naiz.* — He arribat a Pamplona. |
 
 ## Per què importen les formes sintètiques
 
-En euskera, la majoria dels verbs es conjuguen amb un **auxiliar**: *jan dut* (he menjat), *ikusi dut* (he vist). Però uns quants verbs molt freqüents — entre ells **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — tenen una conjugació pròpia "compacta" (*sintètica*) que es fa servir en present. Com que apareixen tantíssim, és més fàcil memoritzar les sis formes que fer mil giragonses.
+En basc, la majoria dels verbs es conjuguen amb un **auxiliar**: *jan dut* (he menjat), *ikusi dut* (he vist). Però uns quants verbs molt freqüents — entre ells **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — tenen una conjugació pròpia "compacta" (*sintètica*) que es fa servir en present. Com que apareixen tantíssim, és més fàcil memoritzar les sis formes que fer mil giragonses.
 
 ## Mini-conversa
 
 > — *Aupa, nora zoaz?* — Hola! A on vas?
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Vaig al banc. I tu, d'on véns?
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Vaig al banc. I tu, d'on vens?
 >
 > — *Lanetik **nator**.* — Vinc de la feina.
 >

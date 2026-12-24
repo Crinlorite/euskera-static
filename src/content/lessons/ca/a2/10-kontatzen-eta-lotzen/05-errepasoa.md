@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ko5-mc1
   type: multiple-choice
-  prompt: 'REPAS · Tria l''única frase totalment correcta:'
+  prompt: 'REPÀS · Tria l''única frase totalment correcta:'
   options:
   - Bihar mendira joan nintzen lagunekin
   - Atzo mendira joango naiz lagunekin
@@ -22,7 +22,7 @@ exercises:
   explanation: 'Bihar (demà) demana futur: joango naiz. Les altres barregen marcadors i temps impossibles — l''error clàssic que l''A2 ja no perdona.'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
-  prompt: REPAS · "He donat les claus al veí" = …
+  prompt: REPÀS · "He donat les claus al veí" = …
   options:
   - Giltzak bizilagunari eman dizkiot
   - Giltzak bizilagunak eman dit
@@ -32,7 +32,7 @@ exercises:
   explanation: NOR (giltzak, plural) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. La joia de la unitat 03, brillant.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
-  prompt: REPAS · Quina descriu un HÀBIT del passat?
+  prompt: REPÀS · Quina descriu un HÀBIT del passat?
   options:
   - Gaur goizean korrika egin dut
   - Gaztetan egunero korrika egiten nuen
@@ -42,7 +42,7 @@ exercises:
   explanation: Gaztetan + egunero + egiten nuen = imperfet habitual. Avui-passat recent / futur / ara mateix són les altres tres.
 - id: ex-a2-ko5-mc4
   type: multiple-choice
-  prompt: REPAS · "No sé si el museu estarà obert" = …
+  prompt: REPÀS · "No sé si el museu estarà obert" = …
   options:
   - Ez dakit museoa irekita dagoela
   - Ez dakit museoa irekita egongo den
@@ -52,13 +52,13 @@ exercises:
   explanation: 'Pregunta indirecta en futur: egongo da → egongo de**n**. Amb -la seria una afirmació («que està»), no un dubte.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
-  prompt: REPAS · Quan era petita, solia anar a la platja = txikia ___, hondartzara joan ohi nintzen.
+  prompt: REPÀS · Quan era petita, solia anar a la platja = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
   explanation: 'Passat + -nean (denborazkoak) + ohi (hàbit): txikia nintzen**ean**, joan **ohi** nintzen. Dues peces de la unitat, juntes.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
-  prompt: REPAS · Hem vingut a celebrar el teu aniversari = zure urtebetetzea ___ etorri gara.
+  prompt: REPÀS · Hem vingut a celebrar el teu aniversari = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
   explanation: 'Moviment (etorri) + finalitat = -tzera: ospatzera etorri gara. La lliçó d''ahir, al servei de la festa.'

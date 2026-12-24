@@ -34,7 +34,7 @@ exercises:
   prompt: '"Etxea hirugarren solairuan dago" vol dir...'
   options:
   - La casa té tres habitacions
-  - La casa està al tercer pis
+  - La casa és al tercer pis
   - La casa té tres finestres
   - La casa costa tres mil
   answer: 1
@@ -49,7 +49,7 @@ exercises:
   - eu: txikia
     es: petit/a
   - eu: lasaia
-    es: tranquil/il·la
+    es: tranquil/tranquil·la
   - eu: berria
     es: nou/nova
   - eu: zaharra
@@ -68,7 +68,7 @@ exercises:
   - eu: txikia
     es: petit/a
   - eu: lasaia
-    es: tranquil/a
+    es: tranquil/tranquil·la
   - eu: zaratatsua
     es: sorollós/osa
   - eu: berria
@@ -76,7 +76,7 @@ exercises:
   - eu: zaharra
     es: vell/a
   - eu: erosoa
-    es: còmode/a
+    es: còmode/còmoda
   - eu: Non dago zure etxea?
     es: On és casa teva?
   - eu: erdigunean

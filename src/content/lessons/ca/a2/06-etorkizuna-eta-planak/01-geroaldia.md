@@ -17,7 +17,7 @@ exercises:
   options:
   - Ahir vaig anar a Bilbao
   - Demà aniré a Bilbao
-  - Sòl anar a Bilbao
+  - Solc anar a Bilbao
   - Estic anant a Bilbao
   answer: 1
   explanation: '*Joango naiz* = aniré. El futur es forma amb el participi + *-go* (joan → joango) i l''auxiliar en present.'
@@ -71,7 +71,7 @@ exercises:
   - eu: emango dizut
     es: te'l donaré
   - eu: esango diot
-    es: l'hi diré
+    es: li ho diré
   - eu: izango da
     es: serà
   - eu: izango dut
@@ -158,4 +158,4 @@ Fixa-t'hi: *izan* serveix per a **ser** i per a **tenir**: el distingeix l'auxil
 
 ## Truc d'estudi
 
-El futur en basc és com el «vaig a + verb» del català en un sentit: **no necessites aprendre conjugacions noves**, només la peça *-ko/-go*. Si dubtes, pensa en el participi (que ja el saps del passat: *erosi dut* = ho he comprat) i enganxa-li el sufix: *erosiko dut*.
+El futur en basc funciona com una perífrasi verbal en un sentit: **no necessites aprendre conjugacions noves**, només la peça *-ko/-go*. Si dubtes, pensa en el participi (que ja el saps del passat: *erosi dut* = ho he comprat) i enganxa-li el sufix: *erosiko dut*.

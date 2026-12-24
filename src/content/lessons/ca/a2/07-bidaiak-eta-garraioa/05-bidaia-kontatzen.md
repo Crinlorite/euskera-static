@@ -19,7 +19,7 @@ exercises:
   - Passat (explicant un viatge)
   - Imperatiu
   answer: 2
-  explanation: '*Joan ginen* (vam anar) + *ikusi genuen* (vam veure): passat puntual — el temps verbal per a explicar viatges. *Iaz* = l''any passat.'
+  explanation: '*Joan ginen* (vam anar) + *ikusi genuen* (vam veure): passat puntual — el temps verbal per explicar viatges. *Iaz* = l''any passat.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: Quina expressa el que va passar DURANT el vol?

@@ -177,4 +177,4 @@ Una narració d'A2 barreja els tres patrons:
 2. **La negació va amb *ez* al davant**: *Ez nion ezer esan* (no li vaig dir res). Amb un objecte negat apareix *-rik*: *Ez nion liburu**rik** eman*.
 3. **Per parlar a un nivell A2** en tens prou amb **nion, zion, zidan, nizun**. Les altres caselles es reconeixen en llegir.
 
-> **Nota pedagògica:** la taula del NOR-NORI-NORK passat és densa, però el seu rendiment és enorme: t'obre la narració amb tres arguments, que és molt freqüent en qualsevol història. Si memoritzes un sol verb model (per exemple *eman*), les altres formes es calcen.
+> **Nota pedagògica:** la taula del NOR-NORI-NORK passat és densa, però el seu rendiment és enorme: t'obre la narració amb tres arguments, que és molt freqüent en qualsevol història. Si memoritzes un sol verb model (per exemple *eman*), les altres formes es calquen.

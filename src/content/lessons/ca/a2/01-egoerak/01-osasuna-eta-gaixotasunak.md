@@ -88,7 +88,7 @@ exercises:
   - eu: anbulatorioa
     es: el centre de salut
   - eu: medikua
-    es: metge/essa
+    es: metge/metgessa
   - eu: erizaina
     es: infermer/a
   - eu: botikaria

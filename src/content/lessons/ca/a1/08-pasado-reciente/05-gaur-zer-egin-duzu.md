@@ -33,7 +33,7 @@ exercises:
   - Perquè significa plural
   - És un error, hauria de ser només Mikel
   answer: 1
-  explanation: 'En èuscar el subjecte dels verbs transitius porta la marca NORK (-k): Mikel**ek** ha llegit el diari.'
+  explanation: 'En basc el subjecte dels verbs transitius porta la marca NORK (-k): Mikel**ek** ha llegit el diari.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
   prompt: "He esmorzat torrades i cafè = Tostadak eta kafea ___ ___ (omple: participi + auxiliar per a \"jo\")."
@@ -69,7 +69,7 @@ exercises:
   - eu: Hamaiketan oheratu naiz
     es: He anat al llit a les onze
   - eu: Lasai egon naiz
-    es: He estat tranquil/la
+    es: He estat tranquil/tranquil·la
   - eu: Asko ikasi dut
     es: He après molt
 ---
@@ -98,7 +98,7 @@ Per contar el dia, segueix aquest recorregut:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Traducció aproximada:
-> *Avui m'he despertat a les set del matí. De seguida m'he llevat i m'he dutxat. Per esmorzar he pres cafè amb llet i he menjat torrades. Després he sortit de casa i he anat caminant a l'euskaltegi. Al matí he estudiat èuscar i he parlat amb companys.*
+> *Avui m'he despertat a les set del matí. De seguida m'he llevat i m'he dutxat. Per esmorzar he pres cafè amb llet i he menjat torrades. Després he sortit de casa i he anat caminant a l'euskaltegi. Al matí he estudiat basc i he parlat amb companys.*
 >
 > *Al migdia he tornat a casa. Per dinar he menjat amanida i peix. Després he fet la migdiada.*
 >
@@ -132,6 +132,6 @@ Això és clau: els dos sistemes conviuen i sovint es barregen en una mateixa co
 >
 > *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normalment prenc cafè, però avui he pres te.
 
-Saber alternar és la base del nivell A1: si domines les dues formes i els dos auxiliars, ja tens la columna vertebral de l'èuscar oral quotidià.
+Saber alternar és la base del nivell A1: si domines les dues formes i els dos auxiliars, ja tens la columna vertebral del basc oral quotidià.
 
-> **Per acabar:** la millor manera de fixar tot això és *contar el teu dia en veu alta cada nit abans d'anar a dormir*, durant una setmana. Si et falta una paraula, busca-la, però l'exercici mental de passar-ho tot a l'èuscar és el que automatitza el sistema NOR/NOR-NORK. Aurrera!
+> **Per acabar:** la millor manera de fixar tot això és *contar el teu dia en veu alta cada nit abans d'anar a dormir*, durant una setmana. Si et falta una paraula, busca-la, però l'exercici mental de passar-ho tot al basc és el que automatitza el sistema NOR/NOR-NORK. Aurrera!

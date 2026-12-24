@@ -13,7 +13,7 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-    - { eu: "laguna", es: "amic/ga" }
+    - { eu: "laguna", es: "amic/amiga" }
     - { eu: "bizilaguna", es: "veí/veïna" }
     - { eu: "ikaskidea", es: "company/a de classe" }
     - { eu: "lankidea", es: "company/a de feina" }
@@ -67,7 +67,7 @@ En aquesta unitat ens centrem en la gent que t'envolta: els **bizilagunak** (ve�
 
 ## Les paraules clau
 
-| Euskera | Català | De quin tipus de relació |
+| Basc | Català | Tipus de relació |
 |---|---|---|
 | *laguna* | amic/amiga | confiança personal |
 | *lagun mina* | amic/amiga íntim/a | confiança màxima |
@@ -101,7 +101,7 @@ En la conversa quotidiana es barregen, però en contextos formals (juntes de com
 
 ## Kuadrilla: alguna cosa més que un grup d'amics
 
-La **kuadrilla** és una institució social molt d'Euskal Herria: un grup tancat d'amics/gues que es forma normalment a l'adolescència i es manté durant dècades.
+La **kuadrilla** és una institució social molt d'Euskal Herria: un grup tancat d'amics i amigues que es forma normalment a l'adolescència i es manté durant dècades.
 
 - **Nire kuadrillarekin afaltzera noa.** — Vaig a sopar amb la meva quadrilla.
 - **Bera nire kuadrillakidea da.** — És de la meva quadrilla.

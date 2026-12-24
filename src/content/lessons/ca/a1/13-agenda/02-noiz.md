@@ -139,7 +139,7 @@ Per a "aquesta setmana", "aquest cap de setmana":
 | *gaur gauean* | aquesta nit |
 | *bihar goizean* | demà al matí |
 
-> *Goiza* = matí (part del dia). *Bihar* = demà (dia següent). Són dues paraules diferents, no les confonguis!
+> *Goiza* = matí (part del dia). *Bihar* = demà (dia següent). Són dues paraules diferents en basc (igual que en català).
 
 ## Fer preguntes sobre el temps
 
@@ -154,4 +154,4 @@ Per a "aquesta setmana", "aquest cap de setmana":
 - *Datorren astean lan asko izango dut.* — La setmana que ve tindré molta feina.
 - *Asteburu honetan ez dut planik.* — Aquest cap de setmana no tinc cap pla.
 
-> **Nota cultural:** en basc "matí" com a moment del dia és *goiza* i "demà" com a dia següent és *bihar*. La frase *bihar goizean* ("demà al matí") ajunta els dos conceptes. A les primeres converses és molt freqüent equivocar-se amb aquest matís, així que convé fixar-lo des del principi.
+> **Nota cultural:** en basc "matí" com a moment del dia és *goiza* i "demà" com a dia següent és *bihar*. La frase *bihar goizean* ("demà al matí") ajunta els dos conceptes. Convé recordar totes dues paraules des del principi.

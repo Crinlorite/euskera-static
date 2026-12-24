@@ -16,10 +16,10 @@ exercises:
   options:
   - És una app que aprèn basc
   - És una app feta en basc
-  - És una app per a aprendre basc
+  - És una app per aprendre basc
   - És una app que està aprenent basc
   answer: 2
-  explanation: '*-tzeko* = per a + infinitiu: ikas**teko** = per a aprendre. (Sí, com Kaixo 😄.)'
+  explanation: '*-tzeko* = per + infinitiu: ikas**teko** = per aprendre. (Sí, com Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
   prompt: Amb verbs de moviment (joan, etorri), l'"a + infinitiu" és…
@@ -39,13 +39,13 @@ exercises:
     - "Zuri lagundu nizun"
     - "Niri laguntzen ari zara"
   answer: 0
-  explanation: "Etorri (moviment) + laguntz**era** = he vingut a ajudar(-te). Les altres: \"és per a ajudar-te\", \"et vaig ajudar\" i \"m'estàs ajudant tu a mi\"."
+  explanation: "Etorri (moviment) + laguntz**era** = he vingut a ajudar(-te). Les altres: \"és per ajudar-te\", \"et vaig ajudar\" i \"m'estàs ajudant tu a mi\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
-  prompt: Necessito ulleres per a llegir = betaurrekoak behar ditut ___.
+  prompt: Necessito ulleres per llegir = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
-  explanation: 'Finalitat: irakur(ri) + **-tzeko** = per a llegir.'
+  explanation: 'Finalitat: irakur(ri) + **-tzeko** = per llegir.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Vaig a comprar pa = ogia ___ noa.
@@ -56,13 +56,13 @@ exercises:
   type: flashcards
   cards:
   - eu: ikasteko
-    es: per a aprendre
+    es: per aprendre
   - eu: irakurtzeko
-    es: per a llegir
+    es: per llegir
   - eu: lo egiteko
-    es: per a dormir
+    es: per dormir
   - eu: ordaintzeko
-    es: per a pagar
+    es: per pagar
   - eu: ikastera
     es: a aprendre (moviment)
   - eu: bazkaltzera
@@ -78,14 +78,14 @@ exercises:
   - eu: laguntzeko prest
     es: disposat/da a ajudar
   - eu: denbora aurrezteko
-    es: per a estalviar temps
+    es: per estalviar temps
 - id: ex-a2-ko4-mp
   type: match-pairs
   pairs:
   - eu: Zertarako da hau?
     es: Per a què és això?
   - eu: Idazteko da
-    es: És per a escriure
+    es: És per escriure
   - eu: Nora zoaz?
     es: On vas?
   - eu: Ogia erostera
@@ -98,15 +98,15 @@ exercises:
 
 Penúltima lliçó del nivell: expressar **el propòsit** — per a què serveix alguna cosa i a què vas. Dos sufixos germans, una regla de repartiment claríssima.
 
-## -TZEKO: "per a" (finalitat, ús)
+## -TZEKO: "per" (finalitat, ús)
 
-> *Betaurrekoak **irakurtzeko** dira.* — Les ulleres són per a llegir.
+> *Betaurrekoak **irakurtzeko** dira.* — Les ulleres són per llegir.
 >
-> *Euskara **ikasteko** aplikazioa.* — Una aplicació per a aprendre basc. (Hola. 👋)
+> *Euskara **ikasteko** aplikazioa.* — Una aplicació per aprendre basc. (Hola. 👋)
 >
-> *Denbora **aurrezteko**, trenez joango gara.* — Per a estalviar temps, anirem amb tren.
+> *Denbora **aurrezteko**, trenez joango gara.* — Per estalviar temps, anirem amb tren.
 >
-> *Ez daukat dirurik **sarrera ordaintzeko**.* — No tinc diners per a pagar l'entrada.
+> *Ez daukat dirurik **sarrera ordaintzeko**.* — No tinc diners per pagar l'entrada.
 
 La pregunta: ***Zertarako**?* (per a què?) → *Horretarako* (per a això).
 
@@ -128,7 +128,7 @@ La pregunta: ***Zertara** etorri zara?* (a què has vingut?) → *Laguntzera!* (
 
 | Hi ha moviment? | Sufix | Exemple |
 |---|---|---|
-| No — és un "per a" | **-tzeko** | *Hau ikasteko da* |
+| No — és un "per" | **-tzeko** | *Hau ikasteko da* |
 | Sí — vas/vens A | **-tzera** | *Ikastera noa* |
 
 > Compte: «vaig a comprar» (anar a comprar) NO és futur en basc — és moviment: *erostera noa*. El futur de veritat ja el tens: *erosiko dut*.

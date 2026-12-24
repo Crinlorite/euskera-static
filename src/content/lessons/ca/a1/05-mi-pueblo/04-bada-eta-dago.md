@@ -27,7 +27,7 @@ exercises:
   type: multiple-choice
   prompt: '"Ez dago supermerkaturik" vol dir…'
   options:
-  - No sóc al supermercat
+  - No soc al supermercat
   - El supermercat no hi és
   - No hi ha supermercat
   - Vaig al supermercat

@@ -93,7 +93,7 @@ exercises:
   - eu: erostera
     es: a comprar
   - eu: bazkaltzera
-    es: a menjar
+    es: a dinar
   - eu: ikastera
     es: a estudiar
 - id: ex-nz-mp
@@ -146,7 +146,7 @@ Per respondre, afegim **`-ra`** al lloc de destinació. El patró s'adapta segon
 | Madril | **Madrilera** | *Madrilera doaz.* — Van a Madrid. |
 | mendi (muntanya) | **mendira** | *Mendira goaz larunbatean.* — Anem a la muntanya dissabte. |
 
-> **Mini-truc:** *non* → *nora* segueixen el mateix patró que *kale-an* → *kale-ra*. Si saps formar *Bilbon* (a Bilbao), ja saps formar *Bilbora* (a Bilbao): canvia *-n* per *-ra*. Si saps formar *Madrilen*, saps formar *Madrilera*. Compte amb *Iruñea*: la seva *-a* final és l'article i es perd davant de *-ra*: *Iruñean*, però *Iruñera*.
+> **Mini-truc:** *non* → *nora* segueixen el mateix patró que *kale-an* → *kale-ra*. Si saps formar *Bilbon* (estant a Bilbao), ja saps formar *Bilbora* (cap a Bilbao): canvia *-n* per *-ra*. Si saps formar *Madrilen*, saps formar *Madrilera*. Compte amb *Iruñea*: la seva *-a* final és l'article i es perd davant de *-ra*: *Iruñean*, però *Iruñera*.
 
 ## Zertara? — "A què?"
 
@@ -181,11 +181,11 @@ Els demostratius també tenen la seva forma NORA:
 
 | NON (locatiu) | NORA (direcció) | Significat |
 |---|---|---|
-| hemen | **hona** | cap aquí |
-| hor | **horra** | cap allí |
+| hemen | **hona** | cap ací |
+| hor | **horra** | cap aquí |
 | han | **hara** | cap allà |
 
-- **Hona zatoz?** — Vens cap aquí?
+- **Hona zatoz?** — Vens cap ací?
 - **Hara doaz.** — Van cap allà.
 
-> **Recordatori important:** confon molta gent al principi: *etxean* (a casa) ≠ *etxera* (a casa) ≠ *etxetik* (de casa, lliçó 04). Les tres s'assemblen perquè totes parlen de "casa", però la informació és totalment diferent. Marca't mentalment: **NON = -an (ser-hi/estar)**, **NORA = -ra (anar)**, **NONDIK = -tik (venir, lliçó 4)**.
+> **Recordatori important:** confon molta gent al principi: *etxean* (estant a casa) ≠ *etxera* (cap a casa) ≠ *etxetik* (de casa, lliçó 04). Les tres s'assemblen perquè totes parlen de "casa", però la informació és totalment diferent. Marca't mentalment: **NON = -an (ser-hi/estar)**, **NORA = -ra (anar)**, **NONDIK = -tik (venir, lliçó 4)**.

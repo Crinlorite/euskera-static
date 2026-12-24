@@ -90,7 +90,7 @@ Comencem pel més bàsic de qualsevol habitatge: les **habitacions**. La paraula
 
 ## Vocabulari base
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *etxea* | la casa |
 | *pisua* | el pis (habitatge en un edifici) |
@@ -116,7 +116,7 @@ El basc és molt transparent amb aquestes paraules. Si mires com estan compostes
 
 ## Edifici: planta i ascensor
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *solairua* | planta (1a, 2a…) |
 | *igogailua* | ascensor |

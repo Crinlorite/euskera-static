@@ -95,7 +95,7 @@ Una agenda viva és plena de cites i compromisos. Aquesta lliçó t'ensenya a pa
 
 ## Vocabulari clau
 
-| Euskera | Català |
+| Basc | Català |
 |---|---|
 | *hitzordua* | cita (acord d'hora amb algú) |
 | *bilera* | reunió |
@@ -151,7 +151,7 @@ Frases típiques per concretar:
 - **Libre nago.** — Estic lliure.
 - **Ordu hori libre dut.** — Tinc aquesta hora lliure.
 - **Lanpetuta nago.** — Estic ocupat/ada.
-- **Gauza asko egin behar ditut.** — Tinc moltes coses a fer.
+- **Gauza asko egin behar ditut.** — Tinc moltes coses per fer.
 
 ## Mini-diàleg
 

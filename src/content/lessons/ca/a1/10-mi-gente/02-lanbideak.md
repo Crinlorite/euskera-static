@@ -19,7 +19,7 @@ exercises:
   - eu: ikaslea
     es: estudiant
   - eu: medikua
-    es: metge/essa
+    es: metge/metgessa
   - eu: erizaina
     es: infermer/a
   - eu: sukaldaria
@@ -61,7 +61,7 @@ exercises:
   - eu: irakaslea
     es: professor/a
   - eu: medikua
-    es: metge/essa
+    es: metge/metgessa
   - eu: erizaina
     es: infermer/a
   - eu: sukaldaria
@@ -108,7 +108,7 @@ Aquesta lliçó **amplia** les professions que ja vas veure a la unitat de descr
 |---|---|
 | *ikaslea* | estudiant |
 | *irakaslea* | professor/a |
-| *medikua* | metge/essa |
+| *medikua* | metge/metgessa |
 | *langilea* | treballador/a |
 | *jubilatua* | jubilat/ada |
 | *langabea* | a l'atur |

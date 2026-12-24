@@ -87,7 +87,7 @@ Una resposta natural usaria el dia + futur:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Dilluns aniré al poliesportiu. Dimarts tinc classe d'euskera. Dimecres tindré una reunió. Dijous estaré tranquil. Divendres anirem a sopar amb els amics. El cap de setmana anirem a la muntanya.
+> Dilluns aniré al poliesportiu. Dimarts tinc classe de basc. Dimecres tindré una reunió. Dijous estaré tranquil. Divendres anirem a sopar amb els amics. El cap de setmana anirem a la muntanya.
 
 ## Plantilla bàsica
 

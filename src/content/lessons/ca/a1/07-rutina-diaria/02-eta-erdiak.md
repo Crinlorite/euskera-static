@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: Són les cinc i mitja. Com ho dius en euskera?
+  prompt: Són les cinc i mitja. Com ho dius en basc?
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
@@ -40,7 +40,7 @@ exercises:
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'En euskera "menys" es diu "gutxi" i va al darrere. Literalment: "les nou quart menys".'
+  explanation: 'En basc "menys" es diu "gutxi" i va al darrere. Literalment: "les nou quart menys".'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: Són les set i cinc = Zazpiak eta ___ dira.
@@ -77,13 +77,13 @@ exercises:
     es: Són les sis i mitja
 ---
 
-Per als minuts en euskera hi ha tres construccions que ho dominen gairebé tot: **eta erdiak** (i mitja), **eta laurden** (i quart) i **gutxi** (menys). El truc és saber on es col·loca cada cosa.
+Per als minuts en basc hi ha tres construccions que ho dominen gairebé tot: **eta erdiak** (i mitja), **eta laurden** (i quart) i **gutxi** (menys). El truc és saber on es col·loca cada cosa.
 
 ## "I mitja": el cas especial
 
 A diferència de la resta, amb "i mitja" el plural no va a l'hora sinó a la paraula "mitja": el número es queda sense *-ak* i és *erdiak* la que el porta. El verb continua en plural (*dira*), també a la una i mitja:
 
-| Hora | Euskera |
+| Hora | Basc |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -98,7 +98,7 @@ A diferència de la resta, amb "i mitja" el plural no va a l'hora sinó a la par
 
 Quan han passat minuts de l'hora exacta fas servir la fórmula **HORA-ak eta MINUTS**:
 
-| Hora | Euskera |
+| Hora | Basc |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ Quan han passat minuts de l'hora exacta fas servir la fórmula **HORA-ak eta MIN
 
 A partir de la mitja en endavant, parlem en funció de l'hora següent amb la paraula **gutxi** ("menys"). L'ordre és: **HORA-ak + MINUTS + gutxi**.
 
-| Hora | Euskera |
+| Hora | Basc |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |
