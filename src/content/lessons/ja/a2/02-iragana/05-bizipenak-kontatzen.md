@@ -57,12 +57,12 @@ exercises:
     es: もっと後で
   - eu: orduan
     es: その時
-  - eu: duela X urte
-    es: X年前に
-  - eu: X-an jaio nintzen
-    es: X年に生まれた
-  - eu: X-an hasi nintzen
-    es: X年に始めた
+  - eu: 'duela bost urte'
+    es: '5年前に'
+  - eu: '1990ean jaio nintzen'
+    es: '1990年に生まれた'
+  - eu: '2010ean hasi nintzen'
+    es: '2010年に始めた'
   - eu: ezagutu
     es: （誰かと）知り合う／出会う
   - eu: oroitzapen

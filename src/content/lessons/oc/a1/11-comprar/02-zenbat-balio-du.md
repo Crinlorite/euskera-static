@@ -55,8 +55,8 @@ exercises:
     es: A quant ei eth quilò?
   - eu: Kiloa hamar eurotan dago
     es: Eth quilò ei a 10 èuros
-  - eu: X euro balio du
-    es: Vau X èuros
+  - eu: 'Hiru euro balio du'
+    es: 'Vau tres èuros'
   - eu: garestia
     es: car
   - eu: merkea

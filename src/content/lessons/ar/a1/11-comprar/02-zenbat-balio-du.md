@@ -55,8 +55,8 @@ exercises:
     es: بكم الكيلو؟
   - eu: Kiloa hamar eurotan dago
     es: الكيلو بـ 10 يورو
-  - eu: X euro balio du
-    es: سعره X يورو
+  - eu: 'Hiru euro balio du'
+    es: 'سعره 3 يورو'
   - eu: garestia
     es: غالٍ
   - eu: merkea

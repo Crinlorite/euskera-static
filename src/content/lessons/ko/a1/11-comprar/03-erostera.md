@@ -57,8 +57,8 @@ exercises:
     es: '...주시겠어요?'
   - eu: Hartuko dut
     es: 가져갈게요 / 살게요
-  - eu: Eman X mesedez
-    es: X 주세요
+  - eu: 'Eman ogia, mesedez'
+    es: '빵 주세요'
   - eu: Besterik?
     es: 더 필요한 거 있으세요?
   - eu: Ez, besterik ez

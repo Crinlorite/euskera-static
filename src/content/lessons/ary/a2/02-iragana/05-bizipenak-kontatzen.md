@@ -57,12 +57,12 @@ exercises:
     es: من بعد شوية
   - eu: orduan
     es: ديك الساعة
-  - eu: duela X urte
-    es: هادي X سنين
-  - eu: X-an jaio nintzen
-    es: تزاديت ف X
-  - eu: X-an hasi nintzen
-    es: بديت ف X
+  - eu: 'duela bost urte'
+    es: 'هادي خمس سنين'
+  - eu: '1990ean jaio nintzen'
+    es: 'تزاديت ف 1990'
+  - eu: '2010ean hasi nintzen'
+    es: 'بديت ف 2010'
   - eu: ezagutu
     es: تعرف (على شي حد)
   - eu: oroitzapen

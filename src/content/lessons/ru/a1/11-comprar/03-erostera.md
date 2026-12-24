@@ -57,8 +57,8 @@ exercises:
     es: Дадите мне...?
   - eu: Hartuko dut
     es: Я возьму / Я это беру
-  - eu: Eman X mesedez
-    es: Дайте X, пожалуйста
+  - eu: 'Eman ogia, mesedez'
+    es: 'Дайте хлеб, пожалуйста'
   - eu: Besterik?
     es: Что-нибудь ещё?
   - eu: Ez, besterik ez

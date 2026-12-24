@@ -57,8 +57,8 @@ exercises:
     es: Em poses...?
   - eu: Hartuko dut
     es: L'agafaré / Me l'emporto
-  - eu: Eman X mesedez
-    es: Dona'm X, si us plau
+  - eu: 'Eman ogia, mesedez'
+    es: 'Dona''m el pa, si us plau'
   - eu: Besterik?
     es: Alguna cosa més?
   - eu: Ez, besterik ez

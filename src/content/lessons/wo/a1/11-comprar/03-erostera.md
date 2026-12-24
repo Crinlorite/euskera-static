@@ -57,8 +57,8 @@ exercises:
     es: Ndax mën nga ma jox...?
   - eu: Hartuko dut
     es: Dinaa ko jël
-  - eu: Eman X mesedez
-    es: Jox ma X, ngir Yàlla
+  - eu: 'Eman ogia, mesedez'
+    es: 'Jox ma mburu mi, ngir Yàlla'
   - eu: Besterik?
     es: Am na leneen?
   - eu: Ez, besterik ez

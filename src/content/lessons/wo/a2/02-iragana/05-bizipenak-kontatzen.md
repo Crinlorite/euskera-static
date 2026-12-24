@@ -57,12 +57,12 @@ exercises:
     es: bu yàgg
   - eu: orduan
     es: booba
-  - eu: duela X urte
-    es: am na X at
-  - eu: X-an jaio nintzen
-    es: juddu naa ci X
-  - eu: X-an hasi nintzen
-    es: tàmbali naa ci X
+  - eu: 'duela bost urte'
+    es: 'am na juróomi at'
+  - eu: '1990ean jaio nintzen'
+    es: 'juddu naa ci 1990'
+  - eu: '2010ean hasi nintzen'
+    es: 'tàmbali naa ci 2010'
   - eu: ezagutu
     es: xam (kenn)
   - eu: oroitzapen

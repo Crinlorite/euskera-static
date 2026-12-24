@@ -55,8 +55,8 @@ exercises:
     es: 킬로당 얼마예요?
   - eu: Kiloa hamar eurotan dago
     es: 킬로당 10유로입니다
-  - eu: X euro balio du
-    es: X 유로입니다
+  - eu: 'Hiru euro balio du'
+    es: '3유로입니다'
   - eu: garestia
     es: 비싼
   - eu: merkea

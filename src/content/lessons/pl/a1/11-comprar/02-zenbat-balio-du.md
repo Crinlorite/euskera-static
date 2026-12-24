@@ -55,8 +55,8 @@ exercises:
     es: Po ile jest kilogram?
   - eu: Kiloa hamar eurotan dago
     es: Kilogram jest po 10 euro
-  - eu: X euro balio du
-    es: Kosztuje X euro
+  - eu: 'Hiru euro balio du'
+    es: 'Kosztuje trzy euro'
   - eu: garestia
     es: drogi
   - eu: merkea

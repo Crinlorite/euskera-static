@@ -57,12 +57,12 @@ exercises:
     es: по-късно
   - eu: orduan
     es: тогава
-  - eu: duela X urte
-    es: преди X години
-  - eu: X-an jaio nintzen
-    es: родих се в X
-  - eu: X-an hasi nintzen
-    es: започнах през X
+  - eu: 'duela bost urte'
+    es: 'преди пет години'
+  - eu: '1990ean jaio nintzen'
+    es: 'родих се през 1990 г.'
+  - eu: '2010ean hasi nintzen'
+    es: 'започнах през 2010 г.'
   - eu: ezagutu
     es: запознавам се (с някого)
   - eu: oroitzapen

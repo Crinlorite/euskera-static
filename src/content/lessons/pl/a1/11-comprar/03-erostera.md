@@ -57,8 +57,8 @@ exercises:
     es: Czy poda mi Pan/Pani...?
   - eu: Hartuko dut
     es: Wezmę to
-  - eu: Eman X mesedez
-    es: Poproszę X
+  - eu: 'Eman ogia, mesedez'
+    es: 'Poproszę chleb'
   - eu: Besterik?
     es: Coś jeszcze?
   - eu: Ez, besterik ez

@@ -57,12 +57,12 @@ exercises:
     es: mai târziu
   - eu: orduan
     es: atunci
-  - eu: duela X urte
-    es: acum X ani
-  - eu: X-an jaio nintzen
-    es: m-am născut în X
-  - eu: X-an hasi nintzen
-    es: am început în X
+  - eu: 'duela bost urte'
+    es: 'acum cinci ani'
+  - eu: '1990ean jaio nintzen'
+    es: 'm-am născut în 1990'
+  - eu: '2010ean hasi nintzen'
+    es: 'am început în 2010'
   - eu: ezagutu
     es: a cunoaște (pe cineva)
   - eu: oroitzapen

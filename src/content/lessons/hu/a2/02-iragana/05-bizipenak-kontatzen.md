@@ -57,12 +57,12 @@ exercises:
     es: később
   - eu: orduan
     es: akkor
-  - eu: duela X urte
-    es: X évvel ezelőtt
-  - eu: X-an jaio nintzen
-    es: X-ben születtem
-  - eu: X-an hasi nintzen
-    es: X-ben kezdtem
+  - eu: 'duela bost urte'
+    es: 'öt évvel ezelőtt'
+  - eu: '1990ean jaio nintzen'
+    es: '1990-ben születtem'
+  - eu: '2010ean hasi nintzen'
+    es: '2010-ben kezdtem'
   - eu: ezagutu
     es: megismerni (valakit)
   - eu: oroitzapen

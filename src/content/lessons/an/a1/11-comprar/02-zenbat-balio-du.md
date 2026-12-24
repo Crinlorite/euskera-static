@@ -55,8 +55,8 @@ exercises:
     es: A cuánto ye o kilo?
   - eu: Kiloa hamar eurotan dago
     es: O kilo ye a 10 euros
-  - eu: X euro balio du
-    es: Vale X euros
+  - eu: 'Hiru euro balio du'
+    es: 'Vale tres euros'
   - eu: garestia
     es: caro
   - eu: merkea

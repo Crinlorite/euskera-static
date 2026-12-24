@@ -41,9 +41,9 @@ exercises:
       - { eu: bitartean, es: 'mientras tanto' }
       - { eu: geroago, es: 'más tarde' }
       - { eu: orduan, es: 'entonces' }
-      - { eu: 'duela X urte', es: 'hace X años' }
-      - { eu: 'X-an jaio nintzen', es: 'nací en X' }
-      - { eu: 'X-an hasi nintzen', es: 'empecé en X' }
+      - { eu: 'duela bost urte', es: 'hace cinco años' }
+      - { eu: '1990ean jaio nintzen', es: 'nací en 1990' }
+      - { eu: '2010ean hasi nintzen', es: 'empecé en 2010' }
       - { eu: ezagutu, es: 'conocer (a alguien)' }
       - { eu: oroitzapen, es: 'recuerdo' }
       - { eu: bidaiatu, es: 'viajar' }

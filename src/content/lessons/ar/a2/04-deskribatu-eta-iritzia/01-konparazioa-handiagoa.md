@@ -67,8 +67,8 @@ exercises:
 - id: ex-a2-de1-mp
   type: match-pairs
   pairs:
-  - eu: baino...-ago
-    es: أكثر... من
+  - eu: 'baino handiagoa'
+    es: 'أكبر من'
   - eu: gehiago
     es: أكثر (كمية)
   - eu: gutxiago

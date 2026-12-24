@@ -55,8 +55,8 @@ exercises:
     es: Kilo bi ñaata la?
   - eu: Kiloa hamar eurotan dago
     es: Kilo bi 10 euro la
-  - eu: X euro balio du
-    es: X euro la jar
+  - eu: 'Hiru euro balio du'
+    es: 'Ñetti euro la jar'
   - eu: garestia
     es: seer
   - eu: merkea

@@ -57,8 +57,8 @@ exercises:
     es: Me metes...?
   - eu: Hartuko dut
     es: Lo pillaré / Me'n levo
-  - eu: Eman X mesedez
-    es: Da-me X por favor
+  - eu: 'Eman ogia, mesedez'
+    es: 'Da-me o pan, por favor'
   - eu: Besterik?
     es: Bella cosa mas?
   - eu: Ez, besterik ez

@@ -55,8 +55,8 @@ exercises:
     es: ¿A cuánto ta'l quilu?
   - eu: Kiloa hamar eurotan dago
     es: El quilu ta a 10 euros
-  - eu: X euro balio du
-    es: Val X euros
+  - eu: 'Hiru euro balio du'
+    es: 'Val tres euros'
   - eu: garestia
     es: caru
   - eu: merkea

@@ -67,8 +67,8 @@ exercises:
 - id: ex-a2-de1-mp
   type: match-pairs
   pairs:
-  - eu: baino...-ago
-    es: gën a… X
+  - eu: 'baino handiagoa'
+    es: 'gën a mag …'
   - eu: gehiago
     es: gën a (dayo)
   - eu: gutxiago

@@ -57,8 +57,8 @@ exercises:
     es: 能给我来点……吗？
   - eu: Hartuko dut
     es: 我要这个 / 我买了
-  - eu: Eman X mesedez
-    es: 请给我 X
+  - eu: 'Eman ogia, mesedez'
+    es: '请给我面包'
   - eu: Besterik?
     es: 还要别的吗？
   - eu: Ez, besterik ez

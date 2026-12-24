@@ -55,8 +55,8 @@ exercises:
     es: Колко е килограмът?
   - eu: Kiloa hamar eurotan dago
     es: Килограмът е по 10 евро
-  - eu: X euro balio du
-    es: Струва X евро
+  - eu: 'Hiru euro balio du'
+    es: 'Струва три евро'
   - eu: garestia
     es: скъп
   - eu: merkea

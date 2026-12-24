@@ -57,12 +57,12 @@ exercises:
     es: لاحقًا
   - eu: orduan
     es: حينها / عندئذ
-  - eu: duela X urte
-    es: قبل X سنوات
-  - eu: X-an jaio nintzen
-    es: ولدت في X
-  - eu: X-an hasi nintzen
-    es: بدأت في X
+  - eu: 'duela bost urte'
+    es: 'قبل خمس سنوات'
+  - eu: '1990ean jaio nintzen'
+    es: 'ولدت عام 1990'
+  - eu: '2010ean hasi nintzen'
+    es: 'بدأت عام 2010'
   - eu: ezagutu
     es: تعرف (على شخص ما)
   - eu: oroitzapen

@@ -57,8 +57,8 @@ exercises:
     es: Îmi pui...?
   - eu: Hartuko dut
     es: Îl voi lua / Îl iau
-  - eu: Eman X mesedez
-    es: Dă-mi X, te rog
+  - eu: 'Eman ogia, mesedez'
+    es: 'Dă-mi pâinea, te rog'
   - eu: Besterik?
     es: Altceva?
   - eu: Ez, besterik ez

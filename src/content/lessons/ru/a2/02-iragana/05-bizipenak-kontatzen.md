@@ -57,12 +57,12 @@ exercises:
     es: позже
   - eu: orduan
     es: тогда
-  - eu: duela X urte
-    es: X лет назад
-  - eu: X-an jaio nintzen
-    es: я родился(-ась) в X
-  - eu: X-an hasi nintzen
-    es: я начал(-а) в X
+  - eu: 'duela bost urte'
+    es: 'пять лет назад'
+  - eu: '1990ean jaio nintzen'
+    es: 'я родился(-ась) в 1990 году'
+  - eu: '2010ean hasi nintzen'
+    es: 'я начал(-а) в 2010 году'
   - eu: ezagutu
     es: познакомиться (с кем-то)
   - eu: oroitzapen

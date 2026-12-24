@@ -57,8 +57,8 @@ exercises:
     es: Vous me mettez... ?
   - eu: Hartuko dut
     es: Je le prendrai / Je le prends
-  - eu: Eman X mesedez
-    es: Donnez-moi X s'il vous plaît
+  - eu: 'Eman ogia, mesedez'
+    es: 'Donnez-moi le pain, s''il vous plaît'
   - eu: Besterik?
     es: Autre chose ?
   - eu: Ez, besterik ez

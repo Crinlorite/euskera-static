@@ -57,8 +57,8 @@ exercises:
     es: Mi dà...?
   - eu: Hartuko dut
     es: Lo prenderò / Lo prendo
-  - eu: Eman X mesedez
-    es: Dammi X per favore
+  - eu: 'Eman ogia, mesedez'
+    es: 'Dammi il pane, per favore'
   - eu: Besterik?
     es: Altro?
   - eu: Ez, besterik ez

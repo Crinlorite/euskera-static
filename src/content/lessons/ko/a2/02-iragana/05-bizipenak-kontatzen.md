@@ -57,12 +57,12 @@ exercises:
     es: 나중에
   - eu: orduan
     es: 그때
-  - eu: duela X urte
-    es: X년 전에
-  - eu: X-an jaio nintzen
-    es: X에/X에서 태어났습니다
-  - eu: X-an hasi nintzen
-    es: X에/X에서 시작했습니다
+  - eu: 'duela bost urte'
+    es: '5년 전에'
+  - eu: '1990ean jaio nintzen'
+    es: '1990년에 태어났습니다'
+  - eu: '2010ean hasi nintzen'
+    es: '2010년에 시작했습니다'
   - eu: ezagutu
     es: (누군가를) 알게 되다
   - eu: oroitzapen

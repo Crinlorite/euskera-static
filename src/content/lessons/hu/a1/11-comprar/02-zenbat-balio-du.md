@@ -55,8 +55,8 @@ exercises:
     es: Mennyi a kilója?
   - eu: Kiloa hamar eurotan dago
     es: A kilója 10 euró
-  - eu: X euro balio du
-    es: X euróba kerül
+  - eu: 'Hiru euro balio du'
+    es: 'Három euróba kerül'
   - eu: garestia
     es: drága
   - eu: merkea

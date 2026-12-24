@@ -55,8 +55,8 @@ exercises:
     es: A quanto sta il chilo?
   - eu: Kiloa hamar eurotan dago
     es: Il chilo sta a 10 euro
-  - eu: X euro balio du
-    es: Vale X euro
+  - eu: 'Hiru euro balio du'
+    es: 'Vale tre euro'
   - eu: garestia
     es: caro
   - eu: merkea

@@ -67,8 +67,8 @@ exercises:
 - id: ex-a2-de1-mp
   type: match-pairs
   pairs:
-  - eu: baino...-ago
-    es: ~보다 더...
+  - eu: 'baino handiagoa'
+    es: '~보다 더 큰'
   - eu: gehiago
     es: 더 많이 (양)
   - eu: gutxiago

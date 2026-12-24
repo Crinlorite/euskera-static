@@ -55,8 +55,8 @@ exercises:
     es: 一公斤多少钱？
   - eu: Kiloa hamar eurotan dago
     es: 一公斤10欧元
-  - eu: X euro balio du
-    es: 价值 X 欧元
+  - eu: 'Hiru euro balio du'
+    es: '价值 3 欧元'
   - eu: garestia
     es: 贵
   - eu: merkea

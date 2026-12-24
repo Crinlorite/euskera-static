@@ -57,8 +57,8 @@ exercises:
     es: واش تعطيني...؟
   - eu: Hartuko dut
     es: غادي ناخدو / غانديه
-  - eu: Eman X mesedez
-    es: عطيني X عافاك
+  - eu: 'Eman ogia, mesedez'
+    es: 'عطيني الخبز عافاك'
   - eu: Besterik?
     es: شي حاجة خرا؟
   - eu: Ez, besterik ez

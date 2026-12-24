@@ -57,8 +57,8 @@ exercises:
     es: Adna nekem...?
   - eu: Hartuko dut
     es: Elviszem / Megveszem
-  - eu: Eman X mesedez
-    es: Adj X-et, kérlek
+  - eu: 'Eman ogia, mesedez'
+    es: 'Add ide a kenyeret, kérlek'
   - eu: Besterik?
     es: Még valamit?
   - eu: Ez, besterik ez

@@ -55,8 +55,8 @@ exercises:
     es: A quant va el quilo?
   - eu: Kiloa hamar eurotan dago
     es: El quilo va a 10 euros
-  - eu: X euro balio du
-    es: Val X euros
+  - eu: 'Hiru euro balio du'
+    es: 'Val tres euros'
   - eu: garestia
     es: car
   - eu: merkea

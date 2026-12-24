@@ -55,8 +55,8 @@ exercises:
     es: A canto está o quilo?
   - eu: Kiloa hamar eurotan dago
     es: O quilo está a 10 euros
-  - eu: X euro balio du
-    es: Vale X euros
+  - eu: 'Hiru euro balio du'
+    es: 'Vale tres euros'
   - eu: garestia
     es: caro
   - eu: merkea

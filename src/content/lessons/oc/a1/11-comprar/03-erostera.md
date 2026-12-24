@@ -57,8 +57,8 @@ exercises:
     es: Me'n botatz...?
   - eu: Hartuko dut
     es: Lo prenerè / M'ac emportarè
-  - eu: Eman X mesedez
-    es: Da'm X se vos platz
+  - eu: 'Eman ogia, mesedez'
+    es: 'Da''m eth pan, se vos platz'
   - eu: Besterik?
     es: Quauquarren mès?
   - eu: Ez, besterik ez

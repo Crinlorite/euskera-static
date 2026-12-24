@@ -38,7 +38,7 @@ exercises:
       - { eu: 'Zer nahi duzu?', es: '¿Qué quieres?'}
       - { eu: 'Jarriko al didazu...?', es: '¿Me pones...?'}
       - { eu: 'Hartuko dut', es: Lo cogeré / Me lo llevo }
-      - { eu: 'Eman X mesedez', es: Dame X por favor }
+      - { eu: 'Eman ogia, mesedez', es: 'Dame el pan, por favor' }
       - { eu: 'Besterik?', es: '¿Algo más?'}
       - { eu: 'Ez, besterik ez', es: 'No, nada más' }
       - { eu: 'Tori!', es: '¡Toma!'}

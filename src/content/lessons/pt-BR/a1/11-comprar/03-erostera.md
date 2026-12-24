@@ -57,8 +57,8 @@ exercises:
     es: Você me dá...?
   - eu: Hartuko dut
     es: Vou pegar / Vou levar
-  - eu: Eman X mesedez
-    es: Me dê X, por favor
+  - eu: 'Eman ogia, mesedez'
+    es: 'Me dê o pão, por favor'
   - eu: Besterik?
     es: Algo mais?
   - eu: Ez, besterik ez

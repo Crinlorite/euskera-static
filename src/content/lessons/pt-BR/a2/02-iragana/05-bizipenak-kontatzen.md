@@ -57,12 +57,12 @@ exercises:
     es: mais tarde
   - eu: orduan
     es: então
-  - eu: duela X urte
-    es: há X anos
-  - eu: X-an jaio nintzen
-    es: nasci em X
-  - eu: X-an hasi nintzen
-    es: comecei em X
+  - eu: 'duela bost urte'
+    es: 'há cinco anos'
+  - eu: '1990ean jaio nintzen'
+    es: 'nasci em 1990'
+  - eu: '2010ean hasi nintzen'
+    es: 'comecei em 2010'
   - eu: ezagutu
     es: conhecer (alguém)
   - eu: oroitzapen

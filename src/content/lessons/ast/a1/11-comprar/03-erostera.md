@@ -57,8 +57,8 @@ exercises:
     es: ¿Pónesme...?
   - eu: Hartuko dut
     es: Voi coyelo / Llévolo
-  - eu: Eman X mesedez
-    es: Dame X por favor
+  - eu: 'Eman ogia, mesedez'
+    es: 'Dame''l pan, por favor'
   - eu: Besterik?
     es: ¿Daqué más?
   - eu: Ez, besterik ez

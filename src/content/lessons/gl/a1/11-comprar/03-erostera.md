@@ -57,8 +57,8 @@ exercises:
     es: Posme...?
   - eu: Hartuko dut
     es: Collereino / Lévoo
-  - eu: Eman X mesedez
-    es: Dáme X por favor
+  - eu: 'Eman ogia, mesedez'
+    es: 'Dáme o pan, por favor'
   - eu: Besterik?
     es: Algo máis?
   - eu: Ez, besterik ez

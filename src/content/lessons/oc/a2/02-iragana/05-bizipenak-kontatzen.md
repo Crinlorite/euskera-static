@@ -57,12 +57,12 @@ exercises:
     es: mès tard
   - eu: orduan
     es: alavetz
-  - eu: duela X urte
-    es: hè X ans
-  - eu: X-an jaio nintzen
-    es: neishegui en X
-  - eu: X-an hasi nintzen
-    es: comencèri en X
+  - eu: 'duela bost urte'
+    es: 'hè cinc ans'
+  - eu: '1990ean jaio nintzen'
+    es: 'neishegui en 1990'
+  - eu: '2010ean hasi nintzen'
+    es: 'comencèri en 2010'
   - eu: ezagutu
     es: coneisher (a bèth un)
   - eu: oroitzapen

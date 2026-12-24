@@ -55,8 +55,8 @@ exercises:
     es: 1キロいくらですか？
   - eu: Kiloa hamar eurotan dago
     es: 1キロ10ユーロです
-  - eu: X euro balio du
-    es: Xユーロです
+  - eu: 'Hiru euro balio du'
+    es: '3ユーロです'
   - eu: garestia
     es: 高い
   - eu: merkea

@@ -55,8 +55,8 @@ exercises:
     es: Le kilo est à combien ?
   - eu: Kiloa hamar eurotan dago
     es: Le kilo est à 10 euros
-  - eu: X euro balio du
-    es: Ça coûte X euros
+  - eu: 'Hiru euro balio du'
+    es: 'Ça coûte trois euros'
   - eu: garestia
     es: cher
   - eu: merkea

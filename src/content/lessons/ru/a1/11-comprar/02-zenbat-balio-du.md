@@ -55,8 +55,8 @@ exercises:
     es: Почём килограмм?
   - eu: Kiloa hamar eurotan dago
     es: Килограмм по 10 евро
-  - eu: X euro balio du
-    es: Стоит X евро
+  - eu: 'Hiru euro balio du'
+    es: 'Стоит три евро'
   - eu: garestia
     es: дорогой
   - eu: merkea

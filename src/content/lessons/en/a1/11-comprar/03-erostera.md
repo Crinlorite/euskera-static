@@ -57,8 +57,8 @@ exercises:
     es: Can you give me...?
   - eu: Hartuko dut
     es: I'll take it
-  - eu: Eman X mesedez
-    es: Give me X please
+  - eu: 'Eman ogia, mesedez'
+    es: 'Give me the bread, please'
   - eu: Besterik?
     es: Anything else?
   - eu: Ez, besterik ez

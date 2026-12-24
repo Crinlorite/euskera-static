@@ -57,12 +57,12 @@ exercises:
     es: 稍后
   - eu: orduan
     es: 那时
-  - eu: duela X urte
-    es: X年前
-  - eu: X-an jaio nintzen
-    es: 我出生于X
-  - eu: X-an hasi nintzen
-    es: 我开始于X
+  - eu: 'duela bost urte'
+    es: '五年前'
+  - eu: '1990ean jaio nintzen'
+    es: '我出生于1990年'
+  - eu: '2010ean hasi nintzen'
+    es: '我从2010年开始'
   - eu: ezagutu
     es: 认识（某人）
   - eu: oroitzapen

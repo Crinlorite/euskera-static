@@ -57,8 +57,8 @@ exercises:
     es: 〜をいただけますか？
   - eu: Hartuko dut
     es: それをいただきます / これにします
-  - eu: Eman X mesedez
-    es: Xをください
+  - eu: 'Eman ogia, mesedez'
+    es: 'パンをください'
   - eu: Besterik?
     es: 他に何かありますか？
   - eu: Ez, besterik ez

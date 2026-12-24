@@ -55,8 +55,8 @@ exercises:
     es: Was kostet das Kilo?
   - eu: Kiloa hamar eurotan dago
     es: Das Kilo kostet 10 Euro
-  - eu: X euro balio du
-    es: Es kostet X Euro
+  - eu: 'Hiru euro balio du'
+    es: 'Es kostet drei Euro'
   - eu: garestia
     es: teuer
   - eu: merkea

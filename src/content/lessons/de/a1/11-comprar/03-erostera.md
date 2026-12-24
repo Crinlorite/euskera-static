@@ -57,8 +57,8 @@ exercises:
     es: Könntest du mir... geben?
   - eu: Hartuko dut
     es: Ich nehme es
-  - eu: Eman X mesedez
-    es: Gib mir X, bitte
+  - eu: 'Eman ogia, mesedez'
+    es: 'Gib mir das Brot, bitte'
   - eu: Besterik?
     es: Sonst noch etwas?
   - eu: Ez, besterik ez

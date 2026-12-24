@@ -55,8 +55,8 @@ exercises:
     es: بشحال الكيلو؟
   - eu: Kiloa hamar eurotan dago
     es: الكيلو ب 10 أورو
-  - eu: X euro balio du
-    es: كتسوا X أورو
+  - eu: 'Hiru euro balio du'
+    es: 'كتسوا 3 أورو'
   - eu: garestia
     es: غالي
   - eu: merkea

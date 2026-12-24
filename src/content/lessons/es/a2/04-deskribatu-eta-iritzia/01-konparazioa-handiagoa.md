@@ -45,7 +45,7 @@ exercises:
   - id: ex-a2-de1-mp
     type: match-pairs
     pairs:
-      - { eu: 'baino...-ago', es: 'más... que' }
+      - { eu: 'baino handiagoa', es: 'más grande que' }
       - { eu: 'gehiago', es: 'más (cantidad)' }
       - { eu: 'gutxiago', es: 'menos' }
       - { eu: 'hobea', es: 'mejor' }

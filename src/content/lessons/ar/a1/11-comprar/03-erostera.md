@@ -57,8 +57,8 @@ exercises:
     es: هل يمكن أن تضع لي...؟
   - eu: Hartuko dut
     es: سآخذه / أنا آخذه
-  - eu: Eman X mesedez
-    es: أعطني X من فضلك
+  - eu: 'Eman ogia, mesedez'
+    es: 'أعطني الخبز من فضلك'
   - eu: Besterik?
     es: هل من شيء آخر؟
   - eu: Ez, besterik ez

@@ -38,7 +38,7 @@ exercises:
       - { eu: 'Zenbat da?', es: '¿Cuánto es? (al pagar)' }
       - { eu: 'Zenbatean dago kiloa?', es: '¿A cuánto está el kilo?'}
       - { eu: 'Kiloa hamar eurotan dago', es: El kilo está a 10 euros }
-      - { eu: 'X euro balio du', es: Vale X euros }
+      - { eu: 'Hiru euro balio du', es: 'Vale tres euros' }
       - { eu: garestia, es: caro }
       - { eu: merkea, es: barato }
       - { eu: 'Garestia da', es: Es caro }
