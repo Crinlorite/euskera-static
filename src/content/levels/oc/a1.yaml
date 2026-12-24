@@ -42,7 +42,7 @@ curriculum:
 - id: family-basics
   title: Familha (aita, ama, seme, alaba, anaia, arreba/ahizpa)
 - id: family-extended
-  title: Familha alargarècla (aitona, amona, osaba, izeba, lehengusu, iloba)
+  title: Familha extensa (aitona, amona, osaba, izeba, lehengusu, iloba)
 - id: origin-koa
   title: 'Procedéncia: Nongoa zara? → X-koa naiz'
 - id: residence-an
@@ -96,7 +96,7 @@ curriculum:
 - id: places-town
   title: Lòcs deth pòble (taberna, merkatua, hondartza, eliza, banketxea)
 - id: directions
-  title: Adreces (jo ezkerrera, segi aurrera, gainean/azpian)
+  title: Direccions (jo ezkerrera, segi aurrera, gainean/azpian)
 - id: food-bar
   title: Bar e menjar (kafe hutsa, kafesnea, zuritoa, ogitartekoa, sagardoa)
 - id: meals
@@ -128,7 +128,7 @@ curriculum:
 - id: furniture
   title: Mòbles e objèctes dera casa (mahaia, aulkia, ohea, armairua, sofa, hozkailua)
 - id: house-chores
-  title: Pretzèths domestics (garbitu, prestatu, jaso, lisatu, fregatu, eskobatu)
+  title: Tasques domestiques (garbitu, prestatu, jaso, lisatu, fregatu, eskobatu)
 - id: living-arrangements
   title: Tipes de convivéncia (bakarrik, lagunarekin, gurasoekin, bikotekidearekin)
 - id: house-description
@@ -142,7 +142,7 @@ curriculum:
 - id: daily-routine-third-person
   title: Rotina e profession d'autri (Bera medikua da, ospitalean lan egiten du)
 - id: bar-ordering
-  title: Comandar en bar (Kafe bat mesedez, Hartuko dut, Nahi duzu)
+  title: Comandar en eth bar (Kafe bat mesedez, Hartuko dut, Nahi duzu)
 - id: prices
   title: Prètzi e quantitats (Zenbat balio du? X euro)
 - id: pintxos

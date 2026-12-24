@@ -90,12 +90,12 @@ export const TEXTOS = {
   },
   oc: {
     titulo: 'Sosten Kaixo',
-    texto: 'Kaixo es gratuita e o demorarà. Se vòls, pòdes daissar una gratificacion: desbloca pas res.',
-    pequena: 'Gratificacion pichona', mediana: 'Gratificacion mejana', grande: 'Gratificacion granda',
-    gracias: 'Eskerrik asko! Mercé per ton sosten.',
-    pendiente: 'Pagament en espèra: s’acabarà quand la botiga lo confirme.',
-    fallo: 'Lo pagament s’es pas pogut acabar.',
-    privacidad: '<strong>Gratificacions de «Sosten Kaixo» (sonque dins las apps):</strong> se pagan amb la crompa integrada de la botiga de ton aparelh, qu’es ela que gerís lo pagament. Kaixo vei pas ni garda pas tas donadas de pagament, e la gratificacion desbloca pas res.',
+    texto: 'Kaixo ei de franc e ac seguirà en tot èster. Se vòs, pòs deishar ua propina: non desblòca arren.',
+    pequena: 'Propina petita', mediana: 'Propina mejana', grande: 'Propina grana',
+    gracias: 'Eskerrik asko! Mercés peth tòn sosten.',
+    pendiente: 'Pagament pendent: se completarà quan ac confirme era botiga.',
+    fallo: 'Non s’a pogut completar eth pagament.',
+    privacidad: '<strong>Propines de «Sosten Kaixo» (sonque enes apps):</strong> se paguen damb era crompa integrada dera botiga deth tòn aparelh, qu’ei qui gerís eth pagament. Kaixo non ve ni garda es tues donades de pagament, e era propina non desblòca arren.',
   },
   ast: {
     titulo: 'Sofita Kaixo',

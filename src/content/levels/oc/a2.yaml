@@ -50,7 +50,7 @@ curriculum:
 - id: a2-baldintza-intro
   title: 'Condicionau (baldintza) basic: se... alavetz... (banaiz, banu, joango nintzateke) — introduccion'
 - id: a2-norentzat
-  title: 'Cas destinatiu NORENTZAT: tara qui (lagunarentzat, niretzat, guretzat)'
+  title: 'Cas destinatiu NORENTZAT: tà qui (lagunarentzat, niretzat, guretzat)'
 - id: a2-noraino-norantz
   title: Casos NORAINO (-raino, dinc a) e NORANTZ (-rantz, cap a)
 - id: a2-norengatik
@@ -112,7 +112,7 @@ curriculum:
 - id: a2-town-hall
   title: Ajuntament e paperassa (udaletxea, errolda, NAN, hitzordua eskatu)
 - id: a2-phone-messages
-  title: Ath telefon (deitu, mezua utzi, okerreko zenbakia, gero deituko dizut)
+  title: Ath telefòn (deitu, mezua utzi, okerreko zenbakia, gero deituko dizut)
 - id: a2-tech-basics
   title: Tecnologia (ordenagailua, mugikorra, posta elektronikoa, pasahitza, wifia)
 - id: a2-shopping-returns
@@ -120,13 +120,13 @@ curriculum:
 - id: a2-nature-vocab
   title: Natura (mendia, basoa, ibaia, hondartza, gailurra, bidezidorra)
 - id: a2-animals
-  title: Bestiar (txakurra, behia, ardia, txoria, basurdea, otsoa)
+  title: Animaus (txakurra, behia, ardia, txoria, basurdea, otsoa)
 - id: a2-sports
   title: Espòrts (igeriketa, korrika, pilota, entrenatu, partida irabazi/galdu)
 - id: a2-hobbies
   title: 'Aficions (-tzea gustatzen zait: irakurtzea, sukaldatzea, argazkiak ateratzea)'
 - id: a2-weekend-leisure
-  title: Lèser deth dimenjada (kontzertua, museoa, erakusketa, sarrera, doan)
+  title: Léser dera fin de setmana (kontzertua, museoa, erakusketa, sarrera, doan)
 - id: a2-biography
   title: Biografies (jaio zen, ikasketak egin zituen, ezkondu ziren, hil zen)
 - id: a2-indirect-questions
