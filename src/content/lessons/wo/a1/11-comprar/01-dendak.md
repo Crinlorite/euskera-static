@@ -71,7 +71,7 @@ exercises:
   - eu: azoka
     es: marsé
   - eu: plaza
-    es: pénc
+    es: pénc (marsé bu ci biti)
   - eu: kutxazain automatikoa
     es: kës-xaalis
   - eu: banketxea
@@ -84,7 +84,7 @@ exercises:
     es: bitiku téere
 ---
 
-Bu nga demee jënd ci Euskal Herria, jum bu ne dafay am bitikam, rawatina ci dëkk ak gox. Xam tur yi dina la dimbali dox, te itam dégg yëgle yi.
+Bu nga demee jënd ci Euskal Herria, njaay mu ne dafay am bitikam, rawatina ci dëkk ak gox. Xam tur yi dina la dimbali dox, te itam dégg yëgle yi.
 
 ## Bitiku ñam
 
@@ -96,7 +96,7 @@ Bu nga demee jënd ci Euskal Herria, jum bu ne dafay am bitikam, rawatina ci dë
 | *fruta-denda* | bitiku meeñ | frutak, barazkiak |
 | *supermerkatua* | supermarse | lépp |
 | *hipermerkatua* | ipermarse | bitik yu mag |
-| *azoka* / *plaza* | marsé / pénc | ay teeru yu bare |
+| *azoka* / *plaza* | marsé / pénc | ay taabalu jaaykat yu bare |
 
 ## Xelal bi: *-tegi* / *-degi*
 
@@ -105,9 +105,9 @@ Tur yu bare ci bitik dañuy jeex ci **-tegi** (walla **-degi** gannaaw *n* walla
 - *ogi* (mburu) → **okindegia** (bitiku mburu)
 - *haragi* (yàpp) → **harategia** (bitiku yàpp)
 - *arrain* (jën) → **arrandegia** (bitiku jën)
-- *gozo* (neex) → **gozotegia** (bitiku neex)
+- *gozo* (neex) → **gozotegia** (bitiku gato)
 
-> Bu nga gis melokaan *-tegi* / *-degi*, dinga xàmme yeneen bitik, doonte gisoo leen woon.
+> Bu nga gis modeel *-tegi* / *-degi*, dinga xàmme yeneen bitik, doonte gisoo leen woon.
 
 ## Yeneen barab yu am njariñ
 
@@ -123,7 +123,7 @@ Tur yu bare ci bitik dañuy jeex ci **-tegi** (walla **-degi** gannaaw *n* walla
 Ngir dem ci bitik, jëfandikool kas (cas) **NORA** ak sufiks `-ra` (jëm):
 
 - *Okindegi**ra** noa.* — Damay dem bitiku mburu.
-- *Harategi**ra** joango naiz.* — Dinna dem bitiku yàpp.
+- *Harategi**ra** joango naiz.* — Dinaa dem bitiku yàpp.
 - *Fruta-denda**ra** joaten naiz astero.* — Ayubés bu ne damay dem bitiku meeñ.
 
 > **Kàddu ci aada:** njaboot yu bare dañuy séddale jënd bi: jën ci *arrandegia* bu gox, mburu ci *okindegia*, te li des rekk ci supermarse. Dees na faral a dégg "*okindegira noa*" niki kàddu bu bés.

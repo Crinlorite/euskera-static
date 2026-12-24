@@ -19,7 +19,7 @@ exercises:
   - Jox jërejëf
   - Woo kenn
   answer: 3
-  explanation: '*Nahi duzu…?* (bëgg nga…?) + jëf mooy woo bi gëna jub: bëgg nga reer ak man?'
+  explanation: '*Nahi duzu…?* (bëgg nga…?) + jëf mooy woo bi gën a jub: bëgg nga reer ak man?'
 - id: ex-a2-et3-mc2
   type: multiple-choice
   prompt: Ban ci tontu yii moo nangu plaa bi?
@@ -42,11 +42,11 @@ exercises:
   explanation: '*Zergatik ez…?* + jëf ci prezan mooy jox plaa bu ñàkkar, ni ci wolof. Yeneen yi dañuy laaj pase, bérab, walla dellu.'
 - id: ex-a2-et3-fb1
   type: fill-in-blank
-  prompt: Ñu dajee ci juróom-benn? = seietan ___ gara?
+  prompt: Ñu dajee ci juróom-benni waxtu? = seietan ___ gara?
   answers:
   - geratuko
   - geldituko
-  explanation: '*Geratu* (walla *gelditu*) = dajee. Ci futir: ñu dajee ci juróom-benn? Ñaar yi baax nañu.'
+  explanation: '*Geratu* (walla *gelditu*) = dajee. Ci futir: ñu dajee ci juróom-benni waxtu? Ñaar yi baax nañu.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank
   prompt: Mënuma, am naa beneen plaa = ezin ___, beste plan bat daukat.
@@ -96,12 +96,12 @@ exercises:
   - eu: Non geratuko gara?
     es: Fan la ñuy dajee?
   - eu: Plaza Nagusian, zortzietan
-    es: Ci pénc bu mag, ci juróom-ñett
+    es: Ci pénc bu mag, ci juróom-ñetti waxtu
   - eu: Nire kontu afaria
     es: Man maa koy fey reer bi
 ---
 
-Xam futir baax na, waaye dund bu nit soxla lu gëna dëgg: **woo, jox plaa, dajee, tontu** — waaw, déedéet, beneen bés. Njàng bii doole bu waxtaan la.
+Xam futir baax na, waaye dund bu nit soxla lu gën a dëgg: **woo, jox plaa, dajee, tontu** — waaw, déedéet, beneen bés. Njàng bii doole bu waxtaan la.
 
 ## Woo ak jox
 
@@ -113,7 +113,7 @@ Xam futir baax na, waaye dund bu nit soxla lu gëna dëgg: **woo, jox plaa, daje
 | Maa lay woo | ***Gonbidatzen zaitut*** |
 | Man maa koy fey | ***Nire kontu*** |
 
-> **Xel:** jox plaa bu gëna yoon ci xarit yi mooy futir ci laaj rekk: *Kafe bat hartuko dugu?* (ñu naan kafe?), *Mendira joango gara larunbatean?* (ñu dem tund gaawu?).
+> **Pexe:** jox plaa bu gën a yoon ci xarit yi mooy futir ci laaj rekk: *Kafe bat hartuko dugu?* (ñu naan kafe?), *Mendira joango gara larunbatean?* (ñu dem tund gaawu?).
 
 ## Dajee: fan ak kañ
 
@@ -122,7 +122,7 @@ Xam futir baax na, waaye dund bu nit soxla lu gëna dëgg: **woo, jox plaa, daje
 | Ñu dajee? | ***Geratuko gara?*** |
 | Fan la ñuy dajee? | ***Non** geratuko gara?* |
 | Ban waxtu? | ***Zer ordutan?*** |
-| Ci juróom-ñett ci pénc | *Zortzietan plazan* |
+| Ci juróom-ñetti waxtu ci pénc | *Zortzietan plazan* |
 | Dinaa la xaar | *Zure **zain egongo naiz*** |
 
 *Geratu* ak *gelditu* mën nañu wuutu fii; dinga leen dégg ñaar yi, ci gox gi.
@@ -135,9 +135,9 @@ Xam futir baax na, waaye dund bu nit soxla lu gëna dëgg: **woo, jox plaa, daje
 >
 > ***Ados.*** — Baax na.
 >
-> *Bai, noski. **Han egongo naiz**.* — Waaw, baax na. Fa laa nekk.
+> *Bai, noski. **Han egongo naiz**.* — Waaw, kay. Dinaa fa nekk.
 
-## Baañ (bu yaru)
+## Bañ (bu yaru)
 
 > ***Ezin dut**, sentitzen dut. Lana daukat.* — Mënuma, baal ma. Am naa liggéey.
 >
@@ -145,7 +145,7 @@ Xam futir baax na, waaye dund bu nit soxla lu gëna dëgg: **woo, jox plaa, daje
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Jërejëf, waaye am naa beneen plaa.
 
-> **Kàddu ci aada:** ci Euskal Herria plaa bu nit ñi gëna xam mooy ***poteo*** (*potea*): dem bar ba bar, di naan *potes* ak sa mbooloo. Bu ñu la wax *«Poteoa egingo dugu?»*, xam nga naka nga nangu: *Primeran!*
+> **Kàddu ci aada:** ci Euskal Herria plaa bu nit ñi gën a xam mooy ***poteo*** (*potea*): dem bar ba bar, di naan *potes* ak sa mbooloo. Bu ñu la wax *«Poteoa egingo dugu?»*, xam nga naka nga nangu: *Primeran!*
 
 ## Waxtaan bu mat
 
@@ -163,7 +163,7 @@ Xam futir baax na, waaye dund bu nit soxla lu gëna dëgg: **woo, jox plaa, daje
 
 ## Ngir denc
 
-Ñett pàcc, te bépp waxtaan ci plaa jeex na:
+Ñetti pàcc, te bépp waxtaan ci plaa jeex na:
 
 1. **Jox:** *…nahi duzu?* / *Zergatik ez…?* / futir ci laaj.
 2. **Dëggal:** *Non? Zer ordutan? — X-etan, Y-n.*

@@ -23,7 +23,7 @@ exercises:
   explanation: '*nago* = "nekk naa". Jëf *egon* am na konjugesooŋam, wuute na ak *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: "Bëgg nga wax \"Sonn naa\". Ban mel moo gëna njëkk?"
+  prompt: "Bëgg nga wax \"Sonn naa\". Ban mel lañu gën a miin?"
   options:
     - "Ni nekatuta naiz"
     - "Ni nekatuta nago"
@@ -61,7 +61,7 @@ exercises:
   - eu: pozik
     es: kontaan
   - eu: triste
-    es: naqari
+    es: am naqar
   - eu: nekatuta
     es: sonn
   - eu: haserre
@@ -86,7 +86,7 @@ exercises:
   - eu: pozik
     es: kontaan
   - eu: triste
-    es: naqari
+    es: am naqar
   - eu: nekatuta
     es: sonn
   - eu: haserre
@@ -115,11 +115,11 @@ Ci euskera am na ñaari jëf (verbe) yu wuute. Xam nga **izan**: mooy nekk (kan 
 | zuek | **zaudete** | nekk ngeen |
 | haiek | **daude** | nekk nañu |
 
-> Ak mel yii mën nga tontu *zer moduz?* ak kàddu bu mat: *ondo nago* ("maa ngi ci jàmm"). Dañuy tambali ni yu *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), waaye li ci des wuute na.
+> Ak mel yii mën nga tontu *zer moduz?* ak kàddu bu mat: *ondo nago* ("maa ngi ci jàmm"). Dañuy tàmbali ni yu *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), waaye li ci des wuute na.
 
-## Taxawaay yu njëkk: amul -a ci muj
+## Taxawaay yu ñu miin: amul -a ci muj
 
-Li gëna nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *nekatuta*, *lasai*…) amuñu `-a` ci muj. Seetal:
+Li gën a nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *nekatuta*, *lasai*…) amuñu `-a` ci muj. Seetal:
 
 - **Izan** (mel bu sax): *Man bég naa* → *Ni alai**a** naiz.* (ak `-a`)
 - **Egon** (taxawaay bu léegi): *Téy kontaan naa* → *Ni pozik nago.* (amul `-a`)
@@ -127,7 +127,7 @@ Li gëna nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *nekatuta*, *lasai
 | Taxawaay | Wolof |
 |---|---|
 | *pozik* | kontaan |
-| *triste* | naqari |
+| *triste* | am naqar |
 | *nekatuta* | sonn |
 | *haserre* | mer |
 | *lasai* | dal (ci waxtu wii) |
@@ -136,12 +136,12 @@ Li gëna nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *nekatuta*, *lasai
 | *ondo* | baax |
 | *gaizki* | bon |
 
-> Yenn ci yii jeex nañu ci `-ik` (*pozik*, *gaixorik*) walla `-ta` (*nekatuta*, *ezkonduta*); yeneen abverb (adverbe) lañu (*ondo*, *gaizki*); yeneen melokaan (adjectif) lañu yu ñu jëfandikoo bu amul artikul, ni abverb (*haserre*, *triste*, *lasai*, *urduri*). Kenn amul `-a` bu melokaan yi ak *izan*. Du ndomb bu *egon* bu yaatu: ak yeneen melokaan dinga dégg `-a`, rawatina ci Hegoalde (*Gazia dago zopa* — "sup bi xorom na"; *Oso ona dago* — "baax na lool").
+> Yenn ci yii jeex nañu ci `-ik` (*pozik*, *gaixorik*) walla `-ta` (*nekatuta*, *ezkonduta*); yeneen abverb (adverbe) lañu (*ondo*, *gaizki*); yeneen melokaan (adjectif) lañu yu ñu jëfandikoo bu amul artikul, ni abverb (*haserre*, *triste*, *lasai*, *urduri*). Benn ci ñoom amul `-a` bi melokaan yi di am ak *izan*. Du sàrt bu yaatu ci *egon*: ak yeneen melokaan dinga dégg `-a`, rawatina ci Hegoalde (*Gazia dago zopa* — "sup bi xorom na"; *Oso ona dago* — "baax na lool").
 
-## Kàddu yu njëkk
+## Kàddu yu ñu miin
 
 - *Ni pozik **nago**.* — Kontaan naa.
-- *Maialen triste **dago**.* — Maialen naqari na.
+- *Maialen triste **dago**.* — Maialen am na naqar.
 - *Zu nekatuta **zaude**?* — Sonn nga?
 - *Gu haserre **gaude**.* — Mer nanu.
 - *Haiek gaixorik **daude**.* — Ñoom feebar nañu.
@@ -149,7 +149,7 @@ Li gëna nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *nekatuta*, *lasai
 ## Laaj taxawaay bi
 
 - **Nola zaude?** — Naka nga nekk?
-- **Zer moduz?** — Nanga def? (li gëna wax ci mbedd)
+- **Zer moduz?** — Nanga def? (li gën a wax ci mbedd)
 - **Ondo, eskerrik asko. Eta zu?** — Jàmm rekk, jërejëf. Yow nag?
 - **Nekatuta nago.** — Sonn naa.
 - **Pixka bat gaixorik nago.** — Feebar naa tuuti.
@@ -162,4 +162,4 @@ Lu dul taxawaay, **egon** dees na ko jëfandikoo ngir wax **fan** la kenn walla 
 - *Maialen lanean dago.* — Maialen nekk na ci liggéey.
 - *Liburuak mahaian daude.* — Téere yi nekk nañu ci taabal.
 
-> Lii dafay dajee ak *izan* ci anam bu waar: *Ni ikaslea naiz* ("ndongo laa" = liggéey, mel bu sax), waaye *Ni ikastetxean nago* ("nekk naa ci ekol" = fan). Ci njàng bi ci topp danuy ko gis ci diggante.
+> Lii dafay dajee ak *izan* ci anam bu waar: *Ni ikaslea naiz* ("ndongo laa" = liggéey, mel bu sax), waaye *Ni ikastetxean nago* ("nekk naa ci ekol" = fan). Ci njàng bi ci topp dinanu leen méngale.

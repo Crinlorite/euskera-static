@@ -21,7 +21,7 @@ exercises:
     - "Mahai bi lagunak, mesedez"
     - "Bi lagun mahaian"
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"taabal benn ngir ñaari nit\". *-entzat* mooy \"ngir\"; bu lim jiitu, tur bi amul artikul (bi lagun + -entzat)."
+  explanation: "\"Mahai bat bi lagunentzat\" = \"benn taabal ngir ñaari nit\". *-entzat* mooy \"ngir\"; bu lim jiitu, tur bi amul artikul (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" maanaam mooy…'
@@ -54,7 +54,7 @@ exercises:
   - eu: erretegia
     es: gril, kër-lakk
   - eu: sagardotegia
-    es: këru sàngara su pom
+    es: këru sidar
   - eu: pizzeria
     es: pizeri
   - eu: hanburgeseria
@@ -70,24 +70,24 @@ exercises:
   - eu: erreserba
     es: résërwe
   - eu: Mahai bat, mesedez
-    es: Taabal benn, ngir Yàlla
+    es: Benn taabal, ngir Yàlla
   - eu: Lau lagunentzat
-    es: Ngir ñenti nit
+    es: Ngir ñeenti nit
   - eu: Noren izenean?
     es: Ci turu kan?
   - eu: Bihar gauerako
     es: Ngir ëllëg ci guddi
 ---
 
-Jéego bu njëkk bu nga dem restoraŋ: dugg, nuyu, laaj taabal, walla dëggal résërwe bi. Fii nga am kàddu yu njëkk yi.
+Jéego bu njëkk bu nga dem restoraŋ: dugg, nuyu, laaj taabal, walla dëggal résërwe bi. Fii nga am kàddu yi ñu miin.
 
-## Xeetu bérab yu ñu lekk
+## Xeetu bérab yu ñuy lekke
 
 | Euskera | Wolof |
 |---|---|
 | *jatetxea* | restoraŋ |
 | *erretegia* | gril / kër-lakk |
-| *sagardotegia* | këru sàngara su pom |
+| *sagardotegia* | këru sidar |
 | *taberna* | bar |
 | *pizzeria* | pizeri |
 | *hanburgeseria* | kër amburgeer |
@@ -107,13 +107,13 @@ Jéego bu njëkk bu nga dem restoraŋ: dugg, nuyu, laaj taabal, walla dëggal r�
 
 Kàddu yu am njariñ:
 
-- **Mahai bat, mesedez.** — Taabal benn, ngir Yàlla.
-- **Bi lagunentzat / lau lagunentzat.** — Ngir ñaari nit / ngir ñenti nit.
+- **Mahai bat, mesedez.** — Benn taabal, ngir Yàlla.
+- **Bi lagunentzat / lau lagunentzat.** — Ngir ñaari nit / ngir ñeenti nit.
 - **Eserlekurik baduzue?** — Ndax am ngeen bérab?
 
 ## Def résërwe
 
-Ci telefon walla kanam ak kanam, am na dogu bu jege a sax:
+Ci telefon walla kanam ak kanam, am na anam bu jege a sax:
 
 > — *Egun on! "Kutixi" jatetxea al da?* — Ndax restoraŋ "Kutixi" la?
 >
@@ -123,11 +123,11 @@ Ci telefon walla kanam ak kanam, am na dogu bu jege a sax:
 >
 > — *Zenbat lagunentzat?* — Ngir ñaata nit?
 >
-> — *Lau lagun izango gara.* — Dinanu doon ñenti nit.
+> — *Lau lagun izango gara.* — Dinanu doon ñeenti nit.
 >
 > — *Zer ordutan afaldu nahi duzue?* — Ci ban waxtu ngeen bëgg a reer?
 >
-> — *Bederatziak aldera.* — Ci wetu juróom-ñent.
+> — *Bederatziak aldera.* — Ci wetu juróom-ñeenti waxtu.
 >
 > — *Noren izenean?* — Ci turu kan?
 >
@@ -138,6 +138,6 @@ Ci telefon walla kanam ak kanam, am na dogu bu jege a sax:
 - **Itxaron pixka bat, mesedez.** — Xaaral tuuti, ngir Yàlla.
 - **Jarraitu mesedez.** — Toppleen, ngir Yàlla (wone taabal bi).
 - **Hemen daukazue.** — Fii ngeen ko am.
-- **Karta nahi duzue?** — Ndax bëgg ngeen karta bi?
+- **Karta nahi duzue?** — Ndax bëgg ngeen kartu ñam bi?
 
-> **Kàddu ci aada:** **elkarteak** walla mbootaayu ñam ay bérab yu bare lañu ci Euskal Herria, fa mbootaay mi boppam di togg te di set. Duñu dox ni restoraŋ yu ñépp mën a dugg, waaye baax na nga xam ne am nañu, ndax dinga dégg baat bi lu bare.
+> **Kàddu ci aada:** **elkarteak** walla mbootaayu ñam ay bérab yu ñu miin lañu ci Euskal Herria, fa mbootaay mi boppam di togg te di setal. Duñu dox ni restoraŋ yu ñépp mën a dugg, waaye baax na nga xam ne am nañu, ndax dinga dégg baat bi lu bare.

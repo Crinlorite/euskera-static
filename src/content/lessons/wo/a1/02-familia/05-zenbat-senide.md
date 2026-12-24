@@ -16,13 +16,13 @@ covers:
 exercises:
 - id: ex-zs-fb1
   type: fill-in-blank
-  prompt: Am naa ñaari rakk bu góor = Bi anaia ___.
+  prompt: Am naa ñaari rakk yu góor = Bi anaia ___.
   answers:
   - ditut
   explanation: '"Ditut" = "man, am naa (yu bare)" — mbindu "ukan" (am) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Naka lañu wax "ñett" ci euskera?
+  prompt: Naka lañuy waxe "ñett" ci euskera?
   options:
   - bat
   - bi
@@ -39,15 +39,15 @@ exercises:
   - eu: hiru
     es: ñett
   - eu: lau
-    es: ñent
+    es: ñeent
   - eu: bost
     es: juróom
   - eu: hamar
     es: fukk
   - eu: Zenbat senide zarete?
-    es: Ñaata rakk ngeen?
+    es: Ñaata ngeen, mag ak rakk?
   - eu: senide
-    es: rakk (góor walla jigéen)
+    es: mag walla rakk (góor walla jigéen)
   - eu: dut
     es: am naa (benn)
   - eu: ditut
@@ -60,7 +60,7 @@ exercises:
 
 Ngir wax ñaata nit njaboot am, lii lañu jëfandikoo:
 
-- **Zenbat senide zarete?** → "Ñaata rakk ngeen?" (laaj ci plireer (pluriel): rakk yépp, yow itam ci biir)
+- **Zenbat senide zarete?** → "Ñaata ngeen, mag ak rakk?" (laaj ci plireer (pluriel): mag yi ak rakk yi yépp, yow itam ci biir)
 - **Familia handi/txiki bat dut.** → "Am naa njaboot bu mag walla bu tuuti."
 
 ## Lim yi, 1 ba 10
@@ -83,16 +83,16 @@ Ngir wax ñaata nit njaboot am, lii lañu jëfandikoo:
 Fii, benn mbind bu njëkk ci jëf (verbe) **ukan** (am). Dinañu ko seet bu baax ci njàng yu ñëw:
 
 - **Anaia bat dut.** — Am naa benn rakk bu góor.
-- **Bi anaia ditut.** — Am naa ñaari rakk bu góor.
-- **Hiru seme ditut.** — Am naa ñetti doom ju góor.
+- **Bi anaia ditut.** — Am naa ñaari rakk yu góor.
+- **Hiru seme ditut.** — Am naa ñetti doom yu góor.
 - **Ez dut anaiarik.** — Amuma rakk bu góor. (mbindu negasooŋ (négation))
 
-> **dut** nga ko jëfandikoo bu li nga am di **benn yëf** walla benn tur (nom) ci siŋgileer (singulier). **ditut** nga ko jëfandikoo bu ñuy **yëf yu bare**. Ni xàjj bi ci "am naa benn téere" (siŋgileer) ak "am naa ay téere" (plireer).
+> **dut** ngay jëfandikoo bu li nga am di **benn yëf** walla benn tur (nom) ci siŋgileer (singulier). **ditut** ngay jëfandikoo bu doonee **yëf yu bare**. Ni xàjj bi ci "am naa benn téere" (siŋgileer) ak "am naa ay téere" (plireer).
 
 ## Kàddu yu ñuy faral ci wax sa bopp
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — Am naa njaboot bu mag: ñaari rakk bu góor ak benn rakk bu jigéen.
-- *Senide bakarra naiz.* — Maa nekk doom bu wéet.
+- *Familia handi bat dut: bi anaia eta arreba bat.* — Am naa njaboot bu mag: ñaari rakk yu góor ak benn rakk bu jigéen.
+- *Senide bakarra naiz.* — Man rekk la samay waajur am.
 - *Zure familia handia da?* — Sa njaboot mag na?
 
 ## At

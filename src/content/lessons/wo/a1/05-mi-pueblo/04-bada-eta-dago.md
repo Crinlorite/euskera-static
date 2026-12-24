@@ -30,7 +30,7 @@ exercises:
   - Nekkuma ci supermarse bi
   - Supermarse bi nekkul
   - Amul supermarse
-  - Maay dem supermarse bi
+  - Maa ngi dem supermarse bi
   answer: 2
   explanation: '"Ez dago + X-rik" = "amul X". Partitif -rik dees na ko jëfandikoo ak tur yu ñu xamul ñaata, ci negasooŋ.'
 - id: ex-bd-fb1
@@ -91,23 +91,23 @@ exercises:
     es: Fan la bar bi nekk?
 ---
 
-Euskera jëfandikoo na benn jëf, *egon*, ci ñaari xalaat yii: **am** ("ndax am na farmasi ci gox gi?") ak **nekk ci barab** ("farmasi bi nekk na ci mbedd Mayor"), waaye séddale na leen bu leer ci melu kàddu gi. War nañu koo denc bu gëna gaawe.
+Euskera jëfandikoo na benn jëf, *egon*, ci ñaari xalaat yii: **am** ("ndax am na farmasi ci gox gi?") ak **nekk ci barab** ("farmasi bi nekk na ci mbedd Mayor"), waaye séddale na leen bu leer ci melu kàddu gi. War nañu koo denc bu gën a gaawe.
 
 ## Am ak nekk
 
-| Xalaat | Melokaan ci euskera | Misaal |
+| Xalaat | Modeel ci euskera | Misaal |
 |---|---|---|
 | **Am** ("am na") | **bada(go)** + tur (nom) (ci partitif bu ñuy laaj; ak *bat* walla lim bu ñuy dëggal) | *Auzoan **badago** tabernarik?* — Ndax am na benn bar ci gox gi? |
 | **Nekk** (ci barab) | tur bu leer + barab + **dago** | *Taberna kalean **dago***. — Bar bi nekk na ci mbedd mi. |
 
-Bu ngay laaj ndax lenn **am** (du fan la nekk, waaye ndax am na), jëfandikool melokaan ak **bada(go)**.
+Bu ngay laaj ndax lenn **am** (du fan la nekk, waaye ndax am na), jëfandikool modeel ak **bada(go)**.
 
 ## Laaj bi: Ba al dago…?
 
 Ñaari anam yii dañu leen faral:
 
-- **Ba al dago + X-rik?** — anam bu njëkk (ak partikil (particule) bu laaj *al*).
-- **Bada(go) + X-rik?** — anam bu bés, ñakk *al*.
+- **Ba al dago + X-rik?** — anam bu estàndaar (ak partikil (particule) bu laaj *al*).
+- **Bada(go) + X-rik?** — anam bu bés, ñàkk *al*.
 
 Misaal:
 
@@ -141,7 +141,7 @@ Ngir wax **"amul"** danuy jëfandikoo partitif **`-rik`** ci tur bi:
 
 ## Bu xamoo ne am na — laaj fan la nekk
 
-Bu ñu waxee ne am na, liy doon mooy laaj **fan la nekk**, te fa ngay soppi jëm melokaanu njàng bi jiitu:
+Bu ñu waxee ne am na, liy doon mooy laaj **fan la nekk**, te fa ngay soppi jëm modeelu njàng bi jiitu:
 
 > — *Ba al dago kutxazain automatikorik herrian?* — Ndax am na kës-xaalis bu otomatik ci dëkk bi?
 >
@@ -165,4 +165,4 @@ Bu ñu waxee ne am na, liy doon mooy laaj **fan la nekk**, te fa ngay soppi jëm
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Ndimbal:** ngir *am* xalaatal "**ba**" (benn "waaw" bu takk ci jëf bi: *badago* = "waaw, am na") + dago/daude. Ngir *nekk* xalaatal *dago*/*daude* yu njëkk rekk. Te `-rik` dafay feeñ bu ñuy laaj ak bu ñuy bañ, saa su ne jëf bi ci siŋgileer (*Ba al dago tabernarik?*, *Ez dago tabernarik*); bu ñuy dëggal dees na jëfandikoo *bat* walla lim (*taberna bat badago*).
+> **Ndimbal:** ngir *am* xalaatal "**ba**" (benn "waaw" bu takk ci jëf bi: *badago* = "waaw, am na") + dago/daude. Ngir *nekk* xalaatal *dago*/*daude* rekk. Te `-rik` dafay feeñ bu ñuy laaj ak bu ñuy bañ, saa su ne jëf bi ci siŋgileer (*Ba al dago tabernarik?*, *Ez dago tabernarik*); bu ñuy dëggal dees na jëfandikoo *bat* walla lim (*taberna bat badago*).

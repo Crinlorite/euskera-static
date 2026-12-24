@@ -32,7 +32,7 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = nelaw naa ci awiyoŋ bi (pase). Yeneen yi: futir, lu doon, ak xalaat ci prezan.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Réer nanu tren bu dellu bi = itzulerako trena galdu ___.
+  prompt: Wuute nanu ak tren bu ñibbi bi = itzulerako trena galdu ___.
   answers:
   - genuen
   explanation: 'NOR-NORK ci pase, nun: **genuen**. Nettali bu faral a am ci bépp tukki bu doy waar.'
@@ -48,7 +48,7 @@ exercises:
   - eu: bidaia
     es: tukki bi
   - eu: oporrak
-    es: wàccu yi
+    es: wakaas yi
   - eu: iaz
     es: at ma weesu
   - eu: itzulera
@@ -64,7 +64,7 @@ exercises:
   - eu: galdu egin ginen
     es: réer nanu
   - eu: merezi izan zuen
-    es: doy na waar
+    es: jar na ko
   - eu: oroigarria
     es: suwenir bi
   - eu: paisaia ikusgarria
@@ -85,16 +85,16 @@ exercises:
   - eu: Zer moduz bidaia?
     es: Naka la tukki bi?
   - eu: Primeran, merezi izan zuen
-    es: Rafet na lool, doy na waar
+    es: Rafet na lool, jar na ko
   - eu: Hurrengoan zurekin!
     es: Beneen yoon, ak yow!
 ---
 
-Tëj bu unites bu tukki: dellu bi. Ndax tukki du jeex bu awiyoŋ wàccee — jeex na **bu nga ko nettalee**. Fii nga jëfandikoo LÉPP pase (passé) bu unites 02 ak kos bu bees bu njàng bii.
+Tëj bu unites bu tukki: dellu bi. Ndax tukki du jeex bu awiyoŋ wàccee — day jeex **bu nga ko nettalee**. Fii nga jëfandikoo LÉPP pase (passé) bu unites 02 ak kos bu bees bu njàng bii.
 
 ## Laaj yi ñuy la laaj
 
-> ***Zer moduz** oporrak?* — Naka la wàccu yi?
+> ***Zer moduz** oporrak?* — Naka la wakaas yi?
 >
 > ***Nora joan zineten**?* — Fan ngeen demoon?
 >
@@ -102,9 +102,9 @@ Tëj bu unites bu tukki: dellu bi. Ndax tukki du jeex bu awiyoŋ wàccee — jee
 >
 > ***Zer ikusi zenuten**?* — Lan ngeen gis?
 >
-> ***Eguraldi ona** egin zuen?* — Jawwu bu baax amoon na?
+> ***Eguraldi ona** egin zuen?* — Ndax jawwu ji neexoon na?
 
-## Nettali bi: melokaan bu dox
+## Nettali bi: anam bu dox
 
 **Kañ + fan + lan ngeen def + benn nettali + jeexital bi.**
 
@@ -117,10 +117,10 @@ Xoolal jaxase jamono yi, nga ko moom: *joan ginen* (bu benn jamono) + *jaisten g
 | Wolof | Euskera |
 |---|---|
 | Am nanu jamono bu rafet lool | *Primeran pasatu genuen* |
-| Doy na waar | *Merezi izan zuen* |
+| Jar na ko | *Merezi izan zuen* |
 | Dinanu dellu, wóor na | *Itzuliko gara, seguru* |
-| Neexuma ko dara | *Ez zitzaidan batere gustatu* |
-| Nit yu bare lool | *Jende gehiegi* |
+| Neexu ma dara | *Ez zitzaidan batere gustatu* |
+| Nit ñu bare torop | *Jende gehiegi* |
 | Beneen yoon, ak yow | *Hurrengoan, zurekin* |
 
 ## Nettali bu musiba (saa su ne mu am ndam)

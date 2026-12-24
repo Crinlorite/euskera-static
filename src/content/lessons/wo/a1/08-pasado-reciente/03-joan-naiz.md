@@ -21,27 +21,27 @@ exercises:
   - Dinaa ñëw kër
   - Maa ngi ci kër
   answer: 1
-  explanation: '"Joan" + "naiz" ñakk -tzen mooy marku pase bu jege: "dem naa". Jëme bi am na -ra: *etxera* (jëm kër).'
+  explanation: '"Joan" + "naiz" ñàkk -tzen mooy marku pase bu jege: "dem naa". Jëme bi am na -ra: *etxera* (jëm kër).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Lutax "joan" di jëfandikoo jëf ju taxaw naiz, du dut?
   options:
   - Ndax J lay tàmbali
   - Ndax jëf bu amul obje la
-  - Ndax jëf bu juum la
+  - Ndax jëf bu toppul yoon la
   - Ndax ci konjugesooŋ bu njëkk la
   answer: 1
   explanation: Jëf yi amul obje (dem, ñëw, yewwu...) ànd nañu ak izan (naiz/zara/da). Yi am obje ànd nañu ak ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Bëgg nga wax "Maialen yàgg na ñëw". Naka ngay ko wax?
+  prompt: Bëgg nga wax "Maialen yeex na ñëw". Naka nga koy waxe?
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
   - Maialen berandu etorri du
   - Maialenek berandu etorri da
   answer: 1
-  explanation: '*Etorri* (ñëw) jëf bu amul obje la: ànd na ak *izan*. "Moom" → *da*. Amul -k ci sije bi. Njariñ: *Maialen berandu etorri da*.'
+  explanation: '*Etorri* (ñëw) jëf bu amul obje la: ànd na ak *izan*. "Moom" → *da*. Amul -k ci sije bi. Li ci génn: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
   prompt: Yàgg naa yewwu = Berandu esnatu ___.
@@ -53,7 +53,7 @@ exercises:
   prompt: Dem nañu sinemaa = Zinera joan ___.
   answers:
   - dira
-  explanation: '"Joan" ànd na ak izan; "ñoom" → *dira*. Njariñ: *haiek zinera joan dira*.'
+  explanation: '"Joan" ànd na ak izan; "ñoom" → *dira*. Li ci génn: *haiek zinera joan dira*.'
 - id: ex-03-jn-fc
   type: flashcards
   cards:
@@ -108,7 +108,7 @@ Lii mooy **yos bu njëkk** ci euskera, te jafe-jafe bu mag ci unites bii:
 
 > **Mbóot:** bu mën nga laaj «lan?» gannaaw jëf bi (lan laa lekk? lan laa gis?), jëf bu am obje la, te ànd na ak *dut*. Bu mënul («lan laa dem?» du dox), jëf bu amul obje la, te ànd na ak *naiz*. Moytul: jëf yi ñu def ak *egin* (*lan egin*, *lo egin*, *hitz egin*) ànd nañu ak *dut*, doonte ci wolof «lan?» du dox: *lan egin dut*, *lo egin dut*.
 
-## Jëf yu amul obje yu njëkk
+## Jëf yu amul obje yu ñu miin
 
 | Partizipioa | Man (def naa…) | Wolof |
 |---|---|---|
@@ -149,7 +149,7 @@ Ak *joan* (dem):
 
 > Wuutu-tur yii **amul -k** (NOR lañu, du NORK): *ni*, du *nik*; *Maialen*, du *Maialenek*. Ci melo bii tur yi dem nañu ni ñu nekk: *Egoitz etorri da* (Egoitz ñëw na), *Maialen joan da* (Maialen dem na).
 
-## Konparatif (comparatif) ci wetu wet
+## Méngale, wet ak wet
 
 | Amul obje (NAIZ) | Am obje (DUT) |
 |---|---|
@@ -158,11 +158,11 @@ Ak *joan* (dem):
 | *esnatu naiz* (yewwu naa) | *esnatu dut umea* (yewwal naa xale bi) |
 | *jaiki naiz* (jóg naa) | *jaso dut* (jël naa) |
 
-> Ñenn ci jëf yi mën nañu amul obje **walla** am obje, ni jamono bi: *esnatzen naiz* = damay yewwu; *umea esnatu dut* = yewwal naa xale bi. Ci A1, tënku ci ñaari yi gëna faral.
+> Ñenn ci jëf yi mën nañu amul obje **walla** am obje, ni jamono bi: *esnatzen naiz* = damay yewwu; *umea esnatu dut* = yewwal naa xale bi. Ci A1, tënku ci ñaari yi gën a bare.
 
-## Kàddu yu faral
+## Kàddu yu bare
 
-- *Goizeko zazpietan esnatu naiz.* — Yewwu naa ci juróom-ñaar ci suba.
+- *Goizeko zazpietan esnatu naiz.* — Yewwu naa ci juróom-ñaari waxtu ci suba.
 - *Lanera autobusez joan naiz.* — Dem naa liggéey ci bus.
 - *Etxera oinez etorri naiz.* — Ñëw naa kër ci tànk.
 - *Egoitz berandu jaiki da gaur.* — Egoitz yàgg na jóg téy.

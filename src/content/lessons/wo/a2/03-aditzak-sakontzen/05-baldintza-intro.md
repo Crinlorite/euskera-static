@@ -19,17 +19,17 @@ exercises:
     - "Bu ma nekk"
     - "Nekkuma"
   answer: 2
-  explanation: "*Ba-* bu taq ci jëf bi, bu kontek bi baaxee, mooy ubbi kondisyon: *banaiz* = \"bu ma nekk\". Beneen jëf ci *ba-* (dëggal bu metti \"waaw, ma nekk\") feeñ na ci yeneen kontek."
+  explanation: "*Ba-* bu taq ci jëf bi, bu kontek bi baaxee, mooy ubbi kondisyon: *banaiz* = \"bu ma nekk\". Beneen anamu jëfandikoo *ba-* (dëggal bu metti \"waaw, ma nekk\") feeñ na ci yeneen kontek."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" maanaam mooy…'
   options:
   - Am naa xaalis bu bare, jënd naa kër
   - Dinaa am xaalis bu bare, dinaa jënd kër
-  - Su ma amoon xaalis bu bare, dinaa jënd kër
+  - Su ma amoon xaalis bu bare, kon dinaa jënd kër
   - Bu ma amoon xaalis bu bare, jënd naa kër
   answer: 2
-  explanation: 'Kondisyonel bu du dëgg: *banu* (bu ma ko amoon) + *erosiko nuke* (dinaa jënd).'
+  explanation: 'Kondisyonel bu du dëgg: *banu* (bu ma ko amoon) + *erosiko nuke* (kon dinaa jënd).'
 - id: ex-a2-ad5-fb1
   type: fill-in-blank
   prompt: Su tawée ëllëg, duma dem = Bihar euria egiten ___, ez naiz joango.
@@ -58,13 +58,13 @@ exercises:
   - eu: balitz
     es: bu mu doon
   - eu: izango nintzateke
-    es: dinaa nekk (man)
+    es: kon dinaa nekk (man)
   - eu: erosiko nuke
-    es: dinaa jënd (man)
+    es: kon dinaa jënd (man)
   - eu: joango ginateke
-    es: dinanu dem
+    es: kon dinanu dem
   - eu: lukete
-    es: dinañu am
+    es: kon dinañu am
 - id: ex-a2-ad5-mp
   type: match-pairs
   pairs:
@@ -73,19 +73,19 @@ exercises:
   - eu: Astia banu
     es: Su ma amoon waxtu
   - eu: Erosiko nuke
-    es: Dinaa ko jënd
+    es: Kon dinaa ko jënd
   - eu: Joango nintzateke
-    es: Dinaa dem
+    es: Kon dinaa dem
   - eu: Aberatsa banintz
     es: Su ma doon rikk
   - eu: Edukiko bagenu
     es: Su nu amoon
 ---
 
-**Kondisyonel** (conditionnel) (*baldintza*) ci euskera am na ay melo yu bare. Ci A2, nu toog ci **ñaar yi gëna jariñ**:
+**Kondisyonel** (conditionnel) (*baldintza*) ci euskera am na ay melo yu bare. Ci A2, nu toog ci **ñaar yi gën a jariñ**:
 
 1. **Kondisyon bu dëgg (futir bu mën a ñëw):** *bu tawée ëllëg, duma dem*.
-2. **Kondisyon bu du dëgg (xalaat):** *bu ma amoon xaalis, dinaa jënd kër*.
+2. **Kondisyon bu du dëgg (xalaat):** *bu ma amoon xaalis, kon dinaa jënd kër*.
 
 Njàng bii ab **ubbi** la: doy na nga xam melo yi te wax ay kàddu yu yomb. Unites B1 moo koy xóot.
 
@@ -100,7 +100,7 @@ Ngir xalaat ci **futir (futur) bu mën a ñëw** walla prezan (présent), eusker
 | Bu tawée, duma dem | *Euria egiten **badu**, ez naiz joango* |
 | Bu nga am waxtu, ñëwël | *Astia **baduzu**, etorri* |
 | Bu nga bëgg, woo ma | *Nahi **baduzu**, deitu niri* |
-| Bu ma doon rikk benn bés… | *Aberatsa **banaiz** noizbait...* |
+| Bu ma nekkee rikk benn bés… | *Aberatsa **banaiz** noizbait...* |
 
 ### Melo ak *ba-* (prezan)
 
@@ -141,45 +141,45 @@ Ngir xalaat yu du dëgg walla yu mënul a ñëw ("bu ma doon…", "bu ma amoon�
 | guk | **bagenu** | bu nu ko amoon |
 | haiek | **balute** | bu ñu ko amoon |
 
-> **Dencal ba jëm juróom-benn yii**: *banintz, balitz, banu, balu, bagenu, balute*. Ñoo feeñ ci bépp kàddu bu kondisyon bu du dëgg.
+> **Jëkkal mokkal juróom-benn yii**: *banintz, balitz, banu, balu, bagenu, balute*. Ñoo feeñ ci bépp kàddu bu kondisyon bu du dëgg.
 
 ## Li topp: *-ko/-go + nuke / nintzateke*
 
-"dinaa jënd / dinaa dem / dinaa nekk" sos nañu ko ak **-ko/-go** (màndarga mu futir mi) + jëf ju taxaw bu wuute:
+"kon dinaa jënd / kon dinaa dem / kon dinaa nekk" sos nañu ko ak **-ko/-go** (màndarga mu futir mi) + jëf ju taxaw bu wuute:
 
 ### NOR-NORK kondisyonel ("man, ko + -na")
 
 | Wuutu-tur | Melo | Wolof |
 |---|---|---|
-| nik | **nuke** | man, dinaa ko |
-| zuk | **zenuke** | yow, dinga ko |
-| hark | **luke** | moom, dina ko |
-| guk | **genuke** | nun, dinanu ko |
-| haiek | **lukete** | ñoom, dinañu ko |
+| nik | **nuke** | man, kon dinaa ko |
+| zuk | **zenuke** | yow, kon dinga ko |
+| hark | **luke** | moom, kon dina ko |
+| guk | **genuke** | nun, kon dinanu ko |
+| haiek | **lukete** | ñoom, kon dinañu ko |
 
-### NOR kondisyonel ("man, dinaa", jëf bu amul obje)
+### NOR kondisyonel ("man, kon dinaa", jëf bu amul obje)
 
 | Wuutu-tur | Melo | Wolof |
 |---|---|---|
-| ni | **nintzateke** | man, dinaa |
-| zu | **zinateke** | yow, dinga |
-| hura | **litzateke** | moom, dina / dina nekk |
-| gu | **ginateke** | nun, dinanu |
-| haiek | **lirateke** | ñoom, dinañu |
+| ni | **nintzateke** | man, kon dinaa |
+| zu | **zinateke** | yow, kon dinga |
+| hura | **litzateke** | moom, kon dina / kon dina nekk |
+| gu | **ginateke** | nun, kon dinanu |
+| haiek | **lirateke** | ñoom, kon dinañu |
 
 ## Kàddu bu misaal
 
 > **baldintza + ondorioa**
 
-> *Diru asko **banu**, etxe bat **erosiko nuke**.* — Bu ma amoon xaalis bu bare, dinaa jënd kër.
+> *Diru asko **banu**, etxe bat **erosiko nuke**.* — Bu ma amoon xaalis bu bare, kon dinaa jënd kër.
 >
-> *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Bu ma dëkk ci réew bu bees, dinaa jàng beneen làkk.
+> *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Bu ma dëkkoon ci réew bu bees, kon dinaa jàng beneen làkk.
 >
-> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Bu Anboto fi nekkoon, dinanu dal.
+> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Bu Anboto fi nekkoon, kon dinanu dal.
 >
-> *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — Bu ñu doon ay rikk, dinañu wër àddina sépp.
+> *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — Bu ñu doon ay rikk, kon dinañu wër àddina sépp.
 
-## Xool ñaari xeet yi
+## Méngale ñaari xeet yi
 
 | Xeet | "bu" | "kon" |
 |---|---|---|
@@ -189,7 +189,7 @@ Ngir xalaat yu du dëgg walla yu mënul a ñëw ("bu ma doon…", "bu ma amoon�
 ## Misaal yu wuute
 
 - **Dëgg:** *Astia **baduzu**, lagunduko **dizut**.* — Bu nga am waxtu, dinaa la dimbali.
-- **Du dëgg:** *Astia **bazenu**, lagunduko **zenidake**.* — Bu nga amoon waxtu, dinga ma dimbali.
+- **Du dëgg:** *Astia **bazenu**, lagunduko **zenidake**.* — Bu nga amoon waxtu, kon dinga ma dimbali.
 
 ## Kàddu yu jóg yu jariñ lool
 
@@ -198,8 +198,8 @@ Ngir xalaat yu du dëgg walla yu mënul a ñëw ("bu ma doon…", "bu ma amoon�
 | Bëgg nga…? | *Nahi **zenuke**…?* |
 | Bëgg naa… | *Gustatuko **litzaidake**…* |
 | Rafet na… | *Polita **litzateke**…* |
-| Dinaa dem ak cofeel | *Gustura **joango nintzateke*** |
-| Dinaa ko xalaat | *Pentsatuko **nuke*** |
+| Kon dinaa dem ak cofeel | *Gustura **joango nintzateke*** |
+| Kon dinaa ko xalaat | *Pentsatuko **nuke*** |
 
 ## Waxtaan bu gàtt
 
@@ -209,4 +209,4 @@ Ngir xalaat yu du dëgg walla yu mënul a ñëw ("bu ma doon…", "bu ma amoon�
 >
 > *— Lasai. Bihar **etortzen bazara**, sarrera bat **erosiko dizut**.*
 
-> **Kàddu ci njàng:** *baldintza* mooy benn barab bu A2 ubbi bunt B1. Ci A2 bu njëkk, doy na **nga xam ko** te wax ay kàddu yu yomb yu mel ni *banintz... -ko nuke*. Konjugesooŋ (conjugaison) bu kondisyonel bépp, ci B1 lañu ko jàng.
+> **Kàddu ci njàng:** *baldintza* mooy benn barab bu A2 ubbi bunt B1. Ci A2 bu ofisel, doy na **nga xam ko** te wax ay kàddu yu yomb yu mel ni *banintz... -ko nuke*. Konjugesooŋ (conjugaison) bu kondisyonel bépp, ci B1 lañu ko jàng.

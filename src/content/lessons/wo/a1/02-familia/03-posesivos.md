@@ -18,7 +18,7 @@ exercises:
   - eu: zure
     es: sa
   - eu: bere
-    es: bu moom
+    es: "-am (moom)"
   - eu: gure
     es: sunu
   - eu: zuen
@@ -33,7 +33,7 @@ exercises:
   - Nire
 - id: ex-pos-mc1
   type: multiple-choice
-  prompt: Naka nga wax "sunu kër" ci euskera?
+  prompt: Naka lañuy waxe "sunu kër" ci euskera?
   options:
   - nire etxea
   - zure etxea
@@ -43,15 +43,15 @@ exercises:
   explanation: '"Gure" mooy moomeelu "nun".'
 ---
 
-Moomeel yi ci euskera, nga teg leen **ci kanam tur bi** (nom), ni ci wolof. Soppeekuñu ci góor walla jigéen bu li ñu moom (amul "bu góor" ak "bu jigéen", *nire* rekk).
+Moomeel yi ci euskera, nga teg leen **ci kanam tur bi** (nom), ni ci wolof. Soppeekuwuñu ci góor walla jigéen bu li ñu moom (amul "bu góor" ak "bu jigéen", *nire* rekk).
 
-## Taabal bu mat
+## Tablo bu mat
 
 | Persona | Moomeel | Misaal | Wolof |
 |---|---|---|---|
 | ni | **nire** | nire ama | sama yaay |
 | zu | **zure** | zure aita | sa baay |
-| hura | **bere** | bere arreba | rakkam bu jigéen (bu góor) |
+| hura | **bere** | bere arreba | rakkam bu jigéen (rakku góor) |
 | gu | **gure** | gure etxea | sunu kër |
 | zuek | **zuen** | zuen lagunak | seen xarit yi |
 | haiek | **beren** | beren autoa | seen wotoor (ñoom) |
@@ -62,7 +62,7 @@ Moomeel yi ci euskera, nga teg leen **ci kanam tur bi** (nom), ni ci wolof. Sopp
 
 Boole li nga jàng ngir wax sa njaboot:
 
-- *Nire aita Mattin da.* — Sama baay moo nekk Mattin.
+- *Nire aita Mattin da.* — Sama baay mooy Mattin.
 - *Zure ama nongoa da?* — Fan la sa yaay jóge?
-- *Bere arreba Donostiakoa da.* — Rakkam bu jigéen moo nekk jóge Donostia.
+- *Bere arreba Donostiakoa da.* — Rakkam bu jigéen Donostia la jóge.
 - *Gure aitona-amonak Bilbon bizi dira.* — Sunu maam yi dëkk nañu ci Bilbao.

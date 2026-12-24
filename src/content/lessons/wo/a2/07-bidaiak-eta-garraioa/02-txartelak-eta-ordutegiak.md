@@ -19,7 +19,7 @@ exercises:
   - Bi joaneko txartel
   - Txartel gabe
   answer: 1
-  explanation: '*Joan-etorria* = dem ak dellu (ci baat yi «dem-ñëw»). *Joaneko txartela* dem rekk la.'
+  explanation: '*Joan-etorria* = dem ak dellu (baat ak baat «dem-ñëw»). *Joaneko txartela* dem rekk la.'
 - id: ex-a2-bi2-mc2
   type: multiple-choice
   prompt: '"Zenbat balio du Bilborako txartelak?" di laaj…'
@@ -65,7 +65,7 @@ exercises:
   - eu: nasa
     es: ke bi
   - eu: leihatila
-    es: gise / fenetër
+    es: gise
   - eu: makina
     es: masin bu jaay (tike)
   - eu: zenbat balio du?
@@ -99,7 +99,7 @@ exercises:
     es: Àgg nanu ci waxtu
 ---
 
-Are bu ñaareel: **jënd tike te bul réer tren bi**. Fii nga jëfandikoo ñaari jumtukaay yu A1 — *zenbat balio du?* (njëg) ak waxtu yi — te nga teg leen di liggéey ci gise bi.
+Are bu ñaareel: **jënd tike te bu la tren bi raw**. Fii nga jëfandikoo ñaari jumtukaay yu A1 — *zenbat balio du?* (njëg) ak waxtu yi — te nga teg leen di liggéey ci gise bi.
 
 ## Ci gise bi
 
@@ -108,7 +108,7 @@ Are bu ñaareel: **jënd tike te bul réer tren bi**. Fii nga jëfandikoo ñaari
 | Tike bi | *txartela* |
 | Dem rekk | *joaneko txartela* |
 | Dem ak dellu | *joan-etorria* |
-| Gise / fenetër | *leihatila* |
+| Gise | *leihatila* |
 | Masin bu jaay | *makina* |
 | Waxtu yi | *ordutegia* |
 | Ke bi | *nasa* |
@@ -117,7 +117,7 @@ Are bu ñaareel: **jënd tike te bul réer tren bi**. Fii nga jëfandikoo ñaari
 >
 > *— **Zenbat balio du**?* — Ñaata la njëg?
 >
-> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 euro. Tren bi dina génn ci ke 2, ci fukk ak ñeenteel.
+> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 euro. Tren bi dina génn ci ke 2, ci fukki waxtu ak fukki minit ak juróom.
 
 ## Laaj yi ci waxtu
 
@@ -127,7 +127,7 @@ Are bu ñaareel: **jënd tike te bul réer tren bi**. Fii nga jëfandikoo ñaari
 >
 > ***Zenbat denbora** behar da Iruñera?* — Ñaata waxtu la jëm Pamplona?
 >
-> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Bus bu mujj bi génn na ci fukk ak benn ci guddi.
+> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Bus bu mujj bi dafay génn ci fukk ak benn waxtu ci guddi.
 
 ## Yeex ak ci waxtu
 
@@ -135,12 +135,12 @@ Are bu ñaareel: **jënd tike te bul réer tren bi**. Fii nga jëfandikoo ñaari
 |---|---|
 | Dafa yeex ci waxtu | *berandu dabil* |
 | Àgg na ci waxtu | *garaiz iritsi da* |
-| Neenal na | *bertan behera geratu da* |
+| Neenal nañu ko | *bertan behera geratu da* |
 | Girew am na | *greba dago* |
 
-> *Trena **hamar minutu berandu** dabil.* — Tren bi yeex na fukk minit.
+> *Trena **hamar minutu berandu** dabil.* — Tren bi yeex na fukki minit.
 >
-> *Gaur **greba dago**; autobus gutxiago daude.* — Téy girew am na; bus yu néew a ngi fi.
+> *Gaur **greba dago**; autobus gutxiago daude.* — Téy girew am na; bus yi dañoo gën a néew.
 
 ## Waxtaan: ñu gaaw ci gaar gi
 

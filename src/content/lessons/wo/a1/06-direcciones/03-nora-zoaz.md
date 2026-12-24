@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nz-mc1
   type: multiple-choice
-  prompt: Naka ñu waxe "Maay dem Bilbao"?
+  prompt: Naka ñu waxe "Maa ngi dem Bilbao"?
   options:
   - Bilbon noa
   - Bilbora noa
@@ -24,13 +24,13 @@ exercises:
   explanation: '"Bilbo" + sufiks -ra (kas NORA) = "Bilbora", "jëm Bilbao".'
 - id: ex-nz-fb1
   type: fill-in-blank
-  prompt: Maay dem kër = Etxe___ noa.
+  prompt: Maa ngi dem kër = Etxe___ noa.
   answers:
   - ra
   explanation: '"Etxe" + ra = "etxera" (jëm kër). Sufiks -ra mooy kas NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
-  prompt: Maay dem Madrid = Madril___ noa.
+  prompt: Maa ngi dem Madrid = Madril___ noa.
   answers:
   - era
   explanation: 'Gannaaw konsonan, sufiks bi duggal na -e-: "Madril" → "Madrilera".'
@@ -46,7 +46,7 @@ exercises:
   explanation: '"Eskola" + ra (kas NORA) = "eskolara" (jëm ekol bi); "doa" = "mu ngi dem".'
 - id: ex-nz-fb3
   type: fill-in-blank
-  prompt: Nooy dem parkk bi = Parke___ goaz.
+  prompt: Nu ngi dem parkk bi = Parke___ goaz.
   answers:
   - ra
 - id: ex-nz-mc3
@@ -102,51 +102,51 @@ exercises:
   - eu: Nora zoaz?
     es: Fan ngay dem?
   - eu: Etxera noa
-    es: Maay dem kër
+    es: Maa ngi dem kër
   - eu: Eskolara noa
-    es: Maay dem ekol
+    es: Maa ngi dem ekol
   - eu: Zertara zoaz?
     es: Ngir lan ngay dem?
   - eu: Erostera
     es: Ngir jënd
 ---
 
-**Kas (cas) NORA** (ñu koy woowe itam alatif, allatif) dafay firndeel **jëm** bu dox: fan ngay dem. Ci wolof, dañu koy tekki ak "jëm" ("maay dem *jëm* kër", "*jëm* Bilbao", "*jëm* parkk bi").
+**Kas (cas) NORA** (ñu koy woowe itam alatif, allatif) dafay firndeel **jëm** bu dox: fan ngay dem. Ci wolof, dañu koy tekki ak "jëm" ("maa ngi dem *jëm* kër", "*jëm* Bilbao", "*jëm* parkk bi").
 
 ## Laaj bi: Nora?
 
 | Laaj | Wolof |
 |---|---|
 | ***Nora* zoaz?** | Fan ngay dem? |
-| ***Nora* doa?** | Fan la dem? |
+| ***Nora* doa?** | Fan lay dem? |
 | ***Nora* goaz?** | Fan lanu dem? |
 | ***Nora* doaz?** | Fan lañu dem? |
 
 ## Sufiks (suffixe) bi: -ra
 
-Ngir tontu, danuy yokk **`-ra`** ci barab bu jëm. Melokaan bi soppeeku na ci mujju baat bi:
+Ngir tontu, danuy yokk **`-ra`** ci barab bi ñuy jëm. Modeel bi soppeeku na ci mujju baat bi:
 
-| Mujju barab | Melokaan | Misaal |
+| Mujju barab | Modeel | Misaal |
 |---|---|---|
 | -a (bu bokk ci baat bi, *eskola*) | + ra | eskola → **eskolara** |
 | Vokàl (voyelle) bu amul -a ci mujj (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
 | Konsonan (consonne) (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
 
-## Taabal misaal
+## Tablo misaal
 
-| Barab | Anam -ra | Kàddu bu mel |
+| Barab | Anam -ra | Misaalu kàddu |
 |---|---|---|
-| etxe (kër) | **etxera** | *Etxera noa.* — Maay dem kër. |
-| eskola | **eskolara** | *Eskolara doaz.* — Ñuy dem ekol bi. |
-| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Nooy dem euskaltegi bi. |
+| etxe (kër) | **etxera** | *Etxera noa.* — Maa ngi dem kër. |
+| eskola | **eskolara** | *Eskolara doaz.* — Ñu ngi dem ekol bi. |
+| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Nu ngi dem euskaltegi bi. |
 | taberna | **tabernara** | *Tabernara zoaz?* — Ndax ngay dem bar bi? |
 | lan (liggéey) | **lanera** | *Lanera nator.* — Maay ñëw liggéey. (noonu itam -era gannaaw konsonan) |
 | Bilbo | **Bilbora** | *Bilbora doa.* — Mu ngi dem Bilbao. |
-| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Nooy dem Donostia ci wikën bi. |
-| Madril | **Madrilera** | *Madrilera doaz.* — Ñuy dem Madrid. |
-| mendi (tund) | **mendira** | *Mendira goaz larunbatean.* — Nooy dem tund bi ci gaawu. |
+| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Nu ngi dem Donostia ci wikën bi. |
+| Madril | **Madrilera** | *Madrilera doaz.* — Ñu ngi dem Madrid. |
+| mendi (tund) | **mendira** | *Mendira goaz larunbatean.* — Nu ngi dem tund bi ci gaawu. |
 
-> **Ndimbal bu ndaw:** *non* → *nora* topp nañu benn melokaan ni *kale-an* → *kale-ra*. Bu xamoo def *Bilbon* (ci Bilbao), xam nga def *Bilbora* (jëm Bilbao): soppi *-n* ci *-ra*. Bu xamoo def *Madrilen*, xam nga def *Madrilera*. Moytul *Iruñea*: *-a* bu muj gi artikul la, te daanu na ci kanam *-ra*: *Iruñean*, waaye *Iruñera*.
+> **Ndimbal bu ndaw:** *non* → *nora* topp nañu benn modeel ni *kale-an* → *kale-ra*. Bu xamoo def *Bilbon* (ci Bilbao), xam nga def *Bilbora* (jëm Bilbao): soppi *-n* ci *-ra*. Bu xamoo def *Madrilen*, xam nga def *Madrilera*. Moytul *Iruñea*: *-a* bu muj gi artikul la, te daanu na ci kanam *-ra*: *Iruñean*, waaye *Iruñera*.
 
 ## Zertara? — "Ngir lan?"
 
@@ -159,21 +159,21 @@ Ngir laaj **lan** ngay def (ngir lan), dees na wax **Zertara zoaz?** te dees na 
 | *Zertara goaz mendira?* | *Ibiltzera.* — Ngir dox. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Ngir féey. |
 
-> **Melokaan:** *(reen bu jëf bi: partisip bi amul -i, -tu walla -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ci wolof, li ko yamal mooy "ngir" + jëf bi.
+> **Modeel:** *(reen bu jëf bi: partisip bi amul -i, -tu walla -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ci wolof, li ko yamal mooy "ngir" + jëf bi.
 
 ## Waxtaan bu ndaw
 
 > — *Nora zoaz, Maialen?* — Fan ngay dem, Maialen?
 >
-> — *Euskaltegira noa.* — Maay dem euskaltegi bi.
+> — *Euskaltegira noa.* — Maa ngi dem euskaltegi bi.
 >
 > — *Eta zertara?* — Te ngir lan?
 >
 > — *Klasera, noski! Euskara ikastera.* — Jëm kilaas, moos. Ngir jàng euskera.
 >
-> — *Eta gero?* — Te gannaaw?
+> — *Eta gero?* — Te gannaaw loolu?
 >
-> — *Tabernara goaz lagunekin pote bat hartzera.* — Nooy dem bar bi ak xarit yi, ngir naan lenn.
+> — *Tabernara goaz lagunekin pote bat hartzera.* — Nu ngi dem bar bi ak xarit yi, ngir naan lenn.
 
 ## Abverb yu jëm
 
@@ -186,6 +186,6 @@ Wonekat yi itam am nañu seen anam NORA:
 | han | **hara** | jëm fa |
 
 - **Hona zatoz?** — Ndax ngay ñëw fii?
-- **Hara doaz.** — Ñuy jëm fa.
+- **Hara doaz.** — Ñu ngi jëm fa.
 
-> **Fàttali bu am solo:** nit ñu bare dañuy jaxasoo ci njël bi: *etxean* (ci kër) ≠ *etxera* (jëm kër) ≠ *etxetik* (jóge kër, njàng 04). Ñett ñi niroo nañu ndax ñoom ñépp wax nañu "kër", waaye xibaar yi wuute nañu lool. Tegal ci sa xel: **NON = -an (nekk)**, **NORA = -ra (dem)**, **NONDIK = -tik (ñëw, njàng 4)**.
+> **Fàttali bu am solo:** nit ñu bare dañuy jaxasoo ci ndoorte li: *etxean* (ci kër) ≠ *etxera* (jëm kër) ≠ *etxetik* (jóge kër, njàng 04). Ñett ñi niroo nañu ndax ñoom ñépp wax nañu "kër", waaye xibaar yi wuute nañu lool. Tegal ci sa xel: **NON = -an (nekk)**, **NORA = -ra (dem)**, **NONDIK = -tik (ñëw, njàng 4)**.

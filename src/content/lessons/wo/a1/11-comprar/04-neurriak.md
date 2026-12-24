@@ -20,7 +20,7 @@ exercises:
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'Ci euskera lim bi **ci kanam** la, te jum bi amul artikul: *kilo bat sagar*.'
+  explanation: 'Ci euskera lim bi **ci kanam** la, te njaay mi amul artikul: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
   prompt: '"Fukk ak ñaari nen" dees na ko wax…'
@@ -30,20 +30,20 @@ exercises:
   - Dozena bat arrautza
   - Dozena arrautzak
   answer: 2
-  explanation: '"*Dozena bat*" dafay topp melokaan bu *kilo bat*: lim + jum bu amul artikul.'
+  explanation: '"*Dozena bat*" dafay topp modeel bu *kilo bat*: lim + njaay mu amul artikul.'
 - id: ex-neur-fb1
   type: fill-in-blank
   prompt: '"Genn-wàll kilo tamaate" = kilo ___ tomate.'
   answers:
   - erdi
-  explanation: '*Kilo erdi* — "genn-wàll kilo". *Erdi* (digg) dafay topp unites bi, du ko jiitu.'
+  explanation: '*Kilo erdi* — "genn-wàll kilo". *Erdi* (genn-wàll) dafay topp unites bi, du ko jiitu.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Yeneen" ci euskera (ngir laaj tuuti yeneen ci bitik) = ___.'
+  prompt: '"Lu ëpp" ci euskera (ngir laaj ñu yokkal la tuuti ci bitik) = ___.'
   answers:
   - gehiago
   - Gehiago
-  explanation: '*Gehiago* (yeneen) ak *gutxiago* (lu néew) ñooy ñaari konparatif yu njëkk ngir natt lim.'
+  explanation: '*Gehiago* (lu ëpp) ak *gutxiago* (lu gën a néew) ñooy ñaari konparatif yu ñu miin ngir natt lim.'
 - id: ex-neur-fc
   type: flashcards
   cards:
@@ -64,24 +64,24 @@ exercises:
   - eu: pakete bat
     es: benn paake
   - eu: botila bat
-    es: benn butëy
+    es: benn butéel
   - eu: lata bat
     es: benn bwat
   - eu: gehiago
-    es: yeneen
+    es: lu ëpp
   - eu: gutxiago
-    es: lu néew
+    es: lu gën a néew
   - eu: pixka bat
     es: tuuti
   - eu: nahikoa
     es: doy na
 ---
 
-Xam laaj lim bu wóor mooy wuute gi ci diggante "benn pom" ak "benn kilo pom". Melokaan bi ci euskera dafa dëpp, te benn rekk la.
+Xam laaj lim bu wóor mooy wuute gi ci diggante "benn pom" ak "benn kilo pom". Modeel bi ci euskera dafa dëpp, te benn rekk la.
 
-## Melokaan bu njëkk
+## Modeel bu ñu miin
 
-> **LIM + JUM (amul artikul)**
+> **LIM + NJAAY (amul artikul)**
 
 | Euskera | Wolof |
 |---|---|
@@ -93,12 +93,12 @@ Xam laaj lim bu wóor mooy wuute gi ci diggante "benn pom" ak "benn kilo pom". M
 | *litro erdi esne* | genn-wàll litir meew |
 | *dozena bat arrautza* | fukk ak ñaari nen |
 | *pakete bat makarroi* | benn paake makaroni |
-| *botila bat ardo* | benn butëy sàngara |
+| *botila bat ardo* | benn butéel biiñ |
 | *lata bat tomate* | benn bwat tamaate |
 
-> **Moytu:** jum bi **amul artikul** (*sagar*, du *sagarra*). Lii dañu koo jàng ci jëfandikoo.
+> **Moytu:** njaay mi **amul artikul** (*sagar*, du *sagarra*). Lii dañu koo jàng ci jëfandikoo.
 
-## Lim bi ci kanam, jum bi ci gannaaw
+## Lim bi ci kanam, njaay mi ci gannaaw
 
 Tëral bi am na solo:
 
@@ -109,23 +109,23 @@ Tëral bi am na solo:
 
 | Euskera | Wolof |
 |---|---|
-| *gehiago* | yeneen |
-| *gutxiago* | lu néew |
+| *gehiago* | lu ëpp |
+| *gutxiago* | lu gën a néew |
 | *pixka bat* | tuuti |
 | *asko* | lu bare |
 | *gutxi* | lu tuuti |
 | *nahikoa* | doy na |
 
-Misaal yu faral ci bitiku meeñ:
+Misaal yu bare ci bitiku meeñ:
 
-- *Gehiago, mesedez.* — Tuuti yeneen, ngir Yàlla.
+- *Gehiago, mesedez.* — Yokkal tuuti, ngir Yàlla.
 - *Hori da, nahikoa da.* — Loolu la, doy na.
-- *Gutxiago, mesedez.* — Lu néew, ngir Yàlla.
+- *Gutxiago, mesedez.* — Lu gën a néew, ngir Yàlla.
 
-## Kàddu yu mel
+## Misaali kàddu
 
 - *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Jox ma benn kilo pom ak fukk ak ñaari nen, ngir Yàlla.
-- *Litro bat esne hartuko dut.* — Dinna jël benn litir meew.
-- *Bi botila ur, mesedez.* — Ñaari butëy ndox, ngir Yàlla.
+- *Litro bat esne hartuko dut.* — Dinaa jël benn litir meew.
+- *Bi botila ur, mesedez.* — Ñaari butéel ndox, ngir Yàlla.
 
 > **Kàddu ci aada:** ci marsé (azoka) ak pénc yu cosaan, dees na natt lépp "ci bët": nga laaj *kilo bat sagar* te jaaykat bi dafay dëppal ba mu doy. Dees na faral a dégg *pixka bat gehiago, mesedez* bu pees bi di yéeg.

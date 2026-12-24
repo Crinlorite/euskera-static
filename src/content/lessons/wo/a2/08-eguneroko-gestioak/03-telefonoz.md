@@ -19,17 +19,17 @@ exercises:
   - Ez dago inor
   - Barkatu, banoa
   answer: 1
-  explanation: '*Bai, esan?* («waaw, waxal?») mooy tontu bu xam-xam bu nga jël telefon. *Agur* ngir tàggu la — tambali bu bon 😄.'
+  explanation: '*Bai, esan?* («waaw, waxal?») mooy tontu bi ñépp xam boo jëlee telefon. *Agur* ngir tàggu la — tàmbali bu bon 😄.'
 - id: ex-a2-ge3-mc2
   type: multiple-choice
   prompt: '"Okerreko zenbakia da" maanaam mooy…'
   options:
   - Nimero bu sutura la
-  - Telefon bi fay na
-  - Juubadi nga nimero bi
+  - Telefon bi fey na
+  - Juum nga nimero bi
   - Liiñ bi fees na
   answer: 2
-  explanation: '*Okerra* = ju juubadi: okerreko zenbakia = nimero bu juubadi. Bu fees mooy *komunikatzen ari da*.'
+  explanation: '*Okerra* = lu ñu juum: okerreko zenbakia = nimero bu ñu juum. Bu fees mooy *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Mën naa bàyyi mesaas? = mezu bat ___ dezaket?"
@@ -40,7 +40,7 @@ exercises:
   prompt: Dinaa la woo ci kanam = geroago ___ dizut.
   answers:
   - deituko
-  explanation: '*Deitu* + -ko = deituko. Moytu NOR-NORI-NORK: deituko **dizut** (dinaa la woo — yow).'
+  explanation: '*Deitu* + -ko = deituko. Xoolal bu baax NOR-NORI-NORK: deituko **dizut** (dinaa la woo — yow).'
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
@@ -57,9 +57,9 @@ exercises:
   - eu: hartu
     es: jël (telefon bi)
   - eu: eseki
-    es: daaj
+    es: tëj (telefon bi)
   - eu: okerreko zenbakia
-    es: nimero bu juubadi
+    es: nimero bu ñu juum
   - eu: komunikatzen ari da
     es: dafa jokkoo
   - eu: estaldurarik ez
@@ -116,7 +116,7 @@ Wax ci telefon ci beneen làkk dafa të. Gisuloo kanam, amul yëngu. Loolu tax n
 
 Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deitzeko* (na ma woo: yónnee yu laaj ànd nañu ak *-t(z)eko*; yu xibaar, ak *-la*, ni *bilera bihar dela*) — NOR-NORI-NORK bu unites 03 mooy yilif telefon bi. Woo mooy *deitu* + NORI: *deitu diot* (woo naa ko), *deituko dizut* (dinaa la woo).
 
-## Jafe-jafe yu xam-xam (yu faral)
+## Jafe-jafe yu teknik (yu bare)
 
 | Wolof | Euskera |
 |---|---|
@@ -124,8 +124,8 @@ Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deitz
 | Amul resóo | *Estaldurarik ez dago* |
 | Bateri bi jeex na | *Bateria gabe geratu naiz* |
 | Dégg nañu ko bu bon | *Gaizki entzuten da* |
-| Woote bi daaj na | *Deia moztu da* |
-| Nimero bu juubadi | *Okerreko zenbakia* |
+| Woote bi dog na | *Deia moztu da* |
+| Nimero bu ñu juum | *Okerreko zenbakia* |
 
 > *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Baal ma, dégg nañu ko bu bon. Maa ngi ci asansër — dinaa la woo ci kanam!
 
@@ -135,10 +135,10 @@ Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deitz
 >
 > ***Audioa entzun duzu**?* — Dégg nga odio bi?
 >
-> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Wuutee woo, bindal, ngir Yàlla: maa ngi ci ndaje.
+> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Ci palaasu woo, bindal, ngir Yàlla: maa ngi ci ndaje.
 
 ## Tontukat / wax bu bindu
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Nanga def! Léegi mënuma jël telefon bi. Bàyyil mesaas gannaaw siñaal bi, te dinaa la woo lu gëna gaaw. Jërejëf!
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Nanga def! Léegi mënuma jël telefon bi. Bàyyil mesaas gannaaw siñaal bi, te dinaa la woo lu gën a gaaw. Jërejëf!
 
-*Lehenbailehen* = lu gëna gaaw. Baat bu yiw bu yokk niwoo bi ñu la gis, ñaari pooŋ. 😄
+*Lehenbailehen* = lu gën a gaaw. Baat bu yiw bu yokk niwoo bi ñu la gis, ñaari pooŋ. 😄

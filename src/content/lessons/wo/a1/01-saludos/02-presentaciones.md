@@ -19,7 +19,7 @@ exercises:
   explanation: '"Naiz" mooy mbindu "izan" (nekk) bu "man".'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Bëgg nga wax "Maa nekk Maialen". Naka nga koy wax?
+  prompt: Bëgg nga wax "Maialen laa". Naka nga koy wax?
   options:
   - Ni Maialen naiz
   - Ni Maialen da
@@ -31,11 +31,11 @@ exercises:
   type: flashcards
   cards:
   - eu: Ni naiz
-    es: Maa nekk
+    es: … laa
   - eu: Zu zara
-    es: Yaa nekk
+    es: … nga
   - eu: Hura da
-    es: Moo nekk
+    es: … la
   - eu: Zer moduz?
     es: Nanga def?
   - eu: Ondo, eskerrik asko
@@ -44,30 +44,30 @@ exercises:
     es: Man itam, jàmm rekk
 ---
 
-Ngir wax sa bopp ci euskera, benn kàddu bu yomb doy na: **Ni** (man) + sa tur + **naiz** (maa nekk).
+Ngir wax sa bopp ci euskera, benn kàddu bu yomb doy na: **Ni** (man) + sa tur + **naiz** (laa).
 
-## Melokaanu kàddu
+## Modeelu kàddu
 
 | Euskera | Wolof |
 |---|---|
-| *Ni Egoitz naiz.* | Maa nekk Egoitz. |
-| *Ni Maialen naiz.* | Maa nekk Maialen. |
-| *Ni Hodei naiz.* | Maa nekk Hodei. |
+| *Ni Egoitz naiz.* | Egoitz laa. |
+| *Ni Maialen naiz.* | Maialen laa. |
+| *Ni Hodei naiz.* | Hodei laa. |
 
 Jëf (verbe) **izan** ("nekk") dafa soppeeku ci persona. Léegi, dencal ci sa xel ñetti mbind yii rekk:
 
-- *Ni* + **naiz** → maa nekk
-- *Zu* + **zara** → yaa nekk
-- *Hura* + **da** → moo nekk
+- *Ni* + **naiz** → … laa
+- *Zu* + **zara** → … nga
+- *Hura* + **da** → … la
 
-> Ci euskera, jëf bi amul góor walla jigéen: *Hura da* mën na tekki "moo nekk", góor walla jigéen. Li ko wër walla tur bi moo ko leer.
+> Ci euskera, jëf bi amul góor walla jigéen: *Hura da* mën na tekki "… la", góor walla jigéen. Li ko wër walla tur bi moo koy leeral.
 
 ## "Nanga def?"
 
-Bu waxee sa bopp, yoon wi mooy laaj naka la keneen:
+Boo waxee sa bopp, yoon wi mooy laaj keneen ki naka la def:
 
 - *Zer moduz?* → Nanga def?
 - *Ondo, eskerrik asko.* → Jàmm rekk, jërejëf.
 - *Ni ere ondo.* → Man itam, jàmm rekk.
 
-Ak ñetti kàddu yii, mën nga def nuyu bu mat, bu yéwén.
+Ak ñetti kàddu yii, mën nga def nuyu bu mat, bu yaru.

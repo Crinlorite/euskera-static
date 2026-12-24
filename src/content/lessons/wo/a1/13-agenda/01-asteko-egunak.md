@@ -20,7 +20,7 @@ exercises:
   - asteazkena
   - igandea
   answer: 0
-  explanation: '*Astelehena* — bés bu njëkk ci ayubés (ci baat yi "bés-bu-njëkk-ci-ayubés").'
+  explanation: '*Astelehena* — bés bu njëkk ci ayubés (baat ak baat "bés-bu-njëkk-ci-ayubés").'
 - id: ex-eg-mc2
   type: multiple-choice
   prompt: Ban bés la "asteburua"?
@@ -30,10 +30,10 @@ exercises:
   - wikën (gaawu-dibéer)
   - àllarba
   answer: 2
-  explanation: '*Asteburua* — wikën, ci baat yi "jeexitalu ayubés".'
+  explanation: '*Asteburua* — wikën, baat ak baat "jeexitalu ayubés".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"Dem naa barabu sport altine\" = ___ kiroldegira noa."
+  prompt: "\"Altine damay dem barabu sport\" = ___ kiroldegira noa."
   answers: ["Astelehenean", "astelehenean"]
   explanation: "*-(e)an* ci bés yi mooy teg bés bi. *Astelehenean* — \"altine\"."
 - id: ex-eg-fb2
@@ -42,7 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
-  explanation: 'Sufiks bi *-ero* wone na "ku ne / bépp": *astelehenero* = "bépp altine".'
+  explanation: 'Sufiks bi *-ero* wone na "bu ne / bépp": *astelehenero* = "bépp altine".'
 - id: ex-eg-fc
   type: flashcards
   cards:
@@ -61,9 +61,9 @@ exercises:
   - eu: igandea
     es: dibéer
   - eu: astelehenean
-    es: altine
+    es: ci altine
   - eu: ostiralean
-    es: àjjuma
+    es: ci àjjuma
   - eu: asteburuan
     es: wikën bi
   - eu: astelehenero
@@ -119,7 +119,7 @@ Ngir teg bés ci dara, yokk `-(e)an` ci bés bi:
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
-- *Astelehenean lan egiten dut.* — Liggéey naa altine.
+- *Astelehenean lan egiten dut.* — Altine damay liggéey.
 - *Larunbatean afaltzera joango gara.* — Gaawu dinanu dem reer.
 
 ## Wax "bépp X" — sufiks `-ero`
@@ -136,9 +136,9 @@ Ngir lu faral a am:
 
 | Euskera | Wolof |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Altine dem naa barabu sport. |
+| *Astelehenean kiroldegira noa.* | Altine damay dem barabu sport. |
 | *Asteartean euskara klasea dut.* | Talaata am naa njàngu euskera. |
-| *Ostiralean parranda egiten dugu.* | Àjjuma génn nanu ngir xaaju. |
+| *Ostiralean parranda egiten dugu.* | Àjjuma danuy génn féexlu. |
 | *Larunbatean familiaren etxera joango naiz.* | Gaawu dinaa dem kër njaboot gi. |
 | *Igandean lasai gelditzen naiz etxean.* | Dibéer toog naa ci kër te dal. |
 
@@ -146,7 +146,7 @@ Ngir lu faral a am:
 
 `Asteburua` (wikën) ab baat bu am solo la:
 
-- *Asteburuan zer egingo duzu?* — Lan dinga def wikën?
+- *Asteburuan zer egingo duzu?* — Lan ngay def wikën bi?
 - *Asteburu honetan mendira joango naiz.* — Wikën bii dinaa dem tund.
 - *Asteburu pasa egitea gustatzen zait.* — Neex na ma def tukki bu wikën.
 

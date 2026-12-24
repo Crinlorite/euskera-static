@@ -24,14 +24,14 @@ exercises:
   explanation: '"Atzo" = démb; "arratsaldean" = ci ngoon. Boole: "démb ci ngoon".'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: Bëgg nga wax "Téy ci suba ndékki naa ci kër". Naka ngay ko wax?
+  prompt: Bëgg nga wax "Téy ci suba ndékki naa ci kër". Naka nga koy waxe?
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
   - Atzo goizean etxean gosaldu dut
   - Gaur goizean etxean gosaltzen dut
   answer: 1
-  explanation: '"Gaur goizean" = "téy ci suba". Te ndax pase bu jege la, "gosaldu dut" ñakk -tzen.'
+  explanation: '"Gaur goizean" = "téy ci suba". Te ndax pase bu jege la, "gosaldu dut" ñàkk -tzen.'
 - id: ex-04-nm-mc3
   type: multiple-choice
   prompt: 'Xàjjal: "askotan" ak "behin". Lan lañuy tekki?'
@@ -86,7 +86,7 @@ exercises:
   - eu: lehen
     es: bu njëkk
   - eu: gero
-    es: gannaaw
+    es: gannaaw loolu
   - eu: gaur goizean
     es: téy ci suba
   - eu: gaur eguerdian
@@ -111,9 +111,9 @@ exercises:
     es: léegi-léegi
 ---
 
-Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi boole ak pase bu jege (passé récent), ngir tàkkal jëf yi ci waxtu.
+Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi boole ak pase bu jege (passé récent), ngir takk jëf yi ci waxtu.
 
-## Marku yu njëkk
+## Marku yu ñu miin
 
 | Euskera | Wolof |
 |---|---|
@@ -124,13 +124,13 @@ Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi 
 | *orain* | léegi |
 | *oraintxe* | léegi-léegi |
 | *lehen* | bu njëkk |
-| *gero* | gannaaw |
+| *gero* | gannaaw loolu |
 
 > Boo xool, *atzo* (démb) ak *bihar* (ëllëg) ñaari baat yu gàtt lañu, dees na leen jàng ci benn yoon. *Etzi* (gannaaw ëllëg) ab baat bu benn la; wolof amul benn baat bu benn ci lii — kado bu ndaw la, jóge ci euskera.
 
-## Boole ak jamono yu bés bi
+## Boole ak jamonoy bés bi
 
-Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci unites bi jiitu. Kàddu gi: **marku + jamono bu bés bi**.
+Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci unites bi jiitu. Kàddu gi: **marku + jamonoy bés bi**.
 
 | Euskera | Wolof |
 |---|---|
@@ -145,7 +145,7 @@ Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci uni
 
 > **Moytu:** *gaur gauean* mooy "téy ci guddi" (guddi gi ci kanam walla gi ngay dund); *atzo gauean* mooy "démb ci guddi". Euskera dafay ràññale bu leer.
 
-## Yoon ak yoon
+## Ñaata yoon
 
 | Euskera | Wolof |
 |---|---|
@@ -165,7 +165,7 @@ Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci uni
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — Téy ci ngoon nekk naa ak Mikel.
 >
-> *Gaur oso berandu esnatu naiz.* — Téy yàgg naa yewwu lool.
+> *Gaur oso berandu esnatu naiz.* — Téy dama yeexa yewwu lool.
 >
 > *Gaur eguerdian etxean bazkaldu dut.* — Téy ci njolloor añ naa ci kër.
 >
@@ -173,13 +173,13 @@ Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci uni
 
 ## Teggukaayu kàddu gi
 
-Ci euskera, teggukaay bu faral ci kàddu bu am marku waxtu mooy:
+Ci euskera, teggukaay bu ñuy faral a jëfandikoo ci kàddu bu am marku waxtu mooy:
 
 > **KAÑ + FAN + LAN + JËF**
 
 > **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Téy ci suba jàng naa euskera ci euskaltegi.
 
-Du lii rekk — euskera dafay maye soppi xeet yi ngir ëppal — waaye bu nga topp yoon bii, doo juum.
+Du lii rekk — euskera may na la nga toxal baat yi ngir fésal benn ci ñoom — waaye boo toppee yoon bii, doo juum.
 
 ## Waxtaan bu gàtt
 
@@ -187,4 +187,4 @@ Du lii rekk — euskera dafay maye soppi xeet yi ngir ëppal — waaye bu nga to
 >
 > *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
 
-> **Kàddu:** *gaur* mooy bés bi yépp, téy. Bu bëgg nga wone bu baax, yokk jamono bi (*gaur goizean*, *gaur arratsaldean*). Ci waxtaan yu faral, *Zer egin duzu gaur?* dees na ko dégge ni "lan nga def téy, ci wàll yépp?".
+> **Kàddu:** *gaur* mooy bés bi yépp, téy. Boo bëggee leeral, yokkal jamono bi (*gaur goizean*, *gaur arratsaldean*). Ci waxtaan yu bare, *Zer egin duzu gaur?* dees na ko dégge ni "lan nga def téy, ci wàll yépp?".

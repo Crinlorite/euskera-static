@@ -51,13 +51,13 @@ exercises:
   cards:
     - { eu: "agenda", es: "ajeenda" }
     - { eu: "Asteko agenda", es: "Ajeenda bu ayubés" }
-    - { eu: "Zer egingo duzu astelehenean?", es: "Lan dinga def altine?" }
+    - { eu: "Zer egingo duzu astelehenean?", es: "Lan ngay def altine?" }
     - { eu: "Kiroldegira joango naiz", es: "Dinaa dem barabu sport" }
     - { eu: "Lagunekin afaltzera joango gara", es: "Dinanu dem reer ak xarit yi" }
     - { eu: "Asteburu honetan mendira joango gara", es: "Wikën bii dinanu dem tund" }
     - { eu: "Datorren astean lan asko izango dut", es: "Ayubés bi di ñëw dinaa am liggéey lu bare" }
-    - { eu: "Ostiralean parranda egingo dugu", es: "Àjjuma dinanu génn ngir xaaju" }
-    - { eu: "Bilera dut hamarretan", es: "Am naa ndaje ci fukk" }
+    - { eu: "Ostiralean parranda egingo dugu", es: "Àjjuma dinanu génn xumbal" }
+    - { eu: "Bilera dut hamarretan", es: "Am naa ndaje ci fukki waxtu" }
     - { eu: "Libre zaude?", es: "Ndax féex nga?" }
     - { eu: "Geratuko gara?", es: "Ndax nu dajee?" }
 - id: ex-nast-mp
@@ -81,15 +81,15 @@ Njàng bu mujj ci unites bi: nuy def **ayubés bu mat** boole lépp li nga jàng
 
 ## Laaj bu ubbeeku
 
-> *Zer egingo duzu aste honetan?* — Lan dinga def ayubés bii?
+> *Zer egingo duzu aste honetan?* — Lan ngay def ayubés bii?
 
 Tontu bu yomb dina jëfandikoo bés bi + futir:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Altine dinaa dem barabu sport. Talaata am naa njàngu euskera. Àllarba dinaa am benn ndaje. Alxames dinaa dal. Àjjuma dinanu dem reer ak xarit yi. Wikën dinanu dem tund.
+> Altine dinaa dem barabu sport. Talaata am naa njàngu euskera. Àllarba dinaa am benn ndaje. Alxames dinaa noppalu. Àjjuma dinanu dem reer ak xarit yi. Wikën dinanu dem tund.
 
-## Royuwaay bu njëkk
+## Royuwaay bu ñu miin
 
 > **BÉS + JËF + FUTIR**
 
@@ -119,7 +119,7 @@ Tontu bu yomb dina jëfandikoo bés bi + futir:
 | eraman | eramango dut | dinaa ko yóbbaale |
 | erosi | erosiko dut | dinaa ko jënd |
 
-## Taal bu tuuti: ayubésu Iratxe
+## Nettali bu gàtt: ayubésu Iratxe
 
 Jàngal ajeenda bii ñu fent, te xool kàddu yi ci waxtu:
 
@@ -142,7 +142,7 @@ Jàngal ajeenda bii ñu fent, te xool kàddu yi ci waxtu:
 ## Kàddu yu am solo ngir boole ayubés bi
 
 - **Libre zaude X-(e)an?** — Ndax féex nga ci X?
-- **Hamarretan ondo?** — Ci fukk baax na?
+- **Hamarretan ondo?** — Ci fukki waxtu baax na?
 - **Beste egun batean izan beharko du.** — War na doon beneen bés.
 - **Konforme, X-(e)an geratuko gara.** — Baax na, dinanu dajee ci X.
 
@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Kàddu ci aada:** ci bérab yu bare dinga gis yëf yu mel ni *"Asteburu honetan jaiak"* walla *"Datorren ostiralean kontzertua"*. Kàddu yi ci waxtu ni *datorren* ak *asteburu honetan* feeñ nañu ci waxtaan ak ci bépp yëfu xibaar ci gox bi. Bu nopp bi leen xamee, jàng mbedd mi gëna yomb.
+> **Kàddu ci aada:** ci bérab yu bare dinga gis yëf yu mel ni *"Asteburu honetan jaiak"* walla *"Datorren ostiralean kontzertua"*. Kàddu yi ci waxtu ni *datorren* ak *asteburu honetan* feeñ nañu ci waxtaan ak ci bépp yëfu xibaar ci gox bi. Bu nopp bi leen xamee, jàng mbedd mi gën a yomb.

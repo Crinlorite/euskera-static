@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "man, ko ci moom" — -o- ci digg bi mooy màndarga NORI persona 3.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Jënd naa Ainara kado = Ainarari opari bat erosi ___ ."
+  prompt: "Jëndal naa Ainara kado = Ainarari opari bat erosi ___ ."
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK persona 1, NORI = moom. Te *Ainarari* am na màndarga NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
@@ -85,7 +85,7 @@ exercises:
 
 **NOR-NORI-NORK** mooy jëf (verbe) bu am ñetti mbir: kenn (NORK) mooy def lenn (NOR) **ci kenn** (NORI). Maanaa yi ci wolof mooy ni *damay la ko jox*, *wax naa ko moom*, *won na ma ko*.
 
-Jëf bi gëna jafe ci euskera la. Waaye ci A2, doy na nga xam melokaanu kàddu yi gëna bari.
+Jëf bi gën a jafe ci euskera la. Waaye ci A2, doy na nga xam modeelu kàddu yi gën a bari.
 
 ## Kàddu bi
 
@@ -98,9 +98,9 @@ Jëf ju taxaw (auxiliaire) bi am na ñetti màndarga ci biir:
 - **-NORI-** ni infiks (infixe): ci kan.
 - **-NORK** ci muj: kan moo ko def.
 
-## Melo yu gëna jariñoo ci A2
+## Melo yi gën a am njariñ ci A2
 
-Taabal ak NOR siŋgileer (singulier), "ko". Rëdd yi = kan (NORI), kolonn yi = kan moo ko def (NORK):
+Tablo ak NOR siŋgileer (singulier), "ko". Rëdd yi = ci kan (NORI), kolonn yi = kan moo ko def (NORK):
 
 | NORI ↓ / NORK → | nik (man) | zuk (yow) | hark (moom) | guk (nun) | zuek (yeen) | haiek (ñoom) |
 |---|---|---|---|---|---|---|
@@ -111,11 +111,11 @@ Taabal ak NOR siŋgileer (singulier), "ko". Rëdd yi = kan (NORI), kolonn yi = k
 | zuei (ci yeen) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
 | haiei (ci ñoom) | **diet** | **diezu** | **die** | **diegu** | **diezue** | **diete** |
 
-> **Bul denc taabal bépp** ci benn yoon. Ci A2, tambali ci ñeent kës: **dizut, diot, dit, dio**. Ak ñeent yooyu ak yu jóge ci ñoom (digu, dizu, didate, diote), 80% ci waxtu nga koy wax.
+> **Bul mokkal tablo bi yépp** ci benn yoon. Ci A2, tàmbali ci ñeenti kës: **dizut, diot, dit, dio**. Ak ñeent yooyu ak yu jóge ci ñoom (digu, dizu, didate, diote), 80% ci waxtu nga koy wax.
 
-## Melokaan bu fàttaliku: ñetti araf
+## Modeel bu fàttaliku: ñetti araf
 
-Jàngal melo yi ci ndomb bii ci biir:
+Jàngal melo yi, nga topp lii ci biir:
 
 > **d** + **i** + (NORI) + (NORK)
 
@@ -131,7 +131,7 @@ Jàngal melo yi ci ndomb bii ci biir:
 
 ## Dëppoo ak OBJE (NOR)
 
-Bu obje (objet) bi di plireer (pluriel), "yu bare", melo bi soppeeku. Ci A2, baax na nga xam ñaar ñaar yi:
+Bu obje (objet) bi di plireer (pluriel), "leen", melo bi soppeeku. Ci A2, baax na nga xam ñaar ñaar yi:
 
 | Obje bu siŋgileer | Obje bu plireer | Wolof |
 |---|---|---|
@@ -150,7 +150,7 @@ Sije (sujet) bu NOR-NORI-NORK ergatif (ergatif) la, ni ci NOR-NORK:
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Maam bu góor bi nettali na doom ju góor bi ab taarix.
 
-## Jëf yu NOR-NORI-NORK yu faral
+## Jëf yu NOR-NORI-NORK yu bare
 
 | Jëf | Maanaa | Misaal |
 |---|---|---|
@@ -158,7 +158,7 @@ Sije (sujet) bu NOR-NORI-NORK ergatif (ergatif) la, ni ci NOR-NORK:
 | *esan* | wax | *Egia esan didazu.* |
 | *erakutsi* | won | *Argazkia erakutsi diot.* |
 | *oparitu* | may | *Loreak oparitu dizkiote.* |
-| *erosi* | jënd (ci kenn) | *Janaria erosi diot amari.* |
+| *erosi* | jëndal (kenn) | *Janaria erosi diot amari.* |
 | *kontatu* | nettali | *Ipuina kontatu digute.* |
 | *bidali* | yónnee | *Mezua bidali dizut.* |
 | *idatzi* | bind (ci kenn) | *Eskutitz bat idatzi diot.* |
@@ -167,7 +167,7 @@ Sije (sujet) bu NOR-NORI-NORK ergatif (ergatif) la, ni ci NOR-NORK:
 
 ## Wuute: jox **ci** kenn ak jox **lenn**
 
-Xoolal ñetti xeet yu "jox":
+Méngaleel ñetti xeet yu "jox":
 
 | Xeet | Mbind | Misaal |
 |---|---|---|
@@ -187,10 +187,10 @@ Xoolal ñetti xeet yu "jox":
 >
 > *— Ez, oraindik ez **diot esan**. Bihar **kontatuko diot**.*
 
-## Yeer yu faral
+## Fiir yi gën a bari
 
 1. **Bul jaxase *dut* ak *diot*.** *Dut* = NOR-NORK ("ko"). *Diot* = NOR-NORI-NORK ("ko ci moom"). Bu kàddu gi am ku ko jot (ci kenn), lu bare NOR-NORI-NORK la.
 2. **Ku ko jot bi am na -ri/-ei**: *Anboto**ri** esan diot* (ci Anboto), du *Anbotok* (loolu sije la).
 3. **Sije bi it am na -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Kàddu ci njàng:** taabal bu NOR-NORI-NORK siiw na ndax fees na lool. Pexe bu A2 mooy denc ba jëm ñeent walla juróom kës yu gëna bari, te xam yeneen yi bu nga jàng. Bu nga wax, dinga leen di boole.
+> **Kàddu ci njàng:** tablo bu NOR-NORI-NORK siiw na ndax fees na lool. Pexe bu A2 mooy jëkk a mokkal ñeent walla juróomi kës yi gën a bari, te xam yeneen yi bu nga jàng. Bu nga wax, dinga leen di boole.

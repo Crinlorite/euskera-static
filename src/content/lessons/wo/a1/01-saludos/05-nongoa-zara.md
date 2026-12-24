@@ -29,7 +29,7 @@ exercises:
   answers:
   - Bilbokoa
   - bilbokoa
-  explanation: Sufiks "-ko" mooy jóge walla bokk; ak "-a" bu artikul, mu doon "-koa".
+  explanation: Sufiks "-ko" dafay wone fa nga jóge walla fa nga bokk; ak "-a" bu artikul, mu doon "-koa".
 - id: ex-05-nz-fb2
   type: fill-in-blank
   prompt: Dëkk naa ci Donostia = Donostia___ bizi naiz.
@@ -38,25 +38,25 @@ exercises:
   explanation: Ci dëkkuwaay, lokatif `-(e)n` ("ci") lañu jëfandikoo. Donostia + -n = Donostian ("a" bu mujj bi des na).
 - id: ex-05-nz-mc2
   type: multiple-choice
-  prompt: Naka nga wax "Fan nga dëkk?"
+  prompt: Naka lañuy waxe "Fan nga dëkk?"
   options:
   - Nongoa zara?
   - Non bizi zara?
   - Nor zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Non" mooy "fan", "bizi zara" mooy "dëkk nga" — ci baat yi: "Fan nga dëkk?"'
+  explanation: '"Non" mooy "fan", "bizi zara" mooy "dëkk nga" — baat ak baat: "Fan nga dëkk?"'
 - id: ex-05-nz-fc
   type: flashcards
   cards:
   - eu: Nongoa zara?
     es: Fan nga jóge?
   - eu: Bilbokoa naiz
-    es: Maa nekk jóge Bilbao
+    es: Bilbao laa jóge
   - eu: Iruñekoa naiz
-    es: Maa nekk jóge Pamplona
+    es: Pamplona laa jóge
   - eu: Espainiakoa naiz
-    es: Maa nekk jóge Espaañ
+    es: Espaañ laa jóge
   - eu: Non bizi zara?
     es: Fan nga dëkk?
   - eu: Bilbon bizi naiz
@@ -67,26 +67,26 @@ exercises:
     es: Dëkk naa ci Madrid
 ---
 
-Njàng bii, ñaari laaj yu ñuy faral a jaxase lañu: **fan nga jóge** (jóge) ak **fan nga dëkk** (fan nga dëkk léegi). Ci euskera, ñu tabax nañu leen ak sufiks (suffixe) yu wuute.
+Njàng bii, ñaari laaj yu ñuy faral a jaxase lañu: **fan nga jóge** (jóge) ak **fan nga dëkk** (fan nga dëkk léegi). Ci euskera, dañu leen di defar ak sufiks (suffixe) yu wuute.
 
 ## Jóge: Nongoa zara? → ...koa naiz
 
-Ci jóge, jëfandikoo **Nongoa zara?** te tontu ak barab bi + sufiks **`-(e)ko`** (ak artikul: `-koa`):
+Ci jóge, jëfandikool **Nongoa zara?** te tontu ak barab bi + sufiks **`-(e)ko`** (ak artikul: `-koa`):
 
 | Barab | Jóge |
 |---|---|
-| Bilbo | Bilbo**koa** naiz (Maa nekk jóge Bilbao) |
-| Donostia | Donostia**koa** naiz (Maa nekk jóge Donostia) |
-| Iruñea | Iruñe**koa** naiz (Maa nekk jóge Pamplona) |
+| Bilbo | Bilbo**koa** naiz (Bilbao laa jóge) |
+| Donostia | Donostia**koa** naiz (Donostia laa jóge) |
+| Iruñea | Iruñe**koa** naiz (Pamplona laa jóge) |
 | Madril | Madril**goa** naiz |
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Gannaaw **-n** walla **-l**, *k* bu sufiks bi di *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Gannaaw yeneen konsonan yi, *-ko* la: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Bu nga ko faral a jëfandikoo, dina ñëw boppam.
+> Gannaaw **-n** walla **-l**, *k* bu sufiks bi dafay soppeeku doon *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Gannaaw yeneen konsonan yi, *-ko* la: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Bu nga ko faral a jëfandikoo, dina ñëw ci boppam.
 
 ## Dëkkuwaay: Non bizi zara? → ...n bizi naiz
 
-Fan nga dëkk léegi, jëfandikoo **Non bizi zara?** ("fan nga dëkk?") + barab bi ak lokatif (locatif) **`-(e)n`**:
+Fan nga dëkk léegi, jëfandikool **Non bizi zara?** ("fan nga dëkk?") + barab bi ak lokatif (locatif) **`-(e)n`**:
 
 | Barab | Dëkkuwaay |
 |---|---|
@@ -101,11 +101,11 @@ Fan nga dëkk léegi, jëfandikoo **Non bizi zara?** ("fan nga dëkk?") + barab 
 
 > — *Kaixo! Zein da zure izena?* — Nanga def, naka nga tudd?
 >
-> — *Ni Maialen naiz. Eta zu?* — Maa nekk Maialen. Yow nag?
+> — *Ni Maialen naiz. Eta zu?* — Maialen laa. Yow nag?
 >
-> — *Egoitz naiz. **Nongoa zara?*** — Maa nekk Egoitz. Fan nga jóge?
+> — *Egoitz naiz. **Nongoa zara?*** — Egoitz laa. Fan nga jóge?
 >
-> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Maa nekk jóge Pamplona, waaye léegi dëkk naa ci Bilbao.
+> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Pamplona laa jóge, waaye léegi dëkk naa ci Bilbao.
 
 ## Kos bu am solo
 

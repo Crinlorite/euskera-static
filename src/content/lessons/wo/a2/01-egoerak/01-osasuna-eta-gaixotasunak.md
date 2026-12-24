@@ -20,7 +20,7 @@ exercises:
   - Xiif naa
   - Sedd naa
   answer: 0
-  explanation: '*Sukarra* mooy sibbiru. Melokaan *X daukat* (am naa X) mën na dox ngir bépp firndeer bu feebar.'
+  explanation: '*Sukarra* mooy sibbiru. Anam *X daukat* (am naa X) mën na dox ngir bépp firndeer bu feebar.'
 - id: ex-a2-eg1-mc2
   type: multiple-choice
   prompt: Ci seet bi doktoor bi wax na la "Zer duzu?". Lan la lay laaj?
@@ -30,7 +30,7 @@ exercises:
   - Foo jóge?
   - Kañ la doon?
   answer: 0
-  explanation: '*Zer duzu?* mooy laaj bu doktoor bi gëna faral ngir ubbi seet bi — ci baat yi "lan nga am".'
+  explanation: '*Zer duzu?* mooy laaj bu doktoor bi gën a faral ngir ubbi seet bi — baat ak baat "lan nga am".'
 - id: ex-a2-eg1-fb1
   type: fill-in-blank
   prompt: Sama bopp dafa metti = Buruko ___ daukat.
@@ -61,7 +61,7 @@ exercises:
   - eu: buruko mina
     es: metitu bopp
   - eu: eztarriko mina
-    es: metitu dënn
+    es: metitu put
   - eu: sabeleko mina
     es: metitu biir
   - eu: hortzeko mina
@@ -73,7 +73,7 @@ exercises:
   - eu: hanka apurtu
     es: damm tànk
   - eu: errezeta
-    es: ordonãs
+    es: ordonaŋs
   - eu: sendagaia / botika
     es: garab
   - eu: pilula
@@ -97,14 +97,14 @@ exercises:
     es: farmasi
 ---
 
-A2 di la ubbi nga mën a wax naka sa yaram: kañ nga feebar, lan la metti, ak lan la doktoor bi sant. Melokaanu kàddu bi nga xam ci A1 (*mina daukat*) di yaatu ak kos bu leeral, liggéeykat yu wér-gi-yaram, ak waxtaan ci seet.
+A2 di la ubbi nga mën a wax naka sa yaram: kañ nga feebar, lan la metti, ak lan la doktoor bi sant. Modeelu kàddu bi nga xam ci A1 (*mina daukat*) di yaatu ak kos bu leeral, liggéeykat yu wér-gi-yaram, ak waxtaan ci seet.
 
-## Naka nga wax "feebar naa"
+## Naka lañuy waxe "feebar naa"
 
-Ci euskera am na ay yoon yu faral:
+Ci euskera am na ay yoon yu bare:
 
 - **Gaixorik nago.** — Feebar naa. (taxawaay bu léegi, ak *egon*)
-- **Ez nago ondo.** — Maa ngi baaxul.
+- **Ez nago ondo.** — Wéruma.
 - **Min hartu dut.** — Gaañu naa.
 - **Gaixotu egin naiz.** — Dal na ma feebar (jëf (verbe) ju amul obje (intransitif), *naiz*).
 
@@ -132,13 +132,13 @@ Ni ci A1, firndeer yi dañuy sampu ak *eduki* (am):
 | Wolof | Euskera |
 |---|---|
 | Sama bopp dafa metti | *Buruko mina daukat* |
-| Sama dënn dafa metti | *Eztarriko mina daukat* |
+| Sama put dafa metti | *Eztarriko mina daukat* |
 | Sama biir dafa metti | *Sabeleko mina daukat* |
 | Sama bëñ yi dañuy metti | *Hortzeko mina daukat* |
 | Sama ginnaaw dafa metti | *Bizkarreko mina daukat* |
 | Sama tànk yi dañuy metti | *Oinetako mina daukat* |
 
-Beneen anam bu bare, rawatina bu leen di metti "léegi":
+Beneen anam bu bare, rawatina bu la dara di metti "léegi":
 
 - *Buruak min ematen dit.* — Bopp bi di may metti.
 
@@ -147,9 +147,9 @@ Beneen anam bu bare, rawatina bu leen di metti "léegi":
 | Wolof | Euskera |
 |---|---|
 | Lan la la dal? / Lan nga am? | *Zer duzu?* / *Zer gertatzen zaizu?* |
-| Ba kañ? | *Noiztik?* |
+| Li ko dale kañ? | *Noiztik?* |
 | Dafa la metti? | *Min ematen dizu?* |
-| Jëlal benn piliir juróom-ñett waxtu yu ne | *Hartu pilula bat zortzi orduan behin* |
+| Jëlal benn piliir juróom-ñetti waxtu yu ne | *Hartu pilula bat zortzi orduan behin* |
 | Noppalikul | *Hartu atseden* |
 | Dellul ci benn ayubés | *Itzuli astebete barru* |
 
@@ -159,7 +159,7 @@ Beneen anam bu bare, rawatina bu leen di metti "léegi":
 |---|---|
 | Kër wér-gi-yaram | *anbulatorioa* |
 | Opitaal | *ospitalea* |
-| Irjãs | *larrialdiak* |
+| Irjaŋs | *larrialdiak* |
 | Doktoor bu njaboot | *familia-medikua* |
 | Ënfirmiyee | *erizaina* |
 | Jaaykatu farmasi | *botikaria* |

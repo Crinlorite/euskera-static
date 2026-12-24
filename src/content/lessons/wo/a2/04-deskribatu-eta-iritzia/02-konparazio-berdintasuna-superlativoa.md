@@ -15,7 +15,7 @@ exercises:
   type: multiple-choice
   prompt: '"Hura zu bezain altua da" maanaam mooy…'
   options:
-  - Moo gëna njool yow
+  - Moo gën a njool yow
   - Moo njool ni yow
   - Moo néew njool yow
   - Yow, njool nga
@@ -23,17 +23,17 @@ exercises:
   explanation: '*Bezain* = "ni" ci konparatif bu yam. *Zu bezain altua* = njool ni yow.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: "Naka nga wax \"bi gëna baax\"?"
+  prompt: "Naka lañuy waxe \"bi gën a baax\"?"
   options:
     - "hobea"
     - "hobeagoa"
     - "hoberena / onena"
     - "oso ona"
   answer: 2
-  explanation: "*Onena* (walla *hoberena*) = \"bi gëna baax\". *Onena* njëkk na (*on* + *-ena*); *hoberena* dañu ko def ci *hobe*."
+  explanation: "*Onena* (walla *hoberena*) = \"bi gën a baax\". *Onena* topp na sàrt bi (*on* + *-ena*); *hoberena* dañu ko def ci *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
-  prompt: Filmu bi gëna rafet la = Filmik ___ da.
+  prompt: Film bi gën a rafet la = Filmik ___ da.
   answers:
   - politena
   explanation: 'Superlatif: melokaan + -ena. *Polita → politena*.'
@@ -43,50 +43,50 @@ exercises:
   - eu: bezain
     es: ni …
   - eu: adina
-    es: ñaata ni (lim)
+    es: lu tollu ni (lim)
   - eu: beste
-    es: ñaata ni
+    es: lu tollu ni
   - eu: zu bezain
     es: ni yow
   - eu: zuk adina
-    es: ñaata ni yow
+    es: lu tollu ni yow
   - eu: politena
-    es: bi gëna rafet
+    es: bi gën a rafet
   - eu: handiena
-    es: bi gëna mag
+    es: bi gën a mag
   - eu: txikiena
-    es: bi gëna tuuti
+    es: bi gën a tuuti
   - eu: onena
-    es: bi gëna baax
+    es: bi gën a baax
   - eu: okerrena
-    es: bi gëna bon
+    es: bi gën a bon
   - eu: azkarrena
-    es: bi gëna gaaw
+    es: bi gën a gaaw
   - eu: gehien
-    es: li gëna
+    es: li gën a
   - eu: gutxien
-    es: li gëna néew
+    es: li gën a néew
 - id: ex-a2-de2-mp
   type: match-pairs
   pairs:
   - eu: zu bezain ona
     es: baax ni yow
   - eu: zuk adina ikasi
-    es: jàng ñaata ni yow
+    es: jàng lu tollu ni yow
   - eu: mundu zabaleko handiena
-    es: bi gëna mag ci àddina bi
+    es: bi gën a mag ci àddina bi
   - eu: denetan onena
-    es: bi gëna baax ci ñoom yépp
+    es: bi gën a baax ci ñoom yépp
   - eu: lagun guztietan altuena
-    es: bi gëna njool ci xarit yi
+    es: bi gën a njool ci xarit yi
   - eu: gehien gustatzen zaidana
-    es: li ma gëna neex
+    es: li ma gën a neex
 ---
 
-Ci njàng bii, nga mottali njabootu xool yi ak ñaari cér:
+Ci njàng bii, nga mottali njabootu méngale yi ak ñaari cér:
 
-1. **Yam** ("ni…", "ñaata ni"): *bezain*, *adina*, *beste*.
-2. **Superlatif** (superlatif) ("bi gëna…"): *-en + a*.
+1. **Yam** ("ni…", "lu tollu ni"): *bezain*, *adina*, *beste*.
+2. **Superlatif** (superlatif) ("bi gën a…"): *-en + a*.
 
 ## Yam: *bezain*
 
@@ -103,23 +103,23 @@ Ngir "ni…" ak melokaan (adjectif) walla abverb (adverbe):
 
 > Kàddu bu mat: *Lander **zu bezain altua** da.* — Lander njool na ni yow.
 
-## Yam bu ñaata: *adina / beste*
+## Yam bu dayo: *adina / beste*
 
-Ngir "ñaata ni" ak tur walla ñaata:
+Ngir "lu tollu ni" ak tur walla dayo:
 
 | Wolof | Euskera |
 |---|---|
-| Ñaata ni yow | *Zuk **adina*** / *Zuk **beste*** |
-| Xaalis bu ñaata ni man | *Nik **adina** diru* |
-| At yu ñaata ni Anboto | *Anbotok **adina** urte* |
+| Lu tollu ni yow | *Zuk **adina*** / *Zuk **beste*** |
+| Xaalis bu tollu ni man | *Nik **adina** diru* |
+| At yu tollu ni Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — Am naa ñaata at ni yow.
+> *Zuk adina urte ditut.* — Am naa at yu tollu ni yow.
 >
-> *Garazik nik beste irakurtzen du.* — Garazi jàng na ñaata ni man.
+> *Garazik nik beste irakurtzen du.* — Garazi jàng na lu tollu ni man.
 
-> **Wuute:** *bezain* ànd na ak melo (melokaan / abverb). *Adina/beste* ànd na ak ñaata (tur walla lim). Yenn saa ñu juum — reegl bu yomb: bu baat bi topp di **melokaan** → *bezain*; bu di **tur walla lim** → *adina/beste*.
+> **Wuute:** *bezain* ànd na ak melo (melokaan / abverb). *Adina/beste* ànd na ak dayo (tur walla lim). Yenn saa ñu juum — reegl bu yomb: bu baat bi topp di **melokaan** → *bezain*; bu di **tur walla lim** → *adina/beste*.
 
-## Xool bu anam: *bezala / moduan*
+## Méngale bu anam: *bezala / moduan*
 
 Beneen yam, wii ci **anam**:
 
@@ -127,33 +127,33 @@ Beneen yam, wii ci **anam**:
 |---|---|
 | Ni yow | *Zu **bezala*** / *Zure **moduan*** |
 | Def naa ni nga def | *Zuk egin duzun **moduan** egiten dut* |
-| Kër bu mel ni sa kër | *Zurea **bezalako** etxea* |
+| Kër gu mel ni sa kër | *Zurea **bezalako** etxea* |
 | Wax na ni yaayam | *Amaren **moduan** hitz egiten du* |
 
-> Xoolal:
+> Méngaleel:
 >
 > - *Zu **bezain** altua* — njool ni yow (melo)
 > - *Zuk **bezala** hitz egiten du* — wax na ni yow (anam)
-> - *Zuk **adina** ikasten du* — jàng na ñaata ni yow (ñaata)
+> - *Zuk **adina** ikasten du* — jàng na lu tollu ni yow (dayo)
 
 ## Superlatif: *-en + a*
 
-Ngir "bi gëna…" nga dolli **-en** ci melokaan bi walla abverb bi + artikul **-a**:
+Ngir "bi gën a…" nga dolli **-en** ci melokaan bi walla abverb bi + artikul **-a**:
 
 | Melokaan | Superlatif |
 |---|---|
-| *handia* (mag) | *handi**ena*** (bi gëna mag) |
+| *handia* (mag) | *handi**ena*** (bi gën a mag) |
 | *txikia* (tuuti) | *txiki**ena*** |
 | *polita* (rafet) | *polit**ena*** |
 | *zaharra* (màgget) | *zaharr**ena*** |
 | *azkarra* (gaaw) | *azkarr**ena*** |
 | *garestia* (seer) | *garesti**ena*** |
-| *ona* (baax) | **onena** / **hoberena** (du njëkk) |
+| *ona* (baax) | **onena** / **hoberena** (toppul sàrt bi) |
 | *txarra* (bon) | **txarrena** / **okerrena** |
 
-> *Liburu hau **politena** da.* — Téere bii mooy bi gëna rafet.
+> *Liburu hau **politena** da.* — Téere bii mooy bi gën a rafet.
 >
-> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — Donostia mooy dëkk bu mag bu gëna rafet ci Euskal Herria, ci xalaatu ñu bare.
+> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — Donostia mooy dëkk bu mag bu gën a rafet ci Euskal Herria, ci xalaatu ñu bare.
 
 ## Superlatif + kurél: *-etan / -etako*
 
@@ -161,41 +161,41 @@ Bu nga wax **ci lan la nekk**, nga jëfandikoo kas (cas) bu lokatif (locatif) wa
 
 | Wolof | Euskera |
 |---|---|
-| Bi gëna njool ci klas bi | *Klaseko **altuena*** |
-| Bi gëna gaaw ci àddina bi | *Munduko **azkarrena*** |
-| Bi gëna baax ci ñoom yépp | *Denetan **onena*** / *Guztietan **onena*** |
-| Bés bi gëna bon | *Egunetan **txarrena*** |
+| Bi gën a njool ci klas bi | *Klaseko **altuena*** |
+| Bi gën a gaaw ci àddina bi | *Munduko **azkarrena*** |
+| Bi gën a baax ci ñoom yépp | *Denetan **onena*** / *Guztietan **onena*** |
+| Bés bi gën a bon | *Egunetan **txarrena*** |
 
-> *Klaseko ikasle **azkarrena** da.* — Mooy ndongo bi gëna gaaw ci klas bi.
+> *Klaseko ikasle **azkarrena** da.* — Mooy ndongo bi gën a gaaw ci klas bi.
 >
-> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Tund bu gëna njool ci Euskal Herria mooy Hiru Erregeen Mahaia (Taabal bu ñetti Buur).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Tund bu gën a njool ci Euskal Herria mooy Hiru Erregeen Mahaia (Taabal bu ñetti Buur).
 
-## *Gehien / gutxien* — ku gëna / ku gëna néew
+## *Gehien / gutxien* — ku gën a / ku gën a néew
 
-Superlatif bu ñaata walla bu yoon:
+Superlatif bu dayo walla bu yoon:
 
 | Wolof | Euskera |
 |---|---|
-| Li ma gëna neex | *Gehien gustatzen zaidana* |
-| Li ma gëna néew a def | *Gutxien egiten dudana* |
-| Ku gëna jàng | *Gehien ikasten duena* |
+| Li ma gën a neex | *Gehien gustatzen zaidana* |
+| Li ma gën a néew a def | *Gutxien egiten dudana* |
+| Ku gën a jàng | *Gehien ikasten duena* |
 
-## Xool bu aada bu gàtt
+## Méngale bu aada bu gàtt
 
-Kàddu yu faral:
+Kàddu yu bare:
 
-- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Taabal bu ñetti Buur) mooy tund bu gëna njool ci Euskal Herria.
-- *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika mooy jëf bu gëna mag ngir euskera.
-- *San Fermin festa famatuena da.* — San Fermin mooy màggal bi gëna siiw.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Taabal bu ñetti Buur) mooy tund bu gën a njool ci Euskal Herria.
+- *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika mooy jëf bu gën a mag ngir euskera.
+- *San Fermin festa famatuena da.* — San Fermin mooy màggal bi gën a siiw.
 
 ## Ndimbal bu fàttaliku
 
 | Melo | Misaal |
 |---|---|
-| Konparatif (gëna X Y) | *Y baino X-**agoa*** |
+| Konparatif (gën a X Y) | *Y baino X-**agoa*** |
 | Yam (ni X Y) | *Y bezain X* |
-| Yam bu ñaata (X ñaata ni Y) | *Yk adina X* |
-| Superlatif (bi gëna X) | *X-**ena*** |
+| Yam bu dayo (X lu tollu ni Y) | *Yk adina X* |
+| Superlatif (bi gën a X) | *X-**ena*** |
 | Superlatif ci kurél | *Z-ko / Z-etan + X-**ena*** |
 
 ## Waxtaan bu gàtt
@@ -206,4 +206,4 @@ Kàddu yu faral:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Kàddu ci aada:** ci waxtaan yu *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ab waxtaan bu nooy la. Dëgg bi: gox bu nekk di kaaraange yu boppam, te yépp neex nañu lool.
+> **Kàddu ci aada:** ci waxtaan yu *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ab waxtaan bu nooy la. Dëgg bi: gox bu nekk dafay aar yu boppam, te yépp neex nañu lool.

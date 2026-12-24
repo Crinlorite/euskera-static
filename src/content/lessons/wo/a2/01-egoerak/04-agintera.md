@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: "Ngir wax \"kaay\" ci kenn (zu) ci euskera, ban melokaan nga jëfandikoo?"
+  prompt: "Ngir wax \"kaay\" ci kenn (zu) ci euskera, ban anam nga jëfandikoo?"
   options:
     - "Etorri zara"
     - "Etortzen zara"
     - "Etorriko zara"
     - "Zatoz"
   answer: 3
-  explanation: "*Zatoz* mooy melokaan bu dajee ci ndigal bu *etorri* (ñëw) ngir *zu*. Mooy melokaan bu dëgër ci ndigal ak laaj."
+  explanation: "*Zatoz* mooy anam bu sintetik ci ndigal bu *etorri* (ñëw) ngir *zu*. Mooy anam bi ñuy faral di jëfandikoo ci ndigal ak ñaan."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" maanaam mooy…'
@@ -30,12 +30,12 @@ exercises:
   - Ndax ma toog?
   - Bul toog
   answer: 0
-  explanation: 'Ndigal bu baax bi gëna bare dañu ko def ak partisip rekk: *hartu* (jëlal), *eseri* (toogal). "Ngir Yàlla" mooy *mesedez*.'
+  explanation: 'Ndigal bu baax bi gën a bare dañu ko def ak partisip rekk: *hartu* (jëlal), *eseri* (toogal). "Ngir Yàlla" mooy *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Jox ma ndox mi, ngir Yàlla = ___ ura, mesedez."
   answers: ["emadazu", "eman"]
-  explanation: "*Emadazu* mooy \"jox ma\" (melokaan bu ndigal NOR-NORI-NORK ak *eman*, jëm *zu* ak *niri*). Partisip bi rekk itam mën na: *Eman ura, mesedez*."
+  explanation: "*Emadazu* mooy \"jox ma\" (anam bu ndigal NOR-NORI-NORK ak *eman*, jëm *zu* ak *niri*). Partisip bi rekk itam mën na: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -86,11 +86,11 @@ exercises:
     es: Defaatal, ngir Yàlla
 ---
 
-**Ndigal** (*agintera*) (impératif) di taxaw ngir jox ay ndigal, laaj, ak jox digal. Ci euskera **gëna yomb la lu mu mel**: melokaan bu gëna bare dafa tollu ak **partisip** (participe) bu jëf (verbe).
+**Ndigal** (*agintera*) (impératif) di taxaw ngir jox ay ndigal, laaj, ak jox digal. Ci euskera **dafa gën a yomb ni mu mel**: anam bu gën a bare dafa tollu ak **partisip** (participe) bu jëf (verbe).
 
-## Sàrti bu njëkk: jëfandikool partisip
+## Sàrti bu ñu miin: jëfandikool partisip
 
-Ci ndigal yu bare ci bés bi, jëf bi di feeñ ci melokaanu partisip, ñakk jëf ju taxaw (auxiliaire):
+Ci ndigal yu bare ci bés bi, jëf bi di feeñ ci anamu partisip, ñàkk jëf ju taxaw (auxiliaire):
 
 | Wolof | Euskera |
 |---|---|
@@ -105,11 +105,11 @@ Ci ndigal yu bare ci bés bi, jëf bi di feeñ ci melokaanu partisip, ñakk jëf
 | Tëjal bunt bi | *Itxi atea* |
 | Ubbil palanteer bi | *Ireki leihoa* |
 
-> Lii mooy **melokaan bu gëna bare** ci kër jàng, ci mbedd, ak ci ndigal yu bind. Mën na dox ngir *zu* ak ngir *zuek*.
+> Lii mooy **anam bu gën a bare** ci kër jàng, ci mbedd, ak ci ndigal yu bind. Mën na dox ngir *zu* ak ngir *zuek*.
 
-## Melokaan yu dajee (trinkoak): *zatoz*, *zoaz*
+## Anam yu sintetik (trinkoak): *zatoz*, *zoaz*
 
-Am na ay jëf yu faral yu am melokaan yu dajee (synthétique) ngir ndigal. Yii war nga leen denc:
+Am na ay jëf yu bare yu am anam yu sintetik (synthétique) ngir ndigal. Yii war nga leen denc:
 
 | Jëf | Yow (zu) | Yeen (zuek) |
 |---|---|---|
@@ -124,7 +124,7 @@ Am na ay jëf yu faral yu am melokaan yu dajee (synthétique) ngir ndigal. Yii w
 
 ## Ndigal NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Boo joxee ndigal ak ñaari obje ("jox ma lii", "wax ko loolu"), euskera am na melokaan yu gàtt yu am njariñ:
+Boo joxee ndigal ak ñaari obje ("jox ma lii", "wax ko loolu"), euskera am na anam yu gàtt yu am njariñ:
 
 | Wolof | Euskera |
 |---|---|
@@ -135,7 +135,7 @@ Boo joxee ndigal ak ñaari obje ("jox ma lii", "wax ko loolu"), euskera am na me
 | Jox nu | *Emaguzu* |
 | Joxleen ma | *Emadazue* |
 
-Melokaan yii gudd lañu ngir jàng; ci A2 doyna **emadazu / esadazu / emaiozu / esaiozu** te nga xam ne dañuy jóge ci jëf *eman* / *esan*.
+Anam yii gudd lañu ngir jàng; ci A2 doy na **emadazu / esadazu / emaiozu / esaiozu** te nga xam ne dañuy jóge ci jëf *eman* / *esan*.
 
 ## "Ngir Yàlla" ak kàddu yu lewet
 
@@ -143,7 +143,7 @@ Ndigal ci euskera **du metti** boo yokkee baat bu yaru:
 
 - *Mesedez* — ngir Yàlla
 - *Ahal baduzu* — boo mënée
-- *Faborez* (yeneen bu ñàkkar)
+- *Faborez* (meneen waxin, ci waxu mbedd)
 - *Eskerrik asko aldez aurretik* — jërejëf bu njëkk
 
 > *Emadazu ogia, **mesedez**.*
@@ -151,10 +151,10 @@ Ndigal ci euskera **du metti** boo yokkee baat bu yaru:
 
 ## Ndigal (togg, yëgle, kër jàng)
 
-Ndigal mooy melokaan bu taxaw ci:
+Ndigal mooy anam bu taxaw ci:
 
 - **Togg:** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
-- **Kayit:** *Itxi atea. Ez ukitu. Erabili maskara.*
+- **Pankart:** *Itxi atea. Ez ukitu. Erabili maskara.*
 - **Kër jàng:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
 - **Doktoor:** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
 
@@ -164,4 +164,4 @@ Ndigal mooy melokaan bu taxaw ci:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kàddu ci aada:** ci euskera ton **bu metti** bu ndigal dafay wàññiku ak baat bi ak bér bi, du lu bare ak kàddu yu wër ("mën nga..."). Boo boolee ndigal bi ak *mesedez* walla ak mbëkë, doyna. Boo bëggee lu gëna yaru, laajal ci futir: *emango didazu...?* / *emango al didazu...?* (jox nga ma...?, dinaa ma jox...?).
+> **Kàddu ci aada:** ci euskera ton **bu metti** bu ndigal dafay wàññiku ak baat bi ak bér bi, du lu bare ak kàddu yu wër ("mën nga..."). Boo boolee ndigal bi ak *mesedez* walla ak muuñ, doy na. Boo bëggee lu gën a yaru, laajal ci futir: *emango didazu...?* / *emango al didazu...?* (jox nga ma...?, dinga ma jox...?).

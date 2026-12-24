@@ -5,7 +5,7 @@ code: 02-udaletxean
 unit: 08-eguneroko-gestioak
 level: a2
 order: 2
-title: Udaletxean — kayit ak ndaje
+title: Udaletxean — kayit ak randewu
 estimatedMinutes: 12
 covers:
 - a2-town-hall
@@ -19,20 +19,20 @@ exercises:
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = lisiitu dëkk; *errolda-agiria* = sërtifika bu lisiitu dëkk. Kayit bi ñu gëna laaj ci mëri.'
+  explanation: '*Errolda* = lisiitu dëkk; *errolda-agiria* = sërtifika bu lisiitu dëkk. Kayit bi ñu gën a laaj ci mëri.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" maanaam mooy…'
   options:
-  - Mën nga dem, ndaje amul
-  - War nañu laaj ndaje ci web bi
+  - Mën nga dem, randewu amul
+  - War nañu laaj randewu ci web bi
   - Web bi doxul
   - Ñoom ñoo lay woo
   answer: 1
-  explanation: '*Hitzordua* = ndaje bi (hitz + ordu: «waxtu bu baat») + *eskatu* = laaj. Kàddu bu sunu jamono.'
+  explanation: '*Hitzordua* = randewu bi (hitz + ordu: «waxtu bu baat») + *eskatu* = laaj. Kàddu bu sunu jamono.'
 - id: ex-a2-ge2-mc3
   type: multiple-choice
-  prompt: Ban kayit ñu lay laaj, lu wér, ci bépp fenetër?
+  prompt: Ban kayit ñu lay laaj, lu wér, ci bépp gise?
   options:
   - Aterkia
   - Bainujantzia
@@ -42,16 +42,16 @@ exercises:
   explanation: '*NANa* (Nortasun Agiri Nazionala) = kàrtu nasyonaal bi. Li ci des, ngir valiis bu unites bu jiitu la 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
-  prompt: Bëgg naa laaj ndaje = ___ eskatu nahi dut.
+  prompt: Bëgg naa laaj randewu = ___ eskatu nahi dut.
   answers:
   - hitzordua
-  explanation: '*Hitzordua eskatu* = laaj ndaje. Dinga ko dégg itam ni *txanda eskatu* (laaj sa yoon).'
+  explanation: '*Hitzordua eskatu* = laaj randewu. Dinga ko dégg itam ni *txanda eskatu* (laaj sa yoon).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank
-  prompt: Ban kayit war naa indi? = zer agiri ekarri behar ___?
+  prompt: Yan kayit laa war a indi? = zer agiri ekarri behar ___?
   answers:
   - ditut
-  explanation: 'Plireer (agiriak = kayit yu bare) → NOR-NORK plireer: behar **ditut**. Kàggu bi, saa su ne, plireer la, ngànt.'
+  explanation: 'Plireer (agiriak = kayit yu bare) → NOR-NORK plireer: behar **ditut**. Kayit yi, saa su ne, plireer lañu, ndeysaan.'
 - id: ex-a2-ge2-fc
   type: flashcards
   cards:
@@ -66,17 +66,17 @@ exercises:
   - eu: agiria
     es: kayit / sërtifika
   - eu: hitzordua
-    es: ndaje bi
+    es: randewu bi
   - eu: txanda
     es: yoon bi
   - eu: eskabidea
     es: kayitu ñaan
   - eu: bete
-    es: fees
+    es: feesal
   - eu: epea
     es: delé bi
   - eu: leihatila
-    es: fenetër bi
+    es: gise bi
   - eu: fotokopia
     es: fotokopi bi
   - eu: gidabaimena
@@ -87,22 +87,22 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Hitzordua eskatu
-    es: Laaj ndaje
+    es: Laaj randewu
   - eu: Eskabidea bete
-    es: Fees kayitu ñaan
+    es: Feesal kayitu ñaan
   - eu: NANaren fotokopia
     es: Fotokopi bu kàrtu nasyonaal
   - eu: Zein leihatilatan?
-    es: Ci ban fenetër?
+    es: Ci ban gise?
   - eu: Epea bukatu da
     es: Delé bi jeex na
   - eu: Doan da
     es: Amul njëg
 ---
 
-Kilifa bu mujj bu dund bu mag: **kàggu bi**. Noppilu: ak fukk baat yu tànn bu baax (*agiria, hitzordua, bete, epea…*) dinga rëcc ci bépp fenetër — ci euskera, itam, ak mbëkk bu liggéeykat bu mëri, ni kado.
+Kilifa bu mujj bu dund bu mag: **kayit yi**. Noppilu: ak fukki baat yu tànn bu baax (*agiria, hitzordua, bete, epea…*) dinga rëcc ci bépp gise — ci euskera, itam, ak muuñu liggéeykatu mëri bi, ni kado.
 
-## Kos bu kàggu
+## Kosu kayit yi
 
 | Wolof | Euskera |
 |---|---|
@@ -113,18 +113,18 @@ Kilifa bu mujj bu dund bu mag: **kàggu bi**. Noppilu: ak fukk baat yu tànn bu 
 | Kàrtu nasyonaal bi | *NANa* |
 | Permi bu wotoor | *gidabaimena* |
 | Kayitu ñaan | *eskabidea* |
-| Fees | *bete* |
-| Ndaje / yoon | *hitzordua / txanda* |
+| Feesal | *bete* |
+| Randewu / yoon | *hitzordua / txanda* |
 | Delé bi | *epea* |
-| Fenetër bi | *leihatila* |
+| Gise bi | *leihatila* |
 
-## Laaj ndaje (aada bu bees)
+## Laaj randewu (aada bu bees)
 
-> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — War nañu laaj ndaje bu njëkk, ci web bi walla ci telefon.
+> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — War nañu laaj randewu bu njëkk, ci web bi walla ci telefon.
 >
-> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Am naa ndaje ngir téy, ci fukk ak benn, ngir lisiitu dëkk.
+> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Am naa randewu ngir téy, ci fukk ak benn waxtu, ngir lisiitu dëkk.
 
-## Ci fenetër bi
+## Ci gise bi
 
 > *— Egun on. **Errolda-agiri bat behar dut**, banketxerako.*
 >
@@ -140,10 +140,10 @@ Kilifa bu mujj bu dund bu mag: **kàggu bi**. Noppilu: ak fukk baat yu tànn bu 
 
 ## Ñetti kàddu yu dund
 
-> ***Zer agiri ekarri behar ditut**?* — Ban kayit war naa indi?
+> ***Zer agiri ekarri behar ditut**?* — Yan kayit laa war a indi?
 >
 > ***Noiz arte** daukat epea?* — Ba kañ laa am delé?
 >
-> ***Nork sinatu behar du**?* — Kan war na sëñ?
+> ***Nork sinatu behar du**?* — Kan moo war a xaatim?
 
-> **Kàddu:** *hitzordua* ci baat yi mooy «waxtu bu baat» (*hitza* + *ordua*) — ndaje bu doktoor, bu mëri walla bu xol: benn baat. Konteks bi (ak kanam gi nga teg) mooy def li ci des. 😄
+> **Kàddu:** *hitzordua* baat ak baat mooy «waxtu bu baat» (*hitza* + *ordua*) — randewu bu doktoor, bu mëri walla bu xol: benn baat. Konteks bi (ak kanam gi nga teg) mooy def li ci des. 😄

@@ -5,7 +5,7 @@ code: 03-egunaren-momentuak
 unit: 07-rutina-diaria
 level: a1
 order: 3
-title: Jamono yu bés bi (goizean, arratsaldean, gauean)
+title: Jamonoy bés bi (goizean, arratsaldean, gauean)
 estimatedMinutes: 10
 covers:
 - parts-of-day
@@ -24,24 +24,24 @@ exercises:
   explanation: '"Goiz" = suba; ak lokatif "-ean": "ci suba".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: "Bëgg nga wax \"juróom-ñett ci suba\". Naka ngay ko wax?"
+  prompt: "Bëgg nga wax \"juróom-ñetti waxtu ci suba\". Naka nga koy waxe?"
   options:
     - "zortziak goizean"
     - "goizeko zortziak"
     - "goiz zortziak"
     - "zortzi goizeko"
   answer: 1
-  explanation: "Ngir wone suba/ngoon, nga teg jamono bu bés bi ak sufiks \"-(e)ko\" ci kanam: *goizeko zortziak* (juróom-ñett ci suba)."
+  explanation: "Ngir wone suba/ngoon, nga teg jamonoy bés bi ak sufiks \"-(e)ko\" ci kanam: *goizeko zortziak* (juróom-ñetti waxtu ci suba)."
 - id: ex-03-em-fb1
   type: fill-in-blank
-  prompt: Ci ngoon = ___ (fatale baat bi yépp).
+  prompt: Ci ngoon = ___ (bindal baat bi yépp).
   answers:
   - arratsaldean
   - Arratsaldean
   explanation: '"Arratsalde" = ngoon; ak lokatif "-(e)an": *arratsaldean* (ci ngoon).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: Ci guddi = ___ (fatale baat bi yépp).
+  prompt: Ci guddi = ___ (bindal baat bi yépp).
   answers:
   - gauean
   - Gauean
@@ -89,11 +89,11 @@ exercises:
   - eu: gauean
     es: ci guddi
   - eu: goizeko zortziak
-    es: juróom-ñett ci suba
+    es: juróom-ñetti waxtu ci suba
   - eu: arratsaldeko hirurak
-    es: ñett ci ngoon
+    es: ñetti waxtu ci ngoon
   - eu: gaueko hamarrak
-    es: fukk ci guddi
+    es: fukki waxtu ci guddi
   - eu: gaur
     es: téy
   - eu: atzo
@@ -102,9 +102,9 @@ exercises:
     es: ëllëg
 ---
 
-Jamono yu bés bi ci euskera dañuy dox ak ñaari sufiks (suffixe) yu mag: **`-(e)an`** ("ci") ak **`-(e)ko`** ("bu"). Li baax mooy dañuy boole ci anam bu dëppoo ak baat yépp.
+Jamonoy bés bi ci euskera dañuy dox ak ñaari sufiks (suffixe) yu mag: **`-(e)an`** ("ci") ak **`-(e)ko`** ("bu"). Li baax mooy dañuy boole ci anam bu dëppoo ak baat yépp.
 
-## Baat yu njëkk
+## Baat yu ñu miin
 
 | Euskera | Wolof |
 |---|---|
@@ -138,16 +138,16 @@ Ngir wone **ban waxtu ci bés bi**, nga teg baat bi ak **-(e)ko** ci kanam waxtu
 
 | Waxtu bu mat | Euskera |
 |---|---|
-| juróom-ñett ci suba | **goizeko zortziak** |
-| fukk ak ñaar ci njolloor | **eguerdiko hamabiak** |
-| juróom ci ngoon | **arratsaldeko bostak** |
-| juróom-ñent ci guddi | **gaueko bederatziak** |
+| juróom-ñetti waxtu ci suba | **goizeko zortziak** |
+| fukk ak ñaari waxtu ci njolloor | **eguerdiko hamabiak** |
+| juróomi waxtu ci ngoon | **arratsaldeko bostak** |
+| juróom-ñeenti waxtu ci guddi | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — Damay yewwu ci juróom-ñaar ci suba.
+> *Goizeko zazpietan esnatzen naiz.* — Damay yewwu ci juróom-ñaari waxtu ci suba.
 >
-> *Arratsaldeko hirurak dira.* — Ñett ci ngoon la.
+> *Arratsaldeko hirurak dira.* — Ñetti waxtu ci ngoon la.
 
-## Marku yu waxtu yu njëkk
+## Marku yu waxtu yu ñu miin
 
 Yii di ñëw bés bu ne:
 
@@ -158,10 +158,10 @@ Yii di ñëw bés bu ne:
 | *bihar* | ëllëg |
 | *etzi* | gannaaw ëllëg |
 | *orain* | léegi |
-| *gero* | gannaaw |
+| *gero* | gannaaw loolu |
 | *lehen* | bu njëkk |
 
-> Moytu: **bihar** (bés bi ci topp, "ëllëg") ak **goiza** (suba, ba njolloor). Ci euskera ñaari baat lañu. Ci wolof itam, ëllëg ak suba, ñaari baat lañu.
+> Moytu: **bihar** (bés bi ci topp, "ëllëg") ak **goiza** (suba, ba njolloor). Ci euskera ñaari baat lañu. Ci wolof, «suba» mën na tekki ñaar yépp (suba si, walla ëllëg); ci euskera déet.
 
 ## Boole lépp
 
@@ -169,6 +169,6 @@ Yii di ñëw bés bu ne:
 >
 > *Atzo arratsaldean zinemara joan ginen.* — Démb ci ngoon dem nanu sinemaa.
 >
-> *Gaur gaueko hamarretan afalduko dut.* — Téy ci fukk ci guddi dinaa reer.
+> *Gaur gaueko hamarretan afalduko dut.* — Téy ci fukki waxtu ci guddi dinaa reer.
 
-> **Kàddu ci aada:** Euskal Herria dañu ko xam ci *iluntze* — waxtu timis wi, mbooloom xarit yi di génn *poteo* (wër wu naan yu ndaw, zurito). Du ngoon, du guddi: jamono bu bés la, am na boppam.
+> **Kàddu ci aada:** Euskal Herria dañu ko xam ci *iluntze* — waxtu timis wi, mbooloom xarit yi di génn *poteo* (wër wu naan yu ndaw, zurito). Du ngoon, du guddi: jamonoy bés bi la, am na boppam.

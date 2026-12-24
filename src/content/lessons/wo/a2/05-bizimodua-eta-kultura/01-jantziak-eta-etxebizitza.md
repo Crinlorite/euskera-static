@@ -5,7 +5,7 @@ code: 01-jantziak-eta-etxebizitza
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 1
-title: Jantziak eta etxebizitza — yére ak logamaa, lu gëna yaatu
+title: Jantziak eta etxebizitza — yére ak logamaa, lu gën a yaatu
 estimatedMinutes: 13
 covers:
 - a2-clothes-extended
@@ -25,15 +25,15 @@ exercises:
   type: multiple-choice
   prompt: Lan mooy maanaa "neurri txikiagoa daukat"?
   options:
-  - Am naa taay bu gëna mag
-  - Am naa taay bu gëna tuuti
+  - Am naa taay bu gën a mag
+  - Am naa taay bu gën a tuuti
   - Soxla naa taay
-  - Tuuti naa
+  - Maa gën a tuuti
   answer: 1
-  explanation: '*Neurri* = taay / natt. *Neurri txikiagoa* = taay bu gëna tuuti.'
+  explanation: '*Neurri* = taay / natt. *Neurri txikiagoa* = taay bu gën a tuuti.'
 - id: ex-a2-bz1-fb1
   type: fill-in-blank
-  prompt: Soxla naa taay bu gëna mag = ___ handiagoa behar dut.
+  prompt: Soxla naa taay bu gën a mag = ___ handiagoa behar dut.
   answers:
   - Neurri
   explanation: '*Neurri* = taay.'
@@ -50,7 +50,7 @@ exercises:
     - { eu: "txapela", es: "beree" }
     - { eu: "kapela", es: "mbaxana" }
     - { eu: "neurria", es: "taay / natt" }
-    - { eu: "probatu", es: "jéem" }
+    - { eu: "probatu", es: "natt yére" }
     - { eu: "probagela", es: "kabin" }
     - { eu: "etxebizitza", es: "logamaa" }
     - { eu: "pisua", es: "apartamaa" }
@@ -79,7 +79,7 @@ exercises:
     es: manto
 ---
 
-Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taay, kabin, aksesoar**, ak **logamaa mu nekk bérab bu nit** (luwaas, boroom, gox, jardin).
+Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: **taay, kabin, aksesoar**, ak **logamaa ni bérab bu nit ñiy dundandoo** (luwaas, boroom, gox, jardin).
 
 ## Yére: kos A2
 
@@ -97,7 +97,7 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 | | trëk | *txandala* |
 | | jaket | *jaka* |
 | | manto | *beroki(a)* |
-| | yére bu taw | *euri-jantzia* |
+| | yérey taw | *euri-jantzia* |
 | Dàll | dàll | *zapatak* |
 | | bot | *botak* |
 | | baske | *zapatilak* |
@@ -113,16 +113,16 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 
 | Wolof | Euskera |
 |---|---|
-| Am nga taay bu gëna mag? | *Neurri **handiagorik** baduzu?* |
-| Taay bu gëna tuuti, ngir Yàlla | *Neurri txikiago bat, mesedez* |
-| Mën naa ko jéem? | *Proba dezaket?* |
+| Am nga taay bu gën a mag? | *Neurri **handiagorik** baduzu?* |
+| Taay bu gën a tuuti, ngir Yàlla | *Neurri txikiago bat, mesedez* |
+| Mën naa ko natt? | *Proba dezaket?* |
 | Kabin bi | *Probagela* |
 | Ñaata la? | *Zenbat balio du?* |
 | Wàññi nañu ko | *Beherapenetan dago* |
 | Dinaa ko jël | *Hartu egingo dut* |
-| Dëppul ma bu baax | *Ez zait ondo geratzen* |
-| Dëpp na ma bu metti | *Estu geratzen zait* |
-| Dëpp na ma bu yaatu | *Lasai geratzen zait* |
+| Jekkul ma | *Ez zait ondo geratzen* |
+| Dafa ma xat | *Estu geratzen zait* |
+| Dafa ma yaatu | *Lasai geratzen zait* |
 
 ## Taay
 
@@ -139,12 +139,12 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 |---|---|
 | Logamaa | *etxebizitza* |
 | Apartamaa | *pisua* |
-| Kër bu benn njaboot | *familia bakarreko etxea* |
+| Këru benn njaboot | *familia bakarreko etxea* |
 | Këru mbey | *baserria* |
 | Gox bu yàgg / gox | *alde zaharra / auzoa* |
 | Taax | *eraikina* |
 
-### Yenn yu bees
+### Pàcc yu bees
 
 | Wolof | Euskera |
 |---|---|
@@ -153,7 +153,7 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 | Jardin | *lorategia* |
 | Garaas | *garajea* |
 | Debaras | *trastelekua* |
-| Asãsëer | *igogailua* |
+| Asaasëer | *igogailua* |
 | Bunt bu mag | *atari* |
 
 ## Luwaas / jënd
@@ -172,7 +172,7 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 | Kominote | *Komunitatea* |
 | Dëkkandoo yi | *Bizilagunak* |
 
-## Mël logamaa
+## Melal logamaa
 
 | Melokaan | Euskera |
 |---|---|
@@ -187,7 +187,7 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 | Bu am riir | *Zaratatsua* |
 | Ci digg dëkk | *Erdialdean dago* |
 
-## Kàddu bu gàtt: yéené apartamaa
+## Mbind mu gàtt: yëgley apartamaa
 
 > *Donostiako alde zaharrean **etxebizitza** berria **alokairuan**. Hiru logela, sukalde berriztatua, egongela zabala eta bi komun. **Terraza** txiki bat **lorategira** ematen duena. Eraikinak **igogailua** dauka, eta auzoa oso **lasaia eta argitsua** da. Hileko alokairua: 1.100 euro. **Fidantza**: bi hilabete. Interesatuek deitu **jabeari**.*
 
@@ -209,4 +209,4 @@ Ci A1 gis nga kos bu njëkk ci **yére** ak **kër**. Ci A2 yaatal nga ko: **taa
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Kàddu ci aada:** ci dëkk yu Bask yu bare, bitik bu jege nit ñi am na doole ba tay. *Dendari* ak *bezeroa* (kiliyaŋ) dañuy waxante bu jege: laaj yi jub nañu, yëgël tuuti, te mën nga waxtaan njëg ci bitik yu tuuti. Jàngal itam *eskerrik asko* ak *agur* bu ngay génn — saa su ne.
+> **Kàddu ci aada:** ci dëkk yu Bask yu bare, bitik bu jege nit ñi am na doole ba tay. *Dendari* ak *bezeroa* (kiliyaŋ) dañuy waxante bu jege: laaj yi jub nañu, protokol bi néew na, te mën nga waxaale ci bitik yu tuuti. Jàngal itam *eskerrik asko* ak *agur* bu ngay génn — saa su ne.

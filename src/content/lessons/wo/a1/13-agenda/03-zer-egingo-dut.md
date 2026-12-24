@@ -75,9 +75,9 @@ exercises:
     es: dinaa ko indi
 ---
 
-**Futir bu jege** ci euskera dafa yéegu: nga yokk partikil ci jëf (verbe) bi ci meloom bu njëkk, te nga denc jëf ju taxaw (auxiliaire) bi ci prezan. Ak njàng bii mën nga ubbi lu nekk ci "dinaa def, dinaa dem, dinaa gis...".
+**Futir bu jege** ci euskera dafa topp benn yoon rekk: nga yokk partikil ci jëf (verbe) bi ci meloom bu njëkk, te nga denc jëf ju taxaw (auxiliaire) bi ci prezan. Ak njàng bii mën nga ubbi lu nekk ci "dinaa def, dinaa dem, dinaa gis...".
 
-## Yor bu benn rëdd
+## Sàrt bu benn rëdd
 
 > **Jëf bu njëkk + `-ko` walla `-go` + jëf ju taxaw (prezan)**
 
@@ -89,7 +89,7 @@ exercises:
 | *jan* (lekk) | jan | jan**go** | *Pizza **jango dugu*** (Dinanu lekk pisa) |
 | *eskatu* (laaj) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (Dinaa laaj kafe) |
 
-## Yor bu `-ko` ak `-go`
+## Sàrt bu `-ko` ak `-go`
 
 Tànneef bu baat la rekk:
 
@@ -105,11 +105,11 @@ Ay misaal:
 - *erosi* → *erosi**ko*** (i + ko)
 - *eskatu* → *eskatu**ko*** (u + ko)
 
-> Bu nga juum te wax *joan-ko*, ñépp mën nañu ko dégg. Waaye dogu bu jub te yomb mooy *joan**go***.
+> Bu nga juum te wax *joan-ko*, ñépp mën nañu ko dégg. Waaye anam bu jub te yomb mooy *joan**go***.
 
 ## Jëf ju taxaw bi ci **prezan** la
 
-Doonta kàddu gi jëm na futir, jëf ju taxaw bi **du soppeeku**:
+Doonte kàddu gi jëm na ci futir, jëf ju taxaw bi **du soppeeku**:
 
 | Persona | Jëf ju taxaw (NOR) | Misaal |
 |---|---|---|
@@ -151,4 +151,4 @@ Ak laaj bi:
 - ***Etorriko al zara**?* — Ndax dinga ñëw?
 - ***Joango al gara** mendira?* — Ndax dinanu dem tund?
 
-> **Kàddu ci aada:** ci euskera futir bi ak *-ko/-go* dees na ko jëfandikoo itam ci ay kàddu yu ci wolof di nekk prezan rekk: *Zer hartuko duzu?* — "Lan ngay jël?" (léegi walla ci kanam). Benn la ci "baat" yi gëna am solo ci làkk wi; bu nopp bi ko xamee bu gaaw, gëna baax.
+> **Kàddu ci aada:** ci euskera futir bi ak *-ko/-go* dees na ko jëfandikoo itam ci ay kàddu yu ci wolof di nekk prezan rekk: *Zer hartuko duzu?* — "Lan ngay jël?" (léegi walla ci kanam). Benn la ci "baat" yi gën a am solo ci làkk wi; bu nopp bi ko xamee bu gaaw, gën a baax.

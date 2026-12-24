@@ -21,12 +21,12 @@ exercises:
   - Agur!
   - Nor zara?
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Ndax dinga ma teg…, ngir Yàlla?". Tëral bu yaru te bu bari.'
+  explanation: '"Jarriko al didazu… mesedez?" = "Ndax mën nga ma jox…, ngir Yàlla?". Tëral bu yaru te bu bari.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" mooy…'
   options:
-  - Dinna ko jël (damay ko jënd)
+  - Dinaa ko jël (dama koy jënd)
   - Bëgguma ko
   - Ndax am nga ko?
   - Seer na
@@ -38,14 +38,14 @@ exercises:
   answers:
   - Azkena
   - azkena
-  explanation: '*Azkena, mesedez?* mooy kàddu bu kenn ngir xam kan mooy ka mujj ci fil.'
+  explanation: '*Azkena, mesedez?* mooy kàddu bi ñépp di wax ngir xam kan mooy ka mujj ci fil.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'Jaaykat bi: "Am na geneen?" ci euskera = "___?"'
+  prompt: 'Jaaykat bi: "Am na leneen?" ci euskera = "___?"'
   answers:
   - Besterik
   - besterik
-  explanation: '*Besterik?* walla *Besterik nahi duzu?* — "am na geneen?" / "bëgg nga geneen?"'
+  explanation: '*Besterik?* walla *Besterik nahi duzu?* — "am na leneen?" / "bëgg nga leneen?"'
 - id: ex-erostera-fc
   type: flashcards
   cards:
@@ -54,15 +54,15 @@ exercises:
   - eu: Zer nahi duzu?
     es: Lan nga bëgg?
   - eu: Jarriko al didazu...?
-    es: Ndax dinga ma teg...?
+    es: Ndax mën nga ma jox...?
   - eu: Hartuko dut
-    es: Dinna ko jël
+    es: Dinaa ko jël
   - eu: Eman X mesedez
     es: Jox ma X, ngir Yàlla
   - eu: Besterik?
-    es: Am na geneen?
+    es: Am na leneen?
   - eu: Ez, besterik ez
-    es: Déedéet, dara geneen
+    es: Déedéet, dara leneen
   - eu: Tori!
     es: Jëlal!
   - eu: Eskerrik asko!
@@ -71,11 +71,11 @@ exercises:
     es: Yow itam! (tontu ci jërejëf)
 ---
 
-Njàng bii dafay jàngal kàddu yi ñuy waxaat ci bitik. Ak ñent walla juróom kàddu, mën nga taxaw ci mbir bu ne.
+Njàng bii dafay jàngal kàddu yi ñuy waxaat ci bitik. Ak ñeent walla juróomi kàddu, mën nga taxaw ci mbir bu ne.
 
-## Aada ju njëkk
+## Aada ci tuur bi
 
-Ci bitik yu tuuti am na fil. Kàddu bu njëkk bu nga duggee mooy:
+Ci bitik yu tuuti am na fil. Kàddu bu ñu miin bu nga duggee mooy:
 
 - **Azkena, mesedez?** — Ka mujj, ngir Yàlla?
 
@@ -91,8 +91,8 @@ Bu sa yoon àggee, dinañu la wax:
 | Euskera | Wolof | Baat |
 |---|---|---|
 | **Eman kilo bat sagar, mesedez.** | Jox ma benn kilo pom, ngir Yàlla. | jub, dal |
-| **Jarriko al didazu kilo bat sagar?** | Ndax dinga ma teg benn kilo pom? | yaru (futir (futur) + yaru) |
-| **Hartuko dut kilo bat sagar.** | Dinna jël benn kilo pom. | dëggal tànneef |
+| **Jarriko al didazu kilo bat sagar?** | Ndax mën nga ma jox benn kilo pom? | yaru (futir (futur) + yaru) |
+| **Hartuko dut kilo bat sagar.** | Dinaa jël benn kilo pom. | dëggal tànneef |
 
 > *-Ko / -go* mooy marku futir: *jarri → jarriko*, *hartu → hartuko*. Dees na ko jëfandikoo lool ngir nooyal laaj.
 
@@ -100,12 +100,12 @@ Bu sa yoon àggee, dinañu la wax:
 
 - **Nolakoa nahi duzu?** — Naka nga ko bëgg? (ban xeet / ban anam)
 - **Zenbat nahi duzu?** — Ñaata nga bëgg?
-- **Besterik?** / **Besterik nahi duzu?** — Am na geneen?
+- **Besterik?** / **Besterik nahi duzu?** — Am na leneen?
 - **Pentsatu duzu?** — Xalaat nga ko?
 
 Te ngir jeex:
 
-- **Ez, besterik ez. Eskerrik asko.** — Déedéet, dara geneen. Jërejëf bu bare.
+- **Ez, besterik ez. Eskerrik asko.** — Déedéet, dara leneen. Jërejëf bu bare.
 
 ## Jeexal jënd bi
 

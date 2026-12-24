@@ -24,7 +24,7 @@ exercises:
   explanation: '*Uste dut + -ela* = "foog naa ne…" ak jëf bu dugg ci -ela. *Da → dela*.'
 - id: ex-a2-de4-mc2
   type: multiple-choice
-  prompt: Naka nga wax "ndax" bu doon sufiks bu dugg ci euskera?
+  prompt: Naka lañuy waxe "ndax" bu doon sufiks bu dugg ci euskera?
   options:
   - zeren
   - beraz
@@ -44,7 +44,7 @@ exercises:
   - eu: uste dut
     es: foog naa
   - eu: iruditzen zait
-    es: mel na ma
+    es: dafa ma mel ni
   - eu: nire ustez
     es: ci sama xalaat
   - eu: badakit
@@ -92,18 +92,18 @@ Ci A2, wax sa xalaat mooy benn **xam-xam bu mag**. Njàng bii jox na la:
 | Wolof | Euskera |
 |---|---|
 | Foog naa ne… | *Uste dut...* |
-| Mel na ma ne… | *Iruditzen zait...* |
+| Dafa ma mel ni… | *Iruditzen zait...* |
 | Ci sama xalaat | *Nire ustez* |
-| Ci man | *Niretzat* |
+| Ngir man | *Niretzat* |
 | Xam naa ne… | *Badakit...* |
 | Maa ànd | *Ados nago* |
 | Ànduma | *Ez nago ados* |
-| Dëgg nga | *Arrazoia duzu* |
+| Yaa am dëgg | *Arrazoia duzu* |
 | Dëgg la | *Egia da* |
 
 ## Kàddu bu dugg ak -**ela**
 
-Bu xalaat bi indi beneen kàddu, jëf (verbe) bu dugg bi am na sufiks (suffixe) **-(e)la** ("ne…"). Soppi bi njëkk na:
+Bu xalaat bi indi beneen kàddu, jëf (verbe) bu dugg bi am na sufiks (suffixe) **-(e)la** ("ne…"). Soppi bi dafa topp benn yoon rekk:
 
 | Ñàkk sufiks | Ak -ela | Wolof |
 |---|---|---|
@@ -119,9 +119,9 @@ Bu xalaat bi indi beneen kàddu, jëf (verbe) bu dugg bi am na sufiks (suffixe) 
 
 > *Uste dut Anboto pozik **dagoela**.* — Foog naa ne Anboto kontaan na.
 >
-> *Badakit gauza zailak gertatu **direla**.* — Xam naa ne ay mbir yu jafe ñëw nañu.
+> *Badakit gauza zailak gertatu **direla**.* — Xam naa ne ay mbir yu jafe xew nañu.
 >
-> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Leer na ne gëna baax a wax ci euskera.
+> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Leer na ne moo gën a mën a wax ci euskera.
 
 ## Negasooŋ bu xalaat: -**enik**
 
@@ -131,7 +131,7 @@ Bu nga wax "**fooguma ne** + jëf", sufiks bu kàddu bu dugg bi soppeeku di **-e
 |---|---|
 | Fooguma ne baax na | *Ez dut uste ona **denik*** |
 | Fooguma ne dinañu ñëw | *Ez dut uste etorriko **direnik*** |
-| Meluma ne dëgg la | *Ez zait iruditzen egia **denik*** |
+| Melul ma ni dëgg la | *Ez zait iruditzen egia **denik*** |
 
 > Mooy melo bu bopp ci negasooŋ ak jëf yu xalaat. Ci dëggal: *uste dut ona **dela***. Ci negasooŋ: *ez dut uste ona **denik***.
 
@@ -156,7 +156,7 @@ Mbind yii di boole melokaan + *da* + kàddu ak -ela:
 
 Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 
-### Sufiks -**lako** (bu dugg, bi gëna bari)
+### Sufiks -**lako** (bu dugg, bi gën a bari)
 
 > **jëf + -lako**
 
@@ -178,7 +178,7 @@ Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 | Ndax am na solo | *…, **zeren** garrantzitsua baita* |
 | …, ndax ñëw na | *…, **zeren** etorri baita* |
 
-> Lii mooy anam bu kàddu bu njëkk, ni ci ay làkk yu romaan. Gëna yéeme walla ci kàddu yu xibaar la. Ci wax, *-lako* lañu gëna tànn.
+> Lii mooy anam bu kàddu bu njëkk, ni ci ay làkk yu romaan. Gën a ofisel walla ci kàddu yu xibaar la. Ci wax, *-lako* lañu gën a tànn.
 
 ## Waxtaan bu gàtt
 
@@ -195,19 +195,19 @@ Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 | Wolof | Euskera |
 |---|---|
 | Foog naa ne am na solo | *Garrantzitsua **dela** uste dut* |
-| Xam naa ne dëgg la | *Arrazoia **duela** badakit* |
+| Xam naa ne am na dëgg | *Arrazoia **duela** badakit* |
 | Fooguma ne dinañu ñëw | *Ez dut uste etorriko **direnik*** |
 | Leer na ne am na jafe-jafe | *Argi dago arazoak **dituela*** |
 | Ndax feebar na | *Gaixorik **dagoelako*** |
 | Ndax sedd na | *Hotz **egiten duelako*** |
 
-## Yeer yu faral
+## Fiir yi gën a bari
 
 1. **Bul fàtte ñaari wàll: -ela ci dëggal, -enik ci negasooŋ bu xalaat.**
 2. **Sufiks -ela taq na ci jëf bu ñu soppi**, du ci partisip (participe): *etorriko da → etorriko **dela***.
-3. **Bu xalaat bi di gëna dëgër, yenn làkk dañuy jëfandikoo subjonctif**, ci euskera amul wuute bu metti: *uste dut ondo dagoela* (foog naa ne baax na) ak *ez dut uste ondo dagoenik* (fooguma ne baax na) ay sufiks yu wuute lañu, waaye du melo bu formal bu noonu.
+3. **Bu xalaat bi di gën a dëgër, yenn làkk dañuy jëfandikoo subjonctif**, ci euskera amul wuute bu metti: *uste dut ondo dagoela* (foog naa ne baax na) ak *ez dut uste ondo dagoenik* (fooguma ne baax na) ay sufiks yu wuute lañu, waaye du melo bu formal bu noonu.
 
-> **Kàddu ci njàng:** kàddu *Nire ustez + kàddu + -lako + kàddu* mooy jumtukaay bu A2 bu gëna jariñoo ngir wax sa xalaat ak sa ngirte. Misaal:
+> **Kàddu ci njàng:** kàddu *Nire ustez + kàddu + -lako + kàddu* mooy jumtukaay bu A2 bi gën a am njariñ ngir wax sa xalaat ak sa ngirte. Misaal:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Ci sama xalaat, jàng euskera am na solo ndax mooy làkk bu sunu réew".)

@@ -38,10 +38,10 @@ exercises:
   answers:
   - Datorren
   - datorren
-  explanation: '*Datorren* — "bi di ñëw" (ci baat yi: "di ñëw"). *Datorren astean* mooy dogu bu ñu faral.'
+  explanation: '*Datorren* — "bi di ñëw" (baat ak baat: "di ñëw"). *Datorren astean* mooy anam bu ñu faral.'
 - id: ex-noiz-fb2
   type: fill-in-blank
-  prompt: '"Kañ nga ñëw?" = ___ zatoz?'
+  prompt: '"Kañ ngay ñëw?" = ___ zatoz?'
   answers:
   - Noiz
   - noiz
@@ -70,7 +70,7 @@ exercises:
   - eu: orain
     es: léegi
   - eu: gero
-    es: gannaaw, ci kanam
+    es: gannaaw loolu, ci kanam
   - eu: lehen
     es: bu njëkk
   - eu: noiz?
@@ -92,9 +92,9 @@ exercises:
     es: at mi di ñëw
 ---
 
-Ngir wax ci plan yi, war nga xam kàddu yi ci waxtu. Fii nga am yi ci yoonu pase-prezan-futir, ak yi gëna bare ci futir bu jege.
+Ngir wax ci plan yi, war nga xam kàddu yi ci waxtu. Fii nga am yi ci yoonu pase-prezan-futir, ak yi gën a bare ci futir bu jege.
 
-## Yoonu njëkk bi
+## Yoon bu ñu miin bi
 
 | Euskera | Wolof |
 |---|---|
@@ -117,7 +117,7 @@ Ngir wax "ayubés bi di ñëw", "weer wi di ñëw" dees na jëfandikoo **datorre
 | *datorren hilean* | weer wi di ñëw |
 | *datorren urtean* | at mi di ñëw |
 
-`Datorren` maanaam mooy "bi di ñëw". Melo la bu jëf wi *etorri* (ñëw) di jël. Li am solo mooy jàng ko ni benn dogu.
+`Datorren` maanaam mooy "bi di ñëw". Melo la bu jëf wi *etorri* (ñëw) di jël. Li am solo mooy jàng ko ni benn anam.
 
 ## "Bii" — `hau` / `honetan`
 
@@ -132,7 +132,7 @@ Ngir "ayubés bii", "wikën bii":
 | Euskera | Wolof |
 |---|---|
 | *orain* | léegi |
-| *gero* | gannaaw, ci kanam |
+| *gero* | gannaaw loolu, ci kanam |
 | *lehen* | bu njëkk |
 | *gaur goizean* | téy ci suba |
 | *gaur arratsaldean* | téy ci ngoon |
@@ -144,7 +144,7 @@ Ngir "ayubés bii", "wikën bii":
 ## Laaj ci waxtu
 
 - **Noiz?** — Kañ?
-- **Noiz etorriko zara?** — Kañ dinga ñëw?
+- **Noiz etorriko zara?** — Kañ ngay ñëw?
 - **Noiz egingo dugu afaria?** — Kañ lanu di reer?
 
 ## Misaal ci kàddu
@@ -154,4 +154,4 @@ Ngir "ayubés bii", "wikën bii":
 - *Datorren astean lan asko izango dut.* — Ayubés bi di ñëw dinaa am liggéey lu bare.
 - *Asteburu honetan ez dut planik.* — Wikën bii amuma plan.
 
-> **Kàddu ci aada:** ci euskera "suba" ni xaaj bu bés bi mooy *goiza*, te "ëllëg" ni bés bi ci topp mooy *bihar*. Kàddu gi *bihar goizean* ("ëllëg ci suba") boole na ñaar yi. Ci waxtaan yu njëkk, lu bare la ñu juum ci dogu bii, moo tax baax na nga ko denc dale ndoorte.
+> **Kàddu ci aada:** ci euskera "suba" ni xaaj bu bés bi mooy *goiza*, te "ëllëg" ni bés bi ci topp mooy *bihar*. Kàddu gi *bihar goizean* ("ëllëg ci suba") boole na ñaar yi. Ci waxtaan yu njëkk, lu bare la ñu juum ci anam bii, moo tax baax na nga ko denc dale ndoorte.

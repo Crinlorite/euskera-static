@@ -1,6 +1,6 @@
 code: a2
 name: A2 Niwoo
-description: Niwoo bu yomb. Dégg bu sa bopp ak jëfandikoo bu sa bopp ci mbir yu bés bi yu faral, ak nettali ci pase (passé), plan yu futir (futur) ak gis-gis yu yomb.
+description: Niwoo bu yomb. Dégg bu sa bopp ak jëfandikoo bu sa bopp ci mbir yu bés bi yu bare, ak nettali ci pase (passé), plan yu futir (futur) ak gis-gis yu yomb.
 order: 2
 status: active
 beta: false
@@ -58,7 +58,7 @@ curriculum:
 - id: a2-nongo-noizko
   title: 'Kas NONGO/NOIZKO (-ko, -tako): mel bu bérab ak waxtu (Bilboko, atzoko)'
 - id: a2-comp-superiority
-  title: 'Konparatif (comparatif) bu gëna: -ago, baino...-ago (handiagoa da, baino altuagoa)'
+  title: 'Konparatif (comparatif) bu gën a mag: -ago, baino...-ago (handiagoa da, baino altuagoa)'
 - id: a2-comp-equality
   title: 'Konparatif bu yam: bezain, adina/beste (zu bezain ona, zuk adina)'
 - id: a2-comp-superlative
@@ -66,7 +66,7 @@ curriculum:
 - id: a2-comp-excess
   title: 'Lool ak tuuti: -egi, gehiegi, gutxiegi (handiegia, gehiegi jan dut)'
 - id: a2-comp-progressive
-  title: 'Konparatif bu dox: gero eta ...ago (saa su ne gëna / saa su ne gëna néew)'
+  title: 'Konparatif bu dox: gero eta ...ago (di gën a / di gën a néew)'
 - id: a2-opinion
   title: 'Wax sa gis-gis: nire ustez, uste dut, iruditzen zait, ados nago'
 - id: a2-feelings

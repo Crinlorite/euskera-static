@@ -5,7 +5,7 @@ code: 03-aurrean-atzean
 unit: 05-mi-pueblo
 level: a1
 order: 3
-title: Barab yu xoot (kanam, ginnaaw, ci wet…)
+title: Pozisyoŋ ci barab (kanam, ginnaaw, ci wet…)
 estimatedMinutes: 12
 covers:
 - spatial-positions
@@ -99,9 +99,9 @@ exercises:
     es: fa
 ---
 
-Bu xamoo wax "mu ngi ci X", li ci topp mooy wax **fan la nekk bu leer**: ci kaw, ci suuf, ci wet, ci ginnaaw… Ci euskera, pozisyoŋ yii saa su ne dañu leen di tabax ak melokaan **barab bu firnde + pozisyoŋ**.
+Boo xamee wax "mu ngi ci X", li ci topp mooy wax **fan la nekk bu leer**: ci kaw, ci suuf, ci wet, ci ginnaaw… Ci euskera, pozisyoŋ yii saa su ne dañu leen di tabax ak modeel **barab bu firnde + pozisyoŋ**.
 
-## Pozisyoŋ yu njëkk
+## Pozisyoŋ yu ñu miin
 
 | Euskera | Wolof |
 |---|---|
@@ -119,18 +119,18 @@ Bu xamoo wax "mu ngi ci X", li ci topp mooy wax **fan la nekk bu leer**: ci kaw,
 
 ## Naka ñu leen di tabaxe: -(r)en + pozisyoŋ
 
-Kàddu bu njëkk mooy **(firnde)-(r)en + pozisyoŋ**. Firnde bi jël na jenitif (génitif) `-(r)en`:
+Kàddu bu ñu miin mooy **(firnde)-(r)en + pozisyoŋ**. Firnde bi jël na jenitif (génitif) `-(r)en`:
 
-| Euskera | Wolof (ci baat yi) |
+| Euskera | Wolof (baat ak baat) |
 |---|---|
-| **mahaiaren gainean** | ci kaw taabal bi (ci baat yi: "taabal bi, ci kaw") |
+| **mahaiaren gainean** | ci kaw taabal bi (baat ak baat: "taabal bi, ci kaw") |
 | **etxearen aurrean** | ci kanamu kër gi |
 | **elizaren atzean** | ci ginnaawu egliz bi |
 | **parkearen ondoan** | ci wetu parkk bi |
 | **kutxaren barruan** | ci biiru boyet bi |
 | **bi mendien artean** | ci diggante ñaari tund yi |
 
-Melokaan: firnde bi jiitu na, **gannaaw** pozisyoŋ bi. Ci wolof, mooy lënju loolu: pozisyoŋ bi jiitu na ("ci kaw taabal bi").
+Modeel: firnde bi jiitu na, pozisyoŋ bi **topp ci**. Ci wolof, safaanu loolu la: pozisyoŋ bi jiitu na ("ci kaw taabal bi").
 
 ## Misaal yu mat
 
@@ -144,7 +144,7 @@ Melokaan: firnde bi jiitu na, **gannaaw** pozisyoŋ bi. Ci wolof, mooy lënju lo
 
 Ngir wone bu gaaw, am na ñetti abverb (adverbe) — **ñetti sori** lañu, ni ci wolof (*fii / foofu / fale*):
 
-| Euskera | Wolof | Kaň |
+| Euskera | Wolof | Kañ |
 |---|---|---|
 | *hemen* | fii | jege kàddukat bi |
 | *hor* | foofu | jege ki ngay waxal |
@@ -155,7 +155,7 @@ Ngir wone bu gaaw, am na ñetti abverb (adverbe) — **ñetti sori** lañu, ni c
 Misaal yu gaaw:
 
 - **Hemen** taberna bat dago. — Fii am na benn bar.
-- **Hor** parkea dago. — Foofu parkk bi nekk.
+- **Hor** parkea dago. — Foofu la parkk bi nekk.
 - **Han** dago euskaltegia. — Euskaltegi bi fa la nekk.
 
 ## Waxtaan bu ndaw: fo làqu

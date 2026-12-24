@@ -48,10 +48,10 @@ exercises:
   - pos bi
   - saloŋu kawar bi
   answer: 1
-  explanation: '"Osasun" maanaam mooy "wér" te "etxe(a)" mooy "kër": ci baat yi "këru wér" = këru wér walla sàntar wér.'
+  explanation: '"Osasun" maanaam mooy "wér" te "etxe(a)" mooy "kër": baat ak baat "këru wér" = këru wér walla sàntar wér.'
 - id: ex-hl-fb1
   type: fill-in-blank
-  prompt: Maay jël xaalis, maay dem bank bi = ___ noa.
+  prompt: Maay jël xaalis, maa ngi dem bank bi = ___ noa.
   answers:
   - Banketxera
   - banketxera
@@ -115,7 +115,7 @@ exercises:
     es: stasooŋu esaŋs
 ---
 
-Balaa nga xam a won yoon, soxla nga kos bu njëkk ngir wax ci gox bi (**auzoa**) ak ci dëkk bi (**herria**). Ci njàng bii danuy boole barab ak sàrwis yu gëna bari.
+Balaa nga xam a won yoon, soxla nga kos bu ñu miin ngir wax ci gox bi (**auzoa**) ak ci dëkk bi (**herria**). Ci njàng bii danuy boole barab ak sàrwis yu gën a bari.
 
 ## Bitik yi ak njaay
 
@@ -134,7 +134,7 @@ Balaa nga xam a won yoon, soxla nga kos bu njëkk ngir wax ci gox bi (**auzoa**)
 | *liburu-denda* | bitiku téere |
 | *loradenda* | bitiku tóor-tóor |
 
-> Baat yu bare topp nañu melokaanu kàddu **meññeef + denda** ("bitiku…"): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Bu xamoo meññeef mi, xam nga barab bi.
+> Baat yu bare topp nañu modeel **njaay + denda** ("bitiku…"): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Boo xamee njaay mi, xam nga barab bi.
 
 ## Sàrwis yi
 
@@ -173,4 +173,4 @@ Xoolal sufiks yii yu di jur: dañuy feeñ saa su ne.
 - **-degi / -tegi** → beneen anam, benn xalaat: *gasolin·degi*, *okin·degi*.
 - **-etxe** ("kër") → *udal·etxe* (këru mëri), *osasun·etxe* (këru wér), *jatetxe* (barab bu ñuy lekk).
 
-> **Kàddu ci aada:** ci gox ak dëkk yu Bask yu bare, **taberna** ak **plaza** (pénc) ñooy barab yu ñuy dajee bu baax, te **frontoia** (barab pelota) dañu koy teg ci wetu egliz bi. *Euskaltegi* mooy ekol bi nga ngi jàng làkk wii.
+> **Kàddu ci aada:** ci gox ak dëkk yu Bask yu bare, **taberna** ak **plaza** (pénc) ñooy barab yu ñuy dajee bu baax, te **frontoia** (barab pelota) dañu koy teg ci wetu egliz bi. *Euskaltegi* mooy ekol bi ngay jàngee làkk wii.

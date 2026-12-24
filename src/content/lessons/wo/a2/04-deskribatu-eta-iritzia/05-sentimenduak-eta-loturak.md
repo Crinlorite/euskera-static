@@ -21,7 +21,7 @@ exercises:
   - Ragal naa
   - Kontaan naa
   answer: 2
-  explanation: '*Beldur* = tiit. *Beldur naiz* = "ragal naa" (ci baat yi: "nekk tiit"). Ci euskera, yëg-yëg yu bare ànd nañu ak *izan*.'
+  explanation: '*Beldur* = tiit. *Beldur naiz* = "ragal naa" (baat ak baat: "nekk tiit"). Ci euskera, yëg-yëg yu bare ànd nañu ak *izan*.'
 - id: ex-a2-de5-mc2
   type: multiple-choice
   prompt: '"Hala ere, etorriko naiz" maanaam mooy…'
@@ -44,7 +44,7 @@ exercises:
   - eu: pozik
     es: kontaan
   - eu: triste
-    es: naqari
+    es: am naqar
   - eu: haserre
     es: mer
   - eu: urduri
@@ -77,7 +77,7 @@ exercises:
   - eu: Pozik nago
     es: Kontaan naa
   - eu: Triste dago
-    es: Naqari na
+    es: Am na naqar
   - eu: Beldur naiz
     es: Ragal naa
   - eu: Haserre dago
@@ -85,15 +85,15 @@ exercises:
   - eu: Lotsa ematen dit
     es: Rus na ma
   - eu: Urduri jartzen naiz
-    es: Di naa jaaxle
+    es: Damay jaaxle
 ---
 
-Njàng bii di boole ñaari mboq yu A2 yu jariñ:
+Njàng bii di boole ñaari pàcc yu A2 yu jariñ:
 
-1. **Yëg-yëg** ak taxawaayu xol (yu njëkk, xam nga leen ci A1; fii nga leen di yaatal).
+1. **Yëg-yëg** ak taxawaayu xol (yu ñu miin, xam nga leen ci A1; fii nga leen di yaatal).
 2. **Lëkkaloo yu waxtaan** ngir lay ak leeral: *gainera, hala ere, beraz, alde batetik...*
 
-Lii di tëj unites bi, te jox na la jumtukaay ngir xalaat yu gëna dëpp.
+Lii di tëj unites bi, te jox na la jumtukaay ngir xalaat yu gën a dëpp.
 
 ## Yëg-yëg: kàddu ak *egon* + taxawaayu
 
@@ -102,7 +102,7 @@ Lu bare ci yëg-yëg yu gaaw ànd na ak *egon* + melokaan (adjectif) walla abver
 | Wolof | Euskera |
 |---|---|
 | Kontaan | *Pozik nago* |
-| Naqari | *Triste nago* |
+| Am naqar | *Triste nago* |
 | Mer | *Haserre nago* |
 | Jaaxle | *Urduri nago* |
 | Dal | *Lasai nago* |
@@ -111,7 +111,7 @@ Lu bare ci yëg-yëg yu gaaw ànd na ak *egon* + melokaan (adjectif) walla abver
 | Rus | *Lotsatuta nago* |
 | Sopp | *Maitemindurik nago* |
 
-> Melokaan mu A1 mi la (*pozik, triste, lasai*), yaatal nañu ko ak *aspertuta, nekatuta, lotsatuta, maitemindurik*.
+> Modeel bu A1 bi la (*pozik, triste, lasai*), yaatal nañu ko ak *aspertuta, nekatuta, lotsatuta, maitemindurik*.
 
 ## Yëg-yëg ak *izan*: *beldur naiz*
 
@@ -120,7 +120,7 @@ Yenn yëg-yëg yu xóot ànd nañu ak *izan*:
 | Wolof | Euskera |
 |---|---|
 | Ragal naa | *Beldur naiz* |
-| Dëgg nga | *Arrazoia duzu* |
+| Yaa am dëgg | *Arrazoia duzu* |
 | Bëgg naa xam | *Jakin-mina dut* |
 | Bëgg naa | *Gogoa dut* / *Gogoz nago* |
 | Bëgguma | *Gogorik ez dut* |
@@ -144,16 +144,16 @@ Kàddu bu euskera lool: yëg-yëg bi "di la jox":
 
 ## *Jartzen naiz / jarri naiz*
 
-Ngir wax **soppi bu taxawaayu** ("di jaaxle, kontaan, naqari"):
+Ngir wax **soppi bu taxawaayu** ("di jaaxle, kontaan, am naqar"):
 
 | Wolof | Euskera |
 |---|---|
-| Di naa jaaxle | *Urduri **jartzen naiz*** |
-| Naqari na | *Triste **jarri zen*** |
+| Damay jaaxle | *Urduri **jartzen naiz*** |
+| Am na naqar | *Triste **jarri zen*** |
 | Kontaan nanu | *Pozik **jarri ginen*** |
-| Daa mer ci dara | *Edozergatik haserretzen da* |
+| Dafay mer ci dara | *Edozergatik haserretzen da* |
 
-## Jëf yu xol yu faral
+## Jëf yu xol yu bare
 
 | Jëf (verbe) | Maanaa |
 |---|---|
@@ -165,7 +165,7 @@ Ngir wax **soppi bu taxawaayu** ("di jaaxle, kontaan, naqari"):
 | *haserretu* | mer |
 | *lasaitu* | dal |
 | *poztu* | bég |
-| *triste jarri* / *atsekabetu* | naqari |
+| *triste jarri* / *atsekabetu* | am naqar |
 | *kezkatu* | jaaxle |
 
 > *Asko **maite ditut** nire gurasoak.* — Bëgg naa sama waajur yi lool.
@@ -196,7 +196,7 @@ Ngir boole xalaat ak ngirte:
 
 > *Berandu da; **beraz**, joango naiz.* — Yeex na; kon, damay dem.
 
-### Wuute / faj
+### Wuute / safaan
 
 | Wolof | Euskera |
 |---|---|
@@ -212,7 +212,7 @@ Ngir boole xalaat ak ngirte:
 | Wolof | Euskera |
 |---|---|
 | Ci benn wàll… ci beneen | *Alde batetik... bestetik...* |
-| Njëkk… gannaaw… | *Lehenengo... gero...* |
+| Njëkk… gannaaw loolu… | *Lehenengo... gero...* |
 | Ci muj | *Azkenik* |
 | Ci gàtt | *Laburbilduz* |
 
@@ -239,7 +239,7 @@ Mbind yii di feeñ ci bépp egzame bu A2:
 
 Bu ñu la laaj nga wax sa xalaat ci A2, toppal mbind bii:
 
-> **1. Nire ustez**, + xalaat (kàddu bu njëkk). Walla: **Uste dut** + xalaat + **-(e)la**.
+> **1. Nire ustez**, + xalaat (kàddu bu yem). Walla: **Uste dut** + xalaat + **-(e)la**.
 >
 > **2. Alde batetik**, + ngirte 1 + **-lako**.
 >
@@ -251,4 +251,4 @@ Bu ñu la laaj nga wax sa xalaat ci A2, toppal mbind bii:
 
 Loolu mooy tabax ab xëtu A2 bu mat.
 
-> **Kàddu ci aada:** mbind yu A2 yu njëkk yu bare (bataaxal ci ki yor xibaar, foro, mbind bu egzame) di laaj mbind bii bu lay. Jëfeel ko ci mbir yu bés bu nekk: sport, ñam, resóo yu waxtaan, liggéey, màggal yu dëkk bi.
+> **Kàddu ci aada:** mbind yu A2 yu ofisel yu bare (bataaxal ci ki yor xibaar, foro, mbind bu egzame) di laaj mbind bii bu lay. Jëfeel ko ci mbir yu bés bu nekk: sport, ñam, resóo yu waxtaan, liggéey, màggal yu dëkk bi.

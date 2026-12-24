@@ -30,7 +30,7 @@ exercises:
   - bera
   - Hura
   - hura
-  explanation: '"Bera" walla "hura" maanaam mooy moom ci euskera. "Bera" mooy melo bi gëna bari ci waxtaan.'
+  explanation: '"Bera" walla "hura" maanaam mooy moom ci euskera. "Bera" mooy melo bi gën a bari ci waxtaan.'
 - id: ex-10-03-mc2
   type: multiple-choice
   prompt: '"Bera nire lankidea da" mooy...'
@@ -49,7 +49,7 @@ exercises:
   - eu: hori
     es: kooku (ci diggante)
   - eu: hura
-    es: kéle
+    es: kale
   - eu: bera
     es: moom
   - eu: haiek
@@ -89,19 +89,19 @@ Ci euskera am na ñetti tollu ci jege, ak ñetti wonekat. Dinga leen di jëfandi
 |---|---|---|
 | **hau** | jege man | kii |
 | **hori** | jege yow | kooku |
-| **hura** | sori ñoom ñaar | kéle |
+| **hura** | sori nun ñaar | kale |
 
 Ak seen plireer:
 
 | Plireer | Wolof |
 |---|---|
 | **hauek** | ñii |
-| **horiek** | ñooku |
-| **haiek** | ñélé |
+| **horiek** | ñooñu |
+| **haiek** | ñale |
 
 ## Wone nit ak "Hau ... da"
 
-Kàddu bu njëkk mooy:
+Kàddu bu ñu miin mooy:
 
 > **Hau** + tur/jokkoo + **da**.
 
@@ -116,7 +116,7 @@ Kàddu bu njëkk mooy:
 
 ## Hura ak bera
 
-Bu nga wonee nit, walla bu nga waxe nit ku nekkul fi, dees na jëfandikoo **hura** (melo bu téere) walla **bera** (melo bu bés, gëna bari).
+Bu nga wonee nit, walla bu nga waxe nit ku nekkul fi, dees na jëfandikoo **hura** (melo bu téere) walla **bera** (melo bu bés, gën a bari).
 
 | Kàddu | Wolof |
 |---|---|
@@ -128,7 +128,7 @@ Bu nga wonee nit, walla bu nga waxe nit ku nekkul fi, dees na jëfandikoo **hura
 
 ## Boole lépp
 
-Xoolal wone bii, bu faral ci ekol walla ci wone bu njëkk ak dëkkandoo yu bees:
+Xoolal wone bii, bu bare ci ekol walla ci wone bu njëkk ak dëkkandoo yu bees:
 
 > — *Kaixo, **hau Maite da**. **Bera** Bilbokoa da, baina orain hemen bizi da. **Bera** kazetaria da.*
 >
@@ -143,4 +143,4 @@ Ni nga ko xam ci *izan*, negasooŋ bi dafay jiitu jëf (verbe) bi:
 - *Hau **ez da** Egoitz.* — Kii du Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Moom du doktoor, jàngalekat la.
 
-> **Xelal:** ngir bul réer ci tëral, fàttaliku ne ci negasooŋ **ez dafay nekk ci kanam jëf bu konjuge bi**: *ez da*, *ez naiz*, *ez gara*.
+> **Xelal:** ngir nga bañ a réer ci tëral, fàttaliku ne ci negasooŋ **ez dafay nekk ci kanam jëf bu konjuge bi**: *ez da*, *ez naiz*, *ez gara*.

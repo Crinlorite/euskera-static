@@ -63,7 +63,7 @@ exercises:
     - { eu: "gazteen kuadrilla", es: "mbooloom ndaw yi" }
 ---
 
-Ci unites bii, nit ñi nga wër: **bizilagunak** (dëkkandoo), **lagunak** (xarit), ñi ci liggéey ak ñi ci ekol. Euskera am na baat yu leer ngir xàjjante xeeti jokkoo yii, te yu bare ñoo bokk sufiks (suffixe) **`-kide`** ("moroom").
+Ci unites bii, nit ñi la wër: **bizilagunak** (dëkkandoo), **lagunak** (xarit), ñi ci liggéey ak ñi ci ekol. Euskera am na baat yu leer ngir xàjjante xeeti jokkoo yii, te yu bare ñoo bokk sufiks (suffixe) **`-kide`** ("moroom").
 
 ## Baat yu am solo
 
@@ -92,12 +92,12 @@ Ci euskera, dafa am solo. Maanaam "moroom":
 
 ## Bizilaguna vs auzokidea
 
-Ñaar ñépp, "dëkkandoo" lañu koy tekki, waaye am na wuute:
+Ñaar yépp, "dëkkandoo" lañu leen di tekki, waaye am na wuute:
 
-- **bizilaguna** → kuy dëkk ci sa immebël / sa bunt. Dinga ko gis ci asãseer, ci eskale.
-- **auzokidea** → dëkkandoo ci gox, ci anam bu gëna yaatu.
+- **bizilaguna** → kuy dëkk ci sa immebël / sa bunt. Dinga ko gis ci asaŋsëer, ci eskale.
+- **auzokidea** → dëkkandoo ci gox, ci anam bu gën a yaatu.
 
-Ci waxtaan bu bés, dees na leen boole, waaye ci mbir yu ñaw (ndaje yu mbooloo, yëgle ci bunt) **bizilaguna** la gëna feeñ.
+Ci waxtaan bu bés, dees na leen boole, waaye ci mbir yu ofisel (ndaje yu mbooloo, yëgle ci bunt) **bizilaguna** la gën a feeñ.
 
 ## Kuadrilla — lu ëpp mbooloom xarit
 
@@ -106,4 +106,4 @@ Ci waxtaan bu bés, dees na leen boole, waaye ci mbir yu ñaw (ndaje yu mbooloo,
 - **Nire kuadrillarekin afaltzera noa.** — Damay dem reer ak sama mbooloom xarit.
 - **Bera nire kuadrillakidea da.** — Cër la ci sama mbooloo.
 
-> **Kàddu ci aada:** wuute gi ci diggante "xarit" ak "kuadrilla" mooy mbooloo mi dafay dajee **bu faral** (ayubés bu ne), am na ay aadaam (añu dibéer, xew yi ci dëkk, wër ci bar yu ñu xam), te lu bare dañu koy donn: doom yi dañuy xamanté, di sos seen mbooloo, toppu waajur yi.
+> **Kàddu ci aada:** wuute gi ci diggante "xarit" ak "kuadrilla" mooy mbooloo mi dafay dajee **lu bare** (ayubés bu ne), am na ay aadaam (añu dibéer, xew yi ci dëkk, wër ci bar yu ñu xam), te lu bare dañu koy donn: doom yi dañuy xamante, di sos seen mbooloo, toppu waajur yi.

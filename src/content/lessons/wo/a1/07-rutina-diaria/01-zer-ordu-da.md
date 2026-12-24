@@ -20,10 +20,10 @@ exercises:
   - Kañ ngay jóg?
   - Fan nga jóge?
   answer: 1
-  explanation: '"Zer" = lan; "ordu" = waxtu; "da" = la. Ci baat yi: "Ban waxtu la?".'
+  explanation: '"Zer" = lan; "ordu" = waxtu; "da" = la. Baat ak baat: "Ban waxtu la?".'
 - id: ex-01-zod-mc2
   type: multiple-choice
-  prompt: Benn waxtu bu mat la. Naka ngay ko wax?
+  prompt: Benn waxtu bu mat la. Naka nga koy waxe?
   options:
   - Bata da
   - Ordu bata da
@@ -33,17 +33,17 @@ exercises:
   explanation: 'Benn waxtu wuute na: dees na ko wax "ordu bata da" (siŋgileer, ak artikul "-a").'
 - id: ex-01-zod-mc3
   type: multiple-choice
-  prompt: Juróom waxtu bu mat la. Naka ngay ko wax?
+  prompt: Juróomi waxtu bu mat la. Naka nga koy waxe?
   options:
   - Bost da
   - Bostak da
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'Dale ci ñaar, waxtu yi ci euskera ci plireer lañu: "bostak dira" (ci baat yi: "ñooy juróom yi").'
+  explanation: 'Dale ci ñaar, waxtu yi ci euskera ci plireer lañu: "bostak dira" (baat ak baat: "ñooy juróom yi").'
 - id: ex-01-zod-fb1
   type: fill-in-blank
-  prompt: Juróom-ñett waxtu la = Zortziak ___.
+  prompt: Juróom-ñetti waxtu la = Zortziak ___.
   answers:
   - dira
   explanation: '"Dira" mooy persona bu ñetteel bu plireer ci jëf bi "izan". Waxtu yi (benn rekk la wuute) plireer lañu.'
@@ -55,32 +55,32 @@ exercises:
   - eu: Ordu bata da
     es: Benn waxtu la
   - eu: Ordu biak dira
-    es: Ñaar waxtu la
+    es: Ñaari waxtu la
   - eu: Hirurak dira
-    es: Ñett waxtu la
+    es: Ñetti waxtu la
   - eu: Laurak dira
-    es: Ñent waxtu la
+    es: Ñeenti waxtu la
   - eu: Bostak dira
-    es: Juróom waxtu la
+    es: Juróomi waxtu la
   - eu: Seiak dira
-    es: Juróom-benn waxtu la
+    es: Juróom-benni waxtu la
   - eu: Zazpiak dira
-    es: Juróom-ñaar waxtu la
+    es: Juróom-ñaari waxtu la
   - eu: Zortziak dira
-    es: Juróom-ñett waxtu la
+    es: Juróom-ñetti waxtu la
   - eu: Bederatziak dira
-    es: Juróom-ñent waxtu la
+    es: Juróom-ñeenti waxtu la
   - eu: Hamarrak dira
-    es: Fukk waxtu la
+    es: Fukki waxtu la
   - eu: Hamaikak dira
     es: Fukk ak benn waxtu la
   - eu: Hamabiak dira
-    es: Fukk ak ñaar waxtu la
+    es: Fukk ak ñaari waxtu la
   - eu: ordu
     es: waxtu
 ---
 
-Ci euskera, waxtu bi dees na ko tabax ak jëf (verbe) **izan** (nekk). Benn waxtu rekk moo wuute: yeneen waxtu yépp **ci plireer (pluriel)** lañu. Ci baat yi: *"ñooy juróom yi"*, *"ñooy juróom-ñett yi"*. Njekk day ump, waaye melokaanu kàddu bi day dëppoo.
+Ci euskera, waxtu bi dees na ko tabax ak jëf (verbe) **izan** (nekk). Benn waxtu rekk moo wuute: yeneen waxtu yépp **ci plireer (pluriel)** lañu. Baat ak baat: *"ñooy juróom yi"*, *"ñooy juróom-ñett yi"*. Ci njëlbéen dafay jaaxal, waaye modeelu kàddu bi day dëppoo.
 
 ## Laaj bi
 
@@ -88,7 +88,7 @@ Ngir laaj waxtu, dees na jëfandikoo **Zer ordu da?** ("ban waxtu la?").
 
 > *— Zer ordu da?*
 >
-> *— Zazpiak dira.* (Juróom-ñaar waxtu la.)
+> *— Zazpiak dira.* (Juróom-ñaari waxtu la.)
 
 ## Waxtu yu mat
 
@@ -110,14 +110,14 @@ Ngir laaj waxtu, dees na jëfandikoo **Zer ordu da?** ("ban waxtu la?").
 ## Lutax benn ak ñaar wuute
 
 - **Ordu bata** (benn waxtu) **siŋgileer (singulier)** la, moo tax dees na ko wax ak **da**: *Ordu bata da*.
-- **Ordu biak** (ñaar waxtu) itam am na *ordu* ci kanam: *biak* rekk man naa tekki itam "ñaar yi / ñoom ñaar". Lii mooy anam bu faral ci *batua* (*biak* rekk itam dees na ko nangu). Dale ci ñett, deesul teg *ordu*: *hirurak*, *laurak*, *bostak*… (du *hiru orduak*).
+- **Ordu biak** (ñaari waxtu) itam am na *ordu* ci kanam: *biak* rekk mën na tekki itam "ñaar yi / ñoom ñaar". Lii mooy anam bu ñuy faral a jëfandikoo ci *batua* (*biak* rekk itam dees na ko nangu). Dale ci ñett, deesul teg *ordu*: *hirurak*, *laurak*, *bostak*… (du *hiru orduak*).
 
 ## Sufiks (suffixe) bi `-ak`
 
 Fan la **-ak** bu muj bi jóge? Plireer bu euskera la (gis nga ko ci *gurasoak*, *aitona-amonak*). Fii itam: *bost* (juróom) → *bostak* ("juróom yi") + *dira* ("lañu").
 
-> **Kàddu:** nit ñu bare dañuy waxtu ci montar bu 12 waxtu, ni ci wolof. Ngir ràññale suba ak ngoon, yokk *goizeko* (bu suba) walla *arratsaldeko* (bu ngoon) ci kanam: *goizeko zortziak* (juróom-ñett ci suba). Dinañu ko gis ci njàng 3.
+> **Kàddu:** nit ñu bare dañuy lim waxtu yi ci montar bu 12 waxtu, ni ci wolof. Ngir ràññale suba ak ngoon, yokk *goizeko* (bu suba) walla *arratsaldeko* (bu ngoon) ci kanam: *goizeko zortziak* (juróom-ñetti waxtu ci suba). Dinanu ko gis ci njàng 3.
 
 ## Jàngal
 
-Xoolal montaru sa telefon léegi-léegi, te wax ko ci kaw. Bu fukk ak benn la: *hamaikak dira*. Bu benn la: *ordu bata da*. Def ko ayubés bépp, saa su xool montar — lii moo gëna baax ngir mu dëgër ci yaw.
+Xoolal montaru sa telefon léegi-léegi, te wax ko ci kaw. Bu fukk ak benn waxtu la: *hamaikak dira*. Bu benn waxtu la: *ordu bata da*. Def ko ayubés bépp, saa su xool montar — lii moo gën a baax ngir mu dëgër ci yow.

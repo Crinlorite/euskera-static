@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Partisip yu jeex ci *-n* dañuy jël *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, melo bu Navarra ak Iparralde, batua itam la bu baax; ci kurs bii *egingo* lañuy jëfënte, bu gëna yaatu.)"
+  explanation: "Partisip yu jeex ci *-n* dañuy jël *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, melo bu Navarra ak Iparralde, batua itam la bu baax; ci kurs bii *egingo* lañuy jëfënte, bu gën a yaatu.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Mottali: "Datorren urtean 30 urte ___ ditut."'
@@ -122,9 +122,9 @@ Ba tay xam nga wax prezan ak pase. Unites bii ubbi na bunt bu ñetteel: **futir*
 | Partisip jeex na ci… | Sufiks | Misaal |
 |---|---|---|
 | **-n** | **-go** (n bi des na) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
-| bat walla konsonan (li ci des) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
+| woyel walla konsonan (li ci des) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Kàddu ci làkk bu gox:** ci Navarra ak Iparralde dinga dégg *eginen, joanen* (-en ci wàllu -go). Batua itam la bu baax (ndomb 85 bu Euskaltzaindia); ci kurs bii **-go** lañu jëfandikoo, melo bu gëna yaatu.
+> **Kàddu ci làkk bu gox:** ci Navarra ak Iparralde dinga dégg *eginen, joanen* (-en ci wàllu -go). Batua itam la bu baax (ndomb 85 bu Euskaltzaindia); ci kurs bii **-go** lañu jëfandikoo, melo bu gën a yaatu.
 
 ## Ñett yu mag: izan, ukan, egon
 
@@ -156,6 +156,6 @@ Xoolal: *izan* jëfandikoo nañu ko ngir **nekk** ak ngir **am** — jëf ju tax
 >
 > *— Lasai, hurrengoan **joango gara** elkarrekin.*
 
-## Xel bu jàng
+## Pexe bu jàng
 
-Futir bu euskera: **waroo nga jàng konjugesooŋ** (conjugaison) **yu bees**, benn pàcc *-ko/-go* rekk. Bu nga jaaxle, xalaat partisip bi (xam nga ko ci pase: *erosi dut* = jënd naa ko) te booleel sufiks bi: *erosiko dut*.
+Futir bu euskera: **waruloo jàng konjugesooŋ** (conjugaison) **yu bees**, benn pàcc *-ko/-go* rekk. Bu nga jaaxle, xalaat partisip bi (xam nga ko ci pase: *erosi dut* = jënd naa ko) te booleel sufiks bi: *erosiko dut*.

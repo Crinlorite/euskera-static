@@ -20,7 +20,7 @@ exercises:
   - jaaxle
   - noppi
   answer: 1
-  explanation: '*alaia* mooy "bég". Mooy benn ci melokaan yu jikko yu gëna bari.'
+  explanation: '*alaia* mooy "bég". Mooy benn ci melokaan yu jikko yu gën a bari.'
 - id: ex-iza-mc2
   type: multiple-choice
   prompt: Bëgg nga wax "Sama baay ku bëgg liggéey la". Ban mel moo jub?
@@ -68,13 +68,13 @@ exercises:
   - eu: langilea
     es: Ku bëgg liggéey
   - eu: alferra
-    es: Ku nàgg
+    es: Ku tayal
   - eu: ausarta
     es: Ku am fit
   - eu: beldurtia
     es: Ku ragal
   - eu: bihurria
-    es: Ku soxor
+    es: Ku yëngu
   - eu: zintzoa
     es: Ku dëggu
   - eu: serioa
@@ -99,28 +99,28 @@ exercises:
   - eu: langilea
     es: Ku bëgg liggéey
   - eu: alferra
-    es: Ku nàgg
+    es: Ku tayal
   - eu: jatorra
     es: Ku neex
 ---
 
 Gannaaw boo wonee naka la kenn ci yaram, li ci topp mooy wax **naka la ci biir**: jikkoom, meloom. Ci euskera melokaan (adjectif) yii itam dañuy ànd ak **izan** + melokaan + `-a`, ni yu yaram yi.
 
-## Kos bu jikko bu njëkk
+## Kos bu jikko bu ñu miin
 
 Melokaan yi lu bare ñaar ñaar lañu, ku nekk ak lu ko wuute:
 
 | Euskera | Wolof | Lu wuute |
 |---|---|---|
-| *alaia* | bég | *triste* (naqari — waaye moytu, taxawaay la) |
+| *alaia* | bég | *triste* (am naqar — waaye moytu, taxawaay la) |
 | *jatorra* | ku neex | — |
 | *atsegina* | ku yéwén | — |
 | *ona* | baax | *txarra* (bon) |
 | *isila* | noppi | *berritsua* (ku bare wax) |
 | *lasaia* | ku dal | *urduria* (jaaxle) |
-| *langilea* | ku bëgg liggéey | *alferra* (ku nàgg) |
+| *langilea* | ku bëgg liggéey | *alferra* (ku tayal) |
 | *ausarta* | ku am fit | *beldurtia* (ku ragal) |
-| *zintzoa* | ku dëggu | *bihurria* (ku soxor) |
+| *zintzoa* | ku dëggu | *bihurria* (ku yëngu) |
 | *serioa* | ku diis | — |
 | *lotsatia* | ku rus | — |
 | *bikaina* | bu mat | — |
@@ -131,13 +131,13 @@ Melokaan yi lu bare ñaar ñaar lañu, ku nekk ak lu ko wuute:
 
 - *Maialen oso **alaia** da.* — Maialen bég na lool.
 - *Egoitz **isila eta serioa** da.* — Egoitz noppi la te diis la.
-- *Gu **langileak** gara.* — Ku bëgg liggéey lanu.
-- *Haiek **bihurriak** dira.* — Ñoom ku soxor lañu.
+- *Gu **langileak** gara.* — Ñu bëgg liggéey lanu.
+- *Haiek **bihurriak** dira.* — Ñoom ñu yëngu lañu.
 - *Ni ez naiz oso **lotsatia**.* — Rusuma lool.
 
 ## Boole ay melokaan
 
-Yoon bu njëkk ngir wone kenn mooy génn 3-4 mel, ak konjónksiooŋ (conjonction) **eta** ("ak") rekk ci kanam bu muj:
+Yoon bu ñu miin ngir wone kenn mooy génn 3-4 mel, ak konjónksiooŋ (conjonction) **eta** ("ak") rekk ci kanam bu muj:
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
@@ -148,10 +148,10 @@ Yoon bu njëkk ngir wone kenn mooy génn 3-4 mel, ak konjónksiooŋ (conjonction
 - **oso** alaia → bég lool
 - **nahiko** isila → noppi bu doy
 - **ez** oso urduria → jaaxleul lool
-- **ez** zara batere alferra → nàgguloo dara (*batere* mooy yokk negasooŋ (négation) bi)
+- **ez** zara batere alferra → tayaloo dara (*batere* mooy yokk negasooŋ (négation) bi)
 
 ## Misaal bu mat
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Sama yaay ku neex la lool te ku yéwén la. Ku dal la, waaye sama baay ku jaaxle la. Sama rakk bu góor ku soxor bu doy la, waaye man ku dëggu laa!
+> Sama yaay ku neex la lool te ku yéwén la. Ku dal la, waaye sama baay ku jaaxle la. Sama rakk bu góor ku yëngu bu doy la, waaye man ku dëggu laa!

@@ -27,17 +27,17 @@ exercises:
   explanation: '"Zer ordutan…?" = "ban waxtu…?". Sufiks bi "-tan" mooy "ci (waxtu yi)".'
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: Naka ngay wax "Ci juróom-ñaar damay yewwu"?
+  prompt: Naka ngay waxe "Ci juróom-ñaari waxtu damay yewwu"?
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
   - Zazpiak dira esnatzen
   - Zazpiko esnatu naiz
   answer: 1
-  explanation: 'Ngir wax "ci (waxtu yi)" dees na jëfandikoo "-etan" ci waxtu bu plireer: zazpi**etan** = ci juróom-ñaar.'
+  explanation: 'Ngir wax "ci (waxtu yi)" dees na jëfandikoo "-etan" ci waxtu bu plireer: zazpi**etan** = ci juróom-ñaari waxtu.'
 - id: ex-05-ne-fb1
   type: fill-in-blank
-  prompt: Ci juróom-ñent = ___ (fatale baat bi yépp).
+  prompt: Ci juróom-ñeenti waxtu = ___ (bindal baat bi yépp).
   answers:
   - bederatzietan
   - Bederatzietan
@@ -59,17 +59,17 @@ exercises:
   - eu: Zer egiten duzu goizean?
     es: Lan ngay def ci suba?
   - eu: zazpietan
-    es: ci juróom-ñaar
+    es: ci juróom-ñaari waxtu
   - eu: zortzietan
-    es: ci juróom-ñett
+    es: ci juróom-ñetti waxtu
   - eu: hamarretan
-    es: ci fukk
+    es: ci fukki waxtu
   - eu: hamabietan
-    es: ci fukk ak ñaar
+    es: ci fukk ak ñaari waxtu
   - eu: ordu bietan
-    es: ci ñaar (bu mat)
+    es: ci ñaari waxtu (bu mat)
   - eu: bost eta erdietan
-    es: ci juróom ak digg
+    es: ci juróomi waxtu ak digg
   - eu: lanera
     es: jëm liggéey
   - eu: euskaltegira
@@ -80,7 +80,7 @@ exercises:
     es: jëm lal
 ---
 
-Njàng bii dafay boole lépp ci unites bi: waxtu, jamono yu bés bi, jëf yu yoonu bés ak yoon. Li ñuy wut mooy nga mën nettali sa bés bu mat ci euskera, dale ci njëkk ba ci muj.
+Njàng bii dafay boole lépp ci unites bi: waxtu, jamonoy bés bi, jëf yu yoonu bés ak yoon. Li ñuy wut mooy nga mën nettali sa bés bu mat ci euskera, dale ci njëkk ba ci muj.
 
 ## Laaj bu mag bi: "Zer ordutan…?"
 
@@ -94,9 +94,9 @@ Njàng bii dafay boole lépp ci unites bi: waxtu, jamono yu bés bi, jëf yu yoo
 | *Zer ordutan afaltzen duzu?* | Ban waxtu ngay reer? |
 | *Zer ordutan oheratzen zara?* | Ban waxtu ngay tëdd? |
 
-> Moytu ci soppi jëf ju taxaw (auxiliaire) bi: *esnatzen **zara*** (NOR), waaye *gosaltzen **duzu*** (NOR-NORK). Yaw nga war a gis ñaari jëf + jëf ju taxaw.
+> Xoolal bu baax ni jëf ju taxaw (auxiliaire) bi di soppikoo: *esnatzen **zara*** (NOR), waaye *gosaltzen **duzu*** (NOR-NORK). Yow nga war a gis jëf bu ne ak jëfam ju taxaw.
 
-## "Ci X" — naka ngay ko wax
+## "Ci X" — naka nga koy waxe
 
 Ngir tontu "ci (waxtu yi)", jël waxtu bi ci plireer (pluriel) te soppi *-ak* ci **-etan** (*hiru* ak *lau* denc nañu -r: *hiruretan*, *lauretan*):
 
@@ -109,26 +109,26 @@ Ngir tontu "ci (waxtu yi)", jël waxtu bi ci plireer (pluriel) te soppi *-ak* ci
 | ordu bata (benn) | **ordu batean** (siŋgileer (singulier), denc na anamam) |
 | ordu biak | **ordu bietan** |
 | hirurak | **hiruretan** |
-| bost eta erdiak | **bost eta erdietan** (ci juróom ak digg) |
-| zazpiak eta laurden | **zazpiak eta laurdenetan** (ci juróom-ñaar ak ñeenteel) |
-| zazpiak eta bost | **zazpiak eta bostean** (ci juróom-ñaar ak juróom: ak minit, kas (cas) bi ci siŋgileer la) |
-| zortziak laurden gutxi | **zortziak laurden gutxitan** (ci juróom-ñett des ñeenteel) |
+| bost eta erdiak | **bost eta erdietan** (ci juróomi waxtu ak digg) |
+| zazpiak eta laurden | **zazpiak eta laurdenetan** (ci juróom-ñaari waxtu ak ñeenteel) |
+| zazpiak eta bost | **zazpiak eta bostean** (ci juróom-ñaari waxtu ak juróom: ak minit, kas (cas) bi ci siŋgileer la) |
+| zortziak laurden gutxi | **zortziak laurden gutxitan** (ci juróom-ñetti waxtu des ñeenteel) |
 
 ## Benn bés bu mat — misaal
 
-Jàngal misaal bii te xoolal naka lañuy boole xeeti yépp:
+Jàngal misaal bii te xoolal naka lañuy boole pàcc yépp:
 
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Tekki bu jege:
-> *Man, damay yewwu ci juróom-ñaar ci suba. Damay jóg ndànk-ndànk te damay dem néegu ndox. Damay sangu, damay solu te damay dem waañ. Ci waañ damay waajal ndékki te damay ndékki ci dal. Gannaaw, damay génn kër te damay dem liggéey. Ci ñaar ci njolloor damay añ. Ci ngoon yenn saa damay dem sinemaa, yeneen saa damay nekk ak ay xarit. Ci guddi, damay reer ci kër, damay gis tele te damay tëdd ci fukk ak benn.*
+> *Man, damay yewwu ci juróom-ñaari waxtu ci suba. Damay jóg ndànk-ndànk te damay dem néegu ndox. Damay sangu, damay solu te damay dem waañ. Ci waañ damay waajal ndékki te damay ndékki ci dal. Gannaaw loolu, damay génn kër te damay dem liggéey. Ci ñaari waxtu ci njolloor damay añ. Ci ngoon yenn saa damay dem sinemaa, yeneen saa damay nekk ak ay xarit. Ci guddi, damay reer ci kër, damay gis tele te damay tëdd ci fukk ak benn waxtu.*
 
-## Defal sa bopp
+## Defal sa bos
 
-Toppal pàttali bii ak sa dëgg. Lii moo gëna baax ngir dëgëral li nga jàng:
+Toppal misaal bii ak sa xibaari bopp. Lii moo gën a baax ngir dëgëral li nga jàng:
 
 1. **Ban waxtu ngay yewwu:** *Goizeko ___etan esnatzen naiz.*
-2. **Lan ngay def bu jóggee:** *... dutxatzen naiz / gosaltzen dut / ...*
+2. **Lan ngay def boo jógee:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Naka ngay dem liggéey walla jàng:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Lan ngay def ci ngoon:** *Arratsaldean ...*
 5. **Ban waxtu ngay reer te tëdd:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
@@ -136,12 +136,12 @@ Toppal pàttali bii ak sa dëgg. Lii moo gëna baax ngir dëgëral li nga jàng:
 ## Kàddu yu am njariñ ngir boole
 
 - *Lehenengo* — njëkk
-- *Gero / Ondoren* — gannaaw
-- *Eta gero* — te gannaaw
+- *Gero / Ondoren* — gannaaw loolu
+- *Eta gero* — te gannaaw loolu
 - *Azkenik* — ci muj
 - *Egunero* — bés bu ne
 - *Batzuetan / Beste batzuetan* — yenn saa / yeneen saa
 - *Beti* — saa su ne
 - *Inoiz ez* — mukk
 
-> **Kàddu ci aada:** ci Euskal Herria nit ñu bare dañuy añ (*bazkaldu*) ci diggante 14:00 ak 15:00, te dañuy reer (*afaldu*) yàgg, ci 21:00-22:00. *Hamaiketakoa* — añu fukk ak benn ci suba, lu bare pintxo walla sandëwiic — ab aada bu dëgër la. Boo demee ci mbooloom xarit te ci 11h kenn ne *hamaiketakoa egitera goaz*, xam nga lan la war.
+> **Kàddu ci aada:** ci Euskal Herria nit ñu bare dañuy añ (*bazkaldu*) ci diggante 14:00 ak 15:00, te dañuy reer (*afaldu*) mu guddi, ci 21:00-22:00. *Hamaiketakoa* — añu fukk ak benn waxtu ci suba, lu bare pintxo walla sandëwiic — ab aada bu dëgër la. Boo demee ci mbooloom xarit te ci 11h kenn ne *hamaiketakoa egitera goaz*, xam nga lan la war.

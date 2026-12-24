@@ -5,7 +5,7 @@ code: 03-gehiegi-gutxiegi-gero-eta
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 3
-title: Gehiegi, gutxiegi, gero eta — lool, tuuti lool ak di gëna
+title: Gehiegi, gutxiegi, gero eta — torop, tuuti torop ak di gën a
 estimatedMinutes: 12
 covers:
 - a2-comp-excess
@@ -17,74 +17,74 @@ exercises:
   options:
   - Lekk naa bu bare
   - Lekk naa tuuti
-  - Lekk naa lool
+  - Lekk naa ba mu ëpp
   - Lekkuma
   answer: 2
-  explanation: '*Gehiegi* = "lool" (ñaata bu ëpp). Wuute na ak *asko* (bu bare).'
+  explanation: '*Gehiegi* = "torop" (dayo bu ëpp). Wuute na ak *asko* (bu bare).'
 - id: ex-a2-de3-mc2
   type: multiple-choice
   prompt: '"Gero eta hotzago" maanaam mooy…'
   options:
   - Sedd bu bari
   - Sedd ni démb
-  - Di gëna sedd
-  - Sedd lool
+  - Di gën a sedd
+  - Sedd torop
   answer: 2
-  explanation: '*Gero eta + melokaan-ago* = "di gëna X". Mooy kàddu bu konparatif bu di yokk.'
+  explanation: '*Gero eta + melokaan-ago* = "di gën a X". Mooy kàddu bu konparatif bu di yokk.'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
-  prompt: Simis bii mag na lool = Alkandora hau ___ da.
+  prompt: Simis bii mag na torop = Alkandora hau ___ da.
   answers:
   - handiegia
-  explanation: 'Sufiks -egi ci melokaan + -a ci muj: *handi → handiegia* = mag lool.'
+  explanation: 'Sufiks -egi ci melokaan + -a ci muj: *handi → handiegia* = mag torop.'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-    - { eu: "gehiegi", es: "lool" }
-    - { eu: "gutxiegi", es: "tuuti lool / doyul" }
-    - { eu: "handiegia", es: "mag lool" }
-    - { eu: "txikiegia", es: "tuuti na lool" }
-    - { eu: "garestiegia", es: "seer lool" }
-    - { eu: "beroegia", es: "tàng lool" }
-    - { eu: "goizegi", es: "gaaw lool" }
-    - { eu: "beranduegi", es: "yeex lool" }
-    - { eu: "gero eta hobea", es: "di gëna baax" }
-    - { eu: "gero eta okerragoa", es: "di gëna bon" }
-    - { eu: "gero eta gehiago", es: "di gëna bare" }
-    - { eu: "gero eta gutxiago", es: "di gëna néew" }
+    - { eu: "gehiegi", es: "torop" }
+    - { eu: "gutxiegi", es: "néew ba mu ëpp / doyul" }
+    - { eu: "handiegia", es: "mag torop" }
+    - { eu: "txikiegia", es: "tuuti na torop" }
+    - { eu: "garestiegia", es: "seer torop" }
+    - { eu: "beroegia", es: "tàng torop" }
+    - { eu: "goizegi", es: "teel ba mu ëpp" }
+    - { eu: "beranduegi", es: "guddee ba mu ëpp" }
+    - { eu: "gero eta hobea", es: "di gën a baax" }
+    - { eu: "gero eta okerragoa", es: "di gën a bon" }
+    - { eu: "gero eta gehiago", es: "di gën a bare" }
+    - { eu: "gero eta gutxiago", es: "di gën a néew" }
     - { eu: "pixka bat", es: "tuuti" }
     - { eu: "askoz", es: "bu bare (mu yokk)" }
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
   - eu: gehiegi jan
-    es: lekk lool
+    es: lekk torop
   - eu: gutxiegi lo egin
-    es: nelaw tuuti lool
+    es: nelaw tuuti torop
   - eu: gero eta hotzago
-    es: di gëna sedd
+    es: di gën a sedd
   - eu: gero eta gutxiago
-    es: di gëna néew
+    es: di gën a néew
   - eu: pixka bat berandu
     es: tuuti yeex
   - eu: askoz hobeto
-    es: gëna baax lool
+    es: gën a baax lool
 ---
 
-Njàng bii mottali na xool yi ak ñaari cér yu gëna:
+Njàng bii mottali na méngale yi ak yeneen ñaari cér:
 
 1. **Ëpp ak néew** (-egi, gehiegi, gutxiegi).
-2. **Konparatif (comparatif) bu di yokk** (di gëna / di gëna néew: *gero eta...*).
+2. **Konparatif (comparatif) bu di yokk** (di gën a / di gën a néew: *gero eta...*).
 
 Ak yenn soppi yu jariñ ngir leeral (*pixka bat, askoz, dezente*).
 
-## Sufiks (suffixe) -**egi** — "lool"
+## Sufiks (suffixe) -**egi** — "torop"
 
-Ngir wax ne lenn **ëpp na**, nga dolli **-egi** ci melokaan (adjectif) bi (te gannaaw **-a** bu muj, bu mu ànd ak tur bu rëdd):
+Ngir wax ne lenn **ëpp na**, nga dolli **-egi** ci melokaan (adjectif) bi (te gannaaw loolu **-a** bu muj, bu mu ànd ak tur bu am artikul):
 
 | Melokaan | Ëpp |
 |---|---|
-| *handia* (mag) | *handi**egia*** (mag lool) |
+| *handia* (mag) | *handi**egia*** (mag torop) |
 | *txikia* (tuuti) | *txiki**egia*** |
 | *garestia* (seer) | *garesti**egia*** |
 | *beroa* (tàng) | *bero**egia*** |
@@ -92,11 +92,11 @@ Ngir wax ne lenn **ëpp na**, nga dolli **-egi** ci melokaan (adjectif) bi (te g
 | *zaila* (jafe) | *zail**egia*** |
 | *azkarra* (gaaw) | *azkarr**egia*** |
 
-> *Alkandora hau **handiegia** da niretzat.* — Simis bii mag na ma lool.
+> *Alkandora hau **handiegia** da niretzat.* — Simis bii mag na ma torop.
 >
-> *Kafea **beroegi** dago.* — Kafe bi tàng na lool.
+> *Kafea **beroegi** dago.* — Kafe bi tàng na torop.
 >
-> *Ikastaroa **zailegia** zen guretzat.* — Kurs bi jafe woon na nu lool.
+> *Ikastaroa **zailegia** zen guretzat.* — Kurs bi jafe woon na nu torop.
 
 ## *Gehiegi* ak *gutxiegi*
 
@@ -104,41 +104,41 @@ Ni abverb (adverbe) yu des:
 
 | Wolof | Euskera |
 |---|---|
-| Lool | *gehiegi* |
-| Tuuti lool | *gutxiegi* |
-| Nit ñu bare lool | *jende **gehiegi*** |
-| Ndox bu gëna tuuti | *ur **gutxiegi*** |
+| Torop | *gehiegi* |
+| Tuuti torop | *gutxiegi* |
+| Nit ñu bare torop | *jende **gehiegi*** |
+| Ndox mu néew ba doyul | *ur **gutxiegi*** |
 
-> *Gehiegi jan dut.* — Lekk naa lool.
+> *Gehiegi jan dut.* — Lekk naa torop.
 >
-> *Gutxiegi lo egiten duzu.* — Nelaw nga tuuti lool.
+> *Gutxiegi lo egiten duzu.* — Nelaw nga tuuti torop.
 >
 > *Hori **gehiegi** da niretzat.* — Loolu ëpp na ma.
 
 ## Konparatif bu di yokk: *gero eta + -ago*
 
-Ngir "**di gëna X**" walla "**di gëna néew X**", euskera am na kàddu bu leer:
+Ngir "**di gën a X**" walla "**di gën a néew X**", euskera am na kàddu bu leer:
 
 > **gero eta + melokaan/abverb-ago(a)**
 
 | Wolof | Euskera |
 |---|---|
-| Di gëna seer | *Gero eta **garestiagoa*** |
-| Di gëna sedd | *Gero eta **hotzagoa*** |
-| Di gëna baax | *Gero eta **hobea*** |
-| Di gëna bon | *Gero eta **okerragoa*** |
-| Di gëna bare | *Gero eta **gehiago*** |
-| Di gëna néew | *Gero eta **gutxiago*** |
-| Di gëna gaaw | *Gero eta **azkarrago*** |
-| Di gëna yeex | *Gero eta **polikiago*** |
+| Di gën a seer | *Gero eta **garestiagoa*** |
+| Di gën a sedd | *Gero eta **hotzagoa*** |
+| Di gën a baax | *Gero eta **hobea*** |
+| Di gën a bon | *Gero eta **okerragoa*** |
+| Di gën a bare | *Gero eta **gehiago*** |
+| Di gën a néew | *Gero eta **gutxiago*** |
+| Di gën a gaaw | *Gero eta **azkarrago*** |
+| Di gën a yeex | *Gero eta **polikiago*** |
 
-> *Bilbo gero eta handiagoa da.* — Bilbo di gëna mag.
+> *Bilbo gero eta handiagoa da.* — Bilbo di gën a mag.
 >
-> *Eguraldia gero eta okerrago dago.* — Jamono ji di gëna bon.
+> *Eguraldia gero eta okerrago dago.* — Asamaan si di gën a bon.
 >
-> *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Ndaw yi di gëna néew a wax euskera.
+> *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Ndaw yi di gën a néew a wax euskera.
 
-> **Ndimbal bu fàttaliku:** *gero eta* ci baat yi mooy "gannaaw ak" — xel mi mooy "gannaaw, ak gannaaw, ak gannaaw gëna…". Mooy anam bu euskera bu di wone yokk.
+> **Ndimbal bu fàttaliku:** *gero eta* baat ak baat mooy "gannaaw loolu ak" — xel mi mooy "gannaaw loolu, ak gannaaw loolu, ak gannaaw loolu gën a…". Mooy anam bu euskera bu di wone yokk.
 
 ## *Hain* — "ni" (ak negasooŋ walla ñàkk ko)
 
@@ -152,28 +152,28 @@ Ngir "**di gëna X**" walla "**di gëna néew X**", euskera am na kàddu bu leer
 >
 > *Ez da zuk uste duzun bezain ona.* — Baaxul ni nga ko xalaat.
 
-## Soppi yu ñaata
+## Soppi yu dayo
 
-Ngir leeral xool yi:
+Ngir leeral méngale yi:
 
 | Wolof | Euskera | Misaal |
 |---|---|---|
-| Tuuti | *pixka bat* | *Pixka bat handiagoa* (gëna mag tuuti) |
-| Lenn | *zerbait / zertxobait* | *Zertxobait txikiagoa* (gëna tuuti tuuti) |
-| Bu bari | *dezente* | *Dezente hobea* (gëna baax bu bari) |
-| Bu bare | *askoz* | *Askoz hobea* (gëna baax lool) |
-| Bu bare lool | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Tuuti | *pixka bat* | *Pixka bat handiagoa* (gën a mag tuuti) |
+| Lenn | *zerbait / zertxobait* | *Zertxobait txikiagoa* (gën a tuuti tuuti) |
+| Bu bari | *dezente* | *Dezente hobea* (gën a baax bu bari) |
+| Bu bare | *askoz* | *Askoz hobea* (gën a baax lool) |
+| Bu bare lool | *askoz ere* | *Askoz ere hobea* (gën a baax lool sax) |
 
-> *Etxe hau zurea **baino askoz** handiagoa da.* — Kër gii gëna mag sa kër lool.
+> *Etxe hau zurea **baino askoz** handiagoa da.* — Kër gii gën a mag sa kër lool.
 >
 > *Pixka bat goizago etorriko naiz.* — Dinaa ñëw tuuti bu gaaw.
 
 ## *Hain... ezen* (anam bu kawe) / *hainbeste...*
 
-Gëna kawe A2 bu dëgër, waaye baax na nga xam:
+Gën a kawe A2 bu dëgër, waaye baax na nga xam:
 
-- *Hain* + melokaan + *non/ezen* — ni… ba: *Hain pozik zegoen, non kantatzen hasi zen* (kontaan na woon ba tambali a way).
-- *Hainbeste* — ñaata bu metti: *Hainbeste lan dago!*
+- *Hain* + melokaan + *non/ezen* — ni… ba: *Hain pozik zegoen, non kantatzen hasi zen* (kontaan woon na ba tàmbali di woy).
+- *Hainbeste* — lu bare lool: *Hainbeste lan dago!*
 
 ## Mbind bu gàtt
 

@@ -28,7 +28,7 @@ exercises:
   type: fill-in-blank
   prompt: "Sama kër leer na = Nire etxea ___ da."
   answers: ["argitsua", "argia"]
-  explanation: "\"Argitsua\" = bu leer (jóge \"argi\" = leer + sufiks -tsu bu bare). \"argia\" itam mën na."
+  explanation: "\"Argitsua\" = bu leer (jóge \"argi\" = leer + sufiks -tsu biy wone lu bare). \"argia\" itam mën na."
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" mooy...'
@@ -53,7 +53,7 @@ exercises:
   - eu: berria
     es: bees
   - eu: zaharra
-    es: màgget
+    es: yàgg
 - id: ex-09-05-fc
   type: flashcards
   cards:
@@ -70,11 +70,11 @@ exercises:
   - eu: lasaia
     es: dal
   - eu: zaratatsua
-    es: riir
+    es: bare coow
   - eu: berria
     es: bees
   - eu: zaharra
-    es: màgget
+    es: yàgg
   - eu: erosoa
     es: neex
   - eu: Non dago zure etxea?
@@ -86,14 +86,14 @@ exercises:
   - eu: hirugarren solairuan
     es: ci etaas bu ñetteel
   - eu: Etxeak badu igogailua?
-    es: Ndax kër gi am na asãseer?
+    es: Ndax kër gi am na asaŋsëer?
   - eu: Norekin bizi zara?
     es: Ak kan nga dëkk?
 ---
 
-Njàng bii dafay boole lépp ci unites 9: néeg yi, mebel yi, liggéeyu kër yi, ak kan nga dëkk. Yëf bi mooy nga mën **wax ni sa kër mel** ci kàddu yu gàtt, ni ku la laaj ci ekol walla ci waxtaan bu ñàkkar.
+Njàng bii dafay boole lépp ci unites 9: néeg yi, mebel yi, liggéeyu kër yi, ak kan nga dëkk. Li ñu ci bëgg mooy nga mën **wax ni sa kër mel** ci kàddu yu gàtt, ni ku la laaj ci ekol walla ci waxtaan bu ñàkkar.
 
-## Laaj yu njëkk
+## Laaj yu ñu miin
 
 | Laaj | Wolof |
 |---|---|
@@ -102,7 +102,7 @@ Njàng bii dafay boole lépp ci unites 9: néeg yi, mebel yi, liggéeyu kër yi,
 | *Zenbat gela ditu?* | Ñaata néeg la am? |
 | *Norekin bizi zara?* | Ak kan nga dëkk? |
 | *Zenbatgarren solairuan bizi zara?* | Ci ban etaas nga dëkk? |
-| *Etxeak badu igogailua / balkoia / terraza?* | Ndax kër gi am na asãseer / balkoŋ / teraas? |
+| *Etxeak badu igogailua / balkoia / terraza?* | Ndax kër gi am na asaŋsëer / balkoŋ / teraas? |
 
 ## Melokaan yu am njariñ ngir wax ni kër gi mel
 
@@ -113,31 +113,31 @@ Njàng bii dafay boole lépp ci unites 9: néeg yi, mebel yi, liggéeyu kër yi,
 | *argitsua* | leer |
 | *iluna* | lëndëm |
 | *berria* | bees |
-| *zaharra* | màgget |
+| *zaharra* | yàgg |
 | *lasaia* | dal |
-| *zaratatsua* | riir |
+| *zaratatsua* | bare coow |
 | *erosoa* | neex |
 | *garestia* | seer |
 | *merkea* | tuuti njëg |
 
-> Fàttaliku melokaanu kàddu **NOLAKOA da?** bi nga gis ci yeneen unites: tontu bi am na melokaan (adjectif) + `-a` ci muj + jëf *izan*. Misaal: *Nire etxea **handia da**.* — Sama kër mag na.
+> Fàttaliku modeelu kàddu **NOLAKOA da?** bi nga gis ci yeneen unites: tontu bi am na melokaan (adjectif) + `-a` ci muj + jëf *izan*. Misaal: *Nire etxea **handia da**.* — Sama kër mag na.
 
-## Ab mbind bu mel
+## Misaalu mbind
 
-Li ab mbind bu gàtt la, muy wax ni kër gi mel. Jàngal ko ci baat te xoolal melokaanu kàddu yi.
+Lii ab mbind bu gàtt la, muy wax ni kër gi mel. Jàngal ko ci kaw te xoolal modeelu kàddu yi.
 
 > *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten dugu erosketa.*
 
-## Sa yoon: wax ni sa kër mel
+## Léegi yow: wax ni sa kër mel
 
-Defaral sa xët, tontu ci ni mu tëral:
+Bindal sa mbindu bopp, tontu ci toftale bii:
 
-1. **Non bizi zara?** (Fan nga dëkk?) → *X-(e)n bizi naiz* ak tur yu barab (*Bilbon*, *Gasteizen*) walla *X-(e)an bizi naiz* ak tur yu bare (*auzo lasai batean*).
+1. **Non bizi zara?** (Fan nga dëkk?) → *X-(e)n bizi naiz* ak tur yu barab (*Bilbon*, *Gasteizen*) walla *X-(e)an bizi naiz* ak tur yu bokk (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Naka la kër gi mel?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Ñaata néeg?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Lan am na?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Lan moo fa am?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 
@@ -153,4 +153,4 @@ Defaral sa xët, tontu ci ni mu tëral:
 | *erdigunea* | digg (ci dëkk bu mag) |
 | *aldiriak* | biti dëkk |
 
-> **Digal:** bu nga waxe sa kër ci ekol, bul jéem a tekki benn benn. Jëlal kàddu yu gàtt te baax. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* gëna baax kàddu bu gudd bu fees ak njuumte.
+> **Digal:** bu nga waxe sa kër ci ekol, bul jéem a tekki benn benn. Jëlal kàddu yu gàtt te baax. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* moo gën kàddu gu gudd gu fees ak njuumte.

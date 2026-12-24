@@ -26,21 +26,21 @@ exercises:
   prompt: '"Kobratuko al didazu?" maanaam mooy…'
   options:
   - Ñaata la njëg bi?
-  - Ndax dinga ma feyal?
+  - Ndax mën naa la fey?
   - Ndax am nga weccit?
-  - Ndax bëgg nga yeneen?
+  - Ndax bëgg nga leneen?
   answer: 1
-  explanation: '*Kobratu* — feyal; *al* — partikil bu laaj; *didazu* — "(nga ci) man". Dogu bu yaru.'
+  explanation: '*Kobratu* — feyeeku; *al* — partikil bu laaj; *didazu* — "(nga ci) man". Anam bu yaru.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: "\"Ndax mën naa fey ak kartu?\" = Txartelaz ___ dezaket?"
+  prompt: "\"Ndax mën naa fey ak kart?\" = Txartelaz ___ dezaket?"
   answers: ["ordain", "ordaindu"]
   explanation: "*Ordaindu* — fey. *Ordain dezaket?* — \"ndax mën naa fey?\". *ordaindu dezaket* itam mën na."
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "\"Amu ma weccit\" = Ez ___ kanbiorik."
   answers: ["daukat", "dut"]
-  explanation: "*Daukat* — \"am naa\" (ci *eduki*); *dut* itam mën na. Ak negasooŋ + obje bu amul dig → *kanbio**rik***."
+  explanation: "*Daukat* — \"am naa\" (ci *eduki*); *dut* itam mën na. Ak negasooŋ + obje bu ñu ràññeewul → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:
@@ -51,15 +51,15 @@ exercises:
   - eu: Atera kontua, mesedez
     es: Indil ma kont bi, ngir Yàlla
   - eu: Kobratuko al didazu?
-    es: Ndax dinga ma feyal?
+    es: Ndax mën naa la fey?
   - eu: Zenbat da dena?
     es: Ñaata la lépp?
   - eu: Txartelaz ordain dezaket?
-    es: Ndax mën naa fey ak kartu?
+    es: Ndax mën naa fey ak kart?
   - eu: dirua
     es: xaalis
   - eu: txartela
-    es: kartu
+    es: kart
   - eu: kanbioa
     es: weccit
   - eu: Ez daukat kanbiorik
@@ -70,7 +70,7 @@ exercises:
     es: Jërejëf bu bare, neexoon na lool
 ---
 
-Jeexitalu lekk bi am na doguam bu tuuti: laaj kont bi, fey, te tàggu.
+Jeexitalu lekk bi am na anamam bu tuuti: laaj kont bi, fey, te tàggu.
 
 ## Laaj kont bi
 
@@ -80,34 +80,34 @@ Jeexitalu lekk bi am na doguam bu tuuti: laaj kont bi, fey, te tàggu.
 |---|---|---|
 | **Kontua, mesedez.** | Kont bi, ngir Yàlla. | diggu, leer |
 | **Atera kontua, mesedez.** | Indil ma kont bi, ngir Yàlla. | diggu |
-| **Kobratuko al didazu?** | Ndax dinga ma feyal? | yaru (futir) |
+| **Kobratuko al didazu?** | Ndax mën naa la fey? | yaru (futir) |
 
 `Kobratuko al didazu?` dees na ko dégg lu bare ci bar ak restoraŋ yu ñàkkar. *Al* partikil bu laaj la, te *didazu* mooy "(nga ci) man" (NOR-NORI-NORK).
 
 ## Njëg bu mat
 
 - **Zenbat da dena?** — Ñaata la lépp?
-- **Hamabost euro eta hogei zentimo.** — Fukk-ak-juróom euro ak ñaar-fukk santiim.
+- **Hamabost euro eta hogei zentimo.** — Fukk ak juróomi euro ak ñaar-fukki santiim.
 
 ## Fey
 
 | Euskera | Wolof |
 |---|---|
-| *Txartelaz ordain dezaket?* | Ndax mën naa fey ak kartu? |
+| *Txartelaz ordain dezaket?* | Ndax mën naa fey ak kart? |
 | *Eskudirutan ordainduko dut.* | Dinaa fey ak xaalis bu loxo. |
 | *Tori!* | Jëlal! (bu nga jox xaalis bi) |
 | *Hemen daukazu kanbioa.* | Fii la weccit bi. |
 | *Ez daukat kanbiorik.* | Amu ma weccit. |
 
-> *Eskudiru* = "xaalis ci loxo" → xaalis bu fey. *Txartel* = kartu. *Kanbio* ab baat bu jële la, te dees na ko jëfandikoo bu yomb.
+> *Eskudiru* = "xaalis ci loxo" → xaalis bu fey. *Txartel* = kart. *Kanbio* ab baat bu jële la, te dees na ko jëfandikoo bu yomb.
 
 ## Yool
 
 Ci Euskal Herria **yool du war**. Li faral a am:
 
 - Ci bar yi ak lekk yu ñàkkar: bàyyi santiim yi des ci weccit bi (50 santiim ba 1 euro).
-- Ci restoraŋ yu kont bi gëna mag: 1-2 euro ci nit ku ne, bu neexee.
-- Mukk soxlaul 10% bu réew yu dul seen.
+- Ci restoraŋ yu kont bi gën a mag: 1-2 euro ci nit ku ne, bu neexee.
+- Soxlawul mukk nga bàyyi 10%, ni ñu koy defe ci yeneen réew.
 
 ## Tàggu
 
@@ -115,7 +115,7 @@ Ci Euskal Herria **yool du war**. Li faral a am:
 - **Zuri! Agur!** — Ci yow! Ba beneen!
 - **Hurrengora arte!** — Ba beneen yoon!
 
-## Dogu bu mat bu tuuti
+## Anam bu mat bu tuuti
 
 > — *Aizu, kobratuko al didazu, mesedez?*
 >

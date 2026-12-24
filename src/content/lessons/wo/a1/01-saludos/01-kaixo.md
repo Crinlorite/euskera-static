@@ -20,10 +20,10 @@ exercises:
   - Ngir Yàlla
   - Jërejëf
   answer: 0
-  explanation: '"Kaixo" mooy nuyu bi gëna bari ci euskera, ni "Nanga def".'
+  explanation: '"Kaixo" mooy nuyu bi gën a bari ci euskera, ni "Nanga def".'
 - id: ex-01-kaixo-mc2
   type: multiple-choice
-  prompt: Guddi nga, nga gis sa xarit. Naka nga koy nuyu?
+  prompt: Guddi la, nga daje ak sa xarit. Naka nga koy nuyu?
   options:
   - Egun on
   - Arratsalde on
@@ -40,7 +40,7 @@ exercises:
   - Nanga yendoo
   - Ñoo ko bokk
   answer: 1
-  explanation: '"Aspaldiko" dees na ko wax bu gisoo kenn, loo ko yàgg a gisul.'
+  explanation: '"Aspaldiko" dees na ko wax boo gisee nit koo gisul lu yàgg.'
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
@@ -87,11 +87,11 @@ exercises:
     es: Jërejëf bu bare
 ---
 
-Ci euskera, nuyu yi soppeeku nañu ci jamono bu bés bi. Kàddu bi gëna yaatu te gëna bari mooy **Kaixo**. Dees na ko wax ci bépp waxtu ak bépp nit — ni "Nanga def" ci wolof. **Hepa** walla **Aupa** ay kàddu yu gëna ñàkkar lañu, rawatina ci ndaw yi ak xarit yi.
+Ci euskera, nuyu yi soppeeku nañu ci jamonoy bés bi. Kàddu bi gën a yaatu te gën a bari mooy **Kaixo**. Dees na ko wax ci bépp waxtu ak daanaka ñépp — ni "Nanga def" ci wolof. **Hepa** walla **Aupa** ay kàddu yu gën a ñàkkar lañu, rawatina ci ndaw yi ak xarit yi.
 
-## Nuyu yu ànd ak jamono bu bés bi
+## Nuyu yu ànd ak jamonoy bés bi
 
-| Kaŋ | Euskera | Wolof |
+| Kañ | Euskera | Wolof |
 |---|---|---|
 | Suba, ba njolloor | *Egun on* | Jàmm nga fanaan |
 | Njolloor / waxtu añ | *Eguerdi on* | Jàmm ci njolloor |
@@ -99,20 +99,20 @@ Ci euskera, nuyu yi soppeeku nañu ci jamono bu bés bi. Kàddu bi gëna yaatu t
 | Guddi ak tàggu guddi | *Gabon* | Fanaanal jàmm |
 | Bépp jamono | *Kaixo* / *Hepa* / *Aupa* | Nanga def |
 
-`On` maanaam mooy "baax", te feeñ na ci ay nuyu yu bare: *egun on* ci baat yi mooy "bés bu baax".
+`On` maanaam mooy "baax", te feeñ na ci ay nuyu yu bare: *egun on* baat ak baat mooy "bés bu baax".
 
-## Gisatu
+## Gisewaat
 
-Bu gisoo kenn loo ko yàgg a gisul, nuyu bi doon na **Aspaldiko!** ("Yàgg na!").
+Boo gisee nit koo gisul lu yàgg, nuyu bi mooy **Aspaldiko!** ("Yàgg na!").
 
 ## Tàggu
 
-Tàggu bi gëna yaatu mooy **Agur**, ni "Ba beneen". Yeneen yu bari itam:
+Tàggu bi gën a yaatu mooy **Agur**, ni "Ba beneen". Yeneen yu bari itam:
 
 - **Gero arte** — ba ci kanam
 - **Bihar arte** — ba ëllëg
 - **Hurrengora arte** — ba beneen yoon
-- **Ondo ibili** / **Ondo segi** — Demal ak jàmm (ci baat yi: "doxal bu baax")
+- **Ondo ibili** / **Ondo segi** — Demal ak jàmm (baat ak baat: "doxal bu baax")
 
 ## "Jërejëf" ak "ñoo ko bokk"
 
@@ -121,4 +121,4 @@ Tàggu bi gëna yaatu mooy **Agur**, ni "Ba beneen". Yeneen yu bari itam:
 - **Eskerrik asko** (walla **Mila esker**) — jërejëf bu bare
 - **Ez horregatik** — ñoo ko bokk
 
-> **Kàddu ci aada:** ci Euskal Herria, nit ñu bare dañuy wërale espàñool ak euskera ci anam bu ñuy wax. Tambali waxtaan ak *Kaixo* walla *Egun on* ab yoon bu baax la ngir wone ni xam nga làkk wi.
+> **Kàddu ci aada:** ci Euskal Herria, nit ñu bare dañuy boole espàñool ak euskera ci seen wax, te yomb na leen. Tàmbali waxtaan ak *Kaixo* walla *Egun on* aw yoon wu baax la ngir wone ni xam nga làkk wi.

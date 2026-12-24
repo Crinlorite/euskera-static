@@ -29,12 +29,12 @@ exercises:
   - bazkaria
   - afaria
   answer: 1
-  explanation: '*hamaiketakoa* (ci baat yi: "bu fukk ak benn") mooy añu digg-suba bi, aada Bask bu bare.'
+  explanation: '*hamaiketakoa* (baat ak baat: "bu fukk ak benn") mooy añu digg-suba bi, aada Bask bu bare.'
 - id: ex-otr-fb1
   type: fill-in-blank
   prompt: "Lekk (jëf) = ___."
   answers: ["jan", "bazkaldu"]
-  explanation: "*jan* = lekk (ci lu yaatu). Mooy mel bu njëkk bu ënfinitif. Ci lekk bu njolloor *bazkaldu* itam mën na."
+  explanation: "*jan* = lekk (ci lu yaatu). Mooy mel bu ñu miin bu ënfinitif. Ci lekk bu njolloor *bazkaldu* itam mën na."
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Naan (jëf) = ___.
@@ -101,37 +101,37 @@ Bépp ñamu bés am na turam ci euskera, te boo leen xamee mën nga wax sa doxal
 | *askaria* | ñamu ngoon | ngoon |
 | *afaria* | reer | guddi |
 
-> **Hamaiketakoa** ci baat yi mooy "bu fukk ak benn" (*hamaika* = fukk ak benn). Mooy taxawaay bu Bask ci digg-suba: benn *pintxo*, benn kafe walla benn *zurito* ak lenn. Du ndékki bu mag, du añ; lu ci diggante la, ci mbedd, ci bar, ak moroomu liggéey walla mbooloom xarit.
+> **Hamaiketakoa** baat ak baat mooy "bu fukk ak benn" (*hamaika* = fukk ak benn). Mooy taxawaay bu Bask ci digg-suba: benn *pintxo*, benn kafe walla benn *zurito* ak lenn. Du ndékki bu mag, du añ; lu ci diggante la, ci mbedd, ci bar, ak moroomu liggéey walla mbooloom xarit.
 
 ## Jëf (verbe) yi: jan, edan ak yu benn
 
 | Euskera | Wolof |
 |---|---|
-| *jan* | lekk (bu njëkk) |
+| *jan* | lekk (ci lu yaatu) |
 | *edan* | naan |
 | *gosaldu* | lekk ndékki |
 | *bazkaldu* | lekk añ |
 | *afaldu* | lekk reer |
 
-> Am na jëf yu benn ngir bépp ñam. Ci A1 dina nga leen xàmme lu ëpp, bañ a leen di boole ci konjugesooŋ (conjugaison) — léegi doy na xam ne am nañu.
+> Am na jëf yu benn ngir bépp ñam. Ci A1 dinga leen xàmme lu ëpp, bañ a leen di boole ci konjugesooŋ (conjugaison) — léegi doy na xam ne am nañu.
 
 ## Xiif ak mar
 
 Ngir wax "xiif naa" / "mar naa" ci euskera **deesu ko jëfandikoo jëf "am"** (ni ci espàñool walla farañse). Jëf **izan** la ("nekk"):
 
-- **Gose naiz.** — Xiif naa. (ci baat yi: "nekk naa ku xiif")
-- **Egarri naiz.** — Mar naa. (ci baat yi: "nekk naa ku mar")
+- **Gose naiz.** — Xiif naa. (baat ak baat: "nekk naa ku xiif")
+- **Egarri naiz.** — Mar naa. (baat ak baat: "nekk naa ku mar")
 - **Maialen gose da.** — Maialen xiif na.
 - **Gu egarri gara.** — Nun mar nanu.
 
-> Mbind mii mën na la jaaxal. Ci euskera, yëf yu yaram ni xiif, mar, nelaw, lu bare dees na leen wax ak *izan* + melokaan (adjectif), ni taxawaay bu nekk. Dina nga ko gis itam ak *logura naiz* (bëgg naa nelaw). Moytu: "sedd naa" toppul mbind mii — *hotzak nago* lañu wax, ak *egon*.
+> Mbind mii mën na la jaaxal. Ci euskera, yëf yu yaram ni xiif, mar, nelaw, lu bare dees na leen wax ak *izan* + melokaan (adjectif), ni taxawaay bu nekk. Dinga ko gis itam ak *logura naiz* (bëgg naa nelaw). Moytu: "sedd naa" toppul mbind mii — *hotzak nago* lañu wax, ak *egon*.
 
-## Kàddu yu njëkk
+## Kàddu yu ñu miin
 
-- *Goizean gosaria hartzen dut.* — Ci suba ndékki laa (ci baat yi: "jël naa ndékki bi").
+- *Goizean gosaria hartzen dut.* — Ci suba damay ndékki (baat ak baat: "jël naa ndékki bi").
 - *Hamaiketakoa egiten dugu lankideekin.* — Danuy def *hamaiketako* ak moroomu liggéey yi.
 - *Etxean bazkaltzen dut.* — Ci kër laa lekk añ.
 - *Afari ona prestatu dugu.* — Reer bu baax lanu waajal.
 - *Gose naiz, zer dago jateko?* — Xiif naa, lan am ngir lekk?
 
-> **Kàddu ci aada:** waxtu ñam ci Euskal Herria lu bare nirook réew yi ci peninsil bi: ndékki bu jëkk, *hamaiketako* ci wetu fukk ak benn, *bazkaria* ci 14h-15h, ñamu ngoon ci 18h, reer ci 21h walla gannaaw.
+> **Kàddu ci aada:** waxtu ñam ci Euskal Herria lu bare nirook réew yi ci peninsil bi: ndékki bu teel, *hamaiketako* ci wetu fukk ak benn waxtu, *bazkaria* ci 14h-15h, ñamu ngoon ci 18h, reer ci 21h walla gannaaw loolu.

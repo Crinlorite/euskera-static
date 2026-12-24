@@ -15,11 +15,11 @@ exercises:
   prompt: '"Trena galdu dut" maanaam mooy…'
   options:
   - Jënd naa tren bi
-  - Réer naa tren bi
+  - Tren bi raw na ma
   - Jël naa tren bi
   - Tren bi àgg na gannaaw waxtu
   answer: 1
-  explanation: '*Galdu* = réer. Kàddu bi gëna naqari ci bépp gaar: réer naa tren bi.'
+  explanation: '*Galdu* = raw. Kàddu bi gën a naqari ci bépp gaar: tren bi raw na ma.'
 - id: ex-a2-bi1-mc2
   type: multiple-choice
   prompt: Fan nga xaare awiyoŋ bi?
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Aireportua* = aeropor. *geltokia* ngir tren ak bus la, *portua* ngir gaal, *errepidea* mooy yoon wi.'
 - id: ex-a2-bi1-fb1
   type: fill-in-blank
-  prompt: Ci tànk laa dem liggéey = lanera ___ joaten naiz.
+  prompt: Ci tànk laay dem liggéey = lanera ___ joaten naiz.
   answers:
   - oinez
   explanation: '*Oinez* = ci tànk, di dox. Ënsitirumaantal bu yàgg, jóge *oin* (tànk).'
@@ -64,15 +64,15 @@ exercises:
   - eu: portua
     es: por bi
   - eu: bidaiaria
-    es: tukkat / pasase
+    es: tukkikat / pasase
   - eu: gidaria
     es: sofeer bi
   - eu: trena hartu
     es: jël tren bi
   - eu: trena galdu
-    es: réer tren bi
+    es: tren bi di la raw
   - eu: norabidea
-    es: jéego bi
+    es: jubluwaay bi
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:
@@ -84,9 +84,9 @@ exercises:
     - { eu: "bizikletaz", es: "ci welo" }
 ---
 
-Unites bu tukki bi tàmbali na. Are bu njëkk: **màkkaanu tukki yi** ak jëf yi ngir jëfandikoo leen. Ak ënsitirumaantal bi *-z* (instrumental) nga xamoon ca A1, wax «ci tren» walla «ci welo» ab sufiks la (suffixe).
+Unites bu tukki bi tàmbali na. Are bu njëkk: **jumtukaayi tukki yi** ak jëf yi ngir jëfandikoo leen. Ak ënsitirumaantal bi *-z* (instrumental) nga xamoon ca A1, wax «ci tren» walla «ci welo» ab sufiks la (suffixe).
 
-## Yoon yi
+## Jumtukaayi tukki yi
 
 | Wolof | Euskera | "Ci…" (ënsitirumaantal) |
 |---|---|---|
@@ -112,7 +112,7 @@ Unites bu tukki bi tàmbali na. Are bu njëkk: **màkkaanu tukki yi** ak jëf yi
 
 > *Trena **hartu** dut.* — Jël naa tren bi.
 >
-> *Autobusa **galdu** dugu!* — Réer nanu bus bi!
+> *Autobusa **galdu** dugu!* — Bus bi raw na nu!
 >
 > *Hegazkina berandu **atera da**.* — Awiyoŋ bi génn na gannaaw waxtu.
 >

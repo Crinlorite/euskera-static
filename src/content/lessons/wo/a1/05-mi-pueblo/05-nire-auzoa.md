@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-na-mc1
   type: multiple-choice
-  prompt: Bëgg nga wax "Sama gox tuuti la te rafet la". Naka ngay ko waxe?
+  prompt: Bëgg nga wax "Sama gox tuuti la te rafet la". Naka nga koy waxe?
   options:
   - Nire auzoa txikia eta polita da
   - Nire auzoa txikiak eta politak dira
@@ -39,7 +39,7 @@ exercises:
   prompt: Dëkk naa jege digg bi = Erdigunetik gertu ___ naiz.
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "dëkk naa" (man). Fàttali ne ngir "dëkk ci" saa su ne "bizi" lañuy jëfandikoo.'
+  explanation: '"Bizi naiz" = "dëkk naa" (man). Fàttalikul ne ngir "dëkk ci" saa su ne "bizi" lañuy jëfandikoo.'
 - id: ex-na-fb2
   type: fill-in-blank
   prompt: Ci sama dëkk amul opitaal = Nire herrian ez dago ospitale___.
@@ -107,14 +107,14 @@ exercises:
 
 Njàng bii boole na lépp ci unites bi: kosu barab yi, lokatif (locatif) `-(e)an`, anat yu barab (*aurrean*, *ondoan*…), ak wuute gi **am / nekk ci barab** (*badago* / *dago*). Bu jeexee, mën nga nettali sa gox walla sa dëkk ak kàddu yu ñuy wax.
 
-## Melokaanu nettali
+## Modeelu nettali
 
-Nettali bu gox walla bu dëkk dafay topp sàq bii:
+Nettali bu gox walla bu dëkk nii lay toppantee:
 
 1. **Naka la mel** barab bi (dayo, jikko): *Nire auzoa txikia eta polita da.*
 2. **Lan am** ak lan amul: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Fan la nekk** lu am solo: *Liburutegia plazaren ondoan dago.*
-4. **Fan nga dëkk** ak kan nga wet: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **Fan nga dëkk** ak ci wetu kan: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Kosu nettali
 
@@ -125,7 +125,7 @@ Nettali bu gox walla bu dëkk dafay topp sàq bii:
 | *ertain* | yem |
 | *polit* | rafet |
 | *itsusi* | ñaaw |
-| *zaharra* | màgget |
+| *zaharra* | yàgg |
 | *berria* | bees |
 | *lasai* | teey |
 | *jendetsu* | nit ñu bare |
@@ -133,13 +133,13 @@ Nettali bu gox walla bu dëkk dafay topp sàq bii:
 | *erdigunean* | ci digg bi |
 | *kanpoaldean* | ci biti dëkk bi |
 
-> Fàttali: melokaan yi (adjectif) ci euskera dañuy **topp ci gannaaw tur (nom) bi** te dees na leen yokk artikul (article) bi `-a`. *Auzo + handi + a* → *auzo handia* ("gox bu mag bi"); *auzo + txiki + a* → *auzo txikia*.
+> Fàttalikul: melokaan yi (adjectif) ci euskera dañuy **topp ci gannaaw tur (nom) bi** te dees na leen yokk artikul (article) bi `-a`. *Auzo + handi + a* → *auzo handia* ("gox bu mag bi"); *auzo + txiki + a* → *auzo txikia*.
 
-## Boole lépp: misaal bu mel
+## Boole lépp: misaal bu ñuy roy
 
 > *Ni Iruñean bizi naiz, Txantrea auzoan. Auzoa ez da oso handia, baina lasaia eta polita da. Auzoan badago supermerkatu txiki bat, bi taberna eta okindegi bat. Eskola plazaren ondoan dago, eta liburutegia eskolaren atzean. Parkea handia da, eta umeentzat oso ona. Auzoan ez dago zinemarik, baina hori ez da arazoa: zinema erdigunean dago, eta gertu dago. Nire etxea bigarren solairuan dago, kale lasai batean.*
 
-Tekki bu mëngóok:
+Tekki bu toppul baat ak baat:
 
 > Maa ngi dëkk ci Pamplona, ci gox Txantrea. Gox gi magul lool, waaye teey la te rafet la. Ci gox gi am na benn supermarse bu tuuti, ñaari bar ak benn bitiku mburu. Ekol bi nekk na ci wetu pénc mi, te kër téere bi nekk na ci ginnaawu ekol bi. Parkk bi mag na, te baax na lool ngir xale yi. Ci gox gi amul sinema, waaye loolu du jafe-jafe: sinema bi nekk na ci digg bi, te jege na. Sama kër nekk na ci ñaareelu etaas, ci mbedd mu teey.
 
@@ -147,20 +147,20 @@ Tekki bu mëngóok:
 
 | Laaj | Xeetu tontu |
 |---|---|
-| ***Non bizi zara?*** | Barab + lokatif: *X-(e)n bizi naiz* (tur yu barab: *Bilbon*) walla *X-(e)an bizi naiz* (tur yu bare: *auzo batean*). |
+| ***Non bizi zara?*** | Barab + lokatif: *X-(e)n bizi naiz* (tur yu barab: *Bilbon*) walla *X-(e)an bizi naiz* (tur yu bokk: *auzo batean*). |
 | ***Nolakoa da zure auzoa?*** | Ay melokaan: *Polita da, txikia da…* |
 | ***Zer dago zure auzoan?*** | Am: *Badago…, badaude…* |
 | ***Ba al dago tabernarik?*** | Waaw/déedéet: *Bai, badago / Ez, ez dago tabernarik.* |
 | ***Non dago liburutegia?*** | Barab: *Plazaren ondoan dago.* |
 
-## Sa yoon
+## Sa wàll
 
 Xalaatal ne sa moroom xamul sa gox. Nettali:
 
 1. Naka la tudd te fan la nekk.
-2. Ndax mag na walla tuuti na, màgget na walla modern na.
+2. Ndax mag na walla tuuti na, yàgg na walla modern na.
 3. Ñetti barab yu **am** (ak *badago / badaude*).
 4. Ñetti lu **amul** (ak *ez dago … rik*).
 5. Fan sa kër nekk bu leer (mbedd, etaas, ci wetu lan).
 
-> **Kàddu ci aada:** gox ak dëkk yu Bask yu bare am nañu **frontoia** (barab pelota) ak **eliza** (egliz) ni firnde, lu ci ëpp benn ci wetu beneen, te jege pénc bu mag bi. Bu sa gox amoon pénc, frontoia walla egliz, mooy firnde bu gëna baax ngir won nit ki yoon wi.
+> **Kàddu ci aada:** gox ak dëkk yu Bask yu bare am nañu **frontoia** (barab pelota) ak **eliza** (egliz) ni màndarga, lu ci ëpp benn ci wetu beneen, te jege pénc bu mag bi. Su sa gox amee pénc, frontoia walla egliz, mooy màndarga bu gën a baax ngir won nit ki yoon wi.

@@ -29,7 +29,7 @@ exercises:
     es: ñoom
 - id: ex-04-pp-fb1
   type: fill-in-blank
-  prompt: Gu lagunak ___ (noo nekk).
+  prompt: Gu lagunak ___ (lanu).
   answers:
   - gara
   explanation: Ci "nun", mbindu "izan" mooy "gara".
@@ -46,7 +46,7 @@ exercises:
   explanation: Yeen = zuek; mbindu jëf bi mooy "zarete".
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: "Naka nga wax \"Maa nekkul ndongo\"?"
+  prompt: "Naka lañuy waxe \"Man, duma ndongo\"?"
   options:
     - "Ni ikaslea naiz"
     - "Ni ez naiz ikaslea"
@@ -56,7 +56,7 @@ exercises:
   explanation: "Ci euskera, negasooŋ bi tëralu na nii: SIJE + ez + JËF + KONPLEMAA."
 ---
 
-Ci euskera estandaar (*euskara batua*), am na juróom-ñaari wuutu-tur bu bopp (pronom personnel):
+Ci euskera estandaar (*euskara batua*), am na juróom-ñaari wuutu-tur yu bopp (pronom personnel):
 
 | Wuutu-tur | Kan | Jëf (verbe) "izan" (NOR) |
 |---|---|---|
@@ -72,26 +72,26 @@ Ci euskera estandaar (*euskara batua*), am na juróom-ñaari wuutu-tur bu bopp (
 
 ## Hi ak zu (lu am solo)
 
-Ci euskera, ñaari "yow" a ngi:
+Ci euskera, am na ñaari "yow":
 
-- **zu** → yow, anam bu teey. Lii nga jëfandikoo ci kàlaas, ak ku xamu, ak moroomu liggéey, ak képp ci anam bu teey. **Ci A1, jëfandikoo saa su ne `zu`.**
+- **zu** → yow, anam bu teey. Lii nga jëfandikoo ci kàlaas, ak ku nga xamul, ak moroomu liggéey, ak ñépp, ci bépp anam bu teey. **Ci A1, jëfandikool saa su ne `zu`.**
 - **hi** → yow bu ñàkkar (*hitano*). Xarit yu jege rekk, njaboot, walla yenn dëkk, foofu lañu ko faral. Am na konjugesooŋ (conjugaison) bu boppam (`haiz`, `duk`/`dun`, ak marku góor walla jigéen ci kuy déglu). Ci A1, jànguloo ko.
 
-Bu nga amul wóor, **jëfandikoo `zu`** — mën na dox saa su ne.
+Boo dee sikki-sàkka, **jëfandikool `zu`** — mën na dox saa su ne.
 
 ## Negasooŋ (négation)
 
-Ngir bañ, nga teg **ez** ci kanam jëf bi:
+Ngir def negasooŋ, dangay teg **ez** ci kanamu jëf bi:
 
-- *Ni ez naiz Egoitz.* — Maa nekkul Egoitz.
-- *Hau ez da nire kalea.* — Lii nekkul sama mbedd.
-- *Gu ez gara ikasleak.* — Nun nekkunu ndongo.
+- *Ni ez naiz Egoitz.* — Man, duma Egoitz.
+- *Hau ez da nire kalea.* — Lii du sama mbedd.
+- *Gu ez gara ikasleak.* — Nun, dunu ay ndongo.
 
-## Melokaanu kàddu bu mat
+## Modeelu kàddu bu mat
 
-- **Ni** ikaslea **naiz**. — Man, maa nekk ndongo.
-- **Zu** irakaslea **zara**. — Yow, yaa nekk jàngalekat.
-- **Hura** medikua **da**. — Moom, moo nekk doktoor.
-- **Gu** lagunak **gara**. — Nun, noo nekk ay xarit.
-- **Zuek** anaiak **zarete**. — Yeen, yeena nekk ay rakk yu góor.
-- **Haiek** umeak **dira**. — Ñoom, ñooy nekk ay xale.
+- **Ni** ikaslea **naiz**. — Man, ndongo laa.
+- **Zu** irakaslea **zara**. — Yow, jàngalekat nga.
+- **Hura** medikua **da**. — Moom, doktoor la.
+- **Gu** lagunak **gara**. — Nun, ay xarit lanu.
+- **Zuek** anaiak **zarete**. — Yeen, ay doomi-ndey yu góor ngeen.
+- **Haiek** umeak **dira**. — Ñoom, ay xale lañu.

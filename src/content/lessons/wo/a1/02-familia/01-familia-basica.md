@@ -5,7 +5,7 @@ code: 01-familia-basica
 unit: 02-familia
 level: a1
 order: 1
-title: Njaboot bu njëkk
+title: Njaboot bu ñu miin
 estimatedMinutes: 12
 covers:
 - family-basics
@@ -15,9 +15,9 @@ exercises:
   pairs:
     - { eu: "aita", es: "baay" }
     - { eu: "ama", es: "yaay" }
-    - { eu: "anaia", es: "rakk bu góor (góor walla jigéen di ko wax)" }
-    - { eu: "arreba", es: "rakk bu jigéen (bu góor)" }
-    - { eu: "ahizpa", es: "rakk bu jigéen (bu jigéen)" }
+    - { eu: "anaia", es: "rakk bu góor (bu góor am walla bu jigéen am)" }
+    - { eu: "arreba", es: "rakk bu jigéen (bu góor am)" }
+    - { eu: "ahizpa", es: "rakk bu jigéen (bu jigéen am)" }
     - { eu: "seme", es: "doom ju góor" }
     - { eu: "alaba", es: "doom ju jigéen" }
 - id: ex-fb-mc1
@@ -40,9 +40,9 @@ exercises:
   - eu: anaia
     es: rakk bu góor
   - eu: arreba
-    es: rakk bu jigéen (góor wax)
+    es: rakk bu jigéen (bu góor am)
   - eu: ahizpa
-    es: rakk bu jigéen (jigéen wax)
+    es: rakk bu jigéen (bu jigéen am)
   - eu: seme
     es: doom ju góor
   - eu: alaba
@@ -53,9 +53,9 @@ exercises:
     es: mag yi ak rakk yi
 ---
 
-Euskera am na lu am solo ci kosu njaboot: **baat bu "rakk bu jigéen" dafa aju ci ndax rakk bu jigéen bu góor la walla bu jigéen**.
+Euskera am na lu am solo ci kosu njaboot: **baat bu "rakk bu jigéen" dafa aju ci ndax góor moo am rakk bu jigéen bi walla jigéen**.
 
-## Kos bu njëkk
+## Kos bu ñu miin
 
 | Euskera | Wolof |
 |---|---|
@@ -68,24 +68,24 @@ Euskera am na lu am solo ci kosu njaboot: **baat bu "rakk bu jigéen" dafa aju c
 
 ## Li ci rakk bu góor ak bu jigéen
 
-- **anaia** — rakk bu góor (bu góor walla bu jigéen)
-- **arreba** — rakk bu jigéen **bu góor**
-- **ahizpa** — rakk bu jigéen **bu jigéen**
+- **anaia** — rakk bu góor (bu góor am walla bu jigéen am)
+- **arreba** — rakk bu jigéen **bu góor am**
+- **ahizpa** — rakk bu jigéen **bu jigéen am**
 
 Kon:
 
-> **Egoitz** wax na: *"Nire arreba Maialen da."* (Sama rakk bu jigéen moo nekk Maialen.)
+> **Egoitz** wax na: *"Nire arreba Maialen da."* (Sama rakk bu jigéen mooy Maialen.)
 >
-> **Maialen** wax na: *"Nire ahizpa Naia da."* (Sama rakk bu jigéen moo nekk Naia.)
+> **Maialen** wax na: *"Nire ahizpa Naia da."* (Sama rakk bu jigéen mooy Naia.)
 >
-> Egoitz ak Maialen, ñoom ñaar, ñu wax nañu: *"Nire anaia Hodei da."* (Sama rakk bu góor moo nekk Hodei.)
+> Egoitz ak Maialen, ñoom ñaar ñépp wax nañu: *"Nire anaia Hodei da."* (Sama rakk bu góor mooy Hodei.)
 >
 > Li am solo mooy kan moo am rakk bu jigéen bi, du kuy wax: rakk bu jigéen bu Egoitz, ñépp dañuy wax *arreba*; bu Maialen, *ahizpa*.
 
-Lii ab xàjj bu yàgg la ci euskera. Wolof itam amul xàjj boobu. Nga ko xam ci jëfandikoo. Bu nga njuumte ci njël, amul solo — képp dina la dégg.
+Lii ab xàjj bu yàgg la ci euskera. Wolof itam amul xàjj boobu. Nga ko xam ci jëfandikoo. Boo juumee ci tàmbali bi, amul solo — ñépp dinañu la dégg.
 
 ## Plireer (pluriel) yu am solo
 
-- **anai-arrebak** — mag yi ak rakk yi (mbind bu yaatu, amul xàjj bu kuy wax)
+- **anai-arrebak** — mag yi ak rakk yi (mbind bu yaatu, amul xàjj)
 - **gurasoak** — waajur yi
 - **seme-alabak** — doom yi

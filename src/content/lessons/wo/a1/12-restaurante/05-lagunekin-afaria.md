@@ -26,7 +26,7 @@ exercises:
   explanation: '*Etorri nahi duzu...?* — "ndax bëgg nga ñëw...?". *Afaltzera* = "reer" (kas NORA ak jëf).'
 - id: ex-laf-mc2
   type: multiple-choice
-  prompt: '"Baax na, ci ban waxtu lanu dajee?" dees na ko wax…'
+  prompt: '"Baax na, ci ban waxtu lanuy dajee?" dees na ko wax…'
   options:
   - Ados, zer ordutan geratuko gara?
   - Ados, zer ordutan da?
@@ -43,11 +43,11 @@ exercises:
   explanation: '*Lana dut / lan egin behar dut* — "am naa liggéey / war naa liggéey".'
 - id: ex-laf-fb2
   type: fill-in-blank
-  prompt: '"Dajee nanu ci juróom-ñent" = ___ geratuko gara.'
+  prompt: '"Dinanu dajee ci juróom-ñeenti waxtu" = ___ geratuko gara.'
   answers:
   - Bederatzietan
   - bederatzietan
-  explanation: '*Bederatzietan* — "ci juróom-ñent" (inesif bu plireer ci waxtu yi).'
+  explanation: '*Bederatzietan* — "ci juróom-ñeenti waxtu" (inesif bu plireer ci waxtu yi).'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -60,11 +60,11 @@ exercises:
   - eu: Geratuko gara
     es: Dinanu dajee
   - eu: Bederatzietan
-    es: Ci juróom-ñent
+    es: Ci juróom-ñeenti waxtu
   - eu: Erreserba egingo dut
     es: Dinaa def résërwe
   - eu: Hasteko, niretzat...
-    es: Ngir tambali, ci man...
+    es: Ngir tàmbali, ngir man...
   - eu: Zer iruditzen zaizu?
     es: Naka nga ko gis?
   - eu: Topa!
@@ -79,7 +79,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Hasteko
-    es: Ngir tambali
+    es: Ngir tàmbali
   - eu: Bigarrenerako
     es: Ci plaat bu ñaareel
   - eu: Postrerako
@@ -92,7 +92,7 @@ exercises:
     es: Lekkal bu neex!
 ---
 
-Am nga lépp léegi: xeeti restoraŋ, menu, laaj, fey. Nuy boole leen ci reer ak xarit yi: dogal ndaje bi, laaj, te tëj guddi gi.
+Am nga lépp léegi: xeeti restoraŋ, menu, laaj, fey. Léegi dinanu leen boole ci reer ak xarit yi: dogal ndaje bi, laaj, te tëj guddi gi.
 
 ## 1. Dajee ngir reer
 
@@ -102,13 +102,13 @@ Am nga lépp léegi: xeeti restoraŋ, menu, laaj, fey. Nuy boole leen ci reer ak
 >
 > — *Nik ezin dut ostiralean. Larunbatean ondo?* — Man, mënuma àjjuma. Gaawu baax na?
 >
-> — *Ados. Zer ordutan geratuko gara?* — Baax na. Ci ban waxtu lanu dajee?
+> — *Ados. Zer ordutan geratuko gara?* — Baax na. Ci ban waxtu lanuy dajee?
 >
-> — *Bederatzi eta erdietan, taberna ondoan?* — Ci juróom-ñent ak digg, ci wetu bar bi?
+> — *Bederatzi eta erdietan, taberna ondoan?* — Ci juróom-ñeenti waxtu ak genn-wàll, ci wetu bar bi?
 >
 > — *Ederki!* — Baax na lool!
 
-Kàddu ngir tàggu bu mënuloo:
+Kàddu ngir jéggalu bu mënuloo:
 
 - **Ezin dut, beste plan bat dut.** — Mënuma, am naa beneen plan.
 - **Ezin dut, bihar lan egin behar dut.** — Mënuma, ëllëg war naa liggéey.
@@ -158,8 +158,8 @@ Laaj, ak lépp léegi:
 | Euskera | Wolof |
 |---|---|
 | *Oso goxoa zegoen!* | Neexoon na lool! |
-| *Hau betekada!* | Fees naa lool! |
-| *Beste botila bat ardo, mesedez.* | Beneen butëyu sàngara, ngir Yàlla. |
+| *Hau betekada!* | Suur naa lool! |
+| *Beste botila bat ardo, mesedez.* | Beneen butéelu biiñ, ngir Yàlla. |
 | *Postrerako, izozkia hartuko dut.* | Ci deseer, dinaa jël glaas. |
 | *Nik ez dut postrerik nahi.* | Man, bëgguma deseer. |
 
@@ -177,7 +177,7 @@ Laaj, ak lépp léegi:
 >
 > — *Zuri! Hurrengora arte!*
 
-## Njàmmal bu gis
+## Tënk
 
 ```
 1. Dajee:       Etorri nahi duzu afaltzera?  →  Bai, ados!
@@ -187,4 +187,4 @@ Laaj, ak lépp léegi:
 5. Fey:         Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Kàddu ci aada:** kàddu gi *On egin!* dees na ko jëfandikoo itam bu nga jaare ci wetu nit ñuy lekk ci bérab bu ubbeeku (teraas, bitiku meeñ, bérab bu ne). Jëf bu yaru la bu bare, te baax na nga dégg ko te delloo ko: tontu bu yomb mooy *Eskerrik asko!*.
+> **Kàddu ci aada:** kàddu gi *On egin!* dees na ko jëfandikoo itam bu nga jaare ci wetu nit ñuy lekk ci bérab bu ubbeeku (teraas, bitiku meeñ, bérab bu ne). Jëf bu yaru la bu bare, te baax na nga ko dégg te delloo ko: tontu bu yomb mooy *Eskerrik asko!*.

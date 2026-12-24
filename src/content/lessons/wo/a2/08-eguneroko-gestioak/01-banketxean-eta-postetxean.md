@@ -22,7 +22,7 @@ exercises:
   explanation: '*Dirua atera* = génne xaalis (atera = génne/génn). Duggal xaalis mooy *dirua sartu* — ñaar yu faral a ànd.'
 - id: ex-a2-ge1-mc2
   type: multiple-choice
-  prompt: Fan nga jënd tanpoŋ ngir yónnee bataaxal?
+  prompt: Fan nga jënd tembar ngir yónnee bataaxal?
   options:
   - Postetxean
   - Banketxean
@@ -67,13 +67,13 @@ exercises:
   - eu: paketea
     es: koli bi
   - eu: zigilua
-    es: tanpoŋ bi
+    es: tembar bi
   - eu: bidali
     es: yónnee
   - eu: jaso
     es: jot
   - eu: sinatu
-    es: sëñ
+    es: xaatim
 - id: ex-a2-ge1-mp
   type: match-pairs
   pairs:
@@ -88,7 +88,7 @@ exercises:
   - eu: Paketea jaso
     es: Jot koli
   - eu: Hemen sinatu, mesedez
-    es: Sëñal fii, ngir Yàlla
+    es: Xaatimal fii, ngir Yàlla
 ---
 
 Unites bu bees: **dund bu bés bu ne**. Kenn du tukki bés bu ne, waaye képp dafa àgg bank walla pos. Fi lanuy tàmbali — te dinga gis ñaata A1 nga jëfandikoo: lim, njëg, *nahi dut*, *behar dut*…
@@ -112,7 +112,7 @@ Unites bu bees: **dund bu bés bu ne**. Kenn du tukki bés bu ne, waaye képp da
 >
 > *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — Kës-xaalis bi yàqu na; mën nga génne xaalis ci biir.
 
-*Hondatuta dago* = yàqu na. Baat bu am njariñ ngir kës-xaalis, masin yu tike ak parasol ci Bilbao.
+*Hondatuta dago* = yàqu na. Baat bu am njariñ ngir kës-xaalis, masin yu tike ak parapli ci Bilbao.
 
 ## Ci pos bi (postetxea)
 
@@ -120,7 +120,7 @@ Unites bu bees: **dund bu bés bu ne**. Kenn du tukki bés bu ne, waaye képp da
 |---|---|
 | Bataaxal bi | *gutuna* |
 | Koli bi | *paketea* |
-| Tanpoŋ bi | *zigilua* |
+| Tembar bi | *zigilua* |
 | Yónnee / jot | *bidali / jaso* |
 | Sërtifika | *ziurtatua* |
 | Buwat bu pos | *postontzia* |
@@ -131,13 +131,13 @@ Unites bu bees: **dund bu bés bu ne**. Kenn du tukki bés bu ne, waaye képp da
 >
 > *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — Baax na. Sëñal fii, ngir Yàlla.
+> *— Ederki. **Hemen sinatu**, mesedez.* — Baax na. Xaatimal fii, ngir Yàlla.
 
 ## Xibaar bu koli (kayit bu xuloo bi)
 
 > *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* — Mën nga jot sa koli ci pos, altine ba àjjuma, 08:30 ba 14:30. Indil kàrtu nasyonaal bi, ngir Yàlla.
 
-Waaw: waxtu bu suba rekk. Yenn mbir, ci bépp làkk, mel nañu. 😄
+Waaw: waxtu bu suba rekk. Yenn mbir, ci bépp làkk, benn lañu. 😄
 
 ## Waxtaan bu mat
 

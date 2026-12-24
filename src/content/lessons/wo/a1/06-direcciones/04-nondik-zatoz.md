@@ -21,7 +21,7 @@ exercises:
   - Bilbotik nator
   - Bilboko nator
   answer: 2
-  explanation: '"Bilbo" + sufiks -tik = "Bilbotik" (jóge Bilbao, jóge gu dox).'
+  explanation: '"Bilbo" + sufiks -tik = "Bilbotik" (jóge Bilbao, fi dem bi tàmbalee).'
 - id: ex-nzt-fb1
   type: fill-in-blank
   prompt: Maa ngi jóge kër = Etxe___ nator.
@@ -39,7 +39,7 @@ exercises:
   type: multiple-choice
   prompt: Lan mooy maanaa "Lanetik nator"?
   options:
-  - Maay dem liggéey
+  - Maa ngi dem liggéey
   - Maa ngi ci liggéey
   - Maa ngi jóge liggéey
   - Liggéey bi nekk fii
@@ -47,7 +47,7 @@ exercises:
   explanation: '"Lan" + etik = "lanetik" (jóge liggéey, jóge). "Nator" = maay ñëw (etorri bu sintetik).'
 - id: ex-nzt-mc3
   type: multiple-choice
-  prompt: 'Boole jóge ak jëm: "Maa ngi jóge bank bi te maay dem supermarse bi":'
+  prompt: 'Boole jóge ak jëm: "Maa ngi jóge bank bi te maa ngi dem supermarse bi":'
   options:
   - Bankuan nator eta supermerkatuan noa
   - Bankutik nator eta supermerkatura noa
@@ -107,7 +107,7 @@ exercises:
     es: Jóge Bilbao ba Donostia
 ---
 
-Bu ci njàng bi jiitu jàngoo **NORA** (fan ngay dem), léegi moroomam ñëw na: **NONDIK** — *fan nga jóge*. Sufiks (suffixe) bi mooy **`-tik`**. Boppam yomb na; li am solo mooy **bul ko jaxas** ak NORA.
+Ci njàng bi jiitu, jàng nga **NORA** (fan ngay dem), léegi moroomam ñëw na: **NONDIK** — *fan nga jóge*. Sufiks (suffixe) bi mooy **`-tik`**. Boppam yomb na; li am solo mooy **bul ko jaxas** ak NORA.
 
 ## Laaj bi: Nondik?
 
@@ -118,19 +118,19 @@ Bu ci njàng bi jiitu jàngoo **NORA** (fan ngay dem), léegi moroomam ñëw na:
 | ***Nondik* gatoz?** | Fan lanu jóge? |
 | ***Nondik* datoz?** | Fan lañu jóge? |
 
-> Jëf (verbe) bu ñuy faral ak NONDIK mooy **etorri** (ñëw): *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. Laaj bu njëkk bu lay ubbi waxtaan saa su ne mooy **Nondik zatoz?**.
+> Jëf (verbe) bu ñuy faral ak NONDIK mooy **etorri** (ñëw): *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. Laaj bu ñu miin bu lay ubbi waxtaan saa su ne mooy **Nondik zatoz?**.
 
 ## Sufiks bi: -tik
 
-Dees na ko yokk ci barab bu jóge. Melokaan bi soppeeku na ci mujj gi:
+Dees na ko yokk ci barab bu jóge. Modeel bi soppeeku na ci mujj gi:
 
-| Mujju barab | Melokaan | Misaal |
+| Mujju barab | Modeel | Misaal |
 |---|---|---|
 | -a (bu bokk ci baat bi, *eskola*) | + tik | eskola → **eskolatik** |
 | Vokàl (voyelle) bu amul -a ci mujj (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | Konsonan (consonne) (*Madril*, *lan*) | + etik; ci tur yu barab itam + tik (+ dik gannaaw -n walla -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> **Moytul:** ci tur yu barab yu jeex ci konsonan, ñaari anam am nañu (*Madriletik* / *Madrildik*) te ñoom ñaar baax nañu; ndomb bi taamuñu kenn. Tur yu bare `-etik` rekk lañu nangu (*lanetik*), ba anam woowu du juum mukk.
+> **Moytul:** ci tur yu barab yu jeex ci konsonan, ñaari anam am nañu (*Madriletik* / *Madrildik*) te ñoom ñaar baax nañu; sàrt bi taamul benn. Tur yi dul turu barab `-etik` rekk lañu nangu (*lanetik*), ba anam woowu du juum mukk.
 
 ## Misaal
 
@@ -145,20 +145,20 @@ Dees na ko yokk ci barab bu jóge. Melokaan bi soppeeku na ci mujj gi:
 
 Dañu koy faral a boole ñoom ñaar ci benn kàddu: **"jóge fan, jëm fan"**.
 
-- **Hegazkina Bilbotik Madrilera doa.** — Awiyoŋ bi dem na jóge Bilbao ba Madrid.
+- **Hegazkina Bilbotik Madrilera doa.** — Awiyoŋ bi dafay dem jóge Bilbao ba Madrid.
 - **Autobusa Iruñetik Tuterara doa.** — Bus bi dem na jóge Pamplona ba Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia dem na jóge bank bi jëm supermarse bi.
 
 Laaj bu yaatu mooy **Nondik nora?**: "jóge fan, jëm fan?".
 
-> **Ndimbal bu ndaw:** ñetti laaj yu njëkk ci barab yi ñooy: ***Non?*** (nekk), ***Nora?*** (dem), ***Nondik?*** (ñëw). Te ñetti sufiks yi ñu leen àndal ñooy: **-an / -ra / -tik**. Lu bare loo wax ci barab yi, ci ñett yii la nekk.
+> **Ndimbal bu ndaw:** ñetti laaj yu ñu miin ci barab yi ñooy: ***Non?*** (nekk), ***Nora?*** (dem), ***Nondik?*** (ñëw). Te ñetti sufiks yi ñu leen àndal ñooy: **-an / -ra / -tik**. Lu bare loo wax ci barab yi, ci ñett yii la nekk.
 
-## Taabal bu dajale NON / NORA / NONDIK
+## Tablo bu dajale NON / NORA / NONDIK
 
 | Laaj | Sufiks | Jëf bu ñuy faral | Misaal |
 |---|---|---|---|
 | **Non?** (fan?) | **-an** | egon (nekk) | *Etxe**an** nago.* — Maa ngi ci kër. |
-| **Nora?** (fan ngay dem?) | **-ra** | joan (dem) | *Etxe**ra** noa.* — Maay dem kër. |
+| **Nora?** (fan ngay dem?) | **-ra** | joan (dem) | *Etxe**ra** noa.* — Maa ngi dem kër. |
 | **Nondik?** (fan nga jóge?) | **-tik** | etorri (ñëw) | *Etxe**tik** nator.* — Maa ngi jóge kër. |
 
 ## Abverb (adverbe) ak wonekat (démonstratif) NONDIK
@@ -181,8 +181,8 @@ Laaj bu yaatu mooy **Nondik nora?**: "jóge fan, jëm fan?".
 >
 > — *Lanetik nator. Eta zu, **nora zoaz**?* — Maa ngi jóge liggéey. Te yow, fan ngay dem?
 >
-> — *Supermerkatura noa, afaria erostera.* — Maay dem supermarse bi, ngir jënd reer.
+> — *Supermerkatura noa, afaria erostera.* — Maa ngi dem supermarse bi, ngir jënd reer.
 >
-> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Man itam maay dem supermarse bi! Nañu dem andoo.
+> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Man itam maa ngi dem supermarse bi! Nanu ànd dem.
 
 > **Njuumte yi ngay moytu:** bul jaxas *Bilbon* (ci Bilbao) ak *Bilbora* (jëm Bilbao) walla *Bilbotik* (jóge Bilbao). Te ci NONDIK, bul fàtte ne gannaaw vokàl `-tik` la, te gannaaw konsonan dees na duggal `-e-` (ci tur yu barab yu jeex ci -n walla -l, `-dik` itam dees na ko nangu: *Madrildik*). Jàngal ñetti sufiks yi ak benn baat: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Bu demee boppam, am nga ko.

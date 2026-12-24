@@ -15,7 +15,7 @@ exercises:
   prompt: '"Etxera iritsi nintzenean, deitu nizun" maanaam mooy…'
   options:
   - Balaa àgg kër, woo naa la
-  - Bu àggee kër, woo naa la
+  - Bi ma àggee kër, woo naa la
   - Dinaa la woo bu àggee kër
   - Bu ma àggee, yow nga ma woo
   answer: 1
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondoren* (walla *eta gero*) gannaaw partisip = gannaaw: bazkaldu ondoren = gannaaw lekk. Li ko juuy: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
-  prompt: 'Tànn kàddu bu jub ngir «balaa génn kër, fay làmp yi»:'
+  prompt: 'Tànn kàddu bu jub ngir «balaa génn kër, fey làmp yi»:'
   options:
   - Etxetik atera ondoren, itzali argiak
   - Etxetik ateratzen zarenean ez itzali
@@ -57,7 +57,7 @@ exercises:
   - eu: iristen naizenean
     es: bu ma àgg / bu ma àggee
   - eu: iritsi nintzenean
-    es: bu àggee
+    es: bi ma àggee
   - eu: euria egiten duenean
     es: bu taw
   - eu: txikia nintzenean
@@ -77,7 +77,7 @@ exercises:
   - eu: ordurako
     es: ci booba
   - eu: harrezkero
-    es: ba booba
+    es: booba ba léegi
 - id: ex-a2-ko3-mp
   type: match-pairs
   pairs:
@@ -92,7 +92,7 @@ exercises:
   - eu: gosaldu bezain laster
     es: saa ma ndékkee
   - eu: gosaldu gabe
-    es: ndékkiwul
+    es: te ndékkiwul
 ---
 
 Sa kàddu xam nañu LAN am; njàng bii di leen jàngal **KAÑ** ak xóot bu waxtu: *bu àggee*, *balaa génn*, *gannaaw lekk*, *bu nga nelawoon*. Ñetti mbir te boole yi génn seen bopp.
@@ -130,7 +130,7 @@ Dañooy tabax ci **-n** nga jàngoon démb ci zehar-galderak (gis nga ni lépp d
 >
 > *Lana bukatu **eta gero**, poteo bat?* — Gannaaw jeexal liggéey, benn poteo?
 
-## Lu yokk: BITARTEAN (boole)
+## Lu yokk: BITARTEAN (ci diir bi)
 
 > *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Bu xale bi nelaw, maam yi dañuy naan kafe.
 >

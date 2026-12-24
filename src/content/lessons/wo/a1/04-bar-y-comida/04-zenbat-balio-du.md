@@ -20,7 +20,7 @@ exercises:
   - Ñaata la diis?
   - Ñaata lañu fi?
   answer: 0
-  explanation: '*zenbat* = ñaata; *balio* = njëg / jaay; *du* = "am na / njëg na" (moom).'
+  explanation: '*zenbat* = ñaata; *balio* = jar; *du* = "am na" (moom).'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Naka ñu waxe "ñaar-fukk" ci euskera?
@@ -90,7 +90,7 @@ exercises:
   - eu: hogeita hamar
     es: ñett-fukk
   - eu: berrogei
-    es: ñent-fukk
+    es: ñeent-fukk
   - eu: berrogeita hamar
     es: juróom-fukk
   - eu: hirurogei
@@ -101,7 +101,7 @@ exercises:
     es: euro
 ---
 
-Ngir laaj njëg ci euskera te dég loo ñuy wax bu ñuy fey, soxla nga ñaari yoon: kàddu **Zenbat balio du?** ak lim yi ba téeméer. Dayo lim bu euskera **bu ñaar-fukk** la (dañuy boole ci mbooloo yu ñaar-fukk), moo tax dañu soxla jëfënte.
+Ngir laaj njëg ci euskera te dégg li ñu lay wax boo dee fey, soxla nga ñaari yëf: kàddu **Zenbat balio du?** ak lim yi ba téeméer. Dayo lim bu euskera **bu ñaar-fukk** la (dañuy boole ci mbooloo yu ñaar-fukk), moo tax dafa laaj nga miin ko tuuti.
 
 ## Laaj bu mag
 
@@ -112,7 +112,7 @@ Ngir laaj njëg ci euskera te dég loo ñuy wax bu ñuy fey, soxla nga ñaari yo
 | *Zenbat dira denera?* | Ñaata la lépp? |
 | *Pagatu daiteke?* | Ndax mën nañu fey? (laaj kont bi) |
 
-> **Zenbat** mooy "ñaata" — gis nga ko ak *Zenbat urte dituzu?* ("Ñaata at nga am?"). **Balio** = "jaay / njëg".
+> **Zenbat** mooy "ñaata" — gis nga ko ak *Zenbat urte dituzu?* ("Ñaata at nga am?"). **Balio** = "jar".
 
 ## Lim yi ba 20 (fàttaliku)
 
@@ -141,15 +141,15 @@ Fii la li jaaxal ci euskera. Fukk yu mag dañu leen di waññ **ci mbooloo yu ñ
 |---|---|---|
 | 20 | *hogei* | ndag |
 | 30 | *hogeita hamar* | "ñaar-fukk ak fukk" |
-| 40 | *berrogei* | "ñaar yoon ñaar-fukk" (*ber-* = ñaar yoon) |
-| 50 | *berrogeita hamar* | "ñaar yoon ñaar-fukk ak fukk" |
-| 60 | *hirurogei* | "ñett ñaar-fukk" (*hiru* = ñett) |
-| 70 | *hirurogeita hamar* | "ñett ñaar-fukk ak fukk" |
-| 80 | *laurogei* | "ñent ñaar-fukk" |
-| 90 | *laurogeita hamar* | "ñent ñaar-fukk ak fukk" |
+| 40 | *berrogei* | "ñaari yoon ñaar-fukk" (*ber-* = ñaari yoon) |
+| 50 | *berrogeita hamar* | "ñaari yoon ñaar-fukk ak fukk" |
+| 60 | *hirurogei* | "ñetti ñaar-fukk" (*hiru* = ñett) |
+| 70 | *hirurogeita hamar* | "ñetti ñaar-fukk ak fukk" |
+| 80 | *laurogei* | "ñeenti ñaar-fukk" |
+| 90 | *laurogeita hamar* | "ñeenti ñaar-fukk ak fukk" |
 | 100 | *ehun* | ndag |
 
-> Ci lim yi ci diggante, tolluwaay bi mooy noonu: 25 = *hogeita bost* ("ñaar-fukk ak juróom"), 67 = *hirurogeita zazpi* ("ñett ñaar-fukk ak juróom-ñaar"). Jafe na ci njël; boo ko jëfënte ci bar bi ak njëg yi, mën nga ko.
+> Ci lim yi ci diggante, tolluwaay bi mooy noonu: 25 = *hogeita bost* ("ñaar-fukk ak juróom"), 67 = *hirurogeita zazpi* ("ñetti ñaar-fukk ak juróom-ñaar"). Jafe na ci njëlbéen; boo ko jëfënte ci bar bi ak njëg yi, mën nga ko.
 
 ## Wax njëg
 
@@ -161,7 +161,7 @@ Fii la li jaaxal ci euskera. Fukk yu mag dañu leen di waññ **ci mbooloo yu ñ
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Xoolal **euro** amul `-a` bu lim jiitu ko (ni ci *bi anaia*, "ñaar rakk yu góor"). Lim yu jub ci santiim dees na leen wax noonu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Xoolal **euro** amul `-a` bu lim jiitu ko (ni ci *bi anaia*, "ñaari rakk yu góor"). Lim yu jub ci santiim dees na leen wax noonu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Jënd ay yëf yu bare
 
@@ -183,15 +183,15 @@ Boo laajee lu ëpp benn, fàttalikul **ditut** walla **ditugu** ci palaasu *dut*
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >
-> Kafe rekk ak benn sandëwiic. Ñaata la lépp?
+> Kafe bu ñuul ak benn sandëwiic. Ñaata la lépp?
 >
 > — *Lau euro eta berrogeita hamar.*
 >
-> Ñent euro ak juróom-fukk.
+> Ñeenti euro ak juróom-fukk.
 >
 > — *Tori, bost euro.*
 >
-> Jëlal, juróom euro.
+> Jëlal, juróomi euro.
 >
 > — *Eskerrik asko, eta hementxe duzu bueltakoa.*
 >

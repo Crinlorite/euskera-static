@@ -70,7 +70,7 @@ exercises:
   - eu: begi urdinak
     es: Bët yu baxa
   - eu: begi marroiak
-    es: Bët yu soow
+    es: Bët yu maroŋ
   - eu: begi berdeak
     es: Bët yu wert
   - eu: begi argiak
@@ -99,7 +99,7 @@ exercises:
   - eu: begi urdinak
     es: Bët yu baxa
   - eu: begi marroiak
-    es: Bët yu soow
+    es: Bët yu maroŋ
   - eu: bizarduna
     es: Ak sikkim
   - eu: betaurrekoduna
@@ -136,14 +136,14 @@ Wuute na ak kawar, "bët yi" **plireer (pluriel)** la (*begiak*). Moo tax meloka
 | Euskera | Wolof |
 |---|---|
 | *begi urdinak* | bët yu baxa |
-| *begi marroiak* | bët yu soow |
+| *begi marroiak* | bët yu maroŋ |
 | *begi berdeak* | bët yu wert |
 | *begi beltzak* | bët yu ñuul |
 | *begi argiak* | bët yu leer |
 | *begi ilunak* | bët yu lëndëm |
 
 - *Begi urdinak **ditut**.* — Am naa bët yu baxa.
-- *Mikelek begi marroiak **ditu**.* — Mikel am na bët yu soow.
+- *Mikelek begi marroiak **ditu**.* — Mikel am na bët yu maroŋ.
 
 ## Yeneen: sufiks -dun
 
@@ -154,7 +154,7 @@ Ngir wax "ku am X" walla "ak X", euskera am na sufiks (suffixe) bu doy liggéey:
 | *betaurrekoduna* | ak linet / ki am linet |
 | *bizarduna* | ak sikkim |
 | *biboteduna* | ak mustaas |
-| *burusoila* | ku amul kawar (ci baat yi: "bopp bu rëdd") |
+| *burusoila* | ku amul kawar (baat ak baat: "bopp bu nel") |
 
 Yii **izan** lañu àndal, ndax dañuy wone mel bu sax ni melokaan:
 
@@ -163,7 +163,7 @@ Yii **izan** lañu àndal, ndax dañuy wone mel bu sax ni melokaan:
 
 ## Boole lépp
 
-Nataal bu njëkk dafay boole ay mbind:
+Nataal bu ñu miin dafay boole ay mbind:
 
 > *Maialen txikia eta argala da. Ile gorria eta kizkurra du. Begi berdeak ditu. Betaurrekoduna da.*
 >

@@ -15,7 +15,7 @@ exercises:
   prompt: '"Ez dakit etorriko den" maanaam mooy…'
   options:
   - Xamuma ndax dina ñëw
-  - Xam naa ne dula ñëw
+  - Xam naa ne du ñëw
   - Bëgguma mu ñëw
   - Wax na ne du ñëw
   answer: 0
@@ -151,4 +151,4 @@ Bul jaxase laaj bu wet ak dëggal bu wet (unites 04):
 >
 > *Galdetu dit **ea** etorriko **den**.* — Laaj na ma **ndax** dina ñëw. (laaj → **-n**)
 
-**Ne = -la · Su = (ea) -n.** Ak kàrtu ndimbal bii, njàng bii, am nga ko.
+**Ne = -la · Ndax = (ea) -n.** Ak kàrtu ndimbal bii, njàng bii, am nga ko.

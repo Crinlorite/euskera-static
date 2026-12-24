@@ -37,7 +37,7 @@ exercises:
   prompt: '"Menu bu bés bi" = Eguneko ___'
   answers:
   - menua
-  explanation: '*Eguneko menua* — ci baat yi "menu bu bés bi" (eguneko = bu bés bi).'
+  explanation: '*Eguneko menua* — baat ak baat "menu bu bés bi" (eguneko = bu bés bi).'
 - id: ex-menu-fb2
   type: fill-in-blank
   prompt: 'Laaj nga "salaad ak jën". Serwëer bi dëggal: "Hasteko, entsalada eta bigarrenerako, ___."'
@@ -50,7 +50,7 @@ exercises:
   - eu: menua
     es: menu
   - eu: karta
-    es: karta
+    es: kartu ñam
   - eu: eguneko menua
     es: menu bu bés bi
   - eu: lehen platera
@@ -97,21 +97,21 @@ exercises:
   - eu: eguneko menua
     es: menu bu bés bi
   - eu: karta
-    es: karta
+    es: kartu ñam
 ---
 
-Bu xam nga jàng menu bi, bunt yu bare ubbiku. Ci jatetxeak yu bare dinga gis dogu bu ñu xam: plaat bu njëkk, plaat bu ñaareel ak deseer.
+Boo xamee jàng menu bi, bunt yu bare dinañu ubbiku. Ci jatetxeak yu bare dinga gis anam bu ñu xam: plaat bu njëkk, plaat bu ñaareel ak deseer.
 
 ## Ñaari tànneef ngir lekk
 
 | Euskera | Wolof | Kañ |
 |---|---|---|
 | *eguneko menua* | menu bu bés bi | njëg bu sax, tànneef yu néew |
-| *karta* | karta | ci karta, tànn nga sa bopp |
+| *karta* | kartu ñam | ci kartu ñam, tànn li la neex |
 
 Serwëer bi faral na a laaj:
 
-- **Menua ala karta nahi duzue?** — Ndax bëgg ngeen menu walla karta?
+- **Menua ala karta nahi duzue?** — Ndax bëgg ngeen menu walla kartu ñam?
 
 ## Xaaj yi ci menu bi
 
@@ -123,9 +123,9 @@ Serwëer bi faral na a laaj:
 | *postrea* | deseer |
 | *edaria* | naan |
 
-> *Lehen* = bu njëkk. *Bigarren* = bu ñaareel. *Postrea* ab baat bu jële la, te dees na ko jëfandikoo noonu.
+> *Lehen* = bu njëkk. *Bigarren* = bu ñaareel. *Postrea* ab baat bu ñu jële ci espàñool la (postre).
 
-## Lehen platera (yi faral)
+## Lehen platera (yi bare)
 
 Salaad, sup ak ñebbe yu faral a feeñ:
 
@@ -160,12 +160,12 @@ Deseer yu cosaan ci jatetxeak yu Bask:
 
 ## Edariak (naan)
 
-- *ardo beltza* — sàngara su xonq
-- *ardo gorria* — sàngara su rose walla klareet
-- *ardo zuria* — sàngara su weex
+- *ardo beltza* — biiñ bu xonq
+- *ardo gorria* — biiñ bu rose walla klareet
+- *ardo zuria* — biiñ bu weex
 - *garagardoa* — biyeer
-- *sagardoa* — sàngara su pom
+- *sagardoa* — sidar
 - *ura* — ndox
 - *kafea* — kafe
 
-> **Kàddu ci aada:** **arroz-esnea, mamia ak gazta-intxaurrak** ñetti deseer yi gëna "bu réew mi" lañu. Bu nga leen gis ci karta bi, firnde bu baax la ne yaa ngi ci bérab bu togg bu cosaan.
+> **Kàddu ci aada:** **arroz-esnea, mamia ak gazta-intxaurrak** ñetti deseer yi gën a "bu réew mi" lañu. Bu nga leen gis ci kartu ñam bi, firnde bu baax la ne yaa ngi ci bérab bu togg bu cosaan.

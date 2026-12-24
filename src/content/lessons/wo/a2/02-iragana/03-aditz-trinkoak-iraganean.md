@@ -5,7 +5,7 @@ code: 03-aditz-trinkoak-iraganean
 unit: 02-iragana
 level: a2
 order: 3
-title: Aditz trinkoak iraganean — jëf yu dajee ci pase
+title: Aditz trinkoak iraganean — jëf yu sintetik ci pase
 estimatedMinutes: 12
 covers:
 - a2-past-trinkoak
@@ -14,15 +14,15 @@ exercises:
   type: multiple-choice
   prompt: '"Lanera nindoan goizeko zortzietan" maanaam mooy…'
   options:
-  - Damay dem liggéey ci juróom-ñett waxtu
-  - Dinaa ñëw liggéey ci juróom-ñett waxtu
-  - Dem naa liggéey ci juróom-ñett waxtu (benn yoon)
-  - Doon naa dem liggéey ci juróom-ñett waxtu
+  - Damay dem liggéey ci juróom-ñetti waxtu
+  - Dinaa ñëw liggéey ci juróom-ñetti waxtu
+  - Dem naa liggéey ci juróom-ñetti waxtu (benn yoon)
+  - Doon naa dem liggéey ci juróom-ñetti waxtu
   answer: 3
-  explanation: '*Nindoan* mooy pase bu jeexul bu dajee ci *joan*: di nettali jëf bu ci yoon walla lu doon ci pase, du jëf bu dëgg te jeex.'
+  explanation: '*Nindoan* mooy pase bu jeexul bu sintetik ci *joan*: di nettali jëf bu ci yoon walla lu doon ci pase, du jëf bu dëgg te jeex.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
-  prompt: Ban melokaan la pase bu dajee ci "etorri" ngir "man"?
+  prompt: Ban anam la pase bu sintetik ci "etorri" ngir "man"?
   options:
   - nator
   - etorri nintzen
@@ -35,7 +35,7 @@ exercises:
   prompt: Garazi doon na doxantu ci tund = Garazi mendian ___ .
   answers:
   - zebilen
-  explanation: '*Zebilen* mooy pase bu dajee ci *ibili* ngir *hura*.'
+  explanation: '*Zebilen* mooy pase bu sintetik ci *ibili* ngir *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
   cards:
@@ -82,11 +82,11 @@ exercises:
     es: nekkoon naa fi
 ---
 
-**Jëf yu dajee** (*aditz trinkoak*) (synthétique) mooy ay jëf (verbe) yu néew yu Bask yu ñu wax **ñakk jëf ju taxaw** (auxiliaire), ci benn baat. Xam nga seen melokaan ci prezan: *noa, nator, nabil, daukat, dakit, nago*. Ci pase am nañu melokaan yu tollu, yu war a xàmmee, te yu gëna faral, yu war a jëfandikoo.
+**Jëf yu sintetik** (*aditz trinkoak*) (synthétique) ñooy ay jëf (verbe) yu néew ci euskera yu ñuy wax **ñàkk jëf ju taxaw** (auxiliaire), ci benn baat. Xam nga seen anam ci prezan: *noa, nator, nabil, daukat, dakit, nago*. Ci pase am nañu anam yu tollu, yu nga war a xàmmee; yi gën a bare, war nga leen a mëna jëfandikoo.
 
-## Misaal bu gis
+## Tënk ci benn tablo
 
-Ci juróom-benn jëf yu dajee yu am solo, ni la pase bi nekke ci persona 1 ak 3:
+Ci juróom-benni jëf yu sintetik yu am solo, ni la pase bi nekke ci persona 1 ak 3:
 
 | Jëf | Prezan (man) | Pase (man) | Pase (moom) |
 |---|---|---|---|
@@ -97,11 +97,11 @@ Ci juróom-benn jëf yu dajee yu am solo, ni la pase bi nekke ci persona 1 ak 3:
 | *eduki* (am) | daukat | **neukan** | **zeukan** |
 | *jakin* (xam) | dakit | **nekien** | **zekien** |
 
-> Li ñu bokk: dañuy tambali ci **n-** (man) walla **z-** (persona 3, yow *zu* walla yeen) te dañuy jeex ci **-n**, màndarga bu pase: lu ëpp **-en** (*nentorren, nengoen, nekien*) te **-an** bu reen bi jeexee ci *-a* (*nindoan, neukan*). Mooy melokaan bu yaatu ci pase bu dajee.
+> Li ñu bokk: dañuy tàmbali ci **n-** (man) walla **z-** (persona 3, yow *zu* walla yeen) te dañuy jeex ci **-n**, màndarga bu pase: lu ëpp **-en** (*nentorren, nengoen, nekien*) te **-an** bu reen bi jeexee ci *-a* (*nindoan, neukan*). Mooy modeel bu yaatu ci pase bu sintetik.
 
 ## *Joan* (dem)
 
-| Wuutu-tur | Melokaan | Wolof |
+| Wuutu-tur | Anam | Wolof |
 |---|---|---|
 | ni | **nindoan** | doon naa dem |
 | zu | **zindoazen** | doon nga dem |
@@ -110,11 +110,11 @@ Ci juróom-benn jëf yu dajee yu am solo, ni la pase bi nekke ci persona 1 ak 3:
 | zuek | **zindoazten** | doon ngeen dem |
 | haiek | **zihoazen** | doon nañu dem |
 
-> *Egunero zortzietan lanera **nindoan**.* — Bés bu ne ci juróom-ñett waxtu doon naa dem liggéey.
+> *Egunero zortzietan lanera **nindoan**.* — Bés bu ne ci juróom-ñetti waxtu daan naa dem liggéey.
 
 ## *Etorri* (ñëw)
 
-| Wuutu-tur | Melokaan | Wolof |
+| Wuutu-tur | Anam | Wolof |
 |---|---|---|
 | ni | **nentorren** | doon naa ñëw |
 | zu | **zentozen** | doon nga ñëw |
@@ -127,7 +127,7 @@ Ci juróom-benn jëf yu dajee yu am solo, ni la pase bi nekke ci persona 1 ak 3:
 
 ## *Ibili* (dox)
 
-| Wuutu-tur | Melokaan | Wolof |
+| Wuutu-tur | Anam | Wolof |
 |---|---|---|
 | ni | **nenbilen** | doon naa dox |
 | hura | **zebilen** | doon na dox |
@@ -140,25 +140,25 @@ Ci juróom-benn jëf yu dajee yu am solo, ni la pase bi nekke ci persona 1 ak 3:
 
 Lii mooy laaj bu am solo. Ci anam bu yaatu:
 
-| Melokaan | Xeetu pase | Misaal |
+| Anam | Xeetu pase | Misaal |
 |---|---|---|
-| **Joan nintzen** (bu féetee + partisip (participe)) | Jëf bu benn yoon, bu jeex | *Atzo Bilbora **joan nintzen** zortzietan.* (= démb dem naa Bilbao) |
-| **Nindoan** (bu dajee) | Jëf bu ci yoon, lu doon, nettali bu pase | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= doon naa dem jëm Bilbao, ba ma gisee ku ma xam) |
+| **Joan nintzen** (bu ànd ak jëf ju taxaw + partisip (participe)) | Jëf bu benn yoon, bu jeex | *Atzo Bilbora **joan nintzen** zortzietan.* (= démb dem naa Bilbao) |
+| **Nindoan** (bu sintetik) | Jëf bu ci yoon, lu doon, nettali bu pase | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= doon naa dem jëm Bilbao, ba ma gisee ku ma xam) |
 
-> **Sàrti bu gaaw:** melokaan bu dajee (*nindoan, nentorren, nenbilen*) di nettali **nataal** bu pase. Melokaan ak partisip (*joan nintzen, etorri nintzen*) di nettali **jëf** bu pase. Bul sàkku ci wolof ñaari melokaan yu tollu: ci euskera, benn mooy nataal, beneen mooy jëf ju jeex.
+> **Sàrt bu gaaw:** anam bu sintetik (*nindoan, nentorren, nenbilen*) di nettali **nataal** bu pase. Anam ak partisip (*joan nintzen, etorri nintzen*) di nettali **jëf** bu pase. Wuute gi mel na lool ni «doon naa dem» / «dem naa» ci wolof.
 
-## Jëf yu dajee yu NOR-NORK: *neukan*, *nekien*
+## Jëf yu sintetik yu NOR-NORK: *neukan*, *nekien*
 
-Ñaari yii fàttewuñu leen ci njàng bu njëkk ndax ñoom itam bokk nañu ci njaboot trinkoak:
+Ñaar yii, gis nga leen ci njàng bi ci jiitu; danu leen di fàttaliku ndax ñoom itam bokk nañu ci njaboot trinkoak:
 
 > *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz amoon na welo bu xonq.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — Kenn xamul lutax mu ñëw.
+> *Inork ez **zekien** zergatik etorri zen.* — Kenn xamul woon lutax mu ñëw.
 
-Yeneen jëf yu dajee yu NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) gënuñu bare ci A2 bu bés bi; doyna nga leen xàmmee.
+Yeneen jëf yu sintetik yu NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) gënuñu bare ci A2 bu bés bi; doy na nga leen xàmmee.
 
 ## Mbind bu gàtt
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **Kàddu ci jàng:** soxlawul nga mënn bépp melokaan bu dajee ci A2. Li am solo mooy **xàmmee leen** bu ñu feeñee te nga jëfandikoo lu néew *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Yi ci des dinañu taxaw ci jàng.
+> **Kàddu ci jàng:** soxlawul nga mën bépp anam bu sintetik ci A2. Li am solo mooy **xàmmee leen** bu ñu feeñee te nga mëna jëfandikoo, lu mu néew-néew, *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Yi ci des dinañu taxaw ci jàng.

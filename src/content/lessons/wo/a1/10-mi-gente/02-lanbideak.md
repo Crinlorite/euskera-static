@@ -35,7 +35,7 @@ exercises:
   - Benn jurnalist
   - Benn toggkat
   answer: 1
-  explanation: '"Polizia" = polis. Ab baat bu jële la, waaye melo bu euskera ak artikul mooy "polizia" (amul -a bu gëna ci muj).'
+  explanation: '"Polizia" = polis. Ab baat bu jële la, waaye melo bu euskera ak artikul mooy "polizia" (amul -a bu gën a ci muj).'
 - id: ex-10-02-mc2
   type: multiple-choice
   prompt: '"Mekanikaria" moo ngi liggéey ak...'
@@ -97,10 +97,10 @@ exercises:
   - eu: Zer da zure lanbidea?
     es: Lan mooy sa métiye?
   - eu: Zertan egiten duzu lan?
-    es: Lan nga liggéey?
+    es: Ci lan ngay liggéey?
 ---
 
-Njàng bii dafay **yokk** ay métiye yi nga gisoon ci unites bu wax ni nit ki mel. Li fii ab mbooloo bu gëna yaatu la, te dafay jëm ci yi feeñ ci taal ak waxtaan yu bés ci dëkkandoo.
+Njàng bii dafay **yokk** ay métiye yi nga gisoon ci unites bu wax ni nit ki mel. Li fii ab mbooloo bu gën a yaatu la, te dafay jëm ci yi feeñ ci nettali ak waxtaan yu bés ci dëkkandoo.
 
 ## Seetati bu gaaw
 
@@ -147,21 +147,21 @@ Xam sufiks yii dina la dimbali **xàmme** métiye yu bees, nga ñàkk diksiyoner
 
 ## "Nekk métiye X"
 
-Melokaanu kàddu bi xam nga ko ci unites yu njëkk:
+Modeelu kàddu bi xam nga ko ci unites yu njëkk:
 
 - **Ni medikua naiz.** — Doktoor laa.
 - **Bera kazetaria da.** — Jurnalist la.
-- **Gu ikasleak gara.** — Nun, ndongo lañu.
+- **Gu ikasleak gara.** — Nun, ndongo lanu.
 
-> **Am solo:** ngir tudd métiye ci anam bu yaatu, dafay ànd ak artikul `-a`: *medikua*, *kazetaria*. (Ci wax, dinga dégg itam *mediku naiz*, amul artikul; ñaar ñépp baax nañu, waaye ci kurs bii danuy jëfandikoo melo bi am `-a`.)
+> **Am solo:** ngir tudd métiye ci anam bu yaatu, dafay ànd ak artikul `-a`: *medikua*, *kazetaria*. (Ci wax, dinga dégg itam *mediku naiz*, amul artikul; ñaar yépp baax nañu, waaye ci kurs bii danuy jëfandikoo melo bi am `-a`.)
 
 ## Laaj métiye
 
 | Laaj | Wolof |
 |---|---|
 | *Zer da zure lanbidea?* | Lan mooy sa métiye? |
-| *Zertan egiten duzu lan?* | Lan nga liggéey? |
-| *Non egiten duzu lan?* | Fan nga liggéey? |
+| *Zertan egiten duzu lan?* | Ci lan ngay liggéey? |
+| *Non egiten duzu lan?* | Fan ngay liggéey? |
 | *Zer da bere lana?* | Lan mooy liggéeyam? |
 
 Te ngir tontu ci sa bopp walla ci beneen nit:

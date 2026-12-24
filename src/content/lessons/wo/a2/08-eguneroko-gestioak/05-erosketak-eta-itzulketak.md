@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Handiegia da" maanaam mooy yére bi…'
   options:
-  - Seer na lool
-  - Mag na lool
+  - Seer na torop
+  - Mag na torop
   - Rafet na lool
-  - Tuuti na lool
+  - Tuuti na torop
   answer: 1
-  explanation: '*-egi* bu unites 04 (gehiegi/gutxiegi) ci tàyya: handi**egi**a = mag na lool; txiki**egi**a = tuuti na lool.'
+  explanation: '*-egi* bu unites 04 (gehiegi/gutxiegi) ci dayo: handi**egi**a = mag na torop; txiki**egi**a = tuuti na torop.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Bëgg nga delloo mbir te jot sa xaalis. Wax nga…"
@@ -39,27 +39,27 @@ exercises:
   - Gidabaimena
   - Tiketa
   answer: 3
-  explanation: '*Tiketa* = tike bi. Ñakk tike, amul paradi (amul delloo).'
+  explanation: '*Tiketa* = tike bi. Boo amul tike, amul àjjana (amul delloo).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
-  prompt: "Mën naa lambatu pàntaloŋ yii? = praka hauek ___ ditzaket?"
+  prompt: "Mën naa natt pàntaloŋ yii? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba"]
-  explanation: "*Probatu* = lambatu. Ak ahalera: probatu **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
+  explanation: "*Probatu* = natt. Ak ahalera: probatu **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Tuuti na ma; bëgg naa ko soppi = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
-  explanation: '*Aldatu* = soppi. *Geratzen zait* = dëpp na ma (NOR-NORI: yére bi CI MAN).'
+  explanation: '*Aldatu* = soppi. *Geratzen zait* = jekk na ma (NOR-NORI: yére bi CI MAN).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-    - { eu: "probatu", es: "lambatu" }
-    - { eu: "probagela", es: "néegu lambatu" }
-    - { eu: "neurria / talla", es: "tàyya bi" }
-    - { eu: "ondo geratzen zait", es: "dëpp na ma bu baax" }
-    - { eu: "txikiegia", es: "tuuti na lool" }
-    - { eu: "handiegia", es: "mag na lool" }
+    - { eu: "probatu", es: "natt" }
+    - { eu: "probagela", es: "néegu natt" }
+    - { eu: "neurria / talla", es: "dayo bi" }
+    - { eu: "ondo geratzen zait", es: "jekk na ma" }
+    - { eu: "txikiegia", es: "tuuti na torop" }
+    - { eu: "handiegia", es: "mag na torop" }
     - { eu: "aldatu", es: "soppi" }
     - { eu: "itzuli", es: "delloo" }
     - { eu: "dirua itzuli", es: "delloo xaalis" }
@@ -67,14 +67,14 @@ exercises:
     - { eu: "merkealdiak", es: "solde yi" }
     - { eu: "deskontua", es: "wàññi bi" }
     - { eu: "beste kolore batean", es: "ci beneen melo" }
-    - { eu: "akats bat dauka", es: "am na njuumte" }
+    - { eu: "akats bat dauka", es: "am na sikk" }
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
   - eu: Probatu dezaket?
-    es: Mën naa ko lambatu?
+    es: Mën naa ko natt?
   - eu: Ondo geratzen zait
-    es: Dëpp na ma bu baax
+    es: Jekk na ma
   - eu: Handiegia da
     es: Mag na ma
   - eu: Aldatu nahi nuke
@@ -82,23 +82,23 @@ exercises:
   - eu: Tiketa badaukazu?
     es: Am nga tike bi?
   - eu: Akats bat dauka
-    es: Am na njuumte
+    es: Am na sikk
 ---
 
-Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: lambatu yére, xeex ak tàyya, te — kilifa bu mujj — **soppi walla delloo** te ñaqatul. Ak ñaari xarit yu yàgg di liggéey: *-egi* (lool) ak NOR-NORI (*geratzen zait*).
+Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex ak dayo, te — kilifa bu mujj — **soppi walla delloo** te doo ñaq. Ak ñaari xarit yu yàgg di liggéey: *-egi* (torop) ak NOR-NORI (*geratzen zait*).
 
-## Ci néegu lambatu
+## Ci néegu natt
 
 | Wolof | Euskera |
 |---|---|
-| Mën naa ko lambatu? | *Probatu dezaket?* |
-| Néegu lambatu | *probagela* |
-| Tàyya bi | *neurria / talla* |
-| Ban tàyya nga jëfandikoo? | *Zein neurri erabiltzen duzu?* |
-| Dëpp na ma bu baax / bu bon | *Ondo / gaizki geratzen zait* |
-| Mag na lool / tuuti na lool | *Handiegia / txikiegia* |
+| Mën naa ko natt? | *Probatu dezaket?* |
+| Néegu natt | *probagela* |
+| Dayo bi | *neurria / talla* |
+| Ban dayo nga jëfandikoo? | *Zein neurri erabiltzen duzu?* |
+| Jekk na ma / jekkul ma | *Ondo / gaizki geratzen zait* |
+| Mag na torop / tuuti na torop | *Handiegia / txikiegia* |
 | Am ngeen ko ci beneen melo? | *Beste kolore batean baduzue?* |
-| Ak ci tàyya bu gëna mag? | *Eta neurri bat handiagoan?* |
+| Ak ci dayo bu gën a mag? | *Eta neurri bat handiagoan?* |
 
 > *— Praka hauek **probatu ditzaket**?*
 >
@@ -108,7 +108,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: lambatu yére, xe
 >
 > *— Ez… **txikiegiak dira**. **42an baduzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI bu dëgg: yére bi (NOR) dëpp na CI MAN (NORI). Ci plireer (pluriel): *geratzen zaizkit* (dëpp nañu ma).
+*Geratzen zait / zaizkizu* — NOR-NORI bu dëgg: yére bi (NOR) jekk na CI MAN (NORI). Ci plireer (pluriel): *geratzen zaizkit* (jekk nañu ma).
 
 ## Soppi ak delloo
 
@@ -118,7 +118,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: lambatu yére, xe
 | Bëgg naa ko delloo | *Itzuli nahi dut* |
 | Dinañu ma delloo xaalis bi? | *Dirua itzuliko didazue?* |
 | Tike bi | *tiketa* |
-| Am na njuumte | *Akats bat dauka* |
+| Am na sikk | *Akats bat dauka* |
 | Jëfandikoowuñu ko | *Erabili gabe dago* |
 | Delé bu delloo | *Itzultzeko epea* |
 
@@ -132,9 +132,9 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: lambatu yére, xe
 >
 > *— Primeran, eskerrik asko.*
 
-Xoolal NOR-NORI-NORK bu lëkk: *itzuliko didazue* (dinañu ma ko delloo), *itzuliko dizugu* (dinanu la ko delloo). Unites 03 di liggéey ci dund bu dëgg.
+Xoolal NOR-NORI-NORK yu lëkkaloo: *itzuliko didazue* (dingeen ma ko delloo), *itzuliko dizugu* (dinanu la ko delloo). Unites 03 di liggéey ci dund bu dëgg.
 
-## Solde ak njëg (seetati ak xiff)
+## Solde ak njëg (seetati bu neex)
 
 > ***Merkealdiak** daude: dena **% 50ean**!* — Solde am na: lépp ci %50!
 >
@@ -144,6 +144,6 @@ Xoolal NOR-NORI-NORK bu lëkk: *itzuliko didazue* (dinañu ma ko delloo), *itzul
 
 ## Dajale bu saaku
 
-1. **Lambatu**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* ngir tàyya yi.
+1. **Natt**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* ngir dayo yi.
 2. **Soppi**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Delloo**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

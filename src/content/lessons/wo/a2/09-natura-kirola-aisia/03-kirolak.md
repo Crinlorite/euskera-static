@@ -16,10 +16,10 @@ exercises:
   options:
   - Ñàkk ngeen
   - Yem ngeen
-  - Am ngeen
+  - Gañe ngeen
   - Neenal nañu ko
   answer: 2
-  explanation: '*Irabazi* = am; moroomam bu sax, *galdu* = ñàkk. Yem mooy *berdindu*.'
+  explanation: '*Irabazi* = gañe; moroomam bu sax, *galdu* = ñàkk. Yem mooy *berdindu*.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
   prompt: Ban sport la bu fronton?
@@ -29,7 +29,7 @@ exercises:
   - Txirrindularitza
   - Arrauna
   answer: 1
-  explanation: '*Pilota* (pilota bu Bask) ci *frontoia* lañu ko fo. Yeneen yi: féey, sportu welo ak gaal bu tànk.'
+  explanation: '*Pilota* (pilota bu Bask) ci *frontoia* lañu ko fo. Yeneen yi: féey, sportu welo ak joow.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Damaa antreene ñaari yoon ci ayubés = astean bitan ___ naiz."
@@ -58,7 +58,7 @@ exercises:
   - eu: pilota
     es: pilota bu Bask
   - eu: arrauna
-    es: gaal bu tànk
+    es: joow
   - eu: mendi-ibilia
     es: dox ci tund
   - eu: taldea
@@ -66,7 +66,7 @@ exercises:
   - eu: partida
     es: parti bi
   - eu: irabazi
-    es: am
+    es: gañe
   - eu: galdu
     es: ñàkk
   - eu: entrenatu
@@ -108,7 +108,7 @@ Are bu ñaareel bu unites: **sport bi** — bi ngay def ak bi ngay seetaan. Te c
 | Sport | Lan mooy |
 |---|---|
 | *pilota* | pilota bu Bask, ci *frontoia* |
-| *arrauna* | gaal bu tànk — *traineras* yi ak bàndera bu La Concha |
+| *arrauna* | joow — *traineras* yi ak bàndera bu La Concha |
 | *herri kirolak* | sport bu dëkk: *aizkora* (jaas), *harri-jasotzea* (doj), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Gaawu, parti pilota am na ci fronton bu dëkk.
@@ -121,7 +121,7 @@ Are bu ñaareel bu unites: **sport bi** — bi ngay def ak bi ngay seetaan. Te c
 >
 > ***Igeri badakizu**?* — Xam nga féey? (xam-xam ak *jakin*: *igeri dakit*, *dantzan dakit*…)
 >
-> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — Bu ndaw, faral naa fo futbol; léegi seetaan rekk.
+> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — Bi ma nekkee ndaw, daan naa fo futbol; léegi seetaan rekk.
 
 ## Parti bi
 
@@ -129,10 +129,10 @@ Are bu ñaareel bu unites: **sport bi** — bi ngay def ak bi ngay seetaan. Te c
 |---|---|
 | Ekip bi | *taldea* |
 | Parti bi | *partida* |
-| Am / ñàkk / yem | *irabazi / galdu / berdindu* |
+| Gañe / ñàkk / yem | *irabazi / galdu / berdindu* |
 | Resilta bi | *emaitza* |
 | Duggal gol | *gola sartu* |
-| Tàkk bi | *zelaia* |
+| Teren bi | *zelaia* |
 
 > *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
 >

@@ -19,7 +19,7 @@ exercises:
     - "Soppi naa kër jëm Vitoria ci 1990"
     - "Liggéey naa ci Vitoria ba 1990"
   answer: 1
-  explanation: "*Jaio* = juddu: jaio nintzen = juddu naa. Ak at ci inesif: 1990**ean** (ci 1990; *hamar* jeex na ci konsonan: xoolal 1982**an**)."
+  explanation: "*Jaio* = juddu: jaio nintzen = juddu naa. Ak at ci inesif: 1990**ean** (ci 1990; *hamar* jeex na ci konsonan: méngaleel ko ak 1982**an**)."
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Ban mooy TËGG bu doon bu benn dund?
@@ -29,13 +29,13 @@ exercises:
   - Lanean hasi zen → jaio zen → eskolara joan zen
   - Erretiroa hartu zuen → jaio zen
   answer: 1
-  explanation: Juddu → màgg → jàng → tambali liggéey. Yeneen yi di dekki walla di liggéey balaa juddu 😄.
+  explanation: Juddu → màgg → jàng → tàmbali liggéey. Yeneen yi di dekki walla di liggéey balaa juddu 😄.
 - id: ex-a2-ko1-fb1
   type: fill-in-blank
-  prompt: Takku nañu ci 2015 = 2015ean ezkondu ___.
+  prompt: Séy nañu ci 2015 = 2015ean ezkondu ___.
   answers:
   - ziren
-  explanation: 'Ñoom ñaar, NOR plireer ci pase: **ziren**. *Ezkondu* = takku.'
+  explanation: 'Ñoom ñaar, NOR plireer ci pase: **ziren**. *Ezkondu* = séy.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
   prompt: Jàng na medsin ci Bilbao = medikuntza-ikasketak Bilbon egin ___.
@@ -52,9 +52,9 @@ exercises:
   - eu: ikasketak egin
     es: jàng (njàng)
   - eu: lanean hasi
-    es: tambali liggéey
+    es: tàmbali liggéey
   - eu: ezkondu
-    es: takku
+    es: séy
   - eu: seme-alabak izan
     es: am doom
   - eu: bizi izan
@@ -83,14 +83,14 @@ exercises:
   - eu: Kimika ikasi zuen
     es: Jàng na simi
   - eu: 1984an ezkondu ziren
-    es: Takku nañu ci 1984
+    es: Séy nañu ci 1984
   - eu: Hiru seme-alaba izan zituzten
     es: Am nañu ñetti doom
   - eu: 2020an erretiroa hartu zuen
     es: Jël na retret ci 2020
 ---
 
-Unites bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu sa pase (passé): **nettali benn dund bépp**, sa bos walla ku nekk. Mooy egzersis bu xam-xam bu egzame A2, te itam mooy yoon bu gëna baax ngir xam kenn.
+Unites bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu sa pase (passé): **nettali benn dund bépp**, sa bos walla ku nekk. Mooy egzersis bu xam-xam bu egzame A2, te itam mooy yoon bu gën a baax ngir xam kenn.
 
 ## Tomb yu dund
 
@@ -100,8 +100,8 @@ Unites bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu 
 | Màgg | *hazi* |
 | Dem ekol | *eskolara joan* |
 | Jàng (njàng) | *ikasketak egin* |
-| Tambali liggéey | *lanean hasi* |
-| Takku | *ezkondu* |
+| Tàmbali liggéey | *lanean hasi* |
+| Séy | *ezkondu* |
 | Am doom | *seme-alabak izan* |
 | Soppi kër | *bizitzera joan / etxez aldatu* |
 | Jël retret | *erretiroa hartu* |
@@ -115,7 +115,7 @@ Unites bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu 
 >
 > ***Garai hartan** ez zegoen internetik.* — Ci jamono jooju amul woon internet.
 >
-> ***Urte askoan** irakasle ibili zen.* — Diir ay at yu bare, jàngalekat bu jigéen la.
+> ***Urte askoan** irakasle ibili zen.* — Diir ay at yu bare, jàngalekat bu jigéen la woon.
 
 ## Dund bu mat (misaalu egzame)
 
@@ -137,6 +137,6 @@ Pase → prezan → futir. Ñetti jamono, benn dund: tontu bu mat ci «wax ma sa
 >
 > ***Zer ikasi zenuen**?* — Lan nga jàngoon?
 >
-> ***Noiz hasi zinen** lanean?* — Kañ nga tambali liggéey?
+> ***Noiz hasi zinen** lanean?* — Kañ nga tàmbali liggéey?
 >
 > ***Nolakoa zen** zure herria garai hartan?* — Naka la sa dëkk meloon ci jamono jooju?

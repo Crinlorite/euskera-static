@@ -24,7 +24,7 @@ exercises:
   explanation: '*mesedez* mooy "ngir Yàlla". *Eskerrik asko* mooy "jërejëf".'
 - id: ex-tab-mc2
   type: multiple-choice
-  prompt: Bëgg nga laaj benn kafe. Ban kàddu moo gëna njëkk?
+  prompt: Bëgg nga laaj benn kafe. Ban kàddu moo gën a jaadu?
   options:
   - Kafea bat
   - Kafe bat mesedez
@@ -43,7 +43,7 @@ exercises:
   prompt: '"Kafe nga bëgg?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
-  explanation: '*nahi duzu* = "bëgg nga". Melokaanu kàddu bu njëkk ngir joxe.'
+  explanation: '*nahi duzu* = "bëgg nga". Modeelu kàddu bu ñu miin ngir joxe.'
 - id: ex-tab-fc
   type: flashcards
   cards:
@@ -62,11 +62,11 @@ exercises:
   - eu: Hartuko dut...
     es: Dinaa jël...
   - eu: Niretzat...
-    es: Ci man...
+    es: Ngir man...
   - eu: Beste bat mesedez
     es: Beneen, ngir Yàlla
   - eu: Aizu!
-    es: Yaw! (woo weñkat bi)
+    es: Yow! (woo serwëer bi)
   - eu: ona dago
     es: Baax na
   - eu: goxoa da
@@ -85,20 +85,20 @@ exercises:
   - eu: Hartuko dut
     es: Dinaa jël
   - eu: Aizu!
-    es: Yaw!
+    es: Yow!
   - eu: Niretzat
-    es: Ci man
+    es: Ngir man
   - eu: ona
     es: Baax
 ---
 
-Laaj ci bar bi mooy benn ci li gëna am njariñ ci li ngay mën wax ci euskera. Kàddu bu njëkk jub na: turu li nga bëgg + **bat** (benn) + **mesedez** (ngir Yàlla). Li ci des, jeex na.
+Laaj ci bar bi mooy benn ci li gën a am njariñ ci li ngay mën wax ci euskera. Kàddu bu ñu miin jub na: turu li nga bëgg + **bat** (benn) + **mesedez** (ngir Yàlla). Loolu rekk la.
 
-## Kàddu bu njëkk
+## Kàddu bu ñu miin
 
 > *Kafe bat, mesedez.* — Benn kafe, ngir Yàlla.
 
-Loolu moo la fay 80% ci anam yi. Xoolal ñaari yoon:
+Loolu moo la fay 80% ci anam yi. Xoolal ñaari mbir:
 
 1. Tur (nom) bi ñàkk na `-a` ci muj bu mu àndee ak **bat**: *kafea* → *kafe bat*. Su `-a` bokkee ci baat bi te du artikul (*gazta*, *tortilla*), toog na: *gazta bat*, *tortilla bat*.
 2. **mesedez** ci muj la, ak taxawaay bu gàtt ci diggante.
@@ -108,19 +108,19 @@ Loolu moo la fay 80% ci anam yi. Xoolal ñaari yoon:
 | Benn kafe | *Kafe bat, mesedez.* |
 | Benn zurito (xaaj biyeer) | *Zurito bat, mesedez.* |
 | Benn ndox | *Ur bat, mesedez.* |
-| Benn sàngara su xonq | *Ardo beltz bat, mesedez.* |
-| Benn sàngara su pom | *Sagardo bat, mesedez.* |
+| Benn biiñ bu xonq | *Ardo beltz bat, mesedez.* |
+| Benn sidar | *Sagardo bat, mesedez.* |
 
 ## Soppi yu am jëf (verbe)
 
-Ngir wax bu gëna njëkk, du masin, am na yeneen yoon yu jub itam:
+Ngir wax bu ñu gën a miin, du masin, am na yeneen yoon yu jub itam:
 
-- **Hartuko dut...** — *Dinaa jël...* (ci baat yi: "dinaa jël"). Lu bare la.
+- **Hartuko dut...** — *Dinaa jël...* (baat ak baat: "dinaa jël"). Lu bare la.
   - *Ebakia hartuko dut.* — Dinaa jël kafe bu dog.
   - *Garagardo bat hartuko dut.* — Dinaa jël benn biyeer.
-- **Niretzat...** — *Ci man...* (bu ñu bare di laaj).
-  - *Niretzat kafe hutsa, mesedez.* — Ci man kafe rekk, ngir Yàlla.
-- **Nahi dut...** — *Bëgg naa...* (jub na lool; yenn saa mën na wow; gëna baax *hartuko dut*).
+- **Niretzat...** — *Ngir man...* (bu ñu bare di laaj).
+  - *Niretzat kafe hutsa, mesedez.* — Ngir man kafe rekk, ngir Yàlla.
+- **Nahi dut...** — *Bëgg naa...* (jub na lool; yenn saa mën na wow; gën a baax *hartuko dut*).
 
 ## Joxe ak nangu
 
@@ -132,11 +132,11 @@ Bu kenn la joxee lenn:
 - **Beste bat?** — Beneen?
 - **Bai, beste bat hartuko dut.** — Waaw, dinaa jël beneen.
 
-## Woo weñkat bi
+## Woo serwëer bi
 
-Ci euskera "yaw" bu ñuy woo mooy **Aizu!** (bu ñàkkar, te bare) walla **Mesedez!** (gëna yaru):
+Ci euskera "yow" bu ñuy woo mooy **Aizu!** (bu ñàkkar, te bare) walla **Mesedez!** (gën a yaru):
 
-> *Aizu, ebakia mesedez!* — Yaw, kafe bu dog ngir Yàlla!
+> *Aizu, ebakia mesedez!* — Yow, kafe bu dog ngir Yàlla!
 
 ## Wax ci li nga lekk ak gërëm
 
@@ -157,4 +157,4 @@ Ci euskera "yaw" bu ñuy woo mooy **Aizu!** (bu ñàkkar, te bare) walla **Mesed
 >
 > — *Ederki!* — Baax na lool!
 
-> **Kàddu ci aada:** ci bar bu Bask, lu njëkk mooy laaj ci kontwaar, naan te taxaw, wax bu mag. *Mesedez* ak *eskerrik asko* am nañu solo waaye duñu war ci bépp kàddu — wuute na ak espàñool, "*ebakia*" bu wow duñu ko jàppe ku ñàkk yaru, bu baat bi nooy.
+> **Kàddu ci aada:** ci bar bu Bask, li ñu miin mooy laaj ci kontwaar, naan te taxaw, wax ca kaw. *Mesedez* ak *eskerrik asko* am nañu solo waaye duñu war ci bépp kàddu — wuute na ak espàñool, "*ebakia*" bu wow duñu ko jàppe ku ñàkk yaru, bu baat bi nooy.

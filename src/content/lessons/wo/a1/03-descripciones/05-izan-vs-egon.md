@@ -31,7 +31,7 @@ exercises:
     - "Maialen pozik naiz"
     - "Maialen pozik daude"
   answer: 0
-  explanation: "Taxawaay bu léegi → *egon* + baat bu amul `-a`. *pozik* mooy tànneef bu njëkk."
+  explanation: "Taxawaay bu léegi → *egon* + baat bu amul `-a`. *pozik* mooy tànneef bu ñu miin."
 - id: ex-ive-fb1
   type: fill-in-blank
   prompt: Sama baay ku jaaxle la (noonu la) = Nire aita urduria ___.
@@ -90,9 +90,9 @@ exercises:
     es: baax na (taxawaay)
 ---
 
-Lii mooy li gëna jafe ci A1 ci euskera. Am na ñaari yoon yu am solo: **(1) melokaan (adjectif) yi soppeeku nañu** te **(2) yenn baat yi mën nañu ànd rekk ak benn ci ñaari jëf (verbe) yi**.
+Lii mooy li gën a jafe ci A1 ci euskera. Am na ñaari yoon yu am solo: **(1) melokaan (adjectif) yi soppeeku nañu** te **(2) yenn baat yi mën nañu ànd rekk ak benn ci ñaari jëf (verbe) yi**.
 
-## Yoon bi ci benn xët
+## Yoon bi ci benn rëdd
 
 | Boo waxee ci… | Jëf | Melokaan am `-a` |
 |---|---|---|
@@ -109,17 +109,17 @@ Xoolal ni baat bi di soppeeku, ndax mel bu sax nga wax walla taxawaay:
 | *Urduria naiz.* (Ku jaaxle laa, jikko) | *Urduri nago.* (Jaaxle naa téy) |
 | *Lasaia da.* (Ku dal la) | *Lasai dago.* (Dal na léegi) |
 | *Ona da.* (Nit ku baax la) | *Ondo dago.* (Baax na) |
-| *Gaixotia da.* (Ku faral feebar la) | *Gaixorik dago.* (Feebar na) |
+| *Gaixotia da.* (Ku faral di feebar la) | *Gaixorik dago.* (Feebar na) |
 
-> Moytu: **alaia** ak **pozik** ñoom ñaar mën nañu nekk "bég / kontaan", waaye wuute nañu. *Alaia* mooy jikko; *pozik* mooy taxawaayu waxtu benn.
+> Moytu: **alaia** ak **pozik** ñoom ñaar mën nañu nekk "bég / kontaan", waaye wuute nañu. *Alaia* mooy jikko; *pozik* mooy taxawaayu benn waxtu.
 
 ## Yoon ngir jub
 
-1. **Téy la walla saa su ne?** Bu ci waxtu benn la → *egon*. Bu meloom la → *izan*.
+1. **Téy la walla saa su ne?** Bu dee ci benn waxtu rekk la → *egon*. Bu meloom la → *izan*.
 2. **Baat bi dafay jeexee `-ik`, `-ta`, walla abverb (adverbe) la (`ondo`, `gaizki`)?** Lu ëpp *egon* la àndal.
-3. **Wone nga yaram bu sax (njool, rëy, ndaw)?** *izan* la àndal, ak `-a`.
+3. **Dangay melal melow yaram bu sax (njool, rëy, ndaw)?** *izan* la àndal, ak `-a`.
 
-## Yoon yu A1 yu njëkk
+## Yoon yu A1 yu ñu miin
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — Ku bëgg liggéey laa, waaye téy sonn naa.
 - *Egoitz oso jatorra da, baina haserre dago.* — Egoitz ku neex la lool, waaye mer na.
@@ -127,7 +127,7 @@ Xoolal ni baat bi di soppeeku, ndax mel bu sax nga wax walla taxawaay:
 
 ## Laaj bu jub
 
-- **Nolakoa zara?** → wone sa jikko / sa yaram (jëfandikool *izan*).
+- **Nolakoa zara?** → melal sa jikko / sa jëmm (jëfandikool *izan*).
 - **Nola zaude?** walla **Zer moduz?** → wax naka nga nekk téy (jëfandikool *egon*).
 
-> **Kàddu:** ci wolof dañuy wax "tiit naa" ci melokaan ak ci taxawaay, te baat bi du soppeeku. Ci euskera baat bi soppeeku na (*urduria* vs *urduri*). Ci njël jafe na; boo ko jëfënte bés bu ne, mën nga ko. Boo sikkee ci waxtaan bu dëgg, yoon bu wóor mooy *egon* ak benn ci mel yii yu amul artikul: *haserre nago*, *triste nago*, *nekatuta nago* — saa su ne mën nañu.
+> **Kàddu:** ci wolof dañuy wax "jaaxle" ci jikko ak ci taxawaay, te baat bi du soppeeku. Ci euskera baat bi soppeeku na (*urduria* vs *urduri*). Ci tàmbali bi jafe na; boo ko jëfandikoo bés bu ne, dina yomb. Boo sikkee ci waxtaan bu dëgg, yoon bu wóor mooy *egon* ak benn ci mel yii yu amul artikul: *haserre nago*, *triste nago*, *nekatuta nago* — saa su ne mën nañu.

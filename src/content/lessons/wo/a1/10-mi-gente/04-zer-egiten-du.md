@@ -5,7 +5,7 @@ code: 04-zer-egiten-du
 unit: 10-mi-gente
 level: a1
 order: 4
-title: Lan lay def? — Wax ci jëf ju beneen
+title: Lan lay def? — Wax ci li ñeneen di def bés bu ne
 estimatedMinutes: 12
 covers:
 - daily-routine-third-person
@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: "Naka nga wax \"Moo ngi liggéey ci opitaal\"?"
+  prompt: "Naka lañuy waxe \"Moo ngi liggéey ci opitaal\"?"
   options:
     - "Ospitalean lan egiten du"
     - "Ospitalean lan egiten dut"
@@ -27,17 +27,17 @@ exercises:
   prompt: Moo ngi dëkk Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = moo ngi dëkk (ci baat yi: "mi ngi dëkk"). Ci persona bu njëkk "bizi naiz" la.'
+  explanation: '"Bizi da" = moo ngi dëkk (baat ak baat: "mu ngi dund"). Ci persona bu njëkk "bizi naiz" la.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: "\"Berak euskaltegian lan egiten du\" — ci ban métiye la gëna dëpp?"
+  prompt: "\"Berak euskaltegian lan egiten du\" — ci ban métiye la gën a dëpp?"
   options:
     - "sukaldaria"
     - "irakaslea"
     - "mekanikaria"
     - "zerbitzaria"
   answer: 1
-  explanation: "Bu fekkee mu liggéey ci euskaltegi, li gëna am solo mooy jàngalekat la (irakaslea)."
+  explanation: "Bu fekkee mu liggéey ci euskaltegi, li gën a mëna nekk mooy jàngalekat la (irakaslea)."
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Am na 40 at = Berrogei urte ___.
@@ -68,9 +68,9 @@ exercises:
   - eu: Hogeita hamar urte ditu
     es: Am na 30 at
   - eu: Ezkonduta dago
-    es: Takk na
+    es: Séy na
   - eu: Ezkongabea da
-    es: Takkul
+    es: Séyul
   - eu: Bi seme-alaba ditu
     es: Am na ñaari doom
   - eu: Bakarrik bizi da
@@ -90,13 +90,13 @@ Bu nga xamee wone nit (*Hau X da*), li ci topp mooy **wax lan lay def nit ki**: 
 | *Zenbat urte ditu?* | Ñaata at la am? |
 | *Zer da bera?* / *Zer egiten du?* | Lan la? / Lan lay def? |
 | *Non egiten du lan?* | Fan la liggéey? |
-| *Ezkonduta dago?* | Ndax takk na? |
+| *Ezkonduta dago?* | Ndax séy na? |
 
-## Melokaanu tontu
+## Modeelu tontu
 
 Boole li nga jàng. Tëral bi mooy: **sije + konplemaa + jëf** (verbe).
 
-| Tem | Kàddu bu mel |
+| Tem | Misaalu kàddu |
 |---|---|
 | Dëkkuwaay | *Bera **Iruñean bizi da**.* — Moo ngi dëkk Pamplona. |
 | Ànd | *Bera **bikotekidearekin bizi da**.* — Moo ngi dëkk ak kopëlam. |
@@ -132,18 +132,18 @@ Boole métiye ak barab mooy li tax wone dëkkandoo di dëpp.
 
 | Euskera | Wolof |
 |---|---|
-| *ezkonduta dago* | takk na |
-| *ezkongabea da* | takkul |
+| *ezkonduta dago* | séy na |
+| *ezkongabea da* | séyul |
 | *banatuta dago* | teqaliku na |
 | *dibortziatuta dago* | fase na |
 | *alargun da* | jëtun la |
 
-## Jëf ju bés bu yomb
+## Li muy def bés bu ne, ci lu yomb
 
-Ngir wax lan lay faral a def, seetal melokaanu kàddu **`-tzen` + du** bi nga gis ci liggéeyu kër:
+Ngir wax lan lay faral a def, seetal modeelu kàddu **`-tzen` + du** bi nga gis ci liggéeyu kër:
 
-- *Goizean **lana hasten du** zortzietan.* — Moo ngi tambali liggéey ci 8.
+- *Goizean **lana hasten du** zortzietan.* — Moo ngi tàmbali liggéey ci 8 waxtu.
 - *Eguerdian **etxean bazkaltzen du**.* — Ci njolloor, ci kër la lekk.
 - *Arratsaldean **kirola egiten du**.* — Ci ngoon, moo ngi def sport.
 
-> Ci A1, kàddu yu beru doy na; soxul nga boole bés bi bépp. Bu nga mën wax ñetti mbir yu leer ci dëkkandoo, wone bi baax na.
+> Ci A1, kàddu yu beru doy na; soxlawul nga boole bés bi bépp. Soo mënee wax ñetti mbir yu leer ci dëkkandoo, wone bi baax na.

@@ -18,16 +18,16 @@ exercises:
   - eu: izeba
     es: bàjjen
   - eu: lehengusu
-    es: jarbaat bu góor
+    es: doomu nijaay / doomu bàjjen (bu góor)
   - eu: lehengusina
-    es: jarbaat bu jigéen
+    es: doomu nijaay / doomu bàjjen (bu jigéen)
   - eu: iloba
     es: doomu rakk (góor walla jigéen)
 - id: ex-fe-mc1
   type: multiple-choice
   prompt: '"Lehengusu" mooy...'
   options:
-  - jarbaat bu góor
+  - doomu nijaay / doomu bàjjen (bu góor)
   - rakk bu góor
   - maam bu góor
   - goro
@@ -40,9 +40,9 @@ exercises:
   - eu: izeba
     es: bàjjen
   - eu: lehengusu
-    es: jarbaat bu góor
+    es: doomu nijaay / doomu bàjjen (bu góor)
   - eu: lehengusina
-    es: jarbaat bu jigéen
+    es: doomu nijaay / doomu bàjjen (bu jigéen)
   - eu: iloba
     es: doomu rakk bu góor, doomu rakk bu jigéen
   - eu: aitaginarreba
@@ -50,22 +50,22 @@ exercises:
   - eu: amaginarreba
     es: goro bu jigéen
   - eu: koinatu
-    es: njëkke
+    es: magu walla rakku jëkkër
   - eu: koinata
-    es: njëkke bu jigéen
+    es: njëkke
 ---
 
-Lu weesu waajur, rakk ak doom, njaboot bi yaatu na ak nijaay, jarbaat, doomu rakk, ak njabootu jëkkër walla jabar. Kos bi ñu gëna jëfandikoo, fii la.
+Lu weesu waajur, rakk ak doom, njaboot bi yaatu na ak nijaay, doomu nijaay / doomu bàjjen, doomu rakk, ak njabootu jëkkër walla jabar. Kos bi ñu gën a jëfandikoo, fii la.
 
-## Nijaay, bàjjen ak jarbaat
+## Nijaay, bàjjen ak doomu nijaay / doomu bàjjen
 
 | Euskera | Wolof |
 |---|---|
 | *osaba* | nijaay |
 | *izeba* | bàjjen |
-| *lehengusu* | jarbaat bu góor |
-| *lehengusina* | jarbaat bu jigéen |
-| *iloba* | doomu rakk, góor walla jigéen (itam "sët" ci yenn anam — kàddu bi ci wet moo koy wax) |
+| *lehengusu* | doomu nijaay / doomu bàjjen (bu góor) |
+| *lehengusina* | doomu nijaay / doomu bàjjen (bu jigéen) |
+| *iloba* | doomu rakk, góor walla jigéen (itam "sët" ci yenn gox — kàddu bi ci wet moo koy wax) |
 
 ## Njabootu jëkkër ak jabar
 
@@ -73,15 +73,15 @@ Lu weesu waajur, rakk ak doom, njaboot bi yaatu na ak nijaay, jarbaat, doomu rak
 |---|---|
 | *aitaginarreba* | goro |
 | *amaginarreba* | goro bu jigéen |
-| *koinatu* | njëkke |
-| *koinata* | njëkke bu jigéen |
+| *koinatu* | magu walla rakku jëkkër |
+| *koinata* | njëkke |
 | *errain* | jabaru doom ju góor |
 | *suhi* | jëkkëru doom ju jigéen |
 
-## Melokaan yu jëfandikoo
+## Modeeli kàddu yi ñuy jëfandikoo
 
 - *Nire osaba Bilbon bizi da.* — Sama nijaay dëkk na ci Bilbao.
-- *Bere lehengusinak hamabi urte ditu.* — Jarbaatam bu jigéen am na fukk ak ñaari at.
-- *Zure koinata euskalduna da?* — Sa njëkke bu jigéen moo nekk Bask?
+- *Bere lehengusinak hamabi urte ditu.* — Doomu nijaayam ju jigéen am na fukk ak ñaari at.
+- *Zure koinata euskalduna da?* — Ndax sa njëkke Bask la?
 
-> Baat yi ci njabootu jëkkër ak jabar, lu bare, dañuy jóge ci boole baat yu am (*aita-* + *ginarreba*). Waruloo denc ni mu tëralu ci biir; bu nga leen jëfandikoo, dañuy des.
+> Baat yi ci njabootu jëkkër ak jabar, lu bare, dañuy jóge ci boole baat yu am (*aita-* + *ginarreba*). Soxlawul nga mokkal ni mu tëralu ci biir; bu nga leen jëfandikoo, dañuy des.

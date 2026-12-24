@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Pasahitza ahaztu dut" — lan nga fàtte?'
   options:
-  - Cargaar bi
+  - Sarsëer bi
   - Baatu-jàll bi
   - Imeel bi
   - Jëfandikukat bi
@@ -29,7 +29,7 @@ exercises:
   - Non dago ordenagailua?
   - Bateria baduzu?
   answer: 1
-  explanation: '*Zein da wifiaren pasahitza?* = ban la baatu-jàll bu wifi? Laaj bi ñu gëna def ci xarnu XXI.'
+  explanation: '*Zein da wifiaren pasahitza?* = ban la baatu-jàll bu wifi? Laaj bi ñu gën a def ci xarnu XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
   prompt: Yónnee naa la imeel = posta ___ bat bidali dizut.
@@ -42,7 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
-  explanation: '*Deskargatu* (walla *jaitsi*, «wàcc») = wàcce. Ñaari yi, ñu ngi leen jëfandikoo.'
+  explanation: '*Deskargatu* (walla *jaitsi*, «wàcc») = wàcce. Ñaar yépp lañuy jëfandikoo.'
 - id: ex-a2-ge4-fc
   type: flashcards
   cards:
@@ -51,7 +51,7 @@ exercises:
   - eu: mugikorra / sakelakoa
     es: telefon bi
   - eu: pantaila
-    es: ekrã bi
+    es: ekraŋ bi
   - eu: teklatua
     es: klawye bi
   - eu: sarea
@@ -71,7 +71,7 @@ exercises:
   - eu: piztu
     es: taal
   - eu: itzali
-    es: fay
+    es: fey
   - eu: gorde
     es: denc
 - id: ex-a2-ge4-mp
@@ -80,7 +80,7 @@ exercises:
   - eu: piztu
     es: taal
   - eu: itzali
-    es: fay
+    es: fey
   - eu: gorde
     es: denc
   - eu: ezabatu
@@ -101,7 +101,7 @@ Jóge kayit ba piksel: njàng bu **teknolosi bu bés**. Kos nga jëfandikoo tée
 | Ordinatëer bu yóbbu | *eramangarria* |
 | Telefon bi | *mugikorra / sakelakoa* |
 | Tablet bi | *tableta* |
-| Ekrã bi | *pantaila* |
+| Ekraŋ bi | *pantaila* |
 | Klawye bi | *teklatua* |
 | Suuri bi | *sagua* (waaw, rab bi!) |
 | Ekutëer yi | *entzungailuak* |
@@ -128,7 +128,7 @@ Jóge kayit ba piksel: njàng bu **teknolosi bu bés**. Kos nga jëfandikoo tée
 
 | Wolof | Euskera |
 |---|---|
-| Taal / fay | *piztu / itzali* |
+| Taal / fey | *piztu / itzali* |
 | Wàcce | *deskargatu / jaitsi* |
 | Instale | *instalatu* |
 | Denc | *gorde* |
@@ -137,7 +137,7 @@ Jóge kayit ba piksel: njàng bu **teknolosi bu bés**. Kos nga jëfandikoo tée
 | Seet (ci resóo) | *bilatu* |
 | Dox | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Ordinatëer bi doxul bu baax; fay ko te taal ko — yokkute bu yàgg.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Ordinatëer bi doxul bu baax; fey ko te taal ko — pexe mi ci saa su ne.
 >
 > *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — Denc nga nataal yi? Bul far dara!
 >
@@ -157,4 +157,4 @@ Jóge kayit ba piksel: njàng bu **teknolosi bu bés**. Kos nga jëfandikoo tée
 >
 > *— **Hurrengoan kobratu egingo dizut**.* 😄
 
-> **Kàddu:** euskera bu dijitaal dafa dund bu baax: loxisiyel bu ubbeeku ak Wikipedia ci euskera dañu am doole, te sa telefon bépp mën na dox ci euskera (*Ezarpenak → Hizkuntza*). Def ko, ci dëgg, ab pexe bu njàng bu mag lool la: tuut bés bu ne, amul njëg.
+> **Kàddu:** euskera bu dijitaal dafa dund bu baax: loxisiyel bu ubbeeku ak Wikipedia ci euskera dañu am doole, te sa telefon bépp mën na dox ci euskera (*Ezarpenak → Hizkuntza*). Def ko, ci dëgg, ab pexe bu njàng bu mag lool la: sóobu ci làkk wi bés bu ne, te amul njëg.

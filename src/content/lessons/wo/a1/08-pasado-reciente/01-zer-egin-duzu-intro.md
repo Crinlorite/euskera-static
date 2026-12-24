@@ -24,26 +24,26 @@ exercises:
   explanation: '"Egin" mooy partisip bu "def"; "duzu" mooy anam bu ukan ngir "yow". Boole = "def nga".'
 - id: ex-01-zedi-mc2
   type: multiple-choice
-  prompt: 'Konparatif: "egunero gosaltzen dut" ak "gaur gosaldu dut". Lan mooy wuute gi?'
+  prompt: 'Méngaleel: "egunero gosaltzen dut" ak "gaur gosaldu dut". Lan mooy wuute gi?'
   options:
   - Bu njëkk prezan la, bu ñaareel futir la
   - Bu njëkk lu doon la (damay ndékki bés bu ne), bu ñaareel pase bu jege la (ndékki naa téy)
   - Bu ñaareel baaxul
   - Ñaar yi benn maanaa lañu
   answer: 1
-  explanation: 'Lii mooy mbóot bi: partisip + jëf ju taxaw ñakk -tzen mooy pase bu jege. Ak -tzen, lu doon la.'
+  explanation: 'Lii mooy mbóot bi: partisip + jëf ju taxaw ñàkk -tzen mooy pase bu jege. Ak -tzen, lu doon la.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: Lekk naa = jan ___ (jëf ju taxaw bu "man + obje").
   answers:
   - dut
-  explanation: '"Jan" (lekk) jëf bu am obje la: ànd na ak ukan. "Man" → *dut*. Njariñ: *jan dut* (lekk naa).'
+  explanation: '"Jan" (lekk) jëf bu am obje la: ànd na ak ukan. "Man" → *dut*. Li ci génn: *jan dut* (lekk naa).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
   prompt: Dem naa = joan ___ (jëf ju taxaw bu "man" amul obje).
   answers:
   - naiz
-  explanation: '"Joan" (dem) jëf bu amul obje la: ànd na ak izan. "Man" → *naiz*. Njariñ: *joan naiz* (dem naa).'
+  explanation: '"Joan" (dem) jëf bu amul obje la: ànd na ak izan. "Man" → *naiz*. Li ci génn: *joan naiz* (dem naa).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
@@ -75,13 +75,13 @@ exercises:
     es: yewwu naa
 ---
 
-Ci euskera, ngir nettali li nga def bu yàggul — rawatina téy — dees na jëfandikoo **orainaldi burutua** (ci baat yi "prezan (présent) bu mat"). Ni *lekk naa / dem naa* ci wolof. Lii lañuy wax **pase bu jege (passé récent)**.
+Ci euskera, ngir nettali li nga def bu yàggul — rawatina téy — dees na jëfandikoo **orainaldi burutua** (baat ak baat "prezan (présent) bu mat"). Ni *lekk naa / dem naa* ci wolof. Lii lañuy wax **pase bu jege (passé récent)**.
 
 ## Kàddu gi yomb na lool
 
 > **Partizipioa + jëf ju taxaw (auxiliaire) (izan walla ukan)**
 
-Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unites bi jiitu, li rekk soppiku mooy jëf bi dem **ñakk -tzen / -ten**:
+Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unites bi jiitu, li rekk soppiku mooy jëf bi dem **ñàkk -tzen / -ten**:
 
 | Anam lu doon | Pase bu jege | Wolof |
 |---|---|---|
@@ -96,11 +96,11 @@ Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unites bi jiitu, li rek
 > - *Egunero euskaltegira **joaten naiz**.* — Bés bu ne damay dem euskaltegi.
 > - *Gaur goizean euskaltegira **joan naiz**.* — Téy ci suba dem naa euskaltegi.
 
-## Laaj bi gëna dëppoo
+## Laaj bi gën a dëppoo
 
 > *— **Zer egin duzu gaur?*** — Lan nga def téy?
 >
-> *— Lan egin dut, eta gero zinera joan naiz.* — Liggéey naa, te gannaaw dem naa sinemaa.
+> *— Lan egin dut, eta gero zinera joan naiz.* — Liggéey naa, te gannaaw loolu dem naa sinemaa.
 
 Xoolal ñaari anam yi: **lan egin dut** (ak *dut* ndax "liggéey" am na obje ci euskera) ak **joan naiz** (ak *naiz* ndax "dem" amul obje).
 
@@ -138,4 +138,4 @@ Xoolal ñaari anam yi: **lan egin dut** (ak *dut* ndax "liggéey" am na obje ci 
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Njël:** mbóot mi mooy xam ban jëf ju taxaw jëf bu ne jëfandikoo (dinañu ko gis ci ñaari njàng yi ci topp) te denc partisip (participe) bi ñakk marku lu doon *-tzen/-ten*.
+> **Tënk:** mbóot mi mooy xam ban jëf ju taxaw jëf bu ne jëfandikoo (dinañu ko gis ci ñaari njàng yi ci topp) te denc partisip (participe) bi ñàkk marku lu doon *-tzen/-ten*.

@@ -14,21 +14,21 @@ covers:
 exercises:
 - id: ex-prec-mc1
   type: multiple-choice
-  prompt: Naka nga laaj njëg bu jum?
+  prompt: Naka nga laaj njëg bu njaay?
   options:
   - Zer da hau?
   - Zenbat balio du?
   - Non dago?
   - Nork du hau?
   answer: 1
-  explanation: '"Zenbat balio du?" ci baat yi mooy "ñaata la jar?". Dees na itam wax "Zenbat da?" bu gëna ñàkkar.'
+  explanation: '"Zenbat balio du?" baat ak baat mooy "ñaata la jar?". Dees na itam wax "Zenbat da?" bu gën a ñàkkar.'
 - id: ex-prec-mc2
   type: multiple-choice
   prompt: '"Kiloa zortzi eurotan dago" mooy…'
   options:
   - Kilo bi juróom-ñetti euro la jar
   - Kilo bi jeex na
-  - Diir na juróom-ñetti kilo
+  - Diis na juróom-ñetti kilo
   - Am naa juróom-ñetti euro
   answer: 0
   explanation: '"X eurotan dago" — "X euro la" (njëg bu taxaw ci bitik).'
@@ -66,22 +66,22 @@ exercises:
   - eu: Merkea da
     es: Tuuti njëg la
   - eu: txartela
-    es: kartu
+    es: kart
   - eu: Txartelaz ordain dezaket?
-    es: Ndax mën naa fey ak kartu?
+    es: Ndax mën naa fey ak kart?
   - eu: dirua
     es: xaalis
   - eu: kanbioa
     es: weccit
 ---
 
-Ngir def jënd, war nga xam laaj njëg te dégg tontu bi. Ci euskera am na ñaari laaj yu njëkk, ndax nga ngi xool jum ci taabal walla bëgg nga fey.
+Ngir jëndi, war nga xam laaj njëg te dégg tontu bi. Ci euskera am na ñaari laaj yu ñu miin, su fekkee yaa ngi xool njaay ci taabal walla danga bëgg a fey.
 
 ## Ñaari laaj yu am solo
 
 | Euskera | Wolof | Kañ |
 |---|---|---|
-| *Zenbat balio du?* | Ñaata la jar? | bu nga xool jum bu wóor |
+| *Zenbat balio du?* | Ñaata la jar? | bu nga xool njaay mu wóor |
 | *Zenbat da?* | Ñaata la? | ci muj, bu ñuy fey |
 | *Zenbatean dago kiloa?* | Kilo bi ñaata la? | bu nga laaj njëg ci unites |
 
@@ -92,24 +92,24 @@ Ngir def jënd, war nga xam laaj njëg te dégg tontu bi. Ci euskera am na ñaar
 Am na ñaari tëral yu bari:
 
 - **X euro balio du** — X euro la jar.
-   - *Botilak lau euro balio du.* → Butëy bi 4 euro la jar.
+   - *Botilak lau euro balio du.* → Butéel bi 4 euro la jar.
 - **Kiloa X eurotan dago** — Kilo bi X euro la.
    - *Kiloa hamar eurotan dago.* → Kilo bi 10 euro la.
 
-> *Eurotan* mooy "ci euro" (inesif (inessif) bu amul artikul, ndax lim bu jiitu). Ci wax bu bés, dees na itam dégg "*Hamar euro*" rekk, du jëf, ni ci wolof "fukk euro" rekk.
+> *Eurotan* mooy "ci euro" (inesif (inessif) bu amul artikul, ndax lim bu jiitu). Ci wax bu bés, dees na itam dégg "*Hamar euro*" rekk, te jëf amul, ni ci wolof "fukki euro" rekk.
 
 ## Bu seer walla bu tuuti njëg
 
 - **Garestia da** — Seer na.
 - **Merkea da** — Tuuti njëg la.
 - **Hau garestia da!** — Lii seer na!
-- **Merkeak ere ez!** — Duñu tuuti njëg itam! (ci baat yi: "duñu tuuti njëg sax")
+- **Merkeak ere ez!** — Duñu tuuti njëg itam! (baat ak baat: "duñu tuuti njëg sax")
 
 ## Fey ak weccit
 
 - **Zenbat da dena?** — Ñaata la lépp?
 - **Tori!** — Jëlal! (bu ñuy jox xaalis, dafa bari)
-- **Txartelaz ordain dezaket?** — Ndax mën naa fey ak kartu?
+- **Txartelaz ordain dezaket?** — Ndax mën naa fey ak kart?
 - **Hemen daukazu kanbioa.** — Fii la weccit bi.
 
-> **Kàddu ci aada:** ci bitik yu tuuti ci gox, fey ak xaalis bu loxo mooy li gëna bari, moom tax *txartelaz ordain dezaket?* di laaj bu am njariñ bu nga duggee benn yoon.
+> **Kàddu ci aada:** ci bitik yu tuuti ci gox, fey ak xaalis bu loxo mooy li gën a bari, moom tax *txartelaz ordain dezaket?* di laaj bu am njariñ boo fa duggee guléet.

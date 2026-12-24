@@ -45,7 +45,7 @@ exercises:
   prompt: '"Banketxean nago" maanaam mooy…'
   options:
   - Ku bank bi laa
-  - Maay dem bank bi
+  - Maa ngi dem bank bi
   - Maa ngi ci bank bi
   - Maa ngi jóge bank bi
   answer: 2
@@ -87,7 +87,7 @@ exercises:
     es: ñu ngi
 ---
 
-Xam nga sufiks (suffixe) **`-(e)an`** ci njàng "Fan nga dëkk" (*Bilbon bizi naiz*). Fii dañu koy jëfandikoo ci gox gi: fan la nekk lu nekk.
+Xam nga sufiks (suffixe) **`-(e)an`** ci njàng "Fan nga dëkk" (*Bilbon bizi naiz*). Fii danu koy jëfandikoo ci gox gi: fan la nekk lu nekk.
 
 ## Laaj bi: Non dago…?
 
@@ -113,13 +113,13 @@ Jëf (verbe) bi mooy **egon** ("nekk"), bi nga gisoon ci nuyu yi. Fàttali anam 
 
 Ngir wax **fan la nekk** lenn, yokk sufiks **`-(e)an`** ci barab bi:
 
-| Mujju barab | Melokaan | Misaal |
+| Mujju barab | Modeel | Misaal |
 |---|---|---|
 | -a (bu bokk ci baat bi, ni *Donostia*) | + n | Donostia → **Donostian** |
-| Vokàl (voyelle) bu amul -a ci mujj (*mendi*, *kale-*, *Bilbo*) | + an (tur yu bare) / + n (tur yu bopp) | mendi → **mendian**; Bilbo → **Bilbon** |
+| Vokàl (voyelle) bu amul -a ci mujj (*mendi*, *kale-*, *Bilbo*) | + an (yeneen tur) / + n (tur yu bopp) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Konsonan (consonne) (*Madril*, *lur*) | + en (tur (nom) yu bopp) / + ean (yeneen tur) | Madril → **Madrilen**; lur → **lurrean** |
 
-> **Moytul** ngir baat yu mel ni *kale* (mbedd): bu ñu am artikul (article) *kalea* ("mbedd mi"), dees na dindi `-a` bu artikul bi balaa yokk sufiks bi: *kalea* → *kale-an* = **kalean** ("ci mbedd mi").
+> **Moytul** ngir baat yu mel ni *kale* (mbedd): bu ñu amee artikul (article) *kalea* ("mbedd mi"), dees na dindi `-a` bu artikul bi balaa yokk sufiks bi: *kalea* → *kale-an* = **kalean** ("ci mbedd mi").
 
 ## Misaal yu mat
 

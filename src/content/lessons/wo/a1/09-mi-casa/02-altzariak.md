@@ -47,7 +47,7 @@ exercises:
   - taabalu guddi
   - taabal bu suuf
   answer: 2
-  explanation: '"Gau" = guddi, "mahaia" = taabal. Ci baat yi "taabalu guddi".'
+  explanation: '"Gau" = guddi, "mahaia" = taabal. Baat ak baat "taabalu guddi".'
 - id: ex-09-02-fb1
   type: fill-in-blank
   prompt: Am naa ñaari lal ci sama kër = Bi ohe ___ etxean.
@@ -99,7 +99,7 @@ exercises:
     es: bañwaar
 ---
 
-Néeg bu ne am na ay mebelam. Baat bu yaatu ngir "mebel" mooy **altzaria** (ci plireer *altzariak*). Dinañu wër kër gi ci gelas.
+Néeg bu ne am na ay mebelam. Baat bu yaatu ngir "mebel" mooy **altzaria** (ci plireer *altzariak*). Dinanu wër kër gi ci gelas.
 
 ## Egongelan — Ci néegu toog
 
@@ -133,7 +133,7 @@ Néeg bu ne am na ay mebelam. Baat bu yaatu ngir "mebel" mooy **altzaria** (ci p
 | *labea* | fuur |
 | *mikrouhina* | mikroond |
 | *garbigailua* | masinu-fóot |
-| *ontzi-garbigailua* | masinu-fóot-ndab |
+| *ontzi-garbigailua* | masinu-raxas-ndab |
 | *zartagina* | pool |
 | *edalontzia* | kaas |
 | *koilara / sardexka / labana* | kuddu / furset / paaka |
@@ -149,7 +149,7 @@ Néeg bu ne am na ay mebelam. Baat bu yaatu ngir "mebel" mooy **altzaria** (ci p
 | *eskuoihala* | serwiet |
 | *komuneko papera* | këyitu néegu ndox |
 
-## Naka ngay ko boole ci kàddu
+## Naka nga koy boole ci kàddu
 
 Fàttaliku li nga xam ci **ukan** (am), te jëfandikool ko:
 
@@ -157,4 +157,4 @@ Fàttaliku li nga xam ci **ukan** (am), te jëfandikool ko:
 - *Egongelan bi besaulki ditugu.* — Ci néegu toog am nanu ñaari fotëy.
 - *Logelan ez dut posterrik.* — Ci néegu nelaw amuma afis. *(negasooŋ ak `-rik`)*
 
-> **Kàddu:** *garbigailua* (masinu-fóot) ak *ontzi-garbigailua* (masinu-fóot-ndab) ñoo bokk reen (racine) *garbi-* (setal). Misaal bu baax la ci ni euskera di defar baat yu boole yu leer.
+> **Kàddu:** *garbigailua* (masinu-fóot) ak *ontzi-garbigailua* (masinu-raxas-ndab) ñoo bokk reen (racine) *garbi-* (setal). Misaal bu baax la ci ni euskera di defar baat yu boole yu leer.

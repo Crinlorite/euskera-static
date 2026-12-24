@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Etzi" maanaam mooy…'
   options:
-  - Gannaaw-démb
+  - Bërki-démb
   - Guddi gu démb
   - Gannaaw-ëllëg
   - At mi weesu
   answer: 2
-  explanation: Moróom bu pase *herenegun* (gannaaw-démb) mooy *etzi* (gannaaw-ëllëg). Bihar → etzi, ni atzo → herenegun.
+  explanation: Moróom bu pase *herenegun* (bërki-démb) mooy *etzi* (gannaaw-ëllëg). Bihar → etzi, ni atzo → herenegun.
 - id: ex-a2-et2-mc2
   type: multiple-choice
   prompt: Ban mooy MÉBÉT (du dëgg bu wóor)?
@@ -92,7 +92,7 @@ exercises:
   - eu: bihar
     es: ëllëg (futir)
   - eu: herenegun
-    es: gannaaw-démb
+    es: bërki-démb
   - eu: etzi
     es: gannaaw-ëllëg
   - eu: joan den astean
@@ -101,7 +101,7 @@ exercises:
     es: ayubés bi di ñëw
 ---
 
-Xam nga tabax futir. Léegi **jëfandikoo ko ci li ko gëna soxla bés bu ne: def ay plaa**. Njàng bii jox na la màndarga yu jamono bu futir ak anam ngir wax mébét ak dogal.
+Xam nga tabax futir. Léegi **jëfandikoo ko ci li ko gën a soxla bés bu ne: def ay plaa**. Njàng bii jox na la màndarga yu jamono bu futir ak anam ngir wax mébét ak dogal.
 
 ## Màndarga yu futir
 
@@ -117,7 +117,7 @@ Xam nga tabax futir. Léegi **jëfandikoo ko ci li ko gëna soxla bés bu ne: de
 | Ci gaaw | *laster* |
 | Ci wakaas | *oporretan* |
 
-> **Melo bu jàpp:** *atzo ↔ bihar* (démb ↔ ëllëg) ak *herenegun ↔ etzi* (gannaaw-démb ↔ gannaaw-ëllëg). *Joan den astean* (ayubés bi weesu, bi dem) ↔ *datorren astean* (bi di ñëw). Euskera dafay ko wax ci baat yi: **joan** = dem, **etorri (dator)** = ñëw.
+> **Melo bu jàpp:** *atzo ↔ bihar* (démb ↔ ëllëg) ak *herenegun ↔ etzi* (bërki-démb ↔ gannaaw-ëllëg). *Joan den astean* (ayubés bi weesu, bi dem) ↔ *datorren astean* (bi di ñëw). Euskera dafay ko wax baat ak baat: **joan** = dem, **etorri (dator)** = ñëw.
 
 ## Laaj bu mag
 
@@ -158,6 +158,6 @@ Anam bu benn: **jëf + -t(z)eko + tur (asmoa/gogoa)**. Li nga xam ci *-tzeko* (n
 >
 > *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
-## Kàddu bu gàtt: sama plaa
+## Mbind mu gàtt: sama plaa
 
 > *Datorren hilean lan berria hasiko dut. Lehenengo astean jende berria ezagutuko dut eta dena ikasi beharko dut. Urduri nago, baina gogotsu: azkenean, benetan gustatzen zaidan zerbait **egingo dut**. Asteburuan lagunekin ospatuko dut — afari eder bat **prestatuko dugu** eta berandu arte **egongo gara** hizketan.*

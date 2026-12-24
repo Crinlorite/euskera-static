@@ -30,10 +30,10 @@ exercises:
     es: wàcc
 - id: ex-mu-fb1
   type: fill-in-blank
-  prompt: Maay dem = Ni ___.
+  prompt: Maa ngi dem = Ni ___.
   answers:
   - noa
-  explanation: Anam bu sintetik bu "joan" ci "man" mooy "noa". Dañu koy faral a jëfandikoo ci laaj yu mel ni "Nora noa?" → "Fan laa dem?".
+  explanation: Anam bu sintetik bu "joan" ci "man" mooy "noa". Dañu koy faral a jëfandikoo ci laaj yu mel ni "Nora noa?" → "Fan laay dem?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Ngay ñëw = Zu ___.
@@ -49,7 +49,7 @@ exercises:
   - Fan nga nekk?
   - Fan ngay dox?
   answer: 1
-  explanation: '"Nora" = fan ngay dem; "zoaz" = ngay dem (anam bu sintetik bu "joan" ci "zu").'
+  explanation: '"Nora" = fan; "zoaz" = ngay dem (anam bu sintetik bu "joan" ci "zu").'
 - id: ex-mu-mc2
   type: multiple-choice
   prompt: '"Sartu" ak bu ko wër "irten" maanaam mooy, ci seen sàq:'
@@ -65,17 +65,17 @@ exercises:
   - eu: joan
     es: dem
   - eu: noa
-    es: maay dem
+    es: maa ngi dem
   - eu: zoaz
-    es: ngay dem
+    es: yaa ngi dem
   - eu: doa
-    es: mooy dem
+    es: mu ngi dem
   - eu: goaz
-    es: nooy dem
+    es: nu ngi dem
   - eu: zoazte
-    es: yeenay dem
+    es: yeena ngi dem
   - eu: doaz
-    es: ñuy dem
+    es: ñu ngi dem
   - eu: etorri
     es: ñëw
   - eu: nator
@@ -108,18 +108,18 @@ exercises:
     es: wàcc
 ---
 
-Ñetti jëf (verbe) yu njëkk dañuy feeñ saa su ne: **joan** (dem), **etorri** (ñëw) ak **ibili** (dox, "doxantu"). Ñett ñi am nañu anam yu **sintetik** (synthétique) — ñakk jëf ju taxaw (auxiliaire) — yu ñuy faral a jëfandikoo ci prezan (présent). War nga leen a jàng ñu bokk.
+Ñetti jëf (verbe) yu ñu miin dañuy feeñ saa su ne: **joan** (dem), **etorri** (ñëw) ak **ibili** (dox, "doxantu"). Ñett ñi am nañu anam yu **sintetik** (synthétique) — ñàkk jëf ju taxaw (auxiliaire) — yu ñuy faral a jëfandikoo ci prezan (présent). War nga leen a jàng ñu bokk.
 
 ## Joan — dem
 
 | Persona | Anam | Wolof |
 |---|---|---|
-| ni | **noa** | maay dem |
-| zu | **zoaz** | ngay dem |
-| hura | **doa** | mooy dem |
-| gu | **goaz** | nooy dem |
-| zuek | **zoazte** | yeenay dem |
-| haiek | **doaz** | ñuy dem |
+| ni | **noa** | maa ngi dem |
+| zu | **zoaz** | yaa ngi dem |
+| hura | **doa** | mu ngi dem |
+| gu | **goaz** | nu ngi dem |
+| zuek | **zoazte** | yeena ngi dem |
+| haiek | **doaz** | ñu ngi dem |
 
 > Laaj bu am solo: ***Nora zoaz?*** — Fan ngay dem? Dinañu ko jëf ci njàng 03.
 
@@ -161,13 +161,13 @@ exercises:
 
 ## Lutax anam yu sintetik yi am solo
 
-Ci euskera, jëf yu bare dañuy ànd ak **jëf ju taxaw**: *jan dut* (lekk naa), *ikusi dut* (gis naa). Waaye jëf yu néew yu ñuy feeñ lool — ci ñoom **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — am nañu konjugesooŋ (conjugaison) bu bopp bu gàtt (*sintetik*) bu ñuy jëfandikoo ci prezan. Ndax dañuy feeñ lool, yomb na denc juróom-benn anam yi, bañ a wër lu bare.
+Ci euskera, jëf yu bare dañuy ànd ak **jëf ju taxaw**: *jan dut* (lekk naa), *ikusi dut* (gis naa). Waaye jëf yu néew yu ñuy feeñ lool — ci ñoom **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — am nañu konjugesooŋ (conjugaison) bu bopp bu gàtt (*sintetik*) bu ñuy jëfandikoo ci prezan. Ndax dañuy feeñ lool, yomb na denc juróom-benni anam yi, bañ a wër lu bare.
 
 ## Waxtaan bu ndaw
 
 > — *Aupa, nora zoaz?* — Nanga def! Fan ngay dem?
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Maay dem bank bi. Te yow, fan nga jóge?
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Maa ngi dem bank bi. Te yow, fan nga jóge?
 >
 > — *Lanetik **nator**.* — Maa ngi jóge liggéey.
 >

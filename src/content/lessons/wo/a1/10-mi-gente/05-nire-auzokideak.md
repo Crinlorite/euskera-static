@@ -5,7 +5,7 @@ code: 05-nire-auzokideak
 unit: 10-mi-gente
 level: a1
 order: 5
-title: Nire auzokideak — Wax ñetti sa dëkkandoo
+title: Nire auzokideak — Melal sa ñetti dëkkandoo
 estimatedMinutes: 12
 covers:
 - social-relations
@@ -16,34 +16,34 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: "Ngir wone dëkkandoo bu màgget bu dëkk kenn, ban tëral moo gëna dëpp?"
+  prompt: "Ngir wone dëkkandoo bu màgget bu dëkk moom kenn, ban tëral moo gën a dëpp?"
   options:
     - "Hau ... da → bera ... da → berak ... egiten du"
     - "Berak ... egiten du → hau ... da → bera ... da"
     - "Hark ... egiten du → hau ... naiz → bera ... zara"
     - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: "Jëkk nga wone (Hau X da), gannaaw nga dolli xibaar (Bera Y da), te ci muj nga wax lan lay def (Berak Z egiten du)."
+  explanation: "Jëkk nga wone (Hau X da), gannaaw loolu nga dolli xibaar (Bera Y da), te ci muj nga wax lan lay def (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" mooy…'
   options:
   - Sama dëkkandoo am na 75 at te retreet la
-  - Sama dëkkandoo, 75 at a lêgi la retreet
+  - Sama dëkkandoo, 75 at ci ginnaaw la retreet
   - Sama dëkkandoo moo ngi liggéey ci 75
   - Am naa 75 dëkkandoo yu retreet
   answer: 0
   explanation: '"75 urteko jubilatua" = retreet bu am 75 at. Tëral: "X-eko Y" dafay wone at/melokaan + tur.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: "Sama dëkkandoo yi mbaal nañu = Nire bizilagunak ___ dira."
+  prompt: "Sama dëkkandoo yi neex nañu deret = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak"]
-  explanation: "\"Atseginak\" walla \"jatorrak\" ñooy ñaari melokaan yu gëna bari ngir \"ku mbaal\" ci plireer. \"sinpatikoak\" itam mën na."
+  explanation: "\"Atseginak\" walla \"jatorrak\" ñooy ñaari melokaan yu gën a bari ngir \"ku neex deret\" ci plireer. \"sinpatikoak\" itam mën na."
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
   - eu: jatorra
-    es: ku mbaal (jege)
+    es: ku neex deret (jege)
   - eu: atsegina
     es: ku neex
   - eu: alaia
@@ -68,7 +68,7 @@ exercises:
   - eu: bigarren solairukoa
     es: ci etaas bu ñaareel
   - eu: jatorra
-    es: ku mbaal
+    es: ku neex deret
   - eu: atsegina
     es: ku neex
   - eu: alaia
@@ -90,38 +90,38 @@ exercises:
   - eu: Ez dut askotan ikusten
     es: Duma ko gis lu bare
   - eu: Beti pozik dago
-    es: Saa su ne kontaan la
+    es: Saa su ne dafa kontaan
 ---
 
-Njàng bii dafay boole lépp ci unites 10. Fii dinga jëfandikoo lu am solo: **wax ñetti sa dëkkandoo** ci kàddu yu yomb waaye ñu ànd. Lii mooy nattu bu metti ci A1 — te loolu lañuy def ci wone yu njëkk ci ekol.
+Njàng bii dafay boole lépp ci unites 10. Fii dinga jëfandikoo lu am solo: **melal sa ñetti dëkkandoo** ci kàddu yu yomb waaye ñu ànd. Lii mooy nattu bu metti ci A1 — te loolu lañuy def ci wone yu njëkk ci ekol.
 
-## Melokaan (tëral bu gëna baax)
+## Modeel (tëral bu gën a baax)
 
-Ci dëkkandoo bu ne, topp yëf yii. Bu am nga leen, melokaan bi dafay taxaw boppam:
+Ci dëkkandoo bu ne, topp yëf yii. Soo leen amee, melokaan bi dafay taxaw boppam:
 
 1. **Wone** — *Hau nire bizilaguna da. Bera X-koa da.* (fan la jóge)
 2. **At / nekkinu séy** — *X urte ditu. Ezkonduta / Bakarrik dago.*
 3. **Métiye** — *Bera Y da.* walla *Y-an lan egiten du.*
 4. **Jikko** — *Oso jatorra da.* walla *Lasaia / Berritsua da.*
-5. **Sa bopp xibaar** — lu nga gis: kañ nga ko gis, lan lay def.
+5. **Lu nga gisal sa bopp** — lu nga gis: kañ nga ko gis, lan lay def.
 
-> Soxuloo wax juróomi yëf yi. Ak ñett, melokaan am na.
+> Soxlawuloo wax juróomi yëf yi. Ak ñett, melokaan am na.
 
 ## Kos ci jikko ju dëkkandoo
 
 | Euskera | Wolof |
 |---|---|
-| *jatorra* | ku mbaal, jege |
+| *jatorra* | ku neex deret, jege |
 | *atsegina* | ku neex |
 | *alaia* | bég |
 | *lasaia* | dal |
 | *isila* | ku noppi |
 | *berritsua* | ku wax lu bare |
 | *zaratatsua* | bu riir |
-| *zakarra* | ku ñaaw / ku metti |
-| *jakintsua* | ku xam-xam |
+| *zakarra* | ku ñaaw jikko / ku metti |
+| *jakintsua* | ku am xam-xam |
 
-## Mbind bu mel
+## Misaalu mbind
 
 > *Nire atarian hiru bizilagun nagusi ditugu — bakoitza solairu batean.*
 >
@@ -131,9 +131,9 @@ Ci dëkkandoo bu ne, topp yëf yii. Bu am nga leen, melokaan bi dafay taxaw bopp
 >
 > ***Hirugarrena Hodei eta Maialen dira.*** *Hauek nire ikaskideak ere badira: euskaltegira elkarrekin joaten gara. Hirugarren solairuan bizi dira eta ikasleak dira. Alaiak eta zaratatsuak dira: asteburuetan musika ozen entzuten dute.*
 
-## Léegi nga: wax ñetti sa dëkkandoo
+## Léegi yow: melal sa ñetti dëkkandoo
 
-Topp melokaan bii te feesal ko ak sa done yu dëgg (walla yu nga sos, bu la neexee):
+Topp modeel bii te feesal ko ak sa done yu dëgg (walla yu nga sos, bu la neexee):
 
 > *Nire bizilagunetatik hiru aukeratuko ditut.*
 >
@@ -145,14 +145,14 @@ Topp melokaan bii te feesal ko ak sa done yu dëgg (walla yu nga sos, bu la neex
 
 ## Kàddu yu boole yu am njariñ
 
-Bu bëgg nga gëna boole melokaan yi, jokkoo yu yomb yii dinañu la dimbali:
+Soo bëggee gën a boole melokaan yi, jokkoo yu yomb yii dinañu la dimbali:
 
 | Euskera | Wolof |
 |---|---|
 | *eta* | ak |
 | *baina* | waaye |
 | *baita ere* | itam |
-| *gainera* | rawatina |
+| *gainera* | teg ci |
 | *adibidez* | misaal |
 | *batzuetan* | yenn saa |
 

@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" maanaam mooy…'
   options:
-  - War naa sangu xaj bi
+  - War naa sang xaj bi
   - War naa génne xaj bi ci mbedd
   - Xaj bi daw na
   - War naa leel xaj bi
@@ -73,12 +73,12 @@ exercises:
   - eu: azeria
     es: renaar bi
   - eu: putrea
-    es: tanke bi
+    es: tan mi
 - id: ex-a2-na2-mp
   type: match-pairs
   pairs:
   - eu: txakurra
-    es: du rëbb te di doxantu
+    es: di baw te di doxantu
   - eu: katua
     es: di nelaw 16 waxtu
   - eu: behia
@@ -91,7 +91,7 @@ exercises:
     es: di yàq toolu mboq
 ---
 
-Jóge melosuuf ba dëkkandoo yi: **rab yi** — yi ci kër, yi ci këru tool, ak yi ci gott. Kos bu neex, fees ak baat yu boole yu nettali (*basurdea* = «mbaam-xuux bu gott»).
+Jóge melosuuf ba ñi fa dëkk: **rab yi** — yi ci kër, yi ci këru tool, ak yi ci gott. Kos bu neex, fees ak baat yu boole yu nettali (*basurdea* = «mbaam-xuux bu gott»).
 
 ## Ci kër
 
@@ -126,7 +126,7 @@ Jóge melosuuf ba dëkkandoo yi: **rab yi** — yi ci kër, yi ci këru tool, ak
 | Lup bi | *otsoa* |
 | Urs bi | *hartza* |
 | Serf bi | *oreina* |
-| Tanke bi | *putrea* |
+| Tan mi | *putrea* |
 | Eskuirël bi | *urtxintxa* |
 
 > *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — Ci tund gis nanu benn sangliyee — te sangliyee bi di nu xool. Ñépp noppi!
@@ -141,4 +141,4 @@ Jóge melosuuf ba dëkkandoo yi: **rab yi** — yi ci kër, yi ci këru tool, ak
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Muus mi deful dara… te ba tey, lépp moom la. 😄
 
-> **Kàddu:** rab yi fees nañu euskera bépp: *Otsoa aipatu eta otsoa atarian* (bu ñu waxee lup, lup ci bunt = bu ñu waxee kenn, mu feeñ), *azeria baino azkarragoa* (gëna xel renaar)… Ak tur yu bare: Otxoa (lup), Artzak (urs), Azeri… Rab yi fi lañu yàgg, itam ci tur yi.
+> **Kàddu:** rab yi fees nañu euskera bépp: *Otsoa aipatu eta otsoa atarian* (bu ñu waxee lup, lup ci bunt = bu ñu waxee kenn, mu feeñ), *azeria baino azkarragoa* (gën a xel renaar)… Ak sant yu bare: Otxoa (lup), Artzak (urs), Azeri… Rab yi fi lañu yàgg, itam ci tur yi.

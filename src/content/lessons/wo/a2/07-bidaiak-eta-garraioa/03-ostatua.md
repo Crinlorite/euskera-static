@@ -14,15 +14,15 @@ exercises:
   type: multiple-choice
   prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" di laaj…'
   options:
-  - Néeg bu benn, ndékki bu bokk amul
-  - Néeg bu ñaar, ndékki bu bokk
-  - Ñaari néeg yu benn
+  - Néegu kenn, ndékki bu bokk amul
+  - Néegu ñaari nit, ndékki bu bokk
+  - Ñaari néegi kenn
   - Taabal ngir ñaar, ak ndékki
   answer: 1
-  explanation: '*Gela bikoitza* = néeg bu ñaar; *gosaria barne* = ndékki bu bokk. *Nahi nuke* = bëgg naa (wax bu yiw nga xamoon).'
+  explanation: '*Gela bikoitza* = néegu ñaari nit; *gosaria barne* = ndékki bu bokk. *Nahi nuke* = bëgg naa (wax bu yiw nga xamoon).'
 - id: ex-a2-bi3-mc2
   type: multiple-choice
-  prompt: Fan nga jël caabi bi bu àggee ci otel bi?
+  prompt: Fan ngay jële caabi bi boo àggee ci otel bi?
   options:
   - Igerilekuan
   - Sukaldean
@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Def naa résërwe ngir ñaari guddi = bi gautarako ___ egin dut."
   answers: ["erreserba"]
-  explanation: "*Erreserba egin* = def résërwe. *Bi gautarako* = ngir ñaari guddi (kas bu ngir: ak *bi*, *gau* amul digg, *gau-tarako*)."
+  explanation: "*Erreserba egin* = def résërwe. *Bi gautarako* = ngir ñaari guddi (kas bu ngir: ak *bi*, *gau* amul artikul, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Ca ban waxtu war nañu bàyyi néeg bi? = zer ordutan utzi behar da ___?
@@ -53,9 +53,9 @@ exercises:
   - eu: gela
     es: néeg bi
   - eu: gela bikoitza
-    es: néeg bu ñaar
+    es: néegu ñaari nit
   - eu: banakako gela
-    es: néeg bu benn
+    es: néegu kenn
   - eu: erreserba
     es: résërwe bi
   - eu: harrera
@@ -80,7 +80,7 @@ exercises:
   - eu: Zure izena, mesedez?
     es: Sa tur, ngir Yàlla?
   - eu: Hemen duzu giltza
-    es: Nii nga am caabi bi
+    es: Caabi baa ngi nii
   - eu: Zer ordutan da gosaria?
     es: Ca ban waxtu ndékki bi?
   - eu: Bista ederra du gelak
@@ -105,7 +105,7 @@ Xam nga ni ngay àgg; léegi **nelaw** la. Jóge otel ba kër ci àll (*landetxe
 
 > *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Nanga def, bëgg naa def résërwe ngir diw-ayubés bu ñëw.
 >
-> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Néeg bu ñaar, ngir ñaari guddi, ngir Yàlla.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Néegu ñaari nit, ngir ñaari guddi, ngir Yàlla.
 >
 > ***Gosaria barne** da?* — Ndékki bi bokk na?
 >
@@ -134,7 +134,7 @@ Mbir bu njàng bii mooy **kas bu ngir -rako / -etarako** (destinatif): *gau bate
 | Ca ban waxtu war nañu bàyyi néeg bi? | *Zer ordutan utzi behar da gela?* |
 | Am na néeg yu féex? | *Gelarik badago libre?* |
 | Néeg bi am na gis bu rafet | *Gelak bista ederra du* |
-| Mën nga ma xiir ci 7? | *Zazpietan esnatuko nauzu, mesedez?* |
+| Mën nga ma yee ci 7 waxtu? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Lépp baax na, jërejëf | *Dena primeran, eskerrik asko* |
 
 > **Kàddu:** *landetxeak* (kër yu àll yu jaay nelaw) mooy per bu turism bu Bask: këru tool, ndékki bu dëkk ak noppi. Bu nga résërwee benn, dinga àgg di wax *gela bikoitz bat nahi nuke* te dinga génn di wax *datorren urtean itzuliko gara*. 😄

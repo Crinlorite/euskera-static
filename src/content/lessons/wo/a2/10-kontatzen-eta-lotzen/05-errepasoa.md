@@ -32,7 +32,7 @@ exercises:
   explanation: NOR (giltzak, plireer) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. Per bu unites 03, di ler.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
-  prompt: SEETATI · Ban bi di melo LU DOON bu pase?
+  prompt: SEETATI · Ban kàddu mooy wone LU DOON ci pase?
   options:
   - Gaur goizean korrika egin dut
   - Gaztetan egunero korrika egiten nuen
@@ -52,13 +52,13 @@ exercises:
   explanation: 'Laaj bu wet ci futir: egongo da → egongo de**n**. Ak -la, dëggal la («ne ubbeeku na»), du sikki-sàkka.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
-  prompt: SEETATI · Bu ma doonoon ndaw, faral naa dem tefes = txikia ___, hondartzara joan ohi nintzen.
+  prompt: SEETATI · Bi ma nekkee ndaw, daan naa dem tefes = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
   explanation: 'Pase + -nean (denborazkoak) + ohi (lu doon): txikia nintzen**ean**, joan **ohi** nintzen. Ñaari mbir bu unites, boole.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
-  prompt: SEETATI · Ñëw nanu ngir màngal sa bésu juddu = zure urtebetetzea ___ etorri gara.
+  prompt: SEETATI · Ñëw nanu ngir màggal sa bésu juddu = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
   explanation: 'Dox (etorri) + yéene = -tzera: ospatzera etorri gara. Njàng bu démb, ngir màngal bi.'
@@ -66,7 +66,7 @@ exercises:
   type: flashcards
   cards:
   - eu: joan nintzen / joaten nintzen / joango naiz
-    es: dem naa / faral naa dem / dinaa dem
+    es: dem naa / daan naa dem / dinaa dem
   - eu: eman dizkiot
     es: jox naa leen ko
   - eu: hartu ohi dut
@@ -74,17 +74,17 @@ exercises:
   - eu: ez dakit non dagoen
     es: xamuma fan la nekk
   - eu: iritsi nintzenean
-    es: bu àggee
+    es: bi ma àggee
   - eu: bazkaldu ondoren
     es: gannaaw lekk
   - eu: ikasteko / ikastera
     es: ngir jàng / jëm jàng
   - eu: handiegia
-    es: mag na lool
+    es: mag na torop
   - eu: euria egingo du
     es: dina taw
   - eu: merezi izan zuen
-    es: doy na waar
+    es: jaroon na ko
   - eu: ondo iruditzen zait
     es: baax na ma
   - eu: zorionak, A2 gaindituta!
@@ -106,7 +106,7 @@ exercises:
     es: B1 maila!
 ---
 
-Njàng bu mujj bu A2. **Amul grameer bu bees** — am na lu gëna baax: seet ne lépp nga jàng, mën na dox BOOLE. Melokaanu egzame: jàngal, dégg sa baat bu biir ci euskera te tontu. *Ea zer moduz!*
+Njàng bu mujj bu A2. **Amul grameer bu bees** — am na lu gën a baax: seet ne lépp nga jàng, mën na dox BOOLE. Anamu egzame: jàngal, dégg sa baat bu biir ci euskera te tontu. *Ea zer moduz!*
 
 ## Kàrt bu li sa bos la
 
@@ -123,7 +123,7 @@ Njàng bu mujj bu A2. **Amul grameer bu bees** — am na lu gëna baax: seet ne 
 | Xalaat ak kàddu yu suuf | *uste dut … -la* |
 | **Futir (futur) ak plaan** | *joango naiz · asmoa dut* |
 | **Tukki** | *joan-etorria, erreserba* |
-| **Kàggu** | *hitzordua, transferentzia* |
+| **Mbiri kayit** | *hitzordua, transferentzia* |
 | **Waxtu bu féex ak bëgg-bëgg** | *irakurtzea gustatzen zait* |
 | **Boole** | *-nean · aurretik/ondoren · -tzeko/-tzera · ea -n* |
 
@@ -141,8 +141,8 @@ Mën nga wax ni nga moom A2 bu xamoo def lii te xoolul:
 2. ✅ Nettali **lan dinga def** diw-ayubés bu ñëw (ñetti kàddu ci futir).
 3. ✅ Laaj mbir ci bitik **te delloo ko** bés bu ci topp.
 4. ✅ Bàyyi **mesaas ci telefon**: kan nga, lan nga bëgg, ñu la woo.
-5. ✅ Nettali **sa dund** ci juróom-benn kàddu (pase → prezan → plaan).
-6. ✅ Jaxasoo **jawwu** ak xam-xam bu sabab. ☔
+5. ✅ Nettali **sa dund** ci juróom-benni kàddu (pase → prezan → plaan).
+6. ✅ Jàmbat **jawwu ji** te xam li ngay wax. ☔
 
 ## Zorionak!
 

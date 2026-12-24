@@ -103,7 +103,7 @@ exercises:
     es: mukk
 ---
 
-Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspect habituel)**: nga jël jëf (verbe) bi, partisip (participe) la, te nga yokk **-tzen** walla **-ten**, gannaaw nga boole ko ak jëf ju taxaw (auxiliaire) **izan** (naiz, zara, da…) walla **ukan** (dut, duzu, du…).
+Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspect habituel)**: nga jël jëf (verbe) bi, partisip (participe) la, te nga yokk **-tzen** walla **-ten**, gannaaw loolu nga boole ko ak jëf ju taxaw (auxiliaire) **izan** (naiz, zara, da…) walla **ukan** (dut, duzu, du…).
 
 ## Yos wi
 
@@ -153,7 +153,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 | *irakurri* | *irakurtzen dut* | damay jàng |
 | *erosi* | *erosten dut* | damay jënd |
 
-> **Lutax ñenn ànd nañu ak NAIZ, ñeneen ak DUT?** Wuute bu mag bi ci euskera la. *Esnatzen naiz* (damay yewwu) lu ma dikkal la: amul obje. *Jaten dut* (damay lekk) am na obje: *ogia jaten dut* (damay lekk mburu). Lii dees na ko xool bu baax ci unites bi ci topp — léegi dencal ñaari jëf + jëf ju taxaw.
+> **Lutax ñenn ànd nañu ak NAIZ, ñeneen ak DUT?** Wuute bu mag bi ci euskera la. *Esnatzen naiz* (damay yewwu) lu ma dikkal la: amul obje. *Jaten dut* (damay lekk) am na obje: *ogia jaten dut* (damay lekk mburu). Lii dees na ko xool bu baax ci unites bi ci topp — léegi dencal jëf bu ne ak jëfam ju taxaw.
 
 ## Marku yu yoon
 
@@ -172,7 +172,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 
 ## Misaal yu boole
 
-> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Bés bu ne damay yewwu ci juróom-ñaar te damay sangu.
+> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Bés bu ne damay yewwu ci juróom-ñaari waxtu te damay sangu.
 >
 > *Goizean kafea hartzen dut.* — Ci suba damay naan kafe.
 >
@@ -180,4 +180,4 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 >
 > *Batzuetan lo-kuluxka egiten dut bazkalostean.* — Yenn saa damay nelaw bu gàtt gannaaw añ.
 
-> **Kàddu:** *bazkalostean* = "gannaaw añ" (ci baat yi: "gannaaw lekk"). Euskera am na ay baat yu xott ngir mbir yu bés bi, ni nelaw bu gàtt bi — *lo-kuluxka* mooy loolu.
+> **Kàddu:** *bazkalostean* = "gannaaw añ" (baat ak baat: "gannaaw lekk"). Euskera am na ay baat yu xott ngir mbir yu bés bi, ni nelaw bu gàtt bi — *lo-kuluxka* mooy loolu.

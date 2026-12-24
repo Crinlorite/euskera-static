@@ -38,7 +38,7 @@ exercises:
   prompt: Jëm tund = mendi___ .
   answers:
   - rantz
-  explanation: '*-rantz* wone na jëme bu jege ("jëm"). *Mendirantz* = jëm tund.'
+  explanation: '*-rantz* dafay wone fi nga jublu rekk ("jëm"). *Mendirantz* = jëm tund.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Ndax xarit bi = lagun___ ."
@@ -77,7 +77,7 @@ exercises:
     es: jurnal bu téy
 ---
 
-Njàng bii bu boole dafay seetati **ñent deklinasooŋ** (déclinaison) **yu bees** yi A2 yokk ci kos bu A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ñoom lañuy feeñ ci bépp egzame A2, te motali nañu "róos" bu euskera.
+Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu bees** yi A2 yokk ci kos bu A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ñoom lañuy feeñ ci bépp egzame A2, te motali nañu "róos" bu euskera.
 
 ## NORENTZAT — ngir kan (ku ko jot)
 
@@ -101,11 +101,11 @@ Njàng bii bu boole dafay seetati **ñent deklinasooŋ** (déclinaison) **yu bee
 >
 > *Liburu hau **gazte ikasleentzat** da.* — Téere bii ngir ndongo yu ndaw la.
 
-> **Beneen anam:** am na itam **-(r)endako**, maanaa bu benn la ci làkk yu gox yu bare: *Garazirendako, niretzako/niretako*. Bu njëkk mooy *-rentzat*.
+> **Beneen anam:** am na itam **-(r)endako**, maanaa bu benn la ci làkk yu gox yu bare: *Garazirendako, niretzako/niretako*. Bi ñu jàppe estàndar mooy *-rentzat*.
 
 ## NORAINO — ba (àpp)
 
-> **-(r)aino** ci tur (topp na yoonu NORA: bat (voyelle) → +raino, konsonan (consonne) → +eraino)
+> **-(r)aino** ci tur (topp na yoonu NORA: vokàl → +raino, konsonan (consonne) → +eraino)
 
 | Wolof | Euskera |
 |---|---|
@@ -121,20 +121,20 @@ Njàng bii bu boole dafay seetati **ñent deklinasooŋ** (déclinaison) **yu bee
 
 ## NORANTZ — jëm (jëme)
 
-> **-(r)antz** ci tur (melokaanu NORA mooy)
+> **-(r)antz** ci tur (benn yoon ak NORA)
 
 | Wolof | Euskera |
 |---|---|
 | Jëm tund | *mendi**rantz*** |
 | Jëm kër | *etxe**rantz*** |
 | Jëm bëj-saalum | *hego**rantz*** |
-| Jëm yow | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Jëm yow | *zu**ganantz*** (ak nit ñi, *-rantz* dafay topp ci *-gan-*, ni ci *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Jëm woon naa kër.
 >
 > *Itsaso**rantz** dago etxea.* — Kër gi jëm na géej.
 
-> **Wuuteek NORA (-ra):** *NORA* wone na bérab bu dëgg ("dem naa Bilbao"); *NORANTZ* wone na jëme bu jege ("jëm naa Bilbao", te warul àgg).
+> **Wuuteek NORA (-ra):** *NORA* wone na bérab bu dëgg ("maa ngi dem Bilbao"); *NORANTZ* dafay wone fi nga jublu rekk ("maa ngi jëm Bilbao", te wóorul ne dinga àgg).
 
 ## ZERGATIK / NORENGATIK — ndax (sabab)
 
@@ -150,15 +150,15 @@ Ngir laaj sabab: **zergatik?** (lutax?). Ngir tontu ak tur: **-engatik**.
 | mbëggeel | *maitasunarengatik* | ndax mbëggeel |
 | taw | *euriagatik* | ndax taw |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — Jërejëf ngir nga ñëw, ndax man!
+> *Eskerrik asko **etorri zarelako, niregatik**!* — Jërejëf ci li nga ñëw, ndax man!
 >
-> *Berandu iritsi nintzen **trafikoarengatik**.* — Yàgg naa àgg ndax trafik.
+> *Berandu iritsi nintzen **trafikoarengatik**.* — Dama yeex a àgg ndax trafik.
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Lutax nga ko def? — Ndax yow.
 
-> **Kàddu:** téqal *-engatik* (sabab: "ndax", "ndax tooñ") ak *-rentzat* (ku ko jot: "ngir"). Ni ci wolof la: *zuregatik egin dut* = def naa ko **ndax** yaw; *zuretzat egin dut* = def naa ko **ngir** yaw.
+> **Kàddu:** téqal *-engatik* (sabab: "ndax", "ndax tooñ") ak *-rentzat* (ku ko jot: "ngir"). Ni ci wolof la: *zuregatik egin dut* = def naa ko **ndax** yow; *zuretzat egin dut* = def naa ko **ngir** yow.
 
-## NONGO / NOIZKO — fan / kañ
+## NONGO / NOIZKO — bu fan / bu kañ
 
 Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu bérab walla jamono mu nekk **melokaan** (attribut):
 
@@ -177,13 +177,13 @@ Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu bérab walla 
 | **-ko** siŋgileer | *Bilboko, etxeko, gaurko* |
 | **-etako** plireer | *etxe**etako**, mendi**etako**, urte**etako*** |
 
-> *Atzo**ko** afari**a** ona zen.* — Reer bu démb baax na.
+> *Atzo**ko** afari**a** ona zen.* — Reer bu démb neex woon na.
 >
 > *Bilbo**ko** etxebizitzak garestiak dira.* — Logamaa yu Bilbao seer nañu.
 >
 > *Mendi**etako** loreak ederrak dira.* — Tóor-tóor yu tund rafet nañu.
 
-## Taabal bu gàtt
+## Tablo bu gàtt
 
 | Kas | Sufiks | Laaj | Misaal |
 |---|---|---|---|
@@ -194,25 +194,25 @@ Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu bérab walla 
 | NONGO | -ko | fan (melokaan)? | *Donostiako* |
 | NOIZKO | -ko / -go | kañ? | *gaurko, atzoko, oraingo* |
 
-## Kàddu bu gàtt bu boole
+## Mbind mu gàtt mu boole
 
 > *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Seetati bu gis: róos bu A2
 
-Léegi mën nga jëfandikoo kas yu njëkk yépp:
+Léegi mën nga jëfandikoo kas yu ñu miin yépp:
 
 | Kas | Laaj | Sufiks | Misaal (etxe) |
 |---|---|---|---|
 | NOR | kan? | -a | *etxea* |
 | NORK | kan moo koy def? | -ak | *etxeak* (sije) |
-| NORI | kan la? | -ari | *etxeari* |
+| NORI | ci kan? | -ari | *etxeari* |
 | NON | fan? | -an | *etxean* |
 | NORA | jëm fan? | -ra | *etxera* |
 | NONDIK | fan nga jóge? | -tik | *etxetik* |
 | NOREKIN | ak kan? | -arekin | *etxearekin* |
 | NOREN | bu kan? | -aren | *etxearen* |
-| NONGO | fan (mel.)? | -ko | *etxeko* |
+| NONGO | bu fan (mel.)? | -ko | *etxeko* |
 | NORENTZAT | ngir kan? | -arentzat | *etxearentzat* |
 | NORAINO | ba fan? | -raino | *etxeraino* |
 | NORANTZ | jëm fan? | -rantz | *etxerantz* |

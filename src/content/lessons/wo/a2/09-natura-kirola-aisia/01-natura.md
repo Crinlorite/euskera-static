@@ -15,11 +15,11 @@ exercises:
   prompt: '"Gailurrera igo gara" maanaam mooy yéeg ngeen…'
   options:
   - Ci tren
-  - Ci kaw bu tund
-  - Ci asansër
+  - Ci kaw tund wi
+  - Ci asaŋsëer
   - Ci garab
   answer: 1
-  explanation: '*Gailurra* = kaw bu tund. *Gailurrera igo* = yéeg kaw gi — kàddu bu nataal bu war.'
+  explanation: '*Gailurra* = kaw tund wi. *Gailurrera igo* = yéeg kaw gi — kàddu bu nataal bu war.'
 - id: ex-a2-na1-mc2
   type: multiple-choice
   prompt: Lan mooy "bidezidorra"?
@@ -34,10 +34,10 @@ exercises:
   type: fill-in-blank
   prompt: "Dex bi jaare na ci xur bi = ibaia ___ pasatzen da. (harana + -tik)"
   answers: ["haranetik"]
-  explanation: "*Harana* = xur bi; ak -tik: haran**e**tik (gannaaw konsonan, tur yu bare dañuy duggal -e- bu lëkk; xoolal mendi → menditik)."
+  explanation: "*Harana* = xur bi; ak -tik: haran**e**tik (gannaaw konsonan, tur yu bokk yi dañuy duggal -e- bu lëkk; méngaleel ko ak mendi → menditik)."
 - id: ex-a2-na1-fb2
   type: fill-in-blank
-  prompt: Wàcc nanu kaw bu tund = gailurretik ___ gara.
+  prompt: Wàcc nanu kaw tund wi = gailurretik ___ gara.
   answers:
   - jaitsi
   explanation: '*Igo* (yéeg) ↔ *jaitsi* (wàcc), ñaar yu tund: gailurrera igo, gailurretik jaitsi.'
@@ -47,7 +47,7 @@ exercises:
   - eu: mendia
     es: tund bi
   - eu: gailurra
-    es: kaw bu tund
+    es: kaw tund wi
   - eu: basoa
     es: gott bi
   - eu: zuhaitza
@@ -78,7 +78,7 @@ exercises:
   - eu: mendira igo
     es: yéeg ci tund
   - eu: gailurrera iritsi
-    es: àgg kaw bu tund
+    es: àgg kaw tund wi
   - eu: basoan barrena ibili
     es: dox ci gott
   - eu: ibaian bainatu
@@ -96,7 +96,7 @@ Unites bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak g�
 | Wolof | Euskera |
 |---|---|
 | Tund bi | *mendia* |
-| Kaw bu tund | *gailurra* |
+| Kaw tund wi | *gailurra* |
 | Wetu tund | *magala* |
 | Gott bi | *basoa* |
 | Garab bi | *zuhaitza* |
@@ -104,7 +104,7 @@ Unites bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak g�
 | Xeer bi | *harkaitza* |
 | Xur bi | *harana* |
 
-> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Yoon bu xat jëm kaw, ci ñaari waxtu dinanu àgg kaw bu tund.
+> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Yoon bu xat jëm kaw, ci ñaari waxtu dinanu àgg kaw tund wi.
 >
 > *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Dox nanu ci biir gott te gisunu kenn. Jàmm.
 
@@ -120,7 +120,7 @@ Unites bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak g�
 | Duus yi | *olatuak* |
 | Xeer bu géej | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Noor bii dinanu sangu ci dex bi, ndax ci tefes nit yu bare lool a ngi. (*-egi* ak *eta* bu sabab, di liggéey.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Noor bii dinanu sangu ci dex bi, ndax ci tefes nit yu bare torop a ngi. (*-egi* ak *eta* bu sabab, di liggéey.)
 
 ## Melosuuf bi
 
@@ -140,4 +140,4 @@ Unites bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak g�
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Kàddu:** *mendizaletasuna* (bëgg-bëgg bu tund) mooy melokaan bu dëgg: bés dëkk am na tundam bu boppam ak kawam ak buwat. Baat *hamaiketakoa* — añ bu fukk ak benn — mooy sabab bu dëgg bu ñu bare di yéeg. Bul ko wax bu kawe lool.
+> **Kàddu:** *mendizaletasuna* (bëgg-bëgg bu tund) mooy melokaan bu dëgg: dëkk bu nekk am na tundam bu boppam ak kawam ak buwat. Baat *hamaiketakoa* — añu fukki waxtu ak benn — mooy sabab bu dëgg bu ñu bare di yéeg. Bul ko wax bu kawe lool.

@@ -26,7 +26,7 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" maanaam mooy…'
   options:
-  - Bu njëkk dëkk nanu ci këru mbey, léegi dëkk nanu ci dëkk bu mag
+  - Bu njëkk danu daan dëkk ci këru mbey, léegi nu ngi dëkk ci dëkk bu mag
   - Dëkk nanu ci këru mbey ak dëkk bu mag
   - Dinanu jóge këru mbey jëm dëkk bu mag
   - Bu njëkk dëkk bu mag la, léegi këru mbey la
@@ -34,7 +34,7 @@ exercises:
   explanation: '*Lehen... orain...* mooy kàddu bu méngale jamono "bu njëkk... léegi...", bu ñu faral a jëfandikoo ngir wax soppi ci aada.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: Naka lañu wax «ci noor ak ci sedd, ñoom ñaar»?
+  prompt: Naka lañuy waxe «ci noor ak ci sedd, ñoom ñaar»?
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan
@@ -50,13 +50,13 @@ exercises:
     - { eu: "tradizioa", es: "cosaan" }
     - { eu: "ohitura", es: "aada" }
     - { eu: "sua", es: "safara / taal" }
-    - { eu: "sukaldaritza", es: "gaastronomi" }
+    - { eu: "sukaldaritza", es: "gastronomi" }
     - { eu: "dantza", es: "fecc" }
     - { eu: "kantua", es: "woy" }
     - { eu: "bertsolaria", es: "bertsolari" }
     - { eu: "San Joan sua", es: "taalu San Juan" }
-    - { eu: "Olentzero", es: "Olentzero (kuy def kersoŋ ci noel)" }
-    - { eu: "Korrika", es: "Korrika (rawantu euskera)" }
+    - { eu: "Olentzero", es: "Olentzero (kuy defar këriñ ci noel)" }
+    - { eu: "Korrika", es: "Korrika (rawantey euskera)" }
     - { eu: "aratusteak / inauteriak", es: "karnawal" }
     - { eu: "lehen", es: "bu njëkk" }
     - { eu: "orain", es: "léegi" }
@@ -65,8 +65,8 @@ exercises:
   type: match-pairs
   pairs:
     - { eu: "San Joan", es: "23 suweŋ: ay taal" }
-    - { eu: "Olentzero", es: "24 desàmbar: kuy def kersoŋ" }
-    - { eu: "Korrika", es: "rawantu euskera" }
+    - { eu: "Olentzero", es: "24 desàmbar: kuy defar këriñ" }
+    - { eu: "Korrika", es: "rawantey euskera" }
     - { eu: "Aste Nagusia", es: "Ayubés bu Mag ci Bilbao" }
     - { eu: "Aratusteak", es: "karnawal" }
     - { eu: "Santa Agata", es: "woy ci kër yi" }
@@ -80,10 +80,10 @@ Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamo
 |---|---|---|
 | 23 suweŋ | *San Joan sua* | Taalu San Juan |
 | 31 desàmbar | *Urtezahar* | Guddi bu muju at |
-| 24 desàmbar | *Olentzero* | Nit kuy def kersoŋ, kuy indi ay kadóo |
+| 24 desàmbar | *Olentzero* | Nit kuy defar këriñ, kuy indi ay kadóo |
 | Feebiriyee / mars | *Inauteriak / Aratusteak* | Karnawal |
-| 5 feebiriyee | *Santa Agata* (popular: *Santa Ageda*) | Woy bu cosaan ci kër yi |
-| Ñaari at bu ne | *Korrika* | Rawant bu nit ñi ngir euskera |
+| 5 feebiriyee | *Santa Agata* (ni ko nit ñi di waxe: *Santa Ageda*) | Woy bu cosaan ci kër yi |
+| Ñaari at yu nekk | *Korrika* | Rawante bu nit ñi ngir euskera |
 | Ut | *Aste Nagusia* | Ayubés bu Mag ci Bilbao |
 | Ci dëkk (dëkk bu ne) | *Herriko jaiak* | Xewu dëkk |
 
@@ -96,26 +96,26 @@ Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamo
 | Cosaan | *tradizioa* |
 | Aada | *ohitura* |
 | Taal | *sua* |
-| Safara bu aar | *su artifizialak* |
+| Fë dartifis | *su artifizialak* |
 | Fete bu guddi | *berbena* |
 | Prosesiyoŋ | *prozesioa* |
 | Konkuur | *lehiaketa* |
 | Raaya yu ndaw | *banderatxoak* |
-| Misik bu kanam | *zuzeneko musika* |
+| Misik bu ñuy tëgg ci kanamu nit ñi | *zuzeneko musika* |
 
 ## Nit ñi ak mbir yi ci aada bu Bask
 
 | Wolof | Euskera |
 |---|---|
 | Bertsolari (kuy sos ay kàddu ci saa si) | *bertsolaria* |
-| Trikitilari (kuy teg akordeyoŋ) | *trikitilaria* |
-| Txistulari (kuy teg flëët bu cosaan) | *txistularia* |
+| Trikitilari (kuy tëgg akordeyoŋ) | *trikitilaria* |
+| Txistulari (kuy liit liitu cosaan) | *txistularia* |
 | Dantzari | *dantzaria* |
 | Pelotari | *pilotaria* |
 | Aizkolari (kuy dàgg ay bant) | *aizkolaria* |
-| Harri-jasotzaile (kuy yéeg ay doj) | *harri-jasotzailea* |
+| Harri-jasotzaile (kuy yëkkëti ay doj) | *harri-jasotzailea* |
 
-> **Kàddu ci aada:** *herri-kirolak* (sport bu dëkk) dañuy am ci xew yi: yéeg ay doj, dàgg ay bant ak sèmmiñ, traineras, *sokatira* (yëkkëti buum). Màndarga bu Bask lañu, te feeñ nañu ci bépp prograamu xew ci dëkk.
+> **Kàddu ci aada:** *herri-kirolak* (sport bu dëkk) dañuy am ci xew yi: yëkkëti ay doj, dàgg ay bant ak sémmiñ, traineras, sokatira (xëcc buum). Màndarga bu Bask lañu, te feeñ nañu ci bépp prograamu xew ci dëkk.
 
 ## Méngale bu njëkk ak léegi: *lehen / orain*
 
@@ -130,7 +130,7 @@ Méngale ci aada jaare na ci ñaari baat yii:
 | Bu njëkk... léegi... | *Lehen... orain...* |
 | Am na ay at | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Bu njëkk dëkk nanu ci këru mbey, léegi dëkk nanu ci dëkk bu mag.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Bu njëkk danu daan dëkk ci këru mbey, léegi nu ngi dëkk ci dëkk bu mag.
 >
 > *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Bu yàgg, lépp ci euskera lañu ko daan def; ci bés yii, ci espàñool itam lu bare lañuy def.
 
@@ -147,7 +147,7 @@ Méngale ci aada jaare na ci ñaari baat yii:
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — Korrika dañu koy def ci Hegoalde ak ci Iparralde, ñoom ñaar.
 
-## Naka nga mël xew
+## Naka nga melal xew
 
 Anam bu am njariñ:
 
@@ -155,7 +155,7 @@ Anam bu am njariñ:
 
 > *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
-## Kàddu bu gàtt bu méngale
+## Mbind mu gàtt mu méngale
 
 > *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
@@ -179,4 +179,4 @@ Anam bu am njariñ:
 | Niroo na ak | *Antzekoa da* |
 | Wuute na lool | *Oso ezberdina da* |
 
-> **Kàddu ci aada:** xew yu Bask bokk nañu ci téema A2 yu gëna dellu ci egzame yu ofisel ak ci waxtaan yu dëgg. Bindal **mël sa xew bu la gëna neex** ci juróom kàddu: kañ, fan, lan lañuy def, lan la neex, te méngaleel ko ak beneen. Egzersis bu boole bu baax la.
+> **Kàddu ci aada:** xew yu Bask bokk nañu ci téema A2 yu gën a dellu ci egzame yu ofisel ak ci waxtaan yu dëgg. Bindal **melal sa xew bu la gën a neex** ci juróomi kàddu: kañ, fan, lan lañuy def, lan la neex, te méngaleel ko ak beneen. Egzersis bu boole bu baax la.

@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Ez erre" maanaam mooy…'
   options:
-  - Bul tox
-  - Toxal
-  - Tox naa
-  - Maa ngi tox
+  - Bul tux
+  - Tuxal
+  - Tux naa
+  - Maa ngi tux
   answer: 0
-  explanation: 'Ndigal bu negasooŋ dañu ko def ak *ez* + partisip: *ez erre* mooy bul tox.'
+  explanation: 'Ndigal bu negasooŋ dañu ko def ak *ez* + partisip: *ez erre* mooy bul tux.'
 - id: ex-a2-eg5-mc2
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" mooy…'
@@ -29,9 +29,9 @@ exercises:
   - Noppaliku nga
   - Dinaa noppaliku
   - Bul noppaliku
-  - Gëna baax nga noppaliku
+  - Li gën mooy nga noppaliku
   answer: 3
-  explanation: '*Hobe duzu + -tzea* mooy "gëna baax nga…" — kàddu bu am solo ngir jox digal.'
+  explanation: '*Hobe duzu + -tzea* mooy "li gën mooy nga…" — kàddu bu am solo ngir jox digal.'
 - id: ex-a2-eg5-fb1
   type: fill-in-blank
   prompt: Bul lekk lool = ___ jan hainbeste.
@@ -40,25 +40,25 @@ exercises:
   explanation: 'Ndigal bu negasooŋ bu yomb mooy *ez* + partisip: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
-  prompt: Gëna baax dina dox gëna = Hobe litzateke gehiago ___.
+  prompt: Dox lu gën a bare moo doon gën = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
-  explanation: 'Gannaaw *hobe litzateke* (gëna baax dina) danuy jëfandikoo jëf bu nekk tur ci *-tzea*: *ibiltzea*.'
+  explanation: 'Gannaaw *hobe litzateke* (moo doon gën) danuy jëfandikoo jëf bu nekk tur ci *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
   - eu: ez erre
-    es: bul tox
+    es: bul tux
   - eu: ez edan alkoholik
     es: bul naan alkool
   - eu: ez gehiegi jan
-    es: bul lekk lool
+    es: bul lekk torop
   - eu: ez geratu ohean
     es: bul toog ci lal
   - eu: ez hartu hotzik
-    es: bul jël sedd
+    es: bul bàyyi sedd bi jàpp la
   - eu: hobe duzu...
-    es: gëna baax nga...
+    es: li gën mooy nga...
   - eu: komeni zaizu
     es: baax na la
   - eu: aholkua ematea
@@ -71,7 +71,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Ez erre
-    es: Bul tox
+    es: Bul tux
   - eu: Ez edan asko
     es: Bul naan lool
   - eu: Hartu fruta
@@ -84,19 +84,19 @@ exercises:
     es: Jéemal teey
 ---
 
-Njàng bii dafay boole ñett mbir yu unites bi: danuy jox **digal**, tere, ak kàddu yu baax ngir dundu bu wér. Dinga jàng **ndigal bu negasooŋ** (impératif) ak ay kàddu yu A2 yu bare ngir wax lu war a def.
+Njàng bii dafay boole ñetti mbir yu unites bi: danuy jox **digal**, tere, ak kàddu yu baax ngir dundu bu wér. Dinga jàng **ndigal bu negasooŋ** (impératif) ak ay kàddu yu A2 yu bare ngir wax lu war a def.
 
 ## Ndigal bu negasooŋ: *ez* + partisip (participe)
 
-Melokaan bu gëna yomb te nga koy gëna jëfandikoo:
+Anam bu gën a yomb te nga koy gën a jëfandikoo:
 
 > **ez + partisip**
 
 | Wolof | Euskera |
 |---|---|
-| Bul tox | *Ez erre* |
+| Bul tux | *Ez erre* |
 | Bul naan alkool | *Ez edan alkoholik* |
-| Bul lekk lool | *Ez gehiegi jan* / *Ez jan gehiegi* |
+| Bul lekk torop | *Ez gehiegi jan* / *Ez jan gehiegi* |
 | Bul yëngu | *Ez mugitu* |
 | Bul yuuxu | *Ez oihu egin* |
 | Bul ragal | *Ez izan beldurrik* |
@@ -106,7 +106,7 @@ Melokaan bu gëna yomb te nga koy gëna jëfandikoo:
 
 ## Ndigal bu negasooŋ bu dëgër: *ez ezazu*
 
-Ci mbind yu tedd, walla boo bëggee dëgëral tere bi, melokaan ak *ezazu* di feeñ:
+Ci mbind yu tedd, walla boo bëggee dëgëral tere bi, anam ak *ezazu* di feeñ:
 
 | Wolof | Euskera |
 |---|---|
@@ -114,38 +114,38 @@ Ci mbind yu tedd, walla boo bëggee dëgëral tere bi, melokaan ak *ezazu* di fe
 | Bul fàtte | *Ez ezazu ahaztu* |
 | Bul ubbi | *Ez ezazu ireki* |
 
-> Melokaan bii gëna feeñ ci mbind, ci kayit, ak ci wax bu tedd. Ci wax bu bés bi *ez hartu*, *ez ahaztu*, *ez ireki* baax nañu lool te gëna bare.
+> Anam bii gën a feeñ ci mbind, ci pankart, ak ci wax bu tedd. Ci wax bu bés bi *ez hartu*, *ez ahaztu*, *ez ireki* baax nañu lool te gën a bare.
 
 ## Jox digal: *hobe duzu / komeni zaizu*
 
 Ci A2, ñaari kàddu yu war a denc ni benn:
 
-### *Hobe duzu + -tzea* — "gëna baax nga..."
+### *Hobe duzu + -tzea* — "li gën mooy nga..."
 
 | Wolof | Euskera |
 |---|---|
-| Gëna baax nga noppaliku | *Hobe duzu **deskantsatzea*** |
-| Gëna baax nga dem bu jëkk | *Hobe duzu goiz **joatea*** |
-| Gëna baax nga bul lekk lool | *Hobe duzu hainbeste **ez jatea*** |
+| Li gën mooy nga noppaliku | *Hobe duzu **deskantsatzea*** |
+| Li gën mooy nga dem bu jëkk | *Hobe duzu goiz **joatea*** |
+| Li gën mooy nga bañ a lekk lu bare | *Hobe duzu hainbeste **ez jatea*** |
 
-Lu gëna sori: **hobe litzateke** + *-tzea* — "gëna baax dina".
+Lu gën a sori: **hobe litzateke** + *-tzea* — "moo doon gën".
 
 ### *Komeni zaizu / komeni da* — "baax na la / baax na"
 
 | Wolof | Euskera |
 |---|---|
-| Gëna dox baax na la | *Gehiago **ibiltzea** komeni zaizu* |
+| Gën a dox baax na la | *Gehiago **ibiltzea** komeni zaizu* |
 | Lekk meeñ baax na | *Fruta **jatea** komeni da* |
-| Tox baaxul la | *Erretzea **ez zaizu komeni*** |
+| Tux baaxul la | *Erretzea **ez zaizu komeni*** |
 
 ### Yeneen kàddu yu am njariñ
 
 - *Garrantzitsua da + -tzea* — Am na solo…
-- *Beharrezkoa da + -tzea* — Soxla na…
+- *Beharrezkoa da + -tzea* — War na…
 - *Saiatu + -tzen* — Jéem…
-- *Onena da + -tzea* — Li gëna baax mooy…
+- *Onena da + -tzea* — Li gën a baax mooy…
 
-> *Onena da goizean goiz altxatzea.* — Li gëna baax mooy jóg bu jëkk ci suba.
+> *Onena da goizean goiz altxatzea.* — Li gën a baax mooy jóg bu jëkk ci suba.
 
 ## Naka nga jox digal yu toftaliku
 
@@ -153,7 +153,7 @@ Boole ay kàddu: benn digal + benn tere + benn leeral.
 
 > *Bizimodu osasuntsua eduki nahi duzu? **Hartu** fruta egunero. **Egin** kirola astean hiru aldiz. **Ez erre** eta **ez edan alkohol askorik**. Eta gauean, **saiatu** zazpi-zortzi ordu lo egiten. **Hobe duzu** lasai egotea, urduri egotea baino.*
 
-## Waxtaan bu gàtt: ci seet bu lekk
+## Waxtaan bu gàtt: ci kër doktooru lekk
 
 > *— Olatz, gehiegi pisatzen duzu eta tentsioa altu daukazu. Aldatu egin behar duzu.*
 >
@@ -161,14 +161,14 @@ Boole ay kàddu: benn digal + benn tere + benn leeral.
 >
 > *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
-## Tere yu ci kayit
+## Tere yu ci pankart
 
-Kàddu yu faral yu nga gis ci bar, parkk, bus:
+Kàddu yu bare yu nga gis ci bar, parkk, bus:
 
-- *EZ ERRE* — Bul tox
+- *EZ ERRE* — Bul tux
 - *EZ UKITU* — Bul laal
 - *ARRETA: ZAKURRA. EZ SARTU* — Moytul: xaj. Bul dugg.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Bul dox ci digg mbedd mi.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Ngir Yàlla, buleen am coow.
 
-> **Kàddu ci aada:** ci dëkk yu Bask yu bare, kayit yu mbooloo **ñaari làkk** lañu walla euskera rekk. Xam tere yu gëna faral (*ez sartu, ez ukitu, ez erre, ez aparkatu*) di la dimbali nga dox sa bopp. Egzersis bu baax la: boo doxantee ci dëkk bu euskaldun, jéemal jàng bépp kayit balaa nga seet espàñool.
+> **Kàddu ci aada:** ci dëkk yu Bask yu bare, pankart yu mbooloo **ñaari làkk** lañu walla euskera rekk. Xam tere yu gën a bare (*ez sartu, ez ukitu, ez erre, ez aparkatu*) di la dimbali nga dox sa bopp. Egzersis bu baax la: boo doxantee ci dëkk bu euskaldun, jéemal jàng bépp pankart balaa nga seet espàñool.

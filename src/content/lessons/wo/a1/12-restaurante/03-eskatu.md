@@ -20,23 +20,23 @@ exercises:
   - Entsalada bat hartzen
   - Hasteko, entsaladarik
   answer: 0
-  explanation: '*Hasteko* (ngir tambali) + *entsalada hartuko dut* (dinaa jël salaad). Dogu bu faral.'
+  explanation: '*Hasteko* (ngir tàmbali) + *entsalada hartuko dut* (dinaa jël salaad). Anam bu bare.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: "\"Ci man, jën\" dees na ko wax…"
+  prompt: "\"Ngir man, jën\" dees na ko wax…"
   options:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
     - "Ni arraina dut"
   answer: 0
-  explanation: "*Niretzat* — \"ci man\" (ki ñuy jagleel). Kàddu bu yomb la bu ñuy laaj ci taabal bu ñu bokk."
+  explanation: "*Niretzat* — \"ngir man\" (ki ñuy jagleel). Kàddu bu yomb la bu ñuy laaj ci taabal bu ñu bokk."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Ngir laaj "yow nag?" ci sa moroom = Eta ___?
   answers:
   - zuretzat
-  explanation: '*Zuretzat* — "ci yow" (zu, yow bu ñu faral a jëfandikoo).'
+  explanation: '*Zuretzat* — "ngir yow" (zu, yow bu ñu faral a jëfandikoo).'
 - id: ex-esk-fb2
   type: fill-in-blank
   prompt: '"Ci plaat bu ñaareel, yàpp" = Bigarrenerako, ___'
@@ -49,22 +49,22 @@ exercises:
     - { eu: "Zer nahi duzu?", es: "Lan nga bëgg?" }
     - { eu: "Zer hartuko duzu?", es: "Lan ngay jël?" }
     - { eu: "Hartuko dut...", es: "Dinaa jël..." }
-    - { eu: "Niretzat...", es: "Ci man..." }
+    - { eu: "Niretzat...", es: "Ngir man..." }
     - { eu: "Eta zuretzat?", es: "Yow nag?" }
-    - { eu: "Hasteko...", es: "Ngir tambali..." }
+    - { eu: "Hasteko...", es: "Ngir tàmbali..." }
     - { eu: "Bigarrenerako...", es: "Ci plaat bu ñaareel..." }
     - { eu: "Postrerako...", es: "Ci deseer..." }
-    - { eu: "Edateko, ardo beltza", es: "Ngir naan, sàngara su xonq" }
-    - { eu: "Nahiago dut...", es: "Gënaa bëgg..." }
+    - { eu: "Edateko, ardo beltza", es: "Ngir naan, biiñ bu xonq" }
+    - { eu: "Nahiago dut...", es: "Gën a bëgg..." }
     - { eu: "Ez dut nahi", es: "Bëgguma" }
-    - { eu: "Ez zait gustatzen", es: "Neexuma" }
+    - { eu: "Ez zait gustatzen", es: "Neexu ma" }
 ---
 
-Njàng bii boole na kàddu yi ngir laaj ci taabal: dogal lehen/bigarren/postrea, wax "ci man" ak wone li nga gëna bëgg.
+Njàng bii boole na kàddu yi ngir laaj ci taabal: dogal lehen/bigarren/postrea, wax "ngir man" ak wone li nga gën a bëgg.
 
 ## Laaj bu serwëer bi
 
-Serwëer bi dina tambali ak benn ci yii:
+Serwëer bi dina tàmbali ak benn ci yii:
 
 - **Zer nahi duzu(e)?** — Lan nga bëgg (ngeen)?
 - **Zer hartuko duzu(e)?** — Lan ngay jël (ngeen)?
@@ -76,7 +76,7 @@ Ngir dogal li nga laaj, am na ñetti kàddu yu am solo:
 
 | Euskera | Wolof |
 |---|---|
-| *Hasteko...* | Ngir tambali... |
+| *Hasteko...* | Ngir tàmbali... |
 | *Bigarrenerako...* | Ci plaat bu ñaareel... |
 | *Postrerako...* | Ci deseer... |
 | *Edateko...* | Ngir naan... |
@@ -85,24 +85,24 @@ Misaal bu mat:
 
 > *Hasteko, entsalada nahi dut. Bigarrenerako, legatza. Postrerako, izozkia. Eta edateko, ardo zuria.*
 >
-> Ngir tambali, salaad. Ci plaat bu ñaareel, merluus. Ci deseer, glaas. Ak ngir naan, sàngara su weex.
+> Ngir tàmbali, salaad. Ci plaat bu ñaareel, merluus. Ci deseer, glaas. Te ngir naan, biiñ bu weex.
 
 ## Ñetti yoon ngir laaj
 
-| Dogu | Misaal | Kañ |
+| Anam | Misaal | Kañ |
 |---|---|---|
 | **... hartuko dut** | *Legatza hartuko dut* | dinaa jël... |
 | **... nahi dut** | *Legatza nahi dut* | bëgg naa... |
-| **Niretzat...** | *Niretzat, legatza* | ci man... |
+| **Niretzat...** | *Niretzat, legatza* | ngir man... |
 
-`Niretzat` am na solo bu benn ki lekk di laaj ngir ñépp: "*Niretzat legatza, eta zuretzat?*" (Ci man, merluus, yow nag?).
+`Niretzat` am na solo bu benn ki lekk di laaj ngir ñépp: "*Niretzat legatza, eta zuretzat?*" (Ngir man, merluus, yow nag?).
 
-## Li nga gëna bëgg
+## Li nga gën a bëgg
 
-- **Nahiago dut...** — Gënaa bëgg...
-   - *Nahiago dut arraina haragia baino.* — Jën laa gëna bëgg yàpp.
+- **Nahiago dut...** — Gën a bëgg...
+   - *Nahiago dut arraina haragia baino.* — Jën laa gën a bëgg yàpp.
 - **Ez dut ... nahi.** — Bëgguma...
-- **Ez zait gustatzen.** — Neexuma.
+- **Ez zait gustatzen.** — Neexu ma.
 - **... gustatzen zait.** — Neex na ma...
 
 ## Waxtaan bu tuuti ci taabal
@@ -125,4 +125,4 @@ Misaal bu mat:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Kàddu ci aada:** ci restoraŋ yu tuuti, lu bare la benn ki lekk di laaj ngir mbootaay mi lépp (*Niretzat legatza eta beretzat haragia* — ci man merluus, ci moom yàpp). Loolu moo tax *niretzat / zuretzat / beretzat* ay baat yu am solo lool lañu, dale bés bu njëkk.
+> **Kàddu ci aada:** ci restoraŋ yu tuuti, lu bare la benn ki lekk di laaj ngir mbootaay mi lépp (*Niretzat legatza eta beretzat haragia* — ngir man merluus, ngir moom yàpp). Loolu moo tax *niretzat / zuretzat / beretzat* ay baat yu am solo lool lañu, dale bés bu njëkk.

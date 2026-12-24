@@ -32,20 +32,20 @@ exercises:
   explanation: '*Pasaportea* = paaspoor bi. *errolda-agiria* mooy lisiitu dëkk, *ordutegia* mooy waxtu yi, *errezeta* mooy ordonàns.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
-  prompt: 'Tànn plaan bu tëgg bu baax ngir wàccu yi:'
+  prompt: 'Tànn plaan bi ñu toftale bu baax ngir wakaas yi:'
   options:
   - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
   - Azkenik hotela, lehenengo maleta, gero ezer ez
   - Atzo hotela erreserbatuko dugu
   - Maleta prestatu nuen bihar
   answer: 0
-  explanation: Jokkoo yu tëgg nga xamoon (*lehenengo, gero, azkenik*) + futir = plaan bu mat. Yeneen yi di jaxase jamono yu mënul (atzo/bihar ak jamono bu jubul).
+  explanation: Jokkooy toftale yi nga xam ba noppi (*lehenengo, gero, azkenik*) + futir = plaan bu mat. Yeneen yi di jaxase jamono yu mënul (atzo/bihar ak jamono bu jubul).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Dinaa duggal mayo bi ci valiis bi = bainujantzia maletan ___ dut.
   answers:
   - sartuko
-  explanation: '*Sartu* (duggal) + -ko = sartuko. Li ko juuy: *atera* (génne) → aterako.'
+  explanation: '*Sartu* (duggal) + -ko = sartuko. Safaanam: *atera* (génne) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Am naa yéene ngir seeti ñetti mize = hiru museo bisitatzeko ___ dut.
@@ -66,9 +66,9 @@ exercises:
   - eu: bainujantzia
     es: mayo bi
   - eu: eguzkitako krema
-    es: kereem bu jant
+    es: kereemu jant
   - eu: kargagailua
-    es: cargaar bi
+    es: sarsëer bi
   - eu: aseguru
     es: asirans bi
   - eu: prestatu
@@ -80,22 +80,22 @@ exercises:
   - eu: bidaia-plana
     es: plaanu tukki
   - eu: helmuga
-    es: barab bu dem
+    es: barab bi ñuy jëm
   - eu: aurrekontua
     es: kontu xaalis
 - id: ex-a2-bi4-mp
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Tànn barab bu dem
+    es: Tànn barab bi ñuy jëm
   - eu: Txartelak erosiko ditugu
     es: Jënd tike
   - eu: Hotela erreserbatuko dugu
-    es: Résërwe barab bu dal
+    es: Résërwe dalukaay
   - eu: Maleta prestatuko dut
     es: Waajal valiis bi
   - eu: Ez ahaztu kargagailua!
-    es: Bul fàtte cargaar bi!
+    es: Bul fàtte sarsëer bi!
   - eu: Aurrekontua zenbatekoa da?
     es: Tëral kontu xaalis
 ---
@@ -112,7 +112,7 @@ Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàn
 >
 > ***Zenbat gastatuko dugu**? Aurrekontua!* — Ñaata lanuy fay? Kontu xaalis!
 
-## Tëgg bi ci plaan bi (jokkoo + futir)
+## Toftale bi ci plaan bi (jokkoo + futir)
 
 > ***Lehenengo** helmuga aukeratuko dugu, **gero** txartelak erosiko ditugu, **ondoren** hotela erreserbatuko dugu eta **azkenik** maleta prestatuko dut… bidaia bezperan, beti bezala.* 😄
 
@@ -124,12 +124,12 @@ Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàn
 | Kayit yi | *agiriak* |
 | Paaspoor / kàrtu nasyonaal | *pasaportea / NANa* |
 | Mayo bi | *bainujantzia* |
-| Kereem bu jant | *eguzkitako krema* |
-| Cargaar bi | *kargagailua* |
+| Kereemu jant | *eguzkitako krema* |
+| Sarsëer bi | *kargagailua* |
 | Asirans (bu tukki) | *(bidaia-)asegurua* |
-| Parasol bi | *aterkia* |
+| Parapli bi | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Dinaa duggal mayo bi ak kereem bu jant… ak parasol itam. Jóge naa Euskal Herria: **su fekkee**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Dinaa duggal mayo bi ak kereemu jant… ak parapli bi itam. Jóge naa Euskal Herria: **su fekkee**.
 
 *Badaezpada* = su fekkee. Baat bu dund ci réew bi.
 
@@ -139,7 +139,7 @@ Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàn
 >
 > *Ez dut ezer **ahaztuko**… espero!* — Duma fàtte dara… yaakaar naa!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Dinga jël cargaar bi? At ma weesu fàtte nga ko. (Tëkk: pase (passé) ak futir ci benn kàddu, niwoo A2 ubbi na.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Dinga jël sarsëer bi? At ma weesu fàtte nga ko. (Tëkk: pase (passé) ak futir ci benn kàddu, niwoo A2 ubbiku na.)
 
 ## Waxtaan: plaan bu bés yu tàllaliku
 

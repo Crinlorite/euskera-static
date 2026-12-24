@@ -17,7 +17,7 @@ exercises:
   options:
   - Konferaas
   - Waxtaanu liggéey
-  - Wootu telefon
+  - Wooteb telefon
   - Ràndewu doktoor
   answer: 1
   explanation: '*Elkarrizketa* = waxtaan. *Lan-elkarrizketa* = waxtaanu liggéey.'
@@ -30,13 +30,13 @@ exercises:
   - Kilifa
   - Liggéeykat
   answer: 1
-  explanation: '*Soldata* = peyoor. *Lansari* mooy baat bu benn, bu yaru.'
+  explanation: '*Soldata* = peyoor. *Lansari* mooy baat bu bokk maanaa ak moom, bu gën a ofisel.'
 - id: ex-a2-bz2-fb1
   type: fill-in-blank
-  prompt: Liggéey bu digg-bés = ___ erdiko lana daukat.
+  prompt: Liggéey bu genn-wàllu bés = ___ erdiko lana daukat.
   answers:
   - Lanaldi
-  explanation: '*Lanaldia* = bésu liggéey. *Lanaldi erdiko lana* = liggéey bu digg-bés.'
+  explanation: '*Lanaldia* = bésu liggéey. *Lanaldi erdiko lana* = liggéey bu genn-wàllu bés.'
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
@@ -45,7 +45,7 @@ exercises:
     - { eu: "soldata / lansaria", es: "peyoor" }
     - { eu: "lanaldia", es: "bésu liggéey" }
     - { eu: "lanaldi osoa", es: "bés bu mat" }
-    - { eu: "lanaldi erdia", es: "digg-bés" }
+    - { eu: "lanaldi erdia", es: "genn-wàllu bés" }
     - { eu: "lankidea", es: "moroomu liggéey" }
     - { eu: "nagusia", es: "kilifa" }
     - { eu: "langilea", es: "liggéeykat" }
@@ -79,11 +79,11 @@ A2 ubbi na la àdduna bu **liggéey**, gannaaw "ndongo laa / jàngalekat laa". L
 - Xeetu liggéey ak bésu liggéey.
 - Waxtaanu liggéey.
 - Kurikulum ak esperiyaas.
-- **Mël liggéey** bi nga am walla bi nga bëgg.
+- **Melal liggéey** bi nga am walla bi nga bëgg.
 
 ## Metiye — seetati bu yaatu
 
-A1 jàppoon na yu xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci A2 yokk nga:
+A1 jàppoon na yi ñu gën a xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci A2 dinga ci yokk:
 
 | Wolof | Euskera |
 |---|---|
@@ -96,16 +96,16 @@ A1 jàppoon na yu xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci A2 yokk ng
 | Noteer | *notarioa* |
 | Boroom sosete | *enpresari* |
 | Komersaaŋ | *merkataria* |
-| Kondiktëer | *gidaria* |
+| Sofëer | *gidaria* |
 | Pompiyee | *suhiltzailea* |
 | Fongsiyoneer | *funtzionarioa* |
-| Ndimbal | *laguntzailea* |
+| Dimbalikat | *laguntzailea* |
 | Jaaykat | *saltzailea* |
 | Tabaxkat | *igeltseroa* |
 | Plombiyee | *iturgina* |
 | Elektrisiyeŋ | *elektrikaria* |
 
-> **Xel:** metiye yu bare jeex nañu ci **-le**, **-tzaile** walla **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Ay **sufiks** (suffixe) yu jur baat yu bare lañu.
+> **Pexe:** metiye yu bare jeex nañu ci **-le**, **-tzaile** walla **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Ay **sufiks** (suffixe) yu jur baat yu bare lañu.
 
 ## Sufiks -**dun** ("ku am")
 
@@ -114,28 +114,28 @@ Fàttalikul sufiks bii ci A1 — jur na metiye:
 | Wolof | Euskera |
 |---|---|
 | Ku wax euskera | *euskalduna* |
-| Campiyoŋ (ku am txapela) | *txapelduna* |
-| Kondiktëer kamiooŋ | *kamioiduna* |
+| Sàmpiyoŋ (ku am txapela) | *txapelduna* |
+| Sofëeru kamiyoŋ | *kamioiduna* |
 
 ## Wax sa liggéey
 
 | Wolof | Euskera |
 |---|---|
-| Lan nga liggéey? | *Zertan egiten duzu lan?* |
-| Biro laa liggéey | *Bulego batean lan egiten dut* |
-| Sama bopp laa liggéey | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Lan ngay liggéey? | *Zertan egiten duzu lan?* |
+| Ci biro laay liggéeye | *Bulego batean lan egiten dut* |
+| Sama bopp laay liggéeyal | *Autonomoa naiz* / *Autoenplegatua naiz* |
 | Amuma liggéey | *Langabezian nago* |
-| Maa ngi ci kongé | *Bajan nago* |
+| Maa ngi ci kongé feebar | *Bajan nago* |
 | Am naa kontra bu amul àpp | *Kontratu mugagabea daukat* |
-| Am naa kontra bu diir | *Kontratu mugatua daukat* |
-| Ci ay tuur laa liggéey | *Txandaka egiten dut lan* |
+| Am naa kontra bu am àpp | *Kontratu mugatua daukat* |
+| Ci ay tuur laay liggéeye | *Txandaka egiten dut lan* |
 
 ## Bésu liggéey ak waxtu
 
 | Wolof | Euskera |
 |---|---|
 | Bés bu mat | *Lanaldi osoa* |
-| Digg-bés | *Lanaldi erdia* |
+| Genn-wàllu bés | *Lanaldi erdia* |
 | Waxtu bu yokk | *Aparteko ordua* |
 | Liggéey ci 9 ba 5 | *Bederatzietatik bostetara lan egin* |
 | Tuuru suba / ngoon / guddi | *Goizeko / arratsaldeko / gaueko txanda* |
@@ -148,7 +148,7 @@ Jéego yu yoon ak kos:
 
 | Wolof | Euskera |
 |---|---|
-| Yéené liggéey | *lan-eskaintza* |
+| Yëgley liggéey | *lan-eskaintza* |
 | Kurikulum / CV | *curriculuma* |
 | Bataaxalu wonal | *aurkezpen-gutuna* |
 | Waxtaanu liggéey | *lan-elkarrizketa* |
@@ -158,36 +158,36 @@ Jéego yu yoon ak kos:
 | Mën-mën | *trebetasunak* |
 | Jàng yi | *ikasketak* |
 
-## Kàddu yu yoon ci waxtaan
+## Kàddu yi ñu faral di wax ci waxtaan
 
 | Wolof | Euskera |
 |---|---|
 | Wax ma lenn ci yow | *Konta iezadazu zerbait zuri buruz* |
 | Lutax nga bëgg palaas bii? | *Zergatik nahi duzu lanpostu hau?* |
 | Ban esperiyaas nga am? | *Zer esperientzia daukazu?* |
-| Wax naa euskera, espàñool ak angale | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
+| Damay wax euskera, espàñool ak angale | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
 | Mën naa dale ci suweŋ | *Ekainetik aurrera nago eskuragarri* |
 | Ban peyoor nga bëgg? | *Zer **soldata** nahi duzu?* |
 
 ## Kàddu yu aju ak -**(e)n**
 
-Ngir mël sa liggéey ci anam bu gëna xóot, jëfandikoo **kàddu bu aju** (relative):
+Ngir melal sa liggéey ci anam bu gën a xóot, jëfandikoo **kàddu bu aju** (relative):
 
-> **jëf** (verbe) **bu ñu konjuge + -(e)n + tur** (nom)
+> **jëf** (verbe) **ju ñu konjuge + -(e)n + tur** (nom)
 
 | Wolof | Euskera |
 |---|---|
 | Liggéey bi ma am | *Daukadan lana* |
-| Sosete bi ma liggéey | *Lan egiten dudan enpresa* |
-| Moróom yu ma xam | *Ezagutzen ditudan lankideak* |
-| Peyoor bi ma jot | *Jasotzen dudan soldata* |
+| Sosete bi may liggéeye | *Lan egiten dudan enpresa* |
+| Moroomi liggéey yi ma xam | *Ezagutzen ditudan lankideak* |
+| Peyoor bi may jot | *Jasotzen dudan soldata* |
 | Kurs bi ma def | *Egin nuen ikastaroa* |
 
 > **Naka lañu ko tabax:** jëf ci prezan walla pase + sufiks **-(e)n** + tur.
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (bu jeexee ci -n, bul yokk dara).
 
-> Jumtukaay bu am solo la ci A2. Feeñ na ci unites 5 ci anam yu bare: ci waxtaan bi (*duzun esperientzia*) ak ci wonal (*ezagutzen dudan jendea*). Ci B1 dees na ko xóot.
+> Jumtukaay bu am solo la ci A2. Feeñ na ci unites 5 ci anam yu bare: ci waxtaan bi (*duzun esperientzia*) ak ci wonal (*ezagutzen dudan jendea*). Ci B1 dees na ko xóotal.
 
 ## Waxtaan bu gàtt: lan-elkarrizketa
 
@@ -199,8 +199,8 @@ Ngir mël sa liggéey ci anam bu gëna xóot, jëfandikoo **kàddu bu aju** (rel
 >
 > *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
 
-## Kàddu bu gàtt: mël liggéey
+## Mbind mu gàtt: melal liggéey
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **Kàddu ci aada:** ci Euskal Herria, yéené liggéey bu reew yu bare (Osakidetza, Eusko Jaurlaritza, mëri) dañuy jox tomb ci xam-xam bu euskera ak sistem bu **"profil"** (PL1, PL2, PL3, PL4). Jàng euskera du aada rekk: ci palaas yu reew yu bare, am nga njariñ.
+> **Kàddu ci aada:** ci Euskal Herria, yëgley liggéeyu nguur yu bare (Osakidetza, Eusko Jaurlaritza, mëri) dañuy jox tomb ci xam-xam bu euskera ak sistem bu **"profil"** (PL1, PL2, PL3, PL4). Jàng euskera du aada rekk: ci palaasi nguur yu bare, am nga njariñ.

@@ -63,13 +63,13 @@ exercises:
     - { eu: "Ezin daiteke jakin", es: "Mëneesul ko xam" }
 ---
 
-Ngir wax "mën naa / mën na / mën nanu" ci euskera, am nga ñaari yoon: benn **bu yéeme** (ahalera ak jëf ju taxaw bu wuute) ak benn **bu ñàkkar** (*ahal* ak jëf ju taxaw bu njëkk). Ci A2, baax na nga xam ñaar yi.
+Ngir wax "mën naa / mën na / mën nanu" ci euskera, am nga ñaari yoon: benn **bu ofisel** (ahalera ak jëf ju taxaw bu wuute) ak benn **bu ñàkkar** (*ahal* ak jëf ju taxaw bu ñu miin). Ci A2, baax na nga xam ñaar yi.
 
 Ngir "mënut" itam, am na baat bu bopp: **ezin**.
 
 ## Tànneef 1: anam bu ñàkkar — *ahal*
 
-Bi gëna yomb, te bi nga gëna dég:
+Bi gën a yomb, te bi nga gën a dégg:
 
 > **partizipioa + ahal + jëf ju taxaw (auxiliaire)**
 
@@ -84,7 +84,7 @@ Bi gëna yomb, te bi nga gëna dég:
 
 ## Tànneef 2: ahalera bu "dëgg" — *dezaket / naiteke*
 
-Mooy anam bu mën bu dëgg, ak jëf ju taxaw bu boppam. Am na ñaari xët, bu jëf (verbe) bi am obje (objet) walla amul.
+Mooy anam bu mën bu dëgg, ak jëf ju taxaw bu boppam. Am na ñaari xeet, bu jëf (verbe) bi am obje (objet) walla amul.
 
 ### Jëf yu am obje (NOR-NORK): *dezaket*
 
@@ -114,16 +114,16 @@ Mooy anam bu mën bu dëgg, ak jëf ju taxaw bu boppam. Am na ñaari xët, bu j�
 >
 > *Joan zaitezke?* — Mën nga dem?
 >
-> *Hori egia izan daiteke.* — Loolu mën na dëgg.
+> *Hori egia izan daiteke.* — Loolu mën na nekk dëgg.
 
 ## Kàddu ak jëf ju taxaw bu mën
 
 | Xeet | Mbind | Misaal |
 |---|---|---|
-| Am obje | partisip (participe) (ñàkk muj bu faral) + *dezaket* ak yeneen | *Liburua **irakur dezakezu*** (mën nga jàng téere bi) |
-| Amul obje | partisip (amul muj bu njëkk) + *naiteke* ak yeneen | *Etor **zaitezke**?* (mën nga ñëw?) |
+| Am obje | partisip (participe) (ñàkk muj bu ñu miin) + *dezaket* ak yeneen | *Liburua **irakur dezakezu*** (mën nga jàng téere bi) |
+| Amul obje | partisip (ñàkk muj bu ñu miin) + *naiteke* ak yeneen | *Etor **zaitezke**?* (mën nga ñëw?) |
 
-> **Reen bu jëf bi:** ci ahalera, partisip bi "dogu" na (mooy reen bi walla *aditzoina*): muj bu *-i* daanu (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) te *-tu / -du* itam (*ulertu → uler*, *hartu → har*, *saldu → sal*); yu jeex ci *-n* soppeekuñu (*jan → jan*, *egin → egin*). Màndarga bu yéeme la.
+> **Reen bu jëf bi:** ci ahalera, partisip bi "dogu" na (mooy reen bi walla *aditzoina*): muj bu *-i* daanu (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) te *-tu / -du* itam (*ulertu → uler*, *hartu → har*, *saldu → sal*); yu jeex ci *-n* soppeekuñu (*jan → jan*, *egin → egin*). Màndarga bu ofisel la.
 
 ## *Ezin* — mënut
 
@@ -156,8 +156,8 @@ Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
 
 ## Anam ak jëf ju taxaw: ñetti anam yu "mën nga ko def"
 
-1. **Bu ñàkkar:** *Egin ahal duzu.* — Bi gëna dëppoo ak wax.
-2. **Ak jëf ju taxaw bu mën:** *Egin dezakezu.* — Gëna yéeme walla ci mbind.
+1. **Bu ñàkkar:** *Egin ahal duzu.* — Bi gën a dëppoo ak wax.
+2. **Ak jëf ju taxaw bu mën:** *Egin dezakezu.* — Gën a ofisel walla ci mbind.
 3. **Negasooŋ ak ezin:** *Ezin duzu egin.* — Ngir "mënoo ko def".
 
 Ñett yi di dëkkandoo. Ci A2, nga wax ñaar yi njëkk, te xam leen yépp.
@@ -174,7 +174,7 @@ Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
 
 - *Lagunduko didazu, mesedez?* — Dinga ma dimbali, ngir Yàlla? (ngir laaj ndimbal dees na jëfandikoo futir, du *ahal*)
 - *Bihar ezin naiz etorri.* — Ëllëg mënuma ñëw.
-- *Hau uler dezaket.* — Mën naa dég lii.
+- *Hau uler dezaket.* — Mën naa dégg lii.
 - *Ezin duzu hori egin.* — Mënoo def loolu.
 - *Goazen lasai, denbora dugu eta.* — Ayca ñu dem ci dal, ndax am nanu waxtu.
 - *Etxea bihar eros daiteke.* — Kër gi, mën nañu ko jënd ëllëg.
@@ -187,4 +187,4 @@ Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Kàddu ci njàng:** ci A2, li gëna jariñ mooy xam *ezin dut* / *ezin naiz etorri* ngir "mënuma" ak *ahal duzu?* ngir laaj. Melo yu ahalera (*dezaket, naiteke*) dinga leen di boole bu nga jàng. Unites B1 moo leen di xóot.
+> **Kàddu ci njàng:** ci A2, li gën a jariñ mooy xam *ezin dut* / *ezin naiz etorri* ngir "mënuma" ak *ahal duzu?* ngir laaj. Melo yu ahalera (*dezaket, naiteke*) dinga leen di boole bu nga jàng. Unites B1 moo leen di xóot.

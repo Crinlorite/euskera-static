@@ -26,12 +26,12 @@ exercises:
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" maanaam mooy…'
   options:
-  - Damay def sport ñett waxtu ci ayubés
-  - Damay def ñett sport
-  - Damay def sport ñett yoon ci ayubés
-  - Ñett ayubés di def sport
+  - Damay def sport ñetti waxtu ci ayubés
+  - Damay def ñetti sport
+  - Damay def sport ñetti yoon ci ayubés
+  - Ñetti ayubés di def sport
   answer: 2
-  explanation: '*X aldiz* mooy X yoon. *Astean hiru aldiz* mooy ñett yoon ci ayubés.'
+  explanation: '*X aldiz* mooy X yoon. *Astean hiru aldiz* mooy ñetti yoon ci ayubés.'
 - id: ex-a2-eg3-fb1
   type: fill-in-blank
   prompt: Soppeeku klima = klima ___ .
@@ -50,7 +50,7 @@ exercises:
   - eu: ondo lo egin
     es: nelaw bu baax
   - eu: erre
-    es: tox
+    es: tux
   - eu: alkohola edan
     es: naan alkool
   - eu: dieta orekatua
@@ -98,7 +98,7 @@ exercises:
     es: diw
 ---
 
-Wax **anu dundu** ak **mbiru àll** mooy xaaj bu faral ci A2: kos bu bees dafay bokk ak kàddu yu war ak digal (*behar dugu*, *komeni da*, *garrantzitsua da*) yi nga xam ba A1.
+Wax **anu dundu** ak **mbiru àll** mooy xaaj bu bare ci A2: kos bu bees dafay bokk ak kàddu yu war ak digal (*behar dugu*, *komeni da*, *garrantzitsua da*) yi nga xam ba A1.
 
 ## Jikko yu wér
 
@@ -111,14 +111,14 @@ Wax **anu dundu** ak **mbiru àll** mooy xaaj bu faral ci A2: kos bu bees dafay 
 | Lekk meeñ ak lujum | *fruta eta barazkiak jan* |
 | Naan ndox | *ura edan* |
 | Nelaw bu baax | *ondo lo egin* |
-| Tox | *erre* |
+| Tux | *erre* |
 | Naan alkool | *alkohola edan* |
 | Bul ëppal xorom | *gatzaz ez abusatu* |
 
-> Kàddu yu faral:
+> Kàddu yu bare:
 >
-> - *Kirola egiten dut astean hiru aldiz.* — Damay def sport ñett yoon ci ayubés.
-> - *Erretzeari utzi diot.* — Bàyyi naa tox.
+> - *Kirola egiten dut astean hiru aldiz.* — Damay def sport ñetti yoon ci ayubés.
+> - *Erretzeari utzi diot.* — Bàyyi naa tux.
 > - *Ez dut alkoholik edaten astegunetan.* — Duma naan alkool ci bés yu liggéey.
 
 ## Ñaata yoon: *X aldiz*
@@ -128,18 +128,18 @@ Ngir wax "X yoon" nga jëfandikoo kàddu **lim + aldiz**:
 | Wolof | Euskera |
 |---|---|
 | Benn yoon ci bés | *Egunean behin* |
-| Ñaar yoon ci ayubés | *Astean bi aldiz* / *birritan* |
-| Ñett yoon ci weer | *Hilean hiru aldiz* |
+| Ñaari yoon ci ayubés | *Astean bi aldiz* / *birritan* |
+| Ñetti yoon ci weer | *Hilean hiru aldiz* |
 | Yu bare | *Askotan* |
 | Yenn saa | *Batzuetan* |
 | Lu tuuti | *Gutxitan* |
 | Mukk | *Inoiz ez* |
 
-## Environmaa — *ingurumena*
+## Mbiru àll — *ingurumena*
 
 | Wolof | Euskera |
 |---|---|
-| Environmaa | *ingurumena* |
+| Mbiru àll | *ingurumena* |
 | Natura | *natura* |
 | Polusiooŋ | *kutsadura* |
 | Mbalit | *zaborra* |
@@ -152,7 +152,7 @@ Ngir wax "X yoon" nga jëfandikoo kàddu **lim + aldiz**:
 
 ## Konteneer yi
 
-| Melo bu faral | Euskera | Ngir lan |
+| Melo bu bare | Euskera | Ngir lan |
 |---|---|---|
 | Baxa | *edukiontzi urdina* | papera / këyit |
 | Mboq | *edukiontzi horia* | plastikoa / plastik |
@@ -167,7 +167,7 @@ Ngir wax "X yoon" nga jëfandikoo kàddu **lim + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* — Soxla na wàññi polusiooŋ.
 - *Ez dut uste plastikoa ona denik.* — Gëmuma ne plastik baax na.
 
-> Melokaan yii (*-tzea + melokaan + da*) mooy kàddu bu A2 ngir "am na solo / baax na / soxla na def X". Dinanu leen jàng bu baax ci unites 4.
+> Anam yii (*-tzea + melokaan + da*) mooy kàddu bu A2 ngir "am na solo / baax na / soxla na def X". Dinanu leen jàng bu baax ci unites 4.
 
 ## Dundu ci gox
 
@@ -187,4 +187,4 @@ Ngir wax "X yoon" nga jëfandikoo kàddu **lim + aldiz**:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Kàddu ci aada:** *auzo-elkarteak* (mbootaay yu dëkkandoo) benn pàcc bu am solo lañu ci dundu ak nit, ci dëkk yu bare ci Euskal Herria. Dañuy def fët, atólye euskera, génn tund, ak kampaañ mbiru àll. Bokk mooy benn ci yoon yu gëna baax ngir jëfandikoo làkk wi ci dundu bu dëgg.
+> **Kàddu ci aada:** *auzo-elkarteak* (mbootaay yu dëkkandoo) benn pàcc bu am solo lañu ci dundu ak nit, ci dëkk yu bare ci Euskal Herria. Dañuy def fët, atólye euskera, génn tund, ak kampaañ mbiru àll. Bokk mooy benn ci yoon yu gën a baax ngir jëfandikoo làkk wi ci dundu bu dëgg.

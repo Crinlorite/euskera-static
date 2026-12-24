@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-ir1-mc1
   type: multiple-choice
-  prompt: Ban melokaan la "izan" ci pase ngir "ni" (man)?
+  prompt: Ban anam la "izan" ci pase ngir "ni" (man)?
   options:
   - nintzen
   - naiz
@@ -30,10 +30,10 @@ exercises:
   - Démb nekkoon naa ci Bilbao
   - Nekk naa ci Bilbao
   answer: 2
-  explanation: 'Atzo = démb. Egon nintzen = nekkoon naa fi. Pase bu jeex: jëf bu dëgg te jeex.'
+  explanation: 'Atzo = démb. Egon nintzen = toogoon naa fa. Pase bu jeex: jëf bu dëgg te jeex.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
-  prompt: Am na ñaar at dëkkandoo lanu nekkoon = Duela bi urte bizilagunak ___ .
+  prompt: Am na ñaari at dëkkandoo lanu nekkoon = Duela bi urte bizilagunak ___ .
   answers:
   - ginen
   explanation: Pase bu "izan" ngir "gu" (nun) = *ginen*.
@@ -42,7 +42,7 @@ exercises:
   prompt: Guddig démb nekkoon nanu ci sinemaa = Bart zinean egon ___ .
   answers:
   - ginen
-  explanation: '*Egon ginen* mooy nekkoon nanu fi.'
+  explanation: '*Egon ginen* mooy toogoon nanu fa.'
 - id: ex-a2-ir1-fc
   type: flashcards
   cards:
@@ -59,11 +59,11 @@ exercises:
   - eu: ziren
     es: nekkoon nañu
   - eu: nengoen
-    es: fi nekkoon naa (dajee, egon)
+    es: fi nekkoon naa (sintetik, egon)
   - eu: zegoen
-    es: fi nekkoon na (dajee)
+    es: fi nekkoon na (sintetik)
   - eu: zeuden
-    es: fi nekkoon nañu (dajee)
+    es: fi nekkoon nañu (sintetik)
   - eu: atzo
     es: démb
   - eu: bart
@@ -71,7 +71,7 @@ exercises:
   - eu: joan den astean
     es: ayubés bu weesu
   - eu: duela bi urte
-    es: am na ñaar at
+    es: am na ñaari at
   - eu: orduan
     es: booba
 - id: ex-a2-ir1-mp
@@ -84,7 +84,7 @@ exercises:
   - eu: Ikasleak ginen
     es: Ndongo lanu nekkoon
   - eu: Bart pozik nengoen
-    es: Guddig démb kontaan nekkoon naa
+    es: Guddig démb dama kontaanoon
   - eu: Zergatik zineten han?
     es: Lutax ngeen fa nekkoon?
   - eu: Duela urtebete
@@ -106,11 +106,11 @@ Njàng bii njëkk dafay jëm ci jëf (verbe) yu NOR: **izan** ak **egon** ci pas
 | zuek | **zineten** | nekkoon ngeen |
 | haiek | **ziren** | nekkoon nañu |
 
-> Xel: **n** bu muj gi feeñ na ci bépp melokaan (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Mooy màndarga bu pase ci euskera.
+> Pexe: **n** bu mujj bi feeñ na ci bépp anam (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Mooy màndarga bu pase ci euskera.
 
-## Pase bu *egon* (nekk: fu walla taxawaay) — bu dajee (synthétique)
+## Pase bu *egon* (nekk: fu walla taxawaay) — bu sintetik (synthétique)
 
-*Egon* am na melokaan yu dajee ci pase, yu tollu ak prezan *nago/zaude/dago...*:
+*Egon* am na anam yu sintetik ci pase, yu tollu ak prezan *nago/zaude/dago...*:
 
 | Wuutu-tur | Pase | Wolof |
 |---|---|---|
@@ -125,35 +125,35 @@ Njàng bii njëkk dafay jëm ci jëf (verbe) yu NOR: **izan** ak **egon** ci pas
 
 ## Wuute: *izan* ci pase ak *egon* ci pase
 
-Ni ci prezan, ci pase itam nga wéer wuute gi. Wolof dafay wax "nekk" ci ñaar yi; ci euskera dañu féetee:
+Ni ci prezan, ci pase itam dangay sàmm wuute gi. Wolof dafay wax "nekk" ci ñaar yi; ci euskera dañu leen di xàjjale:
 
 - **Melokaan / kan la** → *izan*: *Egoitz medikua zen* (Egoitz doktoor la nekkoon).
-- **Taxawaay bu léegi / fu** → *egon*: *Egoitz pozik zegoen* (Egoitz kontaan la nekkoon) / *Egoitz Bilbon zegoen* (Egoitz ci Bilbao la nekkoon).
+- **Taxawaay bu léegi / fu** → *egon*: *Egoitz pozik zegoen* (Egoitz dafa kontaanoon) / *Egoitz Bilbon zegoen* (Egoitz ci Bilbao la nekkoon).
 
-## Firndeer yu pase bu jeex
+## Màndarga yu pase bu jeex
 
-Ngir kàddu gi jolli ni pase bu jeex, euskera dafay jëfandikoo firndeer yu jamono:
+Ngir kàddu gi mel ni pase bu jeex, euskera dafay jëfandikoo màndarga yu jamono:
 
 | Wolof | Euskera |
 |---|---|
 | Démb | *Atzo* |
 | Guddig démb | *Bart* |
-| Démb bu njëkk | *Herenegun* |
+| Bërki-démb | *Herenegun* |
 | Ayubés bu weesu | *Joan den astean* / *Aurreko astean* |
 | Weer wu weesu | *Joan den hilean* |
 | At mu weesu | *Joan den urtean* / *Iaz* |
-| Am na ñaar at | *Duela bi urte* |
+| Am na ñaari at | *Duela bi urte* |
 | Yàgg na | *Aspaldian* / *Duela urte asko* |
 | Booba | *Orduan* |
 | Ci 2010 | *2010ean* |
 
-## Melokaan yu faral
+## Modeel yu bare
 
 > *Atzo ni etxean **nintzen** goiz osoan.* — Démb nekkoon naa ci kër suba bépp.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — At mu weesu Garazi ci Faraas la nekkoon.
 >
-> *Duela hamar urte ikaskideak **ginen**.* — Am na fukk at moroomu ekol lanu nekkoon.
+> *Duela hamar urte ikaskideak **ginen**.* — Am na fukki at moroomu ekol lanu nekkoon.
 >
 > *Bart kalean jende asko **zegoen**.* — Guddig démb nit ñu bare nekkoon nañu ci mbedd.
 >
@@ -163,14 +163,14 @@ Ngir kàddu gi jolli ni pase bu jeex, euskera dafay jëfandikoo firndeer yu jamo
 
 Ni ci prezan: **ez** balaa jëf bi.
 
-> *Atzo ez nintzen lanean egon.* — Démb nekkoonuma ci liggéey.
+> *Atzo ez nintzen lanean egon.* — Démb nekkuma woon ci liggéey.
 >
-> *Ainara ez zegoen pozik orduan.* — Ainara kontaanul nekkoon na booba.
+> *Ainara ez zegoen pozik orduan.* — Booba Ainara kontaanul woon.
 >
-> *Gu ez ginen ikaskideak.* — Nun duñu nekkoon moroomu ekol.
+> *Gu ez ginen ikaskideak.* — Nun dunu woon ay moroomu ekol.
 
 ## Mbind bu gàtt
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **Kàddu:** ci mbind mii *zen* (nekkoon na, kan la), *zegoen* (nekkoon na, fu) ak yeneen melokaan yu nuy gis ci njàng yu ci topp dañu fay bokk. Loolu mooy xol bu unites 2: boole melokaan yu pase ngir nettali.
+> **Kàddu:** ci mbind mii *zen* (nekkoon na, kan la), *zegoen* (nekkoon na, fu) ak yeneen anam yu nuy gis ci njàng yu ci topp dañu fay bokk. Loolu mooy xol bu unites 2: boole anam yu pase ngir nettali.

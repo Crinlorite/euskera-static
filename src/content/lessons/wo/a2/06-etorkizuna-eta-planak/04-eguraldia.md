@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Euria ari du" maanaam mooy…'
   options:
-  - Taw na
+  - Mu ngiy taw
   - Dina taw
   - Démb taw na
   - Taw bi jeex na
   answer: 0
-  explanation: '*Ari du* ak jawwu = léegi la: euria ari du (taw na), elurra ari du (nees mi ngay taw).'
+  explanation: '*Ari du* ak jawwu = léegi la: euria ari du (mu ngiy taw), elurra ari du (nees mi ngay taw).'
 - id: ex-a2-et4-mc2
   type: multiple-choice
   prompt: 'Xibaar bi wax na: "Bihar eguzkia aterako da". Lan lay xaar ëllëg?'
@@ -30,7 +30,7 @@ exercises:
   - Jant
   - Lay
   answer: 2
-  explanation: '*Eguzkia atera* = jant bi génn; ci futir, *aterako da* — ëllëg am na jant.'
+  explanation: '*Eguzkia atera* = jant bi génn; ci futir, *aterako da* — ëllëg dina am jant.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
   prompt: Naka nga laaj tàmperatiir?
@@ -74,7 +74,7 @@ exercises:
   - eu: eguzkitsu
     es: am na jant
   - eu: euritsu
-    es: taw na
+    es: bu bare taw
   - eu: beroa
     es: tàng
   - eu: hotza
@@ -91,7 +91,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Euria ari du
-    es: Taw na (léegi)
+    es: Mu ngiy taw (léegi)
   - eu: Euria egingo du
     es: Dina taw (xibaar)
   - eu: Eguzkia aterako da
@@ -104,9 +104,9 @@ exercises:
     es: Niir na
 ---
 
-Ci réew bu mën am jant, taw, te jant dellu ci suba bu benn, **wax jawwu mooy po bu réew**. Njariñ ñaar: kos bu *eguraldia* mooy bérab bu gëna baax ngir jëfandikoo sa futir bu bees, ndax xibaar bi dees na ko wax saa su ne ci *geroaldia*.
+Ci réew bu mën am jant, taw, te jant dellu ci benn suba, **wax jawwu mooy po bu réew**. Njariñ ñaar: kos bu *eguraldia* mooy bérab bu gën a baax ngir jëfandikoo sa futir bu bees, ndax xibaar bi dees na ko wax saa su ne ci *geroaldia*.
 
-## Kos bu njëkk
+## Kos bu ñu miin
 
 | Wolof | Euskera |
 |---|---|
@@ -122,11 +122,11 @@ Ci réew bu mën am jant, taw, te jant dellu ci suba bu benn, **wax jawwu mooy p
 | Degere yi | *graduak* |
 | Xibaaru jawwu | *iragarpena* |
 
-## Ñett anam yi doxal lépp
+## Ñetti anam yi doxal lépp
 
 | Jamono | Anam | Misaal |
 |---|---|---|
-| **Léegi** | mbir + ***ari du*** | *Euria **ari du**.* — Taw na. |
+| **Léegi** | mbir + ***ari du*** | *Euria **ari du**.* — Mu ngiy taw. |
 | **Ci yoon / téy** | mbir + ***egiten du*** | *Hotz handia **egiten du**.* — Sedd na lool. |
 | **Xibaar (futir)** | mbir + ***egingo du*** | *Bihar euria **egingo du**.* — Ëllëg dina taw. |
 
@@ -142,7 +142,7 @@ Yeneen pàcc, ak seen jëf:
 
 ## Naka nga laaj
 
-> ***Zer eguraldi egiten du** zure herrian?* — Naka jawwu nga am ci sa dëkk?
+> ***Zer eguraldi egiten du** zure herrian?* — Naka la jawwu ji mel ci sa dëkk?
 >
 > ***Zer dio iragarpenak** biharko?* — Lan la xibaar bi wax ci ëllëg?
 >
@@ -154,7 +154,7 @@ Yeneen pàcc, ak seen jëf:
 
 (Lay ci suba ci wetu géej, jant ci njolloor, niir jóge sowwu, taw ci guddi, tàmperatiir wàcc, ëllëg ngelaw ak taw bu gaaw fu ne — menu bu atlàntik bu xam. 😄)
 
-## Waxtaan: plaa bi tëdd ci asamaan
+## Waxtaan: plaa bi, asamaan a koy dogal
 
 > *— Bihar mendira **joango gara**?*
 >

@@ -27,12 +27,12 @@ exercises:
   - jëm
   - jóge
   - ak
-  - ñakk
+  - ñàkk
   answer: 2
   explanation: '"-rekin" dafay wone ànd: "lagunarekin" = "ak xarit bi".'
 - id: ex-09-04-fb1
   type: fill-in-blank
-  prompt: Maa ngi dëkk ak sama waajur = Gurasoe___ bizi naiz.
+  prompt: Maa ngi dëkk ak samay waajur = Gurasoe___ bizi naiz.
   answers:
   - kin
   explanation: 'Ci plireer sufiks bi mooy "-ekin": guraso + -ekin = gurasoekin (ak waajur yi).'
@@ -45,13 +45,13 @@ exercises:
   - Maa ngi dëkk ak benn moroom
   - Maa ngi dëkk ak sama rakk bu góor
   answer: 1
-  explanation: '"Bikotekide" = kopël (ci baat yi: "cër bu kopël"). Ak -arekin = "ak kopël bi".'
+  explanation: '"Bikotekide" = kopël (baat ak baat: "cër bu kopël"). Ak -arekin = "ak kopël bi".'
 - id: ex-09-04-fc
   type: flashcards
   cards:
     - { eu: "Norekin bizi zara?", es: "Ak kan nga dëkk?" }
     - { eu: "bakarrik bizi naiz", es: "maa ngi dëkk man rekk" }
-    - { eu: "gurasoekin bizi naiz", es: "maa ngi dëkk ak sama waajur" }
+    - { eu: "gurasoekin bizi naiz", es: "maa ngi dëkk ak samay waajur" }
     - { eu: "lagunarekin bizi naiz", es: "maa ngi dëkk ak sama xarit" }
     - { eu: "lagunekin bizi naiz", es: "maa ngi dëkk ak sama xarit yi" }
     - { eu: "bikotekidearekin", es: "ak sama kopël" }
@@ -62,10 +62,10 @@ exercises:
     - { eu: "txakurrarekin", es: "ak xaj bi" }
     - { eu: "katuarekin", es: "ak muus mi" }
     - { eu: "alokairuan bizi naiz", es: "maa ngi dëkk ci lue" }
-    - { eu: "nire pisua da", es: "sama apartamaa la (moom laa ko)" }
+    - { eu: "nire pisua da", es: "sama apartamaa la (maa ko moom)" }
 ---
 
-Benn ci laaj yu njëkk ngir xam nit mooy **Norekin bizi zara?** — "Ak kan nga dëkk?". Tontu bi dafay jëfandikoo sufiks (suffixe) **`-(r)ekin`**, ñu ko tudde **sosiyatif** (sociatif): mooy "ak" bu ànd ci euskera.
+Benn ci laaj yu ñu miin ngir xam nit mooy **Norekin bizi zara?** — "Ak kan nga dëkk?". Tontu bi dafay jëfandikoo sufiks (suffixe) **`-(r)ekin`**, ñu ko tudde **sosiyatif** (sociatif): mooy "ak" bu ànd ci euskera.
 
 ## Sufiks `-rekin`
 
@@ -90,14 +90,14 @@ Dees na ko dolli ci tur (nom) bi, bu am artikulam:
 | pisukideak (moroomi kër yi) | **pisukideekin** | ak moroomi kër yi |
 | seme-alabak (doom yi) | **seme-alabekin** | ak doom yi |
 
-## Dëkk kenn
+## Dëkk yow rekk
 
-Bu nga dëkk kenn, soxul nga jëfandikoo `-rekin`:
+Boo dëkkee yow rekk, soxlawul nga jëfandikoo `-rekin`:
 
 - **Bakarrik bizi naiz.** — Maa ngi dëkk man rekk.
 - **Bakarrik bizi naiz, baina katu batekin.** — Maa ngi dëkk man rekk, waaye ak benn muus.
 
-## Xeeti dëkkandoo yu gëna bari
+## Xeeti dëkkin yu gën a bari
 
 | Nekkin | Naka lañu ko wax |
 |---|---|
@@ -112,10 +112,10 @@ Bu nga dëkk kenn, soxul nga jëfandikoo `-rekin`:
 ## Lue walla moom
 
 - **Alokairuan bizi naiz.** — Maa ngi dëkk ci lue.
-- **Nire pisua da.** — Sama apartamaa la (moom laa ko).
-- **Errenta gora doa.** — Lue bi moo ngi yéeg. *(ci waxtaan)*
+- **Nire pisua da.** — Sama apartamaa la (maa ko moom).
+- **Errenta gora doa.** — Lue bi mu ngiy yéeg. *(ci waxtaan)*
 
-## Waxtaan bu mel
+## Misaalu waxtaan
 
 > — *Kaixo, Maialen! Norekin bizi zara?*
 >
@@ -125,4 +125,4 @@ Bu nga dëkk kenn, soxul nga jëfandikoo `-rekin`:
 >
 > — *Ez, txikia. Hiru logela ditu.*
 
-> **Kàddu:** *bikotekide* ab baat bu bees la, bu kenn, ndax ñu séy walla duñu séy: góor ak jigéen, góor ak góor, walla jigéen ak jigéen. Ci "jëkkër" ak "jabar", dees na faral a wax **senarra** ak **emaztea**.
+> **Kàddu:** *bikotekide* ab baat bu bees la, bu jëmul ci góor walla ci jigéen, te mën nañu ko wax ñu séy ak ñu séyul: góor ak jigéen, góor ak góor, walla jigéen ak jigéen. Ci "jëkkër" ak "jabar", dees na faral a wax **senarra** ak **emaztea**.

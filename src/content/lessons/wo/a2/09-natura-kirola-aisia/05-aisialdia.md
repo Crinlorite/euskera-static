@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Sarrerak agortu dira" — xibaar bu bon: …'
   options:
-  - Konsër bi tambali na yeex
+  - Konsër bi dafay guddee tàmbali
   - Tike yi jeex nañu
   - Wàññi nañu njëg bi
   - Neenal nañu tukki bi
   answer: 1
-  explanation: '*Agortu* = jeex: sarrerak agortu dira = tike yi jeex nañu. Xawaare bu bépp fan.'
+  explanation: '*Agortu* = jeex: sarrerak agortu dira = tike yi jeex nañu. Naqaru képp ku bëgg woykat.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
   prompt: '"Museoa doan da asteartetan" maanaam mooy talaata…'
@@ -38,9 +38,9 @@ exercises:
   explanation: '*Sarrera* = tike bi (itam «dugg» bu barab). Kontzertu**rako** = ngir konsër bi (kas bu ngir).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
-  prompt: "Ca ban waxtu spektakël bi tambali? = zer ordutan ___ da emanaldia?"
+  prompt: "Ban waxtu la spektakël bi di tàmbali? = zer ordutan ___ da emanaldia?"
   answers: ["hasten", "hasiko"]
-  explanation: "*Hasi* (tambali) ci prezan bu doon: hasten da. *Emanaldia* = spektakël / passe bi."
+  explanation: "*Hasi* (tàmbali) ci prezan bu doon: hasten da. *Emanaldia* = spektakël / passe bi."
 - id: ex-a2-na5-fc
   type: flashcards
   cards:
@@ -89,7 +89,7 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Tëj bu unites: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak fer. Fii lépp dafa dajee: plaan yi (unites 06), dajee (unites 06), bëgg-bëgg (njàng bu jiitu) ak xaalisu tike (A1). A2 tàmbali naa mel ni dund bu dëgg.
+Tëj bu unites: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak fer. Fii lépp dafa dajee: plaan yi (unites 06), dajee (unites 06), bëgg-bëgg (njàng bu jiitu) ak xaalisu tike (A1). A2 tàmbali na mel ni dund bu dëgg.
 
 ## Menu bu diw-ayubés
 
@@ -116,11 +116,11 @@ Tëj bu unites: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak
 | Spektakël / passe | *emanaldia* |
 | Liin bi | *ilara* |
 
-> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Jënd naa tike yi ngir konsër bi — yu mujj! Xëyna jeexoon nañu.
+> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Jënd naa tike yi ngir konsër bi — yu mujj! Daanaka jeexoon nañu.
 >
 > *Museoa **doan da** asteazken arratsaldetan.* — Mize bi amul njëg ci ngoonu àllarba.
 >
-> ***Zer ordutan hasten da** emanaldia?* — Ca ban waxtu spektakël bi tambali?
+> ***Zer ordutan hasten da** emanaldia?* — Ban waxtu la spektakël bi di tàmbali?
 
 ## Tegal plaan bi (lépp boole)
 
@@ -136,10 +136,10 @@ Tëj bu unites: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak
 
 ## Nettali naka la deme (pase + xalaat)
 
-> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — Konsër bi jaaxal na lool: ñaari waxtu ak genn-wàll, nit ñi di fecc ba njël. Xew bu rafet.
+> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — Konsër bi neexoon na lool: ñaari waxtu ak genn-wàll, nit ñi di fecc li dale ca ndoorte la. Xew bu rafet.
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — Pées bi rafetoon na, waaye gudd na lool — ñetti waxtu! (*-egi*, saa su ne wóor.)
+> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — Pées bi rafetoon na, waaye gudd na torop — ñetti waxtu! (*-egi*, saa su ne wóor.)
 >
-> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Ci fer jënd nanu fromaas, mburu ak sidr. Doy na waar.
+> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Ci fer jënd nanu fromaas, mburu ak sidar. Jaroon na ko.
 
-> **Kàddu:** ajenda bu aada bu Bask am na baatam: *gaztetxea* («txoko» bu ñu yor seen bopp, bu konsër yu tuuti njëg), *bertso-saioa* (ndaje bu bertsolari), *herriko jaiak*… Ak *Azoka* bu gëna mag: **Durangoko Azoka**, fer bu téere ak disku bu Bask ci desàmbar — aj bu at bu jàngkat bu euskaldun.
+> **Kàddu:** ajenda bu aada bu Bask am na baatam: *gaztetxea* («txoko» bu ñu yor seen bopp, bu konsër yu tuuti njëg), *bertso-saioa* (ndaje bu bertsolari), *herriko jaiak*… Ak *Azoka* bu gën a mag: **Durangoko Azoka**, fer bu téere ak disku bu Bask ci desàmbar — aj bu at bu jàngkat bu euskaldun.

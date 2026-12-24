@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-hit-mc1
   type: multiple-choice
-  prompt: '"Dajee naa ak Mikel ëllëg" dees na ko wax…'
+  prompt: '"Dinaa dajee ak Mikel ëllëg" dees na ko wax…'
   options:
   - Bihar Mikelarekin geratuko naiz
   - Bihar Mikelekin geratuko naiz
@@ -24,27 +24,27 @@ exercises:
   explanation: '*Mikel + -ekin* (ak) = *Mikelekin*. *Geratuko naiz* — dinaa dajee.'
 - id: ex-hit-mc2
   type: multiple-choice
-  prompt: '"Am naa ndaje ci juróom" =…'
+  prompt: '"Am naa ndaje ci juróomi waxtu" =…'
   options:
   - Bilera dut bostetan
   - Bilera bostak da
   - Bostetan bilera dut
   - Tànneef 1 ak 3 baax nañu
   answer: 3
-  explanation: 'Ci euskera, dogu bi mën na soppeeku: *Bostetan bilera dut* ak *Bilera dut bostetan* ñaar yi baax nañu.'
+  explanation: 'Ci euskera, anam bi mën na soppeeku: *Bostetan bilera dut* ak *Bilera dut bostetan* ñaar yi baax nañu.'
 - id: ex-hit-fb1
   type: fill-in-blank
-  prompt: '"Ci ban waxtu lanu dajee?" = ___ ordutan geratuko gara?'
+  prompt: '"Ci ban waxtu lanuy dajee?" = ___ ordutan geratuko gara?'
   answers:
   - Zer
   - zer
-  explanation: '*Zer ordutan?* — "ci ban waxtu?" (ci baat yi: "ci biir ban waxtu?").'
+  explanation: '*Zer ordutan?* — "ci ban waxtu?" (baat ak baat: "ci biir ban waxtu?").'
 - id: ex-hit-fb2
   type: fill-in-blank
-  prompt: '"Ci wetu juróom-ñent" = Bederatziak ___'
+  prompt: '"Ci wetu juróom-ñeenti waxtu" = Bederatziak ___'
   answers:
   - aldera
-  explanation: '*Aldera* — "ci wetu", "mu jege". *Bederatziak aldera* — "ci wetu juróom-ñent".'
+  explanation: '*Aldera* — "ci wetu", "mu jege". *Bederatziak aldera* — "ci wetu juróom-ñeenti waxtu".'
 - id: ex-hit-fc
   type: flashcards
   cards:
@@ -59,13 +59,13 @@ exercises:
   - eu: Mikelekin geratuko naiz
     es: Dinaa dajee ak Mikel
   - eu: Zer ordutan geratuko gara?
-    es: Ci ban waxtu lanu dajee?
+    es: Ci ban waxtu lanuy dajee?
   - eu: Bederatziak aldera
-    es: Ci wetu juróom-ñent
+    es: Ci wetu juróom-ñeenti waxtu
   - eu: Libre nago
     es: Féex naa
   - eu: Lanpetuta nago
-    es: Féexuma
+    es: Dama jàpp
   - eu: Ezin dut, beste plan bat dut
     es: Mënuma, am naa beneen plan
   - eu: Ados!
@@ -84,7 +84,7 @@ exercises:
   - eu: libre
     es: féex
   - eu: lanpetuta
-    es: féexul
+    es: jàpp
   - eu: geratu
     es: dajee
   - eu: geratuko gara
@@ -106,19 +106,19 @@ Ajeenda bu dund fees na ak randewu ak dig. Njàng bii di la jàngal wax ci ñoom
 
 ## Am randewu walla ndaje
 
-Ngir "am naa X" dees na jëfandikoo jëf (verbe) wi *ukan* (`dut, du, dugu, ...`):
+Ngir "am naa X" dees na jëfandikoo jëf (verbe) ji *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — Am naa ndaje.
 - **Hitzordua dut medikuarekin.** — Am naa randewu ak doktoor bi.
 - **Osasun-azterketa du semearekin.** — Am na seetu yaram ak doomam ju góor.
 
-> Bu bëgg nga wax waxtu wi, yokk ko ci ndoorte walla ci jeexital: *Bostetan bilera dut* / *Bilera dut bostetan*.
+> Boo bëggee wax waxtu wi, yokk ko ci ndoorte walla ci jeexital: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
 ## Dajee ak kenn — `geratu` + `-ekin`
 
 `Geratu` maanaam mooy "dajee" (walla "toog"), te boole nañu ko ak sosiyatif (sociatif) `-ekin` (ak):
 
-| Melokaanu kàddu | Misaal | Wolof |
+| Modeelu kàddu | Misaal | Wolof |
 |---|---|---|
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Dajee naa ak Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Dinaa dajee ak Egoitz |
@@ -127,13 +127,13 @@ Ngir "am naa X" dees na jëfandikoo jëf (verbe) wi *ukan* (`dut, du, dugu, ...`
 
 ## Dëppoo ci waxtu
 
-Kàddu yu faral ngir dëggal:
+Kàddu yu bare ngir dëggal:
 
-- **Zer ordutan geratuko gara?** — Ci ban waxtu lanu dajee?
-- **Bostetan ondo?** — Ci juróom baax na?
-- **Sei eta erdietan geratuko gara.** — Dinanu dajee ci juróom-benn ak digg.
-- **Bederatziak aldera.** — Ci wetu juróom-ñent.
-- **Hamabietan.** — Ci fukk-ak-ñaar.
+- **Zer ordutan geratuko gara?** — Ci ban waxtu lanuy dajee?
+- **Bostetan ondo?** — Ci juróomi waxtu baax na?
+- **Sei eta erdietan geratuko gara.** — Dinanu dajee ci juróom-benni waxtu ak digg.
+- **Bederatziak aldera.** — Ci wetu juróom-ñeenti waxtu.
+- **Hamabietan.** — Ci fukk-ak-ñaari waxtu.
 
 `Aldera` = "ci wetu", "mu jege". Am na solo bu bëgguloo dëppoo ci waxtu bu dëgër.
 
@@ -146,11 +146,11 @@ Kàddu yu faral ngir dëggal:
 | *Ederki!* | *Ezin dut, beste afari bat dudalako.* |
 | *Konforme!* | *Beste egun batean, mesedez.* |
 
-## Féex / féexul
+## Féex / jàpp
 
 - **Libre nago.** — Féex naa.
 - **Ordu hori libre dut.** — Waxtu woowu féex naa.
-- **Lanpetuta nago.** — Féexuma.
+- **Lanpetuta nago.** — Dama jàpp.
 - **Gauza asko egin behar ditut.** — Am naa lu bare lu ma war a def.
 
 ## Waxtaan bu tuuti
@@ -165,12 +165,12 @@ Kàddu yu faral ngir dëggal:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Tàggu ak `-(e)lako`
+## Joxe ngànt ak `-(e)lako`
 
-Bu nga bañ dara, yomb na nga jox ngir gi ak sufiks bi **-(e)lako** (ndax), buy takk ci jëf bu ñu konjuge (*dut* → *dudalako*, *nago* → *nagoelako*):
+Boo bañee dara, li gën mooy nga wax li tax, ak sufiks bi **-(e)lako** (ndax), buy takk ci jëf bu ñu konjuge (*dut* → *dudalako*, *nago* → *nagoelako*):
 
 - *Ezin dut, lan egin behar duda**lako**.* — Mënuma, **ndax** war naa liggéey.
 - *Ezin dut, gaixorik nago**elako**.* — Mënuma, **ndax** feebar naa.
 - *Ezin dut, amarekin egon behar duda**lako**.* — Mënuma, **ndax** war naa nekk ak sama yaay.
 
-> **Kàddu ci aada:** ci euskaltegis ak bérab yu yaru, *hitzordua* dees na ko denc ngir randewu yu dëgg (doktoor, saloŋ). Ci diggante xarit yi, gëna yomb la *geratu* + *-ekin*, te bul jëfandikoo baat bi *hitzordua* bu bëgguloo wone ne yaru la.
+> **Kàddu ci aada:** ci euskaltegis ak bérab yu yaru, *hitzordua* dees na ko denc ngir randewu yu dëgg (doktoor, saloŋu kuwafëer). Ci diggante xarit yi, gën a yomb la *geratu* + *-ekin*, te bul jëfandikoo baat bi *hitzordua* bu bëgguloo wone ne yaru la.

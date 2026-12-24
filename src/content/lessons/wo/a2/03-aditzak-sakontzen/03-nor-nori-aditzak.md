@@ -15,9 +15,9 @@ exercises:
   prompt: '"Filmak gustatzen zaizkit" maanaam mooy…'
   options:
   - Neex na ma sinemaa bi
-  - Neex na ma benn filmu
-  - Neex nañu ma filmu yi
-  - Neex nañu la filmu yi
+  - Neex na ma benn film
+  - Neex nañu ma film yi
+  - Neex nañu la film yi
   answer: 2
   explanation: '*Zaizkit* = "neex nañu ma" — NOR-NORI ak NOR plireer.'
 - id: ex-a2-ad3-mc2
@@ -25,11 +25,11 @@ exercises:
   prompt: Lan mooy maanaa "Ahaztu zait"?
   options:
   - Fàtte naa ko
-  - Fàtte na ma
+  - Réer na ma
   - Fàtte naa moom
   - Moo ma fàtte
   answer: 1
-  explanation: '*Ahaztu zait* = "fàtte na ma" — sije bi ci gramer mooy mbir mi ñu fàtte, te ci man (zait) fàtte gi àgg.'
+  explanation: '*Ahaztu zait* = "fàtte naa ko" — sije bi ci gramer mooy mbir mi ñu fàtte, te ci man (zait) fàtte gi àgg.'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
   prompt: Xaj yi neex nañu Lander = Landerri txakurrak gustatzen ___ .
@@ -58,11 +58,11 @@ exercises:
   - eu: gustatu zait
     es: Neex na ma
   - eu: iruditzen zait
-    es: Mel na ma
+    es: Dafa ma mel ni
   - eu: ahaztu zait
-    es: Fàtte na ma
+    es: Fàtte naa ko
   - eu: erori zaio
-    es: Daanu na ci moom
+    es: Rëcc na ko
   - eu: gertatu zait
     es: Dal na ma
 - id: ex-a2-ad3-mp
@@ -73,16 +73,16 @@ exercises:
   - eu: gustatzen zaizkit
     es: Neex nañu ma
   - eu: iruditzen zait
-    es: Mel na ma
+    es: Dafa ma mel ni
   - eu: ahaztu zait
-    es: Fàtte na ma
+    es: Fàtte naa ko
   - eu: erori zait
-    es: Daanu na ci man
+    es: Rëcc na ma
   - eu: gertatu zait
     es: Dal na ma
 ---
 
-Jëf (verbe) yu **NOR-NORI** mooy yu lenn (NOR) "dal kenn" (NORI). Sije (sujet) bi ci gramer mooy **mbir mi**, du nit ki. Ci A1 gis nga *gustatzen zait*. Ci A2, nga yaatal melokaan bi ci yeneen jëf yu jariñ.
+Jëf (verbe) yu **NOR-NORI** mooy yu lenn (NOR) "dal kenn" (NORI). Sije (sujet) bi ci gramer mooy **mbir mi**, du nit ki. Ci A1 gis nga *gustatzen zait*. Ci A2, nga yaatal modeel bi ci yeneen jëf yu jariñ.
 
 ## Melo yu jëf ju taxaw (auxiliaire) NOR-NORI, prezan (présent)
 
@@ -118,17 +118,17 @@ Ngir NOR **plireer** (pluriel):
 | guri | **zitzaigun** | **zitzaizkigun** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
-## Jëf yu ànd ak melokaan bii
+## Jëf yu ànd ak modeel bii
 
 | Jëf | Maanaa | Misaal |
 |---|---|---|
-| *gustatu* | neex | *Filmak gustatzen zaizkit* (neex nañu ma filmu yi) |
-| *iruditu* | mel | *Ondo iruditzen zait* (mel na ma ne baax na) |
-| *ahaztu* | fàtte | *Ahaztu zait izena* (fàtte na ma tur bi) |
+| *gustatu* | neex | *Filmak gustatzen zaizkit* (neex nañu ma film yi) |
+| *iruditu* | mel | *Ondo iruditzen zait* (dafa ma mel ni baax na) |
+| *ahaztu* | fàtte | *Ahaztu zait izena* (fàtte naa tur bi) |
 | *erori* | daanu | *Erori zaizu boligrafoa* (sa bik daanu na) |
-| *gertatu* | dal | *Zer gertatu zaizu?* (lan la dal?) |
-| *interesatu* | neex / soxla | *Politika interesatzen zait* (politik neex na ma) |
-| *axola izan* | jàpp | *Ez zait axola* (jàppuma ko) |
+| *gertatu* | dal | *Zer gertatu zaizu?* (lan moo la dal?) |
+| *interesatu* | soxal | *Politika interesatzen zait* (politik soxal na ma) |
+| *axola izan* | faale | *Ez zait axola* (faalewuma ko) |
 
 ## Mbind: sije bi mooy mbir mi
 
@@ -137,10 +137,10 @@ Ngir NOR **plireer** (pluriel):
 | Wolof | Euskera | Màndarga |
 |---|---|---|
 | Neex na ma sinemaa bi | *Niri zinea **gustatzen zait*** | NORI + NOR siŋgileer + zait |
-| Neex nañu ma filmu yi | *Niri filmak **gustatzen zaizkit*** | NORI + NOR plireer + zaizkit |
-| Mel na la ne baax na | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
-| Benn téere daanu na ci moom | *Hari liburu bat **erori zaio*** | NORI + NOR siŋgileer + zaio |
-| Fàtte na ma caabi yi | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR plireer + zaizkit |
+| Neex nañu ma film yi | *Niri filmak **gustatzen zaizkit*** | NORI + NOR plireer + zaizkit |
+| Dafa la mel ni baax na | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Benn téere rëcc na ko | *Hari liburu bat **erori zaio*** | NORI + NOR siŋgileer + zaio |
+| Fàtte naa caabi yi | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR plireer + zaizkit |
 
 > **Pexe:** nit ki dal bi, ci NORI la nekk (-ari/-ei), te lu bare ci ndoortel la feeñ. Mbir mi mooy sije bi ci gramer, te jëf bi dëppoo na ak moom.
 
@@ -148,31 +148,31 @@ Ngir NOR **plireer** (pluriel):
 
 Ngir wax neex ci pase:
 
-> *Filma asko **gustatu zitzaidan**.* — Filmu bi neex na ma lool.
+> *Filma asko **gustatu zitzaidan**.* — Film bi neex na ma lool.
 >
 > *Ez zitzaion gustatu opari hori.* — Kado boobu neexul ko.
 
-> Moytu: *gustatu zitzaidan* (= neex na ma, mbir bu jeex) ak *gustatzen zitzaidan* (= daa ma neex, lu doon).
+> Moytu: *gustatu zitzaidan* (= neex na ma, mbir bu jeex) ak *gustatzen zitzaidan* (= daan na ma neex, lu doon).
 
 ## *Iruditu* (mel) — xalaat bu bopp
 
-Benn kàddu bu gëna jariñoo ci A2:
+Benn kàddu bu gën a am njariñ ci A2:
 
 | Wolof | Euskera |
 |---|---|
-| Mel na ma ne baax na | *Ondo iruditzen zait* |
-| Mel na ma ne am na solo | *Interesgarria iruditzen zait* |
+| Dafa ma mel ni baax na | *Ondo iruditzen zait* |
+| Dafa ma mel ni am na solo | *Interesgarria iruditzen zait* |
 | Naka nga ko gis? | *Zer iruditzen zaizu?* |
-| Mel na ma ne yéeme na | *Bitxia iruditzen zait* |
-| Mel na ma ne waaw | *Baietz iruditzen zait* |
+| Dafa ma mel ni yéeme na | *Bitxia iruditzen zait* |
+| Dafa ma mel ni waaw | *Baietz iruditzen zait* |
 
-## *Ahaztu zait* — fàtte na ma
+## *Ahaztu zait* — fàtte naa ko
 
 | Wolof | Euskera |
 |---|---|
-| Fàtte na ma | *Ahaztu zait* |
-| Fàtte na ma caabi yi | *Giltzak ahaztu zaizkit* |
-| Lépp daa ko fàtte | *Dena ahazten zaio* |
+| Fàtte naa ko | *Ahaztu zait* |
+| Fàtte naa caabi yi | *Giltzak ahaztu zaizkit* |
+| Lépp lay fàtte | *Dena ahazten zaio* |
 | Bul ko fàtte! | *Ez ahaztu!* |
 
 ## Waxtaan bu gàtt
@@ -185,10 +185,10 @@ Benn kàddu bu gëna jariñoo ci A2:
 >
 > *— Bai, izenak ez **zaizkit gogoratzen**, baina arraina zen, ziur.*
 
-## Yeer yu faral
+## Fiir yi gën a bari
 
 1. **Sije bu ergatif (ergatif) amul fii.** Bul wax *\*Nik gustatzen dut* (njuumte bu bare la): *Niri gustatzen zait* la. Nit ki du ku koy def.
 2. **Dëppoo NOR.** Bu mbir mi di plireer, jëf ju taxaw bi plireer la: *zaizkit, zaizkio, zaizkigu...*
-3. **Am na itam waxin wu xarit ak xarit, *hitanoa* walla *hika***, mu am melo yu ko jagoo (*zait* → *zaidak / zaidan*, mu aju ci ndax góor walla jigéen ngay waxal). Moom itam *batua* la, waaye ñi jegewante lool rekk a koy jëfandikoo; ci A2, doy na nga xam ni am na te nga jëfandikoo melo yu taabal bi.
+3. **Am na itam waxin wu xarit ak xarit, *hitanoa* walla *hika***, mu am melo yu ko jagoo (*zait* → *zaidak / zaidan*, mu aju ci ndax góor walla jigéen ngay waxal). Moom itam *batua* la, waaye ñi jegewante lool rekk a koy jëfandikoo; ci A2, doy na nga xam ni am na te nga jëfandikoo melo yu tablo bi.
 
-> **Kàddu ci aada:** ñi wax euskera dañuy faral a jëfandikoo (ak cofeel) *iruditzen zait* ngir wax seen xalaat ci yéw: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Mooy anam bu Bask bu "mel na ma ne…".
+> **Kàddu ci aada:** ñi wax euskera dañuy faral a jëfandikoo (ak cofeel) *iruditzen zait* ngir wax seen xalaat ak teey: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Mooy anam bu Bask bu "dafa ma mel ni…".

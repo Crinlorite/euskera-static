@@ -22,20 +22,20 @@ exercises:
   type: fill-in-blank
   prompt: "Sama maam yi = nire ___."
   answers: ["aitona-amonak", "aiton-amonak"]
-  explanation: "\"Aitona-amonak\" boole na aitona + amona ci plireer — ni ñuy faral ci euskera ngir kopël."
+  explanation: "\"Aitona-amonak\" boole na aitona + amona ci plireer — ni ñuy faral ci euskera ngir ñaar ñu ànd."
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" mooy...'
   options:
   - doomu rakk bu góor
   - sët bu góor
-  - jarbaat
+  - doomu nijaay / doomu bàjjen
   - goro
   answer: 1
-  explanation: '"Biloba" mooy sët bu góor walla sët bu jigéen. Amul marku góor walla jigéen.'
+  explanation: '"Biloba" mooy sët bu góor walla sët bu jigéen. Amul màndargam góor walla jigéen.'
 ---
 
-Maam yi ci euskera ñooy **aitona** (maam bu góor) ak **amona** (maam bu jigéen). Ci plireer (pluriel), mbind bu boole **aitona-amonak** lañu gëna taamu, te maanaam mooy "maam yi" (ñaar yépp). Dinga gis itam *aiton-amonak*, melo bu cosaan; diksoneer bu Euskaltzaindia jox na *aitona-amonak*.
+Maam yi ci euskera ñooy **aitona** (maam bu góor) ak **amona** (maam bu jigéen). Ci plireer (pluriel), mbind bu boole **aitona-amonak** lañu gën a taamu, te maanaam mooy "maam yi" (ñaar yépp). Dinga gis itam *aiton-amonak*, melo bu cosaan; diksoneer bu Euskaltzaindia jox na *aitona-amonak*.
 
 ## Kos
 
@@ -47,7 +47,7 @@ Maam yi ci euskera ñooy **aitona** (maam bu góor) ak **amona** (maam bu jigée
 | *biloba* | sët (góor walla jigéen) |
 | *bilobak* | sët yi |
 
-## Melokaanu kàddu "X-Y-ak"
+## Modeelu kàddu "X-Y-ak"
 
 Euskera am na anam bu rafet ngir wax ci ñaar walla mbooloo bu benn xeet: boole ñaari baat ci plireer:
 
@@ -55,10 +55,10 @@ Euskera am na anam bu rafet ngir wax ci ñaar walla mbooloo bu benn xeet: boole 
 - **aitona-amonak** — maam yi
 - **seme-alabak** — doom yi
 
-> Bu nga bëggee wax "sama maam yi ñëw nañu kër", **Nire aitona-amonak etxera etorri ziren** doy na — waruloo wax "maam bu góor ak maam bu jigéen".
+> Bu nga bëggee wax "sama maam yi ñëw nañu kër", **Nire aitona-amonak etxera etorri ziren** doy na — soxlawuloo wax "maam bu góor ak maam bu jigéen".
 
 ## Kàddu yu am solo
 
-- *Nire aitona Ekaitz da.* — Sama maam bu góor moo nekk Ekaitz.
+- *Nire aitona Ekaitz da.* — Sama maam bu góor mooy Ekaitz.
 - *Amona oso atsegina da.* — Maam bu jigéen ku baax la lool.
 - *Bi biloba ditu.* — Am na ñaari sët.

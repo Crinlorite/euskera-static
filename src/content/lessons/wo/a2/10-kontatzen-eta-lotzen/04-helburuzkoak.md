@@ -17,7 +17,7 @@ exercises:
   - Aplikasooŋ bu jàng euskera la
   - Aplikasooŋ bu ñu def ci euskera la
   - Aplikasooŋ ngir jàng euskera la
-  - Aplikasooŋ bu ngi jàng euskera la
+  - Aplikasooŋ bu nekk di jàng euskera la
   answer: 2
   explanation: '*-tzeko* = ngir + ënfinitif: ikas**teko** = ngir jàng. (Waaw, ni Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
@@ -39,7 +39,7 @@ exercises:
     - "Zuri lagundu nizun"
     - "Niri laguntzen ari zara"
   answer: 0
-  explanation: "Etorri (dox) + laguntz**era** = ñëw naa ngir dimbali. Yeneen yi: «ngir dimbali la», «dimbali naa la» ak «yow nga ngi may dimbali»."
+  explanation: "Etorri (dox) + laguntz**era** = ñëw naa ngir dimbali. Yeneen yi: «ngir dimbali la», «dimbali naa la» ak «yow yaa ngi may dimbali»."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Soxla naa linët ngir jàng = betaurrekoak behar ditut ___.
@@ -87,7 +87,7 @@ exercises:
   - eu: Idazteko da
     es: Ngir bind la
   - eu: Nora zoaz?
-    es: Fan nga dem?
+    es: Fan ngay dem?
   - eu: Ogia erostera
     es: Jëm jënd mburu
   - eu: Zertara etorri da?
@@ -129,7 +129,7 @@ Laaj bi: ***Zertara** etorri zara?* (ngir lan nga ñëw?) → *Laguntzera!* (ngi
 | Am na dox? | Sufiks | Misaal |
 |---|---|---|
 | Déedéet — «ngir» la | **-tzeko** | *Hau ikasteko da* |
-| Waaw — dinga dem/ñëw JËM | **-tzera** | *Ikastera noa* |
+| Waaw — dangay dem/ñëw JËM | **-tzera** | *Ikastera noa* |
 
 > Lii dafa nax: «damaa dem jënd» du futir ci euskera — dox la: *erostera noa*. Futir bu dëgg, am nga ko: *erosiko dut*.
 

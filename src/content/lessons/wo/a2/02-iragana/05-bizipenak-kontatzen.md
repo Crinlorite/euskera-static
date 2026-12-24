@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-ir5-mc1
   type: multiple-choice
-  prompt: Ngir "njëkk", "gannaaw", "ci muj" ci nettali, ban toftaliku moo baax?
+  prompt: Ngir "njëkk", "gannaaw loolu", "ci muj" ci nettali, ban toftaliku moo baax?
   options:
   - lehenengo... gero... azkenean
   - azkenean... lehenengo... gero
   - gero... lehenengo... azkenean
   - beti... askotan... inoiz
   answer: 0
-  explanation: '*Lehenengo* mooy njëkk; *gero* mooy gannaaw; *azkenean* mooy ci muj. Mooy toftaliku bu taxaw ngir boole jëf.'
+  explanation: '*Lehenengo* mooy njëkk; *gero* mooy gannaaw loolu; *azkenean* mooy ci muj. Mooy toftaliku bu taxaw ngir boole jëf.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
   prompt: "Ngir wax nataal bu ginnaaw (naka bés bi nekke, fu ñu nekke) ci nettali, ban pase nga jëfandikoo?"
@@ -42,11 +42,11 @@ exercises:
   type: flashcards
   cards:
   - eu: lehenengo
-    es: njëkk / ci njël
+    es: njëkk / ci ndoorte
   - eu: ondoren
     es: ci topp
   - eu: gero
-    es: gannaaw
+    es: gannaaw loolu
   - eu: azkenean
     es: ci muj
   - eu: bat-batean
@@ -62,7 +62,7 @@ exercises:
   - eu: X-an jaio nintzen
     es: juddu naa ci X
   - eu: X-an hasi nintzen
-    es: tambali naa ci X
+    es: tàmbali naa ci X
   - eu: ezagutu
     es: xam (kenn)
   - eu: oroitzapen
@@ -88,28 +88,28 @@ exercises:
     es: bàyyi na liggéey bi
 ---
 
-Njàng bii dafay **boole**: mu boole pase bu jeex, pase bu jeexul ak melokaan bu ci yoon ngir nga jàng **nettali li nga daj** ak toftaliku bu jamono bu euskera.
+Njàng bii dafay **boole**: mu boole pase bu jeex, pase bu jeexul ak anam bu ci yoon ngir nga jàng **nettali li nga daj** ak toftaliku bu jamono bu euskera.
 
 Li nga am:
 
 - *Iragan burutua* (njàng 1 ak 2): jëf bu benn yoon.
 - *Iragan ez-burutua* (njàng 4): lu doon walla nettali.
-- Jëf yu dajee ci pase (njàng 3): dañuy nettali nataal bu ci yoon.
+- Jëf yu sintetik ci pase (njàng 3): dañuy nettali nataal bu ci yoon.
 - Firndeer yu jamono ci pase (atzo, joan den astean, duela...).
 
 Léegi dangay jàng **boole leen**.
 
 ## Anam bu nettali
 
-Nettali bu faral ci pase dafay boole jamono yu wuute ci seen liggéey:
+Nettali bu bare ci pase dafay boole jamono yu wuute ci seen liggéey:
 
 | Liggéey | Jamono | Misaal |
 |---|---|---|
 | Nataal bu jamono ak bér | pase bu jeexul | *Garai hartan Bilbon **bizi ginen*** |
 | Naka mu nekke | pase bu jeexul | *Iluna **zen** kalea* |
 | Lan la am (benn yoon) | burutua | *Bat-batean atea **jo zuten*** |
-| Jëf bu ci yoon | ari nintzen / bu dajee | *Afaria **prestatzen ari nintzen*** |
-| Njariñ | burutua | *Eta gauza guztiak **gertatu ziren*** |
+| Jëf bu ci yoon | ari nintzen / bu sintetik | *Afaria **prestatzen ari nintzen*** |
+| Li ci topp | burutua | *Eta gauza guztiak **gertatu ziren*** |
 
 ## Lëkk yu jamono
 
@@ -117,9 +117,9 @@ Ngir toftaliku li am:
 
 | Wolof | Euskera |
 |---|---|
-| Njëkk / ci njël | *Lehenengo* / *Hasieran* |
+| Njëkk / ci ndoorte | *Lehenengo* / *Hasieran* |
 | Ci topp | *Ondoren* |
-| Gannaaw | *Gero* |
+| Gannaaw loolu | *Gero* |
 | Ci gannaaw | *Geroago* |
 | Bu yàgg | *Beranduago* |
 | Ci diggante bi | *Bitartean* |
@@ -129,14 +129,14 @@ Ngir toftaliku li am:
 
 ## Kàddu yu am solo ci jaar-jaar
 
-Melokaan yii dañuy feeñ ci bépp jaar-jaar walla nettali bu bopp:
+Anam yii dañuy feeñ ci bépp jaar-jaar walla nettali bu bopp:
 
 | Wolof | Euskera |
 |---|---|
 | Juddu naa ci 1990 | *1990ean **jaio nintzen*** |
 | Màgge naa ci Tolosa | *Tolosan **hazi nintzen*** |
 | Jàng naa euskera | *Euskara **ikasi nuen*** |
-| Tambali naa liggéey ci 22 at | *22 urterekin lanean **hasi nintzen*** |
+| Tàmbali naa liggéey ci 22 at | *22 urterekin lanean **hasi nintzen*** |
 | Xam naa Anboto | *Anboto **ezagutu nuen*** |
 | Xol bi jël na ma | *Maitemindu **nintzen*** |
 | Séy nanu ci 2015 | *2015ean **ezkondu ginen*** |
@@ -151,7 +151,7 @@ Melokaan yii dañuy feeñ ci bépp jaar-jaar walla nettali bu bopp:
 | Am na X at | *Duela X urte* |
 | Ci 1985 | *1985ean* |
 | Ci X at | *X urterekin* |
-| Bu ma amee X at | *X urte nituenean* |
+| Bi ma amee X at | *X urte nituenean* |
 | At woowu | *Urte hartan* |
 | Ci jamono yooyu | *Garai hartan* |
 
@@ -172,7 +172,7 @@ Seetal anam bi:
 
 Togg bu jëf ngir A2:
 
-1. **Nataal bu jamono**: tambali ak firndeer (*Duela X urte... / X-ean...*).
+1. **Nataal bu jamono**: tàmbali ak firndeer (*Duela X urte... / X-ean...*).
 2. **Nataal**: nettali ci pase bu jeexul naka lépp nekke (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Jëf yu am solo**: toftaliku ci burutua tomb yu nettali bi (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Lëkk**: tasal *lehenengo, gero, ondoren, bitartean, azkenean* ngir mu daw.
@@ -183,12 +183,12 @@ Togg bu jëf ngir A2:
 | Wolof | Euskera |
 |---|---|
 | Foo juddoo? | *Non jaio zinen?* |
-| Kañ nga tambali liggéey? | *Noiz hasi zinen lanean?* |
+| Kañ nga tàmbali liggéey? | *Noiz hasi zinen lanean?* |
 | Lan nga daan def bu ndaw? | *Zer egiten zenuen txikitan?* |
 | Kan nga njëkk a xam, Lander walla Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
 | Naka sa dëkk nekke? | *Nolakoa zen zure herria?* |
 | Lutax nga soppi kër? | *Zergatik aldatu zinen etxez?* |
 
-> **Jéem A2:** bindal sa jaar-jaar bu gàtt ci juróom kàddu, nga boole burutua ak ez-burutua. Tambali ci *jaio nintzen*, toppal ak nataal bu sa ndaw (*bizi ginen, etxean...*), toftaliku ñett jëf yu am solo te nga tëj ci prezan.
+> **Jéem A2:** bindal sa jaar-jaar bu gàtt ci juróomi kàddu, nga boole burutua ak ez-burutua. Tàmbali ci *jaio nintzen*, toppal ak nataal bu sa ndaw (*bizi ginen, etxean...*), toftaliku ñetti jëf yu am solo te nga tëj ci prezan.
 
-> **Kàddu ci aada:** jaar-jaar ak *bizipen-kontaketak* xeetu mbind la bu bare ci jàng euskera bu mag. Lu néew bépp téere A2 am na laajante ak mag, bindkat, sportkat. Mooy yoon bu gëna baax ngir dëgëral pase, te itam ngir xam nit yu mel ni Bernardo Atxaga, Itziar Ituño walla Mikel Erentxun.
+> **Kàddu ci aada:** jaar-jaar ak *bizipen-kontaketak* xeetu mbind la bu bare ci jàng euskera bu mag. Daanaka bépp téere A2 am na laajante ak mag, bindkat, sportkat. Mooy yoon bu gën a baax ngir dëgëral pase, te itam ngir xam nit yu mel ni Bernardo Atxaga, Itziar Ituño walla Mikel Erentxun.

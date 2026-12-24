@@ -30,7 +30,7 @@ exercises:
   - Ni altuan naiz
   - Ni naiz altu
   answer: 1
-  explanation: 'Ci melokaanu kàddu bii, melokaan bi am na artikul `-a`: *altu* + *-a* = *altua*.'
+  explanation: 'Ci modeelu kàddu bii, melokaan bi am na artikul `-a`: *altu* + *-a* = *altua*.'
 - id: ex-nlk-fb1
   type: fill-in-blank
   prompt: Maialen ku neex la lool = Maialen oso atsegin___ da.
@@ -39,10 +39,10 @@ exercises:
   explanation: 'Melokaan + artikul `-a` boo wonee mel bu sax: *atsegina*.'
 - id: ex-nlk-fb2
   type: fill-in-blank
-  prompt: Hura ___ da. (Gatt la) — jëfandikool "baxu" + artikul.
+  prompt: Hura ___ da. (Gàtt la) — jëfandikool "baxu" + artikul.
   answers:
   - baxua
-  explanation: 'Mel bu njëkk: melokaan bi saa su ne am na `-a` ci muj.'
+  explanation: 'Mel bu ñu miin: melokaan bi saa su ne am na `-a` ci muj.'
 - id: ex-nlk-fc
   type: flashcards
   cards:
@@ -53,7 +53,7 @@ exercises:
   - eu: altua
     es: Njool
   - eu: baxua
-    es: Gatt
+    es: Gàtt
   - eu: handia
     es: Mag
   - eu: txikia
@@ -75,14 +75,14 @@ exercises:
   - eu: ederra
     es: Yéeme
   - eu: dotorea
-    es: Elegã
+    es: Elegaŋ
 - id: ex-nlk-mp
   type: match-pairs
   pairs:
   - eu: altua
     es: Njool
   - eu: baxua
-    es: Gatt
+    es: Gàtt
   - eu: handia
     es: Mag
   - eu: txikia
@@ -97,7 +97,7 @@ exercises:
     es: Ñaaw
 ---
 
-Boo bëggee wone naka la nit walla yëf **bu sax** (ci yaram, ci lu njëkk), ci euskera laaj bi mooy **Nolakoa da?** ("Naka la mel?") te tontu bi mooy jëf (verbe) **izan** + melokaan (adjectif) ak màndarga `-a` ci muj.
+Boo bëggee wone naka la nit walla yëf **bu sax** (ci yaram, ci lu ñu miin), ci euskera laaj bi mooy **Nolakoa da?** ("Naka la mel?") te tontu bi mooy jëf (verbe) **izan** + melokaan (adjectif) ak màndarga `-a` ci muj.
 
 ## Laaj bi
 
@@ -121,22 +121,22 @@ Mbind mi jub na. Melokaan bi saa su ne am na `-a` bu artikul (article) bi:
 
 > Ci euskera amul coppu góor walla jigéen. *Altua* mooy njool, góor walla jigéen.
 
-## Melokaan yu yaram bu njëkk
+## Melokaan yu yaram yu ñu miin
 
 | Euskera | Wolof | Lu wuute |
 |---|---|---|
-| *altua* | njool | *baxua* (gatt) |
+| *altua* | njool | *baxua* (gàtt) |
 | *handia* | mag | *txikia* (tuuti) |
 | *lodia* | rëy | *argala* (sew) |
 | *gaztea* | ndaw | *zaharra* / *heldua* (ku mag) |
 | *polita* | rafet | *itsusia* (ñaaw) |
 | *ederra* | yéeme | — |
-| *dotorea* | elegã | — |
+| *dotorea* | elegaŋ | — |
 
 ## Misaal ci jëf
 
 - *Nire ama altua eta argala da.* — Sama yaay njool la te sew la.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Rakk bu góor bu Mikel ndaw la, waaye man ku mag laa.
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Rakku Mikel bu góor ndaw la, waaye man ku mag laa.
 - *Etxe hau handia da; nire etxea txikia da.* — Kër gii mag na; sama kër tuuti na.
 
 ## Negasooŋ ak yokk

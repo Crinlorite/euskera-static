@@ -95,7 +95,7 @@ exercises:
 
 Bu kenn laajee naka ngay àgge barab — walla bu réeree te nga laaj — soxla nga ay ndigal (impératif) ak ay abverb (adverbe) yu jëm. Ci njàng bii danuy boole li am solo.
 
-## Ndigal yu njëkk
+## Ndigal yu ñu miin
 
 Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 
@@ -111,7 +111,7 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 | **Zeharkatu** | zeharkatu | jàll |
 | **Iritsi** / **heldu** | iritsi / heldu | àgg (… arte = "ba") |
 
-> *Jo* ci baat yi maanaam mooy "dóor", waaye dees na ko jëfandikoo ni "jëme ci": **jo ezkerrera** = "wëlbatil ci càmmoñ".
+> *Jo* baat ak baat maanaam mooy "dóor", waaye dees na ko jëfandikoo ni "jëme ci": **jo ezkerrera** = "wëlbatil ci càmmoñ".
 
 ## Abverb ak firnde yu jëm
 
@@ -141,13 +141,13 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 | *errepidea* | rut |
 | *kalea* | mbedd |
 
-## Kàddu yu mel
+## Misaali kàddu
 
 - **Jo ezkerrera bidegurutzean.** — Wëlbatil ci càmmoñ ci karfur bi.
 - **Segi aurrera semaforora arte.** — Kontine ci jub ba feeru bi.
 - **Zeharkatu zebra-bidea.** — Jàll yoonu jàll bi.
 - **Igo eskailerak eta sartu eraikinean.** — Yéeg eskale yi te dugg ci tabax bi.
-- **Jaitsi aldapa, eta gero jo eskuinera.** — Wàcc pànt bi, te gannaaw wëlbatil ci ndeyjoor.
+- **Jaitsi aldapa, eta gero jo eskuinera.** — Wàcc pànt bi, te gannaaw loolu wëlbatil ci ndeyjoor.
 - **Egin atzera; gehiegi joan zara.** — Dellu ginnaaw; wees nga.
 
 ## Laaj yoon ak jox yoon
@@ -160,4 +160,4 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Waaw, jege na lool. Juróomi minit ci tànk.
 
-> **Ndimbal:** yoon yu bare topp nañu benn melokaan: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*, *zebra-bidea*). Bu dencoo melokaan bi, mën nga boole ndigal yu gudd.
+> **Ndimbal:** yoon yu bare topp nañu benn modeel: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*, *zebra-bidea*). Bu dencoo modeel bi, mën nga boole ndigal yu gudd.

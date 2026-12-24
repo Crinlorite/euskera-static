@@ -17,7 +17,7 @@ exercises:
   - Bëgg naa jàng léegi
   - Neex na ma jàng
   - Xam naa jàng
-  - Maa ngi jàng
+  - Maa ngiy jàng
   answer: 1
   explanation: 'Jëf ci *-tzea* di soppiku «mbir»: irakur**tzea** = jàng → neex na ma JÀNG. Mbir bu am solo bu njàng bi.'
 - id: ex-a2-na4-mc2
@@ -37,7 +37,7 @@ exercises:
   explanation: "Atera → atera**tzea** (jël). Ak gustatzen zait, jëf bi di tur ci -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
-  prompt: Bëgg-bëgg bu ma gëna neex mooy tukki = nire ___ gogokoena bidaiatzea da.
+  prompt: Bëgg-bëgg bu ma gën a neex mooy tukki = nire ___ gogokoena bidaiatzea da.
   answers:
   - zaletasun
   - zaletasunik
@@ -48,31 +48,31 @@ exercises:
   - eu: zaletasuna
     es: bëgg-bëgg bi
   - eu: irakurtzea
-    es: (bi) jàng
+    es: jàng
   - eu: idaztea
-    es: (bi) bind
+    es: bind
   - eu: sukaldatzea
-    es: (bi) togg
+    es: togg
   - eu: bidaiatzea
-    es: (bi) tukki
+    es: tukki
   - eu: argazkiak ateratzea
     es: jël nataal
   - eu: musika entzutea
     es: déglu misik
   - eu: abestea
-    es: (bi) woy
+    es: woy
   - eu: dantzatzea
-    es: (bi) fecc
+    es: fecc
   - eu: margotzea
-    es: (bi) pentiir
+    es: pentiir
   - eu: jostea
-    es: (bi) ñaw
+    es: ñaw
   - eu: baratzea zaintzea
     es: topptoo tool
   - eu: denbora librea
     es: waxtu bu féex
   - eu: gogokoena
-    es: bu gëna neex
+    es: bu gën a neex
 - id: ex-a2-na4-mp
   type: match-pairs
   pairs:
@@ -85,16 +85,16 @@ exercises:
   - eu: Margotzen dakit
     es: Xam naa pentiir
   - eu: Dantzatzera noa
-    es: Damaa dem fecc
+    es: Damay dem fecci
   - eu: Sukaldatzen ari naiz
-    es: Maa ngi togg
+    es: Maa ngiy togg
 ---
 
-Lan nga def bu defoo dara? Njàng bii dafay wax **bëgg-bëgg** — ak mbiru grameer bu leen yilif: jëf (verbe) bu soppiku tur (nom) ak **-tzea** (*irakurtzea* = «jàng bi»).
+Lan ngay def boo deful dara? Njàng bii dafay wax **bëgg-bëgg** — ak mbiru grameer bu leen yilif: jëf (verbe) bu soppiku tur (nom) ak **-tzea** (*irakurtzea* = «jàng bi»).
 
 ## Mbir bi: -t(z)ea
 
-Ca A1 xam nga *gustatzen zait* ak mbir (*kafea gustatzen zait*). Ngir bëgg-bëgg bu **jëf**, jëf bi di tur:
+Ca A1 xam nga *gustatzen zait* ak mbir (*kafea gustatzen zait*). Ngir wax ne **def dara** moo la neex, jëf bi day soppiku tur:
 
 > **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
 
@@ -104,7 +104,7 @@ Ca A1 xam nga *gustatzen zait* ak mbir (*kafea gustatzen zait*). Ngir bëgg-bëg
 | Neex na ma lool togg | *Asko gustatzen zait sukaldatzea* |
 | Neex na ko woy | *Abestea gustatzen zaio* |
 | Neex na nu tukki | *Bidaiatzea gustatzen zaigu* |
-| Neexuma ko dara, jóg bu suba | *Ez zait batere gustatzen goiz jaikitzea* |
+| Neexu ma dara, jóg suba teel | *Ez zait batere gustatzen goiz jaikitzea* |
 
 NOR-NORI bépp nga xam (*zait, zaio, zaigu…*) mooy yilif; «lan» rekk a soppiku.
 
@@ -120,20 +120,20 @@ NOR-NORI bépp nga xam (*zait, zaio, zaigu…*) mooy yilif; «lan» rekk a soppi
 | Pentiir / desen | *margotzea / marraztea* |
 | Tukki | *bidaiatzea* |
 | Topptoo tool | *baratzea zaintzea* |
-| Wideo-jokoo | *bideojokoak* |
+| Po wideo yi | *bideojokoak* |
 | Ñaw / trikote | *jostea / puntua egitea* |
 
 ## Laaj ak wone
 
 > ***Zer egitea gustatzen zaizu** denbora librean?* — Lan la neex a def ci sa waxtu bu féex?
 >
-> ***Zein da zure zaletasunik gogokoena**?* — Ban la sa bëgg-bëgg bu gëna neex?
+> ***Zein da zure zaletasunik gogokoena**?* — Ban la sa bëgg-bëgg bu gën a neex?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Bëgg-bëgg bu ma gëna neex mooy togg: diw-ayubés bu ne damaa lambatu benn resèt bu bees.
+> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Bëgg-bëgg bu ma gën a neex mooy togg: diw-ayubés bu ne damay jéem benn reset bu bees.
 
-## Ñetti melokaan, ñetti xalaat (seetati bu xóot)
+## Ñetti modeelu kàddu, ñetti maanaa (seetati bu xóot)
 
-| Melokaan | Misaal | Maanaam |
+| Modeel | Misaal | Maanaam |
 |---|---|---|
 | **-tzea gustatzen zait** | *Margotzea gustatzen zait* | neex na ma (bëgg-bëgg) |
 | **-tzen dakit** | *Margotzen dakit* | xam naa ko def (xam-xam) |

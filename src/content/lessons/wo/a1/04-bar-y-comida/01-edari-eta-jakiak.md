@@ -5,7 +5,7 @@ code: 01-edari-eta-jakiak
 unit: 04-bar-y-comida
 level: a1
 order: 1
-title: Naan ak ñam yu njëkk
+title: Naan ak ñam yu ñu miin
 estimatedMinutes: 10
 covers:
 - food-bar
@@ -32,18 +32,18 @@ exercises:
   explanation: '*ura* (ak artikul) walla *ur* (ñàkk ko).'
 - id: ex-edj-fb1
   type: fill-in-blank
-  prompt: Sàngara su pom (bu Bask) = ___.
+  prompt: Sidar (bu Bask) = ___.
   answers:
   - sagardoa
   - sagardo
-  explanation: '*sagardoa* jóge na *sagar* ("pom") + *ardo* ("sàngara"): sàngara su pom.'
+  explanation: '*sagardoa* jóge na *sagar* ("pom") + *ardo* ("biiñ"): sidar (sàngara su pom).'
 - id: ex-edj-fb2
   type: fill-in-blank
   prompt: Biyeer = ___.
   answers:
   - garagardoa
   - garagardo
-  explanation: '*garagardoa* jóge na *garagar* ("órs") + *ardo*: ci baat yi "sàngara su órs".'
+  explanation: '*garagardoa* jóge na *garagar* ("órs") + *ardo*: baat ak baat "sàngara su órs".'
 - id: ex-edj-fc
   type: flashcards
   cards:
@@ -57,11 +57,11 @@ exercises:
     - { eu: "ura", es: "Ndox" }
     - { eu: "esnea", es: "Meew" }
     - { eu: "zukua", es: "Ndoxu meeñ" }
-    - { eu: "ardo beltza", es: "Sàngara su xonq" }
-    - { eu: "ardo zuria", es: "Sàngara su weex" }
+    - { eu: "ardo beltza", es: "Biiñ bu xonq" }
+    - { eu: "ardo zuria", es: "Biiñ bu weex" }
     - { eu: "garagardoa", es: "Biyeer" }
     - { eu: "zuritoa", es: "biyeer bu tuuti (xaaj biyeer)" }
-    - { eu: "sagardoa", es: "Sàngara su pom" }
+    - { eu: "sagardoa", es: "Sidar" }
     - { eu: "ogia", es: "Mburu" }
     - { eu: "gazta", es: "Fromaas" }
     - { eu: "urdaiazpikoa", es: "Jambóŋ" }
@@ -72,30 +72,30 @@ exercises:
     - { eu: "kafea", es: "Kafe" }
     - { eu: "kafesnea", es: "Kafe ak meew" }
     - { eu: "ura", es: "Ndox" }
-    - { eu: "ardo beltza", es: "Sàngara su xonq" }
+    - { eu: "ardo beltza", es: "Biiñ bu xonq" }
     - { eu: "garagardoa", es: "Biyeer" }
-    - { eu: "sagardoa", es: "Sàngara su pom" }
+    - { eu: "sagardoa", es: "Sidar" }
     - { eu: "zukua", es: "Ndoxu meeñ" }
     - { eu: "tea", es: "Te" }
 ---
 
-Benn cër bu mag ci dundu mbooloo ci Euskal Herria ci **bar** bi la. Boo xamee naan yi ak ñam yu njëkk ci euskera, bunt yi ubbiku nañu ci saa: mbooloom xarit, yëg dëkk bu bees, *poteo*. Tambali ci kos bi.
+Benn cër bu mag ci dundu mbooloo ci Euskal Herria ci **bar** bi la. Boo xamee naan yi ak ñam yu ñu miin ci euskera, bunt yi ubbiku nañu ci saa: mbooloom xarit, seeti dëkk bu bees, *poteo*. Tàmbali ci kos bi.
 
 ## Kafe bi ak ay meloom
 
-Kafe mooy loo gëna laaj. Am na ay mel:
+Kafe mooy loo gën a laaj. Am na ay mel:
 
 | Euskera | Wolof |
 |---|---|
-| *kafea* | kafe (bu njëkk) |
-| *kafe hutsa* | kafe rekk (ci baat yi: "kafe bu set / bu wéet") |
+| *kafea* | kafe (ci lu yaatu) |
+| *kafe hutsa* | kafe rekk (baat ak baat: "kafe bu set / bu wéet") |
 | *kafesnea* | kafe ak meew (jóge *kafe* + *esne*) |
 | *kafe ebakia* | kafe bu dog (*ebaki* = "dog") |
 | *kafe deskafeinatua* | kafe bu amul kafeyin |
 | *infusioa* | infusiyoŋ |
 | *tea* | te |
 
-> *Kafesne* ci baat yi mooy "kafe-meew". Euskera dafay def ay baat yu boole noonu, amul raaya bu gàtt ci diggante, te baat bu mag bi ci muj la.
+> *Kafesne* baat ak baat mooy "kafe-meew". Euskera dafay def ay baat yu boole noonu, amul raaya bu gàtt ci diggante, te baat bu mag bi ci muj la.
 
 ## Yeneen naan
 
@@ -104,18 +104,18 @@ Kafe mooy loo gëna laaj. Am na ay mel:
 | *ura* | ndox |
 | *zukua* | ndoxu meeñ |
 | *esnea* | meew |
-| *ardoa* | sàngara |
-| *ardo beltza* | sàngara su xonq |
-| *ardo zuria* | sàngara su weex |
+| *ardoa* | biiñ |
+| *ardo beltza* | biiñ bu xonq |
+| *ardo zuria* | biiñ bu weex |
 | *garagardoa* | biyeer |
 | *zuritoa* | zurito (xaaj biyeer: biyeer bu tuuti bi ñu miin) |
-| *sagardoa* | sàngara su pom |
-| *txakolina* | txakoli (sàngara su weex su Bask) |
+| *sagardoa* | sidar |
+| *txakolina* | txakoli (biiñ bu weex bu Bask) |
 | *patxarana* | patxaran |
 
-> Ñetti baat yu waar: **sagardo** (sàngara su pom) = *sagar* (pom) + *ardo* (sàngara); **garagardo** (biyeer) = *garagar* (órs) + *ardo*; **txakolina** sàngara su weex la, su ndaw te su woyof, lu Euskadi gëna xam.
+> Ñetti baat yu waar: **sagardo** (sidar) = *sagar* (pom) + *ardo* (biiñ); **garagardo** (biyeer) = *garagar* (órs) + *ardo*; **txakolina** biiñ bu weex la, bu ndaw te bu woyof, lu Euskadi gën a xam.
 
-## Ñam yu njëkk ci bar bi
+## Ñam yu ñu miin ci bar bi
 
 Ngir ànd ak looy naan:
 
@@ -133,7 +133,7 @@ Ngir ànd ak looy naan:
 
 Lu ëpp ci baat yii am nañu **`-a`** ci muj bu ñu feeñee ci kàddu, bu amul lim: mooy artikul (article) bi.
 
-- *Ardoa gustatzen zait.* — Sàngara neex na ma.
+- *Ardoa gustatzen zait.* — Biiñ neex na ma.
 - *Ura nahi dut.* — Bëgg naa ndox.
 
 Bu ñu laajee "benn", `-a` bi dem na, **bat** ("benn") dugg:
@@ -141,4 +141,4 @@ Bu ñu laajee "benn", `-a` bi dem na, **bat** ("benn") dugg:
 - *Kafe **bat**, mesedez.* — Benn kafe, ngir Yàlla.
 - *Garagardo **bat**.* — Benn biyeer.
 
-> Ci njàng 3 dina nga gis lii bu leer. Léegi dencal mel yi am `-a` ngir xam leen ci kàrtu bar bi.
+> Ci njàng 3 dinga gis lii bu leer. Léegi dencal mel yi am `-a` ngir xam leen ci kàrtu bar bi.

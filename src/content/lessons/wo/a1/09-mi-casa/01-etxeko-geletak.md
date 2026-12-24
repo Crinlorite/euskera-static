@@ -77,7 +77,7 @@ exercises:
   - eu: terraza
     es: teraas
   - eu: igogailua
-    es: asãseer
+    es: asaŋsëer
   - eu: solairua
     es: etaas (niwoo ci immebël)
   - eu: Zenbat logela ditu?
@@ -86,9 +86,9 @@ exercises:
     es: Fan la waañ wi nekk?
 ---
 
-Tey dinga tambali ci li gëna yomb ci kër bu ne: **néeg** yi. Baat bu yaatu ngir "néeg" mooy **gela**, te tur yu bare ci néeg yi dañu leen di defar ci reen (racine) + `-gela`.
+Tey dinga tàmbali ci li gën a yomb ci kër bu ne: **néeg** yi. Baat bu yaatu ngir "néeg" mooy **gela**, te tur yu bare ci néeg yi dañu leen di defar ci reen (racine) + `-gela`.
 
-## Kos bu njëkk
+## Kos bu ñu miin
 
 | Euskera | Wolof |
 |---|---|
@@ -104,29 +104,29 @@ Tey dinga tambali ci li gëna yomb ci kër bu ne: **néeg** yi. Baat bu yaatu ng
 | *balkoia* | balkoŋ |
 | *terraza* | teraas |
 
-## Naka la ñu defar yenn tur
+## Naka lañu defare yenn tur
 
-Euskera dafay wone naka la baat yii defaroo. Bu nga xool naka lañu leen boole, dinga leen gëna fàttaliku:
+Euskera dafay wone naka la baat yii defaroo. Bu nga xool naka lañu leen boole, dinga leen gën a fàttaliku:
 
 - **logela** → *lo* (nelaw) + *gela* (néeg) = "néeg bu nelaw" → néegu nelaw
 - **egongela** → *egon* (nekk) + *gela* = "néeg bu toog" → néegu toog
 - **sukaldea** → *su* (safara) + *aldea* (barab) = "barabu safara" → waañ
 
-> **Komuna** ak **bainugela** ay baat yu benn maanaa lañu: *komuna* mooy baat bu bés bu ne, *bainugela* (ci baat yi "néegu sangu") gëna ñaw.
+> **Komuna** ak **bainugela** ay baat yu benn maanaa lañu: *komuna* mooy baat bu bés bu ne, *bainugela* (baat ak baat "néegu sangu") gën a ofisel.
 
-## Immebël: etaas ak asãseer
+## Immebël: etaas ak asaŋsëer
 
 | Euskera | Wolof |
 |---|---|
 | *solairua* | etaas (1, 2…) |
-| *igogailua* | asãseer |
+| *igogailua* | asaŋsëer |
 | *eskailera* | eskale |
 | *ataria* | buntu immebël |
 
 Ngir wax ci ban etaas nga dëkk:
 
 - *Hirugarren solairuan bizi naiz.* — Ci etaas bu ñetteel laa dëkk.
-- *Etxeak igogailua du.* — Kër gi am na asãseer.
+- *Etxeak igogailua du.* — Kër gi am na asaŋsëer.
 
 ## Laaj yu am njariñ
 
