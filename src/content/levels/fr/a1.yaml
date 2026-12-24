@@ -130,7 +130,7 @@ curriculum:
 - id: house-chores
   title: Tâches ménagères (garbitu, prestatu, jaso, lisatu, fregatu, eskobatu)
 - id: living-arrangements
-  title: Modes de vie (bakarrik, lagunarekin, gurasoekin, bikotekidearekin)
+  title: Modes de cohabitation (bakarrik, lagunarekin, gurasoekin, bikotekidearekin)
 - id: house-description
   title: Décrire sa propre maison (gela kopurua, kokapena, altzariak)
 - id: social-relations
@@ -152,7 +152,7 @@ curriculum:
 - id: quantities-units
   title: Quantités et unités (kilo bat, litro erdi, dozena bat, pakete bat)
 - id: shopping-dialogue
-  title: 'Faire les courses : liste, commander, payer (Hartuko dut..., Eman X mesedez)'
+  title: 'Faire les courses : liste, demander, payer (Hartuko dut..., Eman X mesedez)'
 - id: restaurant-vocab
   title: 'Restaurant : types (jatetxea, sagardotegia, erretegia) et parties du menu (lehen platera, bigarrena, postrea)'
 - id: ordering-food

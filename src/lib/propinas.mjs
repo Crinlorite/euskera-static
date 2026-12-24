@@ -117,7 +117,7 @@ export const TEXTOS = {
   },
   fr: {
     titulo: 'Soutenir Kaixo',
-    texto: 'Kaixo est gratuite et le restera. Si vous le souhaitez, vous pouvez laisser un pourboire : il ne débloque rien.',
+    texto: 'Kaixo est gratuit et le restera. Si vous le souhaitez, vous pouvez laisser un pourboire : il ne débloque rien.',
     pequena: 'Petit pourboire', mediana: 'Pourboire moyen', grande: 'Grand pourboire',
     gracias: 'Eskerrik asko ! Merci pour votre soutien.',
     pendiente: 'Paiement en attente : il sera finalisé dès que la boutique l’aura confirmé.',
