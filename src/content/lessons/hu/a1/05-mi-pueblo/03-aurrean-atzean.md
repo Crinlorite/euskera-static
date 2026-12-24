@@ -103,7 +103,7 @@ Ha már tudod mondani, hogy "X-ben van", a következő lépés megmondani, **hol
 
 ## Az alapvető helyzetek
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *aurrean* | előtt |
 | *atzean* | mögött |
@@ -121,7 +121,7 @@ Ha már tudod mondani, hogy "X-ben van", a következő lépés megmondani, **hol
 
 Az alapformula: **(viszonyítási pont)-(r)en + helyzet**. A viszonyítási pont birtokos esetet kap (`-(r)en`, "valamié"):
 
-| Euskera | Magyar (szó szerint) |
+| Baszk | Magyar (szó szerint) |
 |---|---|
 | **mahaiaren gainean** | az asztalon (szó szerint "az asztalé, rajta") |
 | **etxearen aurrean** | a ház előtt |
@@ -144,7 +144,7 @@ Minta: elöl áll a viszonyítási pont, **utána** a helyzet. Ez ugyanaz a sorr
 
 A gyors rámutatáshoz három határozószó van — ez **három távolság**:
 
-| Euskera | Magyar | Mikor |
+| Baszk | Magyar | Mikor |
 |---|---|---|
 | *hemen* | itt | a beszélő közelében |
 | *hor* | ott (nálad) | a hallgató közelében |

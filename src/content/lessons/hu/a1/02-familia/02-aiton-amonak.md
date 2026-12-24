@@ -39,7 +39,7 @@ A nagyszülők baszkul **aitona** (nagyapa) és **amona** (nagymama). Többes sz
 
 ## Szókincs
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *aitona* | nagyapa |
 | *amona* | nagymama |

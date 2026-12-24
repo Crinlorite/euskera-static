@@ -70,13 +70,13 @@ exercises:
   - eu: eman dizkiot
     es: odaadtam neki (őket)
   - eu: hartu ohi dut
-    es: el szoktam venni
+    es: szoktam fogni / bevenni / (el)venni
   - eu: ez dakit non dagoen
     es: nem tudom, hol van
   - eu: iritsi nintzenean
     es: amikor megérkeztem
   - eu: bazkaldu ondoren
-    es: evés után
+    es: ebéd után
   - eu: ikasteko / ikastera
     es: hogy tanuljak / tanulni (megyek)
   - eu: handiegia
@@ -110,7 +110,7 @@ Az A2 utolsó leckéje. **Nincs új nyelvtan** — van valami jobb: a bizonyít�
 
 ## A térkép arról, ami már a tiéd
 
-**Az A1-ből hoztad**: jelen idő, NOR-NORK, esetek, időpontok, vásárlás, ízlés.
+**Az A1-ből hoztad**: jelen idő, NOR-NORK, esetek, időpontok, vásárlás, kedvtelések.
 
 **Az A2-től ezt kaptad:**
 
@@ -124,7 +124,7 @@ Az A2 utolsó leckéje. **Nincs új nyelvtan** — van valami jobb: a bizonyít�
 | **Jövő idő és tervek** | *joango naiz · asmoa dut* |
 | **Utazás** | *joan-etorria, erreserba* |
 | **Ügyintézés** | *hitzordua, transferentzia* |
-| **Szabadidő és ízlés** | *irakurtzea gustatzen zait* |
+| **Szabadidő és kedvtelések** | *irakurtzea gustatzen zait* |
 | **Összekötés** | *-nean · aurretik/ondoren · -tzeko/-tzera · ea -n* |
 
 ## A zárószöveg (az egész szint egy bekezdésben)

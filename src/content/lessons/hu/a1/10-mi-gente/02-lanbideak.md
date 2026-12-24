@@ -40,17 +40,17 @@ exercises:
   type: multiple-choice
   prompt: A "Mekanikaria" ezekkel dolgozik...
   options:
-  - betegek
-  - könyvek
-  - autók
-  - gyerekek
+  - betegekkel
+  - könyvekkel
+  - autókkal
+  - gyerekekkel
   answer: 2
   explanation: A "Mekanikaria" a szerelő, általában műhelyben dolgozik autókkal.
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Diák vagyok = Ni ___ naiz."
   answers: ["ikaslea", "ikasle"]
-  explanation: "\"Ikaslea\" = diák. Ne feledd: baszkul az \"X vagyok\" úgy hangzik, \"Ni X-a naiz\", a főnév + \"-a\" névelővel."
+  explanation: "\"Ikaslea\" = diák. Ne feledd: baszkul az \"X vagyok\" úgy hangzik, hogy \"Ni X-a naiz\", a főnév + \"-a\" névelővel."
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -104,7 +104,7 @@ Ez a lecke **kibővíti** azokat a foglalkozásokat, amelyeket a személyleírá
 
 ## Gyors ismétlés
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *ikaslea* | diák |
 | *irakaslea* | tanár, tanárnő |
@@ -115,7 +115,7 @@ Ez a lecke **kibővíti** azokat a foglalkozásokat, amelyeket a személyleírá
 
 ## Bővítés
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *erizaina* | ápoló |
 | *sukaldaria* | szakács |

@@ -118,7 +118,7 @@ Egy utazást kétszer élvezünk: amikor átéljük, és **amikor megtervezzük*
 
 ## A bőrönd
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A bőrönd / a hátizsák | *maleta / motxila* |
 | Az iratok | *agiriak* |

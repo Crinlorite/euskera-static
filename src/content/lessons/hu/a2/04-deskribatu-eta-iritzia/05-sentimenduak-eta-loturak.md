@@ -99,7 +99,7 @@ Ezzel lezárod az egységet, és eszközöket kapsz a kidolgozottabb véleménye
 
 A legtöbb átmeneti érzés az *egon* igével + állapotot kifejező melléknévvel vagy határozószóval áll:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Boldog | *Pozik nago* |
 | Szomorú | *Triste nago* |
@@ -117,7 +117,7 @@ A legtöbb átmeneti érzés az *egon* igével + állapotot kifejező mellékné
 
 Néhány mély érzés az *izan* igével áll:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Félek | *Beldur naiz* |
 | Igazad van | *Arrazoia duzu* |
@@ -131,7 +131,7 @@ Néhány mély érzés az *izan* igével áll:
 
 Nagyon baszkos formula: az érzés "ad neked" valamit:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Szégyellem | *Lotsa ematen dit* |
 | Sajnálom | *Pena ematen dit* |
@@ -146,7 +146,7 @@ Nagyon baszkos formula: az érzés "ad neked" valamit:
 
 Az **állapotváltozás** kifejezésére ("ideges lesz, boldog lesz, elszomorodik"):
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ideges leszek | *Urduri **jartzen naiz*** |
 | Elszomorodott | *Triste **jarri zen*** |
@@ -178,17 +178,17 @@ A vélemények és érvek összefűzéséhez:
 
 ### Kiegészítés
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ráadásul | *gainera* |
-| És szintén | *eta baita ere* / *...ere* |
+| És … is | *eta baita ere* / *...ere* |
 | Főleg | *batez ere* |
 
 > *Gainera, prezioa ere ona da.* — Ráadásul az ár is jó.
 
 ### Ok / következmény
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Tehát | *beraz* |
 | Ezért | *horregatik* |
@@ -198,7 +198,7 @@ A vélemények és érvek összefűzéséhez:
 
 ### Ellentét / szembeállítás
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Mégis | *hala ere* |
 | De | *baina* |
@@ -209,7 +209,7 @@ A vélemények és érvek összefűzéséhez:
 
 ### A szöveg megszervezése
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Egyrészt… másrészt | *Alde batetik... bestetik...* |
 | Először… aztán… | *Lehenengo... gero...* |
@@ -220,7 +220,7 @@ A vélemények és érvek összefűzéséhez:
 
 Ezek a szerkezetek minden A2-es vizsgán előfordulnak:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Se… se… | *Ez... ez...* |
 | Mind… mind… | *Bai... bai...* / *Hala... nola...* |

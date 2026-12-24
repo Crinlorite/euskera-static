@@ -103,7 +103,7 @@ Második állomás: **jegyet venni, és nem lekésni a vonatot**. Itt két A1-es
 
 ## A jegypénztárnál
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A jegy | *txartela* |
 | Csak oda | *joaneko txartela* |
@@ -131,7 +131,7 @@ Második állomás: **jegyet venni, és nem lekésni a vonatot**. Itt két A1-es
 
 ## Késések és pontosság
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Késésben van | *berandu dabil* |
 | Időben érkezett | *garaiz iritsi da* |

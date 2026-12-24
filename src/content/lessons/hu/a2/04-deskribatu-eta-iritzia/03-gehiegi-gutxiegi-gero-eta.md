@@ -82,7 +82,7 @@ exercises:
   - eu: pixka bat berandu
     es: kicsit későn
   - eu: askoz hobeto
-    es: sokkal jobb
+    es: sokkal jobban
 ---
 
 Ez a lecke két további darabbal teszi teljessé az összehasonlításokat:
@@ -116,7 +116,7 @@ Ha azt akarod mondani, hogy valami **túlzott**, a melléknévhez **-egi** végz
 
 Önálló határozószóként:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Túl sok | *gehiegi* |
 | Túl kevés / nem elég | *gutxiegi* |
@@ -135,7 +135,7 @@ Az "**egyre X-ebb**" vagy "**egyre kevésbé X**" kifejezésére a baszk nagyon 
 
 > **gero eta + melléknév/határozószó-ago(a)**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Egyre drágább | *Gero eta **garestiagoa*** |
 | Egyre hidegebb | *Gero eta **hotzagoa*** |
@@ -156,7 +156,7 @@ Az "**egyre X-ebb**" vagy "**egyre kevésbé X**" kifejezésére a baszk nagyon 
 
 ## *Hain* — "olyan, annyira" (tagadással vagy anélkül)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Olyan nagy | *Hain handia da* |
 | Nem olyan drága | *Ez da **hain** garestia* |
@@ -170,13 +170,13 @@ Az "**egyre X-ebb**" vagy "**egyre kevésbé X**" kifejezésére a baszk nagyon 
 
 Az összehasonlítások árnyalására:
 
-| Magyar | Euskera | Példa |
+| Magyar | Baszk | Példa |
 |---|---|---|
 | Egy kicsit | *pixka bat* | *Pixka bat handiagoa* (egy kicsit nagyobb) |
 | Valamivel | *zerbait / zertxobait* | *Zertxobait txikiagoa* (valamivel kisebb) |
 | Jóval | *dezente* | *Dezente hobea* (jóval jobb) |
 | Sokkal | *askoz* | *Askoz hobea* (sokkal jobb) |
-| Sokkal-sokkal | *askoz ere* | *Askoz ere hobea* (muchísimo mejor) |
+| Sokkal-sokkal | *askoz ere* | *Askoz ere hobea* (sokkal-sokkal jobb) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Ez a ház sokkal nagyobb a tiédnél.
 >

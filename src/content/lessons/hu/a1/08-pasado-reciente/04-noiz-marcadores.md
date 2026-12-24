@@ -115,7 +115,7 @@ Ahhoz, hogy jól elmeséld, mi történt, meg kell mondanod, **mikor**. Ez a lec
 
 ## Az alapvető időhatározók
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *gaur* | ma |
 | *atzo* | tegnap |
@@ -132,7 +132,7 @@ Ahhoz, hogy jól elmeséld, mi történt, meg kell mondanod, **mikor**. Ez a lec
 
 Az időhatározók összekapcsolhatók az előző egység *goizean*, *arratsaldean*, *gauean* stb. alakjaival. A formula: **időhatározó + napszak**.
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *gaur goizean* | ma reggel |
 | *gaur eguerdian* | ma délben |
@@ -147,7 +147,7 @@ Az időhatározók összekapcsolhatók az előző egység *goizean*, *arratsalde
 
 ## Gyakoriság és alkalmak
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *behin* | egyszer |
 | *bi aldiz* | kétszer |
@@ -187,4 +187,4 @@ Nem ez az egyetlen lehetőség — a baszk megengedi az elemek áthelyezését a
 >
 > *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
 
-> **Megjegyzés:** a *gaur* az egész mai napot jelenti. Ha pontosítani akarsz, tedd hozzá a napszakot (*gaur goizean*, *gaur arratsaldean*). A hétköznapi beszélgetésben a *Zer egin duzu gaur?* kérdést úgy értik: "mit csináltál ma általában?".
+> **Megjegyzés:** a *gaur* az egész mai napot jelenti. Ha pontosítani akarsz, tedd hozzá a napszakot (*gaur goizean*, *gaur arratsaldean*). A hétköznapi beszélgetésben a *Zer egin duzu gaur?* kérdést úgy értik: "mit csináltál ma nagyjából?".

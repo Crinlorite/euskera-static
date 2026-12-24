@@ -78,7 +78,7 @@ A baszk bárkultúra három fő forma körül forog: a **pintxo** (kicsi, a pult
 
 ## A három forma
 
-| Euskera | Magyar | Méret |
+| Baszk | Magyar | Méret |
 |---|---|---|
 | *pintxoa* | pintxo / falatka | kicsi, a pultról |
 | *ogitartekoa* | szendvics | közepes, kenyérben |
@@ -91,7 +91,7 @@ A baszk bárkultúra három fő forma körül forog: a **pintxo** (kicsi, a pult
 
 Ezek a leggyakoribb töltelékek, amelyeket egy bár krétatábláján látni fogsz:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *tortilla* | tortilla (krumplis omlett) |
 | *txistorra* | txistorra (vékony kolbász) |

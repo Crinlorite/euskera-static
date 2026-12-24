@@ -109,7 +109,7 @@ Minden szomszédnál kövesd mindig ezeket az elemeket. Ha megvannak, a leírás
 
 ## Szókincs a szomszéd jelleméhez
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *jatorra* | rokonszenves, közvetlen |
 | *atsegina* | kedves, kellemes |
@@ -147,7 +147,7 @@ Kövesd ezt a sablont, és töltsd ki a saját valódi (vagy ha jobban tetszik, 
 
 Ha jobban össze akarod fűzni a leírásokat, ezek az egyszerű kötőszavak segítenek:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *eta* | és |
 | *baina* | de |

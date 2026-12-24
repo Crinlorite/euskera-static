@@ -130,7 +130,7 @@ A foglalkozás és a hely összekapcsolása teszi teljessé egy szomszéd bemuta
 
 ## Családi állapot (hasznos szókincs)
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *ezkonduta dago* | házas |
 | *ezkongabea da* | egyedülálló, nőtlen/hajadon |

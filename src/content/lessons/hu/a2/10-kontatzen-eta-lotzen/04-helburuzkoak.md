@@ -19,7 +19,7 @@ exercises:
   - Ez egy app a baszk nyelv tanulásához
   - Ez egy éppen baszkul tanuló app
   answer: 2
-  explanation: '*-tzeko* = azért, hogy + főnévi igenév: ikas**teko** = hogy tanuljunk, tanuláshoz. (Igen, mint a Kaixo 😄.)'
+  explanation: '*-tzeko* = a cél kifejezése („azért, hogy…” + felszólító módú ragozott ige, vagy -áshoz/-éshez): ikas**teko** = hogy tanuljunk, tanuláshoz. (Igen, mint a Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
   type: multiple-choice
   prompt: Mozgást jelentő igékkel (joan, etorri) a "-ni megy/jön" szerkezet…
@@ -66,7 +66,7 @@ exercises:
   - eu: ikastera
     es: tanulni (mozgással)
   - eu: bazkaltzera
-    es: enni (mozgással)
+    es: ebédelni (mozgással)
   - eu: erostera noa
     es: megyek vásárolni
   - eu: bisitatzera etorri dira

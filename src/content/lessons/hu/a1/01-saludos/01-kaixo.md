@@ -51,7 +51,7 @@ exercises:
   - eu: Egun on
     es: Jó reggelt
   - eu: Eguerdi on
-    es: Jó delet
+    es: Jó napot (délben)
   - eu: Arratsalde on
     es: Jó napot (délután)
   - eu: Gabon
@@ -87,14 +87,14 @@ exercises:
     es: Köszönöm szépen
 ---
 
-Baszkul a köszönés a napszaktól függően változik. Az univerzális és leggyakoribb formula a **Kaixo**, amelyet a nap bármely szakában szinte bárkinek mondhatsz — akárcsak a magyar "szia" szót. A **Hepa** és az **Aupa** még közvetlenebb változatok, főleg fiatalok és barátok között.
+Baszkul a köszönés a napszaktól függően változik. Az univerzális és leggyakoribb formula a **Kaixo**, amelyet a nap bármely szakában szinte bárkinek mondhatsz — hasonlít a magyar "szia" köszönéshez, csak annál tágabb körben (idegenekkel is) használható. A **Hepa** és az **Aupa** még közvetlenebb változatok, főleg fiatalok és barátok között.
 
 ## Köszönések napszakok szerint
 
-| Mikor | Euskera | Magyar |
+| Mikor | Baszk | Magyar |
 |---|---|---|
 | Reggel, délig | *Egun on* | Jó reggelt |
-| Délben / ebédidőben | *Eguerdi on* | Jó delet |
+| Délben / ebédidőben | *Eguerdi on* | Jó napot (délben) |
 | Délután, ebéd után | *Arratsalde on* | Jó napot (délután) |
 | Este és esti búcsúzáskor | *Gabon* | Jó estét / Jó éjszakát |
 | Bármikor | *Kaixo* / *Hepa* / *Aupa* | Szia |

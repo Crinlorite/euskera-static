@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: megismerni (valakit)
   - eu: oroitzapen
-    es: emlékszem
+    es: emlék
   - eu: bidaiatu
     es: utazni
   - eu: ezkondu
@@ -115,7 +115,7 @@ Egy tipikus múlt idejű elbeszélés a funkció szerint keveri az igeidőket:
 
 Hogy összefűzd, mi történt:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Először / az elején | *Lehenengo* / *Hasieran* |
 | Ezután | *Ondoren* |
@@ -131,7 +131,7 @@ Hogy összefűzd, mi történt:
 
 Ezek a szerkezetek minden életrajzban vagy személyes beszámolóban előfordulnak:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | 1990-ben születtem | *1990ean **jaio nintzen*** |
 | Tolosában nőttem fel | *Tolosan **hazi nintzen*** |
@@ -146,7 +146,7 @@ Ezek a szerkezetek minden életrajzban vagy személyes beszámolóban előfordul
 
 ## Életrajzi időhatározók
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | X évvel ezelőtt | *Duela X urte* |
 | 1985-ben | *1985ean* |
@@ -180,7 +180,7 @@ Gyakorlati recept az A2 szinthez:
 
 ## Kérdések egy interjúhoz
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Hol születtél? | *Non jaio zinen?* |
 | Mikor kezdtél dolgozni? | *Noiz hasi zinen lanean?* |

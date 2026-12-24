@@ -112,7 +112,7 @@ A haj és a szem leírásához baszkul nem az **izan** ("lenni") igét használj
 
 A "haj" szó **ile** (névelővel: *ilea*). A melléknevek utána állnak, és csak az utolsó kapja meg az `-a` végződést:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *ile beltza* | fekete haj |
 | *ile horia* | szőke haj |
@@ -133,7 +133,7 @@ A "haj" szó **ile** (névelővel: *ilea*). A melléknevek utána állnak, és c
 
 A hajjal ellentétben a "szemek" **többes számú** (*begiak*). Ezért a melléknevek is többes számba kerülnek (`-ak`), és a **ditut / ditu** alakot használjuk:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *begi urdinak* | kék szem |
 | *begi marroiak* | barna szem |
@@ -149,7 +149,7 @@ A hajjal ellentétben a "szemek" **többes számú** (*begiak*). Ezért a mellé
 
 Ha azt akarod mondani, hogy "X-et visel" vagy "X-es", a baszknak van egy nagyon termékeny toldaléka: **-duna** (egyes szám) / **-dunak** (többes szám). A főnévhez kapcsolódik, és az illető "a szemüveges", "a szakállas" lesz...
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *betaurrekoduna* | szemüveges |
 | *bizarduna* | szakállas |

@@ -81,14 +81,14 @@ A kis boltokban sorban állnak. Az alapformula belépéskor:
 
 Amikor sorra kerülsz, ezt mondják:
 
-- **Zer nahi duzu?** — Mit kérsz?
+- **Zer nahi duzu?** — Mit kér?
 - **Esan!** — Mondja!
 
 ## Kérd, amit szeretnél
 
 Három gyakori mód, a közvetlenebbtől az udvariasabbig:
 
-| Euskera | Magyar | Hangnem |
+| Baszk | Magyar | Hangnem |
 |---|---|---|
 | **Eman kilo bat sagar, mesedez.** | Adjon egy kiló almát, kérem. | közvetlen, semleges |
 | **Jarriko al didazu kilo bat sagar?** | Adna nekem egy kiló almát? | udvarias (jövő idő + udvariasság) |
@@ -101,7 +101,7 @@ Három gyakori mód, a közvetlenebbtől az udvariasabbig:
 - **Nolakoa nahi duzu?** — Milyet szeretne? (milyen minőségűt / fajtát)
 - **Zenbat nahi duzu?** — Mennyit szeretne?
 - **Besterik?** / **Besterik nahi duzu?** — Még valamit?
-- **Pentsatu duzu?** — Átgondolta?
+- **Pentsatu duzu?** — Eldöntötte már?
 
 És a végén:
 

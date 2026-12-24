@@ -106,15 +106,15 @@ Az utazós egység lezárása: a hazatérés. Mert az utazás nem a leszállásk
 
 ## A beszámoló: a bevált szerkezet
 
-**Mikor + hol + mit csináltatok + egy anekdota + az ítélet.**
+**Mikor + hol + mit csináltatok + egy anekdota + az értékelés.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
 Figyeld meg az igeidők keverését, amelyet már uralsz: *joan ginen* (egyszeri) + *jaisten ginen* (az utazás alatti szokás) + *zen* (leírás).
 
-## Ítélő mondatok
+## Értékelő mondatok
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Fantasztikusan éreztük magunkat | *Primeran pasatu genuen* |
 | Megérte | *Merezi izan zuen* |

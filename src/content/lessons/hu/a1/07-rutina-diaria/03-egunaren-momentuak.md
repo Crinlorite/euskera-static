@@ -106,7 +106,7 @@ A baszkban a napszakok két kulcstoldalékkal működnek: **`-(e)an`** ("-ban/-b
 
 ## Az alapszavak
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *goiza* | a reggel, a délelőtt |
 | *eguerdia* | a dél |
@@ -118,7 +118,7 @@ A baszkban a napszakok két kulcstoldalékkal működnek: **`-(e)an`** ("-ban/-b
 
 Ahhoz, hogy megmondd, mikor (a nap melyik szakában) történik valami, tedd a tőhöz az **-(e)an** toldalékot:
 
-| Mikor | Euskera |
+| Mikor | Baszk |
 |---|---|
 | reggel, délelőtt | **goizean** |
 | délben | **eguerdian** |
@@ -132,11 +132,11 @@ Ahhoz, hogy megmondd, mikor (a nap melyik szakában) történik valami, tedd a t
 >
 > *Gauean lo egiten dut.* — Éjjel alszom.
 
-## "Reggel … órakor / délután … órakor" — az `-(e)ko` toldalék
+## "Reggel … óra / délután … óra" — az `-(e)ko` toldalék
 
 Ha azt akarod pontosítani, **a nap melyik szakában** van az adott óra, a napszakot **-(e)ko** toldalékkal az óra elé teszed:
 
-| Pontos idő | Euskera |
+| Pontos idő | Baszk |
 |---|---|
 | reggel 8 óra | **goizeko zortziak** |
 | dél, 12 óra | **eguerdiko hamabiak** |
@@ -151,7 +151,7 @@ Ha azt akarod pontosítani, **a nap melyik szakában** van az adott óra, a naps
 
 Ezek minden nap elő fognak jönni:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *gaur* | ma |
 | *atzo* | tegnap |
@@ -171,4 +171,4 @@ Ezek minden nap elő fognak jönni:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Ma este tízkor vacsorázom.
 
-> **Kulturális megjegyzés:** Euskal Herria híres az *iluntze*-jéről — arról az alkonyati órán, amikor a baráti társaságok *poteo*-ra (bárról bárra járásra) indulnak. Ez se nem délután, se nem éjszaka: önálló arculatú napszak.
+> **Kulturális megjegyzés:** Euskal Herria híres az *iluntze*-jéről — arról az alkonyati óráról, amikor a baráti társaságok *poteo*-ra (bárról bárra járásra) indulnak. Ez se nem délután, se nem éjszaka: önálló arculatú napszak.

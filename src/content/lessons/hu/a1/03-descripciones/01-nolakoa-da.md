@@ -101,7 +101,7 @@ Ha azt akarod leírni, milyen egy ember vagy egy dolog **tartósan** (külsőre,
 
 ## A kérdés
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Nolakoa zara?* | Milyen vagy? ("te") |
 | *Nolakoa da?* | Milyen? ("ő") |
@@ -123,7 +123,7 @@ A séma nagyon szabályos. A melléknév mindig megkapja a névelő `-a` végző
 
 ## Alapvető melléknevek az általános külsőre
 
-| Euskera | Magyar | Ellentéte |
+| Baszk | Magyar | Ellentéte |
 |---|---|---|
 | *altua* | magas | *baxua* (alacsony) |
 | *handia* | nagy | *txikia* (kicsi) |

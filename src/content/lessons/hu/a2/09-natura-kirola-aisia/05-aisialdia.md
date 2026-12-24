@@ -93,7 +93,7 @@ Az egység lezárása: **a városi szabadidő** — koncertek, színház, múzeu
 
 ## A hétvégi menü
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A koncert | *kontzertua* |
 | A színház (épület) | *antzokia* |
@@ -107,7 +107,7 @@ Az egység lezárása: **a városi szabadidő** — koncertek, színház, múzeu
 
 ## A jegyek
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A belépőjegy | *sarrera* |
 | Jegyet venni | *sarrerak erosi* |

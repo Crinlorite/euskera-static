@@ -74,11 +74,11 @@ exercises:
     - { eu: "astean behin", es: "hetente egyszer" }
 ---
 
-Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (házimunkáról) beszélj. Baszkul az igéket általában **partizipio** alakban adják meg (`-tu`, `-i`, `-n`), ez a "szótári" alak: *garbitu*, *prestatu*, *jaso*…
+Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (házimunkáról) beszélj. Baszkul az igéket általában **particípium** alakban adják meg (`-tu`, `-i`, `-n`), ez a "szótári" alak: *garbitu*, *prestatu*, *jaso*…
 
 ## Kulcsigék
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *garbitu* | takarítani, tisztítani |
 | *prestatu* | elkészíteni |
@@ -116,7 +116,7 @@ Ha egy cselekvés rendszeresen ismétlődik (minden nap, minden héten…), az i
 | Berak | *Aitak bazkaria **prestatzen du**.* | Az apám készíti el az ebédet. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Mi vásárolunk be. |
 
-> Ebben a leckében nem kell uralnod a ragozást. Jegyezd meg a **`-t(z)en` + dut/du** mintát, hogy a napirendedről beszélhess.
+> Ebben a leckében nem kell tökéletesen tudnod a ragozást. Jegyezd meg a **`-t(z)en` + dut/du** mintát, hogy a napirendedről beszélhess.
 
 ## Gyakoriság
 

@@ -95,7 +95,7 @@ Egy élő naptár tele van találkozókkal és elfoglaltságokkal. Ez a lecke me
 
 ## Kulcsszókincs
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *hitzordua* | időpont, találkozó (megbeszélt időpont valakivel) |
 | *bilera* | megbeszélés, értekezlet |

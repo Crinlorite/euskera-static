@@ -151,7 +151,7 @@ Három alapige folyton elő fog fordulni: a **joan** (menni), az **etorri** (jö
 
 ## Más hasznos mozgást kifejező igék
 
-| Euskera | Magyar | Példa |
+| Baszk | Magyar | Példa |
 |---|---|---|
 | *sartu* | bemenni | *Tabernan sartu naiz.* — Bementem a bárba. |
 | *irten* | kimenni | *Etxetik irten naiz.* — Kimentem a házból. |

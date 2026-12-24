@@ -89,7 +89,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 
 ## A próbafülkében
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Felpróbálhatom? | *Probatu dezaket?* |
 | A próbafülke | *probagela* |
@@ -112,7 +112,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 
 ## Cserélni és visszavinni
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ki szeretném cserélni | *Aldatu nahi dut* |
 | Vissza szeretném vinni | *Itzuli nahi dut* |

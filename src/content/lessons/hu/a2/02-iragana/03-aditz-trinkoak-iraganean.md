@@ -142,10 +142,10 @@ Ez a kulcskérdés. Nagyjából:
 
 | Alak | A múlt típusa | Példa |
 |---|---|---|
-| **Joan nintzen** (analitikus + partizipio) | Egyszeri, lezárt, befejezett esemény | *Atzo Bilbora **joan nintzen** zortzietan.* (= tegnap elmentem Bilbaóba) |
+| **Joan nintzen** (analitikus + particípium) | Egyszeri, lezárt, befejezett esemény | *Atzo Bilbora **joan nintzen** zortzietan.* (= tegnap elmentem Bilbaóba) |
 | **Nindoan** (szintetikus) | Folyamatban lévő cselekvés, szokás, múltbeli leírás | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= éppen Bilbao felé tartottam, amikor megláttam egy ismerőst) |
 
-> **Gyors szabály:** a szintetikus alak (*nindoan, nentorren, nenbilen*) a múlt **jelenetét** írja le. A partizipiós alak (*joan nintzen, etorri nintzen*) a múlt **eseményét** meséli el. A magyarban ezt gyakran igekötővel érzékeltetjük: "mentem / éppen mentem" kontra "elmentem".
+> **Gyors szabály:** a szintetikus alak (*nindoan, nentorren, nenbilen*) a múlt **jelenetét** írja le. A particípiumos alak (*joan nintzen, etorri nintzen*) a múlt **eseményét** meséli el. A magyarban ezt gyakran igekötővel érzékeltetjük: "mentem / éppen mentem" kontra "elmentem".
 
 ## NOR-NORK szintetikus igék: *neukan*, *nekien*
 

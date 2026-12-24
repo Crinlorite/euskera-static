@@ -71,9 +71,9 @@ A "nem tudni, nem lehet" kifejezésére ráadásul külön szó van: **ezin**.
 
 A legegyszerűbb, és ezt fogod a legtöbbet hallani:
 
-> **partizipioa + ahal + segédige**
+> **particípium + ahal + segédige**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | El tudsz jönni? | *Etorri **ahal zara**?* |
 | Bemehetek? | *Sartu **ahal naiz**?* |
@@ -97,7 +97,7 @@ Ez maga a lehetőség (potenciális) mód, külön segédigével. Két sorozata 
 | zuek | **dezakezue** | ti tudjátok |
 | haiek | **dezakete** | ők tudják |
 
-> **végződés nélküli partizipioa + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
+> **végződés nélküli particípium + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
 
 ### Tárgyatlan igék (NOR): *naiteke*
 
@@ -120,10 +120,10 @@ Ez maga a lehetőség (potenciális) mód, külön segédigével. Két sorozata 
 
 | Típus | Szerkezet | Példa |
 |---|---|---|
-| Tárgyas | partizipio (a jellegzetes végződés nélkül) + *dezaket* stb. | *Liburua **irakur dezakezu*** (el tudod olvasni a könyvet) |
-| Tárgyatlan | partizipio (a jellegzetes végső végződés nélkül) + *naiteke* stb. | *Etor **zaitezke**?* (el tudsz jönni?) |
+| Tárgyas | particípium (a jellegzetes végződés nélkül) + *dezaket* stb. | *Liburua **irakur dezakezu*** (el tudod olvasni a könyvet) |
+| Tárgyatlan | particípium (a jellegzetes végső végződés nélkül) + *naiteke* stb. | *Etor **zaitezke**?* (el tudsz jönni?) |
 
-> **Az ige töve:** az ahalerában a partizipio "csonkítva" jelenik meg (ez a tő, vagy *aditzoina*): lemarad az *-i* végződés (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), és a *-tu / -du* is (*ulertu → uler*, *hartu → har*, *saldu → sal*); az *-n* végűek nem változnak (*jan → jan*, *egin → egin*). Ez jellegzetes formai jegy.
+> **Az ige töve:** az ahalerában a particípium "csonkítva" jelenik meg (ez a tő, vagy *aditzoina*): lemarad az *-i* végződés (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), és a *-tu / -du* is (*ulertu → uler*, *hartu → har*, *saldu → sal*); az *-n* végűek nem változnak (*jan → jan*, *egin → egin*). Ez jellegzetes formai jegy.
 
 ## *Ezin* — nem tudni
 
@@ -131,7 +131,7 @@ A lehetőség tagadásának saját szava van: **ezin**.
 
 > **ezin + segédige + ige**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Nem tudok eljönni | *Ezin **naiz etorri*** |
 | Nem tudok elmenni | *Ezin naiz joan* |
@@ -164,7 +164,7 @@ Mindhárom együtt él. Az A2 szinten az első kettőt használd, és mindegyike
 
 ## *Ahal izan* más igeidőkben
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | El tudtam menni | *Joan ahal izan naiz* |
 | El tudok majd menni | *Joan ahal izango naiz* |

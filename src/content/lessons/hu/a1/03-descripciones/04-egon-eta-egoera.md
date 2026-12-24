@@ -162,4 +162,4 @@ Az állapotok mellett az **egon** igével azt is megmondjuk, **hol** van valaki 
 - *Maialen lanean dago.* — Maialen a munkahelyén van.
 - *Liburuak mahaian daude.* — A könyvek az asztalon vannak.
 
-> Ez érdekes módon fedi az *izan* használatát: *Ni ikaslea naiz* ("diák vagyok" = foglalkozás, tulajdonság), de *Ni ikastetxean nago* ("az iskolában vagyok" = hely). A következő leckében szembeállítva is megnézzük.
+> Ez érdekes módon átfedi az *izan* használatát: *Ni ikaslea naiz* ("diák vagyok" = foglalkozás, tulajdonság), de *Ni ikastetxean nago* ("az iskolában vagyok" = hely). A következő leckében szembeállítva is megnézzük.

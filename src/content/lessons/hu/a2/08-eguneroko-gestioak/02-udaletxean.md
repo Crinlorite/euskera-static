@@ -19,7 +19,7 @@ exercises:
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = a lakosnyilvántartás; *errolda-agiria* = a lakcímigazolás. Az önkormányzat legtöbbet kért papírja.'
+  explanation: '*Errolda* = a lakcímnyilvántartás; *errolda-agiria* = a lakcímigazolás. Az önkormányzat legtöbbet kért papírja.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: A "Hitzordua eskatu behar duzu webgunean" azt jelenti, hogy…
@@ -58,7 +58,7 @@ exercises:
   - eu: udaletxea
     es: az önkormányzat, a városháza
   - eu: errolda
-    es: a lakosnyilvántartás
+    es: a lakcímnyilvántartás
   - eu: errolda-agiria
     es: lakcímigazolás
   - eu: NANa
@@ -104,10 +104,10 @@ A felnőtt élet főellensége: **az ügyintézés**. Lélegezz: tíz jól megv�
 
 ## Az ügyintézés szókincse
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Az önkormányzat, a városháza | *udaletxea* |
-| A lakosnyilvántartás / bejelentkezni | *errolda / erroldatu* |
+| A lakcímnyilvántartás / bejelentkezni | *errolda / erroldatu* |
 | A lakcímigazolás | *errolda-agiria* |
 | Az irat, az igazolás | *agiria* |
 | A személyi igazolvány | *NANa* |
@@ -146,4 +146,4 @@ A felnőtt élet főellensége: **az ügyintézés**. Lélegezz: tíz jól megv�
 >
 > ***Nork sinatu behar du**?* — Kinek kell aláírnia?
 
-> **Megjegyzés:** a *hitzordua* szó szerint "a szó órája" (*hitza* + *ordua*) — orvosi, hivatali vagy randevú: ugyanaz a szó. A szövegkörnyezet (és az arckifejezésed) elvégzi a többit. 😄
+> **Megjegyzés:** a *hitzordua* szó szerint "a szó órája" (*hitza* + *ordua*) — orvosi időpont, hivatali időpont vagy randevú: ugyanaz a szó. A szövegkörnyezet (és az arckifejezésed) elvégzi a többit. 😄

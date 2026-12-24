@@ -118,7 +118,7 @@ Egy környék vagy település tipikus leírása ezt a sorrendet követi:
 
 ## A leírás szókincse
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *handi* | nagy |
 | *txiki* | kicsi |

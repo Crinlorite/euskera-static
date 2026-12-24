@@ -19,17 +19,17 @@ exercises:
   - Múlt vasárnap a hegyekben voltam
   - Éppen a hegyekbe tartok
   answer: 1
-  explanation: '*Ohi*: a partizipio és a segédige közé téve = szokni: joan **ohi** naiz = járni szoktam. Ez A szokás jelölője.'
+  explanation: '*Ohi*: a particípium és a segédige közé téve = szokni: joan **ohi** naiz = járni szoktam. Ez A szokás jelölője.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
   prompt: Hová kerül az "ohi"?
   options:
   - A mondat végére
   - A főige elé
-  - A partizipio és a segédige közé
+  - A particípium és a segédige közé
   - A mondat elejére
   answer: 2
-  explanation: 'Partizipio + **ohi** + segédige: bazkaldu **ohi** dugu, etorri **ohi** da. Se elé, se a végére.'
+  explanation: 'Particípium + **ohi** + segédige: bazkaldu **ohi** dugu, etorri **ohi** da. Se elé, se a végére.'
 - id: ex-a2-et5-mc3
   type: multiple-choice
   prompt: 'Válaszd ki a MÚLTBELI SZOKÁSRÓL szóló mondatot:'
@@ -45,7 +45,7 @@ exercises:
   prompt: A nagymamánál szoktunk ebédelni = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
-  explanation: 'A szokás varázsszócskája a partizipio és a segédige között: bazkaldu **ohi** dugu.'
+  explanation: 'A szokás varázsszócskája a particípium és a segédige között: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
   prompt: 'Régen dohányozni szoktam, most nem dohányzom, és holnap sem fogok: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
@@ -60,7 +60,7 @@ exercises:
   - eu: egin ohi dut
     es: csinálni szoktam
   - eu: bazkaldu ohi dugu
-    es: enni szoktunk
+    es: ebédelni szoktunk
   - eu: etorri ohi da
     es: jönni szokott
   - eu: erre ohi nuen
@@ -100,13 +100,13 @@ exercises:
     es: 'MOST: éppen megyek'
 ---
 
-Az egység utolsó leckéje — és egy hatalmas ciklus lezárása: mivel a jövő idő már a zsebedben van, **mindhárom igeidőt uralod**. Ez a lecke hozzáteszi a habot a tortán (*ohi*, a baszk "szokni"), és arra késztet, hogy ugyanazt a gondolatot végigvidd múlton, jelen-szokáson és jövőn. Pontosan ezt akarja hallani egy A2-es vizsgabizottság.
+Az egység utolsó leckéje — és egy hatalmas ciklus lezárása: mivel a jövő idő már a zsebedben van, **mindhárom igeidőt uralod**. Ez a lecke felteszi a habot a tortára (*ohi*, a baszk "szokni"), és arra késztet, hogy ugyanazt a gondolatot végigvidd múlton, jelen-szokáson és jövőn. Pontosan ezt akarja hallani egy A2-es vizsgabizottság.
 
 ## "Ohi" — a baszk szokni
 
-> **partizipio + ohi + segédige**
+> **particípium + ohi + segédige**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Biciklivel szoktam munkába járni | *Lanera bizikletaz joan **ohi** naiz* |
 | A nagymamánál szoktunk ebédelni | *Amonaren etxean bazkaldu **ohi** dugu* |
@@ -115,14 +115,14 @@ Az egység utolsó leckéje — és egy hatalmas ciklus lezárása: mivel a jöv
 
 Két megjegyzés:
 
-1. **A helye kötött**: a partizipio és a segédige között. *Joan ohi naiz* ✓ — soha *ohi joan naiz*.
+1. **A helye kötött**: a particípium és a segédige között. *Joan ohi naiz* ✓ — soha *ohi joan naiz*.
 2. **Múlt idejű segédigével** a "régen szoktam" jelentést kapod: *joan ohi nintzen* (járni szoktam régen). Ez közeli rokona a már ismert folyamatos múltnak (*joaten nintzen*) — az *ohi* a szokást hangsúlyozza.
 
 > **És "ohi" nélkül?** A szokásos jelen (*joaten naiz*) már önmagában is szokást fejez ki. Az *ohi* elegáns nyomatékosítás, nagyon jellemző az írott szövegekre és a vizsgákra. Akkor használd, ha választékosan akarsz hangzani: *Igandeetan hondartzara joan ohi gara.*
 
 ## A szokást kísérő határozószók
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Általában | *normalean* |
 | Legtöbbször | *gehienetan* |
@@ -134,7 +134,7 @@ Két megjegyzés:
 
 ## Az igeidők teljes térképe (a végső puskád)
 
-| Gondolat | Euskera | Igeidő |
+| Gondolat | Baszk | Igeidő |
 |---|---|---|
 | Járok (szokás) | *joaten naiz* / *joan ohi naiz* | szokásos jelen |
 | Éppen megyek | *joaten ari naiz* | folyamatban lévő jelen |

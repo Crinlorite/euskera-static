@@ -55,11 +55,11 @@ exercises:
     es: sógornő
 ---
 
-A szülőkön, testvéreken és gyerekeken túl a család nagybácsikkal, unokatestvérekkel, unokaöcsökkel és a házasság révén szerzett rokonokkal bővül. Íme a leggyakrabban használt szókincs.
+A szülőkön, testvéreken és gyerekeken túl a család nagybácsikkal és nagynénikkel, unokatestvérekkel, unokaöcsökkel és unokahúgokkal, valamint a házasság révén szerzett rokonokkal bővül. Íme a leggyakrabban használt szókincs.
 
 ## Nagybácsik, nagynénik és unokatestvérek
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *osaba* | nagybácsi |
 | *izeba* | nagynéni |
@@ -69,7 +69,7 @@ A szülőkön, testvéreken és gyerekeken túl a család nagybácsikkal, unokat
 
 ## Házasság révén szerzett rokonok
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *aitaginarreba* | após |
 | *amaginarreba* | anyós |

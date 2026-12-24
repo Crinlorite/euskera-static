@@ -16,7 +16,7 @@ exercises:
   prompt: Ni Egoitz ___.
   answers:
   - naiz
-  explanation: A "Naiz" az "izan" (van, valami/valaki) ige "én" személyű alakja.
+  explanation: A "Naiz" az "izan" (lenni) ige "én" személyű alakja.
 - id: ex-02-pres-mc1
   type: multiple-choice
   prompt: 'Azt szeretnéd mondani: "Maialen vagyok". Hogyan mondod?'
@@ -48,7 +48,7 @@ A baszk bemutatkozáshoz egy nagyon egyszerű formula is elég: **Ni** (én) + a
 
 ## A minta
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Ni Egoitz naiz.* | Egoitz vagyok. |
 | *Ni Maialen naiz.* | Maialen vagyok. |
@@ -70,4 +70,4 @@ Ha már bemutatkoztál, természetes, hogy megkérdezed, hogy van a másik:
 - *Ondo, eskerrik asko.* → Jól, köszönöm.
 - *Ni ere ondo.* → Én is jól.
 
-Ezzel a három mondattal már egy teljes, udvarias köszönést le tudsz bonyolítani.
+Ezzel a három mondattal már le tudsz folytatni egy teljes, udvarias üdvözlést.

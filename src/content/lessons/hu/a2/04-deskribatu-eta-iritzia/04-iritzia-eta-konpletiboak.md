@@ -31,7 +31,7 @@ exercises:
   - hala ere
   - -lako
   answer: 3
-  explanation: 'A *-lako* az okhatározói alárendelő toldalék: *etorri delako* = "mert eljött". A *Zeren* a mondat eleji kötőszó-változat.'
+  explanation: 'A *-lako* az okhatározói alárendelő toldalék: *etorri delako* = "mert eljött". A *zeren* a mondat eleji kötőszó-változat.'
 - id: ex-a2-de4-fb1
   type: fill-in-blank
   prompt: Tudom, hogy el fog jönni = Badakit etorriko ___ .
@@ -89,7 +89,7 @@ Az A2 szinten a véleménynyilvánítás az egyik **kulcskompetencia**. Ez a lec
 
 ## Vélemény bevezetése
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Azt hiszem, hogy… | *Uste dut...* |
 | Úgy tűnik nekem, hogy… | *Iruditzen zait...* |
@@ -110,11 +110,11 @@ Ha a vélemény egy másik mondatot vezet be, az alárendelt ige **-(e)la** ("ho
 | *da* | *dela* | hogy van / hogy az |
 | *naiz* | *naizela* | hogy (én) vagyok |
 | *zara* | *zarela* | hogy te vagy |
-| *du* | *duela* | hogy neki van (azt) |
+| *du* | *duela* | hogy neki van (az) |
 | *ditu* | *dituela* | hogy neki vannak (azok) |
-| *dut* | *dudala* | hogy nekem van (azt) |
+| *dut* | *dudala* | hogy nekem van (az) |
 | *zen* | *zela* | hogy volt |
-| *nuen* | *nuela* | hogy nekem volt (azt) |
+| *nuen* | *nuela* | hogy nekem volt (az) |
 | *etorriko da* | *etorriko **dela*** | hogy el fog jönni |
 
 > *Uste dut Anboto pozik **dagoela**.* — Azt hiszem, Anboto boldog.
@@ -127,7 +127,7 @@ Ha a vélemény egy másik mondatot vezet be, az alárendelt ige **-(e)la** ("ho
 
 Ha azt mondod, "**nem hiszem, hogy** + ige", az alárendelt mondat toldaléka **-enik**-re változik:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Nem hiszem, hogy jó | *Ez dut uste ona **denik*** |
 | Nem hiszem, hogy eljönnek | *Ez dut uste etorriko **direnik*** |
@@ -139,7 +139,7 @@ Ha azt mondod, "**nem hiszem, hogy** + ige", az alárendelt mondat toldaléka **
 
 Ezek a szerkezetek melléknevet + *da* + -ela végű mondatot kapcsolnak össze:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Világos, hogy… | *Argi dago + -(e)la* |
 | Fontos, hogy… | *Garrantzitsua da + -tzea* |
@@ -160,7 +160,7 @@ Az **ok** ("mert") kifejezésére két út van:
 
 > **ige + -lako**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Mert eljött | *Etorri **delako*** |
 | Mert éhes vagyok | *Goseak nagoelako* (vagy *gose naizelako*) |
@@ -173,7 +173,7 @@ Az **ok** ("mert") kifejezésére két út van:
 
 ### A *zeren* kötőszó (a mondat elején)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Mert fontos | *…, **zeren** garrantzitsua baita* |
 | …, hiszen eljött | *…, **zeren** etorri baita* |
@@ -192,7 +192,7 @@ Az **ok** ("mert") kifejezésére két út van:
 
 ## Hasznos szerkezetek listában
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Azt gondolom, fontos | *Garrantzitsua **dela** uste dut* |
 | Tudom, hogy igaza van | *Arrazoia **duela** badakit* |
@@ -204,7 +204,7 @@ Az **ok** ("mert") kifejezésére két út van:
 ## Gyakori csapdák
 
 1. **Ne feledd a kettős arcot: -ela állításban, -enik a vélemény tagadásában.**
-2. **Az -ela toldalék a ragozott igéhez tapad**, nem a partizipióhoz: *etorriko da → etorriko **dela***.
+2. **Az -ela toldalék a ragozott igéhez tapad**, nem a particípiumhoz: *etorriko da → etorriko **dela***.
 3. **Egyes nyelvek (például a spanyol) erős vélemény kifejezésére kötőmódot használnak**; a baszkban nincs ilyen éles különbség: az *uste dut ondo dagoela* (azt hiszem, jól van) és a *ez dut uste ondo dagoenik* (nem hiszem, hogy jól van) eltérő toldalékokat használ, de nem formális "kötőmódot".
 
 > **Pedagógiai megjegyzés:** a *Nire ustez + mondat + -lako + mondat* formula valószínűleg az A2 leghasznosabb eszköze a véleménynyilvánításhoz és az érveléshez. Mintapélda:

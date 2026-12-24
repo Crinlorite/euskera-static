@@ -99,7 +99,7 @@ exercises:
 
 Az A2 szint megnyitja előtted az utat, hogy arról beszélj, hogy érzed magad testileg: mikor vagy beteg, mi fáj, és mit írt fel az orvos. Az A1-ből már ismert alapszerkezet (*mina daukat*) konkrét szókinccsel, egészségügyi szakemberekkel és rendelői párbeszédekkel bővül.
 
-## Hogyan mondd, hogy "beteg vagyok"
+## Hogyan mondjuk, hogy "beteg vagyok"
 
 Baszkul több gyakori mód van:
 
@@ -114,7 +114,7 @@ Baszkul több gyakori mód van:
 
 Ahogy az A1-ben, a tüneteket az *eduki* (birtokolni, van valamije) igével képezzük:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Lázam van | *Sukarra **daukat*** |
 | Köhögök | *Eztula **daukat*** |
@@ -129,7 +129,7 @@ A **fájdalom** baszkul főnév (*mina*), és a testrésszel **NONGO (-ko)** ese
 
 > **testrész + -ko + mina + daukat**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Fáj a fejem | *Buruko mina daukat* |
 | Fáj a torkom | *Eztarriko mina daukat* |
@@ -144,7 +144,7 @@ Egy másik nagyon gyakori forma, főleg ha valami "éppen most" fáj:
 
 ## A rendelőben
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Mi a baj? / Mi a panasza? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Mióta? | *Noiztik?* |
@@ -155,7 +155,7 @@ Egy másik nagyon gyakori forma, főleg ha valami "éppen most" fáj:
 
 ## Szakemberek és helyek
 
-| Hely / Személy | Euskera |
+| Hely / Személy | Baszk |
 |---|---|
 | Az egészségügyi központ | *anbulatorioa* |
 | A kórház | *ospitalea* |

@@ -136,13 +136,13 @@ Egyes számú NOR esetén:
 
 > **NORI + NOR + ige + NOR-NORI segédige**
 
-| Magyar | Euskera | Jelölés |
+| Magyar | Baszk | Jelölés |
 |---|---|---|
 | Tetszik nekem a mozi | *Niri zinea **gustatzen zait*** | NORI + egyes NOR + zait |
 | Tetszenek nekem a filmek | *Niri filmak **gustatzen zaizkit*** | NORI + többes NOR + zaizkit |
 | Jónak tűnik neked | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
 | Leesett neki egy könyv | *Hari liburu bat **erori zaio*** | NORI + egyes NOR + zaio |
-| Kiment a fejemből a kulcs (otthon felejtettem) | *Niri giltzak **ahaztu zaizkit*** | NORI + többes NOR + zaizkit |
+| Kimentek a fejemből a kulcsok (otthon felejtettem őket) | *Niri giltzak **ahaztu zaizkit*** | NORI + többes NOR + zaizkit |
 
 > **Trükk:** az érintett személy NORI (-ari/-ei) esetben áll, és általában a mondat elején. A dolog a nyelvtani alany, és az ige vele egyezik.
 
@@ -154,13 +154,13 @@ Ha múltbeli tetszésről beszélsz:
 >
 > *Ez zitzaion gustatu opari hori.* — Nem tetszett neki az az ajándék.
 
-> Vigyázat: *gustatu zitzaidan* (= tetszett, lezárt esemény) vagy *gustatzen zitzaidan* (= tetszeni szokott, szokás).
+> Vigyázat: *gustatu zitzaidan* (= tetszett, lezárt esemény) kontra *gustatzen zitzaidan* (= tetszeni szokott, szokás).
 
 ## *Iruditu* (tűnni) — személyes vélemény
 
 Az egyik leghasznosabb formula az A2 szinten:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Jónak tartom / Jó ötlet | *Ondo iruditzen zait* |
 | Érdekesnek tűnik | *Interesgarria iruditzen zait* |
@@ -170,7 +170,7 @@ Az egyik leghasznosabb formula az A2 szinten:
 
 ## *Ahaztu zait* — kiment a fejemből
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Kiment a fejemből | *Ahaztu zait* |
 | Otthon felejtettem a kulcsokat | *Giltzak ahaztu zaizkit* |

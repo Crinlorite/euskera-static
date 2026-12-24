@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK múlt idő: "ő neki (azt)". Befejezett múlt: "odaadta neki".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: 'Hogy mondják: "Megmondtam neked"?'
+  prompt: 'Hogy mondják: "Megmondtam neked (régebben)"?'
   options:
   - Esan dizut
   - Esan nizun
@@ -133,7 +133,7 @@ Hasonlítsd össze a jelen és a múlt időt:
 
 ## Példák szövegkörnyezetben
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Múlt héten megmondtam neked | *Esan **nizun** joan den astean* |
 | Odaadtam neki a kulcsokat | *Giltzak eman **nizkion*** |

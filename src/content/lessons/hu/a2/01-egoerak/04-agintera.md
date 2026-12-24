@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: "Hogy azt mondd: \"gyere\" egy személynek (*zu*), melyik alakot használod baszkul?"
+  prompt: "Ha azt akarod mondani, hogy \"gyere\" egy személynek (*zu*), melyik alakot használod baszkul?"
   options:
     - "Etorri zara"
     - "Etortzen zara"
@@ -30,12 +30,12 @@ exercises:
   - Leüljek?
   - Ne ülj le
   answer: 0
-  explanation: 'A leggyakoribb állító felszólítás egyszerűen a partizipióval képződik: *hartu* (fogd), *eseri* (ülj le). A "kérlek" a *mesedez*.'
+  explanation: 'A leggyakoribb állító felszólítás egyszerűen a particípiummal képződik: *hartu* (fogd), *eseri* (ülj le). A "kérlek" a *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Add nekem a vizet, kérlek = ___ ura, mesedez."
   answers: ["emadazu", "eman"]
-  explanation: "*Emadazu* = \"add nekem\" (az *eman* NOR-NORI-NORK felszólító alakja, *zu*-nak és *niri*-nek szólva). Elég maga a partizipio is: *Eman ura, mesedez*."
+  explanation: "*Emadazu* = \"add nekem\" (az *eman* NOR-NORI-NORK felszólító alakja, *zu*-nak és *niri*-nek szólva). Elég maga a particípium is: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -86,13 +86,13 @@ exercises:
     es: Ismételd meg, kérlek
 ---
 
-A **felszólító mód** (*agintera*) utasítások adására, kérésekre és tanácsadásra szolgál. Baszkul **sokkal egyszerűbb, mint amilyennek látszik**: a leggyakrabban használt alak szinte mindig megegyezik az ige **partizipiójával**.
+A **felszólító mód** (*agintera*) utasítások adására, kérésekre és tanácsadásra szolgál. Baszkul **sokkal egyszerűbb, mint amilyennek látszik**: a leggyakrabban használt alak szinte mindig megegyezik az ige **particípiumával**.
 
-## Az alapszabály: használd a partizipiót
+## Az alapszabály: használd a particípiumot
 
-Sok hétköznapi utasításban az ige segédige nélkül, partizipió alakban jelenik meg:
+Sok hétköznapi utasításban az ige segédige nélkül, particípium alakban jelenik meg:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Fogd | *Hartu* |
 | Ülj le | *Eseri* |
@@ -126,7 +126,7 @@ Néhány nagyon gyakori igének külön szintetikus felszólító alakja van. Ez
 
 Ha kettős tárgyú utasítást adsz ("add ide ezt", "mondd meg neki azt"), a baszknak nagyon hasznos tömör alakjai vannak:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Add ide (nekem) | *Emadazu* / *Eman iezadazu* |
 | Mondd meg nekem | *Esadazu* / *Esan iezadazu* |

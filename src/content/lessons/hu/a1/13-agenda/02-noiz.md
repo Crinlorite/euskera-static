@@ -96,7 +96,7 @@ A tervekről való beszédhez uralni kell az időhatározókat. Íme a múlt–j
 
 ## Az alaptengely
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *atzo* | tegnap |
 | *gaur* | ma |
@@ -110,7 +110,7 @@ Három rövid szó (*atzo, gaur, bihar*) és az *etzi* — ezekkel szinte bármi
 
 A "jövő hét", "jövő hónap" kifejezéséhez a **datorren** + főnév szerkezetet használjuk:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *datorren astean* | jövő héten |
 | *datorren astelehenean* | jövő hétfőn |
@@ -129,7 +129,7 @@ Az "ezen a héten", "ezen a hétvégén" kifejezésekhez:
 
 ## Más kulcsfontosságú időhatározók
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *orain* | most |
 | *gero* | később, aztán |

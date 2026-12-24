@@ -29,7 +29,7 @@ exercises:
   - Ebéd után
   - Ebéd helyett
   answer: 2
-  explanation: '*Ondoren* (vagy *eta gero*) a partizipio után = valami után: bazkaldu ondoren = ebéd után. Az ellentéte: *bazkaldu aurretik*.'
+  explanation: '*Ondoren* (vagy *eta gero*) a particípium után = valami után: bazkaldu ondoren = ebéd után. Az ellentéte: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
   prompt: 'Válaszd ki a helyes mondatot erre: "mielőtt elmész otthonról, kapcsold le a villanyt":'
@@ -50,7 +50,7 @@ exercises:
   type: fill-in-blank
   prompt: "Vacsora után sétálni megyünk = afaldu ___, paseatzera ateratzen gara."
   answers: ["ondoren", "eta gero", "ostean"]
-  explanation: "Partizipio + *ondoren* = valami után: afaldu ondoren. (Az *afaldu eta gero* is jó.)"
+  explanation: "Particípium + *ondoren* = valami után: afaldu ondoren. (Az *afaldu eta gero* is jó.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
@@ -63,9 +63,9 @@ exercises:
   - eu: txikia nintzenean
     es: amikor kicsi voltam
   - eu: bazkaldu aurretik
-    es: evés előtt
+    es: ebéd előtt
   - eu: bazkaldu ondoren
-    es: evés után
+    es: ebéd után
   - eu: lanera joan baino lehen
     es: mielőtt munkába megyek
   - eu: afaldu eta gero
@@ -116,7 +116,7 @@ A tegnap, a zehar-galderak kapcsán tanult **-n**-re épül (látod, hogy minden
 
 ## 2. darab: AURRETIK / BAINO LEHEN (előtt)
 
-**Partizipio + aurretik** (vagy az egyenértékű *baino lehen*):
+**Particípium + aurretik** (vagy az egyenértékű *baino lehen*):
 
 > *Lanera joan **aurretik**, kirola egiten dut.* — Mielőtt munkába megyek, sportolok.
 >
@@ -124,7 +124,7 @@ A tegnap, a zehar-galderak kapcsán tanult **-n**-re épül (látod, hogy minden
 
 ## 3. darab: ONDOREN / ETA GERO (után)
 
-**Partizipio + ondoren** (vagy *eta gero*):
+**Particípium + ondoren** (vagy *eta gero*):
 
 > *Bazkaldu **ondoren**, siesta txiki bat.* — Ebéd után egy kis szieszta.
 >

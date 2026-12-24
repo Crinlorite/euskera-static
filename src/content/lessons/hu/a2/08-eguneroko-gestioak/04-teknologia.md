@@ -95,7 +95,7 @@ A papírtól a pixelig: a **mindennapi technológia** leckéje. Olyan szókincs,
 
 ## A készülékek
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A számítógép | *ordenagailua* |
 | A laptop | *eramangarria* |
@@ -108,7 +108,7 @@ A papírtól a pixelig: a **mindennapi technológia** leckéje. Olyan szókincs,
 
 ## A hálózat és a fiókok
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A hálózat / az internet | *sarea / internet* |
 | A wifi | *wifia* |
@@ -126,7 +126,7 @@ A papírtól a pixelig: a **mindennapi technológia** leckéje. Olyan szókincs,
 
 ## A digitális igék
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Bekapcsolni / kikapcsolni | *piztu / itzali* |
 | Letölteni | *deskargatu / jaitsi* |
@@ -137,7 +137,7 @@ A papírtól a pixelig: a **mindennapi technológia** leckéje. Olyan szókincs,
 | Keresni (a neten) | *bilatu* |
 | Működni | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — A gép rosszul megy; kapcsold ki és be — az örök megoldás.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — A gép rosszul működik; kapcsold ki és be — az örök megoldás.
 >
 > *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — Elmentetted a fotókat? Semmit ne törölj!
 >

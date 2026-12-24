@@ -54,7 +54,7 @@ exercises:
   - eu: erretegia
     es: grillétterem
   - eu: sagardotegia
-    es: almaborház (sidrería)
+    es: almaborház
   - eu: pizzeria
     es: pizzéria
   - eu: hanburgeseria
@@ -83,11 +83,11 @@ Az első lépés, amikor étterembe mész: belépni, köszönni, asztalt kérni 
 
 ## Étkezőhelyek típusai
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *jatetxea* | étterem |
 | *erretegia* | grillétterem |
-| *sagardotegia* | almaborház (sidrería) |
+| *sagardotegia* | almaborház |
 | *taberna* | bár |
 | *pizzeria* | pizzéria |
 | *hanburgeseria* | hamburgerező |
@@ -140,4 +140,4 @@ Telefonon vagy személyesen szinte állandó a forgatókönyv:
 - **Hemen daukazue.** — Tessék.
 - **Karta nahi duzue?** — Kérik az étlapot?
 
-> **Kulturális megjegyzés:** az **elkarteak**, vagyis a gasztronómiai egyesületek, Euskal Herria jellegzetes helyei, ahol az ételt maguk a tagok főzik meg és takarítanak el. Nem nyilvános éttermekként működnek, de érdemes tudni róluk, mert ezt a szót rengetegszer hallani fogod.
+> **Kulturális megjegyzés:** az **elkarteak**, vagyis a gasztronómiai egyesületek, Euskal Herria jellegzetes helyei, ahol maguk a tagok főzik meg az ételt, és ők is takarítanak el. Nem nyilvános éttermekként működnek, de érdemes tudni róluk, mert ezt a szót rengetegszer hallani fogod.

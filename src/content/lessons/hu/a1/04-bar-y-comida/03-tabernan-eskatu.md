@@ -106,7 +106,7 @@ Ez a helyzetek 80%-át megoldja. Két dologra figyelj:
 | Mit kérsz | Baszkul |
 |---|---|
 | Egy kávét | *Kafe bat, mesedez.* |
-| Egy zurito (kis pohár) | *Zurito bat, mesedez.* |
+| Egy zuritót (kis pohár) | *Zurito bat, mesedez.* |
 | Egy vizet | *Ur bat, mesedez.* |
 | Egy vörösbort | *Ardo beltz bat, mesedez.* |
 | Egy almabort | *Sagardo bat, mesedez.* |
@@ -119,7 +119,7 @@ Hogy kicsit természetesebben és kevésbé "robotosan" hangozzál, más, ugyani
   - *Ebakia hartuko dut.* — Egy cortadót kérek.
   - *Garagardo bat hartuko dut.* — Egy sört kérek.
 - **Niretzat...** — *Nekem...* (amikor többen rendeltek).
-  - *Niretzat kafe hutsa, mesedez.* — Nekem egy fekete kávét kérek.
+  - *Niretzat kafe hutsa, mesedez.* — Nekem egy fekete kávét, kérem.
 - **Nahi dut...** — *Akarok...* (közvetlenebb, bizonyos helyzetekben nyersnek hathat; jobb a *hartuko dut*).
 
 ## Ajánlani és elfogadni

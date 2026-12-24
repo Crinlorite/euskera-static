@@ -20,7 +20,7 @@ exercises:
   - Bilbaóba szoktam járni
   - Éppen Bilbaóba tartok
   answer: 1
-  explanation: '*Joango naiz* = elmegyek (majd). A jövő időt a partizipio + *-go* (joan → joango) és a jelen idejű segédige képzi.'
+  explanation: '*Joango naiz* = elmegyek (majd). A jövő időt a particípium + *-go* (joan → joango) és a jelen idejű segédige képzi.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
   prompt: "Melyik az \"egin\" (csinálni) helyes jövő ideje?"
@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Az *-n* végű partizipiók *-go* végződést kapnak: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (Az *Eginen*, Navarra és Iparralde alakja, a batuában is helyes; e tanfolyamon az *egingo*t gyakoroljuk, a legelterjedtebbet.)"
+  explanation: "Az *-n* végű particípiumok *-go* végződést kapnak: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (Az *eginen*, Navarra és Iparralde alakja, a batuában is helyes; ezen a tanfolyamon az *egingo* alakot gyakoroljuk, a legelterjedtebbet.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Egészítsd ki: "Datorren urtean 30 urte ___ ditut."'
@@ -46,13 +46,13 @@ exercises:
   prompt: Veszek kenyeret = ogia ___ dut. (erosi)
   answers:
   - erosiko
-  explanation: 'Az *-i* végű partizipio → *-iko*: erosi → eros**iko**. A zárójeles segítség megadja az igét partizipio alakban.'
+  explanation: 'Az *-i* végű particípium → *-iko*: erosi → eros**iko**. A zárójeles segítség megadja az igét particípium alakban.'
 - id: ex-a2-et1-fb2
   type: fill-in-blank
   prompt: Holnap otthon leszek = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
-  explanation: 'Egon → ego**ngo** (-n végű partizipio + go). Az *egon* igénél a segédige NOR: egongo naiz, egongo da…'
+  explanation: 'Egon → ego**ngo** (-n végű particípium + go). Az *egon* igénél a segédige NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards
   cards:
@@ -65,7 +65,7 @@ exercises:
   - eu: ikusiko dugu
     es: meglátjuk
   - eu: hartuko duzu
-    es: elveszed / bekapod
+    es: elveszed / elfogyasztod
   - eu: jango dute
     es: enni fognak
   - eu: emango dizut
@@ -75,7 +75,7 @@ exercises:
   - eu: izango da
     es: lesz
   - eu: izango dut
-    es: lesz nekem (azt)
+    es: lesz nekem (az)
   - eu: egongo gara
     es: leszünk (valahol)
   - eu: ikasiko dut
@@ -88,7 +88,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: hartu
-    es: hartuko (venni fog)
+    es: hartuko (el fogja venni)
   - eu: ikusi
     es: ikusiko (látni fog)
   - eu: joan
@@ -101,13 +101,13 @@ exercises:
     es: bukatuko (befejezi majd)
 ---
 
-Eddig a jelenről és a múltról tudtál beszélni. Ez az egység kinyitja a harmadik ajtót: **a jövő időt** (*geroaldia*). A jó hír: ha már uralod a partizipiókat (és az A1 óta uralod!), a jövő idő szinte ajándék — **a partizipióra épül**, új segédigealakok nélkül.
+Eddig a jelenről és a múltról tudtál beszélni. Ez az egység kinyitja a harmadik ajtót: **a jövő időt** (*geroaldia*). A jó hír: ha már uralod a particípiumokat (és az A1 óta uralod!), a jövő idő szinte ajándék — **a particípiumra épül**, új segédigealakok nélkül.
 
 ## A formula
 
-> **partizipio + -ko / -go + JELEN idejű segédige**
+> **particípium + -ko / -go + JELEN idejű segédige**
 
-| Magyar | Euskera | Hogyan áll össze |
+| Magyar | Baszk | Hogyan áll össze |
 |---|---|---|
 | Elmegyek (majd) | *joango naiz* | joan + **-go** + naiz |
 | Enni fogok | *jango dut* | jan + **-go** + dut |
@@ -115,11 +115,11 @@ Eddig a jelenről és a múltról tudtál beszélni. Ez az egység kinyitja a ha
 | Meglátjuk | *ikusiko dugu* | ikusi + **-ko** + dugu |
 | Meg fog érkezni | *helduko da* | heldu + **-ko** + da |
 
-**A segédige nem változik**: ugyanaz a jól ismert *naiz/da/dut/dugu…*. Csak a partizipio toldaléka új.
+**A segédige nem változik**: ugyanaz a jól ismert *naiz/da/dut/dugu…*. Csak a particípium toldaléka új.
 
 ## -ko vagy -go? Az egyetlen megjegyzendő szabály
 
-| A partizipio vége… | Toldalék | Példák |
+| A particípium vége… | Toldalék | Példák |
 |---|---|---|
 | **-n** | **-go** (az n megmarad) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | magánhangzó vagy más mássalhangzó | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
@@ -158,4 +158,4 @@ Figyeld meg: az *izan* a **lenni** és a **birtokolni** jelentésre is szolgál 
 
 ## Tanulási trükk
 
-A baszk jövő idő egy szempontból olyan, mint a magyar "fog + főnévi igenév": **nem kell új ragozást tanulnod**, csak a *-ko/-go* darabot. Ha bizonytalan vagy, gondolj a partizipióra (amelyet a múlt időből már ismersz: *erosi dut* = megvettem), és ragaszd hozzá a toldalékot: *erosiko dut*.
+A baszk jövő idő egy szempontból olyan, mint a magyar "fog + főnévi igenév": **nem kell új ragozást tanulnod**, csak a *-ko/-go* darabot. Ha bizonytalan vagy, gondolj a particípiumra (amelyet a múlt időből már ismersz: *erosi dut* = megvettem), és ragaszd hozzá a toldalékot: *erosiko dut*.

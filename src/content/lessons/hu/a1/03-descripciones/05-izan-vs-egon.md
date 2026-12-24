@@ -90,7 +90,7 @@ exercises:
     es: jól van (állapot)
 ---
 
-Ez valószínűleg a baszk A1 szint legcsúszósabb megkülönböztetése. A magyarban mindkét esetben a "lenni" igét használjuk, a baszkban viszont két ige van, és ráadásul két fontos különbséggel: **(1) a melléknevek alakja megváltozik**, és **(2) bizonyos szavakat csak az egyik igével használunk**.
+Ez valószínűleg a baszk A1 szint legtrükkösebb megkülönböztetése. A magyarban mindkét esetben a "lenni" igét használjuk, a baszkban viszont két ige van, és ráadásul két fontos különbséggel: **(1) a melléknevek alakja megváltozik**, és **(2) bizonyos szavakat csak az egyik igével használunk**.
 
 ## A szabály egy sorban
 
@@ -130,4 +130,4 @@ Nézd meg, hogyan változik a választott szó aszerint, hogy tulajdonságról v
 - **Nolakoa zara?** → írd le a jellemedet / külsődet (*izan*).
 - **Nola zaude?** vagy **Zer moduz?** → mondd el, hogy vagy ma (*egon*).
 
-> **Megjegyzés:** magyarul azt mondjuk, "ideges vagyok", akár természetről, akár pillanatnyi állapotról van szó, és a szó nem változik. Baszkul a szó megváltozik (*urduria* vagy *urduri*). Eleinte nehéz; napi gyakorlással magától jön. Ha egy valódi beszélgetésben bizonytalan vagy, biztonságos megoldás az *egon* ezek egyik névelő nélküli alakjával: *haserre nago*, *triste nago*, *nekatuta nago* — ezek mindig működnek.
+> **Megjegyzés:** magyarul azt mondjuk, "ideges vagyok", akár természetről, akár pillanatnyi állapotról van szó, és a szó nem változik. Baszkul a szó megváltozik (*urduria* vagy *urduri*). Eleinte nehéz; napi gyakorlással magától jön. Ha egy valódi beszélgetésben bizonytalan vagy, biztonságos megoldás, ha az *egon*-t használod ezek egyik névelő nélküli alakjával: *haserre nago*, *triste nago*, *nekatuta nago* — ezek mindig működnek.

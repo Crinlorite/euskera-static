@@ -93,7 +93,7 @@ exercises:
 
 A **közelmúltat** (*joan naiz*, *jan dut*) már ismered az A1-ből. Az A2 szinten döntő lépést teszel: jön a **befejezett múlt** (*iragan burutua*). Ezzel meséled el a lezárt, távoli vagy időben már messze eső eseményeket: "voltam, mentem, csináltam, mondtam".
 
-Ez az első lecke a NOR igékre koncentrál: az **izan** és az **egon** múlt idejére. Vigyázat: a *nintzen, zinen, zen…* egyben az a segédige is, amellyel a NOR igék befejezett múltja készül: **partizipio + nintzen** (*joan nintzen* = elmentem, *etorri zen* = eljött, *egon ginen* = voltunk).
+Ez az első lecke a NOR igékre koncentrál: az **izan** és az **egon** múlt idejére. Vigyázat: a *nintzen, zinen, zen…* egyben az a segédige is, amellyel a NOR igék befejezett múltja készül: **particípium + nintzen** (*joan nintzen* = elmentem, *etorri zen* = eljött, *egon ginen* = voltunk).
 
 ## Az *izan* (lenni) múlt ideje
 
@@ -121,7 +121,7 @@ Az *egon* igének múlt időben is vannak szintetikus alakjai, a jelen idejű *n
 | zuek | **zeundeten** | voltatok |
 | haiek | **zeuden** | voltak |
 
-> Vigyázat: a *nengoen* azt jelenti, "voltam" (milyen voltam, vagy hol voltam abban a pillanatban). A lezárt tényre ("ott voltam / ott töltöttem") a partizipio + segédige áll: **egon nintzen / egon zen** stb. Hasonlítsd össze: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (tegnap otthon voltam, és megszólalt a telefon) / *Atzo egun osoan etxean **egon nintzen*** (tegnap egész nap otthon voltam).
+> Vigyázat: a *nengoen* azt jelenti, "voltam" (milyen voltam, vagy hol voltam abban a pillanatban). A lezárt tényre ("ott voltam / ott töltöttem") a particípium + segédige áll: **egon nintzen / egon zen** stb. Hasonlítsd össze: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (tegnap otthon voltam, és megszólalt a telefon) / *Atzo egun osoan etxean **egon nintzen*** (tegnap egész nap otthon voltam).
 
 ## A különbség: *izan* vagy *egon* múlt időben
 
@@ -134,7 +134,7 @@ Ahogy jelen időben, múlt időben is megmarad a különbség:
 
 Hogy a mondat lezárt múltnak hangozzék, a baszk időhatározókat használ:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Tegnap | *Atzo* |
 | Tegnap este | *Bart* |

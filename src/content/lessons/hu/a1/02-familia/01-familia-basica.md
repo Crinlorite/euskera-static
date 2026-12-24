@@ -57,7 +57,7 @@ A baszk családi szókincsnek van egy nagyon érdekes sajátossága: **a "lányt
 
 ## Alapszókincs
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *aita* | apa |
 | *ama* | anya |
@@ -82,7 +82,7 @@ Tehát:
 >
 > Az számít, kié a lánytestvér, nem az, ki beszél: Egoitz lánytestvéréről mindenki azt mondja, *arreba*; Maialenéről, *ahizpa*.
 
-Ez a baszk nyelv egy nagyon régi megkülönböztetését tükrözi. A magyarban nincs közvetlen megfelelője (nálunk a báty/öcs és a nővér/húg az életkort jelöli, nem a beszélő nemét), és használat közben tanulható meg. Ha eleinte tévedsz, semmi baj — mindenki meg fog érteni.
+Ez a baszk nyelv egy nagyon régi megkülönböztetését tükrözi. A magyarban nincs közvetlen megfelelője (nálunk a báty/öcs és a nővér/húg az életkort jelöli, nem annak a nemét, akié a lánytestvér), és használat közben tanulható meg. Ha eleinte tévedsz, semmi baj — mindenki meg fog érteni.
 
 ## Hasznos többes számok
 

@@ -33,7 +33,7 @@ exercises:
   explanation: '*-tzeko asmoa dut* = az a szándékom, hogy… A többi múlt (*nuen*, *dut*) és folyamatban lévő jelen (*ari naiz*).'
 - id: ex-a2-et2-mc3
   type: multiple-choice
-  prompt: A "jövő hét" így van…
+  prompt: A "jövő héten" így van…
   options:
   - joan den astean
   - aste honetan
@@ -105,7 +105,7 @@ A jövő időt már tudod képezni. Most arra **használjuk, amire a hétköznap
 
 ## A jövő időhatározói
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Holnap | *bihar* |
 | Holnapután | *etzi* |
@@ -117,7 +117,7 @@ A jövő időt már tudod képezni. Most arra **használjuk, amire a hétköznap
 | Hamarosan | *laster* |
 | Szabadságon | *oporretan* |
 
-> **Hasznos szimmetria:** *atzo ↔ bihar* (tegnap ↔ holnap) és *herenegun ↔ etzi* (tegnapelőtt ↔ holnapután). *Joan den astean* (a múlt héten, az elment héten) ↔ *datorren astean* (a jövő héten, a jövő héten). A baszk szó szerint mondja: **joan** = elmenni, **etorri (dator)** = jönni.
+> **Hasznos szimmetria:** *atzo ↔ bihar* (tegnap ↔ holnap) és *herenegun ↔ etzi* (tegnapelőtt ↔ holnapután). *Joan den astean* (a múlt héten, az elment héten) ↔ *datorren astean* (a jövő héten, amelyik jön). A baszk szó szerint mondja: **joan** = elmenni, **etorri (dator)** = jönni.
 
 ## A sztárkérdés
 
@@ -131,7 +131,7 @@ A jövő időt már tudod képezni. Most arra **használjuk, amire a hétköznap
 
 ## Szándékok és döntések
 
-| Magyar | Euskera | Árnyalat |
+| Magyar | Baszk | Árnyalat |
 |---|---|---|
 | Az a szándékom, hogy utazzak | *Bidaiatzeko **asmoa dut*** | terv a fejben |
 | Elhatároztam, hogy munkahelyet váltok | *Lanez aldatzea **erabaki dut*** | meghozott döntés |

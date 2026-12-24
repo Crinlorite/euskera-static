@@ -20,7 +20,7 @@ exercises:
   - asteazkena
   - igandea
   answer: 0
-  explanation: '*Astelehena* — a hét első napja (szó szerint "a hét első napja").'
+  explanation: '*Astelehena* — szó szerint "a hét első napja".'
 - id: ex-eg-mc2
   type: multiple-choice
   prompt: Melyik nap az "asteburua"?
@@ -91,9 +91,9 @@ exercises:
 
 Mielőtt tervekről és naptárról beszélnénk, átismételjük a hét napjait, és megtanuljuk összekapcsolni őket a mindennapi tevékenységekkel.
 
-## A hét nap
+## A hét hét napja
 
-| Euskera | Magyar | Nyom |
+| Baszk | Magyar | Tipp |
 |---|---|---|
 | *astelehena* | hétfő | aste + lehen = "a hét első napja" |
 | *asteartea* | kedd | aste + arte = "a hét közepe" |
@@ -134,7 +134,7 @@ Rendszeres gyakorisághoz:
 
 ## Nap + tevékenység: példák
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Astelehenean kiroldegira noa.* | Hétfőn sportközpontba megyek. |
 | *Asteartean euskara klasea dut.* | Kedden baszkórám van. |

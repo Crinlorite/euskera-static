@@ -20,17 +20,17 @@ exercises:
   - Elolvastam a könyvet (régebben)
   - El fogom olvasni a könyvet
   answer: 2
-  explanation: A *Nuen* a *dut* (én …-t) múlt ideje. *Irakurri nuen* = "elolvastam" (befejezett múlt).
+  explanation: A *Nuen* a *dut* (én azt) múlt ideje. *Irakurri nuen* = "elolvastam" (befejezett múlt).
 - id: ex-a2-ir2-mc2
   type: multiple-choice
-  prompt: Az "ukan" múlt idejének melyik alakja felel meg az "ők …-t" jelentésnek?
+  prompt: Az "ukan" múlt idejének melyik alakja felel meg az "ők azt" jelentésnek?
   options:
   - zuten
   - zituen
   - zenuten
   - dute
   answer: 0
-  explanation: '*Zuten* = "ők …-t" (egyes számú tárggyal), múlt idő. A *Zituzten* többes számú lenne.'
+  explanation: '*Zuten* = "ők azt" (egyes számú tárggyal), múlt idő. A *Zituzten* többes számú lenne.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
   prompt: Megvettem a jegyeket = Sarrerak erosi ___ .
@@ -46,27 +46,27 @@ exercises:
   type: flashcards
   cards:
   - eu: nuen
-    es: én …-t (múlt)
+    es: én azt (múlt)
   - eu: zenuen
-    es: te …-t (múlt)
+    es: te azt (múlt)
   - eu: zuen
-    es: ő …-t (múlt)
+    es: ő azt (múlt)
   - eu: genuen
-    es: mi …-t (múlt)
+    es: mi azt (múlt)
   - eu: zenuten
-    es: ti …-t (múlt)
+    es: ti azt (múlt)
   - eu: zuten
-    es: ők …-t (múlt)
+    es: ők azt (múlt)
   - eu: nituen
-    es: én …-kat (múlt, többes tárgy)
+    es: én azokat (múlt, többes tárgy)
   - eu: zenituen
-    es: te …-kat (múlt)
+    es: te azokat (múlt)
   - eu: zituen
-    es: ő …-kat (múlt)
+    es: ő azokat (múlt)
   - eu: genituen
-    es: mi …-kat (múlt)
+    es: mi azokat (múlt)
   - eu: zituzten
-    es: ők …-kat (múlt)
+    es: ők azokat (múlt)
   - eu: neukan
     es: nekem volt (szintetikus, eduki)
   - eu: zeukan
@@ -92,7 +92,7 @@ exercises:
     es: Mit mondtál?
 ---
 
-Ez a lecke a múlt időt a **NOR-NORK** (tárgyas: én …-t, te …-t, ő …-t) igékre terjeszti ki. Ez az alapja minden olyan cselekvés elmesélésének, amelynek tárgya van: *ettem, láttam, csináltam, mondtam, vettem, felhívtam...*
+Ez a lecke a múlt időt a **NOR-NORK** (tárgyas: én azt, te azt, ő azt) igékre terjeszti ki. Ez az alapja minden olyan cselekvés elmesélésének, amelynek tárgya van: *ettem, láttam, csináltam, mondtam, vettem, felhívtam...*
 
 ## A formula
 
@@ -100,12 +100,12 @@ Ez a lecke a múlt időt a **NOR-NORK** (tárgyas: én …-t, te …-t, ő …-t
 
 | Névmás | A *dut* múlt ideje | Magyar |
 |---|---|---|
-| nik | **nuen** | én …-t |
-| zuk | **zenuen** | te …-t |
-| hark | **zuen** | ő …-t |
-| guk | **genuen** | mi …-t |
-| zuek | **zenuten** | ti …-t |
-| haiek | **zuten** | ők …-t |
+| nik | **nuen** | én azt |
+| zuk | **zenuen** | te azt |
+| hark | **zuen** | ő azt |
+| guk | **genuen** | mi azt |
+| zuek | **zenuten** | ti azt |
+| haiek | **zuten** | ők azt |
 
 > Az alakok **mindig -n végűek**, és az első betű jelöli a személyt: **n-** (én), **z-** (te, ő, ti, ők), **g-** (mi).
 
@@ -115,16 +115,16 @@ Ha a tárgy **többes számú** (a könyvek, a jegyek, a sörök), a segédige a
 
 | Névmás | Többes számú segédige | Magyar |
 |---|---|---|
-| nik | **nituen** | én …-kat |
-| zuk | **zenituen** | te …-kat |
-| hark | **zituen** | ő …-kat |
-| guk | **genituen** | mi …-kat |
-| zuek | **zenituzten** | ti …-kat |
-| haiek | **zituzten** | ők …-kat |
+| nik | **nituen** | én azokat |
+| zuk | **zenituen** | te azokat |
+| hark | **zituen** | ő azokat |
+| guk | **genituen** | mi azokat |
+| zuek | **zenituzten** | ti azokat |
+| haiek | **zituzten** | ők azokat |
 
 ## Példák
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Pintxókat ettem | *Pintxoak jan **nituen*** |
 | Megnéztem egy filmet | *Film bat ikusi **nuen*** |
@@ -161,7 +161,7 @@ Két nagyon gyakori ige múlt időben is **szintetikus** alakot tart meg, akárc
 
 > *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anbotónak gyerekkorában piros biciklije volt.
 >
-> *Ez **zekien** non bizi ginen.* — Nem tudta, hol lakunk.
+> *Ez **zekien** non bizi ginen.* — Nem tudta, hol laktunk.
 
 ## A NOR-NORK múlt idő két fontos részlete
 

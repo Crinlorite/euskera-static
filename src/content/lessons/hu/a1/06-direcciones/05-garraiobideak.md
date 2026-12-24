@@ -118,7 +118,7 @@ Mindkét alak (*Nola* és *Zerez*) helyes és gyakori. A *Nola* általánosabb; 
 - **Oinez noa lanera.** — Gyalog megyek a munkába.
 - **Iruñera trenez goaz.** — Vonattal megyünk Pamplonába.
 - **Bilbora hegazkinez doaz.** — Repülővel mennek Bilbaóba.
-- **Eskolara bizikletaz dator alaba.** — A lány biciklivel jön az iskolába.
+- **Eskolara bizikletaz dator alaba.** — A lánya biciklivel jön az iskolába.
 - **Mendira oinez igotzen gara.** — Gyalog megyünk fel a hegyre.
 
 ## NONDIK + NORA + NOLA együtt

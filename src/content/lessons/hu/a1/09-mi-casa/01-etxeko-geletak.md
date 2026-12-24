@@ -47,7 +47,7 @@ exercises:
   explanation: Az "Egongela" az "egon" (lenni, tartózkodni) + "gela" (szoba) szavakból áll — a szoba, ahol tartózkodunk, a nappali.
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'A ___ alszunk (magyarul: hálószoba).'
+  prompt: 'A következő helyiségben alszunk: ___ (magyarul: hálószoba).'
   answers:
   - logela
   explanation: '"Logela" = "lo" (alvás) + "gela" (szoba).'
@@ -90,7 +90,7 @@ A lakás legalapvetőbb részével kezdjük: a **helyiségekkel**. A "szoba / he
 
 ## Alapszókincs
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *etxea* | a ház |
 | *pisua* | a lakás (társasházban) |
@@ -116,7 +116,7 @@ A baszk ezeknél a szavaknál nagyon átlátható. Ha megnézed, miből állnak,
 
 ## Épület: emelet és lift
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *solairua* | emelet (1., 2.…) |
 | *igogailua* | lift |
@@ -135,4 +135,4 @@ Ha meg akarod mondani, hányadik emeleten laksz:
 - **Non dago sukaldea?** — Hol van a konyha?
 - **Etxeak badu balkoirik?** — Van a lakásnak erkélye?
 
-> **Kulturális megjegyzés:** Navarrában és a baszk–kasztíliai határvidéken gyakori, hogy a városi lakásra a *pisua*, a családi házra/falusi házra az *etxea* szót mondják. A hétköznapokban gond nélkül keverednek.
+> **Kulturális megjegyzés:** Navarrában és a baszk–kasztíliai régióban gyakori, hogy a városi lakásra a *pisua*, a családi házra/falusi házra az *etxea* szót mondják. A hétköznapokban gond nélkül keverednek.

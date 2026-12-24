@@ -88,19 +88,19 @@ Kezdődik az utazós egység. Első állomás: **a közlekedési eszközök** é
 
 ## Az eszközök
 
-| Magyar | Euskera | "…-val/-vel" (eszközhatározó) |
+| Magyar | Baszk | "…-val/-vel" (eszközhatározó) |
 |---|---|---|
 | A vonat | *trena* | *trenez* |
 | A busz | *autobusa* | *autobusez* |
 | A repülő | *hegazkina* | *hegazkinez* |
 | A hajó | *itsasontzia* | *itsasontziz* |
-| Az autó | *autoa* (coloquial: *kotxea*) | *autoz* |
+| Az autó | *autoa* (bizalmas: *kotxea*) | *autoz* |
 | A bicikli | *bizikleta* | *bizikletaz* |
 | Gyalog | — | *oinez* |
 
 ## A helyek
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Az állomás (vonat/busz) | *(tren-/autobus-)geltokia* |
 | A repülőtér | *aireportua* |

@@ -155,7 +155,7 @@ Rendelés, már minden darabbal:
 
 ## 4. Az étel véleményezése
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Oso goxoa zegoen!* | Nagyon finom volt! |
 | *Hau betekada!* | Jól belaktunk! |

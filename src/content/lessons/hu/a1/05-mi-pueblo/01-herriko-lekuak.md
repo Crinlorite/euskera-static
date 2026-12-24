@@ -119,7 +119,7 @@ Mielőtt útbaigazítást tudnál adni, szükséged van az alapszókincsre, hogy
 
 ## Boltok és kereskedelem
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *taberna* | bár |
 | *kafetegia* | kávézó |
@@ -127,7 +127,7 @@ Mielőtt útbaigazítást tudnál adni, szükséged van az alapszókincsre, hogy
 | *okindegia* | pékség |
 | *harategia* | hentesüzlet |
 | *arrandegia* | halbolt |
-| *fruta-denda* | zöldséges, gyümölcsös |
+| *fruta-denda* | zöldséges, gyümölcsbolt |
 | *gozoki-denda* | édességbolt |
 | *merkatua* / *supermerkatua* | piac / szupermarket |
 | *jantzi-denda* | ruhabolt |
@@ -138,7 +138,7 @@ Mielőtt útbaigazítást tudnál adni, szükséged van az alapszókincsre, hogy
 
 ## Szolgáltatások
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *banketxea* / *aurrezki-kutxa* | bank / takarékpénztár |
 | *kutxazain automatikoa* | bankautomata |
@@ -157,7 +157,7 @@ Mielőtt útbaigazítást tudnál adni, szükséged van az alapszókincsre, hogy
 
 ## Közlekedés és kommunikáció
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *autobus-geltokia* | buszmegálló |
 | *tren-geltokia* | vasútállomás |

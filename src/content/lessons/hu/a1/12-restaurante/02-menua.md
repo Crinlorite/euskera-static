@@ -70,9 +70,9 @@ exercises:
   - eu: haragia
     es: hús
   - eu: legatza
-    es: tőkehal (legatza)
+    es: hekk
   - eu: bakailaoa
-    es: tőkehal (bakalaó)
+    es: tőkehal
   - eu: oilaskoa
     es: csirke
   - eu: txuleta
@@ -104,7 +104,7 @@ Ha tudod olvasni az étlapot, kapuk nyílnak meg előtted. A legtöbb jatetxe-be
 
 ## A két étkezési lehetőség
 
-| Euskera | Magyar | Mikor |
+| Baszk | Magyar | Mikor |
 |---|---|---|
 | *eguneko menua* | napi menü | fix ár, korlátozott választék |
 | *karta* | étlap | à la carte, szabadon választasz |
@@ -115,7 +115,7 @@ A pincér általában megkérdezi:
 
 ## A menü részei
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *hasierakoak* | előételek |
 | *lehen platera* | első fogás |
@@ -142,8 +142,8 @@ Itt **arrainak** (halak) és **haragiak** (húsok) szerint választják szét:
 
 | Arrainak | Haragiak |
 |---|---|
-| *legatza* (tőkehal) | *oilaskoa* (csirke) |
-| *bakailaoa* (bakalaó) | *txuleta* (borda, steak) |
+| *legatza* (hekk) | *oilaskoa* (csirke) |
+| *bakailaoa* (tőkehal) | *txuleta* (borda, steak) |
 | *antxoak* (szardellák) | *xerra* (szelet) |
 | *itsas zapoa* (ördöghal) | *arkume txuletak* (bárányborda) |
 
@@ -161,7 +161,7 @@ Klasszikus desszertek a baszk jatetxe-kben:
 ## Edariak (italok)
 
 - *ardo beltza* — vörösbor
-- *ardo gorria* — rosé vagy klaret
+- *ardo gorria* — rozé vagy klaret
 - *ardo zuria* — fehérbor
 - *garagardoa* — sör
 - *sagardoa* — almabor

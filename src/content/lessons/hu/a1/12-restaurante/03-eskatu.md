@@ -74,7 +74,7 @@ A pincér valamelyikkel kezdi ezek közül:
 
 A rendelés megszervezéséhez három nagyon hasznos jelző van:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Hasteko...* | Kezdésnek... |
 | *Bigarrenerako...* | Második fogásnak... |
@@ -85,7 +85,7 @@ Teljes példa:
 
 > *Hasteko, entsalada nahi dut. Bigarrenerako, legatza. Postrerako, izozkia. Eta edateko, ardo zuria.*
 >
-> Kezdésnek salátát kérek. Második fogásnak tőkehalat. Desszertnek fagylaltot. Innivalónak pedig fehérbort.
+> Kezdésnek salátát kérek. Második fogásnak hekket. Desszertnek fagylaltot. Innivalónak pedig fehérbort.
 
 ## A rendelés három módja
 
@@ -95,7 +95,7 @@ Teljes példa:
 | **... nahi dut** | *Legatza nahi dut* | …-t szeretnék |
 | **Niretzat...** | *Niretzat, legatza* | nekem… |
 
-A `Niretzat` nagyon hasznos, ha valaki mindenki helyett rendel: "*Niretzat legatza, eta zuretzat?*" (Nekem tőkehalat, és neked?).
+A `Niretzat` nagyon hasznos, ha valaki mindenki helyett rendel: "*Niretzat legatza, eta zuretzat?*" (Nekem hekket, és neked?).
 
 ## Ízlés és preferencia
 
@@ -125,4 +125,4 @@ A `Niretzat` nagyon hasznos, ha valaki mindenki helyett rendel: "*Niretzat legat
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Kulturális megjegyzés:** a kis éttermekben nagyon gyakori, hogy egy vendég az egész társaság helyett rendel (*Niretzat legatza eta beretzat haragia* — nekem tőkehalat, neki húst). Ezért a *niretzat / zuretzat / beretzat* szavak már az első naptól nagyon hasznosak.
+> **Kulturális megjegyzés:** a kis éttermekben nagyon gyakori, hogy egy vendég az egész társaság helyett rendel (*Niretzat legatza eta beretzat haragia* — nekem hekket, neki húst). Ezért a *niretzat / zuretzat / beretzat* szavak már az első naptól nagyon hasznosak.

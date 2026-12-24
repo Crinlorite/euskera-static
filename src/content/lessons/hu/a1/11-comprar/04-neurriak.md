@@ -23,7 +23,7 @@ exercises:
   explanation: 'Baszkul a mennyiség **elöl** áll, a termék pedig névelő nélkül: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
-  prompt: '"Egy tucat tojás" így mondják…'
+  prompt: '"Egy tucat tojás" — így mondják…'
   options:
   - Arrautza dozena
   - Arrautza bat dozena
@@ -83,7 +83,7 @@ Ha tudsz konkrét mennyiségeket kérni, az a különbség az "egy alma" és az 
 
 > **MENNYISÉG + TERMÉK (névelő nélkül)**
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *kilo bat sagar* | egy kiló alma |
 | *bi kilo tomate* | két kiló paradicsom |
@@ -107,7 +107,7 @@ A sorrend fontos:
 
 ## Hozzávetőleges mennyiségek
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *gehiago* | több |
 | *gutxiago* | kevesebb |

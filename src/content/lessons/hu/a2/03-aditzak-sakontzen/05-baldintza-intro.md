@@ -46,7 +46,7 @@ exercises:
   - eu: bada
     es: ha van / ha az
   - eu: badut
-    es: ha nekem van (azt)
+    es: ha nekem van (valamim)
   - eu: baduzu
     es: ha neked van
   - eu: badu
@@ -95,7 +95,7 @@ A **valószínű jövőre** vagy a jelenre vonatkozó feltevésekhez a baszk a j
 
 > **ba- + a segédige jelen ideje, ... + jövő idő**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ha esik, nem megyek el | *Euria egiten **badu**, ez naiz joango* |
 | Ha van időd, gyere el | *Astia **baduzu**, etorri* |
@@ -110,7 +110,7 @@ A **valószínű jövőre** vagy a jelenre vonatkozó feltevésekhez a baszk a j
 | *zara* | vagy | **bazara** (ha vagy) |
 | *da* | van | **bada** (ha van) |
 | *gara* | vagyunk | **bagara** (ha vagyunk) |
-| *dut* | nekem van (azt) | **badut** (ha nekem van) |
+| *dut* | nekem van (valamim) | **badut** (ha nekem van) |
 | *du* | neki van | **badu** (ha neki van) |
 | *dute* | nekik van | **badute** (ha nekik van) |
 
@@ -193,7 +193,7 @@ A "venné**k** / menné**k** / lenné**k**" alakot a **-ko/-go** (ugyanaz a jel,
 
 ## Nagyon hasznos állandó kifejezések
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Szeretnél…? | *Nahi **zenuke**…?* |
 | Szeretném… | *Gustatuko **litzaidake**…* |

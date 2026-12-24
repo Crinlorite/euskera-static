@@ -35,10 +35,10 @@ exercises:
   explanation: '*-raino* = "-ig" (a mozgás határa). *Bilboraino* = Bilbaóig.'
 - id: ex-a2-bz4-fb1
   type: fill-in-blank
-  prompt: A hegyek felé = mendi___ .
+  prompt: A hegy felé = mendi___ .
   answers:
   - rantz
-  explanation: A *-rantz* hozzávetőleges irányt jelöl ("felé"). *Mendirantz* = a hegyek felé.
+  explanation: A *-rantz* hozzávetőleges irányt jelöl ("felé"). *Mendirantz* = a hegy felé.
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "A barát miatt = lagun___ ."
@@ -107,7 +107,7 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 
 > **-(r)aino** a főnéven (a NORA szabályát követi: magánhangzó → +raino, mássalhangzó → +eraino)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A hegyig | *mendi**raino*** |
 | Bilbaóig | *Bilbo**raino*** |
@@ -123,12 +123,12 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 
 > **-(r)antz** a főnéven (ugyanaz a minta, mint a NORA)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
-| A hegyek felé | *mendi**rantz*** |
+| A hegy felé | *mendi**rantz*** |
 | Haza felé | *etxe**rantz*** |
 | Dél felé | *hego**rantz*** |
-| Feléd | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Feléd | *zu**ganantz*** (személyeknél a *-rantz* a *-gan-* után áll, ahogy a *zugana* alakban) |
 
 > *Etxe**rantz** abiatu nintzen.* — Haza felé indultam.
 >
@@ -162,7 +162,7 @@ Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel a **-engat
 
 A *NON* (-an: -ban/-ben) esetet az A1-ben láttad. A **NONGO** és a **NOIZKO** egy helyet vagy időt **jelzővé** alakít:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A bilbaói emberek | *Bilbo**ko** jendea* |
 | A donostiai múzeum | *Donostia**ko** museoa* |

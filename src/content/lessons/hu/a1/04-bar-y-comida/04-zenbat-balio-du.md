@@ -105,7 +105,7 @@ Ahhoz, hogy baszkul rákérdezz az árakra, és megértsd, mit mondanak fizetés
 
 ## A kulcskérdés
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Zenbat balio du?* | Mennyibe kerül? |
 | *Zenbat da?* | Mennyi? |
@@ -118,7 +118,7 @@ Ahhoz, hogy baszkul rákérdezz az árakra, és megértsd, mit mondanak fizetés
 
 Az 1-től 10-ig terjedő számokat a családról szóló egységben már láttad. Íme 11-től 20-ig:
 
-| Szám | Euskera |
+| Szám | Baszk |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -137,7 +137,7 @@ Az 1-től 10-ig terjedő számokat a családról szóló egységben már láttad
 
 Itt jön a baszk meglepetése. A tízeseket **húszas csoportokban** számolják:
 
-| Szám | Euskera | Logika |
+| Szám | Baszk | Logika |
 |---|---|---|
 | 20 | *hogei* | alap |
 | 30 | *hogeita hamar* | "20 és 10" |
@@ -153,7 +153,7 @@ Itt jön a baszk meglepetése. A tízeseket **húszas csoportokban** számolják
 
 ## Egy ár kimondása
 
-| Ár | Euskera |
+| Ár | Baszk |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |

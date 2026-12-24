@@ -101,7 +101,7 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 
 | Alak | Alapige | Jelentés |
 |---|---|---|
-| **Jo** | jo | üss / irányozd (jo ezkerrera = fordulj balra) |
+| **Jo** | jo | üss / vedd az irányt (jo ezkerrera = fordulj balra) |
 | **Segi** / **Jarraitu** | segitu / jarraitu | menj tovább, folytasd |
 | **Hartu** | hartu | fogd, vedd (hartu kale hau = menj ebbe az utcába) |
 | **Igo** | igo | menj fel |
@@ -109,13 +109,13 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 | **Sartu** | sartu | menj be |
 | **Irten** | irten | menj ki |
 | **Zeharkatu** | zeharkatu | kelj át |
-| **Iritsi** / **heldu** | iritsi / heldu | érj el (… arte = "…-ig") |
+| **Iritsi** / **heldu** | iritsi / heldu | érkezz meg / érj oda (… arte = "…-ig") |
 
 > A *Jo* szó szerint azt jelenti, "ütni", de átvitt értelemben "valami felé tartani" jelentésben használják: **jo ezkerrera** = "tarts balra".
 
 ## Irányt jelölő határozószók és viszonyítási pontok
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *ezkerra* | a bal oldal |
 | *eskuina* | a jobb oldal |
@@ -129,7 +129,7 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 
 ## Jellegzetes viszonyítási pontok
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *semaforoa* | közlekedési lámpa |
 | *bidegurutzea* | kereszteződés |

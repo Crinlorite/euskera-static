@@ -93,7 +93,7 @@ Más nyelven telefonálni ijesztő — nem látod az arcot, nincsenek gesztusok.
 
 ## Felvenni és kérdezni
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Igen? Tessék? | *Bai, esan?* |
 | Ki az? | *Nor da?* |
@@ -114,11 +114,11 @@ Más nyelven telefonálni ijesztő — nem látod az arcot, nincsenek gesztusok.
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Figyeld meg: *esan behar diot* (meg kell mondanom neki), *esango diot* (megmondom neki), *deitzeko* (hogy hívjon fel: a kérésnek szánt üzenetek *-t(z)eko*val állnak; a közlésnek szántak *-la*val, mint a *bilera bihar dela*) — a 03. egység NOR-NORI-NORK alakjai irányítanak a telefonban. A hívás *deitu* + NORI: *deitu diot* (felhívtam), *deituko dizut* (fel foglak hívni).
+Figyeld meg: *esan behar diot* (meg kell mondanom neki), *esango diot* (megmondom neki), *deitzeko* (hogy hívjon fel: a kérésnek szánt üzenetek *-t(z)eko*-val állnak; a közlésnek szántak *-la*-val, mint a *bilera bihar dela*) — a 03. egység NOR-NORI-NORK alakjai irányítanak a telefonban. A hívás *deitu* + NORI: *deitu diot* (felhívtam), *deituko dizut* (fel foglak hívni).
 
 ## Technikai gondok (a klasszikusok)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Foglalt | *Komunikatzen ari da* |
 | Nincs térerő | *Estaldurarik ez dago* |

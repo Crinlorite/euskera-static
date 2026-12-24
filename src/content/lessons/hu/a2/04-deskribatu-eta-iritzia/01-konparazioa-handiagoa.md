@@ -78,7 +78,7 @@ exercises:
   - eu: okerragoa
     es: rosszabb
   - eu: azkarragoa
-    es: gyorsabban
+    es: gyorsabb
 ---
 
 Az összehasonlítás a nyelv egyik leghétköznapibb művelete: *ez nagyobb, mint az*, *én alacsonyabb vagyok nálad*, *a tortilla jobb, mint tegnap*. Baszkul a formula nagyon szabályos, és ha egyszer elsajátítod, rengeteg új mondat nyílik meg előtted.
@@ -91,7 +91,7 @@ Az összehasonlítás a nyelv egyik leghétköznapibb művelete: *ez nagyobb, mi
 - Az **-ago** a melléknévhez vagy határozószóhoz kapcsolódik (mint a magyar *-bb* jel: *nagy*, *nagyobb*).
 - Ha határozott főnévvel áll, a melléknév megkapja a szokásos **-a** végződést: *altuago**a***.
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Nagyobb | *handi**agoa*** |
 | Kisebb | *txiki**agoa*** |
@@ -101,7 +101,7 @@ Az összehasonlítás a nyelv egyik leghétköznapibb művelete: *ez nagyobb, mi
 
 ## Mintamondatok
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Lander magasabb Olatznál | *Lander Olatz **baino** altu**agoa** da* |
 | Ez a ház nagyobb annál | *Etxe hau hura **baino** handi**agoa** da* |
@@ -109,13 +109,13 @@ Az összehasonlítás a nyelv egyik leghétköznapibb művelete: *ez nagyobb, mi
 | A kávé drágább a teánál | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi gyorsabban fut nálam | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Sorrend:** baszkul a "mint" (*baino*) az után áll, amihez hasonlítunk, és a melléknév elé, nem a melléknév után. **X baino Y-agoa** szó szerint "X-nél Y-abb".
+> **Sorrend:** baszkul a "mint" (*baino*) az után áll, amihez hasonlítunk, és a melléknév előtt áll, nem a melléknév után. **X baino Y-agoa** szó szerint "X-nél Y-abb".
 
 ## Rendhagyó melléknevek
 
 Néhány melléknév nem követi a szabályt, ezeket érdemes megjegyezni:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Jó → jobb | *ona → **hobea*** |
 | Rossz → rosszabb | *txarra → **okerragoa*** |
@@ -130,13 +130,13 @@ Néhány melléknév nem követi a szabályt, ezeket érdemes megjegyezni:
 
 Ha **cselekvéseket** vagy **mennyiségeket** hasonlítasz össze, a *gehiago / gutxiago* határozószóként működik:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Többet dolgozom nálad | *Zuk **baino gehiago** lan egiten dut* |
 | Kevesebbet tanul, mint korábban | *Lehen **baino gutxiago** ikasten du* |
 | Több gyümölcsöt eszem, mint zöldséget | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> A *Gehiago* és a *gutxiago* a főnév **után** áll (*fruta gehiago*), és ha nincs főnév, az ige előtt (*gehiago ikasten du*); a *baino* a helyén marad, a második tag után (*barazkiak baino*).
+> A *gehiago* és a *gutxiago* a főnév **után** áll (*fruta gehiago*), és ha nincs főnév, az ige előtt (*gehiago ikasten du*); a *baino* a helyén marad, a második tag után (*barazkiak baino*).
 
 ## Középfok határozószókkal
 
@@ -167,13 +167,13 @@ Vagy a megfordított középfokkal:
 
 Nagyon termékeny formula:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Nem olyan drága | *Ez da **hain** garestia* |
 | Nem olyan gyorsan | *Ez **hain** azkar* |
 | Nem olyan nagy, mint gondoltad | *Ez da uste zenuen **bezain** handia* |
 
-> A *Hain* jelentése "olyan, annyira". Az *ez*-zel együtt az összehasonlítások tompítására szolgál.
+> A *hain* jelentése "olyan, annyira". Az *ez*-zel együtt az összehasonlítások tompítására szolgál.
 
 ## Mini-párbeszéd
 

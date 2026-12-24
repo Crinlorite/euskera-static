@@ -53,7 +53,7 @@ exercises:
   - eu: ditut
     es: van nekem (több dolog)
   - eu: ez dut anaiarik
-    es: nincs testvérem (tagadás -rik végződéssel)
+    es: nincs fiútestvérem (tagadás -rik végződéssel)
   - eu: Zenbat urte dituzu?
     es: Hány éves vagy?
 ---
@@ -65,7 +65,7 @@ Ha arról beszélünk, hány tagú egy család, ezt használjuk:
 
 ## Számok 1-től 10-ig
 
-| Szám | Euskera |
+| Szám | Baszk |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |

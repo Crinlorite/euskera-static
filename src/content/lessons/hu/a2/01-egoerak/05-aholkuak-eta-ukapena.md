@@ -90,9 +90,9 @@ Ez a lecke az egység három témáját kapcsolja össze: **tanácsokat**, tilt�
 
 A legegyszerűbb és leggyakrabban használt alak:
 
-> **ez + partizipió**
+> **ez + particípium**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ne dohányozz | *Ez erre* |
 | Ne igyál alkoholt | *Ez edan alkoholik* |
@@ -108,7 +108,7 @@ A legegyszerűbb és leggyakrabban használt alak:
 
 Hivatalosabb szövegekben, vagy ha nyomatékosítani akarod a tiltást, az *ezazu* alak jelenik meg:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ne vedd ezt | *Ez ezazu hartu hau* |
 | Ne felejtsd el | *Ez ezazu ahaztu* |
@@ -122,7 +122,7 @@ Az A2 szinten két formulát érdemes tömbként megjegyezni:
 
 ### *Hobe duzu + -tzea* — "jobb, ha (te)..."
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Jobb, ha pihensz | *Hobe duzu **deskantsatzea*** |
 | Jobb, ha korán mész | *Hobe duzu goiz **joatea*** |
@@ -132,7 +132,7 @@ Távolságtartóbban: **hobe litzateke** + *-tzea* — "jobb lenne".
 
 ### *Komeni zaizu / komeni da* — "érdemes neked / érdemes"
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Érdemes többet gyalogolnod | *Gehiago **ibiltzea** komeni zaizu* |
 | Érdemes gyümölcsöt enni | *Fruta **jatea** komeni da* |
@@ -169,6 +169,6 @@ Tipikus mondatok, amelyeket bárokban, parkokban, buszokon látsz:
 - *EZ UKITU* — Ne nyúlj hozzá
 - *ARRETA: ZAKURRA. EZ SARTU* — Vigyázat: kutya. Belépni tilos.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Ne gyalogoljon az úttest közepén.
-- *MESEDEZ, EZ EGIN ZARATARIK* — Kérjük, ne zajongjatok.
+- *MESEDEZ, EZ EGIN ZARATARIK* — Kérjük, ne zajongjanak.
 
 > **Kulturális megjegyzés:** sok baszk faluban a nyilvános táblák **kétnyelvűek**, vagy csak baszk nyelvűek. Ha felismered a leggyakoribb tiltásokat (*ez sartu, ez ukitu, ez erre, ez aparkatu*), önállóbban mozoghatsz. Jó gyakorlat: ha egy baszk nyelvű településen sétálsz, próbáld elolvasni az összes táblát, mielőtt a spanyol szövegre néznél.

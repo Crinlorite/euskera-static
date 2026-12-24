@@ -94,7 +94,7 @@ Az "olyan… mint" kifejezésére melléknévvel vagy határozószóval:
 
 > **X bezain Y**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Olyan magas, mint te | *Zu **bezain** altua* |
 | Olyan szép, mint Donostia | *Donostia **bezain** polita* |
@@ -107,7 +107,7 @@ Az "olyan… mint" kifejezésére melléknévvel vagy határozószóval:
 
 Az "annyi, mint" kifejezésére főnévvel vagy mennyiséggel:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Annyi(t), mint te | *Zuk **adina*** / *Zuk **beste*** |
 | Annyi pénz, mint nekem | *Nik **adina** diru* |
@@ -123,7 +123,7 @@ Az "annyi, mint" kifejezésére főnévvel vagy mennyiséggel:
 
 Az egyenlőség egy másik formája, ezúttal **mód** vagy **módszer** szerint:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ahogy te | *Zu **bezala*** / *Zure **moduan*** |
 | Úgy csinálom, ahogy te | *Zuk egin duzun **moduan** egiten dut* |
@@ -159,7 +159,7 @@ A "leg…-bb" kifejezéséhez a melléknévhez vagy határozószóhoz **-en** + 
 
 Ha megadod, **melyik csoporton belül**, a helyhatározó vagy a birtokos esetet használod:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Az osztály legmagasabbja | *Klaseko **altuena*** |
 | A világ leggyorsabbja | *Munduko **azkarrena*** |
@@ -174,7 +174,7 @@ Ha megadod, **melyik csoporton belül**, a helyhatározó vagy a birtokos esetet
 
 A mennyiség vagy gyakoriság felsőfokú megfelelői:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ami a legjobban tetszik nekem | *Gehien gustatzen zaidana* |
 | Amit a legkevésbé csinálok | *Gutxien egiten dudana* |
@@ -206,4 +206,4 @@ Tipikus mondatok:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Kulturális megjegyzés:** az *Euskal Herria* tipikus vitáiban a *Donostiako pintxoak Bilbokoak baino hobeak dira* ("a donostiai pintxók jobbak a bilbaóiaknál") a barátságos vita klasszikusa. A valóság: minden vidék a sajátját védi, és mind nagyon finom.
+> **Kulturális megjegyzés:** *Euskal Herria* tipikus vitáiban a *Donostiako pintxoak Bilbokoak baino hobeak dira* ("a donostiai pintxók jobbak a bilbaóiaknál") a barátságos vita klasszikusa. A valóság: minden vidék a sajátját védi, és mind nagyon finom.

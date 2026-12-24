@@ -86,7 +86,7 @@ Változatok:
 
 A "minden + időegység" kifejezésére a baszk az időt jelölő főnévhez az **-ero** toldalékot teszi (**-ro**, ha *-a*, *-e* vagy *-i* végű). Ha szám áll előtte, a toldalék elmarad: *X orduan behin* ("X óránként egyszer"):
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Óránként | *orduero* |
 | Kétóránként | *bi orduan behin* |
@@ -111,7 +111,7 @@ Az orvos utasításaiban általában ezek a formulák szerepelnek:
 
 Ha arra válaszolsz, hogy érzed magad:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Jobban vagyok | *Hobeto nago* |
 | Rosszabbul vagyok | *Okerrago nago* |

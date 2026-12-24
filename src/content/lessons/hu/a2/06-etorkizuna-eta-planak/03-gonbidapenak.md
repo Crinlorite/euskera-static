@@ -105,7 +105,7 @@ A jövő idő tudása nagyszerű, de a társasági élet ennél konkrétabbat k�
 
 ## Meghívás és javaslat
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Vacsorázol velem? | *Nirekin afaldu **nahi duzu**?* |
 | Miért ne mennénk moziba? | ***Zergatik ez** goaz zinemara?* |
@@ -117,7 +117,7 @@ A jövő idő tudása nagyszerű, de a társasági élet ennél konkrétabbat k�
 
 ## Találkozó megbeszélése: hol és mikor
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Találkozunk? | ***Geratuko gara?*** |
 | Hol találkozunk? | ***Non** geratuko gara?* |
@@ -145,7 +145,7 @@ A *Geratu* és a *gelditu* itt felcserélhető; vidéktől függően mindkettőt
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Köszönöm, de más programom van.
 
-> **Kulturális megjegyzés:** Euskal Herriában a társasági program par excellence a ***poteo*** (*potea*): a baráti társasággal bárról bárra járni, és mindenhol inni egy-egy *potes*-t (kis italt). Ha azt mondják neked: *«Poteoa egingo dugu?»*, már tudod, hogyan fogadd el: *Primeran!*
+> **Kulturális megjegyzés:** Euskal Herriában a társasági program par excellence a ***poteo*** (*potea*): a baráti társasággal bárról bárra járni, és mindenhol inni egy-egy *pote*-t (kis italt). Ha azt mondják neked: *«Poteoa egingo dugu?»*, már tudod, hogyan fogadd el: *Primeran!*
 
 ## Teljes párbeszéd
 

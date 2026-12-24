@@ -103,7 +103,7 @@ exercises:
     es: soha
 ---
 
-Ahhoz, hogy elmondd, mit csinálsz minden nap, a baszk a **szokásos cselekvés** alakját használja: veszed az igét (partizipio), hozzáteszed a **-tzen** vagy **-ten** végződést, majd az **izan** (naiz, zara, da…) vagy az **ukan** (dut, duzu, du…) segédigével kapcsolod össze.
+Ahhoz, hogy elmondd, mit csinálsz minden nap, a baszk a **szokásos cselekvés** alakját használja: veszed az igét (particípium), hozzáteszed a **-tzen** vagy **-ten** végződést, majd az **izan** (naiz, zara, da…) vagy az **ukan** (dut, duzu, du…) segédigével kapcsolod össze.
 
 ## A szabály
 
@@ -124,7 +124,7 @@ Ahhoz, hogy elmondd, mit csinálsz minden nap, a baszk a **szokásos cselekvés*
 
 Ezek az **izan** igével állnak, mert tárgyatlanok — az alany tárgy nélkül éli át a cselekvést:
 
-| Partizipioa | Szokásos alak | Jelentés |
+| Particípium | Szokásos alak | Jelentés |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | felébredek |
 | *jaiki* | *jaikitzen naiz* | felkelek |
@@ -140,7 +140,7 @@ Ezek az **izan** igével állnak, mert tárgyatlanok — az alany tárgy nélkü
 
 Ezek az **ukan** igével állnak, mert van alanyuk és tárgyuk:
 
-| Partizipioa | Szokásos alak | Jelentés |
+| Particípium | Szokásos alak | Jelentés |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | reggelizem |
 | *bazkaldu* | *bazkaltzen dut* | ebédelek |
@@ -157,7 +157,7 @@ Ezek az **ukan** igével állnak, mert van alanyuk és tárgyuk:
 
 ## A gyakoriság kifejezései
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *egunero* | minden nap |
 | *beti* | mindig |

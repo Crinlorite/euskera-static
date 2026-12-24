@@ -33,7 +33,7 @@ exercises:
   prompt: Madril (Madrid) + helyhatározó = Madril___.
   answers:
   - en
-  explanation: 'Mássalhangzóra végződő szónál a helyhatározó eset elé -e- kerül: Madril → Madrilen.'
+  explanation: 'Mássalhangzóra végződő szónál a helyhatározó toldalék elé -e- kerül: Madril → Madrilen.'
 - id: ex-nd-fb3
   type: fill-in-blank
   prompt: 'Kérdés: "Hol van a gyógyszertár?" = ___ dago botika?'
@@ -87,7 +87,7 @@ exercises:
     es: vannak (valahol)
 ---
 
-A **`-(e)an`** toldalékot már ismered a "Hol élsz" leckéből (*Bilbon bizi naiz*). Itt a környékre alkalmazzuk: hol van az egyes dolog.
+A **`-(e)an`** toldalékot már ismered a "Hol élsz" leckéből (*Bilbon bizi naiz*). Itt a környékre alkalmazzuk: mi hol van.
 
 ## A kérdés: Non dago…?
 

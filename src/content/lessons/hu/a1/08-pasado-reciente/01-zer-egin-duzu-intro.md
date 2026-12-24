@@ -21,7 +21,7 @@ exercises:
   - Mit fogsz csinálni holnap?
   - Hány óra van?
   answer: 1
-  explanation: Az "Egin" a "csinálni" ige partizipiója; a "duzu" az ukan alakja a "te" személyhez. Együtt = "csináltál".
+  explanation: Az "Egin" a "csinálni" ige particípiuma; a "duzu" az ukan alakja a "te" személyhez. Együtt = "csináltál".
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'Hasonlítsd össze: "egunero gosaltzen dut" és "gaur gosaldu dut". Mi a különbség?'
@@ -31,7 +31,7 @@ exercises:
   - A második nem helyes
   - A kettő ugyanazt jelenti
   answer: 1
-  explanation: 'Ez a kulcs: a partizipio + segédige -tzen NÉLKÜL közelmúlt. A -tzen végződéssel szokásos cselekvés.'
+  explanation: 'Ez a kulcs: a particípium + segédige -tzen NÉLKÜL közelmúlt. A -tzen végződéssel szokásos cselekvés.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: Ettem = jan ___ (segédige az "én + tárgy" esetre).
@@ -60,7 +60,7 @@ exercises:
   - eu: gaur arratsaldean
     es: ma délután
   - eu: partizipioa
-    es: 'partizipio (az ige alakja: jan, edan, joan, ikusi)'
+    es: 'particípium (az ige alakja: jan, edan, joan, ikusi)'
   - eu: jan dut
     es: ettem
   - eu: joan naiz
@@ -79,7 +79,7 @@ Baszkul ahhoz, hogy elmondd, mit csináltál nemrég — főleg ma —, az **ora
 
 ## A formula nagyon egyszerű
 
-> **Partizipioa + segédige (izan vagy ukan)**
+> **Particípium + segédige (izan vagy ukan)**
 
 Az előző egységben látott szokásos cselekvéshez képest csak annyi változik, hogy az ige **-tzen / -ten nélkül** áll:
 
@@ -138,4 +138,4 @@ Figyeld meg a két alakot: **lan egin dut** (*dut*, mert a "dolgozni" baszkul t�
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Kiinduló összefoglaló:** az egész trükk abban áll, hogy tudd, melyik ige melyik segédigét használja (ezt a következő két leckében látjuk), és a partizipiót a *-tzen/-ten* szokásos jel nélkül hagyd.
+> **Kiinduló összefoglaló:** az egész trükk abban áll, hogy tudd, melyik ige melyik segédigét használja (ezt a következő két leckében látjuk), és a particípiumot a *-tzen/-ten* szokásos jel nélkül hagyd.

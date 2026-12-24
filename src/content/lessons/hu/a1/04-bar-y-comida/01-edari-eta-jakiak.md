@@ -85,7 +85,7 @@ Euskal Herriában a társasági élet jó része a **tabernában** (a bárban) z
 
 Valószínűleg kávét fogsz a leggyakrabban rendelni. Többféle formája van:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *kafea* | a kávé (általában) |
 | *kafe hutsa* | fekete kávé (szó szerint: "tiszta/üres kávé") |
@@ -99,7 +99,7 @@ Valószínűleg kávét fogsz a leggyakrabban rendelni. Többféle formája van:
 
 ## Egyéb italok
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *ura* | a víz |
 | *zukua* | gyümölcslé |
@@ -117,9 +117,9 @@ Valószínűleg kávét fogsz a leggyakrabban rendelni. Többféle formája van:
 
 ## Alapvető ételek a bárban
 
-Amihez az italod mellé:
+Az italod mellé:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *ogia* | a kenyér |
 | *gazta* | sajt |

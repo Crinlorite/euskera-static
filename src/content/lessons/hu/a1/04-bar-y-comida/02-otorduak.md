@@ -22,7 +22,7 @@ exercises:
   explanation: A *bazkaria* a déli főétkezés.
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Hogy mondják "a délelőtti tízórai" (a 11 órai szünet)?
+  prompt: Hogy mondják baszkul, hogy "a délelőtti tízórai" (a 11 órai szünet)?
   options:
   - gosaria
   - hamaiketakoa
@@ -93,7 +93,7 @@ A nap minden étkezésének saját neve van baszkul, és ha ismered őket, könn
 
 ## A nap öt étkezése
 
-| Euskera | Magyar | Mikor |
+| Baszk | Magyar | Mikor |
 |---|---|---|
 | *gosaria* | reggeli | reggel |
 | *hamaiketakoa* | délelőtti tízórai | 11 óra körül |
@@ -105,7 +105,7 @@ A nap minden étkezésének saját neve van baszkul, és ha ismered őket, könn
 
 ## Igék: jan, edan és a külön igék
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *jan* | enni (általában) |
 | *edan* | inni |
@@ -134,4 +134,4 @@ Az "éhes vagyok" / "szomjas vagyok" kifejezéséhez a baszk — a magyarhoz has
 - *Afari ona prestatu dugu.* — Finom vacsorát készítettünk.
 - *Gose naiz, zer dago jateko?* — Éhes vagyok, mi van ennivaló?
 
-> **Kulturális megjegyzés:** Euskal Herriában az étkezések időpontjai hasonlóak a félsziget többi részéhez: korai reggeli, *hamaiketako* tizenegy körül, *bazkaria* 14-15 óra körül, uzsonna 18 óra körül, vacsora 21 órakor vagy később.
+> **Kulturális megjegyzés:** Euskal Herriában az étkezések időpontjai hasonlóak az Ibériai-félsziget többi részéhez: korai reggeli, *hamaiketako* tizenegy körül, *bazkaria* 14-15 óra körül, uzsonna 18 óra körül, vacsora 21 órakor vagy később.

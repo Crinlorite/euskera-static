@@ -21,7 +21,7 @@ exercises:
     - { eu: "kuadrilla", es: "baráti társaság" }
 - id: ex-10-01-mc1
   type: multiple-choice
-  prompt: Ki a te "bizilaguna"-d (szomszédod)?
+  prompt: Ki a te "bizilaguna"-d?
   options:
   - A fiútestvéred
   - A főnököd
@@ -67,7 +67,7 @@ Ebben az egységben a körülötted élő emberekre koncentrálunk: a **bizilagu
 
 ## A kulcsszavak
 
-| Euskera | Magyar | Milyen kapcsolat |
+| Baszk | Magyar | Milyen kapcsolat |
 |---|---|---|
 | *laguna* | barát, barátnő | személyes bizalom |
 | *lagun mina* | legjobb barát | a legnagyobb bizalom |
@@ -106,4 +106,4 @@ A **kuadrilla** nagyon jellegzetes Euskal Herria-i társadalmi intézmény: bar�
 - **Nire kuadrillarekin afaltzera noa.** — A baráti társaságommal megyek vacsorázni.
 - **Bera nire kuadrillakidea da.** — Ő a baráti társaságom tagja.
 
-> **Kulturális megjegyzés:** a "barátok" és a "kuadrilla" közötti különbség az, hogy a kuadrila **rendszeresen** találkozik (hétről hétre), saját rituáléi vannak (a vasárnapi ebéd, a falusi ünnepek, a kör bizonyos bárokban), és gyakran öröklődik: a fiúk és lányok megismerkednek, és a szüleik nyomán saját kuadrilát alapítanak.
+> **Kulturális megjegyzés:** a "barátok" és a "kuadrilla" közötti különbség az, hogy a kuadrilla **rendszeresen** találkozik (hétről hétre), saját rituáléi vannak (a vasárnapi ebéd, a falusi ünnepek, bizonyos bárok végigjárása), és gyakran öröklődik: a fiúk és lányok megismerkednek, és a szüleik nyomán saját kuadrillát alapítanak.

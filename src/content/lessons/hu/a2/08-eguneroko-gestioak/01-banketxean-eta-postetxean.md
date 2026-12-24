@@ -95,7 +95,7 @@ exercises:
 
 ## A bankban (banketxea)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A számla | *kontua* |
 | Számlát nyitni | *kontua ireki / zabaldu* |
@@ -116,13 +116,13 @@ exercises:
 
 ## A postán (postetxea)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A levél | *gutuna* |
 | A csomag | *paketea* |
 | A bélyeg | *zigilua* |
 | Küldeni / kapni | *bidali / jaso* |
-| Ajánlottan | *ziurtatua* |
+| Ajánlott | *ziurtatua* |
 | A postaláda | *postontzia* |
 
 > *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Ezt a csomagot szeretném Pamplonába küldeni. Mennyibe kerül?

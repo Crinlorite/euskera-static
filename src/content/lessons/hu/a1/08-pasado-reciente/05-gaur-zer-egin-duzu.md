@@ -36,12 +36,12 @@ exercises:
   explanation: 'Baszkul a tárgyas igék alanya NORK (-k) jelet kap: Mikel**ek** elolvasta az újságot.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Pirítóst és kávét reggeliztem = Tostadak eta kafea ___ ___ (írd be: partizipio + segédige az \"én\" személyhez)."
+  prompt: "Pirítóst és kávét reggeliztem = Tostadak eta kafea ___ ___ (írd be: particípium + segédige az \"én\" személyhez)."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "\"Több dolog elfogyasztásához\" a *ditut* alakot használjuk (az ukan többes számú segédigéje): *hartu/jan ditut*. A *gosaldu ditut* is jó."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Gyalog mentem az euskaltegibe = Euskaltegira oinez ___ ___ (írd be: partizipio + segédige).'
+  prompt: 'Gyalog mentem az euskaltegibe = Euskaltegira oinez ___ ___ (írd be: particípium + segédige).'
   answers:
   - joan naiz
   explanation: A tárgyatlan "Joan" + "naiz" az első személyhez = "joan naiz".
@@ -111,7 +111,7 @@ Hozzávetőleges fordítás:
 Kövesd ugyanezt a sablont a saját valódi adataiddal. Írás közben ellenőrizd ezt a két dolgot:
 
 1. **Tárgyas vagy tárgyatlan az ige?** Ha van tárgya → *dut/duzu/du…* (az alany -k végződéssel). Ha nincs → *naiz/zara/da…*
-2. **Szokásos vagy közelmúltbeli a cselekvés?** Szokásos = *-tzen/-ten + segédige*. Közelmúlt = toldalék nélküli partizipio + segédige.
+2. **Szokásos vagy közelmúltbeli a cselekvés?** Szokásos = *-tzen/-ten + segédige*. Közelmúlt = toldalék nélküli particípium + segédige.
 
 ## Elkerülendő tipikus hibák
 

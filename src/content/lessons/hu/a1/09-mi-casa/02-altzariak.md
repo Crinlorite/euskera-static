@@ -50,7 +50,7 @@ exercises:
   explanation: '"Gau" = éjszaka, "mahaia" = asztal. Szó szerint "éjszakai asztal".'
 - id: ex-09-02-fb1
   type: fill-in-blank
-  prompt: Két ágy van a lakásomban = Bi ohe ___ etxean.
+  prompt: Két ágyam van a lakásomban = Bi ohe ___ etxean.
   answers:
   - ditut
   explanation: '"Ditut" = "nekem van (több dolog)" — az "ukan" ige többes számú tárggyal.'
@@ -103,7 +103,7 @@ Minden helyiségnek megvan a maga berendezése. A "bútor" általános szava az 
 
 ## Egongelan — A nappaliban
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *sofa* | kanapé |
 | *besaulkia* | fotel |
@@ -116,7 +116,7 @@ Minden helyiségnek megvan a maga berendezése. A "bútor" általános szava az 
 
 ## Logelan — A hálószobában
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *ohea* | ágy |
 | *gau-mahaia* | éjjeliszekrény |
@@ -127,7 +127,7 @@ Minden helyiségnek megvan a maga berendezése. A "bútor" általános szava az 
 
 ## Sukaldean — A konyhában
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *hozkailua* | hűtő |
 | *labea* | sütő |
@@ -140,7 +140,7 @@ Minden helyiségnek megvan a maga berendezése. A "bútor" általános szava az 
 
 ## Komunean — A fürdőszobában
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *dutxa* | zuhanyzó |
 | *bainuontzia* | fürdőkád |
@@ -149,7 +149,7 @@ Minden helyiségnek megvan a maga berendezése. A "bútor" általános szava az 
 | *eskuoihala* | törölköző |
 | *komuneko papera* | vécépapír |
 
-## Hogyan kapcsold össze egy mondatban
+## Hogyan kapcsolod össze egy mondatban
 
 Idézd fel, amit az **ukan** (birtokolni) igéről tudsz, és alkalmazd:
 

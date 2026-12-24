@@ -98,7 +98,7 @@ Az A1-ből ismered a *gustatzen zait* szerkezetet dolgokkal (*kafea gustatzen za
 
 > **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Szeretek olvasni | *Irakurtzea gustatzen zait* |
 | Imádok főzni | *Asko gustatzen zait sukaldatzea* |
@@ -106,11 +106,11 @@ Az A1-ből ismered a *gustatzen zait* szerkezetet dolgokkal (*kafea gustatzen za
 | Szeretünk utazni | *Bidaiatzea gustatzen zaigu* |
 | Egyáltalán nem szeretek korán kelni | *Ez zait batere gustatzen goiz jaikitzea* |
 
-Az egész NOR-NORI, amit már tudsz (*zait, zaio, zaigu…*), továbbra is érvényes; csak a "mit" változik.
+Az egész NOR-NORI, amit már tudsz (*zait, zaio, zaigu…*), továbbra is érvényes; csak a "mi" változik.
 
 ## A hobbik katalógusa
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Olvasni / írni | *irakurtzea / idaztea* |
 | Zenét hallgatni | *musika entzutea* |

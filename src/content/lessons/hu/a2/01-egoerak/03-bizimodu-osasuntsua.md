@@ -102,7 +102,7 @@ Az **életmódról** és a **környezetről** szóló beszélgetés az A2 klassz
 
 ## Egészséges szokások
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Sportolni | *kirola egin* |
 | Gyalogolni / sétálni | *paseatu* / *ibili* |
@@ -125,7 +125,7 @@ Az **életmódról** és a **környezetről** szóló beszélgetés az A2 klassz
 
 Az "X-szer" kifejezésére a **szám + aldiz** formulát használod:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Naponta egyszer | *Egunean behin* |
 | Hetente kétszer | *Astean bi aldiz* / *birritan* |
@@ -137,7 +137,7 @@ Az "X-szer" kifejezésére a **szám + aldiz** formulát használod:
 
 ## Környezet — *ingurumena*
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Környezet | *ingurumena* |
 | Természet | *natura* |
@@ -152,7 +152,7 @@ Az "X-szer" kifejezésére a **szám + aldiz** formulát használod:
 
 ## A szelektív gyűjtők
 
-| Szokásos szín | Euskera | Mire |
+| Szokásos szín | Baszk | Mire |
 |---|---|---|
 | Kék | *edukiontzi urdina* | papera / papír |
 | Sárga | *edukiontzi horia* | plastikoa / műanyag |
@@ -165,13 +165,13 @@ Az "X-szer" kifejezésére a **szám + aldiz** formulát használod:
 - *Garrantzitsua da birziklatzea.* — Fontos újrahasznosítani.
 - *Komeni da kirola egitea.* — Érdemes sportolni.
 - *Beharrezkoa da kutsadura gutxitzea.* — Szükséges csökkenteni a szennyezést.
-- *Ez dut uste plastikoa ona denik.* — Nem hiszem, hogy a műanyag jó.
+- *Ez dut uste plastikoa ona denik.* — Nem hiszem, hogy a műanyag jó lenne.
 
 > Ezek a szerkezetek (*-tzea + melléknév + da*) az A2-es formulák arra, hogy "fontos / érdemes / szükséges X-et csinálni". A 4. egységben alaposan átvesszük őket.
 
 ## A környék élete
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Környék, városnegyed | *auzoa* |
 | Szomszéd | *bizilaguna* |

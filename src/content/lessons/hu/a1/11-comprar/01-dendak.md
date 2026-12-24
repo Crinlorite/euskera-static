@@ -38,7 +38,7 @@ exercises:
   explanation: Az "Okindegia" az *ogi* (kenyér) szóból jön; a *-degi* toldalék jelentése "hely, ahol … van".
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: Legatzát (tőkehalat) szeretnél venni. Melyik boltba mész?
+  prompt: Legatzát (hekket) szeretnél venni. Melyik boltba mész?
   options:
   - Harategira
   - Okindegira
@@ -88,7 +88,7 @@ Ha Euskal Herriában bevásárolni mész, minden terméknek általában megvan a
 
 ## Élelmiszerboltok
 
-| Euskera | Magyar | Mit árulnak |
+| Baszk | Magyar | Mit árulnak |
 |---|---|---|
 | *harategia* | hentesüzlet | haragia (hús) |
 | *okindegia* | pékség | ogia (kenyér) |
@@ -111,7 +111,7 @@ Sok bolt neve **-tegi** végződésű (vagy **-degi** *n* vagy *l* után, mint a
 
 ## Más hasznos helyek
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *kutxazain automatikoa* | bankautomata |
 | *banketxea* | bank |

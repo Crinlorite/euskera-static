@@ -76,7 +76,7 @@ Az étkezés lezárásának megvan a maga kis forgatókönyve: számlát kérni,
 
 Három mód, mind helyes:
 
-| Euskera | Magyar | Hangnem |
+| Baszk | Magyar | Hangnem |
 |---|---|---|
 | **Kontua, mesedez.** | A számlát, kérem. | semleges, világos |
 | **Atera kontua, mesedez.** | Hozza a számlát, kérem. | semleges |
@@ -91,7 +91,7 @@ A `Kobratuko al didazu?` rengetegszer hallható bárokban és kötetlen étterme
 
 ## Fizetés
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Txartelaz ordain dezaket?* | Fizethetek kártyával? |
 | *Eskudirutan ordainduko dut.* | Készpénzzel fizetek. |
@@ -107,7 +107,7 @@ Euskal Herriában **a borravaló nem kötelező**. A szokás:
 
 - Bárokban és kötetlen étkezéseknél: a visszajáró aprópénzt hagyják ott (50 centtől 1 euróig).
 - Magasabb számlájú éttermekben: személyenként 1-2 euró, ha ízlett.
-- Más országokban szokásos 10% soha nem kötelező.
+- A más országokban szokásos 10% soha nem kötelező.
 
 ## Elköszönés
 

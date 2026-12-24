@@ -82,14 +82,14 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 | december 31. | *Urtezahar* | Szilveszter |
 | december 24. | *Olentzero* | Ajándékot hozó szénégető alak |
 | február / március | *Inauteriak / Aratusteak* | Farsang |
-| február 5. | *Santa Agata* (popular: *Santa Ageda*) | Hagyományos házról házra éneklés |
+| február 5. | *Santa Agata* (népiesen: *Santa Ageda*) | Hagyományos házról házra éneklés |
 | Kétévente | *Korrika* | Népi futás a baszk nyelvért |
 | Augusztus | *Aste Nagusia* | A bilbaói Nagy Hét |
 | Helyi (minden faluban) | *Herriko jaiak* | A falu ünnepe (búcsú) |
 
 ## Az ünnepek szókincse
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Ünnep, buli | *jaia* |
 | Ünneplés | *ospakizuna* |
@@ -105,7 +105,7 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 
 ## A baszk kultúra alakjai és elemei
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Bertsolari (rögtönző versmondó) | *bertsolaria* |
 | Trikitilari (harmonikás) | *trikitilaria* |
@@ -121,7 +121,7 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 
 A kulturális összehasonlítás e két szón keresztül történik:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Régen, korábban | *lehen* |
 | Most | *orain* |
@@ -136,7 +136,7 @@ A kulturális összehasonlítás e két szón keresztül történik:
 
 ## Helyek összehasonlítása: *bai... bai...*, *baita... ere*
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | X-ben is, Y-ban is | *Bai X-(e)an, bai Y-(e)an* |
 | X-ben is | *X-(e)an ere bai* |
@@ -171,7 +171,7 @@ Hasznos szerkezet:
 
 ## Hasznos szerkezetek kultúrák összehasonlításához
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Itt viszont... | *Hemen, aldiz, ...* |
 | Akárcsak X-ben | *X-(e)n bezala* |

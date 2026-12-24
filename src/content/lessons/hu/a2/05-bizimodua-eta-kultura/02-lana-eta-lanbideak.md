@@ -30,7 +30,7 @@ exercises:
   - Főnök
   - Alkalmazott
   answer: 1
-  explanation: '*Soldata* = fizetés. A *Lansari* a hivatalos szinonimája.'
+  explanation: '*Soldata* = fizetés. A *lansari* a hivatalos szinonimája.'
 - id: ex-a2-bz2-fb1
   type: fill-in-blank
   prompt: Részmunkaidőben dolgozom = ___ erdiko lana daukat.
@@ -85,7 +85,7 @@ Az A2 megnyitja előtted a **munka** világát a "diák vagyok / tanár vagyok" 
 
 Az A1 a klasszikusokat fedte le (*medikua, ikaslea, irakaslea, sukaldaria*). Az A2-ben ezeket teszed hozzá:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Újságíró | *kazetaria* |
 | Programozó | *programatzailea* |
@@ -111,7 +111,7 @@ Az A1 a klasszikusokat fedte le (*medikua, ikaslea, irakaslea, sukaldaria*). Az 
 
 Idézd fel ezt a toldalékot az A1-ből — foglalkozásoknál is termékeny:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Baszkul beszélő | *euskalduna* |
 | Bajnok (akinek a txapela jár) | *txapelduna* |
@@ -119,7 +119,7 @@ Idézd fel ezt a toldalékot az A1-ből — foglalkozásoknál is termékeny:
 
 ## Beszélni a munkáról
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Mivel foglalkozol? | *Zertan egiten duzu lan?* |
 | Egy irodában dolgozom | *Bulego batean lan egiten dut* |
@@ -132,7 +132,7 @@ Idézd fel ezt a toldalékot az A1-ből — foglalkozásoknál is termékeny:
 
 ## Munkaidő és beosztás
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Teljes munkaidő | *Lanaldi osoa* |
 | Részmunkaidő | *Lanaldi erdia* |
@@ -146,7 +146,7 @@ Idézd fel ezt a toldalékot az A1-ből — foglalkozásoknál is termékeny:
 
 Tipikus lépések és szókincs:
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Álláshirdetés | *lan-eskaintza* |
 | Önéletrajz | *curriculuma* |
@@ -160,7 +160,7 @@ Tipikus lépések és szókincs:
 
 ## Tipikus mondatok egy interjún
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Mesélj magadról | *Konta iezadazu zerbait zuri buruz* |
 | Miért szeretnéd ezt az állást? | *Zergatik nahi duzu lanpostu hau?* |
@@ -175,7 +175,7 @@ Ha összetettebben akarod leírni a munkádat, érdemes a **vonatkozó mellékmo
 
 > **ragozott ige + -(e)n + főnév**
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A munka, amelyem van | *Daukadan lana* |
 | A cég, ahol dolgozom | *Lan egiten dudan enpresa* |

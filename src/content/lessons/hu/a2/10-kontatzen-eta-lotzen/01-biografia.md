@@ -58,7 +58,7 @@ exercises:
   - eu: seme-alabak izan
     es: gyerekei születnek
   - eu: bizi izan
-    es: élni (egy korszakot)
+    es: élni (egy korszakban)
   - eu: erretiroa hartu
     es: nyugdíjba menni
   - eu: hil
@@ -94,7 +94,7 @@ A szint utolsó egysége — a **szálak összekötéséé**. A múlt idő kirá
 
 ## Egy élet mérföldkövei
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Születni | *jaio* (jaio nintzen/zen) |
 | Felnőni | *hazi* |
@@ -102,7 +102,7 @@ A szint utolsó egysége — a **szálak összekötéséé**. A múlt idő kirá
 | Tanulmányokat folytatni | *ikasketak egin* |
 | Munkába állni | *lanean hasi* |
 | Összeházasodni | *ezkondu* |
-| Gyerekeinek születni | *seme-alabak izan* |
+| Gyerekei születnek | *seme-alabak izan* |
 | Elköltözni | *bizitzera joan / etxez aldatu* |
 | Nyugdíjba menni | *erretiroa hartu* |
 | Meghalni | *hil* |

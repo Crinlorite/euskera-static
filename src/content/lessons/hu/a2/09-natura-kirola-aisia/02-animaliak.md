@@ -86,7 +86,7 @@ exercises:
   - eu: ardia
     es: gyapjút és sajtot ad
   - eu: txoria
-    es: hajnalban kukorékol
+    es: hajnalban énekel
   - eu: basurdea
     es: feltúrja a kukoricást
 ---
@@ -95,7 +95,7 @@ A tájtól a lakóiig: **az állatok** — a háziak, a tanyaiak és az erdeiek.
 
 ## Otthon
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A kutya | *txakurra* |
 | A macska | *katua* |
@@ -106,7 +106,7 @@ A tájtól a lakóiig: **az állatok** — a háziak, a tanyaiak és az erdeiek.
 
 ## A tanyán (baserria)
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A tehén | *behia* |
 | A juh / a bárány | *ardia / arkumea* |
@@ -115,11 +115,11 @@ A tájtól a lakóiig: **az állatok** — a háziak, a tanyaiak és az erdeiek.
 | A tyúk / a kakas | *oiloa / oilarra* |
 | A szamár | *astoa* |
 
-> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — A tanyán tehenek, juhok és tyúkok vannak. Minden reggel tejet és tojást szednek.
+> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — A tanyán tehenek, juhok és tyúkok vannak. Minden reggel begyűjtik a tejet és a tojást.
 
 ## Az erdőben és az égen
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A vaddisznó | *basurdea* |
 | A róka | *azeria* |

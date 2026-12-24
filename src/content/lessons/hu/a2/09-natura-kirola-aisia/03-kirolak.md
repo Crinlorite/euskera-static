@@ -22,7 +22,7 @@ exercises:
   explanation: '*Irabazi* = nyerni; örök riválisa a *galdu* = veszíteni. A döntetlen *berdindu*.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
-  prompt: Melyik a frontón sportja?
+  prompt: Melyik a fronton sportja?
   options:
   - Igeriketa
   - Pilota
@@ -92,7 +92,7 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 
 ## Az örök sportok
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A sport | *kirola* |
 | A foci | *futbola* |
@@ -125,7 +125,7 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 
 ## A meccs
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A csapat | *taldea* |
 | A meccs | *partida* |

@@ -83,7 +83,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 
 ## Ruházat: A2-es szókincs
 
-| Kategória | Magyar | Euskera |
+| Kategória | Magyar | Baszk |
 |---|---|---|
 | Ingek | ing | *alkandora* |
 | | póló | *kamiseta* |
@@ -111,7 +111,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 
 ## A ruhaboltban
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Van egy mérettel nagyobb? | *Neurri **handiagorik** baduzu?* |
 | Egy mérettel kisebbet kérek | *Neurri txikiago bat, mesedez* |
@@ -126,7 +126,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 
 ## Méretek
 
-| Méret | Euskera |
+| Méret | Baszk |
 |---|---|
 | Kicsi | *txikia (S)* |
 | Közepes | *ertaina (M)* |
@@ -135,7 +135,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 
 ## Lakás: A2-es szókincs
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Lakás, lakóingatlan | *etxebizitza* |
 | Lakás (társasházban) | *pisua* |
@@ -146,7 +146,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 
 ### Új részek
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Terasz | *terraza* |
 | Erkély | *balkoia* |
@@ -158,7 +158,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 
 ## Bérelni / venni
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Kiadó | *Alokairuan dago* |
 | Eladó | *Salgai dago* |
@@ -174,7 +174,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 
 ## Egy lakás leírása
 
-| Jellemző | Euskera |
+| Jellemző | Baszk |
 |---|---|
 | Napos | *Eguzkitsua* |
 | Világos | *Argitsua* |
@@ -209,4 +209,4 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Kulturális megjegyzés:** sok baszk faluban még mindig erős a helyi kiskereskedelem. A *Dendari* (eladó) és a *bezeroa* (vásárló) általában közvetlen viszonyban van: a kérdések egyenesek, kevesebb a formalitás, és a kis boltokban alkudni is lehet. Tanuld meg azt is mondani, hogy *eskerrik asko* és *agur*, amikor kilépsz — mindig.
+> **Kulturális megjegyzés:** sok baszk faluban még mindig erős a helyi kiskereskedelem. A *dendari* (eladó) és a *bezeroa* (vásárló) általában közvetlen viszonyban van: a kérdések egyenesek, kevesebb a formalitás, és a kis boltokban alkudni is lehet. Tanuld meg azt is mondani, hogy *eskerrik asko* és *agur*, amikor kilépsz — mindig.

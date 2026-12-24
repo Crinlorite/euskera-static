@@ -104,11 +104,11 @@ exercises:
     es: Felhős az ég
 ---
 
-Egy olyan országban, ahol ugyanazon a délelőttön sütheti a nap, eshet az eső és újra kisüthet a nap, **az időjárásról beszélni nemzeti sport**. És kétszeresen kifizetődő: az *eguraldia* szókincse a TÖKÉLETES terep a frissen tanult jövő idő gyakorlására, mert az előrejelzést mindig *geroaldia* alakban mondják.
+Egy olyan országban, ahol ugyanazon a délelőttön süthet a nap, eshet az eső és újra kisüthet a nap, **az időjárásról beszélni nemzeti sport**. És kétszeresen kifizetődő: az *eguraldia* szókincse a TÖKÉLETES terep a frissen tanult jövő idő gyakorlására, mert az előrejelzést mindig *geroaldia* alakban mondják.
 
 ## Az alapszókincs
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Az időjárás | *eguraldia* |
 | A nap | *eguzkia* |
@@ -142,7 +142,7 @@ Más elemek saját igével:
 
 ## Hogyan kérdezünk
 
-> ***Zer eguraldi egiten du** zure herrian?* — Milyen az idő a falutokban?
+> ***Zer eguraldi egiten du** zure herrian?* — Milyen az idő a faludban?
 >
 > ***Zer dio iragarpenak** biharko?* — Mit mond az előrejelzés holnapra?
 >

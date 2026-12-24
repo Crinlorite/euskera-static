@@ -113,7 +113,7 @@ Ha társaság nélkül élsz, nem kell a `-rekin`:
 
 - **Alokairuan bizi naiz.** — Albérletben lakom.
 - **Nire pisua da.** — Ez a saját lakásom.
-- **Errenta gora doa.** — Emelkedik a bérleti díj. *(közvetlen)*
+- **Errenta gora doa.** — Emelkedik a bérleti díj. *(köznyelvi)*
 
 ## Tipikus beszélgetés
 

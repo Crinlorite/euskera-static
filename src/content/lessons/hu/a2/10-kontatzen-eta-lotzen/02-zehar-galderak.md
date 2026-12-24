@@ -39,7 +39,7 @@ exercises:
   - Ez dakit geltokia non dago da
   - Non dagoen? Ez dakit dago
   answer: 1
-  explanation: 'Kérdőszóval is: non dago? → ez dakit non dago**en**. A -n kötelező a mellékmondatban.'
+  explanation: 'Kérdőszóval is: non dago? → ez dakit non dago**en**. Az -n kötelező a mellékmondatban.'
 - id: ex-a2-ko2-fb1
   type: fill-in-blank
   prompt: Nem tudom, ki az = ez dakit nor ___.
@@ -73,7 +73,7 @@ exercises:
   - eu: badakizu noiz datorren?
     es: tudod, mikor jön?
   - eu: ikusiko dugu ea...
-    es: majd meglátjuk, hogy...
+    es: majd meglátjuk, hogy …-e
   - eu: ziur ez nago
     es: nem vagyok biztos benne
   - eu: baietz uste dut
@@ -109,7 +109,7 @@ Eddig egyenesen kérdeztél: *Etorriko da?* Most megtanulsz **oldalról** kérde
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Hogyan tapad a **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Nincs egysoros szabály: a *da, gara, zara, dira* az *-a*t *-en*re cseréli; a *du, dago* és a mássalhangzóra végződők *-en*t kapnak; a személyjelre végződők —*duzu, dugu, dute*— és a *dauka* csak *-n*t; a végső *-t* *-da-* lesz. A füled két nap alatt magától megszokja.)
+Hogyan tapad az **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Nincs egysoros szabály: a *da, gara, zara, dira* az *-a*-t *-en*-re cseréli; a *du, dago* és a mássalhangzóra végződők *-en*-t kapnak; a személyjelre végződők —*duzu, dugu, dute*— és a *dauka* csak *-n*-t; a végső *-t* *-da-* lesz. A füled két nap alatt magától megszokja.)
 
 ## "Ea" — a joker szó
 
@@ -125,7 +125,7 @@ Ez az utolsó, önálló *ea…!* tiszta beszélt baszk: kívánság + feszülts
 
 ## Az igék, amelyek ezt kívánják
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Nem tudom, …-e | *Ez dakit … -(e)n* |
 | Tudod, …-e? | *Badakizu … -(e)n?* |

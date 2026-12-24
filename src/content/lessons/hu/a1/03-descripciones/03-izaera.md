@@ -110,7 +110,7 @@ Miután leírtad, milyen valaki külsőleg, természetes, hogy elmondod, **milye
 
 A melléknevek szinte mindig ellentétpárokban járnak:
 
-| Euskera | Magyar | Ellentéte |
+| Baszk | Magyar | Ellentéte |
 |---|---|---|
 | *alaia* | vidám | *triste* (szomorú — de vigyázat, az állapot) |
 | *jatorra* | jó fej, rokonszenves | — |

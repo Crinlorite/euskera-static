@@ -37,7 +37,7 @@ exercises:
   type: fill-in-blank
   prompt: "Igen, van = Bai, ___."
   answers: ["badago", "badaude", "bada"]
-  explanation: "\"Badago\" = \"bai dago\" egybeolvadva: a \"ba al dago…?\" kérdésre adott tipikus igenlő válasz. Jó a \"badaude\" is (ha többen vannak) és a \"bada\"."
+  explanation: "\"Badago\" = \"bai dago\" egybeolvadva: a \"ba al dago…?\" kérdésre adott tipikus igenlő válasz. Jó a \"badaude\" is (ha több van) és a \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Tagadás: Itt nincs pékség = Hemen ez dago okindegi___.'
@@ -97,7 +97,7 @@ Magyarul egyetlen szót, a "van" szót használjuk két gondolatra: a **létezé
 
 | Gondolat | Baszk minta | Példa |
 |---|---|---|
-| **Létezés** ("van, létezik") | **bada(go)** + főnév (kérdésben partitívuszban; állításban *bat*tal vagy számmal) | *Auzoan **badago** tabernarik?* — Van valami bár a környéken? |
+| **Létezés** ("van, létezik") | **bada(go)** + főnév (kérdésben partitívuszban; állításban *bat*-tal vagy számmal) | *Auzoan **badago** tabernarik?* — Van valami bár a környéken? |
 | **Hely** (valahol lenni) | konkrét főnév + hely + **dago** | *Taberna kalean **dago***. — A bár az utcán van. |
 
 Ha azt kérdezed, hogy valami **létezik**-e (nem azt, hogy hol van, hanem hogy van-e), a **bada(go)** szerkezetet használd.
@@ -130,7 +130,7 @@ Az **"igen, van"** válaszhoz az összevont **bai, badago** alakot használjuk:
 
 A **"nincs"** kifejezéséhez a főnévhez a **`-rik`** partitívuszt tesszük:
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *Ez dago **tabernarik**.* | Nincs bár. |
 | *Ez dago **supermerkaturik**.* | Nincs szupermarket. |

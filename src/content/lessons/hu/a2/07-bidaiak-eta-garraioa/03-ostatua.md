@@ -93,7 +93,7 @@ Odaérni már tudsz; most **aludni** kell. A szállodától a falusi vendégház
 
 ## Hol alhatsz
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A szálloda | *hotela* |
 | A panzió | *pentsioa* |
@@ -129,7 +129,7 @@ A lecke nyelvtani eleme a **-rako / -etarako célhatározó** (valamire): *gau b
 
 ## Kérések és kérdések a tartózkodás alatt
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | Hány órakor kell elhagyni a szobát? | *Zer ordutan utzi behar da gela?* |
 | Van szabad szoba? | *Gelarik badago libre?* |

@@ -31,7 +31,7 @@ exercises:
     - "Mikelek etxean gosaltzen du"
     - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: "Hegoaldéban a *gosaldu* tárgyas (rejtett tárgya van: a reggeli). Az alany NORK (-k) végződést kap: *Mikelek*; a segédige *du*. Iparraldéban *da*val áll, -k nélkül: *Mikel gosaldu da*."
+  explanation: "Hegoaldéban a *gosaldu* tárgyas (rejtett tárgya van: a reggeli). Az alany NORK (-k) végződést kap: *Mikelek*; a segédige *du*. Iparraldéban *da*-val áll, -k nélkül: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Vettünk kenyeret = Ogia erosi ___.
@@ -56,7 +56,7 @@ exercises:
   - eu: irakurri dut
     es: olvastam
   - eu: erosi dut
-    es: vettem
+    es: vettem (vásároltam)
   - eu: egin dut
     es: csináltam
   - eu: hartu dut
@@ -106,7 +106,7 @@ A **tárgyas igéknek** tárgyuk van: valaki megeszik *valamit*, lát *valamit*,
 
 ## Az alapvető tárgyas igék
 
-| Partizipioa | Én (…-tam/-tem) | Magyar |
+| Particípium | Én (…-tam/-tem) | Magyar |
 |---|---|---|
 | *jan* | **jan dut** | ettem |
 | *edan* | **edan dut** | ittam |

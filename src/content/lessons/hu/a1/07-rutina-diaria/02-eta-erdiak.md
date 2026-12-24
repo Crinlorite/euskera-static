@@ -5,7 +5,7 @@ code: 02-eta-erdiak
 unit: 07-rutina-diaria
 level: a1
 order: 2
-title: Fél, negyed és "múlva" (eta erdiak, eta laurden, gutxi)
+title: Fél, negyed és "híján" (eta erdiak, eta laurden, gutxi)
 estimatedMinutes: 12
 covers:
 - time-detail
@@ -83,7 +83,7 @@ A percekre baszkul három szerkezet fedi le szinte az összes esetet: **eta erdi
 
 A többitől eltérően az "és fél" esetén nem az óra kerül többes számba, hanem a "fél" szó: a szám *-ak* nélkül marad, és az *erdiak* hordozza a többes számot. Az ige továbbra is többes számban áll (*dira*), még 1:30-kor is:
 
-| Idő | Euskera |
+| Idő | Baszk |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -98,7 +98,7 @@ A többitől eltérően az "és fél" esetén nem az óra kerül többes számba
 
 Ha az egész óra után már eltelt néhány perc, a **ÓRA-ak eta PERCEK** formulát használod:
 
-| Idő | Euskera |
+| Idő | Baszk |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -112,7 +112,7 @@ A **Laurden** jelentése "negyed", így az **eta laurden** = "és negyed" (5:15 
 
 A fél órától kezdve a következő egész órához viszonyítunk a **gutxi** ("híján") szóval. A sorrend: **ÓRA-ak + PERCEK + gutxi**.
 
-| Idő | Euskera |
+| Idő | Baszk |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |

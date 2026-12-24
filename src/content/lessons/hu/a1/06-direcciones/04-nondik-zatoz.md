@@ -130,7 +130,7 @@ A kiindulópont nevéhez kapcsolódik. A minta a végződéshez igazodik:
 | Magánhangzó végső -a nélkül (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | Mássalhangzó (*Madril*, *lan*) | + etik; helyneveknél + tik is (+ dik -n vagy -l után) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
 
-> Figyelem: a mássalhangzóra végződő helyneveknél mindkét változat létezik (*Madriletik* / *Madrildik*), és mindkettő helyes; a norma egyiket sem részesíti előnyben. A köznevek csak az `-etik` alakot fogadják el (*lanetik*), úgyhogy ez az alak sosem téved.
+> Figyelem: a mássalhangzóra végződő helyneveknél mindkét változat létezik (*Madriletik* / *Madrildik*), és mindkettő helyes; a norma egyiket sem részesíti előnyben. A köznevek csak az `-etik` alakot fogadják el (*lanetik*), úgyhogy ezzel az alakkal sosem tévedsz.
 
 ## Példák
 

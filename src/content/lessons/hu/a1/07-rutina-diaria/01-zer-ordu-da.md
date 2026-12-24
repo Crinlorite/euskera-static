@@ -92,7 +92,7 @@ Az időt a **Zer ordu da?** ("hány óra van?") kérdéssel kérdezzük.
 
 ## Az egész órák
 
-| Idő | Euskera |
+| Idő | Baszk |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |

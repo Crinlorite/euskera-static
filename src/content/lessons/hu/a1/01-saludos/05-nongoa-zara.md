@@ -95,7 +95,7 @@ Arra, hogy most hol élsz, a **Non bizi zara?** ("hol élsz?") kérdést haszná
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Az eredendően `-a` végű nevek (Donostia) megtartják az `a` hangot. A mássalhangzóra végződők (Madril) közé `-e-` hang kerül.
+> Az eredendően `-a` végű nevek (Donostia) megtartják az `a` hangot. A mássalhangzóra végződők (Madril) és a toldalék közé `-e-` hang kerül.
 
 ## A kettő egy beszélgetésben
 

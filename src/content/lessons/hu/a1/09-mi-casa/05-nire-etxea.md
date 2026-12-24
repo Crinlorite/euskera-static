@@ -106,7 +106,7 @@ Ez a lecke a 9. téma minden elemét összekapcsolja: a helyiségeket, a bútoro
 
 ## Hasznos melléknevek a lakás leírásához
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *handia* | nagy |
 | *txikia* | kicsi |
@@ -143,11 +143,11 @@ Ez a lecke a 9. téma minden elemét összekapcsolja: a helyiségeket, a bútoro
 
 ## Záró szókincs
 
-| Euskera | Magyar |
+| Baszk | Magyar |
 |---|---|
 | *etxebizitza* | lakás, lakóingatlan |
 | *etxejabea* | tulajdonos |
-| *alokairua* | bérlet |
+| *alokairua* | albérlet, lakásbérlet |
 | *errenta* | havi bérleti díj |
 | *auzoa* | városnegyed, környék |
 | *erdigunea* | városközpont |

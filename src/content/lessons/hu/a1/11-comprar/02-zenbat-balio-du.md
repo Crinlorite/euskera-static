@@ -27,9 +27,9 @@ exercises:
   prompt: A "Kiloa zortzi eurotan dago" jelentése…
   options:
   - A kilója nyolc euró
-  - A kilós kiárusítva
+  - A kiló elfogyott
   - Nyolc kilót nyom
-  - Nyolc eurom van
+  - Nyolc euróm van
   answer: 0
   explanation: '"X eurotan dago" — "X euróba kerül" (az üzletben aktuális ár).'
 - id: ex-prec-fb1
@@ -79,7 +79,7 @@ A bevásárláshoz tudni kell rákérdezni az árra, és megérteni a választ. 
 
 ## A két kulcskérdés
 
-| Euskera | Magyar | Mikor |
+| Baszk | Magyar | Mikor |
 |---|---|---|
 | *Zenbat balio du?* | Mennyibe kerül? | egy konkrét terméket nézve |
 | *Zenbat da?* | Mennyi lesz? | a végén, fizetéskor |
@@ -103,7 +103,7 @@ Két gyakori szerkezet van:
 - **Garestia da** — Drága.
 - **Merkea da** — Olcsó.
 - **Hau garestia da!** — Ez drága!
-- **Merkeak ere ez!** — Olcsók sem! (szó szerint: "még olcsók sem")
+- **Merkeak ere ez!** — Még csak olcsók sem! (szó szerint: "még olcsók sem")
 
 ## Fizetés és a visszajáró
 

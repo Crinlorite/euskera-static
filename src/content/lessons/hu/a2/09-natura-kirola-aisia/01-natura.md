@@ -93,7 +93,7 @@ exercises:
 
 ## A hegy
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A hegy | *mendia* |
 | A csúcs | *gailurra* |
@@ -110,7 +110,7 @@ exercises:
 
 ## A víz
 
-| Magyar | Euskera |
+| Magyar | Baszk |
 |---|---|
 | A folyó | *ibaia* |
 | A víztározó | *urtegia* |
@@ -128,7 +128,7 @@ exercises:
 >
 > *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ősszel gyönyörű színei vannak az erdőnek.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Az a fa nagyon öreg: több mint száz éves. (A 04. egység középfokai.)
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Az a fa nagyon öreg: több mint százéves. (A 04. egység középfokai.)
 
 ## Párbeszéd: a vasárnapi program
 
