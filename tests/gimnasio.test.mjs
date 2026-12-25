@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { MODELO, Oreja, comoSuena, entendidas, limpiaModelos, palabras, parecido, veredicto } from '../src/lib/gimnasio.mjs';
+import { MODELO, Oreja, comoSuena, entendidas, limpiaModelos, palabras, parecido, reconocido, veredicto } from '../src/lib/gimnasio.mjs';
 
 const todo = (o, h) => entendidas(o, h).every(Boolean);
 
@@ -105,9 +105,23 @@ test('lo inventado sin hablar no se parece a la frase; lo dicho de verdad, si', 
   ]) assert.equal(parecido(frase, oido), true, oido);
 });
 
-test('el gimnasio solo calla lo oido si no hay ninguna palabra y no se parece a la frase', () => {
+test('un invento que acierta una palabra por casualidad no cuenta', () => {
+  for (const oido of ['Ez dut, eta hiru.', 'Ez dut, eta hiru hiru hiru.', 'Ez dut, eta hiru hainbat esan.']) {
+    assert.deepEqual(reconocido('egin ohi dut', oido), { ok: [false, false, false], oido: '' });
+  }
+  assert.deepEqual(reconocido('ane dago?', 'Ez dut, eta hiru.'), { ok: [false, false], oido: '' });
+});
+
+test('media frase, una frase casi bien y una bien dicha si cuentan', () => {
+  assert.deepEqual(reconocido('gaur goizean', 'Gaur'), { ok: [true, false], oido: 'Gaur' });
+  assert.deepEqual(reconocido('joaten ari naiz', 'Joaten ari da.'), { ok: [true, true, false], oido: 'Joaten ari da.' });
+  assert.deepEqual(reconocido('egin ohi dut', 'Egin ohi dut.'), { ok: [true, true, true], oido: 'Egin ohi dut.' });
+  assert.deepEqual(reconocido('garrantzitsua da', 'Garrantzitsu ahala.'), { ok: [false, false], oido: 'Garrantzitsu ahala.' });
+});
+
+test('el gimnasio pasa lo oido por el filtro de inventos', () => {
   const gym = readFileSync(new URL('../src/components/exercises/MintzamenaGym.svelte', import.meta.url), 'utf8');
-  assert.match(gym, /if \(!hits\.some\(Boolean\) && !parecido\(target, heard\)\) heard = '';/);
+  assert.match(gym, /= reconocido\(target, /);
 });
 
 test('tiene un tope si el ruido no baja nunca', () => {

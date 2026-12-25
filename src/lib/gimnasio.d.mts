@@ -13,3 +13,4 @@ export declare function comoSuena(w: string): string;
 export declare function entendidas(objetivo: string, oido: string): boolean[];
 export declare function veredicto(ok: boolean[]): 'all' | 'most' | 'some' | 'none';
 export declare function parecido(objetivo: string, oido: string): boolean;
+export declare function reconocido(objetivo: string, oido: string): { ok: boolean[]; oido: string };

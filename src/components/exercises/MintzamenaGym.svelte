@@ -15,7 +15,7 @@
   import audioManifest from '../../data/audio-eu.json';
   import { t, tf } from '../../i18n/ui';
   import type { LocaleCode } from '../../i18n/config';
-  import { MODELO, Oreja, entendidas, limpiaModelos, palabras, parecido, veredicto } from '../../lib/gimnasio.mjs';
+  import { MODELO, Oreja, limpiaModelos, palabras, reconocido, veredicto } from '../../lib/gimnasio.mjs';
 
   export let locale: LocaleCode = 'es';
 
@@ -274,9 +274,7 @@
       // Tope de texto: las frases son cortas y sin él, con ruido, no acaba nunca.
       const inicio = performance.now();
       const out = await transcriber(mono, { language: 'basque', task: 'transcribe', max_new_tokens: 60 });
-      heard = (out?.text ?? '').trim();
-      hits = entendidas(target, heard);
-      if (!hits.some(Boolean) && !parecido(target, heard)) heard = '';
+      ({ ok: hits, oido: heard } = reconocido(target, (out?.text ?? '').trim()));
       performance.measure('kaixo-gimnasio', { start: inicio });
       phase = 'result';
     } catch (e) {

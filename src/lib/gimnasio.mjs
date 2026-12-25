@@ -188,6 +188,18 @@ export function parecido(objetivo, oido) {
   return 1 - fila[b.length] / Math.max(a.length, b.length, 1) >= 0.4;
 }
 
+/**
+ * Lo reconocido, sin los inventos: qué palabras de la frase se dan por buenas y qué texto
+ * se enseña. Un invento puede acertar una palabra corriente por casualidad («Ez dut, eta
+ * hiru» en «egin ohi dut»); se nota en que casi todo lo demás sobra. Quien dice solo media
+ * frase no tiene palabras de sobra, y se le cuentan.
+ */
+export function reconocido(objetivo, oido) {
+  const ok = entendidas(objetivo, oido);
+  const creible = parecido(objetivo, oido) || ok.filter(Boolean).length > palabras(oido).length / 2;
+  return creible ? { ok, oido } : { ok: ok.map(() => false), oido: '' };
+}
+
 /** 'all' | 'most' | 'some' | 'none': la clave del mensaje (`gym.v.*`). */
 export function veredicto(ok) {
   const n = ok.filter(Boolean).length;
