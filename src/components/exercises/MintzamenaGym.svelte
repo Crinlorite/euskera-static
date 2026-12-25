@@ -15,7 +15,7 @@
   import audioManifest from '../../data/audio-eu.json';
   import { t, tf } from '../../i18n/ui';
   import type { LocaleCode } from '../../i18n/config';
-  import { MODELO, Oreja, entendidas, limpiaModelos, palabras, veredicto } from '../../lib/gimnasio.mjs';
+  import { MODELO, Oreja, entendidas, limpiaModelos, palabras, parecido, veredicto } from '../../lib/gimnasio.mjs';
 
   export let locale: LocaleCode = 'es';
 
@@ -274,7 +274,7 @@
       const out = await transcriber(mono, { language: 'basque', task: 'transcribe', max_new_tokens: 60 });
       heard = (out?.text ?? '').trim();
       hits = entendidas(target, heard);
-      if (oreja.poco && !hits.some(Boolean)) heard = '';
+      if (!hits.some(Boolean) && !parecido(target, heard)) heard = '';
       performance.measure('kaixo-gimnasio', { start: inicio });
       phase = 'result';
     } catch (e) {

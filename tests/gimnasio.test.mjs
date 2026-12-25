@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { MODELO, Oreja, comoSuena, entendidas, limpiaModelos, palabras, veredicto } from '../src/lib/gimnasio.mjs';
+import { MODELO, Oreja, comoSuena, entendidas, limpiaModelos, palabras, parecido, veredicto } from '../src/lib/gimnasio.mjs';
 
 const todo = (o, h) => entendidas(o, h).every(Boolean);
 
@@ -93,20 +93,21 @@ test('si no oye nada, para a los 6 segundos y dice que no ha habido voz', () => 
   assert.equal(escucha(FRASE, [[1, 0], [0.05, 0.6], [20, 0]]).r, 'nada');
 });
 
-test('un ruidito suelto dura demasiado poco para ser la frase; hablar, no', () => {
-  const ruidito = escucha(FRASE, [[0.5, 0], [0.15, 0.02], [20, 0]], { ruido: 0 });
-  assert.equal(ruidito.o.poco, true);
-  for (const [tramos, op] of [
-    [[[0.8, 0], [1.1, 0.2], [6, 0]], {}],
-    [[[0.8, 0], [0.5, 0.2], [1.5, 0], [0.6, 0.2], [6, 0]], {}],
-    [[[0.8, 0], [1.1, 0.012], [6, 0]], { ruido: 0.0004 }],
-    [[[0.8, 0], [1.1, 0.2], [6, 0]], { ruido: 0.04 }],
-  ]) assert.equal(escucha(FRASE, tramos, op).o.poco, false);
+test('lo inventado sin hablar no se parece a la frase; lo dicho de verdad, si', () => {
+  for (const [frase, oido] of [
+    ['ane dago?', 'Ez dut, eta hiru.'], ['ane dago?', 'Ez dut.'],
+    ['ane dago?', 'Ez dut, eta ez dut, eta ez dut, eta ez dut'],
+    ['hurrengo geltokia', 'Ez dut, eta hiru hiru.'], ['hurrengo geltokia', ''],
+  ]) assert.equal(parecido(frase, oido), false, oido);
+  for (const [frase, oido] of [
+    ['garrantzitsua da', 'Garrantzitsu ahala.'], ['komeni zaizu', 'Komeniz.'],
+    ['kobratuko al didazu?', 'Kubratuko aldi gazu!'], ['ane dago?', 'Ane dago.'],
+  ]) assert.equal(parecido(frase, oido), true, oido);
 });
 
-test('el gimnasio solo calla lo oido si ha sonado poco y no se reconoce ninguna palabra', () => {
+test('el gimnasio solo calla lo oido si no hay ninguna palabra y no se parece a la frase', () => {
   const gym = readFileSync(new URL('../src/components/exercises/MintzamenaGym.svelte', import.meta.url), 'utf8');
-  assert.match(gym, /if \(oreja\.poco && !hits\.some\(Boolean\)\) heard = '';/);
+  assert.match(gym, /if \(!hits\.some\(Boolean\) && !parecido\(target, heard\)\) heard = '';/);
 });
 
 test('tiene un tope si el ruido no baja nunca', () => {
