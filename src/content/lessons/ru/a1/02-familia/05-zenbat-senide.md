@@ -19,6 +19,7 @@ exercises:
   prompt: У меня два брата = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: «Ditut» = «у меня есть (несколько)» — форма глагола «ukan» (иметь) типа NOR-NORK.
 - id: ex-zs-mc1
   type: multiple-choice

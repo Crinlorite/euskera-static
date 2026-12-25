@@ -53,6 +53,7 @@ exercises:
   prompt: Ho due letti in casa mia = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "io ho (più cose)" — verbo "ukan" con oggetto plurale.'
 - id: ex-09-02-fc
   type: flashcards

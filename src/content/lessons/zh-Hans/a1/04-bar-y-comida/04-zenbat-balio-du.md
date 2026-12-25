@@ -161,7 +161,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> 注意，当 **euro** 前面有数字时，它不带 `-a`（就像 *bi anaia*，“两个兄弟”一样）。以欧分表示的确切金额这样说：*hiru euro eta berrogeita hamar zentimo* (3.50欧元)。
+> 注意，当 **euro** 前面有数字时，它不带 `-a`（就像 *bi lagun*，“两个朋友”一样）。以欧分表示的确切金额这样说：*hiru euro eta berrogeita hamar zentimo* (3.50欧元)。
 
 ## 购买多个物品
 
@@ -193,6 +193,6 @@ exercises:
 >
 > 给你，五欧元。
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > 谢谢，这是找您的零钱。

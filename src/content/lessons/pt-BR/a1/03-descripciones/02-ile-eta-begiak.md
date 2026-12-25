@@ -37,12 +37,14 @@ exercises:
   prompt: Tenho o cabelo comprido = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Para "cabelo" (singular), forma de "ukan" = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Tem os olhos verdes = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Olhos no plural → 3ª pessoa = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

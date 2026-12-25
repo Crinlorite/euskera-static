@@ -161,7 +161,7 @@ Ecco la sorpresa del basco. Le decine si contano **a gruppi di 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Nota che **euro** non prende la `-a` quando è preceduto da un numero (proprio come in *bi anaia*, "due fratelli"). Gli importi esatti in centesimi si dicono come in italiano: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Nota che **euro** non prende la `-a` quando è preceduto da un numero (proprio come in *bi lagun*, "due amici"). Gli importi esatti in centesimi si dicono come in italiano: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Comprare più cose
 
@@ -193,6 +193,6 @@ Quando ordini più di una cosa, ricorda di usare **ditut** o **ditugu** invece d
 >
 > Tieni, cinque euro.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Grazie, ed ecco il resto.

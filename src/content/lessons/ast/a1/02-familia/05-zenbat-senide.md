@@ -19,6 +19,7 @@ exercises:
   prompt: Tengo dos hermanos = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "yo tengo (a dellos)" — forma de "ukan" (tener) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

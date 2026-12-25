@@ -109,7 +109,9 @@ Para decir "el más X **de Y**", el grupo de referencia se pone en genitivo o co
 - *Klase**ko** ikasle**rik** onena.* — El mejor alumno de la clase.
 - *Lagun**en artean**, Olatz da alaiena.* — Entre los amigos, Olatz es la más alegre.
 
-### Superlativos irregulares
+### Superlativos frecuentes
+
+Solo **gehiena** (de *asko*) cambia de raíz. Los demás son regulares; *okerrena* viene de *oker*.
 
 | Positivo | Superlativo |
 |---|---|

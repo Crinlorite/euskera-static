@@ -37,12 +37,14 @@ exercises:
   prompt: Tengo'l pelu llargu = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Pa "pelu" (singular), forma d'"ukan" = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Tien los güeyos verdes = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Güeyos en plural → 3ª persona = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

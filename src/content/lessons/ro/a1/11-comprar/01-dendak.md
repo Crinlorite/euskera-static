@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" provine din *ogi* (pâine); sufixul *-degi* înseamnă "loc unde există…".'
+  explanation: '"Okindegia" provine din *okin* (brutar); sufixul *-degi* înseamnă "loc unde există…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Vrei să cumperi legatza (merluciu). La ce magazin mergi?
@@ -102,7 +102,7 @@ Când mergi la cumpărături în Euskal Herria, fiecare produs are de obicei mag
 
 Multe denumiri de magazine se termină în **-tegi** (sau **-degi** după *n* sau *l*, ca în *okindegi* și *arrandegi*), un sufix vechi care înseamnă "loc unde există…":
 
-- *ogi* (pâine) → **okindegia** (brutărie)
+- *okin* (brutar) → **okindegia** (brutărie)
 - *haragi* (carne) → **harategia** (măcelărie)
 - *arrain* (pește) → **arrandegia** (pescărie)
 - *gozo* (dulce) → **gozotegia** (cofetărie)

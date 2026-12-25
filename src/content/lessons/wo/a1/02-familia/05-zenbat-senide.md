@@ -19,6 +19,7 @@ exercises:
   prompt: Am naa ñaari rakk yu góor = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "man, am naa (yu bare)" — mbindu "ukan" (am) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

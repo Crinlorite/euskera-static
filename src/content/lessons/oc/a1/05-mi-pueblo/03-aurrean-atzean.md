@@ -129,6 +129,7 @@ Era formula basica ei **(referéncia)-(r)en + posicion**. Era referéncia pren e
 | **parkearen ondoan** | ath costat deth parc |
 | **kutxaren barruan** | laguens dera caisha |
 | **bi mendien artean** | entre es dues montanhes |
+| **etxetik kanpo** | dehòra dera casa (atencion: damb *-tik*, non damb *-(r)en*) |
 
 Patron: era referéncia va prumèr, **dempús** era posicion. Ei exactament ath revèrs qu'er aranés.
 

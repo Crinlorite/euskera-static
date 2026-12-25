@@ -33,7 +33,8 @@ exercises:
   prompt: 마드리드에 갑니다 = Madril___ noa.
   answers:
   - era
-  explanation: '자음 뒤에는 접미사 앞에 -e-가 삽입됩니다: "Madril" → "Madrilera".'
+  - a
+  explanation: '자음 뒤에는 접미사 앞에 -e-가 삽입됩니다: "Madril" → "Madrilera". 지명에서는 "Madrila"도 맞습니다.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: '"Eskolara doa"는 무슨 뜻인가요?'
@@ -159,7 +160,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 걸으러. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 수영하러. |
 
-> **패턴:** *(동사 어간: 분사에서 -i, -tu, -du를 뺀 것) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. 기본적으로 한국어의 "~하러 (가다)"와 같습니다.
+> **패턴:** *(동사 어간: 분사에서 -i, -tu, -du, -n을 뺀 것) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. 기본적으로 한국어의 "~하러 (가다)"와 같습니다.
 
 ## 짧은 대화
 

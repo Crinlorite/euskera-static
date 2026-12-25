@@ -33,9 +33,9 @@ exercises:
     explanation: '*Niri* (a mí) es el complemento dativo NORI. *Zitzaidan* concuerda con él en 1.ª persona.'
   - id: ex-b1-ir-03-fb1
     type: fill-in-blank
-    prompt: 'Olvidé el paraguas → Aterkia ahaztu ___.'
-    answers: [zitzaidan]
-    explanation: '*Ahaztu* en euskera es NOR-NORI ("se me olvidó"). *Aterkia* (NOR sing.) + a mí (NORI 1ª) = *zitzaidan*.'
+    prompt: 'Se me olvidó el paraguas → Aterkia ahaztu ___.'
+    answers: [zitzaidan, nuen]
+    explanation: '*Ahaztu* admite dos construcciones: NOR-NORI (*ahaztu zitzaidan*, "se me olvidó") y NOR-NORK (*ahaztu nuen*, "olvidé"). La más habitual aquí es la primera: *aterkia* (NOR sing.) + a mí (NORI 1ª) = *zitzaidan*.'
   - id: ex-b1-ir-03-fc
     type: flashcards
     cards:

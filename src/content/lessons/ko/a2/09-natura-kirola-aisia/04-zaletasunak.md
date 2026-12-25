@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: '"요리하는 것을 정말 좋아해요"라고 말하려면 어떤 문장이 맞을까요?'
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + 동사 어간 + *-tzea* 형태를 사용합니다: (asko) gustatzen zait sukalda**tzea**. 마지막 보기는 NOR-NORI 동사 형태를 혼동했습니다 (naiz가 아닌 zait).'
@@ -51,7 +51,7 @@ exercises:
     es: 읽는 것
   - eu: idaztea
     es: 쓰는 것
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: 요리하는 것
   - eu: bidaiatzea
     es: 여행하는 것
@@ -86,7 +86,7 @@ exercises:
     es: 채색할 줄 알아요
   - eu: Dantzatzera noa
     es: 춤추러 가요
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: 요리하는 중이에요
 ---
 
@@ -96,12 +96,12 @@ exercises:
 
 A1 과정에서 사물과 함께 *gustatzen zait*를 사용하는 법을 배웠습니다 (*kafea gustatzen zait*). **활동**을 좋아한다고 말하려면, 동사를 명사로 만들어야 합니다:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | 한국어 | 바스크어 |
 |---|---|
 | 저는 읽는 것을 좋아해요 | *Irakurtzea gustatzen zait* |
-| 저는 요리하는 것을 정말 좋아해요 | *Asko gustatzen zait sukaldatzea* |
+| 저는 요리하는 것을 정말 좋아해요 | *Asko gustatzen zait kozinatzea* |
 | 그는/그녀는 노래하는 것을 좋아해요 | *Abestea gustatzen zaio* |
 | 우리는 여행하는 것을 좋아해요 | *Bidaiatzea gustatzen zaigu* |
 | 저는 일찍 일어나는 것을 전혀 좋아하지 않아요 | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ A1 과정에서 사물과 함께 *gustatzen zait*를 사용하는 법을 배웠�
 | 읽기 / 쓰기 | *irakurtzea / idaztea* |
 | 음악 듣기 | *musika entzutea* |
 | 노래하기 / 춤추기 | *abestea / dantzatzea* |
-| 요리하기 | *sukaldatzea* |
+| 요리하기 | *kozinatzea* |
 | 사진 찍기 | *argazkiak ateratzea* |
 | 채색하기 / 그림 그리기 | *margotzea / marraztea* |
 | 여행하기 | *bidaiatzea* |
@@ -129,7 +129,7 @@ A1 과정에서 사물과 함께 *gustatzen zait*를 사용하는 법을 배웠�
 >
 > ***Zein da zure zaletasunik gogokoena**?* — 가장 좋아하는 취미는 무엇인가요?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — 제가 가장 좋아하는 취미는 요리입니다. 주말마다 새로운 레시피를 시도해 봐요.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — 제가 가장 좋아하는 취미는 요리입니다. 주말마다 새로운 레시피를 시도해 봐요.
 
 ## 세 가지 구조, 세 가지 뉘앙스 (심화 복습)
 
@@ -147,7 +147,7 @@ A1 과정에서 사물과 함께 *gustatzen zait*를 사용하는 법을 배웠�
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

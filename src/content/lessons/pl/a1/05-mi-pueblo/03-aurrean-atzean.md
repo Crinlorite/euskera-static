@@ -129,6 +129,7 @@ Podstawowy wzór to **(punkt odniesienia)-(r)en + położenie**. Punkt odniesien
 | **parkearen ondoan** | obok parku |
 | **kutxaren barruan** | w środku pudełka |
 | **bi mendien artean** | pomiędzy obiema górami |
+| **etxetik kanpo** | poza domem (uwaga: z *-tik*, nie z *-(r)en*) |
 
 Schemat: najpierw punkt odniesienia, **potem** położenie. To dokładnie odwrotnie niż w języku polskim.
 

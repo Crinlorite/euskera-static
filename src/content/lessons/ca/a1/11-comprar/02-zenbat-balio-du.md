@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"El quilo va a 5 euros\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Per a preus \"a X euros\" s'usa l'inessiu sense article, perquè porta un número al davant: *eurotan* (\"en euros\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "Per a preus \"a X euros\" s'usa l'inessiu: *eurotan* o *euroan*. Totes dues formes valen."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Hi ha dues estructures freqüents:
 - **Kiloa X eurotan dago** — El quilo va a X euros.
    - *Kiloa hamar eurotan dago.* → El quilo va a 10 euros.
 
-> *Eurotan* és "en euros" (inessiu sense article, pel número que porta al davant). En la parla diària també és molt comú sentir simplement "*Hamar euro*" sense verb, igual que en català.
+> *Eurotan* és "en euros" (inessiu); també es diu *euroan*: *Kiloa hamar euroan dago*. En la parla diària també és molt comú sentir simplement "*Hamar euro*" sense verb, igual que en català.
 
 ## Si ho trobes car o barat
 

@@ -33,7 +33,8 @@ exercises:
   prompt: أنا ذاهب إلى Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'بعد الحرف الساكن، تُضاف -e- قبل اللاحقة: "Madril" → "Madrilera".'
+  - a
+  explanation: 'بعد الحرف الساكن، تُضاف -e- قبل اللاحقة: "Madril" → "Madrilera". ومع أسماء الأماكن تصح أيضًا "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: ماذا تعني "Eskolara doa"؟
@@ -159,7 +160,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — للمشي. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — للسباحة. |
 
-> **النمط:** *(جذر الفعل: صيغة partizipioa بدون -i أو -tu أو -du) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هذا يعادل بشكل أساسي "لـِ + المصدر" في العربية.
+> **النمط:** *(جذر الفعل: صيغة partizipioa بدون -i أو -tu أو -du أو -n) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هذا يعادل بشكل أساسي "لـِ + المصدر" في العربية.
 
 ## محادثة قصيرة
 

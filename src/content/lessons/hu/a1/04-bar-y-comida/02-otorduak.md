@@ -117,7 +117,7 @@ A nap minden étkezésének saját neve van baszkul, és ha ismered őket, könn
 
 ## Éhség és szomjúság
 
-Az "éhes vagyok" / "szomjas vagyok" kifejezéséhez a baszk — a magyarhoz hasonlóan — a "lenni" igét, az **izan** igét használja (több nyelv, például a spanyol vagy a francia, itt a "birtokolni" igét használná):
+Az "éhes vagyok" / "szomjas vagyok" kifejezésére a baszkban a legegyszerűbb a "lenni" ige, az **izan**, akárcsak a magyarban (hallani fogod a *gosea dut* alakot is, szó szerint "éhségem van"):
 
 - **Gose naiz.** — Éhes vagyok.
 - **Egarri naiz.** — Szomjas vagyok.

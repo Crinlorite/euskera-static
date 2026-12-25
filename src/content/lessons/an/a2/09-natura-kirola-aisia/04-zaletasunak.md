@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Cuál ye bien construyida pa decir "me cuaca muito cocinar"?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + verbo en *-tzea*: (asko) gustatzen zait sukalda**tzea**. A zaguera confunde o NOR-NORI (zait, no naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: (o) leyer
   - eu: idaztea
     es: (o) escribir
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: (o) cocinar
   - eu: bidaiatzea
     es: (o) viachar
@@ -86,7 +86,7 @@ exercises:
     es: Sé pintar
   - eu: Dantzatzera noa
     es: Voi a bailar
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Estoi cocinando
 ---
 
@@ -96,12 +96,12 @@ Qué fas cuan no fas res? Ista lección va d'**aficions** — y d'a pieza de gra
 
 De l'A1 conoixes *gustatzen zait* con cosas (*kafea gustatzen zait*). Pa que te cuaque una **actividat**, o verbo se fa substantivo:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Aragonés | Basco |
 |---|---|
 | Me cuaca leyer | *Irakurtzea gustatzen zait* |
-| Me cuaca muito cocinar | *Asko gustatzen zait sukaldatzea* |
+| Me cuaca muito cocinar | *Asko gustatzen zait kozinatzea* |
 | Le cuaca cantar | *Abestea gustatzen zaio* |
 | Nos cuaca viachar | *Bidaiatzea gustatzen zaigu* |
 | No me cuaca brenca matinar | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ Tot o NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue manando; nomás cambi
 | Leyer / escribir | *irakurtzea / idaztea* |
 | Escuitar musica | *musika entzutea* |
 | Cantar / bailar | *abestea / dantzatzea* |
-| Cocinar | *sukaldatzea* |
+| Cocinar | *kozinatzea* |
 | Fer fotos | *argazkiak ateratzea* |
 | Pintar / debuixar | *margotzea / marraztea* |
 | Viachar | *bidaiatzea* |
@@ -129,7 +129,7 @@ Tot o NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue manando; nomás cambi
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Cuál ye a tuya afición favorita?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — A mía afición favorita ye cocinar: cada fin de semana prebo una receta nueva.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — A mía afición favorita ye cocinar: cada fin de semana prebo una receta nueva.
 
 ## Tres estructuras, tres matices (repaso fino)
 
@@ -147,7 +147,7 @@ Tot o NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue manando; nomás cambi
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

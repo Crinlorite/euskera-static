@@ -129,6 +129,7 @@ La formule de base est **(référence)-(r)en + position**. La référence prend 
 | **parkearen ondoan** | à côté du parc |
 | **kutxaren barruan** | dans la boîte |
 | **bi mendien artean** | entre les deux montagnes |
+| **etxetik kanpo** | hors de la maison (attention : avec *-tik*, pas avec *-(r)en*) |
 
 Modèle : la référence vient en premier, **puis** la position. C'est exactement l'inverse du français.
 

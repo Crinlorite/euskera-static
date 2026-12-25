@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"A kilója 5 euró\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Az \"X euróba kerül\" árakhoz a névelő nélküli inesszívuszt használjuk, mert szám áll előtte: *eurotan* (\"eurókban\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "Az \"X euróba kerül\" árakhoz az inesszívuszt használjuk: *eurotan* vagy *euroan*. Mindkét alak helyes."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Két gyakori szerkezet van:
 - **Kiloa X eurotan dago** — A kilója X euró.
    - *Kiloa hamar eurotan dago.* → A kilója 10 euró.
 
-> Az *Eurotan* jelentése "eurókban" (névelő nélküli inesszívusz, mert szám áll előtte). A hétköznapi beszédben az is nagyon gyakori, hogy egyszerűen ige nélkül mondják: "*Hamar euro*", akárcsak magyarul.
+> Az *Eurotan* jelentése "eurókban" (inesszívusz); az *euroan* alak is használatos: *Kiloa hamar euroan dago*. A hétköznapi beszédben az is nagyon gyakori, hogy egyszerűen ige nélkül mondják: "*Hamar euro*", akárcsak magyarul.
 
 ## Ha drágának vagy olcsónak találod
 

@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"الكيلو ب 5 أورو\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "باش تقول الثمن \"ب X أورو\" كنستعملو الحالة NON (inesiboa) بلا أداة، حيت قبلها عدد: *eurotan* (\"بالأورو\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "باش تقول الثمن \"ب X أورو\" كنستعملو الحالة NON (inesiboa): *eurotan* ولا *euroan*. بجوج صحاح."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — الكيلو ب X أورو.
    - *Kiloa hamar eurotan dago.* → الكيلو ب 10 أورو.
 
-> *Eurotan* معناها "بالأورو" (الحالة NON (inesiboa) بلا أداة، حيت قبلها عدد). وفالهضرة ديال كل نهار كتسمع بزاف غير "*Hamar euro*" بلا فعل، بحال ملي كنقولو فالدارجة "عشرة دراهم" وصافي.
+> *Eurotan* معناها "بالأورو" (الحالة NON (inesiboa))، وكيتقال حتى *euroan*: *Kiloa hamar euroan dago*. وفالهضرة ديال كل نهار كتسمع بزاف غير "*Hamar euro*" بلا فعل، بحال ملي كنقولو فالدارجة "عشرة دراهم" وصافي.
 
 ## إلا لقيتيها غالية ولا رخيصة
 

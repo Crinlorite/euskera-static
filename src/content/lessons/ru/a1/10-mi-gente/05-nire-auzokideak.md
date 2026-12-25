@@ -33,7 +33,7 @@ exercises:
   - Мой сосед работает в 75-м
   - У меня 75 соседей-пенсионеров
   answer: 0
-  explanation: '"75 urteko jubilatua" = пенсионер 75 лет. Структура: "X-eko Y" указывает на возраст/атрибут + существительное.'
+  explanation: '"75 urteko jubilatua" = пенсионер 75 лет. Структура: "X urteko Y" указывает на возраст + существительное.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Мои соседи дружелюбные / приятные = Nire bizilagunak ___ dira."

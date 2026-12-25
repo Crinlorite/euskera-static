@@ -129,6 +129,7 @@ Az alapformula: **(viszonyítási pont)-(r)en + helyzet**. A viszonyítási pont
 | **parkearen ondoan** | a park mellett |
 | **kutxaren barruan** | a dobozban |
 | **bi mendien artean** | a két hegy között |
+| **etxetik kanpo** | a házon kívül (vigyázat: *-tik* raggal, nem *-(r)en* raggal) |
 
 Minta: elöl áll a viszonyítási pont, **utána** a helyzet. Ez ugyanaz a sorrend, mint a magyar névutóknál ("a ház előtt").
 

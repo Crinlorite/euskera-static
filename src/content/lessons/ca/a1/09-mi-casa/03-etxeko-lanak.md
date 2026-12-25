@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "un cop per setmana" }
 ---
 
-En aquesta lliçó aprens els verbs bàsics per parlar de les **etxeko lanak** (tasques de casa). En basc, els verbs se solen donar en forma de **participi** (`-tu`, `-i`, `-n`), que és la forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
+En aquesta lliçó aprens els verbs bàsics per parlar de les **etxeko lanak** (tasques de casa). En basc, els verbs se solen donar en forma de **participi** (`-tu`, `-i`, `-n`, `-o`…), que és la forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
 
 ## Verbs clau
 
@@ -134,6 +134,6 @@ Per dir cada quant fas una tasca:
 
 - **Nork garbitzen ditu ontziak?** — Qui renta els plats?
 - **Nor arduratzen da arropaz?** — Qui s'encarrega de la roba?
-- **Zuri gustatzen zaizu sukaldatzea?** — T'agrada cuinar?
+- **Zuri gustatzen zaizu kozinatzea?** — T'agrada cuinar?
 
 > **Nota cultural:** les enquestes sobre el repartiment de tasques a la llar són un clàssic als manuals d'euskaltegi — i per una raó. És vocabulari molt útil per a converses reals amb amics i família.

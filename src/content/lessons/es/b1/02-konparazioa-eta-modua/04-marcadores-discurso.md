@@ -38,8 +38,8 @@ exercises:
   - id: ex-b1-kn-04-fb1
     type: fill-in-blank
     prompt: 'Sin duda → ___ ___'
-    answers: [Ezbairik gabe, Zalantzarik gabe]
-    explanation: '*Ezbairik gabe* o *zalantzarik gabe* (literalmente "sin duda"). Ambas son habituales en B1.'
+    answers: [Ezbairik gabe, Zalantzarik gabe, Dudarik gabe, Zalantza gabe, Duda gabe]
+    explanation: '*Ezbairik gabe*, *zalantzarik gabe* o *dudarik gabe* (literalmente "sin duda"). Las tres son habituales en B1.'
   - id: ex-b1-kn-04-fc
     type: flashcards
     cards:
@@ -47,7 +47,7 @@ exercises:
       - { eu: nik uste, es: yo creo / a mi entender }
       - { eu: niretzat, es: para mí }
       - { eu: dirudienez / antza denez, es: al parecer }
-      - { eu: ziur aski / seguraski, es: seguramente }
+      - { eu: ziur aski / segur aski, es: seguramente }
       - { eu: agian / beharbada, es: quizá / tal vez }
       - { eu: inondik inora ez, es: de ningún modo }
       - { eu: ezbairik gabe, es: sin duda }
@@ -83,15 +83,12 @@ Cuando no afirmas con seguridad, sino que **deduces** o **supones**:
 | **antza denez** | por lo visto |
 | **itxura denez** | por lo que parece |
 | **badirudi -(e)la** | parece que |
-| **ziur aski** / **seguraski** | seguramente |
+| **ziur aski** / **segur aski** | seguramente |
 | **agian** | quizá |
 | **beharbada** | tal vez |
-| **dudarik gabe** / **ezbairik gabe** | sin duda |
-| **inondik inora ez** | de ningún modo |
 
 - *Dirudienez, lehiaketa atzeratu egin dute.* — Por lo que parece, han retrasado el concurso.
 - *Agian datorren astean amaituko dut.* — Quizá lo termine la próxima semana.
-- *Ezbairik gabe, gaur egungo arazo handiena da.* — Sin duda es el mayor problema actual.
 
 ## Acuerdo y desacuerdo
 
@@ -129,8 +126,10 @@ Cuando algo es obvio o quieres reforzar:
 - **kontuan hartu behar dugu** — debemos tener en cuenta
 - **denok dakigu** — todos sabemos
 - **ezaguna da** — es sabido
+- **dudarik gabe** / **ezbairik gabe** — sin duda
 
 > *Argi dago aldaketak behar direla.*
+> *Ezbairik gabe, gaur egungo arazo handiena da.*
 > *Kontuan hartu behar dugu denak ez direla iritzi berekoak.*
 
 ## Atenuadores
@@ -139,8 +138,6 @@ Hacen tu opinión menos categórica, lo que en B1 escrito y oral se valora mucho
 
 - **pixka bat** — un poco
 - **neurri batean** — en cierta medida
-- **batez ere** — sobre todo
-- **bereziki** — especialmente
 - **agian** — quizá
 - **nahiko** — bastante
 - **edonola ere** — en cualquier caso
@@ -149,9 +146,9 @@ Hacen tu opinión menos categórica, lo que en B1 escrito y oral se valora mucho
 
 ## Patrón completo de opinión argumentada
 
-> ***Nire ustez**, gaur egungo arazo handienetako bat etxebizitzaren prezioa da. **Dirudienez**, urtero gora egiten du, eta **zoritxarrez** gazteok gero eta zailago dugu emantzipatzea. **Egia esan**, **inondik inora ez dut uste** soluzio errazik dagoenik, baina **kontuan hartu behar dugu** zerbait egin gabe egoerak okerrera egingo duela. **Nire aldetik**, alokairu sozial gehiago eraikitzea proposatuko nuke.*
+> ***Nire ustez**, gaur egungo arazo handienetako bat etxebizitzaren prezioa da. **Dirudienez**, urtero gora egiten du, eta **zoritxarrez** gazteok gero eta zailago dugu emantzipatzea. **Egia esan**, **inondik inora ez dut uste** soluzio errazik dagoenik, baina **kontuan hartu behar dugu** ezer egin gabe egoerak okerrera egingo duela. **Nire aldetik**, alokairu sozial gehiago eraikitzea proposatuko nuke.*
 
-Cuenta los marcadores: en cinco frases hay siete o más. Esa es la densidad de un B1 alto.
+Cuenta los marcadores: en cuatro frases hay siete. Esa es la densidad de un B1 alto.
 
 ## Errores frecuentes
 

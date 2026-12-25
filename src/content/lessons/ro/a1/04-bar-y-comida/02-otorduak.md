@@ -117,7 +117,7 @@ Fiecare masă a zilei are numele ei în limba bască, și cunoașterea lor te va
 
 ## Foame și sete
 
-Pentru a spune „mi-e foame” / „mi-e sete” în bască **nu se folosește verbul „a avea”** (ca în spaniolă sau franceză), ci verbul **izan** („a fi”):
+Pentru a spune „mi-e foame” / „mi-e sete” în bască, cel mai simplu este să folosești verbul **izan** („a fi”), nu „a avea” (vei auzi și *gosea dut*, literal „am foame”):
 
 - **Gose naiz.** — Mi-e foame. (literal: „sunt înfometat/ă”)
 - **Egarri naiz.** — Mi-e sete. (literal: „sunt însetat/ă”)

@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: 「料理が大好きです」と言うには、どの文が正しいですか？
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + 動詞の *-tzea* 形です。(asko) gustatzen zait sukalda**tzea**。最後の選択肢はNOR-NORI (naiz ではなく zait) を混同しています。'
@@ -51,7 +51,7 @@ exercises:
     es: 読書（すること）
   - eu: idaztea
     es: 書くこと
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: 料理すること
   - eu: bidaiatzea
     es: 旅行すること
@@ -86,7 +86,7 @@ exercises:
     es: 絵が描けます
   - eu: Dantzatzera noa
     es: 踊りに行く
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: 料理しているところ
 ---
 
@@ -96,12 +96,12 @@ exercises:
 
 A1レベルで、物に対して *gustatzen zait* を使うことを学びましたね (*kafea gustatzen zait*)。**活動**について「好き」と言うためには、動詞を名詞化します。
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | 日本語 | バスク語 |
 |---|---|
 | 読書が好きです | *Irakurtzea gustatzen zait* |
-| 料理が大好きです | *Asko gustatzen zait sukaldatzea* |
+| 料理が大好きです | *Asko gustatzen zait kozinatzea* |
 | 彼/彼女は歌うのが好きです | *Abestea gustatzen zaio* |
 | 私たちは旅行が好きです | *Bidaiatzea gustatzen zaigu* |
 | 早起きは全く好きではありません | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ A1レベルで、物に対して *gustatzen zait* を使うことを学びまし
 | 読書 / 執筆 | *irakurtzea / idaztea* |
 | 音楽を聴くこと | *musika entzutea* |
 | 歌うこと / 踊ること | *abestea / dantzatzea* |
-| 料理すること | *sukaldatzea* |
+| 料理すること | *kozinatzea* |
 | 写真を撮ること | *argazkiak ateratzea* |
 | 絵を描くこと / デッサンすること | *margotzea / marraztea* |
 | 旅行すること | *bidaiatzea* |
@@ -129,7 +129,7 @@ A1レベルで、物に対して *gustatzen zait* を使うことを学びまし
 >
 > ***Zein da zure zaletasunik gogokoena**?* — 一番好きな趣味は何ですか？
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — 私の一番好きな趣味は料理です。毎週末、新しいレシピを試しています。
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — 私の一番好きな趣味は料理です。毎週末、新しいレシピを試しています。
 
 ## 3つの構造、3つのニュアンス（細かい復習）
 
@@ -147,7 +147,7 @@ A1レベルで、物に対して *gustatzen zait* を使うことを学びまし
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

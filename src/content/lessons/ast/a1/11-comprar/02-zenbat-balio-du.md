@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"El quilu ta a 5 euros\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Pa precios \"a X euros\" úsase l'inesivu ensin artículu, porque lleva un númberu delantre: *eurotan* (\"n'euros\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "Pa precios \"a X euros\" úsase l'inesivu: *eurotan* o *euroan*. Les dos formes valen."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Hai dos estructures frecuentes:
 - **Kiloa X eurotan dago** — El quilu ta a X euros.
    - *Kiloa hamar eurotan dago.* → El quilu ta a 10 euros.
 
-> *Eurotan* ye "n'euros" (inesivu ensin artículu, pol númberu que lleva delantre). Na fala diaria tamién ye mui común oyer cenciellamente "*Hamar euro*" ensin verbu, igual que n'asturianu.
+> *Eurotan* ye "n'euros" (inesivu); tamién se diz *euroan*: *Kiloa hamar euroan dago*. Na fala diaria tamién ye mui común oyer cenciellamente "*Hamar euro*" ensin verbu, igual que n'asturianu.
 
 ## Si lo ves caru o baratu
 

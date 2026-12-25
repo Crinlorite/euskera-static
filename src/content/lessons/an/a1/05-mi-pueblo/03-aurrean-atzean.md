@@ -129,6 +129,7 @@ A formula basica ye **(referencia)-(r)en + posición**. A referencia prene o che
 | **parkearen ondoan** | a o canto d'o parque |
 | **kutxaren barruan** | adintro d'a caixa |
 | **bi mendien artean** | entre os dos monts |
+| **etxetik kanpo** | fuera d'a casa (cuenta: con *-tik*, no con *-(r)en*) |
 
 Patrón: a referencia va primero, **dimpués** a posición. Ye exactament a o revés que en aragonés.
 

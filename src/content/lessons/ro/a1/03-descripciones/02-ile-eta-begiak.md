@@ -37,12 +37,14 @@ exercises:
   prompt: Am părul lung = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Pentru „păr” (singular), forma lui „ukan” = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Are ochii verzi = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Ochi la plural → persoana a 3-a = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

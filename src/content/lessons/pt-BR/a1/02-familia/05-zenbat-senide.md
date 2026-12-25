@@ -19,6 +19,7 @@ exercises:
   prompt: Tenho dois irmãos = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "eu tenho (vários)" — forma de "ukan" (ter) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

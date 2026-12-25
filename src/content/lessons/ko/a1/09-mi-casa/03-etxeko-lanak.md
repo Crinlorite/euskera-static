@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "일주일에 한 번" }
 ---
 
-이번 과에서는 **etxeko lanak**(집안일)에 대해 말할 때 필요한 기본 동사들을 배웁니다. 바스크어에서 동사는 보통 **분사형**(`-tu`, `-i`, `-n`)으로 제시되는데, 이것이 '사전형'입니다: *garbitu*, *prestatu*, *jaso*…
+이번 과에서는 **etxeko lanak**(집안일)에 대해 말할 때 필요한 기본 동사들을 배웁니다. 바스크어에서 동사는 보통 **분사형**(`-tu`, `-i`, `-n`, `-o`…)으로 제시되는데, 이것이 '사전형'입니다: *garbitu*, *prestatu*, *jaso*…
 
 ## 주요 동사
 
@@ -134,6 +134,6 @@ exercises:
 
 - **Nork garbitzen ditu ontziak?** — 누가 설거지를 하나요?
 - **Nor arduratzen da arropaz?** — 누가 빨래를 담당하나요?
-- **Zuri gustatzen zaizu sukaldatzea?** — 요리하는 것을 좋아하나요?
+- **Zuri gustatzen zaizu kozinatzea?** — 요리하는 것을 좋아하나요?
 
 > **문화 노트:** 가정 내 가사 분담에 대한 설문조사는 바스크어 학원(euskaltegi) 교재의 단골 주제입니다. 그럴 만한 이유가 있죠. 친구나 가족과의 실제 대화에서 매우 유용한 어휘이기 때문입니다.

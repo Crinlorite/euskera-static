@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* أو *jatorra* تصلحان لـ "لطيفة" / "ودودة".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (هو قليل الكلام، لكنني أنا ثرثار)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = ثرثار — عكس *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ exercises:
 
 | الباسكية | العربية | العكس |
 |---|---|---|
-| *alaia* | سعيد، مَرِح | *triste* (حزين — لكن انتبه، هذه حالة) |
+| *alaia* | سعيد، مَرِح | *tristea* (حزين؛ وعند التعبير عن الحالة يأتي بلا أداة: *triste nago*) |
 | *jatorra* | ودود، ظريف | — |
 | *atsegina* | لطيف، دمث | — |
 | *ona* | جيد | *txarra* (سيء) |

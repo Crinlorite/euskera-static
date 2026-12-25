@@ -161,7 +161,7 @@ Equí ta la sorpresa del eusquera. Les decenes cuéntense **en grupos de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fíxate que **euro** nun lleva la `-a` cuando va precedíu d'un númberu (igual qu'en *bi anaia*, "dos hermanos"). Les cantidaes exautes en céntimos dícense como n'asturianu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fíxate que **euro** nun lleva la `-a` cuando va precedíu d'un númberu (igual qu'en *bi lagun*, "dos amigos"). Les cantidaes exautes en céntimos dícense como n'asturianu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Mercar dellos elementos
 
@@ -193,6 +193,6 @@ Cuando pides más d'unu, recuerda usar **ditut** o **ditugu** en cuenta de *dut*
 >
 > Toma, cinco euros.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Gracies, y equí tienes la vuelta.

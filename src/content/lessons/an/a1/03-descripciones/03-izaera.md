@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* u *jatorra* sirven pa "simpatica" / "maja".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Él ye callau, pero yo soi charrador)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = charrador — o contrario de *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Os adchectivos vienen cuasi siempre por parellas de contrarios:
 
 | Basco | Aragonés | Contrario |
 |---|---|---|
-| *alaia* | alegre | *triste* (triste — pero cuenta, ixo ye estau) |
+| *alaia* | alegre | *tristea* (triste; como estau, sin articlo: *triste nago*) |
 | *jatorra* | majo, simpatico | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bueno | *txarra* (malo) |

@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Ban bi tëggu bu baax ngir wax «neex na ma lool togg»?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + jëf ci *-tzea*: (asko) gustatzen zait sukalda**tzea**. Bu mujj di jaxase NOR-NORI (zait, du naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: jàng
   - eu: idaztea
     es: bind
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: togg
   - eu: bidaiatzea
     es: tukki
@@ -86,7 +86,7 @@ exercises:
     es: Xam naa pentiir
   - eu: Dantzatzera noa
     es: Damay dem fecci
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Maa ngiy togg
 ---
 
@@ -96,12 +96,12 @@ Lan ngay def boo deful dara? Njàng bii dafay wax **bëgg-bëgg** — ak mbiru g
 
 Ca A1 xam nga *gustatzen zait* ak mbir (*kafea gustatzen zait*). Ngir wax ne **def dara** moo la neex, jëf bi day soppiku tur:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Wolof | Euskera |
 |---|---|
 | Neex na ma jàng | *Irakurtzea gustatzen zait* |
-| Neex na ma lool togg | *Asko gustatzen zait sukaldatzea* |
+| Neex na ma lool togg | *Asko gustatzen zait kozinatzea* |
 | Neex na ko woy | *Abestea gustatzen zaio* |
 | Neex na nu tukki | *Bidaiatzea gustatzen zaigu* |
 | Neexu ma dara, jóg suba teel | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ NOR-NORI bépp nga xam (*zait, zaio, zaigu…*) mooy yilif; «lan» rekk a soppi
 | Jàng / bind | *irakurtzea / idaztea* |
 | Déglu misik | *musika entzutea* |
 | Woy / fecc | *abestea / dantzatzea* |
-| Togg | *sukaldatzea* |
+| Togg | *kozinatzea* |
 | Jël nataal | *argazkiak ateratzea* |
 | Pentiir / desen | *margotzea / marraztea* |
 | Tukki | *bidaiatzea* |
@@ -129,7 +129,7 @@ NOR-NORI bépp nga xam (*zait, zaio, zaigu…*) mooy yilif; «lan» rekk a soppi
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Ban la sa bëgg-bëgg bu gën a neex?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Bëgg-bëgg bu ma gën a neex mooy togg: diw-ayubés bu ne damay jéem benn reset bu bees.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Bëgg-bëgg bu ma gën a neex mooy togg: diw-ayubés bu ne damay jéem benn reset bu bees.
 
 ## Ñetti modeelu kàddu, ñetti maanaa (seetati bu xóot)
 
@@ -147,7 +147,7 @@ NOR-NORI bépp nga xam (*zait, zaio, zaigu…*) mooy yilif; «lan» rekk a soppi
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

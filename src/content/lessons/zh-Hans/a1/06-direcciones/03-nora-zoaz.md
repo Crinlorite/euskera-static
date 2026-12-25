@@ -33,7 +33,8 @@ exercises:
   prompt: 我去马德里 = Madril___ noa。
   answers:
   - era
-  explanation: 辅音后，后缀中会插入-e-：“Madril” → “Madrilera”。
+  - a
+  explanation: 辅音后，后缀中会插入-e-：“Madril” → “Madrilera”。地名也可以用“Madrila”。
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: “Eskolara doa”是什么意思？
@@ -159,7 +160,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 去走路/散步。 |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 去游泳。 |
 
-> **规则：** *（动词词根：去掉分词的 -i、-tu 或 -du） + -t(z)era<em>：</em>erosi → erostera<em>，</em>jan → jatera<em>，</em>ikasi → ikastera<em>，</em>ikusi → ikustera<em>，</em>bisitatu → bisitatzera*。这基本上相当于中文的“去 + 动词”（去买、去吃）。
+> **规则：** *（动词词根：去掉分词的 -i、-tu、-du 或 -n） + -t(z)era*：*erosi → erostera*，*jan → jatera*，*ikasi → ikastera*，*ikusi → ikustera*，*bisitatu → bisitatzera*。这基本上相当于中文的“去 + 动词”（去买、去吃）。
 
 ## 小对话
 

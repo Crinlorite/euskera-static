@@ -161,7 +161,7 @@ Aici este surpriza limbii basce. Zecile se numără **în grupuri de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Observă că **euro** nu poartă `-a` când este precedat de un număr (la fel ca în *bi anaia*, "doi frați"). Sumele exacte în cenți se spun la fel ca în română: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Observă că **euro** nu poartă `-a` când este precedat de un număr (la fel ca în *bi lagun*, "doi prieteni"). Sumele exacte în cenți se spun la fel ca în română: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Cumpărarea mai multor articole
 
@@ -193,6 +193,6 @@ Când ceri mai mult de unul, amintește-ți să folosești **ditut** sau **ditug
 >
 > Poftim, cinci euro.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Mulțumesc, și aici ai restul.

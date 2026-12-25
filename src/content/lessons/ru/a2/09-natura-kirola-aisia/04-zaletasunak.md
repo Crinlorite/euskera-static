@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Какая фраза правильно построена, чтобы сказать «я обожаю готовить»?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + глагол с окончанием *-tzea*: (asko) gustatzen zait sukalda**tzea**. В последнем варианте перепутана схема NOR-NORI (*zait*, а не *naiz*).'
@@ -51,7 +51,7 @@ exercises:
     es: чтение
   - eu: idaztea
     es: писательство / написание текстов
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: готовка
   - eu: bidaiatzea
     es: путешествия
@@ -86,7 +86,7 @@ exercises:
     es: Я умею рисовать красками
   - eu: Dantzatzera noa
     es: Я иду танцевать
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Я готовлю (сейчас)
 ---
 
@@ -96,12 +96,12 @@ exercises:
 
 С уровня А1 вы знаете *gustatzen zait* с предметами (*kafea gustatzen zait*). Чтобы сказать, что вам нравится какое-то **действие**, глагол нужно превратить в существительное:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Русский | Баскский |
 |---|---|
 | Мне нравится читать | *Irakurtzea gustatzen zait* |
-| Я обожаю готовить | *Asko gustatzen zait sukaldatzea* |
+| Я обожаю готовить | *Asko gustatzen zait kozinatzea* |
 | Ему/ей нравится петь | *Abestea gustatzen zaio* |
 | Нам нравится путешествовать | *Bidaiatzea gustatzen zaigu* |
 | Мне совсем не нравится рано вставать | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ exercises:
 | Читать / писать | *irakurtzea / idaztea* |
 | Слушать музыку | *musika entzutea* |
 | Петь / танцевать | *abestea / dantzatzea* |
-| Готовить | *sukaldatzea* |
+| Готовить | *kozinatzea* |
 | Фотографировать | *argazkiak ateratzea* |
 | Рисовать красками / рисовать | *margotzea / marraztea* |
 | Путешествовать | *bidaiatzea* |
@@ -129,7 +129,7 @@ exercises:
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Какое у тебя любимое хобби?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Моё любимое хобби — готовить: каждые выходные я пробую новый рецепт.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Моё любимое хобби — готовить: каждые выходные я пробую новый рецепт.
 
 ## Три структуры, три оттенка (тонкости для повторения)
 
@@ -147,7 +147,7 @@ exercises:
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

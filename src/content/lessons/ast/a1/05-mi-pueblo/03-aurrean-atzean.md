@@ -129,6 +129,7 @@ La fórmula básica ye **(referencia)-(r)en + posición**. La referencia toma'l 
 | **parkearen ondoan** | al llau del parque |
 | **kutxaren barruan** | dientro de la caxa |
 | **bi mendien artean** | ente los dos montes |
+| **etxetik kanpo** | fuera de la casa (güeyu: con *-tik*, non con *-(r)en*) |
 
 Patrón: la referencia va primero, **dempués** la posición. Ye xustamente al revés que l'asturianu.
 

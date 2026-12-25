@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Кое е правилно построено за "обожавам да готвя"?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + глагол с *-tzea*: (asko) gustatzen zait sukalda**tzea**. Последното бърка NOR-NORI (zait, не naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: (четенето) да чета
   - eu: idaztea
     es: (писането) да пиша
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: (готвенето) да готвя
   - eu: bidaiatzea
     es: (пътуването) да пътувам
@@ -86,7 +86,7 @@ exercises:
     es: Мога да рисувам
   - eu: Dantzatzera noa
     es: Отивам да танцувам
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: В момента готвя
 ---
 
@@ -96,12 +96,12 @@ exercises:
 
 От A1 познаваш *gustatzen zait* с неща (*kafea gustatzen zait*). За да ти харесва **дейност**, глаголът става съществително:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Български | Баски |
 |---|---|
 | Обичам да чета | *Irakurtzea gustatzen zait* |
-| Обожавам да готвя | *Asko gustatzen zait sukaldatzea* |
+| Обожавам да готвя | *Asko gustatzen zait kozinatzea* |
 | Обича да пее | *Abestea gustatzen zaio* |
 | Обичаме да пътуваме | *Bidaiatzea gustatzen zaigu* |
 | Изобщо не обичам да ставам рано | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ exercises:
 | Да чета / да пиша | *irakurtzea / idaztea* |
 | Да слушам музика | *musika entzutea* |
 | Да пея / да танцувам | *abestea / dantzatzea* |
-| Да готвя | *sukaldatzea* |
+| Да готвя | *kozinatzea* |
 | Да снимам | *argazkiak ateratzea* |
 | Да рисувам с бои / да рисувам | *margotzea / marraztea* |
 | Да пътувам | *bidaiatzea* |
@@ -129,7 +129,7 @@ exercises:
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Кое е любимото ти хоби?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Любимото ми хоби е готвенето: всеки уикенд пробвам нова рецепта.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Любимото ми хоби е готвенето: всеки уикенд пробвам нова рецепта.
 
 ## Три конструкции, три нюанса (фин преговор)
 
@@ -147,7 +147,7 @@ exercises:
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

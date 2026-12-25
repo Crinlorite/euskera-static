@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Quina ei ben construïda entà díder "m'encante codinar"?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + vèrb en *-tzea*: (asko) gustatzen zait sukalda**tzea**. Era darrèra confon eth NOR-NORI (zait, non naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: (eth) liéger
   - eu: idaztea
     es: (er) escríuer
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: (eth) codinar
   - eu: bidaiatzea
     es: (eth) viatjar
@@ -86,7 +86,7 @@ exercises:
     es: Sabi pintar
   - eu: Dantzatzera noa
     es: Vau a balhar
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Sò en tot codinar
 ---
 
@@ -96,12 +96,12 @@ Qué hès quan non hès arren? Aguesta leccion tracte sus es **aficions** — e 
 
 Der A1 coneishes *gustatzen zait* damb causes (*kafea gustatzen zait*). Entà que t'agrade ua **activitat**, eth vèrb se hè substantiu:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Aranés | Basc |
 |---|---|
 | M'agrade liéger | *Irakurtzea gustatzen zait* |
-| M'encante codinar | *Asko gustatzen zait sukaldatzea* |
+| M'encante codinar | *Asko gustatzen zait kozinatzea* |
 | Li agrade cantar | *Abestea gustatzen zaio* |
 | Mos agrade viatjar | *Bidaiatzea gustatzen zaigu* |
 | Non m'agrade bric lheuar-me lèu | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 | Liéger / escríuer | *irakurtzea / idaztea* |
 | Escotar musica | *musika entzutea* |
 | Cantar / dançar | *abestea / dantzatzea* |
-| Codinar | *sukaldatzea* |
+| Codinar | *kozinatzea* |
 | Hèr fòtos | *argazkiak ateratzea* |
 | Pintar / dessenhar | *margotzea / marraztea* |
 | Viatjar | *bidaiatzea* |
@@ -129,7 +129,7 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Quina ei era tua aficion preferida?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Era mia aficion preferida ei codinar: cada dimenjada pròvi ua recèpta naua.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Era mia aficion preferida ei codinar: cada dimenjada pròvi ua recèpta naua.
 
 ## Tres estructures, tres matisi (revisada fina)
 
@@ -147,7 +147,7 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

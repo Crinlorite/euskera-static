@@ -37,12 +37,14 @@ exercises:
   prompt: Hosszú hajam van = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: A "haj" egyes számú, így az "ukan" alakja = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Zöld szeme van = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Szem többes számban → harmadik személy = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

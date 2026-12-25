@@ -12,7 +12,7 @@ exercises:
   - id: ex-zs-fb1
     type: fill-in-blank
     prompt: 'Tengo dos hermanos = Bi anaia ___.'
-    answers: [ditut]
+    answers: [ditut, dauzkat]
     explanation: '"Ditut" = "yo tengo (a varios)" — forma de "ukan" (tener) NOR-NORK.'
   - id: ex-zs-mc1
     type: multiple-choice

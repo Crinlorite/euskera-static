@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" viene de *ogi* (pan); o sufixo *-degi* significa "puesto an bi ha…".'
+  explanation: '"Okindegia" viene de *okin* (forner); o sufixo *-degi* significa "puesto an bi ha…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Quiers mercar legatza (merluza). Ta qué botiga vas?
@@ -102,7 +102,7 @@ Cuan vas a fer a compra en Euskal Herria, cada producto gosa tener a suya botiga
 
 Muitos nombres de botiga acaban en **-tegi** (u **-degi** dezaga de *n* u *l*, como en *okindegi* y *arrandegi*), un sufixo antigo que significa "puesto an bi ha…":
 
-- *ogi* (pan) → **okindegia** (fornería)
+- *okin* (forner) → **okindegia** (fornería)
 - *haragi* (carne) → **harategia** (carnicería)
 - *arrain* (pescato) → **arrandegia** (pescatería)
 - *gozo* (doz) → **gozotegia** (pastelería)

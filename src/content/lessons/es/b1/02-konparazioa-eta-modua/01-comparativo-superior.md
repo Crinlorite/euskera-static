@@ -39,8 +39,8 @@ exercises:
   - id: ex-b1-kn-01-fb2
     type: fill-in-blank
     prompt: 'Forma el comparativo: "más fácil" (erraza) → ___'
-    answers: [errazagoa]
-    explanation: '*Erraza* → *erraz* (radical) + -**ago** + -a (artículo) = *errazagoa*.'
+    answers: [errazagoa, errazago]
+    explanation: '*Erraza* → *erraz* (radical) + -**ago** + -a (artículo) = *errazagoa*. Sin artículo también vale: *errazago*.'
   - id: ex-b1-kn-01-fc
     type: flashcards
     cards:
@@ -91,7 +91,9 @@ Lit. "A, **que** B, más-adjetivo".
 | altu (alto) | altu**ago** |
 | baxu (bajo) | baxu**ago** |
 
-### Comparativos irregulares (memoriza)
+### Comparativos frecuentes (memoriza)
+
+Solo **hobea**, **hobeto** y **gehiago** cambian de raíz. Los demás son regulares; *okerrago* viene de *oker*, y *lehenago*, de *lehen*.
 
 | Positivo | Comparativo | Castellano |
 |---|---|---|
@@ -130,8 +132,8 @@ Lit. "A, **que** B, más-adjetivo".
 
 Cuando comparas cantidades, usa **gehiago** (más) o **gutxiago** (menos), siempre detrás del nombre:
 
-- *Anbotok ni baino diru **gehiago** du.* — Anboto tiene más dinero que yo.
-- *Pelikulak liburuak baino jende **gehiago** erakartzen du.* — Las películas atraen más gente que los libros.
+- *Anbotok nik baino diru **gehiago** du.* — Anboto tiene más dinero que yo. (Los dos términos van en el mismo caso: *Anbotok* / *nik*.)
+- *Pelikulek liburuek baino jende **gehiago** erakartzen dute.* — Las películas atraen más gente que los libros.
 - *Aurten iaz baino euri **gutxiago** egin du.* — Este año ha llovido menos que el año pasado.
 
 ## Cuando se omite "baino"

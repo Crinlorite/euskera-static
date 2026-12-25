@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" جاية من *ogi* (الخبز)؛ واللاحقة *-degi* معناها "البلاصة اللي فيها…".'
+  explanation: '"Okindegia" جاية من *okin* (خبّاز)؛ واللاحقة *-degi* معناها "البلاصة اللي فيها…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: بغيتي تشري legatza (الميرلان). لأشمن حانوت غادي تمشي؟
@@ -102,7 +102,7 @@ exercises:
 
 بزاف ديال سميات الحوانت كيساليو بـ **-tegi** (ولا **-degi** من بعد *n* ولا *l*، بحال ف *okindegi* و *arrandegi*)، لاحقة قديمة معناها "البلاصة اللي فيها…":
 
-- *ogi* (الخبز) → **okindegia** (المخبزة)
+- *okin* (خبّاز) → **okindegia** (المخبزة)
 - *haragi* (اللحم) → **harategia** (الگزارة)
 - *arrain* (الحوت) → **arrandegia** (حانوت الحوت)
 - *gozo* (الحلو) → **gozotegia** (البتيسري)

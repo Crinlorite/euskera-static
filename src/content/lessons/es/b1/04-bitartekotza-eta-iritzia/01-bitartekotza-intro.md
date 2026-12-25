@@ -100,7 +100,7 @@ Una mediación bien estructurada suele tener tres bloques:
 ### 1. Apertura: contextualizar la fuente
 
 - *Testu honetan, autoreak X gaiari buruz hitz egiten du.*
-- *Albiste hau / iragarki hau / artikulu hau …(e)i buruzkoa da.*
+- *Albiste hau / iragarki hau / artikulu hau …(r)i buruzkoa da.*
 - *Atzo entzun nuen irrati saio batean…*
 
 ### 2. Cuerpo: ideas principales reformuladas
@@ -111,7 +111,7 @@ Una mediación bien estructurada suele tener tres bloques:
 
 ### 3. Cierre: adaptación al destinatario
 
-- *Laburbilduz, zuk **interesgarriena** hau dela uste dut: ….*
+- *Laburbilduz, zuretzat **interesgarriena** hau dela uste dut: ….*
 - *Hortaz, zure egoeran, **gomendatuko nizuke** ….*
 - *Ondorioz, hauek dira **kontuan hartu beharreko punturik garrantzitsuenak** ….*
 

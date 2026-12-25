@@ -53,6 +53,7 @@ exercises:
   prompt: 我在家里有两张床 = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = “我有（多个东西）” — 动词 "ukan" 用于复数宾语。'
 - id: ex-09-02-fc
   type: flashcards

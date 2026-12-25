@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* 또는 *jatorra*는 "상냥한" / "친절한"이라는 뜻으로 사용할 수 있습니다.'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (그는 과묵하지만, 저는 수다스러워요)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = 수다스러운 — *isila*의 반대말입니다.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ exercises:
 
 | 바스크어 | 한국어 | 반대말 |
 |---|---|---|
-| *alaia* | 쾌활한 | *triste* (슬픈 — 하지만 주의, 이것은 상태를 나타냅니다) |
+| *alaia* | 쾌활한 | *tristea* (슬픈; 상태를 나타낼 때는 관사 없이: *triste nago*) |
 | *jatorra* | 상냥한, 친절한 | — |
 | *atsegina* | 다정한, 상냥한 | — |
 | *ona* | 좋은 | *txarra* (나쁜) |

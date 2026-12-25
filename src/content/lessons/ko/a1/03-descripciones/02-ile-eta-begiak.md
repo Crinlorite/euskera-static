@@ -37,12 +37,14 @@ exercises:
   prompt: 나는 긴 머리를 가졌어 = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: '"머리카락"(단수)의 경우, "ukan"의 형태는 *dut*입니다.'
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: 그는 녹색 눈을 가졌어 = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: 눈은 복수 → 3인칭 = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

@@ -113,7 +113,7 @@ Muchas palabras del B1 derivan de raíces que ya conoces:
 
 | Raíz conocida | Derivado |
 |---|---|
-| **bizi** (vivir) | bizi**dun** (vivo), bizi**lagun** (vecino), bizi**garri** (vital) |
+| **bizi** (vivir) | bizi**dun** (vivo), bizi**lagun** (vecino), bizi**garri** (vivificante, estimulante) |
 | **ikasi** (estudiar) | ikas**le** (estudiante), ikas**tetxe** (centro educativo), ikas**keta** (estudios) |
 | **lan** (trabajo) | lan**egun** (día laborable), lan**gile** (trabajador), lan**gabezia** (paro) |
 | **idatzi** (escribir) | idaz**le** (escritor), idaz**ki** (escrito), idaz**lan** (obra escrita) |

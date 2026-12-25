@@ -161,7 +161,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> لاحظ أن **euro** لا تأخذ اللاحقة `-a` عندما يسبقها عدد (تمامًا كما في *bi anaia*، "أخَوان"). المبالغ الدقيقة بالسنتات تُقال هكذا: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> لاحظ أن **euro** لا تأخذ اللاحقة `-a` عندما يسبقها عدد (تمامًا كما في *bi lagun*، "صديقان"). المبالغ الدقيقة بالسنتات تُقال هكذا: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## شراء عدة أشياء
 
@@ -193,6 +193,6 @@ exercises:
 >
 > تفضل، خمسة يورو.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > شكرًا، وهذا هو الباقي.

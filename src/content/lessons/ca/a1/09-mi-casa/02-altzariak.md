@@ -53,6 +53,7 @@ exercises:
   prompt: Tinc dos llits a casa = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "jo tinc (diverses coses)" — verb "ukan" amb objecte plural.'
 - id: ex-09-02-fc
   type: flashcards

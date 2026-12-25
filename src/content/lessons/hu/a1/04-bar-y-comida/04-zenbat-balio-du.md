@@ -161,7 +161,7 @@ Itt jön a baszk meglepetése. A tízeseket **húszas csoportokban** számolják
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Figyeld meg, hogy az **euro** nem kapja meg az `-a` végződést, ha szám áll előtte (akárcsak a *bi anaia*, "két fiútestvér" esetében). A pontos centes összegeket így mondják: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Figyeld meg, hogy az **euro** nem kapja meg az `-a` végződést, ha szám áll előtte (akárcsak a *bi lagun*, "két barát" esetében). A pontos centes összegeket így mondják: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Több dolog vásárlása
 
@@ -193,6 +193,6 @@ Ha egynél többet kérsz, ne feledd a *dut*/*dugu* helyett a **ditut** vagy **d
 >
 > Tessék, öt euró.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Köszönöm, és itt a visszajáró.

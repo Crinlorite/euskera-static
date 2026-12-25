@@ -129,6 +129,7 @@ A fórmula básica é **(referencia)-(r)en + posición**. A referencia toma o xe
 | **parkearen ondoan** | ao lado do parque |
 | **kutxaren barruan** | dentro da caixa |
 | **bi mendien artean** | entre os dous montes |
+| **etxetik kanpo** | fóra da casa (ollo: con *-tik*, non con *-(r)en*) |
 
 Patrón: a referencia vai primeiro, **logo** a posición. É exactamente ao revés que o galego.
 

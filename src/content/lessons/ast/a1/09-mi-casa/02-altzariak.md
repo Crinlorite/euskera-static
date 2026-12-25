@@ -53,6 +53,7 @@ exercises:
   prompt: Tengo dos cames en casa = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "yo tengo (delles coses)" — verbu "ukan" con oxetu plural.'
 - id: ex-09-02-fc
   type: flashcards

@@ -37,12 +37,14 @@ exercises:
   prompt: عندي شعر طويل = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: حيت "الشعر" مفرد، الصيغة ديال "ukan" هي *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: عندو عينين خضرين = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: العينين فالجمع → الشخص الثالث = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

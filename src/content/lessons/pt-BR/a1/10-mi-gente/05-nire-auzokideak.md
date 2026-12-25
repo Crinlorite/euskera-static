@@ -33,7 +33,7 @@ exercises:
   - Meu vizinho trabalha no 75
   - Tenho 75 vizinhos aposentados
   answer: 0
-  explanation: '"75 urteko jubilatua" = um aposentado de 75 anos. Estrutura: "X-eko Y" indica idade/atributo + substantivo.'
+  explanation: '"75 urteko jubilatua" = um aposentado de 75 anos. Estrutura: "X urteko Y" indica idade + substantivo.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Meus vizinhos são simpáticos = Nire bizilagunak ___ dira."

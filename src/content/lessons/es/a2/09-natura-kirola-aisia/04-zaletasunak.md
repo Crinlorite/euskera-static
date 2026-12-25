@@ -18,7 +18,7 @@ exercises:
   - id: ex-a2-na4-mc2
     type: multiple-choice
     prompt: '¿Cuál está bien construida para decir "me encanta cocinar"?'
-    options: ['Sukaldatu asko gustatzen zait', 'Sukaldatzen dakit asko', 'Asko gustatzen zait sukaldatzea', 'Sukaldea gustatzen naiz']
+    options: ['Kozinatu asko gustatzen zait', 'Kozinatzen dakit asko', 'Asko gustatzen zait kozinatzea', 'Sukaldea gustatzen naiz']
     answer: 2
     explanation: '*Gustatzen zait* + verbo en *-tzea*: (asko) gustatzen zait sukalda**tzea**. La última confunde el NOR-NORI (zait, no naiz).'
   - id: ex-a2-na4-fb1
@@ -37,7 +37,7 @@ exercises:
       - { eu: 'zaletasuna', es: 'la afición' }
       - { eu: 'irakurtzea', es: '(el) leer' }
       - { eu: 'idaztea', es: '(el) escribir' }
-      - { eu: 'sukaldatzea', es: '(el) cocinar' }
+      - { eu: 'kozinatzea', es: '(el) cocinar' }
       - { eu: 'bidaiatzea', es: '(el) viajar' }
       - { eu: 'argazkiak ateratzea', es: 'sacar fotos' }
       - { eu: 'musika entzutea', es: 'escuchar música' }
@@ -56,7 +56,7 @@ exercises:
       - { eu: 'Bidaiatzea gustatzen zaigu', es: 'Nos gusta viajar' }
       - { eu: 'Margotzen dakit', es: 'Sé pintar' }
       - { eu: 'Dantzatzera noa', es: 'Voy a bailar' }
-      - { eu: 'Sukaldatzen ari naiz', es: 'Estoy cocinando' }
+      - { eu: 'Kozinatzen ari naiz', es: 'Estoy cocinando' }
 ---
 
 ¿Qué haces cuando no haces nada? Esta lección va de **aficiones** — y de la pieza de gramática que las gobierna: el verbo convertido en sustantivo con **-tzea** (*irakurtzea* = "el leer").
@@ -65,12 +65,12 @@ exercises:
 
 Del A1 conoces *gustatzen zait* con cosas (*kafea gustatzen zait*). Para que te guste una **actividad**, el verbo se hace sustantivo:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Castellano | Euskera |
 |---|---|
 | Me gusta leer | *Irakurtzea gustatzen zait* |
-| Me encanta cocinar | *Asko gustatzen zait sukaldatzea* |
+| Me encanta cocinar | *Asko gustatzen zait kozinatzea* |
 | Le gusta cantar | *Abestea gustatzen zaio* |
 | Nos gusta viajar | *Bidaiatzea gustatzen zaigu* |
 | No me gusta nada madrugar | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -84,7 +84,7 @@ Todo el NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue mandando; solo camb
 | Leer / escribir | *irakurtzea / idaztea* |
 | Escuchar música | *musika entzutea* |
 | Cantar / bailar | *abestea / dantzatzea* |
-| Cocinar | *sukaldatzea* |
+| Cocinar | *kozinatzea* |
 | Sacar fotos | *argazkiak ateratzea* |
 | Pintar / dibujar | *margotzea / marraztea* |
 | Viajar | *bidaiatzea* |
@@ -98,7 +98,7 @@ Todo el NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue mandando; solo camb
 >
 > ***Zein da zure zaletasunik gogokoena**?* — ¿Cuál es tu afición favorita?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Mi afición favorita es cocinar: cada finde pruebo una receta nueva.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Mi afición favorita es cocinar: cada finde pruebo una receta nueva.
 
 ## Tres estructuras, tres matices (repaso fino)
 
@@ -116,7 +116,7 @@ Todo el NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue mandando; solo camb
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

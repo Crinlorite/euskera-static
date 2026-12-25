@@ -33,7 +33,8 @@ exercises:
   prompt: Voi ta Madrit = Madril___ noa.
   answers:
   - era
-  explanation: 'Dezaga de consonant, o sufixo intercala -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Dezaga de consonant, o sufixo intercala -e-: "Madril" → "Madrilera". En nombres de puesto tamién vale "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: ¿Qué significa "Eskolara doa"?
@@ -159,7 +160,7 @@ Pa preguntar **a qué** vas (con qué obchectivo), se fa servir **Zertara zoaz?*
 | *Zertara goaz mendira?* | *Ibiltzera.* — A caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nadar. |
 
-> **Patrón:** *(radiz d'o verbo: o participio sin -i, -tu u -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye basicament o "a + infinitivo" ("voi a minchar").
+> **Patrón:** *(radiz d'o verbo: o participio sin -i, -tu, -du u -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye basicament o "a + infinitivo" ("voi a minchar").
 
 ## Mini-conversación
 

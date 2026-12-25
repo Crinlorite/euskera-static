@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* ou *jatorra* serven para "simpática" / "agradable".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (El é calado, pero eu son falador/charlatán)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = falador, charlatán — o oposto de *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Os adxectivos veñen case sempre por parellas de opostos:
 
 | Éuscaro | Galego | Contrario |
 |---|---|---|
-| *alaia* | alegre | *triste* (triste — pero ollo, iso é estado) |
+| *alaia* | alegre | *tristea* (triste; como estado, sen artigo: *triste nago*) |
 | *jatorra* | simpático, agradable | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bo | *txarra* (malo) |

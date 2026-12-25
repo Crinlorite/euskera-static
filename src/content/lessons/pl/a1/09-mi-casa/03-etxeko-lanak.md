@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "raz w tygodniu" }
 ---
 
-W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lanak** (obowiązkach domowych). W języku baskijskim czasowniki zazwyczaj podaje się w formie **imiesłowu** (partizipioa) (`-tu`, `-i`, `-n`), która jest formą „słownikową”: *garbitu*, *prestatu*, *jaso*…
+W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lanak** (obowiązkach domowych). W języku baskijskim czasowniki zazwyczaj podaje się w formie **imiesłowu** (partizipioa) (`-tu`, `-i`, `-n`, `-o`…), która jest formą „słownikową”: *garbitu*, *prestatu*, *jaso*…
 
 ## Kluczowe czasowniki
 
@@ -134,6 +134,6 @@ Aby powiedzieć, jak często wykonujesz daną czynność:
 
 - **Nork garbitzen ditu ontziak?** — Kto zmywa naczynia?
 - **Nor arduratzen da arropaz?** — Kto zajmuje się ubraniami?
-- **Zuri gustatzen zaizu sukaldatzea?** — Lubisz gotować?
+- **Zuri gustatzen zaizu kozinatzea?** — Lubisz gotować?
 
 > **Wskazówka kulturowa:** ankiety na temat podziału obowiązków domowych to klasyk w podręcznikach do nauki baskijskiego — i nie bez powodu. To bardzo przydatne słownictwo w prawdziwych rozmowach z przyjaciółmi i rodziną.

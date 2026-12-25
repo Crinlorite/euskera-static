@@ -19,6 +19,7 @@ exercises:
   prompt: È dus frairs = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "jo è (a diuèrsi)" — forma de "ukan" (auer) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

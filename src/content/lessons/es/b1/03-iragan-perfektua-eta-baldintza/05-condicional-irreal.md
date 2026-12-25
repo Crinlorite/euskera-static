@@ -42,7 +42,7 @@ exercises:
     explanation: '*Banintz* = "si yo fuera". Forma típica de hipótesis: *zu banintz...* (si yo fuera tú...).'
   - id: ex-b1-ir-05-fb2
     type: fill-in-blank
-    prompt: '"Si supiera" → ___'
+    prompt: '"Si yo supiera" → ___'
     answers: [baneki, jakingo banu]
     explanation: '*Baneki* = "si yo supiera", forma sintética hipotética de *jakin* (*euskaraz baneki!*). También vale la perifrástica *jakingo banu*.'
   - id: ex-b1-ir-05-fc
@@ -57,13 +57,13 @@ exercises:
       - { eu: bazenu, es: si tú tuvieras }
       - { eu: balu, es: si tuviera }
       - { eu: bagenu, es: si tuviéramos }
-      - { eu: nintzateke, es: yo sería / estaría / iría }
+      - { eu: nintzateke, es: 'yo sería / estaría (como auxiliar: joango nintzateke = iría)' }
       - { eu: zinateke, es: tú serías }
       - { eu: litzateke, es: sería / estaría }
       - { eu: ginateke, es: seríamos }
       - { eu: lirateke, es: serían }
-      - { eu: nuke, es: yo lo tendría / haría }
-      - { eu: luke, es: lo tendría / haría }
+      - { eu: nuke, es: 'yo lo tendría (como auxiliar: egingo nuke = lo haría)' }
+      - { eu: luke, es: 'lo tendría (como auxiliar: egingo luke = lo haría)' }
       - { eu: izan balitz, es: si hubiera sido }
       - { eu: izango ginatekeen, es: habríamos sido }
 ---
@@ -84,7 +84,7 @@ La condicional irreal expresa **hipótesis improbables o imposibles** ("si tuvie
 
 ### Cuadro NOR (forma irreal)
 
-| Pronombre | Forma "si yo fuera/estuviera" | Forma "yo sería/iría" |
+| Pronombre | Forma "si yo fuera/estuviera" | Forma "yo sería/estaría" (auxiliar: *joango nintzateke* = iría) |
 |---|---|---|
 | ni | **banintz** | **nintzateke** |
 | zu | **bazina** | **zinateke** |
@@ -95,7 +95,7 @@ La condicional irreal expresa **hipótesis improbables o imposibles** ("si tuvie
 
 ### Cuadro NOR-NORK (forma irreal con objeto singular)
 
-| Pronombre | "Si yo lo tuviera" | "Yo lo tendría / haría" |
+| Pronombre | "Si yo lo tuviera" | "Yo lo tendría" (auxiliar: *egingo nuke* = lo haría) |
 |---|---|---|
 | nik | **banu** | **nuke** |
 | zuk | **bazenu** | **zenuke** |

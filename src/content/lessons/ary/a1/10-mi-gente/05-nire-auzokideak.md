@@ -33,7 +33,7 @@ exercises:
   - جاري خدام فرقم 75
   - عندي 75 جار متقاعدين
   answer: 0
-  explanation: '"75 urteko jubilatua" = متقاعد عندو 75 عام. البنية: "X-eko Y" كتبين العمر/صفة + اسم.'
+  explanation: '"75 urteko jubilatua" = متقاعد عندو 75 عام. البنية: "X urteko Y" كتبين العمر + اسم.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "الجيران ديالي ظراف = Nire bizilagunak ___ dira."

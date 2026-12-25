@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "una volta a settimana" }
 ---
 
-In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (faccende domestiche). In basco, i verbi si trovano solitamente in forma di **participio** (`-tu`, `-i`, `-n`), che è la forma "da dizionario": *garbitu*, *prestatu*, *jaso*…
+In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (faccende domestiche). In basco, i verbi si trovano solitamente in forma di **participio** (`-tu`, `-i`, `-n`, `-o`…), che è la forma "da dizionario": *garbitu*, *prestatu*, *jaso*…
 
 ## Verbi chiave
 
@@ -134,6 +134,6 @@ Per dire ogni quanto fai una faccenda:
 
 - **Nork garbitzen ditu ontziak?** — Chi lava i piatti?
 - **Nor arduratzen da arropaz?** — Chi si occupa del bucato?
-- **Zuri gustatzen zaizu sukaldatzea?** — Ti piace cucinare?
+- **Zuri gustatzen zaizu kozinatzea?** — Ti piace cucinare?
 
 > **Nota culturale:** i sondaggi sulla suddivisione delle faccende domestiche sono un classico dei manuali di euskaltegi — e per una buona ragione. È un vocabolario molto utile per conversazioni reali con amici e familiari.

@@ -117,7 +117,7 @@ Jede Mahlzeit des Tages hat im Baskischen ihren eigenen Namen. Diese zu kennen, 
 
 ## Hunger und Durst
 
-Um auf Baskisch „Ich habe Hunger“ / „Ich habe Durst“ zu sagen, wird **nicht das Verb „haben“** verwendet (wie im Deutschen), sondern das Verb **izan** („sein“):
+Um auf Baskisch „Ich habe Hunger“ / „Ich habe Durst“ zu sagen, nimmt man am einfachsten das Verb **izan** („sein“), nicht „haben“ (du wirst auch *gosea dut* hören, „ich habe Hunger“):
 
 - **Gose naiz.** — Ich habe Hunger. (wörtlich: „ich bin hungrig“)
 - **Egarri naiz.** — Ich habe Durst. (wörtlich: „ich bin durstig“)

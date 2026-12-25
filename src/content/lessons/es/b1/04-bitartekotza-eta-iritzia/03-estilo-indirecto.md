@@ -25,10 +25,10 @@ exercises:
     options:
       - "ea zenbat balio zuen"
       - "zenbat balio du"
-      - "zenbat balio zuen"
+      - "zenbat balio zuela"
       - "ea zenbat balio du"
     answer: 0
-    explanation: 'Pregunta indirecta con palabra interrogativa: *galdetu zuen + ea + interrogativa + verbo + -en*. *Du → zuen + -en → zuen*. Resultado: *galdetu zuen ea zenbat balio zuen*.'
+    explanation: 'Pregunta indirecta con palabra interrogativa: *galdetu zuen + (ea) + interrogativa + verbo + -en*; *ea* es opcional. La marca *-ela* es para lo que se afirma, no para lo que se pregunta. *Du → zuen + -en → zuen*. Resultado: *galdetu zuen ea zenbat balio zuen*.'
   - id: ex-b1-bi-03-mc3
     type: multiple-choice
     prompt: '¿Qué cambia al pasar a estilo indirecto en el pasado?'
@@ -38,12 +38,12 @@ exercises:
       - "Solo los adjetivos"
       - "Nada cambia"
     answer: 1
-    explanation: 'En estilo indirecto pasado cambian: pronombres (yo→él), tiempos verbales (presente→pasado, futuro→condicional) y marcadores temporales (mañana→al día siguiente).'
+    explanation: 'En estilo indirecto pasado cambian: pronombres (yo→él), tiempos verbales (presente→pasado; futuro→*-ko* + pasado: *etorriko da* → *etorriko zela*) y marcadores temporales (mañana→al día siguiente).'
   - id: ex-b1-bi-03-fb1
     type: fill-in-blank
     prompt: 'Original: "Asko gustatu zait." → "Olatzek esan zuen asko gustatu ___." (le había gustado)'
     answers: [zitzaiola]
-    explanation: '*Gustatu zait* (me gustó) → al pasar a tercera persona pasada: *gustatu zitzaion + -la → zitzaiola*.'
+    explanation: '*Gustatu zait* (me ha gustado) → al pasar a tercera persona pasada: *gustatu zitzaion + -la → zitzaiola*.'
   - id: ex-b1-bi-03-fc
     type: flashcards
     cards:
@@ -68,7 +68,7 @@ El **estilo indirecto** (zeharkako estiloa) es una herramienta clave de la media
 Cuando pasas de estilo directo a indirecto, **cambian** estos cuatro elementos:
 
 1. **El conector**: aparece -**(e)la** o -**(e)n / ea**.
-2. **Los tiempos verbales**: si el verbo principal está en pasado, el reportado se "atrasa".
+2. **Los tiempos verbales**: si el verbo principal está en pasado, el reportado normalmente se "atrasa".
 3. **Los pronombres**: yo → él/ella, mío → suyo, etc.
 4. **Los marcadores temporales y espaciales**: hoy → aquel día, aquí → allí, mañana → al día siguiente.
 
@@ -80,7 +80,7 @@ Cuando pasas de estilo directo a indirecto, **cambian** estos cuatro elementos:
 - *Aitak agindu zigun **lasai egongo zela**.* — Mi padre nos prometió que estaría tranquilo.
 - *Garazik aitortu zuen **gaizki egin zuela** lana.* — Garazi reconoció que había hecho mal el trabajo.
 
-> Recuerda: si la principal es **negativa** o de duda, prefieres -**(e)nik** en lugar de -**(e)la**.
+> Recuerda: si la principal es **negativa**, prefieres -**(e)nik** en lugar de -**(e)la**.
 > *Ez zuen onartu erratu zenik.* — No reconoció haberse equivocado.
 
 ## Reportar preguntas
@@ -119,7 +119,7 @@ Si el verbo principal está en **pasado** (*esan zuen, galdetu zidan*), los tiem
 | **Atzo ikusi nuen.** | …bezperan ikusi zuela. (le había visto el día anterior) |
 | **Hemen nago.** | …han zegoela. (estaba allí) |
 
-> En B1 lo más exigible: la transformación de **presente → pasado**, **futuro -ko → condicional**, y **pasado simple → pluscuamperfecto** (este último a menudo simplificado en pasado).
+> En B1 lo más exigible: la transformación de **presente → pasado** y **futuro -ko → -ko + pasado** (*etorriko da* → *etorriko zela*). El pasado simple se queda en pasado simple (*ikusi nuen* → *ikusi zuela*): en euskera esa forma ya cubre el «había visto» del castellano.
 
 ## Cambios de marcadores
 
@@ -149,7 +149,9 @@ Esta es la aplicación principal: cuando reportas lo que alguien dice/escribió 
 > *"Bihar Bilbora joango naiz lan-elkarrizketa batera. Espero dut pozgarria izatea."*
 
 > **Indirecto** (en una mediación):
-> *Olatzek idatzi du biharamunean Bilbora joango dela lan-elkarrizketa batera, eta pozgarria izatea espero duela.*
+> *Olatzek idatzi zuen biharamunean Bilbora joango zela lan-elkarrizketa batera, eta pozgarria izatea espero zuela.*
+
+El verbo principal va en pasado (*idatzi zuen*), así que el reportado pasa a pasado y *bihar* se convierte en *biharamunean*. Si lo cuentas el mismo día en que escribió (*Olatzek idatzi du…*), se mantienen *bihar*, *joango dela* y *espero duela*.
 
 ## Verbos típicos de comunicación
 
@@ -169,5 +171,5 @@ Esta es la aplicación principal: cuando reportas lo que alguien dice/escribió 
 ## Errores frecuentes
 
 1. **Olvidar -la / -nik / -tzeko**: el reportado siempre lleva conector.
-2. **No mover el tiempo**: si la principal es pasada, el reportado debe atrasar.
+2. **No mover el tiempo**: si la principal es pasada, el reportado normalmente se atrasa. Si lo dicho sigue siendo futuro o vale siempre, puede quedarse en presente: *Etxea salduko duela esan zidan* (me dijo que venderá la casa).
 3. **Mantener el "yo"**: si Anboto dice "yo iré", al reportar es "Anbotok esan zuen **bera** joango zela", no "esan zuen ni joango nintzela".

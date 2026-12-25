@@ -33,7 +33,7 @@ exercises:
   - 我的邻居在75号工作
   - 我有75个退休的邻居
   answer: 0
-  explanation: “75 urteko jubilatua” = 一位75岁的退休人士。结构：“X-eko Y” 表示年龄/属性 + 名词。
+  explanation: “75 urteko jubilatua” = 一位75岁的退休人士。结构：“X urteko Y” 表示年龄 + 名词。
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "我的邻居们很友善 = Nire bizilagunak ___ dira."

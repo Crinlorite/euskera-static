@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe"(은행) + 방향을 나타내는 접미사 -ra = banketxera, "은행으로".'
 - id: ex-hl-fc
   type: flashcards

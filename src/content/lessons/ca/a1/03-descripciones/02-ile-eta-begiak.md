@@ -37,12 +37,14 @@ exercises:
   prompt: Tinc els cabells llargs = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Per a "ile" (singular), la forma d'"ukan" és *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Té els ulls verds = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Ulls en plural → 3a persona = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

@@ -117,7 +117,7 @@ Cada comida del día tien el so nome n'eusquera, y conocelos va ayudate a falar 
 
 ## Fame y sede
 
-Pa dicir "tengo fame" / "tengo sede" n'eusquera **nun s'usa'l verbu "tener"** (como n'asturianu o francés), sinón el verbu **izan** ("ser"):
+Pa dicir "tengo fame" / "tengo sede" n'eusquera, lo más cenciello ye usar el verbu **izan** ("ser"), non "tener" (tamién vas oyer *gosea dut*, "tengo fame"):
 
 - **Gose naiz.** — Tengo fame. (lliteral: "soi famientu/a")
 - **Egarri naiz.** — Tengo sede. (lliteral: "soi sedientu/a")

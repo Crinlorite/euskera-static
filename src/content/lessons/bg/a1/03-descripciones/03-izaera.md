@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* или *jatorra* стават за "мила" / "симпатична".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Той е мълчалив, а аз съм приказлив/бъбрив)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = приказлив, бъбрив — противоположното на *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ exercises:
 
 | Баски | Български | Противоположно |
 |---|---|---|
-| *alaia* | весел | *triste* (тъжен — но внимавай, това е състояние) |
+| *alaia* | весел | *tristea* (тъжен; като състояние — без член: *triste nago*) |
 | *jatorra* | свестен, симпатичен | — |
 | *atsegina* | мил, приятен | — |
 | *ona* | добър | *txarra* (лош) |

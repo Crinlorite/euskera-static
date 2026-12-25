@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Która konstrukcja jest poprawna, aby powiedzieć "uwielbiam gotować"?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + czasownik z końcówką *-tzea*: (asko) gustatzen zait sukalda**tzea**. Ostatnia opcja myli koniugację NOR-NORI (*zait*, a nie *naiz*).'
@@ -51,7 +51,7 @@ exercises:
     es: czytanie
   - eu: idaztea
     es: pisanie
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: gotowanie
   - eu: bidaiatzea
     es: podróżowanie
@@ -86,7 +86,7 @@ exercises:
     es: Umiem malować
   - eu: Dantzatzera noa
     es: Idę potańczyć
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Właśnie gotuję
 ---
 
@@ -96,12 +96,12 @@ Co robisz, kiedy nic nie robisz? Ta lekcja dotyczy **hobby** — i elementu gram
 
 Z poziomu A1 znasz *gustatzen zait* z rzeczami (*kafea gustatzen zait*). Aby powiedzieć, że lubisz jakąś **czynność**, czasownik staje się rzeczownikiem:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Polski | Baskijski |
 |---|---|
 | Lubię czytać | *Irakurtzea gustatzen zait* |
-| Uwielbiam gotować | *Asko gustatzen zait sukaldatzea* |
+| Uwielbiam gotować | *Asko gustatzen zait kozinatzea* |
 | On/Ona lubi śpiewać | *Abestea gustatzen zaio* |
 | Lubimy podróżować | *Bidaiatzea gustatzen zaigu* |
 | W ogóle nie lubię wcześnie wstawać | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ Cała koniugacja NOR-NORI, którą już znasz (*zait, zaio, zaigu…*), nadal tu
 | Czytanie / pisanie | *irakurtzea / idaztea* |
 | Słuchanie muzyki | *musika entzutea* |
 | Śpiewanie / tańczenie | *abestea / dantzatzea* |
-| Gotowanie | *sukaldatzea* |
+| Gotowanie | *kozinatzea* |
 | Robienie zdjęć | *argazkiak ateratzea* |
 | Malowanie / rysowanie | *margotzea / marraztea* |
 | Podróżowanie | *bidaiatzea* |
@@ -129,7 +129,7 @@ Cała koniugacja NOR-NORI, którą już znasz (*zait, zaio, zaigu…*), nadal tu
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Jakie jest twoje ulubione hobby?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Moim ulubionym hobby jest gotowanie: w każdy weekend próbuję nowego przepisu.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Moim ulubionym hobby jest gotowanie: w każdy weekend próbuję nowego przepisu.
 
 ## Trzy struktury, trzy niuanse (dokładna powtórka)
 
@@ -147,7 +147,7 @@ Cała koniugacja NOR-NORI, którą już znasz (*zait, zaio, zaigu…*), nadal tu
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

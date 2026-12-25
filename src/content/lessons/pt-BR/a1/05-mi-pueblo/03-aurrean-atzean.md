@@ -129,6 +129,7 @@ A fórmula básica é **(referência)-(r)en + posição**. A referência leva o 
 | **parkearen ondoan** | ao lado do parque |
 | **kutxaren barruan** | dentro da caixa |
 | **bi mendien artean** | entre os dois montes |
+| **etxetik kanpo** | fora da casa (atenção: com *-tik*, não com *-(r)en*) |
 
 Padrão: a referência vem primeiro, **depois** a posição. É exatamente o contrário do português.
 

@@ -53,6 +53,7 @@ exercises:
   prompt: Teño dúas camas na miña casa = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "eu teño (varias cousas)" — verbo "ukan" con obxecto plural.'
 - id: ex-09-02-fc
   type: flashcards

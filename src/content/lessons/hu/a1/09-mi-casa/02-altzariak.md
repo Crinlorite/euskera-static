@@ -53,6 +53,7 @@ exercises:
   prompt: Két ágyam van a lakásomban = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "nekem van (több dolog)" — az "ukan" ige többes számú tárggyal.'
 - id: ex-09-02-fc
   type: flashcards

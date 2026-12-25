@@ -33,7 +33,7 @@ exercises:
   - My neighbor works at number 75
   - I have 75 retired neighbors
   answer: 0
-  explanation: '"75 urteko jubilatua" = a 75-year-old retiree. Structure: "X-eko Y" indicates age/attribute + noun.'
+  explanation: '"75 urteko jubilatua" = a 75-year-old retiree. Structure: "X urteko Y" indicates age + noun.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "My neighbors are nice = Nire bizilagunak ___ dira."

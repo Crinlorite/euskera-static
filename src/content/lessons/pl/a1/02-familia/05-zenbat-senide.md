@@ -19,6 +19,7 @@ exercises:
   prompt: Mam dwóch braci = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "ja mam (kilka rzeczy/osób)" — forma czasownika "ukan" (mieć) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

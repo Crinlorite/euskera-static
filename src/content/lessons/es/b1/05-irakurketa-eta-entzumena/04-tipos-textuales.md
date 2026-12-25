@@ -38,12 +38,12 @@ exercises:
       - "Adeitasunez / Begirunez"
       - "Hi, ondo segi!"
     answer: 2
-    explanation: '*Adeitasunez* (atentamente) o *begirunez* (con respeto) son cierres formales. *Maite zaitut* (te quiero) es íntimo; *agur* informal.'
+    explanation: '*Adeitasunez* (atentamente) o *begirunez* (con respeto) son cierres formales. *Maite zaitut* (te quiero) es íntimo; *agur eta gero arte* es informal.'
   - id: ex-b1-ul-04-fb1
     type: fill-in-blank
-    prompt: 'Encabezamiento típico de carta formal: "___ jauna/andrea," (estimado/a)'
-    answers: [Agurgarri, Agurgarria]
-    explanation: '*Agurgarri X jauna* = Estimado señor X. *Agurgarria* es variante. Es la apertura estándar de cartas formales.'
+    prompt: 'Encabezamiento típico de carta formal: "Jaun/Andre ___," (estimado señor / estimada señora)'
+    answers: [agurgarria, Agurgarria]
+    explanation: '*Jaun agurgarria* / *Andre agurgarria* = Estimado señor / Estimada señora. En euskera el adjetivo va detrás del nombre; con apellido, *Etxeberria jaun agurgarria*. Es la apertura estándar de cartas formales.'
   - id: ex-b1-ul-04-fc
     type: flashcards
     cards:
@@ -97,9 +97,9 @@ Estructura típica:
 
 ### Ejemplo (titular + entradilla, ficticio)
 
-> **Lekittoko hondartzan plastiko-bilketa egin dute boluntarioek**
+> **Lekeitioko hondartzan plastiko-bilketa egin dute boluntarioek**
 >
-> Joan den larunbatean berrogeita hamar bat lagunek parte hartu zuten Lekittoko Isuntza hondartzako garbiketan. Ekintza udalak antolatu zuen, Itsasargia elkartearekin elkarlanean, eta hiru ordutan 200 kilo plastiko jaso zituzten.
+> Joan den larunbatean berrogeita hamar bat lagunek parte hartu zuten Lekeitioko Isuntza hondartzako garbiketan. Ekintza udalak antolatu zuen, Itsasargia elkartearekin elkarlanean, eta hiru ordutan 200 kilo plastiko jaso zituzten.
 
 ## 2. Iritzi-artikulua (artículo de opinión)
 
@@ -150,14 +150,14 @@ Para administración, empresa, autoridad.
 
 | Apertura | Cierre |
 |---|---|
-| *Agurgarri X jauna,* | *Adeitasunez,* |
+| *X jaun agurgarria,* | *Adeitasunez,* |
 | *Andre/Jaun agurgarria,* | *Begirunez,* |
 | *X enpresako zuzendari jaunari,* | *Eskerrik asko zure denboragatik,* |
 
 ### Estructura básica de carta formal
 
 1. **Lekua eta data**: *Donostian, 2025eko maiatzaren 5ean,*.
-2. **Hartzailea**: *Agurgarri X jauna,*.
+2. **Hartzailea**: *X jaun agurgarria,*.
 3. **Sarrera**: *Eskutitz hau idazten dizut …*.
 4. **Cuerpo**: motivo, exposición, petición.
 5. **Cierre**: *Adeitasunez,*.
@@ -187,7 +187,7 @@ Funciona como una carta, pero más breve. Estructura:
 - *Mezu hau idazten dizut … galdetzeko.*
 - *Aurreko mezuan aipatu zenuen bezala, …*
 - *Erantzungo didazu mesedez, ahalik eta lasterren?*
-- *Edozein zalantzarik baduzu, jakinarazi.*
+- *Edozein zalantza baduzu, jakinarazi.*
 - *Mila esker aurrez. Adeitasunez,*
 
 ## 6. Iragarkia / kartela

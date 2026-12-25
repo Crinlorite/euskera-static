@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"O quilo está a 5 euros\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Para preços \"a X euros\", usa-se o inesivo sem artigo, porque há um número antes: *eurotan* (\"em euros\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "Para preços \"a X euros\", usa-se o inesivo: *eurotan* ou *euroan*. As duas formas estão certas."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Existem duas estruturas frequentes:
 - **Kiloa X eurotan dago** — O quilo está a X euros.
    - *Kiloa hamar eurotan dago.* → O quilo está a 10 euros.
 
-> *Eurotan* é "em euros" (inesivo sem artigo, por causa do número que vem antes). Na fala do dia a dia, também é muito comum ouvir simplesmente "*Hamar euro*" sem verbo, assim como em português.
+> *Eurotan* é "em euros" (inesivo); também se diz *euroan*: *Kiloa hamar euroan dago*. Na fala do dia a dia, também é muito comum ouvir simplesmente "*Hamar euro*" sem verbo, assim como em português.
 
 ## Se você achar caro ou barato
 

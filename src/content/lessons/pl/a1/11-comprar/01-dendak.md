@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: „Okindegia” pochodzi od *ogi* (chleb); przyrostek *-degi* oznacza „miejsce, gdzie jest...”.
+  explanation: „Okindegia” pochodzi od *okin* (piekarz); przyrostek *-degi* oznacza „miejsce, gdzie jest...”.
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Chcesz kupić *legatza* (morszczuk). Do jakiego sklepu pójdziesz?
@@ -102,7 +102,7 @@ Kiedy robisz zakupy w Kraju Basków, każdy produkt ma zazwyczaj swój wyspecjal
 
 Wiele nazw sklepów kończy się na **-tegi** (albo **-degi** po *n* lub *l*, jak w *okindegi* i *arrandegi*), czyli stary przyrostek oznaczający „miejsce, gdzie jest...”:
 
-- *ogi* (chleb) → **okindegia** (piekarnia)
+- *okin* (piekarz) → **okindegia** (piekarnia)
 - *haragi* (mięso) → **harategia** (sklep mięsny)
 - *arrain* (ryba) → **arrandegia** (sklep rybny)
 - *gozo* (słodki) → **gozotegia** (cukiernia)

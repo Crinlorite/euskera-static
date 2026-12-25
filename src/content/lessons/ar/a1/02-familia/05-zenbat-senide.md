@@ -19,6 +19,7 @@ exercises:
   prompt: لدي أخوان = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "أنا أملك (عدة أشياء)" — صيغة من "ukan" (يملك) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

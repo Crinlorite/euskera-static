@@ -161,7 +161,7 @@ Aquí ye a sorpresa d'o basco. As decenas se cuentan **en grupos de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fixa-te que **euro** no leva a `-a` cuan va precediu d'un numero (igual que en *bi anaia*, "dos chirmans"). As cantidatz exactas en centimos se dicen como en aragonés: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fixa-te que **euro** no leva a `-a` cuan va precediu d'un numero (igual que en *bi lagun*, "dos amigos"). As cantidatz exactas en centimos se dicen como en aragonés: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Mercar varios elementos
 
@@ -193,6 +193,6 @@ Cuan demandas mas d'un, acuerda-te d'emplegar **ditut** u **ditugu** en cuenta d
 >
 > Toma, cinco euros.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Gracias, y aquí tiens o cambio.

@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"الكيلو بـ 5 يورو\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "للأسعار بصيغة \"بـ X يورو\"، تُستخدم حالة المكان بلا أداة، لأن عددًا يسبقها: *eurotan* (\"باليورو\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "للأسعار بصيغة \"بـ X يورو\"، تُستخدم حالة المكان: *eurotan* أو *euroan*. كلتا الصيغتين صحيحة."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — الكيلو بـ X يورو.
    - *Kiloa hamar eurotan dago.* → الكيلو بـ 10 يورو.
 
-> *Eurotan* تعني "باليورو" (حالة المكان بلا أداة، بسبب العدد الذي يسبقها). في الحديث اليومي، من الشائع جدًا أيضًا سماع "*Hamar euro*" ببساطة بدون فعل، تمامًا كما نقول بالعربية «عشرة يورو».
+> *Eurotan* تعني "باليورو" (حالة المكان)؛ ويُقال أيضًا *euroan*: *Kiloa hamar euroan dago*. في الحديث اليومي، من الشائع جدًا أيضًا سماع "*Hamar euro*" ببساطة بدون فعل، تمامًا كما نقول بالعربية «عشرة يورو».
 
 ## إذا وجدته غاليًا أو رخيصًا
 

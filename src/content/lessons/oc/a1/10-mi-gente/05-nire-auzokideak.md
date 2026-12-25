@@ -33,7 +33,7 @@ exercises:
   - Eth mèn vesin trabalhe en 75
   - È 75 vesins jubilats
   answer: 0
-  explanation: '"75 urteko jubilatua" = un jubilat de 75 ans. Estructura: "X-eko Y" indique edat/atribut + substantiu.'
+  explanation: '"75 urteko jubilatua" = un jubilat de 75 ans. Estructura: "X urteko Y" indique edat + substantiu.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Es mèns vesins son simpatics = Nire bizilagunak ___ dira."

@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "benn yoon ci ayubés" }
 ---
 
-Ci njàng bii, dinga jàng jëf (verbe) yu ñu miin ngir wax ci **etxeko lanak** (liggéeyu kër). Ci euskera, jëf yi dañu leen di joxe ci melo bu **partisip** (participe) (`-tu`, `-i`, `-n`): loolu mooy melo bu diksiyoner: *garbitu*, *prestatu*, *jaso*…
+Ci njàng bii, dinga jàng jëf (verbe) yu ñu miin ngir wax ci **etxeko lanak** (liggéeyu kër). Ci euskera, jëf yi dañu leen di joxe ci melo bu **partisip** (participe) (`-tu`, `-i`, `-n`, `-o`…): loolu mooy melo bu diksiyoner: *garbitu*, *prestatu*, *jaso*…
 
 ## Jëf yu am solo
 
@@ -134,6 +134,6 @@ Ngir wax ñaata yoon nga def liggéey:
 
 - **Nork garbitzen ditu ontziak?** — Kan mooy raxas ndab yi?
 - **Nor arduratzen da arropaz?** — Kan mooy yor yére yi?
-- **Zuri gustatzen zaizu sukaldatzea?** — Ndax neex na la togg?
+- **Zuri gustatzen zaizu kozinatzea?** — Ndax neex na la togg?
 
 > **Kàddu ci aada:** laaj yu séddale liggéeyu kër dañuy faral a feeñ ci téerey euskaltegi — am na sabab. Kos bii am na solo ci waxtaan yu dëgg ak xarit yi ak njaboot gi.

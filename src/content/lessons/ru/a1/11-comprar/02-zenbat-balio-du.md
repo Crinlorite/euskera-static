@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "«Килограмм по 5 евро» = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Для цен в формате «по X евро» используется инессив без артикля, потому что впереди стоит число: *eurotan* («в евро»)."
+  answers: ["eurotan", "euroan"]
+  explanation: "Для цен в формате «по X евро» используется инессив: *eurotan* или *euroan*. Обе формы правильны."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — Килограмм по X евро.
    - *Kiloa hamar eurotan dago.* → Килограмм по 10 евро.
 
-> *Eurotan* — это «в евро» (инессив без артикля, потому что впереди стоит число). В повседневной речи также очень часто можно услышать просто «*Hamar euro*» без глагола, как и в русском.
+> *Eurotan* — это «в евро» (инессив); говорят и *euroan*: *Kiloa hamar euroan dago*. В повседневной речи также очень часто можно услышать просто «*Hamar euro*» без глагола, как и в русском.
 
 ## Если вам кажется, что это дорого или дёшево
 

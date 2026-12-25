@@ -53,6 +53,7 @@ exercises:
   prompt: È dus lheits en mèn ostau = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "jo è (diuèrses causes)" — vèrb "ukan" damb objècte plurau.'
 - id: ex-09-02-fc
   type: flashcards

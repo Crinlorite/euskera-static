@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe" (banco) + sufixo -ra de dirección = banketxera, "ta o banco".'
 - id: ex-hl-fc
   type: flashcards

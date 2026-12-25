@@ -33,7 +33,8 @@ exercises:
   prompt: Отивам в Мадрид = Madril___ noa.
   answers:
   - era
-  explanation: 'След съгласна наставката вмъква -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'След съгласна наставката вмъква -e-: "Madril" → "Madrilera". При имена на места е правилно и "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Какво означава "Eskolara doa"?
@@ -159,7 +160,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — Да се разходим. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Да плуват. |
 
-> **Модел:** *(корен на глагола: причастието без -i, -tu или -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. По същество това е българското "отивам да + глагол".
+> **Модел:** *(корен на глагола: причастието без -i, -tu, -du или -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. По същество това е българското "отивам да + глагол".
 
 ## Миниразговор
 

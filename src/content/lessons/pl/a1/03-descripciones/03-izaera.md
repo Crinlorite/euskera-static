@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* lub *jatorra* pasują do "sympatyczna" / "fajna".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (On jest cichy, ale ja jestem gadatliwy/a)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = gadatliwy — przeciwieństwo *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Przymiotniki prawie zawsze występują w parach przeciwieństw:
 
 | Baskijski | Polski | Przeciwieństwo |
 |---|---|---|
-| *alaia* | wesoły | *triste* (smutny — ale uwaga, to jest stan) |
+| *alaia* | wesoły | *tristea* (smutny; jako stan bez rodzajnika: *triste nago*) |
 | *jatorra* | fajny, sympatyczny | — |
 | *atsegina* | miły, przyjemny | — |
 | *ona* | dobry | *txarra* (zły) |

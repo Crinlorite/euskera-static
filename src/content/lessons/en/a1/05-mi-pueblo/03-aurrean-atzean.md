@@ -129,6 +129,7 @@ The basic formula is **(reference)-(r)en + position**. The reference takes the g
 | **parkearen ondoan** | next to the park |
 | **kutxaren barruan** | inside the box |
 | **bi mendien artean** | between the two mountains |
+| **etxetik kanpo** | outside the house (careful: with *-tik*, not *-(r)en*) |
 
 Pattern: the reference comes first, **then** the position. It's the exact opposite of English ("in front of the house").
 

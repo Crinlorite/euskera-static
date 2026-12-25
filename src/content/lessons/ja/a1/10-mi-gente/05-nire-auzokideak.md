@@ -33,7 +33,7 @@ exercises:
   - 私の隣人は75番地で働いています
   - 私には75人の定年退職した隣人がいます
   answer: 0
-  explanation: '"75 urteko jubilatua" = 75歳の定年退職者。構造："X-eko Y" は年齢/属性＋名詞を示します。'
+  explanation: '"75 urteko jubilatua" = 75歳の定年退職者。構造："X urteko Y" は年齢＋名詞を示します。'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "私の隣人たちは感じが良いです = Nire bizilagunak ___ dira."

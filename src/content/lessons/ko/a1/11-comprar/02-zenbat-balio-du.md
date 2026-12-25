@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "'킬로당 5유로입니다' = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "'X 유로에'라는 가격을 나타낼 때는 앞에 수가 있으므로 관사 없는 처격 *eurotan*('유로로')을 사용합니다."
+  answers: ["eurotan", "euroan"]
+  explanation: "'X 유로에'라는 가격을 나타낼 때는 처격을 사용합니다: *eurotan* 또는 *euroan*. 두 형태 모두 맞습니다."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — 킬로당 X 유로입니다.
    - *Kiloa hamar eurotan dago.* → 킬로당 10유로입니다.
 
-> *Eurotan*은 '유로로'(앞에 수가 있어서 관사 없는 처격)입니다. 일상 대화에서는 한국어의 "10유로요"처럼 동사 없이 그냥 "*Hamar euro*"라고 말하는 것도 매우 흔합니다.
+> *Eurotan*은 '유로로'(처격)입니다. *euroan*이라고도 합니다: *Kiloa hamar euroan dago*. 일상 대화에서는 한국어의 "10유로요"처럼 동사 없이 그냥 "*Hamar euro*"라고 말하는 것도 매우 흔합니다.
 
 ## 비싸거나 싸다고 생각될 때
 

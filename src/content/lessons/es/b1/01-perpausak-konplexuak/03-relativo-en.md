@@ -41,7 +41,7 @@ exercises:
     explanation: 'La estructura es: [oración con -(e)n] + nombre. *Irakurtzen ari naizen* + *liburua*. Todo el relativo va delante de *liburua*.'
   - id: ex-b1-pk-03-fb1
     type: fill-in-blank
-    prompt: 'Transforma: "Lander vino. Ese chico es mi primo." → "El chico que vino es mi primo." → ___ mutila nire lehengusua da.'
+    prompt: 'Transforma: "Lander ha venido. Ese chico es mi primo." → "El chico que ha venido es mi primo." → ___ mutila nire lehengusua da.'
     answers: [Etorri den]
     explanation: '*Etorri da* (ha venido) + -en → *etorri den*. Este modifica a *mutila*. Resultado: *Etorri den mutila nire lehengusua da*.'
   - id: ex-b1-pk-03-fb2
@@ -53,7 +53,7 @@ exercises:
     type: flashcards
     cards:
       - { eu: -(e)n + izena, es: relativo prenominal }
-      - { eu: etorri den lagunak, es: el amigo que ha venido }
+      - { eu: etorri den laguna, es: el amigo que ha venido }
       - { eu: ikusi nuen filma, es: la película que vi }
       - { eu: bizi naizen herria, es: el pueblo en que vivo }
       - { eu: ezagutzen dudan jendea, es: la gente que conozco }
@@ -77,20 +77,20 @@ Las oraciones de relativo en euskera funcionan al revés que en castellano: el "
 | El libro **que estoy leyendo** | **irakurtzen ari naizen** liburua |
 | La casa **donde vivo** | **bizi naizen** etxea |
 
-Es exactamente el mismo sufijo -**(e)n** que ya viste en *-(e)nean* (cuando) y *-(e)lako* (porque). Pegado solo, marca **relativo**.
+Es exactamente el mismo sufijo -**(e)n** que ya viste en *-(e)nean* (cuando) y *-(e)netik* (desde que). Pegado solo, marca **relativo**.
 
 ## Pasos para construir un relativo
 
 Imagina que quieres decir "el coche que compré ayer es rojo".
 
 1. Identifica las dos frases:
-   - *Atzo kotxea erosi nuen.* (ayer compré el coche)
-   - *Kotxea gorria da.* (el coche es rojo)
+   - *Atzo autoa erosi nuen.* (ayer compré el coche)
+   - *Autoa gorria da.* (el coche es rojo)
 2. Coge el verbo de la frase relativa y añade -**en**: *erosi nuen* → *erosi nu**en***.
 3. Pon todo el bloque relativo delante del nombre:
-   > *atzo erosi nuen kotxea*
+   > *atzo erosi nuen autoa*
 4. Engánchalo a la frase principal:
-   > *Atzo erosi nuen kotxea gorria da.*
+   > *Atzo erosi nuen autoa gorria da.*
 
 ## Casos especiales
 
@@ -110,9 +110,9 @@ El nombre toma el caso que pediría la frase principal, no el relativo. *Herria*
 - *Lan egiten dudan enpresa Bilbon dago.* — La empresa donde trabajo está en Bilbao.
 - *Jaio nintzen herria txikia da.* — El pueblo donde nací es pequeño.
 
-### Con el caso instrumental / sociativo
+### Con el caso sociativo (-ekin)
 
-- *Joan nintzen lagunarekin* → *Norekin joan nintzen?* → *joan nintzen lagunarekin*. Pero si vamos a usarlo como relativo: *Atzo joan nintzen lagunak deitu dit*. (= *El amigo con el que fui ayer me ha llamado*.)
+- Con -ekin el relativo solo funciona bien cuando el verbo pide ese complemento, como *norbaitekin hitz egin*: *Atzo hitz egin nuen lagunak deitu dit*. (= *El amigo con el que hablé ayer me ha llamado*.) Con verbos como *joan* no se puede (no vale *Atzo joan nintzen lagunak…* para "el amigo con el que fui"): se le da la vuelta, *Atzo nirekin joan zen lagunak deitu dit*. (= *El amigo que fue conmigo ayer me ha llamado*.)
 
 ## El reto: el rol gramatical "se pierde"
 

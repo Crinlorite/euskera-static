@@ -33,7 +33,8 @@ exercises:
   prompt: Je vais à Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Après une consonne, le suffixe intercale un -e- : « Madril » → « Madrilera ».'
+  - a
+  explanation: 'Après une consonne, le suffixe intercale un -e- : « Madril » → « Madrilera ». Avec les noms de lieu, « Madrila » est aussi correct.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Que signifie « Eskolara doa » ?
@@ -159,7 +160,7 @@ Pour demander **pour quoi** tu vas quelque part (dans quel but), on utilise **Ze
 | *Zertara goaz mendira?* | *Ibiltzera.* — Pour marcher. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Pour nager. |
 
-> **Modèle :** *(racine du verbe : le participe sans -i, -tu ou -du) + -t(z)era* : *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. C'est l'équivalent du « pour + infinitif » en français.
+> **Modèle :** *(racine du verbe : le participe sans -i, -tu, -du ou -n) + -t(z)era* : *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. C'est l'équivalent du « pour + infinitif » en français.
 
 ## Mini-conversation
 

@@ -19,6 +19,7 @@ exercises:
   prompt: Tiengo dos chirmans = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "yo tiengo (a varios)" — forma de "ukan" (tener) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

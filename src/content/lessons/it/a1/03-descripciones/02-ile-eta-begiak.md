@@ -37,12 +37,14 @@ exercises:
   prompt: Ho i capelli lunghi = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Per *ile* (capelli), che in basco è singolare, la forma di "ukan" è *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Ha gli occhi verdi = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Occhi al plurale → 3ª persona = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

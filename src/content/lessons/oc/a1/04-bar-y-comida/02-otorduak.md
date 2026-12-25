@@ -117,7 +117,7 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 
 ## Hami e set
 
-Entà díder qu'as hami o set en basc **non s'emplegue eth vèrb "auer"** (coma en castelhan o francés), mès eth vèrb **izan** ("èster"):
+Entà díder qu'as hami o set en basc, çò de mès simple ei d'emplegar eth vèrb **izan** ("èster"), non pas "auer" (tanben enteneràs *gosea dut*, "è hami"):
 
 - **Gose naiz.** — Èi hami. (literaument: "sò famelic/a")
 - **Egarri naiz.** — Èi set. (literaument: "sò assedat/ada")

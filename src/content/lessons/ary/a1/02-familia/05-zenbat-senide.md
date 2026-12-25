@@ -19,6 +19,7 @@ exercises:
   prompt: عندي جوج خوت = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "أنا عندي (بزاف ديال الحوايج)" — شكل من الفعل "ukan" (عند / ملك) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

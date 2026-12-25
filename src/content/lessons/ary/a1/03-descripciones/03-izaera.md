@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* ولا *jatorra* كيصلحو لـ"ظريفة" / "زوينة فالتعامل".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (هو ساكت، ولكن أنا هضّار)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = هضّار، كيهضر بزاف — العكس ديال *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ exercises:
 
 | الباسكية | الدارجة | العكس |
 |---|---|---|
-| *alaia* | فرحان | *triste* (حزين — ولكن رد البال، هادي حالة ماشي طبع) |
+| *alaia* | فرحان | *tristea* (حزين؛ ملي كتكون حالة، بلا أداة: *triste nago*) |
 | *jatorra* | ظريف، زوين فالتعامل | — |
 | *atsegina* | لطيف، مزيان فالتعامل | — |
 | *ona* | مزيان | *txarra* (خايب) |

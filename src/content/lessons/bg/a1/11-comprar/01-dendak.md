@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" идва от *ogi* (хляб); наставката *-degi* означава "място, където има…".'
+  explanation: '"Okindegia" идва от *okin* (хлебар); наставката *-degi* означава "място, където има…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Искаш да купиш legatza (мерлуза). В кой магазин отиваш?
@@ -102,7 +102,7 @@ exercises:
 
 Много имена на магазини завършват на **-tegi** (или **-degi** след *n* или *l*, както в *okindegi* и *arrandegi*), стара наставка, която означава "място, където има…":
 
-- *ogi* (хляб) → **okindegia** (пекарна)
+- *okin* (хлебар) → **okindegia** (пекарна)
 - *haragi* (месо) → **harategia** (месарница)
 - *arrain* (риба) → **arrandegia** (рибен магазин)
 - *gozo* (сладко) → **gozotegia** (сладкарница)

@@ -38,8 +38,8 @@ exercises:
   - id: ex-b1-bi-02-fb1
     type: fill-in-blank
     prompt: 'Completa la fórmula sinonímica: "Hau da, ___ ___ ___ esanda…" (con otras palabras).'
-    answers: [beste hitz batzuekin]
-    explanation: '*Beste hitz batzuekin esanda* es una fórmula muy frecuente en mediación escrita.'
+    answers: [beste hitz batzuekin, beste hitz batzuetan]
+    explanation: '*Beste hitz batzuekin esanda* es una fórmula muy frecuente en mediación escrita. También vale *beste hitz batzuetan esanda*.'
   - id: ex-b1-bi-02-fc
     type: flashcards
     cards:
@@ -114,13 +114,13 @@ Para resumir un texto, sigue estos pasos:
 ## Ejemplo trabajado
 
 > **Texto fuente** (8 líneas, ficticio):
-> *Joan den astean Lekitto hiriko alkateak hitzaldi bat eman zuen plastiko bakarreko ontzien erabilera murrizteari buruz. Bere ustez, oso garrantzitsua da kontsumitzaileak kontzientziatzea, baina udalek ere zerbait egin behar dute. Ekitaldian, hainbat neurri proposatu zituen: poltsa biodegradagarrien banaketa, kanpaina informatiboak ikastetxeetan eta tasak handitzea hondakinik gehien sortzen dutenei. Aldi berean, aitortu zuen ez dela aldaketa erraza eta auzo guztiek ez dutela diru bera. Hala ere, jendearen erantzuna positiboa izan zen.*
+> *Joan den astean Lekeitio hiriko alkateak hitzaldi bat eman zuen erabili eta botatzeko plastikozko ontzien erabilera murrizteari buruz. Bere ustez, oso garrantzitsua da kontsumitzaileak kontzientziatzea, baina udalek ere zerbait egin behar dute. Ekitaldian, hainbat neurri proposatu zituen: poltsa biodegradagarrien banaketa, kanpaina informatiboak ikastetxeetan eta tasak handitzea hondakinik gehien sortzen dutenei. Aldi berean, aitortu zuen ez dela aldaketa erraza eta auzo guztiek ez dutela diru bera. Hala ere, jendearen erantzuna positiboa izan zen.*
 
 > **Resumen mediado** (3 frases):
-> *Lekittoko alkateak proposamen bat aurkeztu du plastikoaren erabilera murrizteko. Hainbat neurri planteatu ditu: poltsa biodegradagarriak, ikastetxeetako kanpainak eta zerga handiagoak hondakin gehien sortzen dutenentzat. Hala ere, onartu du ez dela aldaketa erraza, baina entzuleen jarrera ona izan da.*
+> *Lekeitioko alkateak proposamen bat aurkeztu du plastikoaren erabilera murrizteko. Hainbat neurri planteatu ditu: poltsa biodegradagarriak, ikastetxeetako kanpainak eta zerga handiagoak hondakin gehien sortzen dutenentzat. Hala ere, onartu du ez dela aldaketa erraza, baina entzuleen jarrera ona izan da.*
 
 > **Reformulación clave**:
-> - *plastiko bakarreko ontzien erabilera murriztea* → *plastikoaren erabilera murriztea*
+> - *erabili eta botatzeko plastikozko ontzien erabilera murriztea* → *plastikoaren erabilera murriztea*
 > - *kontsumitzaileak kontzientziatzea* → eliminado (detalle)
 > - *hondakinik gehien sortzen dutenei* → *hondakin gehien sortzen dutenentzat*
 > - *jendearen erantzuna positiboa* → *entzuleen jarrera ona*
@@ -162,7 +162,7 @@ Para resumir un texto, sigue estos pasos:
 
 > *Testu honetan, autoreak [GAIA] aipatzen du. **Lehenengo**, [IDEIA 1] aurkezten du. **Ondoren**, [IDEIA 2] azaltzen du, eta [ADIBIDEA edo zehaztapena]. **Hala ere**, aitortzen du [MUGAK edo zailtasunak]. **Azkenik**, ondorioztatzen du [ONDORIOA].*
 
-Esta plantilla es seguro: rellénala con cualquier texto y tendrás un resumen B1 estructurado.
+Esta plantilla es segura: rellénala con cualquier texto y tendrás un resumen B1 estructurado.
 
 ## Errores frecuentes
 

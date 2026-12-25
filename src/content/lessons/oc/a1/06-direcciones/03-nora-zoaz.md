@@ -33,7 +33,8 @@ exercises:
   prompt: Vau tà Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Darrèr de consonanta, eth sufix intercale -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Darrèr de consonanta, eth sufix intercale -e-: "Madril" → "Madrilera". En nòms de lòc tanben vau "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Qué signifique "Eskolara doa"?
@@ -159,7 +160,7 @@ Entà demandar tà **qué** vas (damb quin objectiu), s'use **Zertara zoaz?** e 
 | *Zertara goaz mendira?* | *Ibiltzera.* — Tà caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Tà nadar. |
 
-> **Patron:** *(arraïtz deth vèrb: eth participi sense -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "anar a + infinitiu".
+> **Patron:** *(arraïtz deth vèrb: eth participi sense -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "anar a + infinitiu".
 
 ## Mini-conversacion
 

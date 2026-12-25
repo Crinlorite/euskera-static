@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe" (bancă) + sufixul direcțional -ra = banketxera, "la bancă".'
 - id: ex-hl-fc
   type: flashcards

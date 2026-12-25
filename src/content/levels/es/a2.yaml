@@ -80,7 +80,7 @@ curriculum:
   - { id: a2-nature-vocab, title: 'Naturaleza (mendia, basoa, ibaia, hondartza, gailurra, bidezidorra)' }
   - { id: a2-animals, title: 'Animales (txakurra, behia, ardia, txoria, basurdea, otsoa)' }
   - { id: a2-sports, title: 'Deportes (igeriketa, korrika, pilota, entrenatu, partida irabazi/galdu)' }
-  - { id: a2-hobbies, title: 'Aficiones (-tzea gustatzen zait: irakurtzea, sukaldatzea, argazkiak ateratzea)' }
+  - { id: a2-hobbies, title: 'Aficiones (-tzea gustatzen zait: irakurtzea, kozinatzea, argazkiak ateratzea)' }
   - { id: a2-weekend-leisure, title: 'Ocio del finde (kontzertua, museoa, erakusketa, sarrera, doan)' }
   # Bloque: contar y enlazar (unidad 10)
   - { id: a2-biography, title: 'Biografías (jaio zen, ikasketak egin zituen, ezkondu ziren, hil zen)' }

@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* ou *jatorra* peuvent s''utiliser pour "sympa" / "gentille".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Il est silencieux, mais moi je suis bavard)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = bavard — le contraire de *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Les adjectifs viennent presque toujours par paires d'opposés :
 
 | Basque | Français | Contraire |
 |---|---|---|
-| *alaia* | joyeux | *triste* (triste — mais attention, c'est un état) |
+| *alaia* | joyeux | *tristea* (triste ; comme état, sans article : *triste nago*) |
 | *jatorra* | gentil, sympa | — |
 | *atsegina* | aimable, agréable | — |
 | *ona* | bon | *txarra* (mauvais) |

@@ -24,7 +24,7 @@ exercises:
       - "Tomaremos café mañana"
       - "Si tomáramos café…"
     answer: 1
-    explanation: '*Hartzen genuen* = pasado **habitual** ("solíamos tomar"). El partizipio + -tzen/-ten + auxiliar de pasado expresa hábito.'
+    explanation: '*Hartzen genuen* = pasado **habitual** ("solíamos tomar"). La raíz del verbo + -tzen/-ten + auxiliar de pasado expresa hábito: *har* + *-tzen* + *genuen*.'
   - id: ex-b1-ir-02-mc3
     type: multiple-choice
     prompt: 'Diferencia entre "ekarri nuen" y "ekartzen nuen"…'
@@ -127,16 +127,19 @@ Aquí entra una de las distinciones más importantes del B1:
 > *Iaz Italian egon ginen* — El año pasado estuvimos en Italia.
 > *Garai hartan asko bidaiatzen genuen* — En aquella época viajábamos mucho.
 
-## El pluscuamperfecto: partizipioa + -a/-ta + auxiliar pasado
+## El pluscuamperfecto: participio + -a / -ta + pasado
 
 Para "**había + participio**", lo más natural es el participio resultativo:
 
-> partizipioa + **-a / -ta** + auxiliar pasado
+> participio + **-a** + *zen / zuen* (*joana zen*, *prestatua zuen*) · participio + **-ta** + *zegoen / zeukan* (*joanda zegoen*, *prestatuta zeukan*)
 
-- *Etxera iristerako, afaria prestatu**ta** zuen.* — Para cuando llegué a casa, había preparado la cena.
-- *Ordurako ez nuen ezagutzen.* — Para entonces aún no le conocía.
+- *Etxera iristerako, afaria prestatu**ta** zeukan.* — Para cuando llegué a casa, había preparado la cena.
+- *Iritsi nintzenean, trena joana zen.* — Cuando llegué, el tren ya se había ido.
+- *Bezperan ikusi zuen filma kontatu zigun.* — Nos contó la película que había visto la víspera (aquí basta el pasado simple).
 
 > En la mayoría de contextos B1 se usa simplemente el pasado simple. El pluscuamperfecto aparece sobre todo en narraciones de cierta complejidad.
+>
+> Ojo: *ikusi izan dut* no es un pluscuamperfecto. Esa forma (*partizipioa + izan + auxiliar*) indica experiencia o costumbre: «lo he visto alguna vez», «solía decírmelo».
 
 ## Verbos sintéticos en pasado
 

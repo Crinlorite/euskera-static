@@ -124,7 +124,7 @@ Aquí está la sorpresa del euskera. Las decenas se cuentan **en grupos de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fíjate que **euro** no lleva la `-a` cuando va precedido de un número (igual que en *bi anaia*, "dos hermanos"). Las cantidades exactas en céntimos se dicen como en castellano: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fíjate que **euro** no lleva la `-a` cuando va precedido de un número (igual que en *bi lagun*, "dos amigos"). Las cantidades exactas en céntimos se dicen como en castellano: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Comprar varios elementos
 
@@ -156,6 +156,6 @@ Cuando pides más de uno, recuerda usar **ditut** o **ditugu** en vez de *dut*/*
 >
 > Toma, cinco euros.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Gracias, y aquí tienes el cambio.

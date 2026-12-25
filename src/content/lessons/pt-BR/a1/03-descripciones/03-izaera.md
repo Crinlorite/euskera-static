@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* ou *jatorra* servem para "simpática" / "gente boa".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Ele é calado, mas eu sou falador/tagarela)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = falador, tagarela — o oposto de *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Os adjetivos quase sempre vêm em pares de opostos:
 
 | Basco | Português | Contrário |
 |---|---|---|
-| *alaia* | alegre | *triste* (triste — mas atenção, isso é um estado) |
+| *alaia* | alegre | *tristea* (triste; como estado, sem artigo: *triste nago*) |
 | *jatorra* | gente boa, simpático | — |
 | *atsegina* | amável, agradável | — |
 | *ona* | bom/boa | *txarra* (mau/má) |

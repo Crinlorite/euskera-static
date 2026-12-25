@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "unha vez por semana" }
 ---
 
-Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tarefas da casa). En éuscaro, os verbos adoitan darse en forma de **participio** (`-tu`, `-i`, `-n`), que é a forma "de dicionario": *garbitu*, *prestatu*, *jaso*…
+Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tarefas da casa). En éuscaro, os verbos adoitan darse en forma de **participio** (`-tu`, `-i`, `-n`, `-o`…), que é a forma "de dicionario": *garbitu*, *prestatu*, *jaso*…
 
 ## Verbos clave
 
@@ -134,6 +134,6 @@ Para dicir cada canto fas unha tarefa:
 
 - **Nork garbitzen ditu ontziak?** — Quen frega os pratos?
 - **Nor arduratzen da arropaz?** — Quen se encarga da roupa?
-- **Zuri gustatzen zaizu sukaldatzea?** — Gústache cociñar?
+- **Zuri gustatzen zaizu kozinatzea?** — Gústache cociñar?
 
 > **Nota cultural:** as enquisas sobre o reparto de tarefas no fogar son un clásico nos manuais de euskaltegi — e por unha razón. É vocabulario moi útil para conversas reais con amigos e familia.

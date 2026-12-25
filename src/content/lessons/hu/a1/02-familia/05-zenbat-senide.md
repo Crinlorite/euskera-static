@@ -19,6 +19,7 @@ exercises:
   prompt: Két fiútestvérem van = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "nekem van (több dolog)" — az "ukan" (birtokolni) ige NOR-NORK alakja.'
 - id: ex-zs-mc1
   type: multiple-choice

@@ -19,6 +19,7 @@ exercises:
   prompt: Tinc dos germans = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "jo tinc (diversos)" — forma d''"ukan" (tenir) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

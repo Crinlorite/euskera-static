@@ -129,6 +129,7 @@ exercises:
 | **parkearen ondoan** | 在公园旁边 |
 | **kutxaren barruan** | 在盒子里 |
 | **bi mendien artean** | 在那两座山之间 |
+| **etxetik kanpo** | 在房子外面（注意：用 *-tik*，不用 *-(r)en*） |
 
 模式：参照物在前，位置在**后**。这与中文的语序一致。
 

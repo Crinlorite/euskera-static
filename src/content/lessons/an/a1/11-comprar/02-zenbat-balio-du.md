@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"O kilo ye a 5 euros\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Pa precios \"a X euros\" se fa servir o inesivo sin articlo, porque leva un numero devant: *eurotan* (\"en euros\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "Pa precios \"a X euros\" se fa servir o inesivo: *eurotan* u *euroan*. As dos formas valen."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Bi ha dos estructuras frecuents:
 - **Kiloa X eurotan dago** — O kilo ye a X euros.
    - *Kiloa hamar eurotan dago.* → O kilo ye a 10 euros.
 
-> *Eurotan* ye "en euros" (inesivo sin articlo, por o numero que leva devant). En a fabla diaria tamién ye muito común sentir simplament "*Hamar euro*" sin verbo, igual que en aragonés.
+> *Eurotan* ye "en euros" (inesivo); tamién se diz *euroan*: *Kiloa hamar euroan dago*. En a fabla diaria tamién ye muito común sentir simplament "*Hamar euro*" sin verbo, igual que en aragonés.
 
 ## Si lo ves caro u barato
 

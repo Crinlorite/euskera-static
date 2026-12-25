@@ -33,7 +33,7 @@ exercises:
   - A szomszédom a 75-ösben dolgozik
   - 75 nyugdíjas szomszédom van
   answer: 0
-  explanation: '"75 urteko jubilatua" = egy 75 éves nyugdíjas. Szerkezet: az "X-eko Y" életkort/jellemzőt jelöl + főnév.'
+  explanation: '"75 urteko jubilatua" = egy 75 éves nyugdíjas. Szerkezet: az "X urteko Y" életkort jelöl + főnév.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "A szomszédaim kedvesek = Nire bizilagunak ___ dira."

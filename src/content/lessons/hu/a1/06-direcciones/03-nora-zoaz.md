@@ -33,7 +33,8 @@ exercises:
   prompt: Madridba megyek = Madril___ noa.
   answers:
   - era
-  explanation: 'Mássalhangzó után a toldalék elé -e- kerül: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Mássalhangzó után a toldalék elé -e- kerül: "Madril" → "Madrilera". Helyneveknél a "Madrila" is helyes.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Mit jelent az, hogy "Eskolara doa"?
@@ -159,7 +160,7 @@ Ha arra kérdezel rá, **miért** mész valahova (milyen céllal), a **Zertara z
 | *Zertara goaz mendira?* | *Ibiltzera.* — Sétálni. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Úszni. |
 
-> **Minta:** *(az ige töve: a particípium -i, -tu vagy -du nélkül) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Lényegében a magyar célhatározói főnévi igenév ("megyek vásárolni").
+> **Minta:** *(az ige töve: a particípium -i, -tu, -du vagy -n nélkül) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Lényegében a magyar célhatározói főnévi igenév ("megyek vásárolni").
 
 ## Mini-beszélgetés
 

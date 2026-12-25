@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "每周一次" }
 ---
 
-在这一课中，你将学习谈论**etxeko lanak**（家务活）的基本动词。在巴斯克语中，动词通常以**分词**形式（`-tu`、`-i`、`-n`）出现，也就是“词典”形式：*garbitu*、*prestatu*、*jaso*……
+在这一课中，你将学习谈论**etxeko lanak**（家务活）的基本动词。在巴斯克语中，动词通常以**分词**形式（`-tu`、`-i`、`-n`、`-o`…）出现，也就是“词典”形式：*garbitu*、*prestatu*、*jaso*……
 
 ## 核心动词
 
@@ -134,6 +134,6 @@ exercises:
 
 - **Nork garbitzen ditu ontziak?** — 谁洗碗？
 - **Nor arduratzen da arropaz?** — 谁负责衣服的事？
-- **Zuri gustatzen zaizu sukaldatzea?** — 你喜欢做饭吗？
+- **Zuri gustatzen zaizu kozinatzea?** — 你喜欢做饭吗？
 
 > **文化小贴士：** 关于家务分工的调查是巴斯克语学校（euskaltegi）教材中的一个经典话题——这是有原因的。这些词汇在与朋友和家人的真实对话中非常有用。

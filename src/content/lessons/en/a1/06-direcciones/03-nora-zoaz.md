@@ -33,7 +33,8 @@ exercises:
   prompt: I'm going to Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'After a consonant, the suffix adds an -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'After a consonant, the suffix adds an -e-: "Madril" → "Madrilera". With place names, "Madrila" is also correct.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: What does "Eskolara doa" mean?
@@ -159,7 +160,7 @@ To ask **what** you are going for (with what purpose), you use **Zertara zoaz?**
 | *Zertara goaz mendira?* | *Ibiltzera.* — To walk. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — To swim. |
 
-> **Pattern:** *(verb root: the participle without -i, -tu or -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. It's basically the "to + infinitive" in English.
+> **Pattern:** *(verb root: the participle without -i, -tu, -du or -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. It's basically the "to + infinitive" in English.
 
 ## Mini-conversation
 

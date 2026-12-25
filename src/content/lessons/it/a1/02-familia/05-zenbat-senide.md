@@ -19,6 +19,7 @@ exercises:
   prompt: Ho due fratelli = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "io ho (più persone/cose)" — forma di "ukan" (avere) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

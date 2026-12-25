@@ -53,6 +53,7 @@ exercises:
   prompt: Mam dwa łóżka w domu = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "ja mam (kilka rzeczy)" — czasownik "ukan" z dopełnieniem w liczbie mnogiej.'
 - id: ex-09-02-fc
   type: flashcards

@@ -37,12 +37,14 @@ exercises:
   prompt: 我有长发 = Ile luzea ___。
   answers:
   - dut
+  - daukat
   explanation: 对于“头发”（单数），“ukan”的形式是 *dut*。
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: 他/她有绿色的眼睛 = Begi berdeak ___。
   answers:
   - ditu
+  - dauzka
   explanation: 眼睛是复数 → 第三人称 = *ditu*。
 - id: ex-ileg-fc
   type: flashcards

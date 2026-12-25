@@ -19,6 +19,7 @@ exercises:
   prompt: Ich habe zwei Brüder = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "ich habe (mehrere)" — Form von "ukan" (haben) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

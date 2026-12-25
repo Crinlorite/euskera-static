@@ -37,12 +37,14 @@ exercises:
   prompt: لدي شعر طويل = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: لكلمة "ile" (شعر، مفرد)، صيغة الفعل "ukan" هي *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: لديه عيون خضراء = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: العيون في صيغة الجمع → ضمير الغائب = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

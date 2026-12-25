@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "una vegada por semana" }
 ---
 
-En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** (fainas de casa). En basco, os verbos gosan dar-se en forma de **participio** (`-tu`, `-i`, `-n`), que ye a forma "de diccionario": *garbitu*, *prestatu*, *jaso*…
+En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** (fainas de casa). En basco, os verbos gosan dar-se en forma de **participio** (`-tu`, `-i`, `-n`, `-o`…), que ye a forma "de diccionario": *garbitu*, *prestatu*, *jaso*…
 
 ## Verbos clau
 
@@ -134,6 +134,6 @@ Pa decir cada cuan fas una faina:
 
 - **Nork garbitzen ditu ontziak?** — Qui frega os platos?
 - **Nor arduratzen da arropaz?** — Qui s'encarga d'a ropa?
-- **Zuri gustatzen zaizu sukaldatzea?** — T'agrada cocinar?
+- **Zuri gustatzen zaizu kozinatzea?** — T'agrada cocinar?
 
 > **Nota cultural:** as enquestas sobre o reparto de fainas en a casa son un clasico en os manuals d'*euskaltegi* — y por una razón. Ye vocabulario muit útil pa conversacions reals con amigos y familia.

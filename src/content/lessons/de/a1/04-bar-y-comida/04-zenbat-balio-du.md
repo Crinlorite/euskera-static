@@ -161,7 +161,7 @@ Hier kommt die Überraschung im Baskischen. Die Zehner werden **in 20er-Gruppen*
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Beachte, dass **euro** kein `-a` angehängt bekommt, wenn eine Zahl davorsteht (genauso wie bei *bi anaia*, „zwei Brüder“). Genaue Centbeträge werden wie im Deutschen angegeben: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Beachte, dass **euro** kein `-a` angehängt bekommt, wenn eine Zahl davorsteht (genauso wie bei *bi lagun*, „zwei Freunde“). Genaue Centbeträge werden wie im Deutschen angegeben: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Mehrere Artikel kaufen
 
@@ -193,6 +193,6 @@ Wenn du mehr als einen Artikel bestellst, denk daran, **ditut** oder **ditugu** 
 >
 > Hier, bitte. Fünf Euro.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Vielen Dank, und hier ist Ihr Wechselgeld.

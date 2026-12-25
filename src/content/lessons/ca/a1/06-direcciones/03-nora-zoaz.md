@@ -33,7 +33,8 @@ exercises:
   prompt: Vaig a Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Rere consonant, el sufix intercala -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Rere consonant, el sufix intercala -e-: "Madril" → "Madrilera". En noms de lloc també val "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Què significa "Eskolara doa"?
@@ -159,7 +160,7 @@ Per preguntar a **què** vas (amb quin objectiu), es fa servir **Zertara zoaz?**
 | *Zertara goaz mendira?* | *Ibiltzera.* — A caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nedar. |
 
-> **Patró:** *(arrel del verb: el participi sense -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. És bàsicament l'"a + infinitiu" del català.
+> **Patró:** *(arrel del verb: el participi sense -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. És bàsicament l'"a + infinitiu" del català.
 
 ## Miniconversa
 

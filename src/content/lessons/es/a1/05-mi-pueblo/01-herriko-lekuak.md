@@ -35,7 +35,7 @@ exercises:
   - id: ex-hl-fb1
     type: fill-in-blank
     prompt: 'Voy a sacar dinero, voy al banco = ___ noa.'
-    answers: [Banketxera, banketxera]
+    answers: [Banketxera, banketxera, Bankura, bankura]
     explanation: '"Banketxe" (banco) + sufijo -ra de dirección = banketxera, "al banco".'
   - id: ex-hl-fc
     type: flashcards

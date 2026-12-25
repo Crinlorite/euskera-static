@@ -53,6 +53,7 @@ exercises:
   prompt: Am două paturi în casă = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: „Ditut” = „eu am (mai multe lucruri)” — verbul „ukan” cu complement direct la plural.
 - id: ex-09-02-fc
   type: flashcards

@@ -47,8 +47,8 @@ exercises:
   - id: ex-b1-bi-04-fb2
     type: fill-in-blank
     prompt: 'Completa: "Por un lado..., por otro..." → Alde batetik..., ___...'
-    answers: [bestetik, beste alde batetik]
-    explanation: '*Alde batetik..., bestetik...* es estructura clásica de argumentación equilibrada.'
+    answers: [bestetik, bestalde, beste alde batetik]
+    explanation: '*Alde batetik..., bestetik...* es estructura clásica de argumentación equilibrada. También vale *bestalde*.'
   - id: ex-b1-bi-04-fc
     type: flashcards
     cards:
@@ -169,7 +169,7 @@ A veces hay que refutar sin chocar. Ahí es donde brillan los matizadores:
 
 - *Egia da [X], baina ...*
 - *Ulertzen dut zergatik dioten hori, hala ere ...*
-- *Errespeto osoz, ez nago erabat ados ...*
+- *Errespetu osoz, ez nago erabat ados ...*
 - *Akaso ez da egokiena ...*
 
 ## Ejemplo completo: opinión sobre el transporte público

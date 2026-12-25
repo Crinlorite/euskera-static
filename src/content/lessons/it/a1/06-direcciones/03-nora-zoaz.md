@@ -33,7 +33,8 @@ exercises:
   prompt: Vado a Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Dopo una consonante, il suffisso intercala una -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Dopo una consonante, il suffisso intercala una -e-: "Madril" → "Madrilera". Con i nomi di luogo va bene anche "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Cosa significa "Eskolara doa"?
@@ -159,7 +160,7 @@ Per chiedere **a cosa** vai (con quale obiettivo), si usa **Zertara zoaz?** e si
 | *Zertara goaz mendira?* | *Ibiltzera.* — A camminare. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nuotare. |
 
-> **Schema:** *(radice del verbo: il participio senza -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. È fondamentalmente l'equivalente di "a + infinito" dell'italiano.
+> **Schema:** *(radice del verbo: il participio senza -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. È fondamentalmente l'equivalente di "a + infinito" dell'italiano.
 
 ## Mini-conversazione
 

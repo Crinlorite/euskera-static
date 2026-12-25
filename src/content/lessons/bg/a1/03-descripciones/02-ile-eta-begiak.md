@@ -37,12 +37,14 @@ exercises:
   prompt: Имам дълга коса = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: За "коса" (единствено число) формата на "ukan" е *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Има зелени очи = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Очи в множествено число → 3-то лице = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

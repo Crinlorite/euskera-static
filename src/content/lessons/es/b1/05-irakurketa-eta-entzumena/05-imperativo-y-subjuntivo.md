@@ -14,28 +14,28 @@ exercises:
     prompt: '"Zatoz hona, mesedez!" significa…'
     options: ["¡Tú estás aquí!", "¡Ven aquí, por favor!", "¡Yo vengo aquí!", "¡Aquí es!"]
     answer: 1
-    explanation: '*Zatoz* = imperativo de *etorri* (venir), 2.ª persona singular formal. *Mesedez* = por favor.'
+    explanation: '*Zatoz* = imperativo de *etorri* (venir), 2.ª persona singular (*zu*). *Mesedez* = por favor.'
   - id: ex-b1-ul-05-mc2
     type: multiple-choice
     prompt: '"Har ezazu liburua" significa…'
     options: ["Cogí el libro", "Cogeré el libro", "Coge el libro", "Cogería el libro"]
     answer: 2
-    explanation: '*Har ezazu* = imperativo NOR-NORK con objeto singular: "cógelo (a usted)". *Hartu* (coger) en su forma de mandato cuidado.'
+    explanation: '*Har ezazu* = imperativo NOR-NORK con objeto singular: "cógelo" (a *zu*). *Hartu* (coger) en su forma de mandato cuidado.'
   - id: ex-b1-ul-05-mc3
     type: multiple-choice
-    prompt: '"Espero dut Anboto laster etor dadin" significa…'
+    prompt: '"Nahi dut Anboto laster etor dadin" significa…'
     options:
-      - "Espero que Anboto venga pronto"
+      - "Quiero que Anboto venga pronto"
       - "Anboto ha venido pronto"
       - "Si Anboto viene pronto"
       - "Anboto vendrá pronto"
     answer: 0
-    explanation: '*Etor dadin* = subjuntivo de *etorri* en 3ª persona. La estructura *espero dut + ... dadin* expresa deseo.'
+    explanation: '*Etor dadin* = subjuntivo de *etorri* en 3ª persona. La estructura *nahi dut + ... dadin* expresa deseo. En el habla se dice más *etortzea nahi dut*.'
   - id: ex-b1-ul-05-fb1
     type: fill-in-blank
     prompt: 'Imperativo de "esan" para "tú": ___'
-    answers: [Esan, Esan ezazu]
-    explanation: 'El imperativo más común usa el participio: *esan* (di). Forma cuidada: *esan ezazu*.'
+    answers: [Esan, Esan ezazu, Esazu]
+    explanation: 'El imperativo más común usa el participio: *esan* (di). Forma cuidada: *esan ezazu*. También existe la forma sintética *esazu*.'
   - id: ex-b1-ul-05-fc
     type: flashcards
     cards:
@@ -49,7 +49,7 @@ exercises:
       - { eu: ireki / ireki ezazu, es: abre / ábrelo }
       - { eu: dadin, es: 'que (3ª pers., subjuntivo)' }
       - { eu: nadin, es: que yo (subjuntivo) }
-      - { eu: dadila, es: que sea / esté }
+      - { eu: izan dadila, es: que sea }
       - { eu: -tzeko, es: para que (mandato) }
       - { eu: ez ezazu egin, es: no lo hagas }
       - { eu: ez egin, es: no hagas }
@@ -69,13 +69,13 @@ La forma más corriente del imperativo, sobre todo en habla cotidiana, es **el p
 
 > Equivale a la forma simple de pedido. Funciona casi siempre en registro neutro o entre amigos.
 
-## El imperativo cuidado: formas con auxiliar
+## El imperativo conjugado: formas sintéticas y formas con auxiliar
 
-Cuando quieres dar más cuerpo al mandato (registro escrito, instrucciones, formal), usas **el auxiliar imperativo**:
+Cuando quieres dar más cuerpo al mandato (registro escrito, instrucciones, formal), usas el **imperativo conjugado**: unos pocos verbos tienen forma sintética, de una sola palabra (*zatoz, zoaz, zabiltza, zaude*), y todos admiten la forma con **auxiliar** (*etor zaitez*, *har ezazu*):
 
 ### NOR (intransitivos)
 
-| Verbo | Imperativo cuidado |
+| Verbo | Forma sintética, forma con auxiliar |
 |---|---|
 | etorri | **zatoz**, etor zaitez |
 | joan | **zoaz**, joan zaitez |
@@ -87,7 +87,7 @@ Cuando quieres dar más cuerpo al mandato (registro escrito, instrucciones, form
 
 ### NOR-NORK con objeto singular
 
-> radical + **ezazu** (a "tú" singular formal) / **ezazue** (a "vosotros")
+> radical + **ezazu** (a *zu*, "tú") / **ezazue** (a "vosotros")
 
 | Verbo | + ezazu |
 |---|---|
@@ -96,13 +96,15 @@ Cuando quieres dar más cuerpo al mandato (registro escrito, instrucciones, form
 | ireki | **ireki ezazu** (ábrelo) |
 | itxi | **itxi ezazu** (ciérralo) |
 | esan | **esan ezazu** (dilo) |
-| eman | **eman iezadazu** (dámelo) |
+| eman | **eman ezazu** (dalo) |
+
+> Si hay un «a mí» (dativo), ya no es NOR-NORK sino NOR-NORI-NORK: *eman iezadazu* (dámelo), *esan iezadazu* (dímelo).
 
 > Para coger varios objetos: -**itzazu** en lugar de -**ezazu**: *eros **itzazu*** = "cómpralos".
 
 ## El imperativo negativo
 
-> **Ez** + verbo (forma normal o imperativa)
+> **Ez** + participio (*Ez etorri!*) o **ez** + forma con auxiliar (*Ez zaitez etorri!*). Las formas sintéticas no se pueden negar: no se dice *Ez zatoz!* ni *Ez zoaz!*
 
 - *Ez egin hori!* — ¡No hagas eso!
 - *Ez ezazu zabaldu!* — ¡No lo abras! (cuidado)
@@ -115,16 +117,16 @@ Otra forma muy típica de pedir sin imperativo directo:
 
 > -**tzeko** (infinitivo + ko)
 
-- *Liburua ireki**tzeko** eskatu dit.* — Me ha pedido abrir el libro.
+- *Liburua ireki**tzeko** eskatu dit.* — Me ha pedido que abra el libro.
 - *Hori egi**teko** esan dizu?* — ¿Te ha dicho que hagas eso?
 
-## El subjuntivo: -dadin / -dezan / -dezakezu
+## El subjuntivo: dadin / dezan / dezazun
 
 El subjuntivo (*subjuntiboa*) en euskera es bastante limitado y aparece sobre todo en:
 
 1. Frases de **deseo** o petición indirecta.
-2. Tras verbos como *eskatu, agindu, espero izan, nahi izan*.
-3. Tras conectores como *-tzeko (para que), nahiz eta (aunque)*.
+2. Tras verbos como *eskatu, agindu, nahi izan*.
+3. En oraciones de **finalidad** ("para que"), sobre todo si cambia el sujeto: *Liburu bat ekarri dut oporretan irakur **dezazun*** (he traído un libro para que lo leas en vacaciones). Con el mismo sujeto se usa *-t(z)eko*, sin subjuntivo; *nahiz eta* (aunque) tampoco lo lleva.
 
 ### Conjugación del subjuntivo NOR
 
@@ -150,7 +152,8 @@ El subjuntivo (*subjuntiboa*) en euskera es bastante limitado y aparece sobre to
 
 ### Ejemplos típicos
 
-- *Espero dut **etor dadin**.* — Espero que venga.
+- *Nahi dut **etor dadin**.* — Quiero que venga.
+- Con *espero izan* no se usa el subjuntivo: *Espero dut **etorriko dela**.* — Espero que venga.
 - *Eskatu dizut **erantzun dezazun**.* — Te he pedido que respondas.
 - *Lehenbailehen amaitu **dezagun**.* — Acabémoslo cuanto antes.
 - *Ez nuke nahi hori gerta **dadin**.* — No querría que eso ocurriera.
@@ -189,7 +192,7 @@ En registro formal o cortés, las opciones son varias:
 
 Carteles, instrucciones de uso, normas de uso de un servicio, recetas:
 
-> *Sar ezazu erabiltzaile-izena pasahitzarekin batera. Ez ireki kontua hirugarrenei. Edozein arazo izanez gero, jarri zaitezte gurekin harremanetan.*
+> *Sar ezazu erabiltzaile-izena pasahitzarekin batera. Ez ireki kontua hirugarrenei. Edozein arazo izanez gero, jar zaitez gurekin harremanetan.*
 
 ### En entzumena
 

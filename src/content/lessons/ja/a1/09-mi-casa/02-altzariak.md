@@ -53,6 +53,7 @@ exercises:
   prompt: 「私の家にはベッドが2つあります」= *Bi ohe ___ etxean.*
   answers:
   - ditut
+  - dauzkat
   explanation: '*ditut* = 「私は（複数のものを）持っている」 — 複数目的語をとる動詞*ukan*。'
 - id: ex-09-02-fc
   type: flashcards

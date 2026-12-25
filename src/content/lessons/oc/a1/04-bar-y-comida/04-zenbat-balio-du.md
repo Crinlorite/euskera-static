@@ -161,7 +161,7 @@ Ací ei era suspresa deth basc. Es detzenes se compden **en grops de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fixa-te qu'**euro** non pòrte era `-a` quan va precedit d'un numèro (parier qu'en *bi anaia*, "dus frairs"). Es quantitats exactes en centims se diden atau: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fixa-te qu'**euro** non pòrte era `-a` quan va precedit d'un numèro (parier qu'en *bi lagun*, "dus amics"). Es quantitats exactes en centims se diden atau: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Crompar diuèrsi elements
 
@@ -193,6 +193,6 @@ Quan demandes mès d'un, bremba-te d'usar **ditut** o **ditugu** en lòc de *dut
 >
 > Tè, cinc èuros.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Gràcies, e ací as eth retorn.

@@ -91,6 +91,7 @@ La fórmula básica es **(referencia)-(r)en + posición**. La referencia toma el
 | **parkearen ondoan** | al lado del parque |
 | **kutxaren barruan** | dentro de la caja |
 | **bi mendien artean** | entre los dos montes |
+| **etxetik kanpo** | fuera de la casa (ojo: con *-tik*, no con *-(r)en*) |
 
 Patrón: la referencia va primero, **luego** la posición. Es exactamente al revés que el castellano.
 

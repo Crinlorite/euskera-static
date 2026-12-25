@@ -37,12 +37,14 @@ exercises:
   prompt: J'ai les cheveux longs = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Pour « cheveux » (*ile*, qui est au singulier), la forme de « ukan » est *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Il/Elle a les yeux verts = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: « Yeux » au pluriel → 3ème personne = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

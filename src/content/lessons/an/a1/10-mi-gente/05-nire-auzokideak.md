@@ -33,7 +33,7 @@ exercises:
   - O mío vecín treballa en o 75
   - Tiengo 75 vecins chubilaus
   answer: 0
-  explanation: '"75 urteko jubilatua" = un chubilau de 75 anyos. Estructura: "X-eko Y" indica edat/atributo + substantivo.'
+  explanation: '"75 urteko jubilatua" = un chubilau de 75 anyos. Estructura: "X urteko Y" indica edat + substantivo.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Os míos vecins son simpaticos = Nire bizilagunak ___ dira."

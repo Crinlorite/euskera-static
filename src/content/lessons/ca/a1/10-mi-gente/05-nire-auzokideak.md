@@ -33,7 +33,7 @@ exercises:
   - El meu veí treballa al 75
   - Tinc 75 veïns jubilats
   answer: 0
-  explanation: '"75 urteko jubilatua" = un jubilat de 75 anys. Estructura: "X-eko Y" indica edat/atribut + substantiu.'
+  explanation: '"75 urteko jubilatua" = un jubilat de 75 anys. Estructura: "X urteko Y" indica edat + substantiu.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Els meus veïns són simpàtics = *Nire bizilagunak* ___ *dira*."

@@ -129,6 +129,7 @@ La fórmula bàsica és **(referència)-(r)en + posició**. La referència pren 
 | **parkearen ondoan** | al costat del parc |
 | **kutxaren barruan** | dins de la capsa |
 | **bi mendien artean** | entre les dues muntanyes |
+| **etxetik kanpo** | fora de la casa (compte: amb *-tik*, no amb *-(r)en*) |
 
 Patró: la referència va primer, **després** la posició. És exactament a l'inrevés que en català.
 

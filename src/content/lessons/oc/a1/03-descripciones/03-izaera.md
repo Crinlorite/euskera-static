@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* o *jatorra* servissen entà "simpatica" / "agradable".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Eth ei calhat, mès jo sò parlaire)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = parlaire — eth contrari de *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Es adjectius vien quasi tostemp per parelhes d'opausadi:
 
 | Basc | Aranés | Contrari |
 |---|---|---|
-| *alaia* | alègre | *triste* (triste — mès atencion, açò ei un estat) |
+| *alaia* | alègre | *tristea* (triste; coma estat, sense article: *triste nago*) |
 | *jatorra* | simpatic, agradable | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bon | *txarra* (maishant) |

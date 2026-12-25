@@ -161,7 +161,7 @@ Fii la li jaaxal ci euskera. Fukk yu mag dañu leen di waññ **ci mbooloo yu ñ
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Xoolal **euro** amul `-a` bu lim jiitu ko (ni ci *bi anaia*, "ñaari rakk yu góor"). Lim yu jub ci santiim dees na leen wax noonu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Xoolal **euro** amul `-a` bu lim jiitu ko (ni ci *bi lagun*, "ñaari xarit"). Lim yu jub ci santiim dees na leen wax noonu: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Jënd ay yëf yu bare
 
@@ -193,6 +193,6 @@ Boo laajee lu ëpp benn, fàttalikul **ditut** walla **ditugu** ci palaasu *dut*
 >
 > Jëlal, juróomi euro.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Jërejëf, te xaalis bu des a ngi fii.

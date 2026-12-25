@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe" (bank) + the directional suffix -ra = banketxera, "to the bank".'
 - id: ex-hl-fc
   type: flashcards

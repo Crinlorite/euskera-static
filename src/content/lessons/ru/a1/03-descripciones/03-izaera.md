@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* или *jatorra* подходят для «приятная» / «милая».'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Он молчаливый, а я разговорчивый/болтливый)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = разговорчивый, болтливый — антоним к *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ exercises:
 
 | Баскский | Русский | Антоним |
 |---|---|---|
-| *alaia* | весёлый, радостный | *triste* (грустный — но внимание, это состояние) |
+| *alaia* | весёлый, радостный | *tristea* (грустный; как состояние — без артикля: *triste nago*) |
 | *jatorra* | славный, приятный | — |
 | *atsegina* | любезный, приятный | — |
 | *ona* | хороший | *txarra* (плохой) |

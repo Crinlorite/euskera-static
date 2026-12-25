@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* walla *jatorra* mën nañu ci "ku neex" / "ku yéwén".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Moom noppi la, waaye man ku bare wax laa)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = ku bare wax — mooy lu wuute ak *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Melokaan yi lu bare ñaar ñaar lañu, ku nekk ak lu ko wuute:
 
 | Euskera | Wolof | Lu wuute |
 |---|---|---|
-| *alaia* | bég | *triste* (am naqar — waaye moytu, taxawaay la) |
+| *alaia* | bég | *tristea* (am naqar; bu dee taxawaay, amul artikul: *triste nago*) |
 | *jatorra* | ku neex | — |
 | *atsegina* | ku yéwén | — |
 | *ona* | baax | *txarra* (bon) |

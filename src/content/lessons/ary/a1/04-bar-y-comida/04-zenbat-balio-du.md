@@ -161,7 +161,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> رد البال بلي **euro** ماكتاخدش `-a` ملي كيكون قبلها رقم (بحال *bi anaia*، "جوج خوت"). والسنتيمات كتقولهم بالتفصيل: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> رد البال بلي **euro** ماكتاخدش `-a` ملي كيكون قبلها رقم (بحال *bi lagun*، "جوج صحاب"). والسنتيمات كتقولهم بالتفصيل: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## شرا بزاف ديال الحوايج
 
@@ -193,6 +193,6 @@ exercises:
 >
 > هاك، خمسة أورو.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > شكرا، وها هو الصرف ديالك.

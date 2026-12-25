@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" vien de *ogi* (pan); el sufixu *-degi* significa "llugar onde hai…".'
+  explanation: '"Okindegia" vien de *okin* (panaderu); el sufixu *-degi* significa "llugar onde hai…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Quies mercar *legatza* (merluza). ¿A qué tienda vas?
@@ -102,7 +102,7 @@ Cuando vas facer la compra n'Euskal Herria, cada productu suel tener la so tiend
 
 Munchos nomes de tienda terminen en **-tegi** (o **-degi** tres *n* o *l*, como en *okindegi* y *arrandegi*), un sufixu antiguu que significa "llugar onde hai…":
 
-- *ogi* (pan) → **okindegia** (panadería)
+- *okin* (panaderu) → **okindegia** (panadería)
 - *haragi* (carne) → **harategia** (carnicería)
 - *arrain* (pescáu) → **arrandegia** (pescadería)
 - *gozo* (dulce) → **gozotegia** (pastelería)

@@ -53,6 +53,7 @@ exercises:
   prompt: В дома си имам две легла = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "аз имам (няколко неща)" — глаголът "ukan" с допълнение в множествено число.'
 - id: ex-09-02-fc
   type: flashcards

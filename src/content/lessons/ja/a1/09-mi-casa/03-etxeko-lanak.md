@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "週に1回" }
 ---
 
-このレッスンでは、**etxeko lanak**（家の仕事、家事）について話すための基本的な動詞を学びます。バスク語では、動詞は通常**分詞**（`-tu`、`-i`、`-n`）の形で示されます。これが「辞書形」です。例：*garbitu*、*prestatu*、*jaso*…
+このレッスンでは、**etxeko lanak**（家の仕事、家事）について話すための基本的な動詞を学びます。バスク語では、動詞は通常**分詞**（`-tu`、`-i`、`-n`、`-o`…）の形で示されます。これが「辞書形」です。例：*garbitu*、*prestatu*、*jaso*…
 
 ## 主な動詞
 
@@ -134,6 +134,6 @@ exercises:
 
 - **Nork garbitzen ditu ontziak?** — 誰が皿を洗いますか？
 - **Nor arduratzen da arropaz?** — 誰が洗濯物の担当ですか？
-- **Zuri gustatzen zaizu sukaldatzea?** — 料理は好きですか？
+- **Zuri gustatzen zaizu kozinatzea?** — 料理は好きですか？
 
 > **文化メモ：** 家庭での家事分担に関するアンケートは、バスク語学校（euskaltegi）の教科書で定番のテーマです。それには理由があります。友人や家族との実際の会話で非常に役立つ語彙だからです。

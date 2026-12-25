@@ -53,6 +53,7 @@ exercises:
   prompt: I have two beds in my house = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "I have (several things)" — verb "ukan" with a plural object.'
 - id: ex-09-02-fc
   type: flashcards

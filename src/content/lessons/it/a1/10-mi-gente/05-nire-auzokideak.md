@@ -33,7 +33,7 @@ exercises:
   - Il mio vicino lavora al 75
   - Ho 75 vicini in pensione
   answer: 0
-  explanation: '"75 urteko jubilatua" = un pensionato di 75 anni. Struttura: "X-eko Y" indica età/attributo + sostantivo.'
+  explanation: '"75 urteko jubilatua" = un pensionato di 75 anni. Struttura: "X urteko Y" indica età + sostantivo.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "I miei vicini sono simpatici = Nire bizilagunak ___ dira."

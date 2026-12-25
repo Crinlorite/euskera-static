@@ -19,6 +19,7 @@ exercises:
   prompt: 兄弟が二人います = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: 「Ditut」=「私は（複数のものを）持っている」——「ukan」（持つ）のNOR-NORK形。
 - id: ex-zs-mc1
   type: multiple-choice

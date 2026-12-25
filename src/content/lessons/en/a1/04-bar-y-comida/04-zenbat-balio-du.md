@@ -161,7 +161,7 @@ Here's the surprise in Basque. The tens are counted **in groups of 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Notice that **euro** doesn't take the `-a` when preceded by a number (just like in *bi anaia*, "two brothers"). Exact amounts in cents are stated as follows: *hiru euro eta berrogeita hamar zentimo* (3.50 €).
+> Notice that **euro** doesn't take the `-a` when preceded by a number (just like in *bi lagun*, "two friends"). Exact amounts in cents are stated as follows: *hiru euro eta berrogeita hamar zentimo* (3.50 €).
 
 ## Buying multiple items
 
@@ -193,6 +193,6 @@ When you ask for more than one item, remember to use **ditut** or **ditugu** ins
 >
 > Here you go, five euros.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Thank you, and here's your change.

@@ -33,7 +33,8 @@ exercises:
   prompt: マドリードへ行きます = Madril___ noa.
   answers:
   - era
-  explanation: '子音の後ろでは、接尾辞に -e- が挿入されます: 「Madril」→「Madrilera」。'
+  - a
+  explanation: '子音の後ろでは、接尾辞に -e- が挿入されます: 「Madril」→「Madrilera」。地名では「Madrila」も正しい形です。'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: 「Eskolara doa」の意味は何ですか？
@@ -159,7 +160,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 歩きに。 |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 泳ぎに。 |
 
-> **パターン:** *（動詞の語幹：分詞から -i、-tu、-du を取ったもの）+ -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*。これは基本的に日本語の「〜しに（行く）」に相当します。
+> **パターン:** *（動詞の語幹：分詞から -i、-tu、-du、-n を取ったもの）+ -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*。これは基本的に日本語の「〜しに（行く）」に相当します。
 
 ## ミニ会話
 

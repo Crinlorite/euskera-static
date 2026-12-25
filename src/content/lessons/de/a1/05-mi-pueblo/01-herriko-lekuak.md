@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe" (Bank) + Suffix -ra für die Richtung = banketxera, „zur Bank“.'
 - id: ex-hl-fc
   type: flashcards

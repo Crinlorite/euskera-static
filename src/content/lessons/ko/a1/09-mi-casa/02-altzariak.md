@@ -53,6 +53,7 @@ exercises:
   prompt: 집에 침대가 두 개 있어요 = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = ''나는 (여러 개를) 가지고 있다'' — 복수 목적어를 받는 동사 "ukan"입니다.'
 - id: ex-09-02-fc
   type: flashcards

@@ -33,7 +33,7 @@ exercises:
   - El mio vecín trabaya nel 75
   - Tengo 75 vecinos xubilaos
   answer: 0
-  explanation: '"75 urteko jubilatua" = un xubiláu de 75 años. Estructura: "X-eko Y" indica edá/atributu + sustantivu.'
+  explanation: '"75 urteko jubilatua" = un xubiláu de 75 años. Estructura: "X urteko Y" indica edá + sustantivu.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Los mios vecinos son simpáticos = Nire bizilagunak ___ dira."

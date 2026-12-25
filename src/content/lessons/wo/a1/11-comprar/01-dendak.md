@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" jóge na *ogi* (mburu); sufiks *-degi* maanaam mooy "barab bu am…".'
+  explanation: '"Okindegia" jóge na *okin* (defarkatu mburu); sufiks *-degi* maanaam mooy "barab bu am…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Bëgg nga jënd legatza (merluus). Ban bitik nga jëm?
@@ -102,7 +102,7 @@ Bu nga demee jënd ci Euskal Herria, njaay mu ne dafay am bitikam, rawatina ci d
 
 Tur yu bare ci bitik dañuy jeex ci **-tegi** (walla **-degi** gannaaw *n* walla *l*, ni ci *okindegi* ak *arrandegi*), sufiks (suffixe) bu yàgg, maanaam "barab bu am…":
 
-- *ogi* (mburu) → **okindegia** (bitiku mburu)
+- *okin* (defarkatu mburu) → **okindegia** (bitiku mburu)
 - *haragi* (yàpp) → **harategia** (bitiku yàpp)
 - *arrain* (jën) → **arrandegia** (bitiku jën)
 - *gozo* (neex) → **gozotegia** (bitiku gato)

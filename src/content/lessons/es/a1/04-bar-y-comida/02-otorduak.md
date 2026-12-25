@@ -87,7 +87,7 @@ Cada comida del día tiene su nombre en euskera, y conocerlos te ayudará a habl
 
 ## Hambre y sed
 
-Para decir "tengo hambre" / "tengo sed" en euskera **no se usa el verbo "tener"** (como en castellano o francés), sino el verbo **izan** ("ser"):
+Para decir "tengo hambre" / "tengo sed" en euskera, lo más sencillo es usar el verbo **izan** ("ser"), no "tener" (también oirás *gosea dut*, "tengo hambre"):
 
 - **Gose naiz.** — Tengo hambre. (literal: "soy hambriento/a")
 - **Egarri naiz.** — Tengo sed. (literal: "soy sediento/a")

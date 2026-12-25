@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* sau *jatorra* se folosesc pentru "simpatică" / "drăguță".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (El este tăcut, dar eu sunt vorbăreț)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = vorbăreț — antonimul lui *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Adjectivele vin aproape întotdeauna în perechi de antonime:
 
 | Bască | Română | Antonim |
 |---|---|---|
-| *alaia* | vesel | *triste* (trist — dar atenție, aceasta este o stare) |
+| *alaia* | vesel | *tristea* (trist; ca stare, fără articol: *triste nago*) |
 | *jatorra* | drăguț, simpatic | — |
 | *atsegina* | amabil, plăcut | — |
 | *ona* | bun | *txarra* (rău) |

@@ -37,12 +37,14 @@ exercises:
   prompt: È eth peu long = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Tà "peu" (singular), forma de "ukan" = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: A es uelhs verds = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Uelhs en plurau → 3au persona = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

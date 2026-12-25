@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Care este construită corect pentru a spune "îmi place mult să gătesc"?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + verb în *-tzea*: (asko) gustatzen zait sukalda**tzea**. Ultima confundă NOR-NORI (zait, nu naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: cititul
   - eu: idaztea
     es: scrisul
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: gătitul
   - eu: bidaiatzea
     es: călătoritul
@@ -86,7 +86,7 @@ exercises:
     es: Știu să pictez
   - eu: Dantzatzera noa
     es: Merg la dans
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Gătesc acum
 ---
 
@@ -96,12 +96,12 @@ Ce faci când nu faci nimic? Această lecție este despre **hobby-uri** — și 
 
 De la A1 cunoști *gustatzen zait* cu lucruri (*kafea gustatzen zait*). Pentru a-ți plăcea o **activitate**, verbul devine substantiv:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Română | Bască |
 |---|---|
 | Îmi place să citesc | *Irakurtzea gustatzen zait* |
-| Îmi place mult să gătesc | *Asko gustatzen zait sukaldatzea* |
+| Îmi place mult să gătesc | *Asko gustatzen zait kozinatzea* |
 | Îi place să cânte | *Abestea gustatzen zaio* |
 | Ne place să călătorim | *Bidaiatzea gustatzen zaigu* |
 | Nu-mi place deloc să mă trezesc devreme | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ Tot NOR-NORI pe care îl știi deja (*zait, zaio, zaigu…*) continuă să fie l
 | Citit / scris | *irakurtzea / idaztea* |
 | Ascultat muzică | *musika entzutea* |
 | Cântat / dansat | *abestea / dantzatzea* |
-| Gătit | *sukaldatzea* |
+| Gătit | *kozinatzea* |
 | Făcut fotografii | *argazkiak ateratzea* |
 | Pictat / desenat | *margotzea / marraztea* |
 | Călătorit | *bidaiatzea* |
@@ -129,7 +129,7 @@ Tot NOR-NORI pe care îl știi deja (*zait, zaio, zaigu…*) continuă să fie l
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Care este hobby-ul tău preferat?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Hobby-ul meu preferat este gătitul: în fiecare weekend încerc o rețetă nouă.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Hobby-ul meu preferat este gătitul: în fiecare weekend încerc o rețetă nouă.
 
 ## Trei structuri, trei nuanțe (recapitulare fină)
 
@@ -147,7 +147,7 @@ Tot NOR-NORI pe care îl știi deja (*zait, zaio, zaigu…*) continuă să fie l
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

@@ -33,7 +33,8 @@ exercises:
   prompt: Voi a Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Tres consonante, el sufixu intercala -e-: «Madril» → «Madrilera».'
+  - a
+  explanation: 'Tres consonante, el sufixu intercala -e-: «Madril» → «Madrilera». En nomes de llugar tamién val «Madrila».'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: ¿Qué significa «Eskolara doa»?
@@ -159,7 +160,7 @@ Pa entrugar a **qué** vas (con qué oxetivu), úsase **Zertara zoaz?** y respu�
 | *Zertara goaz mendira?* | *Ibiltzera.* — A andar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nadar. |
 
-> **Patrón:** *(raigañu del verbu: el participiu ensin -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye básicamente'l «a + infinitivu» del asturianu.
+> **Patrón:** *(raigañu del verbu: el participiu ensin -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye básicamente'l «a + infinitivu» del asturianu.
 
 ## Mini-conversación
 

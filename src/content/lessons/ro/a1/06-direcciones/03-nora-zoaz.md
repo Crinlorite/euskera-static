@@ -33,7 +33,8 @@ exercises:
   prompt: Mă duc la Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'După consoană, sufixul intercalează -e-: „Madril” → „Madrilera”.'
+  - a
+  explanation: 'După consoană, sufixul intercalează -e-: „Madril” → „Madrilera”. La numele de locuri este corect și „Madrila”.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Ce înseamnă „Eskolara doa”?
@@ -159,7 +160,7 @@ Pentru a întreba **pentru ce** te duci (cu ce scop), se folosește **Zertara zo
 | *Zertara goaz mendira?* | *Ibiltzera.* — Să ne plimbăm. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Să înoate. |
 
-> **Tipar:** *(rădăcina verbului: participiul fără -i, -tu sau -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Este în esență echivalentul construcției românești „să + verb”.
+> **Tipar:** *(rădăcina verbului: participiul fără -i, -tu, -du sau -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Este în esență echivalentul construcției românești „să + verb”.
 
 ## Mini-conversație
 

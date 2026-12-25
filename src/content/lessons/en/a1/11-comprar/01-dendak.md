@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" comes from *ogi* (bread); the suffix *-degi* means "place where there is…".'
+  explanation: '"Okindegia" comes from *okin* (baker); the suffix *-degi* means "place where there is…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: You want to buy *legatza* (hake). Which shop do you go to?
@@ -102,7 +102,7 @@ When you go shopping in Euskal Herria, each product usually has its own speciali
 
 Many shop names end in **-tegi** (or **-degi** after *n* or *l*, as in *okindegi* and *arrandegi*), an old suffix that means "place where there is…":
 
-- *ogi* (bread) → **okindegia** (bakery)
+- *okin* (baker) → **okindegia** (bakery)
 - *haragi* (meat) → **harategia** (butcher's shop)
 - *arrain* (fish) → **arrandegia** (fishmonger's)
 - *gozo* (sweet) → **gozotegia** (pastry shop)

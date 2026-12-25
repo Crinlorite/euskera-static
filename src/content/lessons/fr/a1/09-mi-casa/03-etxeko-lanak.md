@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "une fois par semaine" }
 ---
 
-Dans cette leçon, tu apprends les verbes de base pour parler des **etxeko lanak** (tâches ménagères). En basque, les verbes sont généralement donnés sous la forme du **participe** (`-tu`, `-i`, `-n`), qui est la forme « du dictionnaire » : *garbitu*, *prestatu*, *jaso*…
+Dans cette leçon, tu apprends les verbes de base pour parler des **etxeko lanak** (tâches ménagères). En basque, les verbes sont généralement donnés sous la forme du **participe** (`-tu`, `-i`, `-n`, `-o`…), qui est la forme « du dictionnaire » : *garbitu*, *prestatu*, *jaso*…
 
 ## Verbes clés
 
@@ -134,6 +134,6 @@ Pour dire à quelle fréquence tu fais une tâche :
 
 - **Nork garbitzen ditu ontziak?** — Qui fait la vaisselle ?
 - **Nor arduratzen da arropaz?** — Qui s'occupe du linge ?
-- **Zuri gustatzen zaizu sukaldatzea?** — Tu aimes cuisiner ?
+- **Zuri gustatzen zaizu kozinatzea?** — Tu aimes cuisiner ?
 
 > **Note culturelle :** les sondages sur la répartition des tâches ménagères sont un classique dans les manuels d'*euskaltegi* — et pour une bonne raison. C'est un vocabulaire très utile pour les conversations de tous les jours avec les amis et la famille.

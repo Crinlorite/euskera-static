@@ -161,7 +161,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Обърни внимание, че **euro** не получава `-a`, когато пред него има число (както при *bi anaia*, "двама братя"). Точните суми в центове се казват така: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Обърни внимание, че **euro** не получава `-a`, когато пред него има число (както при *bi lagun*, "двама приятели"). Точните суми в центове се казват така: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Покупка на няколко неща
 
@@ -193,6 +193,6 @@ exercises:
 >
 > Заповядай, пет евро.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Благодаря, и ето ти рестото.

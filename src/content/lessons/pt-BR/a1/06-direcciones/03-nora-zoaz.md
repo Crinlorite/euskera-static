@@ -33,7 +33,8 @@ exercises:
   prompt: Vou para Madri = Madril___ noa.
   answers:
   - era
-  explanation: 'Após consoante, o sufixo intercala -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Após consoante, o sufixo intercala -e-: "Madril" → "Madrilera". Com nomes de lugar, "Madrila" também está certo.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: O que significa "Eskolara doa"?
@@ -159,7 +160,7 @@ Para perguntar **o que** você vai fazer (com que objetivo), usa-se **Zertara zo
 | *Zertara goaz mendira?* | *Ibiltzera.* — Caminhar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Nadar. |
 
-> **Padrão:** *(raiz do verbo: o particípio sem -i, -tu ou -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "para + infinitivo" do português.
+> **Padrão:** *(raiz do verbo: o particípio sem -i, -tu, -du ou -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "para + infinitivo" do português.
 
 ## Miniconversa
 

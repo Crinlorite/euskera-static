@@ -33,7 +33,7 @@ exercises:
   - Mon voisin travaille au 75
   - J'ai 75 voisins à la retraite
   answer: 0
-  explanation: '"75 urteko jubilatua" = un retraité de 75 ans. Structure : "X-eko Y" indique âge/attribut + nom.'
+  explanation: '"75 urteko jubilatua" = un retraité de 75 ans. Structure : "X urteko Y" indique âge + nom.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Mes voisins sont sympas = Nire bizilagunak ___ dira."

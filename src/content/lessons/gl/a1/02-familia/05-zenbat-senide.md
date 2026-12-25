@@ -19,6 +19,7 @@ exercises:
   prompt: Teño dous irmáns = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "eu teño (varios)" — forma de "ukan" (ter) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

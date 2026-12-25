@@ -117,7 +117,7 @@ Każdy posiłek w ciągu dnia ma swoją nazwę w języku baskijskim, a ich znajo
 
 ## Głód i pragnienie
 
-Aby powiedzieć „jestem głodny/a” / „jestem spragniony/a” po baskijsku, **nie używa się czasownika „mieć”** (jak w hiszpańskim czy francuskim), lecz czasownika **izan** („być”):
+Aby powiedzieć „jestem głodny/a” / „jestem spragniony/a” po baskijsku, najprościej użyć czasownika **izan** („być”), a nie „mieć” (usłyszysz też *gosea dut*, dosłownie „mam głód”):
 
 - **Gose naiz.** — Jestem głodny/a.
 - **Egarri naiz.** — Jestem spragniony/a.

@@ -37,12 +37,14 @@ exercises:
   prompt: Am naa kawar gu gudd = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Ci "kawar" (siŋgileer), mel "ukan" = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Am na bët yu wert = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Bët yi ci plireer → persona 3 = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

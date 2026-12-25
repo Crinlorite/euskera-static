@@ -34,17 +34,17 @@ exercises:
       - "Pasado"
       - "Futuro"
     answer: 1
-    explanation: 'El condicional real con -tzen/-ten marca acción **continua / habitual**: "si estudias mucho" (no una sola vez, sino regularmente).'
+    explanation: 'En la condicional real, -tzen/-ten es la forma de lo que aún no está cumplido. Aquí habla de una acción que dura ("si estudias mucho"), pero la misma forma sirve para un hecho único y futuro: *bihar etortzen bazara* ("si vienes mañana").'
   - id: ex-b1-ir-04-fb1
     type: fill-in-blank
     prompt: '"Si vienes mañana, te lo contaré" → Bihar etortzen ___, kontatuko dizut.'
     answers: [bazara]
-    explanation: '*Ba-* + *zara* (vienes) = *bazara* (si vienes). Soldado en una palabra.'
+    explanation: '*Etortzen zara* (vienes) → *etortzen bazara* (si vienes): *ba-* se suelda al auxiliar, en una sola palabra.'
   - id: ex-b1-ir-04-fb2
     type: fill-in-blank
     prompt: '"Si tengo dinero, lo compraré" → Dirua ___, erosiko dut.'
-    answers: [badut]
-    explanation: '*Ba-* + *dut* (tengo) = *badut* (si tengo). Sin guion intermedio.'
+    answers: [badut, badaukat]
+    explanation: '*Ba-* + *dut* (tengo) = *badut* (si tengo). Sin guion intermedio. También vale *badaukat*.'
   - id: ex-b1-ir-04-fc
     type: flashcards
     cards:
@@ -54,7 +54,7 @@ exercises:
       - { eu: badut, es: si tengo }
       - { eu: badaki, es: si sabe }
       - { eu: -ko duzu / -ko zara, es: harás / serás (futuro) }
-      - { eu: ezean, es: en caso contrario / si no }
+      - { eu: iritsi ezean, es: de no llegar / si no llega }
       - { eu: bestela, es: de lo contrario }
       - { eu: agian, es: quizá }
       - { eu: nahi izanez gero, es: si quieres / si lo deseas }
@@ -96,12 +96,12 @@ El **condicional real** (baldintza erreala) expresa una condición que se consid
 
 ## Aspecto en la condicional
 
-Igual que en otras subordinadas, distingues entre **puntual** (partizipioa) y **habitual / continuo** (-tzen/-ten):
+En la condicional real, el participio y la forma en -tzen/-ten no oponen "una vez" y "habitualmente", sino lo **ya cumplido** (partizipioa) y lo **presente o futuro** (-tzen/-ten):
 
 | Forma | Sentido |
 |---|---|
 | **Etorri bada**, deituko diot. | Si ha venido (ya), le llamaré. |
-| **Etortzen bada**, deituko diot. | Si viene (en general), le llamaré. |
+| **Etortzen bada**, deituko diot. | Si viene (hoy, mañana o cuando sea), le llamaré. |
 | **Etorriko bada**, deituko diot. | Si va a venir, le llamaré. |
 
 ## Mandatos en la principal
@@ -112,14 +112,14 @@ La principal puede ser una orden o sugerencia:
 - *Etxean **bazaude**, **ireki atea**!* — Si estás en casa, ¡abre la puerta!
 - *Garazi **etortzen bada**, **eser dadila**.* — Si viene Garazi, que se siente.
 
-## "Si no" → ezean / bestela
+## "Si no" → bestela / participio + ezean
 
 Para la condición negativa o alternativa:
 
 - *Bestela* (de lo contrario) — abre la frase principal alternativa.
    > *Eros ezazu sarrera lehenbailehen; **bestela**, agortuko dira.*
-- *Ezean* (en caso contrario) — más cuidado, escrito.
-   > *Garaiz iristen bazara, ondo. **Ezean**, ez sartu.*
+- Participio + *ezean* (si no…) — más cuidado, escrito. No va nunca solo: necesita el participio delante.
+   > *Garaiz **iritsi ezean**, ez sartu.* — Si no llegas a tiempo, no entres.
 - *Ez ba-* — "si no…":
    > *Hori egia ez bada, zer esan nahi du?*
 

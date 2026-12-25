@@ -161,7 +161,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> 숫자 뒤에 올 때 **euro**에는 `-a`가 붙지 않는다는 점에 유의하세요(*bi anaia*, '두 형제'에서처럼요). 센트 단위의 정확한 금액은 이렇게 말합니다: *hiru euro eta berrogeita hamar zentimo*(3.50유로).
+> 숫자 뒤에 올 때 **euro**에는 `-a`가 붙지 않는다는 점에 유의하세요(*bi lagun*, '두 친구'에서처럼요). 센트 단위의 정확한 금액은 이렇게 말합니다: *hiru euro eta berrogeita hamar zentimo*(3.50유로).
 
 ## 여러 개 구매하기
 
@@ -193,6 +193,6 @@ exercises:
 >
 > 여기 5유로요.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > 감사합니다, 여기 거스름돈입니다.

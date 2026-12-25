@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "hetente egyszer" }
 ---
 
-Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (házimunkáról) beszélj. Baszkul az igéket általában **particípium** alakban adják meg (`-tu`, `-i`, `-n`), ez a "szótári" alak: *garbitu*, *prestatu*, *jaso*…
+Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (házimunkáról) beszélj. Baszkul az igéket általában **particípium** alakban adják meg (`-tu`, `-i`, `-n`, `-o`…), ez a "szótári" alak: *garbitu*, *prestatu*, *jaso*…
 
 ## Kulcsigék
 
@@ -134,6 +134,6 @@ Ahhoz, hogy elmondd, milyen gyakran végzel egy feladatot:
 
 - **Nork garbitzen ditu ontziak?** — Ki mosogat el?
 - **Nor arduratzen da arropaz?** — Ki foglalkozik a ruhákkal?
-- **Zuri gustatzen zaizu sukaldatzea?** — Szeretsz főzni?
+- **Zuri gustatzen zaizu kozinatzea?** — Szeretsz főzni?
 
 > **Kulturális megjegyzés:** a házimunka elosztásáról szóló felmérések az euskaltegi-tankönyvek klasszikusai — és nem véletlenül. Nagyon hasznos szókincs a barátokkal és a családdal folytatott valódi beszélgetésekhez.

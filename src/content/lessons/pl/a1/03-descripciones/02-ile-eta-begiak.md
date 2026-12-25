@@ -37,12 +37,14 @@ exercises:
   prompt: Mam długie włosy = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Dla „włosów” (liczba pojedyncza), forma od „ukan” to *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: On/ona ma zielone oczy = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Oczy w liczbie mnogiej → 3. osoba = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

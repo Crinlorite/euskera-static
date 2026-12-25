@@ -24,12 +24,12 @@ exercises:
   - id: ex-ileg-fb1
     type: fill-in-blank
     prompt: 'Tengo el pelo largo = Ile luzea ___.'
-    answers: [dut]
+    answers: [dut, daukat]
     explanation: 'Para "pelo" (singular), forma de "ukan" = *dut*.'
   - id: ex-ileg-fb2
     type: fill-in-blank
     prompt: 'Tiene los ojos verdes = Begi berdeak ___.'
-    answers: [ditu]
+    answers: [ditu, dauzka]
     explanation: 'Ojos en plural → 3ª persona = *ditu*.'
   - id: ex-ileg-fc
     type: flashcards

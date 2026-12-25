@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: أي جملة هي الصحيحة لقول "أعشق الطبخ"؟
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + فعل ينتهي بـ *-tzea*: (asko) gustatzen zait sukalda**tzea**. الجملة الأخيرة تخلط بين NOR-NORI (*zait*، وليس *naiz*).'
@@ -51,7 +51,7 @@ exercises:
     es: القراءة
   - eu: idaztea
     es: الكتابة
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: الطبخ
   - eu: bidaiatzea
     es: السفر
@@ -86,7 +86,7 @@ exercises:
     es: أعرف الرسم بالألوان
   - eu: Dantzatzera noa
     es: أنا ذاهب للرقص
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: أنا أطبخ الآن
 ---
 
@@ -96,12 +96,12 @@ exercises:
 
 من المستوى A1، أنت تعرف *gustatzen zait* مع الأشياء (*kafea gustatzen zait*). لكي يعجبك **نشاط** ما، يتحول الفعل إلى اسم:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | العربية | الباسكية |
 |---|---|
 | أحب القراءة | *Irakurtzea gustatzen zait* |
-| أعشق الطبخ | *Asko gustatzen zait sukaldatzea* |
+| أعشق الطبخ | *Asko gustatzen zait kozinatzea* |
 | يحب/تحب الغناء | *Abestea gustatzen zaio* |
 | نحب السفر | *Bidaiatzea gustatzen zaigu* |
 | لا أحب الاستيقاظ باكرًا على الإطلاق | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ exercises:
 | القراءة / الكتابة | *irakurtzea / idaztea* |
 | الاستماع إلى الموسيقى | *musika entzutea* |
 | الغناء / الرقص | *abestea / dantzatzea* |
-| الطبخ | *sukaldatzea* |
+| الطبخ | *kozinatzea* |
 | التقاط الصور | *argazkiak ateratzea* |
 | الرسم بالألوان / الرسم | *margotzea / marraztea* |
 | السفر | *bidaiatzea* |
@@ -129,7 +129,7 @@ exercises:
 >
 > ***Zein da zure zaletasunik gogokoena**?* — ما هي هوايتك المفضلة؟
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — هوايتي المفضلة هي الطبخ: في نهاية كل أسبوع أجرب وصفة جديدة.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — هوايتي المفضلة هي الطبخ: في نهاية كل أسبوع أجرب وصفة جديدة.
 
 ## ثلاثة تراكيب، ثلاثة فروق دقيقة (مراجعة دقيقة)
 
@@ -147,7 +147,7 @@ exercises:
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

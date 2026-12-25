@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe" (bank) + az irányt jelölő -ra toldalék = banketxera, "a bankba".'
 - id: ex-hl-fc
   type: flashcards

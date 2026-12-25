@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* o *jatorra* si usano per "simpatica" / "carina".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Lui è silenzioso, ma io sono un chiacchierone)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = chiacchierone — l''opposto di *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Gli aggettivi si presentano quasi sempre in coppie di opposti:
 
 | Basco | Italiano | Contrario |
 |---|---|---|
-| *alaia* | allegro | *triste* (triste — ma attenzione, questo è uno stato) |
+| *alaia* | allegro | *tristea* (triste; come stato, senza articolo: *triste nago*) |
 | *jatorra* | carino, simpatico | — |
 | *atsegina* | amabile, gradevole | — |
 | *ona* | buono | *txarra* (cattivo) |

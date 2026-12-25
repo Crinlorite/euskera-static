@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: Az "Okindegia" az *ogi* (kenyér) szóból jön; a *-degi* toldalék jelentése "hely, ahol … van".
+  explanation: Az "Okindegia" az *okin* (pék) szóból jön; a *-degi* toldalék jelentése "hely, ahol … van".
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Legatzát (hekket) szeretnél venni. Melyik boltba mész?
@@ -102,7 +102,7 @@ Ha Euskal Herriában bevásárolni mész, minden terméknek általában megvan a
 
 Sok bolt neve **-tegi** végződésű (vagy **-degi** *n* vagy *l* után, mint az *okindegi* és az *arrandegi*); ez egy régi toldalék, jelentése "hely, ahol … van":
 
-- *ogi* (kenyér) → **okindegia** (pékség)
+- *okin* (pék) → **okindegia** (pékség)
 - *haragi* (hús) → **harategia** (hentesüzlet)
 - *arrain* (hal) → **arrandegia** (halbolt)
 - *gozo* (édes) → **gozotegia** (cukrászda)

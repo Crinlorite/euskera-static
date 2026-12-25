@@ -33,7 +33,7 @@ exercises:
   - Vecinul meu lucrează la 75
   - Am 75 de vecini pensionari
   answer: 0
-  explanation: '"75 urteko jubilatua" = un pensionar de 75 de ani. Structura: "X-eko Y" indică vârstă/atribut + substantiv.'
+  explanation: '"75 urteko jubilatua" = un pensionar de 75 de ani. Structura: "X urteko Y" indică vârstă + substantiv.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Vecinii mei sunt simpatici = Nire bizilagunak ___ dira."

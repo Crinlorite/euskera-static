@@ -33,7 +33,8 @@ exercises:
   prompt: Vou a Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Tras consoante, o sufixo intercala -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Tras consoante, o sufixo intercala -e-: "Madril" → "Madrilera". En nomes de lugar tamén vale "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Que significa "Eskolara doa"?
@@ -159,7 +160,7 @@ Para preguntar **a que** vas (con que obxectivo), úsase **Zertara zoaz?** e res
 | *Zertara goaz mendira?* | *Ibiltzera.* — A andar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nadar. |
 
-> **Patrón:** *(raíz do verbo: o participio sen -i, -tu ou -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "a + infinitivo" do galego.
+> **Patrón:** *(raíz do verbo: o participio sen -i, -tu, -du ou -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. É basicamente o "a + infinitivo" do galego.
 
 ## Mini-conversa
 

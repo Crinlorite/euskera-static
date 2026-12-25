@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"Kilo bi 5 euro la\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Ci njëg \"X euro\" dees na jëfandikoo inesif bu amul artikul, ndax am na lim ci kanam: *eurotan* (\"ci euro\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "Ci njëg \"X euro\" dees na jëfandikoo inesif: *eurotan* walla *euroan*. Ñaar yépp jub nañu."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Am na ñaari tëral yu bari:
 - **Kiloa X eurotan dago** — Kilo bi X euro la.
    - *Kiloa hamar eurotan dago.* → Kilo bi 10 euro la.
 
-> *Eurotan* mooy "ci euro" (inesif (inessif) bu amul artikul, ndax lim bu jiitu). Ci wax bu bés, dees na itam dégg "*Hamar euro*" rekk, te jëf amul, ni ci wolof "fukki euro" rekk.
+> *Eurotan* mooy "ci euro" (inesif (inessif)); dees na wax itam *euroan*: *Kiloa hamar euroan dago*. Ci wax bu bés, dees na itam dégg "*Hamar euro*" rekk, te jëf amul, ni ci wolof "fukki euro" rekk.
 
 ## Bu seer walla bu tuuti njëg
 

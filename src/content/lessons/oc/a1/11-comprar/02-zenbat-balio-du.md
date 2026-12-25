@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"Eth quilò ei a 5 èuros\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Entàs prètzi \"a X èuros\" s'emplegue er inesiu sense article, pr'amor que pòrte un nombre dauant: *eurotan* (\"en èuros\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "Entàs prètzi \"a X èuros\" s'emplegue er inesiu: *eurotan* o *euroan*. Es dues formes valen."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ I a dues estructures frequentes:
 - **Kiloa X eurotan dago** — Eth quilò ei a X èuros.
    - *Kiloa hamar eurotan dago.* → Eth quilò ei a 10 èuros.
 
-> *Eurotan* ei "en èuros" (inesiu sense article, peth nombre que pòrte dauant). Ena parla de cada dia tanben ei fòrça comun sentir simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
+> *Eurotan* ei "en èuros" (inesiu); tanben se ditz *euroan*: *Kiloa hamar euroan dago*. Ena parla de cada dia tanben ei fòrça comun sentir simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
 
 ## Se te semble car o bon mercat
 

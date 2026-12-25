@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" kommt von *ogi* (Brot); das Suffix *-degi* bedeutet „Ort, an dem es ... gibt“.'
+  explanation: '"Okindegia" kommt von *okin* (Bäcker); das Suffix *-degi* bedeutet „Ort, an dem es ... gibt“.'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Du möchtest legatza (Seehecht) kaufen. In welches Geschäft gehst du?
@@ -102,7 +102,7 @@ Wenn du im Baskenland einkaufen gehst, hat jedes Produkt oft sein eigenes Fachge
 
 Viele Geschäftsnamen enden auf **-tegi** (oder **-degi** nach *n* oder *l*, wie in *okindegi* und *arrandegi*), ein altes Suffix, das „Ort, an dem es ... gibt“ bedeutet:
 
-- *ogi* (Brot) → **okindegia** (Bäckerei)
+- *okin* (Bäcker) → **okindegia** (Bäckerei)
 - *haragi* (Fleisch) → **harategia** (Metzgerei)
 - *arrain* (Fisch) → **arrandegia** (Fischgeschäft)
 - *gozo* (süß) → **gozotegia** (Konditorei)

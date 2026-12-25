@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"Килограмът е по 5 евро\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "За цени \"по X евро\" се използва инесивът без член, защото отпред има число: *eurotan* (\"в евро\")."
+  answers: ["eurotan", "euroan"]
+  explanation: "За цени \"по X евро\" се използва инесивът: *eurotan* или *euroan*. И двете форми са правилни."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — Килограмът е по X евро.
    - *Kiloa hamar eurotan dago.* → Килограмът е по 10 евро.
 
-> *Eurotan* е "в евро" (инесив без член, защото отпред има число). В ежедневната реч е много често да се каже просто "*Hamar euro*" без глагол, както и на български.
+> *Eurotan* е "в евро" (инесив); казва се и *euroan*: *Kiloa hamar euroan dago*. В ежедневната реч е много често да се каже просто "*Hamar euro*" без глагол, както и на български.
 
 ## Ако ти се струва скъпо или евтино
 

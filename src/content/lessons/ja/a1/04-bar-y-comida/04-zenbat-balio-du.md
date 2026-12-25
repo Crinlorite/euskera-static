@@ -161,7 +161,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> 数字の後に続く場合、**euro** には `-a` が付かないことに注意してください（*bi anaia*「2人の兄弟」と同じです）。セント単位の正確な金額は次のように言います：*hiru euro eta berrogeita hamar zentimo*（3.50€）。
+> 数字の後に続く場合、**euro** には `-a` が付かないことに注意してください（*bi lagun*「2人の友達」と同じです）。セント単位の正確な金額は次のように言います：*hiru euro eta berrogeita hamar zentimo*（3.50€）。
 
 ## 複数のものを買う
 
@@ -193,6 +193,6 @@ exercises:
 >
 > はい、5ユーロ。
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > ありがとうございます。はい、お釣りです。

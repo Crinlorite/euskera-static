@@ -33,7 +33,8 @@ exercises:
   prompt: Ich fahre nach Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Nach einem Konsonanten wird das Suffix mit -e- erweitert: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Nach einem Konsonanten wird das Suffix mit -e- erweitert: "Madril" → "Madrilera". Bei Ortsnamen ist auch „Madrila“ richtig.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Was bedeutet "Eskolara doa"?
@@ -159,7 +160,7 @@ Um zu fragen, **wozu** du gehst (mit welchem Ziel), verwendet man **Zertara zoaz
 | *Zertara goaz mendira?* | *Ibiltzera.* — Um zu wandern. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Um zu schwimmen. |
 
-> **Muster:** *(Verbstamm: das Partizip ohne -i, -tu oder -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Dies entspricht im Grunde dem deutschen „um zu + Infinitiv“.
+> **Muster:** *(Verbstamm: das Partizip ohne -i, -tu, -du oder -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Dies entspricht im Grunde dem deutschen „um zu + Infinitiv“.
 
 ## Mini-Konversation
 

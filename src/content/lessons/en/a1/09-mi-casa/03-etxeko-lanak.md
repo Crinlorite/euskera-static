@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "once a week" }
 ---
 
-In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (household chores). In Basque, verbs are usually given in the **participle** form (`-tu`, `-i`, `-n`), which is the "dictionary" form: *garbitu*, *prestatu*, *jaso*…
+In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (household chores). In Basque, verbs are usually given in the **participle** form (`-tu`, `-i`, `-n`, `-o`…), which is the "dictionary" form: *garbitu*, *prestatu*, *jaso*…
 
 ## Key verbs
 
@@ -134,6 +134,6 @@ To say how often you do a chore:
 
 - **Nork garbitzen ditu ontziak?** — Who does the dishes?
 - **Nor arduratzen da arropaz?** — Who is in charge of the laundry?
-- **Zuri gustatzen zaizu sukaldatzea?** — Do you like to cook?
+- **Zuri gustatzen zaizu kozinatzea?** — Do you like to cook?
 
 > **Cultural note:** Surveys about the division of household chores are a classic in *euskaltegi* textbooks — and for a reason. It's very useful vocabulary for real conversations with friends and family.

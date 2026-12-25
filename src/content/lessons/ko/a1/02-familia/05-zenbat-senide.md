@@ -19,6 +19,7 @@ exercises:
   prompt: 저는 남자 형제가 두 명 있어요 = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "나는 (여럿을) 가지고 있다" — "ukan"(가지다)의 NOR-NORK 형태.'
 - id: ex-zs-mc1
   type: multiple-choice

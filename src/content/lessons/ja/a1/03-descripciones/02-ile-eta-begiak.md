@@ -37,12 +37,14 @@ exercises:
   prompt: 私は長い髪をしています = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: 「髪」（単数）には、「ukan」の形は *dut* です。
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: 彼は緑の目をしています = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: 目は複数形 → 3人称 = *ditu*。
 - id: ex-ileg-fc
   type: flashcards

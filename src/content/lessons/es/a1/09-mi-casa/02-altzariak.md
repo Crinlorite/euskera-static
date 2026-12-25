@@ -34,7 +34,7 @@ exercises:
   - id: ex-09-02-fb1
     type: fill-in-blank
     prompt: 'Tengo dos camas en mi casa = Bi ohe ___ etxean.'
-    answers: [ditut]
+    answers: [ditut, dauzkat]
     explanation: '"Ditut" = "yo tengo (varias cosas)" — verbo "ukan" con objeto plural.'
   - id: ex-09-02-fc
     type: flashcards

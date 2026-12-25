@@ -117,7 +117,7 @@ Cada comida do día ten o seu nome en éuscaro, e coñecelos axudarache a falar 
 
 ## Fame e sede
 
-Para dicir "teño fame" / "teño sede" en éuscaro **non se usa o verbo "ter"** (como en galego ou francés), senón o verbo **izan** ("ser"):
+Para dicir "teño fame" / "teño sede" en éuscaro, o máis sinxelo é usar o verbo **izan** ("ser"), non "ter" (tamén oirás *gosea dut*, "teño fame"):
 
 - **Gose naiz.** — Teño fame. (literal: "son famento/a")
 - **Egarri naiz.** — Teño sede. (literal: "son sedento/a")

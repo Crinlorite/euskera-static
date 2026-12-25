@@ -33,7 +33,7 @@ exercises:
   - Sama dëkkandoo moo ngi liggéey ci 75
   - Am naa 75 dëkkandoo yu retreet
   answer: 0
-  explanation: '"75 urteko jubilatua" = retreet bu am 75 at. Tëral: "X-eko Y" dafay wone at/melokaan + tur.'
+  explanation: '"75 urteko jubilatua" = retreet bu am 75 at. Tëral: "X urteko Y" dafay wone at + tur.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Sama dëkkandoo yi neex nañu deret = Nire bizilagunak ___ dira."

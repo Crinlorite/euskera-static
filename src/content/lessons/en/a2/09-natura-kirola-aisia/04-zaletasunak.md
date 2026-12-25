@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Which one is correctly constructed to say "I love to cook"?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + verb in *-tzea*: (asko) gustatzen zait sukalda**tzea**. The last one confuses the NOR-NORI (zait, not naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: (the act of) reading
   - eu: idaztea
     es: (the act of) writing
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: (the act of) cooking
   - eu: bidaiatzea
     es: (the act of) traveling
@@ -86,7 +86,7 @@ exercises:
     es: I know how to paint
   - eu: Dantzatzera noa
     es: I'm going dancing
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: I'm cooking
 ---
 
@@ -96,12 +96,12 @@ What do you do when you're not doing anything? This lesson is about **hobbies** 
 
 From A1 you know *gustatzen zait* with things (*kafea gustatzen zait*). To like an **activity**, the verb becomes a noun:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | English | Basque |
 |---|---|
 | I like to read | *Irakurtzea gustatzen zait* |
-| I love to cook | *Asko gustatzen zait sukaldatzea* |
+| I love to cook | *Asko gustatzen zait kozinatzea* |
 | He/She likes to sing | *Abestea gustatzen zaio* |
 | We like to travel | *Bidaiatzea gustatzen zaigu* |
 | I don't like getting up early at all | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ The whole NOR-NORI you already know (*zait, zaio, zaigu…*) is still in charge;
 | Reading / writing | *irakurtzea / idaztea* |
 | Listening to music | *musika entzutea* |
 | Singing / dancing | *abestea / dantzatzea* |
-| Cooking | *sukaldatzea* |
+| Cooking | *kozinatzea* |
 | Taking photos | *argazkiak ateratzea* |
 | Painting / drawing | *margotzea / marraztea* |
 | Traveling | *bidaiatzea* |
@@ -129,7 +129,7 @@ The whole NOR-NORI you already know (*zait, zaio, zaigu…*) is still in charge;
 >
 > ***Zein da zure zaletasunik gogokoena**?* — What is your favorite hobby?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — My favorite hobby is cooking: every weekend I try a new recipe.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — My favorite hobby is cooking: every weekend I try a new recipe.
 
 ## Three structures, three nuances (fine-tuning)
 
@@ -147,7 +147,7 @@ The whole NOR-NORI you already know (*zait, zaio, zaigu…*) is still in charge;
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: 哪个句子的结构是正确的，可以用来表达“我超爱做饭”？
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + 动词的*-tzea*形式：(asko) gustatzen zait sukalda**tzea**。最后一个选项混淆了NOR-NORI变位（应该是zait，而不是naiz）。'
@@ -51,7 +51,7 @@ exercises:
     es: 阅读
   - eu: idaztea
     es: 写作
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: 做饭
   - eu: bidaiatzea
     es: 旅行
@@ -86,7 +86,7 @@ exercises:
     es: 我会画画
   - eu: Dantzatzera noa
     es: 我去跳舞
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: 我正在做饭
 ---
 
@@ -96,12 +96,12 @@ exercises:
 
 在A1级别，你学过用*gustatzen zait*来谈论事物 (*kafea gustatzen zait*)。要表示你喜欢某个**活动**，需要将动词名词化：
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | 中文 | 巴斯克语 |
 |---|---|
 | 我喜欢阅读 | *Irakurtzea gustatzen zait* |
-| 我超爱做饭 | *Asko gustatzen zait sukaldatzea* |
+| 我超爱做饭 | *Asko gustatzen zait kozinatzea* |
 | 他/她喜欢唱歌 | *Abestea gustatzen zaio* |
 | 我们喜欢旅行 | *Bidaiatzea gustatzen zaigu* |
 | 我一点也不喜欢早起 | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ exercises:
 | 阅读 / 写作 | *irakurtzea / idaztea* |
 | 听音乐 | *musika entzutea* |
 | 唱歌 / 跳舞 | *abestea / dantzatzea* |
-| 做饭 | *sukaldatzea* |
+| 做饭 | *kozinatzea* |
 | 拍照 | *argazkiak ateratzea* |
 | 绘画 / 素描 | *margotzea / marraztea* |
 | 旅行 | *bidaiatzea* |
@@ -129,7 +129,7 @@ exercises:
 >
 > ***Zein da zure zaletasunik gogokoena**?* — 你最喜欢的爱好是什么？
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — 我最喜欢的爱好是做饭：每个周末我都会尝试一道新菜。
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — 我最喜欢的爱好是做饭：每个周末我都会尝试一道新菜。
 
 ## 三种结构，三种细微差别（精细复习）
 
@@ -147,7 +147,7 @@ exercises:
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

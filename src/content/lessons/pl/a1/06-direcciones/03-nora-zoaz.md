@@ -33,7 +33,8 @@ exercises:
   prompt: Jadę do Madrytu = Madril___ noa.
   answers:
   - era
-  explanation: 'Po spółgłosce sufiks wstawia -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Po spółgłosce sufiks wstawia -e-: "Madril" → "Madrilera". Przy nazwach miejsc poprawna jest też forma "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Co znaczy "Eskolara doa"?
@@ -159,7 +160,7 @@ Aby zapytać, **po co** gdzieś idziesz (w jakim celu), używa się **Zertara zo
 | *Zertara goaz mendira?* | *Ibiltzera.* — Na spacer. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Popływać. |
 
-> **Schemat:** *(rdzeń czasownika: imiesłów bez -i, -tu lub -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. To w zasadzie odpowiednik polskiego bezokolicznika określającego cel, np. "idę *pływać*".
+> **Schemat:** *(rdzeń czasownika: imiesłów bez -i, -tu, -du lub -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. To w zasadzie odpowiednik polskiego bezokolicznika określającego cel, np. "idę *pływać*".
 
 ## Mini-rozmowa
 

@@ -24,11 +24,11 @@ exercises:
     prompt: '¿Por qué se usa -nik y no -la en "Ez dut uste etorriko denik"?'
     options:
       - "Porque el verbo es transitivo"
-      - "Porque la principal es negativa o de duda"
+      - "Porque la principal es negativa"
       - "Porque el sujeto es plural"
       - "Porque el tiempo es futuro"
     answer: 1
-    explanation: 'En oraciones principales **negativas** o que expresan **duda** se prefiere -(e)**nik** en lugar de -(e)**la**. *Ez dut uste etorriko de**nik*** = no creo que venga.'
+    explanation: 'Cuando la oración principal es **negativa** se prefiere -(e)**nik** en lugar de -(e)**la**. *Ez dut uste etorriko de**nik*** = no creo que venga.'
   - id: ex-b1-pk-04-mc3
     type: multiple-choice
     prompt: 'Transforma: "Ainara: «Asko gustatzen zait»." en estilo indirecto.'
@@ -42,8 +42,8 @@ exercises:
   - id: ex-b1-pk-04-fb1
     type: fill-in-blank
     prompt: 'Completa: "Pienso que tienes razón" → Uste dut arrazoia ___.'
-    answers: [duzula]
-    explanation: '*Duzu* (tienes) + -**la** → *duzu**la***. Toda la completiva: *arrazoia duzula*.'
+    answers: [duzula, daukazula]
+    explanation: '*Duzu* (tienes) + -**la** → *duzu**la***. Toda la completiva: *arrazoia duzula*. También vale *arrazoia daukazula*.'
   - id: ex-b1-pk-04-fb2
     type: fill-in-blank
     prompt: 'No creo que llueva mañana → Ez dut uste bihar euria egingo ___.'
@@ -53,7 +53,7 @@ exercises:
     type: flashcards
     cards:
       - { eu: -(e)la, es: que (completiva afirmativa) }
-      - { eu: -(e)nik, es: que (completiva negativa/dubitativa) }
+      - { eu: -(e)nik, es: que (tras principal negativa) }
       - { eu: uste dut, es: creo / pienso }
       - { eu: ez dut uste, es: no creo }
       - { eu: badakit, es: ya sé / sé }
@@ -66,7 +66,7 @@ exercises:
       - { eu: ea -(e)n, es: si (interrogativa indirecta) }
 ---
 
-Las **oraciones completivas** son las que funcionan como objeto de un verbo de pensamiento, comunicación o percepción: *creo que…, dice que…, sé que…*. En euskera tienes dos sufijos para construirlas: **-(e)la** (afirmativas) y **-(e)nik** (negativas/dubitativas).
+Las **oraciones completivas** son las que funcionan como objeto de un verbo de pensamiento, comunicación o percepción: *creo que…, dice que…, sé que…*. En euskera tienes dos sufijos para construirlas: **-(e)la** (afirmativas) y **-(e)nik** (tras una principal negativa).
 
 ## El sufijo -(e)la
 
@@ -96,12 +96,12 @@ Pega -(e)la al verbo auxiliar (o sintético): *da* + -**la** → *dela*; *dut* +
 
 ## Cuándo usar -(e)nik
 
-Cuando la oración principal es **negativa** o expresa **duda**, el euskera estándar prefiere **-(e)nik**:
+Cuando la oración principal es **negativa**, el euskera estándar prefiere **-(e)nik**:
 
 - *Ez dut uste **etorriko denik**.* — No creo **que venga**.
 - *Ez dakit egia **denik**.* — No sé si es verdad.
 - *Ez du esan **gustatzen zaionik**.* — No ha dicho que le guste.
-- *Zalantza dut hori **horrela denik**.* — Dudo que sea así.
+- *Ez dirudi hori **horrela denik**.* — No parece que sea así.
 
 > En el habla rápida, mucha gente usa -**(e)la** también con principales negativas. Es comprensible, pero en B1 conviene saber producir -**(e)nik** para textos cuidados.
 
@@ -139,7 +139,7 @@ Imagina que Olatz te dice "Bihar etorriko naiz". Para reportarlo:
 | Original | Indirecto |
 |---|---|
 | *Bihar etorriko naiz.* | *Olatzek esan zuen biharamunean etorriko zela.* |
-| *Ez dut denbora.* | *Olatzek esan zuen ez zuela denborarik.* |
+| *Ez dut denborarik.* | *Olatzek esan zuen ez zuela denborarik.* |
 | *Asko gustatu zait.* | *Olatzek esan zuen asko gustatu zitzaiola.* |
 
 > Cuando el verbo principal está en pasado (*esan zuen*), el reportado **se mueve también al pasado**: *naiz → nintzen*, *dut → nuen*. Esto es la **concordancia de tiempos**, igual que en castellano.
@@ -155,4 +155,4 @@ Para suavizar afirmaciones, son típicas en B1:
 
 ## Ejemplo conectado
 
-> *Atzo Anbotorekin hitz egin nuen eta esan zidan gaixorik **zegoela**, baina iruditzen zait laster ondo egongo **dela**. Ez dut uste larria **denik**, izan ere, ohiko katarro bat dirudi.*
+> *Atzo Anbotorekin hitz egin nuen eta esan zidan gaixorik **zegoela**, baina iruditzen zait laster ondo egongo **dela**. Ez dut uste larria **denik**; izan ere, ohiko katarro bat dirudi.*

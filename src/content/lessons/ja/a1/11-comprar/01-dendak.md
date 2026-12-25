@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: 「*Okindegia*」は *ogi* (パン) から来ています。接尾辞 *-degi* は「～がある場所」を意味します。
+  explanation: 「*Okindegia*」は *okin* (パン職人) から来ています。接尾辞 *-degi* は「～がある場所」を意味します。
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: '*legatza* (メルルーサ) を買いたいです。どのお店に行きますか？'
@@ -102,7 +102,7 @@ exercises:
 
 多くのお店は **-tegi**（*n* または *l* の後では **-degi**。*okindegi* や *arrandegi* のように）という接尾辞で終わります。これは「～がある場所」を意味する古い接尾辞です。
 
-- *ogi* (パン) → **okindegia** (パン屋)
+- *okin* (パン職人) → **okindegia** (パン屋)
 - *haragi* (肉) → **harategia** (精肉店)
 - *arrain* (魚) → **arrandegia** (魚屋)
 - *gozo* (お菓子) → **gozotegia** (菓子店)

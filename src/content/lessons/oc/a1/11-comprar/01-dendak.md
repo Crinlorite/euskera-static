@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" ven de *ogi* (pan); eth sufixe *-degi* vò díder "lòc a on i a…".'
+  explanation: '"Okindegia" ven de *okin* (hornèr); eth sufixe *-degi* vò díder "lòc a on i a…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Vòs crompar legatza (lui). A quina botiga vas?
@@ -102,7 +102,7 @@ Quan vas a hèr era crompa en Euskal Herria, cada producte sòl auer era sua bot
 
 Fòrça nòms de botiga acaben en **-tegi** (o **-degi** darrèr *n* o *l*, coma en *okindegi* e *arrandegi*), un sufixe ancian que vò díder "lòc a on i a…":
 
-- *ogi* (pan) → **okindegia** (forn de pan)
+- *okin* (hornèr) → **okindegia** (forn de pan)
 - *haragi* (carn) → **harategia** (carnisseria)
 - *arrain* (peish) → **arrandegia** (peishateria)
 - *gozo* (doç) → **gozotegia** (pastisseria)

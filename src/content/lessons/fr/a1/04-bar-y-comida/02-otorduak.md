@@ -117,7 +117,7 @@ Chaque repas de la journée a son nom en basque, et les connaître t'aidera à p
 
 ## Faim et soif
 
-Pour dire "j'ai faim" / "j'ai soif" en basque, **on n'utilise pas le verbe "avoir"** (contrairement au français), mais le verbe **izan** ("être") :
+Pour dire "j'ai faim" / "j'ai soif" en basque, le plus simple est d'utiliser le verbe **izan** ("être"), et non "avoir" (tu entendras aussi *gosea dut*, "j'ai faim") :
 
 - **Gose naiz.** — J'ai faim. (littéralement : "je suis affamé(e)")
 - **Egarri naiz.** — J'ai soif. (littéralement : "je suis assoiffé(e)")

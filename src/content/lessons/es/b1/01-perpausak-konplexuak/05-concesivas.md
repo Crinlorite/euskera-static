@@ -5,7 +5,7 @@ code: 05-concesivas
 unit: 01-perpausak-konplexuak
 level: b1
 order: 5
-title: Subordinadas concesivas (nahiz eta, arren, baina ere)
+title: Subordinadas concesivas (nahiz eta, arren, -ta ere)
 estimatedMinutes: 13
 covers: [subord-concessive, connectors-contrast]
 exercises:
@@ -42,13 +42,13 @@ exercises:
   - id: ex-b1-pk-05-fb1
     type: fill-in-blank
     prompt: 'Completa con "arren": "Aunque está cansada, sigue trabajando" → Nekatuta ___ ___, lanean jarraitzen du.'
-    answers: [egon arren]
-    explanation: 'Estructura: partizipioa + **arren**. *Nekatuta egon arren* (aunque esté cansada).'
+    answers: [egon arren, dagoen arren]
+    explanation: 'Estructura: partizipioa + **arren**. *Nekatuta egon arren* (aunque esté cansada). También vale el verbo conjugado + -(e)n: *nekatuta dagoen arren*.'
   - id: ex-b1-pk-05-fb2
     type: fill-in-blank
-    prompt: '"Aunque no me gusta, lo comeré" → Gustatzen ez ___ ___, jango dut.'
+    prompt: 'Completa con "arren": "Aunque no me gusta, lo comeré" → Gustatzen ez ___ ___, jango dut.'
     answers: [zaidan arren]
-    explanation: '*Gustatzen ez zait* (no me gusta) → en concesiva con *arren* va con -en: *gustatzen ez zaidan arren*.'
+    explanation: '*Ez zait gustatzen* (no me gusta) → en la concesiva con *arren* el verbo conjugado va al final y toma -(e)n: *gustatzen ez zaidan arren*.'
   - id: ex-b1-pk-05-fc
     type: flashcards
     cards:
@@ -72,13 +72,13 @@ Las concesivas expresan que algo ocurre **a pesar de** una condición desfavorab
 
 ### 1. Nahiz eta + verbo
 
-> **Nahiz eta** + verbo conjugado (+ -(e)n opcional)
+> **Nahiz eta** + participio (*nahiz eta nekatuta egon*) · **nahiz (eta)** + verbo conjugado + -**(e)n** (*nahiz nekatuta dagoen*)
 
 Es la concesiva más usada en lengua hablada y en exámenes.
 
 - *Nahiz eta nekatuta egon, lanera joan da.* — Aunque está cansada, ha ido a trabajar.
 - *Nahiz eta euria egin, kalera atera ginen.* — Aunque llovía, salimos a la calle.
-- *Nahiz eta zaila izan, saiatu naiz.* — Aunque era difícil, lo intenté.
+- *Nahiz eta zaila izan, saiatu naiz.* — Aunque era difícil, lo he intentado.
 
 ### 2. -(e)n arren
 
@@ -91,9 +91,9 @@ Equivalente, pero con un matiz algo más formal o escrito.
 
 > Atención: ***arren*** admite las dos formas: participio + *arren* (*asko jakin arren*) o verbo conjugado + -(e)n + *arren* (*iritsi nintzen arren*).
 
-### 3. Partizipioa + -ta ere / + ere
+### 3. Partizipioa + -ta ere / -(r)ik ere
 
-> partizipioa + -**ta ere** (o solo + **ere**)
+> partizipioa + -**ta ere** (o -**(r)ik ere**: *saiaturik ere*)
 
 Más coloquial. Útil para frases cortas.
 
@@ -112,10 +112,10 @@ Cuando no quieres meter una subordinada, puedes usar conectores que enlazan dos 
 | **dena den** | inicio | en cualquier caso |
 | **ordea** | tras la 1.ª palabra | sin embargo (más cuidado) |
 | **aitzitik** | inicio | por el contrario |
-| **aldiz** | inicio | en cambio |
+| **aldiz** | tras el primer elemento (preferido) o inicio | en cambio |
 | **bestalde** | inicio | por otra parte |
 
-- *Asko ikasi du. **Hala ere**, gainditu egin du.* — Ha estudiado mucho. Aun así, ha aprobado.
+- *Asko ikasi du. **Hala ere**, ez du gainditu.* — Ha estudiado mucho. Aun así, no ha aprobado.
 - *Ainarak ez du nahi. Lander, **aldiz**, prest dago.* — Ainara no quiere. Lander, en cambio, está dispuesto.
 - *Ez dirudi erraza. **Aitzitik**, oso konplexua iruditzen zait.* — No parece fácil. Al contrario, me parece muy complejo.
 

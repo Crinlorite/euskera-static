@@ -33,7 +33,7 @@ exercises:
   - Mój sąsiad pracuje pod numerem 75
   - Mam 75 emerytowanych sąsiadów
   answer: 0
-  explanation: '"75 urteko jubilatua" = 75-letni emeryt. Struktura: "X-eko Y" wskazuje na wiek/cechę + rzeczownik.'
+  explanation: '"75 urteko jubilatua" = 75-letni emeryt. Struktura: "X urteko Y" wskazuje na wiek + rzeczownik.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Moi sąsiedzi są sympatyczni = Nire bizilagunak ___ dira."

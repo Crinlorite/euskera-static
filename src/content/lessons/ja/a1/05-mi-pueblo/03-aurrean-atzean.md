@@ -129,6 +129,7 @@ exercises:
 | **parkearen ondoan** | 公園の隣に |
 | **kutxaren barruan** | 箱の中に |
 | **bi mendien artean** | その2つの山の間に |
+| **etxetik kanpo** | 家の外に（注意：*-(r)en* ではなく *-tik* を使います） |
 
 パターン：基準が先で、**その次に**位置が来ます。これは日本語の「家の前」と同じ語順です。
 

@@ -53,6 +53,7 @@ exercises:
   prompt: J'ai deux lits dans ma maison = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "j''ai (plusieurs choses)" — verbe "ukan" avec un objet pluriel.'
 - id: ex-09-02-fc
   type: flashcards

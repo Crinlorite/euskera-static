@@ -161,7 +161,7 @@ Aquí hi ha la sorpresa del basc. Les desenes es compten **en grups de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fixa't que **euro** no porta la `-a` quan va precedit d'un nombre (igual que a *bi anaia*, "dos germans"). Les quantitats exactes en cèntims es diuen com en català: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fixa't que **euro** no porta la `-a` quan va precedit d'un nombre (igual que a *bi lagun*, "dos amics"). Les quantitats exactes en cèntims es diuen com en català: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Comprar diversos elements
 
@@ -193,6 +193,6 @@ Quan en demanes més d'un, recorda fer servir **ditut** o **ditugu** en comptes 
 >
 > Té, cinc euros.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Gràcies, i aquí tens el canvi.

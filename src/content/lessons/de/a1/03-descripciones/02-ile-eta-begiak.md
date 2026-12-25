@@ -37,12 +37,14 @@ exercises:
   prompt: Ich habe langes Haar = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Für „Haar“ (Singular), Form von „ukan“ = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Er/Sie hat grüne Augen = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Augen im Plural → 3. Person = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

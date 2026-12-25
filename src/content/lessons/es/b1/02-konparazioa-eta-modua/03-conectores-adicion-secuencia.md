@@ -38,8 +38,8 @@ exercises:
   - id: ex-b1-kn-03-fb1
     type: fill-in-blank
     prompt: 'Para empezar... → ___, garrantzitsua da hau aipatzea.'
-    answers: [Lehenik, Hasteko]
-    explanation: '*Lehenik* o *Hasteko* abren una enumeración o argumentación. Ambos válidos en B1.'
+    answers: [Lehenik, Hasteko, Lehen-lehenik, Lehenik eta behin]
+    explanation: '*Lehenik* o *Hasteko* abren una enumeración o argumentación. Ambos válidos en B1; también valen las formas reforzadas *lehen-lehenik* y *lehenik eta behin*.'
   - id: ex-b1-kn-03-fc
     type: flashcards
     cards:
@@ -130,7 +130,7 @@ Cuando das ejemplos:
 
 Igual que en castellano, los conectores de inicio de frase suelen llevar coma detrás:
 
-- *Gainera, ez dut denbora.*
+- *Gainera, ez dut denborarik.*
 - *Hala ere, saiatuko naiz.*
 - *Lehenik, deitu egin behar diot.*
 

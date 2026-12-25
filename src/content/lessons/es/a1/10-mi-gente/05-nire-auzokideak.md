@@ -28,7 +28,7 @@ exercises:
       - "Mi vecino trabaja en el 75"
       - "Tengo 75 vecinos jubilados"
     answer: 0
-    explanation: '"75 urteko jubilatua" = un jubilado de 75 años. Estructura: "X-eko Y" indica edad/atributo + sustantivo.'
+    explanation: '"75 urteko jubilatua" = un jubilado de 75 años. Estructura: "X urteko Y" indica edad + sustantivo.'
   - id: ex-10-05-fb1
     type: fill-in-blank
     prompt: 'Mis vecinos son simpáticos = Nire bizilagunak ___ dira.'

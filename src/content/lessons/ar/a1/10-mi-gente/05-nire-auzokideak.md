@@ -33,7 +33,7 @@ exercises:
   - جاري يعمل في الـ 75
   - لدي 75 جارًا متقاعدًا
   answer: 0
-  explanation: '"75 urteko jubilatua" = متقاعد يبلغ من العمر 75 عامًا. الهيكل: "X-eko Y" يشير إلى العمر/صفة + اسم.'
+  explanation: '"75 urteko jubilatua" = متقاعد يبلغ من العمر 75 عامًا. الهيكل: "X urteko Y" يشير إلى العمر + اسم.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "جيراني لطفاء = Nire bizilagunak ___ dira."

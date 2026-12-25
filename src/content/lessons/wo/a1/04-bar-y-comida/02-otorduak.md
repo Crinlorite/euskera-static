@@ -117,7 +117,7 @@ Bépp ñamu bés am na turam ci euskera, te boo leen xamee mën nga wax sa doxal
 
 ## Xiif ak mar
 
-Ngir wax "xiif naa" / "mar naa" ci euskera **deesu ko jëfandikoo jëf "am"** (ni ci espàñool walla farañse). Jëf **izan** la ("nekk"):
+Ngir wax "xiif naa" / "mar naa" ci euskera, li gëna yomb mooy jëfandikoo jëf **izan** ("nekk"), du "am" (dinga dégg itam *gosea dut*, "am naa xiif"):
 
 - **Gose naiz.** — Xiif naa. (baat ak baat: "nekk naa ku xiif")
 - **Egarri naiz.** — Mar naa. (baat ak baat: "nekk naa ku mar")

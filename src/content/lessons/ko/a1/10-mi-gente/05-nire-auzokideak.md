@@ -33,7 +33,7 @@ exercises:
   - 제 이웃은 75번지에서 일합니다
   - 저는 75명의 은퇴한 이웃이 있습니다
   answer: 0
-  explanation: '"75 urteko jubilatua" = 75세의 은퇴자. 구조: "X-eko Y"는 나이/속성 + 명사를 나타냅니다.'
+  explanation: '"75 urteko jubilatua" = 75세의 은퇴자. 구조: "X urteko Y"는 나이 + 명사를 나타냅니다.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "내 이웃들은 친절하다 = Nire bizilagunak ___ dira."

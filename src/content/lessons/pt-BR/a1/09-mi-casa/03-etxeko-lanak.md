@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "uma vez por semana" }
 ---
 
-Nesta lição, você aprende os verbos básicos para falar sobre as **etxeko lanak** (tarefas de casa). Em basco, os verbos costumam aparecer na forma de **particípio** (`-tu`, `-i`, `-n`), que é a forma do "dicionário": *garbitu*, *prestatu*, *jaso*…
+Nesta lição, você aprende os verbos básicos para falar sobre as **etxeko lanak** (tarefas de casa). Em basco, os verbos costumam aparecer na forma de **particípio** (`-tu`, `-i`, `-n`, `-o`…), que é a forma do "dicionário": *garbitu*, *prestatu*, *jaso*…
 
 ## Verbos-chave
 
@@ -134,6 +134,6 @@ Para dizer com que frequência você faz uma tarefa:
 
 - **Nork garbitzen ditu ontziak?** — Quem lava a louça?
 - **Nor arduratzen da arropaz?** — Quem cuida da roupa?
-- **Zuri gustatzen zaizu sukaldatzea?** — Você gosta de cozinhar?
+- **Zuri gustatzen zaizu kozinatzea?** — Você gosta de cozinhar?
 
 > **Nota cultural:** as pesquisas sobre a divisão de tarefas domésticas são um clássico nos manuais de *euskaltegi* — e por um bom motivo. É um vocabulário muito útil para conversas reais com amigos e familiares.

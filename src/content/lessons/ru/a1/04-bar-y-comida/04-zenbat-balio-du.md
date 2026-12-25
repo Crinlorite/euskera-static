@@ -161,7 +161,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Обратите внимание, что **euro** не имеет окончания `-a`, когда перед ним стоит число (как в *bi anaia*, «два брата»). Точные суммы в центах произносятся полностью: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Обратите внимание, что **euro** не имеет окончания `-a`, когда перед ним стоит число (как в *bi lagun*, «два друга»). Точные суммы в центах произносятся полностью: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Покупка нескольких предметов
 
@@ -193,6 +193,6 @@ exercises:
 >
 > Возьмите, пять евро.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Спасибо, и вот ваша сдача.

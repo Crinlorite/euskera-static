@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* 或 *jatorra* 都可以用来表示“友好的”/“亲切的”。'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (他很安静，但我话很多)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = 话多的，健谈的 — 是 *isila* 的反义词。'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ exercises:
 
 | 巴斯克语 | 中文 | 反义词 |
 |---|---|---|
-| *alaia* | 开朗的 | *triste* (伤心的 — 但请注意，这是一个状态) |
+| *alaia* | 开朗的 | *tristea* (伤心的；表示状态时不带冠词：*triste nago*) |
 | *jatorra* | 友好的，亲切的 | — |
 | *atsegina* | 和蔼的，令人愉快的 | — |
 | *ona* | 好的 | *txarra* (坏的) |

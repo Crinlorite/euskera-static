@@ -29,13 +29,13 @@ exercises:
     explanation: '*Iker* (raíz de investigar) + -**garri** (digno de / que provoca) = "digno de investigar / investigable". -**garri** crea adjetivos.'
   - id: ex-b1-ul-03-fb1
     type: fill-in-blank
-    prompt: '"Capacidad" en euskera → ___'
-    answers: [gaitasuna]
+    prompt: '"Capacidad" (aptitud), a partir de "gai" (apto) → ___'
+    answers: [gaitasuna, gaitasun]
     explanation: '*Gai* (apto / tema) + -**tasun** + -**a** = *gaitasuna* (capacidad).'
   - id: ex-b1-ul-03-fb2
     type: fill-in-blank
     prompt: '"Lugar de archivo / archivo" desde "agiri" (documento) → ___'
-    answers: [agiritegia]
+    answers: [agiritegia, agiritegi]
     explanation: '*Agiri* + -**tegi** (lugar) + -**a** = *agiritegia* (archivo, lugar de documentos).'
   - id: ex-b1-ul-03-fc
     type: flashcards
@@ -90,7 +90,7 @@ Memoriza este bloque: cubre el 70% del vocabulario abstracto que aparece en exá
 | **balioa** | valor | balio |
 | **harremana** | relación | har- + eman |
 | **gizartea** | sociedad | gizarte |
-| **ekintza** | acción / actividad | egin + tza |
+| **ekintza** | acción / actividad | ekin + tza |
 | **azterketa** | examen / análisis | aztertu + keta |
 | **proposamena** | propuesta | proposatu + men |
 
@@ -119,13 +119,13 @@ Equivale al castellano "-dad / -idad / -tud".
 | erosi | eros**keta** (compra) |
 | aztertu | azter**keta** (examen) |
 | ikertu | iker**keta** (investigación) |
-| azaldu | azal**keta** (explicación) |
+| garbitu | garbi**keta** (limpieza) |
 
 ### -**kuntza** / -**pen** : acción más abstracta
 
 | Verbo | Sufijo | Resultado |
 |---|---|---|
-| irabazi | -pen | irabaz**pen** (ganancia) |
+| azaldu | -pen | azal**pen** (explicación) |
 | hezi | -kuntza | hez**kuntza** (educación) |
 | jakin | -duria | jakin**duria** (sabiduría) |
 | eraiki | -kuntza | erai**kuntza** (construcción) |
@@ -212,7 +212,7 @@ Sabiendo *iker*, dominas seis palabras a la vez.
 
 ### Tecnología
 
-- **teknologia**, **interneta**, **sare sozialak**, **adimen artifiziala**, **datu pertsonalak**, **digitalizazioa**
+- **teknologia**, **Internet**, **sare sozialak**, **adimen artifiziala**, **datu pertsonalak**, **digitalizazioa**
 
 ## Truco para el examen
 
@@ -220,6 +220,6 @@ Cuando veas una palabra desconocida, descomponla mentalmente:
 
 > *jakingarri*  → *jakin* (saber) + -**garri** (digno de) = digno de saber → "interesante / curioso".
 >
-> *erantzunbide* → *erantzun* (responder) + -**bide** (camino, vía) = vía de respuesta → "manera de responder, solución".
+> *erantzunbide* → *erantzun* (responder) + -**bide** (camino, vía) = vía de respuesta → "manera de responder, de corresponder".
 
 Con 8 sufijos (-tasun, -keta, -kuntza, -pen, -garri, -tegi, -le, -dun) y unas 50 raíces básicas, lees el 70% del vocabulario abstracto sin diccionario.

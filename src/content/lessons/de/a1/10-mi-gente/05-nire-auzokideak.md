@@ -33,7 +33,7 @@ exercises:
   - Mein Nachbar arbeitet in der 75
   - Ich habe 75 Nachbarn im Ruhestand
   answer: 0
-  explanation: '"75 urteko jubilatua" = ein 75-jähriger Rentner. Struktur: "X-eko Y" gibt Alter/Attribut + Substantiv an.'
+  explanation: '"75 urteko jubilatua" = ein 75-jähriger Rentner. Struktur: "X urteko Y" gibt Alter + Substantiv an.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Meine Nachbarn sind sympathisch = Nire bizilagunak ___ dira."

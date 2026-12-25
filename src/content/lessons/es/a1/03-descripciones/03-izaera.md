@@ -24,12 +24,12 @@ exercises:
   - id: ex-iza-fb1
     type: fill-in-blank
     prompt: 'Maialen oso ___ da. (Maialen es muy simpática)'
-    answers: [atsegina, jatorra]
+    answers: [atsegina, jatorra, sinpatikoa]
     explanation: '*atsegina* o *jatorra* sirven para "simpática" / "maja".'
   - id: ex-iza-fb2
     type: fill-in-blank
     prompt: 'Hura isila da, baina ni ___ naiz. (Él es callado, pero yo soy hablador/parlanchín)'
-    answers: [berritsua]
+    answers: [berritsua, hiztuna, hitzontzia, berriketaria]
     explanation: '*berritsua* = hablador, parlanchín — el opuesto de *isila*.'
   - id: ex-iza-fc
     type: flashcards
@@ -73,7 +73,7 @@ Los adjetivos vienen casi siempre por parejas de opuestos:
 
 | Euskera | Castellano | Contrario |
 |---|---|---|
-| *alaia* | alegre | *triste* (triste — pero ojo, eso es estado) |
+| *alaia* | alegre | *tristea* (triste; como estado, sin artículo: *triste nago*) |
 | *jatorra* | majo, simpático | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bueno | *txarra* (malo) |

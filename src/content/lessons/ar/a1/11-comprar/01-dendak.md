@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" تأتي من *ogi* (خبز)؛ اللاحقة *-degi* تعني "مكان يوجد فيه…".'
+  explanation: '"Okindegia" تأتي من *okin* (خبّاز)؛ اللاحقة *-degi* تعني "مكان يوجد فيه…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: تريد شراء *legatza* (سمك النازلي). إلى أي متجر تذهب؟
@@ -102,7 +102,7 @@ exercises:
 
 تنتهي العديد من أسماء المتاجر باللاحقة **-tegi** (أو **-degi** بعد *n* أو *l*، كما في *okindegi* و *arrandegi*)، وهي لاحقة قديمة تعني "مكان يوجد فيه…":
 
-- *ogi* (خبز) → **okindegia** (مخبز)
+- *okin* (خبّاز) → **okindegia** (مخبز)
 - *haragi* (لحم) → **harategia** (محل جزارة)
 - *arrain* (سمك) → **arrandegia** (محل أسماك)
 - *gozo* (حلوى) → **gozotegia** (محل حلويات)

@@ -33,7 +33,7 @@ exercises:
   - O meu veciño traballa no 75
   - Teño 75 veciños xubilados
   answer: 0
-  explanation: '"75 urteko jubilatua" = un xubilado de 75 anos. Estrutura: "X-eko Y" indica idade/atributo + substantivo.'
+  explanation: '"75 urteko jubilatua" = un xubilado de 75 anos. Estrutura: "X urteko Y" indica idade + substantivo.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Os meus veciños son simpáticos = Nire bizilagunak ___ dira."

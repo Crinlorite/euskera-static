@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"Kilogram jest po 5 euro\" = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Dla cen „po X euro” używa się miejscownika bez rodzajnika, bo stoi przed nim liczba: *eurotan* („w euro”)."
+  answers: ["eurotan", "euroan"]
+  explanation: "Dla cen „po X euro” używa się miejscownika: *eurotan* lub *euroan*. Obie formy są poprawne."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Istnieją dwie częste struktury:
 - **Kiloa X eurotan dago** — Kilogram jest po X euro.
    - *Kiloa hamar eurotan dago.* → Kilogram jest po 10 euro.
 
-> *Eurotan* to „w euro” (miejscownik bez rodzajnika, bo stoi przed nim liczba). W mowie potocznej bardzo często można też usłyszeć po prostu „*Hamar euro*” bez czasownika, tak jak w języku polskim.
+> *Eurotan* to „w euro” (miejscownik); mówi się też *euroan*: *Kiloa hamar euroan dago*. W mowie potocznej bardzo często można też usłyszeć po prostu „*Hamar euro*” bez czasownika, tak jak w języku polskim.
 
 ## Jeśli uważasz, że jest drogo lub tanio
 

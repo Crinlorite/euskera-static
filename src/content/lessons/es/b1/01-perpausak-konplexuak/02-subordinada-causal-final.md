@@ -28,7 +28,7 @@ exercises:
       - "Laguntzera nator"
       - "Lagunduko etortzen naiz"
     answer: 2
-    explanation: 'Para finalidad con verbos de movimiento se usa -**tzera**: *laguntzera nator* ("vengo a ayudar"). *Nator* es la forma sintética de *etorri* en presente (= *etortzen naiz*).'
+    explanation: 'Para finalidad con verbos de movimiento se usa -**tzera**: *laguntzera nator* ("vengo a ayudar"). *Nator* es la forma sintética de *etorri* en presente: "vengo (ahora)". No equivale a *etortzen naiz*, que es "suelo venir".'
   - id: ex-b1-pk-02-mc3
     type: multiple-choice
     prompt: '¿Cuál es la diferencia entre -(e)lako y -tzeko?'
@@ -48,7 +48,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Completa: "No quiero salir porque hace frío" → Ez dut atera nahi hotz egiten ___ (porque hace).'
     answers: [duelako]
-    explanation: '*Hotz egiten duelako* (porque hace frío). También es válido *hotza dagoelako*.'
+    explanation: '*Hotz egiten duelako* (porque hace frío). También es válido *hotz dagoelako*.'
   - id: ex-b1-pk-02-fc
     type: flashcards
     cards:
@@ -80,7 +80,7 @@ Responde a *zergatik?* ("¿por qué?"). Se pega al verbo igual que -**enean**, p
 | *Ez dut bukatu **denborarik ez nuelako**.* | No lo he terminado porque no tenía tiempo. |
 | *Garazi nekatuta dago **lan asko egin duelako**.* | Garazi está cansada porque ha trabajado mucho. |
 
-> **Pista:** la subordinada con -lako va casi siempre **al final**, después de la principal — al revés que en castellano, donde "porque" puede ir delante.
+> **Pista:** la subordinada con -lako va a menudo **al final**, después de la principal, pero también puede ir delante: *Gaixorik nagoelako ez naiz etorri* (no he venido porque estoy enfermo).
 
 ## Finalidad con -tzeko
 
@@ -103,7 +103,7 @@ Responde a *zertarako?* ("¿para qué?"). El verbo subordinado va en forma nomin
 | joan | joa**teko** |
 | etorri | etor**tzeko** |
 
-Para verbos en -**tu**: cae -**tu** y se añade -**tzeko**: *bukatu → bukatzeko*, *gainditu → gainditzeko*.
+Para verbos en -**tu**: cae -**tu** y se añade -**tzeko**: *bukatu → bukatzeko*, *gainditu → gainditzeko*. Es -**teko** cuando la raíz acaba en sibilante (s, z, x, ts, tz, tx) o en -n, que se pierde: *ahaztu → ahazteko*, *ikasi → ikasteko*, *egin → egiteko*.
 
 ## Finalidad con movimiento: -tzera
 
@@ -119,7 +119,7 @@ Cuando la finalidad va asociada a un verbo de movimiento (*joan*, *etorri*, *ate
 
 Para reforzar la causa, especialmente al inicio de la oración explicativa:
 
-- *Ez dut deitu. **Izan ere**, telefonoa hondatuta dut.* — No te he llamado. Es que tengo el móvil estropeado.
+- *Ez dut deitu. **Izan ere**, telefonoa hondatuta daukat.* — No he llamado. Es que tengo el teléfono estropeado.
 - *Etxean geratu naiz, **zeren** euri zaparrada hasi baita.* — Me he quedado en casa, **porque** ha empezado a llover a cántaros.
 
 `Zeren` es propio del registro literario y pide el verbo con **bait-** (o con -(e)n); en la lengua hablada de hoy se prefiere -(e)lako o izan ere.

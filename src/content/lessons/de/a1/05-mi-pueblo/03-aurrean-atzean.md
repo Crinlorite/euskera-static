@@ -129,6 +129,7 @@ Die Grundformel lautet **(Bezugspunkt)-(r)en + Position**. Der Bezugspunkt nimmt
 | **parkearen ondoan** | neben dem Park |
 | **kutxaren barruan** | in der Kiste |
 | **bi mendien artean** | zwischen den zwei Bergen |
+| **etxetik kanpo** | außerhalb des Hauses (Achtung: mit *-tik*, nicht mit *-(r)en*) |
 
 Muster: Zuerst der Bezugspunkt, **dann** die Position. Es ist genau umgekehrt wie im Deutschen.
 

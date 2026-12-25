@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: “Okindegia” 来自 *ogi* (面包)；后缀 *-degi* 的意思是“有……的地方”。
+  explanation: “Okindegia” 来自 *okin* (面包师)；后缀 *-degi* 的意思是“有……的地方”。
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: 你想买 *legatza* (无须鳕)。你去哪家店？
@@ -102,7 +102,7 @@ exercises:
 
 许多商店的名称以 **-tegi** 结尾（在 *n* 或 *l* 之后是 **-degi**，如 *okindegi* 和 *arrandegi*），这是一个古老的后缀，意思是“有……的地方”：
 
-- *ogi* (面包) → **okindegia** (面包店)
+- *okin* (面包师) → **okindegia** (面包店)
 - *haragi* (肉) → **harategia** (肉店)
 - *arrain* (鱼) → **arrandegia** (鱼店)
 - *gozo* (甜食) → **gozotegia** (糕点店)

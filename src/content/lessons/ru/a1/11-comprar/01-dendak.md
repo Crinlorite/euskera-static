@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" происходит от *ogi* (хлеб); суффикс *-degi* означает «место, где есть...».'
+  explanation: '"Okindegia" происходит от *okin* (пекарь); суффикс *-degi* означает «место, где есть...».'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Вы хотите купить *legatza* (хек). В какой магазин вы пойдёте?
@@ -102,7 +102,7 @@ exercises:
 
 Многие названия магазинов оканчиваются на **-tegi** (или **-degi** после *n* или *l*, как в *okindegi* и *arrandegi*), старинный суффикс, означающий «место, где есть...»:
 
-- *ogi* (хлеб) → **okindegia** (булочная)
+- *okin* (пекарь) → **okindegia** (булочная)
 - *haragi* (мясо) → **harategia** (мясная лавка)
 - *arrain* (рыба) → **arrandegia** (рыбная лавка)
 - *gozo* (сладкое) → **gozotegia** (кондитерская)

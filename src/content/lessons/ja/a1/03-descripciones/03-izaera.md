@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* または *jatorra* が「感じが良い」/「親切な」という意味で使えます。'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (彼は無口ですが、私はおしゃべりです)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = おしゃべりな — *isila* の反対語です。'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ exercises:
 
 | バスク語 | 日本語 | 反対語 |
 |---|---|---|
-| *alaia* | 陽気な | *triste* (悲しい — ただし、これは状態を表します) |
+| *alaia* | 陽気な | *tristea* (悲しい。状態を表すときは冠詞なし：*triste nago*) |
 | *jatorra* | 感じの良い、親切な | — |
 | *atsegina* | 親切な、感じの良い | — |
 | *ona* | 良い | *txarra* (悪い) |

@@ -129,6 +129,7 @@ Formula de bază este **(referință)-(r)en + poziție**. Referința preia genit
 | **parkearen ondoan** | alături de parc |
 | **kutxaren barruan** | înăuntrul cutiei |
 | **bi mendien artean** | între cei doi munți |
+| **etxetik kanpo** | în afara casei (atenție: cu *-tik*, nu cu *-(r)en*) |
 
 Model: referința este prima, **apoi** poziția. Este exact invers față de română.
 

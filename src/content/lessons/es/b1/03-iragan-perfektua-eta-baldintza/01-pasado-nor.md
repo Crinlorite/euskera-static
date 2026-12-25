@@ -39,8 +39,8 @@ exercises:
   - id: ex-b1-ir-01-fb2
     type: fill-in-blank
     prompt: 'Lander estuvo enfermo la semana pasada → Lander gaixorik ___ ___ joan den astean.'
-    answers: [egon zen]
-    explanation: '*Egon zen* (estuvo). Pasado NOR de 3.ª persona singular.'
+    answers: [egon zen, izan zen]
+    explanation: '*Egon zen* (estuvo). Pasado NOR de 3.ª persona singular. También vale *izan zen* (*gaixorik izan zen*).'
   - id: ex-b1-ir-01-fc
     type: flashcards
     cards:

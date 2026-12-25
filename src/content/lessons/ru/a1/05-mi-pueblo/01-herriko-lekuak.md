@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe" (банк) + суффикс направления -ra = banketxera, «в банк».'
 - id: ex-hl-fc
   type: flashcards

@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "un còp per setmana" }
 ---
 
-En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (trabalhs de casa). En basc, es vèrbs se sòlen dar en forma de **participi** (`-tu`, `-i`, `-n`), qu'ei era forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
+En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (trabalhs de casa). En basc, es vèrbs se sòlen dar en forma de **participi** (`-tu`, `-i`, `-n`, `-o`…), qu'ei era forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
 
 ## Vèrbs clau
 
@@ -134,6 +134,6 @@ Entà díder cada quan hès un trabalh:
 
 - **Nork garbitzen ditu ontziak?** — Qui laue es plats?
 - **Nor arduratzen da arropaz?** — Qui s'encargue dera ròba?
-- **Zuri gustatzen zaizu sukaldatzea?** — T'agrade codinar?
+- **Zuri gustatzen zaizu kozinatzea?** — T'agrade codinar?
 
 > **Nòta culturau:** es enquèstes sus eth repartiment des trabalhs de casa son un classic enes manuaus d'euskaltegi — e per ua rason. Ei vocabulari fòrça util entà conversacions reaus damb amics e familha.

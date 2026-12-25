@@ -53,6 +53,7 @@ exercises:
   prompt: عندي جوج ناموسيات فداري = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "عندي (بزاف ديال الحوايج)" — الفعل "ukan" مع مفعول به فالجمع.'
 - id: ex-09-02-fc
   type: flashcards

@@ -117,7 +117,7 @@ Cada refeição do dia tem seu nome em basco, e conhecê-los ajudará você a fa
 
 ## Fome e sede
 
-Para dizer "estou com fome" / "estou com sede" em basco, **não se usa o verbo "ter"** (como em espanhol ou francês), mas sim o verbo **izan** ("ser/estar"):
+Para dizer "estou com fome" / "estou com sede" em basco, o mais simples é usar o verbo **izan** ("ser/estar"), e não "ter" (você também vai ouvir *gosea dut*, "tenho fome"):
 
 - **Gose naiz.** — Estou com fome. (literalmente: "sou faminto/a")
 - **Egarri naiz.** — Estou com sede. (literalmente: "sou sedento/a")

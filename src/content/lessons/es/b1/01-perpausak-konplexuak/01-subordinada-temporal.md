@@ -29,17 +29,17 @@ exercises:
     type: multiple-choice
     prompt: 'Selecciona la frase correcta para "Mientras Garazi cocinaba, yo ponía la mesa".'
     options:
-      - "Garazi sukaldatzen zuen bitartean, nik mahaia jartzen nuen"
-      - "Garazik sukaldatzen zuen bitartean, nik mahaia jartzen nuen"
-      - "Garazi sukaldatzen zuenean, nik mahaia jartzen nuen"
-      - "Garazi sukaldatzen baino lehen, nik mahaia jartzen nuen"
+      - "Garazi janaria prestatzen zuen bitartean, nik mahaia jartzen nuen"
+      - "Garazik janaria prestatzen zuen bitartean, nik mahaia jartzen nuen"
+      - "Garazi janaria prestatzen zuenean, nik mahaia jartzen nuen"
+      - "Garazi janaria prestatzen baino lehen, nik mahaia jartzen nuen"
     answer: 1
-    explanation: '*Bitartean* expresa simultaneidad prolongada ("mientras"). *Sukaldatu* es transitivo, así que el sujeto lleva -k: *Garazik*.'
+    explanation: '*Bitartean* expresa simultaneidad prolongada ("mientras"). *Prestatu* es transitivo (*janaria prestatu* = cocinar), así que el sujeto lleva -k: *Garazik*.'
   - id: ex-b1-pk-01-fb1
     type: fill-in-blank
     prompt: 'Completa: "Cuando llegues a casa, llama" → Etxera iristen ___, deitu.'
     answers: [zarenean]
-    explanation: '*Iristen zara* + -ean → *iristen zarenean* (cuando llegas/llegues). En euskera el presente cubre el futuro temporal.'
+    explanation: '*Iristen zara* + -(e)nean → *iristen zarenean* (cuando llegas/llegues). En euskera el presente cubre el futuro temporal.'
   - id: ex-b1-pk-01-fc
     type: flashcards
     cards:

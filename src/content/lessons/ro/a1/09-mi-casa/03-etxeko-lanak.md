@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "o dată pe săptămână" }
 ---
 
-În această lecție înveți verbele de bază pentru a vorbi despre **etxeko lanak** (treburile casnice). În limba bască, verbele sunt de obicei la forma de **participiu** (`-tu`, `-i`, `-n`), care este forma „de dicționar”: *garbitu*, *prestatu*, *jaso*…
+În această lecție înveți verbele de bază pentru a vorbi despre **etxeko lanak** (treburile casnice). În limba bască, verbele sunt de obicei la forma de **participiu** (`-tu`, `-i`, `-n`, `-o`…), care este forma „de dicționar”: *garbitu*, *prestatu*, *jaso*…
 
 ## Verbe cheie
 
@@ -134,6 +134,6 @@ Pentru a spune cât de des faci o treabă:
 
 - **Nork garbitzen ditu ontziak?** — Cine spală vasele?
 - **Nor arduratzen da arropaz?** — Cine se ocupă de haine?
-- **Zuri gustatzen zaizu sukaldatzea?** — Îți place să gătești?
+- **Zuri gustatzen zaizu kozinatzea?** — Îți place să gătești?
 
 > **Notă culturală:** sondajele privind împărțirea treburilor casnice sunt un clasic în manualele de *euskaltegi* — și pe bună dreptate. Este un vocabular foarte util pentru conversații reale cu prietenii și familia.

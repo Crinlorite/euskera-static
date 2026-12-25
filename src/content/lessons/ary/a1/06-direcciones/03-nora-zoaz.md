@@ -33,7 +33,8 @@ exercises:
   prompt: غادي لمدريد = Madril___ noa.
   answers:
   - era
-  explanation: 'من بعد حرف ساكن، اللاحقة كتزيد -e- فالوسط: "Madril" → "Madrilera".'
+  - a
+  explanation: 'من بعد حرف ساكن، اللاحقة كتزيد -e- فالوسط: "Madril" → "Madrilera". مع سميات البلايص، حتى "Madrila" صحيحة.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: شنو معنى "Eskolara doa"؟
@@ -159,7 +160,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — باش نتمشاو. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — باش يعومو. |
 
-> **الطريقة:** *(جدر الفعل: partizipioa بلا -i ولا -tu ولا -du) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هي تقريباً "باش + فعل" فالدارجة.
+> **الطريقة:** *(جدر الفعل: partizipioa بلا -i ولا -tu ولا -du ولا -n) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هي تقريباً "باش + فعل" فالدارجة.
 
 ## حوار صغير
 

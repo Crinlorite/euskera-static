@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* or *jatorra* work for "nice" / "friendly".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (He is quiet, but I am talkative)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = talkative — the opposite of *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ The adjectives almost always come in pairs of opposites:
 
 | Basque | English | Opposite |
 |---|---|---|
-| *alaia* | cheerful | *triste* (sad — but careful, that's a state) |
+| *alaia* | cheerful | *tristea* (sad; as a state, without the article: *triste nago*) |
 | *jatorra* | nice, friendly | — |
 | *atsegina* | kind, pleasant | — |
 | *ona* | good | *txarra* (bad) |

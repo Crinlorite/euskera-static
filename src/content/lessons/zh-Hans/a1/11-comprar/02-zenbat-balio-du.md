@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "“一公斤5欧元” = Kiloa bost ___ dago。"
-  answers: ["eurotan"]
-  explanation: "对于“每……X欧元”这样的价格，使用不带冠词的方位格，因为前面有数字：*eurotan*（意为“以欧元计”）。"
+  answers: ["eurotan", "euroan"]
+  explanation: "对于“每……X欧元”这样的价格，使用方位格：*eurotan* 或 *euroan*，两种形式都正确。"
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ exercises:
 - **Kiloa X eurotan dago** — 每公斤 X 欧元。
    - *Kiloa hamar eurotan dago.* → 每公斤10欧元。
 
-> *Eurotan* 的意思是“以欧元计”（不带冠词的方位格，因为前面有数字）。在日常对话中，也经常省略动词，只说“*Hamar euro*”。
+> *Eurotan* 的意思是“以欧元计”（方位格）；也可以说 *euroan*：*Kiloa hamar euroan dago*。在日常对话中，也经常省略动词，只说“*Hamar euro*”。
 
 ## 如果你觉得贵或便宜
 

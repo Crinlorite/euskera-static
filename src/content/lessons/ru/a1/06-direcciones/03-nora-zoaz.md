@@ -33,7 +33,8 @@ exercises:
   prompt: Я еду в Мадрид = Madril___ noa.
   answers:
   - era
-  explanation: 'После согласной в суффикс вставляется -e-: «Madril» → «Madrilera».'
+  - a
+  explanation: 'После согласной в суффикс вставляется -e-: «Madril» → «Madrilera». С названиями мест правильно и «Madrila».'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Что означает «Eskolara doa»?
@@ -159,7 +160,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — Погулять. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Поплавать. |
 
-> **Схема:** *(основа глагола: причастие без -i, -tu или -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Это, по сути, аналог русской конструкции с инфинитивом для обозначения цели.
+> **Схема:** *(основа глагола: причастие без -i, -tu, -du или -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Это, по сути, аналог русской конструкции с инфинитивом для обозначения цели.
 
 ## Мини-диалог
 

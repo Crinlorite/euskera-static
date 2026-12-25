@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* o *jatorra* sirven pa "simpática" / "maca".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Él ye calláu, pero yo soi parllador)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = parllador — l''opuestu de *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Los axetivos vienen cuasi siempre por pareyes d'opuestos:
 
 | Eusquera | Asturianu | Contrariu |
 |---|---|---|
-| *alaia* | allegre | *triste* (triste — pero güeyu, eso ye un estáu) |
+| *alaia* | allegre | *tristea* (triste; como estáu, ensin artículu: *triste nago*) |
 | *jatorra* | macu, simpáticu | — |
 | *atsegina* | amable, prestosu | — |
 | *ona* | bonu | *txarra* (malu) |

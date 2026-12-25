@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* o *jatorra* serveixen per a "simpàtica" / "trempada".'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Ell és callat, però jo soc xerraire)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = xerraire — l''oposat d''*isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Els adjectius gairebé sempre van en parelles d'oposats:
 
 | Basc | Català | Contrari |
 |---|---|---|
-| *alaia* | alegre | *triste* (trist — però atenció, això és un estat) |
+| *alaia* | alegre | *tristea* (trist; com a estat, sense article: *triste nago*) |
 | *jatorra* | trempat, simpàtic | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bo | *txarra* (dolent) |

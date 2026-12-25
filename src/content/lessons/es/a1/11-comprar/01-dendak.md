@@ -23,7 +23,7 @@ exercises:
     prompt: '¿Dónde compras pan?'
     options: [Harategian, Okindegian, Arrandegian, Fruta-dendan]
     answer: 1
-    explanation: '"Okindegia" viene de *ogi* (pan); el sufijo *-degi* significa "lugar donde hay…".'
+    explanation: '"Okindegia" viene de *okin* (panadero); el sufijo *-degi* significa "lugar donde hay…".'
   - id: ex-dendak-mc2
     type: multiple-choice
     prompt: 'Quieres comprar legatza (merluza). ¿A qué tienda vas?'
@@ -72,7 +72,7 @@ Cuando vas a hacer la compra en Euskal Herria, cada producto suele tener su tien
 
 Muchos nombres de tienda terminan en **-tegi** (o **-degi** tras *n* o *l*, como en *okindegi* y *arrandegi*), un sufijo antiguo que significa "lugar donde hay…":
 
-- *ogi* (pan) → **okindegia** (panadería)
+- *okin* (panadero) → **okindegia** (panadería)
 - *haragi* (carne) → **harategia** (carnicería)
 - *arrain* (pescado) → **arrandegia** (pescadería)
 - *gozo* (dulce) → **gozotegia** (pastelería)

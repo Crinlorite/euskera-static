@@ -161,7 +161,7 @@ A oto niespodzianka w języku baskijskim. Dziesiątki liczy się **w grupach po 
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Zauważ, że **euro** nie ma końcówki `-a`, gdy jest poprzedzone liczbą (tak samo jak w *bi anaia*, „dwaj bracia”). Dokładne kwoty w centach podaje się w następujący sposób: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Zauważ, że **euro** nie ma końcówki `-a`, gdy jest poprzedzone liczbą (tak samo jak w *bi lagun*, „dwaj przyjaciele”). Dokładne kwoty w centach podaje się w następujący sposób: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Kupowanie kilku rzeczy
 
@@ -193,6 +193,6 @@ Gdy prosisz o więcej niż jedną rzecz, pamiętaj, aby użyć **ditut** lub **d
 >
 > Proszę, pięć euro.
 >
-> — *Eskerrik asko, eta hementxe duzu bueltakoa.*
+> — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
 > Dziękuję, a oto reszta.

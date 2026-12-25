@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe" (банка) + наставката за посока -ra = banketxera, "към банката".'
 - id: ex-hl-fc
   type: flashcards

@@ -117,7 +117,7 @@ Cada àpat del dia té el seu nom en basc, i conèixer-los t'ajudarà a parlar d
 
 ## Gana i set
 
-Per dir "tinc gana" / "tinc set" en basc **no s'utilitza el verb "tenir"** (com en català o francès), sinó el verb **izan** ("ser"):
+Per dir "tinc gana" / "tinc set" en basc, el més senzill és fer servir el verb **izan** ("ser"), no "tenir" (també sentiràs *gosea dut*, "tinc gana"):
 
 - **Gose naiz.** — Tinc gana. (literal: "soc afamat/da")
 - **Egarri naiz.** — Tinc set. (literal: "soc assedegat/da")

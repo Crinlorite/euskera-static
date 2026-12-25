@@ -37,12 +37,14 @@ exercises:
   prompt: Teño o pelo longo = Ile luzea ___.
   answers:
   - dut
+  - daukat
   explanation: Para "pelo" (singular), forma de "ukan" = *dut*.
 - id: ex-ileg-fb2
   type: fill-in-blank
   prompt: Ten os ollos verdes = Begi berdeak ___.
   answers:
   - ditu
+  - dauzka
   explanation: Ollos en plural → 3ª persoa = *ditu*.
 - id: ex-ileg-fc
   type: flashcards

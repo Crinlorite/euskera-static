@@ -117,7 +117,7 @@ Ogni pasto della giornata ha il suo nome in basco, e conoscerli ti aiuterà a pa
 
 ## Fame e sete
 
-Per dire "ho fame" / "ho sete" in basco **non si usa il verbo "avere"** (come in italiano o francese), ma il verbo **izan** ("essere"):
+Per dire "ho fame" / "ho sete" in basco, la cosa più semplice è usare il verbo **izan** ("essere"), non "avere" (sentirai anche *gosea dut*, "ho fame"):
 
 - **Gose naiz.** — Ho fame. (letterale: "sono affamato/a")
 - **Egarri naiz.** — Ho sete. (letterale: "sono assetato/a")

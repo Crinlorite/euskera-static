@@ -117,7 +117,7 @@ Cada minchada d'o día tien o suyo nombre en basco, y conoixer-los t'aduyará a 
 
 ## Fambre y set
 
-Pa decir "tiengo fambre" / "tiengo set" en basco **no s'emplega o verbo "tener"** (como en aragonés u francés), sino o verbo **izan** ("ser"):
+Pa decir "tiengo fambre" / "tiengo set" en basco, o más sencillo ye emplegar o verbo **izan** ("ser"), no "tener" (tamién oirás *gosea dut*, "tiengo fambre"):
 
 - **Gose naiz.** — Tiengo fambre. (literal: "soi fambriento/a")
 - **Egarri naiz.** — Tiengo set. (literal: "soi setiento/a")

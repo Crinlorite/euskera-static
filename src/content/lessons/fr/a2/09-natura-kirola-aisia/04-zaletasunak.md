@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Laquelle est bien construite pour dire "j'adore cuisiner" ?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + verbe en *-tzea* : (asko) gustatzen zait sukalda**tzea**. La dernière option confond le NOR-NORI (*zait*, et non *naiz*).'
@@ -51,7 +51,7 @@ exercises:
     es: le fait de lire
   - eu: idaztea
     es: le fait d'écrire
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: le fait de cuisiner
   - eu: bidaiatzea
     es: le fait de voyager
@@ -86,7 +86,7 @@ exercises:
     es: Je sais peindre
   - eu: Dantzatzera noa
     es: Je vais danser
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Je suis en train de cuisiner
 ---
 
@@ -96,12 +96,12 @@ Que fais-tu quand tu ne fais rien ? Cette leçon porte sur les **loisirs** — e
 
 Du niveau A1, tu connais *gustatzen zait* avec des choses (*kafea gustatzen zait*). Pour dire que tu aimes une **activité**, le verbe devient un nom :
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Français | Basque |
 |---|---|
 | J'aime lire | *Irakurtzea gustatzen zait* |
-| J'adore cuisiner | *Asko gustatzen zait sukaldatzea* |
+| J'adore cuisiner | *Asko gustatzen zait kozinatzea* |
 | Il/Elle aime chanter | *Abestea gustatzen zaio* |
 | Nous aimons voyager | *Bidaiatzea gustatzen zaigu* |
 | Je n'aime pas du tout me lever tôt | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ Toute la conjugaison NOR-NORI que tu connais déjà (*zait, zaio, zaigu…*) con
 | Lire / écrire | *irakurtzea / idaztea* |
 | Écouter de la musique | *musika entzutea* |
 | Chanter / danser | *abestea / dantzatzea* |
-| Cuisiner | *sukaldatzea* |
+| Cuisiner | *kozinatzea* |
 | Prendre des photos | *argazkiak ateratzea* |
 | Peindre / dessiner | *margotzea / marraztea* |
 | Voyager | *bidaiatzea* |
@@ -129,7 +129,7 @@ Toute la conjugaison NOR-NORI que tu connais déjà (*zait, zaio, zaigu…*) con
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Quel est ton loisir préféré ?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Mon loisir préféré est de cuisiner : chaque week-end, j'essaie une nouvelle recette.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Mon loisir préféré est de cuisiner : chaque week-end, j'essaie une nouvelle recette.
 
 ## Trois structures, trois nuances (révision subtile)
 
@@ -147,7 +147,7 @@ Toute la conjugaison NOR-NORI que tu connais déjà (*zait, zaio, zaigu…*) con
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

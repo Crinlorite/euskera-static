@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia"는 *ogi*(빵)에서 왔으며, 접미사 *-degi*는 ''...이 있는 곳''을 의미합니다.'
+  explanation: '"Okindegia"는 *okin*(제빵사)에서 왔으며, 접미사 *-degi*는 ''...이 있는 곳''을 의미합니다.'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: legatza(메를루사/헤이크)를 사고 싶습니다. 어느 가게로 가야 할까요?
@@ -102,7 +102,7 @@ Euskal Herria에서 장을 보러 갈 때, 특히 마을이나 동네에서는 �
 
 많은 가게 이름이 **-tegi**로 끝납니다(*n*이나 *l* 뒤에는 **-degi**, *okindegi*와 *arrandegi*처럼). 이것은 '...이 있는 곳'을 의미하는 오래된 접미사입니다:
 
-- *ogi* (빵) → **okindegia** (빵집)
+- *okin* (제빵사) → **okindegia** (빵집)
 - *haragi* (고기) → **harategia** (정육점)
 - *arrain* (생선) → **arrandegia** (생선 가게)
 - *gozo* (달콤한 것) → **gozotegia** (제과점)

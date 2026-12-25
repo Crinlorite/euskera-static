@@ -33,7 +33,8 @@ exercises:
   prompt: Maa ngi dem Madrid = Madril___ noa.
   answers:
   - era
-  explanation: 'Gannaaw konsonan, sufiks bi duggal na -e-: "Madril" → "Madrilera".'
+  - a
+  explanation: 'Gannaaw konsonan, sufiks bi duggal na -e-: "Madril" → "Madrilera". Ci turi barab, "Madrila" itam jub na.'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Lan mooy maanaa "Eskolara doa"?
@@ -159,7 +160,7 @@ Ngir laaj **lan** ngay def (ngir lan), dees na wax **Zertara zoaz?** te dees na 
 | *Zertara goaz mendira?* | *Ibiltzera.* — Ngir dox. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Ngir féey. |
 
-> **Modeel:** *(reen bu jëf bi: partisip bi amul -i, -tu walla -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ci wolof, li ko yamal mooy "ngir" + jëf bi.
+> **Modeel:** *(reen bu jëf bi: partisip bi amul -i, -tu, -du walla -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ci wolof, li ko yamal mooy "ngir" + jëf bi.
 
 ## Waxtaan bu ndaw
 

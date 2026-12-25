@@ -42,8 +42,8 @@ exercises:
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "„Das Kilo kostet 5 Euro“ = Kiloa bost ___ dago."
-  answers: ["eurotan"]
-  explanation: "Für Preise wie „kostet X Euro“ verwendet man den Inessiv ohne Artikel, weil eine Zahl davor steht: *eurotan* („in Euro“)."
+  answers: ["eurotan", "euroan"]
+  explanation: "Für Preise wie „kostet X Euro“ verwendet man den Inessiv: *eurotan* oder *euroan*. Beide Formen sind richtig."
 - id: ex-prec-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ Es gibt zwei gängige Strukturen:
 - **Kiloa X eurotan dago** — Das Kilo kostet X Euro.
    - *Kiloa hamar eurotan dago.* → Das Kilo kostet 10 Euro.
 
-> *Eurotan* bedeutet „in Euro“ (Inessiv ohne Artikel, wegen der Zahl davor). In der Alltagssprache ist es auch sehr üblich, einfach „*Hamar euro*“ ohne Verb zu hören, genau wie im Deutschen.
+> *Eurotan* bedeutet „in Euro“ (Inessiv); man sagt auch *euroan*: *Kiloa hamar euroan dago*. In der Alltagssprache ist es auch sehr üblich, einfach „*Hamar euro*“ ohne Verb zu hören, genau wie im Deutschen.
 
 ## Wenn du es teuer oder billig findest
 

@@ -19,6 +19,7 @@ exercises:
   prompt: Am doi frați = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: „Ditut” = „eu am (mai mulți/multe)” — formă a verbului „ukan” (a avea) NOR-NORK.
 - id: ex-zs-mc1
   type: multiple-choice

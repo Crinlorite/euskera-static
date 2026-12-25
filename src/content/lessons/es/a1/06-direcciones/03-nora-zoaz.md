@@ -23,8 +23,8 @@ exercises:
   - id: ex-nz-fb2
     type: fill-in-blank
     prompt: 'Voy a Madrid = Madril___ noa.'
-    answers: [era]
-    explanation: 'Tras consonante, el sufijo intercala -e-: "Madril" → "Madrilera".'
+    answers: [era, a]
+    explanation: 'Tras consonante, el sufijo intercala -e-: "Madril" → "Madrilera". En nombres de lugar también vale "Madrila".'
   - id: ex-nz-mc2
     type: multiple-choice
     prompt: '¿Qué significa "Eskolara doa"?'
@@ -119,7 +119,7 @@ Para preguntar a **qué** vas (con qué objetivo), se usa **Zertara zoaz?** y se
 | *Zertara goaz mendira?* | *Ibiltzera.* — A andar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nadar. |
 
-> **Patrón:** *(raíz del verbo: el participio sin -i, -tu o -du) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Es básicamente el "a + infinitivo" del castellano.
+> **Patrón:** *(raíz del verbo: el participio sin -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Es básicamente el "a + infinitivo" del castellano.
 
 ## Mini-conversación
 

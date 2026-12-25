@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: Melyik helyes szerkezet arra, hogy "imádok főzni"?
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + *-tzea* végű ige: (asko) gustatzen zait sukalda**tzea**. Az utolsó összekeveri a NOR-NORI-t (zait, nem naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: (az) olvasás
   - eu: idaztea
     es: (az) írás
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: (a) főzés
   - eu: bidaiatzea
     es: (az) utazás
@@ -86,7 +86,7 @@ exercises:
     es: Tudok festeni
   - eu: Dantzatzera noa
     es: Megyek táncolni
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: Éppen főzök
 ---
 
@@ -96,12 +96,12 @@ Mit csinálsz, amikor nem csinálsz semmit? Ez a lecke a **hobbikról** szól �
 
 Az A1-ből ismered a *gustatzen zait* szerkezetet dolgokkal (*kafea gustatzen zait*). Ahhoz, hogy egy **tevékenység** tessen, az ige főnévvé válik:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | Magyar | Baszk |
 |---|---|
 | Szeretek olvasni | *Irakurtzea gustatzen zait* |
-| Imádok főzni | *Asko gustatzen zait sukaldatzea* |
+| Imádok főzni | *Asko gustatzen zait kozinatzea* |
 | Szeret énekelni | *Abestea gustatzen zaio* |
 | Szeretünk utazni | *Bidaiatzea gustatzen zaigu* |
 | Egyáltalán nem szeretek korán kelni | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ Az egész NOR-NORI, amit már tudsz (*zait, zaio, zaigu…*), továbbra is érv�
 | Olvasni / írni | *irakurtzea / idaztea* |
 | Zenét hallgatni | *musika entzutea* |
 | Énekelni / táncolni | *abestea / dantzatzea* |
-| Főzni | *sukaldatzea* |
+| Főzni | *kozinatzea* |
 | Fényképezni | *argazkiak ateratzea* |
 | Festeni / rajzolni | *margotzea / marraztea* |
 | Utazni | *bidaiatzea* |
@@ -129,7 +129,7 @@ Az egész NOR-NORI, amit már tudsz (*zait, zaio, zaigu…*), továbbra is érv�
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Mi a kedvenc hobbid?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — A kedvenc hobbim a főzés: minden hétvégén kipróbálok egy új receptet.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — A kedvenc hobbim a főzés: minden hétvégén kipróbálok egy új receptet.
 
 ## Három szerkezet, három árnyalat (finom ismétlés)
 
@@ -147,7 +147,7 @@ Az egész NOR-NORI, amit már tudsz (*zait, zaio, zaigu…*), továbbra is érv�
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

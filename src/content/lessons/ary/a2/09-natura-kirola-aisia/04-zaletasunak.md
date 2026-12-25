@@ -24,9 +24,9 @@ exercises:
   type: multiple-choice
   prompt: شمن جملة مبنية مزيان باش تقول "كتعجبني الطيابة بزاف"؟
   options:
-  - Sukaldatu asko gustatzen zait
-  - Sukaldatzen dakit asko
-  - Asko gustatzen zait sukaldatzea
+  - Kozinatu asko gustatzen zait
+  - Kozinatzen dakit asko
+  - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
   explanation: '*Gustatzen zait* + فعل ب *-tzea*: (asko) gustatzen zait sukalda**tzea**. اللخرة كتخلط NOR-NORI (zait، ماشي naiz).'
@@ -51,7 +51,7 @@ exercises:
     es: القراية
   - eu: idaztea
     es: الكتابة
-  - eu: sukaldatzea
+  - eu: kozinatzea
     es: الطيابة
   - eu: bidaiatzea
     es: السفر
@@ -86,7 +86,7 @@ exercises:
     es: كنعرف نرسم
   - eu: Dantzatzera noa
     es: غادي نشطح
-  - eu: Sukaldatzen ari naiz
+  - eu: Kozinatzen ari naiz
     es: راني كنطيب
 ---
 
@@ -96,12 +96,12 @@ exercises:
 
 من A1 كتعرف *gustatzen zait* مع الحوايج (*kafea gustatzen zait*). باش يعجبك **نشاط**، الفعل كيولّي اسم:
 
-> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
+> **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 
 | الدارجة | الباسكية |
 |---|---|
 | كتعجبني القراية | *Irakurtzea gustatzen zait* |
-| كتعجبني الطيابة بزاف | *Asko gustatzen zait sukaldatzea* |
+| كتعجبني الطيابة بزاف | *Asko gustatzen zait kozinatzea* |
 | كيعجبو الغنا | *Abestea gustatzen zaio* |
 | كيعجبنا السفر | *Bidaiatzea gustatzen zaigu* |
 | ما كيعجبني تا شوية نفيق بكري | *Ez zait batere gustatzen goiz jaikitzea* |
@@ -115,7 +115,7 @@ exercises:
 | القراية / الكتابة | *irakurtzea / idaztea* |
 | تسمع الموسيقى | *musika entzutea* |
 | الغنا / الشطيح | *abestea / dantzatzea* |
-| الطيابة | *sukaldatzea* |
+| الطيابة | *kozinatzea* |
 | التصوير | *argazkiak ateratzea* |
 | الصباغة / الرسم | *margotzea / marraztea* |
 | السفر | *bidaiatzea* |
@@ -129,7 +129,7 @@ exercises:
 >
 > ***Zein da zure zaletasunik gogokoena**?* — شنو هي الهواية المفضلة ديالك؟
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — الهواية المفضلة ديالي هي الطيابة: كل ويكاند كنجرب وصفة جديدة.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — الهواية المفضلة ديالي هي الطيابة: كل ويكاند كنجرب وصفة جديدة.
 
 ## تلاتة ديال التراكيب، تلاتة ديال المعاني (مراجعة دقيقة)
 
@@ -147,7 +147,7 @@ exercises:
 >
 > *— Niri **mendira joatea** eta **argazkiak ateratzea**. Batzuetan biak batera. 😄 Eta zuri?*
 >
-> *— **Sukaldatzea** eta gero… **jatea**, noski.*
+> *— **Kozinatzea** eta gero… **jatea**, noski.*
 >
 > *— Hori ere zaletasuna da?*
 >

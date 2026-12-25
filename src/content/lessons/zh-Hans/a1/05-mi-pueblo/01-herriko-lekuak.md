@@ -55,6 +55,8 @@ exercises:
   answers:
   - Banketxera
   - banketxera
+  - Bankura
+  - bankura
   explanation: '"Banketxe"（银行）+ 表示方向的后缀 -ra = banketxera，“去银行”。'
 - id: ex-hl-fc
   type: flashcards

@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: Az *atsegina* és a *jatorra* egyaránt jó a "kedves" / "jó fej" jelentésre.
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Ő csendes, de én beszédes vagyok)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = beszédes, fecsegő — az *isila* ellentéte.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ A melléknevek szinte mindig ellentétpárokban járnak:
 
 | Baszk | Magyar | Ellentéte |
 |---|---|---|
-| *alaia* | vidám | *triste* (szomorú — de vigyázat, az állapot) |
+| *alaia* | vidám | *tristea* (szomorú; állapotként névelő nélkül: *triste nago*) |
 | *jatorra* | jó fej, rokonszenves | — |
 | *atsegina* | kedves, barátságos | — |
 | *ona* | jó | *txarra* (rossz) |

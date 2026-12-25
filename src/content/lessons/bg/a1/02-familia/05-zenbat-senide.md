@@ -19,6 +19,7 @@ exercises:
   prompt: Имам двама братя = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "аз имам (няколко неща)" — форма на "ukan" (имам) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice

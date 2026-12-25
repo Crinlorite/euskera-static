@@ -37,12 +37,16 @@ exercises:
   answers:
   - atsegina
   - jatorra
+  - sinpatikoa
   explanation: '*atsegina* oder *jatorra* können für "sympathisch" / "nett" verwendet werden.'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Er ist still, aber ich bin gesprächig)
   answers:
   - berritsua
+  - hiztuna
+  - hitzontzia
+  - berriketaria
   explanation: '*berritsua* = gesprächig, schwatzhaft — das Gegenteil von *isila*.'
 - id: ex-iza-fc
   type: flashcards
@@ -112,7 +116,7 @@ Die Adjektive kommen fast immer in gegensätzlichen Paaren vor:
 
 | Baskisch | Deutsch | Gegenteil |
 |---|---|---|
-| *alaia* | fröhlich | *triste* (traurig — aber Achtung, das ist ein Zustand) |
+| *alaia* | fröhlich | *tristea* (traurig; als Zustand ohne Artikel: *triste nago*) |
 | *jatorra* | nett, sympathisch | — |
 | *atsegina* | freundlich, angenehm | — |
 | *ona* | gut | *txarra* (schlecht) |

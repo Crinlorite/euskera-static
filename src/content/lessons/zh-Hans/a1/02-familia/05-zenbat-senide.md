@@ -19,6 +19,7 @@ exercises:
   prompt: 我有两个兄弟 = Bi anaia ___.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" =“我有（好几个）”——“ukan”（有，拥有）的 NOR-NORK 形式。'
 - id: ex-zs-mc1
   type: multiple-choice

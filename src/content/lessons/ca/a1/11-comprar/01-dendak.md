@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" ve d''*ogi* (pa); el sufix *-degi* significa "lloc on hi ha…".'
+  explanation: '"Okindegia" ve d''*okin* (forner); el sufix *-degi* significa "lloc on hi ha…".'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Vols comprar *legatza* (lluç). A quina botiga vas?
@@ -102,7 +102,7 @@ Quan vas a comprar a Euskal Herria, cada producte sol tenir la seva botiga espec
 
 Molts noms de botiga acaben en **-tegi** (o **-degi** rere *n* o *l*, com a *okindegi* i *arrandegi*), un sufix antic que significa "lloc on hi ha…":
 
-- *ogi* (pa) → **okindegia** (forn de pa)
+- *okin* (forner) → **okindegia** (forn de pa)
 - *haragi* (carn) → **harategia** (carnisseria)
 - *arrain* (peix) → **arrandegia** (peixateria)
 - *gozo* (dolç) → **gozotegia** (pastisseria)

@@ -53,6 +53,7 @@ exercises:
   prompt: لدي سريران في منزلي = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "أنا أملك (عدة أشياء)" — الفعل "ukan" مع مفعول به في صيغة الجمع.'
 - id: ex-09-02-fc
   type: flashcards

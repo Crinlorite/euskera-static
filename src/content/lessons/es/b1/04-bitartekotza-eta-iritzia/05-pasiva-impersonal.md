@@ -22,9 +22,9 @@ exercises:
   - id: ex-b1-bi-05-mc2
     type: multiple-choice
     prompt: '¿Cómo se forma el resultativo "está cerrado"?'
-    options: [ixten du, itxia da, itxita dago, ireki du]
+    options: [ixten du, itxi da, itxita dago, ireki du]
     answer: 2
-    explanation: '*Partizipio + -ta + dago/daude* = resultativo: "está/n cerrado/s". *Itxita dago* = está cerrado.'
+    explanation: '*Partizipio + -ta + dago/daude* = resultativo: "está/n cerrado/s". *Itxita dago* = está cerrado. *Itxi da*, en cambio, es la acción ("se ha cerrado"). El resultativo se hace también con artículo: *itxia dago*, *itxia da*.'
   - id: ex-b1-bi-05-mc3
     type: multiple-choice
     prompt: 'Pasiva con "izan": "Eraikina XX. mendean ___ zen" (fue construido).'
@@ -39,8 +39,8 @@ exercises:
   - id: ex-b1-bi-05-fb2
     type: fill-in-blank
     prompt: '"La puerta está abierta" → Atea ___ dago.'
-    answers: [irekita]
-    explanation: '*Irekita dago* = "está abierta". Resultativo con -ta.'
+    answers: [irekita, irekirik, irekia, zabalik, zabalduta, zabaldurik]
+    explanation: '*Irekita dago* = "está abierta". Resultativo con -ta. También valen *irekirik*, *irekia* y *zabalik*.'
   - id: ex-b1-bi-05-fc
     type: flashcards
     cards:
@@ -50,7 +50,7 @@ exercises:
       - { eu: -ta dago, es: está + adjetivo (resultado) }
       - { eu: -ta egon, es: estar (en estado de) }
       - { eu: -(r)ik egon, es: estar (variante de -ta) }
-      - { eu: -ia izan zen, es: fue + participio (pasiva) }
+      - { eu: -a izan zen, es: fue + participio (pasiva) }
       - { eu: idatzia izan zen, es: fue escrito }
       - { eu: argitaratu da, es: ha sido publicado / se ha publicado }
       - { eu: itxita, es: cerrado }

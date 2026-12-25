@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "una vez per selmana" }
 ---
 
-Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (xeres de casa). N'eusquera, los verbos suelen dase en forma de **participiu** (`-tu`, `-i`, `-n`), que ye la forma «de diccionariu»: *garbitu*, *prestatu*, *jaso*…
+Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (xeres de casa). N'eusquera, los verbos suelen dase en forma de **participiu** (`-tu`, `-i`, `-n`, `-o`…), que ye la forma «de diccionariu»: *garbitu*, *prestatu*, *jaso*…
 
 ## Verbos clave
 
@@ -134,6 +134,6 @@ Pa dicir cada cuántu faes una xera:
 
 - **Nork garbitzen ditu ontziak?** — ¿Quién friega los platos?
 - **Nor arduratzen da arropaz?** — ¿Quién s'encarga de la ropa?
-- **Zuri gustatzen zaizu sukaldatzea?** — ¿Préstate cocinar?
+- **Zuri gustatzen zaizu kozinatzea?** — ¿Préstate cocinar?
 
 > **Nota cultural:** les encuestes sobre'l repartu de xeres en casa son un clásicu nos manuales d'euskaltegi — y por una razón. Ye vocabulariu mui útil pa conversaciones reales con amigos y familia.

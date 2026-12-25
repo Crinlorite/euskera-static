@@ -129,6 +129,7 @@ Kàddu bu ñu miin mooy **(firnde)-(r)en + pozisyoŋ**. Firnde bi jël na jeniti
 | **parkearen ondoan** | ci wetu parkk bi |
 | **kutxaren barruan** | ci biiru boyet bi |
 | **bi mendien artean** | ci diggante ñaari tund yi |
+| **etxetik kanpo** | ci biti kër gi (moytul: ak *-tik*, du ak *-(r)en*) |
 
 Modeel: firnde bi jiitu na, pozisyoŋ bi **topp ci**. Ci wolof, safaanu loolu la: pozisyoŋ bi jiitu na ("ci kaw taabal bi").
 

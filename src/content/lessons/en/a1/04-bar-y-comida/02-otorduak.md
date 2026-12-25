@@ -117,7 +117,7 @@ Each meal of the day has its name in Basque, and knowing them will help you talk
 
 ## Hunger and thirst
 
-To say "I'm hungry" / "I'm thirsty", Basque uses the verb **izan** ("to be"), just like English — not "to have", as Spanish or French do:
+To say "I'm hungry" / "I'm thirsty", the simplest option in Basque is the verb **izan** ("to be"), just like in English (you will also hear *gosea dut*, literally "I have hunger"):
 
 - **Gose naiz.** — I'm hungry.
 - **Egarri naiz.** — I'm thirsty.

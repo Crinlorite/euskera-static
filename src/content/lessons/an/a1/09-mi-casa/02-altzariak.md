@@ -53,6 +53,7 @@ exercises:
   prompt: Tiengo dos leitos en a mía casa = Bi ohe ___ etxean.
   answers:
   - ditut
+  - dauzkat
   explanation: '"Ditut" = "yo tiengo (bellas cosas)" — verbo "ukan" con obcheto plural.'
 - id: ex-09-02-fc
   type: flashcards

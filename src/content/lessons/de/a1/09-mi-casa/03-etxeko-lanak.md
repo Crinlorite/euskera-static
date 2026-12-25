@@ -74,7 +74,7 @@ exercises:
     - { eu: "astean behin", es: "einmal pro Woche" }
 ---
 
-In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** (Hausarbeiten) zu sprechen. Im Baskischen stehen die Verben normalerweise im **Partizip** (`-tu`, `-i`, `-n`), der „Wörterbuchform“: *garbitu*, *prestatu*, *jaso*…
+In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** (Hausarbeiten) zu sprechen. Im Baskischen stehen die Verben normalerweise im **Partizip** (`-tu`, `-i`, `-n`, `-o`…), der „Wörterbuchform“: *garbitu*, *prestatu*, *jaso*…
 
 ## Schlüsselverben
 
@@ -134,6 +134,6 @@ Um zu sagen, wie oft du eine Aufgabe erledigst:
 
 - **Nork garbitzen ditu ontziak?** — Wer spült das Geschirr?
 - **Nor arduratzen da arropaz?** — Wer kümmert sich um die Wäsche?
-- **Zuri gustatzen zaizu sukaldatzea?** — Kochst du gerne?
+- **Zuri gustatzen zaizu kozinatzea?** — Kochst du gerne?
 
 > **Kultureller Hinweis:** Umfragen zur Aufgabenverteilung im Haushalt sind ein Klassiker in den Lehrbüchern der *euskaltegis* – und das aus gutem Grund. Es ist ein sehr nützlicher Wortschatz für echte Gespräche mit Freunden und Familie.
