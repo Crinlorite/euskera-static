@@ -111,7 +111,7 @@ Dans les textes plus formels ou lorsque tu veux insister sur l'interdiction, la 
 | Français | Basque |
 |---|---|
 | Ne prends pas ceci | *Ez ezazu hartu hau* |
-| N'oublie pas | *Ez ezazu ahaztu* |
+| N'oublie pas | *Ez ezazu ahatz* |
 | N'ouvre pas | *Ez ezazu ireki* |
 
 > Cette forme se rencontre davantage à l'écrit, sur les panneaux et dans un registre soutenu. Dans la langue de tous les jours, *ez hartu*, *ez ahaztu*, *ez ireki* sont parfaitement valables et beaucoup plus courants.

@@ -111,7 +111,7 @@ In more formal texts or when you want to emphasize the prohibition, the form wit
 | English | Basque |
 |---|---|
 | Don't take this | *Ez ezazu hartu hau* |
-| Don't forget | *Ez ezazu ahaztu* |
+| Don't forget | *Ez ezazu ahatz* |
 | Don't open | *Ez ezazu ireki* |
 
 > This form is seen more in writing, on signs, and in a formal register. In daily speech, *ez hartu*, *ez ahaztu*, and *ez ireki* are perfectly valid and much more common.

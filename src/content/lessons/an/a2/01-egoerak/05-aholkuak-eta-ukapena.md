@@ -111,7 +111,7 @@ En textos mas formals u cuan quiers enfatizar a prohibición, amaneix a forma co
 | Aragonés | Basco |
 |---|---|
 | No prendas isto | *Ez ezazu hartu hau* |
-| No xublides | *Ez ezazu ahaztu* |
+| No xublides | *Ez ezazu ahatz* |
 | No ubras | *Ez ezazu ireki* |
 
 > Ista forma se veye mas en escritos, en cartels y en rechistro elevau. En a fabla diaria *ez hartu*, *ez ahaztu*, *ez ireki* son perfectament validas y muito mas comuns.

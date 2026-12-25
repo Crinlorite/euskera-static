@@ -111,7 +111,7 @@ En tèxtes mès formali o quan vòs emfatizar era proïbicion, apareish era form
 | Aranés | Basc |
 |---|---|
 | Non prengues açò | *Ez ezazu hartu hau* |
-| Non desbrembes | *Ez ezazu ahaztu* |
+| Non desbrembes | *Ez ezazu ahatz* |
 | Non daurisses | *Ez ezazu ireki* |
 
 > Aguesta forma se ve mès en escrits, en cartèls e en registre elevat. Ena parla quotidiana, *ez hartu*, *ez ahaztu*, *ez ireki* son perfèctament valides e fòrça mès comunes.

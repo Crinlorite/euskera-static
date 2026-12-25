@@ -111,7 +111,7 @@ Nei testi più formali o quando vuoi enfatizzare il divieto, appare la forma con
 | Italiano | Basco |
 |---|---|
 | Non prendere questo | *Ez ezazu hartu hau* |
-| Non dimenticare | *Ez ezazu ahaztu* |
+| Non dimenticare | *Ez ezazu ahatz* |
 | Non aprire | *Ez ezazu ireki* |
 
 > Questa forma si trova più spesso negli scritti, sui cartelli e in un registro elevato. Nel parlato quotidiano, *ez hartu*, *ez ahaztu*, *ez ireki* sono perfettamente valide e molto più comuni.

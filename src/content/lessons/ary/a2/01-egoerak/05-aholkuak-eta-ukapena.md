@@ -111,7 +111,7 @@ exercises:
 | الدارجة | الباسكية |
 |---|---|
 | ما تاخدش هادا | *Ez ezazu hartu hau* |
-| ما تنساش | *Ez ezazu ahaztu* |
+| ما تنساش | *Ez ezazu ahatz* |
 | ما تحلش | *Ez ezazu ireki* |
 
 > هاد الصيغة كتبان كثر فالكتابة، فاللوحات وفالكلام الرسمي. فالهضرة اليومية *ez hartu*، *ez ahaztu*، *ez ireki* صحاح ومستعملين كثر بزاف.

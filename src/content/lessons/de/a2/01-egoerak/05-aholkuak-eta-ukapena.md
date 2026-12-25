@@ -111,7 +111,7 @@ In formelleren Texten oder wenn du das Verbot betonen möchtest, erscheint die F
 | Deutsch | Baskisch |
 |---|---|
 | Nimm das nicht | *Ez ezazu hartu hau* |
-| Vergiss nicht | *Ez ezazu ahaztu* |
+| Vergiss nicht | *Ez ezazu ahatz* |
 | Öffne nicht | *Ez ezazu ireki* |
 
 > Diese Form findet man eher in Schriftstücken, auf Schildern und in gehobener Sprache. In der Alltagssprache sind *ez hartu*, *ez ahaztu*, *ez ireki* vollkommen korrekt und viel gebräuchlicher.

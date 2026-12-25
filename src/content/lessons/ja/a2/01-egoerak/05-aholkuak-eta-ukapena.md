@@ -111,7 +111,7 @@ exercises:
 | 日本語 | バスク語 |
 |---|---|
 | これを取らないでください | *Ez ezazu hartu hau* |
-| 忘れないでください | *Ez ezazu ahaztu* |
+| 忘れないでください | *Ez ezazu ahatz* |
 | 開けないでください | *Ez ezazu ireki* |
 
 > この形は、書き言葉、看板、改まった表現でより多く見られます。日常会話では、*ez hartu*、*ez ahaztu*、*ez ireki* が全く問題なく使え、はるかに一般的です。

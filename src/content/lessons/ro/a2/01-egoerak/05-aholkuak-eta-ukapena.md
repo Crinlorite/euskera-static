@@ -111,7 +111,7 @@ Cea mai simplă formă și cea pe care o vei folosi cel mai des:
 | Română | Bască |
 |---|---|
 | Nu lua asta | *Ez ezazu hartu hau* |
-| Nu uita | *Ez ezazu ahaztu* |
+| Nu uita | *Ez ezazu ahatz* |
 | Nu deschide | *Ez ezazu ireki* |
 
 > Această formă se întâlnește mai mult în scris, pe afișe și într-un registru elevat. În vorbirea de zi cu zi, *ez hartu*, *ez ahaztu*, *ez ireki* sunt perfect valabile și mult mai comune.

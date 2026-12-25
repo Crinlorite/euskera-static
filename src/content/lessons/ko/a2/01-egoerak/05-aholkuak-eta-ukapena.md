@@ -111,7 +111,7 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 이건 먹지 마 | *Ez ezazu hartu hau* |
-| 잊지 마 | *Ez ezazu ahaztu* |
+| 잊지 마 | *Ez ezazu ahatz* |
 | 열지 마 | *Ez ezazu ireki* |
 
 > 이 형태는 글, 표지판, 격식 있는 상황에서 더 많이 보입니다. 일상 대화에서는 *ez hartu*, *ez ahaztu*, *ez ireki*가 완벽하게 유효하며 훨씬 더 흔하게 쓰입니다.

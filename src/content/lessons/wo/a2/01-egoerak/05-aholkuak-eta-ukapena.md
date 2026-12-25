@@ -111,7 +111,7 @@ Ci mbind yu tedd, walla boo bëggee dëgëral tere bi, anam ak *ezazu* di feeñ:
 | Wolof | Euskera |
 |---|---|
 | Bul jël lii | *Ez ezazu hartu hau* |
-| Bul fàtte | *Ez ezazu ahaztu* |
+| Bul fàtte | *Ez ezazu ahatz* |
 | Bul ubbi | *Ez ezazu ireki* |
 
 > Anam bii gën a feeñ ci mbind, ci pankart, ak ci wax bu tedd. Ci wax bu bés bi *ez hartu*, *ez ahaztu*, *ez ireki* baax nañu lool te gën a bare.

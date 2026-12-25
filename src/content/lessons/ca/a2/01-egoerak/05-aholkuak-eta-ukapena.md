@@ -111,7 +111,7 @@ En textos més formals o quan vols emfatitzar la prohibició, apareix la forma a
 | Català | Basc |
 |---|---|
 | No agafis això | *Ez ezazu hartu hau* |
-| No oblidis | *Ez ezazu ahaztu* |
+| No oblidis | *Ez ezazu ahatz* |
 | No obris | *Ez ezazu ireki* |
 
 > Aquesta forma es veu més en escrits, en cartells i en un registre elevat. En la parla diària *ez hartu*, *ez ahaztu*, *ez ireki* són perfectament vàlides i molt més comunes.

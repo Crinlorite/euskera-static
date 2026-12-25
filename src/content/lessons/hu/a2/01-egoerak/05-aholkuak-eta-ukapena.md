@@ -111,7 +111,7 @@ Hivatalosabb szövegekben, vagy ha nyomatékosítani akarod a tiltást, az *ezaz
 | Magyar | Baszk |
 |---|---|
 | Ne vedd ezt | *Ez ezazu hartu hau* |
-| Ne felejtsd el | *Ez ezazu ahaztu* |
+| Ne felejtsd el | *Ez ezazu ahatz* |
 | Ne nyisd ki | *Ez ezazu ireki* |
 
 > Ez az alak inkább írásban, táblákon és választékos nyelvhasználatban látható. A mindennapi beszédben az *ez hartu*, *ez ahaztu*, *ez ireki* teljesen helyes és sokkal gyakoribb.

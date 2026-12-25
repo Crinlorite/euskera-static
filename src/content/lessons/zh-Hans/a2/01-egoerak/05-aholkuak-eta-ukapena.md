@@ -111,7 +111,7 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 不要拿这个 | *Ez ezazu hartu hau* |
-| 不要忘记 | *Ez ezazu ahaztu* |
+| 不要忘记 | *Ez ezazu ahatz* |
 | 不要打开 | *Ez ezazu ireki* |
 
 > 这种形式更多地出现在书面语、标牌和正式语体中。在日常口语中，*ez hartu*、*ez ahaztu*、*ez ireki* 完全正确，而且常用得多。

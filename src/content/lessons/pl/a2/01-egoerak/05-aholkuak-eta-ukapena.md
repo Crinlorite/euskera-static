@@ -111,7 +111,7 @@ W bardziej formalnych tekstach lub gdy chcesz podkreślić zakaz, pojawia się f
 | Polski | Baskijski |
 |---|---|
 | Nie bierz tego | *Ez ezazu hartu hau* |
-| Nie zapomnij | *Ez ezazu ahaztu* |
+| Nie zapomnij | *Ez ezazu ahatz* |
 | Nie otwieraj | *Ez ezazu ireki* |
 
 > Ta forma jest częściej spotykana w tekstach pisanych, na plakatach i w rejestrze oficjalnym. W mowie potocznej formy *ez hartu*, *ez ahaztu*, *ez ireki* są w pełni poprawne i znacznie częstsze.

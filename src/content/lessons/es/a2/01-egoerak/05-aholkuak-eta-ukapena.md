@@ -82,7 +82,7 @@ En textos más formales o cuando quieres enfatizar la prohibición, aparece la f
 | Castellano | Euskera |
 |---|---|
 | No tomes esto | *Ez ezazu hartu hau* |
-| No olvides | *Ez ezazu ahaztu* |
+| No olvides | *Ez ezazu ahatz* |
 | No abras | *Ez ezazu ireki* |
 
 > Esta forma se ve más en escritos, en carteles y en registro elevado. En el habla diaria *ez hartu*, *ez ahaztu*, *ez ireki* son perfectamente válidas y mucho más comunes.

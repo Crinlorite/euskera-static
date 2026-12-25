@@ -111,7 +111,7 @@ En testos más formales o cuando quies enfatizar la prohibición, apaez la forma
 | Asturianu | Eusquera |
 |---|---|
 | Nun tomes esto | *Ez ezazu hartu hau* |
-| Nun escaezas | *Ez ezazu ahaztu* |
+| Nun escaezas | *Ez ezazu ahatz* |
 | Nun abras | *Ez ezazu ireki* |
 
 > Esta forma vese más n'escritos, en cartelos y en rexistru eleváu. Na fala diaria *ez hartu*, *ez ahaztu*, *ez ireki* son dafechu válides y muncho más comunes.
