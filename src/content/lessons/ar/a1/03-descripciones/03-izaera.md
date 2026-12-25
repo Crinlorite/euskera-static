@@ -5,7 +5,7 @@ code: 03-izaera
 unit: 03-descripciones
 level: a1
 order: 3
-title: الشخصية (*izaera*)
+title: الشخصية (izaera)
 estimatedMinutes: 10
 covers:
 - character

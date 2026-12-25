@@ -123,7 +123,7 @@ exercises:
 | 及物动词 | 分词（去掉典型的词尾）+ *dezaket* 等 | *Liburua **irakur dezakezu*** (你能读这本书) |
 | 不及物动词 | 分词（去掉典型的词尾） + *naiteke* 等 | *Etor **zaitezke**?* (你能来吗？) |
 
-> **动词词根：**在 ahalera 中，分词会“缩短”（这就是词根，即 *aditzoina*）：词尾 *-i* 脱落（*irakurri → irakur*，*ikusi → ikus*，*etorri → etor*），*-tu / -du* 也会脱落（*ulertu → uler*，*hartu → har*，*saldu → sal*）；以 *-n* 结尾的不变（*jan → jan*，*egin → egin*）。这是一个典型的正式用法标记。
+> **动词词根**：在 ahalera 中，分词会“缩短”（这就是词根，即 *aditzoina*）：词尾 *-i* 脱落（*irakurri → irakur*，*ikusi → ikus*，*etorri → etor*），*-tu / -du* 也会脱落（*ulertu → uler*，*hartu → har*，*saldu → sal*）；以 *-n* 结尾的不变（*jan → jan*，*egin → egin*）。这是一个典型的正式用法标记。
 
 ## *Ezin* — 不能
 
@@ -187,4 +187,4 @@ ahalera 的否定形式有它自己的专用词：**ezin**。
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **教学提示：**在A2级别，最有用的是熟练掌握用 *ezin dut* / *ezin naiz etorri* 表达“我不能”，以及用 *ahal duzu?* 进行提问。ahalera 形式 (*dezaket, naiteke*) 你将通过阅读逐渐掌握。B1单元会对此进行深入讲解。
+> **教学提示**：在A2级别，最有用的是熟练掌握用 *ezin dut* / *ezin naiz etorri* 表达“我不能”，以及用 *ahal duzu?* 进行提问。ahalera 形式 (*dezaket, naiteke*) 你将通过阅读逐渐掌握。B1单元会对此进行深入讲解。

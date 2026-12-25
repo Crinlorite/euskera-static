@@ -169,4 +169,4 @@ exercises:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — 私は学生ですが、店員としても働いています。
 - *Bera erizaina da, ospitalean lan egiten du.* — 彼/彼女は看護師で、病院で働いています。
 
-> **注：**バスク語では、「私は男性看護師です」も「私は女性看護師です」も同じように**erizaina naiz**と言います。名詞に性の区別はありません。文脈やその人の名前で区別します。
+> **注**：バスク語では、「私は男性看護師です」も「私は女性看護師です」も同じように**erizaina naiz**と言います。名詞に性の区別はありません。文脈やその人の名前で区別します。

@@ -151,7 +151,7 @@ exercises:
 
 一般性的问题是 **Nondik nora?**：“从哪里到哪里？”。
 
-> **小技巧：**关于地点的三个基本问题是：***Non?***（在），***Nora?***（去），***Nondik?***（来）。对应的三个后缀是：**-an / -ra / -tik**。几乎所有关于地点的表达都离不开这三者。
+> **小技巧**：关于地点的三个基本问题是：***Non?***（在），***Nora?***（去），***Nondik?***（来）。对应的三个后缀是：**-an / -ra / -tik**。几乎所有关于地点的表达都离不开这三者。
 
 ## NON / NORA / NONDIK 总结表
 
@@ -185,4 +185,4 @@ exercises:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — 我也去超市！我们一起走吧。
 
-> **要避免的常见错误：**混淆 *Bilbon*（在毕尔巴鄂）、*Bilbora*（去毕尔巴鄂）和 *Bilbotik*（从毕尔巴鄂）。另外，在 NONDIK 中，不要忘记元音后加 `-tik`，辅音后插入 `-e-`（以 -n 或 -l 结尾的地名也可用 `-dik`：*Madrildik*）。用同一个词练习这三个后缀：*etxean / etxera / etxetik*；*Bilbon / Bilbora / Bilbotik*。当你能脱口而出时，就掌握了。
+> **要避免的常见错误**：混淆 *Bilbon*（在毕尔巴鄂）、*Bilbora*（去毕尔巴鄂）和 *Bilbotik*（从毕尔巴鄂）。另外，在 NONDIK 中，不要忘记元音后加 `-tik`，辅音后插入 `-e-`（以 -n 或 -l 结尾的地名也可用 `-dik`：*Madrildik*）。用同一个词练习这三个后缀：*etxean / etxera / etxetik*；*Bilbon / Bilbora / Bilbotik*。当你能脱口而出时，就掌握了。

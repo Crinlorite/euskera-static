@@ -5,7 +5,7 @@ code: 01-jatetxean-sartu
 unit: 12-restaurante
 level: a1
 order: 1
-title: 到达餐厅 (*jatetxean sartu*)
+title: 到达餐厅 (jatetxean sartu)
 estimatedMinutes: 10
 covers:
 - restaurant-vocab

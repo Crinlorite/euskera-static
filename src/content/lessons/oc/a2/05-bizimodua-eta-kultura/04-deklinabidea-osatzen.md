@@ -166,7 +166,7 @@ Ja vedetz *NON* (-an: en) en A1. **NONGO** e **NOIZKO** convertissen un lòc o u
 |---|---|
 | Era gent **de** Bilbao | *Bilbo**ko** jendea* |
 | Eth musèu **de** Donosti | *Donostia**ko** museoa* |
-| Eth jornau **d'**aué | *Gaur**ko** egunkaria* |
+| Eth jornau **d**'aué | *Gaur**ko** egunkaria* |
 | Er examen **de** deman | *Bihar**ko** azterketa* |
 | Era hèsta **de** junhsèga | *Uztaileko jaia* |
 

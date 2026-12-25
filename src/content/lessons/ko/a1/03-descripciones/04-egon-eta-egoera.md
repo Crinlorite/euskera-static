@@ -115,7 +115,7 @@ exercises:
 | zuek | **zaudete** | (당신들은) ~한 상태이다, 있다 |
 | haiek | **daude** | (그들은) ~한 상태이다, 있다 |
 
-> 이 형태들이 있으면 *zer moduz?*에 문장 전체로 대답할 수 있습니다: *ondo nago*("잘 지내요"). *izan*과 똑같이 시작합니다(**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude). 나머지는 다릅니다.
+> 이 형태들이 있으면 <em>zer moduz?</em>에 문장 전체로 대답할 수 있습니다: *ondo nago*("잘 지내요"). *izan*과 똑같이 시작합니다(**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude). 나머지는 다릅니다.
 
 ## 대표적인 상태 표현: 어미 -a 없음
 

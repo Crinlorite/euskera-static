@@ -103,7 +103,7 @@ exercises:
 | *larunbata* | 토요일 | larun + bata |
 | *igandea* | 일요일 | 역사적인 공휴일 |
 
-> **암기 팁:** **aste**(주)라는 단어는 평일의 시작 부분에 나타납니다. *Astelehen-, astearte-, asteazken-*은 거의 주의 시작, 중간, 끝을 소리 내어 세는 것과 같습니다.
+> **암기 팁:** **aste**(주)라는 단어는 평일의 시작 부분에 나타납니다. <em>Astelehen-, astearte-, asteazken-</em>은 거의 주의 시작, 중간, 끝을 소리 내어 세는 것과 같습니다.
 
 ## "월요일에"라고 말하기 — 접미사 `-(e)an`
 

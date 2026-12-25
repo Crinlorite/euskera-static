@@ -126,4 +126,4 @@ exercises:
 - *Harategi**ra** joango naiz.* — 我要去肉店。
 - *Fruta-denda**ra** joaten naiz astero.* — 我每周都去水果店。
 
-> **文化小贴士：**许多家庭仍然分开购物：在社区的 *arrandegia* 买鱼，在 *okindegia* 买面包，只有其他东西才去超市买。因此，经常可以听到 “*okindegira noa*” 这样的日常表达。
+> **文化小贴士**：许多家庭仍然分开购物：在社区的 *arrandegia* 买鱼，在 *okindegia* 买面包，只有其他东西才去超市买。因此，经常可以听到 “*okindegira noa*” 这样的日常表达。

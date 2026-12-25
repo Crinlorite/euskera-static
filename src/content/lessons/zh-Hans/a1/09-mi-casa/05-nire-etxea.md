@@ -153,4 +153,4 @@ exercises:
 | *erdigunea* | 市中心 |
 | *aldiriak* | 郊区 |
 
-> **建议：**在课堂上谈论你的家时，不要试图翻译每一个细节。坚持使用简短、正确的句子。*"Bi logela ditut, sukalde txiki bat eta egongela handia"* 是比一个充满错误的长句更好的描述。
+> **建议**：在课堂上谈论你的家时，不要试图翻译每一个细节。坚持使用简短、正确的句子。*"Bi logela ditut, sukalde txiki bat eta egongela handia"* 是比一个充满错误的长句更好的描述。

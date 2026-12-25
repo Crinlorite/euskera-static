@@ -173,4 +173,4 @@ exercises:
 - *Ezin dut, gaixorik nago**elako**.* — 我不行，**因为**我病了。
 - *Ezin dut, amarekin egon behar duda**lako**.* — 我不行，**因为**我得陪我妈妈。
 
-> **文化小贴士：**在巴斯克语学校（*euskaltegi*）和正式场合，*hitzordua* 通常指具体的预约（看医生、理发）。在朋友之间，使用 *geratu* + *-ekin* 更为自然，一般不用 *hitzordua* 这个词，除非你想强调这是一件正式的事情。
+> **文化小贴士**：在巴斯克语学校（*euskaltegi*）和正式场合，*hitzordua* 通常指具体的预约（看医生、理发）。在朋友之间，使用 *geratu* + *-ekin* 更为自然，一般不用 *hitzordua* 这个词，除非你想强调这是一件正式的事情。

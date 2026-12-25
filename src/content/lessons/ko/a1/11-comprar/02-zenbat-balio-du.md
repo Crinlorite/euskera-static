@@ -112,4 +112,4 @@ exercises:
 - **Txartelaz ordain dezaket?** — 카드로 계산할 수 있나요?
 - **Hemen daukazu kanbioa.** — 여기 거스름돈 있습니다.
 
-> **문화 노트:** 많은 동네 작은 가게에서는 여전히 현금 결제가 일반적이므로, 처음 방문하는 곳이라면 *txartelaz ordain dezaket?*은 유용한 질문입니다.
+> **문화 노트:** 많은 동네 작은 가게에서는 여전히 현금 결제가 일반적이므로, 처음 방문하는 곳이라면 <em>txartelaz ordain dezaket?</em>은 유용한 질문입니다.

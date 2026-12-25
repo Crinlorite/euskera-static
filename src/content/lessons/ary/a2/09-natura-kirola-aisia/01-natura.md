@@ -120,7 +120,7 @@ exercises:
 | الموجات | *olatuak* |
 | الجرف | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — هاد الصيف غادي نعومو فالواد، حيت فالبلاج كاين الناس بزاف بزاف. (الـ*-egi* والـ*eta* ديال السبب، خدامين.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — هاد الصيف غادي نعومو فالواد، حيت فالبلاج كاين الناس بزاف بزاف. (الـ<em>-egi</em> والـ*eta* ديال السبب، خدامين.)
 
 ## وصف المنظر
 

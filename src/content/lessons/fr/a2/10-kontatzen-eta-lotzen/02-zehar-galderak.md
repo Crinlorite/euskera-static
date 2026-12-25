@@ -147,8 +147,8 @@ Ce dernier *ea…!* utilisé seul est du pur basque parlé : un souhait + du sus
 
 Ne confonds pas la question indirecte avec l'affirmation indirecte (unité 04) :
 
-> *Esan dit etorriko **dela**.* — Il/Elle m'a dit **qu'**il/elle viendra. (affirmation → **-la**)
+> *Esan dit etorriko **dela**.* — Il/Elle m'a dit **qu**'il/elle viendra. (affirmation → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Il/Elle m'a demandé **s'**il ou **si** elle viendra. (question → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Il/Elle m'a demandé **s**'il ou **si** elle viendra. (question → **-n**)
 
 **Que = -la · Si = (ea) -n.** Avec cette antisèche, la leçon est dans la poche.

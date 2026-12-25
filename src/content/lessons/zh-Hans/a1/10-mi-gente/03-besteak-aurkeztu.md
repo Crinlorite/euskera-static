@@ -143,4 +143,4 @@ exercises:
 - *Hau **ez da** Egoitz.* — 这位不是 Egoitz。
 - *Bera **ez da** mediku, irakaslea da.* — 他/她不是医生，是老师。
 
-> **技巧：**为了不搞混词序，请记住在否定句中，**ez 总是紧挨在变位动词的前面**：*ez da*, *ez naiz*, *ez gara*。
+> **技巧**：为了不搞混词序，请记住在否定句中，**ez 总是紧挨在变位动词的前面**：*ez da*, *ez naiz*, *ez gara*。

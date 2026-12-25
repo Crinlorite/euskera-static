@@ -173,4 +173,4 @@ exercises:
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **注意：**在这段文字中，*zen* (曾是) 和 *zegoen* (曾在) 与我们将在接下来几课中学习的其他形式并存。这就是第二单元的核心：将各种过去时形式串联起来进行叙述。
+> **注意**：在这段文字中，*zen* (曾是) 和 *zegoen* (曾在) 与我们将在接下来几课中学习的其他形式并存。这就是第二单元的核心：将各种过去时形式串联起来进行叙述。

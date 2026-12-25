@@ -187,4 +187,4 @@ exercises:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **文化メモ：***auzo-elkarteak*（住民協会）は、バスク地方の多くの町で社会生活の基本的な要素です。お祭り、バスク語のワークショップ、山へのハイキング、環境キャンペーンなどを企画します。参加することは、実際に使われている言語を練習する最良の方法の一つです。
+> **文化メモ**：*auzo-elkarteak*（住民協会）は、バスク地方の多くの町で社会生活の基本的な要素です。お祭り、バスク語のワークショップ、山へのハイキング、環境キャンペーンなどを企画します。参加することは、実際に使われている言語を練習する最良の方法の一つです。

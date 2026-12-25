@@ -145,7 +145,7 @@ exercises:
 | **Joan nintzen** (分析形 + 分詞) | 一回的、完結した、完了した出来事 | *Atzo Bilbora **joan nintzen** zortzietan.* (= 昨日8時にビルバオへ行きました) |
 | **Nindoan** (統合形) | 進行中の行動、習慣、過去の描写 | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= ビルバオへ向かっていた時、知人を見かけました) |
 
-> **簡単なルール：**統合形 (*nindoan, nentorren, nenbilen*) は過去の**情景**を描写します。分詞を使った形 (*joan nintzen, etorri nintzen*) は過去の**出来事**を伝えます。この違いは、日本語の「向かっていた／行っていた」（情景）と「行った」（出来事）の違いに似ています。
+> **簡単なルール**：統合形 (*nindoan, nentorren, nenbilen*) は過去の**情景**を描写します。分詞を使った形 (*joan nintzen, etorri nintzen*) は過去の**出来事**を伝えます。この違いは、日本語の「向かっていた／行っていた」（情景）と「行った」（出来事）の違いに似ています。
 
 ## NOR-NORK 型の統合動詞: *neukan*, *nekien*
 
@@ -161,4 +161,4 @@ exercises:
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **学習上の注意：**A2レベルで全ての統合動詞の形をマスターする必要はありません。重要なのは、出てきた時に**見分けられる**こと、そして少なくとも *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* を使いこなせることです。残りは読解を通じて定着していきます。
+> **学習上の注意**：A2レベルで全ての統合動詞の形をマスターする必要はありません。重要なのは、出てきた時に**見分けられる**こと、そして少なくとも *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* を使いこなせることです。残りは読解を通じて定着していきます。

@@ -111,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | 승합차로 |
 | zaldi (말) | **zaldiz** | 말을 타고 |
 
-> 접미사는 모음 뒤에서는 **`-z`**, 자음 뒤에서는 **`-ez`**입니다 (*autobus → autobusez*). 실제로는 거의 모든 교통수단 명칭이 모음으로 끝나므로, 기본 공식은 **교통수단 + z**입니다. 거리에서는 *kotxez*도 듣습니다. Euskaltzaindia는 *auto*(*autoz*)를 권합니다.
+> 접미사는 모음 뒤에서는 **`-z`**, 자음 뒤에서는 <strong>`-ez`</strong>입니다 (*autobus → autobusez*). 실제로는 거의 모든 교통수단 명칭이 모음으로 끝나므로, 기본 공식은 **교통수단 + z**입니다. 거리에서는 *kotxez*도 듣습니다. Euskaltzaindia는 *auto*(*autoz*)를 권합니다.
 
 ## 전체 예문
 

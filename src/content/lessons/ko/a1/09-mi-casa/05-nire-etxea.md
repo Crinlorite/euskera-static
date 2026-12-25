@@ -153,4 +153,4 @@ exercises:
 | *erdigunea* | 시내 중심 |
 | *aldiriak* | 교외 / 외곽 |
 
-> **팁:** 수업에서 자신의 집에 대해 이야기할 때, 모든 세부 사항을 번역하려고 하지 마세요. 짧고 잘 만들어진 문장을 사용하세요. *"Bi logela ditut, sukalde txiki bat eta egongela handia"*는 오류로 가득 찬 긴 문장보다 더 좋은 묘사입니다.
+> **팁:** 수업에서 자신의 집에 대해 이야기할 때, 모든 세부 사항을 번역하려고 하지 마세요. 짧고 잘 만들어진 문장을 사용하세요. <em>"Bi logela ditut, sukalde txiki bat eta egongela handia"</em>는 오류로 가득 찬 긴 문장보다 더 좋은 묘사입니다.

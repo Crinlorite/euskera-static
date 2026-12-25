@@ -206,4 +206,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **文化小贴士：**在 *Euskal Herria* 的典型讨论中，*Donostiako pintxoak Bilbokoak baino hobeak dira*（多诺斯蒂亚的 pintxo 比毕尔巴鄂的好）是一个经典的友好争论话题。现实是：每个地区都为自己的 pintxo 辩护，而且都非常好吃。
+> **文化小贴士**：在 *Euskal Herria* 的典型讨论中，*Donostiako pintxoak Bilbokoak baino hobeak dira*（多诺斯蒂亚的 pintxo 比毕尔巴鄂的好）是一个经典的友好争论话题。现实是：每个地区都为自己的 pintxo 辩护，而且都非常好吃。

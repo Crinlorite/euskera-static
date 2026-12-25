@@ -166,7 +166,7 @@ Vous avez déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO*
 |---|---|
 | Les gens **de** Bilbao | *Bilbo**ko** jendea* |
 | Le musée **de** Donosti | *Donostia**ko** museoa* |
-| Le journal **d'**aujourd'hui | *Gaur**ko** egunkaria* |
+| Le journal **d**'aujourd'hui | *Gaur**ko** egunkaria* |
 | L'examen **de** demain | *Bihar**ko** azterketa* |
 | La fête **de** juillet | *Uztaileko jaia* |
 

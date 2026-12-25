@@ -134,7 +134,7 @@ exercises:
 | dut (가지다/완료 조동사) | **izango dut** | *Denbora izango dut.* — 시간이 있을 것입니다. |
 | nago (있다) | **egongo naiz** | *Etxean egongo naiz.* — 집에 있을 것입니다. |
 
-참고: *izan*은 **'이다'**와 **'가지다'** 두 가지 의미로 쓰이며, 조동사(*izango naiz* / *izango dut*)로 구분합니다.
+참고: *izan*은 <strong>'이다'</strong>와 **'가지다'** 두 가지 의미로 쓰이며, 조동사(*izango naiz* / *izango dut*)로 구분합니다.
 
 ## 문맥 속 예시
 

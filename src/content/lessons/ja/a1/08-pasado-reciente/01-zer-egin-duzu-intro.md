@@ -91,7 +91,7 @@ exercises:
 | *etortzen naiz* | **etorri naiz** | 来る → 来た |
 | *ikusten dut* | **ikusi dut** | 見る → 見た |
 
-> **比べてみましょう：**習慣的現在形と最近の過去形の違いです。
+> **比べてみましょう**：習慣的現在形と最近の過去形の違いです。
 >
 > - *Egunero euskaltegira **joaten naiz**.* — 毎日バスク語学校に行きます。
 > - *Gaur goizean euskaltegira **joan naiz**.* — 今朝、バスク語学校に行きました。
@@ -138,4 +138,4 @@ exercises:
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **要点：**コツは、各動詞がどの助動詞を使うかを知ること（これは次の2つのレッスンで学びます）、そして分詞を習慣を表す *-tzen/-ten* を付けない形に保つことです。
+> **要点**：コツは、各動詞がどの助動詞を使うかを知ること（これは次の2つのレッスンで学びます）、そして分詞を習慣を表す *-tzen/-ten* を付けない形に保つことです。

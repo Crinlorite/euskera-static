@@ -109,7 +109,7 @@ exercises:
 | 咖啡比茶贵 | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi 比我跑得快 | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **语序：**在巴斯克语中，“比” (*baino*) 位于比较对象之后、形容词之前，而不是在形容词之后。**X baino Y-agoa** 的字面意思是“X 比 Y-更”。
+> **语序**：在巴斯克语中，“比” (*baino*) 位于比较对象之后、形容词之前，而不是在形容词之后。**X baino Y-agoa** 的字面意思是“X 比 Y-更”。
 
 ## 不规则形容词
 
@@ -192,4 +192,4 @@ exercises:
 
 对于不规则形式，记住：**hobea, okerragoa, gehiago**。这样你就掌握了 A2 级别 95% 的优级比较。
 
-> **文化小贴士：**在日常口语中，你还会听到一些加强语气的表达：*askoz handiagoa* (大得多), *pixka bat handiagoa* (大一点), *dezente handiagoa* (大不少)。这些细微差别虽然不完全属于 A2 级别的内容，但在各种对话中都会出现。
+> **文化小贴士**：在日常口语中，你还会听到一些加强语气的表达：*askoz handiagoa* (大得多), *pixka bat handiagoa* (大一点), *dezente handiagoa* (大不少)。这些细微差别虽然不完全属于 A2 级别的内容，但在各种对话中都会出现。

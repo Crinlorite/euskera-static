@@ -93,7 +93,7 @@ exercises:
 
 A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니다. A2에서는 결정적인 단계인 **완료 과거**(*iragan burutua*)를 배웁니다. 이것은 종결되었거나 시간상으로 먼 사건을 서술할 때 사용하는 "~였다 / ~에 있었다 / 했다 / 말했다"와 같은 의미입니다.
 
-이번 첫 번째 강의에서는 NOR 동사, 즉 **izan**과 **egon**의 과거형에 초점을 맞춥니다. 주의: *nintzen, zinen, zen…*은 NOR 동사의 완료 과거를 만드는 조동사이기도 합니다. **분사 + nintzen** (*joan nintzen* = 갔다, *etorri zen* = 왔다, *egon ginen* = 있었다).
+이번 첫 번째 강의에서는 NOR 동사, 즉 **izan**과 **egon**의 과거형에 초점을 맞춥니다. 주의: <em>nintzen, zinen, zen…</em>은 NOR 동사의 완료 과거를 만드는 조동사이기도 합니다. **분사 + nintzen** (*joan nintzen* = 갔다, *etorri zen* = 왔다, *egon ginen* = 있었다).
 
 ## *izan* (~이다)의 과거형
 
@@ -110,7 +110,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 
 ## *egon* (~에 있다)의 과거형 — 통합형
 
-*Egon*은 현재형 *nago/zaude/dago...*와 유사하게 과거형에도 통합형이 있습니다:
+*Egon*은 현재형 <em>nago/zaude/dago...</em>와 유사하게 과거형에도 통합형이 있습니다:
 
 | 대명사 | 과거형 | 한국어 |
 |---|---|---|

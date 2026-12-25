@@ -34,7 +34,7 @@ curriculum:
   - { id: b2-arguing-text, title: 'Estructura del texto argumentativo (sarrera, garapena, ondorioa, tesia eta argudioak)' }
   - { id: b2-connectors-advanced, title: 'Conectores avanzados (hala ere, hala eta guztiz ere, alde batetik... bestetik, beraz, ondorioz, izan ere)' }
   - { id: b2-counterargue, title: 'Contraargumentación (egia da... baina, hori horrela izanagatik, ezin daiteke ukatu)' }
-  - { id: b2-ere-lokailua, title: 'Lokailu *ere* y orden de elementos (Hori ere esan zuen / Berak ere etorri da)' }
+  - { id: b2-ere-lokailua, title: 'Lokailu ere y orden de elementos (Hori ere esan zuen / Berak ere etorri da)' }
   # Bloque 6: deklinabidea sakon y mugagabea
   - { id: b2-mugagabea, title: 'Mugagabea (indeterminado): cuándo aparece y formas (zenbat lagunek, edozein tokitan, hainbat mutili)' }
   - { id: b2-noren-zeren, title: 'Caso NOREN/ZEREN distinción y postposiciones (etxeko giltza vs etxearen tamaina)' }

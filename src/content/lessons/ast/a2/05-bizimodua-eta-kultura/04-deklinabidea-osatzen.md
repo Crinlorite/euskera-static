@@ -166,7 +166,7 @@ Yá visti *NON* (-an: en) n'A1. **NONGO** y **NOIZKO** converten un llugar o un 
 |---|---|
 | La xente **de** Bilbao | *Bilbo**ko** jendea* |
 | El muséu **de** Donosti | *Donostia**ko** museoa* |
-| El periódicu **d'**hoi | *Gaur**ko** egunkaria* |
+| El periódicu **d**'hoi | *Gaur**ko** egunkaria* |
 | L'exame **de** mañana | *Bihar**ko** azterketa* |
 | La fiesta **de** xunetu | *Uztaileko jaia* |
 

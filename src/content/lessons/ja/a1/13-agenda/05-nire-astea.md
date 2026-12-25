@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **文化メモ：** 多くの場所で、*"Asteburu honetan jaiak"*（今週末はお祭り）や*"Datorren ostiralean kontzertua"*（来週の金曜日はコンサート）といったポスターを見かけるでしょう。*datorren*や*asteburu honetan*のような時を表す言葉は、会話だけでなく、近所の掲示板などでも使われます。耳がこれらの言葉を認識できるようになると、街中の表示を読むのがずっと簡単になります。
+> **文化メモ：** 多くの場所で、*"Asteburu honetan jaiak"*（今週末はお祭り）や<em>"Datorren ostiralean kontzertua"</em>（来週の金曜日はコンサート）といったポスターを見かけるでしょう。*datorren*や*asteburu honetan*のような時を表す言葉は、会話だけでなく、近所の掲示板などでも使われます。耳がこれらの言葉を認識できるようになると、街中の表示を読むのがずっと簡単になります。

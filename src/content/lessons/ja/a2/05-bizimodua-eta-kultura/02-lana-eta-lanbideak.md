@@ -105,7 +105,7 @@ A1では基本的な職業（*medikua, ikaslea, irakaslea, sukaldaria*）を学�
 | 配管工 | *iturgina* |
 | 電気技師 | *elektrikaria* |
 
-> **ヒント：**多くの職業は **-le**, **-tzaile** または **-ari** で終わります：*saltzaile, irakasle, gidari, sukaldari, kazetari*。これらは生産的な接尾辞です。
+> **ヒント**：多くの職業は **-le**, **-tzaile** または **-ari** で終わります：*saltzaile, irakasle, gidari, sukaldari, kazetari*。これらは生産的な接尾辞です。
 
 ## 接尾辞 -**dun** （「〜を持つ／身につけている」）
 
@@ -183,7 +183,7 @@ A1で学んだこの接尾辞を思い出しましょう。職業を表すのに
 | 私が受け取る給料 | *Jasotzen dudan soldata* |
 | 私が受けたコース | *Egin nuen ikastaroa* |
 
-> **作り方：**現在形または過去形の動詞 + 接尾辞 **-(e)n** + 名詞。
+> **作り方**：現在形または過去形の動詞 + 接尾辞 **-(e)n** + 名詞。
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* （すでに -n で終わっている場合は、何も追加しません）。
 
@@ -203,4 +203,4 @@ A1で学んだこの接尾辞を思い出しましょう。職業を表すのに
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **文化メモ：**バスク地方では、多くの公務員（保健サービス、バスク自治政府、市役所など）の求人で、バスク語の知識が**「プロフィール」**（PL1, PL2, PL3, PL4）というシステムで評価されます。バスク語を学ぶことは文化的な意味だけでなく、多くの公職において競争力となります。
+> **文化メモ**：バスク地方では、多くの公務員（保健サービス、バスク自治政府、市役所など）の求人で、バスク語の知識が<strong>「プロフィール」</strong>（PL1, PL2, PL3, PL4）というシステムで評価されます。バスク語を学ぶことは文化的な意味だけでなく、多くの公職において競争力となります。

@@ -124,7 +124,7 @@ exercises:
 | **-n** | **-go** (n は残る) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | 母音またはその他の子音 | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **方言メモ：**ナバラや北バスク地方では、*eginen, joanen*（-go の代わりに -en）という形を耳にするでしょう。標準バスク語としても正しい形です（Euskaltzaindia の規範85）。このコースでは、より広く使われる **-go** を使います。
+> **方言メモ**：ナバラや北バスク地方では、*eginen, joanen*（-go の代わりに -en）という形を耳にするでしょう。標準バスク語としても正しい形です（Euskaltzaindia の規範85）。このコースでは、より広く使われる **-go** を使います。
 
 ## 3つの重要動詞：izan, ukan, egon
 

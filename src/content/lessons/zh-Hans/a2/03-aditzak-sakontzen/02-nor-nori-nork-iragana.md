@@ -118,7 +118,7 @@ NOR-NORI-NORK 的过去时遵循与现在时相同的逻辑，但带有**过去�
 | *digu* | **zigun** | 他/她给我们 |
 | *digute* | **ziguten** | 他们/她们给我们 |
 
-> **规律：**动作发出者的标记从末尾移到开头（*dizu**t** → **n**izun*）；他/她时出现 *z-*（*dio → zion*）；中缀 NORI 保持相似（*-t* → *-da-*：*dit → zidan*），末尾加上 **-n**。
+> **规律**：动作发出者的标记从末尾移到开头（*dizu**t** → **n**izun*）；他/她时出现 *z-*（*dio → zion*）；中缀 NORI 保持相似（*-t* → *-da-*：*dit → zidan*），末尾加上 **-n**。
 
 ## 与复数 NOR 的一致性
 
@@ -169,7 +169,7 @@ NOR-NORI-NORK 的过去时遵循与现在时相同的逻辑，但带有**过去�
 | *Erosi zuen* | NOR-NORK 过去时 |
 | *Kontatu zidan* | NOR-NORI-NORK 过去时 |
 
-> **技巧：**如果句子回答的是“做了什么？” → NOR-NORK (*dut/nuen*)。如果回答的是“对谁做了什么？” → NOR-NORI-NORK (*diot/nion*)。如果回答的是“发生了什么？”且没有宾格 → NOR (*naiz/nintzen*)。
+> **技巧**：如果句子回答的是“做了什么？” → NOR-NORK (*dut/nuen*)。如果回答的是“对谁做了什么？” → NOR-NORI-NORK (*diot/nion*)。如果回答的是“发生了什么？”且没有宾格 → NOR (*naiz/nintzen*)。
 
 ## 常见陷阱
 

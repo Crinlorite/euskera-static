@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **文化小贴士：**在很多地方，你会看到类似 *"Asteburu honetan jaiak"* 或 *"Datorren ostiralean kontzertua"* 这样的海报。像 *datorren* 和 *asteburu honetan* 这样的时间标记，不仅出现在对话中，也出现在社区的任何信息板上。当你的耳朵能识别它们时，看懂街上的信息就会变得容易得多。
+> **文化小贴士**：在很多地方，你会看到类似 *"Asteburu honetan jaiak"* 或 *"Datorren ostiralean kontzertua"* 这样的海报。像 *datorren* 和 *asteburu honetan* 这样的时间标记，不仅出现在对话中，也出现在社区的任何信息板上。当你的耳朵能识别它们时，看懂街上的信息就会变得容易得多。

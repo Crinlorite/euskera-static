@@ -166,7 +166,7 @@ Ja vas veure *NON* (-an: a) a l'A1. **NONGO** i **NOIZKO** converteixen un lloc 
 |---|---|
 | La gent **de** Bilbao | *Bilbo**ko** jendea* |
 | El museu **de** Donosti | *Donostia**ko** museoa* |
-| El diari **d'**avui | *Gaur**ko** egunkaria* |
+| El diari **d**'avui | *Gaur**ko** egunkaria* |
 | L'examen **de** demà | *Bihar**ko** azterketa* |
 | La festa **de** juliol | *Uztaileko jaia* |
 

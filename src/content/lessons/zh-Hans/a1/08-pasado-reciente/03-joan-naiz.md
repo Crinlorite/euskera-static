@@ -106,7 +106,7 @@ exercises:
 | 不及物 (NOR) | 否 | *izan* (naiz/zara/da…) | *joan naiz* (我去了) |
 | 及物 (NOR-NORK) | 是 | *ukan* (dut/duzu/du…) | *jan dut* (我吃了某物) |
 
-> **实用技巧：**如果你可以在动词后加上“什么？”来提问（例如“我吃了什么？”“我看到了什么？”），那么这个动词就是及物的，要搭配 *dut*。如果不行（例如“我去了什么？”这句话不成立），那么它就是不及物的，要搭配 *naiz*。注意：由 *egin* 构成的动词（*lan egin*、*lo egin*、*hitz egin*）即使不能用“什么？”来问，也要搭配 *dut*：*lan egin dut*、*lo egin dut*。
+> **实用技巧**：如果你可以在动词后加上“什么？”来提问（例如“我吃了什么？”“我看到了什么？”），那么这个动词就是及物的，要搭配 *dut*。如果不行（例如“我去了什么？”这句话不成立），那么它就是不及物的，要搭配 *naiz*。注意：由 *egin* 构成的动词（*lan egin*、*lo egin*、*hitz egin*）即使不能用“什么？”来问，也要搭配 *dut*：*lan egin dut*、*lo egin dut*。
 
 ## 基本不及物动词
 
@@ -185,4 +185,4 @@ exercises:
 
 注意动词之间的助动词是如何变化的：*joan **naiz*** (不及物) vs *bazkaldu **dut*** (及物)。这是巴斯克语中不变的韵律。
 
-> **为了巩固概念：**请整体记忆 “*joan naiz*, *etorri naiz*, *esnatu naiz*, *jaiki naiz*, *dutxatu naiz*, *oheratu naiz*”。它们是 **NAIZ** 小分队。其他的 (*jan*, *edan*, *ikusi*, *hartu*, *egin*, *erosi*…) 几乎都属于 **DUT** 队。
+> **为了巩固概念**：请整体记忆 “*joan naiz*, *etorri naiz*, *esnatu naiz*, *jaiki naiz*, *dutxatu naiz*, *oheratu naiz*”。它们是 **NAIZ** 小分队。其他的 (*jan*, *edan*, *ikusi*, *hartu*, *egin*, *erosi*…) 几乎都属于 **DUT** 队。

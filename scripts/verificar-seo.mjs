@@ -190,6 +190,13 @@ for (const f of paginas) {
     if (!tieneAlgo) falla('V2', `${rel} no ofrece nada: ni ejemplo, ni leccion, ni audio`);
     if (!/class="badge-beta"/.test(html)) falla('V2', `${rel} sin el aviso de beta`);
   }
+  // T1: Markdown no cierra una negrita pegada a un signo y a la letra siguiente
+  // («**语序：**在»), habitual en chino, japones y coreano, y se ven los asteriscos.
+  // Un «*» delante de una forma incorrecta (*onago) y el de campo obligatorio valen.
+  const visible = html.replace(/<(script|style)\b[\s\S]*?<\/\1>/g, '').replace(/<[^>]*>/g, '\n');
+  const marca = visible.match(/.{0,20}(?:\*\*|\*[^\s*][^*\n]*\*).{0,20}/);
+  if (marca) falla('T1', `${rel}: marca sin convertir en "${marca[0].trim()}"`);
+
   // V3: el Hiztegia sale SIN pronunciaciones hasta que se revisen (25-sep-2026).
   if (/^[\w-]+\/hiztegia\//.test(rel) && /data-audio=|class="oir/.test(html)) {
     falla('V3', `${rel} lleva un boton de audio y las pronunciaciones no estan revisadas`);
@@ -323,6 +330,7 @@ const REGLAS = {
   N2: 'el sitemap no anuncia lo que esta bajo candado',
   V1: 'toda entrada del hiztegia trae su traduccion',
   V2: 'ninguna pagina del hiztegia es un cascaron, y todas avisan de que estan en beta',
+  T1: 'ningun texto ensena los asteriscos de una negrita o una cursiva sin convertir',
   V3: 'el hiztegia no lleva pronunciaciones hasta que se revisen',
   A1: 'la pagina de Android es legible sin JavaScript y conserva su barrera 2.3.10',
   E1: 'ningun enlace interno apunta a una pagina que no existe',

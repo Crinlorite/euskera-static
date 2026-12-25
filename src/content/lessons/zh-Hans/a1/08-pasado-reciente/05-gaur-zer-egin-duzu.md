@@ -122,7 +122,7 @@ exercises:
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | 如果你想用最近过去时，不要加 *-tzen*。 |
 | *Atzo lanera joan naiz* | *Atzo lanera joan nintzen*（完成过去时） | 对于 *atzo* 和其他已经结束的时间段，在 Hegoalde 使用完成过去时；最近过去时用于今天。 |
 
-> **注意：**对于昨天的动作，使用完成过去时（*joan nintzen*, *jan nuen*），这是 A2 级别的知识点。在 A1 阶段，请专注于用最近过去时讲述**今天**发生的事；如果你偶尔说了 *atzo joan naiz*，别人也能听懂（在 Iparralde 就是这么说的），但在 Hegoalde 通常说 *atzo joan nintzen*。
+> **注意**：对于昨天的动作，使用完成过去时（*joan nintzen*, *jan nuen*），这是 A2 级别的知识点。在 A1 阶段，请专注于用最近过去时讲述**今天**发生的事；如果你偶尔说了 *atzo joan naiz*，别人也能听懂（在 Iparralde 就是这么说的），但在 Hegoalde 通常说 *atzo joan nintzen*。
 
 ## 与习惯性动作结合
 
@@ -134,4 +134,4 @@ exercises:
 
 懂得交替使用是 A1 级别的基础：如果你掌握了这两种形式和两种助动词，你就掌握了日常巴斯克口语的骨架。
 
-> **最后：**巩固这一切的最好方法是*连续一周，每晚睡觉前大声讲述你的一天*。如果遇到不会的词，就去查——但把所有事情都转换成巴斯克语的思维练习，正是自动化 NOR/NOR-NORK 系统的关键。Aurrera!
+> **最后**：巩固这一切的最好方法是*连续一周，每晚睡觉前大声讲述你的一天*。如果遇到不会的词，就去查——但把所有事情都转换成巴斯克语的思维练习，正是自动化 NOR/NOR-NORK 系统的关键。Aurrera!

@@ -138,8 +138,8 @@ exercises:
 
 > *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — コンサートは最高だったよ。2時間半、人々は最初から踊ってた。素晴らしい雰囲気だった。
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — 演劇は良かったけど、長すぎた — 3時間も！ (接尾辞の*-egi*、いつも通りだね。)
+> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — 演劇は良かったけど、長すぎた — 3時間も！ (接尾辞の<em>-egi</em>、いつも通りだね。)
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — マーケットでチーズとパンとシードルを買ったんだ。その価値はあったよ。
 
-> **注：**バスクの文化的な催しには独自の言葉があります：*gaztetxea*（安いコンサートが開かれる自主管理の「集会所」）、*bertso-saioa*（即興詩人のセッション）、*herriko jaiak*（村祭り）など。そして、すべての中で最大の*Azoka*は、12月に開催されるバスクの本とレコードのフェア、**Durangoko Azoka**です。これは本好きのバスク人にとって年に一度の巡礼です。
+> **注**：バスクの文化的な催しには独自の言葉があります：*gaztetxea*（安いコンサートが開かれる自主管理の「集会所」）、*bertso-saioa*（即興詩人のセッション）、*herriko jaiak*（村祭り）など。そして、すべての中で最大の*Azoka*は、12月に開催されるバスクの本とレコードのフェア、**Durangoko Azoka**です。これは本好きのバスク人にとって年に一度の巡礼です。

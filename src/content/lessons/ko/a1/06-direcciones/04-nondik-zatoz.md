@@ -107,7 +107,7 @@ exercises:
     es: 빌바오에서 도노스티아로
 ---
 
-지난 강의에서 **NORA**(어디로 가는지)를 배웠다면, 이번에는 그 짝인 **NONDIK**, 즉 *어디에서* 오는지를 배울 차례입니다. 접미사는 **`-tik`**입니다. 이 자체는 어렵지 않지만, **NORA**와 **헷갈리지 않는 것**이 중요합니다.
+지난 강의에서 **NORA**(어디로 가는지)를 배웠다면, 이번에는 그 짝인 **NONDIK**, 즉 *어디에서* 오는지를 배울 차례입니다. 접미사는 <strong>`-tik`</strong>입니다. 이 자체는 어렵지 않지만, **NORA**와 **헷갈리지 않는 것**이 중요합니다.
 
 ## 질문: Nondik?
 
@@ -118,7 +118,7 @@ exercises:
 | ***Nondik* gatoz?** | 우리 어디에서 와요? |
 | ***Nondik* datoz?** | 그들 어디에서 와요? |
 
-> NONDIK과 자연스럽게 함께 쓰이는 동사는 **etorri**(오다)입니다: *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. 언제든지 대화를 시작할 수 있는 기본 질문은 **Nondik zatoz?**입니다.
+> NONDIK과 자연스럽게 함께 쓰이는 동사는 **etorri**(오다)입니다: *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. 언제든지 대화를 시작할 수 있는 기본 질문은 <strong>Nondik zatoz?</strong>입니다.
 
 ## 접미사: -tik
 
@@ -143,13 +143,13 @@ exercises:
 
 ## NORA와 NONDIK 함께 쓰기: nondik nora?
 
-두 가지를 한 문장에 합쳐 **"어디에서 어디로"**라고 표현하는 경우가 매우 흔합니다.
+두 가지를 한 문장에 합쳐 <strong>"어디에서 어디로"</strong>라고 표현하는 경우가 매우 흔합니다.
 
 - **Hegazkina Bilbotik Madrilera doa.** — 비행기가 빌바오에서 마드리드로 가요.
 - **Autobusa Iruñetik Tuterara doa.** — 버스가 팜플로나에서 투델라로 가요.
 - **Idoia bankutik supermerkatura doa.** — 이도이아는 은행에서 슈퍼마켓으로 가요.
 
-일반적인 질문은 **Nondik nora?**이며, "어디에서 어디로?"라는 뜻입니다.
+일반적인 질문은 <strong>Nondik nora?</strong>이며, "어디에서 어디로?"라는 뜻입니다.
 
 > **미니 팁:** 장소에 대한 세 가지 기본 질문은 ***Non?***(있다), ***Nora?***(가다), ***Nondik?***(오다)입니다. 그리고 이에 해당하는 세 가지 접미사는 **-an / -ra / -tik**입니다. 장소에 대해 말하고 싶은 거의 모든 것이 이 세 쌍에 포함됩니다.
 

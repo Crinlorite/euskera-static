@@ -169,4 +169,4 @@ exercises:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — 我是学生，但我也当店员。
 - *Bera erizaina da, ospitalean lan egiten du.* — 他/她是护士，在医院工作。
 
-> **注意：**在巴斯克语中，“我是男护士”或“我是女护士”都说成 **erizaina naiz**。名词没有性别标记。你可以通过上下文或人名来明确性别。
+> **注意**：在巴斯克语中，“我是男护士”或“我是女护士”都说成 **erizaina naiz**。名词没有性别标记。你可以通过上下文或人名来明确性别。

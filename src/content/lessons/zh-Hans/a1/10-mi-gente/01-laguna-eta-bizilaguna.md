@@ -5,7 +5,7 @@ code: 01-laguna-eta-bizilaguna
 unit: 10-mi-gente
 level: a1
 order: 1
-title: '*Laguna*、*bizilaguna* 及其他关系'
+title: 'Laguna、bizilaguna 及其他关系'
 estimatedMinutes: 10
 covers:
 - social-relations

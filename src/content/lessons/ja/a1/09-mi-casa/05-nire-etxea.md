@@ -153,4 +153,4 @@ exercises:
 | *erdigunea* | （街の）中心部 |
 | *aldiriak* | 郊外 |
 
-> **アドバイス：**授業で自分の家について話すとき、細部まで全てを訳そうとしないでください。短くて正しい文章を使いましょう。間違いだらけの長い文章よりも、*"Bi logela ditut, sukalde txiki bat eta egongela handia"* のような表現の方が良い説明になります。
+> **アドバイス**：授業で自分の家について話すとき、細部まで全てを訳そうとしないでください。短くて正しい文章を使いましょう。間違いだらけの長い文章よりも、*"Bi logela ditut, sukalde txiki bat eta egongela handia"* のような表現の方が良い説明になります。

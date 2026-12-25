@@ -111,7 +111,7 @@ exercises:
     es: 去买东西
 ---
 
-**NORA格**（也称作*向格*）表示动作的**目的地**：你要去哪里。中文通常用**“去/到”**来表达（例如“回家”、“去毕尔巴鄂”、“去公园”）。
+**NORA格**（也称作*向格*）表示动作的**目的地**：你要去哪里。中文通常用<strong>“去/到”</strong>来表达（例如“回家”、“去毕尔巴鄂”、“去公园”）。
 
 ## 提问：Nora?
 
@@ -124,7 +124,7 @@ exercises:
 
 ## 后缀：-ra
 
-回答时，我们在目的地后面加上**`-ra`**。具体形式根据单词的结尾而变化：
+回答时，我们在目的地后面加上<strong>`-ra`</strong>。具体形式根据单词的结尾而变化：
 
 | 地点的结尾 | 规则 | 例子 |
 |---|---|---|
@@ -159,7 +159,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 去走路/散步。 |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 去游泳。 |
 
-> **规则：** *（动词词根：去掉分词的 -i、-tu 或 -du） + -t(z)era*：*erosi → erostera*，*jan → jatera*，*ikasi → ikastera*，*ikusi → ikustera*，*bisitatu → bisitatzera*。这基本上相当于中文的“去 + 动词”（去买、去吃）。
+> **规则：** *（动词词根：去掉分词的 -i、-tu 或 -du） + -t(z)era<em>：</em>erosi → erostera<em>，</em>jan → jatera<em>，</em>ikasi → ikastera<em>，</em>ikusi → ikustera<em>，</em>bisitatu → bisitatzera*。这基本上相当于中文的“去 + 动词”（去买、去吃）。
 
 ## 小对话
 

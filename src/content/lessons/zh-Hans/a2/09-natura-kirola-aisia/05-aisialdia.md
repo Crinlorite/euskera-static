@@ -142,4 +142,4 @@ exercises:
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — 我们在集市上买了奶酪、面包和苹果酒。很值得。
 
-> **注意：**巴斯克文化活动有自己的专有词汇：*gaztetxea*（举办廉价音乐会的自我管理“角落”），*bertso-saioa*（即兴吟诗会），*herriko jaiak*…… 还有所有集市中最大的 *Azoka*：**Durangoko Azoka**，十二月举行的巴斯克书籍和唱片展销会 — 是巴斯克语读者每年的朝圣之旅。
+> **注意**：巴斯克文化活动有自己的专有词汇：*gaztetxea*（举办廉价音乐会的自我管理“角落”），*bertso-saioa*（即兴吟诗会），*herriko jaiak*…… 还有所有集市中最大的 *Azoka*：**Durangoko Azoka**，十二月举行的巴斯克书籍和唱片展销会 — 是巴斯克语读者每年的朝圣之旅。

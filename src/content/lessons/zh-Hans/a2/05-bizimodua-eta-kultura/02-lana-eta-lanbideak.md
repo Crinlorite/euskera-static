@@ -105,7 +105,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 | 管道工 | *iturgina* |
 | 电工 | *elektrikaria* |
 
-> **技巧：**许多职业以 **-le**、**-tzaile** 或 **-ari** 结尾：*saltzaile, irakasle, gidari, sukaldari, kazetari*。这些是能产新词的后缀。
+> **技巧**：许多职业以 **-le**、**-tzaile** 或 **-ari** 结尾：*saltzaile, irakasle, gidari, sukaldari, kazetari*。这些是能产新词的后缀。
 
 ## 后缀 -**dun**（“拥有/带有……”）
 
@@ -183,7 +183,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 | 我领的薪水 | *Jasotzen dudan soldata* |
 | 我上过的课程 | *Egin nuen ikastaroa* |
 
-> **构成方式：**现在时或过去时动词 + 后缀 **-(e)n** + 名词。
+> **构成方式**：现在时或过去时动词 + 后缀 **-(e)n** + 名词。
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen*（如果动词已经以 -n 结尾，则不添加额外的字母）。
 
@@ -203,4 +203,4 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **文化小贴士：**在巴斯克地区，许多公共部门的招聘（如Osakidetza、Eusko Jaurlaritza、市政厅）会通过一个**“等级”**（PL1, PL2, PL3, PL4）系统来为巴斯克语知识加分。学习巴斯克语不仅是为了文化：对于许多公共职位来说，它是一项竞争优势。
+> **文化小贴士**：在巴斯克地区，许多公共部门的招聘（如Osakidetza、Eusko Jaurlaritza、市政厅）会通过一个<strong>“等级”</strong>（PL1, PL2, PL3, PL4）系统来为巴斯克语知识加分。学习巴斯克语不仅是为了文化：对于许多公共职位来说，它是一项竞争优势。

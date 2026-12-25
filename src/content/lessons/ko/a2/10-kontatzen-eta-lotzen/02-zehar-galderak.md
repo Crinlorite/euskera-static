@@ -109,7 +109,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-**-n**을 붙이는 방법: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (한 줄로 끝나는 규칙은 없습니다. *da, gara, zara, dira*는 *-a*를 *-en*으로 바꿉니다. *du, dago*와 자음으로 끝나는 것은 *-en*을 붙입니다. 인칭 표시로 끝나는 것——*duzu, dugu, dute*——과 *dauka*는 *-n*만 붙입니다. 끝의 *-t*는 *-da-*가 됩니다. 며칠만 지나면 귀에 익어서 저절로 될 거예요.)
+**-n**을 붙이는 방법: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (한 줄로 끝나는 규칙은 없습니다. *da, gara, zara, dira*는 *-a*를 *-en*으로 바꿉니다. *du, dago*와 자음으로 끝나는 것은 *-en*을 붙입니다. 인칭 표시로 끝나는 것——*duzu, dugu, dute*——과 *dauka*는 *-n*만 붙입니다. 끝의 *-t*는 <em>-da-</em>가 됩니다. 며칠만 지나면 귀에 익어서 저절로 될 거예요.)
 
 ## "Ea" — 만능 단어
 
@@ -121,7 +121,7 @@ exercises:
 >
 > ***Ea garaiz iristen garen**!* — 제시간에 도착할 수 있을지!
 
-마지막의 단독으로 쓰인 *ea…!*는 순수한 바스크어 구어체 표현으로, 한 단어에 소망과 긴장감이 담겨 있습니다.
+마지막의 단독으로 쓰인 <em>ea…!</em>는 순수한 바스크어 구어체 표현으로, 한 단어에 소망과 긴장감이 담겨 있습니다.
 
 ## 간접 의문문을 필요로 하는 동사들
 

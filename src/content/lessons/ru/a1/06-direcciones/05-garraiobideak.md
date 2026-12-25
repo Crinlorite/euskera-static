@@ -5,7 +5,7 @@ code: 05-garraiobideak
 unit: 06-direcciones
 level: a1
 order: 5
-title: Транспорт (*oinez*, *autobusez*, *trenez*…)
+title: Транспорт (oinez, autobusez, trenez…)
 estimatedMinutes: 10
 covers:
 - instrumental-z

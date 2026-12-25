@@ -5,7 +5,7 @@ code: 01-iragan-burutua-nor
 unit: 02-iragana
 level: a2
 order: 1
-title: Iragan burutua NOR — *izan*と*egon*の過去形
+title: Iragan burutua NOR — izanとegonの過去形
 estimatedMinutes: 13
 covers:
 - a2-past-nor
@@ -110,7 +110,7 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 
 ## *egon* (〜いる、ある) の過去形 — 統合形
 
-*Egon*には、現在形の*nago/zaude/dago...*に対応する統合形の過去形があります：
+*Egon*には、現在形の<em>nago/zaude/dago...</em>に対応する統合形の過去形があります：
 
 | 人称代名詞 | 過去形 | 日本語 |
 |---|---|---|
@@ -173,4 +173,4 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **注：**この一節には、*zen* (〜だった)、*zegoen* (いた) と、今後のレッスンで学ぶ他の形が混在しています。これがユニット2の核心です：物語を語るために過去形を紡ぎ合わせること。
+> **注**：この一節には、*zen* (〜だった)、*zegoen* (いた) と、今後のレッスンで学ぶ他の形が混在しています。これがユニット2の核心です：物語を語るために過去形を紡ぎ合わせること。

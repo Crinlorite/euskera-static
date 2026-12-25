@@ -165,13 +165,13 @@ exercises:
 
 ## NOR-NORK 過去形の2つの重要ポイント
 
-**1. 主語の -k という標識。**現在形と同様に、行為を行う主語は能格を取ります：
+**1. 主語の -k という標識**。現在形と同様に、行為を行う主語は能格を取ります：
 
 > *Garazi**k** afaria egin **zuen**.* — ガラシは夕食を作りました。
 >
 > *Lander**rek** sarrerak erosi **zituen**.* — ランデルはチケットを買いました。
 
-**2. 目的語との一致。**目的語が単数なら → *nuen / zuen*；複数なら → *nituen / zituen*。これは現在形と同じルールです。
+**2. 目的語との一致**。目的語が単数なら → *nuen / zuen*；複数なら → *nituen / zituen*。これは現在形と同じルールです。
 
 ## 否定
 
@@ -189,4 +189,4 @@ exercises:
 
 NOR (*joan ziren, egon ziren*) と NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*) の形がどのように混ざっているかに注目してください。この2つのレッスンが組み合わさって物語を語ります。
 
-> **注：**次のレッスンでは、NOR の過去形を完成させる**統合動詞の過去形**（*nindoan, nentorren, nenbilen*）を学びます。
+> **注**：次のレッスンでは、NOR の過去形を完成させる**統合動詞の過去形**（*nindoan, nentorren, nenbilen*）を学びます。

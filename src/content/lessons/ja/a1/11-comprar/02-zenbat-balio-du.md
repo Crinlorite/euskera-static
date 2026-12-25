@@ -112,4 +112,4 @@ exercises:
 - **Txartelaz ordain dezaket?** — カードで払えますか？
 - **Hemen daukazu kanbioa.** — お釣りです。
 
-> **文化メモ：**地元の多くの小さなお店では、今でも現金払いが主流です。なので、初めて入る店では *txartelaz ordain dezaket?* は便利な質問です。
+> **文化メモ**：地元の多くの小さなお店では、今でも現金払いが主流です。なので、初めて入る店では *txartelaz ordain dezaket?* は便利な質問です。

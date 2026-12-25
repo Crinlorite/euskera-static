@@ -145,7 +145,7 @@ exercises:
 | **Joan nintzen** (分析式 + 分词) | 表示已完成的、一次性的动作 | *Atzo Bilbora **joan nintzen** zortzietan.* (= 昨天我八点去了毕尔巴鄂) |
 | **Nindoan** (综合式) | 表示过去正在进行的、习惯性的动作或背景描述 | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= 当时我正要去毕尔巴鄂，这时看到了一个熟人) |
 
-> **快速规则：**综合式 (*nindoan, nentorren, nenbilen*) 用于描述过去的**场景**。分词形式 (*joan nintzen, etorri nintzen*) 用于叙述过去的**事件**。这就像中文里“我当时正在去”（场景）和“我去了”（事件）的区别。
+> **快速规则**：综合式 (*nindoan, nentorren, nenbilen*) 用于描述过去的**场景**。分词形式 (*joan nintzen, etorri nintzen*) 用于叙述过去的**事件**。这就像中文里“我当时正在去”（场景）和“我去了”（事件）的区别。
 
 ## NOR-NORK 综合动词：*neukan*, *nekien*
 
@@ -161,4 +161,4 @@ exercises:
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **教学提示：**在 A2 水平，你不需要掌握所有的综合动词形式。重要的是在它们出现时能够**认出来**，并至少掌握 *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*。其余的形式会随着阅读逐渐掌握。
+> **教学提示**：在 A2 水平，你不需要掌握所有的综合动词形式。重要的是在它们出现时能够**认出来**，并至少掌握 *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*。其余的形式会随着阅读逐渐掌握。

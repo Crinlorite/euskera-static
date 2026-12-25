@@ -113,7 +113,7 @@ exercises:
 | 我邀请你 | ***Gonbidatzen zaitut*** |
 | 我请客（我付钱） | ***Nire kontu*** |
 
-> **技巧：**朋友之间最自然的提议方式就是用将来时的问句：*Kafe bat hartuko dugu?* （我们喝杯咖啡吗？），*Mendira joango gara larunbatean?* （我们周六去爬山吗？）。
+> **技巧**：朋友之间最自然的提议方式就是用将来时的问句：*Kafe bat hartuko dugu?* （我们喝杯咖啡吗？），*Mendira joango gara larunbatean?* （我们周六去爬山吗？）。
 
 ## 见面：地点和时间
 
@@ -145,7 +145,7 @@ exercises:
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — 谢谢，但我有别的安排了。
 
-> **文化小贴士：**在巴斯克地区，最典型的社交活动是 ***poteo*** (*poteoa*)：和朋友们（*cuadrilla*）辗转于各个酒吧喝 *potes*（小杯饮料）。如果有人对你说 *«Poteoa egingo dugu?»*，你已经知道如何接受了：*Primeran!*
+> **文化小贴士**：在巴斯克地区，最典型的社交活动是 ***poteo*** (*poteoa*)：和朋友们（*cuadrilla*）辗转于各个酒吧喝 *potes*（小杯饮料）。如果有人对你说 *«Poteoa egingo dugu?»*，你已经知道如何接受了：*Primeran!*
 
 ## 完整对话
 

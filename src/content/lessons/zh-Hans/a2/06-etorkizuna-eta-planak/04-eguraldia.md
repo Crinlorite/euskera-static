@@ -138,7 +138,7 @@ exercises:
 >
 > ***Hodeitsu / eguzkitsu dago**.* — 天气多云 / 晴朗。
 
-> **请注意：**在巴斯克语中，天气是用动词 *egin* 和助动词 **du** 来“做”事情的（没有可见的主语）：*euria egingo du*，*bero handia egiten du*。中文说“天气热”；巴斯克语却说天气“做”热——连雨也是“做”出来的。
+> **请注意**：在巴斯克语中，天气是用动词 *egin* 和助动词 **du** 来“做”事情的（没有可见的主语）：*euria egingo du*，*bero handia egiten du*。中文说“天气热”；巴斯克语却说天气“做”热——连雨也是“做”出来的。
 
 ## 如何提问
 

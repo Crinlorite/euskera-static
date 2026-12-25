@@ -5,7 +5,7 @@ code: 04-noiz-marcadores
 unit: 08-pasado-reciente
 level: a1
 order: 4
-title: ¿Cuándo? Marcadores temporales (*gaur*, *atzo*, *gaur goizean*)
+title: ¿Cuándo? Marcadores temporales (gaur, atzo, gaur goizean)
 estimatedMinutes: 10
 covers:
 - recent-past-time-markers

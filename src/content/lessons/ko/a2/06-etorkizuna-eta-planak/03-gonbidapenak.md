@@ -145,7 +145,7 @@ exercises:
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — 고맙지만 다른 계획이 있어.
 
-> **문화 노트:** 바스크 지방 최고의 사교 활동은 ***poteo*** (*poteoa*)입니다. 친구들과 함께 이 바 저 바 다니며 *potes*(술)를 마시는 것이죠. 만약 누가 *«Poteoa egingo dugu?»*라고 묻는다면, 이제 어떻게 수락할지 알겠죠? *Primeran!*
+> **문화 노트:** 바스크 지방 최고의 사교 활동은 ***poteo*** (*poteoa*)입니다. 친구들과 함께 이 바 저 바 다니며 *potes*(술)를 마시는 것이죠. 만약 누가 <em>«Poteoa egingo dugu?»</em>라고 묻는다면, 이제 어떻게 수락할지 알겠죠? *Primeran!*
 
 ## 전체 대화
 

@@ -266,7 +266,7 @@ function extrae(locale) {
         for (const par of [...deTablas(cuerpo, locale), ...deEjercicios(front),
                            ...(delSlug ? [delSlug] : []), ...paresUnidad]) {
           const eu = par.eu?.trim();
-          const tr = par.tr?.trim();
+          const tr = par.tr?.replace(/\*+/g, '').trim();
           if (!esPalabra(eu) || !tr) continue;
           const clave = normal(eu);
           if (!entradas.has(clave)) {

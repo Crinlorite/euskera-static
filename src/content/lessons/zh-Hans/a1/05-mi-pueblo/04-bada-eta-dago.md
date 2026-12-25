@@ -117,7 +117,7 @@ exercises:
 
 ## 肯定回答
 
-要回答**“是的，有”**，我们使用 **bai, badago** 这个合并形式：
+要回答<strong>“是的，有”</strong>，我们使用 **bai, badago** 这个合并形式：
 
 - **Bai, badago.** — 是的，有（一个）。
 - **Bai, badaude.** — 是的，有（几个）。
@@ -128,7 +128,7 @@ exercises:
 
 ## 否定回答：-rik
 
-要说**“没有”**，我们在名词上使用部分格 **`-rik`**：
+要说<strong>“没有”</strong>，我们在名词上使用部分格 **`-rik`**：
 
 | 巴斯克语 | 中文 |
 |---|---|
@@ -165,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **记忆技巧：**表示*存在*时，可以想成是 “**ba**”（贴在动词上的一个“是”：*badago* = “确实有”）+ dago/daude。表示*位于*时，就只用普通的 *dago*/*daude*。而 `-rik` 出现在提问和否定中，动词始终用单数（*Ba al dago tabernarik?*、*Ez dago tabernarik*）；肯定时用 *bat* 或数字（*taberna bat badago*）。
+> **记忆技巧**：表示*存在*时，可以想成是 “**ba**”（贴在动词上的一个“是”：*badago* = “确实有”）+ dago/daude。表示*位于*时，就只用普通的 *dago*/*daude*。而 `-rik` 出现在提问和否定中，动词始终用单数（*Ba al dago tabernarik?*、*Ez dago tabernarik*）；肯定时用 *bat* 或数字（*taberna bat badago*）。

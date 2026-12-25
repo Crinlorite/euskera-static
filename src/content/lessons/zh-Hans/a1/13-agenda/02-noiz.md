@@ -5,7 +5,7 @@ code: 02-noiz
 unit: 13-agenda
 level: a1
 order: 2
-title: 什么时候？(*noiz*, *bihar*, *etzi*…)
+title: 什么时候？(noiz, bihar, etzi…)
 estimatedMinutes: 9
 covers:
 - time-when

@@ -71,7 +71,7 @@ exercises:
 
 ## 출신: Nongoa zara? → ...koa naiz
 
-출신을 물을 때는 **Nongoa zara?**를 사용하고, 장소 + 접미사 **`-(e)ko`**로 답합니다 (관사와 함께: `-koa`):
+출신을 물을 때는 <strong>Nongoa zara?</strong>를 사용하고, 장소 + 접미사 <strong>`-(e)ko`</strong>로 답합니다 (관사와 함께: `-koa`):
 
 | 장소 | 출신 |
 |---|---|
@@ -86,7 +86,7 @@ exercises:
 
 ## 거주지: Non bizi zara? → ...n bizi naiz
 
-지금 어디에 사는지 물을 때는 **Non bizi zara?** ("어디에 사니?")를 사용하고, 장소에 처격 접미사 **`-(e)n`**을 붙여 답합니다:
+지금 어디에 사는지 물을 때는 **Non bizi zara?** ("어디에 사니?")를 사용하고, 장소에 처격 접미사 <strong>`-(e)n`</strong>을 붙여 답합니다:
 
 | 장소 | 거주지 |
 |---|---|

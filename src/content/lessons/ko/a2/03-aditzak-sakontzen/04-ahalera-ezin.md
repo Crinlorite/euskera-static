@@ -187,4 +187,4 @@ ahalera의 부정형은 고유한 단어인 **ezin**을 가집니다.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **학습 팁:** A2 레벨에서는 '할 수 없다'는 의미의 *ezin dut* / *ezin naiz etorri*와 질문할 때 쓰는 *ahal duzu?*를 잘 다루는 것이 가장 유용합니다. ahalera 형태(*dezaket, naiteke*)는 독서를 통해 점차 익숙해질 것입니다. B1 과정에서 더 깊이 다룹니다.
+> **학습 팁:** A2 레벨에서는 '할 수 없다'는 의미의 *ezin dut* / *ezin naiz etorri*와 질문할 때 쓰는 <em>ahal duzu?</em>를 잘 다루는 것이 가장 유용합니다. ahalera 형태(*dezaket, naiteke*)는 독서를 통해 점차 익숙해질 것입니다. B1 과정에서 더 깊이 다룹니다.

@@ -141,4 +141,4 @@ exercises:
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — 猫は何もしません…それでも、すべてが猫のものです。😄
 
-> **注：**動物はバスク語の至る所に登場します：*Otsoa aipatu eta otsoa atarian*（オオカミの話をすればオオカミが戸口に現れる＝噂をすれば影がさす）、*azeria baino azkarragoa*（キツネより賢い）など。また、Otxoa（オオカミ）、Artzak（クマ）、Azeri（キツネ）など、多くの姓にもなっています。動物たちは何世紀にもわたって、名前の中にも生き続けているのです。
+> **注**：動物はバスク語の至る所に登場します：*Otsoa aipatu eta otsoa atarian*（オオカミの話をすればオオカミが戸口に現れる＝噂をすれば影がさす）、*azeria baino azkarragoa*（キツネより賢い）など。また、Otxoa（オオカミ）、Artzak（クマ）、Azeri（キツネ）など、多くの姓にもなっています。動物たちは何世紀にもわたって、名前の中にも生き続けているのです。

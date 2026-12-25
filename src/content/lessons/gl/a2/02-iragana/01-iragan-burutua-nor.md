@@ -5,7 +5,7 @@ code: 01-iragan-burutua-nor
 unit: 02-iragana
 level: a2
 order: 1
-title: Iragan burutua NOR — pasado de *izan* e *egon*
+title: Iragan burutua NOR — pasado de izan e egon
 estimatedMinutes: 13
 covers:
 - a2-past-nor

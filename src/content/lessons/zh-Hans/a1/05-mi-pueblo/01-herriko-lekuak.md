@@ -173,4 +173,4 @@ exercises:
 - **-degi / -tegi** → 意思相同的变体：*gasolin·degi*、*okin·degi*。
 - **-etxe**（“房子”）→ *udal·etxe*（议会的房子），*osasun·etxe*（健康的房子），*jatetxe*（吃饭的地方）。
 
-> **文化小贴士：**在许多巴斯克街区和村镇，**taberna**（酒吧）和 **plaza**（广场）是绝佳的聚会地点，而 **frontoia**（回力球场）通常位于教堂旁边。一个 *euskaltegi* 正是你学习这门语言的学校。
+> **文化小贴士**：在许多巴斯克街区和村镇，**taberna**（酒吧）和 **plaza**（广场）是绝佳的聚会地点，而 **frontoia**（回力球场）通常位于教堂旁边。一个 *euskaltegi* 正是你学习这门语言的学校。

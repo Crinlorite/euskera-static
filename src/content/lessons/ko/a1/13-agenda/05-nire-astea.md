@@ -155,4 +155,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **문화 노트:** 많은 곳에서 *"Asteburu honetan jaiak"*이나 *"Datorren ostiralean kontzertua"* 같은 스타일의 포스터를 보게 될 것입니다. *datorren*이나 *asteburu honetan*과 같은 시간 표현은 대화뿐만 아니라 동네의 모든 안내판에도 등장합니다. 귀로 이런 표현들을 인식하게 되면, 길거리의 글을 읽는 것이 훨씬 쉬워집니다.
+> **문화 노트:** 많은 곳에서 <em>"Asteburu honetan jaiak"</em>이나 *"Datorren ostiralean kontzertua"* 같은 스타일의 포스터를 보게 될 것입니다. *datorren*이나 *asteburu honetan*과 같은 시간 표현은 대화뿐만 아니라 동네의 모든 안내판에도 등장합니다. 귀로 이런 표현들을 인식하게 되면, 길거리의 글을 읽는 것이 훨씬 쉬워집니다.

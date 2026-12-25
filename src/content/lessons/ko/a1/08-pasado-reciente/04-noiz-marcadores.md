@@ -187,4 +187,4 @@ exercises:
 >
 > *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
 
-> **참고:** *gaur*는 오늘 하루 전체를 의미합니다. 더 구체적으로 말하고 싶다면 시간대(*gaur goizean*, *gaur arratsaldean*)를 덧붙이세요. 일상 대화에서 *Zer egin duzu gaur?*는 '오늘 대체로 뭘 했니?'라는 의미로 이해됩니다.
+> **참고:** *gaur*는 오늘 하루 전체를 의미합니다. 더 구체적으로 말하고 싶다면 시간대(*gaur goizean*, *gaur arratsaldean*)를 덧붙이세요. 일상 대화에서 <em>Zer egin duzu gaur?</em>는 '오늘 대체로 뭘 했니?'라는 의미로 이해됩니다.

@@ -95,7 +95,7 @@ exercises:
 
 ## 무엇이 있는지 물어보기 (`-rik` 사용)
 
-가게에 어떤 물건이 있는지 물어볼 때는 **부분격 `-rik`**을 사용합니다:
+가게에 어떤 물건이 있는지 물어볼 때는 <strong>부분격 `-rik`</strong>을 사용합니다:
 
 - *Ogi**rik** baduzu?* — 빵 있어요?
 - *Sagar**rik** ba al duzue?* — 사과 있나요?

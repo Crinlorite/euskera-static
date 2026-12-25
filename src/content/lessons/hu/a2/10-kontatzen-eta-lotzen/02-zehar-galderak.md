@@ -149,6 +149,6 @@ Ne keverd össze a függő kérdést a függő állítással (04. egység):
 
 > *Esan dit etorriko **dela**.* — Azt mondta, **hogy** eljön. (állítás → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Megkérdezte, eljön**-e**. (kérdés → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Megkérdezte, eljön<strong>-e</strong>. (kérdés → **-n**)
 
 **Hogy = -la · -e = (ea) -n.** Ezzel a puskával ez a lecke meg van nyerve.
