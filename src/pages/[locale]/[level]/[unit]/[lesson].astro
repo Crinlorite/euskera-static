@@ -1,4 +1,5 @@
 ---
+import Euskera from '../../../../components/ui/Euskera.astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import RootLayout from '../../../../layouts/RootLayout.astro';
 import UnitSidebar from '../../../../components/layout/UnitSidebar.astro';
@@ -108,10 +109,10 @@ const hayNivel = await existeRuta(`${levelCode}/`, locale);
           {hayNivel ? <a href={`/${locale}/${levelCode}/`}>{levelCode.toUpperCase()}</a> : <span>{levelCode.toUpperCase()}</span>} ·
           <a href={`/${locale}/${levelCode}/${unitCode}/`}>{tf(locale, 'unit.n', unidadActual?.data.order ?? '')}</a>
         </p>
-        <h1>{lesson.data.title}</h1>
+        <h1><Euskera locale={locale}>{lesson.data.title}</Euskera></h1>
         <p class="meta">~{lesson.data.estimatedMinutes} min</p>
       </header>
-      <div class="prose"><Content /></div>
+      <div class="prose"><Euskera locale={locale}><Content /></Euskera></div>
       {/* Lecciones de la unidad (ejercicios y corregibles) para los logros en
           contexto: como JSON ocupa ~400 B; como prop de la isla, 1,7 KB. */}
       {lesson.data.exercises.length > 0 && <LessonIndexData index={indexLessons(sibs)} />}
@@ -143,7 +144,7 @@ const hayNivel = await existeRuta(`${levelCode}/`, locale);
       <h2>{t(locale, 'hiz.title')}</h2>
       <ul>
         {delHiztegia.map((p) => (
-          <li><a href={`/${locale}/hiztegia/${p.slug}/`}>{p.hitza}</a> <span>{p.tr}</span></li>
+          <li><a href={`/${locale}/hiztegia/${p.slug}/`}><bdi>{p.hitza}</bdi></a> <span>{p.tr}</span></li>
         ))}
       </ul>
     </aside>

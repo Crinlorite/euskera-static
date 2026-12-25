@@ -56,6 +56,8 @@
   $: target = phrases[idx];
 
   let heard = '';
+  // Marcas de Unicode para que lo oído vaya de izquierda a derecha también en árabe.
+  const aislado = (x: string) => String.fromCharCode(0x2066) + x + String.fromCharCode(0x2069);
   let hits: boolean[] = [];
   let refAudio: HTMLAudioElement | null = null;
   let myUrl: string | null = null;
@@ -321,7 +323,7 @@
   {:else}
     <div class="card">
       <p class="counter">{tf(locale, 'gym.counter', idx + 1, phrases.length)}</p>
-      <p class="phrase">{target}</p>
+      <p class="phrase"><bdi dir="ltr">{target}</bdi></p>
       <div class="row">
         <button class="btn btn-secondary" on:click={playRef}>🔊 {t(locale, 'gym.ref')}</button>
         {#if phase === 'ready' || phase === 'result'}
@@ -345,13 +347,13 @@
 
       {#if phase === 'result'}
         <div class="result">
-          <p class="words">
+          <p class="words"><bdi dir="ltr">
             {#each target.split(/\s+/) as w, i}
               <span class:ok={hits[i]} class:ko={!hits[i]}>{w}</span>
             {/each}
-          </p>
+          </bdi></p>
           <p class="score">{tf(locale, 'gym.score', nOk, hits.length)} · {verdict}</p>
-          {#if heard}<p class="heard">{tf(locale, 'gym.heard', heard)}</p>{/if}
+          {#if heard}<p class="heard">{tf(locale, 'gym.heard', aislado(heard))}</p>{/if}
           {#if nOk < hits.length}<p class="fine">{t(locale, 'gym.v.note')}</p>{/if}
         </div>
       {/if}
@@ -383,7 +385,9 @@
   .nivel > span { display: block; block-size: 100%; border-radius: inherit; background: var(--c-green-strong); transform-origin: left; transition: transform 80ms linear; }
   :global([dir='rtl']) .nivel > span { transform-origin: right; }
   .result { display: grid; gap: var(--s-2); }
-  .words { display: flex; gap: var(--s-2); flex-wrap: wrap; font-size: 1.2rem; font-weight: 700; margin: 0; }
+  .words { font-size: 1.2rem; font-weight: 700; margin: 0; }
+  .words bdi { display: flex; gap: var(--s-2); flex-wrap: wrap; }
+  :global([dir='rtl']) .words bdi { justify-content: flex-end; }
   .words .ok { color: var(--c-green-strong); }
   /* Sin rojo: puede ser el reconocedor el que no ha entendido. */
   .words .ko { color: var(--c-text-muted); text-decoration: underline dashed; text-underline-offset: 0.25em; }

@@ -1,4 +1,5 @@
 ---
+import Euskera from '../ui/Euskera.astro';
 import type { LocaleCode } from '../../i18n/config';
 import { t } from '../../i18n/ui';
 
@@ -21,7 +22,7 @@ const { locale, prevHref, prevTitle, prevEyebrow, nextHref, nextTitle, nextEyebr
       </svg>
       <span>
         <small>{prevEyebrow ?? t(locale, 'lesson.prev')}</small>
-        <strong>{prevTitle}</strong>
+        <strong><Euskera locale={locale}>{prevTitle}</Euskera></strong>
       </span>
     </a>
   ) : <div></div>}
@@ -29,7 +30,7 @@ const { locale, prevHref, prevTitle, prevEyebrow, nextHref, nextTitle, nextEyebr
     <a class="next" href={nextHref} class:list={[{ 'unit-jump': nextEyebrow }]}>
       <span>
         <small>{nextEyebrow ?? t(locale, 'lesson.next')}</small>
-        <strong>{nextTitle}</strong>
+        <strong><Euskera locale={locale}>{nextTitle}</Euskera></strong>
       </span>
       <svg class="icon-direction-aware" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
         <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" />

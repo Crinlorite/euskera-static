@@ -1,13 +1,17 @@
+import { euskeraEnLinea } from './euskera-rtl.ts';
+
 // Formato mínimo para textos cortos (enunciados, opciones, tarjetas y explicaciones): escapa el
 // HTML y solo entiende **negrita**, *cursiva* y `código`, sin cruzar líneas.
 const ESC: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 
-export function inlineMd(text: string): string {
-  return text
+/** `rtl`: la página va de derecha a izquierda, y el euskera necesita su propia dirección. */
+export function inlineMd(text: string, rtl = false): string {
+  const html = text
     .replace(/[&<>"']/g, (c) => ESC[c])
     .replace(/`([^`\n]+)`/g, '<code>$1</code>')
     .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
     .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+  return rtl ? euskeraEnLinea(html) : html;
 }
 
 /**

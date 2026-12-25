@@ -1,4 +1,5 @@
 ---
+import Euskera from '../../../components/ui/Euskera.astro';
 import { getCollection } from 'astro:content';
 import RootLayout from '../../../layouts/RootLayout.astro';
 import { ACTIVE_LOCALES, type LocaleCode } from '../../../i18n/config';
@@ -112,7 +113,7 @@ const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), mi
               <a class="unit-card" href={`/${locale}/${levelSlug}/${u.data.code}/`} data-unit-id={u.data.id}>
                 <span class="unit-num display">{u.data.order.toString().padStart(2, '0')}</span>
                 <div class="unit-body">
-                  <h3 class="unit-title">{u.data.title}</h3>
+                  <h3 class="unit-title"><Euskera locale={locale}>{u.data.title}</Euskera></h3>
                   <p class="unit-meta">{lessonsByUnit.get(u.data.code) ?? 0} {t(locale, 'unit.lessons').toLowerCase()} · ~{u.data.estimatedMinutes} min<span class="unit-state" hidden></span></p>
                   <UnitDots count={lessonsByUnit.get(u.data.code) ?? 0} />
                 </div>
@@ -155,7 +156,7 @@ const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), mi
           {level.data.curriculum.map((c, i) => (
             <li>
               <span class="curriculum-num">{(i + 1).toString().padStart(2, '0')}</span>
-              <span class="curriculum-title">{c.title}</span>
+              <span class="curriculum-title"><Euskera locale={locale}>{c.title}</Euskera></span>
             </li>
           ))}
         </ul>

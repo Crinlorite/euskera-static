@@ -1,4 +1,5 @@
 ---
+import Euskera from '../../../../components/ui/Euskera.astro';
 import { getCollection } from 'astro:content';
 import RootLayout from '../../../../layouts/RootLayout.astro';
 import UnitSidebar from '../../../../components/layout/UnitSidebar.astro';
@@ -58,7 +59,7 @@ const conRepaso = !LOCKED_PATHS.includes(levelCode);
       </p>
       <div class="unit-headline">
         <span class="unit-num display">{unit.data.order.toString().padStart(2, '0')}</span>
-        <h1 class="display unit-title">{unit.data.title}</h1>
+        <h1 class="display unit-title"><Euskera locale={locale}>{unit.data.title}</Euskera></h1>
       </div>
       <p class="unit-desc">{unit.data.description}</p>
       <p class="unit-meta">

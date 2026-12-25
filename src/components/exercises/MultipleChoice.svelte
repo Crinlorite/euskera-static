@@ -3,7 +3,7 @@
   import { t } from '../../i18n/ui';
   import { inlineMd } from '../../lib/inline-md';
   import { ordenOpciones } from '../../lib/opciones';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
 
   export let id: string;
   export let prompt: string;
@@ -11,6 +11,7 @@
   export let answer: number;
   export let explanation: string | undefined = undefined;
   export let locale: LocaleCode = 'es';
+  $: rtl = esRtl(locale);
   // Mejor nota de una visita anterior (null = nunca resuelto). Se muestra un
   // resumen "Resuelto" en vez del ejercicio; "Repetir" lo reabre limpio.
   export let restoredScore: number | null = null;
@@ -35,13 +36,13 @@
 
 <div class="ex">
   {#if restoredScore !== null}
-  <p class="prompt">{@html inlineMd(prompt)}</p>
+  <p class="prompt">{@html inlineMd(prompt, rtl)}</p>
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
     <button class="btn btn-secondary" on:click={repetir}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
-  <p class="prompt">{@html inlineMd(prompt)}</p>
+  <p class="prompt">{@html inlineMd(prompt, rtl)}</p>
   <ul>
     {#each orden as i (i)}
       <li>
@@ -52,7 +53,7 @@
           disabled={chosen !== null}
           on:click={() => pick(i)}
         >
-          <span class="dot"></span><span>{@html inlineMd(options[i])}</span>
+          <span class="dot"></span><span>{@html inlineMd(options[i], rtl)}</span>
         </button>
       </li>
     {/each}
@@ -61,11 +62,11 @@
     {#if chosen !== null && chosen === answer}
       <span class="ok">{t(locale, 'exercise.correct')}</span>
     {:else if chosen !== null}
-      {t(locale, 'exercise.was')} <strong>{@html inlineMd(options[answer])}</strong>
+      {t(locale, 'exercise.was')} <strong>{@html inlineMd(options[answer], rtl)}</strong>
     {/if}
   </p>
   {#if chosen !== null && explanation}
-    <p class="explain">{@html inlineMd(explanation)}</p>
+    <p class="explain">{@html inlineMd(explanation, rtl)}</p>
   {/if}
   {/if}
 </div>

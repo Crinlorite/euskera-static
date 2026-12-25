@@ -1,4 +1,5 @@
 ---
+import Euskera from '../../../components/ui/Euskera.astro';
 import RootLayout from '../../../layouts/RootLayout.astro';
 import { getCollection } from 'astro:content';
 import type { LocaleCode } from '../../../i18n/config';
@@ -63,7 +64,7 @@ const jsonMigas = JSON.stringify(migas({
     </p>
 
     <header class="cabecera">
-      <h1 class="display">{entrada.hitza}</h1>
+      <h1 class="display"><bdi>{entrada.hitza}</bdi></h1>
     </header>
 
     {principal && (
@@ -80,7 +81,7 @@ const jsonMigas = JSON.stringify(migas({
           {entrada.ejemplos.map((ej) => (
             <li>
               <p class="frase">
-                <em>{ej.texto}</em>
+                <em><bdi>{ej.texto}</bdi></em>
               </p>
               {ej.traduccion && <p class="trad">{ej.traduccion}</p>}
             </li>
@@ -97,7 +98,7 @@ const jsonMigas = JSON.stringify(migas({
         <ul class="lista-lecciones">
           {leccionesDe.map((l) => (
             <li>
-              <a href={`/${locale}/${l.ruta}/`}>{l.titulo}</a>
+              <a href={`/${locale}/${l.ruta}/`}><Euskera locale={locale}>{l.titulo}</Euskera></a>
               <span class="unidad">{l.unidad}</span>
             </li>
           ))}
@@ -110,7 +111,7 @@ const jsonMigas = JSON.stringify(migas({
         <h2>{t(locale, 'hiz.same')}</h2>
         <ul>
           {relacionadas.map((p) => (
-            <li><a href={`/${locale}/hiztegia/${p.slug}/`}>{p.hitza}</a> <span>{p.tr}</span></li>
+            <li><a href={`/${locale}/hiztegia/${p.slug}/`}><bdi>{p.hitza}</bdi></a> <span>{p.tr}</span></li>
           ))}
         </ul>
       </section>

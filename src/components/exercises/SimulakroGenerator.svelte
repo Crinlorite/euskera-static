@@ -14,7 +14,8 @@
   import MatchPairs from './MatchPairs.svelte';
   import { haptic } from '../../lib/platform';
   import { t, tf } from '../../i18n/ui';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
+  import { euskeraEnLinea } from '../../lib/euskera-rtl';
 
   export let locale: LocaleCode = 'es';
 
@@ -240,10 +241,10 @@
     <table class="sim-tbl">
       <thead><tr><th>Atala</th><th>{t(locale, 'sim.tbl.what')}</th><th>{t(locale, 'sim.tbl.points')}</th></tr></thead>
       <tbody>
-        <tr><td>1 · Entzumena</td><td>{t(locale, 'sim.tbl.r1')}</td><td>4</td></tr>
-        <tr><td>2 · Irakurmena</td><td>{t(locale, 'sim.tbl.r2')}</td><td>6</td></tr>
-        <tr><td>3 · Gramatika eta hiztegia</td><td>{t(locale, 'sim.tbl.r3')}</td><td>10</td></tr>
-        <tr><td>4 · Idazmena</td><td>{t(locale, 'sim.tbl.r4')}</td><td>10</td></tr>
+        <tr><td><bdi dir="ltr">1 · Entzumena</bdi></td><td>{t(locale, 'sim.tbl.r1')}</td><td>4</td></tr>
+        <tr><td><bdi dir="ltr">2 · Irakurmena</bdi></td><td>{t(locale, 'sim.tbl.r2')}</td><td>6</td></tr>
+        <tr><td><bdi dir="ltr">3 · Gramatika eta hiztegia</bdi></td><td>{t(locale, 'sim.tbl.r3')}</td><td>10</td></tr>
+        <tr><td><bdi dir="ltr">4 · Idazmena</bdi></td><td>{t(locale, 'sim.tbl.r4')}</td><td>10</td></tr>
         <tr class="sim-tot"><td><strong>Guztira</strong></td><td>{t(locale, 'sim.tbl.total')}</td><td><strong>30</strong></td></tr>
       </tbody>
     </table>
@@ -255,9 +256,9 @@
   {:else}
   {#key seed}
     <section class="atala">
-      <h2>🎧 1 · Entzumena</h2>
+      <h2><bdi dir="ltr">🎧 1 · Entzumena</bdi></h2>
       <article class="listening">
-        <h3>{exam.listening.title}</h3>
+        <h3><bdi dir="ltr">{exam.listening.title}</bdi></h3>
         <div class="ls-player">
           <button class="btn btn-primary" on:click={playListening}
             disabled={lsPlays >= lsMax || lsPlaying}>
@@ -274,7 +275,7 @@
             {lsShowTranscript ? 'Ezkutatu transkripzioa' : '📜 Erakutsi transkripzioa'}
           </button>
           {#if lsShowTranscript}
-            <div class="ls-transcript">
+            <div class="ls-transcript" dir="ltr" lang="eu">
               {#each exam.listening.transcriptEu.split('\n') as line}
                 <p>{line}</p>
               {/each}
@@ -285,11 +286,11 @@
     </section>
 
     <section class="atala">
-      <h2>📖 2 · Irakurmena</h2>
+      <h2><bdi dir="ltr">📖 2 · Irakurmena</bdi></h2>
       {#each exam.readings as r, ri}
         <article class="reading">
-          <h3>{ri + 1}. {KIND_LABEL[r.kind] ?? 'testua'} — {r.title}</h3>
-          <div class="reading-text">{@html r.html}</div>
+          <h3><bdi dir="ltr">{ri + 1}. {KIND_LABEL[r.kind] ?? 'testua'} — {r.title}</bdi></h3>
+          <div class="reading-text" dir="ltr" lang="eu">{@html r.html}</div>
           {#each r.questions as q (q.id)}
             <MultipleChoice id={q.id} prompt={q.prompt} options={q.options} answer={q.answer}
               explanation={q.explanation} {locale} on:result={onPoint} />
@@ -299,7 +300,7 @@
     </section>
 
     <section class="atala">
-      <h2>✏️ 3 · Gramatika eta hiztegia</h2>
+      <h2><bdi dir="ltr">✏️ 3 · Gramatika eta hiztegia</bdi></h2>
       {#each exam.gramatika as it (it.id)}
         {#if it.type === 'mc'}
           <MultipleChoice id={it.id} prompt={it.prompt} options={it.options} answer={it.answer}
@@ -317,18 +318,18 @@
     </section>
 
     <section class="atala">
-      <h2>🖊️ 4 · Idazmena</h2>
+      <h2><bdi dir="ltr">🖊️ 4 · Idazmena</bdi></h2>
       {#each exam.writings as w, wi (w.id)}
         <article class="writing">
-          <h3>{wi + 1}. ataza — {w.title} <span class="pts">({t(locale, 'sim.write.points')})</span></h3>
-          <p class="w-task">{@html w.task}</p>
-          <textarea rows="6" placeholder="Idatzi hemen…" bind:value={texts[w.id]}></textarea>
+          <h3><bdi dir="ltr">{wi + 1}. ataza — {w.title}</bdi> <span class="pts">({t(locale, 'sim.write.points')})</span></h3>
+          <p class="w-task">{@html esRtl(locale) ? euskeraEnLinea(w.task) : w.task}</p>
+          <textarea rows="6" dir="ltr" lang="eu" placeholder="Idatzi hemen…" bind:value={texts[w.id]}></textarea>
           <button class="btn btn-secondary w-toggle"
             on:click={() => { showModel[w.id] = !showModel[w.id]; }}>
             {showModel[w.id] ? 'Ezkutatu eredua' : 'Erakutsi eredua'}
           </button>
           {#if showModel[w.id]}
-            <div class="w-model">{@html w.model}</div>
+            <div class="w-model" dir="ltr" lang="eu">{@html w.model}</div>
           {/if}
           <p class="w-rubric-h">{t(locale, 'sim.write.rubric')}</p>
           <ul class="w-rubric">
@@ -336,7 +337,7 @@
               {@const ok = evalRule(c.rule, texts[w.id] ?? '')}
               <li class:ok>
                 <span class="w-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span>
-                <span>{c.label}</span>
+                <span><bdi>{c.label}</bdi></span>
               </li>
             {/each}
           </ul>
@@ -374,7 +375,7 @@
         <p class="v-read">Entzumena: {fails(failedListening)} — {t(locale, 'sim.verdict.listen')}</p>
       {/if}
     {/if}
-    <button class="btn btn-primary v-regen" on:click={regen}>🎲 Beste simulakro bat sortu</button>
+    <button class="btn btn-primary v-regen" on:click={regen}><bdi dir="ltr">🎲 Beste simulakro bat sortu</bdi></button>
   </section>
   {/if}
 </div>

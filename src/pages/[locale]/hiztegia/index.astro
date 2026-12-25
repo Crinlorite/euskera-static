@@ -1,4 +1,5 @@
 ---
+import Euskera from '../../../components/ui/Euskera.astro';
 import RootLayout from '../../../layouts/RootLayout.astro';
 import { ACTIVE_LOCALES, type LocaleCode } from '../../../i18n/config';
 import { t } from '../../../i18n/ui';
@@ -49,7 +50,7 @@ const descripcion = ajusta(
           <li>
             <a class="tema-card" href={`/${locale}/hiztegia/gaiak/${slugTema(tema.unidad)}/`}>
               <span class="tema-nivel">{tema.unidad.split('/')[0].toUpperCase()}</span>
-              <span class="tema-titulo">{tema.titulo}</span>
+              <span class="tema-titulo"><Euskera locale={locale}>{tema.titulo}</Euskera></span>
               <span class="tema-n">{tema.palabras.length} {t(locale, 'hiz.words')}</span>
             </a>
           </li>
@@ -65,7 +66,7 @@ const descripcion = ajusta(
             <h3>{letra}</h3>
             <ul>
               {porLetra.get(letra)!.map((e) => (
-                <li><a href={`/${locale}/hiztegia/${e.slug}/`}>{e.hitza}</a></li>
+                <li><a href={`/${locale}/hiztegia/${e.slug}/`}><bdi>{e.hitza}</bdi></a></li>
               ))}
             </ul>
           </div>

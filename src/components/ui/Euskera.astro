@@ -1,0 +1,10 @@
+---
+// En los idiomas de derecha a izquierda, cada frase en euskera de dentro conserva su
+// dirección (lib/euskera-rtl.ts). En los demás, el contenido sale tal cual.
+import { esRtl, type LocaleCode } from '../../i18n/config';
+import { euskeraEnBloques } from '../../lib/euskera-rtl';
+interface Props { locale: LocaleCode }
+const { locale } = Astro.props;
+const html = esRtl(locale) ? euskeraEnBloques(await Astro.slots.render('default')) : null;
+---
+{html === null ? <slot /> : <Fragment set:html={html} />}

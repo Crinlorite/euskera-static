@@ -52,3 +52,6 @@ export const LANGUAGES: Record<LocaleCode, LocaleInfo> = {
 export const ACTIVE_LOCALES: LocaleCode[] = Object.values(LANGUAGES)
   .filter((l) => l.status === 'active' || l.status === 'beta')
   .map((l) => l.code);
+
+/** ¿El idioma se escribe de derecha a izquierda? */
+export const esRtl = (locale: LocaleCode): boolean => LANGUAGES[locale]?.dir === 'rtl';

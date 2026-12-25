@@ -3,13 +3,15 @@
   import { splitGap, isFillCorrect } from '../../lib/fill-answer';
   import { t } from '../../i18n/ui';
   import { inlineMd, inlineMdConHueco } from '../../lib/inline-md';
-  import type { LocaleCode } from '../../i18n/config';
+  import { euskeraEnLinea, partesDelHueco } from '../../lib/euskera-rtl';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
 
   export let id: string;
   export let prompt: string;
   export let answers: string[];
   export let explanation: string | undefined = undefined;
   export let locale: LocaleCode = 'es';
+  $: rtl = esRtl(locale);
   // Mejor nota de una visita anterior (null = nunca resuelto).
   export let restoredScore: number | null = null;
 
@@ -22,7 +24,9 @@
   $: parts = splitGap(prompt);
   $: before = parts.before;
   $: after = parts.after;
-  $: [antesHtml, despuesHtml] = inlineMdConHueco(before, after);
+  $: mitades = inlineMdConHueco(before, after);
+  // De derecha a izquierda, la frase en euskera va junta, con su hueco, y el resto por fuera.
+  $: [fueraAntes, antesHtml, despuesHtml, fueraDespues] = rtl ? partesDelHueco(...mitades) : ['', ...mitades, ''];
   $: wordHint = parts.gap ? parts.gap.split(/[ \t]+/).map(() => '___').join(' ') : '___';
 
   function check() {
@@ -35,13 +39,15 @@
 
 <div class="ex" class:correct={result === 'correct'} class:wrong={result === 'wrong'}>
   {#if restoredScore !== null}
-  <p class="prompt-solved">{@html inlineMd(prompt)}</p>
+  <p class="prompt-solved">{@html inlineMd(prompt, rtl)}</p>
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
     <button class="btn btn-secondary" on:click={() => (restoredScore = null)}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
-  <p class="prompt">
+  <p class="prompt" class:rtl>
+    {#if fueraAntes}<span>{@html euskeraEnLinea(fueraAntes)}</span>{/if}
+    <bdi class="frase" dir={antesHtml || despuesHtml ? 'ltr' : undefined}>
     <span>{@html antesHtml}</span>
     <input
       type="text"
@@ -56,6 +62,8 @@
       style={`min-inline-size: ${Math.max(6, wordHint.length * 0.7)}em`}
     />
     <span>{@html despuesHtml}</span>
+    </bdi>
+    {#if fueraDespues}<span>{@html euskeraEnLinea(fueraDespues)}</span>{/if}
   </p>
   <button class="btn btn-primary" on:click={check} disabled={result !== 'pending' || !value.trim()}>
     {t(locale, 'common.check')}
@@ -64,11 +72,11 @@
     {#if result === 'correct'}
       <span class="ok">{t(locale, 'exercise.correct')}</span>
     {:else if result === 'wrong'}
-      {t(locale, 'exercise.was')} <strong>{answers[0]}</strong>
+      {t(locale, 'exercise.was')} <strong><bdi dir="ltr">{answers[0]}</bdi></strong>
     {/if}
   </p>
   {#if result !== 'pending' && explanation}
-    <p class="explain">{@html inlineMd(explanation)}</p>
+    <p class="explain">{@html inlineMd(explanation, rtl)}</p>
   {/if}
   {/if}
 </div>
@@ -78,6 +86,9 @@
   .ex.correct { background: var(--c-green-soft); border-color: var(--c-green); }
   .ex.wrong { background: var(--c-red-soft); border-color: var(--c-red); }
   .prompt { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-2); font-size: 1.1rem; margin: 0 0 var(--s-3); }
+  .frase { display: contents; }
+  .prompt.rtl { display: block; line-height: 2.6; }
+  .prompt.rtl .frase { display: inline; }
   input {
     min-inline-size: 8em;
     padding: var(--s-2) var(--s-3);

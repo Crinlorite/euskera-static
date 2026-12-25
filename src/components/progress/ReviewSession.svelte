@@ -1,7 +1,8 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte';
   import { t, tf } from '../../i18n/ui';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
+  import { inlineMd } from '../../lib/inline-md';
   import { getProgress, recordExerciseResult } from '../../stores/progress';
   import { formatDayLong, todayKey } from '../../lib/dates';
   import { readIndex, type LessonIndex } from '../../lib/lesson-index';
@@ -192,7 +193,7 @@
       </div>
     {/if}
   {:else if phase === 'session' && current}
-    <p class="meta"><span class="pos">{step + 1} / {planned}</span> · <a href={current.href}>{current.title}</a></p>
+    <p class="meta"><span class="pos">{step + 1} / {planned}</span> · <a href={current.href}>{@html inlineMd(current.title, esRtl(locale))}</a></p>
     <div class="ex-slot" tabindex="-1" bind:this={exEl}>
       {#key `${current.ex.id}:${round}`}
         {#if current.ex.type === 'multiple-choice'}

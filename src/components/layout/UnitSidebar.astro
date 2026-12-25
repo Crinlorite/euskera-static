@@ -1,4 +1,5 @@
 ---
+import Euskera from '../ui/Euskera.astro';
 import { t } from '../../i18n/ui';
 import type { LocaleCode } from '../../i18n/config';
 import { GRADED_TYPES } from '../../lib/lesson-state';
@@ -28,7 +29,7 @@ const graded = (l: SidebarLesson) => l.data.exercises.filter((e) => GRADED_TYPES
       <li class={l.data.code === currentLessonCode ? 'active' : ''}>
         <a href={`/${locale}/${levelCode}/${unitCode}/${l.data.code}/`}>
           <span class="check ls" data-lesson-id={l.data.id} data-ex={ids(l)} data-graded={graded(l)} data-state="untouched" aria-hidden="true"></span>
-          <span class="title">{l.data.title}</span>
+          <span class="title"><Euskera locale={locale}>{l.data.title}</Euskera></span>
         </a>
       </li>
     ))}

@@ -1,4 +1,5 @@
 ---
+import Euskera from '../../../../components/ui/Euskera.astro';
 import RootLayout from '../../../../layouts/RootLayout.astro';
 import { ACTIVE_LOCALES, LANGUAGES, type LocaleCode } from '../../../../i18n/config';
 import { t } from '../../../../i18n/ui';
@@ -34,7 +35,7 @@ const descripcion = ajusta(
         <a href={`/${locale}/hiztegia/`}>← {t(locale, 'hiz.title')}</a>
         <span class="badge-beta">{t(locale, 'lang.beta')}</span>
       </p>
-      <h1 class="display">{tema.titulo}</h1>
+      <h1 class="display"><Euskera locale={locale}>{tema.titulo}</Euskera></h1>
       <p class="meta">
         {tema.palabras.length} {t(locale, 'hiz.words')} ·
         <a href={`/${locale}/${nivel}/${unidad}/`}>{t(locale, 'hiz.learn')}</a>
@@ -53,10 +54,10 @@ const descripcion = ajusta(
           <tr>
             <td class="eu">
               {locale === LOCALE_ENTRADAS && p.pagina
-                ? <a href={`/${locale}/hiztegia/${p.slug}/`}>{p.hitza}</a>
-                : <span>{p.hitza}</span>}
+                ? <a href={`/${locale}/hiztegia/${p.slug}/`}><bdi>{p.hitza}</bdi></a>
+                : <bdi>{p.hitza}</bdi>}
             </td>
-            <td>{p.tr}</td>
+            <td><Euskera locale={locale}>{p.tr}</Euskera></td>
           </tr>
         ))}
       </tbody>

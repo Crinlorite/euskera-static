@@ -4,11 +4,12 @@
   import { createEventDispatcher } from 'svelte';
   import { t, tf } from '../../i18n/ui';
   import { playEu } from '../../lib/audio';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
 
   export let id: string;
   export let pairs: Array<{ eu: string; es: string }>;
   export let locale: LocaleCode = 'es';
+  $: rtl = esRtl(locale);
   // Mejor nota de una visita anterior (null = nunca resuelto).
   export let restoredScore: number | null = null;
 
@@ -81,7 +82,7 @@
             class:matched={item.matched}
             disabled={item.matched}
             on:click={() => pick(item)}
-          >{item.text}</button>
+          ><bdi dir="ltr">{item.text}</bdi></button>
         </li>
       {/each}
     </ul>
@@ -93,7 +94,7 @@
             class:matched={item.matched}
             disabled={item.matched}
             on:click={() => pick(item)}
-          >{@html inlineMd(item.text)}</button>
+          >{@html inlineMd(item.text, rtl)}</button>
         </li>
       {/each}
     </ul>

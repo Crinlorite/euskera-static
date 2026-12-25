@@ -40,7 +40,8 @@
 
 <script lang="ts">
   import { t, tf } from '../../i18n/ui';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
+  import { inlineMd } from '../../lib/inline-md';
   import { onMount } from 'svelte';
   import { getProgress, PROGRESS_EVENT, type ProgressV1 } from '../../stores/progress';
   import { attemptedPct, lessonState, stateLabel } from '../../lib/lesson-state';
@@ -184,7 +185,7 @@
 
                 <div class="body">
                   <h3 class="title-row">
-                    <a class="unit-link" href={`/${locale}/${levelCode}/${u.code}/`}>{u.title}</a>
+                    <a class="unit-link" href={`/${locale}/${levelCode}/${u.code}/`}>{@html inlineMd(u.title, esRtl(loc))}</a>
                     {#if allperfect}
                       <span class="ls" data-state="perfect" aria-hidden="true"></span>
                       <span class="badge green">{t(loc, 'lesson.state.perfect')}</span>

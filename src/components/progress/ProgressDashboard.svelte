@@ -16,7 +16,8 @@
   import { activeDaysThisMonth, activeDaysThisWeek, clampGoal, gridCells, studyDays } from '../../lib/activity';
   import { countVocab } from '../../lib/vocab';
   import ActivityGrid from './ActivityGrid.svelte';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
+  import { inlineMd } from '../../lib/inline-md';
 
   export let locale: LocaleCode;
   /** Unidades de los niveles abiertos (sin lecciones): contexto y enlace de «Continuar». */
@@ -215,7 +216,7 @@
 {#if next}
   <section class="next-card" aria-labelledby="next-title">
     <p class="next-ctx"><span class="eyebrow">{next.level} · {next.unitOrder}</span> <span class="next-unit">{next.unitTitle}</span></p>
-    <h2 id="next-title" class="next-title">{next.title}</h2>
+    <h2 id="next-title" class="next-title">{@html inlineMd(next.title, esRtl(locale))}</h2>
     {#if nextMeta}<p class="next-meta">{nextMeta}</p>{/if}
     <div class="next-actions">
       <a class="btn btn-primary" href={next.href}>{t(locale, empty ? 'home.cta.start' : 'common.continue')}</a>
