@@ -134,7 +134,7 @@ Second stop in the unit: **sports** — the ones you do and the ones you watch. 
 | To score a goal | *gola sartu* |
 | The field | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

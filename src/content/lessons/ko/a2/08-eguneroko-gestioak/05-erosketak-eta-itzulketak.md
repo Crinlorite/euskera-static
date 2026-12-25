@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "입어보다" }
     - { eu: "probagela", es: "탈의실" }
-    - { eu: "neurria / talla", es: "사이즈" }
+    - { eu: "neurria", es: "사이즈" }
     - { eu: "ondo geratzen zait", es: "잘 맞아요" }
     - { eu: "txikiegia", es: "너무 작아요" }
     - { eu: "handiegia", es: "너무 커요" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "돌려주다 / 반품하다" }
     - { eu: "dirua itzuli", es: "돈을 돌려주다" }
     - { eu: "tiketa", es: "영수증" }
-    - { eu: "merkealdiak", es: "세일" }
+    - { eu: "merkealdia", es: "세일" }
     - { eu: "deskontua", es: "할인" }
     - { eu: "beste kolore batean", es: "다른 색상으로" }
     - { eu: "akats bat dauka", es: "결함이 있어요" }
@@ -93,7 +93,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 |---|---|
 | 입어봐도 될까요? | *Probatu dezaket?* |
 | 탈의실 | *probagela* |
-| 사이즈 | *neurria / talla* |
+| 사이즈 | *neurria* |
 | 사이즈가 어떻게 되세요? | *Zein neurri erabiltzen duzu?* |
 | 잘 맞아요 / 안 맞아요 | *Ondo / gaizki geratzen zait* |
 | 너무 커요 / 작아요 | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 
 ## 세일과 가격 (재미있는 복습)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — 세일 중입니다: 모든 상품 50% 할인!
+> ***Merkealdia** dago: dena **% 50ean**!* — 세일 중입니다: 모든 상품 50% 할인!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — 할인해서 19.95유로입니다.
 >

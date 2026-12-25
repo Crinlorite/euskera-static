@@ -137,7 +137,7 @@ Un viaggio ce lo si gode due volte: quando lo si vive e **quando lo si pianifica
 
 > *Dena **prestatuko dut** asteazkenean.* — Preparerò tutto mercoledì.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Non dimenticherò niente... spero!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Non dimenticherò niente... spero!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Prenderai il caricabatterie? L'anno scorso l'hai dimenticato. (Zac: passato + futuro nella stessa frase, livello A2 sbloccato.)
 

@@ -148,7 +148,7 @@ exercises:
 | *zaharra* (老) | *zaharr**ena*** |
 | *azkarra* (快) | *azkarr**ena*** |
 | *garestia* (贵) | *garesti**ena*** |
-| *ona* (好) | **onena** / **hoberena** (不规则) |
+| *ona* (好) | **onena** (不规则: **hoberena**) |
 | *txarra* (坏) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — 这本书是最漂亮的。

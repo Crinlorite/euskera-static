@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* între participiu și auxiliar = a obișnui: joan **ohi** naiz = obișnuiesc să merg. Este MARCATORUL obiceiului.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Unde se plasează "ohi"?
+  prompt: Unde se plasează "ohi" într-o propoziție afirmativă?
   options:
   - La sfârșitul propoziției
   - Înainte de verbul principal
@@ -115,7 +115,7 @@ Ultima lecție a unității — și încheierea unui ciclu enorm: cu viitorul de
 
 Două observații:
 
-1. **Poziția este fixă**: între participiu și auxiliar. *Joan ohi naiz* ✓ — niciodată *ohi joan naiz*.
+1. **În propozițiile afirmative, poziția este fixă**: între participiu și auxiliar. *Joan ohi naiz* ✓ — niciodată *ohi joan naiz*. În cele negative vine imediat după *ez*: *ez ohi naiz joan* (nu obișnuiesc să merg).
 2. Cu **auxiliarul la trecut** obții "obișnuiam": *joan ohi nintzen* (obișnuiam să merg). Este văr primar cu imperfectul pe care îl cunoști deja (*joaten nintzen*) — *ohi* subliniază obiceiul.
 
 > **Și fără "ohi"?** Prezentul habitual (*joaten naiz*) exprimă deja un obicei. *Ohi* este o întărire elegantă, specifică textelor scrise și examenelor. Folosește-l când vrei să suni rafinat: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Două observații:
 
 ## Mini-text: înainte, acum și mâine
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Dialog de recapitulare (cele trei timpuri în acțiune)
 

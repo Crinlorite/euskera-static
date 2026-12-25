@@ -108,7 +108,7 @@ En basco tienes cuantas formas frecuents:
 - **Min hartu dut.** — M'he feito mal.
 - **Gaixotu egin naiz.** — M'he meso malo (verbo intransitivo, *naiz*).
 
-> **Nota gramatical:** *gaixorik* leva o sufixo -**rik** (estau), igual que *pozik* (contento), *nekatuta*, *triste*. Recuerda: estau = *egon*.
+> **Nota gramatical:** *gaixorik* leva o sufixo -**(r)ik** (estau), igual que *pozik* (contento). *Nekatuta* y *triste* tamién van con *egon*, pero sin ixe sufixo. Recuerda: estau = *egon*.
 
 ## Simptomas — formula universal X **daukat**
 

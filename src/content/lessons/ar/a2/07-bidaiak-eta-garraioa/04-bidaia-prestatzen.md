@@ -137,7 +137,7 @@ exercises:
 
 > *Dena **prestatuko dut** asteazkenean.* — سأجهز كل شيء يوم الأربعاء.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — لن أنسى شيئاً... أتمنى!
+> *Ez dut ezer **ahaztuko**… espero dut!* — لن أنسى شيئاً... أتمنى!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — هل ستأخذ الشاحن؟ لقد نسيته العام الماضي. (مفاجأة: ماضٍ + مستقبل في نفس الجملة، تم فتح المستوى A2.)
 

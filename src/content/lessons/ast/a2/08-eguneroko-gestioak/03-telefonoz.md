@@ -33,8 +33,8 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "¿Puedo dexar un mensaxe? = mezu bat ___ dezaket?"
-  answers: ["utz", "utzi"]
-  explanation: "*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de la ahalera que yá conoces, el verbu va en raigañu: **utz** dezaket (tamién s'almite *utzi dezaket*)."
+  answers: ["utz"]
+  explanation: "*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de la ahalera que yá conoces, el verbu va en raigañu: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Voi llamate más tarde = geroago ___ dizut.

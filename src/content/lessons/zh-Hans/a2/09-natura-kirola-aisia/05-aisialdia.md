@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = 售罄：sarrerak agortu dira = 门票售罄。每个粉丝的悲剧。'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" 意思是周二……'
+  prompt: '"Museoa doan da astearteetan" 意思是周二……'
   options:
   - 博物馆关门
   - 博物馆下午开放
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — 我买了音乐会的门票 — 是最后几张！差不多卖完了。
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — 博物馆周三下午免费。
+> *Museoa **doan da** asteazken arratsaldeetan.* — 博物馆周三下午免费。
 >
 > ***Zer ordutan hasten da** emanaldia?* — 表演几点开始？
 

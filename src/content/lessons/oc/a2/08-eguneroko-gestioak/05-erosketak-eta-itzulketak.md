@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "emprovar(-se)" }
     - { eu: "probagela", es: "er emprovador" }
-    - { eu: "neurria / talla", es: "era talha" }
+    - { eu: "neurria", es: "era talha" }
     - { eu: "ondo geratzen zait", es: "me va ben" }
     - { eu: "txikiegia", es: "tròp petit" }
     - { eu: "handiegia", es: "tròp gran" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "tornar" }
     - { eu: "dirua itzuli", es: "tornar es sòs" }
     - { eu: "tiketa", es: "eth tiquet" }
-    - { eu: "merkealdiak", es: "es rebaishes" }
+    - { eu: "merkealdia", es: "es rebaishes" }
     - { eu: "deskontua", es: "eth descompte" }
     - { eu: "beste kolore batean", es: "en un aute color" }
     - { eu: "akats bat dauka", es: "a un defècte" }
@@ -93,7 +93,7 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 |---|---|
 | Me'l pòdi emprovar? | *Probatu dezaket?* |
 | Er emprovador | *probagela* |
-| Era talha | *neurria / talla* |
+| Era talha | *neurria* |
 | Quina talha hès servir? | *Zein neurri erabiltzen duzu?* |
 | Me va ben / mau | *Ondo / gaizki geratzen zait* |
 | Tròp gran / petit | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Fixa-te en NOR-NORI-NORK encadenat: *itzuliko didazue* (me'l tornaratz), *itzuli
 
 ## Rebaishes e prètzi (repas damb shispa)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — I a rebaishes: tot ath 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — I a rebaishes: tot ath 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Damb eth descompte, sonque 19,95 €.
 >

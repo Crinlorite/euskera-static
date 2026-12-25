@@ -145,7 +145,7 @@ exercises:
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — شكرا، ولكن عندي بلان آخر.
 
-> **ملاحظة ثقافية:** فـ Euskal Herria البلان الاجتماعي المشهور هو ***poteo*** (*potea*): تدور من بار لبار وتشرب *potes* مع الصحاب. إلا قالو ليك *«Poteoa egingo dugu?»*، راك عارف كيفاش تقبل: *Primeran!*
+> **ملاحظة ثقافية:** فـ Euskal Herria البلان الاجتماعي المشهور هو ***poteo*** (*poteoa*): تدور من بار لبار وتشرب *potes* مع الصحاب. إلا قالو ليك *«Poteoa egingo dugu?»*، راك عارف كيفاش تقبل: *Primeran!*
 
 ## حوار كامل
 

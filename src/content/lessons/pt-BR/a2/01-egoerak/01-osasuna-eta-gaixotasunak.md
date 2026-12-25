@@ -108,7 +108,7 @@ Em basco, você tem várias formas comuns:
 - **Min hartu dut.** — Eu me machuquei.
 - **Gaixotu egin naiz.** — Fiquei doente (verbo intransitivo, *naiz*).
 
-> **Nota gramatical:** *gaixorik* leva o sufixo -**rik** (estado), assim como *pozik* (contente), *nekatuta*, *triste*. Lembre-se: estado = *egon*.
+> **Nota gramatical:** *gaixorik* leva o sufixo -**(r)ik** (estado), assim como *pozik* (contente). *Nekatuta* e *triste* também vão com *egon*, mas sem esse sufixo. Lembre-se: estado = *egon*.
 
 ## Sintomas — fórmula universal X **daukat**
 

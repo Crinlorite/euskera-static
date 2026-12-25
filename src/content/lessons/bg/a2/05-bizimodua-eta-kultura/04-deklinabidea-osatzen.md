@@ -99,9 +99,9 @@ exercises:
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Купих подарък за Гараси.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Тази книга е за младите ученици.
+> *Liburu hau **ikasle gazteentzat** da.* — Тази книга е за младите ученици.
 
-> **Вариант:** в много диалекти съществува и синонимната форма **-(r)endako**: *Garazirendako, niretzako/niretako*. Стандартната е *-rentzat*.
+> **Вариант:** съществува и формата **-(r)endako**, равностойна и също толкова правилна: *Garazirendako, niretako*.
 
 ## NORAINO — до (граница)
 

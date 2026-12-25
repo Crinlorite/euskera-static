@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = jeex: sarrerak agortu dira = tike yi jeex nañu. Naqaru képp ku bëgg woykat.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" maanaam mooy talaata…'
+  prompt: '"Museoa doan da astearteetan" maanaam mooy talaata…'
   options:
   - Mize bi tëj na
   - Mize bi ubbi na ci ngoon
@@ -118,7 +118,7 @@ Tëj bu unite: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak 
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Jënd naa tike yi ngir konsër bi — yu mujj! Daanaka jeexoon nañu.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — Mize bi amul njëg ci ngoonu àllarba.
+> *Museoa **doan da** asteazken arratsaldeetan.* — Mize bi amul njëg ci ngoonu àllarba.
 >
 > ***Zer ordutan hasten da** emanaldia?* — Ban waxtu la spektakël bi di tàmbali?
 

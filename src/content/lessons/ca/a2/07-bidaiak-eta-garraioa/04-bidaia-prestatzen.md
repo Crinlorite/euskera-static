@@ -137,7 +137,7 @@ Un viatge es gaudeix dues vegades: vivint-lo i **planificant-lo**. Aquesta lliç
 
 > *Dena **prestatuko dut** asteazkenean.* — Ho prepararé tot dimecres.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — No oblidaré res… espero!
+> *Ez dut ezer **ahaztuko**… espero dut!* — No oblidaré res… espero!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Agafaràs el carregador? L'any passat el vas oblidar. (Zas: passat + futur a la mateixa frase, nivell A2 desbloquejat.)
 

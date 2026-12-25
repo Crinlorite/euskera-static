@@ -139,7 +139,7 @@ Per far sì che la frase suoni come un passato concluso, il basco usa marcatori 
 | Ieri | *Atzo* |
 | Ieri sera / ieri notte | *Bart* |
 | L'altro ieri | *Herenegun* |
-| La settimana scorsa | *Joan den astean* / *Aurreko astean* |
+| La settimana scorsa | *Joan den astean* |
 | Il mese scorso | *Joan den hilean* |
 | L'anno scorso | *Joan den urtean* / *Iaz* |
 | Due anni fa | *Duela bi urte* |

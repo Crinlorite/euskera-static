@@ -139,7 +139,7 @@ Pa que la frase suene a pasáu zarráu, l'eusquera usa marcadores temporales:
 | Ayeri | *Atzo* |
 | Anuechi | *Bart* |
 | Antayeri | *Herenegun* |
-| La selmana pasada | *Joan den astean* / *Aurreko astean* |
+| La selmana pasada | *Joan den astean* |
 | El mes pasáu | *Joan den hilean* |
 | L'añu pasáu | *Joan den urtean* / *Iaz* |
 | Fai dos años | *Duela bi urte* |

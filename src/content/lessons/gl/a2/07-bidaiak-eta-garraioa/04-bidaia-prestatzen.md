@@ -137,7 +137,7 @@ Unha viaxe gózase dúas veces: ao vivila e **ao planificala**. Esta lección é
 
 > *Dena **prestatuko dut** asteazkenean.* — Preparareino todo o mércores.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Non esquecerei nada… espero!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Non esquecerei nada… espero!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Collerás o cargador? O ano pasado esquecíchelo. (Zas: pasado + futuro na mesma frase, nivel A2 desbloqueado.)
 

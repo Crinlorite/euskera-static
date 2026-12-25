@@ -17,7 +17,7 @@ exercises:
     explanation: '*Agortu* = agotarse: sarrerak agortu dira = entradas agotadas. El drama de todo fan.'
   - id: ex-a2-na5-mc2
     type: multiple-choice
-    prompt: '"Museoa doan da asteartetan" significa que los martes…'
+    prompt: '"Museoa doan da astearteetan" significa que los martes…'
     options: ['El museo cierra', 'El museo abre por la tarde', 'La entrada es gratis', 'Hay visita guiada']
     answer: 2
     explanation: '*Doan* = gratis. Apúntate los días *doan* de los museos — truco de agenda cultural de nivel.'
@@ -88,7 +88,7 @@ Cierre de la unidad: **el ocio urbano** — conciertos, teatro, museos y ferias.
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — He comprado las entradas para el concierto — ¡las últimas! Casi estaban agotadas.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — El museo es gratis los miércoles por la tarde.
+> *Museoa **doan da** asteazken arratsaldeetan.* — El museo es gratis los miércoles por la tarde.
 >
 > ***Zer ordutan hasten da** emanaldia?* — ¿A qué hora empieza la función?
 

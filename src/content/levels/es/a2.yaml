@@ -25,7 +25,7 @@ curriculum:
   # Bloque 5: aspecto imperfecto (iragan ez-burutua) y contraste
   - { id: a2-past-imperfect, title: 'Pasado imperfecto: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)' }
   - { id: a2-perfect-vs-imperfect, title: 'Contraste burutua/ez-burutua: hechos puntuales vs hábitos y descripciones del pasado' }
-  - { id: a2-past-progressive, title: 'Pasado progresivo (puntukaria): -tzen ari nintzen / nenbilen' }
+  - { id: a2-past-progressive, title: 'Pasado progresivo (progresiboa): -tzen ari nintzen / nenbilen' }
   # Bloque 6: NOR-NORI-NORK y NOR-NORI
   - { id: a2-nor-nori-nork, title: 'NOR-NORI-NORK presente (eman dizut, esan diot, erakutsi digute)' }
   - { id: a2-nor-nori-nork-past, title: 'NOR-NORI-NORK pasado (eman nion, esan zion, ekarri zigun)' }

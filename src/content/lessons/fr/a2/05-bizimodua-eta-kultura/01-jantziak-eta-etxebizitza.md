@@ -97,7 +97,7 @@ Au niveau A1, tu as vu le vocabulaire de base des **vêtements** et de la **mais
 | | survêtement | *txandala* |
 | | veste | *jaka* |
 | | manteau | *beroki(a)* |
-| | imperméable | *euri-jantzia* |
+| | imperméable | *euritakoa* |
 | Chaussures | chaussures | *zapatak* |
 | | bottes | *botak* |
 | | baskets | *zapatilak* |
@@ -197,7 +197,7 @@ Au niveau A1, tu as vu le vocabulaire de base des **vêtements** et de la **mais
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

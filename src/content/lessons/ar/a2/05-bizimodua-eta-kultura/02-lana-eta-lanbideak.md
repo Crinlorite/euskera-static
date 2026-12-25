@@ -166,7 +166,7 @@ exercises:
 | لماذا تريد هذه الوظيفة؟ | *Zergatik nahi duzu lanpostu hau?* |
 | ما هي خبرتك؟ | *Zer esperientzia daukazu?* |
 | أتحدث الباسكية والإسبانية والإنجليزية | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| أنا متاح اعتبارًا من يونيو | *Ekainetik aurrera nago eskuragarri* |
+| أنا متاح اعتبارًا من يونيو | *Ekainetik aurrera lanean hasteko moduan nago* |
 | ما هو الراتب الذي تريده؟ | *Zer **soldata** nahi duzu?* |
 
 ## الجمل الموصولة باستخدام -**(e)n**

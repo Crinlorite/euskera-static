@@ -139,7 +139,7 @@ exercises:
 | 昨天 | *Atzo* |
 | 昨晚 | *Bart* |
 | 前天 | *Herenegun* |
-| 上周 | *Joan den astean* / *Aurreko astean* |
+| 上周 | *Joan den astean* |
 | 上个月 | *Joan den hilean* |
 | 去年 | *Joan den urtean* / *Iaz* |
 | 两年前 | *Duela bi urte* |

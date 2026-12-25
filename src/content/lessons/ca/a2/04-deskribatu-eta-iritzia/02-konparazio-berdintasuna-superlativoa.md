@@ -148,7 +148,7 @@ Per a "el més..." afegeixes **-en** a l'adjectiu o adverbi + l'article **-a**:
 | *zaharra* (vell) | *zaharr**ena*** |
 | *azkarra* (ràpid) | *azkarr**ena*** |
 | *garestia* (car) | *garesti**ena*** |
-| *ona* (bo) | **onena** / **hoberena** (irregular) |
+| *ona* (bo) | **onena** (irregular: **hoberena**) |
 | *txarra* (dolent) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Aquest llibre és el més bonic.

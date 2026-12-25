@@ -33,8 +33,8 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Pòdi deishar un messatge? = mezu bat ___ dezaket?"
-  answers: ["utz", "utzi"]
-  explanation: "*Mezua utzi* = deishar un messatge. Damb eth *dezaket* (pòdi) dera ahalera que ja coneishes, eth vèrb va en arraïtz: **utz** dezaket (tanben s'admet *utzi dezaket*)."
+  answers: ["utz"]
+  explanation: "*Mezua utzi* = deishar un messatge. Damb eth *dezaket* (pòdi) dera ahalera que ja coneishes, eth vèrb va en arraïtz: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: T'aperarè mès tard = geroago ___ dizut.

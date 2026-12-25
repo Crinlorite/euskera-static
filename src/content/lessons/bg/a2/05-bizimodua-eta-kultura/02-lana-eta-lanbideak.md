@@ -166,7 +166,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 | Защо искаш тази позиция? | *Zergatik nahi duzu lanpostu hau?* |
 | Какъв опит имаш? | *Zer esperientzia daukazu?* |
 | Говоря баски, испански и английски | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Мога да започна от юни | *Ekainetik aurrera nago eskuragarri* |
+| Мога да започна от юни | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Каква заплата искаш? | *Zer **soldata** nahi duzu?* |
 
 ## Относителни изречения с -**(e)n**

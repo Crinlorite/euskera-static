@@ -137,7 +137,7 @@ exercises:
 
 > *Dena **prestatuko dut** asteazkenean.* — Я всё подготовлю в среду.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Я ничего не забуду... надеюсь!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Я ничего не забуду... надеюсь!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Возьмёшь зарядное устройство? В прошлом году ты его забыл. (Бац: прошедшее + будущее в одной фразе, уровень А2 разблокирован.)
 

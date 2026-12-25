@@ -145,7 +145,7 @@ Knowing the future is all well and good, but social life calls for something mor
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Thanks, but I have other plans.
 
-> **Cultural note:** in the Basque Country, the quintessential social plan is the ***poteo*** (*potea*): going from bar to bar having *potes* (small drinks) with your *cuadrilla* (group of friends). If someone asks you *«Poteoa egingo dugu?»*, you know how to accept: *Primeran!*
+> **Cultural note:** in the Basque Country, the quintessential social plan is the ***poteo*** (*poteoa*): going from bar to bar having *potes* (small drinks) with your *cuadrilla* (group of friends). If someone asks you *«Poteoa egingo dugu?»*, you know how to accept: *Primeran!*
 
 ## Complete Dialogue
 

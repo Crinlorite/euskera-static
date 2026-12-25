@@ -96,7 +96,7 @@ exercises:
 
 ## El texto final (todo el nivel en un párrafo)
 
-> *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noiz arte iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
+> *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noraino iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
 ¿Lo has entendido entero? Eso, exactamente, es tener un A2.
 

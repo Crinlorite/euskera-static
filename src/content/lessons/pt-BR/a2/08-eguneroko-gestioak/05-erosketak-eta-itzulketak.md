@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "experimentar" }
     - { eu: "probagela", es: "o provador" }
-    - { eu: "neurria / talla", es: "o tamanho" }
+    - { eu: "neurria", es: "o tamanho" }
     - { eu: "ondo geratzen zait", es: "fica bem em mim" }
     - { eu: "txikiegia", es: "pequeno demais" }
     - { eu: "handiegia", es: "grande demais" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "devolver" }
     - { eu: "dirua itzuli", es: "devolver o dinheiro" }
     - { eu: "tiketa", es: "o cupom fiscal" }
-    - { eu: "merkealdiak", es: "as liquidações" }
+    - { eu: "merkealdia", es: "as liquidações" }
     - { eu: "deskontua", es: "o desconto" }
     - { eu: "beste kolore batean", es: "em outra cor" }
     - { eu: "akats bat dauka", es: "tem um defeito" }
@@ -93,7 +93,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 |---|---|
 | Posso experimentar? | *Probatu dezaket?* |
 | O provador | *probagela* |
-| O tamanho | *neurria / talla* |
+| O tamanho | *neurria* |
 | Que tamanho você usa? | *Zein neurri erabiltzen duzu?* |
 | Fica bem / mal em mim | *Ondo / gaizki geratzen zait* |
 | Grande / pequeno demais | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Repare no NOR-NORI-NORK encadeado: *itzuliko didazue* (vocês me devolverão), *
 
 ## Liquidações e preços (revisão com um toque especial)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Tem liquidação: tudo com 50%!
+> ***Merkealdia** dago: dena **% 50ean**!* — Tem liquidação: tudo com 50%!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Com o desconto, só 19,95 €.
 >

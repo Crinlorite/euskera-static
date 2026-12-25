@@ -145,7 +145,7 @@ Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **co
 
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gracies, pero tengo otru plan.
 
-> **Nota cultural:** n'Euskal Herria'l plan social por escelencia ye'l ***poteo*** (*potea*): dir de chigre en chigre tomando *potes* cola cuadrilla. Si te dicen *«Poteoa egingo dugu?»*, yá sabes aceptar: *Primeran!*
+> **Nota cultural:** n'Euskal Herria'l plan social por escelencia ye'l ***poteo*** (*poteoa*): dir de chigre en chigre tomando *potes* cola cuadrilla. Si te dicen *«Poteoa egingo dugu?»*, yá sabes aceptar: *Primeran!*
 
 ## Diálogu completu
 

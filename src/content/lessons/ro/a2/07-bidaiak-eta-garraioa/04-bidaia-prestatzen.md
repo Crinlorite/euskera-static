@@ -137,7 +137,7 @@ O călătorie este savurată de două ori: când o trăiești și **când o plan
 
 > *Dena **prestatuko dut** asteazkenean.* — Voi pregăti totul miercuri.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Nu voi uita nimic… sper!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Nu voi uita nimic… sper!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Vei lua încărcătorul? Anul trecut l-ai uitat. (Pac: trecut + viitor în aceeași propoziție, nivel A2 deblocat.)
 

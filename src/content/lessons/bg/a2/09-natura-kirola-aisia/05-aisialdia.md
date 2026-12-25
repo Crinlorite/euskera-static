@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = изчерпвам се: sarrerak agortu dira = билетите са разпродадени. Драмата на всеки фен.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" означава, че във вторник…'
+  prompt: '"Museoa doan da astearteetan" означава, че във вторник…'
   options:
   - Музеят е затворен
   - Музеят отваря следобед
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Купих билетите за концерта — последните! Почти бяха разпродадени.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — Музеят е безплатен в сряда следобед.
+> *Museoa **doan da** asteazken arratsaldeetan.* — Музеят е безплатен в сряда следобед.
 >
 > ***Zer ordutan hasten da** emanaldia?* — В колко часа започва представлението?
 

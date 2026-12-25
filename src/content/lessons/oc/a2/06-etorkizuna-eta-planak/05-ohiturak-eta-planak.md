@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* entre eth participi e er auxiliar = soler: joan **ohi** naiz = sòli anar. Ei ETH marcador d''abitud.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: A on se plaçe "ohi"?
+  prompt: A on se plaçe "ohi" en ua frasa afirmativa?
   options:
   - Ath finau dera frasa
   - Deuant deth vèrb principau
@@ -115,7 +115,7 @@ Darrèra leccion dera unitat — e fin d'un cicle enorme: damb eth futur ja ena 
 
 Duès nòtes:
 
-1. **Era posicion ei fixa**: entre participi e auxiliar. *Joan ohi naiz* ✓ — jamès *ohi joan naiz*.
+1. **En afirmativa, era posicion ei fixa**: entre participi e auxiliar. *Joan ohi naiz* ✓ — jamès *ohi joan naiz*. En negativa que va just darrèr de *ez*: *ez ohi naiz joan* (non i vau de costuma).
 2. Damb er **auxiliar en passat** obtens "solie": *joan ohi nintzen* (solie anar). Ei cosin german der imperfèct que ja coneishes (*joaten nintzen*) — *ohi* soslinhe era costum.
 
 > **E sense "ohi"?** Eth present abituau (*joaten naiz*) ja exprimís abitud. *Ohi* ei un renfort elegant, fòrça de tèxte escrit e d'examen. Emplega'l quan volgues sonar fin: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Sies caishes. Un solet vèrb. **Totes tues.**
 
 ## Mini-tèxte: abans, ara e deman
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Dialòg de repàs (es tres temps en accion)
 

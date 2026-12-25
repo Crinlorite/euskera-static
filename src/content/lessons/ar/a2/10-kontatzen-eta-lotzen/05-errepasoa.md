@@ -129,7 +129,7 @@ exercises:
 
 ## النص النهائي (المستوى بأكمله في فقرة واحدة)
 
-> *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noiz arte iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
+> *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noraino iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
 هل فهمت كل شيء؟ هذا بالضبط ما يعنيه أن تكون في مستوى A2.
 

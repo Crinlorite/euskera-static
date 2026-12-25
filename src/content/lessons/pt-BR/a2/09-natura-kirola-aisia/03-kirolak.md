@@ -134,7 +134,7 @@ Segunda parada da unidade: **o esporte** — o de praticar e o de assistir. E em
 | Marcar um gol | *gola sartu* |
 | O campo | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

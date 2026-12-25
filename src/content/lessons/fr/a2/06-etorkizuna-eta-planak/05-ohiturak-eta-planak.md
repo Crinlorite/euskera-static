@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* entre le participe et l''auxiliaire = habitude : joan **ohi** naiz = j''ai l''habitude d''y aller. C''est LE marqueur de l''habitude.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Où se place "ohi" ?
+  prompt: Où se place "ohi" dans une phrase affirmative ?
   options:
   - À la fin de la phrase
   - Avant le verbe principal
@@ -115,7 +115,7 @@ Dernière leçon de l'unité — et la fin d'un grand cycle : avec le futur déj
 
 Deux remarques :
 
-1. **La position est fixe** : entre le participe et l'auxiliaire. *Joan ohi naiz* ✓ — jamais *ohi joan naiz*.
+1. **À l'affirmative, la position est fixe** : entre le participe et l'auxiliaire. *Joan ohi naiz* ✓ — jamais *ohi joan naiz*. À la négative, il vient juste après *ez* : *ez ohi naiz joan* (je n'ai pas l'habitude d'y aller).
 2. Avec l'**auxiliaire au passé**, tu obtiens l'équivalent de l'habitude au passé : *joan ohi nintzen* (j'avais l'habitude d'y aller). C'est un cousin germain de l'imparfait que tu connais déjà (*joaten nintzen*) — *ohi* souligne l'habitude.
 
 > **Et sans "ohi" ?** Le présent d'habitude (*joaten naiz*) exprime déjà une habitude. *Ohi* est un renforcement élégant, très utilisé à l'écrit et dans les examens. Utilise-le quand tu veux avoir l'air plus soutenu : *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Six cases. Un seul verbe. **Toutes à toi.**
 
 ## Mini-texte : avant, maintenant et demain
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Dialogue de révision (les trois temps en action)
 

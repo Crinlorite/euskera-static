@@ -186,4 +186,4 @@ Firndeer yii dañuy dëddu kàddu gi jëm pase bu jeexul / lu doon:
 2. **Bul tekki baat ci baat "doon nekk"**: ci euskera pase bu jeexul dafay ëmb lu bare ci nettali bu pase, soxlawul nga yokk *ari*.
 3. **Jëf ju taxaw bi mooy benn** ak bu partisip (participe) (*nintzen, nuen*); li soppeeku rekk mooy anam bu jëf bu mag.
 
-> **Tënk bu gàtt:** bu kàddu gi tontu "lan la am?" → *partizipio + jëf ju taxaw* (burutua). Bu tontu "lan nga daan def?" walla "naka mu nekke?" → *-tzen + jëf ju taxaw ci pase* (ez-burutua). Bu tontu "lan nga doon def ci waxtu woowu?" → *-tzen ari + izan ci pase* (puntukaria).
+> **Tënk bu gàtt:** bu kàddu gi tontu "lan la am?" → *partizipio + jëf ju taxaw* (burutua). Bu tontu "lan nga daan def?" walla "naka mu nekke?" → *-tzen + jëf ju taxaw ci pase* (ez-burutua). Bu tontu "lan nga doon def ci waxtu woowu?" → *-tzen ari + izan ci pase* (progresiboa).

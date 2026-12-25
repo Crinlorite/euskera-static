@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "пробвам" }
     - { eu: "probagela", es: "пробната" }
-    - { eu: "neurria / talla", es: "размерът" }
+    - { eu: "neurria", es: "размерът" }
     - { eu: "ondo geratzen zait", es: "стои ми добре" }
     - { eu: "txikiegia", es: "прекалено малък" }
     - { eu: "handiegia", es: "прекалено голям" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "връщам" }
     - { eu: "dirua itzuli", es: "връщам парите" }
     - { eu: "tiketa", es: "касовата бележка" }
-    - { eu: "merkealdiak", es: "разпродажбите" }
+    - { eu: "merkealdia", es: "разпродажбите" }
     - { eu: "deskontua", es: "отстъпката" }
     - { eu: "beste kolore batean", es: "в друг цвят" }
     - { eu: "akats bat dauka", es: "има дефект" }
@@ -93,7 +93,7 @@ exercises:
 |---|---|
 | Може ли да го пробвам? | *Probatu dezaket?* |
 | Пробната | *probagela* |
-| Размерът | *neurria / talla* |
+| Размерът | *neurria* |
 | Какъв размер носиш? | *Zein neurri erabiltzen duzu?* |
 | Стои ми добре / зле | *Ondo / gaizki geratzen zait* |
 | Прекалено голямо / малко | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ exercises:
 
 ## Разпродажби и цени (преговор с искра)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Разпродажба: всичко с 50 % намаление!
+> ***Merkealdia** dago: dena **% 50ean**!* — Разпродажба: всичко с 50 % намаление!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — С отстъпката — само 19,95 €.
 >

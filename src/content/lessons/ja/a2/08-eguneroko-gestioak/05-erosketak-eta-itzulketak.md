@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "試着する" }
     - { eu: "probagela", es: "試着室" }
-    - { eu: "neurria / talla", es: "サイズ" }
+    - { eu: "neurria", es: "サイズ" }
     - { eu: "ondo geratzen zait", es: "（サイズが）合います" }
     - { eu: "txikiegia", es: "小さすぎる" }
     - { eu: "handiegia", es: "大きすぎる" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "返品する" }
     - { eu: "dirua itzuli", es: "返金する" }
     - { eu: "tiketa", es: "レシート" }
-    - { eu: "merkealdiak", es: "セール" }
+    - { eu: "merkealdia", es: "セール" }
     - { eu: "deskontua", es: "割引" }
     - { eu: "beste kolore batean", es: "別の色で" }
     - { eu: "akats bat dauka", es: "欠陥がある" }
@@ -93,7 +93,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 |---|---|
 | 試着してもいいですか？ | *Probatu dezaket?* |
 | 試着室 | *probagela* |
-| サイズ | *neurria / talla* |
+| サイズ | *neurria* |
 | サイズはいくつ？ | *Zein neurri erabiltzen duzu?* |
 | 似合う／似合わない | *Ondo / gaizki geratzen zait* |
 | 大きすぎる／小さすぎる | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 
 ## セールと価格（ちょっとした復習）
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — セール中です！全品50%オフ！
+> ***Merkealdia** dago: dena **% 50ean**!* — セール中です！全品50%オフ！
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — 割引で、たったの19.95ユーロです。
 >

@@ -145,7 +145,7 @@ A *Geratu* és a *gelditu* itt felcserélhető; vidéktől függően mindkettőt
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Köszönöm, de más programom van.
 
-> **Kulturális megjegyzés:** Euskal Herriában a társasági program par excellence a ***poteo*** (*potea*): a baráti társasággal bárról bárra járni, és mindenhol inni egy-egy *pote*-t (kis italt). Ha azt mondják neked: *«Poteoa egingo dugu?»*, már tudod, hogyan fogadd el: *Primeran!*
+> **Kulturális megjegyzés:** Euskal Herriában a társasági program par excellence a ***poteo*** (*poteoa*): a baráti társasággal bárról bárra járni, és mindenhol inni egy-egy *pote*-t (kis italt). Ha azt mondják neked: *«Poteoa egingo dugu?»*, már tudod, hogyan fogadd el: *Primeran!*
 
 ## Teljes párbeszéd
 

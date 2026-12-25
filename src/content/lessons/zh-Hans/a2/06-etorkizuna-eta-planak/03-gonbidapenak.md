@@ -145,7 +145,7 @@ exercises:
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — 谢谢，但我有别的安排了。
 
-> **文化小贴士：**在巴斯克地区，最典型的社交活动是 ***poteo*** (*potea*)：和朋友们（*cuadrilla*）辗转于各个酒吧喝 *potes*（小杯饮料）。如果有人对你说 *«Poteoa egingo dugu?»*，你已经知道如何接受了：*Primeran!*
+> **文化小贴士：**在巴斯克地区，最典型的社交活动是 ***poteo*** (*poteoa*)：和朋友们（*cuadrilla*）辗转于各个酒吧喝 *potes*（小杯饮料）。如果有人对你说 *«Poteoa egingo dugu?»*，你已经知道如何接受了：*Primeran!*
 
 ## 完整对话
 

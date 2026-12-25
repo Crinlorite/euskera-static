@@ -134,7 +134,7 @@ Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Eus
 | Marcar un gol | *gola sartu* |
 | El campu | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

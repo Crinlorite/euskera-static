@@ -155,7 +155,7 @@ NOR-NORI-NORKの過去形は、現在形と同じロジックに従いますが�
 
 ## 短い物語
 
-> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azken aldian Donostian zegoela bizitzen.*
+> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azkenaldian Donostian zegoela bizitzen.*
 
 ## NORとNOR-NORKとの組み合わせ
 

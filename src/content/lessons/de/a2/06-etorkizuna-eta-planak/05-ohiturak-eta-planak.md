@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* zwischen Partizip und Hilfsverb = pflegen zu: joan **ohi** naiz = ich gehe für gewöhnlich. Es ist DER Marker für Gewohnheiten.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Wo wird "ohi" platziert?
+  prompt: Wo wird "ohi" in einem bejahten Satz platziert?
   options:
   - Am Ende des Satzes
   - Vor dem Hauptverb
@@ -115,7 +115,7 @@ Letzte Lektion der Einheit — und der Abschluss eines riesigen Zyklus: Mit der 
 
 Zwei Anmerkungen:
 
-1. **Die Position ist fest**: zwischen Partizip und Hilfsverb. *Joan ohi naiz* ✓ — niemals *ohi joan naiz*.
+1. **In bejahten Sätzen ist die Position fest**: zwischen Partizip und Hilfsverb. *Joan ohi naiz* ✓ — niemals *ohi joan naiz*. In verneinten Sätzen steht es direkt nach *ez*: *ez ohi naiz joan* (ich gehe gewöhnlich nicht).
 2. Mit dem **Hilfsverb in der Vergangenheit** erhältst du die Bedeutung von "früher etwas tun": *joan ohi nintzen* (ich pflegte zu gehen). Es ist eng verwandt mit dem Imperfekt, das du bereits kennst (*joaten nintzen*) — *ohi* betont die Gewohnheit.
 
 > **Und ohne "ohi"?** Das Präsens für Gewohnheiten (*joaten naiz*) drückt bereits eine Gewohnheit aus. *Ohi* ist eine elegante Verstärkung, typisch für geschriebene Texte und Prüfungen. Verwende es, wenn du gewählt klingen möchtest: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Sechs Felder. Ein einziges Verb. **Alle gehören dir.**
 
 ## Mini-Text: früher, jetzt und morgen
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Wiederholungsdialog (die drei Zeitformen in Aktion)
 

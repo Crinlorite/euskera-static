@@ -148,7 +148,7 @@ Dla "naj-..." dodajesz **-en** do przymiotnika lub przysłówka + rodzajnik **-a
 | *zaharra* (stary) | *zaharr**ena*** |
 | *azkarra* (szybki) | *azkarr**ena*** |
 | *garestia* (drogi) | *garesti**ena*** |
-| *ona* (dobry) | **onena** / **hoberena** (nieregularny) |
+| *ona* (dobry) | **onena** (nieregularny: **hoberena**) |
 | *txarra* (zły) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Ta książka jest najładniejsza.

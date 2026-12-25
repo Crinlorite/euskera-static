@@ -139,7 +139,7 @@ Damit der Satz nach abgeschlossener Vergangenheit klingt, verwendet das Baskisch
 | Gestern | *Atzo* |
 | Gestern Abend/Nacht | *Bart* |
 | Vorgestern | *Herenegun* |
-| Letzte Woche | *Joan den astean* / *Aurreko astean* |
+| Letzte Woche | *Joan den astean* |
 | Letzten Monat | *Joan den hilean* |
 | Letztes Jahr | *Joan den urtean* / *Iaz* |
 | Vor zwei Jahren | *Duela bi urte* |

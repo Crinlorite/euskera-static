@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Дай ми водата, моля = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"дай ми\" (повелителна форма NOR-NORI-NORK на *eman*, към *zu* и към *niri*). Става и самото причастие: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

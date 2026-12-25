@@ -137,7 +137,7 @@ exercises:
 
 > *Dena **prestatuko dut** asteazkenean.* — 수요일에 전부 준비할 거야.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — 아무것도 잊어버리지 않을 거야… 그러길 바라!
+> *Ez dut ezer **ahaztuko**… espero dut!* — 아무것도 잊어버리지 않을 거야… 그러길 바라!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — 충전기 챙길 거야? 작년에 잊어버렸잖아. (짜잔: 한 문장에 과거 + 미래 시제, A2 레벨 달성.)
 

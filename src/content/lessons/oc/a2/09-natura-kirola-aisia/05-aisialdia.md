@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = agotar-se: sarrerak agortu dira = entrades agotades. Eth drama de quinsevolh fan.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" signifique que es dimars…'
+  prompt: '"Museoa doan da astearteetan" signifique que es dimars…'
   options:
   - Eth musèu barre
   - Eth musèu daurís peth vrèspe
@@ -118,7 +118,7 @@ Tancament dera unitat: **eth léser urban** — concèrts, teatre, musèus e hè
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — È comprat es entrades entath concèrt — es darrères! Quasi èren agotades.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — Eth musèu ei de franc es dimèrcles peth vrèspe.
+> *Museoa **doan da** asteazken arratsaldeetan.* — Eth musèu ei de franc es dimèrcles peth vrèspe.
 >
 > ***Zer ordutan hasten da** emanaldia?* — A quina ora comence era foncion?
 

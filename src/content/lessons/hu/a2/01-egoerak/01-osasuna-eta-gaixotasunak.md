@@ -108,7 +108,7 @@ Baszkul több gyakori mód van:
 - **Min hartu dut.** — Megsérültem.
 - **Gaixotu egin naiz.** — Megbetegedtem (tárgyatlan ige, *naiz*).
 
-> **Nyelvtani megjegyzés:** a *gaixorik* a -**rik** (állapot) toldalékot kapja, akárcsak a *pozik* (elégedett), a *nekatuta*, a *triste*. Ne feledd: állapot = *egon*.
+> **Nyelvtani megjegyzés:** a *gaixorik* a -**(r)ik** (állapot) toldalékot kapja, akárcsak a *pozik* (elégedett). A *nekatuta* és a *triste* szintén az *egon* igével áll, de e nélkül a toldalék nélkül. Ne feledd: állapot = *egon*.
 
 ## Tünetek — az univerzális formula: X **daukat**
 

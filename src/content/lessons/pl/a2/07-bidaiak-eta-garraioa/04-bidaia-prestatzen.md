@@ -137,7 +137,7 @@ Podróżą cieszymy się dwa razy: przeżywając ją i **planując ją**. Ta lek
 
 > *Dena **prestatuko dut** asteazkenean.* — Przygotuję wszystko w środę.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Niczego nie zapomnę… mam nadzieję!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Niczego nie zapomnę… mam nadzieję!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Weźmiesz ładowarkę? W zeszłym roku zapomniałeś/aś. (Bum: przeszłość + przyszłość w tym samym zdaniu, poziom A2 odblokowany.)
 

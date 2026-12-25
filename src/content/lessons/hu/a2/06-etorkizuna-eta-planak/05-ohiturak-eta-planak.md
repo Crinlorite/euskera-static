@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi*: a particípium és a segédige közé téve = szokni: joan **ohi** naiz = járni szoktam. Ez A szokás jelölője.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Hová kerül az "ohi"?
+  prompt: Hová kerül az "ohi" állító mondatban?
   options:
   - A mondat végére
   - A főige elé
@@ -115,7 +115,7 @@ Az egység utolsó leckéje — és egy hatalmas ciklus lezárása: mivel a jöv
 
 Két megjegyzés:
 
-1. **A helye kötött**: a particípium és a segédige között. *Joan ohi naiz* ✓ — soha *ohi joan naiz*.
+1. **Állító mondatban a helye kötött**: a particípium és a segédige között. *Joan ohi naiz* ✓ — soha *ohi joan naiz*. Tagadó mondatban közvetlenül az *ez* után áll: *ez ohi naiz joan* (nem szoktam menni).
 2. **Múlt idejű segédigével** a "régen szoktam" jelentést kapod: *joan ohi nintzen* (járni szoktam régen). Ez közeli rokona a már ismert folyamatos múltnak (*joaten nintzen*) — az *ohi* a szokást hangsúlyozza.
 
 > **És "ohi" nélkül?** A szokásos jelen (*joaten naiz*) már önmagában is szokást fejez ki. Az *ohi* elegáns nyomatékosítás, nagyon jellemző az írott szövegekre és a vizsgákra. Akkor használd, ha választékosan akarsz hangzani: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Hat cella. Egyetlen ige. **Mind a tiéd.**
 
 ## Mini-szöveg: régen, most és holnap
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Ismétlő párbeszéd (a három igeidő akcióban)
 

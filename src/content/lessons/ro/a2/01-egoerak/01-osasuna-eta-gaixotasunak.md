@@ -108,7 +108,7 @@ Nivelul A2 îți deschide ușa pentru a vorbi despre cum te simți fizic: când 
 - **Min hartu dut.** — M-am rănit.
 - **Gaixotu egin naiz.** — M-am îmbolnăvit (verb intranzitiv, *naiz*).
 
-> **Notă gramaticală:** *gaixorik* poartă sufixul -**rik** (stare), la fel ca *pozik* (mulțumit), *nekatuta*, *triste*. Amintește-ți: stare = *egon*.
+> **Notă gramaticală:** *gaixorik* poartă sufixul -**(r)ik** (stare), la fel ca *pozik* (mulțumit). *Nekatuta* și *triste* merg tot cu *egon*, dar fără acest sufix. Amintește-ți: stare = *egon*.
 
 ## Simptome — formula universală X **daukat**
 

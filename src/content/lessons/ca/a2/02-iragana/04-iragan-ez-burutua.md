@@ -186,4 +186,4 @@ Aquests marcadors empenyen la frase cap a l'imperfet/hàbit:
 2. **No tradueixis literalment "estava sent"**: en basc l'imperfet cobreix bona part dels usos del passat descriptiu, sense necessitat d'afegir-hi *ari*.
 3. **L'auxiliar és el mateix** que amb el participi (*nintzen, nuen*); l'únic que canvia és la forma del verb principal.
 
-> **Resum pràctic:** si la frase respon a "què va passar?" → *participi + auxiliar* (burutua). Si respon a "què feies habitualment?" o "com era?" → *-tzen + auxiliar passat* (ez-burutua). Si respon a "què estaves fent en aquell moment?" → *-tzen ari + izan passat* (puntukaria).
+> **Resum pràctic:** si la frase respon a "què va passar?" → *participi + auxiliar* (burutua). Si respon a "què feies habitualment?" o "com era?" → *-tzen + auxiliar passat* (ez-burutua). Si respon a "què estaves fent en aquell moment?" → *-tzen ari + izan passat* (progresiboa).

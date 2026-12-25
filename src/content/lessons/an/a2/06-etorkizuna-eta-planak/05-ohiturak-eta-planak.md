@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* entre o participio y o auxiliar = soler: joan **ohi** naiz = suelo ir. Ye O marcador d''habito.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: An se coloca "ohi"?
+  prompt: An se coloca "ohi" en una frase afirmativa?
   options:
   - A la fin d'a frase
   - Antes d'o verbo principal
@@ -115,7 +115,7 @@ Zaguera lección d'a unidat — y zarre d'un ciclo enorme: con o futuro ya en a 
 
 Dos apuntes:
 
-1. **A posición ye fixa**: entre participio y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*.
+1. **En afirmativa, a posición ye fixa**: entre participio y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa va chusto dimpués de *ez*: *ez ohi naiz joan* (no suelo ir-ie).
 2. Con l'**auxiliar en pasau** obtienes "soleba": *joan ohi nintzen* (soleba ir). Ye primo chirmán de l'imperfecto que ya conoixes (*joaten nintzen*) — *ohi* subraya o costumbre.
 
 > **Y sin "ohi"?** O present habitual (*joaten naiz*) ya expresa habito. *Ohi* ye un refuerzo elegant, muit de texto escrito y d'examen. Fe-lo servir cuan quieras sonar fino: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Seis caixetas. Un solo verbo. **Todas tuyas.**
 
 ## Mini-texto: antes, agora y manyana
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Dialogo de repaso (os tres tiempos en acción)
 

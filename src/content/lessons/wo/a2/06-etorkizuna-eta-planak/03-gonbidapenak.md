@@ -145,7 +145,7 @@ Xam futir baax na, waaye dund bu nit soxla lu gën a dëgg: **woo, jox plaa, daj
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Jërejëf, waaye am naa beneen plaa.
 
-> **Kàddu ci aada:** ci Euskal Herria plaa bu nit ñi gën a xam mooy ***poteo*** (*potea*): dem bar ba bar, di naan *potes* ak sa mbooloo. Bu ñu la wax *«Poteoa egingo dugu?»*, xam nga naka nga nangu: *Primeran!*
+> **Kàddu ci aada:** ci Euskal Herria plaa bu nit ñi gën a xam mooy ***poteo*** (*poteoa*): dem bar ba bar, di naan *potes* ak sa mbooloo. Bu ñu la wax *«Poteoa egingo dugu?»*, xam nga naka nga nangu: *Primeran!*
 
 ## Waxtaan bu mat
 

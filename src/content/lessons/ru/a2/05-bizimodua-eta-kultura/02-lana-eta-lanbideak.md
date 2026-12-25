@@ -166,7 +166,7 @@ exercises:
 | Почему вы хотите эту должность? | *Zergatik nahi duzu lanpostu hau?* |
 | Какой у вас опыт? | *Zer esperientzia daukazu?* |
 | Я говорю на баскском, испанском и английском | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Я свободен(на) с июня | *Ekainetik aurrera nago eskuragarri* |
+| Я свободен(на) с июня | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Какую зарплату вы хотите? | *Zer **soldata** nahi duzu?* |
 
 ## Относительные придаточные предложения с -**(e)n**

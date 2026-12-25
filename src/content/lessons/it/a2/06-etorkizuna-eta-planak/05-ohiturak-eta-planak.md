@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* tra il participio e l''ausiliare = essere solito: joan **ohi** naiz = sono solito andare. È IL marcatore dell''abitudine.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Dove si colloca "ohi"?
+  prompt: Dove si colloca "ohi" in una frase affermativa?
   options:
   - Alla fine della frase
   - Prima del verbo principale
@@ -115,7 +115,7 @@ Ultima lezione dell'unità — e la chiusura di un ciclo enorme: con il futuro g
 
 Due appunti:
 
-1. **La posizione è fissa**: tra participio e ausiliare. *Joan ohi naiz* ✓ — mai *ohi joan naiz*.
+1. **Nelle frasi affermative la posizione è fissa**: tra participio e ausiliare. *Joan ohi naiz* ✓ — mai *ohi joan naiz*. In quelle negative va subito dopo *ez*: *ez ohi naiz joan* (di solito non vado).
 2. Con l'**ausiliare al passato** ottieni l'imperfetto che indica un'abitudine passata: *joan ohi nintzen* (ero solito andare). È cugino di primo grado dell'imperfetto che già conosci (*joaten nintzen*) — *ohi* sottolinea l'abitudine.
 
 > **E senza "ohi"?** Il presente abituale (*joaten naiz*) esprime già un'abitudine. *Ohi* è un rafforzativo elegante, molto usato nei testi scritti e negli esami. Usalo quando vuoi sembrare più ricercato: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Sei caselle. Un solo verbo. **Tutte tue.**
 
 ## Mini-testo: prima, adesso e domani
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Dialogo di ripasso (i tre tempi verbali in azione)
 

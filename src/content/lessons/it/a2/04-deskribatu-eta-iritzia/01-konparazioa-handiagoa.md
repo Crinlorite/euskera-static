@@ -118,9 +118,8 @@ Alcuni aggettivi non seguono la regola regolare e conviene memorizzarli:
 | Italiano | Basco |
 |---|---|
 | Buono → migliore | *ona → **hobea*** |
-| Cattivo → peggiore | *txarra → **okerragoa*** |
+| Cattivo → peggiore | *txarra → **okerragoa** / **txarragoa*** |
 | Molto → più | *asko → **gehiago*** |
-| Poco → meno | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Questo libro è migliore di quello.
 >
@@ -191,6 +190,6 @@ Memorizza la formula come un blocco:
 
 > **X baino Y-agoa da.**
 
-E per gli irregolari: **hobea, okerragoa, gehiago, gutxiago**. Con questo copri il 95% dei comparativi di maggioranza del livello A2.
+E per gli irregolari: **hobea, okerragoa, gehiago**. Con questo copri il 95% dei comparativi di maggioranza del livello A2.
 
 > **Nota culturale:** nel parlato quotidiano sentirai anche espressioni rafforzate: *askoz handiagoa* (molto più grande), *pixka bat handiagoa* (un po' più grande), *dezente handiagoa* (parecchio più grande). Sono sfumature che, pur non essendo strettamente di livello A2, si trovano in ogni conversazione.

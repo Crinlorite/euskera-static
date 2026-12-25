@@ -168,4 +168,4 @@ Estos marcadores empujan la frase hacia el imperfecto/hábito:
 2. **No traduzcas literalmente "estaba siendo"**: en euskera el imperfecto cubre buena parte de los usos del pasado descriptivo, sin necesidad de añadir *ari*.
 3. **El auxiliar es el mismo** que con el partizipio (*nintzen, nuen*); lo único que cambia es la forma del verbo principal.
 
-> **Resumen práctico:** si la frase responde a "¿qué pasó?" → *partizipio + auxiliar* (burutua). Si responde a "¿qué hacías habitualmente?" o "¿cómo era?" → *-tzen + auxiliar pasado* (ez-burutua). Si responde a "¿qué estabas haciendo en ese momento?" → *-tzen ari + izan pasado* (puntukaria).
+> **Resumen práctico:** si la frase responde a "¿qué pasó?" → *partizipio + auxiliar* (burutua). Si responde a "¿qué hacías habitualmente?" o "¿cómo era?" → *-tzen + auxiliar pasado* (ez-burutua). Si responde a "¿qué estabas haciendo en ese momento?" → *-tzen ari + izan pasado* (progresiboa).

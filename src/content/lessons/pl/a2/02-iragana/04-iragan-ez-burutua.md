@@ -187,4 +187,4 @@ Te określenia sugerują użycie czasu przeszłego niedokonanego / formy nawykow
 2. **Nie tłumacz dosłownie form opisowych**: w języku baskijskim sam czas przeszły niedokonany (*-tzen + nuen*) wystarcza do opisywania stanów i tła w przeszłości, bez potrzeby dodawania *ari*.
 3. **Czasownik posiłkowy jest ten sam** co w czasie dokonanym z imiesłowem (*nintzen, nuen*); zmienia się tylko forma głównego czasownika.
 
-> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *imiesłów + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co robiłeś regularnie?” lub „jaki byłeś/jaki był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co robiłeś w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (puntukaria).
+> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *imiesłów + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co robiłeś regularnie?” lub „jaki byłeś/jaki był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co robiłeś w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (progresiboa).

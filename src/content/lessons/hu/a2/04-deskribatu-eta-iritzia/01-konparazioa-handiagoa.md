@@ -118,9 +118,8 @@ Néhány melléknév nem követi a szabályt, ezeket érdemes megjegyezni:
 | Magyar | Baszk |
 |---|---|
 | Jó → jobb | *ona → **hobea*** |
-| Rossz → rosszabb | *txarra → **okerragoa*** |
+| Rossz → rosszabb | *txarra → **okerragoa** / **txarragoa*** |
 | Sok → több | *asko → **gehiago*** |
-| Kevés → kevesebb | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Ez a könyv jobb annál.
 >
@@ -191,6 +190,6 @@ Jegyezd meg a formulát egy tömbként:
 
 > **X baino Y-agoa da.**
 
-És a rendhagyókat: **hobea, okerragoa, gehiago, gutxiago**. Ezzel az A2-es középfokú összehasonlítások 95%-át lefeded.
+És a rendhagyókat: **hobea, okerragoa, gehiago**. Ezzel az A2-es középfokú összehasonlítások 95%-át lefeded.
 
 > **Kulturális megjegyzés:** a hétköznapi beszédben nyomatékosított kifejezéseket is hallani fogsz: *askoz handiagoa* (sokkal nagyobb), *pixka bat handiagoa* (egy kicsit nagyobb), *dezente handiagoa* (jóval nagyobb). Ezek az árnyalatok, bár nem szigorúan A2-esek, minden beszélgetést átszőnek.

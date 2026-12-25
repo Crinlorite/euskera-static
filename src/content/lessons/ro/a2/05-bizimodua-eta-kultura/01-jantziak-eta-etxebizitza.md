@@ -97,7 +97,7 @@ La A1 ai văzut vocabularul de bază pentru **haine** și **casă**. La A2, îl 
 | | trening | *txandala* |
 | | jachetă | *jaka* |
 | | palton | *beroki(a)* |
-| | impermeabil | *euri-jantzia* |
+| | impermeabil | *euritakoa* |
 | Încălțăminte | pantofi | *zapatak* |
 | | ghete / cizme | *botak* |
 | | adidași / teniși | *zapatilak* |
@@ -197,7 +197,7 @@ La A1 ai văzut vocabularul de bază pentru **haine** și **casă**. La A2, îl 
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

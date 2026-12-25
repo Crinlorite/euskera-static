@@ -166,7 +166,7 @@ Passos típics i vocabulari:
 | Per què vols aquest lloc de feina? | *Zergatik nahi duzu lanpostu hau?* |
 | Quina experiència tens? | *Zer esperientzia daukazu?* |
 | Parlo basc, castellà i anglès | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Estic disponible des del juny | *Ekainetik aurrera nago eskuragarri* |
+| Estic disponible des del juny | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Quin **sou** vols? | *Zer **soldata** nahi duzu?* |
 
 ## Oracions de relatiu amb -**(e)n**

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* 位于分词和助动词之间，表示“通常”：joan **ohi** naiz = 我通常去。这是表示习惯的标志。'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: '"ohi" 放在哪里？'
+  prompt: '在肯定句中，"ohi" 放在哪里？'
   options:
   - 句子末尾
   - 主动词之前
@@ -115,7 +115,7 @@ exercises:
 
 两点说明：
 
-1. **位置是固定的**：在分词和助动词之间。*Joan ohi naiz* ✓ — 绝不是 *ohi joan naiz*。
+1. **在肯定句中，位置是固定的**：在分词和助动词之间。*Joan ohi naiz* ✓ — 绝不是 *ohi joan naiz*。在否定句中，它紧跟在 *ez* 之后：*ez ohi naiz joan*（我通常不去）。
 2. 当**助动词为过去时**时，就得到“过去常常”的意思：*joan ohi nintzen* (过去常常去)。它和你已经学过的未完成时（*joaten nintzen*）非常相似 — *ohi* 更加强调习惯性。
 
 > **不用 "ohi" 可以吗？** 现在习惯时（*joaten naiz*）本身就表达习惯。*Ohi* 是一种更优雅的强调方式，常见于书面语和考试中。当你想让表达听起来更地道时，可以使用它：*Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ exercises:
 
 ## 小短文：过去、现在和未来
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## 复习对话（三种时态的实际应用）
 

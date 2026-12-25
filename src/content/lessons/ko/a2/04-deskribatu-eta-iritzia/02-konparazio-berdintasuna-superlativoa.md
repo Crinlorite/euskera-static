@@ -148,7 +148,7 @@ exercises:
 | *zaharra* (늙은, 오래된) | *zaharr**ena*** |
 | *azkarra* (빠른) | *azkarr**ena*** |
 | *garestia* (비싼) | *garesti**ena*** |
-| *ona* (좋은) | **onena** / **hoberena** (불규칙) |
+| *ona* (좋은) | **onena** (불규칙: **hoberena**) |
 | *txarra* (나쁜) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — 이 책이 가장 예뻐.

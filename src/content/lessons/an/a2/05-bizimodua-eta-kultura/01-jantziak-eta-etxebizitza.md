@@ -97,7 +97,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | | chándal | *txandala* |
 | | chaqueta | *jaka* |
 | | abrigo | *beroki(a)* |
-| | impermeable | *euri-jantzia* |
+| | impermeable | *euritakoa* |
 | Calzau | zapatos | *zapatak* |
 | | botas | *botak* |
 | | zapatiellas | *zapatilak* |
@@ -197,7 +197,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

@@ -118,9 +118,8 @@ Yenn melokaan toppuwuñu sàrt bi. Baax na nga leen denc:
 | Wolof | Euskera |
 |---|---|
 | Baax → gën a baax | *ona → **hobea*** |
-| Bon → gën a bon | *txarra → **okerragoa*** |
+| Bon → gën a bon | *txarra → **okerragoa** / **txarragoa*** |
 | Bu bare → gën a | *asko → **gehiago*** |
-| Tuuti → gën a néew | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Téere bii moo gën a baax téere bale.
 >
@@ -191,6 +190,6 @@ Dencal kàddu bi ni lenn lu booloo:
 
 > **X baino Y-agoa da.**
 
-Te yu toppul sàrt bi: **hobea, okerragoa, gehiago, gutxiago**. Loolu muur na 95% ci méngale yu gën a mag ci A2.
+Te yu toppul sàrt bi: **hobea, okerragoa, gehiago**. Loolu muur na 95% ci méngale yu gën a mag ci A2.
 
 > **Kàddu ci aada:** ci wax bu bés bu nekk, dinga dégg it kàddu yu dëgër: *askoz handiagoa* (gën a mag lool), *pixka bat handiagoa* (gën a mag tuuti), *dezente handiagoa* (gën a mag bu bari). Du A2 bu dëgër rekk, waaye di nañu feeñ ci gépp waxtaan.

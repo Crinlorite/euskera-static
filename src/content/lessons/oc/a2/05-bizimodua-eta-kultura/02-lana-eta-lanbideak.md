@@ -166,7 +166,7 @@ Passi tipics e vocabulari:
 | Per qué vòs aguest lòc de trabalh? | *Zergatik nahi duzu lanpostu hau?* |
 | Quina experiéncia as? | *Zer esperientzia daukazu?* |
 | Parli basc, castelhan e anglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Sò disponible a compdar de junh | *Ekainetik aurrera nago eskuragarri* |
+| Sò disponible a compdar de junh | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Quin **sòlde** vòs? | *Zer **soldata** nahi duzu?* |
 
 ## Oracions de relatiu damb -**(e)n**

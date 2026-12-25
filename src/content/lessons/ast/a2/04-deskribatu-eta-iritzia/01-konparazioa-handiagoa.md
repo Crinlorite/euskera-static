@@ -118,9 +118,8 @@ Dellos axetivos nun siguen la regla regular y convién memorizalos:
 | Asturianu | Eusquera |
 |---|---|
 | Bonu → meyor | *ona → **hobea*** |
-| Malu → peor | *txarra → **okerragoa*** |
+| Malu → peor | *txarra → **okerragoa** / **txarragoa*** |
 | Muncho → más | *asko → **gehiago*** |
-| Poco → menos | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Esti llibru ye meyor qu'aquel.
 >
@@ -191,6 +190,6 @@ Memoriza la fórmula como un bloque:
 
 > **X baino Y-agoa da.**
 
-Y pa los irregulares: **hobea, okerragoa, gehiago, gutxiago**. Con eso cubres el 95% de les comparaciones de superioridá d'A2.
+Y pa los irregulares: **hobea, okerragoa, gehiago**. Con eso cubres el 95% de les comparaciones de superioridá d'A2.
 
 > **Nota cultural:** na fala cotidiana tamién vas sentir espresiones reforzaes: *askoz handiagoa* (muncho más grande), *pixka bat handiagoa* (un poco más grande), *dezente handiagoa* (abondo más grande). Son matices que, ensin ser estrictamente d'A2, chiscen tola conversación.

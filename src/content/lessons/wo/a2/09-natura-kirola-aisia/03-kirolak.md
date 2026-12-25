@@ -134,7 +134,7 @@ Are bu ñaareel bu unite: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci
 | Duggal gol | *gola sartu* |
 | Teren bi | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

@@ -155,7 +155,7 @@ NOR-NORI-NORK 的过去时遵循与现在时相同的逻辑，但带有**过去�
 
 ## 小故事
 
-> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azken aldian Donostian zegoela bizitzen.*
+> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azkenaldian Donostian zegoela bizitzen.*
 
 ## 与 NOR 和 NOR-NORK 混合使用
 

@@ -22,7 +22,7 @@ exercises:
   explanation: '분사와 조동사 사이의 *Ohi*는 ''~하곤 하다''라는 뜻입니다: joan **ohi** naiz = 가곤 한다. 이것이 바로 습관을 나타내는 핵심 표현입니다.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: '"ohi"는 어디에 위치하나요?'
+  prompt: '긍정문에서 "ohi"는 어디에 위치하나요?'
   options:
   - 문장 끝에
   - 본동사 앞에
@@ -115,7 +115,7 @@ exercises:
 
 두 가지 참고사항:
 
-1. **위치는 고정되어 있습니다**: 분사와 조동사 사이입니다. *Joan ohi naiz* ✓ — 절대 *ohi joan naiz*가 아닙니다.
+1. **긍정문에서 위치는 고정되어 있습니다**: 분사와 조동사 사이입니다. *Joan ohi naiz* ✓ — 절대 *ohi joan naiz*가 아닙니다. 부정문에서는 *ez* 바로 뒤에 옵니다: *ez ohi naiz joan* (보통 가지 않아요).
 2. **과거형 조동사**와 함께 쓰면 "~하곤 했다"가 됩니다: *joan ohi nintzen* (~가곤 했다). 이미 알고 있는 미완료 과거(*joaten nintzen*)와 아주 비슷하지만, *ohi*는 습관을 더 강조합니다.
 
 > **"ohi"가 없으면요?** 습관 현재형(*joaten naiz*) 자체로 이미 습관을 나타냅니다. *Ohi*는 이를 강조하는 세련된 표현으로, 주로 글이나 시험에서 사용됩니다. 멋지게 표현하고 싶을 때 사용해 보세요: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ exercises:
 
 ## 짧은 글: 예전, 지금, 그리고 내일
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## 복습 대화 (세 시제 활용하기)
 

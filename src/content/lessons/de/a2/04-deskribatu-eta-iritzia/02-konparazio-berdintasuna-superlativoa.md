@@ -148,7 +148,7 @@ Für „der/die/das ...-ste“ fügst du **-en** an das Adjektiv oder Adverb + d
 | *zaharra* (alt) | *zaharr**ena*** |
 | *azkarra* (schnell) | *azkarr**ena*** |
 | *garestia* (teuer) | *garesti**ena*** |
-| *ona* (gut) | **onena** / **hoberena** (unregelmäßig) |
+| *ona* (gut) | **onena** (unregelmäßig: **hoberena**) |
 | *txarra* (schlecht) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Dieses Buch ist das schönste.

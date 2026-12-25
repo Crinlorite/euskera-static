@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = 매진되다: sarrerak agortu dira = 표가 매진되었다. 모든 팬들의 비극이죠.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan"는 화요일에…라는 뜻입니다.'
+  prompt: '"Museoa doan da astearteetan"는 화요일에…라는 뜻입니다.'
   options:
   - 박물관이 문을 닫아요
   - 박물관이 오후에 열어요
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — 콘서트 표를 샀어요. 마지막 표였어요! 거의 매진될 뻔했어요.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — 박물관은 수요일 오후에 무료입니다.
+> *Museoa **doan da** asteazken arratsaldeetan.* — 박물관은 수요일 오후에 무료입니다.
 >
 > ***Zer ordutan hasten da** emanaldia?* — 공연은 몇 시에 시작하나요?
 

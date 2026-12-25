@@ -118,9 +118,8 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 좋은 → 더 좋은 | *ona → **hobea*** |
-| 나쁜 → 더 나쁜 | *txarra → **okerragoa*** |
+| 나쁜 → 더 나쁜 | *txarra → **okerragoa** / **txarragoa*** |
 | 많은 → 더 많은 | *asko → **gehiago*** |
-| 적은 → 더 적은 | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — 이 책은 저 책보다 더 좋습니다.
 >
@@ -191,6 +190,6 @@ exercises:
 
 > **X baino Y-agoa da.**
 
-그리고 불규칙형: **hobea, okerragoa, gehiago, gutxiago**. 이것만으로 A2 레벨 우등 비교의 95%를 커버할 수 있습니다.
+그리고 불규칙형: **hobea, okerragoa, gehiago**. 이것만으로 A2 레벨 우등 비교의 95%를 커버할 수 있습니다.
 
 > **문화 노트:** 일상 대화에서는 *askoz handiagoa*(훨씬 더 큰), *pixka bat handiagoa*(조금 더 큰), *dezente handiagoa*(꽤 더 큰)와 같은 강조 표현도 들을 수 있습니다. 엄밀히 A2 레벨은 아니지만, 모든 대화에 양념처럼 등장하는 뉘앙스들입니다.

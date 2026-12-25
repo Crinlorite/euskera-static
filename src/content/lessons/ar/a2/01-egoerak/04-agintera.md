@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "أعطني الماء، من فضلك = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"أعطني\" (صيغة الأمر NOR-NORI-NORK مع الفعل *eman*، موجهة إلى *zu* و *niri*). وتصلح أيضًا صيغة partizipioa وحدها: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

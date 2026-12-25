@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "يجرّب" }
     - { eu: "probagela", es: "غرفة القياس" }
-    - { eu: "neurria / talla", es: "المقاس" }
+    - { eu: "neurria", es: "المقاس" }
     - { eu: "ondo geratzen zait", es: "يناسبني جيدًا" }
     - { eu: "txikiegia", es: "صغير جدًا" }
     - { eu: "handiegia", es: "كبير جدًا" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "يُرجع" }
     - { eu: "dirua itzuli", es: "إرجاع المال" }
     - { eu: "tiketa", es: "الإيصال" }
-    - { eu: "merkealdiak", es: "التخفيضات" }
+    - { eu: "merkealdia", es: "التخفيضات" }
     - { eu: "deskontua", es: "الخصم" }
     - { eu: "beste kolore batean", es: "بلون آخر" }
     - { eu: "akats bat dauka", es: "به عيب" }
@@ -93,7 +93,7 @@ exercises:
 |---|---|
 | هل يمكنني تجربته؟ | *Probatu dezaket?* |
 | غرفة القياس | *probagela* |
-| المقاس | *neurria / talla* |
+| المقاس | *neurria* |
 | ما هو مقاسك؟ | *Zein neurri erabiltzen duzu?* |
 | يناسبني / لا يناسبني | *Ondo / gaizki geratzen zait* |
 | كبير جدًا / صغير جدًا | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ exercises:
 
 ## التخفيضات والأسعار (مراجعة سريعة)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — توجد تخفيضات: كل شيء بخصم 50%!
+> ***Merkealdia** dago: dena **% 50ean**!* — توجد تخفيضات: كل شيء بخصم 50%!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — مع الخصم، فقط 19,95 يورو.
 >

@@ -99,9 +99,9 @@ This integrative lesson reviews **four new declensions** that A2 adds to the A1 
 >
 > *Opari bat erosi dut **Garazirentzat**.* — I have bought a gift for Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — This book is for the young students.
+> *Liburu hau **ikasle gazteentzat** da.* — This book is for the young students.
 
-> **Variant:** there is also the form **-(r)endako**, synonymous in many dialects: *Garazirendako, niretzako/niretako*. The standard form is *-rentzat*.
+> **Variant:** there is also the form **-(r)endako**, equivalent and just as correct: *Garazirendako, niretako*.
 
 ## NORAINO — as far as (limit)
 

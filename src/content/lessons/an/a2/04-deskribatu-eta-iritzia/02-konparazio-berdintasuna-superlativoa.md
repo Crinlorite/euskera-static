@@ -148,7 +148,7 @@ Pa "o mas..." adhibes **-en** a l'adchectivo u adverbio + l'articlo **-a**:
 | *zaharra* (viello) | *zaharr**ena*** |
 | *azkarra* (rapido) | *azkarr**ena*** |
 | *garestia* (caro) | *garesti**ena*** |
-| *ona* (bueno) | **onena** / **hoberena** (irregular) |
+| *ona* (bueno) | **onena** (irregular: **hoberena**) |
 | *txarra* (malo) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Iste libro ye o mas poliu.

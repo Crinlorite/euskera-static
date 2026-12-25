@@ -90,9 +90,8 @@ Algunos adjetivos no siguen la regla regular y conviene memorizarlos:
 | Castellano | Euskera |
 |---|---|
 | Bueno → mejor | *ona → **hobea*** |
-| Malo → peor | *txarra → **okerragoa*** |
+| Malo → peor | *txarra → **okerragoa** / **txarragoa*** |
 | Mucho → más | *asko → **gehiago*** |
-| Poco → menos | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Este libro es mejor que aquel.
 >
@@ -163,6 +162,6 @@ Memoriza la fórmula como un bloque:
 
 > **X baino Y-agoa da.**
 
-Y para los irregulares: **hobea, okerragoa, gehiago, gutxiago**. Con eso cubres el 95% de comparaciones de superioridad de A2.
+Y para los irregulares: **hobea, okerragoa, gehiago**. Con eso cubres el 95% de comparaciones de superioridad de A2.
 
 > **Nota cultural:** en el habla cotidiana también oirás expresiones reforzadas: *askoz handiagoa* (mucho más grande), *pixka bat handiagoa* (un poco más grande), *dezente handiagoa* (bastante más grande). Son matices que, sin ser estrictamente A2, salpican toda conversación.

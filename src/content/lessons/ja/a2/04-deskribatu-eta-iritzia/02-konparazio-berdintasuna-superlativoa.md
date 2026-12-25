@@ -148,7 +148,7 @@ exercises:
 | *zaharra* (古い) | *zaharr**ena*** |
 | *azkarra* (速い) | *azkarr**ena*** |
 | *garestia* (高価な) | *garesti**ena*** |
-| *ona* (良い) | **onena** / **hoberena** (不規則) |
+| *ona* (良い) | **onena** (不規則: **hoberena**) |
 | *txarra* (悪い) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — この本は最も美しいです。

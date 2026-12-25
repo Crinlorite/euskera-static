@@ -137,7 +137,7 @@ Egy utazást kétszer élvezünk: amikor átéljük, és **amikor megtervezzük*
 
 > *Dena **prestatuko dut** asteazkenean.* — Szerdán mindent előkészítek.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Semmit sem fogok elfelejteni… remélem!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Semmit sem fogok elfelejteni… remélem!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Elhozod a töltőt? Tavaly elfelejtetted. (Bumm: múlt + jövő ugyanabban a mondatban, A2-es szint feloldva.)
 

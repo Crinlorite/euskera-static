@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "felpróbálni" }
     - { eu: "probagela", es: "a próbafülke" }
-    - { eu: "neurria / talla", es: "a méret" }
+    - { eu: "neurria", es: "a méret" }
     - { eu: "ondo geratzen zait", es: "jól áll" }
     - { eu: "txikiegia", es: "túl kicsi" }
     - { eu: "handiegia", es: "túl nagy" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "visszavinni" }
     - { eu: "dirua itzuli", es: "visszaadni a pénzt" }
     - { eu: "tiketa", es: "a blokk" }
-    - { eu: "merkealdiak", es: "a leárazás" }
+    - { eu: "merkealdia", es: "a leárazás" }
     - { eu: "deskontua", es: "a kedvezmény" }
     - { eu: "beste kolore batean", es: "más színben" }
     - { eu: "akats bat dauka", es: "hibás" }
@@ -93,7 +93,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 |---|---|
 | Felpróbálhatom? | *Probatu dezaket?* |
 | A próbafülke | *probagela* |
-| A méret | *neurria / talla* |
+| A méret | *neurria* |
 | Milyen méretet hordasz? | *Zein neurri erabiltzen duzu?* |
 | Jól / rosszul áll | *Ondo / gaizki geratzen zait* |
 | Túl nagy / kicsi | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Figyeld meg a láncolt NOR-NORI-NORK-ot: *itzuliko didazue* (visszaadjátok neke
 
 ## Leárazások és árak (ismétlés egy kis szikrával)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Leárazás van: minden 50%-kal olcsóbb!
+> ***Merkealdia** dago: dena **% 50ean**!* — Leárazás van: minden 50%-kal olcsóbb!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — A kedvezménnyel csak 19,95 €.
 >

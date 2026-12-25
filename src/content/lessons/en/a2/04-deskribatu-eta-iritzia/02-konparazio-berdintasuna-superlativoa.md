@@ -148,7 +148,7 @@ For "the most..." you add **-en** to the adjective or adverb + the article **-a*
 | *zaharra* (old) | *zaharr**ena*** |
 | *azkarra* (fast) | *azkarr**ena*** |
 | *garestia* (expensive) | *garesti**ena*** |
-| *ona* (good) | **onena** / **hoberena** (irregular) |
+| *ona* (good) | **onena** (irregular: **hoberena**) |
 | *txarra* (bad) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — This book is the most beautiful.

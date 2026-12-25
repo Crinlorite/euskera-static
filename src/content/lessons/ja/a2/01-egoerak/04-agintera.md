@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "お水をください = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = 「私にちょうだい」（*eman* の NOR-NORI-NORK 命令形で、*zu* から *niri* に向けられたもの）。分詞だけでも構いません：*Eman ura, mesedez*。"
 - id: ex-a2-eg4-fc
   type: flashcards

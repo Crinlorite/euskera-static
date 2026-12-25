@@ -186,4 +186,4 @@ Istos marcadors empentan a frase enta l'imperfecto/habito:
 2. **No traduzcas literalment "estaba sendo"**: en basco l'imperfecto cubre buena parte d'os usos d'o pasau descriptivo, sin necesidat d'anyadir *ari*.
 3. **L'auxiliar ye o mesmo** que con o participio (*nintzen, nuen*); lo solo que cambia ye a forma d'o verbo principal.
 
-> **Resumen practico:** si a frase responde a "qué pasó?" → *participio + auxiliar* (burutua). Si responde a "qué febas habitualment?" u "cómo yera?" → *-tzen + auxiliar pasau* (ez-burutua). Si responde a "qué estabas fendo en ixe momento?" → *-tzen ari + izan pasau* (puntukaria).
+> **Resumen practico:** si a frase responde a "qué pasó?" → *participio + auxiliar* (burutua). Si responde a "qué febas habitualment?" u "cómo yera?" → *-tzen + auxiliar pasau* (ez-burutua). Si responde a "qué estabas fendo en ixe momento?" → *-tzen ari + izan pasau* (progresiboa).

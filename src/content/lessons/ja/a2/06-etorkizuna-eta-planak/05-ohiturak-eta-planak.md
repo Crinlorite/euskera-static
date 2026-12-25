@@ -22,7 +22,7 @@ exercises:
   explanation: 分詞と助動詞の間にある *Ohi* は「〜するのが常だ」という意味です。joan **ohi** naiz = 私は普段行きます。これが習慣を表す決定的な目印です。
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: '"ohi" はどこに置かれますか？'
+  prompt: '肯定文で "ohi" はどこに置かれますか？'
   options:
   - 文の最後
   - 主要動詞の前
@@ -115,7 +115,7 @@ exercises:
 
 2つのポイント：
 
-1. **位置は固定です**：分詞と助動詞の間に入ります。*Joan ohi naiz* ✓ — *ohi joan naiz* とは言いません。
+1. **肯定文では位置は固定です**：分詞と助動詞の間に入ります。*Joan ohi naiz* ✓ — *ohi joan naiz* とは言いません。否定文では *ez* のすぐ後に来ます：*ez ohi naiz joan*（普段は行きません）。
 2. **助動詞を過去形**にすると「〜するのが常だった」になります：*joan ohi nintzen*（よく行っていた）。これは既知の半過去 (*joaten nintzen*) とよく似ていますが、*ohi* は習慣であることを強調します。
 
 > **"ohi" を使わない場合は？** 習慣を表す現在形 (*joaten naiz*) もすでに習慣を表します。*Ohi* は、特に書き言葉や試験で使われる、習慣を強調する洗練された表現です。上品に聞こえるようにしたい時に使いましょう：*Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ exercises:
 
 ## ミニテキスト：以前、今、そして明日
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## 復習ダイアログ（3つの時制を実践）
 

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = wyprzedać się: sarrerak agortu dira = bilety wyprzedane. Dramat każdego fana.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" oznacza, że we wtorki…'
+  prompt: '"Museoa doan da astearteetan" oznacza, że we wtorki…'
   options:
   - Muzeum jest zamknięte
   - Muzeum jest otwarte po południu
@@ -118,7 +118,7 @@ Zakończenie rozdziału: **czas wolny w mieście** — koncerty, teatr, muzea i 
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Kupiłem/am bilety na koncert — ostatnie! Prawie były wyprzedane.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — W środy po południu muzeum jest za darmo.
+> *Museoa **doan da** asteazken arratsaldeetan.* — W środy po południu muzeum jest za darmo.
 >
 > ***Zer ordutan hasten da** emanaldia?* — O której godzinie zaczyna się seans/spektakl?
 

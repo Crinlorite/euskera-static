@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "قاس (الحوايج)" }
     - { eu: "probagela", es: "بلاصة القياس" }
-    - { eu: "neurria / talla", es: "القياس (التاي)" }
+    - { eu: "neurria", es: "القياس (التاي)" }
     - { eu: "ondo geratzen zait", es: "جاني مزيان" }
     - { eu: "txikiegia", es: "صغير كثر من اللازم" }
     - { eu: "handiegia", es: "كبير كثر من اللازم" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "رجّع" }
     - { eu: "dirua itzuli", es: "رجّع الفلوس" }
     - { eu: "tiketa", es: "التيكي" }
-    - { eu: "merkealdiak", es: "الصولد" }
+    - { eu: "merkealdia", es: "الصولد" }
     - { eu: "deskontua", es: "التخفيض" }
     - { eu: "beste kolore batean", es: "بلون آخر" }
     - { eu: "akats bat dauka", es: "فيه عيب" }
@@ -93,7 +93,7 @@ exercises:
 |---|---|
 | واش نقدر نقيسو؟ | *Probatu dezaket?* |
 | بلاصة القياس | *probagela* |
-| القياس | *neurria / talla* |
+| القياس | *neurria* |
 | شمن قياس كتلبس؟ | *Zein neurri erabiltzen duzu?* |
 | جاني مزيان / ما جانيش | *Ondo / gaizki geratzen zait* |
 | كبير / صغير كثر من اللازم | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ exercises:
 
 ## الصولد والأثمنة (مراجعة بنكهة)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — كاين الصولد: كلشي بـ 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — كاين الصولد: كلشي بـ 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — مع التخفيض، غير 19,95 €.
 >

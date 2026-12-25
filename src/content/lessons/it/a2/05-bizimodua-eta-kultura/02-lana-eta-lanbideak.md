@@ -166,7 +166,7 @@ Fasi tipiche e vocabolario:
 | Perché vuole questo posto? | *Zergatik nahi duzu lanpostu hau?* |
 | Che esperienza ha? | *Zer esperientzia daukazu?* |
 | Parlo basco, spagnolo e inglese | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Sono disponibile da giugno | *Ekainetik aurrera nago eskuragarri* |
+| Sono disponibile da giugno | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Che stipendio desidera? | *Zer **soldata** nahi duzu?* |
 
 ## Proposizioni relative con -**(e)n**

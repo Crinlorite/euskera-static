@@ -118,9 +118,8 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | جيد → أفضل | *ona → **hobea*** |
-| سيء → أسوأ | *txarra → **okerragoa*** |
+| سيء → أسوأ | *txarra → **okerragoa** / **txarragoa*** |
 | كثير → أكثر | *asko → **gehiago*** |
-| قليل → أقل | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — هذا الكتاب أفضل من ذاك.
 >
@@ -191,6 +190,6 @@ exercises:
 
 > **X baino Y-agoa da.**
 
-وبالنسبة للشواذ: **hobea, okerragoa, gehiago, gutxiago**. بهذا تغطي 95% من مقارنات التفوق في المستوى A2.
+وبالنسبة للشواذ: **hobea, okerragoa, gehiago**. بهذا تغطي 95% من مقارنات التفوق في المستوى A2.
 
 > **ملاحظة ثقافية:** في الحديث اليومي، ستسمع أيضًا تعابير معززة: *askoz handiagoa* (أكبر بكثير)، *pixka bat handiagoa* (أكبر قليلاً)، *dezente handiagoa* (أكبر إلى حد ما). هذه فروق دقيقة، على الرغم من أنها ليست من مستوى A2 تمامًا، إلا أنها تظهر في كل محادثة.

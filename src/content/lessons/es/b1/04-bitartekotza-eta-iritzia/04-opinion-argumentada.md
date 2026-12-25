@@ -98,7 +98,7 @@ Esta plantilla funciona en cualquier examen:
 ### Introducción
 
 - *Gaur egun, gero eta gehiago hitz egiten da [GAIAri] buruz.*
-- *Azken aldian asko entzuten dugu [GAIA] dela eta.*
+- *Azkenaldian asko entzuten dugu [GAIA] dela eta.*
 - *Niretzat, [GAIA] gaurko gizartearen erronka handi bat da.*
 
 ### Para tu postura

@@ -99,9 +99,9 @@ Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath 
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Èi crompat un present entà Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Aguest libre ei entàs joeni estudiants.
+> *Liburu hau **ikasle gazteentzat** da.* — Aguest libre ei entàs joeni estudiants.
 
-> **Variant:** existís tanben era forma **-(r)endako**, sinonima en fòrça dialèctes: *Garazirendako, niretzako/niretako*. Era estandard ei *-rentzat*.
+> **Variant:** existís tanben era forma **-(r)endako**, equivalenta e autant corrècta: *Garazirendako, niretako*.
 
 ## NORAINO — dinc a (limit)
 

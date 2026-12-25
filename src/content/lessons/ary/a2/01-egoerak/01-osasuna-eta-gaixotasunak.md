@@ -108,7 +108,7 @@ exercises:
 - **Min hartu dut.** — تضرّيت.
 - **Gaixotu egin naiz.** — مرضت (فعل لازم، *naiz*).
 
-> **ملاحظة نحوية:** *gaixorik* فيه اللاحقة -**rik** (حالة)، بحال *pozik* (فرحان)، *nekatuta*، *triste*. عقل: الحالة = *egon*.
+> **ملاحظة نحوية:** *gaixorik* فيه اللاحقة -**(r)ik** (حالة)، بحال *pozik* (فرحان). حتى *nekatuta* و*triste* كيجيو مع *egon*، ولكن بلا هاد اللاحقة. عقل: الحالة = *egon*.
 
 ## الأعراض — القاعدة العامة X **daukat**
 

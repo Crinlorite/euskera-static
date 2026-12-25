@@ -155,7 +155,7 @@ Niektóre popularne czasowniki prawie zawsze występują w formie NOR-NORI-NORK:
 
 ## Miniopowiadanie
 
-> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azken aldian Donostian zegoela bizitzen.*
+> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azkenaldian Donostian zegoela bizitzen.*
 
 ## Mieszanka z NOR i NOR-NORK
 

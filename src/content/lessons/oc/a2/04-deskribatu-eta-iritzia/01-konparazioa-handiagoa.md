@@ -118,9 +118,8 @@ Quauqui adjectius non seguissen era nòrma regulara e conven de memorizar-los:
 | Aranés | Basc |
 |---|---|
 | Bon → melhor | *ona → **hobea*** |
-| Maishant → pièger | *txarra → **okerragoa*** |
+| Maishant → pièger | *txarra → **okerragoa** / **txarragoa*** |
 | Fòrça → mès | *asko → **gehiago*** |
-| Pòc → mens | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Aguest libre ei melhor qu'aqueth.
 >
@@ -191,6 +190,6 @@ Memorize era formula coma un blòc:
 
 > **X baino Y-agoa da.**
 
-E tàs irregulars: **hobea, okerragoa, gehiago, gutxiago**. Damb açò cobrisses eth 95% des comparacions de superioritat de A2.
+E tàs irregulars: **hobea, okerragoa, gehiago**. Damb açò cobrisses eth 95% des comparacions de superioritat de A2.
 
 > **Nòta culturau:** en parlar quotidian tanben sentiràs expressions arrefortilhades: *askoz handiagoa* (fòrça mès gran), *pixka bat handiagoa* (un shinhau mès gran), *dezente handiagoa* (pro mès gran). Son matisi que, sense èster estrictament de A2, apareishen en totes es converses.

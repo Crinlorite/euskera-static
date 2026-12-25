@@ -99,9 +99,9 @@ exercises:
 >
 > *Opari bat erosi dut **Garazirentzat**.* — 我给Garazi买了一件礼物。
 >
-> *Liburu hau **gazte ikasleentzat** da.* — 这本书是给年轻学生的。
+> *Liburu hau **ikasle gazteentzat** da.* — 这本书是给年轻学生的。
 
-> **变体：** 也有 **-(r)endako** 这种形式，在许多方言中是同义词：*Garazirendako, niretzako/niretako*。标准形式是 *-rentzat*。
+> **变体：** 也有 **-(r)endako** 这种形式，意思相同，也同样正确：*Garazirendako, niretako*。
 
 ## NORAINO — 直到 (表终点)
 

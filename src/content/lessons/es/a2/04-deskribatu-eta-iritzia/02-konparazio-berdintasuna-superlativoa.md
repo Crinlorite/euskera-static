@@ -118,7 +118,7 @@ Para "el más..." añades **-en** al adjetivo o adverbio + el artículo **-a**:
 | *zaharra* (viejo) | *zaharr**ena*** |
 | *azkarra* (rápido) | *azkarr**ena*** |
 | *garestia* (caro) | *garesti**ena*** |
-| *ona* (bueno) | **onena** / **hoberena** (irregular) |
+| *ona* (bueno) | **onena** (irregular: **hoberena**) |
 | *txarra* (malo) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Este libro es el más bonito.

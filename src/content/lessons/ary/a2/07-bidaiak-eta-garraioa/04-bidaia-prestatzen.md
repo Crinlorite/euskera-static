@@ -137,7 +137,7 @@ exercises:
 
 > *Dena **prestatuko dut** asteazkenean.* — غادي نوجد كلشي نهار لاربع.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — ما غادي ننسى والو… إن شاء الله!
+> *Ez dut ezer **ahaztuko**… espero dut!* — ما غادي ننسى والو… إن شاء الله!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — واش غادي تدي الشارجور؟ العام اللي فات نسيتيه. (هاهو: الماضي + المستقبل فنفس الجملة، مستوى A2 تحل.)
 

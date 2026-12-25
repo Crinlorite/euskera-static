@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Donne-moi l'eau, s'il te plaît = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = « donne-moi » (forme de l'impératif NOR-NORI-NORK avec *eman*, s'adressant à *zu* et à *niri*). Le participe seul convient aussi : *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

@@ -148,7 +148,7 @@ Pentru "cel mai..." adaugi **-en** la adjectiv sau adverb + articolul **-a**:
 | *zaharra* (bătrân) | *zaharr**ena*** |
 | *azkarra* (rapid) | *azkarr**ena*** |
 | *garestia* (scump) | *garesti**ena*** |
-| *ona* (bun) | **onena** / **hoberena** (neregulat) |
+| *ona* (bun) | **onena** (neregulat: **hoberena**) |
 | *txarra* (rău) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Această carte este cea mai frumoasă.

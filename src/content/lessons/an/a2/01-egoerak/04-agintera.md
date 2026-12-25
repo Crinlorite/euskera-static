@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Da-me l'augua, por favor = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"da-me\" (forma de l'imperativo NOR-NORI-NORK con *eman*, endrezada a *zu* y a *niri*). Tamién vale o participio solo: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

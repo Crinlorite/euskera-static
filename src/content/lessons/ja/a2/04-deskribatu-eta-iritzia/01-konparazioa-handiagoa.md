@@ -118,9 +118,8 @@ exercises:
 | 日本語 | バスク語 |
 |---|---|
 | 良い → より良い | *ona → **hobea*** |
-| 悪い → より悪い | *txarra → **okerragoa*** |
+| 悪い → より悪い | *txarra → **okerragoa** / **txarragoa*** |
 | たくさん → もっと多く | *asko → **gehiago*** |
-| 少し → もっと少なく | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — この本はあの本より良いです。
 >
@@ -191,6 +190,6 @@ exercises:
 
 > **X baino Y-agoa da.**
 
-そして不規則形は **hobea, okerragoa, gehiago, gutxiago**。これだけでA2レベルの優等比較の95%はカバーできます。
+そして不規則形は **hobea, okerragoa, gehiago**。これだけでA2レベルの優等比較の95%はカバーできます。
 
 > **文化メモ：** 日常会話では、*askoz handiagoa*（ずっと大きい）、*pixka bat handiagoa*（少し大きい）、*dezente handiagoa*（かなり大きい）のように、比較を強調する表現も耳にします。これらは厳密にはA2レベルではありませんが、あらゆる会話で使われるニュアンスです。

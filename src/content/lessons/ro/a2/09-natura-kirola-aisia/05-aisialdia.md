@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = a se epuiza: sarrerak agortu dira = bilete epuizate. Drama oricărui fan.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" înseamnă că marțea…'
+  prompt: '"Museoa doan da astearteetan" înseamnă că marțea…'
   options:
   - Muzeul se închide
   - Muzeul deschide după-amiaza
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Am cumpărat biletele la concert — ultimele! Aproape că erau epuizate.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — Muzeul este gratis miercurea după-amiaza.
+> *Museoa **doan da** asteazken arratsaldeetan.* — Muzeul este gratis miercurea după-amiaza.
 >
 > ***Zer ordutan hasten da** emanaldia?* — La ce oră începe reprezentația?
 

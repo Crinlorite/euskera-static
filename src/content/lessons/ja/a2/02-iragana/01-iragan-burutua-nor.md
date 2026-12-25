@@ -139,7 +139,7 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 | 昨日 | *Atzo* |
 | 昨夜 | *Bart* |
 | おととい | *Herenegun* |
-| 先週 | *Joan den astean* / *Aurreko astean* |
+| 先週 | *Joan den astean* |
 | 先月 | *Joan den hilean* |
 | 去年 | *Joan den urtean* / *Iaz* |
 | 2年前 | *Duela bi urte* |

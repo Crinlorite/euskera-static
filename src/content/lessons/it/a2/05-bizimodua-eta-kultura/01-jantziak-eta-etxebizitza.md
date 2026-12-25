@@ -97,7 +97,7 @@ Nel livello A1 hai visto il vocabolario di base di **abbigliamento** e **casa**.
 | | tuta | *txandala* |
 | | giacca | *jaka* |
 | | cappotto | *beroki(a)* |
-| | impermeabile | *euri-jantzia* |
+| | impermeabile | *euritakoa* |
 | Calzature | scarpe | *zapatak* |
 | | stivali | *botak* |
 | | scarpe da ginnastica | *zapatilak* |
@@ -197,7 +197,7 @@ Nel livello A1 hai visto il vocabolario di base di **abbigliamento** e **casa**.
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

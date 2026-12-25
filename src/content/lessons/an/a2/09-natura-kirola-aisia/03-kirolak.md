@@ -134,7 +134,7 @@ Segunda aturada d'a unidat: **o esporte** — o de fer y o de veyer. Y en Euskal
 | Marcar un gol | *gola sartu* |
 | O campo | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

@@ -108,7 +108,7 @@ W języku baskijskim masz kilka częstych form:
 - **Min hartu dut.** — Zrobiłem/am sobie krzywdę.
 - **Gaixotu egin naiz.** — Zachorowałem/am (czasownik nieprzechodni, *naiz*).
 
-> **Uwaga gramatyczna:** *gaixorik* ma przyrostek -**rik** (stan), tak samo jak *pozik* (zadowolony), *nekatuta*, *triste*. Pamiętaj: stan = *egon*.
+> **Uwaga gramatyczna:** *gaixorik* ma przyrostek -**(r)ik** (stan), tak samo jak *pozik* (zadowolony). *Nekatuta* i *triste* też łączą się z *egon*, ale bez tego przyrostka. Pamiętaj: stan = *egon*.
 
 ## Objawy — uniwersalna formuła X **daukat**
 

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = exhaurir-se: sarrerak agortu dira = entrades exhaurides. El drama de tot fan.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" significa que els dimarts…'
+  prompt: '"Museoa doan da astearteetan" significa que els dimarts…'
   options:
   - El museu tanca
   - El museu obre a la tarda
@@ -118,7 +118,7 @@ Tancament de la unitat: **el lleure urbà** — concerts, teatre, museus i fires
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — He comprat les entrades per al concert — les últimes! Gairebé estaven exhaurides.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — El museu és gratis els dimecres a la tarda.
+> *Museoa **doan da** asteazken arratsaldeetan.* — El museu és gratis els dimecres a la tarda.
 >
 > ***Zer ordutan hasten da** emanaldia?* — A quina hora comença la funció?
 

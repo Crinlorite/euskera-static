@@ -139,7 +139,7 @@ Perquè la frase soni a passat tancat, el basc fa servir marcadors temporals:
 | Ahir | *Atzo* |
 | Anit | *Bart* |
 | Abans-d'ahir | *Herenegun* |
-| La setmana passada | *Joan den astean* / *Aurreko astean* |
+| La setmana passada | *Joan den astean* |
 | El mes passat | *Joan den hilean* |
 | L'any passat | *Joan den urtean* / *Iaz* |
 | Fa dos anys | *Duela bi urte* |

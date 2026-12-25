@@ -108,7 +108,7 @@ In Basque, you have several common ways:
 - **Min hartu dut.** — I've hurt myself.
 - **Gaixotu egin naiz.** — I've gotten sick (intransitive verb, *naiz*).
 
-> **Grammar note:** *gaixorik* takes the suffix -**rik** (state), just like *pozik* (happy), *nekatuta*, *triste*. Remember: state = *egon*.
+> **Grammar note:** *gaixorik* takes the suffix -**(r)ik** (state), just like *pozik* (happy). *Nekatuta* and *triste* also go with *egon*, but without that suffix. Remember: state = *egon*.
 
 ## Symptoms — the universal formula X **daukat**
 

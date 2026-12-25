@@ -139,7 +139,7 @@ exercises:
 | أمس | *Atzo* |
 | الليلة الماضية | *Bart* |
 | أول أمس | *Herenegun* |
-| الأسبوع الماضي | *Joan den astean* / *Aurreko astean* |
+| الأسبوع الماضي | *Joan den astean* |
 | الشهر الماضي | *Joan den hilean* |
 | العام الماضي | *Joan den urtean* / *Iaz* |
 | قبل عامين | *Duela bi urte* |

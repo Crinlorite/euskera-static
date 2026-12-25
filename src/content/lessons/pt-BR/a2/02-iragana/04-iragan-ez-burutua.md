@@ -187,4 +187,4 @@ Estes marcadores levam a frase para o imperfeito/hábito:
 2. **Não traduza literalmente "estava sendo"**: no basco, o imperfeito cobre boa parte dos usos do passado descritivo, sem necessidade de adicionar *ari*.
 3. **O auxiliar é o mesmo** que com o particípio (*nintzen, nuen*); a única coisa que muda é a forma do verbo principal.
 
-> **Resumo prático:** se a frase responde a "o que aconteceu?" → *particípio + auxiliar* (burutua). Se responde a "o que você fazia habitualmente?" ou "como era?" → *-tzen + auxiliar passado* (ez-burutua). Se responde a "o que você estava fazendo naquele momento?" → *-tzen ari + izan passado* (puntukaria).
+> **Resumo prático:** se a frase responde a "o que aconteceu?" → *particípio + auxiliar* (burutua). Se responde a "o que você fazia habitualmente?" ou "como era?" → *-tzen + auxiliar passado* (ez-burutua). Se responde a "o que você estava fazendo naquele momento?" → *-tzen ari + izan passado* (progresiboa).

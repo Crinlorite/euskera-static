@@ -108,7 +108,7 @@ Ci euskera am na ay yoon yu bare:
 - **Min hartu dut.** — Gaañu naa.
 - **Gaixotu egin naiz.** — Dal na ma feebar (jëf (verbe) ju amul obje (intransitif), *naiz*).
 
-> **Kàddu ci gramer:** *gaixorik* am na sufiks (suffixe) bi -**rik** (taxawaay), ni *pozik* (kontaan), *nekatuta*, *triste*. Fattaliku: taxawaay = *egon*.
+> **Kàddu ci gramer:** *gaixorik* am na sufiks (suffixe) bi -**(r)ik** (taxawaay), ni *pozik* (kontaan). *Nekatuta* ak *triste* itam ak *egon* lañuy ànd, waaye amuñu sufiks boobu. Fattaliku: taxawaay = *egon*.
 
 ## Firndeer — kàddu bu yaatu X **daukat**
 

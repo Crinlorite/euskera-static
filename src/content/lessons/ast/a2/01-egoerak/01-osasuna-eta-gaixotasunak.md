@@ -108,7 +108,7 @@ N'eusquera tienes delles formes frecuentes:
 - **Min hartu dut.** — Fíxime dañu.
 - **Gaixotu egin naiz.** — Púseme malu (verbu intransitivu, *naiz*).
 
-> **Nota gramatical:** *gaixorik* lleva'l sufixu -**rik** (estáu), igual que *pozik* (contentu), *nekatuta*, *triste*. Recuerda: estáu = *egon*.
+> **Nota gramatical:** *gaixorik* lleva'l sufixu -**(r)ik** (estáu), igual que *pozik* (contentu). *Nekatuta* y *triste* tamién van con *egon*, pero ensin esi sufixu. Recuerda: estáu = *egon*.
 
 ## Síntomes — fórmula universal X **daukat**
 

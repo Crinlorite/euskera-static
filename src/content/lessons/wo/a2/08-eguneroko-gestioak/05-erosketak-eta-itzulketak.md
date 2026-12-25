@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "natt" }
     - { eu: "probagela", es: "néegu natt" }
-    - { eu: "neurria / talla", es: "dayo bi" }
+    - { eu: "neurria", es: "dayo bi" }
     - { eu: "ondo geratzen zait", es: "jekk na ma" }
     - { eu: "txikiegia", es: "tuuti na torop" }
     - { eu: "handiegia", es: "mag na torop" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "delloo" }
     - { eu: "dirua itzuli", es: "delloo xaalis" }
     - { eu: "tiketa", es: "tike bi" }
-    - { eu: "merkealdiak", es: "solde yi" }
+    - { eu: "merkealdia", es: "solde yi" }
     - { eu: "deskontua", es: "wàññi bi" }
     - { eu: "beste kolore batean", es: "ci beneen melo" }
     - { eu: "akats bat dauka", es: "am na sikk" }
@@ -93,7 +93,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex 
 |---|---|
 | Mën naa ko natt? | *Probatu dezaket?* |
 | Néegu natt | *probagela* |
-| Dayo bi | *neurria / talla* |
+| Dayo bi | *neurria* |
 | Ban dayo nga jëfandikoo? | *Zein neurri erabiltzen duzu?* |
 | Jekk na ma / jekkul ma | *Ondo / gaizki geratzen zait* |
 | Mag na torop / tuuti na torop | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Xoolal NOR-NORI-NORK yu lëkkaloo: *itzuliko didazue* (dingeen ma ko delloo), *i
 
 ## Solde ak njëg (seetati bu neex)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Solde am na: lépp ci %50!
+> ***Merkealdia** dago: dena **% 50ean**!* — Solde am na: lépp ci %50!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Ak wàññi bi, 19,95 euro rekk.
 >

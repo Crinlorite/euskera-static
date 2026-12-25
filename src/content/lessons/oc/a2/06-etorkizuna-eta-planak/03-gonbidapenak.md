@@ -145,7 +145,7 @@ Saber eth futur ei fòrça ben, mès era vida sociau demane quauquarren de mès 
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gràcies, mès è un aute plan.
 
-> **Nòta culturau:** en Euskal Herria eth plan sociau per excelléncia ei eth ***poteo*** (*potea*): anar de bar en bar en tot préner *potes* damb era còla. Se te diden *«Poteoa egingo dugu?»*, ja sabs acceptar: *Primeran!*
+> **Nòta culturau:** en Euskal Herria eth plan sociau per excelléncia ei eth ***poteo*** (*poteoa*): anar de bar en bar en tot préner *potes* damb era còla. Se te diden *«Poteoa egingo dugu?»*, ja sabs acceptar: *Primeran!*
 
 ## Dialòg complet
 

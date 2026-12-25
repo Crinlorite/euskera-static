@@ -97,7 +97,7 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 | | dres | *txandala* |
 | | kurtka | *jaka* |
 | | płaszcz | *beroki(a)* |
-| | płaszcz przeciwdeszczowy | *euri-jantzia* |
+| | płaszcz przeciwdeszczowy | *euritakoa* |
 | Obuwie | buty | *zapatak* |
 | | botki | *botak* |
 | | trampki | *zapatilak* |
@@ -197,7 +197,7 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = esgotase: sarrerak agortu dira = entraes esgotaes. El drama de tou fan.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" quier dicir que los martes…'
+  prompt: '"Museoa doan da astearteetan" quier dicir que los martes…'
   options:
   - El muséu zarra
   - El muséu abre pela tarde
@@ -118,7 +118,7 @@ Zarru de la unidá: **l'ociu urbanu** — conciertos, teatru, museos y feries. E
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Merqué les entraes pal conciertu — ¡les últimes! Casi taben esgotaes.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — El muséu ye de baldre los miércoles pela tarde.
+> *Museoa **doan da** asteazken arratsaldeetan.* — El muséu ye de baldre los miércoles pela tarde.
 >
 > ***Zer ordutan hasten da** emanaldia?* — ¿A qué hora empieza la función?
 

@@ -166,7 +166,7 @@ Typowe etapy i słownictwo:
 | Dlaczego chcesz pracować na tym stanowisku? | *Zergatik nahi duzu lanpostu hau?* |
 | Jakie masz doświadczenie? | *Zer esperientzia daukazu?* |
 | Mówię po baskijsku, hiszpańsku i angielsku | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Jestem dostępny/a od czerwca | *Ekainetik aurrera nago eskuragarri* |
+| Jestem dostępny/a od czerwca | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Jakiego wynagrodzenia oczekujesz? | *Zer **soldata** nahi duzu?* |
 
 ## Zdania względne z -**(e)n**

@@ -118,9 +118,8 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 好 → 更好 | *ona → **hobea*** |
-| 坏 → 更坏 | *txarra → **okerragoa*** |
+| 坏 → 更坏 | *txarra → **okerragoa** / **txarragoa*** |
 | 多 → 更多 | *asko → **gehiago*** |
-| 少 → 更少 | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — 这本书比那本好。
 >
@@ -191,6 +190,6 @@ exercises:
 
 > **X baino Y-agoa da.**
 
-对于不规则形式，记住：**hobea, okerragoa, gehiago, gutxiago**。这样你就掌握了 A2 级别 95% 的优级比较。
+对于不规则形式，记住：**hobea, okerragoa, gehiago**。这样你就掌握了 A2 级别 95% 的优级比较。
 
 > **文化小贴士：**在日常口语中，你还会听到一些加强语气的表达：*askoz handiagoa* (大得多), *pixka bat handiagoa* (大一点), *dezente handiagoa* (大不少)。这些细微差别虽然不完全属于 A2 级别的内容，但在各种对话中都会出现。

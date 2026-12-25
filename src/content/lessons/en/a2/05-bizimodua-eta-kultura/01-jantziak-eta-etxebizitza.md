@@ -97,7 +97,7 @@ In A1 you learned the basic vocabulary for **clothing** and **home**. In A2 you'
 | | tracksuit | *txandala* |
 | | jacket | *jaka* |
 | | coat | *beroki(a)* |
-| | raincoat | *euri-jantzia* |
+| | raincoat | *euritakoa* |
 | Footwear | shoes | *zapatak* |
 | | boots | *botak* |
 | | sneakers | *zapatilak* |
@@ -197,7 +197,7 @@ In A1 you learned the basic vocabulary for **clothing** and **home**. In A2 you'
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

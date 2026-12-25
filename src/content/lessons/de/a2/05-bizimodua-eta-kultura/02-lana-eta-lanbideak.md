@@ -166,7 +166,7 @@ Typische Schritte und Vokabular:
 | Warum möchten Sie diese Stelle? | *Zergatik nahi duzu lanpostu hau?* |
 | Welche Erfahrung haben Sie? | *Zer esperientzia daukazu?* |
 | Ich spreche Baskisch, Spanisch und Englisch | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Ich bin ab Juni verfügbar | *Ekainetik aurrera nago eskuragarri* |
+| Ich bin ab Juni verfügbar | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Welches **Gehalt** möchten Sie? | *Zer **soldata** nahi duzu?* |
 
 ## Relativsätze mit -**(e)n**

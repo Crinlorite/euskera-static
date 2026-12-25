@@ -139,7 +139,7 @@ Para que a frase soe a pasado pechado, o éuscaro usa marcadores temporais:
 | Onte | *Atzo* |
 | Onte á noite | *Bart* |
 | Antonte | *Herenegun* |
-| A semana pasada | *Joan den astean* / *Aurreko astean* |
+| A semana pasada | *Joan den astean* |
 | O mes pasado | *Joan den hilean* |
 | O ano pasado | *Joan den urtean* / *Iaz* |
 | Hai dous anos | *Duela bi urte* |

@@ -118,9 +118,8 @@ Certains adjectifs ne suivent pas la règle générale et il convient de les mé
 | Français | Basque |
 |---|---|
 | Bon → meilleur | *ona → **hobea*** |
-| Mauvais → pire | *txarra → **okerragoa*** |
+| Mauvais → pire | *txarra → **okerragoa** / **txarragoa*** |
 | Beaucoup → plus | *asko → **gehiago*** |
-| Peu → moins | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Ce livre est meilleur que celui-là.
 >
@@ -191,6 +190,6 @@ Mémorisez la formule comme un bloc :
 
 > **X baino Y-agoa da.**
 
-Et pour les irréguliers : **hobea, okerragoa, gehiago, gutxiago**. Avec ça, vous couvrez 95% des comparaisons de supériorité du niveau A2.
+Et pour les irréguliers : **hobea, okerragoa, gehiago**. Avec ça, vous couvrez 95% des comparaisons de supériorité du niveau A2.
 
 > **Note culturelle :** dans la langue de tous les jours, vous entendrez aussi des expressions renforcées : *askoz handiagoa* (beaucoup plus grand), *pixka bat handiagoa* (un peu plus grand), *dezente handiagoa* (bien plus grand). Ce sont des nuances qui, sans être strictement du niveau A2, ponctuent toutes les conversations.

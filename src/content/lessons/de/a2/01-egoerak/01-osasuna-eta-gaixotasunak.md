@@ -108,7 +108,7 @@ Im Baskischen gibt es mehrere gebräuchliche Formen:
 - **Min hartu dut.** — Ich habe mich verletzt.
 - **Gaixotu egin naiz.** — Ich bin krank geworden (intransitives Verb, *naiz*).
 
-> **Grammatischer Hinweis:** *gaixorik* trägt das Suffix -**rik** (Zustand), genau wie *pozik* (zufrieden), *nekatuta*, *triste*. Denk daran: Zustand = *egon*.
+> **Grammatischer Hinweis:** *gaixorik* trägt das Suffix -**(r)ik** (Zustand), genau wie *pozik* (zufrieden). Auch *nekatuta* und *triste* stehen mit *egon*, aber ohne dieses Suffix. Denk daran: Zustand = *egon*.
 
 ## Symptome — Universalformel X **daukat**
 

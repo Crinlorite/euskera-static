@@ -166,7 +166,7 @@ Souviens-toi de ce suffixe du niveau A1 — productif pour les métiers :
 | Pourquoi voulez-vous ce poste ? | *Zergatik nahi duzu lanpostu hau?* |
 | Quelle expérience avez-vous ? | *Zer esperientzia daukazu?* |
 | Je parle basque, espagnol et anglais | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Je suis disponible à partir de juin | *Ekainetik aurrera nago eskuragarri* |
+| Je suis disponible à partir de juin | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Quel salaire souhaitez-vous ? | *Zer **soldata** nahi duzu?* |
 
 ## Propositions relatives avec -**(e)n**

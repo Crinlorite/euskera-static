@@ -166,7 +166,7 @@ Jéego yu yoon ak kos:
 | Lutax nga bëgg palaas bii? | *Zergatik nahi duzu lanpostu hau?* |
 | Ban esperiyaas nga am? | *Zer esperientzia daukazu?* |
 | Damay wax euskera, espàñool ak angale | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Mën naa dale ci suweŋ | *Ekainetik aurrera nago eskuragarri* |
+| Mën naa dale ci suweŋ | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Ban peyoor nga bëgg? | *Zer **soldata** nahi duzu?* |
 
 ## Kàddu yu aju ak -**(e)n**

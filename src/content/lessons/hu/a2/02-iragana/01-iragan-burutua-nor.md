@@ -139,7 +139,7 @@ Hogy a mondat lezárt múltnak hangozzék, a baszk időhatározókat használ:
 | Tegnap | *Atzo* |
 | Tegnap este | *Bart* |
 | Tegnapelőtt | *Herenegun* |
-| A múlt héten | *Joan den astean* / *Aurreko astean* |
+| A múlt héten | *Joan den astean* |
 | A múlt hónapban | *Joan den hilean* |
 | Tavaly | *Joan den urtean* / *Iaz* |
 | Két éve | *Duela bi urte* |

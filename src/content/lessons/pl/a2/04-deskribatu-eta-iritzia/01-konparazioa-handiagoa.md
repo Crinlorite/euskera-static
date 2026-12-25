@@ -118,9 +118,8 @@ Niektóre przymiotniki nie podlegają tej regule i warto je zapamiętać:
 | Polski | Baskijski |
 |---|---|
 | Dobry → lepszy | *ona → **hobea*** |
-| Zły → gorszy | *txarra → **okerragoa*** |
+| Zły → gorszy | *txarra → **okerragoa** / **txarragoa*** |
 | Dużo → więcej | *asko → **gehiago*** |
-| Mało → mniej | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Ta książka jest lepsza niż tamta.
 >
@@ -191,6 +190,6 @@ Zapamiętaj tę formułę jako jeden blok:
 
 > **X baino Y-agoa da.**
 
-A dla nieregularnych: **hobea, okerragoa, gehiago, gutxiago**. To pokrywa 95% porównań stopnia wyższego na poziomie A2.
+A dla nieregularnych: **hobea, okerragoa, gehiago**. To pokrywa 95% porównań stopnia wyższego na poziomie A2.
 
 > **Wskazówka kulturowa:** w mowie potocznej usłyszysz również wzmocnione wyrażenia: *askoz handiagoa* (o wiele większy), *pixka bat handiagoa* (trochę większy), *dezente handiagoa* (sporo większy). Są to niuanse, które, choć nie są ściśle na poziomie A2, pojawiają się w każdej rozmowie.

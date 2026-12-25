@@ -33,8 +33,8 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Могу я оставить сообщение? = mezu bat ___ dezaket?"
-  answers: ["utz", "utzi"]
-  explanation: "*Mezua utzi* = оставить сообщение. С *dezaket* (могу) из ahalera, которую ты уже знаешь, глагол стоит в форме основы: **utz** dezaket (допускается и *utzi dezaket*)."
+  answers: ["utz"]
+  explanation: "*Mezua utzi* = оставить сообщение. С *dezaket* (могу) из ahalera, которую ты уже знаешь, глагол стоит в форме основы: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Я позвоню тебе позже = geroago ___ dizut.

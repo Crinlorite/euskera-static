@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Dona-me er aigua, per favor = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"dona-me\" (forma der imperatiu NOR-NORI-NORK damb *eman*, adreçat a *zu* e a *niri*). Tanben vau eth participi sol: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

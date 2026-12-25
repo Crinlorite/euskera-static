@@ -97,7 +97,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | | agasalho esportivo / conjunto de moletom | *txandala* |
 | | jaqueta | *jaka* |
 | | casaco | *beroki(a)* |
-| | capa de chuva | *euri-jantzia* |
+| | capa de chuva | *euritakoa* |
 | Calçados | sapatos | *zapatak* |
 | | botas | *botak* |
 | | tênis | *zapatilak* |
@@ -197,7 +197,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "provare" }
     - { eu: "probagela", es: "il camerino" }
-    - { eu: "neurria / talla", es: "la taglia" }
+    - { eu: "neurria", es: "la taglia" }
     - { eu: "ondo geratzen zait", es: "mi sta bene" }
     - { eu: "txikiegia", es: "troppo piccolo" }
     - { eu: "handiegia", es: "troppo grande" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "restituire" }
     - { eu: "dirua itzuli", es: "restituire i soldi" }
     - { eu: "tiketa", es: "lo scontrino" }
-    - { eu: "merkealdiak", es: "i saldi" }
+    - { eu: "merkealdia", es: "i saldi" }
     - { eu: "deskontua", es: "lo sconto" }
     - { eu: "beste kolore batean", es: "in un altro colore" }
     - { eu: "akats bat dauka", es: "ha un difetto" }
@@ -93,7 +93,7 @@ Sapevi già come fare acquisti dal livello A1. Questa lezione è il **livello 2 
 |---|---|
 | Posso provarlo? | *Probatu dezaket?* |
 | Il camerino | *probagela* |
-| La taglia | *neurria / talla* |
+| La taglia | *neurria* |
 | Che taglia porti? | *Zein neurri erabiltzen duzu?* |
 | Mi sta bene / male | *Ondo / gaizki geratzen zait* |
 | Troppo grande / piccolo | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Nota la catena NOR-NORI-NORK: *itzuliko didazue* (me lo restituirete), *itzuliko
 
 ## Saldi e prezzi (ripasso con brio)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Ci sono i saldi: tutto al 50%!
+> ***Merkealdia** dago: dena **% 50ean**!* — Ci sono i saldi: tutto al 50%!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Con lo sconto, solo 19,95 €.
 >

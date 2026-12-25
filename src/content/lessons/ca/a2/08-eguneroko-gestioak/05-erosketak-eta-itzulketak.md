@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "emprovar-se" }
     - { eu: "probagela", es: "l'emprovador" }
-    - { eu: "neurria / talla", es: "la talla" }
+    - { eu: "neurria", es: "la talla" }
     - { eu: "ondo geratzen zait", es: "em queda bé" }
     - { eu: "txikiegia", es: "massa petit" }
     - { eu: "handiegia", es: "massa gran" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "tornar" }
     - { eu: "dirua itzuli", es: "tornar els diners" }
     - { eu: "tiketa", es: "el tiquet" }
-    - { eu: "merkealdiak", es: "les rebaixes" }
+    - { eu: "merkealdia", es: "les rebaixes" }
     - { eu: "deskontua", es: "el descompte" }
     - { eu: "beste kolore batean", es: "en un altre color" }
     - { eu: "akats bat dauka", es: "té un defecte" }
@@ -93,7 +93,7 @@ Comprar ja en sabies des de l'A1. Aquesta lliçó és el **nivell 2 de botiga**:
 |---|---|
 | M'ho puc emprovar? | *Probatu dezaket?* |
 | L'emprovador | *probagela* |
-| La talla | *neurria / talla* |
+| La talla | *neurria* |
 | Quina talla fas servir? | *Zein neurri erabiltzen duzu?* |
 | Em queda bé / malament | *Ondo / gaizki geratzen zait* |
 | Massa gran / petit | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Fixa't en el NOR-NORI-NORK encadenat: *itzuliko didazue* (m'ho tornareu), *itzul
 
 ## Rebaixes i preus (repàs amb gràcia)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Hi ha rebaixes: tot al 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — Hi ha rebaixes: tot al 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Amb el descompte, només 19,95 €.
 >

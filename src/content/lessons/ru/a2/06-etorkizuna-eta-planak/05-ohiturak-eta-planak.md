@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* между причастием и вспомогательным глаголом означает «иметь обыкновение»: joan **ohi** naiz = я обычно хожу. Это ГЛАВНЫЙ маркер привычного действия.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Куда ставится "ohi"?
+  prompt: Куда ставится "ohi" в утвердительном предложении?
   options:
   - В конце предложения
   - Перед основным глаголом
@@ -115,7 +115,7 @@ exercises:
 
 Два замечания:
 
-1. **Позиция фиксирована**: между причастием и вспомогательным глаголом. *Joan ohi naiz* ✓ — никогда не *ohi joan naiz*.
+1. **В утвердительном предложении позиция фиксирована**: между причастием и вспомогательным глаголом. *Joan ohi naiz* ✓ — никогда не *ohi joan naiz*. В отрицательном оно стоит сразу после *ez*: *ez ohi naiz joan* (я обычно не хожу).
 2. Со **вспомогательным глаголом в прошедшем времени** вы получаете значение «раньше, бывало»: *joan ohi nintzen* (раньше я ходил / я, бывало, ходил). Это очень похоже на уже знакомый вам имперфект (*joaten nintzen*) — *ohi* подчёркивает привычку.
 
 > **А без "ohi"?** Настоящее привычное время (*joaten naiz*) уже выражает привычку. *Ohi* — это элегантное усиление, характерное для письменных текстов и экзаменов. Используйте его, когда хотите звучать изысканно: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ exercises:
 
 ## Мини-текст: раньше, сейчас и завтра
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Повторительный диалог (три времени в действии)
 

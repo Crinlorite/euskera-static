@@ -94,13 +94,13 @@ Marca la opción correcta:
 
 > Respuesta: **d) erro-errotik** ("de raíz, profundamente"). *Hain* y *oso* no modifican así al verbo, y *bere garaian* ("en su día") choca con el presente *dago*.
 
-**2.** *Ez ote da hori azken aldian behin eta berriz ___ den arazoa?*
+**2.** *Ez ote da hori azkenaldian behin eta berriz ___ den arazoa?*
 - a) agertuz
 - b) agertzen
 - c) agerturik
 - d) agertuko
 
-> Respuesta: **b) agertzen den arazoa** = "el problema que aparece una y otra vez". Relativo habitual: *agertuko den* es futuro (choca con *azken aldian*) y *agertuz / agerturik* no forman relativo con *den*.
+> Respuesta: **b) agertzen den arazoa** = "el problema que aparece una y otra vez". Relativo habitual: *agertuko den* es futuro (choca con *azkenaldian*) y *agertuz / agerturik* no forman relativo con *den*.
 
 **3.** *Lankideok ___ behar genuke erabaki hori.*
 - a) onartu

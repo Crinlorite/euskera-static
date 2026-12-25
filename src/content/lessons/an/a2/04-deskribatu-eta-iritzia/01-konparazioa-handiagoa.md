@@ -118,9 +118,8 @@ Bels adchectivos no siguen a regla regular y conviene memorizar-los:
 | Aragonés | Basco |
 |---|---|
 | Bueno → millor | *ona → **hobea*** |
-| Malo → pior | *txarra → **okerragoa*** |
+| Malo → pior | *txarra → **okerragoa** / **txarragoa*** |
 | Muito → mas | *asko → **gehiago*** |
-| Poco → menos | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Iste libro ye millor que aquel.
 >
@@ -191,6 +190,6 @@ Memoriza a formula como un bloque:
 
 > **X baino Y-agoa da.**
 
-Y pa os irregulars: **hobea, okerragoa, gehiago, gutxiago**. Con ixo cubres o 95% d'as comparacions de superioridat d'A2.
+Y pa os irregulars: **hobea, okerragoa, gehiago**. Con ixo cubres o 95% d'as comparacions de superioridat d'A2.
 
 > **Nota cultural:** en a fabla cutiana tamién sentirás expresions reforzadas: *askoz handiagoa* (muito mas gran), *pixka bat handiagoa* (un poco mas gran), *dezente handiagoa* (prou mas gran). Son matices que, sin estar estrictament A2, esquitayan toda conversación.

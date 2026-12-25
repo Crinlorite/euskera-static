@@ -118,9 +118,8 @@ Alguns adjetivos não seguem a regra geral e convém memorizá-los:
 | Português | Basco |
 |---|---|
 | Bom → melhor | *ona → **hobea*** |
-| Mau → pior | *txarra → **okerragoa*** |
+| Mau → pior | *txarra → **okerragoa** / **txarragoa*** |
 | Muito → mais | *asko → **gehiago*** |
-| Pouco → menos | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Este livro é melhor que aquele.
 >
@@ -191,6 +190,6 @@ Memorize a fórmula como um bloco:
 
 > **X baino Y-agoa da.**
 
-E para os irregulares: **hobea, okerragoa, gehiago, gutxiago**. Com isso, você cobre 95% das comparações de superioridade do nível A2.
+E para os irregulares: **hobea, okerragoa, gehiago**. Com isso, você cobre 95% das comparações de superioridade do nível A2.
 
 > **Nota cultural:** na fala cotidiana, você também ouvirá expressões reforçadas: *askoz handiagoa* (muito maior), *pixka bat handiagoa* (um pouco maior), *dezente handiagoa* (bastante maior). São nuances que, embora não sejam estritamente do nível A2, aparecem em qualquer conversa.

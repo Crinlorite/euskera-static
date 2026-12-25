@@ -97,7 +97,7 @@ Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: *
 | | trëk | *txandala* |
 | | jaket | *jaka* |
 | | manto | *beroki(a)* |
-| | yérey taw | *euri-jantzia* |
+| | yérey taw | *euritakoa* |
 | Dàll | dàll | *zapatak* |
 | | bot | *botak* |
 | | baske | *zapatilak* |
@@ -197,7 +197,7 @@ Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: *
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

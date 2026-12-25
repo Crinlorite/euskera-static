@@ -166,7 +166,7 @@ Pași tipici și vocabular:
 | De ce îți dorești acest post? | *Zergatik nahi duzu lanpostu hau?* |
 | Ce experiență ai? | *Zer esperientzia daukazu?* |
 | Vorbesc bască, spaniolă și engleză | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Sunt disponibil(ă) din iunie | *Ekainetik aurrera nago eskuragarri* |
+| Sunt disponibil(ă) din iunie | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Ce **salariu** vrei? | *Zer **soldata** nahi duzu?* |
 
 ## Propoziții relative cu -**(e)n**

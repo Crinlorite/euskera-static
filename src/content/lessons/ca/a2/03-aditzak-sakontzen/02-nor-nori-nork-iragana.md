@@ -155,7 +155,7 @@ Alguns verbs quotidians van gairebé sempre en NOR-NORI-NORK:
 
 ## Mini-narració
 
-> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azken aldian Donostian zegoela bizitzen.*
+> *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azkenaldian Donostian zegoela bizitzen.*
 
 ## Barreja amb NOR i NOR-NORK
 

@@ -139,7 +139,7 @@ Ngir kàddu gi mel ni pase bu jeex, euskera dafay jëfandikoo màndarga yu jamon
 | Démb | *Atzo* |
 | Guddig démb | *Bart* |
 | Bërki-démb | *Herenegun* |
-| Ayubés bu weesu | *Joan den astean* / *Aurreko astean* |
+| Ayubés bu weesu | *Joan den astean* |
 | Weer wu weesu | *Joan den hilean* |
 | At mu weesu | *Joan den urtean* / *Iaz* |
 | Am na ñaari at | *Duela bi urte* |

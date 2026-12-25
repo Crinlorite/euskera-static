@@ -139,7 +139,7 @@ To make the sentence sound like a closed past event, Basque uses time markers:
 | Yesterday | *Atzo* |
 | Last night | *Bart* |
 | The day before yesterday | *Herenegun* |
-| Last week | *Joan den astean* / *Aurreko astean* |
+| Last week | *Joan den astean* |
 | Last month | *Joan den hilean* |
 | Last year | *Joan den urtean* / *Iaz* |
 | Two years ago | *Duela bi urte* |

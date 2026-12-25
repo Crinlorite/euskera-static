@@ -166,7 +166,7 @@ Tipikus lépések és szókincs:
 | Miért szeretnéd ezt az állást? | *Zergatik nahi duzu lanpostu hau?* |
 | Milyen tapasztalatod van? | *Zer esperientzia daukazu?* |
 | Beszélek baszkul, spanyolul és angolul | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Júniustól tudok kezdeni | *Ekainetik aurrera nago eskuragarri* |
+| Júniustól tudok kezdeni | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Milyen fizetést szeretnél? | *Zer **soldata** nahi duzu?* |
 
 ## Vonatkozó mellékmondatok -**(e)n** végződéssel

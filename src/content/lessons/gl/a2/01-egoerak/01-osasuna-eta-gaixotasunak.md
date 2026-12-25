@@ -107,7 +107,7 @@ En éuscaro tes varias formas frecuentes:
 - **Min hartu dut.** — Fíxenme dano.
 - **Gaixotu egin naiz.** — Púxenme malo (verbo intransitivo, *naiz*).
 
-> **Nota gramatical:** *gaixorik* leva o sufixo -**rik** (estado), igual que *pozik* (contento), *nekatuta*, *triste*. Lembra: estado = *egon*.
+> **Nota gramatical:** *gaixorik* leva o sufixo -**(r)ik** (estado), igual que *pozik* (contento). *Nekatuta* e *triste* tamén van con *egon*, pero sen ese sufixo. Lembra: estado = *egon*.
 
 ## Síntomas — fórmula universal X **daukat**
 

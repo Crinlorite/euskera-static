@@ -148,7 +148,7 @@ exercises:
 | *zaharra* (قديم) | *zaharr**ena*** |
 | *azkarra* (سريع) | *azkarr**ena*** |
 | *garestia* (غالي) | *garesti**ena*** |
-| *ona* (مزيان) | **onena** / **hoberena** (شاذ) |
+| *ona* (مزيان) | **onena** (شاذ: **hoberena**) |
 | *txarra* (خايب) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — هاد الكتاب هو الأزين.

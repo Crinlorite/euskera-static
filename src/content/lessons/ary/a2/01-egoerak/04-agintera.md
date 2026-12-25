@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "عطيني الما، عافاك = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"عطيني\" (صيغة الأمر NOR-NORI-NORK مع *eman*، موجهة لـ*zu* و لـ*niri*). وحتى partizipioa بوحدو صالح: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* بين partizipioa والفعل المساعد = "تعوّدت": joan **ohi** naiz = عادةً كنمشي. هي العلامة ديال العادة.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: فين كتحط "ohi"؟
+  prompt: فين كتحط "ohi" فالجملة المثبتة؟
   options:
   - فاللخر ديال الجملة
   - قبل الفعل الرئيسي
@@ -115,7 +115,7 @@ exercises:
 
 جوج ملاحظات:
 
-1. **البلاصة ثابتة**: بين partizipioa والمساعد. *Joan ohi naiz* ✓ — عمّرك ما تقول *ohi joan naiz*.
+1. **فالجملة المثبتة، البلاصة ثابتة**: بين partizipioa والمساعد. *Joan ohi naiz* ✓ — عمّرك ما تقول *ohi joan naiz*. وفالنفي كتجي مباشرة من بعد *ez*: *ez ohi naiz joan* (ما كنمشيش فالعادة).
 2. مع **المساعد فالماضي** كتخرج "كنت متعوّد": *joan ohi nintzen* (كنت كنمشي عادةً). قريبة بزاف للماضي المستمر اللي عارف (*joaten nintzen*) — *ohi* كتأكد على العادة.
 
 > **وبلا "ohi"؟** الحاضر ديال العادة (*joaten naiz*) ديجا كيعبّر على العادة. *Ohi* زيادة أنيقة، بزاف فالكتابة وفالامتحان. استعملها ملي بغيتي تبان مزيان: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ exercises:
 
 ## نص صغير: قبل، دابا وغدا
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## حوار ديال المراجعة (الأزمنة التلاتة خدامين)
 

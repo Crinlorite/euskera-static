@@ -148,7 +148,7 @@ Pa "el más..." añades **-en** al axetivu o alverbiu + l'artículu **-a**:
 | *zaharra* (vieyu) | *zaharr**ena*** |
 | *azkarra* (rápidu) | *azkarr**ena*** |
 | *garestia* (caru) | *garesti**ena*** |
-| *ona* (bonu) | **onena** / **hoberena** (irregular) |
+| *ona* (bonu) | **onena** (irregular: **hoberena**) |
 | *txarra* (malu) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Esti llibru ye'l más guapu.

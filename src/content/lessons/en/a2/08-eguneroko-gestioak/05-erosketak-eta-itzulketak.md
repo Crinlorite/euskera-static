@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "to try on" }
     - { eu: "probagela", es: "the fitting room" }
-    - { eu: "neurria / talla", es: "the size" }
+    - { eu: "neurria", es: "the size" }
     - { eu: "ondo geratzen zait", es: "it fits me well" }
     - { eu: "txikiegia", es: "too small" }
     - { eu: "handiegia", es: "too big" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "to return" }
     - { eu: "dirua itzuli", es: "to return the money" }
     - { eu: "tiketa", es: "the receipt" }
-    - { eu: "merkealdiak", es: "the sales" }
+    - { eu: "merkealdia", es: "the sales" }
     - { eu: "deskontua", es: "the discount" }
     - { eu: "beste kolore batean", es: "in another color" }
     - { eu: "akats bat dauka", es: "it has a defect" }
@@ -93,7 +93,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 |---|---|
 | Can I try it on? | *Probatu dezaket?* |
 | The fitting room | *probagela* |
-| The size | *neurria / talla* |
+| The size | *neurria* |
 | What size do you wear? | *Zein neurri erabiltzen duzu?* |
 | It fits me well / badly | *Ondo / gaizki geratzen zait* |
 | Too big / small | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Notice the chained NOR-NORI-NORK: *itzuliko didazue* (you will return it to me),
 
 ## Sales and prices (a snappy review)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — There's a sale: everything is 50% off!
+> ***Merkealdia** dago: dena **% 50ean**!* — There's a sale: everything is 50% off!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — With the discount, it's only €19.95.
 >

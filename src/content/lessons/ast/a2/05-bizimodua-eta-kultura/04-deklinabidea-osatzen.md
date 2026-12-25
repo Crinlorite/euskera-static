@@ -99,9 +99,9 @@ Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta 
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Merqué un regalu pa Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Esti llibru ye pa los estudiantes mozos.
+> *Liburu hau **ikasle gazteentzat** da.* — Esti llibru ye pa los estudiantes mozos.
 
-> **Variante:** esiste tamién la forma **-(r)endako**, sinónima en munchos dialeutos: *Garazirendako, niretzako/niretako*. La estándar ye *-rentzat*.
+> **Variante:** esiste tamién la forma **-(r)endako**, equivalente y igual de correuta: *Garazirendako, niretako*.
 
 ## NORAINO — hasta (llende)
 

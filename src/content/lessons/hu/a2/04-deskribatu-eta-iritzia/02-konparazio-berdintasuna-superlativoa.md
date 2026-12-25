@@ -148,7 +148,7 @@ A "leg…-bb" kifejezéséhez a melléknévhez vagy határozószóhoz **-en** + 
 | *zaharra* (öreg) | *zaharr**ena*** |
 | *azkarra* (gyors) | *azkarr**ena*** |
 | *garestia* (drága) | *garesti**ena*** |
-| *ona* (jó) | **onena** / **hoberena** (rendhagyó) |
+| *ona* (jó) | **onena** (rendhagyó: **hoberena**) |
 | *txarra* (rossz) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Ez a könyv a legszebb.

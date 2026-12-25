@@ -97,7 +97,7 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | | shandall | *txandala* |
 | | jaqueta | *jaka* |
 | | abric | *beroki(a)* |
-| | impermeable | *euri-jantzia* |
+| | impermeable | *euritakoa* |
 | Cauçat | sabates | *zapatak* |
 | | bòtes | *botak* |
 | | sabatilles | *zapatilak* |
@@ -197,7 +197,7 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

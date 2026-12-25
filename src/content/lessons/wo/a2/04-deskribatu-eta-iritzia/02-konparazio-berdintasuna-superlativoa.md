@@ -148,7 +148,7 @@ Ngir "bi gën a…" nga dolli **-en** ci melokaan bi walla abverb bi + artikul *
 | *zaharra* (màgget) | *zaharr**ena*** |
 | *azkarra* (gaaw) | *azkarr**ena*** |
 | *garestia* (seer) | *garesti**ena*** |
-| *ona* (baax) | **onena** / **hoberena** (toppul sàrt bi) |
+| *ona* (baax) | **onena** (toppul sàrt bi: **hoberena**) |
 | *txarra* (bon) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Téere bii mooy bi gën a rafet.

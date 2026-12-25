@@ -134,7 +134,7 @@ Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Eus
 | Marcar un gòl | *gola sartu* |
 | Eth camp | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

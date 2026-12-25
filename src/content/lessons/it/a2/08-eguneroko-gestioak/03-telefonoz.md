@@ -33,8 +33,8 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Posso lasciare un messaggio? = mezu bat ___ dezaket?"
-  answers: ["utz", "utzi"]
-  explanation: "*Mezua utzi* = lasciare un messaggio. Con *dezaket* (posso) dell'*ahalera* che già conosci, il verbo va alla radice: **utz** dezaket (si ammette anche *utzi dezaket*)."
+  answers: ["utz"]
+  explanation: "*Mezua utzi* = lasciare un messaggio. Con *dezaket* (posso) dell'*ahalera* che già conosci, il verbo va alla radice: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Ti chiamerò più tardi = geroago ___ dizut.

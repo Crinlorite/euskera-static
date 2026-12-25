@@ -137,7 +137,7 @@ A trip is enjoyed twice: when you live it and **when you plan it**. This lesson 
 
 > *Dena **prestatuko dut** asteazkenean.* — I'll prepare everything on Wednesday.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — I won't forget anything... I hope!
+> *Ez dut ezer **ahaztuko**… espero dut!* — I won't forget anything... I hope!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Will you take the charger? You forgot it last year. (Bam: past + future in the same sentence, A2 level unlocked.)
 

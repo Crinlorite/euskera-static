@@ -33,8 +33,8 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Czy mogę zostawić wiadomość? = mezu bat ___ dezaket?"
-  answers: ["utz", "utzi"]
-  explanation: "*Mezua utzi* = zostawić wiadomość. Z *dezaket* (mogę) z trybu *ahalera*, który już znasz, czasownik stoi w rdzeniu: **utz** dezaket (dopuszcza się też *utzi dezaket*)."
+  answers: ["utz"]
+  explanation: "*Mezua utzi* = zostawić wiadomość. Z *dezaket* (mogę) z trybu *ahalera*, który już znasz, czasownik stoi w rdzeniu: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Zadzwonię do ciebie później = geroago ___ dizut.

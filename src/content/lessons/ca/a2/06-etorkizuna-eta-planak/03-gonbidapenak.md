@@ -145,7 +145,7 @@ Saber el futur està molt bé, però la vida social demana una cosa més concret
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gràcies, però tinc un altre pla.
 
-> **Nota cultural:** a Euskal Herria el pla social per excel·lència és el ***poteo*** (*potea*): anar de bar en bar prenent *potes* amb la *cuadrilla*. Si et diuen *«Poteoa egingo dugu?»*, ja saps com acceptar: *Primeran!*
+> **Nota cultural:** a Euskal Herria el pla social per excel·lència és el ***poteo*** (*poteoa*): anar de bar en bar prenent *potes* amb la *cuadrilla*. Si et diuen *«Poteoa egingo dugu?»*, ja saps com acceptar: *Primeran!*
 
 ## Diàleg complet
 

@@ -99,9 +99,9 @@ exercises:
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Я купил(а) подарок для Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Эта книга для молодых студентов.
+> *Liburu hau **ikasle gazteentzat** da.* — Эта книга для молодых студентов.
 
-> **Вариант:** также существует форма **-(r)endako**, синонимичная во многих диалектах: *Garazirendako, niretzako/niretako*. Стандартной является *-rentzat*.
+> **Вариант:** также существует форма **-(r)endako**, равнозначная и столь же правильная: *Garazirendako, niretako*.
 
 ## NORAINO — до (предел)
 

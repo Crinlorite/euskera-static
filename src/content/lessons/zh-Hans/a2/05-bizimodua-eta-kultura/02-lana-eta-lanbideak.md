@@ -166,7 +166,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 | 你为什么想得到这个职位？ | *Zergatik nahi duzu lanpostu hau?* |
 | 你有什么经验？ | *Zer esperientzia daukazu?* |
 | 我会说巴斯克语、西班牙语和英语 | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| 我从六月起可以入职 | *Ekainetik aurrera nago eskuragarri* |
+| 我从六月起可以入职 | *Ekainetik aurrera lanean hasteko moduan nago* |
 | 你的期望薪资是多少？ | *Zer **soldata** nahi duzu?* |
 
 ## 使用 -**(e)n** 的关系从句

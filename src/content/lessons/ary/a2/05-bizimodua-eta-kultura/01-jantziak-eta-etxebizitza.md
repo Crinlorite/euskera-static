@@ -97,7 +97,7 @@ exercises:
 | | سورفيت | *txandala* |
 | | جاكيطة | *jaka* |
 | | كبوط | *beroki(a)* |
-| | كبوط ديال الشتا | *euri-jantzia* |
+| | كبوط ديال الشتا | *euritakoa* |
 | الصبابط | صباط | *zapatak* |
 | | بوط | *botak* |
 | | سبرديلة | *zapatilak* |
@@ -197,7 +197,7 @@ exercises:
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

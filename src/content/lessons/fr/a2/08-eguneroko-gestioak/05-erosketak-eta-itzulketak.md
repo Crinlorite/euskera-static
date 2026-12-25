@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "essayer" }
     - { eu: "probagela", es: "la cabine d'essayage" }
-    - { eu: "neurria / talla", es: "la taille" }
+    - { eu: "neurria", es: "la taille" }
     - { eu: "ondo geratzen zait", es: "ça me va bien" }
     - { eu: "txikiegia", es: "trop petit" }
     - { eu: "handiegia", es: "trop grand" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "retourner" }
     - { eu: "dirua itzuli", es: "rembourser" }
     - { eu: "tiketa", es: "le ticket de caisse" }
-    - { eu: "merkealdiak", es: "les soldes" }
+    - { eu: "merkealdia", es: "les soldes" }
     - { eu: "deskontua", es: "la réduction" }
     - { eu: "beste kolore batean", es: "dans une autre couleur" }
     - { eu: "akats bat dauka", es: "il a un défaut" }
@@ -93,7 +93,7 @@ Tu savais déjà faire des achats depuis le A1. Cette leçon, c'est le **niveau 
 |---|---|
 | Puis-je l'essayer ? | *Probatu dezaket?* |
 | La cabine d'essayage | *probagela* |
-| La taille | *neurria / talla* |
+| La taille | *neurria* |
 | Quelle taille faites-vous ? | *Zein neurri erabiltzen duzu?* |
 | Ça me va bien / mal | *Ondo / gaizki geratzen zait* |
 | Trop grand / petit | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Remarquez le NOR-NORI-NORK enchaîné : *itzuliko didazue* (vous me le rembourse
 
 ## Soldes et prix (révision avec du peps)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Ce sont les soldes : tout à 50 % !
+> ***Merkealdia** dago: dena **% 50ean**!* — Ce sont les soldes : tout à 50 % !
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Avec la réduction, seulement 19,95 €.
 >

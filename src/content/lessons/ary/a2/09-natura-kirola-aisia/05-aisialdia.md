@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = تسالا / تقاضى: sarrerak agortu dira = التيكيات تقاضاو. الدراما ديال أي فان.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" معناها بلي نهار الثلاثاء…'
+  prompt: '"Museoa doan da astearteetan" معناها بلي نهار الثلاثاء…'
   options:
   - المتحف كيسد
   - المتحف كيحل فالعشية
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — شريت التيكيات ديال الكونسير — اللخرين! كانو غادي يتقاضاو.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — المتحف فابور نهار الأربعاء فالعشية.
+> *Museoa **doan da** asteazken arratsaldeetan.* — المتحف فابور نهار الأربعاء فالعشية.
 >
 > ***Zer ordutan hasten da** emanaldia?* — فوقاش كيبدا العرض؟
 

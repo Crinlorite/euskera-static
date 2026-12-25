@@ -134,7 +134,7 @@ exercises:
 | ゴールを決める | *gola sartu* |
 | フィールド、競技場 | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?* — 昨日の試合見た？スコアはどうだった？
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?* — 昨日の試合見た？スコアはどうだった？
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.* — 2対1で勝ったよ！最後の1分でゴールを決めたんだ。
 >

@@ -137,7 +137,7 @@ Un viatge se gaudís dues viatges: en tot viuer-lo e **en tot planificar-lo**. A
 
 > *Dena **prestatuko dut** asteazkenean.* — Ac prepararè tot eth dimèrcles.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Non desbrembarè arren… espèri!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Non desbrembarè arren… espèri!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Agarraràs eth cargador? Er an passat ac desbrembères. (Zas: passat + futur ena madeisha frasa, nivèu A2 desbloquejat.)
 

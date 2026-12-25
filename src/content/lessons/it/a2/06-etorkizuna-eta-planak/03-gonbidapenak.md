@@ -145,7 +145,7 @@ Conoscere il futuro è fantastico, ma la vita sociale richiede qualcosa di più 
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Grazie, ma ho un altro programma.
 
-> **Nota culturale:** nei Paesi Baschi l'attività sociale per eccellenza è il ***poteo*** (*potea*): andare di bar in bar a bere dei *potes* con la compagnia. Se ti dicono *«Poteoa egingo dugu?»*, sai già come accettare: *Primeran!*
+> **Nota culturale:** nei Paesi Baschi l'attività sociale per eccellenza è il ***poteo*** (*poteoa*): andare di bar in bar a bere dei *potes* con la compagnia. Se ti dicono *«Poteoa egingo dugu?»*, sai già come accettare: *Primeran!*
 
 ## Dialogo completo
 

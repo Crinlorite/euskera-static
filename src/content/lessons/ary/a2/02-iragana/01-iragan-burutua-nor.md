@@ -139,7 +139,7 @@ exercises:
 | البارح | *Atzo* |
 | البارح فالليل | *Bart* |
 | ولبارح | *Herenegun* |
-| السيمانة اللي فاتت | *Joan den astean* / *Aurreko astean* |
+| السيمانة اللي فاتت | *Joan den astean* |
 | الشهر اللي فات | *Joan den hilean* |
 | العام اللي فات | *Joan den urtean* / *Iaz* |
 | هادي عامين | *Duela bi urte* |

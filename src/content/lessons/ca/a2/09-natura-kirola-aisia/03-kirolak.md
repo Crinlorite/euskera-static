@@ -134,7 +134,7 @@ Segona parada de la unitat: **l'esport** — el de fer i el de veure. I a Euskal
 | Marcar un gol | *gola sartu* |
 | El camp | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

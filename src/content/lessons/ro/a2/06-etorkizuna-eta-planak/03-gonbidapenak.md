@@ -145,7 +145,7 @@ Să știi viitorul este foarte bine, dar viața socială cere ceva mai concret: 
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Mulțumesc, dar am alt plan.
 
-> **Notă culturală:** în Țara Bascilor, planul social prin excelență este ***poteo*** (*potea*): a merge din bar în bar bând *potes* cu gașca. Dacă ți se spune *«Poteoa egingo dugu?»*, știi deja cum să accepți: *Primeran!*
+> **Notă culturală:** în Țara Bascilor, planul social prin excelență este ***poteo*** (*poteoa*): a merge din bar în bar bând *potes* cu gașca. Dacă ți se spune *«Poteoa egingo dugu?»*, știi deja cum să accepți: *Primeran!*
 
 ## Dialog complet
 

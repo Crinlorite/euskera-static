@@ -99,9 +99,9 @@ Această lecție integratoare recapitulează **patru declinări noi** pe care A2
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Am cumpărat un cadou pentru Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Această carte este pentru tinerii studenți.
+> *Liburu hau **ikasle gazteentzat** da.* — Această carte este pentru tinerii studenți.
 
-> **Variantă:** există și forma **-(r)endako**, sinonimă în multe dialecte: *Garazirendako, niretzako/niretako*. Forma standard este *-rentzat*.
+> **Variantă:** există și forma **-(r)endako**, echivalentă și la fel de corectă: *Garazirendako, niretako*.
 
 ## NORAINO — până la (limită)
 

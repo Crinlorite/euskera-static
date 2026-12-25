@@ -99,9 +99,9 @@ exercises:
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Garazi를 위해 선물을 샀어.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — 이 책은 젊은 학생들을 위한 것입니다.
+> *Liburu hau **ikasle gazteentzat** da.* — 이 책은 젊은 학생들을 위한 것입니다.
 
-> **변형:** 많은 방언에서 동의어로 쓰이는 **-(r)endako** 형태도 있습니다: *Garazirendako, niretzako/niretako*. 표준형은 *-rentzat*입니다.
+> **변형:** **-(r)endako** 형태도 있으며, 뜻이 같고 똑같이 올바른 형태입니다: *Garazirendako, niretako*.
 
 ## NORAINO — ~까지 (한계)
 

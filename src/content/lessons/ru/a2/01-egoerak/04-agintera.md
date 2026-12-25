@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Дай мне воду, пожалуйста = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = «дай мне» (форма повелительного наклонения NOR-NORI-NORK от глагола *eman*, обращённая к *zu* и ко мне, *niri*). Подходит и одно причастие: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

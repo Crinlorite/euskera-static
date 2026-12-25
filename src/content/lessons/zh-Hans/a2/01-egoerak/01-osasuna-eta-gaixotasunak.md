@@ -108,7 +108,7 @@ A2为你打开了谈论身体感受的大门：什么时候生病，哪里疼痛
 - **Min hartu dut.** — 我受伤了。
 - **Gaixotu egin naiz.** — 我病倒了（不及物动词，使用 *naiz*）。
 
-> **语法提示：** *gaixorik* 带有后缀 -**rik**（表示状态），与 *pozik*（高兴）、*nekatuta*、*triste* 类似。记住：状态 = *egon*。
+> **语法提示：** *gaixorik* 带有后缀 -**(r)ik**（表示状态），与 *pozik*（高兴）类似。*nekatuta* 和 *triste* 也与 *egon* 连用，但不带这个后缀。记住：状态 = *egon*。
 
 ## 症状 — 万能公式 X **daukat**
 

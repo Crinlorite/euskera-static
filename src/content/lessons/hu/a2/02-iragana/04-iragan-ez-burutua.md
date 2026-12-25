@@ -186,4 +186,4 @@ Ezek az időhatározók a folyamatos múlt / szokás felé terelik a mondatot:
 2. **Ne akarj mindenhova *ari*-t tenni**: baszkul a folyamatos múlt a leíró múlt használatainak jó részét lefedi, *ari* hozzáadása nélkül.
 3. **A segédige ugyanaz**, mint a particípiumnál (*nintzen, nuen*); csak a főige alakja változik.
 
-> **Gyakorlati összefoglaló:** ha a mondat arra felel, "mi történt?" → *particípium + segédige* (burutua). Ha arra, "mit szoktál csinálni?" vagy "milyen volt?" → *-tzen + múlt idejű segédige* (ez-burutua). Ha arra, "mit csináltál éppen abban a pillanatban?" → *-tzen ari + az izan múlt ideje* (puntukaria).
+> **Gyakorlati összefoglaló:** ha a mondat arra felel, "mi történt?" → *particípium + segédige* (burutua). Ha arra, "mit szoktál csinálni?" vagy "milyen volt?" → *-tzen + múlt idejű segédige* (ez-burutua). Ha arra, "mit csináltál éppen abban a pillanatban?" → *-tzen ari + az izan múlt ideje* (progresiboa).

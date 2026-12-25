@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = to sell out/run out: sarrerak agortu dira = tickets sold out. Every fan''s drama.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" means that on Tuesdays…'
+  prompt: '"Museoa doan da astearteetan" means that on Tuesdays…'
   options:
   - The museum is closed
   - The museum opens in the afternoon
@@ -118,7 +118,7 @@ End of the unit: **urban leisure** — concerts, theater, museums and fairs. Eve
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — I've bought the tickets for the concert — the last ones! They were almost sold out.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — The museum is free on Wednesday afternoons.
+> *Museoa **doan da** asteazken arratsaldeetan.* — The museum is free on Wednesday afternoons.
 >
 > ***Zer ordutan hasten da** emanaldia?* — What time does the show start?
 

@@ -108,7 +108,7 @@ En basc as diuèrses formes frequentes:
 - **Min hartu dut.** — M'èi hèit mau.
 - **Gaixotu egin naiz.** — M'èi metut malaut (vèrb intransitiu, *naiz*).
 
-> **Nòta gramaticau:** *gaixorik* pòrte eth sufix -**rik** (estat), coma *pozik* (content), *nekatuta*, *triste*. Recòrda: estat = *egon*.
+> **Nòta gramaticau:** *gaixorik* pòrte eth sufix -**(r)ik** (estat), coma *pozik* (content). *Nekatuta* e *triste* tanben van damb *egon*, mès sense aqueth sufix. Recòrda: estat = *egon*.
 
 ## Simptòmes — formula universau X **daukat**
 

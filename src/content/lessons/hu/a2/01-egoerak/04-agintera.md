@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Add nekem a vizet, kérlek = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"add nekem\" (az *eman* NOR-NORI-NORK felszólító alakja, *zu*-nak és *niri*-nek szólva). Elég maga a particípium is: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

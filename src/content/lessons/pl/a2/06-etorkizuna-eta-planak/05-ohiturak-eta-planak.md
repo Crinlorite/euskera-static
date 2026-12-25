@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* między imiesłowem a czasownikiem posiłkowym = mieć w zwyczaju: joan **ohi** naiz = zwykle chodzę. To JEST wyznacznik nawyku.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Gdzie umieszcza się "ohi"?
+  prompt: Gdzie umieszcza się "ohi" w zdaniu twierdzącym?
   options:
   - Na końcu zdania
   - Przed głównym czasownikiem
@@ -115,7 +115,7 @@ Ostatnia lekcja w tym rozdziale — i zamknięcie ogromnego etapu: z przyszłoś
 
 Dwie uwagi:
 
-1. **Pozycja jest stała**: między imiesłowem a czasownikiem posiłkowym. *Joan ohi naiz* ✓ — nigdy *ohi joan naiz*.
+1. **W zdaniu twierdzącym pozycja jest stała**: między imiesłowem a czasownikiem posiłkowym. *Joan ohi naiz* ✓ — nigdy *ohi joan naiz*. W przeczącym stoi zaraz po *ez*: *ez ohi naiz joan* (zwykle nie chodzę).
 2. Z **czasownikiem posiłkowym w czasie przeszłym** otrzymujesz "miałem w zwyczaju": *joan ohi nintzen* (miałem w zwyczaju chodzić/jeździć). To bliski kuzyn czasu przeszłego niedokonanego, który już znasz (*joaten nintzen*) — *ohi* podkreśla zwyczaj.
 
 > **A co bez "ohi"?** Czas teraźniejszy habitualny (*joaten naiz*) już wyraża nawyk. *Ohi* to eleganckie wzmocnienie, bardzo typowe dla tekstów pisanych i egzaminów. Użyj go, gdy chcesz zabrzmieć elokwentnie: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Sześć pól. Jeden czasownik. **Wszystkie twoje.**
 
 ## Minitekst: kiedyś, teraz i jutro
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Dialog powtórkowy (trzy czasy w akcji)
 

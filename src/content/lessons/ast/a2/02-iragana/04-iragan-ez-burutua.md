@@ -186,4 +186,4 @@ Estos marcadores emburrien la frase escontra l'imperfeutu/vezu:
 2. **Nun traduzas lliteralmente "taba siendo"**: n'eusquera l'imperfeutu cubre bona parte de los usos del pasáu descriptivu, ensin necesidá d'añader *ari*.
 3. **L'auxiliar ye'l mesmu** que col participiu (*nintzen, nuen*); lo único que camuda ye la forma del verbu principal.
 
-> **Resume práuticu:** si la frase respuende a "¿qué pasó?" → *participiu + auxiliar* (burutua). Si respuende a "¿qué facíes davezu?" o "¿cómo yera?" → *-tzen + auxiliar pasáu* (ez-burutua). Si respuende a "¿qué tabes faciendo nesi momentu?" → *-tzen ari + izan pasáu* (puntukaria).
+> **Resume práuticu:** si la frase respuende a "¿qué pasó?" → *participiu + auxiliar* (burutua). Si respuende a "¿qué facíes davezu?" o "¿cómo yera?" → *-tzen + auxiliar pasáu* (ez-burutua). Si respuende a "¿qué tabes faciendo nesi momentu?" → *-tzen ari + izan pasáu* (progresiboa).

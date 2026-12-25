@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "примерять" }
     - { eu: "probagela", es: "примерочная" }
-    - { eu: "neurria / talla", es: "размер" }
+    - { eu: "neurria", es: "размер" }
     - { eu: "ondo geratzen zait", es: "мне хорошо сидит" }
     - { eu: "txikiegia", es: "слишком маленький" }
     - { eu: "handiegia", es: "слишком большой" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "вернуть" }
     - { eu: "dirua itzuli", es: "вернуть деньги" }
     - { eu: "tiketa", es: "чек" }
-    - { eu: "merkealdiak", es: "распродажа" }
+    - { eu: "merkealdia", es: "распродажа" }
     - { eu: "deskontua", es: "скидка" }
     - { eu: "beste kolore batean", es: "в другом цвете" }
     - { eu: "akats bat dauka", es: "с дефектом" }
@@ -93,7 +93,7 @@ exercises:
 |---|---|
 | Можно примерить? | *Probatu dezaket?* |
 | Примерочная | *probagela* |
-| Размер | *neurria / talla* |
+| Размер | *neurria* |
 | Какой у вас размер? | *Zein neurri erabiltzen duzu?* |
 | Мне хорошо / плохо сидит | *Ondo / gaizki geratzen zait* |
 | Слишком большой / маленький | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ exercises:
 
 ## Скидки и цены (весёлое повторение)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Распродажа: всё со скидкой 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — Распродажа: всё со скидкой 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Со скидкой, всего 19,95 €.
 >

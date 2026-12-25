@@ -137,7 +137,7 @@ exercises:
 
 > *Dena **prestatuko dut** asteazkenean.* — 我周三会把所有东西都准备好。
 >
-> *Ez dut ezer **ahaztuko**… espero!* — 我什么都不会忘……希望如此！
+> *Ez dut ezer **ahaztuko**… espero dut!* — 我什么都不会忘……希望如此！
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — 你会带充电器吗？去年你忘了。（叮：过去时+将来时在同一个句子里，A2水平已解锁。）
 

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = تنفد: sarrerak agortu dira = نفدت التذاكر. مأساة كل معجب.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" تعني أن أيام الثلاثاء…'
+  prompt: '"Museoa doan da astearteetan" تعني أن أيام الثلاثاء…'
   options:
   - المتحف يغلق
   - المتحف يفتح بعد الظهر
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — لقد اشتريت تذاكر الحفل — إنها الأخيرة! كادت أن تنفد.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — المتحف مجاني بعد ظهر كل أربعاء.
+> *Museoa **doan da** asteazken arratsaldeetan.* — المتحف مجاني بعد ظهر كل أربعاء.
 >
 > ***Zer ordutan hasten da** emanaldia?* — في أي ساعة يبدأ العرض؟
 

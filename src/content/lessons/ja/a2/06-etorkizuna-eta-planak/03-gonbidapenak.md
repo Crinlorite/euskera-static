@@ -145,7 +145,7 @@ exercises:
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — ありがとう、でも別の予定があります。
 
-> **文化メモ：**バスク地方で最も代表的な社交の場は ***poteo*** (*potea*) です。これは仲間（*cuadrilla*）とバルをはしごして *potes*（一杯）を飲むことです。もし *«Poteoa egingo dugu?»* と言われたら、もうどう承諾すればいいか分かりますね：*Primeran!*
+> **文化メモ：**バスク地方で最も代表的な社交の場は ***poteo*** (*poteoa*) です。これは仲間（*cuadrilla*）とバルをはしごして *potes*（一杯）を飲むことです。もし *«Poteoa egingo dugu?»* と言われたら、もうどう承諾すればいいか分かりますね：*Primeran!*
 
 ## 会話の全文
 

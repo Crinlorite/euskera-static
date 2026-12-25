@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "a proba" }
     - { eu: "probagela", es: "cabina de probă" }
-    - { eu: "neurria / talla", es: "mărimea" }
+    - { eu: "neurria", es: "mărimea" }
     - { eu: "ondo geratzen zait", es: "îmi stă bine" }
     - { eu: "txikiegia", es: "prea mic" }
     - { eu: "handiegia", es: "prea mare" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "a returna" }
     - { eu: "dirua itzuli", es: "a returna banii" }
     - { eu: "tiketa", es: "bonul" }
-    - { eu: "merkealdiak", es: "reducerile" }
+    - { eu: "merkealdia", es: "reducerile" }
     - { eu: "deskontua", es: "reducerea" }
     - { eu: "beste kolore batean", es: "pe altă culoare" }
     - { eu: "akats bat dauka", es: "are un defect" }
@@ -93,7 +93,7 @@ exercises:
 |---|---|
 | Pot să probez? | *Probatu dezaket?* |
 | Cabina de probă | *probagela* |
-| Mărimea | *neurria / talla* |
+| Mărimea | *neurria* |
 | Ce mărime porți? | *Zein neurri erabiltzen duzu?* |
 | Îmi stă bine / rău | *Ondo / gaizki geratzen zait* |
 | Prea mare / mic | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Fii atent la înlănțuirea NOR-NORI-NORK: *itzuliko didazue* (mi-l veți return
 
 ## Reduceri și prețuri (recapitulare cu haz)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Sunt reduceri: totul la 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — Sunt reduceri: totul la 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Cu reducerea, doar 19,95 €.
 >

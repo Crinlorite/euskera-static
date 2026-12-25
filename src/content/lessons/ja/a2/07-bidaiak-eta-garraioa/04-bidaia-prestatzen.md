@@ -137,7 +137,7 @@ exercises:
 
 > *Dena **prestatuko dut** asteazkenean.* — 水曜日に全部準備します。
 >
-> *Ez dut ezer **ahaztuko**… espero!* — 何も忘れません…ように！
+> *Ez dut ezer **ahaztuko**… espero dut!* — 何も忘れません…ように！
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — 充電器は持っていきますか？去年は忘れましたよ。（ズバリ：同じ文に過去形と未来形。A2レベル達成です。）
 

@@ -23,7 +23,7 @@ exercises:
     explanation: '"Ondotxo" (-txo, diminutivo expresivo) significa "bastante bien" / "demasiado bien" con matiz irónico. Encaja con el contexto crítico del enunciado. *Ondo* sería neutro, *ondoegi* significa "demasiado bien" pero es menos natural aquí.'
   - id: ex-eg-at2-mc3
     type: multiple-choice
-    prompt: 'Aukeratu egokiena: "Esan beharra dago azken aldian asko ___ dutela matrikulazio-kopuruek".'
+    prompt: 'Aukeratu egokiena: "Esan beharra dago azkenaldian asko ___ dutela matrikulazio-kopuruek".'
     options: [igo, igon, gora egin, igo egin]
     answer: 2
     explanation: '*Gora egin* es du ad. y concuerda con "dutela ... kopuruek"; además es el giro propio del registro formal escrito. *Igo* intransitivo pediría "igo direla ... kopuruak"; *igon* es variante dialectal no batua; *igo egin* tampoco encaja con ese auxiliar.'

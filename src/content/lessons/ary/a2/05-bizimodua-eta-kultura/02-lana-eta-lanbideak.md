@@ -166,7 +166,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | علاش بغيتي هاد المنصب؟ | *Zergatik nahi duzu lanpostu hau?* |
 | شنو هي التجربة ديالك؟ | *Zer esperientzia daukazu?* |
 | كنهضر الباسكية، الإسبانية والنكليزية | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| واجد من يونيو | *Ekainetik aurrera nago eskuragarri* |
+| واجد من يونيو | *Ekainetik aurrera lanean hasteko moduan nago* |
 | شحال بغيتي فالخلصة؟ | *Zer **soldata** nahi duzu?* |
 
 ## جمل الصلة بـ -**(e)n**

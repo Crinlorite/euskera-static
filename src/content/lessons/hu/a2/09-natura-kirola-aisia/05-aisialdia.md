@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = elfogyni: sarrerak agortu dira = elfogytak a jegyek. Minden rajongó drámája.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: A "Museoa doan da asteartetan" azt jelenti, hogy keddenként…
+  prompt: A "Museoa doan da astearteetan" azt jelenti, hogy keddenként…
   options:
   - Zárva van a múzeum
   - Délután nyit a múzeum
@@ -118,7 +118,7 @@ Az egység lezárása: **a városi szabadidő** — koncertek, színház, múzeu
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Megvettem a jegyeket a koncertre — az utolsókat! Majdnem elfogytak.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — A múzeum szerda délutánonként ingyenes.
+> *Museoa **doan da** asteazken arratsaldeetan.* — A múzeum szerda délutánonként ingyenes.
 >
 > ***Zer ordutan hasten da** emanaldia?* — Hány órakor kezdődik az előadás?
 

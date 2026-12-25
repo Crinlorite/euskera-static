@@ -99,9 +99,9 @@ Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu b
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Jënd naa kadóo ngir Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Téere bii ngir ndongo yu ndaw la.
+> *Liburu hau **ikasle gazteentzat** da.* — Téere bii ngir ndongo yu ndaw la.
 
-> **Beneen anam:** am na itam **-(r)endako**, maanaa bu benn la ci làkk yu gox yu bare: *Garazirendako, niretzako/niretako*. Bi ñu jàppe estàndar mooy *-rentzat*.
+> **Beneen anam:** am na itam **-(r)endako**, ñoo yem maanaa te ñoo yem njub: *Garazirendako, niretako*.
 
 ## NORAINO — ba (àpp)
 

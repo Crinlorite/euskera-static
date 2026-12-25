@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "试穿" }
     - { eu: "probagela", es: "试衣间" }
-    - { eu: "neurria / talla", es: "尺码" }
+    - { eu: "neurria", es: "尺码" }
     - { eu: "ondo geratzen zait", es: "我穿着合身" }
     - { eu: "txikiegia", es: "太小" }
     - { eu: "handiegia", es: "太大" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "退货" }
     - { eu: "dirua itzuli", es: "退款" }
     - { eu: "tiketa", es: "小票" }
-    - { eu: "merkealdiak", es: "折扣季" }
+    - { eu: "merkealdia", es: "折扣季" }
     - { eu: "deskontua", es: "折扣" }
     - { eu: "beste kolore batean", es: "其他颜色的" }
     - { eu: "akats bat dauka", es: "有瑕疵" }
@@ -93,7 +93,7 @@ exercises:
 |---|---|
 | 我可以试穿一下吗？ | *Probatu dezaket?* |
 | 试衣间 | *probagela* |
-| 尺码 | *neurria / talla* |
+| 尺码 | *neurria* |
 | 你穿什么尺码？ | *Zein neurri erabiltzen duzu?* |
 | 我穿着合适 / 不合适 | *Ondo / gaizki geratzen zait* |
 | 太大 / 太小 | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ exercises:
 
 ## 折扣与价格（趣味复习）
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — 正在打折：所有商品5折！
+> ***Merkealdia** dago: dena **% 50ean**!* — 正在打折：所有商品5折！
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — 折后仅需19.95欧元。
 >

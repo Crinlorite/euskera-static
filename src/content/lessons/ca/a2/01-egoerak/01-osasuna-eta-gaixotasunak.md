@@ -108,7 +108,7 @@ En basc tens diverses formes freqüents:
 - **Min hartu dut.** — M'he fet mal.
 - **Gaixotu egin naiz.** — M'he posat malalt (verb intransitiu, *naiz*).
 
-> **Nota gramatical:** *gaixorik* porta el sufix -**rik** (estat), igual que *pozik* (content), *nekatuta*, *triste*. Recorda: estat = *egon*.
+> **Nota gramatical:** *gaixorik* porta el sufix -**(r)ik** (estat), igual que *pozik* (content). *Nekatuta* i *triste* també van amb *egon*, però sense aquest sufix. Recorda: estat = *egon*.
 
 ## Símptomes — fórmula universal X **daukat**
 

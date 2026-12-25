@@ -107,7 +107,7 @@ A2 레벨에서는 자신의 신체 상태에 대해 이야기하는 법을 배�
 - **Min hartu dut.** — 다쳤습니다.
 - **Gaixotu egin naiz.** — 아프게 되었습니다 (자동사, *naiz*).
 
-> **문법 노트:** *gaixorik*은 *pozik*(기쁜), *nekatuta*, *triste*와 마찬가지로 상태를 나타내는 접미사 -**rik**을 사용합니다. 기억하세요: 상태 = *egon*.
+> **문법 노트:** *gaixorik*은 *pozik*(기쁜)과 마찬가지로 상태를 나타내는 접미사 -**(r)ik**을 사용합니다. *nekatuta*와 *triste*도 *egon*과 함께 쓰지만 이 접미사는 붙지 않습니다. 기억하세요: 상태 = *egon*.
 
 ## 증상 — 만능 공식 X **daukat**
 

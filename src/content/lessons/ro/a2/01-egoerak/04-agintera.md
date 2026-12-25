@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Dă-mi apa, te rog = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = „dă-mi” (formă a imperativului NOR-NORI-NORK cu *eman*, adresată lui *zu* și referitoare la *niri*). Merge și participiul singur: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

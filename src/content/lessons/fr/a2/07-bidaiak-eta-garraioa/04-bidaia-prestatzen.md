@@ -137,7 +137,7 @@ On profite deux fois d'un voyage : en le vivant et **en le planifiant**. Cette l
 
 > *Dena **prestatuko dut** asteazkenean.* — Je préparerai tout mercredi.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Je n'oublierai rien... j'espère !
+> *Ez dut ezer **ahaztuko**… espero dut!* — Je n'oublierai rien... j'espère !
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Tu prendras le chargeur ? L'année dernière, tu l'as oublié. (Et hop : passé + futur dans la même phrase, niveau A2 débloqué.)
 

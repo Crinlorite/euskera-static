@@ -166,7 +166,7 @@ Pasos tipicos y vocabulario:
 | Por qué quiers este puesto? | *Zergatik nahi duzu lanpostu hau?* |
 | Qué experiencia tiens? | *Zer esperientzia daukazu?* |
 | Charro basco, castellano y anglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Soi disponible dende chunio | *Ekainetik aurrera nago eskuragarri* |
+| Soi disponible dende chunio | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Qué **sueldo** quiers? | *Zer **soldata** nahi duzu?* |
 
 ## Oracions de relativo con -**(e)n**

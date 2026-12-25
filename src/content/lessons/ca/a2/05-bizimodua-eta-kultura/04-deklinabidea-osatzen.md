@@ -99,9 +99,9 @@ Aquesta lliçó integradora repassa **quatre declinacions noves** que l'A2 afege
 >
 > *Opari bat erosi dut **Garazirentzat**.* — He comprat un regal per a la Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Aquest llibre és per als estudiants joves.
+> *Liburu hau **ikasle gazteentzat** da.* — Aquest llibre és per als estudiants joves.
 
-> **Variant:** també existeix la forma **-(r)endako**, sinònima en molts dialectes: *Garazirendako, niretzako/niretako*. L'estàndard és *-rentzat*.
+> **Variant:** també existeix la forma **-(r)endako**, equivalent i igual de correcta: *Garazirendako, niretako*.
 
 ## NORAINO — fins a (límit)
 

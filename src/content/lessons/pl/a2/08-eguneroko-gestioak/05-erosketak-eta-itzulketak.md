@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "przymierzać" }
     - { eu: "probagela", es: "przymierzalnia" }
-    - { eu: "neurria / talla", es: "rozmiar" }
+    - { eu: "neurria", es: "rozmiar" }
     - { eu: "ondo geratzen zait", es: "dobrze leży / pasuje" }
     - { eu: "txikiegia", es: "zbyt mały" }
     - { eu: "handiegia", es: "zbyt duży" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "zwrócić" }
     - { eu: "dirua itzuli", es: "zwrócić pieniądze" }
     - { eu: "tiketa", es: "paragon" }
-    - { eu: "merkealdiak", es: "wyprzedaże" }
+    - { eu: "merkealdia", es: "wyprzedaże" }
     - { eu: "deskontua", es: "rabat" }
     - { eu: "beste kolore batean", es: "w innym kolorze" }
     - { eu: "akats bat dauka", es: "ma wadę" }
@@ -93,7 +93,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 |---|---|
 | Czy mogę to przymierzyć? | *Probatu dezaket?* |
 | Przymierzalnia | *probagela* |
-| Rozmiar | *neurria / talla* |
+| Rozmiar | *neurria* |
 | Jaki nosisz rozmiar? | *Zein neurri erabiltzen duzu?* |
 | Leży na mnie dobrze / źle | *Ondo / gaizki geratzen zait* |
 | Zbyt duży / mały | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Zwróć uwagę na połączony NOR-NORI-NORK: *itzuliko didazue* (zwrócicie mi t
 
 ## Wyprzedaże i ceny (powtórka z jajem)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Są wyprzedaże: wszystko -50%!
+> ***Merkealdia** dago: dena **% 50ean**!* — Są wyprzedaże: wszystko -50%!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Z rabatem, tylko 19,95 €.
 >

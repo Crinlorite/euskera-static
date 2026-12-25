@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Dáme a auga, por favor = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"dáme\" (forma do imperativo NOR-NORI-NORK con *eman*, dirixido a *zu* e a *niri*). Tamén vale o participio só: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

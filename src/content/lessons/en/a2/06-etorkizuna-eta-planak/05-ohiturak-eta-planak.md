@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* between the participle and the auxiliary = to usually do: joan **ohi** naiz = I usually go. It''s THE habit marker.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Where is "ohi" placed?
+  prompt: Where is "ohi" placed in an affirmative sentence?
   options:
   - At the end of the sentence
   - Before the main verb
@@ -115,7 +115,7 @@ Last lesson of the unit — and the end of a huge cycle: with the future tense i
 
 Two notes:
 
-1. **The position is fixed**: between the participle and the auxiliary. *Joan ohi naiz* ✓ — never *ohi joan naiz*.
+1. **In affirmative sentences, the position is fixed**: between the participle and the auxiliary. *Joan ohi naiz* ✓ — never *ohi joan naiz*. In negative sentences it goes right after *ez*: *ez ohi naiz joan* (I don't usually go).
 2. With the **auxiliary in the past tense**, you get "used to": *joan ohi nintzen* (I used to go). It's a close cousin of the imperfect you already know (*joaten nintzen*) — *ohi* emphasizes the habit.
 
 > **And without "ohi"?** The habitual present (*joaten naiz*) already expresses a habit. *Ohi* is an elegant reinforcement, common in written texts and exams. Use it when you want to sound polished: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Six boxes. One single verb. **All yours.**
 
 ## Mini-text: before, now, and tomorrow
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Review dialogue (the three tenses in action)
 

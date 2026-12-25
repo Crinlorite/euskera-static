@@ -166,7 +166,7 @@ Typical steps and vocabulary:
 | Why do you want this position? | *Zergatik nahi duzu lanpostu hau?* |
 | What experience do you have? | *Zer esperientzia daukazu?* |
 | I speak Basque, Spanish, and English | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| I'm available from June onwards | *Ekainetik aurrera nago eskuragarri* |
+| I'm available from June onwards | *Ekainetik aurrera lanean hasteko moduan nago* |
 | What salary do you want? | *Zer **soldata** nahi duzu?* |
 
 ## Relative clauses with -**(e)n**

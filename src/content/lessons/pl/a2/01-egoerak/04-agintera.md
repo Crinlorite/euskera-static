@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Daj mi wodę, proszę = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = „daj mi” (forma trybu rozkazującego NOR-NORI-NORK z czasownikiem *eman*, skierowana do *zu* (ty) i odnosząca się do *niri* (mi)). Pasuje też sam imiesłów: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

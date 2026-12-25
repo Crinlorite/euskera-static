@@ -139,7 +139,7 @@ Pentru ca propoziția să sune a trecut încheiat, limba bască folosește marca
 | Ieri | *Atzo* |
 | Aseară | *Bart* |
 | Alaltăieri | *Herenegun* |
-| Săptămâna trecută | *Joan den astean* / *Aurreko astean* |
+| Săptămâna trecută | *Joan den astean* |
 | Luna trecută | *Joan den hilean* |
 | Anul trecut | *Joan den urtean* / *Iaz* |
 | Acum doi ani | *Duela bi urte* |

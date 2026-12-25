@@ -118,9 +118,8 @@ exercises:
 | الدارجة | الباسكية |
 |---|---|
 | مزيان → حسن | *ona → **hobea*** |
-| خايب → كفس | *txarra → **okerragoa*** |
+| خايب → كفس | *txarra → **okerragoa** / **txarragoa*** |
 | بزاف → كثر | *asko → **gehiago*** |
-| شوية → قل | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — هاد الكتاب حسن من داك.
 >
@@ -191,6 +190,6 @@ exercises:
 
 > **X baino Y-agoa da.**
 
-وللشاذين: **hobea, okerragoa, gehiago, gutxiago**. بهادشي كتغطي 95% ديال مقارنات "كثر من" فمستوى A2.
+وللشاذين: **hobea, okerragoa, gehiago**. بهادشي كتغطي 95% ديال مقارنات "كثر من" فمستوى A2.
 
 > **ملاحظة ثقافية:** فالهضرة اليومية غادي تسمع حتى تعابير مقوية: *askoz handiagoa* (كبر بزاف)، *pixka bat handiagoa* (كبر شوية)، *dezente handiagoa* (كبر نوعا ما). هادو تفاصيل، واخا ماشي A2 بالضبط، كتلقاهم فكل هضرة.

@@ -118,9 +118,8 @@ Alguns adjectius no segueixen la regla regular i convé memoritzar-los:
 | Català | Basc |
 |---|---|
 | Bo → millor | *ona → **hobea*** |
-| Dolent → pitjor | *txarra → **okerragoa*** |
+| Dolent → pitjor | *txarra → **okerragoa** / **txarragoa*** |
 | Molt → més | *asko → **gehiago*** |
-| Poc → menys | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Aquest llibre és millor que aquell.
 >
@@ -191,6 +190,6 @@ Memoritza la fórmula com un bloc:
 
 > **X baino Y-agoa da.**
 
-I per als irregulars: **hobea, okerragoa, gehiago, gutxiago**. Amb això cobreixes el 95% de les comparacions de superioritat d'A2.
+I per als irregulars: **hobea, okerragoa, gehiago**. Amb això cobreixes el 95% de les comparacions de superioritat d'A2.
 
 > **Nota cultural:** en la parla quotidiana també sentiràs expressions reforçades: *askoz handiagoa* (molt més gran), *pixka bat handiagoa* (una mica més gran), *dezente handiagoa* (bastant més gran). Són matisos que, sense ser estrictament A2, apareixen en qualsevol conversa.

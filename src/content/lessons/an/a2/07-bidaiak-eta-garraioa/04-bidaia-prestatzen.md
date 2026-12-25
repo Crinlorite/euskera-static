@@ -137,7 +137,7 @@ Un viache se desfruta dos vegadas: en vivir-lo y **en planificar-lo**. Ista lecc
 
 > *Dena **prestatuko dut** asteazkenean.* — Lo prepararé tot o miércols.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — No me'n xublidaré de brenca... espero!
+> *Ez dut ezer **ahaztuko**… espero dut!* — No me'n xublidaré de brenca... espero!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Pillarás o cargador? L'anyo pasau te'n xublidés. (Zas: pasau + futuro en a mesma frase, livel A2 desbloquiau.)
 

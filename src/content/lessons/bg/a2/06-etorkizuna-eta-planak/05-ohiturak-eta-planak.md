@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* между причастието и спомагателния глагол = обикновено/имам навик: joan **ohi** naiz = обикновено ходя. Това е БЕЛЕГЪТ за навик.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Къде се поставя "ohi"?
+  prompt: Къде се поставя "ohi" в утвърдително изречение?
   options:
   - В края на изречението
   - Пред основния глагол
@@ -115,7 +115,7 @@ exercises:
 
 Две бележки:
 
-1. **Мястото е фиксирано**: между причастието и спомагателния глагол. *Joan ohi naiz* ✓ — никога *ohi joan naiz*.
+1. **В утвърдително изречение мястото е фиксирано**: между причастието и спомагателния глагол. *Joan ohi naiz* ✓ — никога *ohi joan naiz*. В отрицателно изречение стои веднага след *ez*: *ez ohi naiz joan* (обикновено не ходя).
 2. Със **спомагателен глагол в минало** получаваш "имах навик": *joan ohi nintzen* (обикновено ходех). Това е близък роднина на вече познатото ти минало несвършено (*joaten nintzen*) — *ohi* подчертава навика.
 
 > **А без "ohi"?** Обичайното сегашно (*joaten naiz*) вече изразява навик. *Ohi* е елегантно подсилване, много типично за писмени текстове и изпити. Използвай го, когато искаш да звучиш изискано: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ exercises:
 
 ## Минитекст: преди, сега и утре
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Преговорен диалог (трите времена в действие)
 

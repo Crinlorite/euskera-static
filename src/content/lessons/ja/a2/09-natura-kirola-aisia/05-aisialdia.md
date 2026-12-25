@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = 売り切れる：sarrerak agortu dira = チケット売り切れ。ファンにとっては悲劇ですね。'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" は、火曜日は...という意味です。'
+  prompt: '"Museoa doan da astearteetan" は、火曜日は...という意味です。'
   options:
   - 美術館は閉館する
   - 美術館は午後に開館する
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — コンサートのチケットを買ったよ — 最後のやつ！ほとんど売り切れだったんだ。
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — その美術館は水曜の午後は無料です。
+> *Museoa **doan da** asteazken arratsaldeetan.* — その美術館は水曜の午後は無料です。
 >
 > ***Zer ordutan hasten da** emanaldia?* — 公演は何時に始まりますか？
 

@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "물 좀 주세요 = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"나에게 줘\" (*eman* 동사의 NOR-NORI-NORK 명령법 형태로, *zu*에게 말하며 *niri*를 향하는 경우). 분사만으로도 됩니다: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

@@ -145,7 +145,7 @@ Saber o futuro é muito bom, mas a vida social pede algo mais concreto: **convid
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Obrigado, mas **tenho outro plano**.
 
-> **Nota cultural:** em Euskal Herria, o programa social por excelência é o ***poteo*** (*potea*): ir de bar em bar tomando *potes* com a turma. Se te disserem *«Poteoa egingo dugu?»*, você já sabe como aceitar: *Primeran!*
+> **Nota cultural:** em Euskal Herria, o programa social por excelência é o ***poteo*** (*poteoa*): ir de bar em bar tomando *potes* com a turma. Se te disserem *«Poteoa egingo dugu?»*, você já sabe como aceitar: *Primeran!*
 
 ## Diálogo completo
 

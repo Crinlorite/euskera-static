@@ -97,7 +97,7 @@ In A1 hast du den Grundwortschatz für **Kleidung** und **Haus** gelernt. In A2 
 | | Trainingsanzug | *txandala* |
 | | Jacke | *jaka* |
 | | Mantel | *beroki(a)* |
-| | Regenmantel | *euri-jantzia* |
+| | Regenmantel | *euritakoa* |
 | Schuhe | Schuhe | *zapatak* |
 | | Stiefel | *botak* |
 | | Turnschuhe | *zapatilak* |
@@ -197,7 +197,7 @@ In A1 hast du den Grundwortschatz für **Kleidung** und **Haus** gelernt. In A2 
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

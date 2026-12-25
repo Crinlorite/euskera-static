@@ -167,7 +167,7 @@ SEED_READINGS = [
             "<p>Kaixo! Ni Ane naiz, <strong>lekeitiarra</strong>, baina orain <strong>Bilbon bizi "
             "naiz</strong>, alde zaharrean, pisu txiki batean. <strong>28 urte ditut</strong>. "
             "<strong>Erizaina naiz</strong> eta ospitale batean egiten dut lan, <strong>gauez</strong>; "
-            "horregatik goizetan lo egiten dut. Arratsaldeak niretzat dira: <strong>asteartetan eta "
+            "horregatik goizetan lo egiten dut. Arratsaldeak niretzat dira: <strong>astearteetan eta "
             "ostegunetan pilotan jokatzen dut</strong> frontoian, asteazkenetan euskara-klasera joaten "
             "naiz, eta <strong>ostiraletan kuadrillarekin afaltzen dut</strong> Deustuko taberna batean.</p>"
             "<p>Familia txikia daukat: aita, ama eta <strong>ahizpa bat, 31 urtekoa</strong>. Gurasoak "
@@ -326,7 +326,7 @@ SEED_READINGS = [
         "html": (
             "<p>Kaixo, amona!</p>"
             "<p>Zer moduz? Gu oso ondo! <strong>Donostian gaude</strong>, hondartza ondoko hotel txiki "
-            "batean. <strong>Goizetan hondartzara joaten gara</strong> eta arratsaldetan alde zaharrean "
+            "batean. <strong>Goizetan hondartzara joaten gara</strong> eta arratsaldeetan alde zaharrean "
             "paseatzen dugu. <strong>Gaur goizean Aquariuma ikusi dugu</strong> — arrain pila bat!</p>"
             "<p>Eguraldi ona egiten du: <strong>eguzkia egunero</strong>! Pintxoak jaten ditugu gauero — "
             "garestiak, baina zoragarriak. <strong>Ostiralean etxera itzuliko gara.</strong></p>"
@@ -604,7 +604,7 @@ SEED_WRITINGS = [
                 "dónde estás, qué haces cada día, una cosa que HAS HECHO hoy, qué tiempo hace y cuándo "
                 "vuelves.",
         "model": "<p>Kaixo, Maddi! Donostian nago, lagunekin. Goizetan hondartzara joaten gara eta "
-                 "arratsaldetan paseatzen dugu. Gaur Aquariuma ikusi dugu — zoragarria! Eguraldi ona "
+                 "arratsaldeetan paseatzen dugu. Gaur Aquariuma ikusi dugu — zoragarria! Eguraldi ona "
                  "egiten du, eguzkia egunero. Igandean etxera itzuliko naiz. Muxu bat!</p>",
         "checks": [
             {"label": "Dónde estás: …-n nago / gaude (Donostian nago)",

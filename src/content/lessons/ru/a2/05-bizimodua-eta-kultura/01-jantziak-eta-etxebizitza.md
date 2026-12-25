@@ -97,7 +97,7 @@ exercises:
 | | спортивный костюм | *txandala* |
 | | куртка / пиджак | *jaka* |
 | | пальто | *beroki(a)* |
-| | дождевик | *euri-jantzia* |
+| | дождевик | *euritakoa* |
 | Обувь | туфли / ботинки | *zapatak* |
 | | сапоги / ботинки | *botak* |
 | | кроссовки | *zapatilak* |
@@ -197,7 +197,7 @@ exercises:
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

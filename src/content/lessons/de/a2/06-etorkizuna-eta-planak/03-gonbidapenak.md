@@ -145,7 +145,7 @@ Die Zukunft zu kennen ist schön und gut, aber das soziale Leben verlangt nach e
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Danke, aber ich habe schon etwas anderes vor.
 
-> **Kultureller Hinweis:** Im Baskenland ist der gesellige Brauch schlechthin der ***poteo*** (*potea*): mit der Clique von Bar zu Bar ziehen und *potes* trinken. Wenn man dich fragt *«Poteoa egingo dugu?»*, weißt du jetzt, wie du zusagen kannst: *Primeran!*
+> **Kultureller Hinweis:** Im Baskenland ist der gesellige Brauch schlechthin der ***poteo*** (*poteoa*): mit der Clique von Bar zu Bar ziehen und *potes* trinken. Wenn man dich fragt *«Poteoa egingo dugu?»*, weißt du jetzt, wie du zusagen kannst: *Primeran!*
 
 ## Vollständiger Dialog
 

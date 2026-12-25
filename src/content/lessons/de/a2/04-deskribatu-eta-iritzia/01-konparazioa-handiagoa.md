@@ -118,9 +118,8 @@ Einige Adjektive folgen nicht der regelmäßigen Regel und sollten auswendig gel
 | Deutsch | Baskisch |
 |---|---|
 | Gut → besser | *ona → **hobea*** |
-| Schlecht → schlechter | *txarra → **okerragoa*** |
+| Schlecht → schlechter | *txarra → **okerragoa** / **txarragoa*** |
 | Viel → mehr | *asko → **gehiago*** |
-| Wenig → weniger | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Dieses Buch ist besser als jenes.
 >
@@ -191,6 +190,6 @@ Präge dir die Formel als einen Block ein:
 
 > **X baino Y-agoa da.**
 
-Und für die unregelmäßigen Formen: **hobea, okerragoa, gehiago, gutxiago**. Damit deckst du 95 % der Vergleiche der Überlegenheit auf A2-Niveau ab.
+Und für die unregelmäßigen Formen: **hobea, okerragoa, gehiago**. Damit deckst du 95 % der Vergleiche der Überlegenheit auf A2-Niveau ab.
 
 > **Kultureller Hinweis:** In der Alltagssprache wirst du auch verstärkte Ausdrücke hören: *askoz handiagoa* (viel größer), *pixka bat handiagoa* (ein bisschen größer), *dezente handiagoa* (deutlich größer). Das sind Nuancen, die, obwohl sie nicht streng zum A2-Niveau gehören, in jedem Gespräch vorkommen.

@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "prebar(se)" }
     - { eu: "probagela", es: "o prebador" }
-    - { eu: "neurria / talla", es: "a talla" }
+    - { eu: "neurria", es: "a talla" }
     - { eu: "ondo geratzen zait", es: "me queda bien" }
     - { eu: "txikiegia", es: "masiau chicot" }
     - { eu: "handiegia", es: "masiau gran" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "tornar" }
     - { eu: "dirua itzuli", es: "tornar os diners" }
     - { eu: "tiketa", es: "o tiquet" }
-    - { eu: "merkealdiak", es: "as rebaixas" }
+    - { eu: "merkealdia", es: "as rebaixas" }
     - { eu: "deskontua", es: "o descuento" }
     - { eu: "beste kolore batean", es: "en unatra color" }
     - { eu: "akats bat dauka", es: "tiene un defecto" }
@@ -93,7 +93,7 @@ Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 |---|---|
 | Me lo puedo prebar? | *Probatu dezaket?* |
 | O prebador | *probagela* |
-| A talla | *neurria / talla* |
+| A talla | *neurria* |
 | Qué talla fas servir? | *Zein neurri erabiltzen duzu?* |
 | Me queda bien / mal | *Ondo / gaizki geratzen zait* |
 | Masiau gran / chicot | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Para cuenta en o NOR-NORI-NORK encadenau: *itzuliko didazue* (me lo tornarez), *
 
 ## Rebaixas y precios (repaso con chispa)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Bi ha rebaixas: todo a o 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — Bi ha rebaixas: todo a o 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Con o descuento, solo 19,95 €.
 >

@@ -97,7 +97,7 @@ A1では**衣服**と**家**に関する基本的な語彙を学びました。A
 | | ジャージ | *txandala* |
 | | ジャケット | *jaka* |
 | | コート | *beroki(a)* |
-| | レインコート | *euri-jantzia* |
+| | レインコート | *euritakoa* |
 | 履物 | 靴 | *zapatak* |
 | | ブーツ | *botak* |
 | | スニーカー | *zapatilak* |
@@ -197,7 +197,7 @@ A1では**衣服**と**家**に関する基本的な語彙を学びました。A
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

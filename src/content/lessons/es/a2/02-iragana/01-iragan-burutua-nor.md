@@ -107,7 +107,7 @@ Para que la frase suene a pasado cerrado, el euskera usa marcadores temporales:
 | Ayer | *Atzo* |
 | Anoche | *Bart* |
 | Anteayer | *Herenegun* |
-| La semana pasada | *Joan den astean* / *Aurreko astean* |
+| La semana pasada | *Joan den astean* |
 | El mes pasado | *Joan den hilean* |
 | El año pasado | *Joan den urtean* / *Iaz* |
 | Hace dos años | *Duela bi urte* |

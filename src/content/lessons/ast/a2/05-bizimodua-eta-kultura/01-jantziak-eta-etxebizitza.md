@@ -97,7 +97,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 | | chándal | *txandala* |
 | | chaqueta | *jaka* |
 | | abrigu | *beroki(a)* |
-| | impermeable | *euri-jantzia* |
+| | impermeable | *euritakoa* |
 | Calzáu | zapatos | *zapatak* |
 | | botes | *botak* |
 | | zapatilles | *zapatilak* |
@@ -197,7 +197,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

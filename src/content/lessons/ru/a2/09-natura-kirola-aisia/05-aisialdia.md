@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = распродаваться, заканчиваться: sarrerak agortu dira = билеты распроданы. Драма любого фаната.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" означает, что по вторникам...'
+  prompt: '"Museoa doan da astearteetan" означает, что по вторникам...'
   options:
   - Музей закрывается
   - Музей открывается после обеда
@@ -118,7 +118,7 @@ exercises:
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Я купил(а) билеты на концерт — последние! Они почти закончились.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — По средам после обеда вход в музей бесплатный.
+> *Museoa **doan da** asteazken arratsaldeetan.* — По средам после обеда вход в музей бесплатный.
 >
 > ***Zer ordutan hasten da** emanaldia?* — Во сколько начинается представление?
 

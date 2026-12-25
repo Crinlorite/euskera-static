@@ -186,4 +186,4 @@ Aguesti marcaires pòrten era frasa cap ar imperfècte/abitud:
 2. **Non tradusiques literaument "èri en tot èster"**: en basc er imperfècte cobrís bona part des usatges deth passat descriptiu, sense besonh d'ahíger *ari*.
 3. **Er auxiliar ei eth madeish** qu'eth deth participi (*nintzen, nuen*); l'unica causa que cambie ei era forma deth vèrb principau.
 
-> **Resumit practic:** se era frasa respon a "qué passèc?" → *partizipio + auxiliar* (burutua). Se respon a "qué heues abitualment?" o "cossi ère?" → *-tzen + auxiliar passat* (ez-burutua). Se respon a "qué ères en tot hèr en aqueth moment?" → *-tzen ari + izan passat* (puntukaria).
+> **Resumit practic:** se era frasa respon a "qué passèc?" → *partizipio + auxiliar* (burutua). Se respon a "qué heues abitualment?" o "cossi ère?" → *-tzen + auxiliar passat* (ez-burutua). Se respon a "qué ères en tot hèr en aqueth moment?" → *-tzen ari + izan passat* (progresiboa).

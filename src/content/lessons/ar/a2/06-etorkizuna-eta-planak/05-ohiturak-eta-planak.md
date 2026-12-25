@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* بين partizipioa والفعل المساعد = للتعبير عن العادة: joan **ohi** naiz = أذهب عادةً. إنها العلامة الأبرز للعادة.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: أين توضع "ohi"؟
+  prompt: أين توضع "ohi" في الجملة المثبتة؟
   options:
   - في نهاية الجملة
   - قبل الفعل الرئيسي
@@ -115,7 +115,7 @@ exercises:
 
 ملاحظتان:
 
-1. **الموضع ثابت**: بين partizipioa والفعل المساعد. *Joan ohi naiz* ✓ — وليس *ohi joan naiz* أبدًا.
+1. **في الجملة المثبتة، الموضع ثابت**: بين partizipioa والفعل المساعد. *Joan ohi naiz* ✓ — وليس *ohi joan naiz* أبدًا. وفي الجملة المنفية تأتي مباشرة بعد *ez*: *ez ohi naiz joan* (لا أذهب عادةً).
 2. مع **الفعل المساعد في الماضي** تحصل على "كنت أفعل": *joan ohi nintzen* (كنت أذهب). إنه قريب جدًا من الماضي الاعتيادي الذي تعرفه بالفعل (*joaten nintzen*) — *ohi* تؤكد على العادة.
 
 > **وماذا بدون "ohi"؟** المضارع الاعتيادي (*joaten naiz*) يعبر بالفعل عن العادة. *Ohi* هي تقوية أنيقة، تستخدم كثيرًا في النصوص المكتوبة والامتحانات. استخدمها عندما تريد أن تبدو متقنًا: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ exercises:
 
 ## نص قصير: قبل، الآن وغدًا
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## حوار للمراجعة (الأزمنة الثلاثة قيد التطبيق)
 

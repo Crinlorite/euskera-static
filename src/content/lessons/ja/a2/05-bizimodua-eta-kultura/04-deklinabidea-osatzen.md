@@ -99,9 +99,9 @@ exercises:
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Garaziのためにプレゼントを買いました。
 >
-> *Liburu hau **gazte ikasleentzat** da.* — この本は若い学生たちのためのものです。
+> *Liburu hau **ikasle gazteentzat** da.* — この本は若い学生たちのためのものです。
 
-> **別形：** **-(r)endako** という形も存在し、多くの方言で同義語です：*Garazirendako, niretzako/niretako*。標準形は *-rentzat* です。
+> **別形：** **-(r)endako** という形もあり、意味は同じで、同じように正しい形です：*Garazirendako, niretako*。
 
 ## NORAINO — 〜まで（到達点）
 

@@ -97,7 +97,7 @@ No A1 viches o vocabulario básico de **roupa** e **casa**. No A2 amplías a rex
 | | chándal | *txandala* |
 | | chaqueta | *jaka* |
 | | abrigo | *beroki(a)* |
-| | impermeable | *euri-jantzia* |
+| | impermeable | *euritakoa* |
 | Calzado | zapatos | *zapatak* |
 | | botas | *botak* |
 | | zapatillas | *zapatilak* |
@@ -197,7 +197,7 @@ No A1 viches o vocabulario básico de **roupa** e **casa**. No A2 amplías a rex
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

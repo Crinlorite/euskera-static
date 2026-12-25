@@ -106,7 +106,7 @@ Un viaje se disfruta dos veces: al vivirlo y **al planearlo**. Esta lección es 
 
 > *Dena **prestatuko dut** asteazkenean.* — Lo prepararé todo el miércoles.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — No olvidaré nada… ¡espero!
+> *Ez dut ezer **ahaztuko**… espero dut!* — No olvidaré nada… ¡espero!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — ¿Cogerás el cargador? El año pasado lo olvidaste. (Zas: pasado + futuro en la misma frase, nivel A2 desbloqueado.)
 

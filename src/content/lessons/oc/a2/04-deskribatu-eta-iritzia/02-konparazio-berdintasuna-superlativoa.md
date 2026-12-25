@@ -148,7 +148,7 @@ Entà "eth mès..." ahiges **-en** ar adjectiu o advèrbi + er article **-a**:
 | *zaharra* (vielh) | *zaharr**ena*** |
 | *azkarra* (rapid) | *azkarr**ena*** |
 | *garestia* (car) | *garesti**ena*** |
-| *ona* (bon) | **onena** / **hoberena** (irregular) |
+| *ona* (bon) | **onena** (irregular: **hoberena**) |
 | *txarra* (maishant) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Aguest libre ei eth mès polit.

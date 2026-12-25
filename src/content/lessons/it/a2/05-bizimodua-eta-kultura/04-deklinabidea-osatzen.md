@@ -99,9 +99,9 @@ Questa lezione integrativa ripassa **quattro nuove declinazioni** che il livello
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Ho comprato un regalo per Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Questo libro è per i giovani studenti.
+> *Liburu hau **ikasle gazteentzat** da.* — Questo libro è per i giovani studenti.
 
-> **Variante:** esiste anche la forma **-(r)endako**, sinonima in molti dialetti: *Garazirendako, niretzako/niretako*. La forma standard è *-rentzat*.
+> **Variante:** esiste anche la forma **-(r)endako**, equivalente e altrettanto corretta: *Garazirendako, niretako*.
 
 ## NORAINO — fino a (limite)
 

@@ -186,4 +186,4 @@ Estes marcadores empurran a frase cara ao imperfecto/hábito:
 2. **Non traduzas literalmente "estaba sendo"**: en éuscaro o imperfecto cobre boa parte dos usos do pasado descritivo, sen necesidade de engadir *ari*.
 3. **O auxiliar é o mesmo** que co participio (*nintzen, nuen*); o único que cambia é a forma do verbo principal.
 
-> **Resumo práctico:** se a frase responde a "que pasou?" → *partizipio + auxiliar* (burutua). Se responde a "que facías habitualmente?" ou "como era?" → *-tzen + auxiliar pasado* (ez-burutua). Se responde a "que estabas facendo nese momento?" → *-tzen ari + izan pasado* (puntukaria).
+> **Resumo práctico:** se a frase responde a "que pasou?" → *partizipio + auxiliar* (burutua). Se responde a "que facías habitualmente?" ou "como era?" → *-tzen + auxiliar pasado* (ez-burutua). Se responde a "que estabas facendo nese momento?" → *-tzen ari + izan pasado* (progresiboa).

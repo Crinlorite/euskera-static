@@ -145,7 +145,7 @@ Znajomość czasu przyszłego jest świetna, ale życie towarzyskie wymaga czego
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Dziękuję, ale mam już inny plan.
 
-> **Wskazówka kulturowa:** w Kraju Basków typowym planem towarzyskim jest ***poteo*** (*potea*): chodzenie od baru do baru i picie małych lampek wina lub piwa (tzw. *pote*) z paczką znajomych. Jeśli ktoś ci powie *«Poteoa egingo dugu?»*, już wiesz, jak się zgodzić: *Primeran!*
+> **Wskazówka kulturowa:** w Kraju Basków typowym planem towarzyskim jest ***poteo*** (*poteoa*): chodzenie od baru do baru i picie małych lampek wina lub piwa (tzw. *pote*) z paczką znajomych. Jeśli ktoś ci powie *«Poteoa egingo dugu?»*, już wiesz, jak się zgodzić: *Primeran!*
 
 ## Pełny dialog
 

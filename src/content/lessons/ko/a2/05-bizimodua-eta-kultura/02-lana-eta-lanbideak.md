@@ -166,7 +166,7 @@ A1에서 배운 이 접미사를 기억하세요 — 직업을 나타낼 때 유
 | 왜 이 직무에 지원하셨나요? | *Zergatik nahi duzu lanpostu hau?* |
 | 어떤 경력이 있으신가요? | *Zer esperientzia daukazu?* |
 | 저는 바스크어, 스페인어, 영어를 할 수 있습니다 | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| 6월부터 근무 가능합니다 | *Ekainetik aurrera nago eskuragarri* |
+| 6월부터 근무 가능합니다 | *Ekainetik aurrera lanean hasteko moduan nago* |
 | 희망 연봉은 얼마인가요? | *Zer **soldata** nahi duzu?* |
 
 ## -**(e)n**을 사용한 관계절

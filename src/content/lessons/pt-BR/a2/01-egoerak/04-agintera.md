@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Me dê a água, por favor = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"dê-me\" (forma do imperativo NOR-NORI-NORK com *eman*, dirigido a *zu* e a *niri*). O particípio sozinho também vale: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

@@ -99,9 +99,9 @@ exercises:
 >
 > *Opari bat erosi dut **Garazirentzat**.* — اشتريت هدية لـ *Garazi*.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — هذا الكتاب للطلاب الشباب.
+> *Liburu hau **ikasle gazteentzat** da.* — هذا الكتاب للطلاب الشباب.
 
-> **صيغة أخرى:** توجد أيضًا الصيغة **-(r)endako**، وهي مرادفة لها في العديد من اللهجات: *Garazirendako, niretzako/niretako*. الصيغة القياسية هي *-rentzat*.
+> **صيغة أخرى:** توجد أيضًا الصيغة **-(r)endako**، وهي مكافئة لها وصحيحة مثلها تمامًا: *Garazirendako, niretako*.
 
 ## NORAINO — حتى (للدلالة على الحد/الغاية)
 

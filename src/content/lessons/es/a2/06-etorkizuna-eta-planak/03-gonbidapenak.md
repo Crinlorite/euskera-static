@@ -109,7 +109,7 @@ Saber el futuro está muy bien, pero la vida social pide algo más concreto: **i
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gracias, pero tengo otro plan.
 
-> **Nota cultural:** en Euskal Herria el plan social por excelencia es el ***poteo*** (*potea*): ir de bar en bar tomando *potes* con la cuadrilla. Si te dicen *«Poteoa egingo dugu?»*, ya sabes aceptar: *Primeran!*
+> **Nota cultural:** en Euskal Herria el plan social por excelencia es el ***poteo*** (*poteoa*): ir de bar en bar tomando *potes* con la cuadrilla. Si te dicen *«Poteoa egingo dugu?»*, ya sabes aceptar: *Primeran!*
 
 ## Diálogo completo
 

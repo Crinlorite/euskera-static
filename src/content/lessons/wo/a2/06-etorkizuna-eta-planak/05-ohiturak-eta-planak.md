@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* ci diggante partisip bi ak jëf ju taxaw = faral: joan **ohi** naiz = faral naa dem. Mooy MÀNDARGA bu aada.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Fan lañu teg "ohi"?
+  prompt: Fan lañu teg "ohi" ci kàddu gu nangu?
   options:
   - Ci muju kàddu gi
   - Ci kanam jëf ju mag ji
@@ -115,7 +115,7 @@ Njàng bu muj ci unite bi — tëj na benn wàll bu mag: futir bi nekk na ci sa 
 
 Ñaari kàddu:
 
-1. **Bérab bi sax na**: ci diggante partisip ak jëf ju taxaw. *Joan ohi naiz* ✓ — mukk *ohi joan naiz*.
+1. **Ci kàddu gu nangu, bérab bi sax na**: ci diggante partisip ak jëf ju taxaw. *Joan ohi naiz* ✓ — mukk *ohi joan naiz*. Ci kàddu gu weddi, dafay topp ci *ez*: *ez ohi naiz joan* (faraluma dem).
 2. Ak **jëf ju taxaw ci pase** nga am "faraloon": *joan ohi nintzen* (faraloon naa dem). Moroom la ak pase bu jeexul bi nga xam (*joaten nintzen*) — *ohi* dafay dëggal aada bi.
 
 > **Bu amul "ohi"?** Prezan bu faral (*joaten naiz*) wax na aada. *Ohi* yokk bu rafet la, bu téere ak bu egzame. Jëfandikoo ko bu nga bëgg wax bu yaru: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Juróom-benni kàddu. Benn jëf. **Yépp, yaa leen moom.**
 
 ## Mbind mu gàtt: bu njëkk, léegi, ëllëg
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Waxtaan bu seetati (ñetti jamono yi ci jëf)
 

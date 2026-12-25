@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "anprobieren" }
     - { eu: "probagela", es: "die Umkleidekabine" }
-    - { eu: "neurria / talla", es: "die Größe" }
+    - { eu: "neurria", es: "die Größe" }
     - { eu: "ondo geratzen zait", es: "es passt mir gut" }
     - { eu: "txikiegia", es: "zu klein" }
     - { eu: "handiegia", es: "zu groß" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "zurückgeben" }
     - { eu: "dirua itzuli", es: "das Geld zurückgeben" }
     - { eu: "tiketa", es: "der Kassenbon" }
-    - { eu: "merkealdiak", es: "der Schlussverkauf" }
+    - { eu: "merkealdia", es: "der Schlussverkauf" }
     - { eu: "deskontua", es: "der Rabatt" }
     - { eu: "beste kolore batean", es: "in einer anderen Farbe" }
     - { eu: "akats bat dauka", es: "es hat einen Mangel" }
@@ -93,7 +93,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 |---|---|
 | Kann ich das anprobieren? | *Probatu dezaket?* |
 | Die Umkleidekabine | *probagela* |
-| Die Größe | *neurria / talla* |
+| Die Größe | *neurria* |
 | Welche Größe trägst du? | *Zein neurri erabiltzen duzu?* |
 | Es passt mir gut / schlecht | *Ondo / gaizki geratzen zait* |
 | Zu groß / klein | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Achte auf das verkettete NOR-NORI-NORK: *itzuliko didazue* (ihr werdet es mir zu
 
 ## Schlussverkauf und Preise (Wiederholung mit Pfiff)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — Es ist Schlussverkauf: alles 50 % reduziert!
+> ***Merkealdia** dago: dena **% 50ean**!* — Es ist Schlussverkauf: alles 50 % reduziert!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Mit dem Rabatt nur 19,95 €.
 >

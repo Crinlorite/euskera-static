@@ -56,7 +56,7 @@ exercises:
   cards:
     - { eu: "probatu", es: "probar(se)" }
     - { eu: "probagela", es: "el probador" }
-    - { eu: "neurria / talla", es: "la talla" }
+    - { eu: "neurria", es: "la talla" }
     - { eu: "ondo geratzen zait", es: "quédame bien" }
     - { eu: "txikiegia", es: "demasiáu pequeñu" }
     - { eu: "handiegia", es: "demasiáu grande" }
@@ -64,7 +64,7 @@ exercises:
     - { eu: "itzuli", es: "devolver" }
     - { eu: "dirua itzuli", es: "devolver el dineru" }
     - { eu: "tiketa", es: "el tique" }
-    - { eu: "merkealdiak", es: "les rebaixes" }
+    - { eu: "merkealdia", es: "les rebaixes" }
     - { eu: "deskontua", es: "el descuentu" }
     - { eu: "beste kolore batean", es: "n'otru color" }
     - { eu: "akats bat dauka", es: "tien un defeutu" }
@@ -93,7 +93,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 |---|---|
 | ¿Puedo probalo? | *Probatu dezaket?* |
 | El probador | *probagela* |
-| La talla | *neurria / talla* |
+| La talla | *neurria* |
 | ¿Qué talla uses? | *Zein neurri erabiltzen duzu?* |
 | Quédame bien / mal | *Ondo / gaizki geratzen zait* |
 | Demasiáu grande / pequeñu | *Handiegia / txikiegia* |
@@ -136,7 +136,7 @@ Fíxate nel NOR-NORI-NORK encadenáu: *itzuliko didazue* (vais devolvémelo), *i
 
 ## Rebaixes y precios (repasu con chispa)
 
-> ***Merkealdiak** daude: dena **% 50ean**!* — ¡Hai rebaixes: too al 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — ¡Hai rebaixes: too al 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Col descuentu, solo 19,95 €.
 >

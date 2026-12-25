@@ -139,7 +139,7 @@ Pour que la phrase exprime un passé révolu, le basque utilise des marqueurs te
 | Hier | *Atzo* |
 | Hier soir | *Bart* |
 | Avant-hier | *Herenegun* |
-| La semaine dernière | *Joan den astean* / *Aurreko astean* |
+| La semaine dernière | *Joan den astean* |
 | Le mois dernier | *Joan den hilean* |
 | L'année dernière | *Joan den urtean* / *Iaz* |
 | Il y a deux ans | *Duela bi urte* |

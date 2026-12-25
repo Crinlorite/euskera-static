@@ -134,7 +134,7 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 | Gólt rúgni | *gola sartu* |
 | A pálya | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
 >

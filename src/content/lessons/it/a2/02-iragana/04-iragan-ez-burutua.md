@@ -187,4 +187,4 @@ Questi indicatori spingono la frase verso l'imperfetto/l'abitudine:
 2. **Non tradurre letteralmente "stavo essendo"**: in basco l'imperfetto copre buona parte degli usi del passato descrittivo, senza bisogno di aggiungere *ari*.
 3. **L'ausiliare è lo stesso** che con il *participio* (*nintzen, nuen*); l'unica cosa che cambia è la forma del verbo principale.
 
-> **Riepilogo pratico:** se la frase risponde a "cosa è successo?" → *participio + ausiliare* (burutua). Se risponde a "cosa facevi abitualmente?" o "com'era?" → *-tzen + ausiliare passato* (ez-burutua). Se risponde a "cosa stavi facendo in quel momento?" → *-tzen ari + izan passato* (puntukaria).
+> **Riepilogo pratico:** se la frase risponde a "cosa è successo?" → *participio + ausiliare* (burutua). Se risponde a "cosa facevi abitualmente?" o "com'era?" → *-tzen + ausiliare passato* (ez-burutua). Se risponde a "cosa stavi facendo in quel momento?" → *-tzen ari + izan passato* (progresiboa).

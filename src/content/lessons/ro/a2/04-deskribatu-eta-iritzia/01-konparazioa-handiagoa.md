@@ -118,9 +118,8 @@ Unele adjective nu urmează regula generală și este bine să le memorați:
 | Română | Bască |
 |---|---|
 | Bun → mai bun | *ona → **hobea*** |
-| Rău → mai rău | *txarra → **okerragoa*** |
+| Rău → mai rău | *txarra → **okerragoa** / **txarragoa*** |
 | Mult → mai mult | *asko → **gehiago*** |
-| Puțin → mai puțin | *gutxi → **gutxiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Această carte este mai bună decât aceea.
 >
@@ -191,6 +190,6 @@ Memorează formula ca pe un bloc:
 
 > **X baino Y-agoa da.**
 
-Iar pentru cele neregulate: **hobea, okerragoa, gehiago, gutxiago**. Cu acestea acoperi 95% din comparațiile de superioritate de nivel A2.
+Iar pentru cele neregulate: **hobea, okerragoa, gehiago**. Cu acestea acoperi 95% din comparațiile de superioritate de nivel A2.
 
 > **Notă culturală:** în vorbirea de zi cu zi vei auzi și expresii întărite: *askoz handiagoa* (mult mai mare), *pixka bat handiagoa* (un pic mai mare), *dezente handiagoa* (considerabil mai mare). Sunt nuanțe care, deși nu sunt strict de nivel A2, apar în orice conversație.

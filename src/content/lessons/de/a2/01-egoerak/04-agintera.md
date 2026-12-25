@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Gib mir das Wasser, bitte = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"gib mir\" (Form des NOR-NORI-NORK-Imperativs mit *eman*, gerichtet an *zu* und an *niri*). Es geht auch das Partizip allein: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

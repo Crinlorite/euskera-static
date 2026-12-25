@@ -139,7 +139,7 @@ exercises:
 | Вчера | *Atzo* |
 | Снощи | *Bart* |
 | Онзи ден | *Herenegun* |
-| Миналата седмица | *Joan den astean* / *Aurreko astean* |
+| Миналата седмица | *Joan den astean* |
 | Миналия месец | *Joan den hilean* |
 | Миналата година | *Joan den urtean* / *Iaz* |
 | Преди две години | *Duela bi urte* |

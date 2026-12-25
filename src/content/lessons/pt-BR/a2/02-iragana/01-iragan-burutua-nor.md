@@ -139,7 +139,7 @@ Para que a frase soe como um passado concluído, o basco usa marcadores temporai
 | Ontem | *Atzo* |
 | Ontem à noite | *Bart* |
 | Anteontem | *Herenegun* |
-| Na semana passada | *Joan den astean* / *Aurreko astean* |
+| Na semana passada | *Joan den astean* |
 | No mês passado | *Joan den hilean* |
 | No ano passado | *Joan den urtean* / *Iaz* |
 | Há dois anos | *Duela bi urte* |

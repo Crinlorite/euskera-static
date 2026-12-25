@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = agotar-se: sarrerak agortu dira = entradas agotadas. O drama de tot fan.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da asteartetan" significa que os martz…'
+  prompt: '"Museoa doan da astearteetan" significa que os martz…'
   options:
   - O museu zarra
   - O museu ubre por a tardi
@@ -118,7 +118,7 @@ Zarradura d'a unidat: **o tiempo libre urbano** — conciertos, teatro, museus y
 
 > *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — He mercau as entradas pa o concierto — ¡as zagueras! Cuasi yeran agotadas.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — O museu ye de baldes os miércols por a tardi.
+> *Museoa **doan da** asteazken arratsaldeetan.* — O museu ye de baldes os miércols por a tardi.
 >
 > ***Zer ordutan hasten da** emanaldia?* — A qué hora prencipia a función?
 

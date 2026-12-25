@@ -71,7 +71,7 @@ En euskera tienes varias formas frecuentes:
 - **Min hartu dut.** — Me he hecho daño.
 - **Gaixotu egin naiz.** — Me he puesto malo (verbo intransitivo, *naiz*).
 
-> **Nota gramatical:** *gaixorik* lleva el sufijo -**rik** (estado), igual que *pozik* (contento), *nekatuta*, *triste*. Recuerda: estado = *egon*.
+> **Nota gramatical:** *gaixorik* lleva el sufijo -**(r)ik** (estado), igual que *pozik* (contento). *Nekatuta* y *triste* también van con *egon*, pero sin ese sufijo. Recuerda: estado = *egon*.
 
 ## Síntomas — fórmula universal X **daukat**
 

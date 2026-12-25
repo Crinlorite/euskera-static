@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-eg4-fb1
     type: fill-in-blank
     prompt: 'Dame el agua, por favor = ___ ura, mesedez.'
-    answers: [emadazu, eman]
+    answers: [emadazu, eman, eman iezadazu]
     explanation: '*Emadazu* = "dame" (forma del imperativo NOR-NORI-NORK con *eman*, dirigido a *zu* y a *niri*). También vale el participio solo: *Eman ura, mesedez*.'
   - id: ex-a2-eg4-fc
     type: flashcards

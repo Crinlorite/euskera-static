@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Jox ma ndox mi, ngir Yàlla = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* mooy \"jox ma\" (anam bu ndigal NOR-NORI-NORK ak *eman*, jëm *zu* ak *niri*). Partisip bi rekk itam mën na: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

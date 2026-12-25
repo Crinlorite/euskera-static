@@ -187,4 +187,4 @@ Ces marqueurs orientent la phrase vers l'imparfait/l'habitude :
 2. **Ne traduis pas littéralement « j'étais en train d'être »** : en basque, l'imparfait couvre une bonne partie des usages du passé descriptif, sans avoir besoin d'ajouter *ari*.
 3. **L'auxiliaire est le même** qu'avec le *participe* (*nintzen, nuen*) ; la seule chose qui change est la forme du verbe principal.
 
-> **Résumé pratique :** si la phrase répond à « que s'est-il passé ? » → *participe + auxiliaire* (burutua). Si elle répond à « que faisais-tu habituellement ? » ou « comment était-ce ? » → *-tzen + auxiliaire passé* (ez-burutua). Si elle répond à « qu'étais-tu en train de faire à ce moment-là ? » → *-tzen ari + izan passé* (puntukaria).
+> **Résumé pratique :** si la phrase répond à « que s'est-il passé ? » → *participe + auxiliaire* (burutua). Si elle répond à « que faisais-tu habituellement ? » ou « comment était-ce ? » → *-tzen + auxiliaire passé* (ez-burutua). Si elle répond à « qu'étais-tu en train de faire à ce moment-là ? » → *-tzen ari + izan passé* (progresiboa).

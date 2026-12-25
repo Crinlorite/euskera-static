@@ -137,7 +137,7 @@ Uma viagem é aproveitada duas vezes: ao vivê-la e **ao planejá-la**. Esta li�
 
 > *Dena **prestatuko dut** asteazkenean.* — Prepararei tudo na quarta-feira.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Não esquecerei nada… espero!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Não esquecerei nada… espero!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Você vai pegar o carregador? Ano passado você esqueceu. (Pá: passado + futuro na mesma frase, nível A2 desbloqueado.)
 

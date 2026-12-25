@@ -97,7 +97,7 @@ A l'A1 vas veure el vocabulari bàsic de **roba** i **casa**. A l'A2 l'amplies a
 | | xandall | *txandala* |
 | | jaqueta | *jaka* |
 | | abric | *beroki(a)* |
-| | impermeable | *euri-jantzia* |
+| | impermeable | *euritakoa* |
 | Calçat | sabates | *zapatak* |
 | | botes | *botak* |
 | | sabatilles | *zapatilak* |
@@ -197,7 +197,7 @@ A l'A1 vas veure el vocabulari bàsic de **roba** i **casa**. A l'A2 l'amplies a
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

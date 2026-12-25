@@ -166,7 +166,7 @@ Pasos típicos y vocabulariu:
 | ¿Por qué quies esti puestu? | *Zergatik nahi duzu lanpostu hau?* |
 | ¿Qué esperiencia tienes? | *Zer esperientzia daukazu?* |
 | Falo eusquera, castellán ya inglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Toi disponible dende xunu | *Ekainetik aurrera nago eskuragarri* |
+| Toi disponible dende xunu | *Ekainetik aurrera lanean hasteko moduan nago* |
 | ¿Qué **soldata** quies? | *Zer **soldata** nahi duzu?* |
 
 ## Oraciones de relativu con -**(e)n**

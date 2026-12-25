@@ -99,9 +99,9 @@ Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** q
 >
 > *Opari bat erosi dut **Garazirentzat**.* — J'ai acheté un cadeau pour Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Ce livre est pour les jeunes étudiants.
+> *Liburu hau **ikasle gazteentzat** da.* — Ce livre est pour les jeunes étudiants.
 
-> **Variante :** il existe aussi la forme **-(r)endako**, synonyme dans de nombreux dialectes : *Garazirendako, niretzako/niretako*. La forme standard est *-rentzat*.
+> **Variante :** il existe aussi la forme **-(r)endako**, équivalente et tout aussi correcte : *Garazirendako, niretako*.
 
 ## NORAINO — jusqu'à (limite)
 

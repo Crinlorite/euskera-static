@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Give me the water, please = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"give me\" (NOR-NORI-NORK imperative form with *eman*, addressed to *zu* and referring to *niri*). The participle on its own also works: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

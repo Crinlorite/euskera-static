@@ -99,9 +99,9 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 >
 > *Opari bat erosi dut **Garazirentzat**.* — Vettem egy ajándékot Garazinak.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Ez a könyv a fiatal diákoknak szól.
+> *Liburu hau **ikasle gazteentzat** da.* — Ez a könyv a fiatal diákoknak szól.
 
-> **Változat:** sok nyelvjárásban létezik a vele azonos jelentésű **-(r)endako** alak is: *Garazirendako, niretzako/niretako*. A sztenderd a *-rentzat*.
+> **Változat:** létezik a vele egyenértékű és ugyanolyan helyes **-(r)endako** alak is: *Garazirendako, niretako*.
 
 ## NORAINO — -ig (határ)
 

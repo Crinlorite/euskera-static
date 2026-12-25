@@ -139,7 +139,7 @@ Entà que era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 | Ager | *Atzo* |
 | Anet | *Bart* |
 | Abans-d'ager | *Herenegun* |
-| Era setmana passada | *Joan den astean* / *Aurreko astean* |
+| Era setmana passada | *Joan den astean* |
 | Eth mes passat | *Joan den hilean* |
 | Er an passat | *Joan den urtean* / *Iaz* |
 | Hè dos ans | *Duela bi urte* |

@@ -137,7 +137,7 @@ Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàn
 
 > *Dena **prestatuko dut** asteazkenean.* — Lépp dinaa ko waajal ci àllarba.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Duma fàtte dara… yaakaar naa!
+> *Ez dut ezer **ahaztuko**… espero dut!* — Duma fàtte dara… yaakaar naa!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Dinga jël sarsëer bi? At ma weesu fàtte nga ko. (Tëkk: pase (passé) ak futir ci benn kàddu, niwoo A2 ubbiku na.)
 

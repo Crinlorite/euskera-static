@@ -149,7 +149,7 @@ Pasos típicos y vocabulario:
 | ¿Por qué quieres este puesto? | *Zergatik nahi duzu lanpostu hau?* |
 | ¿Qué experiencia tienes? | *Zer esperientzia daukazu?* |
 | Hablo euskera, castellano e inglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Estoy disponible desde junio | *Ekainetik aurrera nago eskuragarri* |
+| Estoy disponible desde junio | *Ekainetik aurrera lanean hasteko moduan nago* |
 | ¿Qué sueldo quieres? | *Zer **soldata** nahi duzu?* |
 
 ## Oraciones de relativo con -**(e)n**

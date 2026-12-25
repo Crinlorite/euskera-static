@@ -97,7 +97,7 @@ A1 레벨에서는 **의류**와 **집**에 대한 기본 어휘를 배웠습니
 | | 운동복 | *txandala* |
 | | 재킷 | *jaka* |
 | | 코트 | *beroki(a)* |
-| | 비옷 | *euri-jantzia* |
+| | 비옷 | *euritakoa* |
 | 신발류 | 구두 | *zapatak* |
 | | 부츠 | *botak* |
 | | 운동화 | *zapatilak* |
@@ -197,7 +197,7 @@ A1 레벨에서는 **의류**와 **집**에 대한 기본 어휘를 배웠습니
 >
 > *— Zein **neurri** daukazu?*
 >
-> *— 40, baina lasai-lasai geratzen zaizkit azken aldian, beharbada **txikiagoa** behar dut.*
+> *— 40, baina lasai-lasai geratzen zaizkit azkenaldian, beharbada **txikiagoa** behar dut.*
 >
 > *— Hartu hauek eta **proba itzazu**. **Probagela** atze-atzean dago.*
 >

@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* entre o particípio e o auxiliar = costumar: joan **ohi** naiz = costumo ir. É O marcador de hábito.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Onde se coloca "ohi"?
+  prompt: Onde se coloca "ohi" em uma frase afirmativa?
   options:
   - No final da frase
   - Antes do verbo principal
@@ -115,7 +115,7 @@ exercises:
 
 Duas observações:
 
-1. **A posição é fixa**: entre o particípio e o auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*.
+1. **Na afirmativa, a posição é fixa**: entre o particípio e o auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. Na negativa, vem logo depois de *ez*: *ez ohi naiz joan* (não costumo ir).
 2. Com o **auxiliar no passado** você obtém "costumava": *joan ohi nintzen* (costumava ir). É primo-irmão do imperfeito que você já conhece (*joaten nintzen*) — *ohi* enfatiza o costume.
 
 > **E sem "ohi"?** O presente habitual (*joaten naiz*) já expressa um hábito. *Ohi* é um reforço elegante, muito comum em textos escritos e provas. Use-o quando quiser soar refinado: *Igandeetan hondartzara joan ohi gara.*
@@ -147,7 +147,7 @@ Seis casas. Um só verbo. **Todas suas.**
 
 ## Mini-texto: antes, agora e amanhã
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Diálogo de revisão (os três tempos em ação)
 

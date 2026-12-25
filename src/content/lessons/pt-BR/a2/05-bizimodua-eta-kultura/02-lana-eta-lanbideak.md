@@ -165,7 +165,7 @@ Passos típicos e vocabulário:
 | Por que você quer esta vaga? | *Zergatik nahi duzu lanpostu hau?* |
 | Qual experiência você tem? | *Zer esperientzia daukazu?* |
 | Falo basco, espanhol e inglês | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Estou disponível a partir de junho | *Ekainetik aurrera nago eskuragarri* |
+| Estou disponível a partir de junho | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Qual salário você deseja? | *Zer **soldata** nahi duzu?* |
 
 ## Orações relativas com -**(e)n**

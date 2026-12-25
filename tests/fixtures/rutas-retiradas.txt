@@ -33,3 +33,6 @@ es/hiztegia/orduro/
 es/hiztegia/razioa/
 es/hiztegia/ziurtagiriarekin/
 es/hiztegia/zortzi-orduro/
+#
+# 25-dic-2026 — Hiztegia: «rebajas» se dice en singular, merkealdia. Redirige (_redirects).
+es/hiztegia/merkealdiak/

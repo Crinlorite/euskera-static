@@ -139,7 +139,7 @@ Aby zdanie brzmiało jak o przeszłości zamkniętej, w języku baskijskim używ
 | Wczoraj | *Atzo* |
 | Zeszłej nocy | *Bart* |
 | Przedwczoraj | *Herenegun* |
-| W zeszłym tygodniu | *Joan den astean* / *Aurreko astean* |
+| W zeszłym tygodniu | *Joan den astean* |
 | W zeszłym miesiącu | *Joan den hilean* |
 | W zeszłym roku | *Joan den urtean* / *Iaz* |
 | Dwa lata temu | *Duela bi urte* |

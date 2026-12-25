@@ -137,7 +137,7 @@ Un viaxe disfrútase dos vegaes: al vivilu y **al planialu**. Esta lleición ye 
 
 > *Dena **prestatuko dut** asteazkenean.* — Voi preparalo too el miércoles.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — ¡Nun voi escaecer nada… espero!
+> *Ez dut ezer **ahaztuko**… espero dut!* — ¡Nun voi escaecer nada… espero!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — ¿Vas coyer el cargador? L'añu pasáu escaecístilu. (Zas: pasáu + futuru na mesma frase, nivel A2 desbloquiáu.)
 

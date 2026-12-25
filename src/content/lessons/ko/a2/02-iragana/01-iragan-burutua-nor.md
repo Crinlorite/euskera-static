@@ -139,7 +139,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 | 어제 | *Atzo* |
 | 어젯밤 | *Bart* |
 | 그저께 | *Herenegun* |
-| 지난주 | *Joan den astean* / *Aurreko astean* |
+| 지난주 | *Joan den astean* |
 | 지난달 | *Joan den hilean* |
 | 작년 | *Joan den urtean* / *Iaz* |
 | 2년 전 | *Duela bi urte* |

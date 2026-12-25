@@ -99,9 +99,9 @@ exercises:
 >
 > *Opari bat erosi dut **Garazirentzat**.* — شريت كادو لغارازي.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — هاد الكتاب للطلبة الشباب.
+> *Liburu hau **ikasle gazteentzat** da.* — هاد الكتاب للطلبة الشباب.
 
-> **شكل آخر:** كاين حتى الشكل **-(r)endako**، بنفس المعنى فبزاف ديال اللهجات: *Garazirendako, niretzako/niretako*. الشكل الرسمي هو *-rentzat*.
+> **شكل آخر:** كاين حتى الشكل **-(r)endako**، بنفس المعنى وصحيح حتى هو: *Garazirendako, niretako*.
 
 ## NORAINO — حتى ل (الحد)
 

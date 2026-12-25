@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "请把水给我 = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = “给我”（动词 *eman* 的 NOR-NORI-NORK 祈使形式，表示从 *zu* 到 *niri*）。也可以只用分词：*Eman ura, mesedez*。"
 - id: ex-a2-eg4-fc
   type: flashcards

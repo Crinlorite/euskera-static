@@ -166,7 +166,7 @@ A1で学んだこの接尾辞を思い出しましょう。職業を表すのに
 | なぜこの職に応募したのですか？ | *Zergatik nahi duzu lanpostu hau?* |
 | どのような経験がありますか？ | *Zer esperientzia daukazu?* |
 | バスク語、スペイン語、英語を話します | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| 6月から勤務可能です | *Ekainetik aurrera nago eskuragarri* |
+| 6月から勤務可能です | *Ekainetik aurrera lanean hasteko moduan nago* |
 | 希望給与はいくらですか？ | *Zer **soldata** nahi duzu?* |
 
 ## -**(e)n** を使った関係節

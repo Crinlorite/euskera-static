@@ -139,7 +139,7 @@ Pa que a frase suene a pasau zarrau, o basco fa servir marcadors temporals:
 | Ahiere | *Atzo* |
 | Anueit | *Bart* |
 | Antis d'ahiere | *Herenegun* |
-| A semana pasada | *Joan den astean* / *Aurreko astean* |
+| A semana pasada | *Joan den astean* |
 | O mes pasau | *Joan den hilean* |
 | L'anyo pasau | *Joan den urtean* / *Iaz* |
 | Fa dos anyos | *Duela bi urte* |

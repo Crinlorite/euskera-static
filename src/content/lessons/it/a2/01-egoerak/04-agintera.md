@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Dammi l'acqua, per favore = ___ ura, mesedez."
-  answers: ["emadazu", "eman"]
+  answers: ["emadazu", "eman", "eman iezadazu"]
   explanation: "*Emadazu* = \"dammi\" (forma dell'imperativo NOR-NORI-NORK con *eman*, rivolto a *zu* e a *niri*). Va bene anche il solo participio: *Eman ura, mesedez*."
 - id: ex-a2-eg4-fc
   type: flashcards

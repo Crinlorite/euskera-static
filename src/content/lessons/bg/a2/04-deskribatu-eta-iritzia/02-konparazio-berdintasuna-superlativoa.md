@@ -148,7 +148,7 @@ exercises:
 | *zaharra* (стар) | *zaharr**ena*** |
 | *azkarra* (бърз) | *azkarr**ena*** |
 | *garestia* (скъп) | *garesti**ena*** |
-| *ona* (добър) | **onena** / **hoberena** (неправилно) |
+| *ona* (добър) | **onena** (неправилно: **hoberena**) |
 | *txarra* (лош) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Тази книга е най-хубавата.
