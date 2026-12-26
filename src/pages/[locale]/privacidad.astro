@@ -7,6 +7,8 @@ import { ajusta, sinMarcado, minimoDescripcion } from '../../lib/seo-texto.mjs';
 import { avisoPrivacidad } from '../../lib/mas-apps.mjs';
 import TEXTOS_JOLAS from '../../data/jolas.json';
 import { hayJolas } from '../../lib/jolas.mjs';
+import TEXTOS_AUZOLAN from '../../data/auzolan.json';
+import { conEnlaces } from '../../lib/auzolan.mjs';
 import { TEXTOS as TEXTOS_PROPINAS } from '../../lib/propinas.mjs';
 export async function getStaticPaths() {
   return ACTIVE_LOCALES.map((locale) => ({ params: { locale } }));
@@ -63,6 +65,7 @@ const descripcion = ajusta(sinMarcado(t(locale, 'priv.intro')), t(locale, 'site.
       <li set:html={t(locale, 'priv.s5.li4')} />
     </ul>
     <p set:html={t(locale, 'priv.s5.outro')} />
+    <p id="novedades" set:html={conEnlaces(TEXTOS_AUZOLAN[locale].privacidad, locale)} />
     {privacidadJolas && <p set:html={privacidadJolas} />}
     <p set:html={(TEXTOS_PROPINAS as Record<string, { privacidad: string }>)[locale]?.privacidad ?? TEXTOS_PROPINAS.es.privacidad} />
 

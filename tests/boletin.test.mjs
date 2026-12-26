@@ -1,0 +1,122 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
+import * as B from '../functions/api/_lib/boletin.mjs';
+import { conEnlaces } from '../src/lib/auzolan.mjs';
+import { ACTIVE_LOCALES } from '../src/i18n/config.ts';
+import { t } from '../src/i18n/ui.ts';
+
+const lee = (ruta) => readFileSync(new URL(ruta, import.meta.url), 'utf8');
+const TEXTOS = JSON.parse(lee('../src/data/auzolan.json'));
+const SECRETO = 'solo-para-pruebas';
+const HOY = Date.parse('2026-12-26T10:00:00Z');
+const alta = { correo: 'ane@example.com', idioma: 'en', locale: 'ja' };
+
+test('el alta exige un correo con forma de correo y la casilla marcada', () => {
+  const v = B.validaAlta({ correo: ' Ane@Example.com ', idioma: 'en', locale: 'ja', acepto: true, ip: '1.2.3.4' });
+  assert.deepEqual(v, { ok: true, ...alta });
+  for (const c of ['', 'ane', 'ane@', 'ane@casa', 'a b@c.es', 'a@b..es', 'a@b.es,c@d.es', '<a@b.es>', 7, null, 'a'.repeat(120) + '@b.es']) {
+    assert.equal(B.validaAlta({ correo: c, acepto: true }).code, 'correo', String(c));
+  }
+  for (const acepto of [undefined, false, 'true', 1]) assert.equal(B.validaAlta({ correo: 'a@b.es', acepto }).code, 'acepto');
+  assert.equal(B.validaAlta({ correo: 'a@b.es', acepto: true, idioma: 'xx', locale: '../x' }).locale, 'es');
+  for (const malo of [null, [], 'x']) assert.equal(B.validaAlta(malo).code, 'bad_json');
+});
+
+test('los idiomas de la web y los del alta son los mismos', () => {
+  for (const l of ACTIVE_LOCALES) assert.equal(B.validaAlta({ correo: 'a@b.es', acepto: true, locale: l }).locale, l);
+});
+
+test('el enlace vale dos días largos y no se puede falsificar', async () => {
+  const tk = await B.creaToken(SECRETO, alta, HOY);
+  assert.match(tk, /^[\w-]+\.[\w-]+$/);
+  assert.deepEqual(await B.leeToken(SECRETO, tk, HOY + 48 * 3600e3), { correo: alta.correo, idioma: 'en', texto: B.VERSION_TEXTO });
+  assert.equal(await B.leeToken(SECRETO, tk, HOY + 72 * 3600e3), null);
+  assert.equal(await B.leeToken('otro', tk, HOY), null);
+  const otro = await B.creaToken(SECRETO, { ...alta, correo: 'otro@example.com' }, HOY);
+  assert.equal(await B.leeToken(SECRETO, `${otro.split('.')[0]}.${tk.split('.')[1]}`, HOY), null);
+  for (const malo of [undefined, '', '.', 'a.b', 'a.b.c', `${tk}.x`, 'x'.repeat(700)]) assert.equal(await B.leeToken(SECRETO, malo, HOY), null);
+});
+
+test('la confirmación: un envío por correo y día, sin el correo a la vista en la clave', async () => {
+  const llamadas = [];
+  const api = async (url, o) => { llamadas.push({ url, ...o }); return new Response('{}', { status: 200 }); };
+  const cfg = { claveApi: 'k', secreto: SECRETO, api };
+  assert.equal(await B.enviaConfirmacion(cfg, alta, HOY), true);
+  assert.equal(await B.enviaConfirmacion(cfg, alta, HOY + 3600e3), true);
+  assert.equal(await B.enviaConfirmacion(cfg, alta, HOY + 86400e3), true);
+  const [a, b, c] = llamadas;
+  assert.equal(a.headers['Idempotency-Key'], b.headers['Idempotency-Key']);
+  assert.equal(a.body, b.body);
+  assert.notEqual(a.headers['Idempotency-Key'], c.headers['Idempotency-Key']);
+  assert.ok(!a.headers['Idempotency-Key'].includes('ane'));
+  const m = JSON.parse(a.body);
+  assert.deepEqual(m.to, ['ane@example.com']);
+  assert.match(m.text, /https:\/\/euskera\.crintech\.pro\/ja\/auzolan\/#c=[\w.-]+\n/);
+  assert.match(m.subject, /^Confirm /);
+  assert.equal(await B.enviaConfirmacion({ ...cfg, api: async () => new Response('{}', { status: 409 }) }, alta, HOY), true);
+  assert.equal(await B.enviaConfirmacion({ ...cfg, api: async () => new Response('{}', { status: 500 }) }, alta, HOY), false);
+});
+
+test('el cupo diario corta en el tope y vuelve a empezar al día siguiente', async () => {
+  const sql = new DatabaseSync(':memory:');
+  sql.exec(lee('../schema-boletin.sql'));
+  const db = { prepare: (q) => ({ bind: (...a) => ({ first: async () => sql.prepare(q).get(...a) ?? null }) }) };
+  for (let i = 0; i < B.TOPE_DIARIO; i++) assert.equal(await B.apartaEnvio(db, HOY), true);
+  assert.equal(await B.apartaEnvio(db, HOY), false);
+  assert.equal(await B.apartaEnvio(db, HOY + 86400e3), true);
+  assert.deepEqual(sql.prepare('SELECT * FROM boletin_envios').all().map((f) => ({ ...f })), [{ dia: '2026-12-26', n: B.TOPE_DIARIO }, { dia: '2026-12-27', n: 1 }]);
+});
+
+test('confirmar: alta nueva, vuelta tras una baja y cambio de idioma', async () => {
+  const segmentos = { es: 'S-ES', en: 'S-EN' };
+  const corre = async (estados) => {
+    const ll = [];
+    const api = async (url, o) => { ll.push([o.method, url.replace('https://api.resend.com', ''), o.body ? JSON.parse(o.body) : null]); return new Response('{}', { status: estados.shift() }); };
+    return [await B.altaContacto({ claveApi: 'k', segmentos, api }, { correo: 'ane+x@example.com', idioma: 'en', texto: 'v1' }, HOY), ll];
+  };
+  const properties = { idioma: 'en', alta: '2026-12-26', texto: 'v1' };
+  let [ok, ll] = await corre([404, 201]);
+  assert.equal(ok, true);
+  assert.deepEqual(ll[1], ['POST', '/contacts', { email: 'ane+x@example.com', unsubscribed: false, properties, segments: [{ id: 'S-EN' }] }]);
+  [ok, ll] = await corre([200, 200, 404]);
+  assert.equal(ok, true);
+  const ruta = '/contacts/ane%2Bx%40example.com';
+  assert.deepEqual(ll, [['PATCH', ruta, { unsubscribed: false, properties }], ['POST', `${ruta}/segments/S-EN`, null], ['DELETE', `${ruta}/segments/S-ES`, null]]);
+  for (const e of [[500], [404, 422], [200, 500], [200, 200, 500]]) assert.equal((await corre(e))[0], false, String(e));
+});
+
+test('las funciones no leen ni la IP ni el navegador, y sin configurar no hacen nada', () => {
+  for (const f of ['index', 'confirmar']) {
+    const codigo = lee(`../functions/api/boletin/${f}.ts`).replace(/\/\/.*$/gm, '');
+    for (const vetado of [/connecting-ip/i, /forwarded/i, /user-agent/i, /remoteip/i, /console\./]) assert.ok(!vetado.test(codigo), `${f}: ${vetado}`);
+    assert.ok(codigo.indexOf('sin_configurar') < codigo.indexOf('request.json'), f);
+  }
+});
+
+test('los textos están en los 22 idiomas, traducidos y sin pagos ni tiendas', () => {
+  assert.deepEqual(Object.keys(TEXTOS).sort(), [...ACTIVE_LOCALES].sort());
+  for (const [l, tx] of Object.entries(TEXTOS)) {
+    assert.deepEqual(Object.keys(tx), Object.keys(TEXTOS.es), l);
+    for (const [k, v] of Object.entries(tx)) {
+      assert.ok(v.trim() === v && v.length > 1, `${l}.${k}`);
+      // Solo los textos largos: los cortos coinciden de verdad en lenguas hermanas («Apuntarme»).
+      if (l !== 'es' && v.length > 60) assert.notEqual(v, TEXTOS.es[k], `${l}.${k} sigue en castellano`);
+      if (k !== 'privacidad') assert.ok(!/Resend|App Store|Google|Android|iOS|€|\$/.test(v), `${l}.${k}`);
+    }
+    assert.match(tx.acepto, /14/, l);
+    const p = conEnlaces(tx.privacidad, l);
+    for (const d of [`"/${l}/auzolan/"`, 'https://resend.com/legal/privacy-policy', 'https://resend.com/legal/dpa']) assert.ok(p.includes(d), `${l}: ${d}`);
+    assert.ok(/30/.test(p) && /14/.test(p) && !/[{}]/.test(p), l);
+    assert.ok(conEnlaces(tx.ayuda, l).includes(`"/${l}/feedback/"`), l);
+  }
+});
+
+test('la política de privacidad no contradice la newsletter en ningún idioma', () => {
+  for (const l of ACTIVE_LOCALES) {
+    assert.match(t(l, 'priv.s1.li1'), /5/, l);
+    assert.match(t(l, 'priv.s6.body'), /14/, l);
+    for (const k of ['priv.s1.li1', 'priv.s4.intro', 'priv.s6.body', 'priv.s7.body']) if (l !== 'es') assert.notEqual(t(l, k), t('es', k), `${l} ${k}`);
+  }
+});

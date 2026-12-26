@@ -1,0 +1,46 @@
+---
+// Auzolan: cómo echar una mano y novedades por correo, opcionales. Se ve también
+// dentro de las apps: ni pagos ni otras plataformas en los textos.
+import RootLayout from '../../layouts/RootLayout.astro';
+import Boletin from '../../components/auzolan/Boletin.svelte';
+import { ACTIVE_LOCALES, type LocaleCode } from '../../i18n/config';
+import { t } from '../../i18n/ui';
+import { ajusta, minimoDescripcion } from '../../lib/seo-texto.mjs';
+import { conEnlaces } from '../../lib/auzolan.mjs';
+import TEXTOS from '../../data/auzolan.json';
+
+export async function getStaticPaths() {
+  return ACTIVE_LOCALES.map((locale) => ({ params: { locale } }));
+}
+
+const { locale } = Astro.params as { locale: LocaleCode };
+const { lead, ayuda, nov, que, privacidad, ...formulario } = TEXTOS[locale];
+const descripcion = ajusta(`${lead} ${que}`, t(locale, 'site.description'), minimoDescripcion(locale));
+---
+<RootLayout locale={locale} title="Auzolan" description={descripcion}>
+  <article class="container prose">
+    <h1><span lang="eu">Auzolan</span></h1>
+    <p class="lead">{lead}</p>
+    <p set:html={conEnlaces(ayuda, locale)} />
+
+    <section class="novedades">
+      <h2>{nov}</h2>
+      <p>{que}</p>
+      <Boletin client:load locale={locale} textos={formulario} />
+      <p class="privacidad"><a href={`/${locale}/privacidad/#novedades`}>{t(locale, 'priv.title')}</a></p>
+    </section>
+  </article>
+</RootLayout>
+
+<style>
+  .prose { padding-block: var(--s-6); max-width: 800px; }
+  .prose h1 { margin: 0 0 var(--s-2); }
+  .prose p { line-height: 1.7; }
+  .lead { font-size: 1.15rem; color: var(--c-text-muted); margin: 0 0 var(--s-4); }
+  .novedades {
+    margin-block-start: var(--s-6); padding: var(--s-5);
+    border: 1px solid var(--c-border-strong); border-radius: 16px; background: var(--c-bg-alt);
+  }
+  .novedades h2 { margin: 0 0 var(--s-2); font-size: 1.25rem; }
+  .privacidad { margin: var(--s-3) 0 0; font-size: 0.85rem; }
+</style>
