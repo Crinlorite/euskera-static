@@ -28,6 +28,11 @@
       history.replaceState(history.state, '', location.pathname + location.search);
     };
     lee();
+    // Desde el enlace del correo se llega por auzolan.crintech.pro, donde no está el
+    // progreso de nadie: los enlaces de la página llevan de vuelta a la web de siempre.
+    if (location.hostname === 'auzolan.crintech.pro') {
+      for (const a of document.querySelectorAll('a[href^="/"]')) a.setAttribute('href', `https://euskera.crintech.pro${a.getAttribute('href')}`);
+    }
     window.addEventListener('hashchange', lee);
     return () => window.removeEventListener('hashchange', lee);
   });

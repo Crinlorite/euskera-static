@@ -11,6 +11,9 @@ export const VERSION_TEXTO = '2026-12-26';
 export const TOPE_DIARIO = 50;
 
 const SITIO = 'https://euskera.crintech.pro';
+// El enlace de confirmar va por otra dirección de esta misma web: la app de Android
+// se queda con los de euskera.crintech.pro, y las novedades son solo de la web.
+const SITIO_CONFIRMA = 'https://auzolan.crintech.pro';
 const REMITE = 'Kaixo <kaixo@avisos.crintech.pro>';
 const RESPONDE = 'kaixo@crintech.pro';
 const RESEND = 'https://api.resend.com';
@@ -87,7 +90,7 @@ const CORREOS = {
 /** Correo de confirmación. El token va en el fragmento (#), que no llega a ningún registro de servidor. */
 export function correoConfirmacion({ correo, idioma, locale }, token) {
   const c = CORREOS[idioma];
-  const enlace = `${SITIO}/${locale}/auzolan/#c=${token}`;
+  const enlace = `${SITIO_CONFIRMA}/${locale}/auzolan/#c=${token}`;
   return {
     from: REMITE,
     to: [correo],

@@ -53,7 +53,7 @@ test('la confirmación: un envío por correo y día, sin el correo a la vista en
   assert.ok(!a.headers['Idempotency-Key'].includes('ane'));
   const m = JSON.parse(a.body);
   assert.deepEqual(m.to, ['ane@example.com']);
-  assert.match(m.text, /https:\/\/euskera\.crintech\.pro\/ja\/auzolan\/#c=[\w.-]+\n/);
+  assert.match(m.text, /https:\/\/auzolan\.crintech\.pro\/ja\/auzolan\/#c=[\w.-]+\n/);
   assert.match(m.subject, /^Confirm /);
   assert.equal(await B.enviaConfirmacion({ ...cfg, api: async () => new Response('{}', { status: 409 }) }, alta, HOY), true);
   assert.equal(await B.enviaConfirmacion({ ...cfg, api: async () => new Response('{}', { status: 500 }) }, alta, HOY), false);
@@ -119,4 +119,11 @@ test('la política de privacidad no contradice la newsletter en ningún idioma',
     assert.match(t(l, 'priv.s6.body'), /14/, l);
     for (const k of ['priv.s1.li1', 'priv.s4.intro', 'priv.s6.body', 'priv.s7.body']) if (l !== 'es') assert.notEqual(t(l, k), t('es', k), `${l} ${k}`);
   }
+});
+
+test('el alta es solo de la web: dentro de las apps no se pinta', () => {
+  const pagina = lee('../src/pages/[locale]/auzolan.astro');
+  assert.match(pagina, /<WebOnly>\s*<section class="novedades">[\s\S]*<Boletin [\s\S]*<\/section>\s*<\/WebOnly>/);
+  assert.equal(pagina.match(/<Boletin /g).length, 1);
+  for (const [l, tx] of Object.entries(TEXTOS)) assert.match(tx.privacidad, /\{\/A\} ?[(（]/, l);
 });

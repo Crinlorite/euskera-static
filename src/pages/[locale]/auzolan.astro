@@ -1,8 +1,10 @@
 ---
-// Auzolan: cómo echar una mano y novedades por correo, opcionales. Se ve también
-// dentro de las apps: ni pagos ni otras plataformas en los textos.
+// Auzolan: cómo echar una mano y novedades por correo, opcionales. La página se ve
+// también dentro de las apps, pero el alta solo en la web (WebOnly): las fichas de
+// las tiendas no declaran ese uso del correo. Ni pagos ni plataformas en los textos.
 import RootLayout from '../../layouts/RootLayout.astro';
 import Boletin from '../../components/auzolan/Boletin.svelte';
+import WebOnly from '../../components/platform/WebOnly.astro';
 import { ACTIVE_LOCALES, type LocaleCode } from '../../i18n/config';
 import { t } from '../../i18n/ui';
 import { ajusta, minimoDescripcion } from '../../lib/seo-texto.mjs';
@@ -23,12 +25,14 @@ const descripcion = ajusta(`${lead} ${que}`, t(locale, 'site.description'), mini
     <p class="lead">{lead}</p>
     <p set:html={conEnlaces(ayuda, locale)} />
 
+    <WebOnly>
     <section class="novedades">
       <h2>{nov}</h2>
       <p>{que}</p>
       <Boletin client:load locale={locale} textos={formulario} />
       <p class="privacidad"><a href={`/${locale}/privacidad/#novedades`}>{t(locale, 'priv.title')}</a></p>
     </section>
+    </WebOnly>
   </article>
 </RootLayout>
 
