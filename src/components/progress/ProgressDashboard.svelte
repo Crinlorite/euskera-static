@@ -148,8 +148,9 @@
 
   async function refresh() {
     today = todayKey();
-    progress = getProgress();
-    exportedHash = await exportHash(progress);
+    const p = (progress = getProgress());
+    const code = await exportHash(p);
+    if (progress === p) exportedHash = code; // si entretanto hubo otro repintado, manda el suyo
   }
 
   function openExport() {

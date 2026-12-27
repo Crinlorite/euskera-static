@@ -10,7 +10,7 @@ const guion = stripTypeScriptTypes(fuente.split('<script lang="ts">')[1].split('
 const copia = guion.slice(guion.indexOf("let exportedHash"));
 const boton = fuente.match(/on:click=\{([^}]*(?:\}[^}]*)?)\}>\s*<svg[\s\S]*?<\/svg>\s*\{t\(locale, 'progress\.export\.title'\)\}/)[1];
 
-function panel() {
+function panel(esperaCodigo = []) {
   const disco = { lecciones: 1 };
   const window = new EventTarget();
   const no = () => false;
@@ -22,7 +22,7 @@ function panel() {
     canRequestReview: no, canCloudSync: no, isCloudSyncEnabled: no, nativePlatform: no,
     isStorageAvailable: () => true, readIndex: () => ({}), appStoreReviewUrl: () => '', t: (_, k) => k,
     todayKey: () => '2026-12-27',
-    getProgress: () => ({ ...disco }), exportHash: async (x) => `P1.${x.lecciones}`,
+    getProgress: () => ({ ...disco }), exportHash: async (x) => { await esperaCodigo.shift(); return `P1.${x.lecciones}`; },
   });
   return { ...p, abrir: () => montar(), disco, window };
 }
@@ -47,5 +47,15 @@ test('con el diálogo ya abierto, lo que guarda otra pestaña también entra', a
   cerrar();                           // al salir de la página deja de escuchar
   p.disco.lecciones = 3;
   p.window.dispatchEvent(new Event('storage')); await espera();
+  assert.equal(p.codigo(), 'P1.2');
+});
+
+test('si el primer cálculo acaba después del segundo, no pisa el código nuevo', async () => {
+  const lento = Promise.withResolvers();
+  const p = panel([lento.promise]);
+  p.abrir();
+  p.disco.lecciones = 2;
+  p.exportar(); await espera();
+  lento.resolve(); await espera();
   assert.equal(p.codigo(), 'P1.2');
 });
