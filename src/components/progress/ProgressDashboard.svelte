@@ -138,13 +138,23 @@
     refresh();
     // Importar un código o desbloquear un logro (cualquier guardado) repinta sin recargar.
     window.addEventListener(PROGRESS_EVENT, refresh);
-    return () => window.removeEventListener(PROGRESS_EVENT, refresh);
+    // Lo que guarda otra pestaña llega por `storage`: sin esto, la copia salía sin ello.
+    window.addEventListener('storage', refresh);
+    return () => {
+      window.removeEventListener(PROGRESS_EVENT, refresh);
+      window.removeEventListener('storage', refresh);
+    };
   });
 
   async function refresh() {
     today = todayKey();
     progress = getProgress();
     exportedHash = await exportHash(progress);
+  }
+
+  function openExport() {
+    void refresh(); // el código se calcula con lo último guardado, no con lo que había al entrar
+    modalMode = 'export';
   }
 
   async function copyHash() {
@@ -291,7 +301,7 @@
   <!-- Copia de seguridad: fila discreta. El botón destacado de la página es el de
        aprender (Continuar, o el repaso si hay pendientes), no este. -->
   <div class="backup">
-    <button class="link-btn" type="button" on:click={() => (modalMode = 'export')}>
+    <button class="link-btn" type="button" on:click={openExport}>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
       {t(locale, 'progress.export.title')}
     </button>
