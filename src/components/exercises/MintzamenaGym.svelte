@@ -306,11 +306,9 @@
     phase = 'ready';
   }
   function reshuffle() {
-    const grababa = phase === 'recording';
     cierraMicro();
-    if (grababa) phase = 'ready';
     phrases = pick10(); idx = 0; heard = ''; hits = []; myUrl = null;
-    if (phase === 'result') phase = 'ready';
+    phase = 'ready'; // también si estaba analizando: ese análisis ya no acaba y el botón se quedaría apagado
   }
 
   $: nOk = hits.filter(Boolean).length;

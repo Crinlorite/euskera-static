@@ -134,3 +134,23 @@ test('pasar de frase mientras se analiza no corrige la frase nueva con la grabac
   assert.equal(g.cuenta.transcritas, 0);
   assert.equal(g.hits().length, 0);
 });
+
+test('«Barajar» mientras se abre el micrófono, se graba o se analiza deja listo para grabar', async () => {
+  const g = gimnasioDePrueba({ modulo: Promise.resolve() });
+  const abriendo = g.startRec();
+  g.reshuffle();
+  await abriendo;
+  assert.equal(g.fase(), 'ready', 'abriendo');
+  await g.startRec();
+  g.reshuffle();
+  assert.equal(g.fase(), 'ready', 'grabando');
+  await g.startRec();
+  g.nodos.at(-1).port.onmessage({ data: voz() });
+  g.stopRec();
+  assert.equal(g.fase(), 'thinking');
+  g.reshuffle();
+  await new Promise((r) => setTimeout(r, 250));
+  assert.equal(g.fase(), 'ready', 'analizando: si no, el botón de grabar se queda apagado');
+  assert.equal(g.cuenta.transcritas, 0);
+  assert.equal(g.abiertas(), 0);
+});
