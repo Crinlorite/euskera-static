@@ -5,7 +5,7 @@ code: 03-deialdiak-habe-nafarroa
 unit: 01-azterketaren-egitura
 level: ega
 order: 3
-title: Deialdiak — convocatorias HABE y Nafarroa
+title: Deialdiak — el EGA de Navarra y el C1 de HABE
 estimatedMinutes: 20
 covers: [ega-calendar]
 exercises:
@@ -18,13 +18,13 @@ exercises:
       - Eusko Jaurlaritzako Hezkuntza Saila
       - Euskaltzaindia
     answer: 1
-    explanation: 'En Navarra el EGA lo convoca el Departamento de Educación del Gobierno de Navarra; en la CAV lo convoca HABE/Hezkuntza Saila.'
+    explanation: 'El EGA lo convoca el Departamento de Educación del Gobierno de Navarra. HABE, en la Comunidad Autónoma Vasca, hace su propio examen de C1.'
   - id: ex-eg-03-mc2
     type: multiple-choice
-    prompt: ¿Cuántas convocatorias EGA suele haber al año en cada territorio?
-    options: ['Una', 'Dos por norma general (primavera y otoño)', 'Cuatro', 'Convocatoria abierta todo el año']
-    answer: 1
-    explanation: 'Tradicionalmente hay dos convocatorias anuales (mayo-junio y septiembre-octubre), aunque las fechas concretas varían cada deialdia.'
+    prompt: ¿Cuántas veces al año se convoca el EGA en Navarra?
+    options: ['Una', 'Dos (primavera y otoño)', 'Cuatro', 'Convocatoria abierta todo el año']
+    answer: 0
+    explanation: 'Hay una convocatoria única al año: la matrícula suele abrirse en noviembre-diciembre y las tres pruebas se reparten entre enero y mayo.'
   - id: ex-eg-03-mc3
     type: multiple-choice
     prompt: '"Izen-ematea" se refiere a…'
@@ -33,14 +33,14 @@ exercises:
     explanation: '"Izen-ematea" es el acto de inscribirse, dar tu nombre. La inscripción tiene plazos cortos publicados en cada deialdia.'
   - id: ex-eg-03-mc4
     type: multiple-choice
-    prompt: Si te inscribes en HABE pero suspendes, ¿puedes presentarte en Navarra en la siguiente convocatoria?
+    prompt: Si suspendes el C1 de HABE, ¿puedes presentarte al EGA en Navarra?
     options:
-      - 'No, las convocatorias son incompatibles.'
+      - 'No, los dos exámenes son incompatibles.'
       - 'Sí, son procesos administrativamente independientes.'
       - 'Solo si vives en Navarra.'
       - 'Solo si pagas una tasa adicional.'
     answer: 1
-    explanation: 'Las convocatorias son independientes: puedes alternar HABE y Nafarroa en distintas deialdiak. El certificado obtenido es equivalente.'
+    explanation: 'Son dos exámenes de organismos distintos y no hace falta vivir en Navarra. Los dos certificados son de nivel C1.'
   - id: ex-eg-03-fc
     type: flashcards
     cards:
@@ -61,55 +61,57 @@ exercises:
       - { eu: emaitzen argitalpena, es: publicación de resultados }
 ---
 
-EGA es **un único certificado** pero hay dos vías administrativas para obtenerlo. Conocer las dos te da más opciones de presentarte y de gestionar el ritmo de tu preparación.
+El **EGA** lo convoca hoy el Gobierno de Navarra. En la Comunidad Autónoma Vasca, el nivel equivalente se acredita con el **examen C1 de HABE**, que es otro examen, con su propio formato. Conocer los dos te da más opciones para presentarte y organizar tu preparación.
 
-## Las dos vías
+## Los dos exámenes
 
-| Territorio | Organismo | Web |
-|---|---|---|
-| Comunidad Autónoma Vasca (Bizkaia, Gipuzkoa, Araba) | Hezkuntza Saila / HABE | habe.euskadi.eus |
-| Comunidad Foral de Navarra | Hezkuntza Departamentua | educacion.navarra.es |
+| Territorio | Examen | Organismo | Web |
+|---|---|---|---|
+| Comunidad Foral de Navarra | EGA | Hezkuntza Departamentua | navarra.es (busca «EGA») |
+| Comunidad Autónoma Vasca (Bizkaia, Gipuzkoa, Araba) | C1 | HABE | habe.euskadi.eus |
 
-El certificado obtenido por cualquiera de las dos vías es **equivalente**: tiene el mismo valor para oposiciones, méritos académicos, perfiles lingüísticos y bolsas de trabajo. La única diferencia visible es el sello del organismo emisor.
+Los dos certificados son de **nivel C1**. Si lo necesitas para una oposición o una bolsa de trabajo, mira en las bases qué títulos aceptan.
 
-## Calendario típico
+> Las pruebas que se explican en este nivel (atarikoa, idatzia y ahozkoa) son las del **EGA de Navarra**. El examen de HABE se organiza de otra manera: consulta su convocatoria.
 
-Históricamente cada organismo convoca **dos deialdiak al año**:
+## Calendario del EGA
 
-- **Deialdia primaveral** — inscripción en febrero-marzo, examen en mayo-junio.
-- **Deialdia otoñal** — inscripción en julio-agosto, examen en septiembre-octubre.
+Hay **una sola deialdia al año**. Las tres pruebas se hacen en días distintos, y a cada una solo pasa quien ha superado la anterior. Como referencia, el calendario de 2027:
 
-Las fechas exactas se publican cada año en el BOPV/BON (Boletines oficiales) y en las webs del organismo. **No te fíes de fechas oídas a otros candidatos**: cada convocatoria se rige por su propia resolución.
+| Paso | Fecha |
+|---|---|
+| Izen-ematea (matrícula) | del 16 de noviembre al 10 de diciembre de 2026 |
+| Atariko proba | 30 de enero |
+| Proba idatzia | 20 de febrero |
+| Ahozko proba | 14 de mayo |
+| Notas definitivas de la oral | 10 de junio |
+
+Las fechas cambian cada año. **No te fíes de las que oigas a otros candidatos**: mira la convocatoria en la web oficial.
+
+## Calendario del C1 de HABE
+
+En la convocatoria abierta de 2026 hubo **dos periodos de examen**, con matrícula en abril y en septiembre. HABE tiene además convocatorias para el alumnado de los euskaltegis y otra por ordenador (HOBE).
 
 ## Inscripción (izen-ematea)
 
-El proceso es similar en ambos territorios:
+En el EGA, los pasos son estos:
 
-1. Te inscribes online en el plazo abierto (entre 10 y 20 días naturales).
-2. Pagas la tasa correspondiente.
-3. El organismo publica una **behin-behineko zerrenda** (lista provisional) de admitidos.
-4. Hay un breve plazo de subsanación.
+1. Te inscribes dentro del plazo, por internet o en persona.
+2. Pagas la tasa.
+3. Se publica la **behin-behineko zerrenda** (lista provisional) de admitidos.
+4. Hay un plazo breve para reclamar.
 5. Se publica la **behin betiko zerrenda** (lista definitiva).
-6. Te llega la convocatoria con sede y hora.
 
-> **Importante:** la inscripción se cierra muy pronto y el sistema se satura el último día. Inscríbete con margen.
+> **Importante:** si se te pasa el plazo del EGA, toca esperar al año siguiente. Apúntate la fecha con tiempo.
 
-## Estrategia entre deialdiak
+## Cómo combinar los dos
 
-Una idea útil que pocos candidatos consideran:
-
-- Si te inscribes a HABE en mayo y no pasas la atariko, puedes inscribirte a **Nafarroa** en septiembre-octubre y volver a intentarlo solo cuatro meses después.
-- Si te quedas en idatzia o ahozkoa, igual: las pruebas no "se guardan" entre convocatorias, pero el siguiente intento es relativamente próximo.
-
-Eso significa que **un suspenso no te aleja un año entero**. Reorganiza, identifica la prueba que falló y vuelve.
+- Si no superas la atariko proba en enero, la siguiente deialdia del EGA es **un año después**.
+- Entretanto puedes presentarte al C1 de HABE, que en 2026 abrió matrícula en abril y en septiembre.
+- Son exámenes distintos: antes de cambiar de uno a otro, practica con modelos del que vayas a hacer.
 
 ## Reclamaciones y revisiones
 
-En ambos organismos hay un plazo (normalmente entre 5 y 10 días hábiles) tras la publicación de resultados para:
+Después de cada prueba del EGA salen primero las notas provisionales y se abre un plazo de **erreklamazioa** muy corto: en 2027 es de dos días. Con las notas definitivas de la oral se puede pedir además la **revisión** de las pruebas. Los plazos exactos están en el calendario de cada deialdia.
 
-- Solicitar **revisión** de tu examen.
-- Presentar **erreklamazioa** formal.
-
-Si reclamas y la reclamación prospera, te suben la nota; si no, queda como estaba. No es habitual que reclamar baje la nota original, pero infórmate de los términos exactos en cada deialdia.
-
-> **Resumen:** dos organismos, dos calendarios al año cada uno, certificado equivalente. Planifica tu próxima convocatoria mirando ambas resoluciones, no solo la que te queda más cerca.
+> **Resumen:** el EGA se convoca en Navarra una vez al año; el C1 de HABE es otro examen y tiene sus propias fechas. Planifica tu preparación mirando los dos calendarios oficiales.

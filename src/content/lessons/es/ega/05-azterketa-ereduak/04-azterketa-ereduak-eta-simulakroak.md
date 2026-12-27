@@ -48,7 +48,7 @@ exercises:
       - { eu: hurrengo astean, es: la próxima semana }
 ---
 
-Esta lección no reproduce textos completos de exámenes pasados —los modelos oficiales históricos están publicados en las webs de HABE y Nafarroa— pero sí presenta **mini-simulacros** diseñados con estructura idéntica a la del examen real. Sirven para entrenar el formato, el ritmo y la decisión bajo presión.
+Esta lección no reproduce textos completos de exámenes pasados —los materiales oficiales están en la web del EGA del Gobierno de Navarra— pero sí presenta **mini-simulacros** diseñados con estructura idéntica a la del examen real. Sirven para entrenar el formato, el ritmo y la decisión bajo presión.
 
 ## Cómo se construyen los modelos EGA históricos
 
@@ -221,7 +221,7 @@ Ondorioa (~30 s)
 
 ## Más allá: practicar con material oficial
 
-Las webs de HABE (habe.euskadi.eus) y del Departamento de Educación de Navarra (educacion.navarra.es) publican modelos oficiales de convocatorias pasadas. Trabájalos en este orden:
+El Gobierno de Navarra publica en la web del EGA materiales oficiales para preparar cada prueba. Trabájalos en este orden:
 
 1. Modelo más reciente: para conocer el formato actual.
 2. Modelos de hace 2-3 años: para ver patrones temáticos.

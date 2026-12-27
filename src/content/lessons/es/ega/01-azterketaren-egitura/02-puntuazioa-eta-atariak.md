@@ -99,6 +99,6 @@ Si superas la atariko con un 70 %, la idatzia con un 13/20 y la ahozkoa con un 9
 
 ## Reclamaciones
 
-Si crees que una de las pruebas se te ha calificado mal, hay un plazo formal para presentar **erreklamazioa**. La revisión la hace el mismo organismo (HABE / Nafarroa) y los plazos son cortos. Puedes ver tu examen corregido y, si la nota cambia, recalcular el resultado global.
+Si crees que una de las pruebas se te ha calificado mal, hay un plazo formal para presentar **erreklamazioa**. La revisión la hace el mismo organismo que convoca el examen y los plazos son muy cortos. Puedes ver tu examen corregido y, si la nota cambia, recalcular el resultado global.
 
 > **Resumen:** 65 % en atariko, 10/20 en idatzia, 10/20 en ahozkoa. Y las tres en la misma convocatoria.

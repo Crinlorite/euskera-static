@@ -28,7 +28,7 @@ exercises:
       - '300 palabras.'
       - '500 palabras.'
     answer: 2
-    explanation: 'HABE exige unas 300 palabras para el artículo de opinión, lo que permite mayor desarrollo argumentativo.'
+    explanation: 'HABE exige 300 palabras como mínimo en el C1, lo que permite mayor desarrollo argumentativo.'
   - id: ex-c1-erre-04-mc3
     type: multiple-choice
     prompt: '¿Qué diferencia estructural permite el formato HABE 300 frente al IVAP 180?'
@@ -85,7 +85,7 @@ exercises:
       - { eu: 'argi eta garbi', es: 'clara y abiertamente' }
 ---
 
-Esta lección reúne los **formatos finales** que vas a encontrar en examen y en escritura formal: artículo de opinión IVAP de 180 palabras, artículo de opinión HABE de 300 palabras, y carta formal argumentativa.
+Esta lección reúne los **formatos finales** que vas a encontrar en examen y en escritura formal: artículo de opinión IVAP de 180 palabras, artículo de opinión HABE de 300 palabras como mínimo, y carta formal argumentativa.
 
 ## IVAP — iritzi-artikulua, ~180 hitz
 
@@ -113,11 +113,13 @@ Esta lección reúne los **formatos finales** que vas a encontrar en examen y en
 
 Si lo intentas, sacrificas profundidad de los argumentos. Mejor **dos argumentos bien sostenidos** que cuatro apurados.
 
-## HABE — iritzi-artikulua, ~300 hitz
+## HABE — iritzi-artikulua, gutxienez 300 hitz
 
 ### Características
 
-- Extensión: en torno a 300 palabras (margen orientativo: 270-330).
+- Extensión: **300 palabras como mínimo**. Si te quedas corto, resta puntos, y con 240 o menos la prueba queda suspendida. Apunta a unas 320.
+- El género puede variar (artículo de opinión, propuesta, resumen de una noticia…) y también pueden pedir dos textos que sumen 300.
+- Tiempo: unos 90 minutos.
 - Estructura: sarrera + 2-3 argumentos + contraargumento + conclusión.
 - Permite mayor profundidad argumentativa que IVAP.
 
@@ -186,8 +188,8 @@ Cierra con lo que pides o la postura final.
 
 ## Errores típicos en los tres formatos
 
-- **Pasarse de palabras** — superar 200 (IVAP) o 330 (HABE) penaliza.
-- **Quedarse corto** — bajar de 150 (IVAP) o 270 (HABE) implica desarrollo insuficiente.
+- **Pasarse mucho de palabras** — en IVAP, no superes las 200; en HABE no hay máximo, pero alargarse trae más errores.
+- **Quedarse corto** — bajar de 150 en IVAP implica desarrollo insuficiente; en HABE, bajar de 300 resta puntos.
 - **Saludo coloquial en carta formal** — *"Kaixo lagun!"* mata la tarea.
 - **Ausencia de tesis** — el corrector busca la línea que la enuncia. Si no aparece, baja la nota.
 - **Conclusión vacía** — *"Hori da nire iritzia, eskerrik asko."* no es conclusión.
@@ -214,4 +216,4 @@ Cierra con lo que pides o la postura final.
 >
 > *Hortaz, [síntesis + proyección].* (40-55)
 
-> **Pista de examen:** después de escribir el borrador, **cuenta las palabras**. Si te sales por arriba o por abajo más de un 15 %, reescribe. Mejor cinco minutos recortando que diez justificándote.
+> **Pista de examen:** después de escribir el borrador, **cuenta las palabras**. En HABE, asegúrate de llegar a 300; en IVAP, si te sales más de un 15 %, reescribe. Mejor cinco minutos recortando que diez justificándote.

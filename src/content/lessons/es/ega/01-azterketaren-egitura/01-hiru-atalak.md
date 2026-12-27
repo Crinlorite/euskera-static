@@ -66,7 +66,7 @@ exercises:
       - { eu: ez gai, es: no apto / suspenso }
 ---
 
-El **EGA** (Euskararen Gaitasun Agiria) es el certificado de competencia general en euskera. Tanto el Gobierno Vasco como el Gobierno de Navarra lo convocan en deialdiak diferenciados, pero la estructura del examen es esencialmente la misma: **tres pruebas eliminatorias** que se realizan en este orden.
+El **EGA** (Euskararen Gaitasun Agiria) es el certificado de competencia general en euskera. Hoy lo convoca el Gobierno de Navarra, una vez al año, y consta de **tres pruebas eliminatorias** que se realizan en este orden.
 
 ## Las tres atalak
 
@@ -94,8 +94,8 @@ El orden no es casual. La **atariko proba** funciona como filtro: solo quien sup
 
 > **Estrategia de cabeza:** muchos candidatos llegan al examen con la idea de "irlo a tantear". El EGA no se aprueba a la primera por suerte. Si no controlas con holgura el nivel C1 efectivo en las tres habilidades, posponer una convocatoria suele ser más rentable que presentarte a ciegas.
 
-## Diferencias HABE / Nafarroa
+## ¿Y HABE?
 
-Los dos organismos convocan EGA con la misma denominación pero hay diferencias administrativas (fechas, sedes, tasas, número de convocatorias por año). En el contenido y la estructura del examen las diferencias son mínimas: el formato de la atariko, el número de redacciones, la lógica de la oral son equivalentes. Lo verás en la unidad de calendario.
+En la Comunidad Autónoma Vasca, el nivel equivalente se acredita con el examen **C1 de HABE**. Es otro examen, con su propio formato y sus propias fechas. Lo verás en la lección de convocatorias.
 
 > **Resumen:** tres pruebas, tres aprobados independientes. La atariko filtra, la idatzia define, la ahozkoa confirma.
