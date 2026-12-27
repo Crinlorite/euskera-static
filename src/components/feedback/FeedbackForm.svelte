@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount, onDestroy } from 'svelte';
+  import { onMount, onDestroy, tick } from 'svelte';
   import { t as ui } from '../../i18n/ui';
   import type { LocaleCode } from '../../i18n/config';
   import type { StringKey } from '../../i18n/ui';
@@ -77,12 +77,15 @@
     document.head.appendChild(s);
   });
 
-  onDestroy(() => {
+  function removeTurnstile() {
     if (typeof window !== 'undefined' && window.turnstile && widgetId) {
       try { window.turnstile.remove(widgetId); } catch { /* ignore */ }
-      widgetId = null;
     }
-  });
+    widgetId = null;
+    turnstileToken = '';
+  }
+
+  onDestroy(removeTurnstile);
 
   async function handleSubmit(e: Event) {
     e.preventDefault();
@@ -138,7 +141,7 @@
       title = '';
       description = '';
       email = '';
-      resetTurnstile();
+      removeTurnstile(); // la tarjeta de «enviado» quita el formulario, y el widget con él
     } catch {
       error = ui(locale, 'fb.err.net');
       resetTurnstile();
@@ -147,9 +150,12 @@
     }
   }
 
-  function reset() {
+  async function reset() {
+    removeTurnstile();
     result = null;
     error = '';
+    await tick(); // hasta que el formulario vuelve no hay dónde pintar el widget
+    renderTurnstile();
   }
 </script>
 
