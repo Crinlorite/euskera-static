@@ -38,7 +38,3 @@ es/hiztegia/zortzi-orduro/
 es/hiztegia/merkealdiak/
 # «Sukaldatu» no lo recomienda Euskaltzaindia: kozinatu. Redirige (_redirects).
 es/hiztegia/sukaldatzea/
-# 27-dic-2026 — Hiztegia: *asegurua*, *enpresaria* y *moderno* cambian de forma en la lección. Redirigen (_redirects).
-es/hiztegia/aseguru/
-es/hiztegia/enpresari/
-es/hiztegia/modernoa/
