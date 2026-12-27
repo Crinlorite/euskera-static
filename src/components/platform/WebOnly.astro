@@ -30,6 +30,10 @@
 //
 // Con `android`, el bloque sale también en la app de Android (no en la de iOS).
 // Lo decide el mismo script de RootLayout y también falla en cerrado.
+//
+// 🔴 El alta a las novedades por correo NO sale en la app de iOS. Antes de enseñarla
+// ahí hay que declarar en la ficha de App Store el correo para «publicidad o marketing
+// del desarrollador»: la excepción de los comentarios voluntarios no la cubre.
 interface Props { android?: boolean }
 const { android = false } = Astro.props;
 ---

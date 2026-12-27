@@ -236,6 +236,8 @@
     </label>
 
     <p class="contact-note">{ui(locale, 'fb.contact.note')}</p>
+    <!-- Lo que viaja en `context` al enviar. Si cambia, cambia también este texto. -->
+    <p class="contact-note">{ui(locale, 'fb.sends')}</p>
 
     <div class="honeypot" aria-hidden="true">
       <label>{ui(locale, 'fb.honeypot')}
