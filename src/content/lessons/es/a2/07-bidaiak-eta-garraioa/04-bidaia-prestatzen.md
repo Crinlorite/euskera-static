@@ -51,7 +51,7 @@ exercises:
       - { eu: 'bainujantzia', es: 'el bañador' }
       - { eu: 'eguzkitako krema', es: 'la crema solar' }
       - { eu: 'kargagailua', es: 'el cargador' }
-      - { eu: 'aseguru', es: 'el seguro' }
+      - { eu: 'asegurua', es: 'el seguro' }
       - { eu: 'prestatu', es: 'preparar' }
       - { eu: 'sartu', es: 'meter' }
       - { eu: 'ahaztu', es: 'olvidar' }

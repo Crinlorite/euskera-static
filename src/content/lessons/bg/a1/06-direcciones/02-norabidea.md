@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" или "jarraitu aurrera" — и двете са правилни за "върви направо".'
 - id: ex-no-mc3
   type: multiple-choice

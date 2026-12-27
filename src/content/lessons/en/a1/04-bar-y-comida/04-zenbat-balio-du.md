@@ -42,6 +42,7 @@ exercises:
   prompt: I'll have two coffees = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: For "multiple things," you use *ditut* instead of *dut*.
 - id: ex-zbd-fc
   type: flashcards

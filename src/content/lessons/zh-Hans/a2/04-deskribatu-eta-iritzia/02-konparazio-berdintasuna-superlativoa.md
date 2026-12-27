@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena*（或 *hoberena*）= “最好的”。*Onena* 是规则变化（*on* + *-ena*）；*hoberena* 建立在 *hobe* 之上。"
@@ -36,6 +36,7 @@ exercises:
   prompt: 这是最美的电影 = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 最高级：形容词 + -ena。*Polita → politena*。
 - id: ex-a2-de2-fc
   type: flashcards

@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (o *hoberena*) = \"el/la meyor\". *Onena* ye regular (*on* + *-ena*); *hoberena* fórmase sobre *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: Ye la película más guapa = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Superlativu: axetivu + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

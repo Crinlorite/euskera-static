@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: 在十二点
   - eu: ordu bietan
-    es: 在两点（整）
+    es: "在两点"
   - eu: bost eta erdietan
     es: 在五点半
   - eu: lanera

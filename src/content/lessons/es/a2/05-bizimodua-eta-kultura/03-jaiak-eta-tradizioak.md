@@ -71,7 +71,7 @@ Esta lección te da las herramientas para hablar de **fiestas y costumbres** y p
 | 31 de diciembre | *Urtezahar* | Nochevieja |
 | 24 de diciembre | *Olentzero* | Personaje carbonero que trae regalos |
 | Febrero / marzo | *Inauteriak / Aratusteak* | Carnavales |
-| 5 de febrero | *Santa Agata* (popular: *Santa Ageda*) | Cantos tradicionales por las casas |
+| 4 de febrero (víspera) | *Santa Agata* (popular: *Santa Ageda*) | Cantos tradicionales por las casas |
 | Cada dos años | *Korrika* | Carrera popular a favor del euskera |
 | Agosto | *Aste Nagusia* | Semana Grande de Bilbao |
 | Local (cada pueblo) | *Herriko jaiak* | Fiestas del pueblo |

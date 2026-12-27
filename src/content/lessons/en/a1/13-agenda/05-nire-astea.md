@@ -39,6 +39,7 @@ exercises:
   prompt: '"Next week I''ll have exams" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "next". *Datorren astean* — "next week".'
 - id: ex-nast-fb2
   type: fill-in-blank

@@ -97,7 +97,7 @@ Jede Mahlzeit des Tages hat im Baskischen ihren eigenen Namen. Diese zu kennen, 
 |---|---|---|
 | *gosaria* | Frühstück | morgens |
 | *hamaiketakoa* | Vormittagsimbiss | gegen 11 Uhr |
-| *bazkaria* | Mittagessen (die Hauptmahlzeit) | 13-14 Uhr |
+| *bazkaria* | Mittagessen (die Hauptmahlzeit) | 13-15 Uhr |
 | *askaria* | Nachmittagsimbiss | nachmittags |
 | *afaria* | Abendessen | abends |
 
@@ -134,4 +134,4 @@ Um auf Baskisch „Ich habe Hunger“ / „Ich habe Durst“ zu sagen, nimmt man
 - *Afari ona prestatu dugu.* — Wir haben ein gutes Abendessen zubereitet.
 - *Gose naiz, zer dago jateko?* — Ich habe Hunger, was gibt es zu essen?
 
-> **Kultureller Hinweis:** Die Essenszeiten im Baskenland (*Euskal Herria*) ähneln denen auf der restlichen Iberischen Halbinsel: frühes Frühstück, *hamaiketako* gegen elf, *bazkaria* gegen 14-15 Uhr, Nachmittagsimbiss gegen 18 Uhr und Abendessen um 21 Uhr oder später.
+> **Kultureller Hinweis:** Die Essenszeiten im Baskenland (*Euskal Herria*) ähneln denen auf der restlichen Iberischen Halbinsel: frühes Frühstück, *hamaiketako* gegen elf, *bazkaria* gegen 13-15 Uhr, Nachmittagsimbiss gegen 18 Uhr und Abendessen um 21 Uhr oder später.

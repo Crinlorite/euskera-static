@@ -125,11 +125,11 @@ Eine typische Beschreibung eines Stadtviertels oder Dorfes folgt diesem Aufbau:
 | *ertain* | mittelgroß |
 | *polit* | schön |
 | *itsusi* | hässlich |
-| *zaharra* | alt |
-| *berria* | neu |
+| *zahar* | alt |
+| *berri* | neu |
 | *lasai* | ruhig |
 | *jendetsu* | belebt |
-| *modernoa* | modern |
+| *moderno* | modern |
 | *erdigunean* | im Zentrum |
 | *kanpoaldean* | am Stadtrand |
 

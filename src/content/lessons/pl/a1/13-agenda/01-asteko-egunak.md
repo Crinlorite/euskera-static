@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 'Sufiks *-ero* oznacza „każdy / co”: *astelehenero* = „w każdy poniedziałek”.'
 - id: ex-eg-fc
   type: flashcards

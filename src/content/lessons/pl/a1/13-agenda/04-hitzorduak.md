@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Opcje 1 i 3 są poprawne
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'W języku baskijskim szyk zdania jest elastyczny: zarówno *Bostetan bilera dut*, jak i *Bilera dut bostetan* są poprawne.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Około dziewiątej" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — „około”. *Bederatziak aldera* — „około dziewiątej”.'
 - id: ex-hit-fc
   type: flashcards

@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Cosa significa "Ahaztu zait"?
   options:
-  - L'ho dimenticato
+  - "Lo dimenticherò"
   - Mi si è dimenticato (mi è passato di mente)
   - L'ho dimenticato/a (lui/lei)
   - Mi ha dimenticato (lui)
@@ -118,6 +118,7 @@ Per NOR **plurale**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbi con questo schema

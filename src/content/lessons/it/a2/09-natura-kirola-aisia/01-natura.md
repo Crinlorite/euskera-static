@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" significa che siete saliti…'
+  prompt: '"Gailurrera igo gara" significa che siamo saliti…'
   options:
   - Al treno
   - In cima

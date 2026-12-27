@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Que significa "Ahaztu zait"?
   options:
-  - Esquecino
+  - "Esquecereino"
   - Esquecéuseme
   - Esquecino (a el/ela)
   - Esqueceume (el a min)
@@ -118,6 +118,7 @@ Para NOR **plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbos con este patrón

@@ -97,7 +97,7 @@ Each meal of the day has its name in Basque, and knowing them will help you talk
 |---|---|---|
 | *gosaria* | breakfast | morning |
 | *hamaiketakoa* | mid-morning snack | around 11 a.m. |
-| *bazkaria* | lunch (the main meal) | 1-2 p.m. |
+| *bazkaria* | lunch (the main meal) | 1-3 p.m. |
 | *askaria* | afternoon snack | afternoon |
 | *afaria* | dinner | evening |
 
@@ -134,4 +134,4 @@ To say "I'm hungry" / "I'm thirsty", the simplest option in Basque is the verb *
 - *Afari ona prestatu dugu.* — We have prepared a good dinner.
 - *Gose naiz, zer dago jateko?* — I'm hungry, what is there to eat?
 
-> **Cultural note:** meal times in the Basque Country are usually similar to the rest of the peninsula: early breakfast, *hamaiketako* around eleven, *bazkaria* around 2-3 p.m., afternoon snack around 6 p.m., dinner at 9 p.m. or later.
+> **Cultural note:** meal times in the Basque Country are usually similar to the rest of the peninsula: early breakfast, *hamaiketako* around eleven, *bazkaria* around 1-3 p.m., afternoon snack around 6 p.m., dinner at 9 p.m. or later.

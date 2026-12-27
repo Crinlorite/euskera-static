@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara"는 여러분이 ...에 올랐다는 뜻입니다.'
+  prompt: '"Gailurrera igo gara"는 우리가 ...에 올랐다는 뜻입니다.'
   options:
   - 기차에
   - 정상에

@@ -34,7 +34,7 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "“我能用卡支付吗？” = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu"]
+  answers: ["ordain", "ordaindu", paga, pagatu]
   explanation: "*Ordaindu* — 支付。*Ordain dezaket?* — “我能支付吗？”。也可以说 *ordaindu dezaket*。"
 - id: ex-kont-fb2
   type: fill-in-blank

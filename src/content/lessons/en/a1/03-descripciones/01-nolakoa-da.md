@@ -145,4 +145,4 @@ The pattern is very regular. The adjective always takes the `-a` article:
 - **Hura oso polita da.** — He/she is very pretty. (*oso* = very)
 - **Ez naiz oso lodia.** — I am not very fat.
 
-> To soften, use **oso** (very) or **nahiko** (quite/rather): *nahiko altua naiz* ("I am quite tall"). To negate, you put **ez** before the verb, as you already saw with *izan*.
+> To adjust the intensity, use **oso** (very) or **nahiko** (quite/rather): *nahiko altua naiz* ("I am quite tall"). To negate, you put **ez** before the verb, as you already saw with *izan*.

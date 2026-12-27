@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 后缀 *-ero* 表示“每个”：*astelehenero* = “每个星期一”。
 - id: ex-eg-fc
   type: flashcards

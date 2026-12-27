@@ -82,7 +82,7 @@ Esta lleición date les ferramientes pa falar de **fiestes y costumes** y pa **c
 | 31 d'avientu | *Urtezahar* | Nuechevieya |
 | 24 d'avientu | *Olentzero* | Personaxe carboneru que trai regalos |
 | Febreru / marzu | *Inauteriak / Aratusteak* | Antroxos |
-| 5 de febreru | *Santa Agata* (popular: *Santa Ageda*) | Cantares tradicionales peles cases |
+| 4 de febreru (víspora) | *Santa Agata* (popular: *Santa Ageda*) | Cantares tradicionales peles cases |
 | Cada dos años | *Korrika* | Carrera popular a favor del eusquera |
 | Agostu | *Aste Nagusia* | Selmana Grande de Bilbao |
 | Llocal (cada pueblu) | *Herriko jaiak* | Fiestes del pueblu |

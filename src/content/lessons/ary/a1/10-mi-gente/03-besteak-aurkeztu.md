@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: باش تقدم، كتستعمل اسم الإشارة "hau" (هادا/هادي) + الفاعل + "da" (الشخص الثالث المفرد).
+  explanation: باش تقدم، كتستعمل اسم الإشارة "hau" (هادا/هادي) + *nire laguna* + "da" (الشخص الثالث المفرد).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: هو جاري = ___ nire bizilaguna da.

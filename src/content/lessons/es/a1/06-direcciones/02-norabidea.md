@@ -34,7 +34,7 @@ exercises:
   - id: ex-no-fb1
     type: fill-in-blank
     prompt: 'Sigue recto = ___ aurrera.'
-    answers: [Segi, segi, Jarraitu, jarraitu]
+    answers: [Segi, segi, Jarraitu, jarraitu, jo]
     explanation: '"Segi aurrera" o "jarraitu aurrera" — ambos válidos para "sigue recto".'
   - id: ex-no-mc3
     type: multiple-choice

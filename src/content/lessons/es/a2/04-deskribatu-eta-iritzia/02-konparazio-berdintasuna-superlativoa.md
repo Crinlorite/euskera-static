@@ -18,13 +18,13 @@ exercises:
   - id: ex-a2-de2-mc2
     type: multiple-choice
     prompt: '¿Cómo se dice "el mejor"?'
-    options: [hobea, hobeagoa, hoberena / onena, oso ona]
+    options: [hobea, hobeagoa, onena, oso ona]
     answer: 2
     explanation: '*Onena* (o *hoberena*) = "el/la mejor". *Onena* es regular (*on* + *-ena*); *hoberena* se forma sobre *hobe*.'
   - id: ex-a2-de2-fb1
     type: fill-in-blank
     prompt: 'Es la película más bonita = Filmik ___ da.'
-    answers: [politena]
+    answers: [politena, ederrena]
     explanation: 'Superlativo: adjetivo + -ena. *Polita → politena*.'
   - id: ex-a2-de2-fc
     type: flashcards

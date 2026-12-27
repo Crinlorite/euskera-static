@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: 소개할 때는 지시사 "hau"(이 사람/이것) + 주어 + "da"(3인칭 단수)를 사용합니다.
+  explanation: 소개할 때는 지시사 "hau"(이 사람/이것) + *nire laguna* + "da"(3인칭 단수)를 사용합니다.
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: 그는 제 이웃입니다 = ___ nire bizilaguna da.

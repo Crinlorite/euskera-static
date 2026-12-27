@@ -97,7 +97,7 @@ Cada àpat del dia té el seu nom en basc, i conèixer-los t'ajudarà a parlar d
 |---|---|---|
 | *gosaria* | esmorzar | matí |
 | *hamaiketakoa* | mos de mig matí | cap a les 11h |
-| *bazkaria* | dinar (el principal) | 13h-14h |
+| *bazkaria* | dinar (el principal) | 13h-15h |
 | *askaria* | berenar | tarda |
 | *afaria* | sopar | nit |
 
@@ -134,4 +134,4 @@ Per dir "tinc gana" / "tinc set" en basc, el més senzill és fer servir el verb
 - *Afari ona prestatu dugu.* — Hem preparat un bon sopar.
 - *Gose naiz, zer dago jateko?* — Tinc gana, què hi ha per menjar?
 
-> **Nota cultural:** els horaris dels àpats a Euskal Herria solen ser semblants als de la resta de la península: esmorzar d'hora, *hamaiketako* cap a les onze, *bazkaria* cap a les 14h-15h, berenar cap a les 18h, sopar a les 21h o més tard.
+> **Nota cultural:** els horaris dels àpats a Euskal Herria solen ser semblants als de la resta de la península: esmorzar d'hora, *hamaiketako* cap a les onze, *bazkaria* cap a les 13h-15h, berenar cap a les 18h, sopar a les 21h o més tard.

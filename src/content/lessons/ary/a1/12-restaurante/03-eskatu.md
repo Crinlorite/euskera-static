@@ -42,6 +42,7 @@ exercises:
   prompt: '"فالطبق الثاني، اللحم" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "فالثاني (للطبق الثاني)". *Haragia* — اللحم.'
 - id: ex-esk-fc
   type: flashcards

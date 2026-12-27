@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "'전부 얼마예요?' = Zenbat da ___?"
-  answers: ["dena", "denera"]
+  answers: ["dena", "denera", guztia, guztira]
   explanation: "*Dena*는 '전부'를 의미합니다."
 - id: ex-eros-fb2
   type: fill-in-blank

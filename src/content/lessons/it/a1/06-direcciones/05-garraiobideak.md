@@ -111,7 +111,7 @@ Entrambe le forme (*Nola* e *Zerez*) sono valide e frequenti. *Nola* è più gen
 | furgoneta | **furgonetaz** | in furgone |
 | zaldi (cavallo) | **zaldiz** | a cavallo |
 
-> Il suffisso è **`-z`** dopo una vocale e **`-ez`** dopo una consonante (*autobus → autobusez*). In pratica, quasi tutti i nomi dei mezzi di trasporto finiscono per vocale, quindi la formula base è: **mezzo + z**. Per strada sentirai anche *kotxez*; Euskaltzaindia raccomanda *auto* (*autoz*).
+> Il suffisso è **`-z`** dopo una vocale e **`-ez`** dopo una consonante (*autobus → autobusez*). In pratica, molti nomi dei mezzi di trasporto finiscono per vocale, quindi la formula base è: **mezzo + z**. Per strada sentirai anche *kotxez*; Euskaltzaindia raccomanda *auto* (*autoz*).
 
 ## Esempi completi
 

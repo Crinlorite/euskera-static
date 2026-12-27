@@ -34,7 +34,7 @@ exercises:
   explanation: "Die Szene, die Beschreibung und Gewohnheiten stehen im Imperfekt. Die punktuellen Handlungen, die die Geschichte voranbringen, stehen im *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Vor einem Monat fuhr ich nach Donosti = *Duela hilabete Donostira joan* ___ .
+  prompt: Vor einem Monat fuhr ich nach Donosti = *Duela hilabete Donostiara joan* ___ .
   answers:
   - nintzen
   explanation: 'Punktuelles Ereignis in der Vergangenheit: *Partizip + nintzen*.'
@@ -120,8 +120,8 @@ Um zu verketten, was passiert ist:
 | Zuerst / am Anfang | *Lehenengo* / *Hasieran* |
 | Danach / anschließend | *Ondoren* |
 | Dann | *Gero* |
-| Später | *Geroago* |
-| Noch später | *Beranduago* |
+| Später | *Ondoren* |
+| Noch später | *Geroago / Beranduago* |
 | Währenddessen | *Bitartean* |
 | Plötzlich | *Bat-batean* |
 | Da / dann | *Orduan* |
@@ -157,7 +157,7 @@ Diese Strukturen kommen in jeder Biografie oder persönlichen Erzählung vor:
 
 ## Beispieltext: eine kleine Biografie
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

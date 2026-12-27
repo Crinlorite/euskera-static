@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: What does "Ahaztu zait" mean?
   options:
-  - I have forgotten them
+  - "I will forget it"
   - I have forgotten
   - I have forgotten him/her
   - He has forgotten me
@@ -118,6 +118,7 @@ For **plural** NOR:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbs with this pattern

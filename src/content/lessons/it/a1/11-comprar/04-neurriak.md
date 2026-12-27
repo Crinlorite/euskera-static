@@ -118,7 +118,7 @@ L'ordine è importante:
 
 Esempi tipici dal fruttivendolo:
 
-- *Gehiago, mesedez.* — Un po' di più, per favore.
+- *Pixka bat gehiago, mesedez.* — Un po' di più, per favore.
 - *Hori da, nahikoa da.* — Ecco, basta così.
 - *Gutxiago, mesedez.* — Meno, per favore.
 

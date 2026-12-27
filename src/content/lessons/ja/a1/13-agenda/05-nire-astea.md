@@ -39,6 +39,7 @@ exercises:
   prompt: '"来週、試験があります" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — 「来る」。*Datorren astean* — 「来週」。'
 - id: ex-nast-fb2
   type: fill-in-blank

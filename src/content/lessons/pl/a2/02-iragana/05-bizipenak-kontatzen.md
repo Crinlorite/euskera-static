@@ -34,7 +34,7 @@ exercises:
   explanation: "Scenę, opisy i zwyczaje wyraża się w czasie niedokonanym (*ez-burutua*). Jednorazowe czynności, które posuwają akcję do przodu, wyraża się w czasie dokonanym (*burutua*)."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Miesiąc temu pojechałem/am do Donosti = *Duela hilabete Donostira joan* ___ .
+  prompt: Miesiąc temu pojechałem/am do Donosti = *Duela hilabete Donostiara joan* ___ .
   answers:
   - nintzen
   explanation: 'Jednorazowe wydarzenie z przeszłości: *imiesłów + nintzen*.'
@@ -120,8 +120,8 @@ Aby połączyć to, co się wydarzyło:
 | Najpierw / na początku | *Lehenengo* / *Hasieran* |
 | Następnie | *Ondoren* |
 | Potem | *Gero* |
-| Później | *Geroago* |
-| Jeszcze później | *Beranduago* |
+| Później | *Ondoren* |
+| Jeszcze później | *Geroago / Beranduago* |
 | W międzyczasie | *Bitartean* |
 | Nagle | *Bat-batean* |
 | Wtedy | *Orduan* |
@@ -157,7 +157,7 @@ Te struktury pojawiają się w każdej biografii lub opowieści osobistej:
 
 ## Tekst modelowy: krótka biografia
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

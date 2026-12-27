@@ -224,7 +224,7 @@ exercises:
 |---|---|
 | ...도 ...도 아니다 | *Ez... ez...* |
 | ...와 ... 둘 다 | *Bai... bai...* / *Hala... nola...* |
-| ...뿐만 아니라 ...도 | *Ez bakarrik..., baita ere...* |
+| ...뿐만 아니라 ...도 | *Ez bakarrik..., baita ... ere* |
 | ...도 또한 (포함) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Anboto도 Olatz도 오지 않았어요.

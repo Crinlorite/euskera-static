@@ -118,7 +118,7 @@ Kolejność jest istotna:
 
 Typowe przykłady w warzywniaku:
 
-- *Gehiago, mesedez.* — Trochę więcej, proszę.
+- *Pixka bat gehiago, mesedez.* — Trochę więcej, proszę.
 - *Hori da, nahikoa da.* — Zgadza się, wystarczy.
 - *Gutxiago, mesedez.* — Mniej, proszę.
 

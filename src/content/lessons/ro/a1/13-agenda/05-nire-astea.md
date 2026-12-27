@@ -39,6 +39,7 @@ exercises:
   prompt: '"Săptămâna viitoare voi avea examene" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — „care vine”. *Datorren astean* — „săptămâna viitoare”.'
 - id: ex-nast-fb2
   type: fill-in-blank

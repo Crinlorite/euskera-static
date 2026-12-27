@@ -34,7 +34,7 @@ exercises:
   explanation: "The scene, descriptions, and habits use the imperfect. The specific actions that move the story forward use the *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: A month ago I went to Donosti = Duela hilabete Donostira joan ___ .
+  prompt: A month ago I went to Donosti = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Specific past event: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ To link what happened:
 | First / at the beginning | *Lehenengo* / *Hasieran* |
 | Next | *Ondoren* |
 | Then | *Gero* |
-| Afterwards | *Geroago* |
-| Later | *Beranduago* |
+| Afterwards | *Ondoren* |
+| Later | *Geroago / Beranduago* |
 | Meanwhile | *Bitartean* |
 | Suddenly | *Bat-batean* |
 | Then | *Orduan* |
@@ -157,7 +157,7 @@ These structures appear in any biography or personal story:
 
 ## Model Text: A Short Biography
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

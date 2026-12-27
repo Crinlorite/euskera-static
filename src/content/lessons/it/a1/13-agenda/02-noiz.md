@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — "prossimo/a" (letteralmente: "che viene"). *Datorren astean* è la forma standard.'
 - id: ex-noiz-fb2
   type: fill-in-blank

@@ -169,4 +169,4 @@ Gyors példák:
 >
 > — *Bai, hor dago!* — Igen, ott van!
 
-> **Trükk:** minden helyzetet jelölő szóban már benne van az `-an` toldalék (*aurr-ean*, *atz-ean*, *azp-ian*…). Semmit sem kell hozzátenned.
+> **Trükk:** minden helyzetet jelölő szóban már benne van az `-an` toldalék (*aurre-an*, *atze-an*, *azpi-an*…). Semmit sem kell hozzátenned.

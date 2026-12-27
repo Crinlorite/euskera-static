@@ -94,7 +94,7 @@ Las dos formas (*Nola* y *Zerez*) son válidas y frecuentes. *Nola* es más gene
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (caballo) | **zaldiz** | a caballo |
 
-> El sufijo es **`-z`** tras vocal y **`-ez`** tras consonante (*autobus → autobusez*). En la práctica, casi todos los nombres de transporte acaban en vocal, así que la fórmula básica es: **medio + z**. En la calle oirás también *kotxez*; Euskaltzaindia recomienda *auto* (*autoz*).
+> El sufijo es **`-z`** tras vocal y **`-ez`** tras consonante (*autobus → autobusez*). En la práctica, muchos nombres de transporte acaban en vocal, así que la fórmula básica es: **medio + z**. En la calle oirás también *kotxez*; Euskaltzaindia recomienda *auto* (*autoz*).
 
 ## Ejemplos completos
 

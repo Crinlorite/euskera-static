@@ -111,7 +111,7 @@ Les deux formes (*Nola* et *Zerez*) sont valides et fréquentes. *Nola* est plus
 | furgoneta | **furgonetaz** | en fourgonnette |
 | zaldi (cheval) | **zaldiz** | à cheval |
 
-> Le suffixe est **`-z`** après une voyelle et **`-ez`** après une consonne (*autobus → autobusez*). En pratique, presque tous les noms de transport se terminent par une voyelle, donc la formule de base est : **moyen + z**. Dans la rue, on entend aussi *kotxez* ; Euskaltzaindia recommande *auto* (*autoz*).
+> Le suffixe est **`-z`** après une voyelle et **`-ez`** après une consonne (*autobus → autobusez*). En pratique, beaucoup de noms de transport se terminent par une voyelle, donc la formule de base est : **moyen + z**. Dans la rue, on entend aussi *kotxez* ; Euskaltzaindia recommande *auto* (*autoz*).
 
 ## Exemples complets
 

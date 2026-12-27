@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — "el/la que ve" (literalment: "que ve"). *Datorren astean* és la forma estàndard.'
 - id: ex-noiz-fb2
   type: fill-in-blank

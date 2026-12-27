@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" معناها بلي طلعتو…'
+  prompt: '"Gailurrera igo gara" معناها بلي طلعنا…'
   options:
   - للتران
   - للقمة

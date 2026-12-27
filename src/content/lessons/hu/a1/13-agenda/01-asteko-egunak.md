@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 'Az *-ero* toldalék jelentése "minden": *astelehenero* = "minden hétfőn".'
 - id: ex-eg-fc
   type: flashcards

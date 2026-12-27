@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (walla *hoberena*) = \"bi gën a baax\". *Onena* topp na sàrt bi (*on* + *-ena*); *hoberena* dañu ko def ci *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: Film bi gën a rafet la = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Superlatif: melokaan + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

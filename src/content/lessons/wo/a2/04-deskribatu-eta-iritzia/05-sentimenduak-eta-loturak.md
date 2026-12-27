@@ -224,7 +224,7 @@ Mbind yii di feeñ ci bépp egzame bu A2:
 |---|---|
 | Du… du… | *Ez... ez...* |
 | Ci… ak ci… | *Bai... bai...* / *Hala... nola...* |
-| Du rekk…, itam… | *Ez bakarrik..., baita ere...* |
+| Du rekk…, itam… | *Ez bakarrik..., baita ... ere* |
 | …itam | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Du Anboto du Olatz, ñëwuñu.

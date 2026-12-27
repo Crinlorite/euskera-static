@@ -34,7 +34,7 @@ exercises:
   explanation: "المشهد والوصف والعادات تأتي في الماضي الناقص. أما الأحداث المحددة التي تدفع القصة إلى الأمام فتأتي في صيغة *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: ذهبت إلى *Donosti* قبل شهر = *Duela hilabete Donostira joan* ___ .
+  prompt: ذهبت إلى *Donosti* قبل شهر = *Duela hilabete Donostiara joan* ___ .
   answers:
   - nintzen
   explanation: 'حدث محدد في الماضي: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ exercises:
 | أولاً / في البداية | *Lehenengo* / *Hasieran* |
 | بعد ذلك | *Ondoren* |
 | ثم | *Gero* |
-| بعدها | *Geroago* |
-| لاحقًا | *Beranduago* |
+| بعدها | *Ondoren* |
+| لاحقًا | *Geroago / Beranduago* |
 | في هذه الأثناء | *Bitartean* |
 | فجأة | *Bat-batean* |
 | حينها / عندئذ | *Orduan* |
@@ -157,7 +157,7 @@ exercises:
 
 ## نص نموذجي: سيرة ذاتية قصيرة
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

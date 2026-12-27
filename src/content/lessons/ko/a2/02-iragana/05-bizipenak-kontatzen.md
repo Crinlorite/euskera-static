@@ -34,7 +34,7 @@ exercises:
   explanation: "장면, 묘사, 습관은 미완료 과거로 표현합니다. 이야기를 진행시키는 특정 시점의 행동은 burutua로 표현합니다."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: 한 달 전에 Donosti에 갔습니다 = Duela hilabete Donostira joan ___ .
+  prompt: 한 달 전에 Donosti에 갔습니다 = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: '과거의 특정 시점 사건: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ exercises:
 | 처음에 / 맨 처음에 | *Lehenengo* / *Hasieran* |
 | 그다음에 | *Ondoren* |
 | 그리고 나서 | *Gero* |
-| 그 후에 | *Geroago* |
-| 나중에 | *Beranduago* |
+| 그 후에 | *Ondoren* |
+| 나중에 | *Geroago / Beranduago* |
 | 그러는 동안 | *Bitartean* |
 | 갑자기 | *Bat-batean* |
 | 그때 | *Orduan* |
@@ -157,7 +157,7 @@ exercises:
 
 ## 예문: 짧은 전기
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

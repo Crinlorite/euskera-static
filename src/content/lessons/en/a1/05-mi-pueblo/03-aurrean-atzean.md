@@ -169,4 +169,4 @@ Quick examples:
 >
 > — *Bai, hor dago!* — Yes, there it is!
 
-> **Tip:** all these positions already include the `-an` suffix (*aurr-ean*, *atz-ean*, *azp-ian*…). You don't need to add anything else.
+> **Tip:** all these positions already include the `-an` suffix (*aurre-an*, *atze-an*, *azpi-an*…). You don't need to add anything else.

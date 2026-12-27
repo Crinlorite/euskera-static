@@ -137,7 +137,7 @@ Gdy mówisz „**nie sądzę, że** + czasownik”, przyrostek w zdaniu podrzęd
 
 ## Inne struktury do wyrażania opinii
 
-Te struktury łączą przymiotnik + *da* + zdanie z -ela:
+Te struktury łączą przymiotnik + *da* + zdanie z -ela / -tzea:
 
 | Polski | Baskijski |
 |---|---|

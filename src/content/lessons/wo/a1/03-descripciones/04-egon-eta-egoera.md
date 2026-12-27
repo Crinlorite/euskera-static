@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Ci taxawaay bu léegi (\"téy sonn naa\") jëfandikool *egon* + *nekatuta* (amul `-a` ci muj). Ak *izan* dañuy wax *nekatua naiz*; *nekatuta naiz* baaxul."
+  explanation: "Ci taxawaay bu léegi (\"téy sonn naa\") jëfandikool *egon* + *nekatuta* (≠ *nekatua*). Ak *izan* dañuy wax *nekatua naiz*; *nekatuta naiz* baaxul."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen kontaan na)
@@ -119,7 +119,7 @@ Ci euskera am na ñaari jëf (verbe) yu wuute. Xam nga **izan**: mooy nekk (kan 
 
 ## Taxawaay yu ñu miin: amul -a ci muj
 
-Li gën a nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *nekatuta*, *lasai*…) amuñu `-a` ci muj. Seetal:
+Li gën a nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *lasai*…) amuñu `-a` ci muj. Seetal:
 
 - **Izan** (mel bu sax): *Man bég naa* → *Ni alai**a** naiz.* (ak `-a`)
 - **Egon** (taxawaay bu léegi): *Téy kontaan naa* → *Ni pozik nago.* (amul `-a`)

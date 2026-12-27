@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - الاختيار 1 و 3 صحاح
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'فالباسكية الترتيب مرن: *Bostetan bilera dut* و *Bilera dut bostetan* بجوج صحاح.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"تقريبا مع التسعود" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "تقريبا"، "شي حاجة بحال". *Bederatziak aldera* — "تقريبا مع التسعود".'
 - id: ex-hit-fc
   type: flashcards

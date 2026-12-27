@@ -224,7 +224,7 @@ Queste sono costruzioni che compaiono in qualsiasi esame A2:
 |---|---|
 | Né... né... | *Ez... ez...* |
 | Sia... sia... | *Bai... bai...* / *Hala... nola...* |
-| Non solo... ma anche | *Ez bakarrik..., baita ere...* |
+| Non solo... ma anche | *Ez bakarrik..., baita ... ere* |
 | ...anche (incluso) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Né Anboto né Olatz sono venuti.

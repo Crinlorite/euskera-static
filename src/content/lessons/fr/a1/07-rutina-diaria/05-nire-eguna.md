@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: à midi
   - eu: ordu bietan
-    es: à deux heures (pile)
+    es: "à deux heures"
   - eu: bost eta erdietan
     es: à cinq heures et demie
   - eu: lanera

@@ -187,7 +187,7 @@ SEED_READINGS = [
              "explanation": "\"Ostiraletan kuadrillarekin afaltzen dut\" — los viernes ceno con la cuadrilla. La pelota es martes y jueves."},
             {"id": "rd-ane-4", "prompt": "¿Cuántos años tiene su hermana?",
              "options": ["31", "25", "28", "No lo dice"], "answer": 0,
-             "explanation": "\"Ahizpa bat daukat, 31 urtekoa\". Ane tiene 28; la hermana, 31. El examen SIEMPRE cruza datos para pillarte."},
+             "explanation": "\"Ahizpa bat, 31 urtekoa\". Ane tiene 28; la hermana, 31. El examen SIEMPRE cruza datos para pillarte."},
             {"id": "rd-ane-5", "prompt": "¿Qué le gusta mucho a Ane?",
              "options": ["El pescado de su padre", "La tortilla de su madre", "El restaurante del puerto", "Cocinar con su hermana"], "answer": 1,
              "explanation": "\"Amaren tortilla asko gustatzen zait — munduko onena da!\" — la tortilla de su madre, la mejor del mundo."},
@@ -213,7 +213,7 @@ SEED_READINGS = [
              "options": ["El sábado", "El viernes", "El domingo", "Nunca cierra"], "answer": 2,
              "explanation": "\"Igandeetan itxita\" — cerrado los domingos. *Itxita* (cerrado) ↔ *irekita* (abierto)."},
             {"id": "rd-kir-2", "prompt": "¿Cuánto pagan los estudiantes al mes?",
-             "options": ["25 euro", "18 euro", "30 euro", "Es gratis"], "answer": 1,
+             "options": ["25 euros", "18 euros", "30 euros", "Es gratis"], "answer": 1,
              "explanation": "\"Ikasleak: 18 euro hilean\". Los 25 € son la tarifa normal. Leer precios con calma gana exámenes."},
             {"id": "rd-kir-3", "prompt": "Quieres nadar un martes. ¿A qué hora puedes?",
              "options": ["A las 7:00", "A las 22:30", "A las 8:00", "El martes no hay piscina"], "answer": 2,
@@ -232,7 +232,7 @@ SEED_READINGS = [
         "title": "Jonen mezua",
         "html": (
             "<p>Kaixo, Miren!</p>"
-            "<p>Zer moduz? <strong>Larunbatean gure etxean bazkalduko dugu</strong>, familia osoa. "
+            "<p>Zer moduz? <strong>Larunbatean gure etxean bazkalduko dugu</strong>, familia osoak. "
             "Amak paella egingo du — bai, paella, gure amak! 😄 <strong>Etorri nahi duzu?</strong></p>"
             "<p><strong>Ordu batean</strong> gure etxean, Alde Zaharrean. <strong>Ardoa eta ogia guk "
             "jarriko ditugu.</strong> <strong>Ekarri zuk postrea, mesedez!</strong></p>"
@@ -303,7 +303,7 @@ SEED_READINGS = [
         ),
         "questions": [
             {"id": "rd-jai-1", "prompt": "¿Cuánto cuesta el concierto del viernes?",
-             "options": ["10 euro", "Es gratis", "5 euro", "No lo dice"], "answer": 1,
+             "options": ["10 euros", "Es gratis", "5 euros", "No lo dice"], "answer": 1,
              "explanation": "\"22:00etan kontzertua (doan)\" — *doan* = gratis. Si un cartel vasco te gusta, casi seguro que pone *doan*."},
             {"id": "rd-jai-2", "prompt": "¿Dónde es la comida popular del sábado?",
              "options": ["En la plaza", "En el frontón", "En la taberna", "En el polideportivo"], "answer": 1,
@@ -594,7 +594,7 @@ SEED_WRITINGS = [
             {"label": "Un transporte (oinez, autobusez, autoz, bizikletaz…)",
              "rule": {"kind": "any",
                       "re": ["oinez", "autobusez", "autoz", "kotxez", "bizikletaz",
-                             "trenez", "metroz", "motoz"]}},
+                             "trenez", "metroz", "motoz", "motorrez", "taxiz", "hegazkinez"]}},
             {"label": "6 frases o más", "rule": {"kind": "sentences", "n": 6}},
             {"label": "Todo en euskera (sin castellano)", "rule": {"kind": "noSpanish"}},
         ],
@@ -731,7 +731,7 @@ SEED_GR = [
      "answer": 0,
      "explanation": "Kafea asko gustatzen zait — el orden neutro: NOR + asko + gustatzen + NOR-NORI."},
     {"id": "ex-a1p2-gr10", "type": "fill", "cat": "azterketa", "unit": "07-rutina-diaria",
-     "prompt": "Los lunes voy a clase de euskera = astelehen___ euskara-klasera joaten naiz.", "answers": ["etan"],
+     "prompt": "Los lunes voy a clase de euskera = astelehen___ euskara-klasera joaten naiz.", "answers": ["etan", "ero"],
      "explanation": "Los días en plural habitual: astelehenETAN (los lunes), ostiraletan (los viernes)."},
 ]
 

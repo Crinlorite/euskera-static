@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 'El sufix *-ero* indica "cada / tots els": *astelehenero* = "tots els dilluns".'
 - id: ex-eg-fc
   type: flashcards

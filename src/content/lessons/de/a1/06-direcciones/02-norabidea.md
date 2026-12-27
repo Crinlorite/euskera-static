@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" oder „jarraitu aurrera“ – beides ist gültig für „geh geradeaus“.'
 - id: ex-no-mc3
   type: multiple-choice

@@ -31,12 +31,12 @@ exercises:
     explanation: 'En euskera el sujeto de los verbos transitivos lleva la marca NORK (-k): Mikel**ek** ha leído el periódico.'
   - id: ex-05-gze-fb1
     type: fill-in-blank
-    prompt: 'He desayunado tostadas y café = Tostadak eta kafea ___ ___ (rellena: partizipio + auxiliar para "yo").'
+    prompt: 'He desayunado tostadas y café = Tostadak eta kafea ___ ___ (rellena: participio + auxiliar para "yo").'
     answers: ['hartu ditut', 'jan ditut', 'gosaldu ditut']
     explanation: 'Para "tomar/comer varias cosas" se usa *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. También vale *gosaldu ditut*.'
   - id: ex-05-gze-fb2
     type: fill-in-blank
-    prompt: 'He ido al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: partizipio + auxiliar).'
+    prompt: 'He ido al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: participio + auxiliar).'
     answers: ['joan naiz']
     explanation: '"Joan" intransitivo + "naiz" para 1ª persona = "joan naiz".'
   - id: ex-05-gze-fc
@@ -93,7 +93,7 @@ Traducción aproximada:
 Sigue la misma plantilla pero con tu información real. Revisa estas dos cosas mientras escribes:
 
 1. **¿El verbo es transitivo o intransitivo?** Si tiene objeto → *dut/duzu/du…* (con sujeto -k). Si no → *naiz/zara/da…*
-2. **¿La acción es habitual o pasada reciente?** Habitual = *-tzen/-ten + auxiliar*. Pasado reciente = partizipio sin sufijo + auxiliar.
+2. **¿La acción es habitual o pasada reciente?** Habitual = *-tzen/-ten + auxiliar*. Pasado reciente = participio sin sufijo + auxiliar.
 
 ## Errores típicos a evitar
 

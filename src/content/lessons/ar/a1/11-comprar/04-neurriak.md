@@ -118,7 +118,7 @@ exercises:
 
 أمثلة شائعة عند بائع الفاكهة:
 
-- *Gehiago, mesedez.* — أكثر قليلاً، من فضلك.
+- *Pixka bat gehiago, mesedez.* — أكثر قليلاً، من فضلك.
 - *Hori da, nahikoa da.* — هكذا، هذا يكفي.
 - *Gutxiago, mesedez.* — أقل، من فضلك.
 

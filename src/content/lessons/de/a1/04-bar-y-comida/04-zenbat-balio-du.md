@@ -42,6 +42,7 @@ exercises:
   prompt: Ich nehme zwei Kaffee = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Für „mehrere Dinge“ wird *ditut* statt *dut* verwendet.
 - id: ex-zbd-fc
   type: flashcards

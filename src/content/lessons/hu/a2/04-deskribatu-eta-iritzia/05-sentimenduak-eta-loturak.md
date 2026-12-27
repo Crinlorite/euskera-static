@@ -224,7 +224,7 @@ Ezek a szerkezetek minden A2-es vizsgán előfordulnak:
 |---|---|
 | Se… se… | *Ez... ez...* |
 | Mind… mind… | *Bai... bai...* / *Hala... nola...* |
-| Nemcsak… hanem… is | *Ez bakarrik..., baita ere...* |
+| Nemcsak… hanem… is | *Ez bakarrik..., baita ... ere* |
 | …is (beleértve) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Se Anboto, se Olatz nem jött el.

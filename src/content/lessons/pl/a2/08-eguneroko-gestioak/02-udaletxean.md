@@ -51,6 +51,7 @@ exercises:
   prompt: Jakie dokumenty muszę przynieść? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Liczba mnoga (agiriak = kilka dokumentów) → NOR-NORK w liczbie mnogiej: behar **ditut**. Niestety, sprawy urzędowe to zawsze liczba mnoga.'
 - id: ex-a2-ge2-fc
   type: flashcards

@@ -85,7 +85,7 @@ exercises:
     es: 조용한 동네에
   - eu: hirugarren solairuan
     es: 3층에
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: 집에 엘리베이터가 있나요?
   - eu: Norekin bizi zara?
     es: 누구와 사나요?
@@ -102,7 +102,7 @@ exercises:
 | *Zenbat gela ditu?* | 방이 몇 개 있나요? |
 | *Norekin bizi zara?* | 누구와 사나요? |
 | *Zenbatgarren solairuan bizi zara?* | 몇 층에 사나요? |
-| *Etxeak badu igogailua / balkoia / terraza?* | 집에 엘리베이터 / 발코니 / 테라스가 있나요? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | 집에 엘리베이터 / 발코니 / 테라스가 있나요? |
 
 ## 집을 묘사하는 데 유용한 형용사
 
@@ -137,7 +137,7 @@ exercises:
 1. **Non bizi zara?** (어디에 사나요?) → 지명은 *X-(e)n bizi naiz*(*Bilbon*, *Gasteizen*), 보통 명사는 *X-(e)an bizi naiz*(*auzo lasai batean*).
 2. **Nolakoa da etxea?** (집은 어떤가요?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (방은 몇 개인가요?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (무엇이 있나요?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (무엇이 있나요?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (누구와 사나요?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** (집안일은 누가 하나요?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

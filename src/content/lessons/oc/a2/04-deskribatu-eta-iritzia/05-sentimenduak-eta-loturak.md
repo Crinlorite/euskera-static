@@ -224,7 +224,7 @@ Aguestes son construccions qu'apareishen en quinsevolh examen A2:
 |---|---|
 | Ne... ne... | *Ez... ez...* |
 | Tant... coma... | *Bai... bai...* / *Hala... nola...* |
-| Non sonque..., senon que tanben | *Ez bakarrik..., baita ere...* |
+| Non sonque..., senon que tanben | *Ez bakarrik..., baita ... ere* |
 | ...tanben (inclusit) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ne Anboto ne Olatz an vengut.

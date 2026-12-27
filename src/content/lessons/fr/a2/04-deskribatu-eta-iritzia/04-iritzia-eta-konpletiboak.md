@@ -137,7 +137,7 @@ Quand tu dis « **je ne crois pas que** + verbe », le suffixe du subordonné de
 
 ## Autres structures d'opinion
 
-Ces structures combinent adjectif + *da* + phrase avec -ela :
+Ces structures combinent adjectif + *da* + phrase avec -ela / -tzea :
 
 | Français | Basque |
 |---|---|

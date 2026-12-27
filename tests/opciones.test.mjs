@@ -64,3 +64,11 @@ test('emparejar: servidor y navegador barajan igual, y las dos columnas no salen
   }
   assert.ok(enfrente / total < 0.25, `demasiadas parejas enfrentadas: ${enfrente} de ${total}`);
 });
+
+test('ninguna opción habla de otras por su número: al barajar señalaría a la que no es', () => {
+  // Hubo una «Las opciones 1 y 3 son correctas» en A1. En los 22 idiomas: dos cifras de opción en una misma respuesta.
+  for (const p of preguntas) for (const o of p.options) {
+    if (ORDEN_FIJO.has(p.id)) continue;
+    assert.ok(!/(^|\D)[1-4]\.?\s*(y|i|e|and|et|und|și|и|و|és|a|ak|と|和|과)\s*(la |a )?[1-4](\D|$)/i.test(String(o)), `${p.ruta} ${p.id}: ${o}`);
+  }
+});

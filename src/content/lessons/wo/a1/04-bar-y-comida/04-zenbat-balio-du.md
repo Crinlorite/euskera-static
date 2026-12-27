@@ -42,6 +42,7 @@ exercises:
   prompt: Dinaa jël ñaari kafe = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Ci "ay yëf yu bare" dees na jëfandikoo *ditut* ci palaasu *dut*.
 - id: ex-zbd-fc
   type: flashcards

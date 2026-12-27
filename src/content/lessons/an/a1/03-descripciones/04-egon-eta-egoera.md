@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pa un estau pasacher (\"hue estoi cansada\") fa servir *egon* + *nekatuta* (sin `-a` final). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* ye incorrecto."
+  explanation: "Pa un estau pasacher (\"hue estoi cansada\") fa servir *egon* + *nekatuta* (≠ *nekatua*). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* ye incorrecto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contenta)
@@ -119,7 +119,7 @@ En basco bi ha dos verbos pa "ser" y "estar". Ya conoixes **izan** ("ser/estar" 
 
 ## Estaus tipicos: sin -a final
 
-A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** levan l'`-a` final. Compara:
+A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *lasai*…) **NO** levan l'`-a` final. Compara:
 
 - **Izan** (cualidat estable): *Yo soi alegre* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estau pasacher): *Yo estoi contenta hue* → *Ni pozik nago.* (sin `-a`)

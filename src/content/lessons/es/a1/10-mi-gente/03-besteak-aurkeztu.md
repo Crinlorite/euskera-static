@@ -14,7 +14,7 @@ exercises:
     prompt: '¿Cómo presentas a alguien que está a tu lado? "Este/a es mi amiga"'
     options: [Hau nire laguna da, Ni nire laguna naiz, Bera nire laguna naiz, Hau nire laguna naiz]
     answer: 0
-    explanation: 'Para presentar usas el demostrativo "hau" (este/a) + sujeto + "da" (tercera persona singular).'
+    explanation: 'Para presentar usas el demostrativo "hau" (este/a) + *nire laguna* + "da" (tercera persona singular).'
   - id: ex-10-03-fb1
     type: fill-in-blank
     prompt: 'Él es mi vecino = ___ nire bizilaguna da.'

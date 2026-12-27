@@ -116,7 +116,7 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 | O usuario | *erabiltzailea* |
 | A clau | *pasahitza* |
 | L'aplicación | *aplikazioa* |
-| A pachina web | *webgunea* |
+| A pachina web | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Cuál ye a clau d'o wifi?
 >

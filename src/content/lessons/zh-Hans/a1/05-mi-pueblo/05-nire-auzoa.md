@@ -125,11 +125,11 @@ exercises:
 | *ertain* | 中等的 |
 | *polit* | 漂亮的 |
 | *itsusi* | 丑的 |
-| *zaharra* | 旧的 |
-| *berria* | 新的 |
+| *zahar* | 旧的 |
+| *berri* | 新的 |
 | *lasai* | 安静的 |
 | *jendetsu* | 人多的 |
-| *modernoa* | 现代的 |
+| *moderno* | 现代的 |
 | *erdigunean* | 在市中心 |
 | *kanpoaldean* | 在郊区 |
 

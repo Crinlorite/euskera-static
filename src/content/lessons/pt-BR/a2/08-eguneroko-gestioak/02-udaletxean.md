@@ -51,6 +51,7 @@ exercises:
   prompt: Que documentos preciso levar? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = vários documentos) → NOR-NORK plural: behar **ditut**. A papelada é sempre no plural, infelizmente.'
 - id: ex-a2-ge2-fc
   type: flashcards

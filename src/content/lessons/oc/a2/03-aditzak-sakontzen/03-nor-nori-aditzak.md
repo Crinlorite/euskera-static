@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Qué signifique "Ahaztu zait"?
   options:
-  - L'èi desbrembat
+  - "Ac desbrembarè"
   - M'èi desbrembat
   - L'èi desbrembat (a eth/era)
   - M'a desbrembat (eth a jo)
@@ -118,6 +118,7 @@ Tà NOR **plurau**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Vèrbs damb aguest patron

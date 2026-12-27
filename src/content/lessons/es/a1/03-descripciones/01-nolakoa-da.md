@@ -110,4 +110,4 @@ El esquema es muy regular. El adjetivo lleva siempre la `-a` del artículo:
 - **Hura oso polita da.** — Él/ella es muy guapa. (*oso* = muy)
 - **Ez naiz oso lodia.** — No soy muy gorda.
 
-> Para suavizar usa **oso** (muy) o **nahiko** (bastante): *nahiko altua naiz* ("soy bastante alta"). Para negar pones **ez** delante del verbo, como ya viste con *izan*.
+> Para graduar la intensidad usa **oso** (muy) o **nahiko** (bastante): *nahiko altua naiz* ("soy bastante alta"). Para negar pones **ez** delante del verbo, como ya viste con *izan*.

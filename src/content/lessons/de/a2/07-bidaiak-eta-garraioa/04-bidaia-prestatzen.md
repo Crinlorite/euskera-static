@@ -69,7 +69,7 @@ exercises:
     es: die Sonnencreme
   - eu: kargagailua
     es: das Ladegerät
-  - eu: aseguru
+  - eu: asegurua
     es: die Versicherung
   - eu: prestatu
     es: vorbereiten

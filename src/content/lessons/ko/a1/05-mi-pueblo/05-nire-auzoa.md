@@ -125,11 +125,11 @@ exercises:
 | *ertain* | 중간 크기의 |
 | *polit* | 예쁜 |
 | *itsusi* | 못생긴 |
-| *zaharra* | 오래된 |
-| *berria* | 새로운 |
+| *zahar* | 오래된 |
+| *berri* | 새로운 |
 | *lasai* | 조용한 |
 | *jendetsu* | 사람이 많은 |
-| *modernoa* | 현대적인 |
+| *moderno* | 현대적인 |
 | *erdigunean* | 중심가에 |
 | *kanpoaldean* | 외곽에 |
 

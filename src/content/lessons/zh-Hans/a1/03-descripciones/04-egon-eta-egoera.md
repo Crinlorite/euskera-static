@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "表示短暂状态（“我今天累了”）要用 *egon* + *nekatuta*（末尾不加 `-a`）。用 *izan* 则说 *nekatua naiz*；*nekatuta naiz* 是不正确的。"
+  explanation: "表示短暂状态（“我今天累了”）要用 *egon* + *nekatuta*(≠ *nekatua*)。用 *izan* 则说 *nekatua naiz*；*nekatuta naiz* 是不正确的。"
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen 很开心)
@@ -119,7 +119,7 @@ exercises:
 
 ## 典型状态：末尾不加 -a
 
-最大的陷阱：与 **egon** 连用的状态词（*pozik*、*nekatuta*、*lasai*…）**不**带末尾的 `-a`。对比一下：
+最大的陷阱：与 **egon** 连用的状态词（*pozik*、*lasai*…）**不**带末尾的 `-a`。对比一下：
 
 - **Izan**（稳定的特质）：*我性格开朗* → *Ni alai**a** naiz.*（带 `-a`）
 - **Egon**（短暂状态）：*我今天很高兴* → *Ni pozik nago.*（不带 `-a`）

@@ -34,7 +34,7 @@ exercises:
   explanation: "A escena, a descrición e os hábitos van en imperfecto. As accións puntuais que fan avanzar a historia van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Hai un mes fun a Donosti = Duela hilabete Donostira joan ___ .
+  prompt: Hai un mes fun a Donosti = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Feito puntual do pasado: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ Para encadear o que sucedeu:
 | Primeiro / ao principio | *Lehenengo* / *Hasieran* |
 | A continuación | *Ondoren* |
 | Logo | *Gero* |
-| Despois | *Geroago* |
-| Máis tarde | *Beranduago* |
+| Despois | *Ondoren* |
+| Máis tarde | *Geroago / Beranduago* |
 | Mentres tanto | *Bitartean* |
 | De súpeto | *Bat-batean* |
 | Entón | *Orduan* |
@@ -157,7 +157,7 @@ Estas estruturas aparecen en calquera biografía ou relato persoal:
 
 ## Texto modelo: unha pequena biografía
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

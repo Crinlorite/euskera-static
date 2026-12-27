@@ -42,6 +42,7 @@ exercises:
   prompt: '"Como prato principal, carne" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "como prato principal (para o segundo prato)". *Haragia* — a carne.'
 - id: ex-esk-fc
   type: flashcards

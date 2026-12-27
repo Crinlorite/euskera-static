@@ -118,7 +118,7 @@ Saber pedir cantidades concretas é a diferenza entre "unha mazá" e "un quilo d
 
 Exemplos típicos na froitaría:
 
-- *Gehiago, mesedez.* — Un pouco máis, por favor.
+- *Pixka bat gehiago, mesedez.* — Un pouco máis, por favor.
 - *Hori da, nahikoa da.* — Iso é, xa abonda.
 - *Gutxiago, mesedez.* — Menos, por favor.
 

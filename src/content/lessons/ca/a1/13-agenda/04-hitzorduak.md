@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Les opcions 1 i 3 són correctes
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'En basc l''ordre és flexible: *Bostetan bilera dut* i *Bilera dut bostetan* són tots dos correctes.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Cap a les nou" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "al voltant de", "cap a". *Bederatziak aldera* — "cap a les nou".'
 - id: ex-hit-fc
   type: flashcards

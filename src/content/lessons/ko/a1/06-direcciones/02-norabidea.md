@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" 또는 "jarraitu aurrera" — 둘 다 "직진하세요"라는 의미로 사용할 수 있습니다.'
 - id: ex-no-mc3
   type: multiple-choice

@@ -111,7 +111,7 @@ Les dos formes (*Nola* y *Zerez*) son válides y frecuentes. *Nola* ye más xene
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (caballu) | **zaldiz** | a caballu |
 
-> El sufixu ye **`-z`** tres vocal y **`-ez`** tres consonante (*autobus → autobusez*). Na práutica, cuasi tolos nomes de tresporte acaben en vocal, asina que la fórmula básica ye: **mediu + z**. Na cai vas oyer tamién *kotxez*; Euskaltzaindia encamienta *auto* (*autoz*).
+> El sufixu ye **`-z`** tres vocal y **`-ez`** tres consonante (*autobus → autobusez*). Na práutica, munchos nomes de tresporte acaben en vocal, asina que la fórmula básica ye: **mediu + z**. Na cai vas oyer tamién *kotxez*; Euskaltzaindia encamienta *auto* (*autoz*).
 
 ## Exemplos completos
 

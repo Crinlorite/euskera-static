@@ -85,7 +85,7 @@ exercises:
     es: 在一个安静的街区
   - eu: hirugarren solairuan
     es: 在第三层
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: 房子有电梯吗？
   - eu: Norekin bizi zara?
     es: 你和谁一起住？
@@ -102,7 +102,7 @@ exercises:
 | *Zenbat gela ditu?* | 它有几个房间？ |
 | *Norekin bizi zara?* | 你和谁一起住？ |
 | *Zenbatgarren solairuan bizi zara?* | 你住在哪一层？ |
-| *Etxeak badu igogailua / balkoia / terraza?* | 房子有电梯/阳台/露台吗？ |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | 房子有电梯/阳台/露台吗？ |
 
 ## 描述房子的实用形容词
 
@@ -137,7 +137,7 @@ exercises:
 1. **Non bizi zara?** (你住在哪儿？) → 地名用 *X-(e)n bizi naiz*（*Bilbon*、*Gasteizen*），普通名词用 *X-(e)an bizi naiz*（*auzo lasai batean*）。
 2. **Nolakoa da etxea?** (它是什么样的？) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (有几个房间？) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (家里有什么？) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (家里有什么？) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

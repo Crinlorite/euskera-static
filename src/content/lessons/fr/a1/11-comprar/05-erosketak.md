@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "« C'est combien en tout ? » = Zenbat da ___?"
-  answers: ["dena", "denera"]
+  answers: ["dena", "denera", guztia, guztira]
   explanation: "*Dena* signifie « tout »."
 - id: ex-eros-fb2
   type: fill-in-blank

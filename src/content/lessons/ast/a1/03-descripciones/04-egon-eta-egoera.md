@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pa un estáu pasaxeru (\"güei toi cansada\") usa *egon* + *nekatuta* (ensin `-a` final). Con *izan* diríase *nekatua naiz*; *nekatuta naiz* ye incorreutu."
+  explanation: "Pa un estáu pasaxeru (\"güei toi cansada\") usa *egon* + *nekatuta* (≠ *nekatua*). Con *izan* diríase *nekatua naiz*; *nekatuta naiz* ye incorreutu."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ta contenta)
@@ -119,7 +119,7 @@ N'eusquera hai dos verbos que reparten d'otra manera lo que n'asturianu dicimos 
 
 ## Estaos típicos: ensin -a final
 
-La gran trampa: les pallabres d'estáu que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NUN** lleven la `-a` final. Compara:
+La gran trampa: les pallabres d'estáu que van con **egon** (*pozik*, *lasai*…) **NUN** lleven la `-a` final. Compara:
 
 - **Izan** (cualidá estable): *Soi allegre* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estáu pasaxeru): *Güei toi contenta* → *Ni pozik nago.* (ensin `-a`)

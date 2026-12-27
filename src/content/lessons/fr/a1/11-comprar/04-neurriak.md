@@ -118,7 +118,7 @@ L'ordre est important :
 
 Exemples typiques chez le primeur :
 
-- *Gehiago, mesedez.* — Un peu plus, s'il vous plaît.
+- *Pixka bat gehiago, mesedez.* — Un peu plus, s'il vous plaît.
 - *Hori da, nahikoa da.* — C'est ça, c'est assez.
 - *Gutxiago, mesedez.* — Moins, s'il vous plaît.
 

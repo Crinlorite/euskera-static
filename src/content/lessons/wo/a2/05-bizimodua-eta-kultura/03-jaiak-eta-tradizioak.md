@@ -82,7 +82,7 @@ Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamo
 | 31 desàmbar | *Urtezahar* | Guddi bu muju at |
 | 24 desàmbar | *Olentzero* | Nit kuy defar këriñ, kuy indi ay kadóo |
 | Feebiriyee / mars | *Inauteriak / Aratusteak* | Karnawal |
-| 5 feebiriyee | *Santa Agata* (ni ko nit ñi di waxe: *Santa Ageda*) | Woy bu cosaan ci kër yi |
+| 4 feebiriyee (guddi gi ko jiitu) | *Santa Agata* (ni ko nit ñi di waxe: *Santa Ageda*) | Woy bu cosaan ci kër yi |
 | Ñaari at yu nekk | *Korrika* | Rawante bu nit ñi ngir euskera |
 | Ut | *Aste Nagusia* | Ayubés bu Mag ci Bilbao |
 | Ci dëkk (dëkk bu ne) | *Herriko jaiak* | Xewu dëkk |

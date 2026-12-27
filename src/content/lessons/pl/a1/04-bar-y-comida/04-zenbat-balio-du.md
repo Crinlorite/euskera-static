@@ -42,6 +42,7 @@ exercises:
   prompt: Wezmę dwie kawy = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Dla „kilku rzeczy” używa się *ditut* zamiast *dut*.
 - id: ex-zbd-fc
   type: flashcards

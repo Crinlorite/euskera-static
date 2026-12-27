@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: 12時に
   - eu: ordu bietan
-    es: 2時（ちょうど）に
+    es: "2時に"
   - eu: bost eta erdietan
     es: 5時半に
   - eu: lanera

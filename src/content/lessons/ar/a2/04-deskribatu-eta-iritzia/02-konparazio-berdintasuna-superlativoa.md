@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (أو *hoberena*) = \"الأفضل\". *Onena* قياسية (*on* + *-ena*)؛ و*hoberena* تُبنى على *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: إنه الفيلم الأجمل = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'صيغة التفضيل: الصفة + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

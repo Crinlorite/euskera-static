@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: To introduce someone, you use the demonstrative "hau" (this) + subject + "da" (third-person singular).
+  explanation: To introduce someone, you use the demonstrative "hau" (this) + *nire laguna* + "da" (third-person singular).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: He is my neighbor = ___ nire bizilaguna da.

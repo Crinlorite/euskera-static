@@ -39,6 +39,7 @@ exercises:
   prompt: '"La selmana que vien voi tener exames" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — «que vien». *Datorren astean* — «la selmana que vien».'
 - id: ex-nast-fb2
   type: fill-in-blank

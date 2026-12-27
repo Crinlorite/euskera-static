@@ -116,7 +116,7 @@ Od papieru do piksela: lekcja o **codziennej technologii**. Słownictwo, któreg
 | Użytkownik | *erabiltzailea* |
 | Hasło | *pasahitza* |
 | Aplikacja | *aplikazioa* |
-| Strona internetowa | *webgunea* |
+| Strona internetowa | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Jakie jest hasło do Wi-Fi?
 >

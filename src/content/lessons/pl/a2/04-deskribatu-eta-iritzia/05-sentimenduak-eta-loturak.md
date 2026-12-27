@@ -224,7 +224,7 @@ Są to konstrukcje, które pojawiają się na każdym egzaminie A2:
 |---|---|
 | Ani... ani... | *Ez... ez...* |
 | Zarówno... jak i... | *Bai... bai...* / *Hala... nola...* |
-| Nie tylko..., ale także... | *Ez bakarrik..., baita ere...* |
+| Nie tylko..., ale także... | *Ez bakarrik..., baita ... ere* |
 | ...również (włączając) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ani Anboto, ani Olatz nie przyszli.

@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "За временно състояние (\"днес съм уморена\") използвай *egon* + *nekatuta* (без крайно `-a`). С *izan* би се казало *nekatua naiz*; *nekatuta naiz* е неправилно."
+  explanation: "За временно състояние (\"днес съм уморена\") използвай *egon* + *nekatuta* (≠ *nekatua*). С *izan* би се казало *nekatua naiz*; *nekatuta naiz* е неправилно."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Маялен е доволна)
@@ -119,7 +119,7 @@ exercises:
 
 ## Типични състояния: без крайно -a
 
-Големият капан: думите за състояние, които вървят с **egon** (*pozik*, *nekatuta*, *lasai*…), **НЕ** получават крайното `-a`. Сравни:
+Големият капан: думите за състояние, които вървят с **egon** (*pozik*, *lasai*…), **НЕ** получават крайното `-a`. Сравни:
 
 - **Izan** (трайно качество): *Аз съм весела (такава съм)* → *Ni alai**a** naiz.* (с `-a`)
 - **Egon** (временно състояние): *Днес съм доволна* → *Ni pozik nago.* (без `-a`)

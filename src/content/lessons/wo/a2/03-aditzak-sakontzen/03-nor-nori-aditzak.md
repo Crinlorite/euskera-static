@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Lan mooy maanaa "Ahaztu zait"?
   options:
-  - Fàtte naa ko
+  - "Dinaa ko fàtte"
   - Réer na ma
   - Fàtte naa moom
   - Moo ma fàtte
@@ -116,6 +116,7 @@ Ngir NOR **plireer** (pluriel):
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Jëf yu ànd ak modeel bii

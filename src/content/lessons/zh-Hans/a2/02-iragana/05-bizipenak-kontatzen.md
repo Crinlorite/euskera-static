@@ -34,7 +34,7 @@ exercises:
   explanation: "场景、描述和习惯用未完成时。推动故事情节发展的一次性动作则用burutua。"
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: 一个月前我去了多诺斯蒂亚 = Duela hilabete Donostira joan ___ .
+  prompt: 一个月前我去了多诺斯蒂亚 = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 过去的一次性事件：*partizipioa + nintzen*。
@@ -120,8 +120,8 @@ exercises:
 | 首先 / 一开始 | *Lehenengo* / *Hasieran* |
 | 接下来 | *Ondoren* |
 | 然后 | *Gero* |
-| 之后 | *Geroago* |
-| 稍后 | *Beranduago* |
+| 之后 | *Ondoren* |
+| 稍后 | *Geroago / Beranduago* |
 | 与此同时 | *Bitartean* |
 | 突然 | *Bat-batean* |
 | 那时 | *Orduan* |
@@ -157,7 +157,7 @@ exercises:
 
 ## 范文：一篇小传记
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

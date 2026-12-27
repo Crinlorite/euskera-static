@@ -137,7 +137,7 @@ Quan dius "**no crec que** + verb", el sufix del subordinat canvia a **-enik**:
 
 ## Altres estructures opinatives
 
-Aquestes estructures combinen adjectiu + *da* + frase amb -ela:
+Aquestes estructures combinen adjectiu + *da* + frase amb -ela / -tzea:
 
 | Català | Basc |
 |---|---|

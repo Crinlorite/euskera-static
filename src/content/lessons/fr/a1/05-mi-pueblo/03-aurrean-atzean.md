@@ -169,4 +169,4 @@ Exemples rapides :
 >
 > — *Bai, hor dago!* — Oui, elle est là !
 
-> **Astuce :** toutes les positions intègrent déjà le suffixe `-an` (*aurr-ean*, *atz-ean*, *azp-ian*…). Tu n'as rien d'autre à ajouter.
+> **Astuce :** toutes les positions intègrent déjà le suffixe `-an` (*aurre-an*, *atze-an*, *azpi-an*…). Tu n'as rien d'autre à ajouter.

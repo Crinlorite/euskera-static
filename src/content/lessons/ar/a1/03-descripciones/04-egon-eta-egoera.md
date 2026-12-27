@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "لحالة عابرة (\"أنا متعبة اليوم\") استخدم *egon* + *nekatuta* (بدون اللاحقة `-a` في النهاية). مع *izan* يُقال *nekatua naiz*؛ أما *nekatuta naiz* فغير صحيحة."
+  explanation: "لحالة عابرة (\"أنا متعبة اليوم\") استخدم *egon* + *nekatuta* (≠ *nekatua*). مع *izan* يُقال *nekatua naiz*؛ أما *nekatuta naiz* فغير صحيحة."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen سعيدة)
@@ -119,7 +119,7 @@ exercises:
 
 ## الحالات الشائعة: بدون -a في النهاية
 
-الفخّ الكبير: كلمات الحالة التي تأتي مع **egon** (*pozik*، *nekatuta*، *lasai*…) **لا** تحمل اللاحقة `-a` في النهاية. قارِن:
+الفخّ الكبير: كلمات الحالة التي تأتي مع **egon** (*pozik*، *lasai*…) **لا** تحمل اللاحقة `-a` في النهاية. قارِن:
 
 - **Izan** (صفة ثابتة): *أنا مرحة بطبعي* → *Ni alai**a** naiz.* (مع `-a`)
 - **Egon** (حالة عابرة): *أنا سعيدة اليوم* → *Ni pozik nago.* (بدون `-a`)

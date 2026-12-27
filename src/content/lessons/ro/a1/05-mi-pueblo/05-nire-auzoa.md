@@ -125,11 +125,11 @@ O descriere tipică a unui cartier sau sat urmează această ordine:
 | *ertain* | mediu |
 | *polit* | frumos |
 | *itsusi* | urât |
-| *zaharra* | vechi |
-| *berria* | nou |
+| *zahar* | vechi |
+| *berri* | nou |
 | *lasai* | liniștit |
 | *jendetsu* | aglomerat |
-| *modernoa* | modern |
+| *moderno* | modern |
 | *erdigunean* | în centru |
 | *kanpoaldean* | la periferie |
 

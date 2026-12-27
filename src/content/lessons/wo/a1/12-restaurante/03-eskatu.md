@@ -42,6 +42,7 @@ exercises:
   prompt: '"Ci plaat bu ñaareel, yàpp" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "ci plaat bu ñaareel". *Haragia* — yàpp.'
 - id: ex-esk-fc
   type: flashcards

@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" означает, что вы поднялись…'
+  prompt: '"Gailurrera igo gara" означает, что мы поднялись…'
   options:
   - На поезд
   - На вершину

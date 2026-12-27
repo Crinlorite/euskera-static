@@ -137,7 +137,7 @@ Cuan dices "**no creigo que** + verbo", o sufixo d'o subordinau cambia a **-enik
 
 ## Atras estructuras opinativas
 
-Istas estructuras combinan adchectivo + *da* + frase con -ela:
+Istas estructuras combinan adchectivo + *da* + frase con -ela / -tzea:
 
 | Aragonés | Basco |
 |---|---|

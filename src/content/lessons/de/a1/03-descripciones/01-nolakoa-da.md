@@ -145,4 +145,4 @@ Das Schema ist sehr regelmäßig. Das Adjektiv trägt immer das `-a` des Artikel
 - **Hura oso polita da.** — Er/Sie ist sehr hübsch. (*oso* = sehr)
 - **Ez naiz oso lodia.** — Ich bin nicht sehr dick.
 
-> Um etwas abzuschwächen, verwende **oso** (sehr) oder **nahiko** (ziemlich): *nahiko altua naiz* („ich bin ziemlich groß“). Um zu verneinen, setzt du **ez** vor das Verb, wie du es bereits bei *izan* gesehen hast.
+> Um die Stärke anzupassen, verwende **oso** (sehr) oder **nahiko** (ziemlich): *nahiko altua naiz* („ich bin ziemlich groß“). Um zu verneinen, setzt du **ez** vor das Verb, wie du es bereits bei *izan* gesehen hast.

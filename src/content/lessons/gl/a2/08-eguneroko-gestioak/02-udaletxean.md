@@ -51,6 +51,7 @@ exercises:
   prompt: Que papeis teño que traer? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = varios papeis) → NOR-NORK plural: behar **ditut**. O papelame sempre é en plural, por desgraza.'
 - id: ex-a2-ge2-fc
   type: flashcards

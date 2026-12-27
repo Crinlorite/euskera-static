@@ -51,6 +51,7 @@ exercises:
   prompt: Quini papièrs è de portar? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plurau (agiriak = diuèrsi papièrs) → NOR-NORK plurau: behar **ditut**. Era papièra ei tostemp en plurau, per desgràcia.'
 - id: ex-a2-ge2-fc
   type: flashcards

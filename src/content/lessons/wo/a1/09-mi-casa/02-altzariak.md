@@ -100,7 +100,7 @@ exercises:
     es: bañwaar
 ---
 
-Néeg bu ne am na ay mebelam. Baat bu yaatu ngir "mebel" mooy **altzaria** (ci plireer *altzariak*). Dinanu wër kër gi ci gelas.
+Néeg bu ne am na ay mebelam. Baat bu yaatu ngir "mebel" mooy **altzaria** (ci plireer *altzariak*). Dinanu wër kër gi, néeg ak néeg.
 
 ## Egongelan — Ci néegu toog
 

@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: a les dotze
   - eu: ordu bietan
-    es: a les dues (en punt)
+    es: "a les dues"
   - eu: bost eta erdietan
     es: a dos quarts de sis
   - eu: lanera

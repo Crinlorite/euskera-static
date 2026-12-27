@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "かなり上手に泳げます = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian"]
+  answers: ["igeri", "igerian", igeri egiten]
   explanation: "*Igeri egin* = 泳ぐ。*jakin* を使うと *igeri dakit*（泳げます）。*igerian dakit* も言えます。*hitz egiten dakit* と同様に — JAKIN を使った能力の表現です。"
 - id: ex-a2-na3-fc
   type: flashcards
@@ -136,7 +136,7 @@ exercises:
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?* — 昨日の試合見た？スコアはどうだった？
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.* — 2対1で勝ったよ！最後の1分でゴールを決めたんだ。
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.* — 2対1で勝ったよ！最後の1分でゴールを決めたんだ。
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?* — すごい！来週はホームで試合するの？
 >

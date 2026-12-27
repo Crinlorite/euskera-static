@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: 「*Segi aurrera*」または「*jarraitu aurrera*」— どちらも「まっすぐ進め」として使えます。
 - id: ex-no-mc3
   type: multiple-choice

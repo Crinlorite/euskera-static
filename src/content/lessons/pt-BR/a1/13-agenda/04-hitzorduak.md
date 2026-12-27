@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - As opções 1 e 3 estão corretas
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'Em basco a ordem é flexível: *Bostetan bilera dut* e *Bilera dut bostetan* estão ambos corretos.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Por volta das nove" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "por volta de", "lá pelas". *Bederatziak aldera* — "por volta das nove".'
 - id: ex-hit-fc
   type: flashcards

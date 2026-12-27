@@ -108,7 +108,7 @@ Cuando dices "**no creo que** + verbo", el sufijo del subordinado cambia a **-en
 
 ## Otras estructuras opinativas
 
-Estas estructuras combinan adjetivo + *da* + frase con -ela:
+Estas estructuras combinan adjetivo + *da* + frase con -ela / -tzea:
 
 | Castellano | Euskera |
 |---|---|

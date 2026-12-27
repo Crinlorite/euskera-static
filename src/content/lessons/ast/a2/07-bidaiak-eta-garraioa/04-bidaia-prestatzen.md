@@ -69,7 +69,7 @@ exercises:
     es: la crema solar
   - eu: kargagailua
     es: el cargador
-  - eu: aseguru
+  - eu: asegurua
     es: el seguru
   - eu: prestatu
     es: preparar

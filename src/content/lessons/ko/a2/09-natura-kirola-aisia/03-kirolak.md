@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "수영을 꽤 잘해요 = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian"]
+  answers: ["igeri", "igerian", igeri egiten]
   explanation: "*Igeri egin* = 수영하다; *jakin* 동사와 함께: igeri dakit (수영할 줄 안다). *igerian dakit*도 됩니다. *hitz egiten dakit*처럼 — JAKIN을 사용한 능력 표현."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -136,7 +136,7 @@ exercises:
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
 >

@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pour un état passager (« aujourd'hui je suis fatiguée »), utilise *egon* + *nekatuta* (sans le `-a` final). Avec *izan*, on dirait *nekatua naiz* ; *nekatuta naiz* est incorrect."
+  explanation: "Pour un état passager (« aujourd'hui je suis fatiguée »), utilise *egon* + *nekatuta* (≠ *nekatua*). Avec *izan*, on dirait *nekatua naiz* ; *nekatuta naiz* est incorrect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen est contente)
@@ -119,7 +119,7 @@ En basque, il y a deux verbes là où le français n'en utilise qu'un seul. Tu c
 
 ## États typiques : sans le -a final
 
-Le grand piège : les mots d'état qui vont avec **egon** (*pozik*, *nekatuta*, *lasai*…) ne prennent **PAS** le `-a` final. Compare :
+Le grand piège : les mots d'état qui vont avec **egon** (*pozik*, *lasai*…) ne prennent **PAS** le `-a` final. Compare :
 
 - **Izan** (qualité stable) : *Je suis joyeux* → *Ni alai**a** naiz.* (avec `-a`)
 - **Egon** (état passager) : *Je suis contente aujourd'hui* → *Ni pozik nago.* (sans `-a`)

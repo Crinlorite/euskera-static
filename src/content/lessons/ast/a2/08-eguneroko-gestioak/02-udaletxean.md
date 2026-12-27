@@ -51,6 +51,7 @@ exercises:
   prompt: ¿Qué papeles tengo que trayer? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = varios papeles) → NOR-NORK plural: behar **ditut**. El papeleo siempre ye en plural, por desgracia.'
 - id: ex-a2-ge2-fc
   type: flashcards

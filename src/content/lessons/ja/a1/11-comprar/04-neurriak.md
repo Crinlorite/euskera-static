@@ -118,7 +118,7 @@ exercises:
 
 果物屋でよくある例：
 
-- *Gehiago, mesedez.* — もう少し、お願いします。
+- *Pixka bat gehiago, mesedez.* — もう少し、お願いします。
 - *Hori da, nahikoa da.* — それです、もう十分です。
 - *Gutxiago, mesedez.* — もう少し少なく、お願いします。
 

@@ -82,7 +82,7 @@ Ta lekcja da ci narzędzia do mówienia o **świętach i zwyczajach** oraz do **
 | 31 grudnia | *Urtezahar* | Sylwester |
 | 24 grudnia | *Olentzero* | Postać węglarza, który przynosi prezenty |
 | Luty / marzec | *Inauteriak / Aratusteak* | Karnawał |
-| 5 lutego | *Santa Agata* (popularnie: *Santa Ageda*) | Tradycyjne śpiewy po domach |
+| 4 lutego (wigilia święta) | *Santa Agata* (popularnie: *Santa Ageda*) | Tradycyjne śpiewy po domach |
 | Co dwa lata | *Korrika* | Bieg ludowy na rzecz języka baskijskiego |
 | Sierpień | *Aste Nagusia* | Wielki Tydzień w Bilbao |
 | Lokalne (każda miejscowość) | *Herriko jaiak* | Święta wiejskie / miejskie |

@@ -118,7 +118,7 @@ Saber demanar quantitats concretes és la diferència entre "una poma" i "un qui
 
 Exemples típics a la fruiteria:
 
-- *Gehiago, mesedez.* — Una mica més, si us plau.
+- *Pixka bat gehiago, mesedez.* — Una mica més, si us plau.
 - *Hori da, nahikoa da.* — Això és, ja n'hi ha prou.
 - *Gutxiago, mesedez.* — Menys, si us plau.
 

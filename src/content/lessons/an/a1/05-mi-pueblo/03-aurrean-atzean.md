@@ -169,4 +169,4 @@ Eixemplos rapidos:
 >
 > — *Bai, hor dago!* — Sí, astí ye!
 
-> **Truco:** todas as posicions levan ya o sufixo `-an` incorporau (*aurr-ean*, *atz-ean*, *azp-ian*…). No has d'anyadir cosa mas.
+> **Truco:** todas as posicions levan ya o sufixo `-an` incorporau (*aurre-an*, *atze-an*, *azpi-an*…). No has d'anyadir cosa mas.

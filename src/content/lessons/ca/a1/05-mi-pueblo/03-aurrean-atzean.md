@@ -169,4 +169,4 @@ Exemples ràpids:
 >
 > — *Bai, hor dago!* — Sí, és aquí!
 
-> **Truc:** totes les posicions ja porten el sufix `-an` incorporat (*aurr-ean*, *atz-ean*, *azp-ian*…). No hi has d'afegir res més.
+> **Truc:** totes les posicions ja porten el sufix `-an` incorporat (*aurre-an*, *atze-an*, *azpi-an*…). No hi has d'afegir res més.

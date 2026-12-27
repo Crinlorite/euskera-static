@@ -82,7 +82,7 @@ exercises:
 | 12월 31일 | *Urtezahar* | 섣달그믐날 |
 | 12월 24일 | *Olentzero* | 선물을 가져오는 숯쟁이 캐릭터 |
 | 2월 / 3월 | *Inauteriak / Aratusteak* | 카니발 |
-| 2월 5일 | *Santa Agata* (통칭: *Santa Ageda*) | 집집마다 부르는 전통 노래 |
+| 2월 4일 (전야) | *Santa Agata* (통칭: *Santa Ageda*) | 집집마다 부르는 전통 노래 |
 | 2년마다 | *Korrika* | 바스크어 지지를 위한 대중 달리기 |
 | 8월 | *Aste Nagusia* | 빌바오 대축제 주간 |
 | 지역 (각 마을) | *Herriko jaiak* | 마을 축제 |

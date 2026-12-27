@@ -145,4 +145,4 @@ L'esquema ye bien regular. L'axetivu lleva siempre la `-a` del artículu:
 - **Hura oso polita da.** — Él/ella ye mui guapa. (*oso* = mui)
 - **Ez naiz oso lodia.** — Nun soi mui gorda.
 
-> Pa suavizar usa **oso** (mui) o **nahiko** (abondo): *nahiko altua naiz* ("soi abondo alta"). Pa negar pones **ez** delantre del verbu, como yá viste con *izan*.
+> Pa graduar la intensidá usa **oso** (mui) o **nahiko** (abondo): *nahiko altua naiz* ("soi abondo alta"). Pa negar pones **ez** delantre del verbu, como yá viste con *izan*.

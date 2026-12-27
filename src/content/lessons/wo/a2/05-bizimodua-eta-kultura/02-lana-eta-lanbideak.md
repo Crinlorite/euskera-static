@@ -94,7 +94,7 @@ A1 jàppoon na yi ñu gën a xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci
 | Arsitek | *arkitektoa* |
 | Awokaa | *abokatua* |
 | Noteer | *notarioa* |
-| Boroom sosete | *enpresari* |
+| Boroom sosete | *enpresaria* |
 | Komersaaŋ | *merkataria* |
 | Sofëer | *gidaria* |
 | Pompiyee | *suhiltzailea* |
@@ -197,7 +197,7 @@ Ngir melal sa liggéey ci anam bu gën a xóot, jëfandikoo **kàddu bu aju** (r
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mbind mu gàtt: melal liggéey
 

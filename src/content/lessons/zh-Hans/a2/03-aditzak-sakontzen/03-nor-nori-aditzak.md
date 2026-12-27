@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: '"Ahaztu zait" 是什么意思？'
   options:
-  - 我把它忘了
+  - "我会忘记它"
   - 我忘记了
   - 我把他/她忘了
   - 他/她把我忘了
@@ -118,6 +118,7 @@ exercises:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## 使用此模式的动词

@@ -125,11 +125,11 @@ Typowy opis dzielnicy lub miejscowości ma następującą kolejność:
 | *ertain* | średni |
 | *polit* | ładny |
 | *itsusi* | brzydki |
-| *zaharra* | stary |
-| *berria* | nowy |
+| *zahar* | stary |
+| *berri* | nowy |
 | *lasai* | spokojny |
 | *jendetsu* | ludny |
-| *modernoa* | nowoczesny |
+| *moderno* | nowoczesny |
 | *erdigunean* | w centrum |
 | *kanpoaldean* | na obrzeżach |
 

@@ -125,11 +125,11 @@ Uma descrição típica de bairro ou cidade segue esta ordem:
 | *ertain* | médio |
 | *polit* | bonito |
 | *itsusi* | feio |
-| *zaharra* | velho |
-| *berria* | novo |
+| *zahar* | velho |
+| *berri* | novo |
 | *lasai* | tranquilo |
 | *jendetsu* | com muita gente |
-| *modernoa* | moderno |
+| *moderno* | moderno |
 | *erdigunean* | no centro |
 | *kanpoaldean* | nos arredores |
 

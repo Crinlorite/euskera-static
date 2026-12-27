@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: За да представиш някого, използваш показателното местоимение "hau" (този/тази) + подлога + "da" (3-то лице единствено число).
+  explanation: За да представиш някого, използваш показателното местоимение "hau" (този/тази) + *nire laguna* + "da" (3-то лице единствено число).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Той е моят съсед = ___ nire bizilaguna da.

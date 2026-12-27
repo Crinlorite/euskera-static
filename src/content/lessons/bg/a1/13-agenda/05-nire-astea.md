@@ -39,6 +39,7 @@ exercises:
   prompt: '"Следващата седмица ще имам изпити" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "следващ". *Datorren astean* — "следващата седмица".'
 - id: ex-nast-fb2
   type: fill-in-blank

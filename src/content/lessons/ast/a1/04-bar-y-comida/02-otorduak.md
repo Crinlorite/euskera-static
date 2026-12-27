@@ -97,7 +97,7 @@ Cada comida del día tien el so nome n'eusquera, y conocelos va ayudate a falar 
 |---|---|---|
 | *gosaria* | almuerzu | mañana |
 | *hamaiketakoa* | comida de media mañana | sobre les 11h |
-| *bazkaria* | xinta (la principal) | 13h-14h |
+| *bazkaria* | xinta (la principal) | 13h-15h |
 | *askaria* | merienda | tarde |
 | *afaria* | cena | nueche |
 
@@ -134,4 +134,4 @@ Pa dicir "tengo fame" / "tengo sede" n'eusquera, lo más cenciello ye usar el ve
 - *Afari ona prestatu dugu.* — Preparamos una bona cena.
 - *Gose naiz, zer dago jateko?* — Tengo fame, ¿qué hai pa comer?
 
-> **Nota cultural:** les hores de les comíes n'Euskal Herria suelen ser asemeyaes a les del restu de la península: almuerzu ceo, *hamaiketako* escontra les once, *bazkaria* sobre les 14h-15h, merienda escontra les 18h, cena a les 21h o más sero.
+> **Nota cultural:** les hores de les comíes n'Euskal Herria suelen ser asemeyaes a les del restu de la península: almuerzu ceo, *hamaiketako* escontra les once, *bazkaria* sobre les 13h-15h, merienda escontra les 18h, cena a les 21h o más sero.

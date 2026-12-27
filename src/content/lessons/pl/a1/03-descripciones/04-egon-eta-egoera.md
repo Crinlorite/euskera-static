@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Dla stanu przejściowego (\"dziś jestem zmęczona\") użyj *egon* + *nekatuta* (bez końcówki `-a`). Z *izan* powiedziałoby się *nekatua naiz*; *nekatuta naiz* jest niepoprawne."
+  explanation: "Dla stanu przejściowego (\"dziś jestem zmęczona\") użyj *egon* + *nekatuta* (≠ *nekatua*). Z *izan* powiedziałoby się *nekatua naiz*; *nekatuta naiz* jest niepoprawne."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen jest zadowolona)
@@ -119,7 +119,7 @@ W języku baskijskim istnieją dwa czasowniki, podczas gdy w polskim używamy je
 
 ## Typowe stany: bez końcowego -a
 
-Wielka pułapka: słowa stanu, które występują z **egon** (*pozik*, *nekatuta*, *lasai*…), **NIE** mają końcówki `-a`. Porównaj:
+Wielka pułapka: słowa stanu, które występują z **egon** (*pozik*, *lasai*…), **NIE** mają końcówki `-a`. Porównaj:
 
 - **Izan** (cecha stała): *Jestem wesoła* → *Ni alai**a** naiz.* (z `-a`)
 - **Egon** (stan przejściowy): *Dziś jestem zadowolona* → *Ni pozik nago.* (bez `-a`)

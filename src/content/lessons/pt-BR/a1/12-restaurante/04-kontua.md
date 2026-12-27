@@ -34,7 +34,7 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"Posso pagar com cartão?\" = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu"]
+  answers: ["ordain", "ordaindu", paga, pagatu]
   explanation: "*Ordaindu* — pagar. *Ordain dezaket?* — \"posso pagar?\". *ordaindu dezaket* também vale."
 - id: ex-kont-fb2
   type: fill-in-blank

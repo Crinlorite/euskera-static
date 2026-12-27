@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (또는 *hoberena*) = \"최고의\". *Onena*는 규칙적입니다(*on* + *-ena*). *hoberena*는 *hobe*에서 만듭니다."
@@ -36,6 +36,7 @@ exercises:
   prompt: 가장 아름다운 영화이다 = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: '최상급: 형용사 + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

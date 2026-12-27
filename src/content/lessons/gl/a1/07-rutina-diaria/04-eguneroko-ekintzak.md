@@ -103,7 +103,7 @@ exercises:
     es: nunca
 ---
 
-Para dicir o que fas todos os días, o vasco usa o **aspecto habitual**: tomas o verbo (partizipio) e engádeslle **-tzen** ou **-ten**, despois combinas co verbo auxiliar **izan** (naiz, zara, da…) ou **ukan** (dut, duzu, du…).
+Para dicir o que fas todos os días, o vasco usa o **aspecto habitual**: tomas o verbo (participio) e engádeslle **-tzen** ou **-ten**, despois combinas co verbo auxiliar **izan** (naiz, zara, da…) ou **ukan** (dut, duzu, du…).
 
 ## A regra
 

@@ -125,11 +125,11 @@ exercises:
 | *ertain* | средний |
 | *polit* | красивый |
 | *itsusi* | некрасивый |
-| *zaharra* | старый |
-| *berria* | новый |
+| *zahar* | старый |
+| *berri* | новый |
 | *lasai* | спокойный |
 | *jendetsu* | многолюдный |
-| *modernoa* | современный |
+| *moderno* | современный |
 | *erdigunean* | в центре |
 | *kanpoaldean* | на окраине |
 

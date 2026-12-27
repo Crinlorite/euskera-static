@@ -137,7 +137,7 @@ Bu nga wax "**fooguma ne** + jëf", sufiks bu kàddu bu dugg bi soppeeku di **-e
 
 ## Yeneen mbind yu xalaat
 
-Mbind yii di boole melokaan + *da* + kàddu ak -ela:
+Mbind yii di boole melokaan + *da* + kàddu ak -ela / -tzea:
 
 | Wolof | Euskera |
 |---|---|

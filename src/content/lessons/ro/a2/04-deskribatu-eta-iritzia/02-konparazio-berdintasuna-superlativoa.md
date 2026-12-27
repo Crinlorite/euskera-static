@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (sau *hoberena*) = \"cel/cea mai bun(ă)\". *Onena* este regulat (*on* + *-ena*); *hoberena* se formează pe *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: Este cel mai frumos film = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Superlativ: adjectiv + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

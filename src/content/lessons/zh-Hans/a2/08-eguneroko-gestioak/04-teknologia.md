@@ -116,7 +116,7 @@ exercises:
 | 用户 | *erabiltzailea* |
 | 密码 | *pasahitza* |
 | 应用程序 (App) | *aplikazioa* |
-| 网页 | *webgunea* |
+| 网页 | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Wifi 密码是什么？
 >

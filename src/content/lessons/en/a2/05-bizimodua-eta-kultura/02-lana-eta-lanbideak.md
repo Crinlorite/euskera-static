@@ -94,7 +94,7 @@ A1 covered the classics (*medikua, ikaslea, irakaslea, sukaldaria*). In A2, you'
 | Architect | *arkitektoa* |
 | Lawyer | *abokatua* |
 | Notary | *notarioa* |
-| Entrepreneur | *enpresari* |
+| Entrepreneur | *enpresaria* |
 | Merchant | *merkataria* |
 | Driver | *gidaria* |
 | Firefighter | *suhiltzailea* |
@@ -197,7 +197,7 @@ To describe your job in more complex terms, it's useful to use the **relative cl
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-text: job description
 

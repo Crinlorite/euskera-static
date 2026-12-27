@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: مع الطناش
   - eu: ordu bietan
-    es: مع الجوج (نيشان)
+    es: "مع الجوج"
   - eu: bost eta erdietan
     es: مع الخمسة ونص
   - eu: lanera

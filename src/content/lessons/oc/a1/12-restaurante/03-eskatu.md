@@ -42,6 +42,7 @@ exercises:
   prompt: '"De dusau, carn" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "de dusau (entath dusau plat)". *Haragia* — era carn.'
 - id: ex-esk-fc
   type: flashcards

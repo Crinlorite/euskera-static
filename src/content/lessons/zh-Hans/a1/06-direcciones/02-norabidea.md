@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: “Segi aurrera”或“jarraitu aurrera”——两者都可表示“直走”。
 - id: ex-no-mc3
   type: multiple-choice

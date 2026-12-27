@@ -69,7 +69,7 @@ exercises:
     es: era crèma solara
   - eu: kargagailua
     es: eth cargador
-  - eu: aseguru
+  - eu: asegurua
     es: era assegurança
   - eu: prestatu
     es: preparar

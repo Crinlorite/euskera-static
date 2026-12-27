@@ -113,10 +113,10 @@ Es la pregunta clave. Aproximadamente:
 
 | Forma | Tipo de pasado | Ejemplo |
 |---|---|---|
-| **Joan nintzen** (analítica + partizipio) | Hecho puntual, cerrado, completo | *Atzo Bilbora **joan nintzen** zortzietan.* (= ayer fui a Bilbao) |
+| **Joan nintzen** (analítica + participio) | Hecho puntual, cerrado, completo | *Atzo Bilbora **joan nintzen** zortzietan.* (= ayer fui a Bilbao) |
 | **Nindoan** (sintética) | Acción en curso, hábito, descripción del pasado | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= iba hacia Bilbao cuando vi a un conocido) |
 
-> **Regla rápida:** la forma sintética (*nindoan, nentorren, nenbilen*) describe la **escena** del pasado. La forma con partizipio (*joan nintzen, etorri nintzen*) cuenta el **hecho** del pasado. La diferencia es muy similar a iba / fui en castellano.
+> **Regla rápida:** la forma sintética (*nindoan, nentorren, nenbilen*) describe la **escena** del pasado. La forma con participio (*joan nintzen, etorri nintzen*) cuenta el **hecho** del pasado. La diferencia es muy similar a iba / fui en castellano.
 
 ## Verbos sintéticos NOR-NORK: *neukan*, *nekien*
 

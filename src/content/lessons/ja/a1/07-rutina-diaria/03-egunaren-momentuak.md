@@ -45,6 +45,7 @@ exercises:
   answers:
   - gauean
   - Gauean
+  - gauez
   explanation: 「Gau」= 夜。これに場所を表す接尾辞「-ean」が付くと、*gauean* となります。
 - id: ex-03-em-mp
   type: match-pairs

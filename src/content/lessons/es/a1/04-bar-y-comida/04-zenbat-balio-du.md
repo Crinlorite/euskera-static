@@ -29,7 +29,7 @@ exercises:
   - id: ex-zbd-fb2
     type: fill-in-blank
     prompt: 'Tomaré dos cafés = Bi kafe ___ ___.'
-    answers: [hartuko ditut]
+    answers: [hartuko ditut, edango ditut]
     explanation: 'Para "varias cosas" se usa *ditut* en lugar de *dut*.'
   - id: ex-zbd-fc
     type: flashcards

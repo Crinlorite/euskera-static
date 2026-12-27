@@ -118,7 +118,7 @@ exercises:
 
 Типичные примеры в овощной лавке:
 
-- *Gehiago, mesedez.* — Ещё немного, пожалуйста.
+- *Pixka bat gehiago, mesedez.* — Ещё немного, пожалуйста.
 - *Hori da, nahikoa da.* — Да, этого достаточно.
 - *Gutxiago, mesedez.* — Поменьше, пожалуйста.
 

@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - As opcions 1 y 3 son correctas
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'En basco l''orden ye flexible: *Bostetan bilera dut* y *Bilera dut bostetan* son os dos correctos.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Sobre as nueu" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "arredol de", "sobre". *Bederatziak aldera* — "sobre as nueu".'
 - id: ex-hit-fc
   type: flashcards

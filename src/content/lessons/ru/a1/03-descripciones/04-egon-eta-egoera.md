@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Для временного состояния («сегодня я устала») используйте *egon* + *nekatuta* (без конечного `-a`). С *izan* сказали бы *nekatua naiz*; *nekatuta naiz* — неправильно."
+  explanation: "Для временного состояния («сегодня я устала») используйте *egon* + *nekatuta* (≠ *nekatua*). С *izan* сказали бы *nekatua naiz*; *nekatuta naiz* — неправильно."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Майален рада)
@@ -119,7 +119,7 @@ exercises:
 
 ## Типичные состояния: без -a на конце
 
-Главная ловушка: слова состояния, которые идут с **egon** (*pozik*, *nekatuta*, *lasai*…), **НЕ** имеют конечного `-a`. Сравните:
+Главная ловушка: слова состояния, которые идут с **egon** (*pozik*, *lasai*…), **НЕ** имеют конечного `-a`. Сравните:
 
 - **Izan** (постоянное качество): *Я весёлая* → *Ni alai**a** naiz.* (с `-a`)
 - **Egon** (временное состояние): *Сегодня я довольна* → *Ni pozik nago.* (без `-a`)

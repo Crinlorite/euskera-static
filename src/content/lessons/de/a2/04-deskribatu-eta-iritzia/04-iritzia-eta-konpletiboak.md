@@ -137,7 +137,7 @@ Wenn du "**ich glaube nicht, dass** + Verb" sagst, ändert sich das Suffix des u
 
 ## Andere Strukturen zur Meinungsäußerung
 
-Diese Strukturen kombinieren Adjektiv + *da* + Satz mit -ela:
+Diese Strukturen kombinieren Adjektiv + *da* + Satz mit -ela / -tzea:
 
 | Deutsch | Baskisch |
 |---|---|

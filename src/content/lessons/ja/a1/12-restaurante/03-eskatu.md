@@ -42,6 +42,7 @@ exercises:
   prompt: 「メインには肉を」= Bigarrenerako, ___
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — 「メインには（二皿目に）」。*Haragia* — 肉。'
 - id: ex-esk-fc
   type: flashcards

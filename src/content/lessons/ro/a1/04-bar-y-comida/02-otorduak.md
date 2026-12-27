@@ -97,7 +97,7 @@ Fiecare masă a zilei are numele ei în limba bască, și cunoașterea lor te va
 |---|---|---|
 | *gosaria* | mic dejun | dimineața |
 | *hamaiketakoa* | gustare de la miezul dimineții | în jur de ora 11 |
-| *bazkaria* | prânz (masa principală) | 13h-14h |
+| *bazkaria* | prânz (masa principală) | 13h-15h |
 | *askaria* | gustare de după-amiază | după-amiaza |
 | *afaria* | cină | seara |
 
@@ -134,4 +134,4 @@ Pentru a spune „mi-e foame” / „mi-e sete” în bască, cel mai simplu est
 - *Afari ona prestatu dugu.* — Am pregătit o cină bună.
 - *Gose naiz, zer dago jateko?* — Mi-e foame, ce este de mâncare?
 
-> **Notă culturală:** orele meselor în Țara Bascilor (*Euskal Herria*) sunt de obicei similare cu cele din restul peninsulei: mic dejun devreme, *hamaiketako* în jur de ora unsprezece, *bazkaria* în jur de 14:00-15:00, gustare în jur de ora 18:00, cina la ora 21:00 sau mai târziu.
+> **Notă culturală:** orele meselor în Țara Bascilor (*Euskal Herria*) sunt de obicei similare cu cele din restul peninsulei: mic dejun devreme, *hamaiketako* în jur de ora unsprezece, *bazkaria* în jur de 13:00-15:00, gustare în jur de ora 18:00, cina la ora 21:00 sau mai târziu.

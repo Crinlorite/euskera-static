@@ -145,4 +145,4 @@ exercises:
 - **Hura oso polita da.** — 그/그녀는 아주 예뻐. (*oso* = 아주)
 - **Ez naiz oso lodia.** — 나는 아주 뚱뚱하지는 않아.
 
-> 강조하려면 **oso**(아주)나 **nahiko**(꽤)를 사용하세요: *nahiko altua naiz*('나는 꽤 키가 커'). 부정하려면 *izan*에서 봤듯이 동사 앞에 **ez**를 붙입니다.
+> 정도를 나타내려면 **oso**(아주)나 **nahiko**(꽤)를 사용하세요: *nahiko altua naiz*('나는 꽤 키가 커'). 부정하려면 *izan*에서 봤듯이 동사 앞에 **ez**를 붙입니다.

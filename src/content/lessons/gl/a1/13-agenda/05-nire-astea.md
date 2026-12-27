@@ -39,6 +39,7 @@ exercises:
   prompt: '"A semana que vén terei exames" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "que vén". *Datorren astean* — "a semana que vén".'
 - id: ex-nast-fb2
   type: fill-in-blank

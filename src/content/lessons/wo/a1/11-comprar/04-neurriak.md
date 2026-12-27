@@ -118,7 +118,7 @@ Tëral bi am na solo:
 
 Misaal yu bare ci bitiku meeñ:
 
-- *Gehiago, mesedez.* — Yokkal tuuti, ngir Yàlla.
+- *Pixka bat gehiago, mesedez.* — Yokkal tuuti, ngir Yàlla.
 - *Hori da, nahikoa da.* — Loolu la, doy na.
 - *Gutxiago, mesedez.* — Lu gën a néew, ngir Yàlla.
 

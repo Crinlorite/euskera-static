@@ -131,4 +131,4 @@ Ejemplos rápidos:
 >
 > — *Bai, hor dago!* — ¡Sí, ahí está!
 
-> **Truco:** todas las posiciones llevan ya el sufijo `-an` incorporado (*aurr-ean*, *atz-ean*, *azp-ian*…). No tienes que añadir nada más.
+> **Truco:** todas las posiciones llevan ya el sufijo `-an` incorporado (*aurre-an*, *atze-an*, *azpi-an*…). No tienes que añadir nada más.

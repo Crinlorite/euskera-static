@@ -34,7 +34,7 @@ exercises:
   explanation: "場面、描写、習慣は半過去を使います。物語を進める特定の時点での行動は *burutua* を使います。"
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: 1ヶ月前にドノスティアに行きました = Duela hilabete Donostira joan ___ .
+  prompt: 1ヶ月前にドノスティアに行きました = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 過去の特定の時点での出来事：*partizipioa + nintzen*。
@@ -120,8 +120,8 @@ exercises:
 | まず / 最初に | *Lehenengo* / *Hasieran* |
 | 次に | *Ondoren* |
 | それから | *Gero* |
-| その後 | *Geroago* |
-| もっと後で | *Beranduago* |
+| その後 | *Ondoren* |
+| もっと後で | *Geroago / Beranduago* |
 | その間 | *Bitartean* |
 | 突然 | *Bat-batean* |
 | その時 | *Orduan* |
@@ -157,7 +157,7 @@ exercises:
 
 ## モデルテキスト：短い経歴
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

@@ -85,7 +85,7 @@ exercises:
     es: 静かな地区に
   - eu: hirugarren solairuan
     es: 3階に
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: その家にはエレベーターがありますか？
   - eu: Norekin bizi zara?
     es: 誰と住んでいますか？
@@ -102,7 +102,7 @@ exercises:
 | *Zenbat gela ditu?* | 部屋はいくつありますか？ |
 | *Norekin bizi zara?* | 誰と住んでいますか？ |
 | *Zenbatgarren solairuan bizi zara?* | 何階に住んでいますか？ |
-| *Etxeak badu igogailua / balkoia / terraza?* | その家にはエレベーター／バルコニー／テラスがありますか？ |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | その家にはエレベーター／バルコニー／テラスがありますか？ |
 
 ## 家を説明するのに便利な形容詞
 
@@ -137,7 +137,7 @@ exercises:
 1. **Non bizi zara?** (どこに住んでいますか？) → 地名は *X-(e)n bizi naiz*（*Bilbon*、*Gasteizen*）、普通名詞は *X-(e)an bizi naiz*（*auzo lasai batean*）。
 2. **Nolakoa da etxea?** (どんな家ですか？) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (部屋はいくつありますか？) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (何がありますか？) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (何がありますか？) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

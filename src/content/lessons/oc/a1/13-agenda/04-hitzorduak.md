@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Es opcions 1 e 3 son corrèctes
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'En basc er orde ei flexible: *Bostetan bilera dut* e *Bilera dut bostetan* son toti dus corrèctes.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Cap as nau" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "ath torn de", "cap a". *Bederatziak aldera* — "cap as nau".'
 - id: ex-hit-fc
   type: flashcards

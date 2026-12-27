@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Чтобы представить кого-то, используйте указательное местоимение "hau" (этот/эта) + подлежащее + "da" (третье лицо единственного числа).
+  explanation: Чтобы представить кого-то, используйте указательное местоимение "hau" (этот/эта) + *nire laguna* + "da" (третье лицо единственного числа).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Он мой сосед = ___ nire bizilaguna da.

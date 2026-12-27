@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Что означает "Ahaztu zait"?
   options:
-  - Я это забыл(а)
+  - "Я это забуду"
   - Я забыл(а) (досл. мне забылось)
   - Я его/её забыл(а)
   - Он забыл меня
@@ -118,6 +118,7 @@ exercises:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Глаголы с этой моделью

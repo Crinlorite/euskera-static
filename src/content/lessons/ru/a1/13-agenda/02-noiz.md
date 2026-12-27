@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — «следующий/ая» (буквально: «который/ая приходит»). *Datorren astean* — это стандартная форма.'
 - id: ex-noiz-fb2
   type: fill-in-blank

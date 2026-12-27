@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Мога да плувам доста добре = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian"]
+  answers: ["igeri", "igerian", igeri egiten]
   explanation: "*Igeri egin* = плувам; с *jakin*: igeri dakit (мога да плувам); също и *igerian dakit*. Като *hitz egiten dakit* — уменията са с JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -136,7 +136,7 @@ exercises:
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
 >

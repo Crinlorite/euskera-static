@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" u "jarraitu aurrera" — toz dos validos pa "sigue recto".'
 - id: ex-no-mc3
   type: multiple-choice

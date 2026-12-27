@@ -137,7 +137,7 @@ Cando dis "**non creo que** + verbo", o sufixo do subordinado cambia a **-enik**
 
 ## Outras estruturas opinativas
 
-Estas estruturas combinan adxectivo + *da* + frase con -ela:
+Estas estruturas combinan adxectivo + *da* + frase con -ela / -tzea:
 
 | Galego | Éuscaro |
 |---|---|

@@ -69,7 +69,7 @@ exercises:
     es: a naptej
   - eu: kargagailua
     es: a töltő
-  - eu: aseguru
+  - eu: asegurua
     es: a biztosítás
   - eu: prestatu
     es: előkészíteni, bepakolni

@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (o *hoberena*) = \"eth/era melhor\". *Onena* ei regular (*on* + *-ena*); *hoberena* se forme sus *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: Ei eth filme mès polit = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Superlatiu: adjectiu + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

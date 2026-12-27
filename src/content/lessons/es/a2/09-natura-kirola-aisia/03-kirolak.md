@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-na3-fb2
     type: fill-in-blank
     prompt: 'Sé nadar bastante bien = nahiko ondo ___ dakit.'
-    answers: [igeri, igerian]
+    answers: [igeri, igerian, igeri egiten]
     explanation: '*Igeri egin* = nadar; con *jakin*: igeri dakit (sé nadar); también *igerian dakit*. Como *hitz egiten dakit* — habilidades con JAKIN.'
   - id: ex-a2-na3-fc
     type: flashcards
@@ -107,7 +107,7 @@ Segunda parada de la unidad: **el deporte** — el de hacer y el de ver. Y en Eu
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
 >

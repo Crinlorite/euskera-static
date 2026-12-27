@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - 1번과 3번 모두 정답입니다
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 바스크어에서는 어순이 유연해서 *Bostetan bilera dut*와 *Bilera dut bostetan* 둘 다 맞는 표현입니다.
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"9시쯤"은 Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "~쯤", "경". *Bederatziak aldera* — "9시쯤".'
 - id: ex-hit-fc
   type: flashcards

@@ -97,7 +97,7 @@ Każdy posiłek w ciągu dnia ma swoją nazwę w języku baskijskim, a ich znajo
 |---|---|---|
 | *gosaria* | śniadanie | rano |
 | *hamaiketakoa* | drugie śniadanie / lunch | około 11:00 |
-| *bazkaria* | obiad (główny posiłek) | 13:00-14:00 |
+| *bazkaria* | obiad (główny posiłek) | 13:00-15:00 |
 | *askaria* | podwieczorek | po południu |
 | *afaria* | kolacja | wieczorem |
 
@@ -134,4 +134,4 @@ Aby powiedzieć „jestem głodny/a” / „jestem spragniony/a” po baskijsku,
 - *Afari ona prestatu dugu.* — Przygotowaliśmy dobrą kolację.
 - *Gose naiz, zer dago jateko?* — Jestem głodny/a, co jest do jedzenia?
 
-> **Wskazówka kulturowa:** pory posiłków w Kraju Basków są zazwyczaj podobne do tych na reszcie półwyspu: wczesne śniadanie, *hamaiketako* około jedenastej, *bazkaria* około 14:00-15:00, podwieczorek około 18:00, kolacja o 21:00 lub później.
+> **Wskazówka kulturowa:** pory posiłków w Kraju Basków są zazwyczaj podobne do tych na reszcie półwyspu: wczesne śniadanie, *hamaiketako* około jedenastej, *bazkaria* około 13:00-15:00, podwieczorek około 18:00, kolacja o 21:00 lub później.

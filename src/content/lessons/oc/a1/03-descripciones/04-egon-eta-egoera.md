@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Entà un estat passatgèr (\"aué sò cansada\") emplega *egon* + *nekatuta* (sense `-a` finau). Damb *izan* se dirie *nekatua naiz*; *nekatuta naiz* ei incorrècte."
+  explanation: "Entà un estat passatgèr (\"aué sò cansada\") emplega *egon* + *nekatuta* (≠ *nekatua*). Damb *izan* se dirie *nekatua naiz*; *nekatuta naiz* ei incorrècte."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ei contenta)
@@ -119,7 +119,7 @@ En basc i a dus vèrbs diferents entà çò qu'en castelhan se ditz damb «ser»
 
 ## Estats tipics: sense -a finau
 
-Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *nekatuta*, *lasai*…) **NON** pòrten era `-a` finau. Compara:
+Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *lasai*…) **NON** pòrten era `-a` finau. Compara:
 
 - **Izan** (qualitat establa): *Jo alègre sò* → *Ni alai**a** naiz.* (damb `-a`)
 - **Egon** (estat passatgèr): *Jo sò contenta aué* → *Ni pozik nago.* (sense `-a`)

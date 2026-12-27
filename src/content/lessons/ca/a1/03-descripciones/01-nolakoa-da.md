@@ -145,4 +145,4 @@ L'esquema és molt regular. L'adjectiu sempre porta la `-a` de l'article:
 - **Hura oso polita da.** — Ell/ella és molt maco/maca. (*oso* = molt)
 - **Ez naiz oso lodia.** — No soc molt grassa.
 
-> Per suavitzar, fes servir **oso** (molt) o **nahiko** (bastant): *nahiko altua naiz* ("soc bastant alta"). Per negar, posa **ez** davant del verb, com ja vas veure amb *izan*.
+> Per graduar la intensitat, fes servir **oso** (molt) o **nahiko** (bastant): *nahiko altua naiz* ("soc bastant alta"). Per negar, posa **ez** davant del verb, com ja vas veure amb *izan*.

@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Zum Vorstellen verwendest du das Demonstrativpronomen „hau“ (dieser/diese) + Subjekt + „da“ (dritte Person Singular).
+  explanation: Zum Vorstellen verwendest du das Demonstrativpronomen „hau“ (dieser/diese) + *nire laguna* + „da“ (dritte Person Singular).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Er ist mein Nachbar = ___ nire bizilaguna da.

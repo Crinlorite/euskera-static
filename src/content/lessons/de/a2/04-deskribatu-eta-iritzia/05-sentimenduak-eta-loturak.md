@@ -224,7 +224,7 @@ Dies sind Konstruktionen, die in jeder A2-Prüfung vorkommen:
 |---|---|
 | Weder... noch... | *Ez... ez...* |
 | Sowohl... als auch... | *Bai... bai...* / *Hala... nola...* |
-| Nicht nur..., sondern auch... | *Ez bakarrik..., baita ere...* |
+| Nicht nur..., sondern auch... | *Ez bakarrik..., baita ... ere* |
 | ...auch (inbegriffen) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Weder Anboto noch Olatz sind gekommen.

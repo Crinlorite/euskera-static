@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: ci fukk ak ñaari waxtu
   - eu: ordu bietan
-    es: ci ñaari waxtu (bu mat)
+    es: "ci ñaari waxtu"
   - eu: bost eta erdietan
     es: ci juróomi waxtu ak digg
   - eu: lanera

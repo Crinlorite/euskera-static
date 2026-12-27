@@ -191,7 +191,7 @@ Estas son construcciones que aparecen en cualquier examen A2:
 |---|---|
 | Ni... ni... | *Ez... ez...* |
 | Tanto... como... | *Bai... bai...* / *Hala... nola...* |
-| No solo... sino también | *Ez bakarrik..., baita ere...* |
+| No solo... sino también | *Ez bakarrik..., baita ... ere* |
 | ...también (incluido) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ni Anboto ni Olatz han venido.

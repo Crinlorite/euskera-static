@@ -169,4 +169,4 @@ Schnelle Beispiele:
 >
 > — *Bai, hor dago!* — Ja, da ist er!
 
-> **Tipp:** Alle Positionen haben bereits das Suffix `-an` eingebaut (*aurr-ean*, *atz-ean*, *azp-ian*…). Du musst nichts weiter hinzufügen.
+> **Tipp:** Alle Positionen haben bereits das Suffix `-an` eingebaut (*aurre-an*, *atze-an*, *azpi-an*…). Du musst nichts weiter hinzufügen.

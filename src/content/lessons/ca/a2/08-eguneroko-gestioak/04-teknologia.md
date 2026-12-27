@@ -116,7 +116,7 @@ Del paper al píxel: la lliçó de **tecnologia quotidiana**. Vocabulari que fas
 | L'usuari | *erabiltzailea* |
 | La contrasenya | *pasahitza* |
 | L'aplicació | *aplikazioa* |
-| La pàgina web | *webgunea* |
+| La pàgina web | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Quina és la contrasenya del wifi?
 >

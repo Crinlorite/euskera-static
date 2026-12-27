@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: ماذا تعني "Ahaztu zait"؟
   options:
-  - لقد نسيته
+  - "سأنساه"
   - لقد نسيت
   - لقد نسيته/نسيتها (هو/هي)
   - لقد نسيني (هو)
@@ -118,6 +118,7 @@ exercises:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## أفعال تتبع هذا النمط

@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Az 1. és a 3. lehetőség is helyes
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'Baszkul a szórend rugalmas: a *Bostetan bilera dut* és a *Bilera dut bostetan* egyaránt helyes.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Kilenc körül" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "körül, tájban". *Bederatziak aldera* — "kilenc körül".'
 - id: ex-hit-fc
   type: flashcards

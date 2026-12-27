@@ -69,7 +69,7 @@ exercises:
     es: 자외선 차단제
   - eu: kargagailua
     es: 충전기
-  - eu: aseguru
+  - eu: asegurua
     es: 보험
   - eu: prestatu
     es: 준비하다

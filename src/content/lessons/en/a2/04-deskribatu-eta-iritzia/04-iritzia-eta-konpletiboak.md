@@ -137,7 +137,7 @@ When you say "**I don't think that** + verb", the suffix of the subordinate verb
 
 ## Other opinion structures
 
-These structures combine adjective + *da* + clause with -ela:
+These structures combine adjective + *da* + clause with -ela / -tzea:
 
 | English | Basque |
 |---|---|

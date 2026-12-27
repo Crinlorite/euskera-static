@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Do przedstawiania używasz zaimka wskazującego "hau" (ten/ta/to) + podmiot + "da" (trzecia osoba liczby pojedynczej).
+  explanation: Do przedstawiania używasz zaimka wskazującego "hau" (ten/ta/to) + *nire laguna* + "da" (trzecia osoba liczby pojedynczej).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: On jest moim sąsiadem = ___ nire bizilaguna da.

@@ -118,7 +118,7 @@ Ordinea este importantă:
 
 Exemple tipice la aprozar:
 
-- *Gehiago, mesedez.* — Un pic mai mult, vă rog.
+- *Pixka bat gehiago, mesedez.* — Un pic mai mult, vă rog.
 - *Hori da, nahikoa da.* — Asta e, e de ajuns.
 - *Gutxiago, mesedez.* — Mai puțin, vă rog.
 

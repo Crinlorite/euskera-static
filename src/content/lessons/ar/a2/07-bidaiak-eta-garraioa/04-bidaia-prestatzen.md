@@ -69,7 +69,7 @@ exercises:
     es: واقي الشمس
   - eu: kargagailua
     es: الشاحن
-  - eu: aseguru
+  - eu: asegurua
     es: التأمين
   - eu: prestatu
     es: يُجهّز

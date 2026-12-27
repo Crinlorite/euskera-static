@@ -94,7 +94,7 @@ Le niveau A1 couvrait les classiques (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Architecte | *arkitektoa* |
 | Avocat/e | *abokatua* |
 | Notaire | *notarioa* |
-| Entrepreneur/euse | *enpresari* |
+| Entrepreneur/euse | *enpresaria* |
 | Commerçant/e | *merkataria* |
 | Chauffeur/euse | *gidaria* |
 | Pompier/ère | *suhiltzailea* |
@@ -197,7 +197,7 @@ Pour décrire ton travail en des termes plus complexes, il est utile d'utiliser 
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-texte : description du travail
 

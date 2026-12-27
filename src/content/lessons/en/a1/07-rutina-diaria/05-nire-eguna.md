@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: at twelve o'clock
   - eu: ordu bietan
-    es: at two o'clock (sharp)
+    es: "at two o'clock"
   - eu: bost eta erdietan
     es: at half past five
   - eu: lanera

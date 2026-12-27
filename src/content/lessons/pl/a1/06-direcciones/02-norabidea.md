@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" lub "jarraitu aurrera" — oba zwroty oznaczają "idź prosto".'
 - id: ex-no-mc3
   type: multiple-choice

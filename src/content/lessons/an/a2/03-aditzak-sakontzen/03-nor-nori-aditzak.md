@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Qué significa "Ahaztu zait"?
   options:
-  - L'he ixuplidau
+  - "L'ixuplidaré"
   - M'he ixuplidau
   - L'he ixuplidau (a él/ella)
   - M'ha ixuplidau (él a yo)
@@ -118,6 +118,7 @@ Pa NOR **plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbos con iste patrón

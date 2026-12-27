@@ -39,6 +39,7 @@ exercises:
   prompt: '"На следующей неделе у меня будут экзамены" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — «следующий» (букв. «который идёт»). *Datorren astean* — «на следующей неделе».'
 - id: ex-nast-fb2
   type: fill-in-blank

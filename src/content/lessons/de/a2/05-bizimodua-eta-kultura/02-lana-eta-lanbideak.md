@@ -94,7 +94,7 @@ In A1 wurden die Klassiker behandelt (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Architekt/in | *arkitektoa* |
 | Anwalt/Anwältin | *abokatua* |
 | Notar/in | *notarioa* |
-| Unternehmer/in | *enpresari* |
+| Unternehmer/in | *enpresaria* |
 | Händler/in | *merkataria* |
 | Fahrer/in | *gidaria* |
 | Feuerwehrmann/-frau | *suhiltzailea* |
@@ -197,7 +197,7 @@ Um deine Arbeit komplexer zu beschreiben, solltest du den **Relativsatz** verwen
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-Text: Beschreibung der Arbeit
 

@@ -125,11 +125,11 @@ Una descripció típica de barri o poble segueix aquest ordre:
 | *ertain* | mitjà |
 | *polit* | bonic |
 | *itsusi* | lleig |
-| *zaharra* | vell |
-| *berria* | nou |
+| *zahar* | vell |
+| *berri* | nou |
 | *lasai* | tranquil |
 | *jendetsu* | amb molta gent |
-| *modernoa* | modern |
+| *moderno* | modern |
 | *erdigunean* | al centre |
 | *kanpoaldean* | als afores |
 

@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (vagy *hoberena*) = \"a legjobb\". Az *onena* szabályos (*on* + *-ena*); a *hoberena* a *hobe* alapján készül."
@@ -36,6 +36,7 @@ exercises:
   prompt: Ez a legszebb film = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Felsőfok: melléknév + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

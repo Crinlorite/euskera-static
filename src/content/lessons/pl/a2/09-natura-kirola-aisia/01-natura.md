@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" oznacza, że weszliście...'
+  prompt: '"Gailurrera igo gara" oznacza, że weszliśmy...'
   options:
   - Do pociągu
   - Na szczyt

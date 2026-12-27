@@ -111,7 +111,7 @@ As duas formas (*Nola* e *Zerez*) são válidas e frequentes. *Nola* é mais ger
 | furgoneta | **furgonetaz** | de van |
 | zaldi (cavalo) | **zaldiz** | a cavalo |
 
-> O sufixo é **`-z`** depois de vogal e **`-ez`** depois de consoante (*autobus → autobusez*). Na prática, quase todos os nomes de transporte terminam em vogal, então a fórmula básica é: **meio + z**. Na rua você também ouve *kotxez*; a Euskaltzaindia recomenda *auto* (*autoz*).
+> O sufixo é **`-z`** depois de vogal e **`-ez`** depois de consoante (*autobus → autobusez*). Na prática, muitos nomes de transporte terminam em vogal, então a fórmula básica é: **meio + z**. Na rua você também ouve *kotxez*; a Euskaltzaindia recomenda *auto* (*autoz*).
 
 ## Exemplos completos
 

@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: A "Gailurrera igo gara" azt jelenti, hogy felmentetek…
+  prompt: A "Gailurrera igo gara" azt jelenti, hogy felmentünk…
   options:
   - A vonatra
   - A csúcsra

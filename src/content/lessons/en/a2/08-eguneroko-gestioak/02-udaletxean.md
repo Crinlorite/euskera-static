@@ -51,6 +51,7 @@ exercises:
   prompt: What papers do I have to bring? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = several papers) → NOR-NORK plural: behar **ditut**. Paperwork is always plural, unfortunately.'
 - id: ex-a2-ge2-fc
   type: flashcards

@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Știu să înot destul de bine = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian"]
+  answers: ["igeri", "igerian", igeri egiten]
   explanation: "*Igeri egin* = a înota; cu *jakin*: igeri dakit (știu să înot); și *igerian dakit*. Ca și *hitz egiten dakit* — abilități cu JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -136,7 +136,7 @@ A doua oprire a unității: **sportul** — cel de practicat și cel de privit. 
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
 >

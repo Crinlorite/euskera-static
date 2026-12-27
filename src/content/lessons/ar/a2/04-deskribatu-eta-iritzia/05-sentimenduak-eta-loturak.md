@@ -224,7 +224,7 @@ exercises:
 |---|---|
 | لا... ولا... | *Ez... ez...* |
 | سواء... أو... | *Bai... bai...* / *Hala... nola...* |
-| ليس فقط... بل أيضاً... | *Ez bakarrik..., baita ere...* |
+| ليس فقط... بل أيضاً... | *Ez bakarrik..., baita ... ere* |
 | ...أيضاً (متضمن) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — لم يأتِ لا Anboto ولا Olatz.

@@ -94,7 +94,7 @@ exercises:
 | مهندس/ة معماري/ة | *arkitektoa* |
 | محامي/ة | *abokatua* |
 | كاتب/ة عدل | *notarioa* |
-| رجل/سيدة أعمال | *enpresari* |
+| رجل/سيدة أعمال | *enpresaria* |
 | تاجر/ة | *merkataria* |
 | سائق/ة | *gidaria* |
 | رجل/سيدة إطفاء | *suhiltzailea* |
@@ -197,7 +197,7 @@ exercises:
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## نص قصير: وصف العمل
 

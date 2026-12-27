@@ -97,7 +97,7 @@ Cada refeição do dia tem seu nome em basco, e conhecê-los ajudará você a fa
 |---|---|---|
 | *gosaria* | café da manhã | manhã |
 | *hamaiketakoa* | lanche da manhã | por volta das 11h |
-| *bazkaria* | almoço (a principal) | 13h-14h |
+| *bazkaria* | almoço (a principal) | 13h-15h |
 | *askaria* | lanche da tarde | tarde |
 | *afaria* | jantar | noite |
 
@@ -134,4 +134,4 @@ Para dizer "estou com fome" / "estou com sede" em basco, o mais simples é usar 
 - *Afari ona prestatu dugu.* — Preparamos um bom jantar.
 - *Gose naiz, zer dago jateko?* — Estou com fome, o que tem para comer?
 
-> **Nota cultural:** os horários das refeições em Euskal Herria costumam ser parecidos com os do resto da península: café da manhã cedo, *hamaiketako* por volta das onze, *bazkaria* por volta das 14h-15h, lanche da tarde por volta das 18h, e jantar às 21h ou mais tarde.
+> **Nota cultural:** os horários das refeições em Euskal Herria costumam ser parecidos com os do resto da península: café da manhã cedo, *hamaiketako* por volta das onze, *bazkaria* por volta das 13h-15h, lanche da tarde por volta das 18h, e jantar às 21h ou mais tarde.

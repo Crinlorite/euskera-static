@@ -55,7 +55,7 @@ exercises:
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke", es: "来られますか？" }
+    - { eu: "Etor zaitezke?", es: "来られますか？" }
     - { eu: "Egin dezakezu", es: "それをすることができます" }
     - { eu: "Ezin naiz etorri", es: "来ることができません" }
     - { eu: "Ezin nintzen joan", es: "行くことができませんでした" }

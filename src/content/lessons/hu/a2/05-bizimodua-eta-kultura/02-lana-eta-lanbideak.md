@@ -94,7 +94,7 @@ Az A1 a klasszikusokat fedte le (*medikua, ikaslea, irakaslea, sukaldaria*). Az 
 | Építész | *arkitektoa* |
 | Ügyvéd | *abokatua* |
 | Közjegyző | *notarioa* |
-| Vállalkozó | *enpresari* |
+| Vállalkozó | *enpresaria* |
 | Kereskedő | *merkataria* |
 | Sofőr | *gidaria* |
 | Tűzoltó | *suhiltzailea* |
@@ -197,7 +197,7 @@ Ha összetettebben akarod leírni a munkádat, érdemes a **vonatkozó mellékmo
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-szöveg: a munka leírása
 

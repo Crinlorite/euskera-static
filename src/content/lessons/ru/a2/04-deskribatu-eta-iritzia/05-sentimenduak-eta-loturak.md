@@ -224,7 +224,7 @@ exercises:
 |---|---|
 | Ни... ни... | *Ez... ez...* |
 | Как... так и... | *Bai... bai...* / *Hala... nola...* |
-| Не только... но и... | *Ez bakarrik..., baita ere...* |
+| Не только... но и... | *Ez bakarrik..., baita ... ere* |
 | ...тоже / также (включая) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ни *Anboto*, ни *Olatz* не пришли.

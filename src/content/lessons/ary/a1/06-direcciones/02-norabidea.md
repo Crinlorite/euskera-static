@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" ولا "jarraitu aurrera" — بجوج صحاح بمعنى "سير نيشان".'
 - id: ex-no-mc3
   type: multiple-choice

@@ -39,6 +39,7 @@ exercises:
   prompt: '"La setmana que ve tindré exàmens" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "que ve". *Datorren astean* — "la setmana que ve".'
 - id: ex-nast-fb2
   type: fill-in-blank

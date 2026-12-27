@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Para apresentar, você usa o demonstrativo "hau" (este/a) + sujeito + "da" (terceira pessoa do singular).
+  explanation: Para apresentar, você usa o demonstrativo "hau" (este/a) + *nire laguna* + "da" (terceira pessoa do singular).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Ele é meu vizinho = ___ nire bizilaguna da.

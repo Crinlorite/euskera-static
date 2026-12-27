@@ -97,7 +97,7 @@ Cada comida do día ten o seu nome en éuscaro, e coñecelos axudarache a falar 
 |---|---|---|
 | *gosaria* | almorzo | mañá |
 | *hamaiketakoa* | a merenda da mañá | sobre as 11h |
-| *bazkaria* | xantar (a comida principal) | 13h-14h |
+| *bazkaria* | xantar (a comida principal) | 13h-15h |
 | *askaria* | merenda | tarde |
 | *afaria* | cea | noite |
 
@@ -134,4 +134,4 @@ Para dicir "teño fame" / "teño sede" en éuscaro, o máis sinxelo é usar o ve
 - *Afari ona prestatu dugu.* — Preparamos unha boa cea.
 - *Gose naiz, zer dago jateko?* — Teño fame, que hai de comer?
 
-> **Nota cultural:** as horas das comidas en Euskal Herria adoitan ser parecidas ás do resto da península: almorzo cedo, *hamaiketako* cara ás once, *bazkaria* sobre as 14h-15h, merenda cara ás 18h, cea ás 21h ou máis tarde.
+> **Nota cultural:** as horas das comidas en Euskal Herria adoitan ser parecidas ás do resto da península: almorzo cedo, *hamaiketako* cara ás once, *bazkaria* sobre as 13h-15h, merenda cara ás 18h, cea ás 21h ou máis tarde.

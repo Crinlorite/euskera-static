@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — „nächste/r/s“ (wörtlich: „kommend“). *Datorren astean* ist die Standardform.'
 - id: ex-noiz-fb2
   type: fill-in-blank

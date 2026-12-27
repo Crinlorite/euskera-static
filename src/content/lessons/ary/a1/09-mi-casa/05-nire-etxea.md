@@ -85,7 +85,7 @@ exercises:
     es: فحومة هادية
   - eu: hirugarren solairuan
     es: فالطابق التالت
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: واش الدار فيها السانسور؟
   - eu: Norekin bizi zara?
     es: مع من ساكن؟
@@ -102,7 +102,7 @@ exercises:
 | *Zenbat gela ditu?* | شحال من بيت فيها؟ |
 | *Norekin bizi zara?* | مع من ساكن؟ |
 | *Zenbatgarren solairuan bizi zara?* | فأشمن طابق ساكن؟ |
-| *Etxeak badu igogailua / balkoia / terraza?* | واش الدار فيها السانسور / البالكون / التيراس؟ |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | واش الدار فيها السانسور / البالكون / التيراس؟ |
 
 ## صفات نافعة باش توصف الدار
 
@@ -137,7 +137,7 @@ exercises:
 1. **Non bizi zara?** (فين ساكن؟) → *X-(e)n bizi naiz* مع أسماء البلايص (*Bilbon*، *Gasteizen*) ولا *X-(e)an bizi naiz* مع الأسماء العادية (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (كيفاش دايرة؟) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (شحال من بيت؟) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (شنو كاين؟) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (شنو كاين؟) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

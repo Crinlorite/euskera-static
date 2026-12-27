@@ -39,6 +39,7 @@ exercises:
   prompt: '"下周我有考试" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — “来的那个”。*Datorren astean* — “下周”。'
 - id: ex-nast-fb2
   type: fill-in-blank

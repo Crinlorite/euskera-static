@@ -17,7 +17,7 @@ exercises:
     explanation: '*Zaitezke* es la forma de *zaitez* en ahalera = "puedes (intransitivo)". *Etor zaitezke* = ¿puedes venir?'
   - id: ex-a2-ad4-mc2
     type: multiple-choice
-    prompt: '"Ezin naiz joan" da…'
+    prompt: '"Ezin naiz joan" significa…'
     options: ['No voy', 'No puedo ir', 'No iré', 'No he ido']
     answer: 1
     explanation: '*Ezin* + auxiliar + verbo = no poder. El auxiliar es el del verbo: *joan* va con *naiz* → *Ezin naiz joan* = no puedo ir.'
@@ -45,7 +45,7 @@ exercises:
   - id: ex-a2-ad4-mp
     type: match-pairs
     pairs:
-      - { eu: 'Etor zaitezke', es: '¿Puedes venir?' }
+      - { eu: 'Etor zaitezke?', es: '¿Puedes venir?' }
       - { eu: 'Egin dezakezu', es: 'Puedes hacerlo' }
       - { eu: 'Ezin naiz etorri', es: 'No puedo venir' }
       - { eu: 'Ezin nintzen joan', es: 'No podía ir' }
@@ -110,10 +110,10 @@ Es el modo potencial propiamente dicho, con un auxiliar especial. Tiene dos seri
 
 | Tipo | Estructura | Ejemplo |
 |---|---|---|
-| Transitivo | partizipio (sin terminación final típica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puedes leer el libro) |
-| Intransitivo | partizipio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (¿puedes venir?) |
+| Transitivo | participio (sin terminación final típica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puedes leer el libro) |
+| Intransitivo | participio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (¿puedes venir?) |
 
-> **La raíz del verbo:** en la ahalera, el partizipio aparece "recortado" (es la raíz o *aditzoina*): cae la terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y también *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); los acabados en *-n* no cambian (*jan → jan*, *egin → egin*). Es una marca formal típica.
+> **La raíz del verbo:** en la ahalera, el participio aparece "recortado" (es la raíz o *aditzoina*): cae la terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y también *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); los acabados en *-n* no cambian (*jan → jan*, *egin → egin*). Es una marca formal típica.
 
 ## *Ezin* — no poder
 

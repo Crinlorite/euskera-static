@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Sèi nadar pro ben = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian"]
+  answers: ["igeri", "igerian", igeri egiten]
   explanation: "*Igeri egin* = nadar; damb *jakin*: igeri dakit (sèi nadar); tanben *igerian dakit*. Com *hitz egiten dakit* — abilitats damb JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -136,7 +136,7 @@ Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Eus
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
 >

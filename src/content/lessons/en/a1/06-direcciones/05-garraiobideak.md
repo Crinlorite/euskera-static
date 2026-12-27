@@ -111,7 +111,7 @@ Both forms (*Nola* and *Zerez*) are valid and common. *Nola* is more general; *z
 | furgoneta | **furgonetaz** | by van |
 | zaldi (horse) | **zaldiz** | on horseback |
 
-> The suffix is **`-z`** after a vowel and **`-ez`** after a consonant (*autobus → autobusez*). In practice, almost all transport nouns end in a vowel, so the basic formula is: **means + z**. On the street you'll also hear *kotxez*; Euskaltzaindia recommends *auto* (*autoz*).
+> The suffix is **`-z`** after a vowel and **`-ez`** after a consonant (*autobus → autobusez*). In practice, many transport nouns end in a vowel, so the basic formula is: **means + z**. On the street you'll also hear *kotxez*; Euskaltzaindia recommends *auto* (*autoz*).
 
 ## Complete examples
 

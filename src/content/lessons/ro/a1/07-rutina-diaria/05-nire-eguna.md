@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: la douăsprezece
   - eu: ordu bietan
-    es: la două (fix)
+    es: "la două"
   - eu: bost eta erdietan
     es: la cinci și jumătate
   - eu: lanera

@@ -116,7 +116,7 @@ Du papier au pixel : la leçon de **technologie quotidienne**. Du vocabulaire qu
 | L'utilisateur | *erabiltzailea* |
 | Le mot de passe | *pasahitza* |
 | L'application | *aplikazioa* |
-| La page web | *webgunea* |
+| La page web | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Quel est le mot de passe du wifi ?
 >

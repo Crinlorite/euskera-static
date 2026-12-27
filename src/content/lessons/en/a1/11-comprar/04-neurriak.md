@@ -118,7 +118,7 @@ The order matters:
 
 Typical examples at the greengrocer's:
 
-- *Gehiago, mesedez.* — A little more, please.
+- *Pixka bat gehiago, mesedez.* — A little more, please.
 - *Hori da, nahikoa da.* — That's it, that's enough.
 - *Gutxiago, mesedez.* — Less, please.
 

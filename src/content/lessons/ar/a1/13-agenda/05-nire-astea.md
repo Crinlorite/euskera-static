@@ -39,6 +39,7 @@ exercises:
   prompt: '"الأسبوع القادم سيكون لدي امتحانات" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "القادم". *Datorren astean* — "الأسبوع القادم".'
 - id: ex-nast-fb2
   type: fill-in-blank

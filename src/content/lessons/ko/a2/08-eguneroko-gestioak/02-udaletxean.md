@@ -51,6 +51,7 @@ exercises:
   prompt: 어떤 서류를 가져와야 하나요? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: '복수형 (agiriak = 여러 서류) → NOR-NORK 복수형: behar **ditut**. 안타깝게도 서류 작업은 항상 복수형이죠.'
 - id: ex-a2-ge2-fc
   type: flashcards

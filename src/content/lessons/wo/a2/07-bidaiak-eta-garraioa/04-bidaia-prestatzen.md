@@ -69,7 +69,7 @@ exercises:
     es: kereemu jant
   - eu: kargagailua
     es: sarsëer bi
-  - eu: aseguru
+  - eu: asegurua
     es: asirans bi
   - eu: prestatu
     es: waajal

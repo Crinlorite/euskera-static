@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Ce înseamnă "Ahaztu zait"?
   options:
-  - L-am uitat
+  - "Îl voi uita"
   - Am uitat
   - L-am uitat (pe el/ea)
   - M-a uitat (el pe mine)
@@ -118,6 +118,7 @@ Pentru NOR **plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbe cu acest model

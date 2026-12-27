@@ -69,7 +69,7 @@ exercises:
     es: o protetor solar
   - eu: kargagailua
     es: o carregador
-  - eu: aseguru
+  - eu: asegurua
     es: o seguro
   - eu: prestatu
     es: preparar

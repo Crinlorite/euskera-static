@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "لحالة مؤقتة (\"اليوم أنا عيانة\") ستعمل *egon* + *nekatuta* (بلا `-a` فالأخير). مع *izan* كيتقال *nekatua naiz*؛ و*nekatuta naiz* غالطة."
+  explanation: "لحالة مؤقتة (\"اليوم أنا عيانة\") ستعمل *egon* + *nekatuta* (≠ *nekatua*). مع *izan* كيتقال *nekatua naiz*؛ و*nekatuta naiz* غالطة."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen فرحانة)
@@ -119,7 +119,7 @@ exercises:
 
 ## حالات معروفة: بلا -a فالأخير
 
-الفخ الكبير: كلمات الحالة اللي كتجي مع **egon** (*pozik*، *nekatuta*، *lasai*…) **ما** كتاخدش `-a` فالأخير. قارن:
+الفخ الكبير: كلمات الحالة اللي كتجي مع **egon** (*pozik*، *lasai*…) **ما** كتاخدش `-a` فالأخير. قارن:
 
 - **Izan** (صفة ثابتة): *أنا بطبعي فرحان* → *Ni alai**a** naiz.* (مع `-a`)
 - **Egon** (حالة مؤقتة): *أنا فرحانة اليوم* → *Ni pozik nago.* (بلا `-a`)

@@ -51,6 +51,7 @@ exercises:
   prompt: شنو هوما الوراق اللي خاصني نجيب؟ = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'الجمع (agiriak = بزاف ديال الوراق) → NOR-NORK فالجمع: behar **ditut**. الوراق ديما فالجمع، للأسف.'
 - id: ex-a2-ge2-fc
   type: flashcards

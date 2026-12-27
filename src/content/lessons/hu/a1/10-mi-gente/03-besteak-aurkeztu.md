@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: A bemutatáshoz a "hau" (ez) mutató névmást + az alanyt + a "da" (egyes szám harmadik személy) alakot használod.
+  explanation: A bemutatáshoz a "hau" (ez) mutató névmást + *nire laguna* + a "da" (egyes szám harmadik személy) alakot használod.
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Ő a szomszédom = ___ nire bizilaguna da.

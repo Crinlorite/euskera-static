@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (или *hoberena*) = «самый/самая лучший/лучшая». *Onena* образуется по правилу (*on* + *-ena*); *hoberena* образуется от *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: Это самый красивый фильм = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Превосходная степень: прилагательное + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

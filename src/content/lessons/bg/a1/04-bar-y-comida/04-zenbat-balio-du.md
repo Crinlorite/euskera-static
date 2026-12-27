@@ -42,6 +42,7 @@ exercises:
   prompt: Ще взема две кафета = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: За "няколко неща" се използва *ditut* вместо *dut*.
 - id: ex-zbd-fc
   type: flashcards

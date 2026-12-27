@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: في الثانية عشرة
   - eu: ordu bietan
-    es: في الثانية (تمامًا)
+    es: "في الثانية"
   - eu: bost eta erdietan
     es: في الخامسة والنصف
   - eu: lanera

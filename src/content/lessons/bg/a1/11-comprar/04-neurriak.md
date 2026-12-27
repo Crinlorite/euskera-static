@@ -118,7 +118,7 @@ exercises:
 
 Типични примери в магазина за плодове и зеленчуци:
 
-- *Gehiago, mesedez.* — Малко повече, моля.
+- *Pixka bat gehiago, mesedez.* — Малко повече, моля.
 - *Hori da, nahikoa da.* — Така, достатъчно е.
 - *Gutxiago, mesedez.* — По-малко, моля.
 

@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Pentru a prezenta, folosești demonstrativul "hau" (acesta/aceasta) + subiect + "da" (persoana a treia singular).
+  explanation: Pentru a prezenta, folosești demonstrativul "hau" (acesta/aceasta) + *nire laguna* + "da" (persoana a treia singular).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: El este vecinul meu = ___ nire bizilaguna da.

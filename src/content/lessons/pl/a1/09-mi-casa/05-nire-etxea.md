@@ -85,7 +85,7 @@ exercises:
     es: w spokojnej dzielnicy
   - eu: hirugarren solairuan
     es: na trzecim piętrze
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: Czy dom ma windę?
   - eu: Norekin bizi zara?
     es: Z kim mieszkasz?
@@ -102,7 +102,7 @@ Ta lekcja łączy w sobie wszystko z tematu 9: pokoje, meble, obowiązki i to, z
 | *Zenbat gela ditu?* | Ile ma pokoi? |
 | *Norekin bizi zara?* | Z kim mieszkasz? |
 | *Zenbatgarren solairuan bizi zara?* | Na którym piętrze mieszkasz? |
-| *Etxeak badu igogailua / balkoia / terraza?* | Czy dom ma windę / balkon / taras? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | Czy dom ma windę / balkon / taras? |
 
 ## Przydatne przymiotniki do opisu domu
 
@@ -137,7 +137,7 @@ Zbuduj własny akapit, odpowiadając w tej kolejności:
 1. **Non bizi zara?** (Gdzie mieszkasz?) → *X-(e)n bizi naiz* przy nazwach miejsc (*Bilbon*, *Gasteizen*) albo *X-(e)an bizi naiz* przy rzeczownikach pospolitych (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Jaki jest dom?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Ile ma pokoi?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Co się w nim znajduje?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Co się w nim znajduje?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (Z kim mieszkasz?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** (Kto wykonuje prace domowe?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

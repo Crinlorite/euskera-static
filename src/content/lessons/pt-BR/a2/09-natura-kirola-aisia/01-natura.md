@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" significa que vocês subiram…'
+  prompt: '"Gailurrera igo gara" significa que nós subimos…'
   options:
   - Para o trem
   - Ao cume

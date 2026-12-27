@@ -39,6 +39,7 @@ exercises:
   prompt: '"다음 주에 시험이 있어" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "오는". *Datorren astean* — "다음 주".'
 - id: ex-nast-fb2
   type: fill-in-blank

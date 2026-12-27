@@ -100,7 +100,7 @@ exercises:
     es: banyera
 ---
 
-Cada cambra tien o suyo moblache. A parola cheneral pa "mueble" ye **altzaria** (en plural *altzariak*). Anem a recorrer a casa por gelas.
+Cada cambra tien o suyo moblache. A parola cheneral pa "mueble" ye **altzaria** (en plural *altzariak*). Anem a recorrer a casa cambra a cambra.
 
 ## Egongelan — En a sala
 

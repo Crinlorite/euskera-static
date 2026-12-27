@@ -51,6 +51,7 @@ exercises:
   prompt: Qué papers he de trayer? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = cuantos papers) → NOR-NORK plural: behar **ditut**. O paperamen siempre ye en plural, por desgracia.'
 - id: ex-a2-ge2-fc
   type: flashcards

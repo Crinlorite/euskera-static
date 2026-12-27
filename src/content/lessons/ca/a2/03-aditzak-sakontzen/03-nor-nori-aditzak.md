@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Què significa "Ahaztu zait"?
   options:
-  - L'he oblidat
+  - "L'oblidaré"
   - Se m'ha oblidat
   - L'he oblidat (a ell/a)
   - M'ha oblidat (ell a mi)
@@ -118,6 +118,7 @@ Per a NOR **plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbs amb aquest patró

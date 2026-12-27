@@ -125,11 +125,11 @@ Una tipica descrizione di un quartiere o di un paese segue questo ordine:
 | *ertain* | medio |
 | *polit* | bello |
 | *itsusi* | brutto |
-| *zaharra* | vecchio |
-| *berria* | nuovo |
+| *zahar* | vecchio |
+| *berri* | nuovo |
 | *lasai* | tranquillo |
 | *jendetsu* | pieno di gente |
-| *modernoa* | moderno |
+| *moderno* | moderno |
 | *erdigunean* | in centro |
 | *kanpoaldean* | in periferia |
 

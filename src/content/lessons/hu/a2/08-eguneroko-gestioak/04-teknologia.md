@@ -116,7 +116,7 @@ A papírtól a pixelig: a **mindennapi technológia** leckéje. Olyan szókincs,
 | A felhasználó | *erabiltzailea* |
 | A jelszó | *pasahitza* |
 | Az alkalmazás | *aplikazioa* |
-| A weboldal | *webgunea* |
+| A weboldal | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Mi a wifi jelszava?
 >

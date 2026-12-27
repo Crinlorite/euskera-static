@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" ou "jarraitu aurrera" — les deux sont valides pour "continue tout droit".'
 - id: ex-no-mc3
   type: multiple-choice

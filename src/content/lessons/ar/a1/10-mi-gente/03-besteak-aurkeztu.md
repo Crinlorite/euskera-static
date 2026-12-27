@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: للتقديم، استخدم اسم الإشارة "hau" (هذا/هذه) + الفاعل + "da" (صيغة الغائب المفرد).
+  explanation: للتقديم، استخدم اسم الإشارة "hau" (هذا/هذه) + *nire laguna* + "da" (صيغة الغائب المفرد).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: هو جاري = ___ nire bizilaguna da.

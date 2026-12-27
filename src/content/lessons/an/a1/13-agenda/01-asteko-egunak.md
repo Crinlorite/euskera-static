@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 'O sufixo *-ero* indica "cada / toz os": *astelehenero* = "toz os luns".'
 - id: ex-eg-fc
   type: flashcards

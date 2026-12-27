@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" أو "jarraitu aurrera" — كلاهما صحيح بمعنى "استمر مباشرة".'
 - id: ex-no-mc3
   type: multiple-choice

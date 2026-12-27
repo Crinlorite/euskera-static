@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: tizenkettőkor
   - eu: ordu bietan
-    es: pontban kettőkor
+    es: "kettőkor"
   - eu: bost eta erdietan
     es: fél hatkor
   - eu: lanera

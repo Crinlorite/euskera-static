@@ -29,7 +29,7 @@ exercises:
   - id: ex-esk-fb2
     type: fill-in-blank
     prompt: '"De segundo, carne" = Bigarrenerako, ___'
-    answers: [haragia]
+    answers: [haragia, okela]
     explanation: '*Bigarrenerako* — "de segundo (para el segundo plato)". *Haragia* — la carne.'
   - id: ex-esk-fc
     type: flashcards

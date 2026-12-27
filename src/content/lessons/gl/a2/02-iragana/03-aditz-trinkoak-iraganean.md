@@ -142,7 +142,7 @@ Para os seis verbos sintéticos clave, así queda o pasado en 1ª e 3ª persoa:
 
 | Forma | Tipo de pasado | Exemplo |
 |---|---|---|
-| **Joan nintzen** (analítica + partizipio) | Feito puntual, pechado, completo | *Atzo Bilbora **joan nintzen** zortzietan.* (= onte fun a Bilbao) |
+| **Joan nintzen** (analítica + participio) | Feito puntual, pechado, completo | *Atzo Bilbora **joan nintzen** zortzietan.* (= onte fun a Bilbao) |
 | **Nindoan** (sintética) | Acción en curso, hábito, descrición do pasado | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= ía cara a Bilbao cando vin un coñecido) |
 
 > **Regra rápida:** a forma sintética (*nindoan, nentorren, nenbilen*) describe a **escena** do pasado. A forma con participio (*joan nintzen, etorri nintzen*) conta o **feito** do pasado. A diferenza é moi similar a ía / fun en galego.

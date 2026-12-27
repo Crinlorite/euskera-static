@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" は、あなたがたが登ったことを意味します…'
+  prompt: '"Gailurrera igo gara" は、私たちが登ったことを意味します…'
   options:
   - 電車に
   - 山頂に

@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Entà presentar utilizas eth demostratiu "hau" (aguest/a) + subjècte + "da" (tresau persona deth singular).
+  explanation: Entà presentar utilizas eth demostratiu "hau" (aguest/a) + *nire laguna* + "da" (tresau persona deth singular).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Eth ei eth mèn vesin = ___ nire bizilaguna da.

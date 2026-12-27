@@ -224,7 +224,7 @@ exercises:
 |---|---|
 | 既不…也不… | *Ez... ez...* |
 | 既…又… | *Bai... bai...* / *Hala... nola...* |
-| 不但…而且… | *Ez bakarrik..., baita ere...* |
+| 不但…而且… | *Ez bakarrik..., baita ... ere* |
 | …也（包括在内） | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Anboto和Olatz都没来。

@@ -111,7 +111,7 @@ Es dues formes (*Nola* e *Zerez*) son valides e frecuentes. *Nola* ei mès gener
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (chivau) | **zaldiz** | a chivau |
 
-> Eth sufix ei **`-z`** darrèr vocau e **`-ez`** darrèr consonanta (*autobus → autobusez*). Ena practica, quasi toti es nòms de transpòrt acaben en vocau, donques era formula basica ei: **miei + z**. Ena carrèra tanben ausiràs *kotxez*; Euskaltzaindia recomane *auto* (*autoz*).
+> Eth sufix ei **`-z`** darrèr vocau e **`-ez`** darrèr consonanta (*autobus → autobusez*). Ena practica, fòrça nòms de transpòrt acaben en vocau, donques era formula basica ei: **miei + z**. Ena carrèra tanben ausiràs *kotxez*; Euskaltzaindia recomane *auto* (*autoz*).
 
 ## Exemples complets
 

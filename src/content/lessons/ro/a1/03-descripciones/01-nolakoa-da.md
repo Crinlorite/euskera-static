@@ -145,4 +145,4 @@ Structura este foarte regulată. Adjectivul are întotdeauna articolul `-a`:
 - **Hura oso polita da.** — El/ea este foarte drăguț/ă. (*oso* = foarte)
 - **Ez naiz oso lodia.** — Nu sunt foarte grasă.
 
-> Pentru a atenua, folosește **oso** (foarte) sau **nahiko** (destul de): *nahiko altua naiz* („sunt destul de înaltă”). Pentru a nega, pui **ez** înaintea verbului, așa cum ai văzut deja cu *izan*.
+> Pentru a nuanța, folosește **oso** (foarte) sau **nahiko** (destul de): *nahiko altua naiz* („sunt destul de înaltă”). Pentru a nega, pui **ez** înaintea verbului, așa cum ai văzut deja cu *izan*.

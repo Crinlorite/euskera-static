@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — "a következő, eljövendő" (szó szerint: "amely jön"). A *Datorren astean* a sztenderd alak.'
 - id: ex-noiz-fb2
   type: fill-in-blank

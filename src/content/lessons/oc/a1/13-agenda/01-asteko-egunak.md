@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 'Eth sufix *-ero* indique "cada / toti es": *astelehenero* = "toti es deluns".'
 - id: ex-eg-fc
   type: flashcards

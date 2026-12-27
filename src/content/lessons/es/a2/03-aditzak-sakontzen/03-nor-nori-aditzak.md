@@ -18,7 +18,7 @@ exercises:
   - id: ex-a2-ad3-mc2
     type: multiple-choice
     prompt: '¿Qué significa "Ahaztu zait"?'
-    options: ['Lo he olvidado', 'Se me ha olvidado', 'Le he olvidado', 'Me ha olvidado (él a mí)']
+    options: ["Lo olvidaré", 'Se me ha olvidado', 'Le he olvidado', 'Me ha olvidado (él a mí)']
     answer: 1
     explanation: '*Ahaztu zait* = "se me ha olvidado" — el sujeto gramatical es la cosa olvidada, y a mí (zait) "me llega" el olvido.'
   - id: ex-a2-ad3-fb1
@@ -89,6 +89,7 @@ Para NOR **plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbos con este patrón

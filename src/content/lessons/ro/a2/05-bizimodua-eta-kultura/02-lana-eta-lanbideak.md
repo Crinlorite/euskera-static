@@ -94,7 +94,7 @@ La A1 ai acoperit profesiile clasice (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Arhitect/ă | *arkitektoa* |
 | Avocat/ă | *abokatua* |
 | Notar/ă | *notarioa* |
-| Antreprenor/oare | *enpresari* |
+| Antreprenor/oare | *enpresaria* |
 | Comerciant/ă | *merkataria* |
 | Șofer/iță | *gidaria* |
 | Pompier | *suhiltzailea* |
@@ -197,7 +197,7 @@ Pentru a descrie munca ta în termeni mai complecși, este util să folosești *
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-text: descrierea locului de muncă
 

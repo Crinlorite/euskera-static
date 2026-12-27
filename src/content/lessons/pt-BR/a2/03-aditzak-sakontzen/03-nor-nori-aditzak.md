@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: O que significa "Ahaztu zait"?
   options:
-  - Eu o esqueci (transitivo)
+  - "Vou esquecer"
   - Esqueci (lit. "esqueceu-se a mim")
   - Esqueci-o/a (pessoa)
   - Ele/ela me esqueceu
@@ -118,6 +118,7 @@ Para NOR **plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbos com este padrão

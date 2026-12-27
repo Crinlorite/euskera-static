@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Xam naa féey bu baax = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian"]
+  answers: ["igeri", "igerian", igeri egiten]
   explanation: "*Igeri egin* = féey; ak *jakin*: igeri dakit (xam naa féey); itam *igerian dakit*. Ni *hitz egiten dakit* — xam-xam ak JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -136,7 +136,7 @@ Are bu ñaareel bu unite: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
 >

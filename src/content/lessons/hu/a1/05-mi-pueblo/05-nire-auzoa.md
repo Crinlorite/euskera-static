@@ -125,11 +125,11 @@ Egy környék vagy település tipikus leírása ezt a sorrendet követi:
 | *ertain* | közepes |
 | *polit* | szép |
 | *itsusi* | csúnya |
-| *zaharra* | régi, öreg |
-| *berria* | új |
+| *zahar* | régi, öreg |
+| *berri* | új |
 | *lasai* | nyugodt, csendes |
 | *jendetsu* | zsúfolt, sok emberrel |
-| *modernoa* | modern |
+| *moderno* | modern |
 | *erdigunean* | a központban |
 | *kanpoaldean* | a külvárosban |
 

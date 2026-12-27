@@ -42,6 +42,7 @@ exercises:
   prompt: '"De segundo, carne" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "de segundo (pa o segundo plato)". *Haragia* — a carne.'
 - id: ex-esk-fc
   type: flashcards

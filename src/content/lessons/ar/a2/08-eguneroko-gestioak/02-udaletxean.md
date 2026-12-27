@@ -51,6 +51,7 @@ exercises:
   prompt: ما هي الأوراق التي يجب أن أحضرها؟ = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'الجمع (agiriak = عدة أوراق) → NOR-NORK بصيغة الجمع: behar **ditut**. الإجراءات الورقية دائماً بصيغة الجمع، للأسف.'
 - id: ex-a2-ge2-fc
   type: flashcards

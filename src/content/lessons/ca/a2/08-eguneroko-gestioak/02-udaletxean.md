@@ -51,6 +51,7 @@ exercises:
   prompt: Quins papers he de portar? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = diversos papers) → NOR-NORK plural: behar **ditut**. La paperassa sempre és en plural, per desgràcia.'
 - id: ex-a2-ge2-fc
   type: flashcards

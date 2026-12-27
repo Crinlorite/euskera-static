@@ -137,7 +137,7 @@ Cuando dices "**nun creo que** + verbu", el sufixu del subordináu cambia a **-e
 
 ## Otres estructures opinatives
 
-Estes estructures combinen axetivu + *da* + frase con -ela:
+Estes estructures combinen axetivu + *da* + frase con -ela / -tzea:
 
 | Asturianu | Eusquera |
 |---|---|

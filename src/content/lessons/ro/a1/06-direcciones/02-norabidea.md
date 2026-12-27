@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" sau "jarraitu aurrera" — ambele valabile pentru "mergi drept înainte".'
 - id: ex-no-mc3
   type: multiple-choice

@@ -94,7 +94,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 | Архитект | *arkitektoa* |
 | Адвокат | *abokatua* |
 | Нотариус | *notarioa* |
-| Предприемач | *enpresari* |
+| Предприемач | *enpresaria* |
 | Търговец | *merkataria* |
 | Шофьор | *gidaria* |
 | Пожарникар | *suhiltzailea* |
@@ -197,7 +197,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Минитекст: описание на работата
 

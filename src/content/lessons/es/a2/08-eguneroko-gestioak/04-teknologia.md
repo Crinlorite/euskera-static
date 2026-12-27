@@ -84,7 +84,7 @@ Del papel al píxel: la lección de **tecnología cotidiana**. Vocabulario que u
 | El usuario | *erabiltzailea* |
 | La contraseña | *pasahitza* |
 | La aplicación | *aplikazioa* |
-| La página web | *webgunea* |
+| La página web | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — ¿Cuál es la contraseña del wifi?
 >

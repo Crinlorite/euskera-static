@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: 介绍时，使用指示代词 "hau" (这个/这位) + 主语 + "da" (第三人称单数)。
+  explanation: 介绍时，使用指示代词 "hau" (这个/这位) + *nire laguna* + "da" (第三人称单数)。
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: 他是我的邻居 = ___ nire bizilaguna da.

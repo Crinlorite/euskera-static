@@ -100,7 +100,7 @@ exercises:
     es: bañera
 ---
 
-Cada cuartu tien el so mobiliariu. La pallabra xeneral pa "mueble" ye **altzaria** (en plural *altzariak*). Vamos a percorrer la casa por gelas.
+Cada cuartu tien el so mobiliariu. La pallabra xeneral pa "mueble" ye **altzaria** (en plural *altzariak*). Vamos a percorrer la casa cuartu a cuartu.
 
 ## Egongelan — Na sala
 

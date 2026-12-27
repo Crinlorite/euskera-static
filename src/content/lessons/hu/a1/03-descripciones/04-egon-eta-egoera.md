@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Átmeneti állapotra (\"ma fáradt vagyok\") az *egon* + *nekatuta* szerkezetet használd (végső `-a` nélkül). Az *izan*nal *nekatua naiz* lenne; a *nekatuta naiz* helytelen."
+  explanation: "Átmeneti állapotra (\"ma fáradt vagyok\") az *egon* + *nekatuta* szerkezetet használd (≠ *nekatua*). Az *izan*nal *nekatua naiz* lenne; a *nekatuta naiz* helytelen."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen elégedett/boldog)
@@ -119,7 +119,7 @@ Ahol a magyar egyetlen igét használ (*lenni*), ott a baszkban kettő van. Az *
 
 ## Tipikus állapotok: végső -a nélkül
 
-A nagy csapda: az állapotot jelölő szavak, amelyek az **egon** igével állnak (*pozik*, *nekatuta*, *lasai*…), **NEM** kapják meg a végső `-a` hangot. Hasonlítsd össze:
+A nagy csapda: az állapotot jelölő szavak, amelyek az **egon** igével állnak (*pozik*, *lasai*…), **NEM** kapják meg a végső `-a` hangot. Hasonlítsd össze:
 
 - **Izan** (tartós tulajdonság): *Én vidám vagyok (ilyen vagyok)* → *Ni alai**a** naiz.* (`-a` végződéssel)
 - **Egon** (átmeneti állapot): *Ma boldog vagyok* → *Ni pozik nago.* (`-a` nélkül)

@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: شنو معنى "Ahaztu zait"؟
   options:
-  - نسيتها
+  - "غادي ننساها"
   - تنسات ليا
   - نسيتو
   - نساني (هو)
@@ -118,6 +118,7 @@ exercises:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## أفعال كتمشي على هاد النمط

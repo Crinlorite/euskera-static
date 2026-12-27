@@ -125,11 +125,11 @@ Ua descripcion tipica de quartièr o pòble seguís aguest orde:
 | *ertain* | mejan |
 | *polit* | polit |
 | *itsusi* | lèd |
-| *zaharra* | vielh |
-| *berria* | nòu |
+| *zahar* | vielh |
+| *berri* | nòu |
 | *lasai* | tranquil |
 | *jendetsu* | damb fòrça gent |
-| *modernoa* | modèrne |
+| *moderno* | modèrne |
 | *erdigunean* | en centre |
 | *kanpoaldean* | as dehòres |
 

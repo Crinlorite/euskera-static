@@ -94,7 +94,7 @@ A1 cubría les clásiques (*medikua, ikaslea, irakaslea, sukaldaria*). N'A2 amie
 | Arquiteutu/a | *arkitektoa* |
 | Abogáu/ada | *abokatua* |
 | Notariu/a | *notarioa* |
-| Empresariu/a | *enpresari* |
+| Empresariu/a | *enpresaria* |
 | Comerciante | *merkataria* |
 | Conductor/a | *gidaria* |
 | Bomberu/a | *suhiltzailea* |
@@ -197,7 +197,7 @@ Pa describir el to trabayu en términos más complexos, conviente usar la **rela
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-testu: descripción del trabayu
 

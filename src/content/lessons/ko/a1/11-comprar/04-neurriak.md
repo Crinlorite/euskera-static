@@ -118,7 +118,7 @@ exercises:
 
 과일 가게에서 흔히 쓰는 예시입니다.
 
-- *Gehiago, mesedez.* — 조금 더 주세요.
+- *Pixka bat gehiago, mesedez.* — 조금 더 주세요.
 - *Hori da, nahikoa da.* — 네, 이제 충분해요.
 - *Gutxiago, mesedez.* — 덜어 주세요.
 

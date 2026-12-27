@@ -94,7 +94,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | مهندس معماري | *arkitektoa* |
 | محامي | *abokatua* |
 | موثق | *notarioa* |
-| مول شركة | *enpresari* |
+| مول شركة | *enpresaria* |
 | تاجر | *merkataria* |
 | شيفور | *gidaria* |
 | بومبيي (رجل المطافئ) | *suhiltzailea* |
@@ -197,7 +197,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## نص صغير: وصف الخدمة
 

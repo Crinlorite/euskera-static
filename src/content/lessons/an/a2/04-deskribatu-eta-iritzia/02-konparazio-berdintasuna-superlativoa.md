@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (u *hoberena*) = \"o/a millor\". *Onena* ye regular (*on* + *-ena*); *hoberena* se forma sobre *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: Ye a cinta mas polida = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Superlativo: adchectivo + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

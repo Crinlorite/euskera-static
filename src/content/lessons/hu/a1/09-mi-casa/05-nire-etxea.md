@@ -85,7 +85,7 @@ exercises:
     es: egy csendes környéken
   - eu: hirugarren solairuan
     es: a harmadik emeleten
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: Van lift a házban?
   - eu: Norekin bizi zara?
     es: Kivel élsz?
@@ -102,7 +102,7 @@ Ez a lecke a 9. téma minden elemét összekapcsolja: a helyiségeket, a bútoro
 | *Zenbat gela ditu?* | Hány szoba van benne? |
 | *Norekin bizi zara?* | Kivel élsz? |
 | *Zenbatgarren solairuan bizi zara?* | Hányadik emeleten laksz? |
-| *Etxeak badu igogailua / balkoia / terraza?* | Van a lakásnak liftje / erkélye / terasza? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | Van a lakásnak liftje / erkélye / terasza? |
 
 ## Hasznos melléknevek a lakás leírásához
 
@@ -137,7 +137,7 @@ Ez a lecke a 9. téma minden elemét összekapcsolja: a helyiségeket, a bútoro
 1. **Non bizi zara?** (Hol élsz?) → *X-(e)n bizi naiz* helynevekkel (*Bilbon*, *Gasteizen*) vagy *X-(e)an bizi naiz* köznevekkel (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Milyen a lakás?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Hány szoba?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Mi van benne?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Mi van benne?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

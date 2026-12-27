@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — “即将到来的”（字面意思：“来的”）。*Datorren astean* 是标准形式。'
 - id: ex-noiz-fb2
   type: fill-in-blank

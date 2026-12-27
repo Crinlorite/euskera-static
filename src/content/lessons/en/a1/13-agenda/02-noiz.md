@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — "the next" or "the coming one" (literally: "that comes"). *Datorren astean* is the standard form.'
 - id: ex-noiz-fb2
   type: fill-in-blank

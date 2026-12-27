@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" înseamnă că ați urcat…'
+  prompt: '"Gailurrera igo gara" înseamnă că am urcat…'
   options:
   - La tren
   - Pe vârf

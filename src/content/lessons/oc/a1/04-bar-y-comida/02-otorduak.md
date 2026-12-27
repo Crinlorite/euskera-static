@@ -97,7 +97,7 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 |---|---|---|
 | *gosaria* | esdejoar | maitin |
 | *hamaiketakoa* | esmorzar de mieg maitin | cap as 11h |
-| *bazkaria* | dinar (eth principau) | 13h-14h |
+| *bazkaria* | dinar (eth principau) | 13h-15h |
 | *askaria* | berenar | vrèspe |
 | *afaria* | sopar | net |
 
@@ -134,4 +134,4 @@ Entà díder qu'as hami o set en basc, çò de mès simple ei d'emplegar eth vè
 - *Afari ona prestatu dugu.* — Auem preparat un bon sopar.
 - *Gose naiz, zer dago jateko?* — Èi hami, qué i a entà minjar?
 
-> **Nòta culturau:** es ores des repaishi en Euskal Herria sòlen èster semblantes ara rèsta dera peninsula: esdejoar lèu, *hamaiketako* cap as onze, *bazkaria* cap as 14h-15h, berenar cap as 18h, sopar as 21h o mès tard.
+> **Nòta culturau:** es ores des repaishi en Euskal Herria sòlen èster semblantes ara rèsta dera peninsula: esdejoar lèu, *hamaiketako* cap as onze, *bazkaria* cap as 13h-15h, berenar cap as 18h, sopar as 21h o mès tard.

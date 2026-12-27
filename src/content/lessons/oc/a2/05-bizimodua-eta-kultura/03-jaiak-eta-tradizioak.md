@@ -82,7 +82,7 @@ Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e ent�
 | 31 de deseme | *Urtezahar* | Net de Cap d'An |
 | 24 de deseme | *Olentzero* | Personatge carbonèr que pòrte presents |
 | Herèr / març | *Inauteriak / Aratusteak* | Carnavaus |
-| 5 de herèr | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionaus pes cases |
+| 4 de herèr (vespra) | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionaus pes cases |
 | Cada dus ans | *Korrika* | Corsa populara en favor deth basc |
 | Agost | *Aste Nagusia* | Setmana Grana de Bilbao |
 | Locau (cada pòble) | *Herriko jaiak* | Hèstes deth pòble |

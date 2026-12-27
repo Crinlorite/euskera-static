@@ -51,6 +51,7 @@ exercises:
   prompt: Ce acte trebuie să aduc? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = mai multe acte) → NOR-NORK plural: behar **ditut**. Birocrația este întotdeauna la plural, din păcate.'
 - id: ex-a2-ge2-fc
   type: flashcards

@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Les opciones 1 y 3 son correutes
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'N''eusquera l''orde ye flexible: *Bostetan bilera dut* y *Bilera dut bostetan* son dambos correutos.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: «Sobre les nueve» = Bederatziak ___
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — «alredor de», «sobre». *Bederatziak aldera* — «sobre les nueve».'
 - id: ex-hit-fc
   type: flashcards

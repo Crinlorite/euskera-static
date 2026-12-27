@@ -42,6 +42,7 @@ exercises:
   prompt: Я возьму два кофе = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Для «нескольких предметов» используется *ditut* вместо *dut*.
 - id: ex-zbd-fc
   type: flashcards

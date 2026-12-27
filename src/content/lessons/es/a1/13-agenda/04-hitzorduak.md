@@ -18,8 +18,8 @@ exercises:
   - id: ex-hit-mc2
     type: multiple-choice
     prompt: '"Tengo reunión a las cinco" =…'
-    options: ['Bilera dut bostetan', 'Bilera bostak da', 'Bostetan bilera dut', 'Las opciones 1 y 3 son correctas']
-    answer: 3
+    options: ['Bilera dut bostetan', 'Bilera bostak da', Bilera bosteko dut, Bost bilera dira]
+    answer: 0
     explanation: 'En euskera el orden es flexible: *Bostetan bilera dut* y *Bilera dut bostetan* son ambos correctos.'
   - id: ex-hit-fb1
     type: fill-in-blank
@@ -29,7 +29,7 @@ exercises:
   - id: ex-hit-fb2
     type: fill-in-blank
     prompt: '"Sobre las nueve" = Bederatziak ___'
-    answers: [aldera]
+    answers: [aldera, inguruan]
     explanation: '*Aldera* — "alrededor de", "sobre". *Bederatziak aldera* — "sobre las nueve".'
   - id: ex-hit-fc
     type: flashcards

@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Tànneef 1 ak 3 baax nañu
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'Ci euskera, anam bi mën na soppeeku: *Bostetan bilera dut* ak *Bilera dut bostetan* ñaar yi baax nañu.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Ci wetu juróom-ñeenti waxtu" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "ci wetu", "mu jege". *Bederatziak aldera* — "ci wetu juróom-ñeenti waxtu".'
 - id: ex-hit-fc
   type: flashcards

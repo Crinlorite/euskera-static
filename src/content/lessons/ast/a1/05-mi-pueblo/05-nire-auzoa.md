@@ -125,11 +125,11 @@ Una descripción típica de barriu o pueblu sigue esti orde:
 | *ertain* | medianu |
 | *polit* | guapu |
 | *itsusi* | feu |
-| *zaharra* | vieyu |
-| *berria* | nuevu |
+| *zahar* | vieyu |
+| *berri* | nuevu |
 | *lasai* | tranquilu |
 | *jendetsu* | con muncha xente |
-| *modernoa* | modernu |
+| *moderno* | modernu |
 | *erdigunean* | nel centru |
 | *kanpoaldean* | nes afueres |
 

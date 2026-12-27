@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: as dotze
   - eu: ordu bietan
-    es: as dues (en punt)
+    es: "as dues"
   - eu: bost eta erdietan
     es: as cinc e mieja
   - eu: lanera

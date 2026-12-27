@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Какво означава "Ahaztu zait"?
   options:
-  - Забравих го (нарочно)
+  - "Ще го забравя"
   - Забравил съм (изплъзна ми се)
   - Забравих го (него)
   - Забрави ме (той мен)
@@ -118,6 +118,7 @@ exercises:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Глаголи с този модел

@@ -55,7 +55,7 @@ exercises:
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke", es: "Puez venir?" }
+    - { eu: "Etor zaitezke?", es: "Puez venir?" }
     - { eu: "Egin dezakezu", es: "Puetz fer-lo" }
     - { eu: "Ezin naiz etorri", es: "No puedo vinir" }
     - { eu: "Ezin nintzen joan", es: "No podeba ir" }
@@ -120,8 +120,8 @@ Ye o modo potencial propiament dito, con un auxiliar especial. Tiene dos series,
 
 | Tipo | Estructura | Eixemplo |
 |---|---|---|
-| Transitivo | partizipio (sin terminación final tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puez leyer o libro) |
-| Intransitivo | partizipio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (puez venir?) |
+| Transitivo | participio (sin terminación final tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puez leyer o libro) |
+| Intransitivo | participio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (puez venir?) |
 
 > **A radiz d'o verbo:** en l'ahalera, o participio amaneix "retallau" (ye a radiz u *aditzoina*): caye a terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y tamién *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); os remataus en *-n* no cambean (*jan → jan*, *egin → egin*). Ye una marca formal tipica.
 

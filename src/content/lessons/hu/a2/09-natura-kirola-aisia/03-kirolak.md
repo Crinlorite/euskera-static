@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Elég jól tudok úszni = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian"]
+  answers: ["igeri", "igerian", igeri egiten]
   explanation: "*Igeri egin* = úszni; a *jakin* igével: igeri dakit (tudok úszni); az *igerian dakit* is jó. Mint a *hitz egiten dakit* — a képességek a JAKIN igével állnak."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -136,7 +136,7 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 
 > *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
 >
-> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** zuten.*
+> *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
 > *— Aupa! Eta hurrengo astean **etxean jokatuko dute**?*
 >

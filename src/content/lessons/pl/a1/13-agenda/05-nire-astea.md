@@ -39,6 +39,7 @@ exercises:
   prompt: '"W przyszłym tygodniu będę mieć egzaminy" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — „nadchodzący”. *Datorren astean* — „w przyszłym tygodniu”.'
 - id: ex-nast-fb2
   type: fill-in-blank

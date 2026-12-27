@@ -82,7 +82,7 @@ This lesson gives you the tools to talk about **festivals and customs** and to *
 | December 31 | *Urtezahar* | New Year's Eve |
 | December 24 | *Olentzero* | Charcoal-maker character who brings gifts |
 | February / March | *Inauteriak / Aratusteak* | Carnivals |
-| February 5 | *Santa Agata* (popular: *Santa Ageda*) | Traditional songs sung door-to-door |
+| February 4 (eve) | *Santa Agata* (popular: *Santa Ageda*) | Traditional songs sung door-to-door |
 | Every two years | *Korrika* | Popular race in favor of the Basque language |
 | August | *Aste Nagusia* | Bilbao's Big Week |
 | Local (each town) | *Herriko jaiak* | Town festivals |

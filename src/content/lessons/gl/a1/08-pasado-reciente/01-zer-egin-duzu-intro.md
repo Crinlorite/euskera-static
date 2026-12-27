@@ -21,7 +21,7 @@ exercises:
   - Que vas facer mañá?
   - Que hora é?
   answer: 1
-  explanation: '"Egin" é o partizipio de "facer"; "duzu" é a forma de ukan para "ti". Xuntos = "fixeches".'
+  explanation: '"Egin" é o participio de "facer"; "duzu" é a forma de ukan para "ti". Xuntos = "fixeches".'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". Cal é a diferenza?'
@@ -31,7 +31,7 @@ exercises:
   - A segunda non é correcta
   - As dúas significan o mesmo
   answer: 1
-  explanation: 'É a clave: o partizipio + auxiliar SEN -tzen é pasado recente. Con -tzen é habitual.'
+  explanation: 'É a clave: o participio + auxiliar SEN -tzen é pasado recente. Con -tzen é habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: Comín = jan ___ (auxiliar para "eu + obxecto").
@@ -60,7 +60,7 @@ exercises:
   - eu: gaur arratsaldean
     es: hoxe pola tarde
   - eu: partizipioa
-    es: 'partizipio (forma do verbo: jan, edan, joan, ikusi)'
+    es: 'participio (forma do verbo: jan, edan, joan, ikusi)'
   - eu: jan dut
     es: comín
   - eu: joan naiz
@@ -138,4 +138,4 @@ Fíxate nas dúas formas: **lan egin dut** (con *dut* porque "traballar" leva ob
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **En resumo:** todo o truco está en saber que auxiliar usa cada verbo (verémolo nas próximas dúas leccións) e manter o partizipio sen a marca habitual *-tzen/-ten*.
+> **En resumo:** todo o truco está en saber que auxiliar usa cada verbo (verémolo nas próximas dúas leccións) e manter o participio sen a marca habitual *-tzen/-ten*.

@@ -118,7 +118,7 @@ Ye important l'orden:
 
 Eixemplos tipicos en a frutería:
 
-- *Gehiago, mesedez.* — Un poquet mas, por favor.
+- *Pixka bat gehiago, mesedez.* — Un poquet mas, por favor.
 - *Hori da, nahikoa da.* — Ixo ye, ya ye prou.
 - *Gutxiago, mesedez.* — Menos, por favor.
 

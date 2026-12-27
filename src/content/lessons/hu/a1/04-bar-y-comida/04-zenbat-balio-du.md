@@ -42,6 +42,7 @@ exercises:
   prompt: Két kávét kérek = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: '"Több dolog" esetén a *dut* helyett a *ditut* alakot használjuk.'
 - id: ex-zbd-fc
   type: flashcards

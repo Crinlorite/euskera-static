@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: 「Ahaztu zait」の意味は何ですか？
   options:
-  - 私はそれを忘れました
+  - "私はそれを忘れるでしょう"
   - 忘れてしまいました
   - 私は彼/彼女を忘れました
   - 彼/彼女が私を忘れました
@@ -118,6 +118,7 @@ NORが**複数形**の場合：
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## このパターンの動詞

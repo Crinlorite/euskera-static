@@ -169,4 +169,4 @@ Misaal yu gaaw:
 >
 > — *Bai, hor dago!* — Waaw, foofu la nekk!
 
-> **Ndimbal:** pozisyoŋ yépp am nañu sufiks (suffixe) `-an` ci biir (*aurr-ean*, *atz-ean*, *azp-ian*…). Waruloo yokk dara.
+> **Ndimbal:** pozisyoŋ yépp am nañu sufiks (suffixe) `-an` ci biir (*aurre-an*, *atze-an*, *azpi-an*…). Waruloo yokk dara.

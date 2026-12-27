@@ -125,11 +125,11 @@ Una descripción tipica de barrio u lugar sigue ista orden:
 | *ertain* | meyano |
 | *polit* | poliu |
 | *itsusi* | fiero |
-| *zaharra* | viello |
-| *berria* | nuevo |
+| *zahar* | viello |
+| *berri* | nuevo |
 | *lasai* | tranquilo |
 | *jendetsu* | con muita chent |
-| *modernoa* | moderno |
+| *moderno* | moderno |
 | *erdigunean* | en o centro |
 | *kanpoaldean* | en as afueras |
 

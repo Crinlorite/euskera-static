@@ -69,7 +69,7 @@ exercises:
     es: the sunscreen
   - eu: kargagailua
     es: the charger
-  - eu: aseguru
+  - eu: asegurua
     es: the insurance
   - eu: prestatu
     es: to prepare

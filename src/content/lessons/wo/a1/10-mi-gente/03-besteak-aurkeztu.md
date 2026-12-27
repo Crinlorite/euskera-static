@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Ngir wone, dees na jëfandikoo wonekat "hau" (kii) + sije + "da" (persona bu ñetteel, siŋgileer).
+  explanation: Ngir wone, dees na jëfandikoo wonekat "hau" (kii) + *nire laguna* + "da" (persona bu ñetteel, siŋgileer).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Moom sama dëkkandoo la = ___ nire bizilaguna da.

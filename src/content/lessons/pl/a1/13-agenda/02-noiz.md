@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — "nadchodzący/a" (dosłownie: "który/a przychodzi"). *Datorren astean* to standardowa forma.'
 - id: ex-noiz-fb2
   type: fill-in-blank

@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Opțiunile 1 și 3 sunt corecte
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'În limba bască ordinea este flexibilă: *Bostetan bilera dut* și *Bilera dut bostetan* sunt ambele corecte.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Pe la nouă" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — „în jur de”, „pe la”. *Bederatziak aldera* — „pe la nouă”.'
 - id: ex-hit-fc
   type: flashcards

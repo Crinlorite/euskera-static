@@ -34,7 +34,7 @@ exercises:
   explanation: "La scène, la description et les habitudes se mettent à l'imparfait. Les actions ponctuelles qui font avancer l'histoire se mettent au *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Il y a un mois, je suis allé(e) à Donosti = Duela hilabete Donostira joan ___ .
+  prompt: Il y a un mois, je suis allé(e) à Donosti = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Fait ponctuel du passé : *participe + nintzen*.'
@@ -120,8 +120,8 @@ Pour enchaîner ce qui s'est passé :
 | D'abord / au début | *Lehenengo* / *Hasieran* |
 | Ensuite | *Ondoren* |
 | Puis | *Gero* |
-| Après | *Geroago* |
-| Plus tard | *Beranduago* |
+| Après | *Ondoren* |
+| Plus tard | *Geroago / Beranduago* |
 | Pendant ce temps | *Bitartean* |
 | Soudain | *Bat-batean* |
 | Alors | *Orduan* |
@@ -157,7 +157,7 @@ Ces structures apparaissent dans n'importe quelle biographie ou récit personnel
 
 ## Texte modèle : une petite biographie
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

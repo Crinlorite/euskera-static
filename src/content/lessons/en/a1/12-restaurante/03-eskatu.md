@@ -42,6 +42,7 @@ exercises:
   prompt: '"For the main course, meat" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "for the main course (for the second course)". *Haragia* — the meat.'
 - id: ex-esk-fc
   type: flashcards

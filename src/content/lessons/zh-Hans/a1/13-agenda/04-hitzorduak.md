@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - 选项1和3都正确
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 在巴斯克语中，语序是灵活的：*Bostetan bilera dut* 和 *Bilera dut bostetan* 都是正确的。
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"九点左右" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — “大约”，“左右”。*Bederatziak aldera* — “九点左右”。'
 - id: ex-hit-fc
   type: flashcards

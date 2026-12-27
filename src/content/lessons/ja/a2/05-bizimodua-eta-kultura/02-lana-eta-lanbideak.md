@@ -94,7 +94,7 @@ A1では基本的な職業（*medikua, ikaslea, irakaslea, sukaldaria*）を学�
 | 建築家 | *arkitektoa* |
 | 弁護士 | *abokatua* |
 | 公証人 | *notarioa* |
-| 実業家、経営者 | *enpresari* |
+| 実業家、経営者 | *enpresaria* |
 | 商人 | *merkataria* |
 | 運転手 | *gidaria* |
 | 消防士 | *suhiltzailea* |
@@ -197,7 +197,7 @@ A1で学んだこの接尾辞を思い出しましょう。職業を表すのに
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## 短文：仕事の説明
 

@@ -42,6 +42,7 @@ exercises:
   prompt: سآخذ فنجانين من القهوة = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: لـ "عدة أشياء" نستخدم *ditut* بدلاً من *dut*.
 - id: ex-zbd-fc
   type: flashcards

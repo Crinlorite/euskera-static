@@ -125,11 +125,11 @@ Unha descrición típica de barrio ou vila segue esta orde:
 | *ertain* | mediano |
 | *polit* | bonito |
 | *itsusi* | feo |
-| *zaharra* | vello |
-| *berria* | novo |
+| *zahar* | vello |
+| *berri* | novo |
 | *lasai* | tranquilo |
 | *jendetsu* | con moita xente |
-| *modernoa* | moderno |
+| *moderno* | moderno |
 | *erdigunean* | no centro |
 | *kanpoaldean* | nos arredores |
 

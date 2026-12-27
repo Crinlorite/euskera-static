@@ -111,7 +111,7 @@ As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye mas cheneral
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (caballo) | **zaldiz** | a caballo |
 
-> O sufixo ye **`-z`** dimpués de vocal y **`-ez`** dimpués de consonant (*autobus → autobusez*). En a practica, cuasi toz os nombres de transporte rematan en vocal, asinas que la formula basica ye: **medio + z**. En a carrera sentirás tamién *kotxez*; Euskaltzaindia aconsella *auto* (*autoz*).
+> O sufixo ye **`-z`** dimpués de vocal y **`-ez`** dimpués de consonant (*autobus → autobusez*). En a practica, muitos nombres de transporte rematan en vocal, asinas que la formula basica ye: **medio + z**. En a carrera sentirás tamién *kotxez*; Euskaltzaindia aconsella *auto* (*autoz*).
 
 ## Eixemplos completos
 

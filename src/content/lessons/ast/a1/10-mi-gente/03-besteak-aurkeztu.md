@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Pa presentar uses el demostrativu "hau" (esti/a) + suxetu + "da" (tercer persona singular).
+  explanation: Pa presentar uses el demostrativu "hau" (esti/a) + *nire laguna* + "da" (tercer persona singular).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: Él ye'l mio vecín = ___ nire bizilaguna da.

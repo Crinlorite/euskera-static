@@ -85,7 +85,7 @@ exercises:
     es: في حي هادئ
   - eu: hirugarren solairuan
     es: في الطابق الثالث
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: هل يحتوي المنزل على مصعد؟
   - eu: Norekin bizi zara?
     es: مع من تعيش؟
@@ -102,7 +102,7 @@ exercises:
 | *Zenbat gela ditu?* | كم غرفة فيه؟ |
 | *Norekin bizi zara?* | مع من تعيش؟ |
 | *Zenbatgarren solairuan bizi zara?* | في أي طابق تعيش؟ |
-| *Etxeak badu igogailua / balkoia / terraza?* | هل في البيت مصعد / شرفة / تراس؟ |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | هل في البيت مصعد / شرفة / تراس؟ |
 
 ## صفات مفيدة لوصف المنزل
 
@@ -137,7 +137,7 @@ exercises:
 1. **Non bizi zara?** (أين تعيش؟) → *X-(e)n bizi naiz* مع أسماء الأماكن (*Bilbon*، *Gasteizen*) أو *X-(e)an bizi naiz* مع الأسماء العامة (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (كيف هو المنزل؟) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (كم عدد الغرف؟) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (ماذا يوجد في المنزل؟) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (ماذا يوجد في المنزل؟) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

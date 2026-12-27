@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Mit jelent az, hogy "Ahaztu zait"?
   options:
-  - Elfelejtettem (szándékosan)
+  - "El fogom felejteni"
   - Kiment a fejemből
   - Elfelejtettem őt
   - Elfelejtett engem (ő)
@@ -118,6 +118,7 @@ Egyes számú NOR esetén:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Igék ezzel a mintával

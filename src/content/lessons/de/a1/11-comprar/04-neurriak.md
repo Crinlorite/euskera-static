@@ -118,7 +118,7 @@ Die Reihenfolge ist wichtig:
 
 Typische Beispiele beim Obsthändler:
 
-- *Gehiago, mesedez.* — Ein bisschen mehr, bitte.
+- *Pixka bat gehiago, mesedez.* — Ein bisschen mehr, bitte.
 - *Hori da, nahikoa da.* — Genau, das ist genug.
 - *Gutxiago, mesedez.* — Weniger, bitte.
 

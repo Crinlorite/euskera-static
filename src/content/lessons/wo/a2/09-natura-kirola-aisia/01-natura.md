@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" maanaam mooy yéeg ngeen…'
+  prompt: '"Gailurrera igo gara" maanaam mooy yéeg nanu…'
   options:
   - Ci tren
   - Ci kaw tund wi

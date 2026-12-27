@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" تعني أنكم صعدتم…'
+  prompt: '"Gailurrera igo gara" تعني أننا صعدنا…'
   options:
   - إلى القطار
   - إلى القمة

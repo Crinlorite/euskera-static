@@ -42,6 +42,7 @@ exercises:
   prompt: “主菜，肉” = Bigarrenerako, ___
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* —“主菜（作为主菜）”。*Haragia* —肉。'
 - id: ex-esk-fc
   type: flashcards

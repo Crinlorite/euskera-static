@@ -55,7 +55,7 @@ exercises:
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke", es: "واش تقدر تجي؟" }
+    - { eu: "Etor zaitezke?", es: "واش تقدر تجي؟" }
     - { eu: "Egin dezakezu", es: "تقدر تديرها" }
     - { eu: "Ezin naiz etorri", es: "ما نقدرش نجي" }
     - { eu: "Ezin nintzen joan", es: "ما كنتش نقدر نمشي" }

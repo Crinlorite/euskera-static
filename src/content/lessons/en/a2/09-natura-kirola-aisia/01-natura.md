@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" means you have climbed…'
+  prompt: '"Gailurrera igo gara" means we have climbed…'
   options:
   - To the train
   - To the summit

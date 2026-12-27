@@ -34,7 +34,7 @@ exercises:
   explanation: "Era scèna, era descripcion e es abituds van en imperfècte. Es accions puntuaus que hèn avançar era istòria van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Hè un mes anèri a Donosti = Duela hilabete Donostira joan ___ .
+  prompt: Hè un mes anèri a Donosti = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Hèt puntuau deth passat: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ Entà encadenar çò que succedic:
 | Prumèr / ath començament | *Lehenengo* / *Hasieran* |
 | A continuacion | *Ondoren* |
 | Dempús | *Gero* |
-| Après | *Geroago* |
-| Mès tard | *Beranduago* |
+| Après | *Ondoren* |
+| Mès tard | *Geroago / Beranduago* |
 | Mentretant | *Bitartean* |
 | De còp | *Bat-batean* |
 | Alavetz | *Orduan* |
@@ -157,7 +157,7 @@ Aguestes estructures apareishen en quinsevolh biografia o relat personau:
 
 ## Tèxte modèl: ua petita biografia
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

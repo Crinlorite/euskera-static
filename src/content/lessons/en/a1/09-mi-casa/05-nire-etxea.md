@@ -85,7 +85,7 @@ exercises:
     es: in a quiet neighborhood
   - eu: hirugarren solairuan
     es: on the third floor
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: Does the house have an elevator?
   - eu: Norekin bizi zara?
     es: Who do you live with?
@@ -102,7 +102,7 @@ This lesson integrates everything from topic 9: the rooms, the furniture, the ch
 | *Zenbat gela ditu?* | How many rooms does it have? |
 | *Norekin bizi zara?* | Who do you live with? |
 | *Zenbatgarren solairuan bizi zara?* | What floor do you live on? |
-| *Etxeak badu igogailua / balkoia / terraza?* | Does the house have an elevator / a balcony / a terrace? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | Does the house have an elevator / a balcony / a terrace? |
 
 ## Useful adjectives to describe the house
 
@@ -137,7 +137,7 @@ Build your own paragraph by answering in this order:
 1. **Non bizi zara?** (Where do you live?) → *X-(e)n bizi naiz* with place names (*Bilbon*, *Gasteizen*) or *X-(e)an bizi naiz* with common nouns (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (What is it like?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (How many rooms?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (What is there?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (What is there?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (Who do you live with?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** (Who does the housework?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

@@ -30,7 +30,7 @@ exercises:
   - Ni nekatuan nago
   - Ni nekatua dut
   answer: 1
-  explanation: Para un estado pasajero ("hoy estoy cansada") usa *egon* + *nekatuta* (sin `-a` final). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* es incorrecto.
+  explanation: Para un estado pasajero ("hoy estoy cansada") usa *egon* + *nekatuta* (≠ *nekatua*). Con *izan* se diría *nekatua naiz*; *nekatuta naiz* es incorrecto.
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contenta)
@@ -119,7 +119,7 @@ En euskera hay dos verbos que reparten de otra manera lo que en castellano decim
 
 ## Estados típicos: sin -a final
 
-La gran trampa: las palabras de estado que van con **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** llevan la `-a` final. Compara:
+La gran trampa: las palabras de estado que van con **egon** (*pozik*, *lasai*…) **NO** llevan la `-a` final. Compara:
 
 - **Izan** (cualidad estable): *Ni alegre soy* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estado pasajero): *Yo estoy contenta hoy* → *Ni pozik nago.* (sin `-a`)

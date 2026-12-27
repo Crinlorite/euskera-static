@@ -82,7 +82,7 @@ Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa 
 | 31 d'aviento | *Urtezahar* | Nit de Cabo d'anyo |
 | 24 d'aviento | *Olentzero* | Personache carbonero que porta regalos |
 | Febrero / marzo | *Inauteriak / Aratusteak* | Carnavals |
-| 5 de febrero | *Santa Agata* (popular: *Santa Ageda*) | Cantos tradicionals por as casas |
+| 4 de febrero (vispra) | *Santa Agata* (popular: *Santa Ageda*) | Cantos tradicionals por as casas |
 | Cada dos anyos | *Korrika* | Corredura popular a favor d'o basco |
 | Agosto | *Aste Nagusia* | Semana Gran de Bilbao |
 | Local (cada lugar) | *Herriko jaiak* | Fiestas d'o lugar |

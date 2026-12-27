@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pentru o stare trecătoare (\"azi sunt obosită\") folosește *egon* + *nekatuta* (fără `-a` la final). Cu *izan* s-ar spune *nekatua naiz*; *nekatuta naiz* este incorect."
+  explanation: "Pentru o stare trecătoare (\"azi sunt obosită\") folosește *egon* + *nekatuta* (≠ *nekatua*). Cu *izan* s-ar spune *nekatua naiz*; *nekatuta naiz* este incorect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen este mulțumită)
@@ -119,7 +119,7 @@ exercises:
 
 ## Stări tipice: fără -a final
 
-Marea capcană: cuvintele de stare care merg cu **egon** (*pozik*, *nekatuta*, *lasai*…) **NU** au `-a` la final. Compară:
+Marea capcană: cuvintele de stare care merg cu **egon** (*pozik*, *lasai*…) **NU** au `-a` la final. Compară:
 
 - **Izan** (însușire stabilă): *Sunt veselă* → *Ni alai**a** naiz.* (cu `-a`)
 - **Egon** (stare trecătoare): *Azi sunt mulțumită* → *Ni pozik nago.* (fără `-a`)

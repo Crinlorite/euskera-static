@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - 選択肢1と3は正しいです
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: バスク語では語順は柔軟です：*Bostetan bilera dut* と *Bilera dut bostetan* はどちらも正しいです。
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: 「9時頃に」 = Bederatziak ___
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — 「〜頃に」「〜あたりに」。*Bederatziak aldera* — 「9時頃に」。'
 - id: ex-hit-fc
   type: flashcards

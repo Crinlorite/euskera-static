@@ -55,7 +55,7 @@ exercises:
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke", es: "Możesz przyjść?" }
+    - { eu: "Etor zaitezke?", es: "Możesz przyjść?" }
     - { eu: "Egin dezakezu", es: "Możesz to zrobić" }
     - { eu: "Ezin naiz etorri", es: "Nie mogę przyjść" }
     - { eu: "Ezin nintzen joan", es: "Nie mogłem/am iść" }

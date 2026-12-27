@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "一時的な状態（「今日は疲れている」など）には *egon* + *nekatuta*（語末の `-a` なし）を使います。*izan* なら *nekatua naiz* と言います。*nekatuta naiz* は誤りです。"
+  explanation: "一時的な状態（「今日は疲れている」など）には *egon* + *nekatuta*(≠ *nekatua*)を使います。*izan* なら *nekatua naiz* と言います。*nekatuta naiz* は誤りです。"
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (マイアレンは喜んでいます)
@@ -119,7 +119,7 @@ exercises:
 
 ## 典型的な状態：語末の -a なし
 
-大きな注意点：**egon** と一緒に使う状態の語（*pozik*、*nekatuta*、*lasai*…）には、語末の `-a` は**つきません**。比べてみましょう：
+大きな注意点：**egon** と一緒に使う状態の語（*pozik*、*lasai*…）には、語末の `-a` は**つきません**。比べてみましょう：
 
 - **Izan**（永続的な性質）：*Ni alai**a** naiz.* → 私は陽気です。（`-a` あり）
 - **Egon**（一時的な状態）：*Ni pozik nago.* → 私は（今）嬉しいです。（`-a` なし）

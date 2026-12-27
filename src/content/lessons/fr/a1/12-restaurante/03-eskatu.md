@@ -42,6 +42,7 @@ exercises:
   prompt: « Comme plat principal, de la viande » = Bigarrenerako, ___
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — « comme plat principal (pour le deuxième plat) ». *Haragia* — la viande.'
 - id: ex-esk-fc
   type: flashcards

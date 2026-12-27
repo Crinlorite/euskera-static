@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 'Наставката *-ero* означава "всеки": *astelehenero* = "всеки понеделник".'
 - id: ex-eg-fc
   type: flashcards

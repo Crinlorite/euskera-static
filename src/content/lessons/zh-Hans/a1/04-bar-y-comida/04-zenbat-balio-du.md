@@ -42,6 +42,7 @@ exercises:
   prompt: 我要两杯咖啡 = Bi kafe ___ ___。
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: 对于“多个东西”，使用 *ditut* 而不是 *dut*。
 - id: ex-zbd-fc
   type: flashcards

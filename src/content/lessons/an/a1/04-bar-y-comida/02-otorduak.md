@@ -97,7 +97,7 @@ Cada minchada d'o día tien o suyo nombre en basco, y conoixer-los t'aduyará a 
 |---|---|---|
 | *gosaria* | l'almuerzo | maitín |
 | *hamaiketakoa* | almuerzo de meyo maitín | enta as 11h |
-| *bazkaria* | a minchada (a prencipal) | 13h-14h |
+| *bazkaria* | a minchada (a prencipal) | 13h-15h |
 | *askaria* | a brendiella | tardi |
 | *afaria* | a cena | nueit |
 
@@ -134,4 +134,4 @@ Pa decir "tiengo fambre" / "tiengo set" en basco, o más sencillo ye emplegar o 
 - *Afari ona prestatu dugu.* — Hemos parau una buena cena.
 - *Gose naiz, zer dago jateko?* — Tiengo fambre, qué bi ha pa minchar?
 
-> **Nota cultural:** as horas d'as minchadas en Euskal Herria gosan estar pareixidas a la resta d'a peninsula: l'almuerzo luego, *hamaiketako* enta as once, *bazkaria* sobre as 14h-15h, a brendiella enta as 18h, y a cena a as 21h u mas tardi.
+> **Nota cultural:** as horas d'as minchadas en Euskal Herria gosan estar pareixidas a la resta d'a peninsula: l'almuerzo luego, *hamaiketako* enta as once, *bazkaria* sobre as 13h-15h, a brendiella enta as 18h, y a cena a as 21h u mas tardi.

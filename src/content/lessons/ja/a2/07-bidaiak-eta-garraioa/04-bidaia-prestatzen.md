@@ -69,7 +69,7 @@ exercises:
     es: 日焼け止めクリーム
   - eu: kargagailua
     es: 充電器
-  - eu: aseguru
+  - eu: asegurua
     es: 保険
   - eu: prestatu
     es: 準備する

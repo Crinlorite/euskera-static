@@ -42,6 +42,7 @@ exercises:
   prompt: コーヒーを2つお願いします = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: 「複数のもの」には *dut* の代わりに *ditut* を使います。
 - id: ex-zbd-fc
   type: flashcards

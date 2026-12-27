@@ -118,7 +118,7 @@ A ordem é importante:
 
 Exemplos típicos na quitanda:
 
-- *Gehiago, mesedez.* — Um pouco mais, por favor.
+- *Pixka bat gehiago, mesedez.* — Um pouco mais, por favor.
 - *Hori da, nahikoa da.* — É isso, já é suficiente.
 - *Gutxiago, mesedez.* — Menos, por favor.
 

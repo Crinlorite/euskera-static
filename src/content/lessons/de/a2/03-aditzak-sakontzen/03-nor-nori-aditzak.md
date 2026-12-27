@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Was bedeutet „Ahaztu zait“ wörtlich?
   options:
-  - Ich habe es vergessen
+  - "Ich werde es vergessen"
   - Es ist mir entfallen
   - Ich habe ihn/sie vergessen
   - Er/Sie hat mich vergessen
@@ -118,6 +118,7 @@ Für NOR **Plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verben mit diesem Muster

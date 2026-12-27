@@ -34,7 +34,7 @@ exercises:
   explanation: "A jelenet, a leírás és a szokások folyamatos múltban állnak. A történetet előrevivő egyszeri cselekvések burutua-ban."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Egy hónapja elmentem Donostiába = Duela hilabete Donostira joan ___ .
+  prompt: Egy hónapja elmentem Donostiába = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Egyszeri múltbeli esemény: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ Hogy összefűzd, mi történt:
 | Először / az elején | *Lehenengo* / *Hasieran* |
 | Ezután | *Ondoren* |
 | Aztán | *Gero* |
-| Utána | *Geroago* |
-| Később | *Beranduago* |
+| Utána | *Ondoren* |
+| Később | *Geroago / Beranduago* |
 | Közben | *Bitartean* |
 | Hirtelen | *Bat-batean* |
 | Akkor | *Orduan* |
@@ -157,7 +157,7 @@ Ezek a szerkezetek minden életrajzban vagy személyes beszámolóban előfordul
 
 ## Mintaszöveg: egy rövid életrajz
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

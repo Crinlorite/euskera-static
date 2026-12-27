@@ -97,7 +97,7 @@ Bépp ñamu bés am na turam ci euskera, te boo leen xamee mën nga wax sa doxal
 |---|---|---|
 | *gosaria* | ndékki | suba |
 | *hamaiketakoa* | añu digg-suba | ci wetu 11h |
-| *bazkaria* | añ (bu mag) | 13h-14h |
+| *bazkaria* | añ (bu mag) | 13h-15h |
 | *askaria* | ñamu ngoon | ngoon |
 | *afaria* | reer | guddi |
 
@@ -134,4 +134,4 @@ Ngir wax "xiif naa" / "mar naa" ci euskera, li gëna yomb mooy jëfandikoo jëf 
 - *Afari ona prestatu dugu.* — Reer bu baax lanu waajal.
 - *Gose naiz, zer dago jateko?* — Xiif naa, lan am ngir lekk?
 
-> **Kàddu ci aada:** waxtu ñam ci Euskal Herria lu bare nirook réew yi ci peninsil bi: ndékki bu teel, *hamaiketako* ci wetu fukk ak benn waxtu, *bazkaria* ci 14h-15h, ñamu ngoon ci 18h, reer ci 21h walla gannaaw loolu.
+> **Kàddu ci aada:** waxtu ñam ci Euskal Herria lu bare nirook réew yi ci peninsil bi: ndékki bu teel, *hamaiketako* ci wetu fukk ak benn waxtu, *bazkaria* ci 13h-15h, ñamu ngoon ci 18h, reer ci 21h walla gannaaw loolu.

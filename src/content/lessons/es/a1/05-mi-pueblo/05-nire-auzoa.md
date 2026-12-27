@@ -85,11 +85,11 @@ Una descripción típica de barrio o pueblo sigue este orden:
 | *ertain* | mediano |
 | *polit* | bonito |
 | *itsusi* | feo |
-| *zaharra* | viejo |
-| *berria* | nuevo |
+| *zahar* | viejo |
+| *berri* | nuevo |
 | *lasai* | tranquilo |
 | *jendetsu* | con mucha gente |
-| *modernoa* | moderno |
+| *moderno* | moderno |
 | *erdigunean* | en el centro |
 | *kanpoaldean* | en las afueras |
 

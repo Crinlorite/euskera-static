@@ -224,7 +224,7 @@ These are constructions that appear in any A2 exam:
 |---|---|
 | Neither... nor... | *Ez... ez...* |
 | Both... and... | *Bai... bai...* / *Hala... nola...* |
-| Not only... but also... | *Ez bakarrik..., baita ere...* |
+| Not only... but also... | *Ez bakarrik..., baita ... ere* |
 | ...as well (included) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Neither Anboto nor Olatz have come.

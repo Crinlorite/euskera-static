@@ -85,7 +85,7 @@ exercises:
     es: ci gox bu dal
   - eu: hirugarren solairuan
     es: ci etaas bu ñetteel
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: Ndax kër gi am na asaŋsëer?
   - eu: Norekin bizi zara?
     es: Ak kan nga dëkk?
@@ -102,7 +102,7 @@ Njàng bii dafay boole lépp ci unite 9: néeg yi, mebel yi, liggéeyu kër yi, 
 | *Zenbat gela ditu?* | Ñaata néeg la am? |
 | *Norekin bizi zara?* | Ak kan nga dëkk? |
 | *Zenbatgarren solairuan bizi zara?* | Ci ban etaas nga dëkk? |
-| *Etxeak badu igogailua / balkoia / terraza?* | Ndax kër gi am na asaŋsëer / balkoŋ / teraas? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | Ndax kër gi am na asaŋsëer / balkoŋ / teraas? |
 
 ## Melokaan yu am njariñ ngir wax ni kër gi mel
 
@@ -137,7 +137,7 @@ Bindal sa mbindu bopp, tontu ci toftale bii:
 1. **Non bizi zara?** (Fan nga dëkk?) → *X-(e)n bizi naiz* ak tur yu barab (*Bilbon*, *Gasteizen*) walla *X-(e)an bizi naiz* ak tur yu bokk (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Naka la kër gi mel?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Ñaata néeg?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Lan moo fa am?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Lan moo fa am?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

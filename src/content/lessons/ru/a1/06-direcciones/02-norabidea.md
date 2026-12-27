@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: «Segi aurrera» или «jarraitu aurrera» — оба варианта подходят для «иди прямо».
 - id: ex-no-mc3
   type: multiple-choice

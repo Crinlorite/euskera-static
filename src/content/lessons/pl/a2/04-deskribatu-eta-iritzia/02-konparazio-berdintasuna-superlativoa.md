@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (lub *hoberena*) = \"najlepszy/najlepsza\". *Onena* jest regularne (*on* + *-ena*); *hoberena* tworzy się od *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: To najładniejszy film = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Stopień najwyższy: przymiotnik + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

@@ -97,7 +97,7 @@ Ogni pasto della giornata ha il suo nome in basco, e conoscerli ti aiuterà a pa
 |---|---|---|
 | *gosaria* | colazione | mattina |
 | *hamaiketakoa* | spuntino di metà mattina | verso le 11:00 |
-| *bazkaria* | pranzo (il principale) | 13:00-14:00 |
+| *bazkaria* | pranzo (il principale) | 13:00-15:00 |
 | *askaria* | merenda | pomeriggio |
 | *afaria* | cena | sera |
 
@@ -134,4 +134,4 @@ Per dire "ho fame" / "ho sete" in basco, la cosa più semplice è usare il verbo
 - *Afari ona prestatu dugu.* — Abbiamo preparato una buona cena.
 - *Gose naiz, zer dago jateko?* — Ho fame, cosa c'è da mangiare?
 
-> **Nota culturale:** gli orari dei pasti nei Paesi Baschi (*Euskal Herria*) sono solitamente simili a quelli del resto della penisola iberica: colazione presto, *hamaiketako* verso le undici, *bazkaria* verso le 14:00-15:00, merenda verso le 18:00, cena alle 21:00 o più tardi.
+> **Nota culturale:** gli orari dei pasti nei Paesi Baschi (*Euskal Herria*) sono solitamente simili a quelli del resto della penisola iberica: colazione presto, *hamaiketako* verso le undici, *bazkaria* verso le 13:00-15:00, merenda verso le 18:00, cena alle 21:00 o più tardi.

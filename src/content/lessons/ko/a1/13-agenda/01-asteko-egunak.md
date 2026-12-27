@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: '접미사 *-ero*는 "매 / 모든"을 의미합니다: *astelehenero* = "매주 월요일".'
 - id: ex-eg-fc
   type: flashcards

@@ -100,7 +100,7 @@ exercises:
     es: banyera
 ---
 
-Cada habitació té el seu mobiliari. La paraula general per a "moble" és **altzaria** (en plural *altzariak*). Recorrerem la casa per *gelas*.
+Cada habitació té el seu mobiliari. La paraula general per a "moble" és **altzaria** (en plural *altzariak*). Recorrerem la casa estança per estança.
 
 ## Egongelan — A la sala d'estar
 

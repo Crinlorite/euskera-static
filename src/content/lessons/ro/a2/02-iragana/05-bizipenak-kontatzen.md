@@ -34,7 +34,7 @@ exercises:
   explanation: "Scena, descrierea și obiceiurile se exprimă la imperfect. Acțiunile punctuale care fac povestea să avanseze se exprimă la *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Acum o lună am fost la Donosti = Duela hilabete Donostira joan ___ .
+  prompt: Acum o lună am fost la Donosti = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Fapt punctual din trecut: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ Pentru a înlănțui ceea ce s-a întâmplat:
 | Mai întâi / la început | *Lehenengo* / *Hasieran* |
 | În continuare | *Ondoren* |
 | Apoi | *Gero* |
-| După aceea | *Geroago* |
-| Mai târziu | *Beranduago* |
+| După aceea | *Ondoren* |
+| Mai târziu | *Geroago / Beranduago* |
 | Între timp | *Bitartean* |
 | Deodată | *Bat-batean* |
 | Atunci | *Orduan* |
@@ -157,7 +157,7 @@ Aceste structuri apar în orice biografie sau relatare personală:
 
 ## Text model: o mică biografie
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

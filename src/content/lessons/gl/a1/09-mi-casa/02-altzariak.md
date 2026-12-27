@@ -100,7 +100,7 @@ exercises:
     es: bañeira
 ---
 
-Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (en plural *altzariak*). Imos percorrer a casa por gelas.
+Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (en plural *altzariak*). Imos percorrer a casa cuarto a cuarto.
 
 ## Egongelan — Na sala de estar
 

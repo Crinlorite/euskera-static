@@ -125,11 +125,11 @@ exercises:
 | *ertain* | 中くらいの |
 | *polit* | きれいな |
 | *itsusi* | 醜い |
-| *zaharra* | 古い |
-| *berria* | 新しい |
+| *zahar* | 古い |
+| *berri* | 新しい |
 | *lasai* | 静かな |
 | *jendetsu* | 人が多い |
-| *modernoa* | モダンな |
+| *moderno* | モダンな |
 | *erdigunean* | 中心部に |
 | *kanpoaldean* | 郊外に |
 

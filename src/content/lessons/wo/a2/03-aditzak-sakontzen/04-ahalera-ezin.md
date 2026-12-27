@@ -55,7 +55,7 @@ exercises:
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke", es: "Mën nga ñëw?" }
+    - { eu: "Etor zaitezke?", es: "Mën nga ñëw?" }
     - { eu: "Egin dezakezu", es: "Mën nga ko def" }
     - { eu: "Ezin naiz etorri", es: "Mënuma ñëw" }
     - { eu: "Ezin nintzen joan", es: "Mënuma woon dem" }

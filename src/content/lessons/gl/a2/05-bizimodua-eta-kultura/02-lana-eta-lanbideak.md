@@ -94,7 +94,7 @@ O A1 cubría as clásicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2 eng
 | Arquitecto/a | *arkitektoa* |
 | Avogado/a | *abokatua* |
 | Notario/a | *notarioa* |
-| Empresario/a | *enpresari* |
+| Empresario/a | *enpresaria* |
 | Comerciante | *merkataria* |
 | Condutor/a | *gidaria* |
 | Bombeiro/a | *suhiltzailea* |
@@ -197,7 +197,7 @@ Para describir o teu traballo en termos máis complexos, convénche usar a **rel
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Minitexto: descrición do traballo
 

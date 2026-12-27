@@ -51,6 +51,7 @@ exercises:
   prompt: Какие документы мне нужно принести? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Множественное число (agiriak = несколько документов) → NOR-NORK во множественном числе: behar **ditut**. Бумажная волокита, к сожалению, всегда во множественном числе.'
 - id: ex-a2-ge2-fc
   type: flashcards

@@ -85,11 +85,11 @@ Une description typique de quartier ou de village suit cet ordre :
 | *ertain* | moyen |
 | *polit* | joli |
 | *itsusi* | laid |
-| *zaharra* | vieux |
-| *berria* | neuf |
+| *zahar* | vieux |
+| *berri* | neuf |
 | *lasai* | tranquille |
 | *jendetsu* | avec beaucoup de monde |
-| *modernoa* | moderne |
+| *moderno* | moderne |
 | *erdigunean* | au centre |
 | *kanpoaldean* | en périphérie |
 

@@ -118,7 +118,7 @@ Ei important er orde:
 
 Exemples tipics ena fruteria:
 
-- *Gehiago, mesedez.* — Un shinhau mès, se vos platz.
+- *Pixka bat gehiago, mesedez.* — Un shinhau mès, se vos platz.
 - *Hori da, nahikoa da.* — Aquò ei, ja n'i a pro.
 - *Gutxiago, mesedez.* — Mens, se vos platz.
 

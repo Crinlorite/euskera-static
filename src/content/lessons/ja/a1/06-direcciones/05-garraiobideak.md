@@ -111,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | バンで |
 | zaldi（馬） | **zaldiz** | 馬で |
 
-> 接尾辞は、母音の後では<strong>`-z`</strong>、子音の後では<strong>`-ez`</strong>になります（*autobus → autobusez*）。実際には、ほとんどの交通手段の名前は母音で終わるため、基本的な公式は **手段 + z** となります。街では *kotxez* も耳にします。Euskaltzaindia は *auto*（*autoz*）を勧めています。
+> 接尾辞は、母音の後では<strong>`-z`</strong>、子音の後では<strong>`-ez`</strong>になります（*autobus → autobusez*）。実際には、多くの交通手段の名前は母音で終わるため、基本的な公式は **手段 + z** となります。街では *kotxez* も耳にします。Euskaltzaindia は *auto*（*autoz*）を勧めています。
 
 ## 完全な例文
 

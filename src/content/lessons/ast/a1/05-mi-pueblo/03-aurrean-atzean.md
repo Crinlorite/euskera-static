@@ -169,4 +169,4 @@ Exemplos rápidos:
 >
 > — *Bai, hor dago!* — ¡Sí, ehí ta!
 
-> **Trucu:** toles posiciones lleven yá'l sufixu `-an` incorporáu (*aurr-ean*, *atz-ean*, *azp-ian*…). Nun tienes qu'amestar nada más.
+> **Trucu:** toles posiciones lleven yá'l sufixu `-an` incorporáu (*aurre-an*, *atze-an*, *azpi-an*…). Nun tienes qu'amestar nada más.

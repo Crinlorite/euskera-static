@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: o dwunastej
   - eu: ordu bietan
-    es: o drugiej (punktualnie)
+    es: "o drugiej"
   - eu: bost eta erdietan
     es: o wpół do szóstej
   - eu: lanera

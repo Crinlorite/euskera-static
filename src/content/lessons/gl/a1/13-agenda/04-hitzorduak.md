@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - As opcións 1 e 3 son correctas
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'En éuscaro a orde é flexible: *Bostetan bilera dut* e *Bilera dut bostetan* son ambos correctos.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Sobre as nove" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "arredor de", "sobre". *Bederatziak aldera* — "sobre as nove".'
 - id: ex-hit-fc
   type: flashcards

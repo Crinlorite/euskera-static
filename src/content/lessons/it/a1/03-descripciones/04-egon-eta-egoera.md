@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Per uno stato passeggero (\"oggi sono stanca\") si usa *egon* + *nekatuta* (senza la `-a` finale). Con *izan* si direbbe *nekatua naiz*; *nekatuta naiz* è scorretto."
+  explanation: "Per uno stato passeggero (\"oggi sono stanca\") si usa *egon* + *nekatuta* (≠ *nekatua*). Con *izan* si direbbe *nekatua naiz*; *nekatuta naiz* è scorretto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen è contenta)
@@ -119,7 +119,7 @@ In basco ci sono due verbi che si dividono in modo diverso ciò che in italiano 
 
 ## Stati tipici: senza -a finale
 
-La grande trappola: le parole di stato che vanno con **egon** (*pozik*, *nekatuta*, *lasai*…) **NON** prendono la `-a` finale. Confronta:
+La grande trappola: le parole di stato che vanno con **egon** (*pozik*, *lasai*…) **NON** prendono la `-a` finale. Confronta:
 
 - **Izan** (qualità stabile): *Sono allegra* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (stato passeggero): *Io sono contenta oggi* → *Ni pozik nago.* (senza `-a`)

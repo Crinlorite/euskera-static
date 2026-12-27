@@ -111,7 +111,7 @@ Obie formy (*Nola* i *Zerez*) są poprawne i często używane. *Nola* jest bardz
 | furgoneta | **furgonetaz** | furgonetką |
 | zaldi (koń) | **zaldiz** | konno |
 
-> Sufiks to **`-z`** po samogłosce i **`-ez`** po spółgłosce (*autobus → autobusez*). W praktyce prawie wszystkie nazwy środków transportu kończą się na samogłoskę, więc podstawowy wzór to: **środek + z**. Na ulicy usłyszysz też *kotxez*; Euskaltzaindia zaleca *auto* (*autoz*).
+> Sufiks to **`-z`** po samogłosce i **`-ez`** po spółgłosce (*autobus → autobusez*). W praktyce wiele nazw środków transportu kończy się na samogłoskę, więc podstawowy wzór to: **środek + z**. Na ulicy usłyszysz też *kotxez*; Euskaltzaindia zaleca *auto* (*autoz*).
 
 ## Pełne przykłady
 

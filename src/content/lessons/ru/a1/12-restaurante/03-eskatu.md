@@ -42,6 +42,7 @@ exercises:
   prompt: «На второе — мясо» = Bigarrenerako, ___
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — «на второе (на второе блюдо)». *Haragia* — мясо.'
 - id: ex-esk-fc
   type: flashcards

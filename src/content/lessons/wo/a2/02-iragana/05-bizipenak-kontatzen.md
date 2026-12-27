@@ -34,7 +34,7 @@ exercises:
   explanation: "Nataal bi, nettali bi ak lu doon dañuy nekk ci pase bu jeexul. Jëf yu benn yoon yu di yóbbaale nettali bi dañuy nekk ci burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Am na benn weer dem naa Donosti = Duela hilabete Donostira joan ___ .
+  prompt: Am na benn weer dem naa Donosti = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Jëf bu benn yoon ci pase: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ Ngir toftaliku li am:
 | Njëkk / ci ndoorte | *Lehenengo* / *Hasieran* |
 | Ci topp | *Ondoren* |
 | Gannaaw loolu | *Gero* |
-| Ci gannaaw | *Geroago* |
-| Bu yàgg | *Beranduago* |
+| Ci gannaaw | *Ondoren* |
+| Bu yàgg | *Geroago / Beranduago* |
 | Ci diggante bi | *Bitartean* |
 | Ca saa sa | *Bat-batean* |
 | Booba | *Orduan* |
@@ -157,7 +157,7 @@ Anam yii dañuy feeñ ci bépp jaar-jaar walla nettali bu bopp:
 
 ## Mbind bu roy: jaar-jaar bu gàtt
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

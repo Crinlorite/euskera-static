@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "For a temporary state (\"today I am tired\") use *egon* + *nekatuta* (without the final `-a`). With *izan* you would say *nekatua naiz*; *nekatuta naiz* is incorrect."
+  explanation: "For a temporary state (\"today I am tired\") use *egon* + *nekatuta* (≠ *nekatua*). With *izan* you would say *nekatua naiz*; *nekatuta naiz* is incorrect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen is happy)
@@ -119,7 +119,7 @@ In Basque there are two verbs where English uses just one. You already know **iz
 
 ## Typical states: no final -a
 
-The big trap: state words that go with **egon** (*pozik*, *nekatuta*, *lasai*…) do **NOT** take the final `-a`. Compare:
+The big trap: state words that go with **egon** (*pozik*, *lasai*…) do **NOT** take the final `-a`. Compare:
 
 - **Izan** (stable quality): *I am cheerful* → *Ni alai**a** naiz.* (with `-a`)
 - **Egon** (temporary state): *I am happy today* → *Ni pozik nago.* (without `-a`)

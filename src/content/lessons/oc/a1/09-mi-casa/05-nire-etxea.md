@@ -85,7 +85,7 @@ exercises:
     es: en un quartier tranquil
   - eu: hirugarren solairuan
     es: en tresau solèr
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: Era casa a ascensor?
   - eu: Norekin bizi zara?
     es: Damb qui viues?
@@ -102,7 +102,7 @@ Aguesta leccion intègre tot çò deth tèma 9: es abitacions, es mòbles, es pr
 | *Zenbat gela ditu?* | Quantes abitacions a? |
 | *Norekin bizi zara?* | Damb qui viues? |
 | *Zenbatgarren solairuan bizi zara?* | En quin solèr viues? |
-| *Etxeak badu igogailua / balkoia / terraza?* | Era casa a ascensor / balcon / terrassa? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | Era casa a ascensor / balcon / terrassa? |
 
 ## Adjectius utils entà descríuer era casa
 
@@ -137,7 +137,7 @@ Bastís eth tòn pròpri paragraf en tot respóner en aguest orde:
 1. **Non bizi zara?** (A on viues?) → *X-(e)n bizi naiz* damb nòms de lòc (*Bilbon*, *Gasteizen*) o *X-(e)an bizi naiz* damb nòms comuns (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Com ei?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Quantes abitacions a?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Qué i a?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Qué i a?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (Damb qui viues?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** (Qui hè es prètzhèts dera casa?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

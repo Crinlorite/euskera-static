@@ -42,6 +42,7 @@ exercises:
   prompt: Prenerè dus cafès = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Tà "diuèrses causes" s'use *ditut* en lòc de *dut*.
 - id: ex-zbd-fc
   type: flashcards

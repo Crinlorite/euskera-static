@@ -111,7 +111,7 @@ Mindkét alak (*Nola* és *Zerez*) helyes és gyakori. A *Nola* általánosabb; 
 | furgoneta | **furgonetaz** | kisbusszal |
 | zaldi (ló) | **zaldiz** | lóháton |
 
-> A toldalék magánhangzó után **`-z`**, mássalhangzó után **`-ez`** (*autobus → autobusez*). A gyakorlatban szinte minden közlekedési eszköz neve magánhangzóra végződik, így az alapformula: **eszköz + z**. Az utcán a *kotxez* alakot is hallod; az Euskaltzaindia az *auto* szót ajánlja (*autoz*).
+> A toldalék magánhangzó után **`-z`**, mássalhangzó után **`-ez`** (*autobus → autobusez*). A gyakorlatban sok közlekedési eszköz neve magánhangzóra végződik, így az alapformula: **eszköz + z**. Az utcán a *kotxez* alakot is hallod; az Euskaltzaindia az *auto* szót ajánlja (*autoz*).
 
 ## Teljes példák
 

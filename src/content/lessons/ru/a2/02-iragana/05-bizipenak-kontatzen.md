@@ -34,7 +34,7 @@ exercises:
   explanation: "Сцена, описание и привычные действия передаются имперфектом. Единичные действия, которые двигают историю вперёд, передаются с помощью *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Месяц назад я ездил(-а) в Доностию = *Duela hilabete Donostira joan* ___ .
+  prompt: Месяц назад я ездил(-а) в Доностию = *Duela hilabete Donostiara joan* ___ .
   answers:
   - nintzen
   explanation: 'Единичное действие в прошлом: *причастие + nintzen*.'
@@ -120,8 +120,8 @@ exercises:
 | Сначала / вначале | *Lehenengo* / *Hasieran* |
 | Затем / далее | *Ondoren* |
 | Потом | *Gero* |
-| После | *Geroago* |
-| Позже | *Beranduago* |
+| После | *Ondoren* |
+| Позже | *Geroago / Beranduago* |
 | Тем временем | *Bitartean* |
 | Вдруг | *Bat-batean* |
 | Тогда | *Orduan* |
@@ -157,7 +157,7 @@ exercises:
 
 ## Пример текста: краткая биография
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

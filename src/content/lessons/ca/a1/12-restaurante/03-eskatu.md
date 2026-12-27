@@ -42,6 +42,7 @@ exercises:
   prompt: '"De segon, carn" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "de segon (per al segon plat)". *Haragia* — la carn.'
 - id: ex-esk-fc
   type: flashcards

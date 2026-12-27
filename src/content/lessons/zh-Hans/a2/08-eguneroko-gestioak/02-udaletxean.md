@@ -51,6 +51,7 @@ exercises:
   prompt: 我需要带什么文件？ = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 复数（agiriak = 多个文件）→ NOR-NORK 复数形式：behar **ditut**。可惜的是，办手续要用的文件总是复数。
 - id: ex-a2-ge2-fc
   type: flashcards

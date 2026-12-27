@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: alle dodici
   - eu: ordu bietan
-    es: alle due (in punto)
+    es: "alle due"
   - eu: bost eta erdietan
     es: alle cinque e mezza
   - eu: lanera

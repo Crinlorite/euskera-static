@@ -125,11 +125,11 @@ A typical description of a neighborhood or town follows this order:
 | *ertain* | medium-sized |
 | *polit* | pretty |
 | *itsusi* | ugly |
-| *zaharra* | old |
-| *berria* | new |
+| *zahar* | old |
+| *berri* | new |
 | *lasai* | quiet |
 | *jendetsu* | crowded |
-| *modernoa* | modern |
+| *moderno* | modern |
 | *erdigunean* | in the center |
 | *kanpoaldean* | on the outskirts |
 

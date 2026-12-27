@@ -34,7 +34,7 @@ exercises:
   explanation: "La escena, la descripción y los vezos van n'imperfeutu. Les aiciones puntuales que faen avanzar la historia van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Fai un mes fui a Donosti = Duela hilabete Donostira joan ___ .
+  prompt: Fai un mes fui a Donosti = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'Fechu puntual del pasáu: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ Pa encadenar lo que pasó:
 | Primero / al principiu | *Lehenengo* / *Hasieran* |
 | De siguío | *Ondoren* |
 | Dempués | *Gero* |
-| Más tarde | *Geroago* |
-| Más sero | *Beranduago* |
+| Más tarde | *Ondoren* |
+| Más sero | *Geroago / Beranduago* |
 | Mentanto | *Bitartean* |
 | De sópitu | *Bat-batean* |
 | Entós | *Orduan* |
@@ -157,7 +157,7 @@ Estes estructures apaecen en cualquier biografía o rellatu personal:
 
 ## Testu modelu: una pequeña biografía
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

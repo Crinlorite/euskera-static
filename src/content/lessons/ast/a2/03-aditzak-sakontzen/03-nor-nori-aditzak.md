@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: ¿Qué quier dicir "Ahaztu zait"?
   options:
-  - Escaecílo
+  - "Escaecerélo"
   - Escaecióseme
   - Escaecílu/la
   - Escaecióme (él a min)
@@ -118,6 +118,7 @@ Pa NOR **plural**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbos con esti patrón

@@ -51,6 +51,7 @@ exercises:
   prompt: Milyen papírokat kell hoznom? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Többes szám (agiriak = több papír) → NOR-NORK többes szám: behar **ditut**. Az ügyintézés sajnos mindig többes számban van.'
 - id: ex-a2-ge2-fc
   type: flashcards

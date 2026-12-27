@@ -94,7 +94,7 @@ A1 cobrie es classiques (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 ahige
 | Arquitècte/a | *arkitektoa* |
 | Avocat/a | *abokatua* |
 | Notari/ària | *notarioa* |
-| Empresari/ària | *enpresari* |
+| Empresari/ària | *enpresaria* |
 | Comerciant | *merkataria* |
 | Conductor/a | *gidaria* |
 | Pompèr/a | *suhiltzailea* |
@@ -197,7 +197,7 @@ Entà descríuer eth tòn trabalh en tèrmes mès complèxes, te conven usar era
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-tèxte: descripcion deth trabalh
 

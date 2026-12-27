@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Para presentar usas o demostrativo "hau" (este/a) + suxeito + "da" (terceira persoa do singular).
+  explanation: Para presentar usas o demostrativo "hau" (este/a) + *nire laguna* + "da" (terceira persoa do singular).
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: El é o meu veciño = ___ nire bizilaguna da.

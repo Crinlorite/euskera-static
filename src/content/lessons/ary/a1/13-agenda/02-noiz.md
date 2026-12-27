@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — "اللي جاي/اللي جاية" (حرفيا: "اللي جاي"). *Datorren astean* هي الطريقة العادية.'
 - id: ex-noiz-fb2
   type: fill-in-blank

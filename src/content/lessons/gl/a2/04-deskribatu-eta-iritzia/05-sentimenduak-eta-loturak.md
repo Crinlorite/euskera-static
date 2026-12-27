@@ -224,7 +224,7 @@ Estas son construcións que aparecen en calquera exame A2:
 |---|---|
 | Nin... nin... | *Ez... ez...* |
 | Tanto... como... | *Bai... bai...* / *Hala... nola...* |
-| Non só..., senón tamén | *Ez bakarrik..., baita ere...* |
+| Non só..., senón tamén | *Ez bakarrik..., baita ... ere* |
 | ...tamén (incluído) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Nin Anboto nin Olatz viñeron.

@@ -85,7 +85,7 @@ exercises:
     es: dans un quartier calme
   - eu: hirugarren solairuan
     es: au troisième étage
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: La maison a-t-elle un ascenseur ?
   - eu: Norekin bizi zara?
     es: Avec qui vis-tu ?
@@ -102,7 +102,7 @@ Cette leçon intègre tout le contenu du thème 9 : les pièces, les meubles, le
 | *Zenbat gela ditu?* | Combien de pièces a-t-elle ? |
 | *Norekin bizi zara?* | Avec qui vis-tu ? |
 | *Zenbatgarren solairuan bizi zara?* | À quel étage vis-tu ? |
-| *Etxeak badu igogailua / balkoia / terraza?* | La maison a-t-elle un ascenseur / un balcon / une terrasse ? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | La maison a-t-elle un ascenseur / un balcon / une terrasse ? |
 
 ## Adjectifs utiles pour décrire la maison
 
@@ -137,7 +137,7 @@ Construis ton propre paragraphe en répondant dans cet ordre :
 1. **Non bizi zara?** (Où vis-tu ?) → *X-(e)n bizi naiz* avec les noms de lieu (*Bilbon*, *Gasteizen*) ou *X-(e)an bizi naiz* avec les noms communs (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Comment est la maison ?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Combien de pièces a-t-elle ?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Qu'y a-t-il dans la maison ?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Qu'y a-t-il dans la maison ?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** (Qui fait les tâches ménagères ?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

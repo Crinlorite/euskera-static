@@ -51,6 +51,7 @@ exercises:
   prompt: Che documenti devo portare? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plurale (agiriak = vari documenti) → NOR-NORK plurale: behar **ditut**. Le pratiche burocratiche sono sempre al plurale, purtroppo.'
 - id: ex-a2-ge2-fc
   type: flashcards

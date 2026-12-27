@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: 12시에
   - eu: ordu bietan
-    es: 2시(정각)에
+    es: "2시에"
   - eu: bost eta erdietan
     es: 5시 30분에
   - eu: lanera

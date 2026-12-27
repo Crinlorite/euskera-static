@@ -111,7 +111,7 @@ exercises:
 | furgoneta | **furgonetaz** | 乘货车 |
 | zaldi (马) | **zaldiz** | 骑马 |
 
-> 后缀在元音后是 **`-z`**，在辅音后是 **`-ez`** (*autobus → autobusez*）。在实际使用中，几乎所有交通工具的名称都以元音结尾，所以基本公式是：**交通工具 + z**。在街上你也会听到 *kotxez*；Euskaltzaindia 推荐 *auto*（*autoz*）。
+> 后缀在元音后是 **`-z`**，在辅音后是 **`-ez`** (*autobus → autobusez*）。在实际使用中，许多交通工具的名称都以元音结尾，所以基本公式是：**交通工具 + z**。在街上你也会听到 *kotxez*；Euskaltzaindia 推荐 *auto*（*autoz*）。
 
 ## 完整示例
 

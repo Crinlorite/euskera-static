@@ -145,4 +145,4 @@ O esquema ye muito regular. L'adchectivo leva siempre a `-a` de l'articlo:
 - **Hura oso polita da.** — Él/ella ye muito guapa. (*oso* = muito)
 - **Ez naiz oso lodia.** — No soi muito gorda.
 
-> Pa suavizar fe servir **oso** (muito) u **nahiko** (prou): *nahiko altua naiz* ("soi prou alta"). Pa negar ficas **ez** devant d'o verbo, como ya viés con *izan*.
+> Pa graduar a intensidat fe servir **oso** (muito) u **nahiko** (prou): *nahiko altua naiz* ("soi prou alta"). Pa negar ficas **ez** devant d'o verbo, como ya viés con *izan*.

@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (ou *hoberena*) = \"o/a mellor\". *Onena* é regular (*on* + *-ena*); *hoberena* fórmase sobre *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: É a película máis bonita = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Superlativo: adxectivo + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

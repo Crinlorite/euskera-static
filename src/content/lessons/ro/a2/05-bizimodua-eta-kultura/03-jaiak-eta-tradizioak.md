@@ -82,7 +82,7 @@ Această lecție îți oferă instrumentele pentru a vorbi despre **sărbători 
 | 31 decembrie | *Urtezahar* | Revelion |
 | 24 decembrie | *Olentzero* | Personaj cărbunar care aduce cadouri |
 | Februarie / martie | *Inauteriak / Aratusteak* | Carnavaluri |
-| 5 februarie | *Santa Agata* (popular: *Santa Ageda*) | Cântece tradiționale pe la case |
+| 4 februarie (ajun) | *Santa Agata* (popular: *Santa Ageda*) | Cântece tradiționale pe la case |
 | La fiecare doi ani | *Korrika* | Cursă populară în favoarea limbii basce |
 | August | *Aste Nagusia* | Săptămâna Mare din Bilbao |
 | Local (fiecare sat) | *Herriko jaiak* | Sărbătorile satului |

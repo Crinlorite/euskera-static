@@ -97,7 +97,7 @@ Chaque repas de la journée a son nom en basque, et les connaître t'aidera à p
 |---|---|---|
 | *gosaria* | petit-déjeuner | matin |
 | *hamaiketakoa* | en-cas de milieu de matinée | vers 11h |
-| *bazkaria* | déjeuner (le principal) | 13h-14h |
+| *bazkaria* | déjeuner (le principal) | 13h-15h |
 | *askaria* | goûter | après-midi |
 | *afaria* | dîner | soir |
 
@@ -134,4 +134,4 @@ Pour dire "j'ai faim" / "j'ai soif" en basque, le plus simple est d'utiliser le 
 - *Afari ona prestatu dugu.* — Nous avons préparé un bon dîner.
 - *Gose naiz, zer dago jateko?* — J'ai faim, qu'est-ce qu'il y a à manger ?
 
-> **Note culturelle :** les heures des repas au Pays Basque sont généralement similaires à celles du reste de la péninsule : petit-déjeuner tôt, *hamaiketako* vers onze heures, *bazkaria* vers 14h-15h, goûter vers 18h, dîner à 21h ou plus tard.
+> **Note culturelle :** les heures des repas au Pays Basque sont généralement similaires à celles du reste de la péninsule : petit-déjeuner tôt, *hamaiketako* vers onze heures, *bazkaria* vers 13h-15h, goûter vers 18h, dîner à 21h ou plus tard.

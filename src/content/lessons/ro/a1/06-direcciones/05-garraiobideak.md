@@ -111,7 +111,7 @@ Ambele forme (*Nola* și *Zerez*) sunt valide și frecvente. *Nola* este mai gen
 | furgoneta | **furgonetaz** | cu furgoneta |
 | zaldi (cal) | **zaldiz** | călare |
 
-> Sufixul este **`-z`** după vocală și **`-ez`** după consoană (*autobus → autobusez*). În practică, aproape toate numele de mijloace de transport se termină în vocală, deci formula de bază este: **mijloc + z**. Pe stradă vei auzi și *kotxez*; Euskaltzaindia recomandă *auto* (*autoz*).
+> Sufixul este **`-z`** după vocală și **`-ez`** după consoană (*autobus → autobusez*). În practică, multe nume de mijloace de transport se termină în vocală, deci formula de bază este: **mijloc + z**. Pe stradă vei auzi și *kotxez*; Euskaltzaindia recomandă *auto* (*autoz*).
 
 ## Exemple complete
 

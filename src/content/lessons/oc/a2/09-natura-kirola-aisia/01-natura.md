@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" signifique que auetz pujat…'
+  prompt: '"Gailurrera igo gara" signifique que auem pujat…'
   options:
   - Ath tren
   - Ath tuc

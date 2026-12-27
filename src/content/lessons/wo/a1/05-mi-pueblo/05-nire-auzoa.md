@@ -125,11 +125,11 @@ Nettali bu gox walla bu dëkk nii lay toppantee:
 | *ertain* | yem |
 | *polit* | rafet |
 | *itsusi* | ñaaw |
-| *zaharra* | yàgg |
-| *berria* | bees |
+| *zahar* | yàgg |
+| *berri* | bees |
 | *lasai* | teey |
 | *jendetsu* | nit ñu bare |
-| *modernoa* | modern |
+| *moderno* | modern |
 | *erdigunean* | ci digg bi |
 | *kanpoaldean* | ci biti dëkk bi |
 

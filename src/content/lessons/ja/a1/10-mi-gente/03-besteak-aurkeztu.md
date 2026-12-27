@@ -21,7 +21,7 @@ exercises:
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: 紹介するには、指示代名詞「hau」（これ、この人）+ 主語 +「da」（三人称単数）を使います。
+  explanation: 紹介するには、指示代名詞「hau」（これ、この人）+ *nire laguna* +「da」（三人称単数）を使います。
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: 彼は私の隣人です = ___ nire bizilaguna da.

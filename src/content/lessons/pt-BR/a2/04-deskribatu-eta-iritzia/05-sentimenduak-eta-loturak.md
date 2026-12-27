@@ -224,7 +224,7 @@ Estas são construções que aparecem em qualquer prova A2:
 |---|---|
 | Nem... nem... | *Ez... ez...* |
 | Tanto... como... | *Bai... bai...* / *Hala... nola...* |
-| Não só... mas também | *Ez bakarrik..., baita ere...* |
+| Não só... mas também | *Ez bakarrik..., baita ... ere* |
 | ...também (incluído) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Nem Anboto nem Olatz vieram.

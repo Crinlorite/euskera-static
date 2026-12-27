@@ -42,6 +42,7 @@ exercises:
   prompt: '"За второ — месо" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "за второ (за второто ястие)". *Haragia* — месото.'
 - id: ex-esk-fc
   type: flashcards

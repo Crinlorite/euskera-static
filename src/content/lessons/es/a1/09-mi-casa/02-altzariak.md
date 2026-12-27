@@ -61,7 +61,7 @@ exercises:
       - { eu: bainuontzia, es: bañera }
 ---
 
-Cada habitación tiene su mobiliario. La palabra general para "mueble" es **altzaria** (en plural *altzariak*). Vamos a recorrer la casa por gelas.
+Cada habitación tiene su mobiliario. La palabra general para "mueble" es **altzaria** (en plural *altzariak*). Vamos a recorrer la casa habitación por habitación.
 
 ## Egongelan — En el salón
 

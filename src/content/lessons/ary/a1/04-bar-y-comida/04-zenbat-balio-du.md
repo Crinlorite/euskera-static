@@ -42,6 +42,7 @@ exercises:
   prompt: غادي ناخد جوج قهاوي = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: ملي كتكون "بزاف ديال الحوايج" كنستعملو *ditut* بلاصة *dut*.
 - id: ex-zbd-fc
   type: flashcards

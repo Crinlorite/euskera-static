@@ -145,4 +145,4 @@ Er esquema ei fòrça regular. Er adjectiu pòrte tostemp era `-a` der article:
 - **Hura oso polita da.** — Eth/era ei fòrça polit/a. (*oso* = fòrça)
 - **Ez naiz oso lodia.** — Non sò fòrça grassa.
 
-> Entà suavizar utilize **oso** (fòrça) o **nahiko** (pro): *nahiko altua naiz* ("sò pro nauta"). Entà negar metes **ez** deuant deth vèrb, coma ja vedes damb *izan*.
+> Entà graduar era intensitat utilize **oso** (fòrça) o **nahiko** (pro): *nahiko altua naiz* ("sò pro nauta"). Entà negar metes **ez** deuant deth vèrb, coma ja vedes damb *izan*.

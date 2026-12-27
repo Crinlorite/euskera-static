@@ -42,6 +42,7 @@ exercises:
   prompt: „Ca felul doi, carne” = Bigarrenerako, ___
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — „ca felul doi (pentru felul doi)”. *Haragia* — carnea.'
 - id: ex-esk-fc
   type: flashcards

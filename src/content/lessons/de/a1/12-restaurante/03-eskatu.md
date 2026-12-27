@@ -42,6 +42,7 @@ exercises:
   prompt: „Als Hauptgang Fleisch“ = Bigarrenerako, ___
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — „als Hauptgang“. *Haragia* — das Fleisch.'
 - id: ex-esk-fc
   type: flashcards

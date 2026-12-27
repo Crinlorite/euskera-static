@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "„Ile za wszystko?” = Zenbat da ___?"
-  answers: ["dena", "denera"]
+  answers: ["dena", "denera", guztia, guztira]
   explanation: "*Dena* znaczy „wszystko”."
 - id: ex-eros-fb2
   type: fill-in-blank

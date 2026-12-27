@@ -14,7 +14,7 @@ exercises:
     prompt: '"Zer egin duzu gaur?" significa…'
     options: ["¿Qué haces todos los días?", "¿Qué has hecho hoy?", "¿Qué vas a hacer mañana?", "¿Qué hora es?"]
     answer: 1
-    explanation: '"Egin" es el partizipio de "hacer"; "duzu" es la forma de ukan para "tú". Junto = "has hecho".'
+    explanation: '"Egin" es el participio de "hacer"; "duzu" es la forma de ukan para "tú". Junto = "has hecho".'
   - id: ex-01-zedi-mc2
     type: multiple-choice
     prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". ¿Cuál es la diferencia?'
@@ -24,7 +24,7 @@ exercises:
       - "La segunda no es correcta"
       - "Las dos significan lo mismo"
     answer: 1
-    explanation: 'Es la clave: el partizipio + auxiliar SIN -tzen es pasado reciente. Con -tzen es habitual.'
+    explanation: 'Es la clave: el participio + auxiliar SIN -tzen es pasado reciente. Con -tzen es habitual.'
   - id: ex-01-zedi-fb1
     type: fill-in-blank
     prompt: 'He comido = jan ___ (auxiliar para "yo + objeto").'
@@ -44,7 +44,7 @@ exercises:
       - { eu: gaur, es: hoy }
       - { eu: gaur goizean, es: hoy por la mañana }
       - { eu: gaur arratsaldean, es: hoy por la tarde }
-      - { eu: partizipioa, es: 'partizipio (forma del verbo: jan, edan, joan, ikusi)' }
+      - { eu: partizipioa, es: 'participio (forma del verbo: jan, edan, joan, ikusi)' }
       - { eu: jan dut, es: he comido }
       - { eu: joan naiz, es: he ido }
       - { eu: ikusi dut, es: he visto }
@@ -116,4 +116,4 @@ Fíjate en las dos formas: **lan egin dut** (con *dut* porque "trabajar" lleva o
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Resumen de partida:** todo el truco está en saber qué auxiliar usa cada verbo (lo veremos en las próximas dos lecciones) y mantener el partizipio sin la marca habitual *-tzen/-ten*.
+> **Resumen de partida:** todo el truco está en saber qué auxiliar usa cada verbo (lo veremos en las próximas dos lecciones) y mantener el participio sin la marca habitual *-tzen/-ten*.

@@ -42,6 +42,7 @@ exercises:
   prompt: Prendré dos cafès = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Per a "diverses coses" es fa servir *ditut* en lloc de *dut*.
 - id: ex-zbd-fc
   type: flashcards

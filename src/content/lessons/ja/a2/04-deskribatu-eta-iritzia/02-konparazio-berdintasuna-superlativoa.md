@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (または *hoberena*) = 「最も良い」。*Onena* は規則的です（*on* + *-ena*）。*hoberena* は *hobe* から作ります。"
@@ -36,6 +36,7 @@ exercises:
   prompt: 「これは最も美しい映画だ」 = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: '最上級: 形容詞 + -ena。*Polita → politena*。'
 - id: ex-a2-de2-fc
   type: flashcards

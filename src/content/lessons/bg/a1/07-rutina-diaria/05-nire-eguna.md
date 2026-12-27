@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: в дванайсет часа
   - eu: ordu bietan
-    es: точно в два часа
+    es: "в два часа"
   - eu: bost eta erdietan
     es: в пет и половина
   - eu: lanera

@@ -93,7 +93,7 @@ O A1 cobria as clássicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2, vo
 | Arquiteto(a) | *arkitektoa* |
 | Advogado(a) | *abokatua* |
 | Notário(a) | *notarioa* |
-| Empresário(a) | *enpresari* |
+| Empresário(a) | *enpresaria* |
 | Comerciante | *merkataria* |
 | Motorista | *gidaria* |
 | Bombeiro(a) | *suhiltzailea* |
@@ -196,7 +196,7 @@ Para descrever seu trabalho em termos mais complexos, é bom usar a **relativa**
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-texto: descrição do trabalho
 

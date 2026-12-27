@@ -38,6 +38,7 @@ exercises:
   answers:
   - Datorren
   - datorren
+  - hurrengo
   explanation: '*Datorren* — 「次の／今度の」（直訳：「来る」）。*Datorren astean* が標準的な言い方です。'
 - id: ex-noiz-fb2
   type: fill-in-blank

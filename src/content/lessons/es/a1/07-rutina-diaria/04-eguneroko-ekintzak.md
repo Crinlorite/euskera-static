@@ -64,7 +64,7 @@ exercises:
       - { eu: inoiz ez, es: nunca }
 ---
 
-Para decir lo que haces todos los días, el euskera usa el **aspecto habitual**: tomas el verbo (partizipio) y le añades **-tzen** o **-ten**, después combinas con el verbo auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
+Para decir lo que haces todos los días, el euskera usa el **aspecto habitual**: tomas el verbo (participio) y le añades **-tzen** o **-ten**, después combinas con el verbo auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
 
 ## La regla
 

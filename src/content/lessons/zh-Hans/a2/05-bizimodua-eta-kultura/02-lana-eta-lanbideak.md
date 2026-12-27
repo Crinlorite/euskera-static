@@ -94,7 +94,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 | 建筑师 | *arkitektoa* |
 | 律师 | *abokatua* |
 | 公证员 | *notarioa* |
-| 企业家 | *enpresari* |
+| 企业家 | *enpresaria* |
 | 商人 | *merkataria* |
 | 司机 | *gidaria* |
 | 消防员 | *suhiltzailea* |
@@ -197,7 +197,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## 迷你短文：工作描述
 

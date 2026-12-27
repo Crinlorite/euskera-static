@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - الخياران 1 و 3 صحيحان
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'في اللغة الباسكية، ترتيب الكلمات مرن: كلتا الصيغتين *Bostetan bilera dut* و *Bilera dut bostetan* صحيحتان.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"حوالي التاسعة" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "حوالي"، "تقريبًا". *Bederatziak aldera* — "حوالي التاسعة".'
 - id: ex-hit-fc
   type: flashcards

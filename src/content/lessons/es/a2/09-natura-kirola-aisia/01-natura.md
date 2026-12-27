@@ -11,7 +11,7 @@ covers: [a2-nature-vocab]
 exercises:
   - id: ex-a2-na1-mc1
     type: multiple-choice
-    prompt: '"Gailurrera igo gara" significa que habéis subido…'
+    prompt: '"Gailurrera igo gara" significa que hemos subido…'
     options: ['Al tren', 'A la cumbre', 'Al ascensor', 'Al árbol']
     answer: 1
     explanation: '*Gailurra* = la cumbre. *Gailurrera igo* = subir a la cima — la frase de la foto de rigor.'

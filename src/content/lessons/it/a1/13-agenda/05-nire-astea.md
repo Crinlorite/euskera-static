@@ -39,6 +39,7 @@ exercises:
   prompt: '"La settimana prossima avrò degli esami" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "prossima" (lett. "che viene"). *Datorren astean* — "la settimana prossima".'
 - id: ex-nast-fb2
   type: fill-in-blank

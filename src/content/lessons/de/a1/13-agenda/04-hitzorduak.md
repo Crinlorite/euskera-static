@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Die Optionen 1 und 3 sind korrekt
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'Im Baskischen ist die Wortstellung flexibel: *Bostetan bilera dut* und *Bilera dut bostetan* sind beide korrekt.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Gegen neun" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — „gegen“, „ungefähr um“. *Bederatziak aldera* — „gegen neun“.'
 - id: ex-hit-fc
   type: flashcards

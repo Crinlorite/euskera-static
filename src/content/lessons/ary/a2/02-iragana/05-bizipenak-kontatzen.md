@@ -34,7 +34,7 @@ exercises:
   explanation: "المشهد، الوصف والعادات كايمشيو فالماضي الناقص. الأفعال اللي وقعات مرة وحدة وكاتقدم الحكاية كاتمشي فـburutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: هادي شهر مشيت لدونوستي = Duela hilabete Donostira joan ___ .
+  prompt: هادي شهر مشيت لدونوستي = Duela hilabete Donostiara joan ___ .
   answers:
   - nintzen
   explanation: 'حدث وقع مرة وحدة فالماضي: *partizipioa + nintzen*.'
@@ -120,8 +120,8 @@ exercises:
 | اللول / فالبداية | *Lehenengo* / *Hasieran* |
 | من بعد هادشي | *Ondoren* |
 | من بعد | *Gero* |
-| من بعد (مورا) | *Geroago* |
-| من بعد شوية | *Beranduago* |
+| من بعد (مورا) | *Ondoren* |
+| من بعد شوية | *Geroago / Beranduago* |
 | فنفس الوقت | *Bitartean* |
 | فجأة | *Bat-batean* |
 | ديك الساعة | *Orduan* |
@@ -157,7 +157,7 @@ exercises:
 
 ## نص نموذجي: سيرة صغيرة
 
-> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
+> *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
 > *Hemezortzi urterekin Donostiara **joan zen** unibertsitatera. Han Lander **ezagutu zuen**, kafetegi batean **lan egiten** **zuen** **bitartean**. **Maitemindu ziren** azkar, eta urtebete geroago **bizitzen hasi ziren** elkarrekin.*
 >

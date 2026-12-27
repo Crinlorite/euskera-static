@@ -42,6 +42,7 @@ exercises:
   prompt: Voi lua două cafele = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Pentru "mai multe lucruri" se folosește *ditut* în loc de *dut*.
 - id: ex-zbd-fc
   type: flashcards

@@ -69,7 +69,7 @@ exercises:
     es: krem do opalania
   - eu: kargagailua
     es: ładowarka
-  - eu: aseguru
+  - eu: asegurua
     es: ubezpieczenie
   - eu: prestatu
     es: przygotować

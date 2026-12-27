@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: um zwölf
   - eu: ordu bietan
-    es: um Punkt zwei
+    es: "um zwei Uhr"
   - eu: bost eta erdietan
     es: um halb sechs
   - eu: lanera

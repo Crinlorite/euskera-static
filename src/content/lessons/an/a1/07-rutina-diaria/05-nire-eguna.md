@@ -67,7 +67,7 @@ exercises:
   - eu: hamabietan
     es: a as doce
   - eu: ordu bietan
-    es: a as dos (en punto)
+    es: "a as dos"
   - eu: bost eta erdietan
     es: a as cinco y meya
   - eu: lanera

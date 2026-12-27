@@ -85,7 +85,7 @@ exercises:
     es: nun barriu tranquilu
   - eu: hirugarren solairuan
     es: na tercera planta
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: ¿La casa tien ascensor?
   - eu: Norekin bizi zara?
     es: ¿Con quién vives?
@@ -102,7 +102,7 @@ Esta lleición integra tolo del tema 9: les habitaciones, los muebles, les xeres
 | *Zenbat gela ditu?* | ¿Cuántes habitaciones tien? |
 | *Norekin bizi zara?* | ¿Con quién vives? |
 | *Zenbatgarren solairuan bizi zara?* | ¿En qué planta vives? |
-| *Etxeak badu igogailua / balkoia / terraza?* | ¿La casa tien ascensor / balcón / terraza? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | ¿La casa tien ascensor / balcón / terraza? |
 
 ## Axetivos útiles pa describir la casa
 
@@ -137,7 +137,7 @@ Fai'l to propiu párrafu respondiendo nesti orde:
 1. **Non bizi zara?** (¿Ónde vives?) → *X-(e)n bizi naiz* con nomes de llugar (*Bilbon*, *Gasteizen*) o *X-(e)an bizi naiz* con nomes comunes (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (¿Cómo ye?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (¿Cuántes habitaciones?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (¿Qué hai?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (¿Qué hai?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

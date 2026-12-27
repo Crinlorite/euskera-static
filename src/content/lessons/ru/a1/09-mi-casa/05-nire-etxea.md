@@ -85,7 +85,7 @@ exercises:
     es: в тихом районе
   - eu: hirugarren solairuan
     es: на третьем этаже
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: В доме есть лифт?
   - eu: Norekin bizi zara?
     es: С кем ты живёшь?
@@ -102,7 +102,7 @@ exercises:
 | *Zenbat gela ditu?* | Сколько в нём комнат? |
 | *Norekin bizi zara?* | С кем ты живёшь? |
 | *Zenbatgarren solairuan bizi zara?* | На каком этаже ты живёшь? |
-| *Etxeak badu igogailua / balkoia / terraza?* | В доме есть лифт / балкон / терраса? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | В доме есть лифт / балкон / терраса? |
 
 ## Полезные прилагательные для описания дома
 
@@ -137,7 +137,7 @@ exercises:
 1. **Non bizi zara?** (Где ты живёшь?) → *X-(e)n bizi naiz* с топонимами (*Bilbon*, *Gasteizen*) или *X-(e)an bizi naiz* с нарицательными (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Какой он?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Сколько в нём комнат?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Что в нём есть?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Что в нём есть?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (С кем ты живёшь?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** (Кто делает работу по дому?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

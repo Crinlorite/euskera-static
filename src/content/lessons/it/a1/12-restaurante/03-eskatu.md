@@ -42,6 +42,7 @@ exercises:
   prompt: '"Come secondo, carne" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "come secondo (per il secondo piatto)". *Haragia* — la carne.'
 - id: ex-esk-fc
   type: flashcards

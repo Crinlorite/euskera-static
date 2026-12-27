@@ -116,7 +116,7 @@ Deth papèr ath pixèl: era leccion de **tecnologia quotidiana**. Vocabulari que
 | Er usatgèr | *erabiltzailea* |
 | Eth mot de pas | *pasahitza* |
 | Era aplicacion | *aplikazioa* |
-| Era pagina web | *webgunea* |
+| Era pagina web | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Quin ei eth mot de pas deth wifi?
 >

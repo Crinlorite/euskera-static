@@ -67,7 +67,7 @@ Cada comida del día tiene su nombre en euskera, y conocerlos te ayudará a habl
 |---|---|---|
 | *gosaria* | desayuno | mañana |
 | *hamaiketakoa* | almuerzo de media mañana | sobre las 11h |
-| *bazkaria* | comida (la principal) | 13h-14h |
+| *bazkaria* | comida (la principal) | 13h-15h |
 | *askaria* | merienda | tarde |
 | *afaria* | cena | noche |
 
@@ -104,4 +104,4 @@ Para decir "tengo hambre" / "tengo sed" en euskera, lo más sencillo es usar el 
 - *Afari ona prestatu dugu.* — Hemos preparado una buena cena.
 - *Gose naiz, zer dago jateko?* — Tengo hambre, ¿qué hay para comer?
 
-> **Nota cultural:** las horas de las comidas en Euskal Herria suelen ser parecidas al resto de la península: desayuno temprano, *hamaiketako* hacia las once, *bazkaria* sobre las 14h-15h, merienda hacia las 18h, cena a las 21h o más tarde.
+> **Nota cultural:** las horas de las comidas en Euskal Herria suelen ser parecidas al resto de la península: desayuno temprano, *hamaiketako* hacia las once, *bazkaria* sobre las 13h-15h, merienda hacia las 18h, cena a las 21h o más tarde.

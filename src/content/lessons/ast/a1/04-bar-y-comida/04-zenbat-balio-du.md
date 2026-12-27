@@ -42,6 +42,7 @@ exercises:
   prompt: Voi tomar dos cafés = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Pa "delles coses" úsase *ditut* en cuenta de *dut*.
 - id: ex-zbd-fc
   type: flashcards

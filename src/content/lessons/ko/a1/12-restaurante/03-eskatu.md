@@ -42,6 +42,7 @@ exercises:
   prompt: '"메인 요리로는 고기" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — ''메인 요리로는''. *Haragia* — 고기.'
 - id: ex-esk-fc
   type: flashcards

@@ -118,7 +118,7 @@ A sorrend fontos:
 
 Tipikus példák a zöldségesnél:
 
-- *Gehiago, mesedez.* — Egy kicsit többet, kérem.
+- *Pixka bat gehiago, mesedez.* — Egy kicsit többet, kérem.
 - *Hori da, nahikoa da.* — Ez az, ennyi elég.
 - *Gutxiago, mesedez.* — Kevesebbet, kérem.
 

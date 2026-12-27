@@ -94,7 +94,7 @@ exercises:
 | Архитектор | *arkitektoa* |
 | Адвокат | *abokatua* |
 | Нотариус | *notarioa* |
-| Предприниматель(ница) | *enpresari* |
+| Предприниматель(ница) | *enpresaria* |
 | Торговец / Коммерсант | *merkataria* |
 | Водитель | *gidaria* |
 | Пожарный | *suhiltzailea* |
@@ -197,7 +197,7 @@ exercises:
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Мини-текст: описание работы
 

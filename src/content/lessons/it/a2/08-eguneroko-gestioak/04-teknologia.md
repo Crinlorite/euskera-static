@@ -116,7 +116,7 @@ Dalla carta al pixel: la lezione di **tecnologia quotidiana**. Vocaboli che usi 
 | L'utente | *erabiltzailea* |
 | La password | *pasahitza* |
 | L'applicazione | *aplikazioa* |
-| La pagina web | *webgunea* |
+| La pagina web | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Qual è la password del wifi?
 >

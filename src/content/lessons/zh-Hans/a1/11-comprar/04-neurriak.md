@@ -118,7 +118,7 @@ exercises:
 
 在水果店里的典型例子：
 
-- *Gehiago, mesedez.* — 请再多一点。
+- *Pixka bat gehiago, mesedez.* — 请再多一点。
 - *Hori da, nahikoa da.* — 就是这样，已经够了。
 - *Gutxiago, mesedez.* — 请少一点。
 

@@ -45,6 +45,7 @@ exercises:
   answers:
   - gauean
   - Gauean
+  - gauez
   explanation: '"Gau" = ночь; с местным падежом "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

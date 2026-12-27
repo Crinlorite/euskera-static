@@ -39,6 +39,7 @@ exercises:
   prompt: '"السيمانة الجاية غادي يكونو عندي الامتحانات" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "الجاي". *Datorren astean* — "السيمانة الجاية".'
 - id: ex-nast-fb2
   type: fill-in-blank

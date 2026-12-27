@@ -224,7 +224,7 @@ Acestea sunt construcții care apar în orice examen A2:
 |---|---|
 | Nici... nici... | *Ez... ez...* |
 | Atât... cât și... | *Bai... bai...* / *Hala... nola...* |
-| Nu numai... ci și... | *Ez bakarrik..., baita ere...* |
+| Nu numai... ci și... | *Ez bakarrik..., baita ... ere* |
 | ...de asemenea (inclusiv) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Nici Anboto, nici Olatz nu au venit.

@@ -51,6 +51,7 @@ exercises:
   prompt: Yan kayit laa war a indi? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plireer (agiriak = kayit yu bare) → NOR-NORK plireer: behar **ditut**. Kayit yi, saa su ne, plireer lañu, ndeysaan.'
 - id: ex-a2-ge2-fc
   type: flashcards

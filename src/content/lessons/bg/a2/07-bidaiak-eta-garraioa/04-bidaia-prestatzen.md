@@ -69,7 +69,7 @@ exercises:
     es: слънцезащитният крем
   - eu: kargagailua
     es: зарядното
-  - eu: aseguru
+  - eu: asegurua
     es: застраховката
   - eu: prestatu
     es: приготвям

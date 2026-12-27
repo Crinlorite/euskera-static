@@ -69,7 +69,7 @@ exercises:
     es: 防晒霜
   - eu: kargagailua
     es: 充电器
-  - eu: aseguru
+  - eu: asegurua
     es: 保险
   - eu: prestatu
     es: 准备

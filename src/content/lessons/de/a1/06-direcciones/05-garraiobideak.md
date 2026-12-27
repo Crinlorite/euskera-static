@@ -111,7 +111,7 @@ Beide Formen (*Nola* und *Zerez*) sind gültig und gebräuchlich. *Nola* ist all
 | furgoneta | **furgonetaz** | mit dem Lieferwagen |
 | zaldi (Pferd) | **zaldiz** | zu Pferd |
 
-> Das Suffix ist **`-z`** nach einem Vokal und **`-ez`** nach einem Konsonanten (*autobus → autobusez*). In der Praxis enden fast alle Bezeichnungen für Verkehrsmittel auf einen Vokal, daher lautet die Grundformel: **Verkehrsmittel + z**. Auf der Straße hörst du auch *kotxez*; Euskaltzaindia empfiehlt *auto* (*autoz*).
+> Das Suffix ist **`-z`** nach einem Vokal und **`-ez`** nach einem Konsonanten (*autobus → autobusez*). In der Praxis enden viele Bezeichnungen für Verkehrsmittel auf einen Vokal, daher lautet die Grundformel: **Verkehrsmittel + z**. Auf der Straße hörst du auch *kotxez*; Euskaltzaindia empfiehlt *auto* (*autoz*).
 
 ## Vollständige Beispiele
 

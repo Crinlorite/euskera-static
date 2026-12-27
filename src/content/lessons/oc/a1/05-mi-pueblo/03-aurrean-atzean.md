@@ -169,4 +169,4 @@ Exemples rapids:
 >
 > — *Bai, hor dago!* — Óc, aquí ei!
 
-> **Truc:** totes es posicions pòrten ja eth sufix `-an` incorporat (*aurr-ean*, *atz-ean*, *azp-ian*…). Non as d'ahíger arren mès.
+> **Truc:** totes es posicions pòrten ja eth sufix `-an` incorporat (*aurre-an*, *atze-an*, *azpi-an*…). Non as d'ahíger arren mès.

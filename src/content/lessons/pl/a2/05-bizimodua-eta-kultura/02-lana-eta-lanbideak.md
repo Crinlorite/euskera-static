@@ -94,7 +94,7 @@ Poziom A1 obejmował klasyczne zawody (*medikua, ikaslea, irakaslea, sukaldaria*
 | Architekt/architektka | *arkitektoa* |
 | Prawnik/prawniczka | *abokatua* |
 | Notariusz | *notarioa* |
-| Przedsiębiorca | *enpresari* |
+| Przedsiębiorca | *enpresaria* |
 | Handlowiec | *merkataria* |
 | Kierowca | *gidaria* |
 | Strażak/strażaczka | *suhiltzailea* |
@@ -197,7 +197,7 @@ Aby opisać swoją pracę w bardziej złożony sposób, warto użyć **zdania wz
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-tekst: opis pracy
 

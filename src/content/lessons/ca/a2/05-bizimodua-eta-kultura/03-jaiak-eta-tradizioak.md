@@ -82,7 +82,7 @@ Aquesta lliçó et dona les eines per parlar de **festes i costums** i per **com
 | 31 de desembre | *Urtezahar* | Cap d'Any |
 | 24 de desembre | *Olentzero* | Personatge carboner que porta regals |
 | Febrer / març | *Inauteriak / Aratusteak* | Carnavals |
-| 5 de febrer | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionals per les cases |
+| 4 de febrer (vigília) | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionals per les cases |
 | Cada dos anys | *Korrika* | Cursa popular a favor del basc |
 | Agost | *Aste Nagusia* | Setmana Gran de Bilbao |
 | Local (cada poble) | *Herriko jaiak* | Festes del poble |

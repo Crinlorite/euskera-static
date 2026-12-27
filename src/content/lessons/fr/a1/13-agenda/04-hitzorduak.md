@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Les options 1 et 3 sont correctes
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'En basque, l''ordre des mots est flexible : *Bostetan bilera dut* et *Bilera dut bostetan* sont tous les deux corrects.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: « Vers neuf heures » = Bederatziak ___
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — « aux alentours de », « vers ». *Bederatziak aldera* — « vers neuf heures ».'
 - id: ex-hit-fc
   type: flashcards

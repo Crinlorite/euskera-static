@@ -116,7 +116,7 @@ Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que 
 | L'usuariu | *erabiltzailea* |
 | La contraseña | *pasahitza* |
 | L'aplicación | *aplikazioa* |
-| La páxina web | *webgunea* |
+| La páxina web | *web-orria* / *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — ¿Cuál ye la contraseña del wifi?
 >

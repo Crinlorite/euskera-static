@@ -97,7 +97,7 @@ A nap minden étkezésének saját neve van baszkul, és ha ismered őket, könn
 |---|---|---|
 | *gosaria* | reggeli | reggel |
 | *hamaiketakoa* | délelőtti tízórai | 11 óra körül |
-| *bazkaria* | ebéd (a főétkezés) | 13-14 óra |
+| *bazkaria* | ebéd (a főétkezés) | 13-15 óra |
 | *askaria* | uzsonna | délután |
 | *afaria* | vacsora | este |
 
@@ -134,4 +134,4 @@ Az "éhes vagyok" / "szomjas vagyok" kifejezésére a baszkban a legegyszerűbb 
 - *Afari ona prestatu dugu.* — Finom vacsorát készítettünk.
 - *Gose naiz, zer dago jateko?* — Éhes vagyok, mi van ennivaló?
 
-> **Kulturális megjegyzés:** Euskal Herriában az étkezések időpontjai hasonlóak az Ibériai-félsziget többi részéhez: korai reggeli, *hamaiketako* tizenegy körül, *bazkaria* 14-15 óra körül, uzsonna 18 óra körül, vacsora 21 órakor vagy később.
+> **Kulturális megjegyzés:** Euskal Herriában az étkezések időpontjai hasonlóak az Ibériai-félsziget többi részéhez: korai reggeli, *hamaiketako* tizenegy körül, *bazkaria* 13-15 óra körül, uzsonna 18 óra körül, vacsora 21 órakor vagy később.

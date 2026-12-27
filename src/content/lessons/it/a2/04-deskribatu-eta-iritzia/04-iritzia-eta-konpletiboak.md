@@ -137,7 +137,7 @@ Quando dici "**non credo che** + verbo", il suffisso del verbo subordinato cambi
 
 ## Altre strutture per esprimere opinioni
 
-Queste strutture combinano aggettivo + *da* + frase con -ela:
+Queste strutture combinano aggettivo + *da* + frase con -ela / -tzea:
 
 | Italiano | Basco |
 |---|---|

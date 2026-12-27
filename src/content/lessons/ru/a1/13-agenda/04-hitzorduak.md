@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Варианты 1 и 3 правильные
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'В баскском языке порядок слов гибкий: *Bostetan bilera dut* и *Bilera dut bostetan* — оба варианта правильные.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: «Около девяти» = Bederatziak ___
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — «около», «примерно». *Bederatziak aldera* — «около девяти».'
 - id: ex-hit-fc
   type: flashcards

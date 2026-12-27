@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: '"Ahaztu zait"의 의미는 무엇인가요?'
   options:
-  - 내가 그것을 잊었다
+  - "나는 그것을 잊을 것이다"
   - (나도 모르게) 잊혀졌다 / 깜빡했다
   - 내가 그를 잊었다
   - 그가 나를 잊었다
@@ -118,6 +118,7 @@ NOR **복수**일 때:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## 이 패턴을 사용하는 동사

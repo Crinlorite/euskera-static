@@ -51,6 +51,7 @@ exercises:
   prompt: Quels papiers dois-je apporter ? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Pluriel (agiriak = plusieurs papiers) → NOR-NORK pluriel : behar **ditut**. La paperasse est toujours au pluriel, malheureusement.'
 - id: ex-a2-ge2-fc
   type: flashcards

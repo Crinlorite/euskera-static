@@ -69,7 +69,7 @@ exercises:
     es: crema de protecție solară
   - eu: kargagailua
     es: încărcătorul
-  - eu: aseguru
+  - eu: asegurua
     es: asigurarea
   - eu: prestatu
     es: a pregăti

@@ -39,6 +39,7 @@ exercises:
   prompt: '"Ayubés bi di ñëw dinaa am ay egzame" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "bi di ñëw". *Datorren astean* — "ayubés bi di ñëw".'
 - id: ex-nast-fb2
   type: fill-in-blank

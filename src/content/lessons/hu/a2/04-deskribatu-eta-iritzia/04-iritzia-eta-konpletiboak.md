@@ -137,7 +137,7 @@ Ha azt mondod, "**nem hiszem, hogy** + ige", az alárendelt mondat toldaléka **
 
 ## Más véleménynyilvánító szerkezetek
 
-Ezek a szerkezetek melléknevet + *da* + -ela végű mondatot kapcsolnak össze:
+Ezek a szerkezetek melléknevet + *da* + -ela / -tzea végű mondatot kapcsolnak össze:
 
 | Magyar | Baszk |
 |---|---|

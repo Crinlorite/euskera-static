@@ -51,6 +51,7 @@ exercises:
   prompt: Какви документи трябва да донеса? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Множествено число (agiriak = няколко документа) → NOR-NORK множествено число: behar **ditut**. За съжаление бюрокрацията винаги е в множествено число.'
 - id: ex-a2-ge2-fc
   type: flashcards

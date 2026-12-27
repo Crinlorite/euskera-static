@@ -85,7 +85,7 @@ exercises:
     es: într-un cartier liniștit
   - eu: hirugarren solairuan
     es: la etajul al treilea
-  - eu: Etxeak badu igogailua?
+  - eu: Etxeak badu igogailurik?
     es: Casa are lift?
   - eu: Norekin bizi zara?
     es: Cu cine locuiești?
@@ -102,7 +102,7 @@ Această lecție integrează tot ce ține de tema 9: camerele, mobilierul, trebu
 | *Zenbat gela ditu?* | Câte camere are? |
 | *Norekin bizi zara?* | Cu cine locuiești? |
 | *Zenbatgarren solairuan bizi zara?* | La ce etaj locuiești? |
-| *Etxeak badu igogailua / balkoia / terraza?* | Casa are lift / balcon / terasă? |
+| *Etxeak badu igogailurik / balkoirik / terrazarik?* | Casa are lift / balcon / terasă? |
 
 ## Adjective utile pentru a descrie casa
 
@@ -137,7 +137,7 @@ Construiește-ți propriul paragraf răspunzând în această ordine:
 1. **Non bizi zara?** (Unde locuiești?) → *X-(e)n bizi naiz* cu nume de loc (*Bilbon*, *Gasteizen*) sau *X-(e)an bizi naiz* cu substantive comune (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Cum este casa?) → *Nire etxea handia / argitsua / lasaia da.*
 3. **Zenbat gela ditu?** (Câte camere are?) → *Bi / Hiru / Lau gela ditu.*
-4. **Zer dago etxean?** (Ce este în casă?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+4. **Zer dago etxean?** (Ce este în casă?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (Cu cine locuiești?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** (Cine face treburile casnice?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 

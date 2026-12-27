@@ -118,7 +118,7 @@ exercises:
 
 أمثلة عادية عند مول الفواكه:
 
-- *Gehiago, mesedez.* — زيد شوية، عافاك.
+- *Pixka bat gehiago, mesedez.* — زيد شوية، عافاك.
 - *Hori da, nahikoa da.* — هادي هي، صافي كافي.
 - *Gutxiago, mesedez.* — نقص، عافاك.
 

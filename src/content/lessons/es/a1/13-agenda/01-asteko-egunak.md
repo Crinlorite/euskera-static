@@ -29,7 +29,7 @@ exercises:
   - id: ex-eg-fb2
     type: fill-in-blank
     prompt: '"Todos los lunes" = ___'
-    answers: [astelehenero, Astelehenero]
+    answers: [astelehenero, Astelehenero, astelehen guztietan]
     explanation: 'El sufijo *-ero* indica "cada / todos los": *astelehenero* = "todos los lunes".'
   - id: ex-eg-fc
     type: flashcards

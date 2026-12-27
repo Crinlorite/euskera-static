@@ -137,7 +137,7 @@ Când spui „**nu cred că** + verb”, sufixul subordonatei se schimbă în **
 
 ## Alte structuri pentru exprimarea opiniei
 
-Aceste structuri combină adjectiv + *da* + propoziție cu -ela:
+Aceste structuri combină adjectiv + *da* + propoziție cu -ela / -tzea:
 
 | Română | Bască |
 |---|---|

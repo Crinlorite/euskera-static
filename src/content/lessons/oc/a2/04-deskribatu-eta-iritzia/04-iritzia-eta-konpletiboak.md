@@ -137,7 +137,7 @@ Quan dides "**non credi que** + vèrb", eth sufix deth subordinat cambie a **-en
 
 ## Autes estructures opinatives
 
-Aguestes estructures combinen adjectiu + *da* + frasa damb -ela:
+Aguestes estructures combinen adjectiu + *da* + frasa damb -ela / -tzea:
 
 | Aranés | Basc |
 |---|---|

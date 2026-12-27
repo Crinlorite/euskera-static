@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "일시적인 상태(\"오늘 피곤하다\")를 나타낼 때는 *egon* + *nekatuta*(어미 `-a` 없이)를 사용합니다. *izan*이라면 *nekatua naiz*라고 합니다. *nekatuta naiz*는 틀립니다."
+  explanation: "일시적인 상태(\"오늘 피곤하다\")를 나타낼 때는 *egon* + *nekatuta*(≠ *nekatua*)를 사용합니다. *izan*이라면 *nekatua naiz*라고 합니다. *nekatuta naiz*는 틀립니다."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen은 기분이 좋다)
@@ -119,7 +119,7 @@ exercises:
 
 ## 대표적인 상태 표현: 어미 -a 없음
 
-가장 큰 함정은 **egon**과 함께 쓰이는 상태 단어(*pozik*, *nekatuta*, *lasai*…)에는 어미 `-a`가 **붙지 않는다**는 점입니다. 비교해 보세요.
+가장 큰 함정은 **egon**과 함께 쓰이는 상태 단어(*pozik*, *lasai*…)에는 어미 `-a`가 **붙지 않는다**는 점입니다. 비교해 보세요.
 
 - **Izan** (영구적인 자질): *Ni alai**a** naiz.* → 나는 쾌활한 사람이다. (`-a` 사용)
 - **Egon** (일시적인 상태): *Ni pozik nago.* → 나는 오늘 기분이 좋다. (`-a` 미사용)

@@ -82,7 +82,7 @@ Questa lezione ti fornisce gli strumenti per parlare di **feste e usanze** e per
 | 31 dicembre | *Urtezahar* | Vigilia di Capodanno (San Silvestro) |
 | 24 dicembre | *Olentzero* | Personaggio carbonaio che porta regali |
 | Febbraio / marzo | *Inauteriak / Aratusteak* | Carnevali |
-| 5 febbraio | *Santa Agata* (popolare: *Santa Ageda*) | Canti tradizionali di casa in casa |
+| 4 febbraio (vigilia) | *Santa Agata* (popolare: *Santa Ageda*) | Canti tradizionali di casa in casa |
 | Ogni due anni | *Korrika* | Corsa popolare a favore della lingua basca |
 | Agosto | *Aste Nagusia* | Settimana Grande di Bilbao |
 | Locale (ogni paese) | *Herriko jaiak* | Feste di paese |

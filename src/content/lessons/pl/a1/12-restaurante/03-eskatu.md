@@ -42,6 +42,7 @@ exercises:
   prompt: '"Na drugie mięso" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — „na drugie (na drugie danie)”. *Haragia* — mięso.'
 - id: ex-esk-fc
   type: flashcards

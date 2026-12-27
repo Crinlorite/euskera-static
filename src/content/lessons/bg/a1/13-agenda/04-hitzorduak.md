@@ -28,9 +28,9 @@ exercises:
   options:
   - Bilera dut bostetan
   - Bilera bostak da
-  - Bostetan bilera dut
-  - Вариантите 1 и 3 са правилни
-  answer: 3
+  - Bilera bosteko dut
+  - Bost bilera dira
+  answer: 0
   explanation: 'На баски словоредът е гъвкав: *Bostetan bilera dut* и *Bilera dut bostetan* са правилни.'
 - id: ex-hit-fb1
   type: fill-in-blank
@@ -44,6 +44,7 @@ exercises:
   prompt: '"Към девет" = Bederatziak ___'
   answers:
   - aldera
+  - inguruan
   explanation: '*Aldera* — "около", "към". *Bederatziak aldera* — "към девет".'
 - id: ex-hit-fc
   type: flashcards

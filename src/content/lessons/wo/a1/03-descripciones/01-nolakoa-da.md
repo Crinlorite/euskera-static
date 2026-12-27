@@ -145,4 +145,4 @@ Mbind mi jub na. Melokaan bi saa su ne am na `-a` bu artikul (article) bi:
 - **Hura oso polita da.** — Rafet na lool. (*oso* = lool)
 - **Ez naiz oso lodia.** — Rëyuma lool.
 
-> Ngir wàññi, jëfandikool **oso** (lool) walla **nahiko** (bu doy): *nahiko altua naiz* ("njool naa bu doy"). Ngir bañ, teg **ez** ci kanam jëf bi, ni nga ko gisoon ak *izan*.
+> Ngir yokk walla wàññi, jëfandikool **oso** (lool) walla **nahiko** (bu doy): *nahiko altua naiz* ("njool naa bu doy"). Ngir bañ, teg **ez** ci kanam jëf bi, ni nga ko gisoon ak *izan*.

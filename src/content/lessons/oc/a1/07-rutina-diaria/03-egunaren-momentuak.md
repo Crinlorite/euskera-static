@@ -45,6 +45,7 @@ exercises:
   answers:
   - gauean
   - Gauean
+  - gauez
   explanation: '"Gau" = net; damb locatiu "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

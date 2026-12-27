@@ -55,7 +55,7 @@ exercises:
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke", es: "El tudsz jönni?" }
+    - { eu: "Etor zaitezke?", es: "El tudsz jönni?" }
     - { eu: "Egin dezakezu", es: "Meg tudod csinálni" }
     - { eu: "Ezin naiz etorri", es: "Nem tudok eljönni" }
     - { eu: "Ezin nintzen joan", es: "Nem tudtam elmenni" }

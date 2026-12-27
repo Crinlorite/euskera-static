@@ -111,7 +111,7 @@ Les dues formes (*Nola* i *Zerez*) són vàlides i freqüents. *Nola* és més g
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (cavall) | **zaldiz** | a cavall |
 
-> El sufix és **`-z`** després de vocal i **`-ez`** després de consonant (*autobus → autobusez*). A la pràctica, gairebé tots els noms de transport acaben en vocal, així que la fórmula bàsica és: **mitjà + z**. Al carrer també sentiràs *kotxez*; Euskaltzaindia recomana *auto* (*autoz*).
+> El sufix és **`-z`** després de vocal i **`-ez`** després de consonant (*autobus → autobusez*). A la pràctica, molts noms de transport acaben en vocal, així que la fórmula bàsica és: **mitjà + z**. Al carrer també sentiràs *kotxez*; Euskaltzaindia recomana *auto* (*autoz*).
 
 ## Exemples complets
 

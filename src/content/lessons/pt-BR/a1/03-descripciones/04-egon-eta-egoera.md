@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Para um estado temporário (\"hoje estou cansada\"), use *egon* + *nekatuta* (sem o `-a` final). Com *izan* se diria *nekatua naiz*; *nekatuta naiz* é incorreto."
+  explanation: "Para um estado temporário (\"hoje estou cansada\"), use *egon* + *nekatuta* (≠ *nekatua*). Com *izan* se diria *nekatua naiz*; *nekatuta naiz* é incorreto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contente)
@@ -119,7 +119,7 @@ Em basco, há dois verbos que dividem de outro jeito o que em português dizemos
 
 ## Estados típicos: sem o -a final
 
-A grande armadilha: as palavras de estado que vão com **egon** (*pozik*, *nekatuta*, *lasai*…) **NÃO** levam o `-a` final. Compare:
+A grande armadilha: as palavras de estado que vão com **egon** (*pozik*, *lasai*…) **NÃO** levam o `-a` final. Compare:
 
 - **Izan** (qualidade estável): *Eu sou alegre* → *Ni alai**a** naiz.* (com `-a`)
 - **Egon** (estado temporário): *Eu estou contente hoje* → *Ni pozik nago.* (sem `-a`)

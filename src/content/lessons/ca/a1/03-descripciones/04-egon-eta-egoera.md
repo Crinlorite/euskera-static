@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Per a un estat passatger (\"avui estic cansada\") fes servir *egon* + *nekatuta* (sense la `-a` final). Amb *izan* es diria *nekatua naiz*; *nekatuta naiz* és incorrecte."
+  explanation: "Per a un estat passatger (\"avui estic cansada\") fes servir *egon* + *nekatuta* (≠ *nekatua*). Amb *izan* es diria *nekatua naiz*; *nekatuta naiz* és incorrecte."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (La Maialen està contenta)
@@ -119,7 +119,7 @@ En basc hi ha dos verbs que reparteixen d'una altra manera el que en català die
 
 ## Estats típics: sense -a final
 
-La gran trampa: les paraules d'estat que van amb **egon** (*pozik*, *nekatuta*, *lasai*…) **NO** porten la `-a` final. Compara:
+La gran trampa: les paraules d'estat que van amb **egon** (*pozik*, *lasai*…) **NO** porten la `-a` final. Compara:
 
 - **Izan** (qualitat estable): *Soc alegre* → *Ni alai**a** naiz.* (amb `-a`)
 - **Egon** (estat passatger): *Jo estic contenta avui* → *Ni pozik nago.* (sense `-a`)

@@ -42,6 +42,7 @@ exercises:
   prompt: Prenderò due caffè = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Per "più cose" si usa *ditut* invece di *dut*.
 - id: ex-zbd-fc
   type: flashcards

@@ -41,7 +41,7 @@ exercises:
       - { eu: zortzietan, es: a las ocho }
       - { eu: hamarretan, es: a las diez }
       - { eu: hamabietan, es: a las doce }
-      - { eu: ordu bietan, es: a las dos (en punto) }
+      - { eu: ordu bietan, es: "a las dos" }
       - { eu: bost eta erdietan, es: a las cinco y media }
       - { eu: lanera, es: al trabajo }
       - { eu: euskaltegira, es: al euskaltegi (escuela de euskera) }

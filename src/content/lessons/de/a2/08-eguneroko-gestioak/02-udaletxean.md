@@ -51,6 +51,7 @@ exercises:
   prompt: Welche Papiere muss ich mitbringen? = zer agiri ekarri behar ___?
   answers:
   - ditut
+  - dut
   explanation: 'Plural (agiriak = mehrere Papiere) → NOR-NORK Plural: behar **ditut**. Papierkram ist leider immer Plural.'
 - id: ex-a2-ge2-fc
   type: flashcards

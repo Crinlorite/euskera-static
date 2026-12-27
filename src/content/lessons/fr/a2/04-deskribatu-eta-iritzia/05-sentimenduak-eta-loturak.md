@@ -224,7 +224,7 @@ Ce sont des constructions qui apparaissent dans n'importe quel examen A2 :
 |---|---|
 | Ni... ni... | *Ez... ez...* |
 | Aussi bien... que... | *Bai... bai...* / *Hala... nola...* |
-| Non seulement... mais aussi... | *Ez bakarrik..., baita ere...* |
+| Non seulement... mais aussi... | *Ez bakarrik..., baita ... ere* |
 | ...aussi (inclus) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ni Anboto ni Olatz ne sont venus.

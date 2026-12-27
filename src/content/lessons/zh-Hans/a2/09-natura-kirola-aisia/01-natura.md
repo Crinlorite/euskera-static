@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" 意思是你们登上了……'
+  prompt: '"Gailurrera igo gara" 意思是我们登上了……'
   options:
   - 火车
   - 山顶

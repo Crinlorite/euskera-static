@@ -39,6 +39,7 @@ exercises:
   prompt: '"Era setmana que ven auré examèns" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
+  - hurrengo
   explanation: '*Datorren* — "que ven". *Datorren astean* — "era setmana que ven".'
 - id: ex-nast-fb2
   type: fill-in-blank

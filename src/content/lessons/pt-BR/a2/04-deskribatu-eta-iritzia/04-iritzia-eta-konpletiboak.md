@@ -137,7 +137,7 @@ Quando você diz "**não acho que** + verbo", o sufixo do verbo subordinado muda
 
 ## Outras estruturas de opinião
 
-Estas estruturas combinam adjetivo + *da* + frase com -ela:
+Estas estruturas combinam adjetivo + *da* + frase com -ela / -tzea:
 
 | Português | Basco |
 |---|---|

@@ -57,6 +57,7 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
+  - jo
   explanation: '"Segi aurrera" walla "jarraitu aurrera" — ñoom ñaar baax nañu ngir "kontine ci jub".'
 - id: ex-no-mc3
   type: multiple-choice

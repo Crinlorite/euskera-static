@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Que signifie "Ahaztu zait" ?
   options:
-  - Je l'ai oublié (verbe actif, une chose)
+  - "Je l'oublierai"
   - J'ai oublié (ça m'est sorti de la tête)
   - Je l'ai oublié(e) (une personne)
   - Il/Elle m'a oublié(e)
@@ -118,6 +118,7 @@ Pour NOR **pluriel** :
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Verbes avec ce modèle

@@ -125,11 +125,11 @@ exercises:
 | *ertain* | متوسط |
 | *polit* | زوين |
 | *itsusi* | خايب |
-| *zaharra* | قديم |
-| *berria* | جديد |
+| *zahar* | قديم |
+| *berri* | جديد |
 | *lasai* | مهدّن |
 | *jendetsu* | عامر بالناس |
-| *modernoa* | عصري (moderno) |
+| *moderno* | عصري (moderno) |
 | *erdigunean* | فوسط المدينة |
 | *kanpoaldean* | فالأطراف |
 

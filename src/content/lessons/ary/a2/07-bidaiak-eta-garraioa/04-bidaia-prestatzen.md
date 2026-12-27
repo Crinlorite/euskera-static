@@ -69,7 +69,7 @@ exercises:
     es: كريمة الشمس
   - eu: kargagailua
     es: الشارجور
-  - eu: aseguru
+  - eu: asegurua
     es: التأمين
   - eu: prestatu
     es: وجّد

@@ -45,6 +45,7 @@ exercises:
   answers:
   - gauean
   - Gauean
+  - gauez
   explanation: '"Gau" = 晚上；加上方位格后缀 "-ean"：*gauean*。'
 - id: ex-03-em-mp
   type: match-pairs

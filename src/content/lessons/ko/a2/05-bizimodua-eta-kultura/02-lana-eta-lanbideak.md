@@ -94,7 +94,7 @@ A1에서는 기본적인 직업들(*medikua, ikaslea, irakaslea, sukaldaria*)을
 | 건축가 | *arkitektoa* |
 | 변호사 | *abokatua* |
 | 공증인 | *notarioa* |
-| 사업가 | *enpresari* |
+| 사업가 | *enpresaria* |
 | 상인 | *merkataria* |
 | 운전기사 | *gidaria* |
 | 소방관 | *suhiltzailea* |
@@ -197,7 +197,7 @@ A1에서 배운 이 접미사를 기억하세요 — 직업을 나타낼 때 유
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## 짧은 글: 일 설명하기
 

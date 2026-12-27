@@ -24,7 +24,7 @@ exercises:
   type: multiple-choice
   prompt: Co znaczy „Ahaztu zait”?
   options:
-  - Zapomniałem/am to
+  - "Zapomnę o tym"
   - Zapomniało mi się
   - Zapomniałem/am o nim/niej
   - On/ona o mnie zapomniał/a
@@ -118,6 +118,7 @@ Dla NOR w **liczbie mnogiej**:
 | zuri | **zitzaizun** | **zitzaizkizun** |
 | hari | **zitzaion** | **zitzaizkion** |
 | guri | **zitzaigun** | **zitzaizkigun** |
+| zuei | **zitzaizuen** | **zitzaizkizuen** |
 | haiei | **zitzaien** | **zitzaizkien** |
 
 ## Czasowniki oparte na tym schemacie

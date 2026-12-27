@@ -42,6 +42,7 @@ exercises:
   answers:
   - astelehenero
   - Astelehenero
+  - astelehen guztietan
   explanation: 'The suffix *-ero* means "each / every": *astelehenero* = "every Monday".'
 - id: ex-eg-fc
   type: flashcards

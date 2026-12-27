@@ -82,7 +82,7 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 | december 31. | *Urtezahar* | Szilveszter |
 | december 24. | *Olentzero* | Ajándékot hozó szénégető alak |
 | február / március | *Inauteriak / Aratusteak* | Farsang |
-| február 5. | *Santa Agata* (népiesen: *Santa Ageda*) | Hagyományos házról házra éneklés |
+| február 4. (előeste) | *Santa Agata* (népiesen: *Santa Ageda*) | Hagyományos házról házra éneklés |
 | Kétévente | *Korrika* | Népi futás a baszk nyelvért |
 | Augusztus | *Aste Nagusia* | A bilbaói Nagy Hét |
 | Helyi (minden faluban) | *Herriko jaiak* | A falu ünnepe (búcsú) |

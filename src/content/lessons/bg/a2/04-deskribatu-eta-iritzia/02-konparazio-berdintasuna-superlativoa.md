@@ -27,7 +27,7 @@ exercises:
   options:
     - "hobea"
     - "hobeagoa"
-    - "hoberena / onena"
+    - "onena"
     - "oso ona"
   answer: 2
   explanation: "*Onena* (или *hoberena*) = \"най-добрият\". *Onena* е правилна форма (*on* + *-ena*); *hoberena* се образува от *hobe*."
@@ -36,6 +36,7 @@ exercises:
   prompt: Това е най-хубавият филм = Filmik ___ da.
   answers:
   - politena
+  - ederrena
   explanation: 'Превъзходна степен: прилагателно + -ena. *Polita → politena*.'
 - id: ex-a2-de2-fc
   type: flashcards

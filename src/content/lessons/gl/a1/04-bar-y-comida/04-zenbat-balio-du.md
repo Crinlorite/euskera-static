@@ -42,6 +42,7 @@ exercises:
   prompt: Tomarei dous cafés = Bi kafe ___ ___.
   answers:
   - hartuko ditut
+  - edango ditut
   explanation: Para "varias cousas" úsase *ditut* no canto de *dut*.
 - id: ex-zbd-fc
   type: flashcards

@@ -145,4 +145,4 @@ O esquema é moi regular. O adxectivo leva sempre a `-a` do artigo:
 - **Hura oso polita da.** — El/ela é moi guapa. (*oso* = moi)
 - **Ez naiz oso lodia.** — Non son moi gorda.
 
-> Para suavizar usa **oso** (moi) ou **nahiko** (bastante): *nahiko altua naiz* ("son bastante alta"). Para negar pos **ez** diante do verbo, como xa viches con *izan*.
+> Para graduar a intensidade usa **oso** (moi) ou **nahiko** (bastante): *nahiko altua naiz* ("son bastante alta"). Para negar pos **ez** diante do verbo, como xa viches con *izan*.

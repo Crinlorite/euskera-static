@@ -94,7 +94,7 @@ Il livello A1 copriva le professioni classiche (*medikua, ikaslea, irakaslea, su
 | Architetto/a | *arkitektoa* |
 | Avvocato/essa | *abokatua* |
 | Notaio/a | *notarioa* |
-| Imprenditore/trice | *enpresari* |
+| Imprenditore/trice | *enpresaria* |
 | Commerciante | *merkataria* |
 | Autista | *gidaria* |
 | Pompiere/a | *suhiltzailea* |
@@ -197,7 +197,7 @@ Per descrivere il tuo lavoro in termini più complessi, ti conviene usare la **p
 >
 > *— Ondo. Eta zergatik nahi duzu **lanpostu hau**?*
 >
-> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
+> *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
 ## Mini-testo: descrizione del lavoro
 

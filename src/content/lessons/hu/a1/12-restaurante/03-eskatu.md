@@ -42,6 +42,7 @@ exercises:
   prompt: '"Második fogásnak húst" = Bigarrenerako, ___'
   answers:
   - haragia
+  - okela
   explanation: '*Bigarrenerako* — "második fogásnak (a második fogásra)". *Haragia* — a hús.'
 - id: ex-esk-fc
   type: flashcards
