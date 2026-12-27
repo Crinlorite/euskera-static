@@ -1,6 +1,6 @@
-import { getProgress, migrate, saveNow, setProgress, type ProgressV1 } from '../stores/progress';
-import { decodeHash } from '../stores/progress-hash';
-import { mergeProgress } from '../stores/progress-merge';
+import { getProgress, migrate, saveNow, setProgress, type ProgressV1 } from '../stores/progress.ts';
+import { decodeHash } from '../stores/progress-hash.ts';
+import { mergeProgress } from '../stores/progress-merge.ts';
 
 /**
  * Puerta que el wrapper nativo (iOS) usa para devolver el progreso respaldado en
@@ -21,7 +21,7 @@ export interface KaixoWebApi {
    * Fusiona un código de progreso con el local. Devuelve cuántas lecciones se
    * añadieron y si cambió algo (`changed`, aditivo: los binarios actuales lo ignoran).
    */
-  merge(hash: string): Promise<{ ok: boolean; added: number; changed: boolean }>;
+  merge(hash: string): Promise<{ ok: boolean; added: number; changed: boolean; saved?: boolean }>;
 }
 
 /** Suma de intentos de todos los ejercicios: si sube, la fusión trajo trabajo nuevo. */
@@ -65,8 +65,9 @@ if (typeof window !== 'undefined') {
       setProgress(merged);
       // Sin esperar al debounce: si la app se cierra ahora, el progreso recuperado
       // ya está en disco.
-      saveNow();
-      return { ok: true, added, changed };
+      if (!saveNow()) return { ok: false, added: 0, changed: false };
+      // La web antigua en caché también devolvía ok si fallaba la escritura.
+      return { ok: true, added, changed, saved: true };
     },
   };
 }

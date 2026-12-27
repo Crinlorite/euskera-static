@@ -128,6 +128,24 @@ test('importar un código inválido o vacío no toca nada', async () => {
   assert.deepEqual(Object.keys(store.getProgress().lessons), ['a1-greetings-1']);
 });
 
+test('importar avisa si cabe la prueba de almacenamiento pero no el progreso', async (t) => {
+  store.recordLessonRead('a');
+  store.saveNow();
+  const hash = await exportHash(prog({ lessons: { b: { status: 'completed', exercises: {} } } }));
+  const write = t.mock.method(mem, 'setItem', (k: string, v: string) => {
+    if (k === STORAGE_KEY) throw new Error('QuotaExceededError');
+    mem.map.set(k, v);
+  });
+  assert.equal(store.isStorageAvailable(), true);
+  assert.deepEqual(await store.importHash(hash), { ok: false, reason: 'storage', added: 0 });
+  assert.deepEqual(Object.keys(disco().lessons), ['a']);
+  assert.ok(store.getProgress().lessons.b);
+  assert.equal(store.saveNow(), false);
+  write.mock.restore();
+  assert.equal((await store.importHash(hash)).ok, true);
+  assert.deepEqual(Object.keys(disco().lessons).sort(), ['a', 'b']);
+});
+
 test('5. un código de un esquema más nuevo (7) se fusiona y avisa con outdated', async () => {
   store.recordLessonRead('a1-greetings-1');
   const futuro = { ...prog({ lessons: { 'a2-natura-2': { status: 'completed', exercises: {} } } }), schemaVersion: 7, campoDelFuturo: { x: 1 } };
@@ -141,6 +159,22 @@ test('5. un código de un esquema más nuevo (7) se fusiona y avisa con outdated
   const d = disco();
   assert.equal(d.schemaVersion, 1);
   assert.deepEqual(Object.keys(d.lessons).sort(), ['a1-greetings-1', 'a2-natura-2']);
+});
+
+test('la migración solo se confirma al guardar, incluso al reintentar sin añadir lecciones', async (t) => {
+  setGlobal('window', new EventTarget());
+  t.after(() => { Reflect.deleteProperty(globalThis, 'window'); });
+  await import('../lib/native-restore.ts');
+  const web = window.KaixoWeb!;
+  const hash = await exportHash(prog({ lessons: { a: { status: 'read', exercises: {} } } }));
+  assert.equal((await web.merge('P1.basura')).ok, false);
+  mem.failWrites = true;
+  assert.deepEqual(await web.merge(hash), { ok: false, added: 0, changed: false });
+  assert.equal(disco(), null);
+  assert.ok(store.getProgress().lessons.a);
+  mem.failWrites = false;
+  assert.deepEqual(await web.merge(hash), { ok: true, added: 0, changed: false, saved: true });
+  assert.ok(disco().lessons.a);
 });
 
 test('6. si localStorage no deja escribir, getProgress sigue viendo lo pendiente', () => {

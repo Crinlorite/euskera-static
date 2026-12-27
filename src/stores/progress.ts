@@ -139,14 +139,14 @@ export function setProgress(p: ProgressV1) {
  * se puede esperar al debounce de 500 ms, porque el usuario puede cerrar la app
  * justo después de que el wrapper devuelva el progreso.
  */
-export function saveNow() { flushPendingSave(); }
+export function saveNow(): boolean { return flushPendingSave(); }
 
 // Ojo si algún día se añade «borrar progreso»: debe escribir directamente en
 // localStorage y poner `pendingSave = null`; si no, la fusión de aquí abajo
 // resucitaría lo borrado.
 function flushPendingSave() {
   if (saveTimer) { clearTimeout(saveTimer); saveTimer = null; }
-  if (pendingSave === null) return;
+  if (pendingSave === null) return true;
   // Fusiona con lo que haya en disco (otra pestaña pudo escribir) antes de
   // escribir: nunca pisa.
   const stored = readStored();
@@ -169,6 +169,7 @@ function flushPendingSave() {
   // Si no se pudo escribir, sigue en memoria (lecturas coherentes) y se reintenta
   // en el siguiente guardado o al ocultar la página.
   pendingSave = written ? null : progress;
+  return written;
 }
 
 if (typeof window !== 'undefined') {
@@ -411,7 +412,7 @@ export async function exportHash(p: ProgressV1 = getProgress()): Promise<string>
 export interface ImportResult {
   ok: boolean;
   /** 'outdated': el código viene de una versión más nueva; se fusionó igual. */
-  reason?: 'invalid' | 'outdated';
+  reason?: 'invalid' | 'outdated' | 'storage';
   imported?: ProgressV1;
   /** Lecciones que no estaban aquí y llegaron con el código. */
   added: number;
@@ -430,7 +431,7 @@ export async function importHash(hash: string): Promise<ImportResult> {
   const local = getProgress();
   const merged = mergeProgress(local, migrate(payload));
   setProgress(merged);
-  saveNow();
+  if (!saveNow()) return { ok: false, reason: 'storage', added: 0 };
   const result: ImportResult = {
     ok: true,
     imported: merged,

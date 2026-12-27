@@ -68,6 +68,9 @@
   let recNode: AudioWorkletNode | ScriptProcessorNode | null = null;
   let recSrc: MediaStreamAudioSourceNode | null = null;
   let pcmChunks: Float32Array[] = [];
+  // Cambia cada vez que se cierra el micrófono: lo que quedara a medias (el permiso,
+  // la carga, el análisis) ve que ya no es su turno y no sigue.
+  let turno = 0;
   // Decide sola cuándo ha terminado de hablar (lib/gimnasio.mjs).
   let oreja: Oreja | null = null;
   let nivel = 0;
@@ -151,8 +154,12 @@
   } registerProcessor('pcm-tap', P);`;
 
   async function startRec() {
+    cierraMicro();
+    const mio = turno;
     try {
-      recStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (mio !== turno) { stream.getTracks().forEach((tr) => tr.stop()); return; }
+      recStream = stream;
       recCtx = new AudioContext();               // rate nativo del dispositivo
       pcmChunks = [];
       oreja = new Oreja(target, recCtx.sampleRate);
@@ -169,11 +176,13 @@
         const url = URL.createObjectURL(new Blob([WORKLET_SRC], { type: 'application/javascript' }));
         await recCtx.audioWorklet.addModule(url);
         URL.revokeObjectURL(url);
+        if (mio !== turno) return;
         const node = new AudioWorkletNode(recCtx, 'pcm-tap');
         node.port.onmessage = (e) => trozo(e.data);
         recSrc.connect(node);
         recNode = node;
       } catch {
+        if (mio !== turno) return;
         // Fallback: ScriptProcessor (viejuno pero universal)
         const sp = recCtx.createScriptProcessor(4096, 1, 1);
         sp.onaudioprocess = (e) => trozo(new Float32Array(e.inputBuffer.getChannelData(0)));
@@ -184,6 +193,8 @@
       phase = 'recording';
       guardia = setTimeout(stopRec, (8 + oreja.tope) * 1000);
     } catch (e: any) {
+      if (mio !== turno) return;
+      cierraMicro();
       errMsg = e?.name === 'NotFoundError'
         ? t(locale, 'gym.err.mic.none')
         : t(locale, 'gym.err.mic.denied');
@@ -193,6 +204,7 @@
 
   /** Cierra el micrófono. Siempre: al terminar, al cambiar de frase y al salir de la página. */
   function cierraMicro() {
+    turno++;
     if (guardia) { clearTimeout(guardia); guardia = null; }
     try { recSrc?.disconnect(); recNode?.disconnect(); } catch {}
     recStream?.getTracks().forEach((tr) => tr.stop());
@@ -256,6 +268,7 @@
 
   async function analyze(raw: Float32Array<ArrayBuffer>, rate: number) {
     phase = 'thinking';
+    const mio = turno;
     if (myUrl) URL.revokeObjectURL(myUrl);
     myUrl = URL.createObjectURL(wavFromFloat32(raw, rate));
     try {
@@ -264,6 +277,7 @@
       // El motor ocupa el hilo de la página: sin esperar a que se pinte «Analizando…»,
       // se seguiría viendo «Te escucho…» un par de segundos con la grabación ya cortada.
       await pintado();
+      if (mio !== turno) return;
       // Sin voz no se analiza: el reconocedor se inventaría una frase.
       if (!oreja?.voz) {
         heard = '';
@@ -274,10 +288,12 @@
       // Tope de texto: las frases son cortas y sin él, con ruido, no acaba nunca.
       const inicio = performance.now();
       const out = await transcriber(mono, { language: 'basque', task: 'transcribe', max_new_tokens: 60 });
+      if (mio !== turno) return;
       ({ ok: hits, oido: heard } = reconocido(target, (out?.text ?? '').trim()));
       performance.measure('kaixo-gimnasio', { start: inicio });
       phase = 'result';
     } catch (e) {
+      if (mio !== turno) return;
       errMsg = tf(locale, 'gym.err.analyze', `${e}`.slice(0, 120));
       phase = 'error';
     }

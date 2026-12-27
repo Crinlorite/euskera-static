@@ -108,6 +108,7 @@
 
   let exportedHash = '';
   let importValue = '';
+  let saveFailed = false;
   let banner = '';
   let modalMode: 'none' | 'export' | 'import' = 'none';
   // Fila de valoración: solo si el binario nativo puede abrir su tienda
@@ -188,8 +189,9 @@
   // fusiona igual y solo se avisa.
   async function handleImport() {
     const result = await importHash(importValue);
+    saveFailed = result.reason === 'storage';
     if (!result.ok) {
-      banner = t(locale, 'progress.import.invalid');
+      banner = t(locale, saveFailed ? 'guest.banner' : 'progress.import.invalid');
       return;
     }
     banner = result.reason === 'outdated' ? t(locale, 'progress.import.outdated') : '✓';
@@ -221,7 +223,7 @@
     <div class="next-actions">
       <a class="btn btn-primary" href={next.href}>{t(locale, empty ? 'home.cta.start' : 'common.continue')}</a>
       {#if empty}
-        <button class="link-btn" type="button" on:click={() => (modalMode = 'import')}>{t(locale, 'progress.import.title')}</button>
+        <button class="link-btn" type="button" on:click={() => { saveFailed = false; modalMode = 'import'; }}>{t(locale, 'progress.import.title')}</button>
       {/if}
     </div>
   </section>
@@ -294,7 +296,7 @@
       {t(locale, 'progress.export.title')}
     </button>
     <span class="sep" aria-hidden="true">·</span>
-    <button class="link-btn" type="button" on:click={() => (modalMode = 'import')}>
+    <button class="link-btn" type="button" on:click={() => { saveFailed = false; modalMode = 'import'; }}>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3" /><path d="m7 8 5-5 5 5" /><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
       {t(locale, 'progress.import.title')}
     </button>
@@ -345,6 +347,7 @@
   <div class="modal-overlay" on:click={() => (modalMode = 'none')} role="presentation"></div>
   <dialog class="modal" open>
     <h3>{t(locale, 'progress.import.title')}</h3>
+    {#if saveFailed}<p role="alert">{t(locale, 'guest.banner')}</p>{/if}
     <textarea
       bind:value={importValue}
       placeholder="P1.eJyrVkpJ…"
