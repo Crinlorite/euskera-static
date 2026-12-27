@@ -29,7 +29,7 @@ const idiomas = await Promise.all(
     .map(async (l) => ({ ...l, href: await destinoIdiomaDe(here, l.code) })),
 );
 
-type NavItem = { href: string; label?: string; key?: 'nav.home' | 'nav.about' | 'nav.language' | 'nav.progress' | 'review.title' | 'hiz.title' };
+type NavItem = { href: string; label?: string; soloWeb?: boolean; key?: 'nav.home' | 'nav.about' | 'nav.language' | 'nav.progress' | 'review.title' | 'hiz.title' };
 // `satisfies` sobre el literal: la anotación de navItems no llega al array a través de
 // .filter(), y sin tipo contextual 'nav.home' se ensanchaba a string (ya no era StringKey).
 const navItems: NavItem[] = ([
@@ -39,6 +39,8 @@ const navItems: NavItem[] = ([
   { href: `/${locale}/hiztegia/`, key: 'hiz.title' },
   { href: `/${locale}/progreso/`, key: 'nav.progress' },
   { href: `/${locale}/repaso/`, key: 'review.title' },
+  // En las apps no: allí la página no lleva el alta a las novedades (.app-promo lo oculta).
+  { href: `/${locale}/auzolan/`, label: 'Auzolan', soloWeb: true },
 ] satisfies NavItem[]).filter((i) => i.href !== `/${locale}/a2/` || conA2);
 // Sección actual: la misma regla que usa el cajón móvil (lib/nav-active).
 const activo = activeNavHref(here, navItems.map((i) => i.href));
@@ -62,7 +64,7 @@ const activo = activeNavHref(here, navItems.map((i) => i.href));
     <nav class="primary-nav" aria-label={t(locale, 'a11y.nav')}>
       <ul>
         {navItems.map((item) => (
-          <li>
+          <li class={item.soloWeb ? 'app-promo' : undefined}>
             <a href={item.href} aria-current={ariaCurrentFor(here, item.href, activo)}>{item.label ?? (item.key ? t(locale, item.key) : item.href)}</a>
           </li>
         ))}
@@ -309,7 +311,7 @@ const activo = activeNavHref(here, navItems.map((i) => i.href));
   function ajusta(cabecera: HTMLElement) {
     const fila = cabecera.querySelector<HTMLElement>('.row');
     if (!fila) return;
-    const desborda = () => fila.scrollWidth > fila.clientWidth + 1;
+    const desborda = () => fila.scrollWidth > fila.clientWidth;
     cabecera.classList.remove(SOLO, ESTRECHA);
     if (desborda()) cabecera.classList.add(SOLO);
     if (desborda()) cabecera.classList.add(ESTRECHA);

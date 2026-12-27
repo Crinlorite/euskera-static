@@ -19,7 +19,7 @@
   let trigger: HTMLButtonElement | undefined;
   let closeBtn: HTMLButtonElement | undefined;
 
-  type NavItem = { href: string; label?: string; key?: 'nav.home' | 'nav.about' | 'nav.language' | 'nav.progress' | 'review.title' | 'hiz.title' };
+  type NavItem = { href: string; label?: string; soloWeb?: boolean; key?: 'nav.home' | 'nav.about' | 'nav.language' | 'nav.progress' | 'review.title' | 'hiz.title' };
   // `satisfies` sobre el literal (mismo patrón que Header.astro): la anotación de
   // items no llega al array a través de .filter(), y sin tipo contextual
   // 'nav.home' se ensanchaba a string (ya no era StringKey).
@@ -30,6 +30,7 @@
     { href: `/${locale}/hiztegia/`, key: 'hiz.title' },
     { href: `/${locale}/progreso/`, key: 'nav.progress' },
     { href: `/${locale}/repaso/`, key: 'review.title' },
+    { href: `/${locale}/auzolan/`, label: 'Auzolan', soloWeb: true },
   ] satisfies NavItem[]).filter((i) => i.href !== `/${locale}/a2/` || conA2);
   $: active = activeNavHref(current, items.map((i) => i.href));
 
@@ -83,7 +84,7 @@
     </div>
     <ul>
       {#each items as item}
-        <li><a href={item.href} aria-current={ariaCurrentFor(current, item.href, active)} on:click={() => hide(false)}>{item.label ?? (item.key ? t(locale, item.key) : item.href)}</a></li>
+        <li class:app-promo={item.soloWeb}><a href={item.href} aria-current={ariaCurrentFor(current, item.href, active)} on:click={() => hide(false)}>{item.label ?? (item.key ? t(locale, item.key) : item.href)}</a></li>
       {/each}
     </ul>
     <a class="lang" href={langHref} on:click={() => hide(false)}>
