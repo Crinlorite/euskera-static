@@ -100,13 +100,19 @@ const alternativas = await alternativasDe(Astro.url.pathname);
             || (w.matchMedia && w.matchMedia('(display-mode: standalone)').matches);
         } catch (e) { esApp = true; }
 
-        if (esApp) document.documentElement.classList.add('is-native-app');
-
         // La app de Android enseña además lo marcado con `android` (WebOnly) o con
         // la clase .sin-ios. Solo si el puente lo dice: ante la duda, no se pinta.
         var esAndroid = false;
         try { esAndroid = window.Kaixo.platform === 'android'; } catch (e) { /* sin puente */ }
-        if (esAndroid) document.documentElement.classList.add('is-android-app');
+
+        // El ClientRouter cambia los atributos de <html> en cada navegación y se
+        // llevaba estas clases: hay que volver a ponerlas antes de que se pinte.
+        function marcaApp() {
+          if (esApp) document.documentElement.classList.add('is-native-app');
+          if (esAndroid) document.documentElement.classList.add('is-android-app');
+        }
+        marcaApp();
+        document.addEventListener('astro:after-swap', marcaApp);
 
         // Saca del <template> lo que sea solo-web. Idempotente y repetible en
         // cada navegación (las view transitions recrean el documento entero).

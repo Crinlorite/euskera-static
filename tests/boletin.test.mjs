@@ -127,6 +127,7 @@ test('el alta sale en la web y en Android, nunca en la app de iOS', () => {
   assert.equal(pagina.match(/<Boletin /g).length, 1);
   const raiz = lee('../src/layouts/RootLayout.astro');
   assert.match(raiz, /\.is-native-app:not\(\.is-android-app\) \.sin-ios \{ display: none !important; \}/);
+  assert.match(raiz, /addEventListener\('astro:after-swap', marcaApp\)/, 'la marca de app se pierde al navegar sin recargar');
   for (const f of ['Header.astro', 'MobileDrawer.svelte']) {
     assert.match(lee(`../src/components/layout/${f}`), /\/auzolan\/`, label: 'Auzolan', sinIos: true \}/, f);
   }
