@@ -27,5 +27,10 @@
 // sin JavaScript: cero caracteres de texto, y Search Console la daba por
 // desactualizada. Si a una página no se llega desde la app (ningún enlace hacia
 // ella fuera de un WebOnly), le basta la clase .app-promo.
+//
+// Con `android`, el bloque sale también en la app de Android (no en la de iOS).
+// Lo decide el mismo script de RootLayout y también falla en cerrado.
+interface Props { android?: boolean }
+const { android = false } = Astro.props;
 ---
-<template data-solo-web><slot /></template>
+<template data-solo-web={android ? 'android' : true}><slot /></template>

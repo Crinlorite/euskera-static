@@ -1,7 +1,7 @@
 ---
 // Auzolan: cómo echar una mano y novedades por correo, opcionales. La página se ve
-// también dentro de las apps, pero el alta solo en la web (WebOnly): las fichas de
-// las tiendas no declaran ese uso del correo. Ni pagos ni plataformas en los textos.
+// también dentro de las apps, pero el alta solo en la web y en Android (WebOnly):
+// la ficha de la App Store no declara ese uso del correo. Ni pagos ni plataformas en los textos.
 import RootLayout from '../../layouts/RootLayout.astro';
 import Boletin from '../../components/auzolan/Boletin.svelte';
 import WebOnly from '../../components/platform/WebOnly.astro';
@@ -25,7 +25,7 @@ const descripcion = ajusta(`${lead} ${que}`, t(locale, 'site.description'), mini
     <p class="lead">{lead}</p>
     <p set:html={conEnlaces(ayuda, locale)} />
 
-    <WebOnly>
+    <WebOnly android>
     <section class="novedades">
       <h2>{nov}</h2>
       <p>{que}</p>

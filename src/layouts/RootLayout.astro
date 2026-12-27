@@ -102,11 +102,17 @@ const alternativas = await alternativasDe(Astro.url.pathname);
 
         if (esApp) document.documentElement.classList.add('is-native-app');
 
+        // La app de Android enseña además lo marcado con `android` (WebOnly) o con
+        // la clase .sin-ios. Solo si el puente lo dice: ante la duda, no se pinta.
+        var esAndroid = false;
+        try { esAndroid = window.Kaixo.platform === 'android'; } catch (e) { /* sin puente */ }
+        if (esAndroid) document.documentElement.classList.add('is-android-app');
+
         // Saca del <template> lo que sea solo-web. Idempotente y repetible en
         // cada navegación (las view transitions recrean el documento entero).
         function abrirSoloWeb() {
-          if (esApp) return;
-          var ts = document.querySelectorAll('template[data-solo-web]');
+          if (esApp && !esAndroid) return;
+          var ts = document.querySelectorAll(esAndroid ? 'template[data-solo-web="android"]' : 'template[data-solo-web]');
           for (var i = 0; i < ts.length; i++) {
             var t = ts[i];
             if (!t.parentNode) continue;
@@ -120,6 +126,7 @@ const alternativas = await alternativasDe(Astro.url.pathname);
     </script>
     <style is:global>
       .is-native-app .app-promo { display: none !important; }
+      .is-native-app:not(.is-android-app) .sin-ios { display: none !important; }
     </style>
     {/* Puerta para que el wrapper de iOS devuelva el progreso respaldado en el dispositivo.
         Inerte en navegador: solo registra window.KaixoWeb, nadie la llama. */}

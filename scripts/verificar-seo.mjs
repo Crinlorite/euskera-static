@@ -161,7 +161,7 @@ for (const f of paginas) {
       falla('A1', `${rel} no lleva la barrera 2.3.10 inline`);
     }
     if (!/class="[^"]*app-promo/.test(html)) falla('A1', `${rel} sin la clase app-promo`);
-    const sinTpl = html.replace(/<template data-solo-web>[\s\S]*?<\/template>/g, '');
+    const sinTpl = html.replace(/<template data-solo-web(?:="[^"]*")?>[\s\S]*?<\/template>/g, '');
     const cuerpo = sinTpl.match(/<main[^>]*>([\s\S]*?)<\/main>/);
     const texto = cuerpo ? cuerpo[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() : '';
     if (texto.length < 500) falla('A1', `${rel} solo ${texto.length} caracteres visibles sin JavaScript`);

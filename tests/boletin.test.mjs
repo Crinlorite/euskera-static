@@ -121,9 +121,14 @@ test('la política de privacidad no contradice la newsletter en ningún idioma',
   }
 });
 
-test('el alta es solo de la web: dentro de las apps no se pinta', () => {
+test('el alta sale en la web y en Android, nunca en la app de iOS', () => {
   const pagina = lee('../src/pages/[locale]/auzolan.astro');
-  assert.match(pagina, /<WebOnly>\s*<section class="novedades">[\s\S]*<Boletin [\s\S]*<\/section>\s*<\/WebOnly>/);
+  assert.match(pagina, /<WebOnly android>\s*<section class="novedades">[\s\S]*<Boletin [\s\S]*<\/section>\s*<\/WebOnly>/);
   assert.equal(pagina.match(/<Boletin /g).length, 1);
-  for (const [l, tx] of Object.entries(TEXTOS)) assert.match(tx.privacidad, /\{\/A\} ?[(（]/, l);
+  const raiz = lee('../src/layouts/RootLayout.astro');
+  assert.match(raiz, /\.is-native-app:not\(\.is-android-app\) \.sin-ios \{ display: none !important; \}/);
+  for (const f of ['Header.astro', 'MobileDrawer.svelte']) {
+    assert.match(lee(`../src/components/layout/${f}`), /\/auzolan\/`, label: 'Auzolan', sinIos: true \}/, f);
+  }
+  for (const [l, tx] of Object.entries(TEXTOS)) assert.match(tx.privacidad, /\{\/A\} ?[(（][^)）]*(Android|androidos)/, l);
 });

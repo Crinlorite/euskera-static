@@ -12,7 +12,7 @@ export const TOPE_DIARIO = 50;
 
 const SITIO = 'https://euskera.crintech.pro';
 // El enlace de confirmar va por otra dirección de esta misma web: la app de Android
-// se queda con los de euskera.crintech.pro, y las novedades son solo de la web.
+// se queda con los de euskera.crintech.pro, y así se confirma siempre en el navegador.
 const SITIO_CONFIRMA = 'https://auzolan.crintech.pro';
 const REMITE = 'Kaixo <kaixo@avisos.crintech.pro>';
 const RESPONDE = 'kaixo@crintech.pro';
