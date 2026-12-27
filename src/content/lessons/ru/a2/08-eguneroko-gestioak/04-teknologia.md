@@ -116,7 +116,7 @@ exercises:
 | Пользователь | *erabiltzailea* |
 | Пароль | *pasahitza* |
 | Приложение | *aplikazioa* |
-| Веб-сайт | *web-orria* / *webgunea* |
+| Веб-сайт | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Какой пароль от Wi-Fi?
 >

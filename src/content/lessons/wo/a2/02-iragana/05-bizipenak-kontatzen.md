@@ -121,7 +121,7 @@ Ngir toftaliku li am:
 | Ci topp | *Ondoren* |
 | Gannaaw loolu | *Gero* |
 | Ci gannaaw | *Ondoren* |
-| Bu yàgg | *Geroago / Beranduago* |
+| Bu yàgg | *Beranduago* |
 | Ci diggante bi | *Bitartean* |
 | Ca saa sa | *Bat-batean* |
 | Booba | *Orduan* |

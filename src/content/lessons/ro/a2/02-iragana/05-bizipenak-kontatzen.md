@@ -121,7 +121,7 @@ Pentru a înlănțui ceea ce s-a întâmplat:
 | În continuare | *Ondoren* |
 | Apoi | *Gero* |
 | După aceea | *Ondoren* |
-| Mai târziu | *Geroago / Beranduago* |
+| Mai târziu | *Beranduago* |
 | Între timp | *Bitartean* |
 | Deodată | *Bat-batean* |
 | Atunci | *Orduan* |

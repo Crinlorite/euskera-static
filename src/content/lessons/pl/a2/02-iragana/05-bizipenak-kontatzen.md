@@ -121,7 +121,7 @@ Aby połączyć to, co się wydarzyło:
 | Następnie | *Ondoren* |
 | Potem | *Gero* |
 | Później | *Ondoren* |
-| Jeszcze później | *Geroago / Beranduago* |
+| Jeszcze później | *Beranduago* |
 | W międzyczasie | *Bitartean* |
 | Nagle | *Bat-batean* |
 | Wtedy | *Orduan* |

@@ -121,7 +121,7 @@ Per encadenar el que va succeir:
 | A continuació | *Ondoren* |
 | Després | *Gero* |
 | Després / més endavant | *Ondoren* |
-| Més tard | *Geroago / Beranduago* |
+| Més tard | *Beranduago* |
 | Mentrestant | *Bitartean* |
 | De sobte | *Bat-batean* |
 | Aleshores | *Orduan* |

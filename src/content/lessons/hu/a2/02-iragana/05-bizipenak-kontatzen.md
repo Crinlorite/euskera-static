@@ -121,7 +121,7 @@ Hogy összefűzd, mi történt:
 | Ezután | *Ondoren* |
 | Aztán | *Gero* |
 | Utána | *Ondoren* |
-| Később | *Geroago / Beranduago* |
+| Később | *Beranduago* |
 | Közben | *Bitartean* |
 | Hirtelen | *Bat-batean* |
 | Akkor | *Orduan* |

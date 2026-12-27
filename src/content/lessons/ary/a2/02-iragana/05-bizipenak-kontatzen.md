@@ -121,7 +121,7 @@ exercises:
 | من بعد هادشي | *Ondoren* |
 | من بعد | *Gero* |
 | من بعد (مورا) | *Ondoren* |
-| من بعد شوية | *Geroago / Beranduago* |
+| من بعد شوية | *Beranduago* |
 | فنفس الوقت | *Bitartean* |
 | فجأة | *Bat-batean* |
 | ديك الساعة | *Orduan* |

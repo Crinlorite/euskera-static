@@ -121,7 +121,7 @@ Entà encadenar çò que succedic:
 | A continuacion | *Ondoren* |
 | Dempús | *Gero* |
 | Après | *Ondoren* |
-| Mès tard | *Geroago / Beranduago* |
+| Mès tard | *Beranduago* |
 | Mentretant | *Bitartean* |
 | De còp | *Bat-batean* |
 | Alavetz | *Orduan* |

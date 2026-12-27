@@ -121,7 +121,7 @@ Para conectar o que aconteceu:
 | Em seguida | *Ondoren* |
 | Depois | *Gero* |
 | Logo depois | *Ondoren* |
-| Mais tarde | *Geroago / Beranduago* |
+| Mais tarde | *Beranduago* |
 | Enquanto isso | *Bitartean* |
 | De repente | *Bat-batean* |
 | Então | *Orduan* |

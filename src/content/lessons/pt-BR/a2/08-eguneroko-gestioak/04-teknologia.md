@@ -116,7 +116,7 @@ Do papel ao pixel: a lição de **tecnologia cotidiana**. Vocabulário que você
 | O usuário | *erabiltzailea* |
 | A senha | *pasahitza* |
 | O aplicativo | *aplikazioa* |
-| O site | *web-orria* / *webgunea* |
+| O site | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Qual é a senha do wi-fi?
 >

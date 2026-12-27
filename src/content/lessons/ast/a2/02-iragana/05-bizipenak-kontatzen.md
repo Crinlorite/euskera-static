@@ -121,7 +121,7 @@ Pa encadenar lo que pasó:
 | De siguío | *Ondoren* |
 | Dempués | *Gero* |
 | Más tarde | *Ondoren* |
-| Más sero | *Geroago / Beranduago* |
+| Más sero | *Beranduago* |
 | Mentanto | *Bitartean* |
 | De sópitu | *Bat-batean* |
 | Entós | *Orduan* |

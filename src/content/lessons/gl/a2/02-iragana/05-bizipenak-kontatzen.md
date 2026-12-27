@@ -121,7 +121,7 @@ Para encadear o que sucedeu:
 | A continuación | *Ondoren* |
 | Logo | *Gero* |
 | Despois | *Ondoren* |
-| Máis tarde | *Geroago / Beranduago* |
+| Máis tarde | *Beranduago* |
 | Mentres tanto | *Bitartean* |
 | De súpeto | *Bat-batean* |
 | Entón | *Orduan* |

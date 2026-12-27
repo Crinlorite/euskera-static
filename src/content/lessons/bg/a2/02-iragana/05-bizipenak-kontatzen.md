@@ -121,7 +121,7 @@ exercises:
 | След това | *Ondoren* |
 | После | *Gero* |
 | По-нататък | *Ondoren* |
-| По-късно | *Geroago / Beranduago* |
+| По-късно | *Beranduago* |
 | Междувременно | *Bitartean* |
 | Изведнъж | *Bat-batean* |
 | Тогава | *Orduan* |

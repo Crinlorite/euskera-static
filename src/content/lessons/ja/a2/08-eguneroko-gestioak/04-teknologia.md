@@ -116,7 +116,7 @@ exercises:
 | ユーザー | *erabiltzailea* |
 | パスワード | *pasahitza* |
 | アプリ | *aplikazioa* |
-| ウェブサイト | *web-orria* / *webgunea* |
+| ウェブサイト | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Wi-Fiのパスワードは何ですか？
 >

@@ -116,7 +116,7 @@ From paper to pixel: the lesson on **everyday technology**. Vocabulary you use a
 | The user | *erabiltzailea* |
 | The password | *pasahitza* |
 | The app | *aplikazioa* |
-| The website | *web-orria* / *webgunea* |
+| The website | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — What's the Wi-Fi password?
 >

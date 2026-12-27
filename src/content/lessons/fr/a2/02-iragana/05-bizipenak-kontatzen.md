@@ -121,7 +121,7 @@ Pour enchaîner ce qui s'est passé :
 | Ensuite | *Ondoren* |
 | Puis | *Gero* |
 | Après | *Ondoren* |
-| Plus tard | *Geroago / Beranduago* |
+| Plus tard | *Beranduago* |
 | Pendant ce temps | *Bitartean* |
 | Soudain | *Bat-batean* |
 | Alors | *Orduan* |

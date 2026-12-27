@@ -121,7 +121,7 @@ To link what happened:
 | Next | *Ondoren* |
 | Then | *Gero* |
 | Afterwards | *Ondoren* |
-| Later | *Geroago / Beranduago* |
+| Later | *Beranduago* |
 | Meanwhile | *Bitartean* |
 | Suddenly | *Bat-batean* |
 | Then | *Orduan* |

@@ -121,7 +121,7 @@ exercises:
 | بعد ذلك | *Ondoren* |
 | ثم | *Gero* |
 | بعدها | *Ondoren* |
-| لاحقًا | *Geroago / Beranduago* |
+| لاحقًا | *Beranduago* |
 | في هذه الأثناء | *Bitartean* |
 | فجأة | *Bat-batean* |
 | حينها / عندئذ | *Orduan* |

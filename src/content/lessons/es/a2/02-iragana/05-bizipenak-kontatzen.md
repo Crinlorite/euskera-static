@@ -92,7 +92,7 @@ Para encadenar lo que sucedió:
 | A continuación | *Ondoren* |
 | Luego | *Gero* |
 | Después | *Ondoren* |
-| Más tarde | *Geroago / Beranduago* |
+| Más tarde | *Beranduago* |
 | Mientras tanto | *Bitartean* |
 | De repente | *Bat-batean* |
 | Entonces | *Orduan* |

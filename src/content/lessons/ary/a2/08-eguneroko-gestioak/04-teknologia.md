@@ -116,7 +116,7 @@ exercises:
 | المستخدم | *erabiltzailea* |
 | كلمة السر | *pasahitza* |
 | التطبيق | *aplikazioa* |
-| السيت ويب | *web-orria* / *webgunea* |
+| السيت ويب | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — شنو هو كود الويفي؟
 >

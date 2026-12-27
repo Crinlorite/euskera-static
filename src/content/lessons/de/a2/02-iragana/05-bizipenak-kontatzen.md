@@ -121,7 +121,7 @@ Um zu verketten, was passiert ist:
 | Danach / anschließend | *Ondoren* |
 | Dann | *Gero* |
 | Später | *Ondoren* |
-| Noch später | *Geroago / Beranduago* |
+| Noch später | *Beranduago* |
 | Währenddessen | *Bitartean* |
 | Plötzlich | *Bat-batean* |
 | Da / dann | *Orduan* |

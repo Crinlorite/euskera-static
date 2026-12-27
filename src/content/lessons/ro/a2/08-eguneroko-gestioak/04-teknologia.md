@@ -116,7 +116,7 @@ De la hârtie la pixel: lecția de **tehnologie cotidiană**. Vocabular pe care 
 | Utilizatorul | *erabiltzailea* |
 | Parola | *pasahitza* |
 | Aplicația | *aplikazioa* |
-| Pagina web | *web-orria* / *webgunea* |
+| Site-ul web | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Care este parola de la Wi-Fi?
 >

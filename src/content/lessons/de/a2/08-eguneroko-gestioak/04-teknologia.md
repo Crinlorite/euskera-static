@@ -116,7 +116,7 @@ Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du
 | Der Benutzer | *erabiltzailea* |
 | Das Passwort | *pasahitza* |
 | Die App | *aplikazioa* |
-| Die Webseite | *web-orria* / *webgunea* |
+| Die Website | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Wie lautet das WLAN-Passwort?
 >

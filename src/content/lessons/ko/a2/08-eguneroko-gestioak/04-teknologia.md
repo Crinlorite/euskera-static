@@ -116,7 +116,7 @@ exercises:
 | 사용자 | *erabiltzailea* |
 | 비밀번호 | *pasahitza* |
 | 애플리케이션 / 앱 | *aplikazioa* |
-| 웹사이트 | *web-orria* / *webgunea* |
+| 웹사이트 | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — 와이파이 비밀번호가 뭐예요?
 >

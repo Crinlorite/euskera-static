@@ -121,7 +121,7 @@ Pa encadenar lo que succedió:
 | A continuación | *Ondoren* |
 | Dimpués | *Gero* |
 | Mas tardi | *Ondoren* |
-| Mas tardi | *Geroago / Beranduago* |
+| Mas tardi | *Beranduago* |
 | Entremistanto | *Bitartean* |
 | De sopetón | *Bat-batean* |
 | Alavez | *Orduan* |

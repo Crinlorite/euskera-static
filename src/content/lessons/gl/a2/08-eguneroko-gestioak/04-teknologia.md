@@ -116,7 +116,7 @@ Do papel ao píxel: a lección de **tecnoloxía cotiá**. Vocabulario que usas c
 | O usuario | *erabiltzailea* |
 | O contrasinal | *pasahitza* |
 | A aplicación | *aplikazioa* |
-| A páxina web | *web-orria* / *webgunea* |
+| O sitio web | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Cal é o contrasinal do wifi?
 >
