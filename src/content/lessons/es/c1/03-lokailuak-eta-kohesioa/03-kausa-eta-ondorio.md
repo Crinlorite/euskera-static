@@ -109,7 +109,7 @@ Atención: **no acumules** *beraz* y *hortaz* en la misma frase.
 
 Justificativo: añade el porqué de lo recién afirmado.
 
-> *Garraio publikoan inbertitzea ezinbestekoa da. **Izan ere**, hiri-trafikoa eta kutsadura jaisteko bide bakarrenetakoa da.*
+> *Garraio publikoan inbertitzea ezinbestekoa da. **Izan ere**, hiri-trafikoa eta kutsadura jaisteko modurik onenetako bat da.*
 
 No es lo mismo que *beraz*: *izan ere* mira hacia atrás (explica), *beraz* mira hacia delante (deriva consecuencia).
 

@@ -101,7 +101,7 @@ Una mediación bien estructurada suele tener tres bloques:
 
 - *Testu honetan, autoreak X gaiari buruz hitz egiten du.*
 - *Albiste hau / iragarki hau / artikulu hau …(r)i buruzkoa da.*
-- *Atzo entzun nuen irrati saio batean…*
+- *Atzo entzun nuen irratsaio batean…*
 
 ### 2. Cuerpo: ideas principales reformuladas
 

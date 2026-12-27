@@ -122,7 +122,7 @@ Muchas se preguntan literalmente:
 ### 4. Falsos amigos del castellano
 
 - *prestatu* ≠ "prestar" (significa "preparar"; prestar = *utzi, mailegatu*).
-- *akabatu* ≠ "acabar" en sentido neutro (en euskera es "matar" o "morir" — sobre todo animales —; acabar = *amaitu, bukatu*).
+- *akabatu* es sobre todo "matar" o "morir" (animales). También se usa con el sentido de "acabar", pero la opción neutra es *amaitu* o *bukatu*.
 - *editorea* ≠ "editorial" (es "editor"; editorial = *argitaletxea*).
 - *komeriak* ≠ "comedias" (significa "apuros, líos": *komeriak ibili genituen*).
 - *gaitza* ≠ solo "enfermedad/mal": como adjetivo significa "difícil, enorme" (*lan gaitza*).

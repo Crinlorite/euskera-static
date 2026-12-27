@@ -118,7 +118,7 @@ Para la condición negativa o alternativa:
 
 - *Bestela* (de lo contrario) — abre la frase principal alternativa.
    > *Eros ezazu sarrera lehenbailehen; **bestela**, agortuko dira.*
-- Participio + *ezean* (si no…) — más cuidado, escrito. No va nunca solo: necesita el participio delante.
+- Participio + *ezean* (si no…) — más cuidado, escrito. No va nunca solo: va detrás de un participio o de una palabra con *-ik* (*hoberik ezean*, a falta de algo mejor).
    > *Garaiz **iritsi ezean**, ez sartu.* — Si no llegas a tiempo, no entres.
 - *Ez ba-* — "si no…":
    > *Hori egia ez bada, zer esan nahi du?*

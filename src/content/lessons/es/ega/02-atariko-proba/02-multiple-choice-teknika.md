@@ -100,7 +100,7 @@ Cuando dudas entre dos opciones, no las compares directamente: descarta primero 
 
 ## Trampas frecuentes
 
-1. **Falsos amigos del castellano.** *Prestatu* no es "prestar" sino "preparar"; *akabatu* no es "acabar" neutro sino "matar / morir (animales)"; *editorea* no es "editorial" sino "editor".
+1. **Falsos amigos del castellano.** *Prestatu* no es "prestar" sino "preparar"; *akabatu* es sobre todo "matar / morir (animales)", y para "acabar" lo neutro es *amaitu* o *bukatu*; *editorea* no es "editorial" sino "editor".
 2. **Ergatibo singular vs plural.** El ergativo singular *-ak* tiene la misma forma que el absolutivo plural *-ak*; el ergativo plural es *-ek*. Mira la concordancia del verbo.
 3. **Aspekto burutua vs burutugabea.** *Egin dut* (pasado reciente) vs *egiten dut* (habitual): basta una marca temporal en el enunciado.
 4. **Perpaus erlatiboa.** *Datorren astea* / *etorriko den astea* / *etortzen den astea* — cada forma marca un aspecto distinto.

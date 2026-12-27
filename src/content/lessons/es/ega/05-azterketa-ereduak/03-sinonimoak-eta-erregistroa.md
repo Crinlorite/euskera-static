@@ -184,7 +184,7 @@ En la atariko, dos opciones del cloze pueden ser sinónimos casi exactos pero so
 Volviendo a los más perniciosos:
 
 - *prestatu* (preparar) ≠ "prestar" (= *utzi, mailegatu*).
-- *akabatu* (matar / morir, sobre todo animales) ≠ "acabar" neutro (= *amaitu, bukatu*).
+- *akabatu* es sobre todo matar / morir (animales); para "acabar", lo neutro es *amaitu* o *bukatu*.
 - *editorea* (editor persona) ≠ "editorial" empresa (= *argitaletxea*).
 - *ofizioa* (profesión, oficio) ≠ "oficio" administrativo.
 - *komeriak* (apuros, líos) ≠ "comedias".

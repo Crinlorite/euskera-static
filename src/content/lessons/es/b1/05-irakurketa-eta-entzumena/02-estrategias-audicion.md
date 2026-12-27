@@ -50,7 +50,7 @@ exercises:
       - { eu: entzumena, es: comprensión oral }
       - { eu: hizlaria, es: hablante }
       - { eu: elkarrizketa, es: conversación }
-      - { eu: irrati saioa, es: programa de radio }
+      - { eu: irratsaioa, es: programa de radio }
       - { eu: albistegia, es: noticiario }
       - { eu: oharrak hartu, es: tomar notas }
       - { eu: ahotsa, es: voz }
