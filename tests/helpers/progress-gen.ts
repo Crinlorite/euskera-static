@@ -26,6 +26,8 @@ export interface GenOptions {
    *   así ninguna fusión mezcla tripleta definida con indefinida.
    */
   triplet?: 'random' | 'byId';
+  /** `activity`: a veces falta, como en lo guardado antes de la fase 3 ('random'), o siempre está. */
+  activity?: 'random' | 'always';
 }
 
 const ISO = [1, 2, 3, 4, 5, 6].map((d) => `2026-03-0${d}T10:00:00.000Z`);
@@ -86,9 +88,18 @@ export function makeGen(seed: number) {
     for (let i = 0; i < 5; i++) if (chance(0.5)) p.achievements![`a${i}`] = { unlockedAt: pick(ISO) };
     if (opts.newFields) {
       if (chance(0.3)) p.preferences.weeklyGoalDays = int(1, 7);
-      if (chance(0.6)) {
+      if (chance(0.6) || opts.activity === 'always') {
         p.activity = {};
-        for (const d of DAYS) if (chance(0.5)) p.activity[d] = int(1, 20);
+        let run = 0, current = 0, best = 0, last = '';
+        for (const d of DAYS) {
+          if (!chance(0.5)) { run = 0; continue; }
+          p.activity[d] = int(1, 20);
+          current = ++run; // racha que acaba en el último día estudiado
+          best = Math.max(best, run);
+          last = d;
+        }
+        // Como lo escribe la web: cada día con actividad es un día de racha, y al revés.
+        p.streak = { current, longest: best + int(0, 5), lastStudiedDate: last };
       }
     }
     return p;

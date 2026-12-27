@@ -67,6 +67,26 @@ test('la racha actual es la del lado que estudió más recientemente', () => {
   assert.equal(out.streak.lastStudiedDate, '2026-05-02');
 });
 
+test('días seguidos repartidos entre dos dispositivos: la racha los cuenta todos', () => {
+  const racha = (current: number, longest: number, lastStudiedDate: string) => ({ current, longest, lastStudiedDate });
+  const une = (a: ProgressV1, b: ProgressV1, esperada: object, caso: string) => {
+    assert.deepEqual(mergeProgress(a, b).streak, esperada, caso);
+    assert.deepEqual(mergeProgress(b, a).streak, esperada, `${caso}, al revés`);
+  };
+  const movil = p({ streak: racha(2, 2, '2026-05-05'), activity: { '2026-05-04': 3, '2026-05-05': 1 } });
+  une(movil, p({ streak: racha(1, 1, '2026-05-06'), activity: { '2026-05-06': 2 } }),
+    racha(3, 3, '2026-05-06'), 'lunes y martes + miércoles');
+  une(p({ streak: racha(1, 2, '2026-05-07'), activity: { '2026-05-04': 1, '2026-05-05': 1, '2026-05-07': 1 } }),
+    p({ streak: racha(2, 2, '2026-05-07'), activity: { '2026-05-06': 1, '2026-05-07': 1 } }),
+    racha(4, 4, '2026-05-07'), 'los dos han estudiado hoy');
+  une(movil, p({ streak: racha(1, 1, '2026-05-08'), activity: { '2026-05-06': 2, '2026-05-08': 1 } }),
+    racha(1, 3, '2026-05-08'), 'racha ya cortada: cuenta para el récord');
+  une(movil, p({ streak: racha(1, 1, '2026-05-07'), activity: { '2026-05-07': 2 } }),
+    racha(1, 2, '2026-05-07'), 'con un día en medio sin estudiar no se une');
+  une(p({ streak: racha(30, 40, '2026-05-05') }), p({ streak: racha(1, 1, '2026-05-06'), activity: { '2026-05-06': 2 } }),
+    racha(31, 40, '2026-05-06'), 'racha de antes de que se guardara la actividad');
+});
+
 test('los logros se unen y conservan el desbloqueo más antiguo', () => {
   const local = p({ achievements: { a1: { unlockedAt: '2026-05-01T00:00:00.000Z' } } });
   const remote = p({ achievements: { a1: { unlockedAt: '2026-02-01T00:00:00.000Z' }, a2: { unlockedAt: '2026-03-01T00:00:00.000Z' } } });
@@ -294,10 +314,10 @@ test('propiedad: nunca crea claves con valor undefined', () => {
   }
 });
 
-test('propiedad: asociativa si ningún ejercicio mezcla tripleta definida e indefinida', () => {
+test('propiedad: asociativa si ningún ejercicio mezcla tripleta definida e indefinida y la racha está en activity', () => {
   const g = makeGen(6);
   for (let i = 0; i < PAIRS; i++) {
-    const [a, b, c] = [1, 2, 3].map(() => g.progress({ newFields: true, triplet: 'byId' }));
+    const [a, b, c] = [1, 2, 3].map(() => g.progress({ newFields: true, triplet: 'byId', activity: 'always' }));
     assert.deepEqual(
       mergeProgress(mergeProgress(a, b), c),
       mergeProgress(a, mergeProgress(b, c)),
