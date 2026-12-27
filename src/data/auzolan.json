@@ -206,7 +206,7 @@
     "caducado": "Este link não vale mais. Inscreva-se de novo e enviaremos outro.",
     "malCorreo": "Confira o e-mail: parece que falta alguma coisa.",
     "error": "Não deu certo. Tente de novo daqui a pouco.",
-    "privacidad": "<strong>Novidades por e-mail (opcional).</strong> Se você se inscrever em {A}Auzolan{/A} (no site ou no aplicativo Android), usamos seu e-mail, com seu consentimento, apenas para enviar as novidades do Kaixo, que às vezes contarão como apoiar o projeto. Você só entra na lista depois de confirmar pelo seu e-mail. A lista é guardada pela {R}Resend{/R} por nossa conta, nos Estados Unidos, conforme seu {D}contrato de proteção de dados{/D}: seu e-mail, o idioma escolhido, a data e a versão do texto que você aceitou. A mensagem de confirmação fica 30 dias nos registros dela. Você pode cancelar em qualquer envio; nesse caso, seu e-mail é mantido apenas para não escrevermos de novo. Se você pedir, nós o apagamos por completo. O formulário usa a mesma verificação antirrobôs dos tickets. É preciso ter pelo menos 14 anos."
+    "privacidad": "<strong>Novidades por e-mail (opcional).</strong> Se você se inscrever em {A}Auzolan{/A} (no site ou no aplicativo Android), usamos seu e-mail, com seu consentimento, apenas para enviar as novidades do Kaixo, que às vezes contarão como apoiar o projeto. Você só entra na lista depois de confirmar pelo seu e-mail. A lista é guardada pela {R}Resend{/R} em nosso nome, nos Estados Unidos, conforme seu {D}contrato de proteção de dados{/D}: seu e-mail, o idioma escolhido, a data e a versão do texto que você aceitou. A mensagem de confirmação fica 30 dias nos registros dela. Você pode cancelar em qualquer envio; nesse caso, seu e-mail é mantido apenas para não escrevermos de novo. Se você pedir, nós o apagamos por completo. O formulário usa a mesma verificação antirrobôs dos tickets. É preciso ter pelo menos 14 anos."
   },
   "de": {
     "lead": "Auf Baskisch heißt auzolan die Arbeit, die ein ganzes Dorf gemeinsam erledigt. So wächst auch Kaixo.",
@@ -244,7 +244,7 @@
     "caducado": "Questo link non è più valido. Iscriviti di nuovo e te ne invieremo un altro.",
     "malCorreo": "Controlla l'email: sembra che manchi qualcosa.",
     "error": "Non ha funzionato. Riprova tra un po'.",
-    "privacidad": "<strong>Novità via email (facoltativo).</strong> Se ti iscrivi su {A}Auzolan{/A} (sul sito web o nell'app Android), usiamo la tua email, con il tuo consenso, solo per inviarti le novità di Kaixo, che qualche volta racconteranno come sostenere il progetto. Non entri nella lista finché non confermi dalla tua email. La lista è conservata da {R}Resend{/R} per nostro conto, negli Stati Uniti, secondo il suo {D}accordo sul trattamento dei dati{/D}: la tua email, la lingua scelta, la data e la versione del testo che hai accettato. Il messaggio di conferma resta 30 giorni nei suoi registri. Puoi cancellarti da qualsiasi invio; in quel caso, la tua email viene conservata solo per non scriverti più. Se ce lo chiedi, la cancelliamo del tutto. Il modulo usa la stessa verifica antirobot dei ticket. Bisogna avere almeno 14 anni."
+    "privacidad": "<strong>Novità via email (facoltativo).</strong> Se ti iscrivi su {A}Auzolan{/A} (sul sito web o nell'app Android), usiamo la tua email, con il tuo consenso, solo per inviarti le novità di Kaixo, che qualche volta racconteranno come sostenere il progetto. Non entri nella lista finché non confermi dalla tua email. La lista è conservata da {R}Resend{/R} per nostro conto, negli Stati Uniti, secondo il suo {D}accordo sul trattamento dei dati{/D}: la tua email, la lingua scelta, la data e la versione del testo che hai accettato. Il messaggio di conferma resta 30 giorni nei suoi registri. Puoi annullare l'iscrizione da qualsiasi email; in quel caso, la tua email viene conservata solo per non scriverti più. Se ce lo chiedi, la cancelliamo del tutto. Il modulo usa la stessa verifica antirobot dei ticket. Bisogna avere almeno 14 anni."
   },
   "ru": {
     "lead": "По-баскски auzolan — это работа, которую вся деревня делает сообща. Так растёт и Kaixo.",
@@ -293,7 +293,7 @@
     "idioma": "邮件语言",
     "acepto": "我已年满 14 岁，并希望通过电子邮件接收 Kaixo 的最新消息。",
     "boton": "订阅",
-    "nota": "订阅完全自愿，不订阅课程也一样。确认之后您才会进入名单，并可在任何一封邮件中退订。",
+    "nota": "订阅完全自愿：即使不订阅，课程内容也完全相同。确认之后您才会进入名单，并可在任何一封邮件中退订。",
     "revisa": "请查看您的邮箱：我们已发送确认链接，两天内有效。如果没有看到，请查看垃圾邮件。",
     "confirma": "只差一步：请确认您希望接收 Kaixo 的最新消息。",
     "botonConfirma": "确认",

@@ -206,7 +206,7 @@ export const AVISO_PRIVACIDAD = {
   'zh-Hans': '<strong>你设备上的应用商店，或该应用的网站</strong>：仅当你点击“更多来自 Crintech 的应用”中的卡片时。Kaixo 不会记录这次点击，也不会在链接中添加任何标识符。',
   ar: '<strong>متجر التطبيقات على جهازك، أو موقع التطبيق</strong>، فقط إذا ضغطت على إحدى بطاقات «تطبيقات أخرى من Crintech». لا يسجّل Kaixo هذه الضغطة ولا يضيف أي معرّف إلى الرابط.',
   fr: '<strong>La boutique d’applications de votre appareil, ou le site de l’app</strong>, uniquement si vous touchez l’une des cartes « D’autres apps de Crintech ». Kaixo n’enregistre pas ce geste et n’ajoute aucun identifiant au lien.',
-  de: '<strong>Der App-Shop deines Geräts oder die Website der App</strong>, nur wenn du auf eine der Karten „Weitere Apps von Crintech“ tippst. Kaixo zeichnet dieses Antippen nicht auf und fügt dem Link keine Kennung hinzu.',
+  de: '<strong>Der App-Store deines Geräts oder die Website der App</strong>, nur wenn du auf eine der Karten „Weitere Apps von Crintech“ tippst. Kaixo zeichnet dieses Antippen nicht auf und fügt dem Link keine Kennung hinzu.',
   it: '<strong>Il negozio di app del tuo dispositivo, o il sito dell’app</strong>, solo se tocchi una delle schede «Altre app di Crintech». Kaixo non registra quel tocco né aggiunge alcun identificatore al link.',
   'pt-BR': '<strong>A loja de aplicativos do seu dispositivo, ou o site do app</strong>, somente se você tocar em um dos cartões “Mais apps da Crintech”. O Kaixo não registra esse toque nem adiciona nenhum identificador ao link.',
   ru: '<strong>Магазин приложений вашего устройства или сайт приложения</strong> — только если вы нажмёте одну из карточек «Другие приложения от Crintech». Kaixo не записывает это нажатие и не добавляет в ссылку никаких идентификаторов.',

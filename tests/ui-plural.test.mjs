@@ -50,3 +50,10 @@ test('tp: sin variante sustituye {0} y {1} como tf', () => {
   assert.equal(tp('es', 'lesson.summary.correct', 1, 1), tf('es', 'lesson.summary.correct', 1, 1));
   assert.equal(tp('es', 'lesson.summary.correct', 1, 1).includes('{'), false);
 });
+
+test('tp: ruso, rumano y polaco cambian la forma según el número', () => {
+  const f = (l, n) => tp(l, 'progress.summary.completed', n);
+  assert.deepEqual([1, 3, 5, 22].map((n) => f('ru', n)), ['урок пройден', 'урока пройдено', 'уроков пройдено', 'урока пройдено']);
+  assert.deepEqual([1, 5, 25].map((n) => f('ro', n)), ['lecție finalizată', 'lecții finalizate', 'de lecții finalizate']);
+  assert.deepEqual([1, 3, 5].map((n) => f('pl', n)), ['ukończona lekcja', 'ukończone lekcje', 'ukończonych lekcji']);
+});
