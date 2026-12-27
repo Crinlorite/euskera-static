@@ -507,7 +507,8 @@ SEED_LISTENINGS = [
 #   noSpanish      — sin tildes/ñ ni palabras-función castellanas
 RE_HABITUAL = r"\w+(?:tzen|ten) (?:dut|naiz|dugu|gara|du|da)\b"
 RE_FUTURO = r"\w+[kg]o (?:naiz|dut|dugu|gara|da|du|zara|duzu)\b"
-RE_INESIVO = r"\w{3,}(?:ean|ian|oan|uan|etan)\b"
+# En JavaScript `\w` no incluye la ñ: sin `\p{L}`, «Iruñean» no contaba como lugar.
+RE_INESIVO = r"[\w\p{L}]{3,}(?:ean|ian|oan|uan|etan)\b"
 
 SEED_WRITINGS = [
     {
@@ -528,7 +529,7 @@ SEED_WRITINGS = [
              "rule": {"kind": "any", "re": [r"\bdut\b", r"\bditut\b"]}},
             {"label": "Al menos dos casos distintos: -rekin, -ra, -n de lugar",
              "rule": {"kind": "any", "min": 2,
-                      "re": [r"\w+rekin\b", r"(?!gara\b|zara\b)\w{3,}ra\b", RE_INESIVO]}},
+                      "re": [r"\w+rekin\b", r"(?!gara\b|zara\b)[\w\p{L}]{3,}ra\b", RE_INESIVO]}},
             {"label": "Todo en euskera (sin castellano)", "rule": {"kind": "noSpanish"}},
         ],
     },
@@ -608,7 +609,7 @@ SEED_WRITINGS = [
                  "egiten du, eguzkia egunero. Igandean etxera itzuliko naiz. Muxu bat!</p>",
         "checks": [
             {"label": "Dónde estás: …-n nago / gaude (Donostian nago)",
-             "rule": {"kind": "any", "re": [r"\w{3,}n (?:nago|gaude)\b"]}},
+             "rule": {"kind": "any", "re": [r"[\w\p{L}]{3,}n (?:nago|gaude)\b"]}},
             {"label": "Lo de cada día en habitual (-tzen/-ten)",
              "rule": {"kind": "any", "re": [RE_HABITUAL]}},
             {"label": "Algo de HOY en perfecto (ikusi dut, jan dugu…)",
