@@ -68,3 +68,41 @@ test('los recursos inmutables siguen sirviéndose desde caché al instante', asy
   assert.notEqual(res, AGOTADO);
   assert.equal(res.cuerpo, 'bundle');
 });
+
+// ---------- El navegador no deja guardar más ----------
+const LECCION = 'https://euskera.crintech.pro/es/a1/kaixo/';
+const sinSitio = () => { throw new DOMException('sin sitio', 'QuotaExceededError'); };
+
+test('sin sitio para guardar: una lección nueva se abre igual, no la portada', async () => {
+  const sw = cargarSW({ red: async () => new Response('leccion'), alGuardar: sinSitio, cacheInicial: { 'pages-euskera-v5': { [PAGINA]: 'home' } } });
+  const res = await sw.pedir(LECCION);
+  assert.equal(await res.text?.(), 'leccion');
+});
+
+test('sin sitio para guardar: gana la versión nueva, no la copia vieja', async () => {
+  const sw = cargarSW({ red: async () => new Response('fresco'), alGuardar: sinSitio, cacheInicial: { 'pages-euskera-v5': { [LECCION]: 'viejo' } } });
+  const res = await sw.pedir(LECCION);
+  assert.equal(await res.text?.(), 'fresco');
+});
+
+test('sin sitio para guardar: los recursos llegan y no queda ningún fallo suelto', async () => {
+  const sueltos = [];
+  const anotar = (e) => sueltos.push(e);
+  process.on('unhandledRejection', anotar);
+  const sw = cargarSW({ red: async () => new Response('bundle'), alGuardar: sinSitio });
+  const res = await sw.pedir('https://euskera.crintech.pro/_astro/app.abc123.js', { destination: 'script', mode: 'no-cors' });
+  assert.equal(await res.text(), 'bundle');
+  await new Promise((r) => setTimeout(r, 20));
+  process.off('unhandledRejection', anotar);
+  assert.deepEqual(sueltos, []);
+});
+
+test('página cortada a media descarga: se sigue sirviendo la copia entera', async () => {
+  const cortada = () => new Response(new ReadableStream({
+    start(c) { c.enqueue(new TextEncoder().encode('medi')); },
+    pull(c) { c.error(new TypeError('red cortada')); },
+  }));
+  const sw = cargarSW({ red: async () => cortada(), alGuardar: (res) => res.arrayBuffer(), cacheInicial: { 'pages-euskera-v5': { [LECCION]: 'copia' } } });
+  const res = await sw.pedir(LECCION);
+  assert.equal(res.cuerpo, 'copia');
+});

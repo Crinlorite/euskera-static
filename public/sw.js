@@ -115,8 +115,11 @@ async function cacheFirst(req, cacheName) {
   try {
     const fresh = await fetch(req);
     if (fresh && fresh.status === 200) {
-      const cache = await caches.open(cacheName);
-      cache.put(req, fresh.clone());
+      // Sin sitio en el dispositivo no se guarda, pero lo que ha llegado se entrega.
+      try {
+        const cache = await caches.open(cacheName);
+        cache.put(req, fresh.clone()).catch(() => {});
+      } catch { /* ídem */ }
     }
     return fresh;
   } catch (err) {
@@ -132,8 +135,14 @@ async function networkFirst(req, cacheName) {
   // aunque llegue tarde y ya hayamos servido la copia guardada.
   const red = fetch(req).then(async (fresh) => {
     if (fresh && fresh.status === 200) {
-      const cache = await caches.open(cacheName);
-      await cache.put(req, fresh.clone());
+      try {
+        const cache = await caches.open(cacheName);
+        await cache.put(req, fresh.clone());
+      } catch {
+        // No cabe: se entrega sin guardar. Si lo que falló fue la descarga (red
+        // cortada a medias), leerla vuelve a fallar y se sirve la copia, como antes.
+        await fresh.clone().arrayBuffer();
+      }
     }
     return fresh;
   });

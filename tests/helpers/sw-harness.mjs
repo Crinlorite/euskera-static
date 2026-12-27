@@ -3,7 +3,8 @@
 // invocarlos como lo haría el navegador.
 import { readFileSync } from 'node:fs';
 
-export function cargarSW({ red, cacheInicial = {} } = {}) {
+// `alGuardar(respuesta)` corre antes de cada escritura: si lanza, la escritura falla.
+export function cargarSW({ red, cacheInicial = {}, alGuardar } = {}) {
   const almacenes = new Map();          // nombre → Map(url → respuesta)
   const puestos = [];                   // registro de lo que se guarda
 
@@ -21,9 +22,10 @@ export function cargarSW({ red, cacheInicial = {} } = {}) {
     if (!almacenes.has(nombre)) almacenes.set(nombre, new Map());
     const m = almacenes.get(nombre);
     return Promise.resolve({
-      put: (req, res) => {
+      put: async (req, res) => {
+        await alGuardar?.(res);
         const url = typeof req === 'string' ? req : req.url;
-        m.set(url, res); puestos.push(url); return Promise.resolve();
+        m.set(url, res); puestos.push(url);
       },
       add: () => Promise.resolve(),
     });
