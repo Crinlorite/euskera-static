@@ -17,3 +17,12 @@ test('todos los idiomas: solo correo como contacto, y la privacidad nombra a Res
     }
   }
 });
+
+test('la fecha de la política de privacidad es la misma en todos los idiomas y no está en el futuro', () => {
+  const cifras = (l) => t(l, 'priv.updated').match(/\d+/g).map(Number);
+  const anio = (c) => c.find((n) => n > 1000);
+  const dia = (l, c) => (/^(zh|ja|ko|hu)/.test(l) ? c.at(-1) : c.find((n) => n < 32));
+  const [y, d] = [anio(cifras('es')), dia('es', cifras('es'))];
+  assert.ok(y <= new Date().getFullYear(), `año ${y}`);
+  for (const l of ACTIVE_LOCALES) assert.deepEqual([anio(cifras(l)), dia(l, cifras(l))], [y, d], `${l}: ${t(l, 'priv.updated')}`);
+});
