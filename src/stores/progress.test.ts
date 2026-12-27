@@ -167,9 +167,9 @@ test('la migración solo se confirma al guardar, incluso al reintentar sin añad
   await import('../lib/native-restore.ts');
   const web = window.KaixoWeb!;
   const hash = await exportHash(prog({ lessons: { a: { status: 'read', exercises: {} } } }));
-  assert.equal((await web.merge('P1.basura')).ok, false);
+  assert.deepEqual(await web.merge('P1.basura'), { ok: false, added: 0, changed: false });
   mem.failWrites = true;
-  assert.deepEqual(await web.merge(hash), { ok: false, added: 0, changed: false });
+  assert.deepEqual(await web.merge(hash), { ok: false, added: 0, changed: false, saved: false });
   assert.equal(disco(), null);
   assert.ok(store.getProgress().lessons.a);
   mem.failWrites = false;

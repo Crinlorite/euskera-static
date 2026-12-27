@@ -65,7 +65,9 @@ if (typeof window !== 'undefined') {
       setProgress(merged);
       // Sin esperar al debounce: si la app se cierra ahora, el progreso recuperado
       // ya está en disco.
-      if (!saveNow()) return { ok: false, added: 0, changed: false };
+      // `saved: false` avisa a las apps de que NO den por hecha la recuperación (un código
+      // ilegible también es ok: false, pero ahí repetir no sirve de nada).
+      if (!saveNow()) return { ok: false, added: 0, changed: false, saved: false };
       // La web antigua en caché también devolvía ok si fallaba la escritura.
       return { ok: true, added, changed, saved: true };
     },
