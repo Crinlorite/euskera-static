@@ -18,7 +18,7 @@ exercises:
       - "Ainara es menos trabajadora que Olatz"
       - "Ainara trabaja con Olatz"
     answer: 1
-    explanation: '*X bezain Y* = X tan Y como (referente). Es el comparativo de igualdad.'
+    explanation: '*X bezain Y* = tan Y como X (*X* es la referencia). Es el comparativo de igualdad.'
   - id: ex-b1-kn-02-mc2
     type: multiple-choice
     prompt: '¿Cómo se forma el superlativo "el más alto"?'

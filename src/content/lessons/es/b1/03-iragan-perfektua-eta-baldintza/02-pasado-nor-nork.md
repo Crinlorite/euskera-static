@@ -42,7 +42,7 @@ exercises:
     explanation: '*Zenuen* = pasado NOR-NORK, "tú lo". Con objeto plural sería *zenituen*.'
   - id: ex-b1-ir-02-fb2
     type: fill-in-blank
-    prompt: 'Forma habitual de "comer todos los días" en pasado: "Egunero ___ genuen."'
+    prompt: 'Forma habitual de "comer (jan) todos los días" en pasado: "Egunero ___ genuen."'
     answers: [jaten]
     explanation: '*Jaten genuen* (lo comíamos cada día). Aspecto habitual: -ten + auxiliar pasado.'
   - id: ex-b1-ir-02-fc

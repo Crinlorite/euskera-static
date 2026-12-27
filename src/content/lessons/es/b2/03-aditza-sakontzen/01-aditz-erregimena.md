@@ -11,7 +11,7 @@ covers: [b2-aditz-erregimena, b2-indicative-review]
 exercises:
   - id: ex-b2-adi1-mc1
     type: multiple-choice
-    prompt: '¿Qué auxiliar necesita el verbo "gertatu" (ocurrir)?'
+    prompt: '"Zer gertatu ___?" (¿Qué ha pasado?). ¿Qué auxiliar va?'
     options: ['NOR (DA)', 'NOR-NORK (DU)', 'NOR-NORI (ZAIO)', 'Cualquiera']
     answer: 0
     explanation: '*Gertatu* es intransitivo: *Zer gertatu da?* (¿Qué ha pasado?) — usa el auxiliar NOR/DA.'
@@ -30,7 +30,7 @@ exercises:
     type: fill-in-blank
     prompt: '"Le he traído pan a Olatz" — Olatzi ogia ekarri ______.'
     answers: [diot, DIOT]
-    explanation: 'Hay un dativo (*Olatzi*), por tanto es NOR-NORI-NORK: *diot* (yo le ___ a él/ella).'
+    explanation: 'Hay un dativo (*Olatzi*), por tanto es NOR-NORI-NORK: *diot* (yo se lo a él/ella).'
   - id: ex-b2-adi1-fc
     type: flashcards
     cards:
@@ -123,7 +123,7 @@ Algunos verbos pueden ser NOR **o** NOR-NORK según el sentido. Es uno de los pu
 | NOR-NORI | olvidársele | *Ahaztu **zait**.* (Se me ha olvidado) |
 | NOR-NORK | olvidar (act.) | *Ahaztu **dut**.* (Lo he olvidado) |
 
-> *Ahaztu zait* es **involuntario** ("se me olvida"); *Ahaztu dut*, **voluntario** ("lo he olvidado conscientemente").
+> *Ahaztu zait* ("se me ha olvidado") pone el acento en que ha sido sin querer; *ahaztu dut* ("lo he olvidado") también es correcto y no significa hacerlo a propósito.
 
 ## Verbos que parecen iguales y no lo son
 

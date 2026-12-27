@@ -143,8 +143,8 @@ Se usa para situaciones informales: contar algo a un amigo, agradecer, invitar, 
 
 - *Aspaldi ez dugula elkarren berririk! …*
 - *Gutun hau idazten dizut zera kontatzeko: …*
-- *Ez dakit zergatik, baina hilabete honetan ez dut zugaz harremanetan jartzeko adorerik izan, …*
-- *Zer moduz? Aspaldikoa naiz!*
+- *Ez dakit zergatik, baina hilabete honetan ez dut zurekin harremanetan jartzeko adorerik izan, …*
+- *Aspaldiko! Zer moduz?*
 
 ### Tono y léxico
 
@@ -198,7 +198,7 @@ Bilbo, 2026ko maiatzak 8.
 
 Maite!
 
-Aspaldi ez dugula elkarren berririk eta gaur
+Aspaldi ez dugu elkarren berririk, eta gaur
 gauean hartu dut, azkenean, idazteko gogoa.
 …
 

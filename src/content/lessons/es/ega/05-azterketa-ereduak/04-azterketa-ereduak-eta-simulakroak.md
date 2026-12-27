@@ -135,7 +135,7 @@ Marca la opción correcta:
 ```
 [Lugar, fecha]
 
-Alkate jauna / Alkate andrea agurgarria,
+Alkate jauna / Alkate andre agurgarria,
 
 [Apertura, 1-2 frases]
 - Quién soy y por qué escribo

@@ -12,7 +12,7 @@ exercises:
   - id: ex-b2-iri4-mc1
     type: multiple-choice
     prompt: '¿Cuál es la forma mugagabe (indeterminada) de "lagun" en ergativo?'
-    options: ['lagunek', 'lagunak', 'lagunak (indeterminado)', 'zenbat lagunek']
+    options: ['lagunek', 'lagunak', 'lagunei', 'laguna']
     answer: 0
     explanation: 'En mugagabea, *lagun* en ergativo es *lagunek* (igual al plural definido); aparece tras numerales/cuantificadores indeterminados (*zenbat lagunek, hainbat lagunek, edozein lagunek*).'
   - id: ex-b2-iri4-mc2
@@ -75,7 +75,7 @@ Hay una lista cerrada de contextos:
 | *zenbait* | *Zenbait toki**tan*** — En algunos lugares (inesivo mug.) |
 | *edozein* | *Edozein toki**tara*** — A cualquier sitio (allativo mug.) |
 | *hiru, lau, bost...* | *Bost lagun**ekin*** — Con cinco amigos (sociativo mug.) |
-| *asko, gutxi, batzuk* | *Asko**rentzat*** — Para muchos (destinativo mug.) |
+| *asko, gutxi* | *Asko**rentzat*** — Para muchos (destinativo mug.) |
 
 > Después de un numeral o cuantificador del tipo arriba, el sustantivo va en mugagabea — sin artículo.
 
@@ -126,7 +126,7 @@ Las postposiciones se cuelgan del genitivo (*-(r)en*). En B2 hay seis o siete qu
 
 ### 3. **-en bidez / -en bitartez** (por medio de)
 
-> *Posta elektronikoaren bidez bidaliko dizut.* — Te lo enviaré por correo.
+> *Posta elektronikoaren bidez bidaliko dizut.* — Te lo enviaré por correo electrónico.
 > *Bere bitartez lortu nuen.* — Lo conseguí por intermedio suyo.
 
 ### 4. **-i buruz** (sobre, acerca de) — ¡con DATIVO!

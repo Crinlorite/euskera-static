@@ -81,7 +81,7 @@ La sección de **hizkuntza baliabideak** (50 puntos) cubre toda la lengua, pero 
 
 ## Léxico que cae sí o sí
 
-### 1. Pares de sinónimos con matices
+### 1. Pares de antónimos
 
 | Par | Distinción |
 |---|---|
@@ -186,9 +186,9 @@ Sufijos productivos: **-tzaile/-le** (agente), **-keta/-pen** (acción), **-tegi
 | NORI (dat.) | -ari | -ei |
 | NOREN (gen.) | -aren | -en |
 | NON (loc.) | -an | -etan |
-| NORA (alat.) | -ra | -etara |
-| NONDIK (abl.) | -tik | -etatik |
+| NORA (alat.) | -(e)ra | -etara |
+| NONDIK (abl.) | -(e)tik | -etatik |
 
-Atención al **NORK plural -ek** vs **NOR plural -ak**: se confunden visualmente y son la trampa más recurrente.
+Atención: el **NORK singular -ak** y el **NOR plural -ak** se escriben igual (el NORK plural es *-ek*). Es la trampa más recurrente: la resuelve el verbo.
 
-> **Resumen:** repasa estos ocho bloques (sinónimos, *-garri/-tsu*, locuciones, NOR-NORI-NORK, erlatiboa, aspektua, hitz-eraketa, deklinabidea) y tendrás cubierto el 70-80 % de los 50 puntos de hizkuntza baliabideak.
+> **Resumen:** repasa estos ocho bloques (antónimos, *-garri/-tsu*, locuciones, NOR-NORI-NORK, erlatiboa, aspektua, hitz-eraketa, deklinabidea) y tendrás cubierto el 70-80 % de los 50 puntos de hizkuntza baliabideak.

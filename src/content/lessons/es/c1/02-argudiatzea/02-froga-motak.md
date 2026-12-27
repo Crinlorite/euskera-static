@@ -66,7 +66,7 @@ exercises:
       - { eu: 'datuak eskuratu', es: 'obtener datos' }
       - { eu: 'aditu baten arabera', es: 'según un experto' }
       - { eu: 'azterketek erakusten dutenez', es: 'tal como muestran los estudios' }
-      - { eu: 'iturri ofizialak diotenez', es: 'según fuentes oficiales' }
+      - { eu: 'iturri ofizialek diotenez', es: 'según fuentes oficiales' }
       - { eu: 'esperientziak erakusten du', es: 'la experiencia muestra' }
       - { eu: 'eskura ditugun datuek', es: 'los datos disponibles' }
       - { eu: 'oinarri sendoa', es: 'base sólida' }

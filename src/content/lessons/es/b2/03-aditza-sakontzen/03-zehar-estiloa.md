@@ -11,7 +11,7 @@ covers: [b2-zehar-estiloa-intro, b2-zehar-estiloa-tense, b2-perpaus-osagarriak]
 exercises:
   - id: ex-b2-adi3-mc1
     type: multiple-choice
-    prompt: 'Estilo directo: *"Bihar etorriko naiz"*. En estilo indirecto pasado:'
+    prompt: 'Estilo directo: *"Bihar etorriko naiz"*. Lo cuentas una semana después:'
     options:
       - "Esan zuen bihar etorriko zela"
       - "Esan zuen hurrengo egunean etorriko zela"
@@ -161,7 +161,7 @@ Para órdenes, peticiones y consejos en indirecto se usa el **sustantivo verbal 
 
 Estilo directo:
 
-> *Garazik esan zion Landerri: "**Bihar etxera joango naiz** eta **zure liburua ekarriko dut**."*
+> *Garazik esan zion Landerri: "**Bihar zure etxera joango naiz** eta **zure liburua ekarriko dut**."*
 
 Estilo indirecto, introductor en pasado:
 

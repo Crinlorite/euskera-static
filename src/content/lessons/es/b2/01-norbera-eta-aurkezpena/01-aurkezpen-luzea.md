@@ -11,10 +11,10 @@ covers: [b2-self-presentation, b2-biography-vocab]
 exercises:
   - id: ex-b2-norb1-mc1
     type: multiple-choice
-    prompt: '"Donostian jaio nintzen, baina Bilbon hazi naiz" significa…'
+    prompt: '"Donostian jaio nintzen, baina Bilbon hazi nintzen" significa…'
     options:
       - "Nací en Donostia y vivo en Bilbao"
-      - "Nací en Donostia, pero me crié en Bilbao"
+      - "Nací en Donostia, pero me crie en Bilbao"
       - "Nací en Bilbao, pero estudio en Donostia"
       - "Vivo entre Donostia y Bilbao"
     answer: 1
@@ -32,13 +32,13 @@ exercises:
   - id: ex-b2-norb1-fb1
     type: fill-in-blank
     prompt: 'Hogeita hamar urte ___. (tener — yo)'
-    answers: [ditut, DITUT]
+    answers: [ditut, DITUT, dauzkat]
     explanation: 'La estructura es *Hogeita hamar urte ditut* ("tengo treinta años"): los años se "tienen", con auxiliar NOR-NORK. Atención: *hogeita hamar* (30) lleva *eta* dentro del propio numeral.'
   - id: ex-b2-norb1-fc
     type: flashcards
     cards:
       - { eu: jaio nintzen, es: nací }
-      - { eu: hazi nintzen, es: me crié }
+      - { eu: hazi nintzen, es: me crie }
       - { eu: ikasketak egin nituen, es: hice los estudios }
       - { eu: lanean hasi nintzen, es: empecé a trabajar }
       - { eu: bizitzera joan nintzen, es: me fui a vivir }
@@ -79,7 +79,7 @@ Estos verbos aparecen una y otra vez al hablar de la propia trayectoria. Memorí
 | Infinitivo | Pasado (ni) | Castellano |
 |---|---|---|
 | *jaio* | *jaio nintzen* | nací |
-| *hazi* | *hazi nintzen* | me crié |
+| *hazi* | *hazi nintzen* | me crie |
 | *ikasi* | *ikasi nuen* | estudié / aprendí |
 | *bukatu* | *bukatu nuen* | terminé |
 | *hasi* | *hasi nintzen* | empecé |
@@ -110,7 +110,7 @@ Ejemplo encadenado:
 
 **Para abrir:**
 
-- *Aurkeztuko naiz laburki.* — Me presentaré brevemente.
+- *Nire burua aurkeztuko dut laburki.* — Me presentaré brevemente.
 - *Ni Lander Olabarri naiz, eta honako hau da nire ibilbidea.* — Soy Lander Olabarri y esta es mi trayectoria.
 
 **Para cerrar:**

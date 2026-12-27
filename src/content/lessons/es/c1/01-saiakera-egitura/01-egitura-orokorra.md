@@ -96,7 +96,7 @@ La conclusión no añade ideas nuevas: las recoge, las sintetiza y, si conviene,
 - **Gogoeta zabala** — abre la mirada a una reflexión más amplia.
 - **Deia** — invita al lector a actuar, decidir o repensar.
 
-> *Beraz, telelana ondo arautua badago, langileak eta enpresak biak irabazten dute. Erronka ez da hura saihestea, baizik eta hura modu zibilizatuan antolatzea.*
+> *Beraz, telelana ondo arautua badago, langileak eta enpresak biek irabazten dute. Erronka ez da hura saihestea, baizik eta hura modu zibilizatuan antolatzea.*
 
 ## Errores típicos en C1
 

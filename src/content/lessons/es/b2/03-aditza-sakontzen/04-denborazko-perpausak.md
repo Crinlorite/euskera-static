@@ -112,7 +112,7 @@ Ejemplos:
 Misma idea que *-tzean*, pero con la **finalidad de marcar el principio o el momento exacto**:
 
 - *Atea **irekitzerakoan**, hotsa entzun nuen.* — En el momento de abrir la puerta, oí un ruido.
-- *Etxetik **ateratzerakoan**, telefonoa jo zuen.* — En el momento de salir de casa, sonó el teléfono.
+- *Etxetik **ateratzerakoan**, telefonoak jo zuen.* — En el momento de salir de casa, sonó el teléfono.
 
 > A nivel de uso, *-tzean* y *-tzerakoan* son intercambiables el 80% del tiempo. *-tzerakoan* añade un matiz de "justo cuando empezaba a...".
 
@@ -162,7 +162,7 @@ Dos opciones que conviven:
 
 ## 8. Arte — hasta
 
-Con auxiliar conjugado + *-(e)n arte*, o con sustantivo verbal:
+Con auxiliar conjugado + *-(e)n arte*, o con participio (*etorri arte*):
 
 - *Etortzen **den arte**, hementxe egongo naiz.* — Hasta que venga, estaré aquí.
 - *Eguzkia ateratzen **den arte**, ezin gara joan.* — Hasta que salga el sol, no podemos irnos.

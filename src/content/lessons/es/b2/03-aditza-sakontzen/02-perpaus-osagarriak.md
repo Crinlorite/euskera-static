@@ -21,7 +21,7 @@ exercises:
     explanation: 'Completiva con *-(e)la* sobre el auxiliar futuro: *etorriko **dela***. La presencia de *bihar* (mañana) pide futuro.'
   - id: ex-b2-adi2-mc2
     type: multiple-choice
-    prompt: '"No creo que venga" — la forma negativa pide:'
+    prompt: '"No creo que venga" — ¿qué formas son válidas?'
     options:
       - "Ez dut uste etorriko dela"
       - "Ez dut uste etorriko denik"

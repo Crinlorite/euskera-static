@@ -33,12 +33,12 @@ exercises:
     type: multiple-choice
     prompt: '"Bizilagunen arteko ___ areagotu egin da". Elige el sustantivo abstracto más adecuado.'
     options:
-      - 'liskarrena'
+      - 'liskarrak'
       - 'tirabira'
       - 'gatazka-egoera'
       - 'haserrealdiak'
     answer: 2
-    explanation: '"Gatazka-egoera" es la nominalización más formal y abstracta. Las demás son válidas pero más concretas o coloquiales.'
+    explanation: '"Gatazka-egoera" es la nominalización más formal y abstracta. *Liskarrak* y *haserrealdiak* son plurales y no casan con *da*; *tirabira* se usa casi siempre en plural y es más coloquial.'
   - id: ex-c1-erre-02-mc4
     type: multiple-choice
     prompt: '"Erabakitzeko gaitasuna" se puede compactar como:'
@@ -221,7 +221,7 @@ Eso no es C1, es Boletín Oficial. Alterna nominal y verbal.
 | txarra | kaltegarria, eskasa, desegokia, problematikoa |
 | ona | aproposa, baliagarria, eraginkorra, oparoa |
 | handia | nabarmena, esanguratsua, sakona, hedatua |
-| pentsatu | hausnartu, gogoeta egin, iritzi, ohartu |
+| pentsatu | hausnartu, gogoeta egin, iritzi |
 | aldatu | eraldatu, moldatu, biratu, doitu |
 
 Saber alternar tres o cuatro versiones de cada palabra-comodín distingue el C1 del B2.

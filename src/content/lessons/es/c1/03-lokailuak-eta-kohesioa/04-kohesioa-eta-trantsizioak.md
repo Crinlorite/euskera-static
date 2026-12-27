@@ -116,7 +116,7 @@ Cuando el sujeto está claro, se omite. El euskera permite mucha elipsis sujeto-
 
 Una marca C1 práctica: **no repitas la misma palabra clave más de tres veces** en un párrafo. Si vas a una cuarta, busca alternativa:
 
-- Sinónimo: *arazo → erronka → afera*.
+- Sinónimo: *arazo → auzi → afera*.
 - Hiperónimo: *autoa → ibilgailua → garraiobidea*.
 - Demostrativo: *fenomeno horrek*.
 - Pronombre: *honek, hark*.
@@ -138,7 +138,7 @@ Recupera lo dicho y abre el ángulo nuevo.
 
 ### Anuncio de giro
 
-> *Goian aipatutako abantailak ezin dira ukatu. Ordea, alde ilun bat ere ikus daiteke.*
+> *Goian aipatutako abantailak ezin dira ukatu. Alde ilun bat ere ikus daiteke, ordea.*
 
 ### Síntesis parcial + apertura
 

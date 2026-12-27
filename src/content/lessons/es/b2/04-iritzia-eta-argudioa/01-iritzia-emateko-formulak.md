@@ -28,7 +28,7 @@ exercises:
   - id: ex-b2-iri1-fb1
     type: fill-in-blank
     prompt: '"Sin ningún tipo de duda" — Inolako ___________ gabe.'
-    answers: [zalantzarik, ZALANTZARIK]
+    answers: [zalantzarik, ZALANTZARIK, dudarik]
     explanation: '*Zalantzarik gabe* = sin duda. *Inolako* refuerza el sentido de "ningún tipo de".'
   - id: ex-b2-iri1-fc
     type: flashcards
@@ -152,7 +152,7 @@ En tres frases hemos usado *nire ustez, argi dago, niri iruditzen zait, erabat a
 
 ## Ojo con las completivas
 
-Cada fórmula pide su completiva (que ya viste en *Aditza* unit):
+Cada fórmula pide su completiva (que ya viste en la unidad *Aditza*):
 
 | Fórmula | Completiva |
 |---|---|

@@ -32,7 +32,7 @@ exercises:
   - id: ex-b2-kul4-fb1
     type: fill-in-blank
     prompt: '"Se me parte el alma" — Bihotza ___________ zait.'
-    answers: [hausten, HAUSTEN]
+    answers: [hausten, HAUSTEN, apurtzen, puskatzen, erdibitzen]
     explanation: '*Bihotza hausten zait* = se me parte el corazón. NOR-NORI sobre *hausten zait*.'
   - id: ex-b2-kul4-fc
     type: flashcards
@@ -98,7 +98,7 @@ Estructura NOR-NORI-NORK con *izan* (*ukan*): yo soy el sujeto, la otra persona 
 
 > *Diot* es la forma 1ª persona del auxiliar NOR-NORI-NORK con objeto en singular. *Diot* literalmente "yo le he/tengo X (a él/ella)".
 
-### Patrón 3: "Ni-k X-(e) Verbo egin" — yo siento / hago la emoción
+### Patrón 3: "Ni poztu naiz" / "Nik miresten dut" — un verbo para la emoción
 
 Verbos derivados directamente de la emoción:
 

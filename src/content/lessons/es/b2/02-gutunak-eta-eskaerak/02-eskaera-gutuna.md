@@ -133,7 +133,7 @@ Agurgarria:
 Lander Olabarri Zubia naiz, NAN ___ dudana, eta zuen
 herriko biztanlea; hamabost urte daramatzat bertan.
 
-Joan den astean konturatu naiz aparkalekurako baimen-
+Joan den astean konturatu nintzen aparkalekurako baimen-
 txartela iraungita daukadala. Lana dela eta, autoa
 egunero erabili behar dut, beraz ezin dut txartelik
 gabe segitu.
@@ -143,7 +143,7 @@ Horregatik, honako hau eskatzen dizuet: nire baimen-
 nago.
 
 Aldez aurretik, eskerrik asko zuen arretagatik.
-Erantzun-zain naukazu.
+Erantzun-zain naukazue.
 
 Adeitasunez,
 

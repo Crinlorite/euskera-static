@@ -28,7 +28,7 @@ exercises:
   - id: ex-b2-norb4-fb1
     type: fill-in-blank
     prompt: '"Es muy sensible" — Oso ___________ da.'
-    answers: [sentibera, Sentibera, SENTIBERA]
+    answers: [sentibera, Sentibera, SENTIBERA, sentikorra]
     explanation: '*Oso sentibera da* = es muy sensible. *Sentibera* = sensible.'
   - id: ex-b2-norb4-fc
     type: flashcards
@@ -142,7 +142,7 @@ La estructura básica:
 | *Esku zikinekoa* | de manos sucias | corrupto |
 | *Hitz gutxikoa* | de pocas palabras | callado, parco |
 | *Begi zorrotzeko* | de ojo penetrante | observador, perspicaz |
-| *Gibel-handi* | de gran hígado | paciente |
+| *Gibel-handi* (sin -ko) | de gran hígado | cachazudo, demasiado tranquilo |
 
 > Estas expresiones siguen el patrón **sustantivo + adjetivo + ko** y funcionan como un único adjetivo: *hitz gutxiko gizona* = "un hombre de pocas palabras".
 
@@ -164,6 +164,6 @@ Conectores útiles para matizar:
 
 Cada adjetivo va asociado a una **anécdota tipo**. Asóciale uno a alguien que conozcas. Por ejemplo:
 
-> *Garazi oso eskuzabala da: bazkari bat antolatzen duen bakoitzean, denentzako eramaten du janaria, eta inoiz ez du ezer eskatzen.*
+> *Garazi oso eskuzabala da: bazkari bat antolatzen duen bakoitzean, denentzat eramaten du janaria, eta inoiz ez du ezer eskatzen.*
 
 > Anécdotas concretas + adjetivo se quedan; listas planas se olvidan.

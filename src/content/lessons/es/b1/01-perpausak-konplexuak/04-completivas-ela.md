@@ -99,7 +99,7 @@ Pega -(e)la al verbo auxiliar (o sintético): *da* + -**la** → *dela*; *dut* +
 Cuando la oración principal es **negativa**, el euskera estándar prefiere **-(e)nik**:
 
 - *Ez dut uste **etorriko denik**.* — No creo **que venga**.
-- *Ez dakit egia **denik**.* — No sé si es verdad.
+- *Ez da egia **denik** frogatu.* — No se ha demostrado que sea verdad.
 - *Ez du esan **gustatzen zaionik**.* — No ha dicho que le guste.
 - *Ez dirudi hori **horrela denik**.* — No parece que sea así.
 

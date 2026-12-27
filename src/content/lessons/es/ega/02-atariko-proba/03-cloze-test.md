@@ -23,7 +23,7 @@ exercises:
     explanation: '"Izan ere" introduce explicación / justificación de lo dicho ("y es que…"). El "bait-" del segundo verbo lo confirma.'
   - id: ex-eg-at3-mc3
     type: multiple-choice
-    prompt: 'Texto: "Hiru bide ditugu. ___, lehenengoa aukeratuko dugu, denboragatik". El conector adecuado es:'
+    prompt: 'Texto: "Denbora gutxi dugu. ___, bide laburrena aukeratuko dugu". El conector adecuado es:'
     options: [Adibidez, Edonola ere, Hortaz, Bestalde]
     answer: 2
     explanation: '"Hortaz" introduce conclusión / consecuencia tras una premisa. *Edonola ere* sería "en cualquier caso", que rompe la coherencia.'

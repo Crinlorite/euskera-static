@@ -49,7 +49,7 @@ exercises:
     type: flashcards
     cards:
       - { eu: ba-, es: si (prefijo condicional) }
-      - { eu: bada, es: si es / si está }
+      - { eu: bada, es: si es }
       - { eu: badago, es: si está }
       - { eu: badut, es: si tengo }
       - { eu: badaki, es: si sabe }

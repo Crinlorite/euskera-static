@@ -23,7 +23,7 @@ exercises:
     explanation: '*Noa* (yo voy) — verbo *joan* sintético 1ª pers., concuerda con el destino en -ra. *Nator* es "vengo", *nabil* es "ando", *nago* es "estoy".'
   - id: ex-eg-er1-mc3
     type: multiple-choice
-    prompt: 'Aukeratu zuzena: "Ez ___ horren berri".'
+    prompt: 'Aukeratu zuzena: "Ez ___ non dagoen".'
     options: [dakit, daukat, didazu, naiz]
     answer: 0
     explanation: '*Dakit* (lo sé) — verbo *jakin* sintético 1ª pers. NOR-NORK. *Daukat* sería "tengo".'
@@ -35,7 +35,7 @@ exercises:
     explanation: '*Dio* — forma trinkoa de *esan*, 3ª pers.: "Hark zer dio?" = "¿qué dice?". *Du* y *da* son auxiliares y *daki* es "sabe" (jakin).'
   - id: ex-eg-er1-mc5
     type: multiple-choice
-    prompt: '"Ekarri" verbo sintético, 1ª persona singular significa…'
+    prompt: '"Yo lo traigo" con la forma sintética de *ekarri*:'
     options: [dakar, nakar, dakart, dakarkit]
     answer: 2
     explanation: '*Dakart* = "yo lo traigo". *Dakar* es 3ª pers. ("trae"). El paradigma sintético de *ekarri* incluye también *dakarkit*, *dakarzu*, *dakargu*, *dakarte*.'
@@ -60,7 +60,7 @@ Los **aditz trinkoak** o verbos sintéticos son los que se conjugan en una sola 
 
 ## Por qué son importantes en EGA
 
-1. **Cualquier perpaus puede sustituir auxiliar+partizipioa por trinkoa** y suele sonar más culto.
+1. **Unos pocos verbos tienen forma sintética** (*trinkoa*) y usarla bien suele sonar más culto.
 2. **El cloze test pregunta directamente** por contrastes como *daukat* vs *dut*.
 3. **Confundir trinkoa y perifrástica** (*daki* vs *jakin du*) cambia el aspecto temporal.
 

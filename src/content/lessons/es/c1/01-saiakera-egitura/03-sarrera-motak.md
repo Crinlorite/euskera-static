@@ -104,7 +104,7 @@ Riesgo: si la cita ocupa más que la tesis, se desequilibra. En IVAP 180 palabra
 
 Abrir con dos realidades enfrentadas — antes/ahora, hemen/han, esan/egin.
 
-> *Lehen, jostailu bakarrarekin asetzen ziren haurrak; gaur, hamar dauzkate eta aspertzen dira.*
+> *Lehen, jostailu bakar batekin asetzen ziren haurrak; gaur, hamar dauzkate eta aspertzen dira.*
 
 Ventaja: instala una tensión que el desarrollo resolverá.
 Riesgo: si el contraste es caricaturesco, debilita la credibilidad.
@@ -113,7 +113,7 @@ Riesgo: si el contraste es caricaturesco, debilita la credibilidad.
 
 - Abrir con un saludo o "kaixo guztioi" — registro inadecuado.
 - Empezar diciendo "gai honi buruz hitz egingo dut" — meta-discurso vacío.
-- Acumular dos modelos (anekdota + dato + galdera) en cuatro líneas — saturación.
+- Acumular tres modelos (anécdota + dato + pregunta) en cuatro líneas — saturación.
 - Apertura más larga que el desarrollo — descompensación.
 
 > **Pista:** decide el tipo de apertura **después** de tener clara la tesis. La apertura sirve a la tesis, no al revés.

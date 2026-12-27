@@ -24,7 +24,7 @@ exercises:
     prompt: '¿Cómo se forma el resultativo "está cerrado"?'
     options: [ixten du, itxi da, itxita dago, ireki du]
     answer: 2
-    explanation: '*Partizipio + -ta + dago/daude* = resultativo: "está/n cerrado/s". *Itxita dago* = está cerrado. *Itxi da*, en cambio, es la acción ("se ha cerrado"). El resultativo se hace también con artículo: *itxia dago*, *itxia da*.'
+    explanation: '*Participio + -ta + dago/daude* = resultativo: "está/n cerrado/s". *Itxita dago* = está cerrado. *Itxi da*, en cambio, es la acción ("se ha cerrado"). El resultativo se hace también con artículo: *itxia dago*, *itxia da*.'
   - id: ex-b1-bi-05-mc3
     type: multiple-choice
     prompt: 'Pasiva con "izan": "Eraikina XX. mendean ___ zen" (fue construido).'
@@ -35,7 +35,7 @@ exercises:
     type: fill-in-blank
     prompt: '"Aquí no se permite fumar" → Hemen ezin da ___ (fumar).'
     answers: [erre]
-    explanation: '*Ezin da erre* = "no se puede fumar". *Erre* es el infinitivo/partizipio de fumar.'
+    explanation: '*Ezin da erre* = "no se puede fumar". *Erre* es el infinitivo/participio de fumar.'
   - id: ex-b1-bi-05-fb2
     type: fill-in-blank
     prompt: '"La puerta está abierta" → Atea ___ dago.'
@@ -99,7 +99,7 @@ Es pasiva "fuerte" — más típica de textos escritos, periodismo, textos insti
 - *Liburu hori urtarrilean **argitaratua izan da**.* — Ese libro ha sido publicado en enero.
 - *Erabakia aho batez **hartua izan zen**.* — La decisión fue tomada por unanimidad.
 
-> En la lengua hablada esta forma es poco frecuente. Predomina el impersonal -tzen da o la pasiva refleja con -ta.
+> En la lengua hablada esta forma es poco frecuente. Predomina el impersonal -tzen da o el resultativo con -ta.
 
 ## Resultativo con -ta
 

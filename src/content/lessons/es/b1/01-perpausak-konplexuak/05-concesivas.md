@@ -31,12 +31,12 @@ exercises:
     explanation: '*Beraz* es consecutivo ("así pues"), no concesivo. Las otras tres expresan oposición/concesión.'
   - id: ex-b1-pk-05-mc3
     type: multiple-choice
-    prompt: 'Conecta con "hala ere": "Lana asko zen. ___, amaitu nuen."'
+    prompt: 'Elige el conector: "Lan asko zegoen. ___, garaiz amaitu nuen." (Había mucho trabajo. Aun así, acabé a tiempo.)'
     options:
-      - "Hala ere, amaitu nuen"
-      - "Beraz, amaitu nuen"
-      - "Horregatik, amaitu nuen"
-      - "Adibidez, amaitu nuen"
+      - "Hala ere"
+      - "Beraz"
+      - "Horregatik"
+      - "Adibidez"
     answer: 0
     explanation: '*Hala ere* = "aun así, sin embargo". Marca contraste entre dos frases independientes.'
   - id: ex-b1-pk-05-fb1

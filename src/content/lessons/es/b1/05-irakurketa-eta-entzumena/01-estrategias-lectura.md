@@ -53,7 +53,7 @@ exercises:
       - { eu: izenburua, es: encabezado / título }
       - { eu: paragrafoa, es: párrafo }
       - { eu: ideia nagusia, es: idea principal }
-      - { eu: ideia osagarriak, es: ideas secundarias }
+      - { eu: ideia osagarriak, es: ideas complementarias }
       - { eu: ondorioa, es: conclusión }
       - { eu: testuingurua, es: contexto }
       - { eu: hiztegitik, es: del diccionario }

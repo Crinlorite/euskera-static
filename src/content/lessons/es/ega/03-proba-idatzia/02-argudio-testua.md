@@ -50,14 +50,14 @@ exercises:
     cards:
       - { eu: tesia, es: tesis }
       - { eu: argudioa, es: argumento }
-      - { eu: kontra-argudioa, es: contraargumento }
+      - { eu: kontraargudioa, es: contraargumento }
       - { eu: errefutazioa, es: refutación }
       - { eu: sarrera, es: introducción }
       - { eu: garapena, es: desarrollo }
       - { eu: ondorioa, es: conclusión }
       - { eu: paragrafoa, es: párrafo }
       - { eu: ideia nagusia, es: idea principal }
-      - { eu: ideia osagarria, es: idea secundaria }
+      - { eu: ideia osagarria, es: idea complementaria }
       - { eu: autoritate argudioa, es: argumento de autoridad }
       - { eu: adibide bidezkoa, es: argumento por ejemplo }
       - { eu: tesien kontrajarpena, es: contraposición de tesis }
@@ -96,7 +96,7 @@ Cuatro técnicas clásicas para abrir, todas validadas en EGA:
 > *Zenbat aldiz entzun dugu hezkuntza dela jendartea aldatzeko motorra? Eta zenbat aldiz, benetan, hala dela?*
 
 ### d) Dato o cita impactante
-> *Inkesta berri baten arabera, hamabost urtetik beherako gazteen %70ek lau ordu baino gehiago ematen ditu egunero pantailari begira.*
+> *Inkesta berri baten arabera, hamabost urtetik beherako gazteen % 70ek lau ordu baino gehiago ematen ditu egunero pantailari begira.*
 
 Tras la apertura, el último renglón de la sarrera anuncia la **tesis** o el camino del texto:
 

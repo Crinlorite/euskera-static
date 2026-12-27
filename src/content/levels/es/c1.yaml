@@ -24,7 +24,7 @@ curriculum:
   # Sintaxis avanzada
   - { id: c1-completive-clauses, title: 'Perpaus konpletiboak avanzados (-ela, -enik, -ena) y verbos de opinión/duda' }
   - { id: c1-relative-advanced, title: 'Erlatibo aurreratuak (-(e)n, zein/non/nori) en registro formal' }
-  - { id: c1-conditional-hypothetical, title: 'Baldintzazko hipotetikoak (banintz, banintza, ...ko nuke)' }
+  - { id: c1-conditional-hypothetical, title: 'Baldintzazko hipotetikoak (banintz, balitz, ...ko nuke)' }
   - { id: c1-concessive, title: 'Kontzesiboak (nahiz eta, arren, ba ere)' }
   # Registro y léxico / erregistroa eta lexikoa
   - { id: c1-formal-register, title: 'Registro formal: marcadores, fórmulas y distancia comunicativa' }

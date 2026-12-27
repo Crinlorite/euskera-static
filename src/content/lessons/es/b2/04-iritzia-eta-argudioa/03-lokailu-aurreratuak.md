@@ -28,7 +28,7 @@ exercises:
   - id: ex-b2-iri3-fb1
     type: fill-in-blank
     prompt: '"Por tanto, no podemos seguir así" — ___________, ezin dugu horrela jarraitu.'
-    answers: [Beraz, BERAZ, Ondorioz, ONDORIOZ]
+    answers: [Beraz, BERAZ, Ondorioz, ONDORIOZ, hortaz]
     explanation: '*Beraz* y *Ondorioz* son los conectores estándar de "por tanto / por consiguiente".'
   - id: ex-b2-iri3-fc
     type: flashcards

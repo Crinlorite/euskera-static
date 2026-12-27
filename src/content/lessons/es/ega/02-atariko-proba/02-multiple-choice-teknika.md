@@ -11,16 +11,16 @@ covers: [ega-multiple-choice]
 exercises:
   - id: ex-eg-at2-mc1
     type: multiple-choice
-    prompt: 'Erabili itzazu ___ baliabide guztiak: ez utzi bat ere alde batera. (Significado: "Usa todos los recursos: no dejes ni uno de lado")'
+    prompt: 'Erabili itzazu ___ baliabide guztiak: ez utzi bat ere alde batera. (Significado: "Usa todos los recursos que tenemos: no dejes ni uno de lado")'
     options: [zenbait, dugun, dauzkagun, zenituen]
     answer: 2
     explanation: 'El hueco es una oración de relativo sobre "baliabide guztiak" (objeto plural): *dauzkagun* ("que tenemos", eduki en NOR-NORK) concuerda en plural. *Dugun* falla la concordancia (objeto singular), *zenituen* cambia de persona y de tiempo sin motivo, y *zenbait* no puede combinarse con *guztiak*.'
   - id: ex-eg-at2-mc2
     type: multiple-choice
-    prompt: 'Aukeratu egokiena (matiz "de sobra, demasiado bien"): "___ ezagutzen dut horrelako jendea, eta ez naiz beraien aldekoa".'
+    prompt: 'Aukeratu egokiena (matiz "de sobra, bien que lo sé"): "___ ezagutzen dut horrelako jendea, eta ez naiz beraien aldekoa".'
     options: [Ondo, Ondotxo, Ondoegi, Ondogi]
     answer: 1
-    explanation: '"Ondotxo" (-txo, diminutivo expresivo) significa "bastante bien" / "demasiado bien" con matiz irónico. Encaja con el contexto crítico del enunciado. *Ondo* sería neutro, *ondoegi* significa "demasiado bien" pero es menos natural aquí.'
+    explanation: '"Ondotxo" (-txo, diminutivo expresivo) significa "bastante bien, de sobra" con matiz irónico. Encaja con el contexto crítico del enunciado. *Ondo* sería neutro, *ondoegi* significa "demasiado bien" pero es menos natural aquí.'
   - id: ex-eg-at2-mc3
     type: multiple-choice
     prompt: 'Aukeratu egokiena: "Esan beharra dago azkenaldian asko ___ dutela matrikulazio-kopuruek".'
@@ -85,7 +85,7 @@ Tres opciones cercanas en significado y una es la justa por **matiz** o **coloca
 ### Tipo 3 — locuciones y expresiones fijas
 Aquí no hay regla: o conoces la locución o no.
 
-> Ejemplos imprescindibles: *bertan behera utzi* (cancelar), *aintzat hartu* (tener en cuenta), *aurrera eraman* (llevar adelante), *gainezka egin* (rebosar), *aitzakia bilatu* (poner excusas), *atzera egin* (retroceder, echarse atrás).
+> Ejemplos imprescindibles: *bertan behera utzi* (cancelar), *aintzat hartu* (tener en cuenta), *aurrera eraman* (llevar adelante), *gainezka egin* (rebosar), *aitzakia bilatu* (buscar una excusa), *atzera egin* (retroceder, echarse atrás).
 
 ### Tipo 4 — registro / formalidad
 Dos opciones gramaticalmente correctas pero una destruye el registro del texto. Si el enunciado es académico, los giros coloquiales (*kristoren*, *demasa*, diminutivos afectivos…) son la trampa.
@@ -101,7 +101,7 @@ Cuando dudas entre dos opciones, no las compares directamente: descarta primero 
 ## Trampas frecuentes
 
 1. **Falsos amigos del castellano.** *Prestatu* no es "prestar" sino "preparar"; *akabatu* no es "acabar" neutro sino "matar / morir (animales)"; *editorea* no es "editorial" sino "editor".
-2. **Ergatibo singular vs plural.** El ergativo plural *-ek* y el singular *-ak* se confunden con la forma del absolutivo plural. Mira la concordancia del verbo.
+2. **Ergatibo singular vs plural.** El ergativo singular *-ak* tiene la misma forma que el absolutivo plural *-ak*; el ergativo plural es *-ek*. Mira la concordancia del verbo.
 3. **Aspekto burutua vs burutugabea.** *Egin dut* (pasado reciente) vs *egiten dut* (habitual): basta una marca temporal en el enunciado.
 4. **Perpaus erlatiboa.** *Datorren astea* / *etorriko den astea* / *etortzen den astea* — cada forma marca un aspecto distinto.
 5. **Komunztadura NOR-NORI-NORK.** El verbo lleva información de hasta tres elementos. Si te falta uno, la respuesta cambia.

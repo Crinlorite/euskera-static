@@ -14,7 +14,7 @@ curriculum:
   - { id: a2-civic-life, title: 'Vida social y cívica (auzoa, herria, parte-hartzea, boluntariotza, jaiak)' }
   # Bloque 3: imperativo (agintera) y consejos
   - { id: a2-agintera-intro, title: 'Imperativo (agintera): formas básicas afirmativas (zatoz, hartu, joan zaitez)' }
-  - { id: a2-agintera-uses, title: 'Usos del imperativo: instrucciones, consejos, peticiones (mesedez, hartu eseri)' }
+  - { id: a2-agintera-uses, title: 'Usos del imperativo: instrucciones, consejos, peticiones (mesedez, eseri)' }
   - { id: a2-agintera-negation, title: 'Imperativo negativo (ez egin, ez joan, ez ezazu hartu)' }
   # Bloque 4: pasado completo (iragan burutua) — base de A2
   - { id: a2-past-nor, title: 'Pasado de izan/egon — NOR: nintzen, zinen, zen, ginen, zineten, ziren / nengoen, zegoen' }
@@ -31,13 +31,13 @@ curriculum:
   - { id: a2-nor-nori-nork-past, title: 'NOR-NORI-NORK pasado (eman nion, esan zion, ekarri zigun)' }
   - { id: a2-nor-nori, title: 'NOR-NORI presente y pasado (gustatzen zait/zaio, ahaztu zitzaidan)' }
   # Bloque 7: ahalera y baldintza intro
-  - { id: a2-ahalera, title: 'Verbo poder (ahalera): -t(z)en + dezaket/daiteke (etor daiteke, egin dezakezu)' }
+  - { id: a2-ahalera, title: 'Verbo poder (ahalera): raíz del verbo + dezaket/daiteke (etor daiteke, egin dezakezu)' }
   - { id: a2-ezin, title: 'No poder (ezin izan): ezin dut, ezin nintzen joan, ezin daiteke' }
   - { id: a2-baldintza-intro, title: 'Condicional (baldintza) básico: si... entonces... (banaiz, banu, joango nintzateke) — introducción' }
   # Bloque 8: deklinabidea ampliada
   - { id: a2-norentzat, title: 'Caso destinativo NORENTZAT: para quién (lagunarentzat, niretzat, guretzat)' }
   - { id: a2-noraino-norantz, title: 'Casos NORAINO (-raino, hasta) y NORANTZ (-rantz, hacia)' }
-  - { id: a2-norengatik, title: 'Caso motivativo ZERGATIK / NORENGATIK (lagunarengatik, ekonomiaz)' }
+  - { id: a2-norengatik, title: 'Caso motivativo ZERGATIK / NORENGATIK (lagunarengatik, ekonomiagatik)' }
   - { id: a2-nongo-noizko, title: 'Caso NONGO/NOIZKO (-ko, -tako): atributo de lugar y tiempo (Bilboko, atzoko)' }
   # Bloque 9: comparaciones
   - { id: a2-comp-superiority, title: 'Comparativo de superioridad: -ago, baino...-ago (handiagoa da, baino altuagoa)' }

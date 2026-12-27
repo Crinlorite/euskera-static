@@ -48,7 +48,7 @@ exercises:
       - Vocales independientes con ataque glotal.
       - Indistintos según el dialecto.
     answer: 0
-    explanation: 'Los diptongos *ai, ei, oi, au, eu* se pronuncian en una sola sílaba en batua (*aita, gehiago, oilo, gau, euri*).'
+    explanation: 'Los diptongos *ai, ei, oi, au, eu* se pronuncian en una sola sílaba en batua (*aita, sei, oilo, gau, euri*).'
   - id: ex-eg-ah4-fc
     type: flashcards
     cards:
@@ -146,13 +146,13 @@ No se exige acento dialectal concreto: se examina en **batua**, así que basta c
 | Grafía | Sonido | Ejemplo | Trampa |
 |---|---|---|---|
 | **r** | suave intervocálica | gara, beraz | NO pronunciar como rr |
-| **rr / -r final / r- inicial** | vibrante múltiple | berri, hor, errota | la r- inicial es siempre fuerte |
+| **rr / -r final / r- inicial** | vibrante múltiple | berri, hor, irrati | la r- inicial es siempre fuerte |
 | **tx** | africada palatal sorda (como "ch") | txakurra, etxea | NO ts |
 | **tz** | africada alveolar sorda | hotza, atzo | NO ch |
 | **ts** | africada apicoalveolar | hots, itsaso | distinta de tz, más sibilante |
 | **x** | fricativa palatal sorda ("sh" inglés) | xake, kaixo | NO j castellana |
 | **j** | en batua, semivocal "y" | joan, jakin | NO jota castellana |
-| **z** | fricativa apicoalveolar | zazpi, zer | NO theta castellana |
+| **z** | fricativa predorsoalveolar (con la parte plana de la lengua) | zazpi, zer | NO theta castellana |
 | **s** | fricativa apicoalveolar | sei, su | distinta de z |
 | **h** | en batua, muda; en habla aspirada (no exigida) | hau, hori | siempre escrita, no pronunciada en sur |
 
@@ -175,7 +175,7 @@ El euskera batua no tiene acento gráfico ni un patrón fijo único. Lo más est
 
 - Acento en la **2ª sílaba** desde el principio en palabras de 3+ sílabas: *e-TXE-a, ja-TE-txea*.
 - Tono **ascendente final** en preguntas.
-- **Sin pausa** dentro del sintagma (la pausa entre artículo y nombre es interferencia del castellano).
+- **Sin pausa** dentro del sintagma (la pausa entre el nombre y lo que lo acompaña es interferencia del castellano).
 
 ## Cómo entrenar la pronunciación en 4 semanas
 

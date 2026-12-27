@@ -11,7 +11,7 @@ covers: [b2-tribus-urbanas, b2-character-deep]
 exercises:
   - id: ex-b2-kul2-mc1
     type: multiple-choice
-    prompt: '"Tribu urbano" en euskera:'
+    prompt: '"Tribu urbana" en euskera:'
     options: ['herri-tribu', 'hiri-talde', 'tribu urbanoa', 'kale-tribu']
     answer: 2
     explanation: '*Tribu urbanoa* es la forma más extendida en euskera, préstamo del castellano (también se documenta *hiri-tribu*).'
@@ -85,7 +85,7 @@ Las funciones principales:
 
 ### Heavyak / metaleroak
 
-- *Heavy metal eta beste azpigeneroak: thrash, death, black*
+- *Heavy metala eta beste azpigenero batzuk: thrash, death, black*
 - *jantzi beltzak, larrua, taldeen kamisetak*
 - *kontzertu masiboak*
 
@@ -103,7 +103,7 @@ Las funciones principales:
 ### Skaterrak
 
 - *taula gainean*
-- *jantzi zabala, baseballeko txapela*
+- *jantzi zabala, beisboleko txapela*
 - *kale-kultura, hip-hop edo punkarekin lotuta*
 
 ### Emoak / góticos / hipsterrak

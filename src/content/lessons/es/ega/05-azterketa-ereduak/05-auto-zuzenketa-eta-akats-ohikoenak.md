@@ -21,7 +21,7 @@ exercises:
     explanation: 'Con el verbo *dute* y el sentido "los compañeros han traído", el sujeto ergativo plural exige *lankideek*. *Lankideak* sería ergativo singular ("el compañero", con *du*) o absolutivo plural.'
   - id: ex-eg-er5-mc2
     type: multiple-choice
-    prompt: 'Konpondu komunztadura: "Bidaiariek atzo etxeratu da".'
+    prompt: 'Konpondu komunztadura: "Bidaiariek gaur etxeratu da".'
     options:
       - 'Frase correcta.'
       - 'Bidaiariek → bidaiariak (NOR, no NORK).'
@@ -56,7 +56,7 @@ exercises:
     cards:
       - { eu: ergatiboa, es: ergativo (NORK) }
       - { eu: absolutiboa, es: absolutivo (NOR) }
-      - { eu: datibo, es: dativo (NORI) }
+      - { eu: datiboa, es: dativo (NORI) }
       - { eu: komunztadura, es: concordancia }
       - { eu: deklinabide kasua, es: caso de declinación }
       - { eu: aspektua, es: aspecto verbal }
@@ -87,13 +87,13 @@ Es el grupo donde más bajan las notas. Errores típicos:
 - **Verbo singular con sujeto plural.** *Lankideek esan du* (debería ser *dute*).
 - **Confundir intransitivo y transitivo.** *Etorri da* (vino) vs *etorri du* (incorrecto).
 
-> Regla rápida: si el sujeto lleva *-k* (singular) o *-ek* (plural), el verbo es de la familia *du / dute / dut / duzu*. Si el sujeto NO lleva *-k*, el verbo es de la familia *da / dira / naiz / zara*.
+> Regla rápida: si el sujeto lleva *-k* (singular) o *-ek* (plural), el verbo es de la familia *du / dute / dut / duzu*. Si el sujeto es NOR (*-a* en singular, *-ak* en plural), el verbo es de la familia *da / dira / naiz / zara*: *bidaiariak etxeratu dira*. Ojo: ese *-ak* plural no es ergativo.
 
-### 2. Aspekto verbal
+### 2. Aspecto verbal (*aspektua*)
 
 - **Habitual vs reciente.** *Lan egiten dut* (trabajo, hábito) vs *lan egin dut* (he trabajado, reciente).
 - **Futuro mal marcado.** *Joango naiz* (correcto) vs *joatuko naiz* (incorrecto).
-- **Aspekto burutu (perfectivo)** mal usado: *eskola hasi da* vs *eskola hasten da* según contexto temporal.
+- **Aspektu burutua (perfectivo)** mal usado: *eskola hasi da* vs *eskola hasten da* según contexto temporal.
 - **Progresivo descuidado.** *Ari naiz lan egiten* puede sonar mejor que *lan egiten ari naiz* según la frase, pero ambos son correctos. El error es decir *lan egiten naiz*.
 
 ### 3. Perpaus erlatiboa
@@ -149,7 +149,7 @@ Cuando termines de redactar, antes de entregar, pasa **dos lecturas distintas**:
 Recorre el texto con un objetivo único cada vez:
 
 1. **Verbos.** Subraya cada auxiliar y comprueba la concordancia con sujeto y objeto.
-2. **Ergatibos.** Cada *-k / -ek* tiene que casar con un verbo NOR-NORK.
+2. **Ergatibos.** Cada *-k / -ek* de sujeto NORK tiene que casar con un verbo NOR-NORK (el plural NOR también acaba en *-ak*).
 3. **Conectores.** ¿He repetido alguno innecesariamente?
 4. **Ortografía.** *h, tx/tz/ts, r/rr*.
 5. **Repeticiones léxicas.** Sustituye dos o tres por sinónimos.

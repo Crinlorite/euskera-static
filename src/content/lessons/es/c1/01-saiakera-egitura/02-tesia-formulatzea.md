@@ -43,7 +43,6 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: 'Nire ustez, ...', es: 'En mi opinión, ...' }
-      - { eu: 'Nire iritziz, ...', es: 'A mi juicio, ...' }
       - { eu: 'Defendatzen dudana zera da:', es: 'Lo que defiendo es:' }
       - { eu: 'Argi dago...', es: 'Está claro que...' }
       - { eu: 'Zalantzarik gabe...', es: 'Sin duda...' }

@@ -11,7 +11,7 @@ covers: [c1-precision-synonyms]
 exercises:
   - id: ex-c1-erre-03-mc1
     type: multiple-choice
-    prompt: '"Auzi honek ___ ondorioak izan ditzake belaunaldien artean." ¿Qué adjetivo encaja con tono más C1?'
+    prompt: '"Auzi honek ondorio ___ izan ditzake belaunaldien artean." ¿Qué adjetivo encaja con tono más C1?'
     options:
       - 'handi'
       - 'sakon'
@@ -95,7 +95,7 @@ C1 es **precisión**. La diferencia entre "*aldaketa handia*" y "*aldaketa sakon
 
 ## Adjetivos para "intenso, fuerte, importante"
 
-Cinco palabras que NO son intercambiables del todo:
+Seis palabras que NO son intercambiables del todo:
 
 | Adjetivo | Matiz |
 |---|---|
@@ -134,7 +134,7 @@ Aplícalos a *aldaketa* (cambio):
 | Verbo | Uso |
 |---|---|
 | **areagotu** | Aumentar, intensificarse. *Tirabirak areagotu dira.* |
-| **eskuratu** | Lograr, obtener. *Eskuragarri dauden datuak.* |
+| **eskuratu** | Lograr, obtener. *Datuak eskuratu dituzte.* |
 | **eragin** | Producir, causar. *Erabakiak ondorioak eragin ditu.* |
 | **bideratu** | Encauzar, dirigir. *Konponbidera bideratu nahi dugu auzia.* |
 | **azpimarratu** | Subrayar, destacar. *Azpimarratu beharrekoa da...* |

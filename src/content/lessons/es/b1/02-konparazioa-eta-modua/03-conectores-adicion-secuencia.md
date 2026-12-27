@@ -38,7 +38,7 @@ exercises:
   - id: ex-b1-kn-03-fb1
     type: fill-in-blank
     prompt: 'Para empezar... → ___, garrantzitsua da hau aipatzea.'
-    answers: [Lehenik, Hasteko, Lehen-lehenik, Lehenik eta behin]
+    answers: [Lehenik, Hasteko, Lehen-lehenik, Lehenik eta behin, lehenengo, lehenbizi]
     explanation: '*Lehenik* o *Hasteko* abren una enumeración o argumentación. Ambos válidos en B1; también valen las formas reforzadas *lehen-lehenik* y *lehenik eta behin*.'
   - id: ex-b1-kn-03-fc
     type: flashcards
@@ -92,7 +92,7 @@ Para ordenar pasos, ideas, etapas:
 |---|---|---|
 | **lehenik** (primero) | **ondoren** (a continuación) | **azkenik** (finalmente) |
 | **hasteko** (para empezar) | **gero** (luego) | **amaitzeko** (para terminar) |
-| **lehen-lehenik** (lo primero) | **jarraian** (seguidamente) | **azken finean** (al final) |
+| **lehen-lehenik** (lo primero) | **jarraian** (seguidamente) | **azkenik** (por último) |
 | **hasieran** (al principio) | **bitartean** (mientras tanto) | **bukatzeko** (para acabar) |
 
 ### Ejemplo de uso
@@ -119,7 +119,7 @@ Cuando das ejemplos:
 
 - **adibidez** — por ejemplo (más usado oral)
 - **esate baterako** — por ejemplo (escrito)
-- **kasu** — por ejemplo (locución)
+- **esaterako** — por ejemplo
 - **hala nola** — tales como, así como
 - **besteak beste** — entre otros
 

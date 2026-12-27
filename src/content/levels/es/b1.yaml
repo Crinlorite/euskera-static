@@ -9,9 +9,9 @@ curriculum:
   - { id: subord-temporal, title: 'Subordinadas temporales (-(e)nean, baino lehen, ondoren, bitartean)' }
   - { id: subord-causal, title: 'Subordinadas causales (-(e)lako, izan ere, zeren)' }
   - { id: subord-final, title: 'Subordinadas finales (-tzeko, -tzearren)' }
-  - { id: subord-concessive, title: 'Subordinadas concesivas (nahiz eta, arren, baina)' }
+  - { id: subord-concessive, title: 'Subordinadas concesivas (nahiz eta, arren)' }
   - { id: subord-conditional, title: 'Subordinadas condicionales reales (ba- + verbo)' }
-  - { id: relative-clauses, title: 'Oraciones de relativo con -(e)n (etorri den lagunak)' }
+  - { id: relative-clauses, title: 'Oraciones de relativo con -(e)n (etorri den laguna)' }
   - { id: completive-ela, title: 'Completivas con -(e)la y -(e)nik (uste dut datorrela / ez dut uste datorrenik)' }
   # Pasados completos
   - { id: past-nor, title: 'Iragana NOR (nintzen, hintzen, zen, ginen, zinen, zineten, ziren)' }
@@ -29,7 +29,7 @@ curriculum:
   - { id: imperative-advanced, title: 'Agintera landua (zatoz, ekarri, har ezazu, eros itzazu)' }
   # Voz pasiva y construcciones impersonales
   - { id: passive-construction, title: 'Pasiboa: izan + partizipioa (eraikina eraikia izan zen)' }
-  - { id: impersonal-da, title: 'Inpertsonala: -tzen da (hemen euskara hitz egiten da)' }
+  - { id: impersonal-da, title: 'Inpertsonala: -tzen da (hemen euskaraz hitz egiten da)' }
   - { id: passive-resultative, title: 'Erresultatiboa: -ta / -(r)ik (ateak itxita daude, gauzak eginda)' }
   # Comparación y modo
   - { id: comparative-superior, title: 'Konparatibo gorenak (baino ...-ago, askoz -ago)' }
@@ -40,7 +40,7 @@ curriculum:
   # Conectores complejos
   - { id: connectors-addition, title: 'Gehigarrizko juntagailuak (gainera, are gehiago, halaber)' }
   - { id: connectors-contrast, title: 'Aurkaritzakoak (ordea, aitzitik, alabaina, hala ere)' }
-  - { id: connectors-cause, title: 'Kausazkoak (zeren, izan ere, hortaz, beraz, ondorioz)' }
+  - { id: connectors-cause, title: 'Kausazkoak eta ondoriozkoak (zeren, izan ere, hortaz, beraz, ondorioz)' }
   - { id: connectors-sequence, title: 'Sekuentzia: lehenik, ondoren, azkenik, amaitzeko' }
   - { id: discourse-markers, title: 'Diskurtso-markatzaileak (nire ustez, hau da, alegia, esate baterako)' }
   # Mediación e interacción

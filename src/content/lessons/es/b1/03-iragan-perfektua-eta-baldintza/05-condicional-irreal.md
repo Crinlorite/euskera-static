@@ -111,7 +111,7 @@ La condicional irreal expresa **hipótesis improbables o imposibles** ("si tuvie
 - *Diru gehiago **banu**, etxe handi bat **erosiko nuke**.* — Si tuviera más dinero, compraría una casa grande.
 - *Zu **banintz**, ez **nintzateke** joango.* — Si yo fuera tú, no iría.
 - *Anboto hemen **balego**, lasaiago **egongo ginateke**.* — Si Anboto estuviera aquí, estaríamos más tranquilos.
-- *Garazi etxean **balitz**, deituko **lioke**.* — Si Garazi estuviera en casa, le llamaría.
+- *Garazi etxean **balitz**, deituko **nioke**.* — Si Garazi estuviera en casa, le llamaría.
 
 ## Irreal pasado: izan ba- + ko ...-keen
 
@@ -153,7 +153,7 @@ En B1 lo más útil: dominar *baneki / baleki* (saber).
 | Real (posible) | Irreal (improbable) |
 |---|---|
 | *Diru gehiago **badut**, **erosiko dut**.* (Si tengo más dinero, lo compraré.) | *Diru gehiago **banu**, **erosiko nuke**.* (Si tuviera más dinero, lo compraría.) |
-| *Etortzen **bada**, deituko dut.* | *Etorriko **balitz**, deituko nioke.* |
+| *Etortzen **bada**, deituko diot.* | *Etorriko **balitz**, deituko nioke.* |
 | *Asko **badakizu**, **gaindituko duzu**.* | *Asko **bazeneki**, **gaindituko zenuke**.* |
 
 ## Usos típicos en B1

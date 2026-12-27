@@ -15,7 +15,7 @@ exercises:
     options:
       - 'Porque alarga el desarrollo y rellena espacio.'
       - 'Porque demuestra que el autor ha considerado posturas opuestas y elige conscientemente la suya.'
-      - 'Porque está obligatorio en el examen IVAP.'
+      - 'Porque es obligatorio en el examen IVAP.'
       - 'Porque debilita la tesis del autor para parecer humilde.'
     answer: 1
     explanation: 'El contraargumento bien refutado muestra rigor y madurez argumentativa, no debilidad.'
@@ -38,7 +38,7 @@ exercises:
       - 'Halaber'
       - 'Gainera'
     answer: 1
-    explanation: '"Hala ere", "dena den" y "ordea" son lokailu aurkaritzakoak — marcan oposición, propias de la refutación.'
+    explanation: '"Hala ere", "dena den" y "ordea" son *aurkaritzako lokailuak* — marcan oposición, propias de la refutación.'
   - id: ex-c1-argu-03-mc4
     type: multiple-choice
     prompt: '"Egia da telelanak isolamendu-arriskua dakarrela, baina arrisku hori arautu egin daiteke ohiko bilerekin eta bulego-egun puntualekin." ¿Qué patrón sigue?'

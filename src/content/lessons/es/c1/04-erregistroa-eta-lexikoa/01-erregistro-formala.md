@@ -57,7 +57,7 @@ exercises:
       - { eu: 'kaka zaharra', es: 'porquería (coloquial) → kalitate eskaseko (formal)' }
       - { eu: 'rollo', es: 'rollo, asunto pesado → kontu, afera (formal)' }
       - { eu: 'mogollón', es: 'mogollón → asko, kopuru handian (formal)' }
-      - { eu: 'tipo bat', es: 'un tipo → pertsona bat, gizon-emakume bat (formal)' }
+      - { eu: 'tipo bat', es: 'un tipo → pertsona bat, gizon bat (formal)' }
   - id: ex-c1-erre-01-fc
     type: flashcards
     cards:
@@ -104,7 +104,7 @@ Convertir verbos en sustantivos da densidad.
 | Verbal | Nominal |
 |---|---|
 | *erabakitzea zaila da* | *erabakia ez da erraza* |
-| *aldatzea behar da* | *aldaketa beharrezkoa da* |
+| *aldatu behar da* | *aldaketa beharrezkoa da* |
 | *negoziatzeko gaitasuna* | *negoziaziorako gaitasuna* |
 
 ### Subordinación compleja

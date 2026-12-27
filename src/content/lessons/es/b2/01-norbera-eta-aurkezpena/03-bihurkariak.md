@@ -21,14 +21,14 @@ exercises:
     explanation: 'La construcción reflexiva es **norbera + bere burua + verbo transitivo**: *neure burua ezagutu dut* (literalmente "he conocido mi cabeza", es decir, a mí mismo).'
   - id: ex-b2-norb3-mc2
     type: multiple-choice
-    prompt: '"Se ha vestido" (él/ella, sin ayuda):'
-    options: ['Jantzi du', 'Bere burua jantzi da', 'Bere burua jantzi du', 'Jantzia da']
+    prompt: '"Se ha herido a sí mismo" (con *buru*):'
+    options: ['Zauritu du', 'Bere burua zauritu da', 'Bere burua zauritu du', 'Zauria da']
     answer: 2
-    explanation: 'Con la idea reflexiva explícita, *bere burua jantzi du*: el auxiliar es transitivo (NOR-NORK). Sin reflexivo explícito, lo habitual es *jantzi da*.'
+    explanation: 'Con la idea reflexiva explícita, *bere burua zauritu du*: el auxiliar es transitivo (NOR-NORK). Sin reflexivo explícito, también se dice *zauritu da*; con otros verbos es lo normal (*jantzi da*, "se ha vestido").'
   - id: ex-b2-norb3-fb1
     type: fill-in-blank
     prompt: '"Vosotros os engañáis a vosotros mismos" — ____________ buruak engainatzen dituzue.'
-    answers: [Zeuen, zeuen, ZEUEN]
+    answers: [Zeuen, zeuen, ZEUEN, zuen]
     explanation: 'Plural reflexivo de 2ª persona = *zeuen* (o *zuen* en variante menos enfática). El objeto reflexivo es *zeuen buruak* (vuestras cabezas).'
   - id: ex-b2-norb3-fc
     type: flashcards
@@ -104,7 +104,7 @@ Aunque la traducción castellana lleve *me, te, se*, el verbo en euskera **es tr
 | Dativo (NORI) | *Neure buruari galdetu diot.* — Me he preguntado a mí mismo/a. |
 | Genitivo (NOREN) | *Bere buruaren alde mintzatu zen.* — Habló a favor de sí mismo/a. |
 | Instrumental (-z) | *Bere buruaz fidatzen da.* — Se fía de sí mismo/a. |
-| Inesivo (-an) | *Bere buruan pentsatu zuen.* — Pensó en sí mismo/a. |
+| Inesivo (-an) | *Bere buruarengan pentsatu zuen.* — Pensó en sí mismo/a. |
 
 ## Casos especiales
 

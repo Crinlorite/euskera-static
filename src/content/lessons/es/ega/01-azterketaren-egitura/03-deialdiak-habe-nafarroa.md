@@ -14,7 +14,7 @@ exercises:
     prompt: ¿Quién convoca el EGA en la Comunidad Foral de Navarra?
     options:
       - HABE (Helduen Alfabetatze eta Berreuskalduntzerako Erakundea)
-      - Hezkuntza Departamentua (Gobierno de Navarra)
+      - Hezkuntza Departamentua
       - Eusko Jaurlaritzako Hezkuntza Saila
       - Euskaltzaindia
     answer: 1

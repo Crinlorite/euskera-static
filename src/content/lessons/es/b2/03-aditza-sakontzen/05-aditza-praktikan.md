@@ -21,7 +21,7 @@ exercises:
     explanation: 'Las tres encajan: el matiz cambia (genérico, en el momento de llegar, una vez allí), pero gramaticalmente son válidas.'
   - id: ex-b2-adi5-mc2
     type: multiple-choice
-    prompt: 'Identifica la frase con más errores:'
+    prompt: 'Identifica la frase incorrecta:'
     options:
       - "Esan dit etortzen denean deituko nauela"
       - "Esan dit etortzen denean deituko didala"
@@ -32,26 +32,26 @@ exercises:
   - id: ex-b2-adi5-fb1
     type: fill-in-blank
     prompt: '"Sabíamos que se había olvidado del libro" — Bagenekien liburua ahaztu ___________.'
-    answers: [zitzaiola, ZITZAIOLA]
+    answers: [zitzaiola, ZITZAIOLA, zuela]
     explanation: '*Ahaztu* en sentido involuntario es NOR-NORI: pasado *zitzaion* + completiva *-la* = *zitzaiola*.'
   - id: ex-b2-adi5-fc
     type: flashcards
     cards:
       - { eu: esan zidan etorriko zela, es: me dijo que vendría }
-      - { eu: galdetu zidan ondo nengoen, es: me preguntó si estaba bien }
+      - { eu: galdetu zidan ea ondo nengoen, es: me preguntó si estaba bien }
       - { eu: gomendatu zidan jateko, es: me recomendó comer }
       - { eu: agindu zidan etortzeko, es: me ordenó venir }
       - { eu: iruditu zitzaion polita zela, es: le pareció que era bonito }
       - { eu: ahaztu zitzaion deitzea, es: se le olvidó llamar }
       - { eu: gertatu zitzaion bidean, es: le ocurrió por el camino }
-      - { eu: itxaron diot etortzeko, es: he esperado a que viniera }
+      - { eu: itxaron diot etorri arte, es: he esperado a que viniera }
   - id: ex-b2-adi5-mp
     type: match-pairs
     pairs:
-      - { eu: deitu dit, es: me ha llamado (a mí) }
-      - { eu: deitu nau, es: me ha llamado / convocado }
+      - { eu: deitu dit, es: me ha llamado (por teléfono) }
+      - { eu: deitu nau, es: me ha convocado }
       - { eu: ekarri dit, es: me lo ha traído }
-      - { eu: ekarri nau, es: me ha traído (a mí mismo/a) }
+      - { eu: ekarri nau, es: me ha traído (a mí) }
       - { eu: ahaztu zait, es: se me ha olvidado }
 ---
 
@@ -117,7 +117,7 @@ Cambios:
 Memoriza estas como **plantillas**:
 
 - *Esan zidan ___ zela.* — Me dijo que era ___.
-- *Galdetu zidan ___ nintzen.* — Me preguntó si yo estaba ___.
+- *Galdetu zidan ea ___ nengoen.* — Me preguntó si yo estaba ___.
 - *Iritsi nintzenean, ___ zegoen.* — Cuando llegué, había ___.
 - *Bukatu ondoren, ___ egingo dugu.* — Después de terminar, haremos ___.
 - *Gomendatu dit ___ -tzeko.* — Me ha recomendado ___.
@@ -144,7 +144,6 @@ Tres frases que comprimen toda la mecánica del estilo indirecto + completivas.
 |---|---|
 | *Esan dit etortzen* (sin -la) | *Esan dit etortzen **dela***. |
 | *Galdetu dit non bizi naiz* (sin -en) | *Galdetu dit non bizi **naizen***. |
-| *Ahaztu dut etortzea* (régimen mal) | *Ahaztu **zait** etortzea*. |
 | *Iritsi nintzen denean* (mal lugar de -en) | *Iritsi **nintzenean***. |
 | *Esan zuela* (sin sujeto principal) | *Esan **zuen** etorriko **zela***. |
 

@@ -108,7 +108,7 @@ Estructura por párrafo:
 
 Ejemplo de un argumento (de los dos o tres del texto):
 
-> ***Lehenik eta behin***, *adin horretako haurrek ez dute oraindik nahikoa heldutasun pantaila baten erabilera kudeatzeko. Nahiz eta gurasoek mugak jartzen saiatu, ikerketek erakutsi dutenez, gehienek ezin diote tentazioari eutsi.* ***Adibidez***, *Eusko Jaurlaritzaren 2024ko txosten batek dioenez, hamarretik bostek baino gehiagok bi ordutik gora pasatzen dituzte mugikor aurrean.*
+> ***Lehenik eta behin***, *adin horretako haurrek ez dute oraindik nahikoa heldutasun pantaila baten erabilera kudeatzeko. Nahiz eta gurasoak mugak jartzen saiatu, ikerketek erakutsi dutenez, gehienek ezin diote tentazioari eutsi.* ***Adibidez***, *Eusko Jaurlaritzaren 2024ko txosten batek dioenez, hamarretik bostek baino gehiagok bi ordutik gora pasatzen dituzte mugikor aurrean.*
 
 ### Conectores de orden (oso erabilgarriak)
 

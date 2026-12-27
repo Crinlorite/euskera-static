@@ -77,7 +77,7 @@ Las oraciones de relativo en euskera funcionan al revés que en castellano: el "
 | El libro **que estoy leyendo** | **irakurtzen ari naizen** liburua |
 | La casa **donde vivo** | **bizi naizen** etxea |
 
-Es exactamente el mismo sufijo -**(e)n** que ya viste en *-(e)nean* (cuando) y *-(e)netik* (desde que). Pegado solo, marca **relativo**.
+Es exactamente el mismo sufijo -**(e)n** que ya viste en *-(e)nean* (cuando). Pegado solo, marca **relativo**.
 
 ## Pasos para construir un relativo
 

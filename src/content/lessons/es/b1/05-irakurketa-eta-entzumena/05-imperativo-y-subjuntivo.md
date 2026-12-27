@@ -33,7 +33,7 @@ exercises:
     explanation: '*Etor dadin* = subjuntivo de *etorri* en 3ª persona. La estructura *nahi dut + ... dadin* expresa deseo. En el habla se dice más *etortzea nahi dut*.'
   - id: ex-b1-ul-05-fb1
     type: fill-in-blank
-    prompt: 'Imperativo de "esan" para "tú": ___'
+    prompt: '¡Di la verdad! (tú) → ___ egia!'
     answers: [Esan, Esan ezazu, Esazu]
     explanation: 'El imperativo más común usa el participio: *esan* (di). Forma cuidada: *esan ezazu*. También existe la forma sintética *esazu*.'
   - id: ex-b1-ul-05-fc
@@ -104,10 +104,10 @@ Cuando quieres dar más cuerpo al mandato (registro escrito, instrucciones, form
 
 ## El imperativo negativo
 
-> **Ez** + participio (*Ez etorri!*) o **ez** + forma con auxiliar (*Ez zaitez etorri!*). Las formas sintéticas no se pueden negar: no se dice *Ez zatoz!* ni *Ez zoaz!*
+> **Ez** + participio (*Ez etorri!*) o **ez** + forma con auxiliar (*Ez zaitez etor!*). Las formas sintéticas no se pueden negar: no se dice *Ez zatoz!* ni *Ez zoaz!*
 
 - *Ez egin hori!* — ¡No hagas eso!
-- *Ez ezazu zabaldu!* — ¡No lo abras! (cuidado)
+- *Ez ezazu zabal!* — ¡No lo abras! (cuidado)
 - *Ez sartu!* — ¡No entres!
 - *Ez itxi atea, mesedez.* — No cierres la puerta, por favor.
 

@@ -46,7 +46,7 @@ exercises:
     pairs:
       - { eu: Agurgarria, es: Estimado/a }
       - { eu: Adeitasunez, es: Atentamente }
-      - { eu: Zinez agurtzen zaituen, es: Le saluda atentamente }
+      - { eu: Zinez agurtzen zaituen, es: "Le saluda atentamente (+ firma con -k)" }
       - { eu: Sinadura, es: Firma }
       - { eu: Gaia, es: Asunto }
 ---
@@ -59,7 +59,7 @@ Una **carta formal** (*gutun formala*) sigue siempre la misma estructura. Saberl
 1. DATA ETA TOKIA          → Donostian, 2026ko otsailaren 12an
 2. IGORLEA                 → tus datos
 3. HARTZAILEA              → datos del destinatario
-4. GAIA                    → "Asunto: ..."
+4. GAIA                    → "Gaia: ..."
 5. AGURRA                  → "Agurgarria:"
 6. GORPUTZA                → cuerpo de la carta
 7. AGUR-FORMULA + SINADURA → "Adeitasunez, Garazi Etxeberria"

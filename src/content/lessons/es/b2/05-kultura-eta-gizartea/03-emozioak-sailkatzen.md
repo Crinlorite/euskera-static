@@ -116,7 +116,7 @@ Cada emoción tiene **sustantivo + verbo + adjetivo**:
 | Forma | Ejemplo |
 |---|---|
 | Sustantivo: *poza* | *Pozez beterik nago.* (Estoy lleno de alegría) |
-| Adjetivo: *pozik* | *Pozik nago.* (Estoy contento) |
+| Adverbio: *pozik* | *Pozik nago.* (Estoy contento) |
 | Verbo: *poztu* | *Asko poztu naiz.* (Me he alegrado mucho) |
 | Acción: *pozez ari* | *Pozez ari da kantatzen.* (Está cantando de alegría) |
 

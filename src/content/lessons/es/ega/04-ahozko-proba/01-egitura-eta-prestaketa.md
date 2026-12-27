@@ -27,7 +27,7 @@ exercises:
     explanation: 'Hay 30 minutos de prestaketa para leer/escuchar/ver el texto-input asignado y planificar la exposición.'
   - id: ex-eg-ah1-mc3
     type: multiple-choice
-    prompt: 'Durante los 30 min de prestaketa, ¿qué se puede hacer?'
+    prompt: 'Durante la *prestaketa*, ¿qué se puede hacer?'
     options:
       - Escribir el discurso entero palabra por palabra.
       - Leer el texto y tomar notas en el papel proporcionado.

@@ -27,9 +27,9 @@ exercises:
     explanation: 'La carta de queja efectiva expone hechos concretos con tono firme y respetuoso. Los insultos invalidan la queja.'
   - id: ex-b2-gut3-fb1
     type: fill-in-blank
-    prompt: '"Esto no se puede aceptar" — Hau ezin daiteke ___________.'
+    prompt: '"Esto no se puede aceptar" — Hau ezin da ___________.'
     answers: [onartu, ONARTU]
-    explanation: '*Onartu* = aceptar. *Ezin daiteke onartu* es una fórmula firme habitual en cartas de queja.'
+    explanation: '*Onartu* = aceptar. *Ezin da onartu* es una fórmula firme habitual en cartas de queja.'
   - id: ex-b2-gut3-fc
     type: flashcards
     cards:
@@ -43,7 +43,7 @@ exercises:
       - { eu: konponbidea, es: solución }
       - { eu: neurriak hartu, es: tomar medidas }
       - { eu: berriz gerta ez dadin, es: para que no vuelva a ocurrir }
-      - { eu: ezin daiteke onartu, es: no se puede aceptar }
+      - { eu: ezin da onartu, es: no se puede aceptar }
       - { eu: ez dut jaso, es: no he recibido }
   - id: ex-b2-gut3-mp
     type: match-pairs
