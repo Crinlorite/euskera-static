@@ -64,7 +64,7 @@ exercises:
       - { eu: eskertu, es: agradecer }
       - { eu: adeitasunez, es: atentamente }
       - { eu: begirunez, es: con respeto }
-      - { eu: agur bero bat, es: un saludo cordial (informal) }
+      - { eu: agur bero bat, es: un saludo cordial (para despedirse) }
       - { eu: muxu handi bat, es: un beso grande (informal) }
       - { eu: zer moduz?, es: ¿qué tal? }
 ---
@@ -118,8 +118,9 @@ Se usa para queja, reclamación, petición o solicitud a una administración, em
 
 - *Adeitasunez,*
 - *Begirunez,*
-- *Agur bero bat,* (semi-formal)
-- *Eskerrik asko, agur t'erdi.* (NO en formal)
+- *Agur bero bat,* (más cordial)
+
+*Agur t'erdi* no va aquí: es un saludo para empezar, no una despedida.
 
 ### Lo que se PENALIZA
 
@@ -173,7 +174,7 @@ Se usa para situaciones informales: contar algo a un amigo, agradecer, invitar, 
 ```
 Donostia, 2026ko maiatzaren 8a.
 
-Udaleko Zerbitzu agurgarriak,
+Jaun-andre agurgarriak,
 
 Eskutitz honen bidez azken hilabetean nire auzoan
 gertatzen ari den arazo bati buruzko kexa adierazi

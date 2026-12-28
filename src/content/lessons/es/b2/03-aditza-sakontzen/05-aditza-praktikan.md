@@ -23,12 +23,12 @@ exercises:
     type: multiple-choice
     prompt: 'Identifica la frase incorrecta:'
     options:
-      - "Esan dit etortzen denean deituko nauela"
+      - "Galdetu zidan non bizi nintzela"
       - "Esan dit etortzen denean deituko didala"
       - "Esan zidan etorri zenean deituko zidala"
-      - "Galdetu zidan non bizi nintzen"
+      - "Esan dit etortzen denean deituko nauela"
     answer: 0
-    explanation: '*Deitu* en sentido "llamar por teléfono" pide dativo (NOR-NORI-NORK): *deituko didala* ("me llamará a mí"). *Deituko nauela* sería "me llamará en el sentido de me invocará / me requerirá", incorrecto en este contexto.'
+    explanation: 'Con *galdetu*, la pregunta indirecta lleva *-(e)n*: *Galdetu zidan non bizi **nintzen***. La marca *-(e)la* es para lo que se afirma. Ojo: *deitu* admite los dos auxiliares, así que *deituko didala* y *deituko nauela* son correctas.'
   - id: ex-b2-adi5-fb1
     type: fill-in-blank
     prompt: '"Sabíamos que se había olvidado del libro" — Bagenekien liburua ahaztu ___________.'
@@ -48,8 +48,8 @@ exercises:
   - id: ex-b2-adi5-mp
     type: match-pairs
     pairs:
-      - { eu: deitu dit, es: me ha llamado (por teléfono) }
-      - { eu: deitu nau, es: me ha convocado }
+      - { eu: telefonoz deitu dit, es: me ha llamado por teléfono }
+      - { eu: bilerara deitu nau, es: me ha convocado a la reunión }
       - { eu: ekarri dit, es: me lo ha traído }
       - { eu: ekarri nau, es: me ha traído (a mí) }
       - { eu: ahaztu zait, es: se me ha olvidado }

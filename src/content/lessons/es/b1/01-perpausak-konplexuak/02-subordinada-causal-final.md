@@ -86,7 +86,7 @@ Responde a *zergatik?* ("¿por qué?"). Se pega al verbo igual que -**enean**, p
 
 > radical del verbo (-tu, -tzen) + -**tzeko**
 
-Responde a *zertarako?* ("¿para qué?"). El verbo subordinado va en forma nominal (verbal noun), no conjugado.
+Responde a *zertarako?* ("¿para qué?"). El verbo subordinado va en forma nominal (sustantivo verbal), no conjugado.
 
 - *Liburu hau **erosi dut** euskara **ikasteko**.* — He comprado este libro **para aprender** euskera.
 - *Dirua aurreztu nuen oporretan **joateko**.* — Ahorré dinero **para irme** de vacaciones.

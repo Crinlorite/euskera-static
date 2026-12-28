@@ -62,12 +62,12 @@ exercises:
   - id: ex-c1-loka-02-mp
     type: match-pairs
     pairs:
-      - { eu: 'hala ere', es: 'sin embargo (concesivo)' }
-      - { eu: 'ordea', es: 'en cambio, por el contrario' }
-      - { eu: 'aldiz', es: 'en cambio (paralelo)' }
+      - { eu: 'hala ere', es: 'sin embargo' }
+      - { eu: 'aldiz', es: 'en cambio' }
       - { eu: 'aitzitik', es: 'al contrario' }
-      - { eu: 'ostera', es: 'en cambio (escrito)' }
-      - { eu: 'dena den', es: 'en cualquier caso, aun así' }
+      - { eu: 'dena den', es: 'en cualquier caso' }
+      - { eu: 'baina', es: 'pero' }
+      - { eu: 'nahiz eta...', es: 'aunque...' }
   - id: ex-c1-loka-02-fc
     type: flashcards
     cards:

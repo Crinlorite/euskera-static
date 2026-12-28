@@ -46,7 +46,7 @@ exercises:
     pairs:
       - { eu: Agurgarria, es: Estimado/a }
       - { eu: Adeitasunez, es: Atentamente }
-      - { eu: Zinez agurtzen zaituen, es: "Le saluda atentamente (+ firma con -k)" }
+      - { eu: Zinez agurtzen zaitu, es: "Le saluda atentamente (+ firma con -k)" }
       - { eu: Sinadura, es: Firma }
       - { eu: Gaia, es: Asunto }
 ---
@@ -141,7 +141,7 @@ Las fórmulas finales más frecuentes, **de menos a más formal**:
 | *Agurrak,* | Neutra-cordial |
 | *Adeitasunez,* | Estándar formal |
 | *Begirunez,* | Formal con respeto |
-| *Zinez agurtzen zaituen X-(e)k* | Muy formal, antigua |
+| *Zinez agurtzen zaitu X-(e)k* | Muy formal, antigua |
 
 Después, **firma** (escrita o digital) y **nombre y apellidos** debajo. Si firmas en nombre de una entidad, añade tu cargo:
 

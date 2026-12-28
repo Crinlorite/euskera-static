@@ -94,7 +94,7 @@ Es el grupo donde más bajan las notas. Errores típicos:
 - **Habitual vs reciente.** *Lan egiten dut* (trabajo, hábito) vs *lan egin dut* (he trabajado, reciente).
 - **Futuro mal marcado.** *Joango naiz* (correcto) vs *joatuko naiz* (incorrecto).
 - **Aspektu burutua (perfectivo)** mal usado: *eskola hasi da* vs *eskola hasten da* según contexto temporal.
-- **Progresivo descuidado.** *Ari naiz lan egiten* puede sonar mejor que *lan egiten ari naiz* según la frase, pero ambos son correctos. El error es decir *lan egiten naiz*.
+- **Progresivo descuidado.** El orden neutro es *lan egiten ari naiz*. El error es decir *lan egiten naiz*.
 
 ### 3. Perpaus erlatiboa
 

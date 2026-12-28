@@ -11,7 +11,7 @@ covers: [ega-vocab-screening, ega-grammar-screening]
 exercises:
   - id: ex-eg-at5-mc1
     type: multiple-choice
-    prompt: 'Aukeratu zuzena: "Hori ___ da, baina nik beste iritzi bat daukat".'
+    prompt: 'Aukeratu zuzena: "Haren iritzia proposamenaren ___ da. Ni, ordea, kontra nago".'
     options: [aldekoa, alderdikoa, alderantzizkoa, alde-ezetz]
     answer: 0
     explanation: '"Aldekoa" significa "favorable / a favor"; encaja con la oración. *Alderdikoa* es "del partido / del bando", *alderantzizkoa* "lo contrario".'

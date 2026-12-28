@@ -63,11 +63,11 @@ Las **oraciones reflexivas** (*perpaus bihurkariak*) son aquellas en las que suj
 | ni | *neure burua* | a mí mismo/a |
 | zu | *zeure burua* | a ti mismo/a |
 | hura | *bere burua* | a sí mismo/a |
-| gu | *geure buruak* | a nosotros mismos/as |
-| zuek | *zeuen buruak* | a vosotros mismos/as |
-| haiek | *beren buruak* | a sí mismos/as |
+| gu | *geure burua / buruak* | a nosotros mismos/as |
+| zuek | *zeuen burua / buruak* | a vosotros mismos/as |
+| haiek | *beren burua / buruak* | a sí mismos/as |
 
-> En euskera estándar **gu, zuek, haiek** llevan **buruak** en plural: cada uno tiene su propia "cabeza". Pero también se ve *beren burua* (con *burua* en singular) tras un sujeto plural.
+> Con **gu, zuek, haiek** valen las dos formas: **burua** en singular, que es la más usada (*geure burua engainatzen dugu*), y **buruak** en plural (*geure buruak engainatzen ditugu*). El auxiliar cambia con el número que elijas.
 
 ## Posesivos: nire vs neure
 

@@ -19,7 +19,7 @@ curriculum:
   - { id: past-nor-nori, title: 'Iragana NOR-NORI (zitzaidan, zitzaizun, zitzaion, zitzaigun, zitzaizuen, zitzaien)' }
   - { id: past-perfective, title: 'Iragan burutua (galdu nuen, etorri zen)' }
   - { id: past-imperfective, title: 'Iragan ez-burutua (galtzen nuen, etortzen zen)' }
-  - { id: pluperfect, title: 'Aspaldiko iragana / pluskuanperfektua (galdu izan nuen)' }
+  - { id: pluperfect, title: 'Aspaldiko iragana / pluskuanperfektua (galdua nuen)' }
   # Condicional y modos
   - { id: conditional-real, title: 'Baldintza erreala (etortzen bada, etorriko da)' }
   - { id: conditional-irreal-present, title: 'Baldintza irreala oraina (etorriko balitz, joango ginateke)' }

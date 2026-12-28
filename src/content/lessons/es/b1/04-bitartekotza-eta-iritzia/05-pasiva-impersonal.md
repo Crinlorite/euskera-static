@@ -103,7 +103,7 @@ Es pasiva "fuerte" — más típica de textos escritos, periodismo, textos insti
 
 ## Resultativo con -ta
 
-> partizipioa + -**ta** + **egon**
+> partizipioa + -**ta** (-**da** tras *-n*: *egin → eginda*) + **egon**
 
 Expresa **el estado resultante** de una acción. No la acción en sí, sino el "resultado" que queda.
 

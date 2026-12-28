@@ -13,8 +13,8 @@ exercises:
     type: multiple-choice
     prompt: '"Auzi honek ondorio ___ izan ditzake belaunaldien artean." ¿Qué adjetivo encaja con tono más C1?'
     options:
-      - 'handi'
-      - 'sakon'
+      - 'handiak'
+      - 'sakonak'
       - 'pila bateko'
       - 'beste batzuk'
     answer: 1

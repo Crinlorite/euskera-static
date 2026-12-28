@@ -14,7 +14,7 @@ exercises:
     prompt: '¿Qué tipo de introducción usa el ejemplo "Zenbat aldiz entzun dugu mugikorrak gure umeen kontzentrazioa hondatzen ari direla?"?'
     options:
       - 'Galdera erretorikoa (pregunta retórica).'
-      - 'Datu-eragilea (apertura con dato impactante).'
+      - 'Datu deigarria (apertura con dato impactante).'
       - 'Definizio teknikoa.'
       - 'Anekdota pertsonala.'
     answer: 0
@@ -43,7 +43,7 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: galdera erretorikoa, es: pregunta retórica }
-      - { eu: datu-eragilea, es: dato impactante de apertura }
+      - { eu: datu deigarria, es: dato impactante de apertura }
       - { eu: kontestualizazioa, es: contextualización del tema }
       - { eu: definizio iradokitzailea, es: definición sugerente }
       - { eu: aipu esanguratsua, es: cita significativa }
@@ -73,7 +73,7 @@ La opción más segura: situar el tema en el momento, en la sociedad o en un sec
 Ventaja: encaja con cualquier tema.
 Riesgo: si abusas del "azken urteotan...", la apertura suena automática.
 
-## 2. Datu-eragilea
+## 2. Datu deigarria
 
 Abrir con un número, un porcentaje o un hecho que descoloque al lector.
 

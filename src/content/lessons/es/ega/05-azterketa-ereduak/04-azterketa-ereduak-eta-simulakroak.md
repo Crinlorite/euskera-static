@@ -110,13 +110,13 @@ Marca la opción correcta:
 
 > Respuesta: **a) onartu** ("aceptar" partizipioa) + *behar genuke* (deberíamos). Construcción modal.
 
-**4.** *Aurreko inkesta baten arabera, gazteen ___ etxean bizi dira oraindik.*
+**4.** *Aurreko inkesta baten arabera, gazte ___ etxean bizi dira oraindik.*
 - a) bost laurdenak
 - b) hiru laurden
 - c) erdi
 - d) gehienak
 
-> Respuesta: **d) gehienak** ("la mayoría"). *Bost laurdenak* es una fracción imposible, y *hiru laurden* y *erdi* necesitarían determinante (*hiru laurdenak*, *erdiak*).
+> Respuesta: **d) gehienak**: *gazte gehienak* = "la mayoría de los jóvenes". Las fracciones piden genitivo y determinante (*gazteen hiru laurdenak*, *gazteen erdiak*), y *bost laurdenak* es además una fracción imposible.
 
 **5.** *Hori da, ___, gehien kezkatzen nauena.*
 - a) izan ere

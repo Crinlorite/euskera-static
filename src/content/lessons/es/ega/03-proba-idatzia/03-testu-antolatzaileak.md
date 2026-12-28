@@ -150,8 +150,11 @@ Esta lección recoge la **lista canónica** que conviene aprender de memoria, or
 - *…-(e)lako*
 - *-(e)la eta*
 - *-t(z)eagatik*
-- *Horregatik*
 - *Izan ere,*
+
+Y para pasar de la razón a la consecuencia:
+
+- *Horregatik*
 - *Hori dela eta,*
 - *Beraz, / Hortaz,*
 
@@ -199,7 +202,6 @@ Esta lección recoge la **lista canónica** que conviene aprender de memoria, or
 - *… ere bai*
 - *ez ezik … ere*
 - *Egia da, hala ere,*
-- *Izan ere,*
 - *(Horrez) gain,*
 
 ## Cómo no abusar

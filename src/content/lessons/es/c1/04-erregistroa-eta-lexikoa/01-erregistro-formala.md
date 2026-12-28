@@ -55,9 +55,9 @@ exercises:
       - { eu: 'pila bat', es: 'mucho/a (coloquial) → ugari, asko, kopuru handia (formal)' }
       - { eu: 'flipante', es: 'increíble (coloquial) → harrigarria, txundigarria (formal)' }
       - { eu: 'kaka zaharra', es: 'porquería (coloquial) → kalitate eskaseko (formal)' }
-      - { eu: 'rollo', es: 'rollo, asunto pesado → kontu, afera (formal)' }
-      - { eu: 'mogollón', es: 'mogollón → asko, kopuru handian (formal)' }
-      - { eu: 'tipo bat', es: 'un tipo → pertsona bat, gizon bat (formal)' }
+      - { eu: 'rollo', es: 'asunto pesado (coloquial) → kontu aspergarria (formal)' }
+      - { eu: 'mogollón', es: 'gran cantidad (coloquial) → asko, kopuru handian (formal)' }
+      - { eu: 'tipo bat', es: 'un individuo (coloquial) → pertsona bat, gizon bat (formal)' }
   - id: ex-c1-erre-01-fc
     type: flashcards
     cards:
@@ -86,7 +86,7 @@ C1 escrito espera **distancia comunicativa**: el texto suena objetivo, mesurado 
 | beno, ba, e?, ezta? | *(elimínalas)* |
 | jode, ostia | *(elimínalas)* |
 | tipo bat, mutil hori | pertsona bat, gizon hori |
-| hi, duk, dun (hitano) | zu, du *(estándar)* |
+| hi (*hik egin duk / dun*) | zu (*zuk egin duzu*) |
 | txintxo-txintxo | zintzo-zintzo, gogor *(neutral)* |
 
 ## Lo que SÍ caracteriza al formal escrito

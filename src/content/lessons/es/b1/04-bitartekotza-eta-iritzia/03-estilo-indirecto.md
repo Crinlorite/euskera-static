@@ -11,7 +11,7 @@ covers: [mediation-quote]
 exercises:
   - id: ex-b1-bi-03-mc1
     type: multiple-choice
-    prompt: 'Original: "Bihar etorriko naiz." En estilo indirecto, Anbotok esan zuen…'
+    prompt: 'Anbotok: "Bihar etorriko naiz." Lo cuentas una semana después: Anbotok esan zuen…'
     options:
       - "bihar etorriko naizela"
       - "bihar etorriko zela"

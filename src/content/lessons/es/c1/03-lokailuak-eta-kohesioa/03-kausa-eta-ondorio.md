@@ -43,7 +43,7 @@ exercises:
     type: multiple-choice
     prompt: '"Hori dela eta" funciona como:'
     options:
-      - 'Causal-consecutivo: "por todo eso, por esa razón".'
+      - 'Causal-consecutivo: "por eso, por esa razón".'
       - 'Aditivo: "además".'
       - 'Adversativo: "sin embargo".'
       - 'Temporal: "mientras tanto".'
@@ -63,11 +63,10 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: 'beraz', es: 'por tanto' }
-      - { eu: 'hortaz', es: 'así pues' }
-      - { eu: 'ondorioz', es: 'en consecuencia' }
-      - { eu: 'izan ere', es: 'en efecto, de hecho (causal-justificativo)' }
-      - { eu: 'hori dela eta', es: 'por todo eso' }
-      - { eu: 'horrenbestez', es: 'por consiguiente' }
+      - { eu: 'izan ere', es: 'en efecto, de hecho' }
+      - { eu: '-(e)lako', es: 'porque (sufijo)' }
+      - { eu: 'kausa', es: 'causa' }
+      - { eu: 'ondorioa', es: 'consecuencia' }
   - id: ex-c1-loka-03-fc
     type: flashcards
     cards:
@@ -76,7 +75,7 @@ exercises:
       - { eu: 'ondorioz', es: 'en consecuencia' }
       - { eu: 'horrenbestez', es: 'por consiguiente' }
       - { eu: 'izan ere', es: 'en efecto, de hecho' }
-      - { eu: 'hori dela eta', es: 'por todo eso' }
+      - { eu: 'hori dela eta', es: 'por eso, debido a eso' }
       - { eu: 'horregatik', es: 'por eso' }
       - { eu: 'arrazoi horrengatik', es: 'por esa razón' }
       - { eu: 'kausa horrek...', es: 'esa causa...' }
@@ -87,7 +86,7 @@ Los **lokailu kausa-ondoriozkoak** establecen relaciones de causa o consecuencia
 ## Dos familias
 
 - **Consecutivos** — "por tanto, en consecuencia": *beraz, hortaz, ondorioz, horrenbestez, hori dela eta, horregatik*.
-- **Causales-justificativos** — "porque, en efecto, de hecho": *izan ere, zeren* (más coloquial), *...(e)lako* (subordinante).
+- **Causales-justificativos** — "porque, en efecto, de hecho": *izan ere, zeren*, *...(e)lako* (subordinante).
 
 ## Beraz / Hortaz / Ondorioz
 
@@ -150,7 +149,7 @@ Permite anteponer la causa para enfatizarla.
 
 - Confundir *izan ere* con *beraz*: dirección opuesta.
 - Acumular consecutivos: *"Beraz, hortaz, ondorioz, ..."*.
-- Usar *zeren* en registro escrito formal: es coloquial-narrativo, mejor *-lako* o *izan ere*.
+- Usar *ze* en un texto formal: es coloquial. *Zeren (eta)* sí vale en registro formal, también por escrito, igual que *-lako* e *izan ere*.
 - Encadenar sin conectores: dos frases con relación causal explícita sin marcador alguno suenan a B1.
 
 ## Patrón completo en un párrafo C1

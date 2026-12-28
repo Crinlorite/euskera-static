@@ -54,17 +54,17 @@ exercises:
     prompt: '"Aldaketa", "aldakuntza" y "aldakortasun":'
     options:
       - 'Significan exactamente lo mismo.'
-      - '"Aldaketa" es el cambio concreto; "aldakuntza" un proceso de cambio; "aldakortasun" la cualidad de ser cambiante.'
+      - '"Aldaketa" y "aldakuntza" nombran el cambio; "aldakortasun", la cualidad de ser cambiante.'
       - 'Solo "aldaketa" se usa en C1.'
       - 'Son palabras de niveles A1.'
     answer: 1
-    explanation: 'Misma raíz, sufijos distintos: -keta (acción/resultado), -kuntza (proceso), -tasun (cualidad). Ejemplo claro de la riqueza derivativa C1.'
+    explanation: 'Misma raíz, sufijos distintos: -keta y -kuntza dan nombre a la acción o a su resultado; -tasun, a la cualidad. Ejemplo claro de la riqueza derivativa C1.'
   - id: ex-c1-erre-02-mp
     type: match-pairs
     pairs:
       - { eu: 'askatasuna', es: 'libertad (-tasun: cualidad)' }
       - { eu: 'aldaketa', es: 'cambio (-keta: acción / resultado)' }
-      - { eu: 'aldakuntza', es: 'proceso de cambio (-kuntza: proceso)' }
+      - { eu: 'aldakuntza', es: 'cambio, variación (-kuntza)' }
       - { eu: 'erabakimena', es: 'capacidad de decisión (-men: facultad)' }
       - { eu: 'eraikuntza', es: 'construcción (-kuntza: proceso/obra)' }
       - { eu: 'pentsamoldea', es: 'mentalidad, modo de pensar (-molde: modo)' }
@@ -147,7 +147,7 @@ Verbo / raíz + keta = acción o su resultado.
 | Raíz | Nominal |
 |---|---|
 | ikertu | ikerketa (investigación) |
-| eztabaidatu | eztabaida (debate, sin -keta también) |
+| aztertu | azterketa (análisis, examen) |
 | aldatu | aldaketa (cambio) |
 | neurtu | neurketa (medición) |
 
@@ -160,7 +160,7 @@ Indica proceso o sistema completo.
 | eraiki | eraikuntza (construcción) |
 | hezi | heziketa / hezkuntza (educación) |
 | antolatu | antolakuntza (organización) |
-| aldatu | aldakuntza (proceso de cambio) |
+| aldatu | aldakuntza (cambio, variación) |
 
 ### Sufijo -men (facultad, capacidad)
 
@@ -170,7 +170,7 @@ Indica capacidad o facultad de.
 |---|---|
 | erabaki | erabakimen (capacidad de decisión) |
 | ahal | ahalmen (poder, capacidad) |
-| sentitu | sentimen (sentimiento) |
+| sentitu | sentimen (sensibilidad, sentido) |
 | ulertu | ulermen (comprensión) |
 
 ### Sufijo -pen (acción / efecto, frecuente con verbos)
@@ -186,7 +186,7 @@ Indica capacidad o facultad de.
 
 | Raíz | Nominal |
 |---|---|
-| nagusi | nagusitza (predominio) |
+| nagusi | nagusitza (mando, autoridad) |
 | jabe | jabetza (propiedad) |
 | ezkondu | ezkontza (matrimonio, boda) |
 

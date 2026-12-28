@@ -8,7 +8,7 @@ curriculum:
   # Estructura del ensayo / saiakera-egitura
   - { id: c1-essay-structure, title: 'Estructura del ensayo: sarrera, garapena, ondorioa' }
   - { id: c1-thesis-statement, title: 'Tesis (tesia) — formulación clara del punto de vista' }
-  - { id: c1-introductions, title: 'Tipos de introducción (galdera erretorikoa, datu-eragilea, kontextualizazioa)' }
+  - { id: c1-introductions, title: 'Tipos de introducción (galdera erretorikoa, datu deigarria, kontextualizazioa)' }
   - { id: c1-conclusions, title: 'Cierres efectivos (laburpena, gogoeta zabala, deia)' }
   # Argumentación / argudiatzea
   - { id: c1-argumentation, title: 'Argumentación: tesia, frogak, adibideak' }

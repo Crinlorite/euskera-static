@@ -53,7 +53,7 @@ exercises:
       - { eu: daukat / daukazu / dauka / daukagu / daukazue / daukate, es: 'eduki: lo tengo...' }
       - { eu: dakart / dakarzu / dakar / dakargu / dakarzue / dakarte, es: 'ekarri: lo traigo...' }
       - { eu: daramat / daramazu / darama / daramagu / daramazue / daramate, es: 'eraman: lo llevo...' }
-      - { eu: diot / diozu / dio / diogu / diozue / diote, es: 'esan (NOR-NORI-NORK): se lo digo...' }
+      - { eu: diot / diozu / dio / diogu / diozue / diote, es: 'esan: digo, dices, dice… (con hari: se lo digo…)' }
 ---
 
 Los **aditz trinkoak** o verbos sintéticos son los que se conjugan en una sola palabra (sin auxiliar): *dago*, *daki*, *noa*, *dator*. En el EGA aparecen constantemente, sobre todo en hizkuntza baliabideak y en las redacciones, y se confunden con frecuencia con sus formas perifrásticas.
@@ -182,18 +182,18 @@ Con objeto plural: *ditut, dituzu, ditu, ditugu, dituzue, dituzte*.
 | Zuek | daramazue |
 | Haiek | daramate |
 
-### ESAN — decir (NOR-NORI-NORK)
+### ESAN — decir
 
-| Persona NORK | NORI | Forma |
+| Persona NORK | Forma | Castellano |
 |---|---|---|
-| Nik | hari (a él/ella) | diot |
-| Zuk | hari | diozu |
-| Hark | hari | dio |
-| Guk | hari | diogu |
-| Zuek | hari | diozue |
-| Haiek | hari | diote |
+| Nik | diot | digo |
+| Zuk | diozu | dices |
+| Hark | dio | dice |
+| Guk | diogu | decimos |
+| Zuek | diozue | decís |
+| Haiek | diote | dicen |
 
-> *Esan* en NOR-NORI-NORK es paralelo a *eman* (dar): *eman dio* = se lo ha dado.
+> Con un destinatario (*hari*), *diot* puede ser también "se lo digo". Y no lo confundas con el auxiliar NOR-NORI-NORK, que tiene la misma forma pero acompaña a otro verbo: *eman dio* = se lo ha dado.
 
 ## Ejemplos de uso EGA
 
@@ -218,8 +218,8 @@ Con objeto plural: *ditut, dituzu, ditu, ditugu, dituzue, dituzte*.
 ## Trampas habituales
 
 1. **Confundir *dauka* (tiene) con *dago* (está).** Se parecen visualmente, pero los sentidos son distintos.
-2. **No saber que *esan* tiene trinkoa NOR-NORI-NORK** (*diot, dio, diogu*).
-3. **Usar *dut* donde tocaría *daukat*** en contextos de posesión física.
+2. **No saber que *esan* tiene forma trinkoa** (*diot, dio, diogu*).
+3. **Mezclar posesión y auxiliar.** Para "tengo" valen *dut* y *daukat*; como auxiliar, *dut* (*ikusi dut*). Con el resultado, *ikusia dut* o *ikusita daukat*.
 4. **Confundir *nabil* con *naiz*.** *Nabil* implica movimiento o actividad ("ando dándole vueltas"); *naiz* es estado.
 
 > **Resumen:** memoriza los 11 verbos sintéticos en presente y al menos *izan/ukan/egon* en pasado. Es el coste mínimo para no fallar la sección de gramática del cloze y enriquecer las redacciones.

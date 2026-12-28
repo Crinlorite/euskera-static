@@ -89,24 +89,24 @@ Es la primera impresión que recibe el tribunal. Tres opciones validadas:
 
 > *Duela egun batzuk neure burua harrapatu nuen _____ hausnartzen. Eta gaur, kasualitatez, gai bera tokatu zait. Saiatuko naiz nire ikuspuntua azaltzen.*
 
-## Garapena — 3 minutos 30 segundos
+## Garapena — 4 minutos
 
 Aquí están los puntos. Plantilla de tres bloques:
 
 ```
-1. Lehenengo argudioa (~70 s)
+1. Lehenengo argudioa (~80 s)
    - Frase tesis del bloque
    - 1-2 frases de desarrollo
    - 1 ejemplo concreto
    - Frase puente al siguiente
 
-2. Bigarren argudioa (~70 s)
+2. Bigarren argudioa (~80 s)
    - Conector ("Bestalde", "Ildo beretik")
    - Frase tesis
    - Desarrollo + ejemplo
    - Cierre
 
-3. Hirugarren argudioa o matiz (~70 s)
+3. Hirugarren argudioa o matiz (~80 s)
    - Conector
    - Tesis del bloque
    - Reconocer el contraargumento o matizar
@@ -168,4 +168,4 @@ Memoriza media docena de frases-puente. Te dan respiro mental sin sonar artifici
 - Capacidad de matizar (*hala ere, dena den …*) en lugar de afirmaciones rotundas todo el rato.
 - Cierre limpio.
 
-> **Resumen:** 30 segundos de apertura, 3 min 30 s de cuerpo en tres bloques, 30 segundos de cierre. Léxico cuidado, conectores variados, voz personal. La mecánica del bakarrizketa es entrenable: 10 simulacros antes del examen valen oro.
+> **Resumen:** 30 segundos de apertura, 4 min de cuerpo en tres bloques, 30 segundos de cierre. Léxico cuidado, conectores variados, voz personal. La mecánica del bakarrizketa es entrenable: 10 simulacros antes del examen valen oro.

@@ -27,7 +27,7 @@ exercises:
     explanation: 'La forma con *eskatzen dizut adeitasunez* es la más adecuada para una carta formal. Las exclamaciones son inapropiadas.'
   - id: ex-b2-gut2-fb1
     type: fill-in-blank
-    prompt: '"Le agradezco de antemano su atención" — Aldez aurretik, ___________ asko zuen arretagatik.'
+    prompt: '"Le agradezco de antemano su atención" — Aldez aurretik, ___________ asko zure arretagatik.'
     answers: [eskerrik, ESKERRIK, Eskerrik]
     explanation: '*Eskerrik asko* = muchas gracias. *Aldez aurretik* = "de antemano".'
   - id: ex-b2-gut2-fc
@@ -38,10 +38,10 @@ exercises:
       - { eu: honako hau eskatzen dizut, es: le pido lo siguiente }
       - { eu: zuzentzen natzaizu, es: me dirijo a usted }
       - { eu: aldez aurretik eskerrik asko, es: gracias de antemano }
-      - { eu: zuen arretagatik, es: por su atención }
+      - { eu: zure arretagatik, es: por su atención }
       - { eu: kontuan har dezazun, es: para que lo tenga en cuenta }
       - { eu: erantzun-zain naukazu, es: quedo a la espera de respuesta }
-      - { eu: zuen erabakia jasotzeko, es: para recibir su decisión }
+      - { eu: zure erabakia jasotzeko, es: para recibir su decisión }
       - { eu: dagokion bezala izapidetu, es: tramitar como corresponde }
   - id: ex-b2-gut2-mp
     type: match-pairs
@@ -113,7 +113,7 @@ Tres mensajes:
 
 Las fórmulas estándar:
 
-- *Aldez aurretik, eskerrik asko zuen arretagatik.* — Gracias de antemano por su atención.
+- *Aldez aurretik, eskerrik asko zure arretagatik.* — Gracias de antemano por su atención.
 - *Edozein argibide behar baduzu, hementxe nago.* — Si necesita cualquier aclaración, estoy aquí.
 - *Erantzun-zain naukazu.* — Quedo a la espera de su respuesta.
 
@@ -139,7 +139,7 @@ egunero erabili behar dut, beraz ezin dut txartelik
 gabe segitu.
 
 Horregatik, honako hau eskatzen dizuet: nire baimen-
--txartela berritzea. Dagokion ordainketa egiteko prest
+txartela berritzea. Dagokion ordainketa egiteko prest
 nago.
 
 Aldez aurretik, eskerrik asko zuen arretagatik.
@@ -158,4 +158,4 @@ Las peticiones a menudo se formulan con un sustantivo verbal (*-tzea*) en absolu
 - *baimena ematea* — la concesión del permiso
 - *azterketa atzeratzea* — el aplazamiento del examen
 
-> **Truco:** *eskatzen dizut + sustantivo verbal en -tzea* es la fórmula más limpia: *Eskatzen dizut azterketa atzeratzea* — "Le pido que aplace el examen".
+> **Truco:** para pedirle a alguien que haga algo, usa el sustantivo verbal en *-tzeko* + *eskatzen dizut*: *Azterketa atzeratzeko eskatzen dizut* — "Le pido que aplace el examen".

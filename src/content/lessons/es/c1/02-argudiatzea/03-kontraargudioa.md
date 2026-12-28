@@ -53,11 +53,10 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: 'hala ere', es: 'sin embargo' }
-      - { eu: 'dena den', es: 'aun así, en cualquier caso' }
-      - { eu: 'ordea', es: 'en cambio, por el contrario' }
-      - { eu: 'aldiz', es: 'en cambio' }
+      - { eu: 'dena den', es: 'en cualquier caso' }
       - { eu: 'aitzitik', es: 'al contrario' }
       - { eu: 'nahiz eta...', es: 'aunque...' }
+      - { eu: 'izan ere', es: 'en efecto, de hecho' }
   - id: ex-c1-argu-03-fc
     type: flashcards
     cards:
