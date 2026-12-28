@@ -123,7 +123,7 @@ Mooy anam bu mën bu dëgg, ak jëf ju taxaw bu boppam. Am na ñaari xeet, bu j�
 | Am obje | partisip (participe) (ñàkk muj bu ñu miin) + *dezaket* ak yeneen | *Liburua **irakur dezakezu*** (mën nga jàng téere bi) |
 | Amul obje | partisip (ñàkk muj bu ñu miin) + *naiteke* ak yeneen | *Etor **zaitezke**?* (mën nga ñëw?) |
 
-> **Reen bu jëf bi:** ci ahalera, partisip bi "dogu" na (mooy reen bi walla *aditzoina*): muj bu *-i* daanu (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) te *-tu / -du* itam (*ulertu → uler*, *hartu → har*, *saldu → sal*); yu jeex ci *-n* soppeekuñu (*jan → jan*, *egin → egin*). Màndarga bu ofisel la.
+> **Reen bu jëf bi:** ci ahalera, partisip bi "dogu" na (mooy reen bi walla *aditzoina*): muj bu *-i* daanu (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) te *-tu / -du* itam (*ulertu → uler*, *hartu → har*, *saldu → sal*); yu jeex ci *-n* soppeekuñu (*jan → jan*, *egin → egin*). Màndarga bu ofisel la. *Jaiki* dafay denc *-i* bi: *jaiki → jaiki*.
 
 ## *Ezin* — mënut
 
@@ -140,7 +140,7 @@ Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
 | Mëneesul ko xam | *Ezin da jakin* |
 | Mënunu xaar | *Ezin dugu itxaron* |
 
-> *Ezin* jiitu na jëf ju taxaw (ni *ez*), te jëf bi nekk ci ginnaaw: *ezin naiz joan*. Jëf ju taxaw ji mooy bu jëf bu mag bi: *naiz* ak *joan, etorri*; *dut* ak *egin, ikusi*. Bari na lu mu mën.
+> *Ezin* jiitu na jëf ju taxaw (ni *ez*), te jëf bi nekk ci ginnaaw: *ezin naiz joan* (= *ezin joan naiz*). Jëf ju taxaw ji mooy bu jëf bu mag bi: *naiz* ak *joan, etorri*; *dut* ak *egin, ikusi*. Bari na lu mu mën.
 
 ## Ci pase: *nezakeen / nintekeen / ezin nuen*
 

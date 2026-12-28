@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Gașca mea = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" este un împrumut din spaniolă (\"cuadrilla\") și, în Euskal Herria, este un element central al vieții sociale."
 - id: ex-10-01-fc
   type: flashcards

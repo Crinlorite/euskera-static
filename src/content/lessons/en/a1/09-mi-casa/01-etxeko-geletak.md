@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" is composed of "egon" (to be) + "gela" (room) — the room where you ''are'', the living room.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'We sleep in the ___ (in English: bedroom).'
+  prompt: '"The bedroom" in Basque = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (sleep) + "gela" (room).'

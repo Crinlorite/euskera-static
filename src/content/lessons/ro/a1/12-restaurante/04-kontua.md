@@ -66,7 +66,7 @@ exercises:
     es: Nu am rest
   - eu: Tori!
     es: Poftim!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Mulțumesc mult, a fost foarte bun
 ---
 
@@ -111,7 +111,7 @@ Trei moduri, toate corecte:
 
 ## Cum să îți iei la revedere
 
-- **Eskerrik asko, oso ondo zegoen!** — Mulțumesc mult, a fost foarte bun!
+- **Eskerrik asko, oso goxo zegoen!** — Mulțumesc mult, a fost foarte bun!
 - **Zuri! Agur!** — Ție! La revedere!
 - **Hurrengora arte!** — Pe data viitoare!
 
@@ -125,7 +125,7 @@ Trei moduri, toate corecte:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

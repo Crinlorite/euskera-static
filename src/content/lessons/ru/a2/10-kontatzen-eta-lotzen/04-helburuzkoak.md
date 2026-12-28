@@ -51,7 +51,7 @@ exercises:
   prompt: '"Иду покупать хлеб" = *ogia* ___ *noa*.'
   answers:
   - erostera
-  explanation: '*Noa* (иду, движение) + *eros(i)* + **-tzera** → *erostera*. Покупать.'
+  explanation: '*Noa* (иду, движение) + *eros(i)* + **-tera** → *erostera*. Покупать.'
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

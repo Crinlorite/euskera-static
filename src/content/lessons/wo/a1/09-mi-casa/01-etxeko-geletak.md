@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" dañu ko defare "egon" (nekk) + "gela" (néeg) — néeg bi ñuy toog, néegu toog.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Ci ___ lañuy nelaw (ci wolof: néegu nelaw).'
+  prompt: '"Néegu nelaw bi" ci basque = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (nelaw) + "gela" (néeg).'

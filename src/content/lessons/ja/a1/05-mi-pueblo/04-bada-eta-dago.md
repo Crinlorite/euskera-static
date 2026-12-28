@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "「dago」と「badago」の主な違い："
   options:
-    - "dago = あります; badago = ありますか？ または はい、あります"
+    - "dago = 〜にある; badago = 〜がある、または「はい、あります」"
     - "違いはありません"
     - "dago は現在形、badago は過去形です"
     - "badago は複数形のみです"

@@ -156,7 +156,7 @@ Pa dicir "taba faciendo" uses la perífrasis con **ari**:
 | Taba lloviendo | *Euria **ari zuen*** |
 | ¿Qué tabes faciendo? | *Zer **ari zinen** egiten?* |
 
-> Igual que en presente *ari naiz*, en pasáu *ari nintzen*. Sirve pa señalar que l'aición taba **en procesu** nun momentu concretu.
+> Igual que en presente *ari naiz*, en pasáu *ari nintzen*. Sirve pa señalar que l'aición taba **en procesu** nun momentu concretu. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcadores que piden imperfeutu
 

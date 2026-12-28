@@ -51,7 +51,7 @@ exercises:
   prompt: Damaa dem jënd mburu = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (damaa dem, dox) + eros(i) + **-tzera** → erostera. Ngir jënd.
+  explanation: Noa (damaa dem, dox) + eros(i) + **-tera** → erostera. Ngir jënd.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

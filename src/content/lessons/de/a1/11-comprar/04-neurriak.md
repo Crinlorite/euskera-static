@@ -103,7 +103,7 @@ Konkrete Mengen bestellen zu können, macht den Unterschied zwischen "einem Apfe
 Die Reihenfolge ist wichtig:
 
 - *Bi kilo sagar* — zwei Kilo Äpfel (RICHTIG)
-- ~~Sagar bi kilo~~ — so sagt man es nicht
+- ~~Sagar bi kilo~~ — nicht die übliche Reihenfolge
 
 ## Ungefähre Mengen
 

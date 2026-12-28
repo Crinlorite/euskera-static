@@ -66,7 +66,7 @@ exercises:
     es: Nincs aprópénzem
   - eu: Tori!
     es: Tessék!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Köszönöm szépen, nagyon finom volt
 ---
 
@@ -111,7 +111,7 @@ Euskal Herriában **a borravaló nem kötelező**. A szokás:
 
 ## Elköszönés
 
-- **Eskerrik asko, oso ondo zegoen!** — Köszönöm szépen, nagyon finom volt!
+- **Eskerrik asko, oso goxo zegoen!** — Köszönöm szépen, nagyon finom volt!
 - **Zuri! Agur!** — Én köszönöm! Viszlát!
 - **Hurrengora arte!** — A következő alkalomig!
 
@@ -125,7 +125,7 @@ Euskal Herriában **a borravaló nem kötelező**. A szokás:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

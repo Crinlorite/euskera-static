@@ -46,6 +46,7 @@ exercises:
   prompt: Mañana va llover = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'La previsión usa *egin* en futuru: euria/elurra **egingo du**. Fíxate: el tiempu "fai" lluvia n''eusquera.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

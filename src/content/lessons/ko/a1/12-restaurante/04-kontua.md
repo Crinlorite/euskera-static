@@ -66,7 +66,7 @@ exercises:
     es: 잔돈이 없어요
   - eu: Tori!
     es: 여기요!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: 정말 감사합니다, 아주 맛있었어요
 ---
 
@@ -111,7 +111,7 @@ exercises:
 
 ## 작별 인사하기
 
-- **Eskerrik asko, oso ondo zegoen!** — 정말 감사합니다, 아주 맛있었어요!
+- **Eskerrik asko, oso goxo zegoen!** — 정말 감사합니다, 아주 맛있었어요!
 - **Zuri! Agur!** — 천만에요! 안녕히 가세요!
 - **Hurrengora arte!** — 다음에 또 뵐게요!
 
@@ -125,7 +125,7 @@ exercises:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

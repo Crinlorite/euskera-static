@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: moim zdaniem
   - eu: badakit
-    es: wiem, że
+    es: 'wiem'
   - eu: ados nago
     es: zgadzam się
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Dla poziomu A2 wyrażanie opinii jest jedną z **kluczowych kompetencji**. Ta le
 | Wydaje mi się, że… | *Iruditzen zait...* |
 | Moim zdaniem | *Nire ustez* |
 | Dla mnie | *Niretzat* |
-| Wiem, że… | *Badakit...* |
+| Wiem, że… | *Badakit … -(e)la* |
 | Zgadzam się | *Ados nago* |
 | Nie zgadzam się | *Ez nago ados* |
 | Masz rację | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Gdy mówisz „**nie sądzę, że** + czasownik”, przyrostek w zdaniu podrzęd
 
 ## Inne struktury do wyrażania opinii
 
-Te struktury łączą przymiotnik + *da* + zdanie z -ela / -tzea:
+Te struktury łączą *argi dago / egia da / garrantzitsua da…* + zdanie z -ela / -tzea:
 
 | Polski | Baskijski |
 |---|---|

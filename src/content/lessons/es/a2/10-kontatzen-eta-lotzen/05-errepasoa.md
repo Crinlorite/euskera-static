@@ -45,7 +45,7 @@ exercises:
   - id: ex-a2-ko5-fb2
     type: fill-in-blank
     prompt: 'REPASO · Hemos venido a celebrar tu cumpleaños = zure urtebetetzea ___ etorri gara.'
-    answers: [ospatzera]
+    answers: [ospatzera, ospatzeko]
     explanation: 'Movimiento (etorri) + finalidad = -tzera: ospatzera etorri gara. La lección de ayer, al servicio de la fiesta.'
   - id: ex-a2-ko5-fc
     type: flashcards
@@ -65,12 +65,12 @@ exercises:
   - id: ex-a2-ko5-mp
     type: match-pairs
     pairs:
-      - { eu: 'Etorkizuna eta planak', es: 'geroaldia: joango naiz' }
-      - { eu: 'Bidaiak eta garraioa', es: 'bidaiak: joan-etorria' }
-      - { eu: 'Eguneroko gestioak', es: 'gestioak: hitzordua eskatu' }
-      - { eu: 'Natura, kirola eta aisia', es: 'aisia: -tzea gustatzen zait' }
-      - { eu: 'Kontatzen eta lotzen', es: 'lotzen: -nean, -tzeko, ea -n' }
-      - { eu: 'Hurrengo geltokia', es: 'B1 maila!' }
+      - { eu: 'Etorkizuna eta planak', es: 'el futuro: iré' }
+      - { eu: 'Bidaiak eta garraioa', es: 'viajar: ida y vuelta' }
+      - { eu: 'Eguneroko gestioak', es: 'gestiones: pedir cita' }
+      - { eu: 'Natura, kirola eta aisia', es: 'tiempo libre: me gusta…' }
+      - { eu: 'Kontatzen eta lotzen', es: 'unir frases: cuando…, para…, si…' }
+      - { eu: 'Hurrengo geltokia', es: '¡el nivel B1!' }
 ---
 
 Última lección del A2. **No hay gramática nueva** — hay algo mejor: la prueba de que todo lo aprendido funciona JUNTO. Formato examen: lee, escucha tu voz interior en euskera y responde. *Ea zer moduz!*

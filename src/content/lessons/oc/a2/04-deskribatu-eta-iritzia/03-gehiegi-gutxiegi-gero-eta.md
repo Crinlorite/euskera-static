@@ -36,6 +36,7 @@ exercises:
   prompt: Aguesta camisa ei tròp grana = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufix -egi sus er adjectiu + -a finau: *handi → handiegia* = tròp gran.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ Mès quauqui modificadors utils entà matisar (*pixka bat, askoz, dezente*).
 
 ## Eth sufix -**egi** — "tròp"
 
-Entà díder qu'un afar ei **excessiu**, s'ahig **-egi** ar adjectiu (e dempús era **-a** finau se va damb un substantiu determinat):
+Entà díder qu'un afar ei **excessiu**, s'ahig **-egi** ar adjectiu (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Adjectiu | Excessiu |
 |---|---|

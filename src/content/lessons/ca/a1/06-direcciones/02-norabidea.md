@@ -161,4 +161,4 @@ En basc, l'imperatiu afirmatiu dels verbs de moviment és molt directe:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, molt a prop. Cinc minuts a peu.
 
-> **Truc:** moltes indicacions segueixen un patró fix: imperatiu (*jo*, *segi*, *zeharkatu*) + lloc amb sufix (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memoritzes el patró, pots encadenar instruccions llargues combinant peces.
+> **Truc:** moltes indicacions segueixen un patró fix: imperatiu (*jo*, *segi*, *zeharkatu*) + lloc amb sufix (*ezkerrera*, *semaforora*) o, amb *zeharkatu*, l'objecte sense sufix (*zebra-bidea*). Si memoritzes el patró, pots encadenar instruccions llargues combinant peces.

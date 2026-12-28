@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Diferenza clave entre \"dago\" e \"badago\":"
   options:
-    - "dago = está; badago = hai? ou Si, hai"
+    - "dago = está; badago = hai, ou «si, está»"
     - "non hai diferenza"
     - "dago é presente, badago é pasado"
     - "badago é só plural"

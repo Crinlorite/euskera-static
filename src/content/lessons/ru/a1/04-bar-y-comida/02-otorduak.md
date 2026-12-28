@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* — это основной приём пищи в середине дня, обед.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Как сказать «второй завтрак» (перерыв в 11 часов)?
+  prompt: Как сказать «второй завтрак»?
   options:
   - gosaria
   - hamaiketakoa

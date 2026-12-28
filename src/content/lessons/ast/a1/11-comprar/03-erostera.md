@@ -5,7 +5,7 @@ code: 03-erostera
 unit: 11-comprar
 level: a1
 order: 3
-title: Mercar (erostera)
+title: Dir mercar (erostera)
 estimatedMinutes: 10
 covers:
 - shopping-dialogue

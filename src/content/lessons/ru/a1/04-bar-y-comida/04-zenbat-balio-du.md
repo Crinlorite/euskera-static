@@ -111,7 +111,7 @@ exercises:
 | *Zenbat balio du?* | Сколько стоит? |
 | *Zenbat da?* | Сколько это? |
 | *Zenbat dira denera?* | Сколько всего? |
-| *Pagatu daiteke?* | Можно заплатить? (попросить счёт) |
+| *Pagatu daiteke?* | Можно заплатить? |
 
 > **Zenbat** — это «сколько» — вы уже видели это в *Zenbat urte dituzu?* («Сколько тебе лет?»). **Balio** = «стоит».
 

@@ -123,7 +123,7 @@ Ye o modo potencial propiament dito, con un auxiliar especial. Tiene dos series,
 | Transitivo | participio (sin terminación final tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puez leyer o libro) |
 | Intransitivo | participio (sin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (puez venir?) |
 
-> **A radiz d'o verbo:** en l'ahalera, o participio amaneix "retallau" (ye a radiz u *aditzoina*): caye a terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y tamién *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); os remataus en *-n* no cambean (*jan → jan*, *egin → egin*). Ye una marca formal tipica.
+> **A radiz d'o verbo:** en l'ahalera, o participio amaneix "retallau" (ye a radiz u *aditzoina*): caye a terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y tamién *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); os remataus en *-n* no cambean (*jan → jan*, *egin → egin*). Ye una marca formal tipica. *Jaiki* conserva a suya *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — no poder
 
@@ -140,7 +140,7 @@ A negación de l'ahalera tiene a suya propia parola: **ezin**.
 | No se puede saber | *Ezin da jakin* |
 | No podemos asperar | *Ezin dugu itxaron* |
 
-> *Ezin* va devant de l'auxiliar (como *ez*), y o verbo queda dezaga: *ezin naiz joan*. L'auxiliar ye o d'o verbo prencipal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Ye muito productivo.
+> *Ezin* va devant de l'auxiliar (como *ez*), y o verbo queda dezaga: *ezin naiz joan* (= *ezin joan naiz*). L'auxiliar ye o d'o verbo prencipal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Ye muito productivo.
 
 ## En pasau: *nezakeen / nintekeen / ezin nuen*
 

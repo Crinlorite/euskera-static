@@ -66,7 +66,7 @@ exercises:
     es: お釣りがありません
   - eu: Tori!
     es: はい、どうぞ！
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: ありがとうございました、とても美味しかったです
 ---
 
@@ -111,7 +111,7 @@ exercises:
 
 ## 別れの挨拶
 
-- **Eskerrik asko, oso ondo zegoen!** — ありがとうございました、とても美味しかったです！
+- **Eskerrik asko, oso goxo zegoen!** — ありがとうございました、とても美味しかったです！
 - **Zuri! Agur!** — こちらこそ！さようなら！
 - **Hurrengora arte!** — また次回！
 
@@ -125,7 +125,7 @@ exercises:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

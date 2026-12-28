@@ -103,7 +103,7 @@ Xam laaj lim bu wóor mooy wuute gi ci diggante "benn pom" ak "benn kilo pom". M
 Tëral bi am na solo:
 
 - *Bi kilo sagar* — ñaari kilo pom (baax na)
-- ~~Sagar bi kilo~~ — deesu ko wax noonu
+- ~~Sagar bi kilo~~ — du toftale bi ñu miin
 
 ## Lim yu jege
 

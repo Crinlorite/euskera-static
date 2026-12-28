@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'El sufixu *-ero* indica "cada / tolos": *astelehenero* = "tolos llunes".'
 - id: ex-eg-fc
   type: flashcards

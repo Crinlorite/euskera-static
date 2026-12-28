@@ -161,4 +161,4 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, mui cerca. Cinco minutos a pie.
 
-> **Trucu:** munches señes siguen un patrón fixu: imperativu (*jo*, *segi*, *zeharkatu*) + llugar con sufixu (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memorices el patrón, puedes encadenar instrucciones llargues combinando pieces.
+> **Trucu:** munches señes siguen un patrón fixu: imperativu (*jo*, *segi*, *zeharkatu*) + llugar con sufixu (*ezkerrera*, *semaforora*) o, con *zeharkatu*, l'oxetu ensin sufixu (*zebra-bidea*). Si memorices el patrón, puedes encadenar instrucciones llargues combinando pieces.

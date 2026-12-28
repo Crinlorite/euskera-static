@@ -161,4 +161,4 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Igen, nagyon közel. Öt perc gyalog.
 
-> **Trükk:** sok útbaigazítás állandó mintát követ: felszólító alak (*jo*, *segi*, *zeharkatu*) + toldalékos hely (*ezkerrera*, *semaforora*, *zebra-bidea*). Ha megjegyzed a mintát, a darabokat kombinálva hosszú utasításokat is össze tudsz fűzni.
+> **Trükk:** sok útbaigazítás állandó mintát követ: felszólító alak (*jo*, *segi*, *zeharkatu*) + toldalékos hely (*ezkerrera*, *semaforora*) vagy, a *zeharkatu* esetében, toldalék nélküli tárgy (*zebra-bidea*). Ha megjegyzed a mintát, a darabokat kombinálva hosszú utasításokat is össze tudsz fűzni.

@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Wuute bu am solo ci diggante \"dago\" ak \"badago\":"
   options:
-    - "dago = mu ngi nekk; badago = ndax mu ngi nekk? walla waaw, mu ngi nekk"
+    - "dago = mu ngi nekk; badago = am na, walla «waaw, mu ngi fa»"
     - "amul wuute"
     - "dago prezan la, badago pase la"
     - "badago plireer rekk la"

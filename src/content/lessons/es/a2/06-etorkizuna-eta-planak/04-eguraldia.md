@@ -30,7 +30,7 @@ exercises:
   - id: ex-a2-et4-fb1
     type: fill-in-blank
     prompt: 'Mañana lloverá = bihar euria ___ du.'
-    answers: [egingo]
+    answers: [egingo, ariko]
     explanation: 'La previsión usa *egin* en futuro: euria/elurra **egingo du**. Fíjate: el tiempo "hace" lluvia en euskera.'
   - id: ex-a2-et4-fb2
     type: fill-in-blank

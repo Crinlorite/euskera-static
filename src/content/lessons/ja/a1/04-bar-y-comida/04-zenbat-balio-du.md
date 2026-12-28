@@ -111,7 +111,7 @@ exercises:
 | *Zenbat balio du?* | いくらですか？ |
 | *Zenbat da?* | いくらですか？ |
 | *Zenbat dira denera?* | 全部でいくらですか？ |
-| *Pagatu daiteke?* | お会計できますか？（勘定を頼む） |
+| *Pagatu daiteke?* | お会計できますか？ |
 
 > **Zenbat** は「いくら／いくつ」という意味です。*Zenbat urte dituzu?*（「何歳ですか？」）で既に出てきましたね。**Balio** = 「価値がある／値段がする」。
 

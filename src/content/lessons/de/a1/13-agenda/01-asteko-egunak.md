@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'Das Suffix *-ero* bedeutet "jeden": *astelehenero* = "jeden Montag".'
 - id: ex-eg-fc
   type: flashcards

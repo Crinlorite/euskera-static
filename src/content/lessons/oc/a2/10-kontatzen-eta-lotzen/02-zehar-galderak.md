@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: non sabi s'ei/se vierà
+  - eu: ez dakit egia den
+    es: 'non sai s''ei vertat'
   - eu: ea etorriko den
     es: a veir se vierà
   - eu: galdetu

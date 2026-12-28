@@ -157,7 +157,7 @@ exercises:
 | 当时正在下雨 | *Euria **ari zuen*** |
 | 你当时在做什么？ | *Zer **ari zinen** egiten?* |
 
-> 就像现在时的 *ari naiz* 一样，过去时用 *ari nintzen*。它用来表示动作在某个特定时刻**正在进行中**。
+> 就像现在时的 *ari naiz* 一样，过去时用 *ari nintzen*。它用来表示动作在某个特定时刻**正在进行中**。 (*Euria ari du* → *euria ari zuen*.)
 
 ## 引导未完成过去时的标记词
 

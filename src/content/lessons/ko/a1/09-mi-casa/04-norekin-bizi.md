@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "파트너와 함께" }
     - { eu: "senarrarekin", es: "남편과 함께" }
     - { eu: "emaztearekin", es: "아내와 함께" }
-    - { eu: "anaiarekin / arrebarekin", es: "남자 형제 / 여자 형제와 함께" }
+    - { eu: "anaiarekin / arrebarekin", es: "남자 형제 / 여자 형제와 함께 (남성이 말할 때)" }
     - { eu: "pisukidea", es: "룸메이트" }
     - { eu: "txakurrarekin", es: "개와 함께" }
     - { eu: "katuarekin", es: "고양이와 함께" }

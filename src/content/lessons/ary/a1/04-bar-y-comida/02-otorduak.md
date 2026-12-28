@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* هي الماكلة الرئيسية ديال الغدا.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: كيفاش كاتقول "الماكلة الخفيفة ديال نص الصباح" (الاستراحة ديال 11)؟
+  prompt: كيفاش كاتقول "الماكلة الخفيفة ديال نص الصباح"؟
   options:
   - gosaria
   - hamaiketakoa

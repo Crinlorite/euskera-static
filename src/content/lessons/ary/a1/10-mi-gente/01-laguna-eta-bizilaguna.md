@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "الگروب ديالي = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" جات من الكلمة الإسبانية \"cuadrilla\"، وفـ Euskal Herria عندها بلاصة كبيرة فالحياة الاجتماعية."
 - id: ex-10-01-fc
   type: flashcards

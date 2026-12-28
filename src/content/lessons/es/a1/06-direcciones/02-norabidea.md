@@ -134,4 +134,4 @@ En euskera, el imperativo afirmativo de los verbos de movimiento es muy directo:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, muy cerca. Cinco minutos a pie.
 
-> **Truco:** muchas indicaciones siguen un patrón fijo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufijo (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memorizas el patrón, puedes encadenar instrucciones largas combinando piezas.
+> **Truco:** muchas indicaciones siguen un patrón fijo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufijo (*ezkerrera*, *semaforora*) o, con *zeharkatu*, el objeto sin sufijo (*zebra-bidea*). Si memorizas el patrón, puedes encadenar instrucciones largas combinando piezas.

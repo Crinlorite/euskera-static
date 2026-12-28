@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: そうなのか/来るのかわからない
+  - eu: ez dakit egia den
+    es: '本当かどうか分からない'
   - eu: ea etorriko den
     es: 来るかどうか見てみよう
   - eu: galdetu

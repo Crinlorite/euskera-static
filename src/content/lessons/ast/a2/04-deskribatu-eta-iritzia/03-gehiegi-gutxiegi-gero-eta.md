@@ -36,6 +36,7 @@ exercises:
   prompt: Esta camisa ye demasiao grande = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufixu -egi sobre axetivu + -a final: *handi → handiegia* = demasiao grande.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -74,7 +75,7 @@ Más dellos modificadores preseos pa matizar (*pixka bat, askoz, dezente*).
 
 ## El sufixu -**egi** — "demasiao"
 
-Pa dicir que daqué ye **escesivo**, añades **-egi** al axetivu (y depués la **-a** final si va con sustantivu determináu):
+Pa dicir que daqué ye **escesivo**, añades **-egi** al axetivu (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Axetivu | Escesivu |
 |---|---|

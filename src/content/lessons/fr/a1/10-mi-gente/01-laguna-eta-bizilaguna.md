@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Ma bande = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" est un emprunt à l'espagnol \"cuadrilla\", et en Euskal Herria, c'est un élément central de la vie sociale."
 - id: ex-10-01-fc
   type: flashcards

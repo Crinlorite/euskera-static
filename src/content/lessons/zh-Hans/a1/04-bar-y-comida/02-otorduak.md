@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* 是中午的主餐。'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: “上午茶点”（11点的休息时间）怎么说？
+  prompt: “上午茶点”怎么说？
   options:
   - gosaria
   - hamaiketakoa

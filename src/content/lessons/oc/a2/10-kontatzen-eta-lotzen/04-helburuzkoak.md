@@ -51,7 +51,7 @@ exercises:
   prompt: Vau a crompar pan = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (vau, movement) + eros(i) + **-tzera** → erostera. A crompar.
+  explanation: Noa (vau, movement) + eros(i) + **-tera** → erostera. A crompar.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

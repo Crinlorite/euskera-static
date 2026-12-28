@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "\"dago\" 和 \"badago\" 的关键区别是："
   options:
-    - "dago = 在；badago = 在吗？或是的，在"
+    - "dago = 在；badago = 有，或“是的，在”"
     - "没有区别"
     - "dago 是现在时，badago 是过去时"
     - "badago 只用于复数"

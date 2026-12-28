@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* é o xantar, a comida principal do mediodía.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Como se di "a merenda da mañá" (a pausa das 11)?
+  prompt: Como se di "a merenda da mañá"?
   options:
   - gosaria
   - hamaiketakoa

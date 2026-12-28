@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Kluczowa różnica między „dago” a „badago”:"
   options:
-    - "dago = jest/znajduje się; badago = czy jest? lub Tak, jest"
+    - "dago = jest/znajduje się; badago = jest (istnieje) albo „tak, jest”"
     - "nie ma różnicy"
     - "dago to czas teraźniejszy, badago to czas przeszły"
     - "badago jest tylko w liczbie mnogiej"

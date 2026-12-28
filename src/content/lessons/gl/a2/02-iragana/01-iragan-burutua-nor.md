@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* é o pasado de *izan/egon* para "eu": "eu era / eu estaba".'
+  explanation: '*Nintzen* é o pasado de *izan* para "eu": "eu era / eu estaba".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" significa…'

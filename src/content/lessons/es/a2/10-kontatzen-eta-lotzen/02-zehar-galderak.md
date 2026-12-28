@@ -40,7 +40,7 @@ exercises:
   - id: ex-a2-ko2-fc
     type: flashcards
     cards:
-      - { eu: 'ez dakit... den', es: 'no sé si es/si vendrá' }
+      - { eu: 'ez dakit egia den', es: 'no sé si es verdad' }
       - { eu: 'ea etorriko den', es: 'a ver si vendrá' }
       - { eu: 'galdetu', es: 'preguntar' }
       - { eu: 'erantzun', es: 'responder' }

@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* ye la xinta, la comida principal del mediudía.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: ¿Cómo se diz "la comida de media mañana" (la posa de les 11)?
+  prompt: ¿Cómo se diz "la comida de media mañana"?
   options:
   - gosaria
   - hamaiketakoa

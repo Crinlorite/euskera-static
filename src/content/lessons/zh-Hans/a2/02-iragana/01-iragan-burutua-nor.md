@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* 是 *izan/egon* 对应“我”的过去时形式，意思是“我曾是 / 我曾在”。'
+  explanation: '*Nintzen* 是 *izan* 对应“我”的过去时形式，意思是“我曾是 / 我曾在”。'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" 的意思是……'

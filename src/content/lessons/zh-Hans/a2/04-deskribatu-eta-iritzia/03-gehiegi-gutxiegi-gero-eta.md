@@ -36,6 +36,7 @@ exercises:
   prompt: 这件衬衫太大了 = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 在形容词后加后缀 -egi + 词尾 -a：*handi → handiegia* = 太大了。
 - id: ex-a2-de3-fc
   type: flashcards
@@ -94,7 +95,7 @@ exercises:
 
 ## 后缀 -**egi** — “太...”
 
-要表示某物**过多**，可以在形容词后加上 **-egi**（如果后面跟的是限定名词，则再加上词尾 **-a**）：
+要表示某物**过多**，可以在形容词后加上 **-egi** (*handiegi da* = *handiegia da*; *beroegi dago*)：
 
 | 形容词 | 过多 |
 |---|---|

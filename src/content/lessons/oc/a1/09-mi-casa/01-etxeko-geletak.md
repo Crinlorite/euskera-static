@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" se compause de "egon" (èster) + "gela" (sala) — era sala a on s''ei, eth salon.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Dromim ena ___ (en aranés: cramba).'
+  prompt: '"Era cramba" en basc = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (sòm) + "gela" (sala).'

@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futir bu jege (-ko / -go)
+title: Futir (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: dinaa ko indi
 ---
 
-**Futir bu jege** ci euskera dafa topp benn yoon rekk: nga yokk partikil ci jëf (verbe) bi ci meloom bu njëkk, te nga denc jëf ju taxaw (auxiliaire) bi ci prezan. Ak njàng bii mën nga ubbi lu nekk ci "dinaa def, dinaa dem, dinaa gis...".
+**Futir** ci euskera dafa topp benn yoon rekk: nga yokk partikil ci jëf (verbe) bi ci meloom bu njëkk, te nga denc jëf ju taxaw (auxiliaire) bi ci prezan. Ak njàng bii mën nga ubbi lu nekk ci "dinaa def, dinaa dem, dinaa gis...".
 
 ## Sàrt bu benn rëdd
 

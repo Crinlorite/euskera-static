@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* este trecutul lui *izan/egon* pentru „eu”: „eu eram / eu am fost”.'
+  explanation: '*Nintzen* este trecutul lui *izan* pentru „eu”: „eu eram / eu am fost”.'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" înseamnă…'

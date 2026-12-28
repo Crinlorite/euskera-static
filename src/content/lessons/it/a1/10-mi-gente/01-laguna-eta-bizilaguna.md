@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "La mia compagnia di amici = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" è un prestito dallo spagnolo \"cuadrilla\", e in Euskal Herria è centrale nella vita sociale."
 - id: ex-10-01-fc
   type: flashcards

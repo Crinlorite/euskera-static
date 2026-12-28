@@ -61,6 +61,7 @@ exercises:
   prompt: REPASO · Hemos veniu a celebrar o tuyo cabo d'anyo = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Movimiento (etorri) + finalidat = -tzera: ospatzera etorri gara. A lición d''ahiere, a o servicio d''a fiesta.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'o futuro: iré'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'viachar: ida y vuelta'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'chestions: pedir cita'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'tiempo libre: me fa goyo…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'chunir frases: cuan…, pa…, si…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'o nivel B1!'
 ---
 
 Zaguera lición de l'A2. **No bi ha gramatica nueva** — bi ha bella cosa millor: a preba de que tot lo que has aprendiu funciona CHUNTO. Formato examen: leye, escuita a tuya voz interior en basco y responde. *Ea zer moduz!*

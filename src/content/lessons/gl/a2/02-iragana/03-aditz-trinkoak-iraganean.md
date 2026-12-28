@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi andaba (paseaba) polo monte = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = pasado sintético de *ibili* para *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ Para os seis verbos sintéticos clave, así queda o pasado en 1ª e 3ª persoa:
 | *eduki* (ter) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> O que teñen en común: empezan por **n-** (eu) ou **z-** (3ª persoa, ti formal ou vós) e rematan en **-n**, a marca de pasado: case sempre **-en** (*nentorren, nengoen, nekien*) e **-an** cando a raíz acaba en *-a* (*nindoan, neukan*). É o patrón xeral do pasado sintético.
+> O que teñen en común: empezan por **n-** (eu) ou **z-** (3ª persoa, ti ou vós) e rematan en **-n**, a marca de pasado: case sempre **-en** (*nentorren, nengoen, nekien*) e **-an** cando a raíz acaba en *-a* (*nindoan, neukan*). É o patrón xeral do pasado sintético.
 
 ## *Joan* (ir)
 

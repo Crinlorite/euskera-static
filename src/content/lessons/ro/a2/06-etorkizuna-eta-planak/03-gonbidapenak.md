@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (sau *gelditu*) = a se întâlni / a rămâne. La viitor: ne vom întâlni la șase? Ambele forme sunt valabile.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

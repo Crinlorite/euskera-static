@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi was walking in the mountains = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = synthetic past of *ibili* for *hura* (he/she).'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ For the six key synthetic verbs, here's how the past tense looks for the 1st and
 | *eduki* (to have) | daukat | **neukan** | **zeukan** |
 | *jakin* (to know) | dakit | **nekien** | **zekien** |
 
-> What they have in common: they start with **n-** (I) or **z-** (3rd person, formal you, or you all) and end in **-n**, the past marker: almost always **-en** (*nentorren, nengoen, nekien*) and **-an** when the root ends in *-a* (*nindoan, neukan*). This is the general pattern for the synthetic past.
+> What they have in common: they start with **n-** (I) or **z-** (3rd person, you, or you all) and end in **-n**, the past marker: almost always **-en** (*nentorren, nengoen, nekien*) and **-an** when the root ends in *-a* (*nindoan, neukan*). This is the general pattern for the synthetic past.
 
 ## *Joan* (to go)
 

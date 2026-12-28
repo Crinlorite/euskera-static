@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: من المتجر
   - eu: medikutik
-    es: من عند الطبيب
+    es: 'من عيادة الطبيب'
   - eu: Bilbotik
     es: من بلباو
   - eu: Iruñetik

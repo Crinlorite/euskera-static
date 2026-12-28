@@ -103,7 +103,7 @@ Saber demanar quantitats concrètes ei era diferéncia entre "ua poma" e "un qui
 Ei important er orde:
 
 - *Bi kilo sagar* — dus quilòs de pomes (CORRÈCTE)
-- ~~Sagar bi kilo~~ — non se ditz atau
+- ~~Sagar bi kilo~~ — non ei er orde normau
 
 ## Quantitats aproximades
 

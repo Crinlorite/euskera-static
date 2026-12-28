@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Différence clé entre \"dago\" et \"badago\" :"
   options:
-    - "dago = il est (situé) ; badago = y a-t-il ? ou Oui, il y en a"
+    - "dago = il est (situé) ; badago = il y a, ou « oui, il y est »"
     - "il n'y a pas de différence"
     - "dago est au présent, badago est au passé"
     - "badago est seulement au pluriel"

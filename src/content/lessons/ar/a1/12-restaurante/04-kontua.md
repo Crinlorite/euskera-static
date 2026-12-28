@@ -66,7 +66,7 @@ exercises:
     es: ليس لدي فكة (صرف)
   - eu: Tori!
     es: تفضل!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: شكرًا جزيلًا، كان لذيذًا جدًا
 ---
 
@@ -111,7 +111,7 @@ exercises:
 
 ## التوديع
 
-- **Eskerrik asko, oso ondo zegoen!** — شكرًا جزيلًا، كان لذيذًا جدًا!
+- **Eskerrik asko, oso goxo zegoen!** — شكرًا جزيلًا، كان لذيذًا جدًا!
 - **Zuri! Agur!** — لك أيضًا! وداعًا!
 - **Hurrengora arte!** — إلى اللقاء في المرة القادمة!
 
@@ -125,7 +125,7 @@ exercises:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

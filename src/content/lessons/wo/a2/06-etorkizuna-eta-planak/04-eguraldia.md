@@ -46,6 +46,7 @@ exercises:
   prompt: Ëllëg dina taw = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'Xibaar bi jëfandikoo na *egin* ci futir: euria/elurra **egingo du**. Xoolal: jawwu "def" na taw ci euskera.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

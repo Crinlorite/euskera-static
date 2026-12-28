@@ -46,6 +46,7 @@ exercises:
   prompt: Jutro będzie padać = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'W prognozie pogody używa się *egin* w czasie przyszłym: euria/elurra **egingo du**. Zauważ: w języku baskijskim pogoda „robi” deszcz.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

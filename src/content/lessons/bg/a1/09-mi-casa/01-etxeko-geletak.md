@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" се състои от "egon" (съм, стоя) + "gela" (стая) — стаята, в която се стои, холът.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Спим в ___ (на български: спалня).'
+  prompt: '"Спалнята" на баскски = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (сън) + "gela" (стая).'

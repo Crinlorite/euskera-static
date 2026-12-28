@@ -111,7 +111,7 @@ exercises:
 | *Zenbat balio du?* | بشحال؟ |
 | *Zenbat da?* | شحال؟ |
 | *Zenbat dira denera?* | شحال فالمجموع؟ |
-| *Pagatu daiteke?* | واش نقدر نخلص؟ (طلب الحساب) |
+| *Pagatu daiteke?* | واش نقدر نخلص؟ |
 
 > **Zenbat** هي "شحال" — شفتيها من قبل فـ *Zenbat urte dituzu?* ("شحال فعمرك؟"). **Balio** = "كيسوا / بشحال".
 

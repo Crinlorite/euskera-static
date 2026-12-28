@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Diferencia clau entre \"dago\" y \"badago\":"
   options:
-    - "dago = ye; badago = ¿bi ha? u Sí, bi ha"
+    - "dago = ye; badago = bi ha, u «sí, ye»"
     - "no bi ha diferencia"
     - "dago ye present, badago ye pasau"
     - "badago ye solo plural"

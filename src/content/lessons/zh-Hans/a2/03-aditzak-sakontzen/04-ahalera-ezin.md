@@ -123,7 +123,7 @@ exercises:
 | 及物动词 | 分词（去掉典型的词尾）+ *dezaket* 等 | *Liburua **irakur dezakezu*** (你能读这本书) |
 | 不及物动词 | 分词（去掉典型的词尾） + *naiteke* 等 | *Etor **zaitezke**?* (你能来吗？) |
 
-> **动词词根**：在 ahalera 中，分词会“缩短”（这就是词根，即 *aditzoina*）：词尾 *-i* 脱落（*irakurri → irakur*，*ikusi → ikus*，*etorri → etor*），*-tu / -du* 也会脱落（*ulertu → uler*，*hartu → har*，*saldu → sal*）；以 *-n* 结尾的不变（*jan → jan*，*egin → egin*）。这是一个典型的正式用法标记。
+> **动词词根**：在 ahalera 中，分词会“缩短”（这就是词根，即 *aditzoina*）：词尾 *-i* 脱落（*irakurri → irakur*，*ikusi → ikus*，*etorri → etor*），*-tu / -du* 也会脱落（*ulertu → uler*，*hartu → har*，*saldu → sal*）；以 *-n* 结尾的不变（*jan → jan*，*egin → egin*）。这是一个典型的正式用法标记。*Jaiki* 保留 *-i*：*jaiki → jaiki*。
 
 ## *Ezin* — 不能
 
@@ -140,7 +140,7 @@ ahalera 的否定形式有它自己的专用词：**ezin**。
 | 无法知道 | *Ezin da jakin* |
 | 我们不能等 | *Ezin dugu itxaron* |
 
-> *Ezin* 放在助动词前面（像 *ez* 一样），动词放在后面：*ezin naiz joan*。助动词是主要动词自己的助动词：*joan, etorri* 用 *naiz*；*egin, ikusi* 用 *dut*。这种用法非常普遍。
+> *Ezin* 放在助动词前面（像 *ez* 一样），动词放在后面：*ezin naiz joan* (= *ezin joan naiz*)。助动词是主要动词自己的助动词：*joan, etorri* 用 *naiz*；*egin, ikusi* 用 *dut*。这种用法非常普遍。
 
 ## 过去时形式：*nezakeen / nintekeen / ezin nuen*
 

@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: 从商店
   - eu: medikutik
-    es: 从医生那里
+    es: '从诊所'
   - eu: Bilbotik
     es: 从毕尔巴鄂
   - eu: Iruñetik

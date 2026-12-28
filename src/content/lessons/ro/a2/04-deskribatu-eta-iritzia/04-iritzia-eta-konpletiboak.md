@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: în opinia mea
   - eu: badakit
-    es: știu că
+    es: 'știu'
   - eu: ados nago
     es: sunt de acord
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Pentru A2, exprimarea opiniei este una dintre **competențele cheie**. Această 
 | Mi se pare că… | *Iruditzen zait...* |
 | În opinia mea | *Nire ustez* |
 | Pentru mine | *Niretzat* |
-| Știu că… | *Badakit...* |
+| Știu că… | *Badakit … -(e)la* |
 | Sunt de acord | *Ados nago* |
 | Nu sunt de acord | *Ez nago ados* |
 | Ai dreptate | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Când spui „**nu cred că** + verb”, sufixul subordonatei se schimbă în **
 
 ## Alte structuri pentru exprimarea opiniei
 
-Aceste structuri combină adjectiv + *da* + propoziție cu -ela / -tzea:
+Aceste structuri combină *argi dago / egia da / garrantzitsua da…* + propoziție cu -ela / -tzea:
 
 | Română | Bască |
 |---|---|

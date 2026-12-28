@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: in my opinion
   - eu: badakit
-    es: I know that
+    es: 'I know'
   - eu: ados nago
     es: I agree
   - eu: ez nago ados
@@ -95,7 +95,7 @@ For A2, expressing opinions is one of the **key skills**. This lesson gives you:
 | It seems to me that… | *Iruditzen zait...* |
 | In my opinion | *Nire ustez* |
 | For me | *Niretzat* |
-| I know that… | *Badakit...* |
+| I know that… | *Badakit … -(e)la* |
 | I agree | *Ados nago* |
 | I don't agree | *Ez nago ados* |
 | You're right | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ When you say "**I don't think that** + verb", the suffix of the subordinate verb
 
 ## Other opinion structures
 
-These structures combine adjective + *da* + clause with -ela / -tzea:
+These structures combine *argi dago / egia da / garrantzitsua da…* + clause with -ela / -tzea:
 
 | English | Basque |
 |---|---|

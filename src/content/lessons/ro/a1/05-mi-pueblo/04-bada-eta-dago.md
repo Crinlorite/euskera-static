@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Diferența cheie între \"dago\" și \"badago\":"
   options:
-    - "dago = este; badago = există? sau Da, există"
+    - "dago = este; badago = există, sau „da, este”"
     - "nu există nicio diferență"
     - "dago este prezent, badago este trecut"
     - "badago este doar la plural"

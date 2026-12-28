@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: d'a botiga
   - eu: medikutik
-    es: d'o medico
+    es: 'd''o medico (d''a consulta)'
   - eu: Bilbotik
     es: de Bilbau
   - eu: Iruñetik

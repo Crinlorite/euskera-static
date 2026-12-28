@@ -46,6 +46,7 @@ exercises:
   prompt: Mañá choverá = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'A previsión usa *egin* en futuro: euria/elurra **egingo du**. Fíxate: o tempo "fai" chuvia en éuscaro.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

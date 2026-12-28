@@ -46,6 +46,7 @@ exercises:
   prompt: Amanhã choverá = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'A previsão usa *egin* no futuro: euria/elurra **egingo du**. Note: o tempo "faz" chuva em basco.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

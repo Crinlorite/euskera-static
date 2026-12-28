@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (أو *gelditu*) = نلتقي. في المستقبل: هل سنلتقي في السادسة؟ كلا الشكلين صحيح.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

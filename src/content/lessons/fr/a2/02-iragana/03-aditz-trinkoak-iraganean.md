@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi se promenait en montagne = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = passé synthétique de *ibili* pour *hura* (il/elle).'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ Pour les six verbes synthétiques clés, voici comment se présente le passé à
 | *eduki* (avoir) | daukat | **neukan** | **zeukan** |
 | *jakin* (savoir) | dakit | **nekien** | **zekien** |
 
-> Ce qu'ils ont en commun : ils commencent par **n-** (je) ou **z-** (3ème personne, tu de vouvoiement ou vous) et se terminent par **-n**, la marque du passé : presque toujours **-en** (*nentorren, nengoen, nekien*) et **-an** quand la racine se termine en *-a* (*nindoan, neukan*). C'est le modèle général du passé synthétique.
+> Ce qu'ils ont en commun : ils commencent par **n-** (je) ou **z-** (3ème personne, tu ou vous) et se terminent par **-n**, la marque du passé : presque toujours **-en** (*nentorren, nengoen, nekien*) et **-an** quand la racine se termine en *-a* (*nindoan, neukan*). C'est le modèle général du passé synthétique.
 
 ## *Joan* (aller)
 

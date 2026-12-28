@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futur pròxim (-ko / -go)
+title: Futur (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: ho portaré
 ---
 
-El **futur pròxim** en basc és molt regular: afegeixes una partícula al verb en la seva forma base i mantens l'auxiliar conjugat en present. Amb aquesta lliçó desbloqueges gairebé qualsevol "faré, aniré, veuré...".
+El **futur** en basc és molt regular: afegeixes una partícula al verb en la seva forma base i mantens l'auxiliar conjugat en present. Amb aquesta lliçó desbloqueges gairebé qualsevol "faré, aniré, veuré...".
 
 ## La regla en una línia
 

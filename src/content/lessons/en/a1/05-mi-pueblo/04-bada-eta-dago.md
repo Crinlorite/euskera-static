@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Key difference between \"dago\" and \"badago\":"
   options:
-    - "dago = is; badago = is there? or Yes, there is"
+    - "dago = is; badago = there is, or “yes, it is”"
     - "there is no difference"
     - "dago is present, badago is past"
     - "badago is only plural"

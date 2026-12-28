@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "A baráti társaságom = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "A \"Kuadrilla\" a spanyol \"cuadrilla\" szó átvétele, és Euskal Herriában a társasági élet központi eleme."
 - id: ex-10-01-fc
   type: flashcards

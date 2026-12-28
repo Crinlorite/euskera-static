@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* ei eth passat de *izan/egon* entà "jo": "jo èri / jo sigueri".'
+  explanation: '*Nintzen* ei eth passat de *izan* entà "jo": "jo èri / jo sigueri".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" vò díder…'

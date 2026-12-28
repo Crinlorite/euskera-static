@@ -47,7 +47,7 @@ exercises:
   explanation: Az "Egongela" az "egon" (lenni, tartózkodni) + "gela" (szoba) szavakból áll — a szoba, ahol tartózkodunk, a nappali.
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'A következő helyiségben alszunk: ___ (magyarul: hálószoba).'
+  prompt: '"A hálószoba" baszkul = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (alvás) + "gela" (szoba).'

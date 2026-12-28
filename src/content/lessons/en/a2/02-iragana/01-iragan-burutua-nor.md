@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* is the past tense of *izan/egon* for "I": "I was".'
+  explanation: '*Nintzen* is the past tense of *izan* for "I": "I was".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" means…'

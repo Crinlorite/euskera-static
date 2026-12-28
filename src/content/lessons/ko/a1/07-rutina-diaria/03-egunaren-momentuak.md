@@ -46,6 +46,7 @@ exercises:
   - gauean
   - Gauean
   - gauez
+  - gauaz
   explanation: '"Gau" = 밤; 처격 접미사 "-ean"이 붙으면 *gauean*이 됩니다.'
 - id: ex-03-em-mp
   type: match-pairs

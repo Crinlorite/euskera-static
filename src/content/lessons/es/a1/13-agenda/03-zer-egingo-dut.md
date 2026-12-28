@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futuro próximo (-ko / -go)
+title: Futuro (-ko / -go)
 estimatedMinutes: 11
 covers: [future-koGo, common-verbs, ukan-basic]
 exercises:
@@ -48,7 +48,7 @@ exercises:
       - { eu: 'ekarriko dut', es: lo traeré }
 ---
 
-El **futuro próximo** en euskera es muy regular: añades una partícula al verbo en su forma base y mantienes el auxiliar conjugado en presente. Con esta lección desbloqueas casi cualquier "haré, iré, veré...".
+El **futuro** en euskera es muy regular: añades una partícula al verbo en su forma base y mantienes el auxiliar conjugado en presente. Con esta lección desbloqueas casi cualquier "haré, iré, veré...".
 
 ## La regla en una línea
 

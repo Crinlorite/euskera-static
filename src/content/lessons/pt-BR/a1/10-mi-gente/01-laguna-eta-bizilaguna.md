@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Minha turma = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" é um empréstimo do castelhano \"cuadrilla\", e em Euskal Herria é central na vida social."
 - id: ex-10-01-fc
   type: flashcards

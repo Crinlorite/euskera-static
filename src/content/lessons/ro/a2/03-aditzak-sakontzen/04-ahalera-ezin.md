@@ -123,7 +123,7 @@ Este modul potențial propriu-zis, cu un auxiliar special. Are două serii, dup�
 | Tranzitiv | participiu (fără terminația finală tipică) + *dezaket* etc. | *Liburua **irakur dezakezu*** (poți citi cartea) |
 | Intranzitiv | participiu (fără terminația finală tipică) + *naiteke* etc. | *Etor **zaitezke**?* (poți veni?) |
 
-> **Rădăcina verbului:** în ahalera, participiul apare „scurtat” (este rădăcina sau *aditzoina*): cade terminația *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) și, de asemenea, *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); cele terminate în *-n* nu se schimbă (*jan → jan*, *egin → egin*). Este o marcă formală tipică.
+> **Rădăcina verbului:** în ahalera, participiul apare „scurtat” (este rădăcina sau *aditzoina*): cade terminația *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) și, de asemenea, *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); cele terminate în *-n* nu se schimbă (*jan → jan*, *egin → egin*). Este o marcă formală tipică. *Jaiki* își păstrează *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — a nu putea
 
@@ -140,7 +140,7 @@ Negația lui ahalera are propriul său cuvânt: **ezin**.
 | Nu se poate ști | *Ezin da jakin* |
 | Nu putem aștepta | *Ezin dugu itxaron* |
 
-> *Ezin* stă înaintea auxiliarului (ca *ez*), iar verbul rămâne în urmă: *ezin naiz joan*. Auxiliarul este cel al verbului principal: *naiz* cu *joan, etorri*; *dut* cu *egin, ikusi*. Este foarte productiv.
+> *Ezin* stă înaintea auxiliarului (ca *ez*), iar verbul rămâne în urmă: *ezin naiz joan* (= *ezin joan naiz*). Auxiliarul este cel al verbului principal: *naiz* cu *joan, etorri*; *dut* cu *egin, ikusi*. Este foarte productiv.
 
 ## La trecut: *nezakeen / nintekeen / ezin nuen*
 

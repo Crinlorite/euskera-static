@@ -103,7 +103,7 @@ Saber pedir cantidades concretas é a diferenza entre "unha mazá" e "un quilo d
 É importante a orde:
 
 - *Bi kilo sagar* — dous quilos de mazás (CORRECTO)
-- ~~Sagar bi kilo~~ — non se di así
+- ~~Sagar bi kilo~~ — non é a orde normal
 
 ## Cantidades aproximadas
 

@@ -123,7 +123,7 @@ exercises:
 | متعدي | partizipio (بلا النهاية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (تقدر تقرا الكتاب) |
 | لازم | partizipio (بلا النهاية المعروفة) + *naiteke* إلخ. | *Etor **zaitezke**?* (واش تقدر تجي؟) |
 
-> **جدر الفعل:** ف ahalera، الـpartizipio كيبان "مقطوع" (هو الجدر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلوش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة.
+> **جدر الفعل:** ف ahalera، الـpartizipio كيبان "مقطوع" (هو الجدر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلوش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة. و *jaiki* كتحافظ على *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — ما نقدرش
 
@@ -140,7 +140,7 @@ exercises:
 | ما يمكنش يتعرف | *Ezin da jakin* |
 | ما نقدروش نتسناو | *Ezin dugu itxaron* |
 
-> *Ezin* كتجي قبل المساعد (بحال *ez*)، والفعل كيبقى موراها: *ezin naiz joan*. والمساعد هو ديال الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. كتستعمل بزاف.
+> *Ezin* كتجي قبل المساعد (بحال *ez*)، والفعل كيبقى موراها: *ezin naiz joan* (= *ezin joan naiz*). والمساعد هو ديال الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. كتستعمل بزاف.
 
 ## ف الماضي: *nezakeen / nintekeen / ezin nuen*
 

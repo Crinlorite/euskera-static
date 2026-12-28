@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'Il suffisso *-ero* indica "ogni / tutti i": *astelehenero* = "tutti i lunedì".'
 - id: ex-eg-fc
   type: flashcards

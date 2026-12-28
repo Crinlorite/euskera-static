@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "La meva quadrilla = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" és un manlleu del castellà \"cuadrilla\", i a Euskal Herria és central en la vida social."
 - id: ex-10-01-fc
   type: flashcards

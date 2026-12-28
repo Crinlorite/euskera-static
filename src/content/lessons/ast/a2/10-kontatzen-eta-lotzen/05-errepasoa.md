@@ -61,6 +61,7 @@ exercises:
   prompt: REPASU · Vinimos a celebrar el to cumpleaños = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Movimientu (etorri) + finalidá = -tzera: ospatzera etorri gara. La lleición d''ayeri, al serviciu de la fiesta.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'el futuru: diré'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'viaxar: ida y vuelta'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'xestiones: pidir cita'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'tiempu llibre: préstame…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'xunir frases: cuando…, pa…, si…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: '¡el nivel B1!'
 ---
 
 Última lleición del A2. **Nun hai gramática nueva** — hai daqué meyor: la prueba de que too lo aprendío funciona XUNTO. Formatu d'exame: llee, escucha la to voz interior n'eusquera y respuende. *Ea zer moduz!*

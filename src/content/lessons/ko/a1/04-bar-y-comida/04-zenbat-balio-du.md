@@ -111,7 +111,7 @@ exercises:
 | *Zenbat balio du?* | 얼마예요? |
 | *Zenbat da?* | 얼마예요? |
 | *Zenbat dira denera?* | 전부 얼마예요? |
-| *Pagatu daiteke?* | 계산할 수 있을까요? (계산서 요청) |
+| *Pagatu daiteke?* | 계산할 수 있을까요? |
 
 > **Zenbat**은 '얼마 / 몇'이라는 뜻입니다. *Zenbat urte dituzu?*('몇 살이에요?')에서 이미 보셨죠. **Balio** = '가치가 있다 / 비용이 들다'입니다.
 

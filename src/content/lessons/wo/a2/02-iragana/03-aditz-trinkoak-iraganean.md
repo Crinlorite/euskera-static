@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi doon na doxantu ci tund = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* mooy pase bu sintetik ci *ibili* ngir *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards

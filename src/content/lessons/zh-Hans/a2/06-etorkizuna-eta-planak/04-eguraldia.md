@@ -46,6 +46,7 @@ exercises:
   prompt: 明天会下雨 = bihar euria ___ du。
   answers:
   - egingo
+  - ariko
   explanation: 天气预报使用 *egin* 的将来时：euria/elurra **egingo du**。请注意：在巴斯克语中，天气会“做”出雨来。
 - id: ex-a2-et4-fb2
   type: fill-in-blank

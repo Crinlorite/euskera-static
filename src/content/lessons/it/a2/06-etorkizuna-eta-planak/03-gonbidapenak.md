@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (o *gelditu*) = vedersi/incontrarsi. Al futuro: ci vedremo alle sei? Entrambe le forme sono valide.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

@@ -61,6 +61,7 @@ exercises:
   prompt: REPÀS · Auem viengut a celebrar eth tòn aniversari = *zure urtebetetzea* ___ *etorri gara*.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Movement (*etorri*) + finalitat = *-tzera*: *ospatzera etorri gara*. Era leccion d''ager, ath servici dera hèsta.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'eth futur: anarè'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'viatjar: anada e tornada'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'gestions: demanar un rendètz-vos'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'temps liure: m''agrade…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'junhèr frases: quan…, entà…, se…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'eth nivèu B1!'
 ---
 
 Darrèra leccion deth A2. **Non i a gramatica nava** — i a quauquarren de melhor: era pròva que tot çò qu'as aprés foncione ENSEMBLE. Format examen: lieg, escota era tua votz interiora en basc e respon. *Ea zer moduz!*

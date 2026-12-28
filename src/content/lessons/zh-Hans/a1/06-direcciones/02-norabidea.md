@@ -161,4 +161,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — 是的，很近。走路五分钟。
 
-> **技巧：** 很多指路说明都遵循一个固定模式：祈使动词 (*jo*, *segi*, *zeharkatu*) + 带后缀的地点 (*ezkerrera*, *semaforora*, *zebra-bidea*)。如果你记住了这个模式，就可以通过组合各个部分来连接成长串的指令。
+> **技巧：** 很多指路说明都遵循一个固定模式：祈使动词 (*jo*, *segi*, *zeharkatu*) + 带后缀的地点 (*ezkerrera*, *semaforora*)，或在 *zeharkatu* 之后用不带后缀的宾语 (*zebra-bidea*)。如果你记住了这个模式，就可以通过组合各个部分来连接成长串的指令。

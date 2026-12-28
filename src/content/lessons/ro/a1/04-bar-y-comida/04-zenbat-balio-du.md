@@ -111,7 +111,7 @@ Pentru a întreba prețurile în bască și a înțelege ce ți se spune la cas�
 | *Zenbat balio du?* | Cât costă? |
 | *Zenbat da?* | Cât este? |
 | *Zenbat dira denera?* | Cât este în total? |
-| *Pagatu daiteke?* | Se poate plăti? (pentru a cere nota) |
+| *Pagatu daiteke?* | Se poate plăti? |
 
 > **Zenbat** înseamnă "cât / câți" — l-ai văzut deja în *Zenbat urte dituzu?* ("Câți ani ai?"). **Balio** = "valorează / costă".
 

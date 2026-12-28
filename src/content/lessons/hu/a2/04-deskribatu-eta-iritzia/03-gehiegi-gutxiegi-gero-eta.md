@@ -36,6 +36,7 @@ exercises:
   prompt: Ez az ing túl nagy = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Az -egi toldalék a melléknéven + végső -a: *handi → handiegia* = túl nagy.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -94,7 +95,7 @@ Plusz néhány hasznos módosítószó az árnyaláshoz (*pixka bat, askoz, deze
 
 ## Az -**egi** toldalék — "túl"
 
-Ha azt akarod mondani, hogy valami **túlzott**, a melléknévhez **-egi** végződést teszel (és utána a végső **-a**-t, ha határozott főnévvel áll):
+Ha azt akarod mondani, hogy valami **túlzott**, a melléknévhez **-egi** végződést teszel (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Melléknév | Túlzott |
 |---|---|

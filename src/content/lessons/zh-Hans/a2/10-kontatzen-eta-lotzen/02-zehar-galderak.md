@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: 我不知道是不是/是否会来
+  - eu: ez dakit egia den
+    es: '我不知道这是不是真的'
   - eu: ea etorriko den
     es: 看看是否会来
   - eu: galdetu

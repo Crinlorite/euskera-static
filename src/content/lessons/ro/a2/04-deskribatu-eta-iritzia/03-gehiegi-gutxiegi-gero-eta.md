@@ -36,6 +36,7 @@ exercises:
   prompt: Această cămașă este prea mare = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufixul -egi adăugat la adjectiv + -a final: *handi → handiegia* = prea mare.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -94,7 +95,7 @@ Plus câțiva modificatori utili pentru a nuanța (*pixka bat, askoz, dezente*).
 
 ## Sufixul -**egi** — "prea"
 
-Pentru a spune că ceva este **excesiv**, adaugi **-egi** la adjectiv (și apoi **-a** final dacă este însoțit de un substantiv determinat):
+Pentru a spune că ceva este **excesiv**, adaugi **-egi** la adjectiv (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Adjectiv | Excesiv |
 |---|---|

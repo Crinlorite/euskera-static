@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: nun sé si ye/si va venir
+  - eu: ez dakit egia den
+    es: 'nun sé si ye verdá'
   - eu: ea etorriko den
     es: a ver si va venir
   - eu: galdetu

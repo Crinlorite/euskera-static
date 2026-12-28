@@ -51,7 +51,7 @@ exercises:
   prompt: Vaig a comprar pa = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (vaig, moviment) + eros(i) + **-tzera** → erostera. A comprar.
+  explanation: Noa (vaig, moviment) + eros(i) + **-tera** → erostera. A comprar.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

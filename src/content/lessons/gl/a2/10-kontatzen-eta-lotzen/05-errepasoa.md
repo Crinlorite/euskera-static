@@ -61,6 +61,7 @@ exercises:
   prompt: REPASO · Viñemos celebrar o teu aniversario = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Movemento (etorri) + finalidade = -tzera: ospatzera etorri gara. A lección de onte, ao servizo da festa.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'o futuro: irei'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'viaxar: ida e volta'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'xestións: pedir cita'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'tempo libre: gústame…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'unir frases: cando…, para…, se…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'o nivel B1!'
 ---
 
 Última lección do A2. **Non hai gramática nova** — hai algo mellor: a proba de que todo o aprendido funciona XUNTO. Formato exame: le, escoita a túa voz interior en éuscaro e responde. *Ea zer moduz!*

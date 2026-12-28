@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: الأجندة الأسبوعية
 order: 13
-description: تخطيط الأسبوع، والحديث عن المواعيد والالتزامات، واستخدام المستقبل القريب.
+description: تخطيط الأسبوع، والحديث عن المواعيد والالتزامات، واستخدام المستقبل.
 estimatedMinutes: 55
 covers:
 - days-of-week

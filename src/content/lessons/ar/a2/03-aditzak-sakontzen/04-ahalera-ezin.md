@@ -123,7 +123,7 @@ exercises:
 | متعدٍ | partizipio (بدون النهاية النهائية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (يمكنك قراءة الكتاب) |
 | لازم | partizipioa (بدون النهاية المعتادة) + *naiteke* إلخ. | *Etor **zaitezke**?* (هل يمكنك المجيء؟) |
 
-> **جذر الفعل:** في صيغة ahalera، تظهر صيغة partizipioa "مبتورةً" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية معتادة.
+> **جذر الفعل:** في صيغة ahalera، تظهر صيغة partizipioa "مبتورةً" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية معتادة. ويحتفظ *jaiki* بـ *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — عدم الاستطاعة
 
@@ -140,7 +140,7 @@ exercises:
 | لا يمكن المعرفة | *Ezin da jakin* |
 | لا يمكننا الانتظار | *Ezin dugu itxaron* |
 
-> تأتي *Ezin* قبل الفعل المساعد (مثل *ez*)، ويبقى الفعل بعده: *ezin naiz joan*. والفعل المساعد هو فعل الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. وهي صيغة شائعة الاستخدام جدًا.
+> تأتي *Ezin* قبل الفعل المساعد (مثل *ez*)، ويبقى الفعل بعده: *ezin naiz joan* (= *ezin joan naiz*). والفعل المساعد هو فعل الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. وهي صيغة شائعة الاستخدام جدًا.
 
 ## في الماضي: *nezakeen / nintekeen / ezin nuen*
 

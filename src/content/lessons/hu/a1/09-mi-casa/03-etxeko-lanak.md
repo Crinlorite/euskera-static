@@ -107,7 +107,7 @@ Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (ház
 
 ## A szótári alaktól a szokásos jelen időig
 
-Ha egy cselekvés rendszeresen ismétlődik (minden nap, minden héten…), az ige a `-tzen` vagy `-ten` alakra vált (arra, amelyet a 7. egységben láttál) + a **dut/duzu/du…** segédige (az *ukan* igéből már ismered):
+Ha egy cselekvés rendszeresen ismétlődik (minden nap, minden héten…), az ige a `-tzen` vagy `-ten` alakra vált (arra, amelyet a 7. egységben láttál) + a **dut/ditut, duzu/dituzu, du/ditu…** segédige (az *ukan* igéből már ismered):
 
 | Személy | Példa | Magyar |
 |---|---|---|

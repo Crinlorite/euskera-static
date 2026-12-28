@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: de la magazin
   - eu: medikutik
-    es: de la medic
+    es: 'de la medic (de la cabinet)'
   - eu: Bilbotik
     es: din Bilbao
   - eu: Iruñetik

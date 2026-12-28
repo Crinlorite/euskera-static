@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: from the store
   - eu: medikutik
-    es: from the doctor's
+    es: 'from the doctor''s (office)'
   - eu: Bilbotik
     es: from Bilbao
   - eu: Iruñetik

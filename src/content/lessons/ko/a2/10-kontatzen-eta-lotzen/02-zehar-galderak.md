@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: 그것인지/그가 올지 모르겠다
+  - eu: ez dakit egia den
+    es: '사실인지 모르겠어'
   - eu: ea etorriko den
     es: 그가 올지 보자
   - eu: galdetu

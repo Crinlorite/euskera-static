@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* е основното обедно хранене.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Как се казва "предобедната закуска" (почивката в 11 ч.)?
+  prompt: Как се казва "предобедната закуска"?
   options:
   - gosaria
   - hamaiketakoa

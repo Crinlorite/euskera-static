@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Diferencia clave ente \"dago\" y \"badago\":"
   options:
-    - "dago = ta; badago = ¿ta? o Sí ta"
+    - "dago = ta; badago = hai, o «sí, ta»"
     - "nun hai diferencia"
     - "dago ye presente, badago ye pasáu"
     - "badago ye solo plural"

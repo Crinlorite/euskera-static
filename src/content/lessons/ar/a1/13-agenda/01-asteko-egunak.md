@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'اللاحقة *-ero* تشير إلى "كل": *astelehenero* = "كل اثنين".'
 - id: ex-eg-fc
   type: flashcards

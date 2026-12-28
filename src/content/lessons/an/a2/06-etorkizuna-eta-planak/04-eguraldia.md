@@ -46,6 +46,7 @@ exercises:
   prompt: Manyana pleverá = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'A previsión fa servir *egin* en futuro: euria/elurra **egingo du**. Para cuenta: l''orache "fa" plebia en basco.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

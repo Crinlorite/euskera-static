@@ -22,7 +22,7 @@ exercises:
   explanation: A *bazkaria* a déli főétkezés.
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Hogy mondják baszkul, hogy "a délelőtti tízórai" (a 11 órai szünet)?
+  prompt: Hogy mondják baszkul, hogy "a délelőtti tízórai"?
   options:
   - gosaria
   - hamaiketakoa

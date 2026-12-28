@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 接尾辞 *-ero* は「毎週～」や「毎～」を意味します。*astelehenero* は「毎週月曜日」です。
 - id: ex-eg-fc
   type: flashcards

@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: 私の意見では
   - eu: badakit
-    es: 〜と知っている
+    es: '知っている'
   - eu: ados nago
     es: 賛成です
   - eu: ez nago ados
@@ -95,7 +95,7 @@ A2レベルでは、意見を述べることが**重要な能力**の一つで�
 | 〜のように思えます | *Iruditzen zait...* |
 | 私の意見では | *Nire ustez* |
 | 私にとっては | *Niretzat* |
-| 〜と知っています | *Badakit...* |
+| 〜と知っています | *Badakit … -(e)la* |
 | 賛成です | *Ados nago* |
 | 賛成ではありません | *Ez nago ados* |
 | その通りです | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ A2レベルでは、意見を述べることが**重要な能力**の一つで�
 
 ## その他の意見表明の構文
 
-これらの構文は、形容詞 + *da* + -ela / -tzea を伴う文を組み合わせます：
+これらの構文は、*argi dago / egia da / garrantzitsua da…* + -ela / -tzea を伴う文を組み合わせます：
 
 | 日本語 | バスク語 |
 |---|---|

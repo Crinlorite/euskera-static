@@ -47,7 +47,7 @@ exercises:
   explanation: 「Egongela」は「egon」（いる・ある）+「gela」（部屋）で構成されており、人々が過ごす部屋、つまりリビングを意味します。
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 私たちは ___ で寝ます（日本語で：寝室）。
+  prompt: '「寝室」はバスク語で = ___。'
   answers:
   - logela
   explanation: 「Logela」=「lo」（睡眠）+「gela」（部屋）。

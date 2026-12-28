@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi a hegyekben járt (sétált) = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = az *ibili* szintetikus múlt ideje a *hura* személyhez.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ A hat legfontosabb szintetikus ige múlt ideje első és harmadik személyben:
 | *eduki* (birtokolni) | daukat | **neukan** | **zeukan** |
 | *jakin* (tudni) | dakit | **nekien** | **zekien** |
 
-> Ami közös bennük: **n-** (én) vagy **z-** (harmadik személy, udvarias te vagy ti) betűvel kezdődnek, és **-n**-re végződnek, ez a múlt jele: szinte mindig **-en** (*nentorren, nengoen, nekien*), és **-an**, ha a tő *-a* végű (*nindoan, neukan*). Ez a szintetikus múlt idő általános mintája.
+> Ami közös bennük: **n-** (én) vagy **z-** (harmadik személy, te vagy ti) betűvel kezdődnek, és **-n**-re végződnek, ez a múlt jele: szinte mindig **-en** (*nentorren, nengoen, nekien*), és **-an**, ha a tő *-a* végű (*nindoan, neukan*). Ez a szintetikus múlt idő általános mintája.
 
 ## *Joan* (menni)
 

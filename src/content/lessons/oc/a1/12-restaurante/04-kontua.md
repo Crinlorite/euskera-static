@@ -66,7 +66,7 @@ exercises:
     es: Non è cambi
   - eu: Tori!
     es: Tè!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Fòrça gràcies, ère fòrça bon
 ---
 
@@ -111,7 +111,7 @@ En Euskal Herria **era prepina non ei obligatòria**. Çò abituau:
 
 ## Díder-se adiu
 
-- **Eskerrik asko, oso ondo zegoen!** — Fòrça gràcies, ère fòrça bon!
+- **Eskerrik asko, oso goxo zegoen!** — Fòrça gràcies, ère fòrça bon!
 - **Zuri! Agur!** — A tu! Adiu!
 - **Hurrengora arte!** — Enquia era pròplèu!
 
@@ -125,7 +125,7 @@ En Euskal Herria **era prepina non ei obligatòria**. Çò abituau:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

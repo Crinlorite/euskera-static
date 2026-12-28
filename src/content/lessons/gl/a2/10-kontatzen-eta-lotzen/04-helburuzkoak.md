@@ -51,7 +51,7 @@ exercises:
   prompt: Vou comprar pan = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (vou, movemento) + eros(i) + **-tzera** → erostera. A comprar.
+  explanation: Noa (vou, movemento) + eros(i) + **-tera** → erostera. A comprar.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

@@ -156,7 +156,7 @@ Para dicir "estaba facendo" usas a perífrase con **ari**:
 | Estaba chovendo | *Euria **ari zuen*** |
 | Que estabas facendo? | *Zer **ari zinen** egiten?* |
 
-> Igual que en presente *ari naiz*, en pasado *ari nintzen*. Serve para sinalar que a acción estaba **en proceso** nun momento concreto.
+> Igual que en presente *ari naiz*, en pasado *ari nintzen*. Serve para sinalar que a acción estaba **en proceso** nun momento concreto. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcadores que piden imperfecto
 

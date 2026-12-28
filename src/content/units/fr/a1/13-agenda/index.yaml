@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: L'agenda de la semaine
 order: 13
-description: Planifier la semaine, parler de ses rendez-vous et de ses engagements, et utiliser le futur proche.
+description: Planifier la semaine, parler de ses rendez-vous et de ses engagements, et utiliser le futur.
 estimatedMinutes: 55
 covers:
 - days-of-week

@@ -123,7 +123,7 @@ This is the potential mood proper, with a special auxiliary. It has two series, 
 | Transitive | participle (without typical final ending) + *dezaket* etc. | *Liburua **irakur dezakezu*** (you can read the book) |
 | Intransitive | participle (without the usual final ending) + *naiteke* etc. | *Etor **zaitezke**?* (can you come?) |
 
-> **The verb root:** in the *ahalera*, the participle appears "clipped" (it is the root, or *aditzoina*): the ending *-i* drops (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) and so do *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); those ending in *-n* do not change (*jan → jan*, *egin → egin*). It's a typical formal marker.
+> **The verb root:** in the *ahalera*, the participle appears "clipped" (it is the root, or *aditzoina*): the ending *-i* drops (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) and so do *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); those ending in *-n* do not change (*jan → jan*, *egin → egin*). It's a typical formal marker. *Jaiki* keeps its *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — cannot
 
@@ -140,7 +140,7 @@ The negation of the *ahalera* has its own word: **ezin**.
 | One can't know | *Ezin da jakin* |
 | We can't wait | *Ezin dugu itxaron* |
 
-> *Ezin* goes before the auxiliary (like *ez*), and the verb comes after: *ezin naiz joan*. The auxiliary is that of the main verb: *naiz* with *joan, etorri*; *dut* with *egin, ikusi*. It's very productive.
+> *Ezin* goes before the auxiliary (like *ez*), and the verb comes after: *ezin naiz joan* (= *ezin joan naiz*). The auxiliary is that of the main verb: *naiz* with *joan, etorri*; *dut* with *egin, ikusi*. It's very productive.
 
 ## In the past tense: *nezakeen / nintekeen / ezin nuen*
 

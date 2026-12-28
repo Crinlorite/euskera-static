@@ -36,6 +36,7 @@ exercises:
   prompt: 이 셔츠는 너무 큽니다 = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: '형용사에 접미사 -egi + 마지막 -a: *handi → handiegia* = 너무 큰.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ exercises:
 
 ## 접미사 -**egi** — "너무"
 
-무언가가 **과도하다**고 말하려면 형용사에 **-egi**를 붙입니다 (그리고 한정 명사와 함께 쓰일 경우 마지막에 **-a**를 붙입니다):
+무언가가 **과도하다**고 말하려면 형용사에 **-egi**를 붙입니다 (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | 형용사 | 과도함 |
 |---|---|

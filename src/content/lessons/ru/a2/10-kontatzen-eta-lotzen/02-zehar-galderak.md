@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: не знаю, так ли это / придёт ли он
+  - eu: ez dakit egia den
+    es: 'не знаю, правда ли это'
   - eu: ea etorriko den
     es: посмотрим, придёт ли он
   - eu: galdetu

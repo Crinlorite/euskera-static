@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: de la botiga
   - eu: medikutik
-    es: del metge
+    es: 'del metge (de la consulta)'
   - eu: Bilbotik
     es: de Bilbao
   - eu: Iruñetik

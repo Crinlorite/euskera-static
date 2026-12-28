@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" setzt sich aus "egon" (sein/sich aufhalten) + "gela" (Raum) zusammen – der Raum, in dem man sich aufhält, das Wohnzimmer.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Wir schlafen im ___ (auf Deutsch: Schlafzimmer).'
+  prompt: '„Das Schlafzimmer“ auf Baskisch = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (Schlaf) + "gela" (Raum).'

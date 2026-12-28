@@ -161,4 +161,4 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Yes, very close. A five-minute walk.
 
-> **Tip:** many directions follow a fixed pattern: imperative (*jo*, *segi*, *zeharkatu*) + place with a suffix (*ezkerrera*, *semaforora*, *zebra-bidea*). If you memorize the pattern, you can chain long instructions by combining pieces.
+> **Tip:** many directions follow a fixed pattern: imperative (*jo*, *segi*, *zeharkatu*) + place with a suffix (*ezkerrera*, *semaforora*) or, with *zeharkatu*, the object without a suffix (*zebra-bidea*). If you memorize the pattern, you can chain long instructions by combining pieces.

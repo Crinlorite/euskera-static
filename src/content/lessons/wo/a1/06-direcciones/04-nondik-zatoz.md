@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: jóge bitik
   - eu: medikutik
-    es: jóge doktoor
+    es: 'ci doktoor bi (ci kabine bi)'
   - eu: Bilbotik
     es: jóge Bilbao
   - eu: Iruñetik

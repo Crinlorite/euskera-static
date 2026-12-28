@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "パートナーと" }
     - { eu: "senarrarekin", es: "夫と" }
     - { eu: "emaztearekin", es: "妻と" }
-    - { eu: "anaiarekin / arrebarekin", es: "兄弟／姉妹と" }
+    - { eu: "anaiarekin / arrebarekin", es: "兄弟／姉妹と（男性が話す場合）" }
     - { eu: "pisukidea", es: "ルームメイト" }
     - { eu: "txakurrarekin", es: "犬と" }
     - { eu: "katuarekin", es: "猫と" }

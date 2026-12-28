@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi 当时正在山里走动（散步） = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = *ibili* 的第三人称单数 (*hura*) 综合过去时。'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ exercises:
 | *eduki* (有) | daukat | **neukan** | **zeukan** |
 | *jakin* (知道) | dakit | **nekien** | **zekien** |
 
-> 它们的共同点是：以 **n-** (我) 或 **z-** (第三人称、第二人称敬称“您”或“你们”) 开头，并以 **-n** 结尾，这是过去时的标记：几乎总是 **-en**（*nentorren, nengoen, nekien*），词根以 *-a* 结尾时则为 **-an**（*nindoan, neukan*）。这是综合动词过去时的一般规律。
+> 它们的共同点是：以 **n-** (我) 或 **z-** (第三人称、第二人称“你”或“你们”) 开头，并以 **-n** 结尾，这是过去时的标记：几乎总是 **-en**（*nentorren, nengoen, nekien*），词根以 *-a* 结尾时则为 **-an**（*nindoan, neukan*）。这是综合动词过去时的一般规律。
 
 ## *Joan* (去)
 

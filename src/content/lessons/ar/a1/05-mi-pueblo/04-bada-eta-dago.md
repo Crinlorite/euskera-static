@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "الفرق الرئيسي بين \"dago\" و \"badago\":"
   options:
-    - "dago = يقع/تقع؛ badago = هل يقع؟ أو نعم يقع"
+    - "dago = يقع/تقع؛ badago = يوجد، أو «نعم، موجود»"
     - "لا يوجد فرق"
     - "dago هي للمضارع، badago للماضي"
     - "badago هي للجمع فقط"

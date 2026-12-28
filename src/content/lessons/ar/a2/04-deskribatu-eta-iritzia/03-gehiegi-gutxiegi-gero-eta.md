@@ -36,6 +36,7 @@ exercises:
   prompt: هذا القميص كبير أكثر من اللازم = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'اللاحقة -egi مع الصفة + -a النهائية: *handi → handiegia* = كبير أكثر من اللازم.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -74,7 +75,7 @@ exercises:
 
 ## اللاحقة -**egi** — "جداً" أو "أكثر من اللازم"
 
-للقول بأن شيئًا ما **مفرط**، تضيف **-egi** إلى الصفة (ثم **-a** النهائية إذا كانت مع اسم معرّف):
+للقول بأن شيئًا ما **مفرط**، تضيف **-egi** إلى الصفة (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | الصفة | مفرط |
 |---|---|

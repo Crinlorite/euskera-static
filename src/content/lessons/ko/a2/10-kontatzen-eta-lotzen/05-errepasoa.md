@@ -61,6 +61,7 @@ exercises:
   prompt: 복습 · 네 생일을 축하하러 왔어 = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: '이동 (`etorri`) + 목적 = `-tzera`: `ospatzera etorri gara`. 어제 배운 내용이 파티를 위해 멋지게 쓰였네요.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: '미래: 나는 갈 것이다'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: '여행: 왕복'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: '볼일: 예약 잡기'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: '여가: ~을 좋아해요'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: '문장 잇기: ~할 때, ~하려고, ~인지'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'B1 단계!'
 ---
 
 A2의 마지막 수업입니다. **새로운 문법은 없습니다** — 대신 더 좋은 것이 있죠. 바로 지금까지 배운 모든 것이 함께 어떻게 작용하는지 증명하는 시간입니다. 시험 형식: 읽고, 바스크어로 마음속의 목소리를 듣고, 답하세요. *Ea zer moduz!*

@@ -36,6 +36,7 @@ exercises:
   prompt: Dieses Hemd ist zu groß = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Suffix -egi an das Adjektiv + finales -a: *handi → handiegia* = zu groß.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -80,7 +81,7 @@ Plus einige nützliche Modifikatoren zur Nuancierung (*pixka bat, askoz, dezente
 
 ## Das Suffix -**egi** — "zu"
 
-Um auszudrücken, dass etwas **übermäßig** ist, fügst du **-egi** an das Adjektiv an (und dann das finale **-a**, wenn es mit einem bestimmten Substantiv verwendet wird):
+Um auszudrücken, dass etwas **übermäßig** ist, fügst du **-egi** an das Adjektiv an (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Adjektiv | Übermäßig |
 |---|---|

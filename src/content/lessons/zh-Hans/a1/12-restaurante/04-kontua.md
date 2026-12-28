@@ -66,7 +66,7 @@ exercises:
     es: 我没有零钱
   - eu: Tori!
     es: 给你！
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: 非常感谢，非常好吃
 ---
 
@@ -111,7 +111,7 @@ exercises:
 
 ## 告别
 
-- **Eskerrik asko, oso ondo zegoen!** — 非常感谢，非常好吃！
+- **Eskerrik asko, oso goxo zegoen!** — 非常感谢，非常好吃！
 - **Zuri! Agur!** — 也谢谢你！再见！
 - **Hurrengora arte!** — 下次见！
 
@@ -125,7 +125,7 @@ exercises:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

@@ -66,7 +66,7 @@ exercises:
     es: Nun tengo cambiu
   - eu: Tori!
     es: ¡Toma!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Munches gracies, taba perbono
 ---
 
@@ -111,7 +111,7 @@ N'Euskal Herria **la propina nun ye obligatoria**. Lo avezao:
 
 ## Despidise
 
-- **Eskerrik asko, oso ondo zegoen!** — ¡Munches gracies, taba perbono!
+- **Eskerrik asko, oso goxo zegoen!** — ¡Munches gracies, taba perbono!
 - **Zuri! Agur!** — ¡A ti! ¡Adiós!
 - **Hurrengora arte!** — ¡Hasta la próxima!
 
@@ -125,7 +125,7 @@ N'Euskal Herria **la propina nun ye obligatoria**. Lo avezao:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

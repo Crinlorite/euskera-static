@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* ye''l pasáu de *izan/egon* pa "yo": "yo yera / yo taba".'
+  explanation: '*Nintzen* ye''l pasáu de *izan* pa "yo": "yo yera / yo taba".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" quier dicir…'

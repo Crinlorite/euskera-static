@@ -46,6 +46,7 @@ exercises:
   - gauean
   - Gauean
   - gauez
+  - gauaz
   explanation: '"Gau" = ليل؛ مع لاحقة المكان "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

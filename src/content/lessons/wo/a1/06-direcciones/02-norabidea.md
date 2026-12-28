@@ -161,4 +161,4 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Waaw, jege na lool. Juróomi minit ci tànk.
 
-> **Ndimbal:** yoon yu bare topp nañu benn modeel: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*, *zebra-bidea*). Bu dencoo modeel bi, mën nga boole ndigal yu gudd.
+> **Ndimbal:** yoon yu bare topp nañu benn modeel: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*) walla, ak *zeharkatu*, li ñuy jéggi te amul sufiks (*zebra-bidea*). Bu dencoo modeel bi, mën nga boole ndigal yu gudd.

@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: 'A *Nintzen* az *izan/egon* múlt ideje az "én" személyhez: "voltam (valami / valahol)".'
+  explanation: 'A *Nintzen* az *izan* múlt ideje az "én" személyhez: "voltam (valami / valahol)".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: Az "Atzo Bilbon egon nintzen" jelentése…

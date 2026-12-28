@@ -107,7 +107,7 @@ In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** 
 
 ## Von der Wörterbuchform zum habituellen Präsens
 
-Wenn eine Handlung regelmäßig wiederholt wird (jeden Tag, jede Woche…), wechselt das Verb in die Form mit `-tzen` oder `-ten` (die du in Einheit 7 gesehen hast) + dem Hilfsverb **dut/duzu/du…** (das du bereits von *ukan* kennst):
+Wenn eine Handlung regelmäßig wiederholt wird (jeden Tag, jede Woche…), wechselt das Verb in die Form mit `-tzen` oder `-ten` (die du in Einheit 7 gesehen hast) + dem Hilfsverb **dut/ditut, duzu/dituzu, du/ditu…** (das du bereits von *ukan* kennst):
 
 | Person | Beispiel | Deutsch |
 |---|---|---|

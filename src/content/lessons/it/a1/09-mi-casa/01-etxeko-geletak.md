@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" si compone di "egon" (stare) + "gela" (sala) — la sala dove si sta, il soggiorno.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Dormiamo nella ___ (in italiano: camera da letto).'
+  prompt: '"La camera da letto" in basco = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (sonno) + "gela" (sala).'

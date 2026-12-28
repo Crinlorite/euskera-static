@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "cu partenerul/partenera mea" }
     - { eu: "senarrarekin", es: "cu soțul meu" }
     - { eu: "emaztearekin", es: "cu soția mea" }
-    - { eu: "anaiarekin / arrebarekin", es: "cu fratele / sora mea" }
+    - { eu: "anaiarekin / arrebarekin", es: "cu fratele / sora mea (spus de un bărbat)" }
     - { eu: "pisukidea", es: "coleg/ă de apartament" }
     - { eu: "txakurrarekin", es: "cu câinele" }
     - { eu: "katuarekin", es: "cu pisica" }

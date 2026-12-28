@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: da tenda
   - eu: medikutik
-    es: do médico
+    es: 'do médico (da consulta)'
   - eu: Bilbotik
     es: de Bilbao
   - eu: Iruñetik

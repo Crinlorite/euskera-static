@@ -157,7 +157,7 @@ exercises:
 | 雨が降っていました | *Euria **ari zuen*** |
 | 何をしていましたか？ | *Zer **ari zinen** egiten?* |
 
-> 現在形の *ari naiz* と同様に、過去形では *ari nintzen* となります。特定の瞬間にその行動が**進行中**であったことを示すのに使います。
+> 現在形の *ari naiz* と同様に、過去形では *ari nintzen* となります。特定の瞬間にその行動が**進行中**であったことを示すのに使います。 (*Euria ari du* → *euria ari zuen*.)
 
 ## 半過去を要求するマーカー
 

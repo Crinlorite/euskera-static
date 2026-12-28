@@ -107,7 +107,7 @@ In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (hou
 
 ## From the dictionary form to the habitual present
 
-When an action is repeated habitually (every day, every week…), the verb changes to the form with `-tzen` or `-ten` (the one you saw in unit 7) + the auxiliary **dut/duzu/du…** (which you already know from *ukan*):
+When an action is repeated habitually (every day, every week…), the verb changes to the form with `-tzen` or `-ten` (the one you saw in unit 7) + the auxiliary **dut/ditut, duzu/dituzu, du/ditu…** (which you already know from *ukan*):
 
 | Person | Example | English |
 |---|---|---|

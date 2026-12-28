@@ -61,6 +61,7 @@ exercises:
   prompt: 復習 · 「君の誕生日を祝いに来たよ」= *zure urtebetetzea* ___ *etorri gara*。
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 移動（*etorri*）+ 目的 = *-tzera*：*ospatzera etorri gara*。昨日のレッスンが、パーティーで役立ちますね。
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: '未来：私は行きます'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: '旅行：往復'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: '手続き：予約を取る'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: '余暇：〜が好きです'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: '文をつなぐ：〜の時、〜するために、〜かどうか'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'B1レベル！'
 ---
 
 A2の最後のレッスンです。**新しい文法はありません** — もっと良いものがあります。それは、学んだことすべてが「一緒に」機能するという証明です。試験形式：読んで、バスク語での心の声に耳を傾け、答えてください。*Ea zer moduz!*

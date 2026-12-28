@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (или *gelditu*) = встретиться. В будущем времени: встретимся в шесть? Оба варианта подходят.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

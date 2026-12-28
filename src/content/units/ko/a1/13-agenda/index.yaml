@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: 주간 일정표
 order: 13
-description: 한 주 계획하기, 약속과 일정에 대해 이야기하기, 가까운 미래 시제 사용하기.
+description: 한 주 계획하기, 약속과 일정에 대해 이야기하기, 미래 시제 사용하기.
 estimatedMinutes: 55
 covers:
 - days-of-week

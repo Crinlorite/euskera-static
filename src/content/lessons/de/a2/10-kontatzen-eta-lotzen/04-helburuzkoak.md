@@ -51,7 +51,7 @@ exercises:
   prompt: Ich gehe Brot kaufen = *ogia* ___ *noa*.
   answers:
   - erostera
-  explanation: '*Noa* (ich gehe, Bewegung) + *eros(i)* + **-tzera** → *erostera*. Kaufen gehen.'
+  explanation: '*Noa* (ich gehe, Bewegung) + *eros(i)* + **-tera** → *erostera*. Kaufen gehen.'
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

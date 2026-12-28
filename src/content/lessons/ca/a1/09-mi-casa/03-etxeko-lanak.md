@@ -107,7 +107,7 @@ En aquesta lliçó aprens els verbs bàsics per parlar de les **etxeko lanak** (
 
 ## De la forma de diccionari al present habitual
 
-Quan una acció es repeteix habitualment (cada dia, cada setmana…), el verb canvia a la forma amb `-tzen` o `-ten` (la que vas veure a la unitat 7) + l'auxiliar **dut/duzu/du…** (que ja coneixes d'*ukan*):
+Quan una acció es repeteix habitualment (cada dia, cada setmana…), el verb canvia a la forma amb `-tzen` o `-ten` (la que vas veure a la unitat 7) + l'auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ja coneixes d'*ukan*):
 
 | Persona | Exemple | Català |
 |---|---|---|

@@ -157,7 +157,7 @@ Per dire "stavo facendo" si usa la perifrasi con **ari**:
 | Stava piovendo | *Euria **ari zuen*** |
 | Cosa stavi facendo? | *Zer **ari zinen** egiten?* |
 
-> Come al presente *ari naiz*, al passato *ari nintzen*. Serve per indicare che l'azione era **in corso** in un momento concreto.
+> Come al presente *ari naiz*, al passato *ari nintzen*. Serve per indicare che l'azione era **in corso** in un momento concreto. (*Euria ari du* → *euria ari zuen*.)
 
 ## Indicatori che richiedono l'imperfetto
 

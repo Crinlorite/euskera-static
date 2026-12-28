@@ -66,7 +66,7 @@ exercises:
     es: No tinc canvi
   - eu: Tori!
     es: Té!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Moltes gràcies, estava molt bo
 ---
 
@@ -111,7 +111,7 @@ A Euskal Herria **la propina no és obligatòria**. El més habitual:
 
 ## Acomiadar-se
 
-- **Eskerrik asko, oso ondo zegoen!** — Moltes gràcies, estava molt bo!
+- **Eskerrik asko, oso goxo zegoen!** — Moltes gràcies, estava molt bo!
 - **Zuri! Agur!** — A tu! Adeu!
 - **Hurrengora arte!** — Fins a la pròxima!
 
@@ -125,7 +125,7 @@ A Euskal Herria **la propina no és obligatòria**. El més habitual:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

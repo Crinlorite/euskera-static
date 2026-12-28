@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* هي وجبة الغداء الرئيسية في منتصف النهار.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: كيف نقول "وجبة منتصف الصباح" (استراحة الساعة 11)؟
+  prompt: كيف نقول "وجبة منتصف الصباح"؟
   options:
   - gosaria
   - hamaiketakoa

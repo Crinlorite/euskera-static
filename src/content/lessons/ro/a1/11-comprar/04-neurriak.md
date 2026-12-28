@@ -103,7 +103,7 @@ A ști să ceri cantități concrete este diferența dintre "un măr" și "un ki
 Ordinea este importantă:
 
 - *Bi kilo sagar* — două kilograme de mere (CORECT)
-- ~~Sagar bi kilo~~ — nu se spune așa
+- ~~Sagar bi kilo~~ — nu este ordinea obișnuită
 
 ## Cantități aproximative
 

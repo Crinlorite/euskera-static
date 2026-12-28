@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela"는 "egon"(머무르다) + "gela"(방)으로 구성됩니다 — 머무는 방, 즉 거실입니다.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: '우리는 ___에서 잡니다 (한국어: 침실).'
+  prompt: '"침실"은 바스크어로 = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo"(잠) + "gela"(방).'

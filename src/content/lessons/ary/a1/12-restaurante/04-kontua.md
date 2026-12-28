@@ -66,7 +66,7 @@ exercises:
     es: ما عنديش الصرف
   - eu: Tori!
     es: هاك!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: شكرا بزاف، كان بنين بزاف
 ---
 
@@ -111,7 +111,7 @@ exercises:
 
 ## التسليم
 
-- **Eskerrik asko, oso ondo zegoen!** — شكرا بزاف، كان بنين بزاف!
+- **Eskerrik asko, oso goxo zegoen!** — شكرا بزاف، كان بنين بزاف!
 - **Zuri! Agur!** — الشكر ليك! بسلامة!
 - **Hurrengora arte!** — حتى لمرة جاية!
 
@@ -125,7 +125,7 @@ exercises:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

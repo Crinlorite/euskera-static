@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* to główny posiłek w południe.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Jak się mówi „drugie śniadanie” (przerwa o 11)?
+  prompt: Jak się mówi „drugie śniadanie”?
   options:
   - gosaria
   - hamaiketakoa

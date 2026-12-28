@@ -66,7 +66,7 @@ exercises:
     es: Нямам дребни
   - eu: Tori!
     es: Заповядай!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Много благодаря, беше много вкусно
 ---
 
@@ -111,7 +111,7 @@ exercises:
 
 ## Сбогуване
 
-- **Eskerrik asko, oso ondo zegoen!** — Много благодаря, беше много вкусно!
+- **Eskerrik asko, oso goxo zegoen!** — Много благодаря, беше много вкусно!
 - **Zuri! Agur!** — И аз на вас! Довиждане!
 - **Hurrengora arte!** — До следващия път!
 
@@ -125,7 +125,7 @@ exercises:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

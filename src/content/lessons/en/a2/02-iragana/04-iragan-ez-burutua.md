@@ -157,7 +157,7 @@ To say "I was doing," you use the periphrasis with **ari**:
 | It was raining | *Euria **ari zuen*** |
 | What were you doing? | *Zer **ari zinen** egiten?* |
 
-> Just like *ari naiz* in the present, it's *ari nintzen* in the past. It's used to indicate that the action was **in progress** at a specific moment.
+> Just like *ari naiz* in the present, it's *ari nintzen* in the past. It's used to indicate that the action was **in progress** at a specific moment. (*Euria ari du* → *euria ari zuen*.)
 
 ## Markers that call for the imperfect
 

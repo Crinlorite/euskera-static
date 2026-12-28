@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: Agenda săptămânală
 order: 13
-description: A planifica săptămâna, a vorbi despre întâlniri și angajamente și a folosi viitorul apropiat.
+description: A planifica săptămâna, a vorbi despre întâlniri și angajamente și a folosi viitorul.
 estimatedMinutes: 55
 covers:
 - days-of-week

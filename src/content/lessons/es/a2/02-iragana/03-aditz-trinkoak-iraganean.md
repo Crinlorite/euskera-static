@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-ir3-fb1
     type: fill-in-blank
     prompt: 'Garazi andaba (paseaba) por el monte = Garazi mendian ___ .'
-    answers: [zebilen]
+    answers: [zebilen, ibiltzen zen]
     explanation: '*Zebilen* = pasado sintético de *ibili* para *hura*.'
   - id: ex-a2-ir3-fc
     type: flashcards
@@ -68,7 +68,7 @@ Para los seis verbos sintéticos clave, así queda el pasado en 1ª y 3ª person
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Lo que tienen en común: empiezan por **n-** (yo) o **z-** (3ª persona, tú formal o vosotros) y terminan en **-n**, la marca de pasado: casi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando la raíz acaba en *-a* (*nindoan, neukan*). Es el patrón general del pasado sintético.
+> Lo que tienen en común: empiezan por **n-** (yo) o **z-** (3ª persona, tú o vosotros) y terminan en **-n**, la marca de pasado: casi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando la raíz acaba en *-a* (*nindoan, neukan*). Es el patrón general del pasado sintético.
 
 ## *Joan* (ir)
 

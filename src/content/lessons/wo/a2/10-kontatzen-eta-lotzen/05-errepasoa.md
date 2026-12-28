@@ -61,6 +61,7 @@ exercises:
   prompt: SEETATI · Ñëw nanu ngir màggal sa bésu juddu = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Dox (etorri) + yéene = -tzera: ospatzera etorri gara. Njàng bu démb, ngir màngal bi.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'futir: dinaa dem'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'tukki: dem ak dikk'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'soxla yi: laaj randewu'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'jamono féex: dama bëgg…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'boole kàddu yi: bu…, ngir…, ndax…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'tolluwaay B1!'
 ---
 
 Njàng bu mujj bu A2. **Amul grameer bu bees** — am na lu gën a baax: seet ne lépp nga jàng, mën na dox BOOLE. Anamu egzame: jàngal, dégg sa baat bu biir ci euskera te tontu. *Ea zer moduz!*

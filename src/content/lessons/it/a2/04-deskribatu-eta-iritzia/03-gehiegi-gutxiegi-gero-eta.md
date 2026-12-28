@@ -36,6 +36,7 @@ exercises:
   prompt: Questa camicia è troppo grande = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Suffisso -egi sull''aggettivo + -a finale: *handi → handiegia* = troppo grande.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ Più alcuni modificatori utili per sfumare (*pixka bat, askoz, dezente*).
 
 ## Il suffisso -**egi** — "troppo"
 
-Per dire che qualcosa è **eccessivo**, si aggiunge **-egi** all'aggettivo (e poi la **-a** finale se accompagna un sostantivo determinato):
+Per dire che qualcosa è **eccessivo**, si aggiunge **-egi** all'aggettivo (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Aggettivo | Eccessivo |
 |---|---|

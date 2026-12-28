@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "a párommal" }
     - { eu: "senarrarekin", es: "a férjemmel" }
     - { eu: "emaztearekin", es: "a feleségemmel" }
-    - { eu: "anaiarekin / arrebarekin", es: "a fiú- / lánytestvéremmel" }
+    - { eu: "anaiarekin / arrebarekin", es: "a fiú- / lánytestvéremmel (férfi mondja)" }
     - { eu: "pisukidea", es: "lakótárs" }
     - { eu: "txakurrarekin", es: "a kutyával" }
     - { eu: "katuarekin", es: "a macskával" }

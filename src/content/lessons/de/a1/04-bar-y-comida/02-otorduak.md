@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* ist die Hauptmahlzeit am Mittag.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Wie sagt man „der Vormittagsimbiss“ (die 11-Uhr-Pause)?
+  prompt: Wie sagt man „der Vormittagsimbiss“?
   options:
   - gosaria
   - hamaiketakoa

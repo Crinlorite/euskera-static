@@ -123,7 +123,7 @@ Ei eth mòde potenciau pròpriament dit, damb un auxiliar especiau. A dues serie
 | Transitiu | participi (sense terminacion finau tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (pòs liéger eth libre) |
 | Intransitiu | participi (sense terminacion finau tipica) + *naiteke* etc. | *Etor **zaitezke**?* (pòs vier?) |
 
-> **Era arraïtz deth vèrb:** en ahalera, eth participi apareish "talhat" (ei era arraïtz o *aditzoina*): se pèrd era terminacion *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tanben *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); es acabadi en *-n* non cambien (*jan → jan*, *egin → egin*). Ei ua marca formau tipica.
+> **Era arraïtz deth vèrb:** en ahalera, eth participi apareish "talhat" (ei era arraïtz o *aditzoina*): se pèrd era terminacion *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tanben *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); es acabadi en *-n* non cambien (*jan → jan*, *egin → egin*). Ei ua marca formau tipica. *Jaiki* sauve era sua *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — non poder
 
@@ -140,7 +140,7 @@ Era negacion dera ahalera a un mot pròpri: **ezin**.
 | Non se pòt saber | *Ezin da jakin* |
 | Non podem esperar | *Ezin dugu itxaron* |
 
-> *Ezin* va dauant der auxiliar (coma *ez*), e eth vèrb quede darrèr: *ezin naiz joan*. Er auxiliar ei eth deth vèrb principau: *naiz* damb *joan, etorri*; *dut* damb *egin, ikusi*. Ei fòrça productiu.
+> *Ezin* va dauant der auxiliar (coma *ez*), e eth vèrb quede darrèr: *ezin naiz joan* (= *ezin joan naiz*). Er auxiliar ei eth deth vèrb principau: *naiz* damb *joan, etorri*; *dut* damb *egin, ikusi*. Ei fòrça productiu.
 
 ## En passat: *nezakeen / nintekeen / ezin nuen*
 

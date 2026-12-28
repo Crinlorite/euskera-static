@@ -111,7 +111,7 @@ Tà demandar prètzi en basc e enténer çò que te diden en cobrar, as de beson
 | *Zenbat balio du?* | Quant còste? |
 | *Zenbat da?* | Quant ei? |
 | *Zenbat dira denera?* | Quant ei en totau? |
-| *Pagatu daiteke?* | Se pòt pagar? (demandar eth compde) |
+| *Pagatu daiteke?* | Se pòt pagar? |
 
 > **Zenbat** ei "quant / quants" — ja ac vedes en *Zenbat urte dituzu?* ("Quants ans as?"). **Balio** = "vau / còste".
 

@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "My group of friends = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" is a loanword from the Spanish \"cuadrilla\", and in the Basque Country it is central to social life."
 - id: ex-10-01-fc
   type: flashcards

@@ -103,7 +103,7 @@ exercises:
 순서가 중요합니다.
 
 - *Bi kilo sagar* — 사과 2킬로 (올바른 표현)
-- ~~Sagar bi kilo~~ — 이렇게 말하지 않습니다
+- ~~Sagar bi kilo~~ — 일반적인 어순이 아닙니다
 
 ## 대략적인 수량
 

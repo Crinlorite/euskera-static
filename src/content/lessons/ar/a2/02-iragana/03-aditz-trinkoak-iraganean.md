@@ -35,6 +35,7 @@ exercises:
   prompt: كانت Garazi تتجول (تتمشى) في الجبل = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = الماضي التركيبي للفعل *ibili* لضمير *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ exercises:
 | *eduki* (يملك) | daukat | **neukan** | **zeukan** |
 | *jakin* (يعرف) | dakit | **nekien** | **zekien** |
 
-> ما تشترك فيه: تبدأ بـ **n-** (أنا) أو **z-** (ضمير الغائب، أو المخاطب الرسمي أو الجمع) وتنتهي بـ **-n**، علامة الماضي: غالبًا **-en** (*nentorren, nengoen, nekien*) و<strong>-an</strong> عندما ينتهي الجذر بـ *-a* (*nindoan, neukan*). هذا هو النمط العام للماضي التركيبي.
+> ما تشترك فيه: تبدأ بـ **n-** (أنا) أو **z-** (ضمير الغائب، أو المخاطب المفرد أو الجمع) وتنتهي بـ **-n**، علامة الماضي: غالبًا **-en** (*nentorren, nengoen, nekien*) و<strong>-an</strong> عندما ينتهي الجذر بـ *-a* (*nindoan, neukan*). هذا هو النمط العام للماضي التركيبي.
 
 ## *Joan* (يذهب)
 

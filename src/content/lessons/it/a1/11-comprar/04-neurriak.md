@@ -103,7 +103,7 @@ Saper chiedere quantità precise è la differenza tra "una mela" e "un chilo di 
 L'ordine è importante:
 
 - *Bi kilo sagar* — due chili di mele (CORRETTO)
-- ~~Sagar bi kilo~~ — non si dice così
+- ~~Sagar bi kilo~~ — non è l'ordine normale
 
 ## Quantità approssimative
 

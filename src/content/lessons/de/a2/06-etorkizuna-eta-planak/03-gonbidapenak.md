@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (oder *gelditu*) = sich treffen. Im Futur: werden wir uns um sechs treffen? Beide Formen sind gültig.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

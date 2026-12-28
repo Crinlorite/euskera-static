@@ -36,6 +36,7 @@ exercises:
   prompt: Simis bii mag na torop = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufiks -egi ci melokaan + -a ci muj: *handi → handiegia* = mag torop.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -80,7 +81,7 @@ Ak yenn soppi yu jariñ ngir leeral (*pixka bat, askoz, dezente*).
 
 ## Sufiks (suffixe) -**egi** — "torop"
 
-Ngir wax ne lenn **ëpp na**, nga dolli **-egi** ci melokaan (adjectif) bi (te gannaaw loolu **-a** bu muj, bu mu ànd ak tur bu am artikul):
+Ngir wax ne lenn **ëpp na**, nga dolli **-egi** ci melokaan (adjectif) bi (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Melokaan | Ëpp |
 |---|---|

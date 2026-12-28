@@ -51,7 +51,7 @@ exercises:
   prompt: 빵 사러 가요 = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (가다, 이동) + eros(i) + **-tzera** → erostera. 사러.
+  explanation: Noa (가다, 이동) + eros(i) + **-tera** → erostera. 사러.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

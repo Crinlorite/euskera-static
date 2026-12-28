@@ -161,4 +161,4 @@ W języku baskijskim twierdzący tryb rozkazujący czasowników ruchu jest bardz
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Tak, bardzo blisko. Pięć minut pieszo.
 
-> **Wskazówka:** wiele wskazówek ma stały schemat: tryb rozkazujący (*jo*, *segi*, *zeharkatu*) + miejsce z przyrostkiem (*ezkerrera*, *semaforora*, *zebra-bidea*). Jeśli zapamiętasz ten schemat, możesz tworzyć długie instrukcje, łącząc elementy.
+> **Wskazówka:** wiele wskazówek ma stały schemat: tryb rozkazujący (*jo*, *segi*, *zeharkatu*) + miejsce z przyrostkiem (*ezkerrera*, *semaforora*) albo, przy *zeharkatu*, dopełnienie bez przyrostka (*zebra-bidea*). Jeśli zapamiętasz ten schemat, możesz tworzyć długie instrukcje, łącząc elementy.

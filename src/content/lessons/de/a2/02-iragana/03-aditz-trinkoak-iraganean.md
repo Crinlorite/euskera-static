@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi wanderte im Gebirge = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = synthetische Vergangenheit von *ibili* für *hura* (er/sie).'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ Für die sechs wichtigsten synthetischen Verben sieht die Vergangenheit in der 1
 | *eduki* (haben) | daukat | **neukan** | **zeukan** |
 | *jakin* (wissen) | dakit | **nekien** | **zekien** |
 
-> Was sie gemeinsam haben: Sie beginnen mit **n-** (ich) oder **z-** (3. Person, höfliches du oder ihr) und enden auf **-n**, das Merkmal der Vergangenheit: fast immer **-en** (*nentorren, nengoen, nekien*) und **-an**, wenn der Stamm auf *-a* endet (*nindoan, neukan*). Das ist das allgemeine Muster der synthetischen Vergangenheit.
+> Was sie gemeinsam haben: Sie beginnen mit **n-** (ich) oder **z-** (3. Person, du oder ihr) und enden auf **-n**, das Merkmal der Vergangenheit: fast immer **-en** (*nentorren, nengoen, nekien*) und **-an**, wenn der Stamm auf *-a* endet (*nindoan, neukan*). Das ist das allgemeine Muster der synthetischen Vergangenheit.
 
 ## *Joan* (gehen)
 

@@ -66,7 +66,7 @@ exercises:
     es: У меня нет сдачи
   - eu: Tori!
     es: Возьмите!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Большое спасибо, было очень вкусно
 ---
 
@@ -111,7 +111,7 @@ exercises:
 
 ## Как попрощаться
 
-- **Eskerrik asko, oso ondo zegoen!** — Большое спасибо, было очень вкусно!
+- **Eskerrik asko, oso goxo zegoen!** — Большое спасибо, было очень вкусно!
 - **Zuri! Agur!** — Вам спасибо! До свидания!
 - **Hurrengora arte!** — До следующего раза!
 
@@ -125,7 +125,7 @@ exercises:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

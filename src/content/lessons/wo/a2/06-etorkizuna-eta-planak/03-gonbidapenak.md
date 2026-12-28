@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (walla *gelditu*) = dajee. Ci futir: ñu dajee ci juróom-benni waxtu? Ñaar yi baax nañu.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" składa się z "egon" (być) + "gela" (pokój) — pokój, w którym się przebywa, czyli salon.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Śpimy w ___ (po polsku: sypialnia).'
+  prompt: '„Sypialnia” po baskijsku = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (sen) + "gela" (pokój).'

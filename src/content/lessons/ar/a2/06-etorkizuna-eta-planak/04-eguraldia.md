@@ -46,6 +46,7 @@ exercises:
   prompt: ستمطر غدًا = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'النشرة الجوية تستخدم *egin* في صيغة المستقبل: euria/elurra **egingo du**. لاحظ: الطقس "يفعل" المطر في اللغة الباسكية.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

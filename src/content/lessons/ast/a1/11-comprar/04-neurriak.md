@@ -103,7 +103,7 @@ Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu d
 Ye importante l'orde:
 
 - *Bi kilo sagar* — dos quilos de mazanes (CORREUTO)
-- ~~Sagar bi kilo~~ — nun se diz asina
+- ~~Sagar bi kilo~~ — nun ye l'orde normal
 
 ## Cantidaes aproximaes
 

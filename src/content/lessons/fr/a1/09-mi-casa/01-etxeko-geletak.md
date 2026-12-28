@@ -47,7 +47,7 @@ exercises:
   explanation: « Egongela » se compose de « egon » (être/rester) + « gela » (salle) — la salle où l'on se tient, le salon.
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'On dort dans la ___ (en français : chambre).'
+  prompt: '« La chambre » en basque = ___.'
   answers:
   - logela
   explanation: « Logela » = « lo » (sommeil) + « gela » (salle).

@@ -61,6 +61,7 @@ exercises:
   prompt: REVIEW · We've come to celebrate your birthday = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Movement (etorri) + purpose = -tzera: ospatzera etorri gara. Yesterday''s lesson, at the service of the party.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'the future: I will go'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'travel: return ticket'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'errands: make an appointment'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'free time: I like…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'linking sentences: when…, in order to…, whether…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'level B1!'
 ---
 
 Last lesson of A2. **There's no new grammar** — there's something better: proof that everything you've learned works TOGETHER. Exam format: read, listen to your inner voice in Basque, and answer. *Ea zer moduz!*

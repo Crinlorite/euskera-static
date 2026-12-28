@@ -111,7 +111,7 @@ exercises:
 | *Zenbat balio du?* | 多少钱？ |
 | *Zenbat da?* | 是多少？ |
 | *Zenbat dira denera?* | 总共多少钱？ |
-| *Pagatu daiteke?* | 可以付款吗？（用于结账） |
+| *Pagatu daiteke?* | 可以付款吗？ |
 
 > **Zenbat** 的意思是“多少”——你已经在 *Zenbat urte dituzu?*（“你几岁了？”）中学过它。**Balio** = “价值/花费”。
 

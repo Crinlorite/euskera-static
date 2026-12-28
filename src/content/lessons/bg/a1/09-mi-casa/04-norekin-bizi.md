@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "с партньора ми" }
     - { eu: "senarrarekin", es: "със съпруга ми" }
     - { eu: "emaztearekin", es: "със съпругата ми" }
-    - { eu: "anaiarekin / arrebarekin", es: "с брат ми / сестра ми" }
+    - { eu: "anaiarekin / arrebarekin", es: "с брат ми / сестра ми (казано от мъж)" }
     - { eu: "pisukidea", es: "съквартирант/ка" }
     - { eu: "txakurrarekin", es: "с кучето" }
     - { eu: "katuarekin", es: "с котката" }

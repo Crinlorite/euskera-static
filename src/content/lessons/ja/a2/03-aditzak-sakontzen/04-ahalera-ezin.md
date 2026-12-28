@@ -123,7 +123,7 @@ exercises:
 | 他動詞 | 分詞（典型的な語末なし） + *dezaket* など | *Liburua **irakur dezakezu*** (君はその本を読むことができる) |
 | 自動詞 | 分詞（典型的な語尾なし） + *naiteke* など | *Etor **zaitezke**?* (来られますか？) |
 
-> **動詞の語幹：** ahaleraでは、分詞が「短縮」されて現れます（語幹、つまり *aditzoina* です）。語尾 *-i* が落ち（*irakurri → irakur*、*ikusi → ikus*、*etorri → etor*）、*-tu / -du* も落ちます（*ulertu → uler*、*hartu → har*、*saldu → sal*）。*-n* で終わるものは変わりません（*jan → jan*、*egin → egin*）。これは典型的なフォーマルな印です。
+> **動詞の語幹：** ahaleraでは、分詞が「短縮」されて現れます（語幹、つまり *aditzoina* です）。語尾 *-i* が落ち（*irakurri → irakur*、*ikusi → ikus*、*etorri → etor*）、*-tu / -du* も落ちます（*ulertu → uler*、*hartu → har*、*saldu → sal*）。*-n* で終わるものは変わりません（*jan → jan*、*egin → egin*）。これは典型的なフォーマルな印です。*Jaiki* は *-i* を保ちます：*jaiki → jaiki*。
 
 ## *Ezin* — できない
 
@@ -140,7 +140,7 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 | 知りようがない | *Ezin da jakin* |
 | 待てない | *Ezin dugu itxaron* |
 
-> *Ezin* は助動詞の前に来ます（*ez* と同じです）。動詞は後ろに残ります：*ezin naiz joan*。助動詞は主動詞のものです。*joan, etorri* は *naiz*、*egin, ikusi* は *dut* です。非常に多用されます。
+> *Ezin* は助動詞の前に来ます（*ez* と同じです）。動詞は後ろに残ります：*ezin naiz joan* (= *ezin joan naiz*)。助動詞は主動詞のものです。*joan, etorri* は *naiz*、*egin, ikusi* は *dut* です。非常に多用されます。
 
 ## 過去形：*nezakeen / nintekeen / ezin nuen*
 

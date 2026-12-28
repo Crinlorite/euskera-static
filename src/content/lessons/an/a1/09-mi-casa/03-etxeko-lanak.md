@@ -107,7 +107,7 @@ En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** 
 
 ## D'a forma de diccionario a o present habitual
 
-Cuan una acción se repite habitualment (toz os días, cada semana…), o verbo cambia t'a forma con `-tzen` u `-ten` (a que viés en a unidat 7) + l'auxiliar **dut/duzu/du…** (que ya conoixes de *ukan*):
+Cuan una acción se repite habitualment (toz os días, cada semana…), o verbo cambia t'a forma con `-tzen` u `-ten` (a que viés en a unidat 7) + l'auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ya conoixes de *ukan*):
 
 | Persona | Eixemplo | Aragonés |
 |---|---|---|

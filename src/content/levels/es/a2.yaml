@@ -23,7 +23,7 @@ curriculum:
   - { id: a2-past-time-markers, title: 'Marcadores de pasado completo (atzo, joan den astean, duela X urte, orduan, gero)' }
   - { id: a2-past-narrative, title: 'Narrar una experiencia: encadenar acciones en pasado (lehenengo... gero... azkenean)' }
   # Bloque 5: aspecto imperfecto (iragan ez-burutua) y contraste
-  - { id: a2-past-imperfect, title: 'Pasado imperfecto: aditza-tzen + nintzen/zen (lan egiten nuen, joaten nintzen)' }
+  - { id: a2-past-imperfect, title: 'Pasado imperfecto: aditza-tzen + nintzen/nuen (lan egiten nuen, joaten nintzen)' }
   - { id: a2-perfect-vs-imperfect, title: 'Contraste burutua/ez-burutua: hechos puntuales vs hábitos y descripciones del pasado' }
   - { id: a2-past-progressive, title: 'Pasado progresivo (progresiboa): -tzen ari nintzen / nenbilen' }
   # Bloque 6: NOR-NORI-NORK y NOR-NORI

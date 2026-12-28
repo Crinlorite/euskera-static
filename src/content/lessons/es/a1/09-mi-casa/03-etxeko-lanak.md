@@ -91,7 +91,7 @@ En esta lección aprendes los verbos básicos para hablar de las **etxeko lanak*
 
 ## De la forma de diccionario al presente habitual
 
-Cuando una acción se repite habitualmente (todos los días, cada semana…), el verbo cambia a la forma con `-tzen` o `-ten` (la que viste en la unidad 7) + el auxiliar **dut/duzu/du…** (que ya conoces de *ukan*):
+Cuando una acción se repite habitualmente (todos los días, cada semana…), el verbo cambia a la forma con `-tzen` o `-ten` (la que viste en la unidad 7) + el auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ya conoces de *ukan*):
 
 | Persona | Ejemplo | Castellano |
 |---|---|---|

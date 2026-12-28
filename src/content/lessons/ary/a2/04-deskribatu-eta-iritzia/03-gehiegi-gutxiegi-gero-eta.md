@@ -36,6 +36,7 @@ exercises:
   prompt: هاد القميجة كبيرة كثر من اللازم = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'اللاحقة -egi على الصفة + -a ف اللخر: *handi → handiegia* = كبيرة كثر من اللازم.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -74,7 +75,7 @@ exercises:
 
 ## اللاحقة -**egi** — "كثر من اللازم"
 
-باش تقول بلي شي حاجة **زايدة على اللازم**، كتزيد **-egi** للصفة (ومن بعد **-a** ف اللخر إلا كانت مع اسم معرّف):
+باش تقول بلي شي حاجة **زايدة على اللازم**، كتزيد **-egi** للصفة (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | الصفة | زايدة |
 |---|---|

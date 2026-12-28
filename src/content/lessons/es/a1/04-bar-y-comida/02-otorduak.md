@@ -17,7 +17,7 @@ exercises:
     explanation: '*bazkaria* es la comida principal del mediodía.'
   - id: ex-otr-mc2
     type: multiple-choice
-    prompt: '¿Cómo se dice "el almuerzo de media mañana" (la pausa de las 11)?'
+    prompt: '¿Cómo se dice "el almuerzo de media mañana"?'
     options: [gosaria, hamaiketakoa, bazkaria, afaria]
     answer: 1
     explanation: '*hamaiketakoa* (literal: "el de las once") es ese almuerzo de media mañana, costumbre muy vasca.'

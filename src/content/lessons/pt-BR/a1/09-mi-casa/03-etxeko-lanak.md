@@ -107,7 +107,7 @@ Nesta lição, você aprende os verbos básicos para falar sobre as **etxeko lan
 
 ## Da forma do dicionário ao presente habitual
 
-Quando uma ação se repete habitualmente (todos os dias, toda semana…), o verbo muda para a forma com `-tzen` ou `-ten` (a que você viu na unidade 7) + o auxiliar **dut/duzu/du…** (que você já conhece de *ukan*):
+Quando uma ação se repete habitualmente (todos os dias, toda semana…), o verbo muda para a forma com `-tzen` ou `-ten` (a que você viu na unidade 7) + o auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que você já conhece de *ukan*):
 
 | Pessoa | Exemplo | Português |
 |---|---|---|

@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* هي صيغة الماضي من *izan/egon* لضمير المتكلم "أنا": "كنتُ".'
+  explanation: '*Nintzen* هي صيغة الماضي من *izan* لضمير المتكلم "أنا": "كنتُ".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: جملة "Atzo Bilbon egon nintzen" تعني...

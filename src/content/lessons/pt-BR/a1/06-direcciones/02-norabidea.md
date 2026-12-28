@@ -161,4 +161,4 @@ Em basco, o imperativo afirmativo dos verbos de movimento é muito direto:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sim, muito perto. Cinco minutos a pé.
 
-> **Dica:** muitas direções seguem um padrão fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar com sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Se você memorizar o padrão, pode encadear instruções longas combinando as peças.
+> **Dica:** muitas direções seguem um padrão fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar com sufixo (*ezkerrera*, *semaforora*) ou, com *zeharkatu*, o objeto sem sufixo (*zebra-bidea*). Se você memorizar o padrão, pode encadear instruções longas combinando as peças.

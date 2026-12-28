@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: na mio opinión
   - eu: badakit
-    es: sé que
+    es: '(lo) sé'
   - eu: ados nago
     es: toi d'acuerdu
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Pa A2 espresar la opinión ye una de les **competencies clave**. Esta lleición 
 | Paezme que… | *Iruditzen zait...* |
 | Na mio opinión | *Nire ustez* |
 | Pa min | *Niretzat* |
-| Sé que… | *Badakit...* |
+| Sé que… | *Badakit … -(e)la* |
 | Toi d'acuerdu | *Ados nago* |
 | Nun toi d'acuerdu | *Ez nago ados* |
 | Tienes razón | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Cuando dices "**nun creo que** + verbu", el sufixu del subordináu cambia a **-e
 
 ## Otres estructures opinatives
 
-Estes estructures combinen axetivu + *da* + frase con -ela / -tzea:
+Estes estructures combinen *argi dago / egia da / garrantzitsua da…* + frase con -ela / -tzea:
 
 | Asturianu | Eusquera |
 |---|---|

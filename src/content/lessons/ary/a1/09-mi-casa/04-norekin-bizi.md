@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "مع الشريكة ديالي" }
     - { eu: "senarrarekin", es: "مع راجلي" }
     - { eu: "emaztearekin", es: "مع مراتي" }
-    - { eu: "anaiarekin / arrebarekin", es: "مع خويا / ختي" }
+    - { eu: "anaiarekin / arrebarekin", es: "مع خويا / ختي (كيقولها راجل)" }
     - { eu: "pisukidea", es: "اللي شارك معايا الشقة" }
     - { eu: "txakurrarekin", es: "مع الكلب" }
     - { eu: "katuarekin", es: "مع المش" }

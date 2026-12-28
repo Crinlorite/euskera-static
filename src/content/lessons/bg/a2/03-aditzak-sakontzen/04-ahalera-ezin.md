@@ -123,7 +123,7 @@ exercises:
 | Преходен | причастие (без типичното окончание) + *dezaket* и т.н. | *Liburua **irakur dezakezu*** (можеш да прочетеш книгата) |
 | Непреходен | причастие (без типичното крайно окончание) + *naiteke* и т.н. | *Etor **zaitezke**?* (можеш ли да дойдеш?) |
 
-> **Коренът на глагола:** в ahalera причастието е "съкратено" (това е коренът, или *aditzoina*): отпада окончанието *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а също *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); завършващите на *-n* не се променят (*jan → jan*, *egin → egin*). Това е типичен формален белег.
+> **Коренът на глагола:** в ahalera причастието е "съкратено" (това е коренът, или *aditzoina*): отпада окончанието *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а също *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); завършващите на *-n* не се променят (*jan → jan*, *egin → egin*). Това е типичен формален белег. *Jaiki* запазва своето *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — не мога
 
@@ -140,7 +140,7 @@ exercises:
 | Не може да се знае | *Ezin da jakin* |
 | Не можем да чакаме | *Ezin dugu itxaron* |
 
-> *Ezin* стои пред спомагателния глагол (като *ez*), а глаголът остава след него: *ezin naiz joan*. Спомагателният е този на основния глагол: *naiz* с *joan, etorri*; *dut* с *egin, ikusi*. Много е продуктивно.
+> *Ezin* стои пред спомагателния глагол (като *ez*), а глаголът остава след него: *ezin naiz joan* (= *ezin joan naiz*). Спомагателният е този на основния глагол: *naiz* с *joan, etorri*; *dut* с *egin, ikusi*. Много е продуктивно.
 
 ## В минало време: *nezakeen / nintekeen / ezin nuen*
 

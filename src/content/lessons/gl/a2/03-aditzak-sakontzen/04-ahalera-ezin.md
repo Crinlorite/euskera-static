@@ -123,7 +123,7 @@ A máis sinxela e a que máis oirás:
 | Transitivo | participio (sen terminación final típica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (podes ler o libro) |
 | Intransitivo | participio (sen terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (podes vir?) |
 
-> **A raíz do verbo:** na ahalera, o participio aparece "recortado" (é a raíz ou *aditzoina*): cae a terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tamén *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); os rematados en *-n* non cambian (*jan → jan*, *egin → egin*). É unha marca formal típica.
+> **A raíz do verbo:** na ahalera, o participio aparece "recortado" (é a raíz ou *aditzoina*): cae a terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tamén *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); os rematados en *-n* non cambian (*jan → jan*, *egin → egin*). É unha marca formal típica. *Jaiki* conserva o seu *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — non poder
 
@@ -140,7 +140,7 @@ A negación da ahalera ten a súa propia palabra: **ezin**.
 | Non se pode saber | *Ezin da jakin* |
 | Non podemos esperar | *Ezin dugu itxaron* |
 
-> *Ezin* vai diante do auxiliar (como *ez*), e o verbo queda detrás: *ezin naiz joan*. O auxiliar é o do verbo principal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. É moi produtivo.
+> *Ezin* vai diante do auxiliar (como *ez*), e o verbo queda detrás: *ezin naiz joan* (= *ezin joan naiz*). O auxiliar é o do verbo principal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. É moi produtivo.
 
 ## En pasado: *nezakeen / nintekeen / ezin nuen*
 

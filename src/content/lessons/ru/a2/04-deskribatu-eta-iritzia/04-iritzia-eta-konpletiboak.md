@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: по моему мнению
   - eu: badakit
-    es: я знаю, что
+    es: 'я знаю'
   - eu: ados nago
     es: я согласен
   - eu: ez nago ados
@@ -95,7 +95,7 @@ exercises:
 | Мне кажется, что… | *Iruditzen zait...* |
 | По моему мнению | *Nire ustez* |
 | Для меня | *Niretzat* |
-| Я знаю, что… | *Badakit...* |
+| Я знаю, что… | *Badakit … -(e)la* |
 | Я согласен | *Ados nago* |
 | Я не согласен | *Ez nago ados* |
 | Ты прав | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ exercises:
 
 ## Другие конструкции для выражения мнения
 
-Эти конструкции сочетают прилагательное + *da* + предложение с -ela / -tzea:
+Эти конструкции сочетают *argi dago / egia da / garrantzitsua da…* + предложение с -ela / -tzea:
 
 | Русский | Баскский |
 |---|---|

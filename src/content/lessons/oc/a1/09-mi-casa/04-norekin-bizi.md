@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "damb era mia parelha" }
     - { eu: "senarrarekin", es: "damb eth mèn òme" }
     - { eu: "emaztearekin", es: "damb era mia hemna" }
-    - { eu: "anaiarekin / arrebarekin", es: "damb eth mèn frair / era mia sòr" }
+    - { eu: "anaiarekin / arrebarekin", es: "damb eth mèn frair / era mia sòr (dit per un òme)" }
     - { eu: "pisukidea", es: "companh/companha de pis" }
     - { eu: "txakurrarekin", es: "damb eth can" }
     - { eu: "katuarekin", es: "damb eth gat" }

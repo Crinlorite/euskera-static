@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "الفرق المهم بين \"dago\" و\"badago\":"
   options:
-    - "dago = كاين فشي بلاصة؛ badago = واش كاين؟ ولا إيه كاين"
+    - "dago = كاين فشي بلاصة؛ badago = كاين (موجود)، ولا «إيه، كاين»"
     - "ما كاين حتى فرق"
     - "dago هي الحاضر، badago هي الماضي"
     - "badago غير للجمع"

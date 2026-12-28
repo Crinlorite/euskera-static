@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: non so se è/se verrà
+  - eu: ez dakit egia den
+    es: 'non so se è vero'
   - eu: ea etorriko den
     es: vediamo se verrà
   - eu: galdetu

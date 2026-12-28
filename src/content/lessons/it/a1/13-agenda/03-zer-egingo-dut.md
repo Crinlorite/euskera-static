@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futuro prossimo (-ko / -go)
+title: Futuro (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: lo porterò
 ---
 
-Il **futuro prossimo** in basco è molto regolare: si aggiunge una particella al verbo nella sua forma base e si mantiene l'ausiliare coniugato al presente. Con questa lezione sbloccherai quasi qualsiasi "farò, andrò, vedrò...".
+Il **futuro** in basco è molto regolare: si aggiunge una particella al verbo nella sua forma base e si mantiene l'ausiliare coniugato al presente. Con questa lezione sbloccherai quasi qualsiasi "farò, andrò, vedrò...".
 
 ## La regola in una riga
 

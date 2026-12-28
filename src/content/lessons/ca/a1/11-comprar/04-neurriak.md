@@ -103,7 +103,7 @@ Saber demanar quantitats concretes és la diferència entre "una poma" i "un qui
 És important l'ordre:
 
 - *Bi kilo sagar* — dos quilos de pomes (CORRECTE)
-- ~~Sagar bi kilo~~ — no es diu així
+- ~~Sagar bi kilo~~ — no és l'ordre normal
 
 ## Quantitats aproximades
 

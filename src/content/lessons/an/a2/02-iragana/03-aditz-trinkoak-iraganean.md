@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi andaba (paseaba) por o mont = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = pasau sintetico de *ibili* pa *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> O que tienen en común: empecipian por **n-** (yo) u **z-** (3ª persona, tu formal u vusatros) y rematan en **-n**, a marca de pasau: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuan a radiz remata en *-a* (*nindoan, neukan*). Ye o patrón cheneral d'o pasau sintetico.
+> O que tienen en común: empecipian por **n-** (yo) u **z-** (3ª persona, tu u vusatros) y rematan en **-n**, a marca de pasau: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuan a radiz remata en *-a* (*nindoan, neukan*). Ye o patrón cheneral d'o pasau sintetico.
 
 ## *Joan* (ir)
 

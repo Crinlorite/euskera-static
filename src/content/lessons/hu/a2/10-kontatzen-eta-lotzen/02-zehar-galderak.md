@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: nem tudom, az-e / eljön-e
+  - eu: ez dakit egia den
+    es: 'nem tudom, igaz-e'
   - eu: ea etorriko den
     es: vajon eljön-e
   - eu: galdetu

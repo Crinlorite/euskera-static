@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Meine Clique = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" ist ein Lehnwort aus dem Spanischen \"cuadrilla\" und ist im Baskenland von zentraler Bedeutung für das soziale Leben."
 - id: ex-10-01-fc
   type: flashcards

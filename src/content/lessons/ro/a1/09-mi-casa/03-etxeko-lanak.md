@@ -107,7 +107,7 @@ exercises:
 
 ## De la forma de dicționar la prezentul obișnuit
 
-Când o acțiune se repetă în mod obișnuit (în fiecare zi, în fiecare săptămână…), verbul se schimbă la forma cu `-tzen` sau `-ten` (cea pe care ai văzut-o în unitatea 7) + auxiliarul **dut/duzu/du…** (pe care îl cunoști deja de la *ukan*):
+Când o acțiune se repetă în mod obișnuit (în fiecare zi, în fiecare săptămână…), verbul se schimbă la forma cu `-tzen` sau `-ten` (cea pe care ai văzut-o în unitatea 7) + auxiliarul **dut/ditut, duzu/dituzu, du/ditu…** (pe care îl cunoști deja de la *ukan*):
 
 | Persoana | Exemplu | Română |
 |---|---|---|

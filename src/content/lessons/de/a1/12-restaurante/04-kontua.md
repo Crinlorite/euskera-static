@@ -66,7 +66,7 @@ exercises:
     es: Ich habe kein Wechselgeld
   - eu: Tori!
     es: Hier, bitte!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Vielen Dank, es war sehr lecker
 ---
 
@@ -111,7 +111,7 @@ Im Baskenland ist **Trinkgeld nicht obligatorisch**. Üblich ist:
 
 ## Sich verabschieden
 
-- **Eskerrik asko, oso ondo zegoen!** — Vielen Dank, es war sehr lecker!
+- **Eskerrik asko, oso goxo zegoen!** — Vielen Dank, es war sehr lecker!
 - **Zuri! Agur!** — Danke ebenfalls! Tschüss!
 - **Hurrengora arte!** — Bis zum nächsten Mal!
 
@@ -125,7 +125,7 @@ Im Baskenland ist **Trinkgeld nicht obligatorisch**. Üblich ist:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

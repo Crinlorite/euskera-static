@@ -36,6 +36,7 @@ exercises:
   prompt: Esta camisa é grande demais = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufixo -egi no adjetivo + -a final: *handi → handiegia* = grande demais.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ Mais alguns modificadores úteis para matizar (*pixka bat, askoz, dezente*).
 
 ## O sufixo -**egi** — "demais"
 
-Para dizer que algo é **excessivo**, você adiciona **-egi** ao adjetivo (e depois o **-a** final se for com um substantivo determinado):
+Para dizer que algo é **excessivo**, você adiciona **-egi** ao adjetivo (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Adjetivo | Excessivo |
 |---|---|

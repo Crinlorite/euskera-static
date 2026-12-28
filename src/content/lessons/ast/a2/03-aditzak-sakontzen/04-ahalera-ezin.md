@@ -123,7 +123,7 @@ Ye'l mou potencial puramente dichu, con un auxiliar especial. Tien dos series, s
 | Transitivu | participiu (ensin la terminación final típica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (puedes lleer el llibru) |
 | Intransitivu | participiu (ensin terminación final típica) + *naiteke* etc. | *Etor **zaitezke**?* (¿pues venir?) |
 
-> **El raigañu del verbu:** na ahalera, el participiu apaez "retayáu" (ye'l raigañu o *aditzoina*): cai la terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y tamién *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); los acabaos en *-n* nun camuden (*jan → jan*, *egin → egin*). Ye una marca formal típica.
+> **El raigañu del verbu:** na ahalera, el participiu apaez "retayáu" (ye'l raigañu o *aditzoina*): cai la terminación *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) y tamién *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); los acabaos en *-n* nun camuden (*jan → jan*, *egin → egin*). Ye una marca formal típica. *Jaiki* caltién la so *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — nun poder
 
@@ -140,7 +140,7 @@ La negación de l'ahalera tien la so propia pallabra: **ezin**.
 | Nun se pue saber | *Ezin da jakin* |
 | Nun podemos esperar | *Ezin dugu itxaron* |
 
-> *Ezin* va delantre del auxiliar (como *ez*), y el verbu queda detrás: *ezin naiz joan*. L'auxiliar ye'l del verbu principal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Ye mui productivu.
+> *Ezin* va delantre del auxiliar (como *ez*), y el verbu queda detrás: *ezin naiz joan* (= *ezin joan naiz*). L'auxiliar ye'l del verbu principal: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. Ye mui productivu.
 
 ## En pasáu: *nezakeen / nintekeen / ezin nuen*
 

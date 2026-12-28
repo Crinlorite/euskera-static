@@ -47,7 +47,7 @@ exercises:
   explanation: Слово "Egongela" состоит из "egon" (быть, находиться) + "gela" (комната) — комната, где находятся, то есть гостиная.
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Мы спим в ___ (по-русски: спальня).'
+  prompt: '«Спальня» по-баскски = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (сон) + "gela" (комната).'

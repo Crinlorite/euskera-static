@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* ye a minchada prencipal d''o meyodía.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Cómo se diz "l'almuerzo de meyo maitín" (a pausa d'as 11)?
+  prompt: Cómo se diz "l'almuerzo de meyo maitín"?
   options:
   - gosaria
   - hamaiketakoa

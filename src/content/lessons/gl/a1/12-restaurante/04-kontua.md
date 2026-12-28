@@ -66,7 +66,7 @@ exercises:
     es: Non teño cambio
   - eu: Tori!
     es: Toma!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Moitas grazas, estaba moi bo
 ---
 
@@ -111,7 +111,7 @@ En Euskal Herria **a gorxeta non é obrigatoria**. O habitual:
 
 ## Despedirse
 
-- **Eskerrik asko, oso ondo zegoen!** — Moitas grazas, estaba moi bo!
+- **Eskerrik asko, oso goxo zegoen!** — Moitas grazas, estaba moi bo!
 - **Zuri! Agur!** — A ti! Adeus!
 - **Hurrengora arte!** — Ata a próxima!
 
@@ -125,7 +125,7 @@ En Euskal Herria **a gorxeta non é obrigatoria**. O habitual:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

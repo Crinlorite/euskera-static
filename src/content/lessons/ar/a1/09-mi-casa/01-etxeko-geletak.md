@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" تتكون من "egon" (المكوث) + "gela" (غرفة) — الغرفة التي يمكث فيها الشخص، أي غرفة المعيشة.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'ننام في الـ ___ (بالعربية: غرفة النوم).'
+  prompt: '"غرفة النوم" بالباسكية = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (نوم) + "gela" (غرفة).'

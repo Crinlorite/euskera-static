@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* to forma czasu przeszłego od *izan/egon* dla „ja”: „byłem / byłam”.'
+  explanation: '*Nintzen* to forma czasu przeszłego od *izan* dla „ja”: „byłem / byłam”.'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" oznacza…'

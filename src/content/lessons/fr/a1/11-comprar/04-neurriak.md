@@ -103,7 +103,7 @@ Savoir demander des quantités précises, c'est ce qui fait la différence entre
 L'ordre est important :
 
 - *Bi kilo sagar* — deux kilos de pommes (correct)
-- ~~Sagar bi kilo~~ — ça ne se dit pas comme ça
+- ~~Sagar bi kilo~~ — ce n'est pas l'ordre normal
 
 ## Quantités approximatives
 

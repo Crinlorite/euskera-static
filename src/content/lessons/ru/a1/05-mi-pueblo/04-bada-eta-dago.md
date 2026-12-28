@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Ключевое различие между \"dago\" и \"badago\":"
   options:
-    - "dago = находится; badago = есть? или Да, есть"
+    - "dago = находится; badago = есть, имеется, или «да, есть»"
     - "нет разницы"
     - "dago — настоящее время, badago — прошедшее"
     - "badago — только множественное число"

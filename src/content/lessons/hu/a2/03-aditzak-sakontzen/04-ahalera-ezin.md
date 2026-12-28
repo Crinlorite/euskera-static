@@ -123,7 +123,7 @@ Ez maga a lehetőség (potenciális) mód, külön segédigével. Két sorozata 
 | Tárgyas | particípium (a jellegzetes végződés nélkül) + *dezaket* stb. | *Liburua **irakur dezakezu*** (el tudod olvasni a könyvet) |
 | Tárgyatlan | particípium (a jellegzetes végső végződés nélkül) + *naiteke* stb. | *Etor **zaitezke**?* (el tudsz jönni?) |
 
-> **Az ige töve:** az ahalerában a particípium "csonkítva" jelenik meg (ez a tő, vagy *aditzoina*): lemarad az *-i* végződés (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), és a *-tu / -du* is (*ulertu → uler*, *hartu → har*, *saldu → sal*); az *-n* végűek nem változnak (*jan → jan*, *egin → egin*). Ez jellegzetes formai jegy.
+> **Az ige töve:** az ahalerában a particípium "csonkítva" jelenik meg (ez a tő, vagy *aditzoina*): lemarad az *-i* végződés (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), és a *-tu / -du* is (*ulertu → uler*, *hartu → har*, *saldu → sal*); az *-n* végűek nem változnak (*jan → jan*, *egin → egin*). Ez jellegzetes formai jegy. A *jaiki* megtartja az *-i*-t: *jaiki → jaiki*.
 
 ## *Ezin* — nem tudni
 
@@ -140,7 +140,7 @@ A lehetőség tagadásának saját szava van: **ezin**.
 | Nem lehet tudni | *Ezin da jakin* |
 | Nem tudunk várni | *Ezin dugu itxaron* |
 
-> Az *Ezin* a segédige elé kerül (mint az *ez*), az ige pedig mögé: *ezin naiz joan*. A segédige a főigéé: *naiz* a *joan, etorri* igéknél; *dut* az *egin, ikusi* igéknél. Nagyon termékeny.
+> Az *Ezin* a segédige elé kerül (mint az *ez*), az ige pedig mögé: *ezin naiz joan* (= *ezin joan naiz*). A segédige a főigéé: *naiz* a *joan, etorri* igéknél; *dut* az *egin, ikusi* igéknél. Nagyon termékeny.
 
 ## Múlt időben: *nezakeen / nintekeen / ezin nuen*
 

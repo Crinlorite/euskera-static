@@ -46,6 +46,7 @@ exercises:
   prompt: Holnap esni fog = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'Az előrejelzés az *egin* jövő idejét használja: euria/elurra **egingo du**. Figyeld meg: baszkul az idő "csinál" esőt.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

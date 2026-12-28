@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: 每周日程
 order: 13
-description: 规划一周、谈论预约和约定，并使用近将来时。
+description: 规划一周、谈论预约和约定，并使用将来时。
 estimatedMinutes: 55
 covers:
 - days-of-week

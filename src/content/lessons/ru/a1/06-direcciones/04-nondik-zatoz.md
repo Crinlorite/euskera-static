@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: из магазина
   - eu: medikutik
-    es: от врача
+    es: 'от врача (из кабинета)'
   - eu: Bilbotik
     es: из Бильбао
   - eu: Iruñetik

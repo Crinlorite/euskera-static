@@ -61,6 +61,7 @@ exercises:
   prompt: WIEDERHOLUNG · Wir sind gekommen, um deinen Geburtstag zu feiern = *zure urtebetetzea* ___ *etorri gara*.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Bewegung (*etorri*) + Zweck = *-tzera*: *ospatzera etorri gara*. Die Lektion von gestern, im Dienste der Feier.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'die Zukunft: ich werde gehen'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'Reisen: hin und zurück'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'Erledigungen: einen Termin vereinbaren'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'Freizeit: ich mag…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'Sätze verbinden: wenn…, um zu…, ob…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'das Niveau B1!'
 ---
 
 Letzte Lektion des A2-Niveaus. **Keine neue Grammatik** — es gibt etwas Besseres: den Beweis, dass alles Gelernte ZUSAMMEN funktioniert. Prüfungsformat: Lies, lausche deiner inneren baskischen Stimme und antworte. *Ea zer moduz!*

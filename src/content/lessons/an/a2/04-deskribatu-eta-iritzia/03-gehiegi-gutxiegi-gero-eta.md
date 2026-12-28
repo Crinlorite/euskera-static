@@ -36,6 +36,7 @@ exercises:
   prompt: Ista camisa ye masiau gran = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufixo -egi sobre adchectivo + -a final: *handi → handiegia* = masiau gran.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ Mas bels modificadors útils pa matizar (*pixka bat, askoz, dezente*).
 
 ## O sufixo -**egi** — "masiau"
 
-Pa decir que bella cosa ye **excesiva**, adhibes **-egi** a l'adchectivo (y dimpués a **-a** final si va con substantivo determinau):
+Pa decir que bella cosa ye **excesiva**, adhibes **-egi** a l'adchectivo (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Adchectivo | Excesivo |
 |---|---|

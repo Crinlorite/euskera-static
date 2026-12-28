@@ -161,4 +161,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — はい、とても近いです。歩いて5分です。
 
-> **ヒント：** 多くの道案内は、命令形（*jo*, *segi*, *zeharkatu*）+ 接尾辞付きの場所（*ezkerrera*, *semaforora*, *zebra-bidea*）という決まったパターンに従います。このパターンを覚えれば、パーツを組み合わせて長い指示を組み立てることができます。
+> **ヒント：** 多くの道案内は、命令形（*jo*, *segi*, *zeharkatu*）+ 接尾辞付きの場所（*ezkerrera*, *semaforora*）、*zeharkatu* の場合は接尾辞なしの目的語（*zebra-bidea*）という決まったパターンに従います。このパターンを覚えれば、パーツを組み合わせて長い指示を組み立てることができます。

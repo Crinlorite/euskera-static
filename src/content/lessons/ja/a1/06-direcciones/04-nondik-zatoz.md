@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: 店から
   - eu: medikutik
-    es: 医者から
+    es: '医院から'
   - eu: Bilbotik
     es: ビルバオから
   - eu: Iruñetik

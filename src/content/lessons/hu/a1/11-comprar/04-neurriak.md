@@ -103,7 +103,7 @@ Ha tudsz konkrét mennyiségeket kérni, az a különbség az "egy alma" és az 
 A sorrend fontos:
 
 - *Bi kilo sagar* — két kiló alma (HELYES)
-- ~~Sagar bi kilo~~ — így nem mondják
+- ~~Sagar bi kilo~~ — nem a szokásos szórend
 
 ## Hozzávetőleges mennyiségek
 

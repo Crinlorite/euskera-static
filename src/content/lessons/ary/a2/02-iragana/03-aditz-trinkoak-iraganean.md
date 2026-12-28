@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi كانت كاتسارا فالجبل = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = الماضي التركيبي ديال *ibili* مع *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ exercises:
 | *eduki* (عندو) | daukat | **neukan** | **zeukan** |
 | *jakin* (عرف) | dakit | **nekien** | **zekien** |
 
-> شنو اللي مشترك بيناتهم: كيبداو بـ **n-** (أنا) ولا **z-** (الشخص الثالث، نتا بالاحترام ولا نتوما) وكيساليو بـ **-n**، علامة الماضي: غالبا **-en** (*nentorren, nengoen, nekien*) و<strong>-an</strong> ملي الجدر كيسالي بـ *-a* (*nindoan, neukan*). هادا هو النموذج العام ديال الماضي التركيبي.
+> شنو اللي مشترك بيناتهم: كيبداو بـ **n-** (أنا) ولا **z-** (الشخص الثالث، نتا ولا نتوما) وكيساليو بـ **-n**، علامة الماضي: غالبا **-en** (*nentorren, nengoen, nekien*) و<strong>-an</strong> ملي الجدر كيسالي بـ *-a* (*nindoan, neukan*). هادا هو النموذج العام ديال الماضي التركيبي.
 
 ## *Joan* (مشى)
 

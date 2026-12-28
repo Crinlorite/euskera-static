@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (또는 *gelditu*) = 만나다. 미래 시제로는 ''6시에 만날까?''라는 뜻입니다. 두 형태 모두 사용 가능합니다.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

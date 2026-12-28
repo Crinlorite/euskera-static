@@ -156,7 +156,7 @@ Per dir "estava fent" fas servir la perífrasi amb **ari**:
 | Estava plovent | *Euria **ari zuen*** |
 | Què estaves fent? | *Zer **ari zinen** egiten?* |
 
-> Igual que en present *ari naiz*, en passat *ari nintzen*. Serveix per assenyalar que l'acció estava **en procés** en un moment concret.
+> Igual que en present *ari naiz*, en passat *ari nintzen*. Serveix per assenyalar que l'acció estava **en procés** en un moment concret. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcadors que demanen imperfet
 

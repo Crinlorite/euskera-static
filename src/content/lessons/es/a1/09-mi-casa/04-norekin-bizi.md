@@ -46,7 +46,7 @@ exercises:
       - { eu: bikotekidearekin, es: con mi pareja }
       - { eu: senarrarekin, es: con mi marido }
       - { eu: emaztearekin, es: con mi mujer }
-      - { eu: anaiarekin / arrebarekin, es: con mi hermano / hermana }
+      - { eu: anaiarekin / arrebarekin, es: con mi hermano / hermana (dicho por un hombre) }
       - { eu: pisukidea, es: compañero/a de piso }
       - { eu: txakurrarekin, es: con el perro }
       - { eu: katuarekin, es: con el gato }

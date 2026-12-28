@@ -107,7 +107,7 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 ## Dera forma de diccionari ath present abituau
 
-Quan ua accion se repetís abituaument (cada dia, cada setmana…), eth vèrb cambie ara forma damb `-tzen` o `-ten` (era que vedes ena unitat 7) + er auxiliar **dut/duzu/du…** (que ja coneishes de *ukan*):
+Quan ua accion se repetís abituaument (cada dia, cada setmana…), eth vèrb cambie ara forma damb `-tzen` o `-ten` (era que vedes ena unitat 7) + er auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ja coneishes de *ukan*):
 
 | Persona | Exemple | Aranés |
 |---|---|---|

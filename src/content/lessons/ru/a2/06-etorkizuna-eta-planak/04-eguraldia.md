@@ -46,6 +46,7 @@ exercises:
   prompt: Завтра будет дождь = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'В прогнозе погоды используется *egin* в будущем времени: euria/elurra **egingo du**. Обратите внимание: в баскском языке погода «делает» дождь.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

@@ -103,7 +103,7 @@ Saber demandar cantidatz concretas ye a diferencia entre "una mazana" y "un quil
 Ye important l'orden:
 
 - *Bi kilo sagar* — dos quilos de mazanas (CORRECTO)
-- ~~Sagar bi kilo~~ — no se diz asinas
+- ~~Sagar bi kilo~~ — no ye l'orden normal
 
 ## Cantidatz aproximadas
 

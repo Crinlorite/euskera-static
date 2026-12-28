@@ -5,7 +5,7 @@ code: 03-erostera
 unit: 11-comprar
 level: a1
 order: 3
-title: Comprar (erostera)
+title: Ir às compras (erostera)
 estimatedMinutes: 10
 covers:
 - shopping-dialogue

@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (u *gelditu*) = quedar(se). En futuro: ¿quedaremos a as seis? As dos formas valen.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

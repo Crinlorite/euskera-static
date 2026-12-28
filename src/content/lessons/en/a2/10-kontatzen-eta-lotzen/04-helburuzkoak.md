@@ -51,7 +51,7 @@ exercises:
   prompt: '"I''m going to buy bread" = ogia ___ noa.'
   answers:
   - erostera
-  explanation: Noa (I go, movement) + eros(i) + **-tzera** → erostera. To buy.
+  explanation: Noa (I go, movement) + eros(i) + **-tera** → erostera. To buy.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

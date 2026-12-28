@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: je ne sais pas si c'est/s'il viendra
+  - eu: ez dakit egia den
+    es: 'je ne sais pas si c''est vrai'
   - eu: ea etorriko den
     es: pour voir s'il viendra
   - eu: galdetu

@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* és el dinar principal del migdia.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Com es diu "el mos de mig matí" (la pausa de les 11)?
+  prompt: Com es diu "el mos de mig matí"?
   options:
   - gosaria
   - hamaiketakoa

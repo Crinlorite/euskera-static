@@ -36,6 +36,7 @@ exercises:
   prompt: This shirt is too big = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Suffix -egi on an adjective + final -a: *handi → handiegia* = too big.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -94,7 +95,7 @@ Plus some useful modifiers to add nuance (*pixka bat, askoz, dezente*).
 
 ## The suffix -**egi** — "too"
 
-To say something is **excessive**, you add **-egi** to the adjective (and then the final **-a** if it goes with a definite noun):
+To say something is **excessive**, you add **-egi** to the adjective (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Adjective | Excessive |
 |---|---|

@@ -111,7 +111,7 @@ Ahhoz, hogy baszkul rákérdezz az árakra, és megértsd, mit mondanak fizetés
 | *Zenbat balio du?* | Mennyibe kerül? |
 | *Zenbat da?* | Mennyi? |
 | *Zenbat dira denera?* | Mennyi összesen? |
-| *Pagatu daiteke?* | Fizethetek? (a számla kérése) |
+| *Pagatu daiteke?* | Fizethetek? |
 
 > A **Zenbat** jelentése "mennyi / hány" — már láttad a *Zenbat urte dituzu?* ("Hány éves vagy?") kérdésben. **Balio** = "ér / kerül".
 

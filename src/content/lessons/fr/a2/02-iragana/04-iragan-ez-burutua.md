@@ -157,7 +157,7 @@ Pour dire « j'étais en train de faire », on utilise la périphrase avec **ari
 | Il pleuvait | *Euria **ari zuen*** |
 | Qu'est-ce que tu étais en train de faire ? | *Zer **ari zinen** egiten?* |
 
-> Comme au présent *ari naiz*, au passé *ari nintzen*. Sert à indiquer que l'action était **en cours** à un moment précis.
+> Comme au présent *ari naiz*, au passé *ari nintzen*. Sert à indiquer que l'action était **en cours** à un moment précis. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marqueurs qui appellent l'imparfait
 

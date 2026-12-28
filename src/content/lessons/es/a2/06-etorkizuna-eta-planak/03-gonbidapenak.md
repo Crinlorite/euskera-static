@@ -30,7 +30,7 @@ exercises:
   - id: ex-a2-et3-fb1
     type: fill-in-blank
     prompt: '¿Quedamos a las seis? = seietan ___ gara?'
-    answers: [geratuko, geldituko]
+    answers: [geratuko, geldituko, elkartuko]
     explanation: '*Geratu* (o *gelditu*) = quedar(se). En futuro: ¿quedaremos a las seis? Ambas formas valen.'
   - id: ex-a2-et3-fb2
     type: fill-in-blank

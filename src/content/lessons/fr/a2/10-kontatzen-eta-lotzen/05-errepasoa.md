@@ -61,6 +61,7 @@ exercises:
   prompt: RÉVISION · Nous sommes venus fêter ton anniversaire = *zure urtebetetzea* ___ *etorri gara*.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Mouvement (*etorri*) + but = *-tzera* : *ospatzera etorri gara*. La leçon d''hier, au service de la fête.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'le futur : j''irai'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'voyager : aller-retour'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'démarches : prendre rendez-vous'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'temps libre : j''aime…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'relier des phrases : quand…, pour…, si…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'le niveau B1 !'
 ---
 
 Dernière leçon du A2. **Pas de nouvelle grammaire** — il y a quelque chose de mieux : la preuve que tout ce que tu as appris fonctionne ENSEMBLE. Format examen : lis, écoute ta voix intérieure en basque et réponds. *Ea zer moduz!*

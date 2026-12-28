@@ -157,7 +157,7 @@ Um "ich tat gerade" auszudrücken, verwendest du die Umschreibung mit **ari**:
 | Es regnete gerade | *Euria **ari zuen*** |
 | Was hast du gerade gemacht? | *Zer **ari zinen** egiten?* |
 
-> Genauso wie im Präsens *ari naiz*, im Präteritum *ari nintzen*. Es wird verwendet, um anzuzeigen, dass die Handlung zu einem bestimmten Zeitpunkt **im Gange** war.
+> Genauso wie im Präsens *ari naiz*, im Präteritum *ari nintzen*. Es wird verwendet, um anzuzeigen, dass die Handlung zu einem bestimmten Zeitpunkt **im Gange** war. (*Euria ari du* → *euria ari zuen*.)
 
 ## Signalwörter für das Imperfekt
 

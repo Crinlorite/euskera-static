@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: في رأيي
   - eu: badakit
-    es: أعرف أن
+    es: 'أعرف'
   - eu: ados nago
     es: أنا موافق
   - eu: ez nago ados
@@ -95,7 +95,7 @@ exercises:
 | يبدو لي أن… | *Iruditzen zait...* |
 | في رأيي | *Nire ustez* |
 | بالنسبة لي | *Niretzat* |
-| أعرف أن… | *Badakit...* |
+| أعرف أن… | *Badakit … -(e)la* |
 | أنا موافق | *Ados nago* |
 | أنا غير موافق | *Ez nago ados* |
 | أنت على حق | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ exercises:
 
 ## تراكيب أخرى للتعبير عن الرأي
 
-تجمع هذه التراكيب بين صفة + *da* + جملة مع -ela / -tzea:
+تجمع هذه التراكيب بين *argi dago / egia da / garrantzitsua da…* + جملة مع -ela / -tzea:
 
 | العربية | الباسكية |
 |---|---|

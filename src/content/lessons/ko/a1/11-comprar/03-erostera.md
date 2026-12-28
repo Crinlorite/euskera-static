@@ -5,7 +5,7 @@ code: 03-erostera
 unit: 11-comprar
 level: a1
 order: 3
-title: 쇼핑하기 (erostera)
+title: 쇼핑하러 가기 (erostera)
 estimatedMinutes: 10
 covers:
 - shopping-dialogue

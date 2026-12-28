@@ -157,7 +157,7 @@ exercises:
 | 비가 오고 있었다 | *Euria **ari zuen*** |
 | 무엇을 하고 있었니? | *Zer **ari zinen** egiten?* |
 
-> 현재형 *ari naiz*와 마찬가지로, 과거형은 *ari nintzen*입니다. 특정 순간에 행동이 **진행 중**이었음을 나타낼 때 사용됩니다.
+> 현재형 *ari naiz*와 마찬가지로, 과거형은 *ari nintzen*입니다. 특정 순간에 행동이 **진행 중**이었음을 나타낼 때 사용됩니다. (*Euria ari du* → *euria ari zuen*.)
 
 ## 미완료 과거를 필요로 하는 표현들
 

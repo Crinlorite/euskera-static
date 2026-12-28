@@ -156,7 +156,7 @@ Ngir wax "doon naa def" nga jëfandikoo kàddu ak **ari**:
 | Doon na taw | *Euria **ari zuen*** |
 | Lan nga doon def? | *Zer **ari zinen** egiten?* |
 
-> Ni ci prezan *ari naiz*, ci pase *ari nintzen*. Dafay wone ne jëf bi nekkoon na **ci yoon** ci benn waxtu bu dëgg.
+> Ni ci prezan *ari naiz*, ci pase *ari nintzen*. Dafay wone ne jëf bi nekkoon na **ci yoon** ci benn waxtu bu dëgg. (*Euria ari du* → *euria ari zuen*.)
 
 ## Firndeer yu laaj pase bu jeexul
 

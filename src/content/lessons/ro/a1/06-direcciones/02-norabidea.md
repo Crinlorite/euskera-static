@@ -161,4 +161,4 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Da, foarte aproape. Cinci minute pe jos.
 
-> **Sfat:** multe indicații urmează un model fix: imperativ (*jo*, *segi*, *zeharkatu*) + loc cu sufix (*ezkerrera*, *semaforora*, *zebra-bidea*). Dacă memorezi modelul, poți înlănțui instrucțiuni lungi combinând piese.
+> **Sfat:** multe indicații urmează un model fix: imperativ (*jo*, *segi*, *zeharkatu*) + loc cu sufix (*ezkerrera*, *semaforora*) sau, cu *zeharkatu*, obiectul fără sufix (*zebra-bidea*). Dacă memorezi modelul, poți înlănțui instrucțiuni lungi combinând piese.

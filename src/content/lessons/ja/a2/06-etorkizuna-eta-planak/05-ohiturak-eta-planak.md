@@ -115,7 +115,7 @@ exercises:
 
 2つのポイント：
 
-1. **肯定文では位置は固定です**：分詞と助動詞の間に入ります。*Joan ohi naiz* ✓ — *ohi joan naiz* とは言いません。否定文では *ez* のすぐ後に来ます：*ez ohi naiz joan*（普段は行きません）。
+1. **肯定文では位置は固定です**：分詞と助動詞の間に入ります。*Joan ohi naiz* ✓ — *ohi joan naiz* とは言いません。否定文では *ez* のすぐ後に来ます：*ez ohi naiz joan* = *ez naiz joan ohi*（普段は行きません）。
 2. **助動詞を過去形**にすると「〜するのが常だった」になります：*joan ohi nintzen*（よく行っていた）。これは既知の半過去 (*joaten nintzen*) とよく似ていますが、*ohi* は習慣であることを強調します。
 
 > **"ohi" を使わない場合は？** 習慣を表す現在形 (*joaten naiz*) もすでに習慣を表します。*Ohi* は、特に書き言葉や試験で使われる、習慣を強調する洗練された表現です。上品に聞こえるようにしたい時に使いましょう：*Igandeetan hondartzara joan ohi gara.*

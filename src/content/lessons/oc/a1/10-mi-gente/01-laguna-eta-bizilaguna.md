@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Eth mèn grop d'amics = nire ___."
-  answers: ["kuadrilla"]
+  answers: ["kuadrilla", koadrila]
   explanation: "\"Kuadrilla\" ei un manlèu deth castelhan \"cuadrilla\", e en Euskal Herria ei centrau ena vida sociau."
 - id: ex-10-01-fc
   type: flashcards

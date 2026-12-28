@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: al meu parer
   - eu: badakit
-    es: sé que
+    es: '(ho) sé'
   - eu: ados nago
     es: hi estic d'acord
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Per a l'A2, expressar l'opinió és una de les **competències clau**. Aquesta l
 | Em sembla que… | *Iruditzen zait...* |
 | Al meu parer | *Nire ustez* |
 | Per a mi | *Niretzat* |
-| Sé que… | *Badakit...* |
+| Sé que… | *Badakit … -(e)la* |
 | Hi estic d'acord | *Ados nago* |
 | No hi estic d'acord | *Ez nago ados* |
 | Tens raó | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Quan dius "**no crec que** + verb", el sufix del subordinat canvia a **-enik**:
 
 ## Altres estructures opinatives
 
-Aquestes estructures combinen adjectiu + *da* + frase amb -ela / -tzea:
+Aquestes estructures combinen *argi dago / egia da / garrantzitsua da…* + frase amb -ela / -tzea:
 
 | Català | Basc |
 |---|---|

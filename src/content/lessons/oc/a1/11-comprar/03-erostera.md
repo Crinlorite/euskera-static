@@ -5,7 +5,7 @@ code: 03-erostera
 unit: 11-comprar
 level: a1
 order: 3
-title: Crompar (erostera)
+title: Anar a crompar (erostera)
 estimatedMinutes: 10
 covers:
 - shopping-dialogue

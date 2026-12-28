@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "coa miña parella" }
     - { eu: "senarrarekin", es: "co meu marido" }
     - { eu: "emaztearekin", es: "coa miña muller" }
-    - { eu: "anaiarekin / arrebarekin", es: "co meu irmán / coa miña irmá" }
+    - { eu: "anaiarekin / arrebarekin", es: "co meu irmán / coa miña irmá (dito por un home)" }
     - { eu: "pisukidea", es: "compañeiro/a de piso" }
     - { eu: "txakurrarekin", es: "co can" }
     - { eu: "katuarekin", es: "co gato" }

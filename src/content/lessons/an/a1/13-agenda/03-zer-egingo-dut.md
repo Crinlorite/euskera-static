@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futuro proximo (-ko / -go)
+title: Futuro (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: lo trayeré
 ---
 
-O **futuro proximo** en basco ye muito regular: adhibes una particla a o verbo en a suya forma base y mantienes l'auxiliar conchugau en present. Con ista lección desbloqueyas cuasi cualsiquier "feré, iré, veyeré...".
+O **futuro** en basco ye muito regular: adhibes una particla a o verbo en a suya forma base y mantienes l'auxiliar conchugau en present. Con ista lección desbloqueyas cuasi cualsiquier "feré, iré, veyeré...".
 
 ## A regla en una linia
 

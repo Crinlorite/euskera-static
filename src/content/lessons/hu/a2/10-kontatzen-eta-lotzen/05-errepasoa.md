@@ -61,6 +61,7 @@ exercises:
   prompt: ISMÉTLÉS · Azért jöttünk, hogy megünnepeljük a születésnapodat = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Mozgás (etorri) + cél = -tzera: ospatzera etorri gara. A tegnapi lecke az ünnep szolgálatában.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'a jövő: menni fogok'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'utazás: oda-vissza'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'ügyintézés: időpontot kérni'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'szabadidő: szeretek…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'mondatok összekötése: amikor…, hogy…, -e…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'a B1-es szint!'
 ---
 
 Az A2 utolsó leckéje. **Nincs új nyelvtan** — van valami jobb: a bizonyíték, hogy minden, amit megtanultál, EGYÜTT működik. Vizsgaformátum: olvass, hallgasd a belső baszk hangodat, és válaszolj. *Ea zer moduz!*

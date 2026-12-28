@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: L'agenda setmanal
 order: 13
-description: Planificar la setmana, parlar de cites i compromisos i fer servir el futur pròxim.
+description: Planificar la setmana, parlar de cites i compromisos i fer servir el futur.
 estimatedMinutes: 55
 covers:
 - days-of-week

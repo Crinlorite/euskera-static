@@ -123,7 +123,7 @@ La più semplice e quella che sentirai più spesso:
 | Transitivo | participio (senza la tipica desinenza finale) + *dezaket* ecc. | *Liburua **irakur dezakezu*** (puoi leggere il libro) |
 | Intransitivo | participio (senza la desinenza finale tipica) + *naiteke* ecc. | *Etor **zaitezke**?* (puoi venire?) |
 
-> **La radice del verbo:** nell'*ahalera*, il participio appare "tagliato" (è la radice o *aditzoina*): cade la desinenza *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e anche *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); quelli che finiscono in *-n* non cambiano (*jan → jan*, *egin → egin*). È un tipico marcatore formale.
+> **La radice del verbo:** nell'*ahalera*, il participio appare "tagliato" (è la radice o *aditzoina*): cade la desinenza *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e anche *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); quelli che finiscono in *-n* non cambiano (*jan → jan*, *egin → egin*). È un tipico marcatore formale. *Jaiki* mantiene la *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — non potere
 
@@ -140,7 +140,7 @@ La negazione dell'ahalera ha una sua parola specifica: **ezin**.
 | Non si può sapere | *Ezin da jakin* |
 | Non possiamo aspettare | *Ezin dugu itxaron* |
 
-> *Ezin* va davanti all'ausiliare (come *ez*), e il verbo resta dietro: *ezin naiz joan*. L'ausiliare è quello del verbo principale: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. È molto produttivo.
+> *Ezin* va davanti all'ausiliare (come *ez*), e il verbo resta dietro: *ezin naiz joan* (= *ezin joan naiz*). L'ausiliare è quello del verbo principale: *naiz* con *joan, etorri*; *dut* con *egin, ikusi*. È molto produttivo.
 
 ## Al passato: *nezakeen / nintekeen / ezin nuen*
 

@@ -66,7 +66,7 @@ exercises:
     es: Amu ma weccit
   - eu: Tori!
     es: Jëlal!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Jërejëf bu bare, neexoon na lool
 ---
 
@@ -111,7 +111,7 @@ Ci Euskal Herria **yool du war**. Li faral a am:
 
 ## Tàggu
 
-- **Eskerrik asko, oso ondo zegoen!** — Jërejëf bu bare, neexoon na lool!
+- **Eskerrik asko, oso goxo zegoen!** — Jërejëf bu bare, neexoon na lool!
 - **Zuri! Agur!** — Ci yow! Ba beneen!
 - **Hurrengora arte!** — Ba beneen yoon!
 
@@ -125,7 +125,7 @@ Ci Euskal Herria **yool du war**. Li faral a am:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

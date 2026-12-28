@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Viitor apropiat (-ko / -go)
+title: Viitor (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: îl voi aduce
 ---
 
-**Viitorul apropiat** în limba bască este foarte regulat: adaugi o particulă la verb în forma sa de bază și păstrezi auxiliarul conjugat la prezent. Cu această lecție vei putea forma aproape orice „voi face, voi merge, voi vedea...”.
+**Viitorul** în limba bască este foarte regulat: adaugi o particulă la verb în forma sa de bază și păstrezi auxiliarul conjugat la prezent. Cu această lecție vei putea forma aproape orice „voi face, voi merge, voi vedea...”.
 
 ## Regula într-o singură linie
 

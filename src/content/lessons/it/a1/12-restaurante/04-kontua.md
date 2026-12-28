@@ -66,7 +66,7 @@ exercises:
     es: Non ho resto
   - eu: Tori!
     es: Tieni!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Grazie mille, era molto buono
 ---
 
@@ -111,7 +111,7 @@ Nei Paesi Baschi **la mancia non è obbligatoria**. Di solito:
 
 ## Congedarsi
 
-- **Eskerrik asko, oso ondo zegoen!** — Grazie mille, era molto buono!
+- **Eskerrik asko, oso goxo zegoen!** — Grazie mille, era molto buono!
 - **Zuri! Agur!** — A te! Ciao!
 - **Hurrengora arte!** — Alla prossima!
 
@@ -125,7 +125,7 @@ Nei Paesi Baschi **la mancia non è obbligatoria**. Di solito:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

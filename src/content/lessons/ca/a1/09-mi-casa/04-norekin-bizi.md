@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "amb la meva parella" }
     - { eu: "senarrarekin", es: "amb el meu marit" }
     - { eu: "emaztearekin", es: "amb la meva dona" }
-    - { eu: "anaiarekin / arrebarekin", es: "amb el meu germà / la meva germana" }
+    - { eu: "anaiarekin / arrebarekin", es: "amb el meu germà / la meva germana (dit per un home)" }
     - { eu: "pisukidea", es: "company/a de pis" }
     - { eu: "txakurrarekin", es: "amb el gos" }
     - { eu: "katuarekin", es: "amb el gat" }

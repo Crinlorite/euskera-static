@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* est le repas principal du midi.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Comment dit-on "l'en-cas de milieu de matinée" (la pause de 11h) ?
+  prompt: Comment dit-on "l'en-cas de milieu de matinée" ?
   options:
   - gosaria
   - hamaiketakoa

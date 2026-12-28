@@ -51,7 +51,7 @@ exercises:
   prompt: Voi a mercar pan = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (voi, movimiento) + eros(i) + **-tzera** → erostera. A mercar.
+  explanation: Noa (voi, movimiento) + eros(i) + **-tera** → erostera. A mercar.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

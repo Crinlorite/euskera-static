@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" é formado por "egon" (estar) + "gela" (sala) — a sala onde se fica, a sala de estar.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Dormimos no ___ (em português: quarto).'
+  prompt: '"O quarto" em basco = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (sono) + "gela" (sala).'

@@ -111,7 +111,7 @@ Pa preguntar polos precios n'eusquera y entender lo que te dicen al cobrar, prec
 | *Zenbat balio du?* | ¿Cuánto cuesta? |
 | *Zenbat da?* | ¿Cuánto ye? |
 | *Zenbat dira denera?* | ¿Cuánto ye en total? |
-| *Pagatu daiteke?* | ¿Pue pagase? (pidir la cuenta) |
+| *Pagatu daiteke?* | ¿Pue pagase? |
 
 > **Zenbat** ye "cuánto / cuántos" — yá lo viste con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio** = "val / cuesta".
 

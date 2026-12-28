@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen*は「私」に対する*izan/egon*の過去形で、「私は〜だった／いた」という意味です。'
+  explanation: '*Nintzen*は「私」に対する*izan*の過去形で、「私は〜だった／いた」という意味です。'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" の意味は…'

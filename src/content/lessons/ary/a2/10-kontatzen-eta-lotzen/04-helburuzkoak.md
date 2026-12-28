@@ -51,7 +51,7 @@ exercises:
   prompt: غادي نشري الخبز = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (غادي، حركة) + eros(i) + **-tzera** → erostera. نشري.
+  explanation: Noa (غادي، حركة) + eros(i) + **-tera** → erostera. نشري.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

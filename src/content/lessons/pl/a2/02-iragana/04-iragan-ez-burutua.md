@@ -157,7 +157,7 @@ Aby powiedzieć „robiłem” (w sensie „byłem w trakcie robienia”), użyj
 | Padał deszcz | *Euria **ari zuen*** |
 | Co robiłeś (w tamtej chwili)? | *Zer **ari zinen** egiten?* |
 
-> Tak jak w czasie teraźniejszym *ari naiz*, tak w przeszłym *ari nintzen*. Służy do zaznaczenia, że czynność była **w toku** w konkretnym momencie.
+> Tak jak w czasie teraźniejszym *ari naiz*, tak w przeszłym *ari nintzen*. Służy do zaznaczenia, że czynność była **w toku** w konkretnym momencie. (*Euria ari du* → *euria ari zuen*.)
 
 ## Określenia czasu, które wymagają czasu przeszłego niedokonanego
 

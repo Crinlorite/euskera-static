@@ -66,7 +66,7 @@ exercises:
     es: Je n'ai pas de monnaie
   - eu: Tori!
     es: Tiens !
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Merci beaucoup, c'était très bon
 ---
 
@@ -111,7 +111,7 @@ En Euskal Herria, **le pourboire n'est pas obligatoire**. En général :
 
 ## Prendre congé
 
-- **Eskerrik asko, oso ondo zegoen!** — Merci beaucoup, c'était très bon !
+- **Eskerrik asko, oso goxo zegoen!** — Merci beaucoup, c'était très bon !
 - **Zuri! Agur!** — De rien ! Au revoir !
 - **Hurrengora arte!** — À la prochaine !
 
@@ -125,7 +125,7 @@ En Euskal Herria, **le pourboire n'est pas obligatoire**. En général :
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

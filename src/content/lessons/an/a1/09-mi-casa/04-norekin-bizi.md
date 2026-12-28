@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "con a mía parella" }
     - { eu: "senarrarekin", es: "con o mío mariu" }
     - { eu: "emaztearekin", es: "con a mía muller" }
-    - { eu: "anaiarekin / arrebarekin", es: "con o mío chirmán / chirmana" }
+    - { eu: "anaiarekin / arrebarekin", es: "con o mío chirmán / chirmana (dito por un hombre)" }
     - { eu: "pisukidea", es: "companyer/a de piso" }
     - { eu: "txakurrarekin", es: "con o can" }
     - { eu: "katuarekin", es: "con o gato" }

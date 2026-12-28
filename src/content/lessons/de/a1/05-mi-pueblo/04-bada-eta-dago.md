@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Hauptunterschied zwischen „dago“ und „badago“:"
   options:
-    - "dago = ist; badago = gibt es? oder Ja, es gibt"
+    - "dago = ist; badago = es gibt, oder „ja, ist da“"
     - "es gibt keinen Unterschied"
     - "dago ist Präsens, badago ist Vergangenheit"
     - "badago ist nur Plural"

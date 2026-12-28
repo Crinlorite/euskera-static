@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: ما عرفتش واش هو/واش غادي يجي
+  - eu: ez dakit egia den
+    es: 'ما عرفتش واش هادشي بصح'
   - eu: ea etorriko den
     es: نشوفو واش غادي يجي
   - eu: galdetu

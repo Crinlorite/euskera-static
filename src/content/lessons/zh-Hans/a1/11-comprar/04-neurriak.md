@@ -103,7 +103,7 @@ exercises:
 顺序很重要：
 
 - *Bi kilo sagar* — 两公斤苹果（正确）
-- ~~Sagar bi kilo~~ — 不能这样说
+- ~~Sagar bi kilo~~ — 不是通常的语序
 
 ## 大概的数量
 

@@ -51,7 +51,7 @@ exercises:
   prompt: Отивам да купя хляб = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (отивам, движение) + eros(i) + **-tzera** → erostera. Да купя.
+  explanation: Noa (отивам, движение) + eros(i) + **-tera** → erostera. Да купя.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

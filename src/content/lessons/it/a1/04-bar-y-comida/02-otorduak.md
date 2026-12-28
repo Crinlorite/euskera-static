@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* è il pasto principale di mezzogiorno.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Come si dice "lo spuntino di metà mattina" (la pausa delle 11)?
+  prompt: Come si dice "lo spuntino di metà mattina"?
   options:
   - gosaria
   - hamaiketakoa

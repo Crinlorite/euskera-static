@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: na miña opinión
   - eu: badakit
-    es: sei que
+    es: '(xa o) sei'
   - eu: ados nago
     es: estou de acordo
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Para A2 expresar a opinión é unha das **competencias clave**. Esta lección d�
 | Paréceme que… | *Iruditzen zait...* |
 | Na miña opinión | *Nire ustez* |
 | Para min | *Niretzat* |
-| Sei que… | *Badakit...* |
+| Sei que… | *Badakit … -(e)la* |
 | Estou de acordo | *Ados nago* |
 | Non estou de acordo | *Ez nago ados* |
 | Tes razón | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Cando dis "**non creo que** + verbo", o sufixo do subordinado cambia a **-enik**
 
 ## Outras estruturas opinativas
 
-Estas estruturas combinan adxectivo + *da* + frase con -ela / -tzea:
+Estas estruturas combinan *argi dago / egia da / garrantzitsua da…* + frase con -ela / -tzea:
 
 | Galego | Éuscaro |
 |---|---|

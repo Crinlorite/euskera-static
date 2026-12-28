@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: според мен
   - eu: badakit
-    es: знам, че
+    es: 'знам'
   - eu: ados nago
     es: съгласен съм
   - eu: ez nago ados
@@ -95,7 +95,7 @@ exercises:
 | Струва ми се, че… | *Iruditzen zait...* |
 | Според мен | *Nire ustez* |
 | За мен | *Niretzat* |
-| Знам, че… | *Badakit...* |
+| Знам, че… | *Badakit … -(e)la* |
 | Съгласен съм | *Ados nago* |
 | Не съм съгласен | *Ez nago ados* |
 | Прав си | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ exercises:
 
 ## Други структури за мнение
 
-Тези структури съчетават прилагателно + *da* + изречение с -ela / -tzea:
+Тези структури съчетават *argi dago / egia da / garrantzitsua da…* + изречение с -ela / -tzea:
 
 | Български | Баски |
 |---|---|

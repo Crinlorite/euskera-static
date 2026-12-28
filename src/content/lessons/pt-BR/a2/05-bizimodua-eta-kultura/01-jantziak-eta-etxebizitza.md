@@ -142,7 +142,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | Casa | *familia bakarreko etxea* |
 | Casa de campo | *baserria* |
 | Centro histórico / bairro | *alde zaharra / auzoa* |
-| Imóvel | *eraikina* |
+| Prédio | *eraikina* |
 
 ### Novas partes
 

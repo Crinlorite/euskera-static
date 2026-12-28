@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: A heti naptár
 order: 13
-description: A hét megtervezése, beszélgetés találkozókról és elfoglaltságokról, és a közeli jövő használata.
+description: A hét megtervezése, beszélgetés találkozókról és elfoglaltságokról, és a jövő idő használata.
 estimatedMinutes: 55
 covers:
 - days-of-week

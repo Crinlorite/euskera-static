@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: a boltból
   - eu: medikutik
-    es: az orvostól
+    es: 'az orvostól (a rendelőből)'
   - eu: Bilbotik
     es: Bilbaóból
   - eu: Iruñetik

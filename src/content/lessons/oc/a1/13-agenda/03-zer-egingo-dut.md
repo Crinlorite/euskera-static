@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futur pròche (-ko / -go)
+title: Futur (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: ac portarèi
 ---
 
-Eth **futur pròche** en basc ei plan regular: ahiges ua particula ath vèrb ena sua forma de basa e mantengues er auxiliar conjugat en present. Damb aguesta leccion desblòques quasi quinsevolh "harèi, anarèi, veirèi...".
+Eth **futur** en basc ei plan regular: ahiges ua particula ath vèrb ena sua forma de basa e mantengues er auxiliar conjugat en present. Damb aguesta leccion desblòques quasi quinsevolh "harèi, anarèi, veirèi...".
 
 ## La règla en ua linha
 

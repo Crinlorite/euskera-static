@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "cola mio pareya" }
     - { eu: "senarrarekin", es: "col mio home" }
     - { eu: "emaztearekin", es: "cola mio muyer" }
-    - { eu: "anaiarekin / arrebarekin", es: "col mio hermanu / hermana" }
+    - { eu: "anaiarekin / arrebarekin", es: "col mio hermanu / hermana (dicho por un home)" }
     - { eu: "pisukidea", es: "compañeru/a de pisu" }
     - { eu: "txakurrarekin", es: "col perru" }
     - { eu: "katuarekin", es: "col gatu" }

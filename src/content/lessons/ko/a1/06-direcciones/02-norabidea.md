@@ -161,4 +161,4 @@ exercises:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — 네, 아주 가까워요. 걸어서 5분 거리입니다.
 
-> **팁:** 많은 길 안내 표현은 명령형 (*jo*, *segi*, *zeharkatu*) + 접미사가 붙은 장소 (*ezkerrera*, *semaforora*, *zebra-bidea*)의 고정된 패턴을 따릅니다. 이 패턴을 기억하면 여러 조각을 조합하여 긴 안내문을 만들 수 있습니다.
+> **팁:** 많은 길 안내 표현은 명령형 (*jo*, *segi*, *zeharkatu*) + 접미사가 붙은 장소 (*ezkerrera*, *semaforora*), 또는 *zeharkatu*의 경우 접미사 없는 목적어 (*zebra-bidea*)의 고정된 패턴을 따릅니다. 이 패턴을 기억하면 여러 조각을 조합하여 긴 안내문을 만들 수 있습니다.

@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" es compon de "egon" (estar) + "gela" (sala) — la sala on s''està, la sala d''estar.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Dormim a la ___ (en català: dormitori).'
+  prompt: '"El dormitori" en basc = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (son) + "gela" (sala).'

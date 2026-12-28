@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'Sufiks bi *-ero* wone na "bu ne / bépp": *astelehenero* = "bépp altine".'
 - id: ex-eg-fc
   type: flashcards

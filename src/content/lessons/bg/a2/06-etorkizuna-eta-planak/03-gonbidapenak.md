@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (или *gelditu*) = уговарям се, оставам. В бъдеще време: ще се видим ли в шест? И двете форми са правилни.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

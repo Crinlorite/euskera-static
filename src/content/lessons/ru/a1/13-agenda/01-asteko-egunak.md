@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'Суффикс *-ero* означает «каждый»: *astelehenero* = «каждый понедельник».'
 - id: ex-eg-fc
   type: flashcards

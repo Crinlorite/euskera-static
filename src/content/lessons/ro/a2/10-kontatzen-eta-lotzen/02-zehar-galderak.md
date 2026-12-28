@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: nu știu dacă este/dacă va veni
+  - eu: ez dakit egia den
+    es: 'nu știu dacă e adevărat'
   - eu: ea etorriko den
     es: să vedem dacă va veni
   - eu: galdetu

@@ -111,7 +111,7 @@ exercises:
 | *Zenbat balio du?* | كم يكلف؟ |
 | *Zenbat da?* | كم هو؟ |
 | *Zenbat dira denera?* | كم المجموع؟ |
-| *Pagatu daiteke?* | هل يمكنني الدفع؟ (لطلب الحساب) |
+| *Pagatu daiteke?* | هل يمكنني الدفع؟ |
 
 > **Zenbat** تعني "كم" — لقد رأيتها بالفعل في *Zenbat urte dituzu?* ("كم عمرك؟"). **Balio** = "يساوي / يكلف".
 

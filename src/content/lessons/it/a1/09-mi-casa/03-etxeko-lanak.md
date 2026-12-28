@@ -107,7 +107,7 @@ In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (fac
 
 ## Dalla forma da dizionario al presente abituale
 
-Quando un'azione si ripete abitualmente (tutti i giorni, ogni settimana…), il verbo cambia alla forma con `-tzen` o `-ten` (quella che hai visto nell'unità 7) + l'ausiliare **dut/duzu/du…** (che già conosci da *ukan*):
+Quando un'azione si ripete abitualmente (tutti i giorni, ogni settimana…), il verbo cambia alla forma con `-tzen` o `-ten` (quella che hai visto nell'unità 7) + l'ausiliare **dut/ditut, duzu/dituzu, du/ditu…** (che già conosci da *ukan*):
 
 | Persona | Esempio | Italiano |
 |---|---|---|

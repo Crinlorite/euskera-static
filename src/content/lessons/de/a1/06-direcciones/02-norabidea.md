@@ -161,4 +161,4 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Ja, sehr nah. Fünf Minuten zu Fuß.
 
-> **Tipp:** Viele Wegbeschreibungen folgen einem festen Muster: Imperativ (*jo*, *segi*, *zeharkatu*) + Ort mit Suffix (*ezkerrera*, *semaforora*, *zebra-bidea*). Wenn du dir das Muster einprägst, kannst du lange Anweisungen durch Kombination von Bausteinen verketten.
+> **Tipp:** Viele Wegbeschreibungen folgen einem festen Muster: Imperativ (*jo*, *segi*, *zeharkatu*) + Ort mit Suffix (*ezkerrera*, *semaforora*) oder, bei *zeharkatu*, das Objekt ohne Suffix (*zebra-bidea*). Wenn du dir das Muster einprägst, kannst du lange Anweisungen durch Kombination von Bausteinen verketten.

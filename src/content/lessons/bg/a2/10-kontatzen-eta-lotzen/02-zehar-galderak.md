@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: не знам дали е / дали ще дойде
+  - eu: ez dakit egia den
+    es: 'не знам дали е вярно'
   - eu: ea etorriko den
     es: да видим дали ще дойде
   - eu: galdetu

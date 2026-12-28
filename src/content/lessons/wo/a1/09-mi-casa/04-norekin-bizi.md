@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "ak sama kopël" }
     - { eu: "senarrarekin", es: "ak sama jëkkër" }
     - { eu: "emaztearekin", es: "ak sama jabar" }
-    - { eu: "anaiarekin / arrebarekin", es: "ak sama rakk bu góor / rakk bu jigéen" }
+    - { eu: "anaiarekin / arrebarekin", es: "ak sama rakk bu góor / rakk bu jigéen (góor moo koy wax)" }
     - { eu: "pisukidea", es: "moroomu kër" }
     - { eu: "txakurrarekin", es: "ak xaj bi" }
     - { eu: "katuarekin", es: "ak muus mi" }

@@ -51,7 +51,7 @@ exercises:
   prompt: Merg să cumpăr pâine = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (merg, mișcare) + eros(i) + **-tzera** → erostera. Să cumpăr.
+  explanation: Noa (merg, mișcare) + eros(i) + **-tera** → erostera. Să cumpăr.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

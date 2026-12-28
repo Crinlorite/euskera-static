@@ -61,6 +61,7 @@ exercises:
   prompt: مراجعة · جينا نحتافلو بعيد ميلادك = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'حركة (etorri) + الهدف = -tzera: ospatzera etorri gara. درس البارح، فخدمة الحفلة.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'المستقبل: غادي نمشي'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'السفر: مشي ومجي'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'القضيات: ناخدو موعد'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'الوقت الخاوي: كيعجبني…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'نربطو الجمل: ملي…، باش…، واش…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'المستوى B1!'
 ---
 
 آخر درس ديال A2. **ما كاينش قواعد جديدة** — كاين شي حاجة حسن: الدليل بلي كلشي اللي تعلمتي كيخدم مجموع. بحال امتحان: قرا، سمع الصوت ديالك الداخلي بالباسكية وجاوب. *Ea zer moduz!*

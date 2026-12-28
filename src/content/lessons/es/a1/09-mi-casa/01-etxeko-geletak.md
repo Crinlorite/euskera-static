@@ -32,7 +32,7 @@ exercises:
     explanation: '"Egongela" se compone de "egon" (estar) + "gela" (sala) — la sala donde se está, el salón.'
   - id: ex-09-01-fb1
     type: fill-in-blank
-    prompt: 'Dormimos en la ___ (en castellano: dormitorio).'
+    prompt: '"El dormitorio" en euskera = ___.'
     answers: [logela]
     explanation: '"Logela" = "lo" (sueño) + "gela" (sala).'
   - id: ex-09-01-fc

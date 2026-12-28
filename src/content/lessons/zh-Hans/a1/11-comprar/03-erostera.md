@@ -5,7 +5,7 @@ code: 03-erostera
 unit: 11-comprar
 level: a1
 order: 3
-title: 购物 (erostera)
+title: 去购物 (erostera)
 estimatedMinutes: 10
 covers:
 - shopping-dialogue

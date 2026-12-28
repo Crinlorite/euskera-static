@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria*は正午の主な食事です。'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: 「午前中の軽食」（11時の休憩）は、何と言いますか？
+  prompt: 「午前中の軽食」は、何と言いますか？
   options:
   - gosaria
   - hamaiketakoa

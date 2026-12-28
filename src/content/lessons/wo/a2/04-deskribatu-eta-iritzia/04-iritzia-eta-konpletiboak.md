@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: ci sama xalaat
   - eu: badakit
-    es: xam naa ne
+    es: 'xam naa'
   - eu: ados nago
     es: maa ànd
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Ci A2, wax sa xalaat mooy benn **xam-xam bu mag**. Njàng bii jox na la:
 | Dafa ma mel ni… | *Iruditzen zait...* |
 | Ci sama xalaat | *Nire ustez* |
 | Ngir man | *Niretzat* |
-| Xam naa ne… | *Badakit...* |
+| Xam naa ne… | *Badakit … -(e)la* |
 | Maa ànd | *Ados nago* |
 | Ànduma | *Ez nago ados* |
 | Yaa am dëgg | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Bu nga wax "**fooguma ne** + jëf", sufiks bu kàddu bu dugg bi soppeeku di **-e
 
 ## Yeneen mbind yu xalaat
 
-Mbind yii di boole melokaan + *da* + kàddu ak -ela / -tzea:
+Mbind yii di boole *argi dago / egia da / garrantzitsua da…* + kàddu ak -ela / -tzea:
 
 | Wolof | Euskera |
 |---|---|

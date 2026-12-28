@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: secondo me
   - eu: badakit
-    es: so che
+    es: '(lo) so'
   - eu: ados nago
     es: sono d'accordo
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Per il livello A2, esprimere un'opinione è una delle **competenze chiave**. Que
 | Mi sembra che… | *Iruditzen zait...* |
 | Secondo me | *Nire ustez* |
 | Per me | *Niretzat* |
-| So che… | *Badakit...* |
+| So che… | *Badakit … -(e)la* |
 | Sono d'accordo | *Ados nago* |
 | Non sono d'accordo | *Ez nago ados* |
 | Hai ragione | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Quando dici "**non credo che** + verbo", il suffisso del verbo subordinato cambi
 
 ## Altre strutture per esprimere opinioni
 
-Queste strutture combinano aggettivo + *da* + frase con -ela / -tzea:
+Queste strutture combinano *argi dago / egia da / garrantzitsua da…* + frase con -ela / -tzea:
 
 | Italiano | Basco |
 |---|---|

@@ -97,9 +97,9 @@ curriculum:
   - { id: restaurant-vocab, title: 'Restaurante: tipos (jatetxea, sagardotegia, erretegia) y partes del menú (lehen platera, bigarrena, postrea)' }
   - { id: ordering-food, title: 'Pedir en mesa (Hartuko dut..., Niretzat..., Hasteko/Bigarrenerako/Postrerako)' }
   - { id: bill-payment, title: 'La cuenta y formas de pago (Kontua, mesedez; Txartelaz ordain dezaket?)' }
-  # Agenda y futuro próximo (Gaia 13)
+  # Agenda y futuro (Gaia 13)
   - { id: weekly-planning, title: 'Planificación semanal: agenda, citas y compromisos (Bilera dut, X-rekin geratu)' }
-  - { id: future-koGo, title: 'Futuro próximo: partícula -ko/-go + verbo auxiliar (joango naiz, ikusiko dut)' }
+  - { id: future-koGo, title: 'Futuro: partícula -ko/-go + verbo auxiliar (joango naiz, ikusiko dut)' }
   - { id: time-when, title: 'Marcadores de cuándo (bihar, etzi, datorren astean, asteburuan, datorren urtean)' }
   # Rutina diaria, hora y momentos del día (Gaia 7)
   - { id: time-detail, title: 'Hora con detalle (eta erdiak, eta laurden, gutxi)' }

@@ -156,7 +156,7 @@ Entà díder "èri en tot hèr" emplegues era perifrasi damb **ari**:
 | Ère en tot plòir | *Euria **ari zuen*** |
 | Qué ères en tot hèr? | *Zer **ari zinen** egiten?* |
 
-> Parier qu'en present *ari naiz*, en passat *ari nintzen*. Servís entà assenhalar qu'era accion ère **en procès** en un moment concrèt.
+> Parier qu'en present *ari naiz*, en passat *ari nintzen*. Servís entà assenhalar qu'era accion ère **en procès** en un moment concrèt. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcaires que demanden imperfècte
 

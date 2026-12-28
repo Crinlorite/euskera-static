@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" se compune din "egon" (a sta) + "gela" (cameră) — camera în care se stă, sufrageria.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Dormim în ___ (în română: dormitor).'
+  prompt: '„Dormitorul” în bască = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (somn) + "gela" (cameră).'

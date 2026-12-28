@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futur proche (-ko / -go)
+title: Futur (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: je l'apporterai
 ---
 
-Le **futur proche** en basque est très régulier : on ajoute une particule au verbe à sa forme de base et on garde l'auxiliaire conjugué au présent. Avec cette leçon, vous débloquerez presque tous les "je ferai, j'irai, je verrai...".
+Le **futur** en basque est très régulier : on ajoute une particule au verbe à sa forme de base et on garde l'auxiliaire conjugué au présent. Avec cette leçon, vous débloquerez presque tous les "je ferai, j'irai, je verrai...".
 
 ## La règle en une ligne
 

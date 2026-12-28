@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* is the main meal at midday.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: How do you say "mid-morning snack" (the 11 a.m. break)?
+  prompt: How do you say "mid-morning snack"?
   options:
   - gosaria
   - hamaiketakoa

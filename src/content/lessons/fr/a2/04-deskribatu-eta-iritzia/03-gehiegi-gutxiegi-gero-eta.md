@@ -36,6 +36,7 @@ exercises:
   prompt: Cette chemise est trop grande = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Suffixe -egi sur l''adjectif + -a final : *handi → handiegia* = trop grand.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ Plus quelques modificateurs utiles pour nuancer (*pixka bat, askoz, dezente*).
 
 ## Le suffixe -**egi** — « trop »
 
-Pour dire que quelque chose est **excessif**, on ajoute **-egi** à l'adjectif (puis le **-a** final s'il accompagne un nom défini) :
+Pour dire que quelque chose est **excessif**, on ajoute **-egi** à l'adjectif (*handiegi da* = *handiegia da*; *beroegi dago*) :
 
 | Adjectif | Excessif |
 |---|---|

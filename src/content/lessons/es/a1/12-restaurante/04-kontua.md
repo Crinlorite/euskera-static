@@ -45,7 +45,7 @@ exercises:
       - { eu: kanbioa, es: cambio (vuelta) }
       - { eu: 'Ez daukat kanbiorik', es: No tengo cambio }
       - { eu: 'Tori!', es: '¡Toma!' }
-      - { eu: 'Eskerrik asko, oso ondo zegoen', es: 'Muchas gracias, estaba muy bueno' }
+      - { eu: 'Eskerrik asko, oso goxo zegoen', es: 'Muchas gracias, estaba muy bueno' }
 ---
 
 El cierre de la comida tiene su pequeño guion: pedir la cuenta, pagar y despedirse.
@@ -89,7 +89,7 @@ En Euskal Herria **la propina no es obligatoria**. Lo habitual:
 
 ## Despedirse
 
-- **Eskerrik asko, oso ondo zegoen!** — ¡Muchas gracias, estaba muy bueno!
+- **Eskerrik asko, oso goxo zegoen!** — ¡Muchas gracias, estaba muy bueno!
 - **Zuri! Agur!** — ¡A ti! ¡Adiós!
 - **Hurrengora arte!** — ¡Hasta la próxima!
 
@@ -103,7 +103,7 @@ En Euskal Herria **la propina no es obligatoria**. Lo habitual:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

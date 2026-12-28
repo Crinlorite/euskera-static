@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'O sufixo *-ero* indica "cada / todos os, todas as": *astelehenero* = "todas as segundas-feiras".'
 - id: ex-eg-fc
   type: flashcards

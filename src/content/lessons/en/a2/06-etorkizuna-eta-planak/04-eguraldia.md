@@ -46,6 +46,7 @@ exercises:
   prompt: It will rain tomorrow = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'The forecast uses *egin* in the future tense: euria/elurra **egingo du**. Note: the weather "makes" rain in Basque.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

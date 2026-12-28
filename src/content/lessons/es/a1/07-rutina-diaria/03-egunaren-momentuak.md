@@ -29,7 +29,7 @@ exercises:
   - id: ex-03-em-fb2
     type: fill-in-blank
     prompt: 'Por la noche = ___ (rellena la palabra completa).'
-    answers: [gauean, Gauean, gauez]
+    answers: [gauean, Gauean, gauez, gauaz]
     explanation: '"Gau" = noche; con locativo "-ean": *gauean*.'
   - id: ex-03-em-mp
     type: match-pairs

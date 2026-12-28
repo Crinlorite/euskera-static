@@ -156,7 +156,7 @@ Pa decir "estaba fendo" usas a perifrasis con **ari**:
 | Estaba plevendo | *Euria **ari zuen*** |
 | Qué estabas fendo? | *Zer **ari zinen** egiten?* |
 
-> Igual que en present *ari naiz*, en pasau *ari nintzen*. S'emplega pa sinyalar que l'acción yera **en proceso** en un momento concreto.
+> Igual que en present *ari naiz*, en pasau *ari nintzen*. S'emplega pa sinyalar que l'acción yera **en proceso** en un momento concreto. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcadors que piden imperfecto
 

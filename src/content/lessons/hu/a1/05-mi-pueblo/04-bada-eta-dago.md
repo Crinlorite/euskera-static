@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "A kulcsfontosságú különbség a \"dago\" és a \"badago\" között:"
   options:
-    - "dago = van (valahol); badago = van-e? vagy Igen, van"
+    - "dago = van (valahol); badago = van, létezik, vagy „igen, van”"
     - "nincs különbség"
     - "a dago jelen idő, a badago múlt idő"
     - "a badago csak többes szám"

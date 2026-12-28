@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen*은 "나"에 대한 *izan/egon*의 과거형입니다: "나는 ~였다 / ~에 있었다".'
+  explanation: '*Nintzen*은 "나"에 대한 *izan*의 과거형입니다: "나는 ~였다 / ~에 있었다".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen"의 의미는…'

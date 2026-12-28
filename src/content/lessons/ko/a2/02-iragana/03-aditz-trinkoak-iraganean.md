@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi는 산에서 거닐고 있었다 = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = *ibili*의 *hura*(그/그녀)에 대한 통합 동사 과거형입니다.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ exercises:
 | *eduki* (가지다) | daukat | **neukan** | **zeukan** |
 | *jakin* (알다) | dakit | **nekien** | **zekien** |
 
-> 공통점: **n-**(나) 또는 **z-**(3인칭, 격식 있는 2인칭 단수 또는 복수)로 시작하고, 과거의 표시인 **-n**으로 끝납니다. 거의 항상 **-en**(*nentorren, nengoen, nekien*)이고, 어간이 *-a*로 끝나면 **-an**(*nindoan, neukan*)입니다. 이것이 통합 동사 과거형의 일반적인 패턴입니다.
+> 공통점: **n-**(나) 또는 **z-**(3인칭, 2인칭 단수 또는 복수)로 시작하고, 과거의 표시인 **-n**으로 끝납니다. 거의 항상 **-en**(*nentorren, nengoen, nekien*)이고, 어간이 *-a*로 끝나면 **-an**(*nindoan, neukan*)입니다. 이것이 통합 동사 과거형의 일반적인 패턴입니다.
 
 ## *Joan* (가다)
 

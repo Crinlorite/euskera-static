@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* е миналото време на *izan/egon* за "аз": "бях".'
+  explanation: '*Nintzen* е миналото време на *izan* за "аз": "бях".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" означава…'

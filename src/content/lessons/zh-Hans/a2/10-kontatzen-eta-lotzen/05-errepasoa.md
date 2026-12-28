@@ -61,6 +61,7 @@ exercises:
   prompt: 复习 · “我们来庆祝你的生日” = *zure urtebetetzea* ___ *etorri gara*。
   answers:
   - ospatzera
+  - ospatzeko
   explanation: '移动动词 (*etorri*) + 目的 = *-tzera*: *ospatzera etorri gara*。昨天的课程，为派对服务。'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: '将来：我会去'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: '旅行：往返'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: '办事：预约'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: '休闲：我喜欢……'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: '连接句子：当……时，为了……，是否……'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'B1 级！'
 ---
 
 A2的最后一课。 **没有新语法** — 但有更好的东西：一个证明，证明你学到的一切可以融会贯通。考试形式：阅读，倾听你内心的巴斯克语声音，然后回答。 *Ea zer moduz!*

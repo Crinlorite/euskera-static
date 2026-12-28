@@ -43,6 +43,7 @@ exercises:
   - astelehenero
   - Astelehenero
   - astelehen guztietan
+  - astelehenetan
   explanation: 'Sufixul *-ero* indică "fiecare / în fiecare": *astelehenero* = "în fiecare luni".'
 - id: ex-eg-fc
   type: flashcards

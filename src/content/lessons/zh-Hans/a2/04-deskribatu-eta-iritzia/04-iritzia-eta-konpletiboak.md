@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: 依我之见
   - eu: badakit
-    es: 我知道
+    es: '我知道'
   - eu: ados nago
     es: 我同意
   - eu: ez nago ados
@@ -95,7 +95,7 @@ exercises:
 | 在我看来… | *Iruditzen zait...* |
 | 依我之见 | *Nire ustez* |
 | 对我来说 | *Niretzat* |
-| 我知道… | *Badakit...* |
+| 我知道… | *Badakit … -(e)la* |
 | 我同意 | *Ados nago* |
 | 我不同意 | *Ez nago ados* |
 | 你说得对 | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ exercises:
 
 ## 其他表达观点的结构
 
-这些结构组合了形容词 + *da* + 带-ela / -tzea的句子：
+这些结构组合了*argi dago / egia da / garrantzitsua da…* + 带-ela / -tzea的句子：
 
 | 中文 | 巴斯克语 |
 |---|---|

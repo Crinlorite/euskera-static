@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* é a refeição principal do meio-dia.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Como se diz "o lanche da manhã" (a pausa das 11h)?
+  prompt: Como se diz "o lanche da manhã"?
   options:
   - gosaria
   - hamaiketakoa

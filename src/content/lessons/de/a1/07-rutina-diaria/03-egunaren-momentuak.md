@@ -46,6 +46,7 @@ exercises:
   - gauean
   - Gauean
   - gauez
+  - gauaz
   explanation: '"Gau" = Nacht; mit dem Lokativ "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

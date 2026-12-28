@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "com meu/minha parceiro/a" }
     - { eu: "senarrarekin", es: "com meu marido" }
     - { eu: "emaztearekin", es: "com minha esposa" }
-    - { eu: "anaiarekin / arrebarekin", es: "com meu irmão / minha irmã" }
+    - { eu: "anaiarekin / arrebarekin", es: "com meu irmão / minha irmã (dito por um homem)" }
     - { eu: "pisukidea", es: "colega de apartamento" }
     - { eu: "txakurrarekin", es: "com o cachorro" }
     - { eu: "katuarekin", es: "com o gato" }

@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futuro próximo (-ko / -go)
+title: Futuro (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: traereino
 ---
 
-O **futuro próximo** en éuscaro é moi regular: engades unha partícula ao verbo na súa forma base e mantés o auxiliar conxugado en presente. Con esta lección dominarás case calquera "farei, irei, verei...".
+O **futuro** en éuscaro é moi regular: engades unha partícula ao verbo na súa forma base e mantés o auxiliar conxugado en presente. Con esta lección dominarás case calquera "farei, irei, verei...".
 
 ## A regra nunha liña
 

@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* mooy pase bu *izan/egon* ngir "man": "nekkoon naa".'
+  explanation: '*Nintzen* mooy pase bu *izan* ngir "man": "nekkoon naa".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" maanaam mooy…'

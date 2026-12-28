@@ -76,7 +76,7 @@ Saber pedir cantidades concretas es la diferencia entre "una manzana" y "un kilo
 Es importante el orden:
 
 - *Bi kilo sagar* — dos kilos de manzanas (CORRECTO)
-- ~~Sagar bi kilo~~ — no se dice así
+- ~~Sagar bi kilo~~ — no es el orden normal
 
 ## Cantidades aproximadas
 

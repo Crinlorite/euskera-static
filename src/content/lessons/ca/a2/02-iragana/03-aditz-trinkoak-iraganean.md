@@ -35,6 +35,7 @@ exercises:
   prompt: La Garazi caminava (passejava) per la muntanya = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = passat sintètic d''*ibili* per a *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ Per als sis verbs sintètics clau, així queda el passat en 1a i 3a persona:
 | *eduki* (tenir) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> El que tenen en comú: comencen per **n-** (jo) o **z-** (3a persona, tu formal o vosaltres) i acaben en **-n**, la marca de passat: gairebé sempre **-en** (*nentorren, nengoen, nekien*) i **-an** quan l'arrel acaba en *-a* (*nindoan, neukan*). És el patró general del passat sintètic.
+> El que tenen en comú: comencen per **n-** (jo) o **z-** (3a persona, tu o vosaltres) i acaben en **-n**, la marca de passat: gairebé sempre **-en** (*nentorren, nengoen, nekien*) i **-an** quan l'arrel acaba en *-a* (*nindoan, neukan*). És el patró general del passat sintètic.
 
 ## *Joan* (anar)
 

@@ -157,7 +157,7 @@ Para dizer "estava fazendo" você usa a perífrase com **ari**:
 | Estava chovendo | *Euria **ari zuen*** |
 | O que você estava fazendo? | *Zer **ari zinen** egiten?* |
 
-> Igual que no presente *ari naiz*, no passado *ari nintzen*. Serve para indicar que a ação estava **em andamento** em um momento específico.
+> Igual que no presente *ari naiz*, no passado *ari nintzen*. Serve para indicar que a ação estava **em andamento** em um momento específico. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcadores que pedem imperfeito
 

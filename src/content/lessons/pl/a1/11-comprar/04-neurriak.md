@@ -103,7 +103,7 @@ Umiejętność proszenia o konkretne ilości to różnica między "jednym jabłk
 Kolejność jest istotna:
 
 - *Bi kilo sagar* — dwa kilogramy jabłek (POPRAWNIE)
-- ~~Sagar bi kilo~~ — tak się nie mówi
+- ~~Sagar bi kilo~~ — to nie jest zwykły szyk
 
 ## Ilości przybliżone
 

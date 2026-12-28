@@ -162,7 +162,7 @@ curriculum:
 - id: weekly-planning
   title: '주간 계획: 일정, 약속 (Bilera dut, X-rekin geratu)'
 - id: future-koGo
-  title: '가까운 미래: 접미사 -ko/-go + 조동사 (joango naiz, ikusiko dut)'
+  title: '미래: 접미사 -ko/-go + 조동사 (joango naiz, ikusiko dut)'
 - id: time-when
   title: 시간 표현 (bihar, etzi, datorren astean, asteburuan, datorren urtean)
 - id: time-detail

@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: فرأيي
   - eu: badakit
-    es: عارف بلي
+    es: 'عارف'
   - eu: ados nago
     es: متافق
   - eu: ez nago ados
@@ -95,7 +95,7 @@ exercises:
 | كيبان ليا بلي… | *Iruditzen zait...* |
 | فرأيي | *Nire ustez* |
 | بالنسبة ليا | *Niretzat* |
-| عارف بلي… | *Badakit...* |
+| عارف بلي… | *Badakit … -(e)la* |
 | متافق | *Ados nago* |
 | ما متافقش | *Ez nago ados* |
 | عندك الحق | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ exercises:
 
 ## تراكيب أخرى ديال الرأي
 
-هاد التراكيب كتجمع صفة + *da* + جملة ب -ela / -tzea:
+هاد التراكيب كتجمع *argi dago / egia da / garrantzitsua da…* + جملة ب -ela / -tzea:
 
 | الدارجة | الباسكية |
 |---|---|

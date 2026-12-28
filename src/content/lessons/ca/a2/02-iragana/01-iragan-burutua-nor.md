@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* és el passat d''*izan/egon* per a "jo": "jo era / jo estava".'
+  explanation: '*Nintzen* és el passat d''*izan* per a "jo": "jo era / jo estava".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" vol dir…'

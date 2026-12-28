@@ -46,6 +46,7 @@ exercises:
   - gauean
   - Gauean
   - gauez
+  - gauaz
   explanation: '"Gau" = éjszaka; az "-ean" helyhatározóval: *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

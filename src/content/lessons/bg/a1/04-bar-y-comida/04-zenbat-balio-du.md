@@ -111,7 +111,7 @@ exercises:
 | *Zenbat balio du?* | Колко струва? |
 | *Zenbat da?* | Колко е? |
 | *Zenbat dira denera?* | Колко е общо? |
-| *Pagatu daiteke?* | Може ли да платя? (искане на сметката) |
+| *Pagatu daiteke?* | Може ли да платя? |
 
 > **Zenbat** е "колко" — вече го видя в *Zenbat urte dituzu?* ("На колко години си?"). **Balio** = "струва".
 

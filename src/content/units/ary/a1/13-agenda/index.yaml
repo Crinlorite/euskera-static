@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: الأجندة ديال السيمانة
 order: 13
-description: تخطط للسيمانة، تهضر على المواعيد والالتزامات، وتستعمل المستقبل القريب.
+description: تخطط للسيمانة، تهضر على المواعيد والالتزامات، وتستعمل المستقبل.
 estimatedMinutes: 55
 covers:
 - days-of-week

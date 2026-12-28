@@ -103,7 +103,7 @@ exercises:
 順番が重要です：
 
 - *Bi kilo sagar* — りんご2キロ（正しい）
-- ~~Sagar bi kilo~~ — このようには言いません
+- ~~Sagar bi kilo~~ — 普通の語順ではありません
 
 ## おおよその数量
 

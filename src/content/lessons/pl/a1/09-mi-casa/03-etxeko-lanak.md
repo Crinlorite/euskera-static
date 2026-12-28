@@ -107,7 +107,7 @@ W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lan
 
 ## Od formy słownikowej do teraźniejszości
 
-Gdy czynność powtarza się regularnie (codziennie, co tydzień…), czasownik zmienia formę na `-tzen` lub `-ten` (tę z rozdziału 7) + czasownik posiłkowy **dut/duzu/du…** (który już znasz z *ukan*):
+Gdy czynność powtarza się regularnie (codziennie, co tydzień…), czasownik zmienia formę na `-tzen` lub `-ten` (tę z rozdziału 7) + czasownik posiłkowy **dut/ditut, duzu/dituzu, du/ditu…** (który już znasz z *ukan*):
 
 | Osoba | Przykład | Polski |
 |---|---|---|

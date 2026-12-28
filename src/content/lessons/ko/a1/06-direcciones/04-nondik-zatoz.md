@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: 가게에서
   - eu: medikutik
-    es: 병원에서
+    es: '병원에서부터'
   - eu: Bilbotik
     es: 빌바오에서
   - eu: Iruñetik

@@ -123,7 +123,7 @@ To tryb potencjalny we właściwym sensie, ze specjalnym czasownikiem posiłkowy
 | Przechodni | imiesłów (bez typowej końcówki) + *dezaket* itd. | *Liburua **irakur dezakezu*** (możesz przeczytać książkę) |
 | Nieprzechodni | imiesłów (bez typowej końcówki) + *naiteke* itd. | *Etor **zaitezke**?* (możesz przyjść?) |
 
-> **Rdzeń czasownika:** w ahalera imiesłów pojawia się w formie „skróconej” (to rdzeń albo *aditzoina*): odpada końcówka *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), a także *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); zakończone na *-n* się nie zmieniają (*jan → jan*, *egin → egin*). Jest to typowa cecha formalna.
+> **Rdzeń czasownika:** w ahalera imiesłów pojawia się w formie „skróconej” (to rdzeń albo *aditzoina*): odpada końcówka *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), a także *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); zakończone na *-n* się nie zmieniają (*jan → jan*, *egin → egin*). Jest to typowa cecha formalna. *Jaiki* zachowuje *-i*: *jaiki → jaiki*.
 
 ## *Ezin* — nie móc
 
@@ -140,7 +140,7 @@ Przeczenie w ahalera ma swoje własne słowo: **ezin**.
 | Nie da się wiedzieć | *Ezin da jakin* |
 | Nie możemy czekać | *Ezin dugu itxaron* |
 
-> *Ezin* stoi przed czasownikiem posiłkowym (jak *ez*), a czasownik zostaje za nim: *ezin naiz joan*. Czasownik posiłkowy jest taki jak przy czasowniku głównym: *naiz* przy *joan, etorri*; *dut* przy *egin, ikusi*. Jest to bardzo produktywna forma.
+> *Ezin* stoi przed czasownikiem posiłkowym (jak *ez*), a czasownik zostaje za nim: *ezin naiz joan* (= *ezin joan naiz*). Czasownik posiłkowy jest taki jak przy czasowniku głównym: *naiz* przy *joan, etorri*; *dut* przy *egin, ikusi*. Jest to bardzo produktywna forma.
 
 ## W czasie przeszłym: *nezakeen / nintekeen / ezin nuen*
 

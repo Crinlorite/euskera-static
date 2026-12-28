@@ -161,4 +161,4 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sí, muito amán. Cinco minutos a piet.
 
-> **Truco:** muitas indicacions siguen un patrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + puesto con sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Si memorizas o patrón, puez encadenar instruccions largas combinando piezas.
+> **Truco:** muitas indicacions siguen un patrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + puesto con sufixo (*ezkerrera*, *semaforora*) u, con *zeharkatu*, l'obchecto sin sufixo (*zebra-bidea*). Si memorizas o patrón, puez encadenar instruccions largas combinando piezas.

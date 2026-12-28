@@ -161,4 +161,4 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Òc, fòrça apròp. Cinc minuts a pè.
 
-> **Conselh:** fòrça indicacions seguissen un patron fixe: imperatiu (*jo*, *segi*, *zeharkatu*) + lòc damb sufix (*ezkerrera*, *semaforora*, *zebra-bidea*). Se memorizes eth patron, pòdes encadenar instruccions longues en tot combinar pèces.
+> **Conselh:** fòrça indicacions seguissen un patron fixe: imperatiu (*jo*, *segi*, *zeharkatu*) + lòc damb sufix (*ezkerrera*, *semaforora*) o, damb *zeharkatu*, er objècte sense sufix (*zebra-bidea*). Se memorizes eth patron, pòdes encadenar instruccions longues en tot combinar pèces.

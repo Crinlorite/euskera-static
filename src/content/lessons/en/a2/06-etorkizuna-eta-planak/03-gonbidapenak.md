@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (or *gelditu*) = to meet up. In the future tense: shall we meet at six? Both forms are valid.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

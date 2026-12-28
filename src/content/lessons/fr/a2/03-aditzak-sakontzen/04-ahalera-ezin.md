@@ -123,7 +123,7 @@ C'est le mode potentiel proprement dit, avec un auxiliaire spécial. Il a deux s
 | Transitif | participe (sans la terminaison finale typique) + *dezaket* etc. | *Liburua **irakur dezakezu*** (tu peux lire le livre) |
 | Intransitif | participe (sans la terminaison finale typique) + *naiteke* etc. | *Etor **zaitezke**?* (peux-tu venir ?) |
 
-> **La racine du verbe :** dans l'*ahalera*, le participe apparaît « raccourci » (c'est la racine ou *aditzoina*) : la terminaison *-i* tombe (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) et aussi *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*) ; ceux qui se terminent en *-n* ne changent pas (*jan → jan*, *egin → egin*). C'est une marque formelle typique.
+> **La racine du verbe :** dans l'*ahalera*, le participe apparaît « raccourci » (c'est la racine ou *aditzoina*) : la terminaison *-i* tombe (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) et aussi *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*) ; ceux qui se terminent en *-n* ne changent pas (*jan → jan*, *egin → egin*). C'est une marque formelle typique. *Jaiki* garde son *-i* : *jaiki → jaiki*.
 
 ## *Ezin* — ne pas pouvoir
 
@@ -140,7 +140,7 @@ La négation de l'*ahalera* a son propre mot : **ezin**.
 | On ne peut pas savoir | *Ezin da jakin* |
 | Nous ne pouvons pas attendre | *Ezin dugu itxaron* |
 
-> *Ezin* se place devant l'auxiliaire (comme *ez*), et le verbe reste derrière : *ezin naiz joan*. L'auxiliaire est celui du verbe principal : *naiz* avec *joan, etorri* ; *dut* avec *egin, ikusi*. Il est très productif.
+> *Ezin* se place devant l'auxiliaire (comme *ez*), et le verbe reste derrière : *ezin naiz joan* (= *ezin joan naiz*). L'auxiliaire est celui du verbe principal : *naiz* avec *joan, etorri* ; *dut* avec *egin, ikusi*. Il est très productif.
 
 ## Au passé : *nezakeen / nintekeen / ezin nuen*
 

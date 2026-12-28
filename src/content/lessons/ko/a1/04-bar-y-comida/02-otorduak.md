@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria*는 정오에 먹는 주된 식사입니다.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: '"오전 간식"(11시 휴식 시간)은 어떻게 말하나요?'
+  prompt: '"오전 간식"은 어떻게 말하나요?'
   options:
   - gosaria
   - hamaiketakoa

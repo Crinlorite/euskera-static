@@ -156,7 +156,7 @@ Az "éppen csináltam" kifejezéséhez az **ari** szerkezetet használod:
 | Esett az eső | *Euria **ari zuen*** |
 | Mit csináltál éppen? | *Zer **ari zinen** egiten?* |
 
-> Ahogy jelen időben *ari naiz*, múlt időben *ari nintzen*. Azt jelzi, hogy a cselekvés egy adott pillanatban **folyamatban** volt.
+> Ahogy jelen időben *ari naiz*, múlt időben *ari nintzen*. Azt jelzi, hogy a cselekvés egy adott pillanatban **folyamatban** volt. (*Euria ari du* → *euria ari zuen*.)
 
 ## Időhatározók, amelyek folyamatos múltat kívánnak
 

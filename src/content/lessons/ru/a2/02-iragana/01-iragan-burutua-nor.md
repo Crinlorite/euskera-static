@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* — это прошедшее время от *izan/egon* для «я»: «я был(а) / являлся(лась) / находился(лась)».'
+  explanation: '*Nintzen* — это прошедшее время от *izan* для «я»: «я был(а) / являлся(лась) / находился(лась)».'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" означает…'

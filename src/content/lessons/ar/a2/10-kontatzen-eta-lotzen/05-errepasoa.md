@@ -61,6 +61,7 @@ exercises:
   prompt: مراجعة · لقد أتينا للاحتفال بعيد ميلادك = *zure urtebetetzea* ___ *etorri gara*.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'حركة (etorri) + غاية = -tzera: ospatzera etorri gara. درس الأمس في خدمة الاحتفال.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'المستقبل: سأذهب'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'السفر: ذهاب وإياب'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'المعاملات: حجز موعد'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'وقت الفراغ: يعجبني…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'ربط الجمل: عندما…، لكي…، إن كان…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'المستوى B1!'
 ---
 
 الدرس الأخير من المستوى A2. **لا توجد قواعد جديدة** — بل هناك ما هو أفضل: الدليل على أن كل ما تعلمته يعمل معًا. صيغة الامتحان: اقرأ، استمع لصوتك الداخلي باللغة الباسكية وأجب. *Ea zer moduz!*

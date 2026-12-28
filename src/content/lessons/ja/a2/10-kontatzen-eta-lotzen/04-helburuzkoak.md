@@ -51,7 +51,7 @@ exercises:
   prompt: パンを買いに行きます = ogia ___ noa。
   answers:
   - erostera
-  explanation: Noa（行く、移動）+ eros(i) + **-tzera** → erostera。買いに。
+  explanation: Noa（行く、移動）+ eros(i) + **-tera** → erostera。買いに。
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

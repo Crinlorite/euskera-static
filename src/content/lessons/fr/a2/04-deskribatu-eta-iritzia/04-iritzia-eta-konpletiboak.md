@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: à mon avis
   - eu: badakit
-    es: je sais que
+    es: 'je (le) sais'
   - eu: ados nago
     es: je suis d'accord
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Pour le niveau A2, exprimer son opinion est l'une des **compétences clés**. Ce
 | Il me semble que… | *Iruditzen zait...* |
 | À mon avis | *Nire ustez* |
 | Pour moi | *Niretzat* |
-| Je sais que… | *Badakit...* |
+| Je sais que… | *Badakit … -(e)la* |
 | Je suis d'accord | *Ados nago* |
 | Je ne suis pas d'accord | *Ez nago ados* |
 | Tu as raison | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Quand tu dis « **je ne crois pas que** + verbe », le suffixe du subordonné de
 
 ## Autres structures d'opinion
 
-Ces structures combinent adjectif + *da* + phrase avec -ela / -tzea :
+Ces structures combinent *argi dago / egia da / garrantzitsua da…* + phrase avec -ela / -tzea :
 
 | Français | Basque |
 |---|---|

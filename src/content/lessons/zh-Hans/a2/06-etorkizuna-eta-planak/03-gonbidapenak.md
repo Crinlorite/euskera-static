@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (或 *gelditu*) = 见面。用将来时：我们六点见吗？两种形式都可以。'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

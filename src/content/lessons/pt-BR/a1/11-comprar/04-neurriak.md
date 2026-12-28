@@ -103,7 +103,7 @@ Saber pedir quantidades concretas é a diferença entre "uma maçã" e "um quilo
 A ordem é importante:
 
 - *Bi kilo sagar* — dois quilos de maçãs (CORRETO)
-- ~~Sagar bi kilo~~ — não se diz assim
+- ~~Sagar bi kilo~~ — não é a ordem normal
 
 ## Quantidades aproximadas
 

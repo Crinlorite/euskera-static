@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* è il passato di *izan/egon* per "io": "io ero / io stavo".'
+  explanation: '*Nintzen* è il passato di *izan* per "io": "io ero / io stavo".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" significa…'

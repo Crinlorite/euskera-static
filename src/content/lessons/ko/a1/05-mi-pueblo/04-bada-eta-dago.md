@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "\"dago\"와 \"badago\"의 핵심적인 차이점:"
   options:
-    - "dago = 있다; badago = 있나요? 또는 네, 있습니다"
+    - "dago = ~에 있다; badago = ~이/가 있다, 또는 '네, 있습니다'"
     - "차이가 없다"
     - "dago는 현재, badago는 과거"
     - "badago는 복수형으로만 쓰인다"

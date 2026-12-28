@@ -46,6 +46,7 @@ exercises:
   - gauean
   - Gauean
   - gauez
+  - gauaz
   explanation: '"Gau" = nit; amb el locatiu "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futuru próximu (-ko / -go)
+title: Futuru (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: traerélo
 ---
 
-El **futuru próximu** n'eusquera ye perregular: añades una partícula al verbu na so forma base y mantienes l'auxiliar conxugáu en presente. Con esta lleición desbloquies casi cualquier "faré, diré, veré...".
+El **futuru** n'eusquera ye perregular: añades una partícula al verbu na so forma base y mantienes l'auxiliar conxugáu en presente. Con esta lleición desbloquies casi cualquier "faré, diré, veré...".
 
 ## La regla nuna llinia
 

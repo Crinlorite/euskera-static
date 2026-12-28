@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: Era agenda setmanèra
 order: 13
-description: Planificar era setmana, parlar de cites e compromisi, e emplegar eth futur pròche.
+description: Planificar era setmana, parlar de cites e compromisi, e emplegar eth futur.
 estimatedMinutes: 55
 covers:
 - days-of-week

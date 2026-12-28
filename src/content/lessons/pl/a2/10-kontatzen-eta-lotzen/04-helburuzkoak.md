@@ -51,7 +51,7 @@ exercises:
   prompt: Idę kupić chleb = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (idę, ruch) + eros(i) + **-tzera** → erostera. Żeby kupić.
+  explanation: Noa (idę, ruch) + eros(i) + **-tera** → erostera. Żeby kupić.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

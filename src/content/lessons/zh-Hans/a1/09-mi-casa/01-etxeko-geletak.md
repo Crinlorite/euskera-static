@@ -47,7 +47,7 @@ exercises:
   explanation: “Egongela”由“egon”（待着）+“gela”（房间）组成——也就是人待着的房间，即客厅。
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 我们在 ___ 里睡觉（中文意思是：卧室）。
+  prompt: '“卧室”用巴斯克语说 = ___。'
   answers:
   - logela
   explanation: “Logela” = “lo”（睡眠）+“gela”（房间）。

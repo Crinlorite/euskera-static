@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: meiner Meinung nach
   - eu: badakit
-    es: ich weiß, dass
+    es: 'ich weiß (es)'
   - eu: ados nago
     es: ich bin einverstanden
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Für A2 ist es eine der **Schlüsselkompetenzen**, die eigene Meinung auszudrüc
 | Mir scheint, dass… | *Iruditzen zait...* |
 | Meiner Meinung nach | *Nire ustez* |
 | Für mich | *Niretzat* |
-| Ich weiß, dass… | *Badakit...* |
+| Ich weiß, dass… | *Badakit … -(e)la* |
 | Ich bin einverstanden | *Ados nago* |
 | Ich bin nicht einverstanden | *Ez nago ados* |
 | Du hast recht | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Wenn du "**ich glaube nicht, dass** + Verb" sagst, ändert sich das Suffix des u
 
 ## Andere Strukturen zur Meinungsäußerung
 
-Diese Strukturen kombinieren Adjektiv + *da* + Satz mit -ela / -tzea:
+Diese Strukturen kombinieren *argi dago / egia da / garrantzitsua da…* + Satz mit -ela / -tzea:
 
 | Deutsch | Baskisch |
 |---|---|

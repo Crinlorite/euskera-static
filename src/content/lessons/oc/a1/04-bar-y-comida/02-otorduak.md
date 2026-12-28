@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* ei eth dinar principau de miegdia.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Com se ditz "er esmorzar de mieg maitin" (era pausa des 11)?
+  prompt: Com se ditz "er esmorzar de mieg maitin"?
   options:
   - gosaria
   - hamaiketakoa

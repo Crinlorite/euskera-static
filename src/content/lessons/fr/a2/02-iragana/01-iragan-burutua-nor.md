@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* est le passé de *izan/egon* pour « je » : « j''étais / je fus ».'
+  explanation: '*Nintzen* est le passé de *izan* pour « je » : « j''étais / je fus ».'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" signifie…'

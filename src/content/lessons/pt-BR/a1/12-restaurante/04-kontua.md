@@ -66,7 +66,7 @@ exercises:
     es: Não tenho troco
   - eu: Tori!
     es: Aqui está!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Muito obrigado, estava muito bom
 ---
 
@@ -111,7 +111,7 @@ Em Euskal Herria **a gorjeta não é obrigatória**. O habitual:
 
 ## Despedir-se
 
-- **Eskerrik asko, oso ondo zegoen!** — Muito obrigado, estava muito bom!
+- **Eskerrik asko, oso goxo zegoen!** — Muito obrigado, estava muito bom!
 - **Zuri! Agur!** — A você! Tchau!
 - **Hurrengora arte!** — Até a próxima!
 
@@ -125,7 +125,7 @@ Em Euskal Herria **a gorjeta não é obrigatória**. O habitual:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

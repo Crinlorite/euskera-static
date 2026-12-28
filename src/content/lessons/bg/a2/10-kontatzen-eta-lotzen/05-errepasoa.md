@@ -61,6 +61,7 @@ exercises:
   prompt: ПРЕГОВОР · Дойдохме да отпразнуваме рождения ти ден = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Движение (etorri) + цел = -tzera: ospatzera etorri gara. Вчерашният урок в услуга на празника.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'бъдещето: ще отида'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'пътуване: отиване и връщане'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'задачи: записване на час'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'свободно време: харесва ми…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'свързване на изречения: когато…, за да…, дали…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'ниво B1!'
 ---
 
 Последният урок на A2. **Няма нова граматика** — има нещо по-добро: доказателството, че всичко научено работи ЗАЕДНО. Изпитен формат: чети, слушай вътрешния си глас на баски и отговаряй. *Ea zer moduz!*

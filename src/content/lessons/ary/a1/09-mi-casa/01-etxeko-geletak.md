@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" مركبة من "egon" (يكون / يقعد) + "gela" (بيت) — البيت اللي كنقعدو فيه، الصالون.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'كنعسو ف ___ (بالدارجة: بيت النعاس).'
+  prompt: '"بيت النعاس" بالباسكية = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (النعاس) + "gela" (بيت).'

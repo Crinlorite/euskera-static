@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* este masa principală de la prânz.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Cum se spune "gustarea de la miezul dimineții" (pauza de la ora 11)?
+  prompt: Cum se spune "gustarea de la miezul dimineții"?
   options:
   - gosaria
   - hamaiketakoa

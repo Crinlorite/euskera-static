@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: na minha opinião
   - eu: badakit
-    es: sei que
+    es: '(eu) sei'
   - eu: ados nago
     es: estou de acordo
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Para o nível A2, expressar opinião é uma das **competências-chave**. Esta li
 | Me parece que… | *Iruditzen zait...* |
 | Na minha opinião | *Nire ustez* |
 | Para mim | *Niretzat* |
-| Sei que… | *Badakit...* |
+| Sei que… | *Badakit … -(e)la* |
 | Estou de acordo | *Ados nago* |
 | Não estou de acordo | *Ez nago ados* |
 | Você tem razão | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Quando você diz "**não acho que** + verbo", o sufixo do verbo subordinado muda
 
 ## Outras estruturas de opinião
 
-Estas estruturas combinam adjetivo + *da* + frase com -ela / -tzea:
+Estas estruturas combinam *argi dago / egia da / garrantzitsua da…* + frase com -ela / -tzea:
 
 | Português | Basco |
 |---|---|

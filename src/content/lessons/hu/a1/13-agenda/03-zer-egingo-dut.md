@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Közeli jövő (-ko / -go)
+title: Jövő idő (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: elhozom
 ---
 
-A baszk **közeli jövő** nagyon szabályos: az ige alapalakjához egy partikulát teszel, a segédigét pedig jelen időben ragozod. Ezzel a leckével szinte bármilyen "csinálni fogok, menni fogok, látni fogok…" kifejezés a tiéd.
+A baszk **jövő idő** nagyon szabályos: az ige alapalakjához egy partikulát teszel, a segédigét pedig jelen időben ragozod. Ezzel a leckével szinte bármilyen "csinálni fogok, menni fogok, látni fogok…" kifejezés a tiéd.
 
 ## A szabály egy sorban
 

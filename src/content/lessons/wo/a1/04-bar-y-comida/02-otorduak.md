@@ -22,7 +22,7 @@ exercises:
   explanation: '*bazkaria* mooy añ bu mag ci njolloor.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Naka ñu waxe "añu digg-suba" (taxawaay bu 11)?
+  prompt: Naka ñu waxe "añu digg-suba"?
   options:
   - gosaria
   - hamaiketakoa

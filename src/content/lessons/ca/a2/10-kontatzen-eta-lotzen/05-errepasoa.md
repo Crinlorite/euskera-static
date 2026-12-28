@@ -61,6 +61,7 @@ exercises:
   prompt: REPÀS · Hem vingut a celebrar el teu aniversari = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Moviment (etorri) + finalitat = -tzera: ospatzera etorri gara. La lliçó d''ahir, al servei de la festa.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'el futur: aniré'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'viatjar: anada i tornada'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'gestions: demanar cita'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'temps lliure: m''agrada…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'unir frases: quan…, per a…, si…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'el nivell B1!'
 ---
 
 Última lliçó de l'A2. **No hi ha gramàtica nova** — hi ha una cosa millor: la prova que tot el que has après funciona JUNT. Format examen: llegeix, escolta la teva veu interior en basc i respon. *Ea zer moduz!*

@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: لا أعرف ما إذا كان/سيأتي
+  - eu: ez dakit egia den
+    es: 'لا أعرف إن كان ذلك صحيحًا'
   - eu: ea etorriko den
     es: لنرى ما إذا كان سيأتي
   - eu: galdetu

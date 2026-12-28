@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" componse de "egon" (estar) + "gela" (sala) — a sala onde se está, o salón.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Durmimos na ___ (en galego: dormitorio).'
+  prompt: '"O dormitorio" en éuscaro = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (sono) + "gela" (sala).'

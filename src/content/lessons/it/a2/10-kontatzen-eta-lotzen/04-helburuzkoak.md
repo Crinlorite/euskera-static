@@ -51,7 +51,7 @@ exercises:
   prompt: Vado a comprare il pane = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (vado, movimento) + eros(i) + **-tzera** → erostera. A comprare.
+  explanation: Noa (vado, movimento) + eros(i) + **-tera** → erostera. A comprare.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

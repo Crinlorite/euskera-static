@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi caminèue (se passetjaue) pera montanha = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = passat sintetic de *ibili* entà *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ Entàs sies vèrbs sintetics clau, atau demore eth passat en 1a e 3au persona:
 | *eduki* (auer) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Çò qu'an en comun: comencen per **n-** (jo) o **z-** (3au persona, tu formau o vosati) e acaben en **-n**, era marca de passat: quasi tostemp **-en** (*nentorren, nengoen, nekien*) e **-an** quan era arraïtz acabe en *-a* (*nindoan, neukan*). Ei eth patron generau deth passat sintetic.
+> Çò qu'an en comun: comencen per **n-** (jo) o **z-** (3au persona, tu o vosati) e acaben en **-n**, era marca de passat: quasi tostemp **-en** (*nentorren, nengoen, nekien*) e **-an** quan era arraïtz acabe en *-a* (*nindoan, neukan*). Ei eth patron generau deth passat sintetic.
 
 ## *Joan* (anar)
 

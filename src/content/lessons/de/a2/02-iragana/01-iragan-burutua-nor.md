@@ -20,7 +20,7 @@ exercises:
   - nuen
   - nago
   answer: 0
-  explanation: '*Nintzen* ist die Vergangenheit von *izan/egon* für „ich“: „ich war“.'
+  explanation: '*Nintzen* ist die Vergangenheit von *izan* für „ich“: „ich war“.'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" bedeutet …'

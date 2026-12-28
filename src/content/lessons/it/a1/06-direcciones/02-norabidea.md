@@ -161,4 +161,4 @@ In basco, l'imperativo affermativo dei verbi di movimento è molto diretto:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Sì, molto vicino. Cinque minuti a piedi.
 
-> **Consiglio:** molte indicazioni seguono uno schema fisso: imperativo (*jo*, *segi*, *zeharkatu*) + luogo con suffisso (*ezkerrera*, *semaforora*, *zebra-bidea*). Se memorizzi lo schema, puoi concatenare istruzioni lunghe combinando i pezzi.
+> **Consiglio:** molte indicazioni seguono uno schema fisso: imperativo (*jo*, *segi*, *zeharkatu*) + luogo con suffisso (*ezkerrera*, *semaforora*) oppure, con *zeharkatu*, l'oggetto senza suffisso (*zebra-bidea*). Se memorizzi lo schema, puoi concatenare istruzioni lunghe combinando i pezzi.

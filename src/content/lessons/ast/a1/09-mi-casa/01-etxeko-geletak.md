@@ -47,7 +47,7 @@ exercises:
   explanation: '"Egongela" componse de "egon" (tar) + "gela" (sala) — la sala onde se ta, el salón.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Dormimos na ___ (n''asturianu: dormitoriu).'
+  prompt: '"El dormitoriu" n''eusquera = ___.'
   answers:
   - logela
   explanation: '"Logela" = "lo" (suañu) + "gela" (sala).'

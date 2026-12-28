@@ -156,7 +156,7 @@ Pentru a spune „făceam” (ca acțiune în desfășurare), folosești perifra
 | Ploua | *Euria **ari zuen*** |
 | Ce făceai? | *Zer **ari zinen** egiten?* |
 
-> La fel ca la prezent *ari naiz*, la trecut *ari nintzen*. Se folosește pentru a semnala că acțiunea era **în desfășurare** într-un moment concret.
+> La fel ca la prezent *ari naiz*, la trecut *ari nintzen*. Se folosește pentru a semnala că acțiunea era **în desfășurare** într-un moment concret. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcatori care cer imperfectul
 

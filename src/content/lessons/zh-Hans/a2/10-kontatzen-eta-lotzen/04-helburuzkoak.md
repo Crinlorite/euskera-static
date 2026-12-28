@@ -51,7 +51,7 @@ exercises:
   prompt: 我去买面包 = ogia ___ noa。
   answers:
   - erostera
-  explanation: Noa（我去，移动）+ eros(i) + **-tzera** → erostera。去买。
+  explanation: Noa（我去，移动）+ eros(i) + **-tera** → erostera。去买。
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

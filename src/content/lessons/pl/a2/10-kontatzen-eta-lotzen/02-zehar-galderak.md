@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: nie wiem, czy jest/czy przyjdzie
+  - eu: ez dakit egia den
+    es: 'nie wiem, czy to prawda'
   - eu: ea etorriko den
     es: zobaczymy, czy przyjdzie
   - eu: galdetu

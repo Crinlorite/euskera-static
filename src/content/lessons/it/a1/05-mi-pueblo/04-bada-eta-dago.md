@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Differenza chiave tra \"dago\" e \"badago\":"
   options:
-    - "dago = è / si trova; badago = c'è? o Sì, c'è"
+    - "dago = è / si trova; badago = c'è, o «sì, c'è»"
     - "non c'è differenza"
     - "dago è presente, badago è passato"
     - "badago è solo plurale"

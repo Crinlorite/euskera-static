@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: 내 생각에는
   - eu: badakit
-    es: 나는 ~라는 걸 알아
+    es: '(나는) 알아'
   - eu: ados nago
     es: 동의해
   - eu: ez nago ados
@@ -95,7 +95,7 @@ A2 레벨에서 의견을 표현하는 것은 **핵심 역량** 중 하나입니
 | …인 것 같아 | *Iruditzen zait...* |
 | 내 생각에는 | *Nire ustez* |
 | 나에게는 | *Niretzat* |
-| …라는 걸 알아 | *Badakit...* |
+| …라는 걸 알아 | *Badakit … -(e)la* |
 | 동의해 | *Ados nago* |
 | 동의하지 않아 | *Ez nago ados* |
 | 네 말이 맞아 | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ A2 레벨에서 의견을 표현하는 것은 **핵심 역량** 중 하나입니
 
 ## 기타 의견 표현 구조
 
-이 구조들은 형용사 + *da* + -ela / -tzea가 붙은 절을 결합합니다:
+이 구조들은 *argi dago / egia da / garrantzitsua da…* + -ela / -tzea가 붙은 절을 결합합니다:
 
 | 한국어 | 바스크어 |
 |---|---|

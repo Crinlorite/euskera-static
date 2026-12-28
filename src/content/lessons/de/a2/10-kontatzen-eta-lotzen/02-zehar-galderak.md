@@ -56,8 +56,8 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit... den
-    es: ich weiß nicht, ob es ist/ob er/sie kommt
+  - eu: ez dakit egia den
+    es: 'ich weiß nicht, ob es stimmt'
   - eu: ea etorriko den
     es: mal sehen, ob er/sie kommt
   - eu: galdetu

@@ -46,6 +46,7 @@ exercises:
   prompt: Mâine va ploua = bihar euria ___ du.
   answers:
   - egingo
+  - ariko
   explanation: 'Prognoza folosește *egin* la viitor: euria/elurra **egingo du**. Observă: în bască, vremea „face” ploaie.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

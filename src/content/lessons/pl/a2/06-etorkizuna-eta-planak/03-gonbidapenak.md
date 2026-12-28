@@ -46,6 +46,7 @@ exercises:
   answers:
   - geratuko
   - geldituko
+  - elkartuko
   explanation: '*Geratu* (lub *gelditu*) = umawiać się. W czasie przyszłym: umówimy się o szóstej? Obie formy są poprawne.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

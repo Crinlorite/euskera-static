@@ -57,7 +57,7 @@ exercises:
     - { eu: "bikotekidearekin", es: "和我的伴侣一起" }
     - { eu: "senarrarekin", es: "和我的丈夫一起" }
     - { eu: "emaztearekin", es: "和我的妻子一起" }
-    - { eu: "anaiarekin / arrebarekin", es: "和我的兄弟/姐妹一起" }
+    - { eu: "anaiarekin / arrebarekin", es: "和我的兄弟/姐妹一起（男性说）" }
     - { eu: "pisukidea", es: "室友" }
     - { eu: "txakurrarekin", es: "和狗一起" }
     - { eu: "katuarekin", es: "和猫一起" }

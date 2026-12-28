@@ -51,7 +51,7 @@ exercises:
   prompt: Kenyeret megyek venni = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (megyek, mozgás) + eros(i) + **-tzera** → erostera. Venni.
+  explanation: Noa (megyek, mozgás) + eros(i) + **-tera** → erostera. Venni.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

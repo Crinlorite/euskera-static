@@ -107,7 +107,7 @@ Dans cette leçon, tu apprends les verbes de base pour parler des **etxeko lanak
 
 ## De la forme du dictionnaire au présent d'habitude
 
-Quand une action se répète habituellement (tous les jours, chaque semaine…), le verbe passe à la forme en `-tzen` ou `-ten` (celle que tu as vue dans l'unité 7) + l'auxiliaire **dut/duzu/du…** (issu de *ukan*, que tu connais déjà) :
+Quand une action se répète habituellement (tous les jours, chaque semaine…), le verbe passe à la forme en `-tzen` ou `-ten` (celle que tu as vue dans l'unité 7) + l'auxiliaire **dut/ditut, duzu/dituzu, du/ditu…** (issu de *ukan*, que tu connais déjà) :
 
 | Personne | Exemple | Français |
 |---|---|---|

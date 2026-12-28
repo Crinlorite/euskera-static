@@ -61,6 +61,7 @@ exercises:
   prompt: REVISÃO · Viemos para celebrar seu aniversário = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Movimento (etorri) + finalidade = -tzera: ospatzera etorri gara. A lição de ontem, a serviço da festa.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'o futuro: vou ir'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'viajar: ida e volta'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'trâmites: marcar horário'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'tempo livre: gosto de…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'ligar frases: quando…, para…, se…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'o nível B1!'
 ---
 
 Última lição do A2. **Não há gramática nova** — há algo melhor: a prova de que tudo o que você aprendeu funciona JUNTO. Formato de prova: leia, escute sua voz interior em basco e responda. *Ea zer moduz!*

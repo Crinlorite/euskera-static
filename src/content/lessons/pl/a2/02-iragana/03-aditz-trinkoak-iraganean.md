@@ -35,6 +35,7 @@ exercises:
   prompt: Garazi chodziła (spacerowała) po górach = Garazi mendian ___ .
   answers:
   - zebilen
+  - ibiltzen zen
   explanation: '*Zebilen* = czas przeszły syntetyczny od *ibili* dla *hura*.'
 - id: ex-a2-ir3-fc
   type: flashcards
@@ -97,7 +98,7 @@ Dla sześciu kluczowych czasowników syntetycznych, czas przeszły w 1. i 3. oso
 | *eduki* (mieć) | daukat | **neukan** | **zeukan** |
 | *jakin* (wiedzieć) | dakit | **nekien** | **zekien** |
 
-> Co mają ze sobą wspólnego: zaczynają się na **n-** (ja) lub **z-** (3. osoba, pan/pani lub wy) i kończą na **-n**, znacznik czasu przeszłego: prawie zawsze **-en** (*nentorren, nengoen, nekien*) i **-an**, gdy rdzeń kończy się na *-a* (*nindoan, neukan*). To ogólny wzorzec dla czasu przeszłego syntetycznego.
+> Co mają ze sobą wspólnego: zaczynają się na **n-** (ja) lub **z-** (3. osoba, ty lub wy) i kończą na **-n**, znacznik czasu przeszłego: prawie zawsze **-en** (*nentorren, nengoen, nekien*) i **-an**, gdy rdzeń kończy się na *-a* (*nindoan, neukan*). To ogólny wzorzec dla czasu przeszłego syntetycznego.
 
 ## *Joan* (iść)
 

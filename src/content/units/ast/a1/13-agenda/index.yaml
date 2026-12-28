@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: L'axenda selmanal
 order: 13
-description: Planificar la selmana, falar de cites y compromisos, y usar el futuru próximu.
+description: Planificar la selmana, falar de cites y compromisos, y usar el futuru.
 estimatedMinutes: 55
 covers:
 - days-of-week

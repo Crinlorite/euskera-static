@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: véleményem szerint
   - eu: badakit
-    es: tudom, hogy
+    es: 'tudom'
   - eu: ados nago
     es: egyetértek
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Az A2 szinten a véleménynyilvánítás az egyik **kulcskompetencia**. Ez a lec
 | Úgy tűnik nekem, hogy… | *Iruditzen zait...* |
 | Véleményem szerint | *Nire ustez* |
 | Szerintem | *Niretzat* |
-| Tudom, hogy… | *Badakit...* |
+| Tudom, hogy… | *Badakit … -(e)la* |
 | Egyetértek | *Ados nago* |
 | Nem értek egyet | *Ez nago ados* |
 | Igazad van | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Ha azt mondod, "**nem hiszem, hogy** + ige", az alárendelt mondat toldaléka **
 
 ## Más véleménynyilvánító szerkezetek
 
-Ezek a szerkezetek melléknevet + *da* + -ela / -tzea végű mondatot kapcsolnak össze:
+Ezek a szerkezetek *argi dago / egia da / garrantzitsua da…* + -ela / -tzea végű mondatot kapcsolnak össze:
 
 | Magyar | Baszk |
 |---|---|

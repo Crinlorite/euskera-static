@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "Diferéncia clau entre \"dago\" e \"badago\":"
   options:
-    - "dago = ei; badago = i a? o Òc, i a"
+    - "dago = ei; badago = i a, o «òc, i ei»"
     - "non i a diferéncia"
     - "dago ei present, badago ei passat"
     - "badago ei sonque plurau"

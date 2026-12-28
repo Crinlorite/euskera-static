@@ -115,7 +115,7 @@ Darrèra leccion dera unitat — e fin d'un cicle enorme: damb eth futur ja ena 
 
 Duès nòtes:
 
-1. **En afirmativa, era posicion ei fixa**: entre participi e auxiliar. *Joan ohi naiz* ✓ — jamès *ohi joan naiz*. En negativa que va just darrèr de *ez*: *ez ohi naiz joan* (non i vau de costuma).
+1. **En afirmativa, era posicion ei fixa**: entre participi e auxiliar. *Joan ohi naiz* ✓ — jamès *ohi joan naiz*. En negativa que va just darrèr de *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (non i vau de costuma).
 2. Damb er **auxiliar en passat** obtens "solie": *joan ohi nintzen* (solie anar). Ei cosin german der imperfèct que ja coneishes (*joaten nintzen*) — *ohi* soslinhe era costum.
 
 > **E sense "ohi"?** Eth present abituau (*joaten naiz*) ja exprimís abitud. *Ohi* ei un renfort elegant, fòrça de tèxte escrit e d'examen. Emplega'l quan volgues sonar fin: *Igandeetan hondartzara joan ohi gara.*

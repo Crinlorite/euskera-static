@@ -66,7 +66,7 @@ exercises:
     es: Nie mam reszty
   - eu: Tori!
     es: Proszę!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Dziękuję bardzo, było bardzo dobre
 ---
 
@@ -111,7 +111,7 @@ W Kraju Basków **napiwek nie jest obowiązkowy**. Zazwyczaj:
 
 ## Pożegnanie
 
-- **Eskerrik asko, oso ondo zegoen!** — Dziękuję bardzo, było bardzo dobre!
+- **Eskerrik asko, oso goxo zegoen!** — Dziękuję bardzo, było bardzo dobre!
 - **Zuri! Agur!** — Proszę! Do widzenia! (dosł. „Tobie!”)
 - **Hurrengora arte!** — Do następnego razu!
 
@@ -125,7 +125,7 @@ W Kraju Basków **napiwek nie jest obowiązkowy**. Zazwyczaj:
 >
 > — *Bai, noski.*
 >
-> — *Eskerrik asko! Oso ondo zegoen.*
+> — *Eskerrik asko! Oso goxo zegoen.*
 >
 > — *Zuri! Agur!*
 

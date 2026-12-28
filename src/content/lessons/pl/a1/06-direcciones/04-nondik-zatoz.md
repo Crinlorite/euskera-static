@@ -83,7 +83,7 @@ exercises:
   - eu: dendatik
     es: ze sklepu
   - eu: medikutik
-    es: od lekarza
+    es: 'od lekarza (z gabinetu)'
   - eu: Bilbotik
     es: z Bilbao
   - eu: Iruñetik

@@ -36,6 +36,7 @@ exercises:
   prompt: Ta koszula jest za duża = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufiks -egi do przymiotnika + końcowe -a: *handi → handiegia* = za duży.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -94,7 +95,7 @@ Plus kilka przydatnych modyfikatorów do doprecyzowania (*pixka bat, askoz, deze
 
 ## Sufiks -**egi** — "zbyt"
 
-Aby powiedzieć, że coś jest **nadmierne**, dodajesz **-egi** do przymiotnika (a następnie końcowe **-a**, jeśli występuje z rzeczownikiem określonym):
+Aby powiedzieć, że coś jest **nadmierne**, dodajesz **-egi** do przymiotnika (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Przymiotnik | Nadmiar |
 |---|---|

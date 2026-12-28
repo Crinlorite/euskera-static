@@ -51,7 +51,7 @@ exercises:
   prompt: أنا ذاهب لشراء الخبز = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (أذهب، حركة) + eros(i) + **-tzera** → erostera. لِلشِّراء.
+  explanation: Noa (أذهب، حركة) + eros(i) + **-tera** → erostera. لِلشِّراء.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

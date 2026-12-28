@@ -111,7 +111,7 @@ To ask for prices in Basque and understand what they tell you when you pay, you 
 | *Zenbat balio du?* | How much does it cost? |
 | *Zenbat da?* | How much is it? |
 | *Zenbat dira denera?* | How much is it in total? |
-| *Pagatu daiteke?* | Can I pay? (asking for the bill) |
+| *Pagatu daiteke?* | Can I pay? |
 
 > **Zenbat** is "how much / how many" — you already saw it in *Zenbat urte dituzu?* ("How old are you?"). **Balio** = "is worth / costs".
 

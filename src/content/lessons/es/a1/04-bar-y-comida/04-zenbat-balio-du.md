@@ -73,7 +73,7 @@ Para preguntar precios en euskera y entender lo que te dicen al cobrar, necesita
 | *Zenbat balio du?* | ¿Cuánto cuesta? |
 | *Zenbat da?* | ¿Cuánto es? |
 | *Zenbat dira denera?* | ¿Cuánto es en total? |
-| *Pagatu daiteke?* | ¿Se puede pagar? (pedir cuenta) |
+| *Pagatu daiteke?* | ¿Se puede pagar? |
 
 > **Zenbat** es "cuánto / cuántos" — ya lo viste con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio** = "vale / cuesta".
 

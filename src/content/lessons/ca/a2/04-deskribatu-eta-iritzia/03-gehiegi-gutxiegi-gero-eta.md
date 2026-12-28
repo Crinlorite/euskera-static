@@ -36,6 +36,7 @@ exercises:
   prompt: Aquesta camisa és massa gran = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: 'Sufix -egi sobre l''adjectiu + -a final: *handi → handiegia* = massa gran.'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ Més alguns modificadors útils per matisar (*pixka bat, askoz, dezente*).
 
 ## El sufix -**egi** — "massa"
 
-Per dir que alguna cosa és **excessiva**, afegeixes **-egi** a l'adjectiu (i després la **-a** final si va amb un substantiu determinat):
+Per dir que alguna cosa és **excessiva**, afegeixes **-egi** a l'adjectiu (*handiegi da* = *handiegia da*; *beroegi dago*):
 
 | Adjectiu | Excessiu |
 |---|---|

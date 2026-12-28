@@ -107,7 +107,7 @@ Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (
 
 ## De la forma de diccionariu al presente habitual
 
-Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cambia a la forma con `-tzen` o `-ten` (la que viste na unidá 7) + l'auxiliar **dut/duzu/du…** (que yá conoces de *ukan*):
+Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cambia a la forma con `-tzen` o `-ten` (la que viste na unidá 7) + l'auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que yá conoces de *ukan*):
 
 | Persona | Exemplu | Asturianu |
 |---|---|---|

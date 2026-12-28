@@ -66,7 +66,7 @@ exercises:
     es: I don't have change
   - eu: Tori!
     es: Here you go!
-  - eu: Eskerrik asko, oso ondo zegoen
+  - eu: Eskerrik asko, oso goxo zegoen
     es: Thank you very much, it was delicious
 ---
 
@@ -111,7 +111,7 @@ In the Basque Country, **tipping is not mandatory**. The usual practice is:
 
 ## Saying goodbye
 
-- **Eskerrik asko, oso ondo zegoen!** — Thank you very much, it was delicious!
+- **Eskerrik asko, oso goxo zegoen!** — Thank you very much, it was delicious!
 - **Zuri! Agur!** — Thank you! Goodbye! (lit. 'To you!')
 - **Hurrengora arte!** — Until next time!
 
@@ -125,7 +125,7 @@ In the Basque Country, **tipping is not mandatory**. The usual practice is:
 >
 > — *Bai, noski.* (Yes, of course.)
 >
-> — *Eskerrik asko! Oso ondo zegoen.* (Thank you! It was delicious.)
+> — *Eskerrik asko! Oso goxo zegoen.* (Thank you! It was delicious.)
 >
 > — *Zuri! Agur!* (Thank you! Goodbye!)
 

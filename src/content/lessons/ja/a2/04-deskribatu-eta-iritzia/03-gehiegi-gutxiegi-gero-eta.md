@@ -36,6 +36,7 @@ exercises:
   prompt: このシャツは大きすぎる = Alkandora hau ___ da.
   answers:
   - handiegia
+  - handiegi
   explanation: '形容詞に接尾辞 -egi + 語末の -a: *handi → handiegia* = 大きすぎる。'
 - id: ex-a2-de3-fc
   type: flashcards
@@ -88,7 +89,7 @@ exercises:
 
 ## 接尾辞 -**egi** — 「〜すぎる」
 
-何かが**過剰である**ことを表すには、形容詞に **-egi** を付けます（定冠詞の付いた名詞と共にある場合は、最後に **-a** を付けます）：
+何かが**過剰である**ことを表すには、形容詞に **-egi** を付けます (*handiegi da* = *handiegia da*; *beroegi dago*)：
 
 | 形容詞 | 過剰 |
 |---|---|

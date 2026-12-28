@@ -51,7 +51,7 @@ exercises:
   prompt: Je vais acheter du pain = ogia ___ noa.
   answers:
   - erostera
-  explanation: Noa (je vais, mouvement) + eros(i) + **-tzera** → erostera. Pour acheter.
+  explanation: Noa (je vais, mouvement) + eros(i) + **-tera** → erostera. Pour acheter.
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:

@@ -115,7 +115,7 @@ exercises:
 
 Dos apuntes:
 
-1. **N'afirmativa, la posición ye fixa**: ente participiu y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa va xusto detrás de *ez*: *ez ohi naiz joan* (nun suelo dir).
+1. **N'afirmativa, la posición ye fixa**: ente participiu y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa va xusto detrás de *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (nun suelo dir).
 2. Col **auxiliar en pasáu** obtienes "solía": *joan ohi nintzen* (solía dir). Ye primu hermanu del imperfeutu que yá conoces (*joaten nintzen*) — *ohi* sorraya'l vezu.
 
 > **¿Y ensin "ohi"?** El presente habitual (*joaten naiz*) yá espresa vezu. *Ohi* ye un refuerzu elegante, mui de testu escritu y d'esame. Úsalu cuando quieras sonar finu: *Igandeetan hondartzara joan ohi gara.*

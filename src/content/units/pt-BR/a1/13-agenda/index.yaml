@@ -3,7 +3,7 @@ code: 13-agenda
 level: a1
 title: A agenda semanal
 order: 13
-description: Planejar a semana, falar sobre compromissos e encontros e usar o futuro próximo.
+description: Planejar a semana, falar sobre compromissos e encontros e usar o futuro.
 estimatedMinutes: 55
 covers:
 - days-of-week

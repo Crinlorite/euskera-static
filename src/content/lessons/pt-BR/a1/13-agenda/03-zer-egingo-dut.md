@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Futuro próximo (-ko / -go)
+title: Futuro (-ko / -go)
 estimatedMinutes: 11
 covers:
 - future-koGo
@@ -75,7 +75,7 @@ exercises:
     es: o trarei
 ---
 
-O **futuro próximo** em basco é muito regular: você adiciona uma partícula ao verbo na sua forma base e mantém o auxiliar conjugado no presente. Com esta lição, você desbloqueia quase qualquer "farei, irei, verei...".
+O **futuro** em basco é muito regular: você adiciona uma partícula ao verbo na sua forma base e mantém o auxiliar conjugado no presente. Com esta lição, você desbloqueia quase qualquer "farei, irei, verei...".
 
 ## A regra em uma linha
 

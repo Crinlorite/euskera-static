@@ -161,4 +161,4 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Si, moi preto. Cinco minutos a pé.
 
-> **Truco:** moitas indicacións seguen un patrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufixo (*ezkerrera*, *semaforora*, *zebra-bidea*). Se memorizas o patrón, podes encadear instrucións longas combinando pezas.
+> **Truco:** moitas indicacións seguen un patrón fixo: imperativo (*jo*, *segi*, *zeharkatu*) + lugar con sufixo (*ezkerrera*, *semaforora*) ou, con *zeharkatu*, o obxecto sen sufixo (*zebra-bidea*). Se memorizas o patrón, podes encadear instrucións longas combinando pezas.

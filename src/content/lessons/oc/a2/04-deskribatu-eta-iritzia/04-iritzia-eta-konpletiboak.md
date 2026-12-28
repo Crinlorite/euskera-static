@@ -48,7 +48,7 @@ exercises:
   - eu: nire ustez
     es: segontes era mia opinion
   - eu: badakit
-    es: sèi que
+    es: '(ac) sèi'
   - eu: ados nago
     es: sò d'acòrd
   - eu: ez nago ados
@@ -95,7 +95,7 @@ Tà A2 exprimir era opinion ei ua des **competéncies clau**. Aguesta leccion te
 | Me semble que… | *Iruditzen zait...* |
 | Segontes era mia opinion | *Nire ustez* |
 | Tà jo | *Niretzat* |
-| Sèi que… | *Badakit...* |
+| Sèi que… | *Badakit … -(e)la* |
 | Sò d'acòrd | *Ados nago* |
 | Non sò d'acòrd | *Ez nago ados* |
 | As rason | *Arrazoia duzu* |
@@ -137,7 +137,7 @@ Quan dides "**non credi que** + vèrb", eth sufix deth subordinat cambie a **-en
 
 ## Autes estructures opinatives
 
-Aguestes estructures combinen adjectiu + *da* + frasa damb -ela / -tzea:
+Aguestes estructures combinen *argi dago / egia da / garrantzitsua da…* + frasa damb -ela / -tzea:
 
 | Aranés | Basc |
 |---|---|

@@ -61,6 +61,7 @@ exercises:
   prompt: RECAPITULARE · Am venit să sărbătorim ziua ta de naștere = zure urtebetetzea ___ etorri gara.
   answers:
   - ospatzera
+  - ospatzeko
   explanation: 'Mișcare (etorri) + scop = -tzera: ospatzera etorri gara. Lecția de ieri, în slujba petrecerii.'
 - id: ex-a2-ko5-fc
   type: flashcards
@@ -93,17 +94,17 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Etorkizuna eta planak
-    es: 'geroaldia: joango naiz'
+    es: 'viitorul: voi merge'
   - eu: Bidaiak eta garraioa
-    es: 'bidaiak: joan-etorria'
+    es: 'călătorii: dus-întors'
   - eu: Eguneroko gestioak
-    es: 'gestioak: hitzordua eskatu'
+    es: 'treburi: a cere o programare'
   - eu: Natura, kirola eta aisia
-    es: 'aisia: -tzea gustatzen zait'
+    es: 'timp liber: îmi place…'
   - eu: Kontatzen eta lotzen
-    es: 'lotzen: -nean, -tzeko, ea -n'
+    es: 'a lega fraze: când…, ca să…, dacă…'
   - eu: Hurrengo geltokia
-    es: B1 maila!
+    es: 'nivelul B1!'
 ---
 
 Ultima lecție de A2. **Nu există gramatică nouă** — există ceva mai bun: dovada că tot ce ai învățat funcționează ÎMPREUNĂ. Format de examen: citește, ascultă-ți vocea interioară în bască și răspunde. *Ea zer moduz!*

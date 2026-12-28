@@ -103,7 +103,7 @@ Knowing how to ask for specific quantities is the difference between "an apple" 
 The order matters:
 
 - *Bi kilo sagar* — two kilos of apples (CORRECT)
-- ~~Sagar bi kilo~~ — you don't say it this way
+- ~~Sagar bi kilo~~ — not the usual word order
 
 ## Approximate quantities
 

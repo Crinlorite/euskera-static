@@ -57,7 +57,7 @@ exercises:
       - { eu: eskolatik, es: de la escuela }
       - { eu: tabernatik, es: del bar }
       - { eu: dendatik, es: de la tienda }
-      - { eu: medikutik, es: del médico }
+      - { eu: medikutik, es: del médico (de la consulta) }
       - { eu: Bilbotik, es: de Bilbao }
       - { eu: Iruñetik, es: de Pamplona }
       - { eu: Madriletik, es: de Madrid }

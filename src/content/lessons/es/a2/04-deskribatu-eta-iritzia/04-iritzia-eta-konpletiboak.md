@@ -32,7 +32,7 @@ exercises:
       - { eu: 'uste dut', es: 'creo' }
       - { eu: 'iruditzen zait', es: 'me parece' }
       - { eu: 'nire ustez', es: 'en mi opinión' }
-      - { eu: 'badakit', es: 'sé que' }
+      - { eu: 'badakit', es: '(lo) sé' }
       - { eu: 'ados nago', es: 'estoy de acuerdo' }
       - { eu: 'ez nago ados', es: 'no estoy de acuerdo' }
       - { eu: '-lako', es: 'porque (sufijo)' }
@@ -66,7 +66,7 @@ Para A2 expresar opinión es una de las **competencias clave**. Esta lección te
 | Me parece que… | *Iruditzen zait...* |
 | En mi opinión | *Nire ustez* |
 | Para mí | *Niretzat* |
-| Sé que… | *Badakit...* |
+| Sé que… | *Badakit … -(e)la* |
 | Estoy de acuerdo | *Ados nago* |
 | No estoy de acuerdo | *Ez nago ados* |
 | Tienes razón | *Arrazoia duzu* |
@@ -108,7 +108,7 @@ Cuando dices "**no creo que** + verbo", el sufijo del subordinado cambia a **-en
 
 ## Otras estructuras opinativas
 
-Estas estructuras combinan adjetivo + *da* + frase con -ela / -tzea:
+Estas estructuras combinan *argi dago / egia da / garrantzitsua da…* + frase con -ela / -tzea:
 
 | Castellano | Euskera |
 |---|---|
