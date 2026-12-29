@@ -1,4 +1,5 @@
 import type { ProgressAny, ProgressV1 } from './progress';
+import { inflateRaw } from '../lib/inflate.ts';
 
 /**
  * Códec del código de progreso (`P1.…` comprimido, `P0.…` sin comprimir).
@@ -46,14 +47,10 @@ export async function exportHash(p: ProgressV1): Promise<string> {
   return 'P0.' + bytesToBase64Url(encoded);
 }
 
-/** ¿Puede este navegador abrir un código comprimido? Si no, el código está bien aunque no se lea. */
-export function canInflate(): boolean {
-  try {
-    new DecompressionStream('deflate-raw');
-    return true;
-  } catch {
-    return false;
-  }
+async function inflate(bytes: Uint8Array): Promise<Uint8Array> {
+  let native: GenericTransformStream;
+  try { native = new DecompressionStream('deflate-raw'); } catch { return inflateRaw(bytes); }
+  return streamThrough(bytes, native);
 }
 
 /**
@@ -72,7 +69,7 @@ export async function decodeHash(hash: string): Promise<ProgressAny | null> {
     let payload: unknown;
     if (trimmed.startsWith('P1.')) {
       const bytes = base64UrlToBytes(trimmed.slice(3));
-      const expanded = await streamThrough(bytes, new DecompressionStream('deflate-raw'));
+      const expanded = await inflate(bytes);
       payload = JSON.parse(new TextDecoder().decode(expanded));
     } else if (trimmed.startsWith('P0.')) {
       payload = JSON.parse(new TextDecoder().decode(base64UrlToBytes(trimmed.slice(3))));

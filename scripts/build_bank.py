@@ -511,6 +511,8 @@ RE_FUTURO = r"\w+[kg]o (?:naiz|dut|dugu|gara|da|du|zara|duzu)\b"
 RE_INESIVO = r"[\w\p{L}]{3,}(?:ean|ian|oan|uan|etan)\b"
 # «Bilbon bizi naiz», «Gasteizen»: lugares que no acaban como los de arriba (y «-kin bizi» no lo es).
 RE_BIZILEKUA = r"[\w\p{L}]{2,}(?:[^i\s]|[^k\s]i)n bizi\b"
+# El -n de lugar, en un solo patrón: «Iruñean bizi» no puede contar por dos casos.
+RE_LEKUA = rf"(?:{RE_INESIVO}|{RE_BIZILEKUA}|\b(?:bilbo|gasteize)n\b)"
 
 SEED_WRITINGS = [
     {
@@ -531,7 +533,7 @@ SEED_WRITINGS = [
              "rule": {"kind": "any", "re": [r"\bdut\b", r"\bditut\b"]}},
             {"label": "Al menos dos casos distintos: -rekin, -ra, -n de lugar",
              "rule": {"kind": "any", "min": 2,
-                      "re": [r"\w+rekin\b", r"(?!gara\b|zara\b)[\w\p{L}]{3,}ra\b", RE_INESIVO]}},
+                      "re": [r"\w+rekin\b", r"(?!gara\b|zara\b)[\w\p{L}]{3,}ra\b", RE_LEKUA]}},
             {"label": "Todo en euskera (sin castellano)", "rule": {"kind": "noSpanish"}},
         ],
     },
@@ -638,7 +640,7 @@ SEED_WRITINGS = [
              "rule": {"kind": "any",
                       "re": [r"\b(?:bat|bi|hiru|lau|bost|sei|zazpi|zortzi|bederatzi|hamar) \w+"]}},
             {"label": "El -n de lugar (sukaldean, Iruñean…)",
-             "rule": {"kind": "any", "re": [RE_INESIVO, RE_BIZILEKUA, r"\b(?:bilbo|gasteize)n\b"]}},
+             "rule": {"kind": "any", "re": [RE_LEKUA]}},
             {"label": "Algo que NO hay (ez dago / ez daukat / -rik)",
              "rule": {"kind": "any",
                       "re": [r"ez dago", r"ez daukat", r"ez dut", r"ez daukagu", r"\w+rik\b"]}},

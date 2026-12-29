@@ -11,7 +11,7 @@ const espera = () => new Promise(setImmediate);
 function reproductor(red) {
   return class {
     pause() { this.corta?.(new Error('AbortError')); }
-    play() { return new Promise((ok, no) => { this.corta = no; if (red.lento) return; red.hay ? ok() : no(new Error('sin red')); }); }
+    play() { red.ultimo = this; return new Promise((ok, no) => { this.corta = no; if (red.lento) return; red.hay ? ok() : no(new Error('sin red')); }); }
   };
 }
 
@@ -27,7 +27,9 @@ test('la voz del teléfono entra si la grabación no puede sonar, y no si se ha 
   assert.deepEqual(dicho, ['Kaixo']);
   red.lento = true; di('Kaixo'); di('Agur'); await espera(); // la segunda corta a la primera
   assert.deepEqual(dicho, ['Kaixo']);
-  assert.equal(di('ez dago'), false);
+  // Sin grabación: la anterior, que aún se descargaba, tampoco puede sonar luego.
+  assert.equal(di('ez dago'), false); red.ultimo.corta(new Error('sin red')); await espera();
+  assert.deepEqual(dicho, ['Kaixo']);
 });
 
 test('el simulacro solo gasta una escucha cuando el audio empieza a sonar', async () => {

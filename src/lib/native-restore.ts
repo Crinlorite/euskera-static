@@ -1,5 +1,5 @@
 import { getProgress, migrate, saveNow, setProgress, type ProgressV1 } from '../stores/progress.ts';
-import { canInflate, decodeHash } from '../stores/progress-hash.ts';
+import { decodeHash } from '../stores/progress-hash.ts';
 import { mergeProgress, sameProgress } from '../stores/progress-merge.ts';
 
 /**
@@ -48,12 +48,7 @@ if (typeof window !== 'undefined') {
     isEmpty: () => Object.keys(getProgress().lessons).length === 0,
     async merge(hash: string) {
       const decoded = await decodeHash(hash);
-      // Si es el navegador el que no sabe abrirla, la copia está bien: `saved: false` hace
-      // que la app la conserve en vez de poner encima lo poco que haya aquí.
-      if (!decoded) {
-        const kept = hash?.trim().startsWith('P1.') && !canInflate();
-        return { ok: false, added: 0, changed: false, ...(kept ? { saved: false } : {}) };
-      }
+      if (!decoded) return { ok: false, added: 0, changed: false };
       // Por migrate(): claves antiguas traducidas, esquemas superiores conservados
       // y `achievements` siempre presente. Antes se fusionaba el remoto en crudo.
       const remote = migrate(decoded);
@@ -67,9 +62,9 @@ if (typeof window !== 'undefined') {
         newAchievements > 0 ||
         totalAttempts(merged) > totalAttempts(local) ||
         completedCount(merged) > completedCount(local);
-      // Si la copia ya lo tenía todo, no es un guardado nuevo: con otra fecha, dos
-      // dispositivos abiertos a la vez se la estarían mandando sin parar.
-      setProgress(merged, sameProgress(merged, remote) ? merged.lastUpdated : undefined);
+      // Si la copia ya lo tenía todo, no es un guardado nuevo y se queda con la fecha de la
+      // copia: con otra, dos dispositivos abiertos a la vez se la estarían mandando sin parar.
+      setProgress(merged, sameProgress(merged, remote) ? remote.lastUpdated : undefined);
       // Sin esperar al debounce: si la app se cierra ahora, el progreso recuperado
       // ya está en disco.
       // `saved: false` avisa a las apps de que NO den por hecha la recuperación (un código

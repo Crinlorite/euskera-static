@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { ProgressV1 } from './progress.ts';
-import { canInflate, decodeHash, exportHash } from './progress-hash.ts';
+import { decodeHash, exportHash } from './progress-hash.ts';
 import { mergeProgress, sameProgress } from './progress-merge.ts';
 
 // Dos «pestañas» de verdad: el mismo almacén cargado dos veces sobre un disco común.
@@ -89,20 +89,37 @@ test('sin deflate-raw el código sale sin comprimir, nunca vacío', async () => 
   } finally { pon('CompressionStream', C); }
 });
 
-test('restaurar: la copia que este navegador no sabe abrir no se da por recuperada', async () => {
+test('restaurar: un navegador sin deflate-raw abre igual un código comprimido', async () => {
   const window = A.window as unknown as Window;
   pon('window', window);
   await import('../lib/native-restore.ts');
-  const buena = await exportHash(guardado());
+  const p = guardado();
+  const buena = await exportHash(p);
+  assert.ok(buena.startsWith('P1.'));
   const D = globalThis.DecompressionStream;
   pon('DecompressionStream', class { constructor() { throw new TypeError('Unsupported compression format'); } });
   try {
-    assert.equal(canInflate(), false);
-    assert.equal((await window.KaixoWeb!.merge(buena)).saved, false);
-    // Un código sin comprimir se lee igual; uno estropeado no se arregla repitiendo.
-    assert.equal((await window.KaixoWeb!.merge('P0.xx')).saved, undefined);
+    assert.deepEqual(await decodeHash(buena), p);
+    assert.equal((await window.KaixoWeb!.merge(buena)).saved, true);
+    // Uno estropeado o cortado no se arregla repitiendo.
+    for (const mala of ['P0.xx', 'P1.xx', buena.slice(0, -40)]) {
+      assert.equal(await decodeHash(mala), null);
+      assert.equal((await window.KaixoWeb!.merge(mala)).saved, undefined);
+    }
   } finally { pon('DecompressionStream', D); }
   assert.equal((await window.KaixoWeb!.merge('P1.xx')).saved, undefined);
+});
+
+test('reinstalar: la copia de ayer conserva su fecha y no se vuelve a subir', async () => {
+  const window = A.window as unknown as Window;
+  pon('window', window);
+  const antes = disco.map.get(KEY)!;
+  const ayer = '2026-12-01T10:00:00.000Z';
+  const h = await exportHash({ ...guardado(), lastUpdated: ayer });
+  disco.map.clear();
+  await window.KaixoWeb!.merge(h);
+  assert.equal(guardado().lastUpdated, ayer);
+  disco.map.set(KEY, antes);
 });
 
 test('una copia con fecha futura se incorpora una vez y no pide otra', async () => {

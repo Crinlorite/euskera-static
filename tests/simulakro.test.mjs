@@ -37,6 +37,12 @@ test('el lugar donde se vive cuenta también con Bilbon y Gasteizen, y con la ñ
       assert.ok(evalRule(lugar, x), `${f}: ${x}`);
     }
     for (const x of ['Lagunekin bizi naiz.', 'Etxea handia da.', 'Ondo bizi naiz.']) assert.ok(!evalRule(lugar, x), `${f}: ${x}`);
+    // En la presentación es uno de los dos casos: junto a otro basta, y solo no cuenta por dos.
+    const casos = banco.writings.find((w) => w.id === 'wr-aurkeztu').checks[3].rule;
+    for (const x of ['Bilbon bizi naiz', 'Gasteizen bizi naiz', 'Lizarran bizi naiz', 'Iruñean bizi naiz']) {
+      assert.ok(evalRule(casos, `${x}. Lagunarekin noa.`), `${f}: ${x}`);
+      assert.ok(!evalRule(casos, `${x}.`), `${f}: solo ${x}`);
+    }
   }
 });
 

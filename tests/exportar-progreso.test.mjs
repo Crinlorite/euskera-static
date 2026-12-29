@@ -17,10 +17,10 @@ function panel(esperaCodigo = [], nube = { on: false }) {
   const no = () => false;
   let montar;
   const p = runInNewContext(`let index, today, progress, locale = 'es'; ${copia}
-    ({ exportar: ${boton}, bajar: downloadHash, codigo: () => exportedHash, modo: () => modalMode, sync: () => syncOn })`, {
-    window, PROGRESS_EVENT: 'kaixo:progress', URL_VALORAR_ANDROID: '',
+    ({ exportar: ${boton}, bajar: downloadHash, codigo: () => exportedHash, modo: () => modalMode, sync: () => syncOn, aviso: () => banner })`, {
+    window, PROGRESS_EVENT: 'kaixo:progress', SAVED_EVENT: 'kaixo:saved', URL_VALORAR_ANDROID: '',
     onMount(f) { montar = f; },
-    canRequestReview: no, canCloudSync: no, isCloudSyncEnabled: () => nube.on, nativePlatform: no, hasUnsavedProgress: no,
+    canRequestReview: no, canCloudSync: no, isCloudSyncEnabled: () => nube.on, nativePlatform: no, hasUnsavedProgress: () => !!disco.lleno,
     // Como el de verdad: el logro nuevo avisa en el acto y el panel se repinta.
     unlockAchievements: () => { window.dispatchEvent(new Event('kaixo:progress')); },
     Blob: class { constructor(x) { bajado.push(...x); } }, URL: { createObjectURL: no, revokeObjectURL: no }, Date,
@@ -92,4 +92,14 @@ test('si la copia se apaga desde otro dispositivo, el interruptor lo enseña', a
   p.nube.on = false;
   p.window.dispatchEvent(new Event('kaixo:progress')); await espera();
   assert.equal(p.sync(), false);
+});
+
+test('si el guardado deja de caber con la página abierta se avisa, y se quita cuando cabe', async () => {
+  const p = panel();
+  const cerrar = p.abrir(); await espera();
+  assert.equal(p.aviso(), '');
+  const guarda = (lleno) => { p.disco.lleno = lleno; p.window.dispatchEvent(new Event('kaixo:saved')); };
+  guarda(true); assert.equal(p.aviso(), 'guest.banner');
+  guarda(false); assert.equal(p.aviso(), '');
+  cerrar(); guarda(true); assert.equal(p.aviso(), '');
 });

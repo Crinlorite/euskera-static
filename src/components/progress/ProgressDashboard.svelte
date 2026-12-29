@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { appStoreReviewUrl } from '../../lib/appstore';
   import {
-    getProgress, exportHash, importHash, isStorageAvailable, unlockAchievements, setWeeklyGoal, hasUnsavedProgress, PROGRESS_EVENT,
+    getProgress, exportHash, importHash, isStorageAvailable, unlockAchievements, setWeeklyGoal, hasUnsavedProgress, SAVED_EVENT, PROGRESS_EVENT,
     type ProgressV1,
   } from '../../stores/progress';
   import { t, tf, tp } from '../../i18n/ui';
@@ -131,9 +131,9 @@
     enAndroid = nativePlatform() === 'android';
     showSync = canCloudSync();
     syncOn = isCloudSyncEnabled();
-    if (!isStorageAvailable() || hasUnsavedProgress()) {
-      banner = t(locale, 'guest.banner');
-    }
+    if (!isStorageAvailable()) banner = t(locale, 'guest.banner');
+    lookSaved();
+    window.addEventListener(SAVED_EVENT, lookSaved);
     index = readIndex();
     refresh();
     // Importar un código o desbloquear un logro (cualquier guardado) repinta sin recargar.
@@ -142,9 +142,17 @@
     window.addEventListener('storage', refresh);
     return () => {
       window.removeEventListener(PROGRESS_EVENT, refresh);
+      window.removeEventListener(SAVED_EVENT, lookSaved);
       window.removeEventListener('storage', refresh);
     };
   });
+
+  // El guardado llega medio segundo después: puede fallar, o volver a caber, con la página abierta.
+  function lookSaved() {
+    const full = t(locale, 'guest.banner');
+    if (hasUnsavedProgress()) banner = full;
+    else if (banner === full && isStorageAvailable()) banner = '';
+  }
 
   async function refresh() {
     today = todayKey();

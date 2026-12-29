@@ -4,7 +4,7 @@
   import { onMount } from 'svelte';
   import { buildCatalog, evaluate, type Achievement, type AchievementCategory } from '../../lib/achievements';
   import { achievementDesc, achievementTitle } from '../../lib/achievement-text';
-  import { getProgress, unlockAchievements } from '../../stores/progress';
+  import { getProgress, PROGRESS_EVENT, unlockAchievements } from '../../stores/progress';
   import { readIndex } from '../../lib/lesson-index';
 
   // Catálogo que se pinta y se cuenta. Sin él, se construye aquí con las unidades
@@ -25,6 +25,13 @@
   let unlockedAt: Record<string, string> = {};
 
   onMount(() => {
+    refresh();
+    // Al juntar dos dispositivos, el progreso cambia con la página ya abierta.
+    window.addEventListener(PROGRESS_EVENT, refresh);
+    return () => window.removeEventListener(PROGRESS_EVENT, refresh);
+  });
+
+  function refresh() {
     const progress = getProgress();
     const byUnit: Record<string, string[]> = { ...lessonsByUnit };
     if (!Object.keys(byUnit).length) {
@@ -45,7 +52,7 @@
     unlockedAt = Object.fromEntries(
       Object.entries(ach).map(([id, v]) => [id, v.unlockedAt]),
     );
-  });
+  }
 
   type Filter = 'all' | AchievementCategory;
 

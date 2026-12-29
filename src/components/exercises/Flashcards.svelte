@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { createEventDispatcher } from 'svelte';
+  import { createEventDispatcher, onDestroy } from 'svelte';
   import { t, tf } from '../../i18n/ui';
   import { speak, canSpeak } from '../../lib/platform';
   import { inlineMd } from '../../lib/inline-md';
-  import { hasEuAudio, playEu } from '../../lib/audio';
+  import { hasEuAudio, playEu, stopEu } from '../../lib/audio';
   import { esRtl, type LocaleCode } from '../../i18n/config';
 
   export let id: string;
@@ -39,7 +39,10 @@
     if (e.target !== e.currentTarget) return;
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); }
   }
+  // Al dejar la tarjeta (o el ejercicio) no puede sonar luego la de antes.
+  onDestroy(stopEu);
   function mark(knew: boolean) {
+    stopEu();
     if (knew) known += 1;
     flipped = false;
     if (i < deck.length - 1) {
