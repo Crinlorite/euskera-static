@@ -36,9 +36,24 @@ async function streamThrough(input: Uint8Array, transform: GenericTransformStrea
 
 export async function exportHash(p: ProgressV1): Promise<string> {
   const encoded = new TextEncoder().encode(JSON.stringify(p));
-  if (typeof CompressionStream === 'undefined') return 'P0.' + bytesToBase64Url(encoded);
-  const compressed = await streamThrough(encoded, new CompressionStream('deflate-raw'));
-  return 'P1.' + bytesToBase64Url(compressed);
+  // Hay navegadores con CompressionStream que no conocen 'deflate-raw' (Chrome y WebView
+  // de la 80 a la 102): ahí también vale el código sin comprimir, nunca uno vacío.
+  try {
+    if (typeof CompressionStream !== 'undefined') {
+      return 'P1.' + bytesToBase64Url(await streamThrough(encoded, new CompressionStream('deflate-raw')));
+    }
+  } catch { /* sin comprimir */ }
+  return 'P0.' + bytesToBase64Url(encoded);
+}
+
+/** ¿Puede este navegador abrir un código comprimido? Si no, el código está bien aunque no se lea. */
+export function canInflate(): boolean {
+  try {
+    new DecompressionStream('deflate-raw');
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 /**

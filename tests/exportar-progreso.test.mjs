@@ -10,21 +10,26 @@ const guion = stripTypeScriptTypes(fuente.split('<script lang="ts">')[1].split('
 const copia = guion.slice(guion.indexOf("let exportedHash"));
 const boton = fuente.match(/on:click=\{([^}]*(?:\}[^}]*)?)\}>\s*<svg[\s\S]*?<\/svg>\s*\{t\(locale, 'progress\.export\.title'\)\}/)[1];
 
-function panel(esperaCodigo = []) {
+function panel(esperaCodigo = [], nube = { on: false }) {
+  const bajado = [];
   const disco = { lecciones: 1 };
   const window = new EventTarget();
   const no = () => false;
   let montar;
   const p = runInNewContext(`let index, today, progress, locale = 'es'; ${copia}
-    ({ exportar: ${boton}, codigo: () => exportedHash, modo: () => modalMode })`, {
+    ({ exportar: ${boton}, bajar: downloadHash, codigo: () => exportedHash, modo: () => modalMode, sync: () => syncOn })`, {
     window, PROGRESS_EVENT: 'kaixo:progress', URL_VALORAR_ANDROID: '',
     onMount(f) { montar = f; },
-    canRequestReview: no, canCloudSync: no, isCloudSyncEnabled: no, nativePlatform: no,
+    canRequestReview: no, canCloudSync: no, isCloudSyncEnabled: () => nube.on, nativePlatform: no, hasUnsavedProgress: no,
+    // Como el de verdad: el logro nuevo avisa en el acto y el panel se repinta.
+    unlockAchievements: () => { window.dispatchEvent(new Event('kaixo:progress')); },
+    Blob: class { constructor(x) { bajado.push(...x); } }, URL: { createObjectURL: no, revokeObjectURL: no }, Date,
+    document: { createElement: () => ({ click() {}, remove() {} }), body: { appendChild() {} } },
     isStorageAvailable: () => true, readIndex: () => ({}), appStoreReviewUrl: () => '', t: (_, k) => k,
     todayKey: () => '2026-12-27',
     getProgress: () => ({ ...disco }), exportHash: async (x) => { await esperaCodigo.shift(); return `P1.${x.lecciones}`; },
   });
-  return { ...p, abrir: () => montar(), disco, window };
+  return { ...p, abrir: () => montar(), disco, window, bajado, nube };
 }
 const espera = () => new Promise(setImmediate);
 
@@ -58,4 +63,33 @@ test('si el primer cálculo acaba después del segundo, no pisa el código nuevo
   p.exportar(); await espera();
   lento.resolve(); await espera();
   assert.equal(p.codigo(), 'P1.2');
+});
+
+test('mientras se recalcula no hay código que copiar: el de antes ya no vale', async () => {
+  const lento = Promise.withResolvers();
+  const p = panel([null, lento.promise]);
+  p.abrir(); await espera();
+  p.disco.lecciones = 2;
+  p.exportar();
+  assert.equal(p.codigo(), '');
+  lento.resolve(); await espera();
+  assert.equal(p.codigo(), 'P1.2');
+  // Los tres botones esperan a que lo haya.
+  assert.equal(fuente.match(/disabled=\{!exportedHash\}/g).length, 3);
+});
+
+test('descargar guarda el código aunque el logro de exportar repinte el panel', async () => {
+  const p = panel();
+  p.abrir(); await espera();
+  p.bajar();
+  assert.deepEqual(p.bajado, ['P1.1']);
+});
+
+test('si la copia se apaga desde otro dispositivo, el interruptor lo enseña', async () => {
+  const p = panel([], { on: true });
+  p.abrir(); await espera();
+  assert.equal(p.sync(), true);
+  p.nube.on = false;
+  p.window.dispatchEvent(new Event('kaixo:progress')); await espera();
+  assert.equal(p.sync(), false);
 });

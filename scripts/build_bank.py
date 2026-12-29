@@ -509,6 +509,8 @@ RE_HABITUAL = r"\w+(?:tzen|ten) (?:dut|naiz|dugu|gara|du|da)\b"
 RE_FUTURO = r"\w+[kg]o (?:naiz|dut|dugu|gara|da|du|zara|duzu)\b"
 # En JavaScript `\w` no incluye la ñ: sin `\p{L}`, «Iruñean» no contaba como lugar.
 RE_INESIVO = r"[\w\p{L}]{3,}(?:ean|ian|oan|uan|etan)\b"
+# «Bilbon bizi naiz», «Gasteizen»: lugares que no acaban como los de arriba (y «-kin bizi» no lo es).
+RE_BIZILEKUA = r"[\w\p{L}]{2,}(?:[^i\s]|[^k\s]i)n bizi\b"
 
 SEED_WRITINGS = [
     {
@@ -614,7 +616,7 @@ SEED_WRITINGS = [
              "rule": {"kind": "any", "re": [RE_HABITUAL]}},
             {"label": "Algo de HOY en perfecto (ikusi dut, jan dugu…)",
              "rule": {"kind": "any",
-                      "re": [r"\b(?!nahi |behar |ezin )\w+(?:tu|du|i|n) (?:dut|dugu)\b"]}},
+                      "re": [r"\b(?!nahi |behar |ezin |\w+t[zs]?en )\w+(?:tu|du|i|n) (?:dut|dugu)\b"]}},
             {"label": "Cuándo vuelves, en futuro (itzuliko naiz…)",
              "rule": {"kind": "any", "re": [RE_FUTURO]}},
             {"label": "5 frases o más", "rule": {"kind": "sentences", "n": 5}},
@@ -627,7 +629,7 @@ SEED_WRITINGS = [
                 "hay.",
         "model": "<p>Iruñean bizi naiz, pisu batean. Etxeak hiru logela ditu eta bi komun. Nire logela "
                  "handia da eta leiho handi bat dauka — asko gustatzen zait. Sukaldean mahai bat, lau "
-                 "aulki eta hozkailu zahar bat daude. Balkoirik ez daukagu, baina berdin da: etxe polita "
+                 "aulki eta hozkailu zahar bat daude. Balkoirik ez daukagu. Baina berdin da: etxe polita "
                  "da!</p>",
         "checks": [
             {"label": "dago / daude para lo que hay",
@@ -636,7 +638,7 @@ SEED_WRITINGS = [
              "rule": {"kind": "any",
                       "re": [r"\b(?:bat|bi|hiru|lau|bost|sei|zazpi|zortzi|bederatzi|hamar) \w+"]}},
             {"label": "El -n de lugar (sukaldean, Iruñean…)",
-             "rule": {"kind": "any", "re": [RE_INESIVO]}},
+             "rule": {"kind": "any", "re": [RE_INESIVO, RE_BIZILEKUA, r"\b(?:bilbo|gasteize)n\b"]}},
             {"label": "Algo que NO hay (ez dago / ez daukat / -rik)",
              "rule": {"kind": "any",
                       "re": [r"ez dago", r"ez daukat", r"ez dut", r"ez daukagu", r"\w+rik\b"]}},

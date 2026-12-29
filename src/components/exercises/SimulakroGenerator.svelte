@@ -21,10 +21,15 @@
 
   const BANKS = import.meta.glob('../../data/bank/a1.*.json');
   let bank: any = null;
+  let bankFailed = false;
   onMount(async () => {
     const key = `../../data/bank/a1.${locale}.json`;
     const load = BANKS[key] ?? BANKS['../../data/bank/a1.es.json'];
-    bank = ((await load()) as any).default;
+    try {
+      bank = ((await load()) as any).default;
+    } catch {
+      bankFailed = true;
+    }
   });
 
   type Rnd = () => number;
@@ -152,7 +157,9 @@
   const ES_WORDS = /\b(el|la|los|las|un|una|de|del|que|y|es|soy|estoy|tengo|vivo|llamo|con|para|por|pero|muy|hola|gracias|años|anos|trabajo|casa|me gusta)\b/i;
 
   function evalRule(rule: Rule, raw: string): boolean {
-    const text = (raw ?? '').toLowerCase().replace(/\s+/g, ' ').trim();
+    // En iPhone y Mac la ñ puede llegar partida en dos (n + tilde).
+    raw = (raw ?? '').normalize('NFC');
+    const text = raw.toLowerCase().replace(/\s+/g, ' ').trim();
     if (!text) return false;
     switch (rule.kind) {
       case 'sentences':
@@ -185,6 +192,7 @@
   //    visible solo tras responder sus 4 preguntas ──
   let lsPlays = 0;
   let lsPlaying = false;
+  let lsFailed = false;
   let lsShowTranscript = false;
   let lsAudio: HTMLAudioElement | null = null;
   $: lsMax = bank?.blueprint.entzumena.plays ?? 2;
@@ -192,13 +200,19 @@
 
   function playListening() {
     if (!exam || lsPlays >= lsMax || lsPlaying) return;
-    lsPlays += 1;
     lsPlaying = true;
+    lsFailed = false;
     lsAudio?.pause();
-    lsAudio = new Audio(`/audio/eu/${exam.listening.audio}`);
-    lsAudio.onended = () => { lsPlaying = false; };
-    lsAudio.onerror = () => { lsPlaying = false; };
-    lsAudio.play().catch(() => { lsPlaying = false; });
+    const audio = (lsAudio = new Audio(`/audio/eu/${exam.listening.audio}`));
+    // Con otro simulacro ya generado, lo que diga el audio del anterior no cuenta.
+    const mine = (fn: () => void) => () => { if (lsAudio === audio) fn(); };
+    audio.onended = mine(() => { lsPlaying = false; });
+    audio.onerror = mine(() => { lsPlaying = false; });
+    // La escucha se gasta cuando empieza a sonar, no al pulsar.
+    audio.play().then(
+      mine(() => { lsPlays += 1; }),
+      mine(() => { lsPlaying = false; lsFailed = true; }),
+    );
   }
 
   const AUTO_N = 4 + 6 + 8 + 1 + 2; // entzumena + lectura + gramática + tarjetas + 2 parejas
@@ -223,7 +237,8 @@
     seed = newSeed();
     auto = {}; texts = {}; showModel = {};
     lsAudio?.pause();
-    lsPlays = 0; lsPlaying = false; lsShowTranscript = false;
+    lsAudio = null;
+    lsPlays = 0; lsPlaying = false; lsFailed = false; lsShowTranscript = false;
     history.replaceState(null, '', `?s=${seed}`);
     haptic('light');
     scrollTo({ top: 0, behavior: 'smooth' });
@@ -251,7 +266,14 @@
     <p class="sim-note">{t(locale, 'sim.note')}</p>
   </header>
 
-  {#if !exam}
+  {#if bankFailed}
+    <!-- Se recarga la página entera: hay navegadores que no repiten una importación fallida.
+         La semilla va en la dirección, así que sale el mismo simulacro. -->
+    <section class="atala">
+      <p role="alert">{t(locale, 'review.offline')}</p>
+      <button class="btn btn-primary" on:click={() => location.reload()}>{t(locale, 'gym.retry')}</button>
+    </section>
+  {:else if !exam}
     <section class="atala"><p class="sim-loading">⏳ {t(locale, 'sim.loading')}</p></section>
   {:else}
   {#key seed}
@@ -266,6 +288,7 @@
           </button>
           <span class="ls-hint">{tf(locale, 'sim.play.hint', lsMax)}</span>
         </div>
+        {#if lsFailed}<p role="alert">{t(locale, 'review.offline')}</p>{/if}
         {#each exam.listening.questions as q (q.id)}
           <MultipleChoice id={q.id} prompt={q.prompt} options={q.options} answer={q.answer}
             explanation={q.explanation} {locale} on:result={onPoint} />

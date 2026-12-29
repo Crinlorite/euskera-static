@@ -14,6 +14,7 @@
   import MultipleChoice from '../exercises/MultipleChoice.svelte';
   import FillInBlank from '../exercises/FillInBlank.svelte';
   import MatchPairs from '../exercises/MatchPairs.svelte';
+  import SaveWarning from './SaveWarning.svelte';
 
   // Sesión de repaso: lo vencido de la cola (src/lib/review.ts), uno a uno, con
   // los mismos componentes de la lección. El índice de lecciones va en la página
@@ -43,6 +44,8 @@
   let remaining = 0;
   // Lo último que se intentó empezar, para reintentar tras un fallo de red.
   let pending: ReviewItem[] | null = null;
+  /** Ha faltado por cargar alguna unidad de esta sesión. */
+  let partial = false;
   let exEl: HTMLElement | undefined;
 
   $: current = phase === 'session' ? items[i] : undefined;
@@ -79,6 +82,12 @@
     index = readIndex();
     scope = scopeFromSearch(location.search);
     load();
+    // La página puede quedarse abierta de un día para otro: al volver, lo que toca hoy.
+    const onShow = () => {
+      if (document.visibilityState === 'visible' && (phase === 'ready' || phase === 'empty')) load();
+    };
+    document.addEventListener('visibilitychange', onShow);
+    return () => document.removeEventListener('visibilitychange', onShow);
   });
 
   /**
@@ -92,7 +101,12 @@
     const unitIds = [...new Set(list.map((it) => index[it.lessonKey]?.u).filter((u): u is string => !!u))];
     let found: SessionItem[];
     try {
-      const data = await Promise.all(unitIds.map(unitData));
+      // Sin conexión puede faltar alguna unidad: se repasa con las que haya. Lo que no
+      // salga sigue pendiente.
+      const loads = await Promise.allSettled(unitIds.map(unitData));
+      const data = loads.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
+      partial = data.length < loads.length;
+      if (partial && !data.length) throw new Error('offline');
       const defs = new Map<string, Omit<SessionItem, 'requeued'>>();
       for (const d of data) {
         for (const l of d.lessons) {
@@ -110,7 +124,9 @@
     }
     pending = null;
     if (!found.length) {
-      phase = 'empty';
+      // Vacío de verdad solo si se ha podido mirar todo.
+      if (partial) pending = list;
+      phase = partial ? 'error' : 'empty';
       return;
     }
     items = found;
@@ -174,6 +190,7 @@
 </script>
 
 <section class="review">
+  <SaveWarning {locale} />
   {#if phase === 'ready'}
     <p class="intro">{t(locale, 'review.intro')}</p>
     <p class="count">{tf(locale, 'lesson.toreview', queue.length)}</p>
@@ -193,6 +210,7 @@
       </div>
     {/if}
   {:else if phase === 'session' && current}
+    {#if partial}<p class="error" role="status">{t(locale, 'review.offline')}</p>{/if}
     <p class="meta"><span class="pos">{step + 1} / {planned}</span> · <a href={current.href}>{@html inlineMd(current.title, esRtl(locale))}</a></p>
     <div class="ex-slot" tabindex="-1" bind:this={exEl}>
       {#key `${current.ex.id}:${round}`}

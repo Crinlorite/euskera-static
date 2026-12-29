@@ -3,12 +3,14 @@ import { addDays, todayKey } from '../lib/dates.ts';
 import { BOX_DUE_DAYS, GRADUATED_BOX } from '../lib/review.ts';
 import { clampGoal, sanitizeActivity } from '../lib/activity.ts';
 import { exportHash as encodeHash, decodeHash, SUPPORTED_SCHEMA } from './progress-hash.ts';
-import { mergeLesson, mergeProgress } from './progress-merge.ts';
+import { mergeLesson, mergeProgress, sameProgress } from './progress-merge.ts';
 
 export const STORAGE_KEY = 'euskera-static.progress.v1';
 export const SCHEMA_VERSION = 1 as const;
 /** Evento en `window` tras cada `setProgress` (para refrescar en vivo lo que pinte progreso). */
 export const PROGRESS_EVENT = 'kaixo:progress';
+/** Evento en `window` cuando un guardado falla o vuelve a funcionar (ver `hasUnsavedProgress`). */
+export const SAVED_EVENT = 'kaixo:saved';
 
 // Seguimos en schemaVersion 1 a propósito: todo lo nuevo son campos OPCIONALES.
 // Un cliente con el JS viejo en caché vaciaría un blob v2, pero conserva los
@@ -96,6 +98,9 @@ export function isStorageAvailable(): boolean {
 
 let saveTimer: ReturnType<typeof setTimeout> | null = null;
 let pendingSave: ProgressV1 | null = null;
+/** Lo último que esta pestaña dejó en disco: si otra lo pisa, se vuelve a juntar. */
+let lastWritten: ProgressV1 | null = null;
+let saveFailed = false;
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x));
 
 function readStored(): ProgressV1 | null {
@@ -119,12 +124,27 @@ export function getProgress(): ProgressV1 {
   return readStored() ?? emptyProgress();
 }
 
+/** La hora de ahora, siempre posterior a `prev` aunque el reloj haya retrocedido. */
+function nowAfter(prev?: string): string {
+  const now = new Date().toISOString();
+  const t = Date.parse(prev ?? '');
+  // Más allá del año 9999 la fecha ISO deja de ordenarse como texto: esa no se sigue.
+  return prev && prev >= now && t < Date.UTC(9999, 11, 31) ? new Date(t + 1).toISOString() : now;
+}
+
+/** El último guardado no cupo o está bloqueado: lo de esta visita solo vive en memoria. */
+export const hasUnsavedProgress = (): boolean => saveFailed;
+
 /**
  * Guarda con debounce de 500 ms. Sin localStorage (modo invitado, bloqueado) el
  * progreso queda en memoria durante la sesión: `getProgress()` lo sigue viendo.
+ *
+ * La fecha avanza siempre, también sobre una copia con fecha futura (un reloj
+ * adelantado): si no, iCloud la seguiría viendo más nueva y pediría fusionarla sin
+ * parar. `at`: la fecha que hay que dejar cuando el guardado no aporta nada nuevo.
  */
-export function setProgress(p: ProgressV1) {
-  p.lastUpdated = new Date().toISOString();
+export function setProgress(p: ProgressV1, at?: string) {
+  p.lastUpdated = at ?? nowAfter(p.lastUpdated);
   pendingSave = p;
   if (saveTimer) clearTimeout(saveTimer);
   saveTimer = setTimeout(flushPendingSave, 500);
@@ -142,8 +162,8 @@ export function setProgress(p: ProgressV1) {
 export function saveNow(): boolean { return flushPendingSave(); }
 
 // Ojo si algún día se añade «borrar progreso»: debe escribir directamente en
-// localStorage y poner `pendingSave = null`; si no, la fusión de aquí abajo
-// resucitaría lo borrado.
+// localStorage y poner `pendingSave` y `lastWritten` a null; si no, la fusión de
+// aquí abajo resucitaría lo borrado.
 function flushPendingSave() {
   if (saveTimer) { clearTimeout(saveTimer); saveTimer = null; }
   if (pendingSave === null) return true;
@@ -155,7 +175,12 @@ function flushPendingSave() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
     written = true;
+    lastWritten = progress;
   } catch { /* storage lleno, bloqueado o inexistente */ }
+  if (saveFailed === written) {
+    saveFailed = !written;
+    if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent(SAVED_EVENT));
+  }
   const lessonsCompleted = Object.values(progress.lessons).filter((l) => l.status === 'completed').length;
   nativeSaveProgress({
     streak: progress.streak.current,
@@ -178,11 +203,15 @@ if (typeof window !== 'undefined') {
     if (document.visibilityState === 'hidden') flushPendingSave();
   });
   // Otra pestaña escribió: lo pendiente de esta se fusiona ya con ello, para que
-  // las lecturas de aquí lo vean antes del siguiente guardado.
+  // las lecturas de aquí lo vean antes del siguiente guardado. Y si las dos guardaron
+  // a la vez, la otra pudo pisar lo nuestro sin haberlo leído: se junta y se guarda.
   window.addEventListener('storage', (e) => {
-    if (e.key !== STORAGE_KEY || !pendingSave) return;
+    if (e.key !== STORAGE_KEY) return;
     const stored = readStored();
-    if (stored) pendingSave = mergeProgress(pendingSave, stored);
+    if (!stored) return;
+    const all = lastWritten ? mergeProgress(stored, lastWritten) : stored;
+    if (pendingSave) pendingSave = mergeProgress(pendingSave, all);
+    else if (!sameProgress(all, stored)) setProgress(all);
   });
 }
 
@@ -343,7 +372,9 @@ export function recordExerciseResult(
   const s = Math.round(score);
   ex.attempts += 1;
   ex.bestScore = Math.max(ex.bestScore, s);
-  ex.lastAttemptAt = new Date().toISOString();
+  // Posterior al intento anterior aunque se haya corregido la hora: la fusión se queda
+  // con el más reciente, y un acierto no puede perder contra el fallo de antes.
+  ex.lastAttemptAt = nowAfter(ex.lastAttemptAt);
   ex.lastScore = s;
   if (graded) {
     if (s < 100) {

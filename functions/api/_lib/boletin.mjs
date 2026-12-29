@@ -134,11 +134,12 @@ export async function enviaConfirmacion({ claveApi, secreto, api = fetch }, alta
 /**
  * Mete el correo confirmado en la lista de su idioma. Si ya estaba (o se había
  * dado de baja y vuelve), se actualiza y se cambia de lista si eligió otro idioma.
+ * La baja se levanta lo último: si algo falla por el camino, sigue de baja.
  */
 export async function altaContacto({ claveApi, segmentos, api = fetch }, { correo, idioma, texto }, ahora = Date.now()) {
   const ruta = `/contacts/${encodeURIComponent(correo)}`;
   const properties = { idioma, alta: diaUTC(ahora), texto };
-  const previo = await pide(api, claveApi, 'PATCH', ruta, { unsubscribed: false, properties });
+  const previo = await pide(api, claveApi, 'PATCH', ruta, { properties });
   if (previo.status === 404) {
     const r = await pide(api, claveApi, 'POST', '/contacts', {
       email: correo, unsubscribed: false, properties, segments: [{ id: segmentos[idioma] }],
@@ -150,5 +151,6 @@ export async function altaContacto({ claveApi, segmentos, api = fetch }, { corre
   const mete = await pide(api, claveApi, 'POST', `${ruta}/segments/${segmentos[idioma]}`);
   if (!mete.ok) return false;
   const saca = await pide(api, claveApi, 'DELETE', `${ruta}/segments/${segmentos[otro]}`);
-  return saca.ok || saca.status === 404;
+  if (!saca.ok && saca.status !== 404) return false;
+  return (await pide(api, claveApi, 'PATCH', ruta, { unsubscribed: false })).ok;
 }

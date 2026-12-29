@@ -71,7 +71,11 @@ test('3. la fusión vieja y la nueva coinciden en 200 pares sin campos nuevos', 
     const b = g.progress();
     // Con el mismo día de estudio la regla cambia a propósito (antes ganaba `local`).
     if ((a.streak.lastStudiedDate || '') === (b.streak.lastStudiedDate || '')) continue;
-    assert.deepEqual(comoJSON(newMerge(a, b)), comoJSON(oldMerge(a, b)), `par ${comparados}`);
+    const nueva = comoJSON(newMerge(a, b));
+    const vieja = comoJSON(oldMerge(a, b));
+    // La racha puede salir más larga (junta los días de los dos lados), nunca más corta.
+    for (const k of ['current', 'longest']) assert.ok(nueva.streak[k] >= vieja.streak[k], `par ${comparados}: ${k}`);
+    assert.deepEqual({ ...nueva, streak: { ...vieja.streak, lastStudiedDate: nueva.streak.lastStudiedDate } }, vieja, `par ${comparados}`);
     comparados += 1;
   }
 });

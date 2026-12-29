@@ -29,3 +29,28 @@ test('los nombres con ñ (Iruñean, Iruñera) cuentan en las redacciones, en tod
     assert.ok(!evalRule(casos, 'Gu lagunak gara amarekin.'), f);
   }
 });
+
+test('el lugar donde se vive cuenta también con Bilbon y Gasteizen, y con la ñ partida en dos', () => {
+  for (const [f, banco] of bancos) {
+    const lugar = banco.writings.find((w) => w.id === 'wr-etxea').checks[2].rule;
+    for (const x of ['Bilbon bizi naiz.', 'Bizi naiz Gasteizen.', 'Zarautzen bizi gara.', 'Iruñean bizi naiz.'.normalize('NFD')]) {
+      assert.ok(evalRule(lugar, x), `${f}: ${x}`);
+    }
+    for (const x of ['Lagunekin bizi naiz.', 'Etxea handia da.', 'Ondo bizi naiz.']) assert.ok(!evalRule(lugar, x), `${f}: ${x}`);
+  }
+});
+
+test('la postal pide algo hecho hoy: lo de cada día no vale por ello', () => {
+  for (const [f, banco] of bancos) {
+    const hoy = banco.writings.find((w) => w.id === 'wr-postala').checks[2].rule;
+    for (const x of ['Goizetan paseatzen dugu.', 'Kafea hartzen dut.', 'Liburuak erosten ditut eta kirola egiten dut.']) assert.ok(!evalRule(hoy, x), `${f}: ${x}`);
+    for (const x of ['Gaur Aquariuma ikusi dugu.', 'Arraina jan dut.', 'Opari bat erosi dut.', 'Mendian ibili naiz eta argazkiak egin ditut, eta kafea hartu dut.']) assert.ok(evalRule(hoy, x), `${f}: ${x}`);
+  }
+});
+
+test('cada modelo cumple todo lo que pide su propia redacción', () => {
+  for (const [f, banco] of bancos) for (const w of banco.writings) {
+    const texto = w.model.replace(/<[^>]+>/g, '');
+    for (const c of w.checks) assert.ok(evalRule(c.rule, texto), `${f} ${w.id}: ${c.label}`);
+  }
+});

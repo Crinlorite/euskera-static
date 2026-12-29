@@ -39,10 +39,23 @@ export function mergeProgress(local: ProgressV1, remote: ProgressV1): ProgressV1
   // Respuestas por día: máximo, nunca suma (la misma actividad llega por los dos lados).
   if (local.activity || remote.activity) {
     out.activity = mergeRecords(local.activity ?? {}, remote.activity ?? {}, (x, y) => Math.max(x, y));
-    joinStreaks(out.streak, [local.streak, remote.streak], out.activity);
   }
+  // También sin `activity` (dos copias antiguas): las rachas ya dicen qué días abarcan.
+  joinStreaks(out.streak, [local.streak, remote.streak], out.activity ?? {});
   return out;
 }
+
+/** ¿Es el mismo progreso? Sin mirar fechas de guardado ni preferencias, que son del dispositivo. */
+export function sameProgress(a: ProgressV1, b: ProgressV1): boolean {
+  const key = (p: ProgressV1) => stable([p.lessons, p.streak, p.achievements ?? {}, p.activity ?? {}]);
+  return key(a) === key(b);
+}
+
+/** JSON con las claves en orden: dos fusiones iguales pueden traerlas en otro. */
+const stable = (x: unknown): string => JSON.stringify(x, (_k, v) =>
+  v && typeof v === 'object' && !Array.isArray(v)
+    ? Object.fromEntries(Object.entries(v).sort(([m], [n]) => (m < n ? -1 : 1)))
+    : v);
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 

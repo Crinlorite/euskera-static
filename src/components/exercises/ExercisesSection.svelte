@@ -4,6 +4,7 @@
   import FillInBlank from './FillInBlank.svelte';
   import Flashcards from './Flashcards.svelte';
   import MatchPairs from './MatchPairs.svelte';
+  import SaveWarning from '../progress/SaveWarning.svelte';
   import { recordExerciseResult, recordLessonRead, recordLessonCompleted, getProgress, unlockAchievements } from '../../stores/progress';
   import { lessonAchievements } from '../../lib/achievements';
   import { achievementIcon, achievementTitle } from '../../lib/achievement-text';
@@ -225,6 +226,7 @@
       </div>
     </div>
   {/if}
+  <SaveWarning {locale} />
 </section>
 
 <style>

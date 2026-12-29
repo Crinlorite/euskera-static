@@ -80,11 +80,17 @@ test('confirmar: alta nueva, vuelta tras una baja y cambio de idioma', async () 
   let [ok, ll] = await corre([404, 201]);
   assert.equal(ok, true);
   assert.deepEqual(ll[1], ['POST', '/contacts', { email: 'ane+x@example.com', unsubscribed: false, properties, segments: [{ id: 'S-EN' }] }]);
-  [ok, ll] = await corre([200, 200, 404]);
+  [ok, ll] = await corre([200, 200, 404, 200]);
   assert.equal(ok, true);
   const ruta = '/contacts/ane%2Bx%40example.com';
-  assert.deepEqual(ll, [['PATCH', ruta, { unsubscribed: false, properties }], ['POST', `${ruta}/segments/S-EN`, null], ['DELETE', `${ruta}/segments/S-ES`, null]]);
-  for (const e of [[500], [404, 422], [200, 500], [200, 200, 500]]) assert.equal((await corre(e))[0], false, String(e));
+  assert.deepEqual(ll, [['PATCH', ruta, { properties }], ['POST', `${ruta}/segments/S-EN`, null], ['DELETE', `${ruta}/segments/S-ES`, null], ['PATCH', ruta, { unsubscribed: false }]]);
+  for (const e of [[500], [404, 422], [200, 500], [200, 200, 500], [200, 200, 200, 500]]) {
+    const caso = String(e);
+    [ok, ll] = await corre([...e]);
+    assert.equal(ok, false, caso);
+    // Quien se dio de baja y no completa la vuelta sigue de baja.
+    if (e[0] !== 404 && e.length < 4) assert.ok(!ll.some(([, , c]) => c && 'unsubscribed' in c), caso);
+  }
 });
 
 test('las funciones no leen ni la IP ni el navegador, y sin configurar no hacen nada', () => {

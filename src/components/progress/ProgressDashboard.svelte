@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { appStoreReviewUrl } from '../../lib/appstore';
   import {
-    getProgress, exportHash, importHash, isStorageAvailable, unlockAchievements, setWeeklyGoal, PROGRESS_EVENT,
+    getProgress, exportHash, importHash, isStorageAvailable, unlockAchievements, setWeeklyGoal, hasUnsavedProgress, PROGRESS_EVENT,
     type ProgressV1,
   } from '../../stores/progress';
   import { t, tf, tp } from '../../i18n/ui';
@@ -131,7 +131,7 @@
     enAndroid = nativePlatform() === 'android';
     showSync = canCloudSync();
     syncOn = isCloudSyncEnabled();
-    if (!isStorageAvailable()) {
+    if (!isStorageAvailable() || hasUnsavedProgress()) {
       banner = t(locale, 'guest.banner');
     }
     index = readIndex();
@@ -148,7 +148,10 @@
 
   async function refresh() {
     today = todayKey();
+    // iCloud puede haberla apagado desde otro dispositivo con esta página abierta.
+    syncOn = isCloudSyncEnabled();
     const p = (progress = getProgress());
+    exportedHash = ''; // hasta tener el código nuevo no se puede copiar el de antes
     const code = await exportHash(p);
     if (progress === p) exportedHash = code; // si entretanto hubo otro repintado, manda el suyo
   }
@@ -158,16 +161,19 @@
     modalMode = 'export';
   }
 
-  async function copyHash() {
+  // El logro de exportar cambia el progreso y vacía `exportedHash` hasta recalcularlo:
+  // cada acción se queda antes con el código que se ve.
+  async function copyHash(code = exportedHash) {
     if (typeof navigator === 'undefined') return;
-    await navigator.clipboard.writeText(exportedHash);
+    await navigator.clipboard.writeText(code);
     banner = t(locale, 'common.copy') + ' ✓';
     unlockAchievements(['first-export']);
   }
 
   function downloadHash() {
+    const code = exportedHash;
     unlockAchievements(['first-export']);
-    const blob = new Blob([exportedHash], { type: 'text/plain' });
+    const blob = new Blob([code], { type: 'text/plain' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
@@ -179,19 +185,20 @@
   }
 
   async function shareHash() {
-    if (shareProgress(exportedHash)) return;
+    const code = exportedHash;
+    if (shareProgress(code)) return;
     unlockAchievements(['first-export']);
     if (typeof navigator !== 'undefined' && (navigator as Navigator & { share?: (data: { title?: string; text?: string }) => Promise<void> }).share) {
       try {
         await (navigator as Navigator & { share: (data: { title?: string; text?: string }) => Promise<void> }).share({
           title: 'Mi progreso de euskera',
-          text: exportedHash,
+          text: code,
         });
       } catch {
         /* user cancelled */
       }
     } else {
-      await copyHash();
+      await copyHash(code);
     }
   }
 
@@ -346,9 +353,9 @@
     <textarea readonly>{exportedHash}</textarea>
     <p class="help">{t(locale, 'progress.export.help')}</p>
     <div class="actions">
-      <button class="btn btn-primary" on:click={copyHash}>{t(locale, 'progress.export.copy')}</button>
-      <button class="btn btn-secondary" on:click={downloadHash}>{t(locale, 'progress.export.download')}</button>
-      <button class="btn btn-secondary" on:click={shareHash}>{t(locale, 'progress.export.share')}</button>
+      <button class="btn btn-primary" on:click={() => copyHash()} disabled={!exportedHash}>{t(locale, 'progress.export.copy')}</button>
+      <button class="btn btn-secondary" on:click={downloadHash} disabled={!exportedHash}>{t(locale, 'progress.export.download')}</button>
+      <button class="btn btn-secondary" on:click={shareHash} disabled={!exportedHash}>{t(locale, 'progress.export.share')}</button>
       <button class="btn btn-secondary" on:click={() => (modalMode = 'none')}>{t(locale, 'common.close')}</button>
     </div>
   </dialog>

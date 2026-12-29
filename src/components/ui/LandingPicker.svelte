@@ -10,15 +10,13 @@
   let mounted = false;
   let prefersReduce = false;
   let interval: ReturnType<typeof setInterval> | null = null;
-  let timeoutHandle: ReturnType<typeof setTimeout> | null = null;
 
   const all = Object.values(LANGUAGES);
 
   function startCountdown() {
+    // Sin animación no se ve la cuenta atrás ni el botón de esperar: que elija con calma.
     if (prefersReduce) {
-      timeoutHandle = setTimeout(() => {
-        if (!cancelled) window.location.href = redirectTo;
-      }, 600);
+      cancelled = true;
       return;
     }
     interval = setInterval(() => {
@@ -38,7 +36,6 @@
 
   onDestroy(() => {
     if (interval) clearInterval(interval);
-    if (timeoutHandle) clearTimeout(timeoutHandle);
   });
 
   function pickLocale(code: LocaleCode, status: string) {
@@ -54,14 +51,13 @@
   function cancelTimer() {
     cancelled = true;
     if (interval) clearInterval(interval);
-    if (timeoutHandle) clearTimeout(timeoutHandle);
   }
 </script>
 
 <div class="wrap">
   {#if mounted}
     <div class="countdown" class:hide={cancelled} aria-live="polite">
-      {#if !cancelled && !prefersReduce}
+      {#if !cancelled}
         <span class="countdown-text">
           Castellano · Spanish →
           <strong class="countdown-num" data-n={countdown}>{Math.max(0, countdown)}</strong>

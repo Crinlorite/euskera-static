@@ -13,12 +13,16 @@ export function hasEuAudio(text: string): boolean {
 
 let current: HTMLAudioElement | null = null;
 
-/** Reproduce la frase si está en el banco; false si no (→ fallback speak()). */
-export function playEu(text: string): boolean {
+/**
+ * Reproduce la frase si está en el banco; false si no (→ fallback speak()).
+ * `onFail`: estaba, pero no ha podido sonar (sin conexión y sin guardar).
+ */
+export function playEu(text: string, onFail?: () => void): boolean {
   const f = M[key(text)];
   if (!f) return false;
   current?.pause();
-  current = new Audio(`/audio/eu/${f}`);
-  current.play().catch(() => {});
+  const audio = (current = new Audio(`/audio/eu/${f}`));
+  // Si entretanto se ha pedido otra, la interrupción es a propósito.
+  audio.play().catch(() => { if (current === audio) onFail?.(); });
   return true;
 }

@@ -66,7 +66,7 @@
   <div class="card" role="button" tabindex="0" on:click={flip} on:keydown={flipKey}>
     {#if !flipped}
       <span class="front"><bdi dir="ltr">{deck[i].eu}</bdi></span>
-      {#if hasEuAudio(deck[i].eu) || canSpeak()}<button class="tts-btn" type="button" aria-label="Entzun" on:click|stopPropagation={() => { if (!playEu(deck[i].eu)) speak(deck[i].eu); }}>🔊</button>{/if}
+      {#if hasEuAudio(deck[i].eu) || canSpeak()}<button class="tts-btn" type="button" aria-label="Entzun" on:click|stopPropagation={() => { const eu = deck[i].eu; if (!playEu(eu, () => speak(eu))) speak(eu); }}>🔊</button>{/if}
       <small>{t(locale, 'exercise.flash.reveal')}</small>
     {:else}
       <span class="back">{@html inlineMd(deck[i].es, rtl)}</span>
