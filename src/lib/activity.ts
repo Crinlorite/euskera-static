@@ -42,15 +42,33 @@ interface WithDates {
   activity?: Record<string, number>;
 }
 
-function localDay(iso: string | undefined): string | null {
+function dayOf(iso: string | undefined): string | null {
   if (!iso) return null;
   const d = new Date(iso);
   return Number.isNaN(d.getTime()) ? null : todayKey(d);
 }
 
+/** Desde aquí toda respuesta apunta también su día en `activity` (margen sobre la fase 3). */
+const LOGGED_SINCE = Date.UTC(2026, 11, 1);
+const HOUR = 3_600_000;
+
+/**
+ * ¿Está ya en `activity` el día de esta hora? Allí figura el día del huso en que se
+ * estudió, que puede no ser el de este dispositivo: se mira en todos los husos posibles
+ * (de UTC−12 a UTC+14). Si no, un ejercicio hecho de noche contaría como dos días.
+ */
+function alreadyLogged(iso: string | undefined, activity: Record<string, number>): boolean {
+  const at = Date.parse(iso ?? '');
+  if (!(at >= LOGGED_SINCE)) return false;
+  const day = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+  return [at - 12 * HOUR, at, at + 14 * HOUR].some((ms) => activity[day(ms)] > 0);
+}
+
 /** Días de estudio que se deducen de lo guardado antes de la fase 3 (cota inferior). */
 export function derivedDays(p: WithDates): Set<string> {
   const out = new Set<string>();
+  const activity = p.activity ?? {};
+  const localDay = (iso: string | undefined) => (alreadyLogged(iso, activity) ? null : dayOf(iso));
   for (const l of Object.values(p.lessons ?? {})) {
     const c = localDay(l?.completedAt);
     if (c) out.add(c);

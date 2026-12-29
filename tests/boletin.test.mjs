@@ -139,3 +139,26 @@ test('el alta sale en la web y en Android, nunca en la app de iOS', () => {
   }
   for (const [l, tx] of Object.entries(TEXTOS)) assert.match(tx.privacidad, /\{\/A\} ?[(（][^)）]*(Android|androidos)/, l);
 });
+
+test('en la app de iPhone, ni los términos ni la privacidad nombran Google Play', () => {
+  const sinSpan = (s) => s.replace(/<span class="sin-ios">.*?<\/span>/g, '');
+  const terminos = lee('../src/pages/[locale]/terminos.astro');
+  const textos = terminos.slice(terminos.indexOf('const TEXTOS'), terminos.indexOf('const tx ='));
+  assert.match(textos, /Google Play/);
+  assert.doesNotMatch(sinSpan(textos), /Google|Android/);
+  const pagina = lee('../src/pages/[locale]/privacidad.astro');
+  assert.match(pagina, /<li class="sin-ios" set:html=\{t\(locale, 'priv\.s4\.li4'\)\}/);
+  const [, patron] = pagina.match(/replace\(\/(.+?)\/, '<span class="sin-ios">/);
+  for (const l of ACTIVE_LOCALES) {
+    const queda = t(l, 'priv.intro').replace(new RegExp(patron), '');
+    assert.notEqual(queda, t(l, 'priv.intro'), l);
+    assert.doesNotMatch(queda, /Google Play/, l);
+  }
+});
+
+test('los criterios de las redacciones dicen si se cumplen, en cada idioma', () => {
+  for (const l of ACTIVE_LOCALES) {
+    assert.notEqual(t(l, 'sim.write.met'), t(l, 'sim.write.unmet'), l);
+    assert.ok(t(l, 'sim.write.unmet') !== 'sim.write.unmet', l);
+  }
+});

@@ -341,6 +341,26 @@ export function recordLessonCompleted(lessonKey: string): ProgressV1 {
   return p;
 }
 
+/**
+ * Marca como completadas las lecciones con todos sus ejercicios hechos que aún no lo
+ * estén: pasa al juntar dos dispositivos que hicieron una parte cada uno. La fecha es
+ * la del último ejercicio, así que cada dispositivo llega al mismo resultado.
+ */
+export function completeFinished(index: Record<string, { ex: string[] }>): boolean {
+  const p = getProgress();
+  let changed = false;
+  for (const [id, { ex }] of Object.entries(index)) {
+    const l = p.lessons[id];
+    if (!l || l.status === 'completed' || !ex.length) continue;
+    if (!ex.every((e) => (l.exercises[e]?.attempts ?? 0) > 0)) continue;
+    l.status = 'completed';
+    l.completedAt ||= ex.map((e) => l.exercises[e].lastAttemptAt || '').sort().at(-1) || new Date().toISOString();
+    changed = true;
+  }
+  if (changed) setProgress(p);
+  return changed;
+}
+
 /** Meta semanal (1..7). Lo no numérico se ignora; el mismo valor no guarda. */
 export function setWeeklyGoal(days: number): ProgressV1 {
   const p = getProgress();

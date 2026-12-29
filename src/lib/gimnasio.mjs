@@ -122,16 +122,18 @@ export function palabras(texto) {
     .filter(Boolean);
 }
 
+const una = (s) => s.replace(/r{2,}/g, 'R').replace(/(.)\1+/g, '$1');
+
 /**
  * La palabra como suena, para no castigar la ortografía del reconocedor: la h es
- * muda, z suena como s, tz como ts, b como v, «ll» como «il»…
+ * muda, z suena como s, tz como ts, b como v, «ll» como «il»… Las letras repetidas son
+ * una, menos la rr: «ere» y «erre» son palabras distintas.
  */
 export function comoSuena(w) {
-  return w
+  return una(w
     .replace(/tx/g, 'C').replace(/tz|ts/g, 'T')
     .replace(/h/g, '').replace(/z/g, 's').replace(/v/g, 'b')
-    .replace(/qu/g, 'k').replace(/c/g, 'k').replace(/ll/g, 'il').replace(/y/g, 'i')
-    .replace(/(.)\1+/g, '$1');
+    .replace(/qu/g, 'k').replace(/c/g, 'k').replace(/ll/g, 'il').replace(/y/g, 'i'));
 }
 
 /**
@@ -145,7 +147,7 @@ export function entendidas(objetivo, oido) {
   const n = a.length, m = b.length;
   // mejor[i][j] = [palabras acertadas desde aquí, cuántas de a, cuántas de b]
   const mejor = Array.from({ length: n + 1 }, () => Array.from({ length: m + 1 }, () => [0, 0, 0]));
-  const junta = (l, i, k) => l.slice(i, i + k).join('').replace(/(.)\1+/g, '$1');
+  const junta = (l, i, k) => una(l.slice(i, i + k).join(''));
   for (let i = n - 1; i >= 0; i--) {
     for (let j = m - 1; j >= 0; j--) {
       let r = [mejor[i + 1][j][0], 1, 0];

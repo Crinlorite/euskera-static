@@ -344,9 +344,10 @@
       <h2><bdi dir="ltr">🖊️ 4 · Idazmena</bdi></h2>
       {#each exam.writings as w, wi (w.id)}
         <article class="writing">
-          <h3><bdi dir="ltr">{wi + 1}. ataza — {w.title}</bdi> <span class="pts">({t(locale, 'sim.write.points')})</span></h3>
-          <p class="w-task">{@html esRtl(locale) ? euskeraEnLinea(w.task) : w.task}</p>
-          <textarea rows="6" dir="ltr" lang="eu" placeholder="Idatzi hemen…" bind:value={texts[w.id]}></textarea>
+          <h3 id={`${w.id}-h`}><bdi dir="ltr">{wi + 1}. ataza — {w.title}</bdi> <span class="pts">({t(locale, 'sim.write.points')})</span></h3>
+          <p class="w-task" id={`${w.id}-t`}>{@html esRtl(locale) ? euskeraEnLinea(w.task) : w.task}</p>
+          <textarea rows="6" dir="ltr" lang="eu" placeholder="Idatzi hemen…"
+            aria-labelledby={`${w.id}-h`} aria-describedby={`${w.id}-t`} bind:value={texts[w.id]}></textarea>
           <button class="btn btn-secondary w-toggle"
             on:click={() => { showModel[w.id] = !showModel[w.id]; }}>
             {showModel[w.id] ? 'Ezkutatu eredua' : 'Erakutsi eredua'}
@@ -360,6 +361,7 @@
               {@const ok = evalRule(c.rule, texts[w.id] ?? '')}
               <li class:ok>
                 <span class="w-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span>
+                <span class="sr-only">{t(locale, ok ? 'sim.write.met' : 'sim.write.unmet')}:</span>
                 <span><bdi>{c.label}</bdi></span>
               </li>
             {/each}

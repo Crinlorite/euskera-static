@@ -220,3 +220,12 @@ test('las cabeceras de la web dejan usar el microfono a la propia pagina', () =>
   const h = readFileSync(new URL('../public/_headers', import.meta.url), 'utf8');
   assert.match(h, /Permissions-Policy:.*microphone=\(self\)/);
 });
+
+test('«ere» y «erre» son palabras distintas, también si llegan partidas', () => {
+  assert.deepEqual(entendidas('hala ere', 'Hala erre.'), [true, false]);
+  assert.deepEqual(entendidas('erre ohi nuen', 'Ere ohi nuen.'), [false, true, true]);
+  assert.ok(todo('erre ohi nuen', 'Erre ohi nuen.'));
+  assert.ok(todo('hurrengora arte!', 'Hur rengora arte.'));
+  // Las demás letras repetidas siguen sin contar.
+  assert.ok(todo('ile kizkurra', 'Ille kizzkurra.'));
+});

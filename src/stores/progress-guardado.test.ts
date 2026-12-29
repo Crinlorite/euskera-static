@@ -145,3 +145,31 @@ test('sameProgress no mira el orden de las claves, ni fechas de guardado, ni pre
   q.lessons = { ...q.lessons, otra: { status: 'read', exercises: {} } };
   assert.ok(!sameProgress(p, q));
 });
+
+test('una lección terminada entre dos dispositivos queda completada, igual en los dos', () => {
+  const index = { 'l-2d': { ex: ['e1', 'e2', 'e3'] }, 'l-media': { ex: ['e1', 'e2'] }, 'l-vacia': { ex: [] } };
+  const ej = (at: string) => ({ attempts: 1, bestScore: 100, lastAttemptAt: at });
+  const lado = (lessons: ProgressV1['lessons']): ProgressV1 => ({ ...A.s.emptyProgress(), lessons });
+  const uno = lado({
+    'l-2d': { status: 'read', exercises: { e1: ej('2026-12-28T10:00:00.000Z') } },
+    'l-media': { status: 'read', exercises: { e1: ej('2026-12-28T10:00:00.000Z') } },
+    'l-vacia': { status: 'read', exercises: {} },
+  });
+  const otro = lado({ 'l-2d': { status: 'read', exercises: { e2: ej('2026-12-29T09:00:00.000Z'), e3: ej('2026-12-28T12:00:00.000Z') } } });
+  const cierra = (p: ProgressV1) => A.en(() => {
+    disco.map.clear();
+    A.s.setProgress(p);
+    assert.equal(A.s.completeFinished(index), true);
+    const fecha = A.s.getProgress().lastUpdated;
+    assert.equal(A.s.completeFinished(index), false);
+    assert.equal(A.s.getProgress().lastUpdated, fecha); // sin cambios, no hay otro guardado
+    return A.s.getProgress();
+  });
+  const x = cierra(mergeProgress(uno, otro));
+  const y = cierra(mergeProgress(otro, uno));
+  assert.equal(x.lessons['l-2d'].status, 'completed');
+  assert.equal(x.lessons['l-2d'].completedAt, '2026-12-29T09:00:00.000Z');
+  assert.equal(x.lessons['l-media'].status, 'read');
+  assert.equal(x.lessons['l-vacia'].status, 'read');
+  assert.ok(sameProgress(x, y));
+});

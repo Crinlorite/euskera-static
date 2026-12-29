@@ -27,6 +27,8 @@
   $: mitades = inlineMdConHueco(before, after);
   // De derecha a izquierda, la frase en euskera va junta, con su hueco, y el resto por fuera.
   $: [fueraAntes, antesHtml, despuesHtml, fueraDespues] = rtl ? partesDelHueco(...mitades) : ['', ...mitades, ''];
+  // Lo que dice el lector de pantalla al llegar al hueco: la frase entera, sin marcas.
+  $: gapLabel = `${before}…${after}`.replace(/[*`]/g, '').replace(/\s+/g, ' ').trim();
   $: wordHint = parts.gap ? parts.gap.split(/[ \t]+/).map(() => '___').join(' ') : '___';
 
   function check() {
@@ -59,6 +61,7 @@
       autocorrect="off"
       spellcheck="false"
       placeholder={wordHint}
+      aria-label={gapLabel}
       style={`min-inline-size: ${Math.max(6, wordHint.length * 0.7)}em`}
     />
     <span>{@html despuesHtml}</span>

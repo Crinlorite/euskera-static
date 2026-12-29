@@ -132,3 +132,29 @@ test('gridCells y semana cruzando cambio de hora y de año (Madrid y Santiago de
   assert.equal(activeDaysThisWeek(dias, '2026-03-30'), 1); // lunes: solo hoy
   assert.equal(activeDaysThisWeek(dias, '2026-04-05'), 2); // domingo: lunes y domingo
 });
+
+test('studyDays: lo hecho de noche no cuenta como dos días en otro huso', () => {
+  const tz = process.env.TZ;
+  try {
+    // Miércoles 30 a las 00:15 en Madrid; en Canarias aún era martes 29.
+    const at = '2026-12-29T23:15:00.000Z';
+    const p = {
+      lessons: { a: { completedAt: at, exercises: { e1: { lastAttemptAt: at } } } },
+      streak: { lastStudiedDate: '2026-12-30' },
+      activity: { '2026-12-30': 1 },
+    };
+    for (const huso of ['Europe/Madrid', 'Atlantic/Canary', 'America/Los_Angeles', 'Pacific/Auckland']) {
+      process.env.TZ = huso;
+      assert.deepEqual([...studyDays(p)], [['2026-12-30', 1]], huso);
+    }
+    // Lo de antes de apuntar los días se sigue deduciendo, aunque el día de al lado tenga cifra.
+    process.env.TZ = 'Europe/Madrid';
+    const viejo = { ...p, lessons: { a: { exercises: { e1: { lastAttemptAt: '2026-10-20T10:00:00.000Z' } } } }, streak: { lastStudiedDate: '2026-10-21' }, activity: { '2026-10-21': 3 } };
+    assert.deepEqual([...studyDays(viejo).keys()].sort(), ['2026-10-20', '2026-10-21']);
+    // Y un día sin apuntar en ningún huso, también.
+    const suelto = { ...p, activity: { '2026-12-10': 2 } };
+    assert.ok(studyDays(suelto).has('2026-12-30'));
+  } finally {
+    if (tz === undefined) delete process.env.TZ; else process.env.TZ = tz;
+  }
+});

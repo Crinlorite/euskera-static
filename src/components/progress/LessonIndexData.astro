@@ -10,3 +10,17 @@ interface Props {
 const { index } = Astro.props;
 ---
 <script is:inline type="application/json" data-lesson-index set:html={serializeIndex(index)}></script>
+<script>
+  import { readIndex } from '../../lib/lesson-index';
+  import { completeFinished, PROGRESS_EVENT } from '../../stores/progress';
+
+  // Al juntar dos dispositivos puede quedar terminada una lección que ninguno acabó solo.
+  // En la vuelta siguiente: lo que se hace en la propia lección lo cierra ella, y lo celebra.
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const check = () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => completeFinished(readIndex()), 0);
+  };
+  document.addEventListener('astro:page-load', check);
+  window.addEventListener(PROGRESS_EVENT, check);
+</script>

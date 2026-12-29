@@ -17,6 +17,8 @@ export async function getStaticPaths() {
 const { locale } = Astro.params as { locale: LocaleCode };
 // Botón «Me interesa» de Kaixo Jolas: solo un contador, sin datos personales.
 const privacidadJolas = !hayJolas(locale) ? null : (TEXTOS_JOLAS as Record<string, { privacidad: string }>)[locale]?.privacidad ?? TEXTOS_JOLAS.es.privacidad;
+// En la app de iPhone no se nombra Google Play (Guideline 2.3.10 de Apple).
+const intro = t(locale, 'priv.intro').replace(/ ?[(（]Google Play[)）]/, '<span class="sin-ios">$&</span>');
 const descripcion = ajusta(sinMarcado(t(locale, 'priv.intro')), t(locale, 'site.tagline'), minimoDescripcion(locale));
 ---
 <RootLayout locale={locale} title={t(locale, 'priv.title')} description={descripcion}>
@@ -24,7 +26,7 @@ const descripcion = ajusta(sinMarcado(t(locale, 'priv.intro')), t(locale, 'site.
     <h1>{t(locale, 'priv.title')}</h1>
     <p class="updated">{t(locale, 'priv.updated')}</p>
 
-    <p set:html={t(locale, 'priv.intro')} />
+    <p set:html={intro} />
 
     <h2>{t(locale, 'priv.s1.title')}</h2>
     <p>{t(locale, 'priv.s1.intro')}</p>
@@ -53,7 +55,7 @@ const descripcion = ajusta(sinMarcado(t(locale, 'priv.intro')), t(locale, 'site.
       {avisoPrivacidad(locale) && <li set:html={avisoPrivacidad(locale)} />}
       <li set:html={t(locale, 'priv.s4.li0')} />
       <li set:html={t(locale, 'priv.s4.li3')} />
-      <li set:html={t(locale, 'priv.s4.li4')} />
+      <li class="sin-ios" set:html={t(locale, 'priv.s4.li4')} />
     </ul>
 
     <h2>{t(locale, 'priv.s5.title')}</h2>
