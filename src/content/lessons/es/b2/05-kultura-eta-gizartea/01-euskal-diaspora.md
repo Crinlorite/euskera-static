@@ -14,11 +14,11 @@ exercises:
     prompt: '"Euskal Etxea" es:'
     options:
       - "Una casa típica vasca rural"
-      - "Un centro vasco de la diáspora en otro país"
+      - "Un centro de la comunidad vasca fuera de Euskal Herria"
       - "Una empresa de turismo"
       - "Una escuela de cocina"
     answer: 1
-    explanation: 'Las *Euskal Etxeak* son centros culturales vascos en distintos países donde se reúne la diáspora.'
+    explanation: 'Las *Euskal Etxeak* son centros donde se reúne la comunidad vasca que vive fuera de Euskal Herria.'
   - id: ex-b2-kul1-mc2
     type: multiple-choice
     prompt: '¿Qué país tiene mayor presencia histórica de diáspora vasca en América?'
@@ -28,8 +28,8 @@ exercises:
   - id: ex-b2-kul1-fb1
     type: fill-in-blank
     prompt: '"Emigrar" en euskera: ___________.'
-    answers: [emigratu, EMIGRATU]
-    explanation: '*Emigratu* (verbo) o *emigrazioa* (sustantivo). La alternativa más patrimonial es *atzerrira joan*.'
+    answers: [emigratu, EMIGRATU, migratu, atzerrira joan, atzerriratu, erbesteratu]
+    explanation: '*Emigratu* (verbo) o *emigrazioa* (sustantivo). También se dice *atzerrira joan*. *Erbesteratu* es más bien exiliarse.'
   - id: ex-b2-kul1-fc
     type: flashcards
     cards:
@@ -43,7 +43,7 @@ exercises:
       - { eu: erbesteratu, es: exiliarse }
       - { eu: nortasuna, es: identidad }
       - { eu: ondarea, es: patrimonio (cultural) }
-      - { eu: udako barnetegia, es: campamento de verano (de inmersión) }
+      - { eu: udako barnetegia, es: curso de verano con alojamiento }
       - { eu: lan bila, es: en busca de trabajo }
   - id: ex-b2-kul1-mp
     type: match-pairs
@@ -59,13 +59,13 @@ La **diáspora vasca** (*euskal diaspora*) es el conjunto de comunidades vascas 
 
 ## Qué se entiende por diáspora
 
-> *Diaspora hitzak grezieratik dator, eta jatorrizko herritik kanpo bizi diren komunitateei egiten die erreferentzia.*
+> *Diaspora hitza grezieratik dator, eta jatorrizko herritik kanpo bizi diren komunitateei egiten die erreferentzia.*
 
 En el caso vasco, son los descendientes y emigrantes que mantienen vínculo cultural con Euskal Herria. Los lugares principales:
 
 | Continente | Países con presencia destacada |
 |---|---|
-| América | Argentina, Uruguay, Chile, EEUU (sobre todo Idaho, Nevada, California), México |
+| América | Argentina (el principal destino histórico), Uruguay, Chile, EE. UU. (sobre todo Idaho, Nevada, California), México |
 | Europa | Francia (Bordele, Parisko ingurua), Reino Unido |
 | Australia | Comunidad reducida pero activa |
 
@@ -73,12 +73,12 @@ En el caso vasco, son los descendientes y emigrantes que mantienen vínculo cult
 
 ### Siglo XIX (1830-1900)
 
-> *Mende horretan, etxalde txikiak ezin zien seme guztiei ondasunik utzi, eta seme zaharrenak ez beste guztiek atzerrira joan behar izan zuten lan bila.*
+> *Mende horretan, familia askotan, seme-alabetako batek jasotzen zuen etxaldea oinordetzan, eta beste batzuek atzerrira joan behar izan zuten lan bila.*
 
 Vocabulario clave de esta etapa:
 
 - *etxaldea* — caserío
-- *primua / etxeko nagusia* — heredero del caserío
+- *etxaldeko oinordekoa* — heredero del caserío (*premua* en el País Vasco francés)
 - *bigarren semea* — el segundo hijo (que solía emigrar)
 - *Ipar Amerikara joan* — emigrar a Norteamérica
 - *artzaintza* — pastoreo (oficio típico de muchos emigrantes vascos en EEUU)
@@ -106,16 +106,15 @@ Una **Euskal Etxea** o **Eusko Etxea** es un centro vasco fundado por la comunid
 - *gastronomia jardunaldiak* — jornadas gastronómicas
 - *jaiak ospatu* (Aberri Eguna, San Inazio, Olentzero...) — celebrar fiestas
 
-> *Buenos Airesko Eusko Etxea Hego Amerikako zaharrenetakoa da; XIX. mendean sortu zuten.*
+> *Buenos Airesko Laurak Bat euskal etxea Hego Amerikako zaharrenetakoa da; XIX. mendean sortu zuten.*
 
 ## Programas de retorno y conexión
 
 El Gobierno Vasco mantiene programas para conectar la diáspora con Euskal Herria:
 
 - **Gaztemundu** — programa para jóvenes descendientes que pasan unas semanas en Euskal Herria.
-- **Euskal Etxeen sarea** — red oficial que reúne más de 180 Euskal Etxeak en 24 países.
+- **Euskal Etxeen sarea** — red de centros vascos repartidos por muchos países.
 - **Euskara munduan** — proyecto para reforzar la enseñanza del euskera en la diáspora.
-- **Udako barnetegia** — campamentos de verano en inmersión para los que vienen de fuera.
 
 ## Vocabulario para hablar del tema
 
@@ -126,7 +125,7 @@ El Gobierno Vasco mantiene programas para conectar la diáspora con Euskal Herri
 | *belaunaldia* | generación |
 | *bigarren / hirugarren belaunaldia* | segunda / tercera generación |
 | *euskal jatorria* | origen vasco |
-| *euskaldunberria* | persona que ha aprendido euskera (no de cuna) |
+| *euskaldun berria* | persona que ha aprendido euskera después de la infancia |
 | *itzulera* | retorno |
 | *enborra mantendu* | mantener el tronco (la raíz familiar) |
 | *errotu* | enraizarse |
@@ -149,4 +148,4 @@ Si te dan este tema en una redacción, puedes elegir entre varios ángulos:
 3. **Memoria familiar** — el caserío que dejaron los bisabuelos.
 4. **Vuelta** — ¿qué pasa cuando un descendiente vuelve a Euskal Herria?
 
-> **Nota cultural:** la diáspora no es un asunto cerrado. Hay programas activos (Gaztemundu, Euskara Munduan) y movimiento real entre Euskal Herria y los Eusko Etxeak. Si vas a una redacción del tema, mencionar **uno de esos programas concretos** te da nivel.
+> **Nota cultural:** la diáspora no es un asunto cerrado. Hay programas activos (Gaztemundu, Euskara Munduan) y movimiento real entre Euskal Herria y los Eusko Etxeak. Si vas a una redacción del tema, explica qué aporta **uno de esos programas** y da tu opinión.

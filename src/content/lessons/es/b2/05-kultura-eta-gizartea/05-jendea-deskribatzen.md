@@ -18,10 +18,10 @@ exercises:
       - "Un hombre desconocido"
       - "Un hombre breve / bajo"
     answer: 0
-    explanation: '*Hitz gutxiko gizona* = hombre de pocas palabras, callado. Construcción idiomática [sustantivo + adjetivo + ko].'
+    explanation: '*Hitz gutxiko gizona* = hombre de pocas palabras, callado. *Hitz* + *gutxi* (pocas) + *-ko*.'
   - id: ex-b2-kul5-mc2
     type: multiple-choice
-    prompt: 'Para describir a alguien con detalle en B2, ¿qué orden funciona mejor?'
+    prompt: '¿Con qué se describe mejor a alguien?'
     options:
       - "Solo su físico"
       - "Solo su carácter"
@@ -40,7 +40,7 @@ exercises:
       - { eu: bihotz handikoa, es: de gran corazón }
       - { eu: hitz gutxikoa, es: de pocas palabras }
       - { eu: begi zorrotzekoa, es: de mirada penetrante }
-      - { eu: buru beroko, es: de cabeza caliente / impulsivo }
+      - { eu: buruberoa, es: 'exaltado/a, que se deja llevar' }
       - { eu: esku zabaleko, es: de mano abierta / generoso }
       - { eu: bizar luzeko gizona, es: hombre de barba larga }
       - { eu: arima zaharrekoa, es: de alma vieja }
@@ -52,24 +52,24 @@ exercises:
     pairs:
       - { eu: hitz gutxikoa, es: de pocas palabras }
       - { eu: bihotz handikoa, es: de gran corazón }
-      - { eu: buru beroko, es: impulsivo }
+      - { eu: buruberoa, es: exaltado }
       - { eu: esku zabalekoa, es: generoso }
       - { eu: arima zaharrekoa, es: de alma vieja }
 ---
 
-Cerramos B2.1 con una lección integradora: **describir personajes con profundidad**. Aquí mezclamos el vocabulario de carácter (Unit 1), las emociones (anteriores) y un recurso muy euskaldun: el patrón **[sustantivo + adjetivo + -ko]**.
+Cerramos B2.1 con una lección integradora: **describir personajes con profundidad**. Aquí mezclamos el vocabulario de carácter (unidad 1), las emociones (anteriores) y un recurso muy euskaldun: el patrón **[sustantivo + adjetivo + -ko]**.
 
 ## El patrón [sustantivo + adjetivo + -ko]
 
 En castellano decimos *un hombre de gran corazón*. En euskera la estructura se invierte:
 
-> ***Bihotz + handi + ko + gizona*** — un hombre de gran corazón.
+> ***Bihotz handiko gizon bat*** — un hombre de gran corazón.
 
 Tres piezas:
 
 1. **Sustantivo** (parte del cuerpo, rasgo físico, abstracto).
-2. **Adjetivo** que lo califica.
-3. **-ko** que lo convierte en adjetivo del sustantivo principal.
+2. **Adjetivo** que lo califica (o una cantidad: *hitz **gutxi**ko*).
+3. **-ko** al final del grupo; tras consonante, *-eko*: *begi zorrotz**eko***. Con *izan* lleva artículo: *Bihotz handik**oa** da*.
 
 > Es la fórmula maestra para describir con economía y carga literaria.
 
@@ -80,7 +80,7 @@ Tres piezas:
 | *Begi handiko emakumea* | Mujer de ojos grandes |
 | *Esku zabaleko gizona* | Hombre de mano abierta (generoso) |
 | *Bihotz handiko pertsona* | Persona de gran corazón |
-| *Aho zabaleko mutila* | Chico bocazas |
+| *Aho zabaleko mutila* | Chico de boca ancha (bocazas es *ahozabala*) |
 | *Ile harroko neska* | Chica de pelo alborotado |
 | *Bekoki zabaleko gizona* | Hombre de frente ancha |
 
@@ -114,7 +114,7 @@ Tres piezas:
 
 ### Nivel 2 — carácter
 
-Vuelve a la lección 04 de Unit 1 (*izaera-adjektiboak*). Para una descripción profunda de B2, no basta con *ona/txarra*: combina al menos **tres adjetivos de carácter** matizados.
+Vuelve a la lección 04 de la unidad 1 (*izaera-adjektiboak*). No te quedes en *ona/txarra*: combina **dos o tres adjetivos de carácter** y matízalos.
 
 > *Pertsona zorrotza eta zintzoa zen, baina ezkutuan oso umoretsua.*
 
@@ -124,7 +124,7 @@ Lo que distingue una descripción media de una buena descripción: **un detalle 
 
 > *Beti eramaten zuen koaderno txiki bat poltsikoan, eta tarteka, hizketan ari zelarik, oharrak idazten zituen. Inori ezer azaldu gabe.*
 
-Ese detalle reemplaza a diez adjetivos. En euskera escrito B2.1, los textos premiados tienen casi siempre **un detalle así por personaje**.
+Ese detalle dice más que diez adjetivos.
 
 ## Verbos para introducir descripciones
 
@@ -135,7 +135,7 @@ Saber abrir bien la descripción importa. Verbos útiles:
 | *itxura izan* | Tener cierta apariencia. *Itxura ona du.* |
 | *iruditu* | Parecer. *Pertsona ona iruditzen zait.* |
 | *ematen du* | Da la impresión (de). *Triste ematen du.* |
-| *bururatzen zait* | Se me ocurre / me hace pensar en. *Aitona bururatzen zait.* |
+| *bururatzen zait* | Se me viene a la cabeza. *Aitona bururatzen zait.* |
 | *gogorarazten dit* | Me recuerda a. *Lehengo lagun bat gogorarazten dit.* |
 | *antzekoa da* | Es parecido/a a. *Anaiaren oso antzekoa da.* |
 
@@ -147,13 +147,13 @@ Plantilla en cuatro frases:
 
 Ejemplo:
 
-> *Anboto pertsona meharra eta liraina zen, hogeita hamabost urte ingurukoa. Bizar motza eta begi marroi sakonak zituen, eta beti eramaten zuen kapelu beltz bat, baita barruan ere. Itxuraz erreserbatua zirudien, baina, behin konfiantza hartuta, oso berritsua eta eskuzabala zen. Klaseko denek gogoan dute zein zen haren ohitura: bilera bakoitza amaitzean, bakoitzari mesede txiki bat egiten zion, mugikorrean idatzitako ohar baten bidez.*
+> *Anboto pertsona meharra eta liraina zen, hogeita hamabost urte ingurukoa. Bizar motza eta begi marroi sakonak zituen, eta beti eramaten zuen kapelu beltz bat, baita barruan ere. Itxuraz isila zirudien, baina, behin konfiantza hartuta, oso berritsua eta eskuzabala zen. Klaseko denek gogoan dute zein zen haren ohitura: bilera bakoitza amaitzean, bakoitzari mesede txiki bat egiten zion, mugikorrean idatzitako ohar baten bidez.*
 
 Análisis rápido:
 
 - *meharra eta liraina* — apariencia
 - *kapelu beltz bat, baita barruan ere* — detalle físico
-- *erreserbatua... berritsua eta eskuzabala* — carácter en contraste
+- *isila... berritsua eta eskuzabala* — carácter en contraste
 - *mesede txiki bat... oharra* — detalle revelador
 
 ## Errores comunes en descripciones de B2
@@ -163,14 +163,14 @@ Análisis rápido:
 ❌ **Adjetivos contradictorios sin explicar** — *Lasaia eta urduria* sin matizar suena raro.
 ❌ **Detalle revelador genérico** — *Kafe asko edaten zuen* es genérico; *bere ama hil zenetik kafea hartzeari utzi zion* es revelador.
 
-## Lo que se busca en B2.1
+## Repasa tu descripción
 
-En la prueba escrita típica de descripción de personajes, los evaluadores miran:
+Antes de darla por terminada, comprueba:
 
-1. **Variedad léxica** — al menos 8-10 adjetivos distintos.
-2. **Uso del patrón [sustantivo + adjetivo + -ko]** — al menos uno o dos.
-3. **Combinación de física + carácter + detalle.**
-4. **Sin repeticiones** — no usar dos veces *jatorra* o *ona*.
+1. **Variedad** — ¿las palabras son precisas o todo es *ona* y *jatorra*?
+2. **El patrón con *-ko*** — ¿hay algún sitio donde encaje bien?
+3. **Física + carácter + detalle** — ¿está lo que hace falta para imaginar a la persona?
+4. **Repeticiones** — quita las que no ayuden a seguir el texto.
 5. **Coherencia** — la descripción tiene que cuadrar internamente: el carácter debe encajar con el detalle revelador.
 
-> Cierra B2.1 con esta lección integradora: si dominas describir personas, dominas la mitad del nivel.
+> Para cerrar la unidad, describe a alguien que conozcas y explica por qué lo ves así.

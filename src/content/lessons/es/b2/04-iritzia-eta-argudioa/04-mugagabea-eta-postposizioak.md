@@ -14,7 +14,7 @@ exercises:
     prompt: '¿Cuál es la forma mugagabe (indeterminada) de "lagun" en ergativo?'
     options: ['lagunek', 'lagunak', 'lagunei', 'laguna']
     answer: 0
-    explanation: 'En mugagabea, *lagun* en ergativo es *lagunek* (igual al plural definido); aparece tras numerales/cuantificadores indeterminados (*zenbat lagunek, hainbat lagunek, edozein lagunek*).'
+    explanation: 'En mugagabea, *lagun* en ergativo es *lagunek* (en esta palabra, igual que el plural definido); aparece tras palabras como *zenbat* o *edozein* (*zenbat lagunek, hainbat lagunek, edozein lagunek*).'
   - id: ex-b2-iri4-mc2
     type: multiple-choice
     prompt: '"Según el periódico" en euskera:'
@@ -24,8 +24,8 @@ exercises:
   - id: ex-b2-iri4-fb1
     type: fill-in-blank
     prompt: '"En contra de la decisión" — Erabakiaren ___________.'
-    answers: [aurka, AURKA, kontra, KONTRA]
-    explanation: '*-(r)en aurka* = en contra de. *-en kontra* es válido también, más coloquial.'
+    answers: [aurka, AURKA, kontra, KONTRA, kontran]
+    explanation: '*-(r)en aurka* = en contra de. También se dice *-en kontra*.'
   - id: ex-b2-iri4-fc
     type: flashcards
     cards:
@@ -39,7 +39,7 @@ exercises:
       - { eu: -engana, es: hacia (alguien) }
       - { eu: -engandik, es: de (alguien) }
       - { eu: edozein, es: cualquier }
-      - { eu: hainbat, es: varios / unos cuantos }
+      - { eu: hainbat, es: bastantes / varios }
       - { eu: zenbait, es: algunos }
   - id: ex-b2-iri4-mp
     type: match-pairs
@@ -51,40 +51,40 @@ exercises:
       - { eu: -engatik, es: por causa de }
 ---
 
-Dos puntos finos del B2.1: el **mugagabea** (formas indeterminadas) y las **postposiciones** que se usan en lengua argumentativa. Sin estos, los textos quedan en A2 ampliado.
+Dos puntos finos del B2.1: el **mugagabea** (formas indeterminadas) y las **postposiciones** que se usan en lengua argumentativa. Ya has visto muchas: aquí las ordenamos.
 
 ## El mugagabea: ¿qué es?
 
 En castellano distinguimos *un libro* / *el libro* / *los libros*. En euskera tienes:
 
-- **Mugatua**: con artículo. *Liburua* (el libro), *liburuak* (los libros).
-- **Mugagabea**: indeterminado, sin artículo. Aparece en contextos muy concretos.
+- **Mugatua**: con artículo o demostrativo. *Liburua* (el libro), *liburuak* (los libros), *liburu hau* (este libro).
+- **Mugagabea**: sin artículo ni demostrativo. *Zenbat liburu* (cuántos libros), *bost liburu* (cinco libros).
 
-> El mugagabea **NO** equivale a *un libro* sin más. Equivale a "libro" en abstracto, sin determinar cantidad ni identidad concreta.
+> El mugagabea **NO** equivale a *un libro*: eso es *liburu bat*. Solo significa que la palabra se declina sin marca de singular ni de plural, aunque se sepa cuántos son: *bost liburu*.
 
 ## Cuándo aparece el mugagabea
 
-Hay una lista cerrada de contextos:
+Estos son los contextos más frecuentes:
 
-### 1. Tras numerales y cuantificadores
+### 1. Con numerales, cuantificadores y *edozein*
 
 | Palabra | Ejemplo |
 |---|---|
 | *zenbat* | *Zenbat lagun**ek**?* — ¿Cuántos amigos? (ergativo mug.) |
-| *hainbat* | *Hainbat lagun**i*** — A varios amigos (dativo mug.) |
+| *hainbat* | *Hainbat lagun**i*** — A bastantes amigos (dativo mug.) |
 | *zenbait* | *Zenbait toki**tan*** — En algunos lugares (inesivo mug.) |
 | *edozein* | *Edozein toki**tara*** — A cualquier sitio (allativo mug.) |
 | *hiru, lau, bost...* | *Bost lagun**ekin*** — Con cinco amigos (sociativo mug.) |
 | *asko, gutxi* | *Asko**rentzat*** — Para muchos (destinativo mug.) |
 
-> Después de un numeral o cuantificador del tipo arriba, el sustantivo va en mugagabea — sin artículo.
+> El caso se pone al final del grupo: *hainbat lagun**i***, pero *lagun asko**ri***. Con un número, el artículo cambia el sentido: *bost liburu* = cinco libros; *bost liburuak* = los cinco libros.
 
-### 2. En preguntas y exclamaciones genéricas
+### 2. Con *gabe* y con *edonor*
 
 - *Zer egingo dut nik **lagun**ik gabe?* — ¿Qué haré yo sin amigos? (no amigos concretos)
-- *Hori ere ez du **edonor**ek egiten.* — Eso no lo hace cualquiera.
+- *Hori ere ez du **edonork** egiten.* — Eso tampoco lo hace cualquiera.
 
-### 3. Con interrogativos sustantivados
+### 3. Con *norbait*, *ezer* y parecidos
 
 - *Norbait**ek** deitu du.* — Alguien ha llamado. (mugagabea)
 - *Ez naiz **ezeri** buruz ari.* — No estoy hablando de nada.
@@ -103,16 +103,16 @@ Tomemos *lagun* (amigo) como ejemplo:
 
 > En el inesivo usamos *herri* porque *lagun* es animado, y los casos de lugar de los animados llevan *-gan*: *lagunarengan, lagunengan*.
 
-> Importante: en mugagabea **el ergativo coincide con el plural definido** (*lagunek*). Solo el contexto (precedido de *zenbat*, *hainbat*...) te dice cuál es.
+> Importante: si la palabra acaba en **consonante**, el ergativo mugagabe y el plural son iguales (*lagunek*), y solo el contexto (*zenbat*, *hainbat*...) te dice cuál es. Si acaba en **vocal**, no: *zenbat mendi**k*** / *mendi**ek***.
 
 Ejemplos:
 
 - *Lagun**ek** ekarri dute.* — Los amigos lo han traído. (plural definido)
-- *Hainbat lagun**ek** ekarri dute.* — Varios amigos lo han traído. (mugagabea — el contexto manda)
+- *Hainbat lagun**ek** ekarri dute.* — Bastantes amigos lo han traído. (mugagabea — el contexto manda)
 
 ## Las postposiciones que dan registro
 
-Las postposiciones se cuelgan del genitivo (*-(r)en*). En B2 hay seis o siete que aparecen una y otra vez en argumentación:
+La mayoría de estas postposiciones piden genitivo (*-(r)en*), pero no todas: *buruz* va con dativo. Hay seis o siete que aparecen una y otra vez en argumentación:
 
 ### 1. **-en arabera** (según)
 
@@ -138,14 +138,14 @@ A diferencia de las anteriores, esta se construye con dativo (*-i*), no con geni
 
 ### 5. **-engatik** (por causa de)
 
-Va sufijado al genitivo del nombre:
+Va unido al genitivo del nombre. En singular se usa también sin él (*eguraldiagatik*):
 
 > *Eguraldi**arengatik** ez gara joan.* — Por causa del tiempo no hemos ido.
 > *Zu**regatik** etorri naiz.* — He venido por ti.
 
 ### 6. **-engana / -engandik** (hacia / desde alguien)
 
-Solo con seres animados:
+Sobre todo con personas y otros seres animados:
 
 > *Mediku**arengana** joan zen.* — Fue al médico (hacia el médico).
 > *Lagun**arengandik** jaso nuen.* — Lo recibí del amigo.
@@ -161,9 +161,9 @@ Estas localizan en el espacio:
 
 Al escribir un *iritzi-testua*, te apoyas en frases como:
 
-> *Inkesten **arabera**, hiritarren erdiak baino gehiagok proposamen honen **alde** bozkatuko luke. **Hala ere**, ezin dugu erabakia inkesten **bidez** bakarrik hartu.*
+> *Inkesten **arabera**, herritarren erdiak baino gehiagok proposamen honen **alde** bozkatuko luke. **Hala ere**, ezin dugu erabakia inkesten **bidez** bakarrik hartu.*
 
-Tres postposiciones (*arabera, alde, bidez*) + un conector (*hala ere*). Esa densidad es B2.1.
+Tres postposiciones (*arabera, alde, bidez*) + un conector (*hala ere*).
 
 ## Errores típicos
 
@@ -174,4 +174,4 @@ Tres postposiciones (*arabera, alde, bidez*) + un conector (*hala ere*). Esa den
 
 ## Conclusión
 
-El mugagabea es **una pieza pequeña pero delatora**: si sale mal, marca al hablante como B1. Las postposiciones, en cambio, **dan registro escrito** y son las que diferencian un texto correcto de un texto fluido. Trabájalas con frases-tipo, no como tablas memorísticas.
+El mugagabea es **una pieza pequeña** que aparece en casi todas las frases, y las postposiciones te dejan decir con precisión a favor de qué, contra qué o según quién. Trabájalas con frases-tipo, no como tablas memorísticas.

@@ -12,9 +12,9 @@ exercises:
   - id: ex-b2-gut3-mc1
     type: multiple-choice
     prompt: '"Kexa agertu nahi nuke" significa…'
-    options: ['Quisiera mostrar una queja', 'No tengo ninguna queja', 'Estoy contento', 'Pediré disculpas']
+    options: ['Quisiera expresar una queja', 'No tengo ninguna queja', 'Estoy contento', 'Pediré disculpas']
     answer: 0
-    explanation: '*Kexa agertu* = expresar / mostrar una queja. *Nahi nuke* = quisiera (condicional cortés).'
+    explanation: '*Kexa agertu* = expresar una queja. *Nahi nuke* = quisiera (condicional cortés).'
   - id: ex-b2-gut3-mc2
     type: multiple-choice
     prompt: '¿Qué tono debe tener una carta de queja formal?'
@@ -24,17 +24,17 @@ exercises:
       - "Muy emocional, lleno de adjetivos"
       - "Indirecto, sin decir lo que ha pasado"
     answer: 1
-    explanation: 'La carta de queja efectiva expone hechos concretos con tono firme y respetuoso. Los insultos invalidan la queja.'
+    explanation: 'La carta de queja efectiva expone hechos concretos con tono firme y respetuoso. Los insultos distraen de lo que ha pasado.'
   - id: ex-b2-gut3-fb1
     type: fill-in-blank
     prompt: '"Esto no se puede aceptar" — Hau ezin da ___________.'
-    answers: [onartu, ONARTU]
+    answers: [onartu, ONARTU, onetsi, ontzat hartu]
     explanation: '*Onartu* = aceptar. *Ezin da onartu* es una fórmula firme habitual en cartas de queja.'
   - id: ex-b2-gut3-fc
     type: flashcards
     cards:
       - { eu: kexa, es: queja }
-      - { eu: kexa agertu, es: expresar queja }
+      - { eu: kexa agertu, es: expresar una queja }
       - { eu: kexua jarri, es: poner una queja }
       - { eu: arazoa, es: el problema }
       - { eu: gertatu zen, es: ocurrió }
@@ -48,14 +48,14 @@ exercises:
   - id: ex-b2-gut3-mp
     type: match-pairs
     pairs:
-      - { eu: kexa agertu, es: expresar queja }
+      - { eu: kexa agertu, es: expresar una queja }
       - { eu: arazoa konpondu, es: resolver el problema }
       - { eu: kalte-ordaina eskatu, es: pedir indemnización }
       - { eu: neurriak hartu, es: tomar medidas }
       - { eu: erantzukizuna onartu, es: asumir responsabilidad }
 ---
 
-La **carta de queja** (*kexa-gutuna*) es delicada: hay que ser firme y a la vez respetuoso. Una queja descontrolada no se atiende; una queja bien escrita se resuelve.
+La **carta de queja** (*kexa-gutuna*) es delicada: hay que ser firme y a la vez respetuoso. Una queja clara, con hechos y una petición concreta, es más fácil de atender.
 
 ## Esqueleto del cuerpo
 
@@ -70,7 +70,7 @@ Cuatro bloques:
 
 Identifícate y sitúa la queja en un contrato, factura, número de expediente o servicio concreto:
 
-> *Garazi Etxeberria naiz, NAN ___ dudana, eta zuen enpresan harpidedun ___ zenbakiarekin. Honen bidez, kexa agertu nahi nuke martxoaren 12an gertatutako gorabeheraren inguruan.*
+> *Garazi Etxeberria naiz, ___ NAN zenbakia dut, eta zuen enpresako harpideduna naiz (___ zenbakia). Honen bidez, kexa agertu nahi nuke martxoaren 12an gertatutako gorabeheraren inguruan.*
 
 Vocabulario clave:
 
@@ -83,11 +83,11 @@ Vocabulario clave:
 
 Aquí está el peso de la queja. **Datos, no adjetivos**:
 
-- *Martxoaren 12an, eskatu nuen ___, eta agindu zenidaten hiru egunetan iritsiko zela.* — El 12 de marzo pedí ___ y se me prometió que llegaría en tres días.
+- *Martxoaren 12an, ___ eskatu nuen, eta agindu zenidaten hiru egunetan iritsiko zela.* — El 12 de marzo pedí ___ y se me prometió que llegaría en tres días.
 - *Astebete pasatu da, eta oraindik ez dut ezer jaso.* — Ha pasado una semana, y aún no he recibido nada.
 - *Hainbat aldiz deitu dizuet, baina inork ez dit erantzun.* — He llamado varias veces, pero nadie me ha respondido.
 
-> Cita siempre **fechas y referencias concretas** — son lo que hace que la queja se procese.
+> Cita siempre **fechas y referencias concretas** — ayudan a encontrar tu caso.
 
 ## Párrafo 3 — Consecuencias
 
@@ -105,7 +105,7 @@ Sé concreto en lo que pides. Tres niveles posibles:
 |---|---|
 | Mínimo: explicación | *Azalpen bat eskatzen dizuet.* |
 | Intermedio: solución | *Berehala konpontzeko eskatzen dizuet.* |
-| Máximo: indemnización | *Kalte-ordain bat eskatzen dut, ___ euroko zenbatekoan.* |
+| Máximo: indemnización | *___ euroko kalte-ordaina eskatzen dut.* |
 
 Cierre habitual:
 
@@ -137,25 +137,25 @@ Donostian, 2026ko martxoaren 25ean
 
 Gaia: martxoaren 12an enkargatutako produktuaren kexa-gutuna.
 
-Agurgarria:
+Agurgarriak:
 
-Garazi Etxeberria naiz, harpidedun ___ zenbakiduna,
+Garazi Etxeberria naiz, ___ zenbakiko harpideduna,
 eta honen bidez kexa agertu nahi dizuet ondoko
 gertaeren inguruan.
 
 Martxoaren 12an enkargu bat egin nuen, eta agindu
-zidaten epea hiru egunekoa zela. Astebete eta erdi pasatu
+zidaten epea hiru egunekoa zela. Hamahiru egun pasatu
 dira, eta oraindik ez da ezer iritsi. Bost aldiz
 deitu dut bezeroentzako arretarako zenbakira eta ez
 dit inork erantzun.
 
 Honek kalte ekonomikoa eta denbora galera handia
-ekarri dizkit. Onartezina iruditzen zait zerbitzu
-batek, ordaindu ondoren, horrelako tratua ematea.
+ekarri dizkit. Onartezina iruditzen zait eskaera
+ordaindu ondoren horrelako tratua jasotzea.
 
 Beraz, honako hau eskatzen dizuet: enkargua
-berehala bidaltzea, edo ordaindutakoa itzultzea,
-eta gainera, jasandako kalteengatik kalte-ordain
+berehala bidaltzea edo ordaindutakoa itzultzea,
+eta, gainera, jasandako kalteengatik kalte-ordain
 bat ematea.
 
 Erantzun egokia jaso ezean, kontsumitzaileen

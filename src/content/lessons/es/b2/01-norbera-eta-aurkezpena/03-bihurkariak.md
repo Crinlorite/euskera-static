@@ -18,7 +18,7 @@ exercises:
       - "Ni ezagutzen naiz"
       - "Nik ezagutu naiz"
     answer: 1
-    explanation: 'La construcción reflexiva es **norbera + bere burua + verbo transitivo**: *neure burua ezagutu dut* (literalmente "he conocido mi cabeza", es decir, a mí mismo).'
+    explanation: '*Neure burua* significa "a mí mismo" y es el objeto directo; el sujeto, *nik*, se puede omitir: *(nik) neure burua ezagutu dut*.'
   - id: ex-b2-norb3-mc2
     type: multiple-choice
     prompt: '"Se ha herido a sí mismo" (con *buru*):'
@@ -29,7 +29,7 @@ exercises:
     type: fill-in-blank
     prompt: '"Vosotros os engañáis a vosotros mismos" — ____________ buruak engainatzen dituzue.'
     answers: [Zeuen, zeuen, ZEUEN, zuen]
-    explanation: 'Plural reflexivo de 2ª persona = *zeuen* (o *zuen* en variante menos enfática). El objeto reflexivo es *zeuen buruak* (vuestras cabezas).'
+    explanation: 'Plural reflexivo de 2ª persona = *zeuen* (o *zuen* en variante menos enfática). *Zeuen buruak* significa aquí "a vosotros mismos". También se dice *zeuen burua engainatzen duzue*.'
   - id: ex-b2-norb3-fc
     type: flashcards
     cards:
@@ -52,11 +52,11 @@ exercises:
       - { eu: bere buruaz, es: de sí mismo }
 ---
 
-Las **oraciones reflexivas** (*perpaus bihurkariak*) son aquellas en las que sujeto y objeto son la misma persona. En castellano usamos *me, te, se, nos, os, se*; en euskera la construcción es muy distinta: se utiliza la palabra **burua** ("cabeza") como objeto, precedida de un posesivo intensivo.
+Las **oraciones reflexivas** (*perpaus bihurkariak*) son aquellas en las que sujeto y objeto son la misma persona. En castellano usamos *me, te, se, nos, os, se*; en euskera la construcción es muy distinta: se utiliza la palabra **burua** ("cabeza"), precedida de un posesivo. Casi siempre es el objeto directo, pero puede llevar otros casos.
 
 ## La fórmula
 
-> **Posesivo intensivo + burua/buruak + verbo transitivo**
+> **Sujeto en ergativo (se puede omitir) + posesivo intensivo + burua/buruak + verbo transitivo**
 
 | Persona | Reflexivo | Castellano |
 |---|---|---|
@@ -77,23 +77,23 @@ Hay dos series de posesivos:
 |---|---|
 | nire | **neure** |
 | zure | **zeure** |
-| bere | **bere** (no cambia) |
+| haren (también *bere*) | **bere** |
 | gure | **geure** |
 | zuen | **zeuen** |
-| beren | **beren** (no cambia) |
+| haien (también *beren*) | **beren** |
 
-La forma **intensiva** es la que se usa en reflexivos, y también para enfatizar ("mi propio"): *Nire etxea* = "mi casa" / *Neure etxea* = "mi propia casa".
+La forma **intensiva** es la más recomendable en los reflexivos, aunque también se dice *nire burua*, *zure burua*… Sirve además para enfatizar ("mi propio"): *Nire etxea* = "mi casa" / *Neure etxea* = "mi propia casa".
 
 ## Conjugación: el verbo es transitivo
 
-Aunque la traducción castellana lleve *me, te, se*, el verbo en euskera **es transitivo (NOR-NORK)**: el sujeto va en ergativo (*nik, zuk, berak, guk...*), y el auxiliar es *dut/duzu/du/dugu/duzue/dute*.
+Cuando *burua* es el objeto directo, el verbo en euskera **es transitivo (NOR-NORK)**, aunque la traducción castellana lleve *me, te, se*: el sujeto va en ergativo (*nik, zuk, berak, guk...*), y el auxiliar es *dut/duzu/du/dugu/duzue/dute*.
 
 - *Nik **neure burua ezagutzen dut**.* — Yo me conozco a mí mismo. (sujeto *nik* en ergativo)
 - *Zuk **zeure burua zaintzen duzu**.* — Tú te cuidas a ti mismo.
 - *Berak **bere burua maite du**.* — Él/ella se quiere a sí mismo/a.
 - *Guk **geure buruak engainatzen ditugu**.* — Nosotros nos engañamos a nosotros mismos.
 
-> Cuando el reflexivo es plural (*geure buruak*, *beren buruak*), el auxiliar concuerda: **ditut, dituzu, ditugu, dituzue, dituzte**.
+> Cuando el reflexivo es plural (*geure buruak*, *beren buruak*), el auxiliar concuerda: **ditugu, dituzue, dituzte**. Y si *burua* va en otro caso, manda el verbo: *neure buruari galdetu **diot***, *bere buruaz fidatzen **da***.
 
 ## Reflexivo declinado
 
@@ -108,7 +108,7 @@ Aunque la traducción castellana lleve *me, te, se*, el verbo en euskera **es tr
 
 ## Casos especiales
 
-Algunos verbos reflexivos del castellano **no necesitan *bere burua* en euskera**, porque el verbo ya es intransitivo (NOR):
+Algunos verbos reflexivos del castellano **no necesitan *bere burua* en euskera**, porque con ese sentido el verbo se construye con NOR:
 
 | Castellano | Euskera | Tipo |
 |---|---|---|
@@ -118,18 +118,18 @@ Algunos verbos reflexivos del castellano **no necesitan *bere burua* en euskera*
 | *Nos hemos casado* | *Ezkondu gara.* | NOR |
 | *Os habéis acostado* | *Oheratu zarete.* | NOR |
 
-Estos son **pseudo-reflexivos**: en castellano llevan *se*, en euskera no.
+Estos son **pseudo-reflexivos**: en castellano llevan *se*, en euskera no. Varios tienen también un uso transitivo: *esnatu dut* = "lo he despertado". Lo mismo pasa con *jantzi da* ("se ha vestido") y *alkandora jantzi du* ("se ha puesto la camisa").
 
 ## Cuándo usar reflexivo explícito
 
-Usa **bere burua** cuando:
+Depende del verbo, no de lo formal que sea el texto:
 
-1. Quieres **enfatizar** que la acción recae sobre uno mismo: *Bere burua zauritu zuen* (se hirió a sí mismo, no a otro).
-2. El verbo sería ambiguo sin el reflexivo: *Garbitu zuen* (lo limpió) vs *bere burua garbitu zuen* (se limpió).
-3. En un contexto **formal** o escrito.
+1. Con muchos verbos transitivos es la forma de decirlo: *bere burua ezagutzen du* (se conoce), *bere burua maite du* (se quiere).
+2. Con otros **enfatiza** que la acción recae sobre uno mismo: *Bere burua zauritu zuen* (se hirió a sí mismo, no a otro).
+3. Para el aseo y la ropa, usa NOR: *Garbitu zen* (se lavó), *Jantzi zen* (se vistió). *Garbitu zuen* es "lo limpió", y *bere burua garbitu zuen* se puede entender como "se lavó la cabeza".
 
 ## Frase-modelo para empezar a usarlas
 
-> *Inori entzun aurretik, zeure burua entzun.* — Antes de escuchar a nadie, escúchate a ti mismo/a.
+> *Inori entzun aurretik, zeure buruari entzun.* — Antes de escuchar a nadie, escúchate a ti mismo/a.
 
-Es una oración modelo: contiene el reflexivo (*zeure burua*), un imperativo (*entzun*) y una temporal (*entzun aurretik*). Memorízala como plantilla.
+Es una oración modelo: contiene el reflexivo en dativo (*zeure buruari*), un imperativo (*entzun*) y una temporal (*entzun aurretik*). En el sur, a quien se escucha va en dativo: *inori*, *buruari*.

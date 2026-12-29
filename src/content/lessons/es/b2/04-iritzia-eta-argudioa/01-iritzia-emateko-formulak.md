@@ -28,7 +28,7 @@ exercises:
   - id: ex-b2-iri1-fb1
     type: fill-in-blank
     prompt: '"Sin ningún tipo de duda" — Inolako ___________ gabe.'
-    answers: [zalantzarik, ZALANTZARIK, dudarik]
+    answers: [zalantzarik, ZALANTZARIK, dudarik, zalantza, duda]
     explanation: '*Zalantzarik gabe* = sin duda. *Inolako* refuerza el sentido de "ningún tipo de".'
   - id: ex-b2-iri1-fc
     type: flashcards
@@ -73,11 +73,11 @@ Las fórmulas se agrupan según su función comunicativa:
 | *Uste dut...* | Estándar | *Uste dut hori egia dela.* |
 | *Nire ustez...* | Estándar, escrito | *Nire ustez, hori ez da horrela.* |
 | *Nire iritziz...* | Más formal | *Nire iritziz, beste bide bat dago.* |
-| *Niri iruditzen zait...* | Subjetivo, oral | *Niri iruditzen zait gehiegi dela.* |
+| *Niri iruditzen zait...* | Personal, oral o escrito | *Niri iruditzen zait gehiegi dela.* |
 | *Nire ikuspegitik...* | Profesional | *Nire ikuspegitik, irtenbidea hau da.* |
 | *Pertsonalki...* | Cercano | *Pertsonalki, ez nuke onartuko.* |
 
-> *Uste dut* y *iruditzen zait* parecen sinónimos pero hay matiz: *uste dut* es **opinión razonada**; *iruditzen zait*, **impresión, sensación**.
+> *Uste dut* ("creo que") e *iruditzen zait* ("me parece que") sirven las dos para opinar. *Iruditzen zait* puede sonar más a **impresión**.
 
 ## 2. Reforzar certeza
 
@@ -152,7 +152,7 @@ En tres frases hemos usado *nire ustez, argi dago, niri iruditzen zait, erabat a
 
 ## Ojo con las completivas
 
-Cada fórmula pide su completiva (que ya viste en la unidad *Aditza*):
+Estas son las completivas más habituales con cada fórmula (las viste en la unidad *Aditza*):
 
 | Fórmula | Completiva |
 |---|---|
@@ -166,13 +166,13 @@ Ejemplo de combinación correcta:
 
 > *Argi dago **erabakia hartu beharko dugula**, baina ez dut uste **lehenbailehen egin behar denik**.*
 
-Dos completivas, dos sufijos distintos según afirmativa o negativa.
+Dos completivas, dos sufijos: *argi dago* lleva *-(e)la* y *ez dut uste*, normalmente *-(e)nik*. Pero no toda negación pide *-(e)nik*: *Ez da egia hori horrela **dela***.
 
 ## Lo que se evita en B2
 
 ❌ Saturar de "*nire ustez, nire ustez, nire ustez*" — busca alternativas.
 ❌ Empezar todas las frases igual — varía la estructura.
 ❌ *Dudarik gabe* en cada párrafo — pierde fuerza.
-❌ Mezclar registros (no juntes *Pertsonalki* con *Errespetu osoz, jaun andreok*).
+❌ Mezclar registros: no juntes un saludo como *Errespetu osoz, jaun-andreok* con expresiones de la calle.
 
 > Una opinión bien dicha **se nota más por el matiz que por la fuerza**. En B2 se entrena justo eso.

@@ -32,7 +32,7 @@ exercises:
   - id: ex-b2-kul4-fb1
     type: fill-in-blank
     prompt: '"Se me parte el alma" — Bihotza ___________ zait.'
-    answers: [hausten, HAUSTEN, apurtzen, puskatzen, erdibitzen]
+    answers: [hausten, HAUSTEN, apurtzen, puskatzen, erdibitzen, erdiratzen, urratzen]
     explanation: '*Bihotza hausten zait* = se me parte el corazón. NOR-NORI sobre *hausten zait*.'
   - id: ex-b2-kul4-fc
     type: flashcards
@@ -83,7 +83,7 @@ Ejemplos:
 - *Liburu honek pena handia ematen dit.* — Este libro me da mucha pena.
 - *Berarekin egoteak atsegin ematen dit.* — Estar con él me da gusto.
 
-### Patrón 2: "Ni-k X-i Y-a izan" — yo le tengo algo
+### Patrón 2: "Nik hari Y izan" — yo le tengo algo
 
 Estructura NOR-NORI-NORK con *izan* (*ukan*): yo soy el sujeto, la otra persona es el dativo.
 
@@ -96,11 +96,11 @@ Estructura NOR-NORI-NORK con *izan* (*ukan*): yo soy el sujeto, la otra persona 
 | *Miresmena diot.* | Le tengo admiración. |
 | *Mespretxua diot.* | Le tengo desprecio. |
 
-> *Diot* es la forma 1ª persona del auxiliar NOR-NORI-NORK con objeto en singular. *Diot* literalmente "yo le he/tengo X (a él/ella)".
+> *Diot* = yo a él o a ella, una cosa. Si son varias personas, *diet*: *Errukia **diet***. Si es a ti, *dizut*: *Maitasuna **dizut***.
 
 ### Patrón 3: "Ni poztu naiz" / "Nik miresten dut" — un verbo para la emoción
 
-Verbos derivados directamente de la emoción:
+Unos van con NOR y otros con NOR-NORK:
 
 | Verbo | Régimen | Sentido |
 |---|---|---|
@@ -149,11 +149,11 @@ Como en castellano, en euskera muchas emociones se "instalan" en partes del cuer
 | *Bihotza hausten zait* | El corazón se me rompe | Se me parte el alma |
 | *Bihotza estutu zait* | El corazón se me ha apretado | Se me ha encogido el corazón |
 | *Tripak nahasten zaizkit* | Las tripas se me revuelven | Se me revuelve el estómago |
-| *Buruak ihes egiten dit* | La cabeza se me escapa | Pierdo la cabeza |
+| *Burua galtzen dut* | Pierdo la cabeza | Pierdo la cabeza, el juicio |
 | *Aurpegia gorritu zait* | Se me ha enrojecido la cara | Me he ruborizado |
 | *Hotzikara batek hartu nau* | Un escalofrío me ha cogido | Me ha dado un escalofrío |
 
-Estas idiomáticas son **muy euskaldunes** — usar una bien dicha en una redacción levanta el nivel de inmediato.
+Son expresiones **muy vivas**. Usa una en una redacción cuando añada el matiz que buscas.
 
 ## Construir un párrafo emocional
 
@@ -174,7 +174,7 @@ Análisis:
 
 ## Intensificar la emoción
 
-Recurso muy euskaldun: **repetir el sustantivo** (*beldurraren beldurrez, pozaren pozez, lotsaren lotsaz*):
+Recurso muy euskaldun: **repetir el sustantivo**, primero con *-aren* y después con *-z* (*beldurraren beldurrez, pozaren pozez, lotsaren lotsaz*):
 
 > *Pozaren pozez, salto egiten zuen.* — De pura alegría, daba saltos.
 > *Lotsaren lotsaz, ez zion begietara begiratu.* — De pura vergüenza, no le miró a los ojos.
@@ -193,4 +193,4 @@ Para narrar emociones desde dentro, conviene mezclar:
 3. **Reflexión** con verbos como *konturatu, ulertu, sentitu, antzeman*.
 4. **Marcadores temporales** (*berehala, gerora, denboraren poderioz*).
 
-> Una redacción B2 sobre emociones bien hecha mezcla los tres patrones gramaticales **y** una o dos idiomáticas. Esa combinación es lo que se busca en las pruebas oficiales.
+> Para practicar, escribe un párrafo que combine los tres patrones y, si viene al caso, una expresión idiomática.

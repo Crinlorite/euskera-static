@@ -18,10 +18,10 @@ exercises:
       - "Esan zuen bihar etortzen dela"
       - "Esan zuen hurrengo egunean etorri zela"
     answer: 1
-    explanation: 'Cuando pasamos a indirecto pasado: el adverbio temporal cambia (*bihar* → *hurrengo egunean*) y el verbo va a futuro pasado (*etorriko naiz* → *etorriko zela*).'
+    explanation: 'Una semana después, *bihar* ya no es mañana: pasa a *hurrengo egunean*. El verbo va a futuro del pasado: *etorriko naiz* → *etorriko zela*.'
   - id: ex-b2-adi3-mc2
     type: multiple-choice
-    prompt: 'Pregunta directa: *"Non bizi zara?"*. En estilo indirecto:'
+    prompt: 'Hace años te preguntaron: *"Non bizi zara?"*. Lo cuentas en estilo indirecto:'
     options:
       - "Galdetu zidan non bizi naizen"
       - "Galdetu zidan non bizi nintzen"
@@ -31,7 +31,7 @@ exercises:
     explanation: 'Pregunta indirecta + cambio temporal: *zara* (presente, "tú") → *nintzen* (pasado, "yo", porque ahora hablo de mí mismo siendo el receptor de la pregunta).'
   - id: ex-b2-adi3-fb1
     type: fill-in-blank
-    prompt: '"Le dijo que volvería al día siguiente" — Esan zion hurrengo egunean itzuliko ___________.'
+    prompt: '"Le dijo que ella volvería al día siguiente" — Esan zion hurrengo egunean itzuliko ___________.'
     answers: [zela, ZELA]
     explanation: '*Itzuliko zen* ("volvería" — futuro pasado) + *-la* (completiva) = *itzuliko zela*.'
   - id: ex-b2-adi3-fc
@@ -57,7 +57,7 @@ exercises:
       - { eu: gaur, es: aquel día (en pasado indirecto) }
 ---
 
-> Las correspondencias del *match-pairs* corresponden al cambio que sufren los marcadores cuando el verbo introductor va en **pasado**: *orain → orduan*, *bihar → hurrengo egunean*, etc.
+> En el ejercicio de parejas, imagina que cuentas algo **días después y desde otro sitio**: *orain → orduan*, *bihar → hurrengo egunean*, etc.
 
 El **estilo indirecto** (*zehar estiloa*) es la transposición de las palabras de otra persona dentro de tu discurso. En castellano: *"Vendrá mañana" → Dijo que vendría al día siguiente*. En euskera funciona igual, con las completivas que ya conoces más algunas reglas extra.
 
@@ -72,7 +72,7 @@ El **estilo indirecto** (*zehar estiloa*) es la transposición de las palabras d
 Tres cosas cambian al pasar a indirecto:
 
 1. **Comillas y dos puntos** desaparecen — todo se subordina con la completiva.
-2. **Verbo: añade -(e)la o -(e)n**.
+2. **Verbo: añade -(e)la** si es una afirmación o **-(e)n** si es una pregunta. Las órdenes van con *-t(z)eko* (más abajo).
 3. **Pronombres y marcadores temporales** cambian, según quién narre y desde cuándo.
 
 ## Cambios en el verbo
@@ -82,7 +82,7 @@ Si el verbo introductor está en **presente**, el subordinado mantiene su tiempo
 > *Esaten du etorriko **dela**.* — Dice que vendrá.
 > *Galdetzen dit non bizi **naizen**.* — Me pregunta dónde vivo.
 
-Si el verbo introductor está en **pasado**, el subordinado se desplaza al pasado:
+Si el verbo introductor está en **pasado**, lo normal es que el subordinado pase también al pasado:
 
 | Original (directo) | Indirecto (con introductor pasado) |
 |---|---|
@@ -92,9 +92,9 @@ Si el verbo introductor está en **pasado**, el subordinado se desplaza al pasad
 | *Etorri da* | *Etorri zela* |
 | *Etorri zen* | *Etorri zela* (igual) |
 | *Du* | *Zuela* |
-| *Egingo dut* | *Egingo zuela* |
+| *Egingo dut* | *Egingo zuela* (él/ella) |
 
-> Es un proceso parecido a la "concordancia de tiempos" del castellano: el subordinado se acomoda al pasado del introductor.
+> Es un proceso parecido a la "concordancia de tiempos" del castellano: el subordinado se acomoda al pasado del introductor. No es obligatorio si lo dicho sigue siendo futuro o cierto: *Etxea salduko **duela** esan zidan* (me dijo que venderá la casa).
 
 ## Cambios de pronombres
 
@@ -123,11 +123,11 @@ Adapta cada pronombre a quién narra y a quién oye.
 | *Hemen* | *Han* / *Bertan* |
 | *Hau* | *Hura* |
 
-> Estos cambios solo se aplican si el introductor está en **pasado**: *Esan **zuen**, galdetu **zidan**...*. Si el introductor está en presente, los marcadores se mantienen tal cual.
+> Estos cambios dependen de **cuándo y dónde lo cuentas**, no solo del verbo. Si aún es el mismo día, *bihar* sigue siendo *bihar*: *Esan zuen bihar etorriko zela*. Y si sigues en el mismo sitio, *hemen* no cambia.
 
 ## Verbos introductores y régimen
 
-Cada verbo introductor pide su propia construcción:
+Estas son las construcciones más frecuentes. *Esan*, *galdetu* y *erantzun* van también sin destinatario, con *du*: *Etorriko dela esan **du***.
 
 | Verbo | Régimen | Construcción |
 |---|---|---|
@@ -137,7 +137,7 @@ Cada verbo introductor pide su propia construcción:
 | *gomendatu* | NOR-NORI-NORK | *Liburua irakurtzeko gomendatu dit* (sustantivo verbal) |
 | *agindu* | NOR-NORI-NORK | *Etortzeko agindu dit* (sustantivo verbal) |
 | *baieztatu* | NOR-NORK | *Etorriko **dela** baieztatu du* |
-| *ukatu* | NOR-NORK | *Etorriko **denik** ukatu du* |
+| *ukatu* | NOR-NORK | *Etorriko **dela** ukatu du* |
 
 ## Indirecto de imperativo y consejo
 
@@ -175,4 +175,4 @@ Tres ajustes:
 
 ## Truco de práctica
 
-Para entrenar el zehar estiloa, agarra una conversación cualquiera del día y reescríbela como informe. Es el ejercicio más rentable: 5 minutos diarios, 30 días, te transforman el nivel.
+Para entrenar el zehar estiloa, agarra una conversación cualquiera del día y reescríbela como informe. Con cinco minutos al día basta: comprueba que se entiende quién habló, a quién, cuándo y dónde.

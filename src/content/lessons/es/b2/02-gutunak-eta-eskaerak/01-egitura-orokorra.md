@@ -11,7 +11,7 @@ covers: [b2-letter-structure]
 exercises:
   - id: ex-b2-gut1-mc1
     type: multiple-choice
-    prompt: 'En una carta formal, lo primero que aparece es:'
+    prompt: 'En una carta formal, ¿qué va antes del asunto y del saludo?'
     options: ['La firma', 'El saludo', 'Los datos del remitente y destinatario', 'El cuerpo de la carta']
     answer: 2
     explanation: 'Los datos (remitente arriba a la izquierda o derecha, destinatario debajo) preceden al saludo.'
@@ -23,9 +23,9 @@ exercises:
     explanation: '*Adeitasunez* = "atentamente"; aparece justo antes de la firma.'
   - id: ex-b2-gut1-fb1
     type: fill-in-blank
-    prompt: '"Estimado señor" como saludo formal: Jaun ___________.'
-    answers: [agurgarria, Agurgarria, AGURGARRIA]
-    explanation: '*Jaun agurgarria* = "Estimado señor". *Agurgarri* (literalmente "digno de saludo") equivale a "estimado/a, distinguido/a" y, como todo adjetivo, va detrás de *jaun/andre*.'
+    prompt: '"Estimado señor" como saludo formal: Jaun ___________:'
+    answers: [agurgarria, Agurgarria, AGURGARRIA, estimatua]
+    explanation: '*Jaun agurgarria* = "Estimado señor". *Agurgarri* (literalmente "digno de saludo") equivale a "estimado/a, distinguido/a" y en el saludo va detrás de *jaun* o *andre*. También se escribe *Jaun estimatua*.'
   - id: ex-b2-gut1-fc
     type: flashcards
     cards:
@@ -51,7 +51,7 @@ exercises:
       - { eu: Gaia, es: Asunto }
 ---
 
-Una **carta formal** (*gutun formala*) sigue siempre la misma estructura. Saberla te permite escribir o leer cualquier carta administrativa, comercial o académica con seguridad.
+Una **carta formal** (*gutun formala*) tiene una estructura bastante fija. Este es un modelo habitual: cambian detalles, como dónde va la fecha. Conocerlo te permite escribir o leer cualquier carta administrativa, comercial o académica con seguridad.
 
 ## Las siete partes de una carta formal
 
@@ -69,11 +69,11 @@ Una **carta formal** (*gutun formala*) sigue siempre la misma estructura. Saberl
 
 > *Donostian, 2026ko otsailaren 12an*
 
-- *Donostian* — caso inesivo (-an): "en Donostia".
-- *2026ko* — adjetivo (-ko): "de 2026".
+- *Donostian* — *Donostia* + *-n* (inesivo): "en Donostia".
+- *2026ko* — *2026* + *-ko*, que acompaña al nombre: "de 2026".
 - *otsailaren 12an* — *-aren* (genitivo del mes) + *12an* (-an inesivo): "el día 12 de febrero".
 
-> En estilo más administrativo: *Donostia, 2026/02/12*.
+> En cifras: *Donostia, 2026-02-12*. También se admite con barras: *2026/02/12*.
 
 ## 2. Igorlea (remitente)
 
@@ -81,7 +81,7 @@ Va arriba a la izquierda. Si es persona física:
 
 ```
 Olatz Mendizabal Lasa
-Atotxa kalea 12, 2.B
+Atotxa kalea 12, 2. B
 20013 Donostia
 olatz.mendizabal@adibidea.eus
 ```
@@ -120,7 +120,7 @@ Las fórmulas más habituales:
 | *Zuzendari jauna:* | Si conoces el cargo |
 | *Kaixo,* | Solo informal — **NO** en cartas administrativas |
 
-> El saludo va **seguido de dos puntos**, como en castellano. La frase siguiente empieza con mayúscula y aparte.
+> El saludo va **seguido de dos puntos** (en el País Vasco francés, más a menudo de coma). El texto empieza aparte y con mayúscula.
 
 ## 6. Gorputza (cuerpo)
 

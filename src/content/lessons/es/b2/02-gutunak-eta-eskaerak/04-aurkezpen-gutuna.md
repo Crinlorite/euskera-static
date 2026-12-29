@@ -68,7 +68,7 @@ La **carta de presentación** (*aurkezpen-gutuna*) es la que acompaña al CV. Su
 2. **Zer dakit eta zer egin dut?** — ¿Qué sé y qué he hecho?
 3. **Zer ekarpen egin dezaket?** — ¿Qué puedo aportar?
 
-Una carta sin esas tres respuestas se descarta.
+Úsalas para comprobar que la carta responde a lo que busca la empresa.
 
 ## Esqueleto del cuerpo
 
@@ -84,8 +84,8 @@ Cuatro párrafos cortos:
 Empezar con la fuente da contexto:
 
 - *Zuen webgunean argitaratutako lan-eskaintzaren berri izan dut.* — Me he enterado de la oferta publicada en su web.
-- *Lankide batek aipatu dit zuen enpresak ___ profileko langile bat behar duela.* — Un colega me ha mencionado que su empresa busca un perfil de ___.
-- *Linkedinen ikusi dut ___ lanpostua zabalik daukazuela.* — He visto en LinkedIn que tienen abierto el puesto de ___.
+- *Lankide batek aipatu dit zuen enpresak ___ profileko langile bat behar duela.* — Un compañero me ha comentado que su empresa necesita a alguien con perfil de ___.
+- *LinkedInen ikusi dut ___ lanpostua zabalik daukazuela.* — He visto en LinkedIn que tienen abierto el puesto de ___.
 
 > Después indica **el puesto exacto** al que te presentas. Hay empresas con tres ofertas vivas; deja claro a cuál vas.
 
@@ -94,17 +94,17 @@ Empezar con la fuente da contexto:
 Dos o tres líneas, no más. Deja datos para el CV.
 
 - *Hezkuntza ikasketak ditut eta azken bost urteetan ___ erakundean lan egin dut, ___ arloan.* — Tengo formación en Educación y los últimos cinco años he trabajado en la entidad ___, en el área de ___.
-- *Goi-mailako zikloa egin nuen ___ -an, eta orduz geroztik hainbat enpresatan aritu naiz.* — Hice un ciclo superior en ___ y desde entonces he trabajado en varias empresas.
+- *Goi-mailako zikloa egin nuen Bilbon, eta orduz geroztik hainbat enpresatan aritu naiz.* — Hice un ciclo superior en Bilbao y desde entonces he trabajado en varias empresas.
 
 ## Párrafo 3 — Por qué encajas (con ejemplo)
 
 Es el párrafo decisivo. Estructura:
 
-> *Zuen lan-eskaintzan eskatzen duzue [requisito A] eta [requisito B]. Hain zuzen ere, [tu experiencia que cubre A], eta [logro concreto que cubre B].*
+> *Zuen lan-eskaintzan [requisito A] eta [requisito B] eskatzen dituzue. Hain zuzen ere, [tu experiencia que cubre A], eta [logro concreto que cubre B].*
 
 Ejemplo:
 
-> *Zuen iragarkian, talde-lanean lan egiteko gaitasuna eskatzen duzue, eta proiektuak antolatzeko esperientzia. Hain zuzen ere, azken hiru urteetan zazpi laguneko talde bat koordinatu dut, eta urtean hamabi proiektutik gora gauzatu ditugu.*
+> *Zuen iragarkian, taldean lan egiteko gaitasuna eskatzen duzue, eta proiektuak antolatzeko esperientzia. Hain zuzen ere, azken hiru urteetan zazpi laguneko talde bat koordinatu dut, eta urtean hamabi proiektutik gora gauzatu ditugu.*
 
 > Esa concreción — **un dato, un número, un ejemplo** — vale más que diez frases genéricas como "soy una persona muy trabajadora".
 
@@ -124,12 +124,12 @@ Frases-modelo:
 
 ## Tono y registro
 
-Una carta de presentación está **un peldaño por debajo en formalidad** que una carta a la administración:
+Una carta de presentación suele ser **algo menos formal** que una carta a la administración. Adáptala a quien la va a leer:
 
 - Sí: *Pozik egongo nintzateke...*, *Interesgarria iruditu zait zuen proiektua...*.
 - No: *Kaixo, lana eman ezazue!*.
 
-> El registro es **profesional y cordial**. Cero diminutivos, cero exclamaciones, cero abreviaturas tipo *ze*, *ta*, *eh?*.
+> El registro es **profesional y cordial**. Evita las exclamaciones y las formas coloquiales: escribe *zer* o *zein* (no *ze*) y *eta* (no *ta*).
 
 ## Errores típicos
 
@@ -149,7 +149,7 @@ Donostian, 2026ko otsailaren 18an
 
 Gaia: ___ lanposturako hautagaitza.
 
-Agurgarria:
+Agurgarriak:
 
 [1 — cómo te has enterado + puesto]
 [2 — perfil resumido]

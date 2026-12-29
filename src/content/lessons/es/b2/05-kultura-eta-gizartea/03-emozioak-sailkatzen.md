@@ -27,7 +27,7 @@ exercises:
     explanation: 'Las seis básicas (Ekman): poza, tristura, beldurra, haserrea, harridura, nazka.'
   - id: ex-b2-kul3-fb1
     type: fill-in-blank
-    prompt: '"Tener miedo" — ___________ izan.'
+    prompt: '"Tener miedo", con la raíz de *beldurtu* — ___________ izan.'
     answers: [Beldurra, beldurra, Beldur, beldur]
     explanation: '*Beldurra izan* / *beldur izan* = tener miedo.'
   - id: ex-b2-kul3-fc
@@ -71,7 +71,7 @@ Hablar de **emociones** (*emozioak*) con matiz es uno de los retos del B2. En es
 > *Beldurra* (susto al ver una araña) es **emozio**.
 > *Bakardadea* (sentirse solo) es más bien **sentimendu**.
 
-En la práctica, ambos términos se usan a veces de manera intercambiable.
+Es una distinción de la psicología: en la lengua de cada día, los dos términos se mezclan.
 
 ## Las seis emociones básicas
 
@@ -97,7 +97,7 @@ Más complejas, sociales, culturales:
 | *bekaitza* | envidia |
 | *jeloskortasuna* | celos |
 | *errukia* | compasión |
-| *errudun-sentipena* | sentimiento de culpa |
+| *erruduntasun-sentimendua* | sentimiento de culpa |
 | *harrotasuna* | orgullo |
 | *gorrotoa* | odio |
 | *maitasuna* | amor |
@@ -109,7 +109,7 @@ Más complejas, sociales, culturales:
 
 ## Familias léxicas
 
-Cada emoción tiene **sustantivo + verbo + adjetivo**:
+Para cada emoción tienes un **sustantivo**, un **verbo** y una forma de decir **cómo estás**:
 
 ### Poza (alegría)
 
@@ -118,7 +118,7 @@ Cada emoción tiene **sustantivo + verbo + adjetivo**:
 | Sustantivo: *poza* | *Pozez beterik nago.* (Estoy lleno de alegría) |
 | Adverbio: *pozik* | *Pozik nago.* (Estoy contento) |
 | Verbo: *poztu* | *Asko poztu naiz.* (Me he alegrado mucho) |
-| Acción: *pozez ari* | *Pozez ari da kantatzen.* (Está cantando de alegría) |
+| Causa: *pozez* | *Pozez ari da kantatzen.* (Está cantando de alegría) |
 
 ### Tristura (tristeza)
 
@@ -141,7 +141,7 @@ Cada emoción tiene **sustantivo + verbo + adjetivo**:
 | Forma | Ejemplo |
 |---|---|
 | Sustantivo: *beldurra* | *Beldurra eman dit.* |
-| Adjetivo: *beldur, izututa* | *Beldur naiz.* |
+| Estado: *beldur izan, izututa egon* | *Beldur naiz.* / *Izututa nago.* |
 | Verbo: *beldurtu, izutu* | *Beldurtu egin nintzen.* |
 
 ### Harridura (sorpresa)
@@ -149,7 +149,7 @@ Cada emoción tiene **sustantivo + verbo + adjetivo**:
 | Forma | Ejemplo |
 |---|---|
 | Sustantivo: *harridura* | *Harridura handia eragin zidan.* |
-| Adjetivo: *harrituta* | *Harrituta gelditu nintzen.* |
+| Estado: *harrituta* | *Harrituta gelditu nintzen.* |
 | Verbo: *harritu* | *Harritu egin naiz.* |
 
 ### Nazka (asco)
@@ -173,7 +173,7 @@ Una construcción muy euskaldun: en lugar de "yo siento miedo", decir "el ruido 
 | *X-(e)k Y-(r)i lotsa eman* | *Hori esateak lotsa ematen dit.* |
 | *X-(e)k Y-(r)i tristura eman* | *Albisteak tristura eman zidan.* |
 
-> Es paralela al "X me gusta" / *X gustatzen zait*: el sujeto es la cosa, la persona va en dativo.
+> Se parece a *X gustatzen zait* ("X me gusta"): la persona va en dativo. Pero aquí la cosa lleva *-k*: *hots horre**k** beldurra ematen dit*, y en cambio *hots hori gustatzen zait*.
 
 ## Intensidad
 
@@ -204,7 +204,7 @@ Algunas emociones se construyen distinto:
 | *Me da miedo* | *Beldurra ematen dit* | NOR-NORI-NORK |
 | *Estoy triste* | *Triste nago* | NOR (egon) |
 | *Me he alegrado* | *Poztu naiz* | NOR |
-| *Me siento culpable* | *Erruduntzat hartzen dut neure burua* | (con *neure burua*) |
+| *Me siento culpable* | *Errudun sentitzen naiz* | NOR |
 
 ## Plantilla para describir un estado emocional
 
@@ -214,4 +214,4 @@ Ejemplo:
 
 > *Albistea entzun nuenean, tristura handia sentitu nuen. Geratu nintzen isilik denbora luzez, eta gauean ezin izan nuen lo egin.*
 
-Esa estructura — situación, emoción, intensidad, consecuencia — es la base del relato emocional B2.
+Esa estructura — situación, emoción, intensidad, consecuencia — te sirve para contar cómo viviste algo.

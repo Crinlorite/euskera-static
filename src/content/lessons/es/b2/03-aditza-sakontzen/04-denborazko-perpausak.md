@@ -11,17 +11,17 @@ covers: [b2-denbora-nean, b2-denbora-tzean, b2-denbora-takoan, b2-denbora-bitart
 exercises:
   - id: ex-b2-adi4-mc1
     type: multiple-choice
-    prompt: '"Cuando llegué a casa, ya no estaba" se dice…'
+    prompt: '"Cuando llegué a casa, ya no estaba", con el verbo conjugado en "yo":'
     options:
       - "Etxera iristen nintzenean, ez zegoen jada"
       - "Etxera iritsi nintzenean, ez zegoen jada"
       - "Etxera iristerakoan, ez zegoen jada"
       - "Etxera iritsi ondoren, ez zegoen jada"
     answer: 1
-    explanation: '*-(e)nean* sobre el auxiliar pasado: *iritsi nintzen* + *-en* + *-ean* = *iritsi nintzenean*. La acción es puntual, no habitual.'
+    explanation: '*Iritsi nintzen* + *-ean* = *iritsi nintzenean*. La acción es puntual, no habitual, por eso *iritsi* y no *iristen*.'
   - id: ex-b2-adi4-mc2
     type: multiple-choice
-    prompt: '"Al abrir la puerta, vi a Olatz" — la subordinada usa:'
+    prompt: '"Al abrir la puerta, vi a Olatz", en el mismo momento de abrirla:'
     options:
       - "ireki nuenean"
       - "irekitzean"
@@ -31,13 +31,13 @@ exercises:
     explanation: 'Tanto *Atea ireki nuenean* como *Atea irekitzean* funcionan: el primero más detallado, el segundo más sintético. *Irekitakoan* añade matiz de "una vez abierta".'
   - id: ex-b2-adi4-fb1
     type: fill-in-blank
-    prompt: '"Antes de comer, lava las manos" — Jan ___________ lehen, eskuak garbitu.'
+    prompt: '"Antes de comer, lávate las manos" — Jan ___________ lehen, eskuak garbitu.'
     answers: [baino, BAINO]
     explanation: '*Jan baino lehen* = antes de comer: como el hueco va seguido de *lehen*, pide *baino*. La alternativa, sin *lehen*, es *jan aurretik*.'
   - id: ex-b2-adi4-fc
     type: flashcards
     cards:
-      - { eu: -nean, es: cuando (sobre auxiliar) }
+      - { eu: -nean, es: cuando (sobre verbo conjugado) }
       - { eu: -tzean, es: al + infinitivo }
       - { eu: -tzerakoan, es: al + infinitivo (más matiz) }
       - { eu: -takoan, es: una vez que }
@@ -53,28 +53,29 @@ exercises:
       - { eu: etortzen denean, es: cuando viene (habitual) }
       - { eu: etorri zenean, es: cuando vino (puntual pasado) }
       - { eu: etortzean, es: al venir }
-      - { eu: etorritakoan, es: una vez venido }
+      - { eu: etorritakoan, es: una vez que ha venido }
       - { eu: etorri ondoren, es: después de venir }
 ---
 
-Las **subordinadas temporales** (*denborazko perpausak*) sitúan en el tiempo la acción principal. En B2.1 hay que dominar al menos cinco patrones — cada uno con un matiz distinto.
+Las **subordinadas temporales** (*denborazko perpausak*) sitúan en el tiempo la acción principal. Muchas ya las conoces: aquí las repasamos juntas, con sus matices.
 
 ## El esquema general
 
 | Sufijo / palabra | Matiz | Ejemplo |
 |---|---|---|
-| **-(e)nean** | Cuando (sobre el aux. conjugado) | *Etortzen den**ean***, deituko diot. |
+| **-(e)nean** | Cuando (sobre el verbo conjugado) | *Etortzen den**ean***, deituko diot. |
 | **-t(z)ean** | Al + infinitivo (sintético) | *Etortzean*, deituko diot. |
-| **-t(z)erakoan** | Al + infinitivo (con matiz de inicio) | *Etortzerakoan*, ikusi nuen. |
+| **-t(z)erakoan** | Al + infinitivo (el momento en que pasa) | *Etortzerakoan*, ikusi nuen. |
 | **-takoan** | Una vez + participio | *Etorritakoan*, deituko diot. |
 | **bitartean** / **-(e)n bitartean** | Mientras | *Etortzen den **bitartean***, itxoin. |
 | **baino lehen / aurretik** | Antes de | *Etorri **baino lehen**, deitu zidan.* |
 | **ondoren / eta gero** | Después de | *Etorri **ondoren**, afaldu genuen.* |
 | **arte / -(e)n arte** | Hasta | *Etortzen den **arte**, hementxe nago.* |
+| **orduko** | Para cuando / en cuanto | *Iritsi **orduko**, jaikita zegoen.* |
 
 ## 1. -(e)nean — la más versátil
 
-Se cuelga del auxiliar conjugado:
+Se cuelga del verbo conjugado, sea auxiliar o no (*nago* → *nagoenean*):
 
 > *Da → den + ean = denean*
 > *Naiz → naizen + ean = naizenean*
@@ -105,20 +106,20 @@ Ejemplos:
 - ***Ikustean**, ezagutu nuen berehala.* — Al verlo, lo reconocí enseguida.
 - ***Albistea jakitean**, harritu egin nintzen.* — Al saber la noticia, me sorprendí.
 
-> *-tzean* es **más conciso y más escrito** que *-(e)nean*. Lo verás mucho en prensa, ensayo y narrativa.
+> *-tzean* es **más conciso** que *-(e)nean*: no dice quién ni cuándo, se saca del contexto.
 
-## 3. -t(z)erakoan — el matiz de inicio
+## 3. -t(z)erakoan — en el momento de
 
-Misma idea que *-tzean*, pero con la **finalidad de marcar el principio o el momento exacto**:
+Muy cerca de *-tzean*. Sitúa algo **cuando otra cosa va a pasar, está pasando o acaba de pasar**:
 
 - *Atea **irekitzerakoan**, hotsa entzun nuen.* — En el momento de abrir la puerta, oí un ruido.
 - *Etxetik **ateratzerakoan**, telefonoak jo zuen.* — En el momento de salir de casa, sonó el teléfono.
 
-> A nivel de uso, *-tzean* y *-tzerakoan* son intercambiables el 80% del tiempo. *-tzerakoan* añade un matiz de "justo cuando empezaba a...".
+> Muchas veces *-tzean* y *-tzerakoan* se pueden cambiar entre sí. *-tzerakoan* puede llevar el matiz de "justo cuando iba a...".
 
 ## 4. -takoan — una vez que
 
-Se forma sobre el **participio** + *-takoan*:
+Se forma sobre el **participio** + *-takoan* (*-dakoan* si acaba en *-n*):
 
 | Verbo | Forma -takoan |
 |---|---|
@@ -129,10 +130,10 @@ Se forma sobre el **participio** + *-takoan*:
 
 Significa "una vez + participio" o "después de haber + participio":
 
-- ***Iritsitakoan**, dutxatu egin nintzen.* — Una vez llegué (estando ya en casa), me duché.
-- ***Liburua amaitutakoan**, opari egin nion.* — Una vez terminé el libro, se lo regalé.
+- ***Iritsitakoan**, dutxatu egin nintzen.* — Una vez que llegué, me duché.
+- ***Liburua amaitutakoan**, opari egin nion.* — Una vez que terminé el libro, se lo regalé.
 
-> Diferencia clave: *-tzean* es **al + infinitivo simultáneo**; *-takoan* es **una vez completada la acción**.
+> Diferencia clave: con *-tzean* las dos cosas pasan a la vez o muy seguidas; con *-takoan* la primera **ya ha terminado**.
 
 ## 5. Bitartean — mientras
 
@@ -141,7 +142,7 @@ Para acciones simultáneas:
 - *Bera lo zegoen **bitartean**, ni telebista ikusten ari nintzen.* — Mientras él dormía, yo estaba viendo la tele.
 - *Itxaroten **dudan bitartean**, kafea hartuko dut.* — Mientras espero, tomaré un café.
 
-Estructura: *aux. conjugado + -(e)n + bitartean*.
+Estructura: *verbo conjugado + -(e)n + bitartean*.
 
 ## 6. Baino lehen / aurretik — antes de
 
@@ -152,7 +153,7 @@ Dos opciones que conviven:
 | *baino lehen* | participio (*-tu*) + *baino lehen* |
 | *aurretik* | participio (*-tu*) + *aurretik* |
 
-- *Jan **baino lehen**, eskuak garbitu.* — Antes de comer, lavar las manos.
+- *Jan **baino lehen**, eskuak garbitu.* — Antes de comer, lávate las manos.
 - *Jaten hasi **aurretik**, otoitza egiten dute.* — Antes de empezar a comer, rezan.
 
 ## 7. Ondoren / eta gero — después de
@@ -162,14 +163,14 @@ Dos opciones que conviven:
 
 ## 8. Arte — hasta
 
-Con auxiliar conjugado + *-(e)n arte*, o con participio (*etorri arte*):
+Con verbo conjugado + *-(e)n arte*, o con participio (*etorri arte*, *eguzkia atera arte*):
 
 - *Etortzen **den arte**, hementxe egongo naiz.* — Hasta que venga, estaré aquí.
 - *Eguzkia ateratzen **den arte**, ezin gara joan.* — Hasta que salga el sol, no podemos irnos.
 
 ## Tabla de comparación rápida
 
-Misma acción, cinco matices:
+Misma acción, cinco formas:
 
 | Forma | Frase |
 |---|---|
@@ -179,4 +180,4 @@ Misma acción, cinco matices:
 | -takoan | *Sartutakoan*, ohartu nintzen. |
 | ondoren | *Sartu ondoren*, ohartu nintzen. |
 
-> Cinco frases parecidas con matices distintos: simultaneidad pura (*-tzean*), inicio (*-tzerakoan*), una vez completado (*-takoan*), posterior (*ondoren*), descripción del momento (*-nean*).
+> Se solapan mucho. *Sartu nintzenean* es la única que dice quién y cuándo; *sartzean* y *sartzerakoan* sitúan el hecho alrededor de la entrada; *sartutakoan* y *sartu ondoren*, después de entrar.

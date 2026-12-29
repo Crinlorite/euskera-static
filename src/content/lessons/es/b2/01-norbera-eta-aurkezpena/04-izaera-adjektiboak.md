@@ -28,7 +28,7 @@ exercises:
   - id: ex-b2-norb4-fb1
     type: fill-in-blank
     prompt: '"Es muy sensible" — Oso ___________ da.'
-    answers: [sentibera, Sentibera, SENTIBERA, sentikorra]
+    answers: [sentibera, Sentibera, SENTIBERA, sentikorra, hunkibera]
     explanation: '*Oso sentibera da* = es muy sensible. *Sentibera* = sensible.'
   - id: ex-b2-norb4-fc
     type: flashcards
@@ -42,7 +42,7 @@ exercises:
       - { eu: jenio biziko, es: de temperamento vivo }
       - { eu: handinahia, es: ambicioso/a }
       - { eu: ekintzailea, es: emprendedor/a }
-      - { eu: erreserbatua, es: reservado/a }
+      - { eu: isilkorra, es: reservado/a }
       - { eu: berekoia, es: egoísta }
       - { eu: eskuzabala, es: generoso/a }
       - { eu: dotorea, es: elegante }
@@ -54,7 +54,7 @@ exercises:
       - { eu: berekoia, es: egoísta }
       - { eu: eskuzabala, es: generoso }
       - { eu: zintzoa, es: honrado }
-      - { eu: faltsoa, es: falso }
+      - { eu: faltsua, es: falso }
       - { eu: zorrotza, es: estricto }
       - { eu: lasaia, es: tranquilo }
 ---
@@ -73,7 +73,7 @@ A1 te dejó con cuatro o cinco adjetivos básicos: *alaia, isila, jatorra, langi
 | *eskuzabala* | generoso | lit. "de mano abierta" |
 | *zekena* | tacaño | opuesto de *eskuzabala* |
 | *errukitsua* | compasivo, piadoso | de *errukia* (compasión) |
-| *berekoia* | egoísta | de *bere* (suyo) + *-koi* |
+| *berekoia* | egoísta | de *bere* (suyo) + *-koi*; hablando de ti, *neurekoia naiz* |
 
 ### Carácter activo
 
@@ -111,7 +111,7 @@ A1 te dejó con cuatro o cinco adjetivos básicos: *alaia, isila, jatorra, langi
 | Euskera | Castellano |
 |---|---|
 | *zintzoa* | honrado/a, sincero/a |
-| *faltsoa* | falso/a |
+| *faltsua* | falso/a |
 | *prestua* | íntegro/a |
 | *gezurtia* | mentiroso/a |
 
@@ -120,15 +120,17 @@ A1 te dejó con cuatro o cinco adjetivos básicos: *alaia, isila, jatorra, langi
 | Euskera | Castellano |
 |---|---|
 | *irekia* | abierto/a |
-| *erreserbatua* | reservado/a |
+| *isilkorra* | reservado/a |
 | *lotsatia* | tímido/a |
-| *jendarteko* | sociable |
+| *lagunartekoa* | sociable |
 
 ## Cómo construir descripciones
 
 La estructura básica:
 
-> **Sujeto + adjetivo (con -A) + verbo izan**
+> **Sujeto + adjetivo (con -A, o -AK en plural) + verbo izan**
+
+Si el adjetivo ya acaba en *-a* (*sentibera*), no se añade otra.
 
 - *Ainara oso jatorra da.* — Ainara es muy maja.
 - *Anboto pertsona zorrotza da, baina justua.* — Anboto es una persona estricta, pero justa.
@@ -138,22 +140,21 @@ La estructura básica:
 | Frase | Significado literal | Sentido |
 |---|---|---|
 | *Bihotz handikoa* | de gran corazón | bondadoso |
-| *Buru beroko* | de cabeza caliente | impulsivo |
-| *Esku zikinekoa* | de manos sucias | corrupto |
+| *Buruberoa* | de cabeza caliente | exaltado, que se deja llevar |
 | *Hitz gutxikoa* | de pocas palabras | callado, parco |
 | *Begi zorrotzeko* | de ojo penetrante | observador, perspicaz |
 | *Gibel-handi* (sin -ko) | de gran hígado | cachazudo, demasiado tranquilo |
 
-> Estas expresiones siguen el patrón **sustantivo + adjetivo + ko** y funcionan como un único adjetivo: *hitz gutxiko gizona* = "un hombre de pocas palabras".
+> Las que llevan *-ko* (*bihotz handiko*, *hitz gutxiko*, *begi zorrotzeko*) funcionan como un único adjetivo: *hitz gutxiko gizona* = "un hombre de pocas palabras"; *gizona hitz gutxikoa da* = "el hombre es de pocas palabras". *Burubero* y *gibel-handi* son compuestos, sin *-ko*.
 
 ## Matizar la descripción
 
 No basta con poner el adjetivo: hay que matizar:
 
 - *Nahiko jatorra da, baina batzuetan urduri jartzen da.* — Es bastante majo, pero a veces se pone nervioso.
-- *Itxuraz isila ematen du, baina giro onean oso berritsua bihurtzen da.* — En apariencia parece callado, pero en buen ambiente se vuelve muy parlanchín.
+- *Itxuraz isila ematen du, baina giro onean oso berritsua bihurtzen da.* — A primera vista parece callado, pero en buen ambiente se vuelve muy parlanchín.
 
-Conectores útiles para matizar:
+Expresiones útiles para matizar:
 
 - **batzuetan / inoiz ez** — a veces / nunca
 - **itxuraz / agerian** — en apariencia / a la vista

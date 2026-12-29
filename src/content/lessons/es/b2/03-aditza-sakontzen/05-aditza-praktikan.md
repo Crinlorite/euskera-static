@@ -31,9 +31,9 @@ exercises:
     explanation: 'Con *galdetu*, la pregunta indirecta lleva *-(e)n*: *Galdetu zidan non bizi **nintzen***. La marca *-(e)la* es para lo que se afirma. Ojo: *deitu* admite los dos auxiliares, así que *deituko didala* y *deituko nauela* son correctas.'
   - id: ex-b2-adi5-fb1
     type: fill-in-blank
-    prompt: '"Sabíamos que se había olvidado del libro" — Bagenekien liburua ahaztu ___________.'
+    prompt: '"Sabíamos que ella se había olvidado del libro" — Bagenekien liburua ahaztu ___________.'
     answers: [zitzaiola, ZITZAIOLA, zuela]
-    explanation: '*Ahaztu* en sentido involuntario es NOR-NORI: pasado *zitzaion* + completiva *-la* = *zitzaiola*.'
+    explanation: '*Liburua ahaztu zitzaion* + *-la* = *zitzaiola*. Con NOR-NORK también vale: *liburua ahaztu zuen* → *zuela*.'
   - id: ex-b2-adi5-fc
     type: flashcards
     cards:
@@ -44,7 +44,7 @@ exercises:
       - { eu: iruditu zitzaion polita zela, es: le pareció que era bonito }
       - { eu: ahaztu zitzaion deitzea, es: se le olvidó llamar }
       - { eu: gertatu zitzaion bidean, es: le ocurrió por el camino }
-      - { eu: itxaron diot etorri arte, es: he esperado a que viniera }
+      - { eu: etorri arte itxaron dut, es: he esperado a que viniera }
   - id: ex-b2-adi5-mp
     type: match-pairs
     pairs:
@@ -55,7 +55,7 @@ exercises:
       - { eu: ahaztu zait, es: se me ha olvidado }
 ---
 
-En esta lección integramos lo aprendido en las cuatro anteriores: **régimen verbal**, **completivas**, **estilo indirecto** y **subordinadas de tiempo**. La diferencia entre A2 y B2 está en saber **combinarlos** sin dudar.
+En esta lección integramos lo aprendido en las cuatro anteriores: **régimen verbal**, **completivas**, **estilo indirecto** y **subordinadas de tiempo**. Casi todo lo conoces ya: ahora se trata de **combinarlo**.
 
 ## Decisiones que tomas en cada frase
 
@@ -78,7 +78,7 @@ Vamos al detalle:
 | *etxera iristen denean* | Subordinada temporal con -(e)nean, presente habitual. |
 | *bere amari deitzen diola beti* | Completiva con -(e)la sobre auxiliar NOR-NORI-NORK: *bere amari + deitzen + dio + -la*. |
 
-Hay tres niveles de subordinación, dos cambios de sujeto, y un régimen distinto en cada verbo. Esa densidad es lo que pide B2.1.
+Hay una frase principal y dos subordinadas, una dentro de otra: la completiva (*deitzen diola*) contiene la temporal (*iristen denean*). *Zidan* y *diola* son del mismo tipo: NOR-NORI-NORK.
 
 ## Verbos con pareja "yo / a mí"
 
@@ -86,14 +86,14 @@ Hay verbos que cambian completamente de régimen según quién es el sujeto y qu
 
 | Frase | Régimen | Sujeto | Objeto |
 |---|---|---|---|
-| *Deitu nau* | NOR-NORK | él/ella | yo (acusativo) |
-| *Deitu dit* | NOR-NORI-NORK | él/ella | a mí (dativo) + algo (no expreso, "una llamada") |
+| *Deitu nau* | NOR-NORK | él/ella | yo (*ni*, objeto directo) |
+| *Deitu dit* | NOR-NORI-NORK | él/ella | a mí (*niri*, dativo), sin objeto directo |
 | *Ekarri nau* | NOR-NORK | él/ella | yo (me trae a mí) |
 | *Ekarri dit* | NOR-NORI-NORK | él/ella | algo a mí (me trae algo) |
 | *Eraman nau* | NOR-NORK | él/ella | yo (me lleva) |
 | *Eraman dit* | NOR-NORI-NORK | él/ella | algo de mí / a mí |
 
-> Cuando la traducción al castellano es "me ha + verbo", **no asumas** que es siempre el mismo régimen. La pregunta es: ¿el "me" es complemento directo (NOR) o indirecto (NORI)?
+> Cuando la traducción al castellano es "me ha + verbo", **no asumas** que es siempre el mismo régimen. La pregunta es: ¿el "me" es complemento directo (NOR) o indirecto (NORI)? Con *deitu* valen las dos: *deitu nau* es más del norte y de Navarra, y *deitu dit*, de Bizkaia y Gipuzkoa.
 
 ## Combinar zehar estiloa con subordinada temporal
 
@@ -120,7 +120,7 @@ Memoriza estas como **plantillas**:
 - *Galdetu zidan ea ___ nengoen.* — Me preguntó si yo estaba ___.
 - *Iritsi nintzenean, ___ zegoen.* — Cuando llegué, había ___.
 - *Bukatu ondoren, ___ egingo dugu.* — Después de terminar, haremos ___.
-- *Gomendatu dit ___ -tzeko.* — Me ha recomendado ___.
+- *Gomendatu dit ___-t(z)eko.* — Me ha recomendado ___ (*jateko*, *irakurtzeko*).
 
 Estas estructuras, encadenadas, te permiten producir párrafos de informe, narración o argumentación sin pensar en la mecánica.
 
@@ -145,7 +145,7 @@ Tres frases que comprimen toda la mecánica del estilo indirecto + completivas.
 | *Esan dit etortzen* (sin -la) | *Esan dit etortzen **dela***. |
 | *Galdetu dit non bizi naiz* (sin -en) | *Galdetu dit non bizi **naizen***. |
 | *Iritsi nintzen denean* (mal lugar de -en) | *Iritsi **nintzenean***. |
-| *Esan zuela* (sin sujeto principal) | *Esan **zuen** etorriko **zela***. |
+| *Esan zuela.* (para "Lo dijo", sin más) | *Esan **zuen***. La *-la* solo va dentro de otra frase: *Badakit esan zuela*. |
 
 ## Plan de trabajo para asentar B2 verbal
 
@@ -153,4 +153,4 @@ Tres frases que comprimen toda la mecánica del estilo indirecto + completivas.
 2. **Otra semana**, una temporal por día: *cuando llegue, al llegar, una vez llegado, después de llegar* — todas con el mismo verbo.
 3. **Tercera semana**, mezcla: zehar estiloa + temporal + completiva en una misma frase.
 
-Tres semanas después, el verbo deja de ser un obstáculo y vuelve a ser solo una pieza que conecta el resto.
+Al acabar, relee lo de la primera semana y corrígelo tú.

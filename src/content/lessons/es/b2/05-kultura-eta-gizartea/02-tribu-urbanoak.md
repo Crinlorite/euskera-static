@@ -14,7 +14,7 @@ exercises:
     prompt: '"Tribu urbana" en euskera:'
     options: ['herri-tribu', 'hiri-talde', 'tribu urbanoa', 'kale-tribu']
     answer: 2
-    explanation: '*Tribu urbanoa* es la forma más extendida en euskera, préstamo del castellano (también se documenta *hiri-tribu*).'
+    explanation: '*Tribu urbanoa* es la única correcta de las cuatro. También se dice *hiri-tribua*, y Euskaltzaindia prefiere en general *hiri* o *hiriko* a *urbano*.'
   - id: ex-b2-kul2-mc2
     type: multiple-choice
     prompt: '"Belaunaldi-arrakala" significa:'
@@ -46,7 +46,7 @@ exercises:
     pairs:
       - { eu: punkak, es: punkis }
       - { eu: rockerrak, es: rockeros }
-      - { eu: hippiak, es: hippies }
+      - { eu: hippyak, es: hippies }
       - { eu: heavyak, es: heavies }
       - { eu: emoak, es: emos }
       - { eu: skaterrak, es: skaters }
@@ -56,7 +56,7 @@ Las **tribus urbanas** (*tribu urbanoak*) son grupos sociales — sobre todo juv
 
 ## ¿Por qué surgen?
 
-> *Gazte asko, helduen mundutik bereizteko, talde estetiko eta kulturaletan biltzen dira. Talde horiek nortasun bat eskaintzen diete, kanpotik nabarmenak eta barrutik kohesionatuak.*
+> *Gazte asko, helduen mundutik bereizteko, talde estetiko eta kulturaletan biltzen dira. Talde horiek kanpotik nabarmenak eta barrutik kohesionatuak dira, eta nortasun bat eskaintzen diete gazteei.*
 
 Las funciones principales:
 
@@ -67,7 +67,7 @@ Las funciones principales:
 
 ## Las tribus clásicas
 
-### Hippiak (años 60-70)
+### Hippyak (años 60-70)
 
 - *Bakea eta maitasuna* (paz y amor)
 - *natura, askatasun sexuala, droga psikodelikoak*
@@ -78,7 +78,7 @@ Las funciones principales:
 
 - *Mugimendu kontestatari indartsua*
 - *anarkismoa, "Do It Yourself"*
-- *jantzi urratuak, iltze-zinta, ile pintatua*
+- *jantzi urratuak, tatxetez apaindutako zinta, ile tindatua*
 - *No future* — eslogan generacional
 
 > En Euskal Herria, el punk tuvo una versión propia muy fuerte: el **Rock Radical Vasco** (*Euskal Rock Erradikala*) de los 80, con grupos como Hertzainak, Eskorbuto, Kortatu o La Polla Records.
@@ -97,7 +97,7 @@ Las funciones principales:
 ### Rockabillyak / rockerrak
 
 - *50eko hamarkadako estetika*
-- *ile orraztua "tupé" bidez, jaka beltza*
+- *tupea, jaka beltza*
 - *Elvis, Chuck Berry...*
 
 ### Skaterrak
@@ -106,7 +106,7 @@ Las funciones principales:
 - *jantzi zabala, beisboleko txapela*
 - *kale-kultura, hip-hop edo punkarekin lotuta*
 
-### Emoak / góticos / hipsterrak
+### Emoak / gotikoak / hipsterrak
 
 - Más recientes (años 2000-2010 en adelante).
 - Estética muy marcada: emos con estética triste y maquillaje, góticos con todo en negro, hipsters con estética "vintage".
@@ -117,10 +117,11 @@ Las funciones principales:
 |---|---|
 | *jantzi-modua* | forma de vestir |
 | *ile-orrazkera* | peinado |
-| *tatuajeak / pirsinak* | tatuajes / piercings |
-| *musika-zaletasuna* | gusto musical |
+| *tatuajeak / piercingak* | tatuajes / piercings |
+| *musika-zaletasuna* | afición a la música |
 | *erreferentzia kulturalak* | referentes culturales |
 | *talde sentimendua* | sentido de grupo |
+| *belaunaldi-arrakala* | brecha generacional |
 | *kanpoaldetik nabarmena* | visible desde fuera |
 | *ideologia* | ideología |
 | *bizimodua* | forma de vida |
@@ -137,7 +138,7 @@ Cuatro preguntas que vale la pena responder:
 
 Frase tipo:
 
-> *Punkak 70eko hamarkadan sortu ziren Erresuma Batuan, eta gizartearen aurkako jarrera erradikal bat erakutsi zuten. Estetika probokatzailea zuten — jantzi urratuak, ile pintatua — eta haien eslogana "etorkizunik ez" izan zen.*
+> *Punkak 70eko hamarkadan sortu ziren Erresuma Batuan, eta gizartearen aurkako jarrera erradikal bat erakutsi zuten. Estetika probokatzailea zuten — jantzi urratuak, ile tindatua — eta haien eslogana "etorkizunik ez" izan zen.*
 
 ## ¿Y hoy?
 
@@ -146,7 +147,7 @@ Frase tipo:
 Las "tribus" actuales son más fluidas y muchas veces se construyen en torno a:
 
 - **Sare sozialak** — TikTok, Instagram, plataformas que crean estéticas (cottagecore, dark academia, e-girls...).
-- **Bideo-jokoak** — comunidades de jugadores con identidad propia.
+- **Bideojokoak** — comunidades de jugadores con identidad propia.
 - **K-pop / J-pop fandom** — fans de música asiática con estética y rituales.
 - **Klima-aktibismoa** — generación que se identifica con la lucha ecológica.
 
@@ -162,7 +163,7 @@ Plantilla de respuesta posible:
 
 ## Conexión con el carácter
 
-Las tribus se asocian a menudo con adjetivos de carácter (recuerda Unit 1):
+Las tribus se asocian a menudo con adjetivos de carácter (recuerda la unidad 1):
 
 - *errebeldea* — rebelde
 - *anarkista* — anarquista

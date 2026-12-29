@@ -11,7 +11,7 @@ covers: [b2-arguing-text, b2-opinion-formulas]
 exercises:
   - id: ex-b2-iri2-mc1
     type: multiple-choice
-    prompt: '¿Qué parte de un texto argumentativo presenta la tesis?'
+    prompt: 'En el modelo de esta lección, ¿qué parte presenta la tesis?'
     options: ['La introducción (sarrera)', 'El desarrollo (garapena)', 'La conclusión (ondorioa)', 'El título']
     answer: 0
     explanation: 'La **sarrera** presenta el tema y la tesis. El **garapena** desarrolla los argumentos, y la **ondorioa** los recapitula y cierra.'
@@ -24,8 +24,8 @@ exercises:
   - id: ex-b2-iri2-fb1
     type: fill-in-blank
     prompt: '"Para concluir" — ___________.'
-    answers: [Bukatzeko, BUKATZEKO, Amaitzeko, AMAITZEKO]
-    explanation: '*Bukatzeko* o *Amaitzeko* son las fórmulas estándar para abrir la conclusión.'
+    answers: [Bukatzeko, BUKATZEKO, Amaitzeko, AMAITZEKO, Amaiera emateko, Bukaera emateko, Azkenik]
+    explanation: '*Bukatzeko* o *Amaitzeko* son las fórmulas más habituales para abrir la conclusión. También sirve *Azkenik* ("por último").'
   - id: ex-b2-iri2-fc
     type: flashcards
     cards:
@@ -52,9 +52,9 @@ exercises:
       - { eu: adibidea, es: ejemplo }
 ---
 
-El **texto argumentativo** (*argudio-testua*) o **de opinión** (*iritzi-testua*) defiende una postura con razones. En B2.1 la prueba escrita típica es exactamente esto: 200-300 palabras donde planteas y defiendes una tesis. Esta lección te da el esqueleto.
+El **texto argumentativo** (*argudio-testua*) o **de opinión** (*iritzi-testua*) defiende una postura con razones. Aquí vas a practicar textos de 200-300 palabras donde planteas y defiendes una tesis. Esta lección te da un esqueleto.
 
-## Las tres partes obligatorias
+## Un modelo en tres partes
 
 | Parte | Función | Extensión típica |
 |---|---|---|
@@ -62,7 +62,7 @@ El **texto argumentativo** (*argudio-testua*) o **de opinión** (*iritzi-testua*
 | **Garapena** | Argumentos + ejemplos | 60–70% |
 | **Ondorioa** | Cierre + síntesis | 15–20% |
 
-> Si el texto pide 250 palabras, la sarrera son ~50, el garapena ~150-180, y la ondorioa ~50.
+> Si el texto pide 250 palabras, la sarrera son unas 50, el garapena unas 150 y la ondorioa unas 50. Es una guía, no una norma.
 
 ## 1. Sarrera (introducción)
 
@@ -108,7 +108,9 @@ Estructura por párrafo:
 
 Ejemplo de un argumento (de los dos o tres del texto):
 
-> ***Lehenik eta behin***, *adin horretako haurrek ez dute oraindik nahikoa heldutasun pantaila baten erabilera kudeatzeko. Nahiz eta gurasoak mugak jartzen saiatu, ikerketek erakutsi dutenez, gehienek ezin diote tentazioari eutsi.* ***Adibidez***, *Eusko Jaurlaritzaren 2024ko txosten batek dioenez, hamarretik bostek baino gehiagok bi ordutik gora pasatzen dituzte mugikor aurrean.*
+> ***Lehenik eta behin***, *adin horretako haurrek ez dute oraindik nahikoa heldutasun pantaila baten erabilera kudeatzeko. Nahiz eta gurasoak mugak jartzen saiatu, haur askok ezin diote tentazioari eutsi.* ***Adibidez***, *demagun hamar haurretik seik egunean bi ordu baino gehiago ematen dituztela mugikorrarekin.*
+
+El dato del ejemplo es inventado: *demagun* = "supongamos". En tu texto, da cifras solo si sabes de dónde salen.
 
 ### Conectores de orden (oso erabilgarriak)
 
@@ -126,7 +128,7 @@ Ejemplo de un argumento (de los dos o tres del texto):
 - *Adibidez, ...* — Por ejemplo, ...
 - *Datu bat aipatzearren, ...* — Por citar un dato, ...
 - *Ikerketek erakutsi dutenez, ...* — Como muestran los estudios, ...
-- *Egunkarian irakurri nuen, duela gutxi, ...* — Hace poco leí en el periódico, ...
+- *Duela gutxi egunkarian irakurri nuen ... -(e)la.* — Hace poco leí en el periódico que ...
 
 ## 3. Ondorioa (conclusión)
 
@@ -166,7 +168,7 @@ Ejemplo:
 
 1. **Anota la tesis en una frase.** Si no cabe en una, no está clara.
 2. **Apunta dos o tres argumentos** y, junto a cada uno, **un ejemplo concreto**.
-3. **Decide el orden**: argumento más fuerte al final o al principio (no en medio).
+3. **Decide el orden**: puedes abrir o cerrar con el argumento más fuerte.
 4. **Escribe sarrera y ondorioa al final**, cuando ya tienes claro qué has dicho en el medio.
 
 > El texto argumentativo no se improvisa; se planifica. Cinco minutos de esquema antes de escribir te ahorran reescribir todo.

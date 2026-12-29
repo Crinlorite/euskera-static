@@ -23,18 +23,18 @@ exercises:
     explanation: '*Hizkuntzak* = idiomas. Se listan todos, incluyendo la materna y los niveles (A2, B1, B2…).'
   - id: ex-b2-norb2-fb1
     type: fill-in-blank
-    prompt: 'Datu __________: izena, helbidea, telefonoa, emaila.'
+    prompt: 'Datu __________: izena, helbidea, telefonoa, helbide elektronikoa.'
     answers: [pertsonalak, PERTSONALAK]
-    explanation: '*Datu pertsonalak* = datos personales. Es el primer apartado de cualquier CV.'
+    explanation: '*Datu pertsonalak* = datos personales. Suele ser el primer apartado del CV.'
   - id: ex-b2-norb2-fb2
     type: fill-in-blank
     prompt: '"Conocimientos informáticos" = ___________ ezagutzak.'
-    answers: [informatika, INFORMATIKA, Informatika]
+    answers: [informatika, INFORMATIKA, Informatika, informatikako, informatikari buruzko]
     explanation: '*Informatika ezagutzak*. *Ezagutzak* = conocimientos.'
   - id: ex-b2-norb2-fc
     type: flashcards
     cards:
-      - { eu: Curriculum Vitae / Bizitzaren laburpena, es: Currículum }
+      - { eu: Curriculum vitae / Curriculuma, es: Currículum }
       - { eu: Datu pertsonalak, es: Datos personales }
       - { eu: Ikasketak / Prestakuntza, es: Estudios / Formación }
       - { eu: Lan-esperientzia, es: Experiencia laboral }
@@ -48,7 +48,7 @@ exercises:
       - { eu: Aldi baterako kontratua, es: Contrato temporal }
 ---
 
-El **CV** (*Curriculum Vitae* o *bizitzaren laburpena*) en euskera tiene la misma estructura que en cualquier otro idioma; lo que cambia es la terminología. En B2.1 conviene saber redactarlo o, al menos, leerlo y entender una oferta.
+El **CV** (*curriculum vitae* o *curriculuma*) se organiza en euskera más o menos como en castellano; lo que cambia es la terminología. En B2.1 conviene saber redactarlo o, al menos, leerlo y entender una oferta.
 
 ## Las secciones, en orden
 
@@ -65,37 +65,37 @@ El **CV** (*Curriculum Vitae* o *bizitzaren laburpena*) en euskera tiene la mism
 
 ## Datu pertsonalak
 
-Lo mínimo:
+Por ejemplo:
 
 - *Izen-abizenak:* Olatz Mendizabal Lasa
 - *Jaiotza-data:* 1992ko ekainaren 14a
 - *Jaioterria:* Donostia
-- *Helbidea:* Atotxa kalea 12, 2.B — 20013 Donostia
+- *Helbidea:* Atotxa kalea 12, 2. B — 20013 Donostia
 - *Telefonoa:* 600 12 34 56
 - *Helbide elektronikoa:* olatz.mendizabal@adibidea.eus
 
-> *Helbide elektronikoa* es el calco oficial; en habla cotidiana también se dice *emaila*.
+> *Helbide elektronikoa* es la dirección de correo electrónico. En el habla se oye también *e-maila*.
 
 ## Ikasketak / Prestakuntza
 
 Se listan **del más reciente al más antiguo**, con año y centro:
 
-> *2014–2018 — Gizarte Hezkuntzan Gradua. Euskal Herriko Unibertsitatea (EHU), Donostiako campusa.*
+> *2014–2018 — Gizarte Hezkuntzako Gradua. Euskal Herriko Unibertsitatea (EHU), Donostiako campusa.*
 
-Si tienes formación complementaria, va aparte como *Etengabeko prestakuntza* o *Bestelako ikastaroak*.
+Si tienes otros cursos, van aparte como *Bestelako ikastaroak*. *Etengabeko prestakuntza* es la formación continua, la que actualiza tus conocimientos profesionales.
 
 ## Lan-esperientzia
 
 Mismo orden inverso. Cada entrada lleva:
 
-- **Cuándo** — *2020etik gaur arte*, *2018–2019*.
+- **Cuándo** — *2020tik gaur arte*, *2018–2019*.
 - **Puesto** — *Hezitzailea*, *Saltzailea*, *Programatzailea*.
 - **Empresa o centro** — *Donostiako Udala*, *Lasarteko adingabeen zentroa*.
 - **Función breve** — una línea.
 
 ## Hizkuntzak
 
-Se indica **lengua + nivel**, normalmente con la escala europea (A1–C2). Para euskera, se acepta también el nivel HABE / HE (Hizkuntza Eskakizuna):
+Se indica **lengua + nivel**, normalmente con la escala europea (A1–C2). Para el euskera se puede añadir el certificado (HABE, EGA) o el perfil lingüístico, HE (*hizkuntza-eskakizuna*), que son acreditaciones distintas:
 
 > *Euskara — C1 (EGA) / 3. HE*
 > *Gaztelania — Ama-hizkuntza*
@@ -106,7 +106,7 @@ Se indica **lengua + nivel**, normalmente con la escala europea (A1–C2). Para 
 
 Aquí se describen **destrezas blandas y técnicas**:
 
-- *Talde-lana — esperientzia handikoa*
+- *Esperientzia handia talde-lanean*
 - *Komunikazio-trebetasunak*
 - *Antolatzeko gaitasuna*
 - *Software espezifikoa: AutoCAD, GIS, Excel aurreratua*
@@ -127,8 +127,8 @@ Aquí se describen **destrezas blandas y técnicas**:
 
 ## Recomendaciones de redacción
 
-- **Sin "yo"**: en euskera el CV no usa pronombres personales; las frases van en infinitivo o con sujeto implícito.
+- **Sin "yo"**: en las listas de un CV se suelen omitir los pronombres personales. Basta con grupos cortos, muchas veces sin verbo.
 - **Sin verbos largos**: *Gizarte Hezkuntzan graduatua* es mejor que una frase completa con *naiz*.
 - **Cifras en numerales**: *15 urteko esperientzia* es más legible que *hamabost urteko*.
 
-> **Consejo práctico:** muchas instituciones (Diputaciones, Ayuntamientos) tienen plantillas oficiales en euskera. Si te presentas a una plaza pública, descarga la plantilla — usar la suya gana puntos antes de leerte.
+> **Consejo práctico:** muchas instituciones (Diputaciones, Ayuntamientos) tienen plantillas en euskera. Si te presentas a una plaza pública, mira en las bases qué modelo piden.

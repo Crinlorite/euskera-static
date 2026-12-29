@@ -21,19 +21,19 @@ exercises:
     explanation: '*jaio* = nacer; *hazi* = criarse. El contraste *baina* introduce el cambio de lugar de crianza.'
   - id: ex-b2-norb1-mc2
     type: multiple-choice
-    prompt: 'En una autopresentación formal, ¿cuál es el orden más natural?'
+    prompt: 'Según el esquema de esta lección, ¿en qué orden conviene presentarse?'
     options:
       - "Trayectoria → nombre → motivación"
       - "Nombre y origen → estudios y trabajo → motivación actual"
       - "Motivación → nombre → trabajo"
       - "Trabajo → motivación → nombre"
     answer: 1
-    explanation: 'En euskera el orden estándar va de lo general (quién y de dónde) a lo concreto (qué hago y por qué estoy aquí).'
+    explanation: 'El modelo va de lo general (quién y de dónde) a lo concreto (qué hago y por qué estoy aquí). No es una norma: adáptalo a la situación.'
   - id: ex-b2-norb1-fb1
     type: fill-in-blank
     prompt: 'Hogeita hamar urte ___. (tener — yo)'
-    answers: [ditut, DITUT, dauzkat]
-    explanation: 'La estructura es *Hogeita hamar urte ditut* ("tengo treinta años"): los años se "tienen", con auxiliar NOR-NORK. Atención: *hogeita hamar* (30) lleva *eta* dentro del propio numeral.'
+    answers: [ditut, DITUT, dauzkat, dut]
+    explanation: 'La estructura es *Hogeita hamar urte ditut* ("tengo treinta años"): los años se "tienen", y *ditut* es "tengo" con objeto plural. También se dice *dauzkat*. Atención: *hogeita hamar* (30) se escribe en dos palabras, con *-ta* unido a *hogei*.'
   - id: ex-b2-norb1-fc
     type: flashcards
     cards:
@@ -118,4 +118,4 @@ Ejemplo encadenado:
 - *Hori da, gutxi gorabehera, nire historia.* — Esa es, más o menos, mi historia.
 - *Zerbait gehiago jakin nahi baduzu, galdetu lasai.* — Si quieres saber algo más, pregunta tranquilamente.
 
-> **Nota cultural:** en una entrevista o en clase, contar el origen y la trayectoria es importante en euskera — más que en castellano. La pregunta *Eta zu, nondik zatoz?* no busca tu calle, busca tu historia.
+> **En la práctica:** en una entrevista o en clase, te pueden preguntar *Eta zu, nondik zatoz?* ("Y tú, ¿de dónde vienes?"). Según el contexto, basta con decir el lugar o puedes contar algo de tu trayectoria.
