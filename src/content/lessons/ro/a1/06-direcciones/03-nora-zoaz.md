@@ -27,6 +27,7 @@ exercises:
   prompt: Mă duc acasă = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: „Etxe” + ra = „etxera” (acasă). Sufixul -ra este cazul NORA.
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'După consoană, sufixul intercalează -e-: „Madril” → „Madrilera”. La numele de locuri este corect și „Madrila”.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Mergem la parc = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Ce înseamnă „Zertara zoaz tabernara?”

@@ -30,7 +30,7 @@ exercises:
   options:
   - Ados, zer ordutan geratuko gara?
   - Ados, zer ordutan da?
-  - Ezin dut etorri
+  - Ezin naiz etorri
   - Eta zu, nor zara?
   answer: 0
   explanation: '*Ados* — d''acòrd. *Geratuko gara* — "quedaram" (futur de *geratu*).'
@@ -40,6 +40,7 @@ exercises:
   answers:
   - lana
   - Lana
+  - beharra
   explanation: '*Lana dut / lan egin behar dut* — "è trabalh / è de trabalhar".'
 - id: ex-laf-fb2
   type: fill-in-blank
@@ -47,6 +48,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
+  - '21:00etan'
   explanation: '*Bederatzietan* — "as nau" (cas inesiu plurau enes ores).'
 - id: ex-laf-fc
   type: flashcards

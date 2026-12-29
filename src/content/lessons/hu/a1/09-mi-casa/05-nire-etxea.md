@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "A lakásom világos = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = világos (az \"argi\" = fény szóból + a bőséget jelölő -tsu toldalékkal). Az \"argia\" is jó."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ Ez a lecke a 9. téma minden elemét összekapcsolja: a helyiségeket, a bútoro
 
 Íme egy egyszerű szöveg, amely egy lakást ír le. Olvasd fel hangosan, és figyeld meg a mintákat.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ Ez a lecke a 9. téma minden elemét összekapcsolja: a helyiségeket, a bútoro
 3. **Zenbat gela ditu?** (Hány szoba?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Mi van benne?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Záró szókincs
 

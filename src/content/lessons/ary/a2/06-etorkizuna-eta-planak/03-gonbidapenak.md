@@ -47,6 +47,9 @@ exercises:
   - geratuko
   - geldituko
   - elkartuko
+  - bilduko
+  - batuko
+  - juntatuko
   explanation: '*Geratu* (ولا *gelditu*) = تواعد / تتلاقى. فالمستقبل: واش غادي نتلاقاو مع الستة؟ بجوج صحاح.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

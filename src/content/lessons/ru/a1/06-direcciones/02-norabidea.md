@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: «Segi aurrera» или «jarraitu aurrera» — оба варианта подходят для «иди прямо».
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ exercises:
 ## Типовые фразы
 
 - **Jo ezkerrera bidegurutzean.** — Поверни налево на перекрёстке.
-- **Segi aurrera semaforora arte.** — Иди прямо до светофора.
+- **Segi aurrera semafororaino.** — Иди прямо до светофора.
 - **Zeharkatu zebra-bidea.** — Перейди пешеходный переход.
 - **Igo eskailerak eta sartu eraikinean.** — Поднимись по лестнице и войди в здание.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Спустись по склону, а затем поверни направо.
@@ -155,7 +160,7 @@ exercises:
 
 > — *Barkatu, **non dago** udaletxea?* — Простите, где находится мэрия?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Идите прямо до светофора. Там поверните направо и перейдите площадь. Мэрия находится рядом с церковью.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Идите прямо до светофора. Там поверните направо и перейдите площадь. Мэрия находится рядом с церковью.
 >
 > — *Eta gertu **dago**?* — А это близко?
 >

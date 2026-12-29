@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — вопросительная форма родительного падежа: "чей?", "кого?". *Noren izenean?* — это стандартная формула.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (ночь) + *-rako* (на/для) → *gauerako* — "на вечер".'
 - id: ex-jat1-fc
   type: flashcards

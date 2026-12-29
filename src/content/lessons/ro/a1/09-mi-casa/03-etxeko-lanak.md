@@ -50,6 +50,8 @@ exercises:
   prompt: Eu fac curat în baie = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Pentru o acțiune obișnuită folosim `-tzen` + verb auxiliar (prezent): "garbitzen dut" = fac curat.'
 - id: ex-09-03-fc
   type: flashcards

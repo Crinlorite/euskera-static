@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "أجدادي = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "\"Aitona-amonak\" تجمع بين aitona + amona في صيغة الجمع — وهو أسلوب شائع في اللغة الباسكية للثنائيات."
 - id: ex-aa-mc1
   type: multiple-choice

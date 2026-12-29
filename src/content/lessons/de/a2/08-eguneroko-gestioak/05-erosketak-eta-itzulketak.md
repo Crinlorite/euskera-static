@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Kann ich diese Hose anprobieren? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = anprobieren. Mit Ahalera: probatu **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: „praka“ steht im Baskischen im Plural, auch wenn es nur eine Hose ist)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Es ist mir zu klein; ich möchte es umtauschen = txikia geratzen zait; ___ nahi dut.
+  prompt: Es ist mir zu klein; ich möchte es umtauschen = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = umtauschen. *Geratzen zait* = es passt mir (NOR-NORI: das Kleidungsstück MIR).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — reines NOR-NORI: das Kleidungsstück (NOR) passt MIR (NORI). Im Plural: *geratzen zaizkit* (sie passen mir).
 

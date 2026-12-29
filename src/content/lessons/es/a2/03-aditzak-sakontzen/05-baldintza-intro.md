@@ -28,7 +28,7 @@ exercises:
   - id: ex-a2-ad5-fb1
     type: fill-in-blank
     prompt: 'Si llueve mañana, no iré = Bihar euria egiten ___, ez naiz joango.'
-    answers: [badu]
+    answers: [badu, baldin badu]
     explanation: 'Condicional real: *ba-* + auxiliar presente (*ba-* + *du* = *badu*).'
   - id: ex-a2-ad5-fc
     type: flashcards

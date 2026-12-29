@@ -41,6 +41,7 @@ exercises:
   prompt: 火车站在哪？ = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = 车站/停靠点（来自 *gelditu*，停下）。Tren-geltokia（火车站），autobus-geltokia（公交车站）。'
 - id: ex-a2-bi1-fc
   type: flashcards

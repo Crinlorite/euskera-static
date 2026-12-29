@@ -38,6 +38,10 @@ exercises:
   answers:
   - Azkena
   - azkena
+  - Azkenekoa
+  - Azkenengoa
+  - Nor da azkena
+  - Nor da azkenekoa
   explanation: '*Azkena, mesedez?* è la formula universale per chiedere chi è l''ultimo della fila.'
 - id: ex-erostera-fb2
   type: fill-in-blank
@@ -45,6 +49,12 @@ exercises:
   answers:
   - Besterik
   - besterik
+  - Besterik nahi duzu
+  - Besterik nahi al duzu
+  - Beste zerbait
+  - Beste ezer
+  - Zerbait gehiago
+  - Bertzerik
   explanation: '*Besterik?* o *Besterik nahi duzu?* — "altro?" / "desidera altro?"'
 - id: ex-erostera-fc
   type: flashcards

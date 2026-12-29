@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Jako dziecko grałem w piłkę nożną = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Dla nawyku w przeszłości: czasownik z końcówką *-tzen* + czasownik posiłkowy w czasie przeszłym. *Jokatu* = grać (w sport): *futbolean jokatzen nuen*. Pasuje też *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ Porównaj czas teraźniejszy i czas przeszły niedokonany:
 
 | Zaimek | Czas przeszły niedokonany | Polski |
 |---|---|---|
-| ni | *…tzen* **nintzen** | ja szedłem/szłam |
-| zu | *…tzen* **zinen** | ty szedłeś/szłaś |
-| hura | *…tzen* **zen** | szedł/szła |
-| gu | *…tzen* **ginen** | szliśmy |
-| zuek | *…tzen* **zineten** | szliście |
-| haiek | *…tzen* **ziren** | szli |
+| ni | *joaten* **nintzen** | ja szedłem/szłam |
+| zu | *joaten* **zinen** | ty szedłeś/szłaś |
+| hura | *joaten* **zen** | szedł/szła |
+| gu | *joaten* **ginen** | szliśmy |
+| zuek | *joaten* **zineten** | szliście |
+| haiek | *joaten* **ziren** | szli |
 
 > *Garai hartan Donostian **bizi nintzen**.* — W tamtych czasach mieszkałem w San Sebastián.
 >
@@ -119,12 +119,12 @@ Porównaj czas teraźniejszy i czas przeszły niedokonany:
 
 | Zaimek | Czas przeszły niedokonany | Polski |
 |---|---|---|
-| nik | *…tzen* **nuen** | ja to robiłem |
-| zuk | *…tzen* **zenuen** | ty to robiłeś |
-| hark | *…tzen* **zuen** | on/ona to robił(a) |
-| guk | *…tzen* **genuen** | robiliśmy to |
-| zuek | *…tzen* **zenuten** | robiliście to |
-| haiek | *…tzen* **zuten** | robili to |
+| nik | *egiten* **nuen** | ja to robiłem |
+| zuk | *egiten* **zenuen** | ty to robiłeś |
+| hark | *egiten* **zuen** | on/ona to robił(a) |
+| guk | *egiten* **genuen** | robiliśmy to |
+| zuek | *egiten* **zenuten** | robiliście to |
+| haiek | *egiten* **zuten** | robili to |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Ojciec przygotowywał specjalną kolację w każdą niedzielę.
 

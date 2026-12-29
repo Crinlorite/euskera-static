@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'A previsión usa *egin* en futuro: euria/elurra **egingo du**. Fíxate: o tempo "fai" chuvia en éuscaro.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

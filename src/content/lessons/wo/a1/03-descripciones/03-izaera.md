@@ -38,6 +38,8 @@ exercises:
   - atsegina
   - jatorra
   - sinpatikoa
+  - maitagarria
+  - begikoa
   explanation: '*atsegina* walla *jatorra* mën nañu ci "ku neex" / "ku yéwén".'
 - id: ex-iza-fb2
   type: fill-in-blank
@@ -47,6 +49,10 @@ exercises:
   - hiztuna
   - hitzontzia
   - berriketaria
+  - eleketaria
+  - berriketazalea
+  - berbontzia
+  - kalakaria
   explanation: '*berritsua* = ku bare wax — mooy lu wuute ak *isila*.'
 - id: ex-iza-fc
   type: flashcards

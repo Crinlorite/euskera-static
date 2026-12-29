@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — «que vien». *Datorren astean* — «la selmana que vien».'
 - id: ex-nast-fb2
   type: fill-in-blank

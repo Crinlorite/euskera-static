@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — سؤال ديال الملكية: "ديال شكون؟". *Noren izenean?* هي الطريقة العادية باش تسول.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (الليل) + *-rako* (ل) → *gauerako* — "لليل".'
 - id: ex-jat1-fc
   type: flashcards

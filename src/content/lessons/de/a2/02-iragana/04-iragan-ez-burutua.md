@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Als Kind spielte ich Fußball = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Für eine Gewohnheit in der Vergangenheit: Verb auf *-tzen* + Hilfsverb in der Vergangenheit. *Jokatu* = spielen (eine Sportart): *futbolean jokatzen nuen*. Es geht auch *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ Vergleich Präsens vs. Imperfekt:
 
 | Pronomen | Imperfekt | Deutsch |
 |---|---|---|
-| ni | *…tzen* **nintzen** | ich ging |
-| zu | *…tzen* **zinen** | du gingst |
-| hura | *…tzen* **zen** | er/sie/es ging |
-| gu | *…tzen* **ginen** | wir gingen |
-| zuek | *…tzen* **zineten** | ihr gingt |
-| haiek | *…tzen* **ziren** | sie gingen |
+| ni | *joaten* **nintzen** | ich ging |
+| zu | *joaten* **zinen** | du gingst |
+| hura | *joaten* **zen** | er/sie/es ging |
+| gu | *joaten* **ginen** | wir gingen |
+| zuek | *joaten* **zineten** | ihr gingt |
+| haiek | *joaten* **ziren** | sie gingen |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Damals lebte ich in San Sebastián.
 >
@@ -119,12 +119,12 @@ Vergleich Präsens vs. Imperfekt:
 
 | Pronomen | Imperfekt | Deutsch |
 |---|---|---|
-| nik | *…tzen* **nuen** | ich machte es |
-| zuk | *…tzen* **zenuen** | du machtest es |
-| hark | *…tzen* **zuen** | er/sie/es machte es |
-| guk | *…tzen* **genuen** | wir machten es |
-| zuek | *…tzen* **zenuten** | ihr machtet es |
-| haiek | *…tzen* **zuten** | sie machten es |
+| nik | *egiten* **nuen** | ich machte es |
+| zuk | *egiten* **zenuen** | du machtest es |
+| hark | *egiten* **zuen** | er/sie/es machte es |
+| guk | *egiten* **genuen** | wir machten es |
+| zuek | *egiten* **zenuten** | ihr machtet es |
+| haiek | *egiten* **zuten** | sie machten es |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Der Vater bereitete jeden Sonntag ein besonderes Abendessen zu.
 

@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "следващ, идващ" (буквално: "който идва"). *Datorren astean* е стандартната форма.'
 - id: ex-noiz-fb2
   type: fill-in-blank

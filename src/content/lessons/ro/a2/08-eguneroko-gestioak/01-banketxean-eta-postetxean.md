@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (sau *zabaldu*) = a deschide un cont. Ambele verbe sunt valabile.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Vreau să trimit acest colet în Germania = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = a trimite. La poștă: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

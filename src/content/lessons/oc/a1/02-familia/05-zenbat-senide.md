@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "jo è (a diuèrsi)" — forma de "ukan" (auer) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ Aciu vedem ua prumèra forma deth vèrb **ukan** (auer), que vederam a hons enes
 ## Frases tipiques enes presentacions
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — È ua familha grana: dus frairs e ua sòr.
-- *Senide bakarra naiz.* — Sò hilh unic.
+- *Seme bakarra / alaba bakarra naiz.* — Sò hilh unic.
 - *Zure familia handia da?* — Era tua familha ei grana?
 
 ## Edat

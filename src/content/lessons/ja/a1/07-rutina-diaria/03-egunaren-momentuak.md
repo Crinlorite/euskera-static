@@ -38,6 +38,8 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
+  - arratsaldez
+  - arratsaldeetan
   explanation: 「Arratsalde」= 午後。これに場所を表す接尾辞「-(e)an」が付くと、*arratsaldean*（午後に）となります。
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -47,6 +49,7 @@ exercises:
   - Gauean
   - gauez
   - gauaz
+  - gauetan
   explanation: 「Gau」= 夜。これに場所を表す接尾辞「-ean」が付くと、*gauean* となります。
 - id: ex-03-em-mp
   type: match-pairs

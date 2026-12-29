@@ -50,6 +50,8 @@ exercises:
   prompt: Man, damay setal néegu ndox = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Ci jëf ju faral, dees na jëfandikoo `-tzen` + jëf ju taxaw (prezan): "garbitzen dut" = damay setal.'
 - id: ex-09-03-fc
   type: flashcards

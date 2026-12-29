@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Préstame sacar semeyes = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (el sacar). Con gustatzen zait, el verbu va nominalizáu en -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = l''afición. "Nire zaletasun gogokoena" o "nire zaletasunik gogokoena" — les dos valen (superlativu con -ik, unidá 04).'
 - id: ex-a2-na4-fc
   type: flashcards

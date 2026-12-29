@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Обичам да снимам = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (снимането). С gustatzen zait глаголът е субстантивиран с -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = хобито. "Nire zaletasun gogokoena" или "nire zaletasunik gogokoena" — и двете са правилни (превъзходна степен с -ik, раздел 04).'
 - id: ex-a2-na4-fc
   type: flashcards

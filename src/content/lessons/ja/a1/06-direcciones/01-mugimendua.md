@@ -33,12 +33,16 @@ exercises:
   prompt: 私は行きます = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: '*joan* の *ni* (私) に対する総合形は *noa* です。*Nora noa?* → 「私はどこへ行きますか？」のような質問でよく使われます。'
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: あなたは来ます = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '*zatoz* は *etorri* の *zu* (あなた) に対する総合形です。'
 - id: ex-mu-mc1
   type: multiple-choice

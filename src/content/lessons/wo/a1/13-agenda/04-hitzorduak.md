@@ -38,6 +38,8 @@ exercises:
   answers:
   - Zer
   - zer
+  - Zein
+  - Ze
   explanation: '*Zer ordutan?* — "ci ban waxtu?" (baat ak baat: "ci biir ban waxtu?").'
 - id: ex-hit-fb2
   type: fill-in-blank
@@ -45,6 +47,9 @@ exercises:
   answers:
   - aldera
   - inguruan
+  - aldean
+  - irian
+  - ingurura
   explanation: '*Aldera* — "ci wetu", "mu jege". *Bederatziak aldera* — "ci wetu juróom-ñeenti waxtu".'
 - id: ex-hit-fc
   type: flashcards

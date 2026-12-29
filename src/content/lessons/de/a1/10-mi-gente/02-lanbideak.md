@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Ich bin Student/in = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = Student/in. Denk daran: Auf Baskisch sagt man „ich bin X“ als „Ni X-a naiz“, mit dem Substantiv + Artikel „-a“."
 - id: ex-10-02-fc
   type: flashcards

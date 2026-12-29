@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — genitiv interogativ: "al/a/ai/ale cui?". *Noren izenean?* este formula standard.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (noapte) + *-rako* (pentru) → *gauerako* — "pentru noapte".'
 - id: ex-jat1-fc
   type: flashcards

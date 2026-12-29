@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "肉店 = ___ （完整单词，带单数冠词）。"
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "来自 *haragi* (肉) + *-tegi* (地方；在有些词里，*n* 或 *l* 之后是 *-degi*) + *-a* (冠词)。"
 - id: ex-dendak-fc
   type: flashcards

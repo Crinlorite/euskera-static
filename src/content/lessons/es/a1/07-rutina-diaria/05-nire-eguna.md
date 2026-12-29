@@ -29,7 +29,7 @@ exercises:
   - id: ex-05-ne-fb2
     type: fill-in-blank
     prompt: 'Por la mañana voy al trabajo = Goizean ___ joaten naiz.'
-    answers: [lanera, Lanera]
+    answers: [lanera, Lanera, lantokira, lantegira, beharrera]
     explanation: '"Lan" = trabajo. Con el caso NORA (-ra, dirección): *lanera* = "al trabajo".'
   - id: ex-05-ne-fc
     type: flashcards

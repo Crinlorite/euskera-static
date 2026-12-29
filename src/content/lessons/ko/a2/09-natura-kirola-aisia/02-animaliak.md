@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (또는 *kanta egin*) = 노래하다. *Txoriek… dute*: 능격 복수형 — 새들이 노래를 한다.'
 - id: ex-a2-na2-fc
   type: flashcards

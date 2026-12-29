@@ -30,12 +30,12 @@ exercises:
   - id: ex-a2-et2-fb1
     type: fill-in-blank
     prompt: '¿Qué harás este fin de semana? = Zer ___ duzu asteburu honetan?'
-    answers: [egingo]
+    answers: [egingo, eginen]
     explanation: 'LA pregunta estrella de los planes: *Zer egingo duzu?* — egin + -go + duzu.'
   - id: ex-a2-et2-fb2
     type: fill-in-blank
     prompt: 'Tengo intención de estudiar euskera = euskara ikasteko ___ dut.'
-    answers: [asmoa]
+    answers: [asmoa, xedea, intentzioa, ideia]
     explanation: '*Asmoa* = la intención. Estructura: verbo + *-t(z)eko* + **asmoa** + ukan.'
   - id: ex-a2-et2-fc
     type: flashcards
@@ -120,7 +120,7 @@ La estructura común: **verbo + -t(z)eko + sustantivo (asmoa/gogoa)**. Con lo qu
 >
 > *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.*
 >
-> *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
+> *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
 ## Mini-texto: mis planes
 

@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — صيغة المضاف إليه الاستفهامية: "لمن؟". *Noren izenean?* هي الصيغة المعتادة.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (ليل) + *-rako* (لـ) → *gauerako* — "لليل".'
 - id: ex-jat1-fc
   type: flashcards

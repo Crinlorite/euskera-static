@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Czy mogę zostawić wiadomość? = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = zostawić wiadomość. Z *dezaket* (mogę) z trybu *ahalera*, który już znasz, czasownik stoi w rdzeniu: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Zadzwonię do ciebie później = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. Uważaj na NOR-NORI-NORK: deituko **dizut** (zadzwonię do ciebie — tobie).'
 - id: ex-a2-ge3-fc
   type: flashcards

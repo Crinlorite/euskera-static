@@ -45,12 +45,15 @@ exercises:
   prompt: J'ai besoin de lunettes pour lire = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Finalité : irakur(ri) + **-tzeko** = pour lire.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Je vais acheter du pain = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (je vais, mouvement) + eros(i) + **-tera** → erostera. Pour acheter.
 - id: ex-a2-ko4-fc
   type: flashcards

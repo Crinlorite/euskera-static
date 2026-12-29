@@ -35,11 +35,15 @@ exercises:
   prompt: شريت جوج تيكيات للكونسير = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = التيكي (وحتى الباب ديال الدخول لشي بلاصة). Kontzertu**rako** = للكونسير (الوجهة).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "فوقاش كيبدا العرض؟ = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (بدا) فالحاضر ديال العادة: hasten da. *Emanaldia* = العرض / السياونس."
 - id: ex-a2-na5-fc
   type: flashcards

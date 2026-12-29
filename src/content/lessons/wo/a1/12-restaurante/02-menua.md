@@ -43,6 +43,7 @@ exercises:
   prompt: 'Laaj nga "salaad ak jën". Serwëer bi dëggal: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — jën. *Bigarrenerako* — "ci plaat bu ñaareel".'
 - id: ex-menu-fc
   type: flashcards

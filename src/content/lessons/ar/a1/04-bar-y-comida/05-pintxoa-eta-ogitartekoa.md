@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "لي، حصة جبن = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = حصة؛ مع *bat* تفقد اللاحقة `-a`. صيغة \"gazta errazioa\" (حصة الجبن) صحيحة أيضًا."
 - id: ex-pin-fc
   type: flashcards

@@ -45,6 +45,11 @@ exercises:
   prompt: Quiero pidir cita = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = pidir cita. Tamién lo vas sentir como *txanda eskatu* (pidir la vez).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

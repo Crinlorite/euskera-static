@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (или *jaitsi*, "свалям") = изтеглям. Използват се и двете.'
 - id: ex-a2-ge4-fc
   type: flashcards

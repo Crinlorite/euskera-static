@@ -45,12 +45,15 @@ exercises:
   prompt: Soxla naa linët ngir jàng = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Yéene: irakur(ri) + **-tzeko** = ngir jàng.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Damaa dem jënd mburu = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (damaa dem, dox) + eros(i) + **-tera** → erostera. Ngir jënd.
 - id: ex-a2-ko4-fc
   type: flashcards

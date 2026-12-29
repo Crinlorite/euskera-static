@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = خدمة. مع الحالة NORA (-ra، الاتجاه): *lanera* = "للخدمة".'
 - id: ex-05-ne-fc
   type: flashcards

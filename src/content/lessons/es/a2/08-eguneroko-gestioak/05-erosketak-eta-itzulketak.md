@@ -30,12 +30,12 @@ exercises:
   - id: ex-a2-ge5-fb1
     type: fill-in-blank
     prompt: '¿Puedo probarme estos pantalones? = praka hauek ___ ditzaket?'
-    answers: [probatu, proba]
+    answers: [probatu, proba, saiatu, saia]
     explanation: '*Probatu* = probar(se). Con ahalera: probatu **ditzaket** o, con la raíz, **proba ditzaket** (plural: las prendas "praka" van en plural, como en castellano).'
   - id: ex-a2-ge5-fb2
     type: fill-in-blank
-    prompt: 'Me queda pequeño; quiero cambiarlo = txikia geratzen zait; ___ nahi dut.'
-    answers: [aldatu]
+    prompt: 'Me queda pequeño; quiero cambiarlo = txiki geratzen zait; ___ nahi dut.'
+    answers: [aldatu, trukatu, kanbiatu]
     explanation: '*Aldatu* = cambiar. *Geratzen zait* = me queda (NOR-NORI: la prenda A MÍ).'
   - id: ex-a2-ge5-fc
     type: flashcards
@@ -86,7 +86,7 @@ Comprar ya sabías desde el A1. Esta lección es el **nivel 2 de tienda**: proba
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI puro: la prenda (NOR) me queda A MÍ (NORI). En plural: *geratzen zaizkit* (me quedan).
 

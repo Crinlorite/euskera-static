@@ -50,6 +50,8 @@ exercises:
   prompt: Аз чистя банята = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'За обичайно действие използваме `-tzen` + спомагателен глагол (сегашно време): "garbitzen dut" = чистя.'
 - id: ex-09-03-fc
   type: flashcards

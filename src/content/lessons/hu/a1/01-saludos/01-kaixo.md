@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: A "Gabon" szót este használjuk, búcsúzáskor a "jó éjszakát" jelentésben is.
 - id: ex-01-kaixo-mc3

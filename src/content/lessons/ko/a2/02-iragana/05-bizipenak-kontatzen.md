@@ -172,7 +172,7 @@ exercises:
 
 A2 레벨을 위한 실용적인 방법:
 
-1. **시간적 배경**: 시간 표현(*Duela X urte... / X-ean...*)으로 시작하세요.
+1. **시간적 배경**: 시간 표현(*Duela X urte... / X-(e)an...*)으로 시작하세요.
 2. **장면**: 미완료 과거로 모든 것이 어땠는지 묘사하세요 (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **핵심 사건**: 이야기의 핵심 사건들을 burutua로 연결하세요 (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **연결어**: *lehenengo, gero, ondoren, bitartean, azkenean* 등을 사용하여 흐름을 자연스럽게 만드세요.

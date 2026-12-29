@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 天気予報では *egin* の未来形を使います：*euria/elurra **egingo du***。注目：バスク語では天気は雨を「する」と表現します。
 - id: ex-a2-et4-fb2
   type: fill-in-blank

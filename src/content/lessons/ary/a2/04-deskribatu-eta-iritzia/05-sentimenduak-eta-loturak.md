@@ -37,6 +37,7 @@ exercises:
   prompt: أنا متوتر بسبب الامتحان = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'الحالات المؤقتة كتجي مع *egon*: *urduri nago* = أنا متوتر/متوترة.'
 - id: ex-a2-de5-fc
   type: flashcards

@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" sau "jarraitu aurrera" — ambele valabile pentru "mergi drept înainte".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 ## Fraze tipice
 
 - **Jo ezkerrera bidegurutzean.** — Fă la stânga în intersecție.
-- **Segi aurrera semaforora arte.** — Mergi drept înainte până la semafor.
+- **Segi aurrera semafororaino.** — Mergi drept înainte până la semafor.
 - **Zeharkatu zebra-bidea.** — Traversează trecerea de pietoni.
 - **Igo eskailerak eta sartu eraikinean.** — Urcă scările și intră în clădire.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Coboară panta, și apoi fă la dreapta.
@@ -155,7 +160,7 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 
 > — *Barkatu, **non dago** udaletxea?* — Scuză-mă, unde este primăria?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Mergi drept înainte până la semafor. Acolo fă la dreapta și traversează piața. Primăria este lângă biserică.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Mergi drept înainte până la semafor. Acolo fă la dreapta și traversează piața. Primăria este lângă biserică.
 >
 > — *Eta gertu **dago**?* — Și este aproape?
 >

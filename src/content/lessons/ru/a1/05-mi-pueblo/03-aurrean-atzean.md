@@ -56,6 +56,7 @@ exercises:
   prompt: '*Mahaiaren* ___ *daude liburuak* (книги на столе).'
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" означают соответственно:'

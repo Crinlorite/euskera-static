@@ -41,6 +41,7 @@ exercises:
   prompt: An ye l'estación de tren? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = estación/aturada (de *gelditu*, aturar-se). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

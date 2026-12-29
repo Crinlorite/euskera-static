@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "The butcher's shop = ___ (full word, singular with article)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "From *haragi* (meat) + *-tegi* (place; in some words, after *n* or *l*, it is *-degi*) + *-a* (the article)."
 - id: ex-dendak-fc
   type: flashcards

@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Foglaltam két éjszakára = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = foglalni. *Bi gautarako* = két éjszakára (célhatározó: *bi* mellett a *gau* határozatlan, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Hány órakor kell elhagyni a szobát? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = a szoba. *Utzi behar da* = el kell hagyni — a jó öreg kijelentkezés.'
 - id: ex-a2-bi3-fc
   type: flashcards

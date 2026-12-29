@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "Жилището ми е светло = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = светъл (от \"argi\" = светлина + наставката за изобилие -tsu). Става и \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ exercises:
 
 Ето един прост текст, който описва жилище. Прочети го на глас и обърни внимание на моделите.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ exercises:
 3. **Zenbat gela ditu?** (Колко стаи?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Какво има?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Заключителен речник
 

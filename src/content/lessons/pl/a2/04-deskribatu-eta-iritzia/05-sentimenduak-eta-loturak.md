@@ -37,6 +37,7 @@ exercises:
   prompt: Denerwuję się egzaminem = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Stany przejściowe z *egon*: *urduri nago* = denerwuję się.'
 - id: ex-a2-de5-fc
   type: flashcards

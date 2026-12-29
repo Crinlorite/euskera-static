@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De petit jugava a futbol = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Per a un hàbit en passat: verb en *-tzen* + auxiliar passat. *Jokatu* = jugar (a un esport): *futbolean jokatzen nuen*. També val *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Compara present vs. imperfet:
 
 | Pronom | Imperfet | Català |
 |---|---|---|
-| ni | *…tzen* **nintzen** | jo anava |
-| zu | *…tzen* **zinen** | tu anaves |
-| hura | *…tzen* **zen** | anava |
-| gu | *…tzen* **ginen** | anàvem |
-| zuek | *…tzen* **zineten** | anàveu |
-| haiek | *…tzen* **ziren** | anaven |
+| ni | *joaten* **nintzen** | jo anava |
+| zu | *joaten* **zinen** | tu anaves |
+| hura | *joaten* **zen** | anava |
+| gu | *joaten* **ginen** | anàvem |
+| zuek | *joaten* **zineten** | anàveu |
+| haiek | *joaten* **ziren** | anaven |
 
 > *Garai hartan Donostian **bizi nintzen**.* — En aquella època vivia a Sant Sebastià.
 >
@@ -118,12 +118,12 @@ Compara present vs. imperfet:
 
 | Pronom | Imperfet | Català |
 |---|---|---|
-| nik | *…tzen* **nuen** | jo ho feia |
-| zuk | *…tzen* **zenuen** | tu ho feies |
-| hark | *…tzen* **zuen** | ell/ella ho feia |
-| guk | *…tzen* **genuen** | ho fèiem |
-| zuek | *…tzen* **zenuten** | ho fèieu |
-| haiek | *…tzen* **zuten** | ho feien |
+| nik | *egiten* **nuen** | jo ho feia |
+| zuk | *egiten* **zenuen** | tu ho feies |
+| hark | *egiten* **zuen** | ell/ella ho feia |
+| guk | *egiten* **genuen** | ho fèiem |
+| zuek | *egiten* **zenuten** | ho fèieu |
+| haiek | *egiten* **zuten** | ho feien |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — El pare preparava un sopar especial cada diumenge.
 

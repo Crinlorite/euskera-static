@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (vagy *zabaldu*) = számlát nyitni. Mindkét ige jó.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Ezt a csomagot Németországba szeretném küldeni = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = küldeni. A postán: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

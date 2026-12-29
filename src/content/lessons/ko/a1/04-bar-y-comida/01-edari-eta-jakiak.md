@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa*는 *garagar*("보리") + *ardo*에서 유래했습니다. 글자 그대로 "보리 와인"입니다.'
 - id: ex-edj-fc
   type: flashcards

@@ -27,6 +27,7 @@ exercises:
   prompt: 家へ行きます = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: 「Etxe」+ ra = 「etxera」（家へ）。接尾辞 -ra はNORA格です。
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: '子音の後ろでは、接尾辞に -e- が挿入されます: 「Madril」→「Madrilera」。地名では「Madrila」も正しい形です。'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: 公園へ行きます = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: 「Zertara zoaz tabernara?」はどういう意味ですか？

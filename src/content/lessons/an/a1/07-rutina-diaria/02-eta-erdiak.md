@@ -46,6 +46,8 @@ exercises:
   prompt: Son as siet y cinco = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Os minutos pasaus se dicen con "eta + numero". Cinco = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" significa "menos" en as expresions d''hora; tamién s''admite "gutxiago".'
 - id: ex-02-ee-fc
   type: flashcards

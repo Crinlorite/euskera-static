@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "写真を撮るのが好きです = *argazkiak ___ gustatzen zait*."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "*Atera* → *atera**tzea*** (撮ること)。*gustatzen zait* と一緒に使う場合、動詞は *-tzea* を付けて名詞化します。"
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = 趣味。「*Nire zaletasun gogokoena*」または「*nire zaletasunik gogokoena*」— どちらも使えます（-ik を使った最上級、ユニット04参照）。'
 - id: ex-a2-na4-fc
   type: flashcards

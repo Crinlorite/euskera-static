@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Мясная лавка = ___ (полное слово, в единственном числе с артиклем)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "От *haragi* (мясо) + *-tegi* (место; в некоторых словах, после *n* или *l*, это *-degi*) + *-a* (артикль)."
 - id: ex-dendak-fc
   type: flashcards

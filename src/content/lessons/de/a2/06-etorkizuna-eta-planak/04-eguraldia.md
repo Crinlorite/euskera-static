@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'Die Vorhersage verwendet *egin* im Futur: euria/elurra **egingo du**. Denk daran: Im Baskischen „macht“ das Wetter Regen.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

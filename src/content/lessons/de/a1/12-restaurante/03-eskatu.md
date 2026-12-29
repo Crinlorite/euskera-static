@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — „für mich“ (Empfänger). Das ist die natürliche Redewendung, wenn man gemeinsam am Tisch bestellt."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Um deine Begleitung zu fragen „und für dich?“ = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — „für dich/Sie“ (Standard-Anrede).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — „als Hauptgang“. *Haragia* — das Fleisch.'
 - id: ex-esk-fc
   type: flashcards

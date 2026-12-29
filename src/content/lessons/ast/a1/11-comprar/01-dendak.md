@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "La carnicería = ___ (pallabra completa, en singular con artículu)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "De *haragi* (carne) + *-tegi* (llugar; en delles pallabres, tres *n* o *l*, ye *-degi*) + *-a* (artículu)."
 - id: ex-dendak-fc
   type: flashcards

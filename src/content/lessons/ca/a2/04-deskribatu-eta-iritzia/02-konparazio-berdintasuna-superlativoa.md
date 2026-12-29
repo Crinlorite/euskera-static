@@ -195,7 +195,7 @@ Frases típiques:
 |---|---|
 | Comparatiu (més X que Y) | *Y baino X-**agoa*** |
 | Igualtat (tan X com Y) | *Y bezain X* |
-| Igualtat de quantitat (tant X com Y) | *Yk adina X* |
+| Igualtat de quantitat (tant X com Y) | *Y adina X* |
 | Superlatiu (el més X) | *X-**ena*** |
 | Superlatiu en grup | *Z-ko / Z-etan + X-**ena*** |
 

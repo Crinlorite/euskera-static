@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-bi1-fb2
     type: fill-in-blank
     prompt: '¿Dónde está la estación de tren? = non dago tren-___?'
-    answers: [geltokia]
+    answers: [geltokia, estazioa]
     explanation: '*Geltokia* = estación/parada (de *gelditu*, pararse). Tren-geltokia, autobus-geltokia.'
   - id: ex-a2-bi1-fc
     type: flashcards

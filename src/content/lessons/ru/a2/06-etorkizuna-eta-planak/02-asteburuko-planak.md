@@ -46,12 +46,16 @@ exercises:
   prompt: Что ты будешь делать на этих выходных? = Zer ___ duzu asteburu honetan?
   answers:
   - egingo
+  - eginen
   explanation: 'Главный вопрос о планах: *Zer egingo duzu?* — egin + -go + duzu.'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: Я намереваюсь учить баскский = euskara ikasteko ___ dut.
   answers:
   - asmoa
+  - xedea
+  - intentzioa
+  - ideia
   explanation: '*Asmoa* = намерение. Структура: глагол + *-t(z)eko* + **asmoa** + ukan.'
 - id: ex-a2-et2-fc
   type: flashcards
@@ -156,7 +160,7 @@ exercises:
 >
 > *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.*
 >
-> *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
+> *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
 ## Мини-текст: мои планы
 

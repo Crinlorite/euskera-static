@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Son estudante = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = estudante. Lembra: en éuscaro \"son X\" dise \"Ni X-a naiz\", co substantivo + artigo \"-a\"."
 - id: ex-10-02-fc
   type: flashcards

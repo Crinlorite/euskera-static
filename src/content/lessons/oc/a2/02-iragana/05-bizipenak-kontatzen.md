@@ -172,7 +172,7 @@ Fixa-te ena coreografia:
 
 Ua recèpta practica entà A2:
 
-1. **Marc temporau**: comence damb un marcador (*Duela X urte... / X-ean...*).
+1. **Marc temporau**: comence damb un marcador (*Duela X urte... / X-(e)an...*).
 2. **Scèna**: descriu en imperfècte com ère tot (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Hèts clau**: encadene en burutua es punts dera istòria (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Connectors**: hig-i un shinhau de *lehenengo, gero, ondoren, bitartean, azkenean* entà que fluisque.

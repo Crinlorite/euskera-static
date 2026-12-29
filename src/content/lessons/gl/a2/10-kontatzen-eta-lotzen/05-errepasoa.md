@@ -55,6 +55,8 @@ exercises:
   prompt: REPASO · Cando era pequena, adoitaba ir á praia = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Pasado + -nean (denborazkoak) + ohi (hábito): txikia nintzen**ean**, joan **ohi** nintzen. Dúas pezas da unidade, xuntas.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Movemento (etorri) + finalidade = -tzera: ospatzera etorri gara. A lección de onte, ao servizo da festa.'
 - id: ex-a2-ko5-fc
   type: flashcards

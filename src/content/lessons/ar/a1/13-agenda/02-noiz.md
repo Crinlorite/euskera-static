@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "القادم/القادمة" (حرفيًا: "الذي يأتي"). *Datorren astean* هي الصيغة القياسية.'
 - id: ex-noiz-fb2
   type: fill-in-blank

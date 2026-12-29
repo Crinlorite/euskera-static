@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "jövő, következő". *Datorren astean* — "jövő héten".'
 - id: ex-nast-fb2
   type: fill-in-blank

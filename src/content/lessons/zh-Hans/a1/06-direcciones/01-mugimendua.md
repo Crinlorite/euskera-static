@@ -33,12 +33,16 @@ exercises:
   prompt: 我去 = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: '"joan" 对应“我”的综合形式是 "noa"。常见于问题中，例如 "Nora noa?" → "我去哪儿？"。'
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: 你来 = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" 是 "etorri" 对应 "zu" 的综合形式。'
 - id: ex-mu-mc1
   type: multiple-choice

@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "Mes grands-parents = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "« Aitona-amonak » combine aitona + amona au pluriel — une convention fréquente en basque pour les paires."
 - id: ex-aa-mc1
   type: multiple-choice

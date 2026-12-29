@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" كتستعمل فالليل، وحتى باش تقول "تصبح على خير" ملي كتمشي.'
 - id: ex-01-kaixo-mc3

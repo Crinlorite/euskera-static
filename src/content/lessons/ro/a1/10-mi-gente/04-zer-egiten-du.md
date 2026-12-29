@@ -43,6 +43,8 @@ exercises:
   prompt: Are 40 de ani = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: „Ditu” = are (persoana a 3-a, obiect la plural — anii se numără la plural).
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Combinarea profesiei cu locația este ceea ce dă coerență prezentării unui v
 
 ## O rutină simplă
 
-Pentru a descrie ce face cineva în mod obișnuit, recapitulează tiparul **`-tzen` + du** pe care l-ai văzut deja la treburile casnice:
+Pentru a descrie ce face cineva în mod obișnuit, recapitulează tiparul **`-ten` / `-tzen` + du** pe care l-ai văzut deja la treburile casnice:
 
 - *Goizean **lana hasten du** zortzietan.* — Începe lucrul la opt.
 - *Eguerdian **etxean bazkaltzen du**.* — La prânz mănâncă acasă.

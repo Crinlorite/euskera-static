@@ -33,12 +33,16 @@ exercises:
   prompt: Io vado = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: La forma sintetica di "joan" per "io" è "noa". Frequente in domande come "Nora noa?" → "Dove vado?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu vieni = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" è la forma sintetica di "etorri" per "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

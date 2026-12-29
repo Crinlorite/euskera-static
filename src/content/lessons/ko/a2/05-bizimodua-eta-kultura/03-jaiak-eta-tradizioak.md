@@ -97,7 +97,7 @@ exercises:
 | 관습 | *ohitura* |
 | 모닥불 | *sua* |
 | 불꽃놀이 | *su artifizialak* |
-| 야간 축제 | *berbena* |
+| 야간 축제 | *dantzaldia* |
 | 행렬 | *prozesioa* |
 | 대회 | *lehiaketa* |
 | 장식 깃발 | *banderatxoak* |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | 이전에 | *lehen* |
 | 지금 | *orain* |
-| 옛날에 | *garai batean* / *aspaldian* |
+| 옛날에 | *garai batean* / *antzina* |
 | 오늘날 | *gaur egun* |
 | 이전에는... 지금은... | *Lehen... orain...* |
 | 몇 년 전에 | *Duela urte batzuk* |

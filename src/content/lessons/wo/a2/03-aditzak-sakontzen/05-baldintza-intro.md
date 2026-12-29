@@ -35,6 +35,7 @@ exercises:
   prompt: Su tawée ëllëg, duma dem = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Kondisyonel bu dëgg: *ba-* + jëf ju taxaw bu prezan (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

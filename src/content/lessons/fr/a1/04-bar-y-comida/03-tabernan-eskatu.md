@@ -37,12 +37,16 @@ exercises:
   prompt: '"Je prendrai un café noisette" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "je prendrai". C''est une façon très courante de commander.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Tu veux du café ?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "tu veux". Modèle de base pour proposer quelque chose.'
 - id: ex-tab-fc
   type: flashcards

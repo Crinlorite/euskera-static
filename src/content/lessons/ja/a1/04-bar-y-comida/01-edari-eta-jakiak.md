@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa*は*garagar*（「大麦」）+ *ardo*に由来します。文字通り「大麦のワイン」です。'
 - id: ex-edj-fc
   type: flashcards

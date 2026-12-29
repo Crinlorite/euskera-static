@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "私のクアドリリャ = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "\"Kuadrilla\" はスペイン語の \"cuadrilla\" からの借用語で、バスク地方では社会生活の中心です。"
 - id: ex-10-01-fc
   type: flashcards

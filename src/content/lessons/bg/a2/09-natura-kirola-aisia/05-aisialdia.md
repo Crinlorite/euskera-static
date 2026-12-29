@@ -35,11 +35,15 @@ exercises:
   prompt: Купих два билета за концерта = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = билетът (също и физическият вход на място). Kontzertu**rako** = за концерта (падеж за предназначение).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "В колко часа започва представлението? = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (започвам) в обичайно сегашно време: hasten da. *Emanaldia* = представлението/прожекцията."
 - id: ex-a2-na5-fc
   type: flashcards

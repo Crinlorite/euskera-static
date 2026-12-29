@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "man, am naa (yu bare)" — mbindu "ukan" (am) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ Fii, benn mbind bu njëkk ci jëf (verbe) **ukan** (am). Dinañu ko seet bu baax
 ## Kàddu yu ñuy faral ci wax sa bopp
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Am naa njaboot bu mag: ñaari rakk yu góor ak benn rakk bu jigéen.
-- *Senide bakarra naiz.* — Man rekk la samay waajur am.
+- *Seme bakarra / alaba bakarra naiz.* — Man rekk la samay waajur am.
 - *Zure familia handia da?* — Sa njaboot mag na?
 
 ## At

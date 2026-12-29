@@ -45,11 +45,16 @@ exercises:
   prompt: 雨が降るとき、家で読書をします = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
+  - duenetan
+  - duenero
+  - duen bakoitzean
+  - duen aldiro
+  - duen guztietan
   explanation: 現在形 + -nean：egiten du → egiten du**enean**（雨が降るとき）。昨日の-n + 今日の-ean：パーツがぴったりはまります。
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "夕食の後、散歩に出かけます = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean"]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
   explanation: "分詞 + *ondoren* = 〜の後…：afaldu ondoren。（*afaldu eta gero*も使えます。）"
 - id: ex-a2-ko3-fc
   type: flashcards
@@ -138,7 +143,7 @@ exercises:
 
 ## 毎日の習慣を、つなぎ合わせてみよう
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## 会話
 

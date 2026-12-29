@@ -97,7 +97,7 @@ Diese Lektion gibt dir die Werkzeuge, um über **Feste und Bräuche** zu spreche
 | Brauch | *ohitura* |
 | Feuer | *sua* |
 | Feuerwerk | *su artifizialak* |
-| Kirmes / Volksfest | *berbena* |
+| Kirmes / Volksfest | *dantzaldia* |
 | Prozession | *prozesioa* |
 | Wettbewerb | *lehiaketa* |
 | Wimpel / Fähnchen | *banderatxoak* |
@@ -125,7 +125,7 @@ Der kulturelle Vergleich dreht sich um diese beiden Wörter:
 |---|---|
 | Früher | *lehen* |
 | Jetzt | *orain* |
-| Damals | *garai batean* / *aspaldian* |
+| Damals | *garai batean* / *antzina* |
 | Heutzutage | *gaur egun* |
 | Früher... heute... | *Lehen... orain...* |
 | Vor einigen Jahren | *Duela urte batzuk* |

@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: 'A *garagardoa* a *garagar* ("árpa") + *ardo* szavakból áll: szó szerint "árpabor".'
 - id: ex-edj-fc
   type: flashcards

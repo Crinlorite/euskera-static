@@ -40,6 +40,9 @@ exercises:
   prompt: 우리는 정상에서 내려왔다 = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo*(오르다) ↔ *jaitsi*(내려가다), 산에서 쓰이는 한 쌍의 단어입니다: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

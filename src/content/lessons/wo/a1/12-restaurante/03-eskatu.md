@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"ngir man\" (ki ñuy jagleel). Kàddu bu yomb la bu ñuy laaj ci taabal bu ñu bokk."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Ngir laaj "yow nag?" ci sa moroom = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "ngir yow" (zu, yow bu ñu faral a jëfandikoo).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "ci plaat bu ñaareel". *Haragia* — yàpp.'
 - id: ex-esk-fc
   type: flashcards

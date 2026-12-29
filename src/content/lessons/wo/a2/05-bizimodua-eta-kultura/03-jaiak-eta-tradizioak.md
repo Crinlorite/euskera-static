@@ -97,7 +97,7 @@ Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamo
 | Aada | *ohitura* |
 | Taal | *sua* |
 | Fë dartifis | *su artifizialak* |
-| Fete bu guddi | *berbena* |
+| Fete bu guddi | *dantzaldia* |
 | Prosesiyoŋ | *prozesioa* |
 | Konkuur | *lehiaketa* |
 | Raaya yu ndaw | *banderatxoak* |
@@ -125,7 +125,7 @@ Méngale ci aada jaare na ci ñaari baat yii:
 |---|---|
 | Bu njëkk | *lehen* |
 | Léegi | *orain* |
-| Bu yàgg | *garai batean* / *aspaldian* |
+| Bu yàgg | *garai batean* / *antzina* |
 | Ci bés yii | *gaur egun* |
 | Bu njëkk... léegi... | *Lehen... orain...* |
 | Am na ay at | *Duela urte batzuk* |

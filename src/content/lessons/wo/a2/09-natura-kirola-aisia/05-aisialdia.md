@@ -35,11 +35,15 @@ exercises:
   prompt: Jënd naa ñaari tike ngir konsër bi = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = tike bi (itam «dugg» bu barab). Kontzertu**rako** = ngir konsër bi (kas bu ngir).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "Ban waxtu la spektakël bi di tàmbali? = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (tàmbali) ci prezan bu doon: hasten da. *Emanaldia* = spektakël / passe bi."
 - id: ex-a2-na5-fc
   type: flashcards

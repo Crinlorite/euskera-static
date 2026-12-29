@@ -33,12 +33,12 @@ exercises:
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "أتدرب مرتين في الأسبوع = astean bitan ___ naiz."
-  answers: ["entrenatzen"]
+  answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = يتدرّب؛ ويأتي مع NOR: entrenatzen naiz. *Astean bitan* = مرتين في الأسبوع."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "أعرف السباحة جيدًا = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
   explanation: "*Igeri egin* = يسبح؛ مع الفعل *jakin*: *igeri dakit* (أعرف السباحة)؛ وأيضًا *igerian dakit*. مثل *hitz egiten dakit* — للتعبير عن المهارات مع الفعل JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -134,7 +134,7 @@ exercises:
 | تسجيل هدف | *gola sartu* |
 | الملعب | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Nola** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
@@ -146,7 +146,7 @@ exercises:
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
 >
-> *— **Zergatik ez zara** herriko igerilekura **apuntatzen**? Goizeko ordutegia oso ona da.*
+> *— **Zergatik ez duzu** herriko igerilekuan **izena ematen**? Goizeko ordutegia oso ona da.*
 >
 > *— Ez dakit ba… **igeri badakit**, baina gaizki.*
 >

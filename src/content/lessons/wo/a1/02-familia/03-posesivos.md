@@ -31,6 +31,9 @@ exercises:
   answers:
   - nire
   - Nire
+  - ene
+  - neure
+  - gure
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Naka lañuy waxe "sunu kër" ci euskera?

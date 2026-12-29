@@ -36,6 +36,9 @@ exercises:
   answers:
   - zebilen
   - ibiltzen zen
+  - paseatzen zen
+  - paseatzen ari zen
+  - ibiltzen ari zen
   explanation: '*Zebilen* = *ibili*의 *hura*(그/그녀)에 대한 통합 동사 과거형입니다.'
 - id: ex-a2-ir3-fc
   type: flashcards

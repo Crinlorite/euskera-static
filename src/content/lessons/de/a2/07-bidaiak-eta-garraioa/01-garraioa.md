@@ -41,6 +41,7 @@ exercises:
   prompt: Wo ist der Bahnhof? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = Bahnhof/Haltestelle (von *gelditu*, anhalten). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

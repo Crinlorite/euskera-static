@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: 「複数のもの」には *dut* の代わりに *ditut* を使います。
+  - hartuko dut
+  - edango dut
+  explanation: '「複数のもの」にはふつう *ditut* を使います。*dut* も正しい形です。'
 - id: ex-zbd-fc
   type: flashcards
   cards:

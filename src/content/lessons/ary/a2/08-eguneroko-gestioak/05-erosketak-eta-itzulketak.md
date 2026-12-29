@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "واش نقدر نقيس هاد السروال؟ = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = قاس (الحوايج). مع ahalera: probatu **ditzaket** ولا، بالجدر، **proba ditzaket** (الجمع: \"praka\" كتجي فالجمع فالباسكية، بحال \"los pantalones\" فالإسبانيولية)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: جاني صغير؛ بغيت نبدلو = txikia geratzen zait; ___ nahi dut.
+  prompt: جاني صغير؛ بغيت نبدلو = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = بدّل. *Geratzen zait* = جاني (NOR-NORI: الحاجة جات لـيّا أنا).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ exercises:
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI صافي: الحاجة (NOR) جات لـيّا أنا (NORI). فالجمع: *geratzen zaizkit* (جاوني).
 

@@ -71,7 +71,7 @@ Cette leçon aborde deux questions que l'on confond souvent : **d'où viens-tu**
 
 ## Origine : Nongoa zara? → ...koa naiz
 
-Pour l'origine, on utilise **Nongoa zara?** et on répond avec le lieu + le suffixe **`-(e)ko`** (avec l'article : `-koa`):
+Pour l'origine, on utilise **Nongoa zara?** et on répond avec le lieu + le suffixe **`-ko`** (avec l'article : `-koa`):
 
 | Lieu | Provenance |
 |---|---|
@@ -82,7 +82,7 @@ Pour l'origine, on utilise **Nongoa zara?** et on répond avec le lieu + le suff
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Après **-n** ou **-l**, le *k* du suffixe passe à *g* : *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Après les autres consonnes, il reste *-ko* : *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Avec la pratique, cela devient naturel.
+> Après **-n** ou **-l**, le *k* du suffixe passe à *g* : *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Après les autres consonnes, il reste *-ko* : *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Avec la pratique, cela devient naturel.
 
 ## Résidence : Non bizi zara? → ...n bizi naiz
 

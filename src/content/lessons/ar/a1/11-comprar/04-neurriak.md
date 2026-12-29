@@ -36,6 +36,7 @@ exercises:
   prompt: '"نصف كيلو من الطماطم" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "نصف كيلو". كلمة *Erdi* (نصف) تأتي **بعد** وحدة القياس، على عكس اللغة العربية.'
 - id: ex-neur-fb2
   type: fill-in-blank

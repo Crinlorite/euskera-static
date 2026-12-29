@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: ملي كتكون "بزاف ديال الحوايج" كنستعملو *ditut* بلاصة *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'ملي كتكون "بزاف ديال الحوايج" غالباً كنستعملو *ditut*، و*dut* حتى هي صحيحة.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

@@ -42,6 +42,7 @@ exercises:
   prompt: Aseară am fost la cinema = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = am fost.'
 - id: ex-a2-ir1-fc
   type: flashcards

@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "小时候我常踢足球 = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "对于过去的习惯：动词用 *-tzen* 形式 + 过去时助动词。*Jokatu* = 玩（某种运动）：*futbolean jokatzen nuen*。也可以用 *futbolean egiten nuen*。"
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ exercises:
 
 | 代词 | 未完成过去时 | 中文 |
 |---|---|---|
-| ni | *…tzen* **nintzen** | 我过去常去 |
-| zu | *…tzen* **zinen** | 你过去常去 |
-| hura | *…tzen* **zen** | 他/她/它过去常去 |
-| gu | *…tzen* **ginen** | 我们过去常去 |
-| zuek | *…tzen* **zineten** | 你们过去常去 |
-| haiek | *…tzen* **ziren** | 他们过去常去 |
+| ni | *joaten* **nintzen** | 我过去常去 |
+| zu | *joaten* **zinen** | 你过去常去 |
+| hura | *joaten* **zen** | 他/她/它过去常去 |
+| gu | *joaten* **ginen** | 我们过去常去 |
+| zuek | *joaten* **zineten** | 你们过去常去 |
+| haiek | *joaten* **ziren** | 他们过去常去 |
 
 > *Garai hartan Donostian **bizi nintzen**.* — 那个时候我住在圣塞瓦斯蒂安。
 >
@@ -119,12 +119,12 @@ exercises:
 
 | 代词 | 未完成过去时 | 中文 |
 |---|---|---|
-| nik | *…tzen* **nuen** | 我过去常做（它） |
-| zuk | *…tzen* **zenuen** | 你过去常做（它） |
-| hark | *…tzen* **zuen** | 他/她过去常做（它） |
-| guk | *…tzen* **genuen** | 我们过去常做（它） |
-| zuek | *…tzen* **zenuten** | 你们过去常做（它） |
-| haiek | *…tzen* **zuten** | 他们过去常做（它） |
+| nik | *egiten* **nuen** | 我过去常做（它） |
+| zuk | *egiten* **zenuen** | 你过去常做（它） |
+| hark | *egiten* **zuen** | 他/她过去常做（它） |
+| guk | *egiten* **genuen** | 我们过去常做（它） |
+| zuek | *egiten* **zenuten** | 你们过去常做（它） |
+| haiek | *egiten* **zuten** | 他们过去常做（它） |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — 父亲每个星期天都会准备一顿特别的晚餐。
 

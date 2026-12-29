@@ -42,6 +42,7 @@ exercises:
   prompt: 昨夜、私たちは映画館にいました = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = 私たちはいました。'
 - id: ex-a2-ir1-fc
   type: flashcards

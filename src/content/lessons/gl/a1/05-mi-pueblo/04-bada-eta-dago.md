@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Si, hai = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = \"bai dago\" fundidos: resposta afirmativa típica a \"ba al dago…?\". Tamén valen \"badaude\" (se son varios) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank

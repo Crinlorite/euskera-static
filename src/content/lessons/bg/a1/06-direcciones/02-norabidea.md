@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" или "jarraitu aurrera" — и двете са правилни за "върви направо".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ exercises:
 ## Примерни изречения
 
 - **Jo ezkerrera bidegurutzean.** — На кръстовището завий наляво.
-- **Segi aurrera semaforora arte.** — Върви направо до светофара.
+- **Segi aurrera semafororaino.** — Върви направо до светофара.
 - **Zeharkatu zebra-bidea.** — Пресечи по пешеходната пътека.
 - **Igo eskailerak eta sartu eraikinean.** — Качи се по стълбите и влез в сградата.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Слез по нанадолнището и после завий надясно.
@@ -155,7 +160,7 @@ exercises:
 
 > — *Barkatu, **non dago** udaletxea?* — Извинете, къде е кметството?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Върви направо до светофара. Там завий надясно и пресечи площада. Кметството е до църквата.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Върви направо до светофара. Там завий надясно и пресечи площада. Кметството е до църквата.
 >
 > — *Eta gertu **dago**?* — Близо ли е?
 >

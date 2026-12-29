@@ -30,12 +30,12 @@ exercises:
   - id: ex-a2-ko4-fb1
     type: fill-in-blank
     prompt: 'Necesito gafas para leer = betaurrekoak behar ditut ___.'
-    answers: [irakurtzeko]
+    answers: [irakurtzeko, leitzeko]
     explanation: 'Finalidad: irakur(ri) + **-tzeko** = para leer.'
   - id: ex-a2-ko4-fb2
     type: fill-in-blank
     prompt: 'Voy a comprar pan = ogia ___ noa.'
-    answers: [erostera]
+    answers: [erostera, erosteko, erosten]
     explanation: 'Noa (voy, movimiento) + eros(i) + **-tera** → erostera. A comprar.'
   - id: ex-a2-ko4-fc
     type: flashcards

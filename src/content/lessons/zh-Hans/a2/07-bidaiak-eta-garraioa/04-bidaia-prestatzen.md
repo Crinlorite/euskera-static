@@ -45,12 +45,17 @@ exercises:
   prompt: 我会把泳衣放进行李箱 = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (放入) + -ko = sartuko。它的反义词是：*atera* (取出) → aterako。'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: 我打算参观三个博物馆 = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 复习第06单元：*-tzeko asmoa dut* = 我打算。旅行充满了各种“打算”。
 - id: ex-a2-bi4-fc
   type: flashcards

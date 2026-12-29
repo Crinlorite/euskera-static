@@ -42,6 +42,7 @@ exercises:
   prompt: Anet siguerem en cinèma = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = siguerem.'
 - id: ex-a2-ir1-fc
   type: flashcards

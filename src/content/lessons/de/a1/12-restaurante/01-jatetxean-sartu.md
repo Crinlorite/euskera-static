@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — Fragegenitiv: "wessen?". *Noren izenean?* ist die Standardformel.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (Nacht) + *-rako* (für) → *gauerako* — "für die Nacht".'
 - id: ex-jat1-fc
   type: flashcards

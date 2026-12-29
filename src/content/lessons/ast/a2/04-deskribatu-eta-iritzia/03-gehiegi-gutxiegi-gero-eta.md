@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 'Sufixu -egi sobre axetivu + -a final: *handi → handiegia* = demasiao grande.'
 - id: ex-a2-de3-fc
   type: flashcards

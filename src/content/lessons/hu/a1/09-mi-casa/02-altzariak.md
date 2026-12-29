@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "nekem van (több dolog)" — az "ukan" ige többes számú tárggyal.'
 - id: ex-09-02-fc
   type: flashcards

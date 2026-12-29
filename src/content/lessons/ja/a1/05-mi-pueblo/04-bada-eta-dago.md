@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "はい、あります = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "「Badago」=「bai dago」の融合形：「ba al dago…?」に対する典型的な肯定の返事です。複数なら「badaude」、そして「bada」も使えます。"
 - id: ex-bd-fb2
   type: fill-in-blank

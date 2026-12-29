@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Мога ли да оставя съобщение? = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = оставям съобщение. С *dezaket* (мога) от ahalera, която вече познаваш, глаголът е в корен: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Ще ти се обадя по-късно = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. Внимавай с NOR-NORI-NORK: deituko **dizut** (ще ти се обадя — на теб).'
 - id: ex-a2-ge3-fc
   type: flashcards

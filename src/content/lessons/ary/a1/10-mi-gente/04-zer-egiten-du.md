@@ -43,6 +43,8 @@ exercises:
   prompt: عندو 40 عام = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = عندو (الشخص الثالث، مفعول به فالجمع — العوام كيتحسبو بالجمع).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ exercises:
 
 ## روتين ساهل
 
-باش توصف شنو كيدير شي واحد عادة، راجع النموذج **`-tzen` + du** اللي شفتي فالخدمات ديال الدار:
+باش توصف شنو كيدير شي واحد عادة، راجع النموذج **`-ten` / `-tzen` + du** اللي شفتي فالخدمات ديال الدار:
 
 - *Goizean **lana hasten du** zortzietan.* — كيبدا الخدمة مع الثمنية.
 - *Eguerdian **etxean bazkaltzen du**.* — فالقايلة كيتغدى فالدار.

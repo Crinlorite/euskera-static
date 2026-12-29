@@ -50,6 +50,8 @@ exercises:
   prompt: Я убираю ванную = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Для регулярного действия мы используем `-tzen` + вспомогательный глагол (настоящее время): "garbitzen dut" = убираю.'
 - id: ex-09-03-fc
   type: flashcards

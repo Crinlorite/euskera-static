@@ -128,7 +128,7 @@ This integrative lesson reviews **four new declensions** that A2 adds to the A1 
 | Towards the mountain | *mendi**rantz*** |
 | Towards home | *etxe**rantz*** |
 | Towards the south | *hego**rantz*** |
-| Towards you | *zu**ganantz*** (with people, *-rantz* comes after *-gan-*, as in *zugana*) |
+| Towards you | *zu**ganantz*** (with people, *-ntz* comes after *-gana*, as in *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — I headed towards home.
 >

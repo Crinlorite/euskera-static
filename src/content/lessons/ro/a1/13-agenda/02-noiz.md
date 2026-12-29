@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — „cel/cea care vine” (literal: „care vine”). *Datorren astean* este forma standard.'
 - id: ex-noiz-fb2
   type: fill-in-blank

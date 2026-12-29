@@ -29,7 +29,7 @@ exercises:
   - id: ex-edj-fb2
     type: fill-in-blank
     prompt: 'Cerveza = ___.'
-    answers: [garagardoa, garagardo]
+    answers: [garagardoa, garagardo, zerbeza, biera]
     explanation: '*garagardoa* viene de *garagar* ("cebada") + *ardo*: literalmente "vino de cebada".'
   - id: ex-edj-fc
     type: flashcards

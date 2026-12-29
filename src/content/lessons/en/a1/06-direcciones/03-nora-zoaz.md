@@ -27,6 +27,7 @@ exercises:
   prompt: I'm going home = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (to home). The -ra suffix is the NORA case.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'After a consonant, the suffix adds an -e-: "Madril" → "Madrilera". With place names, "Madrila" is also correct.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: We're going to the park = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: What does "Zertara zoaz tabernara?" mean?

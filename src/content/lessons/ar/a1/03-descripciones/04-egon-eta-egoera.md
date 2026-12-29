@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "لحالة عابرة (\"أنا متعبة اليوم\") استخدم *egon* + *nekatuta* (≠ *nekatua*). مع *izan* يُقال *nekatua naiz*؛ أما *nekatuta naiz* فغير صحيحة."
+  explanation: "لحالة عابرة (\"أنا متعبة اليوم\") استخدم *egon* + *nekatuta*. مع *izan* يُقال *nekatua naiz*؛ أما *nekatuta naiz* فغير صحيحة."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen سعيدة)

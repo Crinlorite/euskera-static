@@ -71,7 +71,7 @@ Diese Lektion behandelt zwei Fragen, die oft verwechselt werden: **woher du komm
 
 ## Herkunft: Nongoa zara? → ...koa naiz
 
-Für die Herkunft verwendest du **Nongoa zara?** und antwortest mit dem Ort + Suffix **`-(e)ko`** (mit Artikel: `-koa`):
+Für die Herkunft verwendest du **Nongoa zara?** und antwortest mit dem Ort + Suffix **`-ko`** (mit Artikel: `-koa`):
 
 | Ort | Herkunft |
 |---|---|
@@ -82,7 +82,7 @@ Für die Herkunft verwendest du **Nongoa zara?** und antwortest mit dem Ort + Su
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Nach **-n** oder **-l** wird das *k* des Suffixes zu *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Nach den übrigen Konsonanten bleibt es *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Mit etwas Übung kommt das von allein.
+> Nach **-n** oder **-l** wird das *k* des Suffixes zu *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Nach den übrigen Konsonanten bleibt es *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Mit etwas Übung kommt das von allein.
 
 ## Wohnsitz: Non bizi zara? → ...n bizi naiz
 

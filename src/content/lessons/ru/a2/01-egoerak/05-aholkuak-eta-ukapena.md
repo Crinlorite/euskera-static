@@ -37,12 +37,17 @@ exercises:
   prompt: Не ешь так много = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 'Простое отрицательное повелительное наклонение — это *ez* + причастие: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Было бы лучше больше ходить = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 'После *hobe litzateke* (было бы лучше) мы используем отглагольное существительное на *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ exercises:
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## Запреты на вывесках
 

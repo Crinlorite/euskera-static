@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Pot să probez acești pantaloni? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = a proba. Cu *ahalera*: probatu **ditzaket** sau, cu rădăcina, **proba ditzaket** (plural: articolul vestimentar \"praka\" este la plural, la fel ca în română)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Îmi este mic; vreau să îl schimb = txikia geratzen zait; ___ nahi dut.
+  prompt: Îmi este mic; vreau să îl schimb = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = a schimba. *Geratzen zait* = îmi stă (NOR-NORI: articolul vestimentar MIE).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ exercises:
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI pur: articolul vestimentar (NOR) îmi stă MIE (NORI). La plural: *geratzen zaizkit* (îmi stau).
 

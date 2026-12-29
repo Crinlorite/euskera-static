@@ -55,6 +55,8 @@ exercises:
   prompt: 復習 · 「子供の頃、よくビーチに行ったものだ」= *txikia* ___, *hondartzara joan ohi nintzen*。
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 過去 + *-nean*（時を表す）+ *ohi*（習慣）：*txikia nintzen**ean***, *joan **ohi** nintzen*。このユニットの2つの要素が組み合わさっています。
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 移動（*etorri*）+ 目的 = *-tzera*：*ospatzera etorri gara*。昨日のレッスンが、パーティーで役立ちますね。
 - id: ex-a2-ko5-fc
   type: flashcards

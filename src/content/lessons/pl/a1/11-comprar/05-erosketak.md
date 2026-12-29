@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "„Ile za wszystko?” = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* znaczy „wszystko”."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Przed wyjściem sprawdzamy lodówkę (*hozkailua*) i szafkę (*armairua*). Zapis
 | **Esnekiak** (nabiał) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (inne) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Pytanie o dostępność (z `-rik`)
+## Pytanie o dostępność (z `-(r)ik`)
 
-Aby zapytać, czy w sklepie jest dany produkt, użyj **partytywu `-rik`**:
+Aby zapytać, czy w sklepie jest dany produkt, użyj **partytywu `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — Masz chleb?
 - *Sagar**rik** ba al duzue?* — Macie jabłka?
@@ -106,7 +106,7 @@ A żeby powiedzieć, że czegoś NIE ma:
 - *Ez dago ogi**rik**.* — Nie ma chleba.
 - *Ez daukat sagar**rik**.* — Nie mam jabłek.
 
-> Partytywu `-rik` używa się przy rzeczach nieokreślonych w pytaniach i w przeczeniach; przy twierdzeniu wraca rodzajnik (*Esnea behar dugu* — "potrzebujemy mleka"). Forma produktu występuje bez rodzajnika (*ogi**rik***, nie *ogiarik*).
+> Partytywu `-(r)ik` używa się przy rzeczach nieokreślonych w pytaniach i w przeczeniach; przy twierdzeniu wraca rodzajnik (*Esnea behar dugu* — "potrzebujemy mleka"). Forma produktu występuje bez rodzajnika (*ogi**rik***, nie *ogiarik*).
 
 ## Rozdzielanie zakupów między sklepy
 

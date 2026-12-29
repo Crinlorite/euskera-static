@@ -33,12 +33,12 @@ exercises:
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "週に2回トレーニングします = astean bitan ___ naiz."
-  answers: ["entrenatzen"]
+  answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = トレーニングする。NOR と一緒です：entrenatzen naiz。*Astean bitan* = 週に2回。"
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "かなり上手に泳げます = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
   explanation: "*Igeri egin* = 泳ぐ。*jakin* を使うと *igeri dakit*（泳げます）。*igerian dakit* も言えます。*hitz egiten dakit* と同様に — JAKIN を使った能力の表現です。"
 - id: ex-a2-na3-fc
   type: flashcards
@@ -134,7 +134,7 @@ exercises:
 | ゴールを決める | *gola sartu* |
 | フィールド、競技場 | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?* — 昨日の試合見た？スコアはどうだった？
+> *— Ikusi zenuen atzoko partida? **Nola** bukatu zen?* — 昨日の試合見た？スコアはどうだった？
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.* — 2対1で勝ったよ！最後の1分でゴールを決めたんだ。
 >
@@ -146,7 +146,7 @@ exercises:
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.* — ちょっとスポーツをしたいんだけど、ジムは退屈だと思うんだ。
 >
-> *— **Zergatik ez zara** herriko igerilekura **apuntatzen**? Goizeko ordutegia oso ona da.* — 村のプールに申し込んだらどう？午前の時間帯はすごくいいよ。
+> *— **Zergatik ez duzu** herriko igerilekuan **izena ematen**? Goizeko ordutegia oso ona da.* — 村のプールに申し込んだらどう？午前の時間帯はすごくいいよ。
 >
 > *— Ez dakit ba… **igeri badakit**, baina gaizki.* — うーん、どうかな… 泳げるけど、下手なんだ。
 >

@@ -40,6 +40,9 @@ exercises:
   prompt: 我们从山顶下来了 = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (上) ↔ *jaitsi* (下)，登山时的一对反义词：gailurrera igo, gailurretik jaitsi。'
 - id: ex-a2-na1-fc
   type: flashcards

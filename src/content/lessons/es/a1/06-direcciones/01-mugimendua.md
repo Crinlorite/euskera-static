@@ -22,12 +22,12 @@ exercises:
   - id: ex-mu-fb1
     type: fill-in-blank
     prompt: 'Yo voy = Ni ___.'
-    answers: [noa]
+    answers: [noa, banoa, joaten naiz]
     explanation: 'La forma sintética de "joan" para "yo" es "noa". Frecuente en preguntas como "Nora noa?" → "¿Adónde voy?".'
   - id: ex-mu-fb2
     type: fill-in-blank
     prompt: 'Tú vienes = Zu ___.'
-    answers: [zatoz]
+    answers: [zatoz, bazatoz, etortzen zara]
     explanation: '"Zatoz" es la forma sintética de "etorri" para "zu".'
   - id: ex-mu-mc1
     type: multiple-choice

@@ -24,12 +24,12 @@ exercises:
   - id: ex-03-em-fb1
     type: fill-in-blank
     prompt: 'Por la tarde = ___ (rellena la palabra completa).'
-    answers: [arratsaldean, Arratsaldean]
+    answers: [arratsaldean, Arratsaldean, arratsaldez, arratsaldeetan]
     explanation: '"Arratsalde" = tarde; con locativo "-(e)an": *arratsaldean* (por la tarde).'
   - id: ex-03-em-fb2
     type: fill-in-blank
     prompt: 'Por la noche = ___ (rellena la palabra completa).'
-    answers: [gauean, Gauean, gauez, gauaz]
+    answers: [gauean, Gauean, gauez, gauaz, gauetan]
     explanation: '"Gau" = noche; con locativo "-ean": *gauean*.'
   - id: ex-03-em-mp
     type: match-pairs

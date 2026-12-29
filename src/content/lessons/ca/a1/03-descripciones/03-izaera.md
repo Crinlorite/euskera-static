@@ -38,6 +38,8 @@ exercises:
   - atsegina
   - jatorra
   - sinpatikoa
+  - maitagarria
+  - begikoa
   explanation: '*atsegina* o *jatorra* serveixen per a "simpàtica" / "trempada".'
 - id: ex-iza-fb2
   type: fill-in-blank
@@ -47,6 +49,10 @@ exercises:
   - hiztuna
   - hitzontzia
   - berriketaria
+  - eleketaria
+  - berriketazalea
+  - berbontzia
+  - kalakaria
   explanation: '*berritsua* = xerraire — l''oposat d''*isila*.'
 - id: ex-iza-fc
   type: flashcards

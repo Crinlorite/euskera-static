@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-de5-fb1
     type: fill-in-blank
     prompt: 'Estoy nervioso por el examen = Azterketagatik urduri ___ .'
-    answers: [nago]
+    answers: [nago, nabil]
     explanation: 'Estados pasajeros con *egon*: *urduri nago* = estoy nervioso/a.'
   - id: ex-a2-de5-fc
     type: flashcards

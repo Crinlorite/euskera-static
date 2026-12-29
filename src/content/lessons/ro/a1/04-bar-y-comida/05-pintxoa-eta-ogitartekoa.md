@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Pentru mine, o porție de brânză = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = porție; cu *bat* pierde `-a`. Forma \"gazta errazioa\" (porția de brânză) este valabilă."
 - id: ex-pin-fc
   type: flashcards

@@ -50,6 +50,8 @@ exercises:
   prompt: '"La camera da letto" in basco = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (sonno) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards

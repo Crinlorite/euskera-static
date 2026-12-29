@@ -33,12 +33,16 @@ exercises:
   prompt: Аз отивам = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: Синтетичната форма на "joan" за "аз" е "noa". Честа е във въпроси като "Nora noa?" → "Накъде отивам?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Ти идваш = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" е синтетичната форма на "etorri" за "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

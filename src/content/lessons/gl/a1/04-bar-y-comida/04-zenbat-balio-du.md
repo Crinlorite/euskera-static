@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Para "varias cousas" úsase *ditut* no canto de *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Para "varias cousas" o máis habitual é *ditut*; *dut* tamén é correcto.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

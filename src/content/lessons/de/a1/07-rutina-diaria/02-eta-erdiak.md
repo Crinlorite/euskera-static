@@ -46,6 +46,8 @@ exercises:
   prompt: Es ist fünf nach sieben = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Minuten nach der vollen Stunde werden mit „eta + Zahl“ ausgedrückt. Fünf = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: „Gutxi“ bedeutet „vor“ in Zeitangaben; auch „gutxiago“ ist zulässig.
 - id: ex-02-ee-fc
   type: flashcards

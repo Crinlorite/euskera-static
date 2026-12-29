@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "メッセージを残してもいいですか？ = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = メッセージを残す。すでにご存知の可能形 *ahalera* の *dezaket* (〜できる) を使うとき、動詞は語幹になります：**utz** dezaket。"
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: 後で電話します = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. NOR-NORI-NORKに注意してください: deituko **dizut** (「君に」電話する)。'
 - id: ex-a2-ge3-fc
   type: flashcards

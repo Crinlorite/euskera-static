@@ -45,12 +45,17 @@ exercises:
   prompt: '''수영복을 가방에 넣을 것이다'' = bainujantzia maletan ___ dut.'
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu*(넣다) + -ko = sartuko. 반대말: *atera*(꺼내다) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: '''박물관 세 곳을 방문할 생각이다'' = hiru museo bisitatzeko ___ dut.'
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: '06단원 복습: *-tzeko asmoa dut* = ~할 생각이다. 여행은 순전히 의도와 계획의 영역이죠.'
 - id: ex-a2-bi4-fc
   type: flashcards

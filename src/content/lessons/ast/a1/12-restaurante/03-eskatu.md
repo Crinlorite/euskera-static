@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"pa min\" (destinatariu). Ye la fórmula natural al pidir nuna mesa compartida."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Pa entrugar "¿y pa ti?" al to acompañante = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "pa ti" (cortés/vusté-tu).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "de segundu (pal segundu platu)". *Haragia* — la carne.'
 - id: ex-esk-fc
   type: flashcards

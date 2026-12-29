@@ -38,6 +38,8 @@ exercises:
   answers:
   - Zer
   - zer
+  - Zein
+  - Ze
   explanation: '*Zer ordutan?* — "what time?" (literally: "at what hour?").'
 - id: ex-hit-fb2
   type: fill-in-blank
@@ -45,6 +47,9 @@ exercises:
   answers:
   - aldera
   - inguruan
+  - aldean
+  - irian
+  - ingurura
   explanation: '*Aldera* — "around", "about". *Bederatziak aldera* — "around nine".'
 - id: ex-hit-fc
   type: flashcards

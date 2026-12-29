@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = feina. Amb el cas NORA (-ra, direcció): *lanera* = "a la feina".'
 - id: ex-05-ne-fc
   type: flashcards

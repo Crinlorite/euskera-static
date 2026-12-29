@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Puis-je essayer ce pantalon ? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = essayer. Avec l'*ahalera* : probatu **ditzaket** ou, avec la racine, **proba ditzaket** (pluriel : le vêtement « praka » se met au pluriel)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: C'est trop petit pour moi ; je veux l'échanger = txikia geratzen zait; ___ nahi dut.
+  prompt: C'est trop petit pour moi ; je veux l'échanger = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = échanger. *Geratzen zait* = ça me va / ça me taille (selon l''adjectif ; NOR-NORI : le vêtement À MOI).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Tu savais déjà faire des achats depuis le A1. Cette leçon, c'est le **niveau 
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI pur : le vêtement (NOR) me va À MOI (NORI). Au pluriel : *geratzen zaizkit* (ils/elles me vont).
 

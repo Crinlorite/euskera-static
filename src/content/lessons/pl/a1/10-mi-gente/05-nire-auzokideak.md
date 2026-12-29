@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Moi sąsiedzi są sympatyczni = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" lub \"jatorrak\" to dwa najczęściej używane przymiotniki oznaczające „sympatyczni/mili” w liczbie mnogiej. Pasuje też \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Ta lekcja integruje wszystko z tematu 10. Tutaj poćwiczysz coś konkretnego i u
 Dla każdego sąsiada zawsze trzymaj się tych elementów. Jeśli je masz, opis stworzy się sam:
 
 1. **Przedstawienie** — *Hau nire bizilaguna da. Bera X-koa da.* (skąd pochodzi)
-2. **Wiek / stan cywilny** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Wiek / stan cywilny** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Zawód** — *Bera Y da.* lub *Y-an lan egiten du.*
 4. **Charakter** — *Oso jatorra da.* lub *Lasaia / Berritsua da.*
 5. **Własna obserwacja** — coś, co obserwujesz: kiedy go/ją widzisz, co robi.

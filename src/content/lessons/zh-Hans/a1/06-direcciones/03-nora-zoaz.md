@@ -27,6 +27,7 @@ exercises:
   prompt: 我回家 = Etxe___ noa。
   answers:
   - ra
+  - rat
   explanation: “Etxe” + ra = “etxera”（回家）。后缀 -ra 是NORA格。
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 辅音后，后缀中会插入-e-：“Madril” → “Madrilera”。地名也可以用“Madrila”。
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: 我们去公园 = Parke___ goaz。
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: “Zertara zoaz tabernara?”是什么意思？

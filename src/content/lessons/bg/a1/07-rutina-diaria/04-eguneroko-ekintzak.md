@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (събуждам се) → обичайна форма ___ (с -n на обичайното действие).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Глаголите, завършващи на -tu/-du, сменят това окончание с "-tzen" за обичайно действие: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (ям) → обичайна форма ___ (с окончанието за обичайно действие).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Глаголите на -n се променят: ja**n** → ja**ten** (не "janten"). Правилото: крайно -n → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

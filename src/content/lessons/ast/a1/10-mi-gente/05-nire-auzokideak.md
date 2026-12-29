@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Los mios vecinos son simpáticos = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" o \"jatorrak\" son los dos axetivos más usaos pa \"simpáticos/agradables\" en plural. Tamién val \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Esta lleición integra tolo del tema 10. Equí prautiques daqué concreto y úti
 Pa cada vecín, sigui siempre estes pieces. Si les tienes, la descripción constrúise sola:
 
 1. **Presentación** — *Hau nire bizilaguna da. Bera X-koa da.* (d'ónde ye)
-2. **Edá / estáu civil** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Edá / estáu civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Oficiu** — *Bera Y da.* o *Y-an lan egiten du.*
 4. **Caráuter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
 5. **Detalle propiu** — daqué que tu observes: cuándo lu ves, qué fai.

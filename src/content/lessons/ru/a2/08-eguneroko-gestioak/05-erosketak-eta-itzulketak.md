@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Можно примерить эти брюки? = *praka hauek* ___ *ditzaket*?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = примерять. С ahalera: probatu **ditzaket** или, с основой, **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Мне мало; я хочу обменять = *txikia geratzen zait;* ___ *nahi dut*.
+  prompt: Мне мало; я хочу обменять = *txiki geratzen zait;* ___ *nahi dut*.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = менять. *Geratzen zait* = на мне сидит / оказывается мне (по размеру) (NOR-NORI: вещь МНЕ).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ exercises:
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — чистый NOR-NORI: одежда (NOR) оказывается мне мала, велика или впору (NORI: МНЕ). Во множественном числе: *geratzen zaizkit* (сидят на мне).
 

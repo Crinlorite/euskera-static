@@ -20,7 +20,7 @@ exercises:
   - id: ex-aa-fb1
     type: fill-in-blank
     prompt: 'Mis abuelos = nire ___.'
-    answers: [aitona-amonak, aiton-amonak]
+    answers: [aitona-amonak, aiton-amonak, aitaita-amamak, aitita-amamak, aitona eta amona]
     explanation: '"Aitona-amonak" combina aitona + amona en plural — convención frecuente en euskera para parejas.'
   - id: ex-aa-mc1
     type: multiple-choice

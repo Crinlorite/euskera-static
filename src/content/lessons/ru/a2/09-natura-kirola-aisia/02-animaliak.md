@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (или *kanta egin*) = петь. *Txoriek… dute*: эргатив множественного числа — птицы «делают пение».'
 - id: ex-a2-na2-fc
   type: flashcards

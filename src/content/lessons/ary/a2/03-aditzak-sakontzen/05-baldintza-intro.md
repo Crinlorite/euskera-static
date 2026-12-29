@@ -35,6 +35,7 @@ exercises:
   prompt: إلا طاحت الشتا غدا، ما غاديش نمشي = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'شرط واقعي: *ba-* + المساعد فالحاضر (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

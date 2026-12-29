@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "우리 집은 밝다 = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = 밝은 (\"argi\" = 빛 + 풍부함을 나타내는 접미사 -tsu에서 유래). \"argia\"도 됩니다."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ exercises:
 
 여기 집을 묘사하는 간단한 글이 있습니다. 소리 내어 읽고 패턴에 주목해 보세요.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ exercises:
 3. **Zenbat gela ditu?** (방은 몇 개인가요?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (무엇이 있나요?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (누구와 사나요?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** (집안일은 누가 하나요?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** (집안일은 누가 하나요?) → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## 마무리 어휘
 

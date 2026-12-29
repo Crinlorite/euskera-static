@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Meus vizinhos são simpáticos = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" ou \"jatorrak\" são os dois adjetivos mais usados para \"simpáticos/agradáveis\" no plural. \"sinpatikoak\" também vale."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Esta lição integra tudo do tópico 10. Aqui você pratica algo concreto e úti
 Para cada vizinho, siga sempre estas partes. Se você as tiver, a descrição se constrói sozinha:
 
 1. **Apresentação** — *Hau nire bizilaguna da. Bera X-koa da.* (de onde é)
-2. **Idade / estado civil** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Idade / estado civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Profissão** — *Bera Y da.* ou *Y-an lan egiten du.*
 4. **Personalidade** — *Oso jatorra da.* ou *Lasaia / Berritsua da.*
 5. **Detalhe pessoal** — algo que você observa: quando o/a vê, o que faz.

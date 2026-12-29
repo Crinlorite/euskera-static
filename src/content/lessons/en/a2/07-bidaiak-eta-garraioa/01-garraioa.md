@@ -41,6 +41,7 @@ exercises:
   prompt: Where is the train station? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = station/stop (from *gelditu*, to stop). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

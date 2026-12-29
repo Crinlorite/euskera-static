@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Sama mbooloom xarit = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "\"Kuadrilla\" ab baat la ñu jële ci espàñool \"cuadrilla\", te ci Euskal Herria lu am solo la ci dundu askan."
 - id: ex-10-01-fc
   type: flashcards

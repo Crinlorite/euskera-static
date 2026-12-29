@@ -45,6 +45,11 @@ exercises:
   prompt: Я хочу записаться на приём = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = записаться на приём. Также вы можете услышать *txanda eskatu* (взять талончик).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

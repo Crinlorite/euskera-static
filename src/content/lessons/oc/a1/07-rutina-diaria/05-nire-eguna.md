@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = trabalh. Damb eth cas NORA (-ra, direccion): *lanera* = "ath trabalh".'
 - id: ex-05-ne-fc
   type: flashcards

@@ -45,6 +45,11 @@ exercises:
   prompt: Je veux prendre rendez-vous = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = prendre rendez-vous. Vous l''entendrez aussi sous la forme *txanda eskatu* (demander son tour).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

@@ -43,6 +43,8 @@ exercises:
   prompt: Tien 40 anyos = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = tien (3ª persona, obchecto plural — los anyos se cuentan en plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Combinar profesión con puesto ye lo que da consistencia a la presentación d'un
 
 ## Una rutina sencilla
 
-Pa describir lo que fa belún habitualment, repasa o patrón **`-tzen` + du** que ya veyés pa as fainas domesticas:
+Pa describir lo que fa belún habitualment, repasa o patrón **`-ten` / `-tzen` + du** que ya veyés pa as fainas domesticas:
 
 - *Goizean **lana hasten du** zortzietan.* — Prencipia o treballo a as ueito.
 - *Eguerdian **etxean bazkaltzen du**.* — A meyodía mincha en casa.

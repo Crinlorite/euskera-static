@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Când eram mic jucam fotbal = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Pentru un obicei din trecut: verb la forma *-tzen* + auxiliar la trecut. *Jokatu* = a juca (un sport): *futbolean jokatzen nuen*. Merge și *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Compară prezentul cu imperfectul:
 
 | Pronume | Imperfect | Română |
 |---|---|---|
-| ni | *…tzen* **nintzen** | eu mergeam |
-| zu | *…tzen* **zinen** | tu mergeai |
-| hura | *…tzen* **zen** | mergea |
-| gu | *…tzen* **ginen** | mergeam |
-| zuek | *…tzen* **zineten** | mergeați |
-| haiek | *…tzen* **ziren** | mergeau |
+| ni | *joaten* **nintzen** | eu mergeam |
+| zu | *joaten* **zinen** | tu mergeai |
+| hura | *joaten* **zen** | mergea |
+| gu | *joaten* **ginen** | mergeam |
+| zuek | *joaten* **zineten** | mergeați |
+| haiek | *joaten* **ziren** | mergeau |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Pe vremea aceea locuiam în San Sebastián.
 >
@@ -118,12 +118,12 @@ Compară prezentul cu imperfectul:
 
 | Pronume | Imperfect | Română |
 |---|---|---|
-| nik | *…tzen* **nuen** | eu o făceam |
-| zuk | *…tzen* **zenuen** | tu o făceai |
-| hark | *…tzen* **zuen** | el/ea o făcea |
-| guk | *…tzen* **genuen** | o făceam |
-| zuek | *…tzen* **zenuten** | o făceați |
-| haiek | *…tzen* **zuten** | o făceau |
+| nik | *egiten* **nuen** | eu o făceam |
+| zuk | *egiten* **zenuen** | tu o făceai |
+| hark | *egiten* **zuen** | el/ea o făcea |
+| guk | *egiten* **genuen** | o făceam |
+| zuek | *egiten* **zenuten** | o făceați |
+| haiek | *egiten* **zuten** | o făceau |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Tatăl pregătea o cină specială în fiecare duminică.
 

@@ -30,12 +30,12 @@ exercises:
   - id: ex-02-ee-fb1
     type: fill-in-blank
     prompt: 'Son las siete y cinco = Zazpiak eta ___ dira.'
-    answers: [bost]
+    answers: [bost, bortz, bost minutu]
     explanation: 'Los minutos pasados se dicen con "eta + número". Cinco = bost.'
   - id: ex-02-ee-fb2
     type: fill-in-blank
     prompt: 'Son las cuatro menos diez = Laurak hamar ___ dira.'
-    answers: [gutxi, gutxiago]
+    answers: [gutxi, gutxiago, guti, gutiago, minutu gutxi, minutu gutxiago]
     explanation: '"Gutxi" significa "menos" en expresiones de hora; también se admite "gutxiago".'
   - id: ex-02-ee-fc
     type: flashcards

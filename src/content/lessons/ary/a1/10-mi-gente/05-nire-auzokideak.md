@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "الجيران ديالي ظراف = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" ولا \"jatorrak\" هوما جوج الصفات لي كيتستعملو بزاف بمعنى \"ظراف/زوينين فالتعامل\" فالجمع. وحتى \"sinpatikoak\" صالحة."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ exercises:
 لكل جار، تبع ديما هاد القطع. إلا كانو عندك، الوصف كيتبنى بوحدو:
 
 1. **التقديم** — *Hau nire bizilaguna da. Bera X-koa da.* (منين هو)
-2. **العمر / الحالة العائلية** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **العمر / الحالة العائلية** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **المهنة** — *Bera Y da.* ولا *Y-an lan egiten du.*
 4. **الطبع** — *Oso jatorra da.* ولا *Lasaia / Berritsua da.*
 5. **تفصيل خاص** — شي حاجة كتلاحظها نتا: فوقاش كتشوفو، شنو كيدير.

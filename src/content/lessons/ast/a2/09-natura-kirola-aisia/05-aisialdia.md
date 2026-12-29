@@ -35,11 +35,15 @@ exercises:
   prompt: Merqué dos entraes pal conciertu = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = la entrada (tamién "la entrada" física d''un sitiu). Kontzertu**rako** = pal conciertu (destinativu).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "¿A qué hora empieza la función? = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (empezar) en presente habitual: hasten da. *Emanaldia* = la función/el pase."
 - id: ex-a2-na5-fc
   type: flashcards

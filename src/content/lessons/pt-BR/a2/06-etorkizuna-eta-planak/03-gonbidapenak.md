@@ -47,6 +47,9 @@ exercises:
   - geratuko
   - geldituko
   - elkartuko
+  - bilduko
+  - batuko
+  - juntatuko
   explanation: '*Geratu* (ou *gelditu*) = marcar/encontrar-se. No futuro: vamos marcar às seis? Ambas as formas são válidas.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

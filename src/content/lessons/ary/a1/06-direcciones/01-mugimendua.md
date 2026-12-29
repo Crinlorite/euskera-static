@@ -33,12 +33,16 @@ exercises:
   prompt: أنا غادي = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: الصيغة التركيبية ديال "joan" مع "أنا" هي "noa". كتجي بزاف فالأسئلة بحال "Nora noa?" → "فين غادي؟" (أنا).
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: نتا جاي = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" هي الصيغة التركيبية ديال "etorri" مع "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

@@ -43,6 +43,8 @@ exercises:
   prompt: Er/sie ist 40 Jahre alt = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: „Ditu“ = er/sie hat (3. Person, Objekt im Plural — die Jahre werden im Plural gezählt).
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Die Kombination von Beruf und Ort macht die Vorstellung eines Nachbarn stimmig:
 
 ## Eine einfache Routine
 
-Um zu beschreiben, was jemand gewöhnlich macht, wiederhole das Muster **`-tzen` + du**, das du schon bei den Hausarbeiten gesehen hast:
+Um zu beschreiben, was jemand gewöhnlich macht, wiederhole das Muster **`-ten` / `-tzen` + du**, das du schon bei den Hausarbeiten gesehen hast:
 
 - *Goizean **lana hasten du** zortzietan.* — Er/sie beginnt die Arbeit um acht.
 - *Eguerdian **etxean bazkaltzen du**.* — Mittags isst er/sie zu Hause.

@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '"Banketxe" (bank) + przyrostek kierunku -ra = banketxera, „do banku”.'
 - id: ex-hl-fc
   type: flashcards

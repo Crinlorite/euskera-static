@@ -36,6 +36,7 @@ exercises:
   prompt: Трябва ми по-голям размер = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = размер.'
 - id: ex-a2-bz1-fc
   type: flashcards

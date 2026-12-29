@@ -52,6 +52,7 @@ exercises:
   prompt: Утре ще бъда вкъщи = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (причастие на -n + go). С *egon* спомагателният глагол е NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

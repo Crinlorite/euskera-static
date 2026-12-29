@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "Sama kër leer na = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = bu leer (jóge \"argi\" = leer + sufiks -tsu biy wone lu bare). \"argia\" itam mën na."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ Njàng bii dafay boole lépp ci unite 9: néeg yi, mebel yi, liggéeyu kër yi, 
 
 Lii ab mbind bu gàtt la, muy wax ni kër gi mel. Jàngal ko ci kaw te xoolal modeelu kàddu yi.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ Bindal sa mbindu bopp, tontu ci toftale bii:
 3. **Zenbat gela ditu?** (Ñaata néeg?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Lan moo fa am?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Kos bu jeex
 

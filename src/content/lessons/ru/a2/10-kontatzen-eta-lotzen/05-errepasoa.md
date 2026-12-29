@@ -55,6 +55,8 @@ exercises:
   prompt: ПОВТОРЕНИЕ · Когда я была маленькой, я обычно ходила на пляж = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Прошедшее время + -nean (обозначение времени) + ohi (привычка): txikia nintzen**ean**, joan **ohi** nintzen. Две части из одного раздела, вместе.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Движение (etorri) + цель = -tzera: ospatzera etorri gara. Вчерашний урок на службе у праздника.'
 - id: ex-a2-ko5-fc
   type: flashcards

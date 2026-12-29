@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 'Sufix -egi sobre l''adjectiu + -a final: *handi → handiegia* = massa gran.'
 - id: ex-a2-de3-fc
   type: flashcards

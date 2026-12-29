@@ -71,7 +71,7 @@ exercises:
 
 ## Происхождение: Nongoa zara? → ...koa naiz
 
-Чтобы спросить о происхождении, используйте **Nongoa zara?** и отвечайте, добавляя к названию места суффикс **`-(e)ko`** (с артиклем: `-koa`):
+Чтобы спросить о происхождении, используйте **Nongoa zara?** и отвечайте, добавляя к названию места суффикс **`-ko`** (с артиклем: `-koa`):
 
 | Место | Происхождение |
 |---|---|
@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> После **-n** или **-l** *k* суффикса переходит в *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. После остальных согласных остаётся *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практикой это будет получаться само собой.
+> После **-n** или **-l** *k* суффикса переходит в *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. После остальных согласных остаётся *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практикой это будет получаться само собой.
 
 ## Место жительства: Non bizi zara? → ...n bizi naiz
 

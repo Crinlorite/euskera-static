@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "o/a que viene" (literal: "que viene"). *Datorren astean* ye a forma estándard.'
 - id: ex-noiz-fb2
   type: fill-in-blank

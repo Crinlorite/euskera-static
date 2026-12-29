@@ -50,6 +50,8 @@ exercises:
   prompt: Jo netejo el lavabo = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Per a una acció habitual fem servir `-tzen` + verb auxiliar (present): "garbitzen dut" = netejo.'
 - id: ex-09-03-fc
   type: flashcards

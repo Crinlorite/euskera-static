@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Îmi place să fac fotografii = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (a scoate / a face fotografii). Cu gustatzen zait, verbul este nominalizat în -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = hobby-ul. "Nire zaletasun gogokoena" sau "nire zaletasunik gogokoena" — ambele sunt valabile (superlativ cu -ik, unitatea 04).'
 - id: ex-a2-na4-fc
   type: flashcards

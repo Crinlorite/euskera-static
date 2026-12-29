@@ -45,11 +45,16 @@ exercises:
   prompt: Kiedy pada, czytam w domu = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
+  - duenetan
+  - duenero
+  - duen bakoitzean
+  - duen aldiro
+  - duen guztietan
   explanation: 'Czas teraźniejszy + -nean: egiten du → egiten du**enean** (kiedy pada). Wczorajsze -n + dzisiejsze -ean: elementy pasują do siebie.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Po kolacji wychodzimy na spacer = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean"]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
   explanation: "Imiesłów + *ondoren* = po…: afaldu ondoren. (Można też użyć *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
@@ -138,7 +143,7 @@ Tworzy się go na bazie **-n**, którego nauczyłeś/nauczyłaś się wczoraj pr
 
 ## Rutyna, teraz z łącznikami
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## Dialog
 

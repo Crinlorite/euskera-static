@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "I miei nonni = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "\"Aitona-amonak\" combina aitona + amona al plurale — una convenzione frequente in basco per le coppie."
 - id: ex-aa-mc1
   type: multiple-choice

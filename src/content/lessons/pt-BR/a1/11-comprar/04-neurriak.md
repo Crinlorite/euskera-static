@@ -36,6 +36,7 @@ exercises:
   prompt: '"Meio quilo de tomate" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "meio quilo". *Erdi* (meio) vai **DEPOIS** da unidade, ao contrário do português.'
 - id: ex-neur-fb2
   type: fill-in-blank

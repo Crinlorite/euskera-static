@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "В детстве я играл в футбол = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Для привычного действия в прошлом: глагол на *-tzen* + вспомогательный глагол в прошедшем времени. *Jokatu* = играть (в какой-либо вид спорта): *futbolean jokatzen nuen*. Подходит и *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ exercises:
 
 | Местоимение | Имперфект | Русский |
 |---|---|---|
-| ni | *…tzen* **nintzen** | я ходил(а) |
-| zu | *…tzen* **zinen** | ты ходил(а) |
-| hura | *…tzen* **zen** | он/она ходил(а) |
-| gu | *…tzen* **ginen** | мы ходили |
-| zuek | *…tzen* **zineten** | вы ходили |
-| haiek | *…tzen* **ziren** | они ходили |
+| ni | *joaten* **nintzen** | я ходил(а) |
+| zu | *joaten* **zinen** | ты ходил(а) |
+| hura | *joaten* **zen** | он/она ходил(а) |
+| gu | *joaten* **ginen** | мы ходили |
+| zuek | *joaten* **zineten** | вы ходили |
+| haiek | *joaten* **ziren** | они ходили |
 
 > *Garai hartan Donostian **bizi nintzen**.* — В то время я жил в Сан-Себастьяне.
 >
@@ -119,12 +119,12 @@ exercises:
 
 | Местоимение | Имперфект | Русский |
 |---|---|---|
-| nik | *…tzen* **nuen** | я это делал |
-| zuk | *…tzen* **zenuen** | ты это делал |
-| hark | *…tzen* **zuen** | он/она это делал(а) |
-| guk | *…tzen* **genuen** | мы это делали |
-| zuek | *…tzen* **zenuten** | вы это делали |
-| haiek | *…tzen* **zuten** | они это делали |
+| nik | *egiten* **nuen** | я это делал |
+| zuk | *egiten* **zenuen** | ты это делал |
+| hark | *egiten* **zuen** | он/она это делал(а) |
+| guk | *egiten* **genuen** | мы это делали |
+| zuek | *egiten* **zenuten** | вы это делали |
+| haiek | *egiten* **zuten** | они это делали |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Отец готовил особенный ужин каждое воскресенье.
 

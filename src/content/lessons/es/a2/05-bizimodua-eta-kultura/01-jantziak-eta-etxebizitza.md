@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-bz1-fb1
     type: fill-in-blank
     prompt: 'Necesito una talla mayor = ___ handiagoa behar dut.'
-    answers: [Neurri]
+    answers: [Neurri, Tamaina]
     explanation: '*Neurri* = talla.'
   - id: ex-a2-bz1-fc
     type: flashcards

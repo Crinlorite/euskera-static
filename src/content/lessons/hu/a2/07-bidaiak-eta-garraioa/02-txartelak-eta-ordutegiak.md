@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "Hány órakor indul a következő vonat? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "Az *Atera* (indulni) szokásos jelen időben: zer ordutan **ateratzen** da? Az érkezéshez: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: A busz késik = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = késésben van. Az *ibili* ige a működésre is jó: *ondo dabil* (jól működik).'
 - id: ex-a2-bi2-fc
   type: flashcards

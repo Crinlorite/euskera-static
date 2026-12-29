@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (o *jaitsi*, "baishar") = telecargar. S''utilizen es dues.'
 - id: ex-a2-ge4-fc
   type: flashcards

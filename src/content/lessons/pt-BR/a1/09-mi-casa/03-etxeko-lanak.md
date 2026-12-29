@@ -50,6 +50,8 @@ exercises:
   prompt: Eu limpo o banheiro = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Para uma ação habitual, usamos `-tzen` + verbo auxiliar (presente): "garbitzen dut" = eu limpo.'
 - id: ex-09-03-fc
   type: flashcards

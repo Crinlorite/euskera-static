@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Diák vagyok = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = diák. Ne feledd: baszkul az \"X vagyok\" úgy hangzik, hogy \"Ni X-a naiz\", a főnév + \"-a\" névelővel."
 - id: ex-10-02-fc
   type: flashcards

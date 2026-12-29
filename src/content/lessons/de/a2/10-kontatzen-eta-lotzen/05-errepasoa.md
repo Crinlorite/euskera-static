@@ -55,6 +55,8 @@ exercises:
   prompt: WIEDERHOLUNG · Als ich klein war, ging ich für gewöhnlich an den Strand = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Vergangenheit + *-nean* (temporal) + *ohi* (Gewohnheit): *txikia nintzen**ean**, joan **ohi** nintzen*. Zwei Teile aus der Einheit, zusammengefügt.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Bewegung (*etorri*) + Zweck = *-tzera*: *ospatzera etorri gara*. Die Lektion von gestern, im Dienste der Feier.'
 - id: ex-a2-ko5-fc
   type: flashcards

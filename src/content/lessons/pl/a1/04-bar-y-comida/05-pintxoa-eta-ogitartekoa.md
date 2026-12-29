@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Dla mnie porcja sera = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = porcja; z *bat* traci `-a`. Forma \"gazta errazioa\" (porcja sera) jest poprawna."
 - id: ex-pin-fc
   type: flashcards

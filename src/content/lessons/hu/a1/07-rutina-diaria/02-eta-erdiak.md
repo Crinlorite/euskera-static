@@ -46,6 +46,8 @@ exercises:
   prompt: Hét óra öt perc van = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Az eltelt perceket "eta + szám" formában mondjuk. Öt = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: A "Gutxi" jelentése "híján, mínusz" az időkifejezésekben; a "gutxiago" is elfogadott.
 - id: ex-02-ee-fc
   type: flashcards

@@ -33,12 +33,12 @@ exercises:
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Damaa antreene ñaari yoon ci ayubés = astean bitan ___ naiz."
-  answers: ["entrenatzen"]
+  answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = antreene; ànd na ak NOR: entrenatzen naiz. *Astean bitan* = ñaari yoon ci ayubés."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Xam naa féey bu baax = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
   explanation: "*Igeri egin* = féey; ak *jakin*: igeri dakit (xam naa féey); itam *igerian dakit*. Ni *hitz egiten dakit* — xam-xam ak JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -134,7 +134,7 @@ Are bu ñaareel bu unite: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci
 | Duggal gol | *gola sartu* |
 | Teren bi | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Nola** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
@@ -146,7 +146,7 @@ Are bu ñaareel bu unite: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
 >
-> *— **Zergatik ez zara** herriko igerilekura **apuntatzen**? Goizeko ordutegia oso ona da.*
+> *— **Zergatik ez duzu** herriko igerilekuan **izena ematen**? Goizeko ordutegia oso ona da.*
 >
 > *— Ez dakit ba… **igeri badakit**, baina gaizki.*
 >

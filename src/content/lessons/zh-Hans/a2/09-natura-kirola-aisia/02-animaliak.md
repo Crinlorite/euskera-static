@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin*（或 *kanta egin*）= 唱歌。*Txoriek… dute*：复数作格形式 —— 鸟儿们（主语）进行歌唱（宾语）。'
 - id: ex-a2-na2-fc
   type: flashcards

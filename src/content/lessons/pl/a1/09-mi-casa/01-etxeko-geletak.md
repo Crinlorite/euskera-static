@@ -50,6 +50,8 @@ exercises:
   prompt: '„Sypialnia” po baskijsku = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (sen) + "gela" (pokój).'
 - id: ex-09-01-fc
   type: flashcards

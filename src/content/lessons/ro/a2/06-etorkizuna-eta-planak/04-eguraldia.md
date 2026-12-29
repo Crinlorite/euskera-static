@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'Prognoza folosește *egin* la viitor: euria/elurra **egingo du**. Observă: în bască, vremea „face” ploaie.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

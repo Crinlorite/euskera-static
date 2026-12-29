@@ -37,12 +37,17 @@ exercises:
   prompt: Non mangiare tanto = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 'L''imperativo negativo semplice è *ez* + participio: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Sarebbe meglio camminare di più = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 'Dopo *hobe litzateke* (sarebbe meglio) usiamo il verbo nominalizzato in *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ Unisci varie formule: una raccomandazione + un divieto + una spiegazione.
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## Divieti sui cartelli
 

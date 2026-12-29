@@ -42,6 +42,7 @@ exercises:
   prompt: Last night we were at the cinema = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = we were.'
 - id: ex-a2-ir1-fc
   type: flashcards

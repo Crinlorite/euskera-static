@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"for me\" (recipient). It's the natural phrase to use when ordering at a shared table."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: To ask "and for you?" to your companion = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "for you" (the standard singular form).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "for the main course (for the second course)". *Haragia* — the meat.'
 - id: ex-esk-fc
   type: flashcards

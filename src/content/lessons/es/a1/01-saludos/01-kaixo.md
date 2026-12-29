@@ -18,7 +18,7 @@ exercises:
   - id: ex-01-kaixo-mc2
     type: multiple-choice
     prompt: Es de noche y te encuentras a un amigo. ¿Cómo le saludas?
-    options: [Egun on, Arratsalde on, Gabon, Agur]
+    options: [Egun on, Arratsalde on, Gabon, Bihar arte]
     answer: 2
     explanation: '"Gabon" se usa por la noche, también para "buenas noches" al despedirse.'
   - id: ex-01-kaixo-mc3

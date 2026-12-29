@@ -27,6 +27,7 @@ exercises:
   prompt: غادي للدار = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (للدار). اللاحقة -ra هي الحالة NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'من بعد حرف ساكن، اللاحقة كتزيد -e- فالوسط: "Madril" → "Madrilera". مع سميات البلايص، حتى "Madrila" صحيحة.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: غاديين للجردة = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: شنو معنى "Zertara zoaz tabernara?"

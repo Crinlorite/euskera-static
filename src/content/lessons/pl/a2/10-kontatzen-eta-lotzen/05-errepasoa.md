@@ -55,6 +55,8 @@ exercises:
   prompt: POWTÓRKA · Gdy byłem/am dzieckiem, zwykle chodziłem/am na plażę = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Czas przeszły + *-nean* (zdania czasowe) + *ohi* (nawyk): *txikia nintzen**ean***, *joan **ohi** nintzen*. Dwa elementy z tego rozdziału połączone razem.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Ruch (*etorri*) + cel = *-tzera*: *ospatzera etorri gara*. Wczorajsza lekcja w służbie imprezy.'
 - id: ex-a2-ko5-fc
   type: flashcards

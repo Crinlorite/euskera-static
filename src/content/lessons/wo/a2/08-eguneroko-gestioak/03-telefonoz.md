@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Mën naa bàyyi mesaas? = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = bàyyi mesaas. Ak *dezaket* (mën naa) bu ahalera nga xamoon, jëf bi ci reen la: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Dinaa la woo ci kanam = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. Xoolal bu baax NOR-NORI-NORK: deituko **dizut** (dinaa la woo — yow).'
 - id: ex-a2-ge3-fc
   type: flashcards

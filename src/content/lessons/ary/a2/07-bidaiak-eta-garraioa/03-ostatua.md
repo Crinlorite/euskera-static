@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "درت حجز لجوج ليالي = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = دير حجز. *Bi gautarako* = لجوج ليالي (حالة الغاية: مع *bi*، *gau* كيجي نكرة، *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: فوقاش خاص تخوي البيت؟ = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = البيت. *Utzi behar da* = خاص تخويه — الـcheck-out المعروف.'
 - id: ex-a2-bi3-fc
   type: flashcards

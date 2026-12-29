@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — genitiu interrogatiu: "de qui?". *Noren izenean?* ei era formula estandard.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (net) + *-rako* (entà) → *gauerako* — "entara net".'
 - id: ex-jat1-fc
   type: flashcards

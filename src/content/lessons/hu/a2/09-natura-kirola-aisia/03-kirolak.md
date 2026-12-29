@@ -33,12 +33,12 @@ exercises:
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Hetente kétszer edzek = astean bitan ___ naiz."
-  answers: ["entrenatzen"]
+  answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = edzeni; NOR-ral áll: entrenatzen naiz. *Astean bitan* = hetente kétszer."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Elég jól tudok úszni = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
   explanation: "*Igeri egin* = úszni; a *jakin* igével: igeri dakit (tudok úszni); az *igerian dakit* is jó. Mint a *hitz egiten dakit* — a képességek a JAKIN igével állnak."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -134,7 +134,7 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 | Gólt rúgni | *gola sartu* |
 | A pálya | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Nola** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
@@ -146,7 +146,7 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
 >
-> *— **Zergatik ez zara** herriko igerilekura **apuntatzen**? Goizeko ordutegia oso ona da.*
+> *— **Zergatik ez duzu** herriko igerilekuan **izena ematen**? Goizeko ordutegia oso ona da.*
 >
 > *— Ez dakit ba… **igeri badakit**, baina gaizki.*
 >

@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (فاق) → الصيغة ديال العادة ___ (بالـ-n ديال صيغة العادة).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'الأفعال اللي كتسالي بـ-tu/-du كتبدّل هاد النهاية بـ "-tzen" فصيغة العادة: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (كلا) → الصيغة ديال العادة ___ (بالنهاية ديال صيغة العادة).
   answers:
   - jaten
+  - jaten dut
   explanation: 'الأفعال اللي كتسالي بـ-n كيتبدلو: ja**n** → ja**ten** (ماشي "janten"). القاعدة: -n فالآخر → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

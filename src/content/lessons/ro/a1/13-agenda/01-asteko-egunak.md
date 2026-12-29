@@ -44,6 +44,9 @@ exercises:
   - Astelehenero
   - astelehen guztietan
   - astelehenetan
+  - astelehen guzietan
+  - astelehen oro
+  - astelehen bakoitzean
   explanation: 'Sufixul *-ero* indică "fiecare / în fiecare": *astelehenero* = "în fiecare luni".'
 - id: ex-eg-fc
   type: flashcards

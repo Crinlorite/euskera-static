@@ -97,7 +97,7 @@ Aquesta lliçó et dona les eines per parlar de **festes i costums** i per **com
 | Costum | *ohitura* |
 | Foguera | *sua* |
 | Focs artificials | *su artifizialak* |
-| Revetlla | *berbena* |
+| Revetlla | *dantzaldia* |
 | Processó | *prozesioa* |
 | Concurs | *lehiaketa* |
 | Banderoles | *banderatxoak* |
@@ -125,7 +125,7 @@ La comparació cultural passa per aquestes dues paraules:
 |---|---|
 | Abans | *lehen* |
 | Ara | *orain* |
-| Antigament | *garai batean* / *aspaldian* |
+| Antigament | *garai batean* / *antzina* |
 | Avui dia | *gaur egun* |
 | Abans... ara... | *Lehen... orain...* |
 | Fa anys | *Duela urte batzuk* |

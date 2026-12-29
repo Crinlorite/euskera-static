@@ -45,12 +45,17 @@ exercises:
   prompt: Dinaa duggal mayo bi ci valiis bi = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (duggal) + -ko = sartuko. Safaanam: *atera* (génne) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Am naa yéene ngir seeti ñetti mize = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Seetati bu unite 06: *-tzeko asmoa dut* = am naa yéene ngir. Tukki yi, barab bu yéene rekk la.'
 - id: ex-a2-bi4-fc
   type: flashcards

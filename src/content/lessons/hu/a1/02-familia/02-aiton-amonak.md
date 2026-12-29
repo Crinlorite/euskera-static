@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "A nagyszüleim = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "Az \"Aitona-amonak\" az aitona + amona szavakat egyesíti többes számban — a baszkban gyakori megoldás párok megnevezésére."
 - id: ex-aa-mc1
   type: multiple-choice

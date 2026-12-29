@@ -46,12 +46,16 @@ exercises:
   prompt: Ce vei face în acest weekend? = Zer ___ duzu asteburu honetan?
   answers:
   - egingo
+  - eginen
   explanation: 'ÎNTREBAREA vedetă pentru planuri: *Zer egingo duzu?* — egin + -go + duzu.'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: Am intenția să studiez limba bască = euskara ikasteko ___ dut.
   answers:
   - asmoa
+  - xedea
+  - intentzioa
+  - ideia
   explanation: '*Asmoa* = intenția. Structură: verb + *-t(z)eko* + **asmoa** + ukan.'
 - id: ex-a2-et2-fc
   type: flashcards
@@ -156,7 +160,7 @@ Structura comună: **verb + -t(z)eko + substantiv (asmoa/gogoa)**. Cu ceea ce ș
 >
 > *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.*
 >
-> *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
+> *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
 ## Mini-text: planurile mele
 

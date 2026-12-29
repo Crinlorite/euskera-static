@@ -45,6 +45,11 @@ exercises:
   prompt: 我想预约 = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = 预约。你可能也会听到 *txanda eskatu*（取号）。'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "내 이웃들은 친절하다 = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" 또는 \"jatorrak\"은 복수형으로 \"상냥한/친절한\"을 의미하는 가장 많이 사용되는 두 형용사입니다. \"sinpatikoak\"도 됩니다."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ exercises:
 각 이웃에 대해 항상 이 구성 요소를 따르세요. 이 요소들만 있으면 묘사는 저절로 완성됩니다:
 
 1. **소개** — *Hau nire bizilaguna da. Bera X-koa da.* (출신지)
-2. **나이 / 결혼 여부** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **나이 / 결혼 여부** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **직업** — *Bera Y da.* 또는 *Y-an lan egiten du.*
 4. **성격** — *Oso jatorra da.* 또는 *Lasaia / Berritsua da.*
 5. **개인적인 세부 사항** — 당신이 관찰한 것: 언제 보는지, 무엇을 하는지.

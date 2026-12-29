@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (weil es auf -n endet) = *joango*. Die Partikel lautet *-go* nach einem nasalen Konsonanten.'
 - id: ex-fut-fc
   type: flashcards

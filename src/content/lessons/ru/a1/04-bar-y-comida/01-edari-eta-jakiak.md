@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* происходит от *garagar* ("ячмень") + *ardo*: буквально "ячменное вино".'
 - id: ex-edj-fc
   type: flashcards

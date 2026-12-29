@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = trabayu. Col casu NORA (-ra, direición): *lanera* = "al trabayu".'
 - id: ex-05-ne-fc
   type: flashcards

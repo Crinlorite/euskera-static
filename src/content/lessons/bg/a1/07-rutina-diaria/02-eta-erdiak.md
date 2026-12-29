@@ -46,6 +46,8 @@ exercises:
   prompt: Седем и пет е = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Изминалите минути се казват с "eta + число". Пет = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" означава "без" в изразите за час; приема се и "gutxiago".'
 - id: ex-02-ee-fc
   type: flashcards

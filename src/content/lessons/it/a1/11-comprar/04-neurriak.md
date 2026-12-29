@@ -36,6 +36,7 @@ exercises:
   prompt: '"Mezzo chilo di pomodoro" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "mezzo chilo". *Erdi* (mezzo) va DOPO l''unità, al contrario dell''italiano.'
 - id: ex-neur-fb2
   type: fill-in-blank

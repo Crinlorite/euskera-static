@@ -45,12 +45,17 @@ exercises:
   prompt: I will put the swimsuit in the suitcase = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (to put in) + -ko = sartuko. Its opposite: *atera* (to take out) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: I intend to visit three museums = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Review from unit 06: *-tzeko asmoa dut* = I intend to. Trips are pure intention territory.'
 - id: ex-a2-bi4-fc
   type: flashcards

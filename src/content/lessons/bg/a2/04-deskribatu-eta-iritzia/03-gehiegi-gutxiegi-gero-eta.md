@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 'Наставката -egi към прилагателното + крайно -a: *handi → handiegia* = прекалено голям.'
 - id: ex-a2-de3-fc
   type: flashcards

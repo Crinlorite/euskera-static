@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De petit jogaua ath fotbòl = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Entà ua abitud en passat: vèrb en *-tzen* + auxiliar passat. *Jokatu* = jogar (a un espòrt): *futbolean jokatzen nuen*. Tanben vau *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Compara present vs imperfècte:
 
 | Pronom | Imperfècte | Aranés |
 |---|---|---|
-| ni | *…tzen* **nintzen** | jo anaua |
-| zu | *…tzen* **zinen** | tu anaues |
-| hura | *…tzen* **zen** | anaua |
-| gu | *…tzen* **ginen** | anàuem |
-| zuek | *…tzen* **zineten** | anàuetz |
-| haiek | *…tzen* **ziren** | anauen |
+| ni | *joaten* **nintzen** | jo anaua |
+| zu | *joaten* **zinen** | tu anaues |
+| hura | *joaten* **zen** | anaua |
+| gu | *joaten* **ginen** | anàuem |
+| zuek | *joaten* **zineten** | anàuetz |
+| haiek | *joaten* **ziren** | anauen |
 
 > *Garai hartan Donostian **bizi nintzen**.* — En aquera epòca viuia en Sant Sebastian.
 >
@@ -118,12 +118,12 @@ Compara present vs imperfècte:
 
 | Pronom | Imperfècte | Aranés |
 |---|---|---|
-| nik | *…tzen* **nuen** | jo ac hèia |
-| zuk | *…tzen* **zenuen** | tu ac heues |
-| hark | *…tzen* **zuen** | eth/era ac hèia |
-| guk | *…tzen* **genuen** | ac hèiem |
-| zuek | *…tzen* **zenuten** | ac hèietz |
-| haiek | *…tzen* **zuten** | ac hèien |
+| nik | *egiten* **nuen** | jo ac hèia |
+| zuk | *egiten* **zenuen** | tu ac heues |
+| hark | *egiten* **zuen** | eth/era ac hèia |
+| guk | *egiten* **genuen** | ac hèiem |
+| zuek | *egiten* **zenuten** | ac hèietz |
+| haiek | *egiten* **zuten** | ac hèien |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Eth pair preparaue un sopar especiau cada dimenge.
 

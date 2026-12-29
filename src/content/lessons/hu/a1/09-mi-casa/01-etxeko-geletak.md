@@ -50,6 +50,8 @@ exercises:
   prompt: '"A hálószoba" baszkul = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (alvás) + "gela" (szoba).'
 - id: ex-09-01-fc
   type: flashcards

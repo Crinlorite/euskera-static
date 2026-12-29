@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Nekem egy adag sajtot = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = adag; a *bat* mellett elveszíti az `-a` végződést. A \"gazta errazioa\" (az adag sajt) alak is helyes."
 - id: ex-pin-fc
   type: flashcards

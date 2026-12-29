@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (porque remata en -n) = *joango*. A particla ye *-go* dezaga de consonant nasal.'
 - id: ex-fut-fc
   type: flashcards

@@ -42,6 +42,7 @@ exercises:
   prompt: 昨晚我们在电影院 = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = 我们曾在。'
 - id: ex-a2-ir1-fc
   type: flashcards

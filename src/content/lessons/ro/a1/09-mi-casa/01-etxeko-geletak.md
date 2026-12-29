@@ -50,6 +50,8 @@ exercises:
   prompt: '„Dormitorul” în bască = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (somn) + "gela" (cameră).'
 - id: ex-09-01-fc
   type: flashcards

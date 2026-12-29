@@ -36,6 +36,7 @@ exercises:
   prompt: خاصني تاي كبر = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = التاي.'
 - id: ex-a2-bz1-fc
   type: flashcards

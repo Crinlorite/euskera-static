@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Wie viel macht das zusammen?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* bedeutet „alles“."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Bevor wir losgehen, schauen wir in den Kühlschrank (*hozkailua*) und den Schran
 | **Esnekiak** (Milchprodukte) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (Sonstiges) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Fragen, ob es etwas gibt (mit `-rik`)
+## Fragen, ob es etwas gibt (mit `-(r)ik`)
 
-Um zu fragen, ob ein Geschäft ein Produkt hat, verwende den **Partitiv `-rik`**:
+Um zu fragen, ob ein Geschäft ein Produkt hat, verwende den **Partitiv `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — Hast du Brot?
 - *Sagar**rik** ba al duzue?* — Habt ihr Äpfel?
@@ -106,7 +106,7 @@ Und um zu sagen, dass es etwas NICHT gibt:
 - *Ez dago ogi**rik**.* — Es gibt kein Brot.
 - *Ez daukat sagar**rik**.* — Ich habe keine Äpfel.
 
-> Der Partitiv `-rik` wird bei unbestimmten Dingen in Fragen und in Verneinungen verwendet; bei der Aussage kehrt man zum Artikel zurück (*Esnea behar dugu* — „wir brauchen Milch“). Die Form des Produkts steht ohne Artikel (*ogi**rik***, nicht *ogiarik*).
+> Der Partitiv `-(r)ik` wird bei unbestimmten Dingen in Fragen und in Verneinungen verwendet; bei der Aussage kehrt man zum Artikel zurück (*Esnea behar dugu* — „wir brauchen Milch“). Die Form des Produkts steht ohne Artikel (*ogi**rik***, nicht *ogiarik*).
 
 ## Den Einkauf auf Geschäfte aufteilen
 

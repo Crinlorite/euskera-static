@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "La ce oră pleacă următorul tren? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (a pleca) la prezentul obișnuit: zer ordutan **ateratzen** da? Pentru sosire: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Autobuzul are întârziere = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = are întârziere. Verbul *ibili* se folosește și pentru funcționare: *ondo dabil* (funcționează bine).'
 - id: ex-a2-bi2-fc
   type: flashcards

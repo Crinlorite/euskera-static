@@ -33,12 +33,12 @@ exercises:
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Ich trainiere zweimal pro Woche = astean bitan ___ naiz."
-  answers: ["entrenatzen"]
+  answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = trainieren; es steht mit NOR: entrenatzen naiz. *Astean bitan* = zweimal pro Woche."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Ich kann ziemlich gut schwimmen = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
   explanation: "*Igeri egin* = schwimmen; mit *jakin*: igeri dakit (ich kann schwimmen); auch *igerian dakit*. Wie *hitz egiten dakit* — Fähigkeiten mit JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -134,7 +134,7 @@ Zweite Station dieser Einheit: **der Sport** – zum Mitmachen und zum Zuschauen
 | Ein Tor schießen | *gola sartu* |
 | Das Spielfeld | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Nola** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
@@ -146,7 +146,7 @@ Zweite Station dieser Einheit: **der Sport** – zum Mitmachen und zum Zuschauen
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
 >
-> *— **Zergatik ez zara** herriko igerilekura **apuntatzen**? Goizeko ordutegia oso ona da.*
+> *— **Zergatik ez duzu** herriko igerilekuan **izena ematen**? Goizeko ordutegia oso ona da.*
 >
 > *— Ez dakit ba… **igeri badakit**, baina gaizki.*
 >

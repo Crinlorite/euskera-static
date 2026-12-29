@@ -37,12 +37,16 @@ exercises:
   prompt: '"سآخذ قهوة كورتادو" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "سآخذ". إنها طريقة شائعة جدًا للطلب.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"هل تريد قهوة؟" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "هل تريد". صيغة أساسية للعرض.'
 - id: ex-tab-fc
   type: flashcards

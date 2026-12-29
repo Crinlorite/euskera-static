@@ -37,12 +37,16 @@ exercises:
   prompt: '"Preneré un tallau" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "preneré". Ye una traza mui común de demandar.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Quiers café?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "quiers". Patrón basico d''oferta.'
 - id: ex-tab-fc
   type: flashcards

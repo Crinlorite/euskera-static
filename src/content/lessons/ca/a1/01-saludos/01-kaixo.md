@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" es fa servir a la nit, també per a "bona nit" en acomiadar-se.'
 - id: ex-01-kaixo-mc3

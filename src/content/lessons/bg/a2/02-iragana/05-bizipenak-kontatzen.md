@@ -172,7 +172,7 @@ exercises:
 
 Практическа рецепта за A2:
 
-1. **Времева рамка**: започни с дума за време (*Duela X urte... / X-ean...*).
+1. **Времева рамка**: започни с дума за време (*Duela X urte... / X-(e)an...*).
 2. **Сцена**: опиши в минало несвършено какво е било всичко (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Ключови факти**: свържи в burutua точките на историята (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Свързващи думи**: поръси *lehenengo, gero, ondoren, bitartean, azkenean*, за да тече разказът.

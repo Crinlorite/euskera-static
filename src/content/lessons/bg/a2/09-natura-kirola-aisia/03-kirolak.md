@@ -33,12 +33,12 @@ exercises:
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Тренирам два пъти седмично = astean bitan ___ naiz."
-  answers: ["entrenatzen"]
+  answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = тренирам (се); върви с NOR: entrenatzen naiz. *Astean bitan* = два пъти седмично."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Мога да плувам доста добре = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
   explanation: "*Igeri egin* = плувам; с *jakin*: igeri dakit (мога да плувам); също и *igerian dakit*. Като *hitz egiten dakit* — уменията са с JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
@@ -134,7 +134,7 @@ exercises:
 | Вкарвам гол | *gola sartu* |
 | Игрището | *zelaia* |
 
-> *— Ikusi zenuen atzoko partida? **Zenbana** bukatu zen?*
+> *— Ikusi zenuen atzoko partida? **Nola** bukatu zen?*
 >
 > *— **2 eta 1 irabazi genuen**! Azken minutuan **gola sartu** genuen.*
 >
@@ -146,7 +146,7 @@ exercises:
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
 >
-> *— **Zergatik ez zara** herriko igerilekura **apuntatzen**? Goizeko ordutegia oso ona da.*
+> *— **Zergatik ez duzu** herriko igerilekuan **izena ematen**? Goizeko ordutegia oso ona da.*
 >
 > *— Ez dakit ba… **igeri badakit**, baina gaizki.*
 >

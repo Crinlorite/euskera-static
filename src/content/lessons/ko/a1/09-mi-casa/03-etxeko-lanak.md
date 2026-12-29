@@ -50,6 +50,8 @@ exercises:
   prompt: 나는 화장실을 청소해요 = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: '습관적인 행동에는 `-tzen` + 조동사(현재형)를 사용합니다: "garbitzen dut" = 청소해요.'
 - id: ex-09-03-fc
   type: flashcards

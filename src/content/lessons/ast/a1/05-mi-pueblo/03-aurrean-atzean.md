@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (los llibros tán enriba de la mesa).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" signifiquen, respeutivamente:'

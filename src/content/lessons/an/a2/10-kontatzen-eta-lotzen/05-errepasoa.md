@@ -55,6 +55,8 @@ exercises:
   prompt: REPASO · Cuan yera chicota, gosaba ir a la placha = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Pasau + -nean (denborazkoak) + ohi (habito): txikia nintzen**ean**, joan **ohi** nintzen. Dos piezas d''a unidat, chuntas.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Movimiento (etorri) + finalidat = -tzera: ospatzera etorri gara. A lición d''ahiere, a o servicio d''a fiesta.'
 - id: ex-a2-ko5-fc
   type: flashcards

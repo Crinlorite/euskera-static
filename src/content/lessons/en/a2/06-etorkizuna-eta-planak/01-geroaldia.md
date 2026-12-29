@@ -52,6 +52,7 @@ exercises:
   prompt: Tomorrow I will be at home = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (participle in -n + go). With *egon* the auxiliary is NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

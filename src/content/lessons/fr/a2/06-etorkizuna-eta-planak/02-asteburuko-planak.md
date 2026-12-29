@@ -46,12 +46,16 @@ exercises:
   prompt: Que feras-tu ce week-end ? = Zer ___ duzu asteburu honetan?
   answers:
   - egingo
+  - eginen
   explanation: 'LA question phare pour les projets : *Zer egingo duzu?* — egin + -go + duzu.'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: J'ai l'intention d'étudier le basque = euskara ikasteko ___ dut.
   answers:
   - asmoa
+  - xedea
+  - intentzioa
+  - ideia
   explanation: '*Asmoa* = l''intention. Structure : verbe + *-t(z)eko* + **asmoa** + ukan.'
 - id: ex-a2-et2-fc
   type: flashcards
@@ -156,7 +160,7 @@ La structure commune : **verbe + -t(z)eko + nom (asmoa/gogoa)**. Avec ce que tu 
 >
 > *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.*
 >
-> *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
+> *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
 ## Mini-texte : mes projets
 

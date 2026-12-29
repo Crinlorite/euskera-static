@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: 「*Segi aurrera*」または「*jarraitu aurrera*」— どちらも「まっすぐ進め」として使えます。
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ exercises:
 ## 例文
 
 - **Jo ezkerrera bidegurutzean.** — 交差点を左に曲がってください。
-- **Segi aurrera semaforora arte.** — 信号までまっすぐ進んでください。
+- **Segi aurrera semafororaino.** — 信号までまっすぐ進んでください。
 - **Zeharkatu zebra-bidea.** — 横断歩道を渡ってください。
 - **Igo eskailerak eta sartu eraikinean.** — 階段を上って、建物に入ってください。
 - **Jaitsi aldapa, eta gero jo eskuinera.** — 坂を下って、それから右に曲がってください。
@@ -155,7 +160,7 @@ exercises:
 
 > — *Barkatu, **non dago** udaletxea?* — すみません、市役所はどこですか？
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — 信号までまっすぐ進んでください。そこで右に曲がって、広場を横切ります。市役所は教会の隣にあります。
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — 信号までまっすぐ進んでください。そこで右に曲がって、広場を横切ります。市役所は教会の隣にあります。
 >
 > — *Eta gertu **dago**?* — それで、近いですか？
 >

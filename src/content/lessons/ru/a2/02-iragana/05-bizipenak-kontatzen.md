@@ -172,7 +172,7 @@ exercises:
 
 Практический рецепт для уровня A2:
 
-1. **Временные рамки**: начните с маркера (*Duela X urte... / X-ean...*).
+1. **Временные рамки**: начните с маркера (*Duela X urte... / X-(e)an...*).
 2. **Сцена**: опишите в имперфекте, как всё было (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Ключевые события**: свяжите ключевые моменты истории с помощью *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Связки**: добавьте *lehenengo, gero, ondoren, bitartean, azkenean* для плавности повествования.

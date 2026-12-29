@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"entà jo\" (destinatari). Ei era formula naturau a l'ora de demanar ena taula compartida."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Entà demanar "e entà tu?" ath ton acompanhant = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "entà tu" (cortés/vos-tu).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "de dusau (entath dusau plat)". *Haragia* — era carn.'
 - id: ex-esk-fc
   type: flashcards

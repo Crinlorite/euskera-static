@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: За "няколко неща" се използва *ditut* вместо *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'За "няколко неща" обикновено се използва *ditut*; *dut* също е правилно.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

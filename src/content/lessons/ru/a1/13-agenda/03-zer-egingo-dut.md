@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (потому что оканчивается на -n) = *joango*. После носового согласного используется частица *-go*.'
 - id: ex-fut-fc
   type: flashcards

@@ -37,12 +37,17 @@ exercises:
   prompt: No mengis tant = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 'L''imperatiu negatiu simple és *ez* + participi: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Seria millor caminar més = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 'Després de *hobe litzateke* (seria millor) fem servir el verb nominalitzat en *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ Ajunta diverses fórmules: una recomanació + una prohibició + una explicació.
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## Prohibicions de cartell
 

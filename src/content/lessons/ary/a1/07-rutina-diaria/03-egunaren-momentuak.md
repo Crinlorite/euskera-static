@@ -38,6 +38,8 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
+  - arratsaldez
+  - arratsaldeetan
   explanation: '"Arratsalde" = العشية؛ مع اللاحقة "-(e)an": *arratsaldean* (فالعشية).'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -47,6 +49,7 @@ exercises:
   - Gauean
   - gauez
   - gauaz
+  - gauetan
   explanation: '"Gau" = الليل؛ مع اللاحقة "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

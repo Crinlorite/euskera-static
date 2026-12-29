@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'النشرة كاتستعمل *egin* فالمستقبل: euria/elurra **egingo du**. رد البال: فالباسكية الجو "كايدير" الشتا.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

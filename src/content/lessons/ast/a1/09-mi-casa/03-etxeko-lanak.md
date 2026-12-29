@@ -50,6 +50,8 @@ exercises:
   prompt: Yo llimpio'l bañu = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Pa una aición habitual usamos `-tzen` + verbu auxiliar (presente): «garbitzen dut» = llimpio.'
 - id: ex-09-03-fc
   type: flashcards

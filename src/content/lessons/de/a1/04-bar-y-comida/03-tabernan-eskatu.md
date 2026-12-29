@@ -37,12 +37,16 @@ exercises:
   prompt: '"Ich nehme einen Cortado" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = „ich werde nehmen“. Das ist eine sehr gebräuchliche Art zu bestellen.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Möchtest du Kaffee?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = „du möchtest“. Grundmuster für ein Angebot.'
 - id: ex-tab-fc
   type: flashcards

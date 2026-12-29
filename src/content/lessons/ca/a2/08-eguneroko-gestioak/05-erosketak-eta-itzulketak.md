@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Puc emprovar-me aquests pantalons? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = emprovar-se. Amb l'ahalera: probatu **ditzaket** o, amb l'arrel, **proba ditzaket** (plural: la paraula \"praka\" va en plural, com en català)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Em queda petit; vull canviar-ho = txikia geratzen zait; ___ nahi dut.
+  prompt: Em queda petit; vull canviar-ho = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = canviar. *Geratzen zait* = em queda (NOR-NORI: la peça de roba A MI).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Comprar ja en sabies des de l'A1. Aquesta lliçó és el **nivell 2 de botiga**:
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI pur: la peça de roba (NOR) em queda A MI (NORI). En plural: *geratzen zaizkit* (em queden).
 

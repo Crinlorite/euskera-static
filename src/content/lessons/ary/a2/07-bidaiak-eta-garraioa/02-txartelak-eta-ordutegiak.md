@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "فوقاش كيخرج التران الجاي؟ = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (خرج) فالحاضر ديال العادة: zer ordutan **ateratzen** da? وللوصول: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: الطوبيس معطّل = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = غادي معطّل. الفعل *ibili* كيصلاح حتى للخدمة ديال شي حاجة: *ondo dabil* (خدام مزيان).'
 - id: ex-a2-bi2-fc
   type: flashcards

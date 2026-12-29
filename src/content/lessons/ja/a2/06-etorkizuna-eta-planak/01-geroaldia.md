@@ -52,6 +52,7 @@ exercises:
   prompt: 明日家にいます = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: Egon → ego**ngo** (-n で終わる分詞 + go)。*egon* の場合、助動詞は NOR (絶対格) です：egongo naiz, egongo da…
 - id: ex-a2-et1-fc
   type: flashcards

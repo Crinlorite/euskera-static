@@ -38,6 +38,8 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
+  - arratsaldez
+  - arratsaldeetan
   explanation: '"Arratsalde" = 下午；加上方位格后缀 "-(e)an"：*arratsaldean*（在下午）。'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -47,6 +49,7 @@ exercises:
   - Gauean
   - gauez
   - gauaz
+  - gauetan
   explanation: '"Gau" = 晚上；加上方位格后缀 "-ean"：*gauean*。'
 - id: ex-03-em-mp
   type: match-pairs

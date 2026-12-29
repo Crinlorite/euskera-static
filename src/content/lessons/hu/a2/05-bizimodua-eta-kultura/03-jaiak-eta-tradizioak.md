@@ -97,7 +97,7 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 | Szokás | *ohitura* |
 | Máglya | *sua* |
 | Tűzijáték | *su artifizialak* |
-| Szabadtéri bál | *berbena* |
+| Szabadtéri bál | *dantzaldia* |
 | Körmenet | *prozesioa* |
 | Verseny | *lehiaketa* |
 | Zászlófüzér | *banderatxoak* |
@@ -125,7 +125,7 @@ A kulturális összehasonlítás e két szón keresztül történik:
 |---|---|
 | Régen, korábban | *lehen* |
 | Most | *orain* |
-| Valaha, régen | *garai batean* / *aspaldian* |
+| Valaha, régen | *garai batean* / *antzina* |
 | Manapság | *gaur egun* |
 | Régen... most... | *Lehen... orain...* |
 | Néhány éve | *Duela urte batzuk* |

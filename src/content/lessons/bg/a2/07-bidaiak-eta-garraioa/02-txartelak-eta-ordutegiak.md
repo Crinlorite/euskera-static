@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "В колко часа тръгва следващият влак? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (тръгвам, излизам) в обичайно сегашно време: zer ordutan **ateratzen** da? За пристигането: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Автобусът закъснява = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = закъснява. Глаголът *ibili* служи и за функционирането: *ondo dabil* (работи добре).'
 - id: ex-a2-bi2-fc
   type: flashcards

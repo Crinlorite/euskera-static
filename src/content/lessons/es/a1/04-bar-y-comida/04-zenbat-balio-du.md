@@ -29,8 +29,8 @@ exercises:
   - id: ex-zbd-fb2
     type: fill-in-blank
     prompt: 'Tomaré dos cafés = Bi kafe ___ ___.'
-    answers: [hartuko ditut, edango ditut]
-    explanation: 'Para "varias cosas" se usa *ditut* en lugar de *dut*.'
+    answers: [hartuko ditut, edango ditut, hartuko dut, edango dut]
+    explanation: 'Para "varias cosas" lo más habitual es *ditut*; *dut* también es correcto.'
   - id: ex-zbd-fc
     type: flashcards
     cards:

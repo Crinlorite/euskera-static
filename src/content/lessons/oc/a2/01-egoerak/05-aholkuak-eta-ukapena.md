@@ -37,12 +37,17 @@ exercises:
   prompt: Non manges tant = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 'Er imperatiu negatiu simple ei *ez* + participi: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Serie melhor caminar mès = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 'Darrèr de *hobe litzateke* (serie melhor) emplegam eth vèrb nominalizat en *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ Amassa diuèrses formules: ua recomandacion + ua proïbicion + ua explicacion.
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## Proïbicions de cartèl
 

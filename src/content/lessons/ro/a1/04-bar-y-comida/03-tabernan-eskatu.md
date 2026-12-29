@@ -37,12 +37,16 @@ exercises:
   prompt: '"Voi lua o cafea scurtă cu lapte" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "voi lua". Este un mod foarte comun de a comanda.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Vrei cafea?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "vrei". Model de bază pentru a oferi ceva.'
 - id: ex-tab-fc
   type: flashcards

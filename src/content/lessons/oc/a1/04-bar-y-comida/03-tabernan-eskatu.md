@@ -37,12 +37,16 @@ exercises:
   prompt: '"Prenerè un talhat" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "prenerè". Ei ua manèra fòrça comuna de comandar.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Vòs cafè?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "vòs". Patron basic d''aufèrta.'
 - id: ex-tab-fc
   type: flashcards

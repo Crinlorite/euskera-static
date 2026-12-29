@@ -45,6 +45,11 @@ exercises:
   prompt: I want to make an appointment = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = to make an appointment. You''ll also hear it as *txanda eskatu* (to ask for a turn).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

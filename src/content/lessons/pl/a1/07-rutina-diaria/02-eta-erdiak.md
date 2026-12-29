@@ -46,6 +46,8 @@ exercises:
   prompt: Jest siódma i pięć = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Minuty po pełnej godzinie podaje się za pomocą "eta + liczba". Pięć = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" oznacza "za" w wyrażeniach dotyczących godziny; dopuszczalne jest też "gutxiago".'
 - id: ex-02-ee-fc
   type: flashcards

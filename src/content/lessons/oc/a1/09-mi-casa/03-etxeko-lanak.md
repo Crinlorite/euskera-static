@@ -50,6 +50,8 @@ exercises:
   prompt: Jo netegi eth banh = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Entàs accions abituaues usam `-tzen` + vèrb auxiliar (present): "garbitzen dut" = netegi.'
 - id: ex-09-03-fc
   type: flashcards

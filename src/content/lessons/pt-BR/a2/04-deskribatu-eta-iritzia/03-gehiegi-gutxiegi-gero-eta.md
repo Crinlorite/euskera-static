@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 'Sufixo -egi no adjetivo + -a final: *handi → handiegia* = grande demais.'
 - id: ex-a2-de3-fc
   type: flashcards

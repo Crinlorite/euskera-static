@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon"은 밤에 사용하며, 헤어질 때 "안녕히 주무세요"라는 의미로도 쓰입니다.'
 - id: ex-01-kaixo-mc3

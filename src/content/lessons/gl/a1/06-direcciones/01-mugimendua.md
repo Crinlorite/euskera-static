@@ -33,12 +33,16 @@ exercises:
   prompt: Eu vou = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: A forma sintética de "joan" para "ni" é "noa". Frecuente en preguntas como "Nora noa?" → "A onde vou?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Ti vés = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" é a forma sintética de "etorri" para "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

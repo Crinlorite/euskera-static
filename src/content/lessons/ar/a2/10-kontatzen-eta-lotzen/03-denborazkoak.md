@@ -45,11 +45,16 @@ exercises:
   prompt: عندما تمطر، أقرأ في المنزل = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
+  - duenetan
+  - duenero
+  - duen bakoitzean
+  - duen aldiro
+  - duen guztietan
   explanation: 'المضارع + -nean: egiten du → egiten du**enean** (عندما تمطر). لاحقة *-n* من درس الأمس + *-ean* من درس اليوم: القطع تتناسب معًا.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "بعد العشاء، نخرج للتنزه = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean"]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
   explanation: "partizipioa + *ondoren* = بعد...: afaldu ondoren. (يمكن أيضًا استخدام *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
@@ -138,7 +143,7 @@ exercises:
 
 ## الروتين، الآن مع أدوات الربط
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## حوار
 

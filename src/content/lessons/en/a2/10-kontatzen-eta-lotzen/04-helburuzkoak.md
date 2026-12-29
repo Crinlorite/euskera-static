@@ -45,12 +45,15 @@ exercises:
   prompt: '"I need glasses to read" = betaurrekoak behar ditut ___.'
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Purpose: irakur(ri) + **-tzeko** = to read.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: '"I''m going to buy bread" = ogia ___ noa.'
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (I go, movement) + eros(i) + **-tera** → erostera. To buy.
 - id: ex-a2-ko4-fc
   type: flashcards

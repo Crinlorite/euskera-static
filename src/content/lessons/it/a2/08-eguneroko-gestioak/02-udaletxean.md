@@ -45,6 +45,11 @@ exercises:
   prompt: Voglio chiedere un appuntamento = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = chiedere un appuntamento. Lo sentirai anche come *txanda eskatu* (chiedere il turno).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (ولا *kanta egin*) = غنّى. *Txoriek… dute*: ergativo فالجمع — الطيور كيديرو الغنا.'
 - id: ex-a2-na2-fc
   type: flashcards

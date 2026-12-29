@@ -12,7 +12,7 @@ exercises:
   - id: ex-zs-fb1
     type: fill-in-blank
     prompt: 'Tengo dos hermanos = Bi anaia ___.'
-    answers: [ditut, dauzkat]
+    answers: [ditut, dauzkat, dut, daukat]
     explanation: '"Ditut" = "yo tengo (a varios)" — forma de "ukan" (tener) NOR-NORK.'
   - id: ex-zs-mc1
     type: multiple-choice
@@ -70,7 +70,7 @@ Aquí entra una primera forma del verbo **ukan** (tener), que veremos a fondo en
 ## Frases típicas en presentaciones
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Tengo una familia grande: dos hermanos y una hermana.
-- *Senide bakarra naiz.* — Soy hijo único.
+- *Seme bakarra / alaba bakarra naiz.* — Soy hijo único.
 - *Zure familia handia da?* — ¿Tu familia es grande?
 
 ## Edad

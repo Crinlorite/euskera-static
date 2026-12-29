@@ -36,6 +36,7 @@ exercises:
   prompt: Am nevoie de o mărime mai mare = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = mărime.'
 - id: ex-a2-bz1-fc
   type: flashcards

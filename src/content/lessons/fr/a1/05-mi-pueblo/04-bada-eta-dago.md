@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Oui, il y en a = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = \"bai dago\" fusionnés : réponse affirmative typique à \"ba al dago…?\". \"badaude\" (s'ils sont plusieurs) et \"bada\" conviennent aussi."
 - id: ex-bd-fb2
   type: fill-in-blank

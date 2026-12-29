@@ -33,12 +33,16 @@ exercises:
   prompt: Jo vaig = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: La forma sintètica de "joan" per a "jo" és "noa". Freqüent en preguntes com "Nora noa?" → "A on vaig?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu vens = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" és la forma sintètica d''"etorri" per a "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

@@ -71,7 +71,7 @@ Esta lleición cubre dos preguntes que s'entemecen de cutiu: **d'ónde yes** (or
 
 ## Orixe: Nongoa zara? → ...koa naiz
 
-Pal orixe usa **Nongoa zara?** y respuende col llugar + sufixu **`-(e)ko`** (con artículu: `-koa`):
+Pal orixe usa **Nongoa zara?** y respuende col llugar + sufixu **`-ko`** (con artículu: `-koa`):
 
 | Llugar | Procedencia |
 |---|---|
@@ -82,7 +82,7 @@ Pal orixe usa **Nongoa zara?** y respuende col llugar + sufixu **`-(e)ko`** (con
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Dempués de **-n** o **-l** la *k* del sufixu pasa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Dempués de les demás consonantes sigue siendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Cola práutica sal solu.
+> Dempués de **-n** o **-l** la *k* del sufixu pasa a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Dempués de les demás consonantes sigue siendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Cola práutica sal solu.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 

@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = muncă. Cu cazul NORA (-ra, direcție): *lanera* = "la muncă".'
 - id: ex-05-ne-fc
   type: flashcards

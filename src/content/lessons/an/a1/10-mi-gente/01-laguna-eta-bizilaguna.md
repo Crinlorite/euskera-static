@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "A mía cuadrilla = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "\"Kuadrilla\" ye un ampre d'o castellano \"cuadrilla\", y en Euskal Herria ye central en a vida social."
 - id: ex-10-01-fc
   type: flashcards

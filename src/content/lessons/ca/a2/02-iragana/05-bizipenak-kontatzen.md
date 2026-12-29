@@ -172,7 +172,7 @@ Fixa't en la coreografia:
 
 Una recepta pràctica per a l'A2:
 
-1. **Marc temporal**: comença amb un marcador (*Duela X urte... / X-ean...*).
+1. **Marc temporal**: comença amb un marcador (*Duela X urte... / X-(e)an...*).
 2. **Escena**: descriu en imperfet com era tot (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fets clau**: encadena en *burutua* els punts de la història (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Connectors**: combina-hi *lehenengo, gero, ondoren, bitartean, azkenean* perquè flueixi.

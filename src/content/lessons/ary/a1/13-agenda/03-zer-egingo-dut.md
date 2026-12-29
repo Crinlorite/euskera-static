@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (حيت كايسالي ب -n) = *joango*. الأداة كاتولي *-go* من بعد حرف أنفي.'
 - id: ex-fut-fc
   type: flashcards

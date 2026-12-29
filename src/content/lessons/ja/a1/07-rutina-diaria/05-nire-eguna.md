@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: 「Lan」は「仕事」という意味です。方向を表す格NORA（-ra）を付けると、*lanera* = 「仕事へ」となります。
 - id: ex-05-ne-fc
   type: flashcards

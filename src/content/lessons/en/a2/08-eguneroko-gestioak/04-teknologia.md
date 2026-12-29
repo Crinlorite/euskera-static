@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (or *jaitsi*, "to lower/bring down") = to download. Both are used.'
 - id: ex-a2-ge4-fc
   type: flashcards

@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = работа. С падежа NORA (-ra, посока): *lanera* = "на работа".'
 - id: ex-05-ne-fc
   type: flashcards

@@ -50,6 +50,8 @@ exercises:
   prompt: Io pulisco il bagno = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Per un''azione abituale usiamo `-tzen` + verbo ausiliare (presente): "garbitzen dut" = pulisco.'
 - id: ex-09-03-fc
   type: flashcards

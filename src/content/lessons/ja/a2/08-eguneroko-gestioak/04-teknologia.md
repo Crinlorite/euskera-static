@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu*（または *jaitsi*、「下ろす」）= ダウンロードする。どちらも使われます。'
 - id: ex-a2-ge4-fc
   type: flashcards

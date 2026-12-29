@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "yo tengo (a dellos)" — forma de "ukan" (tener) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ Equí entra una primer forma del verbu **ukan** (tener), que veremos a fondu en 
 ## Frases típiques nes presentaciones
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Tengo una familia grande: dos hermanos y una hermana.
-- *Senide bakarra naiz.* — Soi fíu únicu.
+- *Seme bakarra / alaba bakarra naiz.* — Soi fíu únicu.
 - *Zure familia handia da?* — La to familia ye grande?
 
 ## Edá

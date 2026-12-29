@@ -42,6 +42,7 @@ exercises:
   prompt: Gestern Abend waren wir im Kino = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = wir waren.'
 - id: ex-a2-ir1-fc
   type: flashcards

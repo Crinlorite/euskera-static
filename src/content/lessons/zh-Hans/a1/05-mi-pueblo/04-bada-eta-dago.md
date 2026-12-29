@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "是的，有 = Bai, ___。"
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" 是 \"bai dago\" 的合并形式：是对于 “ba al dago…?” 的典型肯定回答。也可以用 \"badaude\"（如果有多个）和 \"bada\"。"
 - id: ex-bd-fb2
   type: fill-in-blank

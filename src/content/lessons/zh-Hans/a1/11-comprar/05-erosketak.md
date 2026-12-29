@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "“一共多少钱？” = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* 的意思是“全部”。"
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ exercises:
 | **Esnekiak** (奶制品) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (其他) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## 询问是否有某物 (使用 `-rik`)
+## 询问是否有某物 (使用 `-(r)ik`)
 
-要询问商店里是否有某种商品，请使用**部分格 `-rik`**：
+要询问商店里是否有某种商品，请使用**部分格 `-(r)ik`**：
 
 - *Ogi**rik** baduzu?* — 你有面包吗？
 - *Sagar**rik** ba al duzue?* — 你们有苹果吗？
@@ -106,7 +106,7 @@ exercises:
 - *Ez dago ogi**rik**.* — 没有面包。
 - *Ez daukat sagar**rik**.* — 我没有苹果。
 
-> 部分格 `-rik` 用于疑问句和否定句中的不定事物；肯定时则回到冠词（*Esnea behar dugu* — “我们需要牛奶”）。商品的形式不带冠词 (*ogi**rik***，而不是 *ogiarik*)。
+> 部分格 `-(r)ik` 用于疑问句和否定句中的不定事物；肯定时则回到冠词（*Esnea behar dugu* — “我们需要牛奶”）。商品的形式不带冠词 (*ogi**rik***，而不是 *ogiarik*)。
 
 ## 在不同商店间分配购物任务
 

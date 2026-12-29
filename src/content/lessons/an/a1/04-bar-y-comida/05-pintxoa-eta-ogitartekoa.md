@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Pa yo, una ración de queso = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = ración; con *bat* pierde la `-a`. A forma \"gazta errazioa\" (la ración de queso) ye valida."
 - id: ex-pin-fc
   type: flashcards

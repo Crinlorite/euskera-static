@@ -36,6 +36,7 @@ exercises:
   prompt: “半公斤西红柿” = kilo ___ tomate.
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — “半公斤”。*Erdi*（“一半”）放在单位的后面，和中文“半公斤”的语序正好相反。'
 - id: ex-neur-fb2
   type: fill-in-blank

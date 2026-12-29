@@ -37,12 +37,17 @@ exercises:
   prompt: Iss nicht so viel = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 'Der einfache verneinte Imperativ ist *ez* + Partizip: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Es wäre besser, mehr zu Fuß zu gehen = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 'Nach *hobe litzateke* (es wäre besser) verwenden wir das nominalisierte Verb auf *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ Kombiniere mehrere Formeln: eine Empfehlung + ein Verbot + eine Erklärung.
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## Verbote auf Schildern
 

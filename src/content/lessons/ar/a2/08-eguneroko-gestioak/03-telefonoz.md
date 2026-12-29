@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "هل يمكنني ترك رسالة؟ = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = ترك رسالة. مع *dezaket* (يمكنني) من صيغة *ahalera* التي تعرفها بالفعل، يأتي الفعل في صيغة الجذر: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: سأتصل بك لاحقًا = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. انتبه إلى صيغة NOR-NORI-NORK: deituko **dizut** (سأتصل بك — أنت).'
 - id: ex-a2-ge3-fc
   type: flashcards

@@ -37,12 +37,16 @@ exercises:
   prompt: '"غادي ناخد قهوة مهرسة" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "غادي ناخد". طريقة معروفة بزاف باش تطلب.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"واش بغيتي قهوة؟" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "بغيتي". هادي الطريقة الأساسية باش تعرض شي حاجة.'
 - id: ex-tab-fc
   type: flashcards

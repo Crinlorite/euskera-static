@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — chenitivo interrogativo: "de qui?". *Noren izenean?* ye a formula estandar.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (nueit) + *-rako* (pa) → *gauerako* — "pa la nueit".'
 - id: ex-jat1-fc
   type: flashcards

@@ -18,12 +18,12 @@ exercises:
   - id: ex-nz-fb1
     type: fill-in-blank
     prompt: 'Voy a casa = Etxe___ noa.'
-    answers: [ra]
+    answers: [ra, rat]
     explanation: '"Etxe" + ra = "etxera" (a casa). El sufijo -ra es el caso NORA.'
   - id: ex-nz-fb2
     type: fill-in-blank
     prompt: 'Voy a Madrid = Madril___ noa.'
-    answers: [era, a]
+    answers: [era, a, erat]
     explanation: 'Tras consonante, el sufijo intercala -e-: "Madril" → "Madrilera". En nombres de lugar también vale "Madrila".'
   - id: ex-nz-mc2
     type: multiple-choice
@@ -34,7 +34,7 @@ exercises:
   - id: ex-nz-fb3
     type: fill-in-blank
     prompt: 'Vamos al parque = Parke___ goaz.'
-    answers: [ra]
+    answers: [ra, rat]
   - id: ex-nz-mc3
     type: multiple-choice
     prompt: '¿Qué quiere decir "Zertara zoaz tabernara?"'

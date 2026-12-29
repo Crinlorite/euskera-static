@@ -45,12 +45,15 @@ exercises:
   prompt: خاصني نظاظر باش نقرا = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'الهدف: irakur(ri) + **-tzeko** = باش نقرا.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: غادي نشري الخبز = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (غادي، حركة) + eros(i) + **-tera** → erostera. نشري.
 - id: ex-a2-ko4-fc
   type: flashcards

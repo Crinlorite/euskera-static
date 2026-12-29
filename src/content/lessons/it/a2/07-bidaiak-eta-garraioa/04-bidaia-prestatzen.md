@@ -45,12 +45,17 @@ exercises:
   prompt: Metterò il costume da bagno in valigia = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (mettere) + -ko = sartuko. Il suo contrario: *atera* (togliere) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Ho intenzione di visitare tre musei = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Ripasso dell''unità 06: *-tzeko asmoa dut* = ho intenzione di. I viaggi sono puro terreno di intenzioni.'
 - id: ex-a2-bi4-fc
   type: flashcards

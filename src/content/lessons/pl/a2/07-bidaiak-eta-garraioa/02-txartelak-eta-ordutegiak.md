@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "O której godzinie odjeżdża następny pociąg? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (odjeżdżać, wychodzić) w czasie teraźniejszym regularnym: zer ordutan **ateratzen** da? Dla przyjazdu: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Autobus jest opóźniony = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = jest opóźniony (dosł. chodzi z opóźnieniem). Czasownik *ibili* służy również do opisywania działania: *ondo dabil* (działa dobrze).'
 - id: ex-a2-bi2-fc
   type: flashcards

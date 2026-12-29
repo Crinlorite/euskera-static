@@ -71,7 +71,7 @@ Questa lezione tratta due domande che spesso si confondono: **di dove sei** (ori
 
 ## Origine: Nongoa zara? → ...koa naiz
 
-Per l'origine, usa **Nongoa zara?** e rispondi con il luogo + suffisso **`-(e)ko`** (con l'articolo: `-koa`):
+Per l'origine, usa **Nongoa zara?** e rispondi con il luogo + suffisso **`-ko`** (con l'articolo: `-koa`):
 
 | Luogo | Provenienza |
 |---|---|
@@ -82,7 +82,7 @@ Per l'origine, usa **Nongoa zara?** e rispondi con il luogo + suffisso **`-(e)ko
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Dopo **-n** o **-l**, la *k* del suffisso passa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Dopo le altre consonanti resta *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con la pratica, verrà naturale.
+> Dopo **-n** o **-l**, la *k* del suffisso passa a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Dopo le altre consonanti resta *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con la pratica, verrà naturale.
 
 ## Residenza: Non bizi zara? → ...n bizi naiz
 

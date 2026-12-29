@@ -45,11 +45,16 @@ exercises:
   prompt: Cando chove, leo na casa = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
+  - duenetan
+  - duenero
+  - duen bakoitzean
+  - duen aldiro
+  - duen guztietan
   explanation: 'Presente + -nean: egiten du → egiten du**enean** (cando chove). O -n de onte + -ean de hoxe: as pezas encaixan.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Despois de cear, saímos pasear = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean"]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
   explanation: "Participio + *ondoren* = despois de…: afaldu ondoren. (Tamén vale *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
@@ -138,7 +143,7 @@ Móntase sobre o **-n** que aprendiches onte nas zehar-galderak (ves como encaix
 
 ## A rutina, agora con costuras
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## Diálogo
 

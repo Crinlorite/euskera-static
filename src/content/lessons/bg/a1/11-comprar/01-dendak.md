@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Месарницата = ___ (цялата дума, в единствено число с член)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "От *haragi* (месо) + *-tegi* (място; в някои думи, след *n* или *l*, е *-degi*) + *-a* (член)."
 - id: ex-dendak-fc
   type: flashcards

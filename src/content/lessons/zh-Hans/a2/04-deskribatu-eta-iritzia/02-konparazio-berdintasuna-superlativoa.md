@@ -195,7 +195,7 @@ exercises:
 |---|---|
 | 比较级（比 Y 更 X） | *Y baino X-**agoa*** |
 | 等同级（和 Y 一样 X） | *Y bezain X* |
-| 数量等同级（和 Y 一样多的 X） | *Yk adina X* |
+| 数量等同级（和 Y 一样多的 X） | *Y adina X* |
 | 最高级（最 X 的） | *X-**ena*** |
 | 范围内的最高级 | *Z-ko / Z-etan + X-**ena*** |
 

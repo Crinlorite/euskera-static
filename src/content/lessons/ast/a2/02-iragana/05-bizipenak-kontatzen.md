@@ -172,7 +172,7 @@ Fíxate na coreografía:
 
 Una receta práutica p'A2:
 
-1. **Marcu temporal**: empieza con un marcador (*Duela X urte... / X-ean...*).
+1. **Marcu temporal**: empieza con un marcador (*Duela X urte... / X-(e)an...*).
 2. **Escena**: describe n'imperfeutu cómo yera too (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fechos clave**: encadena en burutua los puntos de la historia (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Coneutores**: chíscalo con *lehenengo, gero, ondoren, bitartean, azkenean* pa que fluya.

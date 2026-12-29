@@ -40,6 +40,9 @@ exercises:
   prompt: Zeszliśmy ze szczytu = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (wchodzić) ↔ *jaitsi* (schodzić), górska para: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

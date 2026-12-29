@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Sò estudiant = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = estudiant. Recòrda: en basc \"sò X\" se ditz \"Ni X-a naiz\", damb eth substantiu + article \"-a\"."
 - id: ex-10-02-fc
   type: flashcards

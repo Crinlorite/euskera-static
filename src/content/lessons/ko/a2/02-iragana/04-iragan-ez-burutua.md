@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "어렸을 때 축구를 하곤 했다 = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "과거의 습관을 나타내려면: *-tzen* 형태 동사 + 과거형 조동사를 씁니다. *Jokatu* = (운동을) 하다: *futbolean jokatzen nuen*. *futbolean egiten nuen*도 됩니다."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ exercises:
 
 | 대명사 | 미완료 과거 | 한국어 |
 |---|---|---|
-| ni | *…tzen* **nintzen** | 나는 가곤 했다 |
-| zu | *…tzen* **zinen** | 너는 가곤 했다 |
-| hura | *…tzen* **zen** | 가곤 했다 |
-| gu | *…tzen* **ginen** | 우리는 가곤 했다 |
-| zuek | *…tzen* **zineten** | 너희는 가곤 했다 |
-| haiek | *…tzen* **ziren** | 그들은 가곤 했다 |
+| ni | *joaten* **nintzen** | 나는 가곤 했다 |
+| zu | *joaten* **zinen** | 너는 가곤 했다 |
+| hura | *joaten* **zen** | 가곤 했다 |
+| gu | *joaten* **ginen** | 우리는 가곤 했다 |
+| zuek | *joaten* **zineten** | 너희는 가곤 했다 |
+| haiek | *joaten* **ziren** | 그들은 가곤 했다 |
 
 > *Garai hartan Donostian **bizi nintzen**.* — 그 시절에 저는 산 세바스티안에 살았습니다.
 >
@@ -119,12 +119,12 @@ exercises:
 
 | 대명사 | 미완료 과거 | 한국어 |
 |---|---|---|
-| nik | *…tzen* **nuen** | 나는 그것을 하곤 했다 |
-| zuk | *…tzen* **zenuen** | 너는 그것을 하곤 했다 |
-| hark | *…tzen* **zuen** | 그/그녀는 그것을 하곤 했다 |
-| guk | *…tzen* **genuen** | 우리는 그것을 하곤 했다 |
-| zuek | *…tzen* **zenuten** | 너희는 그것을 하곤 했다 |
-| haiek | *…tzen* **zuten** | 그들은 그것을 하곤 했다 |
+| nik | *egiten* **nuen** | 나는 그것을 하곤 했다 |
+| zuk | *egiten* **zenuen** | 너는 그것을 하곤 했다 |
+| hark | *egiten* **zuen** | 그/그녀는 그것을 하곤 했다 |
+| guk | *egiten* **genuen** | 우리는 그것을 하곤 했다 |
+| zuek | *egiten* **zenuten** | 너희는 그것을 하곤 했다 |
+| haiek | *egiten* **zuten** | 그들은 그것을 하곤 했다 |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — 아버지는 일요일마다 특별한 저녁을 준비하시곤 했습니다.
 

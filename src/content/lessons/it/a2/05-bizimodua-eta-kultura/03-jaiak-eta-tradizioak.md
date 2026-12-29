@@ -97,7 +97,7 @@ Questa lezione ti fornisce gli strumenti per parlare di **feste e usanze** e per
 | Usanza | *ohitura* |
 | Falò | *sua* |
 | Fuochi d'artificio | *su artifizialak* |
-| Festa popolare (verbena) | *berbena* |
+| Festa popolare (verbena) | *dantzaldia* |
 | Processione | *prozesioa* |
 | Gara | *lehiaketa* |
 | Bandierine | *banderatxoak* |
@@ -125,7 +125,7 @@ Il confronto culturale passa attraverso queste due parole:
 |---|---|
 | Prima | *lehen* |
 | Adesso | *orain* |
-| Un tempo | *garai batean* / *aspaldian* |
+| Un tempo | *garai batean* / *antzina* |
 | Oggigiorno | *gaur egun* |
 | Prima... adesso... | *Lehen... orain...* |
 | Anni fa | *Duela urte batzuk* |

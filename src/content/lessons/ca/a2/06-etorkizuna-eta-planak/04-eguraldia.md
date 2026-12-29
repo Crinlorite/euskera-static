@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'La previsió fa servir *egin* en futur: euria/elurra **egingo du**. Fixa-t''hi: el temps "fa" pluja en basc.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

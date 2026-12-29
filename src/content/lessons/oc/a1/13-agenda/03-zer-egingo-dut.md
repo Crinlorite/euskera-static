@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (pr’amor qu’acabe en -n) = *joango*. La particula ei *-go* dempús de consonanta nasau.'
 - id: ex-fut-fc
   type: flashcards

@@ -45,12 +45,15 @@ exercises:
   prompt: 책을 읽으려면 안경이 필요해요 = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: '목적: irakur(ri) + **-tzeko** = 읽기 위해.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: 빵 사러 가요 = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (가다, 이동) + eros(i) + **-tera** → erostera. 사러.
 - id: ex-a2-ko4-fc
   type: flashcards

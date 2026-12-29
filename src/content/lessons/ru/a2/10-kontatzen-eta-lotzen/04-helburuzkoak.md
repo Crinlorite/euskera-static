@@ -45,12 +45,15 @@ exercises:
   prompt: '"Мне нужны очки, чтобы читать" = *betaurrekoak behar ditut* ___.'
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Цель: *irakur(ri)* + **-tzeko** = чтобы читать.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: '"Иду покупать хлеб" = *ogia* ___ *noa*.'
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: '*Noa* (иду, движение) + *eros(i)* + **-tera** → *erostera*. Покупать.'
 - id: ex-a2-ko4-fc
   type: flashcards

@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Kann ich eine Nachricht hinterlassen? = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = eine Nachricht hinterlassen. Mit dem *dezaket* (ich kann) der Ahalera, die du schon kennst, steht das Verb im Stamm: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Ich rufe dich später an = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. Achte auf das NOR-NORI-NORK: deituko **dizut** (ich werde dich anrufen — wörtl. „dir“, da *deitu* im Baskischen mit dem Dativ steht).'
 - id: ex-a2-ge3-fc
   type: flashcards

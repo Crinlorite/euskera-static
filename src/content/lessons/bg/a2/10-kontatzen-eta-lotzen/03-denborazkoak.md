@@ -45,11 +45,16 @@ exercises:
   prompt: Когато вали, чета вкъщи = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
+  - duenetan
+  - duenero
+  - duen bakoitzean
+  - duen aldiro
+  - duen guztietan
   explanation: 'Сегашно + -nean: egiten du → egiten du**enean** (когато вали). Вчерашното -n + днешното -ean: частите се напасват.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "След вечеря излизаме на разходка = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean"]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
   explanation: "Причастие + *ondoren* = след…: afaldu ondoren. (Става и *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
@@ -138,7 +143,7 @@ exercises:
 
 ## Ежедневието, вече свързано
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## Диалог
 

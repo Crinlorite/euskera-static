@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" 또는 "jarraitu aurrera" — 둘 다 "직진하세요"라는 의미로 사용할 수 있습니다.'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ exercises:
 ## 예문
 
 - **Jo ezkerrera bidegurutzean.** — 교차로에서 좌회전하세요.
-- **Segi aurrera semaforora arte.** — 신호등까지 직진하세요.
+- **Segi aurrera semafororaino.** — 신호등까지 직진하세요.
 - **Zeharkatu zebra-bidea.** — 횡단보도를 건너세요.
 - **Igo eskailerak eta sartu eraikinean.** — 계단을 올라가서 건물로 들어가세요.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — 언덕길을 내려가서 오른쪽으로 도세요.
@@ -155,7 +160,7 @@ exercises:
 
 > — *Barkatu, **non dago** udaletxea?* — 실례합니다, 시청이 어디에 있나요?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — 신호등까지 직진하세요. 거기서 우회전해서 광장을 건너세요. 시청은 교회 옆에 있습니다.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — 신호등까지 직진하세요. 거기서 우회전해서 광장을 건너세요. 시청은 교회 옆에 있습니다.
 >
 > — *Eta gertu **dago**?* — 가까운가요?
 >

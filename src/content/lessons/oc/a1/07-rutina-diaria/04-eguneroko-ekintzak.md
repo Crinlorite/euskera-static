@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (despertar-se) → forma abituau ___ (damb era -n der aspècte abituau).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Es vèrbs acabadi en -tu/-du cambien aguesta terminacion per "-tzen" entar aspècte abituau: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (minjar) → forma abituau ___ (damb era terminacion der aspècte abituau).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Es vèrbs acabadi en -n cambien: ja**n** → ja**ten** (non "janten"). Era règla: -n finau → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

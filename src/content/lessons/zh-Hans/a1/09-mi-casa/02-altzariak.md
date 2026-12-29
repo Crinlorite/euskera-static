@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = “我有（多个东西）” — 动词 "ukan" 用于复数宾语。'
 - id: ex-09-02-fc
   type: flashcards

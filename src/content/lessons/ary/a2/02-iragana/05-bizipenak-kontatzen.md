@@ -172,7 +172,7 @@ exercises:
 
 وصفة عملية لمستوى A2:
 
-1. **الإطار الزمني**: بدا بعلامة (*Duela X urte... / X-ean...*).
+1. **الإطار الزمني**: بدا بعلامة (*Duela X urte... / X-(e)an...*).
 2. **المشهد**: وصف بالماضي الناقص كيفاش كان كلشي (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **الأحداث المهمة**: ربط بـburutua النقط ديال الحكاية (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **أدوات الربط**: زيد *lehenengo, gero, ondoren, bitartean, azkenean* باش تمشي الحكاية مزيان.

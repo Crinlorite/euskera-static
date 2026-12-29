@@ -45,6 +45,11 @@ exercises:
   prompt: Időpontot szeretnék kérni = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = időpontot kérni. Úgy is hallani fogod: *txanda eskatu* (sorszámot kérni).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

@@ -41,6 +41,7 @@ exercises:
   prompt: أين محطة القطار؟ = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = محطة/موقف (من الفعل *gelditu*، بمعنى توقف). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

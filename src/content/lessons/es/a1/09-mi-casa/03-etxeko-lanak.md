@@ -33,7 +33,7 @@ exercises:
   - id: ex-09-03-fb1
     type: fill-in-blank
     prompt: 'Yo limpio el baño = Nik komuna ___.'
-    answers: [garbitzen dut]
+    answers: [garbitzen dut, xahutzen dut, garbitu ohi dut]
     explanation: 'Para acción habitual usamos `-tzen` + verbo auxiliar (presente): "garbitzen dut" = limpio.'
   - id: ex-09-03-fc
     type: flashcards

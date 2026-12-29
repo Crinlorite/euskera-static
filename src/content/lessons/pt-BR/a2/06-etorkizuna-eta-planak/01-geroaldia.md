@@ -52,6 +52,7 @@ exercises:
   prompt: Amanhã estarei em casa = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (particípio em -n + go). Com *egon* o auxiliar é NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

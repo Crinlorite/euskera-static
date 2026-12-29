@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'Прогнозата използва *egin* в бъдеще време: euria/elurra **egingo du**. Обърни внимание: на баски времето "прави" дъжд.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

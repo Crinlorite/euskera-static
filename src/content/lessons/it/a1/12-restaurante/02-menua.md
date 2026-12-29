@@ -43,6 +43,7 @@ exercises:
   prompt: 'Ordini "insalata e pesce". Il cameriere conferma: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — pesce. *Bigarrenerako* — "per il secondo (piatto)".'
 - id: ex-menu-fc
   type: flashcards

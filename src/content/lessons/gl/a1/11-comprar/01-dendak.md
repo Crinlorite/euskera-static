@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "A carnizaría = ___ (palabra completa, en singular con artigo)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "De *haragi* (carne) + *-tegi* (lugar; nalgunhas palabras, tras *n* ou *l*, é *-degi*) + *-a* (artigo)."
 - id: ex-dendak-fc
   type: flashcards

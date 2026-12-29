@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* идва от *garagar* ("ечемик") + *ardo*: буквално "ечемично вино".'
 - id: ex-edj-fc
   type: flashcards

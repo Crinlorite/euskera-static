@@ -30,7 +30,7 @@ exercises:
   - id: ex-a2-ge2-fb1
     type: fill-in-blank
     prompt: 'Quiero pedir cita = ___ eskatu nahi dut.'
-    answers: [hitzordua]
+    answers: [hitzordua, hitzordu bat, txanda, zita, zita bat, ordua]
     explanation: '*Hitzordua eskatu* = pedir cita. También lo oirás como *txanda eskatu* (pedir turno).'
   - id: ex-a2-ge2-fb2
     type: fill-in-blank

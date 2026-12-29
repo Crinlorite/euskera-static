@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "精肉店 = ___ (冠詞付きの単数形で単語全体を書いてください)。"
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "*haragi* (肉) + *-tegi* (場所。一部の語では、*n* または *l* の後で *-degi*) + *-a* (冠詞) から成ります。"
 - id: ex-dendak-fc
   type: flashcards

@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (醒来) → 习惯体形式 ___ (使用习惯体词尾)。
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 以 -tu/-du 结尾的动词，在习惯体中把这个词尾换成 “-tzen”：esna**tu** → esna**tzen**。
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (吃) → 习惯体形式 ___ (使用习惯体词尾)。
   answers:
   - jaten
+  - jaten dut
   explanation: 以 -n 结尾的动词会变化：ja**n** → ja**ten** (不是 “janten”)。规则是：词尾的 -n → “-ten”。
 - id: ex-04-ee-mp
   type: match-pairs

@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (u *jaitsi*, "baixar") = descargar. As dos se fan servir.'
 - id: ex-a2-ge4-fc
   type: flashcards

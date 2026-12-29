@@ -42,6 +42,7 @@ exercises:
   prompt: Снощи бяхме на кино = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = бяхме (някъде).'
 - id: ex-a2-ir1-fc
   type: flashcards

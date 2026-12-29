@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (porque remata en -n) = *joango*. La partícula ye *-go* tres consonante nasal.'
 - id: ex-fut-fc
   type: flashcards

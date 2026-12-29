@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Mën naa natt pàntaloŋ yii? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = natt. Ak ahalera: probatu **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Tuuti na ma; bëgg naa ko soppi = txikia geratzen zait; ___ nahi dut.
+  prompt: Tuuti na ma; bëgg naa ko soppi = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = soppi. *Geratzen zait* = jekk na ma (NOR-NORI: yére bi CI MAN).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex 
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI bu dëgg: yére bi (NOR) jekk na CI MAN (NORI). Ci plireer (pluriel): *geratzen zaizkit* (jekk nañu ma).
 

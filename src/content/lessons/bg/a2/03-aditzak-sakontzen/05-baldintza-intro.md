@@ -35,6 +35,7 @@ exercises:
   prompt: Ако утре вали, няма да отида = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Реално условие: *ba-* + спомагателен глагол в сегашно време (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

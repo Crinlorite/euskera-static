@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"كم الحساب الإجمالي؟\" = Zenbat da ___؟"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* تعني \"الكل\" أو \"الإجمالي\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ exercises:
 | **Esnekiak** (ألبان) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (أخرى) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## السؤال عما إذا كان هناك شيء ما (باستخدام `-rik`)
+## السؤال عما إذا كان هناك شيء ما (باستخدام `-(r)ik`)
 
-للسؤال عما إذا كان متجر ما يبيع منتجًا معينًا، استخدم **لاحقة التجزئة `-rik`**:
+للسؤال عما إذا كان متجر ما يبيع منتجًا معينًا، استخدم **لاحقة التجزئة `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — هل لديك خبز؟
 - *Sagar**rik** ba al duzue?* — هل لديكم تفاح؟
@@ -106,7 +106,7 @@ exercises:
 - *Ez dago ogi**rik**.* — لا يوجد خبز.
 - *Ez daukat sagar**rik**.* — ليس لدي تفاح.
 
-> تُستخدم لاحقة التجزئة `-rik` مع الأشياء غير المحددة في الأسئلة وفي النفي؛ وعند الإثبات نعود إلى أداة التعريف (*Esnea behar dugu* — "نحتاج الحليب"). يأتي شكل المنتج بدون أداة التعريف (*ogi**rik***، وليس *ogiarik*).
+> تُستخدم لاحقة التجزئة `-(r)ik` مع الأشياء غير المحددة في الأسئلة وفي النفي؛ وعند الإثبات نعود إلى أداة التعريف (*Esnea behar dugu* — "نحتاج الحليب"). يأتي شكل المنتج بدون أداة التعريف (*ogi**rik***، وليس *ogiarik*).
 
 ## توزيع المشتريات على المتاجر
 

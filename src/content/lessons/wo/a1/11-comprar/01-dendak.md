@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Bitiku yàpp = ___ (baat bu mat, ci siŋgileer ak artikul)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "Jóge *haragi* (yàpp) + *-tegi* (barab; ci yenn baat, gannaaw *n* walla *l*, *-degi* la) + *-a* (artikul)."
 - id: ex-dendak-fc
   type: flashcards

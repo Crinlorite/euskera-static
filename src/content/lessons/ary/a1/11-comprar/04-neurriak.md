@@ -36,6 +36,7 @@ exercises:
   prompt: '"نص كيلو ديال الطماطم" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "نص كيلو". *Erdi* (نص) كاتجي من مور الوحدة، بالمقلوب على الدارجة.'
 - id: ex-neur-fb2
   type: fill-in-blank

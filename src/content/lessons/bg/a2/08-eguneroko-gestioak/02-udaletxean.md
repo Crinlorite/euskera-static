@@ -45,6 +45,11 @@ exercises:
   prompt: Искам да си запиша час = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = записвам си час. Ще го чуеш и като *txanda eskatu* (вземам номер/ред).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

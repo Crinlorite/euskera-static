@@ -24,12 +24,12 @@ exercises:
   - id: ex-iza-fb1
     type: fill-in-blank
     prompt: 'Maialen oso ___ da. (Maialen es muy simpática)'
-    answers: [atsegina, jatorra, sinpatikoa]
+    answers: [atsegina, jatorra, sinpatikoa, maitagarria, begikoa]
     explanation: '*atsegina* o *jatorra* sirven para "simpática" / "maja".'
   - id: ex-iza-fb2
     type: fill-in-blank
     prompt: 'Hura isila da, baina ni ___ naiz. (Él es callado, pero yo soy hablador/parlanchín)'
-    answers: [berritsua, hiztuna, hitzontzia, berriketaria]
+    answers: [berritsua, hiztuna, hitzontzia, berriketaria, eleketaria, berriketazalea, berbontzia, kalakaria]
     explanation: '*berritsua* = hablador, parlanchín — el opuesto de *isila*.'
   - id: ex-iza-fc
     type: flashcards

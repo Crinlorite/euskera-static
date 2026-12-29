@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "prochain/prochaine" (littéralement : "qui vient"). *Datorren astean* est la forme standard.'
 - id: ex-noiz-fb2
   type: fill-in-blank

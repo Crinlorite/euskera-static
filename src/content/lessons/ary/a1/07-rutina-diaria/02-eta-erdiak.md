@@ -46,6 +46,8 @@ exercises:
   prompt: الساعة السبعة و خمسة = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: الدقايق اللي دازو كيتقالو بـ "eta + رقم". خمسة = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" معناها "قل" فالتعابير ديال الساعة؛ و"gutxiago" حتى هي مقبولة.'
 - id: ex-02-ee-fc
   type: flashcards

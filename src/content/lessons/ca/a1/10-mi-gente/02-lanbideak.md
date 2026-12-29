@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Soc estudiant = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = estudiant. Recorda: en basc \"soc X\" es diu \"Ni X-a naiz\", amb el substantiu + article \"-a\"."
 - id: ex-10-02-fc
   type: flashcards

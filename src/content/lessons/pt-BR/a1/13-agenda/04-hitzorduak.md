@@ -38,6 +38,8 @@ exercises:
   answers:
   - Zer
   - zer
+  - Zein
+  - Ze
   explanation: '*Zer ordutan?* — "a que horas?" (literalmente: "em que hora?").'
 - id: ex-hit-fb2
   type: fill-in-blank
@@ -45,6 +47,9 @@ exercises:
   answers:
   - aldera
   - inguruan
+  - aldean
+  - irian
+  - ingurura
   explanation: '*Aldera* — "por volta de", "lá pelas". *Bederatziak aldera* — "por volta das nove".'
 - id: ex-hit-fc
   type: flashcards

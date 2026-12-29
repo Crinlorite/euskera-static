@@ -36,6 +36,7 @@ exercises:
   prompt: '"Ein halbes Kilo Tomaten" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "ein halbes Kilo". *Erdi* (halb) steht HINTER der Einheit, anders als im Deutschen.'
 - id: ex-neur-fb2
   type: fill-in-blank

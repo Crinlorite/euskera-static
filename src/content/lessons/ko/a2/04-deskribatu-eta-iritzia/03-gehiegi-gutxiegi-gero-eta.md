@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: '형용사에 접미사 -egi + 마지막 -a: *handi → handiegia* = 너무 큰.'
 - id: ex-a2-de3-fc
   type: flashcards

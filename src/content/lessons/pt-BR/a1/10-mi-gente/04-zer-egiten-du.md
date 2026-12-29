@@ -43,6 +43,8 @@ exercises:
   prompt: Tem 40 anos = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = tem (3ª pessoa, objeto plural — os anos se contam no plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Combinar profissão com localização é o que dá consistência à apresentaç�
 
 ## Uma rotina simples
 
-Para descrever o que alguém faz habitualmente, revise o padrão **`-tzen` + du** que você já viu para as tarefas domésticas:
+Para descrever o que alguém faz habitualmente, revise o padrão **`-ten` / `-tzen` + du** que você já viu para as tarefas domésticas:
 
 - *Goizean **lana hasten du** zortzietan.* — Começa o trabalho às oito.
 - *Eguerdian **etxean bazkaltzen du**.* — Ao meio-dia almoça em casa.

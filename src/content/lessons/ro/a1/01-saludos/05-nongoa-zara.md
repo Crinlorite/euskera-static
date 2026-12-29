@@ -71,7 +71,7 @@ Această lecție acoperă două întrebări care se confundă adesea: **de unde 
 
 ## Origine: Nongoa zara? → ...koa naiz
 
-Pentru origine folosește **Nongoa zara?** și răspunde cu locul + sufixul **`-(e)ko`** (cu articol: `-koa`):
+Pentru origine folosește **Nongoa zara?** și răspunde cu locul + sufixul **`-ko`** (cu articol: `-koa`):
 
 | Loc | Proveniență |
 |---|---|
@@ -82,7 +82,7 @@ Pentru origine folosește **Nongoa zara?** și răspunde cu locul + sufixul **`-
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> După **-n** sau **-l**, *k*-ul sufixului trece la *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. După celelalte consoane rămâne *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Prin exercițiu, va veni de la sine.
+> După **-n** sau **-l**, *k*-ul sufixului trece la *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. După celelalte consoane rămâne *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Prin exercițiu, va veni de la sine.
 
 ## Reședință: Non bizi zara? → ...n bizi naiz
 

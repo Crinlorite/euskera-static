@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (walla *jaitsi*, «wàcc») = wàcce. Ñaar yépp lañuy jëfandikoo.'
 - id: ex-a2-ge4-fc
   type: flashcards

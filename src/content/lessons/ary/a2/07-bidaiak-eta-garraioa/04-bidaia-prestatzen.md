@@ -45,12 +45,17 @@ exercises:
   prompt: غادي ندخل المايو فالفاليزا = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (دخّل) + -ko = sartuko. العكس ديالو: *atera* (خرّج) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: عندي النية نزور تلاتة د المتاحف = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'مراجعة ديال الوحدة 06: *-tzeko asmoa dut* = عندي النية. السفر كلو نوايا.'
 - id: ex-a2-bi4-fc
   type: flashcards

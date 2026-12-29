@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "لقد قمت بحجز لليلتين = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = يقوم بحجز. *Bi gautarako* = لليلتين (لاحقة الغاية: مع *bi*، يأتي *gau* نكرة، *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: في أي ساعة يجب مغادرة الغرفة؟ = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = الغرفة. *Utzi behar da* = يجب مغادرتها — أي تسجيل الخروج المعتاد.'
 - id: ex-a2-bi3-fc
   type: flashcards

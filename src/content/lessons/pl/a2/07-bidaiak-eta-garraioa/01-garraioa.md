@@ -41,6 +41,7 @@ exercises:
   prompt: Gdzie jest dworzec kolejowy? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = dworzec/przystanek (od *gelditu*, zatrzymywać się). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

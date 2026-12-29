@@ -46,6 +46,8 @@ exercises:
   prompt: Són les set i cinc = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Els minuts que passen de l'hora es diuen amb "eta + número". Cinc = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" significa "menys" en expressions d''hora; també s''admet "gutxiago".'
 - id: ex-02-ee-fc
   type: flashcards

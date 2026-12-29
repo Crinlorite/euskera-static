@@ -24,12 +24,12 @@ exercises:
   - id: ex-a2-ge1-fb1
     type: fill-in-blank
     prompt: 'Quiero abrir una cuenta = kontu bat ___ nahi dut.'
-    answers: [ireki, zabaldu]
+    answers: [ireki, zabaldu, sortu]
     explanation: '*Kontua ireki* (o *zabaldu*) = abrir una cuenta. Ambos verbos valen.'
   - id: ex-a2-ge1-fb2
     type: fill-in-blank
     prompt: 'Quiero enviar este paquete a Alemania = pakete hau Alemaniara ___ nahi dut.'
-    answers: [bidali]
+    answers: [bidali, igorri, helarazi]
     explanation: '*Bidali* = enviar. En correos: paketea bidali, gutuna bidali.'
   - id: ex-a2-ge1-fc
     type: flashcards

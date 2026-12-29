@@ -45,12 +45,17 @@ exercises:
   prompt: Je mettrai le maillot de bain dans la valise = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (mettre dedans) + -ko = sartuko. Son contraire : *atera* (sortir) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: J'ai l'intention de visiter trois musées = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Révision de l''unité 06 : *-tzeko asmoa dut* = j''ai l''intention de. Les voyages sont le domaine par excellence des intentions.'
 - id: ex-a2-bi4-fc
   type: flashcards

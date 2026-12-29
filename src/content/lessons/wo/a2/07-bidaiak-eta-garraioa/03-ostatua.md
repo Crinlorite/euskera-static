@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Def naa résërwe ngir ñaari guddi = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = def résërwe. *Bi gautarako* = ngir ñaari guddi (kas bu ngir: ak *bi*, *gau* amul artikul, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Ca ban waxtu war nañu bàyyi néeg bi? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = néeg bi. *Utzi behar da* = war nañu ko bàyyi — génn ci otel bi, ni ñu ko faral a def.'
 - id: ex-a2-bi3-fc
   type: flashcards

@@ -38,6 +38,8 @@ exercises:
   - atsegina
   - jatorra
   - sinpatikoa
+  - maitagarria
+  - begikoa
   explanation: '*atsegina* 或 *jatorra* 都可以用来表示“友好的”/“亲切的”。'
 - id: ex-iza-fb2
   type: fill-in-blank
@@ -47,6 +49,10 @@ exercises:
   - hiztuna
   - hitzontzia
   - berriketaria
+  - eleketaria
+  - berriketazalea
+  - berbontzia
+  - kalakaria
   explanation: '*berritsua* = 话多的，健谈的 — 是 *isila* 的反义词。'
 - id: ex-iza-fc
   type: flashcards

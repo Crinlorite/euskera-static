@@ -35,11 +35,15 @@ exercises:
   prompt: Am cumpărat două bilete la concert = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = biletul (și "intrarea" fizică într-un loc). Kontzertu**rako** = pentru concert (destinativ).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "La ce oră începe reprezentația? = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (a începe) la prezentul obișnuit: hasten da. *Emanaldia* = reprezentația/spectacolul."
 - id: ex-a2-na5-fc
   type: flashcards

@@ -35,11 +35,15 @@ exercises:
   prompt: J'ai acheté deux billets pour le concert = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = le billet / l''entrée (aussi "l''entrée" physique d''un lieu). Kontzertu**rako** = pour le concert (destinatif).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "À quelle heure commence la séance ? = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (commencer) au présent d'habitude : hasten da. *Emanaldia* = la séance / la représentation."
 - id: ex-a2-na5-fc
   type: flashcards

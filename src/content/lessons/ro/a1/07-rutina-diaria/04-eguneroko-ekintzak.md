@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (a se trezi) → forma habituală ___ (cu terminația -n a aspectului habitual).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Verbele terminate în -tu/-du înlocuiesc această terminație cu „-tzen” pentru aspectul habitual: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (a mânca) → forma habituală ___ (cu terminația aspectului habitual).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Verbele terminate în -n se schimbă: ja**n** → ja**ten** (nu „janten”). Regula: -n final → „-ten”.'
 - id: ex-04-ee-mp
   type: match-pairs

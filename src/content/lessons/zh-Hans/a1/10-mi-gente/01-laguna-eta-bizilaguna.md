@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "我的朋友帮 = *nire* ___。"
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "*Kuadrilla* 是从西班牙语 *cuadrilla* 借来的词，在巴斯克地区是社交生活的核心。"
 - id: ex-10-01-fc
   type: flashcards

@@ -52,6 +52,7 @@ exercises:
   prompt: Morgen werde ich zu Hause sein = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (Partizip auf -n + go). Mit *egon* ist das Hilfsverb NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

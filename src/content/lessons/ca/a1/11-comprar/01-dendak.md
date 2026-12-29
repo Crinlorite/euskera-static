@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "La carnisseria = ___ (paraula completa, en singular amb l'article)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "D'*haragi* (carn) + *-tegi* (lloc; en algunes paraules, rere *n* o *l*, és *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
   type: flashcards

@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (لأنه ينتهي بحرف **n**) = *joango*. تُستخدم اللاحقة *-go* مع الأفعال المنتهية بحرف **n**.'
 - id: ex-fut-fc
   type: flashcards

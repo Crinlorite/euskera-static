@@ -30,12 +30,12 @@ exercises:
   - id: ex-a2-ko3-fb1
     type: fill-in-blank
     prompt: 'Cuando llueve, leo en casa = euria egiten ___, etxean irakurtzen dut.'
-    answers: [duenean]
+    answers: [duenean, duenetan, duenero, duen bakoitzean, duen aldiro, duen guztietan]
     explanation: 'Presente + -nean: egiten du → egiten du**enean** (cuando llueve). El -n de ayer + -ean de hoy: las piezas encajan.'
   - id: ex-a2-ko3-fb2
     type: fill-in-blank
     prompt: 'Después de cenar, salimos a pasear = afaldu ___, paseatzera ateratzen gara.'
-    answers: [ondoren, eta gero, ostean]
+    answers: [ondoren, eta gero, ostean, ondoan, ondotik]
     explanation: 'Participio + *ondoren* = después de…: afaldu ondoren. (También vale *afaldu eta gero*.)'
   - id: ex-a2-ko3-fc
     type: flashcards
@@ -106,7 +106,7 @@ Se monta sobre el **-n** que aprendiste ayer en las zehar-galderak (¿ves cómo 
 
 ## La rutina, ahora con costuras
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## Diálogo
 

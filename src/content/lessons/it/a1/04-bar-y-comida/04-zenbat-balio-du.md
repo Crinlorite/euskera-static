@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Per "più cose" si usa *ditut* invece di *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Per "più cose" la forma più comune è *ditut*; anche *dut* è corretto.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

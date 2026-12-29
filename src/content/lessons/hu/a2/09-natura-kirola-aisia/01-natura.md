@@ -40,6 +40,9 @@ exercises:
   prompt: Lejöttünk a csúcsról = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (felmenni) ↔ *jaitsi* (lemenni), a hegy párosa: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Fixi una reserva pa dos nueches = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = facer una reserva. *Bi gautarako* = pa dos nueches (destinativu: con *bi*, *gau* va n'indefiníu, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: ¿A qué hora hai que dexar l'habitación? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = l''habitación. *Utzi behar da* = hai que dexala — el check-out de tola vida.'
 - id: ex-a2-bi3-fc
   type: flashcards

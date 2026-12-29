@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 'Suffixe -egi sur l''adjectif + -a final : *handi → handiegia* = trop grand.'
 - id: ex-a2-de3-fc
   type: flashcards

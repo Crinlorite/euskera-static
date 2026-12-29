@@ -43,6 +43,8 @@ exercises:
   prompt: Ma 40 lat = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: „Ditu” = ma (3. osoba, dopełnienie w liczbie mnogiej — lata liczy się w liczbie mnogiej).
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Połączenie zawodu z miejscem to właśnie to, co nadaje spójności przedstawi
 
 ## Prosta rutyna
 
-Aby opisać, co ktoś zwykle robi, powtórz wzorzec **`-tzen` + du**, który widziałeś już przy obowiązkach domowych:
+Aby opisać, co ktoś zwykle robi, powtórz wzorzec **`-ten` / `-tzen` + du**, który widziałeś już przy obowiązkach domowych:
 
 - *Goizean **lana hasten du** zortzietan.* — Zaczyna pracę o ósmej.
 - *Eguerdian **etxean bazkaltzen du**.* — W południe je obiad w domu.

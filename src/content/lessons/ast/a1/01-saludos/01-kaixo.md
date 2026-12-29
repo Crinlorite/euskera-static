@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" úsase pela nueche, tamién pa "bones nueches" al despidise.'
 - id: ex-01-kaixo-mc3

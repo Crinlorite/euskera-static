@@ -33,7 +33,7 @@ exercises:
   - id: ex-10-02-fb1
     type: fill-in-blank
     prompt: 'Soy estudiante = Ni ___ naiz.'
-    answers: [ikaslea, ikasle]
+    answers: [ikaslea, ikasle, estudiantea, estudiante]
     explanation: '"Ikaslea" = estudiante. Recuerda: en euskera "soy X" se dice "Ni X-a naiz", con el sustantivo + artículo "-a".'
   - id: ex-10-02-fc
     type: flashcards

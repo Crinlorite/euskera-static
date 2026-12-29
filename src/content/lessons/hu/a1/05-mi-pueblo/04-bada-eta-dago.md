@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Igen, van = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = \"bai dago\" egybeolvadva: a \"ba al dago…?\" kérdésre adott tipikus igenlő válasz. Jó a \"badaude\" is (ha több van) és a \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank

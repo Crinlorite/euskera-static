@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
   prompt: "I can do this = Hau egin ___ ."
-  answers: ["dezaket", "ahal dut"]
+  answers: ["dezaket", "ahal dut", ahal dezaket]
   explanation: "*Dezaket* = \"I can (do) it (NOR-NORK ahalera)\". *ahal dut* also works: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards

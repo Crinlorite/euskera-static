@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* pochodzi od *garagar* ("jęczmień") + *ardo*: dosłownie "wino z jęczmienia".'
 - id: ex-edj-fc
   type: flashcards

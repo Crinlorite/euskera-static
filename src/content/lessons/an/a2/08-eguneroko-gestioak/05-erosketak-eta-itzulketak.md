@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Me puedo prebar istos pantalons? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = prebar(se). Con ahalera: probatu **ditzaket** u, con a radiz, **proba ditzaket** (plural: as prendas \"praka\" van en plural, como en aragonés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Me queda chicot; quiero cambear-lo = txikia geratzen zait; ___ nahi dut.
+  prompt: Me queda chicot; quiero cambear-lo = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = cambear. *Geratzen zait* = me queda (NOR-NORI: a prenda A YO).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI puro: a prenda (NOR) me queda A YO (NORI). En plural: *geratzen zaizkit* (me quedan).
 

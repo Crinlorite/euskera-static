@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "I am a student = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = student. Remember: in Basque, \"I am X\" is said \"Ni X-a naiz\", with the noun + article \"-a\"."
 - id: ex-10-02-fc
   type: flashcards

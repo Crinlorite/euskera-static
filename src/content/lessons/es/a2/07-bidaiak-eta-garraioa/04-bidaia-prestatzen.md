@@ -34,12 +34,12 @@ exercises:
   - id: ex-a2-bi4-fb1
     type: fill-in-blank
     prompt: 'Meteré el bañador en la maleta = bainujantzia maletan ___ dut.'
-    answers: [sartuko]
+    answers: [sartuko, ipiniko, jarriko]
     explanation: '*Sartu* (meter) + -ko = sartuko. Su contrario: *atera* (sacar) → aterako.'
   - id: ex-a2-bi4-fb2
     type: fill-in-blank
     prompt: 'Tengo intención de visitar tres museos = hiru museo bisitatzeko ___ dut.'
-    answers: [asmoa]
+    answers: [asmoa, intentzioa, xedea, ideia]
     explanation: 'Repaso de la unidad 06: *-tzeko asmoa dut* = tengo intención de. Los viajes son puro terreno de intenciones.'
   - id: ex-a2-bi4-fc
     type: flashcards

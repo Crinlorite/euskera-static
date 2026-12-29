@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "O açougue = ___ (palavra completa, no singular com artigo)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "De *haragi* (carne) + *-tegi* (lugar; em algumas palavras, após *n* ou *l*, é *-degi*) + *-a* (artigo)."
 - id: ex-dendak-fc
   type: flashcards

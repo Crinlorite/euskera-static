@@ -43,6 +43,7 @@ exercises:
   prompt: 'تطلب "سلطة وسمك". يؤكد النادل: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — سمك. *Bigarrenerako* — "للطبق الثاني".'
 - id: ex-menu-fc
   type: flashcards

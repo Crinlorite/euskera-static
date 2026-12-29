@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = „ich habe (mehrere Dinge)“ — Verb "ukan" mit Pluralobjekt.'
 - id: ex-09-02-fc
   type: flashcards

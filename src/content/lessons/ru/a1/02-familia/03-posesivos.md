@@ -31,6 +31,9 @@ exercises:
   answers:
   - nire
   - Nire
+  - ene
+  - neure
+  - gure
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Как сказать "наш дом" на баскском?

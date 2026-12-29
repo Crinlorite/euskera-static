@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (或 *zabaldu*) = 开户。两个动词都可以。'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: 我想把这个包裹寄到德国 = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = 寄送。在邮局：paketea bidali, gutuna bidali。'
 - id: ex-a2-ge1-fc
   type: flashcards

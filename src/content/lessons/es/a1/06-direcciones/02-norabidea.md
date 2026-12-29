@@ -34,7 +34,7 @@ exercises:
   - id: ex-no-fb1
     type: fill-in-blank
     prompt: 'Sigue recto = ___ aurrera.'
-    answers: [Segi, segi, Jarraitu, jarraitu, jo]
+    answers: [Segi, segi, Jarraitu, jarraitu, jo, Segitu, Jarrai, Egin, Zoaz, Joan]
     explanation: '"Segi aurrera" o "jarraitu aurrera" — ambos válidos para "sigue recto".'
   - id: ex-no-mc3
     type: multiple-choice
@@ -118,7 +118,7 @@ En euskera, el imperativo afirmativo de los verbos de movimiento es muy directo:
 ## Frases tipo
 
 - **Jo ezkerrera bidegurutzean.** — Gira a la izquierda en el cruce.
-- **Segi aurrera semaforora arte.** — Sigue recto hasta el semáforo.
+- **Segi aurrera semafororaino.** — Sigue recto hasta el semáforo.
 - **Zeharkatu zebra-bidea.** — Cruza el paso de cebra.
 - **Igo eskailerak eta sartu eraikinean.** — Sube las escaleras y entra en el edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baja la cuesta, y luego gira a la derecha.
@@ -128,7 +128,7 @@ En euskera, el imperativo afirmativo de los verbos de movimiento es muy directo:
 
 > — *Barkatu, **non dago** udaletxea?* — Perdona, ¿dónde está el ayuntamiento?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto hasta el semáforo. Allí gira a la derecha y cruza la plaza. El ayuntamiento está al lado de la iglesia.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto hasta el semáforo. Allí gira a la derecha y cruza la plaza. El ayuntamiento está al lado de la iglesia.
 >
 > — *Eta gertu **dago**?* — ¿Y está cerca?
 >

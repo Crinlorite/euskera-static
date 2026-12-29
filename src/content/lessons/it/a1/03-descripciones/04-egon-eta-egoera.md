@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Per uno stato passeggero (\"oggi sono stanca\") si usa *egon* + *nekatuta* (≠ *nekatua*). Con *izan* si direbbe *nekatua naiz*; *nekatuta naiz* è scorretto."
+  explanation: "Per uno stato passeggero (\"oggi sono stanca\") si usa *egon* + *nekatuta*. Con *izan* si direbbe *nekatua naiz*; *nekatuta naiz* è scorretto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen è contenta)

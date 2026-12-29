@@ -36,6 +36,9 @@ exercises:
   answers:
   - zebilen
   - ibiltzen zen
+  - paseatzen zen
+  - paseatzen ari zen
+  - ibiltzen ari zen
   explanation: '*Zebilen* = *ibili* の統合動詞の過去形、*hura*（彼/彼女）の形です。'
 - id: ex-a2-ir3-fc
   type: flashcards

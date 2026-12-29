@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "저는 학생입니다 = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = 학생. 기억하세요: 바스크어에서 '나는 X이다'는 명사 + 정관사 '-a'를 붙여 \"Ni X-a naiz\"라고 말합니다."
 - id: ex-10-02-fc
   type: flashcards

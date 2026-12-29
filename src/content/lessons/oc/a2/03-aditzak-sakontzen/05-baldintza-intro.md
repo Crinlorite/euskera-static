@@ -35,6 +35,7 @@ exercises:
   prompt: Se plòu deman, non anarè = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Condicionau reau: *ba-* + auxiliar de present (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

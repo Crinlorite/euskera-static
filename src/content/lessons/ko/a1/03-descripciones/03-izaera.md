@@ -38,6 +38,8 @@ exercises:
   - atsegina
   - jatorra
   - sinpatikoa
+  - maitagarria
+  - begikoa
   explanation: '*atsegina* 또는 *jatorra*는 "상냥한" / "친절한"이라는 뜻으로 사용할 수 있습니다.'
 - id: ex-iza-fb2
   type: fill-in-blank
@@ -47,6 +49,10 @@ exercises:
   - hiztuna
   - hitzontzia
   - berriketaria
+  - eleketaria
+  - berriketazalea
+  - berbontzia
+  - kalakaria
   explanation: '*berritsua* = 수다스러운 — *isila*의 반대말입니다.'
 - id: ex-iza-fc
   type: flashcards

@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "La macelleria = ___ (parola completa, al singolare con articolo)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "Da *haragi* (carne) + *-tegi* (luogo; in alcune parole, dopo *n* o *l*, è *-degi*) + *-a* (articolo)."
 - id: ex-dendak-fc
   type: flashcards

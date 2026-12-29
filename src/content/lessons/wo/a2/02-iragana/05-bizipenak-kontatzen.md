@@ -172,7 +172,7 @@ Seetal anam bi:
 
 Togg bu jëf ngir A2:
 
-1. **Nataal bu jamono**: tàmbali ak firndeer (*Duela X urte... / X-ean...*).
+1. **Nataal bu jamono**: tàmbali ak firndeer (*Duela X urte... / X-(e)an...*).
 2. **Nataal**: nettali ci pase bu jeexul naka lépp nekke (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Jëf yu am solo**: toftaliku ci burutua tomb yu nettali bi (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Lëkk**: tasal *lehenengo, gero, ondoren, bitartean, azkenean* ngir mu daw.

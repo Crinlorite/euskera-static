@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: For "multiple things," you use *ditut* instead of *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'For "multiple things," *ditut* is the usual form; *dut* is also correct.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

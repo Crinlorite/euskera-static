@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (or *kanta egin*) = to sing. *Txoriek… dute*: plural ergative — the birds make song.'
 - id: ex-a2-na2-fc
   type: flashcards

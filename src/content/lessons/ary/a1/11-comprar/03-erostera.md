@@ -38,6 +38,10 @@ exercises:
   answers:
   - Azkena
   - azkena
+  - Azkenekoa
+  - Azkenengoa
+  - Nor da azkena
+  - Nor da azkenekoa
   explanation: '*Azkena, mesedez?* هي الجملة اللي كتستعمل ديما باش تسول شكون اللخر فالصف.'
 - id: ex-erostera-fb2
   type: fill-in-blank
@@ -45,6 +49,12 @@ exercises:
   answers:
   - Besterik
   - besterik
+  - Besterik nahi duzu
+  - Besterik nahi al duzu
+  - Beste zerbait
+  - Beste ezer
+  - Zerbait gehiago
+  - Bertzerik
   explanation: '*Besterik?* ولا *Besterik nahi duzu?* — "شي حاجة خرا؟" / "بغيتي شي حاجة خرا؟"'
 - id: ex-erostera-fc
   type: flashcards

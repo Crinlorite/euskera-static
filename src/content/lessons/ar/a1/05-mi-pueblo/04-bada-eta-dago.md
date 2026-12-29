@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "نعم، يوجد = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" هي دمج لـ \"bai dago\": وهي الإجابة الإيجابية النمطية على \"ba al dago…؟\". وتصلح أيضًا \"badaude\" (إذا كانوا عدة) و\"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank

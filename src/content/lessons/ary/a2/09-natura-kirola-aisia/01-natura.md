@@ -40,6 +40,9 @@ exercises:
   prompt: هبطنا من القمة = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (طلع) ↔ *jaitsi* (هبط)، الجوج ديال الجبل: gailurrera igo، gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

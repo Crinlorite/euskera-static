@@ -38,6 +38,10 @@ exercises:
   answers:
   - Azkena
   - azkena
+  - Azkenekoa
+  - Azkenengoa
+  - Nor da azkena
+  - Nor da azkenekoa
   explanation: '*Azkena, mesedez?* is the universal formula for asking who is last in a queue.'
 - id: ex-erostera-fb2
   type: fill-in-blank
@@ -45,6 +49,12 @@ exercises:
   answers:
   - Besterik
   - besterik
+  - Besterik nahi duzu
+  - Besterik nahi al duzu
+  - Beste zerbait
+  - Beste ezer
+  - Zerbait gehiago
+  - Bertzerik
   explanation: '*Besterik?* or *Besterik nahi duzu?* — "anything else?" / "do you want anything else?"'
 - id: ex-erostera-fc
   type: flashcards

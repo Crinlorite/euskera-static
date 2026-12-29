@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — 의문 소유격: "누구의?". *Noren izenean?*이 표준 표현입니다.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (밤) + *-rako* (~를 위해) → *gauerako* — "밤을 위해".'
 - id: ex-jat1-fc
   type: flashcards

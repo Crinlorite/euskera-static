@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Czy mogę przymierzyć te spodnie? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = przymierzać. Z trybem *ahalera*: probatu **ditzaket** albo, z rdzenia, **proba ditzaket** (liczba mnoga: ubranie \"praka\" jest w liczbie mnogiej, tak jak polskie „spodnie”)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Jest na mnie za małe; chcę to wymienić = txikia geratzen zait; ___ nahi dut.
+  prompt: Jest na mnie za małe; chcę to wymienić = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = wymieniać. *Geratzen zait* = leży na mnie (NOR-NORI: ubranie NA MNIE).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — czysty NOR-NORI: ubranie (NOR) leży NA MNIE (NORI). W liczbie mnogiej: *geratzen zaizkit* (leżą na mnie).
 

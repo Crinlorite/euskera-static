@@ -128,7 +128,7 @@ exercises:
 | Към планината | *mendi**rantz*** |
 | Към вкъщи | *etxe**rantz*** |
 | На юг | *hego**rantz*** |
-| Към теб | *zu**ganantz*** (при хора *-rantz* стои след *-gan-*, както при *zugana*) |
+| Към теб | *zu**ganantz*** (при хора *-ntz* стои след *-gana*, както при *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Тръгнах към вкъщи.
 >

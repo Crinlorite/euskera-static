@@ -50,6 +50,8 @@ exercises:
   prompt: '"Спалнята" на баскски = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (сън) + "gela" (стая).'
 - id: ex-09-01-fc
   type: flashcards

@@ -33,12 +33,16 @@ exercises:
   prompt: 나는 간다 = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: '"joan"의 ''나''에 대한 통합형은 "noa"입니다. "Nora noa?" → "어디로 가지?"와 같은 질문에서 자주 쓰입니다.'
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: 너는 온다 = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz"는 "etorri"의 "zu"에 대한 통합형입니다.'
 - id: ex-mu-mc1
   type: multiple-choice

@@ -45,12 +45,15 @@ exercises:
   prompt: 本を読むためにメガネが必要です = betaurrekoak behar ditut ___。
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 目的：irakur(ri) + **-tzeko** = 読むために。
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: パンを買いに行きます = ogia ___ noa。
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa（行く、移動）+ eros(i) + **-tera** → erostera。買いに。
 - id: ex-a2-ko4-fc
   type: flashcards

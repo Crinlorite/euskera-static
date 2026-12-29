@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Колко е всичко?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* означава \"всичко\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ exercises:
 | **Esnekiak** (млечни продукти) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (други) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Как да питаш дали има нещо (с `-rik`)
+## Как да питаш дали има нещо (с `-(r)ik`)
 
-За да попиташ дали в един магазин има даден продукт, използвай **партитива `-rik`**:
+За да попиташ дали в един магазин има даден продукт, използвай **партитива `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — Имаш ли хляб?
 - *Sagar**rik** ba al duzue?* — Имате ли ябълки?
@@ -106,7 +106,7 @@ exercises:
 - *Ez dago ogi**rik**.* — Няма хляб.
 - *Ez daukat sagar**rik**.* — Нямам ябълки.
 
-> Партитивът `-rik` се използва с неопределени неща във въпроси и в отрицания; при твърдение се връща членът (*Esnea behar dugu* — "трябва ни мляко"). Продуктът е във форма без член (*ogi**rik***, а не *ogiarik*).
+> Партитивът `-(r)ik` се използва с неопределени неща във въпроси и в отрицания; при твърдение се връща членът (*Esnea behar dugu* — "трябва ни мляко"). Продуктът е във форма без член (*ogi**rik***, а не *ogiarik*).
 
 ## Разпределяне на покупките между магазините
 

@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Ich mache gerne Fotos = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (wörtl. „das Herausholen“; bei Fotos: „das Machen“). Mit *gustatzen zait* wird das Verb mit *-tzea* substantiviert."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = das Hobby. „Nire zaletasun gogokoena“ oder „nire zaletasunik gogokoena“ — beides ist möglich (Superlativ mit *-ik*, Einheit 04).'
 - id: ex-a2-na4-fc
   type: flashcards

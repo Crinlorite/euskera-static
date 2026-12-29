@@ -38,6 +38,8 @@ exercises:
   answers:
   - Zer
   - zer
+  - Zein
+  - Ze
   explanation: '*Zer ordutan?* — "в колко часа?" (буквално: "в кой час?").'
 - id: ex-hit-fb2
   type: fill-in-blank
@@ -45,6 +47,9 @@ exercises:
   answers:
   - aldera
   - inguruan
+  - aldean
+  - irian
+  - ingurura
   explanation: '*Aldera* — "около", "към". *Bederatziak aldera* — "към девет".'
 - id: ex-hit-fc
   type: flashcards

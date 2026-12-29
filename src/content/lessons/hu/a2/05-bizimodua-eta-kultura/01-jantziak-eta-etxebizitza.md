@@ -36,6 +36,7 @@ exercises:
   prompt: Nagyobb méretre van szükségem = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = méret.'
 - id: ex-a2-bz1-fc
   type: flashcards

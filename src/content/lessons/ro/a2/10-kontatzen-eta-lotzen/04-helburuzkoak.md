@@ -45,12 +45,15 @@ exercises:
   prompt: Am nevoie de ochelari pentru a citi = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Scop: irakur(ri) + **-tzeko** = pentru a citi.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Merg să cumpăr pâine = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (merg, mișcare) + eros(i) + **-tera** → erostera. Să cumpăr.
 - id: ex-a2-ko4-fc
   type: flashcards

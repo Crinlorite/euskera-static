@@ -27,6 +27,7 @@ exercises:
   prompt: Maa ngi dem kër = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (jëm kër). Sufiks -ra mooy kas NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Gannaaw konsonan, sufiks bi duggal na -e-: "Madril" → "Madrilera". Ci turi barab, "Madrila" itam jub na.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Nu ngi dem parkk bi = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Lan mooy maanaa "Zertara zoaz tabernara?"

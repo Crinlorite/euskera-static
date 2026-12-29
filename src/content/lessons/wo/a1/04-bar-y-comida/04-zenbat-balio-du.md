@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Ci "ay yëf yu bare" dees na jëfandikoo *ditut* ci palaasu *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Ci "ay yëf yu bare" li gëna bari mooy *ditut*; *dut* itam baax na.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

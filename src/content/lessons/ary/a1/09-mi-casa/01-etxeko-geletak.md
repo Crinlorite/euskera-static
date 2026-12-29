@@ -50,6 +50,8 @@ exercises:
   prompt: '"بيت النعاس" بالباسكية = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (النعاس) + "gela" (بيت).'
 - id: ex-09-01-fc
   type: flashcards

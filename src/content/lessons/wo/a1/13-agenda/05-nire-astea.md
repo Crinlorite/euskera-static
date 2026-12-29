@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "bi di ñëw". *Datorren astean* — "ayubés bi di ñëw".'
 - id: ex-nast-fb2
   type: fill-in-blank

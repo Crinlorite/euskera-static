@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (walla *zabaldu*) = ubbi kont. Ñaari jëf yi, ñoom ñépp, mën nañu.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Bëgg naa yónnee koli bii jëm Alemania = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = yónnee. Ci pos: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

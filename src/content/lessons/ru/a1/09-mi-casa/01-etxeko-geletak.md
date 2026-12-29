@@ -50,6 +50,8 @@ exercises:
   prompt: '«Спальня» по-баскски = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (сон) + "gela" (комната).'
 - id: ex-09-01-fc
   type: flashcards

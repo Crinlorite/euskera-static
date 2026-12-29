@@ -37,12 +37,16 @@ exercises:
   prompt: '"I''ll have a cortado" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "I''ll have". It''s a very common way to order.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Do you want coffee?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "you want". Basic pattern for offering.'
 - id: ex-tab-fc
   type: flashcards

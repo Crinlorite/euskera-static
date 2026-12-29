@@ -128,7 +128,7 @@ Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** q
 | Vers la montagne | *mendi**rantz*** |
 | Vers la maison | *etxe**rantz*** |
 | Vers le sud | *hego**rantz*** |
-| Vers toi | *zu**ganantz*** (avec les personnes, *-rantz* se place après *-gan-*, comme dans *zugana*) |
+| Vers toi | *zu**ganantz*** (avec les personnes, *-ntz* se place après *-gana*, comme dans *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Je me suis dirigé(e) vers la maison.
 >

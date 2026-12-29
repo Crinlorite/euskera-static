@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "Ma maison est lumineuse = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "« Argitsua » = lumineux/lumineuse (de « argi » = lumière + suffixe -tsu d'abondance). « argia » convient aussi."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ Cette leçon intègre tout le contenu du thème 9 : les pièces, les meubles, le
 
 Voici un texte simple qui décrit une maison. Lis-le à voix haute et fais attention aux structures.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ Construis ton propre paragraphe en répondant dans cet ordre :
 3. **Zenbat gela ditu?** (Combien de pièces a-t-elle ?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Qu'y a-t-il dans la maison ?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** (Qui fait les tâches ménagères ?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** (Qui fait les tâches ménagères ?) → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Vocabulaire final
 

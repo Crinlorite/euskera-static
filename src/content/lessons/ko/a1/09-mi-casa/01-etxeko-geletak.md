@@ -50,6 +50,8 @@ exercises:
   prompt: '"침실"은 바스크어로 = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo"(잠) + "gela"(방).'
 - id: ex-09-01-fc
   type: flashcards

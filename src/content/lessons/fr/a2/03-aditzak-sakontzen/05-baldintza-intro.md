@@ -35,6 +35,7 @@ exercises:
   prompt: S'il pleut demain, je n'irai pas = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Conditionnel réel : *ba-* + auxiliaire au présent (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

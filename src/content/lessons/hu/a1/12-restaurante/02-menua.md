@@ -43,6 +43,7 @@ exercises:
   prompt: '"Salátát és halat" kérsz. A pincér megerősíti: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — hal. *Bigarrenerako* — "a másodikra (fogásra)".'
 - id: ex-menu-fc
   type: flashcards

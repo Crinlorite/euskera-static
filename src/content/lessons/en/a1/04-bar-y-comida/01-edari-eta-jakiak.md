@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* comes from *garagar* ("barley") + *ardo*: literally "barley wine".'
 - id: ex-edj-fc
   type: flashcards

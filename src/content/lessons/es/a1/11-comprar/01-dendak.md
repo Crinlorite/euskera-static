@@ -33,7 +33,7 @@ exercises:
   - id: ex-dendak-fb1
     type: fill-in-blank
     prompt: 'La carnicería = ___ (palabra completa, en singular con artículo).'
-    answers: [harategia, Harategia]
+    answers: [harategia, Harategia, harakindegia]
     explanation: 'De *haragi* (carne) + *-tegi* (lugar; en algunas palabras, tras *n* o *l*, es *-degi*) + *-a* (artículo).'
   - id: ex-dendak-fc
     type: flashcards

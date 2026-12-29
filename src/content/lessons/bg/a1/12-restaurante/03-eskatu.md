@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"за мен\" (предназначение). Това е естествената формула при поръчка на обща маса."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: За да попиташ "а за теб?" своя спътник = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "за теб".'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "за второ (за второто ястие)". *Haragia* — месото.'
 - id: ex-esk-fc
   type: flashcards

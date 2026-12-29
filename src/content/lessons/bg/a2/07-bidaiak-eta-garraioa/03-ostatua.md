@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Направих резервация за две нощувки = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = правя резервация. *Bi gautarako* = за две нощувки (падеж за предназначение: с *bi* думата *gau* е без член, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: В колко часа трябва да се освободи стаята? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = стаята. *Utzi behar da* = трябва да се освободи — класическото напускане.'
 - id: ex-a2-bi3-fc
   type: flashcards

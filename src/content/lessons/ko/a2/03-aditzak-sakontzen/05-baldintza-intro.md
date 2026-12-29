@@ -35,6 +35,7 @@ exercises:
   prompt: 내일 비가 오면, 가지 않을 거야 = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: '실현 가능한 조건: *ba-* + 현재형 조동사 (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

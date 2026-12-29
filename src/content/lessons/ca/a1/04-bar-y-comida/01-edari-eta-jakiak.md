@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* ve de *garagar* ("ordi") + *ardo*: literalment "vi d''ordi".'
 - id: ex-edj-fc
   type: flashcards

@@ -52,6 +52,7 @@ exercises:
   prompt: 明天我将在家 = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: Egon → ego**ngo** (以 -n 结尾的分词 + go)。使用 *egon* 时，助动词是 NOR 类型：egongo naiz, egongo da…
 - id: ex-a2-et1-fc
   type: flashcards

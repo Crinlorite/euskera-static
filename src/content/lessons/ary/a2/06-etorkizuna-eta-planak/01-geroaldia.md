@@ -52,6 +52,7 @@ exercises:
   prompt: غدا غادي نكون فالدار = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (partizipioa بـ -n + go). مع *egon* الفعل المساعد هو NOR: egongo naiz، egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

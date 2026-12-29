@@ -43,6 +43,7 @@ exercises:
   prompt: 你点了“沙拉和鱼”。服务员确认道：“*Hasteko, entsalada eta bigarrenerako, ___.*”
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — 鱼。*Bigarrenerako* — “作为第二道菜”。'
 - id: ex-menu-fc
   type: flashcards

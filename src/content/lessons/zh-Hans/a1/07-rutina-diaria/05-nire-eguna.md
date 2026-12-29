@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: “*Lan*” = 工作。加上向格(NORA)（*-ra*，表示方向）：*lanera* = “去上班”。
 - id: ex-05-ne-fc
   type: flashcards

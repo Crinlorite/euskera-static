@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "2泊分の予約をしました = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = 予約をする。*Bi gautarako* = 2泊のために（為格：*bi* があると *gau* は不定形、*gau-tarako*）。"
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: 部屋は何時にチェックアウトしなければなりませんか？ = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = 部屋。*Utzi behar da* = （部屋を）出なければならない — いわゆるチェックアウトです。'
 - id: ex-a2-bi3-fc
   type: flashcards

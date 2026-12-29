@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (или *zabaldu*) = открыть счёт. Оба глагола подходят.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Я хочу отправить эту посылку в Германию = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = отправить. На почте: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

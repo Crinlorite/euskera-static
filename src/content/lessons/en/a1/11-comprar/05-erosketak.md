@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"How much is everything?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* means \"everything\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Before going out, we look in the fridge (*hozkailua*) and the cupboard (*armairu
 | **Esnekiak** (dairy products) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (others) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Asking if there is something (with `-rik`)
+## Asking if there is something (with `-(r)ik`)
 
-To ask if a store has a product, use the **partitive `-rik`**:
+To ask if a store has a product, use the **partitive `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — Do you have bread?
 - *Sagar**rik** ba al duzue?* — Do you have apples?
@@ -106,7 +106,7 @@ And to say there ISN'T any:
 - *Ez dago ogi**rik**.* — There is no bread.
 - *Ez daukat sagar**rik**.* — I don't have any apples.
 
-> The partitive `-rik` is used with indefinite things in questions and in negations; when you state something, you go back to the article (*Esnea behar dugu* — "we need milk"). The product form goes without the article (*ogi**rik***, not *ogiarik*).
+> The partitive `-(r)ik` is used with indefinite things in questions and in negations; when you state something, you go back to the article (*Esnea behar dugu* — "we need milk"). The product form goes without the article (*ogi**rik***, not *ogiarik*).
 
 ## Splitting the shopping among stores
 

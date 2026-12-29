@@ -30,7 +30,7 @@ exercises:
   options:
   - Ados, zer ordutan geratuko gara?
   - Ados, zer ordutan da?
-  - Ezin dut etorri
+  - Ezin naiz etorri
   - Eta zu, nor zara?
   answer: 0
   explanation: '*Ados* — موافق. *Geratuko gara* — "سنلتقي" (مستقبل الفعل *geratu*).'
@@ -40,6 +40,7 @@ exercises:
   answers:
   - lana
   - Lana
+  - beharra
   explanation: '*Lana dut / lan egin behar dut* — "لدي عمل / يجب أن أعمل".'
 - id: ex-laf-fb2
   type: fill-in-blank
@@ -47,6 +48,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
+  - '21:00etan'
   explanation: '*Bederatzietan* — "في التاسعة" (حالة المكان بصيغة الجمع في الساعات).'
 - id: ex-laf-fc
   type: flashcards

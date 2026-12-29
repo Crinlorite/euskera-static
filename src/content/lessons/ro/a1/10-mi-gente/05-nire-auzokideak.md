@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Vecinii mei sunt simpatici = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" sau \"jatorrak\" sunt cele două adjective cel mai des folosite pentru \"simpatici/agreabili\" la plural. Merge și \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Această lecție integrează totul din tema 10. Aici exersezi ceva concret și u
 Pentru fiecare vecin, urmează mereu aceste elemente. Dacă le ai, descrierea se construiește de la sine:
 
 1. **Prezentare** — *Hau nire bizilaguna da. Bera X-koa da.* (de unde este)
-2. **Vârstă / Stare civilă** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Vârstă / Stare civilă** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Profesie** — *Bera Y da.* sau *Y-an lan egiten du.*
 4. **Caracter** — *Oso jatorra da.* sau *Lasaia / Berritsua da.*
 5. **Detaliu personal** — ceva ce observi tu: când îl/o vezi, ce face.

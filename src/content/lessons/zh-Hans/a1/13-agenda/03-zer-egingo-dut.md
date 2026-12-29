@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go*（因为它以 -n 结尾）= *joango*。在鼻辅音之后助词是 *-go*。'
 - id: ex-fut-fc
   type: flashcards

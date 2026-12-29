@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 在形容词后加后缀 -egi + 词尾 -a：*handi → handiegia* = 太大了。
 - id: ex-a2-de3-fc
   type: flashcards

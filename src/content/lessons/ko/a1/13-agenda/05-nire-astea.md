@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "오는". *Datorren astean* — "다음 주".'
 - id: ex-nast-fb2
   type: fill-in-blank

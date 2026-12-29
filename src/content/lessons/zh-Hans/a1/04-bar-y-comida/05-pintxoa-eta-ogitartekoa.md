@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "“我要一份奶酪” = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = 一份；与 *bat* 连用时，词尾的 `-a` 会脱落。“gazta errazioa”（那份奶酪）这种形式也是可以的。"
 - id: ex-pin-fc
   type: flashcards

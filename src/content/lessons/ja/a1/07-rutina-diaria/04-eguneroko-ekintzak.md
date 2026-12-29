@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (目が覚める) → 習慣形 ___ (習慣相の形に)。
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: '-tu/-du で終わる動詞は、習慣相を作るためにその語尾を "-tzen" に変えます: esna**tu** → esna**tzen**。'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (食べる) → 習慣形 ___ (習慣相の語尾を付けて)。
   answers:
   - jaten
+  - jaten dut
   explanation: '-n で終わる動詞は変化します: ja**n** → ja**ten** ("janten" ではありません)。ルール: 語末の -n → "-ten"。'
 - id: ex-04-ee-mp
   type: match-pairs

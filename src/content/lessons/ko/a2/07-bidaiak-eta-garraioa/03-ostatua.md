@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "\"2박 예약을 했습니다\" = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = 예약하다. *Bi gautarako* = 2박으로 (목적·용도격: *bi*가 있으면 *gau*는 부정형, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: '"몇 시에 체크아웃해야 하나요?" = zer ordutan utzi behar da ___?'
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = 방. *Utzi behar da* = 비워 줘야 한다 — 즉, 체크아웃입니다.'
 - id: ex-a2-bi3-fc
   type: flashcards

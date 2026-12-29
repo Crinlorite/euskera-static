@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (或 *jaitsi*，“降下”) = 下载。两个词都用。'
 - id: ex-a2-ge4-fc
   type: flashcards

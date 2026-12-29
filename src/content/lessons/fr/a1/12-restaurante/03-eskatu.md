@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — « pour moi » (destinataire). C'est la formule naturelle pour commander quand on est plusieurs à table."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Pour demander « et pour toi ? » = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — « pour toi » (le pronom basque *zu* est polyvalent et peut signifier « tu » ou « vous »).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — « comme plat principal (pour le deuxième plat) ». *Haragia* — la viande.'
 - id: ex-esk-fc
   type: flashcards

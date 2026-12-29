@@ -50,6 +50,8 @@ exercises:
   prompt: أنا كننقّي الطواليط = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'للحاجة اللي كتعاود ديما كنستعملو `-tzen` + الفعل المساعد (الحاضر): "garbitzen dut" = كننقّي.'
 - id: ex-09-03-fc
   type: flashcards

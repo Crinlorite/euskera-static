@@ -36,6 +36,7 @@ exercises:
   prompt: '"Половин килограм домати" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "половин килограм". *Erdi* (половин) стои СЛЕД мерната единица, обратно на българския.'
 - id: ex-neur-fb2
   type: fill-in-blank

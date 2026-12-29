@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '"Banketxe" (bancă) + sufixul direcțional -ra = banketxera, "la bancă".'
 - id: ex-hl-fc
   type: flashcards

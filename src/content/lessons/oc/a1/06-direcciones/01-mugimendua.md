@@ -33,12 +33,16 @@ exercises:
   prompt: Jo vau = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: Era forma sintetica de "joan" entà "jo" ei "noa". Frequenta en qüestions coma "Nora noa?" → "On vau?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu vies = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" ei era forma sintetica de "etorri" entà "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

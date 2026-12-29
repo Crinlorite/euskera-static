@@ -46,6 +46,8 @@ exercises:
   prompt: 现在是七点五分 = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: 已经过去的分钟用“eta + 数字”表示。五 = bost。
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: 在钟点表达中，“gutxi”意为“差”；也可以用“gutxiago”。
 - id: ex-02-ee-fc
   type: flashcards

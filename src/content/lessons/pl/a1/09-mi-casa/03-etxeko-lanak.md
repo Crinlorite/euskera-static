@@ -50,6 +50,8 @@ exercises:
   prompt: Ja sprzątam łazienkę = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Dla czynności powtarzalnej używamy `-tzen` + czasownika posiłkowego (w czasie teraźniejszym): „garbitzen dut” = sprzątam.'
 - id: ex-09-03-fc
   type: flashcards

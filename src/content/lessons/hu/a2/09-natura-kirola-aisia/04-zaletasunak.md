@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Szeretek fényképezni = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (a fényképezés). A gustatzen zait mellett az ige -tzea alakban, főnévként áll."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = a hobbi. "Nire zaletasun gogokoena" vagy "nire zaletasunik gogokoena" — mindkettő jó (felsőfok -ik-kel, 04. egység).'
 - id: ex-a2-na4-fc
   type: flashcards

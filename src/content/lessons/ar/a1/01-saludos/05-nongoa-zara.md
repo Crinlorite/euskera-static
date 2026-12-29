@@ -71,7 +71,7 @@ exercises:
 
 ## الأصل: Nongoa zara? → ...koa naiz
 
-للأصل، استخدم **Nongoa zara?** وأجب بالمكان + اللاحقة **`-(e)ko`** (مع أداة التعريف: `-koa`):
+للأصل، استخدم **Nongoa zara?** وأجب بالمكان + اللاحقة **`-ko`** (مع أداة التعريف: `-koa`):
 
 | المكان | الأصل |
 |---|---|
@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> بعد **-n** أو **-l** تتحول *k* اللاحقة إلى *g*: *Madril* → *Madrilgoa*، *Irun* → *Irungoa*. بعد بقية الحروف الساكنة تبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*. مع الممارسة، يصبح الأمر تلقائيًا.
+> بعد **-n** أو **-l** تتحول *k* اللاحقة إلى *g*: *Madril* → *Madrilgoa / Madrilekoa*، *Irun* → *Irungoa / Irunekoa*. بعد بقية الحروف الساكنة تبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*. مع الممارسة، يصبح الأمر تلقائيًا.
 
 ## الإقامة: Non bizi zara? → ...n bizi naiz
 

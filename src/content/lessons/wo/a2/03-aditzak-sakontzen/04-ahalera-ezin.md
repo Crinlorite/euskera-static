@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
   prompt: "Mën naa def lii = Hau egin ___ ."
-  answers: ["dezaket", "ahal dut"]
+  answers: ["dezaket", "ahal dut", ahal dezaket]
   explanation: "*Dezaket* = \"man, mën naa ko (NOR-NORK ahalera)\". *ahal dut* itam mën na: *Hau egin ahal dut*."
 - id: ex-a2-ad4-fc
   type: flashcards

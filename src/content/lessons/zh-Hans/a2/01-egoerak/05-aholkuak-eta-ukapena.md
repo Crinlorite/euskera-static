@@ -37,12 +37,17 @@ exercises:
   prompt: 不要吃那么多 = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 简单的否定命令式是 *ez* + 动词分词：*ez jan*。
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: 最好能多走走 = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 在 *hobe litzateke*（最好能）之后，我们使用动词名词化形式 *-tzea*：*ibiltzea*。
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ exercises:
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## 标牌上的禁令
 

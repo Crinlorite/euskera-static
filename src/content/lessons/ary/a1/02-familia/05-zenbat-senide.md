@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "أنا عندي (بزاف ديال الحوايج)" — شكل من الفعل "ukan" (عند / ملك) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ exercises:
 ## جمل معروفة فالتعارف
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — عندي عائلة كبيرة: جوج خوت وأخت وحدة.
-- *Senide bakarra naiz.* — أنا وحيد عند والديا (ما عنديش خوت).
+- *Seme bakarra / alaba bakarra naiz.* — أنا وحيد عند والديا (ما عنديش خوت).
 - *Zure familia handia da?* — واش العائلة ديالك كبيرة؟
 
 ## العمر

@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: 对于“多个东西”，使用 *ditut* 而不是 *dut*。
+  - hartuko dut
+  - edango dut
+  explanation: '对于“多个东西”，通常使用 *ditut*；*dut* 也正确。'
 - id: ex-zbd-fc
   type: flashcards
   cards:

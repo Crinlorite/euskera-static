@@ -46,6 +46,8 @@ exercises:
   prompt: Juróom-ñaari waxtu ak juróom la = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Minit yu weesu dees na leen wax ak "eta + lim". Juróom mooy bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" maanaam mooy "des" ci kàdduy waxtu; "gutxiago" itam dees na ko nangu.'
 - id: ex-02-ee-fc
   type: flashcards

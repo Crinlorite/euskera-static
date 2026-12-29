@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (felébredni) → szokásos alak ___ (a szokásos cselekvés -n végződésével).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'A -tu/-du végű igéknél a szokásos cselekvéshez ez a végződés "-tzen"-re cserélődik: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (enni) → szokásos alak ___ (a szokásos cselekvés végződésével).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Az -n végű igék megváltoznak: ja**n** → ja**ten** (nem "janten"). A szabály: végső -n → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

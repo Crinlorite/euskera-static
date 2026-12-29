@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: '"Több dolog" esetén a *dut* helyett a *ditut* alakot használjuk.'
+  - hartuko dut
+  - edango dut
+  explanation: '"Több dolog" esetén a *ditut* a szokásos alak; a *dut* is helyes.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

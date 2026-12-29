@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: تُستخدم "Gabon" في الليل، وأيضًا بمعنى "تصبح على خير" عند الوداع.
 - id: ex-01-kaixo-mc3

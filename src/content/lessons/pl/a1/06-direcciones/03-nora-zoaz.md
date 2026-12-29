@@ -27,6 +27,7 @@ exercises:
   prompt: Idę do domu = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (do domu). Sufiks -ra to przypadek NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Po spółgłosce sufiks wstawia -e-: "Madril" → "Madrilera". Przy nazwach miejsc poprawna jest też forma "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Idziemy do parku = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Co oznacza "Zertara zoaz tabernara?"

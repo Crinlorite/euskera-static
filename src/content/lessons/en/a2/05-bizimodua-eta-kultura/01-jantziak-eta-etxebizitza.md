@@ -36,6 +36,7 @@ exercises:
   prompt: I need a larger size = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = size.'
 - id: ex-a2-bz1-fc
   type: flashcards

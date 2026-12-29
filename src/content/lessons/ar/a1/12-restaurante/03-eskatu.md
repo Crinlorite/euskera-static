@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — «لي». إنها الصيغة الطبيعية عند الطلب على طاولة مشتركة."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: لتسأل «ولك؟» لمرافقك = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — «لك» (للمخاطب).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — «للطبق الثاني». *Haragia* — اللحم.'
 - id: ex-esk-fc
   type: flashcards

@@ -33,12 +33,16 @@ exercises:
   prompt: Ja idę = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: Forma syntetyczna czasownika "joan" dla "ja" to "noa". Często występuje w pytaniach takich jak "Nora noa?" → "Dokąd idę?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Ty przychodzisz = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" to forma syntetyczna czasownika "etorri" dla "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

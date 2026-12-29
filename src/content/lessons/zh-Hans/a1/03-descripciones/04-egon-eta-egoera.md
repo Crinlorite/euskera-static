@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "表示短暂状态（“我今天累了”）要用 *egon* + *nekatuta*(≠ *nekatua*)。用 *izan* 则说 *nekatua naiz*；*nekatuta naiz* 是不正确的。"
+  explanation: "表示短暂状态（“我今天累了”）要用 *egon* + *nekatuta*。用 *izan* 则说 *nekatua naiz*；*nekatuta naiz* 是不正确的。"
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen 很开心)

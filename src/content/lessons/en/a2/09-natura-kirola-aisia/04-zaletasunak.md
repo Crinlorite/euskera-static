@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "I like to take photos = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (the act of taking). With gustatzen zait, the verb is nominalized with -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = hobby. "Nire zaletasun gogokoena" or "nire zaletasunik gogokoena" — both are valid (superlative with -ik, unit 04).'
 - id: ex-a2-na4-fc
   type: flashcards

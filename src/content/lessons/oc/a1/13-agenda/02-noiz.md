@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "eth/era que ven" (literaument: "que ven"). *Datorren astean* ei era forma estandard.'
 - id: ex-noiz-fb2
   type: fill-in-blank

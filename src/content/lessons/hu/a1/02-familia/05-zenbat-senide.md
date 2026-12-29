@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "nekem van (több dolog)" — az "ukan" (birtokolni) ige NOR-NORK alakja.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ Itt jön be az **ukan** (birtokolni, "van valamije") ige első alakja, amelyet a
 ## Tipikus mondatok bemutatkozáskor
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Nagy családom van: két fiútestvér és egy lánytestvér.
-- *Senide bakarra naiz.* — Egyke vagyok.
+- *Seme bakarra / alaba bakarra naiz.* — Egyke vagyok.
 - *Zure familia handia da?* — Nagy a családod?
 
 ## Életkor

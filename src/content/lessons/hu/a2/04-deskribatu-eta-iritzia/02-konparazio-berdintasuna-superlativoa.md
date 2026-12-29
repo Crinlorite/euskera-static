@@ -195,7 +195,7 @@ Tipikus mondatok:
 |---|---|
 | Középfok (X-bb, mint Y) | *Y baino X-**agoa*** |
 | Egyenlőség (olyan X, mint Y) | *Y bezain X* |
-| Mennyiségi egyenlőség (annyi X, mint Y) | *Yk adina X* |
+| Mennyiségi egyenlőség (annyi X, mint Y) | *Y adina X* |
 | Felsőfok (a leg-X-bb) | *X-**ena*** |
 | Felsőfok csoporton belül | *Z-ko / Z-etan + X-**ena*** |
 

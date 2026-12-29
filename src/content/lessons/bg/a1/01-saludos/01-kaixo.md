@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" се използва вечер, а при сбогуване означава и "лека нощ".'
 - id: ex-01-kaixo-mc3

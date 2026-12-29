@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "جيراني لطفاء = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" أو \"jatorrak\" هما الصفتان الأكثر استخدامًا لـ \"لطفاء/ودودين\" في صيغة الجمع. وتصلح أيضًا \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ exercises:
 لكل جار، اتبع دائمًا هذه الأجزاء. إذا كانت لديك، فإن الوصف يُبنى من تلقاء نفسه:
 
 1. **التقديم** — *Hau nire bizilaguna da. Bera X-koa da.* (من أين هو/هي)
-2. **العمر / الحالة الاجتماعية** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **العمر / الحالة الاجتماعية** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **المهنة** — *Bera Y da.* أو *Y-an lan egiten du.*
 4. **الشخصية** — *Oso jatorra da.* أو *Lasaia / Berritsua da.*
 5. **تفصيل خاص** — شيء تلاحظه أنت: متى تراه، ماذا يفعل.

@@ -37,12 +37,17 @@ exercises:
   prompt: Ne mange pas autant = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 'L''impératif négatif simple est *ez* + participe : *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Il vaudrait mieux marcher plus = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 'Après *hobe litzateke* (il vaudrait mieux), on utilise le verbe nominalisé en *-tzea* : *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ Combine plusieurs formules : une recommandation + une interdiction + une explica
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## Interdictions sur les panneaux
 

@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" walla "jarraitu aurrera" — ñoom ñaar baax nañu ngir "kontine ci jub".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 ## Misaali kàddu
 
 - **Jo ezkerrera bidegurutzean.** — Wëlbatil ci càmmoñ ci karfur bi.
-- **Segi aurrera semaforora arte.** — Kontine ci jub ba feeru bi.
+- **Segi aurrera semafororaino.** — Kontine ci jub ba feeru bi.
 - **Zeharkatu zebra-bidea.** — Jàll yoonu jàll bi.
 - **Igo eskailerak eta sartu eraikinean.** — Yéeg eskale yi te dugg ci tabax bi.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Wàcc pànt bi, te gannaaw loolu wëlbatil ci ndeyjoor.
@@ -155,7 +160,7 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 
 > — *Barkatu, **non dago** udaletxea?* — Baal ma, fan la mëri bi nekk?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Kontine ci jub ba feeru bi. Fa wëlbatil ci ndeyjoor te jàll pénc mi. Mëri bi nekk na ci wetu egliz bi.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Kontine ci jub ba feeru bi. Fa wëlbatil ci ndeyjoor te jàll pénc mi. Mëri bi nekk na ci wetu egliz bi.
 >
 > — *Eta gertu **dago**?* — Te jege na?
 >

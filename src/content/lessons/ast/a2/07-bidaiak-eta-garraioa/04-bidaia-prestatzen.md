@@ -45,12 +45,17 @@ exercises:
   prompt: Voi meter el bañador na maleta = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (meter) + -ko = sartuko. El so contrariu: *atera* (sacar) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Tengo intención de visitar tres museos = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Repasu de la unidá 06: *-tzeko asmoa dut* = tengo intención de. Los viaxes son puru terrén d''intenciones.'
 - id: ex-a2-bi4-fc
   type: flashcards

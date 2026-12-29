@@ -50,6 +50,8 @@ exercises:
   prompt: '"El dormitoriu" n''eusquera = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (suañu) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards

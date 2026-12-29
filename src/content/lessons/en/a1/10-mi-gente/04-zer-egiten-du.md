@@ -43,6 +43,8 @@ exercises:
   prompt: He/she is 40 years old = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = he/she has (3rd person, plural object — years are counted in the plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Combining a profession with a location is what fleshes out your description of a
 
 ## A simple routine
 
-To describe what someone usually does, review the **`-tzen` + du** pattern you already saw for household chores:
+To describe what someone usually does, review the **`-ten` / `-tzen` + du** pattern you already saw for household chores:
 
 - *Goizean **lana hasten du** zortzietan.* — He/she starts work at eight.
 - *Eguerdian **etxean bazkaltzen du**.* — At midday, he/she has lunch at home.

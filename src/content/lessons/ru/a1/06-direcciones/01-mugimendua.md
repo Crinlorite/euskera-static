@@ -33,12 +33,16 @@ exercises:
   prompt: Я иду = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: 'Синтетическая форма глагола "joan" для "я" — это "noa". Часто встречается в вопросах, например: "Nora noa?" → "Куда я иду?".'
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Ты приходишь = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" — это синтетическая форма глагола "etorri" для "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

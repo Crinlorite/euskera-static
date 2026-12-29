@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "Мои дедушка и бабушка = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "«Aitona-amonak» объединяет aitona + amona во множественном числе — это распространённый в баскском языке способ для обозначения пар."
 - id: ex-aa-mc1
   type: multiple-choice

@@ -24,12 +24,12 @@ exercises:
   - id: ex-a2-na5-fb1
     type: fill-in-blank
     prompt: 'He comprado dos entradas para el concierto = kontzerturako bi ___ erosi ditut.'
-    answers: [sarrera]
+    answers: [sarrera, txartel, sarrera-txartel, sarrera txartel, tiket]
     explanation: '*Sarrera* = la entrada (también "la entrada" física de un sitio). Kontzertu**rako** = para el concierto (destinativo).'
   - id: ex-a2-na5-fb2
     type: fill-in-blank
     prompt: '¿A qué hora empieza la función? = zer ordutan ___ da emanaldia?'
-    answers: [hasten, hasiko]
+    answers: [hasten, hasiko, abiatzen, abiatuko]
     explanation: '*Hasi* (empezar) en presente habitual: hasten da. *Emanaldia* = la función/el pase.'
   - id: ex-a2-na5-fc
     type: flashcards

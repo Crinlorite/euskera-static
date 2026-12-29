@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Posso deixar uma mensagem? = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = deixar uma mensagem. Com o *dezaket* (posso) da *ahalera* que você já conhece, o verbo vai na raiz: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Te ligarei mais tarde = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. Atenção ao NOR-NORI-NORK: deituko **dizut** (ligarei para você — a ti).'
 - id: ex-a2-ge3-fc
   type: flashcards

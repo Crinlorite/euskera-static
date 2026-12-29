@@ -97,7 +97,7 @@ Cette leçon te donne les outils pour parler de **fêtes et coutumes** et pour *
 | Coutume | *ohitura* |
 | Feu de joie | *sua* |
 | Feux d'artifice | *su artifizialak* |
-| Bal populaire | *berbena* |
+| Bal populaire | *dantzaldia* |
 | Procession | *prozesioa* |
 | Concours | *lehiaketa* |
 | Fanions | *banderatxoak* |
@@ -125,7 +125,7 @@ La comparaison culturelle passe par ces deux mots :
 |---|---|
 | Avant | *lehen* |
 | Maintenant | *orain* |
-| Autrefois | *garai batean* / *aspaldian* |
+| Autrefois | *garai batean* / *antzina* |
 | De nos jours | *gaur egun* |
 | Avant... maintenant... | *Lehen... orain...* |
 | Il y a des années | *Duela urte batzuk* |

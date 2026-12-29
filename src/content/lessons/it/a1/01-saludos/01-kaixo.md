@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" si usa di sera, e anche come "buonanotte" al momento del commiato.'
 - id: ex-01-kaixo-mc3

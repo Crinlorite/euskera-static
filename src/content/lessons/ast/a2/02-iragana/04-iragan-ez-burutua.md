@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De pequeñu xugaba al fútbol = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Pa vezu en pasáu: verbu en *-tzen* + auxiliar pasáu. *Jokatu* = xugar (a un deporte): *futbolean jokatzen nuen*. Tamién val *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Compara presente vs imperfeutu:
 
 | Pronome | Imperfeutu | Asturianu |
 |---|---|---|
-| ni | *…tzen* **nintzen** | yo diba |
-| zu | *…tzen* **zinen** | tu dibes |
-| hura | *…tzen* **zen** | diba |
-| gu | *…tzen* **ginen** | díbamos |
-| zuek | *…tzen* **zineten** | díbeis |
-| haiek | *…tzen* **ziren** | diben |
+| ni | *joaten* **nintzen** | yo diba |
+| zu | *joaten* **zinen** | tu dibes |
+| hura | *joaten* **zen** | diba |
+| gu | *joaten* **ginen** | díbamos |
+| zuek | *joaten* **zineten** | díbeis |
+| haiek | *joaten* **ziren** | diben |
 
 > *Garai hartan Donostian **bizi nintzen**.* — P'aquella dómina vivía en San Sebastián.
 >
@@ -118,12 +118,12 @@ Compara presente vs imperfeutu:
 
 | Pronome | Imperfeutu | Asturianu |
 |---|---|---|
-| nik | *…tzen* **nuen** | yo facíalo |
-| zuk | *…tzen* **zenuen** | tu facíeslo |
-| hark | *…tzen* **zuen** | él/ella facíalo |
-| guk | *…tzen* **genuen** | facíamoslo |
-| zuek | *…tzen* **zenuten** | facíaislo |
-| haiek | *…tzen* **zuten** | facíenlo |
+| nik | *egiten* **nuen** | yo facíalo |
+| zuk | *egiten* **zenuen** | tu facíeslo |
+| hark | *egiten* **zuen** | él/ella facíalo |
+| guk | *egiten* **genuen** | facíamoslo |
+| zuek | *egiten* **zenuten** | facíaislo |
+| haiek | *egiten* **zuten** | facíenlo |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — El pá preparaba una cena especial cada domingu.
 

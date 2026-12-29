@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = liggéey. Ak kas NORA (-ra, jëm): *lanera* = "jëm liggéey".'
 - id: ex-05-ne-fc
   type: flashcards

@@ -128,7 +128,7 @@ Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zu
 | In Richtung Berg | *mendi**rantz*** |
 | In Richtung nach Hause | *etxe**rantz*** |
 | In Richtung Süden | *hego**rantz*** |
-| In deine Richtung | *zu**ganantz*** (bei Personen steht *-rantz* hinter *-gan-*, wie in *zugana*) |
+| In deine Richtung | *zu**ganantz*** (bei Personen steht *-ntz* hinter *-gana*, wie in *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Ich machte mich auf den Weg nach Hause.
 >

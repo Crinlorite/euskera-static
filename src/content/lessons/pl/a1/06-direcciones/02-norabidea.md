@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" lub "jarraitu aurrera" — oba zwroty oznaczają "idź prosto".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ W języku baskijskim twierdzący tryb rozkazujący czasowników ruchu jest bardz
 ## Przykładowe zwroty
 
 - **Jo ezkerrera bidegurutzean.** — Skręć w lewo na skrzyżowaniu.
-- **Segi aurrera semaforora arte.** — Idź prosto aż do świateł.
+- **Segi aurrera semafororaino.** — Idź prosto aż do świateł.
 - **Zeharkatu zebra-bidea.** — Przejdź przez przejście dla pieszych.
 - **Igo eskailerak eta sartu eraikinean.** — Wejdź po schodach i wejdź do budynku.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Zejdź ze wzniesienia, a potem skręć w prawo.
@@ -155,7 +160,7 @@ W języku baskijskim twierdzący tryb rozkazujący czasowników ruchu jest bardz
 
 > — *Barkatu, **non dago** udaletxea?* — Przepraszam, gdzie jest ratusz?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Idź prosto aż do świateł. Tam skręć w prawo i przejdź przez plac. Ratusz jest obok kościoła.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Idź prosto aż do świateł. Tam skręć w prawo i przejdź przez plac. Ratusz jest obok kościoła.
 >
 > — *Eta gertu **dago**?* — A czy to jest blisko?
 >

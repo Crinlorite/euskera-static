@@ -128,7 +128,7 @@ Această lecție integratoare recapitulează **patru declinări noi** pe care A2
 | Spre munte | *mendi**rantz*** |
 | Spre casă | *etxe**rantz*** |
 | Spre sud | *hego**rantz*** |
-| Spre tine | *zu**ganantz*** (cu persoane, *-rantz* merge după *-gan-*, ca în *zugana*) |
+| Spre tine | *zu**ganantz*** (cu persoane, *-ntz* merge după *-gana*, ca în *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — M-am îndreptat spre casă.
 >

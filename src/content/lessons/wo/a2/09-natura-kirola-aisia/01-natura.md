@@ -40,6 +40,9 @@ exercises:
   prompt: Wàcc nanu kaw tund wi = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (yéeg) ↔ *jaitsi* (wàcc), ñaar yu tund: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

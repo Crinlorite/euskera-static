@@ -24,12 +24,12 @@ exercises:
   - id: ex-a2-na4-fb1
     type: fill-in-blank
     prompt: 'Me gusta sacar fotos = argazkiak ___ gustatzen zait.'
-    answers: [ateratzea, egitea]
+    answers: [ateratzea, egitea, hartzea]
     explanation: 'Atera → atera**tzea** (el sacar). Con gustatzen zait, el verbo va nominalizado en -tzea.'
   - id: ex-a2-na4-fb2
     type: fill-in-blank
     prompt: 'Mi afición favorita es viajar = nire ___ gogokoena bidaiatzea da.'
-    answers: [zaletasun, zaletasunik]
+    answers: [zaletasun, zaletasunik, afizio, afiziorik, hobby, hobbyrik]
     explanation: '*Zaletasuna* = la afición. "Nire zaletasun gogokoena" o "nire zaletasunik gogokoena" — ambas valen (superlativo con -ik, unidad 04).'
   - id: ex-a2-na4-fc
     type: flashcards

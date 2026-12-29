@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (because it ends in -n) = *joango*. The particle *-go* is used after a nasal consonant.'
 - id: ex-fut-fc
   type: flashcards

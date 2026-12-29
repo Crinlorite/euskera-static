@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (или *kanta egin*) = пея. *Txoriek… dute*: ергатив в множествено число — птиците "правят песен".'
 - id: ex-a2-na2-fc
   type: flashcards

@@ -41,6 +41,7 @@ exercises:
   prompt: Où est la gare ? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = gare/arrêt (de *gelditu*, s''arrêter). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

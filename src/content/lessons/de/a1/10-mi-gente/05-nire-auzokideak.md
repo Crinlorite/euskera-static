@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Meine Nachbarn sind sympathisch = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" oder \"jatorrak\" sind die beiden gebräuchlichsten Adjektive für „sympathisch/nett“ im Plural. Es geht auch \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Diese Lektion fasst alles aus Thema 10 zusammen. Hier übst du etwas Konkretes u
 Halte dich für jeden Nachbarn immer an diese Bausteine. Wenn du sie hast, ergibt sich die Beschreibung von selbst:
 
 1. **Vorstellung** — *Hau nire bizilaguna da. Bera X-koa da.* (woher er/sie kommt)
-2. **Alter / Familienstand** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Alter / Familienstand** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Beruf** — *Bera Y da.* oder *Y-an lan egiten du.*
 4. **Charakter** — *Oso jatorra da.* oder *Lasaia / Berritsua da.*
 5. **Eigenes Detail** — etwas, das du beobachtest: wann du ihn/sie siehst, was er/sie macht.

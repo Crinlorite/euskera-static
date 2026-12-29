@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pour un état passager (« aujourd'hui je suis fatiguée »), utilise *egon* + *nekatuta* (≠ *nekatua*). Avec *izan*, on dirait *nekatua naiz* ; *nekatuta naiz* est incorrect."
+  explanation: "Pour un état passager (« aujourd'hui je suis fatiguée »), utilise *egon* + *nekatuta*. Avec *izan*, on dirait *nekatua naiz* ; *nekatuta naiz* est incorrect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen est contente)

@@ -40,6 +40,9 @@ exercises:
   prompt: Hemos baixau d'a tuca = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (puyar) ↔ *jaitsi* (baixar), a parella d''o mont: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

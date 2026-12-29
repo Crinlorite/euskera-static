@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "我喜欢拍照 = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (拍照这件事)。和*gustatzen zait*一起使用时，动词需要用-tzea形式名词化。"
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = 爱好。“Nire zaletasun gogokoena”或“nire zaletasunik gogokoena”——两种说法都可以（-ik是最高级形式，见第04单元）。'
 - id: ex-a2-na4-fc
   type: flashcards

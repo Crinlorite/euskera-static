@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Kiskoromban fociztam = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "A múltbeli szokáshoz: *-tzen* végű ige + múlt idejű segédige. *Jokatu* = játszani (sportot): *futbolean jokatzen nuen*. A *futbolean egiten nuen* is jó."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Hasonlítsd össze a jelen időt és a folyamatos múltat:
 
 | Névmás | Folyamatos múlt | Magyar |
 |---|---|---|
-| ni | *…tzen* **nintzen** | jártam |
-| zu | *…tzen* **zinen** | jártál |
-| hura | *…tzen* **zen** | járt |
-| gu | *…tzen* **ginen** | jártunk |
-| zuek | *…tzen* **zineten** | jártatok |
-| haiek | *…tzen* **ziren** | jártak |
+| ni | *joaten* **nintzen** | jártam |
+| zu | *joaten* **zinen** | jártál |
+| hura | *joaten* **zen** | járt |
+| gu | *joaten* **ginen** | jártunk |
+| zuek | *joaten* **zineten** | jártatok |
+| haiek | *joaten* **ziren** | jártak |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Abban az időben Donostiában laktam.
 >
@@ -118,12 +118,12 @@ Hasonlítsd össze a jelen időt és a folyamatos múltat:
 
 | Névmás | Folyamatos múlt | Magyar |
 |---|---|---|
-| nik | *…tzen* **nuen** | én csináltam (szokásból) |
-| zuk | *…tzen* **zenuen** | te csináltad |
-| hark | *…tzen* **zuen** | ő csinálta |
-| guk | *…tzen* **genuen** | mi csináltuk |
-| zuek | *…tzen* **zenuten** | ti csináltátok |
-| haiek | *…tzen* **zuten** | ők csinálták |
+| nik | *egiten* **nuen** | én csináltam (szokásból) |
+| zuk | *egiten* **zenuen** | te csináltad |
+| hark | *egiten* **zuen** | ő csinálta |
+| guk | *egiten* **genuen** | mi csináltuk |
+| zuek | *egiten* **zenuten** | ti csináltátok |
+| haiek | *egiten* **zuten** | ők csinálták |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Az apa minden vasárnap különleges vacsorát készített.
 

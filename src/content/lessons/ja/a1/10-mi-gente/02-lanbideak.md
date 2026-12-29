@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "私は学生です = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "「Ikaslea」= 学生。覚えておきましょう：バスク語で「私はXです」は、名詞に冠詞「-a」を付けて「Ni X-a naiz」と言います。"
 - id: ex-10-02-fc
   type: flashcards

@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "나의 친구 무리 = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "\"Kuadrilla\"는 스페인어 \"cuadrilla\"에서 온 차용어이며, 바스크 지방 사회생활의 중심입니다."
 - id: ex-10-01-fc
   type: flashcards

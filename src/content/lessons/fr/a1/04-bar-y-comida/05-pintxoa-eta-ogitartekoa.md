@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Pour moi, une portion de fromage = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = portion ; avec *bat*, il perd le `-a`. La forme \"gazta errazioa\" (la portion de fromage) est également valide."
 - id: ex-pin-fc
   type: flashcards

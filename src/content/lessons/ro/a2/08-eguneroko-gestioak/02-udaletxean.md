@@ -45,6 +45,11 @@ exercises:
   prompt: Vreau să fac o programare = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = a face o programare. Vei auzi și *txanda eskatu* (a cere rândul).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Els meus veïns són simpàtics = *Nire bizilagunak* ___ *dira*."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" o \"jatorrak\" són els dos adjectius més utilitzats per a \"simpàtics/agradables\" en plural. També val \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Aquesta lliçó integra tot el del tema 10. Aquí practicaràs una cosa concreta
 Per a cada veí, segueix sempre aquestes peces. Si les tens, la descripció es construeix tota sola:
 
 1. **Presentació** — *Hau nire bizilaguna da. Bera X-koa da.* (d'on és)
-2. **Edat / estat civil** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Edat / estat civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Professió** — *Bera Y da.* o *Y-an lan egiten du.*
 4. **Caràcter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
 5. **Detall propi** — alguna cosa que tu observes: quan el veus, què fa.

@@ -97,7 +97,7 @@ exercises:
 | 習慣 | *ohitura* |
 | 焚き火 | *sua* |
 | 花火 | *su artifizialak* |
-| 夜祭り、野外パーティー | *berbena* |
+| 夜祭り、野外パーティー | *dantzaldia* |
 | 行列 | *prozesioa* |
 | コンテスト、競争 | *lehiaketa* |
 | 小旗、ガーランド | *banderatxoak* |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | 以前は、昔は | *lehen* |
 | 今は | *orain* |
-| 昔は、かつては | *garai batean* / *aspaldian* |
+| 昔は、かつては | *garai batean* / *antzina* |
 | 今日では | *gaur egun* |
 | 以前は...今は... | *Lehen... orain...* |
 | 数年前に | *Duela urte batzuk* |

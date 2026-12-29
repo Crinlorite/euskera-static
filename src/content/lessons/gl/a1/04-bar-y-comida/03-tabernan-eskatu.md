@@ -37,12 +37,16 @@ exercises:
   prompt: '"Tomarei un cortado" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "tomarei". É unha maneira moi común de pedir.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Queres café?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "queres". Patrón básico de oferta.'
 - id: ex-tab-fc
   type: flashcards

@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "«Сколько всё стоит?» = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* означает «всё»."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ exercises:
 | **Esnekiak** (молочные продукты) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (другое) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Как спросить, есть ли что-то (с помощью `-rik`)
+## Как спросить, есть ли что-то (с помощью `-(r)ik`)
 
-Чтобы спросить, есть ли в магазине какой-либо продукт, используйте **партитив `-rik`**:
+Чтобы спросить, есть ли в магазине какой-либо продукт, используйте **партитив `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — У тебя есть хлеб?
 - *Sagar**rik** ba al duzue?* — У вас есть яблоки?
@@ -106,7 +106,7 @@ exercises:
 - *Ez dago ogi**rik**.* — Хлеба нет.
 - *Ez daukat sagar**rik**.* — У меня нет яблок.
 
-> Партитив `-rik` используется с неопределёнными предметами в вопросах и в отрицаниях; в утверждении возвращается артикль (*Esnea behar dugu* — «нам нужно молоко»). Форма продукта идёт без артикля (*ogi**rik***, а не *ogiarik*).
+> Партитив `-(r)ik` используется с неопределёнными предметами в вопросах и в отрицаниях; в утверждении возвращается артикль (*Esnea behar dugu* — «нам нужно молоко»). Форма продукта идёт без артикля (*ogi**rik***, а не *ogiarik*).
 
 ## Распределяем покупки по магазинам
 

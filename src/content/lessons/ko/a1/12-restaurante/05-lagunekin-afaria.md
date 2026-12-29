@@ -30,7 +30,7 @@ exercises:
   options:
   - Ados, zer ordutan geratuko gara?
   - Ados, zer ordutan da?
-  - Ezin dut etorri
+  - Ezin naiz etorri
   - Eta zu, nor zara?
   answer: 0
   explanation: '*Ados* — 좋아. *Geratuko gara* — "우리 만날 거야" (*geratu*의 미래형).'
@@ -40,6 +40,7 @@ exercises:
   answers:
   - lana
   - Lana
+  - beharra
   explanation: '*Lana dut / lan egin behar dut* — "일이 있어 / 일해야 해".'
 - id: ex-laf-fb2
   type: fill-in-blank
@@ -47,6 +48,7 @@ exercises:
   answers:
   - Bederatzietan
   - bederatzietan
+  - '21:00etan'
   explanation: '*Bederatzietan* — "9시에" (시간을 나타내는 복수 처격).'
 - id: ex-laf-fc
   type: flashcards

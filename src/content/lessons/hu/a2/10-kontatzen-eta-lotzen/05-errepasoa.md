@@ -55,6 +55,8 @@ exercises:
   prompt: ISMÉTLÉS · Amikor kicsi voltam, strandra szoktam járni = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Múlt + -nean (denborazkoak) + ohi (szokás): txikia nintzen**ean**, joan **ohi** nintzen. Az egység két darabja együtt.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Mozgás (etorri) + cél = -tzera: ospatzera etorri gara. A tegnapi lecke az ünnep szolgálatában.'
 - id: ex-a2-ko5-fc
   type: flashcards

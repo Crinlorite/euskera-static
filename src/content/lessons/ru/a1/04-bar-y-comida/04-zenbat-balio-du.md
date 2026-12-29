@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Для «нескольких предметов» используется *ditut* вместо *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Для «нескольких предметов» обычно используется *ditut*; *dut* тоже правильно.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

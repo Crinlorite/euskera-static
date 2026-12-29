@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "我可以留个言吗？ = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = 留言。加上你已经学过的表示“能够”的 ahalera 形式 *dezaket*（我可以），动词用词根：**utz** dezaket。"
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: 我晚点打给你 = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko。注意NOR-NORI-NORK变位：deituko **dizut**（我将打给你）。'
 - id: ex-a2-ge3-fc
   type: flashcards

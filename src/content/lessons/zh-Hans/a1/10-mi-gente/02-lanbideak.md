@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "我是学生 = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "“Ikaslea” = 学生。请记住：在巴斯克语中，“我是X”说成“Ni X-a naiz”，即名词 + 冠词“-a”。"
 - id: ex-10-02-fc
   type: flashcards

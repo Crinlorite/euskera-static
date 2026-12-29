@@ -27,6 +27,7 @@ exercises:
   prompt: Vado a casa = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (a casa). Il suffisso -ra è il caso NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Dopo una consonante, il suffisso intercala una -e-: "Madril" → "Madrilera". Con i nomi di luogo va bene anche "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Andiamo al parco = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Cosa vuol dire "Zertara zoaz tabernara?"

@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = 직장. 방향을 나타내는 격인 NORA(-ra)와 함께 쓰여 *lanera* = "직장으로"가 됩니다.'
 - id: ex-05-ne-fc
   type: flashcards

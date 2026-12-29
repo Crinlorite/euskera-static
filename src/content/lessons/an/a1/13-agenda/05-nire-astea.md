@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "que viene". *Datorren astean* — "a semana que viene".'
 - id: ex-nast-fb2
   type: fill-in-blank

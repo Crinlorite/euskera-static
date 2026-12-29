@@ -37,6 +37,7 @@ exercises:
   prompt: Sono nervoso per l'esame = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Stati passeggeri con *egon*: *urduri nago* = sono nervoso/a.'
 - id: ex-a2-de5-fc
   type: flashcards

@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '"Banketxe" (bank) + sufiks -ra bu jëm = banketxera, "jëm bank bi".'
 - id: ex-hl-fc
   type: flashcards

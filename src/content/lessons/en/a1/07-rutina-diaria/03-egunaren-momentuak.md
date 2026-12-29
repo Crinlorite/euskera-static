@@ -38,6 +38,8 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
+  - arratsaldez
+  - arratsaldeetan
   explanation: '"Arratsalde" = afternoon; with the locative "-(e)an": *arratsaldean* (in the afternoon).'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -47,6 +49,7 @@ exercises:
   - Gauean
   - gauez
   - gauaz
+  - gauetan
   explanation: '"Gau" = night; with the locative "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

@@ -45,12 +45,15 @@ exercises:
   prompt: 我需要眼镜来阅读 = betaurrekoak behar ditut ___。
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 表目的：irakur(ri) + **-tzeko** = 为了阅读。
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: 我去买面包 = ogia ___ noa。
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa（我去，移动）+ eros(i) + **-tera** → erostera。去买。
 - id: ex-a2-ko4-fc
   type: flashcards

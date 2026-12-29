@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Podo probar estes pantalóns? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = probar(se). Con ahalera: probatu **ditzaket** ou, coa raíz, **proba ditzaket** (plural: a peza de roupa \"praka\" vai en plural, como en galego)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Quédame pequeno; quero cambialo = txikia geratzen zait; ___ nahi dut.
+  prompt: Quédame pequeno; quero cambialo = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = cambiar. *Geratzen zait* = quédame (NOR-NORI: a peza de roupa A MIN).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar r
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI puro: a peza de roupa (NOR) quédame A MIN (NORI). En plural: *geratzen zaizkit* (quédanme).
 

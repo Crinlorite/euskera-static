@@ -128,7 +128,7 @@ exercises:
 | جيهة الجبل | *mendi**rantz*** |
 | جيهة الدار | *etxe**rantz*** |
 | جيهة الجنوب | *hego**rantz*** |
-| جيهتك | *zu**ganantz*** (مع الناس، *-rantz* كتجي من بعد *-gan-*، بحال فـ *zugana*) |
+| جيهتك | *zu**ganantz*** (مع الناس، *-ntz* كتجي من بعد *-gana*، بحال فـ *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — مشيت جيهة الدار.
 >

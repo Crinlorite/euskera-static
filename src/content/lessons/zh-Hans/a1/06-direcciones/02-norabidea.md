@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: “Segi aurrera”或“jarraitu aurrera”——两者都可表示“直走”。
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ exercises:
 ## 常用短语
 
 - **Jo ezkerrera bidegurutzean.** — 在十字路口左转。
-- **Segi aurrera semaforora arte.** — 一直走到红绿灯处。
+- **Segi aurrera semafororaino.** — 一直走到红绿灯处。
 - **Zeharkatu zebra-bidea.** — 穿过人行横道。
 - **Igo eskailerak eta sartu eraikinean.** — 上楼梯，然后进入大楼。
 - **Jaitsi aldapa, eta gero jo eskuinera.** — 下坡，然后右转。
@@ -155,7 +160,7 @@ exercises:
 
 > — *Barkatu, **non dago** udaletxea?* — 不好意思，请问市政厅在哪里？
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — 一直走到红绿灯。在那里右转，穿过广场。市政厅就在教堂旁边。
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — 一直走到红绿灯。在那里右转，穿过广场。市政厅就在教堂旁边。
 >
 > — *Eta gertu **dago**?* — 离得近吗？
 >

@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"¿Cuánto ye too?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* significa \"too\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Enantes de salir, miramos la ñevera (*hozkailua*) y l'armariu (*armairua*). Lo 
 | **Esnekiak** (llácteos) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (otros) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Entrugar si hai daqué (con `-rik`)
+## Entrugar si hai daqué (con `-(r)ik`)
 
-Pa entrugar si una tienda tien un productu, usa'l **partitivu `-rik`**:
+Pa entrugar si una tienda tien un productu, usa'l **partitivu `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — ¿Tienes pan?
 - *Sagar**rik** ba al duzue?* — ¿Tenéis mazanes?
@@ -106,7 +106,7 @@ Y pa dicir que NUN hai:
 - *Ez dago ogi**rik**.* — Nun hai pan.
 - *Ez daukat sagar**rik**.* — Nun tengo mazanes.
 
-> El partitivu `-rik` úsase con coses indefiníes en preguntes y en negaciones; al afirmar vuélvese al artículu (*Esnea behar dugu* — "necesitamos lleche"). La forma del productu va ensin artículu (*ogi**rik***, non *ogiarik*).
+> El partitivu `-(r)ik` úsase con coses indefiníes en preguntes y en negaciones; al afirmar vuélvese al artículu (*Esnea behar dugu* — "necesitamos lleche"). La forma del productu va ensin artículu (*ogi**rik***, non *ogiarik*).
 
 ## Repartir la compra ente tiendes
 

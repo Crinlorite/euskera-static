@@ -46,6 +46,8 @@ exercises:
   prompt: Il est sept heures cinq = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Les minutes passées se disent avec « eta + nombre ». Cinq = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: « Gutxi » signifie « moins » dans les expressions de l'heure ; « gutxiago » est aussi accepté.
 - id: ex-02-ee-fc
   type: flashcards

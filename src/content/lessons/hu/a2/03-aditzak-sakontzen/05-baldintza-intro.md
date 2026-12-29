@@ -35,6 +35,7 @@ exercises:
   prompt: Ha holnap esik, nem megyek el = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Valós feltétel: *ba-* + jelen idejű segédige (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

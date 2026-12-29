@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = munka. A NORA esettel (-ra, irány): *lanera* = "munkába".'
 - id: ex-05-ne-fc
   type: flashcards

@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Мои соседи дружелюбные / приятные = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" или \"jatorrak\" — это два наиболее употребительных прилагательных для обозначения \"приятные/дружелюбные\" во множественном числе. Подходит и \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ exercises:
 Для каждого соседа всегда придерживайтесь этих частей. Если они у вас есть, описание сложится само собой:
 
 1. **Представление** — *Hau nire bizilaguna da. Bera X-koa da.* (откуда он/она)
-2. **Возраст / семейное положение** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Возраст / семейное положение** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Профессия** — *Bera Y da.* или *Y-an lan egiten du.*
 4. **Характер** — *Oso jatorra da.* или *Lasaia / Berritsua da.*
 5. **Личная деталь** — что-то, что вы наблюдаете: когда вы его/её видите, что он/она делает.

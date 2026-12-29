@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = travail. Avec le cas NORA (-ra, direction) : *lanera* = "au travail".'
 - id: ex-05-ne-fc
   type: flashcards

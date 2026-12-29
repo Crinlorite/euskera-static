@@ -172,7 +172,7 @@ Para cuenta en a coreografía:
 
 Una receta practica pa A2:
 
-1. **Marco temporal**: prencipia con un marcador (*Duela X urte... / X-ean...*).
+1. **Marco temporal**: prencipia con un marcador (*Duela X urte... / X-(e)an...*).
 2. **Escena**: describe en imperfecto cómo yera tot (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Feitos clau**: encadena en burutua os puntos d'a historia (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Conectors**: chita *lehenengo, gero, ondoren, bitartean, azkenean* pa que fluya.

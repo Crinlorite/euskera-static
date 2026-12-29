@@ -40,6 +40,9 @@ exercises:
   prompt: Hem baixat del cim = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (pujar) ↔ *jaitsi* (baixar), la parella de la muntanya: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pentru o stare trecătoare (\"azi sunt obosită\") folosește *egon* + *nekatuta* (≠ *nekatua*). Cu *izan* s-ar spune *nekatua naiz*; *nekatuta naiz* este incorect."
+  explanation: "Pentru o stare trecătoare (\"azi sunt obosită\") folosește *egon* + *nekatuta*. Cu *izan* s-ar spune *nekatua naiz*; *nekatuta naiz* este incorect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen este mulțumită)

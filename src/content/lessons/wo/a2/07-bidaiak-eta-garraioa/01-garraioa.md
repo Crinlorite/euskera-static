@@ -41,6 +41,7 @@ exercises:
   prompt: Fan la gaaru tren bi nekk? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = gaar/are (jóge *gelditu*, taxaw). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

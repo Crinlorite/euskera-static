@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "As a child, I used to play soccer = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "For a past habit: verb in *-tzen* + past auxiliary. *Jokatu* = to play (a sport): *futbolean jokatzen nuen*. *futbolean egiten nuen* also works."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ Compare present vs. imperfect:
 
 | Pronoun | Imperfect | English |
 |---|---|---|
-| ni | *…tzen* **nintzen** | I was going |
-| zu | *…tzen* **zinen** | you were going |
-| hura | *…tzen* **zen** | he/she was going |
-| gu | *…tzen* **ginen** | we were going |
-| zuek | *…tzen* **zineten** | you (pl.) were going |
-| haiek | *…tzen* **ziren** | they were going |
+| ni | *joaten* **nintzen** | I was going |
+| zu | *joaten* **zinen** | you were going |
+| hura | *joaten* **zen** | he/she was going |
+| gu | *joaten* **ginen** | we were going |
+| zuek | *joaten* **zineten** | you (pl.) were going |
+| haiek | *joaten* **ziren** | they were going |
 
 > *Garai hartan Donostian **bizi nintzen**.* — At that time, I lived in San Sebastián.
 >
@@ -119,12 +119,12 @@ Compare present vs. imperfect:
 
 | Pronoun | Imperfect | English |
 |---|---|---|
-| nik | *…tzen* **nuen** | I was doing it |
-| zuk | *…tzen* **zenuen** | you were doing it |
-| hark | *…tzen* **zuen** | he/she was doing it |
-| guk | *…tzen* **genuen** | we were doing it |
-| zuek | *…tzen* **zenuten** | you (pl.) were doing it |
-| haiek | *…tzen* **zuten** | they were doing it |
+| nik | *egiten* **nuen** | I was doing it |
+| zuk | *egiten* **zenuen** | you were doing it |
+| hark | *egiten* **zuen** | he/she was doing it |
+| guk | *egiten* **genuen** | we were doing it |
+| zuek | *egiten* **zenuten** | you (pl.) were doing it |
+| haiek | *egiten* **zuten** | they were doing it |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Dad used to prepare a special dinner every Sunday.
 

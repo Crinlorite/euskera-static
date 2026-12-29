@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Моя компания друзей = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "Слово \"Kuadrilla\" — это заимствование из испанского \"cuadrilla\", и в Стране Басков оно играет центральную роль в общественной жизни."
 - id: ex-10-01-fc
   type: flashcards

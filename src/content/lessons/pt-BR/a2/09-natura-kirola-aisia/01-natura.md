@@ -40,6 +40,9 @@ exercises:
   prompt: Descemos do cume = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (subir) ↔ *jaitsi* (descer), o par da montanha: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

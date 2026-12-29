@@ -61,6 +61,8 @@ exercises:
   answers:
   - Nondik
   - nondik
+  - Zer lekutatik
+  - Zein lekutatik
 - id: ex-nzt-fc
   type: flashcards
   cards:

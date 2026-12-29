@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (bo kończy się na -n) = *joango*. Partykuła to *-go* po spółgłosce nosowej.'
 - id: ex-fut-fc
   type: flashcards

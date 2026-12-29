@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "このズボンを試着してもいいですか？ = *praka hauek ___ ditzaket?*"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = 試着する。可能形（ahalera）では、*probatu **ditzaket***、語幹なら **proba ditzaket** となります（複数形：\"praka\" は複数形で使われます）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: 小さいです。交換したいです = *txikia geratzen zait; ___ nahi dut.*
+  prompt: 小さいです。交換したいです = *txiki geratzen zait; ___ nahi dut.*
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = 交換する。*Geratzen zait* = （サイズが）合う（NOR-NORI：服が私に）。'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — 純粋なNOR-NORIです。服（NOR）が私に（NORI）合う。複数形では *geratzen zaizkit*（それらが私に合う）となります。
 

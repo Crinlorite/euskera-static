@@ -128,7 +128,7 @@ exercises:
 | 山の方へ | *mendi**rantz*** |
 | 家の方へ | *etxe**rantz*** |
 | 南の方へ | *hego**rantz*** |
-| 君の方へ | *zu**ganantz*** (人の場合、*-rantz* は *zugana* のように *-gan-* の後に付きます) |
+| 君の方へ | *zu**ganantz*** (人の場合、*-ntz* は *zugana* のように *-gana* の後に付きます) |
 
 > *Etxe**rantz** abiatu nintzen.* — 家の方へ向かいました。
 >

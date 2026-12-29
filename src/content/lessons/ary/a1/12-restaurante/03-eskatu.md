@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"ليا / بالنسبة ليا\" (اللي موجه ليه الشي). هادي هي الطريقة الطبيعية ملي كاتطلبو فطبلة وحدة."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: باش تسول اللي معاك "وليك نتا؟" = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "ليك / بالنسبة ليك" (بأدب).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "فالثاني (للطبق الثاني)". *Haragia* — اللحم.'
 - id: ex-esk-fc
   type: flashcards

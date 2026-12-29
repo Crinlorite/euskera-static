@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (ou *jaitsi*, "descendre") = télécharger. Les deux s''utilisent.'
 - id: ex-a2-ge4-fc
   type: flashcards

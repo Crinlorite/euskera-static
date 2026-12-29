@@ -172,7 +172,7 @@ Figyeld meg a koreográfiát:
 
 Gyakorlati recept az A2 szinthez:
 
-1. **Időkeret**: kezdj egy időhatározóval (*Duela X urte... / X-ean...*).
+1. **Időkeret**: kezdj egy időhatározóval (*Duela X urte... / X-(e)an...*).
 2. **Jelenet**: folyamatos múltban írd le, milyen volt minden (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Kulcsesemények**: burutua-ban fűzd össze a történet pontjait (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Kötőszavak**: szórd meg *lehenengo, gero, ondoren, bitartean, azkenean* szavakkal, hogy gördülékeny legyen.

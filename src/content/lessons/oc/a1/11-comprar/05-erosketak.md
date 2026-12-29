@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Quant ei tot?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* signifique \"tot\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Abantes de sortir, guardam eth frigorific (*hozkailua*) e er armari (*armairua*)
 | **Esnekiak** (lactics) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (auti) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Demanar se i a quauquarren (damb `-rik`)
+## Demanar se i a quauquarren (damb `-(r)ik`)
 
-Entà demanar se ua botiga a un producte, utilize eth **partitiu `-rik`**:
+Entà demanar se ua botiga a un producte, utilize eth **partitiu `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — As pan?
 - *Sagar**rik** ba al duzue?* — Auetz pomes?
@@ -106,7 +106,7 @@ E entà díder que NON i a:
 - *Ez dago ogi**rik**.* — Non i a pan.
 - *Ez daukat sagar**rik**.* — Non èi pomes.
 
-> Eth partitiu `-rik` s'utilize damb causes indefinides en qüestions e en negacions; en afirmar se torne ar article (*Esnea behar dugu* — "auem besonh de lèit"). Era forma deth producte va sense article (*ogi**rik***, non *ogiarik*).
+> Eth partitiu `-(r)ik` s'utilize damb causes indefinides en qüestions e en negacions; en afirmar se torne ar article (*Esnea behar dugu* — "auem besonh de lèit"). Era forma deth producte va sense article (*ogi**rik***, non *ogiarik*).
 
 ## Repartir era crompa entre es botigues
 

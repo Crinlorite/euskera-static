@@ -37,6 +37,7 @@ exercises:
   prompt: Estou nervoso por causa da prova = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Estados passageiros com *egon*: *urduri nago* = estou nervoso/a.'
 - id: ex-a2-de5-fc
   type: flashcards

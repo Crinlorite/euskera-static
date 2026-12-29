@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-na2-fb2
     type: fill-in-blank
     prompt: 'Los pájaros cantan por la mañana = txoriek goizean ___ egiten dute.'
-    answers: [kantu, kanta]
+    answers: [kantu, kanta, txio, kantatu, abestu]
     explanation: '*Kantu egin* (o *kanta egin*) = cantar. *Txoriek… dute*: ergativo plural — los pájaros hacen canto.'
   - id: ex-a2-na2-fc
     type: flashcards

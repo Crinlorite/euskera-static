@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: 「Gabon」は夜に使われ、別れ際の「おやすみなさい」としても使えます。
 - id: ex-01-kaixo-mc3

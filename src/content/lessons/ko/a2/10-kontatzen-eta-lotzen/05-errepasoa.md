@@ -55,6 +55,8 @@ exercises:
   prompt: 복습 · 어렸을 때, 해변에 가곤 했다 = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: '과거 + `-nean` (시간) + `ohi` (습관): `txikia nintzen**ean**, joan **ohi** nintzen`. 이 단원에서 배운 두 가지 요소가 함께 쓰였습니다.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: '이동 (`etorri`) + 목적 = `-tzera`: `ospatzera etorri gara`. 어제 배운 내용이 파티를 위해 멋지게 쓰였네요.'
 - id: ex-a2-ko5-fc
   type: flashcards

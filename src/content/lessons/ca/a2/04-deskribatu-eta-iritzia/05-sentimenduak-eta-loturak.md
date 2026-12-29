@@ -37,6 +37,7 @@ exercises:
   prompt: Estic nerviós per l'examen = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Estats passatgers amb *egon*: *urduri nago* = estic nerviós/osa.'
 - id: ex-a2-de5-fc
   type: flashcards

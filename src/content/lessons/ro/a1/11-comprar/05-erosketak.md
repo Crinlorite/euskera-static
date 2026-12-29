@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Cât costă totul?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* înseamnă „totul”."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Această lecție integrează ceea ce am învățat în unitate. Vom alcătui o *
 | **Esnekiak** (lactate) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (altele) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Cum să întrebi dacă există ceva (cu `-rik`)
+## Cum să întrebi dacă există ceva (cu `-(r)ik`)
 
-Pentru a întreba dacă un magazin are un anumit produs, folosește **partitivul `-rik`**:
+Pentru a întreba dacă un magazin are un anumit produs, folosește **partitivul `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — Ai pâine?
 - *Sagar**rik** ba al duzue?* — Aveți mere?
@@ -106,7 +106,7 @@ Pentru a întreba dacă un magazin are un anumit produs, folosește **partitivul
 - *Ez dago ogi**rik**.* — Nu este pâine.
 - *Ez daukat sagar**rik**.* — Nu am mere.
 
-> Partitivul `-rik` se folosește cu lucruri nedefinite în întrebări și în negații; când afirmi se revine la articol (*Esnea behar dugu* — "avem nevoie de lapte"). Forma produsului este fără articol (*ogi**rik***, nu *ogiarik*).
+> Partitivul `-(r)ik` se folosește cu lucruri nedefinite în întrebări și în negații; când afirmi se revine la articol (*Esnea behar dugu* — "avem nevoie de lapte"). Forma produsului este fără articol (*ogi**rik***, nu *ogiarik*).
 
 ## Împărțirea cumpărăturilor pe magazine
 

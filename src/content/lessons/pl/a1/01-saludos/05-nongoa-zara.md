@@ -71,7 +71,7 @@ Ta lekcja omawia dwa często mylone pytania: **skąd jesteś** (pochodzenie) i *
 
 ## Pochodzenie: Nongoa zara? → ...koa naiz
 
-Aby zapytać o pochodzenie, użyj **Nongoa zara?** i odpowiedz, dodając do nazwy miejsca przyrostek **`-(e)ko`** (z rodzajnikiem: `-koa`):
+Aby zapytać o pochodzenie, użyj **Nongoa zara?** i odpowiedz, dodając do nazwy miejsca przyrostek **`-ko`** (z rodzajnikiem: `-koa`):
 
 | Miejsce | Pochodzenie |
 |---|---|
@@ -82,7 +82,7 @@ Aby zapytać o pochodzenie, użyj **Nongoa zara?** i odpowiedz, dodając do nazw
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Po **-n** lub **-l** *k* przyrostka przechodzi w *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Po pozostałych spółgłoskach zostaje *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Z praktyką przychodzi to naturalnie.
+> Po **-n** lub **-l** *k* przyrostka przechodzi w *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Po pozostałych spółgłoskach zostaje *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Z praktyką przychodzi to naturalnie.
 
 ## Miejsce zamieszkania: Non bizi zara? → ...n bizi naiz
 

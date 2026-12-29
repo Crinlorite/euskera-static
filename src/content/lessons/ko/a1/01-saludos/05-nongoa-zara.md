@@ -71,7 +71,7 @@ exercises:
 
 ## 출신: Nongoa zara? → ...koa naiz
 
-출신을 물을 때는 <strong>Nongoa zara?</strong>를 사용하고, 장소 + 접미사 <strong>`-(e)ko`</strong>로 답합니다 (관사와 함께: `-koa`):
+출신을 물을 때는 <strong>Nongoa zara?</strong>를 사용하고, 장소 + 접미사 <strong>`-ko`</strong>로 답합니다 (관사와 함께: `-koa`):
 
 | 장소 | 출신 |
 |---|---|
@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> **-n**이나 **-l** 뒤에서는 접미사의 *k*가 *g*로 바뀝니다: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. 그 밖의 자음 뒤에서는 *-ko*가 그대로입니다: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. 연습하다 보면 자연스러워질 거예요.
+> **-n**이나 **-l** 뒤에서는 접미사의 *k*가 *g*로 바뀝니다: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. 그 밖의 자음 뒤에서는 *-ko*가 그대로입니다: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. 연습하다 보면 자연스러워질 거예요.
 
 ## 거주지: Non bizi zara? → ...n bizi naiz
 

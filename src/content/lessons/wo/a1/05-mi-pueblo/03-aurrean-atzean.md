@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (téere yi nekk nañu ci kaw taabal bi).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" maanaam mooy, ci seen sàq:'

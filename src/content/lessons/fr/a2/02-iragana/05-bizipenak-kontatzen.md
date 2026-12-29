@@ -172,7 +172,7 @@ Remarque la chorégraphie :
 
 Une recette pratique pour le niveau A2 :
 
-1. **Cadre temporel** : commence par un marqueur (*Duela X urte... / X-ean...*).
+1. **Cadre temporel** : commence par un marqueur (*Duela X urte... / X-(e)an...*).
 2. **Scène** : décris à l'imparfait comment tout était (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Faits clés** : enchaîne les points de l'histoire au *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Connecteurs** : parsème ton récit de *lehenengo, gero, ondoren, bitartean, azkenean* pour plus de fluidité.

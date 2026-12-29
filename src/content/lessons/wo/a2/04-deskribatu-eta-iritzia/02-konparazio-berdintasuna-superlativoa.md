@@ -195,7 +195,7 @@ Kàddu yu bare:
 |---|---|
 | Konparatif (gën a X Y) | *Y baino X-**agoa*** |
 | Yam (ni X Y) | *Y bezain X* |
-| Yam bu dayo (X lu tollu ni Y) | *Yk adina X* |
+| Yam bu dayo (X lu tollu ni Y) | *Y adina X* |
 | Superlatif (bi gën a X) | *X-**ena*** |
 | Superlatif ci kurél | *Z-ko / Z-etan + X-**ena*** |
 

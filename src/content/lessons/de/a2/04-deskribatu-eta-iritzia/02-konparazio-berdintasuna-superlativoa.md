@@ -195,7 +195,7 @@ Typische Sätze:
 |---|---|
 | Komparativ (X-er als Y) | *Y baino X-**agoa*** |
 | Gleichheit (so X wie Y) | *Y bezain X* |
-| Gleichheit der Menge (so viel X wie Y) | *Yk adina X* |
+| Gleichheit der Menge (so viel X wie Y) | *Y adina X* |
 | Superlativ (der/die/das X-ste) | *X-**ena*** |
 | Superlativ in einer Gruppe | *Z-ko / Z-etan + X-**ena*** |
 

@@ -41,6 +41,7 @@ exercises:
   prompt: Unde este gara? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = gară/stație (de la *gelditu*, a se opri). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

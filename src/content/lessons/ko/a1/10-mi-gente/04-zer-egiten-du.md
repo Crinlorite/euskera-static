@@ -43,6 +43,8 @@ exercises:
   prompt: 40살이다 = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = 가지고 있다 (3인칭, 복수 목적어 — 나이는 복수로 셉니다).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ exercises:
 
 ## 간단한 일상
 
-누군가가 평소에 무엇을 하는지 묘사하려면, 집안일 단원에서 이미 본 **`-tzen` + du** 패턴을 복습하세요.
+누군가가 평소에 무엇을 하는지 묘사하려면, 집안일 단원에서 이미 본 **`-ten` / `-tzen` + du** 패턴을 복습하세요.
 
 - *Goizean **lana hasten du** zortzietan.* — 8시에 일을 시작합니다.
 - *Eguerdian **etxean bazkaltzen du**.* — 정오에 집에서 점심을 먹습니다.

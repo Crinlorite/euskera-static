@@ -47,6 +47,9 @@ exercises:
   - geratuko
   - geldituko
   - elkartuko
+  - bilduko
+  - batuko
+  - juntatuko
   explanation: '*Geratu* (vagy *gelditu*) = megbeszélni egy találkozót, maradni. Jövő időben: hatkor találkozunk? Mindkét alak jó.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

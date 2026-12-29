@@ -37,6 +37,7 @@ exercises:
   prompt: Toi nerviosu pol exame = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Estaos pasaxeros con *egon*: *urduri nago* = toi nerviosu/a.'
 - id: ex-a2-de5-fc
   type: flashcards

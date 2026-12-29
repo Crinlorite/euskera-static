@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* تأتي من *garagar* ("شعير") + *ardo*: حرفيًا "نبيذ الشعير".'
 - id: ex-edj-fc
   type: flashcards

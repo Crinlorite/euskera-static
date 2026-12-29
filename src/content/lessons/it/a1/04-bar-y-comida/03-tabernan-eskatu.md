@@ -37,12 +37,16 @@ exercises:
   prompt: '"Prenderò un macchiato" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "prenderò". È un modo molto comune per ordinare.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Vuoi del caffè?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "vuoi". Schema base per offrire qualcosa.'
 - id: ex-tab-fc
   type: flashcards

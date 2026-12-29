@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "나는 (여럿을) 가지고 있다" — "ukan"(가지다)의 NOR-NORK 형태.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ exercises:
 ## 자기소개에서 자주 쓰는 문장
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — 저는 대가족이에요: 남자 형제 두 명과 여자 형제 한 명이 있어요.
-- *Senide bakarra naiz.* — 저는 외동이에요.
+- *Seme bakarra / alaba bakarra naiz.* — 저는 외동이에요.
 - *Zure familia handia da?* — 대가족이에요?
 
 ## 나이

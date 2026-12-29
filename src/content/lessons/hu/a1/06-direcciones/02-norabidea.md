@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" vagy "jarraitu aurrera" — mindkettő jó arra, hogy "menj egyenesen".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 ## Mintamondatok
 
 - **Jo ezkerrera bidegurutzean.** — A kereszteződésnél fordulj balra.
-- **Segi aurrera semaforora arte.** — Menj egyenesen a lámpáig.
+- **Segi aurrera semafororaino.** — Menj egyenesen a lámpáig.
 - **Zeharkatu zebra-bidea.** — Kelj át a zebrán.
 - **Igo eskailerak eta sartu eraikinean.** — Menj fel a lépcsőn, és menj be az épületbe.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Menj le a lejtőn, aztán fordulj jobbra.
@@ -155,7 +160,7 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 
 > — *Barkatu, **non dago** udaletxea?* — Elnézést, hol van a városháza?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Menj egyenesen a lámpáig. Ott fordulj jobbra, és menj át a téren. A városháza a templom mellett van.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Menj egyenesen a lámpáig. Ott fordulj jobbra, és menj át a téren. A városháza a templom mellett van.
 >
 > — *Eta gertu **dago**?* — És közel van?
 >

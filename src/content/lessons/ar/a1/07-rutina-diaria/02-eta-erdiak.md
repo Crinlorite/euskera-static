@@ -46,6 +46,8 @@ exercises:
   prompt: إنها السابعة وخمس دقائق = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: تُقال الدقائق بعد تمام الساعة باستخدام «eta + عدد». خمسة = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: «Gutxi» تعني «إلا» عند الإخبار بالوقت؛ وتُقبل أيضًا «gutxiago».
 - id: ex-02-ee-fc
   type: flashcards

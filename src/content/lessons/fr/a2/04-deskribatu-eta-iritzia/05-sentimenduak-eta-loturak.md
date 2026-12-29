@@ -37,6 +37,7 @@ exercises:
   prompt: Je suis nerveux à cause de l'examen = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'États passagers avec *egon* : *urduri nago* = je suis nerveux/se.'
 - id: ex-a2-de5-fc
   type: flashcards

@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (vagy *kanta egin*) = énekelni. *Txoriek… dute*: többes számú ergatívusz — a madarak éneket csinálnak.'
 - id: ex-a2-na2-fc
   type: flashcards

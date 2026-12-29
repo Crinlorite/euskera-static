@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (ndax mu jeexee ci -n) = *joango*. Partikil bi mooy *-go* gannaaw konsonaa bu bakkan.'
 - id: ex-fut-fc
   type: flashcards

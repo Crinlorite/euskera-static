@@ -42,6 +42,7 @@ exercises:
   prompt: Ieri sera siamo stati al cinema = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = siamo stati.'
 - id: ex-a2-ir1-fc
   type: flashcards

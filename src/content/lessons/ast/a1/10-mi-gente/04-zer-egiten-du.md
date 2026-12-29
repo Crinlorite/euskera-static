@@ -43,6 +43,8 @@ exercises:
   prompt: Tien 40 años = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = tien (3ª persona, oxetu plural — los años cuéntense en plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Combinar l'oficiu col llugar ye lo que da consistencia a la presentación d'un v
 
 ## Una rutina cenciella
 
-Pa describir lo que fai daquién davezu, repasa'l patrón **`-tzen` + du** que yá vieres pa les xeres doméstiques:
+Pa describir lo que fai daquién davezu, repasa'l patrón **`-ten` / `-tzen` + du** que yá vieres pa les xeres doméstiques:
 
 - *Goizean **lana hasten du** zortzietan.* — Entama'l trabayu a les ocho.
 - *Eguerdian **etxean bazkaltzen du**.* — A mediudía come en casa.

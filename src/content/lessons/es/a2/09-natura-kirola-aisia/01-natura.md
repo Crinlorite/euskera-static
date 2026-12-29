@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-na1-fb2
     type: fill-in-blank
     prompt: 'Hemos bajado de la cumbre = gailurretik ___ gara.'
-    answers: [jaitsi]
+    answers: [jaitsi, beheratu, jautsi, beheititu]
     explanation: '*Igo* (subir) ↔ *jaitsi* (bajar), la pareja del monte: gailurrera igo, gailurretik jaitsi.'
   - id: ex-a2-na1-fc
     type: flashcards

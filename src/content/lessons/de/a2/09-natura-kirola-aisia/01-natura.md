@@ -40,6 +40,9 @@ exercises:
   prompt: Wir sind vom Gipfel herabgestiegen = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (hinaufsteigen) ↔ *jaitsi* (hinabsteigen), das Berg-Paar: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

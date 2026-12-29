@@ -36,6 +36,9 @@ exercises:
   answers:
   - zebilen
   - ibiltzen zen
+  - paseatzen zen
+  - paseatzen ari zen
+  - ibiltzen ari zen
   explanation: '*Zebilen* = passé synthétique de *ibili* pour *hura* (il/elle).'
 - id: ex-a2-ir3-fc
   type: flashcards

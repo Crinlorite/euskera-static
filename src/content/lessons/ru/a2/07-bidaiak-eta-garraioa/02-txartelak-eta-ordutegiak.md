@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "Во сколько отправляется следующий поезд? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (отправляться) в настоящем времени: zer ordutan **ateratzen** da? Для прибытия: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Автобус опаздывает = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = опаздывает (букв. «идёт с опозданием»). Глагол *ibili* также используется для описания работы чего-либо: *ondo dabil* (хорошо работает).'
 - id: ex-a2-bi2-fc
   type: flashcards

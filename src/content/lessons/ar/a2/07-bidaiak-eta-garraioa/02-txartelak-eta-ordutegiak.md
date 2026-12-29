@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "في أي ساعة يغادر القطار التالي؟ = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (يغادر) في صيغة الحاضر المعتاد: zer ordutan **ateratzen** da? للوصول: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: الحافلة متأخرة = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = متأخر. الفعل *ibili* يستخدم أيضاً للتعبير عن كيفية عمل شيء ما: *ondo dabil* (يعمل بشكل جيد).'
 - id: ex-a2-bi2-fc
   type: flashcards

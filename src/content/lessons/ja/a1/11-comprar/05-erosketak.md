@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "「全部でおいくらですか？」= Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* は「すべて」を意味します。"
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ exercises:
 | **Esnekiak** (乳製品) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (その他) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## 何かがあるか尋ねる (`-rik` を使って)
+## 何かがあるか尋ねる (`-(r)ik` を使って)
 
-店に商品があるか尋ねるには、**部分格の `-rik`** を使います：
+店に商品があるか尋ねるには、**部分格の `-(r)ik`** を使います：
 
 - *Ogi**rik** baduzu?* — パンはありますか？
 - *Sagar**rik** ba al duzue?* — りんごはありますか？
@@ -106,7 +106,7 @@ exercises:
 - *Ez dago ogi**rik**.* — パンはありません。
 - *Ez daukat sagar**rik**.* — りんごはありません。
 
-> 部分格の `-rik` は、質問と否定の中の不特定のものに使います。肯定では冠詞に戻ります（*Esnea behar dugu* — 「牛乳が必要です」）。商品の形は冠詞なしで使います (*ogi**rik*** であり、*ogiarik* ではありません)。
+> 部分格の `-(r)ik` は、質問と否定の中の不特定のものに使います。肯定では冠詞に戻ります（*Esnea behar dugu* — 「牛乳が必要です」）。商品の形は冠詞なしで使います (*ogi**rik*** であり、*ogiarik* ではありません)。
 
 ## 買い物を店ごとに分ける
 

@@ -28,7 +28,7 @@ exercises:
   - id: ex-nd-fb3
     type: fill-in-blank
     prompt: 'Pregunta: "¿Dónde está la farmacia?" = ___ dago botika?'
-    answers: [Non, non]
+    answers: [Non, non, Zein lekutan, Zein tokitan, Zer lekutan, Zer tokitan]
   - id: ex-nd-mc2
     type: multiple-choice
     prompt: '"Banketxean nago" significa…'

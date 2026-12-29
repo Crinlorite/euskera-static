@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (porque termina em -n) = *joango*. A partícula é *-go* depois de consoante nasal.'
 - id: ex-fut-fc
   type: flashcards

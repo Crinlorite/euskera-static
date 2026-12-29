@@ -172,7 +172,7 @@ exercises:
 
 给A2水平学习者的实用方法：
 
-1. **时间背景**：用一个时间标记开始（*Duela X urte... / X-ean...*）。
+1. **时间背景**：用一个时间标记开始（*Duela X urte... / X-(e)an...*）。
 2. **场景**：用未完成时描述当时的一切（*bizi nintzen, lan egiten nuen, urruti nengoen...*）。
 3. **关键事件**：用burutua串联故事的要点（*ezagutu nuen, joan ginen, hasi nintzen...*）。
 4. **连接词**：点缀使用 *lehenengo, gero, ondoren, bitartean, azkenean* 使叙述流畅。

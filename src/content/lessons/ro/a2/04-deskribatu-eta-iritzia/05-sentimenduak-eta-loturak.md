@@ -37,6 +37,7 @@ exercises:
   prompt: Sunt agitat din cauza examenului = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Stări trecătoare cu *egon*: *urduri nago* = sunt agitat/agitată.'
 - id: ex-a2-de5-fc
   type: flashcards

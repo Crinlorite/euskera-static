@@ -45,12 +45,15 @@ exercises:
   prompt: Szemüveg kell az olvasáshoz = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Cél: irakur(ri) + **-tzeko** = az olvasáshoz.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Kenyeret megyek venni = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (megyek, mozgás) + eros(i) + **-tera** → erostera. Venni.
 - id: ex-a2-ko4-fc
   type: flashcards

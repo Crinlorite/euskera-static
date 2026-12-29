@@ -128,7 +128,7 @@ Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta 
 | Escontra'l monte | *mendi**rantz*** |
 | Escontra casa | *etxe**rantz*** |
 | Escontra'l sur | *hego**rantz*** |
-| Escontra ti | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Escontra ti | *zu**ganantz*** (con personas, *-ntz* va detrás de *-gana*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Dirixime escontra casa.
 >

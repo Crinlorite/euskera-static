@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "j''ai (plusieurs choses)" — verbe "ukan" avec un objet pluriel.'
 - id: ex-09-02-fc
   type: flashcards

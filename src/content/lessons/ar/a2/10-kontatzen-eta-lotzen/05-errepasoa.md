@@ -55,6 +55,8 @@ exercises:
   prompt: مراجعة · عندما كنت صغيرة، كنت أعتاد الذهاب إلى الشاطئ = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'ماضٍ + -nean (ظرف زمان) + ohi (عادة): txikia nintzen**ean**, joan **ohi** nintzen. قطعتان من الوحدة، معًا.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'حركة (etorri) + غاية = -tzera: ospatzera etorri gara. درس الأمس في خدمة الاحتفال.'
 - id: ex-a2-ko5-fc
   type: flashcards

@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Ndongo laa = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = ndongo. Fàttaliku: ci euskera \"man X laa\" dees na ko wax \"Ni X-a naiz\", ak tur + artikul \"-a\"."
 - id: ex-10-02-fc
   type: flashcards

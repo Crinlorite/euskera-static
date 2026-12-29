@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (aufwachen) → habituale Form ___ (mit der Endung des habitualen Aspekts).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Verben, die auf -tu/-du enden, ersetzen diese Endung für den habitualen Aspekt durch „-tzen“: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (essen) → habituale Form ___ (mit der Endung des habitualen Aspekts).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Verben, die auf -n enden, ändern sich: ja**n** → ja**ten** (nicht „janten“). Die Regel: finales -n → „-ten“.'
 - id: ex-04-ee-mp
   type: match-pairs

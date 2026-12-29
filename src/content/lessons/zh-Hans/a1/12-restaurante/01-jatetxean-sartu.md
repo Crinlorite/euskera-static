@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — 疑问属格：“谁的？”。*Noren izenean?* 是标准说法。'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau*（晚上）+ *-rako*（为了）→ *gauerako* — “为了晚上”。'
 - id: ex-jat1-fc
   type: flashcards

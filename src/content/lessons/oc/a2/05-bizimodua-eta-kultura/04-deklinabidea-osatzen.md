@@ -128,7 +128,7 @@ Aguesta leccion integradora repasse **quate declinacions naues** que A2 hig ath 
 | Cap ara montanha | *mendi**rantz*** |
 | Cap a casa | *etxe**rantz*** |
 | Cap ath sud | *hego**rantz*** |
-| Cap a tu | *zu**ganantz*** (damb persones, *-rantz* va darrèr de *-gan-*, coma en *zugana*) |
+| Cap a tu | *zu**ganantz*** (damb persones, *-ntz* va darrèr de *-gana*, coma en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Me dirigí cap a casa.
 >

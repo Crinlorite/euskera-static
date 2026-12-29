@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "'전부 얼마예요?' = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena*는 '전부'를 의미합니다."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ exercises:
 | **Esnekiak** (유제품) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (기타) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## 무엇이 있는지 물어보기 (`-rik` 사용)
+## 무엇이 있는지 물어보기 (`-(r)ik` 사용)
 
-가게에 어떤 물건이 있는지 물어볼 때는 <strong>부분격 `-rik`</strong>을 사용합니다:
+가게에 어떤 물건이 있는지 물어볼 때는 <strong>부분격 `-(r)ik`</strong>을 사용합니다:
 
 - *Ogi**rik** baduzu?* — 빵 있어요?
 - *Sagar**rik** ba al duzue?* — 사과 있나요?
@@ -106,7 +106,7 @@ exercises:
 - *Ez dago ogi**rik**.* — 빵이 없어요.
 - *Ez daukat sagar**rik**.* — 저는 사과가 없어요.
 
-> 부분격 `-rik`은 질문과 부정의 불특정한 것에 쓰입니다. 긍정하면 관사로 돌아갑니다(*Esnea behar dugu* — "우유가 필요해요"). 이때 명사는 관사 없이 사용됩니다 (*ogi**rik***, *ogiarik* 아님).
+> 부분격 `-(r)ik`은 질문과 부정의 불특정한 것에 쓰입니다. 긍정하면 관사로 돌아갑니다(*Esnea behar dugu* — "우유가 필요해요"). 이때 명사는 관사 없이 사용됩니다 (*ogi**rik***, *ogiarik* 아님).
 
 ## 가게별로 살 물건 나누기
 

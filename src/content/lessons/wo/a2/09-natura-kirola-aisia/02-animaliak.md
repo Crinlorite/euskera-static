@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (walla *kanta egin*) = woy. *Txoriek… dute*: ergatif plireer — picc yi di def woy.'
 - id: ex-a2-na2-fc
   type: flashcards

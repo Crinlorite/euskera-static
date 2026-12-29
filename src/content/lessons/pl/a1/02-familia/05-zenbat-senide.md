@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "ja mam (kilka rzeczy/osób)" — forma czasownika "ukan" (mieć) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ Tutaj pojawia się pierwsza forma czasownika **ukan** (mieć), którą dokładni
 ## Typowe zdania przy przedstawianiu się
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Mam dużą rodzinę: dwóch braci i jedną siostrę.
-- *Senide bakarra naiz.* — Jestem jedynakiem.
+- *Seme bakarra / alaba bakarra naiz.* — Jestem jedynakiem.
 - *Zure familia handia da?* — Czy twoja rodzina jest duża?
 
 ## Wiek

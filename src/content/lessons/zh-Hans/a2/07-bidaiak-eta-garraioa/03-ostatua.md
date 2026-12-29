@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "我预订了两晚 = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = 预订。*Bi gautarako* = 两晚（目的格：与 *bi* 连用时，*gau* 用不定形式，*gau-tarako*）。"
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: 几点必须退房？ = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = 房间。*Utzi behar da* = 必须离开（它）—— 也就是我们常说的退房。'
 - id: ex-a2-bi3-fc
   type: flashcards

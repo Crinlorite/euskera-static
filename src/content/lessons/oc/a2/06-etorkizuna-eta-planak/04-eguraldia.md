@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'Era prevision utilize *egin* en futur: euria/elurra **egingo du**. Fixa-t''i: eth temps "hè" ploja en basc.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

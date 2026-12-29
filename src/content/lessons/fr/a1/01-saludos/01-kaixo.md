@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: « Gabon » s'utilise le soir, et aussi pour dire « bonne nuit » en partant.
 - id: ex-01-kaixo-mc3

@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Lubię robić zdjęcia = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (robienie). Z *gustatzen zait* czasownik przyjmuje formę rzeczownikową z końcówką -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = hobby. "Nire zaletasun gogokoena" lub "nire zaletasunik gogokoena" — obie formy są poprawne (stopień najwyższy z -ik, rozdział 04).'
 - id: ex-a2-na4-fc
   type: flashcards

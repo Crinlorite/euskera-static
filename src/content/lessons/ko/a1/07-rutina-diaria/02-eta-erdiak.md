@@ -46,6 +46,8 @@ exercises:
   prompt: 7시 5분입니다 = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: 정각에서 분이 지났을 때는 "eta + 숫자" 형식으로 말합니다. 5는 bost입니다.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi"는 시간 표현에서 ''...분 전''을 의미합니다. "gutxiago"도 허용됩니다.'
 - id: ex-02-ee-fc
   type: flashcards

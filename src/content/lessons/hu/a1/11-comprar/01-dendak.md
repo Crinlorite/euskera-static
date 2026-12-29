@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "A hentesüzlet = ___ (teljes szó, egyes számban, névelővel)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "A *haragi* (hús) + *-tegi* (hely; egyes szavakban, *n* vagy *l* után, *-degi*) + *-a* (névelő) szavakból."
 - id: ex-dendak-fc
   type: flashcards

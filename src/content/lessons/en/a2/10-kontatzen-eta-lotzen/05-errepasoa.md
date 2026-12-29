@@ -55,6 +55,8 @@ exercises:
   prompt: REVIEW · When I was little, I used to go to the beach = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Past tense + -nean (temporal) + ohi (habit): txikia nintzen**ean**, joan **ohi** nintzen. Two pieces from the unit, together.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Movement (etorri) + purpose = -tzera: ospatzera etorri gara. Yesterday''s lesson, at the service of the party.'
 - id: ex-a2-ko5-fc
   type: flashcards

@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: „Gabon” se folosește noaptea, dar și ca „noapte bună” la despărțire.
 - id: ex-01-kaixo-mc3

@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: لـ "عدة أشياء" نستخدم *ditut* بدلاً من *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'لـ "عدة أشياء" الأكثر استعمالاً هو *ditut*، و*dut* صحيح أيضاً.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

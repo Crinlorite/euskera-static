@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (lub *kanta egin*) = śpiewać. *Txoriek… dute*: ergatyw w liczbie mnogiej — ptaki „robią śpiew”.'
 - id: ex-a2-na2-fc
   type: flashcards

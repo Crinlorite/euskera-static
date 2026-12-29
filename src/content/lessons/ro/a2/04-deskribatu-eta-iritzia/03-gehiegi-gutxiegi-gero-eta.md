@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 'Sufixul -egi adăugat la adjectiv + -a final: *handi → handiegia* = prea mare.'
 - id: ex-a2-de3-fc
   type: flashcards

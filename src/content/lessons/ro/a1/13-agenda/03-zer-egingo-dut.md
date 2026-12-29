@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (pentru că se termină în -n) = *joango*. Particula este *-go* după consoană nazală.'
 - id: ex-fut-fc
   type: flashcards

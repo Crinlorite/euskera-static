@@ -97,7 +97,7 @@ Esta lição te dá as ferramentas para falar sobre **festas e costumes** e para
 | Costume | *ohitura* |
 | Fogueira | *sua* |
 | Fogos de artifício | *su artifizialak* |
-| Festa popular | *berbena* |
+| Festa popular | *dantzaldia* |
 | Procissão | *prozesioa* |
 | Concurso | *lehiaketa* |
 | Bandeirinhas | *banderatxoak* |
@@ -125,7 +125,7 @@ A comparação cultural passa por estas duas palavras:
 |---|---|
 | Antes | *lehen* |
 | Agora | *orain* |
-| Antigamente | *garai batean* / *aspaldian* |
+| Antigamente | *garai batean* / *antzina* |
 | Hoje em dia | *gaur egun* |
 | Antes... agora... | *Lehen... orain...* |
 | Há alguns anos | *Duela urte batzuk* |

@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '"Banketxe" (банк) + суффикс направления -ra = banketxera, «в банк».'
 - id: ex-hl-fc
   type: flashcards

@@ -37,6 +37,7 @@ exercises:
   prompt: I'm nervous about the exam = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Temporary states with *egon*: *urduri nago* = I''m nervous.'
 - id: ex-a2-de5-fc
   type: flashcards

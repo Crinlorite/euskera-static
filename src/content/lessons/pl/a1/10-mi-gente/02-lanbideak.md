@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Jestem studentem/studentką = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "„Ikaslea” = student/ka. Pamiętaj: w języku baskijskim „jestem X” mówi się „Ni X-a naiz”, z rzeczownikiem + rodzajnikiem „-a”."
 - id: ex-10-02-fc
   type: flashcards

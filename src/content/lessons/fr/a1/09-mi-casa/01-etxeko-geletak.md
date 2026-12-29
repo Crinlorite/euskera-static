@@ -50,6 +50,8 @@ exercises:
   prompt: '« La chambre » en basque = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: « Logela » = « lo » (sommeil) + « gela » (salle).
 - id: ex-09-01-fc
   type: flashcards

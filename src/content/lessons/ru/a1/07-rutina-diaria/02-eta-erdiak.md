@@ -46,6 +46,8 @@ exercises:
   prompt: Семь часов пять минут = *Zazpiak eta ___ dira*.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Минуты после часа обозначаются конструкцией *eta + число*. Пять = *bost*.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '*Gutxi* означает «без» в выражениях, обозначающих время; допускается и *gutxiago*.'
 - id: ex-02-ee-fc
   type: flashcards

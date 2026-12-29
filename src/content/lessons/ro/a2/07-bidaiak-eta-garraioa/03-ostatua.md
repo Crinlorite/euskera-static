@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Am făcut o rezervare pentru două nopți = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = a face o rezervare. *Bi gautarako* = pentru două nopți (destinativ: cu *bi*, *gau* stă la nedefinit, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: La ce oră trebuie eliberată camera? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = camera. *Utzi behar da* = trebuie eliberată — check-out-ul obișnuit.'
 - id: ex-a2-bi3-fc
   type: flashcards

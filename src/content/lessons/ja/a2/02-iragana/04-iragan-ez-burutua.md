@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "子供の頃サッカーをしていました = *Txikitan futbolean* ___ *nuen*."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "過去の習慣には、動詞の *-tzen* 形 + 過去の助動詞を使います。*Jokatu* = （スポーツを）する：*futbolean jokatzen nuen*。*futbolean egiten nuen* も使えます。"
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ exercises:
 
 | 人称代名詞 | 半過去 | 日本語 |
 |---|---|---|
-| ni | *…tzen* **nintzen** | 私は行っていた |
-| zu | *…tzen* **zinen** | 君は行っていた |
-| hura | *…tzen* **zen** | 行っていた |
-| gu | *…tzen* **ginen** | 私たちは行っていた |
-| zuek | *…tzen* **zineten** | 君たちは行っていた |
-| haiek | *…tzen* **ziren** | 彼らは行っていた |
+| ni | *joaten* **nintzen** | 私は行っていた |
+| zu | *joaten* **zinen** | 君は行っていた |
+| hura | *joaten* **zen** | 行っていた |
+| gu | *joaten* **ginen** | 私たちは行っていた |
+| zuek | *joaten* **zineten** | 君たちは行っていた |
+| haiek | *joaten* **ziren** | 彼らは行っていた |
 
 > *Garai hartan Donostian **bizi nintzen**.* — その頃、私はサン・セバスティアンに住んでいました。
 >
@@ -119,12 +119,12 @@ exercises:
 
 | 人称代名詞 | 半過去 | 日本語 |
 |---|---|---|
-| nik | *…tzen* **nuen** | 私はそれをしていた |
-| zuk | *…tzen* **zenuen** | 君はそれをしていた |
-| hark | *…tzen* **zuen** | 彼・彼女はそれをしていた |
-| guk | *…tzen* **genuen** | 私たちはそれをしていた |
-| zuek | *…tzen* **zenuten** | 君たちはそれをしていた |
-| haiek | *…tzen* **zuten** | 彼らはそれをしていた |
+| nik | *egiten* **nuen** | 私はそれをしていた |
+| zuk | *egiten* **zenuen** | 君はそれをしていた |
+| hark | *egiten* **zuen** | 彼・彼女はそれをしていた |
+| guk | *egiten* **genuen** | 私たちはそれをしていた |
+| zuek | *egiten* **zenuten** | 君たちはそれをしていた |
+| haiek | *egiten* **zuten** | 彼らはそれをしていた |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — 父は毎週日曜日に特別な夕食を準備していました。
 

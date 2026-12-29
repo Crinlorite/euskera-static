@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (يستيقظ) → الصيغة الاعتيادية ___ (مع لاحقة الصيغة الاعتيادية).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'الأفعال التي تنتهي بـ -tu/-du تتحول نهايتها هذه إلى "-tzen" في الصيغة الاعتيادية: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (يأكل) → الصيغة الاعتيادية ___ (مع نهاية الصيغة الاعتيادية).
   answers:
   - jaten
+  - jaten dut
   explanation: 'الأفعال التي تنتهي بـ -n تتغير: ja**n** → ja**ten** (وليس "janten"). القاعدة: -n النهائية → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

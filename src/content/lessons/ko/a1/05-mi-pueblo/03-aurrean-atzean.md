@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (책들이 책상 위에 있습니다).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han"은 각각 무슨 뜻일까요:'

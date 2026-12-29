@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "下一班火车几点出发？ = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera*（出发）的一般现在时是：zer ordutan **ateratzen** da? 表示到达时用 *iristen da*。"
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: 巴士晚点了 = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = 晚点了。动词 *ibili* 也可以用来描述运行状况，例如：*ondo dabil*（运行良好）。'
 - id: ex-a2-bi2-fc
   type: flashcards

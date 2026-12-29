@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "ليا أنا، واحد الحصة ديال الفرماج = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = حصة (طبسيل للمشاركة)؛ مع *bat* كتطيح ليها `-a`. الشكل \"gazta errazioa\" (الحصة ديال الفرماج) حتى هو صحيح."
 - id: ex-pin-fc
   type: flashcards

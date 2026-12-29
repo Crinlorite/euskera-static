@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Dla stanu przejściowego (\"dziś jestem zmęczona\") użyj *egon* + *nekatuta* (≠ *nekatua*). Z *izan* powiedziałoby się *nekatua naiz*; *nekatuta naiz* jest niepoprawne."
+  explanation: "Dla stanu przejściowego (\"dziś jestem zmęczona\") użyj *egon* + *nekatuta*. Z *izan* powiedziałoby się *nekatua naiz*; *nekatuta naiz* jest niepoprawne."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen jest zadowolona)

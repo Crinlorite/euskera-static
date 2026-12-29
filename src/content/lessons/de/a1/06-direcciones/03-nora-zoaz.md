@@ -27,6 +27,7 @@ exercises:
   prompt: Ich gehe nach Hause = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (nach Hause). Das Suffix -ra ist der Fall NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Nach einem Konsonanten wird das Suffix mit -e- erweitert: "Madril" → "Madrilera". Bei Ortsnamen ist auch „Madrila“ richtig.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Wir gehen in den Park = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Was bedeutet „Zertara zoaz tabernara?“

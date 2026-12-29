@@ -34,7 +34,7 @@ exercises:
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
   prompt: "我能做这个 = Hau egin ___ ."
-  answers: ["dezaket", "ahal dut"]
+  answers: ["dezaket", "ahal dut", ahal dezaket]
   explanation: "*Dezaket* = “我能做它（NOR-NORK ahalera）”。也可以用 *ahal dut*：*Hau egin ahal dut*。"
 - id: ex-a2-ad4-fc
   type: flashcards

@@ -35,6 +35,7 @@ exercises:
   prompt: Wenn es morgen regnet, gehe ich nicht = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Realer Konditional: *ba-* + Hilfsverb im Präsens (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

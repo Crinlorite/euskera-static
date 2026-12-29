@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (a könyvek az asztalon vannak).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: 'A "Hemen", "hor", "han" jelentése sorrendben:'

@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"per me\" (destinatario). È la formula naturale quando si ordina in compagnia."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Per chiedere "e per te?" al tuo commensale = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "per te" (formale/informale singolare).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "come secondo (per il secondo piatto)". *Haragia* — la carne.'
 - id: ex-esk-fc
   type: flashcards

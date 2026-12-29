@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (ou *kanta egin*) = chanter. *Txoriek… dute* : ergatif pluriel — les oiseaux font le chant.'
 - id: ex-a2-na2-fc
   type: flashcards

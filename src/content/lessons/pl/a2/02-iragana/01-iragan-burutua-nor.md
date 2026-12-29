@@ -42,6 +42,7 @@ exercises:
   prompt: Zeszłej nocy byliśmy w kinie = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = byliśmy.'
 - id: ex-a2-ir1-fc
   type: flashcards

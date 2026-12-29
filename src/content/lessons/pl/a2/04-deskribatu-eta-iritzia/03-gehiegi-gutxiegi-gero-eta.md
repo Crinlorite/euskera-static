@@ -37,6 +37,8 @@ exercises:
   answers:
   - handiegia
   - handiegi
+  - sobera handia
+  - lar handia
   explanation: 'Sufiks -egi do przymiotnika + końcowe -a: *handi → handiegia* = za duży.'
 - id: ex-a2-de3-fc
   type: flashcards

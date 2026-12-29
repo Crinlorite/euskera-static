@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Es mèns vesins son simpatics = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" o \"jatorrak\" son es dus adjectius mès utilizadi entà \"simpatics/agradables\" en plurau. Tanben vau \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Aguesta leccion intègre tot çò deth tèma 10. Ací practiques quauquarren de 
 Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se bastís sola:
 
 1. **Presentacion** — *Hau nire bizilaguna da. Bera X-koa da.* (d'on ei)
-2. **Edat / estat civil** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Edat / estat civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Profession** — *Bera Y da.* o *Y-an lan egiten du.*
 4. **Caractèr** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
 5. **Detalhs pròpis** — quauquarren qu'observes tu: quan lo ves, qué hè.

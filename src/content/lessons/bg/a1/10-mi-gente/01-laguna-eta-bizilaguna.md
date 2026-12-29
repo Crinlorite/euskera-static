@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Моята компания (група приятели) = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "\"Kuadrilla\" е заемка от испанското \"cuadrilla\" и в Euskal Herria е централна част от обществения живот."
 - id: ex-10-01-fc
   type: flashcards

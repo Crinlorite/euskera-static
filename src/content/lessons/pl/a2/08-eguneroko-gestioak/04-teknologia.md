@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (lub *jaitsi*, „zejść / ściągnąć”) = pobierać. Używa się obu form.'
 - id: ex-a2-ge4-fc
   type: flashcards

@@ -36,6 +36,7 @@ exercises:
   prompt: '"Mediu quilu de tomate" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "mediu quilu". *Erdi* (mediu) va DETRÁS de la unidá, al revés que n''asturianu.'
 - id: ex-neur-fb2
   type: fill-in-blank

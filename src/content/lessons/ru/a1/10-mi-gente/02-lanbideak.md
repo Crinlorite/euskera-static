@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Я студент = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = студент. Помните: в баскском языке «я X» говорится как «Ni X-a naiz», где к существительному добавляется артикль «-a»."
 - id: ex-10-02-fc
   type: flashcards

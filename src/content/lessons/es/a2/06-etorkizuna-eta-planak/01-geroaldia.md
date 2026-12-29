@@ -35,7 +35,7 @@ exercises:
   - id: ex-a2-et1-fb2
     type: fill-in-blank
     prompt: 'Mañana estaré en casa = bihar etxean ___ naiz. (egon)'
-    answers: [egongo]
+    answers: [egongo, egonen]
     explanation: 'Egon → ego**ngo** (participio en -n + go). Con *egon* el auxiliar es NOR: egongo naiz, egongo da…'
   - id: ex-a2-et1-fc
     type: flashcards

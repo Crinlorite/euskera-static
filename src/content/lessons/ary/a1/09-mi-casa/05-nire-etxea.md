@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "الدار ديالي فيها الضو = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = فيه الضو (من \"argi\" = الضو + اللاحقة -tsu ديال الكثرة). وحتى \"argia\" صالحة."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ exercises:
 
 ها نص ساهل كيوصف دار. قراه بصوت عالي ورد البال للأنماط.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ exercises:
 3. **Zenbat gela ditu?** (شحال من بيت؟) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (شنو كاين؟) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## مفردات الختام
 

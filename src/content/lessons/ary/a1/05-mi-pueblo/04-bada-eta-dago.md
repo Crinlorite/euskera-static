@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "إيه، كاين = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = \"bai dago\" ملصوقين: هادا هو الجواب بالإيجاب العادي على \"ba al dago…?\". وحتى \"badaude\" (إلا كانو بزاف) و\"bada\" صالحين."
 - id: ex-bd-fb2
   type: fill-in-blank

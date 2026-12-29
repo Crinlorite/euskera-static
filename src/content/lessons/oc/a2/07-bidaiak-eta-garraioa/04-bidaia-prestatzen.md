@@ -45,12 +45,17 @@ exercises:
   prompt: Meterè eth banhador ena maleta = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (méter) + -ko = sartuko. Eth sòn contrari: *atera* (trèir) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: È intencion de visitar tres musèus = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Repàs dera unitat 06: *-tzeko asmoa dut* = è intencion de. Es viatges son terren pur d''intencions.'
 - id: ex-a2-bi4-fc
   type: flashcards

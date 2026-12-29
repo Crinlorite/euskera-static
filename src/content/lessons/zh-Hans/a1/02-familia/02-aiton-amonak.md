@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "我的祖父母 = nire ___。"
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "“Aitona-amonak” 组合了 aitona + amona 的复数形式——这是巴斯克语中指代成对人物的常见用法。"
 - id: ex-aa-mc1
   type: multiple-choice

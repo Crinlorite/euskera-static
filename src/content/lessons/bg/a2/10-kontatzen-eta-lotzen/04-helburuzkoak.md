@@ -45,12 +45,15 @@ exercises:
   prompt: Трябват ми очила за четене = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Цел: irakur(ri) + **-tzeko** = за четене.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Отивам да купя хляб = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (отивам, движение) + eros(i) + **-tera** → erostera. Да купя.
 - id: ex-a2-ko4-fc
   type: flashcards

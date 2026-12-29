@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "аз имам (няколко неща)" — форма на "ukan" (имам) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ exercises:
 ## Типични изречения при представяне
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Имам голямо семейство: двама братя и една сестра.
-- *Senide bakarra naiz.* — Единствено дете съм.
+- *Seme bakarra / alaba bakarra naiz.* — Единствено дете съм.
 - *Zure familia handia da?* — Голямо ли е семейството ти?
 
 ## Възраст

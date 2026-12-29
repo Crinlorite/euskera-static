@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "Casa mea este luminoasă = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "„Argitsua” = luminos/luminoasă (de la „argi” = lumină + sufixul -tsu de abundență). Merge și „argia”."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ Această lecție integrează tot ce ține de tema 9: camerele, mobilierul, trebu
 
 Iată un text simplu care descrie o casă. Citește-l cu voce tare și observă tiparele.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ Construiește-ți propriul paragraf răspunzând în această ordine:
 3. **Zenbat gela ditu?** (Câte camere are?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Ce este în casă?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (Cu cine locuiești?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** (Cine face treburile casnice?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** (Cine face treburile casnice?) → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Vocabular de încheiere
 

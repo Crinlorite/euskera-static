@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "كيعجبني نصوّر = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (التصوير/الإخراج). مع gustatzen zait، الفعل كيولّي اسم ب -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = الهواية. "Nire zaletasun gogokoena" ولا "nire zaletasunik gogokoena" — بجوج صحاح (التفضيل ب -ik، الوحدة 04).'
 - id: ex-a2-na4-fc
   type: flashcards

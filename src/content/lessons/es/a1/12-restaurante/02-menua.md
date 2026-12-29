@@ -29,7 +29,7 @@ exercises:
   - id: ex-menu-fb2
     type: fill-in-blank
     prompt: 'Pides "ensalada y pescado". El camarero confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
-    answers: [arraina]
+    answers: [arraina, arrainkia]
     explanation: '*Arraina* — pescado. *Bigarrenerako* — "para el segundo (plato)".'
   - id: ex-menu-fc
     type: flashcards

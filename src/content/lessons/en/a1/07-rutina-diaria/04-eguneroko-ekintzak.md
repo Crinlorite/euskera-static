@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (to wake up) → habitual form ___ (with the -n of the habitual aspect).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Verbs ending in -tu/-du replace that ending with "-tzen" for the habitual aspect: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (to eat) → habitual form ___ (with the habitual aspect ending).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Verbs ending in -n change: ja**n** → ja**ten** (not "janten"). The rule: final -n → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

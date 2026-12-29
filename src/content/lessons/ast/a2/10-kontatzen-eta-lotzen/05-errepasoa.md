@@ -55,6 +55,8 @@ exercises:
   prompt: REPASU · Cuando yera pequeña, solía dir a la playa = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Pasáu + -nean (denborazkoak) + ohi (hábitu): txikia nintzen**ean**, joan **ohi** nintzen. Dos pieces de la unidá, xuntes.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Movimientu (etorri) + finalidá = -tzera: ospatzera etorri gara. La lleición d''ayeri, al serviciu de la fiesta.'
 - id: ex-a2-ko5-fc
   type: flashcards

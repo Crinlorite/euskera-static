@@ -45,12 +45,17 @@ exercises:
   prompt: Ich werde den Badeanzug in den Koffer packen = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (hineinlegen/einpacken) + -ko = sartuko. Das Gegenteil: *atera* (herausnehmen) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Ich habe die Absicht, drei Museen zu besuchen = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Wiederholung aus Einheit 06: *-tzeko asmoa dut* = ich habe die Absicht zu … Reisen sind das reinste Feld der Absichten.'
 - id: ex-a2-bi4-fc
   type: flashcards

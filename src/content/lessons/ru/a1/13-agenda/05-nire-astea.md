@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — «следующий» (букв. «который идёт»). *Datorren astean* — «на следующей неделе».'
 - id: ex-nast-fb2
   type: fill-in-blank

@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = emprovar(-se). Damb ahalera: probatu **ditzaket** o, damb era arraïtz, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Me va petit; lo vòi escambiar = txikia geratzen zait; ___ nahi dut.
+  prompt: Me va petit; lo vòi escambiar = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = escambiar. *Geratzen zait* = me va (NOR-NORI: era peça de ròba A JO).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — NOR-NORI pur: era peça de ròba (NOR) me va A JO (NORI). En plurau: *geratzen zaizkit* (me van).
 

@@ -37,12 +37,16 @@ exercises:
   prompt: '"Egy cortadót kérek (fogok kérni)" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "kérni fogok, azt kérem" (szó szerint "venni fogok"). Nagyon gyakori módja a rendelésnek.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Kérsz kávét?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "akarsz, kérsz". Az ajánlás alapmintája.'
 - id: ex-tab-fc
   type: flashcards

@@ -36,6 +36,7 @@ exercises:
   prompt: Soxla naa taay bu gën a mag = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = taay.'
 - id: ex-a2-bz1-fc
   type: flashcards

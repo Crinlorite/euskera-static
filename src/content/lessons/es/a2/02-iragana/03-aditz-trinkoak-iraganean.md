@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-ir3-fb1
     type: fill-in-blank
     prompt: 'Garazi andaba (paseaba) por el monte = Garazi mendian ___ .'
-    answers: [zebilen, ibiltzen zen]
+    answers: [zebilen, ibiltzen zen, paseatzen zen, paseatzen ari zen, ibiltzen ari zen]
     explanation: '*Zebilen* = pasado sintético de *ibili* para *hura*.'
   - id: ex-a2-ir3-fc
     type: flashcards

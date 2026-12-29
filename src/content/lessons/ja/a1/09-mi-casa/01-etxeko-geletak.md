@@ -50,6 +50,8 @@ exercises:
   prompt: '「寝室」はバスク語で = ___。'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: 「Logela」=「lo」（睡眠）+「gela」（部屋）。
 - id: ex-09-01-fc
   type: flashcards

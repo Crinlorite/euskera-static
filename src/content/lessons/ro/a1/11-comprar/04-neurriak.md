@@ -36,6 +36,7 @@ exercises:
   prompt: '"Jumătate de kilogram de roșii" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "jumătate de kilogram". *Erdi* (jumătate) se pune DUPĂ unitate, invers față de limba română.'
 - id: ex-neur-fb2
   type: fill-in-blank

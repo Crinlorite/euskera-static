@@ -41,6 +41,7 @@ exercises:
   prompt: Где находится железнодорожный вокзал? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = вокзал/станция/остановка (от *gelditu*, останавливаться). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

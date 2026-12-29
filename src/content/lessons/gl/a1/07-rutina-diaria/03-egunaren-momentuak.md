@@ -38,6 +38,8 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
+  - arratsaldez
+  - arratsaldeetan
   explanation: '"Arratsalde" = tarde; co locativo "-(e)an": *arratsaldean* (pola tarde).'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -47,6 +49,7 @@ exercises:
   - Gauean
   - gauez
   - gauaz
+  - gauetan
   explanation: '"Gau" = noite; co locativo "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

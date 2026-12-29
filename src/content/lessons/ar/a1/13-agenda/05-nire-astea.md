@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "القادم". *Datorren astean* — "الأسبوع القادم".'
 - id: ex-nast-fb2
   type: fill-in-blank

@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" s''emplegue de net, tanben entà díder "bona net" en comiat.'
 - id: ex-01-kaixo-mc3

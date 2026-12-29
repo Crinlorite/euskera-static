@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (espertar) → forma habitual ___ (coa -n do aspecto habitual).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Os verbos rematados en -tu/-du cambian esa terminación por "-tzen" para o aspecto habitual: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (comer) → forma habitual ___ (coa terminación do aspecto habitual).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Os verbos rematados en -n cambian: ja**n** → ja**ten** (non "janten"). A regra: -n final → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

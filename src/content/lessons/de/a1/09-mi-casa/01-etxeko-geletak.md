@@ -50,6 +50,8 @@ exercises:
   prompt: '„Das Schlafzimmer“ auf Baskisch = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (Schlaf) + "gela" (Raum).'
 - id: ex-09-01-fc
   type: flashcards

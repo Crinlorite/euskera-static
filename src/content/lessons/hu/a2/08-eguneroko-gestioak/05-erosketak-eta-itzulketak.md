@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Felpróbálhatom ezt a nadrágot? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = (fel)próbálni. Ahalerával: probatu **ditzaket** vagy, a tővel, **proba ditzaket** (többes szám: a \"praka\" többes számban áll; a magyar „nadrág” viszont egyes számban)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Kicsi rám; ki szeretném cserélni = txikia geratzen zait; ___ nahi dut.
+  prompt: Kicsi rám; ki szeretném cserélni = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = cserélni. *Geratzen zait* = áll nekem (NOR-NORI: a ruha NEKEM).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — tiszta NOR-NORI: a ruha (NOR) áll NEKEM (NORI). Többes számban: *geratzen zaizkit* (állnak nekem).
 

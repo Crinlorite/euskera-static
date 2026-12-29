@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "我的邻居们很友善 = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "“Atseginak” 或 “jatorrak” 是最常用来表示复数“友善的/和蔼的”的两个形容词。也可以用 “sinpatikoak”。"
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ exercises:
 对于每位邻居，请始终遵循以下几个部分。掌握了这些，描述自然就水到渠成了：
 
 1. **介绍** — *Hau nire bizilaguna da. Bera X-koa da.* （来自哪里）
-2. **年龄/婚姻状况** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **年龄/婚姻状况** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **职业** — *Bera Y da.* 或 *Y-an lan egiten du.*
 4. **性格** — *Oso jatorra da.* 或 *Lasaia / Berritsua da.*
 5. **个人细节** — 你观察到的事情：什么时候见到他/她，他/她在做什么。

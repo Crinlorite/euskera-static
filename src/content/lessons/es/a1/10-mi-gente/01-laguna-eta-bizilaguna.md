@@ -33,7 +33,7 @@ exercises:
   - id: ex-10-01-fb1
     type: fill-in-blank
     prompt: 'Mi cuadrilla = nire ___.'
-    answers: [kuadrilla, koadrila]
+    answers: [kuadrilla, koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
     explanation: '"Kuadrilla" es préstamo del castellano "cuadrilla", y en Euskal Herria es central en la vida social.'
   - id: ex-10-01-fc
     type: flashcards

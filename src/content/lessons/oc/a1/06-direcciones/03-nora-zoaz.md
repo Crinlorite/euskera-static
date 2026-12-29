@@ -27,6 +27,7 @@ exercises:
   prompt: Vau tà casa = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (tà casa). Eth sufix -ra ei eth cas NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Darrèr de consonanta, eth sufix intercale -e-: "Madril" → "Madrilera". En nòms de lòc tanben vau "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Anam ath parc = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Qué vò díder "Zertara zoaz tabernara?"

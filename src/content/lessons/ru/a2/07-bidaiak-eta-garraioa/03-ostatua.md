@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Я забронировал(а) на две ночи = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = сделать бронирование. *Bi gautarako* = на две ночи (падеж предназначения: с *bi* слово *gau* стоит в неопределённой форме, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Во сколько нужно освободить номер? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = номер. *Utzi behar da* = нужно освободить — то есть выехать из отеля (check-out).'
 - id: ex-a2-bi3-fc
   type: flashcards

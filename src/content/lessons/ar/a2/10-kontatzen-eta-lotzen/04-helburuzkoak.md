@@ -45,12 +45,15 @@ exercises:
   prompt: أحتاج نظارات للقراءة = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'غاية: irakur(ri) + **-tzeko** = للقراءة.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: أنا ذاهب لشراء الخبز = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (أذهب، حركة) + eros(i) + **-tera** → erostera. لِلشِّراء.
 - id: ex-a2-ko4-fc
   type: flashcards

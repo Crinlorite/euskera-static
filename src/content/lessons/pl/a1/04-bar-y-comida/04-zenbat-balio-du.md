@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Dla „kilku rzeczy” używa się *ditut* zamiast *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Dla „kilku rzeczy” zwykle używa się *ditut*; *dut* też jest poprawne.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

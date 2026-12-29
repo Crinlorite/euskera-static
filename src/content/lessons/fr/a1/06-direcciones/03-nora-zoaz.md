@@ -27,6 +27,7 @@ exercises:
   prompt: Je vais à la maison = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: « Etxe » + ra = « etxera » (à la maison). Le suffixe -ra est le cas NORA.
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Après une consonne, le suffixe intercale un -e- : « Madril » → « Madrilera ». Avec les noms de lieu, « Madrila » est aussi correct.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Nous allons au parc = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Que veut dire « Zertara zoaz tabernara? »

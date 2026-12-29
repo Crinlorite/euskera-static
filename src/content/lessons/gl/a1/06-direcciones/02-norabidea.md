@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" ou "jarraitu aurrera" — ambos válidos para "segue recto".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 ## Frases tipo
 
 - **Jo ezkerrera bidegurutzean.** — Xira á esquerda no cruzamento.
-- **Segi aurrera semaforora arte.** — Segue recto ata o semáforo.
+- **Segi aurrera semafororaino.** — Segue recto ata o semáforo.
 - **Zeharkatu zebra-bidea.** — Cruza o paso de peóns.
 - **Igo eskailerak eta sartu eraikinean.** — Sobe as escaleiras e entra no edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa a costa, e logo xira á dereita.
@@ -155,7 +160,7 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 
 > — *Barkatu, **non dago** udaletxea?* — Desculpa, onde está a casa do concello?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Segue recto ata o semáforo. Alí xira á dereita e cruza a praza. A casa do concello está á beira da igrexa.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Segue recto ata o semáforo. Alí xira á dereita e cruza a praza. A casa do concello está á beira da igrexa.
 >
 > — *Eta gertu **dago**?* — E está preto?
 >

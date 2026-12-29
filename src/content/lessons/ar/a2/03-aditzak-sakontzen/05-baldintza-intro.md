@@ -35,6 +35,7 @@ exercises:
   prompt: إذا أمطرت غدًا، لن أذهب = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'شرط حقيقي: *ba-* + الفعل المساعد في المضارع (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

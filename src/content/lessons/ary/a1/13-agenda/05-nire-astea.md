@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "الجاي". *Datorren astean* — "السيمانة الجاية".'
 - id: ex-nast-fb2
   type: fill-in-blank

@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — jenitif bu laaj: "kan moo moom?". *Noren izenean?* mooy kàddu gi ñu faral a jëfandikoo.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (guddi) + *-rako* (ngir) → *gauerako* — "ngir guddi gi".'
 - id: ex-jat1-fc
   type: flashcards

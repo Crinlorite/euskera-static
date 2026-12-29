@@ -50,6 +50,8 @@ exercises:
   prompt: 我打扫卫生间 = Nik komuna ___。
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 对于习惯性动作，我们使用 `-tzen` + 助动词（现在时）：“garbitzen dut” = 我打扫。
 - id: ex-09-03-fc
   type: flashcards

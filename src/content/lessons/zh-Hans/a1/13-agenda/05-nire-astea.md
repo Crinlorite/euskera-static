@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — “来的那个”。*Datorren astean* — “下周”。'
 - id: ex-nast-fb2
   type: fill-in-blank

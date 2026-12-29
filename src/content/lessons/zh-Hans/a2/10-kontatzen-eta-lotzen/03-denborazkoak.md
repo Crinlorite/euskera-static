@@ -45,11 +45,16 @@ exercises:
   prompt: “下雨时，我在家看书” = *euria egiten ___, etxean irakurtzen dut*。
   answers:
   - duenean
+  - duenetan
+  - duenero
+  - duen bakoitzean
+  - duen aldiro
+  - duen guztietan
   explanation: 现在时 + *-nean*：*egiten du* → *egiten du**enean*** (当下雨时)。昨天的 *-n* + 今天的 *-ean*：构件们衔接起来了。
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "“晚饭后，我们出去散步” = *afaldu ___, paseatzera ateratzen gara*。"
-  answers: ["ondoren", "eta gero", "ostean"]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
   explanation: "分词 + *ondoren* = 在……之后：*afaldu ondoren*。(用 *afaldu eta gero* 也可以。)"
 - id: ex-a2-ko3-fc
   type: flashcards
@@ -138,7 +143,7 @@ exercises:
 
 ## 日常活动，现在串联起来
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## 对话
 

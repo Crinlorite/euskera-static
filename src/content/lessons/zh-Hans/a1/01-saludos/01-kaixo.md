@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" 在晚上使用，也用于告别时说“晚安”。'
 - id: ex-01-kaixo-mc3

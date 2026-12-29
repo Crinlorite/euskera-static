@@ -36,6 +36,7 @@ exercises:
   prompt: '"Miei quilò de tomata" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "miei quilò". *Erdi* (miei) va **DARRÈR** dera unitat, ath revèrs qu''en aranés.'
 - id: ex-neur-fb2
   type: fill-in-blank

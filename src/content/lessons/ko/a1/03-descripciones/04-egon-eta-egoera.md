@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "일시적인 상태(\"오늘 피곤하다\")를 나타낼 때는 *egon* + *nekatuta*(≠ *nekatua*)를 사용합니다. *izan*이라면 *nekatua naiz*라고 합니다. *nekatuta naiz*는 틀립니다."
+  explanation: "일시적인 상태(\"오늘 피곤하다\")를 나타낼 때는 *egon* + *nekatuta*를 사용합니다. *izan*이라면 *nekatua naiz*라고 합니다. *nekatuta naiz*는 틀립니다."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen은 기분이 좋다)

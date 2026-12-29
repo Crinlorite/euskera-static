@@ -24,12 +24,12 @@ exercises:
   - id: ex-tab-fb1
     type: fill-in-blank
     prompt: '"Tomaré un cortado" = Ebakia ___ ___.'
-    answers: [hartuko dut]
+    answers: [hartuko dut, edango dut]
     explanation: '*hartuko dut* = "tomaré". Es una manera muy común de pedir.'
   - id: ex-tab-fb2
     type: fill-in-blank
     prompt: '"¿Quieres café?" = ___ ___ kafea?'
-    answers: [Nahi duzu]
+    answers: [Nahi duzu, Nahi al duzu, Gura duzu, Gura al duzu]
     explanation: '*nahi duzu* = "quieres". Patrón básico de oferta.'
   - id: ex-tab-fc
     type: flashcards

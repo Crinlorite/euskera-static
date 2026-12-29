@@ -43,6 +43,8 @@ exercises:
   prompt: عمره 40 عاماً = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = لديه (صيغة الغائب، مفعول به جمع — تُعدّ السنوات بصيغة الجمع).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ exercises:
 
 ## روتين بسيط
 
-لوصف ما يفعله شخص ما عادةً، راجِع النمط **`-tzen` + du** الذي رأيته من قبل مع الأعمال المنزلية:
+لوصف ما يفعله شخص ما عادةً، راجِع النمط **`-ten` / `-tzen` + du** الذي رأيته من قبل مع الأعمال المنزلية:
 
 - *Goizean **lana hasten du** zortzietan.* — يبدأ العمل في الثامنة.
 - *Eguerdian **etxean bazkaltzen du**.* — في منتصف النهار يتغدّى في البيت.

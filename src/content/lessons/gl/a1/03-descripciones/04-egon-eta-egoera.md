@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Para un estado pasaxeiro (\"hoxe estou cansada\") usa *egon* + *nekatuta* (≠ *nekatua*). Con *izan* diríase *nekatua naiz*; *nekatuta naiz* é incorrecto."
+  explanation: "Para un estado pasaxeiro (\"hoxe estou cansada\") usa *egon* + *nekatuta*. Con *izan* diríase *nekatua naiz*; *nekatuta naiz* é incorrecto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contenta)

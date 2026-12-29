@@ -36,6 +36,7 @@ exercises:
   prompt: '"Pół kilo pomidorów" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "pół kilo". *Erdi* (pół) stoi ZA jednostką, odwrotnie niż w języku polskim.'
 - id: ex-neur-fb2
   type: fill-in-blank

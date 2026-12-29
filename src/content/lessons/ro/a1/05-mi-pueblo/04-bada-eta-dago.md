@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Da, există = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = \"bai dago\" contopite: răspuns afirmativ tipic la \"ba al dago…?\". Merg și \"badaude\" (dacă sunt mai multe) și \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank

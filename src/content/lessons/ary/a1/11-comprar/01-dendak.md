@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "الگزارة = ___ (الكلمة كاملة، فالمفرد مع أداة التعريف)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "من *haragi* (اللحم) + *-tegi* (البلاصة؛ وفشي كلمات، من بعد *n* ولا *l*، كتولي *-degi*) + *-a* (أداة التعريف)."
 - id: ex-dendak-fc
   type: flashcards

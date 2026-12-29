@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Pòdi deishar un messatge? = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = deishar un messatge. Damb eth *dezaket* (pòdi) dera ahalera que ja coneishes, eth vèrb va en arraïtz: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: T'aperarè mès tard = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. Uelh ath NOR-NORI-NORK: deituko **dizut** (t''aperarè — a tu).'
 - id: ex-a2-ge3-fc
   type: flashcards

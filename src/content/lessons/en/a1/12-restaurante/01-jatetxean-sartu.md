@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — interrogative genitive: "whose?". *Noren izenean?* is the standard formula.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (night) + *-rako* (for) → *gauerako* — "for the night".'
 - id: ex-jat1-fc
   type: flashcards

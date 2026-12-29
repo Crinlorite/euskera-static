@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" o "jarraitu aurrera" — dambos válidos pa "sigue rectu".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 ## Frases tipu
 
 - **Jo ezkerrera bidegurutzean.** — Xira a la esquierda nel cruce.
-- **Segi aurrera semaforora arte.** — Sigue rectu hasta'l semáforu.
+- **Segi aurrera semafororaino.** — Sigue rectu hasta'l semáforu.
 - **Zeharkatu zebra-bidea.** — Crucia'l pasu de cebra.
 - **Igo eskailerak eta sartu eraikinean.** — Xube les escaleres y entra nel edificiu.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baxa la cuesta, y depués xira a la derecha.
@@ -155,7 +160,7 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 
 > — *Barkatu, **non dago** udaletxea?* — Perdona, ¿ónde ta'l conceyu?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue rectu hasta'l semáforu. Ellí xira a la derecha y crucia la plaza. El conceyu ta al llau de la ilesia.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue rectu hasta'l semáforu. Ellí xira a la derecha y crucia la plaza. El conceyu ta al llau de la ilesia.
 >
 > — *Eta gertu **dago**?* — ¿Y ta cerca?
 >

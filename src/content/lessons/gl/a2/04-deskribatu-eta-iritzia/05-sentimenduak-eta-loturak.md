@@ -37,6 +37,7 @@ exercises:
   prompt: Estou nervioso polo exame = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Estados pasaxeiros con *egon*: *urduri nago* = estou nervioso/a.'
 - id: ex-a2-de5-fc
   type: flashcards

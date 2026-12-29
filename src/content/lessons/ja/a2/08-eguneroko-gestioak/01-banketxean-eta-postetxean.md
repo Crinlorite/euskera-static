@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (または *zabaldu*) = 口座を開設する。どちらの動詞も使えます。'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: この小包をドイツに送りたい = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = 送る。郵便局では：paketea bidali, gutuna bidali。'
 - id: ex-a2-ge1-fc
   type: flashcards

@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (els llibres són a sobre de la taula).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" signifiquen, respectivament:'

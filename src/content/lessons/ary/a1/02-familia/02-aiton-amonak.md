@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "جدودي = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "\"Aitona-amonak\" كتجمع aitona + amona فالجمع — هادي طريقة معروفة فالباسكية باش تهضر على جوج د الناس اللي كيجيو مع بعض."
 - id: ex-aa-mc1
   type: multiple-choice

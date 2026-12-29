@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (o *zabaldu*) = dubrir un compde. Es dus vèrbs servissen.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Vòi trameter aguest paquet en Alemanha = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = trameter. En corrèus: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

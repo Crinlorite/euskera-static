@@ -43,6 +43,7 @@ exercises:
   prompt: 'Du bestellst "Salat und Fisch". Der Kellner bestätigt: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — Fisch. *Bigarrenerako* — "für den zweiten (Gang)".'
 - id: ex-menu-fc
   type: flashcards

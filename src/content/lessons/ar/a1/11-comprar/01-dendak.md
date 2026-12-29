@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "محل الجزارة = ___ (الكلمة كاملة، بصيغة المفرد مع أداة التعريف)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "من *haragi* (لحم) + *-tegi* (مكان؛ وفي بعض الكلمات، بعد *n* أو *l*، تكون *-degi*) + *-a* (أداة التعريف)."
 - id: ex-dendak-fc
   type: flashcards

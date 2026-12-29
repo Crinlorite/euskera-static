@@ -37,6 +37,7 @@ exercises:
   prompt: Jaaxle naa ndax egzame bi = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Taxawaayu yu gaaw ak *egon*: *urduri nago* = jaaxle naa.'
 - id: ex-a2-de5-fc
   type: flashcards

@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "È hèt ua resèrva entà dues nets = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = hèr ua resèrva. *Bi gautarako* = entà dues nets (destinatiu: damb *bi*, *gau* va en indefinit, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: A quina ora cau deishar era cramba? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = era cramba. *Utzi behar da* = cau deishar(-la) — eth check-out de tota era vida.'
 - id: ex-a2-bi3-fc
   type: flashcards

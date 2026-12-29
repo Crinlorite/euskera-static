@@ -36,6 +36,7 @@ exercises:
   prompt: «Полкило томатов» = kilo ___ tomate.
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — «полкило». *Erdi* (половина) ставится **после** единицы измерения, в отличие от русского языка.'
 - id: ex-neur-fb2
   type: fill-in-blank

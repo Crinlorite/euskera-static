@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Die Metzgerei = ___ (ganzes Wort, im Singular mit Artikel)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "Von *haragi* (Fleisch) + *-tegi* (Ort; in manchen Wörtern, nach *n* oder *l*, ist es *-degi*) + *-a* (Artikel)."
 - id: ex-dendak-fc
   type: flashcards

@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Pa "delles coses" úsase *ditut* en cuenta de *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Pa "delles coses" lo más habitual ye *ditut*; *dut* tamién ye correcto.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

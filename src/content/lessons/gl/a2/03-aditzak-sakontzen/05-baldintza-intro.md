@@ -35,6 +35,7 @@ exercises:
   prompt: Se chove mañá, non irei = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Condicional real: *ba-* + auxiliar presente (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

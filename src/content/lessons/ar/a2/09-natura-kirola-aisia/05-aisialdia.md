@@ -35,11 +35,15 @@ exercises:
   prompt: لقد اشتريت تذكرتين للحفل الموسيقي = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = التذكرة (وأيضًا "المدخل" الفعلي لمكان ما). Kontzertu**rako** = للحفل الموسيقي (للدلالة على الوجهة).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "في أي ساعة يبدأ العرض؟ = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (يبدأ) في المضارع الاعتيادي: hasten da. *Emanaldia* = العرض/الجلسة."
 - id: ex-a2-na5-fc
   type: flashcards

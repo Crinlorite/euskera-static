@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Ñaata la lépp?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* maanaam mooy \"lépp\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Balaa nga génn, xoolal firigo bi (*hozkailua*) ak armaar bi (*armairua*). Li ñ
 | **Esnekiak** (yëfu meew) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (yeneen) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Laaj ndax am na (ak `-rik`)
+## Laaj ndax am na (ak `-(r)ik`)
 
-Ngir laaj ndax bitik am na njaay, jëfandikool **partitif** (partitif) **`-rik`**:
+Ngir laaj ndax bitik am na njaay, jëfandikool **partitif** (partitif) **`-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — Am nga mburu?
 - *Sagar**rik** ba al duzue?* — Ndax am ngeen pom?
@@ -106,7 +106,7 @@ Te ngir wax ne amul:
 - *Ez dago ogi**rik**.* — Amul mburu.
 - *Ez daukat sagar**rik**.* — Amuma pom.
 
-> Partitif `-rik` dees na ko jëfandikoo ci mbir yu ñu ràññeewul ci laaj ak ci negasooŋ; bu ñuy dëggal dees na dellu ci artikul (*Esnea behar dugu* — "soxla nanu meew"). Melo bu njaay mi amul artikul (*ogi**rik***, du *ogiarik*).
+> Partitif `-(r)ik` dees na ko jëfandikoo ci mbir yu ñu ràññeewul ci laaj ak ci negasooŋ; bu ñuy dëggal dees na dellu ci artikul (*Esnea behar dugu* — "soxla nanu meew"). Melo bu njaay mi amul artikul (*ogi**rik***, du *ogiarik*).
 
 ## Séddale jënd bi ci bitik yi
 

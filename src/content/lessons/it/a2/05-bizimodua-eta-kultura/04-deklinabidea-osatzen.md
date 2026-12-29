@@ -128,7 +128,7 @@ Questa lezione integrativa ripassa **quattro nuove declinazioni** che il livello
 | Verso il monte | *mendi**rantz*** |
 | Verso casa | *etxe**rantz*** |
 | Verso sud | *hego**rantz*** |
-| Verso di te | *zu**ganantz*** (con le persone, *-rantz* va dopo *-gan-*, come in *zugana*) |
+| Verso di te | *zu**ganantz*** (con le persone, *-ntz* va dopo *-gana*, come in *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Mi sono diretto/a verso casa.
 >

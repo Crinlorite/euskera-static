@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" s''emplega de nueit, tamién pa "buenas nueis" en despedir-te.'
 - id: ex-01-kaixo-mc3

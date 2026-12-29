@@ -42,6 +42,7 @@ exercises:
   prompt: 어젯밤 우리는 영화관에 있었다 = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = 우리는 있었다.'
 - id: ex-a2-ir1-fc
   type: flashcards

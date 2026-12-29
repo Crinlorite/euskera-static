@@ -45,12 +45,17 @@ exercises:
   prompt: Voi pune costumul de baie în valiză = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (a pune, a băga) + -ko = sartuko. Opusul său: *atera* (a scoate) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Am intenția să vizitez trei muzee = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Recapitularea unității 06: *-tzeko asmoa dut* = am intenția să… Călătoriile sunt un teren pur al intențiilor.'
 - id: ex-a2-bi4-fc
   type: flashcards

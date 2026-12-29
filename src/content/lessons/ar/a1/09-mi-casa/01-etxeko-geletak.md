@@ -50,6 +50,8 @@ exercises:
   prompt: '"غرفة النوم" بالباسكية = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (نوم) + "gela" (غرفة).'
 - id: ex-09-01-fc
   type: flashcards

@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (svegliarsi) → forma abituale ___ (con la -n dell'aspetto abituale).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'I verbi che finiscono in -tu/-du sostituiscono questa terminazione con "-tzen" per l''aspetto abituale: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (mangiare) → forma abituale ___ (con la desinenza dell'aspetto abituale).
   answers:
   - jaten
+  - jaten dut
   explanation: 'I verbi che finiscono in -n cambiano: ja**n** → ja**ten** (non "janten"). La regola: -n finale → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

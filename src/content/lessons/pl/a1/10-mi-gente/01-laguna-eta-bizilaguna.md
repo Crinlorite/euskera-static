@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Moja paczka = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "„Kuadrilla” to zapożyczenie z hiszpańskiego „cuadrilla”, a w Kraju Basków jest to centralny element życia społecznego."
 - id: ex-10-01-fc
   type: flashcards

@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Pentru "mai multe lucruri" se folosește *ditut* în loc de *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Pentru "mai multe lucruri" forma obișnuită este *ditut*; și *dut* este corect.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

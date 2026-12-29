@@ -45,12 +45,15 @@ exercises:
   prompt: Necesito gafas pa leyer = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Finalidat: irakur(ri) + **-tzeko** = pa leyer.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Voi a mercar pan = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (voi, movimiento) + eros(i) + **-tera** → erostera. A mercar.
 - id: ex-a2-ko4-fc
   type: flashcards

@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (일어나다) → 습관상 형태 ___ (습관상 어미를 붙여서).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: '-tu/-du로 끝나는 동사는 습관상을 만들 때 그 어미를 "-tzen"으로 바꿉니다: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (먹다) → 습관상 형태 ___ (습관상 어미를 붙여서).
   answers:
   - jaten
+  - jaten dut
   explanation: '-n으로 끝나는 동사는 바뀝니다: ja**n** → ja**ten** ("janten"이 아님). 규칙: 어미 -n → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

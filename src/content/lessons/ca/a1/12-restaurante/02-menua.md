@@ -43,6 +43,7 @@ exercises:
   prompt: 'Demanes "amanida i peix". El cambrer confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — peix. *Bigarrenerako* — "per al segon (plat)".'
 - id: ex-menu-fc
   type: flashcards

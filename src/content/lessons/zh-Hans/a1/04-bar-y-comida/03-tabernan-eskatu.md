@@ -37,12 +37,16 @@ exercises:
   prompt: “我要一杯加少许奶的浓缩咖啡（可塔朵）” = Ebakia ___ ___.
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = “我要喝/拿”。这是一种非常常见的点单方式。'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: “你想要咖啡吗？” = ___ ___ kafea?
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = “你想要”。提供东西时的基本句式。'
 - id: ex-tab-fc
   type: flashcards

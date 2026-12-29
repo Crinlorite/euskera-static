@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Era carnisseria = ___ (mot complet, en singular damb article)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "De *haragi* (carn) + *-tegi* (lòc; en quauques mots, darrèr *n* o *l*, ei *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
   type: flashcards

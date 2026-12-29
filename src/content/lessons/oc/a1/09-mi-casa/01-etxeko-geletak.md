@@ -50,6 +50,8 @@ exercises:
   prompt: '"Era cramba" en basc = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (sòm) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards

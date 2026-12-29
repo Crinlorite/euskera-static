@@ -33,12 +33,16 @@ exercises:
   prompt: Ich gehe = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: Die synthetische Form von „joan“ für „ich“ ist „noa“. Häufig in Fragen wie „Nora noa?“ → „Wohin gehe ich?“.
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Du kommst = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: „Zatoz“ ist die synthetische Form von „etorri“ für „zu“.
 - id: ex-mu-mc1
   type: multiple-choice

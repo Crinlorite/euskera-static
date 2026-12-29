@@ -43,6 +43,7 @@ exercises:
   prompt: 'Вы заказываете «салат и рыбу». Официант подтверждает: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — рыба. *Bigarrenerako* — «на второе (блюдо)».'
 - id: ex-menu-fc
   type: flashcards

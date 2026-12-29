@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Ja, es gibt = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = verschmolzenes „bai dago“: typische bejahende Antwort auf „ba al dago…?“. Es gehen auch \"badaude\" (wenn es mehrere sind) und \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank

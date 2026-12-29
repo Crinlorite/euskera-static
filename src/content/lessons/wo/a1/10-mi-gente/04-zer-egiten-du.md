@@ -43,6 +43,8 @@ exercises:
   prompt: Am na 40 at = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = am na (persona bu ñetteel, obje bu plireer — at yi ci plireer lañu leen di waññ).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Boole métiye ak barab mooy li tax wone dëkkandoo di dëpp.
 
 ## Li muy def bés bu ne, ci lu yomb
 
-Ngir wax lan lay faral a def, seetal modeelu kàddu **`-tzen` + du** bi nga gis ci liggéeyu kër:
+Ngir wax lan lay faral a def, seetal modeelu kàddu **`-ten` / `-tzen` + du** bi nga gis ci liggéeyu kër:
 
 - *Goizean **lana hasten du** zortzietan.* — Moo ngi tàmbali liggéey ci 8 waxtu.
 - *Eguerdian **etxean bazkaltzen du**.* — Ci njolloor, ci kër la lekk.

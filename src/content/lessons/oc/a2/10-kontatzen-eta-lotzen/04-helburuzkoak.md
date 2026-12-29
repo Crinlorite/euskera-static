@@ -45,12 +45,15 @@ exercises:
   prompt: Èi besonh ulhères entà liéger = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Finalitat: irakur(ri) + **-tzeko** = entà liéger.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Vau a crompar pan = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (vau, movement) + eros(i) + **-tera** → erostera. A crompar.
 - id: ex-a2-ko4-fc
   type: flashcards

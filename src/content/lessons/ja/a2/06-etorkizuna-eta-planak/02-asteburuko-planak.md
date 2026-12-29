@@ -46,12 +46,16 @@ exercises:
   prompt: 今週末は何をしますか？ = Zer ___ duzu asteburu honetan?
   answers:
   - egingo
+  - eginen
   explanation: '予定を尋ねる定番の質問です: *Zer egingo duzu?* — egin + -go + duzu。'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: バスク語を勉強するつもりです = euskara ikasteko ___ dut.
   answers:
   - asmoa
+  - xedea
+  - intentzioa
+  - ideia
   explanation: '*Asmoa* = 意図。構造: 動詞 + *-t(z)eko* + **asmoa** + ukan。'
 - id: ex-a2-et2-fc
   type: flashcards
@@ -156,7 +160,7 @@ exercises:
 >
 > *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.* (Gasteizでコンサートがあるんだ。チケットを買おうと思ってるんだけど。)
 >
-> *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄 (いい計画だね！私も参加するよ。ジムは**来週**もそこにあるからね。😄)
+> *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄 (いい計画だね！私も参加するよ。ジムは**来週**もそこにあるからね。😄)
 
 ## 短文：私の予定
 

@@ -40,6 +40,9 @@ exercises:
   prompt: 山頂から下りてきました = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo*（登る） ↔ *jaitsi*（下りる）は、山で使うペアの動詞です。gailurrera igo（山頂に登る）、gailurretik jaitsi（山頂から下りる）。'
 - id: ex-a2-na1-fc
   type: flashcards

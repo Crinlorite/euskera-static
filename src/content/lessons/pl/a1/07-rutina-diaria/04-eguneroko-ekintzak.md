@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (budzić się) → forma habitualna ___ (z końcówką aspektu habitualnego).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Czasowniki zakończone na -tu/-du zamieniają tę końcówkę na „-tzen” w aspekcie habitualnym: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (jeść) → forma habitualna ___ (z końcówką aspektu habitualnego).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Czasowniki zakończone na -n zmieniają się: ja**n** → ja**ten** (nie „janten”). Zasada: końcowe -n → „-ten”.'
 - id: ex-04-ee-mp
   type: match-pairs

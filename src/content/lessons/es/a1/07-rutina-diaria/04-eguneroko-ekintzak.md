@@ -24,12 +24,12 @@ exercises:
   - id: ex-04-ee-fb1
     type: fill-in-blank
     prompt: 'Esnatu (despertarse) → forma habitual ___ (con la -n del aspecto habitual).'
-    answers: [esnatzen]
+    answers: [esnatzen, esnatzen naiz]
     explanation: 'Verbos acabados en -tu/-du cambian esa terminación por "-tzen" para el aspecto habitual: esna**tu** → esna**tzen**.'
   - id: ex-04-ee-fb2
     type: fill-in-blank
     prompt: 'Jan (comer) → forma habitual ___ (con la terminación del aspecto habitual).'
-    answers: [jaten]
+    answers: [jaten, jaten dut]
     explanation: 'Verbos acabados en -n cambian: ja**n** → ja**ten** (no "janten"). La regla: -n final → "-ten".'
   - id: ex-04-ee-mp
     type: match-pairs

@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — 「私には」（受け手）。みんなで分けるテーブルで注文するときの自然な言い方です。"
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: 同席の相手に「では、あなたには？」とたずねるには = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — 「あなたには」（丁寧／二人称）。'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — 「メインには（二皿目に）」。*Haragia* — 肉。'
 - id: ex-esk-fc
   type: flashcards

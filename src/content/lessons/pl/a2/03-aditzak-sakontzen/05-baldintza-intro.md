@@ -35,6 +35,7 @@ exercises:
   prompt: Jeśli jutro będzie padać, nie pójdę = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Warunek realny: *ba-* + czasownik posiłkowy w czasie teraźniejszym (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

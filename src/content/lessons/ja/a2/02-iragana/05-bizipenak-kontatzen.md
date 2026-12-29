@@ -172,7 +172,7 @@ exercises:
 
 A2レベル向けの実践的な手順：
 
-1. **時間設定**：マーカー (*Duela X urte... / X-ean...*) で始めます。
+1. **時間設定**：マーカー (*Duela X urte... / X-(e)an...*) で始めます。
 2. **場面**：半過去を使って、全体の様子を描写します (*bizi nintzen, lan egiten nuen, urruti nengoen...*)。
 3. **重要な出来事**：物語の要点を *burutua* でつなげます (*ezagutu nuen, joan ginen, hasi nintzen...*)。
 4. **接続詞**：*lehenengo, gero, ondoren, bitartean, azkenean* を散りばめて、話をスムーズにします。

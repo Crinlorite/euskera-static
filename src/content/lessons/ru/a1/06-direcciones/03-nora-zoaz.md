@@ -27,6 +27,7 @@ exercises:
   prompt: Я иду домой = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: «Etxe» + ra = «etxera» (домой). Суффикс -ra — это падеж NORA.
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'После согласной в суффикс вставляется -e-: «Madril» → «Madrilera». С названиями мест правильно и «Madrila».'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Мы идём в парк = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Что означает «Zertara zoaz tabernara?»

@@ -36,6 +36,7 @@ exercises:
   prompt: '"Mig quilo de tomàquet" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "mig quilo". *Erdi* (mig) va **DARRERE** de la unitat, a l''inrevés que en català.'
 - id: ex-neur-fb2
   type: fill-in-blank

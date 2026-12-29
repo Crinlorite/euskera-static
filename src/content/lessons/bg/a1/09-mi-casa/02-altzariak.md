@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "аз имам (няколко неща)" — глаголът "ukan" с допълнение в множествено число.'
 - id: ex-09-02-fc
   type: flashcards

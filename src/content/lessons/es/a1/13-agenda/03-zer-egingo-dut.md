@@ -29,7 +29,7 @@ exercises:
   - id: ex-fut-fb2
     type: fill-in-blank
     prompt: '"Iré con vosotros" = Zuekin joan___ naiz.'
-    answers: [go, GO]
+    answers: [go, GO, en]
     explanation: '*Joan* + *-go* (porque acaba en -n) = *joango*. La partícula es *-go* tras consonante nasal.'
   - id: ex-fut-fc
     type: flashcards

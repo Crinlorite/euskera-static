@@ -45,12 +45,17 @@ exercises:
   prompt: Włożę strój kąpielowy do walizki = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (wkładać) + -ko = sartuko. Jego przeciwieństwo: *atera* (wyjmować) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Mam zamiar zwiedzić trzy muzea = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Powtórka z rozdziału 06: *-tzeko asmoa dut* = mam zamiar. Podróże to czyste pole do popisu dla zamiarów.'
 - id: ex-a2-bi4-fc
   type: flashcards

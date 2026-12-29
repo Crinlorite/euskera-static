@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "ملي كنت صغير كنت كنلعب الكورة = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "للعادة فالماضي: الفعل بـ *-tzen* + المساعد فالماضي. *Jokatu* = لعب (رياضة): *futbolean jokatzen nuen*. وحتى *futbolean egiten nuen* صالحة."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ exercises:
 
 | الضمير | الناقص | الدارجة |
 |---|---|---|
-| ni | *…tzen* **nintzen** | أنا كنت كنمشي |
-| zu | *…tzen* **zinen** | نتا كنتي كتمشي |
-| hura | *…tzen* **zen** | كان كيمشي |
-| gu | *…tzen* **ginen** | كنا كنمشيو |
-| zuek | *…tzen* **zineten** | نتوما كنتو كتمشيو |
-| haiek | *…tzen* **ziren** | كانو كيمشيو |
+| ni | *joaten* **nintzen** | أنا كنت كنمشي |
+| zu | *joaten* **zinen** | نتا كنتي كتمشي |
+| hura | *joaten* **zen** | كان كيمشي |
+| gu | *joaten* **ginen** | كنا كنمشيو |
+| zuek | *joaten* **zineten** | نتوما كنتو كتمشيو |
+| haiek | *joaten* **ziren** | كانو كيمشيو |
 
 > *Garai hartan Donostian **bizi nintzen**.* — فداك الوقت كنت ساكن فـ San Sebastián.
 >
@@ -118,12 +118,12 @@ exercises:
 
 | الضمير | الناقص | الدارجة |
 |---|---|---|
-| nik | *…tzen* **nuen** | أنا كنت كندير |
-| zuk | *…tzen* **zenuen** | نتا كنتي كدير |
-| hark | *…tzen* **zuen** | هو/هي كان كيدير |
-| guk | *…tzen* **genuen** | كنا كنديرو |
-| zuek | *…tzen* **zenuten** | نتوما كنتو كديرو |
-| haiek | *…tzen* **zuten** | كانو كيديرو |
+| nik | *egiten* **nuen** | أنا كنت كندير |
+| zuk | *egiten* **zenuen** | نتا كنتي كدير |
+| hark | *egiten* **zuen** | هو/هي كان كيدير |
+| guk | *egiten* **genuen** | كنا كنديرو |
+| zuek | *egiten* **zenuten** | نتوما كنتو كديرو |
+| haiek | *egiten* **zuten** | كانو كيديرو |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — الواليد كان كيوجد عشا خاص كل حد.
 

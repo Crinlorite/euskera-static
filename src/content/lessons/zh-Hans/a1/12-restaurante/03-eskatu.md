@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* —“我这边要……”（表示为谁点的）。在和别人一起点餐时，这是很自然的说法。"
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: 向同伴询问“那你呢？”= Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* —“给你点的”或“你呢？”（用于指代“你/您”）。'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* —“主菜（作为主菜）”。*Haragia* —肉。'
 - id: ex-esk-fc
   type: flashcards

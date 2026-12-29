@@ -24,7 +24,7 @@ exercises:
   - id: ex-nast-fb1
     type: fill-in-blank
     prompt: '"La semana que viene tendré exámenes" = ___ astean azterketak izango ditut.'
-    answers: [Datorren, hurrengo]
+    answers: [Datorren, hurrengo, heldu den]
     explanation: '*Datorren* — "que viene". *Datorren astean* — "la semana que viene".'
   - id: ex-nast-fb2
     type: fill-in-blank

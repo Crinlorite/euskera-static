@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Da piccolo giocavo a calcio = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Per un'abitudine nel passato: verbo in *-tzen* + ausiliare passato. *Jokatu* = giocare (a uno sport): *futbolean jokatzen nuen*. Va bene anche *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ Confronta presente vs imperfetto:
 
 | Pronome | Imperfetto | Italiano |
 |---|---|---|
-| ni | *…tzen* **nintzen** | io andavo |
-| zu | *…tzen* **zinen** | tu andavi |
-| hura | *…tzen* **zen** | andava |
-| gu | *…tzen* **ginen** | andavamo |
-| zuek | *…tzen* **zineten** | andavate |
-| haiek | *…tzen* **ziren** | andavano |
+| ni | *joaten* **nintzen** | io andavo |
+| zu | *joaten* **zinen** | tu andavi |
+| hura | *joaten* **zen** | andava |
+| gu | *joaten* **ginen** | andavamo |
+| zuek | *joaten* **zineten** | andavate |
+| haiek | *joaten* **ziren** | andavano |
 
 > *Garai hartan Donostian **bizi nintzen**.* — A quell'epoca vivevo a San Sebastián.
 >
@@ -119,12 +119,12 @@ Confronta presente vs imperfetto:
 
 | Pronome | Imperfetto | Italiano |
 |---|---|---|
-| nik | *…tzen* **nuen** | io lo facevo |
-| zuk | *…tzen* **zenuen** | tu lo facevi |
-| hark | *…tzen* **zuen** | lui/lei lo faceva |
-| guk | *…tzen* **genuen** | lo facevamo |
-| zuek | *…tzen* **zenuten** | lo facevate |
-| haiek | *…tzen* **zuten** | lo facevano |
+| nik | *egiten* **nuen** | io lo facevo |
+| zuk | *egiten* **zenuen** | tu lo facevi |
+| hark | *egiten* **zuen** | lui/lei lo faceva |
+| guk | *egiten* **genuen** | lo facevamo |
+| zuek | *egiten* **zenuten** | lo facevate |
+| haiek | *egiten* **zuten** | lo facevano |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Il padre preparava una cena speciale ogni domenica.
 

@@ -37,12 +37,16 @@ exercises:
   prompt: 「コルタードにします」 = *Ebakia* ___ ___。
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = 「〜にします／〜をいただきます」。これは注文するときの、とても一般的な言い方です。'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: 「コーヒーはいかがですか？」 = ___ ___ *kafea*?
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = 「〜はいかがですか？」。何かを勧めるときの基本的なパターンです。'
 - id: ex-tab-fc
   type: flashcards

@@ -45,12 +45,17 @@ exercises:
   prompt: Ficaré o banyador en a maleta = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (ficar) + -ko = sartuko. O suyo contrario: *atera* (sacar) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Tiengo intención de visitar tres museus = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Repaso d''a unidat 06: *-tzeko asmoa dut* = tiengo intención de. Os viaches son puro terreno d''intencions.'
 - id: ex-a2-bi4-fc
   type: flashcards

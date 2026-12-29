@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (vagy *jaitsi*, "lehozni") = letölteni. Mindkettőt használják.'
 - id: ex-a2-ge4-fc
   type: flashcards

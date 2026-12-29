@@ -97,7 +97,7 @@ exercises:
 | عادة | *ohitura* |
 | نار / شعلة | *sua* |
 | ألعاب نارية | *su artifizialak* |
-| مهرجان ليلي | *berbena* |
+| مهرجان ليلي | *dantzaldia* |
 | موكب | *prozesioa* |
 | مسابقة | *lehiaketa* |
 | رايات صغيرة | *banderatxoak* |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | قبل / سابقاً | *lehen* |
 | الآن | *orain* |
-| قديماً | *garai batean* / *aspaldian* |
+| قديماً | *garai batean* / *antzina* |
 | في يومنا هذا | *gaur egun* |
 | قبل... الآن... | *Lehen... orain...* |
 | قبل سنوات | *Duela urte batzuk* |

@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Para um estado temporário (\"hoje estou cansada\"), use *egon* + *nekatuta* (≠ *nekatua*). Com *izan* se diria *nekatua naiz*; *nekatuta naiz* é incorreto."
+  explanation: "Para um estado temporário (\"hoje estou cansada\"), use *egon* + *nekatuta*. Com *izan* se diria *nekatua naiz*; *nekatuta naiz* é incorreto."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen está contente)

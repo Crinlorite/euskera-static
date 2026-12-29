@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '"Banketxe" (بنك) + اللاحقة -ra للاتجاه = banketxera، "إلى البنك".'
 - id: ex-hl-fc
   type: flashcards

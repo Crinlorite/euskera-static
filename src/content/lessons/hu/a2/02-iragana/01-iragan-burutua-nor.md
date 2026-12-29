@@ -42,6 +42,7 @@ exercises:
   prompt: Tegnap este moziban voltunk = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = voltunk (valahol).'
 - id: ex-a2-ir1-fc
   type: flashcards

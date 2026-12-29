@@ -37,12 +37,16 @@ exercises:
   prompt: '''코르타도 한 잔 마실게요'' = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = ''마실게요''. 매우 흔한 주문 방식입니다.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '''커피 마실래?'' = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = ''원하니?''. 무언가를 권유하는 기본 패턴입니다.'
 - id: ex-tab-fc
   type: flashcards

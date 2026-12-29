@@ -55,6 +55,8 @@ exercises:
   prompt: REPÀS · Quan era petita, solia anar a la platja = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Passat + -nean (denborazkoak) + ohi (hàbit): txikia nintzen**ean**, joan **ohi** nintzen. Dues peces de la unitat, juntes.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Moviment (etorri) + finalitat = -tzera: ospatzera etorri gara. La lliçó d''ahir, al servei de la festa.'
 - id: ex-a2-ko5-fc
   type: flashcards

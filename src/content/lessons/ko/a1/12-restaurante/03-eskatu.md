@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — '저에게는' (대상을 나타냄). 일행과 함께 주문할 때 자연스러운 표현입니다."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: 일행에게 "당신은요?"라고 물으려면 = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — ''당신에게는''. 반말과 존댓말 상황에 모두 쓸 수 있습니다.'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — ''메인 요리로는''. *Haragia* — 고기.'
 - id: ex-esk-fc
   type: flashcards

@@ -50,6 +50,8 @@ exercises:
   prompt: Én takarítom a fürdőszobát = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Szokásos cselekvésre a `-tzen` + segédige (jelen idő) alakot használjuk: "garbitzen dut" = takarítom.'
 - id: ex-09-03-fc
   type: flashcards

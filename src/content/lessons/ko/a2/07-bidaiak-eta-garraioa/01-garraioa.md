@@ -41,6 +41,7 @@ exercises:
   prompt: 기차역은 어디에 있나요? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = 역/정류장 (*gelditu*, 멈추다에서 왔어요). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

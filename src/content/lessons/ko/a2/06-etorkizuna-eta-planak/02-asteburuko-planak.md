@@ -46,12 +46,16 @@ exercises:
   prompt: 이번 주말에 뭐 할 거예요? = Zer ___ duzu asteburu honetan?
   answers:
   - egingo
+  - eginen
   explanation: '계획을 물을 때 가장 많이 쓰는 질문입니다: *Zer egingo duzu?* — egin + -go + duzu.'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: 바스크어를 공부할 생각이다 = euskara ikasteko ___ dut.
   answers:
   - asmoa
+  - xedea
+  - intentzioa
+  - ideia
   explanation: '*Asmoa* = 의도. 구조: 동사 + *-t(z)eko* + **asmoa** + ukan.'
 - id: ex-a2-et2-fc
   type: flashcards
@@ -156,7 +160,7 @@ exercises:
 >
 > *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.*
 >
-> *— Ederra plana! Ni ere apuntatzen naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
+> *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
 ## 짧은 글: 나의 계획
 

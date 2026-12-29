@@ -36,6 +36,7 @@ exercises:
   prompt: '"Fél kiló paradicsom" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "fél kiló". Az *Erdi* (fél) a mértékegység UTÁN áll, fordítva, mint a magyarban.'
 - id: ex-neur-fb2
   type: fill-in-blank

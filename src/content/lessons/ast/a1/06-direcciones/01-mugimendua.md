@@ -33,12 +33,16 @@ exercises:
   prompt: Yo voi = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: La forma sintética de "joan" pa "yo" ye "noa". Frecuente n'entrugues como "Nora noa?" → "¿Aú voi?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu vienes = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" ye la forma sintética de "etorri" pa "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

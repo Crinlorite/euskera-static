@@ -33,12 +33,16 @@ exercises:
   prompt: Eu merg = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: Forma sintetică a lui "joan" pentru "eu" este "noa". Frecventă în întrebări precum "Nora noa?" → "Unde merg?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu vii = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" este forma sintetică a lui "etorri" pentru "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

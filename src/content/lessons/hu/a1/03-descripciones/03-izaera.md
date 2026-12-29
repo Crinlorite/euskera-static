@@ -38,6 +38,8 @@ exercises:
   - atsegina
   - jatorra
   - sinpatikoa
+  - maitagarria
+  - begikoa
   explanation: Az *atsegina* és a *jatorra* egyaránt jó a "kedves" / "jó fej" jelentésre.
 - id: ex-iza-fb2
   type: fill-in-blank
@@ -47,6 +49,10 @@ exercises:
   - hiztuna
   - hitzontzia
   - berriketaria
+  - eleketaria
+  - berriketazalea
+  - berbontzia
+  - kalakaria
   explanation: '*berritsua* = beszédes, fecsegő — az *isila* ellentéte.'
 - id: ex-iza-fc
   type: flashcards

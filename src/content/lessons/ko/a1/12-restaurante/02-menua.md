@@ -43,6 +43,7 @@ exercises:
   prompt: '''샐러드와 생선''을 주문합니다. 웨이터가 확인하며 말합니다: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — 생선. *Bigarrenerako* — ''두 번째 (요리)로는''이라는 뜻입니다.'
 - id: ex-menu-fc
   type: flashcards

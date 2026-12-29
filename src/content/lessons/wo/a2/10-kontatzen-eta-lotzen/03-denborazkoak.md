@@ -45,11 +45,16 @@ exercises:
   prompt: Bu taw, damaa jàng ci kër = euria egiten ___, etxean irakurtzen dut.
   answers:
   - duenean
+  - duenetan
+  - duenero
+  - duen bakoitzean
+  - duen aldiro
+  - duen guztietan
   explanation: 'Prezan + -nean: egiten du → egiten du**enean** (bu taw). -n bu démb + -ean bu téy: mbir yi dajee.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Gannaaw reer, danuy génn doxantu = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean"]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
   explanation: "Partisip + *ondoren* = gannaaw…: afaldu ondoren. (Itam *afaldu eta gero* mën na.)"
 - id: ex-a2-ko3-fc
   type: flashcards
@@ -138,7 +143,7 @@ Dañooy tabax ci **-n** nga jàngoon démb ci zehar-galderak (gis nga ni lépp d
 
 ## Rutin bi, léegi ak ñaw yi
 
-> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
+> *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, telesail bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 
 ## Waxtaan
 

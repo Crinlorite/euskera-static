@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Да, есть = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = слияние \"bai dago\": типичный утвердительный ответ на \"ba al dago…?\". Подходят также \"badaude\" (если их несколько) и \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank

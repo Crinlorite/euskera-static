@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "واش نقدر نخلي ميساج؟ = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = خلّى ميساج. مع *dezaket* (نقدر) ديال ahalera اللي كتعرف من قبل، الفعل كيجي فالجدر: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: غادي نعيط ليك من بعد = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. رد البال لـ NOR-NORI-NORK: deituko **dizut** (غادي نعيط ليك — ليك نتا).'
 - id: ex-a2-ge3-fc
   type: flashcards

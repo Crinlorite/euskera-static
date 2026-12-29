@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "у меня есть (несколько предметов)" — глагол "ukan" с объектом во множественном числе.'
 - id: ex-09-02-fc
   type: flashcards

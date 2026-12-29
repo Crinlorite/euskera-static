@@ -44,7 +44,7 @@ exercises:
   - id: ex-nzt-fb3
     type: fill-in-blank
     prompt: 'Pregunta: ¿De dónde vienes? = ___ zatoz?'
-    answers: [Nondik, nondik]
+    answers: [Nondik, nondik, Zer lekutatik, Zein lekutatik]
   - id: ex-nzt-fc
     type: flashcards
     cards:

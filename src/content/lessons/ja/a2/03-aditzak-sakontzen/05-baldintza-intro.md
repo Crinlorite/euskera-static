@@ -35,6 +35,7 @@ exercises:
   prompt: もし明日雨が降ったら、行きません = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 現実的条件：*ba-* + 助動詞の現在形（*ba-* + *du* = *badu*）。
 - id: ex-a2-ad5-fc
   type: flashcards

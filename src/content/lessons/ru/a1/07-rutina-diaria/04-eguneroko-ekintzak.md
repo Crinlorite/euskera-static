@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (просыпаться) → форма привычного аспекта ___ (с суффиксом привычного аспекта).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Глаголы, оканчивающиеся на -tu/-du, заменяют это окончание на "-tzen" для образования привычного аспекта: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (есть) → форма привычного аспекта ___ (с окончанием привычного аспекта).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Глаголы, оканчивающиеся на -n, изменяются: ja**n** → ja**ten** (не "janten"). Правило: конечное -n → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

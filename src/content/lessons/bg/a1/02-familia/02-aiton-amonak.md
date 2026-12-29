@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "Моите баба и дядо = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak"]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
   explanation: "\"Aitona-amonak\" съчетава aitona + amona в множествено число — често срещан в баския начин за назоваване на двойки."
 - id: ex-aa-mc1
   type: multiple-choice

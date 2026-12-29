@@ -45,12 +45,15 @@ exercises:
   prompt: Preciso de óculos para ler = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Finalidade: irakur(ri) + **-tzeko** = para ler.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Vou comprar pão = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (vou, movimento) + eros(i) + **-tera** → erostera. Comprar.
 - id: ex-a2-ko4-fc
   type: flashcards

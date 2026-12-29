@@ -33,12 +33,16 @@ exercises:
   prompt: I go = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: The synthetic form of "joan" for "I" is "noa". Common in questions like "Nora noa?" → "Where am I going?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: You come = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" is the synthetic form of "etorri" for "zu" (you).'
 - id: ex-mu-mc1
   type: multiple-choice

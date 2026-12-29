@@ -37,12 +37,16 @@ exercises:
   prompt: '"Я возьму кортадо" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = «я возьму». Это очень распространённый способ сделать заказ.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Хочешь кофе?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = «хочешь». Основная конструкция для предложения.'
 - id: ex-tab-fc
   type: flashcards

@@ -55,6 +55,8 @@ exercises:
   prompt: ПРЕГОВОР · Когато бях малка, ходех на плаж = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Минало + -nean (denborazkoak) + ohi (навик): txikia nintzen**ean**, joan **ohi** nintzen. Две части от раздела, заедно.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Движение (etorri) + цел = -tzera: ospatzera etorri gara. Вчерашният урок в услуга на празника.'
 - id: ex-a2-ko5-fc
   type: flashcards

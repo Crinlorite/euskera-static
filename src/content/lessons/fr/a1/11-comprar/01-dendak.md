@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "La boucherie = ___ (mot complet, au singulier avec l'article)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "De *haragi* (viande) + *-tegi* (lieu ; dans certains mots, après *n* ou *l*, c'est *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
   type: flashcards

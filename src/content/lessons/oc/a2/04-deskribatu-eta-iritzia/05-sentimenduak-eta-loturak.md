@@ -37,6 +37,7 @@ exercises:
   prompt: Sò nerviós per er examen = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Estats passatgèrs damb *egon*: *urduri nago* = sò nerviós/a.'
 - id: ex-a2-de5-fc
   type: flashcards

@@ -28,7 +28,7 @@ exercises:
   - id: ex-a2-ir4-fb1
     type: fill-in-blank
     prompt: 'De pequeño jugaba al fútbol = Txikitan futbolean ___ nuen.'
-    answers: [jokatzen, egiten]
+    answers: [jokatzen, egiten, jarduten, jokatu ohi, egin ohi]
     explanation: 'Para hábito en pasado: verbo en *-tzen* + auxiliar pasado. *Jokatu* = jugar (a un deporte): *futbolean jokatzen nuen*. También vale *futbolean egiten nuen*.'
   - id: ex-a2-ir4-fb2
     type: fill-in-blank
@@ -85,12 +85,12 @@ Compara presente vs imperfecto:
 
 | Pronombre | Imperfecto | Castellano |
 |---|---|---|
-| ni | *…tzen* **nintzen** | yo iba |
-| zu | *…tzen* **zinen** | tú ibas |
-| hura | *…tzen* **zen** | iba |
-| gu | *…tzen* **ginen** | íbamos |
-| zuek | *…tzen* **zineten** | ibais |
-| haiek | *…tzen* **ziren** | iban |
+| ni | *joaten* **nintzen** | yo iba |
+| zu | *joaten* **zinen** | tú ibas |
+| hura | *joaten* **zen** | iba |
+| gu | *joaten* **ginen** | íbamos |
+| zuek | *joaten* **zineten** | ibais |
+| haiek | *joaten* **ziren** | iban |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Por aquella época vivía en San Sebastián.
 >
@@ -100,12 +100,12 @@ Compara presente vs imperfecto:
 
 | Pronombre | Imperfecto | Castellano |
 |---|---|---|
-| nik | *…tzen* **nuen** | yo lo hacía |
-| zuk | *…tzen* **zenuen** | tú lo hacías |
-| hark | *…tzen* **zuen** | él/ella lo hacía |
-| guk | *…tzen* **genuen** | lo hacíamos |
-| zuek | *…tzen* **zenuten** | lo hacíais |
-| haiek | *…tzen* **zuten** | lo hacían |
+| nik | *egiten* **nuen** | yo lo hacía |
+| zuk | *egiten* **zenuen** | tú lo hacías |
+| hark | *egiten* **zuen** | él/ella lo hacía |
+| guk | *egiten* **genuen** | lo hacíamos |
+| zuek | *egiten* **zenuten** | lo hacíais |
+| haiek | *egiten* **zuten** | lo hacían |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — El padre preparaba una cena especial cada domingo.
 

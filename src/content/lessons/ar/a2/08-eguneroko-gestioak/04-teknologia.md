@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (أو *jaitsi*، "إنزال") = تنزيل. تُستخدم الكلمتان.'
 - id: ex-a2-ge4-fc
   type: flashcards

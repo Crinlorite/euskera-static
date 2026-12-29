@@ -52,6 +52,7 @@ exercises:
   prompt: Deman estarè en casa = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (participi en -n + go). Damb *egon* er auxiliar ei NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

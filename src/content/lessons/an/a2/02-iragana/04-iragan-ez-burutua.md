@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De chicot chugaba a o fútbol = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Pa habito en pasau: verbo en *-tzen* + auxiliar pasau. *Jokatu* = chugar (a un esporte): *futbolean jokatzen nuen*. Tamién vale *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Compara present vs imperfecto:
 
 | Pronombre | Imperfecto | Aragonés |
 |---|---|---|
-| ni | *…tzen* **nintzen** | yo diba |
-| zu | *…tzen* **zinen** | tu dibas |
-| hura | *…tzen* **zen** | diba |
-| gu | *…tzen* **ginen** | dibanos |
-| zuek | *…tzen* **zineten** | dibaz |
-| haiek | *…tzen* **ziren** | diban |
+| ni | *joaten* **nintzen** | yo diba |
+| zu | *joaten* **zinen** | tu dibas |
+| hura | *joaten* **zen** | diba |
+| gu | *joaten* **ginen** | dibanos |
+| zuek | *joaten* **zineten** | dibaz |
+| haiek | *joaten* **ziren** | diban |
 
 > *Garai hartan Donostian **bizi nintzen**.* — En ixos tiempos viviba en Sant Sabastián.
 >
@@ -118,12 +118,12 @@ Compara present vs imperfecto:
 
 | Pronombre | Imperfecto | Aragonés |
 |---|---|---|
-| nik | *…tzen* **nuen** | yo lo feba |
-| zuk | *…tzen* **zenuen** | tu lo febas |
-| hark | *…tzen* **zuen** | él/ella lo feba |
-| guk | *…tzen* **genuen** | lo febanos |
-| zuek | *…tzen* **zenuten** | lo febaz |
-| haiek | *…tzen* **zuten** | lo feban |
+| nik | *egiten* **nuen** | yo lo feba |
+| zuk | *egiten* **zenuen** | tu lo febas |
+| hark | *egiten* **zuen** | él/ella lo feba |
+| guk | *egiten* **genuen** | lo febanos |
+| zuek | *egiten* **zenuten** | lo febaz |
+| haiek | *egiten* **zuten** | lo feban |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — O pai preparaba una cena especial cada domingo.
 

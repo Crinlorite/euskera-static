@@ -43,6 +43,7 @@ exercises:
   prompt: 「サラダと魚」を注文します。ウェイターが確認します：「*Hasteko, entsalada eta bigarrenerako, ___.*」
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — 魚。*Bigarrenerako* — 「二皿目には」。'
 - id: ex-menu-fc
   type: flashcards

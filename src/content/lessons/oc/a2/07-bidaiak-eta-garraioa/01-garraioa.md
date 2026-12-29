@@ -41,6 +41,7 @@ exercises:
   prompt: A on ei era estacion de tren? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = estacion/parada (de *gelditu*, arrestar-se). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

@@ -50,6 +50,8 @@ exercises:
   prompt: '"O dormitorio" en éuscaro = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (sono) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards

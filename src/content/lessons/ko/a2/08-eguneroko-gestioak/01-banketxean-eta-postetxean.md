@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (또는 *zabaldu*) = 계좌를 개설하다. 두 동사 모두 사용할 수 있습니다.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: 이 소포를 독일로 보내고 싶어요 = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = 보내다. 우체국에서: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

@@ -43,6 +43,7 @@ exercises:
   prompt: 'Zamawiasz "sałatkę i rybę". Kelner potwierdza: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — ryba. *Bigarrenerako* — "na drugie (danie)".'
 - id: ex-menu-fc
   type: flashcards

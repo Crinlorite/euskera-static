@@ -97,7 +97,7 @@ exercises:
 | Обичай | *ohitura* |
 | Клада, огън | *sua* |
 | Фойерверки | *su artifizialak* |
-| Танцова забава на открито | *berbena* |
+| Танцова забава на открито | *dantzaldia* |
 | Шествие | *prozesioa* |
 | Състезание | *lehiaketa* |
 | Флагчета | *banderatxoak* |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | Преди | *lehen* |
 | Сега | *orain* |
-| Някога | *garai batean* / *aspaldian* |
+| Някога | *garai batean* / *antzina* |
 | В днешно време | *gaur egun* |
 | Преди... сега... | *Lehen... orain...* |
 | Преди няколко години | *Duela urte batzuk* |

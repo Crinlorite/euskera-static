@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" wird nachts verwendet, auch als "gute Nacht" beim Abschied.'
 - id: ex-01-kaixo-mc3

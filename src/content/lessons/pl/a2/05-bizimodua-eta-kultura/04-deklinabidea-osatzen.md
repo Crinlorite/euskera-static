@@ -128,7 +128,7 @@ Ta lekcja integracyjna powtarza **cztery nowe deklinacje**, które poziom A2 dod
 | W kierunku góry | *mendi**rantz*** |
 | W kierunku domu | *etxe**rantz*** |
 | W kierunku południa | *hego**rantz*** |
-| W twoim kierunku | *zu**ganantz*** (w przypadku osób *-rantz* stoi po *-gan-*, tak jak w *zugana*) |
+| W twoim kierunku | *zu**ganantz*** (w przypadku osób *-ntz* stoi po *-gana*, tak jak w *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Skierowałem się w kierunku domu.
 >

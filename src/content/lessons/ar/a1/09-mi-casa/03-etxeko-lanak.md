@@ -50,6 +50,8 @@ exercises:
   prompt: أنا أنظف الحمام = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'للفعل المعتاد، نستخدم `-tzen` + فعل مساعد (مضارع): "garbitzen dut" = أنظف.'
 - id: ex-09-03-fc
   type: flashcards

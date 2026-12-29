@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (-n으로 끝나므로) = *joango*. 비음 자음(n) 뒤에서는 어미가 *-go*입니다.'
 - id: ex-fut-fc
   type: flashcards

@@ -46,6 +46,8 @@ exercises:
   prompt: Este șapte și cinci = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Minutele trecute se spun cu „eta + număr”. Cinci = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: „Gutxi” înseamnă „fără” în expresiile despre oră; se acceptă și „gutxiago”.
 - id: ex-02-ee-fc
   type: flashcards

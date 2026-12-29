@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "أنا طالب = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = طالب. تذكر: في اللغة الباسكية، \"أنا X\" تُقال \"Ni X-a naiz\"، مع الاسم + أداة التعريف \"-a\"."
 - id: ex-10-02-fc
   type: flashcards

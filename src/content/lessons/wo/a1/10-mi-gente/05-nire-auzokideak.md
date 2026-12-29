@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Sama dëkkandoo yi neex nañu deret = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" walla \"jatorrak\" ñooy ñaari melokaan yu gën a bari ngir \"ku neex deret\" ci plireer. \"sinpatikoak\" itam mën na."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Njàng bii dafay boole lépp ci unite 10. Fii dinga jëfandikoo lu am solo: **me
 Ci dëkkandoo bu ne, topp yëf yii. Soo leen amee, melokaan bi dafay taxaw boppam:
 
 1. **Wone** — *Hau nire bizilaguna da. Bera X-koa da.* (fan la jóge)
-2. **At / nekkinu séy** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **At / nekkinu séy** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Métiye** — *Bera Y da.* walla *Y-an lan egiten du.*
 4. **Jikko** — *Oso jatorra da.* walla *Lasaia / Berritsua da.*
 5. **Lu nga gisal sa bopp** — lu nga gis: kañ nga ko gis, lan lay def.

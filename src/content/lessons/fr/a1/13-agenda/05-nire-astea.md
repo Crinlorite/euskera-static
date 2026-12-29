@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — « qui vient ». *Datorren astean* — « la semaine prochaine ».'
 - id: ex-nast-fb2
   type: fill-in-blank

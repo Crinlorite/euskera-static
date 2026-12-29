@@ -35,6 +35,7 @@ exercises:
   prompt: Se domani piove, non andrò = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Condizionale reale: *ba-* + ausiliare presente (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

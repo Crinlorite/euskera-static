@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-ge4-fb2
     type: fill-in-blank
     prompt: 'Hay que descargar la aplicación = aplikazioa ___ behar da.'
-    answers: [deskargatu, jaitsi]
+    answers: [deskargatu, jaitsi, jautsi]
     explanation: '*Deskargatu* (o *jaitsi*, "bajar") = descargar. Las dos se usan.'
   - id: ex-a2-ge4-fc
     type: flashcards

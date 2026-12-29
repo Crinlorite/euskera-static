@@ -21,7 +21,7 @@ exercises:
   - id: ex-pos-fb1
     type: fill-in-blank
     prompt: 'Mi madre = ___ ama.'
-    answers: [nire, Nire]
+    answers: [nire, Nire, ene, neure, gure]
   - id: ex-pos-mc1
     type: multiple-choice
     prompt: ¿Cómo dices "nuestra casa" en euskera?

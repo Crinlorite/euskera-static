@@ -43,6 +43,7 @@ exercises:
   prompt: 'Comanzi „salată și pește”. Ospătarul confirmă: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — pește. *Bigarrenerako* — „pentru felul doi”.'
 - id: ex-menu-fc
   type: flashcards

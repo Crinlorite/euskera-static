@@ -52,6 +52,7 @@ exercises:
   prompt: غداً سأكون في المنزل = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (صيغة partizipioa تنتهي بـ -n + go). مع الفعل *egon*، يكون الفعل المساعد من نوع NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

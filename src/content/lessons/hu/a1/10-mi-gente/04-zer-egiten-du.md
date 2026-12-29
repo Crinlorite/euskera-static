@@ -43,6 +43,8 @@ exercises:
   prompt: 40 éves = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = van neki (harmadik személy, többes számú tárgy — az éveket többes számban számoljuk).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ A foglalkozás és a hely összekapcsolása teszi teljessé egy szomszéd bemuta
 
 ## Egy egyszerű napirend
 
-Ahhoz, hogy leírd, mit csinál valaki rendszeresen, ismételd át a **`-tzen` + du** mintát, amelyet a házimunkánál már láttál:
+Ahhoz, hogy leírd, mit csinál valaki rendszeresen, ismételd át a **`-ten` / `-tzen` + du** mintát, amelyet a házimunkánál már láttál:
 
 - *Goizean **lana hasten du** zortzietan.* — Reggel nyolckor kezdi a munkát.
 - *Eguerdian **etxean bazkaltzen du**.* — Délben otthon ebédel.

@@ -47,6 +47,9 @@ exercises:
   - geratuko
   - geldituko
   - elkartuko
+  - bilduko
+  - batuko
+  - juntatuko
   explanation: '*Geratu* (または *gelditu*) = 会う。未来形では、「6時に会いますか？」となります。どちらの形も使えます。'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

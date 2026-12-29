@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Für einen vorübergehenden Zustand („heute bin ich müde“) verwendet man *egon* + *nekatuta* (≠ *nekatua*). Mit *izan* würde man *nekatua naiz* sagen; *nekatuta naiz* ist falsch."
+  explanation: "Für einen vorübergehenden Zustand („heute bin ich müde“) verwendet man *egon* + *nekatuta*. Mit *izan* würde man *nekatua naiz* sagen; *nekatuta naiz* ist falsch."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ist froh)

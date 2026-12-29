@@ -33,13 +33,17 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "메시지를 남겨도 될까요? = mezu bat ___ dezaket?"
-  answers: ["utz"]
+  answers: ["utz", utzi, laga, utz al, utzi al]
   explanation: "*Mezua utzi* = 메시지를 남기다. 이미 배운 가능법 *ahalera*의 *dezaket*(할 수 있다)을 쓸 때 동사는 어간이 됩니다: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: 나중에 전화할게 = geroago ___ dizut.
   answers:
   - deituko
+  - telefonatuko
+  - telefonoz deituko
+  - dei egingo
+  - hots egingo
   explanation: '*Deitu* + -ko = deituko. NOR-NORI-NORK 용법에 주의하세요: deituko **dizut** (너에게 전화할게 — 너에게).'
 - id: ex-a2-ge3-fc
   type: flashcards

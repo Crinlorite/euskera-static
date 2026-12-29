@@ -37,6 +37,7 @@ exercises:
   prompt: Estoi nervioso por l'examen = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Estaus pasachers con *egon*: *urduri nago* = estoi nervioso/a.'
 - id: ex-a2-de5-fc
   type: flashcards

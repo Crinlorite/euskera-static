@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (o *kanta egin*) = cantar. *Txoriek… dute*: ergativu plural — los páxaros faen cantu.'
 - id: ex-a2-na2-fc
   type: flashcards

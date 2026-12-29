@@ -45,12 +45,15 @@ exercises:
   prompt: Ich brauche eine Brille zum Lesen = *betaurrekoak behar ditut* ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Zweck: *irakur(ri)* + **-tzeko** = zum Lesen.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Ich gehe Brot kaufen = *ogia* ___ *noa*.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: '*Noa* (ich gehe, Bewegung) + *eros(i)* + **-tera** → *erostera*. Kaufen gehen.'
 - id: ex-a2-ko4-fc
   type: flashcards

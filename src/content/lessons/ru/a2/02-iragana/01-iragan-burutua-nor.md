@@ -42,6 +42,7 @@ exercises:
   prompt: Прошлой ночью мы были в кино = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = мы были / находились.'
 - id: ex-a2-ir1-fc
   type: flashcards

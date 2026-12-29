@@ -128,7 +128,7 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 | A hegy felé | *mendi**rantz*** |
 | Haza felé | *etxe**rantz*** |
 | Dél felé | *hego**rantz*** |
-| Feléd | *zu**ganantz*** (személyeknél a *-rantz* a *-gan-* után áll, ahogy a *zugana* alakban) |
+| Feléd | *zu**ganantz*** (személyeknél a *-ntz* a *-gana* után áll, ahogy a *zugana* alakban) |
 
 > *Etxe**rantz** abiatu nintzen.* — Haza felé indultam.
 >

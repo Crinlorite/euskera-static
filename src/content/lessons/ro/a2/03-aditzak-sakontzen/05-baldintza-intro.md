@@ -35,6 +35,7 @@ exercises:
   prompt: Dacă mâine plouă, nu voi merge = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Condițional real: *ba-* + auxiliar la prezent (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

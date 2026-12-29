@@ -128,7 +128,7 @@ Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a 
 | Enta o mont | *mendi**rantz*** |
 | Enta casa | *etxe**rantz*** |
 | Enta o sud | *hego**rantz*** |
-| Enta tu | *zu**ganantz*** (con personas, *-rantz* va dezaga de *-gan-*, como en *zugana*) |
+| Enta tu | *zu**ganantz*** (con personas, *-ntz* va dezaga de *-gana*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Me dirichí enta casa.
 >

@@ -27,6 +27,7 @@ exercises:
   prompt: 집에 갑니다 = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (집에). 접미사 -ra는 NORA 격입니다.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: '자음 뒤에는 접미사 앞에 -e-가 삽입됩니다: "Madril" → "Madrilera". 지명에서는 "Madrila"도 맞습니다.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: 공원에 갑니다 = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: '"Zertara zoaz tabernara?"는 무슨 뜻인가요?'

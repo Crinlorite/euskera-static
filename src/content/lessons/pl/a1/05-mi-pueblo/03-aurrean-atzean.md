@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (książki są na stole).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" oznaczają odpowiednio:'

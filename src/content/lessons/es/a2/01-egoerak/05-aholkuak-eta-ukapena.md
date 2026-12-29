@@ -24,12 +24,12 @@ exercises:
   - id: ex-a2-eg5-fb1
     type: fill-in-blank
     prompt: 'No comas tanto = ___ jan hainbeste.'
-    answers: [ez]
+    answers: [ez, ez ezazu, ez dezazula]
     explanation: 'El imperativo negativo simple es *ez* + participio: *ez jan*.'
   - id: ex-a2-eg5-fb2
     type: fill-in-blank
     prompt: 'Sería mejor andar más = Hobe litzateke gehiago ___.'
-    answers: [ibiltzea]
+    answers: [ibiltzea, ibili, oinez ibiltzea, oinez ibili]
     explanation: 'Tras *hobe litzateke* (sería mejor) usamos el verbo nominalizado en *-tzea*: *ibiltzea*.'
   - id: ex-a2-eg5-fc
     type: flashcards
@@ -130,7 +130,7 @@ Junta varias fórmulas: una recomendación + una prohibición + una explicación
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## Prohibiciones de cartel
 

@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "私の隣人たちは感じが良いです = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" または \"jatorrak\" は、複数形で「感じが良い/親しみやすい」を表すのに最もよく使われる2つの形容詞です。\"sinpatikoak\" も使えます。"
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ exercises:
 隣人一人ひとりについて、常にこれらの要素に従ってください。これらがあれば、説明文は自然に出来上がります：
 
 1. **紹介** — *Hau nire bizilaguna da. Bera X-koa da.* (出身地)
-2. **年齢・未婚/既婚** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **年齢・未婚/既婚** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **職業** — *Bera Y da.* または *Y-an lan egiten du.*
 4. **性格** — *Oso jatorra da.* または *Lasaia / Berritsua da.*
 5. **個人的な情報** — あなたが観察したこと：いつ会うか、何をしているかなど。

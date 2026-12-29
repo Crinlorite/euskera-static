@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"per a mi\" (destinatari). És la fórmula natural quan es demana en una taula compartida."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Per preguntar "i per a tu?" al teu acompanyant = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "per a tu" (cortès/vostè-tu).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "de segon (per al segon plat)". *Haragia* — la carn.'
 - id: ex-esk-fc
   type: flashcards

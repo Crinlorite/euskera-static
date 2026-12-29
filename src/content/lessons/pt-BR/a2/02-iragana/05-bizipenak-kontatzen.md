@@ -172,7 +172,7 @@ Observe a coreografia:
 
 Uma receita prática para o nível A2:
 
-1. **Contexto temporal**: comece com um marcador (*Duela X urte... / X-ean...*).
+1. **Contexto temporal**: comece com um marcador (*Duela X urte... / X-(e)an...*).
 2. **Cena**: descreva no imperfeito como tudo era (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fatos-chave**: conecte os pontos da história no burutua (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Conectores**: salpique *lehenengo, gero, ondoren, bitartean, azkenean* para dar fluidez.

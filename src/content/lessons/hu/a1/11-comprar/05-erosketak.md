@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Mennyi lesz összesen?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "A *Dena* jelentése \"minden, az egész\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Indulás előtt belenézünk a hűtőbe (*hozkailua*) és a szekrénybe (*armair
 | **Esnekiak** (tejtermékek) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (egyebek) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Rákérdezni, van-e valami (`-rik` végződéssel)
+## Rákérdezni, van-e valami (`-(r)ik` végződéssel)
 
-Ha azt kérdezed, kapható-e egy termék egy boltban, a **`-rik` partitívuszt** használd:
+Ha azt kérdezed, kapható-e egy termék egy boltban, a **`-(r)ik` partitívuszt** használd:
 
 - *Ogi**rik** baduzu?* — Van kenyered?
 - *Sagar**rik** ba al duzue?* — Van almátok?
@@ -106,7 +106,7 @@ Ha azt kérdezed, kapható-e egy termék egy boltban, a **`-rik` partitívuszt**
 - *Ez dago ogi**rik**.* — Nincs kenyér.
 - *Ez daukat sagar**rik**.* — Nincs almám.
 
-> A `-rik` partitívuszt határozatlan dolgoknál használjuk kérdésben és tagadásban; állításban visszatér a névelő (*Esnea behar dugu* — "tejre van szükségünk"). A termék névelő nélküli alakban áll (*ogi**rik***, nem *ogiarik*).
+> A `-(r)ik` partitívuszt határozatlan dolgoknál használjuk kérdésben és tagadásban; állításban visszatér a névelő (*Esnea behar dugu* — "tejre van szükségünk"). A termék névelő nélküli alakban áll (*ogi**rik***, nem *ogiarik*).
 
 ## A bevásárlás szétosztása a boltok között
 

@@ -40,6 +40,9 @@ exercises:
   prompt: Мы спустились с вершины = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (подниматься) ↔ *jaitsi* (спускаться), пара глаголов для гор: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

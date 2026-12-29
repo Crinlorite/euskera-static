@@ -50,6 +50,8 @@ exercises:
   prompt: 「私はトイレ・浴室を掃除します」 = Nik komuna ___。
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 習慣的な行動には `-tzen` + 助動詞（現在形）を使います。"garbitzen dut" = 私は掃除します。
 - id: ex-09-03-fc
   type: flashcards

@@ -37,12 +37,17 @@ exercises:
   prompt: 그렇게 많이 먹지 마 = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: '단순 부정 명령은 *ez* + 분사입니다: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: 더 많이 걷는 것이 더 좋을 텐데 = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: '*hobe litzateke*(~하는 것이 더 좋을 텐데) 뒤에는 *-tzea*로 명사화된 동사를 사용합니다: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ A2 레벨에서는 덩어리로 암기해두면 좋은 두 가지 표현이 있�
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## 표지판의 금지 문구
 

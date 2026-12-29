@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* deriva da *garagar* ("orzo") + *ardo*: letteralmente "vino d''orzo".'
 - id: ex-edj-fc
   type: flashcards

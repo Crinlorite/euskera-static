@@ -43,6 +43,8 @@ exercises:
   prompt: Té 40 anys = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '«Ditu» = té (3a persona, objecte plural: els anys es compten en plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Combinar la professió amb el lloc és el que dona consistència a la presentaci
 
 ## Una rutina senzilla
 
-Per descriure el que fa algú habitualment, repassa el patró **`-tzen` + du** que ja vas veure per a les tasques domèstiques:
+Per descriure el que fa algú habitualment, repassa el patró **`-ten` / `-tzen` + du** que ja vas veure per a les tasques domèstiques:
 
 - *Goizean **lana hasten du** zortzietan.* — Comença la feina a les vuit.
 - *Eguerdian **etxean bazkaltzen du**.* — Al migdia dina a casa.

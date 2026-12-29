@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Tà "diuèrses causes" s'use *ditut* en lòc de *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Tà "diuèrses causes" çò de mès abituau ei *ditut*; *dut* tanben ei corrècte.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

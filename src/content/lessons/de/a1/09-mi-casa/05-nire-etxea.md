@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "Mein Haus ist hell = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = hell (von \"argi\" = Licht + Suffix -tsu für Fülle). Es geht auch \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ In dieser Lektion wird alles aus Thema 9 zusammengefasst: die Zimmer, die Möbel
 
 Hier hast du einen einfachen Text, der ein Haus beschreibt. Lies ihn laut vor und achte auf die Muster.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ Bilde deinen eigenen Absatz, indem du in dieser Reihenfolge antwortest:
 3. **Zenbat gela ditu?** (Wie viele Zimmer hat es?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Was gibt es im Haus?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (Mit wem wohnst du?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** (Wer macht die Hausarbeit?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** (Wer macht die Hausarbeit?) → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Abschließender Wortschatz
 

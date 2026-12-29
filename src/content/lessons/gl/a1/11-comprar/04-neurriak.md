@@ -36,6 +36,7 @@ exercises:
   prompt: '"Medio quilo de tomate" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "medio quilo". *Erdi* (medio) vai DETRÁS da unidade, ao revés que en galego.'
 - id: ex-neur-fb2
   type: fill-in-blank

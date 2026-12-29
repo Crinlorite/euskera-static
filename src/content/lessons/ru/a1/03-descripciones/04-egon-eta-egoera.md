@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Для временного состояния («сегодня я устала») используйте *egon* + *nekatuta* (≠ *nekatua*). С *izan* сказали бы *nekatua naiz*; *nekatuta naiz* — неправильно."
+  explanation: "Для временного состояния («сегодня я устала») используйте *egon* + *nekatuta*. С *izan* сказали бы *nekatua naiz*; *nekatuta naiz* — неправильно."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Майален рада)

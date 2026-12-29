@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: '일기 예보에서는 *egin*의 미래형을 사용합니다: euria/elurra **egingo du**. 주목하세요: 바스크어에서는 날씨가 비를 ''만든다''고 표현합니다.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

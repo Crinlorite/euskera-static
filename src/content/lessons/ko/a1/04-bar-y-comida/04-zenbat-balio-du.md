@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: '''여러 개''를 나타낼 때는 *dut* 대신 *ditut*을 사용합니다.'
+  - hartuko dut
+  - edango dut
+  explanation: '''여러 개''를 나타낼 때는 보통 *ditut*을 사용합니다. *dut*도 맞는 표현입니다.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

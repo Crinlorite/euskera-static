@@ -55,6 +55,8 @@ exercises:
   prompt: 复习 · “当我小的时候，我常去海滩” = *txikia* ___, *hondartzara joan ohi nintzen*。
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: '过去时 + *-nean* (时间) + *ohi* (习惯): *txikia nintzen**ean***, *joan **ohi** nintzen*。本单元的两个知识点结合在一起。'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: '移动动词 (*etorri*) + 目的 = *-tzera*: *ospatzera etorri gara*。昨天的课程，为派对服务。'
 - id: ex-a2-ko5-fc
   type: flashcards

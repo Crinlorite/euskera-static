@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Per a un estat passatger (\"avui estic cansada\") fes servir *egon* + *nekatuta* (≠ *nekatua*). Amb *izan* es diria *nekatua naiz*; *nekatuta naiz* és incorrecte."
+  explanation: "Per a un estat passatger (\"avui estic cansada\") fes servir *egon* + *nekatuta*. Amb *izan* es diria *nekatua naiz*; *nekatuta naiz* és incorrecte."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (La Maialen està contenta)

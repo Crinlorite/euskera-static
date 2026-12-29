@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Per a mi, una ració de formatge = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = ració; amb *bat* perd la `-a`. La forma \"gazta errazioa\" (la ració de formatge) també és vàlida."
 - id: ex-pin-fc
   type: flashcards

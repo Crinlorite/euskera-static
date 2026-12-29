@@ -24,7 +24,7 @@ exercises:
   - id: ex-neur-fb1
     type: fill-in-blank
     prompt: '"Medio kilo de tomate" = kilo ___ tomate.'
-    answers: [erdi]
+    answers: [erdi, erdi bat]
     explanation: '*Kilo erdi* — "medio kilo". *Erdi* (medio) va DETRÁS de la unidad, al revés que en castellano.'
   - id: ex-neur-fb2
     type: fill-in-blank

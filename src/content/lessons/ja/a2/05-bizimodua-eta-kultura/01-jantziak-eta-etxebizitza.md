@@ -36,6 +36,7 @@ exercises:
   prompt: もっと大きいサイズが必要です = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = サイズ。'
 - id: ex-a2-bz1-fc
   type: flashcards

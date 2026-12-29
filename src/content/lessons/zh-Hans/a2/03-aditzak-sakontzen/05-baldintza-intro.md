@@ -35,6 +35,7 @@ exercises:
   prompt: 如果明天下雨，我就不去 = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 真实条件：*ba-* + 现在时助动词 (*ba-* + *du* = *badu*)。
 - id: ex-a2-ad5-fc
   type: flashcards

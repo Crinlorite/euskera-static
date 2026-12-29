@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: „Ditut” = „eu am (mai multe lucruri)” — verbul „ukan” cu complement direct la plural.
 - id: ex-09-02-fc
   type: flashcards

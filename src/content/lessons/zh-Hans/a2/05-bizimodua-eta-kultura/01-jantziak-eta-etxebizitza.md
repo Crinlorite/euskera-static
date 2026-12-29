@@ -36,6 +36,7 @@ exercises:
   prompt: 我需要大一码 = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = 尺码。'
 - id: ex-a2-bz1-fc
   type: flashcards

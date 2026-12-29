@@ -37,6 +37,7 @@ exercises:
   prompt: Ideges vagyok a vizsga miatt = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Átmeneti állapotok az *egon* igével: *urduri nago* = ideges vagyok.'
 - id: ex-a2-de5-fc
   type: flashcards

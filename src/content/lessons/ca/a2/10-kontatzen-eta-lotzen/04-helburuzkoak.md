@@ -45,12 +45,15 @@ exercises:
   prompt: Necessito ulleres per llegir = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Finalitat: irakur(ri) + **-tzeko** = per llegir.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Vaig a comprar pa = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (vaig, moviment) + eros(i) + **-tera** → erostera. A comprar.
 - id: ex-a2-ko4-fc
   type: flashcards

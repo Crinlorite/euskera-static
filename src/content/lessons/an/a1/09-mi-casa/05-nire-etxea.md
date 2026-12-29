@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "A mía casa ye luminosa = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = luminoso/a (de \"argi\" = luz + sufixo -tsu d'abundancia). Tamién vale \"argia\"."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ Ista lección integra tot o d'o tema 9: as habitacions, os muebles, as fainas y 
 
 Aquí tienes un texto sencillo describindo una casa. Leye-lo en voz alta y para cuenta en os patrons.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ Construye o tuyo propio paragrafo respondendo en ista orden:
 3. **Zenbat gela ditu?** (Cuantas habitacions?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Qué bi ha?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Vocabulario de cierre
 

@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — \"nekem, a számomra\" (célhatározó). Közös asztalnál rendeléskor ez a természetes formula."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: 'Hogy megkérdezd a társadtól: "és neked?" = Eta ___?'
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — "neked, a számodra".'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — "második fogásnak (a második fogásra)". *Haragia* — a hús.'
 - id: ex-esk-fc
   type: flashcards

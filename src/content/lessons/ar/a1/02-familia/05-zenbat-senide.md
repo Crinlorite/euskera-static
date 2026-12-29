@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "أنا أملك (عدة أشياء)" — صيغة من "ukan" (يملك) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ exercises:
 ## عبارات شائعة في التعريف بالنفس
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — لدي عائلة كبيرة: أخوان وأخت واحدة.
-- *Senide bakarra naiz.* — أنا الابن الوحيد.
+- *Seme bakarra / alaba bakarra naiz.* — أنا الابن الوحيد.
 - *Zure familia handia da?* — هل عائلتك كبيرة؟
 
 ## العمر

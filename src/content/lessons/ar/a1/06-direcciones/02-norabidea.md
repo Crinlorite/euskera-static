@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" أو "jarraitu aurrera" — كلاهما صحيح بمعنى "استمر مباشرة".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ exercises:
 ## جمل نموذجية
 
 - **Jo ezkerrera bidegurutzean.** — انعطف يسارًا عند التقاطع.
-- **Segi aurrera semaforora arte.** — استمر مباشرة حتى إشارة المرور.
+- **Segi aurrera semafororaino.** — استمر مباشرة حتى إشارة المرور.
 - **Zeharkatu zebra-bidea.** — اعبر ممر المشاة.
 - **Igo eskailerak eta sartu eraikinean.** — اصعد السلالم وادخل المبنى.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — انزل المنحدر، ثم انعطف يمينًا.
@@ -155,7 +160,7 @@ exercises:
 
 > — *Barkatu, **non dago** udaletxea?* — عفوًا، أين تقع دار البلدية؟
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — استمر مباشرة حتى إشارة المرور. هناك انعطف يمينًا واعبر الساحة. دار البلدية بجانب الكنيسة.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — استمر مباشرة حتى إشارة المرور. هناك انعطف يمينًا واعبر الساحة. دار البلدية بجانب الكنيسة.
 >
 > — *Eta gertu **dago**?* — وهل هي قريبة؟
 >

@@ -43,6 +43,7 @@ exercises:
   prompt: 'Demanes "ensalada e peish". Eth cambrèr confirme: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — peish. *Bigarrenerako* — "entath dusau (plat)".'
 - id: ex-menu-fc
   type: flashcards

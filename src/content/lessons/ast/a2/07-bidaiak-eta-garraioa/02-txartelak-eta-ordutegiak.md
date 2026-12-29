@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "¿A qué hora sal el próximu tren? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (salir) en presente habitual: zer ordutan **ateratzen** da? Pa la llegada: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: L'autobús va con retrasu = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = anda con retrasu. El verbu *ibili* tamién sirve pal funcionamientu: *ondo dabil* (funciona bien).'
 - id: ex-a2-bi2-fc
   type: flashcards

@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (o *kanta egin*) = cantare. *Txoriek… dute*: ergativo plurale — gli uccelli ''fanno canto''.'
 - id: ex-a2-na2-fc
   type: flashcards

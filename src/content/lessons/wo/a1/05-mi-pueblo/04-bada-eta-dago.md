@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Waaw, am na = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = \"bai dago\" bu ñu boole: tontu bu waaw bu ñuy faral ci \"ba al dago…?\". \"badaude\" (su ñu baree) ak \"bada\" itam mën nañu."
 - id: ex-bd-fb2
   type: fill-in-blank

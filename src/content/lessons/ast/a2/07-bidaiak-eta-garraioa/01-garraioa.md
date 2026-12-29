@@ -41,6 +41,7 @@ exercises:
   prompt: ¿Ónde ta la estación de tren? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = estación/parada (de *gelditu*, parase). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

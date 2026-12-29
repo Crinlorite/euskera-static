@@ -41,6 +41,7 @@ exercises:
   prompt: Къде е жп гарата? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = гара/спирка (от *gelditu*, спирам). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

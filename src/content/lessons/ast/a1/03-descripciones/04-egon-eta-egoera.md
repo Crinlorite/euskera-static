@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Pa un estáu pasaxeru (\"güei toi cansada\") usa *egon* + *nekatuta* (≠ *nekatua*). Con *izan* diríase *nekatua naiz*; *nekatuta naiz* ye incorreutu."
+  explanation: "Pa un estáu pasaxeru (\"güei toi cansada\") usa *egon* + *nekatuta*. Con *izan* diríase *nekatua naiz*; *nekatuta naiz* ye incorreutu."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ta contenta)

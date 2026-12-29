@@ -71,7 +71,7 @@ Njàng bii, ñaari laaj yu ñuy faral a jaxase lañu: **fan nga jóge** (jóge) 
 
 ## Jóge: Nongoa zara? → ...koa naiz
 
-Ci jóge, jëfandikool **Nongoa zara?** te tontu ak barab bi + sufiks **`-(e)ko`** (ak artikul: `-koa`):
+Ci jóge, jëfandikool **Nongoa zara?** te tontu ak barab bi + sufiks **`-ko`** (ak artikul: `-koa`):
 
 | Barab | Jóge |
 |---|---|
@@ -82,7 +82,7 @@ Ci jóge, jëfandikool **Nongoa zara?** te tontu ak barab bi + sufiks **`-(e)ko`
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Gannaaw **-n** walla **-l**, *k* bu sufiks bi dafay soppeeku doon *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Gannaaw yeneen konsonan yi, *-ko* la: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Bu nga ko faral a jëfandikoo, dina ñëw ci boppam.
+> Gannaaw **-n** walla **-l**, *k* bu sufiks bi dafay soppeeku doon *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Gannaaw yeneen konsonan yi, *-ko* la: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Bu nga ko faral a jëfandikoo, dina ñëw ci boppam.
 
 ## Dëkkuwaay: Non bizi zara? → ...n bizi naiz
 

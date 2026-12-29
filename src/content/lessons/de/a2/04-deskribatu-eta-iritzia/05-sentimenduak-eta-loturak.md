@@ -37,6 +37,7 @@ exercises:
   prompt: Ich bin wegen der Prüfung nervös = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Vorübergehende Zustände mit *egon*: *urduri nago* = ich bin nervös.'
 - id: ex-a2-de5-fc
   type: flashcards

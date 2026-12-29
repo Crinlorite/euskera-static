@@ -195,7 +195,7 @@ exercises:
 |---|---|
 | 比較級（Y より X） | *Y baino X-**agoa*** |
 | 同等（Y と同じくらい X） | *Y bezain X* |
-| 量の同等（Y と同じくらいの X） | *Yk adina X* |
+| 量の同等（Y と同じくらいの X） | *Y adina X* |
 | 最上級 (最もX) | *X-**ena*** |
 | グループ内での最上級 | *Z-ko / Z-etan + X-**ena*** |
 

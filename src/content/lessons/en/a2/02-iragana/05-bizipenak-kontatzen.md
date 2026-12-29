@@ -172,7 +172,7 @@ Notice the choreography:
 
 A practical recipe for A2:
 
-1. **Temporal setting**: start with a marker (*Duela X urte... / X-ean...*).
+1. **Temporal setting**: start with a marker (*Duela X urte... / X-(e)an...*).
 2. **Scene**: describe what everything was like in the imperfect (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Key events**: link the story's key points using the *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Connectors**: sprinkle in *lehenengo, gero, ondoren, bitartean, azkenean* to make it flow.

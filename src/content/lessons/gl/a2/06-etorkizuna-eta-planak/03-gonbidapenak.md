@@ -47,6 +47,9 @@ exercises:
   - geratuko
   - geldituko
   - elkartuko
+  - bilduko
+  - batuko
+  - juntatuko
   explanation: '*Geratu* (ou *gelditu*) = quedar(se). En futuro: quedaremos ás seis? Ambas as formas valen.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

@@ -24,12 +24,12 @@ exercises:
   - id: ex-a2-ge3-fb1
     type: fill-in-blank
     prompt: '¿Puedo dejar un mensaje? = mezu bat ___ dezaket?'
-    answers: [utz]
+    answers: [utz, utzi, laga, utz al, utzi al]
     explanation: '*Mezua utzi* = dejar un mensaje. Con el *dezaket* (puedo) de la ahalera que ya conoces, el verbo va en raíz: **utz** dezaket.'
   - id: ex-a2-ge3-fb2
     type: fill-in-blank
     prompt: 'Te llamaré más tarde = geroago ___ dizut.'
-    answers: [deituko]
+    answers: [deituko, telefonatuko, telefonoz deituko, dei egingo, hots egingo]
     explanation: '*Deitu* + -ko = deituko. Ojo al NOR-NORI-NORK: deituko **dizut** (te llamaré — a ti).'
   - id: ex-a2-ge3-fc
     type: flashcards

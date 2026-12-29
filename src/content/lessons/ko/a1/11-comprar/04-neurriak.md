@@ -36,6 +36,7 @@ exercises:
   prompt: '"토마토 반 킬로" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "반 킬로". *Erdi*(반)는 단위 뒤에 붙습니다. 한국어 "반 킬로"와는 순서가 반대죠.'
 - id: ex-neur-fb2
   type: fill-in-blank

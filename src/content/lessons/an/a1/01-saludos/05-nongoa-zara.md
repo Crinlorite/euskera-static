@@ -71,7 +71,7 @@ Ista lección cubre dos preguntas que se confunden a sobén: **d'an yes** (orich
 
 ## Orichen: Nongoa zara? → ...koa naiz
 
-Pa l'orichen emplega **Nongoa zara?** y responde con o puesto + sufixo **`-(e)ko`** (con articlo: `-koa`):
+Pa l'orichen emplega **Nongoa zara?** y responde con o puesto + sufixo **`-ko`** (con articlo: `-koa`):
 
 | Puesto | Procedencia |
 |---|---|
@@ -82,7 +82,7 @@ Pa l'orichen emplega **Nongoa zara?** y responde con o puesto + sufixo **`-(e)ko
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Dimpués de **-n** u **-l** a *k* d'o sufixo pasa a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Dimpués d'as demás consonants sigue sendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con a practica sale solo.
+> Dimpués de **-n** u **-l** a *k* d'o sufixo pasa a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Dimpués d'as demás consonants sigue sendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con a practica sale solo.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 

@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* provine din *garagar* ("orz") + *ardo*: literal "vin de orz".'
 - id: ex-edj-fc
   type: flashcards

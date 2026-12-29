@@ -40,6 +40,9 @@ exercises:
   prompt: Nous sommes descendus du sommet = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (monter) ↔ *jaitsi* (descendre), le duo de la montagne : gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

@@ -37,6 +37,7 @@ exercises:
   prompt: Я нервничаю из-за экзамена = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Временные состояния с *egon*: *urduri nago* = я нервничаю.'
 - id: ex-a2-de5-fc
   type: flashcards

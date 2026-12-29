@@ -27,7 +27,7 @@ exercises:
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "My house is bright = Nire etxea ___ da."
-  answers: ["argitsua", "argia"]
+  answers: ["argitsua", "argia", argiz betea]
   explanation: "\"Argitsua\" = bright (from \"argi\" = light + the suffix -tsu for abundance). \"argia\" also works."
 - id: ex-09-05-mc2
   type: multiple-choice
@@ -126,7 +126,7 @@ This lesson integrates everything from topic 9: the rooms, the furniture, the ch
 
 Here is a simple text describing a house. Read it out loud and pay attention to the patterns.
 
-> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
+> *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
@@ -139,7 +139,7 @@ Build your own paragraph by answering in this order:
 3. **Zenbat gela ditu?** (How many rooms?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (What is there?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** (Who do you live with?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
-6. **Etxeko lanak nork egiten ditu?** (Who does the housework?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
+6. **Etxeko lanak nork egiten ditu?** (Who does the housework?) → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
 
 ## Closing vocabulary
 

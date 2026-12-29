@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Sunt student/ă = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = student/ă. Amintește-ți: în bască „sunt X” se spune „Ni X-a naiz”, cu substantivul + articolul „-a”."
 - id: ex-10-02-fc
   type: flashcards

@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "bi di ñëw" (baat ak baat: "di ñëw"). *Datorren astean* mooy anam bu ñu faral.'
 - id: ex-noiz-fb2
   type: fill-in-blank

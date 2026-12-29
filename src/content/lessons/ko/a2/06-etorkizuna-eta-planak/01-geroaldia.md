@@ -52,6 +52,7 @@ exercises:
   prompt: 내일 집에 있을 것이다 = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (-n으로 끝나는 분사형 + go). *egon*과 함께 쓰이는 조동사는 NOR 계열입니다: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

@@ -44,6 +44,9 @@ exercises:
   - Astelehenero
   - astelehen guztietan
   - astelehenetan
+  - astelehen guzietan
+  - astelehen oro
+  - astelehen bakoitzean
   explanation: 'Le suffixe *-ero* indique "chaque / tous les" : *astelehenero* = "tous les lundis".'
 - id: ex-eg-fc
   type: flashcards

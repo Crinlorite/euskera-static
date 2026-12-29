@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '"Banketxe" (bank) + az irányt jelölő -ra toldalék = banketxera, "a bankba".'
 - id: ex-hl-fc
   type: flashcards

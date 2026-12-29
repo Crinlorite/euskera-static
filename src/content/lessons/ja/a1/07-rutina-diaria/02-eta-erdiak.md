@@ -46,6 +46,8 @@ exercises:
   prompt: 7時5分です = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: 過ぎた分は「eta + 数字」で表します。5 = bost。
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: 時刻の表現では「gutxi」は「〜前（足りない）」という意味です。「gutxiago」も正解として認められます。
 - id: ex-02-ee-fc
   type: flashcards

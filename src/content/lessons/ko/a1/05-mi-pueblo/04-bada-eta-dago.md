@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "네, 있어요 = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\"는 \"bai dago\"가 합쳐진 형태이며, \"ba al dago…?\"에 대한 일반적인 긍정 답변입니다. 여러 개이면 \"badaude\", 그리고 \"bada\"도 됩니다."
 - id: ex-bd-fb2
   type: fill-in-blank

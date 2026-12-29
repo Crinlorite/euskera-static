@@ -55,6 +55,8 @@ exercises:
   prompt: REPÀS · Quan èri petita, solie anar ara platja = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Passat + *-nean* (*denborazkoak*) + *ohi* (abitud): *txikia nintzen**ean***, *joan **ohi** nintzen*. Dues pèces dera unitat, amassa.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Movement (*etorri*) + finalitat = *-tzera*: *ospatzera etorri gara*. Era leccion d''ager, ath servici dera hèsta.'
 - id: ex-a2-ko5-fc
   type: flashcards

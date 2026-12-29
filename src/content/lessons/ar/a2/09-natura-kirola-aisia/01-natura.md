@@ -40,6 +40,9 @@ exercises:
   prompt: لقد نزلنا من القمة = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (صعد) ↔ *jaitsi* (نزل)، ثنائي الجبل: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

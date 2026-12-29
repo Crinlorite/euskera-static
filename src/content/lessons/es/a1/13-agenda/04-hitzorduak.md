@@ -24,12 +24,12 @@ exercises:
   - id: ex-hit-fb1
     type: fill-in-blank
     prompt: '"¿A qué hora quedamos?" = ___ ordutan geratuko gara?'
-    answers: [Zer, zer]
+    answers: [Zer, zer, Zein, Ze]
     explanation: '*Zer ordutan?* — "¿a qué hora?" (literal: "¿en qué hora?").'
   - id: ex-hit-fb2
     type: fill-in-blank
     prompt: '"Sobre las nueve" = Bederatziak ___'
-    answers: [aldera, inguruan]
+    answers: [aldera, inguruan, aldean, irian, ingurura]
     explanation: '*Aldera* — "alrededor de", "sobre". *Bederatziak aldera* — "sobre las nueve".'
   - id: ex-hit-fc
     type: flashcards

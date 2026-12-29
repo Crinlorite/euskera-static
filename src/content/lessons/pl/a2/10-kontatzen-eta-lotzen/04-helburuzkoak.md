@@ -45,12 +45,15 @@ exercises:
   prompt: Potrzebuję okularów do czytania = betaurrekoak behar ditut ___.
   answers:
   - irakurtzeko
+  - leitzeko
   explanation: 'Cel: irakur(ri) + **-tzeko** = do czytania / żeby czytać.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
   prompt: Idę kupić chleb = ogia ___ noa.
   answers:
   - erostera
+  - erosteko
+  - erosten
   explanation: Noa (idę, ruch) + eros(i) + **-tera** → erostera. Żeby kupić.
 - id: ex-a2-ko4-fc
   type: flashcards

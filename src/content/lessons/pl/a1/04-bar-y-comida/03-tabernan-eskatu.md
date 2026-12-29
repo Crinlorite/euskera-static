@@ -37,12 +37,16 @@ exercises:
   prompt: '"Wezmę cortado" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = „wezmę”. To bardzo powszechny sposób zamawiania.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Chcesz kawy?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = „chcesz”. Podstawowy wzór proponowania czegoś.'
 - id: ex-tab-fc
   type: flashcards

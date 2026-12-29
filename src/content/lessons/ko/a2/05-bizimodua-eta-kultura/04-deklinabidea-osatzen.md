@@ -128,7 +128,7 @@ exercises:
 | 산을 향해 | *mendi**rantz*** |
 | 집을 향해 | *etxe**rantz*** |
 | 남쪽을 향해 | *hego**rantz*** |
-| 너를 향해 | *zu**ganantz*** (사람 명사의 경우 *-rantz*가 *zugana*처럼 *-gan-* 뒤에 붙습니다) |
+| 너를 향해 | *zu**ganantz*** (사람 명사의 경우 *-ntz*가 *zugana*처럼 *-gana* 뒤에 붙습니다) |
 
 > *Etxe**rantz** abiatu nintzen.* — 나는 집을 향해 출발했다.
 >

@@ -195,7 +195,7 @@ exercises:
 |---|---|
 | 비교급 (Y보다 더 X한) | *Y baino X-**agoa*** |
 | 동등 비교 (Y만큼 X한) | *Y bezain X* |
-| 수량 동등 비교 (Y만큼의 X) | *Yk adina X* |
+| 수량 동등 비교 (Y만큼의 X) | *Y adina X* |
 | 최상급 (가장 X한) | *X-**ena*** |
 | 그룹 내 최상급 | *Z-ko / Z-etan + X-**ena*** |
 

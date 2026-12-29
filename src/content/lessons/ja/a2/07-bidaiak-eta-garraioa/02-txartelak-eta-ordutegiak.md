@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "「次の電車は何時に出ますか？」 = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera*（出る）の現在習慣形：zer ordutan **ateratzen** da? 到着の場合は *iristen da* です。"
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: 「バスは遅れています」 = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = 遅れている。動詞 *ibili* は機能についても使えます：*ondo dabil*（うまく機能する）。'
 - id: ex-a2-bi2-fc
   type: flashcards

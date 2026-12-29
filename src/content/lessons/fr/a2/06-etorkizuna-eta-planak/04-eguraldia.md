@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'Les prévisions utilisent *egin* au futur : euria/elurra **egingo du**. Remarque : en basque, le temps « fait » de la pluie.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

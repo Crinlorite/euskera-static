@@ -45,12 +45,17 @@ exercises:
   prompt: Ще сложа банския в куфара = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (слагам вътре) + -ko = sartuko. Обратното: *atera* (изваждам) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Имам намерение да посетя три музея = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'Преговор от раздел 06: *-tzeko asmoa dut* = имам намерение да. Пътуванията са чиста територия на намеренията.'
 - id: ex-a2-bi4-fc
   type: flashcards

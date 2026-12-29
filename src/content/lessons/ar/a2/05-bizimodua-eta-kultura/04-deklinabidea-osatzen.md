@@ -128,7 +128,7 @@ exercises:
 | نحو الجبل | *mendi**rantz*** |
 | نحو المنزل | *etxe**rantz*** |
 | نحو الجنوب | *hego**rantz*** |
-| نحوك | *zu**ganantz*** (مع الأشخاص، تأتي *-rantz* بعد *-gan-*، كما في *zugana*) |
+| نحوك | *zu**ganantz*** (مع الأشخاص، تأتي *-ntz* بعد *-gana*، كما في *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — توجهت نحو المنزل.
 >

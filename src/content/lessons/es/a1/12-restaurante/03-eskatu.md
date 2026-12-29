@@ -18,18 +18,18 @@ exercises:
   - id: ex-esk-mc2
     type: multiple-choice
     prompt: '"Para mí, el pescado" se dice…'
-    options: ['Niretzat, arraina', 'Nire arraina', 'Nirekin arraina', 'Ni arraina dut']
+    options: ['Niretzat, arraina', 'Nire arraina', 'Nirekin arraina', 'Nik arraina dut']
     answer: 0
     explanation: '*Niretzat* — "para mí" (destinatario). Es la fórmula natural al pedir en mesa compartida.'
   - id: ex-esk-fb1
     type: fill-in-blank
     prompt: 'Para preguntar "¿y para ti?" a tu acompañante = Eta ___?'
-    answers: [zuretzat]
+    answers: [zuretzat, zuretzako, zuretako, zeuretzat, hiretzat]
     explanation: '*Zuretzat* — "para ti" (cortés/usted-tú).'
   - id: ex-esk-fb2
     type: fill-in-blank
     prompt: '"De segundo, carne" = Bigarrenerako, ___'
-    answers: [haragia, okela]
+    answers: [haragia, okela, haragikia]
     explanation: '*Bigarrenerako* — "de segundo (para el segundo plato)". *Haragia* — la carne.'
   - id: ex-esk-fc
     type: flashcards

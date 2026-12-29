@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "다음 기차는 몇 시에 출발하나요? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera*(나가다, 출발하다)의 현재 시제: zer ordutan **ateratzen** da? 도착의 경우: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: 버스가 연착되고 있습니다 = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = 연착 중이다. *ibili* 동사는 작동 상태를 나타낼 때도 사용됩니다: *ondo dabil* (잘 작동한다).'
 - id: ex-a2-bi2-fc
   type: flashcards

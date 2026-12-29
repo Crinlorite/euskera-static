@@ -41,6 +41,7 @@ exercises:
   prompt: Hol van a vasútállomás? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = állomás/megálló (a *gelditu*, megállni igéből). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

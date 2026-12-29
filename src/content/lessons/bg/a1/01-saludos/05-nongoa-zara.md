@@ -71,7 +71,7 @@ exercises:
 
 ## Произход: Nongoa zara? → ...koa naiz
 
-За произхода използвай **Nongoa zara?** и отговори с мястото + наставката **`-(e)ko`** (с член: `-koa`):
+За произхода използвай **Nongoa zara?** и отговори с мястото + наставката **`-ko`** (с член: `-koa`):
 
 | Място | Произход |
 |---|---|
@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> След **-n** или **-l** *k* на наставката става *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. След останалите съгласни си остава *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практиката идва от само себе си.
+> След **-n** или **-l** *k* на наставката става *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. След останалите съгласни си остава *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практиката идва от само себе си.
 
 ## Местоживеене: Non bizi zara? → ...n bizi naiz
 

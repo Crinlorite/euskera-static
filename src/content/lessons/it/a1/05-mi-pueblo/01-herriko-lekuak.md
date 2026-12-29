@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '"Banketxe" (banca) + suffisso di direzione -ra = banketxera, "in banca".'
 - id: ex-hl-fc
   type: flashcards

@@ -38,6 +38,8 @@ exercises:
   answers:
   - Zer
   - zer
+  - Zein
+  - Ze
   explanation: '*Zer ordutan?* — „la ce oră?” (literal: „în ce oră?”).'
 - id: ex-hit-fb2
   type: fill-in-blank
@@ -45,6 +47,9 @@ exercises:
   answers:
   - aldera
   - inguruan
+  - aldean
+  - irian
+  - ingurura
   explanation: '*Aldera* — „în jur de”, „pe la”. *Bederatziak aldera* — „pe la nouă”.'
 - id: ex-hit-fc
   type: flashcards

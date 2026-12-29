@@ -29,7 +29,7 @@ exercises:
   - id: ex-10-04-fb2
     type: fill-in-blank
     prompt: 'Tiene 40 años = Berrogei urte ___.'
-    answers: [ditu]
+    answers: [ditu, dauzka, du]
     explanation: '"Ditu" = tiene (3ª persona, objeto plural — los años se cuentan en plural).'
   - id: ex-10-04-fc
     type: flashcards
@@ -112,7 +112,7 @@ Combinar profesión con locación es lo que da consistencia a la presentación d
 
 ## Una rutina sencilla
 
-Para describir lo que hace alguien habitualmente, repasa el patrón **`-tzen` + du** que ya viste para tareas domésticas:
+Para describir lo que hace alguien habitualmente, repasa el patrón **`-ten` / `-tzen` + du** que ya viste para tareas domésticas:
 
 - *Goizean **lana hasten du** zortzietan.* — Empieza el trabajo a las ocho.
 - *Eguerdian **etxean bazkaltzen du**.* — A mediodía come en casa.

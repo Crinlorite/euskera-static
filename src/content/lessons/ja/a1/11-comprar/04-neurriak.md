@@ -36,6 +36,7 @@ exercises:
   prompt: 「トマト半キロ」 = kilo ___ tomate。
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* —「半キロ」。*Erdi*（半分）は単位の**後ろ**に来ます。'
 - id: ex-neur-fb2
   type: fill-in-blank

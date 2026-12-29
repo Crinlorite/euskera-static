@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — «мне» (буквально: «для меня»). Это естественная форма при заказе за общим столом."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Чтобы спросить «а тебе?» у своего спутника = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — «для тебя» или «для Вас» (вежл.).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — «на второе (на второе блюдо)». *Haragia* — мясо.'
 - id: ex-esk-fc
   type: flashcards

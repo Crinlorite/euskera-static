@@ -43,7 +43,9 @@ exercises:
   answers:
   - hartuko ditut
   - edango ditut
-  explanation: Per a "diverses coses" es fa servir *ditut* en lloc de *dut*.
+  - hartuko dut
+  - edango dut
+  explanation: 'Per a "diverses coses" el més habitual és *ditut*; *dut* també és correcte.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

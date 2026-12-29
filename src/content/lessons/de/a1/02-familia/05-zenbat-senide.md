@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "ich habe (mehrere)" — Form von "ukan" (haben) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ Hier kommt eine erste Form des Verbs **ukan** (haben) ins Spiel, die wir in den 
 ## Typische Sätze bei Vorstellungen
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Ich habe eine große Familie: zwei Brüder und eine Schwester.
-- *Senide bakarra naiz.* — Ich bin Einzelkind.
+- *Seme bakarra / alaba bakarra naiz.* — Ich bin Einzelkind.
 - *Zure familia handia da?* — Ist deine Familie groß?
 
 ## Alter

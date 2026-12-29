@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Quand j'étais petit, je jouais au foot = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Pour une habitude dans le passé : verbe en *-tzen* + auxiliaire passé. *Jokatu* = jouer (à un sport) : *futbolean jokatzen nuen*. *futbolean egiten nuen* convient aussi."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ Compare le présent et l'imparfait :
 
 | Pronom | Imparfait | Français |
 |---|---|---|
-| ni | *…tzen* **nintzen** | j'allais |
-| zu | *…tzen* **zinen** | tu allais |
-| hura | *…tzen* **zen** | il/elle allait |
-| gu | *…tzen* **ginen** | nous allions |
-| zuek | *…tzen* **zineten** | vous alliez |
-| haiek | *…tzen* **ziren** | ils/elles allaient |
+| ni | *joaten* **nintzen** | j'allais |
+| zu | *joaten* **zinen** | tu allais |
+| hura | *joaten* **zen** | il/elle allait |
+| gu | *joaten* **ginen** | nous allions |
+| zuek | *joaten* **zineten** | vous alliez |
+| haiek | *joaten* **ziren** | ils/elles allaient |
 
 > *Garai hartan Donostian **bizi nintzen**.* — À cette époque, je vivais à Saint-Sébastien.
 >
@@ -119,12 +119,12 @@ Compare le présent et l'imparfait :
 
 | Pronom | Imparfait | Français |
 |---|---|---|
-| nik | *…tzen* **nuen** | je le faisais |
-| zuk | *…tzen* **zenuen** | tu le faisais |
-| hark | *…tzen* **zuen** | il/elle le faisait |
-| guk | *…tzen* **genuen** | nous le faisions |
-| zuek | *…tzen* **zenuten** | vous le faisiez |
-| haiek | *…tzen* **zuten** | ils/elles le faisaient |
+| nik | *egiten* **nuen** | je le faisais |
+| zuk | *egiten* **zenuen** | tu le faisais |
+| hark | *egiten* **zuen** | il/elle le faisait |
+| guk | *egiten* **genuen** | nous le faisions |
+| zuek | *egiten* **zenuten** | vous le faisiez |
+| haiek | *egiten* **zuten** | ils/elles le faisaient |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Le père préparait un dîner spécial chaque dimanche.
 

@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* kommt von *garagar* („Gerste“) + *ardo*: wörtlich „Gerstenwein“.'
 - id: ex-edj-fc
   type: flashcards

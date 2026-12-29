@@ -46,6 +46,8 @@ exercises:
   prompt: Son es sèt e cinc = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Es minutes que passen se díden damb "eta + nombre". Cinc = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" vò díder "mens" enes expressions d''ora; tanben s''admet "gutxiago".'
 - id: ex-02-ee-fc
   type: flashcards

@@ -50,6 +50,8 @@ exercises:
   prompt: '"O dormitorio" en basco = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (suenio) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards

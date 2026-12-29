@@ -50,6 +50,8 @@ exercises:
   prompt: I clean the bathroom = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'For a habitual action, we use `-tzen` + auxiliary verb (present tense): "garbitzen dut" = I clean.'
 - id: ex-09-03-fc
   type: flashcards

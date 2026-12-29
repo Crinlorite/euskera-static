@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: '"Gabon" dees na ko wax ci guddi, itam ngir "Fanaanal jàmm" bu ñuy tàggu.'
 - id: ex-01-kaixo-mc3

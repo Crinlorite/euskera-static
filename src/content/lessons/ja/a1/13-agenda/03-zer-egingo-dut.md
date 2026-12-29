@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go*（-n で終わるため）= *joango*。鼻音の子音の後では、語尾は *-go* になります。'
 - id: ex-fut-fc
   type: flashcards

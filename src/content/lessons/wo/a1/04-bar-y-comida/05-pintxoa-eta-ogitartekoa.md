@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Ngir man, benn rasiyoŋu fromaas = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = rasiyoŋ; ak *bat* ñàkk na `-a`. Mel \"gazta errazioa\" (rasiyoŋu fromaas) mën na."
 - id: ex-pin-fc
   type: flashcards

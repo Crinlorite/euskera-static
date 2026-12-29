@@ -41,6 +41,7 @@ exercises:
   prompt: 電車の駅はどこですか？ = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = 駅／停留所（*gelditu*「止まる」から）。Tren-geltokia（電車の駅）、autobus-geltokia（バスの停留所）。'
 - id: ex-a2-bi1-fc
   type: flashcards

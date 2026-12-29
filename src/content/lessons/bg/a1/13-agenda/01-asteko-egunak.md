@@ -44,6 +44,9 @@ exercises:
   - Astelehenero
   - astelehen guztietan
   - astelehenetan
+  - astelehen guzietan
+  - astelehen oro
+  - astelehen bakoitzean
   explanation: 'Наставката *-ero* означава "всеки": *astelehenero* = "всеки понеделник".'
 - id: ex-eg-fc
   type: flashcards

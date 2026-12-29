@@ -43,6 +43,7 @@ exercises:
   prompt: 'Pides "ensalada y pescáu". El camareru confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — pescáu. *Bigarrenerako* — "pal segundu (platu)".'
 - id: ex-menu-fc
   type: flashcards

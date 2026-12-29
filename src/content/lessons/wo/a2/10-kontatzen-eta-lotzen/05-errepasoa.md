@@ -55,6 +55,8 @@ exercises:
   prompt: SEETATI · Bi ma nekkee ndaw, daan naa dem tefes = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Pase + -nean (denborazkoak) + ohi (lu doon): txikia nintzen**ean**, joan **ohi** nintzen. Ñaari mbir bu unite, boole.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Dox (etorri) + yéene = -tzera: ospatzera etorri gara. Njàng bu démb, ngir màngal bi.'
 - id: ex-a2-ko5-fc
   type: flashcards

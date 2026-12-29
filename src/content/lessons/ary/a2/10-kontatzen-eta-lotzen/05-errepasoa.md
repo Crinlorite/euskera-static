@@ -55,6 +55,8 @@ exercises:
   prompt: مراجعة · ملي كنت صغيرة، كنت كنمشي للبحر = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'الماضي + -nean (ديال الوقت) + ohi (العادة): txikia nintzen**ean**, joan **ohi** nintzen. جوج قطع من الوحدة، مجموعين.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'حركة (etorri) + الهدف = -tzera: ospatzera etorri gara. درس البارح، فخدمة الحفلة.'
 - id: ex-a2-ko5-fc
   type: flashcards

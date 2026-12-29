@@ -40,6 +40,10 @@ exercises:
   answers:
   - Non
   - non
+  - Zein lekutan
+  - Zein tokitan
+  - Zer lekutan
+  - Zer tokitan
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" significa…'

@@ -52,6 +52,7 @@ exercises:
   prompt: Demain, je serai à la maison = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (participe en -n + go). Avec *egon*, l''auxiliaire est NOR : egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

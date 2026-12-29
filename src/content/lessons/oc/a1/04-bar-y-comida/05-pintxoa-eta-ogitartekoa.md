@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Entà jo, ua racion de hormatge = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = racion; damb *bat* pèrd era `-a`. Era forma \"gazta errazioa\" (era racion de hormatge) ei valida."
 - id: ex-pin-fc
   type: flashcards

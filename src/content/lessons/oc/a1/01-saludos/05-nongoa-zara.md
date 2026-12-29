@@ -71,7 +71,7 @@ Aguesta leccion tracte dues qüestions que se confonen soent: **d'on ès** (orig
 
 ## Origina: Nongoa zara? → ...koa naiz
 
-Entara origina, utiliza **Nongoa zara?** e respon damb eth lòc + sufix **`-(e)ko`** (damb article: `-koa`):
+Entara origina, utiliza **Nongoa zara?** e respon damb eth lòc + sufix **`-ko`** (damb article: `-koa`):
 
 | Lòc | Procedéncia |
 |---|---|
@@ -82,7 +82,7 @@ Entara origina, utiliza **Nongoa zara?** e respon damb eth lòc + sufix **`-(e)k
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Darrèr de **-n** o **-l** era *k* deth sufix passe a *g*: *Madril* → *Madrilgoa*, *Irun* → *Irungoa*. Darrèr des autes consonantes contunhe estant *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Damb era practica, gessís solet.
+> Darrèr de **-n** o **-l** era *k* deth sufix passe a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Darrèr des autes consonantes contunhe estant *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Damb era practica, gessís solet.
 
 ## Residéncia: Non bizi zara? → ...n bizi naiz
 

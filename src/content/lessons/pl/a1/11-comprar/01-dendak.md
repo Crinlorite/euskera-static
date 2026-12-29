@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Sklep mięsny = ___ (całe słowo, w liczbie pojedynczej z rodzajnikiem)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "Od *haragi* (mięso) + *-tegi* (miejsce; w niektórych słowach, po *n* lub *l*, jest to *-degi*) + *-a* (rodzajnik)."
 - id: ex-dendak-fc
   type: flashcards

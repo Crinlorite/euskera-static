@@ -42,6 +42,7 @@ exercises:
   prompt: البارح فالليل كنا فالسينما = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = كنا.'
 - id: ex-a2-ir1-fc
   type: flashcards

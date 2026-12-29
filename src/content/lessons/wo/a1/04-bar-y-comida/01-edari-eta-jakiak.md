@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* jóge na *garagar* ("órs") + *ardo*: baat ak baat "sàngara su órs".'
 - id: ex-edj-fc
   type: flashcards

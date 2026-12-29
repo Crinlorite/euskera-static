@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "jo tinc (diversos)" — forma d''"ukan" (tenir) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ Aquí entra una primera forma del verb **ukan** (tenir), que veurem a fons en pr
 ## Frases típiques en presentacions
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Tinc una família gran: dos germans i una germana.
-- *Senide bakarra naiz.* — Soc fill únic.
+- *Seme bakarra / alaba bakarra naiz.* — Soc fill únic.
 - *Zure familia handia da?* — La teva família és gran?
 
 ## L'edat

@@ -52,6 +52,7 @@ exercises:
   prompt: Ëllëg dinaa nekk ci kër = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: '*Egon* → ego**ngo** (partisip ci -n + go). Ak *egon* jëf ju taxaw mooy NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

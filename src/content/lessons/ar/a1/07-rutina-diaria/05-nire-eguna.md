@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = عمل. مع حالة NORA (-ra، التي تدل على الاتجاه): *lanera* = "إلى العمل".'
 - id: ex-05-ne-fc
   type: flashcards

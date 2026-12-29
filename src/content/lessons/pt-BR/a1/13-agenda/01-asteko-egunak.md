@@ -44,6 +44,9 @@ exercises:
   - Astelehenero
   - astelehen guztietan
   - astelehenetan
+  - astelehen guzietan
+  - astelehen oro
+  - astelehen bakoitzean
   explanation: 'O sufixo *-ero* indica "cada / todos os, todas as": *astelehenero* = "todas as segundas-feiras".'
 - id: ex-eg-fc
   type: flashcards

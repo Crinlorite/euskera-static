@@ -43,6 +43,8 @@ exercises:
   prompt: 他/她40岁 = Berrogei urte ___。
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: “Ditu” = 有（第三人称，复数宾语——年龄用复数计数）。
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ exercises:
 
 ## 简单的日常
 
-要描述某人通常做什么，复习一下你在家务那部分已经见过的 **`-tzen` + du** 模式：
+要描述某人通常做什么，复习一下你在家务那部分已经见过的 **`-ten` / `-tzen` + du** 模式：
 
 - *Goizean **lana hasten du** zortzietan.* —— 八点开始工作。
 - *Eguerdian **etxean bazkaltzen du**.* —— 中午在家吃饭。

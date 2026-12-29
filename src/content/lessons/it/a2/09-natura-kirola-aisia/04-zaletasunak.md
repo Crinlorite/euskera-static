@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Mi piace fare foto = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (lo scattare / tirare fuori). Con *gustatzen zait*, il verbo viene nominalizzato in -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = l''hobby. "Nire zaletasun gogokoena" o "nire zaletasunik gogokoena" — entrambe le forme sono valide (superlativo con -ik, unità 04).'
 - id: ex-a2-na4-fc
   type: flashcards

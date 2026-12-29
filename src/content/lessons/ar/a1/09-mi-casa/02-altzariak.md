@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "أنا أملك (عدة أشياء)" — الفعل "ukan" مع مفعول به في صيغة الجمع.'
 - id: ex-09-02-fc
   type: flashcards

@@ -39,6 +39,7 @@ exercises:
   - Datorren
   - datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "오는" (직역: "오는"). *Datorren astean*이 표준적인 형태입니다.'
 - id: ex-noiz-fb2
   type: fill-in-blank

@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: «Ditut» = «у меня есть (несколько)» — форма глагола «ukan» (иметь) типа NOR-NORK.
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ exercises:
 ## Типичные фразы при знакомстве
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — У меня большая семья: два брата и одна сестра.
-- *Senide bakarra naiz.* — Я единственный ребёнок.
+- *Seme bakarra / alaba bakarra naiz.* — Я единственный ребёнок.
 - *Zure familia handia da?* — Твоя семья большая?
 
 ## Возраст

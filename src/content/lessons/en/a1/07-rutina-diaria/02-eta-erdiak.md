@@ -46,6 +46,8 @@ exercises:
   prompt: It's five past seven = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: Minutes past are said with "eta + number". Five = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" means "to" or "less" in time expressions; "gutxiago" is also accepted.'
 - id: ex-02-ee-fc
   type: flashcards

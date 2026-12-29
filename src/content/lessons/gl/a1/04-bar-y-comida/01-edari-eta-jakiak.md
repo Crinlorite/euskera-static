@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* vén de *garagar* ("cebada") + *ardo*: literalmente "viño de cebada".'
 - id: ex-edj-fc
   type: flashcards

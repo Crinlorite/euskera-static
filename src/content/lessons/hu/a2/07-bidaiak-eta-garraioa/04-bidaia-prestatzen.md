@@ -45,12 +45,17 @@ exercises:
   prompt: Beteszem a fürdőruhát a bőröndbe = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (betenni) + -ko = sartuko. Az ellentéte: *atera* (kivenni) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: Szándékomban áll három múzeumot meglátogatni = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'A 06. egység ismétlése: *-tzeko asmoa dut* = az a szándékom, hogy. Az utazás a szándékok tiszta terepe.'
 - id: ex-a2-bi4-fc
   type: flashcards

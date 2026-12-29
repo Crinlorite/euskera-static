@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin* (أو *kanta egin*) = يغني. *Txoriek… dute*: حالة الإرغاتيف للجمع — الطيور تصنع الغناء.'
 - id: ex-a2-na2-fc
   type: flashcards

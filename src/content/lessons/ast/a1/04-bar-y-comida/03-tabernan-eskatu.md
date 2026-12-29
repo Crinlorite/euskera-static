@@ -37,12 +37,16 @@ exercises:
   prompt: '"Voi tomar un cortáu" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "voi tomar". Ye una manera mui común de pedir.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"¿Quies café?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "quies". Patrón básicu d''ufierta.'
 - id: ex-tab-fc
   type: flashcards

@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Bu ndaw daan naa foore futbol = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Ngir lu doon ci pase: jëf ci *-tzen* + jëf ju taxaw ci pase. *Jokatu* = po (sport): *futbolean jokatzen nuen*. *futbolean egiten nuen* itam mën na."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Seetal prezan ak pase bu jeexul:
 
 | Wuutu-tur | Pase bu jeexul | Wolof |
 |---|---|---|
-| ni | *…tzen* **nintzen** | man, daan naa dem |
-| zu | *…tzen* **zinen** | daan nga dem |
-| hura | *…tzen* **zen** | daan na dem |
-| gu | *…tzen* **ginen** | daan nanu dem |
-| zuek | *…tzen* **zineten** | daan ngeen dem |
-| haiek | *…tzen* **ziren** | daan nañu dem |
+| ni | *joaten* **nintzen** | man, daan naa dem |
+| zu | *joaten* **zinen** | daan nga dem |
+| hura | *joaten* **zen** | daan na dem |
+| gu | *joaten* **ginen** | daan nanu dem |
+| zuek | *joaten* **zineten** | daan ngeen dem |
+| haiek | *joaten* **ziren** | daan nañu dem |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Ci jamono yooyu daan naa dëkk ci Donostia.
 >
@@ -118,12 +118,12 @@ Seetal prezan ak pase bu jeexul:
 
 | Wuutu-tur | Pase bu jeexul | Wolof |
 |---|---|---|
-| nik | *…tzen* **nuen** | daan naa ko def |
-| zuk | *…tzen* **zenuen** | yow ko daan |
-| hark | *…tzen* **zuen** | moom ko daan |
-| guk | *…tzen* **genuen** | nun ko daan |
-| zuek | *…tzen* **zenuten** | yeen ko daan |
-| haiek | *…tzen* **zuten** | ñoom ko daan |
+| nik | *egiten* **nuen** | daan naa ko def |
+| zuk | *egiten* **zenuen** | yow ko daan |
+| hark | *egiten* **zuen** | moom ko daan |
+| guk | *egiten* **genuen** | nun ko daan |
+| zuek | *egiten* **zenuten** | yeen ko daan |
+| haiek | *egiten* **zuten** | ñoom ko daan |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Baay bi daan na togg reer bu rafet dibéer bu ne.
 

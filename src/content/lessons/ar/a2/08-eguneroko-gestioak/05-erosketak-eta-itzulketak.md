@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "هل يمكنني تجربة هذا البنطال؟ = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = يجرّب. مع صيغة الإمكانية (ahalera): probatu **ditzaket** أو، مع الجذر، **proba ditzaket** (بصيغة الجمع: كلمة \"praka\" تأتي بصيغة الجمع)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: إنه صغير عليّ؛ أريد تغييره = txikia geratzen zait; ___ nahi dut.
+  prompt: إنه صغير عليّ؛ أريد تغييره = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = يغيّر. *Geratzen zait* = يكون مقاسه عليّ / يبدو عليّ (NOR-NORI: قطعة الملابس بالنسبة لي).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ exercises:
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — هو فعل NOR-NORI خالص: قطعة الملابس (NOR) تناسبني أنا (NORI). في صيغة الجمع: *geratzen zaizkit* (تناسبني).
 

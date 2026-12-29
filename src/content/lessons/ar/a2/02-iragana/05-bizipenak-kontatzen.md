@@ -172,7 +172,7 @@ exercises:
 
 وصفة عملية للمستوى A2:
 
-1. **الإطار الزمني**: ابدأ بعلامة زمنية (*Duela X urte... / X-ean...*).
+1. **الإطار الزمني**: ابدأ بعلامة زمنية (*Duela X urte... / X-(e)an...*).
 2. **المشهد**: صف كل شيء في الماضي الناقص (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **الأحداث الرئيسية**: اربط نقاط القصة باستخدام *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **أدوات الربط**: استخدم كلمات مثل *lehenengo, gero, ondoren, bitartean, azkenean* لجعل السرد سلساً.

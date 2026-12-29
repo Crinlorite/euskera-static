@@ -42,6 +42,9 @@ exercises:
   answers:
   - kantu
   - kanta
+  - txio
+  - kantatu
+  - abestu
   explanation: '*Kantu egin*（または *kanta egin*）= 歌う。*Txoriek… dute*：複数能格 — 鳥たちが歌をします。'
 - id: ex-a2-na2-fc
   type: flashcards

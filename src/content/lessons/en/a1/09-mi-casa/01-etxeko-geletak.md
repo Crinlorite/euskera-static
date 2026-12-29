@@ -50,6 +50,8 @@ exercises:
   prompt: '"The bedroom" in Basque = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (sleep) + "gela" (room).'
 - id: ex-09-01-fc
   type: flashcards

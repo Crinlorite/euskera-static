@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '*ditut* = 「私は（複数のものを）持っている」 — 複数目的語をとる動詞*ukan*。'
 - id: ex-09-02-fc
   type: flashcards

@@ -48,6 +48,9 @@ exercises:
   answers:
   - lanera
   - Lanera
+  - lantokira
+  - lantegira
+  - beharrera
   explanation: '"Lan" = treballo. Con o caso NORA (-ra, dirección): *lanera* = "ta o treballo".'
 - id: ex-05-ne-fc
   type: flashcards

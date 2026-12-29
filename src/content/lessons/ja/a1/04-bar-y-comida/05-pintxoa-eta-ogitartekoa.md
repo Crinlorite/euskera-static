@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "私に、チーズのラシオンを = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = ラシオン。*bat*（一つ）が付くと`-a`が脱落します。「gazta errazioa」（そのチーズのラシオン）という言い方も可能です。"
 - id: ex-pin-fc
   type: flashcards

@@ -172,7 +172,7 @@ Fii atent la coregrafie:
 
 O rețetă practică pentru A2:
 
-1. **Cadru temporal**: începe cu un marcator (*Duela X urte... / X-ean...*).
+1. **Cadru temporal**: începe cu un marcator (*Duela X urte... / X-(e)an...*).
 2. **Scena**: descrie la imperfect cum era totul (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fapte cheie**: înlănțuie la *burutua* punctele poveștii (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Conectori**: presară *lehenengo, gero, ondoren, bitartean, azkenean* pentru a face textul cursiv.

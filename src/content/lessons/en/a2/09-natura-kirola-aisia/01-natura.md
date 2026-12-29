@@ -40,6 +40,9 @@ exercises:
   prompt: We have come down from the summit = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (to go up) ↔ *jaitsi* (to go down), the mountain pair: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

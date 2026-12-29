@@ -50,6 +50,8 @@ exercises:
   prompt: Je nettoie la salle de bain = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Pour une action habituelle, on utilise `-tzen` + verbe auxiliaire (présent) : "garbitzen dut" = je nettoie.'
 - id: ex-09-03-fc
   type: flashcards

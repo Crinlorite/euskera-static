@@ -36,6 +36,7 @@ exercises:
   prompt: '"Meyo quilo de tomate" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "meyo quilo". *Erdi* (meyo) va DEZAGA d''a unidat, a o revés que en aragonés.'
 - id: ex-neur-fb2
   type: fill-in-blank

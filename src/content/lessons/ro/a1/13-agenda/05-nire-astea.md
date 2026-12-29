@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — „care vine”. *Datorren astean* — „săptămâna viitoare”.'
 - id: ex-nast-fb2
   type: fill-in-blank

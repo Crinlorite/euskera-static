@@ -50,6 +50,8 @@ exercises:
   prompt: '"Néegu nelaw bi" ci basque = ___.'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: '"Logela" = "lo" (nelaw) + "gela" (néeg).'
 - id: ex-09-01-fc
   type: flashcards

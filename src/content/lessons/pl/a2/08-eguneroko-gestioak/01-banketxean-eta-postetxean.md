@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (lub *zabaldu*) = otworzyć konto. Można użyć obu czasowników.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Chcę wysłać tę paczkę do Niemiec = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = wysyłać. Na poczcie: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

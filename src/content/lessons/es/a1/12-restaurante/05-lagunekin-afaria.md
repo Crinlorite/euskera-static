@@ -18,18 +18,18 @@ exercises:
   - id: ex-laf-mc2
     type: multiple-choice
     prompt: '"De acuerdo, ¿a qué hora quedamos?" se dice…'
-    options: ['Ados, zer ordutan geratuko gara?', 'Ados, zer ordutan da?', 'Ezin dut etorri', 'Eta zu, nor zara?']
+    options: ['Ados, zer ordutan geratuko gara?', 'Ados, zer ordutan da?', 'Ezin naiz etorri', 'Eta zu, nor zara?']
     answer: 0
     explanation: '*Ados* — de acuerdo. *Geratuko gara* — "quedaremos" (futuro de *geratu*).'
   - id: ex-laf-fb1
     type: fill-in-blank
     prompt: '"No puedo, mañana tengo trabajo" = Ezin dut, bihar ___ dut.'
-    answers: [lana, Lana]
+    answers: [lana, Lana, beharra]
     explanation: '*Lana dut / lan egin behar dut* — "tengo trabajo / tengo que trabajar".'
   - id: ex-laf-fb2
     type: fill-in-blank
     prompt: '"Quedamos a las nueve" = ___ geratuko gara.'
-    answers: [Bederatzietan, bederatzietan]
+    answers: [Bederatzietan, bederatzietan, '21:00etan']
     explanation: '*Bederatzietan* — "a las nueve" (caso inesivo plural en horas).'
   - id: ex-laf-fc
     type: flashcards

@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "My neighbors are nice = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" or \"jatorrak\" are the two most common adjectives for \"nice/pleasant\" in the plural. \"sinpatikoak\" also works."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ This lesson integrates everything from unit 10. Here you'll practice something c
 For each neighbor, always follow these steps. If you have them, the description builds itself:
 
 1. **Introduction** — *Hau nire bizilaguna da. Bera X-koa da.* (where they're from)
-2. **Age / marital status** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Age / marital status** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Profession** — *Bera Y da.* or *Y-an lan egiten du.*
 4. **Personality** — *Oso jatorra da.* or *Lasaia / Berritsua da.*
 5. **A personal detail** — something you observe: when you see them, what they do.

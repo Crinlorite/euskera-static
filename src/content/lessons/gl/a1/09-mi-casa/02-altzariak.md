@@ -54,6 +54,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" = "eu teño (varias cousas)" — verbo "ukan" con obxecto plural.'
 - id: ex-09-02-fc
   type: flashcards

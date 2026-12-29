@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "Ca ban waxtu tren bi ci topp génn? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (génn) ci prezan bu doon: zer ordutan **ateratzen** da? Ngir àgg bi: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Bus bi dafa yeex ci waxtu = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = dafa yeex ci waxtu. Jëf *ibili* itam mën na wax ni mu doxee: *ondo dabil* (dox na bu baax).'
 - id: ex-a2-bi2-fc
   type: flashcards

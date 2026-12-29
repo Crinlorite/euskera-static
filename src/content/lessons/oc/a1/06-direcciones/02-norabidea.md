@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" o "jarraitu aurrera" — toti dus valids entà "seguís tot dret".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 ## Frases tipe
 
 - **Jo ezkerrera bidegurutzean.** — Vira a man esquèrra en crotzament.
-- **Segi aurrera semaforora arte.** — Seguís tot dret enquiath semafòr.
+- **Segi aurrera semafororaino.** — Seguís tot dret enquiath semafòr.
 - **Zeharkatu zebra-bidea.** — Trauèssa eth pas de pedons.
 - **Igo eskailerak eta sartu eraikinean.** — Puja es escalèrs e entra en edifici.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baisha era còsta, e dempús vira a man dreta.
@@ -155,7 +160,7 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 
 > — *Barkatu, **non dago** udaletxea?* — Perdona, a on ei era casa dera vila?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Seguís tot dret enquiath semafòr. Alà vira a man dreta e trauèssa era plaça. Era casa dera vila ei ath costat dera glèisa.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Seguís tot dret enquiath semafòr. Alà vira a man dreta e trauèssa era plaça. Era casa dera vila ei ath costat dera glèisa.
 >
 > — *Eta gertu **dago**?* — E ei apròp?
 >

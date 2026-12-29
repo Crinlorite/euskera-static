@@ -37,12 +37,16 @@ exercises:
   prompt: '"Prendré un tallat" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "prendré". És una manera molt comuna de demanar.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Vols cafè?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "vols". Patró bàsic d''oferiment.'
 - id: ex-tab-fc
   type: flashcards

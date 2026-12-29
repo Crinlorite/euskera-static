@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: «Gabon» используется вечером и ночью, а также как «спокойной ночи» при прощании.
 - id: ex-01-kaixo-mc3

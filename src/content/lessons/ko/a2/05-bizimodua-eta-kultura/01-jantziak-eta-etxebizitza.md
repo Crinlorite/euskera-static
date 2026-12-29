@@ -36,6 +36,7 @@ exercises:
   prompt: '"더 큰 사이즈가 필요해요" = ___ handiagoa behar dut.'
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = 사이즈.'
 - id: ex-a2-bz1-fc
   type: flashcards

@@ -46,6 +46,8 @@ exercises:
   prompt: Sono le sette e cinque = Zazpiak eta ___ dira.
   answers:
   - bost
+  - bortz
+  - bost minutu
   explanation: I minuti passati si indicano con "eta + numero". Cinque = bost.
 - id: ex-02-ee-fb2
   type: fill-in-blank
@@ -53,6 +55,10 @@ exercises:
   answers:
   - gutxi
   - gutxiago
+  - guti
+  - gutiago
+  - minutu gutxi
+  - minutu gutxiago
   explanation: '"Gutxi" significa "meno" nelle espressioni di orario; è ammesso anche "gutxiago".'
 - id: ex-02-ee-fc
   type: flashcards

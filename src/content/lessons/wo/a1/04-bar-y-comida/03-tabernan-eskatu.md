@@ -37,12 +37,16 @@ exercises:
   prompt: '"Dinaa jël kafe bu dog" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "dinaa jël". Yoon bu bare la ngir laaj.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Kafe nga bëgg?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "bëgg nga". Modeelu kàddu bu ñu miin ngir joxe.'
 - id: ex-tab-fc
   type: flashcards

@@ -143,7 +143,7 @@ Fíjate en la coreografía:
 
 Una receta práctica para A2:
 
-1. **Marco temporal**: empieza con un marcador (*Duela X urte... / X-ean...*).
+1. **Marco temporal**: empieza con un marcador (*Duela X urte... / X-(e)an...*).
 2. **Escena**: describe en imperfecto cómo era todo (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Hechos clave**: encadena en burutua los puntos de la historia (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Conectores**: salpica *lehenengo, gero, ondoren, bitartean, azkenean* para que fluya.

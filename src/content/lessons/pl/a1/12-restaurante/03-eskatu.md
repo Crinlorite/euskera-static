@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — „dla mnie” (odbiorca). To naturalny zwrot podczas zamawiania przy wspólnym stole."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Aby zapytać "a dla ciebie?" swojego towarzysza = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — „dla ciebie” (używane zarówno w sytuacjach formalnych, jak i nieformalnych).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — „na drugie (na drugie danie)”. *Haragia* — mięso.'
 - id: ex-esk-fc
   type: flashcards

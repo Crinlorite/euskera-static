@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Для меня порция сыра = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = порция; с *bat* теряет окончание `-a`. Форма \"gazta errazioa\" (порция сыра) тоже правильная."
 - id: ex-pin-fc
   type: flashcards

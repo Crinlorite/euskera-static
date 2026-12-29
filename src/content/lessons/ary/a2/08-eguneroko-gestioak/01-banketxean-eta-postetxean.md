@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (ولا *zabaldu*) = تحل حساب. بجوج الأفعال صالحين.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: بغيت نصيفط هاد الكولي لألمانيا = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = صيفط. فالبوسطة: paketea bidali، gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

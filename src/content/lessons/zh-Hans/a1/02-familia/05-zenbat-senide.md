@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: '"Ditut" =“我有（好几个）”——“ukan”（有，拥有）的 NOR-NORK 形式。'
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ exercises:
 ## 自我介绍中的常用句
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* —— 我有一个大家庭：两个兄弟和一个姐妹。
-- *Senide bakarra naiz.* —— 我是独生子／独生女。
+- *Seme bakarra / alaba bakarra naiz.* —— 我是独生子／独生女。
 - *Zure familia handia da?* —— 你的家庭大吗？
 
 ## 年龄

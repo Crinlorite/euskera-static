@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (espertar) → forma habitual ___ (cola -n del aspeutu habitual).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Los verbos acabaos en -tu/-du camuden esa terminación por "-tzen" pal aspeutu habitual: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (comer) → forma habitual ___ (cola terminación del aspeutu habitual).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Los verbos acabaos en -n camuden: ja**n** → ja**ten** (non "janten"). La regla: -n final → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

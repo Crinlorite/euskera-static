@@ -27,6 +27,7 @@ exercises:
   prompt: أنا ذاهب إلى المنزل = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (إلى المنزل). اللاحقة -ra هي حالة NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'بعد الحرف الساكن، تُضاف -e- قبل اللاحقة: "Madril" → "Madrilera". ومع أسماء الأماكن تصح أيضًا "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: نحن ذاهبون إلى الحديقة = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: ماذا تعني "Zertara zoaz tabernara؟"

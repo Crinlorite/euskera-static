@@ -47,6 +47,8 @@ exercises:
   answers:
   - egingo
   - ariko
+  - eginen
+  - botako
   explanation: 'Le previsioni usano *egin* al futuro: euria/elurra **egingo du**. Nota bene: in basco il tempo "fa" la pioggia.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank

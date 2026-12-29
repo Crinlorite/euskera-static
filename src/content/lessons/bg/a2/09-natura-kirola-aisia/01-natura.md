@@ -40,6 +40,9 @@ exercises:
   prompt: Слязохме от върха = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (качвам се) ↔ *jaitsi* (слизам), двойката на планината: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

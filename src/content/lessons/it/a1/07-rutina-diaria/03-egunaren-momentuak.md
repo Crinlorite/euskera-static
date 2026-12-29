@@ -38,6 +38,8 @@ exercises:
   answers:
   - arratsaldean
   - Arratsaldean
+  - arratsaldez
+  - arratsaldeetan
   explanation: '"Arratsalde" = pomeriggio; con il locativo "-(e)an": *arratsaldean* (di pomeriggio).'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -47,6 +49,7 @@ exercises:
   - Gauean
   - gauez
   - gauaz
+  - gauetan
   explanation: '"Gau" = notte; con il locativo "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

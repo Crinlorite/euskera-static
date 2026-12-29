@@ -43,6 +43,7 @@ exercises:
   prompt: 'طلبتي "شلاضة وحوت". السرباي كيأكد: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — الحوت. *Bigarrenerako* — "للطبق الثاني".'
 - id: ex-menu-fc
   type: flashcards

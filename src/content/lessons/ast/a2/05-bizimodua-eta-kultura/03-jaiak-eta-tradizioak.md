@@ -97,7 +97,7 @@ Esta lleición date les ferramientes pa falar de **fiestes y costumes** y pa **c
 | Costume | *ohitura* |
 | Foguera | *sua* |
 | Fueos artificiales | *su artifizialak* |
-| Verbena | *berbena* |
+| Verbena | *dantzaldia* |
 | Procesión | *prozesioa* |
 | Concursu | *lehiaketa* |
 | Banderines | *banderatxoak* |
@@ -125,7 +125,7 @@ La comparanza cultural pasa por estes dos pallabres:
 |---|---|
 | Antes | *lehen* |
 | Agora | *orain* |
-| Antiguamente | *garai batean* / *aspaldian* |
+| Antiguamente | *garai batean* / *antzina* |
 | Anguaño | *gaur egun* |
 | Antes... agora... | *Lehen... orain...* |
 | Fai años | *Duela urte batzuk* |

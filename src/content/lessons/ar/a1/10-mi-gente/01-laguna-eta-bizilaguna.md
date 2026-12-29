@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "مجموعتي = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "كلمة \"Kuadrilla\" هي كلمة مستعارة من الإسبانية \"cuadrilla\"، وفي بلاد الباسك هي جزء أساسي من الحياة الاجتماعية."
 - id: ex-10-01-fc
   type: flashcards

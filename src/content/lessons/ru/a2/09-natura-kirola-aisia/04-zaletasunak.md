@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Мне нравится фотографировать = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (фотографирование). С *gustatzen zait* глагол превращается в существительное с помощью *-tzea*."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = хобби. «Nire zaletasun gogokoena» или «nire zaletasunik gogokoena» — оба варианта подходят (превосходная степень с *-ik*, раздел 04).'
 - id: ex-a2-na4-fc
   type: flashcards

@@ -40,6 +40,9 @@ exercises:
   prompt: Siamo scesi dalla cima = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (salire) ↔ *jaitsi* (scendere), la coppia della montagna: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

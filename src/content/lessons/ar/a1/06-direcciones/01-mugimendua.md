@@ -33,12 +33,16 @@ exercises:
   prompt: أنا أذهب = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: الصيغة التركيبية للفعل "joan" لضمير "أنا" هي "noa". شائعة في أسئلة مثل "Nora noa?" ← "إلى أين أذهب؟".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: أنت تأتي = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" هي الصيغة التركيبية للفعل "etorri" لضمير "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

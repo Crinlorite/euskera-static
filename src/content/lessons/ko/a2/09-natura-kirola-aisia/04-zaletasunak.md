@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "사진 찍는 것을 좋아해요 = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (찍는 것). *gustatzen zait*와 함께 쓰일 때, 동사는 -tzea를 붙여 명사화됩니다."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = 취미. "Nire zaletasun gogokoena" 또는 "nire zaletasunik gogokoena" — 둘 다 맞습니다 (-ik을 사용한 최상급, 04단원 참고).'
 - id: ex-a2-na4-fc
   type: flashcards

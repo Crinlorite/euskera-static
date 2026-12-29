@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — въпросителен родителен падеж: "чий?". *Noren izenean?* е стандартната формула.'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (нощ, вечер) + *-rako* (за) → *gauerako* — "за вечерта".'
 - id: ex-jat1-fc
   type: flashcards

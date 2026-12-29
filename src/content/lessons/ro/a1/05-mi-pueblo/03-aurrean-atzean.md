@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (cărțile sunt pe masă).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" înseamnă, respectiv:'

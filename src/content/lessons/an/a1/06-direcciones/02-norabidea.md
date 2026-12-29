@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" u "jarraitu aurrera" — toz dos validos pa "sigue recto".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 ## Frases tipo
 
 - **Jo ezkerrera bidegurutzean.** — Chira a la ezquierda en o cruce.
-- **Segi aurrera semaforora arte.** — Sigue recto dica o semaforo.
+- **Segi aurrera semafororaino.** — Sigue recto dica o semaforo.
 - **Zeharkatu zebra-bidea.** — Cruza o paso de cebra.
 - **Igo eskailerak eta sartu eraikinean.** — Puya as escaleras y dentra en l'edificio.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Baixa a cuesta, y dimpués chira a la dreita.
@@ -155,7 +160,7 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 
 > — *Barkatu, **non dago** udaletxea?* — Perdona, an ye a casa de a villa?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto dica o semaforo. Astí chira a la dreita y cruza a plaza. A casa de a villa ye a o costau d'a ilesia.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto dica o semaforo. Astí chira a la dreita y cruza a plaza. A casa de a villa ye a o costau d'a ilesia.
 >
 > — *Eta gertu **dago**?* — Y ye amán?
 >

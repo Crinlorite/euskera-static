@@ -71,7 +71,7 @@ exercises:
 
 ## 出身: Nongoa zara? → ...koa naiz
 
-询问出身，使用 **Nongoa zara?** 并用地名 + 后缀 **`-(e)ko`** (带冠词时为：`-koa`) 回答：
+询问出身，使用 **Nongoa zara?** 并用地名 + 后缀 **`-ko`** (带冠词时为：`-koa`) 回答：
 
 | 地点 | 出身 |
 |---|---|
@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> 在 **-n** 或 **-l** 之后，后缀里的 *k* 变为 *g*：*Madril* → *Madrilgoa*，*Irun* → *Irungoa*。在其余辅音之后仍是 *-ko*：*Eibar* → *Eibarkoa*，*Gasteiz* → *Gasteizkoa*。熟能生巧。
+> 在 **-n** 或 **-l** 之后，后缀里的 *k* 变为 *g*：*Madril* → *Madrilgoa / Madrilekoa*，*Irun* → *Irungoa / Irunekoa*。在其余辅音之后仍是 *-ko*：*Eibar* → *Eibarkoa*，*Gasteiz* → *Gasteizkoa*。熟能生巧。
 
 ## 住所: Non bizi zara? → ...n bizi naiz
 

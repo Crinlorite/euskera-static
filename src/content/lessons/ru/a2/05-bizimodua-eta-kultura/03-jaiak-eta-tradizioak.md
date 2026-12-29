@@ -97,7 +97,7 @@ exercises:
 | Обычай | *ohitura* |
 | Костёр | *sua* |
 | Фейерверк | *su artifizialak* |
-| Ночное гулянье | *berbena* |
+| Ночное гулянье | *dantzaldia* |
 | Процессия | *prozesioa* |
 | Конкурс | *lehiaketa* |
 | Флажки | *banderatxoak* |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | Раньше | *lehen* |
 | Сейчас | *orain* |
-| В старину / В былые времена | *garai batean* / *aspaldian* |
+| В старину / В былые времена | *garai batean* / *antzina* |
 | В наши дни | *gaur egun* |
 | Раньше... сейчас... | *Lehen... orain...* |
 | Несколько лет назад | *Duela urte batzuk* |

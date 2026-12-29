@@ -55,6 +55,8 @@ exercises:
   prompt: RÉVISION · Quand j'étais petite, j'allais souvent à la plage = *txikia* ___, *hondartzara joan ohi nintzen*.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Passé + *-nean* (*denborazkoak*) + *ohi* (habitude) : *txikia nintzen**ean***, *joan **ohi** nintzen*. Deux pièces de l''unité, réunies.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Mouvement (*etorri*) + but = *-tzera* : *ospatzera etorri gara*. La leçon d''hier, au service de la fête.'
 - id: ex-a2-ko5-fc
   type: flashcards

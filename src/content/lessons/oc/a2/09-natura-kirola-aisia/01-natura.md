@@ -40,6 +40,9 @@ exercises:
   prompt: Auem baishat deth tuc = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (pujar) ↔ *jaitsi* (baishar), eth parelh dera montanha: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

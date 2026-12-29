@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"شحال كولشي؟\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* معناها \"كولشي\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ exercises:
 | **Esnekiak** (مشتقات الحليب) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (حوايج أخرى) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## تسول واش كاين شي حاجة (بـ `-rik`)
+## تسول واش كاين شي حاجة (بـ `-(r)ik`)
 
-باش تسول واش شي حانوت عندو شي منتوج، استعمل **الـ partitif `-rik`**:
+باش تسول واش شي حانوت عندو شي منتوج، استعمل **الـ partitif `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — واش عندك الخبز؟
 - *Sagar**rik** ba al duzue?* — واش عندكم التفاح؟
@@ -106,7 +106,7 @@ exercises:
 - *Ez dago ogi**rik**.* — ما كاينش الخبز.
 - *Ez daukat sagar**rik**.* — ما عنديش التفاح.
 
-> الـ partitif `-rik` كيتستعمل مع الحوايج غير المحددة فالسؤال وفالنفي؛ فالجملة المثبتة كنرجعو لأداة التعريف (*Esnea behar dugu* — "خاصنا الحليب"). المنتوج كيجي بلا أداة التعريف (*ogi**rik***، ماشي *ogiarik*).
+> الـ partitif `-(r)ik` كيتستعمل مع الحوايج غير المحددة فالسؤال وفالنفي؛ فالجملة المثبتة كنرجعو لأداة التعريف (*Esnea behar dugu* — "خاصنا الحليب"). المنتوج كيجي بلا أداة التعريف (*ogi**rik***، ماشي *ogiarik*).
 
 ## نفرقو التقضية على الحوانت
 

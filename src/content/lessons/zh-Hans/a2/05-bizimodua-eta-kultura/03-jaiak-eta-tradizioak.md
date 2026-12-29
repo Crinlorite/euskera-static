@@ -97,7 +97,7 @@ exercises:
 | 习俗 | *ohitura* |
 | 篝火 | *sua* |
 | 烟花 | *su artifizialak* |
-| 户外舞会 | *berbena* |
+| 户外舞会 | *dantzaldia* |
 | 游行 | *prozesioa* |
 | 比赛 | *lehiaketa* |
 | 小旗子 | *banderatxoak* |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | 以前 | *lehen* |
 | 现在 | *orain* |
-| 过去，古时候 | *garai batean* / *aspaldian* |
+| 过去，古时候 | *garai batean* / *antzina* |
 | 如今 | *gaur egun* |
 | 以前……现在…… | *Lehen... orain...* |
 | 几年前 | *Duela urte batzuk* |

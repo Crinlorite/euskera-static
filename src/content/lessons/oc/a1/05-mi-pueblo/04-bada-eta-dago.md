@@ -36,7 +36,7 @@ exercises:
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Òc, i a = Bai, ___."
-  answers: ["badago", "badaude", "bada"]
+  answers: ["badago", "badaude", "bada", badira]
   explanation: "\"Badago\" = \"bai dago\" fusionadi: responsa afirmatiua tipica a \"ba al dago…?\". Tanben valen \"badaude\" (se son diuèrsi) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank

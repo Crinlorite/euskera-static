@@ -71,7 +71,7 @@ exercises:
 
 ## 出身：Nongoa zara? → ...koa naiz
 
-出身地を尋ねるには **Nongoa zara?** を使い、地名に接尾辞 **`-(e)ko`**（定冠詞付き：`-koa`）を付けて答えます：
+出身地を尋ねるには **Nongoa zara?** を使い、地名に接尾辞 **`-ko`**（定冠詞付き：`-koa`）を付けて答えます：
 
 | 場所 | 出身 |
 |---|---|
@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> **-n** または **-l** の後では、接尾辞の *k* が *g* になります：*Madril* → *Madrilgoa*、*Irun* → *Irungoa*。それ以外の子音の後では *-ko* のままです：*Eibar* → *Eibarkoa*、*Gasteiz* → *Gasteizkoa*。練習すれば自然にできるようになります。
+> **-n** または **-l** の後では、接尾辞の *k* が *g* になります：*Madril* → *Madrilgoa / Madrilekoa*、*Irun* → *Irungoa / Irunekoa*。それ以外の子音の後では *-ko* のままです：*Eibar* → *Eibarkoa*、*Gasteiz* → *Gasteizkoa*。練習すれば自然にできるようになります。
 
 ## 居住地：Non bizi zara? → ...n bizi naiz
 

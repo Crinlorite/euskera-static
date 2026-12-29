@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (mert -n-re végződik) = *joango*. Orrhangzó után a partikula *-go*.'
 - id: ex-fut-fc
   type: flashcards

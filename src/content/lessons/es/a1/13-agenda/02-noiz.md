@@ -24,7 +24,7 @@ exercises:
   - id: ex-noiz-fb1
     type: fill-in-blank
     prompt: '"La semana que viene" = ___ astean.'
-    answers: [Datorren, datorren, hurrengo]
+    answers: [Datorren, datorren, hurrengo, heldu den]
     explanation: '*Datorren* — "el/la que viene" (literal: "que viene"). *Datorren astean* es la forma estándar.'
   - id: ex-noiz-fb2
     type: fill-in-blank

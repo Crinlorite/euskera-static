@@ -45,12 +45,17 @@ exercises:
   prompt: 「水着をスーツケースに入れます」= bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu*（入れる）+ *-ko* = *sartuko*。その反対は *atera*（出す）→ *aterako* です。'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: 「3つの美術館を訪れるつもりです」= hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: ユニット06の復習：*-tzeko asmoa dut* = 〜するつもりです。旅行はまさに意図や計画の宝庫です。
 - id: ex-a2-bi4-fc
   type: flashcards

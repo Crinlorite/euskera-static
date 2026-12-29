@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-ir1-fb2
     type: fill-in-blank
     prompt: 'Anoche estuvimos en el cine = Bart zinean egon ___ .'
-    answers: [ginen]
+    answers: [ginen, gara]
     explanation: '*Egon ginen* = estuvimos.'
   - id: ex-a2-ir1-fc
     type: flashcards

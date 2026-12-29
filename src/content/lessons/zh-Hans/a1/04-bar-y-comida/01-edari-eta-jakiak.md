@@ -43,6 +43,8 @@ exercises:
   answers:
   - garagardoa
   - garagardo
+  - zerbeza
+  - biera
   explanation: '*garagardoa* 来自 *garagar*（“大麦”）+ *ardo*：字面意思是“大麦酒”。'
 - id: ex-edj-fc
   type: flashcards

@@ -43,6 +43,7 @@ exercises:
   prompt: 'Vous commandez « salade et poisson ». Le serveur confirme : "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — poisson. *Bigarrenerako* — « pour le deuxième (plat) ».'
 - id: ex-menu-fc
   type: flashcards

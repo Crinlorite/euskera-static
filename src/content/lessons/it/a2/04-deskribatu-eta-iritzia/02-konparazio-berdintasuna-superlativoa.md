@@ -195,7 +195,7 @@ Frasi tipiche:
 |---|---|
 | Comparativo (più X di Y) | *Y baino X-**agoa*** |
 | Uguaglianza (così X come Y) | *Y bezain X* |
-| Uguaglianza di quantità (tanto X quanto Y) | *Yk adina X* |
+| Uguaglianza di quantità (tanto X quanto Y) | *Y adina X* |
 | Superlativo (il più X) | *X-**ena*** |
 | Superlativo in un gruppo | *Z-ko / Z-etan + X-**ena*** |
 

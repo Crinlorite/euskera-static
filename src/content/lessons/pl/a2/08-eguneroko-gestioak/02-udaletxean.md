@@ -45,6 +45,11 @@ exercises:
   prompt: Chcę umówić wizytę = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = umówić wizytę. Usłyszysz także *txanda eskatu* (poprosić o numerek/kolejkę).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

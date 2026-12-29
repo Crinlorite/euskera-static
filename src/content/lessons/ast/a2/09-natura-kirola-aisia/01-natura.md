@@ -40,6 +40,9 @@ exercises:
   prompt: Baxamos del cume = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (xubir) ↔ *jaitsi* (baxar), la pareya del monte: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

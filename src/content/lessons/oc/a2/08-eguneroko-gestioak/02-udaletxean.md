@@ -45,6 +45,11 @@ exercises:
   prompt: Vòi demanar un rendètz-vos = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = demanar un rendètz-vos. Tanben ac sentiràs coma *txanda eskatu* (demanar torn).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

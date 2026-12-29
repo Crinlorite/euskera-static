@@ -45,12 +45,17 @@ exercises:
   prompt: سأضع ملابس السباحة في الحقيبة = bainujantzia maletan ___ dut.
   answers:
   - sartuko
+  - ipiniko
+  - jarriko
   explanation: '*Sartu* (يُدخل / يضع) + *-ko* = *sartuko*. عكسها: *atera* (يُخرج) → *aterako*.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
   prompt: أنوي زيارة ثلاثة متاحف = hiru museo bisitatzeko ___ dut.
   answers:
   - asmoa
+  - intentzioa
+  - xedea
+  - ideia
   explanation: 'مراجعة من الوحدة 06: *-tzeko asmoa dut* = أنوي / لدي نية. الرحلات هي مجال خالص للنوايا.'
 - id: ex-a2-bi4-fc
   type: flashcards

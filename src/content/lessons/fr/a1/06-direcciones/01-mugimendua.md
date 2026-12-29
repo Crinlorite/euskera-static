@@ -33,12 +33,16 @@ exercises:
   prompt: Je vais = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: La forme synthétique de "joan" pour "je" est "noa". Fréquent dans des questions comme "Nora noa?" → "Où vais-je ?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu viens = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" est la forme synthétique de "etorri" pour "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

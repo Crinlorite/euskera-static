@@ -52,6 +52,7 @@ exercises:
   prompt: Mañana voi tar en casa = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (participiu en -n + go). Con *egon* l''auxiliar ye NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

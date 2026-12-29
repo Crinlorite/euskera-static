@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Os míos vecins son simpaticos = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "\"Atseginak\" u \"jatorrak\" son os dos adchectivos mas usaus pa \"simpaticos/agradables\" en plural. Tamién vale \"sinpatikoak\"."
 - id: ex-10-05-mp
   type: match-pairs
@@ -99,7 +99,7 @@ Ista lección integra tot lo d'o tema 10. Aquí practicas bella cosa concreta y 
 Pa cada vecín, sigue siempre istas piezas. Si las tiens, a descripción se construye sola:
 
 1. **Presentación** — *Hau nire bizilaguna da. Bera X-koa da.* (d'an ye)
-2. **Edat / estau civil** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Edat / estau civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Profesión** — *Bera Y da.* o *Y-an lan egiten du.*
 4. **Caracter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
 5. **Detalle propio** — bella cosa que tu observas: cuan lo ves, qué fa.

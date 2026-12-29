@@ -37,12 +37,17 @@ exercises:
   prompt: لا تأكل كثيراً = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 'صيغة الأمر المنفي البسيطة هي *ez* + partizipioa: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: سيكون من الأفضل المشي أكثر = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: 'بعد *hobe litzateke* (سيكون من الأفضل) نستخدم الفعل المصدري المنتهي بـ *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ exercises:
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## محظورات اللافتات
 

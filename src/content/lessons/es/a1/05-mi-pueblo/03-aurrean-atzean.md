@@ -35,7 +35,7 @@ exercises:
   - id: ex-aatz-fb1
     type: fill-in-blank
     prompt: 'Mahaiaren ___ daude liburuak (los libros están encima de la mesa).'
-    answers: [gainean]
+    answers: [gainean, gainaldean]
   - id: ex-aatz-mc3
     type: multiple-choice
     prompt: '"Hemen", "hor", "han" significan, respectivamente:'

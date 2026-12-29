@@ -97,7 +97,7 @@ Ta lekcja da ci narzędzia do mówienia o **świętach i zwyczajach** oraz do **
 | Zwyczaj | *ohitura* |
 | Ognisko | *sua* |
 | Fajerwerki | *su artifizialak* |
-| Festyn / zabawa ludowa | *berbena* |
+| Festyn / zabawa ludowa | *dantzaldia* |
 | Procesja | *prozesioa* |
 | Konkurs | *lehiaketa* |
 | Chorągiewki | *banderatxoak* |
@@ -125,7 +125,7 @@ Porównanie kulturowe opiera się na tych dwóch słowach:
 |---|---|
 | Kiedyś / dawniej | *lehen* |
 | Teraz | *orain* |
-| Dawniej / niegdyś | *garai batean* / *aspaldian* |
+| Dawniej / niegdyś | *garai batean* / *antzina* |
 | Obecnie / dziś | *gaur egun* |
 | Kiedyś... teraz... | *Lehen... orain...* |
 | Lata temu | *Duela urte batzuk* |

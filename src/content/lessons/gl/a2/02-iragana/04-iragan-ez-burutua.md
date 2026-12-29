@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De pequeno xogaba ao fútbol = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Para un hábito no pasado: verbo en *-tzen* + auxiliar pasado. *Jokatu* = xogar (a un deporte): *futbolean jokatzen nuen*. Tamén vale *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ Compara presente vs. imperfecto:
 
 | Pronome | Imperfecto | Galego |
 |---|---|---|
-| ni | *…tzen* **nintzen** | eu ía |
-| zu | *…tzen* **zinen** | ti ías |
-| hura | *…tzen* **zen** | ía |
-| gu | *…tzen* **ginen** | iamos |
-| zuek | *…tzen* **zineten** | iades |
-| haiek | *…tzen* **ziren** | ían |
+| ni | *joaten* **nintzen** | eu ía |
+| zu | *joaten* **zinen** | ti ías |
+| hura | *joaten* **zen** | ía |
+| gu | *joaten* **ginen** | iamos |
+| zuek | *joaten* **zineten** | iades |
+| haiek | *joaten* **ziren** | ían |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Por aquela época vivía en San Sebastián.
 >
@@ -118,12 +118,12 @@ Compara presente vs. imperfecto:
 
 | Pronome | Imperfecto | Galego |
 |---|---|---|
-| nik | *…tzen* **nuen** | eu facíao |
-| zuk | *…tzen* **zenuen** | ti facíalo |
-| hark | *…tzen* **zuen** | el/ela facíao |
-| guk | *…tzen* **genuen** | faciámolo |
-| zuek | *…tzen* **zenuten** | faciádelo |
-| haiek | *…tzen* **zuten** | facíano |
+| nik | *egiten* **nuen** | eu facíao |
+| zuk | *egiten* **zenuen** | ti facíalo |
+| hark | *egiten* **zuen** | el/ela facíao |
+| guk | *egiten* **genuen** | faciámolo |
+| zuek | *egiten* **zenuten** | faciádelo |
+| haiek | *egiten* **zuten** | facíano |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — O pai preparaba unha cea especial cada domingo.
 

@@ -40,6 +40,9 @@ exercises:
   prompt: Am coborât de pe vârf = gailurretik ___ gara.
   answers:
   - jaitsi
+  - beheratu
+  - jautsi
+  - beheititu
   explanation: '*Igo* (a urca) ↔ *jaitsi* (a coborî), perechea muntelui: gailurrera igo, gailurretik jaitsi.'
 - id: ex-a2-na1-fc
   type: flashcards

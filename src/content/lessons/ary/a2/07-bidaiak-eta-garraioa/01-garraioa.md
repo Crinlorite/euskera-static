@@ -41,6 +41,7 @@ exercises:
   prompt: فين كاينة لاكار ديال التران؟ = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = لاكار/البلاصة فين كايوقف (من *gelditu*، وقف). Tren-geltokia، autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

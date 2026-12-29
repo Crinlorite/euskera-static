@@ -97,7 +97,7 @@ Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e ent�
 | Costum | *ohitura* |
 | Huecada | *sua* |
 | Huecs artificiaus | *su artifizialak* |
-| Bal popular (verbena) | *berbena* |
+| Bal popular (verbena) | *dantzaldia* |
 | Processon | *prozesioa* |
 | Concors | *lehiaketa* |
 | Banderetes | *banderatxoak* |
@@ -125,7 +125,7 @@ Era comparason culturau passe per aguestes dues paraules:
 |---|---|
 | Abans | *lehen* |
 | Ara | *orain* |
-| Ancianament | *garai batean* / *aspaldian* |
+| Ancianament | *garai batean* / *antzina* |
 | Aué | *gaur egun* |
 | Abans... ara... | *Lehen... orain...* |
 | Hè ans | *Duela urte batzuk* |

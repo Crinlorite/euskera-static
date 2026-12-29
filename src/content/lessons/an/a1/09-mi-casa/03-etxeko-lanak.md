@@ -50,6 +50,8 @@ exercises:
   prompt: Yo limpio o banyo = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Pa una acción habitual usamos `-tzen` + verbo auxiliar (present): "garbitzen dut" = limpio.'
 - id: ex-09-03-fc
   type: flashcards

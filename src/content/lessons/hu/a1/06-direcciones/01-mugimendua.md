@@ -33,12 +33,16 @@ exercises:
   prompt: Én megyek = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: A "joan" szintetikus alakja az "én" személyhez a "noa". Gyakori az olyan kérdésekben, mint a "Nora noa?" → "Hová megyek?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Te jössz = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: A "Zatoz" az "etorri" szintetikus alakja a "zu" személyhez.
 - id: ex-mu-mc1
   type: multiple-choice

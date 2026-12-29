@@ -36,6 +36,7 @@ exercises:
   prompt: Necessito una talla més gran = ___ handiagoa behar dut.
   answers:
   - Neurri
+  - Tamaina
   explanation: '*Neurri* = talla.'
 - id: ex-a2-bz1-fc
   type: flashcards

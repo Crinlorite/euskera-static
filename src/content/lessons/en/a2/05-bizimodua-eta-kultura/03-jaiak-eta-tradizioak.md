@@ -97,7 +97,7 @@ This lesson gives you the tools to talk about **festivals and customs** and to *
 | Custom | *ohitura* |
 | Bonfire | *sua* |
 | Fireworks | *su artifizialak* |
-| Open-air dance / party | *berbena* |
+| Open-air dance / party | *dantzaldia* |
 | Procession | *prozesioa* |
 | Contest | *lehiaketa* |
 | Bunting | *banderatxoak* |
@@ -125,7 +125,7 @@ Cultural comparison revolves around these two words:
 |---|---|
 | Before | *lehen* |
 | Now | *orain* |
-| In the old days / Formerly | *garai batean* / *aspaldian* |
+| In the old days / Formerly | *garai batean* / *antzina* |
 | Nowadays | *gaur egun* |
 | Before... now... | *Lehen... orain...* |
 | Years ago | *Duela urte batzuk* |

@@ -55,6 +55,8 @@ exercises:
   prompt: RIPASSO · Quando ero piccola, andavo di solito in spiaggia = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Passato + -nean (denborazkoak) + ohi (abitudine): txikia nintzen**ean**, joan **ohi** nintzen. Due pezzi dell''unità, insieme.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Movimento (etorri) + scopo = -tzera: ospatzera etorri gara. La lezione di ieri, al servizio della festa.'
 - id: ex-a2-ko5-fc
   type: flashcards

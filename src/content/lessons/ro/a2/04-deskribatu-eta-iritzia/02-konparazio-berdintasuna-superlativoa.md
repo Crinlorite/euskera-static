@@ -195,7 +195,7 @@ Expresii tipice:
 |---|---|
 | Comparativ (mai X decât Y) | *Y baino X-**agoa*** |
 | Egalitate (la fel de X ca Y) | *Y bezain X* |
-| Egalitate de cantitate (atâta X cât Y) | *Yk adina X* |
+| Egalitate de cantitate (atâta X cât Y) | *Y adina X* |
 | Superlativ (cel mai X) | *X-**ena*** |
 | Superlativ în grup | *Z-ko / Z-etan + X-**ena*** |
 

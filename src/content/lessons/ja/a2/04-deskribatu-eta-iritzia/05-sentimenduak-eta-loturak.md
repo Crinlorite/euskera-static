@@ -37,6 +37,7 @@ exercises:
   prompt: 試験のことで緊張しています = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 一時的な状態は *egon* を使います：*urduri nago* = 私は緊張しています。
 - id: ex-a2-de5-fc
   type: flashcards

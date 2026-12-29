@@ -36,6 +36,7 @@ exercises:
   prompt: « Un demi-kilo de tomates » = kilo ___ tomate.
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — « un demi-kilo ». *Erdi* (demi) se place APRÈS l''unité, à l''inverse du français.'
 - id: ex-neur-fb2
   type: fill-in-blank

@@ -55,6 +55,8 @@ exercises:
   prompt: RECAPITULARE · Când eram mică, obișnuiam să merg la plajă = txikia ___, hondartzara joan ohi nintzen.
   answers:
   - nintzenean
+  - nintzelarik
+  - nintzen garaian
   explanation: 'Trecut + -nean (denborazkoak) + ohi (obicei): txikia nintzen**ean**, joan **ohi** nintzen. Două piese ale unității, împreună.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
@@ -62,6 +64,8 @@ exercises:
   answers:
   - ospatzera
   - ospatzeko
+  - ospatzen
+  - ospatzearren
   explanation: 'Mișcare (etorri) + scop = -tzera: ospatzera etorri gara. Lecția de ieri, în slujba petrecerii.'
 - id: ex-a2-ko5-fc
   type: flashcards

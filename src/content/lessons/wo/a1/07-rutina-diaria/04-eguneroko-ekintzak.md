@@ -38,12 +38,14 @@ exercises:
   prompt: Esnatu (yewwu) → anam lu doon ___ (ak -n bu anam lu doon).
   answers:
   - esnatzen
+  - esnatzen naiz
   explanation: 'Jëf yi jeex ci -tu/-du dañuy soppi muj gi "-tzen" ngir anam lu doon: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (lekk) → anam lu doon ___ (ak muju anam lu doon).
   answers:
   - jaten
+  - jaten dut
   explanation: 'Jëf yi jeex ci -n dañuy soppi: ja**n** → ja**ten** (du "janten"). Yos wi: -n bu muj → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs

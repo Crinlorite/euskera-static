@@ -40,6 +40,7 @@ exercises:
   answers:
   - Datorren
   - hurrengo
+  - heldu den
   explanation: '*Datorren* — "следващ". *Datorren astean* — "следващата седмица".'
 - id: ex-nast-fb2
   type: fill-in-blank

@@ -38,6 +38,8 @@ exercises:
   answers:
   - Zer
   - zer
+  - Zein
+  - Ze
   explanation: '*Zer ordutan?* — "فوقاش؟" (حرفيا: "فأشمن ساعة؟").'
 - id: ex-hit-fb2
   type: fill-in-blank
@@ -45,6 +47,9 @@ exercises:
   answers:
   - aldera
   - inguruan
+  - aldean
+  - irian
+  - ingurura
   explanation: '*Aldera* — "تقريبا"، "شي حاجة بحال". *Bederatziak aldera* — "تقريبا مع التسعود".'
 - id: ex-hit-fc
   type: flashcards

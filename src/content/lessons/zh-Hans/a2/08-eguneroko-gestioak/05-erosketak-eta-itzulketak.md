@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "“我可以试穿这条裤子吗？” = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = 试穿。使用情态动词（ahalera）：probatu **ditzaket**，或用词根 **proba ditzaket**（复数形式：“praka”这个词是复数）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: “我穿着小了；我想换一下” = txikia geratzen zait; ___ nahi dut.
+  prompt: “我穿着小了；我想换一下” = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = 更换。*Geratzen zait* = 我穿着……（NOR-NORI变位：衣服对我来说）。'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ exercises:
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — 纯粹的NOR-NORI变位：衣服（NOR）对我（NORI）来说如何（合身、大了或小了）。复数形式是 *geratzen zaizkit*（它们对我来说……）。
 

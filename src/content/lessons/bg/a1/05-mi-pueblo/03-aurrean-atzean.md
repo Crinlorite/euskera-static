@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (книгите са върху масата).
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" означават съответно:'

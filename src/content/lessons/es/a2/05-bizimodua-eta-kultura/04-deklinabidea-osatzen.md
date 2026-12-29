@@ -109,7 +109,7 @@ Esta lección integradora repasa **cuatro declinaciones nuevas** que A2 añade a
 | Hacia el monte | *mendi**rantz*** |
 | Hacia casa | *etxe**rantz*** |
 | Hacia el sur | *hego**rantz*** |
-| Hacia ti | *zu**ganantz*** (con personas, *-rantz* va detrás de *-gan-*, como en *zugana*) |
+| Hacia ti | *zu**ganantz*** (con personas, *-ntz* va detrás de *-gana*, como en *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Me dirigí hacia casa.
 >

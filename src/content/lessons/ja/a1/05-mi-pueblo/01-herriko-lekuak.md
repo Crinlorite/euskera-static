@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: '*Banketxe* (銀行) に方向を示す接尾辞 *-ra* を付けて *banketxera* となり、「銀行へ」という意味になります。'
 - id: ex-hl-fc
   type: flashcards

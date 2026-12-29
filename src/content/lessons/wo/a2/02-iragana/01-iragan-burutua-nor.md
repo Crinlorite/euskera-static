@@ -42,6 +42,7 @@ exercises:
   prompt: Guddig démb nekkoon nanu ci sinemaa = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* mooy toogoon nanu fa.'
 - id: ex-a2-ir1-fc
   type: flashcards

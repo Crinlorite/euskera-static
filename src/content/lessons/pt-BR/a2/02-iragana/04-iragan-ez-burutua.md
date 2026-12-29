@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Quando pequeno eu jogava futebol = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "Para hábito no passado: verbo em *-tzen* + auxiliar passado. *Jokatu* = jogar (um esporte): *futbolean jokatzen nuen*. *futbolean egiten nuen* também vale."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ Compare presente vs. imperfeito:
 
 | Pronome | Imperfeito | Português |
 |---|---|---|
-| ni | *…tzen* **nintzen** | eu ia |
-| zu | *…tzen* **zinen** | você ia |
-| hura | *…tzen* **zen** | ia |
-| gu | *…tzen* **ginen** | nós íamos |
-| zuek | *…tzen* **zineten** | vocês iam |
-| haiek | *…tzen* **ziren** | eles/elas iam |
+| ni | *joaten* **nintzen** | eu ia |
+| zu | *joaten* **zinen** | você ia |
+| hura | *joaten* **zen** | ia |
+| gu | *joaten* **ginen** | nós íamos |
+| zuek | *joaten* **zineten** | vocês iam |
+| haiek | *joaten* **ziren** | eles/elas iam |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Naquela época eu morava em San Sebastián.
 >
@@ -119,12 +119,12 @@ Compare presente vs. imperfeito:
 
 | Pronome | Imperfeito | Português |
 |---|---|---|
-| nik | *…tzen* **nuen** | eu o fazia |
-| zuk | *…tzen* **zenuen** | você o fazia |
-| hark | *…tzen* **zuen** | ele/ela o fazia |
-| guk | *…tzen* **genuen** | nós o fazíamos |
-| zuek | *…tzen* **zenuten** | vocês o faziam |
-| haiek | *…tzen* **zuten** | eles/elas o faziam |
+| nik | *egiten* **nuen** | eu o fazia |
+| zuk | *egiten* **zenuen** | você o fazia |
+| hark | *egiten* **zuen** | ele/ela o fazia |
+| guk | *egiten* **genuen** | nós o fazíamos |
+| zuek | *egiten* **zenuten** | vocês o faziam |
+| haiek | *egiten* **zuten** | eles/elas o faziam |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — O pai preparava um jantar especial todo domingo.
 

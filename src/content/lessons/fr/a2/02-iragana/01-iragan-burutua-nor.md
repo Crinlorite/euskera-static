@@ -42,6 +42,7 @@ exercises:
   prompt: Hier soir, nous étions au cinéma = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = nous étions / nous fûmes.'
 - id: ex-a2-ir1-fc
   type: flashcards

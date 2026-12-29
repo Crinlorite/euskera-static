@@ -172,7 +172,7 @@ Fai attenzione alla coreografia:
 
 Una ricetta pratica per il livello A2:
 
-1. **Contesto temporale**: inizia con un indicatore (*Duela X urte... / X-ean...*).
+1. **Contesto temporale**: inizia con un indicatore (*Duela X urte... / X-(e)an...*).
 2. **Scena**: descrivi all'imperfetto com'era la situazione (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fatti chiave**: concatena i punti della storia con il *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Connettivi**: inserisci *lehenengo, gero, ondoren, bitartean, azkenean* per rendere il racconto più fluido.

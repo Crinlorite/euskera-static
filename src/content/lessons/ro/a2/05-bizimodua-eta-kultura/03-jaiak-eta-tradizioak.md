@@ -97,7 +97,7 @@ Această lecție îți oferă instrumentele pentru a vorbi despre **sărbători 
 | Obicei | *ohitura* |
 | Foc de tabără | *sua* |
 | Artificii | *su artifizialak* |
-| Petrecere populară | *berbena* |
+| Petrecere populară | *dantzaldia* |
 | Procesiune | *prozesioa* |
 | Concurs | *lehiaketa* |
 | Stegulețe | *banderatxoak* |
@@ -125,7 +125,7 @@ Comparația culturală se bazează pe aceste două cuvinte:
 |---|---|
 | Înainte | *lehen* |
 | Acum | *orain* |
-| Pe vremuri / Odinioară | *garai batean* / *aspaldian* |
+| Pe vremuri / Odinioară | *garai batean* / *antzina* |
 | În ziua de azi | *gaur egun* |
 | Înainte... acum... | *Lehen... orain...* |
 | Acum câțiva ani | *Duela urte batzuk* |

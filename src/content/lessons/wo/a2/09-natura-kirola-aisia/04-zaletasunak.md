@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Neex na ma jël nataal = argazkiak ___ gustatzen zait."
-  answers: ["ateratzea", "egitea"]
+  answers: ["ateratzea", "egitea", hartzea]
   explanation: "Atera → atera**tzea** (jël). Ak gustatzen zait, jëf bi di tur ci -tzea."
 - id: ex-a2-na4-fb2
   type: fill-in-blank
@@ -41,6 +41,10 @@ exercises:
   answers:
   - zaletasun
   - zaletasunik
+  - afizio
+  - afiziorik
+  - hobby
+  - hobbyrik
   explanation: '*Zaletasuna* = bëgg-bëgg. «Nire zaletasun gogokoena» walla «nire zaletasunik gogokoena» — ñoom ñépp mën nañu (superlatif ak -ik, unite 04).'
 - id: ex-a2-na4-fc
   type: flashcards

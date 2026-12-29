@@ -43,6 +43,8 @@ exercises:
   prompt: Il/elle a 40 ans = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: « Ditu » = il/elle a (3e personne, objet pluriel — les années se comptent au pluriel).
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Associer la profession au lieu, c'est ce qui donne de la cohérence à la prése
 
 ## Une routine simple
 
-Pour décrire ce que quelqu'un fait habituellement, révise le schéma **`-tzen` + du** que tu as déjà vu pour les tâches ménagères :
+Pour décrire ce que quelqu'un fait habituellement, révise le schéma **`-ten` / `-tzen` + du** que tu as déjà vu pour les tâches ménagères :
 
 - *Goizean **lana hasten du** zortzietan.* — Il/elle commence le travail à huit heures.
 - *Eguerdian **etxean bazkaltzen du**.* — À midi, il/elle déjeune à la maison.

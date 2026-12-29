@@ -45,6 +45,11 @@ exercises:
   prompt: 予約を取りたい = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = 予約を頼む。*txanda eskatu* (順番を頼む) という言い方も耳にするでしょう。'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

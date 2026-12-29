@@ -27,6 +27,7 @@ exercises:
   prompt: Hazamegyek = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (haza, a házba). A -ra toldalék a NORA eset.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Mássalhangzó után a toldalék elé -e- kerül: "Madril" → "Madrilera". Helyneveknél a "Madrila" is helyes.'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: A parkba megyünk = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Mit jelent az, hogy "Zertara zoaz tabernara?"

@@ -40,12 +40,12 @@ exercises:
   - id: ex-a2-ko5-fb1
     type: fill-in-blank
     prompt: 'REPASO · Cuando era pequeña, solía ir a la playa = txikia ___, hondartzara joan ohi nintzen.'
-    answers: [nintzenean]
+    answers: [nintzenean, nintzelarik, nintzen garaian]
     explanation: 'Pasado + -nean (denborazkoak) + ohi (hábito): txikia nintzen**ean**, joan **ohi** nintzen. Dos piezas de la unidad, juntas.'
   - id: ex-a2-ko5-fb2
     type: fill-in-blank
     prompt: 'REPASO · Hemos venido a celebrar tu cumpleaños = zure urtebetetzea ___ etorri gara.'
-    answers: [ospatzera, ospatzeko]
+    answers: [ospatzera, ospatzeko, ospatzen, ospatzearren]
     explanation: 'Movimiento (etorri) + finalidad = -tzera: ospatzera etorri gara. La lección de ayer, al servicio de la fiesta.'
   - id: ex-a2-ko5-fc
     type: flashcards

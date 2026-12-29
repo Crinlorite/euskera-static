@@ -36,6 +36,7 @@ exercises:
   prompt: '"Genn-wàll kilo tamaate" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "genn-wàll kilo". *Erdi* (genn-wàll) dafay topp unite bi, du ko jiitu.'
 - id: ex-neur-fb2
   type: fill-in-blank

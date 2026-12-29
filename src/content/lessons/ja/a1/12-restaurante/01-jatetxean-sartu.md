@@ -38,6 +38,7 @@ exercises:
   answers:
   - Noren
   - noren
+  - Zeinen
   explanation: '*Noren?* — 属格の疑問詞：「誰の？」。*Noren izenean?* が標準的な言い方です。'
 - id: ex-jat1-fb2
   type: fill-in-blank
@@ -45,6 +46,7 @@ exercises:
   answers:
   - gauerako
   - Gauerako
+  - arratserako
   explanation: '*Gau* (夜) + *-rako* (〜のために) → *gauerako* — 「夜のために」。'
 - id: ex-jat1-fc
   type: flashcards

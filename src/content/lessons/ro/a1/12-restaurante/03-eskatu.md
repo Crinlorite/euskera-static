@@ -28,7 +28,7 @@ exercises:
     - "Niretzat, arraina"
     - "Nire arraina"
     - "Nirekin arraina"
-    - "Ni arraina dut"
+    - "Nik arraina dut"
   answer: 0
   explanation: "*Niretzat* — „pentru mine” (destinatarul). Este formula naturală atunci când comanzi la masă împreună cu alte persoane."
 - id: ex-esk-fb1
@@ -36,6 +36,10 @@ exercises:
   prompt: Pentru a întreba „și pentru tine?” persoanei care te însoțește = Eta ___?
   answers:
   - zuretzat
+  - zuretzako
+  - zuretako
+  - zeuretzat
+  - hiretzat
   explanation: '*Zuretzat* — „pentru tine” / „pentru dumneavoastră” (forma standard, de politețe).'
 - id: ex-esk-fb2
   type: fill-in-blank
@@ -43,6 +47,7 @@ exercises:
   answers:
   - haragia
   - okela
+  - haragikia
   explanation: '*Bigarrenerako* — „ca felul doi (pentru felul doi)”. *Haragia* — carnea.'
 - id: ex-esk-fc
   type: flashcards

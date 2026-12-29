@@ -24,12 +24,12 @@ exercises:
   - id: ex-jat1-fb1
     type: fill-in-blank
     prompt: 'El camarero pregunta: "¿A nombre de quién?" = "___ izenean?"'
-    answers: [Noren, noren]
+    answers: [Noren, noren, Zeinen]
     explanation: '*Noren?* — genitivo interrogativo: "¿de quién?". *Noren izenean?* es la fórmula estándar.'
   - id: ex-jat1-fb2
     type: fill-in-blank
     prompt: '"Para mañana por la noche" = Bihar ___'
-    answers: [gauerako, Gauerako]
+    answers: [gauerako, Gauerako, arratserako]
     explanation: '*Gau* (noche) + *-rako* (para) → *gauerako* — "para la noche".'
   - id: ex-jat1-fc
     type: flashcards

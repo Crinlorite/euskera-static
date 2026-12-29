@@ -35,6 +35,7 @@ exercises:
   prompt: Если завтра пойдёт дождь, я не пойду = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Реальное условие: *ba-* + вспомогательный глагол в настоящем времени (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

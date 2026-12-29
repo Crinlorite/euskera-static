@@ -42,6 +42,7 @@ exercises:
   prompt: Ontem à noite estivemos no cinema = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = estivemos.'
 - id: ex-a2-ir1-fc
   type: flashcards

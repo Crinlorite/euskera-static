@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "A quina ora ges eth pròplèu tren? = zer ordutan ___ da hurrengo trena?"
-  answers: ["ateratzen", "irteten", "abiatzen"]
+  answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (gèsser) en present abituau: zer ordutan **ateratzen** da? Entar arribar: *iristen da*."
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Er autobús va damb retard = autobusa berandu ___.
   answers:
   - dabil
+  - doa
+  - dator
   explanation: '*Berandu dabil* = va damb retard. Eth vèrb *ibili* servís tanben entath foncionament: *ondo dabil* (foncione ben).'
 - id: ex-a2-bi2-fc
   type: flashcards

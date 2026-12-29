@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "For a temporary state (\"today I am tired\") use *egon* + *nekatuta* (≠ *nekatua*). With *izan* you would say *nekatua naiz*; *nekatuta naiz* is incorrect."
+  explanation: "For a temporary state (\"today I am tired\") use *egon* + *nekatuta*. With *izan* you would say *nekatua naiz*; *nekatuta naiz* is incorrect."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen is happy)

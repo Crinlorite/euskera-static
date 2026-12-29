@@ -35,6 +35,7 @@ exercises:
   prompt: If it rains tomorrow, I won't go = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Real conditional: *ba-* + present auxiliary (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

@@ -36,6 +36,7 @@ exercises:
   prompt: '"Half a kilo of tomatoes" = kilo ___ tomate.'
   answers:
   - erdi
+  - erdi bat
   explanation: '*Kilo erdi* — "half a kilo". *Erdi* (half) goes AFTER the unit, the opposite of how it works in English.'
 - id: ex-neur-fb2
   type: fill-in-blank

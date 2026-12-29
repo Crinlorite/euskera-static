@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "عندما كنت صغيراً كنت ألعب كرة القدم = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "للتعبير عن عادة في الماضي: الفعل بصيغة *-tzen* + فعل مساعد في الماضي. *Jokatu* = يلعب (رياضة): *futbolean jokatzen nuen*. وتصلح أيضًا *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -103,12 +103,12 @@ exercises:
 
 | الضمير | الماضي الناقص | العربية |
 |---|---|---|
-| ni | *…tzen* **nintzen** | كنت أذهب |
-| zu | *…tzen* **zinen** | كنت تذهب |
-| hura | *…tzen* **zen** | كان يذهب |
-| gu | *…tzen* **ginen** | كنا نذهب |
-| zuek | *…tzen* **zineten** | كنتم تذهبون |
-| haiek | *…tzen* **ziren** | كانوا يذهبون |
+| ni | *joaten* **nintzen** | كنت أذهب |
+| zu | *joaten* **zinen** | كنت تذهب |
+| hura | *joaten* **zen** | كان يذهب |
+| gu | *joaten* **ginen** | كنا نذهب |
+| zuek | *joaten* **zineten** | كنتم تذهبون |
+| haiek | *joaten* **ziren** | كانوا يذهبون |
 
 > *Garai hartan Donostian **bizi nintzen**.* — في تلك الفترة كنت أعيش في دونوستيا.
 >
@@ -118,12 +118,12 @@ exercises:
 
 | الضمير | الماضي الناقص | العربية |
 |---|---|---|
-| nik | *…tzen* **nuen** | كنت أفعله |
-| zuk | *…tzen* **zenuen** | كنت تفعله |
-| hark | *…tzen* **zuen** | كان/كانت تفعله |
-| guk | *…tzen* **genuen** | كنا نفعله |
-| zuek | *…tzen* **zenuten** | كنتم تفعلونه |
-| haiek | *…tzen* **zuten** | كانوا يفعلونه |
+| nik | *egiten* **nuen** | كنت أفعله |
+| zuk | *egiten* **zenuen** | كنت تفعله |
+| hark | *egiten* **zuen** | كان/كانت تفعله |
+| guk | *egiten* **genuen** | كنا نفعله |
+| zuek | *egiten* **zenuten** | كنتم تفعلونه |
+| haiek | *egiten* **zuten** | كانوا يفعلونه |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — كان الأب يحضّر عشاءً خاصاً كل يوم أحد.
 

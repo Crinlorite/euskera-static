@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Átmeneti állapotra (\"ma fáradt vagyok\") az *egon* + *nekatuta* szerkezetet használd (≠ *nekatua*). Az *izan*nal *nekatua naiz* lenne; a *nekatuta naiz* helytelen."
+  explanation: "Átmeneti állapotra (\"ma fáradt vagyok\") az *egon* + *nekatuta* szerkezetet használd. Az *izan*nal *nekatua naiz* lenne; a *nekatuta naiz* helytelen."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen elégedett/boldog)

@@ -37,6 +37,7 @@ exercises:
   prompt: Нервен съм заради изпита = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 'Временни състояния с *egon*: *urduri nago* = нервен съм.'
 - id: ex-a2-de5-fc
   type: flashcards

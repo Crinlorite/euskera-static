@@ -37,12 +37,16 @@ exercises:
   prompt: '"Vou tomar um café pingado" = Ebakia ___ ___.'
   answers:
   - hartuko dut
+  - edango dut
   explanation: '*hartuko dut* = "vou tomar". É uma forma muito comum de pedir.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Você quer café?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
+  - Nahi al duzu
+  - Gura duzu
+  - Gura al duzu
   explanation: '*nahi duzu* = "você quer". Padrão básico para oferecer algo.'
 - id: ex-tab-fc
   type: flashcards

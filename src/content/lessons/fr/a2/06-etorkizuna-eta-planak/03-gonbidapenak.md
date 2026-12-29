@@ -47,6 +47,9 @@ exercises:
   - geratuko
   - geldituko
   - elkartuko
+  - bilduko
+  - batuko
+  - juntatuko
   explanation: '*Geratu* (ou *gelditu*) = se retrouver. Au futur : on se retrouvera à six heures ? Les deux formes sont valables.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank

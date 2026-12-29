@@ -195,7 +195,7 @@ Typical phrases:
 |---|---|
 | Comparative (more X than Y) | *Y baino X-**agoa*** |
 | Equality (as X as Y) | *Y bezain X* |
-| Equality of quantity (as much X as Y) | *Yk adina X* |
+| Equality of quantity (as much X as Y) | *Y adina X* |
 | Superlative (the most X) | *X-**ena*** |
 | Superlative in a group | *Z-ko / Z-etan + X-**ena*** |
 

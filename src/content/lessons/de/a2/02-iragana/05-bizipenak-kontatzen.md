@@ -172,7 +172,7 @@ Achte auf die Choreografie:
 
 Ein praktisches Rezept für A2:
 
-1. **Zeitlicher Rahmen**: Beginne mit einem Marker (*Duela X urte... / X-ean...*).
+1. **Zeitlicher Rahmen**: Beginne mit einem Marker (*Duela X urte... / X-(e)an...*).
 2. **Szene**: Beschreibe im Imperfekt, wie alles war (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Schlüsselereignisse**: Verknüpfe die Handlungspunkte im *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Konnektoren**: Streue *lehenengo, gero, ondoren, bitartean, azkenean* ein, damit es flüssig klingt.

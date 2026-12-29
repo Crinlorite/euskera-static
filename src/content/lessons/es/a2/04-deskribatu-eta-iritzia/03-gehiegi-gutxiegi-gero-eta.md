@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-de3-fb1
     type: fill-in-blank
     prompt: 'Esta camisa es demasiado grande = Alkandora hau ___ da.'
-    answers: [handiegia, handiegi]
+    answers: [handiegia, handiegi, sobera handia, lar handia]
     explanation: 'Sufijo -egi sobre adjetivo + -a final: *handi → handiegia* = demasiado grande.'
   - id: ex-a2-de3-fc
     type: flashcards

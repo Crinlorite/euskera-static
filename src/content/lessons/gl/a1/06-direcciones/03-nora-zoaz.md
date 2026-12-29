@@ -27,6 +27,7 @@ exercises:
   prompt: Vou á casa = Etxe___ noa.
   answers:
   - ra
+  - rat
   explanation: '"Etxe" + ra = "etxera" (á casa). O sufixo -ra é o caso NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
@@ -34,6 +35,7 @@ exercises:
   answers:
   - era
   - a
+  - erat
   explanation: 'Tras consoante, o sufixo intercala -e-: "Madril" → "Madrilera". En nomes de lugar tamén vale "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
@@ -50,6 +52,7 @@ exercises:
   prompt: Imos ao parque = Parke___ goaz.
   answers:
   - ra
+  - rat
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Que quere dicir "Zertara zoaz tabernara?"

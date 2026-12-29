@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (ولا *jaitsi*، "هبّط") = تيليشارجا. بجوج كيتستعملو.'
 - id: ex-a2-ge4-fc
   type: flashcards

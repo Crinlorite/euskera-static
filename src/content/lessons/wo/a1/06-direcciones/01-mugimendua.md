@@ -33,12 +33,16 @@ exercises:
   prompt: Maa ngi dem = Ni ___.
   answers:
   - noa
+  - banoa
+  - joaten naiz
   explanation: Anam bu sintetik bu "joan" ci "man" mooy "noa". Dañu koy faral a jëfandikoo ci laaj yu mel ni "Nora noa?" → "Fan laay dem?".
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Ngay ñëw = Zu ___.
   answers:
   - zatoz
+  - bazatoz
+  - etortzen zara
   explanation: '"Zatoz" mooy anam bu sintetik bu "etorri" ci "zu".'
 - id: ex-mu-mc1
   type: multiple-choice

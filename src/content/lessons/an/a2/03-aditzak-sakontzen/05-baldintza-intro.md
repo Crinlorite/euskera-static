@@ -35,6 +35,7 @@ exercises:
   prompt: Si pleve manyana, no i iré = Bihar euria egiten ___, ez naiz joango.
   answers:
   - badu
+  - baldin badu
   explanation: 'Condicional reyal: *ba-* + auxiliar present (*ba-* + *du* = *badu*).'
 - id: ex-a2-ad5-fc
   type: flashcards

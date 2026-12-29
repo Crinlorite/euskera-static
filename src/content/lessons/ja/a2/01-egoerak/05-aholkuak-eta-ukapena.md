@@ -37,12 +37,17 @@ exercises:
   prompt: そんなに食べないでください = ___ jan hainbeste.
   answers:
   - ez
+  - ez ezazu
+  - ez dezazula
   explanation: 単純否定命令は *ez* + 分詞です：*ez jan*。
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: もっと歩く方が良いでしょう = Hobe litzateke gehiago ___.
   answers:
   - ibiltzea
+  - ibili
+  - oinez ibiltzea
+  - oinez ibili
   explanation: '*hobe litzateke*（～する方が良いでしょう）の後には、*-tzea* で名詞化された動詞を使います：*ibiltzea*。'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -159,7 +164,7 @@ A2レベルでは、ブロックとして覚えると便利な2つの表現が�
 >
 > *— Zer egin behar dut, mediku?*
 >
-> *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
+> *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
 ## 看板の禁止事項
 

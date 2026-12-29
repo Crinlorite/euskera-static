@@ -50,6 +50,8 @@ exercises:
   prompt: '“卧室”用巴斯克语说 = ___。'
   answers:
   - logela
+  - gela
+  - ganbera
   explanation: “Logela” = “lo”（睡眠）+“gela”（房间）。
 - id: ex-09-01-fc
   type: flashcards

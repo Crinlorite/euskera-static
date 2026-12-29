@@ -42,7 +42,7 @@ exercises:
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "La mio cuadrila = nire ___."
-  answers: ["kuadrilla", koadrila]
+  answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "\"Kuadrilla\" ye un préstamu del castellán \"cuadrilla\", y n'Euskal Herria ye central na vida social."
 - id: ex-10-01-fc
   type: flashcards

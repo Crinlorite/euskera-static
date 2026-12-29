@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Entà un estat passatgèr (\"aué sò cansada\") emplega *egon* + *nekatuta* (≠ *nekatua*). Damb *izan* se dirie *nekatua naiz*; *nekatuta naiz* ei incorrècte."
+  explanation: "Entà un estat passatgèr (\"aué sò cansada\") emplega *egon* + *nekatuta*. Damb *izan* se dirie *nekatua naiz*; *nekatuta naiz* ei incorrècte."
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen ei contenta)

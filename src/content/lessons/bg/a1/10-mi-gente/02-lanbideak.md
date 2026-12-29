@@ -49,7 +49,7 @@ exercises:
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Аз съм студент = Ni ___ naiz."
-  answers: ["ikaslea", "ikasle"]
+  answers: ["ikaslea", "ikasle", estudiantea, estudiante]
   explanation: "\"Ikaslea\" = ученик/студент. Помни: на баски \"аз съм X\" се казва \"Ni X-a naiz\", със съществителното + член \"-a\"."
 - id: ex-10-02-fc
   type: flashcards

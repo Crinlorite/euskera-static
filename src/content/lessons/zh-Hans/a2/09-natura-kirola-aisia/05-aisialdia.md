@@ -35,11 +35,15 @@ exercises:
   prompt: 我买了两张音乐会门票 = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = 门票（也指一个地方的物理“入口”）。Kontzertu**rako** = 为了音乐会（表目的）。'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "表演几点开始？= zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi*（开始）的习惯现在时是：hasten da。*Emanaldia* = 场次/表演。"
 - id: ex-a2-na5-fc
   type: flashcards

@@ -52,6 +52,7 @@ exercises:
   prompt: Domani sarò a casa = bihar etxean ___ naiz. (egon)
   answers:
   - egongo
+  - egonen
   explanation: 'Egon → ego**ngo** (participio in -n + go). Con *egon* l''ausiliare è NOR: egongo naiz, egongo da…'
 - id: ex-a2-et1-fc
   type: flashcards

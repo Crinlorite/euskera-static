@@ -37,6 +37,7 @@ exercises:
   prompt: 시험 때문에 초조해요 = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: '일시적인 상태는 *egon* 동사와 함께 표현합니다: *urduri nago* = 초조해요.'
 - id: ex-a2-de5-fc
   type: flashcards

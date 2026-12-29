@@ -37,7 +37,7 @@ exercises:
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "A szomszédaim kedvesek = Nire bizilagunak ___ dira."
-  answers: ["atseginak", "jatorrak", "sinpatikoak"]
+  answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
   explanation: "Az \"Atseginak\" és a \"jatorrak\" a két leggyakoribb melléknév a \"kedvesek/rokonszenvesek\" jelentésre, többes számban. A \"sinpatikoak\" is jó."
 - id: ex-10-05-mp
   type: match-pairs
@@ -100,7 +100,7 @@ Ez a lecke a 10. téma minden elemét összekapcsolja. Itt valami konkrétat és
 Minden szomszédnál kövesd mindig ezeket az elemeket. Ha megvannak, a leírás magától összeáll:
 
 1. **Bemutatás** — *Hau nire bizilaguna da. Bera X-koa da.* (honnan származik)
-2. **Életkor / családi állapot** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+2. **Életkor / családi állapot** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Foglalkozás** — *Bera Y da.* vagy *Y-an lan egiten du.*
 4. **Jellem** — *Oso jatorra da.* vagy *Lasaia / Berritsua da.*
 5. **Saját részlet** — valami, amit te figyelsz meg: mikor látod, mit csinál.

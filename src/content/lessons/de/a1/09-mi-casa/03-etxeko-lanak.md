@@ -50,6 +50,8 @@ exercises:
   prompt: Ich putze das Bad = Nik komuna ___.
   answers:
   - garbitzen dut
+  - xahutzen dut
+  - garbitu ohi dut
   explanation: 'Für eine regelmäßige Handlung verwenden wir `-tzen` + Hilfsverb (Präsens): „garbitzen dut“ = ich putze.'
 - id: ex-09-03-fc
   type: flashcards

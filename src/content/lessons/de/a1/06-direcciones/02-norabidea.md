@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" oder „jarraitu aurrera“ – beides ist gültig für „geh geradeaus“.'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 ## Beispielsätze
 
 - **Jo ezkerrera bidegurutzean.** — Biege an der Kreuzung links ab.
-- **Segi aurrera semaforora arte.** — Geh geradeaus bis zur Ampel.
+- **Segi aurrera semafororaino.** — Geh geradeaus bis zur Ampel.
 - **Zeharkatu zebra-bidea.** — Überquere den Zebrastreifen.
 - **Igo eskailerak eta sartu eraikinean.** — Geh die Treppe hinauf und betritt das Gebäude.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Geh den Hang hinunter und biege dann rechts ab.
@@ -155,7 +160,7 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 
 > — *Barkatu, **non dago** udaletxea?* — Entschuldigung, wo ist das Rathaus?
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Geh geradeaus bis zur Ampel. Biege dort rechts ab und überquere den Platz. Das Rathaus ist neben der Kirche.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Geh geradeaus bis zur Ampel. Biege dort rechts ab und überquere den Platz. Das Rathaus ist neben der Kirche.
 >
 > — *Eta gertu **dago**?* — Und ist es in der Nähe?
 >

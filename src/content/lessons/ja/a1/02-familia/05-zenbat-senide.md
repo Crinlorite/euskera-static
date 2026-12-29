@@ -20,6 +20,8 @@ exercises:
   answers:
   - ditut
   - dauzkat
+  - dut
+  - daukat
   explanation: 「Ditut」=「私は（複数のものを）持っている」——「ukan」（持つ）のNOR-NORK形。
 - id: ex-zs-mc1
   type: multiple-choice
@@ -93,7 +95,7 @@ exercises:
 ## 自己紹介でよく使うフレーズ
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — 私は大家族です。兄弟が二人と姉妹が一人います。
-- *Senide bakarra naiz.* — 私は一人っ子です。
+- *Seme bakarra / alaba bakarra naiz.* — 私は一人っ子です。
 - *Zure familia handia da?* — 大家族ですか？
 
 ## 年齢

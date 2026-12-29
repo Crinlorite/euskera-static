@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak（本はテーブルの上にあります）。
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen"、"hor"、"han"は、それぞれ何を意味しますか：'

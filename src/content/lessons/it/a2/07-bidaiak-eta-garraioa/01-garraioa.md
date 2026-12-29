@@ -41,6 +41,7 @@ exercises:
   prompt: Dov'è la stazione dei treni? = non dago tren-___?
   answers:
   - geltokia
+  - estazioa
   explanation: '*Geltokia* = stazione/fermata (da *gelditu*, fermarsi). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards

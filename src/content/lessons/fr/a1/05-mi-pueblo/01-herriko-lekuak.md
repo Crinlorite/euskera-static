@@ -57,6 +57,7 @@ exercises:
   - banketxera
   - Bankura
   - bankura
+  - Diru-etxera
   explanation: « Banketxe » (banque) + suffixe -ra de direction = banketxera, « à la banque ».
 - id: ex-hl-fc
   type: flashcards

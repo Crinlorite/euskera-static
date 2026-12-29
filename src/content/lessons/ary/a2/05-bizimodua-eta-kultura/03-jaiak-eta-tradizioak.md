@@ -97,7 +97,7 @@ exercises:
 | عادة | *ohitura* |
 | شعالة | *sua* |
 | الشهب الاصطناعية | *su artifizialak* |
-| سهرة شعبية | *berbena* |
+| سهرة شعبية | *dantzaldia* |
 | موكب ديني | *prozesioa* |
 | مسابقة | *lehiaketa* |
 | الرايات الصغار | *banderatxoak* |
@@ -125,7 +125,7 @@ exercises:
 |---|---|
 | قبل | *lehen* |
 | دابا | *orain* |
-| زمان | *garai batean* / *aspaldian* |
+| زمان | *garai batean* / *antzina* |
 | اليوم / فهاد الوقت | *gaur egun* |
 | قبل... دابا... | *Lehen... orain...* |
 | هادي شي سنين | *Duela urte batzuk* |

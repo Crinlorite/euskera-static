@@ -42,6 +42,7 @@ exercises:
   prompt: Anueit estiemos en o cine = Bart zinean egon ___ .
   answers:
   - ginen
+  - gara
   explanation: '*Egon ginen* = estiemos.'
 - id: ex-a2-ir1-fc
   type: flashcards

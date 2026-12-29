@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (ou *zabaldu*) = abrir uma conta. Ambos os verbos servem.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: Quero enviar este pacote para a Alemanha = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = enviar. Nos correios: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

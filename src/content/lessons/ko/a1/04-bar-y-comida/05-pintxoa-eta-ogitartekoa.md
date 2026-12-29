@@ -42,7 +42,7 @@ exercises:
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "\"나를 위해, 치즈 한 접시\" = Niretzat ___ ___."
-  answers: ["gazta errazioa", "gazta errazio bat"]
+  answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
   explanation: "*errazioa* = 라시온(한 접시); *bat*과 함께 쓰이면 `-a`가 탈락합니다. \"gazta errazioa\"(그 치즈 접시) 형태도 유효합니다."
 - id: ex-pin-fc
   type: flashcards

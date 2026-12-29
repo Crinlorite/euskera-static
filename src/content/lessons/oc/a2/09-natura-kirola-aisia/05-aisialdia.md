@@ -35,11 +35,15 @@ exercises:
   prompt: È comprat dues entrades entath concèrt = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = era entrada (tanben "era entrada" fisica d''un lòc). Kontzertu**rako** = entath concèrt (destinatiu).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "A quina ora comence era foncion? = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (començar) en present abituau: hasten da. *Emanaldia* = era foncion/era session."
 - id: ex-a2-na5-fc
   type: flashcards

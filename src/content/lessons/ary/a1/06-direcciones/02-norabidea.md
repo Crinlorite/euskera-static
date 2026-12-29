@@ -58,6 +58,11 @@ exercises:
   - Jarraitu
   - jarraitu
   - jo
+  - Segitu
+  - Jarrai
+  - Egin
+  - Zoaz
+  - Joan
   explanation: '"Segi aurrera" ولا "jarraitu aurrera" — بجوج صحاح بمعنى "سير نيشان".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -145,7 +150,7 @@ exercises:
 ## جمل نموذجية
 
 - **Jo ezkerrera bidegurutzean.** — دور على ليسر فالكروازما.
-- **Segi aurrera semaforora arte.** — سير نيشان حتى للضو الأحمر.
+- **Segi aurrera semafororaino.** — سير نيشان حتى للضو الأحمر.
 - **Zeharkatu zebra-bidea.** — قطع ممر الراجلين.
 - **Igo eskailerak eta sartu eraikinean.** — طلع الدروج ودخل للعمارة.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — هبط العقبة، ومن بعد دور على ليمن.
@@ -155,7 +160,7 @@ exercises:
 
 > — *Barkatu, **non dago** udaletxea?* — سمح ليا، فين كاينة البلدية؟
 >
-> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — سير نيشان حتى للضو الأحمر. تما دور على ليمن وقطع الساحة. البلدية حدا الكنيسة.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — سير نيشان حتى للضو الأحمر. تما دور على ليمن وقطع الساحة. البلدية حدا الكنيسة.
 >
 > — *Eta gertu **dago**?* — وواش قريبة؟
 >

@@ -28,7 +28,7 @@ exercises:
   - Egun on
   - Arratsalde on
   - Gabon
-  - Agur
+  - Bihar arte
   answer: 2
   explanation: „Gabon” używa się w nocy, a także jako „dobranoc” na pożegnanie.
 - id: ex-01-kaixo-mc3

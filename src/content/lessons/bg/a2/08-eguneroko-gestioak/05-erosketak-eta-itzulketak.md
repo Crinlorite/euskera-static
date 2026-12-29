@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Мога ли да пробвам този панталон? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = пробвам. С ahalera: probatu **ditzaket** или, с корена, **proba ditzaket** (множествено число: \"praka\" е в множествено число, както българското „панталони“)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Малко ми е; искам да го сменя = txikia geratzen zait; ___ nahi dut.
+  prompt: Малко ми е; искам да го сменя = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = сменям. *Geratzen zait* = стои ми (NOR-NORI: дрехата НА МЕН).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ exercises:
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — чист NOR-NORI: дрехата (NOR) ми стои НА МЕН (NORI). В множествено число: *geratzen zaizkit* (стоят ми).
 

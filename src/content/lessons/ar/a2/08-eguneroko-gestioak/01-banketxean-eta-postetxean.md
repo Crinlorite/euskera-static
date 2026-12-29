@@ -36,12 +36,15 @@ exercises:
   answers:
   - ireki
   - zabaldu
+  - sortu
   explanation: '*Kontua ireki* (أو *zabaldu*) = فتح حساب. كلا الفعلين صالح.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
   prompt: أريد إرسال هذا الطرد إلى ألمانيا = pakete hau Alemaniara ___ nahi dut.
   answers:
   - bidali
+  - igorri
+  - helarazi
   explanation: '*Bidali* = إرسال. في مكتب البريد: paketea bidali، gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards

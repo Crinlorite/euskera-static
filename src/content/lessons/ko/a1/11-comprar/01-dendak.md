@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "정육점 = ___ (관사를 포함한 단수형 전체 단어)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "*haragi*(고기) + *-tegi*(장소. 일부 단어에서는 *n*이나 *l* 뒤에 *-degi*) + *-a*(관사)에서 유래했습니다."
 - id: ex-dendak-fc
   type: flashcards

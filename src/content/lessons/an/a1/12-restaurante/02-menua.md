@@ -43,6 +43,7 @@ exercises:
   prompt: 'Demandas "ensalada y peix". O cambrero confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — peix. *Bigarrenerako* — "pa o segundo (plato)".'
 - id: ex-menu-fc
   type: flashcards

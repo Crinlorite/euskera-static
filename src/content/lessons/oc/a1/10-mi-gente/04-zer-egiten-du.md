@@ -43,6 +43,8 @@ exercises:
   prompt: A 40 ans = Berrogei urte ___.
   answers:
   - ditu
+  - dauzka
+  - du
   explanation: '"Ditu" = a (3au persona, objècte plurau — es ans se compden en plurau).'
 - id: ex-10-04-fc
   type: flashcards
@@ -140,7 +142,7 @@ Combinar era profession damb eth lòc ei çò que da consisténcia ara presentac
 
 ## Ua rotina simpla
 
-Entà descríuer çò que hè quauquarrés abitualment, repassa eth patron **`-tzen` + du** que ja vedes tàs prètzhèts domestics:
+Entà descríuer çò que hè quauquarrés abitualment, repassa eth patron **`-ten` / `-tzen` + du** que ja vedes tàs prètzhèts domestics:
 
 - *Goizean **lana hasten du** zortzietan.* — Comence eth trabalh as ueit.
 - *Eguerdian **etxean bazkaltzen du**.* — Ath meddia minge en casa.

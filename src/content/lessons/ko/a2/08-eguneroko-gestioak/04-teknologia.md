@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (또는 *jaitsi*, ''내리다'') = 다운로드하다. 둘 다 사용됩니다.'
 - id: ex-a2-ge4-fc
   type: flashcards

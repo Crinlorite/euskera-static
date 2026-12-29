@@ -56,6 +56,7 @@ exercises:
   prompt: Mahaiaren ___ daude liburuak (书在桌子上面)。
   answers:
   - gainean
+  - gainaldean
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: “Hemen”、“hor”、“han”分别表示：

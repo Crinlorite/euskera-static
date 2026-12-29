@@ -195,7 +195,7 @@ Typowe zwroty:
 |---|---|
 | Stopień wyższy (bardziej X niż Y) | *Y baino X-**agoa*** |
 | Równość (tak X jak Y) | *Y bezain X* |
-| Równość ilości (tyle X co Y) | *Yk adina X* |
+| Równość ilości (tyle X co Y) | *Y adina X* |
 | Stopień najwyższy (najbardziej X) | *X-**ena*** |
 | Stopień najwyższy w grupie | *Z-ko / Z-etan + X-**ena*** |
 

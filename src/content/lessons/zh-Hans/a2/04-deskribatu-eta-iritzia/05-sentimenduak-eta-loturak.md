@@ -37,6 +37,7 @@ exercises:
   prompt: 我因考试而紧张 = Azterketagatik urduri ___ .
   answers:
   - nago
+  - nabil
   explanation: 短暂的状态使用 *egon*：*urduri nago* = 我很紧张。
 - id: ex-a2-de5-fc
   type: flashcards

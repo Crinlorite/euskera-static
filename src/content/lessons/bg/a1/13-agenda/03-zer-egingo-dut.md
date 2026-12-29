@@ -45,6 +45,7 @@ exercises:
   answers:
   - go
   - GO
+  - en
   explanation: '*Joan* + *-go* (защото завършва на -n) = *joango*. След носова съгласна частицата е *-go*.'
 - id: ex-fut-fc
   type: flashcards

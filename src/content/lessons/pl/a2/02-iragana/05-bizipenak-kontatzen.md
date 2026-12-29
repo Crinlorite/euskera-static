@@ -172,7 +172,7 @@ Zwróć uwagę na choreografię:
 
 Praktyczny przepis na poziomie A2:
 
-1. **Ramy czasowe**: zacznij od określenia czasu (*Duela X urte... / X-ean...*).
+1. **Ramy czasowe**: zacznij od określenia czasu (*Duela X urte... / X-(e)an...*).
 2. **Scena**: opisz w czasie niedokonanym, jak wszystko wyglądało (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Kluczowe fakty**: połącz punkty historii w czasie dokonanym (*burutua*) (*ezagutu nuen, joan ginen, hasi nintzen...*).
 4. **Spójniki**: wplataj *lehenengo, gero, ondoren, bitartean, azkenean*, aby nadać płynności.

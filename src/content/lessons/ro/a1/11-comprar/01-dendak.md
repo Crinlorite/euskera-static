@@ -49,7 +49,7 @@ exercises:
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "Măcelăria = ___ (cuvântul complet, la singular cu articol)."
-  answers: ["harategia", "Harategia"]
+  answers: ["harategia", "Harategia", harakindegia]
   explanation: "Din *haragi* (carne) + *-tegi* (loc; în unele cuvinte, după *n* sau *l*, este *-degi*) + *-a* (articol)."
 - id: ex-dendak-fc
   type: flashcards

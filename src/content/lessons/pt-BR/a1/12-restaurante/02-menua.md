@@ -43,6 +43,7 @@ exercises:
   prompt: 'Você pede "salada e peixe". O garçom confirma: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
+  - arrainkia
   explanation: '*Arraina* — peixe. *Bigarrenerako* — "para o segundo (prato)".'
 - id: ex-menu-fc
   type: flashcards

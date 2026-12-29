@@ -35,11 +35,15 @@ exercises:
   prompt: Vettem két jegyet a koncertre = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
+  - txartel
+  - sarrera-txartel
+  - sarrera txartel
+  - tiket
   explanation: '*Sarrera* = a belépőjegy (egy hely fizikai bejárata is). Kontzertu**rako** = a koncertre (célhatározó).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "Hány órakor kezdődik az előadás? = zer ordutan ___ da emanaldia?"
-  answers: ["hasten", "hasiko"]
+  answers: ["hasten", "hasiko", abiatzen, abiatuko]
   explanation: "*Hasi* (kezdődni) szokásos jelen időben: hasten da. *Emanaldia* = az előadás/vetítés."
 - id: ex-a2-na5-fc
   type: flashcards

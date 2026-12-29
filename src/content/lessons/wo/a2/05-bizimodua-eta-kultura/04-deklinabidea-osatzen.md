@@ -128,7 +128,7 @@ Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu b
 | Jëm tund | *mendi**rantz*** |
 | Jëm kër | *etxe**rantz*** |
 | Jëm bëj-saalum | *hego**rantz*** |
-| Jëm yow | *zu**ganantz*** (ak nit ñi, *-rantz* dafay topp ci *-gan-*, ni ci *zugana*) |
+| Jëm yow | *zu**ganantz*** (ak nit ñi, *-ntz* dafay topp ci *-gana*, ni ci *zugana*) |
 
 > *Etxe**rantz** abiatu nintzen.* — Jëm woon naa kër.
 >

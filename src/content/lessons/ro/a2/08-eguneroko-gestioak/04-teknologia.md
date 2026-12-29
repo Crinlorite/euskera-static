@@ -42,6 +42,7 @@ exercises:
   answers:
   - deskargatu
   - jaitsi
+  - jautsi
   explanation: '*Deskargatu* (sau *jaitsi*, "a coborî") = a descărca. Ambele se folosesc.'
 - id: ex-a2-ge4-fc
   type: flashcards

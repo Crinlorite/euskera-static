@@ -45,6 +45,11 @@ exercises:
   prompt: 예약하고 싶어요 = ___ eskatu nahi dut.
   answers:
   - hitzordua
+  - hitzordu bat
+  - txanda
+  - zita
+  - zita bat
+  - ordua
   explanation: '*Hitzordua eskatu* = 예약하다. *txanda eskatu*(차례를 요청하다)라고도 들을 수 있습니다.'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

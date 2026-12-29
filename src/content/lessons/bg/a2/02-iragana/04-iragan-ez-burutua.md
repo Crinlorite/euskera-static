@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Като малък играех футбол = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten"]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
   explanation: "За навик в миналото: глагол на *-tzen* + спомагателен глагол в минало. *Jokatu* = играя (спорт): *futbolean jokatzen nuen*. Става и *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
@@ -104,12 +104,12 @@ exercises:
 
 | Местоимение | Минало несвършено | Български |
 |---|---|---|
-| ni | *…tzen* **nintzen** | ходех |
-| zu | *…tzen* **zinen** | ходеше |
-| hura | *…tzen* **zen** | ходеше |
-| gu | *…tzen* **ginen** | ходехме |
-| zuek | *…tzen* **zineten** | ходехте |
-| haiek | *…tzen* **ziren** | ходеха |
+| ni | *joaten* **nintzen** | ходех |
+| zu | *joaten* **zinen** | ходеше |
+| hura | *joaten* **zen** | ходеше |
+| gu | *joaten* **ginen** | ходехме |
+| zuek | *joaten* **zineten** | ходехте |
+| haiek | *joaten* **ziren** | ходеха |
 
 > *Garai hartan Donostian **bizi nintzen**.* — По онова време живеех в Доностия.
 >
@@ -119,12 +119,12 @@ exercises:
 
 | Местоимение | Минало несвършено | Български |
 |---|---|---|
-| nik | *…tzen* **nuen** | аз го правех |
-| zuk | *…tzen* **zenuen** | ти го правеше |
-| hark | *…tzen* **zuen** | той/тя го правеше |
-| guk | *…tzen* **genuen** | правехме го |
-| zuek | *…tzen* **zenuten** | правехте го |
-| haiek | *…tzen* **zuten** | правеха го |
+| nik | *egiten* **nuen** | аз го правех |
+| zuk | *egiten* **zenuen** | ти го правеше |
+| hark | *egiten* **zuen** | той/тя го правеше |
+| guk | *egiten* **genuen** | правехме го |
+| zuek | *egiten* **zenuten** | правехте го |
+| haiek | *egiten* **zuten** | правеха го |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Бащата приготвяше специална вечеря всяка неделя.
 

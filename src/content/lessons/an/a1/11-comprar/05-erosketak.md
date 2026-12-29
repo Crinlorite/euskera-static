@@ -37,7 +37,7 @@ exercises:
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Cuánto ye tot?\" = Zenbat da ___?"
-  answers: ["dena", "denera", guztia, guztira]
+  answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* significa \"tot\"."
 - id: ex-eros-fb2
   type: fill-in-blank
@@ -93,9 +93,9 @@ Antes de salir, miramos a nevera (*hozkailua*) y l'armario (*armairua*). Lo que 
 | **Esnekiak** (lactios) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (atros) | ogia, arrautzak, olioa, ozpina, gatza |
 
-## Preguntar si bi ha bella cosa (con `-rik`)
+## Preguntar si bi ha bella cosa (con `-(r)ik`)
 
-Pa preguntar si una botiga tiene un producto, fa servir o **partitivo `-rik`**:
+Pa preguntar si una botiga tiene un producto, fa servir o **partitivo `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — En tienes pan?
 - *Sagar**rik** ba al duzue?* — En teniz manzanas?
@@ -106,7 +106,7 @@ Y pa decir que NO bi ha:
 - *Ez dago ogi**rik**.* — No bi ha pan.
 - *Ez daukat sagar**rik**.* — No tiengo manzanas.
 
-> O partitivo `-rik` se fa servir con cosas indefinidas en preguntas y en negacions; en afirmar se torna a l'articlo (*Esnea behar dugu* — "mos cal leit"). A forma d'o producto va sin articlo (*ogi**rik***, no *ogiarik*).
+> O partitivo `-(r)ik` se fa servir con cosas indefinidas en preguntas y en negacions; en afirmar se torna a l'articlo (*Esnea behar dugu* — "mos cal leit"). A forma d'o producto va sin articlo (*ogi**rik***, no *ogiarik*).
 
 ## Repartir a compra entre botigas
 

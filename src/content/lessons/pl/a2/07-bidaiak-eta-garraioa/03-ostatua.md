@@ -33,13 +33,15 @@ exercises:
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Zrobiłem/am rezerwację na dwie noce = bi gautarako ___ egin dut."
-  answers: ["erreserba"]
+  answers: ["erreserba", erreserba bat]
   explanation: "*Erreserba egin* = zrobić rezerwację. *Bi gautarako* = na dwie noce (przypadek przeznaczeniowy / destynatyw: przy *bi* słowo *gau* stoi w formie nieokreślonej, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: O której godzinie trzeba opuścić pokój? = zer ordutan utzi behar da ___?
   answers:
   - gela
+  - logela
+  - ganbera
   explanation: '*Gela* = pokój. *Utzi behar da* = trzeba opuścić (go) — czyli po prostu check-out.'
 - id: ex-a2-bi3-fc
   type: flashcards

@@ -43,13 +43,15 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Can I try on these pants? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba"]
+  answers: ["probatu", "proba", saiatu, saia]
   explanation: "*Probatu* = to try on. With *ahalera* (the potential mood): probatu **ditzaket** or, with the root, **proba ditzaket** (plural: the garment \"praka\" is plural, just like \"trousers\" in English)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: It's too small for me; I want to exchange it = txikia geratzen zait; ___ nahi dut.
+  prompt: It's too small for me; I want to exchange it = txiki geratzen zait; ___ nahi dut.
   answers:
   - aldatu
+  - trukatu
+  - kanbiatu
   explanation: '*Aldatu* = to exchange. *Geratzen zait* = it fits me (NOR-NORI: the garment TO ME).'
 - id: ex-a2-ge5-fc
   type: flashcards
@@ -106,7 +108,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 >
 > *(bost minutu geroago)* *— Zer, **ondo geratzen zaizkizu**?*
 >
-> *— Ez… **txikiegiak dira**. **42an baduzue**?*
+> *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
 *Geratzen zait / zaizkizu* — Pure NOR-NORI: the garment (NOR) fits ME (NORI). In the plural: *geratzen zaizkit* (they fit me).
 
