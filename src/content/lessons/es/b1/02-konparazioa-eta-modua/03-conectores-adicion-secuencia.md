@@ -17,7 +17,7 @@ exercises:
     explanation: '*Gainera* añade información ("además, encima"). *Hala ere* es contraste; *beraz* es consecuencia; *lehenik* es secuencia inicial.'
   - id: ex-b1-kn-03-mc2
     type: multiple-choice
-    prompt: 'Ordena una argumentación con conectores correctos:'
+    prompt: '¿Qué serie marca, por este orden, inicio, continuación, adición y cierre?'
     options:
       - "Beraz... gainera... hala ere... amaitzeko"
       - "Lehenik... ondoren... gainera... azkenik"
@@ -38,7 +38,7 @@ exercises:
   - id: ex-b1-kn-03-fb1
     type: fill-in-blank
     prompt: 'Para empezar... → ___, garrantzitsua da hau aipatzea.'
-    answers: [Lehenik, Hasteko, Lehen-lehenik, Lehenik eta behin, lehenengo, lehenbizi]
+    answers: [Lehenik, Hasteko, Lehen-lehenik, Lehenik eta behin, lehenengo, lehenbizi, Lehendabizi, Aurrena, Lehenengo eta behin]
     explanation: '*Lehenik* o *Hasteko* abren una enumeración o argumentación. Ambos válidos en B1; también valen las formas reforzadas *lehen-lehenik* y *lehenik eta behin*.'
   - id: ex-b1-kn-03-fc
     type: flashcards
@@ -72,7 +72,7 @@ Sirven para sumar información a lo ya dicho.
 | **halaber** | escrito/formal | *Aurrekontua handitu da; **halaber**, langile berriak hartu dira.* |
 | **are gehiago** | enfático | *Ez du etorri nahi; **are gehiago**, ez du deituko ere.* |
 | **bestalde** | neutro | ***Bestalde**, kontuan hartu behar dugu prezioa.* |
-| **ez ezik..., ere** | neutro | *Garazik euskara **ez ezik**, frantsesa **ere** badaki.* |
+| **... ez ezik, ... ere** | neutro | *Garazik euskara **ez ezik**, frantsesa **ere** badaki.* |
 
 ### El patrón "ez ezik..., ere"
 

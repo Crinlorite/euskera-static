@@ -38,12 +38,12 @@ exercises:
   - id: ex-b1-ir-05-fb1
     type: fill-in-blank
     prompt: '"Si fuera tú" → Zu ___ (si fuera, condicional irreal).'
-    answers: [banintz]
+    answers: [banintz, baldin banintz]
     explanation: '*Banintz* = "si yo fuera". Forma típica de hipótesis: *zu banintz...* (si yo fuera tú...).'
   - id: ex-b1-ir-05-fb2
     type: fill-in-blank
     prompt: '"Si yo supiera" → ___'
-    answers: [baneki, jakingo banu]
+    answers: [baneki, jakingo banu, nik baneki, baldin baneki, jakinen banu]
     explanation: '*Baneki* = "si yo supiera", forma sintética hipotética de *jakin* (*euskaraz baneki!*). También vale la perifrástica *jakingo banu*.'
   - id: ex-b1-ir-05-fc
     type: flashcards
@@ -117,7 +117,7 @@ La condicional irreal expresa **hipótesis improbables o imposibles** ("si tuvie
 
 Para el "si hubiera... habría...":
 
-> Subordinada: partizipioa + **izan** + ba- + auxiliar
+> Subordinada: partizipioa (+ **izan**) + ba- + auxiliar: *etorri (izan) balitz*, *jakin (izan) banu*
 > Principal: -**ko** + auxiliar pasado (*izango nintzen, erosiko nuen*)
 
 ### Ejemplos
@@ -174,6 +174,6 @@ En B1 lo más útil: dominar *baneki / baleki* (saber).
 
 ## Frase de B1 alto
 
-> *Auzoan zerbitzu gehiago **balira**, jende gehiago **bizi izango litzateke** hemen, eta gazteak ez **lirateke** hirira **joango**. Hala ere, dirurik **ez badago**, oso zaila izango da hori lortzea. Nire ustez, **politiko gehiagok** auzo txikien aldeko apustua egingo **balute**, dena oso desberdina izango **litzateke**.*
+> *Auzoan zerbitzu gehiago **balira**, jende gehiago **bizi izango litzateke** hemen, eta gazteak ez **lirateke** hirira **joango**. Hala ere, dirurik **ez badago**, oso zaila izango da hori lortzea. Nire ustez, **politikari gehiagok** auzo txikien aldeko apustua egingo **balute**, dena oso desberdina izango **litzateke**.*
 
 Aquí mezclas real (*ez badago*) e irreal (*balira / lirateke / balute / litzateke*) — exactamente lo que un tribunal busca.

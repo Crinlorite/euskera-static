@@ -30,7 +30,7 @@ exercises:
     prompt: '"Asko ikasten baduzu, gainditu egingo duzu". El verbo "ikasten" indica…'
     options:
       - "Aspecto puntual"
-      - "Aspecto habitual / continuo"
+      - "Acción sin terminar, planteada como condición"
       - "Pasado"
       - "Futuro"
     answer: 1
@@ -38,12 +38,12 @@ exercises:
   - id: ex-b1-ir-04-fb1
     type: fill-in-blank
     prompt: '"Si vienes mañana, te lo contaré" → Bihar etortzen ___, kontatuko dizut.'
-    answers: [bazara]
+    answers: [bazara, baldin bazara]
     explanation: '*Etortzen zara* (vienes) → *etortzen bazara* (si vienes): *ba-* se suelda al auxiliar, en una sola palabra.'
   - id: ex-b1-ir-04-fb2
     type: fill-in-blank
     prompt: '"Si tengo dinero, lo compraré" → Dirua ___, erosiko dut.'
-    answers: [badut, badaukat]
+    answers: [badut, badaukat, baldin badut, baldin badaukat, izanez gero, edukiz gero]
     explanation: '*Ba-* + *dut* (tengo) = *badut* (si tengo). Sin guion intermedio. También vale *badaukat*.'
   - id: ex-b1-ir-04-fc
     type: flashcards
@@ -53,7 +53,7 @@ exercises:
       - { eu: badago, es: si está }
       - { eu: badut, es: si tengo }
       - { eu: badaki, es: si sabe }
-      - { eu: -ko duzu / -ko zara, es: harás / serás (futuro) }
+      - { eu: egingo duzu / izango zara, es: harás / serás (futuro) }
       - { eu: iritsi ezean, es: de no llegar / si no llega }
       - { eu: bestela, es: de lo contrario }
       - { eu: agian, es: quizá }

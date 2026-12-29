@@ -42,7 +42,7 @@ exercises:
   - id: ex-b1-ul-02-fb1
     type: fill-in-blank
     prompt: '"El tono del hablante" → Hizlariaren ___.'
-    answers: [tonua, doinua]
+    answers: [tonua, doinua, ahots-tonua, ahots tonua, intonazioa]
     explanation: '*Tonua* o *doinua* (tono / entonación) son piezas léxicas habituales en preguntas de actitud.'
   - id: ex-b1-ul-02-fc
     type: flashcards
@@ -144,7 +144,7 @@ El euskera marca mucho la **opinión** con verbos y construcciones específicas.
 
 ### 1. Distractores literales
 
-El audio dice: *"Lehen Donostian bizi nintzen, baina orain Bilbon nago."*. La pregunta: *"¿Dónde vive ahora?"*. Opciones: a) Donostia, b) Bilbo, c) Iruñea. La trampa es elegir Donostia porque "es lo primero que has oído". La respuesta es Bilbo (orain → ahora).
+El audio dice: *"Lehen Donostian bizi nintzen, baina orain Bilbon bizi naiz."* La pregunta: *"¿Dónde vive ahora?"*. Opciones: a) Donostia, b) Bilbo, c) Iruñea. La trampa es elegir Donostia porque "es lo primero que has oído". La respuesta es Bilbo (orain → ahora).
 
 ### 2. Negaciones encubiertas
 

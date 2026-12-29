@@ -38,7 +38,7 @@ exercises:
   - id: ex-b1-kn-04-fb1
     type: fill-in-blank
     prompt: 'Sin duda → ___ ___'
-    answers: [Ezbairik gabe, Zalantzarik gabe, Dudarik gabe, Zalantza gabe, Duda gabe]
+    answers: [Ezbairik gabe, Zalantzarik gabe, Dudarik gabe, Zalantza gabe, Duda gabe, Zalantza barik, Duda barik]
     explanation: '*Ezbairik gabe*, *zalantzarik gabe* o *dudarik gabe* (literalmente "sin duda"). Las tres son habituales en B1.'
   - id: ex-b1-kn-04-fc
     type: flashcards
@@ -146,7 +146,7 @@ Hacen tu opinión menos categórica, lo que en B1 escrito y oral se valora mucho
 
 ## Patrón completo de opinión argumentada
 
-> ***Nire ustez**, gaur egungo arazo handienetako bat etxebizitzaren prezioa da. **Dirudienez**, urtero gora egiten du, eta **zoritxarrez** gazteok gero eta zailago dugu emantzipatzea. **Egia esan**, **inondik inora ez dut uste** soluzio errazik dagoenik, baina **kontuan hartu behar dugu** ezer egin gabe egoerak okerrera egingo duela. **Nire aldetik**, alokairu sozial gehiago eraikitzea proposatuko nuke.*
+> ***Nire ustez**, gaur egungo arazo handienetako bat etxebizitzaren prezioa da. **Dirudienez**, urtero gora egiten du, eta **zoritxarrez** gazteok gero eta zailago dugu emantzipatzea. **Egia esan**, **inondik inora ez dut uste** soluzio errazik dagoenik, baina **kontuan hartu behar dugu** ezer egin gabe egoerak okerrera egingo duela. **Nire aldetik**, alokairu sozialeko etxebizitza gehiago eraikitzea proposatuko nuke.*
 
 Cuenta los marcadores: en cuatro frases hay siete. Esa es la densidad de un B1 alto.
 

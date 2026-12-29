@@ -96,7 +96,7 @@ Pega -(e)la al verbo auxiliar (o sintético): *da* + -**la** → *dela*; *dut* +
 
 ## Cuándo usar -(e)nik
 
-Cuando la oración principal es **negativa**, el euskera estándar prefiere **-(e)nik**:
+Cuando se niega un verbo de opinión (*ez dut uste*, *ez dirudi*), lo habitual es **-(e)nik**. Con *ez da egia* se usa **-(e)la**:
 
 - *Ez dut uste **etorriko denik**.* — No creo **que venga**.
 - *Ez da egia **denik** frogatu.* — No se ha demostrado que sea verdad.

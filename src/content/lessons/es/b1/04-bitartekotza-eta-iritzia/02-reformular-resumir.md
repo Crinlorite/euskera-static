@@ -38,7 +38,7 @@ exercises:
   - id: ex-b1-bi-02-fb1
     type: fill-in-blank
     prompt: 'Completa la fórmula sinonímica: "Hau da, ___ ___ ___ esanda…" (con otras palabras).'
-    answers: [beste hitz batzuekin, beste hitz batzuetan]
+    answers: [beste hitz batzuekin, beste hitz batzuetan, beste hitz batzuez, beste berba batzuekin, beste era batera, beste modu batera]
     explanation: '*Beste hitz batzuekin esanda* es una fórmula muy frecuente en mediación escrita. También vale *beste hitz batzuetan esanda*.'
   - id: ex-b1-bi-02-fc
     type: flashcards
@@ -81,7 +81,7 @@ En mediación tienes que combinar ambas: extraes lo esencial y lo dices con tus 
 - **bestela esanda** — de otro modo
 
 > *Auzoan auto gehiegi daude, **hau da**, kutsadura mailak gora egin du.*
-> *Garai aldaketak nabarmenak dira, **alegia**, klimak ez du lehengo egonkortasuna mantentzen.*
+> *Klima lehen baino ezegonkorragoa da; **alegia**, klimak ez du lehengo egonkortasuna mantentzen.*
 
 ### "Significa"
 
@@ -117,7 +117,7 @@ Para resumir un texto, sigue estos pasos:
 > *Joan den astean Lekeitio hiriko alkateak hitzaldi bat eman zuen erabili eta botatzeko plastikozko ontzien erabilera murrizteari buruz. Bere ustez, oso garrantzitsua da kontsumitzaileak kontzientziatzea, baina udalek ere zerbait egin behar dute. Ekitaldian, hainbat neurri proposatu zituen: poltsa biodegradagarrien banaketa, kanpaina informatiboak ikastetxeetan eta tasak handitzea hondakinik gehien sortzen dutenei. Aldi berean, aitortu zuen ez dela aldaketa erraza eta auzo guztiek ez dutela diru bera. Hala ere, jendearen erantzuna positiboa izan zen.*
 
 > **Resumen mediado** (3 frases):
-> *Lekeitioko alkateak proposamen bat aurkeztu du plastikoaren erabilera murrizteko. Hainbat neurri planteatu ditu: poltsa biodegradagarriak, ikastetxeetako kanpainak eta zerga handiagoak hondakin gehien sortzen dutenentzat. Hala ere, onartu du ez dela aldaketa erraza, baina entzuleen jarrera ona izan da.*
+> *Lekeitioko alkateak neurri batzuk proposatu ditu erabili eta botatzeko plastiko gutxiago erabiltzeko. Hainbat neurri planteatu ditu: poltsa biodegradagarriak, ikastetxeetako kanpainak eta tasa handiagoak hondakin gehien sortzen dutenentzat. Hala ere, onartu du ez dela aldaketa erraza, baina entzuleen jarrera ona izan da.*
 
 > **Reformulación clave**:
 > - *erabili eta botatzeko plastikozko ontzien erabilera murriztea* → *plastikoaren erabilera murriztea*
@@ -160,7 +160,7 @@ Para resumir un texto, sigue estos pasos:
 
 ## Plantilla de resumen B1
 
-> *Testu honetan, autoreak [GAIA] aipatzen du. **Lehenengo**, [IDEIA 1] aurkezten du. **Ondoren**, [IDEIA 2] azaltzen du, eta [ADIBIDEA edo zehaztapena]. **Hala ere**, aitortzen du [MUGAK edo zailtasunak]. **Azkenik**, ondorioztatzen du [ONDORIOA].*
+> *Testu honetan, autoreak [GAIA] aipatzen du. **Lehenengo**, [IDEIA 1] aurkezten du. **Ondoren**, [IDEIA 2] azaltzen du, eta [ADIBIDEA edo zehaztapena]. **Hala ere**, [MUGAK edo zailtasunak] aitortzen ditu. **Azkenik**, ondorioztatzen du [ONDORIOA]-(e)la.*
 
 Esta plantilla es segura: rellénala con cualquier texto y tendrás un resumen B1 estructurado.
 

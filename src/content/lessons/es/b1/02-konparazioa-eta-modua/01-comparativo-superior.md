@@ -18,7 +18,7 @@ exercises:
       - "Garazi es menos alta que Lander"
       - "Garazi y Lander son altos"
     answer: 1
-    explanation: '*X **baino** Y-**ago*** = X más Y que (lit. "que X, más Y"). El término comparado va antes de *baino*, el adjetivo lleva -**ago**.'
+    explanation: '*X **baino** Y-**ago*** = más Y que X (lit. "que X, más Y"). El término comparado va antes de *baino*, el adjetivo lleva -**ago**.'
   - id: ex-b1-kn-01-mc2
     type: multiple-choice
     prompt: 'Forma el comparativo: "más caro" → ___'
@@ -149,7 +149,7 @@ A veces el contexto deja claro con qué se compara, y omites el complemento *bai
 1. **Orden**: el término de comparación va **delante** de *baino*, no detrás.
    > Correcto: *Bilbo **Gasteiz baino** handiagoa da.*
    > Incorrecto: *Bilbo handiagoa da **baino Gasteiz**.*
-2. **Artículo -a**: si el adjetivo en positivo lleva -a, el comparativo también la lleva: *altua → altuagoa* (no *altuago*).
+2. **Artículo -a**: el comparativo suele llevarla también: *altua → altuagoa*. Con *izan*, *altuago da* es igual de correcto.
 3. **Hobea / hobeto**: *hobea* es adjetivo (mejor); *hobeto* es adverbio (mejor, referido al modo: *hobeto nago*).
 
 ## Ejemplo extendido

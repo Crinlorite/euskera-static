@@ -31,7 +31,7 @@ exercises:
     options:
       - "Son lo mismo"
       - "El primero es habitual, el segundo puntual"
-      - "El primero es puntual (lo traje), el segundo habitual (lo traía)"
+      - "El primero es un hecho completo (lo traje), el segundo no (lo traía)"
       - "El primero es transitivo, el segundo intransitivo"
     answer: 2
     explanation: 'Partizipioa + auxiliar = puntual; -tzen/-ten + auxiliar = habitual. *Ekarri nuen* (lo traje, una vez) vs *ekartzen nuen* (lo traía, habitualmente).'
@@ -43,7 +43,7 @@ exercises:
   - id: ex-b1-ir-02-fb2
     type: fill-in-blank
     prompt: 'Forma habitual de "comer (jan) todos los días" en pasado: "Egunero ___ genuen."'
-    answers: [jaten]
+    answers: [jaten, jan ohi, jaten ohi]
     explanation: '*Jaten genuen* (lo comíamos cada día). Aspecto habitual: -ten + auxiliar pasado.'
   - id: ex-b1-ir-02-fc
     type: flashcards
@@ -97,7 +97,7 @@ Cuando lo que comes / compras / ves es **plural** (varios libros, las cosas, etc
 
 Los verbos NOR-NORK exigen el sujeto en **ergativo** (-k):
 
-- *Anbotok auto bat erosi zuen.* — Anboto compró un coche. (anboto + -k)
+- *Anbotok auto bat erosi zuen.* — Anboto compró un coche. (Anboto + -k)
 - *Olatzek liburua irakurri zuen.* — Olatz leyó el libro.
 - *Nik / Zuk / Hark / Guk / Zuek / Haiek* — todos llevan -k en sujeto.
 
@@ -182,5 +182,5 @@ Esa coreografía aspectual es lo que un examinador busca en B1.
 ## Errores frecuentes
 
 1. **Olvidar la -k del sujeto**: *Anbotok* erosi zuen, no *Anboto* erosi zuen.
-2. **Confundir burutua y ez-burutua**: si la acción se repetía, **siempre** -tzen/-ten + auxiliar.
+2. **Confundir burutua y ez-burutua**: para una costumbre, -tzen/-ten + auxiliar (o *ohi*). Pero si dices cuántas veces y ya está cerrado, participio: *atzo hiru aldiz deitu nion*.
 3. **Olvidar el plural -it-**: *gauzak ekarri **nituen*** (las traje), no *ekarri nuen*.

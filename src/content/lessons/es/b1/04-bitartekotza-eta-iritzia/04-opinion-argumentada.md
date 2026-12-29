@@ -47,7 +47,7 @@ exercises:
   - id: ex-b1-bi-04-fb2
     type: fill-in-blank
     prompt: 'Completa: "Por un lado..., por otro..." → Alde batetik..., ___...'
-    answers: [bestetik, bestalde, beste alde batetik]
+    answers: [bestetik, bestalde, beste alde batetik, beste aldetik, bertzalde, bertzetik]
     explanation: '*Alde batetik..., bestetik...* es estructura clásica de argumentación equilibrada. También vale *bestalde*.'
   - id: ex-b1-bi-04-fc
     type: flashcards
@@ -174,7 +174,7 @@ A veces hay que refutar sin chocar. Ahí es donde brillan los matizadores:
 
 ## Ejemplo completo: opinión sobre el transporte público
 
-> *Gaur egun, gero eta gehiago hitz egiten da garraio publikoaren erabilerari buruz hiri eta herrietan. Nire ustez, ezinbestekoa da maiztasun handiagoa eta prezio merkeagoak izatea, ingurumena zaintzeko eta gizartea berdintsuagoa egiteko.*
+> *Gaur egun, gero eta gehiago hitz egiten da garraio publikoaren erabilerari buruz hiri eta herrietan. Nire ustez, ezinbestekoa da maiztasun handiagoa eta prezio merkeagoak izatea, ingurumena zaintzeko eta gizartean berdintasuna sustatzeko.*
 >
 > *Lehenik eta behin, autoek kutsadura asko sortzen dute. Adibide gisa, asteburu batean Bilbora doazen autoen kopuruak agerian uzten du arazoaren larritasuna. Bigarrenik, jende guztiak ez dauka autorik, eta horrek desberdintasunak sortzen ditu.*
 >

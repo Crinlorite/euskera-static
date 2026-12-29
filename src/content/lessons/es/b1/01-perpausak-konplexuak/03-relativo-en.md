@@ -21,7 +21,7 @@ exercises:
     explanation: '*Atzo ezagutu nuen* funciona como modificador relativo de *mutila*: "el chico que conocí ayer". Estructura típica del euskera: el relativo va **delante** del nombre.'
   - id: ex-b1-pk-03-mc2
     type: multiple-choice
-    prompt: '¿Dónde se coloca la oración de relativo en euskera?'
+    prompt: '¿Dónde se coloca normalmente la oración de relativo en euskera?'
     options:
       - "Después del nombre, como en castellano"
       - "Antes del nombre"
@@ -47,7 +47,7 @@ exercises:
   - id: ex-b1-pk-03-fb2
     type: fill-in-blank
     prompt: 'Completa: "La película que vimos era buena" → ___ pelikula ona zen.'
-    answers: [Ikusi genuen]
+    answers: [Ikusi genuen, Guk ikusi genuen]
     explanation: '*Ikusi genuen* (vimos) + nombre → "que vimos". Sujeto plural "nosotros" lleva ergativo, pero en pasado NOR-NORK con objeto singular: *genuen*.'
   - id: ex-b1-pk-03-fc
     type: flashcards

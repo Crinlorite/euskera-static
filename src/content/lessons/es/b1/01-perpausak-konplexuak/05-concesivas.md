@@ -21,7 +21,7 @@ exercises:
     explanation: '*Nahiz eta* + verbo = "aunque". Es una de las construcciones concesivas más frecuentes en B1.'
   - id: ex-b1-pk-05-mc2
     type: multiple-choice
-    prompt: '¿Cuál de estas frases NO es concesiva?'
+    prompt: '¿Cuál de estas frases expresa una consecuencia y no un contraste?'
     options:
       - "Berandu iritsi arren, sartzen utzi zioten"
       - "Nahiz eta nekatuta egon, jarraitu zuen"

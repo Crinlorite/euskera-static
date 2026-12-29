@@ -42,11 +42,11 @@ exercises:
   - id: ex-b1-pk-02-fb1
     type: fill-in-blank
     prompt: 'Estoy estudiando para aprobar el examen → Azterketa gaindi___ ari naiz ikasten.'
-    answers: [tzeko]
+    answers: [tzeko, tzearren, tzeagatik]
     explanation: '*Gainditu* (aprobar) + -**tzeko** = *gainditzeko* (para aprobar). El sustantivo verbal es *gainditze* → *gainditzeko*.'
   - id: ex-b1-pk-02-fb2
     type: fill-in-blank
-    prompt: 'Completa: "No quiero salir porque hace frío" → Ez dut atera nahi hotz egiten ___ (porque hace).'
+    prompt: 'Completa: "No quiero salir porque hace frío" (con *-(e)lako*) → Ez dut atera nahi hotz egiten ___.'
     answers: [duelako]
     explanation: '*Hotz egiten duelako* (porque hace frío). También es válido *hotz dagoelako*.'
   - id: ex-b1-pk-02-fc
@@ -84,7 +84,7 @@ Responde a *zergatik?* ("¿por qué?"). Se pega al verbo igual que -**enean**, p
 
 ## Finalidad con -tzeko
 
-> radical del verbo (-tu, -tzen) + -**tzeko**
+> forma en *-t(z)en*, cambiando la *-n* por **-ko**: *ikasten → ikasteko*, *gainditzen → gainditzeko*
 
 Responde a *zertarako?* ("¿para qué?"). El verbo subordinado va en forma nominal (sustantivo verbal), no conjugado.
 
@@ -107,7 +107,7 @@ Para verbos en -**tu**: cae -**tu** y se añade -**tzeko**: *bukatu → bukatzek
 
 ## Finalidad con movimiento: -tzera
 
-Cuando la finalidad va asociada a un verbo de movimiento (*joan*, *etorri*, *atera*, *itzuli*…), se usa -**tzera** en lugar de -tzeko:
+Cuando la finalidad va asociada a un verbo de movimiento (*joan*, *etorri*, *atera*, *itzuli*…), lo habitual para decir a qué vas es -**t(z)era** (también cabe *-t(z)eko* si quieres insistir en el para qué):
 
 - *Bilbora **noa lan egitera**.* — Voy a Bilbao **a trabajar**.
 - *Anboto **etorri zen ni ikustera**.* — Anboto vino **a verme**.

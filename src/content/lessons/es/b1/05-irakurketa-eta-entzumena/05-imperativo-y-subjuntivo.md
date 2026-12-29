@@ -34,7 +34,7 @@ exercises:
   - id: ex-b1-ul-05-fb1
     type: fill-in-blank
     prompt: '¡Di la verdad! (tú) → ___ egia!'
-    answers: [Esan, Esan ezazu, Esazu]
+    answers: [Esan, Esan ezazu, Esazu, Esan egizu]
     explanation: 'El imperativo más común usa el participio: *esan* (di). Forma cuidada: *esan ezazu*. También existe la forma sintética *esazu*.'
   - id: ex-b1-ul-05-fc
     type: flashcards
@@ -115,7 +115,7 @@ Cuando quieres dar más cuerpo al mandato (registro escrito, instrucciones, form
 
 Otra forma muy típica de pedir sin imperativo directo:
 
-> -**tzeko** (infinitivo + ko)
+> -**t(z)eko** (forma en *-t(z)en*, cambiando *-n* por *-ko*: *irekitzeko*, *egiteko*)
 
 - *Liburua ireki**tzeko** eskatu dit.* — Me ha pedido que abra el libro.
 - *Hori egi**teko** esan dizu?* — ¿Te ha dicho que hagas eso?
@@ -126,7 +126,7 @@ El subjuntivo (*subjuntiboa*) en euskera es bastante limitado y aparece sobre to
 
 1. Frases de **deseo** o petición indirecta.
 2. Tras verbos como *eskatu, agindu, nahi izan*.
-3. En oraciones de **finalidad** ("para que"), sobre todo si cambia el sujeto: *Liburu bat ekarri dut oporretan irakur **dezazun*** (he traído un libro para que lo leas en vacaciones). Con el mismo sujeto se usa *-t(z)eko*, sin subjuntivo; *nahiz eta* (aunque) tampoco lo lleva.
+3. En oraciones de **finalidad** ("para que"), sobre todo si cambia el sujeto: *Liburu bat ekarri dut oporretan irakur **dezazun*** (he traído un libro para que lo leas en vacaciones). Con el mismo sujeto lo normal es *-t(z)eko*, sin subjuntivo; *nahiz eta* (aunque) tampoco lo lleva.
 
 ### Conjugación del subjuntivo NOR
 

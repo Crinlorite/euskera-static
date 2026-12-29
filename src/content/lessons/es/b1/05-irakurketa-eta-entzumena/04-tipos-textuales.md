@@ -42,7 +42,7 @@ exercises:
   - id: ex-b1-ul-04-fb1
     type: fill-in-blank
     prompt: 'Encabezamiento típico de carta formal: "Jaun/Andre ___," (estimado señor / estimada señora)'
-    answers: [agurgarria, Agurgarria]
+    answers: [agurgarria, Agurgarria, agurgarri hori]
     explanation: '*Jaun agurgarria* / *Andre agurgarria* = Estimado señor / Estimada señora. En euskera el adjetivo va detrás del nombre; con apellido, *Etxeberria jaun agurgarria*. Es la apertura estándar de cartas formales.'
   - id: ex-b1-ul-04-fc
     type: flashcards
@@ -127,7 +127,7 @@ Mezcla noticia y artículo. Más extenso, con varias voces, datos y observacione
 
 ### Marcas frecuentes
 
-- *X-(e)k esan zigun "...".* — X nos dijo "...".
+- *X-(e)k esan zigun: "..."* — X nos dijo "...".
 - *Han geunden, eta…* — estábamos allí, y…
 - *Atentzio handia eman zigun…* — nos llamó mucho la atención…
 
@@ -178,7 +178,7 @@ Para administración, empresa, autoridad.
 Funciona como una carta, pero más breve. Estructura:
 
 1. **Gaia / asuntoa**: claro y específico.
-2. **Agurra**: *Kaixo X*, *Jaun/andre agurgarria*…
+2. **Agurra**: *Kaixo, X*, *Jaun/andre agurgarria*…
 3. **Cuerpo**: 1-2 párrafos máximo.
 4. **Cierre**: *Eskerrik asko, agur, adeitasunez*.
 
@@ -186,7 +186,7 @@ Funciona como una carta, pero más breve. Estructura:
 
 - *Mezu hau idazten dizut … galdetzeko.*
 - *Aurreko mezuan aipatu zenuen bezala, …*
-- *Erantzungo didazu mesedez, ahalik eta lasterren?*
+- *Erantzungo didazu, mesedez, ahalik eta lasterren?*
 - *Edozein zalantza baduzu, jakinarazi.*
 - *Mila esker aurrez. Adeitasunez,*
 
@@ -197,7 +197,7 @@ Texto breve, directo, con datos clave. Suele aparecer en las pruebas de mediaci�
 ### Lenguaje típico
 
 - **Noiz?** Maiatzaren 12an, larunbatean, 18:00etan.
-- **Non?** Udal Plazan.
+- **Non?** Udal plazan.
 - **Zer?** Euskal Dantza Tradizionalen Erakusketa.
 - **Sarrera doan / 5 € / izen-emateak…**
 

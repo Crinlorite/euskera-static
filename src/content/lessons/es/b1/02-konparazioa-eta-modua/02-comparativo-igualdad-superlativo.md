@@ -43,7 +43,7 @@ exercises:
   - id: ex-b1-kn-02-fb2
     type: fill-in-blank
     prompt: '"Demasiado caro" → ___'
-    answers: [garestiegi, garestiegia]
+    answers: [garestiegi, garestiegia, karioegi, karioegia, karuegi, sobera garestia, lar garestia]
     explanation: '*Garesti* + -**egi** = *garestiegi* (demasiado caro). Con artículo: *garestiegia*.'
   - id: ex-b1-kn-02-fc
     type: flashcards
@@ -111,13 +111,13 @@ Para decir "el más X **de Y**", el grupo de referencia se pone en genitivo o co
 
 ### Superlativos frecuentes
 
-Solo **gehiena** (de *asko*) cambia de raíz. Los demás son regulares; *okerrena* viene de *oker*.
+**Gehiena** (de *asko*) y **hoberena** (de *on*; también se dice **onena**) cambian de raíz. *Okerrena* viene de *oker*.
 
 | Positivo | Superlativo |
 |---|---|
 | ona (bueno) | **onena** (el mejor) |
 | txarra (malo) | **txarrena** / **okerrena** (el peor) |
-| asko (mucho) | **gehiena** / **gehiengoa** (la mayoría) |
+| asko (mucho) | **gehien** / **gehiena** (lo que más, la mayor parte) |
 | gutxi (poco) | **gutxiena** (el menos) |
 
 ## Exceso: -egi

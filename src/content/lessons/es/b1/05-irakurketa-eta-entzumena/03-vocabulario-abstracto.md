@@ -163,8 +163,8 @@ Crea adjetivos.
 | idatzi | idaz**le** (escritor) |
 | ikusi | ikus**le** (espectador) |
 | egin | egi**le** (autor) |
-| sortu | sortzai**le** (creador) |
-| ikertu | ikertzai**le** (investigador) |
+| sortu | sor**tzaile** (creador) |
+| ikertu | iker**tzaile** (investigador) |
 
 ### -**dun** : "que tiene"
 

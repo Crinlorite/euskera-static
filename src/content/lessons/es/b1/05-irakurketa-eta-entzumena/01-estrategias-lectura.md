@@ -42,7 +42,7 @@ exercises:
   - id: ex-b1-ul-01-fb1
     type: fill-in-blank
     prompt: '"La idea principal del texto" → Testuaren ideia ___.'
-    answers: [nagusia]
+    answers: [nagusia, behinena]
     explanation: '*Testuaren ideia nagusia* (la idea principal del texto). El adjetivo *nagusia* (principal) es esencial en la prueba.'
   - id: ex-b1-ul-01-fc
     type: flashcards

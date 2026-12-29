@@ -80,8 +80,8 @@ Cuando pasas de estilo directo a indirecto, **cambian** estos cuatro elementos:
 - *Aitak agindu zigun **lasai egongo zela**.* — Mi padre nos prometió que estaría tranquilo.
 - *Garazik aitortu zuen **gaizki egin zuela** lana.* — Garazi reconoció que había hecho mal el trabajo.
 
-> Recuerda: si la principal es **negativa**, prefieres -**(e)nik** en lugar de -**(e)la**.
-> *Ez zuen onartu erratu zenik.* — No reconoció haberse equivocado.
+> Recuerda: tras una principal **negada** se usa a menudo -**(e)nik**, sobre todo con *ez dut uste*. Con *ez da egia*, -**(e)la**.
+> *Ez zuen onartu erratu zuenik.* — No reconoció haberse equivocado.
 
 ## Reportar preguntas
 

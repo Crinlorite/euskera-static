@@ -34,12 +34,12 @@ exercises:
   - id: ex-b1-bi-05-fb1
     type: fill-in-blank
     prompt: '"Aquí no se permite fumar" → Hemen ezin da ___ (fumar).'
-    answers: [erre]
+    answers: [erre, pipatu, tabakorik erre]
     explanation: '*Ezin da erre* = "no se puede fumar". *Erre* es el infinitivo/participio de fumar.'
   - id: ex-b1-bi-05-fb2
     type: fill-in-blank
     prompt: '"La puerta está abierta" → Atea ___ dago.'
-    answers: [irekita, irekirik, irekia, zabalik, zabalduta, zabaldurik]
+    answers: [irekita, irekirik, irekia, zabalik, zabalduta, zabaldurik, zabaldua]
     explanation: '*Irekita dago* = "está abierta". Resultativo con -ta. También valen *irekirik*, *irekia* y *zabalik*.'
   - id: ex-b1-bi-05-fc
     type: flashcards
@@ -180,5 +180,5 @@ Las tres construcciones aparecen ahí: pasiva (*eraikia izan zen*), impersonal (
 ## Errores frecuentes
 
 1. **Confundir -ta dago con -tzen da**: el primero es estado, el segundo acción habitual.
-2. **Usar pasiva inglesa-style**: *eraiki izan da* en lugar de *eraikia izan da*. Necesita la -**a**.
+2. **Confundir dos construcciones**: *eraikia izan da* = "ha sido construido"; *eraiki izan da* = "se ha construido" alguna vez o habitualmente. Para la pasiva hace falta la -**a**.
 3. **No concordar el plural**: si lo que se cierra son varias puertas, *ateak itxita daude* (no *ateak itxita dago*).

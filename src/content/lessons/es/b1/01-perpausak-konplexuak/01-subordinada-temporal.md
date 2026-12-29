@@ -69,7 +69,7 @@ Es la forma más usada de "cuando" con un verbo conjugado. Se pega al verbo auxi
 | *iritsi nintzen* (llegué) | *iritsi **nintzenean*** (cuando llegué) |
 | *jaten ari ginen* (estábamos comiendo) | *jaten ari **ginenean*** (cuando estábamos comiendo) |
 
-> **Patrón:** verbo auxiliar + -**en** + -**ean** → -**enean**.
+> **Patrón:** forma en **-(e)n** + **-ean**: *da → den → denean*, *dut → dudan → dudanean*, *nintzen → nintzenean*.
 
 - *Trena hartzen dudanean, beti liburu bat irakurtzen dut.*
 - *Lander iritsi zenean, denok jaiki ginen.*

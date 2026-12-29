@@ -42,7 +42,7 @@ exercises:
   - id: ex-b1-bi-01-fb1
     type: fill-in-blank
     prompt: 'Completa la fórmula: "Laburbilduz, ___ ahal dugu hori..." (podemos decir).'
-    answers: [esan]
+    answers: [esan, erran, esaten, erraten]
     explanation: '*Laburbilduz, esan ahal dugu...* (En resumen, podemos decir...). *Esan ahal* = "poder decir".'
   - id: ex-b1-bi-01-fc
     type: flashcards

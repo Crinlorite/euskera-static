@@ -97,7 +97,7 @@ Con NOR plural (la cosa en plural), añade -**zki-**:
 
 ## El sujeto es la cosa, no la persona
 
-En NOR-NORI **el sujeto gramatical (NOR) es la cosa**, no la persona. La persona es el dativo (NORI).
+En NOR-NORI **el sujeto gramatical (NOR) es lo que gusta, se olvida o se cae**: casi siempre una cosa, a veces una persona (*Ane gustatzen zait*). A quien le pasa va en dativo (NORI).
 
 - *Liburu**ak** gustatu **zitzaizkidan**.* — Me gustaron los libros.
    - NOR: *liburuak* (en plural) → la forma lleva la marca de plural -**zki**-.
