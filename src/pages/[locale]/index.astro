@@ -20,6 +20,12 @@ const { locale } = Astro.params as { locale: LocaleCode };
 const levels = (await getCollection('levels'))
   .filter((l) => l.id.startsWith(`${locale}/`))
   .sort((a, b) => a.data.order - b.data.order);
+// «Empezar» entra en la primera lección: quien llega nuevo no tiene que elegir nivel,
+// unidad y lección antes de ver un ejercicio. Con progreso guardado, va a la lista del A1.
+const primera = (await getCollection('lessons'))
+  .filter((l) => l.id.startsWith(`${locale}/a1/`) && l.data.level === 'a1')
+  .sort((a, b) => a.id.localeCompare(b.id))[0];
+const primeraHref = primera ? `/${locale}/a1/${primera.data.unit}/${primera.data.code}/` : `/${locale}/a1/`;
 const descripcion = t(locale, 'site.description');
 ---
 <RootLayout locale={locale} title={t(locale, 'site.tagline')} bodyClass="home" description={descripcion}>
@@ -38,7 +44,7 @@ const descripcion = t(locale, 'site.description');
       </h1>
       <p class="hero-sub">{t(locale, 'home.hero.sub')}</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href={`/${locale}/a1/`}>{t(locale, 'home.cta.start')}</a>
+        <a class="btn btn-primary" href={primeraHref} data-empezar={`/${locale}/a1/`}>{t(locale, 'home.cta.start')}</a>
         <a class="btn btn-secondary" href={`/${locale}/sobre/`}>{t(locale, 'about.title')}</a>
       </div>
       {LANGUAGES[locale].sinRevisionNativa && (
@@ -87,6 +93,21 @@ const descripcion = t(locale, 'site.description');
 
   <MasApps locale={locale} />
 </RootLayout>
+
+<script>
+  import { STORAGE_KEY } from '../../stores/progress';
+
+  function prepara() {
+    const a = document.querySelector<HTMLAnchorElement>('a[data-empezar]');
+    if (!a?.dataset.empezar) return;
+    try {
+      const lecciones = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').lessons;
+      if (lecciones && Object.keys(lecciones).length > 0) a.href = a.dataset.empezar;
+    } catch { /* sin almacén o ilegible: como quien llega nuevo */ }
+  }
+  prepara();
+  document.addEventListener('astro:page-load', prepara);
+</script>
 
 <style>
   /* ---------- HERO ---------- */
