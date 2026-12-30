@@ -70,6 +70,11 @@ export function haptic(type: HapticType): void {
   }
 }
 
+/** Permiso de los recordatorios, tras acabar un repaso. iOS solo lo pregunta una vez; sin app, nada. */
+export function requestNotifications(): void {
+  bridge()?.requestNotifications?.();
+}
+
 /** Devuelve true si lo gestionó el puente nativo (para cortar el flujo web). */
 export function shareProgress(hash: string): boolean {
   const b = bridge();

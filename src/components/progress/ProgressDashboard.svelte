@@ -253,6 +253,7 @@
   // nada ni se descarta ninguna lección. Un código de una versión más nueva se
   // fusiona igual y solo se avisa.
   async function handleImport() {
+    if (banner !== t(locale, 'guest.banner')) banner = ''; // el ✓ de una importación anterior no vale para esta
     const result = await importHash(importValue);
     saveFailed = result.reason === 'storage';
     importError = !result.ok && !saveFailed;

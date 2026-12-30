@@ -10,7 +10,7 @@
     buildReinforcement, buildReviewQueue, countDue, nextDueDate, scopeFromSearch, REINFORCE_THRESHOLD,
     type ReviewExercise, type ReviewItem, type ReviewScope, type ReviewUnitData,
   } from '../../lib/review';
-  import { haptic } from '../../lib/platform';
+  import { haptic, requestNotifications } from '../../lib/platform';
   import { sitiosCorrecta } from '../../lib/opciones';
   import MultipleChoice from '../exercises/MultipleChoice.svelte';
   import FillInBlank from '../exercises/FillInBlank.svelte';
@@ -174,6 +174,8 @@
     } else {
       remaining = countDue(getProgress(), index, scope, todayKey());
       phase = 'done';
+      // Quien recupera el curso ya terminado no vuelve a completar ninguna lección por primera vez.
+      requestNotifications();
       return;
     }
     focusExercise();
