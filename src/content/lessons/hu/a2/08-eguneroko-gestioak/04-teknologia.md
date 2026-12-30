@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = mi a wifi jelszava? A XXI. század leggyakoribb kérdése.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Küldtem neked egy e-mailt = posta ___ bat bidali dizut.
+  prompt: Küldtem neked egy e-mailt = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = az e-mail (persze *emaila* formában is hallani fogod).'
+  explanation: '*Posta / mezu elektronikoa* = az e-mail (persze *emaila* formában is hallani fogod).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Le kell tölteni az alkalmazást = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ A papírtól a pixelig: a **mindennapi technológia** leckéje. Olyan szókincs,
 
 | Magyar | Baszk |
 |---|---|
-| A hálózat / az internet | *sarea / internet* |
+| A hálózat / az internet | *sarea / Internet* |
 | A wifi | *wifia* |
 | Az e-mail | *posta elektronikoa* |
 | A felhasználó | *erabiltzailea* |

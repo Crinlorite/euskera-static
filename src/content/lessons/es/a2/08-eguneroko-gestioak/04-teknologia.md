@@ -23,9 +23,9 @@ exercises:
     explanation: '*Zein da wifiaren pasahitza?* = ¿cuál es la contraseña del wifi? La pregunta más hecha del siglo XXI.'
   - id: ex-a2-ge4-fb1
     type: fill-in-blank
-    prompt: 'Te he enviado un correo electrónico = posta ___ bat bidali dizut.'
+    prompt: 'Te he enviado un correo electrónico = mezu ___ bat bidali dizut.'
     answers: [elektroniko]
-    explanation: '*Posta elektronikoa* = el correo electrónico (también oirás *emaila*, claro).'
+    explanation: '*Posta / mezu elektronikoa* = el correo electrónico (también oirás *emaila*, claro).'
   - id: ex-a2-ge4-fb2
     type: fill-in-blank
     prompt: 'Hay que descargar la aplicación = aplikazioa ___ behar da.'
@@ -78,7 +78,7 @@ Del papel al píxel: la lección de **tecnología cotidiana**. Vocabulario que u
 
 | Castellano | Euskera |
 |---|---|
-| La red / internet | *sarea / internet* |
+| La red / internet | *sarea / Internet* |
 | El wifi | *wifia* |
 | El correo electrónico | *posta elektronikoa* |
 | El usuario | *erabiltzailea* |

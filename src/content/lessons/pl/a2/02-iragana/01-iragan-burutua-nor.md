@@ -144,7 +144,7 @@ Aby zdanie brzmiało jak o przeszłości zamkniętej, w języku baskijskim używ
 | W zeszłym miesiącu | *Joan den hilean* |
 | W zeszłym roku | *Joan den urtean* / *Iaz* |
 | Dwa lata temu | *Duela bi urte* |
-| Dawno temu | *Aspaldian* / *Duela urte asko* |
+| Dawno temu | *Aspaldi* / *Duela urte asko* |
 | Wtedy | *Orduan* |
 | W 2010 roku | *2010ean* |
 

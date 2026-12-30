@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK, настоящее время — я ему даю, я тебе говорю
+title: NOR-NORI-NORK, настоящее время — я ему дал(а), я тебе сказал(а)
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ exercises:
 | **d-i-o** | «наст. время + [i] + ему + (он)» | он ему это |
 | **d-i-gu-te** | «наст. время + [i] + нам + они» | они нам это |
 
-> Маркеры NORI: **-da- (мне), -zu- (тебе), -o- (ему), -gu- (нам), -zue- (вам), -e- (им)**.
+> Маркеры NORI: **-t/-da- (мне), -zu- (тебе), -o- (ему), -gu- (нам), -zue- (вам), -e- (им)**.
 
 ## Согласование с ОБЪЕКТОМ (NOR)
 
@@ -148,7 +148,7 @@ exercises:
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Ландер дал Айнаре подарок.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Дедушка рассказал сыну историю.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Дедушка рассказал сыну историю.
 
 ## Типичные глаголы NOR-NORI-NORK
 
@@ -181,7 +181,7 @@ exercises:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

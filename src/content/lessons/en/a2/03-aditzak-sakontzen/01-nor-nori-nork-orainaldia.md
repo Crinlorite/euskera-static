@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK present — I give it to him/her, I tell it to you
+title: NOR-NORI-NORK present — I've given it to him/her, I've told you
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ Read the forms following this internal order:
 | **d-i-o** | "present + [i] + to him + (he)" | he ... it to him/her |
 | **d-i-gu-te** | "present + [i] + to us + they" | they ... it to us |
 
-> The NORI markers are **-da- (to me), -zu- (to you), -o- (to him), -gu- (to us), -zue- (to you all), -e- (to them)**.
+> The NORI markers are **-t/-da- (to me), -zu- (to you), -o- (to him), -gu- (to us), -zue- (to you all), -e- (to them)**.
 
 ## Agreement with the OBJECT (NOR)
 
@@ -148,7 +148,7 @@ The subject of NOR-NORI-NORK is ergative (just like in NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander has given a gift to Ainara.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — The grandfather has told a story to the son.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — The grandfather has told a story to the son.
 
 ## Typical NOR-NORI-NORK verbs
 
@@ -181,7 +181,7 @@ Compare the three types of "to give":
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

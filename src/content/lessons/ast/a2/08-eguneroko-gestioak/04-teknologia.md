@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = ¿cuál ye la contraseña del wifi? La pregunta más fecha del sieglu XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Unviéte un corréu electrónicu = posta ___ bat bidali dizut.
+  prompt: Unviéte un corréu electrónicu = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = el corréu electrónicu (tamién vas sentir *emaila*, claro).'
+  explanation: '*Posta / mezu elektronikoa* = el corréu electrónicu (tamién vas sentir *emaila*, claro).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Hai que descargar l'aplicación = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que 
 
 | Asturianu | Eusquera |
 |---|---|
-| La rede / internet | *sarea / internet* |
+| La rede / internet | *sarea / Internet* |
 | El wifi | *wifia* |
 | El corréu electrónicu | *posta elektronikoa* |
 | L'usuariu | *erabiltzailea* |

@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Escoyer destín
+    es: '¿A ónde vamos dir?'
   - eu: Txartelak erosiko ditugu
     es: Mercar billetes
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: ¡Nun escaecer el cargador!
   - eu: Aurrekontua zenbatekoa da?
-    es: Fixar el presupuestu
+    es: '¿De cuánto ye''l presupuestu?'
 ---
 
 Un viaxe disfrútase dos vegaes: al vivilu y **al planialu**. Esta lleición ye futuru aplicáu puru: el plan, la llista y la maleta — con too lo qu'aprendisti na unidá 06 trabayando de verdá.

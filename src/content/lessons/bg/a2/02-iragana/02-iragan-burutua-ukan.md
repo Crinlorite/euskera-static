@@ -185,7 +185,7 @@ exercises:
 
 ## Миниразказ
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Обърни внимание как се смесват форми NOR (*joan ziren, egon ziren*) и NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). Двата урока се съчетават в разказа.
 

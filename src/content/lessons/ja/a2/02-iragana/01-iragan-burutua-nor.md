@@ -144,7 +144,7 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 | 先月 | *Joan den hilean* |
 | 去年 | *Joan den urtean* / *Iaz* |
 | 2年前 | *Duela bi urte* |
-| ずっと前 | *Aspaldian* / *Duela urte asko* |
+| ずっと前 | *Aspaldi* / *Duela urte asko* |
 | その時 | *Orduan* |
 | 2010年に | *2010ean* |
 

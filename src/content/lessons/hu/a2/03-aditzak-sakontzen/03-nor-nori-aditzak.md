@@ -141,7 +141,7 @@ Egyes számú NOR esetén:
 |---|---|---|
 | Tetszik nekem a mozi | *Niri zinea **gustatzen zait*** | NORI + egyes NOR + zait |
 | Tetszenek nekem a filmek | *Niri filmak **gustatzen zaizkit*** | NORI + többes NOR + zaizkit |
-| Jónak tűnik neked | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Jónak tűnik neked | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Leesett neki egy könyv | *Hari liburu bat **erori zaio*** | NORI + egyes NOR + zaio |
 | Kimentek a fejemből a kulcsok (otthon felejtettem őket) | *Niri giltzak **ahaztu zaizkit*** | NORI + többes NOR + zaizkit |
 

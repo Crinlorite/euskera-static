@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK 现在时 — 我给他/它，我告诉你
+title: NOR-NORI-NORK 现在时 — 我给了他/它，我告诉了你
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ NOR 为单数 (“它”) 的表格。行 = 对谁 (NORI)，列 = 谁做 (NORK)�
 | **d-i-o** | “现在时 + [i] + 对他 + (他)” | 他/她给他/她/它 |
 | **d-i-gu-te** | “现在时 + [i] + 对我们 + 他们” | 他们/她们给我们/它 |
 
-> NORI 的标记是 **-da- (对我), -zu- (对你), -o- (对他), -gu- (对我们), -zue- (对你们), -e- (对他们)**。
+> NORI 的标记是 **-t/-da- (对我), -zu- (对你), -o- (对他), -gu- (对我们), -zue- (对你们), -e- (对他们)**。
 
 ## 与宾语 (NOR) 的一致性
 
@@ -148,7 +148,7 @@ NOR-NORI-NORK 的主语是作格 (与 NOR-NORK 中一样)：
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander 给了 Ainara 一件礼物。
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — 爷爷给儿子讲了一个故事。
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — 爷爷给儿子讲了一个故事。
 
 ## 典型的 NOR-NORI-NORK 动词
 
@@ -181,7 +181,7 @@ NOR-NORI-NORK 的主语是作格 (与 NOR-NORK 中一样)：
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

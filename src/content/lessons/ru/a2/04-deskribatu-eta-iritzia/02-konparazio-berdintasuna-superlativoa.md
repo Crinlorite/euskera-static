@@ -187,7 +187,7 @@ exercises:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Стол трёх королей) — самая высокая гора Страны Басков.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika — это крупнейшая акция в поддержку баскского языка.
-- *San Fermin festa famatuena da.* — Сан-Фермин — самый известный праздник.
+- *Sanferminak festa famatuenak dira.* — Сан-Фермин — самый известный праздник.
 
 ## Лайфхак для запоминания
 

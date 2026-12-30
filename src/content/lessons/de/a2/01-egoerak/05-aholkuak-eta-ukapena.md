@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'Nach *hobe litzateke* (es wäre besser) verwenden wir das nominalisierte Verb auf *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ Die einfachste Form und die, die du am häufigsten verwenden wirst:
 
 ## Betonter verneinter Imperativ: *ez ezazu*
 
-In formelleren Texten oder wenn du das Verbot betonen möchtest, erscheint die Form mit *ezazu*:
+In formelleren Texten oder wenn du das Verbot betonen möchtest, erscheint die Form mit *ezazu* (nur bei Verben mit Objekt wie *hartu*; bei *etorri* oder *geratu* sagt man *ez zaitez*):
 
 | Deutsch | Baskisch |
 |---|---|
@@ -172,7 +174,7 @@ Typische Sätze, die du in Bars, Parks oder Bussen sehen wirst:
 
 - *EZ ERRE* — Nicht rauchen
 - *EZ UKITU* — Nicht berühren
-- *ARRETA: ZAKURRA. EZ SARTU* — Achtung: Hund. Nicht eintreten.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Achtung: Hund. Nicht eintreten.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Nicht auf der Fahrbahnmitte gehen.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Bitte keinen Lärm machen.
 

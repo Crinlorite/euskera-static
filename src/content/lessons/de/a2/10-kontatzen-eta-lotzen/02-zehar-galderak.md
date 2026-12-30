@@ -45,6 +45,7 @@ exercises:
   prompt: Ich weiß nicht, wer er/sie ist = ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**. Das *da* wird zu *den*.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (oder dauka → dauka**n**). Beide Formen bedeuten „ob er/sie hat“.'
 - id: ex-a2-ko2-fc
   type: flashcards

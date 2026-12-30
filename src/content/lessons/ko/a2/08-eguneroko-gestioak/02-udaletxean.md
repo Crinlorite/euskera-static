@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = 신분증(DNI). 나머지는 이전 단원에서 배운 여행 가방에 넣을 것들이죠 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = 신분증(DNI). 나머지는 이전 단원에서 배운 여행 가방에 넣을 것들이죠 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: 예약하고 싶어요 = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = 예약하다. *txanda eskatu*(차례를 요청하다)라고도 들을 수 있습니다.'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

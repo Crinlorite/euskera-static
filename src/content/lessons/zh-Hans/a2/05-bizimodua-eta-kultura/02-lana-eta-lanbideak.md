@@ -36,6 +36,8 @@ exercises:
   prompt: 兼职工作 = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = 工时。*Lanaldi erdiko lana* = 兼职工作。'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 |---|---|
 | 你做什么工作？ | *Zertan egiten duzu lan?* |
 | 我在办公室工作 | *Bulego batean lan egiten dut* |
-| 我是自由职业者 | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| 我是自由职业者 | *Autonomoa naiz* |
 | 我失业了 | *Langabezian nago* |
 | 我在休病假 | *Bajan nago* |
 | 我签了无固定期限合同 | *Kontratu mugagabea daukat* |

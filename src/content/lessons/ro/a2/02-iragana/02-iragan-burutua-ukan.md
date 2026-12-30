@@ -185,7 +185,7 @@ Două verbe foarte frecvente păstrează forma **sintetică** la trecut, la fel 
 
 ## Mini-narațiune
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Observă cum se amestecă formele NOR (*joan ziren, egon ziren*) și NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). Cele două lecții se combină pentru a nara.
 

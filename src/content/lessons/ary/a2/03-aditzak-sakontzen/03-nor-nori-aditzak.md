@@ -141,7 +141,7 @@ exercises:
 |---|---|---|
 | كتعجبني السينما | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | كيعجبوني الأفلام | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| كيبان ليك مزيان | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| كيبان ليك مزيان | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | طاح ليه كتاب | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | تنساو ليا السوارت | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

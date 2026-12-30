@@ -138,9 +138,9 @@ Porównanie kulturowe opiera się na tych dwóch słowach:
 
 | Polski | Baskijski |
 |---|---|
-| Zarówno w X, jak i w Y | *Bai X-(e)an, bai Y-(e)an* |
-| Również w X | *X-(e)an ere bai* |
-| Ani w X, ani w Y | *Ez X-(e)an, ez Y-(e)an* |
+| Zarówno w X, jak i w Y | *Bai X (NON), bai Y (NON)* |
+| Również w X | *X (NON) ere bai* |
+| Ani w X, ani w Y | *Ez X (NON), ez Y (NON)* |
 | Nie tylko X, ale również Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Ognisko w Noc Świętojańską obchodzi się zarówno w Donostii, jak i w Bilbao.
@@ -174,9 +174,9 @@ Przydatna struktura:
 | Polski | Baskijski |
 |---|---|
 | Natomiast tutaj... | *Hemen, aldiz, ...* |
-| Tak jak w X | *X-(e)n bezala* |
+| Tak jak w X | *X (NON) bezala* |
 | W przeciwieństwie do X | *X ez bezala* |
-| Jest podobne do | *Antzekoa da* |
+| Jest podobne do | *X (NOREN) antzekoa da* |
 | Jest bardzo różne | *Oso ezberdina da* |
 
 > **Wskazówka kulturowa:** baskijskie święta to jeden z najczęstszych tematów na poziomie A2 na oficjalnych egzaminach i w prawdziwych rozmowach. Stwórz **opis swojego ulubionego święta** w pięciu zdaniach: kiedy, gdzie, co się robi, co ci się podoba i porównaj je z innym. To doskonałe ćwiczenie integrujące.

@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'A *hobe litzateke* (jobb lenne) után a *-tzea* végű főnevesített igét használjuk: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ A legegyszerűbb és leggyakrabban használt alak:
 
 ## Nyomatékos tagadó felszólítás: *ez ezazu*
 
-Hivatalosabb szövegekben, vagy ha nyomatékosítani akarod a tiltást, az *ezazu* alak jelenik meg:
+Hivatalosabb szövegekben, vagy ha nyomatékosítani akarod a tiltást, az *ezazu* alak jelenik meg (csak tárgyas igékkel, mint a *hartu*; az *etorri* vagy a *geratu* igével azt mondjuk: *ez zaitez*):
 
 | Magyar | Baszk |
 |---|---|
@@ -172,7 +174,7 @@ Tipikus mondatok, amelyeket bárokban, parkokban, buszokon látsz:
 
 - *EZ ERRE* — Tilos a dohányzás
 - *EZ UKITU* — Ne nyúlj hozzá
-- *ARRETA: ZAKURRA. EZ SARTU* — Vigyázat: kutya. Belépni tilos.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Vigyázat: kutya. Belépni tilos.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Ne gyalogoljon az úttest közepén.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Kérjük, ne zajongjanak.
 

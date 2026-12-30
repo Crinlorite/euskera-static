@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + vèrb en *-tzea*: (asko) gustatzen zait sukalda**tzea**. Era darrèra confon eth NOR-NORI (zait, non naiz).'
+  explanation: '*Gustatzen zait* + vèrb en *-tzea*: (asko) gustatzen zait kozina**tzea**. Era darrèra confon eth NOR-NORI (zait, non naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "M'agrade hèr fòtos = argazkiak ___ gustatzen zait."

@@ -35,6 +35,7 @@ exercises:
   prompt: Изпуснахме влака на връщане = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK в минало време, ние: **genuen**. Класическата случка от всяко уважаващо себе си пътуване.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

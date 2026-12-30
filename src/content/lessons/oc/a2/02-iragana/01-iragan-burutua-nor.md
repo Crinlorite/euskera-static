@@ -144,7 +144,7 @@ Entà que era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 | Eth mes passat | *Joan den hilean* |
 | Er an passat | *Joan den urtean* / *Iaz* |
 | Hè dos ans | *Duela bi urte* |
-| Hè fòrça temps | *Aspaldian* / *Duela urte asko* |
+| Hè fòrça temps | *Aspaldi* / *Duela urte asko* |
 | Alavetz | *Orduan* |
 | En 2010 | *2010ean* |
 

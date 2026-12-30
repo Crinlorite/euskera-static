@@ -36,6 +36,8 @@ exercises:
   prompt: Praca na pół etatu = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = wymiar czasu pracy. *Lanaldi erdiko lana* = praca na pół etatu.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Pamiętaj o tym przyrostku z A1 — jest produktywny w tworzeniu nazw zawodów:
 |---|---|
 | Czym się zajmujesz zawodowo? | *Zertan egiten duzu lan?* |
 | Pracuję w biurze | *Bulego batean lan egiten dut* |
-| Jestem samozatrudniony/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Jestem samozatrudniony/a | *Autonomoa naiz* |
 | Jestem bezrobotny/a | *Langabezian nago* |
 | Jestem na zwolnieniu lekarskim | *Bajan nago* |
 | Mam umowę na czas nieokreślony | *Kontratu mugagabea daukat* |

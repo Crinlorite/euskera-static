@@ -36,6 +36,8 @@ exercises:
   prompt: Je travaille à mi-temps = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = journée de travail. *Lanaldi erdiko lana* = travail à mi-temps.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Souviens-toi de ce suffixe du niveau A1 — productif pour les métiers :
 |---|---|
 | Dans quoi travailles-tu ? | *Zertan egiten duzu lan?* |
 | Je travaille dans un bureau | *Bulego batean lan egiten dut* |
-| Je suis indépendant/e | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Je suis indépendant/e | *Autonomoa naiz* |
 | Je suis au chômage | *Langabezian nago* |
 | Je suis en arrêt maladie | *Bajan nago* |
 | J'ai un contrat à durée indéterminée | *Kontratu mugagabea daukat* |

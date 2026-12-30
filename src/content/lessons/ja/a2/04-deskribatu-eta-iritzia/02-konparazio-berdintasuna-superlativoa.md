@@ -187,7 +187,7 @@ exercises:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — イル・エレーゲ・マハイア（三王のテーブル）はバスク地方で最も高い山です。
 - *Korrika euskararen aldeko ekintza **handiena** da.* — コリカはバスク語を支持する最大の活動です。
-- *San Fermin festa famatuena da.* — サン・フェルミンは最も有名なお祭りです。
+- *Sanferminak festa famatuenak dira.* — サン・フェルミンは最も有名なお祭りです。
 
 ## 覚えるためのヒント
 

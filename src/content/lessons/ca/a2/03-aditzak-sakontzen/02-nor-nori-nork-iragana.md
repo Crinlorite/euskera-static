@@ -169,12 +169,12 @@ Una narració d'A2 barreja els tres patrons:
 | *Erosi zuen* | NOR-NORK passat |
 | *Kontatu zidan* | NOR-NORI-NORK passat |
 
-> **Truc:** si la frase respon a "què va fer?" → NOR-NORK (*dut/nuen*). Si respon a "què li va fer a qui?" → NOR-NORI-NORK (*diot/nion*). Si respon a "què li va passar?" sense acusatiu → NOR (*naiz/nintzen*).
+> **Truc:** si la frase diu quina cosa va comprar, veure o fer algú → NOR-NORK (*dut/nuen*). Si a més diu a qui → NOR-NORI-NORK (*diot/nion*). Si només diu que algú va venir, se'n va anar o va caure → NOR (*naiz/nintzen*).
 
 ## Paranys freqüents
 
 1. **Distingeix *zion* (auxiliar "li ho", passat: *eman zion* = li va donar) de *zen* (era/estava, passat).** Sonen semblant; el context i la presència d'objecte + destinatari t'hi ajuden.
-2. **La negació va amb *ez* al davant**: *Ez nion ezer esan* (no li vaig dir res). Amb un objecte negat apareix *-rik*: *Ez nion liburu**rik** eman*.
+2. **La negació va amb *ez* al davant**: *Ez nion ezer esan* (no li vaig dir res). Per dir «cap» apareix *-rik*: *Ez nion liburu**rik** eman*.
 3. **Per parlar a un nivell A2** en tens prou amb **nion, zion, zidan, nizun**. Les altres caselles es reconeixen en llegir.
 
 > **Nota pedagògica:** la taula del NOR-NORI-NORK passat és densa, però el seu rendiment és enorme: t'obre la narració amb tres arguments, que és molt freqüent en qualsevol història. Si memoritzes un sol verb model (per exemple *eman*), les altres formes es calquen.

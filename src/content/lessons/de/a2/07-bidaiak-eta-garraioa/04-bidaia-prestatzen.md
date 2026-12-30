@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Reiseziel wählen
+    es: 'Wohin werden wir fahren?'
   - eu: Txartelak erosiko ditugu
     es: Fahrkarten kaufen
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Das Ladegerät nicht vergessen!
   - eu: Aurrekontua zenbatekoa da?
-    es: Das Budget festlegen
+    es: 'Wie hoch ist das Budget?'
 ---
 
 Eine Reise genießt man zweimal: wenn man sie erlebt und **wenn man sie plant**. Diese Lektion ist reines angewandtes Futur: der Plan, die Liste und der Koffer – mit allem, was du in Einheit 06 gelernt hast, in echter Anwendung.

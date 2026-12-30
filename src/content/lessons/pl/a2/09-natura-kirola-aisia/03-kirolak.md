@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Umiem pływać całkiem dobrze = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = pływać; z *jakin*: igeri dakit (umiem pływać); także *igerian dakit*. Tak jak *hitz egiten dakit* — umiejętności z JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards

@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 在 *hobe litzateke*（最好能）之后，我们使用动词名词化形式 *-tzea*：*ibiltzea*。
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ exercises:
 
 ## 强调否定命令式：*ez ezazu*
 
-在更正式的文本中，或者当你想强调禁令时，会出现带 *ezazu* 的形式：
+在更正式的文本中，或者当你想强调禁令时，会出现带 *ezazu* 的形式（只用于带宾语的动词，如 *hartu*；与 *etorri* 或 *geratu* 连用时说 *ez zaitez*）：
 
 | 中文 | 巴斯克语 |
 |---|---|
@@ -172,7 +174,7 @@ exercises:
 
 - *EZ ERRE* — 禁止吸烟
 - *EZ UKITU* — 请勿触摸
-- *ARRETA: ZAKURRA. EZ SARTU* — 注意：内有恶犬。请勿入内。
+- *KONTUZ: ZAKURRA. EZ SARTU* — 注意：内有恶犬。请勿入内。
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — 请勿在路中央行走。
 - *MESEDEZ, EZ EGIN ZARATARIK* — 请勿大声喧哗。
 

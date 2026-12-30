@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + czasownik z końcówką *-tzea*: (asko) gustatzen zait sukalda**tzea**. Ostatnia opcja myli koniugację NOR-NORI (*zait*, a nie *naiz*).'
+  explanation: '*Gustatzen zait* + czasownik z końcówką *-tzea*: (asko) gustatzen zait kozina**tzea**. Ostatnia opcja myli koniugację NOR-NORI (*zait*, a nie *naiz*).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Lubię robić zdjęcia = argazkiak ___ gustatzen zait."

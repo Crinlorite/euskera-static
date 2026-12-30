@@ -138,9 +138,9 @@ Der kulturelle Vergleich dreht sich um diese beiden Wörter:
 
 | Deutsch | Baskisch |
 |---|---|
-| Sowohl in X als auch in Y | *Bai X-(e)an, bai Y-(e)an* |
-| Auch in X | *X-(e)an ere bai* |
-| Weder in X noch in Y | *Ez X-(e)an, ez Y-(e)an* |
+| Sowohl in X als auch in Y | *Bai X (NON), bai Y (NON)* |
+| Auch in X | *X (NON) ere bai* |
+| Weder in X noch in Y | *Ez X (NON), ez Y (NON)* |
 | Nicht nur X, sondern auch Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Das Johannisfeuer wird sowohl in Donostia als auch in Bilbao gefeiert.
@@ -174,9 +174,9 @@ Nützliche Struktur:
 | Deutsch | Baskisch |
 |---|---|
 | Hier hingegen... | *Hemen, aldiz, ...* |
-| Genauso wie in X | *X-(e)n bezala* |
+| Genauso wie in X | *X (NON) bezala* |
 | Im Gegensatz zu X | *X ez bezala* |
-| Es ist ähnlich wie | *Antzekoa da* |
+| Es ist ähnlich wie | *X (NOREN) antzekoa da* |
 | Es ist ganz anders | *Oso ezberdina da* |
 
 > **Kultureller Hinweis:** Baskische Feste sind eines der häufigsten A2-Themen in offiziellen Prüfungen und echten Gesprächen. Verfasse eine **Beschreibung deines eigenen Lieblingsfestes** in fünf Sätzen: wann, wo, was man macht, was dir gefällt und vergleiche es mit einem anderen. Das ist eine perfekte integrative Übung.

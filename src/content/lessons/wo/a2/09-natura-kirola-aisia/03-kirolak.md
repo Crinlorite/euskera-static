@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Xam naa féey bu baax = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = féey; ak *jakin*: igeri dakit (xam naa féey); itam *igerian dakit*. Ni *hitz egiten dakit* — xam-xam ak JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards

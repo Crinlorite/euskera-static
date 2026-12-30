@@ -169,12 +169,12 @@ Egy A2-es elbeszélés a három mintát keveri:
 | *Erosi zuen* | NOR-NORK múlt |
 | *Kontatu zidan* | NOR-NORI-NORK múlt |
 
-> **Trükk:** ha a mondat arra felel, "mit csinált?" → NOR-NORK (*dut/nuen*). Ha arra, "mit csinált kinek?" → NOR-NORI-NORK (*diot/nion*). Ha arra, "mi történt vele?" tárgy nélkül → NOR (*naiz/nintzen*).
+> **Trükk:** ha a mondat azt mondja meg, mit vett, látott vagy csinált valaki → NOR-NORK (*dut/nuen*). Ha azt is, hogy kinek → NOR-NORI-NORK (*diot/nion*). Ha csak azt, hogy valaki jött, elment vagy elesett → NOR (*naiz/nintzen*).
 
 ## Gyakori csapdák
 
 1. **Különböztesd meg a *zion* (a "neki azt" segédige, múlt: *eman zion* = adta neki) és a *zen* (volt, múlt) alakot.** Hasonlóan hangzanak; a szövegkörnyezet és a tárgy + címzett jelenléte segít.
-2. **A tagadás *ez*-zel kezdődik**: *Ez nion ezer esan* (nem mondtam neki semmit). Tagadott tárggyal megjelenik a *-rik*: *Ez nion liburu**rik** eman*.
+2. **A tagadás *ez*-zel kezdődik**: *Ez nion ezer esan* (nem mondtam neki semmit). Ha azt mondjuk, „semmilyen, egy sem”, megjelenik a *-rik*: *Ez nion liburu**rik** eman*.
 3. **Az A2 szintű beszédhez** elég a **nion, zion, zidan, nizun**. A többi cellát olvasáskor ismered fel.
 
 > **Pedagógiai megjegyzés:** a NOR-NORI-NORK múlt idejű táblázat sűrű, de nagyon kifizetődő: megnyitja előtted a háromszereplős elbeszélést, amely minden történetben gyakori. Ha egyetlen mintaigét (például az *eman*-t) megjegyzel, a többi alak ugyanígy képezhető.

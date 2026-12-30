@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = ban la baatu-jàll bu wifi? Laaj bi ñu gën a def ci xarnu XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Yónnee naa la imeel = posta ___ bat bidali dizut.
+  prompt: Yónnee naa la imeel = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = imeel bi (dinga dégg itam *emaila*, wóor).'
+  explanation: '*Posta / mezu elektronikoa* = imeel bi (dinga dégg itam *emaila*, wóor).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: War nañu wàcce aplikasiyoŋ bi = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ Jóge kayit ba piksel: njàng bu **teknolosi bu bés**. Kos nga jëfandikoo tée
 
 | Wolof | Euskera |
 |---|---|
-| Resóo / internet | *sarea / internet* |
+| Resóo / internet | *sarea / Internet* |
 | Wifi bi | *wifia* |
 | Imeel bi | *posta elektronikoa* |
 | Jëfandikukat bi | *erabiltzailea* |

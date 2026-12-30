@@ -138,9 +138,9 @@ A kulturális összehasonlítás e két szón keresztül történik:
 
 | Magyar | Baszk |
 |---|---|
-| X-ben is, Y-ban is | *Bai X-(e)an, bai Y-(e)an* |
-| X-ben is | *X-(e)an ere bai* |
-| Se X-ben, se Y-ban | *Ez X-(e)an, ez Y-(e)an* |
+| X-ben is, Y-ban is | *Bai X (NON), bai Y (NON)* |
+| X-ben is | *X (NON) ere bai* |
+| Se X-ben, se Y-ban | *Ez X (NON), ez Y (NON)* |
 | Nemcsak X, hanem Y is | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — A szentiváni máglyát Donostiában is, Bilbaóban is megünneplik.
@@ -174,9 +174,9 @@ Hasznos szerkezet:
 | Magyar | Baszk |
 |---|---|
 | Itt viszont... | *Hemen, aldiz, ...* |
-| Akárcsak X-ben | *X-(e)n bezala* |
+| Akárcsak X-ben | *X (NON) bezala* |
 | X-szel ellentétben | *X ez bezala* |
-| Hasonló hozzá | *Antzekoa da* |
+| Hasonló hozzá | *X (NOREN) antzekoa da* |
 | Nagyon más | *Oso ezberdina da* |
 
 > **Kulturális megjegyzés:** a baszk ünnepek a hivatalos vizsgák és a valódi beszélgetések egyik leggyakoribb A2-es témája. Írd le **a kedvenc ünnepedet** öt mondatban: mikor, hol, mit csinálnak, mi tetszik benne, és hasonlítsd össze egy másikkal. Tökéletes összefoglaló gyakorlat.

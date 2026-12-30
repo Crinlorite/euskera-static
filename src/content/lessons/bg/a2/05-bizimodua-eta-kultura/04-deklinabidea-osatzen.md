@@ -38,11 +38,13 @@ exercises:
   prompt: Към планината = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* показва приблизителна посока ("към"). *Mendirantz* = към планината.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Заради приятеля = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "Падеж за причина NORENGATIK. В единствено число става и с *-ren-*, и без него: *lagunarengatik* = *lagunagatik* = заради приятеля. В множествено число *-engatik*: *lagunengatik* = заради приятелите."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "за (получател, NORENTZAT)" }
     - { eu: "-(r)aino", es: "до (NORAINO)" }
     - { eu: "-(r)antz", es: "към (NORANTZ)" }
-    - { eu: "-engatik", es: "заради (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "заради (NORENGATIK)" }
     - { eu: "-(e)ko", es: "от (място/време, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "за мен" }
     - { eu: "guretzat", es: "за нас" }
@@ -138,7 +140,7 @@ exercises:
 
 ## ZERGATIK / NORENGATIK — заради (причина)
 
-За да попиташ за причината: **zergatik?** (защо?). За да отговориш със съществително: **-engatik**.
+За да попиташ за причината: **zergatik?** (защо?). За да отговориш със съществително: **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*).
 
 | Съществително | Форма | Български |
 |---|---|---|
@@ -156,7 +158,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Защо го направи? — Заради теб.
 
-> **Бележка:** различавай *-engatik* (причина: "заради", "по вина на") от *-rentzat* (получател: "за"). На български също са различни думи: *zuregatik egin dut* = направил съм го **заради** теб; *zuretzat egin dut* = направил съм го **за** теб.
+> **Бележка:** различавай *-gatik* (причина: "заради", "по вина на") от *-rentzat* (получател: "за"). На български също са различни думи: *zuregatik egin dut* = направил съм го **заради** теб; *zuretzat egin dut* = направил съм го **за** теб.
 
 ## NONGO / NOIZKO — откъде / откога (като определение)
 
@@ -190,13 +192,13 @@ exercises:
 | NORENTZAT | -rentzat | за кого? | *Garazirentzat* |
 | NORAINO | -raino | докъде? | *Bilboraino* |
 | NORANTZ | -rantz | накъде? (посока) | *etxerantz* |
-| NORENGATIK | -engatik | заради кого/какво? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | заради кого/какво? | *euriagatik* |
 | NONGO | -ko | откъде (определение)? | *Donostiako* |
 | NOIZKO | -ko / -go | откога? | *gaurko, atzoko, oraingo* |
 
 ## Обобщителен минитекст
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Визуален преговор: розата на A2
 

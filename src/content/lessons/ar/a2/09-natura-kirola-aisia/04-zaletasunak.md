@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + فعل ينتهي بـ *-tzea*: (asko) gustatzen zait sukalda**tzea**. الجملة الأخيرة تخلط بين NOR-NORI (*zait*، وليس *naiz*).'
+  explanation: '*Gustatzen zait* + فعل ينتهي بـ *-tzea*: (asko) gustatzen zait kozina**tzea**. الجملة الأخيرة تخلط بين NOR-NORI (*zait*، وليس *naiz*).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "أحب التقاط الصور = argazkiak ___ gustatzen zait."

@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'After *hobe litzateke* (it would be better), we use the nominalized verb in *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ The simplest form and the one you'll use most:
 
 ## Emphatic negative imperative: *ez ezazu*
 
-In more formal texts or when you want to emphasize the prohibition, the form with *ezazu* appears:
+In more formal texts or when you want to emphasize the prohibition, the form with *ezazu* appears (only with verbs that take an object, like *hartu*; with *etorri* or *geratu* you say *ez zaitez*):
 
 | English | Basque |
 |---|---|
@@ -172,7 +174,7 @@ Typical phrases you'll see in bars, parks, and buses:
 
 - *EZ ERRE* — No smoking
 - *EZ UKITU* — Do not touch
-- *ARRETA: ZAKURRA. EZ SARTU* — Warning: dog. Do not enter.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Warning: dog. Do not enter.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Do not walk in the middle of the road.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Please, do not make noise.
 

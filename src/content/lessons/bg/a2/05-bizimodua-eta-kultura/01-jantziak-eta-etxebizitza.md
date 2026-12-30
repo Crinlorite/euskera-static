@@ -91,7 +91,7 @@ exercises:
 | | поло | *poloa* |
 | Панталони | панталон | *galtzak* / *prakak* |
 | | дънки | *bakeroak* |
-| | клин | *galtza estuak* |
+| | клин | *galtza elastikoak* |
 | Поли и рокли | пола | *gona* |
 | | рокля | *soineko* |
 | Горни дрехи | пуловер | *jertsea* |

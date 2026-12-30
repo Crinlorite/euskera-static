@@ -91,7 +91,7 @@ In A1 you learned the basic vocabulary for **clothing** and **home**. In A2 you'
 | | polo shirt | *poloa* |
 | Pants | pants | *galtzak* / *prakak* |
 | | jeans | *bakeroak* |
-| | leggings | *galtza estuak* |
+| | leggings | *galtza elastikoak* |
 | Skirts and dresses | skirt | *gona* |
 | | dress | *soineko* |
 | Outerwear | sweater | *jertsea* |

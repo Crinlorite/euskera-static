@@ -45,6 +45,7 @@ exercises:
   prompt: 「彼が誰だかわからない」= ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**。da が den になります。
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (または dauka → dauka**n**)。どちらの形も「（時間が）あるかどうか」という意味で使えます。'
 - id: ex-a2-ko2-fc
   type: flashcards

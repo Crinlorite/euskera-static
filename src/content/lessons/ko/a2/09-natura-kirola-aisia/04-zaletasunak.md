@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + 동사 어간 + *-tzea* 형태를 사용합니다: (asko) gustatzen zait sukalda**tzea**. 마지막 보기는 NOR-NORI 동사 형태를 혼동했습니다 (naiz가 아닌 zait).'
+  explanation: '*Gustatzen zait* + 동사 어간 + *-tzea* 형태를 사용합니다: (asko) gustatzen zait kozina**tzea**. 마지막 보기는 NOR-NORI 동사 형태를 혼동했습니다 (naiz가 아닌 zait).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "사진 찍는 것을 좋아해요 = argazkiak ___ gustatzen zait."

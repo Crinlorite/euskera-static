@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Избирам дестинация
+    es: 'Къде ще отидем?'
   - eu: Txartelak erosiko ditugu
     es: Купувам билети
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Да не забравя зарядното!
   - eu: Aurrekontua zenbatekoa da?
-    es: Определям бюджета
+    es: 'Колко е бюджетът?'
 ---
 
 Едно пътуване се изживява два пъти: когато го преживяваш и **когато го планираш**. Този урок е чисто приложено бъдеще време: планът, списъкът и куфарът — с всичко, което научи в раздел 06, впрегнато наистина в работа.

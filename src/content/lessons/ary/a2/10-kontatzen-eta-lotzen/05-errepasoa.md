@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'الماضي + -nean (ديال الوقت) + ohi (العادة): txikia nintzen**ean**, joan **ohi** nintzen. جوج قطع من الوحدة، مجموعين.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

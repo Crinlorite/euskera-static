@@ -109,11 +109,11 @@ Zaguera unidat d'o livel — la de **ligar cabos**. Prencipiamos con a preba rei
 
 ## As calendatas y as epocas
 
-> *1990**ean** jaio nintzen.* — Naixié en 1990. (anyo + *-ean* si o numero remata en consonant en leyer-lo, como 1990ean; *-an* si remata en vocal, como 1982an)
+> *1990**ean** jaio nintzen.* — Naixié en 1990. (anyo + *-ean* si o numero remata en consonant en leyer-lo, como 1990ean; *-an* si remata en vocal, como 1982an; nomás *-n* si ya remata en *-a*, como 2000n y 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — En a suya choventut vivió en Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — En ixa epoca no bi heba internet.
+> ***Garai hartan** ez zegoen Internetik.* — En ixa epoca no bi heba internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Mientres muitas anyadas treballó de profesora.
 
@@ -125,7 +125,7 @@ Para cuenta en l'equipo completo: *jaio zen / hazi zen* (NOR), *egin zituen / ir
 
 ## O tuyo turno: l'esqueleto
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Pasau → present → futuro. Tres tiempos, una vida: a respuesta perfecta a "charra-me de tu".
 

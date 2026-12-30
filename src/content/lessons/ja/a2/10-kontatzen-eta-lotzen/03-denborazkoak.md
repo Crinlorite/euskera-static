@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "夕食の後、散歩に出かけます = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "分詞 + *ondoren* = 〜の後…：afaldu ondoren。（*afaldu eta gero*も使えます。）"
 - id: ex-a2-ko3-fc
   type: flashcards

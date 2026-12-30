@@ -144,7 +144,7 @@ Ngir kàddu gi mel ni pase bu jeex, euskera dafay jëfandikoo màndarga yu jamon
 | Weer wu weesu | *Joan den hilean* |
 | At mu weesu | *Joan den urtean* / *Iaz* |
 | Am na ñaari at | *Duela bi urte* |
-| Yàgg na | *Aspaldian* / *Duela urte asko* |
+| Yàgg na | *Aspaldi* / *Duela urte asko* |
 | Booba | *Orduan* |
 | Ci 2010 | *2010ean* |
 

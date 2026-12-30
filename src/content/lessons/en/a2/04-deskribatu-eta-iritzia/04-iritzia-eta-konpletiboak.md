@@ -145,7 +145,7 @@ These structures combine *argi dago / egia da / garrantzitsua da…* + clause wi
 | It's important to… | *Garrantzitsua da + -tzea* |
 | It's true that… | *Egia da + -(e)la* |
 | It's possible to… | *Posible da + -tzea* |
-| It's logical that… | *Logikoa da + -(e)la* |
+| It's logical that… | *Logikoa da + -tzea* |
 | It's interesting to… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — It's clear that you are studying.
@@ -205,7 +205,7 @@ To express **cause** ("because"), you have two ways:
 
 1. **Don't forget the two sides: -ela in the affirmative, -enik in a negative opinion.**
 2. **The suffix -ela attaches to the conjugated verb**, not the participle: *etorriko da → etorriko **dela***.
-3. **Some languages (Spanish, for example) use the subjunctive when the opinion is very strong**, but in Basque there's no such sharp distinction: *uste dut ondo dagoela* (I think it's okay) and *ez dut uste ondo dagoenik* (I don't think it's okay) use different suffixes, but there isn't a formal "subjunctive" mood.
+3. *Uste dut ondo dagoela* (I think it's okay) and *ez dut uste ondo dagoenik* (I don't think it's okay) use different suffixes, but there isn't a formal "subjunctive" mood.
 
 > **Teaching note:** the formula *Nire ustez + clause + -lako + clause* is probably the most useful A2-level tool for giving and arguing an opinion. Model example:
 >

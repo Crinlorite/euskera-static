@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = o DNI. O demais é para a maleta da unidade anterior 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = o DNI. O demais é para a maleta da unidade anterior 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Quero pedir cita = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = pedir cita. Tamén o oirás como *txanda eskatu* (pedir quenda).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

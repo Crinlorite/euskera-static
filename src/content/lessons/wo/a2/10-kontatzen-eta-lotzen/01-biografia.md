@@ -109,11 +109,11 @@ Unite bu mujj bu niwoo — bu **boole buum**. Tàmbali nanu ak seet bu buur bu s
 
 ## Bés yi ak jamono yi
 
-> *1990**ean** jaio nintzen.* — Juddu naa ci 1990. (at + *-ean* bu lim bi jeexee ci konsonan bu ñu koy jàng, ni 1990ean; *-an* bu mu jeexee ci vokàl, ni 1982an)
+> *1990**ean** jaio nintzen.* — Juddu naa ci 1990. (at + *-ean* bu lim bi jeexee ci konsonan bu ñu koy jàng, ni 1990ean; *-an* bu mu jeexee ci vokàl, ni 1982an; *-n* rekk bu jeexee ba noppi ci *-a*, ni 2000n ak 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Ci ndaw-ndoorteem dëkk na ci Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — Ci jamono jooju amul woon internet.
+> ***Garai hartan** ez zegoen Internetik.* — Ci jamono jooju amul woon internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Diir ay at yu bare, jàngalekat bu jigéen la woon.
 
@@ -125,7 +125,7 @@ Xoolal ekip bu mat: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* 
 
 ## Sa yoon: yax bu doq
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Pase → prezan → futir. Ñetti jamono, benn dund: tontu bu mat ci «wax ma sa bopp».
 

@@ -38,11 +38,13 @@ exercises:
   prompt: 산을 향해 = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz*는 대략적인 방향("~를 향해")을 나타냅니다. *Mendirantz* = 산을 향해.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "친구 때문에 = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "원인격 NORENGATIK. 단수에서는 *-ren-*이 있어도 없어도 됩니다: *lagunarengatik* = *lagunagatik* = 그 친구 때문에. 복수는 *-engatik*입니다: *lagunengatik* = 그 친구들 때문에."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "~를 위해 (수혜자, NORENTZAT)" }
     - { eu: "-(r)aino", es: "~까지 (NORAINO)" }
     - { eu: "-(r)antz", es: "~를 향해 (NORANTZ)" }
-    - { eu: "-engatik", es: "~ 때문에 (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "~ 때문에 (NORENGATIK)" }
     - { eu: "-(e)ko", es: "~의 (장소/시간, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "나를 위해" }
     - { eu: "guretzat", es: "우리를 위해" }
@@ -138,7 +140,7 @@ exercises:
 
 ## ZERGATIK / NORENGATIK — ~ 때문에 (원인격)
 
-이유를 물을 때는 **zergatik?** (왜?), 명사로 답할 때는 **-engatik**을 씁니다.
+이유를 물을 때는 **zergatik?** (왜?), 명사로 답할 때는 **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*)을 씁니다.
 
 | 명사 | 형태 | 한국어 |
 |---|---|---|
@@ -156,7 +158,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — 왜 그랬어? — 너 때문에.
 
-> **참고:** 원인을 나타내는 *-engatik*("~에 의해", "~ 때문에")와 수혜자를 나타내는 *-rentzat*("~를 위해")을 구분하세요. 한국어의 구분과 같습니다: *zuregatik egin dut* = 너 **때문에** 했다. *zuretzat egin dut* = 너**를 위해** 했다.
+> **참고:** 원인을 나타내는 *-gatik*("~에 의해", "~ 때문에")와 수혜자를 나타내는 *-rentzat*("~를 위해")을 구분하세요. 한국어의 구분과 같습니다: *zuregatik egin dut* = 너 **때문에** 했다. *zuretzat egin dut* = 너**를 위해** 했다.
 
 ## NONGO / NOIZKO — 어느 장소의 / 시간의
 
@@ -190,13 +192,13 @@ A1에서 *NON*(-an: ~에)을 이미 배웠습니다. **NONGO**와 **NOIZKO**는 
 | NORENTZAT | -rentzat | 누구를 위해? | *Garazirentzat* |
 | NORAINO | -raino | 어디까지? | *Bilboraino* |
 | NORANTZ | -rantz | 어디를 향해? | *etxerantz* |
-| NORENGATIK | -engatik | 누구/무엇 때문에? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | 누구/무엇 때문에? | *euriagatik* |
 | NONGO | -ko | 어디의 (속성)? | *Donostiako* |
 | NOIZKO | -ko / -go | 언제의? | *gaurko, atzoko, oraingo* |
 
 ## 통합 미니 텍스트
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## 시각적 복습: A2의 장미
 

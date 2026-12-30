@@ -169,12 +169,12 @@ Una narración A2 amesta los tres patrones:
 | *Erosi zuen* | NOR-NORK pasáu |
 | *Kontatu zidan* | NOR-NORI-NORK pasáu |
 
-> **Trucu:** si la frase respuende a "¿qué fizo?" → NOR-NORK (*dut/nuen*). Si respuende a "¿qué-y fizo a quién?" → NOR-NORI-NORK (*diot/nion*). Si respuende a "¿qué-y pasó?" ensin acusativu → NOR (*naiz/nintzen*).
+> **Trucu:** si la frase diz qué cosa mercó, vio o fizo daquién → NOR-NORK (*dut/nuen*). Si diz amás a quién → NOR-NORI-NORK (*diot/nion*). Si namás diz que daquién vieno, marchó o cayó → NOR (*naiz/nintzen*).
 
 ## Trampes frecuentes
 
 1. **Estrema *zion* (auxiliar "y lo", pasáu: *eman zion* = dio-y) de *zen* (yera/taba, pasáu).** Suenen asemeyao; el contestu y la presencia d'oxetu + destinatariu ayúdate.
-2. **La negación va con *ez* delantre**: *Ez nion ezer esan* (nun-y dixi nada). Con oxetu negáu apaez *-rik*: *Ez nion liburu**rik** eman*.
+2. **La negación va con *ez* delantre**: *Ez nion ezer esan* (nun-y dixi nada). Pa dicir «nengún» apaez *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pa falar a nivel A2** bástente **nion, zion, zidan, nizun**. Les demás caxelles reconócense al lleer.
 
 > **Nota pedagóxica:** la tabla NOR-NORI-NORK pasáu ye trupa, pero'l so rendimientu ye enorme: ábrete la narración con tres argumentos, que ye mui frecuente en cualquier historia. Si memorices un solu verbu modelu (por exemplu *eman*), les demás formes cálquense.

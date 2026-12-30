@@ -109,11 +109,11 @@ A szint utolsó egysége — a **szálak összekötéséé**. A múlt idő kirá
 
 ## A dátumok és a korszakok
 
-> *1990**ean** jaio nintzen.* — 1990-ben születtem. (évszám + *-ean*, ha a szám kiolvasva mássalhangzóra végződik, mint a 1990ean; *-an*, ha magánhangzóra, mint az 1982an)
+> *1990**ean** jaio nintzen.* — 1990-ben születtem. (évszám + *-ean*, ha a szám kiolvasva mássalhangzóra végződik, mint a 1990ean; *-an*, ha magánhangzóra, mint az 1982an; csak *-n*, ha már *-a*-ra végződik, mint a 2000n és a 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Fiatalkorában Pamplonában élt.
 >
-> ***Garai hartan** ez zegoen internetik.* — Abban az időben nem volt internet.
+> ***Garai hartan** ez zegoen Internetik.* — Abban az időben nem volt internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Sok éven át tanárként dolgozott.
 
@@ -125,7 +125,7 @@ Figyeld meg a teljes csapatot: *jaio zen / hazi zen* (NOR), *egin zituen / iraka
 
 ## Te jössz: a váz
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Múlt → jelen → jövő. Három igeidő, egy élet: a tökéletes válasz arra, hogy "mesélj magadról".
 

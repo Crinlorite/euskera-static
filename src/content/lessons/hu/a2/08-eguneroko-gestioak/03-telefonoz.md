@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Hagyhatok üzenetet? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al]
+  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
   explanation: "*Mezua utzi* = üzenetet hagyni. A már ismert ahalera *dezaket* (tudok) alakjával az ige tőben áll: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

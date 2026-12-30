@@ -141,7 +141,7 @@ exercises:
 |---|---|---|
 | Харесва ми киното | *Niri zinea **gustatzen zait*** | NORI + NOR ед.ч. + zait |
 | Харесват ми филмите | *Niri filmak **gustatzen zaizkit*** | NORI + NOR мн.ч. + zaizkit |
-| Струва ти се добре | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Струва ти се добре | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Падна му една книга | *Hari liburu bat **erori zaio*** | NORI + NOR ед.ч. + zaio |
 | Забравих си ключовете | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR мн.ч. + zaizkit |
 

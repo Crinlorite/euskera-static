@@ -187,7 +187,7 @@ Typowe zwroty:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Stół Trzech Króli) to najwyższa góra w Kraju Basków.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika to największa akcja na rzecz języka baskijskiego.
-- *San Fermin festa famatuena da.* — San Fermín to najsłynniejsze święto.
+- *Sanferminak festa famatuenak dira.* — San Fermín to najsłynniejsze święto.
 
 ## Sposób na zapamiętanie
 

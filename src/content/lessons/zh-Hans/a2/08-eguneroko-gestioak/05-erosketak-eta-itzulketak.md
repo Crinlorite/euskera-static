@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "“我可以试穿这条裤子吗？” = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = 试穿。使用情态动词（ahalera）：probatu **ditzaket**，或用词根 **proba ditzaket**（复数形式：“praka”这个词是复数）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ exercises:
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — 纯粹的NOR-NORI变位：衣服（NOR）对我（NORI）来说如何（合身、大了或小了）。复数形式是 *geratzen zaizkit*（它们对我来说……）。
+*Geratzen zait* — 纯粹的NOR-NORI变位：衣服（NOR）对我（NORI）来说如何（合身、大了或小了）。复数形式是 *geratzen zaizkit*（它们对我来说……）。
 
 ## 换货与退货
 

@@ -39,6 +39,15 @@ exercises:
   - paseatzen zen
   - paseatzen ari zen
   - ibiltzen ari zen
+  - paseatzen zebilen
+  - zebilen paseatzen
+  - ibili ohi zen
+  - paseatu ohi zen
+  - ibiltzen ohi zen
+  - paseatzen ohi zen
+  - paseoan zebilen
+  - oinez zebilen
+  - oinez ibiltzen zen
   explanation: '*Zebilen* = synthetic past of *ibili* for *hura* (he/she).'
 - id: ex-a2-ir3-fc
   type: flashcards

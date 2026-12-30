@@ -169,12 +169,12 @@ Nettali bu A2 dafay boole ñetti modeel yi:
 | *Erosi zuen* | NOR-NORK pase |
 | *Kontatu zidan* | NOR-NORI-NORK pase |
 
-> **Pexe:** bu kàddu gi tontu "lan la def?" → NOR-NORK (*dut/nuen*). Bu tontu "lan la def ci kan?" → NOR-NORI-NORK (*diot/nion*). Bu tontu "lan moo ko dal?" te amul obje (objet) → NOR (*naiz/nintzen*).
+> **Pexe:** bu kàddu gi waxee lan la nit jënd, gis walla def → NOR-NORK (*dut/nuen*). Bu waxee itam kan la ko jox walla wax → NOR-NORI-NORK (*diot/nion*). Bu waxee rekk ni nit ñëw na, dem na walla daanu na → NOR (*naiz/nintzen*).
 
 ## Fiir yi gën a bari
 
 1. **Ràññeel *zion* (jëf ju taxaw "ko ci moom", pase: *eman zion* = jox na ko woon) ak *zen* (nekk, pase).** Ñoo xaw a niroo. Konteks bi ak obje + ku ko jot mooy dimbali.
-2. **Negasooŋ (négation) ànd na ak *ez* ci kanam**: *Ez nion ezer esan* (waxuma ko dara woon). Bu obje bi nekk ci negasooŋ, *-rik* feeñ: *Ez nion liburu**rik** eman*.
+2. **Negasooŋ (négation) ànd na ak *ez* ci kanam**: *Ez nion ezer esan* (waxuma ko dara woon). Ngir wax «benn … amul», *-rik* feeñ: *Ez nion liburu**rik** eman*.
 3. **Ngir wax ci niwoo A2**, doy na **nion, zion, zidan, nizun**. Yeneen kës yi, xam nga leen bu nga jàng.
 
 > **Kàddu ci njàng:** tablo bu NOR-NORI-NORK pase fees na, waaye njariñam réy na: ubbi na nettali bu am ñetti mbir, te loolu bare na ci gépp taarix. Bu nga mokkal benn jëf bu misaal (ni *eman*), yeneen melo yi, nga leen di duppi ci kawam.

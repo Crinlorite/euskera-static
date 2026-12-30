@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Mën naa bàyyi mesaas? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al]
+  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
   explanation: "*Mezua utzi* = bàyyi mesaas. Ak *dezaket* (mën naa) bu ahalera nga xamoon, jëf bi ci reen la: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

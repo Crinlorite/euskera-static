@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Can I leave a message? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al]
+  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
   explanation: "*Mezua utzi* = to leave a message. With the *dezaket* (I can) from the *ahalera* you already know, the verb goes in the root form: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

@@ -116,7 +116,7 @@ Estas estructuras combinan *argi dago / egia da / garrantzitsua da…* + frase c
 | Es importante que… | *Garrantzitsua da + -tzea* |
 | Es verdad que… | *Egia da + -(e)la* |
 | Es posible que… | *Posible da + -tzea* |
-| Es lógico que… | *Logikoa da + -(e)la* |
+| Es lógico que… | *Logikoa da + -tzea* |
 | Es interesante… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Está claro que estás estudiando.
@@ -176,7 +176,7 @@ Para expresar **causa** ("porque"), tienes dos vías:
 
 1. **No olvides la doble cara: -ela en afirmativo, -enik en negativo de opinión.**
 2. **El sufijo -ela se pega al verbo conjugado**, no al participio: *etorriko da → etorriko **dela***.
-3. **Si la opinión es muy fuerte, en castellano usas el subjuntivo**, en euskera no hay diferencia tajante: *uste dut ondo dagoela* (creo que está bien) y *ez dut uste ondo dagoenik* (no creo que esté bien) usan sufijos distintos pero no un "subjuntivo" formal.
+3. *Uste dut ondo dagoela* (creo que está bien) y *ez dut uste ondo dagoenik* (no creo que esté bien) usan sufijos distintos pero no un "subjuntivo" formal.
 
 > **Nota pedagógica:** la fórmula *Nire ustez + frase + -lako + frase* es probablemente la herramienta de A2 más rentable para opinar y argumentar. Ejemplo modelo:
 >

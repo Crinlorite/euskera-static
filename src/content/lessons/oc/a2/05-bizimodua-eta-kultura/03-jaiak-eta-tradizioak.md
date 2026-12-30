@@ -138,9 +138,9 @@ Era comparason culturau passe per aguestes dues paraules:
 
 | Aranés | Basc |
 |---|---|
-| Tant en X coma en Y | *Bai X-(e)an, bai Y-(e)an* |
-| Tanben en X | *X-(e)an ere bai* |
-| Ne en X ne en Y | *Ez X-(e)an, ez Y-(e)an* |
+| Tant en X coma en Y | *Bai X (NON), bai Y (NON)* |
+| Tanben en X | *X (NON) ere bai* |
+| Ne en X ne en Y | *Ez X (NON), ez Y (NON)* |
 | Non sonque X, tanben Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Era hoguèra de Sant Joan se celèbre tant en Donostia coma en Bilbao.
@@ -174,9 +174,9 @@ Estructura utila:
 | Aranés | Basc |
 |---|---|
 | En cambi, ací... | *Hemen, aldiz, ...* |
-| Parièr qu'en X | *X-(e)n bezala* |
+| Parièr qu'en X | *X (NON) bezala* |
 | A diferéncia de X | *X ez bezala* |
-| Ei similar a | *Antzekoa da* |
+| Ei similar a | *X (NOREN) antzekoa da* |
 | Ei fòrça diferent | *Oso ezberdina da* |
 
 > **Nòta culturau:** es hèstes basques son un des tèmes A2 mès recurrents en examens oficiaus e conversacions reaus. Compause ua **descripcion dera tua pròpria hèsta preferida** en cinc frases: quan, a on, qué se hè, qué t'agrade e compàra-la damb ua auta. Ei un exercici integrador perfècte.

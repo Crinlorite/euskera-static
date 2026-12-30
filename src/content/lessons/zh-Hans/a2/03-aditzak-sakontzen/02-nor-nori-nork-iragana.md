@@ -169,12 +169,12 @@ NOR-NORI-NORK 的过去时遵循与现在时相同的逻辑，但带有**过去�
 | *Erosi zuen* | NOR-NORK 过去时 |
 | *Kontatu zidan* | NOR-NORI-NORK 过去时 |
 
-> **技巧**：如果句子回答的是“做了什么？” → NOR-NORK (*dut/nuen*)。如果回答的是“对谁做了什么？” → NOR-NORI-NORK (*diot/nion*)。如果回答的是“发生了什么？”且没有宾格 → NOR (*naiz/nintzen*)。
+> **技巧**：如果句子说的是某人买了、看见了或做了什么 → NOR-NORK (*dut/nuen*)。如果还说了对谁 → NOR-NORI-NORK (*diot/nion*)。如果只说某人来了、走了或摔倒了 → NOR (*naiz/nintzen*)。
 
 ## 常见陷阱
 
 1. **区分 *zion*（过去时助动词“给他/她”，*eman zion* = 给了他/她）和 *zen*（是/在，过去时）。** 它们听起来很像；上下文以及是否存在宾语和间接宾语可以帮助你区分。
-2. **否定词 *ez* 放在前面**：*Ez nion ezer esan*（我什么也没告诉他/她）。当宾语被否定时，会出现 *-rik*：*Ez nion liburu**rik** eman*。
+2. **否定词 *ez* 放在前面**：*Ez nion ezer esan*（我什么也没告诉他/她）。要说“一个也没有”时，会出现 *-rik*：*Ez nion liburu**rik** eman*。
 3. **在A2级别口语中**，掌握 **nion, zion, zidan, nizun** 就足够了。表格中的其他形式能在阅读时认出即可。
 
 > **教学提示：** NOR-NORI-NORK 过去时表格内容密集，但回报巨大：它为你开启了包含三个论元的叙述能力，这在任何故事中都非常常见。如果你记住一个模型动词（例如 *eman*），其他形式都可以依此类推。

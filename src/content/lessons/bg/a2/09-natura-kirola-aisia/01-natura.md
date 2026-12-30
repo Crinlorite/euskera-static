@@ -32,7 +32,7 @@ exercises:
   explanation: '*Bidezidorra* = пътеката (bide + zidor, тесен път). Оттам минава истинският mendizale.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: "Реката минава през долината = ibaia ___ pasatzen da. (harana + -tik)"
+  prompt: "Реката минава през долината = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
   explanation: "*Harana* = долината; с -tik: haran**e**tik (след съгласна нарицателните вмъкват свързващо -e-; сравни с mendi → menditik)."
 - id: ex-a2-na1-fb2

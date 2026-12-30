@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "어렸을 때 축구를 하곤 했다 = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "과거의 습관을 나타내려면: *-tzen* 형태 동사 + 과거형 조동사를 씁니다. *Jokatu* = (운동을) 하다: *futbolean jokatzen nuen*. *futbolean egiten nuen*도 됩니다."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

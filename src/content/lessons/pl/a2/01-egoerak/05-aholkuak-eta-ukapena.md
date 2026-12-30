@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'Po *hobe litzateke* (byłoby lepiej) używamy czasownika w formie rzeczownikowej z końcówką *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ Najprostsza forma, której będziesz używać najczęściej:
 
 ## Tryb rozkazujący przeczący emfatyczny: *ez ezazu*
 
-W bardziej formalnych tekstach lub gdy chcesz podkreślić zakaz, pojawia się forma z *ezazu*:
+W bardziej formalnych tekstach lub gdy chcesz podkreślić zakaz, pojawia się forma z *ezazu* (tylko z czasownikami, które mają dopełnienie, jak *hartu*; z *etorri* lub *geratu* mówi się *ez zaitez*):
 
 | Polski | Baskijski |
 |---|---|
@@ -172,7 +174,7 @@ Typowe zwroty, które zobaczysz w barach, parkach, autobusach:
 
 - *EZ ERRE* — Zakaz palenia
 - *EZ UKITU* — Nie dotykać
-- *ARRETA: ZAKURRA. EZ SARTU* — Uwaga: pies. Nie wchodzić.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Uwaga: pies. Nie wchodzić.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Proszę nie iść środkiem jezdni.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Proszę nie hałasować.
 

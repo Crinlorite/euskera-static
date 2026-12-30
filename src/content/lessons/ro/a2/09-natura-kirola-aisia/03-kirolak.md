@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Știu să înot destul de bine = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = a înota; cu *jakin*: igeri dakit (știu să înot); și *igerian dakit*. Ca și *hitz egiten dakit* — abilități cu JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards

@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = wifi 密码是什么？21世纪问得最多的问题。'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: 我给你发了一封电子邮件 = posta ___ bat bidali dizut.
+  prompt: 我给你发了一封电子邮件 = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = 电子邮件 (当然，你也会听到 *emaila*)。'
+  explanation: '*Posta / mezu elektronikoa* = 电子邮件 (当然，你也会听到 *emaila*)。'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: 需要下载这个应用程序 = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 网络 / 互联网 | *sarea / internet* |
+| 网络 / 互联网 | *sarea / Internet* |
 | 无线网络 (wifi) | *wifia* |
 | 电子邮件 | *posta elektronikoa* |
 | 用户 | *erabiltzailea* |

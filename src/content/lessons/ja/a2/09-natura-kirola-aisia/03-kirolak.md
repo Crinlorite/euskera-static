@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "かなり上手に泳げます = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = 泳ぐ。*jakin* を使うと *igeri dakit*（泳げます）。*igerian dakit* も言えます。*hitz egiten dakit* と同様に — JAKIN を使った能力の表現です。"
 - id: ex-a2-na3-fc
   type: flashcards

@@ -35,6 +35,7 @@ exercises:
   prompt: Spóźniliśmy się na pociąg powrotny = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK w czasie przeszłym, my: **genuen**. Klasyczna anegdota z każdej szanującej się podróży.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

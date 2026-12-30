@@ -145,7 +145,7 @@ A2 레벨에서 의견을 표현하는 것은 **핵심 역량** 중 하나입니
 | …하는 것이 중요해 | *Garrantzitsua da + -tzea* |
 | …라는 것은 사실이야 | *Egia da + -(e)la* |
 | …하는 것이 가능해 | *Posible da + -tzea* |
-| …라는 것이 논리적이야 | *Logikoa da + -(e)la* |
+| …라는 것이 논리적이야 | *Logikoa da + -tzea* |
 | …하는 것은 흥미로워 | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — 네가 공부하고 있다는 것은 분명해.
@@ -205,7 +205,7 @@ A2 레벨에서 의견을 표현하는 것은 **핵심 역량** 중 하나입니
 
 1. **두 가지 형태를 잊지 마세요: 긍정문에서는 -ela, 의견 부정문에서는 -enik.**
 2. **-ela 접미사는 분사가 아닌 활용된 동사**에 붙습니다: *etorriko da → etorriko **dela***.
-3. **의견이 강할 때 스페인어 등에서는 접속법을 사용하지만**, 바스크어에는 뚜렷한 차이가 없습니다: *uste dut ondo dagoela* (괜찮다고 생각해)와 *ez dut uste ondo dagoenik* (괜찮다고 생각하지 않아)는 다른 접미사를 사용하지만 공식적인 '접속법'은 없습니다.
+3. *Uste dut ondo dagoela* (괜찮다고 생각해)와 *ez dut uste ondo dagoenik* (괜찮다고 생각하지 않아)는 다른 접미사를 사용하지만 공식적인 '접속법'은 없습니다.
 
 > **교육적 참고:** *Nire ustez + 문장 + -lako + 문장* 공식은 아마도 A2 레벨에서 의견을 말하고 논거를 제시하는 가장 유용한 도구일 것입니다. 모델 예시:
 >

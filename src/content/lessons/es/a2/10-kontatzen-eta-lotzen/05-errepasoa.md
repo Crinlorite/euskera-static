@@ -40,7 +40,7 @@ exercises:
   - id: ex-a2-ko5-fb1
     type: fill-in-blank
     prompt: 'REPASO · Cuando era pequeña, solía ir a la playa = txikia ___, hondartzara joan ohi nintzen.'
-    answers: [nintzenean, nintzelarik, nintzen garaian]
+    answers: [nintzenean, nintzelarik, nintzen garaian, nintzela]
     explanation: 'Pasado + -nean (denborazkoak) + ohi (hábito): txikia nintzen**ean**, joan **ohi** nintzen. Dos piezas de la unidad, juntas.'
   - id: ex-a2-ko5-fb2
     type: fill-in-blank

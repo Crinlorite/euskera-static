@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + jëf ci *-tzea*: (asko) gustatzen zait sukalda**tzea**. Bu mujj di jaxase NOR-NORI (zait, du naiz).'
+  explanation: '*Gustatzen zait* + jëf ci *-tzea*: (asko) gustatzen zait kozina**tzea**. Bu mujj di jaxase NOR-NORI (zait, du naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Neex na ma jël nataal = argazkiak ___ gustatzen zait."

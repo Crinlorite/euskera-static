@@ -141,7 +141,7 @@ exercises:
 |---|---|---|
 | 我喜欢电影 | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | 我喜欢这些电影 | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| 你觉得很好 | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| 你觉得很好 | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | 他/她掉了一本书 | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | 我忘记带钥匙了 | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

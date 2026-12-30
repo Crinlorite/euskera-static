@@ -169,12 +169,12 @@ Opowiadanie na poziomie A2 łączy te trzy schematy:
 | *Erosi zuen* | NOR-NORK czas przeszły |
 | *Kontatu zidan* | NOR-NORI-NORK czas przeszły |
 
-> **Sztuczka:** jeśli zdanie odpowiada na pytanie „co zrobił?” → NOR-NORK (*dut/nuen*). Jeśli odpowiada na „co komu zrobił?” → NOR-NORI-NORK (*diot/nion*). Jeśli odpowiada na „co mu się stało?” bez dopełnienia bliższego → NOR (*naiz/nintzen*).
+> **Sztuczka:** jeśli zdanie mówi, co ktoś kupił, zobaczył lub zrobił → NOR-NORK (*dut/nuen*). Jeśli mówi też komu → NOR-NORI-NORK (*diot/nion*). Jeśli mówi tylko, że ktoś przyszedł, odszedł lub upadł → NOR (*naiz/nintzen*).
 
 ## Częste pułapki
 
 1. **Odróżniaj *zion* (czasownik posiłkowy „mu/jej to”, czas przeszły: *eman zion* = dał mu/jej) od *zen* (był/była, czas przeszły).** Brzmią podobnie; kontekst oraz obecność dopełnienia + odbiorcy pomogą ci je rozróżnić.
-2. **Przeczenie tworzy się za pomocą *ez* na początku**: *Ez nion ezer esan* (nic mu/jej nie powiedziałem). Przy zanegowanym dopełnieniu pojawia się *-rik*: *Ez nion liburu**rik** eman*.
+2. **Przeczenie tworzy się za pomocą *ez* na początku**: *Ez nion ezer esan* (nic mu/jej nie powiedziałem). Aby powiedzieć „żaden”, używa się *-rik*: *Ez nion liburu**rik** eman*.
 3. **Aby mówić na poziomie A2**, wystarczą ci formy **nion, zion, zidan, nizun**. Pozostałe formy rozpoznasz podczas czytania.
 
 > **Wskazówka dydaktyczna:** tabela NOR-NORI-NORK w czasie przeszłym jest obszerna, ale jej znajomość jest niezwykle opłacalna: otwiera ci drogę do narracji z trzema argumentami, co jest bardzo częste w każdej opowieści. Jeśli zapamiętasz tylko jeden modelowy czasownik (na przykład *eman*), resztę form utworzysz przez analogię.

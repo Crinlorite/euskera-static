@@ -169,12 +169,12 @@ Uma narrativa A2 mistura os três padrões:
 | *Erosi zuen* | NOR-NORK passado |
 | *Kontatu zidan* | NOR-NORI-NORK passado |
 
-> **Dica:** se a frase responde a "o que ele/ela fez?" → NOR-NORK (*dut/nuen*). Se responde a "o que ele/ela fez a quem?" → NOR-NORI-NORK (*diot/nion*). Se responde a "o que lhe aconteceu?" sem acusativo → NOR (*naiz/nintzen*).
+> **Dica:** se a frase diz que coisa alguém comprou, viu ou fez → NOR-NORK (*dut/nuen*). Se diz também a quem → NOR-NORI-NORK (*diot/nion*). Se só diz que alguém veio, foi embora ou caiu → NOR (*naiz/nintzen*).
 
 ## Armadilhas frequentes
 
 1. **Diferencie *zion* (auxiliar "lhe", passado: *eman zion* = lhe deu) de *zen* (era/estava, passado).** Soam parecidos; o contexto e a presença de objeto + destinatário ajudam você.
-2. **A negação vai com *ez* antes**: *Ez nion ezer esan* (não lhe disse nada). Com objeto negado, aparece *-rik*: *Ez nion liburu**rik** eman*.
+2. **A negação vai com *ez* antes**: *Ez nion ezer esan* (não lhe disse nada). Para dizer "nenhum", aparece *-rik*: *Ez nion liburu**rik** eman*.
 3. **Para falar no nível A2**, **nion, zion, zidan, nizun** são suficientes. As outras formas são reconhecidas na leitura.
 
 > **Nota pedagógica:** a tabela NOR-NORI-NORK do passado é densa, mas seu rendimento é enorme: ela abre a narração com três argumentos, o que é muito frequente em qualquer história. Se você memorizar um único verbo modelo (por exemplo, *eman*), as outras formas seguem o mesmo padrão.

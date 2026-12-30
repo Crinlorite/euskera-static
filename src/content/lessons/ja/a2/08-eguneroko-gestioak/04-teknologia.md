@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = Wi-Fiのパスワードは何ですか？ 21世紀で最もよく聞かれる質問です。'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: あなたにメールを送りました = posta ___ bat bidali dizut.
+  prompt: あなたにメールを送りました = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = メール（もちろん、*emaila* という言い方も耳にするでしょう）。'
+  explanation: '*Posta / mezu elektronikoa* = メール（もちろん、*emaila* という言い方も耳にするでしょう）。'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: アプリをダウンロードする必要があります = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ exercises:
 
 | 日本語 | バスク語 |
 |---|---|
-| ネット / インターネット | *sarea / internet* |
+| ネット / インターネット | *sarea / Internet* |
 | Wi-Fi | *wifia* |
 | メール / Eメール | *posta elektronikoa* |
 | ユーザー | *erabiltzailea* |

@@ -35,6 +35,7 @@ exercises:
   prompt: Lekéstük a visszafelé tartó vonatot = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK múlt időben, mi: **genuen**. Minden valamirevaló utazás klasszikus anekdotája.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

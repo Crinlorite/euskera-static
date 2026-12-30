@@ -35,6 +35,7 @@ exercises:
   prompt: 「帰りの電車に乗り遅れた」= itzulerako trena galdu ___。
   answers:
   - genuen
+  - egin genuen
   explanation: NOR-NORKの過去形、私たちの場合：**genuen**。どんな旅行にもありがちな定番のエピソードです。
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

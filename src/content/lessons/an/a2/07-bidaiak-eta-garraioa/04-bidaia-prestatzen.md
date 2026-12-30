@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Triar destín
+    es: 'T''an iremos?'
   - eu: Txartelak erosiko ditugu
     es: Mercar billetz
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: No xublidar-se d'o cargador!
   - eu: Aurrekontua zenbatekoa da?
-    es: Fixar o presupuesto
+    es: 'De quánto ye o presupuesto?'
 ---
 
 Un viache se desfruta dos vegadas: en vivir-lo y **en planificar-lo**. Ista lección ye puro futuro aplicau: o plan, a lista y a maleta — con tot o que aprendiés en a unidat 06 funcionando de verdat.

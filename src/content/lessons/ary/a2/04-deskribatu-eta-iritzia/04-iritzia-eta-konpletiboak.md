@@ -145,7 +145,7 @@ exercises:
 | مهم… | *Garrantzitsua da + -tzea* |
 | صحيح بلي… | *Egia da + -(e)la* |
 | ممكن… | *Posible da + -tzea* |
-| منطقي بلي… | *Logikoa da + -(e)la* |
+| منطقي بلي… | *Logikoa da + -tzea* |
 | مثير للاهتمام… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — باين بلي كتقرا.
@@ -205,7 +205,7 @@ exercises:
 
 1. **ما تنساش الوجهين: -ela فالإثبات، -enik فنفي الرأي.**
 2. **اللاحقة -ela كتلصق فالفعل المصرّف**، ماشي فاسم المفعول: *etorriko da → etorriko **dela***.
-3. **إلا كان الرأي قوي بزاف، فالفرنسية كتستعمل le subjonctif**، فالباسكية ما كاينش فرق واضح: *uste dut ondo dagoela* (كنظن بلي مزيان) و *ez dut uste ondo dagoenik* (ما كنظنش بلي مزيان) كيستعملو لواحق مختلفة ولكن بلا "subjonctif" رسمي.
+3. *Uste dut ondo dagoela* (كنظن بلي مزيان) و *ez dut uste ondo dagoenik* (ما كنظنش بلي مزيان) كيستعملو لواحق مختلفة ولكن بلا "subjonctif" رسمي.
 
 > **ملاحظة بيداغوجية:** العبارة *Nire ustez + جملة + -lako + جملة* غالبا هي الأداة ديال A2 اللي كتنفع بزاف باش تعطي رأيك وتبرهن عليه. مثال:
 >

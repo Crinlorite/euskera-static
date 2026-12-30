@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Escoller destino
+    es: 'Onde iremos?'
   - eu: Txartelak erosiko ditugu
     es: Mercar billetes
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Non esquecer o cargador!
   - eu: Aurrekontua zenbatekoa da?
-    es: Fixar o orzamento
+    es: 'De canto é o orzamento?'
 ---
 
 Unha viaxe gózase dúas veces: ao vivila e **ao planificala**. Esta lección é puro futuro aplicado: o plan, a lista e a maleta — con todo o que aprendiches na unidade 06 funcionando de verdade.

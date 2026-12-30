@@ -32,7 +32,7 @@ exercises:
   explanation: '*Bidezidorra* = el corriol (bide + zidor, camí estret). Per on va el mendizale de veritat.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: "El riu passa per la vall = ibaia ___ pasatzen da. (harana + -tik)"
+  prompt: "El riu passa per la vall = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
   explanation: "*Harana* = la vall; amb -tik: haran**e**tik (rere consonant, els noms comuns hi posen una -e- d'enllaç; compara amb mendi → menditik)."
 - id: ex-a2-na1-fb2

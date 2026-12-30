@@ -109,11 +109,11 @@ Ultima unità del livello — quella in cui **tirare le somme**. Iniziamo con la
 
 ## Le date e le epoche
 
-> *1990**ean** jaio nintzen.* — Sono nato/a nel 1990. (anno + *-ean* se il numero, a leggerlo, finisce in consonante, come 1990ean; *-an* se finisce in vocale, come 1982an)
+> *1990**ean** jaio nintzen.* — Sono nato/a nel 1990. (anno + *-ean* se il numero, a leggerlo, finisce in consonante, come 1990ean; *-an* se finisce in vocale, come 1982an; solo *-n* se finisce già in *-a*, come 2000n e 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — In gioventù visse a Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — A quell'epoca non c'era internet.
+> ***Garai hartan** ez zegoen Internetik.* — A quell'epoca non c'era internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Per molti anni lavorò come insegnante.
 
@@ -125,7 +125,7 @@ Nota la squadra al completo: *jaio zen / hazi zen* (NOR), *egin zituen / irakast
 
 ## Il tuo turno: lo schema
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Passato → presente → futuro. Tre tempi, una vita: la risposta perfetta a "parlami di te".
 

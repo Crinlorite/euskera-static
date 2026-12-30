@@ -144,4 +144,4 @@ From the landscape to its inhabitants: **animals** — those at home, on the far
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — The cat does nothing… and yet, everything is his. 😄
 
-> **Note:** animals populate the entire Basque language: *Otsoa aipatu eta otsoa atarian* (speak of the wolf, and the wolf is at the door = speak of the devil), *azeria baino azkarragoa* (smarter than a fox)… And many surnames: Otxoa (wolf), Artzak (bears), Azeri… Animals have been here for centuries, in the names too.
+> **Note:** animals populate the entire Basque language: *Otsoa aipatu eta otsoa atarian* (speak of the wolf, and the wolf is at the door = speak of the devil), *azeria baino azkarragoa* (smarter than a fox)… And surnames too, such as Otxoa (wolf). Animals have been here for centuries, in the names too.

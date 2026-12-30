@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Pot să las un mesaj? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al]
+  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
   explanation: "*Mezua utzi* = a lăsa un mesaj. Cu *dezaket* (pot) de la modul potențial (ahalera) pe care îl cunoști deja, verbul stă la rădăcină: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

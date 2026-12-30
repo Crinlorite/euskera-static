@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "واش نقدر نقيس هاد السروال؟ = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = قاس (الحوايج). مع ahalera: probatu **ditzaket** ولا، بالجدر، **proba ditzaket** (الجمع: \"praka\" كتجي فالجمع فالباسكية، بحال \"los pantalones\" فالإسبانيولية)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ exercises:
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI صافي: الحاجة (NOR) جات لـيّا أنا (NORI). فالجمع: *geratzen zaizkit* (جاوني).
+*Geratzen zait* — NOR-NORI صافي: الحاجة (NOR) جات لـيّا أنا (NORI). فالجمع: *geratzen zaizkit* (جاوني).
 
 ## التبديل والرجوع
 

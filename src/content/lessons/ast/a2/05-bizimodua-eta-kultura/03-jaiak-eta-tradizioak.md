@@ -138,9 +138,9 @@ La comparanza cultural pasa por estes dos pallabres:
 
 | Asturianu | Eusquera |
 |---|---|
-| Tantu n'X como n'Y | *Bai X-(e)an, bai Y-(e)an* |
-| Tamién n'X | *X-(e)an ere bai* |
-| Nin n'X nin n'Y | *Ez X-(e)an, ez Y-(e)an* |
+| Tantu n'X como n'Y | *Bai X (NON), bai Y (NON)* |
+| Tamién n'X | *X (NON) ere bai* |
+| Nin n'X nin n'Y | *Ez X (NON), ez Y (NON)* |
 | Non solo X, tamién Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La foguera de San Xuan celébrase tantu en Donostia como en Bilbao.
@@ -174,9 +174,9 @@ Estructura útil:
 | Asturianu | Eusquera |
 |---|---|
 | Sicasí, equí... | *Hemen, aldiz, ...* |
-| Igual que n'X | *X-(e)n bezala* |
+| Igual que n'X | *X (NON) bezala* |
 | A diferencia d'X | *X ez bezala* |
-| Ye asemeyáu a | *Antzekoa da* |
+| Ye asemeyáu a | *X (NOREN) antzekoa da* |
 | Ye mui distintu | *Oso ezberdina da* |
 
 > **Nota cultural:** les fiestes vasques son ún de los temes A2 más recurrentes n'exámenes oficiales y conversaciones reales. Compón una **descripción de la to propia fiesta favorita** en cinco frases: cuándo, ónde, qué se fai, qué te gusta y compárala con otra. Ye un exerciciu integrador perfeutu.

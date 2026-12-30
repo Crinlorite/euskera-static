@@ -35,6 +35,7 @@ exercises:
   prompt: Vam perdre el tren de tornada = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK en passat, nosaltres: **genuen**. L''anècdota clàssica de qualsevol viatge com cal.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

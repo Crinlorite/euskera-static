@@ -32,7 +32,7 @@ exercises:
   explanation: '*Bidezidorra* = o sendero (bide + zidor, camín estreito). Por an va o mendizale de verdat.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: "O río pasa por a val = ibaia ___ pasatzen da. (harana + -tik)"
+  prompt: "O río pasa por a val = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
   explanation: "*Harana* = a val; con -tik: haran**e**tik (dezaga de consonant, os nombres comuns meten una -e- d'enlace; compara con mendi → menditik)."
 - id: ex-a2-na1-fb2

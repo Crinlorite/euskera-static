@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Wybrać cel podróży
+    es: 'Dokąd pojedziemy?'
   - eu: Txartelak erosiko ditugu
     es: Kupić bilety
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Nie zapomnieć ładowarki!
   - eu: Aurrekontua zenbatekoa da?
-    es: Ustalić budżet
+    es: 'Ile wynosi budżet?'
 ---
 
 Podróżą cieszymy się dwa razy: przeżywając ją i **planując ją**. Ta lekcja to czyste zastosowanie czasu przyszłego: plan, lista i walizka — ze wszystkim, czego nauczyłeś/aś się w rozdziale 06, wykorzystanym w praktyce.

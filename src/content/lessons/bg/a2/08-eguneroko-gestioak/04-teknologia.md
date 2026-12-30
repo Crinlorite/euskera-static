@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = каква е паролата на wifi? Най-задаваният въпрос на XXI век.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Пратих ти имейл = posta ___ bat bidali dizut.
+  prompt: Пратих ти имейл = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = електронната поща, имейлът (ще го чуеш и като *emaila*, разбира се).'
+  explanation: '*Posta / mezu elektronikoa* = електронната поща, имейлът (ще го чуеш и като *emaila*, разбира се).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Трябва да се изтегли приложението = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ exercises:
 
 | Български | Баски |
 |---|---|
-| Мрежата / интернет | *sarea / internet* |
+| Мрежата / интернет | *sarea / Internet* |
 | Wifi | *wifia* |
 | Имейлът | *posta elektronikoa* |
 | Потребителят | *erabiltzailea* |

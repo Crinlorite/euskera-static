@@ -113,7 +113,7 @@ Wiesz już, jak dotrzeć na miejsce; teraz czas na **spanie**. Od hotelu po wiej
 >
 > ***Zenbat da gaua**?* — Ile kosztuje noc?
 
-Gramatycznym zagadnieniem tej lekcji jest **przypadek przeznaczeniowy (destynatyw) -rako / -etarako** (dla/na): *gau baterako* (na jedną noc), *astebururako* (na weekend). Poznałeś/aś go na poziomie A1 w formie *norentzat* (dla kogo); to jego kuzyn używany w odniesieniu do czasu i rzeczy.
+Gramatycznym zagadnieniem tej lekcji jest **przypadek przeznaczeniowy (destynatyw) -rako / -(e)tarako** (dla/na): *gau baterako* (na jedną noc), *astebururako* (na weekend). Poznałeś/aś go na poziomie A1 w formie *norentzat* (dla kogo); to jego kuzyn używany w odniesieniu do czasu i rzeczy.
 
 ## W recepcji
 

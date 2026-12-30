@@ -32,7 +32,7 @@ exercises:
   explanation: '*Bidezidorra* = 小道（bide + zidor、狭い道）。真の登山家が通る道です。'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: "川は谷を通る = ibaia ___ pasatzen da. (harana + -tik)"
+  prompt: "川は谷を通る = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
   explanation: "*Harana* = 谷。-tik を付けると haran**e**tik になります（子音の後では、普通名詞はつなぎの -e- を入れます。mendi → menditik と比べてください）。"
 - id: ex-a2-na1-fb2

@@ -141,7 +141,7 @@ exercises:
 |---|---|---|
 | تعجبني السينما | *Niri zinea **gustatzen zait*** | NORI + NOR مفرد + zait |
 | تعجبني الأفلام | *Niri filmak **gustatzen zaizkit*** | NORI + NOR جمع + zaizkit |
-| يبدو لك جيدًا | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| يبدو لك جيدًا | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | سقط منه كتاب | *Hari liburu bat **erori zaio*** | NORI + NOR مفرد + zaio |
 | نسيت المفاتيح | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR جمع + zaizkit |
 

@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "من بعد العشا، كنخرجو نتساراو = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "Partizipioa + *ondoren* = من بعد…: afaldu ondoren. (حتى *afaldu eta gero* صحيحة.)"
 - id: ex-a2-ko3-fc
   type: flashcards

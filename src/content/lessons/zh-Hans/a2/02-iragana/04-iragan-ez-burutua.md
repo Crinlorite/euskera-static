@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "小时候我常踢足球 = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "对于过去的习惯：动词用 *-tzen* 形式 + 过去时助动词。*Jokatu* = 玩（某种运动）：*futbolean jokatzen nuen*。也可以用 *futbolean egiten nuen*。"
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

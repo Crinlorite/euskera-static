@@ -141,7 +141,7 @@ NOR **복수**일 때:
 |---|---|---|
 | 나는 영화를 좋아한다 | *Niri zinea **gustatzen zait*** | NORI + NOR 단수 + zait |
 | 나는 영화들을 좋아한다 | *Niri filmak **gustatzen zaizkit*** | NORI + NOR 복수 + zaizkit |
-| 너는 괜찮다고 생각한다 | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| 너는 괜찮다고 생각한다 | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | 그가 책 한 권을 떨어뜨렸다 | *Hari liburu bat **erori zaio*** | NORI + NOR 단수 + zaio |
 | 나는 열쇠들을 잊어버렸다 | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR 복수 + zaizkit |
 

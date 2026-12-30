@@ -144,7 +144,7 @@ Para que a frase soe a pasado pechado, o éuscaro usa marcadores temporais:
 | O mes pasado | *Joan den hilean* |
 | O ano pasado | *Joan den urtean* / *Iaz* |
 | Hai dous anos | *Duela bi urte* |
-| Hai moito tempo | *Aspaldian* / *Duela urte asko* |
+| Hai moito tempo | *Aspaldi* / *Duela urte asko* |
 | Daquela | *Orduan* |
 | En 2010 | *2010ean* |
 

@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = شنو هو كود الويفي؟ السؤال اللي تسوّل كثر من أي سؤال فالقرن 21.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: صيفطت ليك إيميل = posta ___ bat bidali dizut.
+  prompt: صيفطت ليك إيميل = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = البريد الإلكتروني (غادي تسمع حتى *emaila*، طبعا).'
+  explanation: '*Posta / mezu elektronikoa* = البريد الإلكتروني (غادي تسمع حتى *emaila*، طبعا).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: خاصك تتيليشارجي التطبيق = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ exercises:
 
 | الدارجة | الباسكية |
 |---|---|
-| الشبكة / الأنترنيت | *sarea / internet* |
+| الشبكة / الأنترنيت | *sarea / Internet* |
 | الويفي | *wifia* |
 | الإيميل | *posta elektronikoa* |
 | المستخدم | *erabiltzailea* |

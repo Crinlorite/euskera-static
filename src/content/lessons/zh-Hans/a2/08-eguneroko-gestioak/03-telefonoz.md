@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "我可以留个言吗？ = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al]
+  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
   explanation: "*Mezua utzi* = 留言。加上你已经学过的表示“能够”的 ahalera 形式 *dezaket*（我可以），动词用词根：**utz** dezaket。"
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

@@ -144,7 +144,7 @@ exercises:
 | Миналия месец | *Joan den hilean* |
 | Миналата година | *Joan den urtean* / *Iaz* |
 | Преди две години | *Duela bi urte* |
-| Отдавна | *Aspaldian* / *Duela urte asko* |
+| Отдавна | *Aspaldi* / *Duela urte asko* |
 | Тогава | *Orduan* |
 | През 2010 г. | *2010ean* |
 

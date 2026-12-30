@@ -36,6 +36,8 @@ exercises:
   prompt: Lavoro part-time = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = orario di lavoro. *Lanaldi erdiko lana* = lavoro part-time.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Ricorda questo suffisso dal livello A1 — produttivo nei mestieri:
 |---|---|
 | Che lavoro fai? | *Zertan egiten duzu lan?* |
 | Lavoro in un ufficio | *Bulego batean lan egiten dut* |
-| Sono autonomo/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Sono autonomo/a | *Autonomoa naiz* |
 | Sono disoccupato/a | *Langabezian nago* |
 | Sono in malattia | *Bajan nago* |
 | Ho un contratto a tempo indeterminato | *Kontratu mugagabea daukat* |

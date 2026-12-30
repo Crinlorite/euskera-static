@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Posso provare questi pantaloni? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = provare. Con l'*ahalera*: probatu **ditzaket** o, con la radice, **proba ditzaket** (plurale: il capo \"praka\" è al plurale, come in italiano)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ Sapevi già come fare acquisti dal livello A1. Questa lezione è il **livello 2 
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI puro: il capo (NOR) sta A ME (NORI). Al plurale: *geratzen zaizkit* (mi stanno).
+*Geratzen zait* — NOR-NORI puro: il capo (NOR) sta A ME (NORI). Al plurale: *geratzen zaizkit* (mi stanno).
 
 ## Cambiare e restituire
 

@@ -109,11 +109,11 @@ Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva
 
 ## Es dates e es epòques
 
-> *1990**ean** jaio nintzen.* — Neishegui en 1990. (an + *-ean* se eth nombre acabe en consonanta en léger-lo, coma 1990ean; *-an* se acabe en vocau, coma 1982an)
+> *1990**ean** jaio nintzen.* — Neishegui en 1990. (an + *-ean* se eth nombre acabe en consonanta en léger-lo, coma 1990ean; *-an* se acabe en vocau, coma 1982an; sonque *-n* se ja acabe en *-a*, coma 2000n e 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Pendent era sua joenessa demorèc en Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — En aquera epòca non i auie internet.
+> ***Garai hartan** ez zegoen Internetik.* — En aquera epòca non i auie internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Pendent fòrça ans trabalhèc de mèstra.
 
@@ -125,7 +125,7 @@ Fixa-te en er equip complet: *jaio zen / hazi zen* (NOR), *egin zituen / irakast
 
 ## Eth tòn torn: er esquelet
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Passat → present → futur. Tres temps, ua vida: era responsa perfècta a "parla-me de tu".
 

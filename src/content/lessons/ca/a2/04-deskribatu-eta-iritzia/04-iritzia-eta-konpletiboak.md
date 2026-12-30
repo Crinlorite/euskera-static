@@ -145,7 +145,7 @@ Aquestes estructures combinen *argi dago / egia da / garrantzitsua da…* + fras
 | És important que… | *Garrantzitsua da + -tzea* |
 | És veritat que… | *Egia da + -(e)la* |
 | És possible que… | *Posible da + -tzea* |
-| És lògic que… | *Logikoa da + -(e)la* |
+| És lògic que… | *Logikoa da + -tzea* |
 | És interessant… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — És clar que estàs estudiant.
@@ -205,7 +205,7 @@ Per expressar la **causa** ("perquè"), tens dues vies:
 
 1. **No oblidis la doble cara: -ela en afirmatiu, -enik en negatiu d'opinió.**
 2. **El sufix -ela s'enganxa al verb conjugat**, no al participi: *etorriko da → etorriko **dela***.
-3. **Si l'opinió és molt forta, en català fas servir el subjuntiu**; en basc no hi ha una diferència tan marcada: *uste dut ondo dagoela* (crec que està bé) i *ez dut uste ondo dagoenik* (no crec que estigui bé) fan servir sufixos diferents, però no un "subjuntiu" formal.
+3. *Uste dut ondo dagoela* (crec que està bé) i *ez dut uste ondo dagoenik* (no crec que estigui bé) fan servir sufixos diferents, però no un "subjuntiu" formal.
 
 > **Nota pedagògica:** la fórmula *Nire ustez + frase + -lako + frase* és probablement l'eina d'A2 més rendible per opinar i argumentar. Exemple model:
 >

@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'След *hobe litzateke* (по-добре би било) използваме глагола, субстантивиран с *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ exercises:
 
 ## Подчертано отрицателно повелително: *ez ezazu*
 
-В по-официални текстове или когато искаш да подчертаеш забраната, се появява формата с *ezazu*:
+В по-официални текстове или когато искаш да подчертаеш забраната, се появява формата с *ezazu* (само с глаголи, които имат пряко допълнение, като *hartu*; с *etorri* или *geratu* се казва *ez zaitez*):
 
 | Български | Баски |
 |---|---|
@@ -172,7 +174,7 @@ exercises:
 
 - *EZ ERRE* — Пушенето забранено
 - *EZ UKITU* — Не пипай
-- *ARRETA: ZAKURRA. EZ SARTU* — Внимание: куче. Не влизай.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Внимание: куче. Не влизай.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Не вървете по средата на платното.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Моля, не вдигайте шум.
 

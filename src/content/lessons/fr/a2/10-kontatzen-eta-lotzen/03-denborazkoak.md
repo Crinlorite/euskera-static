@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Après dîner, nous sortons nous promener = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "Participe + *ondoren* = après… : afaldu ondoren. (*Afaldu eta gero* est aussi valable.)"
 - id: ex-a2-ko3-fc
   type: flashcards

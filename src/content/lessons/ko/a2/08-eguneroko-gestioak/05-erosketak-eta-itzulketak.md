@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "이 바지 입어봐도 될까요? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = 입어보다. 가능법(ahalera)과 함께 쓰여: probatu **ditzaket**, 어간으로는 **proba ditzaket** (복수형: \"praka\"는 복수형으로 사용됩니다)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — 순수한 NOR-NORI 구문입니다: 옷(NOR)이 나에게(NORI) 맞다. 복수형은 *geratzen zaizkit*(내게 맞는다)입니다.
+*Geratzen zait* — 순수한 NOR-NORI 구문입니다: 옷(NOR)이 나에게(NORI) 맞다. 복수형은 *geratzen zaizkit*(내게 맞는다)입니다.
 
 ## 교환 및 환불
 

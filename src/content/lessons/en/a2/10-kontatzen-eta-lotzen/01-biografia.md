@@ -109,11 +109,11 @@ Last unit of the level — the one for **tying up loose ends**. We'll start with
 
 ## Dates and Eras
 
-> *1990**ean** jaio nintzen.* — I was born in 1990. (year + *-ean* if the number ends in a consonant when you read it, as in 1990ean; *-an* if it ends in a vowel, as in 1982an)
+> *1990**ean** jaio nintzen.* — I was born in 1990. (year + *-ean* if the number ends in a consonant when you read it, as in 1990ean; *-an* if it ends in a vowel, as in 1982an; just *-n* if it already ends in *-a*, as in 2000n and 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — In his/her youth, he/she lived in Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — In those days, there was no internet.
+> ***Garai hartan** ez zegoen Internetik.* — In those days, there was no internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — For many years, she worked as a teacher.
 
@@ -125,7 +125,7 @@ Notice the complete team: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten 
 
 ## Your Turn: The Skeleton
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Past → present → future. Three tenses, one life: the perfect answer to "tell me about yourself".
 

@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: A alege destinația
+    es: 'Unde vom merge?'
   - eu: Txartelak erosiko ditugu
     es: A cumpăra bilete
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Să nu uiți încărcătorul!
   - eu: Aurrekontua zenbatekoa da?
-    es: A stabili bugetul
+    es: 'Cât este bugetul?'
 ---
 
 O călătorie este savurată de două ori: când o trăiești și **când o planifici**. Această lecție este pur viitor aplicat: planul, lista și valiza — cu tot ce ai învățat în unitatea 06 pus în practică.

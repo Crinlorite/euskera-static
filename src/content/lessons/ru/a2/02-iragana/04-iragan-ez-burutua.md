@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "В детстве я играл в футбол = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "Для привычного действия в прошлом: глагол на *-tzen* + вспомогательный глагол в прошедшем времени. *Jokatu* = играть (в какой-либо вид спорта): *futbolean jokatzen nuen*. Подходит и *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

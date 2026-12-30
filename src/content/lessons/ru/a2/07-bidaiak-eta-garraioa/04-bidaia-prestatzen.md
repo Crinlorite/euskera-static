@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Выбрать направление
+    es: 'Куда мы поедем?'
   - eu: Txartelak erosiko ditugu
     es: Купить билеты
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Не забыть зарядное устройство!
   - eu: Aurrekontua zenbatekoa da?
-    es: Определить бюджет
+    es: 'Какой у нас бюджет?'
 ---
 
 Путешествием наслаждаются дважды: когда его проживаешь и **когда его планируешь**. Этот урок — чистое применение будущего времени: план, список и чемодан — со всем, что вы выучили в разделе 06, в реальной работе.

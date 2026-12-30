@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK czas teraźniejszy — daję mu/jej, mówię ci
+title: NOR-NORI-NORK czas teraźniejszy — dałem/am mu/jej, powiedziałem/am ci
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ Czytaj formy, zachowując następującą wewnętrzną kolejność:
 | **d-i-o** | „czas teraźniejszy + [i] + jemu/jej + (on/ona)” | on/ona jemu/jej to |
 | **d-i-gu-te** | „czas teraźniejszy + [i] + nam + oni/one” | oni/one nam to |
 
-> Znacznikami NORI są **-da- (mnie), -zu- (tobie), -o- (jemu/jej), -gu- (nam), -zue- (wam), -e- (im)**.
+> Znacznikami NORI są **-t/-da- (mnie), -zu- (tobie), -o- (jemu/jej), -gu- (nam), -zue- (wam), -e- (im)**.
 
 ## Zgodność z DOPEŁNIENIEM BLIŻSZYM (NOR)
 
@@ -148,7 +148,7 @@ Podmiot w NOR-NORI-NORK jest w ergatywie (tak samo jak w NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander dał Ainarze prezent.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Dziadek opowiedział synowi historię.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Dziadek opowiedział synowi historię.
 
 ## Typowe czasowniki NOR-NORI-NORK
 
@@ -181,7 +181,7 @@ Porównaj trzy typy czasownika „dawać”:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

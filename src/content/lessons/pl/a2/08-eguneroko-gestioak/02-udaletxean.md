@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = dowód osobisty. Reszta jest do walizki z poprzedniego rozdziału 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = dowód osobisty. Reszta jest do walizki z poprzedniego rozdziału 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Chcę umówić wizytę = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = umówić wizytę. Usłyszysz także *txanda eskatu* (poprosić o numerek/kolejkę).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

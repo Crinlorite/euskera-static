@@ -144,7 +144,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 | 지난달 | *Joan den hilean* |
 | 작년 | *Joan den urtean* / *Iaz* |
 | 2년 전 | *Duela bi urte* |
-| 오래 전 | *Aspaldian* / *Duela urte asko* |
+| 오래 전 | *Aspaldi* / *Duela urte asko* |
 | 그때 | *Orduan* |
 | 2010년에 | *2010ean* |
 

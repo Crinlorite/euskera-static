@@ -138,9 +138,9 @@ La comparació cultural passa per aquestes dues paraules:
 
 | Català | Basc |
 |---|---|
-| Tant a X com a Y | *Bai X-(e)an, bai Y-(e)an* |
-| També a X | *X-(e)an ere bai* |
-| Ni a X ni a Y | *Ez X-(e)an, ez Y-(e)an* |
+| Tant a X com a Y | *Bai X (NON), bai Y (NON)* |
+| També a X | *X (NON) ere bai* |
+| Ni a X ni a Y | *Ez X (NON), ez Y (NON)* |
 | No només X, també Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La foguera de Sant Joan se celebra tant a Donostia com a Bilbao.
@@ -174,9 +174,9 @@ Estructura útil:
 | Català | Basc |
 |---|---|
 | En canvi, aquí... | *Hemen, aldiz, ...* |
-| Igual que a X | *X-(e)n bezala* |
+| Igual que a X | *X (NON) bezala* |
 | A diferència de X | *X ez bezala* |
-| És similar a | *Antzekoa da* |
+| És similar a | *X (NOREN) antzekoa da* |
 | És molt diferent | *Oso ezberdina da* |
 
 > **Nota cultural:** les festes basques són un dels temes d'A2 més recurrents en exàmens oficials i converses reals. Compon una **descripció de la teva festa preferida** en cinc frases: quan, on, què s'hi fa, què t'agrada i compara-la amb una altra. És un exercici integrador perfecte.

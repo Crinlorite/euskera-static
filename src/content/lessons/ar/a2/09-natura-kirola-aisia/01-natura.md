@@ -32,7 +32,7 @@ exercises:
   explanation: '*Bidezidorra* = الممر (*bide* + *zidor*، طريق ضيق). من حيث يسير الـ *mendizale* الحقيقي.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: "النهر يمر عبر الوادي = ibaia ___ pasatzen da. (harana + -tik)"
+  prompt: "النهر يمر عبر الوادي = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
   explanation: "*Harana* = الوادي؛ مع اللاحقة *-tik* تصبح: haran**e**tik (بعد حرف ساكن، تُدخل الأسماء العامة حرف ربط -e-؛ قارن مع mendi → menditik)."
 - id: ex-a2-na1-fb2

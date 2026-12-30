@@ -187,7 +187,7 @@ Kàddu yu bare:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Taabal bu ñetti Buur) mooy tund bu gën a njool ci Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika mooy jëf bu gën a mag ngir euskera.
-- *San Fermin festa famatuena da.* — San Fermin mooy màggal bi gën a siiw.
+- *Sanferminak festa famatuenak dira.* — San Fermin mooy màggal bi gën a siiw.
 
 ## Ndimbal bu fàttaliku
 

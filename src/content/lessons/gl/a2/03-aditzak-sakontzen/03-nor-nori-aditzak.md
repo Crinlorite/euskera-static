@@ -141,7 +141,7 @@ Para NOR **plural**:
 |---|---|---|
 | Gústame o cine | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Gústanme as películas | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| Paréceche ben | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Paréceche ben | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Caeulle un libro | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Esquecéronseme as chaves | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK 현재 — 그에게 준다, 너에게 말한다
+title: NOR-NORI-NORK 현재 — 그에게 주었다, 너에게 말했다
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ NOR 단수("그것") 형태 표. 행 = 누구에게 (NORI), 열 = 누가 (NORK):
 | **d-i-o** | "현재 + [i] + 그에게 + (그가)" | 그가 그에게 그것을 |
 | **d-i-gu-te** | "현재 + [i] + 우리에게 + 그들이" | 그들이 우리에게 그것을 |
 
-> NORI 표시는 <strong>-da- (나에게), -zu- (너에게), -o- (그에게), -gu- (우리에게), -zue- (너희에게), -e- (그들에게)</strong>입니다.
+> NORI 표시는 <strong>-t/-da- (나에게), -zu- (너에게), -o- (그에게), -gu- (우리에게), -zue- (너희에게), -e- (그들에게)</strong>입니다.
 
 ## 목적어(NOR)와의 일치
 
@@ -148,7 +148,7 @@ NOR-NORI-NORK의 주어는 (NOR-NORK에서처럼) 능격입니다:
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander가 Ainara에게 선물을 하나 주었습니다.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — 할아버지가 아들에게 이야기를 하나 들려주었습니다.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — 할아버지가 아들에게 이야기를 하나 들려주었습니다.
 
 ## 대표적인 NOR-NORI-NORK 동사
 
@@ -181,7 +181,7 @@ NOR-NORI-NORK의 주어는 (NOR-NORK에서처럼) 능격입니다:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

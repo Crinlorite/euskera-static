@@ -36,6 +36,8 @@ exercises:
   prompt: Liggéey bu genn-wàllu bés = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = bésu liggéey. *Lanaldi erdiko lana* = liggéey bu genn-wàllu bés.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Fàttalikul sufiks bii ci A1 — jur na metiye:
 |---|---|
 | Lan ngay liggéey? | *Zertan egiten duzu lan?* |
 | Ci biro laay liggéeye | *Bulego batean lan egiten dut* |
-| Sama bopp laay liggéeyal | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Sama bopp laay liggéeyal | *Autonomoa naiz* |
 | Amuma liggéey | *Langabezian nago* |
 | Maa ngi ci kongé feebar | *Bajan nago* |
 | Am naa kontra bu amul àpp | *Kontratu mugagabea daukat* |

@@ -45,6 +45,7 @@ exercises:
   prompt: No sé qui és = ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**. El *da* es converteix en *den*.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). Les dues formes valen per a "si té".'
 - id: ex-a2-ko2-fc
   type: flashcards

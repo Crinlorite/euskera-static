@@ -36,6 +36,8 @@ exercises:
   prompt: Feina a mitja jornada = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = jornada laboral. *Lanaldi erdiko lana* = feina a mitja jornada.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Recorda aquest sufix de l'A1 — productiu en oficis:
 |---|---|
 | De què treballes? | *Zertan egiten duzu lan?* |
 | Treballo en una oficina | *Bulego batean lan egiten dut* |
-| Soc autònom/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Soc autònom/a | *Autonomoa naiz* |
 | Estic a l'atur | *Langabezian nago* |
 | Estic de baixa | *Bajan nago* |
 | Tinc un contracte indefinit | *Kontratu mugagabea daukat* |

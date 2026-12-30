@@ -91,7 +91,7 @@ exercises:
 | | قميص بولو | *poloa* |
 | سراويل | سروال | *galtzak* / *prakak* |
 | | جينز | *bakeroak* |
-| | لباس ضيّق (ليغنز) | *galtza estuak* |
+| | لباس ضيّق (ليغنز) | *galtza elastikoak* |
 | تنانير وفساتين | تنورة | *gona* |
 | | فستان | *soineko* |
 | معاطف | كنزة | *jertsea* |

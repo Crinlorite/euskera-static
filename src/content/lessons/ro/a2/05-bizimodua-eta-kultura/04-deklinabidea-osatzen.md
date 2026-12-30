@@ -38,11 +38,13 @@ exercises:
   prompt: Spre munte = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* indică o direcție aproximativă („spre”). *Mendirantz* = spre munte.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Din cauza prietenului = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "Cazul motivativ NORENGATIK. La singular merge cu sau fără *-ren-*: *lagunarengatik* = *lagunagatik* = din cauza prietenului. La plural, *-engatik*: *lagunengatik* = din cauza prietenilor."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "pentru (destinatar, NORENTZAT)" }
     - { eu: "-(r)aino", es: "până la (NORAINO)" }
     - { eu: "-(r)antz", es: "spre (NORANTZ)" }
-    - { eu: "-engatik", es: "din cauza (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "din cauza (NORENGATIK)" }
     - { eu: "-(e)ko", es: "de (loc/timp, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "pentru mine" }
     - { eu: "guretzat", es: "pentru noi" }
@@ -138,7 +140,7 @@ Această lecție integratoare recapitulează **patru declinări noi** pe care A2
 
 ## ZERGATIK / NORENGATIK — din cauza (motivativ)
 
-Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un substantiv: **-engatik**.
+Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un substantiv: **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*).
 
 | Substantiv | Formă | Română |
 |---|---|---|
@@ -156,7 +158,7 @@ Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un subs
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — De ce ai făcut asta? — Pentru tine.
 
-> **Notă:** fă distincția între *-engatik* (cauză: „din cauza / datorită / de dragul”) și *-rentzat* (destinatar: „pentru”). *zuregatik egin dut* = am făcut-o **din cauza ta** (sau **de dragul tău** / **datorită ție**); *zuretzat egin dut* = am făcut-o **pentru** tine.
+> **Notă:** fă distincția între *-gatik* (cauză: „din cauza / datorită / de dragul”) și *-rentzat* (destinatar: „pentru”). *zuregatik egin dut* = am făcut-o **din cauza ta** (sau **de dragul tău** / **datorită ție**); *zuretzat egin dut* = am făcut-o **pentru** tine.
 
 ## NONGO / NOIZKO — din ce loc / moment
 
@@ -190,13 +192,13 @@ Ai văzut deja *NON* (-an: în) la A1. **NONGO** și **NOIZKO** transformă un l
 | NORENTZAT | -rentzat | pentru cine? | *Garazirentzat* |
 | NORAINO | -raino | până unde? | *Bilboraino* |
 | NORANTZ | -rantz | spre unde? | *etxerantz* |
-| NORENGATIK | -engatik | din cauza cui/a ce? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | din cauza cui/a ce? | *euriagatik* |
 | NONGO | -ko | de unde (atribut)? | *Donostiako* |
 | NOIZKO | -ko / -go | de când? | *gaurko, atzoko, oraingo* |
 
 ## Mini-text integrator
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Recapitulare vizuală: roza de la A2
 

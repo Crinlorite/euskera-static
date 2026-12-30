@@ -144,7 +144,7 @@ exercises:
 | الشهر الماضي | *Joan den hilean* |
 | العام الماضي | *Joan den urtean* / *Iaz* |
 | قبل عامين | *Duela bi urte* |
-| منذ وقت طويل | *Aspaldian* / *Duela urte asko* |
+| منذ وقت طويل | *Aspaldi* / *Duela urte asko* |
 | حينها / آنذاك | *Orduan* |
 | في عام 2010 | *2010ean* |
 

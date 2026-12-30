@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Can I try on these pants? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = to try on. With *ahalera* (the potential mood): probatu **ditzaket** or, with the root, **proba ditzaket** (plural: the garment \"praka\" is plural, just like \"trousers\" in English)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — Pure NOR-NORI: the garment (NOR) fits ME (NORI). In the plural: *geratzen zaizkit* (they fit me).
+*Geratzen zait* — Pure NOR-NORI: the garment (NOR) fits ME (NORI). In the plural: *geratzen zaizkit* (they fit me).
 
 ## Exchanging and returning
 

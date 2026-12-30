@@ -185,7 +185,7 @@ Dous verbos moi frecuentes manteñen a forma **sintética** en pasado, igual que
 
 ## Mini-narración
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Fíxate como se mesturan formas NOR (*joan ziren, egon ziren*) e NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). As dúas leccións combínanse para narrar.
 

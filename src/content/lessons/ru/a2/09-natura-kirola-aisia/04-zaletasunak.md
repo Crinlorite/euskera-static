@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + глагол с окончанием *-tzea*: (asko) gustatzen zait sukalda**tzea**. В последнем варианте перепутана схема NOR-NORI (*zait*, а не *naiz*).'
+  explanation: '*Gustatzen zait* + глагол с окончанием *-tzea*: (asko) gustatzen zait kozina**tzea**. В последнем варианте перепутана схема NOR-NORI (*zait*, а не *naiz*).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Мне нравится фотографировать = argazkiak ___ gustatzen zait."

@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Можно примерить эти брюки? = *praka hauek* ___ *ditzaket*?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = примерять. С ahalera: probatu **ditzaket** или, с основой, **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ exercises:
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — чистый NOR-NORI: одежда (NOR) оказывается мне мала, велика или впору (NORI: МНЕ). Во множественном числе: *geratzen zaizkit* (сидят на мне).
+*Geratzen zait* — чистый NOR-NORI: одежда (NOR) оказывается мне мала, велика или впору (NORI: МНЕ). Во множественном числе: *geratzen zaizkit* (сидят на мне).
 
 ## Обмен и возврат
 

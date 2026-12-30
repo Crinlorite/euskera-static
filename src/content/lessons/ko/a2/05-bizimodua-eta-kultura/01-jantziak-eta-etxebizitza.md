@@ -91,7 +91,7 @@ A1 레벨에서는 **의류**와 **집**에 대한 기본 어휘를 배웠습니
 | | 폴로셔츠 | *poloa* |
 | 바지류 | 바지 | *galtzak* / *prakak* |
 | | 청바지 | *bakeroak* |
-| | 레깅스 | *galtza estuak* |
+| | 레깅스 | *galtza elastikoak* |
 | 치마 및 원피스 | 치마 | *gona* |
 | | 원피스 | *soineko* |
 | 외투류 | 스웨터 | *jertsea* |

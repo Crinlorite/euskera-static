@@ -138,9 +138,9 @@ Méngale ci aada jaare na ci ñaari baat yii:
 
 | Wolof | Euskera |
 |---|---|
-| Ci X ak ci Y, ñoom ñaar | *Bai X-(e)an, bai Y-(e)an* |
-| Ci X itam | *X-(e)an ere bai* |
-| Du ci X, du ci Y | *Ez X-(e)an, ez Y-(e)an* |
+| Ci X ak ci Y, ñoom ñaar | *Bai X (NON), bai Y (NON)* |
+| Ci X itam | *X (NON) ere bai* |
+| Du ci X, du ci Y | *Ez X (NON), ez Y (NON)* |
 | Du X rekk, Y itam | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Taalu San Juan dañu koy màggal ci Donostia ak ci Bilbao, ñoom ñaar.
@@ -174,9 +174,9 @@ Anam bu am njariñ:
 | Wolof | Euskera |
 |---|---|
 | Waaye fii... | *Hemen, aldiz, ...* |
-| Ni ci X | *X-(e)n bezala* |
+| Ni ci X | *X (NON) bezala* |
 | Wuuteek X | *X ez bezala* |
-| Niroo na ak | *Antzekoa da* |
+| Niroo na ak | *X (NOREN) antzekoa da* |
 | Wuute na lool | *Oso ezberdina da* |
 
 > **Kàddu ci aada:** xew yu Bask bokk nañu ci téema A2 yu gën a dellu ci egzame yu ofisel ak ci waxtaan yu dëgg. Bindal **melal sa xew bu la gën a neex** ci juróomi kàddu: kañ, fan, lan lañuy def, lan la neex, te méngaleel ko ak beneen. Egzersis bu boole bu baax la.

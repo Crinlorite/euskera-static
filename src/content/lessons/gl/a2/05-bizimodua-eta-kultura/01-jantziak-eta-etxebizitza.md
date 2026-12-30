@@ -91,7 +91,7 @@ No A1 viches o vocabulario básico de **roupa** e **casa**. No A2 amplías a rex
 | | polo | *poloa* |
 | Pantalóns | pantalóns | *galtzak* / *prakak* |
 | | vaqueiros | *bakeroak* |
-| | mallas | *galtza estuak* |
+| | mallas | *galtza elastikoak* |
 | Saias e vestidos | saia | *gona* |
 | | vestido | *soineko* |
 | Abrigos | xersei | *jertsea* |

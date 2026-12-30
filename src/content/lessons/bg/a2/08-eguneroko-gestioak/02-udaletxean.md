@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = личната карта. Останалото е за куфара от предишния раздел 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = личната карта. Останалото е за куфара от предишния раздел 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Искам да си запиша час = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = записвам си час. Ще го чуеш и като *txanda eskatu* (вземам номер/ред).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

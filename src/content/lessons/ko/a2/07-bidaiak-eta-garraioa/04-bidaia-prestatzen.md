@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: 목적지 고르기
+    es: '우리 어디로 갈까요?'
   - eu: Txartelak erosiko ditugu
     es: 표 사기
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: 충전기 잊지 않기!
   - eu: Aurrekontua zenbatekoa da?
-    es: 예산 정하기
+    es: '예산은 얼마인가요?'
 ---
 
 여행은 두 번 즐길 수 있습니다. 직접 경험할 때와 **계획할 때**죠. 이번 과는 순수한 응용 미래 시제입니다. 계획, 목록, 그리고 여행 가방까지, 06단원에서 배운 모든 것을 실제로 활용해 볼 거예요.

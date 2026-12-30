@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + verbe en *-tzea* : (asko) gustatzen zait sukalda**tzea**. La dernière option confond le NOR-NORI (*zait*, et non *naiz*).'
+  explanation: '*Gustatzen zait* + verbe en *-tzea* : (asko) gustatzen zait kozina**tzea**. La dernière option confond le NOR-NORI (*zait*, et non *naiz*).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "J'aime prendre des photos = argazkiak ___ gustatzen zait."

@@ -91,7 +91,7 @@ exercises:
 | | POLO衫 | *poloa* |
 | 裤子类 | 裤子 | *galtzak* / *prakak* |
 | | 牛仔裤 | *bakeroak* |
-| | 紧身裤 | *galtza estuak* |
+| | 紧身裤 | *galtza elastikoak* |
 | 裙子与连衣裙 | 裙子 | *gona* |
 | | 连衣裙 | *soineko* |
 | 外套类 | 毛衣 | *jertsea* |

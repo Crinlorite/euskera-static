@@ -35,6 +35,7 @@ exercises:
   prompt: فاتنا قطار العودة = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'صيغة NOR-NORK في الماضي، ضمير "نحن": **genuen**. الحكاية الكلاسيكية في كل رحلة تستحق الذكر.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

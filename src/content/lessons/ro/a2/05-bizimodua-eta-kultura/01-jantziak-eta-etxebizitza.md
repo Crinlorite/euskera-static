@@ -91,7 +91,7 @@ La A1 ai văzut vocabularul de bază pentru **haine** și **casă**. La A2, îl 
 | | tricou polo | *poloa* |
 | Pantaloni | pantaloni | *galtzak* / *prakak* |
 | | blugi | *bakeroak* |
-| | colanți | *galtza estuak* |
+| | colanți | *galtza elastikoak* |
 | Fuste și rochii | fustă | *gona* |
 | | rochie | *soineko* |
 | Haine de exterior | pulover | *jertsea* |

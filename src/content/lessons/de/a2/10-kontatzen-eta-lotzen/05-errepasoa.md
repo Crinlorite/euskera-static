@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Vergangenheit + *-nean* (temporal) + *ohi* (Gewohnheit): *txikia nintzen**ean**, joan **ohi** nintzen*. Zwei Teile aus der Einheit, zusammengefügt.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

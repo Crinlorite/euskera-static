@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = quina és la contrasenya del wifi? La pregunta més feta del segle XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: T'he enviat un correu electrònic = posta ___ bat bidali dizut.
+  prompt: T'he enviat un correu electrònic = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = el correu electrònic (també sentiràs *emaila*, és clar).'
+  explanation: '*Posta / mezu elektronikoa* = el correu electrònic (també sentiràs *emaila*, és clar).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Cal descarregar l'aplicació = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ Del paper al píxel: la lliçó de **tecnologia quotidiana**. Vocabulari que fas
 
 | Català | Basc |
 |---|---|
-| La xarxa / internet | *sarea / internet* |
+| La xarxa / internet | *sarea / Internet* |
 | El wifi | *wifia* |
 | El correu electrònic | *posta elektronikoa* |
 | L'usuari | *erabiltzailea* |

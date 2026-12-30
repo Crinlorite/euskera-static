@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'După *hobe litzateke* (ar fi mai bine) folosim verbul nominalizat în *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ Cea mai simplă formă și cea pe care o vei folosi cel mai des:
 
 ## Imperativul negativ emfatic: *ez ezazu*
 
-În texte mai formale sau când vrei să accentuezi interdicția, apare forma cu *ezazu*:
+În texte mai formale sau când vrei să accentuezi interdicția, apare forma cu *ezazu* (doar cu verbe care au complement direct, ca *hartu*; cu *etorri* sau *geratu* se spune *ez zaitez*):
 
 | Română | Bască |
 |---|---|
@@ -172,7 +174,7 @@ Expresii tipice pe care le vei vedea în baruri, parcuri, autobuze:
 
 - *EZ ERRE* — Nu fumați
 - *EZ UKITU* — Nu atingeți
-- *ARRETA: ZAKURRA. EZ SARTU* — Atenție: câine. Nu intrați.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Atenție: câine. Nu intrați.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Nu mergeți pe mijlocul carosabilului.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Vă rugăm, nu faceți zgomot.
 

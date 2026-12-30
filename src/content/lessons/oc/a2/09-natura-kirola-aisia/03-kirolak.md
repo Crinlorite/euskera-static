@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Sèi nadar pro ben = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = nadar; damb *jakin*: igeri dakit (sèi nadar); tanben *igerian dakit*. Com *hitz egiten dakit* — abilitats damb JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards

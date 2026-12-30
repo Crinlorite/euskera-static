@@ -91,7 +91,7 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | | pòlo | *poloa* |
 | Pantalons | pantalons | *galtzak* / *prakak* |
 | | texans | *bakeroak* |
-| | malhes | *galtza estuak* |
+| | malhes | *galtza elastikoak* |
 | Gones e vestits | gona | *gona* |
 | | vestit | *soineko* |
 | Abrics | jersei | *jertsea* |

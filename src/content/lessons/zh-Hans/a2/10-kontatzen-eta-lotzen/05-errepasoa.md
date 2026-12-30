@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: '过去时 + *-nean* (时间) + *ohi* (习惯): *txikia nintzen**ean***, *joan **ohi** nintzen*。本单元的两个知识点结合在一起。'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

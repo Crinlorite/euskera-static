@@ -35,6 +35,7 @@ exercises:
   prompt: فاتنا التران ديال الرجوع = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK ف الماضي، حنا: **genuen**. الحكاية المعروفة ف أي سفر كيستاهل.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

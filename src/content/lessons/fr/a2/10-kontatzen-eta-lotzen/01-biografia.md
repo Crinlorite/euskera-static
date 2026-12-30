@@ -109,11 +109,11 @@ Dernière unité du niveau — celle où l'on **fait le point**. Nous commençon
 
 ## Les dates et les époques
 
-> *1990**ean** jaio nintzen.* — Je suis né en 1990. (année + *-ean* si le nombre se termine par une consonne à la lecture, comme 1990ean ; *-an* s'il se termine par une voyelle, comme 1982an)
+> *1990**ean** jaio nintzen.* — Je suis né en 1990. (année + *-ean* si le nombre se termine par une consonne à la lecture, comme 1990ean ; *-an* s'il se termine par une voyelle, comme 1982an ; seulement *-n* s'il se termine déjà par *-a*, comme 2000n et 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Dans sa jeunesse, il a vécu à Pampelune.
 >
-> ***Garai hartan** ez zegoen internetik.* — À cette époque, il n'y avait pas d'internet.
+> ***Garai hartan** ez zegoen Internetik.* — À cette époque, il n'y avait pas d'internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Pendant de nombreuses années, elle a travaillé comme professeure.
 
@@ -125,7 +125,7 @@ Remarque l'équipe au complet : *jaio zen / hazi zen* (NOR), *egin zituen / irak
 
 ## À ton tour : le squelette
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Passé → présent → futur. Trois temps, une vie : la réponse parfaite à « parle-moi de toi ».
 

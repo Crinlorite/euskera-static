@@ -187,7 +187,7 @@ exercises:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia（三王台）是巴斯克地区最高的山。
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika 是支持巴斯克语的最大型活动。
-- *San Fermin festa famatuena da.* — 圣费尔明节是最著名的节日。
+- *Sanferminak festa famatuenak dira.* — 圣费尔明节是最著名的节日。
 
 ## 记忆技巧
 

@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Puc deixar un missatge? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al]
+  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
   explanation: "*Mezua utzi* = deixar un missatge. Amb el *dezaket* (puc) de l'ahalera que ja coneixes, el verb va en arrel: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

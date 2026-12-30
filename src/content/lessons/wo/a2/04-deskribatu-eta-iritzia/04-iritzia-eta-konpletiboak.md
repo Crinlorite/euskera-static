@@ -145,7 +145,7 @@ Mbind yii di boole *argi dago / egia da / garrantzitsua da…* + kàddu ak -ela 
 | Am na solo… | *Garrantzitsua da + -tzea* |
 | Dëgg la ne… | *Egia da + -(e)la* |
 | Mën na… | *Posible da + -tzea* |
-| Dëppoo na ne… | *Logikoa da + -(e)la* |
+| Dëppoo na ne… | *Logikoa da + -tzea* |
 | Neex na… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Leer na ne yaa ngi jàng.
@@ -205,7 +205,7 @@ Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 
 1. **Bul fàtte ñaari wàll: -ela ci dëggal, -enik ci negasooŋ bu xalaat.**
 2. **Sufiks -ela taq na ci jëf bu ñu soppi**, du ci partisip (participe): *etorriko da → etorriko **dela***.
-3. **Bu xalaat bi di gën a dëgër, yenn làkk dañuy jëfandikoo subjonctif**, ci euskera amul wuute bu metti: *uste dut ondo dagoela* (foog naa ne baax na) ak *ez dut uste ondo dagoenik* (fooguma ne baax na) ay sufiks yu wuute lañu, waaye du melo bu formal bu noonu.
+3. *Uste dut ondo dagoela* (foog naa ne baax na) ak *ez dut uste ondo dagoenik* (fooguma ne baax na) ay sufiks yu wuute lañu, waaye du melo bu formal bu noonu.
 
 > **Kàddu ci njàng:** kàddu *Nire ustez + kàddu + -lako + kàddu* mooy jumtukaay bu A2 bi gën a am njariñ ngir wax sa xalaat ak sa ngirte. Misaal:
 >

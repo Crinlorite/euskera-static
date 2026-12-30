@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = der Personalausweis. Der Rest gehört in den Koffer aus der vorigen Einheit 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = der Personalausweis. Der Rest gehört in den Koffer aus der vorigen Einheit 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Ich möchte einen Termin vereinbaren = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = einen Termin vereinbaren. Du wirst es auch als *txanda eskatu* hören (nach einer Wartenummer fragen).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

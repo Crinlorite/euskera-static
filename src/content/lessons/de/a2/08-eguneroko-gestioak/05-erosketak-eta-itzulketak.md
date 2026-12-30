@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Kann ich diese Hose anprobieren? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = anprobieren. Mit Ahalera: probatu **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: „praka“ steht im Baskischen im Plural, auch wenn es nur eine Hose ist)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — reines NOR-NORI: das Kleidungsstück (NOR) passt MIR (NORI). Im Plural: *geratzen zaizkit* (sie passen mir).
+*Geratzen zait* — reines NOR-NORI: das Kleidungsstück (NOR) passt MIR (NORI). Im Plural: *geratzen zaizkit* (sie passen mir).
 
 ## Umtauschen und zurückgeben
 

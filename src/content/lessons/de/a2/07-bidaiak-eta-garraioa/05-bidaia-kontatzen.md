@@ -35,6 +35,7 @@ exercises:
   prompt: Wir haben den Zug für die Rückfahrt verpasst = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK in der Vergangenheit, wir: **genuen**. Die klassische Anekdote jeder guten Reise.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

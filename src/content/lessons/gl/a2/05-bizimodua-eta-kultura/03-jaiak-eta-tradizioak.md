@@ -138,9 +138,9 @@ A comparación cultural pasa por estas dúas palabras:
 
 | Galego | Éuscaro |
 |---|---|
-| Tanto en X como en Y | *Bai X-(e)an, bai Y-(e)an* |
-| Tamén en X | *X-(e)an ere bai* |
-| Nin en X nin en Y | *Ez X-(e)an, ez Y-(e)an* |
+| Tanto en X como en Y | *Bai X (NON), bai Y (NON)* |
+| Tamén en X | *X (NON) ere bai* |
+| Nin en X nin en Y | *Ez X (NON), ez Y (NON)* |
 | Non só X, tamén Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — A fogueira de San Xoán celébrase tanto en Donostia como en Bilbao.
@@ -174,9 +174,9 @@ Estrutura útil:
 | Galego | Éuscaro |
 |---|---|
 | En troques, aquí... | *Hemen, aldiz, ...* |
-| Igual que en X | *X-(e)n bezala* |
+| Igual que en X | *X (NON) bezala* |
 | A diferenza de X | *X ez bezala* |
-| É similar a | *Antzekoa da* |
+| É similar a | *X (NOREN) antzekoa da* |
 | É moi distinto | *Oso ezberdina da* |
 
 > **Nota cultural:** as festas vascas son un dos temas A2 máis recorrentes en exames oficiais e conversas reais. Compón unha **descrición da túa propia festa favorita** en cinco frases: cando, onde, que se fai, que che gusta e compáraa con outra. É un exercicio integrador perfecto.

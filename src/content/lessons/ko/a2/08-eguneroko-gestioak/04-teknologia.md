@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = 와이파이 비밀번호가 뭐예요? 21세기에 가장 많이 하는 질문입니다.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: 이메일을 보냈습니다 = posta ___ bat bidali dizut.
+  prompt: 이메일을 보냈습니다 = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = 이메일 (물론 *emaila*라고도 합니다).'
+  explanation: '*Posta / mezu elektronikoa* = 이메일 (물론 *emaila*라고도 합니다).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: 애플리케이션을 다운로드해야 합니다 = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ exercises:
 
 | 한국어 | 바스크어 |
 |---|---|
-| 네트워크 / 인터넷 | *sarea / internet* |
+| 네트워크 / 인터넷 | *sarea / Internet* |
 | 와이파이 | *wifia* |
 | 이메일 | *posta elektronikoa* |
 | 사용자 | *erabiltzailea* |

@@ -138,9 +138,9 @@ Il confronto culturale passa attraverso queste due parole:
 
 | Italiano | Basco |
 |---|---|
-| Sia in X che in Y | *Bai X-(e)an, bai Y-(e)an* |
-| Anche in X | *X-(e)an ere bai* |
-| Né in X né in Y | *Ez X-(e)an, ez Y-(e)an* |
+| Sia in X che in Y | *Bai X (NON), bai Y (NON)* |
+| Anche in X | *X (NON) ere bai* |
+| Né in X né in Y | *Ez X (NON), ez Y (NON)* |
 | Non solo X, ma anche Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Il falò di San Giovanni si celebra sia a Donostia che a Bilbao.
@@ -174,9 +174,9 @@ Struttura utile:
 | Italiano | Basco |
 |---|---|
 | Invece, qui... | *Hemen, aldiz, ...* |
-| Come in X | *X-(e)n bezala* |
+| Come in X | *X (NON) bezala* |
 | A differenza di X | *X ez bezala* |
-| È simile a | *Antzekoa da* |
+| È simile a | *X (NOREN) antzekoa da* |
 | È molto diverso | *Oso ezberdina da* |
 
 > **Nota culturale:** le feste basche sono uno degli argomenti A2 più ricorrenti negli esami ufficiali e nelle conversazioni reali. Componi una **descrizione della tua festa preferita** in cinque frasi: quando, dove, cosa si fa, cosa ti piace e confrontala con un'altra. È un esercizio di integrazione perfetto.

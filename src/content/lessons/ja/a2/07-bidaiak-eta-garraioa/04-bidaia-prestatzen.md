@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: 行き先を選ぶ
+    es: 'どこへ行きますか？'
   - eu: Txartelak erosiko ditugu
     es: 切符を買う
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: 充電器を忘れない！
   - eu: Aurrekontua zenbatekoa da?
-    es: 予算を決める
+    es: '予算はいくらですか？'
 ---
 
 旅行は2度楽しめます。体験するときと、**計画を立てるとき**です。このレッスンは未来形の応用そのものです。計画、リスト、スーツケースなど、ユニット06で学んだことを実際に使ってみましょう。

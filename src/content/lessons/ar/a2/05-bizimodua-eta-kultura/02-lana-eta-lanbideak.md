@@ -36,6 +36,8 @@ exercises:
   prompt: عمل بدوام جزئي = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = يوم عمل / دوام. *Lanaldi erdiko lana* = عمل بدوام جزئي.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ exercises:
 |---|---|
 | في ماذا تعمل؟ | *Zertan egiten duzu lan?* |
 | أعمل في مكتب | *Bulego batean lan egiten dut* |
-| أنا أعمل لحسابي الخاص | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| أنا أعمل لحسابي الخاص | *Autonomoa naiz* |
 | أنا عاطل عن العمل | *Langabezian nago* |
 | أنا في إجازة مرضية | *Bajan nago* |
 | لدي عقد غير محدد المدة | *Kontratu mugagabea daukat* |

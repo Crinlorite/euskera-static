@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = eth DNI. Era rèsta ei entara maleta dera unitat anteriora 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = eth DNI. Era rèsta ei entara maleta dera unitat anteriora 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Vòi demanar un rendètz-vos = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = demanar un rendètz-vos. Tanben ac sentiràs coma *txanda eskatu* (demanar torn).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

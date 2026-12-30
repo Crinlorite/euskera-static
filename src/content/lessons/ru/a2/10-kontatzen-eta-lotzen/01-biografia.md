@@ -109,11 +109,11 @@ exercises:
 
 ## Даты и эпохи
 
-> *1990**ean** jaio nintzen.* — Я родился/родилась в 1990 году. (год + *-ean*, если число при чтении оканчивается на согласную, как 1990ean; *-an*, если на гласную, как 1982an)
+> *1990**ean** jaio nintzen.* — Я родился/родилась в 1990 году. (год + *-ean*, если число при чтении оканчивается на согласную, как 1990ean; *-an*, если на гласную, как 1982an; только *-n*, если уже оканчивается на *-a*, как 2000n и 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — В молодости он/она жил/жила в Памплоне.
 >
-> ***Garai hartan** ez zegoen internetik.* — В ту эпоху не было интернета.
+> ***Garai hartan** ez zegoen Internetik.* — В ту эпоху не было интернета.
 >
 > ***Urte askoan** irakasle ibili zen.* — В течение многих лет он/она работал(а) учителем.
 
@@ -125,7 +125,7 @@ exercises:
 
 ## Ваша очередь: структура
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Прошлое → настоящее → будущее. Три времени, одна жизнь: идеальный ответ на «расскажи о себе».
 

@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Tànn barab bi ñuy jëm
+    es: 'Fan lanuy dem?'
   - eu: Txartelak erosiko ditugu
     es: Jënd tike
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Bul fàtte sarsëer bi!
   - eu: Aurrekontua zenbatekoa da?
-    es: Tëral kontu xaalis
+    es: 'Ñaata la bidsee bi?'
 ---
 
 Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàng bii, futir (futur) bu jëfandikoo rekk la: plaan bi, lisiit bi ak valiis bi — ak lépp nga jàngoon ca unite 06, di liggéey ci dëgg.

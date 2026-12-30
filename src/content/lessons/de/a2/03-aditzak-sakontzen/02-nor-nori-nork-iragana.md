@@ -169,12 +169,12 @@ Eine A2-Erzählung mischt die drei Muster:
 | *Erosi zuen* | NOR-NORK Vergangenheit |
 | *Kontatu zidan* | NOR-NORI-NORK Vergangenheit |
 
-> **Tipp:** Wenn der Satz auf die Frage „Was hat er/sie getan?“ antwortet → NOR-NORK (*dut/nuen*). Wenn er auf „Was hat er/sie wem getan?“ antwortet → NOR-NORI-NORK (*diot/nion*). Wenn er auf „Was ist ihm/ihr passiert?“ ohne Akkusativobjekt antwortet → NOR (*naiz/nintzen*).
+> **Tipp:** Sagt der Satz, was jemand gekauft, gesehen oder gemacht hat → NOR-NORK (*dut/nuen*). Sagt er außerdem, wem → NOR-NORI-NORK (*diot/nion*). Sagt er nur, dass jemand gekommen, gegangen oder gefallen ist → NOR (*naiz/nintzen*).
 
 ## Häufige Fallen
 
 1. **Unterscheide *zion* (Hilfsverb „es ihm/ihr“, Vergangenheit: *eman zion* = er/sie gab es ihm/ihr) von *zen* (er/sie/es war, Vergangenheit).** Sie klingen ähnlich; der Kontext und das Vorhandensein von Objekt + Empfänger helfen dir.
-2. **Die Verneinung steht mit *ez* davor**: *Ez nion ezer esan* (ich habe ihm/ihr nichts gesagt). Bei einem verneinten Objekt erscheint *-rik*: *Ez nion liburu**rik** eman*.
+2. **Die Verneinung steht mit *ez* davor**: *Ez nion ezer esan* (ich habe ihm/ihr nichts gesagt). Für „kein“ erscheint *-rik*: *Ez nion liburu**rik** eman*.
 3. **Um auf A2-Niveau zu sprechen**, reichen dir **nion, zion, zidan, nizun**. Die anderen Felder erkennt man beim Lesen.
 
 > **Pädagogischer Hinweis:** Die Tabelle für NOR-NORI-NORK in der Vergangenheit ist dicht, aber ihr Nutzen ist enorm: Sie eröffnet dir die Erzählung mit drei Argumenten, was in jeder Geschichte sehr häufig vorkommt. Wenn du dir nur ein Modellverb merkst (zum Beispiel *eman*), lassen sich die anderen Formen ableiten.

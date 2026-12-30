@@ -91,7 +91,7 @@ exercises:
 | | поло | *poloa* |
 | Брюки | брюки | *galtzak* / *prakak* |
 | | джинсы | *bakeroak* |
-| | леггинсы | *galtza estuak* |
+| | леггинсы | *galtza elastikoak* |
 | Юбки и платья | юбка | *gona* |
 | | платье | *soineko* |
 | Верхняя одежда | свитер | *jertsea* |

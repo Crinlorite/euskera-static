@@ -38,11 +38,13 @@ exercises:
   prompt: Vers la montagne = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* indique une direction approximative ("vers"). *Mendirantz* = vers la montagne.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "À cause de l'ami = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "Cas causal NORENGATIK. Au singulier, avec ou sans *-ren-* : *lagunarengatik* = *lagunagatik* = à cause de l'ami. Au pluriel, *-engatik* : *lagunengatik* = à cause des amis."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "pour (destinataire, NORENTZAT)" }
     - { eu: "-(r)aino", es: "jusqu'à (NORAINO)" }
     - { eu: "-(r)antz", es: "vers (NORANTZ)" }
-    - { eu: "-engatik", es: "à cause de (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "à cause de (NORENGATIK)" }
     - { eu: "-(e)ko", es: "de (lieu/temps, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "pour moi" }
     - { eu: "guretzat", es: "pour nous" }
@@ -138,7 +140,7 @@ Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** q
 
 ## ZERGATIK / NORENGATIK — à cause de (causal)
 
-Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom : **-engatik**.
+Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom : **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*).
 
 | Nom | Forme | Français |
 |---|---|---|
@@ -156,7 +158,7 @@ Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Pourquoi as-tu fait ça ? — Pour toi.
 
-> **Note :** distinguez *-engatik* (cause : « à cause de », « pour ») de *-rentzat* (destinataire : « pour »). En français, « pour » couvre les deux sens ; les exemples lèvent l'ambiguïté : *zuregatik egin dut* = je l'ai fait **à cause de** toi ; *zuretzat egin dut* = je l'ai fait **pour** toi.
+> **Note :** distinguez *-gatik* (cause : « à cause de », « pour ») de *-rentzat* (destinataire : « pour »). En français, « pour » couvre les deux sens ; les exemples lèvent l'ambiguïté : *zuregatik egin dut* = je l'ai fait **à cause de** toi ; *zuretzat egin dut* = je l'ai fait **pour** toi.
 
 ## NONGO / NOIZKO — de quel lieu / moment
 
@@ -190,13 +192,13 @@ Vous avez déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO*
 | NORENTZAT | -rentzat | pour qui ? | *Garazirentzat* |
 | NORAINO | -raino | jusqu'où ? | *Bilboraino* |
 | NORANTZ | -rantz | vers où ? | *etxerantz* |
-| NORENGATIK | -engatik | à cause de qui/quoi ? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | à cause de qui/quoi ? | *euriagatik* |
 | NONGO | -ko | d'où (attribut) ? | *Donostiako* |
 | NOIZKO | -ko / -go | de quand ? | *gaurko, atzoko, oraingo* |
 
 ## Mini-texte de synthèse
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Révision visuelle : la rose du A2
 

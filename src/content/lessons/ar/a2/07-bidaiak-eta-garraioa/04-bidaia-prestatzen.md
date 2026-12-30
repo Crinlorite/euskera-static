@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: اختيار الوجهة
+    es: 'إلى أين سنذهب؟'
   - eu: Txartelak erosiko ditugu
     es: شراء التذاكر
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: لا تنس الشاحن!
   - eu: Aurrekontua zenbatekoa da?
-    es: تحديد الميزانية
+    es: 'كم تبلغ الميزانية؟'
 ---
 
 يُستمتع بالرحلة مرتين: عند معايشتها و**عند التخطيط لها**. هذا الدرس هو تطبيق خالص لصيغة المستقبل: الخطة، القائمة، وحقيبة السفر — مع كل ما تعلمته في الوحدة 06 يعمل بشكل حقيقي.

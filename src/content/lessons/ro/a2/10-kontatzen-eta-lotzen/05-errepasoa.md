@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Trecut + -nean (denborazkoak) + ohi (obicei): txikia nintzen**ean**, joan **ohi** nintzen. Două piese ale unității, împreună.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

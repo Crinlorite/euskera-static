@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Vacsora után sétálni megyünk = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "Particípium + *ondoren* = valami után: afaldu ondoren. (Az *afaldu eta gero* is jó.)"
 - id: ex-a2-ko3-fc
   type: flashcards

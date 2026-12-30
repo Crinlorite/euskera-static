@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Прошедшее время + -nean (обозначение времени) + ohi (привычка): txikia nintzen**ean**, joan **ohi** nintzen. Две части из одного раздела, вместе.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

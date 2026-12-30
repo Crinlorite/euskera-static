@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Jako dziecko grałem w piłkę nożną = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "Dla nawyku w przeszłości: czasownik z końcówką *-tzen* + czasownik posiłkowy w czasie przeszłym. *Jokatu* = grać (w sport): *futbolean jokatzen nuen*. Pasuje też *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

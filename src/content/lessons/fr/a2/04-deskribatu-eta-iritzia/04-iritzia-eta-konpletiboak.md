@@ -145,7 +145,7 @@ Ces structures combinent *argi dago / egia da / garrantzitsua da…* + phrase av
 | Il est important de… | *Garrantzitsua da + -tzea* |
 | Il est vrai que… | *Egia da + -(e)la* |
 | Il est possible de… | *Posible da + -tzea* |
-| Il est logique que… | *Logikoa da + -(e)la* |
+| Il est logique que… | *Logikoa da + -tzea* |
 | Il est intéressant de… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Il est clair que tu es en train d'étudier.
@@ -205,7 +205,7 @@ Pour exprimer la **cause** (« parce que »), tu as deux options :
 
 1. **N'oublie pas la double facette : -ela à l'affirmatif, -enik au négatif pour l'opinion.**
 2. **Le suffixe -ela s'attache au verbe conjugué**, pas au participe : *etorriko da → etorriko **dela***.
-3. **Si l'opinion est très forte, en français on passe au subjonctif**, en basque il n'y a pas de différence tranchée : *uste dut ondo dagoela* (je crois que c'est bien) et *ez dut uste ondo dagoenik* (je ne crois pas que ce soit bien) utilisent des suffixes différents mais pas un « subjonctif » formel.
+3. *Uste dut ondo dagoela* (je crois que c'est bien) et *ez dut uste ondo dagoenik* (je ne crois pas que ce soit bien) utilisent des suffixes différents mais pas un « subjonctif » formel.
 
 > **Note pédagogique :** la formule *Nire ustez + phrase + -lako + phrase* est probablement l'outil le plus rentable du niveau A2 pour donner son opinion et argumenter. Exemple type :
 >

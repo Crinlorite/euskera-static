@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Depois de jantar, saímos para passear = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "Particípio + *ondoren* = depois de…: afaldu ondoren. (Também vale *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards

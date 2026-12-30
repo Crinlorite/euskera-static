@@ -185,7 +185,7 @@ Két nagyon gyakori ige múlt időben is **szintetikus** alakot tart meg, akárc
 
 ## Mini-elbeszélés
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Figyeld meg, hogyan keverednek a NOR (*joan ziren, egon ziren*) és a NOR-NORK alakok (*eman zuten, irakurri zuten, prestatu zuten*). A két lecke összekapcsolódik az elbeszélésben.
 

@@ -141,12 +141,12 @@ Una narración A2 mezcla los tres patrones:
 | *Erosi zuen* | NOR-NORK pasado |
 | *Kontatu zidan* | NOR-NORI-NORK pasado |
 
-> **Truco:** si la frase responde a "¿qué hizo?" → NOR-NORK (*dut/nuen*). Si responde a "¿qué le hizo a quién?" → NOR-NORI-NORK (*diot/nion*). Si responde a "¿qué le pasó?" sin acusativo → NOR (*naiz/nintzen*).
+> **Truco:** si la frase dice qué cosa compró, vio o hizo alguien → NOR-NORK (*dut/nuen*). Si dice además a quién → NOR-NORI-NORK (*diot/nion*). Si solo dice que alguien vino, se fue o se cayó → NOR (*naiz/nintzen*).
 
 ## Trampas frecuentes
 
 1. **Distingue *zion* (auxiliar "se lo", pasado: *eman zion* = le dio) de *zen* (era/estaba, pasado).** Suenan parecido; el contexto y la presencia de objeto + destinatario te ayuda.
-2. **Negación va con *ez* antes**: *Ez nion ezer esan* (no le dije nada). Con objeto negado aparece *-rik*: *Ez nion liburu**rik** eman*.
+2. **Negación va con *ez* antes**: *Ez nion ezer esan* (no le dije nada). Para decir «ningún» aparece *-rik*: *Ez nion liburu**rik** eman*.
 3. **Para hablar a nivel A2** te bastan **nion, zion, zidan, nizun**. Las demás casillas se reconocen al leer.
 
 > **Nota pedagógica:** la tabla NOR-NORI-NORK pasado es densa, pero su rendimiento es enorme: te abre la narración con tres argumentos, que es muy frecuente en cualquier historia. Si memorizas un solo verbo modelo (por ejemplo *eman*), las demás formas se calcan.

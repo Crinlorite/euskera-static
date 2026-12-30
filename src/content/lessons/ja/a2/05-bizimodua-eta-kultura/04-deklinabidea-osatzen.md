@@ -38,11 +38,13 @@ exercises:
   prompt: 山の方へ = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* はおおよその方向（「〜の方へ」）を示します。*Mendirantz* = 山の方へ。'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "友達のせいで = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "動機格の NORENGATIK。単数では *-ren-* があってもなくても構いません：*lagunarengatik* = *lagunagatik* = その友達の（せいで）。複数は *-engatik* です：*lagunengatik* = 友達たちの（せいで）。"
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "〜のために（受益者、NORENTZAT）" }
     - { eu: "-(r)aino", es: "〜まで（NORAINO）" }
     - { eu: "-(r)antz", es: "〜の方へ（NORANTZ）" }
-    - { eu: "-engatik", es: "〜のせいで（NORENGATIK）" }
+    - { eu: "-a(ren)gatik / -engatik", es: "〜のせいで（NORENGATIK）" }
     - { eu: "-(e)ko", es: "〜の（場所/時、NONGO/NOIZKO）" }
     - { eu: "niretzat", es: "私のために" }
     - { eu: "guretzat", es: "私たちのために" }
@@ -138,7 +140,7 @@ exercises:
 
 ## ZERGATIK / NORENGATIK — 〜のせいで・〜のために（動機格）
 
-理由を尋ねるには **zergatik?**（なぜ？）を使います。名詞で答えるには **-engatik** を使います。
+理由を尋ねるには **zergatik?**（なぜ？）を使います。名詞で答えるには **-a(ren)gatik**（*laguna → lagunarengatik / lagunagatik*）、**-engatik**（*lagunak → lagunengatik*） を使います。
 
 | 名詞 | 形 | 日本語 |
 |---|---|---|
@@ -156,7 +158,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — なぜそれをしたの？ — 君のために。
 
-> **注意：** *-engatik*（原因：「〜のせいで」「〜のゆえに」）と *-rentzat*（受け手：「〜のために」）を区別してください。日本語ではどちらも「〜のために」と言えますが、バスク語では使い分けます：*zuregatik egin dut* = 君の**せいで**／君の**ために**（理由）やった。*zuretzat egin dut* = 君の**ために**（受け手）・君あてにやった。
+> **注意：** *-gatik*（原因：「〜のせいで」「〜のゆえに」）と *-rentzat*（受け手：「〜のために」）を区別してください。日本語ではどちらも「〜のために」と言えますが、バスク語では使い分けます：*zuregatik egin dut* = 君の**せいで**／君の**ために**（理由）やった。*zuretzat egin dut* = 君の**ために**（受け手）・君あてにやった。
 
 ## NONGO / NOIZKO — どの場所の / いつの
 
@@ -190,13 +192,13 @@ A1で *NON*（-an：〜で）を学びましたね。**NONGO** と **NOIZKO** �
 | NORENTZAT | -rentzat | 誰のために？ | *Garazirentzat* |
 | NORAINO | -raino | どこまで？ | *Bilboraino* |
 | NORANTZ | -rantz | どの方へ？ | *etxerantz* |
-| NORENGATIK | -engatik | 誰/何のせいで？ | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | 誰/何のせいで？ | *euriagatik* |
 | NONGO | -ko | どこの（属性）？ | *Donostiako* |
 | NOIZKO | -ko / -go | いつの？ | *gaurko, atzoko, oraingo* |
 
 ## 総合ミニテキスト
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## ビジュアル復習：A2のバラ
 

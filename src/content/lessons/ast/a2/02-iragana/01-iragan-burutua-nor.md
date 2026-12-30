@@ -144,7 +144,7 @@ Pa que la frase suene a pasáu zarráu, l'eusquera usa marcadores temporales:
 | El mes pasáu | *Joan den hilean* |
 | L'añu pasáu | *Joan den urtean* / *Iaz* |
 | Fai dos años | *Duela bi urte* |
-| Fai muncho tiempu | *Aspaldian* / *Duela urte asko* |
+| Fai muncho tiempu | *Aspaldi* / *Duela urte asko* |
 | Entós | *Orduan* |
 | En 2010 | *2010ean* |
 

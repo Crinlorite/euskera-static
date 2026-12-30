@@ -38,11 +38,13 @@ exercises:
   prompt: Escontra'l monte = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* indica direición averada ("escontra"). *Mendirantz* = escontra''l monte.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Por culpa del amigu = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "Casu motivativu NORENGATIK. En singular val con o ensin *-ren-*: *lagunarengatik* = *lagunagatik* = por (causa del) amigu. En plural, *-engatik*: *lagunengatik* = polos amigos."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "pa (destinatariu, NORENTZAT)" }
     - { eu: "-(r)aino", es: "hasta (NORAINO)" }
     - { eu: "-(r)antz", es: "escontra (NORANTZ)" }
-    - { eu: "-engatik", es: "por causa de (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "por causa de (NORENGATIK)" }
     - { eu: "-(e)ko", es: "de (llugar/tiempu, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "pa min" }
     - { eu: "guretzat", es: "pa nós" }
@@ -138,7 +140,7 @@ Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta 
 
 ## ZERGATIK / NORENGATIK — por causa de (motivativu)
 
-Pa preguntar el motivu: **zergatik?** (¿por qué?). Pa responder con un sustantivu: **-engatik**.
+Pa preguntar el motivu: **zergatik?** (¿por qué?). Pa responder con un sustantivu: **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*).
 
 | Sustantivu | Forma | Asturianu |
 |---|---|---|
@@ -156,7 +158,7 @@ Pa preguntar el motivu: **zergatik?** (¿por qué?). Pa responder con un sustant
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — ¿Por qué lo fixisti? — Por ti.
 
-> **Nota:** estrema *-engatik* (causa: "por", "por culpa de") de *-rentzat* (destinatariu: "pa"). Coincide col asturianu: *zuregatik egin dut* = fícelo **por** ti; *zuretzat egin dut* = fícelo **pa** ti.
+> **Nota:** estrema *-gatik* (causa: "por", "por culpa de") de *-rentzat* (destinatariu: "pa"). Coincide col asturianu: *zuregatik egin dut* = fícelo **por** ti; *zuretzat egin dut* = fícelo **pa** ti.
 
 ## NONGO / NOIZKO — de qué llugar / momentu
 
@@ -190,13 +192,13 @@ Yá visti *NON* (-an: en) n'A1. **NONGO** y **NOIZKO** converten un llugar o un 
 | NORENTZAT | -rentzat | ¿pa quién? | *Garazirentzat* |
 | NORAINO | -raino | ¿hasta ónde? | *Bilboraino* |
 | NORANTZ | -rantz | ¿escontra ónde? | *etxerantz* |
-| NORENGATIK | -engatik | ¿por causa de quién/qué? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | ¿por causa de quién/qué? | *euriagatik* |
 | NONGO | -ko | ¿d'ónde (atributu)? | *Donostiako* |
 | NOIZKO | -ko / -go | ¿de cuándo? | *gaurko, atzoko, oraingo* |
 
 ## Mini-testu integrador
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Repasu visual: la rosa del A2
 

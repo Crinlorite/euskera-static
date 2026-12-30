@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Pasáu + -nean (denborazkoak) + ohi (hábitu): txikia nintzen**ean**, joan **ohi** nintzen. Dos pieces de la unidá, xuntes.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

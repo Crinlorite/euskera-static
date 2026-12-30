@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + *-tzea* végű ige: (asko) gustatzen zait sukalda**tzea**. Az utolsó összekeveri a NOR-NORI-t (zait, nem naiz).'
+  explanation: '*Gustatzen zait* + *-tzea* végű ige: (asko) gustatzen zait kozina**tzea**. Az utolsó összekeveri a NOR-NORI-t (zait, nem naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Szeretek fényképezni = argazkiak ___ gustatzen zait."

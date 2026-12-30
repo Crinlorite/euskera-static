@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK Präsens — ich gebe es ihm, ich sage es dir
+title: NOR-NORI-NORK Präsens — ich habe es ihm gegeben, ich habe es dir gesagt
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ Lies die Formen in dieser internen Reihenfolge:
 | **d-i-o** | „Präsens + [i] + ihm/ihr + (er/sie)“ | er/sie ihm/ihr es |
 | **d-i-gu-te** | „Präsens + [i] + uns + sie (Pl.)“ | sie (Pl.) uns es |
 
-> Die NORI-Markierungen sind **-da- (mir), -zu- (dir), -o- (ihm/ihr), -gu- (uns), -zue- (euch), -e- (ihnen)**.
+> Die NORI-Markierungen sind **-t/-da- (mir), -zu- (dir), -o- (ihm/ihr), -gu- (uns), -zue- (euch), -e- (ihnen)**.
 
 ## Kongruenz mit dem OBJEKT (NOR)
 
@@ -148,7 +148,7 @@ Das Subjekt von NOR-NORI-NORK ist ergativ (genau wie bei NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander hat Ainara ein Geschenk gegeben.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Der Großvater hat dem Sohn eine Geschichte erzählt.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Der Großvater hat dem Sohn eine Geschichte erzählt.
 
 ## Typische NOR-NORI-NORK-Verben
 
@@ -181,7 +181,7 @@ Vergleiche die drei Arten von „geben“:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

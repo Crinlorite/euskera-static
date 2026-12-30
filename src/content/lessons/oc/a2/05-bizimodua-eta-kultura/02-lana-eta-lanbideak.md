@@ -36,6 +36,8 @@ exercises:
   prompt: Trabalh a mieja jornada = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = jornada laborau. *Lanaldi erdiko lana* = trabalh a mieja jornada.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Recòrda aguest sufix d'A1 — productiu en mestièrs:
 |---|---|
 | De qué trabalhes? | *Zertan egiten duzu lan?* |
 | Trabalhi en un burèu | *Bulego batean lan egiten dut* |
-| Sò autonòm/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Sò autonòm/a | *Autonomoa naiz* |
 | Sò ath caumatge | *Langabezian nago* |
 | Sò de baisha | *Bajan nago* |
 | Èi un contracte indefinit | *Kontratu mugagabea daukat* |

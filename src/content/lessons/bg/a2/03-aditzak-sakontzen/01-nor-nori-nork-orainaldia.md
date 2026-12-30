@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK сегашно време — давам му, казвам ти го
+title: NOR-NORI-NORK сегашно време — дадох му, казах ти го
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ exercises:
 | **d-i-o** | "сегашно + [i] + на него + (той)" | той му го |
 | **d-i-gu-te** | "сегашно + [i] + на нас + те" | те ни го |
 
-> Белезите за NORI са **-da- (на мен), -zu- (на теб), -o- (на него/нея), -gu- (на нас), -zue- (на вас), -e- (на тях)**.
+> Белезите за NORI са **-t/-da- (на мен), -zu- (на теб), -o- (на него/нея), -gu- (на нас), -zue- (на вас), -e- (на тях)**.
 
 ## Съгласуване с ДОПЪЛНЕНИЕТО (NOR)
 
@@ -148,7 +148,7 @@ exercises:
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Ландер даде подарък на Айнара.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Дядото разказа история на сина.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Дядото разказа история на сина.
 
 ## Типични глаголи NOR-NORI-NORK
 
@@ -181,7 +181,7 @@ exercises:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

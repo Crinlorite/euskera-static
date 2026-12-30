@@ -38,11 +38,13 @@ exercises:
   prompt: A hegy felé = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: A *-rantz* hozzávetőleges irányt jelöl ("felé"). *Mendirantz* = a hegy felé.
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "A barát miatt = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "NORENGATIK okhatározó eset. Egyes számban *-ren-*nel is, anélkül is jó: *lagunarengatik* = *lagunagatik* = a barát miatt. Többes számban *-engatik*: *lagunengatik* = a barátok miatt."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "számára (címzett, NORENTZAT)" }
     - { eu: "-(r)aino", es: "-ig (NORAINO)" }
     - { eu: "-(r)antz", es: "felé (NORANTZ)" }
-    - { eu: "-engatik", es: "miatt (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "miatt (NORENGATIK)" }
     - { eu: "-(e)ko", es: "-i (hely/idő, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "nekem, a számomra" }
     - { eu: "guretzat", es: "nekünk, a számunkra" }
@@ -138,7 +140,7 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 
 ## ZERGATIK / NORENGATIK — valami/valaki miatt (okhatározó)
 
-Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel a **-engatik** toldalékkal válaszolunk:
+Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel a **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*) toldalékkal válaszolunk:
 
 | Főnév | Alak | Magyar |
 |---|---|---|
@@ -156,7 +158,7 @@ Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel a **-engat
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Miért csináltad? — Miattad.
 
-> **Megjegyzés:** különböztesd meg a *-engatik* (ok: "miatt", "valaki hibájából") és a *-rentzat* (címzett: "számára") alakot. Magyarul is két külön szó: *zuregatik egin dut* = **miattad** tettem; *zuretzat egin dut* = **neked** tettem.
+> **Megjegyzés:** különböztesd meg a *-gatik* (ok: "miatt", "valaki hibájából") és a *-rentzat* (címzett: "számára") alakot. Magyarul is két külön szó: *zuregatik egin dut* = **miattad** tettem; *zuretzat egin dut* = **neked** tettem.
 
 ## NONGO / NOIZKO — honnan való / mikori
 
@@ -190,13 +192,13 @@ A *NON* (-an: -ban/-ben) esetet az A1-ben láttad. A **NONGO** és a **NOIZKO** 
 | NORENTZAT | -rentzat | kinek a számára? | *Garazirentzat* |
 | NORAINO | -raino | meddig? | *Bilboraino* |
 | NORANTZ | -rantz | merre, mi felé? | *etxerantz* |
-| NORENGATIK | -engatik | ki/mi miatt? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | ki/mi miatt? | *euriagatik* |
 | NONGO | -ko | honnan való (jelző)? | *Donostiako* |
 | NOIZKO | -ko / -go | mikori? | *gaurko, atzoko, oraingo* |
 
 ## Összefoglaló mini-szöveg
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Vizuális ismétlés: az A2 esetrózsája
 

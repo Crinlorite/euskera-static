@@ -45,6 +45,7 @@ exercises:
   prompt: Nem tudom, ki az = ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**. A da-ból den lesz.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (vagy dauka → dauka**n**). Mindkét alak jó arra, hogy "van-e".'
 - id: ex-a2-ko2-fc
   type: flashcards

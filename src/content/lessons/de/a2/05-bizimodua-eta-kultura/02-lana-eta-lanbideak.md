@@ -36,6 +36,8 @@ exercises:
   prompt: Ich arbeite Teilzeit = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = Arbeitszeit. *Lanaldi erdiko lana* = Teilzeitarbeit.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Erinnere dich an dieses Suffix aus A1 – es ist bei Berufen produktiv:
 |---|---|
 | Was arbeitest du? | *Zertan egiten duzu lan?* |
 | Ich arbeite in einem Büro | *Bulego batean lan egiten dut* |
-| Ich bin selbstständig | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Ich bin selbstständig | *Autonomoa naiz* |
 | Ich bin arbeitslos | *Langabezian nago* |
 | Ich bin krankgeschrieben | *Bajan nago* |
 | Ich habe einen unbefristeten Vertrag | *Kontratu mugagabea daukat* |

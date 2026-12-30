@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "저녁 식사 후에, 우리는 산책하러 나간다 = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "분사 + *ondoren* = ~한 후에…: *afaldu ondoren*. (*afaldu eta gero*도 가능합니다.)"
 - id: ex-a2-ko3-fc
   type: flashcards

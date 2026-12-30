@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Dempús de sopar, sortim a passejar = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "Participi + *ondoren* = dempús de…: afaldu ondoren. (Tanben servís *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards

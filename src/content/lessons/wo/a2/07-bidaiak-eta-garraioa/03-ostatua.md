@@ -113,7 +113,7 @@ Xam nga ni ngay àgg; léegi **nelaw** la. Jóge otel ba kër ci àll (*landetxe
 >
 > ***Zenbat da gaua**?* — Ñaata la guddi gi?
 
-Mbir bu njàng bii mooy **kas bu ngir -rako / -etarako** (destinatif): *gau baterako* (ngir benn guddi), *astebururako* (ngir diw-ayubés). Gis nga ko ca A1 ak *norentzat* (ngir kan); lii mooy mbokk mu jege, ngir waxtu ak mbir.
+Mbir bu njàng bii mooy **kas bu ngir -rako / -(e)tarako** (destinatif): *gau baterako* (ngir benn guddi), *astebururako* (ngir diw-ayubés). Gis nga ko ca A1 ak *norentzat* (ngir kan); lii mooy mbokk mu jege, ngir waxtu ak mbir.
 
 ## Ci résepsiyoŋ bi
 

@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + глагол с *-tzea*: (asko) gustatzen zait sukalda**tzea**. Последното бърка NOR-NORI (zait, не naiz).'
+  explanation: '*Gustatzen zait* + глагол с *-tzea*: (asko) gustatzen zait kozina**tzea**. Последното бърка NOR-NORI (zait, не naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "Обичам да снимам = argazkiak ___ gustatzen zait."

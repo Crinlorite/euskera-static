@@ -38,11 +38,13 @@ exercises:
   prompt: نحو الجبل = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* تشير إلى اتجاه تقريبي ("نحو"). *Mendirantz* = نحو الجبل.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "بسبب الصديق = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "الحالة السببية NORENGATIK. في المفرد تصح مع *-ren-* أو بدونها: *lagunarengatik* = *lagunagatik* = بسبب الصديق. في الجمع، *-engatik*: *lagunengatik* = بسبب الأصدقاء."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "لـِ (المستفيد، NORENTZAT)" }
     - { eu: "-(r)aino", es: "حتى (NORAINO)" }
     - { eu: "-(r)antz", es: "نحو (NORANTZ)" }
-    - { eu: "-engatik", es: "بسبب (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "بسبب (NORENGATIK)" }
     - { eu: "-(e)ko", es: "من (مكان/زمان، NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "لي" }
     - { eu: "guretzat", es: "لنا" }
@@ -138,7 +140,7 @@ exercises:
 
 ## ZERGATIK / NORENGATIK — بسبب (للدلالة على الدافع/السبب)
 
-للسؤال عن السبب: **zergatik?** (لماذا؟). وللإجابة باستخدام اسم: **-engatik**.
+للسؤال عن السبب: **zergatik?** (لماذا؟). وللإجابة باستخدام اسم: **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*)، **-engatik** (*lagunak → lagunengatik*).
 
 | الاسم | الصيغة | العربية |
 |---|---|---|
@@ -156,7 +158,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — لماذا فعلت ذلك؟ — من أجلك.
 
-> **ملاحظة:** ميّز بين *-engatik* (السبب: "بسبب"، "بذنب") و *-rentzat* (المستفيد: "لـِ"). وهذا يطابق العربية: *zuregatik egin dut* = فعلت ذلك **بسببك**؛ *zuretzat egin dut* = فعلت ذلك **لك**.
+> **ملاحظة:** ميّز بين *-gatik* (السبب: "بسبب"، "بذنب") و *-rentzat* (المستفيد: "لـِ"). وهذا يطابق العربية: *zuregatik egin dut* = فعلت ذلك **بسببك**؛ *zuretzat egin dut* = فعلت ذلك **لك**.
 
 ## NONGO / NOIZKO — من أي مكان / زمان
 
@@ -190,13 +192,13 @@ exercises:
 | NORENTZAT | -rentzat | لمن؟ | *Garazirentzat* |
 | NORAINO | -raino | حتى أين؟ | *Bilboraino* |
 | NORANTZ | -rantz | نحو أين؟ | *etxerantz* |
-| NORENGATIK | -engatik | بسبب من/ماذا؟ | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | بسبب من/ماذا؟ | *euriagatik* |
 | NONGO | -ko | من أين (صفة)؟ | *Donostiako* |
 | NOIZKO | -ko / -go | من متى؟ | *gaurko, atzoko, oraingo* |
 
 ## نص تكاملي قصير
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## مراجعة بصرية: وردة المستوى A2
 

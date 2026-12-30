@@ -144,7 +144,7 @@ Pa que a frase suene a pasau zarrau, o basco fa servir marcadors temporals:
 | O mes pasau | *Joan den hilean* |
 | L'anyo pasau | *Joan den urtean* / *Iaz* |
 | Fa dos anyos | *Duela bi urte* |
-| Fa muito tiempo | *Aspaldian* / *Duela urte asko* |
+| Fa muito tiempo | *Aspaldi* / *Duela urte asko* |
 | Allora | *Orduan* |
 | En 2010 | *2010ean* |
 

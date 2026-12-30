@@ -91,7 +91,7 @@ Au niveau A1, tu as vu le vocabulaire de base des **vêtements** et de la **mais
 | | polo | *poloa* |
 | Pantalons | pantalon | *galtzak* / *prakak* |
 | | jean | *bakeroak* |
-| | leggings | *galtza estuak* |
+| | leggings | *galtza elastikoak* |
 | Jupes et robes | jupe | *gona* |
 | | robe | *soineko* |
 | Manteaux et pulls | pull | *jertsea* |

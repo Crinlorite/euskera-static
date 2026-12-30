@@ -36,6 +36,8 @@ exercises:
   prompt: Treballo a meya chornada = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = chornada laboral. *Lanaldi erdiko lana* = treballo a meya chornada.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Recuerda este sufixo d'A1 — productivo en oficios:
 |---|---|
 | En qué treballas? | *Zertan egiten duzu lan?* |
 | Treballo en una oficina | *Bulego batean lan egiten dut* |
-| Soi autonomo/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Soi autonomo/a | *Autonomoa naiz* |
 | Soi en o paro | *Langabezian nago* |
 | Soi de baixa | *Bajan nago* |
 | Tiengo un contracto indefiniu | *Kontratu mugagabea daukat* |

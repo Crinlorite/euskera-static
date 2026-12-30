@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Úti célt választani
+    es: 'Hová megyünk?'
   - eu: Txartelak erosiko ditugu
     es: Jegyeket venni
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Ne felejtsd a töltőt!
   - eu: Aurrekontua zenbatekoa da?
-    es: Költségvetést megszabni
+    es: 'Mennyi a költségkeret?'
 ---
 
 Egy utazást kétszer élvezünk: amikor átéljük, és **amikor megtervezzük**. Ez a lecke a jövő idő tiszta gyakorlati alkalmazása: a terv, a lista és a bőrönd — miközben mindaz, amit a 06. egységben tanultál, igazán munkába áll.

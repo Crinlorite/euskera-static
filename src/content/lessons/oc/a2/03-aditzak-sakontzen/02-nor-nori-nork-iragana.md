@@ -169,12 +169,12 @@ Ua narracion A2 mescle es tres patrons:
 | *Erosi zuen* | NOR-NORK passat |
 | *Kontatu zidan* | NOR-NORI-NORK passat |
 
-> **Truc:** se era frasa respon a "qué hec?" → NOR-NORK (*dut/nuen*). Se respon a "qué li hec a qui?" → NOR-NORI-NORK (*diot/nion*). Se respon a "qué li passèc?" sense acusatiu → NOR (*naiz/nintzen*).
+> **Truc:** se era frasa ditz quina causa crompèc, vedec o hec quauquarrés → NOR-NORK (*dut/nuen*). Se ditz ath delà a qui → NOR-NORI-NORK (*diot/nion*). Se sonque ditz que quauquarrés venguec, se n'anèc o queiguec → NOR (*naiz/nintzen*).
 
 ## Trampes frecuentes
 
 1. **Destria *zion* (auxiliar "li ac", passat: *eman zion* = li dèc) de *zen* (èra/ère, passat).** Sonen semblant; eth contèxt e era preséncia d'objècte + destinatari t'ajude.
-2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Damb objècte negat apareish *-rik*: *Ez nion liburu**rik** eman*.
+2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Entà díder «cap» apareish *-rik*: *Ez nion liburu**rik** eman*.
 3. **Entà parlar a nivèu A2** n'as pro damb **nion, zion, zidan, nizun**. Es autes caishes se reconeishen en léger.
 
 > **Nòta pedagogica:** era taula NOR-NORI-NORK passat ei densa, mès eth sòn rendiment ei enorme: te daurís era narracion damb tres arguments, causa que ei fòrça frequenta en quinsevolh istòria. Se memorizes un solet vèrb modèl (per exemple *eman*), es autes formes se calquen.

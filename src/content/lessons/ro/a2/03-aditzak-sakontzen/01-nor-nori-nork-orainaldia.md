@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK prezent — îi dau, ți-l spun
+title: NOR-NORI-NORK prezent — i-am dat, ți-am spus
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ Citește formele urmând această ordine internă:
 | **d-i-o** | „prezent + [i] + lui + (el)” | el i-l/o |
 | **d-i-gu-te** | „prezent + [i] + nouă + ei” | ei ni-l/o |
 
-> Mărcile NORI sunt **-da- (mie), -zu- (ție), -o- (lui), -gu- (nouă), -zue- (vouă), -e- (lor)**.
+> Mărcile NORI sunt **-t/-da- (mie), -zu- (ție), -o- (lui), -gu- (nouă), -zue- (vouă), -e- (lor)**.
 
 ## Acordul cu OBIECTUL (NOR)
 
@@ -148,7 +148,7 @@ Subiectul lui NOR-NORI-NORK este ergativ (la fel ca la NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander i-a dat un cadou Ainarei.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Bunicul i-a spus o poveste fiului.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Bunicul i-a spus o poveste fiului.
 
 ## Verbe tipice NOR-NORI-NORK
 
@@ -181,7 +181,7 @@ Compară cele trei tipuri de „a da”:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

@@ -113,7 +113,7 @@ Du weißt schon, wie man ankommt; jetzt ist es Zeit zu **schlafen**. Vom Hotel b
 >
 > ***Zenbat da gaua**?* — Wie viel kostet eine Nacht?
 
-Der grammatikalische Teil dieser Lektion ist der **Destinativ -rako / -etarako** (für): *gau baterako* (für eine Nacht), *astebururako* (fürs Wochenende). Du hast ihn in A1 mit *norentzat* (für wen) kennengelernt; dies ist die Variante für Zeitangaben und Dinge.
+Der grammatikalische Teil dieser Lektion ist der **Destinativ -rako / -(e)tarako** (für): *gau baterako* (für eine Nacht), *astebururako* (fürs Wochenende). Du hast ihn in A1 mit *norentzat* (für wen) kennengelernt; dies ist die Variante für Zeitangaben und Dinge.
 
 ## An der Rezeption
 

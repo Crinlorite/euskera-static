@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK فالحاضر — كنعطيه ليه، كنقولهولك
+title: NOR-NORI-NORK فالحاضر — عطيتو ليه، قلتو ليك
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ exercises:
 | **d-i-o** | "الحاضر + [i] + ليه + (هو)" | هو ـهولو |
 | **d-i-gu-te** | "الحاضر + [i] + لينا + هوما" | هوما ـهولنا |
 
-> العلامات ديال NORI هوما **-da- (ليا)، -zu- (ليك)، -o- (ليه)، -gu- (لينا)، -zue- (ليكم)، -e- (ليهم)**.
+> العلامات ديال NORI هوما **-t/-da- (ليا)، -zu- (ليك)، -o- (ليه)، -gu- (لينا)، -zue- (ليكم)، -e- (ليهم)**.
 
 ## المطابقة مع المفعول (NOR)
 
@@ -148,7 +148,7 @@ exercises:
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander عطا هدية لـ Ainara.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — الجد حكى قصة للولد.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — الجد حكى قصة للولد.
 
 ## أفعال معروفة ديال NOR-NORI-NORK
 
@@ -181,7 +181,7 @@ exercises:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

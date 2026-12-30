@@ -45,6 +45,7 @@ exercises:
   prompt: 누구인지 모르겠다 = ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**. da가 den으로 바뀝니다.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (또는 dauka → dauka**n**). 두 형태 모두 "시간이 있는지"라는 뜻으로 사용할 수 있습니다.'
 - id: ex-a2-ko2-fc
   type: flashcards

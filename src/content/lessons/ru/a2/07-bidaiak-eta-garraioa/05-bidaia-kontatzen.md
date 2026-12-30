@@ -35,6 +35,7 @@ exercises:
   prompt: Мы опоздали на обратный поезд = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK в прошедшем времени, форма «мы»: **genuen**. Классический случай из любой уважающей себя поездки.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

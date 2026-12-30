@@ -187,7 +187,7 @@ Tipikus mondatok:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — A Hiru Erregeen Mahaia (a Három Király Asztala) Euskal Herria legmagasabb hegye.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — A Korrika a legnagyobb megmozdulás a baszk nyelvért.
-- *San Fermin festa famatuena da.* — A San Fermín a leghíresebb ünnep.
+- *Sanferminak festa famatuenak dira.* — A San Fermín a leghíresebb ünnep.
 
 ## Trükk a megjegyzéshez
 

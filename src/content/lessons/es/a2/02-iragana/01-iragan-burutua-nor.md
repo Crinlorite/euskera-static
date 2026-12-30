@@ -111,7 +111,7 @@ Para que la frase suene a pasado cerrado, el euskera usa marcadores temporales:
 | El mes pasado | *Joan den hilean* |
 | El año pasado | *Joan den urtean* / *Iaz* |
 | Hace dos años | *Duela bi urte* |
-| Hace mucho tiempo | *Aspaldian* / *Duela urte asko* |
+| Hace mucho tiempo | *Aspaldi* / *Duela urte asko* |
 | Entonces | *Orduan* |
 | En 2010 | *2010ean* |
 

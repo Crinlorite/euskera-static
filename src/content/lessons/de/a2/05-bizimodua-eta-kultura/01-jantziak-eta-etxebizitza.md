@@ -91,7 +91,7 @@ In A1 hast du den Grundwortschatz für **Kleidung** und **Haus** gelernt. In A2 
 | | Polohemd | *poloa* |
 | Hosen | Hose | *galtzak* / *prakak* |
 | | Jeans | *bakeroak* |
-| | Leggings | *galtza estuak* |
+| | Leggings | *galtza elastikoak* |
 | Röcke und Kleider | Rock | *gona* |
 | | Kleid | *soineko* |
 | Oberbekleidung & Jacken | Pullover | *jertsea* |

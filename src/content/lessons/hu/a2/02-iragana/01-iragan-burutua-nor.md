@@ -144,7 +144,7 @@ Hogy a mondat lezárt múltnak hangozzék, a baszk időhatározókat használ:
 | A múlt hónapban | *Joan den hilean* |
 | Tavaly | *Joan den urtean* / *Iaz* |
 | Két éve | *Duela bi urte* |
-| Régen | *Aspaldian* / *Duela urte asko* |
+| Régen | *Aspaldi* / *Duela urte asko* |
 | Akkor | *Orduan* |
 | 2010-ben | *2010ean* |
 

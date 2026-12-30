@@ -187,7 +187,7 @@ Frases tipiques:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (era Taula des Tres Rèis) ei era montanha mès nauta d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ei era accion mès grana en favor deth basc.
-- *San Fermin festa famatuena da.* — San Fermin ei era hèsta mès famosa.
+- *Sanferminak festa famatuenak dira.* — San Fermin ei era hèsta mès famosa.
 
 ## Truc entà memorizar
 

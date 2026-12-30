@@ -91,7 +91,7 @@ exercises:
 | | بولو | *poloa* |
 | السراول | سروال | *galtzak* / *prakak* |
 | | دجين | *bakeroak* |
-| | ليݣينݣ | *galtza estuak* |
+| | ليݣينݣ | *galtza elastikoak* |
 | الصايات والكسوات | صاية | *gona* |
 | | كسوة | *soineko* |
 | حوايج البرد | تريكو | *jertsea* |

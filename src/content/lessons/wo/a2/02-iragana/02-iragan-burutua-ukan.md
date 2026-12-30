@@ -185,7 +185,7 @@ Bu obje bi **plireer** (téere yi, tike yi, biyeer yi), jëf ju taxaw (auxiliair
 
 ## Nettali bu gàtt
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Seetal naka anam yu NOR (*joan ziren, egon ziren*) ak yu NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*) di bokke. Ñaari njàng yi dañuy boole ngir nettali.
 

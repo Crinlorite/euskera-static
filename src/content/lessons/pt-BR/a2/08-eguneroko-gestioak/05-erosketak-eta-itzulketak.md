@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Posso experimentar estas calças? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = experimentar. Com a *ahalera*: probatu **ditzaket** ou, com a raiz, **proba ditzaket** (plural: a peça \"praka\" vai no plural)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI puro: a peça de roupa (NOR) fica EM MIM (NORI). No plural: *geratzen zaizkit* (ficam em mim).
+*Geratzen zait* — NOR-NORI puro: a peça de roupa (NOR) fica EM MIM (NORI). No plural: *geratzen zaizkit* (ficam em mim).
 
 ## Trocar e devolver
 

@@ -144,7 +144,7 @@ Pour que la phrase exprime un passé révolu, le basque utilise des marqueurs te
 | Le mois dernier | *Joan den hilean* |
 | L'année dernière | *Joan den urtean* / *Iaz* |
 | Il y a deux ans | *Duela bi urte* |
-| Il y a longtemps | *Aspaldian* / *Duela urte asko* |
+| Il y a longtemps | *Aspaldi* / *Duela urte asko* |
 | Alors | *Orduan* |
 | En 2010 | *2010ean* |
 

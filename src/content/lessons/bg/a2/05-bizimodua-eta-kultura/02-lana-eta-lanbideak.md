@@ -36,6 +36,8 @@ exercises:
   prompt: Работя на половин работен ден = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = работен ден (работно време). *Lanaldi erdiko lana* = работа на половин работен ден.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ A1 обхващаше класическите (*medikua, ikaslea, irakaslea, su
 |---|---|
 | Какво работиш? | *Zertan egiten duzu lan?* |
 | Работя в офис | *Bulego batean lan egiten dut* |
-| Самонает/а съм | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Самонает/а съм | *Autonomoa naiz* |
 | Безработен/на съм | *Langabezian nago* |
 | В болничен съм | *Bajan nago* |
 | Имам безсрочен договор | *Kontratu mugagabea daukat* |

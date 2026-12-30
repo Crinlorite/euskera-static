@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: 选择目的地
+    es: '我们要去哪里？'
   - eu: Txartelak erosiko ditugu
     es: 买票
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: 别忘了充电器！
   - eu: Aurrekontua zenbatekoa da?
-    es: 确定预算
+    es: '预算是多少？'
 ---
 
 一次旅行，双倍快乐：一次在体验当下，一次在**规划之时**。这节课是将来时的纯粹应用：计划、清单和行李箱——把你第06单元学到的所有知识都真正运用起来。

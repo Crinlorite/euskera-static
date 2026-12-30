@@ -144,7 +144,7 @@ Damit der Satz nach abgeschlossener Vergangenheit klingt, verwendet das Baskisch
 | Letzten Monat | *Joan den hilean* |
 | Letztes Jahr | *Joan den urtean* / *Iaz* |
 | Vor zwei Jahren | *Duela bi urte* |
-| Vor langer Zeit | *Aspaldian* / *Duela urte asko* |
+| Vor langer Zeit | *Aspaldi* / *Duela urte asko* |
 | Damals | *Orduan* |
 | 2010 / Im Jahr 2010 | *2010ean* |
 

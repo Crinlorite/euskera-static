@@ -144,7 +144,7 @@ Per far sì che la frase suoni come un passato concluso, il basco usa marcatori 
 | Il mese scorso | *Joan den hilean* |
 | L'anno scorso | *Joan den urtean* / *Iaz* |
 | Due anni fa | *Duela bi urte* |
-| Molto tempo fa | *Aspaldian* / *Duela urte asko* |
+| Molto tempo fa | *Aspaldi* / *Duela urte asko* |
 | Allora | *Orduan* |
 | Nel 2010 | *2010ean* |
 

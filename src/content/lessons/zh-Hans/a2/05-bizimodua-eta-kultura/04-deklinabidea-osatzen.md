@@ -38,11 +38,13 @@ exercises:
   prompt: 朝向山 = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* 表示大致方向（“朝向”）。*Mendirantz* = 朝向山。'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "因为朋友的缘故 = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "原因格 NORENGATIK。单数可以带或不带 *-ren-*：*lagunarengatik* = *lagunagatik* = 因为那位朋友。复数是 *-engatik*：*lagunengatik* = 因为那些朋友。"
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "为了 (接收者, NORENTZAT)" }
     - { eu: "-(r)aino", es: "直到 (NORAINO)" }
     - { eu: "-(r)antz", es: "朝向 (NORANTZ)" }
-    - { eu: "-engatik", es: "因为 (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "因为 (NORENGATIK)" }
     - { eu: "-(e)ko", es: "的 (地点/时间, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "为我" }
     - { eu: "guretzat", es: "为我们" }
@@ -138,7 +140,7 @@ exercises:
 
 ## ZERGATIK / NORENGATIK — 因为 (表原因)
 
-提问原因时用：**zergatik?** (为什么？)。用名词回答时用：**-engatik**。
+提问原因时用：**zergatik?** (为什么？)。用名词回答时用：**-a(ren)gatik**（*laguna → lagunarengatik / lagunagatik*）、**-engatik**（*lagunak → lagunengatik*）。
 
 | 名词 | 形式 | 中文 |
 |---|---|---|
@@ -156,7 +158,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — 你为什么这么做？ — 因为你。
 
-> **注意：** 区分 *-engatik*（原因：“因为”、“由于……的缘故”）和 *-rentzat*（接收者：“为了”）。这和中文一致：*zuregatik egin dut* = 我是**因为**你做的；*zuretzat egin dut* = 我是**为了**你做的。
+> **注意：** 区分 *-gatik*（原因：“因为”、“由于……的缘故”）和 *-rentzat*（接收者：“为了”）。这和中文一致：*zuregatik egin dut* = 我是**因为**你做的；*zuretzat egin dut* = 我是**为了**你做的。
 
 ## NONGO / NOIZKO — 来自何处/何时
 
@@ -190,13 +192,13 @@ exercises:
 | NORENTZAT | -rentzat | 为谁？ | *Garazirentzat* |
 | NORAINO | -raino | 直到哪里？ | *Bilboraino* |
 | NORANTZ | -rantz | 朝向哪里？ | *etxerantz* |
-| NORENGATIK | -engatik | 因为谁/什么？ | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | 因为谁/什么？ | *euriagatik* |
 | NONGO | -ko | 哪里的（定语）？ | *Donostiako* |
 | NOIZKO | -ko / -go | 什么时候的？ | *gaurko, atzoko, oraingo* |
 
 ## 迷你综合短文
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## A2级别变格玫瑰图：视觉复习
 

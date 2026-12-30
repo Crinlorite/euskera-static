@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-bz2-fb1
     type: fill-in-blank
     prompt: 'Trabajo a media jornada = ___ erdiko lana daukat.'
-    answers: [Lanaldi]
+    answers: [Lanaldi, Lanegun, Egun]
     explanation: '*Lanaldia* = jornada laboral. *Lanaldi erdiko lana* = trabajo a media jornada.'
   - id: ex-a2-bz2-fc
     type: flashcards
@@ -106,7 +106,7 @@ Recuerda este sufijo de A1 — productivo en oficios:
 |---|---|
 | ¿En qué trabajas? | *Zertan egiten duzu lan?* |
 | Trabajo en una oficina | *Bulego batean lan egiten dut* |
-| Soy autónomo/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Soy autónomo/a | *Autonomoa naiz* |
 | Estoy en paro | *Langabezian nago* |
 | Estoy de baja | *Bajan nago* |
 | Tengo contrato indefinido | *Kontratu mugagabea daukat* |

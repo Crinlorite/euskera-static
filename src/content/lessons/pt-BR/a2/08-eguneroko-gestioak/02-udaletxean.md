@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = o RG. O resto é para a mala da unidade anterior 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = o RG. O resto é para a mala da unidade anterior 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Quero agendar um horário = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = agendar um horário. Você também vai ouvir como *txanda eskatu* (pedir a vez).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

@@ -185,7 +185,7 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 
 ## Mini-narracion
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Fixa-te coma se barregen es formes NOR (*joan ziren, egon ziren*) e NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). Es dues leccions se combinen entà narrar.
 

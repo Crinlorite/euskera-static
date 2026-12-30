@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De petit jogaua ath fotbòl = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "Entà ua abitud en passat: vèrb en *-tzen* + auxiliar passat. *Jokatu* = jogar (a un espòrt): *futbolean jokatzen nuen*. Tanben vau *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

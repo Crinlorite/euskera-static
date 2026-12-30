@@ -138,9 +138,9 @@ exercises:
 
 | 日本語 | バスク語 |
 |---|---|
-| XでもYでも | *Bai X-(e)an, bai Y-(e)an* |
-| Xでもまた | *X-(e)an ere bai* |
-| XでもYでもない | *Ez X-(e)an, ez Y-(e)an* |
+| XでもYでも | *Bai X (NON), bai Y (NON)* |
+| Xでもまた | *X (NON) ere bai* |
+| XでもYでもない | *Ez X (NON), ez Y (NON)* |
 | XだけでなくYも | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — 聖ヨハネの前夜祭の焚き火はドノスティアでもビルバオでも祝われます。
@@ -174,9 +174,9 @@ exercises:
 | 日本語 | バスク語 |
 |---|---|
 | 一方、ここでは... | *Hemen, aldiz, ...* |
-| Xと同じように | *X-(e)n bezala* |
+| Xと同じように | *X (NON) bezala* |
 | Xとは違って | *X ez bezala* |
-| ～に似ています | *Antzekoa da* |
+| ～に似ています | *X (NOREN) antzekoa da* |
 | 全く違います | *Oso ezberdina da* |
 
 > **文化メモ**：バスクの祭りは、公式試験や実際の会話で最も頻繁に出題されるA2レベルのテーマの一つです。**あなた自身の好きな祭りについて**、いつ、どこで、何をするか、何が好きか、そして他の祭りと比較して、5つの文で説明文を作成してみましょう。これは完璧な総合演習になります。

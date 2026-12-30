@@ -109,11 +109,11 @@ exercises:
 
 ## التواريخ والحقب الزمنية
 
-> *1990**ean** jaio nintzen.* — ولدت عام 1990. (السنة + *-ean* إذا انتهى الرقم بحرف ساكن عند قراءته، مثل 1990ean؛ و<em>-an</em> إذا انتهى بحرف علة، مثل 1982an)
+> *1990**ean** jaio nintzen.* — ولدت عام 1990. (السنة + *-ean* إذا انتهى الرقم بحرف ساكن عند قراءته، مثل 1990ean؛ و<em>-an</em> إذا انتهى بحرف علة، مثل 1982an؛ و*-n* فقط إذا كان ينتهي أصلًا بـ *-a*، مثل 2000n و2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — في شبابه عاش في بنبلونة.
 >
-> ***Garai hartan** ez zegoen internetik.* — في تلك الحقبة لم يكن هناك إنترنت.
+> ***Garai hartan** ez zegoen Internetik.* — في تلك الحقبة لم يكن هناك إنترنت.
 >
 > ***Urte askoan** irakasle ibili zen.* — عملت كمعلمة لسنوات عديدة.
 
@@ -125,7 +125,7 @@ exercises:
 
 ## دورك: الهيكل الأساسي
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 ماضٍ → حاضر → مستقبل. ثلاثة أزمنة، حياة واحدة: الإجابة المثالية على سؤال "حدثني عن نفسك".
 

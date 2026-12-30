@@ -45,6 +45,7 @@ exercises:
   prompt: Non so chi è = ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**. Il *da* diventa *den*.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). Entrambe le forme valgono per "se ha".'
 - id: ex-a2-ko2-fc
   type: flashcards

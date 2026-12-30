@@ -35,6 +35,7 @@ exercises:
   prompt: Perdiemos o tren de tornada = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK en pasau, nusatros: **genuen**. L''anecdota clasica de tot viache que se precie.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

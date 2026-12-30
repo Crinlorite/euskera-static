@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Causir destinacion
+    es: 'A on anaram?'
   - eu: Txartelak erosiko ditugu
     es: Crompar bilhets
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Non desbrembar eth cargador!
   - eu: Aurrekontua zenbatekoa da?
-    es: Fixar eth pressupòst
+    es: 'De guaire ei eth presupòst?'
 ---
 
 Un viatge se gaudís dues viatges: en tot viuer-lo e **en tot planificar-lo**. Aguesta leccion ei futur aplicat pur: eth plan, era lista e era maleta — damb tot çò qu'aprengueres ena unitat 06 foncionant de veritat.

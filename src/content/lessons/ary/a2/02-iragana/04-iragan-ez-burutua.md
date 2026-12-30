@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "ملي كنت صغير كنت كنلعب الكورة = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "للعادة فالماضي: الفعل بـ *-tzen* + المساعد فالماضي. *Jokatu* = لعب (رياضة): *futbolean jokatzen nuen*. وحتى *futbolean egiten nuen* صالحة."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

@@ -144,7 +144,7 @@ Perquè la frase soni a passat tancat, el basc fa servir marcadors temporals:
 | El mes passat | *Joan den hilean* |
 | L'any passat | *Joan den urtean* / *Iaz* |
 | Fa dos anys | *Duela bi urte* |
-| Fa molt de temps | *Aspaldian* / *Duela urte asko* |
+| Fa molt de temps | *Aspaldi* / *Duela urte asko* |
 | Llavors | *Orduan* |
 | El 2010 | *2010ean* |
 

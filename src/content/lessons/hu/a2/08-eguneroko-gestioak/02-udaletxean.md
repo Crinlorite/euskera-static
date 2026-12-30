@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = a személyi igazolvány. A többi az előző egység bőröndjébe való 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = a személyi igazolvány. A többi az előző egység bőröndjébe való 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Időpontot szeretnék kérni = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = időpontot kérni. Úgy is hallani fogod: *txanda eskatu* (sorszámot kérni).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

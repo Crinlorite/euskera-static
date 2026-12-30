@@ -91,7 +91,7 @@ Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: *
 | | polo | *poloa* |
 | Pàntaloŋ | pàntaloŋ | *galtzak* / *prakak* |
 | | jiin | *bakeroak* |
-| | legaŋ | *galtza estuak* |
+| | legaŋ | *galtza elastikoak* |
 | Jip ak rob | jip | *gona* |
 | | rob | *soineko* |
 | Yére bu sedd | jërse | *jertsea* |

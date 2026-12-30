@@ -20,7 +20,7 @@ exercises:
     prompt: '¿Cuál está bien construida para decir "me encanta cocinar"?'
     options: ['Kozinatu asko gustatzen zait', 'Kozinatzen dakit asko', 'Asko gustatzen zait kozinatzea', 'Sukaldea gustatzen naiz']
     answer: 2
-    explanation: '*Gustatzen zait* + verbo en *-tzea*: (asko) gustatzen zait sukalda**tzea**. La última confunde el NOR-NORI (zait, no naiz).'
+    explanation: '*Gustatzen zait* + verbo en *-tzea*: (asko) gustatzen zait kozina**tzea**. La última confunde el NOR-NORI (zait, no naiz).'
   - id: ex-a2-na4-fb1
     type: fill-in-blank
     prompt: 'Me gusta sacar fotos = argazkiak ___ gustatzen zait.'

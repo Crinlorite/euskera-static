@@ -35,6 +35,7 @@ exercises:
   prompt: 我们错过了返程的火车 = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 过去时的NOR-NORK，“我们”对应的是：**genuen**。任何像样的旅行中都会有的经典趣闻。
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

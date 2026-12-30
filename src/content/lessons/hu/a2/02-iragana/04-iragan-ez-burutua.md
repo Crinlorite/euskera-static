@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Kiskoromban fociztam = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "A múltbeli szokáshoz: *-tzen* végű ige + múlt idejű segédige. *Jokatu* = játszani (sportot): *futbolean jokatzen nuen*. A *futbolean egiten nuen* is jó."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

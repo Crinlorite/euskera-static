@@ -138,9 +138,9 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 在X和Y都 | *Bai X-(e)an, bai Y-(e)an* |
-| 在X也 | *X-(e)an ere bai* |
-| 在X和Y都不 | *Ez X-(e)an, ez Y-(e)an* |
+| 在X和Y都 | *Bai X (NON), bai Y (NON)* |
+| 在X也 | *X (NON) ere bai* |
+| 在X和Y都不 | *Ez X (NON), ez Y (NON)* |
 | 不仅X，也Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — 圣胡安篝火节在多诺斯蒂亚和毕尔巴鄂都会庆祝。
@@ -174,9 +174,9 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 相反，在这里…… | *Hemen, aldiz, ...* |
-| 和在X一样 | *X-(e)n bezala* |
+| 和在X一样 | *X (NON) bezala* |
 | 和X不同 | *X ez bezala* |
-| 与……相似 | *Antzekoa da* |
+| 与……相似 | *X (NOREN) antzekoa da* |
 | 非常不同 | *Oso ezberdina da* |
 
 > **文化小贴士**：巴斯克节日是官方考试和实际对话中A2级别最常出现的话题之一。用五句话**描述一个你自己最喜欢的节日**：时间、地点、活动内容、你喜欢什么，并将其与另一个节日进行比较。这是一个完美的综合练习。

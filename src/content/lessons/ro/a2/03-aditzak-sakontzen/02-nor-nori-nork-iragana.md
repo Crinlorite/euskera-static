@@ -169,12 +169,12 @@ O narațiune de nivel A2 amestecă cele trei modele:
 | *Erosi zuen* | NOR-NORK trecut |
 | *Kontatu zidan* | NOR-NORI-NORK trecut |
 
-> **Sfat:** dacă propoziția răspunde la „ce a făcut?” → NOR-NORK (*dut/nuen*). Dacă răspunde la „ce i-a făcut cui?” → NOR-NORI-NORK (*diot/nion*). Dacă răspunde la „ce i s-a întâmplat?” fără acuzativ → NOR (*naiz/nintzen*).
+> **Sfat:** dacă propoziția spune ce a cumpărat, a văzut sau a făcut cineva → NOR-NORK (*dut/nuen*). Dacă spune și cui → NOR-NORI-NORK (*diot/nion*). Dacă spune doar că cineva a venit, a plecat sau a căzut → NOR (*naiz/nintzen*).
 
 ## Capcane frecvente
 
 1. **Distinge *zion* (auxiliarul „i-l”, trecut: *eman zion* = i-a dat) de *zen* (era, trecut).** Sună asemănător; contextul și prezența obiectului + destinatarului te ajută.
-2. **Negația merge cu *ez* înainte**: *Ez nion ezer esan* (nu i-am spus nimic). Cu obiect negat apare *-rik*: *Ez nion liburu**rik** eman*.
+2. **Negația merge cu *ez* înainte**: *Ez nion ezer esan* (nu i-am spus nimic). Pentru a spune „niciun” apare *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pentru a vorbi la nivelul A2** îți sunt suficiente **nion, zion, zidan, nizun**. Celelalte căsuțe se recunosc la citire.
 
 > **Notă pedagogică:** tabelul NOR-NORI-NORK la trecut este dens, dar randamentul său este enorm: îți deschide calea către narațiunea cu trei argumente, care este foarte frecventă în orice poveste. Dacă memorezi un singur verb model (de exemplu *eman*), celelalte forme se copiază.

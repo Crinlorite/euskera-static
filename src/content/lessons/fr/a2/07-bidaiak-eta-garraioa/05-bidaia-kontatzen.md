@@ -35,6 +35,7 @@ exercises:
   prompt: Nous avons raté le train du retour = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK au passé, nous : **genuen**. L''anecdote classique de tout voyage qui se respecte.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

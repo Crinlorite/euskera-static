@@ -141,7 +141,7 @@ Dla NOR w **liczbie mnogiej**:
 |---|---|---|
 | Lubię kino | *Niri zinea **gustatzen zait*** | NORI + NOR l. poj. + zait |
 | Lubię filmy | *Niri filmak **gustatzen zaizkit*** | NORI + NOR l. mn. + zaizkit |
-| Wydaje ci się to w porządku | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Wydaje ci się to w porządku | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Wypadła mu/jej książka | *Hari liburu bat **erori zaio*** | NORI + NOR l. poj. + zaio |
 | Zapomniałem/am kluczy | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR l. mn. + zaizkit |
 

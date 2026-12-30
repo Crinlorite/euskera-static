@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = quin ei eth mot de pas deth wifi? Era qüestion mès hèta deth sègle XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: T'è trametut un corrèu electronic = posta ___ bat bidali dizut.
+  prompt: T'è trametut un corrèu electronic = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = eth corrèu electronic (tanben sentiràs a díder *emaila*, segur).'
+  explanation: '*Posta / mezu elektronikoa* = eth corrèu electronic (tanben sentiràs a díder *emaila*, segur).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Cau telecargar era aplicacion = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ Deth papèr ath pixèl: era leccion de **tecnologia quotidiana**. Vocabulari que
 
 | Aranés | Basc |
 |---|---|
-| Eth hilat / internet | *sarea / internet* |
+| Eth hilat / internet | *sarea / Internet* |
 | Eth wifi | *wifia* |
 | Eth corrèu electronic | *posta elektronikoa* |
 | Er usatgèr | *erabiltzailea* |

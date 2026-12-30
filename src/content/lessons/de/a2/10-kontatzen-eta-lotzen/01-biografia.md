@@ -109,11 +109,11 @@ Letzte Einheit des Niveaus – die, in der wir **alles zusammenfügen**. Wir beg
 
 ## Daten und Epochen
 
-> *1990**ean** jaio nintzen.* — Ich wurde 1990 geboren. (Jahr + *-ean*, wenn die Zahl beim Lesen auf einen Konsonanten endet, wie 1990ean; *-an*, wenn sie auf einen Vokal endet, wie 1982an)
+> *1990**ean** jaio nintzen.* — Ich wurde 1990 geboren. (Jahr + *-ean*, wenn die Zahl beim Lesen auf einen Konsonanten endet, wie 1990ean; *-an*, wenn sie auf einen Vokal endet, wie 1982an; nur *-n*, wenn sie schon auf *-a* endet, wie 2000n und 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — In seiner/ihrer Jugend lebte er/sie in Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — In jener Zeit gab es kein Internet.
+> ***Garai hartan** ez zegoen Internetik.* — In jener Zeit gab es kein Internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Viele Jahre lang arbeitete sie als Lehrerin.
 
@@ -125,7 +125,7 @@ Achte auf das komplette Team: *jaio zen / hazi zen* (NOR), *egin zituen / irakas
 
 ## Du bist dran: das Gerüst
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Vergangenheit → Gegenwart → Zukunft. Drei Zeiten, ein Leben: die perfekte Antwort auf „Erzähl mir von dir“.
 

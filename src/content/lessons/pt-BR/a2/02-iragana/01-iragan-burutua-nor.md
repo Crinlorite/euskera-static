@@ -144,7 +144,7 @@ Para que a frase soe como um passado concluído, o basco usa marcadores temporai
 | No mês passado | *Joan den hilean* |
 | No ano passado | *Joan den urtean* / *Iaz* |
 | Há dois anos | *Duela bi urte* |
-| Há muito tempo | *Aspaldian* / *Duela urte asko* |
+| Há muito tempo | *Aspaldi* / *Duela urte asko* |
 | Então | *Orduan* |
 | Em 2010 | *2010ean* |
 

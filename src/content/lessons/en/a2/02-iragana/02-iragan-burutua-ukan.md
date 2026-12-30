@@ -185,7 +185,7 @@ Two very common verbs keep their **synthetic** form in the past, just like in th
 
 ## Mini-narrative
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Notice how NOR forms (*joan ziren, egon ziren*) and NOR-NORK forms (*eman zuten, irakurri zuten, prestatu zuten*) are mixed. The two lessons combine to build a narrative.
 

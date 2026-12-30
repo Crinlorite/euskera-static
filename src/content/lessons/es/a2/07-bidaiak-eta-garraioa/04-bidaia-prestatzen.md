@@ -61,12 +61,12 @@ exercises:
   - id: ex-a2-bi4-mp
     type: match-pairs
     pairs:
-      - { eu: 'Nora joango gara?', es: 'Elegir destino' }
+      - { eu: 'Nora joango gara?', es: '¿A dónde iremos?' }
       - { eu: 'Txartelak erosiko ditugu', es: 'Comprar billetes' }
       - { eu: 'Hotela erreserbatuko dugu', es: 'Reservar alojamiento' }
       - { eu: 'Maleta prestatuko dut', es: 'Hacer la maleta' }
       - { eu: 'Ez ahaztu kargagailua!', es: '¡No olvidar el cargador!' }
-      - { eu: 'Aurrekontua zenbatekoa da?', es: 'Fijar el presupuesto' }
+      - { eu: 'Aurrekontua zenbatekoa da?', es: '¿De cuánto es el presupuesto?' }
 ---
 
 Un viaje se disfruta dos veces: al vivirlo y **al planearlo**. Esta lección es puro futuro aplicado: el plan, la lista y la maleta — con todo lo que aprendiste en la unidad 06 trabajando de verdad.

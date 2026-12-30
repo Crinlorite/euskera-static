@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'После *hobe litzateke* (было бы лучше) мы используем отглагольное существительное на *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ exercises:
 
 ## Усилительное отрицательное повелительное наклонение: *ez ezazu*
 
-В более формальных текстах или когда вы хотите подчеркнуть запрет, появляется форма с *ezazu*:
+В более формальных текстах или когда вы хотите подчеркнуть запрет, появляется форма с *ezazu* (только с глаголами, у которых есть прямое дополнение, как *hartu*; с *etorri* или *geratu* говорят *ez zaitez*):
 
 | Русский | Баскский |
 |---|---|
@@ -172,7 +174,7 @@ exercises:
 
 - *EZ ERRE* — Не курить
 - *EZ UKITU* — Не трогать
-- *ARRETA: ZAKURRA. EZ SARTU* — Внимание: собака. Не входить.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Внимание: собака. Не входить.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Не ходите по центру проезжей части.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Пожалуйста, не шумите.
 

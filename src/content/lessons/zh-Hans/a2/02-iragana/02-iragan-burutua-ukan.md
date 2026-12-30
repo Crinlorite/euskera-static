@@ -185,7 +185,7 @@ exercises:
 
 ## 小故事
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 注意 NOR 形式 (*joan ziren, egon ziren*) 和 NOR-NORK 形式 (*eman zuten, irakurri zuten, prestatu zuten*) 是如何混合使用的。这两课的内容结合起来就可以用来叙事了。
 

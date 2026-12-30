@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Pase + -nean (denborazkoak) + ohi (lu doon): txikia nintzen**ean**, joan **ohi** nintzen. Ñaari mbir bu unite, boole.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = jakie jest hasło do Wi-Fi? Najczęściej zadawane pytanie XXI wieku.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Wysłałem/am ci e-mail = posta ___ bat bidali dizut.
+  prompt: Wysłałem/am ci e-mail = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = e-mail / poczta elektroniczna (oczywiście usłyszysz też *emaila*).'
+  explanation: '*Posta / mezu elektronikoa* = e-mail / poczta elektroniczna (oczywiście usłyszysz też *emaila*).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Trzeba pobrać aplikację = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ Od papieru do piksela: lekcja o **codziennej technologii**. Słownictwo, któreg
 
 | Polski | Baskijski |
 |---|---|
-| Sieć / internet | *sarea / internet* |
+| Sieć / internet | *sarea / Internet* |
 | Wi-Fi | *wifia* |
 | E-mail / poczta elektroniczna | *posta elektronikoa* |
 | Użytkownik | *erabiltzailea* |

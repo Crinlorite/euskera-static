@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Gannaaw reer, danuy génn doxantu = afaldu ___, paseatzera ateratzen gara."
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "Partisip + *ondoren* = gannaaw…: afaldu ondoren. (Itam *afaldu eta gero* mën na.)"
 - id: ex-a2-ko3-fc
   type: flashcards

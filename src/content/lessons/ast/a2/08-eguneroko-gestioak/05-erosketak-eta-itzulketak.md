@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "¿Puedo probar estos pantalones? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = probar(se). Con ahalera: probatu **ditzaket** o, col raigañu, **proba ditzaket** (plural: les prendes \"praka\" van en plural, como n'asturianu)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI puru: la prenda (NOR) quédame A MÍ (NORI). En plural: *geratzen zaizkit* (quédenme).
+*Geratzen zait* — NOR-NORI puru: la prenda (NOR) quédame A MÍ (NORI). En plural: *geratzen zaizkit* (quédenme).
 
 ## Cambiar y devolver
 

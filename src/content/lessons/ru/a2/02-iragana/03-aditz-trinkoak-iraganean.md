@@ -39,6 +39,15 @@ exercises:
   - paseatzen zen
   - paseatzen ari zen
   - ibiltzen ari zen
+  - paseatzen zebilen
+  - zebilen paseatzen
+  - ibili ohi zen
+  - paseatu ohi zen
+  - ibiltzen ohi zen
+  - paseatzen ohi zen
+  - paseoan zebilen
+  - oinez zebilen
+  - oinez ibiltzen zen
   explanation: '*Zebilen* = синтетическое прошедшее время от *ibili* для *hura* (он/она).'
 - id: ex-a2-ir3-fc
   type: flashcards

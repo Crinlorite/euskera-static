@@ -109,11 +109,11 @@ exercises:
 
 ## Les dates i les èpoques
 
-> *1990**ean** jaio nintzen.* — Vaig néixer el 1990. (any + *-ean* si el número acaba en consonant en llegir-lo, com 1990ean; *-an* si acaba en vocal, com 1982an)
+> *1990**ean** jaio nintzen.* — Vaig néixer el 1990. (any + *-ean* si el número acaba en consonant en llegir-lo, com 1990ean; *-an* si acaba en vocal, com 1982an; només *-n* si ja acaba en *-a*, com 2000n i 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Durant la seva joventut va viure a Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — En aquella època no hi havia internet.
+> ***Garai hartan** ez zegoen Internetik.* — En aquella època no hi havia internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Durant molts anys va treballar de professora.
 
@@ -125,7 +125,7 @@ Fixa't en l'equip complet: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten
 
 ## El teu torn: l'esquelet
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Passat → present → futur. Tres temps, una vida: la resposta perfecta a "parla'm de tu".
 

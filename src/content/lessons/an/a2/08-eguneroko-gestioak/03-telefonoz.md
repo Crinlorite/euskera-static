@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Puedo deixar un mensache? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al]
+  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
   explanation: "*Mezua utzi* = deixar un mensache. Con o *dezaket* (puedo) de l'ahalera que ya conoixes, o verbo va en radiz: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

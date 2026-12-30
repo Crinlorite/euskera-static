@@ -91,7 +91,7 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 | | galléros póló | *poloa* |
 | Nadrágok | nadrág | *galtzak* / *prakak* |
 | | farmer | *bakeroak* |
-| | leggings | *galtza estuak* |
+| | leggings | *galtza elastikoak* |
 | Szoknyák és ruhák | szoknya | *gona* |
 | | ruha | *soineko* |
 | Felsőruhák | pulóver | *jertsea* |

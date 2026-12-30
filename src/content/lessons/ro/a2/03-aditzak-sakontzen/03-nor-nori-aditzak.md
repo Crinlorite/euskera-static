@@ -141,7 +141,7 @@ Pentru NOR **plural**:
 |---|---|---|
 | Îmi place filmul | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Îmi plac filmele | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| Ți se pare bine | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Ți se pare bine | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | I-a căzut o carte | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Am uitat cheile | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

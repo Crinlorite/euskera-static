@@ -35,6 +35,7 @@ exercises:
   prompt: Am pierdut trenul de întoarcere = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK la trecut, noi: **genuen**. Anecdota clasică a oricărei călătorii care se respectă.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

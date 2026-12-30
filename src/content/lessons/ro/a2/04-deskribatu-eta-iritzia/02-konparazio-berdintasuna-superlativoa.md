@@ -187,7 +187,7 @@ Expresii tipice:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (Masa celor Trei Regi) este cel mai înalt munte din Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika este cea mai mare acțiune în favoarea limbii basce.
-- *San Fermin festa famatuena da.* — San Fermín este cea mai faimoasă sărbătoare.
+- *Sanferminak festa famatuenak dira.* — San Fermín este cea mai faimoasă sărbătoare.
 
 ## Truc pentru memorare
 

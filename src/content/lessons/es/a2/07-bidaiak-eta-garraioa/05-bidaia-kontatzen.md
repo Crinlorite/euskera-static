@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-bi5-fb1
     type: fill-in-blank
     prompt: 'Perdimos el tren de vuelta = itzulerako trena galdu ___.'
-    answers: [genuen]
+    answers: [genuen, egin genuen]
     explanation: 'NOR-NORK en pasado, nosotros: **genuen**. La anécdota clásica de todo viaje que se precie.'
   - id: ex-a2-bi5-fb2
     type: fill-in-blank

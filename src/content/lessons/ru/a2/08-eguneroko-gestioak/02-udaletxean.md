@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = удостоверение личности (DNI). Остальное — для чемодана из предыдущего раздела 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = удостоверение личности (DNI). Остальное — для чемодана из предыдущего раздела 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Я хочу записаться на приём = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = записаться на приём. Также вы можете услышать *txanda eskatu* (взять талончик).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Bu ndaw daan naa foore futbol = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "Ngir lu doon ci pase: jëf ci *-tzen* + jëf ju taxaw ci pase. *Jokatu* = po (sport): *futbolean jokatzen nuen*. *futbolean egiten nuen* itam mën na."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

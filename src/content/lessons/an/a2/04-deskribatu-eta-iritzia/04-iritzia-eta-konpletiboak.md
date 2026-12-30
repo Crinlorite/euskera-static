@@ -145,7 +145,7 @@ Istas estructuras combinan *argi dago / egia da / garrantzitsua da…* + frase c
 | Ye important que… | *Garrantzitsua da + -tzea* |
 | Ye verdat que… | *Egia da + -(e)la* |
 | Ye posible que… | *Posible da + -tzea* |
-| Ye lochico que… | *Logikoa da + -(e)la* |
+| Ye lochico que… | *Logikoa da + -tzea* |
 | Ye intresant… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Ye claro que yes estudiando.
@@ -205,7 +205,7 @@ Pa exprisar **causa** ("porque"), tiens dos vías:
 
 1. **No xublides a doble cara: -ela en afirmativo, -enik en negativo d'opinión.**
 2. **O sufixo -ela s'apega a o verbo conchugau**, no a o participio: *etorriko da → etorriko **dela***.
-3. **Si a opinión ye muit fuerte, en aragonés fas servir o subchuntivo**, en basco no bi ha diferencia tallant: *uste dut ondo dagoela* (creigo que ye bien) y *ez dut uste ondo dagoenik* (no creigo que sía bien) fan servir sufixos distintos pero no un "subchuntivo" formal.
+3. *Uste dut ondo dagoela* (creigo que ye bien) y *ez dut uste ondo dagoenik* (no creigo que sía bien) fan servir sufixos distintos pero no un "subchuntivo" formal.
 
 > **Nota pedagochica:** a formula *Nire ustez + frase + -lako + frase* ye probablement a ferramienta d'A2 mas rentable pa opinar y argumentar. Eixemplo modelo:
 >

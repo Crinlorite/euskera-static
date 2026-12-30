@@ -35,6 +35,7 @@ exercises:
   prompt: 돌아오는 기차를 놓쳤다 = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: '과거 시제 NOR-NORK 동사, ''우리'' 주어: **genuen**. 그럴듯한 여행이라면 빠지지 않는 단골 일화죠.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

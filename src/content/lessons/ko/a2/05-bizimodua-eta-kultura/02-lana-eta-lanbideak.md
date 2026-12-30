@@ -36,6 +36,8 @@ exercises:
   prompt: 파트타임 근무 = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = 근무 시간. *Lanaldi erdiko lana* = 파트타임 근무.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ A1에서 배운 이 접미사를 기억하세요 — 직업을 나타낼 때 유
 |---|---|
 | 무슨 일을 하세요? | *Zertan egiten duzu lan?* |
 | 사무실에서 일해요 | *Bulego batean lan egiten dut* |
-| 저는 프리랜서입니다 | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| 저는 프리랜서입니다 | *Autonomoa naiz* |
 | 실직 상태입니다 | *Langabezian nago* |
 | 병가/휴직 중입니다 | *Bajan nago* |
 | 정규직 계약입니다 | *Kontratu mugagabea daukat* |

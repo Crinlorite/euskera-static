@@ -81,7 +81,7 @@ Comparar es uno de los actos más cotidianos del lenguaje: *este es más grande 
 | El café está más caro que el té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre más rápido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orden:** en euskera el "que" (*baino*) va detrás de aquello con lo que se compara y delante del adjetivo, no después del adjetivo. **X baino Y-agoa** literalmente "X que Y-más".
+> **Orden:** en euskera el "que" (*baino*) va detrás de aquello con lo que se compara y delante del adjetivo. **X baino Y-agoa** literalmente "X que Y-más".
 
 ## Adjetivos irregulares
 

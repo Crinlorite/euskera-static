@@ -109,11 +109,11 @@ exercises:
 
 ## 日期与时代
 
-> *1990**ean** jaio nintzen.* — 我出生于1990年。（年份 + 如果读出来的数字以辅音结尾则用 *-ean*，如 1990ean；以元音结尾则用 *-an*，如 1982an）
+> *1990**ean** jaio nintzen.* — 我出生于1990年。（年份 + 如果读出来的数字以辅音结尾则用 *-ean*，如 1990ean；以元音结尾则用 *-an*，如 1982an；如果本身已以 *-a* 结尾，只加 *-n*，如 2000n 和 2011n）
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — 他/她年轻时住在潘普洛纳。
 >
-> ***Garai hartan** ez zegoen internetik.* — 那个时代没有互联网。
+> ***Garai hartan** ez zegoen Internetik.* — 那个时代没有互联网。
 >
 > ***Urte askoan** irakasle ibili zen.* — 她当了很多年的老师。
 
@@ -125,7 +125,7 @@ exercises:
 
 ## 轮到你了：基本框架
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 过去 → 现在 → 未来。三种时态，一生：对“给我讲讲你自己”这个问题的完美回答。
 

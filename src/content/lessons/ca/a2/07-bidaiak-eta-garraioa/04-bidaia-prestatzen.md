@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Triar destinació
+    es: 'On anirem?'
   - eu: Txartelak erosiko ditugu
     es: Comprar bitllets
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: No oblidar el carregador!
   - eu: Aurrekontua zenbatekoa da?
-    es: Fixar el pressupost
+    es: 'De quant és el pressupost?'
 ---
 
 Un viatge es gaudeix dues vegades: vivint-lo i **planificant-lo**. Aquesta lliçó és pur futur aplicat: el pla, la llista i la maleta — amb tot el que vas aprendre a la unitat 06 funcionant de debò.

@@ -109,11 +109,11 @@ exercises:
 
 ## 日付と時代
 
-> *1990**ean** jaio nintzen.* — 私は1990年に生まれました。（年 + 読みが子音で終わる数は *-ean*、1990ean のように。母音で終わる数は *-an*、1982an のように）
+> *1990**ean** jaio nintzen.* — 私は1990年に生まれました。（年 + 読みが子音で終わる数は *-ean*、1990ean のように。母音で終わる数は *-an*、1982an のように。すでに *-a* で終わる数は *-n* だけ、2000n や 2011n のように）
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — 若い頃、彼はパンプローナに住んでいました。
 >
-> ***Garai hartan** ez zegoen internetik.* — その時代、インターネットはありませんでした。
+> ***Garai hartan** ez zegoen Internetik.* — その時代、インターネットはありませんでした。
 >
 > ***Urte askoan** irakasle ibili zen.* — 長年、彼女は教師として働いていました。
 
@@ -125,7 +125,7 @@ exercises:
 
 ## あなたの番：骨組み
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 過去 → 現在 → 未来。3つの時制で1つの人生を語る：「あなたのことを話してください」に対する完璧な答えです。
 

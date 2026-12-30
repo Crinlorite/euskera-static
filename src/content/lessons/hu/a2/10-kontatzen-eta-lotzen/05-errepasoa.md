@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Múlt + -nean (denborazkoak) + ohi (szokás): txikia nintzen**ean**, joan **ohi** nintzen. Az egység két darabja együtt.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

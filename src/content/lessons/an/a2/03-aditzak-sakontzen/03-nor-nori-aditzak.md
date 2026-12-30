@@ -141,7 +141,7 @@ Pa NOR **plural**:
 |---|---|---|
 | Me fa goyo o cine | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Me fan goyo as peliculas | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| Te pareix bien | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Te pareix bien | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Le ha cayiu un libro | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | M'he ixuplidau as claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = ما هي كلمة مرور الواي فاي؟ السؤال الأكثر طرحًا في القرن الحادي والعشرين.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: لقد أرسلت لك بريدًا إلكترونيًا = posta ___ bat bidali dizut.
+  prompt: لقد أرسلت لك بريدًا إلكترونيًا = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = البريد الإلكتروني (ستسمع أيضًا *emaila* بالطبع).'
+  explanation: '*Posta / mezu elektronikoa* = البريد الإلكتروني (ستسمع أيضًا *emaila* بالطبع).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: يجب تنزيل التطبيق = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| الشبكة / الإنترنت | *sarea / internet* |
+| الشبكة / الإنترنت | *sarea / Internet* |
 | الواي فاي | *wifia* |
 | البريد الإلكتروني | *posta elektronikoa* |
 | المستخدم | *erabiltzailea* |

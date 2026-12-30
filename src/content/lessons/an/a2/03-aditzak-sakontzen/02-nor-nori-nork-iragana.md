@@ -169,12 +169,12 @@ Una narración A2 mezcla os tres patrons:
 | *Erosi zuen* | NOR-NORK pasau |
 | *Kontatu zidan* | NOR-NORI-NORK pasau |
 
-> **Truco:** si a frase responde a "qué fació?" → NOR-NORK (*dut/nuen*). Si responde a "qué le fació a quí?" → NOR-NORI-NORK (*diot/nion*). Si responde a "qué le pasó?" sin acusativo → NOR (*naiz/nintzen*).
+> **Truco:** si a frase diz qué cosa crompó, veyó u fació belún → NOR-NORK (*dut/nuen*). Si diz amás a quí → NOR-NORI-NORK (*diot/nion*). Si nomás diz que belún vinió, se'n fue u cayó → NOR (*naiz/nintzen*).
 
 ## Trampas frecuents
 
 1. **Distingue *zion* (auxiliar "se lo", pasau: *eman zion* = le dio) de *zen* (yera/estaba, pasau).** Suenan pareixiu; o contexto y a presencia d'obchecto + destinatario t'aduya.
-2. **A negación va con *ez* devant**: *Ez nion ezer esan* (no le dicié cosa). Con obchecto negau amaneixe *-rik*: *Ez nion liburu**rik** eman*.
+2. **A negación va con *ez* devant**: *Ez nion ezer esan* (no le dicié cosa). Pa dicir «garra» amaneixe *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pa charrar a livel A2** en tiens prou con **nion, zion, zidan, nizun**. As atras caixetas se reconoixen en leyer.
 
 > **Nota pedagochica:** a tabla NOR-NORI-NORK pasau ye densa, pero o suyo rendimiento ye enorme: t'ubre a narración con tres argumentos, que ye muito frecuent en cualsiquier historia. Si memorizas un solo verbo modelo (por eixemplo *eman*), as atras formas se calcan.

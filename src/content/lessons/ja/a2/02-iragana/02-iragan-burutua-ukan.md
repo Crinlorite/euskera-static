@@ -185,7 +185,7 @@ exercises:
 
 ## 短い物語
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 NOR (*joan ziren, egon ziren*) と NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*) の形がどのように混ざっているかに注目してください。この2つのレッスンが組み合わさって物語を語ります。
 

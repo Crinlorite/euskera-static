@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Pot să probez acești pantaloni? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = a proba. Cu *ahalera*: probatu **ditzaket** sau, cu rădăcina, **proba ditzaket** (plural: articolul vestimentar \"praka\" este la plural, la fel ca în română)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ exercises:
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI pur: articolul vestimentar (NOR) îmi stă MIE (NORI). La plural: *geratzen zaizkit* (îmi stau).
+*Geratzen zait* — NOR-NORI pur: articolul vestimentar (NOR) îmi stă MIE (NORI). La plural: *geratzen zaizkit* (îmi stau).
 
 ## Schimbare și returnare
 

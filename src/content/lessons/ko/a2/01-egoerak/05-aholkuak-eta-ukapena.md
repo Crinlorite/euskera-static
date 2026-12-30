@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: '*hobe litzateke*(~하는 것이 더 좋을 텐데) 뒤에는 *-tzea*로 명사화된 동사를 사용합니다: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ exercises:
 
 ## 강조 부정 명령: *ez ezazu*
 
-더 격식 있는 글이나 금지를 강조하고 싶을 때 *ezazu* 형태가 나타납니다:
+더 격식 있는 글이나 금지를 강조하고 싶을 때 *ezazu* 형태가 나타납니다 (*hartu*처럼 목적어가 있는 동사에만 씁니다. *etorri*나 *geratu*에는 *ez zaitez*라고 합니다):
 
 | 한국어 | 바스크어 |
 |---|---|
@@ -172,7 +174,7 @@ A2 레벨에서는 덩어리로 암기해두면 좋은 두 가지 표현이 있�
 
 - *EZ ERRE* — 흡연 금지
 - *EZ UKITU* — 만지지 마시오
-- *ARRETA: ZAKURRA. EZ SARTU* — 주의: 개 있음. 들어오지 마시오.
+- *KONTUZ: ZAKURRA. EZ SARTU* — 주의: 개 있음. 들어오지 마시오.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — 차도 중앙으로 걷지 마시오.
 - *MESEDEZ, EZ EGIN ZARATARIK* — 소음을 내지 말아 주세요.
 

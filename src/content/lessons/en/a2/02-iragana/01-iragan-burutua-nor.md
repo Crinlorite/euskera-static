@@ -144,7 +144,7 @@ To make the sentence sound like a closed past event, Basque uses time markers:
 | Last month | *Joan den hilean* |
 | Last year | *Joan den urtean* / *Iaz* |
 | Two years ago | *Duela bi urte* |
-| A long time ago | *Aspaldian* / *Duela urte asko* |
+| A long time ago | *Aspaldi* / *Duela urte asko* |
 | Then | *Orduan* |
 | In 2010 | *2010ean* |
 

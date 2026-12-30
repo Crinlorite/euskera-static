@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK 現在形 — 彼にあげる、君に言う
+title: NOR-NORI-NORK 現在形 — 彼にあげた、君に言った
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ NORが単数（「それ」）の場合の表。行 = 誰に (NORI)、列 = 誰�
 | **d-i-o** | 「現在 + [i] + 彼に + (彼)」 | 彼/彼女が彼/彼女にそれを |
 | **d-i-gu-te** | 「現在 + [i] + 私たちに + 彼ら」 | 彼らが私たちにそれを |
 
-> NORIのマーカーは **-da- (私に), -zu- (君に), -o- (彼/彼女に), -gu- (私たちに), -zue- (君たちに), -e- (彼らに)** です。
+> NORIのマーカーは **-t/-da- (私に), -zu- (君に), -o- (彼/彼女に), -gu- (私たちに), -zue- (君たちに), -e- (彼らに)** です。
 
 ## 目的語 (NOR) との一致
 
@@ -148,7 +148,7 @@ NOR-NORI-NORKの主語は能格です（NOR-NORKと同様）：
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — ランデルはアイナラにプレゼントをあげました。
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — おじいさんは息子に物語を話しました。
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — おじいさんは息子に物語を話しました。
 
 ## 代表的なNOR-NORI-NORK動詞
 
@@ -181,7 +181,7 @@ NOR-NORI-NORKの主語は能格です（NOR-NORKと同様）：
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

@@ -109,11 +109,11 @@ Ultima unitate a nivelului — cea în care **legăm firele**. Începem cu proba
 
 ## Datele și epocile
 
-> *1990**ean** jaio nintzen.* — M-am născut în 1990. (an + *-ean* dacă numărul se termină în consoană când îl citești, ca 1990ean; *-an* dacă se termină în vocală, ca 1982an)
+> *1990**ean** jaio nintzen.* — M-am născut în 1990. (an + *-ean* dacă numărul se termină în consoană când îl citești, ca 1990ean; *-an* dacă se termină în vocală, ca 1982an; doar *-n* dacă se termină deja în *-a*, ca 2000n și 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — În tinerețe a locuit în Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — În acea perioadă nu exista internet.
+> ***Garai hartan** ez zegoen Internetik.* — În acea perioadă nu exista internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Timp de mulți ani a lucrat ca profesoară.
 
@@ -125,7 +125,7 @@ Fii atent la echipa completă: *jaio zen / hazi zen* (NOR), *egin zituen / iraka
 
 ## Rândul tău: scheletul
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Trecut → prezent → viitor. Trei timpuri, o viață: răspunsul perfect la „vorbește-mi despre tine”.
 

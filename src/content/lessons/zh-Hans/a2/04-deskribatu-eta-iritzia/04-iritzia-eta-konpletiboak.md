@@ -145,7 +145,7 @@ exercises:
 | 重要的是… | *Garrantzitsua da + -tzea* |
 | 确实… | *Egia da + -(e)la* |
 | 可能… | *Posible da + -tzea* |
-| 合乎逻辑的是… | *Logikoa da + -(e)la* |
+| 合乎逻辑的是… | *Logikoa da + -tzea* |
 | 有趣的是… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — 很明显你正在学习。
@@ -205,7 +205,7 @@ exercises:
 
 1. **不要忘记双重形式：肯定句用-ela，否定观点用-enik。**
 2. **后缀-ela附加在变位动词上**，而不是分词上：*etorriko da → etorriko **dela***。
-3. **有些语言（例如西班牙语）在看法很强烈时会用虚拟式**，但在巴斯克语中没有严格的区别：*uste dut ondo dagoela*（我认为这很好）和 *ez dut uste ondo dagoenik*（我不认为这很好）使用不同的后缀，但没有一个正式的“虚拟式”。
+3. *Uste dut ondo dagoela*（我认为这很好）和 *ez dut uste ondo dagoenik*（我不认为这很好）使用不同的后缀，但没有一个正式的“虚拟式”。
 
 > **教学提示：** 公式 *Nire ustez + 句子 + -lako + 句子* 可能是A2水平表达观点和论证最有效的工具。示范例子：
 >

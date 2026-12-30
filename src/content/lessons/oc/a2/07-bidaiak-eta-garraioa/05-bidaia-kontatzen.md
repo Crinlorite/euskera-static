@@ -35,6 +35,7 @@ exercises:
   prompt: Perdèrem eth tren de tornada = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK en passat, nosati: **genuen**. Era anecdòta classica de tot viatge que se prezie.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

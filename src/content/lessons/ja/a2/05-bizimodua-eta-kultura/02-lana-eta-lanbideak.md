@@ -36,6 +36,8 @@ exercises:
   prompt: 「パートタイムで働いています」 = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = 勤務時間。*Lanaldi erdiko lana* = パートタイムの仕事。'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ A1で学んだこの接尾辞を思い出しましょう。職業を表すのに
 |---|---|
 | どんな仕事をしていますか？ | *Zertan egiten duzu lan?* |
 | オフィスで働いています | *Bulego batean lan egiten dut* |
-| 自営業です | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| 自営業です | *Autonomoa naiz* |
 | 失業中です | *Langabezian nago* |
 | 休職中です | *Bajan nago* |
 | 無期雇用契約です | *Kontratu mugagabea daukat* |

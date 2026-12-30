@@ -145,7 +145,7 @@ Aguestes estructures combinen *argi dago / egia da / garrantzitsua da…* + fras
 | Ei important que… | *Garrantzitsua da + -tzea* |
 | Ei vertat que… | *Egia da + -(e)la* |
 | Ei possible que… | *Posible da + -tzea* |
-| Ei logic que… | *Logikoa da + -(e)la* |
+| Ei logic que… | *Logikoa da + -tzea* |
 | Ei interessant… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Ei clar qu'estudies.
@@ -205,7 +205,7 @@ Tà exprimir era **causa** ("perque"), as dues vies:
 
 1. **Non te'n desbrembes dera doble cara: -ela en afirmatiu, -enik en negatiu d'opinion.**
 2. **Eth sufix -ela se pegue ath vèrb conjugat**, non ath participi: *etorriko da → etorriko **dela***.
-3. **Se era opinion ei fòrça fòrta, en aranés emplegues eth subjontiu**, en basc non i a cap de diferéncia clara: *uste dut ondo dagoela* (credi qu'ei ben) e *ez dut uste ondo dagoenik* (non credi que sigue ben) empleguen sufixes diferents mès non un "subjontiu" formau.
+3. *Uste dut ondo dagoela* (credi qu'ei ben) e *ez dut uste ondo dagoenik* (non credi que sigue ben) empleguen sufixes diferents mès non un "subjontiu" formau.
 
 > **Nòta pedagogica:** era formula *Nire ustez + frasa + -lako + frasa* ei probablament era esturmenta de A2 mès rendabla tà opinar e argumentar. Exemple modèl:
 >

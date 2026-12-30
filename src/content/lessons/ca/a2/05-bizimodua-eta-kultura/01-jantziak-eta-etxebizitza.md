@@ -91,7 +91,7 @@ A l'A1 vas veure el vocabulari bàsic de **roba** i **casa**. A l'A2 l'amplies a
 | | polo | *poloa* |
 | Pantalons | pantalons | *galtzak* / *prakak* |
 | | texans | *bakeroak* |
-| | malles | *galtza estuak* |
+| | malles | *galtza elastikoak* |
 | Faldilles i vestits | faldilla | *gona* |
 | | vestit | *soineko* |
 | Abrics | jersei | *jertsea* |

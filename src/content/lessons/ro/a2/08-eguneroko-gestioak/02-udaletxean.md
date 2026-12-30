@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = buletinul. Restul sunt pentru valiza din unitatea anterioară 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = buletinul. Restul sunt pentru valiza din unitatea anterioară 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: Vreau să fac o programare = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = a face o programare. Vei auzi și *txanda eskatu* (a cere rândul).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

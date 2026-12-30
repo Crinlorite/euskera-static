@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: '*hobe litzateke*（～する方が良いでしょう）の後には、*-tzea* で名詞化された動詞を使います：*ibiltzea*。'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ exercises:
 
 ## 強調の否定命令：*ez ezazu*
 
-よりフォーマルな文章や、禁止を強調したい場合に、*ezazu* を使った形が現れます：
+よりフォーマルな文章や、禁止を強調したい場合に、*ezazu* を使った形が現れます（*hartu* のように目的語をとる動詞だけ。*etorri* や *geratu* では *ez zaitez* と言います）：
 
 | 日本語 | バスク語 |
 |---|---|
@@ -172,7 +174,7 @@ A2レベルでは、ブロックとして覚えると便利な2つの表現が�
 
 - *EZ ERRE* — 禁煙
 - *EZ UKITU* — 触れないでください
-- *ARRETA: ZAKURRA. EZ SARTU* — 注意：犬がいます。入らないでください。
+- *KONTUZ: ZAKURRA. EZ SARTU* — 注意：犬がいます。入らないでください。
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — 車道の中央を歩かないでください。
 - *MESEDEZ, EZ EGIN ZARATARIK* — お静かにお願いします。
 

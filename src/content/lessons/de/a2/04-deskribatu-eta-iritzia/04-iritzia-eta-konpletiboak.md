@@ -145,7 +145,7 @@ Diese Strukturen kombinieren *argi dago / egia da / garrantzitsua da…* + Satz 
 | Es ist wichtig, zu… | *Garrantzitsua da + -tzea* |
 | Es ist wahr, dass… | *Egia da + -(e)la* |
 | Es ist möglich, zu… | *Posible da + -tzea* |
-| Es ist logisch, dass… | *Logikoa da + -(e)la* |
+| Es ist logisch, dass… | *Logikoa da + -tzea* |
 | Es ist interessant, zu… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Es ist klar, dass du lernst.
@@ -205,7 +205,7 @@ Um einen **Grund** auszudrücken ("weil"), hast du zwei Möglichkeiten:
 
 1. **Vergiss nicht die zwei Seiten: -ela in bejahten Sätzen, -enik in verneinten Meinungsäußerungen.**
 2. **Das Suffix -ela wird an das konjugierte Verb angehängt**, nicht an das Partizip: *etorriko da → etorriko **dela***.
-3. **Wenn die Meinung sehr stark ist, verwendet das Spanische den Subjunktiv**; im Baskischen gibt es keinen so scharfen Unterschied: *uste dut ondo dagoela* (ich glaube, es ist gut) und *ez dut uste ondo dagoenik* (ich glaube nicht, dass es gut ist) verwenden unterschiedliche Suffixe, aber keinen formalen „Subjunktiv“.
+3. *Uste dut ondo dagoela* (ich glaube, es ist gut) und *ez dut uste ondo dagoenik* (ich glaube nicht, dass es gut ist) verwenden unterschiedliche Suffixe, aber keinen formalen „Subjunktiv“.
 
 > **Pädagogischer Hinweis:** Die Formel *Nire ustez + Satz + -lako + Satz* ist wahrscheinlich das nützlichste A2-Werkzeug, um Meinungen zu äußern und zu argumentieren. Musterbeispiel:
 >

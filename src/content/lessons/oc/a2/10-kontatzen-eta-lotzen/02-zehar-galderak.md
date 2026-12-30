@@ -45,6 +45,7 @@ exercises:
   prompt: Non sabi qui ei = ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**. Eth da se convertís en den.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). Es dues formes valen entà "s''a".'
 - id: ex-a2-ko2-fc
   type: flashcards

@@ -141,7 +141,7 @@ Tà NOR **plurau**:
 |---|---|---|
 | M'agrade eth cinèma | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | M'agraden es pellicules | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| Te semble ben | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Te semble ben | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Li a cadut un libre | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | M'èi desbrembat es claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Czas przeszły + *-nean* (zdania czasowe) + *ohi* (nawyk): *txikia nintzen**ean***, *joan **ohi** nintzen*. Dwa elementy z tego rozdziału połączone razem.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

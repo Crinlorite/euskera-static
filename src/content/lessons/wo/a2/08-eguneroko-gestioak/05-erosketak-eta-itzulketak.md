@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Mën naa natt pàntaloŋ yii? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = natt. Ak ahalera: probatu **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex 
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI bu dëgg: yére bi (NOR) jekk na CI MAN (NORI). Ci plireer (pluriel): *geratzen zaizkit* (jekk nañu ma).
+*Geratzen zait* — NOR-NORI bu dëgg: yére bi (NOR) jekk na CI MAN (NORI). Ci plireer (pluriel): *geratzen zaizkit* (jekk nañu ma).
 
 ## Soppi ak delloo
 

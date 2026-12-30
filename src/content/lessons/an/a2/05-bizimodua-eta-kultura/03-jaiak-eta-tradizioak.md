@@ -138,9 +138,9 @@ La comparanza cultural pasa por istas dos parolas:
 
 | Aragonés | Basco |
 |---|---|
-| Tanto en X como en Y | *Bai X-(e)an, bai Y-(e)an* |
-| Tamién en X | *X-(e)an ere bai* |
-| Ni en X ni en Y | *Ez X-(e)an, ez Y-(e)an* |
+| Tanto en X como en Y | *Bai X (NON), bai Y (NON)* |
+| Tamién en X | *X (NON) ere bai* |
+| Ni en X ni en Y | *Ez X (NON), ez Y (NON)* |
 | No solo X, tamién Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — A foguera de Sant Chuan se celebra tanto en Donostia como en Bilbao.
@@ -174,9 +174,9 @@ Estructura útil:
 | Aragonés | Basco |
 |---|---|
 | En cambio, aquí... | *Hemen, aldiz, ...* |
-| Igual que en X | *X-(e)n bezala* |
+| Igual que en X | *X (NON) bezala* |
 | A diferencia de X | *X ez bezala* |
-| Ye pareixiu a | *Antzekoa da* |
+| Ye pareixiu a | *X (NOREN) antzekoa da* |
 | Ye muito diferent | *Oso ezberdina da* |
 
 > **Nota cultural:** as fiestas bascas son un d'os temas A2 mas recurrents en examens oficials y conversacions reals. Compón una **descripción d'a tuya propia fiesta favorita** en cinco frases: cuan, an, qué se fa, qué te fa goyo y compara-la con una atra. Ye un exercicio integrador perfecto.

@@ -36,6 +36,8 @@ exercises:
   prompt: Traballo a media xornada = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = xornada laboral. *Lanaldi erdiko lana* = traballo a media xornada.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Lembra este sufixo do A1 — produtivo en oficios:
 |---|---|
 | En que traballas? | *Zertan egiten duzu lan?* |
 | Traballo nunha oficina | *Bulego batean lan egiten dut* |
-| Son autónomo/a | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Son autónomo/a | *Autonomoa naiz* |
 | Estou no paro | *Langabezian nago* |
 | Estou de baixa | *Bajan nago* |
 | Teño contrato indefinido | *Kontratu mugagabea daukat* |

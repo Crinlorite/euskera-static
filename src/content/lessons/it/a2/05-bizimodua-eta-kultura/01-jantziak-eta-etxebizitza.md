@@ -91,7 +91,7 @@ Nel livello A1 hai visto il vocabolario di base di **abbigliamento** e **casa**.
 | | polo | *poloa* |
 | Pantaloni | pantaloni | *galtzak* / *prakak* |
 | | jeans | *bakeroak* |
-| | leggings | *galtza estuak* |
+| | leggings | *galtza elastikoak* |
 | Gonne e vestiti | gonna | *gona* |
 | | vestito | *soineko* |
 | Capi spalla | maglione | *jertsea* |

@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'Gannaaw *hobe litzateke* (moo doon gën) danuy jëfandikoo jëf bu nekk tur ci *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ Anam bu gën a yomb te nga koy gën a jëfandikoo:
 
 ## Ndigal bu negasooŋ bu dëgër: *ez ezazu*
 
-Ci mbind yu tedd, walla boo bëggee dëgëral tere bi, anam ak *ezazu* di feeñ:
+Ci mbind yu tedd, walla boo bëggee dëgëral tere bi, anam ak *ezazu* di feeñ (ci jëf yi am obje rekk, ni *hartu*; ak *etorri* walla *geratu*, dañuy wax *ez zaitez*):
 
 | Wolof | Euskera |
 |---|---|
@@ -172,7 +174,7 @@ Kàddu yu bare yu nga gis ci bar, parkk, bus:
 
 - *EZ ERRE* — Bul tux
 - *EZ UKITU* — Bul laal
-- *ARRETA: ZAKURRA. EZ SARTU* — Moytul: xaj. Bul dugg.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Moytul: xaj. Bul dugg.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Bul dox ci digg mbedd mi.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Ngir Yàlla, buleen am coow.
 

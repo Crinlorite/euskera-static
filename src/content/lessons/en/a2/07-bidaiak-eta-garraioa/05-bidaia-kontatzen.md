@@ -35,6 +35,7 @@ exercises:
   prompt: We missed the return train = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK in the past, we: **genuen**. The classic anecdote of any self-respecting trip.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = cuál ye a clau d''o wifi? A pregunta mas feita d''o sieglo XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: T'he ninviau un correu electronico = posta ___ bat bidali dizut.
+  prompt: T'he ninviau un correu electronico = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = o correu electronico (tamién sentirás *emaila*, claro).'
+  explanation: '*Posta / mezu elektronikoa* = o correu electronico (tamién sentirás *emaila*, claro).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Cal descargar l'aplicación = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 
 | Aragonés | Basco |
 |---|---|
-| A ret / internet | *sarea / internet* |
+| A ret / internet | *sarea / Internet* |
 | O wifi | *wifia* |
 | O correu electronico | *posta elektronikoa* |
 | O usuario | *erabiltzailea* |

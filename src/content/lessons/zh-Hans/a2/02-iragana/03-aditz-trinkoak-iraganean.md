@@ -39,6 +39,15 @@ exercises:
   - paseatzen zen
   - paseatzen ari zen
   - ibiltzen ari zen
+  - paseatzen zebilen
+  - zebilen paseatzen
+  - ibili ohi zen
+  - paseatu ohi zen
+  - ibiltzen ohi zen
+  - paseatzen ohi zen
+  - paseoan zebilen
+  - oinez zebilen
+  - oinez ibiltzen zen
   explanation: '*Zebilen* = *ibili* 的第三人称单数 (*hura*) 综合过去时。'
 - id: ex-a2-ir3-fc
   type: flashcards

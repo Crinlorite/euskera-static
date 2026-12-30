@@ -32,7 +32,7 @@ exercises:
   explanation: '*Bidezidorra* = o sendeiro (bide + zidor, camiño estreito). Por onde vai o mendizale de verdade.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: "O río pasa polo val = ibaia ___ pasatzen da. (harana + -tik)"
+  prompt: "O río pasa polo val = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
   explanation: "*Harana* = o val; con -tik: haran**e**tik (tras consoante, os nomes comúns meten un -e- de enlace; compara con mendi → menditik)."
 - id: ex-a2-na1-fb2

@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = بطاقة الهوية الوطنية. الباقي لحقيبة الوحدة السابقة 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = بطاقة الهوية الوطنية. الباقي لحقيبة الوحدة السابقة 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: أريد أن أطلب موعداً = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = طلب موعد. ستسمعها أيضاً كـ *txanda eskatu* (طلب دور).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

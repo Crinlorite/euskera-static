@@ -144,4 +144,4 @@ Da paisagem aos seus habitantes: **os animais** — os de casa, os do sítio e o
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — O gato não faz nada… e mesmo assim, tudo é dele. 😄
 
-> **Nota:** os animais povoam todo o idioma basco: *Otsoa aipatu eta otsoa atarian* (falando do lobo, o lobo na porta = falando no diabo, aparece o rabo), *azeria baino azkarragoa* (mais esperto que uma raposa)… E muitos sobrenomes: Otxoa (lobo), Artzak (ursos), Azeri… Os animais estão aqui há séculos, também nos nomes.
+> **Nota:** os animais povoam todo o idioma basco: *Otsoa aipatu eta otsoa atarian* (falando do lobo, o lobo na porta = falando no diabo, aparece o rabo), *azeria baino azkarragoa* (mais esperto que uma raposa)… E sobrenomes, como Otxoa (lobo). Os animais estão aqui há séculos, também nos nomes.

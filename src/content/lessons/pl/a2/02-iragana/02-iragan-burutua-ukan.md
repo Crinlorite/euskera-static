@@ -185,7 +185,7 @@ Dwa bardzo częste czasowniki zachowują formę **syntetyczną** w czasie przesz
 
 ## Mini-opowiadanie
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Zwróć uwagę, jak mieszają się formy NOR (*joan ziren, egon ziren*) i NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). Obie lekcje łączą się, aby tworzyć narrację.
 

@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: صيغة المضارع للفعل NOR-NORI-NORK — أعطيه إياه، أقوله لك
+title: صيغة المضارع للفعل NOR-NORI-NORK — أعطيته إياه، قلته لك
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ exercises:
 | **d-i-o** | "مضارع + [i] + له + (هو)" | هو له إياه |
 | **d-i-gu-te** | "مضارع + [i] + لنا + هم" | هم لنا إياه |
 
-> علامات NORI هي **-da- (لي)، -zu- (لك)، -o- (له)، -gu- (لنا)، -zue- (لكم)، -e- (لهم)**.
+> علامات NORI هي **-t/-da- (لي)، -zu- (لك)، -o- (له)، -gu- (لنا)، -zue- (لكم)، -e- (لهم)**.
 
 ## التوافق مع المفعول به (NOR)
 
@@ -148,7 +148,7 @@ exercises:
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — لاندر أعطى هدية لأينارا.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — الجد حكى قصة للابن.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — الجد حكى قصة للابن.
 
 ## أفعال شائعة لصيغة NOR-NORI-NORK
 
@@ -181,7 +181,7 @@ exercises:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

@@ -144,7 +144,7 @@ exercises:
 | الشهر اللي فات | *Joan den hilean* |
 | العام اللي فات | *Joan den urtean* / *Iaz* |
 | هادي عامين | *Duela bi urte* |
-| هادي شحال هادي | *Aspaldian* / *Duela urte asko* |
+| هادي شحال هادي | *Aspaldi* / *Duela urte asko* |
 | ديك الساعة | *Orduan* |
 | ف 2010 | *2010ean* |
 

@@ -141,7 +141,7 @@ NORが**複数形**の場合：
 |---|---|---|
 | 私は映画が好きです | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | 私は映画（複数）が好きです | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| 君は良いと思う | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| 君は良いと思う | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | 彼/彼女は本を落としました | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | 私は鍵を忘れました | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

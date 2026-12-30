@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-eg5-fb2
     type: fill-in-blank
     prompt: 'Sería mejor andar más = Hobe litzateke gehiago ___.'
-    answers: [ibiltzea, ibili, oinez ibiltzea, oinez ibili]
+    answers: [ibiltzea, ibili, oinez ibiltzea, oinez ibili, paseatzea, paseatu]
     explanation: 'Tras *hobe litzateke* (sería mejor) usamos el verbo nominalizado en *-tzea*: *ibiltzea*.'
   - id: ex-a2-eg5-fc
     type: flashcards
@@ -77,7 +77,7 @@ La forma más sencilla y la que más usarás:
 
 ## Imperativo negativo enfático: *ez ezazu*
 
-En textos más formales o cuando quieres enfatizar la prohibición, aparece la forma con *ezazu*:
+En textos más formales o cuando quieres enfatizar la prohibición, aparece la forma con *ezazu* (solo con verbos que llevan objeto, como *hartu*; con *etorri* o *geratu* se dice *ez zaitez*):
 
 | Castellano | Euskera |
 |---|---|
@@ -138,7 +138,7 @@ Frases típicas que verás en bares, parques, autobuses:
 
 - *EZ ERRE* — No fumar
 - *EZ UKITU* — No tocar
-- *ARRETA: ZAKURRA. EZ SARTU* — Atención: perro. No entrar.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Atención: perro. No entrar.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — No camine por el centro de la calzada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Por favor, no hagáis ruido.
 

@@ -32,7 +32,7 @@ exercises:
   explanation: '*Bidezidorra* = тропа (bide + zidor, узкая дорога). По ней ходит настоящий *mendizale*.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: "Река течёт через долину = ibaia ___ pasatzen da. (harana + -tik)"
+  prompt: "Река течёт через долину = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
   explanation: "*Harana* = долина; с -tik: haran**e**tik (после согласной нарицательные вставляют соединительную -e-; сравните с mendi → menditik)."
 - id: ex-a2-na1-fb2

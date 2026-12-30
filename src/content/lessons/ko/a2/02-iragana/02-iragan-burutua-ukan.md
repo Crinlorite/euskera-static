@@ -185,7 +185,7 @@ exercises:
 
 ## 짧은 이야기
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 NOR 형태(*joan ziren, egon ziren*)와 NOR-NORK 형태(*eman zuten, irakurri zuten, prestatu zuten*)가 어떻게 섞여 쓰이는지 주목하세요. 두 과의 내용이 합쳐져 이야기를 서술합니다.
 

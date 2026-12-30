@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: Choose a destination
+    es: 'Where will we go?'
   - eu: Txartelak erosiko ditugu
     es: Buy tickets
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: Don't forget the charger!
   - eu: Aurrekontua zenbatekoa da?
-    es: Set the budget
+    es: 'How much is the budget?'
 ---
 
 A trip is enjoyed twice: when you live it and **when you plan it**. This lesson is pure applied future tense: the plan, the list, and the suitcase — with everything you learned in unit 06 really at work.

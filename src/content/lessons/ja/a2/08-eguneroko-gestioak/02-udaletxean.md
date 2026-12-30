@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (Nortasun Agiri Nazionala) = DNI (身分証明書)。他の選択肢は前のユニットでスーツケースに入れるものでしたね 😄。'
+  explanation: '*NANa* (nortasun-agiri nazionala) = DNI (身分証明書)。他の選択肢は前のユニットでスーツケースに入れるものでしたね 😄。'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: 予約を取りたい = ___ eskatu nahi dut.
@@ -50,6 +50,7 @@ exercises:
   - zita
   - zita bat
   - ordua
+  - txanda bat
   explanation: '*Hitzordua eskatu* = 予約を頼む。*txanda eskatu* (順番を頼む) という言い方も耳にするでしょう。'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank

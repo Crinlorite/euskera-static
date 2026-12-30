@@ -26,11 +26,11 @@ exercises:
     prompt: '¿Qué documento te pedirán casi seguro en cualquier ventanilla?'
     options: ['Aterkia', 'Bainujantzia', 'NANa', 'Kargagailua']
     answer: 2
-    explanation: '*NANa* (Nortasun Agiri Nazionala) = el DNI. Lo demás es para la maleta de la unidad anterior 😄.'
+    explanation: '*NANa* (nortasun-agiri nazionala) = el DNI. Lo demás es para la maleta de la unidad anterior 😄.'
   - id: ex-a2-ge2-fb1
     type: fill-in-blank
     prompt: 'Quiero pedir cita = ___ eskatu nahi dut.'
-    answers: [hitzordua, hitzordu bat, txanda, zita, zita bat, ordua]
+    answers: [hitzordua, hitzordu bat, txanda, zita, zita bat, ordua, txanda bat]
     explanation: '*Hitzordua eskatu* = pedir cita. También lo oirás como *txanda eskatu* (pedir turno).'
   - id: ex-a2-ge2-fb2
     type: fill-in-blank

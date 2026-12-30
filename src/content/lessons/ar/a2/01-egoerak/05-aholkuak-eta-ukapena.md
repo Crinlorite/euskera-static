@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'بعد *hobe litzateke* (سيكون من الأفضل) نستخدم الفعل المصدري المنتهي بـ *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ exercises:
 
 ## صيغة الأمر المنفي التوكيدية: *ez ezazu*
 
-في النصوص الأكثر رسمية أو عندما تريد تأكيد الحظر، يظهر الشكل مع *ezazu*:
+في النصوص الأكثر رسمية أو عندما تريد تأكيد الحظر، يظهر الشكل مع *ezazu* (فقط مع الأفعال التي تأخذ مفعولًا به، مثل *hartu*؛ أما مع *etorri* أو *geratu* فيُقال *ez zaitez*):
 
 | العربية | الباسكية |
 |---|---|
@@ -172,7 +174,7 @@ exercises:
 
 - *EZ ERRE* — ممنوع التدخين
 - *EZ UKITU* — ممنوع اللمس
-- *ARRETA: ZAKURRA. EZ SARTU* — انتبه: كلب. ممنوع الدخول.
+- *KONTUZ: ZAKURRA. EZ SARTU* — انتبه: كلب. ممنوع الدخول.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — لا تمشِ في وسط الطريق.
 - *MESEDEZ, EZ EGIN ZARATARIK* — من فضلكم، لا تحدثوا ضجيجاً.
 

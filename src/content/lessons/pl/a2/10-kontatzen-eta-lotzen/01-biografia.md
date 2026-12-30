@@ -109,11 +109,11 @@ Ostatni rozdział na tym poziomie — ten, w którym **domykamy wszystkie wątki
 
 ## Daty i okresy
 
-> *1990**ean** jaio nintzen.* — Urodziłem/am się w 1990 roku. (rok + *-ean*, jeśli liczba przy czytaniu kończy się na spółgłoskę, jak 1990ean; *-an*, jeśli kończy się na samogłoskę, jak 1982an)
+> *1990**ean** jaio nintzen.* — Urodziłem/am się w 1990 roku. (rok + *-ean*, jeśli liczba przy czytaniu kończy się na spółgłoskę, jak 1990ean; *-an*, jeśli kończy się na samogłoskę, jak 1982an; samo *-n*, jeśli kończy się już na *-a*, jak 2000n i 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — W młodości mieszkał/a w Pampelunie.
 >
-> ***Garai hartan** ez zegoen internetik.* — W tamtych czasach nie było internetu.
+> ***Garai hartan** ez zegoen Internetik.* — W tamtych czasach nie było internetu.
 >
 > ***Urte askoan** irakasle ibili zen.* — Przez wiele lat pracowała jako nauczycielka.
 
@@ -125,7 +125,7 @@ Zwróć uwagę na cały zestaw: *jaio zen / hazi zen* (NOR), *egin zituen / irak
 
 ## Twoja kolej: szkielet
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Przeszłość → teraźniejszość → przyszłość. Trzy czasy, jedno życie: idealna odpowiedź na „opowiedz mi o sobie”.
 

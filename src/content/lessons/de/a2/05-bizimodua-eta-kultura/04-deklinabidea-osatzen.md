@@ -38,11 +38,13 @@ exercises:
   prompt: In Richtung Berg = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* zeigt eine ungefähre Richtung an ("in Richtung"). *Mendirantz* = in Richtung Berg.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Wegen des Freundes = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "Der Motivativ-Fall NORENGATIK. Im Singular geht es mit oder ohne *-ren-*: *lagunarengatik* = *lagunagatik* = wegen des Freundes. Im Plural *-engatik*: *lagunengatik* = wegen der Freunde."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "für (Empfänger, NORENTZAT)" }
     - { eu: "-(r)aino", es: "bis (NORAINO)" }
     - { eu: "-(r)antz", es: "in Richtung (NORANTZ)" }
-    - { eu: "-engatik", es: "wegen (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "wegen (NORENGATIK)" }
     - { eu: "-(e)ko", es: "von/aus (Ort/Zeit, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "für mich" }
     - { eu: "guretzat", es: "für uns" }
@@ -138,7 +140,7 @@ Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zu
 
 ## ZERGATIK / NORENGATIK — wegen (Motivativ)
 
-Um nach dem Grund zu fragen: **zergatik?** (warum?). Um mit einem Substantiv zu antworten: **-engatik**.
+Um nach dem Grund zu fragen: **zergatik?** (warum?). Um mit einem Substantiv zu antworten: **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*).
 
 | Substantiv | Form | Deutsch |
 |---|---|---|
@@ -156,7 +158,7 @@ Um nach dem Grund zu fragen: **zergatik?** (warum?). Um mit einem Substantiv zu 
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Warum hast du das getan? — Wegen dir.
 
-> **Hinweis:** Unterscheide *-engatik* (Grund: „wegen“) von *-rentzat* (Empfänger: „für“). *zuregatik egin dut* = ich habe es **deinetwegen** getan; *zuretzat egin dut* = ich habe es **für** dich getan.
+> **Hinweis:** Unterscheide *-gatik* (Grund: „wegen“) von *-rentzat* (Empfänger: „für“). *zuregatik egin dut* = ich habe es **deinetwegen** getan; *zuretzat egin dut* = ich habe es **für** dich getan.
 
 ## NONGO / NOIZKO — von welchem Ort / Zeitpunkt
 
@@ -190,13 +192,13 @@ Du hast *NON* (-an: in) bereits in A1 gesehen. **NONGO** und **NOIZKO** wandeln 
 | NORENTZAT | -rentzat | für wen? | *Garazirentzat* |
 | NORAINO | -raino | bis wohin? | *Bilboraino* |
 | NORANTZ | -rantz | wohin (Richtung)? | *etxerantz* |
-| NORENGATIK | -engatik | wegen wem/was? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | wegen wem/was? | *euriagatik* |
 | NONGO | -ko | woher (Attribut)? | *Donostiako* |
 | NOIZKO | -ko / -go | von wann? | *gaurko, atzoko, oraingo* |
 
 ## Integrativer Mini-Text
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Visuelle Wiederholung: die A2-Rose
 

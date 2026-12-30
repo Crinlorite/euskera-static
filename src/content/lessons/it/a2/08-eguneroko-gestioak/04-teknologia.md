@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = qual è la password del wifi? La domanda più frequente del XXI secolo.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Ti ho inviato un'email = posta ___ bat bidali dizut.
+  prompt: Ti ho inviato un'email = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = la posta elettronica (sentirai anche *emaila*, ovviamente).'
+  explanation: '*Posta / mezu elektronikoa* = la posta elettronica (sentirai anche *emaila*, ovviamente).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Bisogna scaricare l'applicazione = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ Dalla carta al pixel: la lezione di **tecnologia quotidiana**. Vocaboli che usi 
 
 | Italiano | Basco |
 |---|---|
-| La rete / internet | *sarea / internet* |
+| La rete / internet | *sarea / Internet* |
 | Il wifi | *wifia* |
 | La posta elettronica | *posta elektronikoa* |
 | L'utente | *erabiltzailea* |

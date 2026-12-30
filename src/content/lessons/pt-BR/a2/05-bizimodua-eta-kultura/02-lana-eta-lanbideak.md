@@ -36,6 +36,8 @@ exercises:
   prompt: Trabalho em meio período = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = jornada de trabalho. *Lanaldi erdiko lana* = trabalho em meio período.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -122,7 +124,7 @@ Lembre-se deste sufixo do A1 — produtivo em profissões:
 |---|---|
 | Com o que você trabalha? | *Zertan egiten duzu lan?* |
 | Trabalho em um escritório | *Bulego batean lan egiten dut* |
-| Sou autônomo(a) | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Sou autônomo(a) | *Autonomoa naiz* |
 | Estou desempregado(a) | *Langabezian nago* |
 | Estou de licença | *Bajan nago* |
 | Tenho um contrato por tempo indeterminado | *Kontratu mugagabea daukat* |

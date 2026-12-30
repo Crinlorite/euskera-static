@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "أعرف السباحة جيدًا = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = يسبح؛ مع الفعل *jakin*: *igeri dakit* (أعرف السباحة)؛ وأيضًا *igerian dakit*. مثل *hitz egiten dakit* — للتعبير عن المهارات مع الفعل JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards

@@ -36,6 +36,8 @@ exercises:
   prompt: I work part-time = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = workday. *Lanaldi erdiko lana* = part-time job.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Remember this suffix from A1 — it's productive for trades:
 |---|---|
 | What do you do for a living? | *Zertan egiten duzu lan?* |
 | I work in an office | *Bulego batean lan egiten dut* |
-| I'm self-employed | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| I'm self-employed | *Autonomoa naiz* |
 | I'm unemployed | *Langabezian nago* |
 | I'm on leave | *Bajan nago* |
 | I have a permanent contract | *Kontratu mugagabea daukat* |

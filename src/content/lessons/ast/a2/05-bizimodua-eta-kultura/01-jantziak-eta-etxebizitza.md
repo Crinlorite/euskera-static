@@ -91,7 +91,7 @@ N'A1 viches el vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexis
 | | polu | *poloa* |
 | Pantalones | pantalones | *galtzak* / *prakak* |
 | | vaqueros | *bakeroak* |
-| | malles | *galtza estuak* |
+| | malles | *galtza elastikoak* |
 | Faldes y vistíos | falda | *gona* |
 | | vistíu | *soineko* |
 | Abrigos | xersei | *jertsea* |

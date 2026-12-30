@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 'Минало + -nean (denborazkoak) + ohi (навик): txikia nintzen**ean**, joan **ohi** nintzen. Две части от раздела, заедно.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

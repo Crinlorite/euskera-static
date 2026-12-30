@@ -29,7 +29,7 @@ exercises:
   - id: ex-a2-na3-fb2
     type: fill-in-blank
     prompt: 'Sé nadar bastante bien = nahiko ondo ___ dakit.'
-    answers: [igeri, igerian, igeri egiten, igerian egiten]
+    answers: [igeri, igerian, igeri egiten, igerian egiten, igerika]
     explanation: '*Igeri egin* = nadar; con *jakin*: igeri dakit (sé nadar); también *igerian dakit*. Como *hitz egiten dakit* — habilidades con JAKIN.'
   - id: ex-a2-na3-fc
     type: flashcards

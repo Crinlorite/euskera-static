@@ -187,7 +187,7 @@ Typische Sätze:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (der Tisch der drei Könige) ist der höchste Berg des Baskenlandes.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ist die größte Aktion zur Förderung der baskischen Sprache.
-- *San Fermin festa famatuena da.* — San Fermín ist das berühmteste Fest.
+- *Sanferminak festa famatuenak dira.* — San Fermín ist das berühmteste Fest.
 
 ## Eselsbrücke
 

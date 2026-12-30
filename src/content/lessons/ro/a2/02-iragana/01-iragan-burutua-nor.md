@@ -144,7 +144,7 @@ Pentru ca propoziția să sune a trecut încheiat, limba bască folosește marca
 | Luna trecută | *Joan den hilean* |
 | Anul trecut | *Joan den urtean* / *Iaz* |
 | Acum doi ani | *Duela bi urte* |
-| Acum mult timp | *Aspaldian* / *Duela urte asko* |
+| Acum mult timp | *Aspaldi* / *Duela urte asko* |
 | Atunci | *Orduan* |
 | În 2010 | *2010ean* |
 

@@ -35,6 +35,7 @@ exercises:
   prompt: Perdimos el tren de vuelta = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK en pasáu, nós: **genuen**. L''anécdota clásica de tolos viaxes que se precien.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

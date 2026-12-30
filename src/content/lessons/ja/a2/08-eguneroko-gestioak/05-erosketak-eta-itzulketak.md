@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "このズボンを試着してもいいですか？ = *praka hauek ___ ditzaket?*"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = 試着する。可能形（ahalera）では、*probatu **ditzaket***、語幹なら **proba ditzaket** となります（複数形：\"praka\" は複数形で使われます）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — 純粋なNOR-NORIです。服（NOR）が私に（NORI）合う。複数形では *geratzen zaizkit*（それらが私に合う）となります。
+*Geratzen zait* — 純粋なNOR-NORIです。服（NOR）が私に（NORI）合う。複数形では *geratzen zaizkit*（それらが私に合う）となります。
 
 ## 交換と返品
 

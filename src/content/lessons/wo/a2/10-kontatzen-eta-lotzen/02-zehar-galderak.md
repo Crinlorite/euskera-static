@@ -45,6 +45,7 @@ exercises:
   prompt: Xamuma kan la = ez dakit nor ___.
   answers:
   - den
+  - ote den
   explanation: Nor da? → ez dakit nor de**n**. Da di soppiku den.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
@@ -52,6 +53,14 @@ exercises:
   answers:
   - duen
   - daukan
+  - baduen
+  - badaukan
+  - duenetz
+  - daukanetz
+  - ote duen
+  - ote daukan
+  - duen ala ez
+  - daukan ala ez
   explanation: 'Ea + -n: du → du**en** (walla dauka → dauka**n**). Ñaari melo yi, ñoom ñépp, mën nañu ngir «ndax am na».'
 - id: ex-a2-ko2-fc
   type: flashcards

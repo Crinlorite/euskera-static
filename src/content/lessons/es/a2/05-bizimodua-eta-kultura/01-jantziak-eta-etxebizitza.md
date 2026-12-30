@@ -73,7 +73,7 @@ En A1 viste el vocabulario básico de **ropa** y **casa**. En A2 amplías a regi
 | | polo | *poloa* |
 | Pantalones | pantalones | *galtzak* / *prakak* |
 | | vaqueros | *bakeroak* |
-| | mallas | *galtza estuak* |
+| | mallas | *galtza elastikoak* |
 | Faldas y vestidos | falda | *gona* |
 | | vestido | *soineko* |
 | Abrigos | jersey | *jertsea* |

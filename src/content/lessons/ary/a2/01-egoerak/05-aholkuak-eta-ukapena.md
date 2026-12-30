@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'من بعد *hobe litzateke* (كون كان حسن) كنستعملو الفعل بصيغة الاسم ب *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ exercises:
 
 ## الأمر المنفي المؤكد: *ez ezazu*
 
-فالنصوص الرسمية ولا ملي بغيتي تأكد على المنع، كتبان الصيغة ب *ezazu*:
+فالنصوص الرسمية ولا ملي بغيتي تأكد على المنع، كتبان الصيغة ب *ezazu* (غير مع الأفعال اللي عندها مفعول، بحال *hartu*؛ مع *etorri* ولا *geratu* كيتقال *ez zaitez*):
 
 | الدارجة | الباسكية |
 |---|---|
@@ -172,7 +174,7 @@ exercises:
 
 - *EZ ERRE* — ممنوع التدخين
 - *EZ UKITU* — ممنوع اللمس
-- *ARRETA: ZAKURRA. EZ SARTU* — رد البال: كلب. ممنوع الدخول.
+- *KONTUZ: ZAKURRA. EZ SARTU* — رد البال: كلب. ممنوع الدخول.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — ما تمشيش على رجليك فوسط الطريق.
 - *MESEDEZ, EZ EGIN ZARATARIK* — عافاكم، ما ديروش الصداع.
 

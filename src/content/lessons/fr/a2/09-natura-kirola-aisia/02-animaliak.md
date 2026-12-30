@@ -144,4 +144,4 @@ Du paysage à ses habitants : **les animaux** — ceux de la maison, de la ferme
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Le chat ne fait rien… et pourtant, tout est à lui. 😄
 
-> **Note :** les animaux peuplent toute la langue basque : *Otsoa aipatu eta otsoa atarian* (quand on parle du loup, le loup est à la porte = quand on parle du loup, on en voit la queue), *azeria baino azkarragoa* (plus malin qu'un renard)… Et de nombreux noms de famille : Otxoa (loup), Artzak (ours), Azeri… Les animaux sont ici depuis des siècles, y compris dans les noms.
+> **Note :** les animaux peuplent toute la langue basque : *Otsoa aipatu eta otsoa atarian* (quand on parle du loup, le loup est à la porte = quand on parle du loup, on en voit la queue), *azeria baino azkarragoa* (plus malin qu'un renard)… Et des noms de famille, comme Otxoa (loup). Les animaux sont ici depuis des siècles, y compris dans les noms.

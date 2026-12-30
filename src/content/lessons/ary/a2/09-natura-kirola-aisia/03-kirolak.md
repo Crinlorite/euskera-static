@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "كانعرف نعوم لا باس = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = عام؛ مع *jakin*: igeri dakit (كانعرف نعوم)؛ وحتى *igerian dakit*. بحال *hitz egiten dakit* — المهارات كاتقال ب JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards

@@ -169,12 +169,12 @@ An A2 narrative mixes the three patterns:
 | *Erosi zuen* | NOR-NORK past |
 | *Kontatu zidan* | NOR-NORI-NORK past |
 
-> **Tip:** if the sentence answers "what did he/she do?" → NOR-NORK (*dut/nuen*). If it answers "what did he/she do to whom?" → NOR-NORI-NORK (*diot/nion*). If it answers "what happened to him/her?" without a direct object → NOR (*naiz/nintzen*).
+> **Tip:** if the sentence says what someone bought, saw or did → NOR-NORK (*dut/nuen*). If it also says to whom → NOR-NORI-NORK (*diot/nion*). If it only says that someone came, left or fell → NOR (*naiz/nintzen*).
 
 ## Common pitfalls
 
 1. **Distinguish *zion* (the "to him/her" auxiliary, past: *eman zion* = he/she gave it to him/her) from *zen* (was, past).** They sound similar; the context and the presence of an object + recipient will help you.
-2. **Negation uses *ez* before the verb**: *Ez nion ezer esan* (I didn't tell him/her anything). With a negated object, *-rik* appears: *Ez nion liburu**rik** eman*.
+2. **Negation uses *ez* before the verb**: *Ez nion ezer esan* (I didn't tell him/her anything). To say "no" or "not any", *-rik* appears: *Ez nion liburu**rik** eman*.
 3. **To speak at an A2 level**, you just need **nion, zion, zidan, nizun**. The other forms can be recognized when reading.
 
 > **Pedagogical note:** the NOR-NORI-NORK past tense table is dense, but its payoff is huge: it opens up narration with three arguments, which is very common in any story. If you memorize just one model verb (for example *eman*), the other forms are copied from it.

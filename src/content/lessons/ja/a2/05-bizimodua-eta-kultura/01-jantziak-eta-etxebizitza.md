@@ -91,7 +91,7 @@ A1では**衣服**と**家**に関する基本的な語彙を学びました。A
 | | ポロシャツ | *poloa* |
 | パンツ類 | ズボン | *galtzak* / *prakak* |
 | | ジーンズ | *bakeroak* |
-| | レギンス | *galtza estuak* |
+| | レギンス | *galtza elastikoak* |
 | スカート・ワンピース類 | スカート | *gona* |
 | | ワンピース | *soineko* |
 | 上着類 | セーター | *jertsea* |

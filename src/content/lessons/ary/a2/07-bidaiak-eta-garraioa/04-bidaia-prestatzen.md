@@ -92,7 +92,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joango gara?
-    es: ختار فين غادي
+    es: 'فين غادي نمشيو؟'
   - eu: Txartelak erosiko ditugu
     es: شري البيّيات
   - eu: Hotela erreserbatuko dugu
@@ -102,7 +102,7 @@ exercises:
   - eu: Ez ahaztu kargagailua!
     es: ما تنساش الشارجور!
   - eu: Aurrekontua zenbatekoa da?
-    es: حدد الميزانية
+    es: 'شحال الميزانية؟'
 ---
 
 السفر كتستمتع بيه جوج مرات: ملي كتعيشو و **ملي كتخطط ليه**. هاد الدرس كلو مستقبل فالتطبيق: البرنامج، اللائحة والفاليزا — وكلشي اللي تعلمتي فالوحدة 06 خدام بالصح.

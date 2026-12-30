@@ -109,11 +109,11 @@ exercises:
 
 ## 날짜와 시기
 
-> *1990**ean** jaio nintzen.* — 저는 1990년에 태어났습니다. (연도 + 읽을 때 자음으로 끝나면 *-ean*, 1990ean처럼. 모음으로 끝나면 *-an*, 1982an처럼)
+> *1990**ean** jaio nintzen.* — 저는 1990년에 태어났습니다. (연도 + 읽을 때 자음으로 끝나면 *-ean*, 1990ean처럼. 모음으로 끝나면 *-an*, 1982an처럼. 이미 *-a*로 끝나면 *-n*만 붙입니다, 2000n과 2011n처럼)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — 그는 젊은 시절에 팜플로나에서 살았습니다.
 >
-> ***Garai hartan** ez zegoen internetik.* — 그 시절에는 인터넷이 없었습니다.
+> ***Garai hartan** ez zegoen Internetik.* — 그 시절에는 인터넷이 없었습니다.
 >
 > ***Urte askoan** irakasle ibili zen.* — 그녀는 오랫동안 교사로 일했습니다.
 
@@ -125,7 +125,7 @@ exercises:
 
 ## 이제 당신 차례: 기본 구조
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 과거 → 현재 → 미래. 세 개의 시제, 하나의 인생: "당신에 대해 말해주세요"라는 질문에 대한 완벽한 답변입니다.
 

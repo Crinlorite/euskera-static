@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Czy mogę przymierzyć te spodnie? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = przymierzać. Z trybem *ahalera*: probatu **ditzaket** albo, z rdzenia, **proba ditzaket** (liczba mnoga: ubranie \"praka\" jest w liczbie mnogiej, tak jak polskie „spodnie”)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — czysty NOR-NORI: ubranie (NOR) leży NA MNIE (NORI). W liczbie mnogiej: *geratzen zaizkit* (leżą na mnie).
+*Geratzen zait* — czysty NOR-NORI: ubranie (NOR) leży NA MNIE (NORI). W liczbie mnogiej: *geratzen zaizkit* (leżą na mnie).
 
 ## Wymiana i zwrot
 

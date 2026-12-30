@@ -36,6 +36,8 @@ exercises:
   prompt: Работа на полставки = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = рабочий день. *Lanaldi erdiko lana* = работа на полставки.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ exercises:
 |---|---|
 | Кем ты работаешь? | *Zertan egiten duzu lan?* |
 | Я работаю в офисе | *Bulego batean lan egiten dut* |
-| Я самозанятый(ая) / фрилансер | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Я самозанятый(ая) / фрилансер | *Autonomoa naiz* |
 | Я безработный(ая) | *Langabezian nago* |
 | Я на больничном | *Bajan nago* |
 | У меня бессрочный контракт | *Kontratu mugagabea daukat* |

@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK presente — glielo do, te lo dico
+title: NOR-NORI-NORK presente — gliel'ho dato, te l'ho detto
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ Leggi le forme seguendo questo ordine interno:
 | **d-i-o** | "presente + [i] + a lui/lei + (lui/lei)" | lui/lei glielo |
 | **d-i-gu-te** | "presente + [i] + a noi + loro" | loro ce lo |
 
-> Le marche di NORI sono **-da- (a me), -zu- (a te), -o- (a lui/lei), -gu- (a noi), -zue- (a voi), -e- (a loro)**.
+> Le marche di NORI sono **-t/-da- (a me), -zu- (a te), -o- (a lui/lei), -gu- (a noi), -zue- (a voi), -e- (a loro)**.
 
 ## Concordanza con l'OGGETTO (NOR)
 
@@ -148,7 +148,7 @@ Il soggetto del NOR-NORI-NORK è ergativo (come nel NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander ha dato un regalo ad Ainara.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Il nonno ha raccontato una storia al figlio.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Il nonno ha raccontato una storia al figlio.
 
 ## Verbi tipici NOR-NORI-NORK
 
@@ -181,7 +181,7 @@ Confronta i tre tipi di "dare":
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

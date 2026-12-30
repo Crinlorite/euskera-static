@@ -138,9 +138,9 @@ Comparația culturală se bazează pe aceste două cuvinte:
 
 | Română | Bască |
 |---|---|
-| Atât în X, cât și în Y | *Bai X-(e)an, bai Y-(e)an* |
-| Și în X | *X-(e)an ere bai* |
-| Nici în X, nici în Y | *Ez X-(e)an, ez Y-(e)an* |
+| Atât în X, cât și în Y | *Bai X (NON), bai Y (NON)* |
+| Și în X | *X (NON) ere bai* |
+| Nici în X, nici în Y | *Ez X (NON), ez Y (NON)* |
 | Nu doar X, ci și Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Focul de San Juan se celebrează atât în Donostia, cât și în Bilbao.
@@ -174,9 +174,9 @@ Structură utilă:
 | Română | Bască |
 |---|---|
 | În schimb, aici... | *Hemen, aldiz, ...* |
-| La fel ca în X | *X-(e)n bezala* |
+| La fel ca în X | *X (NON) bezala* |
 | Spre deosebire de X | *X ez bezala* |
-| Este similar cu | *Antzekoa da* |
+| Este similar cu | *X (NOREN) antzekoa da* |
 | Este foarte diferit | *Oso ezberdina da* |
 
 > **Notă culturală:** sărbătorile basce sunt una dintre cele mai recurente teme de nivel A2 la examenele oficiale și în conversațiile reale. Compune o **descriere a propriei tale sărbători preferate** în cinci fraze: când, unde, ce se face, ce îți place și compar-o cu alta. Este un exercițiu integrativ perfect.

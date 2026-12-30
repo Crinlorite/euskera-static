@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + 動詞の *-tzea* 形です。(asko) gustatzen zait sukalda**tzea**。最後の選択肢はNOR-NORI (naiz ではなく zait) を混同しています。'
+  explanation: '*Gustatzen zait* + 動詞の *-tzea* 形です。(asko) gustatzen zait kozina**tzea**。最後の選択肢はNOR-NORI (naiz ではなく zait) を混同しています。'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "写真を撮るのが好きです = *argazkiak ___ gustatzen zait*."

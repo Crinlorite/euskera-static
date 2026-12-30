@@ -36,6 +36,8 @@ exercises:
   prompt: عندي خدمة ديال نص الوقت = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = وقت الخدمة. *Lanaldi erdiko lana* = خدمة نص الوقت.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 |---|---|
 | فاش خدام؟ | *Zertan egiten duzu lan?* |
 | خدام فبيرو | *Bulego batean lan egiten dut* |
-| خدام على راسي | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| خدام على راسي | *Autonomoa naiz* |
 | ما خدامش (شوماج) | *Langabezian nago* |
 | فـكونجي مرضي | *Bajan nago* |
 | عندي كونترا دايم | *Kontratu mugagabea daukat* |

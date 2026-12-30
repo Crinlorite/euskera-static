@@ -91,7 +91,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | | polo | *poloa* |
 | Calças | calças | *galtzak* / *prakak* |
 | | calças jeans | *bakeroak* |
-| | leggings | *galtza estuak* |
+| | leggings | *galtza elastikoak* |
 | Saias e vestidos | saia | *gona* |
 | | vestido | *soineko* |
 | Agasalhos | suéter | *jertsea* |

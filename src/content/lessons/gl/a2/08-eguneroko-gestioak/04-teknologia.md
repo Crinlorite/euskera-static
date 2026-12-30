@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = cal é o contrasinal do wifi? A pregunta máis feita do século XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Envieiche un correo electrónico = posta ___ bat bidali dizut.
+  prompt: Envieiche un correo electrónico = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = o correo electrónico (tamén oirás *emaila*, claro).'
+  explanation: '*Posta / mezu elektronikoa* = o correo electrónico (tamén oirás *emaila*, claro).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Hai que descargar a aplicación = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ Do papel ao píxel: a lección de **tecnoloxía cotiá**. Vocabulario que usas c
 
 | Galego | Éuscaro |
 |---|---|
-| A rede / internet | *sarea / internet* |
+| A rede / internet | *sarea / Internet* |
 | O wifi | *wifia* |
 | O correo electrónico | *posta elektronikoa* |
 | O usuario | *erabiltzailea* |

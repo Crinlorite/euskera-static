@@ -91,7 +91,7 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 | | koszulka polo | *poloa* |
 | Spodnie | spodnie | *galtzak* / *prakak* |
 | | dżinsy | *bakeroak* |
-| | legginsy | *galtza estuak* |
+| | legginsy | *galtza elastikoak* |
 | Spódnice i sukienki | spódnica | *gona* |
 | | sukienka | *soineko* |
 | Swetry i okrycia wierzchnie | sweter | *jertsea* |

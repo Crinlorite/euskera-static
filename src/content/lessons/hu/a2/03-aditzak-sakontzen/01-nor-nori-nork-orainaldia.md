@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK jelen idő — adok neki, megmondom neked
+title: NOR-NORI-NORK jelen idő — adtam neki, megmondtam neked
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -127,7 +127,7 @@ Olvasd az alakokat ebben a belső sorrendben:
 | **d-i-o** | "jelen + [i] + neki + (ő)" | ő neki (azt) |
 | **d-i-gu-te** | "jelen + [i] + nekünk + ők" | ők nekünk (azt) |
 
-> A NORI jelei: **-da- (nekem), -zu- (neked), -o- (neki), -gu- (nekünk), -zue- (nektek), -e- (nekik)**.
+> A NORI jelei: **-t/-da- (nekem), -zu- (neked), -o- (neki), -gu- (nekünk), -zue- (nektek), -e- (nekik)**.
 
 ## Egyeztetés a TÁRGGYAL (NOR)
 
@@ -148,7 +148,7 @@ A NOR-NORI-NORK alanya ergatívuszban áll (akárcsak a NOR-NORK esetében):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander adott Ainarának egy ajándékot.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — A nagyapa elmesélt egy történetet a fiúnak.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — A nagyapa elmesélt egy történetet a fiúnak.
 
 ## Jellegzetes NOR-NORI-NORK igék
 
@@ -181,7 +181,7 @@ Hasonlítsd össze az "adni" három típusát:
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

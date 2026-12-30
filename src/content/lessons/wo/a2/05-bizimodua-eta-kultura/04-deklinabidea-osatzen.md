@@ -38,11 +38,13 @@ exercises:
   prompt: Jëm tund = mendi___ .
   answers:
   - rantz
+  - aldera
+  - mendi aldera
   explanation: '*-rantz* dafay wone fi nga jublu rekk ("jëm"). *Mendirantz* = jëm tund.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Ndax xarit bi = lagun___ ."
-  answers: ["arengatik", "agatik"]
+  answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
   explanation: "Kas bu sabab NORENGATIK. Ci siŋgileer mën na am *-ren-* walla amul: *lagunarengatik* = *lagunagatik* = ndax xarit bi. Ci plireer, *-engatik*: *lagunengatik* = ndax xarit yi."
 - id: ex-a2-bz4-fc
   type: flashcards
@@ -50,7 +52,7 @@ exercises:
     - { eu: "-(r)entzat", es: "ngir (ku ko jot, NORENTZAT)" }
     - { eu: "-(r)aino", es: "ba (NORAINO)" }
     - { eu: "-(r)antz", es: "jëm (NORANTZ)" }
-    - { eu: "-engatik", es: "ndax (NORENGATIK)" }
+    - { eu: "-a(ren)gatik / -engatik", es: "ndax (NORENGATIK)" }
     - { eu: "-(e)ko", es: "bu (bérab/jamono, NONGO/NOIZKO)" }
     - { eu: "niretzat", es: "ngir man" }
     - { eu: "guretzat", es: "ngir nun" }
@@ -138,7 +140,7 @@ Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu b
 
 ## ZERGATIK / NORENGATIK — ndax (sabab)
 
-Ngir laaj sabab: **zergatik?** (lutax?). Ngir tontu ak tur: **-engatik**.
+Ngir laaj sabab: **zergatik?** (lutax?). Ngir tontu ak tur: **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*).
 
 | Tur | Anam | Wolof |
 |---|---|---|
@@ -156,7 +158,7 @@ Ngir laaj sabab: **zergatik?** (lutax?). Ngir tontu ak tur: **-engatik**.
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Lutax nga ko def? — Ndax yow.
 
-> **Kàddu:** téqal *-engatik* (sabab: "ndax", "ndax tooñ") ak *-rentzat* (ku ko jot: "ngir"). Ni ci wolof la: *zuregatik egin dut* = def naa ko **ndax** yow; *zuretzat egin dut* = def naa ko **ngir** yow.
+> **Kàddu:** téqal *-gatik* (sabab: "ndax", "ndax tooñ") ak *-rentzat* (ku ko jot: "ngir"). Ni ci wolof la: *zuregatik egin dut* = def naa ko **ndax** yow; *zuretzat egin dut* = def naa ko **ngir** yow.
 
 ## NONGO / NOIZKO — bu fan / bu kañ
 
@@ -190,13 +192,13 @@ Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu bérab walla 
 | NORENTZAT | -rentzat | ngir kan? | *Garazirentzat* |
 | NORAINO | -raino | ba fan? | *Bilboraino* |
 | NORANTZ | -rantz | jëm fan? | *etxerantz* |
-| NORENGATIK | -engatik | ndax kan / lan? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | ndax kan / lan? | *euriagatik* |
 | NONGO | -ko | fan (melokaan)? | *Donostiako* |
 | NOIZKO | -ko / -go | kañ? | *gaurko, atzoko, oraingo* |
 
 ## Mbind mu gàtt mu boole
 
-> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
+> *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
 ## Seetati bu gis: róos bu A2
 

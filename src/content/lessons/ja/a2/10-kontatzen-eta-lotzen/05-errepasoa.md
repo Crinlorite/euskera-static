@@ -57,6 +57,7 @@ exercises:
   - nintzenean
   - nintzelarik
   - nintzen garaian
+  - nintzela
   explanation: 過去 + *-nean*（時を表す）+ *ohi*（習慣）：*txikia nintzen**ean***, *joan **ohi** nintzen*。このユニットの2つの要素が組み合わさっています。
 - id: ex-a2-ko5-fb2
   type: fill-in-blank

@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "Elég jól tudok úszni = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = úszni; a *jakin* igével: igeri dakit (tudok úszni); az *igerian dakit* is jó. Mint a *hitz egiten dakit* — a képességek a JAKIN igével állnak."
 - id: ex-a2-na3-fc
   type: flashcards

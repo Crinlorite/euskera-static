@@ -138,9 +138,9 @@ Cultural comparison revolves around these two words:
 
 | English | Basque |
 |---|---|
-| Both in X and in Y | *Bai X-(e)an, bai Y-(e)an* |
-| Also in X | *X-(e)an ere bai* |
-| Neither in X nor in Y | *Ez X-(e)an, ez Y-(e)an* |
+| Both in X and in Y | *Bai X (NON), bai Y (NON)* |
+| Also in X | *X (NON) ere bai* |
+| Neither in X nor in Y | *Ez X (NON), ez Y (NON)* |
 | Not only X, but also Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — The St. John's bonfire is celebrated both in Donostia and in Bilbao.
@@ -174,9 +174,9 @@ Useful structure:
 | English | Basque |
 |---|---|
 | Here, on the other hand... | *Hemen, aldiz, ...* |
-| Just like in X | *X-(e)n bezala* |
+| Just like in X | *X (NON) bezala* |
 | Unlike X | *X ez bezala* |
-| It's similar to | *Antzekoa da* |
+| It's similar to | *X (NOREN) antzekoa da* |
 | It's very different | *Oso ezberdina da* |
 
 > **Cultural note:** Basque festivals are one of the most common A2 topics in official exams and real conversations. Write a **description of your own favorite festival** in five sentences: when, where, what is done, what you like about it, and compare it to another one. It's a perfect integrative exercise.

@@ -36,6 +36,8 @@ exercises:
   prompt: Lucrez cu jumătate de normă = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = program de lucru. *Lanaldi erdiko lana* = muncă cu jumătate de normă.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Amintește-ți acest sufix de la A1 — productiv în meserii:
 |---|---|
 | Cu ce te ocupi? | *Zertan egiten duzu lan?* |
 | Lucrez într-un birou | *Bulego batean lan egiten dut* |
-| Sunt liber profesionist/ă | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Sunt liber profesionist/ă | *Autonomoa naiz* |
 | Sunt în șomaj | *Langabezian nago* |
 | Sunt în concediu medical | *Bajan nago* |
 | Am contract pe perioadă nedeterminată | *Kontratu mugagabea daukat* |

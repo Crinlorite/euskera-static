@@ -169,12 +169,12 @@ Una narrazione di livello A2 mescola i tre schemi:
 | *Erosi zuen* | NOR-NORK passato |
 | *Kontatu zidan* | NOR-NORI-NORK passato |
 
-> **Trucco:** se la frase risponde a "cosa ha fatto?" → NOR-NORK (*dut/nuen*). Se risponde a "cosa ha fatto a chi?" → NOR-NORI-NORK (*diot/nion*). Se risponde a "cosa gli/le è successo?" senza accusativo → NOR (*naiz/nintzen*).
+> **Trucco:** se la frase dice che cosa ha comprato, visto o fatto qualcuno → NOR-NORK (*dut/nuen*). Se dice anche a chi → NOR-NORI-NORK (*diot/nion*). Se dice solo che qualcuno è venuto, è andato via o è caduto → NOR (*naiz/nintzen*).
 
 ## Trappole frequenti
 
 1. **Distingui *zion* (ausiliare "glielo", passato: *eman zion* = glielo diede) da *zen* (era/stava, passato).** Hanno un suono simile; il contesto e la presenza di un oggetto + destinatario ti aiuteranno.
-2. **La negazione si forma con *ez* prima**: *Ez nion ezer esan* (non gli/le ho detto niente). Con un oggetto negato appare *-rik*: *Ez nion liburu**rik** eman*.
+2. **La negazione si forma con *ez* prima**: *Ez nion ezer esan* (non gli/le ho detto niente). Per dire «nessuno» appare *-rik*: *Ez nion liburu**rik** eman*.
 3. **Per parlare a un livello A2** ti bastano **nion, zion, zidan, nizun**. Le altre caselle si riconoscono leggendo.
 
 > **Nota didattica:** la tabella del NOR-NORI-NORK passato è densa, ma il suo rendimento è enorme: ti apre alla narrazione con tre argomenti, che è molto frequente in qualsiasi storia. Se memorizzi un solo verbo modello (ad esempio *eman*), le altre forme si ricalcano.

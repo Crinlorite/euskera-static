@@ -187,7 +187,7 @@ exercises:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia(세 왕의 식탁)는 바스크 지방에서 가장 높은 산입니다.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika는 바스크어를 지지하는 가장 큰 행사입니다.
-- *San Fermin festa famatuena da.* — 산 페르민은 가장 유명한 축제입니다.
+- *Sanferminak festa famatuenak dira.* — 산 페르민은 가장 유명한 축제입니다.
 
 ## 암기 팁
 

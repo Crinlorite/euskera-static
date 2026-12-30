@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "子供の頃サッカーをしていました = *Txikitan futbolean* ___ *nuen*."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "過去の習慣には、動詞の *-tzen* 形 + 過去の助動詞を使います。*Jokatu* = （スポーツを）する：*futbolean jokatzen nuen*。*futbolean egiten nuen* も使えます。"
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

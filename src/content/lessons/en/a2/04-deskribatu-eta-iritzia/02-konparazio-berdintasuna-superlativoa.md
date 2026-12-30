@@ -187,7 +187,7 @@ Typical phrases:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (the Table of the Three Kings) is the highest mountain in Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika is the biggest event in favor of the Basque language.
-- *San Fermin festa famatuena da.* — San Fermín is the most famous festival.
+- *Sanferminak festa famatuenak dira.* — San Fermín is the most famous festival.
 
 ## Memory trick
 

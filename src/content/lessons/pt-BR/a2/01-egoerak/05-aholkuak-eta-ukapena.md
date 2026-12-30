@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'Depois de *hobe litzateke* (seria melhor), usamos o verbo nominalizado em *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ A forma mais simples e a que você mais usará:
 
 ## Imperativo negativo enfático: *ez ezazu*
 
-Em textos mais formais ou quando você quer enfatizar a proibição, aparece a forma com *ezazu*:
+Em textos mais formais ou quando você quer enfatizar a proibição, aparece a forma com *ezazu* (só com verbos que têm objeto, como *hartu*; com *etorri* ou *geratu* diz-se *ez zaitez*):
 
 | Português | Basco |
 |---|---|
@@ -172,7 +174,7 @@ Frases típicas que você verá em bares, parques, ônibus:
 
 - *EZ ERRE* — Não fumar
 - *EZ UKITU* — Não tocar
-- *ARRETA: ZAKURRA. EZ SARTU* — Atenção: cachorro. Não entre.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Atenção: cachorro. Não entre.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Não caminhe pelo centro da pista.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Por favor, não façam barulho.
 

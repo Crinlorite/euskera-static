@@ -35,6 +35,7 @@ exercises:
   prompt: Abbiamo perso il treno del ritorno = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK al passato, noi: **genuen**. L''aneddoto classico di ogni viaggio che si rispetti.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

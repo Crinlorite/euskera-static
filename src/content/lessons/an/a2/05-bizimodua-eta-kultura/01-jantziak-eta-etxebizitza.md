@@ -91,7 +91,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | | polo | *poloa* |
 | Pantalons | pantalons | *galtzak* / *prakak* |
 | | vaqueros | *bakeroak* |
-| | mallas | *galtza estuak* |
+| | mallas | *galtza elastikoak* |
 | Sayas y vestius | saya | *gona* |
 | | vestiu | *soineko* |
 | Abrigos | cherset | *jertsea* |

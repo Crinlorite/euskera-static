@@ -187,7 +187,7 @@ Frases típicas:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (a Mesa dos Tres Reis) é o monte máis alto de Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — A Korrika é a maior acción a favor do éuscaro.
-- *San Fermin festa famatuena da.* — San Fermín é a festa máis famosa.
+- *Sanferminak festa famatuenak dira.* — San Fermín é a festa máis famosa.
 
 ## Truco para memorizar
 

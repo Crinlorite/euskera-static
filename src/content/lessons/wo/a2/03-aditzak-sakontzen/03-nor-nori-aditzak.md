@@ -139,7 +139,7 @@ Ngir NOR **plireer** (pluriel):
 |---|---|---|
 | Neex na ma sinemaa bi | *Niri zinea **gustatzen zait*** | NORI + NOR siŋgileer + zait |
 | Neex nañu ma film yi | *Niri filmak **gustatzen zaizkit*** | NORI + NOR plireer + zaizkit |
-| Dafa la mel ni baax na | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Dafa la mel ni baax na | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Benn téere rëcc na ko | *Hari liburu bat **erori zaio*** | NORI + NOR siŋgileer + zaio |
 | Fàtte naa caabi yi | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR plireer + zaizkit |
 

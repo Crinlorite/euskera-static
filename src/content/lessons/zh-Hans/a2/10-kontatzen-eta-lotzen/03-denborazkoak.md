@@ -54,7 +54,7 @@ exercises:
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "“晚饭后，我们出去散步” = *afaldu ___, paseatzera ateratzen gara*。"
-  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik]
+  answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "分词 + *ondoren* = 在……之后：*afaldu ondoren*。(用 *afaldu eta gero* 也可以。)"
 - id: ex-a2-ko3-fc
   type: flashcards

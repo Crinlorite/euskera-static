@@ -145,7 +145,7 @@ Ezek a szerkezetek *argi dago / egia da / garrantzitsua da…* + -ela / -tzea v�
 | Fontos, hogy… | *Garrantzitsua da + -tzea* |
 | Igaz, hogy… | *Egia da + -(e)la* |
 | Lehetséges, hogy… | *Posible da + -tzea* |
-| Logikus, hogy… | *Logikoa da + -(e)la* |
+| Logikus, hogy… | *Logikoa da + -tzea* |
 | Érdekes… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Világos, hogy tanulsz.
@@ -205,7 +205,7 @@ Az **ok** ("mert") kifejezésére két út van:
 
 1. **Ne feledd a kettős arcot: -ela állításban, -enik a vélemény tagadásában.**
 2. **Az -ela toldalék a ragozott igéhez tapad**, nem a particípiumhoz: *etorriko da → etorriko **dela***.
-3. **Egyes nyelvek (például a spanyol) erős vélemény kifejezésére kötőmódot használnak**; a baszkban nincs ilyen éles különbség: az *uste dut ondo dagoela* (azt hiszem, jól van) és a *ez dut uste ondo dagoenik* (nem hiszem, hogy jól van) eltérő toldalékokat használ, de nem formális "kötőmódot".
+3. Az *Uste dut ondo dagoela* (azt hiszem, jól van) és a *ez dut uste ondo dagoenik* (nem hiszem, hogy jól van) eltérő toldalékokat használ, de nem formális "kötőmódot".
 
 > **Pedagógiai megjegyzés:** a *Nire ustez + mondat + -lako + mondat* formula valószínűleg az A2 leghasznosabb eszköze a véleménynyilvánításhoz és az érveléshez. Mintapélda:
 >

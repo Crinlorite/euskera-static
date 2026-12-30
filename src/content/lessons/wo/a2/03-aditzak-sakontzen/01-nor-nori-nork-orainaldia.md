@@ -127,7 +127,7 @@ Jàngal melo yi, nga topp lii ci biir:
 | **d-i-o** | "prezan + [i] + ci moom + (moom)" | moom, ko ci moom |
 | **d-i-gu-te** | "prezan + [i] + ci nun + ñoom" | ñoom, nu ko |
 
-> Màndarga yu NORI yi mooy **-da- (ci man), -zu- (ci yow), -o- (ci moom), -gu- (ci nun), -zue- (ci yeen), -e- (ci ñoom)**.
+> Màndarga yu NORI yi mooy **-t/-da- (ci man), -zu- (ci yow), -o- (ci moom), -gu- (ci nun), -zue- (ci yeen), -e- (ci ñoom)**.
 
 ## Dëppoo ak OBJE (NOR)
 
@@ -148,7 +148,7 @@ Sije (sujet) bu NOR-NORI-NORK ergatif (ergatif) la, ni ci NOR-NORK:
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander may na Ainara kado.
 >
-> *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Maam bu góor bi nettali na doom ju góor bi ab taarix.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Maam bu góor bi nettali na doom ju góor bi ab taarix.
 
 ## Jëf yu NOR-NORI-NORK yu bare
 
@@ -181,7 +181,7 @@ Méngaleel ñetti xeet yu "jox":
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
-> *— Tira, ezer ez. **Esan dizut** beti laguntzeko prest nagoela.*
+> *— Tira, ez horregatik. **Esan dizut** beti laguntzeko prest nagoela.*
 >
 > *— Anbotori ere **erakutsi diozu**?*
 >

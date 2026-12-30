@@ -109,11 +109,11 @@ exercises:
 
 ## As datas e as épocas
 
-> *1990**ean** jaio nintzen.* — Nacín en 1990. (ano + *-ean* se o número acaba en consoante ao lelo, como 1990ean; *-an* se acaba en vogal, como 1982an)
+> *1990**ean** jaio nintzen.* — Nacín en 1990. (ano + *-ean* se o número acaba en consoante ao lelo, como 1990ean; *-an* se acaba en vogal, como 1982an; só *-n* se xa acaba en *-a*, como 2000n e 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Na súa mocidade viviu en Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — Naquela época non había internet.
+> ***Garai hartan** ez zegoen Internetik.* — Naquela época non había internet.
 >
 > ***Urte askoan** irakasle ibili zen.* — Durante moitos anos traballou de profesora.
 
@@ -125,7 +125,7 @@ Fíxate no equipo completo: *jaio zen / hazi zen* (NOR), *egin zituen / irakaste
 
 ## A túa quenda: o esqueleto
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Pasado → presente → futuro. Tres tempos, unha vida: a resposta perfecta a «fálame de ti».
 

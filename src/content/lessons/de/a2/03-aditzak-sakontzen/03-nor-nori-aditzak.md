@@ -141,7 +141,7 @@ Für NOR **Plural**:
 |---|---|---|
 | Mir gefällt das Kino | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | Mir gefallen die Filme | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| Du findest es gut | *Zuri ondo **iruditzen zaizu*** | NORI + NOR + zaizu |
+| Du findest es gut | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Ihm/Ihr ist ein Buch heruntergefallen | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Ich habe die Schlüssel vergessen | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 

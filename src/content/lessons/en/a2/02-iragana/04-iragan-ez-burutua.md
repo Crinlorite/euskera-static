@@ -35,7 +35,7 @@ exercises:
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "As a child, I used to play soccer = Txikitan futbolean ___ nuen."
-  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi]
+  answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "For a past habit: verb in *-tzen* + past auxiliary. *Jokatu* = to play (a sport): *futbolean jokatzen nuen*. *futbolean egiten nuen* also works."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank

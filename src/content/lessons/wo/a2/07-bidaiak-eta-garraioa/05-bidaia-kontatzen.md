@@ -35,6 +35,7 @@ exercises:
   prompt: Wuute nanu ak tren bu ñibbi bi = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK ci pase, nun: **genuen**. Nettali bu faral a am ci bépp tukki bu doy waar.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

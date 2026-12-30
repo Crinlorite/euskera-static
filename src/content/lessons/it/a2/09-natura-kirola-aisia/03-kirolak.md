@@ -38,7 +38,7 @@ exercises:
 - id: ex-a2-na3-fb2
   type: fill-in-blank
   prompt: "So nuotare abbastanza bene = nahiko ondo ___ dakit."
-  answers: ["igeri", "igerian", igeri egiten, igerian egiten]
+  answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = nuotare; con *jakin*: igeri dakit (so nuotare); anche *igerian dakit*. Come *hitz egiten dakit* — abilità con JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards

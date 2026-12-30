@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia]
+  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
   explanation: "*Probatu* = emprovar(-se). Damb ahalera: probatu **ditzaket** o, damb era arraïtz, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -110,7 +110,7 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait / zaizkizu* — NOR-NORI pur: era peça de ròba (NOR) me va A JO (NORI). En plurau: *geratzen zaizkit* (me van).
+*Geratzen zait* — NOR-NORI pur: era peça de ròba (NOR) me va A JO (NORI). En plurau: *geratzen zaizkit* (me van).
 
 ## Escambiar e tornar
 

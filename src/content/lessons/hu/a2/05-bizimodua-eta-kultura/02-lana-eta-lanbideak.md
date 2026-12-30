@@ -36,6 +36,8 @@ exercises:
   prompt: Részmunkaidőben dolgozom = ___ erdiko lana daukat.
   answers:
   - Lanaldi
+  - Lanegun
+  - Egun
   explanation: '*Lanaldia* = munkaidő. *Lanaldi erdiko lana* = részmunkaidős (félállású) munka.'
 - id: ex-a2-bz2-fc
   type: flashcards
@@ -123,7 +125,7 @@ Idézd fel ezt a toldalékot az A1-ből — foglalkozásoknál is termékeny:
 |---|---|
 | Mivel foglalkozol? | *Zertan egiten duzu lan?* |
 | Egy irodában dolgozom | *Bulego batean lan egiten dut* |
-| Egyéni vállalkozó vagyok | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Egyéni vállalkozó vagyok | *Autonomoa naiz* |
 | Munkanélküli vagyok | *Langabezian nago* |
 | Táppénzen vagyok | *Bajan nago* |
 | Határozatlan idejű szerződésem van | *Kontratu mugagabea daukat* |

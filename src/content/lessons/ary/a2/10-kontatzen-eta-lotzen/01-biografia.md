@@ -109,11 +109,11 @@ exercises:
 
 ## التواريخ والمراحل
 
-> *1990**ean** jaio nintzen.* — تزاديت ف 1990. (العام + *-ean* إلا الرقم سالا بحرف ساكن ملي تقراه، بحال 1990ean؛ و<em>-an</em> إلا سالا بحرف علة، بحال 1982an)
+> *1990**ean** jaio nintzen.* — تزاديت ف 1990. (العام + *-ean* إلا الرقم سالا بحرف ساكن ملي تقراه، بحال 1990ean؛ و<em>-an</em> إلا سالا بحرف علة، بحال 1982an؛ وغير *-n* إلا كان أصلا سالا ب *-a*، بحال 2000n و 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — ف الشباب ديالو عاش ف Pamplona.
 >
-> ***Garai hartan** ez zegoen internetik.* — ف داك الوقت ماكانش الأنترنيت.
+> ***Garai hartan** ez zegoen Internetik.* — ف داك الوقت ماكانش الأنترنيت.
 >
 > ***Urte askoan** irakasle ibili zen.* — بزاف ديال السنين خدمات أستاذة.
 
@@ -125,7 +125,7 @@ exercises:
 
 ## دابا نوبتك: الهيكل
 
-> *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
+> *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 الماضي → الحاضر → المستقبل. تلاتة ديال الأزمنة، حياة وحدة: الجواب المثالي على "هضر ليا عليك".
 

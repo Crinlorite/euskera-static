@@ -185,7 +185,7 @@ Zwei sehr häufige Verben behalten in der Vergangenheit eine **synthetische** Fo
 
 ## Mini-Erzählung
 
-> *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
+> *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
 Beachte, wie NOR-Formen (*joan ziren, egon ziren*) und NOR-NORK-Formen (*eman zuten, irakurri zuten, prestatu zuten*) gemischt werden. Die beiden Lektionen werden kombiniert, um zu erzählen.
 

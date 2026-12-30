@@ -138,9 +138,9 @@ exercises:
 
 | 한국어 | 바스크어 |
 |---|---|
-| X와 Y 모두에서 | *Bai X-(e)an, bai Y-(e)an* |
-| X에서도 또한 | *X-(e)an ere bai* |
-| X에서도 Y에서도 ~아니다 | *Ez X-(e)an, ez Y-(e)an* |
+| X와 Y 모두에서 | *Bai X (NON), bai Y (NON)* |
+| X에서도 또한 | *X (NON) ere bai* |
+| X에서도 Y에서도 ~아니다 | *Ez X (NON), ez Y (NON)* |
 | X뿐만 아니라 Y도 | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — 산 후안 모닥불 축제는 도노스티아와 빌바오 모두에서 열립니다.
@@ -174,9 +174,9 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 반면에 여기서는... | *Hemen, aldiz, ...* |
-| X에서처럼 | *X-(e)n bezala* |
+| X에서처럼 | *X (NON) bezala* |
 | X와는 달리 | *X ez bezala* |
-| ~와 비슷하다 | *Antzekoa da* |
+| ~와 비슷하다 | *X (NOREN) antzekoa da* |
 | 매우 다르다 | *Oso ezberdina da* |
 
 > **문화 노트:** 바스크 축제는 A2 레벨 공식 시험과 실제 대화에서 가장 자주 나오는 주제 중 하나입니다. 언제, 어디서, 무엇을 하는지, 무엇을 좋아하는지, 그리고 다른 축제와 비교하는 내용을 포함하여 **자신이 가장 좋아하는 축제에 대해** 다섯 문장으로 **설명**해 보세요. 완벽한 통합 연습이 될 것입니다.

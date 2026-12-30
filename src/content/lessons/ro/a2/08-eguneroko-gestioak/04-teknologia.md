@@ -32,10 +32,10 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = care este parola de la Wi-Fi? Cea mai frecventă întrebare a secolului XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: Ți-am trimis un e-mail = posta ___ bat bidali dizut.
+  prompt: Ți-am trimis un e-mail = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta elektronikoa* = e-mailul / poșta electronică (vei auzi și *emaila*, desigur).'
+  explanation: '*Posta / mezu elektronikoa* = e-mailul / poșta electronică (vei auzi și *emaila*, desigur).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Trebuie descărcată aplicația = aplikazioa ___ behar da.
@@ -111,7 +111,7 @@ De la hârtie la pixel: lecția de **tehnologie cotidiană**. Vocabular pe care 
 
 | Română | Bască |
 |---|---|
-| Rețeaua / internetul | *sarea / internet* |
+| Rețeaua / internetul | *sarea / Internet* |
 | Wi-Fi-ul | *wifia* |
 | E-mailul / poșta electronică | *posta elektronikoa* |
 | Utilizatorul | *erabiltzailea* |

@@ -138,9 +138,9 @@ La comparaison culturelle passe par ces deux mots :
 
 | Français | Basque |
 |---|---|
-| Aussi bien en X qu'en Y | *Bai X-(e)an, bai Y-(e)an* |
-| En X aussi | *X-(e)an ere bai* |
-| Ni à X ni à Y | *Ez X-(e)an, ez Y-(e)an* |
+| Aussi bien en X qu'en Y | *Bai X (NON), bai Y (NON)* |
+| En X aussi | *X (NON) ere bai* |
+| Ni à X ni à Y | *Ez X (NON), ez Y (NON)* |
 | Non seulement X, mais aussi Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Le feu de la Saint-Jean est célébré aussi bien à Donostia qu'à Bilbao.
@@ -174,9 +174,9 @@ Structure utile :
 | Français | Basque |
 |---|---|
 | Par contre, ici... | *Hemen, aldiz, ...* |
-| Comme en X | *X-(e)n bezala* |
+| Comme en X | *X (NON) bezala* |
 | À la différence de X | *X ez bezala* |
-| C'est similaire à | *Antzekoa da* |
+| C'est similaire à | *X (NOREN) antzekoa da* |
 | C'est très différent | *Oso ezberdina da* |
 
 > **Note culturelle :** les fêtes basques sont l'un des sujets A2 les plus récurrents dans les examens officiels et les conversations réelles. Compose une **description de ta propre fête préférée** en cinq phrases : quand, où, ce qu'on y fait, ce que tu aimes et compare-la avec une autre. C'est un exercice d'intégration parfait.

@@ -35,6 +35,7 @@ exercises:
   prompt: Perdemos o trem de volta = itzulerako trena galdu ___.
   answers:
   - genuen
+  - egin genuen
   explanation: 'NOR-NORK no passado, nós: **genuen**. A história clássica de toda viagem que se preze.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank

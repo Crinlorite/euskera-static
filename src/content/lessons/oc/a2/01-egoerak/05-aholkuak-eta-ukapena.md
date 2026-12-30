@@ -48,6 +48,8 @@ exercises:
   - ibili
   - oinez ibiltzea
   - oinez ibili
+  - paseatzea
+  - paseatu
   explanation: 'Darrèr de *hobe litzateke* (serie melhor) emplegam eth vèrb nominalizat en *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
@@ -111,7 +113,7 @@ Era forma mès sencilla e era que mès emplegaràs:
 
 ## Imperatiu negatiu enfatic: *ez ezazu*
 
-En tèxtes mès formali o quan vòs emfatizar era proïbicion, apareish era forma damb *ezazu*:
+En tèxtes mès formali o quan vòs emfatizar era proïbicion, apareish era forma damb *ezazu* (sonque damb vèrbs que pòrten objècte, coma *hartu*; damb *etorri* o *geratu* se ditz *ez zaitez*):
 
 | Aranés | Basc |
 |---|---|
@@ -172,7 +174,7 @@ Frases tipiques que veiràs en bars, parcs, autobuses:
 
 - *EZ ERRE* — Non fumar
 - *EZ UKITU* — Non tocar
-- *ARRETA: ZAKURRA. EZ SARTU* — Atencion: can. Non entrar.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Atencion: can. Non entrar.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Non caminatz peth miei dera cauçada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Se vos platz, non hètz brut.
 

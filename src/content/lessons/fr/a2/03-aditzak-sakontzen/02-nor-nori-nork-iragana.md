@@ -169,12 +169,12 @@ Un récit de niveau A2 mélange les trois schémas :
 | *Erosi zuen* | NOR-NORK passé |
 | *Kontatu zidan* | NOR-NORI-NORK passé |
 
-> **Astuce :** si la phrase répond à « qu'a-t-il/elle fait ? » → NOR-NORK (*dut/nuen*). Si elle répond à « qu'a-t-il/elle fait à qui ? » → NOR-NORI-NORK (*diot/nion*). Si elle répond à « que lui est-il arrivé ? » sans accusatif → NOR (*naiz/nintzen*).
+> **Astuce :** si la phrase dit ce que quelqu'un a acheté, vu ou fait → NOR-NORK (*dut/nuen*). Si elle dit en plus à qui → NOR-NORI-NORK (*diot/nion*). Si elle dit seulement que quelqu'un est venu, parti ou tombé → NOR (*naiz/nintzen*).
 
 ## Pièges fréquents
 
 1. **Distingue *zion* (auxiliaire « le lui », passé : *eman zion* = il/elle le lui a donné) de *zen* (il/elle était, passé).** Leur prononciation est proche ; le contexte et la présence d'un objet + destinataire t'aideront.
-2. **La négation se fait avec *ez* avant** : *Ez nion ezer esan* (je ne lui ai rien dit). Avec un objet nié, *-rik* apparaît : *Ez nion liburu**rik** eman*.
+2. **La négation se fait avec *ez* avant** : *Ez nion ezer esan* (je ne lui ai rien dit). Pour dire « aucun », *-rik* apparaît : *Ez nion liburu**rik** eman*.
 3. **Pour parler au niveau A2**, **nion, zion, zidan, nizun** te suffiront. Les autres cases se reconnaissent à la lecture.
 
 > **Note pédagogique :** le tableau du NOR-NORI-NORK au passé est dense, mais son rendement est énorme : il t'ouvre la narration à trois arguments, ce qui est très fréquent dans n'importe quelle histoire. Si tu mémorises un seul verbe modèle (par exemple *eman*), les autres formes se calquent dessus.
