@@ -44,49 +44,49 @@ const levelIndex = indexLessons(units.flatMap(lessonsOf));
 type Teasers = { sim: string; gym: string };
 const TEASERS: Partial<Record<LocaleCode, Teasers>> = {
   es: { sim: 'Un examen A1 completo distinto cada vez — con entzumena de voz real, lectura, gramática y escritura autocorregida.',
-        gym: 'Pronuncia y comprueba si se te entiende — todo funciona en tu dispositivo, nada sale de él.' },
+        gym: 'Pronuncia y comprueba si se te entiende — todo funciona en tu dispositivo y tu voz no sale de él.' },
   ca: { sim: 'Un examen A1 complet diferent cada vegada — amb entzumena de veu real, lectura, gramàtica i escriptura autocorregida.',
-        gym: 'Pronuncia i comprova si se t’entén — tot funciona al teu dispositiu, res no en surt.' },
+        gym: 'Pronuncia i comprova si se t’entén — tot funciona al teu dispositiu i la teva veu no en surt.' },
   gl: { sim: 'Un exame A1 completo distinto cada vez — con entzumena de voz real, lectura, gramática e escritura autocorrixida.',
-        gym: 'Pronuncia e comproba se se che entende — todo funciona no teu dispositivo, nada sae del.' },
+        gym: 'Pronuncia e comproba se se che entende — todo funciona no teu dispositivo e a túa voz non sae del.' },
   ast: { sim: 'Un exame A1 completu distintu cada vegada — con entzumena de voz real, llectura, gramática y escritura autocorrexida.',
-        gym: 'Pronuncia y comprueba si se t’entiende — too funciona nel to preséu, nada sal d’él.' },
+        gym: 'Pronuncia y comprueba si se t’entiende — too funciona nel to preséu y la to voz nun sal d’él.' },
   an: { sim: 'Un examen A1 completo diferent cada vegada — con entzumena de voz real, lectura, gramática y escritura autocorrechida.',
-        gym: 'Pronuncia y compreba si se t’entiende — tot funciona en o tuyo dispositivo, cosa no en sale.' },
+        gym: 'Pronuncia y compreba si se t’entiende — tot funciona en o tuyo dispositivo y a tuya voz no en sale.' },
   oc: { sim: 'Un examen A1 complet diferent cada còp — damb entzumena de votz reau, lectura, gramatica e escritura autocorregida.',
-        gym: 'Prononcia e compròva se se t’enten — tot fonciona en tòn aparelh, arren non ne ges.' },
+        gym: 'Prononcia e compròva se se t’enten — tot fonciona en tòn aparelh e era tua votz non ne ges.' },
   en: { sim: 'A complete A1 exam, different every time — with real-voice entzumena, reading, grammar and auto-scored writing.',
-        gym: 'Pronounce and check whether you can be understood — everything runs on your device, nothing leaves it.' },
+        gym: 'Pronounce and check whether you can be understood — everything runs on your device and your voice never leaves it.' },
   ar: { sim: 'امتحان A1 كامل مختلف في كل مرة — مع entzumena بصوت حقيقي، وقراءة وقواعد وكتابة بتصحيح تلقائي.',
-        gym: 'انطق وتحقّق مما إذا كان يمكن فهمك — كل شيء يعمل على جهازك، ولا يغادره شيء.' },
+        gym: 'انطق وتحقّق مما إذا كان يمكن فهمك — كل شيء يعمل على جهازك، وصوتك لا يغادره.' },
   fr: { sim: 'Un examen A1 complet, différent à chaque fois — avec entzumena (vraie voix), lecture, grammaire et écriture autocorrigée.',
-        gym: 'Prononce et vérifie si l’on te comprend — tout tourne sur ton appareil, rien n’en sort.' },
+        gym: 'Prononce et vérifie si l’on te comprend — tout tourne sur ton appareil et ta voix n’en sort pas.' },
   ro: { sim: 'Un examen A1 complet, diferit de fiecare dată — cu entzumena cu voce reală, citire, gramatică și scriere autocorectată.',
-        gym: 'Pronunță și verifică dacă poți fi înțeles — totul rulează pe dispozitivul tău, nimic nu-l părăsește.' },
+        gym: 'Pronunță și verifică dacă poți fi înțeles — totul rulează pe dispozitivul tău, iar vocea ta nu-l părăsește.' },
   'pt-BR': { sim: 'Uma prova A1 completa, diferente a cada vez — com entzumena de voz real, leitura, gramática e escrita autocorrigida.',
-        gym: 'Pronuncie e confira se dá para te entender — tudo roda no seu aparelho, nada sai dele.' },
+        gym: 'Pronuncie e confira se dá para te entender — tudo roda no seu aparelho e sua voz não sai dele.' },
   de: { sim: 'Eine komplette A1-Prüfung, jedes Mal anders — mit entzumena (echte Stimme), Lesen, Grammatik und automatisch korrigiertem Schreiben.',
-        gym: 'Sprich und prüf, ob man dich versteht — alles läuft auf deinem Gerät, nichts verlässt es.' },
+        gym: 'Sprich und prüf, ob man dich versteht — alles läuft auf deinem Gerät, und deine Stimme verlässt es nicht.' },
   it: { sim: 'Un esame A1 completo, diverso ogni volta — con entzumena a voce reale, lettura, grammatica e scrittura autocorretta.',
-        gym: 'Pronuncia e verifica se ti si capisce — tutto gira sul tuo dispositivo, nulla ne esce.' },
+        gym: 'Pronuncia e verifica se ti si capisce — tutto gira sul tuo dispositivo e la tua voce non ne esce.' },
   ru: { sim: 'Полный экзамен A1, каждый раз другой — с entzumena с живым голосом, чтением, грамматикой и автопроверкой письма.',
-        gym: 'Произнесите и проверьте, можно ли вас понять — всё работает на вашем устройстве и не покидает его.' },
+        gym: 'Произнесите и проверьте, можно ли вас понять — всё работает на вашем устройстве, и ваш голос его не покидает.' },
   pl: { sim: 'Pełny egzamin A1, za każdym razem inny — z entzumena z prawdziwym głosem, czytaniem, gramatyką i automatycznie ocenianym pisaniem.',
-        gym: 'Wymów i sprawdź, czy da się ciebie zrozumieć — wszystko działa na twoim urządzeniu i nic go nie opuszcza.' },
+        gym: 'Wymów i sprawdź, czy da się ciebie zrozumieć — wszystko działa na twoim urządzeniu, a twój głos go nie opuszcza.' },
   'zh-Hans': { sim: '一份完整的 A1 试卷，每次都不一样——含真人语音的 entzumena、阅读、语法和自动批改的写作。',
-        gym: '开口说说看能不能被听懂——一切都在你的设备上运行，什么都不会外传。' },
+        gym: '开口说说看能不能被听懂——一切都在你的设备上运行，你的声音不会外传。' },
   ja: { sim: '毎回内容が変わる完全な A1 試験 — 本物の声の entzumena、読解、文法、自動採点の作文つき。',
-        gym: '発音して「通じるか」をチェック — すべてあなたの端末内で動き、外には何も出ません。' },
+        gym: '発音して「通じるか」をチェック — すべてあなたの端末内で動き、声が外に出ることはありません。' },
   ko: { sim: '매번 다른 완전한 A1 시험 — 실제 목소리의 entzumena, 읽기, 문법, 자동 채점 작문 포함.',
-        gym: '발음하고 알아들을 수 있는지 확인하세요 — 모두 당신 기기에서 돌아가고, 아무것도 밖으로 나가지 않아요.' },
+        gym: '발음하고 알아들을 수 있는지 확인하세요 — 모두 당신 기기에서 돌아가고, 목소리는 밖으로 나가지 않아요.' },
   hu: { sim: 'Teljes A1-es vizsga, minden alkalommal más — valódi hangos entzumenával, olvasással, nyelvtannal és automatikusan javított írással.',
-        gym: 'Ejtsd ki, és nézd meg, megértenek-e — minden az eszközödön fut, semmi sem hagyja el.' },
+        gym: 'Ejtsd ki, és nézd meg, megértenek-e — minden az eszközödön fut, és a hangod nem hagyja el.' },
   bg: { sim: 'Пълен изпит A1, всеки път различен — с entzumena с истински глас, четене, граматика и автоматично проверявано писане.',
-        gym: 'Произнеси и провери дали те разбират — всичко работи на устройството ти и нищо не го напуска.' },
+        gym: 'Произнеси и провери дали те разбират — всичко работи на устройството ти и гласът ти не го напуска.' },
   ary: { sim: 'امتحان A1 كامل، كل مرة مختالف — فيه entzumena بصوت حقيقي، والقراية، والقواعد، والكتابة اللي كتصحح راسها.',
-        gym: 'نطق وشوف واش كيتفهم كلامك — كلشي خدام فالجهاز ديالك، والو ما كيخرج منو.' },
+        gym: 'نطق وشوف واش كيتفهم كلامك — كلشي خدام فالجهاز ديالك، والصوت ديالك ما كيخرجش منو.' },
   wo: { sim: 'Ab egzame A1 bu mat, bu wuute saa su nekk — ak entzumena ci baat bu dëgg, jàng, grammeer ak bind bu ñu jubbanti.',
-        gym: 'Waxal te seetal ndax dégg nañu la — lépp ci sa aparey la, dara génnu ci.' },
+        gym: 'Waxal te seetal ndax dégg nañu la — lépp ci sa aparey la, te sa baat du ci génn.' },
 };
 const teasers = TEASERS[locale] ?? TEASERS.es!;
 const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), minimoDescripcion(locale));
@@ -284,14 +284,14 @@ const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), mi
     -webkit-text-fill-color: transparent;
     font-weight: 700;
   }
-  .unit-body { display: grid; gap: var(--s-1); }
+  .unit-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-1); }
   .unit-title {
     margin: 0;
     font-family: var(--ff-sans);
     font-size: 1.25rem;
     font-weight: 700;
     letter-spacing: -0.01em;
-    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
     hyphens: auto;
   }
   .unit-meta { color: var(--c-text-muted); font-size: 0.92rem; margin: 0; }

@@ -26,9 +26,6 @@
 
   async function pick(code: LocaleCode, status: string) {
     if (status === 'planned') return;
-    if (typeof document !== 'undefined') {
-      document.cookie = `lang=${code}; path=/; max-age=31536000`;
-    }
     if (typeof location !== 'undefined') {
       // Vuelve a la página de origen (?from=) en el idioma elegido; si no hay
       // origen válido del mismo sitio, cae a la ruta actual (el propio selector).

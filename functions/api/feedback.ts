@@ -45,14 +45,13 @@ function err(code: string, status: number, message: string): Response {
 async function verifyTurnstile(
   token: string | undefined,
   secret: string | undefined,
-  ip: string | null,
 ): Promise<{ success: boolean }> {
   if (!secret) return { success: true };
   if (!token) return { success: false };
   const form = new FormData();
   form.set('secret', secret);
   form.set('response', token);
-  if (ip) form.set('remoteip', ip);
+  // Sin `remoteip`: la IP de quien escribe no se reenvía ni se guarda.
   try {
     const res = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
       method: 'POST',
@@ -115,12 +114,7 @@ export const onRequestPost: PagesFunction<Env> = async (ctx) => {
     safeContext = raw.context;
   }
 
-  const ip =
-    ctx.request.headers.get('cf-connecting-ip') ||
-    ctx.request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
-    null;
-
-  const ts = await verifyTurnstile(raw.turnstileToken, env.TURNSTILE_SECRET, ip);
+  const ts = await verifyTurnstile(raw.turnstileToken, env.TURNSTILE_SECRET);
   if (!ts.success) {
     return err('VALIDATION_ERROR', 400, 'Anti-bot fallido');
   }
