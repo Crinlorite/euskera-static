@@ -31,8 +31,8 @@
   let selected: Item | null = null;
   let mistakes = 0;
   let done = false;
-
   let last: { eu: string; es: string } | null = null; // la última pareja acertada, para el lector de pantalla
+
   const dispatch = createEventDispatcher<{ result: { exerciseId: string; score: number; finished: boolean } }>();
 
   function repetir() {
@@ -40,8 +40,8 @@
     left = baraja('left', vez);
     right = baraja('right', vez);
     restoredScore = null;
-  }
     last = null;
+  }
 
   function pick(item: Item) {
     if (item.matched) return;
@@ -64,8 +64,8 @@
       }
     } else {
       mistakes += 1;
-      selected = null;
       last = null;
+      selected = null;
     }
   }
 </script>
@@ -107,8 +107,8 @@
     </ul>
   </div>
   <p class="hint" role="status">
-    {#if done}
     {#if last}<span class="sr-only">✓ <bdi dir="ltr" lang="eu">{last.eu}</bdi> = {@html inlineMd(last.es, rtl)}.</span>{/if}
+    {#if done}
       <span class="ok">{t(locale, 'exercise.correct')}</span>
       {#if mistakes > 0}· {tf(locale, 'exercise.match.mistakes', mistakes)}{/if}
     {:else if mistakes > 0}
