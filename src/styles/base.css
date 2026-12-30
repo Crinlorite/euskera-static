@@ -147,6 +147,9 @@ input, textarea, select {
   box-shadow: 0 1px 0 rgba(255,255,255,0.2) inset, 0 22px 36px -10px rgba(213, 43, 30, 0.65);
 }
 .btn-primary:hover::before { transform: translateX(100%); }
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary::before { display: none; }
+}
 
 .btn-secondary {
   border: 1.5px solid var(--c-text);

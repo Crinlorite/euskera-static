@@ -31,6 +31,7 @@
   let mistakes = 0;
   let done = false;
 
+  let last: { eu: string; es: string } | null = null; // la última pareja acertada, para el lector de pantalla
   const dispatch = createEventDispatcher<{ result: { exerciseId: string; score: number; finished: boolean } }>();
 
   function repetir() {
@@ -39,6 +40,7 @@
     right = baraja('right', vez);
     restoredScore = null;
   }
+    last = null;
 
   function pick(item: Item) {
     if (item.matched) return;
@@ -50,7 +52,8 @@
       left = [...left];
       right = [...right];
       // refuerzo pasivo: al acertar, suena el lado euskera (si hay audio)
-      playEu(pairs[item.pairIndex].eu);
+      last = pairs[item.pairIndex];
+      playEu(last.eu);
       selected = null;
       const allMatched = left.every((l) => l.matched);
       if (allMatched) {
@@ -61,6 +64,7 @@
     } else {
       mistakes += 1;
       selected = null;
+      last = null;
     }
   }
 </script>
@@ -80,9 +84,10 @@
           <button
             class:selected={selected === item}
             class:matched={item.matched}
-            disabled={item.matched}
+            aria-pressed={selected === item}
+            aria-disabled={item.matched}
             on:click={() => pick(item)}
-          ><bdi dir="ltr">{item.text}</bdi></button>
+          ><bdi dir="ltr" lang="eu">{item.text}</bdi>{#if item.matched}<span class="ya" aria-hidden="true">✓</span>{/if}</button>
         </li>
       {/each}
     </ul>
@@ -92,15 +97,17 @@
           <button
             class:selected={selected === item}
             class:matched={item.matched}
-            disabled={item.matched}
+            aria-pressed={selected === item}
+            aria-disabled={item.matched}
             on:click={() => pick(item)}
-          >{@html inlineMd(item.text, rtl)}</button>
+          >{@html inlineMd(item.text, rtl)}{#if item.matched}<span class="ya" aria-hidden="true">✓</span>{/if}</button>
         </li>
       {/each}
     </ul>
   </div>
   <p class="hint" role="status">
     {#if done}
+    {#if last}<span class="sr-only">✓ <bdi dir="ltr" lang="eu">{last.eu}</bdi> = {@html inlineMd(last.es, rtl)}.</span>{/if}
       <span class="ok">{t(locale, 'exercise.correct')}</span>
       {#if mistakes > 0}· {tf(locale, 'exercise.match.mistakes', mistakes)}{/if}
     {:else if mistakes > 0}
@@ -130,9 +137,11 @@
     .ex { padding: var(--s-4) var(--s-3); }
     button { padding: var(--s-2); }
   }
-  button:hover:not([disabled]) { border-color: var(--c-text-dim); }
-  button.selected { background: var(--c-red-soft); border-color: var(--c-red); }
-  button.matched { background: var(--c-green-soft); border-color: var(--c-green); color: var(--c-green-strong); }
+  button:hover:not([aria-disabled='true']) { border-color: var(--c-text-dim); }
+  /* El contorno grueso y el ✓ dicen lo mismo que el color. */
+  button.selected { background: var(--c-red-soft); border-color: var(--c-red-strong); box-shadow: 0 0 0 2px var(--c-red-strong); }
+  button.matched { background: var(--c-green-soft); border-color: var(--c-green); color: var(--c-green-strong); cursor: default; }
+  .ya { margin-inline-start: var(--s-2); font-weight: 700; }
   .hint { color: var(--c-text-muted); margin-block: var(--s-3) 0; font-size: 0.9rem; }
   .hint .ok { color: var(--c-green-strong); font-weight: 600; }
   .solved { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); flex-wrap: wrap; }

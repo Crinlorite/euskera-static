@@ -96,7 +96,7 @@
   input {
     min-inline-size: 8em;
     padding: var(--s-2) var(--s-3);
-    border: 1px solid var(--c-border);
+    border: 1px solid var(--c-control);
     border-radius: var(--r-sm);
     font-size: 1rem;
   }

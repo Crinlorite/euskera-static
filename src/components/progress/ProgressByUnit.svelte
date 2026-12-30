@@ -358,14 +358,11 @@
   .row.untouched .meta,
   .row.untouched .bar,
   .row.untouched .pct { display: none; }
-  .row.untouched .card {
-    opacity: 0.75;
-    filter: none;
-    row-gap: 0;
-  }
-  .row.untouched .card:hover {
-    opacity: 1;
-  }
+  .row.untouched .card { row-gap: 0; }
+  /* Se atenúan el número y el título, no los puntos: esos tienen que verse. */
+  .row.untouched .num,
+  .row.untouched .title-row { opacity: 0.75; }
+  .row.untouched .card:hover :is(.num, .title-row) { opacity: 1; }
   /* Completa: también compacta. La insignia (Completada / Todo bien) y los puntos
      con ✓ ya lo dicen; meta, barra llena y «100%» lo repetían. */
   .row.complete .meta,
@@ -418,7 +415,7 @@
     color: var(--c-text-muted);
   }
   .badge.green {
-    background: var(--c-green);
+    background: var(--c-green-strong);
     color: #fff;
   }
   .meta {
@@ -428,7 +425,7 @@
   }
   .dots {
     display: flex;
-    gap: var(--s-2);
+    gap: var(--s-4);
     flex-wrap: wrap;
     margin: var(--s-2) 0 0;
     padding: 0;
@@ -444,6 +441,9 @@
     text-decoration: none;
     transition: transform var(--m-fast) var(--ease-out);
   }
+  /* Zona de toque mayor que el dibujo, sin pisar la del vecino. */
+  .dot { position: relative; }
+  a.dot::before { content: ''; position: absolute; inset: -8px; }
   .dot:hover { transform: scale(1.15); }
   .dot:focus-visible { outline: 2px solid var(--c-red); outline-offset: 2px; }
 

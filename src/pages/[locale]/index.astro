@@ -294,16 +294,14 @@ const descripcion = t(locale, 'site.description');
      pide la contraseña de revisión. */
   .level-card.in-review {
     filter: grayscale(0.7);
-    opacity: 0.78;
     transition:
       filter var(--m-base) var(--ease-out),
-      opacity var(--m-base) var(--ease-out),
       transform var(--m-base) var(--ease-out),
       border-color var(--m-base) var(--ease-out),
       box-shadow var(--m-base) var(--ease-out);
   }
   .level-card.in-review .level-code {
-    background: linear-gradient(120deg, var(--c-text-dim), var(--c-border-strong));
+    background: linear-gradient(120deg, var(--c-text-muted), var(--c-control));
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -317,7 +315,6 @@ const descripcion = t(locale, 'site.description');
   }
   .level-card.in-review:hover {
     filter: grayscale(0.15);
-    opacity: 1;
     transform: translateY(-2px);
     border-color: var(--c-border-strong);
   }

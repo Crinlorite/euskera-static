@@ -42,9 +42,6 @@
     if (status === 'planned') return;
     cancelled = true;
     if (interval) clearInterval(interval);
-    if (typeof document !== 'undefined') {
-      document.cookie = `lang=${code}; path=/; max-age=31536000`;
-    }
     window.location.href = `/${code}/`;
   }
 
@@ -56,7 +53,7 @@
 
 <div class="wrap">
   {#if mounted}
-    <div class="countdown" class:hide={cancelled} aria-live="polite">
+    <div class="countdown" aria-live="polite">
       {#if !cancelled}
         <span class="countdown-text">
           Castellano · Spanish →
@@ -66,7 +63,7 @@
           esperar · wait
         </button>
       {:else if cancelled}
-        <span class="countdown-text muted">Sin prisa. Selecciona abajo cuando quieras. · No rush — pick below.</span>
+        <span class="countdown-text">Sin prisa. Selecciona abajo cuando quieras. · No rush — pick below.</span>
       {/if}
     </div>
   {/if}
@@ -206,11 +203,7 @@
     font-size: 0.95rem;
     transition: opacity var(--m-base) var(--ease-out);
   }
-  .countdown.hide {
-    opacity: 0.6;
-  }
   .countdown-text { display: inline-flex; align-items: baseline; gap: var(--s-2); }
-  .countdown-text.muted { color: var(--c-text-dim); }
   .countdown-num {
     font-family: var(--ff-display);
     font-style: italic;
@@ -234,7 +227,8 @@
     100% { transform: scale(1); opacity: 1; }
   }
   .btn-cancel {
-    padding: var(--s-1) var(--s-3);
+    min-block-size: 44px;
+    padding: var(--s-1) var(--s-4);
     border: 1px solid var(--c-border-strong);
     border-radius: var(--r-pill);
     color: var(--c-text-muted);

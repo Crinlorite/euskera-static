@@ -24,6 +24,8 @@
   /* Borders */
   --c-border: #E5E5E0;
   --c-border-strong: #C9C9C2;
+  /* Contornos que hay que ver para usar algo (campos, círculos): 3:1 sobre los fondos claros. */
+  --c-control: #86867F;
 
   /* Spacing scale */
   --s-1: 0.25rem;

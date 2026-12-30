@@ -31,14 +31,9 @@
   const dispatch = createEventDispatcher<{ result: { exerciseId: string; score: number; finished: boolean } }>();
 
   function flip() { flipped = !flipped; }
-  // La tarjeta no puede ser un <button>: lleva dentro el botón del altavoz, y
-  // un botón dentro de otro es HTML inválido (el navegador lo parte y Svelte 5
-  // no puede hidratar). Se comporta como botón: Intro y Espacio le dan la
-  // vuelta, salvo cuando la tecla viene del altavoz.
-  function flipKey(e: KeyboardEvent) {
-    if (e.target !== e.currentTarget) return;
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); }
-  }
+  // Un botón dentro de otro es HTML inválido y el lector de pantalla no llega al
+  // de dentro. La tarjeta es un marco con dos botones hermanos: el de girar, que
+  // se estira (::after) hasta ocuparla entera, y el del altavoz, por encima.
   // Al dejar la tarjeta (o el ejercicio) no puede sonar luego la de antes.
   onDestroy(stopEu);
   function mark(knew: boolean) {
@@ -65,16 +60,19 @@
     <button class="btn btn-secondary" on:click={() => (restoredScore = null)}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
-  <p class="meta">{tf(locale, 'exercise.flash.counter', i + 1, deck.length)}</p>
-  <div class="card" role="button" tabindex="0" on:click={flip} on:keydown={flipKey}>
+  <!-- Se lee entera al cambiar de tarjeta o darle la vuelta: el foco sigue en el botón pulsado. -->
+  <p class="meta" role="status" aria-atomic="true">
+    {tf(locale, 'exercise.flash.counter', i + 1, deck.length)}<span class="sr-only">:
+      {#if flipped}{@html inlineMd(deck[i].es, rtl)}{:else}<bdi dir="ltr" lang="eu">{deck[i].eu}</bdi>{/if}</span>
+  </p>
+  <div class="card">
+    <button class="flip" type="button" aria-describedby={`${id}-pista`} on:click={flip}>
+      {#if !flipped}<span class="front"><bdi dir="ltr" lang="eu">{deck[i].eu}</bdi></span>{:else}<span class="back">{@html inlineMd(deck[i].es, rtl)}</span>{/if}
+    </button>
     {#if !flipped}
-      <span class="front"><bdi dir="ltr">{deck[i].eu}</bdi></span>
-      {#if hasEuAudio(deck[i].eu) || canSpeak()}<button class="tts-btn" type="button" aria-label="Entzun" on:click|stopPropagation={() => { const eu = deck[i].eu; if (!playEu(eu, () => speak(eu))) speak(eu); }}>🔊</button>{/if}
-      <small>{t(locale, 'exercise.flash.reveal')}</small>
-    {:else}
-      <span class="back">{@html inlineMd(deck[i].es, rtl)}</span>
-      <small>{t(locale, 'exercise.flash.hide')}</small>
+      {#if hasEuAudio(deck[i].eu) || canSpeak()}<button class="tts-btn" type="button" aria-label="Entzun" on:click={() => { const eu = deck[i].eu; if (!playEu(eu, () => speak(eu))) speak(eu); }}>🔊</button>{/if}
     {/if}
+    <small id={`${id}-pista`}>{t(locale, flipped ? 'exercise.flash.hide' : 'exercise.flash.reveal')}</small>
   </div>
   <div class="actions">
     <button class="btn btn-secondary" on:click={() => mark(false)}>{t(locale, 'exercise.flash.learning')}</button>
@@ -98,14 +96,18 @@
     border-radius: var(--r-lg);
     background: var(--c-bg-alt);
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     place-items: center;
     gap: var(--s-2);
-    padding: var(--s-6);
+    padding: min(var(--s-6), 6vw);
     transition: transform 200ms;
-    /* Lo que antes ponía el navegador por ser <button>. */
     text-align: center;
-    cursor: pointer;
+    position: relative;
   }
+  .flip { max-inline-size: 100%; text-align: center; overflow-wrap: anywhere; }
+  .flip::after { content: ''; position: absolute; inset: 0; border-radius: var(--r-lg); }
+  .flip:focus-visible { outline: none; }
+  .flip:focus-visible::after { outline: 2px solid var(--c-red); outline-offset: 2px; }
   .card:hover { transform: translateY(-1px); }
   .front, .back { font-size: 1.6rem; font-weight: 700; }
   .back { font-style: italic; color: var(--c-text-muted); font-weight: 500; }
@@ -115,9 +117,12 @@
     border-radius: var(--r-md);
     background: var(--c-bg);
     cursor: pointer;
-    padding: var(--s-1) var(--s-2);
+    min-inline-size: 48px;
+    min-block-size: 48px;
     font-size: 1.1rem;
     line-height: 1;
+    position: relative;
+    z-index: 1;
   }
   .tts-btn:hover { background: var(--c-bg-alt); }
   .actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-block-start: var(--s-4); justify-content: center; }

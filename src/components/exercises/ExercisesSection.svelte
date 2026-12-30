@@ -260,7 +260,7 @@
     letter-spacing: var(--tr-wide);
     padding: 2px 10px;
     border-radius: var(--r-pill);
-    background: var(--c-green);
+    background: var(--c-green-strong);
     color: #fff;
   }
   .done-score { margin: 0; color: var(--c-text-muted); }

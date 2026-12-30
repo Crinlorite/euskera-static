@@ -107,7 +107,9 @@
     padding: var(--s-2);
     flex-shrink: 0;
     color: var(--c-text);
+    position: relative;
   }
+  .trigger::after { content: ''; position: absolute; inset: -4px; } /* 48 px de toque sin mover la fila */
   @media (max-width: 768px) {
     .trigger { display: inline-flex; }
   }
@@ -149,8 +151,8 @@
     margin-inline-end: calc(-1 * var(--s-2));
   }
   .close {
-    inline-size: 44px;
-    block-size: 44px;
+    inline-size: 48px;
+    block-size: 48px;
     display: grid;
     place-items: center;
     border-radius: var(--r-md);

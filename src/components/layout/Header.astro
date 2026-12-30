@@ -197,6 +197,8 @@ const activo = activeNavHref(here, navItems.map((i) => i.href));
     white-space: nowrap;
     transition: border-color var(--m-base) var(--ease-out), color var(--m-base) var(--ease-out);
   }
+  .lang-mobile { position: relative; }
+  .lang-mobile::after { content: ''; position: absolute; inset: -5px 0; }
   .lang-mobile .globe { color: var(--c-red); flex-shrink: 0; }
   .lang-mobile .chev { color: var(--c-text-muted); flex-shrink: 0; }
   .lang-mobile .lang-name {

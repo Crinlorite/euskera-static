@@ -55,6 +55,9 @@ const txt = (TEXTOS as Record<string, (typeof TEXTOS)['es']>)[locale] ?? TEXTOS.
     }
   }
 
+  // Al desactivar los botones se pierde el foco: con el resultado vuelve al que se pulsó.
+  let pulsado: HTMLButtonElement | null = null;
+
   function pintaResultado(estado: unknown) {
     for (const bloque of bloques()) {
       for (const b of bloque.querySelectorAll<HTMLButtonElement>('button')) b.disabled = false;
@@ -62,6 +65,8 @@ const txt = (TEXTOS as Record<string, (typeof TEXTOS)['es']>)[locale] ?? TEXTOS.
       const caja = bloque.querySelector<HTMLElement>('[data-estado]');
       if (caja) caja.textContent = clave ? bloque.dataset[clave] ?? '' : '';
     }
+    if (pulsado?.isConnected && document.activeElement === document.body) pulsado.focus({ preventScroll: true });
+    pulsado = null;
   }
 
   function prepara() {
@@ -77,7 +82,8 @@ const txt = (TEXTOS as Record<string, (typeof TEXTOS)['es']>)[locale] ?? TEXTOS.
           for (const b of bloque.querySelectorAll<HTMLButtonElement>('button')) b.disabled = true;
           const caja = bloque.querySelector<HTMLElement>('[data-estado]');
           if (caja) caja.textContent = '';
-          (e.currentTarget as HTMLButtonElement).blur();
+          pulsado = e.currentTarget as HTMLButtonElement;
+          pulsado.blur();
           k!.buyTip!(id);
         });
       }
@@ -138,7 +144,7 @@ const txt = (TEXTOS as Record<string, (typeof TEXTOS)['es']>)[locale] ?? TEXTOS.
     text-align: start;
     cursor: pointer;
   }
-  .apoya-boton:disabled { opacity: 0.55; cursor: progress; }
+  .apoya-boton:disabled { opacity: 0.9; cursor: progress; }
   .apoya-nombre { font-weight: 600; color: var(--c-ink); }
   .apoya-precio { font-variant-numeric: tabular-nums; color: var(--c-text-muted); white-space: nowrap; }
   .apoya-estado {

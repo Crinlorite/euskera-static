@@ -241,7 +241,8 @@
     lsPlays = 0; lsPlaying = false; lsFailed = false; lsShowTranscript = false;
     history.replaceState(null, '', `?s=${seed}`);
     haptic('light');
-    scrollTo({ top: 0, behavior: 'smooth' });
+    const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scrollTo({ top: 0, behavior: quieto ? 'auto' : 'smooth' });
   }
 
   const KIND_LABEL: Record<string, string> = {

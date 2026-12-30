@@ -318,6 +318,8 @@
 </script>
 
 <div class="gym">
+  <!-- Fuera de los {#if}: una región que aparece ya escrita no se anuncia. -->
+  <p class="sr-only" role="status">{#if phase === 'result'}{tf(locale, 'gym.score', nOk, hits.length)} · {verdict} {#if heard}{tf(locale, 'gym.heard', aislado(heard))}{/if}{/if}</p>
   {#if phase === 'idle'}
     <div class="card intro">
       <p>{t(locale, 'gym.how')}</p>
@@ -341,7 +343,7 @@
         {#if phase === 'ready' || phase === 'result'}
           <button class="btn btn-primary" on:click={startRec}>🎙️ {phase === 'result' ? t(locale, 'gym.again') : t(locale, 'gym.rec')}</button>
         {:else if phase === 'recording'}
-          <button class="btn btn-primary rec" on:click={stopRec}>⏹ {t(locale, 'gym.stop')}</button>
+          <button class="btn btn-primary" on:click={stopRec}>⏹ {t(locale, 'gym.stop')}</button>
         {:else}
           <button class="btn btn-primary" disabled>🧠 {t(locale, 'gym.analyzing')}</button>
         {/if}
@@ -387,11 +389,11 @@
   .fine { color: var(--c-text-muted); font-size: 0.9rem; }
   .pulse { animation: pulse 1.4s ease-in-out infinite; }
   @keyframes pulse { 50% { opacity: 0.55; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
   .counter { color: var(--c-text-muted); font-size: 0.85rem; margin: 0; }
   .phrase { font-size: 1.5rem; font-weight: 700; margin: 0; }
   .row { display: flex; gap: var(--s-3); flex-wrap: wrap; align-items: center; }
   .row.foot { justify-content: space-between; }
-  .rec { animation: pulse 1s ease-in-out infinite; }
   .escucha { display: grid; gap: var(--s-2); color: var(--c-text-muted); font-size: 0.95rem; }
   .nivel { display: block; block-size: 8px; border-radius: var(--r-pill); background: var(--c-border); overflow: hidden; }
   .nivel > span { display: block; block-size: 100%; border-radius: inherit; background: var(--c-green-strong); transform-origin: left; transition: transform 80ms linear; }

@@ -8,7 +8,7 @@
   block-size: 1.15em;
   box-sizing: border-box;
   border-radius: 50%;
-  border: 2px solid var(--c-text-dim);
+  border: 2px solid var(--c-control);
   display: inline-grid;
   place-items: center;
   flex-shrink: 0;
@@ -16,8 +16,8 @@
   line-height: 1;
   color: transparent;
 }
-.ls[data-state="started"] { background: conic-gradient(var(--c-text-dim) var(--ls-p), transparent 0); }
-.ls[data-state="completed"] { background: var(--c-text-dim); border-color: var(--c-text-dim); color: var(--c-bg); }
+.ls[data-state="started"] { background: conic-gradient(var(--c-control) var(--ls-p), transparent 0); }
+.ls[data-state="completed"] { background: var(--c-text-muted); border-color: var(--c-text-muted); color: var(--c-bg); }
 .ls[data-state="perfect"] { background: var(--c-green); border-color: var(--c-green); color: #fff; }
 .ls[data-state="completed"]::after,
 .ls[data-state="perfect"]::after { content: '✓'; font-weight: 700; }

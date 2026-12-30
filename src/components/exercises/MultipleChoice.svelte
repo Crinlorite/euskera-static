@@ -87,8 +87,9 @@
     display: flex; align-items: center; gap: var(--s-3);
   }
   .opt:hover:not([disabled]) { border-color: var(--c-text-dim); }
-  .opt[disabled] { cursor: default; opacity: 0.85; }
-  .dot { inline-size: 1rem; block-size: 1rem; border-radius: 50%; border: 2px solid var(--c-border); flex-shrink: 0; }
+  .opt[disabled] { cursor: default; }
+  .opt[disabled]:not(.correct) { opacity: 0.85; }
+  .dot { inline-size: 1rem; block-size: 1rem; border-radius: 50%; border: 2px solid var(--c-control); flex-shrink: 0; }
   .correct { background: var(--c-green-soft); border-color: var(--c-green); animation: bounce 200ms; }
   .correct .dot { border-color: var(--c-green); background: var(--c-green); }
   .wrong { background: var(--c-red-soft); border-color: var(--c-red); }

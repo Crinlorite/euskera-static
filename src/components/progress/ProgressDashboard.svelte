@@ -110,6 +110,9 @@
   let importValue = '';
   let saveFailed = false;
   let banner = '';
+  // Con el diálogo abierto, el resto de la página no se lee: sus avisos van dentro.
+  let copied = false;
+  let importError = false;
   let modalMode: 'none' | 'export' | 'import' = 'none';
   // Fila de valoración: solo si el binario nativo puede abrir su tienda
   // de verdad (misma versión que trae `requestReview`). Con el binario
@@ -173,7 +176,33 @@
     if (syncOn) void sendToNative();
   }
 
+  // showModal() lleva el foco al diálogo, deja quieto lo de detrás y lo devuelve al
+  // botón de antes al cerrar. Un WebView sin showModal lo enseña como hasta ahora.
+  let modal: HTMLDialogElement | null = null;
+  function asModal(node: HTMLDialogElement) {
+    modal = node;
+    if (typeof node.showModal === 'function') node.showModal();
+    else node.setAttribute('open', '');
+    return { destroy: () => { modal = null; } };
+  }
+  function closeModal() {
+    if (modal?.open && typeof modal.close === 'function') modal.close();
+    modalMode = 'none';
+  }
+  // Pulsar fuera: el clic del fondo llega al propio <dialog>, pero cae fuera de su caja.
+  function clickOutside(e: MouseEvent) {
+    if (e.target !== modal || !modal) return;
+    const r = modal.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) closeModal();
+  }
+  function openImport() {
+    saveFailed = false;
+    importError = false;
+    modalMode = 'import';
+  }
+
   function openExport() {
+    copied = false;
     void refresh(); // el código se calcula con lo último guardado, no con lo que había al entrar
     modalMode = 'export';
   }
@@ -183,7 +212,7 @@
   async function copyHash(code = exportedHash) {
     if (typeof navigator === 'undefined') return;
     await navigator.clipboard.writeText(code);
-    banner = t(locale, 'common.copy') + ' ✓';
+    copied = true;
     unlockAchievements(['first-export']);
   }
 
@@ -226,14 +255,15 @@
   async function handleImport() {
     const result = await importHash(importValue);
     saveFailed = result.reason === 'storage';
+    importError = !result.ok && !saveFailed;
     if (!result.ok) {
-      banner = t(locale, saveFailed ? 'guest.banner' : 'progress.import.invalid');
+      if (saveFailed) banner = t(locale, 'guest.banner');
       return;
     }
     banner = result.reason === 'outdated' ? t(locale, 'progress.import.outdated') : '✓';
     unlockAchievements(['first-import']);
     importValue = '';
-    modalMode = 'none';
+    closeModal();
     await refresh();
   }
 
@@ -259,7 +289,7 @@
     <div class="next-actions">
       <a class="btn btn-primary" href={next.href}>{t(locale, empty ? 'home.cta.start' : 'common.continue')}</a>
       {#if empty}
-        <button class="link-btn" type="button" on:click={() => { saveFailed = false; modalMode = 'import'; }}>{t(locale, 'progress.import.title')}</button>
+        <button class="link-btn" type="button" on:click={openImport}>{t(locale, 'progress.import.title')}</button>
       {/if}
     </div>
   </section>
@@ -332,7 +362,7 @@
       {t(locale, 'progress.export.title')}
     </button>
     <span class="sep" aria-hidden="true">·</span>
-    <button class="link-btn" type="button" on:click={() => { saveFailed = false; modalMode = 'import'; }}>
+    <button class="link-btn" type="button" on:click={openImport}>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3" /><path d="m7 8 5-5 5 5" /><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
       {t(locale, 'progress.import.title')}
     </button>
@@ -360,31 +390,38 @@
       <strong>{t(locale, 'app.rate')}</strong>
       <span>{t(locale, 'app.rate.hint')}</span>
     </div>
-    <a class="btn btn-secondary" href={RATE_URL} rel="noopener">★</a>
+    <a class="btn btn-secondary" href={RATE_URL} rel="noopener" aria-label={t(locale, 'app.rate')}>★</a>
   </section>
 {/if}
 
 {#if modalMode === 'export'}
-  <div class="modal-overlay" on:click={() => (modalMode = 'none')} role="presentation"></div>
-  <dialog class="modal" open>
-    <h3>{t(locale, 'progress.export.title')}</h3>
-    <textarea readonly>{exportedHash}</textarea>
+  <div class="modal-overlay" on:click={closeModal} role="presentation"></div>
+  <!-- svelte-ignore a11y_click_events_have_key_events a11y_no_noninteractive_element_interactions -->
+  <dialog class="modal" aria-labelledby="modal-h" use:asModal on:click={clickOutside} on:close={() => (modalMode = 'none')}>
+    <!-- svelte-ignore a11y_autofocus -->
+    <h3 id="modal-h" tabindex="-1" autofocus>{t(locale, 'progress.export.title')}</h3>
+    <textarea readonly aria-labelledby="modal-h" value={exportedHash}></textarea>
     <p class="help">{t(locale, 'progress.export.help')}</p>
+    <p class="copied" role="status">{copied ? `${t(locale, 'common.copy')} ✓` : ''}</p>
     <div class="actions">
       <button class="btn btn-primary" on:click={() => copyHash()} disabled={!exportedHash}>{t(locale, 'progress.export.copy')}</button>
       {#if canDownload}<button class="btn btn-secondary" on:click={downloadHash} disabled={!exportedHash}>{t(locale, 'progress.export.download')}</button>{/if}
       <button class="btn btn-secondary" on:click={shareHash} disabled={!exportedHash}>{t(locale, 'progress.export.share')}</button>
-      <button class="btn btn-secondary" on:click={() => (modalMode = 'none')}>{t(locale, 'common.close')}</button>
+      <button class="btn btn-secondary" on:click={closeModal}>{t(locale, 'common.close')}</button>
     </div>
   </dialog>
 {/if}
 
 {#if modalMode === 'import'}
-  <div class="modal-overlay" on:click={() => (modalMode = 'none')} role="presentation"></div>
-  <dialog class="modal" open>
-    <h3>{t(locale, 'progress.import.title')}</h3>
+  <div class="modal-overlay" on:click={closeModal} role="presentation"></div>
+  <!-- svelte-ignore a11y_click_events_have_key_events a11y_no_noninteractive_element_interactions -->
+  <dialog class="modal" aria-labelledby="modal-h" use:asModal on:click={clickOutside} on:close={() => (modalMode = 'none')}>
+    <!-- svelte-ignore a11y_autofocus -->
+    <h3 id="modal-h" tabindex="-1" autofocus>{t(locale, 'progress.import.title')}</h3>
     {#if saveFailed}<p role="alert">{t(locale, 'guest.banner')}</p>{/if}
+    {#if importError}<p role="alert">{t(locale, 'progress.import.invalid')}</p>{/if}
     <textarea
+      aria-labelledby="modal-h"
       bind:value={importValue}
       placeholder="P1.eJyrVkpJ…"
       on:dragover|preventDefault
@@ -394,7 +431,7 @@
       <button class="btn btn-primary" on:click={handleImport} disabled={!importValue.trim()}>
         {t(locale, 'progress.import.do')}
       </button>
-      <button class="btn btn-secondary" on:click={() => (modalMode = 'none')}>{t(locale, 'common.cancel')}</button>
+      <button class="btn btn-secondary" on:click={closeModal}>{t(locale, 'common.cancel')}</button>
     </div>
   </dialog>
 {/if}
@@ -521,7 +558,12 @@
   .actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-block: var(--s-4); }
   .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 100; }
   .modal { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); inline-size: min(90vw, 600px); padding: var(--s-5); border: 0; border-radius: var(--r-lg); z-index: 101; box-shadow: 0 12px 40px rgba(0,0,0,0.2); }
+  .modal { margin: 0; max-block-size: calc(100dvh - 2rem); overflow: auto; }
+  .modal::backdrop { background: transparent; } /* el velo ya lo pone .modal-overlay */
   .modal h3 { margin: 0 0 var(--s-3); }
-  .modal textarea { inline-size: 100%; min-block-size: 140px; padding: var(--s-3); border: 1px solid var(--c-border); border-radius: var(--r-md); font-family: ui-monospace, monospace; font-size: 0.875rem; }
+  .modal h3:focus { outline: none; }
+  .copied { margin: var(--s-2) 0 0; color: var(--c-green-strong); font-weight: 600; }
+  .copied:empty { margin: 0; }
+  .modal textarea { inline-size: 100%; min-block-size: 140px; padding: var(--s-3); border: 1px solid var(--c-control); border-radius: var(--r-md); font-family: ui-monospace, monospace; font-size: 0.875rem; }
   .help { color: var(--c-text-muted); font-size: 0.9rem; }
 </style>
