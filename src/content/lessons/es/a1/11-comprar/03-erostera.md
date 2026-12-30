@@ -24,12 +24,12 @@ exercises:
   - id: ex-erostera-fb1
     type: fill-in-blank
     prompt: 'Para pedir algo: "¿El último, por favor?" → ___, mesedez?'
-    answers: [Azkena, azkena, Azkenekoa, Azkenengoa, Nor da azkena, Nor da azkenekoa]
+    answers: [Azkena, azkena, Azkenekoa, Azkenengoa, Nor da azkena, Nor da azkenekoa, Nor da azkenengoa, Zein da azkena, Azkena nor da]
     explanation: '*Azkena, mesedez?* es la fórmula universal para preguntar quién va último en una cola.'
   - id: ex-erostera-fb2
     type: fill-in-blank
     prompt: 'Vendedor: "¿Algo más?" en euskera = "___?"'
-    answers: [Besterik, besterik, Besterik nahi duzu, Besterik nahi al duzu, Beste zerbait, Beste ezer, Zerbait gehiago, Bertzerik]
+    answers: [Besterik, besterik, Besterik nahi duzu, Besterik nahi al duzu, Beste zerbait, Beste ezer, Zerbait gehiago, Bertzerik, Ezer gehiago, Ezer gehiago nahi duzu, Ezer gehiago nahi al duzu, Ezer gehiago behar duzu, Zerbait gehiago nahi duzu, Zerbait gehiago nahi al duzu, Beste zerbait nahi duzu, Beste zerbait nahi al duzu, Beste ezer nahi duzu, Beste ezer nahi al duzu, Besterik behar duzu, Besterik behar al duzu]
     explanation: '*Besterik?* o *Besterik nahi duzu?* — "¿algo más?" / "¿quieres algo más?"'
   - id: ex-erostera-fc
     type: flashcards

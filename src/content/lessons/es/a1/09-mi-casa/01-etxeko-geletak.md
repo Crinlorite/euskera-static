@@ -33,7 +33,7 @@ exercises:
   - id: ex-09-01-fb1
     type: fill-in-blank
     prompt: '"El dormitorio" en euskera = ___.'
-    answers: [logela, gela, ganbera]
+    answers: [logela, gela, ganbera, lotegia]
     explanation: '"Logela" = "lo" (sueño) + "gela" (sala).'
   - id: ex-09-01-fc
     type: flashcards

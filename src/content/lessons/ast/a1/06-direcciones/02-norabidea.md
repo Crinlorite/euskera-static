@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" o "jarraitu aurrera" — dambos válidos pa "sigue rectu".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 | **Sartu** | sartu | entra |
 | **Irten** | irten | sal |
 | **Zeharkatu** | zeharkatu | crucia |
-| **Iritsi** / **heldu** | iritsi / heldu | llega (… arte = "hasta…") |
+| **Iritsi** / **heldu** | iritsi / heldu | llega (…-raino = "hasta…") |
 
 > *Jo* lliteralmente significa "golpiar", pero úsase metafóricamente como "dirixise escontra": **jo ezkerrera** = "tira pa la esquierda".
 

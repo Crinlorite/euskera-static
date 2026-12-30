@@ -85,7 +85,7 @@ exercises:
 | *Zenbat da?* | 多少钱？ | 最后付款时 |
 | *Zenbatean dago kiloa?* | 一公斤多少钱？ | 询问单价时 |
 
-`Zenbat` 的意思是“多少”。*Balio* 是“价值”。*Du* 是动词 *ukan* 的“有/做”的变位形式。
+`Zenbat` 的意思是“多少”。*Balio* 是“价值”。*Du* 是它的助动词（来自动词 *ukan*“有”）。
 
 ## 回答价格
 

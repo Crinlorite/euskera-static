@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" lub "jarraitu aurrera" — oba zwroty oznaczają "idź prosto".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ W języku baskijskim twierdzący tryb rozkazujący czasowników ruchu jest bardz
 | **Sartu** | sartu | wejdź |
 | **Irten** | irten | wyjdź |
 | **Zeharkatu** | zeharkatu | przejdź przez |
-| **Iritsi** / **heldu** | iritsi / heldu | dotrzyj (… arte = "aż do…") |
+| **Iritsi** / **heldu** | iritsi / heldu | dotrzyj (…-raino = "aż do…") |
 
 > *Jo* dosłownie oznacza "uderzać", ale używane jest metaforycznie jako "kierować się w stronę": **jo ezkerrera** = "skieruj się w lewo".
 

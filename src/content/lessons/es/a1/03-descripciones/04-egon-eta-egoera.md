@@ -121,7 +121,7 @@ En euskera hay dos verbos que reparten de otra manera lo que en castellano decim
 
 La gran trampa: las palabras de estado que van con **egon** (*pozik*, *lasai*…) **NO** llevan la `-a` final. Compara:
 
-- **Izan** (cualidad estable): *Ni alegre soy* → *Ni alai**a** naiz.* (con `-a`)
+- **Izan** (cualidad estable): *Yo soy alegre* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estado pasajero): *Yo estoy contenta hoy* → *Ni pozik nago.* (sin `-a`)
 
 | Estado | Castellano |

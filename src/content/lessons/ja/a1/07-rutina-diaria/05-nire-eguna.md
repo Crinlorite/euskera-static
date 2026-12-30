@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: 「Lan」は「仕事」という意味です。方向を表す格NORA（-ra）を付けると、*lanera* = 「仕事へ」となります。
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ exercises:
 
 このテンプレートにあなたの実際の情報を入れてみましょう。学んだことを定着させる一番の方法です：
 
-1. **何時に起きるか：** *Goizeko ___etan esnatzen naiz.*
+1. **何時に起きるか：** *Goizeko ___ esnatzen naiz.*
 2. **起きてから何をするか：** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **仕事や学校にどうやって行くか：** *... oinez / autoz / autobusez joaten naiz.*
 4. **午後に何をするか：** *Arratsaldean ...*
-5. **何時に夕食をとり、寝るか：** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **何時に夕食をとり、寝るか：** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## つなぎに便利なフレーズ
 

@@ -20,7 +20,7 @@ exercises:
   - Mennyit nyom?
   - Hány van?
   answer: 0
-  explanation: '*zenbat* = mennyi/hány; *balio* = ér/kerül; *du* = "(az) kerül".'
+  explanation: '*zenbat* = mennyi/hány; *balio du* = ér/kerül.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Hogy mondják baszkul, hogy "húsz"?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: '"Több dolog" esetén a *ditut* a szokásos alak; a *dut* is helyes.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Ahhoz, hogy baszkul rákérdezz az árakra, és megértsd, mit mondanak fizetés
 | *Zenbat dira denera?* | Mennyi összesen? |
 | *Pagatu daiteke?* | Fizethetek? |
 
-> A **Zenbat** jelentése "mennyi / hány" — már láttad a *Zenbat urte dituzu?* ("Hány éves vagy?") kérdésben. **Balio** = "ér / kerül".
+> A **Zenbat** jelentése "mennyi / hány" — már láttad a *Zenbat urte dituzu?* ("Hány éves vagy?") kérdésben. **Balio du** = "ér / kerül".
 
 ## Számok 20-ig (ismétlés)
 

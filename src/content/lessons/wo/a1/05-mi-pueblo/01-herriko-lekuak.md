@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (bank) + sufiks -ra bu jëm = banketxera, "jëm bank bi".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ Balaa nga xam a won yoon, soxla nga kos bu ñu miin ngir wax ci gox bi (**auzoa*
 | *botika* / *farmazia* | farmasi |
 | *ile-apaindegia* | saloŋu kawar |
 | *liburutegia* | kër téere |
-| *eskola* / *ikastola* | ekol |
+| *eskola* / *ikastola* | ekol / ekol ci euskera |
 | *euskaltegia* | ekolu euskera |
 | *eliza* | egliz |
 | *kiroldegia* | kër sport |

@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago*(더)와 *gutxiago*(덜)는 수량을 조절하는 두 가지 기본 비교 표현입니다.'
 - id: ex-neur-fc
   type: flashcards

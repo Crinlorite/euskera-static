@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Diferența cheie între \"dago\" și \"badago\":"
   options:
-    - "dago = este; badago = există, sau „da, este”"
+    - "dago = este sau există; badago = „da, există”, „da, este”"
     - "nu există nicio diferență"
     - "dago este prezent, badago este trecut"
     - "badago este doar la plural"
   answer: 0
-  explanation: "\"Dago\" este forma neutră pentru \"este\". \"Ba-\" este un „da” lipit de verb; de aceea apare în întrebările de tip da sau nu (Ba al dago?) și în răspunsurile afirmative (Bai, badago), atât de frecvente când spui dacă există ceva."
+  explanation: "\"Dago\" este forma neutră pentru \"este\" sau \"există\" (Hemen taberna bat dago). \"Ba-\" este un „da” lipit de verb; de aceea apare în întrebările de tip da sau nu (Ba al dago?) și în răspunsurile afirmative (Bai, badago), atât de frecvente când spui dacă există ceva."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Odată ce ți se confirmă că există, este firesc să întrebi **unde este**, 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truc mnemonic:** pentru *a exista* gândește-te la „**ba**” (un „da” lipit de verb: *badago* = „da, există”) + dago/daude. Pentru *a fi / a se afla* gândește-te doar la *dago*/*daude* în forma lor normală. Iar `-rik` apare când întrebi și când negi, întotdeauna cu verbul la singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); când afirmi se folosește *bat* sau un număr (*taberna bat badago*).
+> **Truc mnemonic:** pentru *a exista* gândește-te la „**ba**” (un „da” lipit de verb: *badago* = „da, există”) + dago/daude. Pentru *a fi / a se afla* gândește-te doar la *dago*/*daude* în forma lor normală, care înseamnă și „există” (*Hemen taberna bat dago*). Iar `-rik` apare când întrebi și când negi, întotdeauna cu verbul la singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); când afirmi se folosește *bat* sau un număr (*taberna bat badago*).

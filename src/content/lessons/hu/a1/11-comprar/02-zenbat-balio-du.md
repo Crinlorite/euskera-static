@@ -85,7 +85,7 @@ A bevásárláshoz tudni kell rákérdezni az árra, és megérteni a választ. 
 | *Zenbat da?* | Mennyi lesz? | a végén, fizetéskor |
 | *Zenbatean dago kiloa?* | Mennyi a kilója? | egységárra kérdezve |
 
-A `Zenbat` jelentése "mennyi/hány". A *Balio* jelentése "érni (valamennyit)". A *Du* az *ukan* ige "van neki" alakja.
+A `Zenbat` jelentése "mennyi/hány". A *Balio* jelentése "érni (valamennyit)". A *Du* a segédigéje (az *ukan* igéből).
 
 ## Válasz az árral
 

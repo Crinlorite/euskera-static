@@ -85,7 +85,7 @@ Tà anar a crompar que cau saber demandar eth prètz e enténer era responsa. En
 | *Zenbat da?* | Quant ei? | ara fin, en tot pagar |
 | *Zenbatean dago kiloa?* | A quant ei eth quilò? | en tot demandar eth prètz per unitat |
 
-`Zenbat` vò díder "quant/quanti". *Balio* ei "valer". *Du* ei era forma "a/he" deth vèrb *ukan*.
+`Zenbat` vò díder "quant/quanti". *Balio* ei "valer". *Du* ei eth sòn auxiliar (deth vèrb *ukan*, "auer").
 
 ## Respóner damb eth prètz
 

@@ -43,6 +43,7 @@ exercises:
   prompt: Hue mio pai ye nervioso (estau de hue) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Estau pasachero → *egon*: *dago*. Y para cuenta de cómo l''adchectivo pierde a `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Mira cómo cambea a parola trigada seguntes charres de cualidat u d'estau:
 ## Trucos pa encertar
 
 1. **Le pasa hue u ye asinas siempre?** Si ye d'un momento puntual → *egon*. Si ye a suya traza d'estar → *izan*.
-2. **A parola remata en `-ik`, `-ta`, u ye un adverbio (`ondo`, `gaizki`)?** Cuasi siempre va con *egon*.
+2. **A parola remata en `-ik`, `-tuta`, `-duta`, u ye un adverbio (`ondo`, `gaizki`)?** Cuasi siempre va con *egon*.
 3. **Soi describindo un rasgo fisico permanent (alto, gordo, choven)?** Va con *izan* + `-a`.
 
 ## Casos tipicos d'A1

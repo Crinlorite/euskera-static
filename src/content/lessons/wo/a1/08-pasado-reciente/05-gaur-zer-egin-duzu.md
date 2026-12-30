@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Ndékki naa mburu bu lakk ak kafe = Tostadak eta kafea ___ ___ (fatale: partisip + jëf ju taxaw bu \"man\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Ngir \"jël/lekk ay mbir yu bare\" dees na jëfandikoo *ditut* (jëf ju taxaw bu plireer bu ukan): *hartu/jan ditut*. *gosaldu ditut* itam mën na."
+  explanation: "Ngir \"jël/lekk ay mbir yu bare\" dees na jëfandikoo *ditut* (jëf ju taxaw bu plireer bu ukan): *hartu ditut*. *gosaldu ditut* itam mën na."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Dem naa euskaltegi ci tànk = Euskaltegira oinez ___ ___ (fatale: partisip + jëf ju taxaw).'
@@ -80,12 +80,12 @@ Njàng bii dafay dajale lépp ci unite bi: pase bu jege (passé récent) ak ñaa
 
 Ngir nettali bés bi, topp yoon bii:
 
-1. **Kañ nga yewwu** → *Gaur ___etan esnatu naiz.*
+1. **Kañ nga yewwu** → *Gaur ___ esnatu naiz.*
 2. **Lan nga def ci suba** → *Goizean ...*
 3. **Naka nga dem benn berab** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Lan nga lekk / naan** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Lan nga lekk / naan** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Lan nga def ci ngoon** → *Arratsaldean ...*
-6. **Kañ nga tëdd, ak naka** → *Gauean ___etan oheratu naiz.*
+6. **Kañ nga tëdd, ak naka** → *Gauean ___ oheratu naiz.*
 
 ## Misaal: bésu Maialen
 
@@ -110,7 +110,7 @@ Tekki bu jege:
 
 Toppal pàttali bi, waaye ak sa dëgg. Seetal ñaari yii booy bind:
 
-1. **Jëf bi am na obje walla amul (transitif / intransitif)?** Bu am obje → *dut/duzu/du…* (ak sije (sujet) -k). Bu amul → *naiz/zara/da…*
+1. **Jëf bi am na obje walla amul (transitif / intransitif)?** Bu am obje → *dut/duzu/du…* (ak sije (sujet) -k). Bu amul → *naiz/zara/da…*. Moytul: *gosaldu*, *bazkaldu*, *afaldu* ak jëf yi am *egin* (*lan egin*, *hitz egin*) dañuy ànd ak *dut* su dee sax amuñu obje.
 2. **Jëf bi lu doon (habituel) la walla pase bu jege?** Lu doon = *-tzen/-ten + jëf ju taxaw*. Pase bu jege = partisip (participe) ñàkk sufiks (suffixe) + jëf ju taxaw.
 
 ## Njuumte yu bare, nga war leena moytu

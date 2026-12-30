@@ -111,7 +111,7 @@ A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que lev
 - *Txistor **errazio bat** hartuko dugu.* — Prenderemos una ración de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un bocadillo misto, por favor.
 
-> Cuan demandas pa compartir, fas servir **dugu** ("tenemos / prenemos") u **hartuko dugu** ("prenderemos"). En grupo ye muito común demandar bellas racions pa toz.
+> Cuan demandas pa compartir, fas servir **hartuko dugu** ("prenderemos"). En grupo ye muito común demandar bellas racions pa toz.
 
 ## Variants y matices
 

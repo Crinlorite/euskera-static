@@ -139,7 +139,7 @@ Ta lekcja **rozszerza** listę zawodów, które już poznałeś/aś w rozdziale 
 Jeśli się przyjrzysz, wiele zawodów ma typowe przyrostki:
 
 - **`-ari` / `-lari`** → „ten/ta, kto się zajmuje…”: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → „ten/ta, kto robi…”: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → „ten/ta, kto robi…”: *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → „opiekun/ka / strażnik/strażniczka…”: *erizain* (opiekun/ka chorych = pielęgniarz/pielęgniarka), *atezaina* (dozorca/dozorczyni).
 - **`-tzaile`** → forma produktywna: *saltzailea* (sprzedawca/sprzedawczyni), *suhiltzailea* (strażak/strażaczka).
 

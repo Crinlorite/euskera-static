@@ -43,6 +43,7 @@ exercises:
   prompt: Ma az apám ideges (mai állapot) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Átmeneti állapot → *egon*: *dago*. És figyeld meg, hogy a melléknév elveszíti az `-a` végződést.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Nézd meg, hogyan változik a választott szó aszerint, hogy tulajdonságról v
 ## Trükkök a helyes választáshoz
 
 1. **Ma történik vele, vagy mindig ilyen?** Ha egy adott pillanatról van szó → *egon*. Ha a természetéről → *izan*.
-2. **A szó `-ik`, `-ta` végű, vagy határozószó (`ondo`, `gaizki`)?** Szinte mindig az *egon* igével áll.
+2. **A szó `-ik`, `-tuta`, `-duta` végű, vagy határozószó (`ondo`, `gaizki`)?** Szinte mindig az *egon* igével áll.
 3. **Tartós külső jegyet írok le (magas, kövér, fiatal)?** Az *izan* + `-a` szerkezettel áll.
 
 ## Tipikus A1-es esetek

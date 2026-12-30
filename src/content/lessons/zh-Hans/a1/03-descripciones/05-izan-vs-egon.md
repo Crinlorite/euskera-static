@@ -43,6 +43,7 @@ exercises:
   prompt: 今天我父亲很紧张（今天的状态） = Gaur nire aita urduri ___。
   answers:
   - dago
+  - dabil
   explanation: '短暂的状态 → *egon*: *dago*。注意形容词是如何去掉 `-a` 的。'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ exercises:
 ## 答对技巧
 
 1. **是今天这样还是总是如此？** 如果指某个特定时刻 → *egon*。如果指其为人/性格 → *izan*。
-2. **这个词是以 `-ik`、`-ta` 结尾，还是一个副词 (`ondo`, `gaizki`)？** 几乎总是与 *egon* 连用。
+2. **这个词是以 `-ik`、`-tuta`、`-duta` 结尾，还是一个副词 (`ondo`, `gaizki`)？** 几乎总是与 *egon* 连用。
 3. **我是在描述一个永久的身体特征（高、胖、年轻）吗？** 与 *izan* + `-a` 连用。
 
 ## A1级别典型案例

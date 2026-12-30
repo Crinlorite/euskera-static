@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — “大约”，“左右”。*Bederatziak aldera* — “九点左右”。'
 - id: ex-hit-fc
   type: flashcards

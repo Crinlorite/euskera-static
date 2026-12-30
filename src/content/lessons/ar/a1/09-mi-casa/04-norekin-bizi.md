@@ -35,6 +35,7 @@ exercises:
   prompt: أعيش مع والديّ = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'في صيغة الجمع، اللاحقة هي "-ekin": guraso + -ekin = gurasoekin (مع الوالدين).'
 - id: ex-09-04-mc2
   type: multiple-choice

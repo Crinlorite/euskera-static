@@ -111,7 +111,7 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 - *Txistor **errazio bat** hartuko dugu.* — Prenerem ua racion de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un entrepan mixte, se vos platz.
 
-> Quan demanes entà compartir, utilizes **dugu** ("auem / prenem nosati") o **hartuko dugu** ("prenerem"). En grop ei fòrça comun demanar diuèrses racions entà toti.
+> Quan demanes entà compartir, utilizes **hartuko dugu** ("prenerem"). En grop ei fòrça comun demanar diuèrses racions entà toti.
 
 ## Variantes e matisi
 

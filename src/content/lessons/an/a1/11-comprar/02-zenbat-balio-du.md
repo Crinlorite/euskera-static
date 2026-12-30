@@ -85,7 +85,7 @@ Pa fer a compra cal saber preguntar o precio y entender a respuesta. En basco bi
 | *Zenbat da?* | Cuánto ye? | a la fin, en pagar |
 | *Zenbatean dago kiloa?* | A cuánto ye o kilo? | preguntando o precio por unidat |
 
-`Zenbat` significa "cuánto/cuántos". *Balio* ye "valer". *Du* ye a forma "tiene/fa" d'o verbo *ukan*.
+`Zenbat` significa "cuánto/cuántos". *Balio* ye "valer". *Du* ye o suyo auxiliar (d'o verbo *ukan*, "tener").
 
 ## Responder con o precio
 

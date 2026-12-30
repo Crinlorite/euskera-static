@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "За да попиташ дали имат даден продукт: \"Имате ли мляко?\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Въпрос за наличие с неопределено допълнение = партитив **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ exercises:
 | **Barazkiak** (зеленчуци) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (плодове) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (месо) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (риба) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (риба) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (млечни продукти) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (други) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ exercises:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

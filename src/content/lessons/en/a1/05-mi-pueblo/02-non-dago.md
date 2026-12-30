@@ -91,7 +91,7 @@ exercises:
     es: they are
 ---
 
-You already know the suffix **`-(e)an`** from the lesson "Where you live" (*Bilbon bizi naiz*). Here we'll apply it to the neighborhood: where everything is.
+You already know the suffix **`-(e)n`** from the lesson "Where you live" (*Bilbon bizi naiz*). Here we'll apply it to the neighborhood: where everything is.
 
 ## The question: Non dago…?
 

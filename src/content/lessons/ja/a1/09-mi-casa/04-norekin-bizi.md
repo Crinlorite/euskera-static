@@ -35,6 +35,7 @@ exercises:
   prompt: 「両親と住んでいます」= Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 複数形の場合、接尾辞は「-ekin」です：guraso + -ekin = gurasoekin (両親と)。
 - id: ex-09-04-mc2
   type: multiple-choice

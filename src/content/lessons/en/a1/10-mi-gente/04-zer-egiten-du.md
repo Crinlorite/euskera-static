@@ -27,7 +27,7 @@ exercises:
   prompt: He/she lives in Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = he/she lives (literally: "is living"). For the 1st person it would be "bizi naiz".'
+  explanation: '"Bizi da" = he/she lives. For the 1st person it would be "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — which profession fits best?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = he/she has (3rd person, plural object — years are counted in the plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ You already know the suffix **`-(e)an`** ("in/at") from the unit on neighborhood
 | euskaltegia (Basque-language academy) | *euskaltegi**an** lan egiten du* |
 | etxean (at home) | *etxean lan egiten du* |
 
-> Remember: if the word ends in an organic `-a` (tabern**a**), it stays → *tabernan*. If it ends in a consonant (Madril), you insert an `-e-` → *Madrilen*.
+> Remember: if the word ends in an organic `-a` (tabern**a**), it stays → *tabernan*. If it ends in a consonant (hotel), you insert an `-e-` → *hotelean*.
 
 ## Profession + place = a complete picture
 

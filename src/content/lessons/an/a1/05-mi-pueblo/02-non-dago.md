@@ -91,7 +91,7 @@ exercises:
     es: son
 ---
 
-Ya conoixes o sufixo **`-(e)an`** d'a lección "An vives" (*Bilbon bizi naiz*). Aquí l'aplicamos a o barrio: an ye cada cosa.
+Ya conoixes o sufixo **`-(e)n`** d'a lección "An vives" (*Bilbon bizi naiz*). Aquí l'aplicamos a o barrio: an ye cada cosa.
 
 ## A pregunta: Non dago…?
 

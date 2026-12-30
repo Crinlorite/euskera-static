@@ -39,7 +39,7 @@ exercises:
       - { eu: bazkaria, es: la comida (del mediodía) }
       - { eu: askaria, es: la merienda }
       - { eu: afaria, es: la cena }
-      - { eu: otordua, es: la comida (genérico) }
+      - { eu: otordua, es: la comida (cada una de las del día) }
       - { eu: jan, es: comer }
       - { eu: edan, es: beber }
       - { eu: gosaldu, es: desayunar }
@@ -94,7 +94,7 @@ Para decir "tengo hambre" / "tengo sed" en euskera, lo más sencillo es usar el 
 - **Maialen gose da.** — Maialen tiene hambre.
 - **Gu egarri gara.** — Nosotros tenemos sed.
 
-> Esta construcción te puede sorprender. En euskera, las sensaciones físicas como hambre, sed, sueño se expresan a menudo con *izan* + adjetivo, como si fueran un estado de ser. Lo verás también con *logura naiz* (tengo sueño). Ojo: "tengo frío" no sigue este patrón — se dice *hotzak nago*, con *egon*.
+> Esta construcción te puede sorprender. En euskera, las sensaciones físicas como hambre, sed, sueño se expresan a menudo con *gose / egarri* + *izan*, como si fueran un estado de ser. Lo verás también con *logura naiz* (tengo sueño). Ojo: "tengo frío" no sigue este patrón — se dice *hotzak nago*, con *egon*.
 
 ## Frases típicas
 

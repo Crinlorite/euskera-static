@@ -27,7 +27,7 @@ exercises:
   - id: ex-09-04-fb1
     type: fill-in-blank
     prompt: 'Vivo con mis padres = Gurasoe___ bizi naiz.'
-    answers: [kin]
+    answers: [kin, ekin]
     explanation: 'En plural el sufijo es "-ekin": guraso + -ekin = gurasoekin (con los padres).'
   - id: ex-09-04-mc2
     type: multiple-choice

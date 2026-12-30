@@ -53,6 +53,13 @@ exercises:
   - berriketazalea
   - berbontzia
   - kalakaria
+  - eletsua
+  - elezua
+  - hitz-jarioa
+  - hitz-miztia
+  - berbalduna
+  - solasturia
+  - mihiluzea
   explanation: '*berritsua* = هضّار، كيهضر بزاف — العكس ديال *isila*.'
 - id: ex-iza-fc
   type: flashcards

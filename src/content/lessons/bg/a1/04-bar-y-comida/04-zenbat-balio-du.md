@@ -20,7 +20,7 @@ exercises:
   - Колко тежи?
   - Колко има?
   answer: 0
-  explanation: '*zenbat* = колко; *balio* = стойност/струва; *du* = "има (то)" (буквално: "каква стойност има").'
+  explanation: '*zenbat* = колко; *balio du* = струва.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Как се казва "двайсет" на баски?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'За "няколко неща" обикновено се използва *ditut*; *dut* също е правилно.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ exercises:
 | *Zenbat dira denera?* | Колко е общо? |
 | *Pagatu daiteke?* | Може ли да платя? |
 
-> **Zenbat** е "колко" — вече го видя в *Zenbat urte dituzu?* ("На колко години си?"). **Balio** = "струва".
+> **Zenbat** е "колко" — вече го видя в *Zenbat urte dituzu?* ("На колко години си?"). **Balio du** = "струва".
 
 ## Числата до 20 (припомняне)
 

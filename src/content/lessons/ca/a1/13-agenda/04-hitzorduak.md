@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "al voltant de", "cap a". *Bederatziak aldera* — "cap a les nou".'
 - id: ex-hit-fc
   type: flashcards

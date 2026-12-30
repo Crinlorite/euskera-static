@@ -43,6 +43,7 @@ exercises:
   prompt: Téy sama baay jaaxle na (taxawaayu téy) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Taxawaay bu léegi → *egon*: *dago*. Te xoolal ni melokaan bi ñàkk `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Xoolal ni baat bi di soppeeku, ndax mel bu sax nga wax walla taxawaay:
 ## Yoon ngir jub
 
 1. **Téy la walla saa su ne?** Bu dee ci benn waxtu rekk la → *egon*. Bu meloom la → *izan*.
-2. **Baat bi dafay jeexee `-ik`, `-ta`, walla abverb (adverbe) la (`ondo`, `gaizki`)?** Lu ëpp *egon* la àndal.
+2. **Baat bi dafay jeexee `-ik`, `-tuta`, `-duta`, walla abverb (adverbe) la (`ondo`, `gaizki`)?** Lu ëpp *egon* la àndal.
 3. **Dangay melal melow yaram bu sax (njool, rëy, ndaw)?** *izan* la àndal, ak `-a`.
 
 ## Yoon yu A1 yu ñu miin

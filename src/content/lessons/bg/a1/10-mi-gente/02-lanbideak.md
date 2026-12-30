@@ -139,7 +139,7 @@ exercises:
 Ако се вгледаш, много професии имат типични наставки:
 
 - **`-ari` / `-lari`** → "който се занимава с…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "който прави…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "който прави…": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "пазач на…": *erizain* (който се грижи за болните = медицинска сестра), *atezaina* (портиер).
 - **`-tzaile`** → продуктивна форма: *saltzailea* (продавач), *suhiltzailea* (пожарникар).
 

@@ -20,7 +20,7 @@ exercises:
   - ¿Cuánto pesa?
   - ¿Cuántos hai?
   answer: 0
-  explanation: '*zenbat* = cuánto/cuántos; *balio* = val/cuesta; *du* = "tien/cuesta él/ella".'
+  explanation: '*zenbat* = cuánto/cuántos; *balio du* = val/cuesta.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: ¿Cómo se diz "venti" n'eusquera?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Pa "delles coses" lo más habitual ye *ditut*; *dut* tamién ye correcto.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Pa preguntar polos precios n'eusquera y entender lo que te dicen al cobrar, prec
 | *Zenbat dira denera?* | ¿Cuánto ye en total? |
 | *Pagatu daiteke?* | ¿Pue pagase? |
 
-> **Zenbat** ye "cuánto / cuántos" — yá lo viste con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio** = "val / cuesta".
+> **Zenbat** ye "cuánto / cuántos" — yá lo viste con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio du** = "val / cuesta".
 
 ## Númberos hasta 20 (recordatoriu)
 

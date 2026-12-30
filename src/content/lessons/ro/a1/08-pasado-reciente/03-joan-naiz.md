@@ -93,7 +93,7 @@ exercises:
     es: am fost
 ---
 
-**Verbele intranzitive** sunt cele care **nu au complement direct**: nimeni nu *trezește ceva* sau nu *merge ceva* — pur și simplu *te trezești*, *mergi*, *vii*. În bască, aceste verbe folosesc auxiliarul **izan** (naiz, zara, da…). La perfect compus, formula este:
+**Verbele intranzitive** sunt cele care **nu au complement direct**: nimeni nu *merge ceva* — pur și simplu *te trezești*, *mergi*, *vii*. În bască, aceste verbe folosesc auxiliarul **izan** (naiz, zara, da…). La perfect compus, formula este:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

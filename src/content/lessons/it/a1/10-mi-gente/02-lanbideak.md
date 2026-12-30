@@ -139,7 +139,7 @@ Questa lezione **amplia** le professioni che hai già visto nell'unità sulla de
 Se ci fai caso, molte professioni hanno suffissi tipici:
 
 - **`-ari` / `-lari`** → "colui/colei che si dedica a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "colui/colei che fa…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "colui/colei che fa…": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "guardiano/a di…": *erizain* (curatore/curatrice di malati = infermiere/a), *atezaina* (portiere/a).
 - **`-tzaile`** → forma produttiva: *saltzailea* (venditore/venditrice), *suhiltzailea* (pompiere/pompiera).
 

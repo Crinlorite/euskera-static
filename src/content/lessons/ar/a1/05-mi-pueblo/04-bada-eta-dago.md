@@ -47,7 +47,7 @@ exercises:
   type: multiple-choice
   prompt: "الفرق الرئيسي بين \"dago\" و \"badago\":"
   options:
-    - "dago = يقع/تقع؛ badago = يوجد، أو «نعم، موجود»"
+    - "dago = يقع/تقع أو يوجد؛ badago = «نعم، يوجد»، «نعم، موجود»"
     - "لا يوجد فرق"
     - "dago هي للمضارع، badago للماضي"
     - "badago هي للجمع فقط"
@@ -165,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **خدعة للتذكر:** للتعبير عن *الوجود*، فكر في "**ba**" ("نعم" ملتصق بالفعل: *badago* = "نعم يوجد") + dago/daude. للتعبير عن *الموقع*، فكر فقط في *dago*/*daude* العادية. واللاحقة `-rik` تظهر عند السؤال وعند النفي، دائمًا مع الفعل في المفرد (*Ba al dago tabernarik?*، *Ez dago tabernarik*)؛ وعند الإثبات تُستخدم *bat* أو عدد (*taberna bat badago*).
+> **خدعة للتذكر:** للتعبير عن *الوجود*، فكر في "**ba**" ("نعم" ملتصق بالفعل: *badago* = "نعم يوجد") + dago/daude. للتعبير عن *الموقع*، فكر فقط في *dago*/*daude* العادية، وهي تعني أيضًا "يوجد" (*Hemen taberna bat dago*). واللاحقة `-rik` تظهر عند السؤال وعند النفي، دائمًا مع الفعل في المفرد (*Ba al dago tabernarik?*، *Ez dago tabernarik*)؛ وعند الإثبات تُستخدم *bat* أو عدد (*taberna bat badago*).

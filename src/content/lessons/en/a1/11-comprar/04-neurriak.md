@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (more) and *gutxiago* (less) are the two basic comparatives for adjusting quantities.'
 - id: ex-neur-fc
   type: flashcards

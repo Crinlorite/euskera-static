@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "Ngir laaj ndax am nañu njaay: \"Ndax am ngeen meew?\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Laaj ndax am na, ak obje bu ñu ràññeewul = partitif **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ Balaa nga génn, xoolal firigo bi (*hozkailua*) ak armaar bi (*armairua*). Li ñ
 | **Barazkiak** (lujum) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (meeñ) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (yàpp) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (jën) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (jën) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (yëfu meew) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (yeneen) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ Waxtaan bu bare bu ñuy xalaat:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

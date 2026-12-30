@@ -27,7 +27,7 @@ exercises:
   prompt: Mieszka w Pampelunie = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '„Bizi da” = mieszka (dosłownie: „mieszka, żyje”). Dla 1. osoby byłoby „bizi naiz”.'
+  explanation: '„Bizi da” = mieszka. Dla 1. osoby byłoby „bizi naiz”.'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "„Berak euskaltegian lan egiten du” — do jakiego zawodu najlepiej pasuje?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: „Ditu” = ma (3. osoba, dopełnienie w liczbie mnogiej — lata liczy się w liczbie mnogiej).
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ Sufiks **`-(e)an`** („w”) znasz już z lekcji o dzielnicy i o miejscu zamies
 | euskaltegia (szkoła języka baskijskiego) | *euskaltegi**an** lan egiten du* |
 | etxean (w domu) | *etxean lan egiten du* |
 
-> Pamiętaj: jeśli słowo kończy się na organiczne `-a` (tabern**a**), zostaje ono zachowane → *tabernan*. Jeśli kończy się na spółgłoskę (Madril), wstaw `-e-` → *Madrilen*.
+> Pamiętaj: jeśli słowo kończy się na organiczne `-a` (tabern**a**), zostaje ono zachowane → *tabernan*. Jeśli kończy się na spółgłoskę (hotel), wstaw `-e-` → *hotelean*.
 
 ## Zawód + miejsce = pełny portret
 

@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "سآخذ". إنها طريقة شائعة جدًا للطلب.'
 - id: ex-tab-fb2
   type: fill-in-blank

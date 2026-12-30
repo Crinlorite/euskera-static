@@ -20,7 +20,7 @@ exercises:
   - Quant pesa?
   - Quants n'hi ha?
   answer: 0
-  explanation: '*zenbat* = quant/quants; *balio* = val/costa; *du* = "té/costa ell/ella".'
+  explanation: '*zenbat* = quant/quants; *balio du* = val/costa.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Com es diu "vint" en basc?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Per a "diverses coses" el més habitual és *ditut*; *dut* també és correcte.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Per preguntar preus en basc i entendre el que et diuen en cobrar, necessites due
 | *Zenbat dira denera?* | Quant és en total? |
 | *Pagatu daiteke?* | Es pot pagar? |
 
-> **Zenbat** és "quant / quants" — ja ho vas veure amb *Zenbat urte dituzu?* ("Quants anys tens?"). **Balio** = "val / costa".
+> **Zenbat** és "quant / quants" — ja ho vas veure amb *Zenbat urte dituzu?* ("Quants anys tens?"). **Balio du** = "val / costa".
 
 ## Nombres fins a 20 (recordatori)
 

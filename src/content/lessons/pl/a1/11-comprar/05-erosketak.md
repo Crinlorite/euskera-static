@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "Aby zapytać o dostępność produktu: „Czy macie mleko?” = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Pytanie o istnienie z dopełnieniem nieokreślonym = partytyw **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ Przed wyjściem sprawdzamy lodówkę (*hozkailua*) i szafkę (*armairua*). Zapis
 | **Barazkiak** (warzywa) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (owoce) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (mięso) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (ryby) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (ryby) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (nabiał) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (inne) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ Typowa rozmowa podczas planowania:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

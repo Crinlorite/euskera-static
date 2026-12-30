@@ -14,7 +14,7 @@ exercises:
     prompt: '"Zenbat balio du?" significa…'
     options: ["¿Cuánto cuesta?", "¿Cuántos años tienes?", "¿Cuánto pesa?", "¿Cuántos hay?"]
     answer: 0
-    explanation: '*zenbat* = cuánto/cuántos; *balio* = vale/cuesta; *du* = "tiene/cuesta él/ella".'
+    explanation: '*zenbat* = cuánto/cuántos; *balio du* = vale/cuesta.'
   - id: ex-zbd-mc2
     type: multiple-choice
     prompt: '¿Cómo se dice "veinte" en euskera?'
@@ -29,7 +29,7 @@ exercises:
   - id: ex-zbd-fb2
     type: fill-in-blank
     prompt: 'Tomaré dos cafés = Bi kafe ___ ___.'
-    answers: [hartuko ditut, edango ditut, hartuko dut, edango dut]
+    answers: [hartuko ditut, edango ditut, hartuko dut, edango dut, edanen ditut, edanen dut]
     explanation: 'Para "varias cosas" lo más habitual es *ditut*; *dut* también es correcto.'
   - id: ex-zbd-fc
     type: flashcards
@@ -75,7 +75,7 @@ Para preguntar precios en euskera y entender lo que te dicen al cobrar, necesita
 | *Zenbat dira denera?* | ¿Cuánto es en total? |
 | *Pagatu daiteke?* | ¿Se puede pagar? |
 
-> **Zenbat** es "cuánto / cuántos" — ya lo viste con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio** = "vale / cuesta".
+> **Zenbat** es "cuánto / cuántos" — ya lo viste con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio du** = "vale / cuesta".
 
 ## Números hasta 20 (recordatorio)
 

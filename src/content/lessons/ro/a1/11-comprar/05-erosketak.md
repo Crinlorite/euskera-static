@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "Pentru a întreba dacă au un produs: \"Aveți lapte?\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Întrebare de existență cu obiect nedefinit = partitiv **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ Această lecție integrează ceea ce am învățat în unitate. Vom alcătui o *
 | **Barazkiak** (legume) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (fructe) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carne) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (pește) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (pește) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (lactate) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (altele) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ O conversație tipică la planificare:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

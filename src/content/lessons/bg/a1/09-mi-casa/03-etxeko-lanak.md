@@ -96,7 +96,7 @@ exercises:
 
 | Задача | Как се казва |
 |---|---|
-| Оправям леглото | *ohea jantzi* |
+| Оправям леглото | *ohea egin* / *ohea jantzi* |
 | Мия чиниите | *ontziak garbitu* / *harrikoa egin* |
 | Минавам с прахосмукачката | *xurgagailua pasatu* |
 | Простирам прането | *arropa zabaldu* |

@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Comi torradas e café no café da manhã = Tostadak eta kafea ___ ___ (preencha: particípio + auxiliar para \"eu\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Para \"tomar/comer várias coisas\" usa-se *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. *gosaldu ditut* também serve."
+  explanation: "Para \"tomar/comer várias coisas\" usa-se *ditut* (auxiliar plural de ukan): *hartu ditut*. *gosaldu ditut* também serve."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Fui para o euskaltegi a pé = Euskaltegira oinez ___ ___ (preencha: particípio + auxiliar).'
@@ -80,12 +80,12 @@ Esta lição reúne todo o material da unidade: passado recente com os dois auxi
 
 Para contar o dia, siga este roteiro:
 
-1. **Quando você acordou** → *Gaur ___etan esnatu naiz.*
+1. **Quando você acordou** → *Gaur ___ esnatu naiz.*
 2. **O que você fez de manhã** → *Goizean ...*
 3. **Como você foi a algum lugar** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **O que você comeu / bebeu** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **O que você comeu / bebeu** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **O que você fez à tarde** → *Arratsaldean ...*
-6. **Quando e como você foi dormir** → *Gauean ___etan oheratu naiz.*
+6. **Quando e como você foi dormir** → *Gauean ___ oheratu naiz.*
 
 ## Modelo: o dia de Maialen
 
@@ -110,7 +110,7 @@ Tradução aproximada:
 
 Siga o mesmo modelo, mas com as suas informações reais. Verifique estas duas coisas enquanto escreve:
 
-1. **O verbo é transitivo ou intransitivo?** Se tem objeto → *dut/duzu/du…* (com sujeito -k). Se não → *naiz/zara/da…*
+1. **O verbo é transitivo ou intransitivo?** Se tem objeto → *dut/duzu/du…* (com sujeito -k). Se não → *naiz/zara/da…*. Atenção: *gosaldu*, *bazkaldu*, *afaldu* e os verbos com *egin* (*lan egin*, *hitz egin*) usam *dut* mesmo sem objeto.
 2. **A ação é habitual ou do passado recente?** Habitual = *-tzen/-ten + auxiliar*. Passado recente = particípio sem sufixo + auxiliar.
 
 ## Erros típicos a evitar

@@ -67,7 +67,7 @@ exercises:
       - { eu: egon naiz, es: he estado }
 ---
 
-Los **verbos intransitivos** son los que **no llevan objeto**: nadie *despierta algo* o *va algo* — uno simplemente *se despierta*, *va*, *viene*. En euskera, estos verbos usan el auxiliar **izan** (naiz, zara, da…). En el pasado reciente la fórmula es:
+Los **verbos intransitivos** son los que **no llevan objeto**: nadie *va algo* — uno simplemente *se despierta*, *va*, *viene*. En euskera, estos verbos usan el auxiliar **izan** (naiz, zara, da…). En el pasado reciente la fórmula es:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

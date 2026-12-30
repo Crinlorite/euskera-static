@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "jo è (diuèrses causes)" — vèrb "ukan" damb objècte plurau.'
 - id: ex-09-02-fc
   type: flashcards

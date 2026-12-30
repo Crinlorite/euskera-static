@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = munka. A NORA esettel (-ra, irány): *lanera* = "munkába".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Hozzávetőleges fordítás:
 
 Kövesd ezt a sablont a saját valódi adataiddal. Ez a legjobb módja a tanultak rögzítésének:
 
-1. **Hány órakor ébredsz:** *Goizeko ___etan esnatzen naiz.*
+1. **Hány órakor ébredsz:** *Goizeko ___ esnatzen naiz.*
 2. **Mit csinálsz felkelés után:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Hogyan jutsz el a munkába vagy az iskolába:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Mit csinálsz délután:** *Arratsaldean ...*
-5. **Hány órakor vacsorázol és fekszel le:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **Hány órakor vacsorázol és fekszel le:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Hasznos kötőszavak
 

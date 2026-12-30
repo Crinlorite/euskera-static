@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Hauptunterschied zwischen „dago“ und „badago“:"
   options:
-    - "dago = ist; badago = es gibt, oder „ja, ist da“"
+    - "dago = ist oder es gibt; badago = „ja, es gibt“, „ja, ist da“"
     - "es gibt keinen Unterschied"
     - "dago ist Präsens, badago ist Vergangenheit"
     - "badago ist nur Plural"
   answer: 0
-  explanation: "\"Dago\" ist die neutrale Form für „ist“. \"Ba-\" ist ein „ja“, das am Verb klebt; deshalb erscheint es in Ja-oder-Nein-Fragen (Ba al dago?) und in bejahenden Antworten (Bai, badago), die so häufig sind, wenn man sagt, ob es etwas gibt."
+  explanation: "\"Dago\" ist die neutrale Form für „ist“ oder „es gibt“ (Hemen taberna bat dago). \"Ba-\" ist ein „ja“, das am Verb klebt; deshalb erscheint es in Ja-oder-Nein-Fragen (Ba al dago?) und in bejahenden Antworten (Bai, badago), die so häufig sind, wenn man sagt, ob es etwas gibt."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Sobald dir bestätigt wird, dass es existiert, ist es naheliegend zu fragen, **w
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Eselsbrücke:** Für *existieren* denke an „**ba**“ (ein „ja“, das am Verb klebt: *badago* = „ja, es gibt“) + dago/daude. Für *sein* denke nur an das normale *dago*/*daude*. Und das `-rik` erscheint bei Fragen und bei Verneinungen, immer mit dem Verb im Singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); beim Bejahen verwendet man *bat* oder eine Zahl (*taberna bat badago*).
+> **Eselsbrücke:** Für *existieren* denke an „**ba**“ (ein „ja“, das am Verb klebt: *badago* = „ja, es gibt“) + dago/daude. Für *sein* denke nur an das normale *dago*/*daude*, das auch „es gibt“ bedeuten kann (*Hemen taberna bat dago*). Und das `-rik` erscheint bei Fragen und bei Verneinungen, immer mit dem Verb im Singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); beim Bejahen verwendet man *bat* oder eine Zahl (*taberna bat badago*).

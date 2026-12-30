@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "私の祖父母 = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona, aitaita eta amama, aitita eta amama, aitatxi eta amatxi]
   explanation: "「Aitona-amonak」は aitona + amona を複数形にしたものです — これはバスク語でペアを表す際によく使われる慣習です。"
 - id: ex-aa-mc1
   type: multiple-choice

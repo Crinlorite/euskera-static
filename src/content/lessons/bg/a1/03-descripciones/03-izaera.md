@@ -53,6 +53,13 @@ exercises:
   - berriketazalea
   - berbontzia
   - kalakaria
+  - eletsua
+  - elezua
+  - hitz-jarioa
+  - hitz-miztia
+  - berbalduna
+  - solasturia
+  - mihiluzea
   explanation: '*berritsua* = приказлив, бъбрив — противоположното на *isila*.'
 - id: ex-iza-fc
   type: flashcards

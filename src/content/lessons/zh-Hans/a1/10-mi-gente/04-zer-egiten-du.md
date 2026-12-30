@@ -27,7 +27,7 @@ exercises:
   prompt: 住在潘普洛纳 = Iruñean ___ da。
   answers:
   - bizi
-  explanation: “Bizi da” = 住（字面意思：“正在生活”）。第一人称是“bizi naiz”。
+  explanation: “Bizi da” = 住。第一人称是“bizi naiz”。
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "“Berak euskaltegian lan egiten du” —— 哪种职业最合适？"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: “Ditu” = 有（第三人称，复数宾语——年龄用复数计数）。
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ exercises:
 | euskaltegia (巴斯克语学校) | *euskaltegi**an** lan egiten du* |
 | etxean (在家) | *etxean lan egiten du* |
 
-> 记住：如果单词以固有的`-a`结尾（tabern**a**），它会保留 → *tabernan*。如果以辅音结尾（Madril），就插入`-e-` → *Madrilen*。
+> 记住：如果单词以固有的`-a`结尾（tabern**a**），它会保留 → *tabernan*。如果以辅音结尾（hotel），就插入`-e-` → *hotelean*。
 
 ## 职业 + 地点 = 完整的描绘
 

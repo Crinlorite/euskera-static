@@ -96,7 +96,7 @@ In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** 
 
 | Aufgabe | Wie man es sagt |
 |---|---|
-| Das Bett machen | *ohea jantzi* |
+| Das Bett machen | *ohea egin* / *ohea jantzi* |
 | Das Geschirr spülen | *ontziak garbitu* / *harrikoa egin* |
 | Staubsaugen | *xurgagailua pasatu* |
 | Die Wäsche aufhängen | *arropa zabaldu* |

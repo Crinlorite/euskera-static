@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (més) i *gutxiago* (menys) són els dos comparatius bàsics per regular quantitats.'
 - id: ex-neur-fc
   type: flashcards

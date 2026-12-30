@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "He almorzau tostadas y café = Tostadak eta kafea ___ ___ (plena: participio + auxiliar pa \"yo\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Pa \"prener/minchar cuantas cosas\" s'emplega *ditut* (auxiliar plural d'ukan): *hartu/jan ditut*. Tamién vale *gosaldu ditut*."
+  explanation: "Pa \"prener/minchar cuantas cosas\" s'emplega *ditut* (auxiliar plural d'ukan): *hartu ditut*. Tamién vale *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'He iu ta l''euskaltegi a piet = Euskaltegira oinez ___ ___ (plena: participio + auxiliar).'
@@ -80,12 +80,12 @@ Ista lección achunta tot o material d'a unidat: pasau recient con os dos auxili
 
 Pa contar o día, sigue iste recorriu:
 
-1. **Cuan t'has dispertau** → *Gaur ___etan esnatu naiz.*
+1. **Cuan t'has dispertau** → *Gaur ___ esnatu naiz.*
 2. **Qué has feito de maitín** → *Goizean ...*
 3. **Cómo has iu ta bel puesto** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Qué has minchau / bebiu** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Qué has minchau / bebiu** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Qué has feito de tardi** → *Arratsaldean ...*
-6. **Cuan y cómo t'has chitau** → *Gauean ___etan oheratu naiz.*
+6. **Cuan y cómo t'has chitau** → *Gauean ___ oheratu naiz.*
 
 ## Modelo: o día de Maialen
 
@@ -110,7 +110,7 @@ Traducción aproximada:
 
 Sigue a mesma plantilla pero con a tuya información real. Revisa istas dos cosas mientres escribes:
 
-1. **¿O verbo ye transitivo u intransitivo?** Si tien obchecto → *dut/duzu/du…* (con subchecto -k). Si no → *naiz/zara/da…*
+1. **¿O verbo ye transitivo u intransitivo?** Si tien obchecto → *dut/duzu/du…* (con subchecto -k). Si no → *naiz/zara/da…*. Uello: *gosaldu*, *bazkaldu*, *afaldu* y os de *egin* (*lan egin*, *hitz egin*) van con *dut* encara que no leven obchecto.
 2. **¿L'acción ye habitual u pasada recient?** Habitual = *-tzen/-ten + auxiliar*. Pasau recient = participio sin sufixo + auxiliar.
 
 ## Errors tipicos a privar

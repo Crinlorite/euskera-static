@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Différence clé entre \"dago\" et \"badago\" :"
   options:
-    - "dago = il est (situé) ; badago = il y a, ou « oui, il y est »"
+    - "dago = il est (situé) ou il y a ; badago = « oui, il y a », « oui, il y est »"
     - "il n'y a pas de différence"
     - "dago est au présent, badago est au passé"
     - "badago est seulement au pluriel"
   answer: 0
-  explanation: "\"Dago\" est la forme neutre pour « il est / se trouve ». « Ba- » est un « oui » collé au verbe ; c'est pourquoi il apparaît dans les questions oui/non (Ba al dago?) et dans les réponses affirmatives (Bai, badago), si fréquentes pour dire s'il y a quelque chose."
+  explanation: "\"Dago\" est la forme neutre pour « il est / se trouve » ou « il y a » (Hemen taberna bat dago). « Ba- » est un « oui » collé au verbe ; c'est pourquoi il apparaît dans les questions oui/non (Ba al dago?) et dans les réponses affirmatives (Bai, badago), si fréquentes pour dire s'il y a quelque chose."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Une fois qu'on te confirme que ça existe, il est naturel de demander **où il s
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Astuce mnémonique :** pour *exister*, pense à « **ba** » (un « oui » collé au verbe : *badago* = « oui, il y a ») + dago/daude. Pour *être situé*, pense simplement à *dago*/*daude*. Et le `-rik` apparaît pour interroger et pour nier, toujours avec le verbe au singulier (*Ba al dago tabernarik?*, *Ez dago tabernarik*) ; pour affirmer, on utilise *bat* ou un nombre (*taberna bat badago*).
+> **Astuce mnémonique :** pour *exister*, pense à « **ba** » (un « oui » collé au verbe : *badago* = « oui, il y a ») + dago/daude. Pour *être situé*, pense simplement à *dago*/*daude*, qui veulent aussi dire « il y a » (*Hemen taberna bat dago*). Et le `-rik` apparaît pour interroger et pour nier, toujours avec le verbe au singulier (*Ba al dago tabernarik?*, *Ez dago tabernarik*) ; pour affirmer, on utilise *bat* ou un nombre (*taberna bat badago*).

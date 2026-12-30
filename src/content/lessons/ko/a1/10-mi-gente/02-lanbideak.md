@@ -139,7 +139,7 @@ exercises:
 자세히 보면, 많은 직업들이 특징적인 접미사를 가집니다:
 
 - **`-ari` / `-lari`** → '...에 종사하는 사람'이라는 의미: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → '...하는 사람'이라는 의미: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → '...하는 사람'이라는 의미: *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → '...을 지키는/돌보는 사람'이라는 의미: *erizain* (환자를 돌보는 사람 = 간호사), *atezaina* (문지기).
 - **`-tzaile`** → 생산적인 형태: *saltzailea* (판매원), *suhiltzailea* (소방관).
 

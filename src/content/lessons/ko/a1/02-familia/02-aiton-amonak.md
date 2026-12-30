@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "나의 조부모 = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona, aitaita eta amama, aitita eta amama, aitatxi eta amatxi]
   explanation: "\"Aitona-amonak\"는 aitona + amona를 복수형으로 결합한 것입니다 — 바스크어에서 짝을 나타낼 때 흔히 쓰이는 방식입니다."
 - id: ex-aa-mc1
   type: multiple-choice

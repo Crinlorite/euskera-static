@@ -35,6 +35,7 @@ exercises:
   prompt: ساكن مع والديا = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'فالجمع اللاحقة هي "-ekin": guraso + -ekin = gurasoekin (مع الوالدين).'
 - id: ex-09-04-mc2
   type: multiple-choice

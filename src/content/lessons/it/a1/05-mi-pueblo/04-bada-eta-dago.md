@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Differenza chiave tra \"dago\" e \"badago\":"
   options:
-    - "dago = è / si trova; badago = c'è, o «sì, c'è»"
+    - "dago = è / si trova o c'è; badago = «sì, c'è», «sì, è lì»"
     - "non c'è differenza"
     - "dago è presente, badago è passato"
     - "badago è solo plurale"
   answer: 0
-  explanation: "\"Dago\" è la forma neutra per \"è\" / \"si trova\". \"Ba-\" è un \"sì\" attaccato al verbo; per questo compare nelle domande sì/no (Ba al dago?) e nelle risposte affermative (Bai, badago), così frequenti per dire se c'è qualcosa."
+  explanation: "\"Dago\" è la forma neutra per \"è\" / \"si trova\" o \"c'è\" (Hemen taberna bat dago). \"Ba-\" è un \"sì\" attaccato al verbo; per questo compare nelle domande sì/no (Ba al dago?) e nelle risposte affermative (Bai, badago), così frequenti per dire se c'è qualcosa."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Una volta che ti confermano che esiste, la cosa naturale è chiedere **dov'è**,
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Trucco mnemonico:** per *esistere* pensa a "**ba**" (un "sì" attaccato al verbo: *badago* = "sì, c'è") + dago/daude. Per *trovarsi* pensa solo a *dago*/*daude* normali. E il `-rik` compare nelle domande e nelle negazioni, sempre con il verbo al singolare (*Ba al dago tabernarik?*, *Ez dago tabernarik*); per affermare si usa *bat* o un numero (*taberna bat badago*).
+> **Trucco mnemonico:** per *esistere* pensa a "**ba**" (un "sì" attaccato al verbo: *badago* = "sì, c'è") + dago/daude. Per *trovarsi* pensa solo a *dago*/*daude* normali, che valgono anche per "c'è" (*Hemen taberna bat dago*). E il `-rik` compare nelle domande e nelle negazioni, sempre con il verbo al singolare (*Ba al dago tabernarik?*, *Ez dago tabernarik*); per affermare si usa *bat* o un numero (*taberna bat badago*).

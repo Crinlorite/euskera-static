@@ -27,7 +27,7 @@ exercises:
   prompt: Locuiește în Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '„Bizi da” = locuiește (literal: „trăiește/stă”). Pentru persoana 1 ar fi „bizi naiz”.'
+  explanation: '„Bizi da” = locuiește. Pentru persoana 1 ar fi „bizi naiz”.'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "„Berak euskaltegian lan egiten du” — care profesie se potrivește cel mai bine?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: „Ditu” = are (persoana a 3-a, obiect la plural — anii se numără la plural).
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ Sufixul **`-(e)an`** („în/la”) îl cunoști deja din unitatea despre cartie
 | euskaltegia (academie de bască) | *euskaltegi**an** lan egiten du* |
 | etxean (acasă) | *etxean lan egiten du* |
 
-> Reține: dacă cuvântul se termină în `-a` organic (tabern**a**), se păstrează → *tabernan*. Dacă se termină în consoană (Madril), se intercalează `-e-` → *Madrilen*.
+> Reține: dacă cuvântul se termină în `-a` organic (tabern**a**), se păstrează → *tabernan*. Dacă se termină în consoană (hotel), se intercalează `-e-` → *hotelean*.
 
 ## Profesie + loc = portret complet
 

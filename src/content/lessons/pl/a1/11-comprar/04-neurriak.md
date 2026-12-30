@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (więcej) i *gutxiago* (mniej) to dwa podstawowe słowa służące do określania ilości.'
 - id: ex-neur-fc
   type: flashcards

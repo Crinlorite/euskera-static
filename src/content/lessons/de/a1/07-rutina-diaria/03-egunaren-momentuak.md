@@ -40,6 +40,8 @@ exercises:
   - Arratsaldean
   - arratsaldez
   - arratsaldeetan
+  - arrastian
+  - arrastirian
   explanation: '"Arratsalde" = Nachmittag; mit dem Lokativ "-(e)an": *arratsaldean* (am Nachmittag).'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -50,6 +52,7 @@ exercises:
   - gauez
   - gauaz
   - gauetan
+  - arratsean
   explanation: '"Gau" = Nacht; mit dem Lokativ "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

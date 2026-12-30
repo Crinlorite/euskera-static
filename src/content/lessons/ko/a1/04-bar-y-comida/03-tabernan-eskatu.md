@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = ''마실게요''. 매우 흔한 주문 방식입니다.'
 - id: ex-tab-fb2
   type: fill-in-blank

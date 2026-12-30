@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago*（もっと）と *gutxiago*（より少なく）は、数量を調整するための2つの基本的な比較表現です。'
 - id: ex-neur-fc
   type: flashcards

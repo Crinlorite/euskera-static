@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "ja mam (kilka rzeczy)" — czasownik "ukan" z dopełnieniem w liczbie mnogiej.'
 - id: ex-09-02-fc
   type: flashcards

@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "I''ll have". It''s a very common way to order.'
 - id: ex-tab-fb2
   type: fill-in-blank

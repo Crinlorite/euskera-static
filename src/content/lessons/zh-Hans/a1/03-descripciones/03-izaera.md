@@ -53,6 +53,13 @@ exercises:
   - berriketazalea
   - berbontzia
   - kalakaria
+  - eletsua
+  - elezua
+  - hitz-jarioa
+  - hitz-miztia
+  - berbalduna
+  - solasturia
+  - mihiluzea
   explanation: '*berritsua* = 话多的，健谈的 — 是 *isila* 的反义词。'
 - id: ex-iza-fc
   type: flashcards

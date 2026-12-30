@@ -27,7 +27,7 @@ exercises:
   prompt: Mora em Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = mora (literal: "está morando"). Para a 1ª pessoa seria "bizi naiz".'
+  explanation: '"Bizi da" = mora. Para a 1ª pessoa seria "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — em qual profissão isso se encaixa melhor?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = tem (3ª pessoa, objeto plural — os anos se contam no plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ O sufixo **`-(e)an`** ("em") você já conhece da unidade de bairro e de residê
 | euskaltegia (escola de basco) | *euskaltegi**an** lan egiten du* |
 | etxean (em casa) | *etxean lan egiten du* |
 
-> Lembre-se: se a palavra termina em `-a` orgânico (tabern**a**), o `-a` se mantém → *tabernan*. Se termina em consoante (Madril), intercala-se `-e-` → *Madrilen*.
+> Lembre-se: se a palavra termina em `-a` orgânico (tabern**a**), o `-a` se mantém → *tabernan*. Se termina em consoante (hotel), intercala-se `-e-` → *hotelean*.
 
 ## Profissão + lugar = retrato completo
 

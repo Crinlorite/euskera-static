@@ -139,7 +139,7 @@ Diese Lektion **erweitert** die Berufe, die du bereits in der Einheit zur Person
 Wenn du genau hinsiehst, haben viele Berufe typische Suffixe:
 
 - **`-ari` / `-lari`** → "der/diejenige, der/die sich ... widmet": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "der/diejenige, der/die ... macht": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "der/diejenige, der/die ... macht": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "Wächter/in von...": *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
 - **`-tzaile`** → produktive Form: *saltzailea* (Verkäufer/in), *suhiltzailea* (Feuerwehrmann/-frau).
 

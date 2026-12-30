@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "我早餐吃了烤面包片和咖啡 = Tostadak eta kafea ___ ___ （填空：分词 + 用于“我”的助动词）。"
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "表示“吃/喝几样东西”时，使用 *ditut*（ukan 的复数助动词）：*hartu/jan ditut*。也可以用 *gosaldu ditut*。"
+  explanation: "表示“吃/喝几样东西”时，使用 *ditut*（ukan 的复数助动词）：*hartu ditut*。也可以用 *gosaldu ditut*。"
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 我走路去了 euskaltegi = Euskaltegira oinez ___ ___ （填空：分词 + 助动词）。
@@ -80,12 +80,12 @@ exercises:
 
 要讲述一天，请遵循以下步骤：
 
-1. **你什么时候醒的** → *Gaur ___etan esnatu naiz.*
+1. **你什么时候醒的** → *Gaur ___ esnatu naiz.*
 2. **你早上做了什么** → *Goizean ...*
 3. **你是怎么去某个地方的** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **你吃/喝了什么** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **你吃/喝了什么** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **你下午做了什么** → *Arratsaldean ...*
-6. **你什么时候、怎么睡的** → *Gauean ___etan oheratu naiz.*
+6. **你什么时候、怎么睡的** → *Gauean ___ oheratu naiz.*
 
 ## 范例：Maialen 的一天
 
@@ -110,7 +110,7 @@ exercises:
 
 遵循同样的模板，但使用你自己的真实信息。写的时候请检查这两点：
 
-1. **动词是及物还是不及物？** 如果有宾语 → *dut/duzu/du…*（主语带 -k）。如果没有 → *naiz/zara/da…*
+1. **动词是及物还是不及物？** 如果有宾语 → *dut/duzu/du…*（主语带 -k）。如果没有 → *naiz/zara/da…*。注意：*gosaldu*、*bazkaldu*、*afaldu* 以及带 *egin* 的动词（*lan egin*、*hitz egin*）即使没有宾语也用 *dut*。
 2. **动作是习惯性的还是最近发生的？** 习惯性 = *-tzen/-ten + 助动词*。最近过去时 = 不带后缀的分词 + 助动词。
 
 ## 要避免的典型错误

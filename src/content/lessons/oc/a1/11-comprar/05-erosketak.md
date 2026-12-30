@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "Entà demanar se an un producte: \"Auetz lèit?\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Qüestion d'existéncia damb objècte indefinit = partitiu **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ Abantes de sortir, guardam eth frigorific (*hozkailua*) e er armari (*armairua*)
 | **Barazkiak** (verdures) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (frutes) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carn) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (peish) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (peish) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (lactics) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (auti) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ Ua conversacion tipica en tot planificar:
 >
 > **C:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **C:** *Zenbat da dena?*
 >

@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "عندي (بزاف ديال الحوايج)" — الفعل "ukan" مع مفعول به فالجمع.'
 - id: ex-09-02-fc
   type: flashcards

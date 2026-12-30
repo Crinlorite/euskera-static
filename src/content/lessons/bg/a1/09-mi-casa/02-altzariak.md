@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "аз имам (няколко неща)" — глаголът "ukan" с допълнение в множествено число.'
 - id: ex-09-02-fc
   type: flashcards

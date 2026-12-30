@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "ath torn de", "cap a". *Bederatziak aldera* — "cap as nau".'
 - id: ex-hit-fc
   type: flashcards

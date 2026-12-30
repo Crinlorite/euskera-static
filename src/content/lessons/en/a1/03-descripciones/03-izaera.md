@@ -53,6 +53,13 @@ exercises:
   - berriketazalea
   - berbontzia
   - kalakaria
+  - eletsua
+  - elezua
+  - hitz-jarioa
+  - hitz-miztia
+  - berbalduna
+  - solasturia
+  - mihiluzea
   explanation: '*berritsua* = talkative — the opposite of *isila*.'
 - id: ex-iza-fc
   type: flashcards

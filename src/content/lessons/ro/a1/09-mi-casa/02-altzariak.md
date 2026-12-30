@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: „Ditut” = „eu am (mai multe lucruri)” — verbul „ukan” cu complement direct la plural.
 - id: ex-09-02-fc
   type: flashcards

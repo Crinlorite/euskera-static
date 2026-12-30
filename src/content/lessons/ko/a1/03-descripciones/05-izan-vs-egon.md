@@ -43,6 +43,7 @@ exercises:
   prompt: 오늘 우리 아버지는 초조해해요 (오늘의 상태) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: '일시적인 상태 → *egon*: *dago*. 그리고 형용사에서 `-a`가 어떻게 빠지는지 주목하세요.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ exercises:
 ## 맞히기 위한 팁
 
 1. **오늘만 그런가요, 아니면 항상 그런가요?** 일시적인 순간이라면 → *egon*. 원래 성격이라면 → *izan*.
-2. **단어가 `-ik`, `-ta`로 끝나거나 부사(`ondo`, `gaizki`)인가요?** 거의 항상 *egon*과 함께 쓰입니다.
+2. **단어가 `-ik`, `-tuta`, `-duta`로 끝나거나 부사(`ondo`, `gaizki`)인가요?** 거의 항상 *egon*과 함께 쓰입니다.
 3. **영구적인 신체적 특징(키가 큰, 뚱뚱한, 젊은)을 묘사하고 있나요?** *izan* + `-a`와 함께 쓰입니다.
 
 ## A1 레벨의 대표적인 사례

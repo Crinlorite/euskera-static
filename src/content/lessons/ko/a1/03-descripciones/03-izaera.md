@@ -53,6 +53,13 @@ exercises:
   - berriketazalea
   - berbontzia
   - kalakaria
+  - eletsua
+  - elezua
+  - hitz-jarioa
+  - hitz-miztia
+  - berbalduna
+  - solasturia
+  - mihiluzea
   explanation: '*berritsua* = 수다스러운 — *isila*의 반대말입니다.'
 - id: ex-iza-fc
   type: flashcards

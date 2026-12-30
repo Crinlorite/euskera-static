@@ -34,7 +34,7 @@ exercises:
   - id: ex-no-fb1
     type: fill-in-blank
     prompt: 'Sigue recto = ___ aurrera.'
-    answers: [Segi, segi, Jarraitu, jarraitu, jo, Segitu, Jarrai, Egin, Zoaz, Joan]
+    answers: [Segi, segi, Jarraitu, jarraitu, jo, Segitu, Jarrai, Egin, Zoaz, Joan, Segi zuzen, Jarraitu zuzen, Zuzen segi, Zuzen jarraitu, Jo zuzen, Zoaz zuzen]
     explanation: '"Segi aurrera" o "jarraitu aurrera" — ambos válidos para "sigue recto".'
   - id: ex-no-mc3
     type: multiple-choice
@@ -83,7 +83,7 @@ En euskera, el imperativo afirmativo de los verbos de movimiento es muy directo:
 | **Sartu** | sartu | entra |
 | **Irten** | irten | sal |
 | **Zeharkatu** | zeharkatu | cruza |
-| **Iritsi** / **heldu** | iritsi / heldu | llega (… arte = "hasta…") |
+| **Iritsi** / **heldu** | iritsi / heldu | llega (…-raino = "hasta…") |
 
 > *Jo* literalmente significa "golpear", pero se usa metafóricamente como "dirigirse hacia": **jo ezkerrera** = "tira hacia la izquierda".
 

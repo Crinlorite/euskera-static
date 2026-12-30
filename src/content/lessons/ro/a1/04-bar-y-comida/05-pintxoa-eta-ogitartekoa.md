@@ -111,7 +111,7 @@ Formula este: **descriptor + format + bat (mesedez)**. Descriptorul (ce conține
 - *Txistor **errazio bat** hartuko dugu.* — Vom lua o porție de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un sandviș mixt, vă rog.
 
-> Când comanzi pentru a împărți, folosești **dugu** ("avem / luăm noi") sau **hartuko dugu** ("vom lua"). În grup este foarte obișnuit să se comande mai multe porții pentru toată lumea.
+> Când comanzi pentru a împărți, folosești **hartuko dugu** ("vom lua"). În grup este foarte obișnuit să se comande mai multe porții pentru toată lumea.
 
 ## Variante și nuanțe
 

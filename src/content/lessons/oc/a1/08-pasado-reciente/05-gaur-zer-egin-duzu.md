@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Èi esdejoat torrades e cafè = Tostadak eta kafea ___ ___ (aumplís: participi + auxiliar entà \"jo\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Entà \"préner/minjar diuèrses causes\" s'emplegue *ditut* (auxiliar plurau d'ukan): *hartu/jan ditut*. Tanben vau *gosaldu ditut*."
+  explanation: "Entà \"préner/minjar diuèrses causes\" s'emplegue *ditut* (auxiliar plurau d'ukan): *hartu ditut*. Tanben vau *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Sò anat ar euskaltegi a pè = Euskaltegira oinez ___ ___ (aumplís: participi + auxiliar).'
@@ -80,12 +80,12 @@ Aguesta leccion amasse tot eth materiau dera unitat: passat recent damb es dus a
 
 Entà condar eth dia, seguís aguest recorregut:
 
-1. **Quan t'as desvelhat** → *Gaur ___etan esnatu naiz.*
+1. **Quan t'as desvelhat** → *Gaur ___ esnatu naiz.*
 2. **Qué as hèt peth maitin** → *Goizean ...*
 3. **Cossí ès anat en bèth lòc** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Qué as minjat / begut** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Qué as minjat / begut** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Qué as hèt peth vrèspe** → *Arratsaldean ...*
-6. **Quan e cossí t'as ajaçat** → *Gauean ___etan oheratu naiz.*
+6. **Quan e cossí t'as ajaçat** → *Gauean ___ oheratu naiz.*
 
 ## Modèl: eth dia de Maialen
 
@@ -110,7 +110,7 @@ Traduccion aproximada:
 
 Seguís era madeisha plantilha mès damb era tua informacion reau. Repassa aguestes dues causes mentre escriues:
 
-1. **Eth vèrb ei transitiu o intransitiu?** S'a objècte → *dut/duzu/du…* (damb subjècte -k). Se non → *naiz/zara/da…*
+1. **Eth vèrb ei transitiu o intransitiu?** S'a objècte → *dut/duzu/du…* (damb subjècte -k). Se non → *naiz/zara/da…*. Atencion: *gosaldu*, *bazkaldu*, *afaldu* e es de *egin* (*lan egin*, *hitz egin*) van damb *dut* encara que non agen objècte.
 2. **Era accion ei abituau o passat recent?** Abituau = *-tzen/-ten + auxiliar*. Passat recent = participi sense sufix + auxiliar.
 
 ## Errors tipics a evitar

@@ -29,7 +29,7 @@ exercises:
   - id: ex-iza-fb2
     type: fill-in-blank
     prompt: 'Hura isila da, baina ni ___ naiz. (Él es callado, pero yo soy hablador/parlanchín)'
-    answers: [berritsua, hiztuna, hitzontzia, berriketaria, eleketaria, berriketazalea, berbontzia, kalakaria]
+    answers: [berritsua, hiztuna, hitzontzia, berriketaria, eleketaria, berriketazalea, berbontzia, kalakaria, eletsua, elezua, hitz-jarioa, hitz-miztia, berbalduna, solasturia, mihiluzea]
     explanation: '*berritsua* = hablador, parlanchín — el opuesto de *isila*.'
   - id: ex-iza-fc
     type: flashcards

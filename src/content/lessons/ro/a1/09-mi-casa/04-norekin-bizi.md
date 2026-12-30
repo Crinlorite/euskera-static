@@ -35,6 +35,7 @@ exercises:
   prompt: Locuiesc cu părinții mei = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'La plural, sufixul este „-ekin”: guraso + -ekin = gurasoekin (cu părinții).'
 - id: ex-09-04-mc2
   type: multiple-choice

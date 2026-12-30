@@ -111,7 +111,7 @@ A fórmula é: **descritor + formato + bat (mesedez)**. O descritor (o recheio) 
 - *Txistor **errazio bat** hartuko dugu.* — Vamos pegar uma porção de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Um sanduíche misto, por favor.
 
-> Quando você pede para compartilhar, usa **dugu** ("temos / pegamos") ou **hartuko dugu** ("pegaremos"). Em grupo, é muito comum pedir várias porções para todos.
+> Quando você pede para compartilhar, usa **hartuko dugu** ("pegaremos"). Em grupo, é muito comum pedir várias porções para todos.
 
 ## Variações e nuances
 

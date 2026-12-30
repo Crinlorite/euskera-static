@@ -106,6 +106,7 @@ exercises:
 
 | 시간 | 바스크어 |
 |---|---|
+| 1:05 | **Ordu bata eta bost dira** |
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
 | 5:15 | **Bostak eta laurden dira** |

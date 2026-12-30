@@ -111,7 +111,7 @@ A formula: **jelző + forma + bat (mesedez)**. A jelző (ami benne van) elöl á
 - *Txistor **errazio bat** hartuko dugu.* — Kérünk egy adag txistorrát.
 - *Ogitarteko **mistoa**, mesedez.* — Egy vegyes szendvicset kérek.
 
-> Ha közösen rendeltek, a **dugu** ("nekünk van / mi kérünk") vagy a **hartuko dugu** ("kérni fogunk") alakot használod. Társaságban nagyon gyakori, hogy több adagot rendelnek mindenkinek.
+> Ha közösen rendeltek, a **hartuko dugu** ("kérni fogunk") alakot használod. Társaságban nagyon gyakori, hogy több adagot rendelnek mindenkinek.
 
 ## Változatok és árnyalatok
 

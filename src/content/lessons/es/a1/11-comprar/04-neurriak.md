@@ -29,7 +29,7 @@ exercises:
   - id: ex-neur-fb2
     type: fill-in-blank
     prompt: '"Más" en euskera (para pedir un poco más en la tienda) = ___.'
-    answers: [gehiago, Gehiago]
+    answers: [gehiago, Gehiago, pixka bat gehiago, apur bat gehiago, gehixeago, haboro]
     explanation: '*Gehiago* (más) y *gutxiago* (menos) son los dos comparativos básicos para regular cantidades.'
   - id: ex-neur-fc
     type: flashcards

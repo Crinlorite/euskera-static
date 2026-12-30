@@ -96,7 +96,7 @@ En aquesta lliçó aprens els verbs bàsics per parlar de les **etxeko lanak** (
 
 | Tasca | Com es diu |
 |---|---|
-| Fer el llit | *ohea jantzi* |
+| Fer el llit | *ohea egin* / *ohea jantzi* |
 | Rentar els plats | *ontziak garbitu* / *harrikoa egin* |
 | Passar l'aspiradora | *xurgagailua pasatu* |
 | Estendre la roba | *arropa zabaldu* |

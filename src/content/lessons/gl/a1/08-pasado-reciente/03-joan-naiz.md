@@ -93,7 +93,7 @@ exercises:
     es: estiven
 ---
 
-Os **verbos intransitivos** son os que **non levan obxecto**: ninguén *esperta algo* ou *vai algo*; sinxelamente, un *esperta*, *vai*, *vén*. En éuscaro, estes verbos usan o auxiliar **izan** (naiz, zara, da…). No pasado recente a fórmula é:
+Os **verbos intransitivos** son os que **non levan obxecto**: ninguén *vai algo*; sinxelamente, un *esperta*, *vai*, *vén*. En éuscaro, estes verbos usan o auxiliar **izan** (naiz, zara, da…). No pasado recente a fórmula é:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

@@ -35,6 +35,7 @@ exercises:
   prompt: Visc amb els meus pares = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'En plural el sufix és «-ekin»: guraso + -ekin = gurasoekin (amb els pares).'
 - id: ex-09-04-mc2
   type: multiple-choice

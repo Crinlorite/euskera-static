@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (banco) + sufixo -ra de direção = banketxera, "ao banco".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ Antes de saber dar direções, você precisa do vocabulário básico para falar 
 | *botika* / *farmazia* | farmácia |
 | *ile-apaindegia* | salão de cabeleireiro |
 | *liburutegia* | biblioteca |
-| *eskola* / *ikastola* | escola |
+| *eskola* / *ikastola* | escola / escola em basco |
 | *euskaltegia* | escola de basco |
 | *eliza* | igreja |
 | *kiroldegia* | centro esportivo |

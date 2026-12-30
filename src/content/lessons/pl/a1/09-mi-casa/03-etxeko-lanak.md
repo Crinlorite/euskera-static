@@ -96,7 +96,7 @@ W tej lekcji nauczysz się podstawowych czasowników do mówienia o **etxeko lan
 
 | Czynność | Jak to powiedzieć |
 |---|---|
-| Ścielić łóżko | *ohea jantzi* |
+| Ścielić łóżko | *ohea egin* / *ohea jantzi* |
 | Zmywać naczynia | *ontziak garbitu* / *harrikoa egin* |
 | Odkurzać | *xurgagailua pasatu* |
 | Wieszać pranie | *arropa zabaldu* |

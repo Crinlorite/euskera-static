@@ -141,7 +141,7 @@ Segueix aquesta plantilla i completa-la amb les teves dades reals (o inventades,
 >
 > *Bigarrena _________ da. Bera _________ da eta _________(e)an lan egiten du. _________ solairuan bizi da. _________ da: _________ .*
 >
-> *Hirugarrena _________ da. Hau nire _________ ere bada. _________ ditu, eta _________(e)an lan egiten du. _________-rekin bizi da.*
+> *Hirugarrena _________ da. Hau nire _________ ere bada. _________ ditu, eta _________(e)an lan egiten du. _________-(r)ekin bizi da.*
 
 ## Frases connectores útils
 

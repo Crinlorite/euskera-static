@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "vou tomar". É uma forma muito comum de pedir.'
 - id: ex-tab-fb2
   type: fill-in-blank

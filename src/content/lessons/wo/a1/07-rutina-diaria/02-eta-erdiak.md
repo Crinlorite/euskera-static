@@ -106,6 +106,7 @@ Bu minit weesoo waxtu bu mat, nga jëfandikoo kàddu **WAXTU-ak eta MINIT**:
 
 | Waxtu | Euskera |
 |---|---|
+| 1:05 | **Ordu bata eta bost dira** |
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
 | 5:15 | **Bostak eta laurden dira** |

@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" o "jarraitu aurrera" — toti dus valids entà "seguís tot dret".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 | **Sartu** | sartu | entra |
 | **Irten** | irten | sortís |
 | **Zeharkatu** | zeharkatu | trauèssa |
-| **Iritsi** / **heldu** | iritsi / heldu | arriba (… arte = "enquià…") |
+| **Iritsi** / **heldu** | iritsi / heldu | arriba (…-raino = "enquià…") |
 
 > *Jo* literaument signifique "trucar", mès s'emplegue metaforicament com "dirigir-se entà": **jo ezkerrera** = "tòrce entà man esquèrra".
 

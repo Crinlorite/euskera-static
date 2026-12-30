@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Key difference between \"dago\" and \"badago\":"
   options:
-    - "dago = is; badago = there is, or “yes, it is”"
+    - "dago = is or there is; badago = “yes, there is”, “yes, it is”"
     - "there is no difference"
     - "dago is present, badago is past"
     - "badago is only plural"
   answer: 0
-  explanation: "\"Dago\" is the neutral form for \"it is\". \"Ba-\" is a \"yes\" stuck to the verb; that's why it shows up in yes/no questions (Ba al dago?) and in affirmative answers (Bai, badago), so common when saying whether there is something."
+  explanation: "\"Dago\" is the neutral form: \"it is\" or \"there is\" (Hemen taberna bat dago). \"Ba-\" is a \"yes\" stuck to the verb; that's why it shows up in yes/no questions (Ba al dago?) and in affirmative answers (Bai, badago), so common when saying whether there is something."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Once it's confirmed that it exists, it's natural to ask **where it is**, and the
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Mnemonic tip:** for *to exist*, think "**ba**" (a "yes" stuck to the verb: *badago* = "yes, there is") + dago/daude. For *to be* (located), just think of the normal *dago*/*daude*. And `-rik` appears when you ask and when you negate, always with the verb in the singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); when you state that there is something, you use *bat* or a number (*taberna bat badago*).
+> **Mnemonic tip:** for *to exist*, think "**ba**" (a "yes" stuck to the verb: *badago* = "yes, there is") + dago/daude. For *to be* (located), just think of the normal *dago*/*daude*, which can also mean "there is" (*Hemen taberna bat dago*). And `-rik` appears when you ask and when you negate, always with the verb in the singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); when you state that there is something, you use *bat* or a number (*taberna bat badago*).

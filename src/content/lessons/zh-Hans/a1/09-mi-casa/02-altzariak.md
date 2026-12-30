@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = “我有（多个东西）” — 动词 "ukan" 用于复数宾语。'
 - id: ex-09-02-fc
   type: flashcards

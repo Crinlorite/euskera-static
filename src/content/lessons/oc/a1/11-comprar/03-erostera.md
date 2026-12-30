@@ -42,6 +42,9 @@ exercises:
   - Azkenengoa
   - Nor da azkena
   - Nor da azkenekoa
+  - Nor da azkenengoa
+  - Zein da azkena
+  - Azkena nor da
   explanation: '*Azkena, mesedez?* ei era formula universau entà demanar qui ei eth darrèr en ua coa.'
 - id: ex-erostera-fb2
   type: fill-in-blank
@@ -55,6 +58,18 @@ exercises:
   - Beste ezer
   - Zerbait gehiago
   - Bertzerik
+  - Ezer gehiago
+  - Ezer gehiago nahi duzu
+  - Ezer gehiago nahi al duzu
+  - Ezer gehiago behar duzu
+  - Zerbait gehiago nahi duzu
+  - Zerbait gehiago nahi al duzu
+  - Beste zerbait nahi duzu
+  - Beste zerbait nahi al duzu
+  - Beste ezer nahi duzu
+  - Beste ezer nahi al duzu
+  - Besterik behar duzu
+  - Besterik behar al duzu
   explanation: '*Besterik?* o *Besterik nahi duzu?* — "quauquarren mès?" / "vòs quauquarren mès?"'
 - id: ex-erostera-fc
   type: flashcards

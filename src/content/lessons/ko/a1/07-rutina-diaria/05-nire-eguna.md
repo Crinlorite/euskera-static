@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = 직장. 방향을 나타내는 격인 NORA(-ra)와 함께 쓰여 *lanera* = "직장으로"가 됩니다.'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ exercises:
 
 이 템플릿에 자신의 실제 정보를 넣어 따라 해보세요. 배운 것을 익히는 가장 좋은 방법입니다:
 
-1. **몇 시에 잠에서 깨나요:** *Goizeko ___etan esnatzen naiz.*
+1. **몇 시에 잠에서 깨나요:** *Goizeko ___ esnatzen naiz.*
 2. **일어나서 무엇을 하나요:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **직장이나 학교에 어떻게 가나요:** *... oinez / autoz / autobusez joaten naiz.*
 4. **오후에 무엇을 하나요:** *Arratsaldean ...*
-5. **몇 시에 저녁을 먹고 잠자리에 드나요:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **몇 시에 저녁을 먹고 잠자리에 드나요:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## 연결에 유용한 표현
 

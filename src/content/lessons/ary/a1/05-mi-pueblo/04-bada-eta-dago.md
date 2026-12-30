@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "الفرق المهم بين \"dago\" و\"badago\":"
   options:
-    - "dago = كاين فشي بلاصة؛ badago = كاين (موجود)، ولا «إيه، كاين»"
+    - "dago = كاين فشي بلاصة ولا كاين؛ badago = «إيه، كاين»"
     - "ما كاين حتى فرق"
     - "dago هي الحاضر، badago هي الماضي"
     - "badago غير للجمع"
   answer: 0
-  explanation: "\"Dago\" هي الشكل العادي \"كاين فـ/موجود فـ\" (المكان). \"Ba-\" هي \"إيه\" ملصوقة بالفعل؛ على هادشي كتبان فأسئلة إيه ولا لا (Ba al dago?) وفالجواب بالإيجاب (Bai, badago)، وهادشي كيتقال بزاف ملي كتقول واش كاين شي حاجة."
+  explanation: "\"Dago\" هي الشكل العادي \"كاين فـ/موجود فـ\" (المكان)، وحتى \"كاين\" (Hemen taberna bat dago). \"Ba-\" هي \"إيه\" ملصوقة بالفعل؛ على هادشي كتبان فأسئلة إيه ولا لا (Ba al dago?) وفالجواب بالإيجاب (Bai, badago)، وهادشي كيتقال بزاف ملي كتقول واش كاين شي حاجة."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **حيلة باش تفكر:** للوجود فكر فـ "**ba**" ("إيه" ملصوقة بالفعل: *badago* = "إيه كاين") + dago/daude. للبلاصة فكر غير فـ *dago*/*daude* العاديين. و`-rik` كتبان فالسؤال وفالنفي، ديما والفعل فالمفرد (*Ba al dago tabernarik?*، *Ez dago tabernarik*)؛ وملي تأكد كنستعملو *bat* ولا عدد (*taberna bat badago*).
+> **حيلة باش تفكر:** للوجود فكر فـ "**ba**" ("إيه" ملصوقة بالفعل: *badago* = "إيه كاين") + dago/daude. للبلاصة فكر غير فـ *dago*/*daude* العاديين، اللي كيعنيو حتى "كاين" (*Hemen taberna bat dago*). و`-rik` كتبان فالسؤال وفالنفي، ديما والفعل فالمفرد (*Ba al dago tabernarik?*، *Ez dago tabernarik*)؛ وملي تأكد كنستعملو *bat* ولا عدد (*taberna bat badago*).

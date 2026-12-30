@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "tomarei". É unha maneira moi común de pedir.'
 - id: ex-tab-fb2
   type: fill-in-blank

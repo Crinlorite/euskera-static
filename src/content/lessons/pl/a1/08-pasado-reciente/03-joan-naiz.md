@@ -93,7 +93,7 @@ exercises:
     es: byłem/byłam
 ---
 
-**Czasowniki nieprzechodnie** to te, które **nie mają dopełnienia bliższego**: nikt nie *budzi czegoś* ani nie *idzie czegoś* — po prostu *budzi się*, *idzie*, *przychodzi*. W języku baskijskim te czasowniki używają czasownika posiłkowego **izan** (naiz, zara, da…). W czasie przeszłym niedawnym wzór jest następujący:
+**Czasowniki nieprzechodnie** to te, które **nie mają dopełnienia bliższego**: nikt nie *idzie czegoś* — po prostu *budzi się*, *idzie*, *przychodzi*. W języku baskijskim te czasowniki używają czasownika posiłkowego **izan** (naiz, zara, da…). W czasie przeszłym niedawnym wzór jest następujący:
 
 > **imiesłów + naiz/zara/da/gara/zarete/dira**
 

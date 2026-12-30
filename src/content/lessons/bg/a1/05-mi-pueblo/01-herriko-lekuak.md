@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (банка) + наставката за посока -ra = banketxera, "към банката".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | аптека |
 | *ile-apaindegia* | фризьорски салон |
 | *liburutegia* | библиотека |
-| *eskola* / *ikastola* | училище |
+| *eskola* / *ikastola* | училище / училище на баски език |
 | *euskaltegia* | школа по баски |
 | *eliza* | църква |
 | *kiroldegia* | спортна зала |

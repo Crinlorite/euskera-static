@@ -96,7 +96,7 @@ exercises:
 
 | 家事 | 言い方 |
 |---|---|
-| ベッドを整える | *ohea jantzi* |
+| ベッドを整える | *ohea egin* / *ohea jantzi* |
 | 皿を洗う | *ontziak garbitu* / *harrikoa egin* |
 | 掃除機をかける | *xurgagailua pasatu* |
 | 洗濯物を干す | *arropa zabaldu* |

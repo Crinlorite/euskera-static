@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "باش تسول واش عندهم شي منتوج: \"واش عندكم الحليب؟\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "سؤال على الوجود مع مفعول غير محدد = partitif **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ exercises:
 | **Barazkiak** (الخضرة) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (الفواكه) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (اللحم) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (الحوت) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (الحوت) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (مشتقات الحليب) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (حوايج أخرى) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ exercises:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

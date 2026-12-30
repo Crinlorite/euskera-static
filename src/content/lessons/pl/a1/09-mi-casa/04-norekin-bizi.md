@@ -41,6 +41,7 @@ exercises:
   prompt: Mieszkam z rodzicami = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'W liczbie mnogiej sufiks to „-ekin”: guraso + -ekin = gurasoekin (z rodzicami).'
 - id: ex-09-04-mc2
   type: multiple-choice

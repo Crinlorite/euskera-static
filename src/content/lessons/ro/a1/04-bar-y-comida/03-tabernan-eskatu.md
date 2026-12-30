@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "voi lua". Este un mod foarte comun de a comanda.'
 - id: ex-tab-fb2
   type: fill-in-blank

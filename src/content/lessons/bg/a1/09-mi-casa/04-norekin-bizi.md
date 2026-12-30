@@ -35,6 +35,7 @@ exercises:
   prompt: Живея с родителите си = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'В множествено число наставката е "-ekin": guraso + -ekin = gurasoekin (с родителите).'
 - id: ex-09-04-mc2
   type: multiple-choice

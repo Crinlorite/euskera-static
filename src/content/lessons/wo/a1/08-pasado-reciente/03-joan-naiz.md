@@ -93,7 +93,7 @@ exercises:
     es: nekk naa
 ---
 
-**Jëf yu amul obje (intransitif)** ñooy yi **amul obje (objet)**: kenn *du yewwal lenn* walla *du dem lenn* — dafay *yewwu* rekk, *dem*, *ñëw*. Ci euskera, jëf yii dañuy jëfandikoo jëf ju taxaw (auxiliaire) **izan** (naiz, zara, da…). Ci pase bu jege (passé récent) kàddu gi:
+**Jëf yu amul obje (intransitif)** ñooy yi **amul obje (objet)**: kenn *du dem lenn* — dafay *yewwu* rekk, *dem*, *ñëw*. Ci euskera, jëf yii dañuy jëfandikoo jëf ju taxaw (auxiliaire) **izan** (naiz, zara, da…). Ci pase bu jege (passé récent) kàddu gi:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

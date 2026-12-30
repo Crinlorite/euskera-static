@@ -124,7 +124,7 @@ Per dir "tinc gana" / "tinc set" en basc, el més senzill és fer servir el verb
 - **Maialen gose da.** — Maialen té gana.
 - **Gu egarri gara.** — Nosaltres tenim set.
 
-> Aquesta construcció et pot sorprendre. En basc, les sensacions físiques com la gana, la set o la son s'expressen sovint amb *izan* + adjectiu, com si fossin un estat de ser. També ho veuràs amb *logura naiz* (tinc son). Compte: "tinc fred" no segueix aquest patró — es diu *hotzak nago*, amb *egon*.
+> Aquesta construcció et pot sorprendre. En basc, les sensacions físiques com la gana, la set o la son s'expressen sovint amb *gose / egarri* + *izan*, com si fossin un estat de ser. També ho veuràs amb *logura naiz* (tinc son). Compte: "tinc fred" no segueix aquest patró — es diu *hotzak nago*, amb *egon*.
 
 ## Frases típiques
 

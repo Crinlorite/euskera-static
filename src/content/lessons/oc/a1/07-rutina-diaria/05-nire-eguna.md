@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = trabalh. Damb eth cas NORA (-ra, direccion): *lanera* = "ath trabalh".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Traduccion aproximada:
 
 Seguís aguest modèl damb era tua informacion reau. Ei era melhor manèra de fixar çò aprés:
 
-1. **A quina ora te desvelhes:** *Goizeko ___etan esnatzen naiz.*
+1. **A quina ora te desvelhes:** *Goizeko ___ esnatzen naiz.*
 2. **Qué hès en lhèuar-te:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Cossí vas ath trabalh o a estudiar:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Qué hès peth vrèspe:** *Arratsaldean ...*
-5. **A quina ora sopes e te gites:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **A quina ora sopes e te gites:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Frases utiles entà enlaçar
 

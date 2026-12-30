@@ -20,7 +20,7 @@ exercises:
   - شحال كيوزن؟
   - شحال كاين؟
   answer: 0
-  explanation: '*zenbat* = شحال؛ *balio* = كيسوا/كيسوم؛ *du* = "عندو/كيسوا هو/هي".'
+  explanation: '*zenbat* = شحال؛ *balio du* = كيسوا/كيسوم.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: كيفاش كنقولو "عشرين" بالباسكية؟
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'ملي كتكون "بزاف ديال الحوايج" غالباً كنستعملو *ditut*، و*dut* حتى هي صحيحة.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ exercises:
 | *Zenbat dira denera?* | شحال فالمجموع؟ |
 | *Pagatu daiteke?* | واش نقدر نخلص؟ |
 
-> **Zenbat** هي "شحال" — شفتيها من قبل فـ *Zenbat urte dituzu?* ("شحال فعمرك؟"). **Balio** = "كيسوا / بشحال".
+> **Zenbat** هي "شحال" — شفتيها من قبل فـ *Zenbat urte dituzu?* ("شحال فعمرك؟"). **Balio du** = "كيسوا / بشحال".
 
 ## الأرقام حتى لـ 20 (تذكير)
 

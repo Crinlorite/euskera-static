@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" walla "jarraitu aurrera" — ñoom ñaar baax nañu ngir "kontine ci jub".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 | **Sartu** | sartu | dugg |
 | **Irten** | irten | génn |
 | **Zeharkatu** | zeharkatu | jàll |
-| **Iritsi** / **heldu** | iritsi / heldu | àgg (… arte = "ba") |
+| **Iritsi** / **heldu** | iritsi / heldu | àgg (…-raino = "ba") |
 
 > *Jo* baat ak baat maanaam mooy "dóor", waaye dees na ko jëfandikoo ni "jëme ci": **jo ezkerrera** = "wëlbatil ci càmmoñ".
 

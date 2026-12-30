@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "у меня есть (несколько предметов)" — глагол "ukan" с объектом во множественном числе.'
 - id: ex-09-02-fc
   type: flashcards

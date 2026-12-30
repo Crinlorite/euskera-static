@@ -52,6 +52,7 @@ exercises:
   - logela
   - gela
   - ganbera
+  - lotegia
   explanation: '"Logela" = "lo" (сон) + "gela" (комната).'
 - id: ex-09-01-fc
   type: flashcards

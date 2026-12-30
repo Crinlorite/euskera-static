@@ -111,7 +111,7 @@ Kàddu bi mooy: **baat biy melal + mel + bat (mesedez)**. Baat biy melal (li ci 
 - *Txistor **errazio bat** hartuko dugu.* — Dinanu jël benn rasiyoŋu txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Sandëwiic bu boole, ngir Yàlla.
 
-> Boo laajee ngir séddoo, jëfandikool **dugu** ("am nanu / jël nanu") walla **hartuko dugu** ("dinanu jël"). Ci mbooloo, lu bare mooy laaj ay rasiyoŋ ngir ñoom ñépp.
+> Boo laajee ngir séddoo, jëfandikool **hartuko dugu** ("dinanu jël"). Ci mbooloo, lu bare mooy laaj ay rasiyoŋ ngir ñoom ñépp.
 
 ## Soppi ak xool
 

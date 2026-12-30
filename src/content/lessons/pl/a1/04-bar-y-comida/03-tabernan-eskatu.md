@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = „wezmę”. To bardzo powszechny sposób zamawiania.'
 - id: ex-tab-fb2
   type: fill-in-blank

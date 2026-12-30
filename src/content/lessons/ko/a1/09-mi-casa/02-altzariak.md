@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = ''나는 (여러 개를) 가지고 있다'' — 복수 목적어를 받는 동사 "ukan"입니다.'
 - id: ex-09-02-fc
   type: flashcards

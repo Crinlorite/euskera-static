@@ -41,6 +41,7 @@ exercises:
   - lana
   - Lana
   - beharra
+  - lan egin behar
   explanation: '*Lana dut / lan egin behar dut* — “我有工作 / 我必须工作”。'
 - id: ex-laf-fb2
   type: fill-in-blank
@@ -49,6 +50,8 @@ exercises:
   - Bederatzietan
   - bederatzietan
   - '21:00etan'
+  - '09:00etan'
+  - 9etan
   explanation: '*Bederatzietan* — “九点”（表示时间，使用复数方位格）。'
 - id: ex-laf-fc
   type: flashcards

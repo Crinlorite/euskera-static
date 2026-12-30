@@ -24,7 +24,7 @@ exercises:
   - id: ex-tab-fb1
     type: fill-in-blank
     prompt: '"Tomaré un cortado" = Ebakia ___ ___.'
-    answers: [hartuko dut, edango dut]
+    answers: [hartuko dut, edango dut, edanen dut]
     explanation: '*hartuko dut* = "tomaré". Es una manera muy común de pedir.'
   - id: ex-tab-fb2
     type: fill-in-blank

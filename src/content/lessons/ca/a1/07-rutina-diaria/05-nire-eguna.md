@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = feina. Amb el cas NORA (-ra, direcció): *lanera* = "a la feina".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Traducció aproximada:
 
 Segueix aquesta plantilla amb la teva informació real. És la millor manera de consolidar el que has après:
 
-1. **A quina hora et despertes:** *Goizeko ___etan esnatzen naiz.*
+1. **A quina hora et despertes:** *Goizeko ___ esnatzen naiz.*
 2. **Què fas en aixecar-te:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Com vas a la feina o a estudiar:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Què fas a la tarda:** *Arratsaldean ...*
-5. **A quina hora sopes i te'n vas al llit:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **A quina hora sopes i te'n vas al llit:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Frases útils per enllaçar
 

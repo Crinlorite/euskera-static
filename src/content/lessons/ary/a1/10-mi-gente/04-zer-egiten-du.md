@@ -27,7 +27,7 @@ exercises:
   prompt: ساكن فـ Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = ساكن/عايش (حرفيا: "هو عايش"). للشخص الأول غادي تكون "bizi naiz".'
+  explanation: '"Bizi da" = ساكن/عايش. للشخص الأول غادي تكون "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — شمن خدمة كتناسب أكثر؟"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = عندو (الشخص الثالث، مفعول به فالجمع — العوام كيتحسبو بالجمع).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ exercises:
 | euskaltegia (مدرسة ديال الباسكية) | *euskaltegi**an** lan egiten du* |
 | etxean (فالدار) | *etxean lan egiten du* |
 
-> عقل: إلا كانت الكلمة كتسالي بـ `-a` أصلية (tabern**a**)، كتبقى → *tabernan*. إلا كانت كتسالي بحرف ساكن (Madril)، كتزيد `-e-` → *Madrilen*.
+> عقل: إلا كانت الكلمة كتسالي بـ `-a` أصلية (tabern**a**)، كتبقى → *tabernan*. إلا كانت كتسالي بحرف ساكن (hotel)، كتزيد `-e-` → *hotelean*.
 
 ## المهنة + البلاصة = صورة كاملة
 

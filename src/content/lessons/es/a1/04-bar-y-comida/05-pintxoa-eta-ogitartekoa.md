@@ -98,7 +98,7 @@ La fórmula es: **descriptor + formato + bat (mesedez)**. El descriptor (lo que 
 - *Txistor **errazio bat** hartuko dugu.* — Tomaremos una ración de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un bocadillo mixto, por favor.
 
-> Cuando pides para compartir, usas **dugu** ("tenemos / tomamos nosotros") o **hartuko dugu** ("tomaremos"). En grupo es muy común pedir varias raciones para todos.
+> Cuando pides para compartir, usas **hartuko dugu** ("tomaremos"). En grupo es muy común pedir varias raciones para todos.
 
 ## Variantes y matices
 

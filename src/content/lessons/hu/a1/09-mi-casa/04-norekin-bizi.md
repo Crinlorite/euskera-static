@@ -35,6 +35,7 @@ exercises:
   prompt: A szüleimmel élek = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'Többes számban a toldalék "-ekin": guraso + -ekin = gurasoekin (a szülőkkel).'
 - id: ex-09-04-mc2
   type: multiple-choice

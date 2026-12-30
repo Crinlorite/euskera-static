@@ -93,7 +93,7 @@ exercises:
     es: estuvi
 ---
 
-Los **verbos intransitivos** son los que **nun lleven oxetu**: naide *espierta daqué* o *va daqué* — ún cenciellamente *espiértase*, *va*, *vien*. N'eusquera, estos verbos usen l'auxiliar **izan** (naiz, zara, da…). Nel pasáu recién la fórmula ye:
+Los **verbos intransitivos** son los que **nun lleven oxetu**: naide *va daqué* — ún cenciellamente *espiértase*, *va*, *vien*. N'eusquera, estos verbos usen l'auxiliar **izan** (naiz, zara, da…). Nel pasáu recién la fórmula ye:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

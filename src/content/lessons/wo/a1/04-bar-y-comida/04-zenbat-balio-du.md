@@ -20,7 +20,7 @@ exercises:
   - Ñaata la diis?
   - Ñaata lañu fi?
   answer: 0
-  explanation: '*zenbat* = ñaata; *balio* = jar; *du* = "am na" (moom).'
+  explanation: '*zenbat* = ñaata; *balio du* = jar.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Naka ñu waxe "ñaar-fukk" ci euskera?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Ci "ay yëf yu bare" li gëna bari mooy *ditut*; *dut* itam baax na.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Ngir laaj njëg ci euskera te dégg li ñu lay wax boo dee fey, soxla nga ñaari
 | *Zenbat dira denera?* | Ñaata la lépp? |
 | *Pagatu daiteke?* | Ndax mën nañu fey? |
 
-> **Zenbat** mooy "ñaata" — gis nga ko ak *Zenbat urte dituzu?* ("Ñaata at nga am?"). **Balio** = "jar".
+> **Zenbat** mooy "ñaata" — gis nga ko ak *Zenbat urte dituzu?* ("Ñaata at nga am?"). **Balio du** = "jar".
 
 ## Lim yi ba 20 (fàttaliku)
 

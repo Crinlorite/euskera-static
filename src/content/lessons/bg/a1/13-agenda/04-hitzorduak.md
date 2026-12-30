@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "около", "към". *Bederatziak aldera* — "към девет".'
 - id: ex-hit-fc
   type: flashcards

@@ -96,7 +96,7 @@ exercises:
 
 | 집안일 | 표현 |
 |---|---|
-| 침대 정리하기 | *ohea jantzi* |
+| 침대 정리하기 | *ohea egin* / *ohea jantzi* |
 | 설거지하기 | *ontziak garbitu* / *harrikoa egin* |
 | 진공청소기 돌리기 | *xurgagailua pasatu* |
 | 빨래 널기 | *arropa zabaldu* |

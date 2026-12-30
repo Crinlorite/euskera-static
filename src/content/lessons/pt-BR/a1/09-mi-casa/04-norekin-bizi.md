@@ -35,6 +35,7 @@ exercises:
   prompt: Moro com meus pais = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'No plural, o sufixo é "-ekin": guraso + -ekin = gurasoekin (com os pais).'
 - id: ex-09-04-mc2
   type: multiple-choice

@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = خدمة. مع الحالة NORA (-ra، الاتجاه): *lanera* = "للخدمة".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ exercises:
 
 تبّع هاد النموذج بالمعلومات ديالك الحقيقية. هادي أحسن طريقة باش تثبت داكشي اللي تعلمتي:
 
-1. **فوقاش كتفيق:** *Goizeko ___etan esnatzen naiz.*
+1. **فوقاش كتفيق:** *Goizeko ___ esnatzen naiz.*
 2. **شنو كدير ملي كتناض:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **كيفاش كتمشي للخدمة ولا للقراية:** *... oinez / autoz / autobusez joaten naiz.*
 4. **شنو كدير فالعشية:** *Arratsaldean ...*
-5. **فوقاش كتعشا وكتنعس:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **فوقاش كتعشا وكتنعس:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## جمل مفيدة للربط
 

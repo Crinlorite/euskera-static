@@ -29,7 +29,7 @@ exercises:
   - id: ex-ive-fb2
     type: fill-in-blank
     prompt: 'Hoy mi padre está nervioso (estado de hoy) = Gaur nire aita urduri ___.'
-    answers: [dago]
+    answers: [dago, dabil]
     explanation: 'Estado pasajero → *egon*: *dago*. Y nota cómo el adjetivo pierde la `-a`.'
   - id: ex-ive-fb3
     type: fill-in-blank
@@ -86,7 +86,7 @@ Mira cómo cambia la palabra elegida según hables de cualidad o de estado:
 ## Trucos para acertar
 
 1. **¿Le pasa hoy o es así siempre?** Si es de un momento puntual → *egon*. Si es su manera de ser → *izan*.
-2. **¿La palabra termina en `-ik`, `-ta`, o es un adverbio (`ondo`, `gaizki`)?** Casi siempre va con *egon*.
+2. **¿La palabra termina en `-ik`, `-tuta`, `-duta`, o es un adverbio (`ondo`, `gaizki`)?** Casi siempre va con *egon*.
 3. **¿Estoy describiendo un rasgo físico permanente (alto, gordo, joven)?** Va con *izan* + `-a`.
 
 ## Casos típicos de A1

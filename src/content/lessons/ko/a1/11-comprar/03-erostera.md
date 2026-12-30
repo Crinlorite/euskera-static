@@ -42,6 +42,9 @@ exercises:
   - Azkenengoa
   - Nor da azkena
   - Nor da azkenekoa
+  - Nor da azkenengoa
+  - Zein da azkena
+  - Azkena nor da
   explanation: '*Azkena, mesedez?*는 줄에서 누가 마지막인지 물어볼 때 보편적으로 사용하는 표현입니다.'
 - id: ex-erostera-fb2
   type: fill-in-blank
@@ -55,6 +58,18 @@ exercises:
   - Beste ezer
   - Zerbait gehiago
   - Bertzerik
+  - Ezer gehiago
+  - Ezer gehiago nahi duzu
+  - Ezer gehiago nahi al duzu
+  - Ezer gehiago behar duzu
+  - Zerbait gehiago nahi duzu
+  - Zerbait gehiago nahi al duzu
+  - Beste zerbait nahi duzu
+  - Beste zerbait nahi al duzu
+  - Beste ezer nahi duzu
+  - Beste ezer nahi al duzu
+  - Besterik behar duzu
+  - Besterik behar al duzu
   explanation: '*Besterik?* 또는 *Besterik nahi duzu?* — "더 필요한 거 있으세요?" / "더 원하세요?"'
 - id: ex-erostera-fc
   type: flashcards

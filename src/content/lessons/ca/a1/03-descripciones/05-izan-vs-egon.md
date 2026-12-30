@@ -43,6 +43,7 @@ exercises:
   prompt: Avui el meu pare està nerviós (estat d'avui) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Estat passatger → *egon*: *dago*. I fixa''t com l''adjectiu perd la `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Mira com canvia la paraula triada segons si parles de qualitat o d'estat:
 ## Trucs per encertar-la
 
 1. **Li passa avui o és així sempre?** Si és un moment puntual → *egon*. Si és la seva manera de ser → *izan*.
-2. **La paraula acaba en `-ik`, `-ta`, o és un adverbi (`ondo`, `gaizki`)?** Gairebé sempre va amb *egon*.
+2. **La paraula acaba en `-ik`, `-tuta`, `-duta`, o és un adverbi (`ondo`, `gaizki`)?** Gairebé sempre va amb *egon*.
 3. **Estic descrivint un tret físic permanent (alt, gras, jove)?** Va amb *izan* + `-a`.
 
 ## Casos típics d'A1

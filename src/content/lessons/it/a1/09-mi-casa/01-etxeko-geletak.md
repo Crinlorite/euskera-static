@@ -52,6 +52,7 @@ exercises:
   - logela
   - gela
   - ganbera
+  - lotegia
   explanation: '"Logela" = "lo" (sonno) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards

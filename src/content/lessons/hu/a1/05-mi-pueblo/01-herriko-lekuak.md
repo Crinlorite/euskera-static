@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (bank) + az irányt jelölő -ra toldalék = banketxera, "a bankba".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ Mielőtt útbaigazítást tudnál adni, szükséged van az alapszókincsre, hogy
 | *botika* / *farmazia* | gyógyszertár |
 | *ile-apaindegia* | fodrászat |
 | *liburutegia* | könyvtár |
-| *eskola* / *ikastola* | iskola |
+| *eskola* / *ikastola* | iskola / baszk nyelvű iskola |
 | *euskaltegia* | baszk nyelviskola |
 | *eliza* | templom |
 | *kiroldegia* | sportcsarnok |

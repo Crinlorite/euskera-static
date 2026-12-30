@@ -139,7 +139,7 @@ Ez a lecke **kibővíti** azokat a foglalkozásokat, amelyeket a személyleírá
 Ha jobban megnézed, sok foglalkozásnévnek jellegzetes toldaléka van:
 
 - **`-ari` / `-lari`** → "aki …-val foglalkozik": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "aki …-t csinál": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "aki …-t csinál": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "…-nak az őre": *erizain* (a betegek gondozója = ápoló), *atezaina* (portás).
 - **`-tzaile`** → termékeny alak: *saltzailea* (eladó), *suhiltzailea* (tűzoltó).
 

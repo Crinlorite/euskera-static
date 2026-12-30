@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: “*Lan*” = 工作。加上向格(NORA)（*-ra*，表示方向）：*lanera* = “去上班”。
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ exercises:
 
 用你自己的真实信息来填写这个模板。这是巩固所学知识的最好方法：
 
-1. **你几点醒来：** *Goizeko ___etan esnatzen naiz.*
+1. **你几点醒来：** *Goizeko ___ esnatzen naiz.*
 2. **起床后做什么：** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **怎么去上班或上学：** *... oinez / autoz / autobusez joaten naiz.*
 4. **下午做什么：** *Arratsaldean ...*
-5. **几点吃晚饭和睡觉：** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **几点吃晚饭和睡觉：** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## 用于衔接的常用短语
 

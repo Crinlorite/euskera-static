@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "حوالي"، "تقريبًا". *Bederatziak aldera* — "حوالي التاسعة".'
 - id: ex-hit-fc
   type: flashcards

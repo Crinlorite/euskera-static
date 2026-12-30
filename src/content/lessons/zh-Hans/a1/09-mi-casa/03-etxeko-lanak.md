@@ -96,7 +96,7 @@ exercises:
 
 | 家务 | 说法 |
 |---|---|
-| 铺床 | *ohea jantzi* |
+| 铺床 | *ohea egin* / *ohea jantzi* |
 | 洗碗 | *ontziak garbitu* / *harrikoa egin* |
 | 吸尘 | *xurgagailua pasatu* |
 | 晾衣服 | *arropa zabaldu* |

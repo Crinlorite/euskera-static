@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "물건이 있는지 물어볼 때: '우유 있나요?' = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "불특정 목적어의 존재 여부를 묻는 질문 = 부분격 **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ exercises:
 | **Barazkiak** (채소) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (과일) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (고기) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (생선) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (생선) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (유제품) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (기타) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ exercises:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Diferencia clave ente \"dago\" y \"badago\":"
   options:
-    - "dago = ta; badago = hai, o «sí, ta»"
+    - "dago = ta o hai; badago = «sí, hai», «sí, ta»"
     - "nun hai diferencia"
     - "dago ye presente, badago ye pasáu"
     - "badago ye solo plural"
   answer: 0
-  explanation: "\"Dago\" ye la forma neutra \"ta\". \"Ba-\" ye un \"sí\" pegáu al verbu; por eso apaez en preguntes de sí o non (Ba al dago?) y en respuestes afirmatives (Bai, badago), tan frecuentes al dicir si hai daqué."
+  explanation: "\"Dago\" ye la forma neutra: \"ta\" o \"hai\" (Hemen taberna bat dago). \"Ba-\" ye un \"sí\" pegáu al verbu; por eso apaez en preguntes de sí o non (Ba al dago?) y en respuestes afirmatives (Bai, badago), tan frecuentes al dicir si hai daqué."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Una vez que te confirmen qu'esiste, lo natural ye preguntar **ónde ta**, y ehí
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Trucu mnemotécnicu:** pa *esistir* piensa "**ba**" (un "sí" pegáu al verbu: *badago* = "sí hai") + dago/daude. Pa *tar* piensa solo en *dago*/*daude* normales. Y el `-rik` apaez al preguntar y al negar, siempre col verbu en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); al afirmar úsase *bat* o un númberu (*taberna bat badago*).
+> **Trucu mnemotécnicu:** pa *esistir* piensa "**ba**" (un "sí" pegáu al verbu: *badago* = "sí hai") + dago/daude. Pa *tar* piensa solo en *dago*/*daude* normales, que tamién valen pa "hai" (*Hemen taberna bat dago*). Y el `-rik` apaez al preguntar y al negar, siempre col verbu en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); al afirmar úsase *bat* o un númberu (*taberna bat badago*).

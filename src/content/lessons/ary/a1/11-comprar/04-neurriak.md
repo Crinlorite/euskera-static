@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (كثر) و *gutxiago* (قل) هوما جوج كلمات أساسية باش تنظم الكميات.'
 - id: ex-neur-fc
   type: flashcards

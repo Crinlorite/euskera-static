@@ -91,7 +91,7 @@ exercises:
     es: sunt (ei/ele)
 ---
 
-Cunoști deja sufixul **`-(e)an`** din lecția „Unde locuiești” (*Bilbon bizi naiz*). Aici îl aplicăm la cartier: unde se află fiecare lucru.
+Cunoști deja sufixul **`-(e)n`** din lecția „Unde locuiești” (*Bilbon bizi naiz*). Aici îl aplicăm la cartier: unde se află fiecare lucru.
 
 ## Întrebarea: Non dago…?
 

@@ -111,7 +111,7 @@ The formula is: **descriptor + format + bat (mesedez)**. The descriptor (the fil
 - *Txistor **errazio bat** hartuko dugu.* — We'll have a portion of txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — A ham and cheese sandwich, please.
 
-> When you order to share, you use **dugu** ("we have / we're having") or **hartuko dugu** ("we will have"). In a group, it's very common to order several portions for everyone.
+> When you order to share, you use **hartuko dugu** ("we will have"). In a group, it's very common to order several portions for everyone.
 
 ## Variations and nuances
 

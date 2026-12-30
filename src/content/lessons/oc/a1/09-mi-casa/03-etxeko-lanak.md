@@ -96,7 +96,7 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 | Trabalh | Com se ditz |
 |---|---|
-| Hèr eth lheit | *ohea jantzi* |
+| Hèr eth lheit | *ohea egin* / *ohea jantzi* |
 | Lauar es plats | *ontziak garbitu* / *harrikoa egin* |
 | Passar er aspirador | *xurgagailua pasatu* |
 | Esténer era ròba | *arropa zabaldu* |

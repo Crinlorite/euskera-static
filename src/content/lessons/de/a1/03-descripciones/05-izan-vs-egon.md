@@ -43,6 +43,7 @@ exercises:
   prompt: Heute ist mein Vater nervös (heutiger Zustand) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Vorübergehender Zustand → *egon*: *dago*. Und beachte, wie das Adjektiv das `-a` verliert.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Schau, wie sich das gewählte Wort ändert, je nachdem, ob du über eine Eigensc
 ## Tricks, um es richtig zu machen
 
 1. **Passiert das heute oder ist die Person immer so?** Wenn es ein bestimmter Moment ist → *egon*. Wenn es ihre/seine Art ist → *izan*.
-2. **Endet das Wort auf `-ik`, `-ta` oder ist es ein Adverb (`ondo`, `gaizki`)?** Es wird fast immer mit *egon* verwendet.
+2. **Endet das Wort auf `-ik`, `-tuta`, `-duta` oder ist es ein Adverb (`ondo`, `gaizki`)?** Es wird fast immer mit *egon* verwendet.
 3. **Beschreibe ich ein dauerhaftes körperliches Merkmal (groß, dick, jung)?** Das geht mit *izan* + `-a`.
 
 ## Typische A1-Fälle

@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Pirítóst és kávét reggeliztem = Tostadak eta kafea ___ ___ (írd be: particípium + segédige az \"én\" személyhez)."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "\"Több dolog elfogyasztásához\" a *ditut* alakot használjuk (az ukan többes számú segédigéje): *hartu/jan ditut*. A *gosaldu ditut* is jó."
+  explanation: "\"Több dolog elfogyasztásához\" a *ditut* alakot használjuk (az ukan többes számú segédigéje): *hartu ditut*. A *gosaldu ditut* is jó."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Gyalog mentem az euskaltegibe = Euskaltegira oinez ___ ___ (írd be: particípium + segédige).'
@@ -80,12 +80,12 @@ Ez a lecke az egység teljes anyagát összefogja: a közelmúltat a két segéd
 
 A nap elmeséléséhez kövesd ezt az utat:
 
-1. **Mikor ébredtél** → *Gaur ___etan esnatu naiz.*
+1. **Mikor ébredtél** → *Gaur ___ esnatu naiz.*
 2. **Mit csináltál délelőtt** → *Goizean ...*
 3. **Hogyan mentél valahova** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Mit ettél / ittál** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Mit ettél / ittál** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Mit csináltál délután** → *Arratsaldean ...*
-6. **Mikor és hogyan feküdtél le** → *Gauean ___etan oheratu naiz.*
+6. **Mikor és hogyan feküdtél le** → *Gauean ___ oheratu naiz.*
 
 ## Minta: Maialen napja
 
@@ -110,7 +110,7 @@ Hozzávetőleges fordítás:
 
 Kövesd ugyanezt a sablont a saját valódi adataiddal. Írás közben ellenőrizd ezt a két dolgot:
 
-1. **Tárgyas vagy tárgyatlan az ige?** Ha van tárgya → *dut/duzu/du…* (az alany -k végződéssel). Ha nincs → *naiz/zara/da…*
+1. **Tárgyas vagy tárgyatlan az ige?** Ha van tárgya → *dut/duzu/du…* (az alany -k végződéssel). Ha nincs → *naiz/zara/da…*. Vigyázat: *gosaldu*, *bazkaldu*, *afaldu* és az *egin* igék (*lan egin*, *hitz egin*) tárgy nélkül is *dut* alakkal állnak.
 2. **Szokásos vagy közelmúltbeli a cselekvés?** Szokásos = *-tzen/-ten + segédige*. Közelmúlt = toldalék nélküli particípium + segédige.
 
 ## Elkerülendő tipikus hibák

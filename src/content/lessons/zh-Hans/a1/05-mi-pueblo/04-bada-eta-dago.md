@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "\"dago\" 和 \"badago\" 的关键区别是："
   options:
-    - "dago = 在；badago = 有，或“是的，在”"
+    - "dago = 在，或有；badago = “是的，有”、“是的，在”"
     - "没有区别"
     - "dago 是现在时，badago 是过去时"
     - "badago 只用于复数"
   answer: 0
-  explanation: "\"Dago\" 是中性形式，意为“在”。“Ba-” 是贴在动词上的一个“是”；因此它出现在是非问句（Ba al dago?）和肯定回答（Bai, badago）中，在说某物是否存在时非常常见。"
+  explanation: "\"Dago\" 是中性形式，意为“在”或“有”（Hemen taberna bat dago）。“Ba-” 是贴在动词上的一个“是”；因此它出现在是非问句（Ba al dago?）和肯定回答（Bai, badago）中，在说某物是否存在时非常常见。"
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **记忆技巧**：表示*存在*时，可以想成是 “**ba**”（贴在动词上的一个“是”：*badago* = “确实有”）+ dago/daude。表示*位于*时，就只用普通的 *dago*/*daude*。而 `-rik` 出现在提问和否定中，动词始终用单数（*Ba al dago tabernarik?*、*Ez dago tabernarik*）；肯定时用 *bat* 或数字（*taberna bat badago*）。
+> **记忆技巧**：表示*存在*时，可以想成是 “**ba**”（贴在动词上的一个“是”：*badago* = “确实有”）+ dago/daude。表示*位于*时，就只用普通的 *dago*/*daude*；它们也可以表示“有”（*Hemen taberna bat dago*）。而 `-rik` 出现在提问和否定中，动词始终用单数（*Ba al dago tabernarik?*、*Ez dago tabernarik*）；肯定时用 *bat* 或数字（*taberna bat badago*）。

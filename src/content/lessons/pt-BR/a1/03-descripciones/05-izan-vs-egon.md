@@ -43,6 +43,7 @@ exercises:
   prompt: Hoje meu pai está nervoso (estado de hoje) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Estado passageiro → *egon*: *dago*. E repare como o adjetivo perde o `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Veja como muda a palavra escolhida conforme você fale de qualidade ou de estado
 ## Truques para acertar
 
 1. **Acontece com a pessoa hoje ou ela é assim sempre?** Se é de um momento pontual → *egon*. Se é o jeito de ser dela → *izan*.
-2. **A palavra termina em `-ik`, `-ta`, ou é um advérbio (`ondo`, `gaizki`)?** Quase sempre vai com *egon*.
+2. **A palavra termina em `-ik`, `-tuta`, `-duta`, ou é um advérbio (`ondo`, `gaizki`)?** Quase sempre vai com *egon*.
 3. **Estou descrevendo um traço físico permanente (alto, gordo, jovem)?** Vai com *izan* + `-a`.
 
 ## Casos típicos de A1

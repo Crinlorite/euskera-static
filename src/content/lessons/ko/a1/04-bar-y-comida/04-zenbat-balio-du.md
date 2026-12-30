@@ -20,7 +20,7 @@ exercises:
   - 무게가 얼마예요?
   - 몇 개 있어요?
   answer: 0
-  explanation: '*zenbat* = 얼마/몇; *balio* = 가치가 있다/비용이 들다; *du* = ''그것은 ~이다/비용이 들다''.'
+  explanation: '*zenbat* = 얼마/몇; *balio du* = 가치가 있다/비용이 들다.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: 바스크어로 '20'은 어떻게 말할까요?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: '''여러 개''를 나타낼 때는 보통 *ditut*을 사용합니다. *dut*도 맞는 표현입니다.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ exercises:
 | *Zenbat dira denera?* | 전부 얼마예요? |
 | *Pagatu daiteke?* | 계산할 수 있을까요? |
 
-> **Zenbat**은 '얼마 / 몇'이라는 뜻입니다. *Zenbat urte dituzu?*('몇 살이에요?')에서 이미 보셨죠. **Balio** = '가치가 있다 / 비용이 들다'입니다.
+> **Zenbat**은 '얼마 / 몇'이라는 뜻입니다. *Zenbat urte dituzu?*('몇 살이에요?')에서 이미 보셨죠. **Balio du** = '가치가 있다 / 비용이 들다'입니다.
 
 ## 20까지의 숫자 (복습)
 

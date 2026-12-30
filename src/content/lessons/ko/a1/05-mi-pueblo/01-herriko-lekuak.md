@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe"(은행) + 방향을 나타내는 접미사 -ra = banketxera, "은행으로".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | 약국 |
 | *ile-apaindegia* | 미용실 |
 | *liburutegia* | 도서관 |
-| *eskola* / *ikastola* | 학교 |
+| *eskola* / *ikastola* | 학교 / 바스크어로 가르치는 학교 |
 | *euskaltegia* | 바스크어 학원 |
 | *eliza* | 교회 |
 | *kiroldegia* | 종합 체육관 |

@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "Bunicii mei = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona, aitaita eta amama, aitita eta amama, aitatxi eta amatxi]
   explanation: "„Aitona-amonak” combină aitona + amona la plural — o convenție frecventă în bască pentru perechi."
 - id: ex-aa-mc1
   type: multiple-choice

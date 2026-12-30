@@ -43,6 +43,7 @@ exercises:
   prompt: Aué mèn pair ei nerviós (estat d'aué) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Estat passatgèr → *egon*: *dago*. E nòta com er adjectiu pèrd eth `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Guarda com cambie era paraula trigada segons se parles de qualitat o d'estat:
 ## Trucs entà encertar
 
 1. **Li passe aué o ei atau tostemp?** S'ei d'un moment pontuau → *egon*. S'ei era sua manèra d'èster → *izan*.
-2. **Era paraula acabe en `-ik`, `-ta`, o ei un advèrbi (`ondo`, `gaizki`)?** Gaireben tostemp va damb *egon*.
+2. **Era paraula acabe en `-ik`, `-tuta`, `-duta`, o ei un advèrbi (`ondo`, `gaizki`)?** Gaireben tostemp va damb *egon*.
 3. **Descrigui un tret fisic permanent (naut, gras, joen)?** Va damb *izan* + `-a`.
 
 ## Casos tipics d'A1

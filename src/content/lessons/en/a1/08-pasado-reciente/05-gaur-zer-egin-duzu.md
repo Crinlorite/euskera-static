@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "I had toast and coffee for breakfast = *Tostadak eta kafea* ___ ___ (fill in: participle + auxiliary for 'I')."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "For 'to have/eat several things', *ditut* is used (plural auxiliary of *ukan*): *hartu/jan ditut*. *gosaldu ditut* also works."
+  explanation: "For 'to have/eat several things', *ditut* is used (plural auxiliary of *ukan*): *hartu ditut*. *gosaldu ditut* also works."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'I walked to the euskaltegi = *Euskaltegira oinez* ___ ___ (fill in: participle + auxiliary).'
@@ -80,12 +80,12 @@ This lesson brings together all the material from the unit: the recent past with
 
 To talk about your day, follow this path:
 
-1. **When you woke up** → *Gaur ___etan esnatu naiz.*
+1. **When you woke up** → *Gaur ___ esnatu naiz.*
 2. **What you did in the morning** → *Goizean ...*
 3. **How you went somewhere** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **What you ate / drank** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **What you ate / drank** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **What you did in the afternoon** → *Arratsaldean ...*
-6. **When and how you went to bed** → *Gauean ___etan oheratu naiz.*
+6. **When and how you went to bed** → *Gauean ___ oheratu naiz.*
 
 ## Example: Maialen's day
 
@@ -110,7 +110,7 @@ Rough translation:
 
 Follow the same template but with your real information. Check these two things as you write:
 
-1. **Is the verb transitive or intransitive?** If it has an object → *dut/duzu/du…* (with a -k subject). If not → *naiz/zara/da…*
+1. **Is the verb transitive or intransitive?** If it has an object → *dut/duzu/du…* (with a -k subject). If not → *naiz/zara/da…*. Careful: *gosaldu*, *bazkaldu*, *afaldu* and the *egin* verbs (*lan egin*, *hitz egin*) take *dut* even without an object.
 2. **Is the action habitual or recent past?** Habitual = *-tzen/-ten + auxiliary*. Recent past = participle without a suffix + auxiliary.
 
 ## Common mistakes to avoid

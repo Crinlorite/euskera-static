@@ -20,7 +20,7 @@ exercises:
   - 多重？
   - 有多少个？
   answer: 0
-  explanation: '*zenbat* = 多少；*balio* = 价值/花费；*du* = “他/她/它有/花费”。'
+  explanation: '*zenbat* = 多少；*balio du* = 价值/花费。'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: 巴斯克语的“二十”怎么说？
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: '对于“多个东西”，通常使用 *ditut*；*dut* 也正确。'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ exercises:
 | *Zenbat dira denera?* | 总共多少钱？ |
 | *Pagatu daiteke?* | 可以付款吗？ |
 
-> **Zenbat** 的意思是“多少”——你已经在 *Zenbat urte dituzu?*（“你几岁了？”）中学过它。**Balio** = “价值/花费”。
+> **Zenbat** 的意思是“多少”——你已经在 *Zenbat urte dituzu?*（“你几岁了？”）中学过它。**Balio du** = “价值/花费”。
 
 ## 20以内的数字（复习）
 

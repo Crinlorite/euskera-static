@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (أكثر) و*gutxiago* (أقل) هما صيغتا المقارنة الأساسيتان لتعديل الكميات.'
 - id: ex-neur-fc
   type: flashcards

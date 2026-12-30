@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" ou "jarraitu aurrera" — ambos válidos para "segue recto".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ En éuscaro, o imperativo afirmativo dos verbos de movemento é moi directo:
 | **Sartu** | sartu | entra |
 | **Irten** | irten | sae |
 | **Zeharkatu** | zeharkatu | cruza |
-| **Iritsi** / **heldu** | iritsi / heldu | chega (… arte = "ata…") |
+| **Iritsi** / **heldu** | iritsi / heldu | chega (…-raino = "ata…") |
 
 > *Jo* literalmente significa "golpear", pero úsase metaforicamente como "dirixirse cara a": **jo ezkerrera** = "tira cara á esquerda".
 

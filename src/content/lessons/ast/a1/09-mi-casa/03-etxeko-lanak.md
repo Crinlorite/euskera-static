@@ -96,7 +96,7 @@ Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (
 
 | Xera | Cómo se diz |
 |---|---|
-| Facer la cama | *ohea jantzi* |
+| Facer la cama | *ohea egin* / *ohea jantzi* |
 | Fregar los platos | *ontziak garbitu* / *harrikoa egin* |
 | Pasar l'aspiradora | *xurgagailua pasatu* |
 | Tender la ropa | *arropa zabaldu* |

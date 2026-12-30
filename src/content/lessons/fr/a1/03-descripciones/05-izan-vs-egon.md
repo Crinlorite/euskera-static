@@ -43,6 +43,7 @@ exercises:
   prompt: Aujourd'hui mon père est nerveux (état du jour) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'État passager → *egon* : *dago*. Et remarque comment l''adjectif perd le `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Regarde comment le mot choisi change selon que tu parles d'une qualité ou d'un 
 ## Astuces pour ne pas se tromper
 
 1. **Est-ce que ça lui arrive aujourd'hui ou est-ce qu'il/elle est toujours comme ça ?** Si c'est un moment ponctuel → *egon*. Si c'est sa façon d'être → *izan*.
-2. **Est-ce que le mot se termine par `-ik`, `-ta`, ou est-ce un adverbe (`ondo`, `gaizki`) ?** Il s'utilise presque toujours avec *egon*.
+2. **Est-ce que le mot se termine par `-ik`, `-tuta`, `-duta`, ou est-ce un adverbe (`ondo`, `gaizki`) ?** Il s'utilise presque toujours avec *egon*.
 3. **Est-ce que je décris un trait physique permanent (grand, gros, jeune) ?** Ça va avec *izan* + `-a`.
 
 ## Cas typiques du niveau A1

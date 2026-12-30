@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe"（银行）+ 表示方向的后缀 -ra = banketxera，“去银行”。'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | 药店 |
 | *ile-apaindegia* | 理发店 |
 | *liburutegia* | 图书馆 |
-| *eskola* / *ikastola* | 学校 |
+| *eskola* / *ikastola* | 学校 / 巴斯克语学校 |
 | *euskaltegia* | 巴斯克语学校 |
 | *eliza* | 教堂 |
 | *kiroldegia* | 体育中心 |

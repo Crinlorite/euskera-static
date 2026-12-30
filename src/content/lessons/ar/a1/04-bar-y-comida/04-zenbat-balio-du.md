@@ -20,7 +20,7 @@ exercises:
   - كم يزن؟
   - كم يوجد؟
   answer: 0
-  explanation: '*zenbat* = كم؛ *balio* = يساوي/يكلف؛ *du* = "هو/هي لديه/يكلف".'
+  explanation: '*zenbat* = كم؛ *balio du* = يساوي/يكلف.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: كيف نقول "عشرون" باللغة الباسكية؟
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'لـ "عدة أشياء" الأكثر استعمالاً هو *ditut*، و*dut* صحيح أيضاً.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ exercises:
 | *Zenbat dira denera?* | كم المجموع؟ |
 | *Pagatu daiteke?* | هل يمكنني الدفع؟ |
 
-> **Zenbat** تعني "كم" — لقد رأيتها بالفعل في *Zenbat urte dituzu?* ("كم عمرك؟"). **Balio** = "يساوي / يكلف".
+> **Zenbat** تعني "كم" — لقد رأيتها بالفعل في *Zenbat urte dituzu?* ("كم عمرك؟"). **Balio du** = "يساوي / يكلف".
 
 ## الأعداد حتى 20 (تذكير)
 

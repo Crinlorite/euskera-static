@@ -141,7 +141,7 @@ Topp modeel bii te feesal ko ak sa done yu dëgg (walla yu nga sos, bu la neexee
 >
 > *Bigarrena _________ da. Bera _________ da eta _________(e)an lan egiten du. _________ solairuan bizi da. _________ da: _________ .*
 >
-> *Hirugarrena _________ da. Hau nire _________ ere bada. _________ ditu, eta _________(e)an lan egiten du. _________-rekin bizi da.*
+> *Hirugarrena _________ da. Hau nire _________ ere bada. _________ ditu, eta _________(e)an lan egiten du. _________-(r)ekin bizi da.*
 
 ## Kàddu yu boole yu am njariñ
 

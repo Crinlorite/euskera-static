@@ -41,6 +41,7 @@ exercises:
   - lana
   - Lana
   - beharra
+  - lan egin behar
   explanation: '*Lana dut / lan egin behar dut* — "I have work / I have to work".'
 - id: ex-laf-fb2
   type: fill-in-blank
@@ -49,6 +50,8 @@ exercises:
   - Bederatzietan
   - bederatzietan
   - '21:00etan'
+  - '09:00etan'
+  - 9etan
   explanation: '*Bederatzietan* — "at nine" (inessive plural case for hours).'
 - id: ex-laf-fc
   type: flashcards

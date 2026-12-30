@@ -40,6 +40,8 @@ exercises:
   - Arratsaldean
   - arratsaldez
   - arratsaldeetan
+  - arrastian
+  - arrastirian
   explanation: '"Arratsalde" = tarda; amb el locatiu "-(e)an": *arratsaldean* (a la tarda).'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -50,6 +52,7 @@ exercises:
   - gauez
   - gauaz
   - gauetan
+  - arratsean
   explanation: '"Gau" = nit; amb el locatiu "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

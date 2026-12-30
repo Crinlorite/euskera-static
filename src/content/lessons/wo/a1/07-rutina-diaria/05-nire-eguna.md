@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = liggéey. Ak kas NORA (-ra, jëm): *lanera* = "jëm liggéey".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Tekki bu jege:
 
 Toppal misaal bii ak sa xibaari bopp. Lii moo gën a baax ngir dëgëral li nga jàng:
 
-1. **Ban waxtu ngay yewwu:** *Goizeko ___etan esnatzen naiz.*
+1. **Ban waxtu ngay yewwu:** *Goizeko ___ esnatzen naiz.*
 2. **Lan ngay def boo jógee:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Naka ngay dem liggéey walla jàng:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Lan ngay def ci ngoon:** *Arratsaldean ...*
-5. **Ban waxtu ngay reer te tëdd:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **Ban waxtu ngay reer te tëdd:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Kàddu yu am njariñ ngir boole
 

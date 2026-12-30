@@ -91,7 +91,7 @@ exercises:
     es: vannak (valahol)
 ---
 
-A **`-(e)an`** toldalékot már ismered a "Hol élsz" leckéből (*Bilbon bizi naiz*). Itt a környékre alkalmazzuk: mi hol van.
+A **`-(e)n`** toldalékot már ismered a "Hol élsz" leckéből (*Bilbon bizi naiz*). Itt a környékre alkalmazzuk: mi hol van.
 
 ## A kérdés: Non dago…?
 

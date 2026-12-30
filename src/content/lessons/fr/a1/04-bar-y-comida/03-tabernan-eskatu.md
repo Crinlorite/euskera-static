@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "je prendrai". C''est une façon très courante de commander.'
 - id: ex-tab-fb2
   type: fill-in-blank

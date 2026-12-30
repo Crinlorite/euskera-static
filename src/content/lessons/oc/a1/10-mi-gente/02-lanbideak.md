@@ -139,7 +139,7 @@ Aguesta leccion **amplie** es professions que ja vedes ena unitat de descripcion
 Se te fixes, fòrça professions an sufixes tipics:
 
 - **`-ari` / `-lari`** → "eth/era que se dedique a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "eth/era que hè…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "eth/era que hè…": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "guardian/a de…": *erizain* (cuidador/a de malauts = infirmèr/a), *atezaina* (portèr/a).
 - **`-tzaile`** → forma productiva: *saltzailea* (venedor/a), *suhiltzailea* (pompèr/a).
 

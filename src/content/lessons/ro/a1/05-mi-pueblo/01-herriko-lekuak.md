@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (bancă) + sufixul direcțional -ra = banketxera, "la bancă".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | farmacie |
 | *ile-apaindegia* | frizerie |
 | *liburutegia* | bibliotecă |
-| *eskola* / *ikastola* | școală |
+| *eskola* / *ikastola* | școală / școală în limba bască |
 | *euskaltegia* | școală de bască |
 | *eliza* | biserică |
 | *kiroldegia* | complex sportiv |

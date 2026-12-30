@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: A *Gehiago* (több) és a *gutxiago* (kevesebb) a két alapvető középfokú szó a mennyiségek szabályozására.
 - id: ex-neur-fc
   type: flashcards

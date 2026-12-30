@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — «alredor de», «sobre». *Bederatziak aldera* — «sobre les nueve».'
 - id: ex-hit-fc
   type: flashcards

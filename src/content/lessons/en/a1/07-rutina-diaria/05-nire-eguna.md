@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = work. With the NORA case (-ra, direction): *lanera* = "to work".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Rough translation:
 
 Follow this template with your own information. It's the best way to solidify what you've learned:
 
-1. **What time you wake up:** *Goizeko ___etan esnatzen naiz.*
+1. **What time you wake up:** *Goizeko ___ esnatzen naiz.*
 2. **What you do when you get up:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **How you go to work or school:** *... oinez / autoz / autobusez joaten naiz.*
 4. **What you do in the afternoon:** *Arratsaldean ...*
-5. **What time you have dinner and go to bed:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **What time you have dinner and go to bed:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Useful linking phrases
 

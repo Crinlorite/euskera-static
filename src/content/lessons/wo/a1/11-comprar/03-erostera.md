@@ -42,6 +42,9 @@ exercises:
   - Azkenengoa
   - Nor da azkena
   - Nor da azkenekoa
+  - Nor da azkenengoa
+  - Zein da azkena
+  - Azkena nor da
   explanation: '*Azkena, mesedez?* mooy kàddu bi ñépp di wax ngir xam kan mooy ka mujj ci fil.'
 - id: ex-erostera-fb2
   type: fill-in-blank
@@ -55,6 +58,18 @@ exercises:
   - Beste ezer
   - Zerbait gehiago
   - Bertzerik
+  - Ezer gehiago
+  - Ezer gehiago nahi duzu
+  - Ezer gehiago nahi al duzu
+  - Ezer gehiago behar duzu
+  - Zerbait gehiago nahi duzu
+  - Zerbait gehiago nahi al duzu
+  - Beste zerbait nahi duzu
+  - Beste zerbait nahi al duzu
+  - Beste ezer nahi duzu
+  - Beste ezer nahi al duzu
+  - Besterik behar duzu
+  - Besterik behar al duzu
   explanation: '*Besterik?* walla *Besterik nahi duzu?* — "am na leneen?" / "bëgg nga leneen?"'
 - id: ex-erostera-fc
   type: flashcards

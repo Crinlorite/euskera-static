@@ -40,6 +40,8 @@ exercises:
   - Arratsaldean
   - arratsaldez
   - arratsaldeetan
+  - arrastian
+  - arrastirian
   explanation: '"Arratsalde" = ngoon; ak lokatif "-(e)an": *arratsaldean* (ci ngoon).'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -50,6 +52,7 @@ exercises:
   - gauez
   - gauaz
   - gauetan
+  - arratsean
   explanation: '"Gau" = guddi; ak lokatif "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs

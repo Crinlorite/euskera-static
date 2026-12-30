@@ -106,6 +106,7 @@ Cuan han pasau minutos d'a hora exacta emplegas a formula **HORA-ak eta MINUTOS*
 
 | Hora | Basco |
 |---|---|
+| 1:05 | **Ordu bata eta bost dira** |
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
 | 5:15 | **Bostak eta laurden dira** |

@@ -91,7 +91,7 @@ exercises:
     es: són
 ---
 
-Ja coneixes el sufix **`-(e)an`** de la lliçó "On vius" (*Bilbon bizi naiz*). Aquí l'apliquem al barri: on és cada cosa.
+Ja coneixes el sufix **`-(e)n`** de la lliçó "On vius" (*Bilbon bizi naiz*). Aquí l'apliquem al barri: on és cada cosa.
 
 ## La pregunta: Non dago…?
 

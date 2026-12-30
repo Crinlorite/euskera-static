@@ -93,7 +93,7 @@ exercises:
     es: sono stato/a
 ---
 
-I **verbi intransitivi** sono quelli che **non hanno un complemento oggetto**: nessuno *sveglia qualcosa* o *va qualcosa* — semplicemente ci si *sveglia*, si *va*, si *viene*. In basco, questi verbi usano l'ausiliare **izan** (naiz, zara, da…). Nel passato prossimo la formula è:
+I **verbi intransitivi** sono quelli che **non hanno un complemento oggetto**: nessuno *va qualcosa* — semplicemente ci si *sveglia*, si *va*, si *viene*. In basco, questi verbi usano l'ausiliare **izan** (naiz, zara, da…). Nel passato prossimo la formula è:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

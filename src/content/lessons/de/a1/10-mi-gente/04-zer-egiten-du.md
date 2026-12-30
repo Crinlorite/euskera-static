@@ -27,7 +27,7 @@ exercises:
   prompt: Er/sie wohnt in Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '„Bizi da“ = er/sie wohnt (wörtlich: „ist am Wohnen“). Für die 1. Person wäre es „bizi naiz“.'
+  explanation: '„Bizi da“ = er/sie wohnt. Für die 1. Person wäre es „bizi naiz“.'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "„Berak euskaltegian lan egiten du“ — zu welchem Beruf passt das am besten?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: „Ditu“ = er/sie hat (3. Person, Objekt im Plural — die Jahre werden im Plural gezählt).
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ Das Suffix **`-(e)an`** („in“) kennst du bereits aus der Einheit zum Stadtvi
 | euskaltegia (Euskara-Sprachschule) | *euskaltegi**an** lan egiten du* |
 | etxean (zu Hause) | *etxean lan egiten du* |
 
-> Denk daran: Wenn das Wort auf ein organisches `-a` endet (tabern**a**), bleibt es erhalten → *tabernan*. Wenn es auf einen Konsonanten endet (Madril), wird ein `-e-` eingefügt → *Madrilen*.
+> Denk daran: Wenn das Wort auf ein organisches `-a` endet (tabern**a**), bleibt es erhalten → *tabernan*. Wenn es auf einen Konsonanten endet (hotel), wird ein `-e-` eingefügt → *hotelean*.
 
 ## Beruf + Ort = vollständiges Porträt
 

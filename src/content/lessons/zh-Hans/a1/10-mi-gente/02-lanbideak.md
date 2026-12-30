@@ -139,7 +139,7 @@ exercises:
 如果你仔细观察，会发现许多职业都有典型的后缀：
 
 - **`-ari` / `-lari`** → “从事……的人”：*kazetari*、*dantzari*、*mekanikari*、*sukaldari*。
-- **`-le`** → “做……的人”：*irakasle*、*idazle*、*ikasle*、*arrantzale*。
+- **`-le`** → “做……的人”：*irakasle*、*idazle*、*ikasle*。
 - **`-zain`** → “……的守护者”：*erizain*（病人的看护者 = 护士），*atezaina*（门卫）。
 - **`-tzaile`** → 派生形式：*saltzailea*（销售员），*suhiltzailea*（消防员）。
 

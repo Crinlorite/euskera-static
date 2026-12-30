@@ -24,12 +24,12 @@ exercises:
   - id: ex-laf-fb1
     type: fill-in-blank
     prompt: '"No puedo, mañana tengo trabajo" = Ezin dut, bihar ___ dut.'
-    answers: [lana, Lana, beharra]
+    answers: [lana, Lana, beharra, lan egin behar]
     explanation: '*Lana dut / lan egin behar dut* — "tengo trabajo / tengo que trabajar".'
   - id: ex-laf-fb2
     type: fill-in-blank
     prompt: '"Quedamos a las nueve" = ___ geratuko gara.'
-    answers: [Bederatzietan, bederatzietan, '21:00etan']
+    answers: [Bederatzietan, bederatzietan, '21:00etan', '09:00etan', 9etan]
     explanation: '*Bederatzietan* — "a las nueve" (caso inesivo plural en horas).'
   - id: ex-laf-fc
     type: flashcards

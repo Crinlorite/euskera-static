@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Am luat la micul dejun pâine prăjită și cafea = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Pentru „a lua/a mânca mai multe lucruri” se folosește *ditut* (auxiliarul de plural al lui ukan): *hartu/jan ditut*. Merge și *gosaldu ditut*."
+  explanation: "Pentru „a lua/a mânca mai multe lucruri” se folosește *ditut* (auxiliarul de plural al lui ukan): *hartu ditut*. Merge și *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Am mers pe jos la euskaltegi = Euskaltegira oinez ___ ___ (completează: participiu + auxiliar pentru „eu”).'
@@ -80,12 +80,12 @@ Această lecție adună tot materialul unității: trecutul recent cu cele două
 
 Pentru a povesti ziua, urmează acest traseu:
 
-1. **Când te-ai trezit** → *Gaur ___etan esnatu naiz.*
+1. **Când te-ai trezit** → *Gaur ___ esnatu naiz.*
 2. **Ce ai făcut dimineața** → *Goizean ...*
 3. **Cum ai mers undeva** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Ce ai mâncat / băut** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Ce ai mâncat / băut** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Ce ai făcut după-amiaza** → *Arratsaldean ...*
-6. **Când și cum te-ai culcat** → *Gauean ___etan oheratu naiz.*
+6. **Când și cum te-ai culcat** → *Gauean ___ oheratu naiz.*
 
 ## Model: ziua lui Maialen
 
@@ -110,7 +110,7 @@ Traducere aproximativă:
 
 Urmează același șablon, dar cu informațiile tale reale. Verifică aceste două lucruri în timp ce scrii:
 
-1. **Verbul este tranzitiv sau intranzitiv?** Dacă are obiect → *dut/duzu/du…* (cu subiectul în -k). Dacă nu → *naiz/zara/da…*
+1. **Verbul este tranzitiv sau intranzitiv?** Dacă are obiect → *dut/duzu/du…* (cu subiectul în -k). Dacă nu → *naiz/zara/da…*. Atenție: *gosaldu*, *bazkaldu*, *afaldu* și verbele cu *egin* (*lan egin*, *hitz egin*) se folosesc cu *dut* chiar și fără obiect.
 2. **Acțiunea este obișnuită sau trecut recent?** Obișnuit = *-tzen/-ten + auxiliar*. Trecut recent = participiu fără sufix + auxiliar.
 
 ## Greșeli tipice de evitat

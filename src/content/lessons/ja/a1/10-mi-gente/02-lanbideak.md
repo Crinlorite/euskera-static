@@ -139,7 +139,7 @@ exercises:
 よく見ると、多くの職業には典型的な接尾辞が付いています：
 
 - **`-ari` / `-lari`** → 「～を専門とする人」：*kazetari*、*dantzari*、*mekanikari*、*sukaldari*。
-- **`-le`** → 「～する人」：*irakasle*、*idazle*、*ikasle*、*arrantzale*。
+- **`-le`** → 「～する人」：*irakasle*、*idazle*、*ikasle*。
 - **`-zain`** → 「～の番人・世話人」：*erizain*（病人の世話人 = 看護師）、*atezaina*（ドアマン・門番）。
 - **`-tzaile`** → 新しい語を作りやすい接尾辞（〜する人）：*saltzailea*（販売員）、*suhiltzailea*（消防士）。
 

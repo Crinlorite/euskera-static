@@ -93,7 +93,7 @@ exercises:
     es: estive
 ---
 
-Os **verbos intransitivos** são aqueles que **não levam objeto**: ninguém *acorda algo* ou *vai algo* — a pessoa simplesmente *acorda*, *vai*, *vem*. Em basco, esses verbos usam o auxiliar **izan** (naiz, zara, da…). No passado recente, a fórmula é:
+Os **verbos intransitivos** são aqueles que **não levam objeto**: ninguém *vai algo* — a pessoa simplesmente *acorda*, *vai*, *vem*. Em basco, esses verbos usam o auxiliar **izan** (naiz, zara, da…). No passado recente, a fórmula é:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (lu ëpp) ak *gutxiago* (lu gën a néew) ñooy ñaari konparatif yu ñu miin ngir natt lim.'
 - id: ex-neur-fc
   type: flashcards

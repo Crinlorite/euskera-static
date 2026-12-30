@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Diferencia clau entre \"dago\" y \"badago\":"
   options:
-    - "dago = ye; badago = bi ha, u «sí, ye»"
+    - "dago = ye u bi ha; badago = «sí, bi ha», «sí, ye»"
     - "no bi ha diferencia"
     - "dago ye present, badago ye pasau"
     - "badago ye solo plural"
   answer: 0
-  explanation: "\"Dago\" ye a forma neutra \"ye\". \"Ba-\" ye un \"sí\" pegau a o verbo; por ixo amaneix en preguntas de sí u no (Ba al dago?) y en respuestas afirmativas (Bai, badago), tan frecuents en decir si bi ha bella cosa."
+  explanation: "\"Dago\" ye a forma neutra: \"ye\" u \"bi ha\" (Hemen taberna bat dago). \"Ba-\" ye un \"sí\" pegau a o verbo; por ixo amaneix en preguntas de sí u no (Ba al dago?) y en respuestas afirmativas (Bai, badago), tan frecuents en decir si bi ha bella cosa."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Una vegada te confirman que existe, lo natural ye preguntar **an ye**, y allora 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truco mnemotecnico:** pa *existir* piensa "**ba**" (un "sí" pegau a o verbo: *badago* = "sí bi ha") + dago/daude. Pa *estar* piensa solo en *dago*/*daude* normals. Y o `-rik` amaneix en preguntar y en negar, siempre con o verbo en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar se fa servir *bat* u un numero (*taberna bat badago*).
+> **Truco mnemotecnico:** pa *existir* piensa "**ba**" (un "sí" pegau a o verbo: *badago* = "sí bi ha") + dago/daude. Pa *estar* piensa solo en *dago*/*daude* normals, que tamién valen pa "bi ha" (*Hemen taberna bat dago*). Y o `-rik` amaneix en preguntar y en negar, siempre con o verbo en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar se fa servir *bat* u un numero (*taberna bat badago*).

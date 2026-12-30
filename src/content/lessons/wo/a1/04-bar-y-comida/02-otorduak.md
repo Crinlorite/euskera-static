@@ -124,7 +124,7 @@ Ngir wax "xiif naa" / "mar naa" ci euskera, li gëna yomb mooy jëfandikoo jëf 
 - **Maialen gose da.** — Maialen xiif na.
 - **Gu egarri gara.** — Nun mar nanu.
 
-> Mbind mii mën na la jaaxal. Ci euskera, yëf yu yaram ni xiif, mar, nelaw, lu bare dees na leen wax ak *izan* + melokaan (adjectif), ni taxawaay bu nekk. Dinga ko gis itam ak *logura naiz* (bëgg naa nelaw). Moytu: "sedd naa" toppul mbind mii — *hotzak nago* lañu wax, ak *egon*.
+> Mbind mii mën na la jaaxal. Ci euskera, yëf yu yaram ni xiif, mar, nelaw, lu bare dees na leen wax ak *gose / egarri* + *izan*, ni taxawaay bu nekk. Dinga ko gis itam ak *logura naiz* (bëgg naa nelaw). Moytu: "sedd naa" toppul mbind mii — *hotzak nago* lañu wax, ak *egon*.
 
 ## Kàddu yu ñu miin
 

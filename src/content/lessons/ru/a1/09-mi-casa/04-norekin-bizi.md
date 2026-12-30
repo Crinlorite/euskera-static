@@ -41,6 +41,7 @@ exercises:
   prompt: Я живу с родителями = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'Во множественном числе используется суффикс "-ekin": guraso + -ekin = gurasoekin (с родителями).'
 - id: ex-09-04-mc2
   type: multiple-choice

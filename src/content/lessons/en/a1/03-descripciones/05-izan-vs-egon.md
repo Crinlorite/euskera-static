@@ -43,6 +43,7 @@ exercises:
   prompt: Today my father is nervous (today's state) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Temporary state → *egon*: *dago*. And notice how the adjective loses the `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ See how the chosen word changes depending on whether you're talking about a qual
 ## Tips to get it right
 
 1. **Is it happening today or are they always like this?** If it's for a specific moment → *egon*. If it's their way of being → *izan*.
-2. **Does the word end in `-ik`, `-ta`, or is it an adverb (`ondo`, `gaizki`)?** It almost always goes with *egon*.
+2. **Does the word end in `-ik`, `-tuta`, `-duta`, or is it an adverb (`ondo`, `gaizki`)?** It almost always goes with *egon*.
 3. **Am I describing a permanent physical trait (tall, fat, young)?** It goes with *izan* + `-a`.
 
 ## Typical A1 cases

@@ -139,7 +139,7 @@ exercises:
 إذا لاحظت، فإن العديد من المهن تحمل لواحق شائعة:
 
 - **`-ari` / `-lari`** → "الشخص الذي يكرس نفسه لـ...": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "الشخص الذي يفعل...": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "الشخص الذي يفعل...": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "حارس/ة...": *erizain* (راعي/ة المرضى = ممرض/ة), *atezaina* (بوّاب/ة).
 - **`-tzaile`** → لاحقة مُنتِجة: *saltzailea* (بائع/ة), *suhiltzailea* (إطفائي/ة).
 

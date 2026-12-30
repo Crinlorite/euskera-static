@@ -139,7 +139,7 @@ This lesson **expands on** the professions you already saw in the personal descr
 If you pay attention, many professions have typical suffixes:
 
 - **`-ari` / `-lari`** → "the one who is dedicated to...": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "the one who does...": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "the one who does...": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "guardian of...": *erizain* (carer of the sick = nurse), *atezaina* (doorman).
 - **`-tzaile`** → productive form: *saltzailea* (seller), *suhiltzailea* (firefighter).
 

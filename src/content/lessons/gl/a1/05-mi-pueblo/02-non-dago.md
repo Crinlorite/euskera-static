@@ -91,7 +91,7 @@ exercises:
     es: están
 ---
 
-Xa coñeces o sufixo **`-(e)an`** da lección "Onde vives" (*Bilbon bizi naiz*). Aquí aplicámolo ao barrio: onde está cada cousa.
+Xa coñeces o sufixo **`-(e)n`** da lección "Onde vives" (*Bilbon bizi naiz*). Aquí aplicámolo ao barrio: onde está cada cousa.
 
 ## A pregunta: Non dago…?
 

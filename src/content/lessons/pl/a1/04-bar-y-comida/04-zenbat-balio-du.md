@@ -20,7 +20,7 @@ exercises:
   - Ile to waży?
   - Ile ich jest?
   answer: 0
-  explanation: '*zenbat* = ile; *balio* = kosztuje; *du* = „on/ona ma/kosztuje”.'
+  explanation: '*zenbat* = ile; *balio du* = kosztuje.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Jak się mówi „dwadzieścia” po baskijsku?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Dla „kilku rzeczy” zwykle używa się *ditut*; *dut* też jest poprawne.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Aby pytać o ceny po baskijsku i rozumieć, co do ciebie mówią przy płaceniu,
 | *Zenbat dira denera?* | Ile to jest w sumie? |
 | *Pagatu daiteke?* | Można zapłacić? |
 
-> **Zenbat** to „ile” — już to widziałeś/aś w *Zenbat urte dituzu?* („Ile masz lat?”). **Balio** = „kosztuje”.
+> **Zenbat** to „ile” — już to widziałeś/aś w *Zenbat urte dituzu?* („Ile masz lat?”). **Balio du** = „kosztuje”.
 
 ## Liczby do 20 (przypomnienie)
 

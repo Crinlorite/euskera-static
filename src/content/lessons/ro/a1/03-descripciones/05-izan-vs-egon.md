@@ -43,6 +43,7 @@ exercises:
   prompt: Astăzi tatăl meu este agitat (starea de azi) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Stare trecătoare → *egon*: *dago*. Și observă cum adjectivul pierde `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Uite cum se schimbă cuvântul ales după cum vorbești despre o calitate sau de
 ## Trucuri pentru a nimeri corect
 
 1. **I se întâmplă azi sau este așa mereu?** Dacă este un moment punctual → *egon*. Dacă este felul său de a fi → *izan*.
-2. **Cuvântul se termină în `-ik`, `-ta`, sau este un adverb (`ondo`, `gaizki`)?** Aproape întotdeauna merge cu *egon*.
+2. **Cuvântul se termină în `-ik`, `-tuta`, `-duta`, sau este un adverb (`ondo`, `gaizki`)?** Aproape întotdeauna merge cu *egon*.
 3. **Descriu o trăsătură fizică permanentă (înalt, gras, tânăr)?** Merge cu *izan* + `-a`.
 
 ## Cazuri tipice de A1

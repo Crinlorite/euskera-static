@@ -27,7 +27,7 @@ exercises:
   prompt: Vive en Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = vive (lliteral: "ta viviendo"). Pa la 1ª persona sería "bizi naiz".'
+  explanation: '"Bizi da" = vive. Pa la 1ª persona sería "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — ¿en qué oficiu encaxa meyor?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = tien (3ª persona, oxetu plural — los años cuéntense en plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ El sufixu **`-(e)an`** ("en") yá lu conoces de la unidá de barriu y de residen
 | euskaltegia (academia d'eusquera) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
-> Recuerda: si la pallabra acaba en `-a` orgánica (tabern**a**), caltiénse → *tabernan*. Si acaba en consonante (Madril), intercala `-e-` → *Madrilen*.
+> Recuerda: si la pallabra acaba en `-a` orgánica (tabern**a**), caltiénse → *tabernan*. Si acaba en consonante (hotel), intercala `-e-` → *hotelean*.
 
 ## Oficiu + llugar = retratu completu
 

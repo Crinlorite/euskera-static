@@ -43,6 +43,7 @@ exercises:
   prompt: 今日、私の父は緊張している（今日の状態） = Gaur nire aita urduri ___。
   answers:
   - dago
+  - dabil
   explanation: '一時的な状態 → *egon*: *dago*。そして、形容詞から `-a` がなくなる点に注意してください。'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ exercises:
 ## 正しく使い分けるコツ
 
 1. **今日だけのことか、それともいつもそうか？** 一時的なことなら → *egon*。その人のあり方なら → *izan*。
-2. **単語が `-ik` や `-ta` で終わるか、副詞（`ondo`, `gaizki`）か？** ほとんどの場合 *egon* と一緒に使います。
+2. **単語が `-ik` や `-tuta`、`-duta` で終わるか、副詞（`ondo`, `gaizki`）か？** ほとんどの場合 *egon* と一緒に使います。
 3. **恒久的な身体的特徴（背が高い、太っている、若い）を描写しているか？** *izan* + `-a` を使います。
 
 ## A1レベルの典型的なケース

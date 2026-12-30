@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (más) y *gutxiago* (menos) son los dos comparativos básicos pa regular cantidaes.'
 - id: ex-neur-fc
   type: flashcards

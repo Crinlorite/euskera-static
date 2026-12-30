@@ -29,7 +29,7 @@ exercises:
   - id: ex-hit-fb2
     type: fill-in-blank
     prompt: '"Sobre las nueve" = Bederatziak ___'
-    answers: [aldera, inguruan, aldean, irian, ingurura]
+    answers: [aldera, inguruan, aldean, irian, ingurura, inguru]
     explanation: '*Aldera* — "alrededor de", "sobre". *Bederatziak aldera* — "sobre las nueve".'
   - id: ex-hit-fc
     type: flashcards

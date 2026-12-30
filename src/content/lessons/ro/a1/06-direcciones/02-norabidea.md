@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" sau "jarraitu aurrera" — ambele valabile pentru "mergi drept înainte".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 | **Sartu** | sartu | intră |
 | **Irten** | irten | ieși |
 | **Zeharkatu** | zeharkatu | traversează |
-| **Iritsi** / **heldu** | iritsi / heldu | ajunge (… arte = "până la…") |
+| **Iritsi** / **heldu** | iritsi / heldu | ajunge (…-raino = "până la…") |
 
 > *Jo* înseamnă literal "a lovi", dar se folosește metaforic ca "a te îndrepta spre": **jo ezkerrera** = "fă la stânga".
 

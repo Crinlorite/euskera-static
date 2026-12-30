@@ -20,7 +20,7 @@ exercises:
   - Cât cântărește?
   - Câți sunt?
   answer: 0
-  explanation: '*zenbat* = cât/câți; *balio* = valorează/costă; *du* = "are/costă el/ea".'
+  explanation: '*zenbat* = cât/câți; *balio du* = valorează/costă.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Cum se spune "douăzeci" în bască?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Pentru "mai multe lucruri" forma obișnuită este *ditut*; și *dut* este corect.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Pentru a întreba prețurile în bască și a înțelege ce ți se spune la cas�
 | *Zenbat dira denera?* | Cât este în total? |
 | *Pagatu daiteke?* | Se poate plăti? |
 
-> **Zenbat** înseamnă "cât / câți" — l-ai văzut deja în *Zenbat urte dituzu?* ("Câți ani ai?"). **Balio** = "valorează / costă".
+> **Zenbat** înseamnă "cât / câți" — l-ai văzut deja în *Zenbat urte dituzu?* ("Câți ani ai?"). **Balio du** = "valorează / costă".
 
 ## Numerele până la 20 (recapitulare)
 

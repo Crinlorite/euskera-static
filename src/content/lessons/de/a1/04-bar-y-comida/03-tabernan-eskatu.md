@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = „ich werde nehmen“. Das ist eine sehr gebräuchliche Art zu bestellen.'
 - id: ex-tab-fb2
   type: fill-in-blank

@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "prenerè". Ei ua manèra fòrça comuna de comandar.'
 - id: ex-tab-fb2
   type: fill-in-blank

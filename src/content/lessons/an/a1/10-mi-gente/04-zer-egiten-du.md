@@ -27,7 +27,7 @@ exercises:
   prompt: Vive en Irunya = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = vive (literal: "ye vivindo"). Pa la 1ª persona sería "bizi naiz".'
+  explanation: '"Bizi da" = vive. Pa la 1ª persona sería "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — ¿en qué profesión encaixa millor?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = tien (3ª persona, obchecto plural — los anyos se cuentan en plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ O sufixo **`-(e)an`** ("en") ya lo conoixes d'a unidat de barrio y de residencia
 | euskaltegia (academia de basco) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
-> Remera: si la parola remata en `-a` organica (tabern**a**), se mantién → *tabernan*. Si remata en consonant (Madril), intercala `-e-` → *Madrilen*.
+> Remera: si la parola remata en `-a` organica (tabern**a**), se mantién → *tabernan*. Si remata en consonant (hotel), intercala `-e-` → *hotelean*.
 
 ## Profesión + puesto = retrato completo
 

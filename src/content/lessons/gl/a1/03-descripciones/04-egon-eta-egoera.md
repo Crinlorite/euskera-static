@@ -121,7 +121,7 @@ En éuscaro hai dous verbos que reparten doutro xeito o que en galego dicimos co
 
 A gran trampa: as palabras de estado que van con **egon** (*pozik*, *lasai*…) **NON** levan o `-a` final. Compara:
 
-- **Izan** (cualidade estable): *Eu alegre son* → *Ni alai**a** naiz.* (con `-a`)
+- **Izan** (cualidade estable): *Eu son alegre* → *Ni alai**a** naiz.* (con `-a`)
 - **Egon** (estado pasaxeiro): *Eu estou contenta hoxe* → *Ni pozik nago.* (sen `-a`)
 
 | Estado | Galego |

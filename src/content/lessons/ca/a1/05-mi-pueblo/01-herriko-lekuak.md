@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (banc) + sufix -ra de direcció = banketxera, "al banc".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ Abans de saber donar indicacions, necessites el vocabulari bàsic per parlar del
 | *botika* / *farmazia* | farmàcia |
 | *ile-apaindegia* | perruqueria |
 | *liburutegia* | biblioteca |
-| *eskola* / *ikastola* | escola |
+| *eskola* / *ikastola* | escola / escola en basc |
 | *euskaltegia* | escola de basc |
 | *eliza* | església |
 | *kiroldegia* | poliesportiu |

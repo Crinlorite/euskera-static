@@ -78,7 +78,7 @@ En esta lección aprendes los verbos básicos para hablar de las **etxeko lanak*
 
 | Tarea | Cómo se dice |
 |---|---|
-| Hacer la cama | *ohea jantzi* |
+| Hacer la cama | *ohea egin* / *ohea jantzi* |
 | Fregar los platos | *ontziak garbitu* / *harrikoa egin* |
 | Pasar la aspiradora | *xurgagailua pasatu* |
 | Tender la ropa | *arropa zabaldu* |

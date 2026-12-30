@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" oder „jarraitu aurrera“ – beides ist gültig für „geh geradeaus“.'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 | **Sartu** | sartu | tritt ein |
 | **Irten** | irten | geh hinaus |
 | **Zeharkatu** | zeharkatu | überquere |
-| **Iritsi** / **heldu** | iritsi / heldu | komm an (… arte = „bis…“) |
+| **Iritsi** / **heldu** | iritsi / heldu | komm an (…-raino = „bis…“) |
 
 > *Jo* bedeutet wörtlich „schlagen“, wird aber metaphorisch für „sich in eine Richtung begeben“ verwendet: **jo ezkerrera** = „biege links ab“.
 

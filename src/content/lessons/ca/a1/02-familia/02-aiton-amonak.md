@@ -21,7 +21,7 @@ exercises:
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "Els meus avis = nire ___."
-  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona]
+  answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona, aitaita eta amama, aitita eta amama, aitatxi eta amatxi]
   explanation: "\"Aitona-amonak\" combina \"aitona\" + \"amona\" en plural; una convenció freqüent en basc per a les parelles."
 - id: ex-aa-mc1
   type: multiple-choice

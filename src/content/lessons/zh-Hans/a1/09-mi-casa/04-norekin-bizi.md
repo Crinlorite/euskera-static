@@ -35,6 +35,7 @@ exercises:
   prompt: 我与父母同住 = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 复数形式的后缀是“-ekin”：guraso + -ekin = gurasoekin (和父母一起)。
 - id: ex-09-04-mc2
   type: multiple-choice

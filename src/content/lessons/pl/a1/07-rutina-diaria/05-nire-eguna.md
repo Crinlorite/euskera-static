@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = praca. W przypadku NORA (-ra, kierunek): *lanera* = "do pracy".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Przybliżone tłumaczenie:
 
 Uzupełnij ten szablon swoimi danymi. To najlepszy sposób na utrwalenie materiału:
 
-1. **O której godzinie się budzisz:** *Goizeko ___etan esnatzen naiz.*
+1. **O której godzinie się budzisz:** *Goizeko ___ esnatzen naiz.*
 2. **Co robisz po wstaniu:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Jak docierasz do pracy lub na studia:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Co robisz po południu:** *Arratsaldean ...*
-5. **O której godzinie jesz kolację i idziesz spać:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **O której godzinie jesz kolację i idziesz spać:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Przydatne zwroty łączące
 

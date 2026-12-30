@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" o "jarraitu aurrera" — entrambi validi per "continua dritto".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ In basco, l'imperativo affermativo dei verbi di movimento è molto diretto:
 | **Sartu** | sartu | entra |
 | **Irten** | irten | esci |
 | **Zeharkatu** | zeharkatu | attraversa |
-| **Iritsi** / **heldu** | iritsi / heldu | arriva (… arte = "fino a…") |
+| **Iritsi** / **heldu** | iritsi / heldu | arriva (…-raino = "fino a…") |
 
 > *Jo* letteralmente significa "colpire", ma si usa metaforicamente come "dirigersi verso": **jo ezkerrera** = "gira a sinistra".
 

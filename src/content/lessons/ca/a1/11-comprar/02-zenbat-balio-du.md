@@ -85,7 +85,7 @@ Per fer la compra cal saber demanar el preu i entendre la resposta. En basc hi h
 | *Zenbat da?* | Quant és? | al final, en pagar |
 | *Zenbatean dago kiloa?* | A quant va el quilo? | demanant el preu per unitat |
 
-`Zenbat` significa "quant/quants". *Balio* és "valer". *Du* és la forma "té/fa" del verb *ukan*.
+`Zenbat` significa "quant/quants". *Balio* és "valer". *Du* és el seu auxiliar (del verb *ukan*, "tenir").
 
 ## Respondre amb el preu
 

@@ -29,7 +29,7 @@ exercises:
   - id: ex-05-ne-fb2
     type: fill-in-blank
     prompt: 'Por la mañana voy al trabajo = Goizean ___ joaten naiz.'
-    answers: [lanera, Lanera, lantokira, lantegira, beharrera]
+    answers: [lanera, Lanera, lantokira, lantegira, beharrera, lanlekura]
     explanation: '"Lan" = trabajo. Con el caso NORA (-ra, dirección): *lanera* = "al trabajo".'
   - id: ex-05-ne-fc
     type: flashcards
@@ -96,11 +96,11 @@ Traducción aproximada:
 
 Sigue esta plantilla con tu información real. Es la mejor manera de fijar lo aprendido:
 
-1. **A qué hora te despiertas:** *Goizeko ___etan esnatzen naiz.*
+1. **A qué hora te despiertas:** *Goizeko ___ esnatzen naiz.*
 2. **Qué haces al levantarte:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Cómo vas al trabajo o estudio:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Qué haces por la tarde:** *Arratsaldean ...*
-5. **A qué hora cenas y te acuestas:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **A qué hora cenas y te acuestas:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Frases útiles para enlazar
 

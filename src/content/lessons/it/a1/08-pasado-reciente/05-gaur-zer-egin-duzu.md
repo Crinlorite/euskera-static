@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Ho mangiato fette tostate e caffè per colazione = Tostadak eta kafea ___ ___ (completa: participio + ausiliare per \"io\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Per \"prendere/mangiare più cose\" si usa *ditut* (ausiliare plurale di ukan): *hartu/jan ditut*. Va bene anche *gosaldu ditut*."
+  explanation: "Per \"prendere/mangiare più cose\" si usa *ditut* (ausiliare plurale di ukan): *hartu ditut*. Va bene anche *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Sono andato/a all''euskaltegi a piedi = Euskaltegira oinez ___ ___ (completa: participio + ausiliare).'
@@ -80,12 +80,12 @@ Questa lezione raccoglie tutto il materiale dell'unità: passato prossimo con i 
 
 Per raccontare la giornata, segui questo percorso:
 
-1. **Quando ti sei svegliato/a** → *Gaur ___etan esnatu naiz.*
+1. **Quando ti sei svegliato/a** → *Gaur ___ esnatu naiz.*
 2. **Cosa hai fatto al mattino** → *Goizean ...*
 3. **Come sei andato/a da qualche parte** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Cosa hai mangiato / bevuto** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Cosa hai mangiato / bevuto** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Cosa hai fatto nel pomeriggio** → *Arratsaldean ...*
-6. **Quando e come sei andato/a a letto** → *Gauean ___etan oheratu naiz.*
+6. **Quando e come sei andato/a a letto** → *Gauean ___ oheratu naiz.*
 
 ## Modello: la giornata di Maialen
 
@@ -110,7 +110,7 @@ Traduzione approssimativa:
 
 Segui lo stesso modello ma con le tue informazioni reali. Mentre scrivi, controlla queste due cose:
 
-1. **Il verbo è transitivo o intransitivo?** Se ha un oggetto → *dut/duzu/du…* (con soggetto -k). Altrimenti → *naiz/zara/da…*
+1. **Il verbo è transitivo o intransitivo?** Se ha un oggetto → *dut/duzu/du…* (con soggetto -k). Altrimenti → *naiz/zara/da…*. Attenzione: *gosaldu*, *bazkaldu*, *afaldu* e i verbi con *egin* (*lan egin*, *hitz egin*) vanno con *dut* anche senza oggetto.
 2. **L'azione è abituale o un passato prossimo?** Abituale = *-tzen/-ten + ausiliare*. Passato prossimo = participio senza suffisso + ausiliare.
 
 ## Errori tipici da evitare

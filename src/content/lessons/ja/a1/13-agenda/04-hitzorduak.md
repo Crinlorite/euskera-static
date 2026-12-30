@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — 「〜頃に」「〜あたりに」。*Bederatziak aldera* — 「9時頃に」。'
 - id: ex-hit-fc
   type: flashcards

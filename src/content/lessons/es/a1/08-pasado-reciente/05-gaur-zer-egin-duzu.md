@@ -33,7 +33,7 @@ exercises:
     type: fill-in-blank
     prompt: 'He desayunado tostadas y café = Tostadak eta kafea ___ ___ (rellena: participio + auxiliar para "yo").'
     answers: ['hartu ditut', 'jan ditut', 'gosaldu ditut']
-    explanation: 'Para "tomar/comer varias cosas" se usa *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. También vale *gosaldu ditut*.'
+    explanation: 'Para "tomar/comer varias cosas" se usa *ditut* (auxiliar plural de ukan): *hartu ditut*. También vale *gosaldu ditut*.'
   - id: ex-05-gze-fb2
     type: fill-in-blank
     prompt: 'He ido al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: participio + auxiliar).'
@@ -62,12 +62,12 @@ Esta lección reúne todo el material de la unidad: pasado reciente con los dos 
 
 Para contar el día, sigue este recorrido:
 
-1. **Cuándo te has despertado** → *Gaur ___etan esnatu naiz.*
+1. **Cuándo te has despertado** → *Gaur ___ esnatu naiz.*
 2. **Qué has hecho por la mañana** → *Goizean ...*
 3. **Cómo has ido a algún sitio** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Qué has comido / bebido** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Qué has comido / bebido** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Qué has hecho por la tarde** → *Arratsaldean ...*
-6. **Cuándo y cómo te has acostado** → *Gauean ___etan oheratu naiz.*
+6. **Cuándo y cómo te has acostado** → *Gauean ___ oheratu naiz.*
 
 ## Modelo: el día de Maialen
 
@@ -92,7 +92,7 @@ Traducción aproximada:
 
 Sigue la misma plantilla pero con tu información real. Revisa estas dos cosas mientras escribes:
 
-1. **¿El verbo es transitivo o intransitivo?** Si tiene objeto → *dut/duzu/du…* (con sujeto -k). Si no → *naiz/zara/da…*
+1. **¿El verbo es transitivo o intransitivo?** Si tiene objeto → *dut/duzu/du…* (con sujeto -k). Si no → *naiz/zara/da…*. Ojo: *gosaldu*, *bazkaldu*, *afaldu* y los de *egin* (*lan egin*, *hitz egin*) van con *dut* aunque no lleven objeto.
 2. **¿La acción es habitual o pasada reciente?** Habitual = *-tzen/-ten + auxiliar*. Pasado reciente = participio sin sufijo + auxiliar.
 
 ## Errores típicos a evitar

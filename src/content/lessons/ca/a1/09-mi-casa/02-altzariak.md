@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "jo tinc (diverses coses)" — verb "ukan" amb objecte plural.'
 - id: ex-09-02-fc
   type: flashcards

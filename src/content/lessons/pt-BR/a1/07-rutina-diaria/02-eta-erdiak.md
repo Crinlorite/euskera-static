@@ -106,6 +106,7 @@ Quando já passaram minutos da hora exata, você usa a fórmula **HORA-ak eta MI
 
 | Hora | Basco |
 |---|---|
+| 1:05 | **Ordu bata eta bost dira** |
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
 | 5:15 | **Bostak eta laurden dira** |

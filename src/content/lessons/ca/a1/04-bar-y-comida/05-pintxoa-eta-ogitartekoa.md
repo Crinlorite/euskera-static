@@ -111,7 +111,7 @@ La fórmula és: **descriptor + format + bat (mesedez)**. El descriptor (el que 
 - *Txistor **errazio bat** hartuko dugu.* — Prendrem una ració de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un entrepà mixt, si us plau.
 
-> Quan demanes per compartir, fas servir **dugu** ("tenim / prenem nosaltres") o **hartuko dugu** ("prendrem"). En grup és molt habitual demanar diverses racions per a tothom.
+> Quan demanes per compartir, fas servir **hartuko dugu** ("prendrem"). En grup és molt habitual demanar diverses racions per a tothom.
 
 ## Variants i matisos
 

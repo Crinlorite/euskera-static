@@ -27,7 +27,7 @@ exercises:
   prompt: 팜플로나에 삽니다 = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = 산다 (직역: "살고 있다"). 1인칭이라면 "bizi naiz"가 됩니다.'
+  explanation: '"Bizi da" = 산다. 1인칭이라면 "bizi naiz"가 됩니다.'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — 어떤 직업이 가장 잘 어울리나요?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = 가지고 있다 (3인칭, 복수 목적어 — 나이는 복수로 셉니다).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ exercises:
 | euskaltegia (바스크어 학원) | *euskaltegi**an** lan egiten du* |
 | etxean (집에서) | *etxean lan egiten du* |
 
-> 기억하세요: 단어가 고유의 `-a`로 끝나면(tabern**a**), 그대로 유지됩니다 → *tabernan*. 자음으로 끝나면(Madril), `-e-`를 삽입합니다 → *Madrilen*.
+> 기억하세요: 단어가 고유의 `-a`로 끝나면(tabern**a**), 그대로 유지됩니다 → *tabernan*. 자음으로 끝나면(hotel), `-e-`를 삽입합니다 → *hotelean*.
 
 ## 직업 + 장소 = 완전한 소개
 

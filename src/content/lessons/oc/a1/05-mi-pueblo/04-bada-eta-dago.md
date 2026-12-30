@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Diferéncia clau entre \"dago\" e \"badago\":"
   options:
-    - "dago = ei; badago = i a, o «òc, i ei»"
+    - "dago = ei o i a; badago = «òc, i a», «òc, i ei»"
     - "non i a diferéncia"
     - "dago ei present, badago ei passat"
     - "badago ei sonque plurau"
   answer: 0
-  explanation: "\"Dago\" ei era forma neutra \"ei\". \"Ba-\" ei un \"òc\" apegat ath vèrb; per açò apareish en qüestions d'òc o non (Ba al dago?) e en responses afirmatiues (Bai, badago), tan frequentes en díder se i a quauquarren."
+  explanation: "\"Dago\" ei era forma neutra: \"ei\" o \"i a\" (Hemen taberna bat dago). \"Ba-\" ei un \"òc\" apegat ath vèrb; per açò apareish en qüestions d'òc o non (Ba al dago?) e en responses afirmatiues (Bai, badago), tan frequentes en díder se i a quauquarren."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Un còp que te confirmen qu'existís, çò naturau ei demandar **a on ei**, e al
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truc mnemotecnic:** entà *existir* pensa "**ba**" (un "òc" apegat ath vèrb: *badago* = "òc, i a") + dago/daude. Entà *èster* pensa sonque en *dago*/*daude* normaus. E eth `-rik` apareish en demanar e en negar, tostemp damb eth vèrb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar s'emplegue *bat* o un nombre (*taberna bat badago*).
+> **Truc mnemotecnic:** entà *existir* pensa "**ba**" (un "òc" apegat ath vèrb: *badago* = "òc, i a") + dago/daude. Entà *èster* pensa sonque en *dago*/*daude* normaus, que tanben vòlen díder "i a" (*Hemen taberna bat dago*). E eth `-rik` apareish en demanar e en negar, tostemp damb eth vèrb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar s'emplegue *bat* o un nombre (*taberna bat badago*).

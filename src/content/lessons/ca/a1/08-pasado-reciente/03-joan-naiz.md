@@ -93,7 +93,7 @@ exercises:
     es: he estat
 ---
 
-Els **verbs intransitius** són els que **no porten objecte**: ningú *desperta alguna cosa* o *va alguna cosa* — un, simplement, *es desperta*, *hi va*, *en ve*. En basc, aquests verbs fan servir l'auxiliar **izan** (naiz, zara, da…). En el passat recent, la fórmula és:
+Els **verbs intransitius** són els que **no porten objecte**: ningú *va alguna cosa* — un, simplement, *es desperta*, *hi va*, *en ve*. En basc, aquests verbs fan servir l'auxiliar **izan** (naiz, zara, da…). En el passat recent, la fórmula és:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

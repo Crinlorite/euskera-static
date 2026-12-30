@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "토스트와 커피로 아침을 먹었어요 = Tostadak eta kafea ___ ___ (빈칸 채우기: \"나\"에 해당하는 분사 + 조동사)."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "\"여러 가지를 먹다/마시다\"의 경우, *ukan*의 복수형 조동사인 *ditut*을 사용합니다: *hartu/jan ditut*. *gosaldu ditut*도 됩니다."
+  explanation: "\"여러 가지를 먹다/마시다\"의 경우, *ukan*의 복수형 조동사인 *ditut*을 사용합니다: *hartu ditut*. *gosaldu ditut*도 됩니다."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'euskaltegi에 걸어갔어요 = Euskaltegira oinez ___ ___ (빈칸 채우기: 분사 + 조동사).'
@@ -80,12 +80,12 @@ exercises:
 
 하루에 대해 이야기하려면 다음 순서를 따르세요:
 
-1. **언제 일어났는지** → *Gaur ___etan esnatu naiz.*
+1. **언제 일어났는지** → *Gaur ___ esnatu naiz.*
 2. **오전에 무엇을 했는지** → *Goizean ...*
 3. **어딘가에 어떻게 갔는지** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **무엇을 먹고 마셨는지** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **무엇을 먹고 마셨는지** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **오후에 무엇을 했는지** → *Arratsaldean ...*
-6. **언제 어떻게 잠자리에 들었는지** → *Gauean ___etan oheratu naiz.*
+6. **언제 어떻게 잠자리에 들었는지** → *Gauean ___ oheratu naiz.*
 
 ## 예시: Maialen의 하루
 
@@ -110,7 +110,7 @@ exercises:
 
 같은 양식을 따르되, 여러분의 실제 정보로 채워보세요. 작성하면서 다음 두 가지를 확인하세요:
 
-1. **동사가 타동사인가요, 자동사인가요?** 목적어가 있으면 → *dut/duzu/du…* (-k 주어). 없으면 → *naiz/zara/da…*
+1. **동사가 타동사인가요, 자동사인가요?** 목적어가 있으면 → *dut/duzu/du…* (-k 주어). 없으면 → *naiz/zara/da…*. 주의: *gosaldu*, *bazkaldu*, *afaldu*와 *egin* 동사(*lan egin*, *hitz egin*)는 목적어가 없어도 *dut*을 씁니다.
 2. **행동이 습관적인가요, 아니면 최근 과거의 일인가요?** 습관 = *-tzen/-ten + 조동사*. 최근 과거 = 접미사 없는 분사 + 조동사.
 
 ## 피해야 할 일반적인 실수

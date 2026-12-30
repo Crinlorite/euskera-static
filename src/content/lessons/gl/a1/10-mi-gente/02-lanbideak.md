@@ -139,7 +139,7 @@ Esta lección **amplía** as profesións que xa viches na unidade de descrición
 Se te fixas, moitas profesións levan sufixos típicos:
 
 - **`-ari` / `-lari`** → "o/a que se dedica a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "o/a que fai…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "o/a que fai…": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "gardián/gardiá de…": *erizain* (coidador/a de enfermos = enfermeiro/a), *atezaina* (porteiro/a).
 - **`-tzaile`** → forma produtiva: *saltzailea* (vendedor/a), *suhiltzailea* (bombeiro/a).
 

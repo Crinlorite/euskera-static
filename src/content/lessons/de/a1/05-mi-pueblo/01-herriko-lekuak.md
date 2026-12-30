@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (Bank) + Suffix -ra für die Richtung = banketxera, „zur Bank“.'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ Bevor du lernst, Wegbeschreibungen zu geben, brauchst du den Grundwortschatz, um
 | *botika* / *farmazia* | Apotheke |
 | *ile-apaindegia* | Friseursalon |
 | *liburutegia* | Bibliothek |
-| *eskola* / *ikastola* | Schule |
+| *eskola* / *ikastola* | Schule / baskischsprachige Schule |
 | *euskaltegia* | Baskisch-Schule |
 | *eliza* | Kirche |
 | *kiroldegia* | Sportzentrum |

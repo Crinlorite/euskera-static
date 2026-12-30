@@ -55,7 +55,7 @@ exercises:
   - eu: afaria
     es: a cea
   - eu: otordua
-    es: a comida (xenérico)
+    es: a comida (cada unha das do día)
   - eu: jan
     es: comer
   - eu: edan
@@ -124,7 +124,7 @@ Para dicir "teño fame" / "teño sede" en éuscaro, o máis sinxelo é usar o ve
 - **Maialen gose da.** — Maialen ten fame.
 - **Gu egarri gara.** — Nós temos sede.
 
-> Esta construción pode sorprenderte. En éuscaro, as sensacións físicas como fame, sede, sono exprésanse a miúdo con *izan* + adxectivo, coma se fosen un estado de ser. Veralo tamén con *logura naiz* (teño sono). Ollo: "teño frío" non segue este patrón — dise *hotzak nago*, con *egon*.
+> Esta construción pode sorprenderte. En éuscaro, as sensacións físicas como fame, sede, sono exprésanse a miúdo con *gose / egarri* + *izan*, coma se fosen un estado de ser. Veralo tamén con *logura naiz* (teño sono). Ollo: "teño frío" non segue este patrón — dise *hotzak nago*, con *egon*.
 
 ## Frases típicas
 

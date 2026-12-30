@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (più) e *gutxiago* (meno) sono i due comparativi di base per regolare le quantità.'
 - id: ex-neur-fc
   type: flashcards

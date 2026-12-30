@@ -139,7 +139,7 @@ Njàng bii dafay **yokk** ay métiye yi nga gisoon ci unite bu wax ni nit ki mel
 Bu nga xool, métiye yu bare am nañu sufiks (suffixe) yu ñu xam:
 
 - **`-ari` / `-lari`** → "kuy bokk boppam ci…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "kuy def…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "kuy def…": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "kuy wattu…": *erizain* (kuy wattu ñu feebar = ënfirmiyee), *atezaina* (wattukatu bunt).
 - **`-tzaile`** → melo bu yaatu: *saltzailea* (jaaykat), *suhiltzailea* (pompee).
 

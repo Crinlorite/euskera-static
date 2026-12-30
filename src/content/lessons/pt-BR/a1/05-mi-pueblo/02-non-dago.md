@@ -91,7 +91,7 @@ exercises:
     es: estão
 ---
 
-Você já conhece o sufixo **`-(e)an`** da lição "Onde você mora" (*Bilbon bizi naiz*). Aqui o aplicamos ao bairro: onde está cada coisa.
+Você já conhece o sufixo **`-(e)n`** da lição "Onde você mora" (*Bilbon bizi naiz*). Aqui o aplicamos ao bairro: onde está cada coisa.
 
 ## A pergunta: Non dago…?
 

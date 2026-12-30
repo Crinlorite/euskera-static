@@ -56,7 +56,7 @@ exercises:
       - { eu: daude, es: están }
 ---
 
-Ya conoces el sufijo **`-(e)an`** de la lección "Donde vives" (*Bilbon bizi naiz*). Aquí lo aplicamos al barrio: dónde está cada cosa.
+Ya conoces el sufijo **`-(e)n`** de la lección "Donde vives" (*Bilbon bizi naiz*). Aquí lo aplicamos al barrio: dónde está cada cosa.
 
 ## La pregunta: Non dago…?
 

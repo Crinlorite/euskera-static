@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = عمل. مع حالة NORA (-ra، التي تدل على الاتجاه): *lanera* = "إلى العمل".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ exercises:
 
 اتبع هذا القالب بمعلوماتك الحقيقية. إنها أفضل طريقة لتثبيت ما تعلمته:
 
-1. **في أي ساعة تستيقظ:** *Goizeko ___etan esnatzen naiz.*
+1. **في أي ساعة تستيقظ:** *Goizeko ___ esnatzen naiz.*
 2. **ماذا تفعل عند النهوض:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **كيف تذهب إلى العمل أو الدراسة:** *... oinez / autoz / autobusez joaten naiz.*
 4. **ماذا تفعل في فترة ما بعد الظهر:** *Arratsaldean ...*
-5. **في أي ساعة تتناول العشاء وتذهب إلى الفراش:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **في أي ساعة تتناول العشاء وتذهب إلى الفراش:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## عبارات مفيدة للربط
 

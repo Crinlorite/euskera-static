@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Almorcei torradas e café = Tostadak eta kafea ___ ___ (enche: participio + auxiliar para \"eu\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Para \"tomar/comer varias cousas\" úsase *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. Tamén vale *gosaldu ditut*."
+  explanation: "Para \"tomar/comer varias cousas\" úsase *ditut* (auxiliar plural de ukan): *hartu ditut*. Tamén vale *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Fun ao euskaltegi a pé = Euskaltegira oinez ___ ___ (enche: participio + auxiliar).'
@@ -80,12 +80,12 @@ Esta lección reúne todo o material da unidade: pasado recente cos dous auxilia
 
 Para contar o día, segue este percorrido:
 
-1. **Cando espertaches** → *Gaur ___etan esnatu naiz.*
+1. **Cando espertaches** → *Gaur ___ esnatu naiz.*
 2. **Que fixeches pola mañá** → *Goizean ...*
 3. **Como fuches a algún sitio** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Que comiches / bebiches** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Que comiches / bebiches** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Que fixeches pola tarde** → *Arratsaldean ...*
-6. **Cando e como te deitaches** → *Gauean ___etan oheratu naiz.*
+6. **Cando e como te deitaches** → *Gauean ___ oheratu naiz.*
 
 ## Modelo: o día de Maialen
 
@@ -110,7 +110,7 @@ Tradución aproximada:
 
 Segue o mesmo modelo pero coa túa información real. Revisa estas dúas cousas mentres escribes:
 
-1. **O verbo é transitivo ou intransitivo?** Se ten obxecto → *dut/duzu/du…* (co suxeito -k). Se non → *naiz/zara/da…*
+1. **O verbo é transitivo ou intransitivo?** Se ten obxecto → *dut/duzu/du…* (co suxeito -k). Se non → *naiz/zara/da…*. Ollo: *gosaldu*, *bazkaldu*, *afaldu* e os de *egin* (*lan egin*, *hitz egin*) van con *dut* aínda que non leven obxecto.
 2. **A acción é habitual ou pasado recente?** Habitual = *-tzen/-ten + auxiliar*. Pasado recente = participio sen sufixo + auxiliar.
 
 ## Erros típicos a evitar

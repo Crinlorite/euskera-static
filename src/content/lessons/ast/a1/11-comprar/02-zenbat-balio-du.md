@@ -85,7 +85,7 @@ Pa facer la compra fai falta saber entrugar pol preciu y entender la respuesta. 
 | *Zenbat da?* | ¿Cuánto ye? | a la fin, al pagar |
 | *Zenbatean dago kiloa?* | ¿A cuánto ta'l quilu? | entrugando'l preciu por unidá |
 
-`Zenbat` significa "cuánto/cuántos". *Balio* ye "valir". *Du* ye la forma "tien/fai" del verbu *ukan*.
+`Zenbat` significa "cuánto/cuántos". *Balio* ye "valir". *Du* ye'l so auxiliar (del verbu *ukan*, "tener").
 
 ## Responder col preciu
 

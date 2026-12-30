@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = trabayu. Col casu NORA (-ra, direición): *lanera* = "al trabayu".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Traducción averada:
 
 Sigui esta plantía cola to información real. Ye la meyor manera de fixar lo deprendío:
 
-1. **A qué hora te despiertes:** *Goizeko ___etan esnatzen naiz.*
+1. **A qué hora te despiertes:** *Goizeko ___ esnatzen naiz.*
 2. **Qué faes al llevantate:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Cómo vas al trabayu o estudiu:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Qué faes pela tarde:** *Arratsaldean ...*
-5. **A qué hora cenes y te acuestes:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **A qué hora cenes y te acuestes:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Frases útiles pa enllazar
 

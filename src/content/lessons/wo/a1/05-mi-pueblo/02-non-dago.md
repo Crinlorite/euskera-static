@@ -91,7 +91,7 @@ exercises:
     es: ñu ngi
 ---
 
-Xam nga sufiks (suffixe) **`-(e)an`** ci njàng "Fan nga dëkk" (*Bilbon bizi naiz*). Fii danu koy jëfandikoo ci gox gi: fan la nekk lu nekk.
+Xam nga sufiks (suffixe) **`-(e)n`** ci njàng "Fan nga dëkk" (*Bilbon bizi naiz*). Fii danu koy jëfandikoo ci gox gi: fan la nekk lu nekk.
 
 ## Laaj bi: Non dago…?
 

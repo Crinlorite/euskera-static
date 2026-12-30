@@ -91,7 +91,7 @@ exercises:
     es: son
 ---
 
-Ja coneishes eth sufix **`-(e)an`** dera leccion "A on viues" (*Bilbon bizi naiz*). Aciu l'apliquem ath barri: a on ei cada causa.
+Ja coneishes eth sufix **`-(e)n`** dera leccion "A on viues" (*Bilbon bizi naiz*). Aciu l'apliquem ath barri: a on ei cada causa.
 
 ## Era qüestion: Non dago…?
 

@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = работа. С падежом NORA (-ra, направление): *lanera* = "на работу".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ exercises:
 
 Используйте этот шаблон, подставив свою информацию. Это лучший способ закрепить изученное:
 
-1. **Во сколько вы просыпаетесь:** *Goizeko ___etan esnatzen naiz.*
+1. **Во сколько вы просыпаетесь:** *Goizeko ___ esnatzen naiz.*
 2. **Что вы делаете, когда встаёте:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Как вы добираетесь до работы или учёбы:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Что вы делаете днём:** *Arratsaldean ...*
-5. **Во сколько вы ужинаете и ложитесь спать:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **Во сколько вы ужинаете и ложитесь спать:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Полезные слова-связки
 

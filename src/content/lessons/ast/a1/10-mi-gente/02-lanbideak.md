@@ -139,7 +139,7 @@ Nesta lleición **amplíense** les profesiones que yá visti na unidá de descri
 Si te fixes, munches profesiones lleven sufixos típicos:
 
 - **`-ari` / `-lari`** → «el/la que se dedica a…»: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → «el/la que fai…»: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → «el/la que fai…»: *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → «guardián/a de…»: *erizain* (curiador/a d'enfermos = enfermeru/a), *atezaina* (porteru/a).
 - **`-tzaile`** → forma productiva: *saltzailea* (vendedor/a), *suhiltzailea* (bomberu/a).
 

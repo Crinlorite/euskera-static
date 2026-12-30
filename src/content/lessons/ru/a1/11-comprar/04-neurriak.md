@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (больше) и *gutxiago* (меньше) — это два основных слова, которые используются, чтобы скорректировать количество.'
 - id: ex-neur-fc
   type: flashcards

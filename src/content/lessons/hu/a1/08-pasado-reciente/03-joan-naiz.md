@@ -93,7 +93,7 @@ exercises:
     es: voltam (valahol/valahogy)
 ---
 
-A **tárgyatlan igéknek** **nincs tárgyuk**: senki sem *ébreszt fel valamit* vagy *megy valamit* — az ember egyszerűen *felébred*, *megy*, *jön*. Baszkul ezek az igék az **izan** segédigét használják (naiz, zara, da…). A közelmúltban a formula:
+A **tárgyatlan igéknek** **nincs tárgyuk**: senki sem *megy valamit* — az ember egyszerűen *felébred*, *megy*, *jön*. Baszkul ezek az igék az **izan** segédigét használják (naiz, zara, da…). A közelmúltban a formula:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

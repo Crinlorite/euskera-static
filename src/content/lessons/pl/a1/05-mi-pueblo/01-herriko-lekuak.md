@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (bank) + przyrostek kierunku -ra = banketxera, „do banku”.'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ Zanim nauczysz się wskazywać drogę, potrzebujesz podstawowego słownictwa do 
 | *botika* / *farmazia* | apteka |
 | *ile-apaindegia* | fryzjer |
 | *liburutegia* | biblioteka |
-| *eskola* / *ikastola* | szkoła |
+| *eskola* / *ikastola* | szkoła / szkoła z językiem baskijskim |
 | *euskaltegia* | szkoła języka baskijskiego |
 | *eliza* | kościół |
 | *kiroldegia* | ośrodek sportowy |

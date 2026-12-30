@@ -40,6 +40,8 @@ exercises:
   - Arratsaldean
   - arratsaldez
   - arratsaldeetan
+  - arrastian
+  - arrastirian
   explanation: '"Arratsalde" = 오후; 처격 접미사 "-(e)an"이 붙으면 *arratsaldean*(오후에)이 됩니다.'
 - id: ex-03-em-fb2
   type: fill-in-blank
@@ -50,6 +52,7 @@ exercises:
   - gauez
   - gauaz
   - gauetan
+  - arratsean
   explanation: '"Gau" = 밤; 처격 접미사 "-ean"이 붙으면 *gauean*이 됩니다.'
 - id: ex-03-em-mp
   type: match-pairs

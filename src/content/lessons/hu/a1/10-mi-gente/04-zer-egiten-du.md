@@ -27,7 +27,7 @@ exercises:
   prompt: Pamplonában él = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = él (szó szerint: "élő van"). Első személyben "bizi naiz" lenne.'
+  explanation: '"Bizi da" = él. Első személyben "bizi naiz" lenne.'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — melyik foglalkozás illik hozzá a legjobban?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = van neki (harmadik személy, többes számú tárgy — az éveket többes számban számoljuk).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ A **`-(e)an`** ("-ban/-ben") toldalékot már ismered a környékről és a lak�
 | euskaltegia (baszk nyelviskola) | *euskaltegi**an** lan egiten du* |
 | etxean (otthon) | *etxean lan egiten du* |
 
-> Ne feledd: ha a szó eredendő `-a` hangra végződik (tabern**a**), az megmarad → *tabernan*. Ha mássalhangzóra (Madril), közé `-e-` kerül → *Madrilen*.
+> Ne feledd: ha a szó eredendő `-a` hangra végződik (tabern**a**), az megmarad → *tabernan*. Ha mássalhangzóra (hotel), közé `-e-` kerül → *hotelean*.
 
 ## Foglalkozás + hely = teljes portré
 

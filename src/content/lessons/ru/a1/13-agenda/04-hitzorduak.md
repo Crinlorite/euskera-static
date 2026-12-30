@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — «около», «примерно». *Bederatziak aldera* — «около девяти».'
 - id: ex-hit-fc
   type: flashcards

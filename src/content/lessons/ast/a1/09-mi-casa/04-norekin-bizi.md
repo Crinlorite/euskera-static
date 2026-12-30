@@ -35,6 +35,7 @@ exercises:
   prompt: Vivo colos mios padres = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'En plural el sufixu ye "-ekin": guraso + -ekin = gurasoekin (colos padres).'
 - id: ex-09-04-mc2
   type: multiple-choice

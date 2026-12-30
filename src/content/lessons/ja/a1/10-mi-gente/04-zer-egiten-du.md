@@ -27,7 +27,7 @@ exercises:
   prompt: パンプローナに住んでいます = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = 住んでいます（直訳：「住んでいる状態です」）。一人称なら "bizi naiz" になります。'
+  explanation: '"Bizi da" = 住んでいます。一人称なら "bizi naiz" になります。'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — どの職業が一番ふさわしいですか？"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = 持っています（三人称、複数目的語 — 年齢は複数で数えます）。'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ exercises:
 | euskaltegia（バスク語学校） | *euskaltegi**an** lan egiten du* |
 | etxean（家で） | *etxean lan egiten du* |
 
-> 覚えておきましょう：単語が本来の `-a`（tabern**a**）で終わる場合はそのまま保たれます → *tabernan*。子音で終わる場合（Madril）は `-e-` を挟みます → *Madrilen*。
+> 覚えておきましょう：単語が本来の `-a`（tabern**a**）で終わる場合はそのまま保たれます → *tabernan*。子音で終わる場合（hotel）は `-e-` を挟みます → *hotelean*。
 
 ## 職業 + 場所 = 完全な人物像
 

@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Kluczowa różnica między „dago” a „badago”:"
   options:
-    - "dago = jest/znajduje się; badago = jest (istnieje) albo „tak, jest”"
+    - "dago = znajduje się albo jest (istnieje); badago = „tak, jest”"
     - "nie ma różnicy"
     - "dago to czas teraźniejszy, badago to czas przeszły"
     - "badago jest tylko w liczbie mnogiej"
   answer: 0
-  explanation: "\"Dago\" to neutralna forma oznaczająca „jest”, „znajduje się”. \"Ba-\" to \"tak\" doklejone do czasownika; dlatego pojawia się w pytaniach tak/nie (Ba al dago?) i w odpowiedziach twierdzących (Bai, badago), tak częstych, gdy mówisz, czy coś jest."
+  explanation: "\"Dago\" to neutralna forma oznaczająca „znajduje się” albo „jest (istnieje)” (Hemen taberna bat dago). \"Ba-\" to \"tak\" doklejone do czasownika; dlatego pojawia się w pytaniach tak/nie (Ba al dago?) i w odpowiedziach twierdzących (Bai, badago), tak częstych, gdy mówisz, czy coś jest."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Gdy już ktoś potwierdzi, że coś istnieje, naturalne jest pytanie **gdzie to 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” ("tak" doklejone do czasownika: *badago* = „tak, jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*. A `-rik` pojawia się przy pytaniu i przy przeczeniu, zawsze z czasownikiem w liczbie pojedynczej (*Ba al dago tabernarik?*, *Ez dago tabernarik*); przy twierdzeniu używa się *bat* albo liczby (*taberna bat badago*).
+> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” ("tak" doklejone do czasownika: *badago* = „tak, jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*, które znaczy też „jest (istnieje)” (*Hemen taberna bat dago*). A `-rik` pojawia się przy pytaniu i przy przeczeniu, zawsze z czasownikiem w liczbie pojedynczej (*Ba al dago tabernarik?*, *Ez dago tabernarik*); przy twierdzeniu używa się *bat* albo liczby (*taberna bat badago*).

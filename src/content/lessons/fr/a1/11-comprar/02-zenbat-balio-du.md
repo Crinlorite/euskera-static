@@ -85,7 +85,7 @@ Pour faire les courses, il faut savoir demander le prix et comprendre la répons
 | *Zenbat da?* | C'est combien ? | à la fin, au moment de payer |
 | *Zenbatean dago kiloa?* | Le kilo est à combien ? | pour demander le prix à l'unité |
 
-`Zenbat` signifie « combien ». *Balio* veut dire « valoir ». *Du* est la forme « il/elle a/fait » du verbe *ukan*.
+`Zenbat` signifie « combien ». *Balio* veut dire « valoir ». *Du* est son auxiliaire (du verbe *ukan*, « avoir »).
 
 ## Répondre avec le prix
 

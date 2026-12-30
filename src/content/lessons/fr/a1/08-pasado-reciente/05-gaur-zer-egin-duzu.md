@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "J'ai pris des tartines et un café au petit-déjeuner = Tostadak eta kafea ___ ___ (complète : participe + auxiliaire pour « je »)."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Pour « prendre/manger plusieurs choses », on utilise *ditut* (auxiliaire pluriel de *ukan*) : *hartu/jan ditut*. *gosaldu ditut* convient aussi."
+  explanation: "Pour « prendre/manger plusieurs choses », on utilise *ditut* (auxiliaire pluriel de *ukan*) : *hartu ditut*. *gosaldu ditut* convient aussi."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Je suis allé(e) à l''euskaltegi à pied = Euskaltegira oinez ___ ___ (complète : participe + auxiliaire).'
@@ -80,12 +80,12 @@ Cette leçon rassemble tout le contenu de l'unité : le passé récent avec les 
 
 Pour raconter ta journée, suis ce parcours :
 
-1. **À quelle heure tu t'es réveillé(e)** → *Gaur ___etan esnatu naiz.*
+1. **À quelle heure tu t'es réveillé(e)** → *Gaur ___ esnatu naiz.*
 2. **Ce que tu as fait le matin** → *Goizean ...*
 3. **Comment tu es allé(e) quelque part** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Ce que tu as mangé / bu** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Ce que tu as mangé / bu** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Ce que tu as fait l'après-midi** → *Arratsaldean ...*
-6. **Quand et comment tu t'es couché(e)** → *Gauean ___etan oheratu naiz.*
+6. **Quand et comment tu t'es couché(e)** → *Gauean ___ oheratu naiz.*
 
 ## Modèle : la journée de Maialen
 
@@ -110,7 +110,7 @@ Traduction approximative :
 
 Suis le même modèle, mais avec tes informations réelles. Vérifie ces deux choses pendant que tu écris :
 
-1. **Le verbe est-il transitif ou intransitif ?** S'il a un complément d'objet → *dut/duzu/du…* (avec le sujet en -k). Sinon → *naiz/zara/da…*
+1. **Le verbe est-il transitif ou intransitif ?** S'il a un complément d'objet → *dut/duzu/du…* (avec le sujet en -k). Sinon → *naiz/zara/da…*. Attention : *gosaldu*, *bazkaldu*, *afaldu* et les verbes avec *egin* (*lan egin*, *hitz egin*) prennent *dut* même sans complément d'objet.
 2. **L'action est-elle habituelle ou au passé récent ?** Habituelle = *-tzen/-ten + auxiliaire*. Passé récent = participe sans suffixe + auxiliaire.
 
 ## Erreurs typiques à éviter

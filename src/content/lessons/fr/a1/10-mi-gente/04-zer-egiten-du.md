@@ -27,7 +27,7 @@ exercises:
   prompt: Il/elle vit à Pampelune = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '« Bizi da » = il/elle vit (littéralement : « est en train de vivre »). Pour la 1re personne, ce serait « bizi naiz ».'
+  explanation: '« Bizi da » = il/elle vit. Pour la 1re personne, ce serait « bizi naiz ».'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "« Berak euskaltegian lan egiten du » — à quelle profession cela correspond-il le mieux ?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: « Ditu » = il/elle a (3e personne, objet pluriel — les années se comptent au pluriel).
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ Le suffixe **`-(e)an`** (« à/dans ») t'est déjà familier depuis l'unité su
 | euskaltegia (école de basque) | *euskaltegi**an** lan egiten du* |
 | etxean (à la maison) | *etxean lan egiten du* |
 
-> Souviens-toi : si le mot se termine par un `-a` organique (tabern**a**), il se conserve → *tabernan*. S'il se termine par une consonne (Madril), on intercale un `-e-` → *Madrilen*.
+> Souviens-toi : si le mot se termine par un `-a` organique (tabern**a**), il se conserve → *tabernan*. S'il se termine par une consonne (hotel), on intercale un `-e-` → *hotelean*.
 
 ## Profession + lieu = portrait complet
 

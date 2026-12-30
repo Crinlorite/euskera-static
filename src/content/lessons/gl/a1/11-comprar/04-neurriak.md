@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (máis) e *gutxiago* (menos) son os dous comparativos básicos para regular cantidades.'
 - id: ex-neur-fc
   type: flashcards

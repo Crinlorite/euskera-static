@@ -35,6 +35,7 @@ exercises:
   prompt: Ich wohne bei meinen Eltern = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'Im Plural lautet das Suffix „-ekin“: guraso + -ekin = gurasoekin (mit den Eltern).'
 - id: ex-09-04-mc2
   type: multiple-choice

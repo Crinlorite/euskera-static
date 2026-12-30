@@ -139,7 +139,7 @@ Această lecție **extinde** profesiile pe care le-ai văzut deja în unitatea d
 Dacă ești atent/ă, multe profesii au sufixe tipice:
 
 - **`-ari` / `-lari`** → „cel/cea care se dedică...”: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → „cel/cea care face...”: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → „cel/cea care face...”: *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → „paznic/ă de...”: *erizain* (îngrijitor/oare de bolnavi = asistent/ă medical/ă), *atezaina* (portar/portăriță).
 - **`-tzaile`** → formă productivă: *saltzailea* (vânzător/oare), *suhiltzailea* (pompier).
 

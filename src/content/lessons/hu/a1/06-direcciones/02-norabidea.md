@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" vagy "jarraitu aurrera" — mindkettő jó arra, hogy "menj egyenesen".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ A baszkban a mozgást kifejező igék állító felszólító módja nagyon egys
 | **Sartu** | sartu | menj be |
 | **Irten** | irten | menj ki |
 | **Zeharkatu** | zeharkatu | kelj át |
-| **Iritsi** / **heldu** | iritsi / heldu | érkezz meg / érj oda (… arte = "…-ig") |
+| **Iritsi** / **heldu** | iritsi / heldu | érkezz meg / érj oda (…-raino = "…-ig") |
 
 > A *Jo* szó szerint azt jelenti, "ütni", de átvitt értelemben "valami felé tartani" jelentésben használják: **jo ezkerrera** = "tarts balra".
 

@@ -27,7 +27,7 @@ exercises:
   prompt: Живее в Памплона = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = живее (буквално: "е живеещ"). За 1-во лице би било "bizi naiz".'
+  explanation: '"Bizi da" = живее. За 1-во лице би било "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — с коя професия се връзва най-добре?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = има (3-то лице, допълнение в множествено число — годините се броят в множествено число).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ exercises:
 | euskaltegia (школа по баски) | *euskaltegi**an** lan egiten du* |
 | etxean (вкъщи) | *etxean lan egiten du* |
 
-> Помни: ако думата завършва на `-a` по природа (tabern**a**), то се запазва → *tabernan*. Ако завършва на съгласна (Madril), се вмъква `-e-` → *Madrilen*.
+> Помни: ако думата завършва на `-a` по природа (tabern**a**), то се запазва → *tabernan*. Ако завършва на съгласна (hotel), се вмъква `-e-` → *hotelean*.
 
 ## Професия + място = цял портрет
 

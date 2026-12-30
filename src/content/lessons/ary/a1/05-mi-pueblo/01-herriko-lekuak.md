@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (البنكة) + اللاحقة -ra ديال الاتجاه = banketxera، "للبنكة".'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | الفرمسيان |
 | *ile-apaindegia* | الكوافور |
 | *liburutegia* | الخزانة |
-| *eskola* / *ikastola* | المدرسة |
+| *eskola* / *ikastola* | المدرسة / مدرسة بالباسكية |
 | *euskaltegia* | مدرسة الباسكية |
 | *eliza* | الكنيسة |
 | *kiroldegia* | القاعة الرياضية |

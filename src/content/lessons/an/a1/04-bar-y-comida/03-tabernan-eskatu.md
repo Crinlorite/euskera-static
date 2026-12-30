@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "preneré". Ye una traza mui común de demandar.'
 - id: ex-tab-fb2
   type: fill-in-blank

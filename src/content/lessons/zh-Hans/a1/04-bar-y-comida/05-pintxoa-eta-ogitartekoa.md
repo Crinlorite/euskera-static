@@ -111,7 +111,7 @@ exercises:
 - *Txistor **errazio bat** hartuko dugu.* — 我们要一份 txistorra。
 - *Ogitarteko **mistoa**, mesedez.* — 请给我一个混合三明治。
 
-> 当你点餐是为了分享时，使用 **dugu**（“我们有/我们吃”）或 **hartuko dugu**（“我们将要吃”）。一群人一起时，为所有人点几份菜是很常见的。
+> 当你点餐是为了分享时，使用 **hartuko dugu**（“我们将要吃”）。一群人一起时，为所有人点几份菜是很常见的。
 
 ## 变体与细微差别
 

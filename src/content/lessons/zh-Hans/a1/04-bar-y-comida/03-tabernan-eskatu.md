@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = “我要喝/拿”。这是一种非常常见的点单方式。'
 - id: ex-tab-fb2
   type: fill-in-blank

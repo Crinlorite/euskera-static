@@ -35,6 +35,7 @@ exercises:
   prompt: Je vis avec mes parents = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'Au pluriel, le suffixe est « -ekin » : guraso + -ekin = gurasoekin (avec les parents).'
 - id: ex-09-04-mc2
   type: multiple-choice

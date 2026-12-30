@@ -27,7 +27,7 @@ exercises:
   prompt: Viu en Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = viu (literaument: "ei viuent"). Tàra 1a persona serie "bizi naiz".'
+  explanation: '"Bizi da" = viu. Tàra 1a persona serie "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — en quina profession encaixe melhor?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = a (3au persona, objècte plurau — es ans se compden en plurau).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ Eth sufix **`-(e)an`** ("en") ja lo coneishes dera unitat de barri e de residén
 | euskaltegia (acadèmia de basc) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
-> Brembe-te: se era paraula acabe en `-a` organica (tabern**a**), se manten → *tabernan*. Se acabe en consonanta (Madril), s'i intercale `-e-` → *Madrilen*.
+> Brembe-te: se era paraula acabe en `-a` organica (tabern**a**), se manten → *tabernan*. Se acabe en consonanta (hotel), s'i intercale `-e-` → *hotelean*.
 
 ## Profession + lòc = retrait complet
 

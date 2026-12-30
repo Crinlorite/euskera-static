@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "por volta de", "lá pelas". *Bederatziak aldera* — "por volta das nove".'
 - id: ex-hit-fc
   type: flashcards

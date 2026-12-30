@@ -16,14 +16,15 @@ export function splitGap(prompt: string): GapParts {
   return { before: prompt.slice(0, m.index), after: prompt.slice(m.index + m[0].length), gap: m[0] };
 }
 
-const clean = (s: string) => normalize(s).replace(/\s+/g, ' ');
+// Los signos de los extremos («Besterik?», «-aldaketa») no cambian la respuesta.
+const clean = (s: string) => normalize(s).replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '').replace(/\s+/g, ' ');
 // Como `normalize()` pero sin recortar: el espacio junto al hueco decide si va pegado.
 const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
 /**
  * ¿Es correcta la respuesta? Además de las respuestas tal cual, cuando el hueco
  * va pegado a una palabra ("Donostia___", el sufijo) se acepta la palabra
- * entera ("Donostian") y, si va pegado por delante, el sufijo con guion ("-n"):
+ * entera ("Donostian"). El sufijo con guion ("-n") vale porque `clean` lo quita:
  * en pantalla la raíz y la caja se ven separadas y es natural escribir así
  * (ticket EU-0005). Nada de esto acepta una respuesta sin el sufijo correcto.
  */
@@ -36,7 +37,6 @@ export function isFillCorrect(value: string, answers: string[], before = '', aft
     const n = clean(a);
     if (!n) return false;
     if (v === n) return true;
-    if ((stem || tail) && v === stem + n + tail) return true;
-    return Boolean(stem) && v === `-${n}`;
+    return Boolean(stem || tail) && v === stem + n + tail;
   });
 }

@@ -20,7 +20,7 @@ exercises:
   - 重さはどのくらいですか？
   - いくつありますか？
   answer: 0
-  explanation: '*zenbat* = いくら／いくつ; *balio* = 価値がある／値段がする; *du* = 「彼／彼女は持つ／値段がする」。'
+  explanation: '*zenbat* = いくら／いくつ; *balio du* = 価値がある／値段がする。'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: バスク語で「20」は何と言いますか？
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: '「複数のもの」にはふつう *ditut* を使います。*dut* も正しい形です。'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ exercises:
 | *Zenbat dira denera?* | 全部でいくらですか？ |
 | *Pagatu daiteke?* | お会計できますか？ |
 
-> **Zenbat** は「いくら／いくつ」という意味です。*Zenbat urte dituzu?*（「何歳ですか？」）で既に出てきましたね。**Balio** = 「価値がある／値段がする」。
+> **Zenbat** は「いくら／いくつ」という意味です。*Zenbat urte dituzu?*（「何歳ですか？」）で既に出てきましたね。**Balio du** = 「価値がある／値段がする」。
 
 ## 20までの数字（復習）
 

@@ -93,7 +93,7 @@ exercises:
     es: è estada/estat
 ---
 
-Es **vèrbs intransitius** son aqueri que **non an objècte**: arrés non *desvelhe quauquarren* o *va quauquarren* — un simplament *se desvelhe*, *va*, *ven*. En basc, aguesti vèrbs empleguen er auxiliar **izan** (naiz, zara, da…). En passat recent era formula ei:
+Es **vèrbs intransitius** son aqueri que **non an objècte**: arrés non *va quauquarren* — un simplament *se desvelhe*, *va*, *ven*. En basc, aguesti vèrbs empleguen er auxiliar **izan** (naiz, zara, da…). En passat recent era formula ei:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

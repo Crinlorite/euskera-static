@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago*（更多）和*gutxiago*（更少）是调节数量的两个基本比较词。'
 - id: ex-neur-fc
   type: flashcards

@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "~쯤", "경". *Bederatziak aldera* — "9시쯤".'
 - id: ex-hit-fc
   type: flashcards

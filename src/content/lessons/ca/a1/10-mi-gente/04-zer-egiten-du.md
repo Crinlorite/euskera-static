@@ -27,7 +27,7 @@ exercises:
   prompt: Viu a Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '«Bizi da» = viu (literalment: «està vivint»). Per a la 1a persona seria «bizi naiz».'
+  explanation: '«Bizi da» = viu. Per a la 1a persona seria «bizi naiz».'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "«Berak euskaltegian lan egiten du». En quina professió encaixa millor?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '«Ditu» = té (3a persona, objecte plural: els anys es compten en plural).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ El sufix **`-(e)an`** («en») ja el coneixes de la unitat del barri i de la res
 | euskaltegia (acadèmia de basc) | *euskaltegi**an** lan egiten du* |
 | etxean (a casa) | *etxean lan egiten du* |
 
-> Recorda: si la paraula acaba en `-a` orgànica (tabern**a**), es manté → *tabernan*. Si acaba en consonant (Madril), s'hi intercala una `-e-` → *Madrilen*.
+> Recorda: si la paraula acaba en `-a` orgànica (tabern**a**), es manté → *tabernan*. Si acaba en consonant (hotel), s'hi intercala una `-e-` → *hotelean*.
 
 ## Professió + lloc = retrat complet
 

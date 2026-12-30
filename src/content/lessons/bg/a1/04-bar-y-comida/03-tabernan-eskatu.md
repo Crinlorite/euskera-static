@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "ще взема". Много често срещан начин да поръчаш.'
 - id: ex-tab-fb2
   type: fill-in-blank

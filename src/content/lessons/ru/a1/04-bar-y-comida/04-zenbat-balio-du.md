@@ -20,7 +20,7 @@ exercises:
   - Сколько весит?
   - Сколько их?
   answer: 0
-  explanation: '*zenbat* = сколько; *balio* = цена / стоит; *du* = «он/она имеет» (от *ukan*).'
+  explanation: '*zenbat* = сколько; *balio du* = стоит.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Как сказать «двадцать» на баскском?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Для «нескольких предметов» обычно используется *ditut*; *dut* тоже правильно.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ exercises:
 | *Zenbat dira denera?* | Сколько всего? |
 | *Pagatu daiteke?* | Можно заплатить? |
 
-> **Zenbat** — это «сколько» — вы уже видели это в *Zenbat urte dituzu?* («Сколько тебе лет?»). **Balio** = «стоит».
+> **Zenbat** — это «сколько» — вы уже видели это в *Zenbat urte dituzu?* («Сколько тебе лет?»). **Balio du** = «стоит».
 
 ## Числа до 20 (повторение)
 

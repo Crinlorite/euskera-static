@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (повече) и *gutxiago* (по-малко) са двете основни сравнителни думи за регулиране на количествата.'
 - id: ex-neur-fc
   type: flashcards

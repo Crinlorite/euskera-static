@@ -27,7 +27,7 @@ exercises:
   prompt: يعيش في Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = يعيش (حرفياً: "يكون عائشاً"). للمتكلم تكون "bizi naiz".'
+  explanation: '"Bizi da" = يعيش. للمتكلم تكون "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — مع أي مهنة يتناسب هذا أكثر؟"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = لديه (صيغة الغائب، مفعول به جمع — تُعدّ السنوات بصيغة الجمع).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ exercises:
 | euskaltegia (أكاديمية لغة الباسك) | *euskaltegi**an** lan egiten du* |
 | etxean (في البيت) | *etxean lan egiten du* |
 
-> تذكّر: إذا انتهت الكلمة بـ `-a` أصلية (tabern**a**)، فإنها تبقى → *tabernan*. وإذا انتهت بحرف ساكن (Madril)، تُدرَج `-e-` → *Madrilen*.
+> تذكّر: إذا انتهت الكلمة بـ `-a` أصلية (tabern**a**)، فإنها تبقى → *tabernan*. وإذا انتهت بحرف ساكن (hotel)، تُدرَج `-e-` → *hotelean*.
 
 ## المهنة + المكان = صورة كاملة
 

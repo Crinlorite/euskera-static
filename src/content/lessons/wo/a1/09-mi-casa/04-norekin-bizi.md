@@ -35,6 +35,7 @@ exercises:
   prompt: Maa ngi dëkk ak samay waajur = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'Ci plireer sufiks bi mooy "-ekin": guraso + -ekin = gurasoekin (ak waajur yi).'
 - id: ex-09-04-mc2
   type: multiple-choice

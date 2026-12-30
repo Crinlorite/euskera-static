@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "「トーストとコーヒーで朝食をとった」= *Tostadak eta kafea* ___ ___ （空欄を埋めてください：分詞 + 「私」の助動詞）。"
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "「複数のものを食べる/飲む」には、*ditut*（*ukan*の複数形助動詞）を使います：*hartu/jan ditut*。*gosaldu ditut* も使えます。"
+  explanation: "「複数のものを食べる/飲む」には、*ditut*（*ukan*の複数形助動詞）を使います：*hartu ditut*。*gosaldu ditut* も使えます。"
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 「*euskaltegi*に歩いて行った」= *Euskaltegira oinez* ___ ___ （空欄を埋めてください：分詞 + 助動詞）。
@@ -80,12 +80,12 @@ exercises:
 
 一日について語るには、この流れに従いましょう：
 
-1. **いつ起きたか** → *Gaur ___etan esnatu naiz.*
+1. **いつ起きたか** → *Gaur ___ esnatu naiz.*
 2. **午前中に何をしたか** → *Goizean ...*
 3. **どこかへどうやって行ったか** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **何を食べたり飲んだりしたか** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **何を食べたり飲んだりしたか** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **午後に何をしたか** → *Arratsaldean ...*
-6. **いつ、どのように寝たか** → *Gauean ___etan oheratu naiz.*
+6. **いつ、どのように寝たか** → *Gauean ___ oheratu naiz.*
 
 ## モデル文：マイアレンの一日
 
@@ -110,7 +110,7 @@ exercises:
 
 同じテンプレートに従って、あなたの本当の情報を入れてみましょう。書くときには、次の2点を確認してください：
 
-1. **動詞は他動詞ですか、自動詞ですか？** 目的語がある場合 → *dut/duzu/du…*（主語に-kが付く）。ない場合 → *naiz/zara/da…*
+1. **動詞は他動詞ですか、自動詞ですか？** 目的語がある場合 → *dut/duzu/du…*（主語に-kが付く）。ない場合 → *naiz/zara/da…*。注意：*gosaldu*、*bazkaldu*、*afaldu* と *egin* を使う動詞（*lan egin*、*hitz egin*）は、目的語がなくても *dut* を使います。
 2. **その行動は習慣的なものですか、それとも最近の過去ですか？** 習慣 = *-tzen/-ten + 助動詞*。最近の過去 = 接尾辞なしの分詞 + 助動詞。
 
 ## 避けるべき典型的な間違い

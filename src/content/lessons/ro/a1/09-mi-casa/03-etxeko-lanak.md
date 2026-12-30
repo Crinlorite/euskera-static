@@ -96,7 +96,7 @@ exercises:
 
 | Treabă | Cum se spune |
 |---|---|
-| A face patul | *ohea jantzi* |
+| A face patul | *ohea egin* / *ohea jantzi* |
 | A spăla vasele | *ontziak garbitu* / *harrikoa egin* |
 | A da cu aspiratorul | *xurgagailua pasatu* |
 | A întinde rufele | *arropa zabaldu* |

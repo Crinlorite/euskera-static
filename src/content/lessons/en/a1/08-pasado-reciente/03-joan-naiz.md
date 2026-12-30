@@ -93,7 +93,7 @@ exercises:
     es: I have been
 ---
 
-**Intransitive verbs** are those that **don't take an object**: you don't *wake something up* or *go something* — you simply *wake up*, *go*, *come*. In Basque, these verbs use the auxiliary **izan** (naiz, zara, da…). In the recent past, the formula is:
+**Intransitive verbs** are those that **don't take an object**: you don't *go something* — you simply *wake up*, *go*, *come*. In Basque, these verbs use the auxiliary **izan** (naiz, zara, da…). In the recent past, the formula is:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

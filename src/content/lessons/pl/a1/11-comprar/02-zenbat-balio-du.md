@@ -85,7 +85,7 @@ Robiąc zakupy, trzeba umieć zapytać o cenę i zrozumieć odpowiedź. W język
 | *Zenbat da?* | Ile to będzie? | na koniec, przy płaceniu |
 | *Zenbatean dago kiloa?* | Po ile jest kilogram? | pytając o cenę za jednostkę |
 
-`Zenbat` oznacza „ile”. *Balio* to „kosztować”, „być wartym”. *Du* to forma „ma/robi” czasownika *ukan*.
+`Zenbat` oznacza „ile”. *Balio* to „kosztować”, „być wartym”. *Du* to jego czasownik posiłkowy (od *ukan*, „mieć”).
 
 ## Odpowiadanie na pytanie o cenę
 

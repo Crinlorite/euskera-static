@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "körül, tájban". *Bederatziak aldera* — "kilenc körül".'
 - id: ex-hit-fc
   type: flashcards

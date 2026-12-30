@@ -139,7 +139,7 @@ exercises:
 إلا ردّيتي البال، بزاف ديال المهن فيهم لواحق معروفة:
 
 - **`-ari` / `-lari`** → "اللي خدام ف…": *kazetari*، *dantzari*، *mekanikari*، *sukaldari*.
-- **`-le`** → "اللي كيدير…": *irakasle*، *idazle*، *ikasle*، *arrantzale*.
+- **`-le`** → "اللي كيدير…": *irakasle*، *idazle*، *ikasle*.
 - **`-zain`** → "العساس ديال…": *erizain* (اللي كيتهلا فالمرضى = فرملي)، *atezaina* (البواب).
 - **`-tzaile`** → شكل كيتستعمل بزاف: *saltzailea* (بياع)، *suhiltzailea* (پومپيي).
 

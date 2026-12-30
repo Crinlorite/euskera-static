@@ -91,7 +91,7 @@ exercises:
     es: sono / stanno
 ---
 
-Conosci già il suffisso **`-(e)an`** dalla lezione "Dove vivi" (*Bilbon bizi naiz*). Qui lo applichiamo al quartiere: dove si trova ogni cosa.
+Conosci già il suffisso **`-(e)n`** dalla lezione "Dove vivi" (*Bilbon bizi naiz*). Qui lo applichiamo al quartiere: dove si trova ogni cosa.
 
 ## La domanda: Non dago…?
 

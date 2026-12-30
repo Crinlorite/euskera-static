@@ -139,7 +139,7 @@ Cette leçon **approfondit** les métiers que tu as déjà vus dans l'unité sur
 Si tu regardes bien, de nombreux métiers ont des suffixes typiques :
 
 - **`-ari` / `-lari`** → « celui/celle qui se consacre à… » : *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → « celui/celle qui fait… » : *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → « celui/celle qui fait… » : *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → « gardien/ne de… » : *erizain* (soignant/e de malades = infirmier/ère), *atezaina* (gardien/ne d'immeuble).
 - **`-tzaile`** → forme productive : *saltzailea* (vendeur/euse), *suhiltzailea* (pompier/ère).
 

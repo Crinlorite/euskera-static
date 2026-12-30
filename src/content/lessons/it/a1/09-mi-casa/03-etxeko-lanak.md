@@ -96,7 +96,7 @@ In questa lezione impari i verbi di base per parlare delle **etxeko lanak** (fac
 
 | Faccenda | Come si dice |
 |---|---|
-| Fare il letto | *ohea jantzi* |
+| Fare il letto | *ohea egin* / *ohea jantzi* |
 | Lavare i piatti | *ontziak garbitu* / *harrikoa egin* |
 | Passare l'aspirapolvere | *xurgagailua pasatu* |
 | Stendere il bucato | *arropa zabaldu* |

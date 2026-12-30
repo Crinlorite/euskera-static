@@ -20,7 +20,7 @@ exercises:
   - Canto pesa?
   - Cantos hai?
   answer: 0
-  explanation: '*zenbat* = canto/cantos; *balio* = vale/custa; *du* = "ten/custa el/ela".'
+  explanation: '*zenbat* = canto/cantos; *balio du* = vale/custa.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Como se di "vinte" en éuscaro?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Para "varias cousas" o máis habitual é *ditut*; *dut* tamén é correcto.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Para preguntar prezos en éuscaro e entender o que che din ao cobrar, necesitas 
 | *Zenbat dira denera?* | Canto é en total? |
 | *Pagatu daiteke?* | Pódese pagar? |
 
-> **Zenbat** é "canto / cantos" — xa o viches con *Zenbat urte dituzu?* ("Cantos anos tes?"). **Balio** = "vale / custa".
+> **Zenbat** é "canto / cantos" — xa o viches con *Zenbat urte dituzu?* ("Cantos anos tes?"). **Balio du** = "vale / custa".
 
 ## Números ata 20 (recordatorio)
 

@@ -20,7 +20,7 @@ exercises:
   - Quanto pesa?
   - Quantos há?
   answer: 0
-  explanation: '*zenbat* = quanto/quantos; *balio* = vale/custa; *du* = "tem/custa ele/ela".'
+  explanation: '*zenbat* = quanto/quantos; *balio du* = vale/custa.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Como se diz "vinte" em basco?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Para "várias coisas" o mais comum é *ditut*; *dut* também está correto.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Para perguntar preços em basco e entender o que lhe dizem na hora de cobrar, vo
 | *Zenbat dira denera?* | Quanto é no total? |
 | *Pagatu daiteke?* | Dá para pagar? |
 
-> **Zenbat** é "quanto / quantos" — você já viu isso com *Zenbat urte dituzu?* ("Quantos anos você tem?"). **Balio** = "vale / custa".
+> **Zenbat** é "quanto / quantos" — você já viu isso com *Zenbat urte dituzu?* ("Quantos anos você tem?"). **Balio du** = "vale / custa".
 
 ## Números até 20 (revisão)
 

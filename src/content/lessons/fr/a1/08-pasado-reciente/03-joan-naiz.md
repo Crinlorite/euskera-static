@@ -93,7 +93,7 @@ exercises:
     es: j'ai été / je suis resté
 ---
 
-Les **verbes intransitifs** sont ceux qui **n'ont pas de complément d'objet** : personne ne *réveille quelque chose* ou ne *va quelque chose* — on se *réveille*, on *va*, on *vient*, tout simplement. En basque, ces verbes utilisent l'auxiliaire **izan** (naiz, zara, da…). Au passé récent, la formule est :
+Les **verbes intransitifs** sont ceux qui **n'ont pas de complément d'objet** : personne ne *va quelque chose* — on se *réveille*, on *va*, on *vient*, tout simplement. En basque, ces verbes utilisent l'auxiliaire **izan** (naiz, zara, da…). Au passé récent, la formule est :
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = travail. Avec le cas NORA (-ra, direction) : *lanera* = "au travail".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Traduction approximative :
 
 Suis ce modèle avec tes propres informations. C'est la meilleure façon de consolider ce que tu as appris :
 
-1. **À quelle heure tu te réveilles :** *Goizeko ___etan esnatzen naiz.*
+1. **À quelle heure tu te réveilles :** *Goizeko ___ esnatzen naiz.*
 2. **Ce que tu fais en te levant :** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Comment tu vas au travail ou aux études :** *... oinez / autoz / autobusez joaten naiz.*
 4. **Ce que tu fais l'après-midi :** *Arratsaldean ...*
-5. **À quelle heure tu dînes et te couches :** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **À quelle heure tu dînes et te couches :** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Phrases utiles pour enchaîner
 

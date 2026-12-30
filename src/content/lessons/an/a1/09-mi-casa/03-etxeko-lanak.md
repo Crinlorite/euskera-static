@@ -96,7 +96,7 @@ En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** 
 
 | Faina | Cómo se diz |
 |---|---|
-| Fer o leito | *ohea jantzi* |
+| Fer o leito | *ohea egin* / *ohea jantzi* |
 | Fregar os platos | *ontziak garbitu* / *harrikoa egin* |
 | Pasar l'aspiradora | *xurgagailua pasatu* |
 | Estender a ropa | *arropa zabaldu* |

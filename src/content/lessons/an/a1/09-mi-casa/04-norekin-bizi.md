@@ -35,6 +35,7 @@ exercises:
   prompt: Vivo con os míos pais = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'En plural o sufixo ye "-ekin": guraso + -ekin = gurasoekin (con os pais).'
 - id: ex-09-04-mc2
   type: multiple-choice

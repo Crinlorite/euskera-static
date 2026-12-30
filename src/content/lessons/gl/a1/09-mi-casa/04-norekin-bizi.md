@@ -35,6 +35,7 @@ exercises:
   prompt: Vivo cos meus pais = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'En plural o sufixo é "-ekin": guraso + -ekin = gurasoekin (cos pais).'
 - id: ex-09-04-mc2
   type: multiple-choice

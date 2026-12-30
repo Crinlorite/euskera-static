@@ -35,6 +35,7 @@ exercises:
   prompt: 부모님과 함께 살아요 = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: '복수형에는 접미사 "-ekin"이 붙습니다: guraso + -ekin = gurasoekin (부모님과 함께).'
 - id: ex-09-04-mc2
   type: multiple-choice

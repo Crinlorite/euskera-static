@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Ich habe Toasts und Kaffee gefrühstückt = Tostadak eta kafea ___ ___ (ergänze: Partizip + Hilfsverb für „ich“)."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Um auszudrücken, dass man „mehrere Dinge isst/trinkt“, verwendet man *ditut* (Plural-Hilfsverb von ukan): *hartu/jan ditut*. Es geht auch *gosaldu ditut*."
+  explanation: "Um auszudrücken, dass man „mehrere Dinge isst/trinkt“, verwendet man *ditut* (Plural-Hilfsverb von ukan): *hartu ditut*. Es geht auch *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Ich bin zu Fuß zum Euskaltegi gegangen = Euskaltegira oinez ___ ___ (ergänze: Partizip + Hilfsverb).'
@@ -80,12 +80,12 @@ Diese Lektion fasst den gesamten Stoff der Einheit zusammen: die nahe Vergangenh
 
 Um von deinem Tag zu erzählen, folge diesem Ablauf:
 
-1. **Wann du aufgewacht bist** → *Gaur ___etan esnatu naiz.*
+1. **Wann du aufgewacht bist** → *Gaur ___ esnatu naiz.*
 2. **Was du am Morgen gemacht hast** → *Goizean ...*
 3. **Wie du irgendwohin gegangen bist** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Was du gegessen / getrunken hast** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Was du gegessen / getrunken hast** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Was du am Nachmittag gemacht hast** → *Arratsaldean ...*
-6. **Wann und wie du ins Bett gegangen bist** → *Gauean ___etan oheratu naiz.*
+6. **Wann und wie du ins Bett gegangen bist** → *Gauean ___ oheratu naiz.*
 
 ## Beispiel: Maialens Tag
 
@@ -110,7 +110,7 @@ Ungefähre Übersetzung:
 
 Folge derselben Vorlage, aber mit deinen echten Informationen. Überprüfe beim Schreiben diese beiden Punkte:
 
-1. **Ist das Verb transitiv oder intransitiv?** Wenn es ein Objekt hat → *dut/duzu/du…* (mit Subjekt auf -k). Wenn nicht → *naiz/zara/da…*
+1. **Ist das Verb transitiv oder intransitiv?** Wenn es ein Objekt hat → *dut/duzu/du…* (mit Subjekt auf -k). Wenn nicht → *naiz/zara/da…*. Achtung: *gosaldu*, *bazkaldu*, *afaldu* und die Verben mit *egin* (*lan egin*, *hitz egin*) stehen auch ohne Objekt mit *dut*.
 2. **Ist die Handlung gewohnheitsmäßig oder fand sie in der nahen Vergangenheit statt?** Gewohnheitsmäßig = *-tzen/-ten + Hilfsverb*. Nahe Vergangenheit = Partizip ohne Suffix + Hilfsverb.
 
 ## Typische Fehler, die du vermeiden solltest

@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: “Segi aurrera”或“jarraitu aurrera”——两者都可表示“直走”。
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ exercises:
 | **Sartu** | sartu | 进 |
 | **Irten** | irten | 出 |
 | **Zeharkatu** | zeharkatu | 穿过 |
-| **Iritsi** / **heldu** | iritsi / heldu | 到达 (… arte = “直到…”) |
+| **Iritsi** / **heldu** | iritsi / heldu | 到达 (…-raino = “直到…”) |
 
 > *Jo* 的字面意思是“撞击”，但在这里比喻为“朝……方向去”：**jo ezkerrera** = “向左转”。
 

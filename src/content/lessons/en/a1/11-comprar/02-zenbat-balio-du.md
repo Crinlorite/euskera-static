@@ -85,7 +85,7 @@ To go shopping, you need to know how to ask for the price and understand the ans
 | *Zenbat da?* | How much is it? | at the end, when paying |
 | *Zenbatean dago kiloa?* | How much is a kilo? | asking the price per unit |
 
-`Zenbat` means "how much/how many". *Balio* is "to be worth". *Du* is the "has/does" form of the verb *ukan*.
+`Zenbat` means "how much/how many". *Balio* is "to be worth". *Du* is its auxiliary (from the verb *ukan*, "to have").
 
 ## Responding with the price
 

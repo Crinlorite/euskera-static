@@ -44,6 +44,10 @@ exercises:
   answers:
   - gehiago
   - Gehiago
+  - pixka bat gehiago
+  - apur bat gehiago
+  - gehixeago
+  - haboro
   explanation: '*Gehiago* (mai mult) și *gutxiago* (mai puțin) sunt cele două comparative de bază pentru a ajusta cantitățile.'
 - id: ex-neur-fc
   type: flashcards

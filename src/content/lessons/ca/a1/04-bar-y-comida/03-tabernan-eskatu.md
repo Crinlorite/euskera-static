@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "prendré". És una manera molt comuna de demanar.'
 - id: ex-tab-fb2
   type: fill-in-blank

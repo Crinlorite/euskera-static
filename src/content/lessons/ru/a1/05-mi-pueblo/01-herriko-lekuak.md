@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '"Banketxe" (банк) + суффикс направления -ra = banketxera, «в банк».'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | аптека |
 | *ile-apaindegia* | парикмахерская |
 | *liburutegia* | библиотека |
-| *eskola* / *ikastola* | школа |
+| *eskola* / *ikastola* | школа / школа на баскском языке |
 | *euskaltegia* | школа баскского языка |
 | *eliza* | церковь |
 | *kiroldegia* | спортивный комплекс |

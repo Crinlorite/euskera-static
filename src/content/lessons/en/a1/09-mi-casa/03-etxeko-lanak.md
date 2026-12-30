@@ -96,7 +96,7 @@ In this lesson, you'll learn the basic verbs to talk about **etxeko lanak** (hou
 
 | Chore | How to say it |
 |---|---|
-| To make the bed | *ohea jantzi* |
+| To make the bed | *ohea egin* / *ohea jantzi* |
 | To do the dishes | *ontziak garbitu* / *harrikoa egin* |
 | To vacuum | *xurgagailua pasatu* |
 | To hang out the laundry | *arropa zabaldu* |

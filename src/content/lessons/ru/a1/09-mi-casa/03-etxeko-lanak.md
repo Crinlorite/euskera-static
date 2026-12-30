@@ -96,7 +96,7 @@ exercises:
 
 | Дело | Как сказать |
 |---|---|
-| Заправлять кровать | *ohea jantzi* |
+| Заправлять кровать | *ohea egin* / *ohea jantzi* |
 | Мыть посуду | *ontziak garbitu* / *harrikoa egin* |
 | Пылесосить | *xurgagailua pasatu* |
 | Развешивать бельё | *arropa zabaldu* |

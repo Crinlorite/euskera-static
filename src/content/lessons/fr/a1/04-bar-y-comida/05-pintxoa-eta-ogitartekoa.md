@@ -111,7 +111,7 @@ La formule est : **descripteur + format + bat (mesedez)**. Le descripteur (ce qu
 - *Txistor **errazio bat** hartuko dugu.* — Nous prendrons une portion de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un sandwich mixte (jambon-fromage), s'il vous plaît.
 
-> Quand vous commandez pour partager, vous utilisez **dugu** ("nous avons / nous prenons") ou **hartuko dugu** ("nous prendrons"). En groupe, il est très courant de commander plusieurs portions pour tout le monde.
+> Quand vous commandez pour partager, vous utilisez **hartuko dugu** ("nous prendrons"). En groupe, il est très courant de commander plusieurs portions pour tout le monde.
 
 ## Variantes et nuances
 

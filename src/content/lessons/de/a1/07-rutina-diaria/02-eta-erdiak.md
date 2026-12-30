@@ -106,6 +106,7 @@ Wenn Minuten nach der vollen Stunde vergangen sind, verwendest du die Formel **S
 
 | Uhrzeit | Baskisch |
 |---|---|
+| 1:05 | **Ordu bata eta bost dira** |
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
 | 5:15 | **Bostak eta laurden dira** |

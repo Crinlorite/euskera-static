@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Diferença principal entre \"dago\" e \"badago\":"
   options:
-    - "dago = está; badago = há, ou “sim, está”"
+    - "dago = está ou há; badago = “sim, há”, “sim, está”"
     - "não há diferença"
     - "dago é presente, badago é passado"
     - "badago é apenas plural"
   answer: 0
-  explanation: "\"Dago\" é a forma neutra \"está\". \"Ba-\" é um \"sim\" grudado no verbo; por isso aparece em perguntas de sim ou não (Ba al dago?) e em respostas afirmativas (Bai, badago), tão frequentes para dizer se há algo."
+  explanation: "\"Dago\" é a forma neutra: \"está\" ou \"há\" (Hemen taberna bat dago). \"Ba-\" é um \"sim\" grudado no verbo; por isso aparece em perguntas de sim ou não (Ba al dago?) e em respostas afirmativas (Bai, badago), tão frequentes para dizer se há algo."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Uma vez que confirmam que existe, o natural é perguntar **onde está**, e aí v
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Dica mnemônica:** para *existir*, pense em "**ba**" (um "sim" grudado no verbo: *badago* = "sim, há") + dago/daude. Para *estar*, pense apenas em *dago*/*daude* normais. E o `-rik` aparece ao perguntar e ao negar, sempre com o verbo no singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); ao afirmar, usa-se *bat* ou um número (*taberna bat badago*).
+> **Dica mnemônica:** para *existir*, pense em "**ba**" (um "sim" grudado no verbo: *badago* = "sim, há") + dago/daude. Para *estar*, pense apenas em *dago*/*daude* normais, que também valem para "há" (*Hemen taberna bat dago*). E o `-rik` aparece ao perguntar e ao negar, sempre com o verbo no singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); ao afirmar, usa-se *bat* ou um número (*taberna bat badago*).

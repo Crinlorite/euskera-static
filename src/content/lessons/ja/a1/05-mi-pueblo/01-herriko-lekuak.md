@@ -58,6 +58,7 @@ exercises:
   - Bankura
   - bankura
   - Diru-etxera
+  - Diru etxera
   explanation: '*Banketxe* (銀行) に方向を示す接尾辞 *-ra* を付けて *banketxera* となり、「銀行へ」という意味になります。'
 - id: ex-hl-fc
   type: flashcards
@@ -152,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | 薬局 |
 | *ile-apaindegia* | 美容院 |
 | *liburutegia* | 図書館 |
-| *eskola* / *ikastola* | 学校 |
+| *eskola* / *ikastola* | 学校 / バスク語で学ぶ学校 |
 | *euskaltegia* | バスク語学校 |
 | *eliza* | 教会 |
 | *kiroldegia* | スポーツセンター |

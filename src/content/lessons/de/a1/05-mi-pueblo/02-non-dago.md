@@ -91,7 +91,7 @@ exercises:
     es: sie sind
 ---
 
-Du kennst bereits das Suffix **`-(e)an`** aus der Lektion „Wo du wohnst“ (*Bilbon bizi naiz*). Hier wenden wir es auf das Viertel an: wo sich die einzelnen Dinge befinden.
+Du kennst bereits das Suffix **`-(e)n`** aus der Lektion „Wo du wohnst“ (*Bilbon bizi naiz*). Hier wenden wir es auf das Viertel an: wo sich die einzelnen Dinge befinden.
 
 ## Die Frage: Non dago…?
 

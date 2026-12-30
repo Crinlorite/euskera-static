@@ -43,6 +43,7 @@ exercises:
   prompt: Güei el mio pá ta nerviosu (estáu de güei) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Estáu pasaxeru → *egon*: *dago*. Y nota cómo l''axetivu pierde la `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Mira cómo camuda la pallabra escoyida según fales de cualidá o d'estáu:
 ## Trucos p'acertar
 
 1. **¿Pása-y güei o ye asina siempre?** Si ye d'un momentu puntual → *egon*. Si ye la so manera de ser → *izan*.
-2. **¿La pallabra acaba en `-ik`, `-ta`, o ye un alverbiu (`ondo`, `gaizki`)?** Casi siempre va con *egon*.
+2. **¿La pallabra acaba en `-ik`, `-tuta`, `-duta`, o ye un alverbiu (`ondo`, `gaizki`)?** Casi siempre va con *egon*.
 3. **¿Toi describiendo una traza física permanente (altu, gordu, mozu)?** Va con *izan* + `-a`.
 
 ## Casos típicos d'A1

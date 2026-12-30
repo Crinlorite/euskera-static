@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "io ho (più cose)" — verbo "ukan" con oggetto plurale.'
 - id: ex-09-02-fc
   type: flashcards

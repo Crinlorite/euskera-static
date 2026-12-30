@@ -101,7 +101,7 @@ Esta lección **amplía** las profesiones que ya viste en la unidad de descripci
 Si te fijas, muchas profesiones llevan sufijos típicos:
 
 - **`-ari` / `-lari`** → "el/la que se dedica a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "el/la que hace…": *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **`-le`** → "el/la que hace…": *irakasle*, *idazle*, *ikasle*.
 - **`-zain`** → "guardián/a de…": *erizain* (cuidador/a de enfermos = enfermero/a), *atezaina* (portero/a).
 - **`-tzaile`** → forma productiva: *saltzailea* (vendedor/a), *suhiltzailea* (bombero/a).
 

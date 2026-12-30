@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = Arbeit. Mit dem Kasus NORA (-ra, Richtung): *lanera* = "zur Arbeit".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Ungefähre Übersetzung:
 
 Folge dieser Vorlage mit deinen eigenen Angaben. Das ist der beste Weg, das Gelernte zu festigen:
 
-1. **Um wie viel Uhr wachst du auf:** *Goizeko ___etan esnatzen naiz.*
+1. **Um wie viel Uhr wachst du auf:** *Goizeko ___ esnatzen naiz.*
 2. **Was du beim Aufstehen machst:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Wie du zur Arbeit oder zum Studium kommst:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Was du am Nachmittag machst:** *Arratsaldean ...*
-5. **Um wie viel Uhr isst du zu Abend und gehst ins Bett:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **Um wie viel Uhr isst du zu Abend und gehst ins Bett:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Nützliche Ausdrücke zur Verknüpfung
 

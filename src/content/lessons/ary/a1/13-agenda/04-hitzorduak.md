@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "تقريبا"، "شي حاجة بحال". *Bederatziak aldera* — "تقريبا مع التسعود".'
 - id: ex-hit-fc
   type: flashcards

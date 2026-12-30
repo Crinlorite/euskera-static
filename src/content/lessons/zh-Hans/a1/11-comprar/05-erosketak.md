@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "询问他们是否有某种商品：“你们有牛奶吗？” = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "询问存在性且宾语不定 = 部分格 **-rik** (esne**rik**)。"
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ exercises:
 | **Barazkiak** (蔬菜) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (水果) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (肉类) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (鱼类) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (鱼类) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (奶制品) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (其他) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ exercises:
 >
 > **顾：** *Bai, kilo erdi tomate ere bai.*
 >
-> **店：** *Tira, hemen.*
+> **店：** *Tori, hemen duzu.*
 >
 > **顾：** *Zenbat da dena?*
 >

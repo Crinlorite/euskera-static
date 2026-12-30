@@ -96,7 +96,7 @@ Nesta lección aprendes os verbos básicos para falar das **etxeko lanak** (tare
 
 | Tarefa | Como se di |
 |---|---|
-| Facer a cama | *ohea jantzi* |
+| Facer a cama | *ohea egin* / *ohea jantzi* |
 | Fregar os pratos | *ontziak garbitu* / *harrikoa egin* |
 | Pasar a aspiradora | *xurgagailua pasatu* |
 | Tender a roupa | *arropa zabaldu* |

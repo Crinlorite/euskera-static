@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Wuute bu am solo ci diggante \"dago\" ak \"badago\":"
   options:
-    - "dago = mu ngi nekk; badago = am na, walla «waaw, mu ngi fa»"
+    - "dago = mu ngi nekk walla am na; badago = «waaw, am na», «waaw, mu ngi fa»"
     - "amul wuute"
     - "dago prezan la, badago pase la"
     - "badago plireer rekk la"
   answer: 0
-  explanation: "\"Dago\" mooy anam bu nekk \"mu ngi\". \"Ba-\" ab \"waaw\" la bu takk ci jëf bi; moo tax mu feeñ ci laaj yu waaw walla déedéet (Ba al dago?) ak ci tontu yu waaw (Bai, badago), yu ñuy faral bu ñuy wax ndax am na dara."
+  explanation: "\"Dago\" mooy anam bu nekk \"mu ngi\" walla \"am na\" (Hemen taberna bat dago). \"Ba-\" ab \"waaw\" la bu takk ci jëf bi; moo tax mu feeñ ci laaj yu waaw walla déedéet (Ba al dago?) ak ci tontu yu waaw (Bai, badago), yu ñuy faral bu ñuy wax ndax am na dara."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Bu ñu waxee ne am na, liy doon mooy laaj **fan la nekk**, te fa ngay soppi jëm
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Ndimbal:** ngir *am* xalaatal "**ba**" (benn "waaw" bu takk ci jëf bi: *badago* = "waaw, am na") + dago/daude. Ngir *nekk* xalaatal *dago*/*daude* rekk. Te `-rik` dafay feeñ bu ñuy laaj ak bu ñuy bañ, saa su ne jëf bi ci siŋgileer (*Ba al dago tabernarik?*, *Ez dago tabernarik*); bu ñuy dëggal dees na jëfandikoo *bat* walla lim (*taberna bat badago*).
+> **Ndimbal:** ngir *am* xalaatal "**ba**" (benn "waaw" bu takk ci jëf bi: *badago* = "waaw, am na") + dago/daude. Ngir *nekk* xalaatal *dago*/*daude* rekk; mën na tekki itam "am na" (*Hemen taberna bat dago*). Te `-rik` dafay feeñ bu ñuy laaj ak bu ñuy bañ, saa su ne jëf bi ci siŋgileer (*Ba al dago tabernarik?*, *Ez dago tabernarik*); bu ñuy dëggal dees na jëfandikoo *bat* walla lim (*taberna bat badago*).

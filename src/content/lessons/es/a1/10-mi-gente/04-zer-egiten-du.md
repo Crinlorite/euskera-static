@@ -19,7 +19,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Vive en Pamplona = Iruñean ___ da.'
     answers: [bizi]
-    explanation: '"Bizi da" = vive (literal: "está viviendo"). Para 1ª persona sería "bizi naiz".'
+    explanation: '"Bizi da" = vive. Para 1ª persona sería "bizi naiz".'
   - id: ex-10-04-mc2
     type: multiple-choice
     prompt: '"Berak euskaltegian lan egiten du" — ¿en qué profesión encaja mejor?'
@@ -29,7 +29,7 @@ exercises:
   - id: ex-10-04-fb2
     type: fill-in-blank
     prompt: 'Tiene 40 años = Berrogei urte ___.'
-    answers: [ditu, dauzka, du]
+    answers: [ditu, dauzka, du, dauka]
     explanation: '"Ditu" = tiene (3ª persona, objeto plural — los años se cuentan en plural).'
   - id: ex-10-04-fc
     type: flashcards
@@ -90,7 +90,7 @@ El sufijo **`-(e)an`** ("en") ya lo conoces de la unidad de barrio y de residenc
 | euskaltegia (academia de euskera) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
-> Recuerda: si la palabra acaba en `-a` orgánica (tabern**a**), se mantiene → *tabernan*. Si acaba en consonante (Madril), intercala `-e-` → *Madrilen*.
+> Recuerda: si la palabra acaba en `-a` orgánica (tabern**a**), se mantiene → *tabernan*. Si acaba en consonante (hotel), intercala `-e-` → *hotelean*.
 
 ## Profesión + lugar = retrato completo
 

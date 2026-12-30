@@ -51,6 +51,7 @@ exercises:
   - lantokira
   - lantegira
   - beharrera
+  - lanlekura
   explanation: '"Lan" = muncă. Cu cazul NORA (-ra, direcție): *lanera* = "la muncă".'
 - id: ex-05-ne-fc
   type: flashcards
@@ -130,11 +131,11 @@ Traducere aproximativă:
 
 Urmează acest șablon cu informațiile tale reale. Este cea mai bună metodă de a fixa ceea ce ai învățat:
 
-1. **La ce oră te trezești:** *Goizeko ___etan esnatzen naiz.*
+1. **La ce oră te trezești:** *Goizeko ___ esnatzen naiz.*
 2. **Ce faci când te scoli:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Cum mergi la muncă sau la studii:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Ce faci după-amiaza:** *Arratsaldean ...*
-5. **La ce oră cinezi și te culci:** *Gaueko ___etan afaltzen dut eta ___etan oheratzen naiz.*
+5. **La ce oră cinezi și te culci:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Expresii utile pentru a face legături
 

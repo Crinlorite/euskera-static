@@ -124,7 +124,7 @@ Entà díder qu'as hami o set en basc, çò de mès simple ei d'emplegar eth vè
 - **Maialen gose da.** — Maialen a hami.
 - **Gu egarri gara.** — Nosati auem set.
 
-> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hami, era set, eth sòm s'exprimissen soent damb *izan* + adjectiu, coma se fossen un estat der èster. Ac veiràs tanben damb *logura naiz* (èi sòm). Atencion: "èi heired" non seguís aguest patron — se ditz *hotzak nago*, damb *egon*.
+> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hami, era set, eth sòm s'exprimissen soent damb *gose / egarri* + *izan*, coma se fossen un estat der èster. Ac veiràs tanben damb *logura naiz* (èi sòm). Atencion: "èi heired" non seguís aguest patron — se ditz *hotzak nago*, damb *egon*.
 
 ## Frases tipiques
 

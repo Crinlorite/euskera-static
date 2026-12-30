@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "j''ai (plusieurs choses)" — verbe "ukan" avec un objet pluriel.'
 - id: ex-09-02-fc
   type: flashcards

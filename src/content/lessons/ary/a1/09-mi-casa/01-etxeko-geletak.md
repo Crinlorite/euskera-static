@@ -52,6 +52,7 @@ exercises:
   - logela
   - gela
   - ganbera
+  - lotegia
   explanation: '"Logela" = "lo" (النعاس) + "gela" (بيت).'
 - id: ex-09-01-fc
   type: flashcards

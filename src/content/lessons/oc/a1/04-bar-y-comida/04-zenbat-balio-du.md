@@ -20,7 +20,7 @@ exercises:
   - Quant pese?
   - Quants n'i a?
   answer: 0
-  explanation: '*zenbat* = quant/quants; *balio* = vau/còste; *du* = "a/còste eth/era".'
+  explanation: '*zenbat* = quant/quants; *balio du* = vau/còste.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Com se ditz "vint" en basc?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Tà "diuèrses causes" çò de mès abituau ei *ditut*; *dut* tanben ei corrècte.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Tà demandar prètzi en basc e enténer çò que te diden en cobrar, as de beson
 | *Zenbat dira denera?* | Quant ei en totau? |
 | *Pagatu daiteke?* | Se pòt pagar? |
 
-> **Zenbat** ei "quant / quants" — ja ac vedes en *Zenbat urte dituzu?* ("Quants ans as?"). **Balio** = "vau / còste".
+> **Zenbat** ei "quant / quants" — ja ac vedes en *Zenbat urte dituzu?* ("Quants ans as?"). **Balio du** = "vau / còste".
 
 ## Numèros enquià 20 (brembador)
 

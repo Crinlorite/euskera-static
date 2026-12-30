@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "فطرت بالخبز المحمص والقهوة = Tostadak eta kafea ___ ___ (عمّر: partizipio + الفعل المساعد ديال \"أنا\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "باش تقول \"كليت/شربت بزاف ديال الحوايج\" كنستعملو *ditut* (المساعد ديال ukan فالجمع): *hartu/jan ditut*. وحتى *gosaldu ditut* صالحة."
+  explanation: "باش تقول \"كليت/شربت بزاف ديال الحوايج\" كنستعملو *ditut* (المساعد ديال ukan فالجمع): *hartu ditut*. وحتى *gosaldu ditut* صالحة."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'مشيت للـeuskaltegi على رجلي = Euskaltegira oinez ___ ___ (عمّر: partizipio + الفعل المساعد).'
@@ -80,12 +80,12 @@ exercises:
 
 باش تعاود النهار، تبع هاد الطريق:
 
-1. **فوقاش فقتي** → *Gaur ___etan esnatu naiz.*
+1. **فوقاش فقتي** → *Gaur ___ esnatu naiz.*
 2. **شنو درتي فالصباح** → *Goizean ...*
 3. **كيفاش مشيتي لشي بلاصة** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **شنو كليتي / شربتي** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **شنو كليتي / شربتي** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **شنو درتي فالعشية** → *Arratsaldean ...*
-6. **فوقاش وكيفاش نعستي** → *Gauean ___etan oheratu naiz.*
+6. **فوقاش وكيفاش نعستي** → *Gauean ___ oheratu naiz.*
 
 ## مثال: النهار ديال Maialen
 
@@ -110,7 +110,7 @@ exercises:
 
 تبع نفس النموذج ولكن بالمعلومات ديالك الحقيقية. راجع هاد جوج حوايج وانت كتكتب:
 
-1. **واش الفعل متعدي ولا لازم؟** إلا كان عندو مفعول → *dut/duzu/du…* (مع الفاعل بـ-k). إلا لا → *naiz/zara/da…*
+1. **واش الفعل متعدي ولا لازم؟** إلا كان عندو مفعول → *dut/duzu/du…* (مع الفاعل بـ-k). إلا لا → *naiz/zara/da…*. رد البال: *gosaldu*, *bazkaldu*, *afaldu* والأفعال اللي فيها *egin* (*lan egin*, *hitz egin*) كيجيو مع *dut* واخا ما يكونش عندهم مفعول.
 2. **واش الفعل عادة ولا ماضي قريب؟** العادة = *-tzen/-ten + المساعد*. الماضي القريب = partizipio بلا لاحقة + المساعد.
 
 ## أغلاط معروفة خاصك تتجنبها

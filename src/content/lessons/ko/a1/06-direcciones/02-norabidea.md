@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" 또는 "jarraitu aurrera" — 둘 다 "직진하세요"라는 의미로 사용할 수 있습니다.'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ exercises:
 | **Sartu** | sartu | 들어가다 |
 | **Irten** | irten | 나가다 |
 | **Zeharkatu** | zeharkatu | 건너다 |
-| **Iritsi** / **heldu** | iritsi / heldu | 도착하다 (… arte = "...까지") |
+| **Iritsi** / **heldu** | iritsi / heldu | 도착하다 (…-raino = "...까지") |
 
 > *Jo*는 문자적으로 '치다'를 의미하지만, '...쪽으로 향하다'라는 비유적인 의미로 사용됩니다: **jo ezkerrera** = "왼쪽으로 가다".
 

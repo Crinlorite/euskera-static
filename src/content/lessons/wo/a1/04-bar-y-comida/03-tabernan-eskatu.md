@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "dinaa jël". Yoon bu bare la ngir laaj.'
 - id: ex-tab-fb2
   type: fill-in-blank

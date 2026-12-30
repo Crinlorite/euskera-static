@@ -55,7 +55,7 @@ exercises:
   - eu: afaria
     es: dinner
   - eu: otordua
-    es: food / meal (generic)
+    es: meal (generic)
   - eu: jan
     es: to eat
   - eu: edan
@@ -124,7 +124,7 @@ To say "I'm hungry" / "I'm thirsty", the simplest option in Basque is the verb *
 - **Maialen gose da.** — Maialen is hungry.
 - **Gu egarri gara.** — We are thirsty.
 
-> This construction might surprise you. In Basque, physical sensations like hunger, thirst, and sleepiness are often expressed with *izan* + adjective, as if they were a state of being. You'll also see it with *logura naiz* (I'm sleepy). Be careful: "I'm cold" doesn't follow this pattern — you say *hotzak nago*, with *egon*.
+> This construction might surprise you. In Basque, physical sensations like hunger, thirst, and sleepiness are often expressed with *gose / egarri* + *izan*, as if they were a state of being. You'll also see it with *logura naiz* (I'm sleepy). Be careful: "I'm cold" doesn't follow this pattern — you say *hotzak nago*, with *egon*.
 
 ## Typical phrases
 

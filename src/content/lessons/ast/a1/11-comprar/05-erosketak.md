@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "Pa entrugar si tienen un productu: \"¿Tienen lleche?\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Entruga d'esistencia con oxetu indefiníu = partitivu **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ Enantes de salir, miramos la ñevera (*hozkailua*) y l'armariu (*armairua*). Lo 
 | **Barazkiak** (verdures) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (frutes) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carne) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (pexe) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (pexe) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (llácteos) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (otros) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ Una conversación típica al preparala:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

@@ -111,7 +111,7 @@ Formuła to: **deskryptor + format + bat (mesedez)**. Deskryptor (to, co jest w 
 - *Txistor **errazio bat** hartuko dugu.* — Weźmiemy porcję txistorry.
 - *Ogitarteko **mistoa**, mesedez.* — Poproszę kanapkę mieszaną.
 
-> Gdy zamawiasz coś do podziału, używasz **dugu** („mamy / bierzemy”) lub **hartuko dugu** („weźmiemy”). W grupie bardzo często zamawia się kilka porcji dla wszystkich.
+> Gdy zamawiasz coś do podziału, używasz **hartuko dugu** („weźmiemy”). W grupie bardzo często zamawia się kilka porcji dla wszystkich.
 
 ## Warianty i niuanse
 

@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "أفطرت خبزًا محمصًا وقهوة = *Tostadak eta kafea* ___ ___ (املأ الفراغ: partizipioa + الفعل المساعد لضمير \"أنا\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "للتعبير عن \"تناول/أكل عدة أشياء\"، نستخدم *ditut* (الفعل المساعد للجمع من *ukan*): *hartu/jan ditut*. وتصلح أيضًا *gosaldu ditut*."
+  explanation: "للتعبير عن \"تناول/أكل عدة أشياء\"، نستخدم *ditut* (الفعل المساعد للجمع من *ukan*): *hartu ditut*. وتصلح أيضًا *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'ذهبت إلى معهد اللغة الباسكية سيرًا على الأقدام = *Euskaltegira oinez* ___ ___ (املأ الفراغ: partizipioa + الفعل المساعد).'
@@ -80,12 +80,12 @@ exercises:
 
 لحكاية يومك، اتبع هذا المسار:
 
-1. **متى استيقظت** → *Gaur ___etan esnatu naiz.*
+1. **متى استيقظت** → *Gaur ___ esnatu naiz.*
 2. **ماذا فعلت في الصباح** → *Goizean ...*
 3. **كيف ذهبت إلى مكان ما** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **ماذا أكلت / شربت** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **ماذا أكلت / شربت** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **ماذا فعلت بعد الظهر** → *Arratsaldean ...*
-6. **متى وكيف ذهبت إلى الفراش** → *Gauean ___etan oheratu naiz.*
+6. **متى وكيف ذهبت إلى الفراش** → *Gauean ___ oheratu naiz.*
 
 ## نموذج: يوم Maialen
 
@@ -110,7 +110,7 @@ exercises:
 
 اتبع نفس النموذج ولكن بمعلوماتك الحقيقية. راجع هذين الأمرين أثناء الكتابة:
 
-1. **هل الفعل متعدٍ أم لازم؟** إذا كان له مفعول به → *dut/duzu/du…* (مع فاعل ينتهي بـ -k). إذا لم يكن له → *naiz/zara/da…*
+1. **هل الفعل متعدٍ أم لازم؟** إذا كان له مفعول به → *dut/duzu/du…* (مع فاعل ينتهي بـ -k). إذا لم يكن له → *naiz/zara/da…*. انتبه: *gosaldu*, *bazkaldu*, *afaldu* والأفعال مع *egin* (*lan egin*, *hitz egin*) تأتي مع *dut* حتى بدون مفعول به.
 2. **هل الحدث معتاد أم ماضٍ قريب؟** المعتاد = *-tzen/-ten + فعل مساعد*. الماضي القريب = partizipioa بدون لاحقة + فعل مساعد.
 
 ## أخطاء شائعة يجب تجنبها

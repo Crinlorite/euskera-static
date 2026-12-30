@@ -35,6 +35,7 @@ exercises:
   prompt: Vivo con i miei genitori = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'Al plurale il suffisso è "-ekin": guraso + -ekin = gurasoekin (con i genitori).'
 - id: ex-09-04-mc2
   type: multiple-choice

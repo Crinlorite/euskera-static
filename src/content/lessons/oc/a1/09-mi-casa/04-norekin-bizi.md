@@ -35,6 +35,7 @@ exercises:
   prompt: Viui damb es mèns pairs = Gurasoe___ bizi naiz.
   answers:
   - kin
+  - ekin
   explanation: 'En plurau eth sufix ei "-ekin": guraso + -ekin = gurasoekin (damb es pairs).'
 - id: ex-09-04-mc2
   type: multiple-choice

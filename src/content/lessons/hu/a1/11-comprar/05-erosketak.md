@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "Hogy megkérdezd, van-e egy termék: \"Van tejük?\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Létezésre vonatkozó kérdés határozatlan tárggyal = **-rik** partitívusz (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ Indulás előtt belenézünk a hűtőbe (*hozkailua*) és a szekrénybe (*armair
 | **Barazkiak** (zöldségek) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (gyümölcsök) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (hús) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (hal) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (hal) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (tejtermékek) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (egyebek) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ Egy tipikus beszélgetés tervezéskor:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Zjadłem/am na śniadanie tosty i kawę = *Tostadak eta kafea* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy dla „ja”)."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Aby powiedzieć „zjeść/wypić kilka rzeczy”, używa się *ditut* (czasownik posiłkowy w liczbie mnogiej od *ukan*): *hartu/jan ditut*. Pasuje też *gosaldu ditut*."
+  explanation: "Aby powiedzieć „zjeść/wypić kilka rzeczy”, używa się *ditut* (czasownik posiłkowy w liczbie mnogiej od *ukan*): *hartu ditut*. Pasuje też *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Poszedłem/poszłam pieszo do euskaltegi = *Euskaltegira oinez* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy).'
@@ -80,12 +80,12 @@ Ta lekcja zbiera cały materiał z tego rozdziału: czas przeszły niedawny z dw
 
 Aby opowiedzieć o swoim dniu, postępuj według tego schematu:
 
-1. **Kiedy się obudziłeś/aś** → *Gaur ___etan esnatu naiz.*
+1. **Kiedy się obudziłeś/aś** → *Gaur ___ esnatu naiz.*
 2. **Co robiłeś/aś rano** → *Goizean ...*
 3. **Jak dotarłeś/aś w jakieś miejsce** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Co zjadłeś/aś / wypiłeś/aś** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Co zjadłeś/aś / wypiłeś/aś** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Co robiłeś/aś po południu** → *Arratsaldean ...*
-6. **Kiedy i jak położyłeś/aś się spać** → *Gauean ___etan oheratu naiz.*
+6. **Kiedy i jak położyłeś/aś się spać** → *Gauean ___ oheratu naiz.*
 
 ## Model: dzień Maialen
 
@@ -110,7 +110,7 @@ Przybliżone tłumaczenie:
 
 Postępuj według tego samego szablonu, ale użyj swoich prawdziwych informacji. Pisząc, sprawdzaj te dwie rzeczy:
 
-1. **Czy czasownik jest przechodni czy nieprzechodni?** Jeśli ma dopełnienie → *dut/duzu/du…* (z podmiotem z końcówką -k). Jeśli nie → *naiz/zara/da…*
+1. **Czy czasownik jest przechodni czy nieprzechodni?** Jeśli ma dopełnienie → *dut/duzu/du…* (z podmiotem z końcówką -k). Jeśli nie → *naiz/zara/da…*. Uwaga: *gosaldu*, *bazkaldu*, *afaldu* i czasowniki z *egin* (*lan egin*, *hitz egin*) łączą się z *dut* nawet bez dopełnienia.
 2. **Czy czynność jest zwyczajowa czy niedawno miniona?** Zwyczajowa = *-tzen/-ten + czasownik posiłkowy*. Przeszła niedawna = imiesłów bez przyrostka + czasownik posiłkowy.
 
 ## Typowe błędy, których należy unikać

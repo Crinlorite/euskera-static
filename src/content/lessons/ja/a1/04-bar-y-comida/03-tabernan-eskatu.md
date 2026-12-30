@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = 「〜にします／〜をいただきます」。これは注文するときの、とても一般的な言い方です。'
 - id: ex-tab-fb2
   type: fill-in-blank

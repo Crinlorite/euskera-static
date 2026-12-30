@@ -35,7 +35,7 @@ exercises:
   - id: ex-hl-fb1
     type: fill-in-blank
     prompt: 'Voy a sacar dinero, voy al banco = ___ noa.'
-    answers: [Banketxera, banketxera, Bankura, bankura, Diru-etxera]
+    answers: [Banketxera, banketxera, Bankura, bankura, Diru-etxera, Diru etxera]
     explanation: '"Banketxe" (banco) + sufijo -ra de dirección = banketxera, "al banco".'
   - id: ex-hl-fc
     type: flashcards
@@ -103,7 +103,7 @@ Antes de saber dar indicaciones, necesitas el vocabulario básico para hablar de
 | *botika* / *farmazia* | farmacia |
 | *ile-apaindegia* | peluquería |
 | *liburutegia* | biblioteca |
-| *eskola* / *ikastola* | escuela |
+| *eskola* / *ikastola* | escuela / escuela en euskera |
 | *euskaltegia* | escuela de euskera |
 | *eliza* | iglesia |
 | *kiroldegia* | polideportivo |

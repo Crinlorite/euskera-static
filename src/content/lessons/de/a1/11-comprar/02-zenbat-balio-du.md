@@ -85,7 +85,7 @@ Um einzukaufen, muss man wissen, wie man nach dem Preis fragt und die Antwort ve
 | *Zenbat da?* | Wie viel macht das? | am Ende, beim Bezahlen |
 | *Zenbatean dago kiloa?* | Was kostet das Kilo? | wenn man nach dem Preis pro Einheit fragt |
 
-`Zenbat` bedeutet „wie viel/wie viele“. *Balio* bedeutet „kosten“. *Du* ist die Form für „er/sie/es hat“ des Verbs *ukan*.
+`Zenbat` bedeutet „wie viel/wie viele“. *Balio* bedeutet „kosten“. *Du* ist das Hilfsverb dazu (vom Verb *ukan*, „haben“).
 
 ## Mit dem Preis antworten
 

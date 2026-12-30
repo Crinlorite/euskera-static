@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" ولا "jarraitu aurrera" — بجوج صحاح بمعنى "سير نيشان".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ exercises:
 | **Sartu** | sartu | دخل |
 | **Irten** | irten | خرج |
 | **Zeharkatu** | zeharkatu | قطع |
-| **Iritsi** / **heldu** | iritsi / heldu | وصل (… arte = "حتى لـ…") |
+| **Iritsi** / **heldu** | iritsi / heldu | وصل (…-raino = "حتى لـ…") |
 
 > *Jo* معناها الحرفي "ضرب"، ولكن كتستعمل بمعنى "توجه لـ": **jo ezkerrera** = "ميل على ليسر".
 

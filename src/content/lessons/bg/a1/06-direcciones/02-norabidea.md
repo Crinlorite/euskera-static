@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: '"Segi aurrera" или "jarraitu aurrera" — и двете са правилни за "върви направо".'
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ exercises:
 | **Sartu** | sartu | влез |
 | **Irten** | irten | излез |
 | **Zeharkatu** | zeharkatu | пресечи |
-| **Iritsi** / **heldu** | iritsi / heldu | стигни (… arte = "до…") |
+| **Iritsi** / **heldu** | iritsi / heldu | стигни (…-raino = "до…") |
 
 > *Jo* буквално означава "удрям", но се използва преносно като "насочвам се към": **jo ezkerrera** = "дръж наляво".
 

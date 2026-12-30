@@ -20,7 +20,7 @@ exercises:
   - Cuánto pesa?
   - Cuántos bi ha?
   answer: 0
-  explanation: '*zenbat* = cuánto/cuántos; *balio* = vale/cuesta; *du* = "tien/cuesta él/ella".'
+  explanation: '*zenbat* = cuánto/cuántos; *balio du* = vale/cuesta.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Cómo se diz "vint" en basco?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'Pa "varias cosas" lo más habitual ye *ditut*; *dut* tamién ye correcto.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ Pa preguntar precios en basco y entender lo que te dicen cuan te cobran, amenest
 | *Zenbat dira denera?* | Cuánto ye en total? |
 | *Pagatu daiteke?* | Se puet pagar? |
 
-> **Zenbat** ye "cuánto / cuántos" — ya lo viés con *Zenbat urte dituzu?* ("Cuántos anyos tiens?"). **Balio** = "vale / cuesta".
+> **Zenbat** ye "cuánto / cuántos" — ya lo viés con *Zenbat urte dituzu?* ("Cuántos anyos tiens?"). **Balio du** = "vale / cuesta".
 
 ## Numers dica 20 (recordatorio)
 

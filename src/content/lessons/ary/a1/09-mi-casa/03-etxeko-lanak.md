@@ -96,7 +96,7 @@ exercises:
 
 | الخدمة | كيفاش كتقال |
 |---|---|
-| وجّد الناموسية | *ohea jantzi* |
+| وجّد الناموسية | *ohea egin* / *ohea jantzi* |
 | غسل الماعن | *ontziak garbitu* / *harrikoa egin* |
 | دوّز الأسبيراتور | *xurgagailua pasatu* |
 | نشر الحوايج | *arropa zabaldu* |

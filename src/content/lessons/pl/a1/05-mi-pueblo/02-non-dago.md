@@ -91,7 +91,7 @@ exercises:
     es: są
 ---
 
-Znasz już sufiks **`-(e)an`** z lekcji „Gdzie mieszkasz” (*Bilbon bizi naiz*). Tutaj zastosujemy go do dzielnicy: gdzie co jest.
+Znasz już sufiks **`-(e)n`** z lekcji „Gdzie mieszkasz” (*Bilbon bizi naiz*). Tutaj zastosujemy go do dzielnicy: gdzie co jest.
 
 ## Pytanie: Non dago…?
 

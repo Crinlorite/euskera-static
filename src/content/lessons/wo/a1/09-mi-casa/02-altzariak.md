@@ -56,6 +56,10 @@ exercises:
   - dauzkat
   - dut
   - daukat
+  - ditut nire
+  - dauzkat nire
+  - dut nire
+  - daukat nire
   explanation: '"Ditut" = "man am naa (ay yëf yu bare)" — jëf "ukan" ak obje bu plireer.'
 - id: ex-09-02-fc
   type: flashcards

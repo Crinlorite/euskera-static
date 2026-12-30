@@ -91,7 +91,7 @@ exercises:
     es: tán
 ---
 
-Yá conoces el sufixu **`-(e)an`** de la lleición "Ónde vives" (*Bilbon bizi naiz*). Equí aplicámoslu al barriu: ónde ta cada cosa.
+Yá conoces el sufixu **`-(e)n`** de la lleición "Ónde vives" (*Bilbon bizi naiz*). Equí aplicámoslu al barriu: ónde ta cada cosa.
 
 ## La entruga: Non dago…?
 

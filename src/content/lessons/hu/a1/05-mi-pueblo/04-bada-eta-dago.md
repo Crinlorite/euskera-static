@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "A kulcsfontosságú különbség a \"dago\" és a \"badago\" között:"
   options:
-    - "dago = van (valahol); badago = van, létezik, vagy „igen, van”"
+    - "dago = ott van vagy van, létezik; badago = „igen, van”"
     - "nincs különbség"
     - "a dago jelen idő, a badago múlt idő"
     - "a badago csak többes szám"
   answer: 0
-  explanation: "A \"Dago\" a semleges \"van (valahol)\" alak. A \"Ba-\" egy \"igen\", az igéhez tapadva; ezért jelenik meg az eldöntendő kérdésekben (Ba al dago?) és az igenlő válaszokban (Bai, badago), amelyek annyira gyakoriak, amikor azt mondjuk, van-e valami."
+  explanation: "A \"Dago\" a semleges alak: \"van (valahol)\" vagy \"van, létezik\" (Hemen taberna bat dago). A \"Ba-\" egy \"igen\", az igéhez tapadva; ezért jelenik meg az eldöntendő kérdésekben (Ba al dago?) és az igenlő válaszokban (Bai, badago), amelyek annyira gyakoriak, amikor azt mondjuk, van-e valami."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Miután megerősítették, hogy létezik, természetes, hogy megkérdezed, **hol
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Emlékeztető trükk:** a *létezéshez* gondolj a "**ba**"-ra (egy "igen", az igéhez tapadva: *badago* = "igen, van") + dago/daude. A *helyhez* csak a sima *dago*/*daude* alakra. A `-rik` kérdésben és tagadásban jelenik meg, mindig egyes számú igével (*Ba al dago tabernarik?*, *Ez dago tabernarik*); állításban *bat* vagy szám áll (*taberna bat badago*).
+> **Emlékeztető trükk:** a *létezéshez* gondolj a "**ba**"-ra (egy "igen", az igéhez tapadva: *badago* = "igen, van") + dago/daude. A *helyhez* csak a sima *dago*/*daude* alakra, amely azt is jelentheti, hogy "van, létezik" (*Hemen taberna bat dago*). A `-rik` kérdésben és tagadásban jelenik meg, mindig egyes számú igével (*Ba al dago tabernarik?*, *Ez dago tabernarik*); állításban *bat* vagy szám áll (*taberna bat badago*).

@@ -96,7 +96,7 @@ exercises:
 
 | المهمة | كيف تُقال |
 |---|---|
-| ترتيب السرير | *ohea jantzi* |
+| ترتيب السرير | *ohea egin* / *ohea jantzi* |
 | غسل الأطباق | *ontziak garbitu* / *harrikoa egin* |
 | الكنس بالمكنسة الكهربائية | *xurgagailua pasatu* |
 | نشر الغسيل | *arropa zabaldu* |

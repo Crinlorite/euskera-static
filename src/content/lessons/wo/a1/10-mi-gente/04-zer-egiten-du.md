@@ -27,7 +27,7 @@ exercises:
   prompt: Moo ngi dëkk Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = moo ngi dëkk (baat ak baat: "mu ngi dund"). Ci persona bu njëkk "bizi naiz" la.'
+  explanation: '"Bizi da" = moo ngi dëkk. Ci persona bu njëkk "bizi naiz" la.'
 - id: ex-10-04-mc2
   type: multiple-choice
   prompt: "\"Berak euskaltegian lan egiten du\" — ci ban métiye la gën a dëpp?"
@@ -45,6 +45,7 @@ exercises:
   - ditu
   - dauzka
   - du
+  - dauka
   explanation: '"Ditu" = am na (persona bu ñetteel, obje bu plireer — at yi ci plireer lañu leen di waññ).'
 - id: ex-10-04-fc
   type: flashcards
@@ -120,7 +121,7 @@ Sufiks (suffixe) **`-(e)an`** ("ci") xam nga ko ci unite bu gox ak bu dëkkuwaay
 | euskaltegia (ekolu euskera) | *euskaltegi**an** lan egiten du* |
 | etxean (ci kër) | *etxean lan egiten du* |
 
-> Fàttaliku: bu baat bi jeexe `-a` bu bokk ci baat bi (tabern**a**), dafay des → *tabernan*. Bu jeexe ci konson (Madril), duggal `-e-` → *Madrilen*.
+> Fàttaliku: bu baat bi jeexe `-a` bu bokk ci baat bi (tabern**a**), dafay des → *tabernan*. Bu jeexe ci konson (hotel), duggal `-e-` → *hotelean*.
 
 ## Métiye + barab = nataal bu mat
 

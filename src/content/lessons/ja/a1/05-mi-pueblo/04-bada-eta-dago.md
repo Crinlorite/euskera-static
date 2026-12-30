@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "「dago」と「badago」の主な違い："
   options:
-    - "dago = 〜にある; badago = 〜がある、または「はい、あります」"
+    - "dago = 〜にある、〜がある; badago = 「はい、あります」"
     - "違いはありません"
     - "dago は現在形、badago は過去形です"
     - "badago は複数形のみです"
   answer: 0
-  explanation: "「Dago」は中立的な「あります」です。「Ba-」は動詞にくっつく「はい」です。そのため、はい／いいえの疑問（Ba al dago?）や肯定の返事（Bai, badago）に現れ、何かがあるかどうかを言うときによく使われます。"
+  explanation: "「Dago」は中立的な形で、「〜にあります」も「〜があります」も表します（Hemen taberna bat dago）。「Ba-」は動詞にくっつく「はい」です。そのため、はい／いいえの疑問（Ba al dago?）や肯定の返事（Bai, badago）に現れ、何かがあるかどうかを言うときによく使われます。"
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **記憶のヒント：** *存在*を表すには、「**ba**」（動詞にくっつく「はい」：*badago* = 「はい、ある」）+ dago/daudeと考えましょう。*所在*を表すには、通常の *dago*/*daude* だけを考えます。そして `-rik` は質問と否定に現れ、動詞は常に単数です（*Ba al dago tabernarik?*、*Ez dago tabernarik*）。肯定では *bat* か数を使います（*taberna bat badago*）。
+> **記憶のヒント：** *存在*を表すには、「**ba**」（動詞にくっつく「はい」：*badago* = 「はい、ある」）+ dago/daudeと考えましょう。*所在*を表すには、通常の *dago*/*daude* だけを考えます。この形は「〜がある」の意味でも使えます（*Hemen taberna bat dago*）。そして `-rik` は質問と否定に現れ、動詞は常に単数です（*Ba al dago tabernarik?*、*Ez dago tabernarik*）。肯定では *bat* か数を使います（*taberna bat badago*）。

@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "prenderò". È un modo molto comune per ordinare.'
 - id: ex-tab-fb2
   type: fill-in-blank

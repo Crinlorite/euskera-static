@@ -63,6 +63,12 @@ exercises:
   - Egin
   - Zoaz
   - Joan
+  - Segi zuzen
+  - Jarraitu zuzen
+  - Zuzen segi
+  - Zuzen jarraitu
+  - Jo zuzen
+  - Zoaz zuzen
   explanation: 「*Segi aurrera*」または「*jarraitu aurrera*」— どちらも「まっすぐ進め」として使えます。
 - id: ex-no-mc3
   type: multiple-choice
@@ -115,7 +121,7 @@ exercises:
 | **Sartu** | sartu | 入れ |
 | **Irten** | irten | 出ろ |
 | **Zeharkatu** | zeharkatu | 渡れ |
-| **Iritsi** / **heldu** | iritsi / heldu | 着け (… *arte* = 「〜まで」) |
+| **Iritsi** / **heldu** | iritsi / heldu | 着け (…-raino = 「〜まで」) |
 
 > *Jo* は文字通りには「打つ」を意味しますが、「〜の方へ向かう」という比喩的な意味で使われます：**jo ezkerrera** = 「左へ進め」。
 

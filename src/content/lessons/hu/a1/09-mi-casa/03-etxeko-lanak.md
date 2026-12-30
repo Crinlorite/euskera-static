@@ -96,7 +96,7 @@ Ebben a leckében megtanulod az alapigéket, hogy az **etxeko lanak**-ról (ház
 
 | Feladat | Hogyan mondják |
 |---|---|
-| Beágyazni | *ohea jantzi* |
+| Beágyazni | *ohea egin* / *ohea jantzi* |
 | Elmosogatni | *ontziak garbitu* / *harrikoa egin* |
 | Porszívózni | *xurgagailua pasatu* |
 | Kiteregetni a ruhát | *arropa zabaldu* |

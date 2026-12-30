@@ -96,7 +96,7 @@ Dans cette leçon, tu apprends les verbes de base pour parler des **etxeko lanak
 
 | Tâche | Comment on le dit |
 |---|---|
-| Faire le lit | *ohea jantzi* |
+| Faire le lit | *ohea egin* / *ohea jantzi* |
 | Faire la vaisselle | *ontziak garbitu* / *harrikoa egin* |
 | Passer l'aspirateur | *xurgagailua pasatu* |
 | Étendre le linge | *arropa zabaldu* |

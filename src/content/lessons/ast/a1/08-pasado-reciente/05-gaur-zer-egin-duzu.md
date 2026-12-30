@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Almorcé tostaes y café = Tostadak eta kafea ___ ___ (rellena: participiu + auxiliar pa \"yo\")."
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Pa \"tomar/comer delles coses\" úsase *ditut* (auxiliar plural de ukan): *hartu/jan ditut*. Tamién val *gosaldu ditut*."
+  explanation: "Pa \"tomar/comer delles coses\" úsase *ditut* (auxiliar plural de ukan): *hartu ditut*. Tamién val *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
   prompt: 'Fui al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: participiu + auxiliar).'
@@ -80,12 +80,12 @@ Esta lleición axunta tol material de la unidá: pasáu reciente colos dos auxil
 
 Pa contar el día, sigui esti recorríu:
 
-1. **Cuándo espertasti** → *Gaur ___etan esnatu naiz.*
+1. **Cuándo espertasti** → *Gaur ___ esnatu naiz.*
 2. **Qué fixisti pela mañana** → *Goizean ...*
 3. **Cómo fuisti a dalgún sitiu** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Qué comisti / bebisti** → *Bazkaltzeko ___ jan dut. ___ edan dut.*
+4. **Qué comisti / bebisti** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Qué fixisti pela tarde** → *Arratsaldean ...*
-6. **Cuándo y cómo t'acostasti** → *Gauean ___etan oheratu naiz.*
+6. **Cuándo y cómo t'acostasti** → *Gauean ___ oheratu naiz.*
 
 ## Modelu: el día de Maialen
 
@@ -110,7 +110,7 @@ Traducción averada:
 
 Sigui la mesma plantilla pero cola to información real. Revisa estes dos coses mientres escribes:
 
-1. **¿El verbu ye transitivu o intransitivu?** Si tien oxetu → *dut/duzu/du…* (col suxetu -k). Si non → *naiz/zara/da…*
+1. **¿El verbu ye transitivu o intransitivu?** Si tien oxetu → *dut/duzu/du…* (col suxetu -k). Si non → *naiz/zara/da…*. Güeyu: *gosaldu*, *bazkaldu*, *afaldu* y los de *egin* (*lan egin*, *hitz egin*) van con *dut* anque nun lleven oxetu.
 2. **¿L'aición ye habitual o pasáu reciente?** Habitual = *-tzen/-ten + auxiliar*. Pasáu reciente = participiu ensin sufixu + auxiliar.
 
 ## Errores típicos a evitar

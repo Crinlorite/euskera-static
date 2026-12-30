@@ -124,7 +124,7 @@ Para dizer "estou com fome" / "estou com sede" em basco, o mais simples é usar 
 - **Maialen gose da.** — Maialen está com fome.
 - **Gu egarri gara.** — Nós estamos com sede.
 
-> Essa construção pode te surpreender. Em basco, as sensações físicas como fome, sede, sono são frequentemente expressas com *izan* + adjetivo, como se fossem um estado. Você verá isso também com *logura naiz* (estou com sono). Atenção: "estou com frio" não segue esse padrão — se diz *hotzak nago*, com *egon*.
+> Essa construção pode te surpreender. Em basco, as sensações físicas como fome, sede, sono são frequentemente expressas com *gose / egarri* + *izan*, como se fossem um estado. Você verá isso também com *logura naiz* (estou com sono). Atenção: "estou com frio" não segue esse padrão — se diz *hotzak nago*, com *egon*.
 
 ## Frases típicas
 

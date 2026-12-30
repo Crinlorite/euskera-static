@@ -111,7 +111,7 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 - *Txistor **errazio bat** hartuko dugu.* — Wir nehmen eine Portion Txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Ein gemischtes belegtes Brot, bitte.
 
-> Wenn du bestellst, um zu teilen, verwendest du **dugu** („wir haben / wir nehmen“) oder **hartuko dugu** („wir werden nehmen“). In einer Gruppe ist es sehr üblich, mehrere Portionen für alle zu bestellen.
+> Wenn du bestellst, um zu teilen, verwendest du **hartuko dugu** („wir werden nehmen“). In einer Gruppe ist es sehr üblich, mehrere Portionen für alle zu bestellen.
 
 ## Varianten und Nuancen
 

@@ -52,6 +52,7 @@ exercises:
   - logela
   - gela
   - ganbera
+  - lotegia
   explanation: '"Logela" = "lo" (nelaw) + "gela" (néeg).'
 - id: ex-09-01-fc
   type: flashcards

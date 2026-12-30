@@ -20,7 +20,7 @@ exercises:
   - How much does it weigh?
   - How many are there?
   answer: 0
-  explanation: '*zenbat* = how much/how many; *balio* = is worth/costs; *du* = "it has/costs".'
+  explanation: '*zenbat* = how much/how many; *balio du* = is worth/costs.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: How do you say "twenty" in Basque?
@@ -45,6 +45,8 @@ exercises:
   - edango ditut
   - hartuko dut
   - edango dut
+  - edanen ditut
+  - edanen dut
   explanation: 'For "multiple things," *ditut* is the usual form; *dut* is also correct.'
 - id: ex-zbd-fc
   type: flashcards
@@ -115,7 +117,7 @@ To ask for prices in Basque and understand what they tell you when you pay, you 
 | *Zenbat dira denera?* | How much is it in total? |
 | *Pagatu daiteke?* | Can I pay? |
 
-> **Zenbat** is "how much / how many" — you already saw it in *Zenbat urte dituzu?* ("How old are you?"). **Balio** = "is worth / costs".
+> **Zenbat** is "how much / how many" — you already saw it in *Zenbat urte dituzu?* ("How old are you?"). **Balio du** = "is worth / costs".
 
 ## Numbers up to 20 (reminder)
 

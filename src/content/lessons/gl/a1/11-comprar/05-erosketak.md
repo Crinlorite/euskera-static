@@ -42,7 +42,7 @@ exercises:
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "Para preguntar se teñen un produto: \"Teñen leite?\" = Esne___ badaukazue?"
-  answers: ["rik"]
+  answers: ["rik", a]
   explanation: "Pregunta de existencia con obxecto indefinido = partitivo **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
@@ -89,7 +89,7 @@ Antes de saír, miramos a neveira (*hozkailua*) e o armario (*armairua*). O que 
 | **Barazkiak** (verduras) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (froitas) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carne) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (peixe) | legatza, antxoak, ganbak, bakailaoa |
+| **Arraina** (peixe) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (lácteos) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (outros) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -134,7 +134,7 @@ Unha conversa típica ao planificar:
 >
 > **B:** *Bai, kilo erdi tomate ere bai.*
 >
-> **F:** *Tira, hemen.*
+> **F:** *Tori, hemen duzu.*
 >
 > **B:** *Zenbat da dena?*
 >

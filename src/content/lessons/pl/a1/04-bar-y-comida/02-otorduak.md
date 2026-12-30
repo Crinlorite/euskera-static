@@ -124,7 +124,7 @@ Aby powiedzieć „jestem głodny/a” / „jestem spragniony/a” po baskijsku,
 - **Maialen gose da.** — Maialen jest głodna.
 - **Gu egarri gara.** — Jesteśmy spragnieni.
 
-> Ta konstrukcja może cię zaskoczyć. W języku baskijskim odczucia fizyczne, takie jak głód, pragnienie czy senność, często wyraża się za pomocą *izan* + przymiotnik, tak jakby były stanem bycia. Zobaczysz to również w przypadku *logura naiz* (jestem śpiący/a). Uwaga: „jest mi zimno” nie podąża za tym wzorcem — mówi się *hotzak nago*, z czasownikiem *egon*.
+> Ta konstrukcja może cię zaskoczyć. W języku baskijskim odczucia fizyczne, takie jak głód, pragnienie czy senność, często wyraża się za pomocą *gose / egarri* + *izan*, tak jakby były stanem bycia. Zobaczysz to również w przypadku *logura naiz* (jestem śpiący/a). Uwaga: „jest mi zimno” nie podąża za tym wzorcem — mówi się *hotzak nago*, z czasownikiem *egon*.
 
 ## Typowe zwroty
 

@@ -43,6 +43,7 @@ exercises:
   prompt: Hoxe meu pai está nervioso (estado de hoxe) = Gaur nire aita urduri ___.
   answers:
   - dago
+  - dabil
   explanation: 'Estado pasaxeiro → *egon*: *dago*. E fíxate en como o adxectivo perde o `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
@@ -116,7 +117,7 @@ Mira como cambia a palabra elixida segundo fales de cualidade ou de estado:
 ## Trucos para acertar
 
 1. **Pásalle hoxe ou é así sempre?** Se é dun momento puntual → *egon*. Se é a súa maneira de ser → *izan*.
-2. **A palabra remata en `-ik`, `-ta`, ou é un adverbio (`ondo`, `gaizki`)?** Case sempre vai con *egon*.
+2. **A palabra remata en `-ik`, `-tuta`, `-duta`, ou é un adverbio (`ondo`, `gaizki`)?** Case sempre vai con *egon*.
 3. **Estou a describir un trazo físico permanente (alto, gordo, novo)?** Vai con *izan* + `-a`.
 
 ## Casos típicos de A1

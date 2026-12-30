@@ -111,7 +111,7 @@ A fórmula é: **descritor + formato + bat (mesedez)**. O descritor (o que leva)
 - *Txistor **errazio bat** hartuko dugu.* — Tomaremos unha ración de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un bocadillo mixto, por favor.
 
-> Cando pides para compartir, usas **dugu** ("temos / tomamos nós") ou **hartuko dugu** ("tomaremos"). En grupo é moi común pedir varias racións para todos.
+> Cando pides para compartir, usas **hartuko dugu** ("tomaremos"). En grupo é moi común pedir varias racións para todos.
 
 ## Variantes e matices
 

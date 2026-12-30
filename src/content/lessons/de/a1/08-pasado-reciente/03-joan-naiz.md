@@ -93,7 +93,7 @@ exercises:
     es: ich bin gewesen
 ---
 
-**Intransitive Verben** sind solche, die **kein Objekt haben**: niemand *weckt etwas* oder *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
+**Intransitive Verben** sind solche, die **kein Objekt haben**: niemand *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

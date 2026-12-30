@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — "ci wetu", "mu jege". *Bederatziak aldera* — "ci wetu juróom-ñeenti waxtu".'
 - id: ex-hit-fc
   type: flashcards

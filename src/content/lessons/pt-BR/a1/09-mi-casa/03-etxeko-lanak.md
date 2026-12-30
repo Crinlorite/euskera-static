@@ -96,7 +96,7 @@ Nesta lição, você aprende os verbos básicos para falar sobre as **etxeko lan
 
 | Tarefa | Como se diz |
 |---|---|
-| Arrumar a cama | *ohea jantzi* |
+| Arrumar a cama | *ohea egin* / *ohea jantzi* |
 | Lavar a louça | *ontziak garbitu* / *harrikoa egin* |
 | Passar o aspirador | *xurgagailua pasatu* |
 | Estender a roupa | *arropa zabaldu* |

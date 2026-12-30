@@ -38,6 +38,7 @@ exercises:
   answers:
   - hartuko dut
   - edango dut
+  - edanen dut
   explanation: '*hartuko dut* = "kérni fogok, azt kérem" (szó szerint "venni fogok"). Nagyon gyakori módja a rendelésnek.'
 - id: ex-tab-fb2
   type: fill-in-blank

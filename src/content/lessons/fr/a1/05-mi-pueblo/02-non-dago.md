@@ -91,7 +91,7 @@ exercises:
     es: ils/elles sont
 ---
 
-Vous connaissez déjà le suffixe **`-(e)an`** de la leçon « Où habites-tu ? » (*Bilbon bizi naiz*). Ici, nous l'appliquons au quartier : où se trouve chaque chose.
+Vous connaissez déjà le suffixe **`-(e)n`** de la leçon « Où habites-tu ? » (*Bilbon bizi naiz*). Ici, nous l'appliquons au quartier : où se trouve chaque chose.
 
 ## La question : Non dago…?
 

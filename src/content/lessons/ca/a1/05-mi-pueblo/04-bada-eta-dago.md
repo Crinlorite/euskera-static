@@ -47,12 +47,12 @@ exercises:
   type: multiple-choice
   prompt: "Diferència clau entre \"dago\" i \"badago\":"
   options:
-    - "dago = és/està; badago = hi ha, o «sí, hi és»"
+    - "dago = és/està o hi ha; badago = «sí, hi ha», «sí, hi és»"
     - "no hi ha diferència"
     - "dago és present, badago és passat"
     - "badago és només plural"
   answer: 0
-  explanation: "\"Dago\" és la forma neutra \"és/està\". \"Ba-\" és un \"sí\" enganxat al verb; per això apareix en preguntes de sí o no (Ba al dago?) i en respostes afirmatives (Bai, badago), tan freqüents en dir si n'hi ha alguna cosa."
+  explanation: "\"Dago\" és la forma neutra: \"és/està\" o \"hi ha\" (Hemen taberna bat dago). \"Ba-\" és un \"sí\" enganxat al verb; per això apareix en preguntes de sí o no (Ba al dago?) i en respostes afirmatives (Bai, badago), tan freqüents en dir si n'hi ha alguna cosa."
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -165,4 +165,4 @@ Un cop et confirmen que existeix, el més natural és preguntar **on és**, i ll
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truc mnemotècnic:** per a *existir* pensa en "**ba**" (un "sí" enganxat al verb: *badago* = "sí que n'hi ha") + dago/daude. Per a *ser/estar* pensa només en *dago*/*daude* normals. I el `-rik` apareix en preguntar i en negar, sempre amb el verb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar es fa servir *bat* o un número (*taberna bat badago*).
+> **Truc mnemotècnic:** per a *existir* pensa en "**ba**" (un "sí" enganxat al verb: *badago* = "sí que n'hi ha") + dago/daude. Per a *ser/estar* pensa només en *dago*/*daude* normals, que també valen per a "hi ha" (*Hemen taberna bat dago*). I el `-rik` apareix en preguntar i en negar, sempre amb el verb en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar es fa servir *bat* o un número (*taberna bat badago*).

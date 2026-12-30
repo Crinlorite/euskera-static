@@ -50,6 +50,7 @@ exercises:
   - aldean
   - irian
   - ingurura
+  - inguru
   explanation: '*Aldera* — „în jur de”, „pe la”. *Bederatziak aldera* — „pe la nouă”.'
 - id: ex-hit-fc
   type: flashcards
