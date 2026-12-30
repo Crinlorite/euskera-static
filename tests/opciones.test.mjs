@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { load } from 'js-yaml';
-import { ordenOpciones, ORDEN_FIJO } from '../src/lib/opciones.ts';
+import { ordenOpciones, ORDEN_FIJO, sitiosCorrecta } from '../src/lib/opciones.ts';
 import { inlineMdConHueco } from '../src/lib/inline-md.ts';
 
 const raiz = new URL('../src/content/lessons/', import.meta.url).pathname;
@@ -29,6 +29,35 @@ test('la correcta queda repartida: ninguna posición pasa del 40 % en A1 ni en A
     const veces = Array(Math.max(...deNivel.map((p) => p.options.length))).fill(0);
     for (const p of deNivel) veces[ordenOpciones(p.id, p.options.length).indexOf(p.answer)]++;
     assert.ok(Math.max(...veces) / deNivel.length < 0.4, `${nivel}: ${veces}`);
+  }
+});
+
+test('en una lección, dos preguntas seguidas no tienen la correcta en el mismo sitio', () => {
+  const lecciones = Map.groupBy(preguntas, (p) => p.ruta);
+  const veces = { a1: [0, 0, 0, 0, 0], a2: [0, 0, 0, 0, 0] };
+  for (const [ruta, ps] of lecciones) {
+    const sitios = sitiosCorrecta(ps);
+    ps.forEach((p, i) => {
+      const orden = ordenOpciones(p.id, p.options.length, 0, p.answer, sitios[p.id]);
+      assert.deepEqual([...orden].sort(), p.options.map((_, k) => k), p.id);
+      assert.equal(orden.indexOf(p.answer), sitios[p.id], p.id);
+      if (i && !ORDEN_FIJO.has(p.id)) assert.notEqual(sitios[p.id], sitios[ps[i - 1].id], `${ruta} ${p.id}`);
+      const nivel = ruta.match(/^es\/(a[12])\//)?.[1];
+      if (nivel) veces[nivel][sitios[p.id]]++;
+    });
+  }
+  for (const [nivel, v] of Object.entries(veces)) assert.ok(Math.max(...v) / v.reduce((a, b) => a + b) < 0.4, `${nivel}: ${v}`);
+});
+
+test('al volver a una pregunta, la correcta no está donde estaba', () => {
+  for (const { id, options, answer } of preguntas) {
+    if (ORDEN_FIJO.has(id)) continue;
+    let antes = -1;
+    for (let vez = 0; vez < 6; vez++) {
+      const sitio = ordenOpciones(id, options.length, vez, answer).indexOf(answer);
+      assert.notEqual(sitio, antes, `${id}, vez ${vez}`);
+      antes = sitio;
+    }
   }
 });
 

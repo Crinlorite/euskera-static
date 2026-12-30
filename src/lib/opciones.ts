@@ -5,7 +5,8 @@
  * de la mitad), y quien estudia acaba acertando por la posición. Aquí se barajan al pintar.
  *
  * El orden sale del id del ejercicio, no del azar: el HTML ya viene hecho del servidor y el
- * navegador tiene que calcular el mismo. Al repetir (`vez`), cambia.
+ * navegador tiene que calcular el mismo. Al repetir (`vez`), cambia, y la correcta no se
+ * queda en el sitio de la vez anterior.
  */
 
 /** Opciones o explicaciones que hablan de su posición («Las dos primeras», «La opción 2», «La última confunde…»). */
@@ -24,8 +25,7 @@ function semilla(texto: string): number {
   return h >>> 0;
 }
 
-/** Índices de las opciones en el orden en que hay que pintarlas. */
-export function ordenOpciones(id: string, cuantas: number, vez = 0): number[] {
+function baraja(id: string, cuantas: number, vez: number): number[] {
   const orden = Array.from({ length: cuantas }, (_, i) => i);
   if (ORDEN_FIJO.has(id)) return orden;
   let s = semilla(`${id}#${vez}`);
@@ -37,4 +37,41 @@ export function ordenOpciones(id: string, cuantas: number, vez = 0): number[] {
     [orden[i], orden[j]] = [orden[j], orden[i]];
   }
   return orden;
+}
+
+/**
+ * Índices de las opciones en el orden en que hay que pintarlas. Con `correcta` (su índice)
+ * y `sitio` (dónde sale la primera vez, ver `sitiosCorrecta`), la correcta avanza un puesto
+ * en cada `vez`: volver a un ejercicio nunca la enseña donde estaba.
+ */
+export function ordenOpciones(id: string, cuantas: number, vez = 0, correcta = -1, sitio = -1): number[] {
+  const orden = baraja(id, cuantas, vez);
+  if (correcta < 0 || ORDEN_FIJO.has(id)) return orden;
+  const inicio = sitio >= 0 ? sitio : baraja(id, cuantas, 0).indexOf(correcta);
+  const destino = (inicio + vez) % cuantas;
+  const actual = orden.indexOf(correcta);
+  [orden[actual], orden[destino]] = [orden[destino], orden[actual]];
+  return orden;
+}
+
+/**
+ * Sitio de la correcta, la primera vez, en cada ejercicio de elegir de una lección: el que
+ * sale al barajar, salvo que sea el del anterior; entonces se mueve a otro. Sin esto, en una
+ * de cada cuatro lecciones las dos primeras respuestas caían en el mismo sitio.
+ */
+export function sitiosCorrecta(
+  ejercicios: ReadonlyArray<{ id: string; type: string; options?: string[]; answer?: number }>,
+): Record<string, number> {
+  const sitios: Record<string, number> = {};
+  let anterior = -1;
+  for (const { id, type, options, answer } of ejercicios) {
+    if (type !== 'multiple-choice' || !options || answer === undefined) continue;
+    let sitio = baraja(id, options.length, 0).indexOf(answer);
+    if (sitio === anterior && options.length > 1 && !ORDEN_FIJO.has(id)) {
+      sitio = (sitio + 1 + (semilla(id) % (options.length - 1))) % options.length;
+    }
+    sitios[id] = sitio;
+    anterior = sitio;
+  }
+  return sitios;
 }

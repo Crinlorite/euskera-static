@@ -24,7 +24,8 @@
       side, text: side === 'left' ? pairs[i].eu : pairs[i].es, pairIndex: i, matched: false,
     }));
 
-  let vez = 0;
+  /** Cuántas veces se ha hecho ya: cada una sale en otro orden. */
+  export let vez = 0;
   let left: Item[] = baraja('left', vez);
   let right: Item[] = baraja('right', vez);
   let selected: Item | null = null;

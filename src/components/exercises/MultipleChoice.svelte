@@ -17,8 +17,10 @@
   export let restoredScore: number | null = null;
 
   let chosen: number | null = null;
-  let vez = 0;
-  $: orden = ordenOpciones(id, options.length, vez);
+  /** Cuántas veces se ha hecho ya, y sitio de la correcta la primera vez (`sitiosCorrecta`). */
+  export let vez = 0;
+  export let sitio = -1;
+  $: orden = ordenOpciones(id, options.length, vez, answer, sitio);
 
   function repetir() {
     vez += 1;

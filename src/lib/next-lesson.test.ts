@@ -71,9 +71,28 @@ test('hueco: lo último hecho es posterior y no queda nada después → el hueco
   assert.deepEqual(nextLesson(lessons, index, A1), { id: 'a1-u2-1', reason: 'gap' });
 });
 
-test('manda la actividad más reciente, no la lección más avanzada', () => {
+test('contestar algo de una lección anterior no lleva atrás', () => {
   const lessons = { 'a1-u2-2': done(HACE_3_DIAS), 'a1-u1-2': started(HOY) };
-  assert.deepEqual(nextLesson(lessons, index, ORDER), { id: 'a1-u1-2', reason: 'started' });
+  assert.deepEqual(nextLesson(lessons, index, ORDER), { id: 'a2-u1-1', reason: 'after' });
+  const enA2 = { 'a2-u1-1': done(HACE_3_DIAS), 'a2-u1-2': started(AYER), 'a1-u1-2': started(HOY) };
+  assert.deepEqual(nextLesson(enA2, index, ORDER), { id: 'a2-u1-2', reason: 'started' });
+});
+
+test('repasar una lección ya completada no lleva atrás', () => {
+  const repasada = done(HACE_3_DIAS);
+  repasada.exercises.m = { attempts: 2, bestScore: 100, lastAttemptAt: HOY };
+  const lessons = { 'a1-u1-1': repasada, 'a2-u1-1': done(AYER) };
+  assert.deepEqual(nextLesson(lessons, index, ORDER), { id: 'a2-u1-2', reason: 'after' });
+});
+
+test('curiosear una lección lejana antes de completar otra no lleva adelante', () => {
+  const lessons = { 'a2-u1-1': started(HACE_3_DIAS), 'a1-u1-1': done(AYER) };
+  assert.deepEqual(nextLesson(lessons, index, ORDER), { id: 'a1-u1-2', reason: 'after' });
+});
+
+test('sin ninguna completada manda la empezada más reciente', () => {
+  const lessons = { 'a2-u1-1': started(AYER), 'a1-u1-1': started(HOY) };
+  assert.deepEqual(nextLesson(lessons, index, ORDER), { id: 'a1-u1-1', reason: 'started' });
 });
 
 test('candidata completada y la siguiente también → la primera no completada después', () => {

@@ -11,6 +11,7 @@
     type ReviewExercise, type ReviewItem, type ReviewScope, type ReviewUnitData,
   } from '../../lib/review';
   import { haptic } from '../../lib/platform';
+  import { sitiosCorrecta } from '../../lib/opciones';
   import MultipleChoice from '../exercises/MultipleChoice.svelte';
   import FillInBlank from '../exercises/FillInBlank.svelte';
   import MatchPairs from '../exercises/MatchPairs.svelte';
@@ -23,7 +24,7 @@
 
   export let locale: LocaleCode;
 
-  type SessionItem = { lessonKey: string; title: string; href: string; ex: ReviewExercise; requeued: boolean };
+  type SessionItem = { lessonKey: string; title: string; href: string; ex: ReviewExercise; sitio: number; vez: number; requeued: boolean };
 
   let phase: 'loading' | 'ready' | 'empty' | 'session' | 'done' | 'error' = 'loading';
   let index: LessonIndex = {};
@@ -107,16 +108,22 @@
       const data = loads.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
       partial = data.length < loads.length;
       if (partial && !data.length) throw new Error('offline');
-      const defs = new Map<string, Omit<SessionItem, 'requeued'>>();
+      const defs = new Map<string, Omit<SessionItem, 'requeued' | 'vez'>>();
       for (const d of data) {
         for (const l of d.lessons) {
-          for (const ex of l.exercises) defs.set(`${l.id}\u0000${ex.id}`, { lessonKey: l.id, title: l.title, href: l.href, ex });
+          const sitios = sitiosCorrecta(l.exercises);
+          for (const ex of l.exercises) {
+            defs.set(`${l.id}\u0000${ex.id}`, { lessonKey: l.id, title: l.title, href: l.href, ex, sitio: sitios[ex.id] ?? -1 });
+          }
         }
       }
       // Lo que ya no exista en el contenido publicado se descarta sin más.
+      const { lessons } = getProgress();
       found = list.flatMap((it) => {
         const def = defs.get(`${it.lessonKey}\u0000${it.exerciseId}`);
-        return def ? [{ ...def, requeued: false }] : [];
+        // Cada vez que vuelve, en otro orden: que se recuerde la respuesta y no su sitio.
+        const vez = lessons[it.lessonKey]?.exercises[it.exerciseId]?.attempts ?? 0;
+        return def ? [{ ...def, vez, requeued: false }] : [];
       });
     } catch {
       phase = 'error';
@@ -149,7 +156,7 @@
     recordExerciseResult(item.lessonKey, item.ex.id, score, true);
     answered = true;
     if (!item.requeued) {
-      if (score < 100) again = [...again, { ...item, requeued: true }];
+      if (score < 100) again = [...again, { ...item, vez: item.vez + 1, requeued: true }];
       else firstTry += 1;
     }
   }
@@ -221,6 +228,8 @@
             options={current.ex.options}
             answer={current.ex.answer}
             explanation={current.ex.explanation}
+            vez={current.vez}
+            sitio={current.sitio}
             restoredScore={null}
             {locale}
             on:result={onResult}
@@ -236,7 +245,7 @@
             on:result={onResult}
           />
         {:else}
-          <MatchPairs id={current.ex.id} pairs={current.ex.pairs} restoredScore={null} {locale} on:result={onResult} />
+          <MatchPairs id={current.ex.id} pairs={current.ex.pairs} vez={current.vez} restoredScore={null} {locale} on:result={onResult} />
         {/if}
       {/key}
     </div>

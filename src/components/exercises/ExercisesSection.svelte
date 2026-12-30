@@ -11,6 +11,7 @@
   import { readIndex, type LessonIndex } from '../../lib/lesson-index';
   import { GRADED_TYPES, lessonState, type LessonStateInfo } from '../../lib/lesson-state';
   import { haptic, requestReview } from '../../lib/platform';
+  import { sitiosCorrecta } from '../../lib/opciones';
   import { onMount, tick } from 'svelte';
   import type { LocaleCode } from '../../i18n/config';
 
@@ -44,6 +45,9 @@
   // OJO: no se reasigna después del montaje; si cambiara, los ejercicios que el
   // usuario ha reabierto con «Repetir» volverían a mostrarse como resueltos.
   let restored: Record<string, number> = {};
+  // Intentos de visitas anteriores: al reabrir un ejercicio, las opciones salen en otro orden.
+  let intentos: Record<string, number> = {};
+  const sitios = sitiosCorrecta(exercises);
   // Mejor nota conocida por ejercicio (restaurada + esta visita). Objeto y no
   // Map para que el recuento de la tarjeta sea reactivo.
   let scores: Record<string, number> = {};
@@ -105,14 +109,17 @@
     recordLessonRead(lessonKey);
     const saved = getProgress().lessons[lessonKey]?.exercises ?? {};
     const map: Record<string, number> = {};
+    const veces: Record<string, number> = {};
     for (const ex of exercises) {
       const r = saved[ex.id];
       if (r && r.attempts > 0) {
         map[ex.id] = r.bestScore;
+        veces[ex.id] = r.attempts;
         finished.add(ex.id);
       }
     }
     restored = map;
+    intentos = veces;
     scores = { ...map };
     lessonDone = finished.size === exercises.length;
     wasComplete = lessonDone;
@@ -175,6 +182,8 @@
           options={ex.options}
           answer={ex.answer}
           explanation={ex.explanation}
+          vez={(intentos[ex.id] ?? 0) + round}
+          sitio={sitios[ex.id]}
           restoredScore={round > 0 ? null : (restored[ex.id] ?? null)}
           {locale}
           on:result={onResult}
@@ -192,7 +201,7 @@
       {:else if ex.type === 'flashcards'}
         <Flashcards id={ex.id} cards={ex.cards} restoredScore={round > 0 ? null : (restored[ex.id] ?? null)} {locale} on:result={onResult} />
       {:else if ex.type === 'match-pairs'}
-        <MatchPairs id={ex.id} pairs={ex.pairs} restoredScore={round > 0 ? null : (restored[ex.id] ?? null)} {locale} on:result={onResult} />
+        <MatchPairs id={ex.id} pairs={ex.pairs} vez={(intentos[ex.id] ?? 0) + round} restoredScore={round > 0 ? null : (restored[ex.id] ?? null)} {locale} on:result={onResult} />
       {/if}
     {/key}
   {/each}
