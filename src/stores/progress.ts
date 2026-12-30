@@ -161,6 +161,15 @@ export function setProgress(p: ProgressV1, at?: string) {
  */
 export function saveNow(): boolean { return flushPendingSave(); }
 
+/**
+ * Manda ya a la app el progreso de ahora. Al encender la copia en la nube la app puede no
+ * tener ninguna todavía, y hasta la lección siguiente no subiría nada.
+ */
+export async function sendToNative(): Promise<void> {
+  const p = getProgress();
+  if (Object.keys(p.lessons).length) syncProgressToNative(await encodeHash(p), p.lastUpdated);
+}
+
 // Ojo si algún día se añade «borrar progreso»: debe escribir directamente en
 // localStorage y poner `pendingSave` y `lastWritten` a null; si no, la fusión de
 // aquí abajo resucitaría lo borrado.

@@ -505,8 +505,16 @@ SEED_LISTENINGS = [
 #   all {re}       — TODOS los patrones presentes
 #   phoneWords {n} — ≥n números-palabra en euskera
 #   noSpanish      — sin tildes/ñ ni palabras-función castellanas
-RE_HABITUAL = r"\w+(?:tzen|ten) (?:dut|naiz|dugu|gara|du|da)\b"
-RE_FUTURO = r"\w+[kg]o (?:naiz|dut|dugu|gara|da|du|zara|duzu)\b"
+# Con un objeto en plural (ditut) y en negativa (ez naiz joaten) también vale.
+AUX = r"(?:naiz|gara|zara|zarete|da|dira|dut|dugu|duzu|duzue|du|dute|ditut|ditugu|dituzu|dituzue|ditu|dituzte)"
+RE_HABITUAL = rf"(?:\w+(?:tzen|ten) {AUX}|\bez {AUX} (?:[\w\p{{L}}]+ ){{0,3}}\w+(?:tzen|ten))\b"
+# «Asko ditut» o «gehiago dut» acaban en -ko/-go, pero no son futuro.
+RE_FUTURO = (rf"(?:\b(?!(?:asko|nahiko|gehiago|gutxiago) )\w+[kg]o (?:{AUX}|zait|zaigu|zaizkit|zaizkigu|dizut|dizugu)"
+             rf"|\bez {AUX} (?:[\w\p{{L}}]+ ){{0,3}}(?:\w*(?:joan|egin|egon|izan|jan|edan|eraman|esan)go|\w{{2,}}(?:rri|si|tzi|li|tu|du)ko))\b")
+# Lo hecho hoy: con dut/ditut y con naiz/gara. Con naiz, los verbos uno a uno: «Jon naiz» no es un verbo.
+RE_PERFECTO = (r"(?:\b(?!nahi |behar |ezin |bi |\w+t[zs]?en )(?:\w+(?:tu|du|i|n)|atera|bota|jaso|jo) (?:dut|dugu|ditut|ditugu)"
+               r"|\b(?:joan|etorri|egon|izan|ibili|iritsi|itzuli|jaiki|jaitsi|igo|atera|eseri|erori|\w+(?:tu|du)) (?:naiz|gara)"
+               r"|\bgustatu (?:zait|zaigu|zaizkit|zaizkigu))\b")
 # En JavaScript `\w` no incluye la ñ: sin `\p{L}`, «Iruñean» no contaba como lugar.
 RE_INESIVO = r"[\w\p{L}]{3,}(?:ean|ian|oan|uan|etan)\b"
 # «Bilbon bizi naiz», «Gasteizen»: lugares que no acaban como los de arriba (y «-kin bizi» no lo es).
@@ -569,7 +577,7 @@ SEED_WRITINGS = [
                  "zait. Postrea nik ekarriko dut: amaren tarta. Ardo beltza ala zuria edango dugu? "
                  "Larunbatera arte!</p>"
                  "<p><strong>Ezetz:</strong> Kaixo, Jon! Mila esker, baina larunbatean ezin dut: lan "
-                 "egiten dut. Hurrengoan bai, ados? Ondo pasa eta on egin!</p>",
+                 "egiten dut. Hurrengoan joango naiz, ados? Ondo pasa eta on egin!</p>",
         "checks": [
             {"label": "Saludo Y despedida (Kaixo… / agur, ondo izan, laster arte…)",
              "rule": {"kind": "all",
@@ -617,8 +625,7 @@ SEED_WRITINGS = [
             {"label": "Lo de cada día en habitual (-tzen/-ten)",
              "rule": {"kind": "any", "re": [RE_HABITUAL]}},
             {"label": "Algo de HOY en perfecto (ikusi dut, jan dugu…)",
-             "rule": {"kind": "any",
-                      "re": [r"\b(?!nahi |behar |ezin |\w+t[zs]?en )\w+(?:tu|du|i|n) (?:dut|dugu)\b"]}},
+             "rule": {"kind": "any", "re": [RE_PERFECTO]}},
             {"label": "Cuándo vuelves, en futuro (itzuliko naiz…)",
              "rule": {"kind": "any", "re": [RE_FUTURO]}},
             {"label": "5 frases o más", "rule": {"kind": "sentences", "n": 5}},

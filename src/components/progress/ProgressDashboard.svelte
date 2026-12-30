@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { appStoreReviewUrl } from '../../lib/appstore';
   import {
-    getProgress, exportHash, importHash, isStorageAvailable, unlockAchievements, setWeeklyGoal, hasUnsavedProgress, SAVED_EVENT, PROGRESS_EVENT,
+    getProgress, exportHash, importHash, isStorageAvailable, unlockAchievements, setWeeklyGoal, hasUnsavedProgress, sendToNative, SAVED_EVENT, PROGRESS_EVENT,
     type ProgressV1,
   } from '../../stores/progress';
   import { t, tf, tp } from '../../i18n/ui';
@@ -124,11 +124,14 @@
   // Cada app valora en SU tienda. iOS: la del idioma del lector (sin país, Apple
   // manda a la de EE. UU.). Android: la ficha de Play, abierta por la tienda.
   let enAndroid = false;
+  // Las apps no bajan ficheros: allí el código se copia o se comparte.
+  let canDownload = true;
   $: RATE_URL = enAndroid ? URL_VALORAR_ANDROID : appStoreReviewUrl(locale);
 
   onMount(() => {
     showRate = canRequestReview();
     enAndroid = nativePlatform() === 'android';
+    canDownload = !nativePlatform();
     showSync = canCloudSync();
     syncOn = isCloudSyncEnabled();
     if (!isStorageAvailable()) banner = t(locale, 'guest.banner');
@@ -164,6 +167,12 @@
     if (progress === p) exportedHash = code; // si entretanto hubo otro repintado, manda el suyo
   }
 
+  function toggleSync() {
+    syncOn = !syncOn;
+    setCloudSync(syncOn);
+    if (syncOn) void sendToNative();
+  }
+
   function openExport() {
     void refresh(); // el código se calcula con lo último guardado, no con lo que había al entrar
     modalMode = 'export';
@@ -189,13 +198,14 @@
     document.body.appendChild(a);
     a.click();
     a.remove();
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 40_000); // Safari puede tardar en leerlo
   }
 
   async function shareHash() {
     const code = exportedHash;
-    if (shareProgress(code)) return;
+    const byApp = shareProgress(code);
     unlockAchievements(['first-export']);
+    if (byApp) return;
     if (typeof navigator !== 'undefined' && (navigator as Navigator & { share?: (data: { title?: string; text?: string }) => Promise<void> }).share) {
       try {
         await (navigator as Navigator & { share: (data: { title?: string; text?: string }) => Promise<void> }).share({
@@ -338,7 +348,7 @@
     <button
       class="btn {syncOn ? 'btn-primary' : 'btn-secondary'}"
       aria-pressed={syncOn}
-      on:click={() => { syncOn = !syncOn; setCloudSync(syncOn); }}
+      on:click={toggleSync}
     >{syncOn ? t(locale, 'sync.on') : t(locale, 'sync.off')}</button>
   </section>
 {/if}
@@ -362,7 +372,7 @@
     <p class="help">{t(locale, 'progress.export.help')}</p>
     <div class="actions">
       <button class="btn btn-primary" on:click={() => copyHash()} disabled={!exportedHash}>{t(locale, 'progress.export.copy')}</button>
-      <button class="btn btn-secondary" on:click={downloadHash} disabled={!exportedHash}>{t(locale, 'progress.export.download')}</button>
+      {#if canDownload}<button class="btn btn-secondary" on:click={downloadHash} disabled={!exportedHash}>{t(locale, 'progress.export.download')}</button>{/if}
       <button class="btn btn-secondary" on:click={shareHash} disabled={!exportedHash}>{t(locale, 'progress.export.share')}</button>
       <button class="btn btn-secondary" on:click={() => (modalMode = 'none')}>{t(locale, 'common.close')}</button>
     </div>

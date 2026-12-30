@@ -32,7 +32,8 @@
   $: wordHint = parts.gap ? parts.gap.split(/[ \t]+/).map(() => '___').join(' ') : '___';
 
   function check() {
-    if (result !== 'pending') return;
+    // Intro con el hueco vacío no es una respuesta (el botón ya está apagado).
+    if (result !== 'pending' || !value.trim()) return;
     const ok = isFillCorrect(value, answers, before, after);
     result = ok ? 'correct' : 'wrong';
     dispatch('result', { exerciseId: id, score: ok ? 100 : 0, finished: true });

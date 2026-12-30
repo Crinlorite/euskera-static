@@ -10,17 +10,17 @@ const guion = stripTypeScriptTypes(fuente.split('<script lang="ts">')[1].split('
 const copia = guion.slice(guion.indexOf("let exportedHash"));
 const boton = fuente.match(/on:click=\{([^}]*(?:\}[^}]*)?)\}>\s*<svg[\s\S]*?<\/svg>\s*\{t\(locale, 'progress\.export\.title'\)\}/)[1];
 
-function panel(esperaCodigo = [], nube = { on: false }) {
+function panel(esperaCodigo = [], nube = { on: false }, app = undefined) {
   const bajado = [];
   const disco = { lecciones: 1 };
   const window = new EventTarget();
   const no = () => false;
   let montar;
   const p = runInNewContext(`let index, today, progress, locale = 'es'; ${copia}
-    ({ exportar: ${boton}, bajar: downloadHash, codigo: () => exportedHash, modo: () => modalMode, sync: () => syncOn, aviso: () => banner })`, {
+    ({ exportar: ${boton}, bajar: downloadHash, puedeBajar: () => canDownload, codigo: () => exportedHash, modo: () => modalMode, sync: () => syncOn, aviso: () => banner })`, {
     window, PROGRESS_EVENT: 'kaixo:progress', SAVED_EVENT: 'kaixo:saved', URL_VALORAR_ANDROID: '',
     onMount(f) { montar = f; },
-    canRequestReview: no, canCloudSync: no, isCloudSyncEnabled: () => nube.on, nativePlatform: no, hasUnsavedProgress: () => !!disco.lleno,
+    canRequestReview: no, canCloudSync: no, isCloudSyncEnabled: () => nube.on, nativePlatform: () => app, setTimeout: () => 0, hasUnsavedProgress: () => !!disco.lleno,
     // Como el de verdad: el logro nuevo avisa en el acto y el panel se repinta.
     unlockAchievements: () => { window.dispatchEvent(new Event('kaixo:progress')); },
     Blob: class { constructor(x) { bajado.push(...x); } }, URL: { createObjectURL: no, revokeObjectURL: no }, Date,
@@ -102,4 +102,13 @@ test('si el guardado deja de caber con la página abierta se avisa, y se quita c
   guarda(true); assert.equal(p.aviso(), 'guest.banner');
   guarda(false); assert.equal(p.aviso(), '');
   cerrar(); guarda(true); assert.equal(p.aviso(), '');
+});
+
+test('en las apps no se ofrece «Descargar», que allí no baja nada; en el navegador, sí', async () => {
+  for (const [app, sale] of [['ios', false], ['android', false], [undefined, true]]) {
+    const p = panel([], undefined, app);
+    p.abrir(); await espera();
+    assert.equal(p.puedeBajar(), sale, String(app));
+  }
+  assert.match(fuente, /\{#if canDownload\}<button[^\n]*progress\.export\.download[^\n]*\{\/if\}/);
 });
