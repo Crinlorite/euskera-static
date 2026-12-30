@@ -144,6 +144,30 @@ test('una copia con fecha futura se incorpora una vez y no pide otra', async () 
   assert.ok(guardado().lastUpdated > f);
 });
 
+test('fusionar no deja una fecha anterior a la de aquí: la app descartaría el total por antiguo', async () => {
+  const window = A.window as unknown as Window;
+  pon('window', window);
+  const store = await import('./progress.ts'); // el que usa native-restore
+  const antes = disco.map.get(KEY)!;
+  const p = (lastUpdated: string, ...ids: string[]): ProgressV1 => ({
+    ...store.emptyProgress(), lastUpdated, lessons: Object.fromEntries(ids.map((id) => [id, { status: 'read', exercises: {} }])),
+  });
+  const aqui = p('2026-12-20T10:00:00.000Z', 'l-1');
+  disco.map.set(KEY, JSON.stringify(aqui));
+  // Se cambia la meta y, sin que dé tiempo a guardarla, se enciende la copia en la nube.
+  store.setWeeklyGoal(5);
+  const meta = store.getProgress().lastUpdated;
+  for (const copia of [aqui, p('2026-12-20T11:00:00.000Z', 'l-1', 'l-2')]) await window.KaixoWeb!.merge(await exportHash(copia));
+  assert.deepEqual(Object.keys(guardado().lessons), ['l-1', 'l-2']);
+  assert.equal(guardado().preferences.weeklyGoalDays, 5);
+  assert.ok(guardado().lastUpdated > meta);
+  // Y repetirlo con el total ya no cambia nada: no se lo mandan sin parar.
+  const total = guardado();
+  await window.KaixoWeb!.merge(await exportHash(total));
+  assert.equal(guardado().lastUpdated, total.lastUpdated);
+  disco.map.set(KEY, antes);
+});
+
 test('dos copias antiguas sin actividad diaria: la racha junta los días de las dos', () => {
   const base = guardado();
   const lado = (current: number, lastStudiedDate: string): ProgressV1 => {

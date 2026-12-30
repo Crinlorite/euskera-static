@@ -26,9 +26,11 @@
 
   onMount(() => {
     refresh();
-    // Al juntar dos dispositivos, el progreso cambia con la página ya abierta.
-    window.addEventListener(PROGRESS_EVENT, refresh);
-    return () => window.removeEventListener(PROGRESS_EVENT, refresh);
+    // Al juntar dos dispositivos, el progreso cambia con la página ya abierta. Se espera a
+    // que quien avisa termine de guardar: con poco sitio, lo recuperado va antes que los logros.
+    const later = () => queueMicrotask(refresh);
+    window.addEventListener(PROGRESS_EVENT, later);
+    return () => window.removeEventListener(PROGRESS_EVENT, later);
   });
 
   function refresh() {

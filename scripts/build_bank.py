@@ -507,18 +507,45 @@ SEED_LISTENINGS = [
 #   noSpanish      — sin tildes/ñ ni palabras-función castellanas
 # Con un objeto en plural (ditut) y en negativa (ez naiz joaten) también vale.
 AUX = r"(?:naiz|gara|zara|zarete|da|dira|dut|dugu|duzu|duzue|du|dute|ditut|ditugu|dituzu|dituzue|ditu|dituzte)"
-RE_HABITUAL = rf"(?:\w+(?:tzen|ten) {AUX}|\bez {AUX} (?:[\w\p{{L}}]+ ){{0,3}}\w+(?:tzen|ten))\b"
-# «Asko ditut» o «gehiago dut» acaban en -ko/-go, pero no son futuro.
-RE_FUTURO = (rf"(?:\b(?!(?:asko|nahiko|gehiago|gutxiago) )\w+[kg]o (?:{AUX}|zait|zaigu|zaizkit|zaizkigu|dizut|dizugu)"
-             rf"|\bez {AUX} (?:[\w\p{{L}}]+ ){{0,3}}(?:\w*(?:joan|egin|egon|izan|jan|edan|eraman|esan)go|\w{{2,}}(?:rri|si|tzi|li|tu|du)ko))\b")
-# Lo hecho hoy: con dut/ditut y con naiz/gara. Con naiz, los verbos uno a uno: «Jon naiz» no es un verbo.
-RE_PERFECTO = (r"(?:\b(?!nahi |behar |ezin |bi |\w+t[zs]?en )(?:\w+(?:tu|du|i|n)|atera|bota|jaso|jo) (?:dut|dugu|ditut|ditugu)"
-               r"|\b(?:joan|etorri|egon|izan|ibili|iritsi|itzuli|jaiki|jaitsi|igo|atera|eseri|erori|\w+(?:tu|du)) (?:naiz|gara)"
+# «Aurten» o «baten» acaban en -ten, pero no son verbos; e «irten» es «salido», no «suelo salir» (irteten).
+HABITUAL = r"(?!(?:aurten|irten|arten|baten|besten|zenbaten)\b)\w+(?:tzen|ten)"
+RE_HABITUAL = rf"(?:\b{HABITUAL} {AUX}|\bez {AUX} (?:[\w\p{{L}}]+ ){{0,3}}{HABITUAL})\b"
+# Los verbos, por su participio: los que hacen el futuro con -go y los que lo hacen con -ko.
+# Una palabra cualquiera acabada en -n, -i o -ko no vale: «bi plan ditut», «Bilboko naiz».
+VERBO_GO = (r"(?:\w*egin|joan|egon|izan|jan|edan|eraman|esan|eman|entzun|erantzun|jakin|irten|itxaron|itxoin|jardun|iraun"
+            r"|etzan|eragin|irakin|ekin|jasan|iragan|erein|eroan|emon)")
+NO_VERBO = (r"(?:gustu|minutu|institutu|estatu|datu|testu|altu|gertu|koinatu|kontratu|kontzertu|errespetu|kostu|\w*p[ou][rs]tu"
+            r"|\w*merkatu|\w*[nk]tu|\w*mundu|\w*mendu|\w*ordu|\w*modu|partidu|segundu|gradu|sentidu|eredu|berandu"
+            r"|nagusi|itsusi|berezi|iritzi|auzi|santurtzi|zinegotzi|\w*ontzi|lehen\w*bizi|etzi|\w*zortzi|bederatzi|hemeretzi)")
+VERBO_KO = (rf"(?:(?!{NO_VERBO}(?:ko)?\b)\w{{2,}}(?:tu|du|si|zi)"
+            r"|etorri|\w*ekarri|erakarri|jarri|irakurri|ezarri|igorri|igarri|eseri|erori|ibili|itzuli|bidali|erabili"
+            r"|jaiki|ireki|eduki|ebaki|erabaki|eraiki|ipini|eskaini|itxi|busti|atera|bota|pasa|laga|jaso|jo|igo|igaro|jaio|ito"
+            r"|bete|erre|gorde|hil|itzali|eseki|segi|isuri|irauli|imini|jaurti|jagi|iraungi|eho)")
+FUTURO = rf"(?:(?:{VERBO_GO}|ezin)go|(?:{VERBO_KO}|behar|ahal|maite)ko)"
+# Los auxiliares que lleva un futuro además de los de siempre: «gustatuko zait», «deituko dizut», «ikusiko zaitut».
+# Sin «nuke» ni «nintzateke»: «joango nintzateke» es «iría», no «iré».
+AUX_FUT = (rf"(?:{AUX}|zait|zaigu|zaizkit|zaizkigu|zaizu|zaie|dizut|dizugu|dizkizut|dizkizugu|dizuet|dizuegu|dizkizuet|diot|diogu"
+           r"|zaitut|zaitugu|zaituztet|zaituztegu)")
+# «Nahiko» es «querrás» (Zer nahiko duzu?) o «bastante» (diru nahiko dut): lo dice lo que lleva delante.
+RE_NAHIKO = (r"(?:\b(?:zer|zein|nor|zenbat) (?:[\w\p{L}]+ ){0,2}"
+             r"|\b(?:bat|hori|\w+(?:ak|rik)|(?!(?:denbora|baina|eta|hala|horrela|honela) )\w{3,}a) "
+             rf"|\b(?:{VERBO_GO}|{VERBO_KO}) )nahiko (?:al )?{AUX}\b")
+RE_FUTURO = (rf"(?:\b{FUTURO} (?:al )?{AUX_FUT}\b"
+             rf"|\bez {AUX_FUT} (?:[\w\p{{L}}]+ ){{0,3}}{FUTURO}\b|{RE_NAHIKO})")
+# Lo hecho hoy: con dut/ditut y con naiz/gara. Con naiz, los verbos uno a uno: «bizi naiz» no es algo hecho.
+# Y con dut, no los que piden naiz: «etorri du» y «gustatu dut» son errores que corrige el curso.
+SOLO_NAIZ = r"(?:joan|etorri|egon|irten|ibili|iritsi|jaiki|jagi|erori|eseri|jaio|gertatu|gustatu)"
+RE_PERFECTO = (rf"(?:\b(?!{SOLO_NAIZ} )(?:{VERBO_GO}|{VERBO_KO}) (?:dut|dugu|ditut|ditugu|du|ditu|dute|dituzte|dizut|dizugu|diot|diogu|dit|didate)"
+               r"|\b(?:joan|etorri|egon|izan|ibili|iritsi|itzuli|jaiki|jaitsi|igo|atera|irten|hasi|eseri|erori"
+               rf"|(?!(?:{NO_VERBO}|gustatu) )\w+(?:tu|du)) (?:naiz|gara|da|dira)"
                r"|\bgustatu (?:zait|zaigu|zaizkit|zaizkigu))\b")
 # En JavaScript `\w` no incluye la ñ: sin `\p{L}`, «Iruñean» no contaba como lugar.
 RE_INESIVO = r"[\w\p{L}]{3,}(?:ean|ian|oan|uan|etan)\b"
-# «Bilbon bizi naiz», «Gasteizen»: lugares que no acaban como los de arriba (y «-kin bizi» no lo es).
-RE_BIZILEKUA = r"[\w\p{L}]{2,}(?:[^i\s]|[^k\s]i)n bizi\b"
+# «Bilbon bizi naiz», «Gasteizen»: lugares que no acaban como los de arriba. Con quién («-ekin») y
+# cuándo («orain») no son un lugar. Sin mirar hacia atrás: los iPhone con iOS 15 no saben.
+LEKU_N = (r"(?:^|[^\w\p{L}])(?!(?:orain|lehen|ondoren|egun|berdin|hain|zein|arren) )"
+          r"[\w\p{L}]{2,}(?:[^i\s]|[^k\s]i|[^e\s]ki)n")
+RE_BIZILEKUA = rf"{LEKU_N} bizi\b"
 # El -n de lugar, en un solo patrón: «Iruñean bizi» no puede contar por dos casos.
 RE_LEKUA = rf"(?:{RE_INESIVO}|{RE_BIZILEKUA}|\b(?:bilbo|gasteize)n\b)"
 
@@ -621,7 +648,7 @@ SEED_WRITINGS = [
                  "egiten du, eguzkia egunero. Igandean etxera itzuliko naiz. Muxu bat!</p>",
         "checks": [
             {"label": "Dónde estás: …-n nago / gaude (Donostian nago)",
-             "rule": {"kind": "any", "re": [r"[\w\p{L}]{3,}n (?:nago|gaude)\b"]}},
+             "rule": {"kind": "any", "re": [rf"{LEKU_N} (?:nago|gaude)\b"]}},
             {"label": "Lo de cada día en habitual (-tzen/-ten)",
              "rule": {"kind": "any", "re": [RE_HABITUAL]}},
             {"label": "Algo de HOY en perfecto (ikusi dut, jan dugu…)",

@@ -64,7 +64,13 @@ if (typeof window !== 'undefined') {
         completedCount(merged) > completedCount(local);
       // Si la copia ya lo tenía todo, no es un guardado nuevo y se queda con la fecha de la
       // copia: con otra, dos dispositivos abiertos a la vez se la estarían mandando sin parar.
-      setProgress(merged, sameProgress(merged, remote) ? remote.lastUpdated : undefined);
+      // Pero nunca una anterior a la de aquí: la app ya puede tener lo de aquí con esa fecha,
+      // descartaría el total por antiguo y subiría a la nube la copia con menos lecciones.
+      const newer = Object.keys(local.lessons).length > 0 && local.lastUpdated > remote.lastUpdated;
+      const at = !sameProgress(merged, remote) ? undefined
+        : !newer ? remote.lastUpdated
+        : sameProgress(merged, local) ? local.lastUpdated : undefined;
+      setProgress(merged, at);
       // Sin esperar al debounce: si la app se cierra ahora, el progreso recuperado
       // ya está en disco.
       // `saved: false` avisa a las apps de que NO den por hecha la recuperación (un código
