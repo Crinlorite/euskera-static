@@ -33,6 +33,22 @@ export function normalizaCorreo(v) {
   return c.length <= 120 && /^[^\s@<>"',;]+@[^\s@<>"',;.]+(\.[^\s@<>"',;.]+)+$/.test(c) ? c : null;
 }
 
+// Proveedores donde «ane+algo@…» llega al buzón de «ane@…». En los demás puede ser otra persona.
+const CON_MAS = /^(gmail\.com|(outlook|hotmail|live)\.[a-z.]+|(icloud|me|mac)\.com|(proton|protonmail|pm)\.(me|com)|fastmail\.com)$/;
+
+/**
+ * El buzón al que llega un correo, para no mandarle dos confirmaciones el mismo día
+ * aunque lo escriban de otra forma («ane+algo@…», puntos en Gmail). Solo sirve para
+ * comparar: el correo que se envía y el que entra en la lista es el que se escribió.
+ */
+export function buzon(correo) {
+  const corte = correo.lastIndexOf('@');
+  const dominio = correo.slice(corte + 1).replace(/^googlemail\.com$/, 'gmail.com');
+  let nombre = correo.slice(0, corte);
+  if (CON_MAS.test(dominio)) nombre = nombre.replace(/(.)\+.*$/, '$1');
+  return `${dominio === 'gmail.com' ? nombre.replace(/\./g, '') : nombre}@${dominio}`;
+}
+
 export function validaAlta(body) {
   if (!body || typeof body !== 'object' || Array.isArray(body)) return { ok: false, code: 'bad_json' };
   const correo = normalizaCorreo(body.correo);
@@ -76,14 +92,14 @@ const CORREOS = {
     saludo: 'Kaixo:',
     cuerpo: 'Alguien ha pedido recibir en este correo las novedades de Kaixo, el curso gratuito de euskera. Si has sido tú, confírmalo aquí:',
     boton: 'Confirmar',
-    pie: 'El enlace vale dos días. Si no has sido tú, no hagas nada: no entrarás en la lista.',
+    pie: 'El enlace vale dos días. Si no has sido tú, no hagas nada: no entrarás en la lista. Si te vuelve a llegar sin pedirlo, responde a este correo.',
   },
   en: {
     asunto: 'Confirm that you want Kaixo news',
     saludo: 'Kaixo,',
     cuerpo: 'Someone asked to receive news from Kaixo, the free Basque course, at this address. If it was you, confirm it here:',
     boton: 'Confirm',
-    pie: "The link is valid for two days. If it wasn't you, do nothing: you won't be added to the list.",
+    pie: "The link is valid for two days. If it wasn't you, do nothing: you won't be added to the list. If you get it again without asking, reply to this email.",
   },
 };
 
@@ -122,13 +138,36 @@ const pide = (api, claveApi, metodo, ruta, cuerpo, extra = {}) => api(`${RESEND}
 /**
  * Envía la confirmación. La clave de idempotencia (correo + día, cifrados con el
  * secreto) hace que pedirla muchas veces no llene el buzón de nadie: Resend
- * manda una y contesta igual a las demás, o con un 409 si cambió el idioma.
+ * manda una y contesta igual a las demás, o con un 409 si cambió el idioma o la
+ * forma de escribir el correo.
  */
 export async function enviaConfirmacion({ claveApi, secreto, api = fetch }, alta, ahora = Date.now()) {
   const token = await creaToken(secreto, alta, ahora);
-  const sello = b64(await firma(secreto, `envio|${alta.correo}|${diaUTC(ahora)}`));
+  const sello = b64(await firma(secreto, `envio|${buzon(alta.correo)}|${diaUTC(ahora)}`));
   const r = await pide(api, claveApi, 'POST', '/emails', correoConfirmacion(alta, token), { 'Idempotency-Key': `boletin/${sello}` });
   return r.ok || r.status === 409;
+}
+
+const ficha = async (secreto, token) => `${SITIO}/_boletin/hecho/${b64(await firma(secreto, `hecho|${token}`))}`;
+
+/**
+ * ¿Se acaba de confirmar este mismo enlace? Repetirlo sin parar no debe gastar las
+ * llamadas a Resend. La marca dura un minuto en la caché de Cloudflare y no lleva el
+ * correo; si la caché falla, se confirma otra vez y ya está.
+ */
+export async function recienHecho(cache, secreto, token) {
+  try {
+    return !!(await cache.match(await ficha(secreto, token)));
+  } catch {
+    return false;
+  }
+}
+
+/** Se llama solo cuando el alta ha salido bien. */
+export async function marcaHecho(cache, secreto, token) {
+  try {
+    await cache.put(await ficha(secreto, token), new Response('1', { headers: { 'Cache-Control': 'max-age=60' } }));
+  } catch { /* sin caché no hay freno, pero el alta ya está hecha */ }
 }
 
 /**

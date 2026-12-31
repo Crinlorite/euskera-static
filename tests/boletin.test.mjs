@@ -59,6 +59,55 @@ test('la confirmación: un envío por correo y día, sin el correo a la vista en
   assert.equal(await B.enviaConfirmacion({ ...cfg, api: async () => new Response('{}', { status: 500 }) }, alta, HOY), false);
 });
 
+test('el mismo buzón escrito de otra forma no recibe dos confirmaciones el mismo día', async () => {
+  for (const [a, b] of [['a.n.e+x@gmail.com', 'ane@gmail.com'], ['ane@googlemail.com', 'ane@gmail.com'], ['ane+1@outlook.es', 'ane@outlook.es'], ['ane+1@example.com', 'ane+1@example.com'], ['a.ne@example.com', 'a.ne@example.com'], ['+x@gmail.com', '+x@gmail.com']]) assert.equal(B.buzon(a), b);
+  const ll = [];
+  const cfg = { claveApi: 'k', secreto: SECRETO, api: async (_, o) => { ll.push(o); return new Response('{}'); } };
+  for (const correo of ['ane@gmail.com', 'a.ne+kaixo@gmail.com', 'otra@gmail.com']) await B.enviaConfirmacion(cfg, { ...alta, correo }, HOY);
+  const claves = ll.map((o) => o.headers['Idempotency-Key']);
+  assert.equal(claves[0], claves[1]);
+  assert.notEqual(claves[0], claves[2]);
+  assert.deepEqual(JSON.parse(ll[1].body).to, ['a.ne+kaixo@gmail.com'], 'se escribe al correo tal como lo dieron');
+});
+
+test('repetir la confirmación al momento no llama otra vez a Resend; después, el enlace sigue valiendo', async () => {
+  const { onRequestPost } = await import('../functions/api/boletin/confirmar.ts');
+  const m = new Map(); let llamadas = 0; let estado = 500;
+  const antes = { fetch: globalThis.fetch, caches: globalThis.caches };
+  globalThis.fetch = async () => { llamadas++; return new Response('{}', { status: estado }); };
+  Object.defineProperty(globalThis, 'caches', { configurable: true, writable: true, value: { default: { match: async (k) => m.get(k)?.clone(), put: async (k, r) => { m.set(k, r); } } } });
+  try {
+    const env = { RESEND_API_KEY: 'k', BOLETIN_SECRET: SECRETO, BOLETIN_SEGMENTO_ES: 'a', BOLETIN_SEGMENTO_EN: 'b' };
+    const token = await B.creaToken(SECRETO, alta);
+    const pulsa = async () => (await onRequestPost({ env, request: new Request('https://x.test/', { method: 'POST', body: JSON.stringify({ token }) }) })).status;
+    assert.equal(await pulsa(), 502, 'si la lista falla, el enlace no se gasta');
+    estado = 200; llamadas = 0;
+    assert.equal(await pulsa(), 201);
+    const una = llamadas;
+    assert.equal(await pulsa(), 201);
+    assert.equal(llamadas, una);
+    for (const [k, r] of m) { assert.ok(!k.includes('ane') && !k.includes(token)); assert.equal(r.headers.get('cache-control'), 'max-age=60'); }
+    m.clear();
+    assert.equal(await pulsa(), 201);
+    assert.equal(llamadas, 2 * una);
+    delete globalThis.caches.default;
+    assert.equal(await pulsa(), 201, 'sin caché también se confirma');
+  } finally {
+    globalThis.fetch = antes.fetch;
+    Object.defineProperty(globalThis, 'caches', { configurable: true, writable: true, value: antes.caches });
+  }
+});
+
+test('contacto e interés no atienden si falta el antirrobots', async () => {
+  for (const [f, env, cuerpo] of [
+    ['feedback', { FEEDBACK_SECRET: 'x', VIGIL_BOT_URL: 'https://x.test' }, {}],
+    ['interes', { JOLAS_DB: { prepare() { throw new Error('no debe contar'); } } }, { locale: 'es', origen: 'web' }],
+  ]) {
+    const { onRequestPost } = await import(`../functions/api/${f}.ts`);
+    assert.equal((await onRequestPost({ env, request: new Request('https://x.test/', { method: 'POST', body: JSON.stringify(cuerpo) }) })).status, 503, f);
+  }
+});
+
 test('el cupo diario corta en el tope y vuelve a empezar al día siguiente', async () => {
   const sql = new DatabaseSync(':memory:');
   sql.exec(lee('../schema-boletin.sql'));

@@ -6,7 +6,7 @@
 //
 // Env en CF Pages: RESEND_API_KEY y BOLETIN_SECRET (ver index.ts), y
 //   BOLETIN_SEGMENTO_ES, BOLETIN_SEGMENTO_EN   identificadores de las dos listas
-import { leeToken, altaContacto } from '../_lib/boletin.mjs';
+import { leeToken, altaContacto, recienHecho, marcaHecho } from '../_lib/boletin.mjs';
 
 interface Env {
   RESEND_API_KEY?: string;
@@ -31,5 +31,10 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   }
   const alta = await leeToken(secreto, token);
   if (!alta) return fallo('caducado', 410);
-  return (await altaContacto({ claveApi, segmentos: { es, en } }, alta)) ? responde({ ok: true }, 201) : fallo('lista', 502);
+
+  const cache = (globalThis as unknown as { caches?: { default?: Cache } }).caches?.default;
+  if (await recienHecho(cache, secreto, token)) return responde({ ok: true }, 201);
+  if (!(await altaContacto({ claveApi, segmentos: { es, en } }, alta))) return fallo('lista', 502);
+  await marcaHecho(cache, secreto, token);
+  return responde({ ok: true }, 201);
 };

@@ -1,14 +1,14 @@
 // CF Pages Function — POST /api/feedback
 //
 // Replica el patrón de Avalon Tracker / Royal Forge: recibe el form de
-// feedback, verifica Turnstile (opcional) y reenvía a Vigil Bot con
+// feedback, verifica Turnstile y reenvía a Vigil Bot con
 // project="euskera-static". El bot genera el ID público (EU-XXXX) y, si
 // está configurado, abre un thread en el Discord del proyecto.
 //
 // Env vars requeridas en Cloudflare Pages settings:
 //   FEEDBACK_SECRET   bearer compartido con Vigil Bot (X-API-Key)
 //   VIGIL_BOT_URL     base URL del bot (ej: https://vigil.crintech.pro)
-//   TURNSTILE_SECRET  opcional — secret server-side de Cloudflare Turnstile
+//   TURNSTILE_SECRET  secret server-side de Cloudflare Turnstile (sin él no se atiende)
 
 interface Env {
   FEEDBACK_SECRET?: string;
@@ -22,7 +22,6 @@ type FeedbackType = (typeof TYPES)[number];
 const MAX_TITLE = 200;
 const MAX_DESC = 4000;
 const MAX_EMAIL = 120;
-const MAX_DISCORD = 40;
 const MAX_CONTEXT_BYTES = 2000;
 
 interface IncomingBody {
@@ -30,7 +29,6 @@ interface IncomingBody {
   title?: string;
   description?: string;
   email?: string | null;
-  discordUser?: string | null;
   turnstileToken?: string;
   context?: Record<string, unknown>;
 }
@@ -44,9 +42,8 @@ function err(code: string, status: number, message: string): Response {
 
 async function verifyTurnstile(
   token: string | undefined,
-  secret: string | undefined,
+  secret: string,
 ): Promise<{ success: boolean }> {
-  if (!secret) return { success: true };
   if (!token) return { success: false };
   const form = new FormData();
   form.set('secret', secret);
@@ -66,7 +63,7 @@ async function verifyTurnstile(
 
 export const onRequestPost: PagesFunction<Env> = async (ctx) => {
   const env = ctx.env;
-  if (!env.FEEDBACK_SECRET || !env.VIGIL_BOT_URL) {
+  if (!env.FEEDBACK_SECRET || !env.VIGIL_BOT_URL || !env.TURNSTILE_SECRET) {
     return err('NOT_CONFIGURED', 503, 'Feedback no configurado todavía');
   }
 
@@ -99,11 +96,6 @@ export const onRequestPost: PagesFunction<Env> = async (ctx) => {
       return err('VALIDATION_ERROR', 400, 'Email inválido');
     }
   }
-  if (raw.discordUser && raw.discordUser !== '') {
-    if (typeof raw.discordUser !== 'string' || raw.discordUser.length > MAX_DISCORD) {
-      return err('VALIDATION_ERROR', 400, 'Usuario Discord demasiado largo');
-    }
-  }
 
   let safeContext: Record<string, unknown> | undefined;
   if (raw.context && typeof raw.context === 'object') {
@@ -126,7 +118,6 @@ export const onRequestPost: PagesFunction<Env> = async (ctx) => {
     description: d,
   };
   if (raw.email) forward.email = raw.email.trim();
-  if (raw.discordUser) forward.discordUser = raw.discordUser.trim();
   if (safeContext) forward.context = safeContext;
 
   let botRes: Response;

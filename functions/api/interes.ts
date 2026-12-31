@@ -2,8 +2,8 @@
 //
 // Botón «Me interesa» de Kaixo Jolas: suma uno a un contador por día, idioma y
 // origen. No guarda nada más (ver _lib/interes.mjs). Mismo patrón que
-// feedback.ts: Turnstile se verifica SOLO si TURNSTILE_SECRET está configurado,
-// para que la vista previa local y los tests no lo necesiten.
+// feedback.ts: sin TURNSTILE_SECRET no se atiende; en local, el secreto de pruebas
+// de Cloudflare.
 //
 // Bindings/env en CF Pages:
 //   JOLAS_DB o WAITLIST_DB   D1 con la tabla `interes` (schema-interes.sql).
@@ -36,17 +36,16 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const db = env.JOLAS_DB ?? env.WAITLIST_DB;
   if (!db) return json({ error: { code: 'sin_contador' } }, 503);
 
-  if (env.TURNSTILE_SECRET) {
-    const token = String((body as { turnstileToken?: unknown }).turnstileToken ?? '');
-    if (!token) return json({ error: { code: 'turnstile' } }, 403);
-    const form = new FormData();
-    form.set('secret', env.TURNSTILE_SECRET);
-    form.set('response', token);
-    // Sin `remoteip`: la IP de quien pulsa no se reenvía ni se guarda.
-    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: form });
-    const j = (await r.json()) as { success?: boolean };
-    if (!j.success) return json({ error: { code: 'turnstile' } }, 403);
-  }
+  if (!env.TURNSTILE_SECRET) return json({ error: { code: 'sin_configurar' } }, 503);
+  const token = String((body as { turnstileToken?: unknown }).turnstileToken ?? '');
+  if (!token) return json({ error: { code: 'turnstile' } }, 403);
+  const form = new FormData();
+  form.set('secret', env.TURNSTILE_SECRET);
+  form.set('response', token);
+  // Sin `remoteip`: la IP de quien pulsa no se reenvía ni se guarda.
+  const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: form });
+  const j = (await r.json()) as { success?: boolean };
+  if (!j.success) return json({ error: { code: 'turnstile' } }, 403);
 
   await sumaInteres(db, v);
   return json({ ok: true }, 201);
