@@ -117,7 +117,7 @@ exercises:
 
 | Русский | Баскский |
 |---|---|
-| Не бери это | *Ez ezazu hartu hau* |
+| Не бери это | *Ez ezazu har hau* |
 | Не забывай | *Ez ezazu ahatz* |
 | Не открывай | *Ez ezazu ireki* |
 

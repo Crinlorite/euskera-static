@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = emprovar(-se). Damb ahalera: probatu **ditzaket** o, damb era arraïtz, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
+  explanation: "*Probatu* = emprovar(-se). Damb ahalera: proba **ditzaket** o, damb era arraïtz, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Me va petit; lo vòi escambiar = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Me'l pòdi emprovar?
   - eu: Ondo geratzen zait
     es: Me va ben
@@ -93,7 +93,7 @@ Crompar ne sabies ja der A1. Aguesta leçon ei eth **nivèu 2 de botiga**: empro
 
 | Aranés | Basc |
 |---|---|
-| Me'l pòdi emprovar? | *Probatu dezaket?* |
+| Me'l pòdi emprovar? | *Proba dezaket?* |
 | Er emprovador | *probagela* |
 | Era talha | *neurria* |
 | Quina talha hès servir? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Crompar ne sabies ja der A1. Aguesta leçon ei eth **nivèu 2 de botiga**: empro
 | N'auetz en un aute color? | *Beste kolore batean baduzue?* |
 | E en ua talha mès? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Fixa-te en NOR-NORI-NORK encadenat: *itzuliko didazue* (me'l tornaratz), *itzuli
 
 ## Eth resumit de pòcha
 
-1. **Emprovar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* entàs talhes.
+1. **Emprovar**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* entàs talhes.
 2. **Escambiar**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Tornar**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

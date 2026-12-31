@@ -113,7 +113,7 @@ Pa entrugar **¿ónde ta…?** usamos:
 - **Non zaude?** — ¿Ónde tas (tu)?
 - **Non nago?** — ¿Ónde toi?
 
-El verbu ye **egon** ("tar"), que yá visti nos saludos. Alcuérdate de les formes:
+El verbu ye **egon** ("tar"), que yá visti na unidá 3. Alcuérdate de les formes:
 
 | Persona | Forma |
 |---|---|

@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" significa…'
   options:
-  - Eu te dei um livro
+  - Eu te dei os livros
   - Eu lhe dei um livro
   - Eu te dei o livro
   - Ele te deu um livro
@@ -91,7 +91,7 @@ O **NOR-NORI-NORK** é o verbo de **três argumentos**: alguém (NORK) faz algo 
 
 > **partizipioa + d-i-NORI-NORK**
 
-O auxiliar tem três marcas internas:
+O auxiliar tem quatro marcas internas:
 
 - **d-** no início (presente).
 - **-i-** central (é a "raiz" do NOR-NORI-NORK).

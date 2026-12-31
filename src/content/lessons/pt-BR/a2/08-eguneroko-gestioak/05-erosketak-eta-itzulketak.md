@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Posso experimentar estas calças? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = experimentar. Com a *ahalera*: probatu **ditzaket** ou, com a raiz, **proba ditzaket** (plural: a peça \"praka\" vai no plural)."
+  explanation: "*Probatu* = experimentar. Com a *ahalera*: proba **ditzaket** ou, com a raiz, **proba ditzaket** (plural: a peça \"praka\" vai no plural)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Fica pequeno em mim; quero trocar = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Posso experimentar?
   - eu: Ondo geratzen zait
     es: Fica bem em mim
@@ -93,7 +93,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 
 | Português | Basco |
 |---|---|
-| Posso experimentar? | *Probatu dezaket?* |
+| Posso experimentar? | *Proba dezaket?* |
 | O provador | *probagela* |
 | O tamanho | *neurria* |
 | Que tamanho você usa? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 | Vocês têm em outra cor? | *Beste kolore batean baduzue?* |
 | E em um tamanho maior? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Repare no NOR-NORI-NORK encadeado: *itzuliko didazue* (vocês me devolverão), *
 
 ## O resumo de bolso
 
-1. **Experimentar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* para os tamanhos.
+1. **Experimentar**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* para os tamanhos.
 2. **Trocar**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Devolver**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

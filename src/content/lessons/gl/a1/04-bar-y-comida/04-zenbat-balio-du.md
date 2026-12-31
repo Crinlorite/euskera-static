@@ -115,7 +115,7 @@ Para preguntar prezos en éuscaro e entender o que che din ao cobrar, necesitas 
 | *Zenbat balio du?* | Canto custa? |
 | *Zenbat da?* | Canto é? |
 | *Zenbat dira denera?* | Canto é en total? |
-| *Pagatu daiteke?* | Pódese pagar? |
+| *Paga daiteke?* | Pódese pagar? |
 
 > **Zenbat** é "canto / cantos" — xa o viches con *Zenbat urte dituzu?* ("Cantos anos tes?"). **Balio du** = "vale / custa".
 

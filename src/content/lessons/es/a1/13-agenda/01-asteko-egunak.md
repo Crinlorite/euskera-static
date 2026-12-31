@@ -72,7 +72,7 @@ Antes de hablar de planes y agenda, repasamos los días de la semana y aprendemo
 | *larunbata* | sábado | larun + bata |
 | *igandea* | domingo | día festivo histórico |
 
-> **Pista de memoria:** la palabra **aste** (semana) aparece al principio de los días laborales. *Astelehen-, astearte-, asteazken-* casi cuentan en voz alta el principio, mitad y final de la semana.
+> **Pista de memoria:** la palabra **aste** (semana) aparece al principio de los tres primeros días. *Astelehen-, astearte-, asteazken-* casi cuentan en voz alta el principio, mitad y final de la semana.
 
 ## Decir "el lunes" — sufijo `-(e)an`
 

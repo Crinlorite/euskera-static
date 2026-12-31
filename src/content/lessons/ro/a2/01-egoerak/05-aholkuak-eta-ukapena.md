@@ -117,7 +117,7 @@ Cea mai simplă formă și cea pe care o vei folosi cel mai des:
 
 | Română | Bască |
 |---|---|
-| Nu lua asta | *Ez ezazu hartu hau* |
+| Nu lua asta | *Ez ezazu har hau* |
 | Nu uita | *Ez ezazu ahatz* |
 | Nu deschide | *Ez ezazu ireki* |
 

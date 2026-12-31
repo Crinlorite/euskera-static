@@ -117,7 +117,7 @@ exercises:
 
 | 日本語 | バスク語 |
 |---|---|
-| これを取らないでください | *Ez ezazu hartu hau* |
+| これを取らないでください | *Ez ezazu har hau* |
 | 忘れないでください | *Ez ezazu ahatz* |
 | 開けないでください | *Ez ezazu ireki* |
 

@@ -108,7 +108,7 @@ Antes de falar sobre planos e agenda, vamos revisar os dias da semana e aprender
 | *larunbata* | sábado | larun + bata |
 | *igandea* | domingo | feriado histórico |
 
-> **Dica de memorização:** a palavra **aste** (semana) aparece no início dos dias úteis. *Astelehen-, astearte-, asteazken-* quase contam em voz alta o começo, o meio e o fim da semana.
+> **Dica de memorização:** a palavra **aste** (semana) aparece no início dos três primeiros dias. *Astelehen-, astearte-, asteazken-* quase contam em voz alta o começo, o meio e o fim da semana.
 
 ## Dizer "na segunda-feira" — sufixo `-(e)an`
 

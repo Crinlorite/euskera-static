@@ -88,7 +88,7 @@ Ospătarul va începe cu una dintre acestea:
 
 ## A structura comanda
 
-Pentru a-ți organiza comanda, există trei expresii foarte utile:
+Pentru a-ți organiza comanda, există patru expresii foarte utile:
 
 | Bască | Română |
 |---|---|

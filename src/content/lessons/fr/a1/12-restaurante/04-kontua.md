@@ -35,7 +35,7 @@ exercises:
   type: fill-in-blank
   prompt: "« Je peux payer par carte ? » = Txartelaz ___ dezaket?"
   answers: ["ordain", "ordaindu", paga, pagatu]
-  explanation: "*Ordaindu* — payer. *Ordain dezaket?* — « je peux payer ? ». *ordaindu dezaket* convient aussi."
+  explanation: "*Ordaindu* — payer. *Ordain dezaket?* — « je peux payer ? »."
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "« Je n'ai pas de monnaie » = Ez ___ kanbiorik."

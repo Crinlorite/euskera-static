@@ -187,4 +187,4 @@ Les trois coexistent. Au niveau A2, il est conseillé de produire les deux premi
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Note pédagogique :** au niveau A2, le plus utile est de bien maîtriser *ezin dut* / *ezin naiz etorri* pour « je ne peux pas » et *ahal duzu?* pour poser une question. Tu intégreras les formes de l'*ahalera* (*dezaket, naiteke*) avec la lecture. L'unité B1 les approfondit.
+> **Note pédagogique :** au niveau A2, le plus utile est de bien maîtriser *ezin dut* / *ezin naiz etorri* pour « je ne peux pas » et *ahal duzu?* pour poser une question. Tu intégreras les formes de l'*ahalera* (*dezaket, naiteke*) avec la lecture. Le niveau B1 les approfondit.

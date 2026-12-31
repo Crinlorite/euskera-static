@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "이 바지 입어봐도 될까요? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = 입어보다. 가능법(ahalera)과 함께 쓰여: probatu **ditzaket**, 어간으로는 **proba ditzaket** (복수형: \"praka\"는 복수형으로 사용됩니다)."
+  explanation: "*Probatu* = 입어보다. 가능법(ahalera)과 함께 쓰여: proba **ditzaket**, 어간으로는 **proba ditzaket** (복수형: \"praka\"는 복수형으로 사용됩니다)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: 저한테 작아요. 교환하고 싶어요 = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: 입어봐도 될까요?
   - eu: Ondo geratzen zait
     es: 잘 맞아요
@@ -93,7 +93,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 
 | 한국어 | 바스크어 |
 |---|---|
-| 입어봐도 될까요? | *Probatu dezaket?* |
+| 입어봐도 될까요? | *Proba dezaket?* |
 | 탈의실 | *probagela* |
 | 사이즈 | *neurria* |
 | 사이즈가 어떻게 되세요? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 | 다른 색상도 있나요? | *Beste kolore batean baduzue?* |
 | 한 사이즈 더 큰 건요? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ A1 레벨에서 쇼핑하는 법은 이미 배웠습니다. 이번 과는 **상�
 
 ## 포켓 요약
 
-1. **입어보기**: *Probatu dezaket? → Ondo/gaizki geratzen zait →* 사이즈에는 *-egi* 사용.
+1. **입어보기**: *Proba dezaket? → Ondo/gaizki geratzen zait →* 사이즈에는 *-egi* 사용.
 2. **교환하기**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **환불하기**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

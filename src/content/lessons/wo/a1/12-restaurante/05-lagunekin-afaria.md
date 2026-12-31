@@ -192,4 +192,4 @@ Laaj, ak lépp léegi:
 5. Fey:         Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Kàddu ci aada:** kàddu gi *On egin!* dees na ko jëfandikoo itam bu nga jaare ci wetu nit ñuy lekk ci barab bu ubbeeku (teraas, bitiku meeñ, barab bu ne). Jëf bu yaru la bu bare, te baax na nga ko dégg te delloo ko: tontu bu yomb mooy *Eskerrik asko!*.
+> **Kàddu ci aada:** kàddu gi *On egin!* dees na ko jëfandikoo itam bu nga jaare ci wetu nit ñuy lekk ci barab bu ubbeeku (teraas, park, barab bu ne). Jëf bu yaru la bu bare, te baax na nga ko dégg te delloo ko: tontu bu yomb mooy *Eskerrik asko!*.

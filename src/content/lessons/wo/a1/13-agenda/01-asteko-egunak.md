@@ -108,7 +108,7 @@ Balaa nga wax ci plaan ak ajeenda, seetati bés yi ci ayubés, te jàng boole le
 | *larunbata* | gaawu | larun + bata |
 | *igandea* | dibéer | bésu màggal bu cosaan |
 
-> **Ndimbal bu xel:** baat bi **aste** (ayubés) feeñ na ci ndoortel bés yu liggéey. *Astelehen-, astearte-, asteazken-* xaw nañu waññ ci baat ndoorte, digg ak jeexitalu ayubés.
+> **Ndimbal bu xel:** baat bi **aste** (ayubés) feeñ na ci ndoortel ñetti bés yu njëkk yi. *Astelehen-, astearte-, asteazken-* xaw nañu waññ ci baat ndoorte, digg ak jeexitalu ayubés.
 
 ## Wax "altine" — sufiks (suffixe) `-(e)an`
 

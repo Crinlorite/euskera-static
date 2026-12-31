@@ -81,7 +81,7 @@ En textos más formales o cuando quieres enfatizar la prohibición, aparece la f
 
 | Castellano | Euskera |
 |---|---|
-| No tomes esto | *Ez ezazu hartu hau* |
+| No tomes esto | *Ez ezazu har hau* |
 | No olvides | *Ez ezazu ahatz* |
 | No abras | *Ez ezazu ireki* |
 

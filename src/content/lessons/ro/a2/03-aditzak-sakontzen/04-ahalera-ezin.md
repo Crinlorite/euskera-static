@@ -187,4 +187,4 @@ Cele trei coexistă. La A2, produci primele două și le recunoști pe toate.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Notă pedagogică:** la A2 cel mai util este să stăpânești bine *ezin dut* / *ezin naiz etorri* pentru "nu pot" și *ahal duzu?* pentru a întreba. Formele de ahalera (*dezaket, naiteke*) le vei integra prin lectură. Unitatea B1 le aprofundează.
+> **Notă pedagogică:** la A2 cel mai util este să stăpânești bine *ezin dut* / *ezin naiz etorri* pentru "nu pot" și *ahal duzu?* pentru a întreba. Formele de ahalera (*dezaket, naiteke*) le vei integra prin lectură. Nivelul B1 le aprofundează.

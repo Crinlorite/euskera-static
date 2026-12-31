@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Мога ли да пробвам този панталон? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = пробвам. С ahalera: probatu **ditzaket** или, с корена, **proba ditzaket** (множествено число: \"praka\" е в множествено число, както българското „панталони“)."
+  explanation: "*Probatu* = пробвам. С ahalera: proba **ditzaket** или, с корена, **proba ditzaket** (множествено число: \"praka\" е в множествено число, както българското „панталони“)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Малко ми е; искам да го сменя = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Може ли да го пробвам?
   - eu: Ondo geratzen zait
     es: Стои ми добре
@@ -93,7 +93,7 @@ exercises:
 
 | Български | Баски |
 |---|---|
-| Може ли да го пробвам? | *Probatu dezaket?* |
+| Може ли да го пробвам? | *Proba dezaket?* |
 | Пробната | *probagela* |
 | Размерът | *neurria* |
 | Какъв размер носите? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ exercises:
 | Имате ли го в друг цвят? | *Beste kolore batean baduzue?* |
 | А с един номер по-голямо? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ exercises:
 
 ## Джобното резюме
 
-1. **Пробвай**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* за размерите.
+1. **Пробвай**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* за размерите.
 2. **Смени**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Върни**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

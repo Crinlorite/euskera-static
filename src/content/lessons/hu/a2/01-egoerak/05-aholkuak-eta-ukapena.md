@@ -117,7 +117,7 @@ Hivatalosabb szövegekben, vagy ha nyomatékosítani akarod a tiltást, az *ezaz
 
 | Magyar | Baszk |
 |---|---|
-| Ne vedd ezt | *Ez ezazu hartu hau* |
+| Ne vedd ezt | *Ez ezazu har hau* |
 | Ne felejtsd el | *Ez ezazu ahatz* |
 | Ne nyisd ki | *Ez ezazu ireki* |
 

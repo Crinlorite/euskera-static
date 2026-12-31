@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: A "Liburua eman dizut" jelentése…
   options:
-  - Adtam neked egy könyvet
+  - Odaadtam neked a könyveket
   - Adtam neki egy könyvet
   - Odaadtam neked a könyvet
   - Odaadta neked a könyvet
@@ -91,7 +91,7 @@ Ez a baszk legösszetettebb igéje, de az A2 szinten elég, ha a **leggyakoribb 
 
 > **partizipioa + d-i-NORI-NORK**
 
-A segédigének három belső jele van:
+A segédigének négy belső jele van:
 
 - **d-** az elején (jelen idő).
 - **-i-** középen (ez a NOR-NORI-NORK "tője").

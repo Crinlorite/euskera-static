@@ -79,7 +79,7 @@ exercises:
     es: Iría
   - eu: Aberatsa banintz
     es: Se eu fose rico
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Se tivésemos
 ---
 
@@ -88,7 +88,7 @@ O **condicional** (*baldintza*) en éuscaro ten varias formas. En A2 quedamos co
 1. **Condición real (futuro probable):** *se chove mañá, non irei*.
 2. **Condición irreal (hipótese):** *se tivese diñeiro, compraría unha casa*.
 
-Esta lección é unha **introdución**: abonda con que recoñezas as formas e produzas frases sinxelas. A unidade B1 afonda niso.
+Esta lección é unha **introdución**: abonda con que recoñezas as formas e produzas frases sinxelas. O nivel B1 afonda niso.
 
 ## Tipo 1: condición real — *ba-* + presente
 

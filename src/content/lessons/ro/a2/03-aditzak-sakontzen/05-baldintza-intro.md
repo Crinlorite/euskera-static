@@ -79,7 +79,7 @@ exercises:
     es: Aș merge
   - eu: Aberatsa banintz
     es: Dacă aș fi bogat
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Dacă am avea
 ---
 
@@ -88,7 +88,7 @@ exercises:
 1. **Condiția reală (viitor probabil):** *dacă mâine plouă, nu voi merge*.
 2. **Condiția ireală (ipoteză):** *dacă aș avea bani, aș cumpăra o casă*.
 
-Această lecție este o **introducere**: este suficient să recunoști formele și să produci propoziții simple. Unitatea B1 aprofundează acest subiect.
+Această lecție este o **introducere**: este suficient să recunoști formele și să produci propoziții simple. Nivelul B1 aprofundează acest subiect.
 
 ## Tipul 1: condiția reală — *ba-* + prezent
 

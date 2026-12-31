@@ -33,9 +33,9 @@ exercises:
   explanation: '*Asteburua* — fine settimana, letteralmente "la fine della settimana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"Vado al centro sportivo il lunedì\" = ___ kiroldegira noa."
+  prompt: "\"Lunedì vado al centro sportivo\" = ___ kiroldegira noa."
   answers: ["Astelehenean", "astelehenean"]
-  explanation: "*-(e)an* nei giorni = \"il\". *Astelehenean* — \"il lunedì\"."
+  explanation: "*-(e)an* nei giorni = data: *astelehenean* — \"lunedì\"."
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Tutti i lunedì" = ___'
@@ -66,11 +66,11 @@ exercises:
   - eu: igandea
     es: domenica
   - eu: astelehenean
-    es: il lunedì
+    es: lunedì (data)
   - eu: ostiralean
-    es: il venerdì
+    es: venerdì (data)
   - eu: asteburuan
-    es: il fine settimana
+    es: nel fine settimana
   - eu: astelehenero
     es: tutti i lunedì
   - eu: egunero
@@ -108,13 +108,13 @@ Prima di parlare di piani e agenda, ripassiamo i giorni della settimana e impari
 | *larunbata* | sabato | larun + bata |
 | *igandea* | domenica | giorno festivo storico |
 
-> **Consiglio mnemonico:** la parola **aste** (settimana) appare all'inizio dei giorni lavorativi. *Astelehen-, astearte-, asteazken-* quasi contano ad alta voce l'inizio, la metà e la fine della settimana.
+> **Consiglio mnemonico:** la parola **aste** (settimana) appare all'inizio dei primi tre giorni. *Astelehen-, astearte-, asteazken-* quasi contano ad alta voce l'inizio, la metà e la fine della settimana.
 
-## Dire "il lunedì" — suffisso `-(e)an`
+## Dire "lunedì" in una data — suffisso `-(e)an`
 
-Per datare un evento si aggiunge `-(e)an` al giorno (in italiano, "lunedì" o "il lunedì"):
+Per datare un evento si aggiunge `-(e)an` al giorno ("lunedì", senza articolo; "il lunedì" vuol dire piuttosto "tutti i lunedì"):
 
-| Giorno | "Il + giorno" |
+| Giorno | Data |
 |---|---|
 | astelehena | astelehen**ean** |
 | asteartea | astearte**an** |
@@ -124,7 +124,7 @@ Per datare un evento si aggiunge `-(e)an` al giorno (in italiano, "lunedì" o "i
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
-- *Astelehenean lan egiten dut.* — Lavoro il lunedì.
+- *Astelehenean lan egiten dut.* — Lunedì lavoro.
 - *Larunbatean afaltzera joango gara.* — Sabato andremo a cena.
 
 ## Dire "ogni X" — suffisso `-ero`
@@ -141,11 +141,11 @@ Per una frequenza regolare:
 
 | Basco | Italiano |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Il lunedì vado al centro sportivo. |
-| *Asteartean euskara klasea dut.* | Il martedì ho lezione di basco. |
-| *Ostiralean parranda egiten dugu.* | Il venerdì usciamo a fare festa. |
+| *Astelehenean kiroldegira noa.* | Lunedì vado al centro sportivo. |
+| *Asteartean euskara klasea dut.* | Martedì ho lezione di basco. |
+| *Ostiralean parranda egiten dugu.* | Venerdì usciamo a fare festa. |
 | *Larunbatean familiaren etxera joango naiz.* | Sabato andrò a casa della famiglia. |
-| *Igandean lasai gelditzen naiz etxean.* | La domenica resto tranquillo a casa. |
+| *Igandean lasai gelditzen naiz etxean.* | Domenica resto tranquillo a casa. |
 
 ## Asteburua — il fine settimana
 

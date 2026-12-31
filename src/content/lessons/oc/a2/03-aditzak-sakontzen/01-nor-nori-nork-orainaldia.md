@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" signifique…'
   options:
-  - T'è dat un libre
+  - T'è dat es libres
   - L'è dat un libre
   - T'è dat eth libre
   - T'a dat un libre
@@ -91,7 +91,7 @@ Ei eth vèrb mès complèxe deth basc, mès en A2 n'as pro damb dominar es **mod
 
 > **partizipioa + d-i-NORI-NORK**
 
-Er auxiliar a tres marques internes:
+Er auxiliar a quate marques internes:
 
 - **d-** ath començament (present).
 - **-i-** centrau (ei era "arraïtz" deth NOR-NORI-NORK).

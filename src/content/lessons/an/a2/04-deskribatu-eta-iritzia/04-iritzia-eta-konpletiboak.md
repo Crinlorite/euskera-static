@@ -178,7 +178,7 @@ Pa expresar **causa** ("porque"), tiens dos vías:
 | Porque ye important | *…, **zeren** garrantzitsua baita* |
 | …, ya que ha veniu | *…, **zeren** etorri baita* |
 
-> Ye a forma "romana" de causa, más formal u periodistica. En a fabla se prefiere *-lako*.
+> Ye atra forma de decir a causa, más formal u periodistica. En a fabla se prefiere *-lako*.
 
 ## Mini-debat
 

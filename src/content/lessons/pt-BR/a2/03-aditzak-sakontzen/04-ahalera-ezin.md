@@ -187,4 +187,4 @@ As três coexistem. No A2, use as duas primeiras e reconheça todas.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagógica:** no A2, o mais útil é dominar bem *ezin dut* / *ezin naiz etorri* para "não posso" e *ahal duzu?* para perguntar. As formas da *ahalera* (*dezaket, naiteke*) você as integrará com a leitura. A unidade B1 as aprofunda.
+> **Nota pedagógica:** no A2, o mais útil é dominar bem *ezin dut* / *ezin naiz etorri* para "não posso" e *ahal duzu?* para perguntar. As formas da *ahalera* (*dezaket, naiteke*) você as integrará com a leitura. O nível B1 as aprofunda.

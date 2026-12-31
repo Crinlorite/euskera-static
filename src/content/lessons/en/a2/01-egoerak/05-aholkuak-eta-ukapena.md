@@ -117,7 +117,7 @@ In more formal texts or when you want to emphasize the prohibition, the form wit
 
 | English | Basque |
 |---|---|
-| Don't take this | *Ez ezazu hartu hau* |
+| Don't take this | *Ez ezazu har hau* |
 | Don't forget | *Ez ezazu ahatz* |
 | Don't open | *Ez ezazu ireki* |
 

@@ -108,7 +108,7 @@ Abans de parlar de plans e agenda, repassam es dies dera setmana e aprenem a ass
 | *larunbata* | dissabte | larun + bata |
 | *igandea* | dimenge | dia festiu istoric |
 
-> **Pista de memòria:** eth mot **aste** (setmana) apareish ath començament des dies laboraus. *Astelehen-, astearte-, asteazken-* compden quasi en votz nauta eth començament, miei e finau dera setmana.
+> **Pista de memòria:** eth mot **aste** (setmana) apareish ath començament des tres prumèrs dies. *Astelehen-, astearte-, asteazken-* compden quasi en votz nauta eth començament, miei e finau dera setmana.
 
 ## Díder "eth deluns" — sufixe `-(e)an`
 

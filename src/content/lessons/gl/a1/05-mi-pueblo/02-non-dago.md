@@ -113,7 +113,7 @@ Para preguntar **onde está…?** usamos:
 - **Non zaude?** — Onde estás (ti)?
 - **Non nago?** — Onde estou?
 
-O verbo é **egon** ("estar"), que xa viches nos saúdos. Lembra as formas:
+O verbo é **egon** ("estar"), que xa viches na unidade 3. Lembra as formas:
 
 | Persoa | Forma |
 |---|---|

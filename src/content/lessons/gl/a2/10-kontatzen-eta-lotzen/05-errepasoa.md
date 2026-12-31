@@ -152,6 +152,6 @@ Podes dicir que dominas o A2 se sabes facer isto sen mirar:
 
 ## Zorionak!
 
-*Hemen bukatzen da A2 maila. **Bidaia ederra izan da**: orain euskaraz **bizi zaitezke** — oinarrizko gauzetan, baina **benetan**. Hurrengo geltokia: **B1**. Han **ikasiko duzu** iritziak defendatzen, istorio luzeagoak kontatzen eta euskara **zure-zurea** egiten.*
+> *Hemen bukatzen da A2 maila. **Bidaia ederra izan da**: orain euskaraz **bizi zaitezke** — oinarrizko gauzetan, baina **benetan**. Hurrengo geltokia: **B1**. Han **ikasiko duzu** iritziak defendatzen, istorio luzeagoak kontatzen eta euskara **zure-zurea** egiten.*
 >
 > ***Eskerrik asko** gurekin ikasteagatik — eta gogoratu: euskarak ez du etxerik galtzen. **Aurrera**!* 💪

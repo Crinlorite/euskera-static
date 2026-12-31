@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "このズボンを試着してもいいですか？ = *praka hauek ___ ditzaket?*"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = 試着する。可能形（ahalera）では、*probatu **ditzaket***、語幹なら **proba ditzaket** となります（複数形：\"praka\" は複数形で使われます）。"
+  explanation: "*Probatu* = 試着する。可能形（ahalera）では、*proba **ditzaket***、語幹なら **proba ditzaket** となります（複数形：\"praka\" は複数形で使われます）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: 小さいです。交換したいです = *txiki geratzen zait; ___ nahi dut.*
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: 試着してもいいですか？
   - eu: Ondo geratzen zait
     es: （サイズが）合います
@@ -93,7 +93,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 
 | 日本語 | バスク語 |
 |---|---|
-| 試着してもいいですか？ | *Probatu dezaket?* |
+| 試着してもいいですか？ | *Proba dezaket?* |
 | 試着室 | *probagela* |
 | サイズ | *neurria* |
 | サイズはいくつ？ | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 | 別の色はありますか？ | *Beste kolore batean baduzue?* |
 | ワンサイズ上は？ | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 
 ## ポケットまとめ
 
-1. **試着**：*Probatu dezaket? → Ondo/gaizki geratzen zait →* サイズには *-egi* を使います。
+1. **試着**：*Proba dezaket? → Ondo/gaizki geratzen zait →* サイズには *-egi* を使います。
 2. **交換**：*Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **返品**：*Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

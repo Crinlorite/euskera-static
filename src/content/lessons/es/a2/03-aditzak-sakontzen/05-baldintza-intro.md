@@ -54,7 +54,7 @@ exercises:
       - { eu: 'Erosiko nuke', es: 'Lo compraría' }
       - { eu: 'Joango nintzateke', es: 'Iría' }
       - { eu: 'Aberatsa banintz', es: 'Si yo fuera rico' }
-      - { eu: 'Edukiko bagenu', es: 'Si tuviéramos' }
+      - { eu: 'Bagenu', es: 'Si tuviéramos' }
 ---
 
 El **condicional** (*baldintza*) en euskera tiene varias formas. En A2 nos quedamos con las **dos más útiles**:
@@ -62,7 +62,7 @@ El **condicional** (*baldintza*) en euskera tiene varias formas. En A2 nos queda
 1. **Condición real (futuro probable):** *si llueve mañana, no iré*.
 2. **Condición irreal (hipótesis):** *si tuviera dinero, compraría una casa*.
 
-Esta lección es una **introducción**: te basta reconocer las formas y producir frases sencillas. La unidad B1 lo profundiza.
+Esta lección es una **introducción**: te basta reconocer las formas y producir frases sencillas. El nivel B1 lo profundiza.
 
 ## Tipo 1: condición real — *ba-* + presente
 

@@ -187,4 +187,4 @@ exercises:
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **ملاحظة تعليمية:** في المستوى A2، الأكثر فائدة هو إتقان *ezin dut* / *ezin naiz etorri* لقول "لا أستطيع" و *ahal duzu?* للسؤال. أما صيغ ahalera (*dezaket, naiteke*) فستستوعبها مع القراءة. الوحدة B1 تتعمق فيها.
+> **ملاحظة تعليمية:** في المستوى A2، الأكثر فائدة هو إتقان *ezin dut* / *ezin naiz etorri* لقول "لا أستطيع" و *ahal duzu?* للسؤال. أما صيغ ahalera (*dezaket, naiteke*) فستستوعبها مع القراءة. المستوى B1 تتعمق فيها.

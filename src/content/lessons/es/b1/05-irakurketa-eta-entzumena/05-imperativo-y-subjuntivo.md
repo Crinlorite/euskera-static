@@ -155,7 +155,7 @@ El subjuntivo (*subjuntiboa*) en euskera es bastante limitado y aparece sobre to
 - *Nahi dut **etor dadin**.* — Quiero que venga.
 - Con *espero izan* no se usa el subjuntivo: *Espero dut **etorriko dela**.* — Espero que venga.
 - *Eskatu dizut **erantzun dezazun**.* — Te he pedido que respondas.
-- *Lehenbailehen amaitu **dezagun**.* — Acabémoslo cuanto antes.
+- *Lehenbailehen amai **dezagun**.* — Acabémoslo cuanto antes.
 - *Ez nuke nahi hori gerta **dadin**.* — No querría que eso ocurriera.
 
 > Atención: en B1 lo más exigible es **reconocer** el subjuntivo y producir formas básicas. No necesitas dominar todo el cuadro.

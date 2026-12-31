@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" 的意思是…'
   options:
-  - 我给了你一本书
+  - 我把那些书给你了
   - 我给了他/她一本书
   - 我把那本书给你了
   - 他/她给了你一本书
@@ -91,7 +91,7 @@ exercises:
 
 > **partizipioa + d-i-NORI-NORK**
 
-这个助动词有三个内部标记：
+这个助动词有四个内部标记：
 
 - 开头的 **d-** (现在时)。
 - 中间的 **-i-** (是 NOR-NORI-NORK 的“词根”)。

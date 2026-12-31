@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Puis-je essayer ce pantalon ? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = essayer. Avec l'*ahalera* : probatu **ditzaket** ou, avec la racine, **proba ditzaket** (pluriel : le vêtement « praka » se met au pluriel)."
+  explanation: "*Probatu* = essayer. Avec l'*ahalera* : proba **ditzaket** ou, avec la racine, **proba ditzaket** (pluriel : le vêtement « praka » se met au pluriel)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: C'est trop petit pour moi ; je veux l'échanger = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Puis-je l'essayer ?
   - eu: Ondo geratzen zait
     es: Ça me va bien
@@ -93,7 +93,7 @@ Tu savais déjà faire des achats depuis le niveau A1. Cette leçon, c'est le **
 
 | Français | Basque |
 |---|---|
-| Puis-je l'essayer ? | *Probatu dezaket?* |
+| Puis-je l'essayer ? | *Proba dezaket?* |
 | La cabine d'essayage | *probagela* |
 | La taille | *neurria* |
 | Quelle taille faites-vous ? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Tu savais déjà faire des achats depuis le niveau A1. Cette leçon, c'est le **
 | Vous l'avez dans une autre couleur ? | *Beste kolore batean baduzue?* |
 | Et dans une taille au-dessus ? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Remarque le NOR-NORI-NORK enchaîné : *itzuliko didazue* (vous me le rembourser
 
 ## Le mémo de poche
 
-1. **Essayer** : *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* pour les tailles.
+1. **Essayer** : *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* pour les tailles.
 2. **Échanger** : *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Retourner** : *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

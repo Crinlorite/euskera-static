@@ -113,7 +113,7 @@ Ahhoz, hogy megkérdezd: **hol van…?**, ezt használjuk:
 - **Non zaude?** — Hol vagy (te)?
 - **Non nago?** — Hol vagyok?
 
-Az ige az **egon** ("lenni, valahol lenni"), amelyet a köszönéseknél már láttál. Idézd fel az alakokat:
+Az ige az **egon** ("lenni, valahol lenni"), amelyet a 3. egységben már láttál. Idézd fel az alakokat:
 
 | Személy | Alak |
 |---|---|

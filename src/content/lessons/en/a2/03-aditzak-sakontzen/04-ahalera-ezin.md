@@ -187,4 +187,4 @@ All three coexist. At A2, you should be able to produce the first two and recogn
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Teaching note:** at A2 level, the most useful thing is to handle *ezin dut* / *ezin naiz etorri* well for "I can't" and *ahal duzu?* for asking questions. You will integrate the *ahalera* forms (*dezaket, naiteke*) through reading. The B1 unit goes into them in more depth.
+> **Teaching note:** at A2 level, the most useful thing is to handle *ezin dut* / *ezin naiz etorri* well for "I can't" and *ahal duzu?* for asking questions. You will integrate the *ahalera* forms (*dezaket, naiteke*) through reading. Level B1 goes into them in more depth.

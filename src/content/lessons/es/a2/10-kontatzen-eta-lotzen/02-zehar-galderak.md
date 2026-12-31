@@ -34,7 +34,7 @@ exercises:
     explanation: 'Nor da? → ez dakit nor de**n**. El da se convierte en den.'
   - id: ex-a2-ko2-fb2
     type: fill-in-blank
-    prompt: 'Pregúntale (a ella) si tiene tiempo = galdetu iezaiozu ea denborarik ___.'
+    prompt: 'Pregúntale (a ella) si tiene tiempo = galde iezaiozu ea denborarik ___.'
     answers: [duen, daukan, baduen, badaukan, duenetz, daukanetz, ote duen, ote daukan, duen ala ez, daukan ala ez]
     explanation: 'Ea + -n: du → du**en** (o dauka → dauka**n**). Las dos formas valen para "si tiene".'
   - id: ex-a2-ko2-fc

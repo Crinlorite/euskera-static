@@ -79,7 +79,7 @@ exercises:
     es: Ich würde gehen
   - eu: Aberatsa banintz
     es: Wenn ich reich wäre
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Wenn wir hätten
 ---
 
@@ -88,7 +88,7 @@ Der **Konditional** (*baldintza*) im Baskischen hat mehrere Formen. Auf A2-Nivea
 1. **Reale Bedingung (wahrscheinliche Zukunft):** *wenn es morgen regnet, gehe ich nicht*.
 2. **Irreale Bedingung (Hypothese):** *wenn ich Geld hätte, würde ich ein Haus kaufen*.
 
-Diese Lektion ist eine **Einführung**: Es genügt, wenn du die Formen erkennst und einfache Sätze bilden kannst. Die B1-Einheit vertieft dieses Thema.
+Diese Lektion ist eine **Einführung**: Es genügt, wenn du die Formen erkennst und einfache Sätze bilden kannst. Die Stufe B1 vertieft dieses Thema.
 
 ## Typ 1: Reale Bedingung — *ba-* + Präsens
 

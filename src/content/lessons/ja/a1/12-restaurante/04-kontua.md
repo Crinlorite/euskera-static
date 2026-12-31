@@ -35,7 +35,7 @@ exercises:
   type: fill-in-blank
   prompt: "「カードで払えますか？」 = *Txartelaz* ___ *dezaket*?"
   answers: ["ordain", "ordaindu", paga, pagatu]
-  explanation: "*Ordaindu* は「支払う」という意味です。*Ordain dezaket?* は「支払えますか？」となります。*ordaindu dezaket* も使えます。"
+  explanation: "*Ordaindu* は「支払う」という意味です。*Ordain dezaket?* は「支払えますか？」となります。"
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "「お釣りがありません」 = *Ez* ___ *kanbiorik*."

@@ -88,7 +88,7 @@ A pincér valamelyikkel kezdi ezek közül:
 
 ## A rendelés felépítése
 
-A rendelés megszervezéséhez három nagyon hasznos jelző van:
+A rendelés megszervezéséhez négy nagyon hasznos kifejezés van:
 
 | Baszk | Magyar |
 |---|---|

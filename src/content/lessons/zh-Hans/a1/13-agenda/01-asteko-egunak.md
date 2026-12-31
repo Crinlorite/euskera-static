@@ -108,7 +108,7 @@ exercises:
 | *larunbata* | 星期六 | larun + bata |
 | *igandea* | 星期日 | 历史上的假日 |
 
-> **记忆提示：** **aste**（星期）这个词出现在工作日的开头。*Astelehen-、astearte-、asteazken-* 几乎就像大声数着一周的开始、中间和结束。
+> **记忆提示：** **aste**（星期）这个词出现在前三天名称的开头。*Astelehen-、astearte-、asteazken-* 几乎就像大声数着一周的开始、中间和结束。
 
 ## 表达“在星期一” — 后缀 `-(e)an`
 

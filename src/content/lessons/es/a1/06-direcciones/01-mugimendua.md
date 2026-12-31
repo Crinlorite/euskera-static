@@ -135,4 +135,4 @@ En euskera, la mayoría de los verbos se conjugan con un **auxiliar**: *jan dut*
 >
 > — *Enkargutan **dabil**, batetik bestera.* — Anda haciendo recados, de un lado para otro.
 
-> **Nota:** las formas sintéticas son un ladrillo central de A1. Memorízalas en bloques de 2 (ni/zu) o de 3 (gu/zuek/haiek) cantando, escribiendo, repitiendo. La inversión vendrá sola con la práctica.
+> **Nota:** las formas sintéticas son un ladrillo central de A1. Memorízalas en bloques de 2 (ni/zu) o de 3 (gu/zuek/haiek) cantando, escribiendo, repitiendo. La soltura vendrá sola con la práctica.

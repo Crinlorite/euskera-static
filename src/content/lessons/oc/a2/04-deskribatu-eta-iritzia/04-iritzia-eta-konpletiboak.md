@@ -178,7 +178,7 @@ Tà exprimir era **causa** ("perque"), as dues vies:
 | Perque ei important | *…, **zeren** garrantzitsua baita* |
 | …, pr'amor qu'a vengut | *…, **zeren** etorri baita* |
 
-> Ei era forma "romana" de causa, mès formau o jornalistica. Ena parla se preferís *-lako*.
+> Ei ua auta forma de díder era causa, mès formau o jornalistica. Ena parla se preferís *-lako*.
 
 ## Mini-debat
 

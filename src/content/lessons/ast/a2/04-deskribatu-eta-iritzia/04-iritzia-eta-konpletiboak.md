@@ -178,7 +178,7 @@ Pa espresar la **causa** ("porque"), tienes dos víes:
 | Porque ye importante | *…, **zeren** garrantzitsua baita* |
 | …, yá que vieno | *…, **zeren** etorri baita* |
 
-> Ye la forma "romana" de causa, más formal o periodística. Na fala prefierse *-lako*.
+> Ye otra forma de dicir la causa, más formal o periodística. Na fala prefierse *-lako*.
 
 ## Mini-alderique
 

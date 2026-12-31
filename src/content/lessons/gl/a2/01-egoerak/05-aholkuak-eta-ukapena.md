@@ -117,7 +117,7 @@ En textos máis formais ou cando queres salientar a prohibición, aparece a form
 
 | Galego | Éuscaro |
 |---|---|
-| Non tomes isto | *Ez ezazu hartu hau* |
+| Non tomes isto | *Ez ezazu har hau* |
 | Non esquezas | *Ez ezazu ahatz* |
 | Non abras | *Ez ezazu ireki* |
 

@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" の意味は…'
   options:
-  - 君に本を1冊あげた
+  - 君に本を何冊もあげた
   - 彼/彼女に本を1冊あげた
   - 君にその本をあげた
   - 彼/彼女が君に本を1冊あげた
@@ -91,7 +91,7 @@ exercises:
 
 > **partizipioa + d-i-NORI-NORK**
 
-助動詞には3つの内部的な目印があります：
+助動詞には4つの内部的な目印があります：
 
 - **d-** 先頭に（現在）
 - **-i-** 中央に（NOR-NORI-NORKの「語根」です）

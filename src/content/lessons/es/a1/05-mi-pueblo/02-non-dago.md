@@ -67,7 +67,7 @@ exercises:
     - { eu: 'Non nago?', es: '¿Dónde estoy?' }
 ---
 
-Ya conoces el sufijo **`-(e)n`** de la lección "Donde vives" (*Bilbon bizi naiz*). Aquí lo aplicamos al barrio: dónde está cada cosa.
+Ya conoces el sufijo **`-(e)n`** de la lección "De dónde eres y dónde vives" (*Bilbon bizi naiz*). Aquí lo aplicamos al barrio: dónde está cada cosa.
 
 ## La pregunta: Non dago…?
 
@@ -78,7 +78,7 @@ Para preguntar **¿dónde está…?** usamos:
 - **Non zaude?** — ¿Dónde estás (tú)?
 - **Non nago?** — ¿Dónde estoy?
 
-El verbo es **egon** ("estar"), que ya viste en saludos. Recuerda las formas:
+El verbo es **egon** ("estar"), que ya viste en la unidad 3. Recuerda las formas:
 
 | Persona | Forma |
 |---|---|

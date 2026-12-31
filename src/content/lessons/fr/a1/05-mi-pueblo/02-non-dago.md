@@ -113,7 +113,7 @@ Pour demander **où est... ?**, on utilise :
 - **Non zaude?** — Où es-tu ?
 - **Non nago?** — Où suis-je ?
 
-Le verbe est **egon** (« être », pour la localisation), que tu as déjà vu dans les salutations. Rappelle-toi les formes :
+Le verbe est **egon** (« être », pour la localisation), que tu as déjà vu dans l'unité 3. Rappelle-toi les formes :
 
 | Personne | Forme |
 |---|---|

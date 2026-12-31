@@ -192,4 +192,4 @@ Demanar, ja amb totes les peces:
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Nota cultural:** la fórmula *On egin!* també es fa servir si passes pel costat de gent que està menjant en un lloc públic (terrassa, fruiteria, qualsevol lloc). És un gest educat molt típic que convé sentir i tornar: la resposta natural és *Eskerrik asko!*.
+> **Nota cultural:** la fórmula *On egin!* també es fa servir si passes pel costat de gent que està menjant en un lloc públic (terrassa, parc, qualsevol lloc). És un gest educat molt típic que convé sentir i tornar: la resposta natural és *Eskerrik asko!*.

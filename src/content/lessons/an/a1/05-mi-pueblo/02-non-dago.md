@@ -113,7 +113,7 @@ Pa preguntar **an ye…?** femos servir:
 - **Non zaude?** — An yes (tu)?
 - **Non nago?** — An soi?
 
-O verbo ye **egon** ("estar"), que ya viés en os saludos. Recuerda as formas:
+O verbo ye **egon** ("estar"), que ya viés en a unidat 3. Recuerda as formas:
 
 | Persona | Forma |
 |---|---|

@@ -88,7 +88,7 @@ El camareru va empezar con dalguna d'estes:
 
 ## Estructurar el pidíu
 
-Pa organizar lo que pides, hai tres marcadores perútiles:
+Pa organizar lo que pides, hai cuatro marcadores perútiles:
 
 | Eusquera | Asturianu |
 |---|---|

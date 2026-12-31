@@ -79,7 +79,7 @@ exercises:
     es: Diría
   - eu: Aberatsa banintz
     es: Si yo fuera ricu
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Si tuviéremos
 ---
 
@@ -88,7 +88,7 @@ El **condicional** (*baldintza*) n'eusquera tien delles formes. N'A2 quedamos co
 1. **Condición real (futuru probable):** *si mañana llueve, nun voi dir*.
 2. **Condición irreal (hipótesis):** *si tuviera perres, mercaría una casa*.
 
-Esta lleición ye una **introducción**: abasta con que reconozas les formes y produzas frases cencielles. La unidá B1 afonda nello.
+Esta lleición ye una **introducción**: abasta con que reconozas les formes y produzas frases cencielles. El nivel B1 afonda nello.
 
 ## Tipu 1: condición real — *ba-* + presente
 

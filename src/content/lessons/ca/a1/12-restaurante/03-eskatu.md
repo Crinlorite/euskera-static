@@ -88,7 +88,7 @@ El cambrer obrirà amb alguna d'aquestes:
 
 ## Estructurar la comanda
 
-Per organitzar el que demanes, hi ha tres marcadors molt útils:
+Per organitzar el que demanes, hi ha quatre marcadors molt útils:
 
 | Basc | Català |
 |---|---|

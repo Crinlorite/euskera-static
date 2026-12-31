@@ -108,7 +108,7 @@ Mielőtt tervekről és naptárról beszélnénk, átismételjük a hét napjait
 | *larunbata* | szombat | larun + bata |
 | *igandea* | vasárnap | történelmi ünnepnap |
 
-> **Emlékeztető:** az **aste** (hét) szó a munkanapok elején áll. Az *Astelehen-, astearte-, asteazken-* szinte hangosan sorolja a hét elejét, közepét és végét.
+> **Emlékeztető:** az **aste** (hét) szó az első három nap nevének elején áll. Az *Astelehen-, astearte-, asteazken-* szinte hangosan sorolja a hét elejét, közepét és végét.
 
 ## "Hétfőn" — az `-(e)an` toldalék
 

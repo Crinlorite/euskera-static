@@ -88,7 +88,7 @@ Eth crambèr daurirà damb bèra d'aguestes:
 
 ## Estructurar era comanda
 
-Entà organizar çò que demanes, i a tres marcadors fòrça utils:
+Entà organizar çò que demanes, i a quate marcadors fòrça utils:
 
 | Basc | Aranés |
 |---|---|

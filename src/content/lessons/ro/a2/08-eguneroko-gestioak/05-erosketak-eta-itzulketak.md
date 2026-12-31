@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Pot să probez acești pantaloni? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = a proba. Cu *ahalera*: probatu **ditzaket** sau, cu rădăcina, **proba ditzaket** (plural: articolul vestimentar \"praka\" este la plural, la fel ca în română)."
+  explanation: "*Probatu* = a proba. Cu *ahalera*: proba **ditzaket** sau, cu rădăcina, **proba ditzaket** (plural: articolul vestimentar \"praka\" este la plural, la fel ca în română)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Îmi este mic; vreau să îl schimb = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Pot să probez?
   - eu: Ondo geratzen zait
     es: Îmi stă bine
@@ -93,7 +93,7 @@ exercises:
 
 | Română | Bască |
 |---|---|
-| Pot să probez? | *Probatu dezaket?* |
+| Pot să probez? | *Proba dezaket?* |
 | Cabina de probă | *probagela* |
 | Mărimea | *neurria* |
 | Ce mărime porți? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ exercises:
 | Aveți pe altă culoare? | *Beste kolore batean baduzue?* |
 | Și cu o mărime mai mare? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Observă înlănțuirea NOR-NORI-NORK: *itzuliko didazue* (mi-l veți returna), 
 
 ## Rezumatul de buzunar
 
-1. **A proba**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* pentru mărimi.
+1. **A proba**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* pentru mărimi.
 2. **A schimba**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **A returna**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "¿Puedo probar estos pantalones? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = probar(se). Con ahalera: probatu **ditzaket** o, col raigañu, **proba ditzaket** (plural: les prendes \"praka\" van en plural, como n'asturianu)."
+  explanation: "*Probatu* = probar(se). Con ahalera: proba **ditzaket** o, col raigañu, **proba ditzaket** (plural: les prendes \"praka\" van en plural, como n'asturianu)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Quédame pequeñu; quiero cambialo = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: ¿Puedo probalo?
   - eu: Ondo geratzen zait
     es: Quédame bien
@@ -93,7 +93,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 
 | Asturianu | Eusquera |
 |---|---|
-| ¿Puedo probalo? | *Probatu dezaket?* |
+| ¿Puedo probalo? | *Proba dezaket?* |
 | El probador | *probagela* |
 | La talla | *neurria* |
 | ¿Qué talla uses? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 | ¿Tenéislo n'otru color? | *Beste kolore batean baduzue?* |
 | ¿Y nuna talla más? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Fíxate nel NOR-NORI-NORK encadenáu: *itzuliko didazue* (vais devolvémelo), *i
 
 ## El resume de bolsu
 
-1. **Probar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* pa les talles.
+1. **Probar**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* pa les talles.
 2. **Cambiar**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Devolver**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

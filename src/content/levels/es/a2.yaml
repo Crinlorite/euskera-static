@@ -15,7 +15,7 @@ curriculum:
   # Bloque 3: imperativo (agintera) y consejos
   - { id: a2-agintera-intro, title: 'Imperativo (agintera): formas básicas afirmativas (zatoz, hartu, joan zaitez)' }
   - { id: a2-agintera-uses, title: 'Usos del imperativo: instrucciones, consejos, peticiones (mesedez, eseri)' }
-  - { id: a2-agintera-negation, title: 'Imperativo negativo (ez egin, ez joan, ez ezazu hartu)' }
+  - { id: a2-agintera-negation, title: 'Imperativo negativo (ez egin, ez joan, ez ezazu har)' }
   # Bloque 4: pasado completo (iragan burutua) — base de A2
   - { id: a2-past-nor, title: 'Pasado de izan/egon — NOR: nintzen, zinen, zen, ginen, zineten, ziren / nengoen, zegoen' }
   - { id: a2-past-nor-nork, title: 'Pasado de ukan — NOR-NORK: nuen, zenuen, zuen, genuen, zenuten, zuten / nituen, zituen' }

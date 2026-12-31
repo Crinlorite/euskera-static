@@ -178,7 +178,7 @@ Per expressar la **causa** ("perquè"), tens dues vies:
 | Perquè és important | *…, **zeren** garrantzitsua baita* |
 | …, ja que ha vingut | *…, **zeren** etorri baita* |
 
-> És la forma "romana" de causa, més formal o periodística. En la parla es prefereix *-lako*.
+> És una altra manera de dir la causa, més formal o periodística. En la parla es prefereix *-lako*.
 
 ## Minidebat
 

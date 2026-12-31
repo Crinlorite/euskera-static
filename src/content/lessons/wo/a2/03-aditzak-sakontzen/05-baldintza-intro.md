@@ -79,7 +79,7 @@ exercises:
     es: Kon dinaa dem
   - eu: Aberatsa banintz
     es: Su ma doon rikk
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Su nu amoon
 ---
 

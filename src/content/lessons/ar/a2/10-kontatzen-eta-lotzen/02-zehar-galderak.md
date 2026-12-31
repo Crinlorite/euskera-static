@@ -49,7 +49,7 @@ exercises:
   explanation: Nor da? → ez dakit nor de**n**. الفعل da يصبح den.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
-  prompt: اسألها ما إذا كان لديها وقت = galdetu iezaiozu ea denborarik ___.
+  prompt: اسألها ما إذا كان لديها وقت = galde iezaiozu ea denborarik ___.
   answers:
   - duen
   - daukan

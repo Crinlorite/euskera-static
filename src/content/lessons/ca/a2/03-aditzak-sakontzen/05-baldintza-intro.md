@@ -79,7 +79,7 @@ exercises:
     es: Aniria
   - eu: Aberatsa banintz
     es: Si jo fos ric
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Si tinguéssim
 ---
 
@@ -88,7 +88,7 @@ El **condicional** (*baldintza*) en basc té diverses formes. A l'A2 ens quedem 
 1. **Condició real (futur probable):** *si demà plou, no hi aniré*.
 2. **Condició irreal (hipòtesi):** *si tingués diners, compraria una casa*.
 
-Aquesta lliçó és una **introducció**: n'hi ha prou que reconeguis les formes i produeixis frases senzilles. La unitat B1 ho aprofundeix.
+Aquesta lliçó és una **introducció**: n'hi ha prou que reconeguis les formes i produeixis frases senzilles. El nivell B1 ho aprofundeix.
 
 ## Tipus 1: condició real — *ba-* + present
 

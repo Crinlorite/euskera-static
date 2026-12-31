@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Me puedo prebar istos pantalons? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = prebar(se). Con ahalera: probatu **ditzaket** u, con a radiz, **proba ditzaket** (plural: as prendas \"praka\" van en plural, como en aragonés)."
+  explanation: "*Probatu* = prebar(se). Con ahalera: proba **ditzaket** u, con a radiz, **proba ditzaket** (plural: as prendas \"praka\" van en plural, como en aragonés)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Me queda chicot; quiero cambear-lo = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Me lo puedo prebar?
   - eu: Ondo geratzen zait
     es: Me queda bien
@@ -93,7 +93,7 @@ Mercar ya en sapebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 
 | Aragonés | Basco |
 |---|---|
-| Me lo puedo prebar? | *Probatu dezaket?* |
+| Me lo puedo prebar? | *Proba dezaket?* |
 | O prebador | *probagela* |
 | A talla | *neurria* |
 | Qué talla fas servir? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Mercar ya en sapebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 | En tenez en unatra color? | *Beste kolore batean baduzue?* |
 | Y en una talla más? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Para cuenta en o NOR-NORI-NORK encadenau: *itzuliko didazue* (me lo tornarez), *
 
 ## O resumen de pocha
 
-1. **Prebar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* pa las tallas.
+1. **Prebar**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* pa las tallas.
 2. **Cambear**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Tornar**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

@@ -108,7 +108,7 @@ exercises:
 | *larunbata* | sâmbătă | larun + bata |
 | *igandea* | duminică | zi de sărbătoare istorică |
 
-> **Indiciu mnemonic:** cuvântul **aste** (săptămână) apare la începutul zilelor lucrătoare. *Astelehen-, astearte-, asteazken-* aproape că numără cu voce tare începutul, mijlocul și sfârșitul săptămânii.
+> **Indiciu mnemonic:** cuvântul **aste** (săptămână) apare la începutul primelor trei zile. *Astelehen-, astearte-, asteazken-* aproape că numără cu voce tare începutul, mijlocul și sfârșitul săptămânii.
 
 ## Cum se spune "luni" — sufixul `-(e)an`
 

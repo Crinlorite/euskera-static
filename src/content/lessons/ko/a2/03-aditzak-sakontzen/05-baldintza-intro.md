@@ -79,7 +79,7 @@ exercises:
     es: 갈 텐데
   - eu: Aberatsa banintz
     es: 내가 부자라면
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: 만약 우리가 가졌다면
 ---
 

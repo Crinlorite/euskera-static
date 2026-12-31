@@ -151,7 +151,7 @@ Para órdenes, peticiones y consejos en indirecto se usa el **sustantivo verbal 
 
 | Original (directo) | Indirecto |
 |---|---|
-| *"Eseri zaitez!"* | *Esertzeko esan dit.* |
+| *"Eser zaitez!"* | *Esertzeko esan dit.* |
 | *"Ez egin hori!"* | *Hori ez egiteko esan dit.* |
 | *"Joan zaitez!"* | *Joateko esan dit.* |
 

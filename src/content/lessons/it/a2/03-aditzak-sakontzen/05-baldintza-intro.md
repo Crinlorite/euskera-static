@@ -79,7 +79,7 @@ exercises:
     es: Andrei
   - eu: Aberatsa banintz
     es: Se fossi ricco
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Se avessimo
 ---
 
@@ -88,7 +88,7 @@ Il **condizionale** (*baldintza*) in basco ha diverse forme. Nel livello A2 ci c
 1. **Condizione reale (futuro probabile):** *se domani piove, non andrò*.
 2. **Condizione irreale (ipotesi):** *se avessi dei soldi, comprerei una casa*.
 
-Questa lezione è un'**introduzione**: è sufficiente che tu riconosca le forme e produca frasi semplici. L'unità B1 approfondirà l'argomento.
+Questa lezione è un'**introduzione**: è sufficiente che tu riconosca le forme e produca frasi semplici. Il livello B1 approfondirà l'argomento.
 
 ## Tipo 1: condizione reale — *ba-* + presente
 

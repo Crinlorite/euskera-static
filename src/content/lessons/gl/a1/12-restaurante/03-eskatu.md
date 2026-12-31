@@ -88,7 +88,7 @@ O camareiro abrirá con algunha destas:
 
 ## Estruturar o pedido
 
-Para organizar o que pides, hai tres marcadores moi útiles:
+Para organizar o que pides, hai catro marcadores moi útiles:
 
 | Éuscaro | Galego |
 |---|---|

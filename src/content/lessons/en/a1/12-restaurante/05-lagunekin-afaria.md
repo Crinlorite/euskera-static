@@ -192,4 +192,4 @@ Ordering, now with all the pieces:
 5. Paying:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Cultural note:** the phrase *On egin!* is also used if you walk past people who are eating in a public place (a terrace, a greengrocer's, anywhere). It's a very typical polite gesture that's good to hear and return: the natural response is *Eskerrik asko!*.
+> **Cultural note:** the phrase *On egin!* is also used if you walk past people who are eating in a public place (a terrace, a park, anywhere). It's a very typical polite gesture that's good to hear and return: the natural response is *Eskerrik asko!*.

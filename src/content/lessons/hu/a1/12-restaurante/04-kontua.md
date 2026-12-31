@@ -35,7 +35,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"Fizethetek kártyával?\" = Txartelaz ___ dezaket?"
   answers: ["ordain", "ordaindu", paga, pagatu]
-  explanation: "*Ordaindu* — fizetni. *Ordain dezaket?* — \"fizethetek?\". Az *ordaindu dezaket* is jó."
+  explanation: "*Ordaindu* — fizetni. *Ordain dezaket?* — \"fizethetek?\"."
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "\"Nincs aprópénzem\" = Ez ___ kanbiorik."

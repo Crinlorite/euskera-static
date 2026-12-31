@@ -35,7 +35,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"Pòdi pagar damb targeta?\" = Txartelaz ___ dezaket?"
   answers: ["ordain", "ordaindu", paga, pagatu]
-  explanation: "*Ordaindu* — pagar. *Ordain dezaket?* — \"pòdi pagar?\". Tanben vau *ordaindu dezaket*."
+  explanation: "*Ordaindu* — pagar. *Ordain dezaket?* — \"pòdi pagar?\"."
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "\"Non è cambi\" = Ez ___ kanbiorik."

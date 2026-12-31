@@ -192,4 +192,4 @@ Demanar, ja damb totes es pèces:
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Nòta culturau:** era formula *On egin!* s'emplegue tanben se passes ath costat de gent que mingen en un lòc public (terrassa, fruteria, quinsevolh lòc). Ei un gèst educat fòrça tipic que conven d'enténer e tornar: era responsa naturau ei *Eskerrik asko!*.
+> **Nòta culturau:** era formula *On egin!* s'emplegue tanben se passes ath costat de gent que mingen en un lòc public (terrassa, parc, quinsevolh lòc). Ei un gèst educat fòrça tipic que conven d'enténer e tornar: era responsa naturau ei *Eskerrik asko!*.

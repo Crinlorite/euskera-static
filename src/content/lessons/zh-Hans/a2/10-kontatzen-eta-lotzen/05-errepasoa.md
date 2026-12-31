@@ -152,6 +152,6 @@ A2的最后一课。 **没有新语法** — 但有更好的东西：一个证�
 
 ## Zorionak!
 
-*Hemen bukatzen da A2 maila. **Bidaia ederra izan da**: orain euskaraz **bizi zaitezke** — oinarrizko gauzetan, baina **benetan**. Hurrengo geltokia: **B1**. Han **ikasiko duzu** iritziak defendatzen, istorio luzeagoak kontatzen eta euskara **zure-zurea** egiten.*
+> *Hemen bukatzen da A2 maila. **Bidaia ederra izan da**: orain euskaraz **bizi zaitezke** — oinarrizko gauzetan, baina **benetan**. Hurrengo geltokia: **B1**. Han **ikasiko duzu** iritziak defendatzen, istorio luzeagoak kontatzen eta euskara **zure-zurea** egiten.*
 >
 > ***Eskerrik asko** gurekin ikasteagatik — eta gogoratu: euskarak ez du etxerik galtzen. **Aurrera**!* 💪

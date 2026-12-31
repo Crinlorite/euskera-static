@@ -79,7 +79,7 @@ exercises:
     es: J'irais
   - eu: Aberatsa banintz
     es: Si j'étais riche
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Si nous avions
 ---
 
@@ -88,7 +88,7 @@ Le **conditionnel** (*baldintza*) en basque a plusieurs formes. Au niveau A2, no
 1. **Condition réelle (futur probable) :** *s'il pleut demain, je n'irai pas*.
 2. **Condition irréelle (hypothèse) :** *si j'avais de l'argent, j'achèterais une maison*.
 
-Cette leçon est une **introduction** : il te suffit de reconnaître les formes et de produire des phrases simples. L'unité B1 approfondit ce sujet.
+Cette leçon est une **introduction** : il te suffit de reconnaître les formes et de produire des phrases simples. Le niveau B1 approfondit ce sujet.
 
 ## Type 1 : condition réelle — *ba-* + présent
 

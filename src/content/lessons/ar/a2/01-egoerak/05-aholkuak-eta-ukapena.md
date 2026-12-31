@@ -117,7 +117,7 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| لا تأخذ هذا | *Ez ezazu hartu hau* |
+| لا تأخذ هذا | *Ez ezazu har hau* |
 | لا تنسَ | *Ez ezazu ahatz* |
 | لا تفتح | *Ez ezazu ireki* |
 

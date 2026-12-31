@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" bedeutet …'
   options:
-  - Ich habe dir ein Buch gegeben
+  - Ich habe dir die Bücher gegeben
   - Ich habe ihm/ihr ein Buch gegeben
   - Ich habe dir das Buch gegeben
   - Er/Sie hat dir ein Buch gegeben
@@ -91,7 +91,7 @@ Es ist das komplexeste Verb im Baskischen, aber auf A2-Niveau reicht es, wenn du
 
 > **partizipioa + d-i-NORI-NORK**
 
-Das Hilfsverb hat drei interne Markierungen:
+Das Hilfsverb hat vier interne Markierungen:
 
 - **d-** am Anfang (Präsens).
 - **-i-** in der Mitte (ist die „Wurzel“ des NOR-NORI-NORK).

@@ -108,7 +108,7 @@ Antis de charrar de plans y achenda, repasamos os días d'a semana y aprendemos 
 | *larunbata* | sabado | larun + bata |
 | *igandea* | domingo | día festivo historico |
 
-> **Pista pa memorizar:** a parola **aste** (semana) amaneixe a o prencipio d'os días laborals. *Astelehen-, astearte-, asteazken-* cuasi contan en voz alta o prencipio, metat y final d'a semana.
+> **Pista pa memorizar:** a parola **aste** (semana) amaneixe a o prencipio d'os tres primers días. *Astelehen-, astearte-, asteazken-* cuasi contan en voz alta o prencipio, metat y final d'a semana.
 
 ## Decir "o luns" — sufixo `-(e)an`
 

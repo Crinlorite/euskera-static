@@ -108,7 +108,7 @@ Before talking about plans and schedules, let's review the days of the week and 
 | *larunbata* | Saturday | larun + bata |
 | *igandea* | Sunday | historical holiday |
 
-> **Memory tip:** the word **aste** (week) appears at the beginning of the workdays. *Astelehen-, astearte-, asteazken-* almost count the beginning, middle, and end of the week out loud.
+> **Memory tip:** the word **aste** (week) appears at the beginning of the first three days. *Astelehen-, astearte-, asteazken-* almost count the beginning, middle, and end of the week out loud.
 
 ## Saying "on Monday" — suffix `-(e)an`
 

@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" oznacza…'
   options:
-  - Dałem/am ci książkę
+  - Dałem/am ci te książki
   - Dałem/am mu/jej książkę
   - Dałem/am ci tę książkę
   - Dał/a ci książkę
@@ -91,7 +91,7 @@ To najbardziej złożony czasownik w języku baskijskim, ale na poziomie A2 wyst
 
 > **imiesłów + d-i-NORI-NORK**
 
-Czasownik posiłkowy ma trzy wewnętrzne znaczniki:
+Czasownik posiłkowy ma cztery wewnętrzne znaczniki:
 
 - **d-** na początku (czas teraźniejszy).
 - **-i-** w środku (to „rdzeń” NOR-NORI-NORK).

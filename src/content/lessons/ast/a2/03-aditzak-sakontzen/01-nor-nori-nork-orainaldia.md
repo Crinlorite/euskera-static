@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" quier dicir…'
   options:
-  - Dite un llibru
+  - Dite los llibros
   - Di-y un llibru
   - Dite'l llibru
   - Diote un llibru
@@ -91,7 +91,7 @@ Ye'l verbu más complexu del eusquera, pero n'A2 abasta con que domines los **pa
 
 > **partizipioa + d-i-NORI-NORK**
 
-L'auxiliar tien tres marques internes:
+L'auxiliar tien cuatro marques internes:
 
 - **d-** al principiu (presente).
 - **-i-** central (ye la "raíz" del NOR-NORI-NORK).

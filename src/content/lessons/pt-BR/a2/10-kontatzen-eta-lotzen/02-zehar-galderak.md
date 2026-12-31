@@ -49,7 +49,7 @@ exercises:
   explanation: Nor da? → ez dakit nor de**n**. O da se transforma em den.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
-  prompt: Pergunte-lhe (a ela) se tem tempo = galdetu iezaiozu ea denborarik ___.
+  prompt: Pergunte-lhe (a ela) se tem tempo = galde iezaiozu ea denborarik ___.
   answers:
   - duen
   - daukan

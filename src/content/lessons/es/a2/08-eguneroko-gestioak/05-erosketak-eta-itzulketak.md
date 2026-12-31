@@ -31,7 +31,7 @@ exercises:
     type: fill-in-blank
     prompt: '¿Puedo probarme estos pantalones? = praka hauek ___ ditzaket?'
     answers: [probatu, proba, saiatu, saia, probatu al, proba al, saiatu al]
-    explanation: '*Probatu* = probar(se). Con ahalera: probatu **ditzaket** o, con la raíz, **proba ditzaket** (plural: las prendas "praka" van en plural, como en castellano).'
+    explanation: '*Probatu* = probar(se). Con ahalera: proba **ditzaket** o, con la raíz, **proba ditzaket** (plural: las prendas "praka" van en plural, como en castellano).'
   - id: ex-a2-ge5-fb2
     type: fill-in-blank
     prompt: 'Me queda pequeño; quiero cambiarlo = txiki geratzen zait; ___ nahi dut.'
@@ -57,7 +57,7 @@ exercises:
   - id: ex-a2-ge5-mp
     type: match-pairs
     pairs:
-      - { eu: 'Probatu dezaket?', es: '¿Me lo puedo probar?' }
+      - { eu: 'Proba dezaket?', es: '¿Me lo puedo probar?' }
       - { eu: 'Ondo geratzen zait', es: 'Me queda bien' }
       - { eu: 'Handiegia da', es: 'Me está grande' }
       - { eu: 'Aldatu nahi nuke', es: 'Querría cambiarlo' }
@@ -71,7 +71,7 @@ Comprar ya sabías desde el A1. Esta lección es el **nivel 2 de tienda**: proba
 
 | Castellano | Euskera |
 |---|---|
-| ¿Me lo puedo probar? | *Probatu dezaket?* |
+| ¿Me lo puedo probar? | *Proba dezaket?* |
 | El probador | *probagela* |
 | La talla | *neurria* |
 | ¿Qué talla usas? | *Zein neurri erabiltzen duzu?* |
@@ -80,7 +80,7 @@ Comprar ya sabías desde el A1. Esta lección es el **nivel 2 de tienda**: proba
 | ¿Lo tenéis en otro color? | *Beste kolore batean baduzue?* |
 | ¿Y en una talla más? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -124,6 +124,6 @@ Fíjate en el NOR-NORI-NORK encadenado: *itzuliko didazue* (me lo devolveréis),
 
 ## El resumen de bolsillo
 
-1. **Probar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* para las tallas.
+1. **Probar**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* para las tallas.
 2. **Cambiar**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Devolver**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

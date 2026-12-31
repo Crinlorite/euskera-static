@@ -113,7 +113,7 @@ To ask **where is...?** we use:
 - **Non zaude?** — Where are you?
 - **Non nago?** — Where am I?
 
-The verb is **egon** ("to be"), which you already saw in greetings. Remember the forms:
+The verb is **egon** ("to be"), which you already saw in unit 3. Remember the forms:
 
 | Person | Form |
 |---|---|

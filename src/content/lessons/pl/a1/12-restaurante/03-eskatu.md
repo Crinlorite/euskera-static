@@ -88,7 +88,7 @@ Kelner zacznie od jednego z tych zwrotów:
 
 ## Układanie zamówienia
 
-Aby uporządkować zamówienie, mamy trzy bardzo przydatne zwroty:
+Aby uporządkować zamówienie, mamy cztery bardzo przydatne zwroty:
 
 | Baskijski | Polski |
 |---|---|

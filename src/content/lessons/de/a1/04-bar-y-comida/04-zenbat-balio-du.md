@@ -115,7 +115,7 @@ Um auf Baskisch nach Preisen zu fragen und zu verstehen, was man dir beim Bezahl
 | *Zenbat balio du?* | Was kostet das? |
 | *Zenbat da?* | Wie viel ist es? |
 | *Zenbat dira denera?* | Wie viel macht das zusammen? |
-| *Pagatu daiteke?* | Kann man zahlen? |
+| *Paga daiteke?* | Kann man zahlen? |
 
 > **Zenbat** bedeutet „wie viel / wie viele“ — das hast du schon bei *Zenbat urte dituzu?* („Wie alt bist du?“) gesehen. **Balio du** = „wert sein / kosten“.
 

@@ -108,7 +108,7 @@ Zanim zaczniemy mówić o planach i harmonogramach, powtórzmy dni tygodnia i na
 | *larunbata* | sobota | larun + bata |
 | *igandea* | niedziela | historyczny dzień świąteczny |
 
-> **Wskazówka do zapamiętania:** słowo **aste** (tydzień) pojawia się na początku dni roboczych. *Astelehen-, astearte-, asteazken-* prawie odliczają na głos początek, środek i koniec tygodnia.
+> **Wskazówka do zapamiętania:** słowo **aste** (tydzień) pojawia się na początku nazw trzech pierwszych dni. *Astelehen-, astearte-, asteazken-* prawie odliczają na głos początek, środek i koniec tygodnia.
 
 ## Jak powiedzieć „w poniedziałek” — przyrostek `-(e)an`
 

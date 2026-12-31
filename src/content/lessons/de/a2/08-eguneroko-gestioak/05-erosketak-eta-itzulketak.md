@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Kann ich diese Hose anprobieren? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = anprobieren. Mit Ahalera: probatu **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: „praka“ steht im Baskischen im Plural, auch wenn es nur eine Hose ist)."
+  explanation: "*Probatu* = anprobieren. Mit Ahalera: proba **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: „praka“ steht im Baskischen im Plural, auch wenn es nur eine Hose ist)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Es ist mir zu klein; ich möchte es umtauschen = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Kann ich es anprobieren?
   - eu: Ondo geratzen zait
     es: Es passt mir gut
@@ -93,7 +93,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 
 | Deutsch | Baskisch |
 |---|---|
-| Kann ich das anprobieren? | *Probatu dezaket?* |
+| Kann ich das anprobieren? | *Proba dezaket?* |
 | Die Umkleidekabine | *probagela* |
 | Die Größe | *neurria* |
 | Welche Größe trägst du? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 | Haben Sie es in einer anderen Farbe? | *Beste kolore batean baduzue?* |
 | Und in einer Nummer größer? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Achte auf das verkettete NOR-NORI-NORK: *itzuliko didazue* (ihr werdet es mir zu
 
 ## Die Zusammenfassung für die Hosentasche
 
-1. **Anprobieren**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* für die Größen.
+1. **Anprobieren**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* für die Größen.
 2. **Umtauschen**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Zurückgeben**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

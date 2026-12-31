@@ -49,7 +49,7 @@ exercises:
   explanation: Nor da? → ez dakit nor de**n**. *da* превращается в *den*.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
-  prompt: Спроси её, есть ли у неё время = galdetu iezaiozu ea denborarik ___.
+  prompt: Спроси её, есть ли у неё время = galde iezaiozu ea denborarik ___.
   answers:
   - duen
   - daukan

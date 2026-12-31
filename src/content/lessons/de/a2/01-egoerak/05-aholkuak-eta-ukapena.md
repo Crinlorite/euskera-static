@@ -117,7 +117,7 @@ In formelleren Texten oder wenn du das Verbot betonen möchtest, erscheint die F
 
 | Deutsch | Baskisch |
 |---|---|
-| Nimm das nicht | *Ez ezazu hartu hau* |
+| Nimm das nicht | *Ez ezazu har hau* |
 | Vergiss nicht | *Ez ezazu ahatz* |
 | Öffne nicht | *Ez ezazu ireki* |
 

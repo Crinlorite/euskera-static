@@ -79,7 +79,7 @@ exercises:
     es: Poszedłbym/Poszłabym
   - eu: Aberatsa banintz
     es: Gdybym był bogaty
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Gdybyśmy mieli/miały
 ---
 

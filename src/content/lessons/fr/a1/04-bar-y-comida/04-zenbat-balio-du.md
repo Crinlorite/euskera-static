@@ -115,7 +115,7 @@ Pour demander les prix en basque et comprendre ce qu'on te dit au moment de paye
 | *Zenbat balio du?* | Combien ça coûte ? |
 | *Zenbat da?* | Ça fait combien ? |
 | *Zenbat dira denera?* | Ça fait combien en tout ? |
-| *Pagatu daiteke?* | On peut payer ? |
+| *Paga daiteke?* | On peut payer ? |
 
 > **Zenbat** signifie « combien » — tu l'as déjà vu avec *Zenbat urte dituzu?* (« Quel âge as-tu ? »). **Balio du** = « vaut / coûte ».
 

@@ -117,7 +117,7 @@ Nei testi più formali o quando vuoi enfatizzare il divieto, appare la forma con
 
 | Italiano | Basco |
 |---|---|
-| Non prendere questo | *Ez ezazu hartu hau* |
+| Non prendere questo | *Ez ezazu har hau* |
 | Non dimenticare | *Ez ezazu ahatz* |
 | Non aprire | *Ez ezazu ireki* |
 

@@ -79,7 +79,7 @@ exercises:
     es: Anarie
   - eu: Aberatsa banintz
     es: Se jo siguesse ric
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: S'auéssem
 ---
 
@@ -88,7 +88,7 @@ Eth **condicionau** (*baldintza*) en basc a diuèrses formes. En A2 mos quedam d
 1. **Condicion reau (futur probable):** *se plò deman, non anarè*.
 2. **Condicion irreau (ipotèsi):** *s'auessa sòs, cromparia ua casa*.
 
-Aguesta leçon ei ua **introduccion**: n'as pro damb reconéisher es formes e produsir frases simples. Era unitat B1 ac aprigondís.
+Aguesta leçon ei ua **introduccion**: n'as pro damb reconéisher es formes e produsir frases simples. Eth nivèu B1 ac aprigondís.
 
 ## Tipe 1: condicion reau — *ba-* + present
 

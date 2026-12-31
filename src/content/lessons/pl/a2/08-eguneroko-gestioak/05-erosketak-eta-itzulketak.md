@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Czy mogę przymierzyć te spodnie? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = przymierzać. Z trybem *ahalera*: probatu **ditzaket** albo, z rdzenia, **proba ditzaket** (liczba mnoga: ubranie \"praka\" jest w liczbie mnogiej, tak jak polskie „spodnie”)."
+  explanation: "*Probatu* = przymierzać. Z trybem *ahalera*: proba **ditzaket** albo, z rdzenia, **proba ditzaket** (liczba mnoga: ubranie \"praka\" jest w liczbie mnogiej, tak jak polskie „spodnie”)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Jest na mnie za małe; chcę to wymienić = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Czy mogę to przymierzyć?
   - eu: Ondo geratzen zait
     es: Dobrze na mnie leży
@@ -93,7 +93,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 
 | Polski | Baskijski |
 |---|---|
-| Czy mogę to przymierzyć? | *Probatu dezaket?* |
+| Czy mogę to przymierzyć? | *Proba dezaket?* |
 | Przymierzalnia | *probagela* |
 | Rozmiar | *neurria* |
 | Jaki nosisz rozmiar? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Kupować umiesz już od poziomu A1. Ta lekcja to **poziom 2 w sklepie**: przymie
 | Macie to w innym kolorze? | *Beste kolore batean baduzue?* |
 | A o rozmiar większy? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Zwróć uwagę na połączony NOR-NORI-NORK: *itzuliko didazue* (zwrócicie mi t
 
 ## Podsumowanie w pigułce
 
-1. **Przymierzanie**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* dla rozmiarów.
+1. **Przymierzanie**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* dla rozmiarów.
 2. **Wymiana**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Zwrot**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

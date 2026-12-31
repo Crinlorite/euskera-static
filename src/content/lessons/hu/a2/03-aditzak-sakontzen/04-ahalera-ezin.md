@@ -187,4 +187,4 @@ Mindhárom együtt él. Az A2 szinten az első kettőt használd, és mindegyike
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Pedagógiai megjegyzés:** az A2 szinten a leghasznosabb, ha jól kezeled az *ezin dut* / *ezin naiz etorri* alakot a "nem tudok" jelentésre, és az *ahal duzu?* kérdést. Az ahalera alakjait (*dezaket, naiteke*) az olvasással fokozatosan beépíted. A B1 egység elmélyíti őket.
+> **Pedagógiai megjegyzés:** az A2 szinten a leghasznosabb, ha jól kezeled az *ezin dut* / *ezin naiz etorri* alakot a "nem tudok" jelentésre, és az *ahal duzu?* kérdést. Az ahalera alakjait (*dezaket, naiteke*) az olvasással fokozatosan beépíted. A B1 szint elmélyíti őket.

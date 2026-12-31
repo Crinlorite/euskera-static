@@ -117,7 +117,7 @@ Em textos mais formais ou quando você quer enfatizar a proibição, aparece a f
 
 | Português | Basco |
 |---|---|
-| Não tome isto | *Ez ezazu hartu hau* |
+| Não tome isto | *Ez ezazu har hau* |
 | Não esqueça | *Ez ezazu ahatz* |
 | Não abra | *Ez ezazu ireki* |
 

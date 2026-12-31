@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" signifie…'
   options:
-  - Je t'ai donné un livre
+  - Je t'ai donné les livres
   - Je lui ai donné un livre
   - Je t'ai donné le livre
   - Il t'a donné un livre
@@ -91,7 +91,7 @@ C'est le verbe le plus complexe du basque, mais au niveau A2, il te suffit de ma
 
 > **partizipioa + d-i-NORI-NORK**
 
-L'auxiliaire a trois marques internes :
+L'auxiliaire a quatre marques internes :
 
 - **d-** au début (présent).
 - **-i-** centrale (c'est la "racine" du NOR-NORI-NORK).

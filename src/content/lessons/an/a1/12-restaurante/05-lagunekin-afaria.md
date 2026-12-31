@@ -192,4 +192,4 @@ Demandar, ya con todas as piezas:
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Nota cultural:** a formula *On egin!* se fa servir tamién si pasas a o canto de chent que ye minchando en un puesto publico (terraza, frutería, cualsiquier puesto). Ye un chesto educau muito tipico que conviene sentir y tornar: a respuesta natural ye *Eskerrik asko!*.
+> **Nota cultural:** a formula *On egin!* se fa servir tamién si pasas a o canto de chent que ye minchando en un puesto publico (terraza, parque, cualsiquier puesto). Ye un chesto educau muito tipico que conviene sentir y tornar: a respuesta natural ye *Eskerrik asko!*.

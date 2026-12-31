@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "هل يمكنني تجربة هذا البنطال؟ = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = يجرّب. مع صيغة الإمكانية (ahalera): probatu **ditzaket** أو، مع الجذر، **proba ditzaket** (بصيغة الجمع: كلمة \"praka\" تأتي بصيغة الجمع)."
+  explanation: "*Probatu* = يجرّب. مع صيغة الإمكانية (ahalera): proba **ditzaket** أو، مع الجذر، **proba ditzaket** (بصيغة الجمع: كلمة \"praka\" تأتي بصيغة الجمع)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: إنه صغير عليّ؛ أريد تغييره = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: هل يمكنني تجربته؟
   - eu: Ondo geratzen zait
     es: يناسبني جيدًا
@@ -93,7 +93,7 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| هل يمكنني تجربته؟ | *Probatu dezaket?* |
+| هل يمكنني تجربته؟ | *Proba dezaket?* |
 | غرفة القياس | *probagela* |
 | المقاس | *neurria* |
 | ما هو مقاسك؟ | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ exercises:
 | هل لديكم منه بلون آخر؟ | *Beste kolore batean baduzue?* |
 | وفي مقاس أكبر؟ | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ exercises:
 
 ## ملخص الجيب
 
-1. **للتجربة**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* للمقاسات.
+1. **للتجربة**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* للمقاسات.
 2. **للتغيير**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **للإرجاع**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

@@ -113,7 +113,7 @@ Aby zapytać **gdzie jest…?**, używamy:
 - **Non zaude?** — Gdzie jesteś (ty)?
 - **Non nago?** — Gdzie jestem?
 
-Czasownikiem jest **egon** („być”, „znajdować się”), który już znasz z powitań. Przypomnij sobie formy:
+Czasownikiem jest **egon** („być”, „znajdować się”), który już znasz z rozdziału 3. Przypomnij sobie formy:
 
 | Osoba | Forma |
 |---|---|

@@ -187,4 +187,4 @@ Alle drei existieren nebeneinander. Auf A2-Niveau solltest du die ersten beiden 
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Pädagogischer Hinweis:** Auf A2-Niveau ist es am nützlichsten, *ezin dut* / *ezin naiz etorri* für „ich kann nicht“ und *ahal duzu?* für Fragen gut zu beherrschen. Die Formen der ahalera (*dezaket, naiteke*) wirst du durch das Lesen verinnerlichen. Die B1-Einheit vertieft sie.
+> **Pädagogischer Hinweis:** Auf A2-Niveau ist es am nützlichsten, *ezin dut* / *ezin naiz etorri* für „ich kann nicht“ und *ahal duzu?* für Fragen gut zu beherrschen. Die Formen der ahalera (*dezaket, naiteke*) wirst du durch das Lesen verinnerlichen. Die Stufe B1 vertieft sie.

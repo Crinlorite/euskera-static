@@ -187,4 +187,4 @@ ahalera 的否定形式有它自己的专用词：**ezin**。
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **教学提示**：在A2级别，最有用的是熟练掌握用 *ezin dut* / *ezin naiz etorri* 表达“我不能”，以及用 *ahal duzu?* 进行提问。ahalera 形式 (*dezaket, naiteke*) 你将通过阅读逐渐掌握。B1单元会对此进行深入讲解。
+> **教学提示**：在A2级别，最有用的是熟练掌握用 *ezin dut* / *ezin naiz etorri* 表达“我不能”，以及用 *ahal duzu?* 进行提问。ahalera 形式 (*dezaket, naiteke*) 你将通过阅读逐渐掌握。B1级别会对此进行深入讲解。

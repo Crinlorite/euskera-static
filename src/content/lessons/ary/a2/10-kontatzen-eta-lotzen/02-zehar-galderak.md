@@ -49,7 +49,7 @@ exercises:
   explanation: Nor da? → ez dakit nor de**n**. الـ da كتولّي den.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
-  prompt: سولها واش عندها الوقت = galdetu iezaiozu ea denborarik ___.
+  prompt: سولها واش عندها الوقت = galde iezaiozu ea denborarik ___.
   answers:
   - duen
   - daukan

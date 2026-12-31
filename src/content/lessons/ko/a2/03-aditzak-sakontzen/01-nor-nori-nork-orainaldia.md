@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut"의 의미는…'
   options:
-  - 너에게 책 한 권을 주었다
+  - 너에게 그 책들을 주었다
   - 그에게 책 한 권을 주었다
   - 너에게 그 책을 주었다
   - 그가 너에게 책 한 권을 주었다
@@ -91,7 +91,7 @@ exercises:
 
 > **partizipioa + d-i-NORI-NORK**
 
-조동사는 세 개의 내부 표시를 가집니다:
+조동사는 네 개의 내부 표시를 가집니다:
 
 - 맨 앞의 **d-** (현재).
 - 중앙의 **-i-** (NOR-NORI-NORK의 "어근"입니다).

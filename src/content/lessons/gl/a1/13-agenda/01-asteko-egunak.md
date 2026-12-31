@@ -108,7 +108,7 @@ Antes de falar de plans e axenda, repasamos os días da semana e aprendemos a as
 | *larunbata* | sábado | larun + bata |
 | *igandea* | domingo | día festivo histórico |
 
-> **Pista de memoria:** a palabra **aste** (semana) aparece ao principio dos días laborais. *Astelehen-, astearte-, asteazken-* case contan en voz alta o principio, a metade e o final da semana.
+> **Pista de memoria:** a palabra **aste** (semana) aparece ao principio dos tres primeiros días. *Astelehen-, astearte-, asteazken-* case contan en voz alta o principio, a metade e o final da semana.
 
 ## Dicir "o luns" — sufixo `-(e)an`
 

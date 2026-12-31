@@ -113,7 +113,7 @@ Pentru a întreba **unde este…?** folosim:
 - **Non zaude?** — Unde ești (tu)?
 - **Non nago?** — Unde sunt eu?
 
-Verbul este **egon** („a fi/a se afla”), pe care l-ai văzut deja la saluturi. Reține formele:
+Verbul este **egon** („a fi/a se afla”), pe care l-ai văzut deja în unitatea 3. Reține formele:
 
 | Persoană | Formă |
 |---|---|

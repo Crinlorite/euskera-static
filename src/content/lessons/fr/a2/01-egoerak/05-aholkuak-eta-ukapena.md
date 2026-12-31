@@ -117,7 +117,7 @@ Dans les textes plus formels ou lorsque tu veux insister sur l'interdiction, la 
 
 | Français | Basque |
 |---|---|
-| Ne prends pas ceci | *Ez ezazu hartu hau* |
+| Ne prends pas ceci | *Ez ezazu har hau* |
 | N'oublie pas | *Ez ezazu ahatz* |
 | N'ouvre pas | *Ez ezazu ireki* |
 

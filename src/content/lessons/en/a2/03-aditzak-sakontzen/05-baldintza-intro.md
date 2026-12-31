@@ -79,7 +79,7 @@ exercises:
     es: I would go
   - eu: Aberatsa banintz
     es: If I were rich
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: If we had
 ---
 
@@ -88,7 +88,7 @@ The **conditional** (*baldintza*) in Basque has several forms. In A2, we'll stic
 1. **Real condition (probable future):** *if it rains tomorrow, I won't go*.
 2. **Unreal condition (hypothesis):** *if I had money, I would buy a house*.
 
-This lesson is an **introduction**: it's enough to recognize the forms and produce simple sentences. The B1 unit will delve deeper into it.
+This lesson is an **introduction**: it's enough to recognize the forms and produce simple sentences. Level B1 will delve deeper into it.
 
 ## Type 1: real condition — *ba-* + present
 

@@ -12,7 +12,7 @@ exercises:
   - id: ex-a2-ad1-mc1
     type: multiple-choice
     prompt: '"Liburua eman dizut" significa…'
-    options: ['Te he dado un libro', 'Le he dado un libro', 'Te he dado el libro', 'Te ha dado un libro']
+    options: ['Te he dado los libros', 'Le he dado un libro', 'Te he dado el libro', 'Te ha dado un libro']
     answer: 2
     explanation: '*Eman dizut* = "(yo) te lo he dado" — NOR-NORI-NORK: NOR = libro (lo), NORI = a ti (-zu), NORK = yo.'
   - id: ex-a2-ad1-mc2
@@ -62,7 +62,7 @@ Es el verbo más complejo del euskera, pero en A2 te basta con dominar los **pat
 
 > **partizipioa + d-i-NORI-NORK**
 
-El auxiliar tiene tres marcas internas:
+El auxiliar tiene cuatro marcas internas:
 
 - **d-** al principio (presente).
 - **-i-** central (es la "raíz" del NOR-NORI-NORK).

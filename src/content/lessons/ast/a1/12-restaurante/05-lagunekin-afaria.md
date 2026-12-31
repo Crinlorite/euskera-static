@@ -192,4 +192,4 @@ Pidir, yá con toles pieces:
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Nota cultural:** la fórmula *On egin!* úsase tamién si pases al llau de xente que ta comiendo nun sitiu públicu (terraza, frutería, cualquier sitiu). Ye un xestu educáu mui típicu que convién oyer y devolver: la respuesta natural ye *Eskerrik asko!*.
+> **Nota cultural:** la fórmula *On egin!* úsase tamién si pases al llau de xente que ta comiendo nun sitiu públicu (terraza, parque, cualquier sitiu). Ye un xestu educáu mui típicu que convién oyer y devolver: la respuesta natural ye *Eskerrik asko!*.

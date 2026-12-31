@@ -117,7 +117,7 @@ exercises:
 
 | 한국어 | 바스크어 |
 |---|---|
-| 이건 먹지 마 | *Ez ezazu hartu hau* |
+| 이건 먹지 마 | *Ez ezazu har hau* |
 | 잊지 마 | *Ez ezazu ahatz* |
 | 열지 마 | *Ez ezazu ireki* |
 

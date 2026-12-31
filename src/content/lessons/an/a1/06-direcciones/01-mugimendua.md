@@ -180,4 +180,4 @@ En basco, a mayoría d'os verbos se conchugan con un **auxiliar**: *jan dut* (he
 >
 > — *Enkargutan **dabil**, batetik bestera.* — Anda fendo recaus, d'un costau ta atro.
 
-> **Nota:** as formas sinteticas son una pieza central de l'A1. Memoriza-las en bloques de 2 (ni/zu) u de 3 (gu/zuek/haiek) cantando, escribindo, repetindo. A inversión ya vendrá sola con a practica.
+> **Nota:** as formas sinteticas son una pieza central de l'A1. Memoriza-las en bloques de 2 (ni/zu) u de 3 (gu/zuek/haiek) cantando, escribindo, repetindo. A soltura ya vendrá sola con a practica.

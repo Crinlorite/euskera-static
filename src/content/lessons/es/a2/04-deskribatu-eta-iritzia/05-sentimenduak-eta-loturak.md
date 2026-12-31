@@ -96,7 +96,7 @@ Algunos sentimientos profundos van con *izan*:
 
 ## Sentimientos con *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
-Una fórmula muy euskara: el sentimiento "te da":
+Una fórmula muy del euskera: el sentimiento "te da":
 
 | Castellano | Euskera |
 |---|---|

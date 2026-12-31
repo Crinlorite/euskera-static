@@ -115,7 +115,7 @@ Aby pytać o ceny po baskijsku i rozumieć, co do ciebie mówią przy płaceniu,
 | *Zenbat balio du?* | Ile kosztuje? |
 | *Zenbat da?* | Ile to jest? |
 | *Zenbat dira denera?* | Ile to jest w sumie? |
-| *Pagatu daiteke?* | Można zapłacić? |
+| *Paga daiteke?* | Można zapłacić? |
 
 > **Zenbat** to „ile” — już to widziałeś/aś w *Zenbat urte dituzu?* („Ile masz lat?”). **Balio du** = „kosztuje”.
 

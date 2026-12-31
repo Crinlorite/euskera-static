@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" maanaam mooy…'
   options:
-  - Jox naa la benn téere
+  - Jox naa la téere yi
   - Jox naa moom benn téere
   - Jox naa la téere bi
   - Jox na la benn téere
@@ -91,7 +91,7 @@ Jëf bi gën a jafe ci euskera la. Waaye ci A2, doy na nga xam modeelu kàddu yi
 
 > **partizipioa + d-i-NORI-NORK**
 
-Jëf ju taxaw (auxiliaire) bi am na ñetti màndarga ci biir:
+Jëf ju taxaw (auxiliaire) bi am na ñeenti màndarga ci biir:
 
 - **d-** ci ndoortel (prezan, présent).
 - **-i-** ci digg (mooy reen, racine, bu NOR-NORI-NORK).

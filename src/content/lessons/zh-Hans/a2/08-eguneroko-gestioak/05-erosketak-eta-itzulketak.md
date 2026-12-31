@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "“我可以试穿这条裤子吗？” = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = 试穿。使用情态动词（ahalera）：probatu **ditzaket**，或用词根 **proba ditzaket**（复数形式：“praka”这个词是复数）。"
+  explanation: "*Probatu* = 试穿。使用情态动词（ahalera）：proba **ditzaket**，或用词根 **proba ditzaket**（复数形式：“praka”这个词是复数）。"
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: “我穿着小了；我想换一下” = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: 我可以试穿一下吗？
   - eu: Ondo geratzen zait
     es: 我穿着合身
@@ -93,7 +93,7 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 我可以试穿一下吗？ | *Probatu dezaket?* |
+| 我可以试穿一下吗？ | *Proba dezaket?* |
 | 试衣间 | *probagela* |
 | 尺码 | *neurria* |
 | 你穿什么尺码？ | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ exercises:
 | 你们有其他颜色的吗？ | *Beste kolore batean baduzue?* |
 | 那有大一码的吗？ | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ exercises:
 
 ## 口袋总结
 
-1. **试穿**：*Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* 用于尺码。
+1. **试穿**：*Proba dezaket? → Ondo/gaizki geratzen zait → -egi* 用于尺码。
 2. **换货**：*Aldatu nahi dut*（+ *beste neurri/kolore batean*）。
 3. **退货**：*Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

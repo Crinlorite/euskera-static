@@ -192,4 +192,4 @@ Zamawianie, łącząc wszystkie elementy:
 5. Płacenie:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Wskazówka kulturowa:** formuły *On egin!* używa się również, gdy przechodzisz obok osób jedzących w miejscu publicznym (na tarasie, w warzywniaku, w dowolnym miejscu). To bardzo typowy uprzejmy gest, który warto znać i odwzajemniać: naturalną odpowiedzią jest *Eskerrik asko!*.
+> **Wskazówka kulturowa:** formuły *On egin!* używa się również, gdy przechodzisz obok osób jedzących w miejscu publicznym (na tarasie, w parku, w dowolnym miejscu). To bardzo typowy uprzejmy gest, który warto znać i odwzajemniać: naturalną odpowiedzią jest *Eskerrik asko!*.

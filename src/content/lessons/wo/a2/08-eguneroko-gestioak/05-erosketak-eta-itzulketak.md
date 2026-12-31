@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Mën naa natt pàntaloŋ yii? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = natt. Ak ahalera: probatu **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
+  explanation: "*Probatu* = natt. Ak ahalera: proba **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Tuuti na ma; bëgg naa ko soppi = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Mën naa ko natt?
   - eu: Ondo geratzen zait
     es: Jekk na ma
@@ -93,7 +93,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex 
 
 | Wolof | Euskera |
 |---|---|
-| Mën naa ko natt? | *Probatu dezaket?* |
+| Mën naa ko natt? | *Proba dezaket?* |
 | Néegu natt | *probagela* |
 | Dayo bi | *neurria* |
 | Ban dayo ngay jëfandikoo? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex 
 | Am ngeen ko ci beneen melo? | *Beste kolore batean baduzue?* |
 | Ak ci dayo bu gën a mag? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Xoolal NOR-NORI-NORK yu lëkkaloo: *itzuliko didazue* (dingeen ma ko delloo), *i
 
 ## Dajale bu saaku
 
-1. **Natt**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* ngir dayo yi.
+1. **Natt**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* ngir dayo yi.
 2. **Soppi**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Delloo**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

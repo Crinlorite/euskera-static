@@ -80,7 +80,7 @@ Saber pedir cantidades concretas es la diferencia entre "una manzana" y "un kilo
 | *botila bat ardo* | una botella de vino |
 | *lata bat tomate* | una lata de tomate |
 
-> **Atención:** el producto va **sin artículo** (*sagar*, no *sagarra*). Esto es distinto del castellano y se aprende con la práctica.
+> **Atención:** el producto va **sin artículo** (*sagar*, no *sagarra*). A diferencia del castellano, tampoco lleva "de"; se aprende con la práctica.
 
 ## El número antes, el producto después
 

@@ -60,7 +60,7 @@ Comparar es uno de los actos más cotidianos del lenguaje: *este es más grande 
 > **X baino Y-AGO(A)**
 
 - **baino** equivale a "que" y va justo detrás del segundo término de la comparación (X): *Olatz **baino** altuagoa* = más alto que Olatz.
-- **-ago** se añade al adjetivo o adverbio (como el "-er" inglés o la marca de comparativo del castellano).
+- **-ago** se añade al adjetivo o adverbio (como el "-er" inglés; el castellano, en cambio, pone "más" delante).
 - Si va con sustantivo determinado, el adjetivo lleva su **-a** habitual: *altuago**a***.
 
 | Castellano | Euskera |

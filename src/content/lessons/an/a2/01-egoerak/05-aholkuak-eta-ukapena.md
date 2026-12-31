@@ -117,7 +117,7 @@ En textos más formals u cuan quiers enfatizar a prohibición, amaneix a forma c
 
 | Aragonés | Basco |
 |---|---|
-| No prengas isto | *Ez ezazu hartu hau* |
+| No prengas isto | *Ez ezazu har hau* |
 | No xublides | *Ez ezazu ahatz* |
 | No ubras | *Ez ezazu ireki* |
 

@@ -88,7 +88,7 @@ Serwëer bi dina tàmbali ak benn ci yii:
 
 ## Dogal laaj bi
 
-Ngir dogal li nga laaj, am na ñetti kàddu yu am solo:
+Ngir dogal li nga laaj, am na ñeenti kàddu yu am solo:
 
 | Euskera | Wolof |
 |---|---|

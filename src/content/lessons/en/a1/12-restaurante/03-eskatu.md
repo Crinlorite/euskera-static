@@ -88,7 +88,7 @@ The waiter will likely start with one of these:
 
 ## Structuring your order
 
-To organize your order, there are three very useful phrases:
+To organize your order, there are four very useful phrases:
 
 | Basque | English |
 |---|---|

@@ -25,7 +25,7 @@ exercises:
     type: fill-in-blank
     prompt: '"¿Puedo pagar con tarjeta?" = Txartelaz ___ dezaket?'
     answers: [ordain, ordaindu, paga, pagatu]
-    explanation: '*Ordaindu* — pagar. *Ordain dezaket?* — "¿puedo pagar?". También vale *ordaindu dezaket*.'
+    explanation: '*Ordaindu* — pagar. *Ordain dezaket?* — "¿puedo pagar?".'
   - id: ex-kont-fb2
     type: fill-in-blank
     prompt: '"No tengo cambio" = Ez ___ kanbiorik.'

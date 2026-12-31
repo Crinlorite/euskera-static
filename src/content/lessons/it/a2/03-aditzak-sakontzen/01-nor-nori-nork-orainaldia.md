@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" significa…'
   options:
-  - Ti ho dato un libro
+  - Ti ho dato i libri
   - Gli ho dato un libro
   - Ti ho dato il libro
   - Ti ha dato un libro
@@ -91,7 +91,7 @@ Il **NOR-NORI-NORK** è il verbo a **tre argomenti**: qualcuno (NORK) fa qualcos
 
 > **partizipioa + d-i-NORI-NORK**
 
-L'ausiliare ha tre marche interne:
+L'ausiliare ha quattro marche interne:
 
 - **d-** all'inizio (presente).
 - **-i-** centrale (è la "radice" del NOR-NORI-NORK).

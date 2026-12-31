@@ -115,7 +115,7 @@ Ngir laaj njëg ci euskera te dégg li ñu lay wax boo dee fey, soxla nga ñaari
 | *Zenbat balio du?* | Ñaata la njëg? |
 | *Zenbat da?* | Ñaata la? |
 | *Zenbat dira denera?* | Ñaata la lépp? |
-| *Pagatu daiteke?* | Ndax mën nañu fey? |
+| *Paga daiteke?* | Ndax mën nañu fey? |
 
 > **Zenbat** mooy "ñaata" — gis nga ko ak *Zenbat urte dituzu?* ("Ñaata at nga am?"). **Balio du** = "jar".
 

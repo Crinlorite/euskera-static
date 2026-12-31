@@ -113,7 +113,7 @@ Per preguntar **on és…?** fem servir:
 - **Non zaude?** — On ets (tu)?
 - **Non nago?** — On soc?
 
-El verb és **egon** ("estar"), que ja vas veure a les salutacions. Recorda les formes:
+El verb és **egon** ("estar"), que ja vas veure a la unitat 3. Recorda les formes:
 
 | Persona | Forma |
 |---|---|

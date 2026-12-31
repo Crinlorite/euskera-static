@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" means…'
   options:
-  - I have given you a book
+  - I have given you the books
   - I have given him/her a book
   - I have given you the book
   - He/she has given you a book
@@ -91,7 +91,7 @@ It's the most complex verb in Basque, but at the A2 level, it's enough to master
 
 > **partizipioa + d-i-NORI-NORK**
 
-The auxiliary has three internal markers:
+The auxiliary has four internal markers:
 
 - **d-** at the beginning (present tense).
 - **-i-** in the middle (it's the "root" of NOR-NORI-NORK).

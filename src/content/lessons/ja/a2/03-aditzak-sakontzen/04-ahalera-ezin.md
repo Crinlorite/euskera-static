@@ -187,4 +187,4 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **学習上の注意：** A2レベルでは、「できない」を表す *ezin dut* / *ezin naiz etorri* と、質問する際の *ahal duzu?* をうまく使いこなすことが最も役立ちます。ahalera の形（*dezaket, naiteke*）は、読解を通じて徐々に身につけていくでしょう。B1のユニットでさらに詳しく学びます。
+> **学習上の注意：** A2レベルでは、「できない」を表す *ezin dut* / *ezin naiz etorri* と、質問する際の *ahal duzu?* をうまく使いこなすことが最も役立ちます。ahalera の形（*dezaket, naiteke*）は、読解を通じて徐々に身につけていくでしょう。B1レベルでさらに詳しく学びます。

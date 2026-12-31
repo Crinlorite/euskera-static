@@ -108,7 +108,7 @@ Abans de parlar de plans i agenda, repassem els dies de la setmana i aprenem a a
 | *larunbata* | dissabte | larun + bata |
 | *igandea* | diumenge | dia festiu històric |
 
-> **Pista de memòria:** la paraula **aste** (setmana) apareix al principi dels dies feiners. *Astelehen-, astearte-, asteazken-* gairebé compten en veu alta el principi, la meitat i el final de la setmana.
+> **Pista de memòria:** la paraula **aste** (setmana) apareix al principi dels tres primers dies. *Astelehen-, astearte-, asteazken-* gairebé compten en veu alta el principi, la meitat i el final de la setmana.
 
 ## Dir "dilluns" — sufix `-(e)an`
 

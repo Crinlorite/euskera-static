@@ -187,4 +187,4 @@ Totes tres conviuen. En A2 produsís es dues prumères e reconeish-les totes.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nòta pedagogica:** en A2 çò de mès util ei saber emplegar ben *ezin dut* / *ezin naiz etorri* tà "non pòdi" e *ahal duzu?* tà demanar. Es formes d'ahalera (*dezaket, naiteke*) les anaràs integrant damb era lectura. Era unitat B1 les aprigondís.
+> **Nòta pedagogica:** en A2 çò de mès util ei saber emplegar ben *ezin dut* / *ezin naiz etorri* tà "non pòdi" e *ahal duzu?* tà demanar. Es formes d'ahalera (*dezaket, naiteke*) les anaràs integrant damb era lectura. Eth nivèu B1 les aprigondís.

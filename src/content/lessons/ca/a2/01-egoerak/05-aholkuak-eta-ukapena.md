@@ -117,7 +117,7 @@ En textos més formals o quan vols emfatitzar la prohibició, apareix la forma a
 
 | Català | Basc |
 |---|---|
-| No agafis això | *Ez ezazu hartu hau* |
+| No agafis això | *Ez ezazu har hau* |
 | No oblidis | *Ez ezazu ahatz* |
 | No obris | *Ez ezazu ireki* |
 

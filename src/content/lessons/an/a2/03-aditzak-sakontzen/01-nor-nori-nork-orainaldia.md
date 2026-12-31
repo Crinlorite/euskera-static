@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" significa…'
   options:
-  - T'he dau un libro
+  - T'he dau os libros
   - Le he dau un libro
   - T'he dau o libro
   - T'ha dau un libro
@@ -91,7 +91,7 @@ Ye o verbo más complexo d'o basco, pero en A2 en tiens prou con dominar os **pa
 
 > **partizipioa + d-i-NORI-NORK**
 
-L'auxiliar tiene tres marcas internas:
+L'auxiliar tiene quatre marcas internas:
 
 - **d-** a o prencipio (present).
 - **-i-** central (ye a "radiz" d'o NOR-NORI-NORK).

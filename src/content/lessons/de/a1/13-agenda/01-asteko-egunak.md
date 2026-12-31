@@ -108,7 +108,7 @@ Bevor wir über Pläne und Termine sprechen, wiederholen wir die Wochentage und 
 | *larunbata* | Samstag | larun + bata |
 | *igandea* | Sonntag | historischer Feiertag |
 
-> **Merkhilfe:** Das Wort **aste** (Woche) erscheint am Anfang der Arbeitstage. *Astelehen-, astearte-, asteazken-* zählen quasi den Anfang, die Mitte und das Ende der Woche laut auf.
+> **Merkhilfe:** Das Wort **aste** (Woche) erscheint am Anfang der ersten drei Tage. *Astelehen-, astearte-, asteazken-* zählen quasi den Anfang, die Mitte und das Ende der Woche laut auf.
 
 ## Wie man „am Montag“ sagt — Suffix `-(e)an`
 

@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Можно примерить эти брюки? = *praka hauek* ___ *ditzaket*?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = примерять. С ahalera: probatu **ditzaket** или, с основой, **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском)."
+  explanation: "*Probatu* = примерять. С ahalera: proba **ditzaket** или, с основой, **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Мне мало; я хочу обменять = *txiki geratzen zait;* ___ *nahi dut*.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Можно примерить?
   - eu: Ondo geratzen zait
     es: Мне хорошо сидит
@@ -93,7 +93,7 @@ exercises:
 
 | Русский | Баскский |
 |---|---|
-| Можно примерить? | *Probatu dezaket?* |
+| Можно примерить? | *Proba dezaket?* |
 | Примерочная | *probagela* |
 | Размер | *neurria* |
 | Какой у вас размер? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ exercises:
 | У вас есть в другом цвете? | *Beste kolore batean baduzue?* |
 | А на размер больше? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ exercises:
 
 ## Карманная шпаргалка
 
-1. **Примерить**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* для размеров.
+1. **Примерить**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* для размеров.
 2. **Обменять**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Вернуть**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" înseamnă…'
   options:
-  - Ți-am dat o carte
+  - Ți-am dat cărțile
   - I-am dat o carte
   - Ți-am dat cartea
   - Ți-a dat o carte
@@ -91,7 +91,7 @@ Este cel mai complex verb din limba bască, dar la nivelul A2 este suficient să
 
 > **partizipioa + d-i-NORI-NORK**
 
-Auxiliarul are trei mărci interne:
+Auxiliarul are patru mărci interne:
 
 - **d-** la început (prezent).
 - **-i-** central (este „rădăcina” lui NOR-NORI-NORK).

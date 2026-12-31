@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Felpróbálhatom ezt a nadrágot? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = (fel)próbálni. Ahalerával: probatu **ditzaket** vagy, a tővel, **proba ditzaket** (többes szám: a \"praka\" többes számban áll; a magyar „nadrág” viszont egyes számban)."
+  explanation: "*Probatu* = (fel)próbálni. Ahalerával: proba **ditzaket** vagy, a tővel, **proba ditzaket** (többes szám: a \"praka\" többes számban áll; a magyar „nadrág” viszont egyes számban)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Kicsi rám; ki szeretném cserélni = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Felpróbálhatom?
   - eu: Ondo geratzen zait
     es: Jól áll
@@ -93,7 +93,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 
 | Magyar | Baszk |
 |---|---|
-| Felpróbálhatom? | *Probatu dezaket?* |
+| Felpróbálhatom? | *Proba dezaket?* |
 | A próbafülke | *probagela* |
 | A méret | *neurria* |
 | Milyen méretet hordasz? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Vásárolni már az A1 óta tudsz. Ez a lecke a **bolt 2. szintje**: ruhát felp
 | Van más színben? | *Beste kolore batean baduzue?* |
 | És egy mérettel nagyobb? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Figyeld meg a láncolt NOR-NORI-NORK-ot: *itzuliko didazue* (visszaadjátok neke
 
 ## A zsebösszefoglaló
 
-1. **Felpróbálni**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* a méretekhez.
+1. **Felpróbálni**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* a méretekhez.
 2. **Cserélni**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Visszavinni**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

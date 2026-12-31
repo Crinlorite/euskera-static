@@ -187,4 +187,4 @@ exercises:
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **ملاحظة بيداغوجية:** فـ A2 أهم حاجة تتحكم مزيان فـ *ezin dut* / *ezin naiz etorri* لـ"ما نقدرش" و *ahal duzu?* باش تسول. أشكال ahalera (*dezaket, naiteke*) غادي تدخلها شوية بشوية مع القراية. وحدة B1 كتعمق فيها.
+> **ملاحظة بيداغوجية:** فـ A2 أهم حاجة تتحكم مزيان فـ *ezin dut* / *ezin naiz etorri* لـ"ما نقدرش" و *ahal duzu?* باش تسول. أشكال ahalera (*dezaket, naiteke*) غادي تدخلها شوية بشوية مع القراية. المستوى B1 كيتعمق فيها.

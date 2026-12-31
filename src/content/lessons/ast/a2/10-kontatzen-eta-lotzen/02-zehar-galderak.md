@@ -49,7 +49,7 @@ exercises:
   explanation: Nor da? → ez dakit nor de**n**. El da conviértese en den.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
-  prompt: Pregúnta-y (a ella) si tien tiempu = galdetu iezaiozu ea denborarik ___.
+  prompt: Pregúnta-y (a ella) si tien tiempu = galde iezaiozu ea denborarik ___.
   answers:
   - duen
   - daukan

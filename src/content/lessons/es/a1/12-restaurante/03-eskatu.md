@@ -70,7 +70,7 @@ El camarero abrirá con alguna de estas:
 
 ## Estructurar el pedido
 
-Para organizar lo que pides, hay tres marcadores muy útiles:
+Para organizar lo que pides, hay cuatro marcadores muy útiles:
 
 | Euskera | Castellano |
 |---|---|

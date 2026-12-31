@@ -117,7 +117,7 @@ En tèxtes mès formaus o quan vòs enfatizar era proïbicion, apareish era form
 
 | Aranés | Basc |
 |---|---|
-| Non prengues açò | *Ez ezazu hartu hau* |
+| Non prengues açò | *Ez ezazu har hau* |
 | Non desbrembes | *Ez ezazu ahatz* |
 | Non daurisques | *Ez ezazu ireki* |
 

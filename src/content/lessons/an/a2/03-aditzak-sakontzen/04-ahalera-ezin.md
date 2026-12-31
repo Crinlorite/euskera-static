@@ -187,4 +187,4 @@ As tres conviven. En A2 produz as dos primeras y reconoix todas.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagochica:** en A2 lo más útil ye manullar bien *ezin dut* / *ezin naiz etorri* pa "no puedo" y *ahal duzu?* pa preguntar. As formas d'ahalera (*dezaket, naiteke*) las irás integrando con a lectura. A unidat B1 las afonda.
+> **Nota pedagochica:** en A2 lo más útil ye manullar bien *ezin dut* / *ezin naiz etorri* pa "no puedo" y *ahal duzu?* pa preguntar. As formas d'ahalera (*dezaket, naiteke*) las irás integrando con a lectura. O libel B1 las afonda.

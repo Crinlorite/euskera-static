@@ -180,4 +180,4 @@ N'eusquera, la mayoría de los verbos conxúguense con un **auxiliar**: *jan dut
 >
 > — *Enkargutan **dabil**, batetik bestera.* — Anda faciendo recaos, d'un llau pa otru.
 
-> **Nota:** les formes sintétiques son un lladriyu central d'A1. Memorízales en bloques de 2 (ni/zu) o de 3 (gu/zuek/haiek) cantando, escribiendo, repitiendo. La inversión vendrá sola cola práutica.
+> **Nota:** les formes sintétiques son un lladriyu central d'A1. Memorízales en bloques de 2 (ni/zu) o de 3 (gu/zuek/haiek) cantando, escribiendo, repitiendo. La soltura vendrá sola cola práutica.

@@ -108,7 +108,7 @@ Avant de parler de projets et d'agenda, révisons les jours de la semaine et app
 | *larunbata* | samedi | larun + bata |
 | *igandea* | dimanche | jour férié historique |
 
-> **Astuce mnémonique :** le mot **aste** (semaine) apparaît au début des jours ouvrables. *Astelehen-, astearte-, asteazken-* énumèrent presque à voix haute le début, le milieu et la fin de la semaine.
+> **Astuce mnémonique :** le mot **aste** (semaine) apparaît au début des trois premiers jours. *Astelehen-, astearte-, asteazken-* énumèrent presque à voix haute le début, le milieu et la fin de la semaine.
 
 ## Dire "lundi" — suffixe `-(e)an`
 

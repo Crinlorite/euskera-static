@@ -49,7 +49,7 @@ exercises:
   explanation: Nor da? → ez dakit nor de**n**. Eth da se convertís en den.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
-  prompt: Demana-li (a era) s'a temps = galdetu iezaiozu ea denborarik ___.
+  prompt: Demana-li (a era) s'a temps = galde iezaiozu ea denborarik ___.
   answers:
   - duen
   - daukan

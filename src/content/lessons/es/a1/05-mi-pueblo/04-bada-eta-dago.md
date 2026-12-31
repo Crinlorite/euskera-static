@@ -106,7 +106,7 @@ Para decir **"no hay"** usamos el partitivo **`-rik`** sobre el sustantivo:
 | *Ez dago **kafetegirik**.* | No hay cafetería. |
 | *Ez dago **komun publikorik**.* | No hay aseos públicos. |
 
-> El sufijo **`-rik`** (o `-ik` tras consonante) es el "partitivo": marca un sustantivo indefinido en preguntas y negaciones. Lo veremos también con otros verbos (*Ez dut anaiarik* — "no tengo hermanos").
+> El sufijo **`-rik`** (o `-ik` tras consonante) es el "partitivo": marca un sustantivo indefinido en preguntas y negaciones. Lo veremos también con otros verbos (*Ez dut anaiarik* — "no tengo hermanos", varones).
 
 ## Cuando ya sabes que existe — pregunta por la ubicación
 

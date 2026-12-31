@@ -113,7 +113,7 @@ Um zu fragen, **wo ist...?**, verwenden wir:
 - **Non zaude?** — Wo bist du?
 - **Non nago?** — Wo bin ich?
 
-Das Verb ist **egon** („sein“), das du bereits bei den Begrüßungen gesehen hast. Erinnere dich an die Formen:
+Das Verb ist **egon** („sein“), das du bereits in Einheit 3 gesehen hast. Erinnere dich an die Formen:
 
 | Person | Form |
 |---|---|

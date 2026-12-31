@@ -79,7 +79,7 @@ exercises:
     es: Бих отишъл
   - eu: Aberatsa banintz
     es: Ако бях богат
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Ако имахме
 ---
 

@@ -187,4 +187,4 @@ Les tres conviven. N'A2 produz les dos primeres y reconoz toes.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagóxica:** n'A2 lo más útil ye remanar bien *ezin dut* / *ezin naiz etorri* pa "nun puedo" y *ahal duzu?* pa preguntar. Les formes d'ahalera (*dezaket, naiteke*) dirás integrándoles cola llectura. La unidá B1 afonda nelles.
+> **Nota pedagóxica:** n'A2 lo más útil ye remanar bien *ezin dut* / *ezin naiz etorri* pa "nun puedo" y *ahal duzu?* pa preguntar. Les formes d'ahalera (*dezaket, naiteke*) dirás integrándoles cola llectura. El nivel B1 afonda nelles.

@@ -82,7 +82,7 @@ El café es probablemente lo que más vas a pedir. Tiene varias formas:
 | *infusioa* | infusión |
 | *tea* | té |
 
-> *Kafesne* literalmente significa "café-leche". El euskera forma muchas palabras compuestas así, sin guión y con la palabra principal al final.
+> *Kafesne* literalmente significa "café-leche". El euskera forma muchas palabras compuestas así, sin guion y con la palabra principal al final.
 
 ## Otras bebidas
 

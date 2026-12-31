@@ -79,7 +79,7 @@ exercises:
     es: Elmennék
   - eu: Aberatsa banintz
     es: Ha gazdag lennék
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Ha nekünk lenne
 ---
 
@@ -88,7 +88,7 @@ A **feltételes módnak** (*baldintza*) baszkul több formája van. Az A2 szinte
 1. **Valós feltétel (valószínű jövő):** *ha holnap esik, nem megyek el*.
 2. **Nem valós feltétel (feltevés):** *ha lenne pénzem, vennék egy házat*.
 
-Ez a lecke **bevezetés**: elég, ha felismered az alakokat, és egyszerű mondatokat alkotsz. A B1 egység elmélyíti.
+Ez a lecke **bevezetés**: elég, ha felismered az alakokat, és egyszerű mondatokat alkotsz. A B1 szint elmélyíti.
 
 ## 1. típus: valós feltétel — *ba-* + jelen idő
 

@@ -113,7 +113,7 @@ Entà preguntar **a on ei…?** emplegam:
 - **Non zaude?** — A on ès (tu)?
 - **Non nago?** — A on sò?
 
-Eth vèrb ei **egon** ("èster"), que ja vederes enes salutacions. Bremba-te des formes:
+Eth vèrb ei **egon** ("èster"), que ja vederes ena unitat 3. Bremba-te des formes:
 
 | Persona | Forma |
 |---|---|

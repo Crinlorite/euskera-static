@@ -88,7 +88,7 @@ O garçom começará com uma destas perguntas:
 
 ## Estruturar o pedido
 
-Para organizar o que você pede, existem três marcadores muito úteis:
+Para organizar o que você pede, existem quatro marcadores muito úteis:
 
 | Basco | Português |
 |---|---|

@@ -49,7 +49,7 @@ exercises:
   explanation: Nor da? → ez dakit nor de**n**. da가 den으로 바뀝니다.
 - id: ex-a2-ko2-fb2
   type: fill-in-blank
-  prompt: 그녀에게 시간이 있는지 물어보세요 = galdetu iezaiozu ea denborarik ___.
+  prompt: 그녀에게 시간이 있는지 물어보세요 = galde iezaiozu ea denborarik ___.
   answers:
   - duen
   - daukan

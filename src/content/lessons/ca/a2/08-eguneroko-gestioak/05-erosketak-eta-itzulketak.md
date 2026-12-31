@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Puc emprovar-me aquests pantalons? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = emprovar-se. Amb l'ahalera: probatu **ditzaket** o, amb l'arrel, **proba ditzaket** (plural: la paraula \"praka\" va en plural, com en català)."
+  explanation: "*Probatu* = emprovar-se. Amb l'ahalera: proba **ditzaket** o, amb l'arrel, **proba ditzaket** (plural: la paraula \"praka\" va en plural, com en català)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Em queda petit; vull canviar-ho = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: M'ho puc emprovar?
   - eu: Ondo geratzen zait
     es: Em queda bé
@@ -93,7 +93,7 @@ Comprar ja en sabies des de l'A1. Aquesta lliçó és el **nivell 2 de botiga**:
 
 | Català | Basc |
 |---|---|
-| M'ho puc emprovar? | *Probatu dezaket?* |
+| M'ho puc emprovar? | *Proba dezaket?* |
 | L'emprovador | *probagela* |
 | La talla | *neurria* |
 | Quina talla fas servir? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ Comprar ja en sabies des de l'A1. Aquesta lliçó és el **nivell 2 de botiga**:
 | El teniu en un altre color? | *Beste kolore batean baduzue?* |
 | I en una talla més? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Fixa't en el NOR-NORI-NORK encadenat: *itzuliko didazue* (m'ho tornareu), *itzul
 
 ## El resum de butxaca
 
-1. **Emprovar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* per a les talles.
+1. **Emprovar**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* per a les talles.
 2. **Canviar**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Tornar**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

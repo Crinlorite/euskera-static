@@ -115,7 +115,7 @@ Pa preguntar precios en basco y entender lo que te dicen cuan te cobran, amenist
 | *Zenbat balio du?* | Cuánto cuesta? |
 | *Zenbat da?* | Cuánto ye? |
 | *Zenbat dira denera?* | Cuánto ye en total? |
-| *Pagatu daiteke?* | Se puede pagar? |
+| *Paga daiteke?* | Se puede pagar? |
 
 > **Zenbat** ye "cuánto / cuántos" — ya lo viés con *Zenbat urte dituzu?* ("Cuántos anyos tiens?"). **Balio du** = "vale / cuesta".
 

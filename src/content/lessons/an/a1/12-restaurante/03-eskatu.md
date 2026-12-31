@@ -88,7 +88,7 @@ O cambrero ubrirá con bella d'istas:
 
 ## Estructurar a comanda
 
-Pa organizar o que demandas, bi ha tres marcadors muito útils:
+Pa organizar o que demandas, bi ha quatre marcadors muito útils:
 
 | Basco | Aragonés |
 |---|---|

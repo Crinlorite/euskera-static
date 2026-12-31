@@ -178,7 +178,7 @@ Para expressar **causa** ("porque"), você tem duas opções:
 | Porque é importante | *…, **zeren** garrantzitsua baita* |
 | …, já que veio | *…, **zeren** etorri baita* |
 
-> É a forma "romana" de causa, mais formal ou jornalística. Na fala, prefere-se *-lako*.
+> É outra forma de dizer a causa, mais formal ou jornalística. Na fala, prefere-se *-lako*.
 
 ## Minidebate
 

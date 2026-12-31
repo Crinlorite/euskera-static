@@ -117,7 +117,7 @@ exercises:
 
 | الدارجة | الباسكية |
 |---|---|
-| ما تاخدش هادا | *Ez ezazu hartu hau* |
+| ما تاخدش هادا | *Ez ezazu har hau* |
 | ما تنساش | *Ez ezazu ahatz* |
 | ما تحلش | *Ez ezazu ireki* |
 

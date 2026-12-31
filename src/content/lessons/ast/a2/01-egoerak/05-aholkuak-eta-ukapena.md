@@ -117,7 +117,7 @@ En testos más formales o cuando quies enfatizar la prohibición, apaez la forma
 
 | Asturianu | Eusquera |
 |---|---|
-| Nun tomes esto | *Ez ezazu hartu hau* |
+| Nun tomes esto | *Ez ezazu har hau* |
 | Nun escaezas | *Ez ezazu ahatz* |
 | Nun abras | *Ez ezazu ireki* |
 

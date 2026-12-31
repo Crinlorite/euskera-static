@@ -117,7 +117,7 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 不要拿这个 | *Ez ezazu hartu hau* |
+| 不要拿这个 | *Ez ezazu har hau* |
 | 不要忘记 | *Ez ezazu ahatz* |
 | 不要打开 | *Ez ezazu ireki* |
 

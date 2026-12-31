@@ -14,7 +14,7 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" vol dir…'
   options:
-  - T'he donat un llibre
+  - T'he donat els llibres
   - Li he donat un llibre
   - T'he donat el llibre
   - T'ha donat un llibre
@@ -91,7 +91,7 @@ El **NOR-NORI-NORK** és el verb de **tres arguments**: algú (NORK) fa alguna c
 
 > **partizipioa + d-i-NORI-NORK**
 
-L'auxiliar té tres marques internes:
+L'auxiliar té quatre marques internes:
 
 - **d-** al principi (present).
 - **-i-** central (és l'"arrel" del NOR-NORI-NORK).

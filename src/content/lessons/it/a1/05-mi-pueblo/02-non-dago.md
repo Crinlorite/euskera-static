@@ -113,7 +113,7 @@ Per chiedere **dov'è...?** usiamo:
 - **Non zaude?** — Dove sei (tu)?
 - **Non nago?** — Dove sono (io)?
 
-Il verbo è **egon** ("stare"), che hai già visto nei saluti. Ricorda le forme:
+Il verbo è **egon** ("stare"), che hai già visto nell'unità 3. Ricorda le forme:
 
 | Persona | Forma |
 |---|---|

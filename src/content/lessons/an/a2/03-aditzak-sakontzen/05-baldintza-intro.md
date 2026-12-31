@@ -79,7 +79,7 @@ exercises:
     es: Iría
   - eu: Aberatsa banintz
     es: Si yo fuese rico
-  - eu: Edukiko bagenu
+  - eu: Bagenu
     es: Si tenesemos
 ---
 
@@ -88,7 +88,7 @@ O **condicional** (*baldintza*) en basco tiene cuantas formas. En A2 nos quedamo
 1. **Condición reyal (futuro probable):** *si pleve manyana, no i iré*.
 2. **Condición irreal (hipotesi):** *si tenese diners, mercaría una casa*.
 
-Ista lección ye una **introducción**: en tiens prou con reconoixer as formas y producir frases sencillas. A unidat B1 l'afonda.
+Ista lección ye una **introducción**: en tiens prou con reconoixer as formas y producir frases sencillas. O libel B1 l'afonda.
 
 ## Tipo 1: condición reyal — *ba-* + present
 

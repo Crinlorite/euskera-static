@@ -117,7 +117,7 @@ Ci mbind yu tedd, walla boo bëggee dëgëral tere bi, anam ak *ezazu* di feeñ 
 
 | Wolof | Euskera |
 |---|---|
-| Bul jël lii | *Ez ezazu hartu hau* |
+| Bul jël lii | *Ez ezazu har hau* |
 | Bul fàtte | *Ez ezazu ahatz* |
 | Bul ubbi | *Ez ezazu ireki* |
 

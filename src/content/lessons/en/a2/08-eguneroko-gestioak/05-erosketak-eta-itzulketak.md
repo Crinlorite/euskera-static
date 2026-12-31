@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Can I try on these pants? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = to try on. With *ahalera* (the potential mood): probatu **ditzaket** or, with the root, **proba ditzaket** (plural: the garment \"praka\" is plural, just like \"trousers\" in English)."
+  explanation: "*Probatu* = to try on. With *ahalera* (the potential mood): proba **ditzaket** or, with the root, **proba ditzaket** (plural: the garment \"praka\" is plural, just like \"trousers\" in English)."
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: It's too small for me; I want to exchange it = txiki geratzen zait; ___ nahi dut.
@@ -73,7 +73,7 @@ exercises:
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Probatu dezaket?
+  - eu: Proba dezaket?
     es: Can I try it on?
   - eu: Ondo geratzen zait
     es: It fits me well
@@ -93,7 +93,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 
 | English | Basque |
 |---|---|
-| Can I try it on? | *Probatu dezaket?* |
+| Can I try it on? | *Proba dezaket?* |
 | The fitting room | *probagela* |
 | The size | *neurria* |
 | What size do you wear? | *Zein neurri erabiltzen duzu?* |
@@ -102,7 +102,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 | Do you have it in another color? | *Beste kolore batean baduzue?* |
 | And in a bigger size? | *Eta neurri bat handiagoan?* |
 
-> *— Praka hauek **probatu ditzaket**?*
+> *— Praka hauek **proba ditzaket**?*
 >
 > *— Noski, **probagela** hor atzean dago.*
 >
@@ -146,6 +146,6 @@ Notice the chained NOR-NORI-NORK: *itzuliko didazue* (you (pl.) will return it t
 
 ## The pocket summary
 
-1. **To try on**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* for sizes.
+1. **To try on**: *Proba dezaket? → Ondo/gaizki geratzen zait → -egi* for sizes.
 2. **To exchange**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **To return**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*
