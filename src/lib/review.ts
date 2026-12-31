@@ -130,6 +130,14 @@ export function nextDueDate(p: ProgressV1, index: LessonIndex, scope: ReviewScop
   return next;
 }
 
+/**
+ * Día en que toca repasar algo del ámbito: hoy si ya hay algo vencido, si no el
+ * siguiente vencimiento; '' si nada está en la cola (todo a la primera).
+ */
+export function reviewDay(p: ProgressV1, index: LessonIndex, scope: ReviewScope, today: string): string {
+  return countDue(p, index, scope, today) ? today : nextDueDate(p, index, scope, today);
+}
+
 /** Ejercicios que salieron de la cola tras acertarlos en todos los repasos. */
 export function countGraduated(p: ProgressV1, index: LessonIndex, scope: ReviewScope = { kind: 'all' }): number {
   let n = 0;

@@ -12,6 +12,8 @@
   import { GRADED_TYPES, lessonState, type LessonStateInfo } from '../../lib/lesson-state';
   import { haptic, requestReview } from '../../lib/platform';
   import { sitiosCorrecta } from '../../lib/opciones';
+  import { formatDayOrToday, todayKey } from '../../lib/dates';
+  import { reviewDay } from '../../lib/review';
   import { onMount, tick } from 'svelte';
   import { esRtl, type LocaleCode } from '../../i18n/config';
   import { euskeraEnTexto } from '../../lib/euskera-rtl';
@@ -61,6 +63,8 @@
   // desplazamiento, ni animación de la tarjeta).
   let wasComplete = false;
   let info: LessonStateInfo | null = null;
+  // Día en que toca repasar esta lección, según la cola del repaso; vacío si no hay nada en ella.
+  let repaso = '';
   // Reintento de los fallados: subconjunto en pantalla, resultados de la ronda
   // y contador que remonta los ejercicios limpios en cada ronda.
   let retryIds: string[] = [];
@@ -98,7 +102,10 @@
 
   /** Estado de la lección recalculado sobre el store (mismo cálculo que la barra lateral). */
   function refreshInfo() {
-    info = lessonState(getProgress().lessons[lessonKey], allIds, gradedIds);
+    const p = getProgress(), today = todayKey();
+    info = lessonState(p.lessons[lessonKey], allIds, gradedIds);
+    const dia = reviewDay(p, { [lessonKey]: { u: unitId, ex: allIds, g: gradedIds } }, { kind: 'lesson', lessonId: lessonKey }, today);
+    repaso = dia ? tf(locale, 'review.next', formatDayOrToday(locale, dia, today)) : '';
   }
 
   onMount(() => {
@@ -215,6 +222,7 @@
         {#if info.state === 'perfect'}<span class="done-badge">{t(locale, 'lesson.state.perfect')}</span>{/if}
       </p>
       {#if gradedIds.length}<p class="done-score">{tf(locale, 'lesson.summary.correct', correct, gradedIds.length)}</p>{/if}
+      {#if repaso}<p class="done-next">{repaso}</p>{/if}
       <!-- Sin aviso flotante ni temporizador: está donde mira el alumno y el
            aria-live de la tarjeta lo anuncia. -->
       {#if freshAchievements.length}
@@ -274,7 +282,7 @@
     background: var(--c-green-strong);
     color: #fff;
   }
-  .done-score { margin: 0; color: var(--c-text-muted); }
+  .done-score, .done-next { margin: 0; color: var(--c-text-muted); }
   .done-ach { display: grid; gap: var(--s-1); }
   .done-ach-h { margin: 0; font-size: var(--t-eyebrow); font-weight: 600; letter-spacing: var(--tr-wide); text-transform: uppercase; color: var(--c-green-strong); }
   .done-ach ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-1); font-size: 0.92rem; font-weight: 600; }

@@ -2,6 +2,7 @@
   import { t, tf, type StringKey } from '../../i18n/ui';
   import { esRtl, type LocaleCode } from '../../i18n/config';
   import { euskeraEnTexto } from '../../lib/euskera-rtl';
+  import { idiomaDeFecha } from '../../lib/dates';
   import { onMount } from 'svelte';
   import { buildCatalog, evaluate, type Achievement, type AchievementCategory } from '../../lib/achievements';
   import { achievementDesc, achievementTitle } from '../../lib/achievement-text';
@@ -140,7 +141,7 @@
     try {
       const d = new Date(iso);
       // Locale del usuario para fechas, pero sin hora — solo día.
-      return d.toLocaleDateString(locale, { year: 'numeric', month: 'short', day: 'numeric' });
+      return d.toLocaleDateString(idiomaDeFecha(locale), { year: 'numeric', month: 'short', day: 'numeric' });
     } catch {
       return iso.slice(0, 10);
     }

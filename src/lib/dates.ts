@@ -42,10 +42,26 @@ export function weekStart(key: string): string {
   return addDays(key, -dow);
 }
 
+/** Idiomas que el navegador no conoce: sin esto, la fecha salía en el idioma del navegador. */
+const RESPALDO: Record<string, string> = { an: 'es', ast: 'es', oc: 'ca', ary: 'ar-MA', wo: 'fr' };
+/** Etiquetas para `Intl`, por orden de preferencia. */
+export const idiomaDeFecha = (locale: string): string[] => (RESPALDO[locale] ? [locale, RESPALDO[locale]] : [locale]);
+
+const HOY: Record<string, string> = {
+  es: 'hoy', ca: 'avui', gl: 'hoxe', oc: 'aué', ast: 'güei', an: 'hue', en: 'today', ar: 'اليوم', ary: 'اليوم',
+  fr: 'aujourd’hui', ro: 'azi', 'pt-BR': 'hoje', de: 'heute', it: 'oggi', ru: 'сегодня', pl: 'dziś',
+  'zh-Hans': '今天', ja: '今日', ko: '오늘', hu: 'ma', bg: 'днес', wo: 'tey',
+};
+
+/** «hoy» si es hoy; si no, el día en largo. */
+export function formatDayOrToday(locale: string, key: string, today: string): string {
+  return key === today && HOY[locale] ? HOY[locale] : formatDayLong(locale, key);
+}
+
 /** «jueves, 5 de noviembre» en el idioma dado; la clave tal cual si el motor no puede (incluida ''). */
 export function formatDayLong(locale: string, key: string): string {
   try {
-    return new Intl.DateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long' }).format(keyToDate(key));
+    return new Intl.DateTimeFormat(idiomaDeFecha(locale), { weekday: 'long', day: 'numeric', month: 'long' }).format(keyToDate(key));
   } catch {
     return key;
   }

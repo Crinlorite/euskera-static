@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { addDays, daysBetween, formatDayLong, keyToDate, todayKey, weekStart } from './dates.ts';
+import { addDays, daysBetween, formatDayLong, formatDayOrToday, keyToDate, todayKey, weekStart } from './dates.ts';
+import { ACTIVE_LOCALES } from '../i18n/config.ts';
 
 // Los cambios de hora solo se notan con una zona que los tenga. Ejecutar también con
 //   TZ=Europe/Madrid node --test src/lib/dates.test.ts
@@ -96,4 +97,18 @@ test('formatDayLong sin fecha devuelve la cadena vacía', () => {
 
 test('formatDayLong con una clave que no es fecha la devuelve tal cual', () => {
   assert.equal(formatDayLong('es', 'x'), 'x');
+});
+
+test('en dariya y aragonés la fecha no sale en el idioma del navegador', () => {
+  assert.equal(formatDayLong('an', '2027-01-01'), formatDayLong('es', '2027-01-01'));
+  assert.equal(formatDayLong('ary', '2027-01-01'), formatDayLong('ar-MA', '2027-01-01'));
+});
+
+test('formatDayOrToday: «hoy» en los 22 idiomas; otro día, la fecha', () => {
+  for (const l of ACTIVE_LOCALES) {
+    const hoy = formatDayOrToday(l, '2027-01-01', '2027-01-01');
+    assert.ok(hoy && !/\d/.test(hoy), l);
+    assert.equal(formatDayOrToday(l, '2027-01-02', '2027-01-01'), formatDayLong(l, '2027-01-02'));
+  }
+  assert.equal(formatDayOrToday('es', '2027-01-01', '2027-01-01'), 'hoy');
 });

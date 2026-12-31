@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import type { ExerciseResult, LessonProgress, ProgressV1 } from '../stores/progress.ts';
 import type { LessonIndex } from './lesson-index.ts';
 import {
-  buildReinforcement, buildReviewQueue, countDue, countGraduated, dueItems, inScope, isDue, nextDueDate,
+  buildReinforcement, buildReviewQueue, countDue, countGraduated, dueItems, inScope, isDue, nextDueDate, reviewDay,
   scopeFromSearch, seededShuffleTies, GRADUATED_BOX, REVIEW_SESSION_SIZE, type ReviewItem,
 } from './review.ts';
 
@@ -208,4 +208,14 @@ test('buildReinforcement: acertados de lecciones completadas, fuera de la cola, 
   assert.ok(ids(out).every((id) => !cola.has(id)));
   assert.equal(buildReinforcement(p, index, { kind: 'all' }, 1).length, 1);
   assert.deepEqual(buildReinforcement(p, index, { kind: 'unit', unitId: 'a1-family' }), []);
+});
+
+test('reviewDay: lo fallado toca hoy; al acertarlo, el día que dice la cola; a la primera, ninguno', () => {
+  const idx = { l1: { u: 'u1', ex: ['a', 'b'], g: ['a', 'b'] } };
+  const con = (exercises: Record<string, ExerciseResult>) => prog({ l1: { status: 'completed', exercises } });
+  const bien = r({ bestScore: 100 });
+  const s = { kind: 'lesson', lessonId: 'l1' } as const;
+  assert.equal(reviewDay(con({ a: bien, b: bien }), idx, s, HOY), '');
+  assert.equal(reviewDay(con({ a: bien, b: { ...bien, bestScore: 0, box: 0, due: HOY, fails: 1 } }), idx, s, HOY), HOY);
+  assert.equal(reviewDay(con({ a: bien, b: { ...bien, attempts: 2, box: 1, due: MANANA, fails: 1 } }), idx, s, HOY), MANANA);
 });

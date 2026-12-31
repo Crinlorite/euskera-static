@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { GridCell } from '../../lib/activity';
-  import { keyToDate } from '../../lib/dates';
+  import { idiomaDeFecha, keyToDate } from '../../lib/dates';
 
   /** Celdas de `gridCells()`: del lunes de hace 11 semanas a hoy, por columnas de semana. */
   export let cells: GridCell[] = [];
@@ -11,7 +11,7 @@
   // Un solo formateador por idioma (antes, uno por celda en cada repintado).
   function formatter(loc: string): (key: string) => string {
     try {
-      const f = new Intl.DateTimeFormat(loc, { weekday: 'long', day: 'numeric', month: 'long' });
+      const f = new Intl.DateTimeFormat(idiomaDeFecha(loc), { weekday: 'long', day: 'numeric', month: 'long' });
       return (key) => f.format(keyToDate(key));
     } catch {
       return (key) => key;
