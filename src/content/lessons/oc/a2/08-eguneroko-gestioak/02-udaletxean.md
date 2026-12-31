@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: As de besonh eth certificat d'empadronament. Demanes…
+  prompt: As de besonh eth volant d'empadronament. Demanes…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = eth padron; *errolda-agiria* = eth certificat d''empadronament. Eth papièr mès demanat der ajuntament.'
+  explanation: '*Errolda* = eth padron; *errolda-agiria* = eth volant d''empadronament. Eth papièr mès demanat der ajuntament.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" vò díder que…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: eth padron
   - eu: errolda-agiria
-    es: certificat d'empadronament
+    es: volant d'empadronament
   - eu: NANa
     es: eth DNI
   - eu: agiria
@@ -115,7 +115,7 @@ Eth patron finau dera vida adulta: **era papièra**. Respira: damb dètz paraule
 |---|---|
 | Er ajuntament | *udaletxea* |
 | Eth padron / empadronar-se | *errolda / erroldatu* |
-| Eth certificat d'empadronament | *errolda-agiria* |
+| Eth volant d'empadronament | *errolda-agiria* |
 | Eth document / certificat | *agiria* |
 | Eth DNI | *NANa* |
 | Eth permés de condusir | *gidabaimena* |

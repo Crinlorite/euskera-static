@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = pașaportul. *Errolda-agiria* este certificatul de rezidență, *ordutegia* este orarul, iar *errezeta* este rețeta.'
+  explanation: '*Pasaportea* = pașaportul. *Errolda-agiria* este dovada înregistrării domiciliului, *ordutegia* este orarul, iar *errezeta* este rețeta.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Alege planul bine ordonat pentru vacanță:'

@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = o pasaport. O *errolda-agiria* ye o padrón, o *ordutegia* l''horario y a *errezeta* a receta.'
+  explanation: '*Pasaportea* = o pasaport. O *errolda-agiria* ye o volant d''empadronamiento, o *ordutegia* l''horario y a *errezeta* a receta.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Tría o plan bien ordenau t''as vacanzas:'

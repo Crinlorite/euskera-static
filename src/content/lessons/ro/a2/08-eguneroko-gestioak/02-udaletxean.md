@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Ai nevoie de adeverința de domiciliu. Ceri…
+  prompt: Ai nevoie de dovada înregistrării domiciliului. Ceri…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = registrul de evidență; *errolda-agiria* = adeverința de domiciliu. Cel mai solicitat document de la primărie.'
+  explanation: '*Errolda* = registrul de evidență; *errolda-agiria* = dovada înregistrării domiciliului (nesemnată). Cel mai solicitat document de la primărie.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" înseamnă că…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: registrul de evidență
   - eu: errolda-agiria
-    es: adeverință de domiciliu
+    es: dovada înregistrării domiciliului (nesemnată)
   - eu: NANa
     es: buletinul
   - eu: agiria
@@ -115,7 +115,7 @@ Boss-ul final al vieții de adult: **birocrația**. Respiră: cu zece cuvinte bi
 |---|---|
 | Primăria | *udaletxea* |
 | Registrul de evidență / a se înregistra | *errolda / erroldatu* |
-| Adeverința de domiciliu | *errolda-agiria* |
+| Dovada înregistrării domiciliului (nesemnată) | *errolda-agiria* |
 | Documentul / certificatul | *agiria* |
 | Buletinul | *NANa* |
 | Permisul de conducere | *gidabaimena* |

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Vous avez besoin du certificat de résidence. Vous demandez…
+  prompt: Vous avez besoin du justificatif d'inscription au registre municipal. Vous demandez…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = le registre municipal ; *errolda-agiria* = le certificat de résidence. Le papier le plus demandé à la mairie.'
+  explanation: '*Errolda* = le registre municipal ; *errolda-agiria* = le justificatif d''inscription à ce registre (non signé). Le papier le plus demandé à la mairie.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" signifie que…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: le registre municipal
   - eu: errolda-agiria
-    es: certificat de résidence
+    es: justificatif d'inscription au registre (non signé)
   - eu: NANa
     es: la carte d'identité
   - eu: agiria
@@ -115,7 +115,7 @@ Le boss final de la vie d'adulte : **la paperasse**. Respirez : avec dix mots bi
 |---|---|
 | La mairie | *udaletxea* |
 | Le registre municipal / s'inscrire au registre | *errolda / erroldatu* |
-| Le certificat de résidence | *errolda-agiria* |
+| Le justificatif d'inscription au registre (non signé) | *errolda-agiria* |
 | Le document / certificat | *agiria* |
 | La carte d'identité | *NANa* |
 | Le permis de conduire | *gidabaimena* |

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: 你需要户籍证明。你会说……
+  prompt: 你需要户籍登记凭单。你会说……
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = 户籍；*errolda-agiria* = 户籍证明。这是市政厅最常被要求的文件。'
+  explanation: '*Errolda* = 户籍；*errolda-agiria* = 户籍登记凭单（无签名）。这是市政厅最常被要求的文件。'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" 的意思是……'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: 户籍
   - eu: errolda-agiria
-    es: 户籍证明
+    es: 户籍登记凭单（无签名）
   - eu: NANa
     es: 身份证
   - eu: agiria
@@ -115,7 +115,7 @@ exercises:
 |---|---|
 | 市政厅 | *udaletxea* |
 | 户籍 / 登记户口 | *errolda / erroldatu* |
-| 户籍证明 | *errolda-agiria* |
+| 户籍登记凭单（无签名） | *errolda-agiria* |
 | 文件 / 证明 | *agiria* |
 | 身份证 | *NANa* |
 | 驾照 | *gidabaimena* |

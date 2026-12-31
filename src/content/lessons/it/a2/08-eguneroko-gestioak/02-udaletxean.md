@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Hai bisogno del certificato di residenza. Chiedi…
+  prompt: Hai bisogno dell'attestazione di iscrizione all'anagrafe. Chiedi…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = l''anagrafe; *errolda-agiria* = il certificato di residenza. Il documento più richiesto in municipio.'
+  explanation: '*Errolda* = l''anagrafe; *errolda-agiria* = l''attestazione di iscrizione all''anagrafe (senza firma). Il documento più richiesto in municipio.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa che…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: l'anagrafe
   - eu: errolda-agiria
-    es: certificato di residenza
+    es: attestazione di iscrizione all'anagrafe (senza firma)
   - eu: NANa
     es: la carta d'identità
   - eu: agiria
@@ -115,7 +115,7 @@ Il boss finale della vita adulta: **la burocrazia**. Respira: con dieci parole s
 |---|---|
 | Il municipio | *udaletxea* |
 | L'anagrafe / iscriversi all'anagrafe | *errolda / erroldatu* |
-| Il certificato di residenza | *errolda-agiria* |
+| L'attestazione di iscrizione all'anagrafe (senza firma) | *errolda-agiria* |
 | Il documento / certificato | *agiria* |
 | La carta d'identità | *NANa* |
 | La patente di guida | *gidabaimena* |

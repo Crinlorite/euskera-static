@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Soxla nga sërtifika bu lisiitu dëkk. Laaj nga…
+  prompt: Soxla nga kayitu lisiitu dëkk. Laaj nga…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = lisiitu dëkk; *errolda-agiria* = sërtifika bu lisiitu dëkk. Kayit bi ñu gën a laaj ci mëri.'
+  explanation: '*Errolda* = lisiitu dëkk; *errolda-agiria* = kayitu lisiitu dëkk (amul siñaatiir). Kayit bi ñu gën a laaj ci mëri.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" maanaam mooy…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: lisiitu dëkk
   - eu: errolda-agiria
-    es: sërtifika bu lisiitu dëkk
+    es: kayitu lisiitu dëkk (amul siñaatiir)
   - eu: NANa
     es: kàrtu nasyonaal bi
   - eu: agiria
@@ -115,7 +115,7 @@ Kilifa bu mujj bu dund bu mag: **kayit yi**. Noppilu: ak fukki baat yu tànn bu 
 |---|---|
 | Mëri bi | *udaletxea* |
 | Lisiitu dëkk / bindu ci lisiit | *errolda / erroldatu* |
-| Sërtifika bu lisiitu dëkk | *errolda-agiria* |
+| Kayitu lisiitu dëkk (amul siñaatiir) | *errolda-agiria* |
 | Kayit / sërtifika | *agiria* |
 | Kàrtu nasyonaal bi | *NANa* |
 | Permi bu wotoor | *gidabaimena* |

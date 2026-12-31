@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = паспорт. *errolda-agiria* — это свидетельство о регистрации, *ordutegia* — расписание, а *errezeta* — рецепт.'
+  explanation: '*Pasaportea* = паспорт. *errolda-agiria* — это выписка о регистрации, *ordutegia* — расписание, а *errezeta* — рецепт.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Выберите правильно составленный план на отпуск:'

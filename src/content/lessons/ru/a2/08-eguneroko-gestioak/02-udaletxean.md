@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Вам нужна справка о регистрации по месту жительства. Вы просите...
+  prompt: Вам нужна выписка о регистрации по месту жительства. Вы просите...
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = регистрация по месту жительства; *errolda-agiria* = справка о регистрации по месту жительства. Самый запрашиваемый документ в мэрии.'
+  explanation: '*Errolda* = регистрация по месту жительства; *errolda-agiria* = выписка о регистрации по месту жительства (без подписи). Самый запрашиваемый документ в мэрии.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" означает, что...'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: регистрация по месту жительства
   - eu: errolda-agiria
-    es: справка о регистрации
+    es: выписка о регистрации (без подписи)
   - eu: NANa
     es: удостоверение личности (DNI)
   - eu: agiria
@@ -115,7 +115,7 @@ exercises:
 |---|---|
 | Мэрия | *udaletxea* |
 | Регистрация по месту жительства / зарегистрироваться | *errolda / erroldatu* |
-| Справка о регистрации по месту жительства | *errolda-agiria* |
+| Выписка о регистрации по месту жительства (без подписи) | *errolda-agiria* |
 | Документ / справка | *agiria* |
 | Удостоверение личности (DNI) | *NANa* |
 | Водительское удостоверение | *gidabaimena* |

@@ -20,7 +20,7 @@ exercises:
     prompt: '¿Qué documento necesitas para viajar al extranjero?'
     options: ['Errolda-agiria', 'Pasaportea', 'Ordutegia', 'Errezeta']
     answer: 1
-    explanation: '*Pasaportea* = el pasaporte. El *errolda-agiria* es el padrón, el *ordutegia* el horario y la *errezeta* la receta.'
+    explanation: '*Pasaportea* = el pasaporte. El *errolda-agiria* es el volante de empadronamiento, el *ordutegia* el horario y la *errezeta* la receta.'
   - id: ex-a2-bi4-mc3
     type: multiple-choice
     prompt: 'Elige el plan bien ordenado para las vacaciones:'

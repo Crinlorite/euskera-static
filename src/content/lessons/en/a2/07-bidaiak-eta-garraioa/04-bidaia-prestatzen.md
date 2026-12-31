@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = the passport. The *errolda-agiria* is the certificate of residence, *ordutegia* is the schedule, and *errezeta* is the prescription.'
+  explanation: '*Pasaportea* = the passport. The *errolda-agiria* is proof of municipal registration, *ordutegia* is the schedule, and *errezeta* is the prescription.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Choose the well-ordered plan for the vacation:'

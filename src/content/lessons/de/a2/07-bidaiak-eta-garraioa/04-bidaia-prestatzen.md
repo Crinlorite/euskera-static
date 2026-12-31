@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = der Reisepass. *Errolda-agiria* ist die Meldebescheinigung, *ordutegia* der Zeitplan und *errezeta* das Rezept.'
+  explanation: '*Pasaportea* = der Reisepass. *Errolda-agiria* ist der Meldenachweis, *ordutegia* der Zeitplan und *errezeta* das Rezept.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Wähle den richtigen Plan für den Urlaub in der korrekten Reihenfolge:'

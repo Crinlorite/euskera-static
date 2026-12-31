@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = eth passapòrt. Er *errolda-agiria* ei eth padron, er *ordutegia* er orari e era *errezeta* era recèpta.'
+  explanation: '*Pasaportea* = eth passapòrt. Er *errolda-agiria* ei eth volant d''empadronament, er *ordutegia* er orari e era *errezeta* era recèpta.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Tria eth plan ben ordenat entàs vacances:'

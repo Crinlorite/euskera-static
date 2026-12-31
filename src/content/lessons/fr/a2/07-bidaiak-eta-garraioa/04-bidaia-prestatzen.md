@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = le passeport. *Errolda-agiria* est le certificat de domicile, *ordutegia* l''horaire et *errezeta* la recette.'
+  explanation: '*Pasaportea* = le passeport. *Errolda-agiria* est le justificatif d''inscription au registre municipal, *ordutegia* l''horaire et *errezeta* la recette.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Choisis le plan bien ordonné pour les vacances :'

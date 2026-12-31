@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Necesites el certificáu d'empadronamientu. Pides…
+  prompt: Necesites el volante d'empadronamientu. Pides…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = el padrón; *errolda-agiria* = el certificáu d''empadronamientu. El papel más pidíu del conceyu.'
+  explanation: '*Errolda* = el padrón; *errolda-agiria* = el volante d''empadronamientu. El papel más pidíu del conceyu.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" quier dicir que…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: el padrón
   - eu: errolda-agiria
-    es: certificáu d'empadronamientu
+    es: volante d'empadronamientu
   - eu: NANa
     es: el DNI
   - eu: agiria
@@ -115,7 +115,7 @@ El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bie
 |---|---|
 | El conceyu | *udaletxea* |
 | El padrón / empadronase | *errolda / erroldatu* |
-| El certificáu d'empadronamientu | *errolda-agiria* |
+| El volante d'empadronamientu | *errolda-agiria* |
 | El documentu / certificáu | *agiria* |
 | El DNI | *NANa* |
 | El carné de conducir | *gidabaimena* |

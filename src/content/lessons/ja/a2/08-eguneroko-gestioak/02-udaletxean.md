@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: 住民登録証明書が必要です。何と頼みますか…
+  prompt: 住民登録の確認書が必要です。何と頼みますか…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = 住民登録、*errolda-agiria* = 住民登録証明書。市役所で最もよく請求される書類です。'
+  explanation: '*Errolda* = 住民登録、*errolda-agiria* = 住民登録の確認書（署名なし）。市役所で最もよく請求される書類です。'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" はどういう意味でしょう…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: 住民登録
   - eu: errolda-agiria
-    es: 住民登録証明書
+    es: 住民登録の確認書（署名なし）
   - eu: NANa
     es: 身分証明書 (DNI)
   - eu: agiria
@@ -115,7 +115,7 @@ exercises:
 |---|---|
 | 市役所 | *udaletxea* |
 | 住民登録 / 住民登録する | *errolda / erroldatu* |
-| 住民登録証明書 | *errolda-agiria* |
+| 住民登録の確認書（署名なし） | *errolda-agiria* |
 | 書類 / 証明書 | *agiria* |
 | 身分証明書 (DNI) | *NANa* |
 | 運転免許証 | *gidabaimena* |

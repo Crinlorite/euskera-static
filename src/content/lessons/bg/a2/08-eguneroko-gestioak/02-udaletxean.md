@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Трябва ти удостоверение за адресна регистрация. Поискваш…
+  prompt: Трябва ти справка за адресна регистрация. Поискваш…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = регистърът на жителите; *errolda-agiria* = удостоверението за адресна регистрация. Най-търсеният документ в общината.'
+  explanation: '*Errolda* = регистърът на жителите; *errolda-agiria* = справката за адресна регистрация (без подпис). Най-търсеният документ в общината.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" означава, че…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: регистърът на жителите
   - eu: errolda-agiria
-    es: удостоверение за адресна регистрация
+    es: справка за адресна регистрация (без подпис)
   - eu: NANa
     es: личната карта
   - eu: agiria
@@ -115,7 +115,7 @@ exercises:
 |---|---|
 | Общината, кметството | *udaletxea* |
 | Регистърът / регистрирам се | *errolda / erroldatu* |
-| Удостоверението за адресна регистрация | *errolda-agiria* |
+| Справката за адресна регистрация (без подпис) | *errolda-agiria* |
 | Документът, удостоверението | *agiria* |
 | Личната карта | *NANa* |
 | Шофьорската книжка | *gidabaimena* |

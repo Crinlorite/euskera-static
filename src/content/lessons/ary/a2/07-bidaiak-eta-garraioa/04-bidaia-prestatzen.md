@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = الباسبور. *errolda-agiria* هي شهادة السكنى، *ordutegia* هو جدول الأوقات، و *errezeta* هي الوصفة ديال الطبيب.'
+  explanation: '*Pasaportea* = الباسبور. *errolda-agiria* هي ورقة التسجيل فسجل السكان، *ordutegia* هو جدول الأوقات، و *errezeta* هي الوصفة ديال الطبيب.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'ختار البرنامج المرتب مزيان للعطلة:'

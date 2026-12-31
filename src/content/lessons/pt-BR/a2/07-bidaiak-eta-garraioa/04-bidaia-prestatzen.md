@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = o passaporte. O *errolda-agiria* é o registro de residência, o *ordutegia* é o horário e a *errezeta* é a receita.'
+  explanation: '*Pasaportea* = o passaporte. O *errolda-agiria* é o comprovante de registro municipal, o *ordutegia* é o horário e a *errezeta* é a receita.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Escolha o plano bem ordenado para as férias:'

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Potrzebujesz zaświadczenia o zameldowaniu. Prosisz o…
+  prompt: Potrzebujesz potwierdzenia zameldowania. Prosisz o…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = meldunek; *errolda-agiria* = zaświadczenie o zameldowaniu. Najczęściej potrzebny dokument w urzędzie miasta.'
+  explanation: '*Errolda* = meldunek; *errolda-agiria* = potwierdzenie zameldowania (bez podpisu). Najczęściej potrzebny dokument w urzędzie miasta.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" oznacza, że…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: meldunek
   - eu: errolda-agiria
-    es: zaświadczenie o zameldowaniu
+    es: potwierdzenie zameldowania (bez podpisu)
   - eu: NANa
     es: dowód osobisty
   - eu: agiria
@@ -115,7 +115,7 @@ Ostateczny boss dorosłego życia: **papierkowa robota**. Oddychaj: z dziesięci
 |---|---|
 | Urząd miasta | *udaletxea* |
 | Meldunek / zameldować się | *errolda / erroldatu* |
-| Zaświadczenie o zameldowaniu | *errolda-agiria* |
+| Potwierdzenie zameldowania (bez podpisu) | *errolda-agiria* |
 | Dokument / zaświadczenie | *agiria* |
 | Dowód osobisty | *NANa* |
 | Prawo jazdy | *gidabaimena* |

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: خاصك شهادة السكنى ديال البلدية. كتطلب…
+  prompt: خاصك ورقة التسجيل فسجل السكان. كتطلب…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = سجل السكان ديال البلدية؛ *errolda-agiria* = شهادة التسجيل فالسجل (شهادة السكنى). هادي هي الورقة اللي كيطلبو الناس بزاف فالبلدية.'
+  explanation: '*Errolda* = سجل السكان ديال البلدية؛ *errolda-agiria* = ورقة التسجيل فالسجل (بلا توقيع). هادي هي الورقة اللي كيطلبو الناس بزاف فالبلدية.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" معناها…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: سجل السكان
   - eu: errolda-agiria
-    es: شهادة السكنى
+    es: ورقة التسجيل فسجل السكان (بلا توقيع)
   - eu: NANa
     es: البطاقة الوطنية
   - eu: agiria
@@ -115,7 +115,7 @@ exercises:
 |---|---|
 | البلدية | *udaletxea* |
 | سجل السكان / تسجل فيه | *errolda / erroldatu* |
-| شهادة السكنى | *errolda-agiria* |
+| ورقة التسجيل فسجل السكان (بلا توقيع) | *errolda-agiria* |
 | الوثيقة / الشهادة | *agiria* |
 | البطاقة الوطنية | *NANa* |
 | البيرمي | *gidabaimena* |

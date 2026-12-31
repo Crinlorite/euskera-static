@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Você precisa do comprovante de residência. Você pede…
+  prompt: Você precisa do comprovante de registro municipal. Você pede…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = o cadastro municipal; *errolda-agiria* = o comprovante de residência. O documento mais solicitado na prefeitura.'
+  explanation: '*Errolda* = o cadastro municipal; *errolda-agiria* = o comprovante de registro municipal (sem assinatura). O documento mais solicitado na prefeitura.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: o cadastro municipal
   - eu: errolda-agiria
-    es: comprovante de residência
+    es: comprovante de registro municipal (sem assinatura)
   - eu: NANa
     es: o RG
   - eu: agiria
@@ -115,7 +115,7 @@ O chefão final da vida adulta: **a papelada**. Respire: com dez palavras bem es
 |---|---|
 | A prefeitura | *udaletxea* |
 | O cadastro municipal / cadastrar-se | *errolda / erroldatu* |
-| O comprovante de residência | *errolda-agiria* |
+| O comprovante de registro municipal (sem assinatura) | *errolda-agiria* |
 | O documento / certificado | *agiria* |
 | O RG | *NANa* |
 | A carteira de motorista | *gidabaimena* |

@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = az útlevél. Az *errolda-agiria* a lakcímigazolás, az *ordutegia* a menetrend, az *errezeta* a recept.'
+  explanation: '*Pasaportea* = az útlevél. Az *errolda-agiria* a lakcímnyilvántartási kivonat, az *ordutegia* a menetrend, az *errezeta* a recept.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Válaszd ki a jól elrendezett nyaralási tervet:'

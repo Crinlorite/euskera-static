@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: 주민등록등본이 필요합니다. 이렇게 요청하세요...
+  prompt: 주민등록 확인서가 필요합니다. 이렇게 요청하세요...
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = 주민 등록; *errolda-agiria* = 주민등록등본. 시청에서 가장 많이 요청되는 서류입니다.'
+  explanation: '*Errolda* = 주민 등록; *errolda-agiria* = 주민등록 확인서(서명 없음). 시청에서 가장 많이 요청되는 서류입니다.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean"는 ...라는 뜻입니다.'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: 주민 등록
   - eu: errolda-agiria
-    es: 주민등록등본
+    es: 주민등록 확인서(서명 없음)
   - eu: NANa
     es: 신분증 (DNI)
   - eu: agiria
@@ -115,7 +115,7 @@ exercises:
 |---|---|
 | 시청 | *udaletxea* |
 | 주민 등록 / 전입 신고하다 | *errolda / erroldatu* |
-| 주민등록등본 | *errolda-agiria* |
+| 주민등록 확인서(서명 없음) | *errolda-agiria* |
 | 문서 / 증명서 | *agiria* |
 | 신분증 (DNI) | *NANa* |
 | 운전면허증 | *gidabaimena* |

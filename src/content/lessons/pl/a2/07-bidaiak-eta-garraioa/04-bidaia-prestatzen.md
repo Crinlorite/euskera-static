@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = paszport. *Errolda-agiria* to zaświadczenie o zameldowaniu, *ordutegia* to harmonogram, a *errezeta* to przepis/recepta.'
+  explanation: '*Pasaportea* = paszport. *Errolda-agiria* to potwierdzenie zameldowania, *ordutegia* to harmonogram, a *errezeta* to przepis/recepta.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Wybierz dobrze uporządkowany plan na wakacje:'

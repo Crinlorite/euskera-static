@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: تحتاج إلى شهادة تسجيل السكان. تطلب...
+  prompt: تحتاج إلى إثبات التسجيل في سجل السكان. تطلب...
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = سجل السكان؛ *errolda-agiria* = شهادة تسجيل السكان. الورقة الأكثر طلباً في البلدية.'
+  explanation: '*Errolda* = سجل السكان؛ *errolda-agiria* = إثبات التسجيل فيه (غير موقّع). الورقة الأكثر طلباً في البلدية.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" تعني أن...'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: سجل السكان
   - eu: errolda-agiria
-    es: شهادة تسجيل السكان
+    es: إثبات التسجيل في سجل السكان (غير موقّع)
   - eu: NANa
     es: بطاقة الهوية الوطنية
   - eu: agiria
@@ -115,7 +115,7 @@ exercises:
 |---|---|
 | البلدية | *udaletxea* |
 | سجل السكان / التسجيل في سجل السكان | *errolda / erroldatu* |
-| شهادة تسجيل السكان | *errolda-agiria* |
+| إثبات التسجيل في سجل السكان (غير موقّع) | *errolda-agiria* |
 | الوثيقة / الشهادة | *agiria* |
 | بطاقة الهوية الوطنية | *NANa* |
 | رخصة القيادة | *gidabaimena* |

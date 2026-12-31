@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Necessites el certificat d'empadronament. Demanes…
+  prompt: Necessites el volant d'empadronament. Demanes…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = el padró; *errolda-agiria* = el certificat d''empadronament. El paper més demanat de l''ajuntament.'
+  explanation: '*Errolda* = el padró; *errolda-agiria* = el volant d''empadronament. El paper més demanat de l''ajuntament.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" vol dir que…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: el padró
   - eu: errolda-agiria
-    es: certificat d'empadronament
+    es: volant d'empadronament
   - eu: NANa
     es: el DNI
   - eu: agiria
@@ -115,7 +115,7 @@ El cap final de la vida adulta: **la paperassa**. Respira: amb deu paraules ben 
 |---|---|
 | L'ajuntament | *udaletxea* |
 | El padró / empadronar-se | *errolda / erroldatu* |
-| El certificat d'empadronament | *errolda-agiria* |
+| El volant d'empadronament | *errolda-agiria* |
 | El document / certificat | *agiria* |
 | El DNI | *NANa* |
 | El carnet de conduir | *gidabaimena* |

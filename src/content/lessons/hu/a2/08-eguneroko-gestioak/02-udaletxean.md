@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Lakcímigazolásra van szükséged. Ezt kéred…
+  prompt: Lakcímnyilvántartási kivonatra van szükséged. Ezt kéred…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = a lakcímnyilvántartás; *errolda-agiria* = a lakcímigazolás. Az önkormányzat legtöbbet kért papírja.'
+  explanation: '*Errolda* = a lakcímnyilvántartás; *errolda-agiria* = a lakcímnyilvántartási kivonat (aláírás nélkül). Az önkormányzat legtöbbet kért papírja.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: A "Hitzordua eskatu behar duzu webgunean" azt jelenti, hogy…
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: a lakcímnyilvántartás
   - eu: errolda-agiria
-    es: lakcímigazolás
+    es: lakcímnyilvántartási kivonat (aláírás nélkül)
   - eu: NANa
     es: a személyi igazolvány
   - eu: agiria
@@ -115,7 +115,7 @@ A felnőtt élet főellensége: **az ügyintézés**. Lélegezz: tíz jól megv�
 |---|---|
 | Az önkormányzat, a városháza | *udaletxea* |
 | A lakcímnyilvántartás / bejelentkezni | *errolda / erroldatu* |
-| A lakcímigazolás | *errolda-agiria* |
+| A lakcímnyilvántartási kivonat (aláírás nélkül) | *errolda-agiria* |
 | Az irat, az igazolás | *agiria* |
 | A személyi igazolvány | *NANa* |
 | A jogosítvány | *gidabaimena* |

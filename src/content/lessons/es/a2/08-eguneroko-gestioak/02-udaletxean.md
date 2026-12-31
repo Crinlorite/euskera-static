@@ -11,10 +11,10 @@ covers: [a2-town-hall]
 exercises:
   - id: ex-a2-ge2-mc1
     type: multiple-choice
-    prompt: 'Necesitas el certificado de empadronamiento. Pides…'
+    prompt: 'Necesitas el volante de empadronamiento. Pides…'
     options: ['Errolda-agiria', 'Gidabaimena', 'Errezeta', 'Ordutegia']
     answer: 0
-    explanation: '*Errolda* = el padrón; *errolda-agiria* = el certificado de empadronamiento. El papel más pedido del ayuntamiento.'
+    explanation: '*Errolda* = el padrón; *errolda-agiria* = el volante de empadronamiento. El papel más pedido del ayuntamiento.'
   - id: ex-a2-ge2-mc2
     type: multiple-choice
     prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
@@ -42,7 +42,7 @@ exercises:
     cards:
       - { eu: 'udaletxea', es: 'el ayuntamiento' }
       - { eu: 'errolda', es: 'el padrón' }
-      - { eu: 'errolda-agiria', es: 'certificado de empadronamiento' }
+      - { eu: 'errolda-agiria', es: 'volante de empadronamiento' }
       - { eu: 'NANa', es: 'el DNI' }
       - { eu: 'agiria', es: 'el documento / certificado' }
       - { eu: 'hitzordua', es: 'la cita' }
@@ -73,7 +73,7 @@ El jefe final de la vida adulta: **el papeleo**. Respira: con diez palabras bien
 |---|---|
 | El ayuntamiento | *udaletxea* |
 | El padrón / empadronarse | *errolda / erroldatu* |
-| El certificado de empadronamiento | *errolda-agiria* |
+| El volante de empadronamiento | *errolda-agiria* |
 | El documento / certificado | *agiria* |
 | El DNI | *NANa* |
 | El carné de conducir | *gidabaimena* |

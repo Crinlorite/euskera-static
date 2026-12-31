@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = パスポート。*errolda-agiria* は住民票、*ordutegia* は時刻表、*errezeta* は処方箋です。'
+  explanation: '*Pasaportea* = パスポート。*errolda-agiria* は住民登録の確認書、*ordutegia* は時刻表、*errezeta* は処方箋です。'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 休暇の計画として、順序が正しいものを選びましょう：

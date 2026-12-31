@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Necesitas o certificado de empadroamento. Pides…
+  prompt: Necesitas o volante de empadroamento. Pides…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = o padrón; *errolda-agiria* = o certificado de empadroamento. O papel máis solicitado do concello.'
+  explanation: '*Errolda* = o padrón; *errolda-agiria* = o volante de empadroamento. O papel máis solicitado do concello.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: o padrón
   - eu: errolda-agiria
-    es: certificado de empadroamento
+    es: volante de empadroamento
   - eu: NANa
     es: o DNI
   - eu: agiria
@@ -115,7 +115,7 @@ O xefe final da vida adulta: **o papelame**. Respira: con dez palabras ben elixi
 |---|---|
 | O concello | *udaletxea* |
 | O padrón / empadroarse | *errolda / erroldatu* |
-| O certificado de empadroamento | *errolda-agiria* |
+| O volante de empadroamento | *errolda-agiria* |
 | O documento / certificado | *agiria* |
 | O DNI | *NANa* |
 | O carné de conducir | *gidabaimena* |

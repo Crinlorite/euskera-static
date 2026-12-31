@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: You need the certificate of municipal registration. You ask for…
+  prompt: You need proof of municipal registration. You ask for…
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = the municipal register; *errolda-agiria* = the certificate of municipal registration. The most requested paper at the city hall.'
+  explanation: '*Errolda* = the municipal register; *errolda-agiria* = proof of municipal registration (unsigned). The most requested paper at the city hall.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" means that…'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: the municipal register
   - eu: errolda-agiria
-    es: certificate of municipal registration
+    es: proof of municipal registration (unsigned)
   - eu: NANa
     es: the ID card
   - eu: agiria
@@ -115,7 +115,7 @@ The final boss of adult life: **paperwork**. Breathe: with ten well-chosen words
 |---|---|
 | The city hall | *udaletxea* |
 | The municipal register / to register | *errolda / erroldatu* |
-| The certificate of municipal registration | *errolda-agiria* |
+| Proof of municipal registration (unsigned) | *errolda-agiria* |
 | The document / certificate | *agiria* |
 | The ID card | *NANa* |
 | The driver's license | *gidabaimena* |

@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = 护照。*errolda-agiria* 是户籍证明，*ordutegia* 是时间表，*errezeta* 是药方。'
+  explanation: '*Pasaportea* = 护照。*errolda-agiria* 是户籍登记凭单，*ordutegia* 是时间表，*errezeta* 是药方。'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 为假期选择一个顺序合理的计划：

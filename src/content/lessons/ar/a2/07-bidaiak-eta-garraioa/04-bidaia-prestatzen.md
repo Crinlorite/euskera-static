@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = جواز السفر. *errolda-agiria* هو شهادة السكن، و*ordutegia* هو الجدول الزمني، و*errezeta* هي الوصفة الطبية.'
+  explanation: '*Pasaportea* = جواز السفر. *errolda-agiria* هو إثبات التسجيل في سجل السكان، و*ordutegia* هو الجدول الزمني، و*errezeta* هي الوصفة الطبية.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'اختر الخطة المرتبة جيداً للعطلة:'

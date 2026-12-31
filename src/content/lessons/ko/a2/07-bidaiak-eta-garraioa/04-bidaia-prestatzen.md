@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = 여권. *errolda-agiria*는 주민등록등본, *ordutegia*는 시간표, *errezeta*는 처방전입니다.'
+  explanation: '*Pasaportea* = 여권. *errolda-agiria*는 주민등록 확인서, *ordutegia*는 시간표, *errezeta*는 처방전입니다.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: '휴가를 위한 계획을 순서에 맞게 선택하세요:'

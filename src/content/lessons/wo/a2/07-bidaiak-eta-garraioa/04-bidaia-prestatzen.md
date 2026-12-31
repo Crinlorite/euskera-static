@@ -29,7 +29,7 @@ exercises:
   - Ordutegia
   - Errezeta
   answer: 1
-  explanation: '*Pasaportea* = paaspoor bi. *errolda-agiria* mooy lisiitu dëkk, *ordutegia* mooy waxtu yi, *errezeta* mooy ordonàns.'
+  explanation: '*Pasaportea* = paaspoor bi. *errolda-agiria* mooy kayitu lisiitu dëkk, *ordutegia* mooy waxtu yi, *errezeta* mooy ordonàns.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
   prompt: 'Tànn plaan bi ñu toftale bu baax ngir wakaas yi:'

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: 'Du brauchst die Meldebescheinigung. Du bittest um:'
+  prompt: 'Du brauchst den Meldenachweis. Du bittest um:'
   options:
   - Errolda-agiria
   - Gidabaimena
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = das Melderegister; *errolda-agiria* = die Meldebescheinigung. Das meistgefragte Dokument im Rathaus.'
+  explanation: '*Errolda* = das Melderegister; *errolda-agiria* = der Meldenachweis (ohne Unterschrift). Das meistgefragte Dokument im Rathaus.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" bedeutet, dass...'
@@ -67,7 +67,7 @@ exercises:
   - eu: errolda
     es: das Melderegister
   - eu: errolda-agiria
-    es: die Meldebescheinigung
+    es: der Meldenachweis (ohne Unterschrift)
   - eu: NANa
     es: der Personalausweis
   - eu: agiria
@@ -115,7 +115,7 @@ Der Endgegner des Erwachsenenlebens: **der Papierkram**. Atme tief durch: Mit ze
 |---|---|
 | Das Rathaus | *udaletxea* |
 | Das Melderegister / sich anmelden | *errolda / erroldatu* |
-| Die Meldebescheinigung | *errolda-agiria* |
+| Der Meldenachweis (ohne Unterschrift) | *errolda-agiria* |
 | Das Dokument / die Bescheinigung | *agiria* |
 | Der Personalausweis | *NANa* |
 | Der Führerschein | *gidabaimena* |
